@@ -3,7 +3,7 @@
 //! from 0 up, and ability scores that stop at 40. Offsets as described by the IESDP.
 
 use super::bytes::{size_at, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Icewind Dale II save";
@@ -53,7 +53,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let saved = d.starts_with(b"GAME");
     let mut b = Builder::new(d);
     if saved {
-        b.ranged(&["Party", "Gold"], 0x18, Kind::U32, 0, 693_954);
+        b.ranged(&["Party", "Gold"], 0x18, Kind::U32, 0, OPEN);
         let mut steps: Vec<(String, u64)> = (1..=20).map(|n| (n.to_string(), n * 10)).collect();
         if let Some(now) = u32_at(d, 0x54).filter(|n| n % 10 != 0 || !(10..=200).contains(n)) {
             steps.push((format!("{}.{}", now / 10, now % 10), now.into()));
@@ -67,10 +67,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let u8_at = |at: usize| i64::from(d[c + at]);
         let levels: Vec<String> = CLASSES.iter().enumerate().filter(|(i, _)| d[c + 0x8B + i] > 0).map(|(i, n)| format!("{n} {}", d[c + 0x8B + i])).collect();
         b.info(&["Characters", &who, "Class"], levels.join(", "));
-        b.ranged(&["Characters", &who, "Experience"], c + 0x18, Kind::U32, 0, 142_931);
-        b.shown(&["Characters", &who, "Hit points"], c + 0x24, Kind::U16);
-        b.shown(&["Characters", &who, "Max hit points"], c + 0x26, Kind::U16);
-        b.ranged(&["Characters", &who, "Unspent skill points"], c + 0x307, Kind::U8, 0, 1.max(u8_at(0x307)));
+        b.ranged(&["Characters", &who, "Experience"], c + 0x18, Kind::U32, 0, OPEN);
+        b.open(&["Characters", &who, "Hit points"], c + 0x24, Kind::U16);
+        b.ranged(&["Characters", &who, "Max hit points"], c + 0x26, Kind::U16, 1, OPEN);
+        b.ranged(&["Characters", &who, "Unspent skill points"], c + 0x307, Kind::U8, 0, OPEN);
         for (i, n) in ABILITIES.iter().enumerate() {
             b.ranged(&["Characters", &who, "Abilities", n], c + 0x266 + i, Kind::U8, 1.min(u8_at(0x266 + i)), 40.max(u8_at(0x266 + i)));
         }

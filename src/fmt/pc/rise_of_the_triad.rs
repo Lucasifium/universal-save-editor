@@ -5,7 +5,7 @@
 use memchr::memmem::find;
 
 use super::super::bytes::{i32_at, le32};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -42,8 +42,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let name = d[4..34].split(|b| *b == 0).next().unwrap_or_default();
     b.info(&["Game", tx("Save name")], String::from_utf8_lossy(name));
     b.named(&["Game", tx("Difficulty")], game + 21 * 4, Kind::U32, &DIFFICULTIES);
-    // The highest in public saves.
-    b.ranged(&["Game", tx("Score")], game + 24 * 4, Kind::I32, 0, 354_825);
+    b.ranged(&["Game", tx("Score")], game + 24 * 4, Kind::I32, 0, OPEN);
     b.ranged(&["Player", tx("Lives")], player, Kind::I32, 0, 99);
     b.ranged(&["Player", tx("Health")], player + 4, Kind::I32, 1, MOST_HEALTH);
     b.ranged(&["Player", "Ankhs"], player + 8, Kind::I32, 0, 99);

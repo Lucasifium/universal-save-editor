@@ -13,7 +13,7 @@
 !any|0|8
 !any|160c|1629
 !u16bytes|8|4000|0
-Zeni|3028|u32|0..3743
+Zeni|3028|u32|0..*9999999
 Unlocked>Characters 1 to 32|c10|u32*ffffffff|
 Unlocked>Characters 33 to 64|c14|u32*ffffffff|
 Unlocked>Characters 65 to 96|c18|u32*ffffffff|

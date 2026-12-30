@@ -79,7 +79,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.mirror(&["Health"], at + 8);
     b.mirror(&["Health"], at + 12);
     for (i, a) in ATTRIBUTES.iter().enumerate() {
-        b.shown(&["Attributes", a], at + 0x24 + i * 2, Kind::U16)?;
+        b.open(&["Attributes", a], at + 0x24 + i * 2, Kind::U16)?;
     }
     for i in (0..8).filter(|i| inner[at + 0x38 + i] != 0) {
         b.ranged(&["Skills", &format!("Skill {}", i + 1)], at + 0x40 + i, Kind::U8, 1, 255)?;
@@ -130,12 +130,12 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Name"], &doc.view["Level"], &doc.view["Attributes"]["Charisma"]), (&json!("Hero"), &json!(29), &json!(85)));
-        assert!(!doc.editable.contains_key("/Attributes/Strength"));
+        doc.set("/Attributes/Strength", json!(500)).unwrap();
         doc.set("/Health", json!(9000)).unwrap();
         doc.set("/Skills/Skill 2", json!(77)).unwrap();
         let out = doc.to_bytes().unwrap();
         let back = parse(&out).unwrap();
-        assert_eq!((&back.view["Health"], &back.view["Name"]), (&json!(9000), &json!("Hero")));
+        assert_eq!((&back.view["Attributes"]["Strength"], &back.view["Health"], &back.view["Name"]), (&json!(500), &json!(9000), &json!("Hero")));
         assert_eq!(back.view["Skills"], json!({"Skill 1": 17, "Skill 2": 77}));
         assert_eq!(part(&out, CARD).unwrap().1 + 40, out.len());
     }

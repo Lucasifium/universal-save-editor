@@ -3,7 +3,7 @@
 //! player knows is in the row of class `HPlayerState`, their body in one of class `BP_PlayerBase_C`.
 
 use super::bytes::{i32_at, le32, le32_or_0, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sqlite::Temp;
 use crate::tree::TreeDoc;
 use rusqlite::{Connection, OpenFlags};
@@ -16,8 +16,6 @@ const STATES: &str = "/Script/WS.HPlayerState";
 const BODIES: &str = "/Game/Blueprints/Player/BP_PlayerBase.BP_PlayerBase_C";
 /// Players of a crowded server whose values are read, so its file stays quick to open.
 const MOST_PLAYERS: usize = 200;
-/// The highest in public saves.
-const MOST_POINTS: i64 = 10_341;
 
 /// A player's rows, in the order they are read: their number, whether it is a body, and the plain
 /// data.
@@ -190,8 +188,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             ("Technology points earned", "TotalKeJiPoints", spent.max(0))
         };
         if let Some((at, now)) = all.int(&inner, key) {
-            if (least..=MOST_POINTS).contains(&now) {
-                b.ranged(&[group, &name, label], at, Kind::I32, least, MOST_POINTS);
+            if (least..=OPEN).contains(&now) {
+                b.ranged(&[group, &name, label], at, Kind::I32, least, OPEN);
             } else {
                 b.info(&[group, &name, label], now);
             }

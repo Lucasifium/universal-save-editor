@@ -2,26 +2,26 @@
 #Slot|778|3
 Totals>Name|d0|t32|-
 Totals>Enemies killed|648|u32|0..99999999
-Totals>Headshots|64c|u32|0..1822
+Totals>Headshots|64c|u32|0..*
 Totals>Bullets fired|650|u32|0..99999999
 Totals>Play time (seconds)|760|u32|0..99999999
 %Easy|120|20|Veblensk City Street,Treneska Border Crossing,Naszran Town,Naszran Foundry,Tivliz Asylum,Vratska Dockyard,Graznei Bridge,Spetriniv Gulag
 Unlocked|1e|u8|@yn
-Enemies killed|8|u16|0..150
-Headshots|a|u16|0..81
-Time (seconds)|10|f32|0..5310
+Enemies killed|8|u16|0..*
+Headshots|a|u16|0..*
+Time (seconds)|10|f32|0..*
 %Normal|220|20|Veblensk City Street,Treneska Border Crossing,Naszran Town,Naszran Foundry,Tivliz Asylum,Vratska Dockyard,Graznei Bridge,Spetriniv Gulag
 Unlocked|1e|u8|@yn
-Enemies killed|8|u16|0..150
-Headshots|a|u16|0..81
-Time (seconds)|10|f32|0..5310
+Enemies killed|8|u16|0..*
+Headshots|a|u16|0..*
+Time (seconds)|10|f32|0..*
 %Hard|320|20|Veblensk City Street,Treneska Border Crossing,Naszran Town,Naszran Foundry,Tivliz Asylum,Vratska Dockyard,Graznei Bridge,Spetriniv Gulag
 Unlocked|1e|u8|@yn
-Enemies killed|8|u16|0..150
-Headshots|a|u16|0..81
-Time (seconds)|10|f32|0..5310
+Enemies killed|8|u16|0..*
+Headshots|a|u16|0..*
+Time (seconds)|10|f32|0..*
 %Black Ops|420|20|Veblensk City Street,Treneska Border Crossing,Naszran Town,Naszran Foundry,Tivliz Asylum,Vratska Dockyard,Graznei Bridge,Spetriniv Gulag
 Unlocked|1e|u8|@yn
-Enemies killed|8|u16|0..150
-Headshots|a|u16|0..81
-Time (seconds)|10|f32|0..5310
+Enemies killed|8|u16|0..*
+Headshots|a|u16|0..*
+Time (seconds)|10|f32|0..*

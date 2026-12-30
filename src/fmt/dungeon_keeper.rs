@@ -15,8 +15,8 @@ const SIZE: usize = 0x15_1825;
 const SIZE_DEEPER: usize = SIZE + 21;
 /// Where the first keeper's part starts.
 const KEEPER: usize = 0x14_34DD;
-/// The highest in public saves.
-const GOLD_MAX: i64 = 176_067;
+/// KeeperFX takes more gold than this for a mistake.
+const GOLD_MAX: i64 = 99_999_999;
 
 /// Everything that can be researched or built: the row on the screen, where its flags start, and
 /// each name with its number. The entrance, the dungeon heart, the hand and the slap are left out,

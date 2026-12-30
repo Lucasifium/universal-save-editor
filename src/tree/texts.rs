@@ -100,6 +100,9 @@ impl Backend for Texts {
     fn offers(&self, leaf: usize) -> bool {
         self.own(leaf).is_none() && self.inner.offers(leaf)
     }
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        self.own(leaf).is_none() && self.inner.no_known_limit(leaf)
+    }
     fn follows(&self, leaf: usize) -> bool {
         self.own(leaf).is_none() && self.inner.follows(leaf)
     }

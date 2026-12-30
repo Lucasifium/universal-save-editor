@@ -2,7 +2,7 @@
 //! each of the four chapters. A chapter that isn't open yet has -1.
 
 use super::super::bytes::{i32_at, le32};
-use super::super::fields::{unique, Builder, Checksum, Kind};
+use super::super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -14,8 +14,6 @@ const PLAYER: usize = 63;
 const NAME: usize = 15;
 const CHAPTERS: [&str; 4] = ["Chapter 1", "Chapter 2", "Chapter 3", "Chapter 4"];
 const CHOSEN: usize = 0x2EE;
-/// The highest in public saves.
-const MOST: i64 = 911_134;
 
 fn name(d: &[u8], i: usize) -> Option<String> {
     let raw = &d[PLAYERS + PLAYER * i..][..NAME];
@@ -45,8 +43,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for p in 0..8 {
         let who = unique(&mut seen, &name(d, p).ok_or(ODD)?);
         for (c, title) in CHAPTERS.into_iter().enumerate() {
-            let (at, now) = score(d, p, c);
-            b.ranged(&["Players", &who, title], at, Kind::I32, -1, MOST.max(now.into()));
+            let (at, _) = score(d, p, c);
+            b.ranged(&["Players", &who, title], at, Kind::I32, -1, OPEN);
         }
     }
     b.info(&["Save", tx("Player")], name(d, d[CHOSEN].into()).ok_or(ODD)?);
@@ -82,10 +80,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Players"]["Player 1"]["Chapter 2"], &doc.view["Save"]["Player"]), (&(-1).into(), &"Player 5".into()));
-        doc.set("/Players/Player 1/Chapter 2", MOST.into()).unwrap();
-        assert!(doc.set("/Players/Player 1/Chapter 2", (MOST + 1).into()).is_err());
+        doc.set("/Players/Player 1/Chapter 2", 1_234_567.into()).unwrap();
         assert!(doc.set("/Players/Player 1/Chapter 2", (-2).into()).is_err());
-        assert_eq!(score(&doc.to_bytes().unwrap(), 1, 1).1, MOST as i32);
+        assert_eq!(score(&doc.to_bytes().unwrap(), 1, 1).1, 1_234_567 as i32);
         assert!(!looks(&vec![0; LEN]));
     }
 

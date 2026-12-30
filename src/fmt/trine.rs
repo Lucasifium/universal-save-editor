@@ -2,6 +2,7 @@
 //! Survivor. A list with a value for each character has six places, the characters are 1 to 3.
 //! A list of levels has sixteen, from 0 on.
 
+use super::fields::OPEN;
 use super::text_values::{between, TextValues};
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -46,12 +47,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(when) = between(d, 0, "savegameTime \"", b'"') {
         t.show(&["Party", "Saved"], String::from_utf8_lossy(&d[when]).into_owned());
     }
-    // The highest in public saves.
-    t.whole(&["Party", "Experience"], number(d, "experience_shard_amount"), 0, 25);
+    t.whole(&["Party", "Experience"], number(d, "experience_shard_amount"), 0, OPEN);
     t.tick(&["Party", "Very hard difficulty unlocked"], number(d, "very_hard_difficulty_unlocked"));
     for (name, id) in EACH {
         for (n, at) in list(d, id).into_iter().enumerate().skip(1).take(3) {
-            t.show(&["Characters", &n.to_string(), name], String::from_utf8_lossy(&d[at]).into_owned());
+            t.whole(&["Characters", &n.to_string(), name], Some(at), i32::MIN.into(), OPEN);
         }
     }
     for (n, at) in list(d, "mission_unlocked").into_iter().enumerate().take(15) {
@@ -75,10 +75,11 @@ mod tests {
     fn values_change_in_their_own_place() {
         let mut doc = parse(SAVE.as_bytes()).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), SAVE.as_bytes());
-        assert_eq!(doc.view["Characters"]["3"]["Health"], "-7");
-        doc.set("/Party/Experience", 14.into()).unwrap();
+        assert_eq!(doc.view["Characters"]["3"]["Health"], -7);
+        doc.set("/Characters/3/Health", 200.into()).unwrap();
+        doc.set("/Party/Experience", 49.into()).unwrap();
         doc.set("/Levels/03/Unlocked", true.into()).unwrap();
-        let want = SAVE.replace("setValue 25", "setValue 14").replace("unlocked,1,1,0", "unlocked,1,1,1");
+        let want = SAVE.replace("-7", "200").replace("setValue 25", "setValue 49").replace("unlocked,1,1,0", "unlocked,1,1,1");
         assert_eq!(String::from_utf8(doc.to_bytes().unwrap()).unwrap(), want);
         crate::edit_fuzz::edits_hold("SAVE", SAVE.as_bytes(), 30);
     }

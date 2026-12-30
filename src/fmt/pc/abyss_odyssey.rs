@@ -4,7 +4,7 @@
 //! is known from the public patches for the PlayStation 3 game, whose profile is the same.
 
 use super::super::bytes::u32_be_at;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::tree::TreeDoc;
 use sha1::{Digest, Sha1};
@@ -45,11 +45,10 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let d = unpack(file).ok_or(ODD)?;
     let mut b = Builder::new(&d);
     b.big_endian = true;
-    // The limits are the highest values in public saves.
-    b.ranged(&["Player", "Money"], MONEY.0, Kind::U32, 0, 998_552_719);
+    b.ranged(&["Player", "Money"], MONEY.0, Kind::U32, 0, OPEN);
     for (name, xp, points) in FIGHTERS {
-        b.ranged(&["Characters", name, "Experience"], xp.0, Kind::U32, 0, 255_999_744);
-        b.ranged(&["Characters", name, "Skill points"], points.0, Kind::U32, 0, 993);
+        b.ranged(&["Characters", name, "Experience"], xp.0, Kind::U32, 0, OPEN);
+        b.ranged(&["Characters", name, "Skill points"], points.0, Kind::U32, 0, OPEN);
     }
     b.inside(file, pack);
     Ok(b.finish(KIND, Checksum::None))

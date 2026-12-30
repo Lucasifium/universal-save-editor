@@ -8,7 +8,7 @@
 //! multiplier follows from the saves, as the high half of that second word is always 0.
 
 use super::bytes::{le32, le32_or_0, put32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sums::crc16_arc;
 use crate::tree::TreeDoc;
 
@@ -27,20 +27,19 @@ const COUNT: usize = 0x10;
 const PLAYER: usize = 0x30D4;
 const MULTIPLIER: u32 = 0x5D58_8B65;
 
-/// Name, place, and the highest in public saves.
-const RECORDS: [(&str, usize, i64); 12] = [
-    ("Capture attempts", 0x7E0, 1092),
-    ("Pokémon captured", 0x7E8, 1270),
-    ("Times the styler broke", 0x7FC, 5),
-    ("Poké Assists used", 0x808, 206),
-    ("Conversations", 0x80C, 474),
-    ("Targets checked", 0x818, 619),
-    ("Times saved", 0x82C, 236),
-    ("Capture Arena high score", 0x830, 0),
-    ("Captures in the Capture Arena", 0x834, 0),
-    ("Marine Challenge high score", 0x838, 4200),
-    ("Captures in the Marine Challenge", 0x83C, 13),
-    ("Times Plusle or Minun helped", 0x8CC, 67),
+const RECORDS: [(&str, usize); 12] = [
+    ("Capture attempts", 0x7E0),
+    ("Pokémon captured", 0x7E8),
+    ("Times the styler broke", 0x7FC),
+    ("Poké Assists used", 0x808),
+    ("Conversations", 0x80C),
+    ("Targets checked", 0x818),
+    ("Times saved", 0x82C),
+    ("Capture Arena high score", 0x830),
+    ("Captures in the Capture Arena", 0x834),
+    ("Marine Challenge high score", 0x838),
+    ("Captures in the Marine Challenge", 0x83C),
+    ("Times Plusle or Minun helped", 0x8CC),
 ];
 
 /// Scrambles or unscrambles: doing it twice changes nothing.
@@ -80,7 +79,7 @@ fn player(d: &[u8]) -> Option<(usize, Vec<u8>)> {
 fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
     let mut out = file.to_vec();
     let Some((at, mut b)) = player(file) else { return vec![] };
-    for ((_, place, _), new) in RECORDS.iter().zip(new.chunks_exact(4)) {
+    for ((_, place), new) in RECORDS.iter().zip(new.chunks_exact(4)) {
         b[*place..place + 4].copy_from_slice(new);
     }
     let sum = crc16_arc(0, &b[HEAD..]);
@@ -96,11 +95,11 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (_, save) = player(d).ok_or("not a Pokémon Ranger save with a player in it")?;
-    let inner: Vec<u8> = RECORDS.iter().flat_map(|(_, at, _)| le32_or_0(&save, *at).to_le_bytes()).collect();
+    let inner: Vec<u8> = RECORDS.iter().flat_map(|(_, at)| le32_or_0(&save, *at).to_le_bytes()).collect();
     let mut b = Builder::new(&inner);
     b.inside(d, put);
-    for (i, (name, _, most)) in RECORDS.iter().enumerate() {
-        b.limited(&["Records", name], 4 * i, Kind::U32, 0, Some(*most).filter(|m| *m > 0));
+    for (i, (name, _)) in RECORDS.iter().enumerate() {
+        b.ranged(&["Records", name], 4 * i, Kind::U32, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
 }

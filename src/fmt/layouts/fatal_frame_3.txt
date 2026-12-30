@@ -1,6 +1,6 @@
 @file|0=Not found|1=Unread|2=Read
 General>Points|626c|u32|1..999999
-General>Playing time: hours|6274|u32|-
+General>Playing time: hours|6274|u32|0..*999999
 General>Playing time: minutes|6278|u32|0..59
 General>Playing time: seconds|627c|u32|0..59
 Items>Type-7 Film|0|u16|0..99

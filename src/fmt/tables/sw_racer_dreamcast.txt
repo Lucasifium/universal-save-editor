@@ -14,7 +14,7 @@
 @part5|0=Coolant Radiator|1=Stack-3 Radiator|2=Stack-6 Radiator|3=Rod Coolant Pump|4=Dual Coolant Pump|5=Turbo Coolant Pump
 @part6|0=Single Power Cell|1=Dual Power Cell|2=Quad Power Cell|3=Cluster Power Plug|4=Rotary Power Plug|5=Cluster 2 Power Plug
 Pilot>Name|0|t3|-
-Pilot>Truguts|18|u32|0..117335
+Pilot>Truguts|18|u32|0..*
 Pilot>Pit droids|20|u8|0..4
 Parts>Traction|21|u8|@part0
 Parts>Turning|22|u8|@part1

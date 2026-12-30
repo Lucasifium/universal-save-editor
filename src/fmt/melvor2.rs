@@ -5,7 +5,7 @@
 //! The layout follows the save format notes of aevv/melvor (MIT; see THIRD_PARTY_NOTICES.md). Values are written in
 //! place, and the save goes out as a Brotli stream of plain blocks, which any decoder reads.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::spaced;
 use crate::tree::TreeDoc;
 use std::io::Read;
@@ -192,13 +192,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.inside(d, pack);
     for (id, at) in &f.wallet {
         let path = ["Wallet", &own_name(id)];
-        // The most of each in public saves.
-        let most = match *id {
-            "MelvorBase:GoldPieces" => Some(250_000_000),
-            "MelvorBase:SlayerCoins" | "MelvorBase:PrayerPoints" => Some(500_000),
-            _ => None,
-        };
-        b.limited(&path, *at, Kind::I64, 0, most);
+        b.open(&path, *at, Kind::I64);
         match *id {
             "MelvorBase:GoldPieces" => b.mirror(&path, f.gold),
             "MelvorBase:SlayerCoins" => b.mirror(&path, f.slayer),
@@ -206,12 +200,12 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     for (id, at) in &f.skills {
-        b.ranged(&["Skill experience", &own_name(id)], *at, Kind::F64Int, 0, 13_034_428);
+        b.ranged(&["Skill experience", &own_name(id)], *at, Kind::F64Int, 0, OPEN);
     }
     let mut names = vec![];
     for (id, at) in &f.items {
         let name = super::fields::unique(&mut names, &own_name(id));
-        b.shown(&["Bank", &name], *at, Kind::I32);
+        b.ranged(&["Bank", &name], *at, Kind::I32, 1, OPEN);
     }
     Some(b.finish(KIND, Checksum::Custom(total_level)))
 }

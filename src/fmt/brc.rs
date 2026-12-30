@@ -3,7 +3,7 @@
 //! The layout is the one in NotNite/brc-save-editor (MIT).
 
 use super::bytes::ReadBytes;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::TreeDoc;
 
 pub const KIND: &str = "Bomb Rush Cyberfunk save";
@@ -141,7 +141,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (stage, at) in &p.stages {
         let Some((_, shown)) = STAGES.iter().find(|(k, _)| k == stage) else { continue };
         let name = unique(&mut seen, shown);
-        b.ranged(&["Reputation", &name, "Reputation"], *at, Kind::I32, 0, 368);
+        b.ranged(&["Reputation", &name, "Reputation"], *at, Kind::I32, 0, OPEN);
     }
     for (i, name) in LOCKS.iter().enumerate() {
         b.tick(&["Locks", name, "Locked"], p.locks + i, Kind::U8, 0);

@@ -3,11 +3,11 @@ Avatar>Dexterity|20|u8|1..30
 Avatar>Intelligence|21|u8|1..30
 Avatar>Level|3e|u8|-
 Avatar>Experience|4f|i32/10|-
-Avatar>Skill points|53|u8|0..2
-Health>Vitality|36|u8|-
-Health>Max vitality|37|u8|-
-Health>Mana|38|u8|-
-Health>Max mana|39|u8|-
+Avatar>Skill points|53|u8|0..*
+Health>Vitality|36|u8|1..*
+Health>Max vitality|37|u8|1..*
+Health>Mana|38|u8|0..*
+Health>Max mana|39|u8|0..*
 Skills>Attack|22|u8|0..30
 Skills>Defence|23|u8|0..30
 Skills>Unarmed|24|u8|0..30

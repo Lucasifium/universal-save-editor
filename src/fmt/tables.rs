@@ -88,8 +88,8 @@
 //! apart: the id at 0 is named by the list `items` and the count at 2 can be 1 to 99. An entry
 //! with no name in the list or no count is left out. With `#` for a list, items are named after
 //! their id. A last `|1` says that the counts are 1 byte apart when they are in a list of their own.
-//! Limits come from a published source. Money and plain counters without one go up to the highest amount in a public
-//! save, and anything else is `-`: shown, but not changed.
+//! Limits come from a published source. Without one the upper limit is `*`, or `*9999` when a higher number
+//! would fail the checks above. `-` is shown, but not changed.
 
 use std::borrow::Cow;
 use std::collections::HashMap;

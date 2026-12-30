@@ -5,235 +5,235 @@
 !is|2710|1388
 !is|271c|1389
 !is|2728|138a
-Skills>Fire|26cc|u32|0..14655
-Skills>Water|26d0|u32|0..16965
-Skills>Earth|26d4|u32|0..14023
-Skills>Wood|26d8|u32|0..44004
-Skills>Neutral|26dc|u32|0..9780
-Skills>Mech|26e0|u32|0..7830
-Cards>Skeleton|271e|u16|-
-Cards>Ghost Armor|272a|u16|-
-Cards>Red Dragon|2736|u16|-
-Cards>Golden Goose|2742|u16|-
-Cards>Lizardman|274e|u16|-
-Cards>Valkyrie|275a|u16|-
-Cards>Thanatos|2766|u16|-
-Cards>Cerberus|2772|u16|-
-Cards>Phoenix|277e|u16|-
-Cards>Mandragora|278a|u16|-
-Cards>Red Lizard|2796|u16|-
-Cards>Unicorn|27a2|u16|-
-Cards>Hobgoblin|27ae|u16|-
-Cards>Centaur|27ba|u16|-
-Cards>Sand Golem|27c6|u16|-
-Cards>Jack-O-Lantern|27d2|u16|-
-Cards>Devil Plant|27de|u16|-
-Cards>Man Trap|27ea|u16|-
-Cards>Ashura|27f6|u16|-
-Cards>Sand Worm|2802|u16|-
-Cards>Mummy|280e|u16|-
-Cards>Cockatrice|281a|u16|-
-Cards>Sasquatch|2826|u16|-
-Cards>Wraith|2832|u16|-
-Cards>Orc|283e|u16|-
-Cards>Barometz|284a|u16|-
-Cards>Fairy|2856|u16|-
-Cards>Mind Flayer|2862|u16|-
-Cards>Succubus|286e|u16|-
-Cards>Incubus|287a|u16|-
-Cards>Catoblepas|2886|u16|-
-Cards>Kraken|2892|u16|-
-Cards>Water Reaper|289e|u16|-
-Cards>Fenril|28aa|u16|-
-Cards>Lich|28b6|u16|-
-Cards>Carbuncle|28c2|u16|-
-Cards>Chameleus|28ce|u16|-
-Cards>Flayer Spawn|28da|u16|-
-Cards>Elephant King|28e6|u16|-
-Cards>Zombie Dragon|28f2|u16|-
-Cards>Fire Golem|28fe|u16|-
-Cards>Running Bird|290a|u16|-
-Cards>Giant Crab|2916|u16|-
-Cards>Banshee|2922|u16|-
-Cards>Land Shark|292e|u16|-
-Cards>Berserker|293a|u16|-
-Cards>Flying Ray|2946|u16|-
-Cards>Demon Hound|2952|u16|-
-Cards>Behemoth|295e|u16|-
-Cards>Mole Monster|296a|u16|-
-Cards>Maelstrom|2976|u16|-
-Cards>Garuda|2982|u16|-
-Cards>Lycanthrope|298e|u16|-
-Cards>Sand Beetle|299a|u16|-
-Cards>Necromancer|29a6|u16|-
-Cards>Great Turtle|29b2|u16|-
-Cards>Gold Butterfly|29be|u16|-
-Cards>Ghoul|29ca|u16|-
-Cards>Treant|29d6|u16|-
-Cards>Nueh|29e2|u16|-
-Cards>Sea Monk|29ee|u16|-
-Cards>Crystal Rose|29fa|u16|-
-Cards>Dark Raven|2a06|u16|-
-Cards>Black Dragon|2a12|u16|-
-Cards>Wizard|2a1e|u16|-
-Cards>Dragonoid|2a2a|u16|-
-Cards>Dryad|2a36|u16|-
-Cards>Birdman|2a42|u16|-
-Cards>Will o' Wisp|2a4e|u16|-
-Cards>Archer Tree|2a5a|u16|-
-Cards>Stone Head|2a66|u16|-
-Cards>Blood Bush|2a72|u16|-
-Cards>Efreet|2a7e|u16|-
-Cards>Dragon Knight|2a8a|u16|-
-Cards>Demon Fox|2a96|u16|-
-Cards>Juggernaut|2aa2|u16|-
-Cards>Fire Gargoyle|2aae|u16|-
-Cards>Great Demon|2aba|u16|-
-Cards>Evil Eye|2ac6|u16|-
-Cards>Blue Dragon|2ad2|u16|-
-Cards>Gnome|2ade|u16|-
-Cards>Tiger Mage|2aea|u16|-
-Cards>Hydra|2af6|u16|-
-Cards>Siren|2b02|u16|-
-Cards>Chimera|2b0e|u16|-
-Cards>Rheebus|2b1a|u16|-
-Cards>Scythe Beast|2b26|u16|-
-Cards>Kitty Trap|2b32|u16|-
-Cards>Night Mare|2b3e|u16|-
-Cards>Golden Phoenix|2b4a|u16|-
-Cards>White Tiger|2b56|u16|-
-Cards>Venus Spider|2b62|u16|-
-Cards>Vampire|2b6e|u16|-
-Cards>Sphinx|2b7a|u16|-
-Cards>Puppet Master|2b86|u16|-
-Cards>Plague Rat|2b92|u16|-
-Cards>Undine|2b9e|u16|-
-Cards>Whip Worm|2baa|u16|-
-Cards>Trickster|2bb6|u16|-
-Cards>Caterpoker|2bc2|u16|-
-Cards>Beelzebub|2bce|u16|-
-Cards>Ice Golem|2bda|u16|-
-Cards>King Mandragora|2be6|u16|-
-Cards>Basilisk|2bf2|u16|-
-Cards>Larval Fly|2bfe|u16|-
-Cards>Mermaid|2c0a|u16|-
-Cards>Demon Skeleton|2c16|u16|-
-Cards>Vampire Bush|2c22|u16|-
-Cards>Elephant|2c2e|u16|-
-Cards>Goblin Lord|2c3a|u16|-
-Cards>Cyclops|2c46|u16|-
-Cards>Steel Skeleton|2c52|u16|-
-Cards>Chaos Knight|2c5e|u16|-
-Cards>Decoy Pillar|2c6a|u16|-
-Cards>Doppelganger|2c76|u16|-
-Cards>Salamander|2c82|u16|-
-Cards>Venom Lizard|2c8e|u16|-
-Cards>God of Destruction|2c9a|u16|-
-Cards>Earth Elemental|2ca6|u16|-
-Cards>Water Elemental|2cb2|u16|-
-Cards>Fire Elemental|2cbe|u16|-
-Cards>Wood Elemental|2cca|u16|-
-Cards>Fafnir|2cd6|u16|-
-Cards>Baby Dragon|2ce2|u16|-
-Cards>Elf|2cee|u16|-
-Cards>Elf Lord|2cfa|u16|-
-Cards>Beaker|2d06|u16|-
-Cards>Yowie|2d12|u16|-
-Cards>Hell Hound|2d1e|u16|-
-Cards>Lamassu|2d2a|u16|-
-Cards>Wyvern|2d36|u16|-
-Cards>Rabandos|2d42|u16|-
-Cards>Baba Yaga|2d4e|u16|-
-Cards>Berserk Master|2d5a|u16|-
-Cards>Acid Cloud|2d66|u16|-
-Cards>Pixie|2d72|u16|-
-Cards>Dao|2d7e|u16|-
-Cards>Manticore|2d8a|u16|-
-Cards>Jade Giant|2d96|u16|-
-Cards>Dark Elf|2da2|u16|-
-Cards>Gorgon|2dae|u16|-
-Cards>Marid|2dba|u16|-
-Cards>Emperor|2dc6|u16|-
-Cards>Death|2dd2|u16|-
-Cards>Devata|2dde|u16|-
-Cards>Brine Dragon|2dea|u16|-
-Cards>March Hare|2df6|u16|-
-Cards>Ryuhi|2e02|u16|-
-Cards>Pazuzu|2e0e|u16|-
-Cards>Napalm Beast|2e1a|u16|-
-Cards>Green Dragon|2e26|u16|-
-Cards>Blue Mold|2e32|u16|-
-Cards>Daidarapochi|2e3e|u16|-
-Cards>Demon Swordsman|2e4a|u16|-
-Cards>Amber Dragon|2e56|u16|-
-Cards>Porcupig|2e62|u16|-
-Cards>Golden Porcupig|2e6e|u16|-
-Cards>Vouivre|2e7a|u16|-
-Cards>Psycho Dice|2e86|u16|-
-Cards>Dark Treant|2e92|u16|-
-Cards>Phooka|2e9e|u16|-
-Cards>Gemini|2eaa|u16|-
-Cards>Coal Treant|2eb6|u16|-
-Cards>Matador|2ec2|u16|-
-Cards>Sleeping Giant|2ece|u16|-
-Cards>Fireworks|2eda|u16|-
-Cards>Storm Hagan|2ee6|u16|-
-Cards>Rock Hagan|2ef2|u16|-
-Cards>Bum Hagan|2efe|u16|-
-Cards>Global Bust|2f0a|u16|-
-Cards>Gravity Pillar|2f16|u16|-
-Cards>Talos|2f22|u16|-
-Cards>Charadrius|2f2e|u16|-
-Cards>Crystal Magic|2f3a|u16|-
-Cards>Leprechaun|2f46|u16|-
-Cards>Tumble Chick|2f52|u16|-
-Cards>Mad Reverser|2f5e|u16|-
-Cards>Myconid|2f6a|u16|-
-Cards>Sleipnir|2f76|u16|-
-Cards>Spartoi|2f82|u16|-
-Cards>Lucky Lion|2f8e|u16|-
-Cards>Vodianoi|2f9a|u16|-
-Cards>Uroboros|2fa6|u16|-
-Cards>Demon Lord|2fbe|u16|-
-Cards>Yin Yang|2fe2|u16|-
-Cards>Boom Monkey|2fee|u16|-
-Cards>Rubber Froggy|2ffa|u16|-
-Cards>Popgun Charlie|3006|u16|-
-Cards>Ice Skeleton|3012|u16|-
-Cards>Raflesia|301e|u16|-
-Cards>Sprite|3036|u16|-
-Cards>Acid Dragon|3042|u16|-
-Cards>Dark Sprite|304e|u16|-
-Cards>Super Pumper|305a|u16|-
-Cards>Undead Knight|3066|u16|-
-Cards>Panther Mage|3072|u16|-
-Cards>Sekmet|307e|u16|-
-Cards>Gargoyle|308a|u16|-
-Cards>Pegasus|30a2|u16|-
-Cards>Octobush|30ae|u16|-
-Cards>Mandra Dancer|30ba|u16|-
-Cards>Horus|30c6|u16|-
-Cards>Chariobot|30de|u16|-
-Cards>Phantom Ship|30ea|u16|-
-Cards>Witchlette|30f6|u16|-
-Cards>Apsaras|3102|u16|-
-Cards>CircaSaurus|310e|u16|-
-Cards>Anarchy Owl|311a|u16|-
-Cards>Stone Golem|3126|u16|-
-Cards>Fire Moray|3132|u16|-
-Cards>Water Moray|313e|u16|-
-Cards>Earth Moray|314a|u16|-
-Cards>Gizmolizer|3156|u16|-
-Cards>UberBomberBot|316e|u16|-
-Cards>Aggressor GL2|317a|u16|-
-Cards>SuperScrubber|3186|u16|-
-Cards>MechaPult|3192|u16|-
-Cards>Aggressor DX5|319e|u16|-
-Cards>MechLance 5L|31aa|u16|-
-Cards>Claws-R-Us|31b6|u16|-
-Cards>TriBlaster|31c2|u16|-
-Cards>LazerBug 39K|31ce|u16|-
-Cards>AstroBot|31da|u16|-
-Cards>AcidBot|31e6|u16|-
-Cards>Sacred Umpire|31f2|u16|-
-Cards>Capture Card|3516|u16|-
+Skills>Fire|26cc|u32|0..*
+Skills>Water|26d0|u32|0..*
+Skills>Earth|26d4|u32|0..*
+Skills>Wood|26d8|u32|0..*
+Skills>Neutral|26dc|u32|0..*
+Skills>Mech|26e0|u32|0..*
+Cards>Skeleton|271e|u16|0..*
+Cards>Ghost Armor|272a|u16|0..*
+Cards>Red Dragon|2736|u16|0..*
+Cards>Golden Goose|2742|u16|0..*
+Cards>Lizardman|274e|u16|0..*
+Cards>Valkyrie|275a|u16|0..*
+Cards>Thanatos|2766|u16|0..*
+Cards>Cerberus|2772|u16|0..*
+Cards>Phoenix|277e|u16|0..*
+Cards>Mandragora|278a|u16|0..*
+Cards>Red Lizard|2796|u16|0..*
+Cards>Unicorn|27a2|u16|0..*
+Cards>Hobgoblin|27ae|u16|0..*
+Cards>Centaur|27ba|u16|0..*
+Cards>Sand Golem|27c6|u16|0..*
+Cards>Jack-O-Lantern|27d2|u16|0..*
+Cards>Devil Plant|27de|u16|0..*
+Cards>Man Trap|27ea|u16|0..*
+Cards>Ashura|27f6|u16|0..*
+Cards>Sand Worm|2802|u16|0..*
+Cards>Mummy|280e|u16|0..*
+Cards>Cockatrice|281a|u16|0..*
+Cards>Sasquatch|2826|u16|0..*
+Cards>Wraith|2832|u16|0..*
+Cards>Orc|283e|u16|0..*
+Cards>Barometz|284a|u16|0..*
+Cards>Fairy|2856|u16|0..*
+Cards>Mind Flayer|2862|u16|0..*
+Cards>Succubus|286e|u16|0..*
+Cards>Incubus|287a|u16|0..*
+Cards>Catoblepas|2886|u16|0..*
+Cards>Kraken|2892|u16|0..*
+Cards>Water Reaper|289e|u16|0..*
+Cards>Fenril|28aa|u16|0..*
+Cards>Lich|28b6|u16|0..*
+Cards>Carbuncle|28c2|u16|0..*
+Cards>Chameleus|28ce|u16|0..*
+Cards>Flayer Spawn|28da|u16|0..*
+Cards>Elephant King|28e6|u16|0..*
+Cards>Zombie Dragon|28f2|u16|0..*
+Cards>Fire Golem|28fe|u16|0..*
+Cards>Running Bird|290a|u16|0..*
+Cards>Giant Crab|2916|u16|0..*
+Cards>Banshee|2922|u16|0..*
+Cards>Land Shark|292e|u16|0..*
+Cards>Berserker|293a|u16|0..*
+Cards>Flying Ray|2946|u16|0..*
+Cards>Demon Hound|2952|u16|0..*
+Cards>Behemoth|295e|u16|0..*
+Cards>Mole Monster|296a|u16|0..*
+Cards>Maelstrom|2976|u16|0..*
+Cards>Garuda|2982|u16|0..*
+Cards>Lycanthrope|298e|u16|0..*
+Cards>Sand Beetle|299a|u16|0..*
+Cards>Necromancer|29a6|u16|0..*
+Cards>Great Turtle|29b2|u16|0..*
+Cards>Gold Butterfly|29be|u16|0..*
+Cards>Ghoul|29ca|u16|0..*
+Cards>Treant|29d6|u16|0..*
+Cards>Nueh|29e2|u16|0..*
+Cards>Sea Monk|29ee|u16|0..*
+Cards>Crystal Rose|29fa|u16|0..*
+Cards>Dark Raven|2a06|u16|0..*
+Cards>Black Dragon|2a12|u16|0..*
+Cards>Wizard|2a1e|u16|0..*
+Cards>Dragonoid|2a2a|u16|0..*
+Cards>Dryad|2a36|u16|0..*
+Cards>Birdman|2a42|u16|0..*
+Cards>Will o' Wisp|2a4e|u16|0..*
+Cards>Archer Tree|2a5a|u16|0..*
+Cards>Stone Head|2a66|u16|0..*
+Cards>Blood Bush|2a72|u16|0..*
+Cards>Efreet|2a7e|u16|0..*
+Cards>Dragon Knight|2a8a|u16|0..*
+Cards>Demon Fox|2a96|u16|0..*
+Cards>Juggernaut|2aa2|u16|0..*
+Cards>Fire Gargoyle|2aae|u16|0..*
+Cards>Great Demon|2aba|u16|0..*
+Cards>Evil Eye|2ac6|u16|0..*
+Cards>Blue Dragon|2ad2|u16|0..*
+Cards>Gnome|2ade|u16|0..*
+Cards>Tiger Mage|2aea|u16|0..*
+Cards>Hydra|2af6|u16|0..*
+Cards>Siren|2b02|u16|0..*
+Cards>Chimera|2b0e|u16|0..*
+Cards>Rheebus|2b1a|u16|0..*
+Cards>Scythe Beast|2b26|u16|0..*
+Cards>Kitty Trap|2b32|u16|0..*
+Cards>Night Mare|2b3e|u16|0..*
+Cards>Golden Phoenix|2b4a|u16|0..*
+Cards>White Tiger|2b56|u16|0..*
+Cards>Venus Spider|2b62|u16|0..*
+Cards>Vampire|2b6e|u16|0..*
+Cards>Sphinx|2b7a|u16|0..*
+Cards>Puppet Master|2b86|u16|0..*
+Cards>Plague Rat|2b92|u16|0..*
+Cards>Undine|2b9e|u16|0..*
+Cards>Whip Worm|2baa|u16|0..*
+Cards>Trickster|2bb6|u16|0..*
+Cards>Caterpoker|2bc2|u16|0..*
+Cards>Beelzebub|2bce|u16|0..*
+Cards>Ice Golem|2bda|u16|0..*
+Cards>King Mandragora|2be6|u16|0..*
+Cards>Basilisk|2bf2|u16|0..*
+Cards>Larval Fly|2bfe|u16|0..*
+Cards>Mermaid|2c0a|u16|0..*
+Cards>Demon Skeleton|2c16|u16|0..*
+Cards>Vampire Bush|2c22|u16|0..*
+Cards>Elephant|2c2e|u16|0..*
+Cards>Goblin Lord|2c3a|u16|0..*
+Cards>Cyclops|2c46|u16|0..*
+Cards>Steel Skeleton|2c52|u16|0..*
+Cards>Chaos Knight|2c5e|u16|0..*
+Cards>Decoy Pillar|2c6a|u16|0..*
+Cards>Doppelganger|2c76|u16|0..*
+Cards>Salamander|2c82|u16|0..*
+Cards>Venom Lizard|2c8e|u16|0..*
+Cards>God of Destruction|2c9a|u16|0..*
+Cards>Earth Elemental|2ca6|u16|0..*
+Cards>Water Elemental|2cb2|u16|0..*
+Cards>Fire Elemental|2cbe|u16|0..*
+Cards>Wood Elemental|2cca|u16|0..*
+Cards>Fafnir|2cd6|u16|0..*
+Cards>Baby Dragon|2ce2|u16|0..*
+Cards>Elf|2cee|u16|0..*
+Cards>Elf Lord|2cfa|u16|0..*
+Cards>Beaker|2d06|u16|0..*
+Cards>Yowie|2d12|u16|0..*
+Cards>Hell Hound|2d1e|u16|0..*
+Cards>Lamassu|2d2a|u16|0..*
+Cards>Wyvern|2d36|u16|0..*
+Cards>Rabandos|2d42|u16|0..*
+Cards>Baba Yaga|2d4e|u16|0..*
+Cards>Berserk Master|2d5a|u16|0..*
+Cards>Acid Cloud|2d66|u16|0..*
+Cards>Pixie|2d72|u16|0..*
+Cards>Dao|2d7e|u16|0..*
+Cards>Manticore|2d8a|u16|0..*
+Cards>Jade Giant|2d96|u16|0..*
+Cards>Dark Elf|2da2|u16|0..*
+Cards>Gorgon|2dae|u16|0..*
+Cards>Marid|2dba|u16|0..*
+Cards>Emperor|2dc6|u16|0..*
+Cards>Death|2dd2|u16|0..*
+Cards>Devata|2dde|u16|0..*
+Cards>Brine Dragon|2dea|u16|0..*
+Cards>March Hare|2df6|u16|0..*
+Cards>Ryuhi|2e02|u16|0..*
+Cards>Pazuzu|2e0e|u16|0..*
+Cards>Napalm Beast|2e1a|u16|0..*
+Cards>Green Dragon|2e26|u16|0..*
+Cards>Blue Mold|2e32|u16|0..*
+Cards>Daidarapochi|2e3e|u16|0..*
+Cards>Demon Swordsman|2e4a|u16|0..*
+Cards>Amber Dragon|2e56|u16|0..*
+Cards>Porcupig|2e62|u16|0..*
+Cards>Golden Porcupig|2e6e|u16|0..*
+Cards>Vouivre|2e7a|u16|0..*
+Cards>Psycho Dice|2e86|u16|0..*
+Cards>Dark Treant|2e92|u16|0..*
+Cards>Phooka|2e9e|u16|0..*
+Cards>Gemini|2eaa|u16|0..*
+Cards>Coal Treant|2eb6|u16|0..*
+Cards>Matador|2ec2|u16|0..*
+Cards>Sleeping Giant|2ece|u16|0..*
+Cards>Fireworks|2eda|u16|0..*
+Cards>Storm Hagan|2ee6|u16|0..*
+Cards>Rock Hagan|2ef2|u16|0..*
+Cards>Bum Hagan|2efe|u16|0..*
+Cards>Global Bust|2f0a|u16|0..*
+Cards>Gravity Pillar|2f16|u16|0..*
+Cards>Talos|2f22|u16|0..*
+Cards>Charadrius|2f2e|u16|0..*
+Cards>Crystal Magic|2f3a|u16|0..*
+Cards>Leprechaun|2f46|u16|0..*
+Cards>Tumble Chick|2f52|u16|0..*
+Cards>Mad Reverser|2f5e|u16|0..*
+Cards>Myconid|2f6a|u16|0..*
+Cards>Sleipnir|2f76|u16|0..*
+Cards>Spartoi|2f82|u16|0..*
+Cards>Lucky Lion|2f8e|u16|0..*
+Cards>Vodianoi|2f9a|u16|0..*
+Cards>Uroboros|2fa6|u16|0..*
+Cards>Demon Lord|2fbe|u16|0..*
+Cards>Yin Yang|2fe2|u16|0..*
+Cards>Boom Monkey|2fee|u16|0..*
+Cards>Rubber Froggy|2ffa|u16|0..*
+Cards>Popgun Charlie|3006|u16|0..*
+Cards>Ice Skeleton|3012|u16|0..*
+Cards>Raflesia|301e|u16|0..*
+Cards>Sprite|3036|u16|0..*
+Cards>Acid Dragon|3042|u16|0..*
+Cards>Dark Sprite|304e|u16|0..*
+Cards>Super Pumper|305a|u16|0..*
+Cards>Undead Knight|3066|u16|0..*
+Cards>Panther Mage|3072|u16|0..*
+Cards>Sekmet|307e|u16|0..*
+Cards>Gargoyle|308a|u16|0..*
+Cards>Pegasus|30a2|u16|0..*
+Cards>Octobush|30ae|u16|0..*
+Cards>Mandra Dancer|30ba|u16|0..*
+Cards>Horus|30c6|u16|0..*
+Cards>Chariobot|30de|u16|0..*
+Cards>Phantom Ship|30ea|u16|0..*
+Cards>Witchlette|30f6|u16|0..*
+Cards>Apsaras|3102|u16|0..*
+Cards>CircaSaurus|310e|u16|0..*
+Cards>Anarchy Owl|311a|u16|0..*
+Cards>Stone Golem|3126|u16|0..*
+Cards>Fire Moray|3132|u16|0..*
+Cards>Water Moray|313e|u16|0..*
+Cards>Earth Moray|314a|u16|0..*
+Cards>Gizmolizer|3156|u16|0..*
+Cards>UberBomberBot|316e|u16|0..*
+Cards>Aggressor GL2|317a|u16|0..*
+Cards>SuperScrubber|3186|u16|0..*
+Cards>MechaPult|3192|u16|0..*
+Cards>Aggressor DX5|319e|u16|0..*
+Cards>MechLance 5L|31aa|u16|0..*
+Cards>Claws-R-Us|31b6|u16|0..*
+Cards>TriBlaster|31c2|u16|0..*
+Cards>LazerBug 39K|31ce|u16|0..*
+Cards>AstroBot|31da|u16|0..*
+Cards>AcidBot|31e6|u16|0..*
+Cards>Sacred Umpire|31f2|u16|0..*
+Cards>Capture Card|3516|u16|0..*

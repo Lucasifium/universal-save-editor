@@ -2,7 +2,7 @@
 //! players, the map and 36 heroes. No checksum.
 
 use super::super::bytes::{le16, le32};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -21,8 +21,6 @@ const HERO_COUNT: usize = 36;
 const SKILLS: [&str; 4] = ["Attack", "Defense", "Spell power", "Knowledge"];
 /// The game counts in 32 bits, but its boxes show no more than six digits.
 const MOST_RESOURCES: i64 = 999_999;
-/// The highest in public saves.
-const MOST_EXPERIENCE: i64 = 16_880;
 
 fn text(d: &[u8], at: usize, n: usize) -> Option<&str> {
     let t = d.get(at..at + n)?.split(|b| *b == 0).next()?;
@@ -58,14 +56,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let (Some(owner), Some(name)) = (who.get(usize::from(d[at + 1])), text(d, at + 2, 17)) else { continue };
         b.info(&["Heroes", name, "Owner"], owner.as_str());
         b.info(&["Heroes", name, tx("Level")], le16(d, at + 0x2E));
-        b.ranged(&["Heroes", name, tx("Experience")], at + 0x29, Kind::U32, 0, MOST_EXPERIENCE.max(le32(d, at + 0x29).into()));
+        b.ranged(&["Heroes", name, tx("Experience")], at + 0x29, Kind::U32, 0, OPEN);
         for (s, skill) in SKILLS.iter().enumerate() {
-            b.shown(&["Heroes", name, skill], at + 0x30 + s, Kind::U8);
+            b.open(&["Heroes", name, skill], at + 0x30 + s, Kind::U8);
         }
         // Five places for troops: the kinds, then how many of each.
         for t in 0..5 {
             if d[at + 0x57 + t] != 0xFF {
-                b.shown(&["Armies", name, &format!("Troop {}", t + 1)], at + 0x5C + 2 * t, Kind::U16);
+                b.ranged(&["Armies", name, &format!("Troop {}", t + 1)], at + 0x5C + 2 * t, Kind::U16, 1, OPEN);
             }
         }
     }
@@ -102,7 +100,10 @@ mod tests {
         assert_eq!(doc.view["Players"]["Player 2"]["Gold"], 7500);
         assert_eq!(doc.view["Heroes"].as_object().unwrap().len(), 1);
         doc.set("/Players/Player 1/Gold", 90_000.into()).unwrap();
+        doc.set("/Armies/Hero 1/Troop 1", 300.into()).unwrap();
         d[PLAYERS + STOCK + 24..PLAYERS + STOCK + 28].copy_from_slice(&90_000u32.to_le_bytes());
+        let troop = HEROES + HERO + 0x5C;
+        d[troop..troop + 2].copy_from_slice(&300u16.to_le_bytes());
         assert_eq!(doc.to_bytes().unwrap(), d);
         d.pop();
         assert!(!looks(&d));

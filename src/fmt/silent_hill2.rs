@@ -71,7 +71,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let Some(name) = item.iter().find(|t| t.name == "ItemRowName").and_then(|t| text(&raw, t.at)) else { continue };
         let Some(at) = item.iter().find(|t| t.name == "Quantity").and_then(|t| t.whole()) else { continue };
         if let Some((_, shown)) = SUPPLIES.iter().find(|s| s.0 == name.0) {
-            b.shown(&["Supplies", shown], at, Kind::I32);
+            b.open(&["Supplies", shown], at, Kind::I32);
         }
     }
     // A map of names to numbers: how many entries go, how many stay, then the entries.
@@ -143,9 +143,10 @@ mod tests {
         assert_eq!(t.to_bytes().unwrap(), d);
         assert_eq!(t.view.pointer("/Supplies/Health drinks").unwrap(), 5);
         assert_eq!(t.view.pointer("/Loaded/Pistol").unwrap(), 7);
+        t.set("/Supplies/Handgun ammo", 200.into()).unwrap();
         t.set("/James/Health", 100.into()).unwrap();
         let again = parse(&t.to_bytes().unwrap()).unwrap();
-        assert!(!t.editable.contains_key("/Supplies/Handgun ammo"));
+        assert_eq!(again.view.pointer("/Supplies/Handgun ammo").unwrap(), 200);
         assert_eq!(again.view.pointer("/James/Health").unwrap().as_f64(), Some(100.0));
         assert!(again.view.pointer("/Supplies/PhotoOfMary").is_none());
         assert!(parse(&d[..d.len() - 1]).is_none());

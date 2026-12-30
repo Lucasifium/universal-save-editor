@@ -2,7 +2,7 @@
 //! property lists without the header a save usually starts with.
 
 use super::super::bytes::u32_at;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::super::find_bytes;
 use super::super::ue_tags::text;
 use super::ODD;
@@ -50,16 +50,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let (at, now) = whole(d, name)?;
             b.ranged(&["Admin", label], at, Kind::I32, 0, most.max(now))
         };
-        // The highest in public saves, as for the requisition below.
-        add("SkillPoin", tx("Skill points"), 13).ok_or(ODD)?;
-        add("AdminEXP", tx("Experience"), 35_535).ok_or(ODD)?;
+        add("SkillPoin", tx("Skill points"), OPEN).ok_or(ODD)?;
+        add("AdminEXP", tx("Experience"), OPEN).ok_or(ODD)?;
         b.info(&["Admin", tx("Level")], whole(d, "AdminLevel").ok_or(ODD)?.1);
         return Ok(b.finish(ADMIN, Checksum::None));
     }
-    let (at, now) = whole(d, "Requisition").ok_or(ODD)?;
-    b.ranged(&["Kill team", tx("Requisition")], at, Kind::I32, 0, 10_000_020.max(now));
+    let (at, _) = whole(d, "Requisition").ok_or(ODD)?;
+    b.ranged(&["Kill team", tx("Requisition")], at, Kind::I32, 0, OPEN);
     if let Some((at, _)) = whole(d, "NumUnopenedPacks") {
-        b.shown(&["Kill team", tx("Unopened packs")], at, Kind::I32);
+        b.open(&["Kill team", tx("Unopened packs")], at, Kind::I32);
     }
     let start = b"\x09\0\0\0UnitName\0\x0c\0\0\0StrProperty\0";
     let mut from = 0;
@@ -111,7 +110,6 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Marines"]["01. Titus"]["Level"], &doc.view["Marines"]["01. Titus"]["Experience"]), (&7.into(), &1_200.into()));
         doc.set("/Kill team/Requisition", 9_000.into()).unwrap();
-        assert!(!doc.editable.contains_key("/Kill team/Unopened packs"));
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Kill team"]["Requisition"], 9_000);
     }
 
@@ -119,8 +117,8 @@ mod tests {
     fn admin_points() {
         let d = [b"\x0e\0\0\0BP_Savegame_C\0".to_vec(), number("SkillPoin", 0, 13), number("AdminLevel", 0, 14), number("AdminEXP", 0, 35_535)].concat();
         let mut doc = parse(&d).unwrap();
-        doc.set("/Admin/Skill points", 9.into()).unwrap();
-        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Admin"]["Skill points"], 9);
+        doc.set("/Admin/Skill points", 99.into()).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Admin"]["Skill points"], 99);
     }
 
     #[test]

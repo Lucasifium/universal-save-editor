@@ -6,88 +6,88 @@ Player>HP|3dfc|u16|1..999
 Player>Max HP|3dfa|u16|1..999
 Player>MP|3e00|u16|0..999
 Player>Max MP|3dfe|u16|0..999
-Weapons>Dagger|3d1a|u8|-
-Weapons>Short Sword|3d1b|u8|-
-Weapons>Knight Sword|3d1c|u8|-
-Weapons>Morning Star|3d1d|u8|-
-Weapons>Battle Hammer|3d1e|u8|-
-Weapons>Bastard Sword|3d1f|u8|-
-Weapons>Crescent Axe|3d20|u8|-
-Weapons>Flame Sword|3d23|u8|-
-Weapons>Shiden|3d24|u8|-
-Weapons>Spider|3d25|u8|-
-Weapons>Ice Blade|3d26|u8|-
-Weapons>Seath's Sword|3d27|u8|-
-Weapons>Moonlight Sword|3d28|u8|-
-Weapons>Dark Slayer|3d29|u8|-
-Weapons>Bow|3d2a|u8|-
-Weapons>Arbalest|3d2b|u8|-
-Armor>Iron Mask|3d2f|u8|-
-Armor>Knight Helm|3d30|u8|-
-Armor>Great Helm|3d31|u8|-
-Armor>Blood Crown|3d32|u8|-
-Armor>Lightning Helm|3d33|u8|-
-Armor>Seath's Helm|3d34|u8|-
-Armor>Breast Plate|3d36|u8|-
-Armor>Knight Plate|3d37|u8|-
-Armor>Ice Armor|3d38|u8|-
-Armor>Dark Armor|3d39|u8|-
-Armor>Seath's Armor|3d3a|u8|-
-Armor>Leather Shield|3d3c|u8|-
-Armor>Large Shield|3d3d|u8|-
-Armor>Moon Guard|3d3e|u8|-
-Armor>Crystal Guard|3d3f|u8|-
-Armor>Skull Shield|3d40|u8|-
-Armor>Seath's Shield|3d41|u8|-
-Armor>Stone Hands|3d44|u8|-
-Armor>Silver Arms|3d45|u8|-
-Armor>Demon's Hands|3d46|u8|-
-Armor>Ruinous Gloves|3d47|u8|-
-Armor>Leg Guarders|3d4a|u8|-
-Armor>Silver Boots|3d4b|u8|-
-Armor>Death Walkers|3d4c|u8|-
-Armor>Ruinous Boots|3d4d|u8|-
-Accessories>Seath's Tear|3d50|u8|-
-Accessories>Seath's Bracelet|3d51|u8|-
-Accessories>Earth Ring|3d52|u8|-
-Accessories>Psycpros Collar|3d53|u8|-
-Accessories>Amulet of Mist|3d54|u8|-
-Accessories>Lightwave Ring|3d55|u8|-
-Items>Pirate's Map|3d5d|u8|-
-Items>Miner's Map|3d5e|u8|-
-Items>Necron's Map|3d5f|u8|-
-Items>Gold Coin|3d60|u8|-
-Items>Blood Stone|3d61|u8|-
-Items>Moon Stone|3d62|u8|-
-Items>Veridite|3d63|u8|-
-Items>Earth Herb|3d64|u8|-
-Items>Antidote|3d65|u8|-
-Items>Dragon Crystal|3d66|u8|-
-Items>Blue Potion|3d67|u8|-
-Items>Red Potion|3d68|u8|-
-Items>Green Potion|3d69|u8|-
-Items>Gold Potion|3d6a|u8|-
-Items>Crystal Flask|3d6c|u8|-
-Items>Figure of Seath|3d6d|u8|-
-Items>Phantom Rod|3d6e|u8|-
-Items>Truth Glass|3d6f|u8|-
-Items>Seath's Plume|3d70|u8|-
-Key items>Elf's Key|3d7d|u8|-
-Key items>Pirate's Key|3d7e|u8|-
-Key items>Skull Key|3d7f|u8|-
-Key items>Jail Key|3d80|u8|-
-Key items>Rhombus Key|3d81|u8|-
-Key items>Harvine's Key|3d82|u8|-
-Key items>Dragon Stone|3d83|u8|-
-Key items>Magician's Key|3d84|u8|-
-Key items>Silver Key|3d85|u8|-
-Key items>Gold Key|3d86|u8|-
-Key items>Shrine Key|3d87|u8|-
-Key items>Moon Gate|3d89|u8|-
-Key items>Star Gate|3d8a|u8|-
-Key items>Sun Gate|3d8b|u8|-
-Key items>Moon Key|3d8c|u8|-
-Key items>Star Key|3d8d|u8|-
-Key items>Sun Key|3d8e|u8|-
-Items>Arrow For The Bow|3d8f|u8|-
-Items>Elf's Bolt|3d90|u8|-
+Weapons>Dagger|3d1a|u8|0..*
+Weapons>Short Sword|3d1b|u8|0..*
+Weapons>Knight Sword|3d1c|u8|0..*
+Weapons>Morning Star|3d1d|u8|0..*
+Weapons>Battle Hammer|3d1e|u8|0..*
+Weapons>Bastard Sword|3d1f|u8|0..*
+Weapons>Crescent Axe|3d20|u8|0..*
+Weapons>Flame Sword|3d23|u8|0..*
+Weapons>Shiden|3d24|u8|0..*
+Weapons>Spider|3d25|u8|0..*
+Weapons>Ice Blade|3d26|u8|0..*
+Weapons>Seath's Sword|3d27|u8|0..*
+Weapons>Moonlight Sword|3d28|u8|0..*
+Weapons>Dark Slayer|3d29|u8|0..*
+Weapons>Bow|3d2a|u8|0..*
+Weapons>Arbalest|3d2b|u8|0..*
+Armor>Iron Mask|3d2f|u8|0..*
+Armor>Knight Helm|3d30|u8|0..*
+Armor>Great Helm|3d31|u8|0..*
+Armor>Blood Crown|3d32|u8|0..*
+Armor>Lightning Helm|3d33|u8|0..*
+Armor>Seath's Helm|3d34|u8|0..*
+Armor>Breast Plate|3d36|u8|0..*
+Armor>Knight Plate|3d37|u8|0..*
+Armor>Ice Armor|3d38|u8|0..*
+Armor>Dark Armor|3d39|u8|0..*
+Armor>Seath's Armor|3d3a|u8|0..*
+Armor>Leather Shield|3d3c|u8|0..*
+Armor>Large Shield|3d3d|u8|0..*
+Armor>Moon Guard|3d3e|u8|0..*
+Armor>Crystal Guard|3d3f|u8|0..*
+Armor>Skull Shield|3d40|u8|0..*
+Armor>Seath's Shield|3d41|u8|0..*
+Armor>Stone Hands|3d44|u8|0..*
+Armor>Silver Arms|3d45|u8|0..*
+Armor>Demon's Hands|3d46|u8|0..*
+Armor>Ruinous Gloves|3d47|u8|0..*
+Armor>Leg Guarders|3d4a|u8|0..*
+Armor>Silver Boots|3d4b|u8|0..*
+Armor>Death Walkers|3d4c|u8|0..*
+Armor>Ruinous Boots|3d4d|u8|0..*
+Accessories>Seath's Tear|3d50|u8|0..*
+Accessories>Seath's Bracelet|3d51|u8|0..*
+Accessories>Earth Ring|3d52|u8|0..*
+Accessories>Psycpros Collar|3d53|u8|0..*
+Accessories>Amulet of Mist|3d54|u8|0..*
+Accessories>Lightwave Ring|3d55|u8|0..*
+Items>Pirate's Map|3d5d|u8|0..*
+Items>Miner's Map|3d5e|u8|0..*
+Items>Necron's Map|3d5f|u8|0..*
+Items>Gold Coin|3d60|u8|0..*
+Items>Blood Stone|3d61|u8|0..*
+Items>Moon Stone|3d62|u8|0..*
+Items>Veridite|3d63|u8|0..*
+Items>Earth Herb|3d64|u8|0..*
+Items>Antidote|3d65|u8|0..*
+Items>Dragon Crystal|3d66|u8|0..*
+Items>Blue Potion|3d67|u8|0..*
+Items>Red Potion|3d68|u8|0..*
+Items>Green Potion|3d69|u8|0..*
+Items>Gold Potion|3d6a|u8|0..*
+Items>Crystal Flask|3d6c|u8|0..*
+Items>Figure of Seath|3d6d|u8|0..*
+Items>Phantom Rod|3d6e|u8|0..*
+Items>Truth Glass|3d6f|u8|0..*
+Items>Seath's Plume|3d70|u8|0..*
+Key items>Elf's Key|3d7d|u8|0..*
+Key items>Pirate's Key|3d7e|u8|0..*
+Key items>Skull Key|3d7f|u8|0..*
+Key items>Jail Key|3d80|u8|0..*
+Key items>Rhombus Key|3d81|u8|0..*
+Key items>Harvine's Key|3d82|u8|0..*
+Key items>Dragon Stone|3d83|u8|0..*
+Key items>Magician's Key|3d84|u8|0..*
+Key items>Silver Key|3d85|u8|0..*
+Key items>Gold Key|3d86|u8|0..*
+Key items>Shrine Key|3d87|u8|0..*
+Key items>Moon Gate|3d89|u8|0..*
+Key items>Star Gate|3d8a|u8|0..*
+Key items>Sun Gate|3d8b|u8|0..*
+Key items>Moon Key|3d8c|u8|0..*
+Key items>Star Key|3d8d|u8|0..*
+Key items>Sun Key|3d8e|u8|0..*
+Items>Arrow For The Bow|3d8f|u8|0..*
+Items>Elf's Bolt|3d90|u8|0..*

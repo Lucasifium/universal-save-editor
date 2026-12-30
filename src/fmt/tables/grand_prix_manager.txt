@@ -2,4 +2,4 @@
 !size|20f00|21100
 !game
 !text|0|GPM: AWEsome!
-General>Money|a8a|i32|0..42519061
+General>Money|a8a|i32|0..*

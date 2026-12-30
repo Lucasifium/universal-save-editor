@@ -12,7 +12,7 @@
 //! The places are the ones of dr1-save-bridge, dr1-vita-converter, DR1 Coin Editor and V3SaveManager.
 
 use super::bytes::{i32_at, put32, size_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -32,8 +32,6 @@ const V3_SIZE: usize = 0x443E8;
 const V3_LEVEL: usize = 0x2984;
 const V3_EXPERIENCE: usize = 0x2988;
 const V3_LEVEL_AGAIN: usize = 0x2994;
-/// The most in a public save.
-const MOST_CASINO: i64 = 99_332_585;
 const TOP_LEVEL: i32 = 99;
 
 fn sum(d: &[u8]) -> u32 {
@@ -140,7 +138,7 @@ pub fn parse_v3(d: &[u8]) -> Result<TreeDoc, String> {
     let label = d[0x80..0x100].split(|x| *x == 0).next().unwrap_or_default();
     b.info(&["Chapter"], String::from_utf8_lossy(label).into_owned());
     b.ranged(&["Monocoins"], 0x590, Kind::U16, 0, MOST_COINS);
-    b.ranged(&["Casino coins"], 0xB458, Kind::I32, 0, MOST_CASINO);
+    b.ranged(&["Casino coins"], 0xB458, Kind::I32, 0, OPEN);
     b.ranged(&["Level"], V3_LEVEL, Kind::I32, 1, TOP_LEVEL.into());
     if let Some(xp) = i32_at(d, V3_EXPERIENCE) {
         b.info(&["Experience"], xp);

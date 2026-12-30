@@ -3,7 +3,7 @@
 //! one stack holds, its price, a kind and the path of its picture.
 
 use super::bytes::{i32_at, le32_or_0, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -15,8 +15,6 @@ const PATH: &[u8] = b"/Game/UI/VirtualItems/";
 /// and the length of the path.
 const NUMBERS: usize = 17;
 const CREDITS: &str = "Credits";
-/// The highest in public saves.
-const MOST_CREDITS: i64 = 39_524;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"GVAS") && super::find_bytes(&d[..d.len().min(8192)], CLASS).is_some()
@@ -52,8 +50,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if name == CREDITS {
             if !seen.contains_key(name) {
                 seen.insert(name, 1);
-                if count <= MOST_CREDITS {
-                    b.ranged(&["Wallet", CREDITS], at, Kind::I32, 0, MOST_CREDITS);
+                if count <= OPEN {
+                    b.ranged(&["Wallet", CREDITS], at, Kind::I32, 0, OPEN);
                 } else {
                     b.info(&["Wallet", CREDITS], count);
                 }
@@ -106,7 +104,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert!(doc.set("/Stacks/Shotgun Ammo (2)", 13.into()).is_err());
         doc.set("/Stacks/Shotgun Ammo (2)", 12.into()).unwrap();
-        doc.set("/Wallet/Credits", 39_000.into()).unwrap();
+        doc.set("/Wallet/Credits", 50_000.into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }
 

@@ -3,7 +3,7 @@
 //! value. The names of the player's own values appear once.
 
 use super::bytes::{le16_or_0, le32_or_0};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Bookworm Adventures save";
@@ -38,8 +38,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     for (label, name) in [("Enemies defeated", "TotalKills"), ("Times defeated", "TotalDeaths"), ("Words spelled", "TotalWordsSpelled"), ("Letters used", "TotalLettersSpelled")] {
         if let Some(at) = place(d, name, NUMBER) {
-            // The highest in public saves.
-            b.ranged(&["Totals", label], at, Kind::I32, 0, 2574)?;
+            b.ranged(&["Totals", label], at, Kind::I32, 0, OPEN)?;
         }
     }
     for (label, name) in [("Arena", "UnlockedArena"), ("Bestiary", "UnlockedBestiary"), ("Mini-games", "UnlockedMiniGames")] {

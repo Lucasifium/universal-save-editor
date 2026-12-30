@@ -57,7 +57,7 @@ fn bash_sum(d: &[u8]) -> u32 {
 }
 
 fn bash_open(d: &[u8]) -> Option<Open<'_>> {
-    (d.len() == 14 && d[0] != 0 && bash_sum(d) == le32(d, 10)).then(|| plain(d, 0, false))?
+    (d.len() == 14 && le16(d, 0) != 0 && bash_sum(d) == le32(d, 10)).then(|| plain(d, 0, false))?
 }
 
 fn bash_fix(d: &mut Vec<u8>) {

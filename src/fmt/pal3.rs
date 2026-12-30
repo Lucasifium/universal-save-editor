@@ -3,7 +3,7 @@
 //! their own, those with what they wear, and those of the moment.
 
 use super::bytes::{i32_at, size_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -34,15 +34,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(seconds) = d.get(0x48..0x4C).map(|s| f32::from_le_bytes([s[0], s[1], s[2], s[3]])).filter(|s| (0.0..1e8).contains(s)) {
         b.info(&["Game", tx("Play time")], format!("{}:{:02}", seconds as u64 / 3600, seconds as u64 / 60 % 60));
     }
-    // The highest in public saves.
-    b.ranged(&["Game", "Money"], MONEY, Kind::I32, 0, 3_682_417);
+    b.ranged(&["Game", "Money"], MONEY, Kind::I32, 0, OPEN);
     for (i, name) in NAMES.iter().enumerate() {
         let at = HEROES + LEVEL + i * HERO;
         if !u32_at(d, at).is_some_and(|n| (1..=99).contains(&n)) {
             continue;
         }
         b.ranged(&["Heroes", name, "Level"], at, Kind::I32, 1, 99);
-        b.ranged(&["Heroes", name, "Experience"], at + EXPERIENCE, Kind::I32, 0, 3_006_785);
+        b.ranged(&["Heroes", name, "Experience"], at + EXPERIENCE, Kind::I32, 0, OPEN);
         for (k, label) in ["HP", tx("Qi"), "MP"].into_iter().enumerate() {
             b.ranged(&["Heroes", name, label], at + NOW + 4 * k, Kind::I32, i64::from(k == 0), 99_999);
         }

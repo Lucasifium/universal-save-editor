@@ -4,7 +4,7 @@
 //! objects that have none, so the objects of one class are matched up by their order.
 
 use super::bytes::{i32_at, size_at, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::zlib::{unzlib_up_to, zlib};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -187,7 +187,7 @@ fn read(raw: &[u8], b: &mut Builder) -> Option<()> {
 
     let set = find(size_at(raw, tag(player, "mResourceSet")?.at)?, "H7ResourceSet", "mResources")?;
     if let Some(gold) = tag(set, "mCurrencyResource").and_then(|t| w.tags(t.at)).and_then(|(t, _)| Some(tag(&t, "Quantity")?.at)) {
-        b.ranged(&["Resources", "Gold"], gold, Kind::I32, 0, 55_760);
+        b.ranged(&["Resources", "Gold"], gold, Kind::I32, 0, OPEN);
     }
     let stores = tag(set, "mResources")?;
     let mut at = stores.at + 4;
@@ -195,7 +195,7 @@ fn read(raw: &[u8], b: &mut Builder) -> Option<()> {
         let (tags, end) = w.tags(at)?;
         at = end;
         if let Some((kind, count)) = int(&tags, "Type").and_then(object).zip(tag(&tags, "Quantity")) {
-            b.ranged(&["Resources", &plain(kind.name)], count.at, Kind::I32, 0, 10_166);
+            b.ranged(&["Resources", &plain(kind.name)], count.at, Kind::I32, 0, OPEN);
         }
     }
 
@@ -214,7 +214,7 @@ fn read(raw: &[u8], b: &mut Builder) -> Option<()> {
             b.info(&["Heroes", &name, "Level"], level);
         }
         for (label, field, least, most) in [
-            ("Experience", "XP", 0, Some(1_322_548)),
+            ("Experience", "XP", 0, None),
             (tx("Skill points"), "SkillPoints", 0, None),
             ("Attack", "AttackBase", 0, None),
             ("Defense", "DefenseBase", 0, None),
@@ -230,7 +230,7 @@ fn read(raw: &[u8], b: &mut Builder) -> Option<()> {
         for slot in 0..size_at(raw, stacks.at)?.min(7) {
             let Some(stack) = size_at(raw, stacks.at + 4 + 4 * slot).and_then(|id| find(id, "H7BaseCreatureStack", "mUseCustomPosition")) else { continue };
             if let Some((kind, size)) = int(stack, "mType").and_then(object).zip(tag(stack, "mSize")).filter(|(_, t)| u32_at(raw, t.at) != Some(0)) {
-                b.shown(&["Armies", &format!("{name} {}: {}", slot + 1, plain(kind.name))], size.at, Kind::I32);
+                b.ranged(&["Armies", &format!("{name} {}: {}", slot + 1, plain(kind.name))], size.at, Kind::I32, 1, OPEN);
             }
         }
     }
@@ -387,9 +387,9 @@ mod tests {
             assert_eq!(doc.view["Heroes"].as_object().unwrap().len(), 1);
             assert_eq!(doc.view["Armies"], json!({"Tomas 1: Gold Dragon": 36}));
             assert_eq!(doc.to_bytes().unwrap(), raw);
-            doc.set("/Resources/Gold", json!(50_000)).unwrap();
-            doc.set("/Heroes/Tomas/Experience", json!(5_000)).unwrap();
-            assert!(!doc.editable.contains_key("/Armies/Tomas 1: Gold Dragon"));
+            doc.set("/Resources/Gold", json!(200_000)).unwrap();
+            doc.set("/Heroes/Tomas/Attack", json!(50)).unwrap();
+            doc.set("/Armies/Tomas 1: Gold Dragon", json!(99)).unwrap();
             let out = doc.to_bytes().unwrap();
             assert!(looks(&out));
             assert_eq!(crate::fmt::parse_binary(&out).unwrap().view, doc.view);

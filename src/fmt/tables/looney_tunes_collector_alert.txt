@@ -3,5 +3,5 @@
 !text|1|MARC
 !is|87|ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 @items|1=Carrots|3=Radar|13=Worms|15=Dynamite|20=Ammo|22=Palm Oil|27=Maps
-Gold|84|u16|0..588
-&Items|66|2|15|items|0|u8|1|u8|-
+Gold|84|u16|0..*
+&Items|66|2|15|items|0|u8|1|u8|1..*

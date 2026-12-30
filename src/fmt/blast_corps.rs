@@ -7,7 +7,7 @@
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::be32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::mpk;
 use crate::tree::TreeDoc;
 
@@ -257,7 +257,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
         b.info(&[slot, "Name"], name);
         b.info(&[slot, "Rank"], RANKS.get(usize::from(d[at + RANK])).copied().unwrap_or("-"));
         b.info(&[slot, "Points"], be32(&d, at + POINTS - 2) & 0xffff);
-        b.ranged(&[slot, "Money"], at + MONEY, Kind::U32, 0, 84_164_006);
+        b.ranged(&[slot, "Money"], at + MONEY, Kind::U32, 0, OPEN);
         for (byte, bit, vehicle) in VEHICLES {
             b.tick(&[slot, "Vehicles", vehicle], at + byte, Kind::U8, bit);
         }

@@ -3,7 +3,7 @@
 //! money and supplies follow its name and banner. No checksum.
 
 use super::bytes::{u16_at, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{open_to, unique, Builder, Checksum, Kind};
 use super::find_bytes;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -60,7 +60,7 @@ fn attributes(d: &[u8], start: usize) -> Option<usize> {
         at += if *d.get(at)? == 2 { 2 } else { 5 };
     }
     let at = at + 1;
-    (0..8).all(|k| u16_at(d, at + 2 * k).is_some_and(|v| (-50..=500).contains(&(v as i16)))).then_some(at)
+    (0..8).all(|k| u16_at(d, at + 2 * k).is_some_and(|v| (-999..=9_999).contains(&(v as i16)))).then_some(at)
 }
 
 struct Progress {
@@ -114,9 +114,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     if let Some(at) = money(d) {
         // The place is only known as long as one of the four isn't zero.
-        b.ranged(&["Company", "Crowns"], at, Kind::F32Int, i64::from(decimal(d, at) != Some(0.0)), 2000);
+        b.ranged(&["Company", "Crowns"], at, Kind::F32Int, i64::from(decimal(d, at) != Some(0.0)), open_to(9_999_999));
         for (k, name) in ["Ammunition", "Tools", tx("Medical supplies")].into_iter().enumerate() {
-            b.shown(&["Company", name], at + 4 + 4 * k, Kind::F32Int);
+            b.ranged(&["Company", name], at + 4 + 4 * k, Kind::F32Int, 0, open_to(9_999_999));
         }
     }
     let starts: Vec<usize> = memchr::memmem::find_iter(d, &BROTHER).take(MOST_BROTHERS).collect();
@@ -126,12 +126,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let Some(p) = progress(d, start, end) else { continue };
         let name = unique(&mut seen, &p.name);
         b.ranged(&["Mercenaries", &name, "Level"], p.level, Kind::U8, 1, 33);
-        b.ranged(&["Mercenaries", &name, "Experience"], p.xp, Kind::U32, 0, 91);
+        b.ranged(&["Mercenaries", &name, "Experience"], p.xp, Kind::U32, 0, open_to(9_999_999));
         b.ranged(&["Mercenaries", &name, "Perk points"], p.level + 1, Kind::U8, 0, 33);
         b.ranged(&["Mercenaries", &name, tx("Level-ups to spend")], p.level + 3, Kind::U8, 0, 33);
         if let Some(at) = attributes(d, start) {
             for (k, stat) in STATS.iter().enumerate() {
-                b.shown(&["Attributes", &name, stat], at + 2 * k, Kind::I16);
+                b.ranged(&["Attributes", &name, stat], at + 2 * k, Kind::I16, -999, open_to(9_999));
             }
         }
         if let Some(at) = p.stars {
@@ -216,7 +216,8 @@ mod tests {
         assert_eq!(doc.view["Attributes"]["Hans"]["Ranged defense"], json!(-6));
         assert_eq!(doc.view["Talent stars"]["Hans"]["Resolve"], json!(2));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Company/Crowns", json!(1_500)).unwrap();
+        doc.set("/Company/Crowns", json!(50_000)).unwrap();
+        doc.set("/Attributes/Hans/Initiative", json!(150)).unwrap();
         let again = crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view, doc.view);
     }

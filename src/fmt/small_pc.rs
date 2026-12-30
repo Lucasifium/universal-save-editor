@@ -2,7 +2,7 @@
 //! place: a check that the file is the game's, then the values.
 
 use super::bytes::{le16, le32, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use super::sums::crc32;
 use crate::tree::TreeDoc;
 
@@ -42,14 +42,13 @@ fn text(b: &[u8]) -> Option<&str> {
 }
 
 fn creep_night(d: &[u8]) -> Option<TreeDoc> {
-    if le32(d, 0) != 4 || le32(d, 4) > 1 || le32(d, 8) != 1 || le32(d, 0xC) != 5 || le32(d, 0x1C) != 30 || le32(d, 0x40) > 9 {
+    if le32(d, 0) != 4 || le32(d, 4) > 1 || le32(d, 8) != 1 || le32(d, 0xC) != 5 || le32(d, 0x1C) != 30 || le32(d, 0x40) > 9_999 {
         return None;
     }
     let mut b = Builder::new(d);
     b.info(&["Table"], if le32(d, 4) == 0 { "Castle" } else { "Dungeon" });
-    // The highest in public saves.
-    b.ranged(&["Score"], 0x28, Kind::U32, 0, 948_000)?;
-    b.ranged(&["Continues"], 0x40, Kind::U32, 0, 4)?;
+    b.ranged(&["Score"], 0x28, Kind::U32, 0, OPEN)?;
+    b.ranged(&["Continues"], 0x40, Kind::U32, 0, open_to(9_999))?;
     Some(b.finish(CREEP, Checksum::None))
 }
 
@@ -214,14 +213,13 @@ fn shrek_the_third(d: &[u8]) -> Option<TreeDoc> {
         }
         let v = at + 3 + n;
         match name {
-            // Nothing says how high these go, so they are only shown.
-            "dinars" => b.shown(&["Dinars"], v, Kind::I32).is_some(),
-            "parchment" => b.shown(&["Parchment"], v, Kind::I32).is_some(),
+            "dinars" => b.open(&["Dinars"], v, Kind::I32).is_some(),
+            "parchment" => b.open(&["Parchment"], v, Kind::I32).is_some(),
             _ => {
                 if let Some(who) = name.strip_prefix("costume") {
-                    b.shown(&["Costumes", who], v, Kind::I32);
+                    b.open(&["Costumes", who], v, Kind::I32);
                 } else if let Some(i) = name.strip_prefix("chalice_").and_then(|i| i.parse::<u32>().ok()).filter(|i| *i < 100) {
-                    b.shown(&["Chalices", &format!("Chapter {}", i + 1)], v, Kind::I32);
+                    b.open(&["Chalices", &format!("Chapter {}", i + 1)], v, Kind::I32);
                 } else if name == "unlockables" {
                     for i in 0..25 {
                         b.tick(&["Unlocked", &format!("Extra {}", i + 1)], v, Kind::U32, i);
@@ -276,10 +274,9 @@ fn albert_odyssey(d: &[u8]) -> Option<TreeDoc> {
     for (i, (_, name)) in MEMBERS.iter().enumerate() {
         let at = PARTY + i * MEMBER;
         for (label, place) in [("HP", 9), ("Most HP", 7), ("MP", 13), ("Most MP", 11)] {
-            b.shown(&["Party", name, label], at + place, Kind::U16)?;
+            b.open(&["Party", name, label], at + place, Kind::U16)?;
         }
-        // The highest in public saves.
-        b.ranged(&["Party", name, "Experience"], at + 0x23, Kind::U32, 0, 2185)?;
+        b.ranged(&["Party", name, "Experience"], at + 0x23, Kind::U32, 0, OPEN)?;
     }
     Some(b.finish(ALBERT, Checksum::None))
 }
@@ -500,8 +497,8 @@ mod tests {
             (robots(), ZED, "/Open/Level 4", json!(false), json!(true), 1),
             (knights(), KAM, "/Campaigns/The Shattered Kingdom", json!(4), json!(20), 1),
             (general(), GENERALS, "/Experience", json!(800), json!(5000), 2),
-            (ogre(), SHREK3, "/Unlocked/Extra 2", json!(false), json!(true), 1),
-            (eldean(), ALBERT, "/Party/Eka/Experience", json!(0), json!(2000), 2),
+            (ogre(), SHREK3, "/Dinars", json!(300), json!(301), 1),
+            (eldean(), ALBERT, "/Party/Eka/Most HP", json!(38), json!(999), 2),
             (marine(), SHARPSHOOTER, "/Last open mission", json!(4), json!(10), 1),
             (snake(), SNAKE, "/Weapons/MK22", json!(60), json!(999), 6),
         ] {

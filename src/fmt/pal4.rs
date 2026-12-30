@@ -3,7 +3,7 @@
 //! a fixed order. No checksum.
 
 use super::bytes::{le32_or_0, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::find_bytes;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -37,7 +37,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     if let Some(at) = find_bytes(d, b"\x05\0\0\0money").map(|at| at + 9) {
-        b.ranged(&["Party", "Money"], at, Kind::I32, 0, 98_227);
+        b.ranged(&["Party", "Money"], at, Kind::I32, 0, OPEN);
     }
     let starts = heroes(d);
     for (i, name) in HEROES.iter().enumerate() {
@@ -45,7 +45,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let part = &d[..end];
         for (label, key, lo, hi) in [
             ("Level", "CA_LEVEL", 1, Some(99)),
-            ("Experience", "CA_EXPERIENCE", 0, Some(865_836)),
+            ("Experience", "CA_EXPERIENCE", 0, None),
             (tx("Max HP"), "CA_MAX_HP", 1, None),
             (tx("Max MP"), "CA_MAX_MP", 0, None),
             ("Attack", "CA_PHYSICAL", 0, None),
@@ -117,9 +117,9 @@ mod tests {
         assert_eq!(doc.view["Party"]["Money"], json!(6782));
         assert_eq!(doc.view["Heroes"]["Liu Mengli"], json!({"Level": 53, "Experience": 617_301, "Max HP": 5010, "Max MP": 244, "Attack": 602, "Defense": 446, "Speed": 450, "Spirit": 396, "Luck": 526, "HP": 4000, "MP": 200, "Rage": 100}));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Heroes/Murong Ziying/Rage", json!(7)).unwrap();
+        doc.set("/Heroes/Murong Ziying/HP", json!(5010)).unwrap();
         let again = crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!((&again.view["Heroes"]["Murong Ziying"]["Rage"], &again.view["Heroes"]["Yun Tianhe"]["Rage"]), (&json!(7), &json!(100)));
+        assert_eq!((&again.view["Heroes"]["Murong Ziying"]["HP"], &again.view["Heroes"]["Yun Tianhe"]["HP"]), (&json!(5010), &json!(4000)));
     }
 
     #[test]

@@ -1,11 +1,11 @@
 @drive|0=None|1=Interplanetary|2=Hyperdrive Class 1|3=Hyperdrive Class 2|4=Hyperdrive Class 3|5=Hyperdrive Class 4|6=Hyperdrive Class 5|7=Hyperdrive Class 6|8=Hyperdrive Class 7|9=Hyperdrive Class 8|10=Military Class 1|11=Military Class 2|12=Military Class 3|13=Military Class 4
-Commander>Money|=83cc|i32/10|0..5080847
-Commander>Kills|=8427|u16|0..1470
-Commander>Federal points|=842a|u16|0..334
-Commander>Imperial points|=842c|u16|0..16
+Commander>Money|=83cc|i32/10|0..*
+Commander>Kills|=8427|u16|0..*
+Commander>Federal points|=842a|u16|0..*
+Commander>Imperial points|=842c|u16|0..*
 Ship>Registration|3a|t20
-Ship>Fuel|=83d4|u16|-
-Ship>Free cargo space|=83d0|u16|-
+Ship>Fuel|=83d4|u16|0..*
+Ship>Free cargo space|=83d0|u16|0..*
 Ship>Drive|108|u8|@drive
 Equipment>Laser Cooling Booster|100|b0
 Equipment>Auto Refueller|100|b1

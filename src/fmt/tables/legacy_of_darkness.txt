@@ -8,7 +8,7 @@
 !sum|u32|u8|0|160|2c8
 !xor|u32|u32|0|160|2cc
 Status>Health|da|u16|1..10000
-Status>Gold|e0|u32|0..10000
+Status>Gold|e0|u32|0..*
 Status>Red jewels|e5|u8|0..99
 Items>Roast chicken|ea|u8|0..10
 Items>Roast beef|eb|u8|0..10

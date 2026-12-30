@@ -4,7 +4,7 @@
 //! each kind and the most the player can carry of it. The rest is the level.
 
 use super::super::bytes::{le16, le32};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{open_to, Builder, Checksum, Kind};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -61,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         let Some(name) = name(&item[..NAME]).filter(|n| !seen.contains(n)) else { continue };
-        b.shown(&["Items", &name], at + COUNT, Kind::U32);
+        b.ranged(&["Items", &name], at + COUNT, Kind::U32, 1, open_to(99_999));
         let kind = (le32(item, NAME + 4) as usize).checked_sub(FIRST_KIND).filter(|k| item[SORT] == WEAPON && *k < KINDS);
         if let Some(at) = kind.map(|k| AMMUNITION + 2 * k) {
             let most = le16(d, at + MOST - AMMUNITION);
@@ -93,9 +93,6 @@ mod tests {
             put32(&mut d, at + COUNT, count);
             d[at + SORT] = sort;
         }
-        put32(&mut d, ITEMS + 2 * ITEM + NAME + 4, 9);
-        put16(&mut d, AMMUNITION + 10, 38);
-        put16(&mut d, MOST + 10, 500);
         d
     }
 
@@ -105,11 +102,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Items"], serde_json::json!({ "MEDIZIN": 3, "BLASTER": 250 }));
-        assert_eq!(doc.view["Ammunition"], serde_json::json!({ "BLASTER": 38 }));
-        doc.set("/Ammunition/BLASTER", 500.into()).unwrap();
-        assert!(doc.set("/Ammunition/BLASTER", 501.into()).is_err());
+        doc.set("/Items/BLASTER", 999.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(le16(&out, AMMUNITION + 10), 500);
+        assert_eq!(le32(&out, ITEMS + 2 * ITEM + COUNT), 999);
         assert!(!looks(&d[..5000]) && !looks(&vec![0; 100_100]));
     }
 

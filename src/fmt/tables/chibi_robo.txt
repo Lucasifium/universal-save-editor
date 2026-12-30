@@ -5,7 +5,7 @@
 !text|2240|MCQP
 !sum|u32|u8|8084|c040|8080
 !sum|u32|u8|2084|6040|2080
-Chibi-Robo>Money|226c|u32|0..19351|826c
+Chibi-Robo>Money|226c|u32|0..*|826c
 Chibi-Robo>Happy Points|2258|u32|0..99999|8258
-Chibi-Robo>Battery|2264|f32|-|8264
-Chibi-Robo>Max Battery|2268|f32|-|8268
+Chibi-Robo>Battery|2264|f32|0..*|8264
+Chibi-Robo>Max Battery|2268|f32|1..*|8268

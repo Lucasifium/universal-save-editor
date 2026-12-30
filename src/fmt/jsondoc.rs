@@ -2,6 +2,7 @@
 //! values worked out from several places in the file. Everything the tree doesn't cover keeps the
 //! bytes the game wrote.
 
+use super::fields::{is_open, most_as_text};
 use crate::json_text::Layout;
 use crate::tree::{child, int_in, Backend, Rules, TreeDoc};
 use serde_json::{Map, Value};
@@ -68,7 +69,7 @@ impl Backend for JsonBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let (field, target) = &self.leaves[leaf];
         match (field, v) {
-            (Field::Int(lo, hi), _) => int_in(v, (*lo).into(), (*hi).into(), "This value").map(|_| ()),
+            (Field::Int(lo, hi), _) => int_in(v, (*lo).into(), most_as_text(*hi).into(), "This value").map(|_| ()),
             (Field::Pick(names, _), Value::String(s)) if names.contains(s) => Ok(()),
             (Field::Pick(..), _) => Err("pick one from the list".into()),
             (Field::Text(max), Value::String(s)) if !s.is_empty() && s.chars().count() <= *max => Ok(()),
@@ -91,6 +92,10 @@ impl Backend for JsonBackend {
             Field::Pick(names, _) => Some(names.clone()),
             _ => None,
         }
+    }
+
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].0, Field::Int(_, hi) if is_open(hi))
     }
 
     // `rest` shows the values that have a name of their own a second time, as the file has them.

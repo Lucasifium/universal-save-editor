@@ -7,7 +7,7 @@
 //! The 32 members of the troop have records of 0x68 bytes from 0x60: the name (0 is A, 0x1a is a),
 //! then HP, MP and the other numbers. The money is a u32 at 0x1184, in the second sector.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Tactics Ogre: The Knight of Lodis save";
@@ -89,7 +89,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Info", "Slots in use"], used.len());
     for s in used {
         let slot = if s.slot == BATTLE { "Battle save".to_string() } else { format!("Slot {}", s.slot + 1) };
-        b.ranged(&[&slot, "Goth"], s.second + GOTH, Kind::U32, 0, 4510);
+        b.ranged(&[&slot, "Goth"], s.second + GOTH, Kind::U32, 0, OPEN);
         // The save made in battle keeps the units of the battle elsewhere.
         if s.slot == BATTLE {
             continue;

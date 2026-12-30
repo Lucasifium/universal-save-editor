@@ -6,13 +6,13 @@
 !le|12e0|u16|255|510|9
 !le|11c|u32|3
 @difficulty|0=Earth|1=Galaxy|2=Universe|3=Chaos
-General>Fol|124|u32|0..81141464
-General>Party SP|130|u32|0..9887
-General>Arena money|120|u32|0..2149
+General>Fol|124|u32|0..*
+General>Party SP|130|u32|0..*
+General>Arena money|120|u32|0..*
 General>Difficulty|11c|u32|@difficulty
 %Characters|12e0|510|Edge=0|Reimi=1|Faize=2|Lymle=3|Bacchus=4|Meracle=5|Sarah=6|Myuria=7|Arumat=8
 Level|0|u16|1..255
-Experience|4|u32|0..206798121
+Experience|4|u32|0..*
 SP|8|u16|0..9999
 CP|a|u16|0..9999
 HP|c|u32|0..99999

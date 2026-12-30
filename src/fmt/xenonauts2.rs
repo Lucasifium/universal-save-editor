@@ -18,6 +18,8 @@ pub const KIND: &str = "Xenonauts 2 save";
 const FIELD: &[u8] = b"\"worldData\":\"";
 const WORLD_LIMIT: usize = 512 << 20;
 
+/// A 32-bit float holds every whole number up to here.
+const WHOLE: f64 = 16_777_216.0;
 const FUNDS: &str = tx("Funds");
 const POINTS: &str = tx("Operation points");
 const REGIONS: &str = tx("Regions");
@@ -430,12 +432,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let funds: Vec<i64> = owners(CASH).into_iter().filter(|w| world.value(CASH, *w, "_min") == Some(0.0) && world.value(CASH, *w, "_max").is_some_and(|m| m > 1e9)).collect();
     if let ([who], Some(v)) = (&funds[..], funds.first().and_then(|w| world.value(CASH, *w, "_val"))) {
         view.insert(FUNDS.into(), shown(v));
-        leaves.push((child("", FUNDS), Leaf { who: *who, table: CASH, way: Way::Value, least: 0.0, most: v.max(14_092_770.0) }));
+        leaves.push((child("", FUNDS), Leaf { who: *who, table: CASH, way: Way::Value, least: 0.0, most: WHOLE }));
     }
     if let [who] = owners(OPERATIONS)[..] {
         if let Some(v) = world.value(OPERATIONS, who, "_val") {
             view.insert(POINTS.into(), shown(v));
-            leaves.push((child("", POINTS), Leaf { who, table: OPERATIONS, way: Way::Value, least: 0.0, most: v.max(118.0) }));
+            leaves.push((child("", POINTS), Leaf { who, table: OPERATIONS, way: Way::Value, least: 0.0, most: WHOLE }));
         }
     }
     let mut regions = Map::new();

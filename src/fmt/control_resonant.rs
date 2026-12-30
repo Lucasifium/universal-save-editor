@@ -9,9 +9,6 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "CONTROL Resonant save";
 
 const NUMBERS: usize = 24;
-/// The highest amount of Source, the money of the game, in public saves.
-const MOST_SOURCE: i64 = 10_010_179;
-const SOURCE: u64 = 0x1E32_CDB1_862A_A913;
 
 const ITEMS: [(&str, &str, u64); 28] = [
     ("Upgrades", "Living Shard", 0xF3E7_08BD_9390_6554),
@@ -72,7 +69,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let Some(at) = (0..count).map(|i| start + 16 * i).find(|at| number_at(d, *at).is_some_and(|n| n.0 == id)) else { continue };
         let now = number_at(d, at).map_or(-1.0, |n| n.1);
         if now.fract() == 0.0 && now >= 0.0 {
-            b.limited(&[group, name], at + 8, Kind::F64Int, 0, (id == SOURCE).then_some(MOST_SOURCE));
+            b.open(&[group, name], at + 8, Kind::F64Int);
         }
     }
     if b.is_empty() {
@@ -92,7 +89,7 @@ mod tests {
         for n in [23u32, 4, 3] {
             d.extend(n.to_le_bytes());
         }
-        for (id, n) in [(5u64, 1.5f64), (SOURCE, 120.0), (0xA7C7_16A1_6536_93E1, 7.0)] {
+        for (id, n) in [(5u64, 1.5f64), (0x1E32_CDB1_862A_A913, 120.0), (0xA7C7_16A1_6536_93E1, 7.0)] {
             d.extend(id.to_le_bytes());
             d.extend(n.to_le_bytes());
         }
@@ -111,7 +108,6 @@ mod tests {
         assert_eq!(doc.view["Upgrades"]["Source"], 120);
         assert_eq!(doc.view["Upgrades"]["World level"], 8);
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Upgrades/Source", 10_010_180.into()).is_err());
         doc.set("/Upgrades/Source", 99.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out[16..52], d[16..52]);

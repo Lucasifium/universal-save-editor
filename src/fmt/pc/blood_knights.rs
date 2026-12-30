@@ -3,7 +3,7 @@
 //! played, level, gold), then zlib data that is big-endian and names everything by the same hash.
 
 use super::super::bytes::{be32_or_0, le32_or_0, put32, u32_at};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::super::zlib::{unzlib, zlib};
 use super::the_surge::hash;
 use super::ODD;
@@ -18,8 +18,6 @@ const PACKED: usize = 0x40;
 const SIZE: usize = 0x44;
 /// The name of the gold, with eight zero bytes behind it.
 const GOLD_NAME: [u8; 12] = [0x37, 0, 0x1A, 0x1C, 0, 0, 0, 0, 0, 0, 0, 0];
-/// Gold is kept as a 32-bit float. The highest in public saves.
-const MOST_GOLD: i64 = 55_242;
 
 /// No save unpacks to more than this.
 const BIGGEST: usize = 1 << 26;
@@ -72,7 +70,7 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(&d);
     b.big_endian = true;
-    b.ranged(&["Player", "Gold"], at, Kind::F32Int, 0, MOST_GOLD.max(shown.into()));
+    b.ranged(&["Player", "Gold"], at, Kind::F32Int, 0, OPEN);
     b.info(&["Player", "Level"], le32_or_0(outer, LEVEL));
     b.inside(outer, pack);
     Ok(b.finish(KIND, Checksum::None))
@@ -103,13 +101,13 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Player"]["Gold"], 43_564);
         assert_eq!(doc.view["Player"]["Level"], 11);
-        doc.set("/Player/Gold", 50_000.into()).unwrap();
+        doc.set("/Player/Gold", 999_999.into()).unwrap();
         assert!(doc.set("/Player/Gold", 20_000_000.into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(le32_or_0(&out, GOLD), 50_000);
+        assert_eq!(le32_or_0(&out, GOLD), 999_999);
         let (was, now) = (unpack(&d).unwrap(), unpack(&out).unwrap());
         assert!(was.iter().zip(&now).filter(|(a, b)| a != b).count() <= 4);
-        assert_eq!(parse(&out).unwrap().view["Player"]["Gold"], 50_000);
+        assert_eq!(parse(&out).unwrap().view["Player"]["Gold"], 999_999);
     }
 
     #[test]

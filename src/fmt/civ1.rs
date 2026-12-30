@@ -8,7 +8,7 @@
 //! buildings as bits, 6 status, 7 size, 11 owner, 12 food, 14 shields, 22 name), 0x6970 city names
 //! (256 of 13), 0x8bb0 science rate.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Sid Meier's Civilization save";
@@ -102,8 +102,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Game", "Year"], w(8) as i16);
     b.named(&["Game", "Difficulty"], 10, Kind::U16, &DIFFICULTY);
     b.ranged(&["Game", "Gold"], GOLD + 2 * player, Kind::I16, 0, MOST_GOLD);
-    // The highest in public saves.
-    b.ranged(&["Game", "Research so far"], RESEARCH + 2 * player, Kind::I16, 0, 1365);
+    b.ranged(&["Game", "Research so far"], RESEARCH + 2 * player, Kind::I16, 0, OPEN);
     b.named(&["Game", "Government"], GOVERNMENT + 2 * player, Kind::U16, &GOVERNMENTS);
     b.info(&["Game", "Taxes"], w(TAXES + 2 * player));
     b.info(&["Game", "Science"], w(SCIENCE + 2 * player));
@@ -125,8 +124,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = text(d, CITY_NAMES + 13 * usize::from(c[22]), 13);
         let name = super::fields::unique(&mut seen, if name.is_empty() { "City" } else { &name });
         b.info(&["Cities", &name, "Size"], c[7]);
-        b.shown(&["Cities", &name, "Food"], at + 12, Kind::U16);
-        b.shown(&["Cities", &name, "Shields"], at + 14, Kind::U16);
+        b.open(&["Cities", &name, "Food"], at + 12, Kind::U16);
+        b.open(&["Cities", &name, "Shields"], at + 14, Kind::U16);
         for (i, building) in BUILDINGS.iter().enumerate() {
             b.tick(&["Buildings", &name, building], at, Kind::U32, i as u32);
         }

@@ -56,6 +56,10 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn reshapes(&self, _leaf: usize) -> bool {
         false
     }
+    /// Is this a number whose highest value in the game isn't known?
+    fn no_known_limit(&self, _leaf: usize) -> bool {
+        false
+    }
     /// Of the leaves that `reshapes`: does this one only change which choices the screen offers?
     /// Then it and every other value must still be there in the file read back.
     fn offers(&self, _leaf: usize) -> bool {
@@ -156,6 +160,9 @@ impl Backend for Limited {
     fn offers(&self, leaf: usize) -> bool {
         self.inner.offers(leaf)
     }
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        self.inner.no_known_limit(leaf)
+    }
     fn follows(&self, leaf: usize) -> bool {
         self.inner.follows(leaf)
     }
@@ -228,6 +235,9 @@ impl Backend for Follows {
     }
     fn offers(&self, leaf: usize) -> bool {
         self.inner.offers(leaf)
+    }
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        self.inner.no_known_limit(leaf)
     }
     fn follows(&self, leaf: usize) -> bool {
         self.inner.follows(leaf)
@@ -354,6 +364,9 @@ impl Backend for Ruled {
     fn offers(&self, leaf: usize) -> bool {
         self.inner.offers(leaf)
     }
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        self.inner.no_known_limit(leaf)
+    }
     fn follows(&self, leaf: usize) -> bool {
         self.inner.follows(leaf)
     }
@@ -440,6 +453,9 @@ impl Backend for Offers {
     }
     fn offers(&self, leaf: usize) -> bool {
         leaf < self.first && self.inner.offers(leaf)
+    }
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        leaf < self.first && self.inner.no_known_limit(leaf)
     }
     fn follows(&self, leaf: usize) -> bool {
         leaf < self.first && self.inner.follows(leaf)
@@ -771,6 +787,11 @@ impl TreeDoc {
             c.insert(ptr.to_string(), found.clone());
         }
         found
+    }
+
+    /// Is the highest number the game allows at `ptr` unknown?
+    pub fn no_known_limit(&self, ptr: &str) -> bool {
+        self.editable.get(ptr).is_some_and(|&leaf| self.backend.no_known_limit(leaf))
     }
 
     fn probe_range(&self, ptr: &str) -> Option<(Value, Value)> {

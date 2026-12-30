@@ -3,7 +3,7 @@
 //! the tags follow Serpent's Eyes (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::size_at;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Serpent's Gaze save";
@@ -62,10 +62,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let records = records(d).ok_or("not a Serpent's Gaze save")?;
     let mut b = Builder::new(d);
     let mut seen = vec![];
-    // The highest in public saves.
     for (label, tag) in [("Started", "Progression.Meta.Run.Started"), ("Won", "Progression.Meta.Run.Victory")] {
         if let Some((_, at)) = records.iter().find(|(t, _)| *t == tag) {
-            b.ranged(&["Runs", label], *at, Kind::I32, 0, 44);
+            b.ranged(&["Runs", label], *at, Kind::I32, 0, OPEN);
         }
     }
     for (tag, at) in records {
@@ -74,7 +73,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let short = &tag[start.len()..];
         let shown = name(tag).or_else(|| GODS.iter().find(|(g, _)| *g == short && matches!(*start, "Prayer." | "KillsFor.")).map(|g| g.1)).unwrap_or(short);
         let key = unique(&mut seen, &format!("{group}/{shown}"));
-        b.ranged(&[group, &key[group.len() + 1..]], at, Kind::I32, 0, 53);
+        b.ranged(&[group, &key[group.len() + 1..]], at, Kind::I32, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None))
 }

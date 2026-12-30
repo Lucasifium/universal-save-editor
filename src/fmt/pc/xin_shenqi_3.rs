@@ -2,7 +2,7 @@
 //! story, up to seven people of the party, the bag and the money. Names are in Big5.
 
 use super::super::bytes::{le16, le32};
-use super::super::fields::{unique, Builder, Checksum, Kind};
+use super::super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -31,7 +31,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let mut b = Builder::new(d);
     b.info(&["Story", tx("Chapter")], le32(d, CHAPTER));
-    b.ranged(&["Story", tx("Money")], MONEY, Kind::U32, 0, 64_349.max(le32(d, MONEY).into()));
+    b.ranged(&["Story", tx("Money")], MONEY, Kind::U32, 0, OPEN);
     let mut seen = vec![];
     for i in 0..PARTY.2 {
         let at = PARTY.0 + i * PARTY.1;
@@ -86,11 +86,11 @@ mod tests {
         assert_eq!(doc.view["Items"]["Item 276"]["Count"], 7);
         let first = doc.view["Party"].as_object().unwrap().values().next().unwrap().clone();
         assert_eq!((&first["Level"], &first["Experience"]), (&22.into(), &76.into()));
-        doc.set("/Story/Money", 60_000.into()).unwrap();
+        doc.set("/Story/Money", 99_999.into()).unwrap();
         doc.set("/Items/Item 96/Count", 15.into()).unwrap();
         assert!(doc.set("/Items/Item 96/Count", 16.into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!((le32(&out, MONEY), out[BAG.0]), (60_000, 15));
+        assert_eq!((le32(&out, MONEY), out[BAG.0]), (99_999, 15));
     }
 
     #[test]

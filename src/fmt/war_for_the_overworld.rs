@@ -108,8 +108,7 @@ fn view(outer: &[u8], d: &[u8]) -> Option<TreeDoc> {
         let name = unique(&mut names, name);
         for (label, member, kind) in [("Mana", "mana", Kind::F64Int), ("Sins to spend", "UnspentSins", Kind::I32)] {
             if let Some(at) = find(&f, member, if kind == Kind::I32 { INT } else { DOUBLE }) {
-                // The most sins in a public save.
-                b.limited(&["Underlords", &name, label], at, kind, 0, (kind == Kind::I32).then_some(3));
+                b.open(&["Underlords", &name, label], at, kind);
             }
         }
         for (label, member) in [("Sins earned", "Sins"), ("Aether points", "AetherPoints")] {

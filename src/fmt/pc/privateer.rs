@@ -4,14 +4,12 @@
 //! many of their ships were shot down, in the same order.
 
 use super::super::bytes::{be32, le16, le32};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "Wing Commander: Privateer save";
-/// The highest in public saves.
-const MOST_CREDITS: i64 = 2_149_299;
 const REPUTATION: std::ops::RangeInclusive<i64> = -1000..=1000;
 /// The groups with a name; the seventh is a single ship and the eighth is not used.
 const GROUPS: [(usize, &str); 7] = [(0, "Merchants"), (1, "Bounty hunters"), (2, "Confederation"), (3, "Kilrathi"), (4, "Militia"), (5, "Pirates"), (8, "Retros")];
@@ -29,7 +27,7 @@ fn parts(d: &[u8]) -> Option<[usize; 3]> {
     if !(200..20_000).contains(&d.len()) || le32(d, 0) as usize != d.len() || d[7] != 0xE0 || d[11] != 0xE0 || le16(d, 4) as usize >= d.len() {
         return None;
     }
-    let credits = part(d, b"CRGI", 4).filter(|at| le32(d, *at) < 1 << 30)?;
+    let credits = part(d, b"CRGI", 4).filter(|at| le32(d, *at) < 1 << 31)?;
     Some([credits, part(d, b"SCOR", 18)?, part(d, b"KILL", 18)?])
 }
 
@@ -40,7 +38,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let [credits, scores, kills] = parts(d).ok_or(ODD)?;
     let mut b = Builder::new(d);
-    b.ranged(&["Player", tx("Credits")], credits, Kind::U32, 0, MOST_CREDITS);
+    b.ranged(&["Player", tx("Credits")], credits, Kind::U32, 0, OPEN);
     for (i, name) in GROUPS {
         b.ranged(&["Reputation", name], scores + 2 * i, Kind::I16, *REPUTATION.start(), *REPUTATION.end());
         b.info(&["Kills", name], le16(d, kills + 2 * i));
@@ -72,11 +70,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Player"]["Credits"], &doc.view["Kills"]["Retros"]), (&84_259.into(), &3.into()));
-        doc.set("/Player/Credits", MOST_CREDITS.into()).unwrap();
+        doc.set("/Player/Credits", 1_234_567.into()).unwrap();
         doc.set("/Reputation/Militia", (-1000).into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let again = parse(&out).unwrap();
-        assert_eq!((&again.view["Player"]["Credits"], &again.view["Reputation"]["Militia"]), (&MOST_CREDITS.into(), &(-1000).into()));
+        assert_eq!((&again.view["Player"]["Credits"], &again.view["Reputation"]["Militia"]), (&1_234_567.into(), &(-1000).into()));
         assert!(!looks(&d[..d.len() - 1]) && !looks(&[]));
     }
 

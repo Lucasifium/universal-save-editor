@@ -3,7 +3,7 @@
 //! follows the umoria project.
 
 use super::super::bytes::{le16, le32};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::{dos_text, ODD};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -46,17 +46,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Character", name], dos_text(&d[at..at + BOX]).unwrap_or_default());
     }
     b.info(&["Character", tx("Level")], le16(d, LEVEL));
-    // The highest in public saves.
-    b.ranged(&["Character", tx("Gold")], GOLD, Kind::I32, 0, 123_148);
+    b.ranged(&["Character", tx("Gold")], GOLD, Kind::I32, 0, OPEN);
     let experience = ["Character", tx("Experience")];
-    // The highest in public saves.
-    b.ranged(&experience, EXPERIENCE, Kind::I32, 0, 454_322);
+    b.ranged(&experience, EXPERIENCE, Kind::I32, 0, OPEN);
     // The game lowers what it shows to the highest ever reached, so both move together.
     if le32(d, EXPERIENCE) == le32(d, MOST_EXPERIENCE) {
         b.mirror(&experience, MOST_EXPERIENCE);
     }
-    b.shown(&["Character", tx("Hit points")], HEALTH, Kind::F64Int);
-    b.shown(&["Character", tx("Mana")], MANA, Kind::F64Int);
+    b.ranged(&["Character", tx("Hit points")], HEALTH, Kind::F64Int, 1, OPEN);
+    b.open(&["Character", tx("Mana")], MANA, Kind::F64Int);
     for (i, stat) in STAT_NAMES.into_iter().enumerate() {
         b.ranged(&["Stats", stat], STATS + 6 + i, Kind::U8, 3, 118);
         b.mirror(&["Stats", stat], STATS + i);
@@ -87,8 +85,10 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Character"]["Hit points"], 21);
         doc.set("/Character/Experience", 90.into()).unwrap();
+        doc.set("/Character/Hit points", 30.into()).unwrap();
         doc.set("/Stats/Wisdom", 18.into()).unwrap();
         (d[EXPERIENCE], d[MOST_EXPERIENCE], d[STATS + 2], d[STATS + 8]) = (90, 90, 18, 18);
+        d[HEALTH..HEALTH + 8].copy_from_slice(&30f64.to_le_bytes());
         assert_eq!(doc.to_bytes().unwrap(), d);
     }
 

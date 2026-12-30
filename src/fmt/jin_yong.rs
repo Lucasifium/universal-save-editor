@@ -3,7 +3,7 @@
 //! crossed with 0x718D; names are Big5.
 
 use super::bytes::u16_at;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -91,7 +91,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if item == SILVER as usize {
             b.ranged(&["Bag", tx("Silver")], at + 2, Kind::U16, 1, 30_000);
         } else {
-            b.shown(&["Items", &unique(&mut names, &name)], at + 2, Kind::U16);
+            b.ranged(&["Items", &unique(&mut names, &name)], at + 2, Kind::U16, 1, OPEN);
         }
     }
     b.inside(d, coded);
@@ -136,8 +136,7 @@ mod tests {
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 1);
         let who = doc.view["Party"].as_object().unwrap().keys().last().unwrap().clone();
         doc.set("/Bag/Silver", json!(30000)).unwrap();
-        doc.set(&format!("/Party/{who}/Level"), json!(99)).unwrap();
-        assert!(!doc.editable.contains_key(&format!("/Party/{who}/Attack")));
+        doc.set(&format!("/Party/{who}/Attack"), json!(999)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(out.iter().zip(&raw).filter(|(a, b)| a != b).count() <= 4);
         assert_eq!(crate::fmt::parse_binary(&out).unwrap().view, doc.view);

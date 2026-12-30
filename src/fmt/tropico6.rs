@@ -6,18 +6,18 @@
 //! The layout is as described by TropicoAdvisor (Nabil Bennai, MIT).
 
 use super::bytes::{le32, le32_or_0, put32, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Tropico 6 save";
 
 const MOST_DATA: usize = 512 << 20;
-/// The type of a value, its name in the save, the struct it is in, and the highest in public saves.
-const VALUES: [(&str, &str, Option<&str>, i64); 4] = [
-    ("Treasury", "money", Some("T6Money"), 26_998),
-    ("Swiss bank account", "SwissMoney", Some("T6SwissMoney"), 13_683),
-    ("Raid points", "RaidPoints", None, 28_284),
-    ("Research points", "ResearchPoints", None, 2121),
+/// The type of a value, its name in the save, and the struct it is in.
+const VALUES: [(&str, &str, Option<&str>); 4] = [
+    ("Treasury", "money", Some("T6Money")),
+    ("Swiss bank account", "SwissMoney", Some("T6SwissMoney")),
+    ("Raid points", "RaidPoints", None),
+    ("Research points", "ResearchPoints", None),
 ];
 const TAG: usize = 24;
 
@@ -104,11 +104,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let inner = unpack(d).ok_or("Not a Tropico 6 save, or not all of it")?;
     let names = names(&inner).ok_or("This Tropico 6 save has an unknown layout")?;
     let mut b = Builder::new(&inner);
-    for (label, name, holder, most) in VALUES {
+    for (label, name, holder) in VALUES {
         let Some(at) = names.value(&inner, name, holder) else { continue };
         let now = f32::from_bits(le32(&inner, at));
         if (0.0..1e9).contains(&now) {
-            b.ranged(&["Island", label], at, Kind::F32Int, 0, most.max(now as i64));
+            b.ranged(&["Island", label], at, Kind::F32Int, 0, OPEN);
         } else {
             b.info(&["Island", label], now as i64);
         }

@@ -1,7 +1,7 @@
 //! City Car Driving 2.0 (`save_<n>.sav`): the player's money. The file is an Unreal save whose
 //! objects lie inside each other, so the values are found by the object they stand in.
 
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -9,8 +9,6 @@ use crate::tree::TreeDoc;
 const KIND: &str = "City Car Driving 2.0 save";
 const CLASS: &[u8] = b"/Game/CCD2/Gameplay/SaveGame/SG_SaveGame.SG_SaveGame_C\0";
 const ECONOMY: &[u8] = b"/Game/CCD2/Gameplay/EconomySystem/SG_Economy.SG_Economy_C\0";
-/// The highest in public saves.
-const MOST: i64 = 1_999_958_595;
 
 /// A property at `at`: its name, type, size and number in a list, then a flag and the value.
 /// Returns where the value stands and where the property ends.
@@ -42,7 +40,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let (money, unlimited) = purse(d).ok_or(ODD)?;
     let mut b = Builder::new(d);
-    b.ranged(&["Economy", tx("Money")], money, Kind::I32, 0, MOST);
+    b.ranged(&["Economy", tx("Money")], money, Kind::I32, 0, OPEN);
     b.field(&["Economy", tx("Unlimited money")], unlimited, Kind::B8);
     Ok(b.finish(KIND, Checksum::None))
 }
@@ -71,12 +69,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Economy"], serde_json::json!({"Money": 5_000, "Unlimited money": false}));
-        doc.set("/Economy/Money", MOST.into()).unwrap();
+        doc.set("/Economy/Money", 1_234_567.into()).unwrap();
         doc.set("/Economy/Unlimited money", true.into()).unwrap();
-        assert!(doc.set("/Economy/Money", (MOST + 1).into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(parse(&out).unwrap().view["Economy"], serde_json::json!({"Money": MOST, "Unlimited money": true}));
-        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 5);
+        assert_eq!(parse(&out).unwrap().view["Economy"], serde_json::json!({"Money": 1_234_567, "Unlimited money": true}));
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 4);
         assert!(!looks(&vec![0; d.len()]));
         for n in 0..d.len() {
             looks(&d[..n]);

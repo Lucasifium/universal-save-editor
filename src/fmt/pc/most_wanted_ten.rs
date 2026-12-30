@@ -2,7 +2,7 @@
 //! began with.
 
 use super::super::bytes::le32;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -12,8 +12,6 @@ const LEN: usize = 9_924;
 const SCORE: usize = 8;
 /// The counts at the start of the level: the same three values as those from 4 on.
 const BEFORE: usize = 0x110;
-/// The highest in public saves.
-const MOST_SCORE: i64 = 28_268_000;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN
@@ -27,8 +25,8 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let mut b = Builder::new(d);
-    let (now, before) = (i64::from(le32(d, SCORE)), i64::from(le32(d, BEFORE + 4)));
-    b.ranged(&["Agent", tx("Score")], SCORE, Kind::U32, before, MOST_SCORE.max(now));
+    let before = i64::from(le32(d, BEFORE + 4));
+    b.ranged(&["Agent", tx("Score")], SCORE, Kind::U32, before, OPEN);
     b.info(&["Agent", tx("Score when the level began")], before);
     Ok(b.finish(KIND, Checksum::None))
 }

@@ -2,7 +2,7 @@
 //! fixed size, the value as text). The names are the games' own.
 
 use super::super::bytes::f32_at;
-use super::super::fields::{unique, Builder, Checksum, Kind};
+use super::super::fields::{open_to, unique, Builder, Checksum, Kind};
 use super::{Walk, ODD};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
@@ -123,13 +123,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             Kind::I32 => super::super::bytes::i32_at(d, at).map_or(-1.0, |n| n as f32),
             _ => f32_at(d, at).unwrap_or(-1.0),
         };
-        let name = unique(&mut seen, name);
-        let path = ["Story", name.as_str(), "Value"];
-        // Yes or no. A count has no known limit and is shown only, and places and the like have other numbers.
-        if now == 0.0 || now == 1.0 {
-            b.ranged(&path, at, number, 0, 1);
-        } else if now.fract() == 0.0 && (2.0..100.0).contains(&now) {
-            b.info(&path, now as i64);
+        // Places and the like have other numbers.
+        if now.fract() == 0.0 && (0.0..100.0).contains(&now) {
+            b.ranged(&["Story", &unique(&mut seen, name), "Value"], at, number, 0, open_to(99));
         }
     }
     Ok(b.finish(kind, Checksum::None))
@@ -168,7 +164,7 @@ mod tests {
 
     #[test]
     fn the_story_changes() {
-        let edits = [("map_church", serde_json::json!(1)), ("kapu", 1.into()), ("SAFE_STATUS", 0.into()), ("bIstNacht", true.into())];
+        let edits = [("mb_level", serde_json::json!(2)), ("kapu", 1.into()), ("SAFE_STATUS", 0.into()), ("bIstNacht", true.into())];
         for ((kind, d), (name, to)) in samples().into_iter().zip(edits) {
             assert!(looks(&d), "{kind}");
             let mut doc = parse(&d).unwrap();

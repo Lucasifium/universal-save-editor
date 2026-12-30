@@ -5,7 +5,7 @@
 //! What the places mean is known from the public notes of flatout4-save-editor.
 
 use super::super::bytes::{le32_or_0, put32, u32_at};
-use super::super::fields::{Builder, Checksum, Choices, Kind};
+use super::super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use super::ODD;
 use crate::tree::TreeDoc;
 
@@ -86,7 +86,7 @@ fn fix(d: &mut Vec<u8>, before: &[u8]) {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = profile(d).ok_or(ODD)?;
     let mut b = Builder::new(d);
-    b.ranged(&["Career", "Credits"], at + CREDITS, Kind::I32, 0, 997_463_299);
+    b.ranged(&["Career", "Credits"], at + CREDITS, Kind::I32, 0, OPEN);
     let medals = ["Bronze", "Silver", "Gold", "None"];
     for (place, (id, class, tier, name, number)) in events().into_iter().enumerate() {
         let Some(slot) = (0..REWARD_SLOTS).map(|i| at + REWARDS + 12 * i).find(|slot| le32_or_0(d, *slot) == id) else { continue };
@@ -118,7 +118,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if le32_or_0(d, place) != 0 {
             let row = (i + 1).to_string();
             let path = ["Challenges", &row, "Best score"];
-            b.ranged(&path, place, Kind::I32, 1, 129_653);
+            b.ranged(&path, place, Kind::I32, 1, OPEN);
             b.moves(&path);
         }
     }

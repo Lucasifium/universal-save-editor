@@ -5,12 +5,12 @@
 @on|0=No|1=Yes
 Ranch>Gold|4cc|u32|0..9999999
 Ranch>Total earnings|5b0|u32|0..9999999
-Monsters raised>E rank|5b6|u16|0..8
-Monsters raised>D rank|5b8|u16|0..1
-Monsters raised>C rank|5ba|u16|0..4
-Monsters raised>B rank|5bc|u16|0..4
-Monsters raised>A rank|5be|u16|0..2
-Monsters raised>S rank|5c0|u16|0..1
+Monsters raised>E rank|5b6|u16|0..*
+Monsters raised>D rank|5b8|u16|0..*
+Monsters raised>C rank|5ba|u16|0..*
+Monsters raised>B rank|5bc|u16|0..*
+Monsters raised>A rank|5be|u16|0..*
+Monsters raised>S rank|5c0|u16|0..*
 Fame>Togle|22dc|u32|0..100
 Fame>Ryuwn|22e0|u32|0..100
 Fame>Torble|22e4|u32|0..100

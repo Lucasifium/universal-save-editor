@@ -3,91 +3,91 @@
 @have|0=No|1=Yes
 Pilot>Status|2|u8|@state
 Pilot>Rank|3|u8|@rank
-Pilot>Tour of duty score|4|u32|0..1231137
+Pilot>Tour of duty score|4|u32|0..*
 Medals>Corellian Cross|a|u8|@have
 Medals>Mantooine Medallion|b|u8|@have
 Medals>Star of Alderaan|c|u8|@have
 Pilot Proving Ground>X-Wing>Level|86|u8|0..8
-Pilot Proving Ground>X-Wing>Score|26|u32|0..98145
+Pilot Proving Ground>X-Wing>Score|26|u32|0..*
 Pilot Proving Ground>Y-Wing>Level|87|u8|0..8
-Pilot Proving Ground>Y-Wing>Score|2a|u32|0..98145
+Pilot Proving Ground>Y-Wing>Score|2a|u32|0..*
 Pilot Proving Ground>A-Wing>Level|88|u8|0..8
-Pilot Proving Ground>A-Wing>Score|2e|u32|0..98145
+Pilot Proving Ground>A-Wing>Score|2e|u32|0..*
 Pilot Proving Ground>B-Wing>Level|89|u8|0..8
-Pilot Proving Ground>B-Wing>Score|32|u32|0..98145
+Pilot Proving Ground>B-Wing>Score|32|u32|0..*
 Historical missions>X-Wing 1>Done|220|u8|@have
-Historical missions>X-Wing 1>Score|a0|u32|0..98145
+Historical missions>X-Wing 1>Score|a0|u32|0..*
 Historical missions>X-Wing 2>Done|221|u8|@have
-Historical missions>X-Wing 2>Score|a4|u32|0..98145
+Historical missions>X-Wing 2>Score|a4|u32|0..*
 Historical missions>X-Wing 3>Done|222|u8|@have
-Historical missions>X-Wing 3>Score|a8|u32|0..98145
+Historical missions>X-Wing 3>Score|a8|u32|0..*
 Historical missions>X-Wing 4>Done|223|u8|@have
-Historical missions>X-Wing 4>Score|ac|u32|0..98145
+Historical missions>X-Wing 4>Score|ac|u32|0..*
 Historical missions>X-Wing 5>Done|224|u8|@have
-Historical missions>X-Wing 5>Score|b0|u32|0..98145
+Historical missions>X-Wing 5>Score|b0|u32|0..*
 Historical missions>X-Wing 6>Done|225|u8|@have
-Historical missions>X-Wing 6>Score|b4|u32|0..98145
+Historical missions>X-Wing 6>Score|b4|u32|0..*
 Historical missions>Y-Wing 1>Done|230|u8|@have
-Historical missions>Y-Wing 1>Score|e0|u32|0..98145
+Historical missions>Y-Wing 1>Score|e0|u32|0..*
 Historical missions>Y-Wing 2>Done|231|u8|@have
-Historical missions>Y-Wing 2>Score|e4|u32|0..98145
+Historical missions>Y-Wing 2>Score|e4|u32|0..*
 Historical missions>Y-Wing 3>Done|232|u8|@have
-Historical missions>Y-Wing 3>Score|e8|u32|0..98145
+Historical missions>Y-Wing 3>Score|e8|u32|0..*
 Historical missions>Y-Wing 4>Done|233|u8|@have
-Historical missions>Y-Wing 4>Score|ec|u32|0..98145
+Historical missions>Y-Wing 4>Score|ec|u32|0..*
 Historical missions>Y-Wing 5>Done|234|u8|@have
-Historical missions>Y-Wing 5>Score|f0|u32|0..98145
+Historical missions>Y-Wing 5>Score|f0|u32|0..*
 Historical missions>Y-Wing 6>Done|235|u8|@have
-Historical missions>Y-Wing 6>Score|f4|u32|0..98145
+Historical missions>Y-Wing 6>Score|f4|u32|0..*
 Historical missions>A-Wing 1>Done|240|u8|@have
-Historical missions>A-Wing 1>Score|120|u32|0..98145
+Historical missions>A-Wing 1>Score|120|u32|0..*
 Historical missions>A-Wing 2>Done|241|u8|@have
-Historical missions>A-Wing 2>Score|124|u32|0..98145
+Historical missions>A-Wing 2>Score|124|u32|0..*
 Historical missions>A-Wing 3>Done|242|u8|@have
-Historical missions>A-Wing 3>Score|128|u32|0..98145
+Historical missions>A-Wing 3>Score|128|u32|0..*
 Historical missions>A-Wing 4>Done|243|u8|@have
-Historical missions>A-Wing 4>Score|12c|u32|0..98145
+Historical missions>A-Wing 4>Score|12c|u32|0..*
 Historical missions>A-Wing 5>Done|244|u8|@have
-Historical missions>A-Wing 5>Score|130|u32|0..98145
+Historical missions>A-Wing 5>Score|130|u32|0..*
 Historical missions>A-Wing 6>Done|245|u8|@have
-Historical missions>A-Wing 6>Score|134|u32|0..98145
+Historical missions>A-Wing 6>Score|134|u32|0..*
 Tours>Tour 1>Missions done|2f0|u8|0..12
-Tour missions>Tour 1, mission 1>Score|2f8|u32|0..98145
-Tour missions>Tour 1, mission 2>Score|2fc|u32|0..98145
-Tour missions>Tour 1, mission 3>Score|300|u32|0..98145
-Tour missions>Tour 1, mission 4>Score|304|u32|0..98145
-Tour missions>Tour 1, mission 5>Score|308|u32|0..98145
-Tour missions>Tour 1, mission 6>Score|30c|u32|0..98145
-Tour missions>Tour 1, mission 7>Score|310|u32|0..98145
-Tour missions>Tour 1, mission 8>Score|314|u32|0..98145
-Tour missions>Tour 1, mission 9>Score|318|u32|0..98145
-Tour missions>Tour 1, mission 10>Score|31c|u32|0..98145
-Tour missions>Tour 1, mission 11>Score|320|u32|0..98145
-Tour missions>Tour 1, mission 12>Score|324|u32|0..98145
+Tour missions>Tour 1, mission 1>Score|2f8|u32|0..*
+Tour missions>Tour 1, mission 2>Score|2fc|u32|0..*
+Tour missions>Tour 1, mission 3>Score|300|u32|0..*
+Tour missions>Tour 1, mission 4>Score|304|u32|0..*
+Tour missions>Tour 1, mission 5>Score|308|u32|0..*
+Tour missions>Tour 1, mission 6>Score|30c|u32|0..*
+Tour missions>Tour 1, mission 7>Score|310|u32|0..*
+Tour missions>Tour 1, mission 8>Score|314|u32|0..*
+Tour missions>Tour 1, mission 9>Score|318|u32|0..*
+Tour missions>Tour 1, mission 10>Score|31c|u32|0..*
+Tour missions>Tour 1, mission 11>Score|320|u32|0..*
+Tour missions>Tour 1, mission 12>Score|324|u32|0..*
 Tours>Tour 2>Missions done|2f1|u8|0..12
-Tour missions>Tour 2, mission 1>Score|35c|u32|0..98145
-Tour missions>Tour 2, mission 2>Score|360|u32|0..98145
-Tour missions>Tour 2, mission 3>Score|364|u32|0..98145
-Tour missions>Tour 2, mission 4>Score|368|u32|0..98145
-Tour missions>Tour 2, mission 5>Score|36c|u32|0..98145
-Tour missions>Tour 2, mission 6>Score|370|u32|0..98145
-Tour missions>Tour 2, mission 7>Score|374|u32|0..98145
-Tour missions>Tour 2, mission 8>Score|378|u32|0..98145
-Tour missions>Tour 2, mission 9>Score|37c|u32|0..98145
-Tour missions>Tour 2, mission 10>Score|380|u32|0..98145
-Tour missions>Tour 2, mission 11>Score|384|u32|0..98145
-Tour missions>Tour 2, mission 12>Score|388|u32|0..98145
+Tour missions>Tour 2, mission 1>Score|35c|u32|0..*
+Tour missions>Tour 2, mission 2>Score|360|u32|0..*
+Tour missions>Tour 2, mission 3>Score|364|u32|0..*
+Tour missions>Tour 2, mission 4>Score|368|u32|0..*
+Tour missions>Tour 2, mission 5>Score|36c|u32|0..*
+Tour missions>Tour 2, mission 6>Score|370|u32|0..*
+Tour missions>Tour 2, mission 7>Score|374|u32|0..*
+Tour missions>Tour 2, mission 8>Score|378|u32|0..*
+Tour missions>Tour 2, mission 9>Score|37c|u32|0..*
+Tour missions>Tour 2, mission 10>Score|380|u32|0..*
+Tour missions>Tour 2, mission 11>Score|384|u32|0..*
+Tour missions>Tour 2, mission 12>Score|388|u32|0..*
 Tours>Tour 3>Missions done|2f2|u8|0..13
-Tour missions>Tour 3, mission 1>Score|3c0|u32|0..98145
-Tour missions>Tour 3, mission 2>Score|3c4|u32|0..98145
-Tour missions>Tour 3, mission 3>Score|3c8|u32|0..98145
-Tour missions>Tour 3, mission 4>Score|3cc|u32|0..98145
-Tour missions>Tour 3, mission 5>Score|3d0|u32|0..98145
-Tour missions>Tour 3, mission 6>Score|3d4|u32|0..98145
-Tour missions>Tour 3, mission 7>Score|3d8|u32|0..98145
-Tour missions>Tour 3, mission 8>Score|3dc|u32|0..98145
-Tour missions>Tour 3, mission 9>Score|3e0|u32|0..98145
-Tour missions>Tour 3, mission 10>Score|3e4|u32|0..98145
-Tour missions>Tour 3, mission 11>Score|3e8|u32|0..98145
-Tour missions>Tour 3, mission 12>Score|3ec|u32|0..98145
-Tour missions>Tour 3, mission 13>Score|3f0|u32|0..98145
+Tour missions>Tour 3, mission 1>Score|3c0|u32|0..*
+Tour missions>Tour 3, mission 2>Score|3c4|u32|0..*
+Tour missions>Tour 3, mission 3>Score|3c8|u32|0..*
+Tour missions>Tour 3, mission 4>Score|3cc|u32|0..*
+Tour missions>Tour 3, mission 5>Score|3d0|u32|0..*
+Tour missions>Tour 3, mission 6>Score|3d4|u32|0..*
+Tour missions>Tour 3, mission 7>Score|3d8|u32|0..*
+Tour missions>Tour 3, mission 8>Score|3dc|u32|0..*
+Tour missions>Tour 3, mission 9>Score|3e0|u32|0..*
+Tour missions>Tour 3, mission 10>Score|3e4|u32|0..*
+Tour missions>Tour 3, mission 11>Score|3e8|u32|0..*
+Tour missions>Tour 3, mission 12>Score|3ec|u32|0..*
+Tour missions>Tour 3, mission 13>Score|3f0|u32|0..*

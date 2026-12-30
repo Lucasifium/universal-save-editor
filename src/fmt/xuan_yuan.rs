@@ -3,7 +3,7 @@
 //! of the characters, which lie in records of 312 or 356 bytes.
 
 use super::bytes::{le32_or_0, put32, size_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
@@ -57,8 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, close);
     let seconds = le32_or_0(&raw, 0x10);
     b.info(&["Game", tx("Play time")], format!("{}:{:02}", seconds / 3600, seconds / 60 % 60));
-    // The highest in public saves.
-    b.ranged(&["Game", "Money"], layout.money, Kind::U32, 0, 3830);
+    b.ranged(&["Game", "Money"], layout.money, Kind::U32, 0, OPEN);
     for i in 0..(layout.end - layout.first) / layout.record {
         let at = layout.first + i * layout.record;
         if le32_or_0(&raw, at - 0x28) == 0 || !(1..=99).contains(&le32_or_0(&raw, at)) || le32_or_0(&raw, at + 8) == 0 {
@@ -66,11 +65,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let name = format!("Character {}", le32_or_0(&raw, at - 0x28));
         b.ranged(&["Characters", &name, "Level"], at, Kind::U32, 1, 99);
-        b.shown(&["Characters", &name, "HP"], at + 4, Kind::U32);
-        b.shown(&["Characters", &name, tx("Max HP")], at + 8, Kind::U32);
+        b.ranged(&["Characters", &name, "HP"], at + 4, Kind::U32, 1, OPEN);
+        b.ranged(&["Characters", &name, tx("Max HP")], at + 8, Kind::U32, 1, OPEN);
         if le32_or_0(&raw, at + 0x10) != 0 {
-            b.shown(&["Characters", &name, "MP"], at + 0x10, Kind::U16);
-            b.shown(&["Characters", &name, tx("Max MP")], at + 0x12, Kind::U16);
+            b.open(&["Characters", &name, "MP"], at + 0x10, Kind::U16);
+            b.ranged(&["Characters", &name, tx("Max MP")], at + 0x12, Kind::U16, 1, OPEN);
         }
     }
     Ok(b.finish(layout.kind, Checksum::None))

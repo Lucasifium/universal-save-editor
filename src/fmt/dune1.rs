@@ -90,7 +90,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         }
         let place = format!("{} {}", REGIONS[usize::from(d[at]) - 1], PARTS[usize::from(d[at + 1]) - 1]);
         for (i, name) in GEAR.iter().enumerate() {
-            b.shown(&["Places", &place, name], at + 0x14 + i, Kind::U8);
+            b.open(&["Places", &place, name], at + 0x14 + i, Kind::U8);
         }
         b.ranged(&["Places", &place, "Water"], at + 0x1B, Kind::U8, 0, 255);
         b.ranged(&["Places", &place, "Spice field"], at + 0x11, Kind::U8, 0, 255);
@@ -129,6 +129,7 @@ mod tests {
         assert_eq!(doc.view["Troops"]["Troop 1"]["Krys knives"], true);
         doc.set("/Stock/Spice (tens of kg)", 5000.into()).unwrap();
         doc.set("/Troops/Troop 2/Atomics", true.into()).unwrap();
+        doc.set("/Places/Arrakeen Tabr/Harvesters", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }

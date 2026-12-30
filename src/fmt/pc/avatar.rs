@@ -1,7 +1,7 @@
 //! James Cameron's Avatar: The Game saves: a short header, then the save as XML text. The points
 //! earned and the points for the conquest game are edited as text in place.
 
-use super::super::fields::{Builder, Checksum};
+use super::super::fields::{Builder, Checksum, OPEN};
 use super::ODD;
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -11,13 +11,13 @@ const KIND: &str = "Avatar: The Game save";
 const HEAD: [u8; 12] = [1, 0, 0, 0, 0xC6, 0x41, 0xEB, 0xCE, 0, 0, 0, 0];
 const XML: &[u8] = b"<Savegame>";
 
-/// The element, its attribute, the path shown, and the highest in public saves.
-const POINTS: [(&str, &str, &[&str], i64); 5] = [
-    ("<BaseInfo ", " TotalEP=\"", &["Player", "Points earned"], 430_250),
-    ("<Player0 ", " EPs=\"", &["Conquest", "1", "Points"], 89_102),
-    ("<Player0 ", " newEPs=\"", &["Conquest", "1", "New points"], 86_050),
-    ("<Player1 ", " EPs=\"", &["Conquest", "2", "Points"], 89_102),
-    ("<Player1 ", " newEPs=\"", &["Conquest", "2", "New points"], 86_050),
+/// The element, its attribute, and the path shown.
+const POINTS: [(&str, &str, &[&str]); 5] = [
+    ("<BaseInfo ", " TotalEP=\"", &["Player", "Points earned"]),
+    ("<Player0 ", " EPs=\"", &["Conquest", "1", "Points"]),
+    ("<Player0 ", " newEPs=\"", &["Conquest", "1", "New points"]),
+    ("<Player1 ", " EPs=\"", &["Conquest", "2", "Points"]),
+    ("<Player1 ", " newEPs=\"", &["Conquest", "2", "New points"]),
 ];
 
 fn find(d: &[u8], what: &[u8]) -> Option<usize> {
@@ -49,10 +49,10 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let mut b = Builder::new(d);
-    for (i, (element, attribute, path, most)) in POINTS.iter().enumerate() {
+    for (i, (element, attribute, path)) in POINTS.iter().enumerate() {
         let now = digits(d, element, attribute).and_then(|at| std::str::from_utf8(&d[at]).ok()?.parse::<i64>().ok());
         if let Some(now) = now.filter(|n| *n <= i64::from(i32::MAX)) {
-            b.count(path, now, 0, now.max(*most), i.to_string());
+            b.count(path, now, 0, OPEN, i.to_string());
         }
     }
     Ok(b.finish_with(KIND, Checksum::None, Some(post)))
@@ -73,11 +73,10 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Conquest"]["1"], serde_json::json!({"Points": 0, "New points": 86_050}));
-        doc.set("/Conquest/1/Points", 89_102.into()).unwrap();
+        doc.set("/Conquest/1/Points", 9_999_999.into()).unwrap();
         doc.set("/Player/Points earned", 5.into()).unwrap();
-        assert!(doc.set("/Player/Points earned", 430_251.into()).is_err());
         let out = String::from_utf8_lossy(&doc.to_bytes().unwrap()).into_owned();
-        assert!(out.contains("<Player0 EPs=\"89102\" newEPs=\"86050\"") && out.contains("TotalEP=\"5\" />"));
+        assert!(out.contains("<Player0 EPs=\"9999999\" newEPs=\"86050\"") && out.contains("TotalEP=\"5\" />"));
         assert!(!looks(&HEAD));
     }
 

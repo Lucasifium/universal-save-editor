@@ -3,7 +3,7 @@
 //! tolik518/SoG-Savegame-Editor (MIT).
 
 use super::bytes::ReadBytes;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::TreeDoc;
 
 pub const KIND: &str = "Secrets of Grindea save";
@@ -100,7 +100,7 @@ fn walk(d: &[u8]) -> Option<Places> {
         c.skip_list(skills, 3)?;
     }
     let level = c.at;
-    if !(0..=999).contains(&c.i16()?) {
+    if c.i16()? < 0 {
         return None;
     }
     c.skip(3 * 4)?; // experience
@@ -131,18 +131,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let p = walk(d).ok_or("not a Secrets of Grindea save")?;
     let mut b = Builder::new(d);
     b.info(&["General", "Name"], p.name.clone());
-    // The highest in public saves.
-    b.ranged(&["General", "Money"], p.money, Kind::I32, 0, 10_695_660);
-    b.shown(&["General", "Level"], p.level, Kind::I16);
+    b.ranged(&["General", "Money"], p.money, Kind::I32, 0, OPEN);
+    b.ranged(&["General", "Level"], p.level, Kind::I16, 1, OPEN);
     for (i, label) in ["Talent points", "Silver skill points", "Gold skill points"].iter().enumerate() {
-        b.shown(&["General", label], p.talent + 2 * i, Kind::I16);
+        b.open(&["General", label], p.talent + 2 * i, Kind::I16);
     }
     let mut seen = Vec::new();
     for at in p.items {
         let id = super::bytes::le32(d, at);
         let name = item_name(id).map_or_else(|| format!("Item {id}"), str::to_string);
         let name = unique(&mut seen, &name);
-        b.shown(&["Items", &name, "Count"], at + 4, Kind::I32);
+        b.open(&["Items", &name, "Count"], at + 4, Kind::I32);
     }
     Ok(b.finish(KIND, Checksum::None))
 }

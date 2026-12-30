@@ -3,512 +3,512 @@
 @clear|0=Locked|3=Unlocked
 @micro|0=Locked|1=Unlocked|3=Cleared
 Stages>Introduction>State|20|u8|@state
-Stages>Introduction>Score 1|22|u16|0..57
-Stages>Introduction>Score 2|24|u16|0..57
-Stages>Introduction>Score 3|26|u16|0..57
+Stages>Introduction>Score 1|22|u16|0..*
+Stages>Introduction>Score 2|24|u16|0..*
+Stages>Introduction>Score 3|26|u16|0..*
 Stages>Jimmy (Blue)>State|28|u8|@state
-Stages>Jimmy (Blue)>Score 1|2a|u16|0..57
-Stages>Jimmy (Blue)>Score 2|2c|u16|0..57
-Stages>Jimmy (Blue)>Score 3|2e|u16|0..57
+Stages>Jimmy (Blue)>Score 1|2a|u16|0..*
+Stages>Jimmy (Blue)>Score 2|2c|u16|0..*
+Stages>Jimmy (Blue)>Score 3|2e|u16|0..*
 Stages>Dribble>State|38|u8|@state
-Stages>Dribble>Score 1|3a|u16|0..57
-Stages>Dribble>Score 2|3c|u16|0..57
-Stages>Dribble>Score 3|3e|u16|0..57
+Stages>Dribble>Score 1|3a|u16|0..*
+Stages>Dribble>Score 2|3c|u16|0..*
+Stages>Dribble>Score 3|3e|u16|0..*
 Stages>Mona>State|48|u8|@state
-Stages>Mona>Score 1|4a|u16|0..57
-Stages>Mona>Score 2|4c|u16|0..57
-Stages>Mona>Score 3|4e|u16|0..57
+Stages>Mona>Score 1|4a|u16|0..*
+Stages>Mona>Score 2|4c|u16|0..*
+Stages>Mona>Score 3|4e|u16|0..*
 Stages>9-Volt>State|30|u8|@state
-Stages>9-Volt>Score 1|32|u16|0..57
-Stages>9-Volt>Score 2|34|u16|0..57
-Stages>9-Volt>Score 3|36|u16|0..57
+Stages>9-Volt>Score 1|32|u16|0..*
+Stages>9-Volt>Score 2|34|u16|0..*
+Stages>9-Volt>Score 3|36|u16|0..*
 Stages>Jimmy (Yellow)>State|68|u8|@state
-Stages>Jimmy (Yellow)>Score 1|6a|u16|0..57
-Stages>Jimmy (Yellow)>Score 2|6c|u16|0..57
-Stages>Jimmy (Yellow)>Score 3|6e|u16|0..57
+Stages>Jimmy (Yellow)>Score 1|6a|u16|0..*
+Stages>Jimmy (Yellow)>Score 2|6c|u16|0..*
+Stages>Jimmy (Yellow)>Score 3|6e|u16|0..*
 Stages>Orbulon>State|58|u8|@state
-Stages>Orbulon>Score 1|5a|u16|0..57
-Stages>Orbulon>Score 2|5c|u16|0..57
-Stages>Orbulon>Score 3|5e|u16|0..57
+Stages>Orbulon>Score 1|5a|u16|0..*
+Stages>Orbulon>Score 2|5c|u16|0..*
+Stages>Orbulon>Score 3|5e|u16|0..*
 Stages>Dr. Crygor>State|50|u8|@state
-Stages>Dr. Crygor>Score 1|52|u16|0..57
-Stages>Dr. Crygor>Score 2|54|u16|0..57
-Stages>Dr. Crygor>Score 3|56|u16|0..57
+Stages>Dr. Crygor>Score 1|52|u16|0..*
+Stages>Dr. Crygor>Score 2|54|u16|0..*
+Stages>Dr. Crygor>Score 3|56|u16|0..*
 Stages>Kat>State|40|u8|@state
-Stages>Kat>Score 1|42|u16|0..57
-Stages>Kat>Score 2|44|u16|0..57
-Stages>Kat>Score 3|46|u16|0..57
+Stages>Kat>Score 1|42|u16|0..*
+Stages>Kat>Score 2|44|u16|0..*
+Stages>Kat>Score 3|46|u16|0..*
 Stages>Jimmy (Red)>State|70|u8|@state
-Stages>Jimmy (Red)>Score 1|72|u16|0..57
-Stages>Jimmy (Red)>Score 2|74|u16|0..57
-Stages>Jimmy (Red)>Score 3|76|u16|0..57
+Stages>Jimmy (Red)>Score 1|72|u16|0..*
+Stages>Jimmy (Red)>Score 2|74|u16|0..*
+Stages>Jimmy (Red)>Score 3|76|u16|0..*
 Stages>Wario>State|60|u8|@state
-Stages>Wario>Score 1|62|u16|0..57
-Stages>Wario>Score 2|64|u16|0..57
-Stages>Wario>Score 3|66|u16|0..57
+Stages>Wario>Score 1|62|u16|0..*
+Stages>Wario>Score 2|64|u16|0..*
+Stages>Wario>Score 3|66|u16|0..*
 Stages>Staff>State|f8|u8|@clear
-Stages>Staff>Score 1|fa|u16|0..57
-Stages>Staff>Score 2|fc|u16|0..57
-Stages>Staff>Score 3|fe|u16|0..57
+Stages>Staff>Score 1|fa|u16|0..*
+Stages>Staff>Score 2|fc|u16|0..*
+Stages>Staff>Score 3|fe|u16|0..*
 Mixes>Easy>State|78|u8|@clear
-Mixes>Easy>Score 1|7a|u16|0..57
-Mixes>Easy>Score 2|7c|u16|0..57
-Mixes>Easy>Score 3|7e|u16|0..57
+Mixes>Easy>Score 1|7a|u16|0..*
+Mixes>Easy>Score 2|7c|u16|0..*
+Mixes>Easy>Score 3|7e|u16|0..*
 Mixes>Total Boss>State|90|u8|@clear
-Mixes>Total Boss>Score 1|92|u16|0..57
-Mixes>Total Boss>Score 2|94|u16|0..57
-Mixes>Total Boss>Score 3|96|u16|0..57
+Mixes>Total Boss>Score 1|92|u16|0..*
+Mixes>Total Boss>Score 2|94|u16|0..*
+Mixes>Total Boss>Score 3|96|u16|0..*
 Mixes>Thrilling>State|80|u8|@clear
-Mixes>Thrilling>Score 1|82|u16|0..57
-Mixes>Thrilling>Score 2|84|u16|0..57
-Mixes>Thrilling>Score 3|86|u16|0..57
+Mixes>Thrilling>Score 1|82|u16|0..*
+Mixes>Thrilling>Score 2|84|u16|0..*
+Mixes>Thrilling>Score 3|86|u16|0..*
 Mixes>Hard>State|88|u8|@clear
-Mixes>Hard>Score 1|8a|u16|0..57
-Mixes>Hard>Score 2|8c|u16|0..57
-Mixes>Hard>Score 3|8e|u16|0..57
+Mixes>Hard>Score 1|8a|u16|0..*
+Mixes>Hard>Score 2|8c|u16|0..*
+Mixes>Hard>Score 3|8e|u16|0..*
 Two-player games>Chiritorie|e8|u8|@open
 Two-player games>Chicken Race|f0|u8|@open
 Two-player games>Dong Dong|d8|u8|@open
 Two-player games>Hurdle|e0|u8|@open
 Minigames>Paper Plane>State|c8|u8|@clear
-Minigames>Paper Plane>High score|ca|u32|0..50
+Minigames>Paper Plane>High score|ca|u32|0..*
 Minigames>Skating Board>State|d0|u8|@clear
-Minigames>Skating Board>High score|d2|u32|0..50
+Minigames>Skating Board>High score|d2|u32|0..*
 Minigames>Jump Forever>State|c0|u8|@clear
-Minigames>Jump Forever>High score|c2|u32|0..50
+Minigames>Jump Forever>High score|c2|u32|0..*
 Minigames>Dr. Wario>State|a0|u8|@open
-Minigames>Dr. Wario>High score|a2|u32|0..50000
+Minigames>Dr. Wario>High score|a2|u32|0..*
 Minigames>Fly Swatter>State|a8|u8|@open
-Minigames>Fly Swatter>High score|aa|u32|0..50000
+Minigames>Fly Swatter>High score|aa|u32|0..*
 Minigames>Sheriff>State|98|u8|@open
-Minigames>Sheriff>High score|9a|u32|0..50000
+Minigames>Sheriff>High score|9a|u32|0..*
 Minigames>Pyoro>State|b0|u8|@open
-Minigames>Pyoro>High score|b2|u32|0..10000
+Minigames>Pyoro>High score|b2|u32|0..*
 Minigames>Pyoro 2>State|b8|u8|@open
-Minigames>Pyoro 2>High score|ba|u32|0..10000
+Minigames>Pyoro 2>High score|ba|u32|0..*
 Microgames>Crazy Cars>State|100|u8|@micro
-Microgames>Crazy Cars>High score|200|u16|0..50
+Microgames>Crazy Cars>High score|200|u16|0..*
 Microgames>Wario Whirled>State|102|u8|@micro
-Microgames>Wario Whirled>High score|204|u16|0..50
+Microgames>Wario Whirled>High score|204|u16|0..*
 Microgames>Saving Face>State|10c|u8|@micro
-Microgames>Saving Face>High score|218|u16|0..50
+Microgames>Saving Face>High score|218|u16|0..*
 Microgames>Diamond Dig>State|114|u8|@micro
-Microgames>Diamond Dig>High score|228|u16|0..50
+Microgames>Diamond Dig>High score|228|u16|0..*
 Microgames>Dodge Balls>State|10b|u8|@micro
-Microgames>Dodge Balls>High score|216|u16|0..50
+Microgames>Dodge Balls>High score|216|u16|0..*
 Microgames>Repellion>State|101|u8|@micro
-Microgames>Repellion>High score|202|u16|0..50
+Microgames>Repellion>High score|202|u16|0..*
 Microgames>Wario Wear>State|170|u8|@micro
-Microgames>Wario Wear>High score|2e0|u16|0..50
+Microgames>Wario Wear>High score|2e0|u16|0..*
 Microgames>Hectic Highway>State|127|u8|@micro
-Microgames>Hectic Highway>High score|24e|u16|0..50
+Microgames>Hectic Highway>High score|24e|u16|0..*
 Microgames>The Maze That Pays>State|140|u8|@micro
-Microgames>The Maze That Pays>High score|280|u16|0..50
+Microgames>The Maze That Pays>High score|280|u16|0..*
 Microgames>Super Wario Bros.>State|137|u8|@micro
-Microgames>Super Wario Bros.>High score|26e|u16|0..50
+Microgames>Super Wario Bros.>High score|26e|u16|0..*
 Microgames>I Spy>State|121|u8|@micro
-Microgames>I Spy>High score|242|u16|0..50
+Microgames>I Spy>High score|242|u16|0..*
 Microgames>Mug Shot>State|14b|u8|@micro
-Microgames>Mug Shot>High score|296|u16|0..50
+Microgames>Mug Shot>High score|296|u16|0..*
 Microgames>Sparring Wario>State|1dc|u8|@micro
-Microgames>Sparring Wario>High score|3b8|u16|0..50
+Microgames>Sparring Wario>High score|3b8|u16|0..*
 Microgames>Log Chop>State|103|u8|@micro
-Microgames>Log Chop>High score|206|u16|0..50
+Microgames>Log Chop>High score|206|u16|0..*
 Microgames>Fruit Shoot>State|120|u8|@micro
-Microgames>Fruit Shoot>High score|240|u16|0..50
+Microgames>Fruit Shoot>High score|240|u16|0..*
 Microgames>Heads Up>State|113|u8|@micro
-Microgames>Heads Up>High score|226|u16|0..50
+Microgames>Heads Up>High score|226|u16|0..*
 Microgames>Boing!>State|123|u8|@micro
-Microgames>Boing!>High score|246|u16|0..50
+Microgames>Boing!>High score|246|u16|0..*
 Microgames>Spare Me>State|12b|u8|@micro
-Microgames>Spare Me>High score|256|u16|0..50
+Microgames>Spare Me>High score|256|u16|0..*
 Microgames>Batter Up>State|128|u8|@micro
-Microgames>Batter Up>High score|250|u16|0..50
+Microgames>Batter Up>High score|250|u16|0..*
 Microgames>Baseline Bash>State|139|u8|@micro
-Microgames>Baseline Bash>High score|272|u16|0..50
+Microgames>Baseline Bash>High score|272|u16|0..*
 Microgames>Butterfly Stroke>State|189|u8|@micro
-Microgames>Butterfly Stroke>High score|312|u16|0..50
+Microgames>Butterfly Stroke>High score|312|u16|0..*
 Microgames>Hammer Toss>State|12e|u8|@micro
-Microgames>Hammer Toss>High score|25c|u16|0..50
+Microgames>Hammer Toss>High score|25c|u16|0..*
 Microgames>Balancing Act>State|129|u8|@micro
-Microgames>Balancing Act>High score|252|u16|0..50
+Microgames>Balancing Act>High score|252|u16|0..*
 Microgames>Putt For Dough>State|147|u8|@micro
-Microgames>Putt For Dough>High score|28e|u16|0..50
+Microgames>Putt For Dough>High score|28e|u16|0..*
 Microgames>Ski Jump>State|13f|u8|@micro
-Microgames>Ski Jump>High score|27e|u16|0..50
+Microgames>Ski Jump>High score|27e|u16|0..*
 Microgames>Mountain Mountin'>State|12c|u8|@micro
-Microgames>Mountain Mountin'>High score|258|u16|0..50
+Microgames>Mountain Mountin'>High score|258|u16|0..*
 Microgames>Guy Scraper>State|135|u8|@micro
-Microgames>Guy Scraper>High score|26a|u16|0..50
+Microgames>Guy Scraper>High score|26a|u16|0..*
 Microgames>Lift & Shout>State|13e|u8|@micro
-Microgames>Lift & Shout>High score|27c|u16|0..50
+Microgames>Lift & Shout>High score|27c|u16|0..*
 Microgames>Pro Curling>State|12d|u8|@micro
-Microgames>Pro Curling>High score|25a|u16|0..50
+Microgames>Pro Curling>High score|25a|u16|0..*
 Microgames>High Hoops>State|13a|u8|@micro
-Microgames>High Hoops>High score|274|u16|0..50
+Microgames>High Hoops>High score|274|u16|0..*
 Microgames>Hurry Hurdles>State|132|u8|@micro
-Microgames>Hurry Hurdles>High score|264|u16|0..50
+Microgames>Hurry Hurdles>High score|264|u16|0..*
 Microgames>Gifted Goalie>State|13b|u8|@micro
-Microgames>Gifted Goalie>High score|276|u16|0..50
+Microgames>Gifted Goalie>High score|276|u16|0..*
 Microgames>Jumpin' Rope>State|105|u8|@micro
-Microgames>Jumpin' Rope>High score|20a|u16|0..50
+Microgames>Jumpin' Rope>High score|20a|u16|0..*
 Microgames>Ring My Bell>State|131|u8|@micro
-Microgames>Ring My Bell>High score|262|u16|0..50
+Microgames>Ring My Bell>High score|262|u16|0..*
 Microgames>Set-n-Spike>State|186|u8|@micro
-Microgames>Set-n-Spike>High score|30c|u16|0..50
+Microgames>Set-n-Spike>High score|30c|u16|0..*
 Microgames>City Surfer>State|187|u8|@micro
-Microgames>City Surfer>High score|30e|u16|0..50
+Microgames>City Surfer>High score|30e|u16|0..*
 Microgames>Snowboard Slalom>State|18a|u8|@micro
-Microgames>Snowboard Slalom>High score|314|u16|0..50
+Microgames>Snowboard Slalom>High score|314|u16|0..*
 Microgames>Punch-Out>State|1d9|u8|@micro
-Microgames>Punch-Out>High score|3b2|u16|0..50
+Microgames>Punch-Out>High score|3b2|u16|0..*
 Microgames>Alien Ambush>State|145|u8|@micro
-Microgames>Alien Ambush>High score|28a|u16|0..50
+Microgames>Alien Ambush>High score|28a|u16|0..*
 Microgames>Scooter Commuter>State|158|u8|@micro
-Microgames>Scooter Commuter>High score|2b0|u16|0..50
+Microgames>Scooter Commuter>High score|2b0|u16|0..*
 Microgames>Space Fighter>State|10a|u8|@micro
-Microgames>Space Fighter>High score|214|u16|0..50
+Microgames>Space Fighter>High score|214|u16|0..*
 Microgames>Stick & Move>State|195|u8|@micro
-Microgames>Stick & Move>High score|32a|u16|0..50
+Microgames>Stick & Move>High score|32a|u16|0..*
 Microgames>Classic Clash I>State|143|u8|@micro
-Microgames>Classic Clash I>High score|286|u16|0..50
+Microgames>Classic Clash I>High score|286|u16|0..*
 Microgames>Bubble Trouble>State|148|u8|@micro
-Microgames>Bubble Trouble>High score|290|u16|0..50
+Microgames>Bubble Trouble>High score|290|u16|0..*
 Microgames>Super Fly>State|168|u8|@micro
-Microgames>Super Fly>High score|2d0|u16|0..50
+Microgames>Super Fly>High score|2d0|u16|0..*
 Microgames>Arrow Space>State|10d|u8|@micro
-Microgames>Arrow Space>High score|21a|u16|0..50
+Microgames>Arrow Space>High score|21a|u16|0..*
 Microgames>Manic Mechanic>State|112|u8|@micro
-Microgames>Manic Mechanic>High score|224|u16|0..50
+Microgames>Manic Mechanic>High score|224|u16|0..*
 Microgames>UFO Assist>State|136|u8|@micro
-Microgames>UFO Assist>High score|26c|u16|0..50
+Microgames>UFO Assist>High score|26c|u16|0..*
 Microgames>Classic Clash II>State|14f|u8|@micro
-Microgames>Classic Clash II>High score|29e|u16|0..50
+Microgames>Classic Clash II>High score|29e|u16|0..*
 Microgames>Mars Ball Destroy>State|14c|u8|@micro
-Microgames>Mars Ball Destroy>High score|298|u16|0..50
+Microgames>Mars Ball Destroy>High score|298|u16|0..*
 Microgames>Hover for Cover>State|11c|u8|@micro
-Microgames>Hover for Cover>High score|238|u16|0..50
+Microgames>Hover for Cover>High score|238|u16|0..*
 Microgames>Scoot or Die>State|15b|u8|@micro
-Microgames>Scoot or Die>High score|2b6|u16|0..50
+Microgames>Scoot or Die>High score|2b6|u16|0..*
 Microgames>Word Up>State|16b|u8|@micro
-Microgames>Word Up>High score|2d6|u16|0..50
+Microgames>Word Up>High score|2d6|u16|0..*
 Microgames>Ninja Pipe Cleaner>State|171|u8|@micro
-Microgames>Ninja Pipe Cleaner>High score|2e2|u16|0..50
+Microgames>Ninja Pipe Cleaner>High score|2e2|u16|0..*
 Microgames>Classic Clash III>State|155|u8|@micro
-Microgames>Classic Clash III>High score|2aa|u16|0..50
+Microgames>Classic Clash III>High score|2aa|u16|0..*
 Microgames>Zero to Hero>State|110|u8|@micro
-Microgames>Zero to Hero>High score|220|u16|0..50
+Microgames>Zero to Hero>High score|220|u16|0..*
 Microgames>Tidal Cave>State|160|u8|@micro
-Microgames>Tidal Cave>High score|2c0|u16|0..50
+Microgames>Tidal Cave>High score|2c0|u16|0..*
 Microgames>Mars Jars>State|167|u8|@micro
-Microgames>Mars Jars>High score|2ce|u16|0..50
+Microgames>Mars Jars>High score|2ce|u16|0..*
 Microgames>Space Escape>State|104|u8|@micro
-Microgames>Space Escape>High score|208|u16|0..50
+Microgames>Space Escape>High score|208|u16|0..*
 Microgames>Ninja Vision>State|182|u8|@micro
-Microgames>Ninja Vision>High score|304|u16|0..50
+Microgames>Ninja Vision>High score|304|u16|0..*
 Microgames>Slick Wheelie>State|162|u8|@micro
-Microgames>Slick Wheelie>High score|2c4|u16|0..50
+Microgames>Slick Wheelie>High score|2c4|u16|0..*
 Microgames>Bam-Fu>State|10e|u8|@micro
-Microgames>Bam-Fu>High score|21c|u16|0..50
+Microgames>Bam-Fu>High score|21c|u16|0..*
 Microgames>Galaxy 2003>State|1db|u8|@micro
-Microgames>Galaxy 2003>High score|3b6|u16|0..50
+Microgames>Galaxy 2003>High score|3b6|u16|0..*
 Microgames>Paper Plane>State|11f|u8|@micro
-Microgames>Paper Plane>High score|23e|u16|0..50
+Microgames>Paper Plane>High score|23e|u16|0..*
 Microgames>Dry Eye>State|118|u8|@micro
-Microgames>Dry Eye>High score|230|u16|0..50
+Microgames>Dry Eye>High score|230|u16|0..*
 Microgames>Parking Prowess>State|12a|u8|@micro
-Microgames>Parking Prowess>High score|254|u16|0..50
+Microgames>Parking Prowess>High score|254|u16|0..*
 Microgames>Butterfingers>State|142|u8|@micro
-Microgames>Butterfingers>High score|284|u16|0..50
+Microgames>Butterfingers>High score|284|u16|0..*
 Microgames>Gold Digger>State|156|u8|@micro
-Microgames>Gold Digger>High score|2ac|u16|0..50
+Microgames>Gold Digger>High score|2ac|u16|0..*
 Microgames>Terminal Velocity>State|115|u8|@micro
-Microgames>Terminal Velocity>High score|22a|u16|0..50
+Microgames>Terminal Velocity>High score|22a|u16|0..*
 Microgames>Chicken Pinch>State|164|u8|@micro
-Microgames>Chicken Pinch>High score|2c8|u16|0..50
+Microgames>Chicken Pinch>High score|2c8|u16|0..*
 Microgames>Boom Box>State|181|u8|@micro
-Microgames>Boom Box>High score|302|u16|0..50
+Microgames>Boom Box>High score|302|u16|0..*
 Microgames>Sloppy Salon>State|10f|u8|@micro
-Microgames>Sloppy Salon>High score|21e|u16|0..50
+Microgames>Sloppy Salon>High score|21e|u16|0..*
 Microgames>Page Panic>State|126|u8|@micro
-Microgames>Page Panic>High score|24c|u16|0..50
+Microgames>Page Panic>High score|24c|u16|0..*
 Microgames>Noodle-Rama>State|169|u8|@micro
-Microgames>Noodle-Rama>High score|2d2|u16|0..50
+Microgames>Noodle-Rama>High score|2d2|u16|0..*
 Microgames>Right in the Eye>State|11d|u8|@micro
-Microgames>Right in the Eye>High score|23a|u16|0..50
+Microgames>Right in the Eye>High score|23a|u16|0..*
 Microgames>I Came, I Saw>State|161|u8|@micro
-Microgames>I Came, I Saw>High score|2c2|u16|0..50
+Microgames>I Came, I Saw>High score|2c2|u16|0..*
 Microgames>Douse the House>State|174|u8|@micro
-Microgames>Douse the House>High score|2e8|u16|0..50
+Microgames>Douse the House>High score|2e8|u16|0..*
 Microgames>Sole Man>State|175|u8|@micro
-Microgames>Sole Man>High score|2ea|u16|0..50
+Microgames>Sole Man>High score|2ea|u16|0..*
 Microgames>Nighttime Allergies>State|17c|u8|@micro
-Microgames>Nighttime Allergies>High score|2f8|u16|0..50
+Microgames>Nighttime Allergies>High score|2f8|u16|0..*
 Microgames>Air Sipplies>State|159|u8|@micro
-Microgames>Air Sipplies>High score|2b2|u16|0..50
+Microgames>Air Sipplies>High score|2b2|u16|0..*
 Microgames>Toast the Ghosts>State|184|u8|@micro
-Microgames>Toast the Ghosts>High score|308|u16|0..50
+Microgames>Toast the Ghosts>High score|308|u16|0..*
 Microgames>Tilt-n-Tumble>State|15c|u8|@micro
-Microgames>Tilt-n-Tumble>High score|2b8|u16|0..50
+Microgames>Tilt-n-Tumble>High score|2b8|u16|0..*
 Microgames>Pompeii Back>State|150|u8|@micro
-Microgames>Pompeii Back>High score|2a0|u16|0..50
+Microgames>Pompeii Back>High score|2a0|u16|0..*
 Microgames>Crash Test, Dummy!>State|124|u8|@micro
-Microgames>Crash Test, Dummy!>High score|248|u16|0..50
+Microgames>Crash Test, Dummy!>High score|248|u16|0..*
 Microgames>Sunny-Side Up>State|154|u8|@micro
-Microgames>Sunny-Side Up>High score|2a8|u16|0..50
+Microgames>Sunny-Side Up>High score|2a8|u16|0..*
 Microgames>Fries With That?>State|16d|u8|@micro
-Microgames>Fries With That?>High score|2da|u16|0..50
+Microgames>Fries With That?>High score|2da|u16|0..*
 Microgames>The Brush Off>State|17e|u8|@micro
-Microgames>The Brush Off>High score|2fc|u16|0..50
+Microgames>The Brush Off>High score|2fc|u16|0..*
 Microgames>Nail Call>State|1da|u8|@micro
-Microgames>Nail Call>High score|3b4|u16|0..50
+Microgames>Nail Call>High score|3b4|u16|0..*
 Microgames>Balloon Fight>State|151|u8|@micro
-Microgames>Balloon Fight>High score|2a2|u16|0..50
+Microgames>Balloon Fight>High score|2a2|u16|0..*
 Microgames>Duck Hunt>State|14e|u8|@micro
-Microgames>Duck Hunt>High score|29c|u16|0..50
+Microgames>Duck Hunt>High score|29c|u16|0..*
 Microgames>Game Boy>State|1bc|u8|@micro
-Microgames>Game Boy>High score|378|u16|0..50
+Microgames>Game Boy>High score|378|u16|0..*
 Microgames>Donkey Kong>State|15a|u8|@micro
-Microgames>Donkey Kong>High score|2b4|u16|0..50
+Microgames>Donkey Kong>High score|2b4|u16|0..*
 Microgames>F-Zero>State|1be|u8|@micro
-Microgames>F-Zero>High score|37c|u16|0..50
+Microgames>F-Zero>High score|37c|u16|0..*
 Microgames>Family Basic>State|15f|u8|@micro
-Microgames>Family Basic>High score|2be|u16|0..50
+Microgames>Family Basic>High score|2be|u16|0..*
 Microgames>Super Mario Bros.>State|179|u8|@micro
-Microgames>Super Mario Bros.>High score|2f2|u16|0..50
+Microgames>Super Mario Bros.>High score|2f2|u16|0..*
 Microgames>Ultra Hand>State|185|u8|@micro
-Microgames>Ultra Hand>High score|30a|u16|0..50
+Microgames>Ultra Hand>High score|30a|u16|0..*
 Microgames>Chiritorie>State|13c|u8|@micro
-Microgames>Chiritorie>High score|278|u16|0..50
+Microgames>Chiritorie>High score|278|u16|0..*
 Microgames>Laser Outlaw>State|149|u8|@micro
-Microgames>Laser Outlaw>High score|292|u16|0..50
+Microgames>Laser Outlaw>High score|292|u16|0..*
 Microgames>Hogan's Alley>State|14a|u8|@micro
-Microgames>Hogan's Alley>High score|294|u16|0..50
+Microgames>Hogan's Alley>High score|294|u16|0..*
 Microgames>Mario Paint: Fly Swatter>State|165|u8|@micro
-Microgames>Mario Paint: Fly Swatter>High score|2ca|u16|0..50
+Microgames>Mario Paint: Fly Swatter>High score|2ca|u16|0..*
 Microgames>Ice Climber>State|1bb|u8|@micro
-Microgames>Ice Climber>High score|376|u16|0..50
+Microgames>Ice Climber>High score|376|u16|0..*
 Microgames>The Legend of Zelda>State|173|u8|@micro
-Microgames>The Legend of Zelda>High score|2e6|u16|0..50
+Microgames>The Legend of Zelda>High score|2e6|u16|0..*
 Microgames>Sheriff>State|172|u8|@micro
-Microgames>Sheriff>High score|2e4|u16|0..50
+Microgames>Sheriff>High score|2e4|u16|0..*
 Microgames>Dr. Mario>State|16e|u8|@micro
-Microgames>Dr. Mario>High score|2dc|u16|0..50
+Microgames>Dr. Mario>High score|2dc|u16|0..*
 Microgames>Racing 112>State|16a|u8|@micro
-Microgames>Racing 112>High score|2d4|u16|0..50
+Microgames>Racing 112>High score|2d4|u16|0..*
 Microgames>Mario Clash>State|163|u8|@micro
-Microgames>Mario Clash>High score|2c6|u16|0..50
+Microgames>Mario Clash>High score|2c6|u16|0..*
 Microgames>Helmet>State|125|u8|@micro
-Microgames>Helmet>High score|24a|u16|0..50
+Microgames>Helmet>High score|24a|u16|0..*
 Microgames>Urban Champion>State|15d|u8|@micro
-Microgames>Urban Champion>High score|2ba|u16|0..50
+Microgames>Urban Champion>High score|2ba|u16|0..*
 Microgames>Stack-Up>State|157|u8|@micro
-Microgames>Stack-Up>High score|2ae|u16|0..50
+Microgames>Stack-Up>High score|2ae|u16|0..*
 Microgames>Metroid>State|16c|u8|@micro
-Microgames>Metroid>High score|2d8|u16|0..50
+Microgames>Metroid>High score|2d8|u16|0..*
 Microgames>Wild Gunman>State|14d|u8|@micro
-Microgames>Wild Gunman>High score|29a|u16|0..50
+Microgames>Wild Gunman>High score|29a|u16|0..*
 Microgames>LazerBlazer>State|146|u8|@micro
-Microgames>LazerBlazer>High score|28c|u16|0..50
+Microgames>LazerBlazer>High score|28c|u16|0..*
 Microgames>Ultra Machine>State|1d7|u8|@micro
-Microgames>Ultra Machine>High score|3ae|u16|0..50
+Microgames>Ultra Machine>High score|3ae|u16|0..*
 Microgames>Praise of Haze II>State|1d4|u8|@micro
-Microgames>Praise of Haze II>High score|3a8|u16|0..50
+Microgames>Praise of Haze II>High score|3a8|u16|0..*
 Microgames>Code Buster>State|1d5|u8|@micro
-Microgames>Code Buster>High score|3aa|u16|0..50
+Microgames>Code Buster>High score|3aa|u16|0..*
 Microgames>Noodle Cup>State|1bf|u8|@micro
-Microgames>Noodle Cup>High score|37e|u16|0..50
+Microgames>Noodle Cup>High score|37e|u16|0..*
 Microgames>Petri Panic>State|1c1|u8|@micro
-Microgames>Petri Panic>High score|382|u16|0..50
+Microgames>Petri Panic>High score|382|u16|0..*
 Microgames>Maze Daze>State|1c6|u8|@micro
-Microgames>Maze Daze>High score|38c|u16|0..50
+Microgames>Maze Daze>High score|38c|u16|0..*
 Microgames>What's the Toadal?>State|1cc|u8|@micro
-Microgames>What's the Toadal?>High score|398|u16|0..50
+Microgames>What's the Toadal?>High score|398|u16|0..*
 Microgames>Find My Behind>State|1cf|u8|@micro
-Microgames>Find My Behind>High score|39e|u16|0..50
+Microgames>Find My Behind>High score|39e|u16|0..*
 Microgames>Cavity Calamity>State|1d1|u8|@micro
-Microgames>Cavity Calamity>High score|3a2|u16|0..50
+Microgames>Cavity Calamity>High score|3a2|u16|0..*
 Microgames>Sphinx Hijinks>State|1c4|u8|@micro
-Microgames>Sphinx Hijinks>High score|388|u16|0..50
+Microgames>Sphinx Hijinks>High score|388|u16|0..*
 Microgames>Gear Head Fred>State|1c8|u8|@micro
-Microgames>Gear Head Fred>High score|390|u16|0..50
+Microgames>Gear Head Fred>High score|390|u16|0..*
 Microgames>Getcha Groove On>State|1ca|u8|@micro
-Microgames>Getcha Groove On>High score|394|u16|0..50
+Microgames>Getcha Groove On>High score|394|u16|0..*
 Microgames>Odd Man Out>State|1c0|u8|@micro
-Microgames>Odd Man Out>High score|380|u16|0..50
+Microgames>Odd Man Out>High score|380|u16|0..*
 Microgames>The Great Cover-Cup>State|1c9|u8|@micro
-Microgames>The Great Cover-Cup>High score|392|u16|0..50
+Microgames>The Great Cover-Cup>High score|392|u16|0..*
 Microgames>Four Leaf Hover>State|1ce|u8|@micro
-Microgames>Four Leaf Hover>High score|39c|u16|0..50
+Microgames>Four Leaf Hover>High score|39c|u16|0..*
 Microgames>Tip the Scale>State|1cd|u8|@micro
-Microgames>Tip the Scale>High score|39a|u16|0..50
+Microgames>Tip the Scale>High score|39a|u16|0..*
 Microgames>The Real McCoy>State|1d2|u8|@micro
-Microgames>The Real McCoy>High score|3a4|u16|0..50
+Microgames>The Real McCoy>High score|3a4|u16|0..*
 Microgames>Identity Crisis>State|1c3|u8|@micro
-Microgames>Identity Crisis>High score|386|u16|0..50
+Microgames>Identity Crisis>High score|386|u16|0..*
 Microgames>Electric Groove Fish>State|1c2|u8|@micro
-Microgames>Electric Groove Fish>High score|384|u16|0..50
+Microgames>Electric Groove Fish>High score|384|u16|0..*
 Microgames>Strength In Numbers>State|1c5|u8|@micro
-Microgames>Strength In Numbers>High score|38a|u16|0..50
+Microgames>Strength In Numbers>High score|38a|u16|0..*
 Microgames>Button Masher>State|1c7|u8|@micro
-Microgames>Button Masher>High score|38e|u16|0..50
+Microgames>Button Masher>High score|38e|u16|0..*
 Microgames>Catterwall>State|1cb|u8|@micro
-Microgames>Catterwall>High score|396|u16|0..50
+Microgames>Catterwall>High score|396|u16|0..*
 Microgames>Focus-Pocus>State|1d0|u8|@micro
-Microgames>Focus-Pocus>High score|3a0|u16|0..50
+Microgames>Focus-Pocus>High score|3a0|u16|0..*
 Microgames>Matchboxes>State|1d3|u8|@micro
-Microgames>Matchboxes>High score|3a6|u16|0..50
+Microgames>Matchboxes>High score|3a6|u16|0..*
 Microgames>Garage Rock>State|1d6|u8|@micro
-Microgames>Garage Rock>High score|3ac|u16|0..50
+Microgames>Garage Rock>High score|3ac|u16|0..*
 Microgames>Dungeon Dilemma>State|1dd|u8|@micro
-Microgames>Dungeon Dilemma>High score|3ba|u16|0..50
+Microgames>Dungeon Dilemma>High score|3ba|u16|0..*
 Microgames>Banana Munch>State|177|u8|@micro
-Microgames>Banana Munch>High score|2ee|u16|0..50
+Microgames>Banana Munch>High score|2ee|u16|0..*
 Microgames>Mirror Mirror>State|176|u8|@micro
-Microgames>Mirror Mirror>High score|2ec|u16|0..50
+Microgames>Mirror Mirror>High score|2ec|u16|0..*
 Microgames>Wrong Way Highway>State|180|u8|@micro
-Microgames>Wrong Way Highway>High score|300|u16|0..50
+Microgames>Wrong Way Highway>High score|300|u16|0..*
 Microgames>Bad Man Bash>State|116|u8|@micro
-Microgames>Bad Man Bash>High score|22c|u16|0..50
+Microgames>Bad Man Bash>High score|22c|u16|0..*
 Microgames>Berry Berry Good>State|193|u8|@micro
-Microgames>Berry Berry Good>High score|326|u16|0..50
+Microgames>Berry Berry Good>High score|326|u16|0..*
 Microgames>Cat Nap>State|197|u8|@micro
-Microgames>Cat Nap>High score|32e|u16|0..50
+Microgames>Cat Nap>High score|32e|u16|0..*
 Microgames>Make My Clay>State|1b7|u8|@micro
-Microgames>Make My Clay>High score|36e|u16|0..50
+Microgames>Make My Clay>High score|36e|u16|0..*
 Microgames>Rough Puff>State|1b6|u8|@micro
-Microgames>Rough Puff>High score|36c|u16|0..50
+Microgames>Rough Puff>High score|36c|u16|0..*
 Microgames>Hard Core>State|17d|u8|@micro
-Microgames>Hard Core>High score|2fa|u16|0..50
+Microgames>Hard Core>High score|2fa|u16|0..*
 Microgames>Cymbalism>State|18d|u8|@micro
-Microgames>Cymbalism>High score|31a|u16|0..50
+Microgames>Cymbalism>High score|31a|u16|0..*
 Microgames>Mashin' Martians>State|18e|u8|@micro
-Microgames>Mashin' Martians>High score|31c|u16|0..50
+Microgames>Mashin' Martians>High score|31c|u16|0..*
 Microgames>Body Block>State|192|u8|@micro
-Microgames>Body Block>High score|324|u16|0..50
+Microgames>Body Block>High score|324|u16|0..*
 Microgames>Funky Fountain>State|194|u8|@micro
-Microgames>Funky Fountain>High score|328|u16|0..50
+Microgames>Funky Fountain>High score|328|u16|0..*
 Microgames>Assembly Line>State|198|u8|@micro
-Microgames>Assembly Line>High score|330|u16|0..50
+Microgames>Assembly Line>High score|330|u16|0..*
 Microgames>What's Your Beef?>State|19a|u8|@micro
-Microgames>What's Your Beef?>High score|334|u16|0..50
+Microgames>What's Your Beef?>High score|334|u16|0..*
 Microgames>Spoon Spectacular>State|1b3|u8|@micro
-Microgames>Spoon Spectacular>High score|366|u16|0..50
+Microgames>Spoon Spectacular>High score|366|u16|0..*
 Microgames>Whoop-De-Doodle>State|18b|u8|@micro
-Microgames>Whoop-De-Doodle>High score|316|u16|0..50
+Microgames>Whoop-De-Doodle>High score|316|u16|0..*
 Microgames>Raging Rhino>State|18c|u8|@micro
-Microgames>Raging Rhino>High score|318|u16|0..50
+Microgames>Raging Rhino>High score|318|u16|0..*
 Microgames>Veg Out>State|191|u8|@micro
-Microgames>Veg Out>High score|322|u16|0..50
+Microgames>Veg Out>High score|322|u16|0..*
 Microgames>Quickie Quiz>State|190|u8|@micro
-Microgames>Quickie Quiz>High score|320|u16|0..50
+Microgames>Quickie Quiz>High score|320|u16|0..*
 Microgames>Cheeky Monkey>State|196|u8|@micro
-Microgames>Cheeky Monkey>High score|32c|u16|0..50
+Microgames>Cheeky Monkey>High score|32c|u16|0..*
 Microgames>Pod Pinch>State|19c|u8|@micro
-Microgames>Pod Pinch>High score|338|u16|0..50
+Microgames>Pod Pinch>High score|338|u16|0..*
 Microgames>Shake!>State|1a8|u8|@micro
-Microgames>Shake!>High score|350|u16|0..50
+Microgames>Shake!>High score|350|u16|0..*
 Microgames>Kettle Mettle>State|1ba|u8|@micro
-Microgames>Kettle Mettle>High score|374|u16|0..50
+Microgames>Kettle Mettle>High score|374|u16|0..*
 Microgames>Alien Laser Hero>State|1e0|u8|@micro
-Microgames>Alien Laser Hero>High score|3c0|u16|0..50
+Microgames>Alien Laser Hero>High score|3c0|u16|0..*
 Microgames>Hare Scare>State|108|u8|@micro
-Microgames>Hare Scare>High score|210|u16|0..50
+Microgames>Hare Scare>High score|210|u16|0..*
 Microgames>Munch a Bunch>State|109|u8|@micro
-Microgames>Munch a Bunch>High score|212|u16|0..50
+Microgames>Munch a Bunch>High score|212|u16|0..*
 Microgames>Lickety-Split>State|111|u8|@micro
-Microgames>Lickety-Split>High score|222|u16|0..50
+Microgames>Lickety-Split>High score|222|u16|0..*
 Microgames>Flower Shower>State|117|u8|@micro
-Microgames>Flower Shower>High score|22e|u16|0..50
+Microgames>Flower Shower>High score|22e|u16|0..*
 Microgames>Go Fer the Tater>State|119|u8|@micro
-Microgames>Go Fer the Tater>High score|232|u16|0..50
+Microgames>Go Fer the Tater>High score|232|u16|0..*
 Microgames>Picture Perfect>State|11b|u8|@micro
-Microgames>Picture Perfect>High score|236|u16|0..50
+Microgames>Picture Perfect>High score|236|u16|0..*
 Microgames>Leafy Greens>State|1b5|u8|@micro
-Microgames>Leafy Greens>High score|36a|u16|0..50
+Microgames>Leafy Greens>High score|36a|u16|0..*
 Microgames>Crane Game>State|199|u8|@micro
-Microgames>Crane Game>High score|332|u16|0..50
+Microgames>Crane Game>High score|332|u16|0..*
 Microgames>Veggie Might>State|130|u8|@micro
-Microgames>Veggie Might>High score|260|u16|0..50
+Microgames>Veggie Might>High score|260|u16|0..*
 Microgames>Mouse Trap>State|144|u8|@micro
-Microgames>Mouse Trap>High score|288|u16|0..50
+Microgames>Mouse Trap>High score|288|u16|0..*
 Microgames>Coconut Catapult>State|152|u8|@micro
-Microgames>Coconut Catapult>High score|2a4|u16|0..50
+Microgames>Coconut Catapult>High score|2a4|u16|0..*
 Microgames>Bug Bite>State|138|u8|@micro
-Microgames>Bug Bite>High score|270|u16|0..50
+Microgames>Bug Bite>High score|270|u16|0..*
 Microgames>Disc O'Dog>State|16f|u8|@micro
-Microgames>Disc O'Dog>High score|2de|u16|0..50
+Microgames>Disc O'Dog>High score|2de|u16|0..*
 Microgames>Fruit Fall>State|106|u8|@micro
-Microgames>Fruit Fall>High score|20c|u16|0..50
+Microgames>Fruit Fall>High score|20c|u16|0..*
 Microgames>Penguin Shuffle>State|17f|u8|@micro
-Microgames>Penguin Shuffle>High score|2fe|u16|0..50
+Microgames>Penguin Shuffle>High score|2fe|u16|0..*
 Microgames>Two Birds, Big Rocks>State|19f|u8|@micro
-Microgames>Two Birds, Big Rocks>High score|33e|u16|0..50
+Microgames>Two Birds, Big Rocks>High score|33e|u16|0..*
 Microgames>Hoppin' Mad>State|133|u8|@micro
-Microgames>Hoppin' Mad>High score|266|u16|0..50
+Microgames>Hoppin' Mad>High score|266|u16|0..*
 Microgames>Worm Squirm>State|178|u8|@micro
-Microgames>Worm Squirm>High score|2f0|u16|0..50
+Microgames>Worm Squirm>High score|2f0|u16|0..*
 Microgames>Kitty Cover>State|17a|u8|@micro
-Microgames>Kitty Cover>High score|2f4|u16|0..50
+Microgames>Kitty Cover>High score|2f4|u16|0..*
 Microgames>The Claw>State|17b|u8|@micro
-Microgames>The Claw>High score|2f6|u16|0..50
+Microgames>The Claw>High score|2f6|u16|0..*
 Microgames>Spunky Monkey>State|183|u8|@micro
-Microgames>Spunky Monkey>High score|306|u16|0..50
+Microgames>Spunky Monkey>High score|306|u16|0..*
 Microgames>Crack Down>State|188|u8|@micro
-Microgames>Crack Down>High score|310|u16|0..50
+Microgames>Crack Down>High score|310|u16|0..*
 Microgames>Raaaarrrrggghh>State|18f|u8|@micro
-Microgames>Raaaarrrrggghh>High score|31e|u16|0..50
+Microgames>Raaaarrrrggghh>High score|31e|u16|0..*
 Microgames>Blow Hole Bridge>State|19d|u8|@micro
-Microgames>Blow Hole Bridge>High score|33a|u16|0..50
+Microgames>Blow Hole Bridge>High score|33a|u16|0..*
 Microgames>The Frog Flap>State|1df|u8|@micro
-Microgames>The Frog Flap>High score|3be|u16|0..50
+Microgames>The Frog Flap>High score|3be|u16|0..*
 Microgames>Wario Bros.>State|19b|u8|@micro
-Microgames>Wario Bros.>High score|336|u16|0..50
+Microgames>Wario Bros.>High score|336|u16|0..*
 Microgames>Hot Dog Hog>State|19e|u8|@micro
-Microgames>Hot Dog Hog>High score|33c|u16|0..50
+Microgames>Hot Dog Hog>High score|33c|u16|0..*
 Microgames>Shingle Smasher>State|1a0|u8|@micro
-Microgames>Shingle Smasher>High score|340|u16|0..50
+Microgames>Shingle Smasher>High score|340|u16|0..*
 Microgames>Produce Pandemonium>State|1bd|u8|@micro
-Microgames>Produce Pandemonium>High score|37a|u16|0..50
+Microgames>Produce Pandemonium>High score|37a|u16|0..*
 Microgames>Laser Vision>State|1a3|u8|@micro
-Microgames>Laser Vision>High score|346|u16|0..50
+Microgames>Laser Vision>High score|346|u16|0..*
 Microgames>Wario Windsock>State|1a9|u8|@micro
-Microgames>Wario Windsock>High score|352|u16|0..50
+Microgames>Wario Windsock>High score|352|u16|0..*
 Microgames>High Treeson>State|1b4|u8|@micro
-Microgames>High Treeson>High score|368|u16|0..50
+Microgames>High Treeson>High score|368|u16|0..*
 Microgames>Rock Paper Scissors>State|1b2|u8|@micro
-Microgames>Rock Paper Scissors>High score|364|u16|0..50
+Microgames>Rock Paper Scissors>High score|364|u16|0..*
 Microgames>Wario Pinball>State|1a1|u8|@micro
-Microgames>Wario Pinball>High score|342|u16|0..50
+Microgames>Wario Pinball>High score|342|u16|0..*
 Microgames>Mix & Match>State|1ad|u8|@micro
-Microgames>Mix & Match>High score|35a|u16|0..50
+Microgames>Mix & Match>High score|35a|u16|0..*
 Microgames>Down & Outie>State|1a2|u8|@micro
-Microgames>Down & Outie>High score|344|u16|0..50
+Microgames>Down & Outie>High score|344|u16|0..*
 Microgames>Thumb Wrestling>State|1a4|u8|@micro
-Microgames>Thumb Wrestling>High score|348|u16|0..50
+Microgames>Thumb Wrestling>High score|348|u16|0..*
 Microgames>Float Your Boat>State|1ab|u8|@micro
-Microgames>Float Your Boat>High score|356|u16|0..50
+Microgames>Float Your Boat>High score|356|u16|0..*
 Microgames>Vermin>State|1ac|u8|@micro
-Microgames>Vermin>High score|358|u16|0..50
+Microgames>Vermin>High score|358|u16|0..*
 Microgames>Apple Shrapnel>State|1af|u8|@micro
-Microgames>Apple Shrapnel>High score|35e|u16|0..50
+Microgames>Apple Shrapnel>High score|35e|u16|0..*
 Microgames>Unexcite Bike>State|1b1|u8|@micro
-Microgames>Unexcite Bike>High score|362|u16|0..50
+Microgames>Unexcite Bike>High score|362|u16|0..*
 Microgames>Hasty Pastry>State|1a5|u8|@micro
-Microgames>Hasty Pastry>High score|34a|u16|0..50
+Microgames>Hasty Pastry>High score|34a|u16|0..*
 Microgames>Wario Facial>State|1a6|u8|@micro
-Microgames>Wario Facial>High score|34c|u16|0..50
+Microgames>Wario Facial>High score|34c|u16|0..*
 Microgames>Grow Wario Grow>State|1a7|u8|@micro
-Microgames>Grow Wario Grow>High score|34e|u16|0..50
+Microgames>Grow Wario Grow>High score|34e|u16|0..*
 Microgames>Loot Scoot>State|1aa|u8|@micro
-Microgames>Loot Scoot>High score|354|u16|0..50
+Microgames>Loot Scoot>High score|354|u16|0..*
 Microgames>Airpain>State|1b0|u8|@micro
-Microgames>Airpain>High score|360|u16|0..50
+Microgames>Airpain>High score|360|u16|0..*
 Microgames>Wario Kendo>State|1b8|u8|@micro
-Microgames>Wario Kendo>High score|370|u16|0..50
+Microgames>Wario Kendo>High score|370|u16|0..*
 Microgames>Bug Birdie>State|1ae|u8|@micro
-Microgames>Bug Birdie>High score|35c|u16|0..50
+Microgames>Bug Birdie>High score|35c|u16|0..*
 Microgames>Sinking Feeling>State|1b9|u8|@micro
-Microgames>Sinking Feeling>High score|372|u16|0..50
+Microgames>Sinking Feeling>High score|372|u16|0..*
 Microgames>Wario's Adventure>State|1e1|u8|@micro
-Microgames>Wario's Adventure>High score|3c2|u16|0..50
+Microgames>Wario's Adventure>High score|3c2|u16|0..*

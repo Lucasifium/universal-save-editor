@@ -4,13 +4,13 @@
 !text|0|GKB
 !sum|u32|u8|b9c8|befc|b9c4
 !sum|u32|u8|40|1003c|1003c
-Party>Money|b0ac|u32|0..408097
+Party>Money|b0ac|u32|0..*
 %Characters|3208|44|Kalas=0|Xelha=1|Gibari=2|Lyude=3|Savyna=4|Mizuti=5
-Level|a|u8|-
-HP|0|u16|-
-Max HP|2|u16|-
+Level|a|u8|1..*
+HP|0|u16|0..*
+Max HP|2|u16|1..*
 Deck Class|b|u8|0..6
-Attack|18|f32|-
-Defense|1c|f32|-
-Agility|20|f32|-
-Vitality|24|f32|-
+Attack|18|f32|0..*
+Defense|1c|f32|0..*
+Agility|20|f32|0..*
+Vitality|24|f32|0..*

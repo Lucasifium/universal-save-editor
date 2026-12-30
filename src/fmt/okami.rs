@@ -5,7 +5,7 @@
 //! Offsets and checksum from Shintensu's OriginEdit (MIT), checked against public saves.
 
 use super::bytes::{le16, le32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Okami HD save";
@@ -46,8 +46,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, slot) in d.chunks_exact(SLOT).enumerate().filter(|(_, s)| used(s)) {
         let at = n * SLOT;
         let name = format!("Slot {}", n + 1);
-        // The highest in public saves.
-        b.ranged(&["General", &name, "Money"], at + MONEY, Kind::U32, 0, i64::from(le32(slot, MONEY)).max(193_177));
+        b.ranged(&["General", &name, "Money"], at + MONEY, Kind::U32, 0, OPEN);
         for (label, off, most) in [("Praise", PRAISE, 1100), ("Total praise", TOTAL_PRAISE, 7120)] {
             b.ranged(&["General", &name, label], at + off, Kind::U16, 0, most.max(i64::from(le16(slot, off))));
         }
@@ -59,7 +58,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (page, list) in [("Items", &ITEMS[..]), ("Treasures", &TREASURES[..])] {
             for &(item, off) in list {
                 let row = if many { format!("{item} ({name})") } else { item.to_string() };
-                b.shown(&[page, &row, "Count"], at + off, Kind::U16);
+                b.open(&[page, &row, "Count"], at + off, Kind::U16);
             }
         }
     }
@@ -91,7 +90,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/General/Slot 1/Money", 5000.into()).unwrap();
-        assert!(!doc.editable.contains_key("/Items/Golden Peach/Count"));
+        assert!(doc.editable.contains_key("/Items/Golden Peach/Count"));
         doc.set("/General/Slot 1/Max ink", 153_600.into()).unwrap();
         assert!(doc.set("/General/Slot 1/Health", 6001.into()).is_err());
         let out = doc.to_bytes().unwrap();

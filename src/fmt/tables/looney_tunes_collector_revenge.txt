@@ -3,5 +3,5 @@
 !text|1|MARC
 !is|8f|ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 @items|1=Life Atoms|30=Martian Ammo
-Gold|8c|u16|0..755
-&Items|6e|2|15|items|0|u8|1|u8|-
+Gold|8c|u16|0..*
+&Items|6e|2|15|items|0|u8|1|u8|1..*

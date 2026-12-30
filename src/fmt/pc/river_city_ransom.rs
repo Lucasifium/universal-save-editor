@@ -2,16 +2,13 @@
 //! are, then every character that can be played or met. The money is one amount, kept with each
 //! character that has been played.
 
-use super::super::fields::{unique, Builder, Checksum, Kind};
+use super::super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::{Walk, ODD};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "River City Ransom: Underground save";
 const VERSION: u32 = 9;
-/// The highest of both in public saves.
-const MOST_MONEY: i64 = 14_274;
-const MOST_XP: i64 = 967_789;
 const MOST_PEOPLE: u32 = 200;
 
 struct Person<'a> {
@@ -66,7 +63,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (at, money) = all[0].money;
     let path = ["Player", tx("Money")];
     b.info(&["Player", tx("Name")], all[0].name);
-    b.ranged(&path, at, Kind::U32, 0, MOST_MONEY.max(money.into()));
+    b.ranged(&path, at, Kind::U32, 0, OPEN);
     for other in all[1..].iter().filter(|p| p.xp.1 > 0 && p.money.1 == money) {
         b.mirror(&path, other.money.0);
     }
@@ -74,7 +71,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for p in all.iter().filter(|p| p.xp.1 > 0) {
         // Without experience a character has not been played, so it stays at one or more.
         let name = unique(&mut seen, p.name);
-        b.ranged(&["Characters", &name, tx("Experience")], p.xp.0, Kind::U32, 1, MOST_XP.max(p.xp.1.into()));
+        b.ranged(&["Characters", &name, tx("Experience")], p.xp.0, Kind::U32, 1, OPEN);
         b.info(&["Characters", &name, tx("Max health")], p.health);
     }
     Ok(b.finish(KIND, Checksum::None))
@@ -112,12 +109,12 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Characters"].as_object().unwrap().keys().collect::<Vec<_>>(), ["Rudy", "Glen", "Rudy (2)"]);
-        doc.set("/Player/Money", 14_000.into()).unwrap();
-        doc.set("/Characters/Glen/Experience", 900_000.into()).unwrap();
+        doc.set("/Player/Money", 500_000.into()).unwrap();
+        doc.set("/Characters/Glen/Experience", 1_000_000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let all = people(&out).unwrap();
-        assert_eq!(all.iter().map(|p| p.money.1).collect::<Vec<_>>(), [14_000, 0, 14_000, 14_000]);
-        assert_eq!(all[2].xp.1, 900_000);
+        assert_eq!(all.iter().map(|p| p.money.1).collect::<Vec<_>>(), [500_000, 0, 500_000, 500_000]);
+        assert_eq!(all[2].xp.1, 1_000_000);
         assert!(!looks(&d[..60]));
     }
 

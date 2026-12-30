@@ -6,7 +6,7 @@
 //! up to a multiple of 512 bytes, and its last 16 are a changed MD5 of everything before them.
 
 use super::super::bytes::{le32_or_0, put32, u16_at, u32_at};
-use super::super::fields::{read, Builder, Checksum, Kind};
+use super::super::fields::{read, Builder, Checksum, Kind, OPEN};
 use super::super::sums::crc32;
 use super::ODD;
 use crate::tree::TreeDoc;
@@ -40,10 +40,6 @@ const DIFFICULTIES: &[&str] = &["Easy", "Medium", "Hard", "Insane", "Custom"];
 /// The difficulty, the number of its values, and those 27 values stand this far before the end of
 /// the player's block, with four more numbers after them.
 const DIFFICULTY_FROM_END: usize = 132;
-/// The highest in public saves.
-const MOST_SALVAGE: i64 = 6005;
-const MOST_ORE: i64 = 4;
-const MOST_CRATES: i64 = 73;
 
 const GUNS: &[(&str, &str)] = &[
     ("arc_welder", "Arc Welder"),
@@ -190,10 +186,9 @@ fn values(b: &mut Builder, d: &[u8], at: usize, path: impl Fn(&'static str, &str
         b.ranged(&p, place, kind, 0, most);
     };
     let (player, end) = blocks[PLAYER];
-    let salvage = i64::from(u32_at(w, player)? as i32).max(MOST_SALVAGE);
-    put(b, path("Player", "", "Salvage"), at + player, Kind::I32, salvage);
-    put(b, path("Player", "", "Ore mined"), at + player + 4, Kind::I32, MOST_ORE);
-    put(b, path("Player", "", "Supply crates destroyed"), at + player + 8, Kind::I32, MOST_CRATES);
+    put(b, path("Player", "", "Salvage"), at + player, Kind::I32, OPEN);
+    put(b, path("Player", "", "Ore mined"), at + player + 4, Kind::I32, OPEN);
+    put(b, path("Player", "", "Supply crates destroyed"), at + player + 8, Kind::I32, OPEN);
     let p = path("Player", "", "Difficulty");
     b.named(&p.iter().map(String::as_str).collect::<Vec<_>>(), at + end.checked_sub(DIFFICULTY_FROM_END)?, Kind::U32, DIFFICULTIES);
     let time = blocks[TIME].0;

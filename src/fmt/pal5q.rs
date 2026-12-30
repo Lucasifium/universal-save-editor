@@ -3,7 +3,7 @@
 //! No checksum.
 
 use super::bytes::{le32_or_0, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -26,7 +26,7 @@ fn bag(d: &[u8], at: usize) -> Option<usize> {
     let mut last = 0;
     for i in 0..n {
         let (id, count) = (u32_at(d, at + 4 + 8 * i)?, u32_at(d, at + 8 + 8 * i)?);
-        if id <= last || count > 99 {
+        if id <= last || count > 99_999 {
             return None;
         }
         last = id;
@@ -47,17 +47,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for &at in &people {
         let id = le32_or_0(d, at - 4);
         let Some((_, name)) = HEROES.iter().find(|(n, _)| *n == id) else { continue };
-        for (label, k) in [("Level", 12), ("Experience", 16), (tx("Max HP"), 24), (tx("Max MP"), 32), (tx("Qi"), 36)] {
-            b.shown(&["Heroes", name, label], at + k, Kind::U32);
-        }
-        for (label, k, lo) in [("HP", 20, 1), ("MP", 28, 0)] {
-            b.ranged(&["Heroes", name, label], at + k, Kind::U32, lo, le32_or_0(d, at + k + 4).into());
+        for (label, k, lo) in [("Level", 12, 1), ("Experience", 16, 0), ("HP", 20, 1), (tx("Max HP"), 24, 1), ("MP", 28, 0), (tx("Max MP"), 32, 0), (tx("Qi"), 36, 0)] {
+            b.ranged(&["Heroes", name, label], at + k, Kind::U32, lo, OPEN);
         }
     }
     let at = people.last().map_or(0, |p| p + BAG);
     if let Some(n) = bag(d, at) {
         for i in 0..n {
-            b.shown(&["Items", &format!("Item {}", le32_or_0(d, at + 4 + 8 * i))], at + 8 + 8 * i, Kind::U32);
+            b.ranged(&["Items", &format!("Item {}", le32_or_0(d, at + 4 + 8 * i))], at + 8 + 8 * i, Kind::U32, 1, open_to(99_999));
         }
     }
     Ok(b.finish(KIND, Checksum::None))
@@ -98,9 +95,8 @@ mod tests {
         assert_eq!(doc.view["Heroes"]["Jiang Cheng"], json!({"Level": 22, "Experience": 7777, "HP": 761, "Max HP": 800, "MP": 456, "Max MP": 460, "Qi": 7}));
         assert_eq!(doc.view["Items"], json!({"Item 1": 24, "Item 2": 86, "Item 5": 54}));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Heroes/Jiang Cheng/HP", json!(800)).unwrap();
-        assert!(doc.set("/Heroes/Jiang Cheng/HP", json!(801)).is_err());
-        assert_eq!(crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap().view["Heroes"]["Jiang Cheng"]["HP"], json!(800));
+        doc.set("/Items/Item 5", json!(99)).unwrap();
+        assert_eq!(crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap().view["Items"]["Item 5"], json!(99));
     }
 
     #[test]

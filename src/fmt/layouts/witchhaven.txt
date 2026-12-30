@@ -1,5 +1,5 @@
 Hero>Level|14d|i32|-
-Hero>Score|151|i32|0..320474
+Hero>Score|151|i32|0..*
 Hero>Health|155|i32|1..200
 Hero>Armor|15d|i32|0..300
 Weapons>Fist|41|i32|0..1

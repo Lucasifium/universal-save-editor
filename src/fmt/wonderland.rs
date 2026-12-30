@@ -65,9 +65,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Player", "Name"], text(4, name_end));
     for (group, bag) in [("Player", &now), ("Before this adventure", &before)] {
-        // The highest in public saves.
-        for (i, (name, most)) in [("Coins", 1), ("Coins collected", 1), ("Stars", 1), ("Score", 1270)].into_iter().enumerate() {
-            b.ranged(&[group, name], bag.end + 4 * i, Kind::I32, 0, most);
+        for (i, name) in ["Coins", "Coins collected", "Stars", "Score"].into_iter().enumerate() {
+            b.open(&[group, name], bag.end + 4 * i, Kind::I32);
         }
         // The bag is a square of up to seven rows; a smaller one could lose what is in it.
         let least = (1..=7).find(|n| n * n >= bag.names.len()).unwrap_or(7);
@@ -115,7 +114,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Player"]["Bag"], &doc.view["Player"]["Coins"], &doc.view["Before this adventure"]["Coins"]), (&json!("Shard"), &json!(12), &json!(7)));
-        doc.set("/Player/Score", 900.into()).unwrap();
+        doc.set("/Player/Coins", 500.into()).unwrap();
         doc.set("/Player/Bag size", 7.into()).unwrap();
         assert!(doc.set("/Player/Bag size", 8.into()).is_err());
         let out = doc.to_bytes().unwrap();

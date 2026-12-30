@@ -4,6 +4,7 @@
 //!
 //! What the values are and their limits: inventory-crawler (Slydee23, MIT).
 
+use super::fields::OPEN;
 use super::jsondoc::{Builder, Field};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -221,8 +222,6 @@ const UNLOCKED: &str = "AchievementsUnlocked";
 const UPGRADES: &str = "Upgrades";
 const REST: &str = tx("Other values");
 const SLOTS: &str = tx("Gem slots");
-/// The most coins in public saves.
-const COINS: i64 = 488_094;
 
 pub fn looks(text: &str) -> bool {
     text.trim_start().starts_with('{') && text.contains("\"ProgressionSaveData\": {") && text.contains("\"PowerUpLevelsUnlocked\": [") && text.contains("\"CharactersPurchased\": [")
@@ -236,7 +235,7 @@ fn place(file: &Value, list: &str, id: &str) -> Option<usize> {
 pub fn parse(text: &str) -> Option<TreeDoc> {
     let mut b = Builder::new(text)?;
     let coins = b.num(&format!("{PROGRESS}/TotalCoins"))?;
-    b.made(&["Progress", "Coins"], coins, Field::Int(0, COINS.max(coins)), "coins");
+    b.made(&["Progress", "Coins"], coins, Field::Int(0, OPEN), "coins");
     let known = |b: &Builder, list: &str, id: &str| place(&b.file, list, id).is_some();
     for (id, name, most) in POWER_UPS {
         match place(&b.file, LEVELS, id) {

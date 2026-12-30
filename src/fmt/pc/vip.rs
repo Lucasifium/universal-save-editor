@@ -1,7 +1,7 @@
 //! V.I.P. saves (`vip<number>.sav`): the score.
 
 use super::super::bytes::le32;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -12,8 +12,6 @@ const SCORE: usize = 0x40;
 const WHOLE: usize = 0x6C;
 /// The scores to beat, eight bytes each: the points and the number of the row.
 const TABLE: usize = 0x70;
-/// The highest in public saves.
-const MOST: i64 = 9_131_600;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN
@@ -28,7 +26,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let mut b = Builder::new(d);
     for (label, at) in [(tx("Score"), SCORE), (tx("Total score"), WHOLE)] {
-        b.ranged(&["Score", label], at, Kind::U32, 0, MOST.max(le32(d, at).into()));
+        b.ranged(&["Score", label], at, Kind::U32, 0, OPEN);
     }
     b.info(&["Score", tx("Time")], String::from_utf8_lossy(&d[1..6]));
     Ok(b.finish(KIND, Checksum::None))
@@ -56,9 +54,8 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Score/Score", MOST.into()).unwrap();
-        assert!(doc.set("/Score/Score", (MOST + 1).into()).is_err());
-        assert_eq!(le32(&doc.to_bytes().unwrap(), SCORE), MOST as u32);
+        doc.set("/Score/Score", 1_234_567.into()).unwrap();
+        assert_eq!(le32(&doc.to_bytes().unwrap(), SCORE), 1_234_567 as u32);
         assert!(!looks(&vec![0; LEN]));
     }
 

@@ -6,7 +6,7 @@
 //! HardWar-SaveEdit's notes on the last patch, "UIM.06".
 
 use super::super::bytes::u32_at;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::tree::TreeDoc;
 
@@ -62,8 +62,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let name = d[you + v.name..].iter().take(20).take_while(|c| c.is_ascii_graphic() || **c == b' ').map(|c| char::from(*c));
     b.info(&["Pilot", "Name"], name.collect::<String>());
-    // The highest in public saves.
-    b.ranged(&["Pilot", "Money"], you + v.cash, Kind::I32, 0, 16_781_865);
+    b.ranged(&["Pilot", "Money"], you + v.cash, Kind::I32, 0, OPEN);
     let (moths, first, addresses) = list(d, MOTH_LIST, v.moth).ok_or(ODD)?;
     let sits_in = u32_at(d, you + v.place);
     if let Some(i) = (0..moths).find(|i| u32_at(d, addresses + i * 4) == sits_in) {

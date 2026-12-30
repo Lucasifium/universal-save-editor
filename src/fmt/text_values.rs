@@ -1,7 +1,7 @@
 //! Saves that keep their values as plain text. A reader points at the numbers it knows and only
 //! the text of a changed one is rewritten, so the rest of the file stays byte for byte the same.
 
-use super::fields::Wrap;
+use super::fields::{is_open, most_as_text, Wrap};
 use crate::tree::{child, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -52,9 +52,9 @@ impl Backend for Text {
             self.check(*id, v)?;
             let leaf = &self.leaves[*id];
             let text = match leaf.kind {
-                Kind::Whole(low, high) => crate::tree::int_in(v, low.into(), high.into(), "This")?.to_string(),
+                Kind::Whole(low, high) => crate::tree::int_in(v, low.into(), most_as_text(high).into(), "This")?.to_string(),
                 Kind::Decimal(_, _, places) => format!("{:.places$}", v.as_f64().unwrap_or_default()),
-                Kind::Padded(low, high, places) => format!("{:.places$}", crate::tree::int_in(v, low.into(), high.into(), "This")? as f64),
+                Kind::Padded(low, high, places) => format!("{:.places$}", crate::tree::int_in(v, low.into(), most_as_text(high).into(), "This")? as f64),
                 Kind::Tick => u8::from(v == &Value::Bool(true)).to_string(),
                 Kind::Flag => (v == &Value::Bool(true)).to_string(),
                 Kind::Piece => {
@@ -111,12 +111,15 @@ impl Backend for Text {
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.leaves[leaf].kind {
-            Kind::Whole(low, high) | Kind::Padded(low, high, _) => crate::tree::int_in(v, low.into(), high.into(), "This").map(|_| ()),
+            Kind::Whole(low, high) | Kind::Padded(low, high, _) => crate::tree::int_in(v, low.into(), most_as_text(high).into(), "This").map(|_| ()),
             Kind::Decimal(low, high, _) if v.as_f64().is_some_and(|n| (low..=high).contains(&n)) => Ok(()),
             Kind::Decimal(low, high, _) => Err(format!("must be between {low} and {high}")),
             Kind::Tick | Kind::Flag | Kind::Bit(..) | Kind::Piece if v.is_boolean() => Ok(()),
             Kind::Tick | Kind::Flag | Kind::Bit(..) | Kind::Piece => Err("must be on or off".into()),
         }
+    }
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].kind, Kind::Whole(_, hi) | Kind::Padded(_, hi, _) if is_open(hi))
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())

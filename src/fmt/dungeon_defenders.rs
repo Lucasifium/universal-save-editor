@@ -4,7 +4,7 @@
 //! the name, which the name of the hero's class follows.
 
 use super::bytes::{i32_at, size_at, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::sums::crc32_bzip2;
 use super::ue3pkg::{chunk, pack_chunk};
 use crate::i18n::tx;
@@ -70,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // The classes are named after their first costume.
         b.info(&["Heroes", &name, "Class"], if class == "Recruit" { "Monk" } else if class == "Initiate" { "Huntress" } else { &class });
         b.ranged(&["Heroes", &name, "Level"], at, Kind::U32, 1, 74);
-        b.ranged(&["Heroes", &name, "Experience"], at + 4 + 4 * POINTS, Kind::U32, 0, 3_279_707);
+        b.ranged(&["Heroes", &name, "Experience"], at + 4 + 4 * POINTS, Kind::U32, 0, OPEN);
         for (i, label) in
             [tx("Hero health"), tx("Hero speed"), tx("Hero damage"), tx("Casting rate"), tx("Ability 1"), tx("Ability 2"), tx("Tower health"), tx("Tower attack rate"), tx("Tower damage"), tx("Tower range")].into_iter().enumerate()
         {

@@ -2,15 +2,13 @@
 //! packed one after the other, each decimal number as the byte 0xCA and four more, highest first.
 
 use super::super::bytes::be32;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{open_to, Builder, Checksum, Kind};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "Theos: Cities of Myth save";
 const HEAD: &[u8] = b"\x07\x00\x00\x00\x06\x00\x00\x00HEADER";
-/// The highest in public saves.
-const MOST: i64 = 225_885;
 
 /// The treasury is the one group of six that starts with three numbers, then a yes or no and a
 /// fourth number. The money comes first.
@@ -31,7 +29,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let mut b = Builder::new(d);
     b.big_endian = true;
-    b.ranged(&["City", tx("Drachmas")], money(d).ok_or(ODD)?, Kind::F32, 0, MOST);
+    b.ranged(&["City", tx("Drachmas")], money(d).ok_or(ODD)?, Kind::F32, 0, open_to(999_999_000));
     Ok(b.finish(KIND, Checksum::None))
 }
 
@@ -61,10 +59,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["City"]["Drachmas"], 6_250.0);
-        doc.set("/City/Drachmas", MOST.into()).unwrap();
-        assert!(doc.set("/City/Drachmas", (MOST + 1).into()).is_err());
+        doc.set("/City/Drachmas", 1_234_567.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(parse(&out).unwrap().view["City"]["Drachmas"], MOST as f64);
+        assert_eq!(parse(&out).unwrap().view["City"]["Drachmas"], 1_234_567 as f64);
         assert!(!looks(&vec![0; d.len()]));
         for n in 0..d.len() {
             looks(&d[..n]);

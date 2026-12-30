@@ -1,6 +1,6 @@
 @item|0=Empty|1=Super Mushroom|2=Fire Flower|3=Super Leaf|4=Frog Suit|5=Tanooki Suit|6=Hammer Suit|7=Lakitu's Cloud|8=P-Wing|9=Starman|10=Anchor|11=Hammer|12=Warp Whistle|13=Music Box
 #Slot|1000|3
-General>Lives|a|u16|1..134
+General>Lives|a|u16|1..*
 General>Coins|1f8|u8|0..99
 %Items>Place|1ce|1|36
 Item|0|u8|@item

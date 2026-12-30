@@ -6,7 +6,7 @@
 //! and a number, and `IVMG` lists the same pairs again. The first version of the game had one `PPIV` and `PLYR`.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::ops::Range;
 
@@ -80,16 +80,13 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 continue;
             }
             b.ranged(&[&slot, "Level"], p.start + LEVEL + 1, Kind::U32, 1, 40);
-            // The highest in public saves.
-            b.ranged(&[&slot, "Experience"], p.start + XP + 1, Kind::U32, 0, 2_004_954);
-            // The highest in public saves.
-            b.ranged(&[&slot, "Ability points"], p.start + POINTS + 1, Kind::U32, 0, 15);
+            b.ranged(&[&slot, "Experience"], p.start + XP + 1, Kind::U32, 0, OPEN);
+            b.ranged(&[&slot, "Ability points"], p.start + POINTS + 1, Kind::U32, 0, OPEN);
         }
         let Some(bag) = part(b"IVPD").or_else(|| part(b"PPIV")) else { continue };
         let Some(at) = memchr::memmem::rfind(&d[bag.clone()], &MIRIAN).map(|i| bag.start + i + MIRIAN.len()) else { continue };
         let path = [slot.as_str(), "Mirian"];
-        // The highest in public saves.
-        b.ranged(&path, at, Kind::U32, 0, 30_025);
+        b.ranged(&path, at, Kind::U32, 0, OPEN);
         // The other list has it too, among those of other people.
         let Some(list) = part(b"IVMG").or_else(|| part(b"PLYR")) else { continue };
         let copy = memchr::memmem::find_iter(&d[list.clone()], &MIRIAN).map(|i| list.start + i + MIRIAN.len()).filter(|&c| u32_at(d, c) == u32_at(d, at)).last();
@@ -142,11 +139,11 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Game 1"]["Level"], &doc.view["Game 1"]["Mirian"]), (&12.into(), &510.into()));
         assert!(doc.view.get("Game 2").is_none());
-        doc.set("/Game 1/Mirian", 30_025.into()).unwrap();
+        doc.set("/Game 1/Mirian", 77_777.into()).unwrap();
         doc.set("/Game 1/Ability points", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
-        assert_eq!(memchr::memmem::find_iter(&out, &[&MIRIAN[..], &30_025u32.to_le_bytes()].concat()).count(), 2);
+        assert_eq!(memchr::memmem::find_iter(&out, &[&MIRIAN[..], &77_777u32.to_le_bytes()].concat()).count(), 2);
     }
 
     #[test]

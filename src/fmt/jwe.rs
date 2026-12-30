@@ -15,7 +15,7 @@
 //! 8 text and its length, 10 yes or no, 11 a short number, 12 and 13 two or three floats), all
 //! big-endian. Every park has its money and its genomes there.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::spaced;
 use crate::tree::{int_in, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -305,8 +305,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 // ---- Jurassic World Evolution 2 ----
 
-/// The highest in public saves.
-const MOST_CASH: i64 = 984_973_422;
 
 /// A value of `careerdb` and where it stands.
 enum Db {
@@ -428,7 +426,7 @@ fn second(file: &[u8], d: &[u8], career: &Map<String, Value>) -> Option<TreeDoc>
     }
     for (name, park) in &all {
         if let Some(Db::Whole(at)) = park.get("CurrentCash") {
-            b.ranged(&["Parks", name, "Money"], *at, Kind::I64, 0, MOST_CASH);
+            b.ranged(&["Parks", name, "Money"], *at, Kind::I64, 0, OPEN);
         }
         if let Some(Db::Float(at)) = park.get("CurrentIslandRating") {
             let share = f32::from_be_bytes(d[*at..*at + 4].try_into().ok()?);

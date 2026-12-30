@@ -2,7 +2,7 @@
 //! to four characters of 130 bytes. No checksum. The order of the values is the one ScummVM uses.
 
 use super::super::bytes::{i32_at, le16};
-use super::super::fields::{unique, Builder, Checksum, Kind};
+use super::super::fields::{open_to, unique, Builder, Checksum, Kind, OPEN};
 use super::{dos_text, ODD};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -43,12 +43,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut seen = vec![];
     for (at, own) in people(d).ok_or(ODD)? {
         let who = unique(&mut seen, &own);
-        for (i, name) in [tx("Hit points"), tx("Max hit points"), "Magic", "Max magic"].into_iter().enumerate() {
-            b.shown(&["Characters", &who, name], at + HEALTH + 2 * i, Kind::I16);
+        for (i, (name, least)) in [(tx("Hit points"), 1), (tx("Max hit points"), 1), ("Magic", 0), ("Max magic", 0)].into_iter().enumerate() {
+            b.ranged(&["Characters", &who, name], at + HEALTH + 2 * i, Kind::I16, least, open_to(9_999));
         }
         for (i, [level, experience]) in SKILLS.into_iter().enumerate() {
             b.ranged(&["Skills", &who, level], at + LEVELS + i, Kind::U8, 1, 10);
-            b.ranged(&["Skills", &who, experience], at + EXPERIENCE + 4 * i, Kind::I32, 0, 86_829);
+            b.ranged(&["Skills", &who, experience], at + EXPERIENCE + 4 * i, Kind::I32, 0, OPEN);
         }
     }
     Ok(b.finish(KIND, Checksum::None))
@@ -78,7 +78,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Skills"]["Bran"]["Fighter experience"], 1024);
+        doc.set("/Characters/Bran/Max magic", 40.into()).unwrap();
         doc.set("/Skills/Alda/Mage level", 5.into()).unwrap();
+        d[PEOPLE + 2 * PERSON + HEALTH + 6] = 40;
         d[PEOPLE + LEVELS + 2] = 5;
         assert_eq!(doc.to_bytes().unwrap(), d);
     }

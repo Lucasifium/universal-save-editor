@@ -2,8 +2,8 @@ Game>Health|55|u16|1..100
 Game>Bolts|29|u16|0..999
 Game>Nukes|2B|u16|0..999
 Game>Potions|2D|u16|0..999
-Keys>Red|2F|u16|-
-Keys>Yellow|31|u16|-
-Keys>Green|33|u16|-
-Keys>Blue|35|u16|-
+Keys>Red|2F|u16|0..*
+Keys>Yellow|31|u16|0..*
+Keys>Green|33|u16|0..*
+Keys>Blue|35|u16|0..*
 Game>Level|27|u16|-

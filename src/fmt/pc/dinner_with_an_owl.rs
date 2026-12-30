@@ -1,7 +1,7 @@
 //! Dinner With an Owl saves (`save.001`): lines of text with the state of every script and, near
 //! the end, the values of the story. Every number stands in its line twice.
 
-use super::super::fields::{Builder, Checksum};
+use super::super::fields::{open_to, Builder, Checksum};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -10,8 +10,7 @@ use std::sync::Arc;
 
 const KIND: &str = "Dinner With an Owl save";
 const HEAD: &[u8] = b"mann\r\nnone\r\n";
-/// With the highest in public saves.
-const NUMBERS: [(&str, &str, i64); 2] = [("tag", "Day", 18), ("neustart", "Restarts", 6)];
+const NUMBERS: [(&str, &str, i64); 2] = [("tag", "Day", open_to(99_999)), ("neustart", "Restarts", open_to(99_999))];
 const EVENTS: [(&str, &str); 5] = [
     ("erste_begegnung", "First meeting held"),
     ("gearbeitet", "Worked today"),
@@ -54,7 +53,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     for (name, label, most) in NUMBERS {
         if let Some((n, _)) = number(d, name) {
-            b.count(&["Story", label], n, 0, most.max(n), name.into());
+            b.count(&["Story", label], n, 0, most, name.into());
         }
     }
     for (name, label) in EVENTS {
@@ -91,7 +90,6 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Story/Day", 18.into()).unwrap();
         doc.set("/Events/Owl dead", true.into()).unwrap();
-        assert!(doc.set("/Story/Day", 100.into()).is_err());
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("\r\ni;tag;18;no;;18\r\n") && out.contains("\r\ni;eule_tot;1;no;;1\r\n"));
         assert_eq!(out.len(), d.len() + 2);

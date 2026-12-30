@@ -4,7 +4,7 @@
 !crc16arc|0|352|352|11
 @upgrade|0=Not available|1=On sale|3=Bought
 General>Gold|335|u32|0..99999
-General>Tank HP|305|u16|-
+General>Tank HP|305|u16|1..*
 Tank upgrades>Upgrade 1|2f1|u8|@upgrade
 Tank upgrades>Upgrade 2|2f2|u8|@upgrade
 Tank upgrades>Upgrade 3|2f3|u8|@upgrade

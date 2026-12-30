@@ -6,7 +6,7 @@
 //! see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::le16;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND_1: &str = "Shenmue I save";
@@ -108,9 +108,8 @@ fn values(b: &mut Builder, d: &[u8], g: &Game, slot: Option<&str>, start: usize)
         let path: Vec<&str> = slot.into_iter().chain(path).collect();
         b.ranged(&path, at, kind, 0, most);
     };
-    // The highest in public saves.
     add(b, ["Ryo", "Money"], at(g.money), Kind::U32, 999_999);
-    add(b, ["Ryo", "Tokens"], at(g.tokens), Kind::U32, 186);
+    add(b, ["Ryo", "Tokens"], at(g.tokens), Kind::U32, OPEN);
     for ((list, from, count), title) in g.moves.into_iter().zip(["Hand moves", "Leg moves", "Throws"]) {
         let names = names(list);
         for i in 0..usize::from(d[at(count)]).min(20 + 8 * usize::from(g.ids.is_none())) {

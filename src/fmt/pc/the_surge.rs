@@ -4,7 +4,7 @@
 //! the same hash, with eight zero bytes behind each name.
 
 use super::super::bytes::{be32_or_0, le32_or_0, put32, u32_at};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::super::zlib::{unzlib, zlib};
 use super::ODD;
 use crate::i18n::tx;
@@ -15,8 +15,6 @@ const KIND_2: &str = "The Surge 2 save";
 const MARK: [u8; 4] = [0xFF, 0xB2, 0x5A, 0x53];
 const HEAD: usize = 100;
 const LEVEL: usize = 0x28;
-/// The highest in public saves.
-const MOST_SCRAP: i64 = 1_246_621;
 
 /// The first game keeps the player at a fixed place.
 const CARRIED_1: usize = 0x4B4;
@@ -122,8 +120,7 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&d);
     b.big_endian = true;
     for (name, at) in [(tx("Tech scrap carried"), carried), (tx("Tech scrap banked"), banked)] {
-        let now = f32::from_bits(be32_or_0(&d, at)) as i64;
-        b.ranged(&["Player", name], at, Kind::F32Int, 0, MOST_SCRAP.max(now));
+        b.ranged(&["Player", name], at, Kind::F32Int, 0, OPEN);
     }
     b.info(&["Player", tx("Core level")], level);
     if first {
@@ -187,13 +184,13 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view["Player"]["Tech scrap carried"], carried);
             assert_eq!(doc.view["Player"]["Tech scrap banked"], banked);
-            doc.set("/Player/Tech scrap banked", MOST_SCRAP.into()).unwrap();
+            doc.set("/Player/Tech scrap banked", 1_234_567.into()).unwrap();
             assert!(doc.set("/Player/Tech scrap banked", 20_000_000.into()).is_err());
             let out = doc.to_bytes().unwrap();
             let (was, now) = (unpack(&d).unwrap(), unpack(&out).unwrap());
             assert!(was.iter().zip(&now).filter(|(a, b)| a != b).count() <= 4);
             let back = parse(&out).unwrap();
-            assert_eq!(back.view["Player"]["Tech scrap banked"], MOST_SCRAP);
+            assert_eq!(back.view["Player"]["Tech scrap banked"], 1_234_567);
             assert_eq!(back.view["Player"]["Tech scrap carried"], carried);
         }
     }

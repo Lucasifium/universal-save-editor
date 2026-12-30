@@ -3,7 +3,7 @@ tab = "Character"
 accent = [110, 60, 140]
 kind = "The Summoning save"
 markers = ["/Character/Next level at", "/Skills/Wizardry"]
-subtitle = "You can change the character's experience."
+subtitle = "You can change the character's level, health and magic points, attributes and skill levels."
 
 [[sections]]
 title = "Character"

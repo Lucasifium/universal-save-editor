@@ -18,7 +18,7 @@ Attack|3|u8|0..150
 Defense|4|u8|0..210
 Points|10|u32|0..99999
 %Weapons|798|2|Zhao Yun=0|Guan Yu=1|Zhang Fei=2|Xiahou Dun=3|Dian Wei=4|Xu Zhu=5|Zhou Yu=6|Lu Xun=7|Taishi Ci=8|Diao Chan=9|Zhuge Liang=10|Cao Cao=11|Lu Bu=12|Sun Shang Xiang=13|Liu Bei=14|Sun Jian=15|Sun Quan=16|Dong Zhuo=17|Yuan Shao=18|Ma Chao=19|Huang Zhong=20|Xiahou Yuan=21|Zhang Liao=22|Sima Yi=23|Lu Meng=24|Gan Ning=25|Jiang Wei=26|Zhang Jiao=27|Xu Huang=28|Zhang He=29|Zhen Ji=30|Huang Gai=31|Sun Ce=32|Wei Yan=33|Pang Tong=34|Meng Huo=35|Zhu Rong=36|Da Qiao=37|Xiao Qiao=38|Cao Ren=39|Zhou Tai=40|Yue Ying=41
-Experience|0|u16|0..36002
+Experience|0|u16|0..*
 %
 Items>Peacock Urn|7f6|u8|@twenty
 Items>Dragon Amulet|7f7|u8|@twenty

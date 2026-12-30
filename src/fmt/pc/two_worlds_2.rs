@@ -3,7 +3,7 @@
 //! and the world as zlib data. The hero's numbers follow the name of the store in the hero's bag.
 
 use super::super::bytes::{le32_or_0, put32};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::super::zlib::{unzlib_up_to, zlib};
 use super::ODD;
 use crate::tree::TreeDoc;
@@ -57,10 +57,10 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
     let d = unzlib_up_to(&outer[body(outer).ok_or(ODD)?..], BIGGEST).ok_or(ODD)?;
     let at = hero(&d).ok_or(ODD)?;
     let mut b = Builder::new(&d);
-    b.shown(&["Hero", "Level"], at + LEVEL, Kind::U16);
+    b.ranged(&["Hero", "Level"], at + LEVEL, Kind::U16, 1, OPEN);
     b.info(&["Hero", "Experience"], le32_or_0(&d, at + EXPERIENCE));
-    b.ranged(&["Hero", "Attribute points"], at + ATTRIBUTE_POINTS, Kind::U16, 0, 32_324);
-    b.ranged(&["Hero", "Skill points"], at + SKILL_POINTS, Kind::U16, 0, 2120);
+    b.ranged(&["Hero", "Attribute points"], at + ATTRIBUTE_POINTS, Kind::U16, 0, OPEN);
+    b.ranged(&["Hero", "Skill points"], at + SKILL_POINTS, Kind::U16, 0, OPEN);
     b.ranged(&["Hero", "Aura"], at + AURA, Kind::U32, 0, i32::MAX.into());
     b.inside(outer, pack);
     Ok(b.finish(KIND, Checksum::None))

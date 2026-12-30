@@ -92,6 +92,9 @@ pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MARK) && d.get(HEAD..HEAD + 2) == Some(b"//") && super::find_bytes(&clear(&d[HEAD..]), b"\n[HeadEnd]").is_some()
 }
 
+/// For numbers whose highest value in the game isn't known.
+const NO_LIMIT: i64 = i32::MAX as i64;
+
 #[derive(Clone, Debug)]
 struct Place {
     at: Range<usize>,
@@ -184,36 +187,34 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
             if let Some((n, at)) = block.number("Money") {
-                // The highest in public saves.
-                s.add("Game", None, "Money", n, Some(Place { at, fresh: false, least: 0, most: 309_076 }));
+                s.add("Game", None, "Money", n, Some(Place { at, fresh: false, least: 0, most: NO_LIMIT }));
             }
         } else if block.is(PERSON) && block.find("Exp").is_some() {
             // Enemies stand in the same list, without experience.
             let Some(name) = block.words("PersonName") else { continue };
             let row = super::fields::unique(&mut names, &name);
-            // Where nothing says how high the game goes, the value is only shown.
             for (label, name, least, most) in [
-                ("Level", "Level", 1, Some(99)),
-                ("Experience", "Exp", 0, Some(499)),
-                (tx("Unused points"), "NotUsePoint", 0, None),
-                (tx("Job level"), "JobLevel", 1, None),
-                (tx("Job experience"), "JobExp", 0, Some(499)),
-                (tx("Unused job points"), "NotUseJobPoint", 0, None),
-                ("HP", "HP", 1, None),
-                (tx("Max HP"), "MaxHP", 1, None),
-                ("SP", "SP", 0, None),
-                (tx("Max SP"), "MaxSP", 0, None),
-                (tx("Strength"), "Strength", 0, None),
-                (tx("Vitality"), "Vitality", 0, None),
-                (tx("Agility"), "Agile", 0, None),
-                (tx("Dexterity"), "Dexterity", 0, None),
-                (tx("Intelligence"), "Intelligence", 0, None),
-                (tx("Wisdom"), "Wisdom", 0, None),
-                (tx("Charm"), "Charm", 0, None),
-                (tx("Luck"), "Luck", 0, None),
+                ("Level", "Level", 1, 99),
+                ("Experience", "Exp", 0, 499),
+                (tx("Unused points"), "NotUsePoint", 0, NO_LIMIT),
+                (tx("Job level"), "JobLevel", 1, NO_LIMIT),
+                (tx("Job experience"), "JobExp", 0, 499),
+                (tx("Unused job points"), "NotUseJobPoint", 0, NO_LIMIT),
+                ("HP", "HP", 1, NO_LIMIT),
+                (tx("Max HP"), "MaxHP", 1, NO_LIMIT),
+                ("SP", "SP", 0, NO_LIMIT),
+                (tx("Max SP"), "MaxSP", 0, NO_LIMIT),
+                (tx("Strength"), "Strength", 0, NO_LIMIT),
+                (tx("Vitality"), "Vitality", 0, NO_LIMIT),
+                (tx("Agility"), "Agile", 0, NO_LIMIT),
+                (tx("Dexterity"), "Dexterity", 0, NO_LIMIT),
+                (tx("Intelligence"), "Intelligence", 0, NO_LIMIT),
+                (tx("Wisdom"), "Wisdom", 0, NO_LIMIT),
+                (tx("Charm"), "Charm", 0, NO_LIMIT),
+                (tx("Luck"), "Luck", 0, NO_LIMIT),
             ] {
                 if let Some((n, at)) = block.number(name) {
-                    s.add("Characters", Some(&row), label, n, most.map(|most| Place { at, fresh: false, least, most }));
+                    s.add("Characters", Some(&row), label, n, Some(Place { at, fresh: false, least, most }));
                 }
             }
         } else if block.is(GEM) || block.is(TOOL) {
@@ -282,10 +283,10 @@ mod tests {
     fn each_file_opens_and_changes() {
         assert_eq!(changed(&story(), "/Game/Money", json!(5)), json!({"Game": {"Chapter": "第六章  選擇", "Battle": "罪與罰的鎮魂歌", "Money": 5}}));
         assert_eq!(changed(&items(), "/Items/Item 4", json!(99)), json!({"Items": {"Item 1": 90, "Item 4": 99}, "Gems": {"Gem 4": 2}}));
-        let view = changed(&party(), "/Characters/西撒/Experience", json!(9));
+        let view = changed(&party(), "/Characters/西撒/HP", json!(9));
         assert_eq!(view["Characters"].as_object().unwrap().len(), 2);
         assert_eq!(view["Characters"]["西撒"]["Level"], 47);
-        assert_eq!(view["Characters"]["西撒"]["Experience"], 9);
+        assert_eq!(view["Characters"]["西撒"]["HP"], 9);
         assert_eq!(view["Characters"]["西撒"]["Job experience"], 409);
         assert_eq!(view["Characters"]["西撒 (2)"]["Level"], 9);
     }

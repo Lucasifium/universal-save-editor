@@ -2,7 +2,7 @@
 //! name: 0 starts a table, 1 ends one, 2 is a decimal, 3 a text and 4 a yes or no. No checksum.
 
 use super::bytes::{size_at, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Krater save";
@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             [Token::Text(name), Token::Text("name")] => {
                 if let Some(at) = waiting.take() {
                     let name = unique(&mut seen, name.trim());
-                    b.ranged(&["Characters", &name, "Experience"], at, Kind::F32Int, 0, 850);
+                    b.ranged(&["Characters", &name, "Experience"], at, Kind::F32Int, 0, OPEN);
                     names.push((name, at));
                 }
             }

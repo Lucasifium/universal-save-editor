@@ -1,7 +1,7 @@
 !kind|Hyrule Warriors Legends save
 !size|39462
 !is|0|00261015
-Player>Rupees|de|u32:0:24|0..3357757
+Player>Rupees|de|u32:0:24|0..*
 Materials>Metal Plate|1924|u16|0..999
 Materials>Monster Tooth|1926|u16|0..999
 Materials>Old Rag|1928|u16|0..999

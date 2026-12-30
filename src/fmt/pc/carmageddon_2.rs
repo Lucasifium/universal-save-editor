@@ -2,7 +2,7 @@
 //! car, the credits and the car's upgrades.
 
 use super::super::bytes::{le32, u32_at};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -22,8 +22,6 @@ const UPGRADES: usize = 0x310;
 const SLOTS: usize = 0x31C;
 /// The game never has more slots than this for one of the three.
 const MOST_SLOTS: u32 = 30;
-/// The highest in public saves.
-const MOST_CREDITS: i64 = 6_603_230;
 
 fn text(d: &[u8]) -> Option<&str> {
     let end = memchr::memchr(0, d)?;
@@ -54,7 +52,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Saves", &save, "Driver"], text(&r[DRIVER..CAR]).unwrap_or_default());
         b.info(&["Saves", &save, "Car"], car.split('.').next().unwrap_or_default().to_uppercase());
         b.info(&["Saves", &save, "Race group"], u64::from(le32(r, GROUP)) + 1);
-        b.ranged(&["Saves", &save, "Credits"], at + CREDITS, Kind::U32, 0, MOST_CREDITS.max(le32(r, CREDITS).into()));
+        b.ranged(&["Saves", &save, "Credits"], at + CREDITS, Kind::U32, 0, OPEN);
         for (k, name) in ["Armor", "Power", "Offensive"].into_iter().enumerate() {
             let fitted = le32(r, UPGRADES + 4 * k);
             b.ranged(&["Saves", &save, name], at + UPGRADES + 4 * k, Kind::U32, 0, le32(r, SLOTS + 4 * k).max(fitted).into());
@@ -89,7 +87,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Saves"]["Save 1"]["Car"], "EAGLE3");
-        doc.set("/Saves/Save 2/Credits", 6_603_230.into()).unwrap();
+        doc.set("/Saves/Save 2/Credits", 9_999_999.into()).unwrap();
         doc.set("/Saves/Save 2/Armor", 7.into()).unwrap();
         assert!(doc.set("/Saves/Save 2/Offensive", 1.into()).is_err());
         doc.set("/Saves/Save 1/Game completed", true.into()).unwrap();

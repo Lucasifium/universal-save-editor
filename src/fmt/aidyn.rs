@@ -5,7 +5,7 @@
 //! Layout from the facts in blackgamma7/Aidyn, checked against public saves.
 
 use super::bytes::be32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::mpk;
 use super::sums::crc32_msb;
 use crate::tree::TreeDoc;
@@ -151,7 +151,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
         }
         let from = i * NOTE;
         let slot = format!("Save {}", i + 1);
-        b.ranged(&[&slot, "General", "Gold"], from + GOLD / 8, Kind::U32, 0, 284_862);
+        b.ranged(&[&slot, "General", "Gold"], from + GOLD / 8, Kind::U32, 0, OPEN);
         let mut seen = vec![0];
         for sheet in sheets() {
             let who = bits(note, sheet, 8);

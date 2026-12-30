@@ -3,7 +3,7 @@
 //! games (from The Traitor Soul on) keep eight more bytes before the name.
 
 use super::bytes::{f32_at, size16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "FATE save";
@@ -67,22 +67,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let p = places(d).ok_or("not a FATE save")?;
     let mut b = Builder::new(d);
     b.info(&["Hero", "Name"], d[p.name.0..p.name.1].iter().map(|b| super::bethesda::cp1252(*b)).collect::<String>());
-    b.shown(&["Hero", "Level"], p.level + LEVEL, Kind::I32);
-    b.shown(&["Hero", "Experience"], p.level + LEVEL + 4, Kind::I32);
-    // The highest in public saves.
-    b.ranged(&["Hero", "Gold"], p.attributes + 40, Kind::I32, 0, 100_000_000);
-    b.shown(&["Hero", "Fame"], p.level + FAME, Kind::I32);
+    b.ranged(&["Hero", "Level"], p.level + LEVEL, Kind::I32, 1, open_to(9_999));
+    b.open(&["Hero", "Experience"], p.level + LEVEL + 4, Kind::I32);
+    b.ranged(&["Hero", "Gold"], p.attributes + 40, Kind::I32, 0, OPEN);
+    b.open(&["Hero", "Fame"], p.level + FAME, Kind::I32);
     for (now, max, at) in [("Health", "Max health", HEALTH), ("Stamina", "Max stamina", STAMINA), ("Mana", "Max mana", MANA)] {
-        b.shown(&["Hero", now], p.level + at, Kind::F32);
-        b.shown(&["Hero", max], p.level + at + 4, Kind::I32);
+        b.ranged(&["Hero", now], p.level + at, Kind::F32, 0, open_to(9_999_999));
+        b.ranged(&["Hero", max], p.level + at + 4, Kind::I32, 1, open_to(9_999_999));
     }
-    b.shown(&["Points", "Attribute points"], p.level + POINTS, Kind::I32);
-    b.shown(&["Points", "Skill points"], p.level + POINTS + 4, Kind::I32);
+    b.open(&["Points", "Attribute points"], p.level + POINTS, Kind::I32);
+    b.open(&["Points", "Skill points"], p.level + POINTS + 4, Kind::I32);
     for (i, n) in ["Strength", "Dexterity", "Vitality", "Magic"].iter().enumerate() {
-        b.shown(&["Attributes", n], p.attributes + 8 * i, Kind::I32);
+        b.ranged(&["Attributes", n], p.attributes + 8 * i, Kind::I32, 0, open_to(1_000_000));
     }
     for (i, n) in SKILLS.iter().enumerate() {
-        b.shown(&["Skills", n], p.level + SKILLS_AT + 4 * i, Kind::I32);
+        b.open(&["Skills", n], p.level + SKILLS_AT + 4 * i, Kind::I32);
     }
     Ok(b.finish(KIND, Checksum::None))
 }
@@ -127,6 +126,8 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!((&doc.view["Hero"]["Name"], &doc.view["Hero"]["Gold"], &doc.view["Attributes"]["Vitality"]), (&json!("Finn"), &json!(250), &json!(25)));
             doc.set("/Hero/Gold", 5000.into()).unwrap();
+            doc.set("/Skills/Bow", 12.into()).unwrap();
+            doc.set("/Hero/Health", 99.5.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             assert_eq!(parse(&out).unwrap().view, doc.view);
         }

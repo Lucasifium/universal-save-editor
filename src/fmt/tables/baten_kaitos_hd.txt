@@ -12,10 +12,10 @@
 Party>Money|8e18|u32|0..99999
 %Characters|f74|44|Kalas=0|Xelha=1|Gibari=2|Lyude=3|Savyna=4|Mizuti=5
 Level|a|u8|1..99
-HP|0|u16|-
-Max HP|2|u16|-
+HP|0|u16|0..*9999
+Max HP|2|u16|1..*9999
 Deck Class|b|u8|0..6
-Attack|18|f32|-
-Defense|1c|f32|-
-Agility|20|f32|-
-Vitality|24|f32|-
+Attack|18|f32|0..*
+Defense|1c|f32|0..*
+Agility|20|f32|0..*
+Vitality|24|f32|0..*

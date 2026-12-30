@@ -3,7 +3,7 @@
 //! and mana as negative numbers. Names are in Big5, padded with spaces.
 
 use super::super::bytes::{i32_at, le32, put32};
-use super::super::fields::{unique, Builder, Checksum};
+use super::super::fields::{unique, Builder, Checksum, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -13,8 +13,6 @@ const KIND: &str = "Sanguo Lizhi Zhuan 2 save";
 /// The officers in the party, by their place in the list; -1 is nobody.
 const PARTY: std::ops::Range<usize> = 0x10..0x40;
 const MONEY: usize = 0x2DC;
-/// The highest in public saves.
-const MOST_MONEY: i64 = 9_979_999;
 /// The officers: where the first one is and how long each is.
 const OFFICERS: usize = 0x3C28;
 const LONG: usize = 0x208;
@@ -52,7 +50,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let mut b = Builder::new(d);
     let money = turned(d, MONEY).ok_or(ODD)?;
-    b.count(&["Story", tx("Money")], money, 0, MOST_MONEY.max(money), MONEY.to_string());
+    b.count(&["Story", tx("Money")], money, 0, OPEN, MONEY.to_string());
     let mut seen = vec![];
     for place in PARTY.step_by(4) {
         let Some(at) = usize::try_from(le32(d, place) as i32).ok().and_then(|n| n.checked_mul(LONG)).map(|n| OFFICERS + n) else { continue };

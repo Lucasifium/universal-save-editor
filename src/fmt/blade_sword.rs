@@ -3,7 +3,7 @@
 //! two games share the layout; the parts of the second are named with a third number.
 
 use super::bytes::{le32_or_0, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -48,9 +48,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let next = i64::from(le32_or_0(d, at + 4));
     b.ranged(&["Hero", "Experience"], at, Kind::U32, 0, next);
     b.info(&["Hero", tx("Next level")], next);
-    b.ranged(&["Hero", "Money"], at + 0xC, Kind::U32, 0, 13_207_089);
-    b.shown(&["Hero", "Life"], at + 0x10, Kind::U32);
-    b.shown(&["Hero", "Mana"], at + 0x14, Kind::U32);
+    b.ranged(&["Hero", "Money"], at + 0xC, Kind::U32, 0, OPEN);
+    b.ranged(&["Hero", "Life"], at + 0x10, Kind::U32, 1, OPEN);
+    b.open(&["Hero", "Mana"], at + 0x14, Kind::U32);
     Ok(b.finish(kind, Checksum::None))
 }
 

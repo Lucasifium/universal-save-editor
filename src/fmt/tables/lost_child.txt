@@ -3,15 +3,15 @@
 !is|0|06000000
 !le|10|u32|99999999
 !not|146d4|u32
-!le|146d4|u32|99
-!le|1497b|u32|99
-Party>Money|10|u32|0..867145
-Party>Blue karma|4|u32|0..1015480
-Party>Purple karma|8|u32|0..1145824
-Party>Red karma|c|u32|0..1112121
-Hayato>Level|146d4|u32|-
-Hayato>HP|146d8|u32|-
-Hayato>MP|146dc|u32|-
-Lua>Level|1497b|u32|-
-Lua>HP|1497f|u32|-
-Lua>MP|14983|u32|-
+!le|146d4|u32|9999
+!le|1497b|u32|9999
+Party>Money|10|u32|0..*99999999
+Party>Blue karma|4|u32|0..*
+Party>Purple karma|8|u32|0..*
+Party>Red karma|c|u32|0..*
+Hayato>Level|146d4|u32|1..*9999
+Hayato>HP|146d8|u32|1..*
+Hayato>MP|146dc|u32|0..*
+Lua>Level|1497b|u32|1..*9999
+Lua>HP|1497f|u32|1..*
+Lua>MP|14983|u32|0..*

@@ -2,7 +2,7 @@
 //! value, XORed with a short repeating key.
 
 use super::super::bytes::le32;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -12,8 +12,6 @@ const KEY: &[u8; 8] = b"dgrswfb!";
 const LEN: usize = 77_824;
 const ROW: usize = 24;
 const NAME: usize = 20;
-/// The highest in public saves.
-const MOST: i64 = 4_595_300;
 
 /// Totals, by the name the save uses.
 const TOTALS: [(&str, &str); 14] = [
@@ -60,12 +58,12 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
     }
     for (code, name) in TOTALS {
         if let Some(at) = find(&d, code) {
-            b.ranged(&["Records", tx(name)], at, Kind::U32, 0, MOST.max(le32(&d, at).into()));
+            b.ranged(&["Records", tx(name)], at, Kind::U32, 0, OPEN);
         }
     }
     for i in 0..10 {
         if let Some(at) = find(&d, &format!("ScoreRankScore_{i}")) {
-            b.ranged(&["Best scores", &(i + 1).to_string(), tx("Score")], at, Kind::U32, 0, MOST.max(le32(&d, at).into()));
+            b.ranged(&["Best scores", &(i + 1).to_string(), tx("Score")], at, Kind::U32, 0, OPEN);
         }
     }
     b.inside(outer, |_, d| xor(d));
@@ -96,11 +94,10 @@ mod tests {
         assert_eq!(doc.view["Records"]["Perfect wins"], 393);
         assert_eq!(doc.view["Hidden characters"], serde_json::json!({"Billy Kane": {"Unlocked": true}, "Saiki": {"Unlocked": false}}));
         doc.set("/Hidden characters/Saiki/Unlocked", true.into()).unwrap();
-        doc.set("/Best scores/2/Score", MOST.into()).unwrap();
-        assert!(doc.set("/Best scores/2/Score", (MOST + 1).into()).is_err());
+        doc.set("/Best scores/2/Score", 1_234_567.into()).unwrap();
         let out = xor(&doc.to_bytes().unwrap());
         assert_eq!(le32(&out, find(&out, "UnlockChar").unwrap()), 3);
-        assert_eq!(le32(&out, find(&out, "ScoreRankScore_1").unwrap()), MOST as u32);
+        assert_eq!(le32(&out, find(&out, "ScoreRankScore_1").unwrap()), 1_234_567);
         assert!(!looks(&vec![0; LEN]));
     }
 

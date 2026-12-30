@@ -1,4 +1,4 @@
-General>Shiny objects|8|u32:1:31|0..26830
+General>Shiny objects|8|u32:1:31|0..*
 General>Golden spatulas|c|u32:1:31|0..100
 General>Maximum health|0|u32:1:31|3..6
 General>Socks to trade in|88|u32:17:15|0..80

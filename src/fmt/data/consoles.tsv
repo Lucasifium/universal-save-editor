@@ -283,7 +283,7 @@ aw	Status|Gold hearts	1B5	u8	0	4	-
 aw	Status|Keys	1B1	u8	0	9	-
 aw	Status|Matchsticks	1B2	u8	0	9	-
 aw	Status|Firecrackers	1B3	u8	0	6	-
-aw	Status|Steps	108	u32	0	11554	-
+aw	Status|Steps	108	u32	0	*	-
 aw	Status|Bubbles popped	1A4	u16	0	65535	-
 aw	Status|Firecrackers collected	1A2	u16	0	65535	-
 aw	Status|Times saved	1A8	u16	0	65535	-
@@ -394,182 +394,182 @@ awh	Figurines|Incense Burner|Owned	11	b5	0	0	-
 awh	Figurines|Peacock Figurine|Owned	11	b6	0	0	-
 awh	Figurines|Otter Figurine|Owned	11	b7	0	0	-
 awh	Figurines|Duck Figurine|Owned	12	b0	0	0	-
-ml1	Status|Coins	50	u32	0	3253	-
-ml1	Brothers|Mario|HP	0	u16	1	-	-
-ml1	Brothers|Mario|BP	2	u16	0	-	-
-ml1	Brothers|Mario|Experience	1C	u32	0	6005	-
-ml1	Bonus points|Mario|HP	6	u16	0	-	-
-ml1	Bonus points|Mario|BP	A	u16	0	-	-
-ml1	Bonus points|Mario|Power	E	u16	0	-	-
-ml1	Bonus points|Mario|Defense	12	u16	0	-	-
-ml1	Bonus points|Mario|Speed	16	u16	0	-	-
-ml1	Bonus points|Mario|Stache	1A	u16	0	-	-
-ml1	Brothers|Luigi|HP	28	u16	1	-	-
-ml1	Brothers|Luigi|BP	2A	u16	0	-	-
-ml1	Brothers|Luigi|Experience	44	u32	0	6005	-
-ml1	Bonus points|Luigi|HP	2E	u16	0	-	-
-ml1	Bonus points|Luigi|BP	32	u16	0	-	-
-ml1	Bonus points|Luigi|Power	36	u16	0	-	-
-ml1	Bonus points|Luigi|Defense	3A	u16	0	-	-
-ml1	Bonus points|Luigi|Speed	3E	u16	0	-	-
-ml1	Bonus points|Luigi|Stache	42	u16	0	-	-
-ml1	Items|Mushroom	54	u8	0	-	-
-ml1	Items|Super Mushroom	55	u8	0	-	-
-ml1	Items|Ultra Mushroom	56	u8	0	-	-
-ml1	Items|Max Mushroom	57	u8	0	-	-
-ml1	Items|Nut	58	u8	0	-	-
-ml1	Items|Super Nut	59	u8	0	-	-
-ml1	Items|Ultra Nut	5A	u8	0	-	-
-ml1	Items|Max Nut	5B	u8	0	-	-
-ml1	Items|Syrup	5C	u8	0	-	-
-ml1	Items|Super Syrup	5D	u8	0	-	-
-ml1	Items|Ultra Syrup	5E	u8	0	-	-
-ml1	Items|Max Syrup	5F	u8	0	-	-
-ml1	Items|1-up	60	u8	0	-	-
-ml1	Items|1-up Super	61	u8	0	-	-
-ml1	Items|Golden Mushroom	62	u8	0	-	-
-ml1	Items|Refreshing Herb	63	u8	0	-	-
-ml1	Items|Boo Biscuit	64	u8	0	-	-
-ml1	Items|Red Pepper	65	u8	0	-	-
-ml1	Items|Green Pepper	66	u8	0	-	-
-ml1	Items|Woohoo Blend	67	u8	0	-	-
-ml1	Items|Hoohoo Blend	68	u8	0	-	-
-ml1	Items|Chuckle Blend	69	u8	0	-	-
-ml1	Items|Teehee Blend	6A	u8	0	-	-
-ml1	Items|Hoolumbian	6B	u8	0	-	-
-ml1	Items|Chuckoccino	6C	u8	0	-	-
-ml1	Items|Teeheespresso	6D	u8	0	-	-
-ml1	Pants|Work Pants	74	u8	0	-	-
-ml1	Pants|Work Jeans	75	u8	0	-	-
-ml1	Pants|Bean Pants	76	u8	0	-	-
-ml1	Pants|Bean Trouser	77	u8	0	-	-
-ml1	Pants|Blue Jeans	78	u8	0	-	-
-ml1	Pants|Parasol Pants	79	u8	0	-	-
-ml1	Pants|Hard Pants	7A	u8	0	-	-
-ml1	Pants|Heart Pants	7B	u8	0	-	-
-ml1	Pants|Plaid Trouser	7C	u8	0	-	-
-ml1	Pants|#1 Trouser	7D	u8	0	-	-
-ml1	Pants|Safety Slack	7E	u8	0	-	-
-ml1	Pants|Shroom Pants	7F	u8	0	-	-
-ml1	Pants|Shroom Bell	80	u8	0	-	-
-ml1	Pants|Shroom Slack	81	u8	0	-	-
-ml1	Pants|Peachy Jeans	82	u8	0	-	-
-ml1	Pants|Mushwin Pants	83	u8	0	-	-
-ml1	Pants|Mushluck Pants	84	u8	0	-	-
-ml1	Pants|Scandal Jeans	85	u8	0	-	-
-ml1	Pants|Street Jeans	86	u8	0	-	-
-ml1	Pants|Tropic Slack	87	u8	0	-	-
-ml1	Pants|Hermetic Pants	88	u8	0	-	-
-ml1	Pants|Beanstar Pants	89	u8	0	-	-
-ml1	Pants|Peasley Slack	8A	u8	0	-	-
-ml1	Pants|Queen B. Jeans	8B	u8	0	-	-
-ml1	Pants|B. Brand Jeans	8C	u8	0	-	-
-ml1	Pants|Heart Slack	8D	u8	0	-	-
-ml1	Pants|Casual Slack	8E	u8	0	-	-
-ml1	Pants|Bubbles's Gear	8F	u8	0	-	-
-ml1	Pants|Smart Pants	90	u8	0	-	-
-ml1	Pants|School Slack	91	u8	0	-	-
-ml1	Pants|Oho Jee Wear	92	u8	0	-	-
-ml1	Pants|Oho Gear	93	u8	0	-	-
-ml1	Pants|Casual Coral	94	u8	0	-	-
-ml1	Pants|Piranha Suit	95	u8	0	-	-
-ml1	Pants|Anuboo Jeans	96	u8	0	-	-
-ml1	Pants|Ancient Pants	97	u8	0	-	-
-ml1	Pants|Harhall's Pants	98	u8	0	-	-
-ml1	Pants|Wool Trouser	99	u8	0	-	-
-ml1	Pants|Random Slack	9A	u8	0	-	-
-ml1	Pants|Iron Pants	9B	u8	0	-	-
-ml1	Pants|Cosmic Pants	9C	u8	0	-	-
-ml1	Pants|Hoohooros Slack	9D	u8	0	-	-
-ml1	Pants|Muddy Jeans	9E	u8	0	-	-
-ml1	Pants|Flower Pants	9F	u8	0	-	-
-ml1	Pants|Bat Wear	A0	u8	0	-	-
-ml1	Pants|Stealth Suit	A1	u8	0	-	-
-ml1	Pants|Stone Slacks	A2	u8	0	-	-
-ml1	Pants|Defense Pants	A3	u8	0	-	-
-ml1	Pants|Wellness Wear	A4	u8	0	-	-
-ml1	Pants|Guard Slacks	A5	u8	0	-	-
-ml1	Pants|Revenge Jeans	A6	u8	0	-	-
-ml1	Pants|Daredevil Pants	A7	u8	0	-	-
-ml1	Pants|Rescue Suit	A8	u8	0	-	-
-ml1	Pants|Space Suit	A9	u8	0	-	-
-ml1	Badges|Bean Badge	AC	u8	0	-	-
-ml1	Badges|Castle Badge	AD	u8	0	-	-
-ml1	Badges|Pea Badge	AE	u8	0	-	-
-ml1	Badges|Bean B. Badge	AF	u8	0	-	-
-ml1	Badges|Counter Badge	B0	u8	0	-	-
-ml1	Badges|Charity Badge	B1	u8	0	-	-
-ml1	Badges|Bros. Badge	B2	u8	0	-	-
-ml1	Badges|Miracle Badge	B3	u8	0	-	-
-ml1	Badges|Ohoracle Badge	B4	u8	0	-	-
-ml1	Badges|Mush Badge	B5	u8	0	-	-
-ml1	Badges|Mari-Lui Badge	B6	u8	0	-	-
-ml1	Badges|Muscle Badge	B7	u8	0	-	-
-ml1	Badges|Spiny Badge AA	B8	u8	0	-	-
-ml1	Badges|Mush Badge A	B9	u8	0	-	-
-ml1	Badges|Grab Badge	BA	u8	0	-	-
-ml1	Badges|Mush Badge AA	BB	u8	0	-	-
-ml1	Badges|Power Badge	BC	u8	0	-	-
-ml1	Badges|Wonder Badge	BD	u8	0	-	-
-ml1	Badges|Beauty Badge	BE	u8	0	-	-
-ml1	Badges|Salvage Badge	BF	u8	0	-	-
-ml1	Badges|Oh-Pah Badge	C0	u8	0	-	-
-ml1	Badges|Brilliant Badge	C1	u8	0	-	-
-ml1	Badges|Sarge Badge	C2	u8	0	-	-
-ml1	Badges|General Badge	C3	u8	0	-	-
-ml1	Badges|Tank Badge	C4	u8	0	-	-
-ml1	Badges|School Emblem	C5	u8	0	-	-
-ml1	Badges|Steady Badge	C6	u8	0	-	-
-ml1	Badges|Oho Jee Symbol	C7	u8	0	-	-
-ml1	Badges|Spiny Badge A	C8	u8	0	-	-
-ml1	Badges|Piranha Swing	C9	u8	0	-	-
-ml1	Badges|Bros. Rock	CA	u8	0	-	-
-ml1	Badges|Lucky Ribbon	CB	u8	0	-	-
-ml1	Badges|Soulful Bros.	CC	u8	0	-	-
-ml1	Badges|High-End Badge	CD	u8	0	-	-
-ml1	Badges|Hand Aura	CE	u8	0	-	-
-ml1	Badges|Sledge Heart	CF	u8	0	-	-
-ml1	Badges|Lucky Bros.	D0	u8	0	-	-
-ml1	Badges|Bowser Fist	D1	u8	0	-	-
-ml1	Badges|Bowser Fang	D2	u8	0	-	-
-ml1	Badges|Spike Badge	D3	u8	0	-	-
-ml1	Badges|Chuckola Badge	D4	u8	0	-	-
-ml1	Badges|Bwaha Badge	D5	u8	0	-	-
-ml1	Badges|Queen's Token	D6	u8	0	-	-
-ml1	Badges|Get the Jump Badge	D7	u8	0	-	-
-ml1	Badges|Popple Badge A	D8	u8	0	-	-
-ml1	Badges|Rookie Emblem A	D9	u8	0	-	-
-ml1	Badges|Bubbles Badge	DA	u8	0	-	-
-ml1	Badges|Rookie Emblem AA	DB	u8	0	-	-
-ml1	Badges|Sea Legs Badge	DC	u8	0	-	-
-ml1	Badges|Pokey Flower	DD	u8	0	-	-
-ml1	Badges|Elite Chuck Guy Badge	DE	u8	0	-	-
-ml1	Badges|Beast Badge	DF	u8	0	-	-
-ml1	Badges|Burn Badge	E0	u8	0	-	-
-ml1	Badges|Popple Badge AA	E1	u8	0	-	-
-ml1	Badges|Gravity Jump Badge	E2	u8	0	-	-
-ml1	Badges|Lightning Badge	E3	u8	0	-	-
-ml1	Badges|Bean Master Badge	E4	u8	0	-	-
-ml1	Badges|Bullet Bill Badge	E5	u8	0	-	-
-ml1	Badges|Burning Love	E6	u8	0	-	-
-ml1	Accessories|Greed Wallet	E8	u8	0	-	-
-ml1	Accessories|Bonus Ring	E9	u8	0	-	-
-ml1	Accessories|Excite Sprint	EA	u8	0	-	-
-ml1	Accessories|Great Force	EB	u8	0	-	-
-ml1	Accessories|Secret Spec	EC	u8	0	-	-
-ml1	Accessories|Cobalt Necktie	ED	u8	0	-	-
-ml1	Accessories|Game Boy Horror SP	EE	u8	0	-	-
-ml1	Accessories|Jumping Boot	EF	u8	0	-	-
-ml1	Accessories|Quick Collector	F0	u8	0	-	-
-ml1	Accessories|Critical Bat	F1	u8	0	-	-
-ml1	Accessories|Super Switch	F2	u8	0	-	-
-ml1	Accessories|Risky Excellence	F3	u8	0	-	-
-ml1	Accessories|Gravity Shield	F4	u8	0	-	-
-ml1	Accessories|Master Glove	F5	u8	0	-	-
-ml1	Beans|Woo Bean	130	u8	0	-	-
-ml1	Beans|Hoo Bean	131	u8	0	-	-
-ml1	Beans|Chuckle Bean	132	u8	0	-	-
-ml1	Beans|Hee Bean	133	u8	0	-	-
+ml1	Status|Coins	50	u32	0	*999999	-
+ml1	Brothers|Mario|HP	0	u16	1	*999	-
+ml1	Brothers|Mario|BP	2	u16	0	*999	-
+ml1	Brothers|Mario|Experience	1C	u32	0	*9999999	-
+ml1	Bonus points|Mario|HP	6	u16	0	*999	-
+ml1	Bonus points|Mario|BP	A	u16	0	*999	-
+ml1	Bonus points|Mario|Power	E	u16	0	*999	-
+ml1	Bonus points|Mario|Defense	12	u16	0	*999	-
+ml1	Bonus points|Mario|Speed	16	u16	0	*999	-
+ml1	Bonus points|Mario|Stache	1A	u16	0	*999	-
+ml1	Brothers|Luigi|HP	28	u16	1	*999	-
+ml1	Brothers|Luigi|BP	2A	u16	0	*999	-
+ml1	Brothers|Luigi|Experience	44	u32	0	*9999999	-
+ml1	Bonus points|Luigi|HP	2E	u16	0	*999	-
+ml1	Bonus points|Luigi|BP	32	u16	0	*999	-
+ml1	Bonus points|Luigi|Power	36	u16	0	*999	-
+ml1	Bonus points|Luigi|Defense	3A	u16	0	*999	-
+ml1	Bonus points|Luigi|Speed	3E	u16	0	*999	-
+ml1	Bonus points|Luigi|Stache	42	u16	0	*999	-
+ml1	Items|Mushroom	54	u8	0	*99	-
+ml1	Items|Super Mushroom	55	u8	0	*99	-
+ml1	Items|Ultra Mushroom	56	u8	0	*99	-
+ml1	Items|Max Mushroom	57	u8	0	*99	-
+ml1	Items|Nut	58	u8	0	*99	-
+ml1	Items|Super Nut	59	u8	0	*99	-
+ml1	Items|Ultra Nut	5A	u8	0	*99	-
+ml1	Items|Max Nut	5B	u8	0	*99	-
+ml1	Items|Syrup	5C	u8	0	*99	-
+ml1	Items|Super Syrup	5D	u8	0	*99	-
+ml1	Items|Ultra Syrup	5E	u8	0	*99	-
+ml1	Items|Max Syrup	5F	u8	0	*99	-
+ml1	Items|1-up	60	u8	0	*99	-
+ml1	Items|1-up Super	61	u8	0	*99	-
+ml1	Items|Golden Mushroom	62	u8	0	*99	-
+ml1	Items|Refreshing Herb	63	u8	0	*99	-
+ml1	Items|Boo Biscuit	64	u8	0	*99	-
+ml1	Items|Red Pepper	65	u8	0	*99	-
+ml1	Items|Green Pepper	66	u8	0	*99	-
+ml1	Items|Woohoo Blend	67	u8	0	*99	-
+ml1	Items|Hoohoo Blend	68	u8	0	*99	-
+ml1	Items|Chuckle Blend	69	u8	0	*99	-
+ml1	Items|Teehee Blend	6A	u8	0	*99	-
+ml1	Items|Hoolumbian	6B	u8	0	*99	-
+ml1	Items|Chuckoccino	6C	u8	0	*99	-
+ml1	Items|Teeheespresso	6D	u8	0	*99	-
+ml1	Pants|Work Pants	74	u8	0	*99	-
+ml1	Pants|Work Jeans	75	u8	0	*99	-
+ml1	Pants|Bean Pants	76	u8	0	*99	-
+ml1	Pants|Bean Trouser	77	u8	0	*99	-
+ml1	Pants|Blue Jeans	78	u8	0	*99	-
+ml1	Pants|Parasol Pants	79	u8	0	*99	-
+ml1	Pants|Hard Pants	7A	u8	0	*99	-
+ml1	Pants|Heart Pants	7B	u8	0	*99	-
+ml1	Pants|Plaid Trouser	7C	u8	0	*99	-
+ml1	Pants|#1 Trouser	7D	u8	0	*99	-
+ml1	Pants|Safety Slack	7E	u8	0	*99	-
+ml1	Pants|Shroom Pants	7F	u8	0	*99	-
+ml1	Pants|Shroom Bell	80	u8	0	*99	-
+ml1	Pants|Shroom Slack	81	u8	0	*99	-
+ml1	Pants|Peachy Jeans	82	u8	0	*99	-
+ml1	Pants|Mushwin Pants	83	u8	0	*99	-
+ml1	Pants|Mushluck Pants	84	u8	0	*99	-
+ml1	Pants|Scandal Jeans	85	u8	0	*99	-
+ml1	Pants|Street Jeans	86	u8	0	*99	-
+ml1	Pants|Tropic Slack	87	u8	0	*99	-
+ml1	Pants|Hermetic Pants	88	u8	0	*99	-
+ml1	Pants|Beanstar Pants	89	u8	0	*99	-
+ml1	Pants|Peasley Slack	8A	u8	0	*99	-
+ml1	Pants|Queen B. Jeans	8B	u8	0	*99	-
+ml1	Pants|B. Brand Jeans	8C	u8	0	*99	-
+ml1	Pants|Heart Slack	8D	u8	0	*99	-
+ml1	Pants|Casual Slack	8E	u8	0	*99	-
+ml1	Pants|Bubbles's Gear	8F	u8	0	*99	-
+ml1	Pants|Smart Pants	90	u8	0	*99	-
+ml1	Pants|School Slack	91	u8	0	*99	-
+ml1	Pants|Oho Jee Wear	92	u8	0	*99	-
+ml1	Pants|Oho Gear	93	u8	0	*99	-
+ml1	Pants|Casual Coral	94	u8	0	*99	-
+ml1	Pants|Piranha Suit	95	u8	0	*99	-
+ml1	Pants|Anuboo Jeans	96	u8	0	*99	-
+ml1	Pants|Ancient Pants	97	u8	0	*99	-
+ml1	Pants|Harhall's Pants	98	u8	0	*99	-
+ml1	Pants|Wool Trouser	99	u8	0	*99	-
+ml1	Pants|Random Slack	9A	u8	0	*99	-
+ml1	Pants|Iron Pants	9B	u8	0	*99	-
+ml1	Pants|Cosmic Pants	9C	u8	0	*99	-
+ml1	Pants|Hoohooros Slack	9D	u8	0	*99	-
+ml1	Pants|Muddy Jeans	9E	u8	0	*99	-
+ml1	Pants|Flower Pants	9F	u8	0	*99	-
+ml1	Pants|Bat Wear	A0	u8	0	*99	-
+ml1	Pants|Stealth Suit	A1	u8	0	*99	-
+ml1	Pants|Stone Slacks	A2	u8	0	*99	-
+ml1	Pants|Defense Pants	A3	u8	0	*99	-
+ml1	Pants|Wellness Wear	A4	u8	0	*99	-
+ml1	Pants|Guard Slacks	A5	u8	0	*99	-
+ml1	Pants|Revenge Jeans	A6	u8	0	*99	-
+ml1	Pants|Daredevil Pants	A7	u8	0	*99	-
+ml1	Pants|Rescue Suit	A8	u8	0	*99	-
+ml1	Pants|Space Suit	A9	u8	0	*99	-
+ml1	Badges|Bean Badge	AC	u8	0	*99	-
+ml1	Badges|Castle Badge	AD	u8	0	*99	-
+ml1	Badges|Pea Badge	AE	u8	0	*99	-
+ml1	Badges|Bean B. Badge	AF	u8	0	*99	-
+ml1	Badges|Counter Badge	B0	u8	0	*99	-
+ml1	Badges|Charity Badge	B1	u8	0	*99	-
+ml1	Badges|Bros. Badge	B2	u8	0	*99	-
+ml1	Badges|Miracle Badge	B3	u8	0	*99	-
+ml1	Badges|Ohoracle Badge	B4	u8	0	*99	-
+ml1	Badges|Mush Badge	B5	u8	0	*99	-
+ml1	Badges|Mari-Lui Badge	B6	u8	0	*99	-
+ml1	Badges|Muscle Badge	B7	u8	0	*99	-
+ml1	Badges|Spiny Badge AA	B8	u8	0	*99	-
+ml1	Badges|Mush Badge A	B9	u8	0	*99	-
+ml1	Badges|Grab Badge	BA	u8	0	*99	-
+ml1	Badges|Mush Badge AA	BB	u8	0	*99	-
+ml1	Badges|Power Badge	BC	u8	0	*99	-
+ml1	Badges|Wonder Badge	BD	u8	0	*99	-
+ml1	Badges|Beauty Badge	BE	u8	0	*99	-
+ml1	Badges|Salvage Badge	BF	u8	0	*99	-
+ml1	Badges|Oh-Pah Badge	C0	u8	0	*99	-
+ml1	Badges|Brilliant Badge	C1	u8	0	*99	-
+ml1	Badges|Sarge Badge	C2	u8	0	*99	-
+ml1	Badges|General Badge	C3	u8	0	*99	-
+ml1	Badges|Tank Badge	C4	u8	0	*99	-
+ml1	Badges|School Emblem	C5	u8	0	*99	-
+ml1	Badges|Steady Badge	C6	u8	0	*99	-
+ml1	Badges|Oho Jee Symbol	C7	u8	0	*99	-
+ml1	Badges|Spiny Badge A	C8	u8	0	*99	-
+ml1	Badges|Piranha Swing	C9	u8	0	*99	-
+ml1	Badges|Bros. Rock	CA	u8	0	*99	-
+ml1	Badges|Lucky Ribbon	CB	u8	0	*99	-
+ml1	Badges|Soulful Bros.	CC	u8	0	*99	-
+ml1	Badges|High-End Badge	CD	u8	0	*99	-
+ml1	Badges|Hand Aura	CE	u8	0	*99	-
+ml1	Badges|Sledge Heart	CF	u8	0	*99	-
+ml1	Badges|Lucky Bros.	D0	u8	0	*99	-
+ml1	Badges|Bowser Fist	D1	u8	0	*99	-
+ml1	Badges|Bowser Fang	D2	u8	0	*99	-
+ml1	Badges|Spike Badge	D3	u8	0	*99	-
+ml1	Badges|Chuckola Badge	D4	u8	0	*99	-
+ml1	Badges|Bwaha Badge	D5	u8	0	*99	-
+ml1	Badges|Queen's Token	D6	u8	0	*99	-
+ml1	Badges|Get the Jump Badge	D7	u8	0	*99	-
+ml1	Badges|Popple Badge A	D8	u8	0	*99	-
+ml1	Badges|Rookie Emblem A	D9	u8	0	*99	-
+ml1	Badges|Bubbles Badge	DA	u8	0	*99	-
+ml1	Badges|Rookie Emblem AA	DB	u8	0	*99	-
+ml1	Badges|Sea Legs Badge	DC	u8	0	*99	-
+ml1	Badges|Pokey Flower	DD	u8	0	*99	-
+ml1	Badges|Elite Chuck Guy Badge	DE	u8	0	*99	-
+ml1	Badges|Beast Badge	DF	u8	0	*99	-
+ml1	Badges|Burn Badge	E0	u8	0	*99	-
+ml1	Badges|Popple Badge AA	E1	u8	0	*99	-
+ml1	Badges|Gravity Jump Badge	E2	u8	0	*99	-
+ml1	Badges|Lightning Badge	E3	u8	0	*99	-
+ml1	Badges|Bean Master Badge	E4	u8	0	*99	-
+ml1	Badges|Bullet Bill Badge	E5	u8	0	*99	-
+ml1	Badges|Burning Love	E6	u8	0	*99	-
+ml1	Accessories|Greed Wallet	E8	u8	0	*99	-
+ml1	Accessories|Bonus Ring	E9	u8	0	*99	-
+ml1	Accessories|Excite Sprint	EA	u8	0	*99	-
+ml1	Accessories|Great Force	EB	u8	0	*99	-
+ml1	Accessories|Secret Spec	EC	u8	0	*99	-
+ml1	Accessories|Cobalt Necktie	ED	u8	0	*99	-
+ml1	Accessories|Game Boy Horror SP	EE	u8	0	*99	-
+ml1	Accessories|Jumping Boot	EF	u8	0	*99	-
+ml1	Accessories|Quick Collector	F0	u8	0	*99	-
+ml1	Accessories|Critical Bat	F1	u8	0	*99	-
+ml1	Accessories|Super Switch	F2	u8	0	*99	-
+ml1	Accessories|Risky Excellence	F3	u8	0	*99	-
+ml1	Accessories|Gravity Shield	F4	u8	0	*99	-
+ml1	Accessories|Master Glove	F5	u8	0	*99	-
+ml1	Beans|Woo Bean	130	u8	0	*99	-
+ml1	Beans|Hoo Bean	131	u8	0	*99	-
+ml1	Beans|Chuckle Bean	132	u8	0	*99	-
+ml1	Beans|Hee Bean	133	u8	0	*99	-
 sm3	Levels|World 1-1|Green Stars	8	u32	0	3	-
 sm3	Levels|World 1-1|Stamp	C	tick	0	0	-
 sm3	Levels|World 1-2|Green Stars	28	u32	0	3	-
@@ -760,9 +760,9 @@ sm3	Levels|World Crown-Mystery House|Stamp	E8C	tick	0	0	-
 sm3w	Status|Lives	FE0	u32	0	1110	-
 sm3w	Status|Coins	FE4	u32	0	99	-
 mkw	Status|Special Cup shown	F5EC	cup	0	0	-
-smp	Status|Party Points	C	u32	0	84500	-
-uo	Status|Gold	20	u32	0	1002000	-
-uo	Status|Renown	24	u32	0	56	-
+smp	Status|Party Points	C	u32	0	*	-
+uo	Status|Gold	20	u32	0	*	-
+uo	Status|Renown	24	u32	0	*	-
 =spl.rank	0:C-	1:C	2:C+	3:B-	4:B	5:B+	6:A-	7:A	8:A+	9:S	10:S+
 =spl.up	4294967295:Not owned	0:Level 1	1:Level 2	2:Level 3	3:Level 4
 =spl.sub	0:Damage Up	1:Defense Up	2:Ink Saver (Main)	3:Ink Saver (Sub)	4:Ink Recovery Up	5:Run Speed Up	6:Swim Speed Up	7:Special Charge Up	8:Special Duration Up	9:Quick Respawn	10:Special Saver	11:Quick Super Jump	12:Bomb Range Up
@@ -989,9 +989,9 @@ pk2	Equipment|Five-man Napsack	3ED	b1	0	1
 sfa	Status|Scarabs	14	u8	0	200	
 gh	Status|Gold	40	u32	0	999999	
 gh	Status|Casino chips	48	u32	0	999999	
-nxc	Status|Money	7C0C	u32	0	23910	
+nxc	Status|Money	7C0C	u32	0	*	
 dpl	Status|Cash	1424	u32	0	9999999	
-ps2dc	Status|Money	440	u32	0	65535	
+ps2dc	Status|Money	440	u32	0	*	
 misch	Status|Red Gems	40	u16	0	9999	
 =ffta2.item	1:Dagger	2:Jack Knife	3:Kris Knife	4:Khukuri	5:Kard	6:Scramasax	7:Rondell Dagger	8:Jambiya	9:Zorlin Shape	10:Swordbreaker	11:Orichalcum	12:Cinquedea	13:Mythril Knife	14:Tonberrian	15:Buster Sword	16:Silver Sword	17:Burglar Sword	18:Gale Sword	19:Blood Sword	20:Restorer	21:Vitanova	22:Mythril Sword	23:Victor Sword	24:Chirijiraden	25:Shortsword	26:Laglace Sword	27:Sweep Blade	28:Shadow Blade	29:Sun Blade	30:Atmos Blade	31:Flametongue	32:Air Blade	33:Icebrand	34:Kwigon Blade	35:Ogun Blade	36:Pearl Blade	37:Paraiba Blade	38:Venus Blade	39:Materia Blade	40:Mythril Blade	41:Ebon Blade	42:Adaman Blade	43:Ayvuir Red	44:Ayvuir Blue	45:Defender	46:Apocalypse	47:Lionheart	48:Ragnarok	49:Lohengrin	50:Save the Queen	51:Arch Sword	52:Excalibur	53:Mythril Brand	54:Excalibur II	55:Nagrarok	56:Sequence	69:Stinger	70:Estoc	71:Fleuret	72:Scarlette	73:Flamberge	74:Silver Rapier	75:Djinn Flyssa	76:Joyeuse	77:Mage Masher	78:Colichemarde	79:Gupti Aga	80:Femme Fatale	81:Madu	82:Epeprism	83:Mythril Rapier	84:Last Letter	85:Diabolique	101:Ninja Knife	102:Murasame	103:Ashura	104:Osafune	105:Petalchaser	106:Kotetsu	107:Kiku-ichimonji	108:Heaven's Cloud	109:Nosada	110:Masamune	111:Zanmato	112:Mythril Epee	113:Masamune 100	114:Charfire	115:Silkmoon	116:Hyakushiki-masamune	128:Rod	129:Firewheel Rod	130:Thunder Rod	131:Sleet Rod	132:Terre Rod	133:Force Rod	134:Flame Rod	135:Thor Rod	136:Chill Rod	137:Stardust Rod	138:Princess Rod	139:Mythril Rod	140:Heretic Rod	141:Sapere Aude	142:Staff	143:White Staff	144:Guard Staff	145:Judge Staff	146:Cure Staff	147:Pure Staff	148:Bless Staff	149:Snake Staff	150:Spring Staff	151:Garnet Staff	152:Cheer Staff	153:Nirvana Staff	154:Mythril Staff	155:Power Staff	156:Dream Watcher	176:Target Bow	177:Perseus Bow	178:Mythril Bow	179:Crescent Bow	180:Silver Bow	181:Malbow	182:Windslash Bow	183:Ranger Bow	184:Cranequin	185:Twin Bow	186:Hunt Bow	187:Fey Bow	188:Hades Bow	189:Bow	190:Nike Bow	191:Master Bow	192:Max's Oathbow	202:Seventh Heaven	209:Aiot Gun	210:Silver Cannon	211:Riot Gun	212:Peacemaker	213:Lost Gun	214:Chaos Rifle	215:Longbarrel	216:Outsider	217:Mythril Gun	234:Iron Cannon	235:Hand Cannon	236:Super Cannon	237:Heavy Cannon	238:Titan Cannon	240:Rocket Punch	256:Battle Mace	257:Energy Mace	258:Druid Mace	259:Sage Crosier	260:Morning Star	261:Mandragora	262:Life Crosier	263:Lotus Mace	264:Scorpion Tail	271:Zeus Mace	272:Mythril Mace	273:Cactus Stick	274:Vesper	288:Buckler	289:Bronze Shield	290:Round Shield	291:Platinum Shield	292:Ice Shield	293:Flame Shield	294:Aegis Shield	295:Genji Shield	296:Sacristan Shield	297:Chocobo Shield	309:Circlet	310:Green Beret	311:Headband	312:Ribbon	313:Plumed Hat	314:Green Beret (Speed)	315:Feathered Cap	316:Haste Hat	317:Black Hat	318:Gold Hairpin	319:Thief's Cap	320:Barbut	321:Iron Helm	322:Platinum Helm	323:Cross Helm	324:Cuirass	325:Genji Helm	336:Leather Armor	337:Chainmail	338:Bronze Armor	339:Leather Clothing	340:Hard Leather	341:Judo Uniform	342:Survival Vest	343:Brigandine	344:Power Vest	345:Gaia Gear	346:Ninja Vest	347:Minerva Bustier	348:Ninja Gear	349:Dark Gear	350:Wygar	351:Mirage Vest	352:Dragon Mail	353:Genji Armor	354:Maximillian	355:Adaman Armor	356:Materia Armor	357:Peytral	359:Hempen Robe	360:Silken Robe	361:Magus Robe	362:Mistle Robe	363:Geomancer Robe	364:White Robe	365:Black Robe	366:Silver Coat	367:Sage Robe	368:Magic Robe	369:Lordly Robe	373:Battle Boots	374:Spiked Boots	375:Dash Boots	376:Red Boots	377:Sprint Shoes	378:Germinas Boots	379:Winged Boots	380:Galmia Shoes	381:Caligula	382:Faerie Shoes	383:Rubber Suits	384:Ninja Tabi	385:Gauntlets (Basic)	386:Thief Armlets	387:Bracers	388:Genji Gloves	389:Gauntlets	390:Bone Armlets	391:Fortune Ring	392:Magic Ring	393:Angel Ring	394:Scarab Charm	395:Ruby Earring	396:Star Armlet	397:Mind Cuffs
 =ffta2.job	1:Soldier	2:Paladin	3:Fighter	4:Thief	5:Archer	6:Ninja	7:White Mage	8:Parivir	9:Black Mage	10:Illusionist	11:Blue Mage	12:Hunter	13:Seer	14:Warrior	15:White Monk	16:Dragoon	17:Defender	18:Gladiator	19:Master Monk	20:Bishop	21:Templar	22:Cannoneer	23:Trickster	24:White Mage	25:Black Mage	26:Beastmaster	27:Time Mage	28:Illusionist	29:Alchemist	30:Arcanist	31:Sage	32:Scholar	34:Fencer	35:White Mage	36:Green Mage	37:Archer	38:Elementalist	39:Red Mage	40:Spellblade	41:Summoner	42:Assassin	43:Sniper	44:Animist	45:Thief	46:Black Mage	47:Moogle Knight	48:Fusilier	49:Juggler	50:Tinker	51:Time Mage	52:Chocobo Knight	53:Flintlock	54:Hunter	55:Ravager	56:Geomancer	57:Raptor	62:Berserker	63:Ranger	64:Lanista	65:Viking

@@ -150,7 +150,7 @@ fn tables() -> &'static Tables {
             let at = hex(at);
             let options = list;
             let list = lists.get(list).map(|o| Choices::new(o));
-            rows.entry(game).or_default().push(Row { group, name, at, step: hex(step), kind, lo: lo.parse().unwrap_or(0), hi: hi.parse().unwrap_or(0), list, options });
+            rows.entry(game).or_default().push(Row { group, name, at, step: hex(step), kind, lo: lo.parse().unwrap_or(0), hi: super::layouts::most(hi).unwrap_or(0), list, options });
         }
         Tables { rows, lists }
     })

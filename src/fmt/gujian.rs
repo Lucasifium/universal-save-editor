@@ -3,7 +3,7 @@
 //! and the heroes. No checksum.
 
 use super::bytes::{size_at, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{open_to, unique, Builder, Checksum, Kind};
 use super::find_bytes;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -70,15 +70,15 @@ fn heroes(b: &mut Builder, d: &[u8], money: usize) {
         let Some(end) = find(d, tag, HERO_END) else { continue };
         let name = unique(&mut seen, &String::from_utf8_lossy(&d[tag - n..tag]));
         for (label, key, lo, hi) in [
-            ("Level", &b"02OR"[..], 1, Some(99)),
-            ("Experience", b"36OR", 0, Some(861_861)),
-            ("HP", b"10OR", 0, None),
-            (tx("Max HP"), b"122A", 1, None),
-            ("MP", b"20OR", 0, None),
-            (tx("Max MP"), b"222A", 1, None),
+            ("Level", &b"02OR"[..], 1, 99),
+            ("Experience", b"36OR", 0, open_to(99_999_999)),
+            ("HP", b"10OR", 0, open_to(99_999_999)),
+            (tx("Max HP"), b"122A", 1, open_to(99_999_999)),
+            ("MP", b"20OR", 0, open_to(99_999_999)),
+            (tx("Max MP"), b"222A", 1, open_to(99_999_999)),
         ] {
             if let Some(at) = tagged(d, tag, end, key).filter(|&at| u32_at(d, at).is_some_and(|v| (lo..=99_999_999).contains(&i64::from(v)))) {
-                b.limited(&["Heroes", &name, label], at, Kind::U32, lo, hi);
+                b.ranged(&["Heroes", &name, label], at, Kind::U32, lo, hi);
             }
         }
     }

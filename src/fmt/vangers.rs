@@ -8,7 +8,7 @@
 //! The layout follows the game's source code (KranX/Vangers, GPL-3.0; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::{le32, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::zlib::{unzlib, zlib};
 use crate::tree::TreeDoc;
 
@@ -26,8 +26,6 @@ const LISTS: usize = 266 * 4;
 /// The newest version of the values that has this layout.
 const VERSION: u32 = 14;
 /// The game's counter has room for six digits.
-/// The highest in public saves.
-const MOST_BEEBS: i64 = 746_454;
 
 /// Where the packed values start, and the day, hour, minute and second.
 fn header(d: &[u8]) -> Option<(usize, [u32; 4])> {
@@ -95,7 +93,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let p = places(&v, clock).ok_or(bad)?;
     let mut b = Builder::new(&v);
     b.inside(d, put);
-    b.ranged(&["Beebs"], p.beebs, Kind::I32, 0, MOST_BEEBS);
+    b.ranged(&["Beebs"], p.beebs, Kind::I32, 0, OPEN);
     b.ranged(&["Luck"], p.results + LUCK, Kind::I32, 0, 100);
     b.ranged(&["Dominance"], p.results + DOMINANCE, Kind::I32, -100, 100);
     let [day, hour, minute, _] = clock;
@@ -141,13 +139,13 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!((&doc.view["Beebs"], &doc.view["Luck"], &doc.view["Dominance"]), (&627_150.into(), &87.into(), &(-20).into()));
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Beebs", MOST_BEEBS.into()).unwrap();
+        doc.set("/Beebs", 1_234_567.into()).unwrap();
         doc.set("/Dominance", 100.into()).unwrap();
         assert!(doc.set("/Luck", 101.into()).is_err());
         let out = doc.to_bytes().unwrap();
         let (a, b) = (unpack(&d).unwrap().0, unpack(&out).unwrap().0);
         assert_eq!(a.iter().zip(&b).filter(|(x, y)| x != y).count(), 7);
-        assert_eq!(parse(&out).unwrap().view["Beebs"], MOST_BEEBS);
+        assert_eq!(parse(&out).unwrap().view["Beebs"], 1_234_567);
     }
 
     #[test]

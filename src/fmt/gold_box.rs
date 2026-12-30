@@ -12,7 +12,7 @@
 //! (facts only).
 
 use super::bytes::{be16_or_0 as be16, be32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -211,7 +211,7 @@ impl Game {
             let l = &d[at..at + names.len()];
             l.iter().all(|x| *x <= 40) && l.iter().any(|x| *x > 0)
         });
-        named && stats && percent && (1..=999).contains(&most) && left <= 999 && kind && levels && (10..5000).contains(&be16(d, self.age)) && be32(d, self.exp) < 100_000_000
+        named && stats && percent && (1..=9_999).contains(&most) && left <= 9_999 && kind && levels && (10..5000).contains(&be16(d, self.age)) && be32(d, self.exp) < 100_000_000
     }
 }
 
@@ -232,11 +232,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let class = usize::from(d[at]);
         b.info(&["Character", "Class"], if g.kind == KRYNN && class == KNIGHT { "Knight" } else { CLASSES[class] });
     }
-    // Experience and money go up to the highest in public saves.
-    b.shown(&["Character", "Age"], g.age, Kind::U16);
-    b.ranged(&["Character", "Experience"], g.exp, Kind::U32, 0, 9_509_376);
-    b.shown(&["Character", "HP"], g.hp_now.0, wide(g.hp_now.1));
-    b.shown(&["Character", "Max HP"], g.hp.0, wide(g.hp.1));
+    b.ranged(&["Character", "Age"], g.age, Kind::U16, 10, open_to(4_999));
+    b.ranged(&["Character", "Experience"], g.exp, Kind::U32, 0, open_to(99_999_999));
+    b.ranged(&["Character", "HP"], g.hp_now.0, wide(g.hp_now.1), 0, open_to(9_999));
+    b.ranged(&["Character", "Max HP"], g.hp.0, wide(g.hp.1), 1, open_to(9_999));
     if let Some((at, names)) = g.levels {
         for (i, class) in names.iter().enumerate().filter(|(i, _)| d[at + i] > 0) {
             b.info(&["Levels", class], d[at + i]);
@@ -250,7 +249,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[group, "Strength %"], g.stat(6)[part], Kind::U8, 0, 100);
     }
     for (i, coin) in g.money.1.iter().enumerate() {
-        b.ranged(&["Money", coin], g.money.0 + 2 * i, Kind::U16, 0, 4503);
+        b.ranged(&["Money", coin], g.money.0 + 2 * i, Kind::U16, 0, OPEN);
     }
     Ok(b.finish(g.kind, Checksum::None).with_note(tx("Close the emulator first.")))
 }

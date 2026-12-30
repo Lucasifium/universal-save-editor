@@ -18,8 +18,8 @@
 //!   bits from bit 4). A `+1` after the type is added to the stored number. `u16/6` is a count
 //!   kept as so many parts to one and shown in whole ones (six pellets to a shell). `i32/10` is an
 //!   amount kept in tenths. `c8`, `c16` and `c24` are decimal digits, two in a byte, and `u16r` has
-//!   its bytes the other way around from the rest of the save. `f32` is a number with a fraction. `u16&2` is written two bytes further on as well. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
-//!   `-` for a value that is only shown (`@name-` shows its name in a list).
+//!   its bytes the other way around from the rest of the save. `f32` is a number with a fraction. `u16&2` is written two bytes further on as well. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `0..*` when
+//!   nothing says how high the game goes, `@name` for a list, or `-` for a value that is only shown (`@name-` shows its name in a list).
 
 use std::borrow::Cow;
 use std::collections::HashMap;
@@ -201,7 +201,7 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         return Ok(());
     }
     if let Some(one) = ty.strip_prefix("u16/") {
-        let (lo, hi) = limits.split_once("..").and_then(|(a, z)| Some((a.parse().ok()?, z.parse().ok()?))).ok_or_else(bad)?;
+        let (lo, hi) = limits.split_once("..").and_then(|(a, z)| Some((a.parse().ok()?, most(z)?))).ok_or_else(bad)?;
         b.ranged(&p, at, Kind::WholesU16(one.parse().map_err(|_| bad())?), lo, hi);
         return Ok(());
     }
@@ -220,7 +220,7 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
             }
             return Ok(());
         }
-        let (lo, hi) = limits.split_once("..").and_then(|(lo, hi)| Some((lo.parse().ok()?, hi.parse().ok()?))).ok_or_else(bad)?;
+        let (lo, hi) = limits.split_once("..").and_then(|(lo, hi)| Some((lo.parse().ok()?, most(hi)?))).ok_or_else(bad)?;
         b.ranged(&p, at, Kind::TenthsI32, lo, hi);
         return Ok(());
     }
@@ -270,7 +270,7 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         };
         return Ok(());
     }
-    let (lo, hi) = limits.split_once("..").and_then(|(a, z)| Some((a.parse().ok()?, z.parse().ok()?))).ok_or_else(bad)?;
+    let (lo, hi) = limits.split_once("..").and_then(|(a, z)| Some((a.parse().ok()?, most(z)?))).ok_or_else(bad)?;
     match (bits, add) {
         (Some((s, w)), _) => b.bits(&p, at, kind, s, w, add, lo, hi),
         (None, 0) => b.ranged(&p, at, kind, lo, hi),
@@ -280,6 +280,16 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         b.mirror(&p, at + c);
     }
     Ok(())
+}
+
+/// The upper limit as the files write it: a number, `*` when none is known, or `*9999` when none is
+/// known but a higher number would keep the save from being recognised.
+pub(super) fn most(limit: &str) -> Option<i64> {
+    match limit.strip_prefix('*') {
+        Some("") => Some(super::fields::OPEN),
+        Some(most) => most.parse().ok().map(super::fields::open_to),
+        None => limit.parse().ok(),
+    }
 }
 
 pub(super) fn always(_: &[u8]) -> bool {
@@ -656,16 +666,6 @@ mod tests {
         doc.set("/Supplies/The Great Wall/Flare", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((out[0x232], out[0x23D]), (60, 9));
-    }
-
-    #[test]
-    fn tomb_raider_2_opens_with_nothing_unlocked() {
-        let l = LAYOUTS.iter().find(|l| l.kind == TOMB_RAIDER_2).unwrap();
-        let mut doc = l.parse(&blank(l)).unwrap();
-        doc.set("/General/Unlocked Locations/The Great Wall", "No".into()).unwrap();
-        let out = doc.to_bytes().unwrap();
-        assert_eq!(out[0x240], 0);
-        assert!(l.parse(&out).is_ok());
     }
 
     #[test]

@@ -8,5 +8,5 @@ General>Level|1ac|u8|1..35
 General>Experience|1aa|u16|0..65535
 General>HP|1a0|u16|0..255
 General>MP|1a2|u16|0..255
-General>Strength|1a4|u16|-
-General>Defense|1a6|u16|-
+General>Strength|1a4|u16|0..*
+General>Defense|1a6|u16|0..*

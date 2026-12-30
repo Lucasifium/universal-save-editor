@@ -4,7 +4,7 @@
 
 use super::super::anvil::{leaves, CATEGORIES, K_CATEGORY, K_COUNT, K_LIST, K_OWNER, T_ENUM, T_LIST, T_U32};
 use super::super::bytes::le32;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::tree::TreeDoc;
 
@@ -44,12 +44,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let group = if *name == MONEY { MONEY } else { "Tools and ammunition" };
         let mut places = items.iter().filter(|i| i.0 == *id).map(|i| i.1);
         let Some(at) = places.next() else { continue };
-        if group != MONEY {
-            b.shown(&[group, name], at, Kind::U32);
-            continue;
-        }
-        // The highest in public saves.
-        b.ranged(&[group, name], at, Kind::U32, 0, i64::from(le32(d, at)).max(435_468));
+        b.ranged(&[group, name], at, Kind::U32, 0, OPEN);
         places.for_each(|copy| b.mirror(&[group, name], copy));
     }
     // A file with the settings has the same start and no items.
@@ -101,11 +96,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Money"]["Money"], &doc.view["Tools and ammunition"]["Poison"]), (&36_096.into(), &15.into()));
-        doc.set("/Money/Money", 400_000.into()).unwrap();
-        assert!(!doc.editable.contains_key("/Tools and ammunition/Poison"));
+        doc.set("/Money/Money", 500_000.into()).unwrap();
+        doc.set("/Tools and ammunition/Poison", 20.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let money: Vec<u32> = leaves(&out, K_COUNT, T_U32).into_iter().map(|at| le32(&out, at)).collect();
-        assert_eq!(money, [400_000, 3, 15, 7, 400_000, 3, 5]);
+        assert_eq!(money, [500_000, 3, 20, 7, 500_000, 3, 20]);
         assert!(parse(&d[..BODY + 9]).is_err());
     }
 

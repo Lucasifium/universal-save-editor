@@ -564,14 +564,14 @@ pub fn reset_button(ui: &mut Ui, ptr: &str, v: &Value, editable: bool, opts: &Ed
 /// real cap the same way, so a range that is exactly an integer or float type's whole range
 /// is taken for the type's.
 pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
-    opts.tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))
+    opts.tree.filter(|t| !t.no_known_limit(ptr)).and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))
 }
 
 /// The limit shown faintly after a field's box ("9,999"), with its value: none for a type's own
 /// range, an on/off field kept as 0 or 1, or a limit so high that it only keeps the number
 /// inside its field ("999,999,999"). Screens that lay out columns of fields measure it.
 pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Value, String)> {
-    let (lo, hi) = tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
+    let (lo, hi) = tree.filter(|t| !t.no_known_limit(ptr)).and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
     // A hundred million and up only keeps a number inside its type; the game has no such limit.
     let game_limit = hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8 && h != f64::from(i16::MAX));
     if !game_limit || crate::number_input::is_bit_width(&lo, &hi) {
@@ -630,6 +630,8 @@ fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
         // Only a real limit: a storage type's range is noise ("-2147483648 to 2147483647").
         if let Some((lo, hi)) = real_cap(opts, ptr) {
             lines.push(trf("The save file accepts {0} to {1} (the game may expect less). Right-click for Max.", &[&display(&lo), &display(&hi)]));
+        } else if opts.tree.is_some_and(|t| t.no_known_limit(ptr)) {
+            lines.push(tr("The game's own limit isn't known. Very high numbers may cause trouble in the game.").into());
         }
     }
     if let Some(orig) = opts.baseline.and_then(|b| b.pointer(ptr)).filter(|o| *o != v) {

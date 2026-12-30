@@ -7,7 +7,7 @@
 //! THIRD_PARTY_NOTICES.md).
 
 use super::bytes::{le32, le64, put32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sums::crc32;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -71,11 +71,9 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&x);
     b.inside(file, put);
     b.ranged(&["Career", "Credits"], 16, Kind::I64, 0, MAX_CREDITS);
-    // The highest in public saves.
-    b.ranged(&["Career", "Prize money won"], 24, Kind::I64, 0, 68_519_400);
-    let counts = [("Days", 0, 1835), ("Races", 4, 10_005), ("Wins", 12, 10_005), ("Trophies", 176, 1512), ("Bonus cars", 188, 275)];
-    for (name, at, most) in counts {
-        b.ranged(&["Career", name], at, Kind::I32, 0, most);
+    b.ranged(&["Career", "Prize money won"], 24, Kind::I64, 0, OPEN);
+    for (name, at) in [("Days", 0), ("Races", 4), ("Wins", 12), ("Trophies", 176), ("Bonus cars", 188)] {
+        b.open(&["Career", name], at, Kind::I32);
     }
     let medals = [("None", u64::from(u32::MAX)), ("Bronze", 2), ("Silver", 1), ("Gold", 0)].map(|(n, v)| (n.to_string(), v));
     for test in 0..8 {

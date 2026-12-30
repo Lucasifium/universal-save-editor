@@ -4,7 +4,7 @@
 //! at 0xA10, among them a second stored number at 0xA14 whose own reach is not known. No edit
 //! here touches those bytes, and neither number is worked out again.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -94,9 +94,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if !same(HEALTH, 4) || !same(MAGIC, 2) || d[r + HEALTH..][..2] == [0, 0] {
             continue;
         }
-        // Nothing says how high these go, so they are only shown.
-        b.shown(&["Characters", name, "Health"], r + HEALTH, Kind::U16);
-        b.shown(&["Characters", name, "Magic"], r + MAGIC, Kind::U16);
+        for (label, at, copies) in [("Health", r + HEALTH, 4), ("Magic", r + MAGIC, 2)] {
+            let path = ["Characters", name, label];
+            b.ranged(&path, at, Kind::U16, i64::from(label == "Health"), OPEN);
+            (1..copies).for_each(|n| b.mirror(&path, at + 2 * n));
+        }
         for at in (r + BAG.start..r + BAG.end).step_by(4) {
             let id = u16::from_le_bytes([d[at], d[at + 1]]);
             if let Some((_, item)) = HEALING.iter().find(|h| h.0 == id && d[at + 2] > 0) {

@@ -1,7 +1,7 @@
 //! The Wild Eight's `Player.byte`: where the player stands, the skills by name, then the slots of
 //! the backpack.
 
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::super::uprops::spaced;
 use super::{Walk, ODD};
 use crate::i18n::tx;
@@ -50,10 +50,15 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         }
         let name = spaced(w.net_text()?);
         let at = w.at;
-        w.u32()?;
+        let now = i64::from(w.u32()?);
         w.take(4)?;
         let path = ["Backpack", &format!("{i}. {name}"), tx("Count")];
-        b.shown(&path, at, Kind::I32);
+        // Tools and clothes take a slot each.
+        if now > 1 {
+            b.ranged(&path, at, Kind::I32, 1, OPEN);
+        } else {
+            b.info(&path, now);
+        }
     }
     Some(b.finish(KIND, Checksum::None))
 }
@@ -78,10 +83,11 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Backpack"]["1. Stone"]["Count"], 80);
         assert_eq!(doc.view["Backpack"]["3. Ice Axe"]["Count"], 1);
+        doc.set("/Backpack/1. Stone/Count", 100.into()).unwrap();
         doc.set("/Skills/Backpack/Level", 5.into()).unwrap();
         assert!(doc.set("/Skills/Build/Level", 2.into()).is_err());
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!((&back.view["Backpack"]["1. Stone"]["Count"], &back.view["Skills"]["Backpack"]["Level"]), (&80.into(), &5.into()));
+        assert_eq!((&back.view["Backpack"]["1. Stone"]["Count"], &back.view["Skills"]["Backpack"]["Level"]), (&100.into(), &5.into()));
     }
 
     #[test]

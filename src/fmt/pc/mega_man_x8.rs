@@ -3,7 +3,7 @@
 //! 0xFFFF when what runs over the top is added back at the bottom.
 
 use super::super::bytes::{le16, le32, put16};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -26,8 +26,6 @@ const CHIP_NAMES: [&str; 23] = [
     "Spike Walker", "Weapon Converter", "Shock Absorber", "Saber Skill +1", "Saber Skill +2", "D Glaive", "K Knuckle", "B Fan", "T Breaker", "X Blade", "Shield Armor",
 ];
 const NOT_AXLS: [usize; 8] = [0xD, 0xF, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15];
-/// The highest in public saves.
-const MOST_METALS: i64 = 9_775_556;
 
 fn facts(slot: usize) -> usize {
     HEAD + slot * FACTS
@@ -76,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = format!("Slot {}", i + 1);
         let path = ["Slots", &name, tx("Metals")];
         let metals = le32(d, slot + METALS[0]);
-        b.ranged(&path, slot + METALS[0], Kind::U32, 0, MOST_METALS.max(metals.into()));
+        b.ranged(&path, slot + METALS[0], Kind::U32, 0, OPEN);
         for copy in [slot + METALS[1], at + FACT_METALS] {
             if le32(d, copy) == metals {
                 b.mirror(&path, copy);

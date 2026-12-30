@@ -264,7 +264,7 @@ const OKAMI_FILL: usize = 0xB480;
 fn okami_open(d: &[u8]) -> Option<Open<'_>> {
     let ok = d.len() == OKAMI_LEN
         && d[OKAMI_FILL..].iter().all(|b| *b == 0xEF)
-        && (1..=9_999).contains(&le16(d, 0x1A))
+        && le16(d, 0x1A) != 0
         && le16(d, 0x1E) <= 9_999
         && (1..=153_600).contains(&le32(d, 0xEC))
         && le32(d, 0xF0) <= 99_999_999;
@@ -442,7 +442,7 @@ fn fatal_open(d: &[u8]) -> Option<Open<'_>> {
         && (0..8).all(|i| le16(d, 2 * i) <= 999)
         && (0x233..0x249).all(|i| d[i] <= 2)
         && (1..=999_999).contains(&le32(d, 0x626C))
-        && le32(d, 0x6274) <= 999
+        && le32(d, 0x6274) <= 999_999
         && le32(d, 0x6278) < 60
         && le32(d, 0x627C) < 60;
     ok.then(|| plain(d, 0, false))?

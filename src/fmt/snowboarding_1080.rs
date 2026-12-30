@@ -5,7 +5,7 @@
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::{be32, be32_or_0};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::n64data::{sram, sram_put};
 use crate::tree::TreeDoc;
 
@@ -118,14 +118,14 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
             }
             let at = at + 0x18;
             holder(&mut b, &d, &["Best scores", &row], at, at + 1);
-            b.ranged(&["Best scores", &row, "Score"], at + 4, Kind::U32, 0, 5000);
+            b.ranged(&["Best scores", &row, "Score"], at + 4, Kind::U32, 0, OPEN);
         }
     }
     for (p, place) in PLACES.iter().enumerate() {
         let at = 0x190 + p * 0x20;
         holder(&mut b, &d, &["Contest", place], at + 3, at + 5);
         for (i, course) in CONTEST.iter().enumerate() {
-            b.ranged(&["Contest", place, course], at + 8 + i * 4, Kind::U32, 0, 15_000);
+            b.ranged(&["Contest", place, course], at + 8 + i * 4, Kind::U32, 0, OPEN);
             b.moves(&["Contest", place, course]);
         }
         b.info(&["Contest", place, "Total"], be32(&d, at + 0x1c));

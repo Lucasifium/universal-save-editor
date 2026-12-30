@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [150, 130, 110]
 kind = "Silent Hill 2 save"
 markers = ["/James/Health"]
-subtitle = '''SaveGameData files from %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Health, drinks, syringes and ammunition. Close the game first.'''
+subtitle = '''SaveGameData files from %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.'''
 tiles = [
     ["Health", "/James/Health"],
     ["Health drinks", "/Supplies/Health drinks"],

@@ -2,7 +2,7 @@
 //! whole game packed as runs of bytes, then a checksum. Only the eight companies are read.
 
 use super::super::bytes::{i32_at, le16, le32};
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::{dos_text, ODD};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -17,8 +17,6 @@ const COMPANY: usize = 0x332;
 const PRESIDENT: usize = 10;
 const MONEY: usize = 16;
 const LOAN: usize = 20;
-/// The highest in public saves.
-const MOST_MONEY: i64 = 505_629_982;
 const MOST_LOAN: i64 = 500_000;
 /// Added to the checksum by this version; the Deluxe one adds another number.
 const VERSION: u32 = 105_128;
@@ -97,7 +95,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let name = format!("Company {}", i + 1);
         let (money, loan) = (i32_at(&game, at + MONEY).unwrap_or(0), i32_at(&game, at + LOAN).unwrap_or(0));
-        b.ranged(&["Companies", &name, tx("Money")], at + MONEY, Kind::I32, i64::from(money).min(0), MOST_MONEY);
+        b.ranged(&["Companies", &name, tx("Money")], at + MONEY, Kind::I32, i64::from(money).min(0), OPEN);
         b.ranged(&["Companies", &name, tx("Loan")], at + LOAN, Kind::I32, 0, MOST_LOAN.max(loan.into()));
     }
     Ok(b.finish(KIND, Checksum::None))

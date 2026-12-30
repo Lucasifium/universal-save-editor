@@ -132,6 +132,9 @@ fn party(name: &str) -> Option<u32> {
     name.strip_prefix("隊伍")?.strip_suffix(".ini")?.parse().ok()
 }
 
+/// For numbers whose highest value in the game isn't known.
+const NO_LIMIT: i64 = i32::MAX as i64;
+
 #[derive(Clone, Debug)]
 struct Place {
     file: usize,
@@ -215,22 +218,22 @@ fn people(s: &mut Shown, group: &str, from: Option<u32>, file: usize, all: &[Lin
         let row = super::fields::unique(seen, &name);
         let most = |name: &str| find("基本", name).and_then(Line::number);
         for (label, block, name, least, most) in [
-            ("Level", "基本", "等級", 0, None),
-            ("Experience", "基本", "經驗", 0, None),
-            (tx("Skill points"), "基本", "技能點數", 0, None),
+            ("Level", "基本", "等級", 0, Some(NO_LIMIT)),
+            ("Experience", "基本", "經驗", 0, Some(NO_LIMIT)),
+            (tx("Skill points"), "基本", "技能點數", 0, Some(NO_LIMIT)),
             ("HP", "基本", "體力now", 1, most("體力max")),
             (tx("Max HP"), "基本", "體力max", 1, Some(9999)),
             (tx("MP"), "基本", "魔力now", 0, most("魔力max")),
-            (tx("Max MP"), "基本", "魔力max", 0, None),
-            (tx("Strength"), "屬性", "力量", 0, None),
-            (tx("Constitution"), "屬性", "體質", 0, None),
-            (tx("Agility"), "屬性", "敏捷", 0, None),
-            (tx("Judgment"), "屬性", "判斷", 0, None),
-            (tx("Spirit"), "屬性", "精神", 0, None),
-            (tx("Luck"), "屬性", "幸運", 0, None),
-            (tx("Defense"), "屬性", "防禦", 0, None),
-            (tx("Magic attack"), "屬性", "魔攻", 0, None),
-            (tx("Magic defense"), "屬性", "魔防", 0, None),
+            (tx("Max MP"), "基本", "魔力max", 0, Some(NO_LIMIT)),
+            (tx("Strength"), "屬性", "力量", 0, Some(NO_LIMIT)),
+            (tx("Constitution"), "屬性", "體質", 0, Some(NO_LIMIT)),
+            (tx("Agility"), "屬性", "敏捷", 0, Some(NO_LIMIT)),
+            (tx("Judgment"), "屬性", "判斷", 0, Some(NO_LIMIT)),
+            (tx("Spirit"), "屬性", "精神", 0, Some(NO_LIMIT)),
+            (tx("Luck"), "屬性", "幸運", 0, Some(NO_LIMIT)),
+            (tx("Defense"), "屬性", "防禦", 0, Some(NO_LIMIT)),
+            (tx("Magic attack"), "屬性", "魔攻", 0, Some(NO_LIMIT)),
+            (tx("Magic defense"), "屬性", "魔防", 0, Some(NO_LIMIT)),
         ] {
             if let Some(line) = find(block, name) {
                 s.add(&[group, &row, label], line, file, least, most);
@@ -271,7 +274,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         if let Some(line) = all.iter().find(|l| l.name == "錢" && l.path.last().is_some_and(|p| p == "資源")) {
-            s.add(&["Money"], line, *file, 0, Some(2_477_350));
+            s.add(&["Money"], line, *file, 0, Some(NO_LIMIT));
         }
         people(&mut s, "Characters", None, *file, all, gb, &mut seen);
         let mut items = vec![];
@@ -335,10 +338,11 @@ mod tests {
         assert_eq!(doc.view["Characters"]["中文"]["Level"], 10);
         assert_eq!(doc.view["Characters"]["中文 (2)"]["Luck"], 101);
         assert_eq!(doc.view["Other parties"].as_object().unwrap().len(), 1);
-        doc.set("/Money", json!(2_400_000)).unwrap();
+        doc.set("/Money", json!(9_999_999)).unwrap();
+        doc.set("/Items/Item 53 (2)", json!(99)).unwrap();
         doc.set("/Characters/中文/HP", json!(504)).unwrap();
         assert!(doc.set("/Characters/中文/HP", json!(505)).is_err());
-        assert!(!doc.editable.contains_key("/Characters/中文/Level"));
+        assert!(doc.editable.contains_key("/Characters/中文/Level"));
         let out = doc.to_bytes().unwrap();
         let again = crate::fmt::parse_binary(&out).unwrap();
         assert_eq!(again.view, doc.view);

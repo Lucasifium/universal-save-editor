@@ -44,7 +44,7 @@ fn catacomb(d: &[u8]) -> Option<Open<'_>> {
 /// Score, level and what is carried, then nothing but zeros up to the next goal, a round score.
 fn kiloblaster(d: &[u8]) -> Option<Open<'_>> {
     let ok = d.len() == 94
-        && le32(d, 0) < 10_000_000
+        && le32(d, 0) < 1 << 31
         && (1..=30).contains(&le16(d, 4))
         && words(d, 6, 29).all(|w| w <= 10)
         && d[0x40..0x5A].iter().all(|b| *b == 0)

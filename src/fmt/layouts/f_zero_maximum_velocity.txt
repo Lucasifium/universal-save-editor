@@ -2,7 +2,7 @@
 @pad|0=Type 1|1=Type 2|2=Type 3|3=Type 4|4=Type 5|5=Type 6
 @music|0=On|1=Off
 #Slot|330|3
-Progress>Championships won|26|u8|-
+Progress>Championships won|26|u8|0..*
 Progress>Extra machines|f|u8:0:3|0..6
 Progress>Jet Vermilion|f|b5
 Progress>Queen class|f|b6

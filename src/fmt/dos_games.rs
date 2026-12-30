@@ -76,7 +76,7 @@ fn is_name(d: &[u8]) -> bool {
 
 /// Ship parts, items and finished levels are 0 or 1. The hero stands somewhere on the map.
 fn keen_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = d.len() == 92 && words(d, 0, 25, 1) && words(d, 0x32, 2, 999) && le16(d, 0x32) > 0 && le32(d, 0x36) < 100_000_000 && le32(d, 0x3A) > 0 && le32(d, 0x3E) > 0 && words(d, 0x4A, 9, 1);
+    let ok = d.len() == 92 && words(d, 0, 25, 1) && words(d, 0x32, 2, 999) && le16(d, 0x32) > 0 && le32(d, 0x36) < 1 << 31 && le32(d, 0x3A) > 0 && le32(d, 0x3E) > 0 && words(d, 0x4A, 9, 1);
     ok.then(|| plain(d, 0, false))?
 }
 
@@ -185,23 +185,23 @@ fn witchhaven_early_open(d: &[u8]) -> Option<Open<'_>> {
 }
 
 fn technomage_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = d.len() == 30_232 && longs(d, 0x4B18, 26, 1) && longs(d, 0x4B80, 15, 9999) && le32(d, 0x4BE0) < 100_000_000 && d[0x73AD..0x73B1].iter().all(|v| (1..=99).contains(v));
+    let ok = d.len() == 30_232 && longs(d, 0x4B18, 26, 1) && longs(d, 0x4B80, 15, 999_999_999) && le32(d, 0x4BE0) < 1 << 31 && !d[0x73AD..0x73B1].contains(&0);
     ok.then(|| plain(d, 0, false))?
 }
 
 /// Eleven parts, with a table of where they start. The hero is in the second.
 fn legacy_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = d.len() > 10_000 && le16(d, 0) == 11 && le32(d, 2) == 0x7A && le32(d, 6) == 0x143A && d[0x6E..].starts_with(b"Le") && (0..5).all(|i| (1..=999).contains(&le16(d, 0x14A2 + 2 * i)));
+    let ok = d.len() > 10_000 && le16(d, 0) == 11 && le32(d, 2) == 0x7A && le32(d, 6) == 0x143A && d[0x6E..].starts_with(b"Le") && (0..5).all(|i| le16(d, 0x14A2 + 2 * i) != 0);
     ok.then(|| plain(d, 0, false))?
 }
 
 fn silent_service_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = d.len() == 11_854 && is_name(&d[0x1A..0x2A]) && words(d, 0x128, 1, 100) && words(d, 0x12E, 1, 100) && words(d, 0x5F8, 10, 1);
+    let ok = d.len() == 11_854 && is_name(&d[0x1A..0x2A]) && words(d, 0x128, 1, 9999) && words(d, 0x12E, 1, 9999) && words(d, 0x5F8, 10, 1);
     ok.then(|| plain(d, 0, false))?
 }
 
 fn street_rod_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = (400..4000).contains(&d.len()) && is_name(&d[..0x20]) && d[0x20..0x24] == [0xF9, 0x18, 0x29, 0x6C] && le32(d, 0x24) < 1 << 30 && d[0x28..0x2A] == [1, 1];
+    let ok = (400..4000).contains(&d.len()) && is_name(&d[..0x20]) && d[0x20..0x24] == [0xF9, 0x18, 0x29, 0x6C] && le32(d, 0x24) < 1 << 31 && d[0x28..0x2A] == [1, 1];
     ok.then(|| plain(d, 0, false))?
 }
 
@@ -227,7 +227,7 @@ fn bloodnet_copy(d: &mut Vec<u8>, _: &[usize]) {
 /// A name, a picture, money, medals, the campaign and the mission, which is there twice.
 fn subwar_open(d: &[u8]) -> Option<Open<'_>> {
     let zero = |r: std::ops::Range<usize>| d[r].iter().all(|b| *b == 0);
-    let ok = d.len() == 46 && is_name(&d[..17]) && zero(16..24) && d[24] <= 9 && d[25] == 0 && le32(d, 26) < 1 << 30 && d[32] <= 9 && d[33] == 0 && d[34] <= 10 && d[37] == d[34] && zero(35..37) && zero(38..46);
+    let ok = d.len() == 46 && is_name(&d[..17]) && zero(16..24) && d[24] <= 9 && d[25] == 0 && le32(d, 26) < 1 << 31 && d[32] <= 9 && d[33] == 0 && d[34] <= 10 && d[37] == d[34] && zero(35..37) && zero(38..46);
     ok.then(|| plain(d, 0, false))?
 }
 

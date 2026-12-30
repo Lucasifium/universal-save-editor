@@ -2,7 +2,7 @@
 #Slot|40|3
 General>Current level|1a|u16|@levels
 General>Furthest level|6|u16|@levels
-General>Hours played|1c|u8|0..2
+General>Hours played|1c|u8|0..*
 General>Minutes played|1d|u8|0..59
 General>Has a bomb|c|b0
 Boulders>World 1 south|d|b0

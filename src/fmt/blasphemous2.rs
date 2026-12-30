@@ -3,7 +3,7 @@
 //! starts and how long that is, both in 64 bits. The game hashes names the way .NET did.
 
 use super::bytes::{i32_at, le32_or_0, u64_at, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -17,13 +17,11 @@ const PLAYER: u32 = 0x7251_c584;
 const SPAWN: usize = 20;
 const STATS: u32 = 0xc9ac_69bd;
 const HEAD: usize = 20;
-/// The highest in public saves.
-const MOST_TEARS: i64 = 27_615;
 const MOST_MARKS: i64 = 999;
 
 /// What a stat is called, by the hash of the game's own name for it. The game calls the marks orbs.
 const RANGES: [(u32, &str); 3] = [(0xcb5e_c6ec, "Health"), (0xe165_95bb, tx("Fervour")), (0xb4cd_f6cb, tx("Bile Flasks"))];
-const VALUES: [(u32, &str, i64); 2] = [(0x1c8f_ef3d, tx("Tears of Atonement"), MOST_TEARS), (0xab3d_5c9c, tx("Marks of Martyrdom"), MOST_MARKS)];
+const VALUES: [(u32, &str, i64); 2] = [(0x1c8f_ef3d, tx("Tears of Atonement"), OPEN), (0xab3d_5c9c, tx("Marks of Martyrdom"), MOST_MARKS)];
 
 pub fn looks(d: &[u8]) -> bool {
     d.get(4..12) == Some(&START[..]) && (1..1000).contains(&le32_or_0(d, 0))
@@ -128,7 +126,6 @@ mod tests {
         assert_eq!(doc.view["Penitent One"]["Tears of Atonement"], 27615);
         assert_eq!(doc.view["Penitent One"]["Health"], 120);
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Penitent One/Tears of Atonement", 27_616.into()).is_err());
         doc.set("/Penitent One/Marks of Martyrdom", 90.into()).unwrap();
         doc.set("/Penitent One/Tears of Atonement", 20_000.into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);

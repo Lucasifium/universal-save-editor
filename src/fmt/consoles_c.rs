@@ -19,7 +19,7 @@ pub(super) fn games() -> Vec<Game> {
         game("pk3", PIKMIN_3, |d| one(planet(d)), |b, d| {
             let day = word(d, 8, true);
             b.info(&["Status", "Day"], day);
-            b.shown(&["Status", "Juice"], 0x10, Kind::F32);
+            b.open(&["Status", "Juice"], 0x10, Kind::F32);
         }, Checksum::None),
         game("ycw", CRAFTED, |d| one(d.len() == 9860 && d.starts_with(b"\x01\0\0\0emag\x01\0\0\0yalp\x01\0\0\0\xB5\x02\0\0")), |_, _| {}, Checksum::None),
         game("toad", TRACKER, |d| courses(d).map(|c| vec![(String::new(), c.0)]).unwrap_or_default(), stages, Checksum::Against(seal_stages)),

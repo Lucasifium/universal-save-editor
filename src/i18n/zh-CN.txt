@@ -38486,6 +38486,9 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = 存档文件可接受 {0} 到 {1}（游戏可能期望更小的值）。右键可设为最大。
 
+The game's own limit isn't known. Very high numbers may cause trouble in the game.
+= 游戏本身的上限未知。数值过高可能会在游戏中引发问题。
+
 The text has been edited.
 = 文本已被编辑。
 
@@ -70361,8 +70364,8 @@ World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in c
 World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
 = %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save 中的世界文件（.db）。你携带的和箱子里的每种物品的数量。工具保持不变。请先关闭游戏。
 
-SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. Close the game first.
-= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames 中的 SaveGameData 文件。生命值、饮料、注射器和弹药。请先关闭游戏。
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames 中的 SaveGameData 文件。生命值、饮料、注射器和弹药。至少捡到过一个之后才能更改数量。请先关闭游戏。
 
 Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
 = %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> 中的 Player.sav。等级、技能点、被动技能和需求。请先关闭游戏。
@@ -72815,8 +72818,14 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gold, items, ammunition, and gifts
 = 游戏界面：金币、物品、弹药、礼物
 
-A PlayStation 2 save, on a memory card or exported as a single file.
-= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、侍点数、武器属性、物品。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：生命和能力、石板和卷轴。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金币、物品、弹药、礼物。
 
 Game screen: funds and experience points of every pilot
 = 游戏界面：资金、每位驾驶员的经验值
@@ -79828,8 +79837,20 @@ Demolition Shot option
 Stage select
 = 关卡选择
 
-A GameCube save (.gci).
-= GameCube 存档（.gci）。
+A GameCube save (.gci). You can change coins and lives.
+= GameCube 存档（.gci）。可以修改：硬币和生命数。
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= GameCube 存档（.gci）。可以修改：两位英雄的经验值、超级招式和升级。
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= GameCube 存档（.gci）。可以修改：各元素的技能、每张卡牌的数量。
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= GameCube 存档（.gci）。可以修改：金钱、Happy Points、电量。
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= GameCube 存档（.gci）。可以修改：金钱、六名角色的等级、生命和属性。
 
 Game screen: money and the level, HP and stats of all six characters
 = 游戏界面：金钱、六名角色的等级、生命和属性
@@ -80008,8 +80029,11 @@ Game screen: coins and lives
 A Dreamcast save (.vms or .dci). You can change chapters unlocked.
 = Dreamcast 存档（.vms 或 .dci）。可以修改：已解锁的章节。
 
-A Game Boy Color save from an emulator or a cartridge.
-= Game Boy Color 存档，来自模拟器或卡带。
+A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
+= Game Boy Color 存档，来自模拟器或卡带。可以修改：金币、火星弹药和生命原子。
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
+= Game Boy Color 存档，来自模拟器或卡带。可以修改：金币和物品。
 
 A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
 = Game Boy Color 存档，来自模拟器或卡带。可以修改：生命、武器及其能量、副能量罐。
@@ -80922,23 +80946,20 @@ A Game Boy save from an emulator or a cartridge. You can change the money and ea
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
 = Game Boy 存档，来自模拟器或卡带。可以修改：金钱，以及每位角色的等级、HP 和 MP。
 
-A Game Boy save from an emulator or a cartridge.
-= Game Boy 存档，来自模拟器或卡带。
-
 An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
 = NES 存档，来自模拟器或卡带。可以修改：金钱，以及每位角色的等级、经验值和 HP。
 
 A saved game (.pir) from the game's save disk. You can change the gold.
 = 游戏存档盘中的存档（.pir）。可以修改金币。
 
-A saved game (CIVIL0.SVE) from the game's save disk.
-= 游戏存档盘中的存档（CIVIL0.SVE）。
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= 游戏存档盘中的存档（CIVIL0.SVE）。可以修改你的金币、政体和科技、对手的金币，以及你的城市的规模、食物、盾牌和建筑。
 
-A saved game (save01.mm3) from the game's save disk.
-= 游戏存档盘中的存档（save01.mm3）。
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= 游戏存档盘中的存档（save01.mm3）。可以修改队伍的金币、宝石和食物，以及每位角色的等级、经验值、点数和属性。
 
-One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards.
-= 每个文件一位角色。从游戏的存档盘或文件夹中复制出来，修改后再放回去。
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= 每个文件一位角色。从游戏的存档盘或文件夹中复制出来，修改后再放回去。可以修改经验值、生命值、能力值和金钱。
 
 The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
 = 游戏的存档盘或文件夹：Amiga 模拟器把存档盘保存为 .adf 映像，安装在硬盘上的游戏把存档放在自己的文件夹里
@@ -81171,8 +81192,8 @@ Game screen: gold, and the rooms, spells, traps and doors you can use
 Game screen: money and the level, HP and stats of all six characters of the first game
 = 游戏界面：初代游戏的金钱，以及全部六名角色的等级、HP和属性
 
-data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py.
-= Batenkaitos1\Batenkaitos_Data\sd\py 中的 data1、data2 等。
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py 中的 data1、data2 等。可修改：初代游戏的金钱，以及全部六名角色的等级、HP和属性。
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、精华、经验、每个物品栏位的数量。
@@ -81597,8 +81618,8 @@ A Game Boy save from an emulator or a cartridge. You can change the gold, HP and
 Game screen: gold, items, and each character's HP, MP and stats
 = 游戏画面：金币、物品，以及每位角色的 HP、MP 和属性
 
-A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge.
-= 日版（Selection II）的 Game Boy 存档，来自模拟器或卡带。
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= 日版（Selection II）的 Game Boy 存档，来自模拟器或卡带。可以修改：金币、物品，以及每位角色的 HP、MP 和属性。
 
 Save 1: materials
 = 存档 1: 材料
@@ -85167,8 +85188,8 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 Game screen: HP, MP, weapons, armor, accessories and items
 = 游戏界面：HP、MP、武器、防具、饰品和物品
 
-A PlayStation save, on a memory card or exported as a single file.
-= PlayStation 存档，可以在记忆卡中，也可以是单独导出的文件。
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= PlayStation 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：HP、MP、武器、防具、饰品和物品。
 
 Game screen: potch, and every character's level, experience, HP, stats and weapon level
 = 游戏界面：赤币，以及每个角色的等级、经验、HP、属性和武器等级
@@ -85341,8 +85362,8 @@ Aptitudes
 Game screen: hero's level, attribute points, skill points and aura
 = 游戏界面：主角等级、属性点、技能点、灵气币
 
-You can change attribute points, skill points and aura.
-= 可以修改：属性点、技能点、灵气币。
+You can change the hero's level, attribute points, skill points and aura.
+= 可以修改：主角等级、属性点、技能点、灵气币。
 
 Game screen: Force spheres, concept art and cinematics
 = 游戏界面：原力球、概念图、过场动画
@@ -85596,8 +85617,8 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = 游戏界面：角色的等级、生命和魔法点、属性、技能等级
 
-You can change the character's experience.
-= 可以修改：经验。
+You can change the character's level, health and magic points, attributes and skill levels.
+= 可以修改：角色的等级、生命和魔法点、属性、技能等级。
 
 Max magic points
 = 最大魔法点
@@ -85647,8 +85668,8 @@ P$
 Game screen: experience, health and energy, skill points and levels unlocked
 = 游戏界面：经验、生命和能量、技能点、已解锁关卡
 
-You can change the experience and the levels unlocked.
-= 可以修改：经验、已解锁关卡。
+You can change the experience, health and energy, skill points and levels unlocked.
+= 可以修改：经验、生命和能量、技能点、已解锁关卡。
 
 Game screen: credits, event medals, cars and upgrades and challenge scores
 = 游戏界面：点数、赛事奖牌、车辆和升级、挑战分数

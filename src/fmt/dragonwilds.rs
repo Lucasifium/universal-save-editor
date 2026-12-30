@@ -1,9 +1,12 @@
 //! RuneScape: Dragonwilds worlds (`*.sav` in `SaveGames`): `SAVE` chunks, each a four-letter name, its length and
 //! its data. `INFO` holds the world's settings by name (`CINF`: names, offsets, values), `GLOB` keeps them again
 //! as engine properties, and what lies in chests is JSON text inside the objects under `LVLS`.
+//!
+//! The JSON is written with a tab for every level, so a longer number takes the place of white space and no
+//! length in the file moves.
 
 use super::bytes::u32_at;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 use std::ops::Range;
@@ -118,6 +121,21 @@ fn counts(json: &[u8]) -> Vec<(&str, Range<usize>)> {
     out
 }
 
+/// `json` with other digits at `at`, as long as it was: tabs give way to a longer number, and spaces after the
+/// last bracket's line fill in for a shorter one.
+fn with_number(json: &[u8], at: Range<usize>, digits: &str) -> Option<Vec<u8>> {
+    let mut out = json.to_vec();
+    out.splice(at, digits.bytes());
+    while out.len() > json.len() {
+        let tab = out.windows(2).rposition(|w| w == b"\t\t").or_else(|| out.iter().rposition(|&c| c == b'\t'))?;
+        out.remove(tab);
+    }
+    let last = out.len() - 1;
+    let fill = json.len() - out.len();
+    out.splice(last..last, std::iter::repeat_n(b'\t', fill));
+    Some(out)
+}
+
 fn apply(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     let odd = || "The world could not be read back.".to_string();
     for (tag, value) in changes {
@@ -128,6 +146,13 @@ fn apply(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> 
             for &p in places {
                 d[p..p + 4].copy_from_slice(&on.to_le_bytes());
             }
+        } else if let Some((b, slot)) = tag.strip_prefix("count ").and_then(|t| t.split_once(' ')) {
+            let (b, slot): (usize, usize) = (b.parse().map_err(|_| odd())?, slot.parse().map_err(|_| odd())?);
+            let (place, _) = boxes(d).get(b).cloned().ok_or_else(odd)?;
+            let json = &d[place.clone()];
+            let digits = counts(json).get(slot).map(|(_, r)| r.clone()).ok_or_else(odd)?;
+            let new = with_number(json, digits, value).ok_or_else(odd)?;
+            d[place].copy_from_slice(&new);
         }
     }
     Ok(())
@@ -173,7 +198,7 @@ pub fn decode(d: &[u8]) -> Option<TreeDoc> {
             let key = format!("{i:04} {slot:03}");
             b.info(&["Chests", &key, "Chest"], title.as_str());
             b.info(&["Chests", &key, "Item"], item_name(id).unwrap_or(id));
-            b.info(&["Chests", &key, "Count"], n);
+            b.count(&["Chests", &key, "Count"], n, 1, OPEN, format!("count {i} {slot}"));
         }
     }
     Some(b.finish_with(KIND, Checksum::None, Some(apply)))
@@ -220,6 +245,8 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["World"], &doc.view["Settings"]["Player NoBuildingStability"]), (&"Test".into(), &"On".into()));
         assert_eq!(doc.view["Chests"]["0000 000"]["Count"], 9);
+        doc.set("/Chests/0000 000/Count", 9999.into()).unwrap();
+        doc.set("/Chests/0000 001/Count", 1.into()).unwrap();
         doc.set("/Settings/Player NoBuildingStability", "Off".into()).unwrap();
         doc.set("/Settings/Progression CraftingCostScale", 2.5.into()).unwrap();
         let out = doc.to_bytes().unwrap();
@@ -230,6 +257,9 @@ mod tests {
             assert_eq!(places.len(), 2);
             assert_eq!(out[places[0]..places[0] + 4], out[places[1]..places[1] + 4]);
         }
+        let (place, _) = boxes(&out)[0].clone();
+        let json: serde_json::Value = serde_json::from_slice(&out[place]).unwrap();
+        assert_eq!((&json["0"]["Count"], &json["2"]["Count"]), (&9999.into(), &1.into()));
     }
 
     #[test]

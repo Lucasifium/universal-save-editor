@@ -5,7 +5,7 @@
 
 use super::arkhamcity::{pack, unpack, Seg};
 use super::bytes::u32_be_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Batman: Arkham Origins save";
@@ -48,8 +48,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.big_endian = true;
     b.inside(d, put);
     b.named(&["Options", "Difficulty"], 8, Kind::U32, &["Easy", "Normal", "Hard"]);
-    // The highest in public saves.
-    b.ranged(&["Progress", "Experience"], x, Kind::U32, 0, 11_272_470);
+    b.ranged(&["Progress", "Experience"], x, Kind::U32, 0, OPEN);
     b.ranged(&["Progress", "Level"], x + 4, Kind::U32, 1, 40);
     b.ranged(&["Progress", "Upgrade points"], x - POINTS, Kind::U32, 0, MOST_POINTS);
     Ok(b.finish(KIND, Checksum::None))

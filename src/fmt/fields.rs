@@ -215,6 +215,54 @@ fn f32_at_most(n: i64) -> i64 {
     if f as i64 <= n { f as i64 } else { f.next_down() as i64 }
 }
 
+/// No limit: nothing is known about how high the game lets a value go, so it can be anything the
+/// save has room for.
+pub const OPEN: i64 = i64::MAX - 1;
+
+/// No known limit either, but above `most` the save would no longer be taken for this game's.
+pub const fn open_to(most: i64) -> i64 {
+    OPEN - most
+}
+
+pub fn is_open(hi: i64) -> bool {
+    hi > OPEN - (1 << 40) && hi <= OPEN
+}
+
+/// The highest a number written as text may be: with no known limit, what most games can read back.
+pub fn most_as_text(hi: i64) -> i64 {
+    match OPEN.saturating_sub(hi) {
+        0 => i32::MAX.into(),
+        most if is_open(hi) => most,
+        _ => hi,
+    }
+}
+
+/// The lowest and highest value of a leaf. Without a known limit that is what its bytes can hold.
+fn limits(l: &Leaf) -> Option<(i64, i64)> {
+    let (lo, hi) = l.range?;
+    if hi != OPEN {
+        return Some((lo, most_as_text(hi)));
+    }
+    if let Some((_, width, bias)) = l.bits {
+        return Some((lo, ((1u64 << width) - 1) as i64 + bias));
+    }
+    let hi = match l.kind {
+        // Whole numbers up to here come back the same.
+        Kind::F32Int => 1 << 24,
+        Kind::F64Int => 1 << 53,
+        Kind::CentsF32 => (1 << 24) / 100,
+        Kind::F32 => 1 << 30,
+        // Many games read these as numbers that can be negative.
+        Kind::U32 | Kind::I32 => i32::MAX.into(),
+        Kind::TenthsI32 => i64::from(i32::MAX) / 10,
+        Kind::TenthsU16 => i64::from(u16::MAX) / 10,
+        Kind::CentsI32 => i64::from(i32::MAX) / 100,
+        Kind::PercentOf256 | Kind::PercentF32 | Kind::PercentU8 => 100,
+        _ => hi,
+    };
+    Some((lo.max(-hi), hi))
+}
+
 fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
     if l.tag.is_some() && l.kind == Kind::B8 {
         return v.as_bool().map(|_| vec![]).ok_or_else(|| "tick or untick it".into());
@@ -223,7 +271,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         return encode(&Leaf { tag: None, ..l.clone() }, v).map(|_| vec![]);
     }
     if l.tag.is_some() && l.names.is_none() {
-        let (lo, hi) = l.range.unwrap_or((0, 0));
+        let (lo, hi) = limits(l).unwrap_or((0, 0));
         return int_in(v, lo.into(), hi.into(), "This value").map(|_| vec![]);
     }
     if l.tag.is_some() {
@@ -240,7 +288,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             let f = v.as_f64().ok_or("expected a number")?;
             // The limit first: the screens learn it from this message by trying a huge number.
             // As the 32 bits hold it: the limit itself can be shown as a rounder, higher number.
-            if let Some((lo, hi)) = l.range {
+            if let Some((lo, hi)) = limits(l) {
                 let held = f64::from(f as f32);
                 if held < lo as f64 || held > hi as f64 {
                     return Err(format!("must be between {lo} and {hi}"));
@@ -254,7 +302,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         Kind::B32 | Kind::B8 => u64::from(v.as_bool().ok_or("tick or untick it")?),
         Kind::TenthsI32 | Kind::TenthsU16 => {
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
-            let (lo, hi) = l.range.unwrap_or((0, if l.kind == Kind::TenthsU16 { 6553 } else { 9_999_999 }));
+            let (lo, hi) = limits(l).unwrap_or((0, if l.kind == Kind::TenthsU16 { 6553 } else { 9_999_999 }));
             if f < lo as f64 || f > hi as f64 {
                 return Err(format!("must be between {lo} and {hi}"));
             }
@@ -265,13 +313,13 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             u64::from(tenths as i64 as i32 as u32)
         }
         Kind::PercentOf256 => {
-            let (lo, hi) = l.range.unwrap_or((0, 100));
+            let (lo, hi) = limits(l).unwrap_or((0, 100));
             let n = int_in(v, lo.into(), hi.into(), "This value")? as u64;
             ((n * 256 + 50) / 100).min(255)
         }
         Kind::PercentF32 | Kind::PercentU8 => {
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
-            let (lo, hi) = l.range.unwrap_or((0, 100));
+            let (lo, hi) = limits(l).unwrap_or((0, 100));
             if f < lo as f64 || f > hi as f64 {
                 return Err(format!("must be between {lo} and {hi}"));
             }
@@ -286,7 +334,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         }
         Kind::CentsF32 | Kind::CentsI32 => {
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
-            let (lo, hi) = l.range.unwrap_or((0, 9_999_999));
+            let (lo, hi) = limits(l).unwrap_or((0, 9_999_999));
             if f < lo as f64 || f > hi as f64 {
                 return Err(format!("must be between {lo} and {hi}"));
             }
@@ -308,7 +356,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             };
             let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
             let most = top / i64::from(one);
-            let (lo, hi) = l.range.map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
+            let (lo, hi) = limits(l).map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
             if f < lo as f64 || f > hi as f64 {
                 return Err(format!("must be between {lo} and {hi}"));
             }
@@ -319,24 +367,24 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         }
         Kind::WholesU16(one) => {
             let most = i64::from(u16::MAX / one);
-            let (lo, hi) = l.range.map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
+            let (lo, hi) = limits(l).map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
             int_in(v, lo.into(), hi.into(), "This value")? as u64 * u64::from(one)
         }
         Kind::Bcd8 | Kind::Bcd16 | Kind::Bcd24 => {
             let top = 100i64.pow(l.kind.size() as u32) - 1;
-            let (lo, hi) = l.range.map_or((0, top), |(a, b)| (a.max(0), b.min(top)));
+            let (lo, hi) = limits(l).map_or((0, top), |(a, b)| (a.max(0), b.min(top)));
             to_bcd(int_in(v, lo.into(), hi.into(), "This value")? as u64)
         }
         Kind::F32Int => {
-            let (lo, hi) = l.range.unwrap_or((-(1 << 24), 1 << 24));
+            let (lo, hi) = limits(l).unwrap_or((-(1 << 24), 1 << 24));
             u64::from((int_in(v, lo.into(), hi.into(), "This value")? as f32).to_bits())
         }
         Kind::Fixed8U32 => {
-            let (lo, hi) = l.range.map_or((0, 0xFF_FFFF), |(a, b)| (a.max(0), b.min(0xFF_FFFF)));
+            let (lo, hi) = limits(l).map_or((0, 0xFF_FFFF), |(a, b)| (a.max(0), b.min(0xFF_FFFF)));
             (int_in(v, lo.into(), hi.into(), "This value")? as u64) << 8
         }
         Kind::F64Int => {
-            let (lo, hi) = l.range.unwrap_or((-(1 << 40), 1 << 40));
+            let (lo, hi) = limits(l).unwrap_or((-(1 << 40), 1 << 40));
             (int_in(v, lo.into(), hi.into(), "This value")? as f64).to_bits()
         }
         _ if l.values.is_some() => {
@@ -360,7 +408,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
                 Kind::I64 => (i64::MIN.into(), i64::MAX.into()),
                 _ => (0, u32::MAX.into()),
             };
-            let (min, max) = l.range.map_or((tmin, tmax), |(a, b)| (i128::from(a).max(tmin), i128::from(b).min(tmax)));
+            let (min, max) = limits(l).map_or((tmin, tmax), |(a, b)| (i128::from(a).max(tmin), i128::from(b).min(tmax)));
             int_in(&v, min, max, "This value")? as u64
         }
     };
@@ -514,6 +562,10 @@ impl Shared {
 }
 
 impl Backend for FieldsBackend {
+    fn no_known_limit(&self, leaf: usize) -> bool {
+        self.leaves[leaf].range.is_some_and(|r| is_open(r.1))
+    }
+
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
         let now = |i: usize| self.shared.pointers.get(&i).and_then(|p| p.iter().find_map(|p| view.pointer(p)));
         let (Some(others), Some(new)) = (self.shared.with.get(&leaf), now(leaf)) else { return vec![] };
@@ -714,19 +766,18 @@ impl<'a> Builder<'a> {
         }
     }
 
-    /// The value at `at`, shown only: nothing says how high the game lets it go.
-    pub fn shown(&mut self, path: &[&str], at: usize, kind: Kind) -> Option<Value> {
-        let v = read(self.d, at, kind, self.big_endian)?;
-        self.info(path, v.clone());
-        self.shows = true;
-        Some(v)
+    /// An editable value whose highest number in the game isn't known.
+    pub fn open(&mut self, path: &[&str], at: usize, kind: Kind) -> Option<Value> {
+        let now = read(self.d, at, kind, self.big_endian)?;
+        let lo = if now.as_f64().is_some_and(|n| n < 0.0) { -OPEN } else { 0 };
+        self.ranged(path, at, kind, lo, OPEN)
     }
 
-    /// Editable from `lo` up to the limit in `hi`, or shown only without one.
+    /// Editable from `lo` up to the limit in `hi`, or as high as the save can hold without one.
     pub fn limited(&mut self, path: &[&str], at: usize, kind: Kind, lo: i64, hi: Option<i64>) -> Option<Value> {
         match hi {
             Some(hi) => self.ranged(path, at, kind, lo, hi),
-            None => self.shown(path, at, kind),
+            None => self.ranged(path, at, kind, lo, OPEN),
         }
     }
 
@@ -737,7 +788,7 @@ impl<'a> Builder<'a> {
 
     pub fn ranged(&mut self, path: &[&str], at: usize, kind: Kind, lo: i64, hi: i64) -> Option<Value> {
         // The highest value has to be one that the field can hold.
-        let hi = if matches!(kind, Kind::F32 | Kind::F32Int) { f32_at_most(hi) } else { hi };
+        let hi = if !is_open(hi) && matches!(kind, Kind::F32 | Kind::F32Int) { f32_at_most(hi) } else { hi };
         self.field_with(path, at, kind, Some((lo, hi)), None)
     }
 
@@ -863,7 +914,7 @@ impl<'a> Builder<'a> {
     pub fn bits(&mut self, path: &[&str], at: usize, kind: Kind, shift: u32, width: u32, bias: i64, lo: i64, hi: i64) -> Option<Value> {
         let raw = read(self.d, at, kind, self.big_endian)?.as_u64()?;
         let shown = Value::from(((raw >> shift) & ((1u64 << width) - 1)) as i64 + bias);
-        let hi = hi.min(((1u64 << width) - 1) as i64 + bias);
+        let hi = if is_open(hi) { hi } else { hi.min(((1u64 << width) - 1) as i64 + bias) };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
         self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((shift, width, bias)), moves: false, follows: false });

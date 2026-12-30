@@ -4,7 +4,7 @@
 //! seven places near the start. Offsets follow jsArkania (GPL-3.0; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::{le16, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{open_to, unique, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KINDS: [&str; 3] = ["Realms of Arkania: Blade of Destiny save", "Realms of Arkania: Star Trail save", "Realms of Arkania: Shadows over Riva save"];
@@ -71,23 +71,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let who = who.as_str();
         b.info(&["Characters", who, "Archetype"], TYPES[usize::from(d[r + 0x21])]);
         b.info(&["Characters", who, "Level"], d[r + 0x27]);
-        b.ranged(&["Characters", who, "Experience"], r + 0x28, Kind::I32, 0, 7092);
+        b.ranged(&["Characters", who, "Experience"], r + 0x28, Kind::I32, 0, OPEN);
         // Ten hellers to a silver piece, ten of those to a ducat.
         if u32_at(d, r + 0x2C).is_some_and(|n| n <= i32::MAX as u32) {
-            b.ranged(&["Characters", who, "Money (hellers)"], r + 0x2C, Kind::I32, 0, 67_266);
+            b.ranged(&["Characters", who, "Money (hellers)"], r + 0x2C, Kind::I32, 0, OPEN);
         }
         for (label, at) in [("Life points", 0x60), ("Max life points", 0x5E), ("Astral points", 0x64), ("Max astral points", 0x62)] {
             // Without astral points a character casts no spells.
             if at < 0x62 || le16(d, r + 0x62) > 0 {
                 // A caster never drops to none, or the points would be gone from the screen.
-                b.shown(&["Characters", who, label], r + at, Kind::I16);
+                b.ranged(&["Characters", who, label], r + at, Kind::I16, i64::from(at == 0x62), OPEN);
             }
         }
         for (group, names, start) in [("Attributes", GOOD, 0x34), ("Negative attributes", BAD, 0x49)] {
             for (i, n) in names.iter().enumerate() {
                 let at = r + start + 3 * i;
                 let path = ["Characters", who, group, n];
-                b.shown(&path, at, Kind::I8);
+                b.ranged(&path, at, Kind::I8, 0, open_to(99));
                 // The value now, unless something in the game has changed it for a while.
                 if d[at + 1] == d[at] {
                     b.mirror(&path, at + 1);
@@ -97,7 +97,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut at = r + 0x108;
         for (group, names) in SKILLS {
             for n in names {
-                b.shown(&["Characters", who, group, n], at, Kind::I8);
+                b.ranged(&["Characters", who, group, n], at, Kind::I8, -OPEN, OPEN);
                 at += 1;
             }
         }
@@ -149,10 +149,10 @@ mod tests {
             assert_eq!((&who["Archetype"], &who["Money (hellers)"], &who["Attributes"]["Courage"]), (&json!("Silvan Elf"), &json!(13_100), &json!(13)));
             assert_eq!((&who["Combat"]["Unarmed"], &who["Senses"]["Perception"]), (&json!(3), &json!(-3)));
             assert_eq!(doc.view["Characters"].as_object().unwrap().len(), 2);
-            doc.set("/Characters/GUIDO/Experience", 77.into()).unwrap();
-            assert!(!doc.editable.contains_key("/Characters/GUIDO/Attributes/Strength"));
+            doc.set("/Characters/GUIDO/Attributes/Strength", 18.into()).unwrap();
+            doc.set("/Characters/GUIDO/Craft/Locks", 12.into()).unwrap();
             let out = doc.to_bytes().unwrap();
-            assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
+            assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 3);
             assert_eq!(parse(&out).unwrap().view, doc.view);
         }
     }

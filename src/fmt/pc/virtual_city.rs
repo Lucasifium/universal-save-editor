@@ -2,14 +2,12 @@
 //! save when it runs. The steps that put them together are followed here, so that every number is
 //! known by its name and changed in the step that holds it.
 
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::{Walk, ODD};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "Virtual City profiles";
-/// The highest in public saves.
-const MOST_MONEY: i64 = 39_015_654;
 const STEP: usize = 8;
 
 #[derive(Clone, Copy)]
@@ -164,8 +162,8 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         rows.sort();
         for (name, level) in rows {
             let name = if profiles.len() > 1 { format!("{}: {name}", i + 1) } else { name };
-            if let Some(Val::Whole(now, at)) = find(level, "Money") {
-                b.ranged(&["Cities", &name, tx("Money")], at, Kind::I32, 0, MOST_MONEY.max(now.into()));
+            if let Some(Val::Whole(_, at)) = find(level, "Money") {
+                b.ranged(&["Cities", &name, tx("Money")], at, Kind::I32, 0, OPEN);
             }
             for (from, label) in [("Population", tx("Population")), ("Income", tx("Income"))] {
                 if let Some(Val::Whole(now, _)) = group(find(level, from)).and_then(|t| find(t, "Value")) {
@@ -236,8 +234,8 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         let city = &doc.view["Cities"]["Level 1-2"];
         assert_eq!((&city["Money"], &city["Population"]), (&500.into(), &7.into()));
-        doc.set("/Cities/Level 1-2/Money", MOST_MONEY.into()).unwrap();
-        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Cities"]["Level 1-2"]["Money"], MOST_MONEY);
+        doc.set("/Cities/Level 1-2/Money", 1_234_567.into()).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Cities"]["Level 1-2"]["Money"], 1_234_567);
         assert!(parse(&d[..d.len() - 30]).is_err());
         assert_eq!((city_name("LevelSandbox_04"), city_name("Level_05_03")), ("Sandbox 4".into(), "Level 5-3".into()));
     }

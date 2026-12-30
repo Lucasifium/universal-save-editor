@@ -4,7 +4,7 @@
 //! chapter of the campaign.
 
 use super::bytes::{i32_at, size_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -257,15 +257,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 continue;
             }
             let stats = chapter.get("scs_gsGameStats");
-            // The highest in public saves. None of them has a secret found.
-            for (label, member, most) in [("Score", "gs_slScore", Some(127_270)), ("Kills", "gs_ctKills", Some(1163)), ("Secrets", "gs_ctSecrets", None)] {
+            for (label, member) in [("Score", "gs_slScore"), ("Kills", "gs_ctKills"), ("Secrets", "gs_ctSecrets")] {
                 if let Some(at) = stats.and_then(|s| s.get(member)?.at()) {
-                    b.limited(&[name, label], at, Kind::I32, 0, most);
+                    b.open(&[name, label], at, Kind::I32);
                 }
             }
             for (n, player) in players.into_iter().enumerate() {
                 let who = format!("Player {}", n + 1);
-                for (label, member, most) in [("Health", "ps_slHealth", MOST), ("Armor", "ps_slArmor", MOST), ("Lives", "ps_ctLives", 15)] {
+                for (label, member, most) in [("Health", "ps_slHealth", MOST), ("Armor", "ps_slArmor", MOST), ("Lives", "ps_ctLives", OPEN)] {
                     if let Some(at) = player.get(member).and_then(Item::at) {
                         b.ranged(&[name, &who, label], at, Kind::I32, 0, most);
                     }
@@ -327,7 +326,7 @@ mod tests {
         let mut doc = parse(&plain).unwrap();
         assert_eq!(doc.view, json!({"Current chapter": {"Score": 3400, "Kills": 12, "Player 1": {"Health": 90, "Armor": 10, "Lives": 4}}}));
         assert!(doc.set("/Current chapter/Player 1/Health", Value::from(201)).is_err());
-        doc.set("/Current chapter/Player 1/Lives", Value::from(15)).unwrap();
+        doc.set("/Current chapter/Player 1/Lives", Value::from(20)).unwrap();
         let out = pack(&doc.to_bytes().unwrap());
         assert_eq!(parse(&open(&out).unwrap()).unwrap().view, doc.view);
         crate::edit_fuzz::edits_hold("Profile.dat", &d, 20);

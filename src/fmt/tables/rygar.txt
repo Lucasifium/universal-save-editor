@@ -3,8 +3,8 @@
 !is|0|01000000
 !sum|u32|u8|0|fa0|fa0
 Status>Points|a18|u32|0..9999
-Status>Life|9f4|u32|-
-Status>Max life|9f0|u32|-
+Status>Life|9f4|u32|1..*
+Status>Max life|9f0|u32|1..*
 Status>Icol|9fc|u32|0..9999
 Status>Max icol|9f8|u32|0..9999
 Status>Attack|a04|u32|0..999

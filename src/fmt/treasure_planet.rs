@@ -1,7 +1,7 @@
 //! Treasure Planet: Battle at Procyon saves (`SavedGames\*.twt`): the whole world as text, one
 //! `Name Type Value` a line. The campaign's victory points are on a line of their own.
 
-use super::fields::{Builder, Checksum};
+use super::fields::{Builder, Checksum, OPEN};
 use crate::tree::TreeDoc;
 use memchr::memmem;
 use std::ops::Range;
@@ -33,8 +33,7 @@ fn write(d: &mut Vec<u8>, changed: &[(Arc<str>, String)]) -> Result<(), String> 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (_, n) = points(d).ok_or("not a Treasure Planet save")?;
     let mut b = Builder::new(d);
-    // The highest in public saves.
-    b.count(&["Victory points"], n.into(), 0, i64::from(n).max(401), "points".into());
+    b.count(&["Victory points"], n.into(), 0, OPEN, "points".into());
     Ok(b.finish_with(KIND, Checksum::None, Some(write)))
 }
 
@@ -51,8 +50,8 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view, json!({"Victory points": 269}));
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Victory points", json!(40)).unwrap();
-        assert_eq!(doc.to_bytes().unwrap(), text("40"));
+        doc.set("/Victory points", json!(12_500)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), text("12500"));
         assert!(!looks(&text("")) && !looks(&text("99999999999")));
         crate::edit_fuzz::edits_hold("Mission 05.twt", &d, 20);
     }

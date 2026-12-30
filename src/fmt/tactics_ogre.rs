@@ -7,7 +7,7 @@
 //! (GPL-3.0); the two tables are from Gibbed.Reborn by Rick (zlib licence).
 
 use super::bytes::{le32_or_0, size_at, u16_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use md5::{Digest, Md5};
 
@@ -162,8 +162,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let m = &main[..];
     let mut b = Builder::new(m);
     b.info(&["Order", "Name"], text(&m[NAME..NAME + 33]));
-    // The highest in public saves.
-    b.ranged(&["Order", "Goth"], GOTH, Kind::U32, 0, 376_680);
+    b.ranged(&["Order", "Goth"], GOTH, Kind::U32, 0, OPEN);
     // A save made in a battle keeps the battle behind the normal parts.
     let resting = main.len() == NORMAL;
     if resting {

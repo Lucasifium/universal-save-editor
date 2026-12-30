@@ -5,7 +5,7 @@
 //! -1 for none, and the favor limit (100, or 200 with some gods).
 
 use super::bytes::{le32, size_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use super::zlib::{unzlib_up_to, zlib};
 use crate::tree::TreeDoc;
 
@@ -13,8 +13,6 @@ pub const KIND: &str = "Age of Mythology save";
 
 const MAGIC: &[u8] = b"l33t";
 const MOST_UNPACKED: usize = 400 << 20;
-/// The highest in public saves.
-const MOST: i64 = 100_149;
 const LONGEST_NAME: usize = 64;
 /// The game has at most 12 players besides the world's own.
 const MOST_PLAYERS: usize = 32;
@@ -96,9 +94,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut seen = vec![];
     for p in &players {
         let row = unique(&mut seen, &p.name);
-        b.ranged(&["Players", &row, "Food"], p.at + 8, Kind::F32, 0, MOST);
-        b.ranged(&["Players", &row, "Wood"], p.at + 4, Kind::F32, 0, MOST);
-        b.ranged(&["Players", &row, "Gold"], p.at, Kind::F32, 0, MOST);
+        b.ranged(&["Players", &row, "Food"], p.at + 8, Kind::F32, 0, OPEN);
+        b.ranged(&["Players", &row, "Wood"], p.at + 4, Kind::F32, 0, OPEN);
+        b.ranged(&["Players", &row, "Gold"], p.at, Kind::F32, 0, OPEN);
         if (1.0..=10_000.0).contains(&p.favor_limit) {
             b.ranged(&["Players", &row, "Favor"], p.at + 12, Kind::F32, 0, p.favor_limit as i64);
         }

@@ -6,6 +6,7 @@
 //! same bytes. Red souls stop at 99,999 (`#1f999fb9`; `#b214970b` beside it counts all souls ever
 //! taken in), money at 999,999 as on the PlayStation 2.
 
+use super::fields::is_open;
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
@@ -31,7 +32,7 @@ fn items() -> impl Iterator<Item = (&'static str, usize, Option<i64>)> {
         let (path, rest) = l.split_once('|')?;
         let mut cols = rest.split('|');
         let at = usize::from_str_radix(cols.next()?, 16).ok()?.checked_sub(LIST)?;
-        let most = cols.nth(1)?.split_once("..").and_then(|m| m.1.parse().ok());
+        let most = cols.nth(1)?.split_once("..").and_then(|m| super::layouts::most(m.1));
         let (_, name) = path.split_once('>')?;
         (at % ENTRY == 0).then_some((name, at / ENTRY, most))
     })
@@ -55,7 +56,9 @@ pub fn add_slots(view: &mut Value, editable: &mut HashMap<String, usize>) -> Hel
             if let Some(most) = most {
                 let p = format!("{to}{name}");
                 editable.insert(p.clone(), leaf);
-                held.push((vec![p], 0, most));
+                if !is_open(most) {
+                    held.push((vec![p], 0, most));
+                }
             }
             save.pointer(&source).cloned()
         };
@@ -77,6 +80,7 @@ pub fn add_slots(view: &mut Value, editable: &mut HashMap<String, usize>) -> Hel
 
 #[cfg(test)]
 mod tests {
+    use super::super::fields::OPEN;
     use super::*;
     use serde_json::json;
 
@@ -85,7 +89,7 @@ mod tests {
         let place = |n: &str| items().find(|i| i.0 == n).map(|i| (i.1, i.2));
         assert_eq!(place("Herbs"), Some((1, Some(99))));
         assert_eq!(place("Normal Bullet"), Some((312, Some(99))));
-        assert_eq!(place("Gold Chicken"), Some((389, None)));
+        assert_eq!(place("Gold Chicken"), Some((389, Some(OPEN))));
         assert!(items().all(|i| i.1 < ITEM_COUNT));
         assert!(!items().any(|i| i.0 == "Gold"));
     }
