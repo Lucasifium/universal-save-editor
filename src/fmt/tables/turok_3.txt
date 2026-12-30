@@ -1,0 +1,36 @@
+!kind|Turok 3 save
+!pak|NTK
+!big
+!size|1000
+!not|11|u8
+!le|11|u8|2
+!not|1e|u8
+!le|1e|u8|100
+!crc32|4|f6e|0|0|66074786
+General>Health|1e|u8|1..100
+General>Life Force|1f|u8|0..99
+Ammo>Arrows|44c|u16|0..40
+Ammo>Grenades and rockets|44e|u16|0..20
+Ammo>Pistol and Mag 60|452|u16|0..100
+Ammo>Assault Rifle and Firestorm Cannon|454|u16|0..150
+Ammo>Shotgun and Fireswarm|456|u16|0..70
+Ammo>Cerebral Bore|458|u16|0..10
+Weapons>Bow|46b|b0|
+Weapons>Pistol|46e|b0|
+Weapons>Assault Rifle|471|b0|
+Weapons>Shotgun|474|b0|
+Weapons>Vampire Gun|477|b0|
+Weapons>Grenade Launcher|478|b0|
+Weapons>Cerebral Bore|47b|b0|
+Weapons>PSG|47e|b0|
+Weapons>Energy Grapple|47f|b0|
+%More weapons|0|1|Danielle=0
+?11|u8|1
+Razor Wind|467|b0|
+Tek Bow|46d|b0|
+Mag 60|46f|b0|
+Firestorm Cannon|472|b0|
+Fireswarm|475|b0|
+RPG|479|b0|
+Cerebral Burst|47c|b0|
+%

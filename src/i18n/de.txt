@@ -63977,9 +63977,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Ein GameCube-Spielstand (.gci) oder ein Spielstand der PlayStation 2. Aktuelle Mission, Bestpunktzahl und Medaille jeder Mission sowie die Gold- und Platinbelohnungen jedes Speicherplatzes.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv) von einer der beiden Discs, oder ein GameCube-Spielstand (.gci). Gesundheit, das Inventar und alle 64 Plätze der Gegenstandskiste mit Gegenstand und Anzahl.
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv), oder ein GameCube-Spielstand (.gci). Gesundheit sowie Inventar und 64 Kistenplätze von Jill und Carlos mit Gegenstand und Anzahl.
 
@@ -83135,3 +83132,120 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <Level>_<Datum> (ohne Endung; die .meta-Datei daneben enthält den Namen)
+
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= Sturmgewehr
+
+Pipe Bombs
+= Rohrbomben
+
+Assault Rifle and Firestorm Cannon
+= Sturmgewehr und Firestorm Cannon
+
+Pistol and Mag 60
+= Pistole und Mag 60
+
+Shotgun and Fireswarm
+= Schrotflinte und Fireswarm
+
+Danielle's weapons
+= Danielles Waffen
+
+Vampire Gun
+= Vampirgewehr
+
+Life Force
+= Lebenskraft
+
+Laser Trip Bombs
+= Laser-Stolperminen
+
+Portable Medikit
+= Tragbares Medikit
+
+Vitamin X
+= Vitamin X
+
+Healing kit
+= Heilset
+
+Cure ampoule
+= Heilampulle
+
+Purifying
+= Reinigungskristall
+
+Roast chicken
+= Brathähnchen
+
+Roast beef
+= Rinderbraten
+
+Red jewels
+= Rote Juwelen
+
+Sun card
+= Sonnenkarte
+
+Moon card
+= Mondkarte
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= Eine Controller-Pak-Datei (.mpk, .srm oder .n64). Bearbeitbar sind Gesundheit, Rüstung, Munition, Waffen und Ausrüstung.
+
+Game screen: health, armor, ammo, weapons and equipment
+= Spielansicht: Gesundheit, Rüstung, Munition, Waffen und Ausrüstung
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= Eine Controller-Pak-Datei (.mpk, .srm oder .n64). Bearbeitbar sind Gesundheit, Gold, rote Juwelen und Heilgegenstände in jedem Speicherplatz.
+
+Game screen: health, gold, red jewels and healing items in every slot
+= Spielansicht: Gesundheit, Gold, rote Juwelen und Heilgegenstände in jedem Speicherplatz
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= Eine Controller-Pak-Datei (.mpk, .srm oder .n64). Bearbeitbar sind Gesundheit, Lebenskraft, Munition und Waffen.
+
+Game screen: health, life force, ammo and weapons
+= Spielansicht: Gesundheit, Lebenskraft, Munition und Waffen
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= Eine Controller-Pak-Datei (.mpk, .srm oder .n64). Bearbeitbar ist das Geld im Modus Big Game.
+
+Game screen: the money of the Big Game
+= Spielansicht: das Geld im Modus Big Game
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= Spielansicht: Gesundheit, das Inventar und alle 64 Plätze der Gegenstandskiste mit Gegenstand und Anzahl; auch Nintendo-64-Emulatorspielstände werden geöffnet
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd, <save>.mcs (ein Spielstand pro Kartenslot), <game>.gci, <game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv) von einer der beiden Discs, ein GameCube-Spielstand (.gci) oder ein Nintendo-64-Emulatorspielstand (.sra oder .srm). Gesundheit, das Inventar und alle 64 Plätze der Gegenstandskiste mit Gegenstand und Anzahl.

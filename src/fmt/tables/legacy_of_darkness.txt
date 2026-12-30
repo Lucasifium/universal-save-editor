@@ -1,0 +1,19 @@
+!kind|Castlevania: Legacy of Darkness save
+!pak|ND4
+!big
+!size|1100
+!slots|400|4
+!not|da|u16
+!le|da|u16|11000
+!sum|u32|u8|0|160|2c8
+!xor|u32|u32|0|160|2cc
+Status>Health|da|u16|1..10000
+Status>Gold|e0|u32|0..99999
+Status>Red jewels|e5|u8|0..99
+Items>Roast chicken|ea|u8|0..10
+Items>Roast beef|eb|u8|0..10
+Items>Healing kit|ec|u8|0..10
+Items>Purifying|ed|u8|0..10
+Items>Cure ampoule|ee|u8|0..10
+Items>Sun card|f7|u8|0..10
+Items>Moon card|f8|u8|0..10

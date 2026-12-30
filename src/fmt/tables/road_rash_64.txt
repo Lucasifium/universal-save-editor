@@ -1,0 +1,9 @@
+!kind|Road Rash 64 save
+!pak|NRO
+!big
+!size|100
+!is|0|00000004
+!not|8|u8
+!sum|u32|u32|0|100|4
+Name|8|t12|
+Money|38|u32|0..60147

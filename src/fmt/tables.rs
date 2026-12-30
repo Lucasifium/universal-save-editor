@@ -23,6 +23,8 @@
 //! - `!cipher|tekken`: the save is scrambled the way `ciphers` describes, with its own checksum.
 //!   Everything below it, checks included, is about the plain save. It goes with none of the
 //!   mask, slot, copy and sum lines.
+//! - `!pak|NDN`: a Nintendo 64 game whose save is a note on a Controller Pak, with the start of its
+//!   game code (several with commas). `!size` is that of the note.
 //! - `!any|4|80`: something from 4 to 0x80 isn't zero.
 //! - `!text|0|AC04` and `!is|0|00ff0100`: what must be at an offset.
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
@@ -39,7 +41,8 @@
 //!   0x1017 and with its own two bytes counted as zero.
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
-//!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
+//!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234, and
+//!   a last `|fffffff8` starts from there) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
 //!   `!crc32z|40|2340|2088` starts from 0 too, ends with every bit turned over and counts its own
 //!   place as zero.
 //! - `!u16bytes|48|16880|40`: the sum of all u16s, kept as two u32s at 0x40: its second byte, then its first.
@@ -71,7 +74,8 @@ use std::collections::HashMap;
 use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum, Kind};
 use super::layouts::{hex, value, Lists};
-use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32, crc32_msb, crc32_raw};
+use super::mpk;
+use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32_msb, crc32_raw};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
@@ -124,6 +128,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dragon_warrior_2.txt"),
     include_str!("tables/dragonbone_staff.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
+    include_str!("tables/duke_nukem_64.txt"),
     include_str!("tables/dynasty_warriors_3_xl.txt"),
     include_str!("tables/dynasty_warriors_4_xl.txt"),
     include_str!("tables/dynasty_warriors_5_empires.txt"),
@@ -172,6 +177,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/last_bible_2.txt"),
     include_str!("tables/layton_unwound_future.txt"),
     include_str!("tables/legaia_2.txt"),
+    include_str!("tables/legacy_of_darkness.txt"),
     include_str!("tables/lego_star_wars_2_gc.txt"),
     include_str!("tables/lego_star_wars_gc.txt"),
     include_str!("tables/lego_star_wars_ps2.txt"),
@@ -232,6 +238,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/re_coded.txt"),
     include_str!("tables/resident_evil_survivor.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
+    include_str!("tables/road_rash_64.txt"),
     include_str!("tables/robot_wars.txt"),
     include_str!("tables/rocket_slime.txt"),
     include_str!("tables/rumble_racing.txt"),
@@ -298,6 +305,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/tomb_raider_chronicles_dreamcast.txt"),
     include_str!("tables/tony_hawk_2_dreamcast.txt"),
     include_str!("tables/tricolore_crises.txt"),
+    include_str!("tables/turok_3.txt"),
     include_str!("tables/vandal_hearts_2.txt"),
     include_str!("tables/vexx.txt"),
     include_str!("tables/viewtiful_joe_2_ps2.txt"),
@@ -328,6 +336,8 @@ struct Table {
     used: Option<(usize, usize, usize)>,
     mask: Mask,
     cipher: Option<Cipher>,
+    /// The game codes of its notes on a Controller Pak.
+    pak: Vec<&'static str>,
     copy: Option<Copies>,
     checks: Vec<Check>,
     sums: Vec<Sum>,
@@ -365,7 +375,7 @@ enum How {
     Crc16Arc { start: u16 },
     /// The u16s added up with every carry added back in, and each bit turned over.
     Ip,
-    Crc32 { with: u32, high_first: bool },
+    Crc32 { start: u32, with: u32, high_first: bool },
     Sha1,
     Crc16,
     Crc16Low { start: u16 },
@@ -481,7 +491,8 @@ impl Sum {
                 !crc32_raw(0, &part)
             }
             How::Mc02 => super::deadspace2::mc02_sum(part),
-            How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
+            How::Crc32 { with, high_first: true, .. } => with ^ crc32_msb(0, part),
+            How::Crc32 { start, with, .. } => with ^ !crc32_raw(start, part),
             How::Add { unit, negative, signed, plus } => {
                 // The checksum's own place counts as zero.
                 let own = self.at..self.at + self.size;
@@ -548,10 +559,10 @@ impl Table {
 
     fn part(text: &'static str, number: usize, main: Option<&Table>) -> Option<Table> {
         // What the first part says about the whole save goes for the others too.
-        let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, Mask::None, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
+        let (kind, sizes, big, mask, cipher, pak) = main.map_or(("", vec![], false, Mask::None, None, vec![]), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher, m.pak.clone()));
         let (file_checks, file_sums) = main.map_or((vec![], vec![]), |m| (m.file_checks.clone(), m.file_sums.clone()));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
-        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
+        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, pak, copy: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
         let mut whole = false;
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
             // A place, which `-4` counts from the end.
@@ -574,6 +585,7 @@ impl Table {
                 "mask" => t.mask = Mask::Xor(h(1)? as u8),
                 "minus" => t.mask = Mask::Minus(h(1)? as u8),
                 "cipher" => t.cipher = Some(Cipher::named(f.get(1)?)?),
+                "pak" => t.pak = f.get(1)?.split(',').collect(),
                 "has" => checks.push(Check::Has(f.get(1)?)),
                 "any" => checks.push(Check::Any(h(1)?, h(2)?)),
                 "copy" => t.copy = Some(Copies { on: h(1)?, len: h(2)?, times: n(3).unwrap_or(1), from: h(4).unwrap_or(0) }),
@@ -609,7 +621,7 @@ impl Table {
                         "evermore" => Sum { optional, how: How::Evermore, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {
                             let with = if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 };
-                            Sum { optional, how: How::Crc32 { with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? }
+                            Sum { optional, how: How::Crc32 { start: h(5).map_or(u32::MAX, |x| x as u32), with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? }
                         }
                         "md5" | "md5r" => Sum { optional, how: How::Md5 { reversed: name == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? },
                         "sha1" => Sum { optional, how: How::Sha1, size: 20, from: h(1)?, to: h(2)?, at: h(3)? },
@@ -644,6 +656,11 @@ impl Table {
             Some(c) => c.open(d).map(Cow::Owned),
             None => Some(Cow::Borrowed(d)),
         }
+    }
+
+    /// The save itself: the note on a Controller Pak for a game that keeps it there.
+    fn unpacked<'a>(&self, d: &'a [u8]) -> Option<Cow<'a, [u8]>> {
+        if self.pak.is_empty() { Some(d.into()) } else { mpk::note(d, &self.pak, self.sizes[0]).map(Cow::Owned) }
     }
 
     /// Where the slots in use start, with their number.
@@ -803,9 +820,16 @@ fn all() -> &'static [Vec<Table>] {
     ALL.get_or_init(|| TEXTS.iter().filter_map(|t| Table::read(t)).collect())
 }
 
+/// Whether a game with this code (without the region) makes a note on the Controller Pak for each
+/// save.
+pub fn one_save_a_note(code: &[u8]) -> bool {
+    all().iter().any(|t| t[0].pak.iter().any(|c| c.as_bytes() == code))
+}
+
 /// The parts of a game's save that are in use, with where their slots start.
 fn found(parts: &'static [Table], d: &[u8]) -> Option<Found> {
-    let v: Found = parts.iter().map(|t| (t, t.starts(d))).filter(|(_, s)| !s.is_empty()).collect();
+    let d = parts[0].unpacked(d)?;
+    let v: Found = parts.iter().map(|t| (t, t.starts(&d))).filter(|(_, s)| !s.is_empty()).collect();
     (!v.is_empty()).then_some(v)
 }
 
@@ -832,6 +856,8 @@ fn find(d: &[u8]) -> Option<Found> {
 
 fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
     let main = parts[0].0;
+    let file = d;
+    let d = &main.unpacked(d).ok_or("no note of the game")?[..];
     let plain = if main.mask == Mask::None { main.plain(d).ok_or("bad checksum")? } else { unmask(d, main.mask).into() };
     let mut b = Builder::new(&plain);
     if main.mask != Mask::None {
@@ -850,6 +876,15 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
             None => file.to_vec(),
         });
     }
+    if !main.pak.is_empty() {
+        b.inside(file, |file, notes| {
+            let Some(parts) = find(file) else { return file.to_vec() };
+            let main = parts[0].0;
+            let (mut out, before) = (notes.to_vec(), main.unpacked(file).unwrap_or_default());
+            sums(&parts, &mut out, &before);
+            mpk::put_note(file, &main.pak, main.sizes[0], &out)
+        });
+    }
     b.big_endian = main.big;
     if main.slots.is_some() {
         b.info(&["Info", "Slots in use"], parts.iter().map(|p| p.1.len()).sum::<usize>());
@@ -860,15 +895,19 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
             t.values(&mut b, slot.as_deref(), start)?;
         }
     }
-    // A masked or scrambled file gets its checksums once it is that again.
-    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(if main.text.lines().any(|l| l == "!game") { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the emulator first.") }))
+    // A masked or scrambled file, or one on a pak, gets its checksums once it is that again.
+    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() && main.pak.is_empty() { Checksum::Against(fix) } else { Checksum::None }).with_note(if main.text.lines().any(|l| l == "!game") { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the emulator first.") }))
 }
 
 /// New checksums for the slots that had a good one before.
 fn fix(d: &mut Vec<u8>, before: &[u8]) {
-    for (t, starts) in find(before).unwrap_or_default() {
+    sums(&find(before).unwrap_or_default(), d, before);
+}
+
+fn sums(parts: &Found, d: &mut [u8], before: &[u8]) {
+    for (t, starts) in parts {
         let len = t.slots.as_ref().map_or(d.len(), |s| s.0);
-        for (_, at) in starts {
+        for &(_, at) in starts {
             let s = &mut d[at..at + len];
             for x in &t.sums {
                 if !x.optional || before.get(at..at + len).is_some_and(|s| x.holds(s, t.big, &t.skip)) {
@@ -931,6 +970,10 @@ mod tests {
             fill(&t.file_checks, &mut d);
             t.file_sums.iter().for_each(|x| x.write(&mut d, t.big, &t.skip));
         }
+        if let Some(code) = parts[0].pak.first() {
+            let code: [u8; 4] = format!("{code}E").as_bytes().try_into().unwrap();
+            return mpk::build(&[(code, d)]);
+        }
         parts[0].cipher.map_or(d.clone(), |c| c.close(&d))
     }
 
@@ -977,7 +1020,7 @@ mod tests {
 
     #[test]
     fn an_empty_slot_stays_as_it_is() {
-        for t in all().iter().filter(|t| t[0].slots.as_ref().is_some_and(|s| s.1 > 1) && !t[0].sums.is_empty()) {
+        for t in all().iter().filter(|t| t[0].slots.as_ref().is_some_and(|s| s.1 > 1) && !t[0].sums.is_empty() && t[0].pak.is_empty()) {
             let mut d = blank(t);
             let (stride, _, first) = t[0].slots.clone().unwrap();
             d[first[0] + stride..first[0] + 2 * stride].fill(0xFF);

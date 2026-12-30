@@ -63949,9 +63949,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = 게임큐브(.gci) 또는 PlayStation 2 세이브입니다. 슬롯별 현재 임무, 임무마다의 최고 점수와 메달, 골드 및 플래티넘 보상을 다룹니다.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= 두 디스크 중 어느 쪽이든 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)이나 게임큐브 세이브(.gci)입니다. 체력, 소지품, 아이템 박스 64칸의 아이템과 수량을 다룹니다.
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)이나 게임큐브 세이브(.gci)입니다. 체력과 질, 카를로스 각각의 소지품 및 아이템 박스 64칸의 아이템과 수량을 다룹니다.
 
@@ -83101,3 +83098,120 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <레벨>_<날짜> (확장자 없음, 이름은 옆에 있는 .meta 파일에 있음)
+
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= 돌격소총
+
+Pipe Bombs
+= 파이프 폭탄
+
+Assault Rifle and Firestorm Cannon
+= 돌격소총, Firestorm Cannon
+
+Pistol and Mag 60
+= 권총, Mag 60
+
+Shotgun and Fireswarm
+= 샷건, Fireswarm
+
+Danielle's weapons
+= 다니엘의 무기
+
+Vampire Gun
+= 뱀파이어 건
+
+Life Force
+= 생명력
+
+Laser Trip Bombs
+= 레이저 트립 폭탄
+
+Portable Medikit
+= 휴대용 구급상자
+
+Vitamin X
+= 비타민 X
+
+Healing kit
+= 회복 키트
+
+Cure ampoule
+= 치료 앰플
+
+Purifying
+= 정화
+
+Roast chicken
+= 로스트 치킨
+
+Roast beef
+= 로스트 비프
+
+Red jewels
+= 붉은 보석
+
+Sun card
+= 태양 카드
+
+Moon card
+= 달 카드
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= 컨트롤러 팩 파일(.mpk, .srm 또는 .n64). 바꿀 수 있는 항목: 체력, 방어구, 탄약, 무기, 장비.
+
+Game screen: health, armor, ammo, weapons and equipment
+= 게임 화면: 체력, 방어구, 탄약, 무기, 장비
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= 컨트롤러 팩 파일(.mpk, .srm 또는 .n64). 바꿀 수 있는 항목: 슬롯마다 체력, 골드, 붉은 보석, 회복 아이템.
+
+Game screen: health, gold, red jewels and healing items in every slot
+= 게임 화면: 슬롯마다 체력, 골드, 붉은 보석, 회복 아이템
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= 컨트롤러 팩 파일(.mpk, .srm 또는 .n64). 바꿀 수 있는 항목: 체력, 생명력, 탄약, 무기.
+
+Game screen: health, life force, ammo and weapons
+= 게임 화면: 체력, 생명력, 탄약, 무기
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= 컨트롤러 팩 파일(.mpk, .srm 또는 .n64). 바꿀 수 있는 항목: Big Game 모드의 돈.
+
+Game screen: the money of the Big Game
+= 게임 화면: Big Game 모드의 돈
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= 게임 화면: 체력, 소지품, 아이템 박스 64칸의 아이템과 수량; 닌텐도 64 에뮬레이터 세이브도 열립니다
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd, <save>.mcs (카드 슬롯당 세이브 하나), <game>.gci, <game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= 두 디스크 중 어느 쪽이든 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv), 게임큐브 세이브(.gci) 또는 닌텐도 64 에뮬레이터 세이브(.sra, .srm)입니다. 체력, 소지품, 아이템 박스 64칸의 아이템과 수량을 다룹니다.

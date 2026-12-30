@@ -5,6 +5,11 @@
 - Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
 - Terraria: characters saved by version 1.3.0 open on the game screen too.
 - Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.
+- New game: Castlevania: Legacy of Darkness for the Nintendo 64 (health, gold, red jewels and healing items in every slot).
+- New game: Duke Nukem 64 for the Nintendo 64 (health, armor, ammo, weapons and equipment).
+- New game: Road Rash 64 for the Nintendo 64 (the money of the Big Game).
+- New game: Turok 3: Shadow of Oblivion for the Nintendo 64 (health, life force, ammo and weapons).
+- Resident Evil 2: saves of the Nintendo 64 version open too, one slot at a time.
 - New game: Painkiller (2025) (gold and Ancient Souls).
 - New game: Saints Row: Gat Out of Hell (cash).
 - New game: Sandustry (gold, fluxite, artifacts, energy, tickets and creatures).

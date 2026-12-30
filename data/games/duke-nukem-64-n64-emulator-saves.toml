@@ -1,0 +1,56 @@
+name = "Duke Nukem 64 (N64, emulator saves)"
+tab = "Duke"
+accent = [190, 60, 40]
+kind = "Duke Nukem 64 save"
+markers = ["/General/Health"]
+subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Level", "/Level"],
+    ["Health", "/General/Health"],
+    ["Armor", "/General/Armor"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Pistol", "/Ammo/Pistol"],
+    ["Shotgun", "/Ammo/Shotgun"],
+    ["SMG", "/Ammo/SMG"],
+    ["Grenade Launcher", "/Ammo/Grenade Launcher"],
+    ["Pipe Bombs", "/Ammo/Pipe Bombs"],
+    ["Shrinker", "/Ammo/Shrinker"],
+    ["Expander", "/Ammo/Expander"],
+    ["Missile Launcher", "/Ammo/Missile Launcher"],
+    ["Laser Trip Bombs", "/Ammo/Laser Trip Bombs"],
+    ["Plasma Cannon", "/Ammo/Plasma Cannon"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Pistol", "/Weapons/Pistol"],
+    ["Shotgun", "/Weapons/Shotgun"],
+    ["SMG", "/Weapons/SMG"],
+    ["Grenade Launcher", "/Weapons/Grenade Launcher"],
+    ["Pipe Bombs", "/Weapons/Pipe Bombs"],
+    ["Shrinker", "/Weapons/Shrinker"],
+    ["Expander", "/Weapons/Expander"],
+    ["Missile Launcher", "/Weapons/Missile Launcher"],
+    ["Laser Trip Bombs", "/Weapons/Laser Trip Bombs"],
+    ["Plasma Cannon", "/Weapons/Plasma Cannon"],
+]
+
+[[sections]]
+title = "Equipment"
+rows = [
+    ["Portable Medikit", "/Equipment/Portable Medikit"],
+    ["Night Vision", "/Equipment/Night Vision"],
+    ["Holoduke", "/Equipment/Holoduke"],
+    ["Scuba Gear", "/Equipment/Scuba Gear"],
+    ["Jetpack", "/Equipment/Jetpack"],
+    ["Vitamin X", "/Equipment/Vitamin X"],
+    ["Protective Boots", "/Equipment/Protective Boots"],
+]

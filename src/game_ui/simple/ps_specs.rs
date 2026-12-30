@@ -282,7 +282,7 @@ pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
     accent: (150, 40, 40),
     kind: Some(crate::fmt::re23::RE2),
     markers: &["/General/Health"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity."),
     tiles: &[(tx("Health"), "/General/Health")],
     sections: &[
         Section { title: tx("General"), rows: &[

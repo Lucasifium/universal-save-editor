@@ -1,0 +1,50 @@
+name = "Turok 3: Shadow of Oblivion (N64, emulator saves)"
+tab = "Turok"
+accent = [70, 120, 80]
+kind = "Turok 3 save"
+markers = ["/General/Health"]
+subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Health", "/General/Health"],
+    ["Life Force", "/General/Life Force"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Arrows", "/Ammo/Arrows"],
+    ["Grenades and rockets", "/Ammo/Grenades and rockets"],
+    ["Pistol and Mag 60", "/Ammo/Pistol and Mag 60"],
+    ["Assault Rifle and Firestorm Cannon", "/Ammo/Assault Rifle and Firestorm Cannon"],
+    ["Shotgun and Fireswarm", "/Ammo/Shotgun and Fireswarm"],
+    ["Cerebral Bore", "/Ammo/Cerebral Bore"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Bow", "/Weapons/Bow"],
+    ["Pistol", "/Weapons/Pistol"],
+    ["Assault Rifle", "/Weapons/Assault Rifle"],
+    ["Shotgun", "/Weapons/Shotgun"],
+    ["Vampire Gun", "/Weapons/Vampire Gun"],
+    ["Grenade Launcher", "/Weapons/Grenade Launcher"],
+    ["Cerebral Bore", "/Weapons/Cerebral Bore"],
+    ["PSG", "/Weapons/PSG"],
+    ["Energy Grapple", "/Weapons/Energy Grapple"],
+]
+
+[[sections]]
+title = "Danielle's weapons"
+rows = [
+    ["Razor Wind", "/More weapons/Danielle/Razor Wind"],
+    ["Tek Bow", "/More weapons/Danielle/Tek Bow"],
+    ["Mag 60", "/More weapons/Danielle/Mag 60"],
+    ["Firestorm Cannon", "/More weapons/Danielle/Firestorm Cannon"],
+    ["Fireswarm", "/More weapons/Danielle/Fireswarm"],
+    ["RPG", "/More weapons/Danielle/RPG"],
+    ["Cerebral Burst", "/More weapons/Danielle/Cerebral Burst"],
+]

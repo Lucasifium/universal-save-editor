@@ -63973,9 +63973,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = GameCube(.gci)或 PlayStation 2 存档。包括每个存档位的当前任务、各任务的最高分和奖牌,以及黄金和白金奖励。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= 任一光盘的 PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)或 GameCube 存档(.gci)。包括生命值、物品栏,以及道具箱全部 64 格的物品和数量。
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)或 GameCube 存档(.gci)。包括生命值,以及吉尔和卡洛斯各自的物品栏和 64 格道具箱的物品和数量。
 
@@ -83131,3 +83128,120 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <关卡>_<日期>（无扩展名；名称保存在旁边的 .meta 文件中）
+
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= 突击步枪
+
+Pipe Bombs
+= 土制炸弹
+
+Assault Rifle and Firestorm Cannon
+= 突击步枪和Firestorm Cannon
+
+Pistol and Mag 60
+= 手枪和Mag 60
+
+Shotgun and Fireswarm
+= 霰弹枪和Fireswarm
+
+Danielle's weapons
+= 丹妮尔的武器
+
+Vampire Gun
+= 吸血枪
+
+Life Force
+= 生命之力
+
+Laser Trip Bombs
+= 激光绊雷
+
+Portable Medikit
+= 便携医疗包
+
+Vitamin X
+= 维生素X
+
+Healing kit
+= 治疗包
+
+Cure ampoule
+= 治愈安瓿
+
+Purifying
+= 净化
+
+Roast chicken
+= 烤鸡
+
+Roast beef
+= 烤牛肉
+
+Red jewels
+= 红宝石
+
+Sun card
+= 太阳卡
+
+Moon card
+= 月亮卡
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= Controller Pak 文件（.mpk、.srm 或 .n64）。可以修改生命值、护甲、弹药、武器和装备。
+
+Game screen: health, armor, ammo, weapons and equipment
+= 游戏界面：生命值、护甲、弹药、武器和装备
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= Controller Pak 文件（.mpk、.srm 或 .n64）。可以修改每个存档栏位的生命值、金币、红宝石和治疗物品。
+
+Game screen: health, gold, red jewels and healing items in every slot
+= 游戏界面：每个存档栏位的生命值、金币、红宝石和治疗物品
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= Controller Pak 文件（.mpk、.srm 或 .n64）。可以修改生命值、生命之力、弹药和武器。
+
+Game screen: health, life force, ammo and weapons
+= 游戏界面：生命值、生命之力、弹药和武器
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= Controller Pak 文件（.mpk、.srm 或 .n64）。可以修改Big Game 模式的金钱。
+
+Game screen: the money of the Big Game
+= 游戏界面：Big Game 模式的金钱
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= 游戏界面：生命值、物品栏，以及道具箱全部 64 格的物品和数量；也能打开 Nintendo 64 模拟器存档
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd、<save>.mcs（每个存储卡槽一个存档）、<game>.gci、<game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= 任一光盘的 PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)、GameCube 存档(.gci)或 Nintendo 64 模拟器存档(.sra 或 .srm)。包括生命值、物品栏,以及道具箱全部 64 格的物品和数量。

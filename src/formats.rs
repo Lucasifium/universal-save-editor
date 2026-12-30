@@ -489,6 +489,8 @@ pub enum Layer {
     Cart { kind: fmt::cartsave::Kind, original: Arc<Vec<u8>> },
     /// One game on a Nintendo 64 Controller Pak that holds several.
     Pak { image: Arc<Vec<u8>>, game: fmt::mpk::Game },
+    /// One of the saves in the SRAM of Resident Evil 2 on the Nintendo 64.
+    Re2N64 { image: Arc<Vec<u8>>, number: usize },
     /// A single PS1/PS2 save exported by a cheat device or PC tool; `name` is the file open.
     PsSave { kind: fmt::pssave::Kind, original: Arc<Vec<u8>>, name: String },
     /// A single Sega Saturn save exported by a PC or flash-cart tool.
@@ -782,6 +784,7 @@ impl Layer {
             Layer::Kh3 { .. } => "Kingdom Hearts III save encryption".into(),
             Layer::Dsv { .. } => "DeSmuME save (.dsv footer)".into(),
             Layer::Duc { .. } => "Action Replay save (.duc header)".into(),
+            Layer::Re2N64 { number, .. } => format!("Resident Evil 2 (Nintendo 64), slot {number}"),
             Layer::Ps1Card { blocks, .. } => format!("PlayStation memory card (save in block {})", blocks[0]),
             Layer::Civ5 { .. } => "Civilization V save (compressed game data)".into(),
             Layer::Cdpr { sizes, .. } => format!("CD Projekt RED save ({} LZ4 chunks)", sizes.len()),
@@ -1972,6 +1975,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Pak { image, game } => fmt::mpk::put_game(image, game, &data)?,
         Layer::Vms { off } => fmt::dreamcast::vms_close(&data, *off)?,
         Layer::Apollo { id, file, var, original } => crate::apollo::console::close(id, file, var, original, &data)?,
+        Layer::Re2N64 { image, number } => fmt::re23::put_n64_slot(image, *number, &data)?,
         Layer::Ps1Card { image, offset, blocks } => {
             fmt::memcard::ps1_write(image, *offset, &fmt::memcard::Ps1Save { name: String::new(), blocks: blocks.clone() }, &data)?
         }
@@ -2588,6 +2592,17 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         ctx.hint = Some(crate::i18n::trf("{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&"Nintendo 64 Controller Pak"]));
         let inner = fmt::mpk::game(data, &g)?;
         return Some((Layer::Pak { image: Arc::new(data.to_vec()), game: g }, inner));
+    }
+    let saves = fmt::re23::n64_slots(data);
+    if !saves.is_empty() {
+        let name = |n: &usize| format!("Slot {n}");
+        let named = ctx.opts.zip_entry.as_ref().and_then(|z| saves.iter().find(|s| &name(&s.0) == z));
+        let (number, inner) = named.unwrap_or(&saves[0]).clone();
+        if saves.len() > 1 {
+            ctx.zip_entries = saves.iter().map(|s| name(&s.0)).collect();
+            ctx.hint = Some(crate::i18n::trf("{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&"Resident Evil 2 (Nintendo 64)"]));
+        }
+        return Some((Layer::Re2N64 { image: Arc::new(data.to_vec()), number }, inner));
     }
     if let Some((kind, files)) = fmt::pssave::open(data, &ctx.opts.ext) {
         let pick = |f: &&fmt::pssave::Entry| {

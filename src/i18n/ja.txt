@@ -63975,9 +63975,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = ゲームキューブ(.gci)またはPlayStation 2のセーブ。セーブスロットごとの現在のミッション、各ミッションのハイスコアとメダル、ゴールドとプラチナの報酬を編集できます。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)またはゲームキューブのセーブ(.gci)。どちらのディスクにも対応。体力、所持品、アイテムボックス64枠のアイテムと個数を編集できます。
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)またはゲームキューブのセーブ(.gci)。体力と、ジルとカルロスそれぞれの所持品とアイテムボックス64枠のアイテムと個数を編集できます。
 
@@ -83136,3 +83133,120 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <レベル>_<日付>（拡張子なし。名前は隣の.metaファイルにあります）
+
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= アサルトライフル
+
+Pipe Bombs
+= パイプ爆弾
+
+Assault Rifle and Firestorm Cannon
+= アサルトライフル、Firestorm Cannon
+
+Pistol and Mag 60
+= ピストル、Mag 60
+
+Shotgun and Fireswarm
+= ショットガン、Fireswarm
+
+Danielle's weapons
+= ダニエルの武器
+
+Vampire Gun
+= ヴァンパイアガン
+
+Life Force
+= ライフフォース
+
+Laser Trip Bombs
+= レーザートリップボム
+
+Portable Medikit
+= 携帯救急箱
+
+Vitamin X
+= ビタミンX
+
+Healing kit
+= ヒーリングキット
+
+Cure ampoule
+= キュアアンプル
+
+Purifying
+= 浄化
+
+Roast chicken
+= ローストチキン
+
+Roast beef
+= ローストビーフ
+
+Red jewels
+= 赤い宝石
+
+Sun card
+= 太陽のカード
+
+Moon card
+= 月のカード
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= コントローラパックのファイル（.mpk、.srm、.n64）。体力、アーマー、弾薬、武器、装備を変更できます。
+
+Game screen: health, armor, ammo, weapons and equipment
+= ゲーム画面: 体力、アーマー、弾薬、武器、装備
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= コントローラパックのファイル（.mpk、.srm、.n64）。各スロットの体力、ゴールド、赤い宝石、回復アイテムを変更できます。
+
+Game screen: health, gold, red jewels and healing items in every slot
+= ゲーム画面: 各スロットの体力、ゴールド、赤い宝石、回復アイテム
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= コントローラパックのファイル（.mpk、.srm、.n64）。体力、ライフフォース、弾薬、武器を変更できます。
+
+Game screen: health, life force, ammo and weapons
+= ゲーム画面: 体力、ライフフォース、弾薬、武器
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= コントローラパックのファイル（.mpk、.srm、.n64）。Big Gameモードのお金を変更できます。
+
+Game screen: the money of the Big Game
+= ゲーム画面: Big Gameモードのお金
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= ゲーム画面：体力、所持品、アイテムボックス64枠のアイテムと個数。Nintendo 64エミュレータのセーブにも対応
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd、<save>.mcs (カードスロットごとに 1 つのセーブ)、<game>.gci、<game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)、ゲームキューブのセーブ(.gci)、Nintendo 64エミュレータのセーブ(.sra、.srm)。どちらのディスクにも対応。体力、所持品、アイテムボックス64枠のアイテムと個数を編集できます。

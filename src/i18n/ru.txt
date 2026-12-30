@@ -63973,9 +63973,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Сохранение GameCube (.gci) или PlayStation 2. Текущая миссия, лучший счёт и медаль каждой миссии, золотые и платиновые награды каждого слота.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) с любого из двух дисков либо сохранение GameCube (.gci). Здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством.
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) либо сохранение GameCube (.gci). Здоровье, а также инвентарь и 64 ячейки сундука Джилл и Карлоса с предметом и количеством.
 
@@ -83131,3 +83128,120 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <уровень>_<дата> (без расширения; имя хранится в файле .meta рядом)
+
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= Штурмовая винтовка
+
+Pipe Bombs
+= Самодельные бомбы
+
+Assault Rifle and Firestorm Cannon
+= Штурмовая винтовка и Firestorm Cannon
+
+Pistol and Mag 60
+= Пистолет и Mag 60
+
+Shotgun and Fireswarm
+= Дробовик и Fireswarm
+
+Danielle's weapons
+= Оружие Даниэль
+
+Vampire Gun
+= Вампирская пушка
+
+Life Force
+= Жизненная сила
+
+Laser Trip Bombs
+= Лазерные мины
+
+Portable Medikit
+= Переносная аптечка
+
+Vitamin X
+= Витамин X
+
+Healing kit
+= Лечебный набор
+
+Cure ampoule
+= Лечебная ампула
+
+Purifying
+= Очищение
+
+Roast chicken
+= Жареная курица
+
+Roast beef
+= Ростбиф
+
+Red jewels
+= Красные самоцветы
+
+Sun card
+= Карта солнца
+
+Moon card
+= Карта луны
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= Файл Controller Pak (.mpk, .srm или .n64). Можно изменить здоровье, броню, боеприпасы, оружие и снаряжение.
+
+Game screen: health, armor, ammo, weapons and equipment
+= Экран игры: здоровье, броня, боеприпасы, оружие и снаряжение
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= Файл Controller Pak (.mpk, .srm или .n64). Можно изменить здоровье, золото, красные самоцветы и лечебные предметы в каждой ячейке.
+
+Game screen: health, gold, red jewels and healing items in every slot
+= Экран игры: здоровье, золото, красные самоцветы и лечебные предметы в каждой ячейке
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= Файл Controller Pak (.mpk, .srm или .n64). Можно изменить здоровье, жизненную силу, боеприпасы и оружие.
+
+Game screen: health, life force, ammo and weapons
+= Экран игры: здоровье, жизненная сила, боеприпасы и оружие
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= Файл Controller Pak (.mpk, .srm или .n64). Можно изменить деньги в режиме Big Game.
+
+Game screen: the money of the Big Game
+= Экран игры: деньги в режиме Big Game
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= Экран игры: здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством; открываются и сохранения эмуляторов Nintendo 64
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd, <save>.mcs (одно сохранение на слот карты), <game>.gci, <game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) с любого из двух дисков, сохранение GameCube (.gci) или эмулятора Nintendo 64 (.sra или .srm). Здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством.
