@@ -83244,9 +83244,6 @@ Counterattack
 Empty cocoons
 = 空茧
 
-Hangar
-= 机库
-
 Characters found
 = 找到的角色
 
@@ -83282,3 +83279,24 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 
 Drugs
 = 药剂
+
+Head hits
+= 头部命中
+
+Torso hits
+= 躯干命中
+
+Groin hits
+= 裆部命中
+
+Left leg hits
+= 左腿命中
+
+Left arm hits
+= 左臂命中
+
+Right leg hits
+= 右腿命中
+
+Right arm hits
+= 右臂命中

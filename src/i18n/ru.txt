@@ -83244,9 +83244,6 @@ Counterattack
 Empty cocoons
 = Пустые коконы
 
-Hangar
-= Ангар
-
 Characters found
 = Найденные персонажи
 
@@ -83282,3 +83279,24 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 
 Drugs
 = Препараты
+
+Head hits
+= Попадания в голову
+
+Torso hits
+= Попадания в туловище
+
+Groin hits
+= Попадания в пах
+
+Left leg hits
+= Попадания в левую ногу
+
+Left arm hits
+= Попадания в левую руку
+
+Right leg hits
+= Попадания в правую ногу
+
+Right arm hits
+= Попадания в правую руку

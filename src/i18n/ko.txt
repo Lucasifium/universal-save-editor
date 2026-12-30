@@ -83214,9 +83214,6 @@ Counterattack
 Empty cocoons
 = 빈 고치
 
-Hangar
-= 격납고
-
 Characters found
 = 찾은 캐릭터
 
@@ -83252,3 +83249,24 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 
 Drugs
 = 약물
+
+Head hits
+= 머리 명중
+
+Torso hits
+= 몸통 명중
+
+Groin hits
+= 사타구니 명중
+
+Left leg hits
+= 왼쪽 다리 명중
+
+Left arm hits
+= 왼쪽 팔 명중
+
+Right leg hits
+= 오른쪽 다리 명중
+
+Right arm hits
+= 오른쪽 팔 명중

@@ -83248,9 +83248,6 @@ Counterattack
 Empty cocoons
 = Puste kokony
 
-Hangar
-= Hangar
-
 Characters found
 = Odnalezione postacie
 
@@ -83286,3 +83283,24 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 
 Drugs
 = Środki
+
+Head hits
+= Trafienia w głowę
+
+Torso hits
+= Trafienia w tułów
+
+Groin hits
+= Trafienia w pachwinę
+
+Left leg hits
+= Trafienia w lewą nogę
+
+Left arm hits
+= Trafienia w lewą rękę
+
+Right leg hits
+= Trafienia w prawą nogę
+
+Right arm hits
+= Trafienia w prawą rękę

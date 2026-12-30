@@ -83249,9 +83249,6 @@ Counterattack
 Empty cocoons
 = 空のまゆ
 
-Hangar
-= 格納庫
-
 Characters found
 = 見つけたキャラクター
 
@@ -83287,3 +83284,24 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 
 Drugs
 = 薬
+
+Head hits
+= 頭部への命中
+
+Torso hits
+= 胴体への命中
+
+Groin hits
+= 股間への命中
+
+Left leg hits
+= 左脚への命中
+
+Left arm hits
+= 左腕への命中
+
+Right leg hits
+= 右脚への命中
+
+Right arm hits
+= 右腕への命中

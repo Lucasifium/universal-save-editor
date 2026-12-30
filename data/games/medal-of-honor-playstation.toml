@@ -16,8 +16,19 @@ rows = [
     ["Secret codes", "/Unlocked/Secret codes"],
 ]
 
-[[tables]]
+[[sections]]
 title = "Records"
-path = "/Records"
-name = []
-cols = [["Amount", ""]]
+rows = [
+    ["Shots fired", "/Records/Shots fired"],
+    ["Hits", "/Records/Hits"],
+    ["Hits taken", "/Records/Hits taken"],
+    ["Objects destroyed", "/Records/Objects destroyed"],
+    ["Enemies killed", "/Records/Enemies killed"],
+    ["Head hits", "/Records/Head hits"],
+    ["Torso hits", "/Records/Torso hits"],
+    ["Groin hits", "/Records/Groin hits"],
+    ["Left leg hits", "/Records/Left leg hits"],
+    ["Left arm hits", "/Records/Left arm hits"],
+    ["Right leg hits", "/Records/Right leg hits"],
+    ["Right arm hits", "/Records/Right arm hits"],
+]

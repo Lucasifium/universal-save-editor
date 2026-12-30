@@ -83245,9 +83245,6 @@ Counterattack
 Empty cocoons
 = Boş kozalar
 
-Hangar
-= Hangar
-
 Characters found
 = Bulunan karakterler
 
@@ -83283,3 +83280,24 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 
 Drugs
 = İlaçlar
+
+Head hits
+= Kafa isabetleri
+
+Torso hits
+= Gövde isabetleri
+
+Groin hits
+= Kasık isabetleri
+
+Left leg hits
+= Sol bacak isabetleri
+
+Left arm hits
+= Sol kol isabetleri
+
+Right leg hits
+= Sağ bacak isabetleri
+
+Right arm hits
+= Sağ kol isabetleri

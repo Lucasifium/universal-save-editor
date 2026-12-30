@@ -432,6 +432,7 @@ pub fn sample(key: &str) -> Vec<u8> {
         "soleil" => put(&mut d, 2, b"RAGN"),
         "top" => {
             put(&mut d, 0, b"SC\x12\x01");
+            d[0x400] = 1;
             for i in 0..8 {
                 put(&mut d, 0x600 + i * HERO, &[i as u8 + 1, 0, 1, 0, 0, 0, 0, 0, 10]);
                 put(&mut d, 0x614 + i * HERO, &[100, 0, 110, 0, 90, 0, 10, 0, 10, 0, 10]);
