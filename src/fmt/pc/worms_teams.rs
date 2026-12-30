@@ -106,7 +106,7 @@ fn fix_2(d: &mut Vec<u8>, before: &[u8]) {
     for at in (0..d.len()).step_by(TEAM_2) {
         let was = |i: usize| le32_or_0(before, at + i) as i32;
         let now = |d: &[u8], i: usize| le32_or_0(d, at + i) as i32;
-        let difference = now(d, KILLS_2) - now(d, DEATHS_2);
+        let difference = now(d, KILLS_2).wrapping_sub(now(d, DEATHS_2));
         put32(d, at + DIFFERENCE_2, difference as u32);
         let more = i64::from(now(d, WON_2)) - i64::from(was(WON_2)) + i64::from(now(d, LOST_2)) - i64::from(was(LOST_2));
         let played = (i64::from(was(PLAYED_2)) + more).clamp(0, i32::MAX.into());
