@@ -82776,7 +82776,7 @@ Mirror
 = Miroir
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
-= Cette sauvegarde contient une somme de contrôle du jeu que l'éditeur ne peut pas recalculer : elle est donc en lecture seule.
+= Cette sauvegarde contient une somme de contrôle du jeu que l'éditeur ne peut pas recalculer : elle est donc en lecture seule.
 
 Close the game first. Cash is in cents (500000 is $5,000).
 = Fermez d'abord le jeu. L'argent est en cents (500000 font 5 000 $).
@@ -82848,7 +82848,7 @@ Game screen: health, armor, lives and score
 = Écran de jeu : santé, armure, vies et score
 
 Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
-= Profile.dat dans Content\\SeriousSam2\\PlayerProfiles du dossier du jeu. Ce que vous portez en reprenant la campagne : santé, armure et vies. Fermez d'abord le jeu.
+= Profile.dat dans Content\\SeriousSam2\\PlayerProfiles du dossier du jeu. Ce que vous portez en reprenant la campagne : santé, armure et vies. Fermez d'abord le jeu.
 
 Game screen: the seven skills
 = Écran de jeu : les sept compétences
@@ -82950,7 +82950,7 @@ Stages 33 to 35
 = Arènes 33 à 35
 
 Game screen: mana and sins of every underlord, and the level and happiness of their creatures
-= Écran de jeu : le mana et les péchés de chaque seigneur des enfers, et le niveau et le bonheur de leurs créatures
+= Écran de jeu : le mana et les péchés de chaque seigneur des enfers, et le niveau et le bonheur de leurs créatures
 
 A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
 = Un niveau sauvegardé. Le mana et les péchés de chaque seigneur des enfers, et le niveau et le bonheur des créatures sous leurs ordres.
@@ -82968,7 +82968,7 @@ Aether points
 = Points d'éther
 
 Game screen: gems, gold and crafting materials
-= Écran de jeu : gemmes, or et matériaux d'artisanat
+= Écran de jeu : gemmes, or et matériaux d'artisanat
 
 grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
 = grindstone.save d'un émulateur ou de votre propre console. Vos gemmes, votre or et vos matériaux d'artisanat.
@@ -82992,10 +82992,10 @@ Royal crowns
 = Couronnes royales
 
 Game screen: experience and the size of every stack you carry
-= Écran de jeu : expérience et taille de chaque pile que vous portez
+= Écran de jeu : expérience et taille de chaque pile que vous portez
 
 A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
-= Un fichier .sav d'ArcaniA: Gothic 4 ou Fall of Setarrif. L'expérience vers le niveau suivant et chaque pile que vous portez. La sauvegarde liste les objets par numéro : repérez-les d'après la quantité que vous avez en jeu.
+= Un fichier .sav d'ArcaniA: Gothic 4 ou Fall of Setarrif. L'expérience vers le niveau suivant et chaque pile que vous portez. La sauvegarde liste les objets par numéro : repérez-les d'après la quantité que vous avez en jeu.
 
 Experience since the last level
 = Expérience depuis le dernier niveau
@@ -83004,7 +83004,7 @@ Experience the next level takes
 = Expérience requise pour le niveau suivant
 
 Game screen: progress, and the arena's tokens, level and packs
-= Écran de jeu : progression, et jetons, niveau et paquets de l'arène
+= Écran de jeu : progression, et jetons, niveau et paquets de l'arène
 
 savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
 = savegame.sav d'un émulateur ou de votre propre console. Votre progression, et les jetons, le niveau et les paquets de l'arène.
@@ -83016,13 +83016,13 @@ Arena progress
 = Progression de l'arène
 
 Game screen: score, and the stars, best score and best time of every level
-= Écran de jeu : score, et étoiles, meilleur score et meilleur temps de chaque niveau
+= Écran de jeu : score, et étoiles, meilleur score et meilleur temps de chaque niveau
 
 middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
 = middle.dat dans %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Votre score, et les étoiles, le meilleur score et le meilleur temps de chaque niveau. Un niveau donne trois étoiles au plus. Fermez d'abord le jeu.
 
 Game screen: money, rank, skill points and health
-= Écran de jeu : argent, rang, points de compétence et santé
+= Écran de jeu : argent, rang, points de compétence et santé
 
 An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
 = Une sauvegarde .xml de Documents\\Salvation Prophecy\\Saved Games. Votre argent, rang, points de compétence et santé. Fermez d'abord le jeu.
@@ -83031,10 +83031,10 @@ Ships destroyed
 = Vaisseaux détruits
 
 Game screen: score, and the score and grade of every recipe
-= Écran de jeu : score, et score et note de chaque recette
+= Écran de jeu : score, et score et note de chaque recette
 
 profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
-= profiles.xml dans C:\\ProgramData\\Fugazo\\Cooking Academy 2. Le premier profil : son score, et le score et la note de chaque recette. Fermez d'abord le jeu.
+= profiles.xml dans C:\\ProgramData\\Fugazo\\Cooking Academy 2. Le premier profil : son score, et le score et la note de chaque recette. Fermez d'abord le jeu.
 
 America
 = Amérique
@@ -83058,13 +83058,13 @@ Thailand
 = Thaïlande
 
 Game screen: cash and respect points
-= Écran de jeu : argent et points de respect
+= Écran de jeu : argent et points de respect
 
 A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
 = Un profil .sav du dossier savegame, dans le dossier du jeu. L'argent et les points de respect de votre carrière. Fermez d'abord le jeu.
 
 Game screen: the oil credits of both sides
-= Écran de jeu : les crédits de pétrole des deux camps
+= Écran de jeu : les crédits de pétrole des deux camps
 
 GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
 = GAME0.SAV à GAME9.SAV du dossier SURVIVER ou EVOLVED de KKNDLEVS, dans le dossier du jeu. Les crédits de pétrole des deux camps. Fermez d'abord le jeu.
@@ -83076,7 +83076,7 @@ Evolved oil credits
 = Crédits de pétrole des Evolved
 
 Game screen: the campaign's victory points
-= Écran de jeu : les points de victoire de la campagne
+= Écran de jeu : les points de victoire de la campagne
 
 A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
 = Une sauvegarde .twt de SavedGames, dans le dossier du jeu. Les points de victoire de la campagne, qui paient votre flotte. Fermez d'abord le jeu.
@@ -83085,7 +83085,7 @@ Victory points
 = Points de victoire
 
 Game screen: the cash of every railroad company
-= Écran de jeu : l'argent de chaque compagnie ferroviaire
+= Écran de jeu : l'argent de chaque compagnie ferroviaire
 
 A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
 = Une partie sauvegardée (.GAM, ou .GM2 dans les éditions Second Century, Gold et Platinum). L'argent de chaque compagnie ferroviaire. Fermez d'abord le jeu.
@@ -83094,7 +83094,7 @@ Company cash
 = Argent des compagnies
 
 Game screen: open shifts and stars of every restaurant
-= Écran de jeu : services ouverts et étoiles de chaque restaurant
+= Écran de jeu : services ouverts et étoiles de chaque restaurant
 
 lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
 = lunchprefs.txt dans %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Les services ouverts de chaque restaurant et ceux qui ont leur étoile, pour chaque profil. Fermez d'abord le jeu.

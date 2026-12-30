@@ -26,7 +26,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (121)</summary>
+<summary><strong>A</strong> (122)</summary>
 
 | Game | Screen |
 |---|---|
@@ -156,7 +156,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (110)</summary>
+<summary><strong>B</strong> (111)</summary>
 
 | Game | Screen |
 |---|---|
@@ -275,7 +275,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (139)</summary>
+<summary><strong>C</strong> (143)</summary>
 
 | Game | Screen |
 |---|---|
@@ -321,7 +321,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cat Goes Fishing | *Angler*: money, level, experience, and the chosen rod and gear. |
 | Cat Quest II | *Heroes*: level, experience, gold, and the levels of the equipment and spells the cat and the dog have on, from `save_file1.dat`. |
 | Cave Story+ | *Quote*: every save slot's difficulty (Normal, Easy or Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo (the Spur's level and energy are only shown). Equipment, items and the stage are listed. The freeware Cave Story's `Profile.dat` opens too. |
-| Caveblazers (Switch) | *Progress*: your progress, and the arena's tokens, level, progress and card packs, from `savegame.sav`. |
 | Celeste | *Save*: strawberries, deaths, jumps and the other totals, chapters unlocked, the assist options, and for every chapter the cassette and the A, B and C sides' completion, full clear and heart. Open `0.celeste`. |
 | CelSector | *Ammo*: ammo reserves. |
 | Chaos Domain | *Profile*: credits, the upgrade level of each weapon, and the stars and score of every mission. |
@@ -427,7 +426,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (164)</summary>
+<summary><strong>D</strong> (167)</summary>
 
 | Game | Screen |
 |---|---|
@@ -558,7 +557,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Age: Origins, Awakening | Party money, the Warden's and followers' level, experience, attributes and unspent points, approval, and backpack stack sizes. |
 | Dragon Age: The Veilguard | *Rook*: level (up to 50), experience and skill points, and the level shown in the save list. *Companions*: experience, bond and skill points of Bellara, Davrin, Emmrich, Harding, Lucanis, Neve and Taash. *Factions*: reputation and strength of all six. Currencies and crafting materials by name. From `<save>.csav`; values the save doesn't hold yet aren't shown. |
 | Dragon Ball Xenoverse 2 | *Account*: Zeni, TP medals, mix items, capsules, Super Souls, clothes and accessories by name with their counts, and each custom character's level, experience and attributes. *Skills*: tick the super, ultimate, evasive and awoken skills your account has learned. Edit offline only. Also PS4 saves decrypted to `.dec` files. |
-| Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) | *Progress*: zeni, and the characters and stages you can pick. |
 | Dragon Quest Builders 2 | *Builder*: level, experience, hit points, attack and defence. *Mini medals* and *Equipment*. *Bag* and *Pockets*: every item by name, add new ones. *Materials*: max button, and materials that never run out. From `CMNDAT.BIN`. Island files don't open. |
 | Dragon Quest XI S: Echoes of an Elusive Age | *Characters*: each member's level, HP, MP, strength, resilience, agility, deftness, charm, magical might and mending, max HP and MP and experience. *Party*: gold, mini medals, Perfectionist's Pearls and casino tokens. *Items* and *Equipment*: every item by name, forged gear included, up to 99 each, and you can add ones you don't have yet. **Max crafting materials** fills up everything used in forging. |
 | Dragon's Dogma 2 | *Arisen*: gold and Rift Crystals, from `data000.bin` or the inn save `data001Slot.bin`. Needs the Steam account the save belongs to. |
@@ -746,7 +744,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (75)</summary>
+<summary><strong>G</strong> (76)</summary>
 
 | Game | Screen |
 |---|---|
@@ -816,7 +814,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Grim Dawn | *Character*: difficulty and highest difficulty unlocked, money, level, experience, unspent attribute, skill and devotion points, attributes, skill ranks and item stack sizes. *Factions*: each faction's reputation (-20,000 to 25,000) and whether it is unlocked. |
 | GRIME | *Vessel*: Mass, Ardor, hunt points and Breath. |
 | Grind Survivors | *Profile*: every currency you own, from `SaveGame.sav`. |
-| Grindstone (Switch) | *Resources*: gems, gold, wood, ore and the other crafting materials, from `grindstone.save`. |
 | GRIS | *Mementos*: the mementos found, and whether the story is finished |
 | Grom | *Heroes*: health, weapon skills and how many of each item every hero carries. Gold is shown only. |
 | Ground Control | *Squads*: the experience of every squad, from `<mission>.sav`. |
@@ -933,7 +930,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | INDIKA | *Points*: points and level at each chapter you can load. |
 | INDUSTRIA | *Character*: health, stamina, health vials, ammunition and the rounds in each weapon. |
 | Infernax | *Slots*: money, experience, power, life and magic levels, lives, keys, morality, days passed and casual mode for each save slot. |
-| Infinity Strash: Dragon Quest The Adventure of Dai (Switch) | *Party*: gold, amber and every character's experience, from `GameData000`. |
 | InfraSpace | *Colony*: concrete, steel, cars and adamantine, the points of every research, and the rules of the world. |
 | Inherit the Earth: Quest for the Orb | *Inventory*: which items Rif carries, for all seven saves in `ITE.SAV`. |
 | Inscryption | *Cards*: the decks of acts 1, 2 and 3 and of Kaycee's Mod. Pick cards by name, add and remove them, and change the power, health and sigils a card has gained. Also items, currency, lives, and the act 2 collection with a button to get every card. In `SaveFile.gwsave`. |
@@ -983,7 +979,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (37)</summary>
+<summary><strong>K</strong> (38)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1326,7 +1322,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>O</strong> (37)</summary>
+<summary><strong>O</strong> (38)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1372,7 +1368,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (82)</summary>
+<summary><strong>P</strong> (83)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1481,7 +1477,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (98)</summary>
+<summary><strong>R</strong> (101)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1590,7 +1586,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (225)</summary>
+<summary><strong>S</strong> (229)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1827,7 +1823,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (228)</summary>
+<summary><strong>T</strong> (229)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2134,7 +2130,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (73)</summary>
+<summary><strong>W</strong> (74)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2379,7 +2375,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (192)</summary>
+<summary><strong>PlayStation 2</strong> (193)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2421,6 +2417,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Digital Devil Saga | *Party*: Macca, the party's HP, MP and stats, items, and ammo. |
 | Digital Devil Saga 2 | *Party*: Macca, the party's HP, MP and stats, items, and ammo. |
 | Dragon Ball Z: Budokai Tenkaichi 2 (PlayStation 2) | *General*: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball. USA, Europe, Japanese Sparking! NEO and Korean. |
+| Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) | *Progress*: zeni, and the characters and stages you can pick. |
 | Dragon Quest VIII (PlayStation 2) | *Party*: gold coins, bank vault, casino tokens, mini medals, every warp place, each party member's level, experience, HP, MP, stats and skill attributes, the bag and the battle records. USA, Europe and Japan. |
 | Driver: Parallel Lines | *TK* (`ProfileData` in the save folder): cash. |
 | Dynasty Warriors 3: Xtreme Legends | *Items*: items. |
@@ -2820,7 +2817,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (114)</summary>
+<summary><strong>Switch</strong> (117)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2834,6 +2831,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cadence of Hyrule | *Hero* (`savedata.xml`): rupees, diamonds, hearts, magic seeds, bombs and the items you carry. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
 | Cat Quest | *Hero* (`save.dat`): gold, level, experience, health, mana, spells and gear levels. |
+| Caveblazers (Switch) | *Progress*: your progress, and the arena's tokens, level, progress and card packs, from `savegame.sav`. |
 | Chocobo's Mystery Dungeon Every Buddy! | *Chocobo* (`000000`): gil, level, experience, health and every job. |
 | Clustertruck | *Levels* (`Progress`): ability points, open levels and the abilities you have bought. |
 | Cozy Grove | *Camp*: coins, and how many of each thing the backpack and storage hold. |
@@ -2856,9 +2854,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Goblin Sword | *Hero* (`gs_data`): gems, crowns and the treasures found. |
 | Good Job! | *Office* (`SaveFile`): switches that open every floor, level and costume. |
 | Goonya Fighter (Switch) | *Records*: solo and pair ratings and the stages cleared in each adventure world. |
+| Grindstone (Switch) | *Resources*: gems, gold, wood, ore and the other crafting materials, from `grindstone.save`. |
 | Hungry Shark World | *Sharks* (`HSWSaveData`): coins earned, open maps and the level of every shark. |
 | Hyrule Warriors: Age of Calamity | *Party* (`svdt`): rupees, every character's level, food, materials and trophies by name, with a Max crafting materials button. |
 | Hyrule Warriors: Definitive Edition | *Warriors* (`zmha.bin`): rupees, each character's level and experience, and every material. A **Max crafting materials** button sets them to 999. |
+| Infinity Strash: Dragon Quest The Adventure of Dai (Switch) | *Party*: gold, amber and every character's experience, from `GameData000`. |
 | Iron Snout (Switch) | *Records*: kills, best combo, deaths and other lifetime totals. |
 | ITTA (Switch) | *Itta*: health and spirit. |
 | John Wick Hex | *John* (`metagame.sav`): coins, health, focus and ammunition. |
