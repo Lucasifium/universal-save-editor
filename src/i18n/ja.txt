@@ -83137,7 +83137,6 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <レベル>_<日付>（拡張子なし。名前は隣の.metaファイルにあります）
 
-# src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 とその隣のフォルダーにある data.save(セーブスロットごとに1フォルダー)。最後のチェックポイントでの本能、ガジェットが消費する物資、難易度。隣の index.save はそのままです。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
 
@@ -83152,6 +83151,27 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 難易度(0~2)
+
+More karts, first set
+= 追加カート 第1弾
+
+More karts, second set
+= 追加カート 第2弾
+
+All 36 karts
+= 全36台のカート
+
+Wizard staff
+= 魔法の杖
+
+Sense of balance
+= バランス感覚
+
+Can be played
+= プレイ可能
+
+Won, perfect
+= クリア(パーフェクト)
 
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = ゲーム画面：全キャラクターのレベル・経験値・HP・MP・能力値、アイテム、アーティファクト

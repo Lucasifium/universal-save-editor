@@ -12,8 +12,25 @@ name = ["/CurrencyTag/TagName"]
 cols = [
     ["Amount", "/CurrencyAmount"],
 ]
+# The placeholder currencies the game ships with are left out.
+only = ["Currency.Ashes", "Currency.HellEssence", "Currency.Resource", "Currency.Resource.Ash", "Currency.Resource.HellDust", "Currency.Resource.HellEssenceBlue", "Currency.Resource.HellEssenceGreen", "Currency.Resource.HellEssenceRed", "Currency.Resource.HellEssenceViolet", "Currency.Resource.HellEssenceYellow", "Currency.Resource.HellShard", "Currency.Resource.ImproveScroll", "Currency.Resource.InperfectHellCrystal", "Currency.Resource.RoughHellCrystal", "Currency.RunePurchasedCapacityUpgrades", "Currency.SkillPoint", "Currency.SkillPointCounter"]
 names = [
     ["Currency.Ashes", "Ashes"],
-    ["Currency.DummyCurrency", "Currency.DummyCurrency"],
+    ["Currency.HellEssence", "Hell essence"],
+    ["Currency.Resource", "Resource"],
+    ["Currency.Resource.Ash", "Ash"],
+    ["Currency.Resource.HellDust", "Hell dust"],
+    ["Currency.Resource.HellEssenceBlue", "Blue hell essence"],
+    ["Currency.Resource.HellEssenceGreen", "Green hell essence"],
+    ["Currency.Resource.HellEssenceRed", "Red hell essence"],
+    ["Currency.Resource.HellEssenceViolet", "Violet hell essence"],
+    ["Currency.Resource.HellEssenceYellow", "Yellow hell essence"],
+    ["Currency.Resource.HellShard", "Hell shard"],
+    ["Currency.Resource.ImproveScroll", "Improvement scroll"],
+    ["Currency.Resource.InperfectHellCrystal", "Imperfect hell crystal"],
+    ["Currency.Resource.RoughHellCrystal", "Rough hell crystal"],
+    ["Currency.RunePurchasedCapacityUpgrades", "Rune capacity upgrades bought"],
+    ["Currency.SkillPoint", "Skill points"],
+    ["Currency.SkillPointCounter", "Skill point counter"],
     ["*", "words"],
 ]

@@ -101,7 +101,7 @@ fn characters(b: &mut Builder, first: usize, stride: usize, count: usize) {
     for i in 0..count {
         let Some(name) = name_at(b.d, first + i * stride) else { continue };
         let at = first + i * stride;
-        let slot = format!("Slot {} - {}", i + 1, name);
+        let slot = format!("{}. {}", i + 1, name);
         let p = |f: &str| -> Vec<String> { vec!["Characters".to_string(), slot.clone(), f.to_string()] };
         let put = |b: &mut Builder, f: &str, off: usize, kind: Kind, lo: i64, hi: i64| {
             let path = p(f);
@@ -169,12 +169,12 @@ mod tests {
         let d = made();
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.view.pointer("/Characters/Slot 1 - Player/Max HP").unwrap(), 100);
-        assert_eq!(doc.view.pointer("/Characters/Slot 2 - Pet/Speed").unwrap(), 11);
+        assert_eq!(doc.view.pointer("/Characters/1. Player/Max HP").unwrap(), 100);
+        assert_eq!(doc.view.pointer("/Characters/2. Pet/Speed").unwrap(), 11);
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Characters/Slot 1 - Player/Level", serde_json::Value::from(99)).unwrap();
-        assert!(doc.set("/Characters/Slot 1 - Player/Level", serde_json::Value::from(100)).is_err());
-        doc.set("/Characters/Slot 2 - Pet/Max HP", serde_json::Value::from(9999)).unwrap();
+        doc.set("/Characters/1. Player/Level", serde_json::Value::from(99)).unwrap();
+        assert!(doc.set("/Characters/1. Player/Level", serde_json::Value::from(100)).is_err());
+        doc.set("/Characters/2. Pet/Max HP", serde_json::Value::from(9999)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(out[FIRST + 36], 99);
@@ -205,7 +205,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Save"], serde_json::json!({"Location": "Town", "Play time": "1:02"}));
-        doc.set("/Characters/Slot 1 - Player/Level", 50.into()).unwrap();
+        doc.set("/Characters/1. Player/Level", 50.into()).unwrap();
         let new = doc.to_bytes().unwrap();
         assert_eq!(new[..head], d[..head]);
         inner[NX_FIRST + 36] = 50;

@@ -22298,7 +22298,7 @@ Slime keys
 = 史萊姆鑰匙
 
 Slot 1
-= 槽位1
+= 存檔位 1
 
 Slot 1: Bubblegloop Swamp jiggies
 = 存檔位 1: Bubblegloop Swamp的Jiggy
@@ -22355,7 +22355,7 @@ Slot 1: weapons
 = 存檔位 1: 武器
 
 Slot 2
-= 槽位2
+= 存檔位 2
 
 Slot 2: Bubblegloop Swamp jiggies
 = 存檔位 2: Bubblegloop Swamp的Jiggy
@@ -22412,7 +22412,7 @@ Slot 2: weapons
 = 存檔位 2: 武器
 
 Slot 3
-= 槽位3
+= 存檔位 3
 
 Slot 3: Bubblegloop Swamp jiggies
 = 存檔位 3: Bubblegloop Swamp的Jiggy
@@ -22469,7 +22469,7 @@ Slot 3: weapons
 = 存檔位 3: 武器
 
 Slot 4
-= 槽位4
+= 存檔位 4
 
 Slot 4: cheats
 = 存檔位 4: 作弊
@@ -22481,16 +22481,16 @@ Slot 4: options
 = 存檔位 4: 選項
 
 Slot 5
-= 槽位5
+= 存檔位 5
 
 Slot 6
-= 槽位6
+= 存檔位 6
 
 Slot 7
-= 槽位7
+= 存檔位 7
 
 Slot 8
-= 槽位8
+= 存檔位 8
 
 Slot points
 = 槽位點數
@@ -83133,7 +83133,6 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <關卡>_<日期>（無副檔名；名稱儲存在旁邊的 .meta 檔案中）
 
-# src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 及其旁邊資料夾中的 data.save,每個存檔欄位一個資料夾。最後一個檢查點時的本能、小工具消耗的補給和難度。旁邊的 index.save 保持不變。請先關閉遊戲,並為它關閉 Steam 雲端。
 
@@ -83148,6 +83147,27 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 難度(0–2)
+
+More karts, first set
+= 更多卡丁車，第一組
+
+More karts, second set
+= 更多卡丁車，第二組
+
+All 36 karts
+= 全部36輛卡丁車
+
+Wizard staff
+= 法杖
+
+Sense of balance
+= 平衡性
+
+Can be played
+= 可遊玩
+
+Won, perfect
+= 完美通關
 
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = 遊戲畫面：所有角色的等級、經驗、HP、MP 和屬性，物品和神器

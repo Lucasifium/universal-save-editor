@@ -83136,7 +83136,6 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <poziom>_<data> (bez rozszerzenia; nazwę zawiera plik .meta obok)
 
-# src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save w Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 i sąsiednich folderach, jeden folder na każdy slot zapisu. Twój instynkt, zapasy zużywane przez gadżety i poziom trudności w ostatnim punkcie kontrolnym. Plik index.save obok zostaje bez zmian. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
 
@@ -83151,6 +83150,27 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Poziom trudności (0–2)
+
+More karts, first set
+= Więcej gokartów, pierwszy zestaw
+
+More karts, second set
+= Więcej gokartów, drugi zestaw
+
+All 36 karts
+= Wszystkie 36 gokartów
+
+Wizard staff
+= Kostur czarodzieja
+
+Sense of balance
+= Równowaga
+
+Can be played
+= Do rozegrania
+
+Won, perfect
+= Wygrany perfekcyjnie
 
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = Ekran gry: poziom, doświadczenie, PŻ, PM i statystyki każdej postaci, przedmioty i artefakty

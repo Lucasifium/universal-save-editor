@@ -49,17 +49,17 @@ const PARTS: [&Part; 3] = [&PROFILE, &RACES, &MISSIONS];
 const UNLOCKED: usize = 0x20;
 const CUPS: [&str; 8] = ["Mushroom Cup", "Flower Cup", "Star Cup", "Special Cup", "Shell Cup", "Banana Cup", "Leaf Cup", "Lightning Cup"];
 const CLASSES: [&str; 4] = ["50cc", "100cc", "150cc", "150cc Mirror"];
-const RANKS: [&str; 8] = ["E", "D", "C", "B", "A", "1 star", "2 stars", "3 stars"];
+const RANKS: [&str; 8] = ["E", "D", "C", "B", "A", "★", "★★", "★★★"];
 const TROPHIES: [&str; 4] = ["Gold", "Silver", "Bronze", "None"];
 /// The bits of what is unlocked.
 const FLAGS: [(u32, &str, &str); 24] = [
-    (20, "Drivers", "Dry Bones"),
-    (21, "Drivers", "Daisy"),
-    (22, "Drivers", "Waluigi"),
-    (23, "Drivers", "R.O.B."),
-    (17, "Karts", "More karts, first set"),
-    (18, "Karts", "More karts, second set"),
-    (19, "Karts", "All 36 karts"),
+    (20, "Characters", "Dry Bones"),
+    (21, "Characters", "Daisy"),
+    (22, "Characters", "Waluigi"),
+    (23, "Characters", "R.O.B."),
+    (17, "Karts", tx("More karts, first set")),
+    (18, "Karts", tx("More karts, second set")),
+    (19, "Karts", tx("All 36 karts")),
     (0, "Cups", "Mushroom and Flower Cup, 50cc"),
     (1, "Cups", "Mushroom and Flower Cup, 100cc"),
     (2, "Cups", "Mushroom and Flower Cup, 150cc"),
@@ -198,14 +198,14 @@ mod tests {
         assert!(doc.to_bytes().unwrap() == d);
         assert_eq!(doc.view["Results"]["Flower Cup, 50cc"]["Trophy"], "Silver");
         assert!(doc.view["Results"].get("Star Cup, 50cc").is_none());
-        doc.set("/Drivers/Daisy/Unlocked", true.into()).unwrap();
+        doc.set("/Characters/Daisy/Unlocked", true.into()).unwrap();
         doc.set("/Results/Flower Cup, 50cc/Trophy", "Gold".into()).unwrap();
-        doc.set("/Missions/Boss 7/Rank", "3 stars".into()).unwrap();
+        doc.set("/Missions/Boss 7/Rank", "★★★".into()).unwrap();
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!(again.view["Drivers"]["Daisy"]["Unlocked"], true);
+        assert_eq!(again.view["Characters"]["Daisy"]["Unlocked"], true);
         assert_eq!(again.view["Results"]["Flower Cup, 50cc"]["Trophy"], "Gold");
-        assert_eq!(again.view["Missions"]["Boss 7"]["Rank"], "3 stars");
-        assert_eq!(again.view["Missions"]["Mission 1-1"]["Rank"], "3 stars");
+        assert_eq!(again.view["Missions"]["Boss 7"]["Rank"], "★★★");
+        assert_eq!(again.view["Missions"]["Mission 1-1"]["Rank"], "★★★");
     }
 
     #[test]
