@@ -91,6 +91,7 @@
 - New game: Railroad Tycoon II (the cash of every railroad company, in all editions).
 - New game: Diner Dash (open shifts and stars of every restaurant).
 - New game: The Grinch: Christmas Adventures (the puzzles you have solved in the main and the mirrored game).
+- New game: 007 First Light (instinct, gadget supplies and difficulty at the last checkpoint).
 - New game: Vangers (beebs, luck and dominance).
 - New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
 - New game: Grom (health, weapon skills and items).

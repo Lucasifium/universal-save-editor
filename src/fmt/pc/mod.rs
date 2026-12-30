@@ -27,6 +27,7 @@ mod dinner_with_an_owl;
 mod doom_legacy;
 mod dreadout2;
 mod fantasy_general;
+mod first_light;
 mod flatout;
 mod ghost_recon;
 mod gris;
@@ -178,6 +179,7 @@ pub const READERS: &[Format] = &[
     (mechcommander::looks, mechcommander::parse),
     (raptor::looks, raptor::parse),
     (star_control2::looks, star_control2::parse),
+    (first_light::looks, first_light::parse),
 ];
 
 const ODD: &str = "This save has a layout that is not known yet.";

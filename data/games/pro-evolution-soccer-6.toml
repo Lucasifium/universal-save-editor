@@ -47,7 +47,7 @@ cols = [
 title = "Physical"
 path = "/Players"
 cols = [
-    ["Balance", "/Balance"],
+    ["Sense of balance", "/Balance"],
     ["Stamina", "/Stamina"],
     ["Speed", "/Speed"],
     ["Acceleration", "/Acceleration"],

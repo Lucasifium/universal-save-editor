@@ -20,6 +20,7 @@ names = [
     ["Office_01_Challenge_01", "Office 1"],
     ["Office_02_Challenge_01", "Office 2"],
     ["Apocalypse_01_Challenge_01", "Apocalypse 1"],
+    ["Yard_01_Challenge_01", "Yard 1"],
 ]
 
 [[lists]]
@@ -49,6 +50,14 @@ names = [
     ["/Game/Equipment/Tracker/BP_Equipment_Tracker.BP_Equipment_Tracker_C", "Spider Tracker"],
     ["/Game/Equipment/Trimmer/BP_Equipment_Trimmer.BP_Equipment_Trimmer_C", "String Trimmer"],
     ["/Game/Equipment/ThrowingStars/BP_Equipment_ThrowingStars.BP_Equipment_ThrowingStars_C", "Throwing stars"],
+    ["/Game/Equipment/Blacklight/BP_Equipment_Blacklight.BP_Equipment_Blacklight_C", "Blacklight"],
+    ["/Game/Equipment/BP_InteractionEquipment.BP_InteractionEquipment_C", "Interaction"],
+    ["/Game/Equipment/Checklist/BP_Equipment_Checklist.BP_Equipment_Checklist_C", "Checklist"],
+    ["/Game/Equipment/LaserSword/BP_Equipment_LaserSword.BP_Equipment_LaserSword_C", "Laser sword"],
+    ["/Game/Equipment/MeleeWeapons/BP_Equipment_Shoe.BP_Equipment_Shoe_C", "Shoe"],
+    ["/Game/Equipment/Mower/BP_Equipment_Mower.BP_Equipment_Mower_C", "Mower"],
+    ["/Game/Equipment/Quadcopter/BP_Equipment_Quadcopter.BP_Equipment_Quadcopter_C", "Quadcopter"],
+    ["/Game/Equipment/Vacuum/BP_Equipment_Vacuum.BP_Equipment_Vacuum_C", "Vacuum"],
 ]
 
 [[lists]]
@@ -76,13 +85,17 @@ names = [
     ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Apocalypse_01_03_UnlimitedPower.Upgrade_Tracker_Apocalypse_01_03_UnlimitedPower", "Tracker: unlimited power"],
     ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_03_UnlimitedAmmo.Upgrade_Apocalypse_01_03_UnlimitedAmmo", "Unlimited ammo"],
     ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_02_UnlitMode.Upgrade_Apocalypse_01_02_UnlitMode", "Unlit mode"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_SpiderNoir.Upgrade_SpiderNoir", "Spider Noir"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Yard_01_ImprovedAllies.Upgrade_Yard_01_ImprovedAllies", "Improved allies"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Yard_01_MowerNOS.Upgrade_Yard_01_MowerNOS", "Mower NOS"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Yard_01_Echolocator.Upgrade_Tracker_Yard_01_Echolocator", "Tracker: echolocator"],
 ]
 
 [[lists]]
 title = "Batteries"
 path = "/CollectedBatteries"
 shape = "ids"
-free = ["Suburban_02_Battery_04", "Suburban_02_Battery_05", "Suburban_02_Battery_06", "Suburban_02_Battery_07", "Suburban_02_Battery_08", "Suburban_02_Battery_09", "Suburban_02_Battery_10", "Suburban_03_Battery_1", "Suburban_03_Battery_2", "Suburban_03_Battery_3", "Suburban_03_Battery_4", "Suburban_03_Battery_5", "Suburban_03_Battery_6", "Suburban_03_Battery_7", "Suburban_03_Battery_8", "Town_01_Battery_1", "Town_01_Battery_2", "Town_01_Battery_3", "Town_01_Battery_4", "Town_01_Battery_5", "Town_01_Battery_6", "Town_01_Battery_7", "Town_01_Battery_8", "Town_01_Battery_9", "Town_02_Battery_1", "Town_02_Battery_2", "Town_02_Battery_3", "Town_02_Battery_4", "Town_02_Battery_5", "Town_02_Battery_6", "Town_02_Battery_7", "Town_02_Battery_8", "Town_03_Battery_1", "Town_03_Battery_2", "Town_03_Battery_3", "Town_03_Battery_4", "Town_03_Battery_5", "Town_03_Battery_6", "Town_03_Battery_7", "Town_03_Battery_8", "Town_03_Battery_9", "Office_01_Battery_1", "Office_01_Battery_2", "Office_01_Battery_3", "Office_01_Battery_4", "Office_01_Battery_5", "Office_01_Battery_6", "Office_01_Battery_7", "Office_01_Battery_8", "Office_02_Battery_1_01", "Office_02_Battery_2_01", "Office_02_Battery_3_01", "Office_02_Battery_4_01", "Office_02_Battery_5_01", "Office_02_Battery_6_01", "Office_02_Battery_7_01", "Office_02_Battery_8_01", "Office_02_Battery_9_01", "Apocalypse_01_Battery_1", "Apocalypse_01_Battery_2", "Apocalypse_01_Battery_3", "Apocalypse_01_Battery_4", "Apocalypse_01_Battery_5", "Apocalypse_01_Battery_6", "Apocalypse_01_Battery_7", "Apocalypse_01_Battery_8", "Apocalypse_01_Battery_9"]
+free = ["Suburban_02_Battery_04", "Suburban_02_Battery_05", "Suburban_02_Battery_06", "Suburban_02_Battery_07", "Suburban_02_Battery_08", "Suburban_02_Battery_09", "Suburban_02_Battery_10", "Suburban_03_Battery_1", "Suburban_03_Battery_2", "Suburban_03_Battery_3", "Suburban_03_Battery_4", "Suburban_03_Battery_5", "Suburban_03_Battery_6", "Suburban_03_Battery_7", "Suburban_03_Battery_8", "Town_01_Battery_1", "Town_01_Battery_2", "Town_01_Battery_3", "Town_01_Battery_4", "Town_01_Battery_5", "Town_01_Battery_6", "Town_01_Battery_7", "Town_01_Battery_8", "Town_01_Battery_9", "Town_02_Battery_1", "Town_02_Battery_2", "Town_02_Battery_3", "Town_02_Battery_4", "Town_02_Battery_5", "Town_02_Battery_6", "Town_02_Battery_7", "Town_02_Battery_8", "Town_03_Battery_1", "Town_03_Battery_2", "Town_03_Battery_3", "Town_03_Battery_4", "Town_03_Battery_5", "Town_03_Battery_6", "Town_03_Battery_7", "Town_03_Battery_8", "Town_03_Battery_9", "Office_01_Battery_1", "Office_01_Battery_2", "Office_01_Battery_3", "Office_01_Battery_4", "Office_01_Battery_5", "Office_01_Battery_6", "Office_01_Battery_7", "Office_01_Battery_8", "Office_02_Battery_1_01", "Office_02_Battery_2_01", "Office_02_Battery_3_01", "Office_02_Battery_4_01", "Office_02_Battery_5_01", "Office_02_Battery_6_01", "Office_02_Battery_7_01", "Office_02_Battery_8_01", "Office_02_Battery_9_01", "Apocalypse_01_Battery_1", "Apocalypse_01_Battery_2", "Apocalypse_01_Battery_3", "Apocalypse_01_Battery_4", "Apocalypse_01_Battery_5", "Apocalypse_01_Battery_6", "Apocalypse_01_Battery_7", "Apocalypse_01_Battery_8", "Apocalypse_01_Battery_9", "Yard_01_Battery_1", "Yard_01_Battery_2", "Yard_01_Battery_3", "Yard_01_Battery_4", "Yard_01_Battery_5", "Yard_01_Battery_6", "Yard_01_Battery_7", "Yard_01_Battery_8"]
 names = [
     ["Suburban_02_Battery_04", "Suburban 2: battery 4"],
     ["Suburban_02_Battery_05", "Suburban 2: battery 5"],
@@ -151,4 +164,12 @@ names = [
     ["Apocalypse_01_Battery_7", "Apocalypse 1: battery 7"],
     ["Apocalypse_01_Battery_8", "Apocalypse 1: battery 8"],
     ["Apocalypse_01_Battery_9", "Apocalypse 1: battery 9"],
+    ["Yard_01_Battery_1", "Yard 1: battery 1"],
+    ["Yard_01_Battery_2", "Yard 1: battery 2"],
+    ["Yard_01_Battery_3", "Yard 1: battery 3"],
+    ["Yard_01_Battery_4", "Yard 1: battery 4"],
+    ["Yard_01_Battery_5", "Yard 1: battery 5"],
+    ["Yard_01_Battery_6", "Yard 1: battery 6"],
+    ["Yard_01_Battery_7", "Yard 1: battery 7"],
+    ["Yard_01_Battery_8", "Yard 1: battery 8"],
 ]

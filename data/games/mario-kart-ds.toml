@@ -6,8 +6,8 @@ markers = []
 subtitle = "The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first."
 
 [[tables]]
-title = "Drivers"
-path = "/Drivers"
+title = "Characters"
+path = "/Characters"
 name = []
 cols = [
     ["Unlocked", "/Unlocked"],
