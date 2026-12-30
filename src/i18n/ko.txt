@@ -3495,9 +3495,6 @@ save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPl
 save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
 = <게임 설치 폴더>\saves의 save_<time>(저장마다 파일 하나, 이름은 저장 이름과 같음). 크레딧, 가지고 있는 각 아이템의 수. 먼저 게임을 종료하세요.
 
-savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
-= Steam\userdata\<account>\221040\remote의 savedata.bin. 스킬 포인트. 먼저 게임을 종료하세요.
-
 savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
 = <게임 설치 폴더>의 savegame.<number>(저장마다 파일 하나, 이름은 저장 이름과 같음). 모든 진영의 크레디트. 먼저 게임을 종료하세요.
 
@@ -15955,11 +15952,8 @@ Wrenches spent
 Yellow orbs
 = 노란 오브
 
-dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
-= Steam\userdata\<account>\631510\remote의 dmc1.sav: 사용한 각 슬롯의 오브와 플레이 시간입니다.
-
-inventory.zwei from Documents\\My Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, weapon upgrade levels and stat upgrades.
-= Documents\My Games\TangoGameworks\The Evil Within\base\savegame\<slot>의 inventory.zwei: 녹색 젤, 함정 부품, 무기 업그레이드 레벨, 스탯 업그레이드입니다.
+dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.
+= Steam\userdata\<account>\631510\remote의 dmc1.sav: 사용한 각 슬롯의 오브, 난이도, 미션, 체력, 스킬, 랭크, 통계입니다.
 
 savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: skill points, experience, level, inventory amounts, the resource store and the safehouse storage.
 = Documents\Avalanche Studios\GenerationZero\Saves\<account>의 savegame: 스킬 포인트, 경험치, 레벨, 인벤토리 수량, 자원 보관함, 안전가옥 보관함입니다.
@@ -38852,8 +38846,8 @@ Game screen (the original PC release): money and the stored stats of each unlock
 Game screen for .hack//Infection, Mutation, Outbreak and Quarantine: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven; each dhdata file of the save folder is one slot, and its checksum and preview in the system file are written again
 = .hack//Infection, Mutation, Outbreak, Quarantine용 게임 화면: 플레이 시간, 해금된 서버, 각 파티원의 클래스, 레벨, 경험치, 돈, 호감도, 능력치, Elf's Haven의 아이템. 세이브 폴더의 각 dhdata 파일이 슬롯 하나이며, 시스템 파일의 체크섬과 미리보기는 다시 기록됩니다
 
-Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play time for each used slot
-= Devil May Cry 1(dmc1.sav)용 게임 화면: 사용 중인 각 슬롯의 레드, 옐로, 블루 오브와 플레이 시간
+Game screen for Devil May Cry 1 (dmc1.sav): orbs, difficulty, mission, health, skills, ranks and statistics of each used slot
+= Devil May Cry 1(dmc1.sav)용 게임 화면: 사용 중인 각 슬롯의 오브, 난이도, 미션, 체력, 스킬, 랭크, 통계
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton용 게임 화면: 크레딧, 스킬 포인트, 생체전기 에너지, 신체 부위별 체력, 탄약, 의료 키트 및 기타 아이템 수, 스킬과 증강 레벨(게임이 생략한 값은 설정할 수 없음).
@@ -39035,9 +39029,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right
 = 게임 화면: 각 캐릭터의 체력, 공격, 방어, 특수 게이지, 스킬 슬롯. 암호화된 세이브를 열고 체크섬은 올바르게 유지합니다
 
-Game screen: each custom character's level, experience, attribute points and the six attributes
-= 게임 화면: 각 커스텀 캐릭터의 레벨, 경험치, 속성 포인트, 여섯 가지 속성
-
 Game screen: each empire's treasury (BC), research points and ship range, and each colony's stored production, marines and tanks. The save has no checksum
 = 게임 화면: 각 제국의 국고(BC), 연구 포인트, 함선 항속 거리와 각 식민지의 비축 생산량, 해병, 전차. 세이브에 체크섬이 없습니다
 
@@ -39205,9 +39196,6 @@ Game screen: gold, wood, iron, stone, mana crystals and loan
 
 Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out)
 = 게임 화면: 골드, Colours of Lumina의 각 파티원의 레벨, 경험치, 행동 포인트, 체력, 속성 포인트, Lumina, 각 무기의 레벨, 아이템 개수(치장품 제외)
-
-Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
-= 게임 화면: 녹색 젤, 함정 부품, 권총, 샷건, 소총, 매그넘, Agony Crossbow의 무기 업그레이드 레벨, inventory.zwei의 능력치 업그레이드(체크섬은 저장할 때 다시 기록됨)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = 게임 화면: 체력, 방어구, 종류별 탄약(9mm, .357, 산탄, 우라늄 등)과 각 무기의 탄창을 그 자리에서 변경합니다. 0이라서 게임이 생략한 값(방어구 없음, 빈 탄창)은 설정할 수 없습니다.
@@ -47021,11 +47009,8 @@ Toughness
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 먼저 게임을 종료하세요. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 이 게임의 Steam 클라우드를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
 
-Game screen: your Lucre. The save's sum is written again
-= 게임 화면: 보유 루크. 저장 파일의 체크섬이 다시 기록됩니다
-
-data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
-= Documents\Legend of Mana\Steam\<Steam ID>의 data_000_NNNN.bin(2021년 리마스터). 보유 루크. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Documents\Legend of Mana\Steam\<Steam ID>의 data_000_NNNN.bin(2021년 리마스터). 루크와 주인공, 동료, 펫의 레벨, 경험치, HP, 능력치. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
 
 Lucre
 = Lucre
@@ -58921,12 +58906,6 @@ Bullet Bob's rounds
 Izo's rounds
 = 이조의 탄약
 
-slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
-= 게임 폴더에 있는 slot0.sav ~ slot4.sav. 유닛. 먼저 게임을 종료하세요.
-
-Game screen: units
-= 게임 화면: 유닛
-
 The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
 = 게임 폴더의 SaveGames\SP0 같은 세이브 폴더에 있는 !main.nsg 파일. 돈, 경험치, 체력, 혈액, 인간성, 힘, 민첩, 체력. 먼저 게임을 종료하세요.
 
@@ -61019,11 +60998,8 @@ A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the g
 Game screen: essence
 = 게임 화면: 에센스
 
-savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
-= 게임 폴더의 savedata.dat. 리메이크와 Ultimate HD Edition은 저장 형식이 다릅니다. 페세타, 체력, 탄약. 먼저 게임을 종료하세요.
-
-Game screen: pesetas, health and ammo
-= 게임 화면: 페세타, 체력, 탄약
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned. Close the game first.
+= 게임 폴더의 savedata.dat. 리메이크와 Ultimate HD Edition은 저장 형식이 다릅니다. 페세타, 체력, 탄약, 보물, 무기별 개조 단계. 먼저 게임을 종료하세요.
 
 Handgun ammo
 = 권총탄
@@ -61957,10 +61933,6 @@ Game screen: prestige, units and experience
 
 # Lost Planet 3
 
-SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
-= 플레이 중인 SaveSlot 폴더의 SPCheckpoint0.sav입니다. 탄약은 들고 있는 무기만 바꿀 수 있습니다. 열에너지, 탄약. 먼저 게임을 종료하세요.
-Game screen: T-Energy and ammo
-= 게임 화면: 열에너지, 탄약
 T-Energy
 = 열에너지
 Halberd rifle
@@ -63220,9 +63192,6 @@ Flobberworm mucus
 Game screen: seteks, magic rings and character attributes
 = 게임 화면: 세텍, 마법 반지, 캐릭터 능력치
 
-A playdata file from the savedata folder. Credits. Close the game first.
-= savedata 폴더의 playdata 파일. 크레딧. 먼저 게임을 종료하세요.
-
 Game screen: credits
 = 게임 화면: 크레딧
 
@@ -63896,9 +63865,6 @@ WayneTech Chips
 
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 게임 화면: 스터드, 웨인테크 칩, 플레이 시간. 암호화는 자동으로 처리되며 나머지는 모두 트리에 있습니다.
-
-Game screen: money, weapons and ammunition, hidden packages and the main statistics
-= 게임 화면: 돈, 무기와 탄약, 숨겨진 패키지, 주요 통계
 
 Game screen: money, the clock, hidden packages, mission rewards and the main statistics
 = 게임 화면: 돈, 시계, 숨겨진 패키지, 임무 보상, 주요 통계
@@ -66547,9 +66513,6 @@ Game screen: crypto, reputation level and reputation points
 Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
 = 게임 화면: 각 히어로의 레벨, 경험치, 스킬 포인트, 스탯, 지령원 등급, 해킹 목숨
 
-Game screen: gold, glory, soul and seven attributes
-= 게임 화면: 골드, 영광, 영혼, 일곱 가지 능력치
-
 Game screen: gold, witch coins, experience, skill points and materials
 = 게임 화면: 골드, 마녀 동전, 경험치, 스킬 포인트, 재료
 
@@ -66765,9 +66728,6 @@ SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, 
 
 SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
 = %USERPROFILE%\\Saved Games\\ELEX\\SaveGames의 SaveData_<number>.save. 엘렉시트, 경험치, 사용할 포인트, 냉정함, 다섯 가지 능력치를 편집합니다. 잭스가 착용한 장비의 보너스는 제외됩니다. 먼저 게임을 종료하세요.
-
-SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
-= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames의 SaveData_<number>.save. 골드, 영광, 영혼, 능력치를 편집합니다. 주인공이 착용한 장비의 보너스는 제외됩니다. 먼저 게임을 종료하세요.
 
 SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
 = %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames의 SaveSlot<number>.sav. 각 히어로의 레벨, 경험치, 스킬 포인트, 스탯, 지령원 등급, 해킹 목숨을 해당 값이 있는 가장 최근 장면 기준으로 편집합니다. 먼저 게임을 종료하세요.
@@ -67021,8 +66981,8 @@ Closet Key
 Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
 = 게임 화면: 아돌의 골드, HP, 최대 HP. 세이브의 두 겹 암호화와 체크섬은 자동으로 처리됩니다
 
-Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
-= 게임 화면: 파일에 있는 각 세이브의 난이도, 해금한 보상, 레베카와 빌리의 소지품. 암호화와 체크섬은 자동으로 처리됩니다
+Game screen: difficulty, health, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= 게임 화면: 파일에 있는 각 세이브의 난이도, 체력, 해금한 보상, 레베카와 빌리의 소지품. 암호화와 체크섬은 자동으로 처리됩니다
 
 Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
 = 게임 화면: 카르마 토큰과 염소가 가질 수 있는 모든 장비. 세이브의 암호화는 자동으로 처리됩니다
@@ -67075,8 +67035,14 @@ This save can take new entries here, but not lose any.
 biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
 = Steam\\userdata\\<account>\\304240\\remote의 biodata.bin(암호화와 체크섬은 자동으로 처리됩니다). 파일에 있는 각 세이브에서 소지하거나 아이템 상자에 보관한 탄약, 허브, 스프레이, 잉크 리본, 방어 아이템.
 
-data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
-= Steam\\userdata\\<account>\\339340\\remote의 data0.bin(암호화와 체크섬은 자동으로 처리됩니다). 파일에 있는 각 세이브의 난이도, 보상, 레베카와 빌리의 소지품.
+Rebecca's health
+= 레베카의 체력
+
+Billy's health
+= 빌리의 체력
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remote의 data0.bin(암호화와 체크섬은 자동으로 처리됩니다). 파일에 있는 각 세이브의 난이도, 레베카와 빌리의 체력, 보상, 레베카와 빌리의 소지품.
 
 # How to Fish
 <name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
@@ -70734,8 +70700,8 @@ Game screen: money, yuanbao, food, vegetables and meat
 the game's Flash save folder
 = 게임의 Flash 저장 폴더
 
-Game screen: money, praise, items and treasures of every save slot
-= 게임 화면: 모든 슬롯의 돈, 행옥, 아이템, 보물
+Game screen: money, praise, health, food, ink, items and treasures of every save slot
+= 게임 화면: 모든 슬롯의 돈, 행옥, 체력, 음식, 먹물, 아이템, 보물
 
 Game screen: money, sponsor standing and park objects
 = 게임 화면: 돈, 스폰서 평판, 파크 오브젝트
@@ -72849,11 +72815,11 @@ Game screen: money, experience and items
 fs<slot>.sav. Money, experience and items. Close the game first.
 = fs<slot>.sav. 돈, 경험치, 아이템. 먼저 게임을 종료하세요.
 
-Game screen: the metals of each save slot
-= 게임 화면: 각 저장 슬롯의 메탈
+Game screen: the metals of each save slot, and the chips of X, Zero and Axl
+= 게임 화면: 각 저장 슬롯의 메탈과 엑스, 제로, 액셀의 칩
 
-gamedata.wss. The metals of each save slot. Close the game first.
-= gamedata.wss. 각 저장 슬롯의 메탈. 먼저 게임을 종료하세요.
+gamedata.wss. The metals and the chips of each save slot. Close the game first.
+= gamedata.wss. 각 저장 슬롯의 메탈과 칩. 먼저 게임을 종료하세요.
 
 Game screen: money, and the party's HP and MP
 = 게임 화면: 돈, 파티의 HP와 MP
@@ -76612,9 +76578,6 @@ Game screen: money, every character's level and stats, skills, items
 Game screen: money, health and items
 = 게임 화면: 돈, 체력, 아이템
 
-Game screen: every officer's stats and weapon experience
-= 게임 화면: 모든 무장의 능력치, 무기 경험치
-
 Game screen: money, aircraft and special weapons
 = 게임 화면: 돈, 기체, 특수 무기
 
@@ -76674,9 +76637,6 @@ Game screen: points, films, healing items and which files you have found
 
 Game screen: fight money
 = 게임 화면: 파이트 머니
-
-Game screen: healing items and ammo
-= 게임 화면: 회복 아이템, 탄약
 
 Socks to trade in
 = 교환할 양말
@@ -78024,14 +77984,8 @@ Fiona
 storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
 = Steam\userdata\<account>\234670\remote의 storm3.s 또는 storm3trilogy.S. 료. 먼저 게임을 종료하세요.
 
-stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
-= Steam\userdata\<account>\272510\remote의 stormr.s. 료와 메달. 먼저 게임을 종료하세요.
-
 Game screen: Ryo
 = 게임 화면: 료
-
-Game screen: Ryo and medals
-= 게임 화면: 료와 메달
 
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = 게임 화면: JC Denton의 크레딧, 스킬 포인트, 생체 전기 에너지
@@ -79934,8 +79888,8 @@ Game screen: options and extras
 A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
 = PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 옵션, 특전.
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
-= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, health items and ammunition.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 회복 아이템, 탄약.
 
 Game screen: health and armor, flashlight, ammo
 = 게임 화면: 체력과 방어구, 손전등, 탄약
@@ -80033,6 +79987,9 @@ Slot 3: Episode III
 A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
 = 게임큐브 세이브(.gci). 바꿀 수 있는 값: 스터드, 완료한 챕터, 미니 키트, 골드 브릭, 레드 브릭.
 
+savegame.bin from the game folder. You can change studs, finished chapters, minikits, gold bricks, and red bricks. Close the game first.
+= 게임 폴더의 savegame.bin. 바꿀 수 있는 값: 스터드, 완료한 챕터, 미니 키트, 골드 브릭, 레드 브릭. 먼저 게임을 종료하세요.
+
 Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
 = 게임 화면: 스터드, 완료한 챕터, 미니 키트, 골드 브릭, 레드 브릭
 
@@ -80128,9 +80085,6 @@ Upgrade 5
 
 shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 = shared_card_1.mcd, <save>.mcs (카드 슬롯당 세이브 하나), <game>.gci
-
-A GameCube save (.gci). You can change units.
-= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 유닛.
 
 Game screen: coins and lives
 = 게임 화면: 코인과 목숨
@@ -83016,12 +82970,6 @@ Ancient Souls
 
 PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
 = PKSave_PlayerCore_N.sav. 골드와 고대의 영혼. 세이브의 해시는 다시 기록됩니다. 먼저 게임을 종료하세요.
-
-Game screen: cash (in cents)
-= 게임 화면: 현금(센트 단위)
-
-srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
-= Steam remote 폴더의 srgsave_NN.srgs_pc. 현금은 센트 단위로 저장됩니다. 먼저 게임을 종료하세요.
 
 Game screen: gold, fluxite, artifacts, energy, tickets and creatures
 = 게임 화면: 골드, 플럭사이트, 유물, 에너지, 티켓, 생물
@@ -85911,3 +85859,108 @@ Hard, special mode
 
 Universe
 = 유니버스
+
+The SAVE file of the PC game, or a PlayStation 2 save.
+= PC판의 SAVE 파일 또는 PlayStation 2 세이브입니다.
+
+save.dat from Steam, or the save file of the Switch version.
+= Steam의 save.dat 또는 Switch판의 세이브 파일입니다.
+
+A sh2pcsave file from the game's data\\save folder, or the save of the Xbox version. Maria's revolver is listed with the other weapons.
+= 게임의 data\\save 폴더에 있는 sh2pcsave 파일 또는 Xbox판의 세이브입니다. 마리아의 리볼버는 다른 무기와 함께 표시됩니다.
+
+Game screen: units, items and hovercraft parts
+= 게임 화면: 유닛, 아이템, 호버크래프트 부품
+
+A GameCube save (.gci). You can change units, what Jade carries and the parts of the hovercraft.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 유닛, 제이드의 소지품, 호버크래프트 부품.
+
+slot0.sav to slot4.sav, in the game folder, or a PlayStation 2 save. Units, what Jade carries and the parts of the hovercraft. Close the game first.
+= 게임 폴더에 있는 slot0.sav ~ slot4.sav 또는 PlayStation 2 세이브. 유닛, 제이드의 소지품, 호버크래프트 부품. 먼저 게임을 종료하세요.
+
+Game screen: every officer's stats and points, weapon experience, items
+= 게임 화면: 모든 무장의 능력치와 포인트, 무기 경험치, 아이템
+
+Game screen: money, health, armor, weapons and ammunition, hidden packages and the main statistics
+= 게임 화면: 돈, 체력, 방어구, 무기와 탄약, 숨겨진 패키지, 주요 통계
+
+Burst shot
+= 버스트 샷
+
+Charge shot
+= 차지 샷
+
+Game screen: credits and weapon upgrades
+= 게임 화면: 크레딧, 무기 강화
+
+Lucky tickets
+= 럭키 티켓
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence, health, magic and healing items. Close the game first.
+= 문서\KoeiTecmo의 게임 폴더에 있는 .DAT 파일. 에센스, 체력, 마법, 회복 아이템. 먼저 게임을 종료하세요.
+
+Game screen: essence, health, magic and healing items
+= 게임 화면: 에센스, 체력, 마법, 회복 아이템
+
+A playdata file from the savedata folder. Credits and weapon upgrades. Close the game first.
+= savedata 폴더의 playdata 파일. 크레딧, 무기 강화. 먼저 게임을 종료하세요.
+
+Game screen: cash (in cents) and data clusters
+= 게임 화면: 현금(센트 단위), 데이터 클러스터
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents, and data clusters. Close the game first.
+= Steam remote 폴더의 srgsave_NN.srgs_pc. 현금(센트 단위로 저장)과 데이터 클러스터. 먼저 게임을 종료하세요.
+
+Game screen: Ryo, medals and tickets
+= 게임 화면: 료, 메달, 티켓
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo, medals and tickets. Close the game first.
+= Steam\userdata\<account>\272510\remote의 stormr.s. 료, 메달, 티켓. 먼저 게임을 종료하세요.
+
+Small herbs
+= 작은 약초
+
+Grains of spiritual life
+= 영적 생명의 알갱이
+
+Game screen: skill points and skills
+= 게임 화면: 스킬 포인트, 스킬
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points and skills. Close the game first.
+= Steam\userdata\<account>\221040\remote의 savedata.bin. 스킬 포인트, 스킬. 먼저 게임을 종료하세요.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames의 SaveData_<number>.save. 체력, 골드, 영광, 영혼, 능력치를 편집합니다. 주인공이 착용한 장비의 보너스는 제외됩니다. 먼저 게임을 종료하세요.
+
+Game screen: health, gold, glory, soul and eight attributes
+= 게임 화면: 체력, 골드, 영광, 영혼, 여덟 가지 능력치
+
+Game screen: T-Energy, scrap and ammo
+= 게임 화면: 열에너지, 고철, 탄약
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy, scrap and ammo. Close the game first.
+= 플레이 중인 SaveSlot 폴더의 SPCheckpoint0.sav입니다. 탄약은 들고 있는 무기만 바꿀 수 있습니다. 열에너지, 고철, 탄약. 먼저 게임을 종료하세요.
+
+inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.
+= Saved Games\TangoGameworks\The Evil Within\base\savegame\<slot>의 inventory.zwei: 녹색 젤, 함정 부품, 소지품과 탄약, 무기 업그레이드 레벨, 스탯 업그레이드입니다.
+
+Game screen: green gel, trap parts, carried items and ammo, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
+= 게임 화면: 녹색 젤, 함정 부품, 소지품과 탄약, 권총, 샷건, 소총, 매그넘, Agony Crossbow의 무기 업그레이드 레벨, inventory.zwei의 능력치 업그레이드(체크섬은 저장할 때 다시 기록됨)
+
+Flame bolts
+= 화염 볼트
+
+Flash bolts
+= 섬광 볼트
+
+Freeze bolts
+= 냉동 볼트
+
+Masters
+= 스승
+
+dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and the bond with each master. Close the game first.
+= Steam\\userdata\\<account>\\323470\\remote의 dbxv.sav. 내 캐릭터와 각 스승과의 유대. 먼저 게임을 종료하세요.
+
+Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
+= 게임 화면: 각 커스텀 캐릭터의 레벨, 경험치, 속성 포인트, 여섯 가지 속성, 각 스승과의 유대

@@ -11,7 +11,7 @@
 //!
 //! Key and hash place from save-decrypters (GPL-3.0); Resident Evil items and the pairs they are
 //! kept in from BhdTool (GPL-3.0); Resident Evil 0 values, in the order the GameCube version has
-//! them, from game-tools-collection (MIT).
+//! them, from game-tools-collection (MIT); their health from apollo-patches (GPL-3.0).
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -202,6 +202,12 @@ const RE0_UNLOCKS: usize = 0x20;
 const RE0_DIFFICULTY: usize = 0x24;
 const RE0_COUNT: usize = 0x28;
 const RE0_TIME: usize = 0x2C;
+/// Rebecca's and Billy's entries among the characters of the story; the difficulty the game was
+/// begun on moves them. An entry begins with the most health they have.
+const RE0_HEALTH: [[usize; 2]; 3] = [[0x1268, 0x137C], [0x10F8, 0x120C], [0x1040, 0x1154]];
+const RE0_MOST_HEALTH: [u32; 2] = [150, 250];
+/// Where an entry keeps the health they have now.
+const RE0_NOW: usize = 0x24;
 /// Six pairs of item and count, the personal item's pair and the slot in hand.
 const RE0_PARTNERS: [(&str, usize); 2] = [("Rebecca", 0x1C79C), ("Billy", 0x1C7D8)];
 #[rustfmt::skip]
@@ -302,6 +308,14 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.info(&["Saves", &save, "Time played"], format!("{}:{:02}:{:02}", s / 3600, s / 60 % 60, s % 60));
             b.info(&["Saves", &save, "Times saved"], u32_at(&p, at + RE0_COUNT)?.saturating_add(1));
             b.named(&["Saves", &save, "Difficulty"], at + RE0_DIFFICULTY, Kind::U32, &["Easy", "Normal", "Hard"]);
+            let whole = |entries: &&[usize; 2]| entries.iter().zip(RE0_MOST_HEALTH).all(|(e, most)| u32_at(&p, at + e) == Some(most));
+            let entries = RE0_HEALTH.iter().find(whole);
+            for ((who, entry), most) in ["Rebecca's health", "Billy's health"].iter().zip(entries.into_iter().flatten()).zip(RE0_MOST_HEALTH) {
+                let now = u32_at(&p, at + entry + RE0_NOW).unwrap_or(0);
+                if (1..=9999).contains(&now) {
+                    b.ranged(&["Saves", &save, who], at + entry + RE0_NOW, Kind::U32, 1, i64::from(most.max(now)));
+                }
+            }
             for (bit, name) in (0..).zip(RE0_REWARDS) {
                 b.tick(&["Rewards", &save, name], at + RE0_UNLOCKS, Kind::U32, bit);
             }
@@ -363,6 +377,9 @@ mod tests {
         put(&mut p, first + RE0_COUNT, 3);
         put(&mut p, first + RE0_DIFFICULTY, 1);
         put(&mut p, first + RE0_UNLOCKS, 0x1F0);
+        for (at, v) in [(0x10F8, 150), (0x111C, 40), (0x120C, 250), (0x1230, 1000)] {
+            put(&mut p, first + at, v);
+        }
         for (i, (id, n)) in [(8, 98), (RE0_SECOND, 1), (0x37, 3), (0x46, 1)].into_iter().enumerate() {
             put(&mut p, first + 0x1C79C + 8 * i, id);
             put(&mut p, first + 0x1C7A0 + 8 * i, n);
@@ -370,11 +387,13 @@ mod tests {
         let d = sealed(p);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view["Saves"], json!({"Save 1": {"Time played": "2:00:00", "Times saved": 4, "Difficulty": "Normal"}}), "save 2 is not used");
+        assert_eq!(doc.view["Saves"], json!({"Save 1": {"Time played": "2:00:00", "Times saved": 4, "Difficulty": "Normal", "Rebecca's health": 40, "Billy's health": 1000}}), "save 2 is not used");
         assert_eq!(doc.view["Items"]["Save 1, Rebecca 1"], json!({"Item": "Grenade Launcher (napalm)", "Count": 98}));
         assert_eq!(doc.view["Items"]["Save 1, Rebecca 4"], json!({"Item": "Facility Key (Water Key)", "Count": 1}));
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 11, "the second half of a launcher is no slot");
         assert_eq!(doc.view["Rewards"]["Save 1"]["Leech Hunter"], false);
+        doc.set("/Saves/Save 1/Rebecca's health", 150.into()).unwrap();
+        assert!(doc.set("/Saves/Save 1/Rebecca's health", 151.into()).is_err());
         doc.set("/Saves/Save 1/Difficulty", "Easy".into()).unwrap();
         doc.set("/Rewards/Save 1/Leech Hunter", true.into()).unwrap();
         doc.set("/Items/Save 1, Rebecca 3/Count", 50.into()).unwrap();
@@ -404,6 +423,7 @@ mod tests {
         let (q, old) = (open(&out).unwrap(), open(&d).unwrap());
         assert_eq!(u32_at(&q, first + RE0_UNLOCKS), Some(0x1F1));
         assert_eq!(u32_at(&q, first + RE0_DIFFICULTY), Some(0));
+        assert_eq!(u32_at(&q, first + 0x111C), Some(150));
         assert_eq!(q[second..first], old[second..first], "the other save stays");
         crate::edit_fuzz::edits_hold("sample", &d, 30);
     }

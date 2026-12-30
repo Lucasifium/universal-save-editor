@@ -3495,9 +3495,6 @@ save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPl
 save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
 = <遊戲安裝資料夾>\saves 中的 save_<time>（每個存檔一個檔案，以存檔名命名）。點數，以及你攜帶的每種物品的數量。請先關閉遊戲。
 
-savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
-= Steam\userdata\<account>\221040\remote 中的 savedata.bin。技能點。請先關閉遊戲。
-
 savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
 = <遊戲安裝資料夾> 中的 savegame.<number>（每個存檔一個檔案，以存檔名命名）。每個陣營的資金。請先關閉遊戲。
 
@@ -15955,11 +15952,8 @@ Wrenches spent
 Yellow orbs
 = 黃色寶珠
 
-dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
-= 來自 Steam\userdata\<account>\631510\remote 的 dmc1.sav：每個已使用存檔位的寶珠和遊戲時間。
-
-inventory.zwei from Documents\\My Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, weapon upgrade levels and stat upgrades.
-= 來自 Documents\My Games\TangoGameworks\The Evil Within\base\savegame\<slot> 的 inventory.zwei：綠色凝膠、陷阱零件、武器升級等級和屬性升級。
+dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.
+= 來自 Steam\userdata\<account>\631510\remote 的 dmc1.sav：每個已使用存檔位的寶珠、難度、任務、生命值、技能、評級和統計。
 
 savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: skill points, experience, level, inventory amounts, the resource store and the safehouse storage.
 = 來自 Documents\Avalanche Studios\GenerationZero\Saves\<account> 的 savegame：技能點、經驗、等級、物品數量、資源倉庫和安全屋倉庫。
@@ -38855,8 +38849,8 @@ Game screen (the original PC release): money and the stored stats of each unlock
 Game screen for .hack//Infection, Mutation, Outbreak and Quarantine: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven; each dhdata file of the save folder is one slot, and its checksum and preview in the system file are written again
 = .hack//Infection、Mutation、Outbreak 和 Quarantine 的遊戲畫面：遊戲時間、已解鎖的伺服器、每位隊伍成員的職業、等級、經驗、金錢、好感度和屬性，以及 Elf's Haven 中的物品；存檔資料夾中的每個 dhdata 檔案是一個存檔位，其總和檢查碼以及系統檔案中的預覽會重新寫入
 
-Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play time for each used slot
-= Devil May Cry 1（dmc1.sav）的遊戲畫面：每個已使用存檔位的紅色、黃色和藍色寶珠以及遊戲時間
+Game screen for Devil May Cry 1 (dmc1.sav): orbs, difficulty, mission, health, skills, ranks and statistics of each used slot
+= Devil May Cry 1（dmc1.sav）的遊戲畫面：每個已使用存檔位的寶珠、難度、任務、生命值、技能、評級和統計
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton 的遊戲畫面：credits、技能點、生物電能量、各身體部位的生命值、彈藥、醫療包及其他物品數量、技能和增強等級（遊戲中未記錄的數值無法設定）。
@@ -39038,9 +39032,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right
 = 遊戲畫面：每位角色的生命值、攻擊、防禦、特殊條和技能槽。加密的存檔會被開啟，並保持其總和檢查碼正確
 
-Game screen: each custom character's level, experience, attribute points and the six attributes
-= 遊戲畫面：每個自定義角色的等級、經驗、屬性點和六項屬性
-
 Game screen: each empire's treasury (BC), research points and ship range, and each colony's stored production, marines and tanks. The save has no checksum
 = 遊戲畫面：每個帝國的國庫（BC）、研究點數和飛船航程，以及每個殖民地的庫存產能、陸戰隊和坦克。該存檔沒有總和檢查碼
 
@@ -39208,9 +39199,6 @@ Game screen: gold, wood, iron, stone, mana crystals and loan
 
 Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out)
 = 遊戲畫面：金幣；每位隊伍成員的等級、經驗、行動點數、生命值、屬性點以及來自 Colours of Lumina 的 Lumina；每件武器的等級；物品數量（不含外觀物品）
-
-Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
-= 遊戲畫面：green gel、陷阱部件、手槍、霰彈槍、步槍、馬格南和 Agony Crossbow 的武器升級等級，以及來自 inventory.zwei 的屬性升級（其總和檢查碼會在儲存時重新寫入）
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = 遊戲畫面：生命值、護甲、各類彈藥（9mm、.357、鹿彈、鈾等）以及每件武器的彈匣，就地修改。遊戲因數值為零而未記錄的專案（無護甲、空彈匣）無法設定。
@@ -47018,11 +47006,8 @@ Toughness
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 請先關閉遊戲。存檔的檢查碼會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
 
-Game screen: your Lucre. The save's sum is written again
-= 遊戲畫面：你的 Lucre。存檔的檢查碼會重新寫入
-
-data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
-= 位於 Documents\Legend of Mana\Steam\<Steam ID> 的 data_000_NNNN.bin（2021 年重製版）。你的 Lucre。存檔的檢查碼會自動重新寫入。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= 位於 Documents\Legend of Mana\Steam\<Steam ID> 的 data_000_NNNN.bin（2021 年重製版）。盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值。存檔的檢查碼會自動重新寫入。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
 
 Lucre
 = Lucre
@@ -58940,12 +58925,6 @@ Bullet Bob's rounds
 Izo's rounds
 = 伊佐的彈藥
 
-slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
-= 遊戲資料夾裡的 slot0.sav 到 slot4.sav。貨幣。請先關閉遊戲。
-
-Game screen: units
-= 遊戲畫面：貨幣
-
 The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
 = 存檔資料夾裡的 !main.nsg 檔案，例如遊戲資料夾中的 SaveGames\SP0。金錢、經驗、生命值、血、人性、力量、敏捷和耐力。請先關閉遊戲。
 
@@ -60990,11 +60969,8 @@ A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the g
 Game screen: essence
 = 遊戲畫面：精華
 
-savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
-= 遊戲資料夾中的 savedata.dat。重製版和 Ultimate HD Edition 使用其他存檔格式。比塞塔、生命值和彈藥。請先關閉遊戲。
-
-Game screen: pesetas, health and ammo
-= 遊戲畫面：比塞塔、生命值和彈藥
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned. Close the game first.
+= 遊戲資料夾中的 savedata.dat。重製版和 Ultimate HD Edition 使用其他存檔格式。比塞塔、生命值、彈藥、財寶，以及每把武器的改造等級。請先關閉遊戲。
 
 Handgun ammo
 = 手槍子彈
@@ -61979,10 +61955,6 @@ Game screen: prestige, units and experience
 
 # Lost Planet 3
 
-SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
-= 你所玩存檔的 SaveSlot 資料夾中的 SPCheckpoint0.sav。可修改隨身武器的彈藥。熱能和彈藥。請先關閉遊戲。
-Game screen: T-Energy and ammo
-= 遊戲畫面：熱能和彈藥
 T-Energy
 = 熱能
 Halberd rifle
@@ -63245,9 +63217,6 @@ Flobberworm mucus
 Game screen: seteks, magic rings and character attributes
 = 遊戲畫面：塞特克、魔法戒指和角色屬性
 
-A playdata file from the savedata folder. Credits. Close the game first.
-= savedata 資料夾中的 playdata 檔案。信用點。請先關閉遊戲。
-
 Game screen: credits
 = 遊戲畫面：信用點
 
@@ -63921,9 +63890,6 @@ WayneTech Chips
 
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = 遊戲畫面：積木幣、韋恩科技晶片和遊戲時間；加密會自動處理，其餘內容都在樹狀檢視中。
-
-Game screen: money, weapons and ammunition, hidden packages and the main statistics
-= 遊戲畫面：金錢、武器和彈藥、隱藏包裹以及主要統計
 
 Game screen: money, the clock, hidden packages, mission rewards and the main statistics
 = 遊戲畫面：金錢、時鐘、隱藏包裹、任務獎勵以及主要統計
@@ -66578,9 +66544,6 @@ Game screen: crypto, reputation level and reputation points
 Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
 = 遊戲畫面：每位英雄的等級、經驗值、技能點和屬性，你的調度員等級以及駭客小遊戲生命數
 
-Game screen: gold, glory, soul and seven attributes
-= 遊戲畫面：金幣、榮耀、靈魂和七項屬性
-
 Game screen: gold, witch coins, experience, skill points and materials
 = 遊戲畫面：金幣、女巫硬幣、經驗值、技能點和材料
 
@@ -66796,9 +66759,6 @@ SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, 
 
 SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
 = %USERPROFILE%\\Saved Games\\ELEX\\SaveGames 中的 SaveData_<number>.save。可編輯埃雷克西特、經驗值、未用點數、冷酷值和五項屬性，不含賈克斯所穿裝備的加成。請先關閉遊戲。
-
-SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
-= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames 中的 SaveData_<number>.save。可編輯金幣、榮耀、靈魂和屬性，不含主角所穿裝備的加成。請先關閉遊戲。
 
 SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
 = %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames 中的 SaveSlot<number>.sav。可編輯每位英雄的等級、經驗值、技能點和屬性，你的調度員等級以及駭客小遊戲生命數，均取自包含這些資料的最新場景。請先關閉遊戲。
@@ -67052,8 +67012,8 @@ Closet Key
 Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
 = 遊戲畫面：亞特魯的金幣、HP 和最大 HP；存檔的兩層加密和總和檢查碼會自動處理
 
-Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
-= 遊戲畫面：檔案中每個存檔的難度、已解鎖的獎勵，以及瑞貝卡和比利攜帶的物品；加密和總和檢查碼會自動處理
+Game screen: difficulty, health, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= 遊戲畫面：檔案中每個存檔的難度、生命值、已解鎖的獎勵，以及瑞貝卡和比利攜帶的物品；加密和總和檢查碼會自動處理
 
 Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
 = 遊戲畫面：業力代幣和山羊可以擁有的所有裝備；存檔的加密會自動處理
@@ -67106,8 +67066,14 @@ This save can take new entries here, but not lose any.
 biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
 = Steam\\userdata\\<account>\\304240\\remote 中的 biodata.bin（加密和總和檢查碼會自動處理）。檔案中每個存檔攜帶或存放在物品箱中的彈藥、草藥、噴霧、墨帶和防身道具。
 
-data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
-= Steam\\userdata\\<account>\\339340\\remote 中的 data0.bin（加密和總和檢查碼會自動處理）。檔案中每個存檔的難度、獎勵，以及瑞貝卡和比利攜帶的物品。
+Rebecca's health
+= 瑞貝卡的生命值
+
+Billy's health
+= 比利的生命值
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remote 中的 data0.bin（加密和總和檢查碼會自動處理）。檔案中每個存檔的難度、瑞貝卡和比利的生命值、獎勵，以及瑞貝卡和比利攜帶的物品。
 
 # How to Fish
 <name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
@@ -70765,8 +70731,8 @@ Game screen: money, yuanbao, food, vegetables and meat
 the game's Flash save folder
 = 遊戲的 Flash 存檔資料夾
 
-Game screen: money, praise, items and treasures of every save slot
-= 遊戲介面：每個存檔欄位的金錢、幸玉、道具和寶物
+Game screen: money, praise, health, food, ink, items and treasures of every save slot
+= 遊戲介面：每個存檔欄位的金錢、幸玉、生命值、食物、墨水、道具和寶物
 
 Game screen: money, sponsor standing and park objects
 = 遊戲介面：金錢、贊助商評級和場地道具
@@ -72880,11 +72846,11 @@ Game screen: money, experience and items
 fs<slot>.sav. Money, experience and items. Close the game first.
 = fs<slot>.sav。金錢、經驗值和物品。請先關閉遊戲。
 
-Game screen: the metals of each save slot
-= 遊戲畫面：每個存檔位的金屬
+Game screen: the metals of each save slot, and the chips of X, Zero and Axl
+= 遊戲畫面：每個存檔位的金屬，以及X、ZERO和AXL的晶片
 
-gamedata.wss. The metals of each save slot. Close the game first.
-= gamedata.wss。每個存檔位的金屬。請先關閉遊戲。
+gamedata.wss. The metals and the chips of each save slot. Close the game first.
+= gamedata.wss。每個存檔位的金屬和晶片。請先關閉遊戲。
 
 Game screen: money, and the party's HP and MP
 = 遊戲畫面：金錢、隊伍的 HP 和 MP
@@ -76643,9 +76609,6 @@ Game screen: money, every character's level and stats, skills, items
 Game screen: money, health and items
 = 遊戲畫面：金錢、生命值和物品
 
-Game screen: every officer's stats and weapon experience
-= 遊戲畫面：每名武將的屬性和武器經驗
-
 Game screen: money, aircraft and special weapons
 = 遊戲畫面：金錢、飛機和特殊武器
 
@@ -76705,9 +76668,6 @@ Game screen: points, films, healing items and which files you have found
 
 Game screen: fight money
 = 遊戲畫面：格鬥獎金
-
-Game screen: healing items and ammo
-= 遊戲畫面：恢復道具和彈藥
 
 Socks to trade in
 = 可交換的襪子
@@ -78055,14 +78015,8 @@ Fiona
 storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
 = Steam\userdata\<account>\234670\remote 中的 storm3.s 或 storm3trilogy.S。你的兩。請先關閉遊戲。
 
-stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
-= Steam\userdata\<account>\272510\remote 中的 stormr.s。你的兩和獎牌。請先關閉遊戲。
-
 Game screen: Ryo
 = 遊戲畫面：兩
-
-Game screen: Ryo and medals
-= 遊戲畫面：兩和獎牌
 
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = 遊戲畫面：JC Denton 的點數、技能點和生物電能
@@ -79965,8 +79919,8 @@ Game screen: options and extras
 A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：選項、附加內容。
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
-= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢。
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, health items and ammunition.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢、治療物品、彈藥。
 
 Game screen: health and armor, flashlight, ammo
 = 遊戲畫面：生命值和護甲、手電筒、彈藥
@@ -80064,6 +80018,9 @@ Slot 3: Episode III
 A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
 = GameCube 存檔（.gci）。可以修改：Studs、已完成的章節、迷你套件、金磚、紅磚。
 
+savegame.bin from the game folder. You can change studs, finished chapters, minikits, gold bricks, and red bricks. Close the game first.
+= 遊戲資料夾中的 savegame.bin。可以修改：Studs、已完成的章節、迷你套件、金磚、紅磚。請先關閉遊戲。
+
 Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
 = 遊戲畫面：Studs、已完成的章節、迷你套件、金磚、紅磚
 
@@ -80159,9 +80116,6 @@ Upgrade 5
 
 shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 = shared_card_1.mcd、<save>.mcs（每個儲存卡槽一個存檔）、<game>.gci
-
-A GameCube save (.gci). You can change units.
-= GameCube 存檔（.gci）。可以修改：貨幣。
 
 Game screen: coins and lives
 = 遊戲畫面：硬幣和生命數
@@ -83047,12 +83001,6 @@ Ancient Souls
 
 PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
 = PKSave_PlayerCore_N.sav。你的金幣和遠古靈魂。存檔的雜湊會重新寫入。請先關閉遊戲。
-
-Game screen: cash (in cents)
-= 遊戲畫面：現金（以美分計）
-
-srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
-= Steam remote 資料夾中的 srgsave_NN.srgs_pc。你的現金，以美分儲存。請先關閉遊戲。
 
 Game screen: gold, fluxite, artifacts, energy, tickets and creatures
 = 遊戲畫面：金幣、通量石、神器、能量、門票和生物
@@ -85942,3 +85890,108 @@ Hard, special mode
 
 Universe
 = 宇宙
+
+The SAVE file of the PC game, or a PlayStation 2 save.
+= PC版的SAVE檔案，或PlayStation 2存檔。
+
+save.dat from Steam, or the save file of the Switch version.
+= Steam版的save.dat，或Switch版的存檔檔案。
+
+A sh2pcsave file from the game's data\\save folder, or the save of the Xbox version. Maria's revolver is listed with the other weapons.
+= 遊戲data\\save資料夾中的sh2pcsave檔案，或Xbox版的存檔。瑪麗亞的左輪手槍與其他武器列在一起。
+
+Game screen: units, items and hovercraft parts
+= 遊戲畫面：貨幣、物品和氣墊船零件
+
+A GameCube save (.gci). You can change units, what Jade carries and the parts of the hovercraft.
+= GameCube 存檔（.gci）。可以修改：貨幣、玉兒攜帶的物品和氣墊船零件。
+
+slot0.sav to slot4.sav, in the game folder, or a PlayStation 2 save. Units, what Jade carries and the parts of the hovercraft. Close the game first.
+= 遊戲資料夾裡的 slot0.sav 到 slot4.sav，或 PlayStation 2 存檔。貨幣、玉兒攜帶的物品和氣墊船零件。請先關閉遊戲。
+
+Game screen: every officer's stats and points, weapon experience, items
+= 遊戲畫面：每名武將的能力和點數、武器經驗、物品
+
+Game screen: money, health, armor, weapons and ammunition, hidden packages and the main statistics
+= 遊戲畫面：金錢、生命值、護甲、武器和彈藥、隱藏包裹以及主要統計
+
+Burst shot
+= 連射
+
+Charge shot
+= 蓄力射擊
+
+Game screen: credits and weapon upgrades
+= 遊戲畫面：信用點和武器強化
+
+Lucky tickets
+= 幸運券
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence, health, magic and healing items. Close the game first.
+= 文件\KoeiTecmo 中遊戲資料夾裡的 .DAT 檔案。精華、生命值、魔法和恢復道具。請先關閉遊戲。
+
+Game screen: essence, health, magic and healing items
+= 遊戲畫面：精華、生命值、魔法和恢復道具
+
+A playdata file from the savedata folder. Credits and weapon upgrades. Close the game first.
+= savedata 資料夾中的 playdata 檔案。信用點和武器強化。請先關閉遊戲。
+
+Game screen: cash (in cents) and data clusters
+= 遊戲畫面：現金（以美分計）、資料叢集
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents, and data clusters. Close the game first.
+= Steam remote 資料夾中的 srgsave_NN.srgs_pc。你的現金，以美分儲存，以及資料叢集。請先關閉遊戲。
+
+Game screen: Ryo, medals and tickets
+= 遊戲畫面：兩、獎牌和券
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo, medals and tickets. Close the game first.
+= Steam\userdata\<account>\272510\remote 中的 stormr.s。你的兩、獎牌和券。請先關閉遊戲。
+
+Small herbs
+= 小草藥
+
+Grains of spiritual life
+= 靈命之粒
+
+Game screen: skill points and skills
+= 遊戲畫面：技能點和技能
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points and skills. Close the game first.
+= Steam\userdata\<account>\221040\remote 中的 savedata.bin。技能點和技能。請先關閉遊戲。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames 中的 SaveData_<number>.save。可編輯生命值、金幣、榮耀、靈魂和屬性，不含主角所穿裝備的加成。請先關閉遊戲。
+
+Game screen: health, gold, glory, soul and eight attributes
+= 遊戲畫面：生命值、金幣、榮耀、靈魂和八項屬性
+
+Game screen: T-Energy, scrap and ammo
+= 遊戲畫面：熱能、廢料和彈藥
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy, scrap and ammo. Close the game first.
+= 你所玩存檔的 SaveSlot 資料夾中的 SPCheckpoint0.sav。可修改隨身武器的彈藥。熱能、廢料和彈藥。請先關閉遊戲。
+
+inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.
+= 來自 Saved Games\TangoGameworks\The Evil Within\base\savegame\<slot> 的 inventory.zwei：綠色凝膠、陷阱零件、攜帶的物品和彈藥、武器升級等級和屬性升級。
+
+Game screen: green gel, trap parts, carried items and ammo, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
+= 遊戲畫面：green gel、陷阱部件、攜帶的物品和彈藥、手槍、霰彈槍、步槍、馬格南和 Agony Crossbow 的武器升級等級，以及來自 inventory.zwei 的屬性升級（其總和檢查碼會在儲存時重新寫入）
+
+Flame bolts
+= 火焰弩箭
+
+Flash bolts
+= 閃光弩箭
+
+Freeze bolts
+= 冰凍弩箭
+
+Masters
+= 師父
+
+dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and the bond with each master. Close the game first.
+= Steam\\userdata\\<account>\\323470\\remote 中的 dbxv.sav。你的角色以及與每位師父的羈絆。請先關閉遊戲。
+
+Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
+= 遊戲畫面：每個自定義角色的等級、經驗、屬性點和六項屬性，以及與每位師父的羈絆

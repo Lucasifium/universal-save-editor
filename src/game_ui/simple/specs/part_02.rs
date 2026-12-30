@@ -1068,7 +1068,7 @@ pub(super) const YAKUZA3: Spec = Spec {
     tiles: &[("Money", "/Kiryu/Money"), ("Club money", "/Kiryu/Club money"), ("Experience in hand", "/Kiryu/Experience in hand")],
     sections: &[Section {
         title: "Kiryu",
-        rows: &[("Money", "/Kiryu/Money"), ("Club money", "/Kiryu/Club money"), ("Total experience", "/Kiryu/Total experience"), ("Experience in hand", "/Kiryu/Experience in hand")],
+        rows: &[("Money", "/Kiryu/Money"), ("Club money", "/Kiryu/Club money"), ("Casino chips", "/Kiryu/Casino chips"), ("Wooden tags", "/Kiryu/Wooden tags"), ("Total experience", "/Kiryu/Total experience"), ("Experience in hand", "/Kiryu/Experience in hand")],
     }],
     lists: &[],
     tables: &[],

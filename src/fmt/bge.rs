@@ -1,6 +1,7 @@
 //! Saves of Beyond Good & Evil (2003) on PC, slot0.sav to slot4.sav. A record of 15,992 bytes
 //! comes first, then every photo Jade has taken as a JPEG picture. The end of the record says
 //! where each picture ends, so the last one gives the length of the file. There is no checksum.
+//! On PlayStation 2 the record is the same and the file always has the same length.
 //!
 //! The GameCube game keeps its slots in one .gci, 0x23A00 bytes apart, each with the same record
 //! (big-endian) and room for the photos behind it.
@@ -17,6 +18,19 @@ const RECORD: usize = 0x3e78;
 const PLAYED: usize = 0xd4c;
 const UNITS: usize = 0x380c;
 const LAST_PHOTO: usize = 0x3e70;
+/// The file of a PlayStation 2 save, with room for the photos.
+const PS2_LEN: usize = 0x64000;
+/// How many of each thing Jade holds, a u32 each. The order is that of the PlayStation 3 edition.
+const ITEMS: [(&str, usize, i64); 8] = [
+    ("K-bups", 0xa88, 99),
+    ("Starkos", 0xaa4, 99),
+    ("PA-1", 0xa9c, 99),
+    ("Pearls", 0xae0, 88),
+    ("Hovercraft: Meca-Impulser", 0xbf4, 99),
+    ("Hovercraft: P-O-D", 0xbf8, 99),
+    ("Hovercraft: Set of pods", 0xbfc, 99),
+    ("Hovercraft: Boost", 0xc50, 99),
+];
 /// Numbers that are the same in every save.
 const FIXED: [(usize, u32); 6] = [(4, 12), (8, 8), (0x31c, 12), (0x350, 12), (0x390, 12), (0x3e4, 12)];
 
@@ -41,6 +55,9 @@ fn parse_gamecube(d: &[u8], slots: &[(usize, usize)]) -> Result<TreeDoc, String>
     for (i, at) in slots {
         let slot = format!("Slot {i}");
         b.ranged(&[&slot, tx("Units")], at + UNITS, Kind::I32, 0, 999_999);
+        for (name, off, most) in ITEMS {
+            b.ranged(&[&slot, "Items", name], at + off, Kind::U32, 0, most);
+        }
         let seconds = f32::from_bits(be32(d, at + PLAYED));
         if (0.0..36_000_000.0).contains(&seconds) {
             b.info(&[&slot, tx("Hours played")], (f64::from(seconds) / 360.0).round() / 10.0);
@@ -50,7 +67,8 @@ fn parse_gamecube(d: &[u8], slots: &[(usize, usize)]) -> Result<TreeDoc, String>
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    !gamecube_slots(d).is_empty() || d.len() >= RECORD && FIXED.iter().all(|(at, v)| u32_at(d, *at) == Some(*v)) && u32_at(d, LAST_PHOTO).map(|n| n as usize) == Some(d.len() - RECORD)
+    let photos = |n: u32| if d.len() == PS2_LEN { n as usize <= PS2_LEN - RECORD } else { n as usize == d.len() - RECORD };
+    !gamecube_slots(d).is_empty() || d.len() >= RECORD && FIXED.iter().all(|(at, v)| u32_at(d, *at) == Some(*v)) && u32_at(d, LAST_PHOTO).is_some_and(photos)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -63,6 +81,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Player", tx("Units")], UNITS, Kind::I32, 0, 999_999);
+    for (name, at, most) in ITEMS {
+        b.ranged(&["Items", name], at, Kind::U32, 0, most);
+    }
     let played = u32_at(d, PLAYED).map(f32::from_bits).filter(|s| (0.0..36_000_000.0).contains(s));
     if let Some(seconds) = played {
         b.info(&["Player", tx("Hours played")], (f64::from(seconds) / 360.0).round() / 10.0);
@@ -91,7 +112,10 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Player"], serde_json::json!({ "Units": 3400, "Hours played": 1.3 }));
         doc.set("/Player/Units", 50_000.into()).unwrap();
+        doc.set("/Items/Pearls", 88.into()).unwrap();
+        assert!(doc.set("/Items/Pearls", 89.into()).is_err());
         let mut want = d;
+        want[0xae0] = 88;
         want[UNITS..UNITS + 4].copy_from_slice(&50_000u32.to_le_bytes());
         assert_eq!(doc.to_bytes().unwrap(), want);
     }
@@ -100,6 +124,15 @@ mod tests {
     fn a_save_with_a_photo_cut_short_is_left_alone() {
         let d = sample();
         assert!(!looks(&d[..d.len() - 1]) && !looks(&d[..RECORD]) && !looks(&[]));
+    }
+
+    #[test]
+    fn a_playstation_2_save_has_a_fixed_length() {
+        let mut d = sample();
+        d.resize(PS2_LEN, 0);
+        assert!(looks(&d));
+        d[LAST_PHOTO..LAST_PHOTO + 4].copy_from_slice(&(PS2_LEN as u32).to_le_bytes());
+        assert!(!looks(&d));
     }
 
     fn gamecube_sample() -> Vec<u8> {
@@ -119,7 +152,7 @@ mod tests {
         let d = gamecube_sample();
         let mut doc = crate::fmt::parse_binary(&d).unwrap();
         assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (KIND_GC, d.clone()));
-        assert_eq!(doc.view["Slot 2"], serde_json::json!({ "Units": 3400, "Hours played": 1.3 }));
+        assert_eq!((&doc.view["Slot 2"]["Units"], &doc.view["Slot 2"]["Hours played"], &doc.view["Slot 2"]["Items"]["PA-1"]), (&3400.into(), &1.3.into(), &0.into()));
         assert!(doc.view.get("Slot 3").is_none());
         doc.set("/Slot 2/Units", 50_000.into()).unwrap();
         let out = doc.to_bytes().unwrap();

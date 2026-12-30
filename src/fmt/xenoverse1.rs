@@ -11,6 +11,11 @@ const SIZE: usize = 210_816;
 const CAC: usize = 199_404;
 const CAC_SIZE: usize = 880;
 
+/// The bond with each master and whether there is one yet, 4 bytes each. The PlayStation 3 cheat codes in
+/// apollo-patches have them 0x18 bytes later, as the characters are.
+const BONDS: usize = 0x32684;
+const MASTERS: [&str; 12] = ["Goku", "Piccolo", "Krillin", "Vegeta", "Gohan and Videl", "Ginyu", "Frieza", "Android 18", "Cell", "Mr. Satan", "Gotenks", "Beerus"];
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE && d.starts_with(b"#SAV")
 }
@@ -36,6 +41,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Characters", &slot, s], at + 152 + 4 * k, Kind::I32, 0, 100);
         }
     }
+    for (name, at) in MASTERS.iter().zip((BONDS..).step_by(8)) {
+        if d[at + 4..at + 8] == [1, 0, 0, 0] {
+            b.ranged(&["Masters", name, "Bond"], at, Kind::I32, 0, 1_000);
+        }
+    }
     if b.is_empty() {
         return Err("no custom character".into());
     }
@@ -52,7 +62,9 @@ mod tests {
         d[..4].copy_from_slice(b"#SAV");
         d[CAC + 36..CAC + 40].copy_from_slice(b"Goku");
         d[CAC + 140..CAC + 144].copy_from_slice(&50i32.to_le_bytes());
+        d[BONDS + 8..BONDS + 16].copy_from_slice(&[44, 1, 0, 0, 1, 0, 0, 0]);
         let mut t = parse(&d).unwrap();
+        assert_eq!(t.view["Masters"], serde_json::json!({"Piccolo": {"Bond": 300}}));
         t.set("/Characters/Slot 1 - Goku/Level", serde_json::json!(99)).unwrap();
         let out = t.to_bytes().unwrap();
         assert_eq!(i32::from_le_bytes(out[CAC + 140..CAC + 144].try_into().unwrap()), 99);

@@ -43,6 +43,7 @@ pub fn parse_gat(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Cash (in cents)"], GAT_CASH, Kind::U32, 0, GAT_MOST);
+    b.ranged(&["Player", "Data clusters"], GAT_CASH + 4, Kind::U32, 0, 999_999);
     Ok(b.finish(GAT_KIND, Checksum::Custom(|d| {
         let c = super::crc32_raw(0, &d[4..]);
         d[..4].copy_from_slice(&c.to_le_bytes());

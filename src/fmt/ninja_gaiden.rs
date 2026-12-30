@@ -21,6 +21,18 @@ const AREA: usize = 0x3820c;
 const HEROES: [(&str, usize, usize); 2] = [("Ryu", 0x3882c, 0x384cc), ("Rachel", 0x39c7c, 0x3991c)];
 const MOST_FIRST: i64 = 999_999_999;
 
+/// The four characters of the second game, one record after another; every place counts from Ryu's.
+const PARTY: [&str; 4] = ["Ryu", "Rachel", "Ayane", "Momiji"];
+const RECORD: usize = 0x2c0;
+/// Four copies of the health, and two of the magic.
+const HEALTH: usize = 0x1454;
+const MAGIC: usize = 0x1478;
+/// What a character carries, 4 bytes each: a u16 for the item, the count, and whether it's worn.
+const BAG: std::ops::Range<usize> = 0x14a4..0x1580;
+const HEALING: [(u16, &str); 3] = [(8, "Small herbs"), (9, "Grains of spiritual life"), (78, "Mushrooms")];
+/// The most that can be carried of each, as the game's guides give it.
+const MOST_HEALING: i64 = 3;
+
 const ESSENCE: usize = 0x14a0;
 const KARMA: usize = 0x1efc;
 const MOST_SECOND: i64 = 999_999;
@@ -75,6 +87,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.ranged(&["Player", tx("Essence")], ESSENCE, Kind::I32, 0, MOST_SECOND);
     b.info(&["Player", tx("Karma")], i32_at(d, KARMA).unwrap_or(0));
+    for (i, name) in PARTY.into_iter().enumerate() {
+        let r = i * RECORD;
+        let same = |at: usize, n: usize| d[r + at..][..2 * n].chunks(2).all(|c| c == &d[r + at..][..2]);
+        // A character who hasn't been played yet has a record of zeros.
+        if !same(HEALTH, 4) || !same(MAGIC, 2) || d[r + HEALTH..][..2] == [0, 0] {
+            continue;
+        }
+        // Nothing says how high these go, so they are only shown.
+        b.shown(&["Characters", name, "Health"], r + HEALTH, Kind::U16);
+        b.shown(&["Characters", name, "Magic"], r + MAGIC, Kind::U16);
+        for at in (r + BAG.start..r + BAG.end).step_by(4) {
+            let id = u16::from_le_bytes([d[at], d[at + 1]]);
+            if let Some((_, item)) = HEALING.iter().find(|h| h.0 == id && d[at + 2] > 0) {
+                b.ranged(&["Characters", name, item], at + 2, Kind::U8, 1, MOST_HEALING);
+            }
+        }
+    }
     Ok(b.finish(SECOND, Checksum::None))
 }
 

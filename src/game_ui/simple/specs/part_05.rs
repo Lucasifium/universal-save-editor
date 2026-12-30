@@ -129,7 +129,7 @@ pub(super) const EVIL_WITHIN: Spec = Spec {
     accent: (150, 40, 40),
     kind: Some(crate::fmt::evil_within::KIND),
     markers: &[],
-    subtitle: "inventory.zwei from Documents\\My Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, weapon upgrade levels and stat upgrades.",
+    subtitle: "inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.",
     tiles: &[("Green gel", "/Resources/Green gel"), ("Trap parts", "/Resources/Trap parts")],
     sections: &[
         Section { title: "Resources", rows: &[("Green gel", "/Resources/Green gel"), ("Trap parts", "/Resources/Trap parts")] },
@@ -143,7 +143,7 @@ pub(super) const EVIL_WITHIN: Spec = Spec {
             ],
         },
     ],
-    lists: &[],
+    lists: &[List { title: tx("Carried items"), path: "/Carried", shape: Shape::Map, names: &[], max: None }],
     tables: &[Table {
         title: "Weapon upgrade levels",
         path: "/Weapon upgrades",

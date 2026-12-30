@@ -13,10 +13,12 @@ const VERSION: u32 = 14;
 const PLAYER: &[u8] = b"LostPlanetGameContent.LPPlayerPawnContent\0";
 const WEAPON: &[u8] = b"LostPlanetGameContent.LPWeapon";
 const AMMO: &[u8] = b"LPTuneDataAmmo";
-/// The T-Energy, another number and nineteen bytes that are 0.
+/// The T-Energy, the scrap and nineteen bytes that are 0.
 const BEFORE_LIST: usize = 27;
 /// The most the game lets you hold; it is written next to the T-Energy in the player's pockets.
 const MOST_ENERGY: i64 = 1_000_000;
+/// What the cheat codes of the PlayStation 3 version set.
+const MOST_SCRAP: i64 = 9_999_999;
 const MOST_AMMO: i64 = 999;
 
 const NAMES: &[(&[u8], &str)] = &[
@@ -113,6 +115,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let save = walk(d).ok_or("Not a complete Lost Planet 3 checkpoint.")?;
     let mut b = Builder::new(d);
     b.ranged(&["Player", "T-Energy"], save.energy, Kind::F32, 0, MOST_ENERGY);
+    b.ranged(&["Player", "Scrap"], save.energy + 4, Kind::F32, 0, MOST_SCRAP);
     for (kind, at) in save.weapons {
         let kind = kind.strip_suffix(b"_Default").unwrap_or(kind);
         if let Some((_, name)) = NAMES.iter().find(|n| n.0 == kind) {

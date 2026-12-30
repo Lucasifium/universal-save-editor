@@ -2,6 +2,40 @@
 
 ## Unreleased
 
+### PC and console versions of the same game
+
+- Resident Evil 4 (2007): how far each weapon is tuned and the treasures you carry, in all 20 slots.
+- Resident Evil 0 HD Remaster: Rebecca's and Billy's health.
+- Devil May Cry HD Collection: Devil May Cry 1 has the difficulty, mission, health, skills, ranks, secret missions and statistics of each slot.
+- Legend of Mana: the level, experience, HP and stats of the hero, the companion and the pet.
+- Mega Man X8: the chips of X, Zero and Axl.
+- LEGO Star Wars II: finished chapters, minikits, gold bricks and red bricks.
+- LEGO Star Wars: The Video Game: the minikits of each chapter can be edited.
+- Okami HD: health, food, ink and the Fog Pot. Okami for the PlayStation 2 has the Peace Bell and the Traveler's Charm.
+- Tomb Raider: The Angel of Darkness for the PlayStation 2: health items and ammunition.
+- Binary Domain: the weapon upgrades of the whole squad.
+- Ninja Gaiden Sigma 2: health, magic and healing items of Ryu, Rachel, Ayane and Momiji.
+- Yakuza 3 Remastered: casino chips and wooden tags.
+- Saints Row: Gat Out of Hell: data clusters.
+- Naruto Shippuden: Ultimate Ninja Storm Revolution: tickets and lucky tickets.
+- Resident Evil 6: which skills you own.
+- The Evil Within: syringes, matches, grenades, ammo and bolts, up to what Sebastian can carry.
+- Risen 3: health and dexterity.
+- Lost Planet 3: scrap.
+- Dragon Ball Xenoverse: a screen for the characters and the bond with each master.
+- New: Silent Hill 2 (2001) for PC and Xbox (health, healing items and ammo). The PlayStation 2 screen has the health too.
+- New: Onimusha: Warlords (2019) for PC and Switch (enhancement points and items).
+- New: Onimusha 3: Demon Siege for PC (souls, items and arrows).
+- Fixed: a second checksum in Onimusha: Warlords saves for the PlayStation 2 is now updated.
+- Grand Theft Auto: Vice City for the PlayStation 2: health and armor.
+- Beyond Good & Evil: K-bups, Starkos, PA-1s, pearls and the parts of the hovercraft, on PC and GameCube. PlayStation 2 saves open too.
+- Dynasty Warriors 4 for the PlayStation 2: who can be played, and the level of every item.
+- Fixed: Dynasty Warriors 4 for the PlayStation 2 showed the stats and weapon experience of one officer under the name of another.
+- Fixed: Bayonetta showed the counts of five items (Magic Flute, Arcade Bullet, Red Hot Shot, Broken Heart and Broken Pearl) under the wrong names.
+- Fixed: LEGO Star Wars II showed and wrote the wrong number of studs.
+
+### Fixes
+
 - Fixed: saves of other Ubisoft Connect games were listed as Avatar: Frontiers of Pandora. Far Cry 3, 5, 6, New Dawn and Primal, and Assassin's Creed Valhalla, Mirage and Shadows are listed by name now, and saves of any other Ubisoft game have an entry of their own.
 - Limits checked on the screens added in 1.2.0. A value can go as high as the game, a published source or a real save shows; where nothing says how high it goes, it is shown and left alone.
 - CyberMage: Darklight Awakening: ammunition can be changed, up to the most the save itself allows.

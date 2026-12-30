@@ -1,3 +1,4 @@
+General>Health (%)|18|f32|1..100
 Items>Health drinks|0|u16|0..999
 Items>First aid kits|2|u16|0..999
 Items>Ampoules|4|u16|0..999

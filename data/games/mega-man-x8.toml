@@ -3,7 +3,7 @@ tab = "Slots"
 accent = [50, 110, 200]
 kind = "Mega Man X8 save"
 markers = ["/Slots"]
-subtitle = '''gamedata.wss. The metals of each save slot. Close the game first.'''
+subtitle = '''gamedata.wss. The metals and the chips of each save slot. Close the game first.'''
 tiles = []
 
 [[tables]]
@@ -14,3 +14,93 @@ cols = [
     ["Play time", "/Play time"],
     ["Saved on", "/Saved on"],
 ]
+
+[[tables]]
+title = "Slot 1: X's chips"
+path = "/Slot 1/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 1: Zero's chips"
+path = "/Slot 1/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 1: Axl's chips"
+path = "/Slot 1/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: X's chips"
+path = "/Slot 2/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: Zero's chips"
+path = "/Slot 2/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: Axl's chips"
+path = "/Slot 2/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: X's chips"
+path = "/Slot 3/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: Zero's chips"
+path = "/Slot 3/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: Axl's chips"
+path = "/Slot 3/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: X's chips"
+path = "/Slot 4/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: Zero's chips"
+path = "/Slot 4/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: Axl's chips"
+path = "/Slot 4/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 5: X's chips"
+path = "/Slot 5/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 5: Zero's chips"
+path = "/Slot 5/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 5: Axl's chips"
+path = "/Slot 5/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]

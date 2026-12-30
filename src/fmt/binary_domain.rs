@@ -14,6 +14,21 @@ const END: usize = 16;
 const ACT: usize = 24;
 const CREDITS: usize = 0x93c;
 const SECONDS: usize = 0x9bc;
+/// The weapon upgrades of the seven characters, a byte each, 16 bytes a character.
+const UPGRADES: usize = 0xc04;
+const UPGRADE: usize = 16;
+/// The highest level of the magazine size, power, range, accuracy and fire rate, and for Dan also of the
+/// burst and charge shots. The PlayStation 3 saves have the same bytes at the same places.
+const LEVELS: [&str; 7] = ["Magazine size", "Power", "Range", "Accuracy", "Fire rate", "Burst shot", "Charge shot"];
+const HEROES: [(&str, &[i64]); 7] = [
+    ("Dan", &[5, 7, 5, 5, 5, 4, 5]),
+    ("Big Bo", &[5, 5, 3, 3, 3]),
+    ("Charlie", &[5, 3, 3, 3, 5]),
+    ("Rachael", &[5, 5, 3, 3, 3]),
+    ("Faye", &[3, 5, 3, 5, 3]),
+    ("Cain", &[5, 5, 3, 3, 3]),
+    ("Shindo", &[5, 5, 3, 3, 3]),
+];
 /// Five digits, in steps of ten.
 const MOST: i64 = 99_990;
 
@@ -25,7 +40,7 @@ fn sum(d: &[u8]) -> Option<u32> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(MAGIC) && d.len() > SECONDS + 4 && u32_at(d, END).is_some_and(|n| n as usize > SECONDS + 4) && sum(d) == u32_at(d, SUM)
+    d.starts_with(MAGIC) && d.len() > UPGRADES + 7 * UPGRADE && u32_at(d, END).is_some_and(|n| n as usize > UPGRADES + 7 * UPGRADE) && sum(d) == u32_at(d, SUM)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -39,6 +54,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Dan", tx("Minutes played")], u32_at(d, SECONDS).unwrap_or(0) / 60);
     b.ranged(&["Dan", "Credits"], CREDITS, Kind::I32, 0, MOST);
+    for (i, (name, most)) in HEROES.iter().enumerate() {
+        for (k, most) in most.iter().enumerate() {
+            b.ranged(&["Weapon upgrades", name, LEVELS[k]], UPGRADES + i * UPGRADE + k, Kind::U8, 0, *most);
+        }
+    }
     Ok(b.finish(
         KIND,
         Checksum::Custom(|d| {
@@ -74,8 +94,11 @@ mod tests {
         assert_eq!((doc.view.pointer("/Dan/Chapter").unwrap(), doc.view.pointer("/Dan/Minutes played").unwrap()), (&6.into(), &142.into()));
         assert!(doc.set("/Dan/Credits", 99_991.into()).is_err());
         doc.set("/Dan/Credits", 99_990.into()).unwrap();
+        doc.set("/Weapon upgrades/Faye/Accuracy", 5.into()).unwrap();
+        assert!(doc.set("/Weapon upgrades/Cain/Accuracy", 5.into()).is_err());
         let new = doc.to_bytes().unwrap();
         assert!(looks(&new));
+        assert_eq!(new[0xc47], 5);
         assert_eq!(parse(&new).unwrap().view.pointer("/Dan/Credits").unwrap(), 99_990);
     }
 

@@ -30,7 +30,7 @@ cols = [["Level", ""]]
 title = "Officers"
 path = "/Officers"
 name = []
-cols = [["Life", "/Life"], ["Musou", "/Musou"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Points", "/Points"]]
+cols = [["Playable", "/Playable"], ["Life", "/Life"], ["Musou", "/Musou"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Points", "/Points"]]
 
 [[tables]]
 title = "Weapons"

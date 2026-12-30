@@ -3495,9 +3495,6 @@ save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPl
 save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
 = <oyun klasörü>\saves içindeki save_<time> (her kayıt için, onun adını taşıyan bir dosya). Kredi ve taşıdığın her eşyadan kaç tane olduğu. Önce oyunu kapat.
 
-savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
-= Steam\userdata\<account>\221040\remote içindeki savedata.bin. Yetenek puanları. Önce oyunu kapat.
-
 savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
 = <oyun klasörü> içindeki savegame.<number> (her kayıt için, onun adını taşıyan bir dosya). Her tarafın kredisi. Önce oyunu kapat.
 
@@ -15955,11 +15952,8 @@ Wrenches spent
 Yellow orbs
 = Sarı küreler
 
-dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
-= Steam\userdata\<account>\631510\remote içindeki dmc1.sav: kullanılan her slotun küreleri ve oynama süresi.
-
-inventory.zwei from Documents\\My Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, weapon upgrade levels and stat upgrades.
-= Documents\My Games\TangoGameworks\The Evil Within\base\savegame\<slot> içindeki inventory.zwei: yeşil jel, tuzak parçaları, silah yükseltme seviyeleri ve istatistik yükseltmeleri.
+dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.
+= Steam\userdata\<account>\631510\remote içindeki dmc1.sav: kullanılan her slotun küreleri, zorluğu, görevi, sağlığı, yetenekleri, dereceleri ve istatistikleri.
 
 savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: skill points, experience, level, inventory amounts, the resource store and the safehouse storage.
 = Documents\Avalanche Studios\GenerationZero\Saves\<account> içindeki savegame: yetenek puanları, deneyim, seviye, envanter miktarları, kaynak deposu ve sığınak deposu.
@@ -38852,8 +38846,8 @@ Game screen (the original PC release): money and the stored stats of each unlock
 Game screen for .hack//Infection, Mutation, Outbreak and Quarantine: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven; each dhdata file of the save folder is one slot, and its checksum and preview in the system file are written again
 = .hack//Infection, Mutation, Outbreak ve Quarantine için oyun ekranı: oynama süresi, açılan sunucular, her parti üyesinin sınıfı, seviyesi, deneyimi, parası, sevgisi ve istatistikleri ile Elf's Haven'daki eşyalar; kayıt klasöründeki her dhdata dosyası bir slottur ve sistem dosyasındaki sağlama toplamı ile önizleme yeniden yazılır
 
-Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play time for each used slot
-= Devil May Cry 1 (dmc1.sav) için oyun ekranı: kullanılan her slot için kırmızı, sarı ve mavi küreler ile oynama süresi
+Game screen for Devil May Cry 1 (dmc1.sav): orbs, difficulty, mission, health, skills, ranks and statistics of each used slot
+= Devil May Cry 1 (dmc1.sav) için oyun ekranı: kullanılan her slot için küreler, zorluk, görev, sağlık, yetenekler, dereceler ve istatistikler
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Denton için oyun ekranı: krediler, yetenek puanları, biyoelektrik enerji, vücut bölümü başına sağlık, cephane, tıbbi kitler ve diğer eşya sayıları, yetenek ve geliştirme seviyeleri (oyunun dışarıda bıraktığı değerler ayarlanamaz).
@@ -39035,9 +39029,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right
 = Oyun ekranı: her karakterin sağlığı, saldırısı, savunması, özel çubukları ve yetenek slotları. Şifreli kayıt açılır ve sağlama toplamı doğru tutulur
 
-Game screen: each custom character's level, experience, attribute points and the six attributes
-= Oyun ekranı: her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği
-
 Game screen: each empire's treasury (BC), research points and ship range, and each colony's stored production, marines and tanks. The save has no checksum
 = Oyun ekranı: her imparatorluğun hazinesi (BC), araştırma puanları ve gemi menzili ile her kolonin depolanmış üretimi, deniz piyadeleri ve tankları. Kaydın sağlama toplamı yoktur
 
@@ -39205,9 +39196,6 @@ Game screen: gold, wood, iron, stone, mana crystals and loan
 
 Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out)
 = Oyun ekranı: altın; Colours of Lumina'dan her parti üyesinin seviyesi, deneyimi, aksiyon puanları, sağlığı, nitelik puanları ve Lumina'sı; her silahın seviyesi; eşya sayıları (kozmetikler hariç)
-
-Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
-= Oyun ekranı: yeşil jel, tuzak parçaları, tabanca, pompalı tüfek, tüfek, magnum ve Agony Crossbow için silah yükseltme seviyeleri ile inventory.zwei'den istatistik yükseltmeleri (sağlama toplamı kaydederken yeniden yazılır)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Oyun ekranı: sağlık, zırh, türe göre cephane (9mm, .357, saçma, uranyum ve gerisi) ve her silahın şarjörü, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz.
@@ -47018,11 +47006,8 @@ Toughness
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = Önce oyunu kapatın. Kaydın sağlama toplamı sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
 
-Game screen: your Lucre. The save's sum is written again
-= Oyun ekranı: Lucre miktarınız. Kaydın sağlama toplamı yeniden yazılır
-
-data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
-= Documents\Legend of Mana\Steam\<Steam kimliği> içindeki data_000_NNNN.bin (2021 yeniden yapımı). Lucre miktarınız. Kaydın sağlama toplamı sizin için yeniden yazılır. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve oyunu kapatın.
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Documents\Legend of Mana\Steam\<Steam kimliği> içindeki data_000_NNNN.bin (2021 yeniden yapımı). Lucre ile kahramanın, yoldaşın ve evcil hayvanın seviyesi, deneyimi, HP ve özellikleri. Kaydın sağlama toplamı sizin için yeniden yazılır. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve oyunu kapatın.
 
 Lucre
 = Lucre
@@ -59311,12 +59296,6 @@ Bullet Bob's rounds
 Izo's rounds
 = Izo'nun mermileri
 
-slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
-= Oyun klasöründeki slot0.sav ile slot4.sav arası dosyalar. Birimler. Önce oyunu kapat.
-
-Game screen: units
-= Oyun ekranı: birimler
-
 The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
 = Bir kaydın klasöründeki !main.nsg dosyası, örneğin oyun klasöründe SaveGames\SP0. Para, deneyim, sağlık, kan, insanlık, güç, çeviklik ve dayanıklılık. Önce oyunu kapat.
 
@@ -61028,11 +61007,8 @@ A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the g
 Game screen: essence
 = Oyun ekranı: öz
 
-savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
-= Oyun klasöründeki savedata.dat. Yeniden yapım ve Ultimate HD Edition başka biçimlerde kaydeder. Peseta, sağlık ve mühimmat. Önce oyunu kapat.
-
-Game screen: pesetas, health and ammo
-= Oyun ekranı: peseta, sağlık ve mühimmat
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned. Close the game first.
+= Oyun klasöründeki savedata.dat. Yeniden yapım ve Ultimate HD Edition başka biçimlerde kaydeder. Peseta, sağlık, mühimmat, hazineler ve her silahın geliştirme düzeyi. Önce oyunu kapat.
 
 Handgun ammo
 = Tabanca mermisi
@@ -62017,10 +61993,6 @@ Game screen: prestige, units and experience
 
 # Lost Planet 3
 
-SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
-= Oynadığın SaveSlot klasöründeki SPCheckpoint0.sav. Cephane, taşıdığın silahlar için değiştirilebilir. Termal enerji ve mühimmat. Önce oyunu kapat.
-Game screen: T-Energy and ammo
-= Oyun ekranı: termal enerji ve mühimmat
 T-Energy
 = Termal enerji
 Halberd rifle
@@ -63283,9 +63255,6 @@ Flobberworm mucus
 Game screen: seteks, magic rings and character attributes
 = Oyun ekranı: setek, sihirli yüzükler ve karakter özellikleri
 
-A playdata file from the savedata folder. Credits. Close the game first.
-= savedata klasöründeki bir playdata dosyası. Krediler. Önce oyunu kapat.
-
 Game screen: credits
 = Oyun ekranı: krediler
 
@@ -63921,9 +63890,6 @@ WayneTech Chips
 
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Oyun ekranı: studlar, WayneTech çipleri ve oyun süresi; şifreleme sizin için halledilir, geri kalan her şey Ağaç'ta.
-
-Game screen: money, weapons and ammunition, hidden packages and the main statistics
-= Oyun ekranı: para, silahlar ve cephane, gizli paketler ve başlıca istatistikler
 
 Game screen: money, the clock, hidden packages, mission rewards and the main statistics
 = Oyun ekranı: para, saat, gizli paketler, görev ödülleri ve başlıca istatistikler
@@ -66578,9 +66544,6 @@ Game screen: crypto, reputation level and reputation points
 Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
 = Oyun ekranı: her kahramanın seviyesi, deneyimi, yetenek puanları ve değerleri, operatör rütbeniz ve hack canları
 
-Game screen: gold, glory, soul and seven attributes
-= Oyun ekranı: altın, şan, ruh ve yedi özellik
-
 Game screen: gold, witch coins, experience, skill points and materials
 = Oyun ekranı: altın, cadı paraları, deneyim, yetenek puanları ve malzemeler
 
@@ -66796,9 +66759,6 @@ SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, 
 
 SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
 = %USERPROFILE%\\Saved Games\\ELEX\\SaveGames içindeki SaveData_<number>.save. Elexit, deneyim, harcanacak puanlar, soğukluk ve beş özellik; Jax'ın giydiklerinin bonusları hariç. Önce oyunu kapatın.
-
-SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
-= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames içindeki SaveData_<number>.save. Altın, şan, ruh ve özellikler; kahramanın giydiklerinin bonusları hariç. Önce oyunu kapatın.
 
 SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
 = %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames içindeki SaveSlot<number>.sav. Her kahramanın seviyesi, deneyimi, yetenek puanları ve değerleri, operatör rütbeniz ve hack canları; bunları içeren en yeni sahnedeki hâlleriyle. Önce oyunu kapatın.
@@ -67052,8 +67012,8 @@ Closet Key
 Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
 = Oyun ekranı: Adol'un altını, canı ve azami canı; kaydın iki şifreleme katmanı ve sağlama toplamları halledilir
 
-Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
-= Oyun ekranı: dosyadaki her kayıt için zorluk, açılan ödüller ve Rebecca ile Billy'nin taşıdıkları; şifreleme ve sağlama toplamı halledilir
+Game screen: difficulty, health, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Oyun ekranı: dosyadaki her kayıt için zorluk, sağlık, açılan ödüller ve Rebecca ile Billy'nin taşıdıkları; şifreleme ve sağlama toplamı halledilir
 
 Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
 = Oyun ekranı: karma jetonları ve keçinizin sahip olabileceği tüm donanım; kaydın şifrelemesi halledilir
@@ -67106,8 +67066,14 @@ This save can take new entries here, but not lose any.
 biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
 = Steam\\userdata\\<account>\\304240\\remote klasöründen biodata.bin (şifreleme ve sağlama toplamı halledilir). Dosyadaki her kayıt için taşıdığınız veya eşya sandığında tuttuğunuz mühimmat, otlar, spreyler, mürekkep şeritleri ve savunma eşyaları.
 
-data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
-= Steam\\userdata\\<account>\\339340\\remote klasöründen data0.bin (şifreleme ve sağlama toplamı halledilir). Dosyadaki her kayıt için zorluk, ödüller ve Rebecca ile Billy'nin taşıdıkları.
+Rebecca's health
+= Rebecca'nın sağlığı
+
+Billy's health
+= Billy'nin sağlığı
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remote klasöründen data0.bin (şifreleme ve sağlama toplamı halledilir). Dosyadaki her kayıt için zorluk, Rebecca ile Billy'nin sağlığı, ödüller ve Rebecca ile Billy'nin taşıdıkları.
 
 # How to Fish
 <name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
@@ -70765,8 +70731,8 @@ Game screen: money, yuanbao, food, vegetables and meat
 the game's Flash save folder
 = oyunun Flash kayıt klasörü
 
-Game screen: money, praise, items and treasures of every save slot
-= Oyun ekranı: her yuvanın parası, övgüsü, eşyaları ve hazineleri
+Game screen: money, praise, health, food, ink, items and treasures of every save slot
+= Oyun ekranı: her yuvanın parası, övgüsü, sağlığı, yiyeceği, mürekkebi, eşyaları ve hazineleri
 
 Game screen: money, sponsor standing and park objects
 = Oyun ekranı: para, sponsor durumu ve park nesneleri
@@ -72880,11 +72846,11 @@ Game screen: money, experience and items
 fs<slot>.sav. Money, experience and items. Close the game first.
 = fs<slot>.sav. Para, deneyim ve eşyalar. Önce oyunu kapat.
 
-Game screen: the metals of each save slot
-= Oyun ekranı: her kayıt yuvasının metalleri
+Game screen: the metals of each save slot, and the chips of X, Zero and Axl
+= Oyun ekranı: her kayıt yuvasının metalleri ve X, Zero ile Axl'ın çipleri
 
-gamedata.wss. The metals of each save slot. Close the game first.
-= gamedata.wss. Her kayıt yuvasının metalleri. Önce oyunu kapat.
+gamedata.wss. The metals and the chips of each save slot. Close the game first.
+= gamedata.wss. Her kayıt yuvasının metalleri ve çipleri. Önce oyunu kapat.
 
 Game screen: money, and the party's HP and MP
 = Oyun ekranı: para, ekibin HP ve MP değerleri
@@ -76643,9 +76609,6 @@ Game screen: money, every character's level and stats, skills, items
 Game screen: money, health and items
 = Oyun ekranı: para, sağlık ve eşyalar
 
-Game screen: every officer's stats and weapon experience
-= Oyun ekranı: her subayın özellikleri ve silah deneyimi
-
 Game screen: money, aircraft and special weapons
 = Oyun ekranı: para, uçaklar ve özel silahlar
 
@@ -76705,9 +76668,6 @@ Game screen: points, films, healing items and which files you have found
 
 Game screen: fight money
 = Oyun ekranı: dövüş parası
-
-Game screen: healing items and ammo
-= Oyun ekranı: iyileştirme eşyaları ve mühimmat
 
 Socks to trade in
 = Takas edilecek çoraplar
@@ -78055,14 +78015,8 @@ Fiona
 storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
 = Steam\userdata\<account>\234670\remote klasöründeki storm3.s veya storm3trilogy.S. Ryo miktarınız. Önce oyunu kapatın.
 
-stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
-= Steam\userdata\<account>\272510\remote klasöründeki stormr.s. Ryo miktarınız ve madalyalarınız. Önce oyunu kapatın.
-
 Game screen: Ryo
 = Oyun ekranı: ryo
-
-Game screen: Ryo and medals
-= Oyun ekranı: ryo ve madalyalar
 
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = Oyun ekranı: JC Denton'ın kredileri, yetenek puanları ve biyoelektrik enerjisi
@@ -79965,8 +79919,8 @@ Game screen: options and extras
 A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
 = Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: seçenekler, ekstralar.
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
-= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, health items and ammunition.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, sağlık eşyaları, cephane.
 
 Game screen: health and armor, flashlight, ammo
 = Oyun ekranı: sağlık ve zırh, el feneri, cephane
@@ -80064,6 +80018,9 @@ Slot 3: Episode III
 A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
 = Bir GameCube kaydı (.gci). Değiştirilebilenler: studs, bitirilen bölümler, mini kitler, altın tuğlalar, kırmızı tuğlalar.
 
+savegame.bin from the game folder. You can change studs, finished chapters, minikits, gold bricks, and red bricks. Close the game first.
+= Oyun klasöründeki savegame.bin. Değiştirilebilenler: studs, bitirilen bölümler, mini kitler, altın tuğlalar, kırmızı tuğlalar. Önce oyunu kapat.
+
 Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
 = Oyun ekranı: studs, bitirilen bölümler, mini kitler, altın tuğlalar, kırmızı tuğlalar
 
@@ -80159,9 +80116,6 @@ Upgrade 5
 
 shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 = shared_card_1.mcd, <save>.mcs (kart yuvası başına bir kayıt), <game>.gci
-
-A GameCube save (.gci). You can change units.
-= Bir GameCube kaydı (.gci). Değiştirilebilenler: birimler.
 
 Game screen: coins and lives
 = Oyun ekranı: jetonlar ve canlar
@@ -83047,12 +83001,6 @@ Ancient Souls
 
 PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
 = PKSave_PlayerCore_N.sav. Altınınız ve kadim ruhlarınız. Kaydın özeti yeniden yazılır. Önce oyunu kapatın.
-
-Game screen: cash (in cents)
-= Oyun ekranı: nakit (sent olarak)
-
-srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
-= Steam remote klasöründeki srgsave_NN.srgs_pc. Nakitiniz, sent olarak saklanır. Önce oyunu kapatın.
 
 Game screen: gold, fluxite, artifacts, energy, tickets and creatures
 = Oyun ekranı: altın, fluksit, eserler, enerji, biletler ve yaratıklar
@@ -85942,3 +85890,108 @@ Hard, special mode
 
 Universe
 = Evren
+
+The SAVE file of the PC game, or a PlayStation 2 save.
+= PC oyununun SAVE dosyası veya bir PlayStation 2 kaydı.
+
+save.dat from Steam, or the save file of the Switch version.
+= Steam'deki save.dat veya Switch sürümünün kayıt dosyası.
+
+A sh2pcsave file from the game's data\\save folder, or the save of the Xbox version. Maria's revolver is listed with the other weapons.
+= Oyunun data\\save klasöründeki bir sh2pcsave dosyası veya Xbox sürümünün kaydı. Maria'nın tabancası diğer silahlarla birlikte listelenir.
+
+Game screen: units, items and hovercraft parts
+= Oyun ekranı: birimler, eşyalar ve hovercraft parçaları
+
+A GameCube save (.gci). You can change units, what Jade carries and the parts of the hovercraft.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: birimler, Jade'in taşıdıkları ve hovercraft parçaları.
+
+slot0.sav to slot4.sav, in the game folder, or a PlayStation 2 save. Units, what Jade carries and the parts of the hovercraft. Close the game first.
+= Oyun klasöründeki slot0.sav ile slot4.sav arası dosyalar veya bir PlayStation 2 kaydı. Birimler, Jade'in taşıdıkları ve hovercraft parçaları. Önce oyunu kapat.
+
+Game screen: every officer's stats and points, weapon experience, items
+= Oyun ekranı: her subayın nitelikleri ve puanları, silah deneyimi, eşyalar
+
+Game screen: money, health, armor, weapons and ammunition, hidden packages and the main statistics
+= Oyun ekranı: para, sağlık, zırh, silahlar ve cephane, gizli paketler ve başlıca istatistikler
+
+Burst shot
+= Seri atış
+
+Charge shot
+= Şarjlı atış
+
+Game screen: credits and weapon upgrades
+= Oyun ekranı: krediler ve silah yükseltmeleri
+
+Lucky tickets
+= Şanslı biletler
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence, health, magic and healing items. Close the game first.
+= Belgeler\KoeiTecmo içindeki oyun klasöründen bir .DAT dosyası. Öz, sağlık, büyü ve iyileştirme eşyaları. Önce oyunu kapat.
+
+Game screen: essence, health, magic and healing items
+= Oyun ekranı: öz, sağlık, büyü ve iyileştirme eşyaları
+
+A playdata file from the savedata folder. Credits and weapon upgrades. Close the game first.
+= savedata klasöründeki bir playdata dosyası. Krediler ve silah yükseltmeleri. Önce oyunu kapat.
+
+Game screen: cash (in cents) and data clusters
+= Oyun ekranı: nakit (sent olarak) ve veri kümeleri
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents, and data clusters. Close the game first.
+= Steam remote klasöründeki srgsave_NN.srgs_pc. Nakitiniz, sent olarak saklanır, ve veri kümeleri. Önce oyunu kapatın.
+
+Game screen: Ryo, medals and tickets
+= Oyun ekranı: ryo, madalyalar ve biletler
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo, medals and tickets. Close the game first.
+= Steam\userdata\<account>\272510\remote klasöründeki stormr.s. Ryo miktarınız, madalyalarınız ve biletleriniz. Önce oyunu kapatın.
+
+Small herbs
+= Küçük otlar
+
+Grains of spiritual life
+= Ruhsal yaşam taneleri
+
+Game screen: skill points and skills
+= Oyun ekranı: yetenek puanları ve yetenekler
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points and skills. Close the game first.
+= Steam\userdata\<account>\221040\remote içindeki savedata.bin. Yetenek puanları ve yetenekler. Önce oyunu kapat.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames içindeki SaveData_<number>.save. Sağlık, altın, şan, ruh ve özellikler; kahramanın giydiklerinin bonusları hariç. Önce oyunu kapatın.
+
+Game screen: health, gold, glory, soul and eight attributes
+= Oyun ekranı: sağlık, altın, şan, ruh ve sekiz özellik
+
+Game screen: T-Energy, scrap and ammo
+= Oyun ekranı: termal enerji, hurda ve mühimmat
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy, scrap and ammo. Close the game first.
+= Oynadığın SaveSlot klasöründeki SPCheckpoint0.sav. Cephane, taşıdığın silahlar için değiştirilebilir. Termal enerji, hurda ve mühimmat. Önce oyunu kapat.
+
+inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.
+= Saved Games\TangoGameworks\The Evil Within\base\savegame\<slot> içindeki inventory.zwei: yeşil jel, tuzak parçaları, taşınan eşyalar ve mühimmat, silah yükseltme seviyeleri ve istatistik yükseltmeleri.
+
+Game screen: green gel, trap parts, carried items and ammo, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
+= Oyun ekranı: yeşil jel, tuzak parçaları, taşınan eşyalar ve mühimmat, tabanca, pompalı tüfek, tüfek, magnum ve Agony Crossbow için silah yükseltme seviyeleri ile inventory.zwei'den istatistik yükseltmeleri (sağlama toplamı kaydederken yeniden yazılır)
+
+Flame bolts
+= Alev okları
+
+Flash bolts
+= Flaş okları
+
+Freeze bolts
+= Dondurucu oklar
+
+Masters
+= Ustalar
+
+dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and the bond with each master. Close the game first.
+= Steam\\userdata\\<account>\\323470\\remote klasöründeki dbxv.sav. Karakterlerin ve her ustayla bağın. Önce oyunu kapat.
+
+Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
+= Oyun ekranı: her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği, ve her ustayla bağ

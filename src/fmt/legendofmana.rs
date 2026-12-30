@@ -4,6 +4,7 @@
 //! turtle-insect (GPL-3.0); the code here is written for this editor.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::legend_of_mana_ps1::{character, WHO};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Legend of Mana save";
@@ -12,6 +13,9 @@ const LEN: usize = 24_576;
 const SUM_AT: usize = 0x58D0;
 const LUCRE: usize = 0x1CC;
 const HERO: usize = 0x790;
+/// The characters, with the values of the PlayStation game in the same order.
+const CHARACTERS: usize = 0x7D0;
+const STRIDE: usize = 0x370;
 
 fn sum(d: &[u8]) -> u32 {
     sum_before(d, SUM_AT)
@@ -46,6 +50,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let name = &d[HERO..HERO + 30];
     let end = name.iter().position(|c| *c == 0).unwrap_or(30);
     b.info(&["Party", "Hero"], String::from_utf8_lossy(&name[..end]).into_owned());
+    for (i, who) in WHO.iter().enumerate() {
+        let at = CHARACTERS + i * STRIDE;
+        // There may be no companion or pet yet.
+        if (1..=99).contains(&d[at]) {
+            character(&mut b, who, at);
+        }
+    }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
 }
 
@@ -58,6 +69,7 @@ mod tests {
         d[..4].copy_from_slice(&[b'S', b'C', 0x12, 0x02]);
         d[LUCRE..LUCRE + 4].copy_from_slice(&107_359u32.to_le_bytes());
         d[HERO..HERO + 6].copy_from_slice(b"Player");
+        d[CHARACTERS] = 12;
         fix(&mut d);
         d
     }
@@ -70,6 +82,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Party/Lucre").unwrap(), 107_359);
         assert_eq!(doc.view.pointer("/Party/Hero").unwrap(), "Player");
         assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view["Characters"].as_object().unwrap().len(), 1, "no companion and no pet");
         doc.set("/Party/Lucre", serde_json::Value::from(99_999_999)).unwrap();
         assert!(doc.set("/Party/Lucre", serde_json::Value::from(100_000_000)).is_err());
         let out = doc.to_bytes().unwrap();

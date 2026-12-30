@@ -1,0 +1,12 @@
+General>Health (%)|18|f32|1..100
+Items>Health drinks|0|u16|0..999
+Items>First aid kits|2|u16|0..999
+Items>Ampoules|4|u16|0..999
+Items>Handgun, loaded|6|u16|0..10
+Items>Handgun bullets|8|u16|0..999
+Items>Shotgun, loaded|a|u16|0..6
+Items>Shotgun shells|c|u16|0..999
+Items>Hunting rifle, loaded|e|u16|0..4
+Items>Rifle shells|10|u16|0..999
+Items>Revolver, loaded|12|u16|0..10
+Items>Revolver bullets|14|u16|0..999

@@ -11,6 +11,7 @@
 //! The PlayStation 2 saves have the same frame and sum around a few larger blocks, each holding
 //! several of the PC's (padded, and followed by leftovers of memory). Player info and statistics
 //! read the same; weapon records are 20 bytes in GTA III, with health and armor 172 bytes before.
+//! In Vice City the ped is 20 bytes further into its block.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -180,8 +181,12 @@ fn ps2(d: &[u8], l: &'static Layout) -> Option<Places> {
         None
     })?;
     let (weapons, health) = if l.blocks == VC.blocks {
-        let at = b[1] + 4 + 1070;
-        (weapons_fit(d, at, 24, l).then_some((at, 24)), None)
+        // The ped is the PC's, 20 bytes further on.
+        let ped = b[1] + 4 + 20;
+        let fits = weapons_fit(d, ped + l.weapons_at, 24, l);
+        let fine = |at: usize| (0.0..=200.0).contains(&f32::from_bits(u32_at(d, at) as u32));
+        let health = ped + l.health_at;
+        (fits.then_some((ped + l.weapons_at, 24)), (fits && fine(health) && fine(health + 4)).then_some(health))
     } else {
         let sane = |at: usize| f32::from_le_bytes(d[at..at + 4].try_into().unwrap());
         // The player follows the scripts, whose size changes with the story.
@@ -392,7 +397,7 @@ mod tests {
                     let (slot, _, weapons) = l.slots[1];
                     body[at + slot * size..][..4].copy_from_slice(&(weapons[0].0 as u32).to_le_bytes());
                     body[at + slot * size + 12] = 40;
-                    body[at - 172..][..4].copy_from_slice(&100f32.to_le_bytes());
+                    body[if ped == 1 { 890 } else { at - 172 }..][..4].copy_from_slice(&100f32.to_le_bytes());
                 }
                 d.extend((body.len() as u32).to_le_bytes());
                 d.extend(body);
@@ -401,7 +406,7 @@ mod tests {
             fix_sum(&mut d);
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
-            assert_eq!(doc.view.pointer("/Player/Health").is_some(), ped == 0);
+            assert_eq!(doc.view.pointer("/Player/Health"), Some(&Value::from(100)));
             let ammo = format!("/Weapons/{}/Ammo", l.slots[1].1);
             assert_eq!(doc.view.pointer(&ammo), Some(&Value::from(40)));
             doc.set(&ammo, Value::from(500)).unwrap();

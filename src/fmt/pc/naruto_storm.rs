@@ -16,6 +16,9 @@ const SEED: [u32; 4] = [0x0C78_9DCC, 0x90D9_1837, 0xCDB0_24CF, 0x58EB_75FD];
 /// The "Max Ryo" and "Max Medals" value of the published cheat lists.
 const MOST: i64 = 9_999_999;
 
+/// Two of the ids of Storm Revolution's table, and where they are in it.
+const TICKETS: [(&str, u32, usize); 2] = [(tx("Lucky tickets"), 1_619_172_244, 0x18728), (tx("Tickets"), 1_672_505_526, 0x18740)];
+
 fn stream(n: usize) -> Vec<u8> {
     let [mut x, mut y, mut z, mut w] = SEED;
     let mut out: Vec<u8> = SEED.iter().flat_map(|v| v.to_le_bytes()).collect();
@@ -68,6 +71,11 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
     } else {
         money(&mut b, &["Ninja", tx("Ryo")], 0x1F8);
         money(&mut b, &["Ninja", tx("Medals")], 0x1FC);
+        for (name, id, at) in TICKETS {
+            if le32(&d, at) == id {
+                money(&mut b, &["Ninja", name], at + 4);
+            }
+        }
     }
     b.inside(outer, |_, d| xor(d));
     Ok(b.finish(kind, Checksum::None))

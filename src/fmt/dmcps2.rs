@@ -23,40 +23,49 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Devil May Cry slot".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["General", "Clear count"], 0x22, Kind::U16, 0, 99);
-    b.ranged(&["General", "Save count"], 0x20, Kind::U16, 0, 65535);
-    b.pick(&["General", "Character"], 0x27, Kind::U8, &opts(&[("Dante", 0), ("Legendary Dark Knight", 1), ("Super Dante", 2)]));
-    b.pick(&["General", "Difficulty"], 0x26, Kind::U8, &opts(&[("Easy Automatic", 2), ("Normal", 3), ("Hard", 5), ("Dante Must Die!", 6)]));
-    let missions: Vec<(String, u64)> = (0..24).map(|i| (if i == 0 { "Prologue".to_string() } else { format!("Mission {i}") }, i as u64)).collect();
-    b.pick(&["General", "Mission"], 0x24, Kind::U8, &missions);
-    b.ranged(&["General", "Maximum health (units of 100)"], 0x624, Kind::U8, 10, 30);
-    b.ranged(&["Orbs", "Red orbs"], 0x634, Kind::U32, 0, 999_999_999);
-    b.ranged(&["Orbs", "Yellow orbs"], 0x620, Kind::U16, 0, 999);
-    b.ranged(&["Orbs", "Blue orb fragments"], 0x638, Kind::U32, 0, 3);
-    b.ranged(&["Orbs", "Purchased blue orbs"], 0x626, Kind::U8, 0, 7);
-    b.ranged(&["Orbs", "Purchased purple orbs"], 0x627, Kind::U8, 0, 7);
-    for (n, at, bit) in ALASTOR {
-        flag(&mut b, &["Alastor skills", n], *at, *bit);
+    fields(&mut b, &[], 0);
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Each file of the save folder is one slot (Tools › Open another file in this archive lists them).")))
+}
+
+/// The values of the slot that starts at `at`, under `slot` in the view. The HD Collection keeps
+/// its slots the same way.
+pub(super) fn fields(b: &mut Builder, slot: &[&str], at: usize) {
+    fn p<'a>(slot: &[&'a str], rest: &[&'a str]) -> Vec<&'a str> {
+        [slot, rest].concat()
     }
-    for (n, at, bit) in IFRIT {
-        flag(&mut b, &["Ifrit skills", n], *at, *bit);
+    b.ranged(&p(slot, &["General", "Clear count"]), at + 0x22, Kind::U16, 0, 99);
+    b.ranged(&p(slot, &["General", "Save count"]), at + 0x20, Kind::U16, 0, 65535);
+    b.pick(&p(slot, &["General", "Character"]), at + 0x27, Kind::U8, &opts(&[("Dante", 0), ("Legendary Dark Knight", 1), ("Super Dante", 2)]));
+    b.pick(&p(slot, &["General", "Difficulty"]), at + 0x26, Kind::U8, &opts(&[("Easy Automatic", 2), ("Normal", 3), ("Hard", 5), ("Dante Must Die!", 6)]));
+    let missions: Vec<(String, u64)> = (0..24).map(|i| (if i == 0 { "Prologue".to_string() } else { format!("Mission {i}") }, i as u64)).collect();
+    b.pick(&p(slot, &["General", "Mission"]), at + 0x24, Kind::U8, &missions);
+    b.ranged(&p(slot, &["General", "Maximum health (units of 100)"]), at + 0x624, Kind::U8, 10, 30);
+    b.ranged(&p(slot, &["Orbs", "Red orbs"]), at + 0x634, Kind::U32, 0, 999_999_999);
+    b.ranged(&p(slot, &["Orbs", "Yellow orbs"]), at + 0x620, Kind::U16, 0, 999);
+    b.ranged(&p(slot, &["Orbs", "Blue orb fragments"]), at + 0x638, Kind::U32, 0, 3);
+    b.ranged(&p(slot, &["Orbs", "Purchased blue orbs"]), at + 0x626, Kind::U8, 0, 7);
+    b.ranged(&p(slot, &["Orbs", "Purchased purple orbs"]), at + 0x627, Kind::U8, 0, 7);
+    for (n, place, bit) in ALASTOR {
+        flag(b, &p(slot, &["Alastor skills", n]), at + place, *bit);
+    }
+    for (n, place, bit) in IFRIT {
+        flag(b, &p(slot, &["Ifrit skills", n]), at + place, *bit);
     }
     let ranks = opts(&[("S", 0), ("A", 1), ("B", 2), ("C", 3), ("D", 4), ("-", 0xff)]);
-    for (lvl, at) in [("Normal", 0x7bc), ("Hard", 0x7d3), ("Dante Must Die!", 0x7ea)] {
+    for (lvl, first) in [("Normal", 0x7bc), ("Hard", 0x7d3), ("Dante Must Die!", 0x7ea)] {
         for i in 0..23 {
-            b.pick(&["Ranks", lvl, &format!("Mission {}", i + 1)], at + i, Kind::U8, &ranks);
+            b.pick(&p(slot, &["Ranks", lvl, &format!("Mission {}", i + 1)]), at + first + i, Kind::U8, &ranks);
         }
     }
-    for (i, (at, bit)) in SECRET.iter().enumerate() {
-        flag(&mut b, &["Secret missions", &format!("Secret mission {}", i + 1)], *at, *bit);
+    for (i, (place, bit)) in SECRET.iter().enumerate() {
+        flag(b, &p(slot, &["Secret missions", &format!("Secret mission {}", i + 1)]), at + place, *bit);
     }
-    b.ranged(&["Statistics", "Total retries"], 0x622, Kind::U16, 0, 65535);
-    b.ranged(&["Statistics", "Damage received"], 0x808, Kind::U32, 0, 999_999_999);
-    b.ranged(&["Statistics", "Red orbs obtained"], 0x83c, Kind::U32, 0, 999_999_999);
-    for (n, at) in [("Dull", 0x4d8), ("Cool", 0x4dc), ("Bravo", 0x4e0), ("Absolute", 0x4e4), ("Stylish", 0x4e8)] {
-        b.ranged(&["Combo rankings", n], at, Kind::U32, 0, 99_999);
+    b.ranged(&p(slot, &["Statistics", "Total retries"]), at + 0x622, Kind::U16, 0, 65535);
+    b.ranged(&p(slot, &["Statistics", "Damage received"]), at + 0x808, Kind::U32, 0, 999_999_999);
+    b.ranged(&p(slot, &["Statistics", "Red orbs obtained"]), at + 0x83c, Kind::U32, 0, 999_999_999);
+    for (n, place) in [("Dull", 0x4d8), ("Cool", 0x4dc), ("Bravo", 0x4e0), ("Absolute", 0x4e4), ("Stylish", 0x4e8)] {
+        b.ranged(&p(slot, &["Combo rankings", n]), at + place, Kind::U32, 0, 99_999);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Each file of the save folder is one slot (Tools › Open another file in this archive lists them).")))
 }
 
 fn fix(d: &mut Vec<u8>) {

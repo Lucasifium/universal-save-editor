@@ -75,6 +75,8 @@ pub const SUPER_MARIO_ADVANCE_4: &str = "Super Mario Advance 4 save";
 pub const MORTAL_KOMBAT_DA: &str = "Mortal Kombat: Deadly Alliance save";
 pub const SUPER_PAPER_MARIO: &str = "Super Paper Mario save";
 pub const SILENT_HILL_2: &str = "Silent Hill 2 (PlayStation 2) save";
+/// The PC game and the Xbox one, which share a list of supplies with one gun more.
+pub const SILENT_HILL_2_PC: &str = "Silent Hill 2 (2001) save";
 
 macro_rules! layout {
     ($kind:ident, $file:literal, $open:expr, $used:expr, $sum:expr) => {
@@ -108,6 +110,7 @@ pub const LAYOUTS: &[Layout] = &[
     layout!(SUPER_MARIO_ADVANCE_4, "super_mario_advance_4", mario_open, mario_used, Checksum::Against(mario_fix)),
     layout!(MORTAL_KOMBAT_DA, "mortal_kombat_da", kombat_open, kombat_used, Checksum::None),
     layout!(SUPER_PAPER_MARIO, "super_paper_mario", paper_open, always, Checksum::Custom(paper_fix)),
+    Layout { kind: SILENT_HILL_2_PC, text: include_str!("layouts/silent_hill_2_pc.txt"), open: hill_pc_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: crate::i18n::tx("Close the game first.") },
     Layout { kind: SILENT_HILL_2, text: include_str!("layouts/silent_hill_2.txt"), open: hill_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: "" },
 ];
 
@@ -269,7 +272,7 @@ fn okami_open(d: &[u8]) -> Option<Open<'_>> {
 }
 
 fn dw4_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = d.len() == 32_032 && le32(d, 0) != 0 && le32(d, 0) == bytes_sum(&d[4..]) && (0..42).all(|i| d[0xD1 + 0x18 * i] != 0);
+    let ok = d.len() == 32_032 && le32(d, 0) != 0 && le32(d, 0) == bytes_sum(&d[4..]) && (0..42).all(|i| d[0xB8 + 0x18 * i] <= 1 && d[0xB9 + 0x18 * i] != 0);
     ok.then(|| plain(d, 0, false))?
 }
 
@@ -560,10 +563,29 @@ const HILL_LEN: usize = 0x2000;
 const HILL_BODY: std::ops::Range<usize> = 8..0x1FF0;
 const HILL_KEY: usize = 40;
 const HILL_DATA: usize = 0x1FC0;
-/// Where the supplies are in the first release and in the one with the extra scenario.
-const HILL_ITEMS: [usize; 2] = [0x55A, 0x562];
-/// Two equal numbers with a fraction that only the later release has here.
-const HILL_LATER: usize = 0x598;
+/// Where a release keeps its values.
+struct HillPlaces {
+    items: usize,
+    /// The health, the most it can be and the first as a percentage of the second, three f32s.
+    health: usize,
+    /// A copy of the health that belongs to Maria.
+    maria: Option<usize>,
+}
+
+/// The first two are PlayStation 2 releases, the third is the Xbox one and the last the PC one.
+const HILL_PLACES: [HillPlaces; 4] = [
+    HillPlaces { items: 0x55A, health: 0x63C, maria: None },
+    HillPlaces { items: 0x55A, health: 0x64C, maria: None },
+    HillPlaces { items: 0x55A, health: 0x640, maria: Some(0x588) },
+    HillPlaces { items: 0x56E, health: 0x654, maria: Some(0x59C) },
+];
+/// Where the supplies are in a release whose health isn't known, and two equal numbers with a
+/// fraction that only this release has.
+const HILL_LATER: (usize, usize) = (0x562, 0x598);
+/// The supplies and the health percentage are read from a copy in front of the data.
+const HILL_FRONT: usize = 0x20;
+const HILL_SUPPLIES: usize = 0x16;
+const HILL_PERCENT: usize = 0x18;
 
 /// Where the key is and the numbers the header is made of: how many bytes end in a zero digit, and
 /// the sum of the bytes.
@@ -599,20 +621,67 @@ fn hill_data(d: &[u8]) -> (Vec<u8>, Vec<u8>) {
     (data, key)
 }
 
-fn hill_open(d: &[u8]) -> Option<Open<'_>> {
+fn hill_f32(d: &[u8], at: usize) -> f32 {
+    f32::from_bits(le32(d, at))
+}
+
+/// The release this data is from.
+fn hill_release(data: &[u8]) -> Option<&'static HillPlaces> {
+    HILL_PLACES.iter().find(|p| {
+        let [now, most, percent] = [0, 4, 8].map(|i| hill_f32(data, p.health + i));
+        (1.0..=1_000.0).contains(&most) && (0.0..=most).contains(&now) && percent > 0.0 && (now / most * 100.0 - percent).abs() < 0.01
+    })
+}
+
+fn hill_read(d: &[u8], pc: bool) -> Option<Open<'_>> {
     if d.len() != HILL_LEN || hill_sums(d) != [le32(d, 0), le32(d, 4), le32(d, 0x1FF0)] || hill_ends(d) != [le32(d, 0x1FF8), le32(d, 0x1FFC)] {
         return None;
     }
     let (data, _) = hill_data(d);
-    let later = le32(&data, HILL_LATER) == le32(&data, HILL_LATER + 4) && (0x4100_0000..0x4400_0000).contains(&le32(&data, HILL_LATER));
-    let at = HILL_ITEMS[usize::from(later)];
-    let ok = le32(&data, 0) == 5 && [999, 999, 999, 10, 999, 6, 999, 4, 999].iter().enumerate().all(|(i, max)| le16(&data, at + 2 * i) <= *max);
-    ok.then_some(Open { data: data.into(), base: at as isize, big_endian: false, without: &[] })
+    let release = hill_release(&data);
+    if le32(&data, 0) != 5 || release.is_some_and(|p| p.maria.is_some()) != pc {
+        return None;
+    }
+    let (items, later) = HILL_LATER;
+    let at = release.map_or_else(|| if le32(&data, later) == le32(&data, later + 4) && (0x4100_0000..0x4400_0000).contains(&le32(&data, later)) { items } else { 0x55A }, |p| p.items);
+    if [999, 999, 999, 10, 999, 6, 999, 4, 999].iter().enumerate().any(|(i, max)| le16(&data, at + 2 * i) > *max) {
+        return None;
+    }
+    let mut front = vec![0; HILL_FRONT];
+    front[..HILL_SUPPLIES].copy_from_slice(&data[at..at + HILL_SUPPLIES]);
+    front[HILL_SUPPLIES] = u8::from(at == items);
+    if let Some(p) = release {
+        front[HILL_PERCENT..HILL_PERCENT + 4].copy_from_slice(&data[p.health + 8..p.health + 12]);
+    }
+    front.extend(data);
+    Some(Open { data: front.into(), base: 0, big_endian: false, without: if release.is_some() { &[] } else { &["General>Health (%)"] } })
+}
+
+fn hill_open(d: &[u8]) -> Option<Open<'_>> {
+    hill_read(d, false)
+}
+
+fn hill_pc_open(d: &[u8]) -> Option<Open<'_>> {
+    hill_read(d, true)
 }
 
 fn hill_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     let (_, key) = hill_data(outer);
-    let mut data = inner.to_vec();
+    let (front, data) = inner.split_at(HILL_FRONT);
+    let mut data = data.to_vec();
+    let release = hill_release(&data);
+    let at = release.map_or(if front[HILL_SUPPLIES] == 1 { HILL_LATER.0 } else { 0x55A }, |p| p.items);
+    data[at..at + HILL_SUPPLIES].copy_from_slice(&front[..HILL_SUPPLIES]);
+    if let Some(p) = release.filter(|p| le32(&data, p.health + 8) != le32(front, HILL_PERCENT)) {
+        let was = le32(&data, p.health);
+        let most = hill_f32(&data, p.health + 4);
+        let now = (most * hill_f32(front, HILL_PERCENT) / 100.0).min(most).to_bits();
+        put32(&mut data, p.health, now);
+        put32(&mut data, p.health + 8, le32(front, HILL_PERCENT));
+        if let Some(maria) = p.maria.filter(|m| le32(&data, *m) == was) {
+            put32(&mut data, maria, now);
+        }
+    }
     hill_mix(&mut data, &key);
     let at = hill_place(&[&data[..], &key].concat()).0;
     let mut out = outer.to_vec();
@@ -719,7 +788,7 @@ mod tests {
             DYNASTY_WARRIORS_4 => {
                 d = vec![0; 32_032];
                 for i in 0..42 {
-                    d[0xD1 + 0x18 * i] = 160;
+                    d[0xB9 + 0x18 * i] = 160;
                 }
             }
             ACE_COMBAT_ZERO => d = vec![0; ACE_SUM + 4],
@@ -787,13 +856,18 @@ mod tests {
                 let len = d.len() as u32;
                 put32(&mut d, 8, len);
             }
-            SILENT_HILL_2 => {
+            SILENT_HILL_2 | SILENT_HILL_2_PC => {
                 d = vec![0; HILL_LEN];
                 for (i, b) in d[HILL_BODY].iter_mut().enumerate() {
                     *b = (i * 7 + 1) as u8;
                 }
-                let mut x = vec![0; HILL_DATA];
-                x[0] = 5;
+                let mut x = vec![0; HILL_FRONT + HILL_DATA];
+                x[HILL_FRONT] = 5;
+                let p = &HILL_PLACES[if kind == SILENT_HILL_2 { 0 } else { 3 }];
+                for (at, n) in [(p.health, 50.0f32), (p.health + 4, 200.0), (p.health + 8, 25.0), (0x59C, 50.0)] {
+                    put32(&mut x, HILL_FRONT + at, n.to_bits());
+                }
+                put32(&mut x, HILL_PERCENT, 25f32.to_bits());
                 d = hill_put(&d, &x);
             }
             other => panic!("no test save for {other}"),
@@ -833,7 +907,23 @@ mod tests {
             BATTLE_FOR_BIKINI_BOTTOM => ("/General/Shiny objects", 26_000.into()),
             SUPER_PAPER_MARIO => ("/Items/Place 2/Item", "Shroom Shake".into()),
             SILENT_HILL_2 => ("/Items/Health drinks", 12.into()),
+            SILENT_HILL_2_PC => ("/Items/Revolver bullets", 999.into()),
             other => panic!("no edit for {other}"),
+        }
+    }
+
+    /// The health is kept twice, and once more as a percentage.
+    #[test]
+    fn silent_hill_2_health_stays_in_step() {
+        for kind in [SILENT_HILL_2, SILENT_HILL_2_PC] {
+            let d = blank(kind);
+            let l = LAYOUTS.iter().find(|l| l.kind == kind).unwrap();
+            let mut doc = l.parse(&d).unwrap();
+            doc.set("/General/Health (%)", 100.into()).unwrap();
+            let (data, _) = hill_data(&doc.to_bytes().unwrap());
+            let p = &HILL_PLACES[if kind == SILENT_HILL_2 { 0 } else { 3 }];
+            assert_eq!([0, 4, 8].map(|i| hill_f32(&data, p.health + i)), [200.0, 200.0, 100.0]);
+            assert_eq!(hill_f32(&data, 0x59C), if p.maria.is_some() { 200.0 } else { 50.0 });
         }
     }
 
