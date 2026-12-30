@@ -59142,6 +59142,21 @@ Place 4
 Place 5
 = 第 5 名
 
+Place 6
+= 第 6 名
+
+Place 7
+= 第 7 名
+
+Place 8
+= 第 8 名
+
+Place 9
+= 第 9 名
+
+Place 10
+= 第 10 名
+
 Poké Flute
 = 宝可梦之笛
 
@@ -82965,6 +82980,12 @@ Slot 3: eggs
 
 All eggs
 = 全部龙蛋
+
+kind
+= 种类
+
+rounds
+= 弹药数
 
 Game screen: the puzzles you have solved in each game
 = 游戏界面：每局游戏中已解开的拼图

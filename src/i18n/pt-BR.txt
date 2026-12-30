@@ -59183,6 +59183,21 @@ Place 4
 Place 5
 = 5º lugar
 
+Place 6
+= 6º lugar
+
+Place 7
+= 7º lugar
+
+Place 8
+= 8º lugar
+
+Place 9
+= 9º lugar
+
+Place 10
+= 10º lugar
+
 Poké Flute
 = Poké Flauta
 
@@ -82968,6 +82983,12 @@ Slot 3: eggs
 
 All eggs
 = Todos os ovos
+
+kind
+= tipo
+
+rounds
+= balas
 
 Game screen: the puzzles you have solved in each game
 = Tela do jogo: os quebra-cabeças que você resolveu em cada jogo

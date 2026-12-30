@@ -59124,6 +59124,21 @@ Place 4
 Place 5
 = 5위
 
+Place 6
+= 6위
+
+Place 7
+= 7위
+
+Place 8
+= 8위
+
+Place 9
+= 9위
+
+Place 10
+= 10위
+
 Poké Flute
 = 포켓몬 피리
 
@@ -82935,6 +82950,12 @@ Slot 3: eggs
 
 All eggs
 = 모든 알
+
+kind
+= 종류
+
+rounds
+= 탄 수
 
 Game screen: the puzzles you have solved in each game
 = 게임 화면: 각 게임에서 푼 퍼즐

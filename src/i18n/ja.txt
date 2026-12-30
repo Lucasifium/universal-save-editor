@@ -59185,6 +59185,21 @@ Place 4
 Place 5
 = 5位
 
+Place 6
+= 6位
+
+Place 7
+= 7位
+
+Place 8
+= 8位
+
+Place 9
+= 9位
+
+Place 10
+= 10位
+
 Poké Flute
 = ポケモンのふえ
 
@@ -82970,6 +82985,12 @@ Slot 3: eggs
 
 All eggs
 = 全ての卵
+
+kind
+= 種類
+
+rounds
+= 弾数
 
 Game screen: the puzzles you have solved in each game
 = ゲーム画面: 各ゲームで解いたパズル

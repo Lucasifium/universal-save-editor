@@ -45,8 +45,8 @@ pub fn with<R>(spec: &str, f: impl FnOnce() -> R) -> R {
 }
 
 /// The names the value at `p` can be set to on the screen being drawn, with the value it has now.
-pub fn at(p: &str, v: &Value) -> Option<Named> {
-    let picks = NOW.get().iter().find(|g| g.at.iter().any(|a| fits(a, p)))?;
+pub fn at(p: &str, v: &Value, root: &Value) -> Option<Named> {
+    let picks = NOW.get().iter().find(|g| g.at.iter().any(|a| fits(a, p, root)))?;
     let raw = match v {
         Value::String(s) => s.clone(),
         Value::Number(n) => n.to_string(),
@@ -64,12 +64,28 @@ fn position(picks: &Picks, raw: &str) -> Option<usize> {
     })
 }
 
-fn fits(at: &str, p: &str) -> bool {
-    let (mut a, mut p) = (at.split('/'), p.split('/'));
+/// A `=?name=value` step stands for the entry whose field `name` holds that text.
+fn fits(at: &str, p: &str, root: &Value) -> bool {
+    let mut a = at.split('/');
+    let mut steps = p.split('/');
+    let mut seen = 0;
     loop {
-        match (a.next(), p.next()) {
+        match (a.next(), steps.next()) {
             (None, None) => return true,
-            (Some(x), Some(y)) if x == "*" || x == y => {}
+            (Some(x), Some(y)) => {
+                seen += 1;
+                let named = x.strip_prefix("=?").and_then(|x| x.split_once('='));
+                if let Some((field, wanted)) = named.filter(|_| x != y) {
+                    let field = field.replace("~1", "/").replace("~0", "~");
+                    let prefix: Vec<&str> = p.split('/').take(seen).collect();
+                    let held = root.pointer(&prefix.join("/")).and_then(|e| e.get(&field));
+                    if held.and_then(Value::as_str) != Some(wanted) {
+                        return false;
+                    }
+                } else if x != "*" && x != y {
+                    return false;
+                }
+            }
             _ => return false,
         }
     }
@@ -102,17 +118,24 @@ mod tests {
     use serde_json::json;
 
     #[test]
+    fn a_step_naming_a_field_matches_that_entry() {
+        let root = json!({"param": [{"@name": "speech", "#text": "EN"}, {"@name": "text", "#text": "EN"}]});
+        assert!(fits("/param/=?@name=speech/#text", "/param/0/#text", &root));
+        assert!(!fits("/param/=?@name=speech/#text", "/param/1/#text", &root));
+    }
+
+    #[test]
     fn names_for_numbers_and_texts() {
         register("picks test", vec![Picks { at: vec!["/items/*".into()], ids: vec!["3".into(), "Pie".into()], names: Arc::new(vec!["Pencil".into(), "Snail Pie".into()]) }]);
         with("picks test", || {
-            let n = at("/items/0", &json!(3)).unwrap();
+            let n = at("/items/0", &json!(3), &Value::Null).unwrap();
             assert_eq!((n.shown.as_str(), n.value("Pencil", &json!(8))), ("Pencil", Some(json!(3))));
             assert_eq!(n.value("Pencil", &json!("8.000000")), Some(json!("3.000000")));
-            assert_eq!(at("/items/0", &json!("3.000000")).unwrap().shown, "Pencil");
-            assert_eq!(at("/items/1", &json!("Pie")).unwrap().shown, "Snail Pie");
-            assert_eq!(at("/items/1", &json!(99)).unwrap().shown, "99");
-            assert!(at("/items/1/2", &json!(3)).is_none() && at("/other", &json!(3)).is_none());
+            assert_eq!(at("/items/0", &json!("3.000000"), &Value::Null).unwrap().shown, "Pencil");
+            assert_eq!(at("/items/1", &json!("Pie"), &Value::Null).unwrap().shown, "Snail Pie");
+            assert_eq!(at("/items/1", &json!(99), &Value::Null).unwrap().shown, "99");
+            assert!(at("/items/1/2", &json!(3), &Value::Null).is_none() && at("/other", &json!(3), &Value::Null).is_none());
         });
-        assert!(at("/items/0", &json!(3)).is_none());
+        assert!(at("/items/0", &json!(3), &Value::Null).is_none());
     }
 }

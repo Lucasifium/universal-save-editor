@@ -59146,6 +59146,21 @@ Place 4
 Place 5
 = Miejsce 5
 
+Place 6
+= Miejsce 6
+
+Place 7
+= Miejsce 7
+
+Place 8
+= Miejsce 8
+
+Place 9
+= Miejsce 9
+
+Place 10
+= Miejsce 10
+
 Poké Flute
 = Poké Flet
 
@@ -82969,6 +82984,12 @@ Slot 3: eggs
 
 All eggs
 = Wszystkie jaja
+
+kind
+= rodzaj
+
+rounds
+= naboje
 
 Game screen: the puzzles you have solved in each game
 = Ekran gry: łamigłówki rozwiązane w każdej grze
