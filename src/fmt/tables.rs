@@ -53,6 +53,7 @@
 //!   and what goes over 65,535 counts as 1 in the next step.
 //! - `!twinsum|4|944|0`: the sum of the bytes as numbers from -128 to 127, a u16, and behind it
 //!   the same with every bit turned over. Its own four bytes count as -2, as they add up to that.
+//! - `!u16bytes|48|16880|40`: the sum of all u16s, kept as two u32s at 0x40: its second byte, then its first.
 //! - `!mc02|20b4|67c9|20a4`: the sum in EA's MC02 files, a u32.
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
 //!   where it was right.
@@ -98,6 +99,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_project_phantasma.txt"),
     include_str!("tables/azure_dreams.txt"),
     include_str!("tables/baten_kaitos.txt"),
+    include_str!("tables/budokai_tenkaichi_3.txt"),
     include_str!("tables/baten_kaitos_hd.txt"),
     include_str!("tables/baten_kaitos_origins.txt"),
     include_str!("tables/battlestar_galactica.txt"),
@@ -240,6 +242,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/naruto_path_of_the_ninja.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
+    include_str!("tables/one_piece_burning_blood.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/onimusha_warlords.txt"),
@@ -406,6 +409,8 @@ enum How {
     Crc16Back,
     Evermore,
     Mc02,
+    /// The sum of all u16s, its two lowest bytes written as a u32 each, the higher one first.
+    U16Bytes,
     /// Started from 0 and turned over, with the checksum's own place as zero.
     Crc32Zero,
     /// Like `Crc16`, with the bits left as they are.
@@ -486,6 +491,10 @@ impl Sum {
                     b.reverse();
                 }
                 return Some(b);
+            }
+            How::U16Bytes => {
+                let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
+                return Some([(sum >> 8) as u8, 0, 0, 0, sum as u8, 0, 0, 0].to_vec());
             }
             How::Sha1 => {
                 use sha1::{Digest, Sha1};
@@ -645,6 +654,7 @@ impl Table {
                             let how = if name == "xor" { How::Xor { unit, plus } } else { How::Add { unit, plus, negative: name == "negsum", signed: name == "signed" } };
                             Sum { optional, how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? }
                         }
+                        "u16bytes" => Sum { optional, how: How::U16Bytes, size: 8, from: h(1)?, to: h(2)?, at: h(3)? },
                         "mc02" => Sum { optional, how: How::Mc02, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32z" => Sum { optional, how: How::Crc32Zero, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "placesum" => Sum { optional, how: How::Places { unit: size(2)? }, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? },

@@ -1,0 +1,9 @@
+name = "Treasure Planet: Battle at Procyon"
+tab = "Campaign"
+accent = [60, 130, 160]
+kind = "Treasure Planet: Battle at Procyon save"
+markers = ["/Victory points"]
+subtitle = '''A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.'''
+tiles = [
+    ["Victory points", "/Victory points"],
+]
