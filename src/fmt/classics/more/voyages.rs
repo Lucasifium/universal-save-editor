@@ -38,7 +38,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         }
         "s3k" if d.len() <= 0x10000 => one(SONIC_BLOCKS.iter().any(|b| !sonic_slots(d, b).is_empty())),
         "soleil" if d.len() <= 0x10000 => (0..4).map(|s| (name(s), s * 0x800)).filter(|&(_, at)| has(d, at + 2, b"RAGN") && has(d, at + 0xAA, &soleil_sum(d, at))).collect(),
-        "top" => one(d.len() == 0x2000 && ps1::is_save(d, 1) && le32_or_0(d, 0x1FFC) != 0 && has(d, 0x5FC, &phantasia_sum(d, 0x400, 0x5FC)) && has(d, 0x1FFC, &phantasia_sum(d, 0, 0x1FFC))),
+        "top" => one(d.len() == 0x2000 && ps1::is_save(d, 1) && le32_or_0(d, 0x1FFC) != 0 && le32_or_0(d, 0x5FC) != 0 && has(d, 0x5FC, &phantasia_sum(d, 0x400, 0x5FC)) && has(d, 0x1FFC, &phantasia_sum(d, 0, 0x1FFC))),
         _ => library::slots(key, d),
     }
 }
@@ -432,6 +432,7 @@ pub fn sample(key: &str) -> Vec<u8> {
         "soleil" => put(&mut d, 2, b"RAGN"),
         "top" => {
             put(&mut d, 0, b"SC\x12\x01");
+            d[0x400] = 1;
             for i in 0..8 {
                 put(&mut d, 0x600 + i * HERO, &[i as u8 + 1, 0, 1, 0, 0, 0, 0, 0, 10]);
                 put(&mut d, 0x614 + i * HERO, &[100, 0, 110, 0, 90, 0, 10, 0, 10, 0, 10]);

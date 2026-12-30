@@ -1,0 +1,26 @@
+!kind|Ace Combat 2 save
+!size|2000
+!slots|21c|8|560
+!not|c|u32
+!le|30|u8|1|1|16
+!sum|u32|u8|0|218|218
+@open|0=No|1=Yes
+Pilot>Money|8|u32|0..9999990
+Aircraft>A-4|30|u8|@open
+Aircraft>F-4|31|u8|@open
+Aircraft>CF-C7|32|u8|@open
+Aircraft>A-6|33|u8|@open
+Aircraft>F-16|34|u8|@open
+Aircraft>X-29|35|u8|@open
+Aircraft>A-10|36|u8|@open
+Aircraft>MiG-29|37|u8|@open
+Aircraft>F-14|38|u8|@open
+Aircraft>F-117A|39|u8|@open
+Aircraft>R-M01|3a|u8|@open
+Aircraft>EF-2000|3b|u8|@open
+Aircraft>F/A-18E|3c|u8|@open
+Aircraft>Su-35|3d|u8|@open
+Aircraft>YF-23A|3e|u8|@open
+Aircraft>F-22|3f|u8|@open
+!whole
+!is|4|8260826282648262826e826c8261826082738251

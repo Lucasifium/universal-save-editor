@@ -1,5 +1,5 @@
-//! Dino Crisis 2 (PC) saves (`SAVE00.DAT`): the block of the console's memory card, with its title
-//! and picture, then the game's data. No checksum. Weapons and items share one table of twelve
+//! Dino Crisis 2 saves, for PC (`SAVE00.DAT`) and PlayStation: the block of the memory card, with its
+//! title and picture, then the game's data. No checksum. Weapons and items share one table of twelve
 //! bytes a slot: owned, number, shots fired, what is left and the most the slot holds.
 
 use super::bytes::le16;
@@ -9,7 +9,10 @@ use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Dino Crisis 2 save";
+const PLAYSTATION: &str = "Dino Crisis 2 (PlayStation) save";
 const SIZE: usize = 1524;
+/// A block of the memory card.
+const BLOCK: usize = 0x2000;
 /// "DINO CRISIS2" in the wide letters the memory card shows.
 const TITLE: &[u8] = b"\x82\x63\x82\x68\x82\x6d\x82\x6e\x81\x40\x82\x62\x82\x71\x82\x68\x82\x72\x82\x68\x82\x72\x82\x51";
 const TIME: usize = 0x10C;
@@ -47,7 +50,7 @@ const ITEMS: [(u8, &str); 5] = [
 ];
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && d.starts_with(b"SC") && d[4..].starts_with(TITLE)
+    (d.len() == SIZE || d.len() == BLOCK) && d.starts_with(b"SC") && d[4..].starts_with(TITLE)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -84,7 +87,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(b.finish(if d.len() == BLOCK { PLAYSTATION } else { KIND }, Checksum::None))
 }
 
 #[cfg(test)]
@@ -126,6 +129,9 @@ mod tests {
         let changed = d.iter().zip(&new).filter(|(a, b)| a != b).count();
         assert_eq!(changed, 6);
         assert!(parse(&d[1..]).is_err());
+        let mut card = d;
+        card.resize(BLOCK, 0);
+        assert_eq!(parse(&card).unwrap().kind_name, PLAYSTATION);
     }
 
     /// Runs of edits save and read back.

@@ -1,0 +1,41 @@
+name = "Arc the Lad (PlayStation)"
+tab = "Party"
+accent = [190, 60, 50]
+kind = "Arc the Lad save"
+markers = ["/Characters/Arc/Level", "/Items/Herb"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts."
+tiles = []
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Attack", "/Attack"],
+    ["Magic", "/Magic"],
+    ["Defense", "/Defense"],
+    ["Agility", "/Agility"],
+    ["Range", "/Range"],
+    ["Jump", "/Jump"],
+    ["Throw", "/Throw"],
+    ["Catch", "/Catch"],
+    ["Counterattack", "/Counterattack"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Amount", ""]]
+
+[[tables]]
+title = "Artifacts"
+path = "/Artifacts"
+name = []
+cols = [["Amount", ""]]
