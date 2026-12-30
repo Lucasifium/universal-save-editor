@@ -1,0 +1,15 @@
+!kind|Lufia: Curse of the Sinistrals save
+!size|40000
+!slots|710|2|30
+!not|24|u16
+!le|24|u16|99
+!crc32|4|710|0
+!whole
+!text|0|EST2
+General>Gold|10|u32|0..999999
+%Characters|24|36|Maxim=0|Selan=1|Guy=2|Artea=3|Tia=4|Dekar=5
+?0|u16|99
+Level|0|u16|1..99
+Experience|2c|u32|-
+Strength|a|u16|0..999
+%

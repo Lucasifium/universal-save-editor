@@ -1,0 +1,54 @@
+name = "Rhapsody: A Musical Adventure (DS, emulator saves)"
+tab = "Characters"
+accent = [220, 100, 140]
+kind = "Rhapsody: A Musical Adventure DS save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["SP", "/SP"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["SP", "/SP"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/General/Money"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["SP", "/SP"]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Money", "/Slot 4/General/Money"],
+]
+
+[[tables]]
+title = "Slot 4: characters"
+path = "/Slot 4/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["SP", "/SP"]]

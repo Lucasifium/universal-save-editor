@@ -505,7 +505,8 @@ pub enum Layer {
     Kh3 { account: String },
     /// DeSmuME `.dsv`: the footer after the raw DS save, kept as it is.
     Dsv { footer: Arc<Vec<u8>> },
-    /// Action Replay Max DS `.duc`: 500 bytes of its own before the raw DS save, kept as they are.
+    /// Action Replay Max DS `.duc`: 500 bytes of its own before the raw DS save (0xA4 in the first
+    /// ones), kept as they are.
     Duc { header: Arc<Vec<u8>> },
     /// Civilization V `.Civ5Save`: an uncompressed header, then the game as one zlib stream
     /// cut into chunks of up to 64 KiB, each after its u32 length (`chunked`; very old saves
@@ -2534,8 +2535,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(at) = fmt::memcard::dsv_split(data) {
         return Some((Layer::Dsv { footer: Arc::new(data[at..].to_vec()) }, data[..at].to_vec()));
     }
-    if data.len() > 500 && data.starts_with(b"ARDS000000000001") {
-        return Some((Layer::Duc { header: Arc::new(data[..500].to_vec()) }, data[500..].to_vec()));
+    if let Some(at) = fmt::memcard::duc_split(data) {
+        return Some((Layer::Duc { header: Arc::new(data[..at].to_vec()) }, data[at..].to_vec()));
     }
     if let Some(json) = fmt::aot3::open(data) {
         ctx.hint = Some(tx("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.").into());

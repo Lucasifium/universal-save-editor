@@ -1,0 +1,57 @@
+name = "Children of Mana (DS, emulator saves)"
+tab = "General"
+accent = [60, 150, 110]
+kind = "Children of Mana save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+]
+
+[[sections]]
+title = "Slot 1: items"
+rows = [
+    ["Gumdrop", "/Slot 1/Items/Gumdrop"],
+    ["Chocochomp", "/Slot 1/Items/Chocochomp"],
+    ["Magic Walnut", "/Slot 1/Items/Magic Walnut"],
+    ["Pep Root", "/Slot 1/Items/Pep Root"],
+    ["Stardust Herb", "/Slot 1/Items/Stardust Herb"],
+    ["Angel's Grail", "/Slot 1/Items/Angel's Grail"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+]
+
+[[sections]]
+title = "Slot 2: items"
+rows = [
+    ["Gumdrop", "/Slot 2/Items/Gumdrop"],
+    ["Chocochomp", "/Slot 2/Items/Chocochomp"],
+    ["Magic Walnut", "/Slot 2/Items/Magic Walnut"],
+    ["Pep Root", "/Slot 2/Items/Pep Root"],
+    ["Stardust Herb", "/Slot 2/Items/Stardust Herb"],
+    ["Angel's Grail", "/Slot 2/Items/Angel's Grail"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/General/Money"],
+]
+
+[[sections]]
+title = "Slot 3: items"
+rows = [
+    ["Gumdrop", "/Slot 3/Items/Gumdrop"],
+    ["Chocochomp", "/Slot 3/Items/Chocochomp"],
+    ["Magic Walnut", "/Slot 3/Items/Magic Walnut"],
+    ["Pep Root", "/Slot 3/Items/Pep Root"],
+    ["Stardust Herb", "/Slot 3/Items/Stardust Herb"],
+    ["Angel's Grail", "/Slot 3/Items/Angel's Grail"],
+]

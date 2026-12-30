@@ -1,0 +1,26 @@
+name = "Sonic Rush Adventure (DS, emulator saves)"
+tab = "General"
+accent = [40, 110, 220]
+kind = "Sonic Rush Adventure save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Rings", "/General/Rings"],
+]
+
+[[sections]]
+title = "Materials"
+rows = [
+    ["Blue", "/Materials/Blue"],
+    ["Iron", "/Materials/Iron"],
+    ["Green", "/Materials/Green"],
+    ["Bronze", "/Materials/Bronze"],
+    ["Red", "/Materials/Red"],
+    ["Silver", "/Materials/Silver"],
+    ["Aqua", "/Materials/Aqua"],
+    ["Gold", "/Materials/Gold"],
+    ["Black", "/Materials/Black"],
+]

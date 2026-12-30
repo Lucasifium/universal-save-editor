@@ -1,0 +1,12 @@
+!kind|Drone Tactics save
+!size|40000
+!size|10000
+!slots|718|2|73c
+!not|0|u32
+!crc16arc|4|38c|0|ffff
+!whole
+!text|0|TGM
+General>Ore|380|u32|0..9999999
+%Units|16|1c|Heracros=0|Butrfree=1|Pinser=2|Beedrill=3|Honey-B=4|D-Scythe=5|Clove-R=6|Hopp-R=7|Friz-B=8|Sev-N=9|Grand-E=10|R-Nej=11|Nyght-R=12|Jet-I=13|Kris-T=14|Dor-O=15
+Experience|10|u16|0..9999
+%

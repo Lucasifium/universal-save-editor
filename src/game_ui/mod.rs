@@ -179,6 +179,13 @@ pub fn spec_texts() -> Vec<&'static str> {
     out.extend(crate::fmt::zomboid::labels());
     out
 }
+
+/// The names of the drop-downs and of the table rows of one data/games file, for the
+/// translation tests.
+#[cfg_attr(not(test), allow(dead_code))]
+pub fn definition_words(text: &str) -> (Vec<(String, Vec<String>)>, Vec<String>) {
+    simple::definition_words(text)
+}
 mod starbound;
 mod survival;
 mod terraria;

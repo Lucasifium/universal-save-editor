@@ -2093,7 +2093,7 @@ Assist shards
 = 援助碎片
 
 Attack power
-= Attack power
+= 攻擊強度
 
 BTC
 = BTC
@@ -2426,7 +2426,7 @@ Max grenades
 = 手榴彈上限
 
 Max shield
-= Max shield
+= 最大護盾
 
 Mean McCluckin
 = 米恩·麥克魯金
@@ -2456,7 +2456,7 @@ MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wi
 = AppData\LocalLow\aheartfulofgames\mutants_unleashed 中的 MutantsSaveData1。智慧、代幣、戰鬥碎片、天數和每位盟友的等級。請先關閉遊戲。
 
 New game plus
-= New game plus
+= 二週目
 
 Owls
 = 貓頭鷹
@@ -83749,6 +83749,1579 @@ Can be played
 Won, perfect
 = 完美通關
 
+# data files: tabs, choices and rows
+Europa
+= Europa
+
+Trucker
+= 卡車司機
+
+Fugitive
+= 逃犯
+
+Journey
+= 旅程
+
+Ezio
+= Ezio
+
+Envoy
+= 使節
+
+Indra
+= Indra
+
+Trace
+= Trace
+
+Koh
+= Koh
+
+The Kid
+= The Kid
+
+Riddler
+= Riddler
+
+Madelyn
+= Madelyn
+
+Evan
+= Evan
+
+Rapture
+= Rapture
+
+Vasilisa
+= Vasilisa
+
+Bloodstained
+= Bloodstained
+
+Hoard
+= 寶藏
+
+Shelia
+= Shelia
+
+Team Snakemouth
+= Team Snakemouth
+
+Investigator
+= 調查員
+
+Journal
+= 日誌
+
+Giraffe
+= 長頸鹿
+
+Dracula
+= Dracula
+
+Chibi-Robo
+= Chibi-Robo
+
+Chocobo
+= Chocobo
+
+Revenant
+= 歸來者
+
+Rodan
+= Rodan
+
+Dawn
+= Dawn
+
+Crash
+= Crash
+
+Nights
+= 夜晚
+
+Lea
+= Lea
+
+Rally
+= 拉力賽
+
+Ring altar
+= 指環祭壇
+
+Slayer
+= 殺手
+
+Crow
+= Crow
+
+Diver
+= 潛水員
+
+Sleuth
+= 偵探
+
+Scribbler
+= Scribbler
+
+TK
+= TK
+
+Arrakis
+= Arrakis
+
+Galand
+= Galand
+
+Lilac
+= Lilac
+
+Jesse
+= Jesse
+
+Racer
+= 賽車手
+
+Forager
+= 採集者
+
+Fort
+= 堡壘
+
+Exorcist
+= 驅魔師
+
+Goat
+= 山羊
+
+Gene
+= Gene
+
+Sheriff
+= 警長
+
+Office
+= 辦公室
+
+Kat
+= Kat
+
+De Sardet
+= De Sardet
+
+Grave
+= Grave
+
+Starbase
+= 星際基地
+
+Major O'Neil
+= Major O'Neil
+
+Helldiver
+= Helldiver
+
+Kingdoms
+= 王國
+
+Clubhouse
+= 俱樂部會所
+
+Casino
+= 賭場
+
+Finds
+= 發現
+
+Trooper
+= 士兵
+
+Itta
+= Itta
+
+Jak
+= Jak
+
+Kave
+= Kave
+
+Ariane
+= Ariane
+
+Islands
+= 島嶼
+
+Retirement
+= 退休
+
+Riku / Sora
+= Riku / Sora
+
+Graham
+= Graham
+
+Gwydion
+= Gwydion
+
+Rosella
+= Rosella
+
+Alexander
+= Alexander
+
+Kirby
+= Kirby
+
+Klonoa
+= Klonoa
+
+Tabby
+= Tabby
+
+Helirin
+= Helirin
+
+Laura
+= Laura
+
+Larry
+= Larry
+
+Castle
+= 城堡
+
+Adam
+= Adam
+
+Babo
+= Babo
+
+Roster
+= 陣容
+
+Molty
+= Molty
+
+Racers
+= 賽車手
+
+Brothers
+= 兄弟
+
+Abbey
+= 修道院
+
+Dean
+= Dean
+
+PMC
+= PMC
+
+Talion
+= Talion
+
+Semilla
+= Semilla
+
+Marina
+= Marina
+
+Bunker
+= 地堡
+
+Kaho
+= Kaho
+
+Striver
+= Striver
+
+Jack Pepper
+= Jack Pepper
+
+Woody
+= Woody
+
+Heaven
+= 天堂
+
+Lucky
+= Lucky
+
+Travis
+= Travis
+
+Bunk Bed Junction
+= Bunk Bed Junction
+
+Amaterasu
+= Amaterasu
+
+Pirates
+= 海賊
+
+Samanosuke
+= Samanosuke
+
+Cutter
+= Cutter
+
+Over the Hill
+= Over the Hill
+
+Kitchens
+= 廚房
+
+Overlord
+= Overlord
+
+Pac-Man
+= Pac-Man
+
+Jobski
+= Jobski
+
+Haruspex
+= Haruspex
+
+Adrienne
+= Adrienne
+
+Postal Dude
+= Postal Dude
+
+Prey
+= Prey
+
+Sectors
+= 區域
+
+Rad
+= Rad
+
+Rambo
+= Rambo
+
+Ratchet & Clank
+= Ratchet & Clank
+
+Reign
+= Reign
+
+Ethan
+= Ethan
+
+Ward
+= Ward
+
+Manor
+= 莊園
+
+Scrapnaut
+= Scrapnaut
+
+Shantae
+= Shantae
+
+Shelter
+= 避難所
+
+Anomalies
+= 異常
+
+Shrek
+= Shrek
+
+SIGNALIS
+= SIGNALIS
+
+Simon
+= Simon
+
+Skul
+= Skul
+
+Seth
+= Seth
+
+Inkling
+= Inkling
+
+Spyro
+= Spyro
+
+Lylat
+= Lylat
+
+Kyle
+= Kyle
+
+Mara
+= Mara
+
+Community
+= 社群
+
+Bikers
+= 車手
+
+Stray
+= Stray
+
+Styx
+= Styx
+
+Eshe
+= Eshe
+
+Plumber
+= 水管工
+
+Redgi
+= Redgi
+
+Zelda
+= Zelda
+
+Terabytes
+= 太位元組
+
+Tribes
+= 部落
+
+Taran
+= Taran
+
+Cyrus
+= Cyrus
+
+Heist
+= 劫案
+
+Majora
+= Majora
+
+Link
+= Link
+
+Clone
+= 複製人
+
+Contestant
+= 參賽者
+
+Springfield
+= Springfield
+
+Landlord
+= 房東
+
+Clementine
+= Clementine
+
+Bigby
+= Bigby
+
+Last day
+= 最後一天
+
+Lunais
+= Lunais
+
+TABS
+= TABS
+
+Limits
+= 限制器
+
+Turnip Boy
+= Turnip Boy
+
+Chicken Horse
+= Chicken Horse
+
+Clover
+= Clover
+
+Metro
+= 地鐵
+
+To-do list
+= 待辦清單
+
+Crawlers
+= Crawlers
+
+Moonrider
+= Moonrider
+
+Prisoner
+= 囚犯
+
+Train
+= 列車
+
+Robospider
+= Robospider
+
+Cadmus
+= Cadmus
+
+Coder
+= 程式設計師
+
+Kara
+= Kara
+
+Burrow
+= 地洞
+
+Command
+= 指揮部
+
+Yoku
+= Yoku
+
+Story run
+= 劇情流程
+
+Zorro
+= Zorro
+
+SoulCalibur
+= SoulCalibur
+
+Goemon
+= Goemon
+
+Gecko
+= Gecko
+
+Leon
+= Leon
+
+Bracers
+= Bracers
+
+Paper Mario
+= Paper Mario
+
+Banjo-Tooie
+= Banjo-Tooie
+
+DK64
+= DK64
+
+Alucard
+= Alucard
+
+Squall
+= Squall
+
+Ramza
+= Ramza
+
+Bandicoot
+= Bandicoot
+
+Dante
+= Dante
+
+SaGa
+= SaGa
+
+Lunar
+= Lunar
+
+Mega Man
+= Mega Man
+
+Doctrine
+= 教條
+
+Lord
+= 領主
+
+Cult
+= 教團
+
+Products
+= 產品
+
+Inkwell Isle
+= Inkwell Isle
+
+Dimensions
+= 次元
+
+Space program
+= 太空計畫
+
+Booker
+= Booker
+
+Prison
+= 監獄
+
+Pinocchio
+= Pinocchio
+
+Clicker
+= 點擊器
+
+Banjo
+= Banjo
+
+Nathan
+= Nathan
+
+Juste
+= Juste
+
+Soma
+= Soma
+
+Shanoa
+= Shanoa
+
+Finland
+= Finland
+
+Saga
+= 傳奇
+
+Settler
+= 拓荒者
+
+Fallgrim
+= Fallgrim
+
+Harbinger
+= 先驅者
+
+Cal Kestis
+= Cal Kestis
+
+President
+= 總統
+
+Marcus
+= Marcus
+
+Albion
+= Albion
+
+Jianghu
+= Jianghu
+
+Hugh & Diana
+= Hugh & Diana
+
+Wei
+= Wei
+
+Kongs
+= Kongs
+
+Report
+= 報告
+
+Bonecharms
+= 骨符
+
+Corvo
+= Corvo
+
+Aveline
+= Aveline
+
+Edward
+= Edward
+
+Shay
+= Shay
+
+Arno
+= Arno
+
+Frye twins
+= 弗萊姊弟
+
+Bayek
+= Bayek
+
+Misthios
+= Misthios
+
+Kart
+= 卡丁車
+
+Clash
+= Clash
+
+Cowpoke
+= 牛仔
+
+Youtuber
+= YouTuber
+
+Icarus
+= Icarus
+
+Not played
+= 未遊玩
+
+Unavailable
+= 無法使用
+
+Breacher
+= 破門手
+
+Intimidator
+= 威懾者
+
+Kicker
+= 踢門手
+
+Morale Officer
+= 士氣官
+
+Negotiator
+= 談判員
+
+Paramedic
+= 急救員
+
+SBAGS
+= SBAGS
+
+Improved
+= 改良
+
+High End
+= 高端
+
+Unrivaled
+= 無雙
+
+English
+= 英語
+
+French
+= 法語
+
+Italian
+= 義大利語
+
+German
+= 德語
+
+Spanish
+= 西班牙語
+
+Polish
+= 波蘭語
+
+Russian
+= 俄語
+
+Pacifist
+= 和平
+
+Genocide
+= 屠殺
+
+Handgun rounds
+= 手槍彈藥
+
+Shotgun rounds
+= 霰彈
+
+Grenade rounds
+= 榴彈
+
+Magnum rounds
+= 麥格農彈藥
+
+Assault rifle rounds
+= 突擊步槍彈藥
+
+Automatic
+= 自動
+
+Teacher
+= 老師
+
+Professor
+= 教授
+
+Straight
+= 直形
+
+Wavy
+= 波浪形
+
+Bicolor
+= 雙色
+
+Striped
+= 條紋
+
+Thorns
+= 尖刺
+
+Flowers 1
+= 花朵 1
+
+Stars 1
+= 星星 1
+
+Stars 2
+= 星星 2
+
+Arrow
+= 箭頭
+
+Flowers 2
+= 花朵 2
+
+Light blue and yellow
+= 淺藍和黃色
+
+Yellow and purple
+= 黃色和紫色
+
+Red and light blue
+= 紅色和淺藍
+
+Blue and yellow
+= 藍色和黃色
+
+Green and blue
+= 綠色和藍色
+
+Blinking red
+= 紅色閃爍
+
+Blinking rainbow
+= 彩虹閃爍
+
+Double
+= 雙倍
+
+Normal armor
+= 普通鎧甲
+
+Gold armor
+= 黃金鎧甲
+
+Normal shield
+= 普通盾牌
+
+Silver shield
+= 銀盾
+
+Gold shield
+= 金盾
+
+Solved (Read)
+= 已解開（已讀）
+
+Not available
+= 未上架
+
+On sale
+= 出售中
+
+Not completed
+= 未完成
+
+With laser sight
+= 附雷射瞄準器
+
+Normal ammo
+= 普通彈藥
+
+No medal
+= 無獎牌
+
+Type 1
+= 類型 1
+
+Type 2
+= 類型 2
+
+Type 3
+= 類型 3
+
+Type 4
+= 類型 4
+
+Type 5
+= 類型 5
+
+Type 6
+= 類型 6
+
+Unread
+= 未讀
+
+Interplanetary
+= 行星際
+
+Hyperdrive Class 1
+= 超光速引擎 1 級
+
+Hyperdrive Class 2
+= 超光速引擎 2 級
+
+Hyperdrive Class 3
+= 超光速引擎 3 級
+
+Hyperdrive Class 4
+= 超光速引擎 4 級
+
+Hyperdrive Class 5
+= 超光速引擎 5 級
+
+Hyperdrive Class 6
+= 超光速引擎 6 級
+
+Hyperdrive Class 7
+= 超光速引擎 7 級
+
+Hyperdrive Class 8
+= 超光速引擎 8 級
+
+Military Class 1
+= 軍用 1 級
+
+Military Class 2
+= 軍用 2 級
+
+Military Class 3
+= 軍用 3 級
+
+Military Class 4
+= 軍用 4 級
+
+Unseen
+= 未見過
+
+Shared
+= 已分享
+
+Seen and shared
+= 已見過並分享
+
+Hidden
+= 隱藏
+
+Appearing
+= 出現中
+
+Trainee
+= 學員
+
+Cadet
+= 軍校學員
+
+Ensign
+= 少尉
+
+Flight Leader
+= 分隊長
+
+Squad Leader
+= 中隊長
+
+Gold Leader
+= 金色中隊長
+
+Line Admiral
+= 前線上將
+
+Fleet Admiral
+= 艦隊上將
+
+Supreme Allied Commander
+= 盟軍最高指揮官
+
+Game Cleared
+= 遊戲通關
+
+Insanity
+= 瘋狂
+
+Suicide
+= 自殺
+
+Maniacal
+= 狂暴
+
+Zinglon
+= Zinglon
+
+Motorbike
+= 機車
+
+Quad
+= 四輪機車
+
+SxS
+= SxS
+
+Warrior 1
+= 戰士 1
+
+Warrior 2
+= 戰士 2
+
+Warrior 3
+= 戰士 3
+
+Warrior 4
+= 戰士 4
+
+Warrior 5
+= 戰士 5
+
+Warrior 6
+= 戰士 6
+
+Warrior 7
+= 戰士 7
+
+Warrior 8
+= 戰士 8
+
+Warrior 9
+= 戰士 9
+
+Warrior 10
+= 戰士 10
+
+Warrior 11
+= 戰士 11
+
+Warrior 12
+= 戰士 12
+
+Warrior 13
+= 戰士 13
+
+Warrior 14
+= 戰士 14
+
+Warrior 15
+= 戰士 15
+
+Warrior 16
+= 戰士 16
+
+Warrior 17
+= 戰士 17
+
+Warrior 18
+= 戰士 18
+
+Warrior 19
+= 戰士 19
+
+Warrior 20
+= 戰士 20
+
+Adventure chest
+= 冒險寶箱
+
+Armor speed
+= 護甲速度
+
+Coins from chest
+= 寶箱金幣
+
+Damage gadget
+= 道具傷害
+
+Damage weapon
+= 武器傷害
+
+Elixir dmg upgrade
+= 藥劑傷害升級
+
+Elixir from chest
+= 寶箱藥劑
+
+Elixir heal upgrade
+= 藥劑治療升級
+
+Elixir talent bonus
+= 藥劑天賦加成
+
+Energy restore bonus
+= 能量恢復加成
+
+Food from chest
+= 寶箱食物
+
+Health bonus
+= 生命加成
+
+Health for move
+= 移動回復生命
+
+Mage cauldron
+= 法師大鍋
+
+Material conversion
+= 材料轉換
+
+Material for boss
+= 首領材料
+
+Resurrection
+= 復活
+
+Shop extra lot
+= 商店額外商品
+
+Shop sale
+= 商店折扣
+
+Smith set
+= 鐵匠套裝
+
+Smith set upgrade
+= 鐵匠套裝升級
+
+Start equip
+= 初始裝備
+
+Start food bonus
+= 初始食物加成
+
+Tools drop
+= 工具掉落
+
+Finisher damage 1
+= 終結技傷害 1
+
+Finisher damage 2
+= 終結技傷害 2
+
+Finisher damage 3
+= 終結技傷害 3
+
+Melee damage 1
+= 近戰傷害 1
+
+Melee damage 2
+= 近戰傷害 2
+
+Movement speed 1
+= 移動速度 1
+
+Movement speed 2
+= 移動速度 2
+
+Movement speed 3
+= 移動速度 3
+
+Parry damage 1
+= 招架傷害 1
+
+Parry damage 2
+= 招架傷害 2
+
+Parry damage 3
+= 招架傷害 3
+
+Parry radius 1
+= 招架範圍 1
+
+Parry radius 2
+= 招架範圍 2
+
+Parry radius 3
+= 招架範圍 3
+
+Ranged damage 1
+= 遠程傷害 1
+
+Ranged damage 2
+= 遠程傷害 2
+
+Ranged damage 3
+= 遠程傷害 3
+
+Special moves 1
+= 特殊招式 1
+
+Special moves 2
+= 特殊招式 2
+
+Transformation speed 1
+= 變身速度 1
+
+Transformation speed 2
+= 變身速度 2
+
+DJ Subatomic Supernova
+= DJ Subatomic Supernova
+
+Sayu
+= Sayu
+
+Yinu
+= Yinu
+
+Tatiana
+= Tatiana
+
+DK West
+= DK West
+
+World 1, level 1
+= 世界 1，第 1 關
+
+World 1, level 1 (part 2)
+= 世界 1，第 1 關（第 2 部分）
+
+World 1, level 2
+= 世界 1，第 2 關
+
+World 1, level 2 (part 2)
+= 世界 1，第 2 關（第 2 部分）
+
+World 1, level 3
+= 世界 1，第 3 關
+
+World 1, level 3 (part 2)
+= 世界 1，第 3 關（第 2 部分）
+
+World 1, level 4
+= 世界 1，第 4 關
+
+World 1, level 4 (part 2)
+= 世界 1，第 4 關（第 2 部分）
+
+World 1, level 5
+= 世界 1，第 5 關
+
+World 1, level 5 (part 2)
+= 世界 1，第 5 關（第 2 部分）
+
+World 2, level 1
+= 世界 2，第 1 關
+
+World 2, level 1 (part 2)
+= 世界 2，第 1 關（第 2 部分）
+
+World 2, level 2
+= 世界 2，第 2 關
+
+World 2, level 2 (part 2)
+= 世界 2，第 2 關（第 2 部分）
+
+World 2, level 3
+= 世界 2，第 3 關
+
+World 2, level 3 (part 2)
+= 世界 2，第 3 關（第 2 部分）
+
+World 2, level 4
+= 世界 2，第 4 關
+
+World 2, level 4 (part 2)
+= 世界 2，第 4 關（第 2 部分）
+
+World 2, level 5
+= 世界 2，第 5 關
+
+World 2, level 5 (part 2)
+= 世界 2，第 5 關（第 2 部分）
+
+World 3, level 1
+= 世界 3，第 1 關
+
+World 3, level 1 (part 2)
+= 世界 3，第 1 關（第 2 部分）
+
+World 3, level 2
+= 世界 3，第 2 關
+
+World 3, level 2 (part 2)
+= 世界 3，第 2 關（第 2 部分）
+
+World 3, level 3
+= 世界 3，第 3 關
+
+World 3, level 3 (part 2)
+= 世界 3，第 3 關（第 2 部分）
+
+World 3, level 4
+= 世界 3，第 4 關
+
+World 3, level 4 (part 2)
+= 世界 3，第 4 關（第 2 部分）
+
+World 3, level 5
+= 世界 3，第 5 關
+
+World 3, level 5 (part 2)
+= 世界 3，第 5 關（第 2 部分）
+
+World 4, level 1
+= 世界 4，第 1 關
+
+World 4, level 1 (part 2)
+= 世界 4，第 1 關（第 2 部分）
+
+World 4, level 2
+= 世界 4，第 2 關
+
+World 4, level 2 (part 2)
+= 世界 4，第 2 關（第 2 部分）
+
+World 4, level 3
+= 世界 4，第 3 關
+
+World 4, level 3 (part 2)
+= 世界 4，第 3 關（第 2 部分）
+
+World 4, level 4
+= 世界 4，第 4 關
+
+World 4, level 4 (part 2)
+= 世界 4，第 4 關（第 2 部分）
+
+World 4, level 5
+= 世界 4，第 5 關
+
+World 4, level 5 (part 2)
+= 世界 4，第 5 關（第 2 部分）
+
+Argentina
+= 阿根廷
+
+Australia
+= 澳洲
+
+Britain
+= 英國
+
+Canada
+= 加拿大
+
+Germany
+= 德國
+
+Hawaii
+= 夏威夷
+
+Nigeria
+= 奈及利亞
+
+Russia
+= 俄羅斯
+
+South Africa
+= 南非
+
+Charged plasma
+= 蓄能等離子
+
+Charged plasma upgrade
+= 蓄能等離子升級
+
+Charged missiles
+= 蓄能導彈
+
+Charged missiles upgrade
+= 蓄能導彈升級
+
+Charged bombs
+= 蓄能炸彈
+
+Charged bombs upgrade
+= 蓄能炸彈升級
+
+Charged laser
+= 蓄能雷射
+
+Charged laser upgrade
+= 蓄能雷射升級
+
+Air: basic
+= 對空：基礎
+
+Air: laser
+= 對空：雷射
+
+Air: missile
+= 對空：導彈
+
+Ground: basic
+= 對地：基礎
+
+Ground: artillery
+= 對地：火砲
+
+Ground: flamer
+= 對地：噴火
+
+Ground: flame artillery
+= 對地：燃燒火砲
+
+Ground: laser
+= 對地：雷射
+
+Ground: railgun
+= 對地：軌道砲
+
+Ground: shockwave
+= 對地：衝擊波
+
+P-3
+= P-3
+
+V1
+= V1
+
+X
+= X
+
+Game screen: each character's HP and experience
+= 遊戲畫面：每個角色的 HP 和經驗
+
+Game screen: money, and the level and stats of every character and demon
+= 遊戲畫面：金錢，以及所有角色和惡魔的等級與屬性
+
+Game screen: money and each character's HP, MP and stats
+= 遊戲畫面：金錢，以及每個角色的 HP、MP 和屬性
+
+Tamer points
+= 馴獸師點數
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= 遊戲畫面：金錢，以及每個角色的等級、經驗、HP、MP 和屬性
+
+Game screen: money and each character's experience and stats
+= 遊戲畫面：金錢，以及每個角色的經驗和屬性
+
+Devotion
+= 信仰
+
+Game screen: money and each character's level and stats
+= 遊戲畫面：金錢，以及每個角色的等級和屬性
+
+Game screen: money and each character's HP, chakra and experience
+= 遊戲畫面：金錢，以及每個角色的 HP、查克拉和經驗
+
+Game screen: money and each character's level and experience
+= 遊戲畫面：金錢，以及每個角色的等級和經驗
+
+Game screen: rings and materials
+= 遊戲畫面：金環和材料
+
+Aqua
+= 水藍
+
+Auction rating
+= 拍賣評分
+
+Slot 1: demons
+= 存檔位 1: 惡魔
+
+Slot 3: demons
+= 存檔位 3: 惡魔
+
+Slot 2: demons
+= 存檔位 2: 惡魔
+
+Game screen: zenny
+= 遊戲畫面：金幣
+
+Game screen: zenny and sub cards
+= 遊戲畫面：金幣和輔助卡片
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= 子卡片
+
+Game screen: rupees
+= 遊戲畫面：盧比
+
+Game screen: duel points
+= 遊戲畫面：決鬥點數
+
+Game screen: gold, experience and stats of every saved game
+= 遊戲畫面：每個存檔的金幣、經驗和屬性
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= 遊戲畫面：金錢和星星
+
+Game screen: ore and each unit's experience
+= 遊戲畫面：礦石以及每個單位的經驗
+
+Slot 2: units
+= 存檔位 2: 單位
+
+Slot 1: units
+= 存檔位 1: 單位
+
+Game screen: money and recovery items
+= 遊戲畫面：金錢和恢復道具
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= 遊戲畫面：金錢和友情點數
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= 遊戲畫面：金錢，以及柯爾妮特的等級、經驗、HP和SP
+
+Friendship points
+= 友情點數
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = 遊戲畫面：所有角色的等級、經驗、HP、MP 和屬性，物品和神器
 
@@ -83901,3 +85474,12 @@ Right leg hits
 
 Right arm hits
 = 右臂命中
+
+Hangar
+= 機庫
+
+Not finished
+= 未完成
+
+100% complete
+= 100% 完成

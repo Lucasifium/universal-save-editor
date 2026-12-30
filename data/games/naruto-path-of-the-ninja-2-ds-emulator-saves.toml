@@ -1,0 +1,30 @@
+name = "Naruto: Path of the Ninja 2 (DS, emulator saves)"
+tab = "Characters"
+accent = [230, 120, 30]
+kind = "Naruto: Path of the Ninja 2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Ninja"
+name = []
+cols = [["HP", "/HP"], ["Chakra", "/Chakra"], ["Experience", "/Experience"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Ninja"
+name = []
+cols = [["HP", "/HP"], ["Chakra", "/Chakra"], ["Experience", "/Experience"]]
