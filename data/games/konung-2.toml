@@ -1,0 +1,87 @@
+name = "Konung 2: Blood of Titans"
+tab = "Party"
+accent = [150, 110, 60]
+kind = "Konung 2 save"
+markers = ["/General/Gold", "/Heroes"]
+subtitle = "KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first."
+tiles = [
+    ["Gold", "/General/Gold"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Experience for the next level", "/Experience for the next level"],
+    ["Free points", "/Free points"],
+    ["Health (%)", "/Health (%)"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+name = []
+cols = [
+    ["Charisma", "/Charisma"],
+    ["Agility", "/Agility"],
+    ["Intelligence", "/Intelligence"],
+    ["Learning", "/Learning"],
+    ["Strength", "/Strength"],
+    ["Vitality", "/Vitality"],
+]
+
+[[tables]]
+title = "Attributes with equipment"
+path = "/Attributes with equipment"
+name = []
+cols = [
+    ["Charisma", "/Charisma"],
+    ["Agility", "/Agility"],
+    ["Intelligence", "/Intelligence"],
+    ["Learning", "/Learning"],
+    ["Strength", "/Strength"],
+    ["Vitality", "/Vitality"],
+]
+
+[[tables]]
+title = "Weapon skills"
+path = "/Weapon skills"
+name = []
+cols = [
+    ["Unarmed", "/Unarmed"],
+    ["Dual wielding", "/Dual wielding"],
+    ["Mortal strike", "/Mortal strike"],
+    ["Sword", "/Sword"],
+    ["Axe", "/Axe"],
+    ["Club", "/Club"],
+    ["Two-handed swords", "/Two-handed swords"],
+    ["Two-handed axe", "/Two-handed axe"],
+    ["Two-handed club", "/Two-handed club"],
+    ["Crossbow", "/Crossbow"],
+    ["Bow", "/Bow"],
+]
+
+[[tables]]
+title = "Other skills"
+path = "/Other skills"
+name = []
+cols = [
+    ["Healing", "/Healing"],
+    ["Alchemy", "/Alchemy"],
+    ["Pathfinding", "/Pathfinding"],
+    ["Merchant", "/Merchant"],
+    ["Identification", "/Identification"],
+    ["Magic", "/Magic"],
+    ["Smithing", "/Smithing"],
+    ["Masonry", "/Masonry"],
+    ["Village management", "/Village management"],
+]

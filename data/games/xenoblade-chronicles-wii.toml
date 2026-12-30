@@ -1,0 +1,35 @@
+name = "Xenoblade Chronicles (Wii)"
+tab = "Party"
+accent = [70, 140, 120]
+kind = "Xenoblade Chronicles Wii save"
+markers = ["/General/Money", "/Party"]
+subtitle = "monado0<N>. Money, the party and the level of every character. Close the emulator first."
+tiles = [
+    ["Money", "/General/Money"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Character 1", "/Party/Character 1"],
+    ["Character 2", "/Party/Character 2"],
+    ["Character 3", "/Party/Character 3"],
+    ["Character 4", "/Party/Character 4"],
+    ["Character 5", "/Party/Character 5"],
+    ["Character 6", "/Party/Character 6"],
+    ["Character 7", "/Party/Character 7"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+]

@@ -17,7 +17,7 @@
 //!   in a 32-bit number) and `u8:4:2` (two
 //!   bits from bit 4). A `+1` after the type is added to the stored number. `u16/6` is a count
 //!   kept as so many parts to one and shown in whole ones (six pellets to a shell). `i32/10` is an
-//!   amount kept in tenths. `c8`, `c16` and `c24` are decimal digits, two in a byte, and `u16r` has
+//!   amount kept in tenths, and any other number there keeps two decimals. `c8`, `c16` and `c24` are decimal digits, two in a byte, and `u16r` has
 //!   its bytes the other way around from the rest of the save. `f32` is a number with a fraction. `u16&2` is written two bytes further on as well. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
 //!   `-` for a value that is only shown (`@name-` shows its name in a list).
 
@@ -222,6 +222,11 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         }
         let (lo, hi) = limits.split_once("..").and_then(|(lo, hi)| Some((lo.parse().ok()?, hi.parse().ok()?))).ok_or_else(bad)?;
         b.ranged(&p, at, Kind::TenthsI32, lo, hi);
+        return Ok(());
+    }
+    if let Some(one) = ty.strip_prefix("i32/") {
+        let (lo, hi) = limits.split_once("..").and_then(|(a, z)| Some((a.parse().ok()?, z.parse().ok()?))).ok_or_else(bad)?;
+        b.ranged(&p, at, Kind::PartsI32(one.parse().map_err(|_| bad())?), lo, hi);
         return Ok(());
     }
     if let Some(ty) = ty.strip_suffix('r') {

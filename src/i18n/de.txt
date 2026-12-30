@@ -86127,3 +86127,501 @@ Slot 5: movies
 
 Slot 5: minigames
 = Speicherplatz 5: Minispiele
+
+main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first.
+= main.save. Chiffren, die freien Kapitel und was in jeder Mission erledigt ist. Schließe zuerst das Spiel.
+
+Cyphers
+= Chiffren
+
+Challenge leagues open
+= Freie Herausforderungsligen
+
+Second campaign
+= Zweite Kampagne
+
+Figurine
+= Figur
+
+Second campaign missions
+= Missionen der zweiten Kampagne
+
+Legions
+= Legionen
+
+CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first.
+= CL_UD0<N>.DAT. Der Abschnitt sowie die Legionen, die du besitzt und einsetzt. Schließe zuerst das Spiel.
+
+Guilt
+= Guilt
+
+Hatred
+= Hatred
+
+Malice
+= Malice
+
+Arrogance
+= Arrogance
+
+Flawed
+= Flawed
+
+Blasphemy
+= Blasphemy
+
+Thanatos
+= Thanatos
+
+C3_SAVEDATA_<N>. Money, House watts and the open levels. Close the emulator first.
+= C3_SAVEDATA_<N>. Geld, Haus-Watt und die offenen Level. Schließe zuerst den Emulator.
+
+House watts
+= Haus-Watt
+
+World of the spaceship
+= Welt des Raumschiffs
+
+Level of the spaceship
+= Level des Raumschiffs
+
+USR-DATA. Souls, class, the eight attributes, HP, MP and stamina.
+= USR-DATA. Seelen, Klasse, die acht Attribute, HP, MP und Ausdauer.
+
+Souls ever gained
+= Insgesamt erhaltene Seelen
+
+Playthroughs finished
+= Beendete Durchgänge
+
+scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first.
+= scenario<N>. Gold, Materialien sowie Stufe und Erfahrung jedes Helden. Schließe zuerst den Emulator.
+
+KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first.
+= KONUNG2.SA<N>. Gold sowie Erfahrung, Attribute und Fertigkeiten der ganzen Gruppe. Schließe zuerst das Spiel.
+
+Attributes with equipment
+= Attribute mit Ausrüstung
+
+Mortal strike
+= Todesstoß
+
+Two-handed axe
+= Zweihandaxt
+
+Two-handed club
+= Zweihandkeule
+
+Pathfinding
+= Pfadfinden
+
+Identification
+= Identifizieren
+
+Village management
+= Dorfverwaltung
+
+LEGORac1. Unlocked racers, circuits and Time Race tracks. Close the game first.
+= LEGORac1. Freigeschaltete Fahrer, Rennserien und Zeitrennen-Strecken. Schließe zuerst das Spiel.
+
+Captain Redbeard
+= Captain Redbeard
+
+King Kahuka
+= King Kahuka
+
+Basil the Batlord
+= Basil the Batlord
+
+Johnny Thunder
+= Johnny Thunder
+
+Baron Von Barron
+= Baron Von Barron
+
+Gypsy Moth
+= Gypsy Moth
+
+Rocket Racer
+= Rocket Racer
+
+Veronica Voltage
+= Veronica Voltage
+
+Circuits
+= Rennserien
+
+Circuit 2
+= Rennserie 2
+
+Circuit 3
+= Rennserie 3
+
+Circuit 4
+= Rennserie 4
+
+Circuit 5
+= Rennserie 5
+
+Circuit 6
+= Rennserie 6
+
+Circuit 7
+= Rennserie 7
+
+Time Race tracks
+= Zeitrennen-Strecken
+
+Imperial Grand Prix
+= Imperial Grand Prix
+
+Dark Forest Dash
+= Dark Forest Dash
+
+Magma Moon Marathon
+= Magma Moon Marathon
+
+Desert Adventure Dragway
+= Desert Adventure Dragway
+
+Tribal Island Trail
+= Tribal Island Trail
+
+Royal Knights Raceway
+= Royal Knights Raceway
+
+Ice Planet Pathway
+= Ice Planet Pathway
+
+Amazon Adventure Alley
+= Amazon Adventure Alley
+
+Knightmare-Athon
+= Knightmare-Athon
+
+Pirate Skull Pass
+= Pirate Skull Pass
+
+Adventure Temple Trail
+= Adventure Temple Trail
+
+Alien Rally Asteroid
+= Alien Rally Asteroid
+
+profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level. Close the game first.
+= profiles.xml. Deine Stufe, der Albtraum-Modus sowie Schädel und Bestwert jedes Levels. Schließe zuerst das Spiel.
+
+Hallway
+= Hallway
+
+The Fork
+= The Fork
+
+Corner
+= Corner
+
+The Corner 2
+= The Corner 2
+
+The Bridge
+= The Bridge
+
+The Squeeze
+= The Squeeze
+
+Gateway
+= Gateway
+
+Stream
+= Stream
+
+The Balcony
+= The Balcony
+
+Hard Climb
+= Hard Climb
+
+Chokepoint
+= Chokepoint
+
+Sludge Hole
+= Sludge Hole
+
+Overpass
+= Overpass
+
+Twin Halls
+= Twin Halls
+
+The Arena
+= The Arena
+
+Stairs of Doom
+= Stairs of Doom
+
+Killing Fields
+= Killing Fields
+
+Lunch Break
+= Lunch Break
+
+Rebirth
+= Rebirth
+
+The Baths
+= The Baths
+
+Chaos Chamber
+= Chaos Chamber
+
+Great Gorge
+= Great Gorge
+
+Reverse Tower
+= Reverse Tower
+
+The Pit
+= The Pit
+
+Triple Down
+= Triple Down
+
+Nightmare skulls
+= Albtraum-Schädel
+
+Best score in Nightmare mode
+= Bestwert im Albtraum-Modus
+
+data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first.
+= data00.bin. Münzen, HP, Konfetti, gerettete Toads und Gegenstände. Schließe zuerst den Emulator.
+
+Confetti
+= Konfetti
+
+Max confetti
+= Max. Konfetti
+
+Rescued Toads
+= Gerettete Toads
+
+Boxer
+= Boxer
+
+save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy. Close the game first.
+= save_<N>.dat. Geld, Fertigkeitspunkte, Stärke, Beweglichkeit, Ausdauer, Essen, Stimmung und Energie. Schließe zuerst das Spiel.
+
+savedataArc.txt. Coins, Flow Balls and onions. Close the emulator first.
+= savedataArc.txt. Münzen, Flow-Bälle und Zwiebeln. Schließe zuerst den Emulator.
+
+Flow Balls
+= Flow-Bälle
+
+Silver onions
+= Silberne Zwiebeln
+
+Gold onions
+= Goldene Zwiebeln
+
+<name>.RRS. Cash, level, rider and bike. Close the game first.
+= <name>.RRS. Bargeld, Stufe, Fahrer und Motorrad. Schließe zuerst das Spiel.
+
+Bike
+= Motorrad
+
+<name>.brm. The round, Time Stones and Good Futures. Close the emulator first.
+= <name>.brm. Die Runde, Zeitsteine und gute Zukünfte. Schließe zuerst den Emulator.
+
+Round
+= Runde
+
+Rounds open in Time Attack
+= Freie Runden im Zeitangriff
+
+Next Special Stage
+= Nächste Spezialstufe
+
+Time Stones
+= Zeitsteine
+
+Good Futures
+= Gute Zukünfte
+
+Palmtree Panic
+= Palmtree Panic
+
+Collision Chaos
+= Collision Chaos
+
+Tidal Tempest
+= Tidal Tempest
+
+Quartz Quadrant
+= Quartz Quadrant
+
+Wacky Workbench
+= Wacky Workbench
+
+Stardust Speedway
+= Stardust Speedway
+
+Metallic Madness
+= Metallic Madness
+
+sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first.
+= sdata.bin. Die vier gespeicherten Spiele, Zeitsteine, Optionen und Zeitangriff-Zeiten. Schließe zuerst das Spiel.
+
+Palmtree Panic 1
+= Palmtree Panic 1
+
+Palmtree Panic 2
+= Palmtree Panic 2
+
+Collision Chaos 1
+= Collision Chaos 1
+
+Collision Chaos 2
+= Collision Chaos 2
+
+Tidal Tempest 1
+= Tidal Tempest 1
+
+Tidal Tempest 2
+= Tidal Tempest 2
+
+Quartz Quadrant 1
+= Quartz Quadrant 1
+
+Quartz Quadrant 2
+= Quartz Quadrant 2
+
+Wacky Workbench 1
+= Wacky Workbench 1
+
+Wacky Workbench 2
+= Wacky Workbench 2
+
+Stardust Speedway 1
+= Stardust Speedway 1
+
+Stardust Speedway 2
+= Stardust Speedway 2
+
+Metallic Madness 1
+= Metallic Madness 1
+
+Metallic Madness 2
+= Metallic Madness 2
+
+Spin dash
+= Spin Dash
+
+Tails unlocked
+= Tails freigeschaltet
+
+Video filter
+= Videofilter
+
+Holograms destroyed
+= Zerstörte Hologramme
+
+Time Attack (seconds)
+= Zeitangriff (Sekunden)
+
+1st
+= 1.
+
+2nd
+= 2.
+
+3rd
+= 3.
+
+Special Stages (seconds)
+= Spezialstufen (Sekunden)
+
+monado0<N>. Money, the party and the level of every character. Close the emulator first.
+= monado0<N>. Geld, die Gruppe und die Stufe jedes Charakters. Schließe zuerst den Emulator.
+
+Game screen: cyphers, the open chapters, and what is done in every mission
+= Spielansicht: Chiffren, die freien Kapitel und was in jeder Mission erledigt ist
+
+Game screen: the stage, and the legions you own and use
+= Spielansicht: der Abschnitt sowie die Legionen, die du besitzt und einsetzt
+
+Game screen: money, House watts and the open levels
+= Spielansicht: Geld, Haus-Watt und die offenen Level
+
+Game screen: souls, class, the eight attributes, HP, MP and stamina
+= Spielansicht: Seelen, Klasse, die acht Attribute, HP, MP und Ausdauer
+
+Game screen: gold, materials, and the level and experience of every hero
+= Spielansicht: Gold, Materialien sowie Stufe und Erfahrung jedes Helden
+
+Game screen: gold, and the experience, attributes and skills of the whole party
+= Spielansicht: Gold sowie Erfahrung, Attribute und Fertigkeiten der ganzen Gruppe
+
+Game screen: unlocked racers, circuits and Time Race tracks
+= Spielansicht: freigeschaltete Fahrer, Rennserien und Zeitrennen-Strecken
+
+Game screen: your level, Nightmare mode, and the skulls and best score of each level
+= Spielansicht: deine Stufe, der Albtraum-Modus sowie Schädel und Bestwert jedes Levels
+
+Game screen: coins, HP, confetti, rescued Toads and items
+= Spielansicht: Münzen, HP, Konfetti, gerettete Toads und Gegenstände
+
+Game screen: money, skill points, strength, agility, stamina, food, mood and energy
+= Spielansicht: Geld, Fertigkeitspunkte, Stärke, Beweglichkeit, Ausdauer, Essen, Stimmung und Energie
+
+Game screen: coins, Flow Balls and onions
+= Spielansicht: Münzen, Flow-Bälle und Zwiebeln
+
+Game screen: cash, level, rider and bike
+= Spielansicht: Bargeld, Stufe, Fahrer und Motorrad
+
+Game screen: the four saved games, Time Stones, options and Time Attack times
+= Spielansicht: die vier gespeicherten Spiele, Zeitsteine, Optionen und Zeitangriff-Zeiten
+
+Game screen: the round, Time Stones and Good Futures
+= Spielansicht: die Runde, Zeitsteine und gute Zukünfte
+
+Game screen: money, the party and the level of every character
+= Spielansicht: Geld, die Gruppe und die Stufe jedes Charakters
+
+Magician
+= Magier
+
+Wanderer
+= Wanderer
+
+Barbarian
+= Barbar
+
+Temple Knight
+= Tempelritter
+
+Royalty
+= Adel
+
+Special Stage {0}
+= Spezialstufe {0}
+
+Sharp
+= Scharf
+
+Smooth
+= Weich
+
+Nostalgia
+= Nostalgie
+
+American
+= Amerikanisch
+
+Robot machines destroyed
+= Zerstörte Robotermaschinen
+
+Legion 1
+= Legion 1
+
+Legion 2
+= Legion 2

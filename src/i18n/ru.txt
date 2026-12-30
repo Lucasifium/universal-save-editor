@@ -86126,3 +86126,501 @@ Slot 5: movies
 
 Slot 5: minigames
 = Слот 5: Мини-игры
+
+main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first.
+= main.save. Шифры, открытые главы и что сделано в каждом задании. Сначала закройте игру.
+
+Cyphers
+= Шифры
+
+Challenge leagues open
+= Открытые лиги испытаний
+
+Second campaign
+= Вторая кампания
+
+Figurine
+= Статуэтка
+
+Second campaign missions
+= Задания второй кампании
+
+Legions
+= Легионы
+
+CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first.
+= CL_UD0<N>.DAT. Этап, а также имеющиеся и используемые легионы. Сначала закройте игру.
+
+Guilt
+= Guilt
+
+Hatred
+= Hatred
+
+Malice
+= Malice
+
+Arrogance
+= Arrogance
+
+Flawed
+= Flawed
+
+Blasphemy
+= Blasphemy
+
+Thanatos
+= Thanatos
+
+C3_SAVEDATA_<N>. Money, House watts and the open levels. Close the emulator first.
+= C3_SAVEDATA_<N>. Деньги, ватты дома и открытые уровни. Сначала закройте эмулятор.
+
+House watts
+= Ватты дома
+
+World of the spaceship
+= Мир космического корабля
+
+Level of the spaceship
+= Уровень космического корабля
+
+USR-DATA. Souls, class, the eight attributes, HP, MP and stamina.
+= USR-DATA. Души, класс, восемь атрибутов, HP, MP и выносливость.
+
+Souls ever gained
+= Всего получено душ
+
+Playthroughs finished
+= Завершено прохождений
+
+scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first.
+= scenario<N>. Золото, материалы, а также уровень и опыт каждого героя. Сначала закройте эмулятор.
+
+KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first.
+= KONUNG2.SA<N>. Золото, а также опыт, атрибуты и навыки всего отряда. Сначала закройте игру.
+
+Attributes with equipment
+= Атрибуты со снаряжением
+
+Mortal strike
+= Смертельный удар
+
+Two-handed axe
+= Двуручный топор
+
+Two-handed club
+= Двуручная дубина
+
+Pathfinding
+= Следопытство
+
+Identification
+= Опознание
+
+Village management
+= Управление деревней
+
+LEGORac1. Unlocked racers, circuits and Time Race tracks. Close the game first.
+= LEGORac1. Открытые гонщики, серии гонок и трассы заездов на время. Сначала закройте игру.
+
+Captain Redbeard
+= Captain Redbeard
+
+King Kahuka
+= King Kahuka
+
+Basil the Batlord
+= Basil the Batlord
+
+Johnny Thunder
+= Johnny Thunder
+
+Baron Von Barron
+= Baron Von Barron
+
+Gypsy Moth
+= Gypsy Moth
+
+Rocket Racer
+= Rocket Racer
+
+Veronica Voltage
+= Veronica Voltage
+
+Circuits
+= Серии гонок
+
+Circuit 2
+= Серия гонок 2
+
+Circuit 3
+= Серия гонок 3
+
+Circuit 4
+= Серия гонок 4
+
+Circuit 5
+= Серия гонок 5
+
+Circuit 6
+= Серия гонок 6
+
+Circuit 7
+= Серия гонок 7
+
+Time Race tracks
+= Трассы заездов на время
+
+Imperial Grand Prix
+= Imperial Grand Prix
+
+Dark Forest Dash
+= Dark Forest Dash
+
+Magma Moon Marathon
+= Magma Moon Marathon
+
+Desert Adventure Dragway
+= Desert Adventure Dragway
+
+Tribal Island Trail
+= Tribal Island Trail
+
+Royal Knights Raceway
+= Royal Knights Raceway
+
+Ice Planet Pathway
+= Ice Planet Pathway
+
+Amazon Adventure Alley
+= Amazon Adventure Alley
+
+Knightmare-Athon
+= Knightmare-Athon
+
+Pirate Skull Pass
+= Pirate Skull Pass
+
+Adventure Temple Trail
+= Adventure Temple Trail
+
+Alien Rally Asteroid
+= Alien Rally Asteroid
+
+profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level. Close the game first.
+= profiles.xml. Ваш уровень, режим «Кошмар», а также черепа и лучший результат каждого уровня. Сначала закройте игру.
+
+Hallway
+= Hallway
+
+The Fork
+= The Fork
+
+Corner
+= Corner
+
+The Corner 2
+= The Corner 2
+
+The Bridge
+= The Bridge
+
+The Squeeze
+= The Squeeze
+
+Gateway
+= Gateway
+
+Stream
+= Stream
+
+The Balcony
+= The Balcony
+
+Hard Climb
+= Hard Climb
+
+Chokepoint
+= Chokepoint
+
+Sludge Hole
+= Sludge Hole
+
+Overpass
+= Overpass
+
+Twin Halls
+= Twin Halls
+
+The Arena
+= The Arena
+
+Stairs of Doom
+= Stairs of Doom
+
+Killing Fields
+= Killing Fields
+
+Lunch Break
+= Lunch Break
+
+Rebirth
+= Rebirth
+
+The Baths
+= The Baths
+
+Chaos Chamber
+= Chaos Chamber
+
+Great Gorge
+= Great Gorge
+
+Reverse Tower
+= Reverse Tower
+
+The Pit
+= The Pit
+
+Triple Down
+= Triple Down
+
+Nightmare skulls
+= Черепа в «Кошмаре»
+
+Best score in Nightmare mode
+= Лучший результат в режиме «Кошмар»
+
+data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first.
+= data00.bin. Монеты, HP, конфетти, спасённые Тоады и предметы. Сначала закройте эмулятор.
+
+Confetti
+= Конфетти
+
+Max confetti
+= Макс. конфетти
+
+Rescued Toads
+= Спасённые Тоады
+
+Boxer
+= Боксёр
+
+save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy. Close the game first.
+= save_<N>.dat. Деньги, очки навыков, сила, ловкость, выносливость, еда, настроение и энергия. Сначала закройте игру.
+
+savedataArc.txt. Coins, Flow Balls and onions. Close the emulator first.
+= savedataArc.txt. Монеты, шары Flow и луковицы. Сначала закройте эмулятор.
+
+Flow Balls
+= Шары Flow
+
+Silver onions
+= Серебряные луковицы
+
+Gold onions
+= Золотые луковицы
+
+<name>.RRS. Cash, level, rider and bike. Close the game first.
+= <name>.RRS. Наличные, уровень, гонщик и мотоцикл. Сначала закройте игру.
+
+Bike
+= Мотоцикл
+
+<name>.brm. The round, Time Stones and Good Futures. Close the emulator first.
+= <name>.brm. Раунд, Камни времени и хорошее будущее. Сначала закройте эмулятор.
+
+Round
+= Раунд
+
+Rounds open in Time Attack
+= Раунды, открытые в гонке на время
+
+Next Special Stage
+= Следующий особый этап
+
+Time Stones
+= Камни времени
+
+Good Futures
+= Хорошее будущее
+
+Palmtree Panic
+= Palmtree Panic
+
+Collision Chaos
+= Collision Chaos
+
+Tidal Tempest
+= Tidal Tempest
+
+Quartz Quadrant
+= Quartz Quadrant
+
+Wacky Workbench
+= Wacky Workbench
+
+Stardust Speedway
+= Stardust Speedway
+
+Metallic Madness
+= Metallic Madness
+
+sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first.
+= sdata.bin. Четыре сохранённые игры, Камни времени, настройки и результаты гонки на время. Сначала закройте игру.
+
+Palmtree Panic 1
+= Palmtree Panic 1
+
+Palmtree Panic 2
+= Palmtree Panic 2
+
+Collision Chaos 1
+= Collision Chaos 1
+
+Collision Chaos 2
+= Collision Chaos 2
+
+Tidal Tempest 1
+= Tidal Tempest 1
+
+Tidal Tempest 2
+= Tidal Tempest 2
+
+Quartz Quadrant 1
+= Quartz Quadrant 1
+
+Quartz Quadrant 2
+= Quartz Quadrant 2
+
+Wacky Workbench 1
+= Wacky Workbench 1
+
+Wacky Workbench 2
+= Wacky Workbench 2
+
+Stardust Speedway 1
+= Stardust Speedway 1
+
+Stardust Speedway 2
+= Stardust Speedway 2
+
+Metallic Madness 1
+= Metallic Madness 1
+
+Metallic Madness 2
+= Metallic Madness 2
+
+Spin dash
+= Спин-дэш
+
+Tails unlocked
+= Тейлз открыт
+
+Video filter
+= Видеофильтр
+
+Holograms destroyed
+= Уничтожено голограмм
+
+Time Attack (seconds)
+= Гонка на время (секунды)
+
+1st
+= 1-е
+
+2nd
+= 2-е
+
+3rd
+= 3-е
+
+Special Stages (seconds)
+= Особые этапы (секунды)
+
+monado0<N>. Money, the party and the level of every character. Close the emulator first.
+= monado0<N>. Деньги, отряд и уровень каждого персонажа. Сначала закройте эмулятор.
+
+Game screen: cyphers, the open chapters, and what is done in every mission
+= Экран игры: шифры, открытые главы и что сделано в каждом задании
+
+Game screen: the stage, and the legions you own and use
+= Экран игры: этап, а также имеющиеся и используемые легионы
+
+Game screen: money, House watts and the open levels
+= Экран игры: деньги, ватты дома и открытые уровни
+
+Game screen: souls, class, the eight attributes, HP, MP and stamina
+= Экран игры: души, класс, восемь атрибутов, HP, MP и выносливость
+
+Game screen: gold, materials, and the level and experience of every hero
+= Экран игры: золото, материалы, а также уровень и опыт каждого героя
+
+Game screen: gold, and the experience, attributes and skills of the whole party
+= Экран игры: золото, а также опыт, атрибуты и навыки всего отряда
+
+Game screen: unlocked racers, circuits and Time Race tracks
+= Экран игры: открытые гонщики, серии гонок и трассы заездов на время
+
+Game screen: your level, Nightmare mode, and the skulls and best score of each level
+= Экран игры: ваш уровень, режим «Кошмар», а также черепа и лучший результат каждого уровня
+
+Game screen: coins, HP, confetti, rescued Toads and items
+= Экран игры: монеты, HP, конфетти, спасённые Тоады и предметы
+
+Game screen: money, skill points, strength, agility, stamina, food, mood and energy
+= Экран игры: деньги, очки навыков, сила, ловкость, выносливость, еда, настроение и энергия
+
+Game screen: coins, Flow Balls and onions
+= Экран игры: монеты, шары Flow и луковицы
+
+Game screen: cash, level, rider and bike
+= Экран игры: наличные, уровень, гонщик и мотоцикл
+
+Game screen: the four saved games, Time Stones, options and Time Attack times
+= Экран игры: четыре сохранённые игры, Камни времени, настройки и результаты гонки на время
+
+Game screen: the round, Time Stones and Good Futures
+= Экран игры: раунд, Камни времени и хорошее будущее
+
+Game screen: money, the party and the level of every character
+= Экран игры: деньги, отряд и уровень каждого персонажа
+
+Magician
+= Маг
+
+Wanderer
+= Странник
+
+Barbarian
+= Варвар
+
+Temple Knight
+= Храмовый рыцарь
+
+Royalty
+= Аристократ
+
+Special Stage {0}
+= Особый этап {0}
+
+Sharp
+= Чёткий
+
+Smooth
+= Сглаженный
+
+Nostalgia
+= Ностальгия
+
+American
+= Американская
+
+Robot machines destroyed
+= Уничтоженные машины роботов
+
+Legion 1
+= Легион 1
+
+Legion 2
+= Легион 2

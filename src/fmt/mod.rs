@@ -959,6 +959,7 @@ pub mod dragon_commander;
 pub mod locomotion;
 pub mod lords_of_shadow2;
 pub mod ballance;
+pub mod demons_souls_ps5;
 pub mod bookworm;
 pub mod empire_at_war;
 pub mod marathon;
@@ -3050,7 +3051,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Some(t) = small_pc::parse(d) {
         return Some(t);
     }
-    for read in [ballance::parse, bookworm::parse, empire_at_war::parse, marathon::parse, neighbours::parse, sacred1::parse, shadows_damned::parse, sonic_fan::parse, sots_pit::parse] {
+    for read in [ballance::parse, bookworm::parse, demons_souls_ps5::parse, empire_at_war::parse, marathon::parse, neighbours::parse, sacred1::parse, shadows_damned::parse, sonic_fan::parse, sots_pit::parse] {
         if let Some(t) = read(d) {
             return Some(t);
         }

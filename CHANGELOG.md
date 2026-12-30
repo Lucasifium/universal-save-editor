@@ -43,6 +43,13 @@
 - Fixed: Bayonetta showed the counts of five items (Magic Flute, Arcade Bullet, Red Hot Shot, Broken Heart and Broken Pearl) under the wrong names.
 - Fixed: LEGO Star Wars II showed and wrote the wrong number of studs.
 
+### New screens
+
+- PC: Agent 64: Spies Never Die, Chaos Legion, Konung 2: Blood of Titans, LEGO Racers, Orcs Must Die!, Punch Club, Road Rash (1996) and Sonic CD.
+- Nintendo 3DS: Chibi-Robo! Zip Lash and Rhythm Heaven Megamix.
+- Switch: Fire Emblem Warriors and Paper Mario: The Origami King.
+- Xenoblade Chronicles for the Wii, Demon's Souls for the PlayStation 5, and Sonic CD for the Sega CD.
+
 ### Fixes
 
 - Fixed: saves of other Ubisoft Connect games were listed as Avatar: Frontiers of Pandora. Far Cry 3, 5, 6, New Dawn and Primal, and Assassin's Creed Valhalla, Mirage and Shadows are listed by name now, and saves of any other Ubisoft game have an entry of their own.

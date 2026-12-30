@@ -1,0 +1,30 @@
+!kind|Xenoblade Chronicles Wii save
+!size|28000
+!big
+!text|10|THUM
+!text|a020|FLAG
+!text|11f50|ITEM
+!crc16arc|20|9ca0|1e|0
+!crc16arc|a030|b244|a02e|0
+!crc16arc|b260|11e88|b25e|0
+!crc16arc|11eb0|11ebc|11eae|0
+!crc16arc|11ee0|11f14|11ede|0
+!crc16arc|11f30|11f40|11f2e|0
+!crc16arc|11f60|24080|11f5e|0
+!crc16arc|24090|240a0|2408e|0
+!crc16arc|240c0|240d0|240be|0
+!crc16arc|240f0|24474|240ee|0
+!crc16arc|244a0|246d4|2449e|0
+!crc16arc|248b0|248f0|248ae|0
+@who|0=Empty|1=Shulk|2=Reyn|3=Fiora|4=Dunban|5=Sharla|6=Riki|7=Melia|8=Seven
+General>Money|24048|u32|0..4294967295
+Party>Character 1|d1fe|u16|@who
+Party>Character 2|d202|u16|@who
+Party>Character 3|d206|u16|@who
+Party>Character 4|d20a|u16|@who
+Party>Character 5|d20e|u16|@who
+Party>Character 6|d212|u16|@who
+Party>Character 7|d216|u16|@who
+%Characters|f8d0|304|Shulk=0|Reyn=1|Fiora=2|Dunban=3|Sharla=4|Riki=5|Melia=6|Seven=7
+Level|0|u32|1..99
+%

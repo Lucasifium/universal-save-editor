@@ -64,6 +64,10 @@ pub const SUMS: &[(&str, &str, &str, &str)] = &[("Alaskan Road Truckers", "/Curr
 /// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
 /// a count) is set to whether the number is above 0, and a copy kept as text stays text.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
+    // The slot list's own copies.
+    ("Paper Mario: The Origami King (Switch)", "/Pouch/coin", "/Header/Coin"),
+    ("Paper Mario: The Origami King (Switch)", "/Pouch/hp", "/Header/HP"),
+    ("Paper Mario: The Origami King (Switch)", "/Pouch/hp_max", "/Header/MaxHP"),
     // Some saves write the colony's name element twice.
     ("Planetbase", "/save-game/colony/name/0/@value", "/save-game/colony/name/1/@value"),
     // The load menu's own copies.

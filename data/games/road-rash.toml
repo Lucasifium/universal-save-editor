@@ -1,0 +1,18 @@
+name = "Road Rash (1996)"
+tab = "Career"
+accent = [190, 70, 40]
+kind = "Road Rash save"
+markers = ["/Career/Bike", "/Career/Cash"]
+subtitle = "<name>.RRS. Cash, level, rider and bike. Close the game first."
+tiles = [
+    ["Cash", "/Career/Cash"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Cash", "/Career/Cash"],
+    ["Level", "/Career/Level"],
+    ["Rider", "/Career/Rider"],
+    ["Bike", "/Career/Bike"],
+]

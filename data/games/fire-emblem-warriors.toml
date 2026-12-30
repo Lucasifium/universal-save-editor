@@ -1,0 +1,35 @@
+name = "Fire Emblem Warriors (Switch)"
+tab = "Party"
+accent = [60, 100, 190]
+kind = "Fire Emblem Warriors save"
+markers = ["/General/Gold", "/Materials"]
+subtitle = "scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first."
+tiles = [
+    ["Gold", "/General/Gold"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+]
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[lists.max]
+ids = ["*"]
+cap = 999
+estimate = false
+about = "Sets every material to 999, the most the game keeps of each."

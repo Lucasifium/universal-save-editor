@@ -1,0 +1,213 @@
+!kind|Fire Emblem Warriors save
+!size|172ac
+!is|0|13000000ac720100
+!le|2c|u16|999|2|197
+!le|ff10|u8|149|d4|32
+General>Gold|32c|u32|0..9999999
+Materials>Rowan's Buckle|fc38|u16|0..999
+Materials>Rowan's Cape|fc3a|u16|0..999
+Materials>Lianna's Hairpin|2c|u16|0..999
+Materials>Lianna's Cape|2e|u16|0..999
+Materials>Chrom's Leather Belt|30|u16|0..999
+Materials>Chrom's Pauldron|32|u16|0..999
+Materials>Lucina's Cuffs|34|u16|0..999
+Materials>Lucina's Mask|36|u16|0..999
+Materials>Robin's Primer|38|u16|0..999
+Materials>Robin's Robes|3a|u16|0..999
+Materials>Lissa's Nest-Egg Purse|3c|u16|0..999
+Materials>Lissa's Crinoline|3e|u16|0..999
+Materials>Frederick's Pebbles|40|u16|0..999
+Materials>Frederick's Ribbon Tie|42|u16|0..999
+Materials>Cordelia's Wing Hairpins|44|u16|0..999
+Materials>Cordelia's Book on Love|46|u16|0..999
+Materials>Owain's Belt Sash|48|u16|0..999
+Materials>Owain's Divine Names|4a|u16|0..999
+Materials>Corrin's Brooch|4c|u16|0..999
+Materials>Corrin's Hair Clasp|4e|u16|0..999
+Materials>Ryoma's Headpiece|50|u16|0..999
+Materials>Ryoma's Battle Coat|52|u16|0..999
+Materials>Hinoka's Tassels|54|u16|0..999
+Materials>Hinoka's Scarf|56|u16|0..999
+Materials>Takumi's History Book|58|u16|0..999
+Materials>Takumi's Fur Wrap|5a|u16|0..999
+Materials>Sakura's Sash|5c|u16|0..999
+Materials>Sakura's Headband|5e|u16|0..999
+Materials>Oboro's Sleeve Sash|60|u16|0..999
+Materials>Oboro's Chest Guard|62|u16|0..999
+Materials>Xander's Shield|64|u16|0..999
+Materials>Xander's Plate Armor|66|u16|0..999
+Materials>Camilla's Belt|68|u16|0..999
+Materials>Camilla's Tasses|6a|u16|0..999
+Materials>Leo's Tomato|6c|u16|0..999
+Materials>Leo's Collar|6e|u16|0..999
+Materials>Elise's Flowers|70|u16|0..999
+Materials>Elise's Ribbon|72|u16|0..999
+Materials>Niles's Hood|74|u16|0..999
+Materials>Niles's Eye Patch|76|u16|0..999
+Materials>Marth's Brooch|78|u16|0..999
+Materials>Marth's Tiara|7a|u16|0..999
+Materials>Caeda's Bracelet|7c|u16|0..999
+Materials>Caeda's Breastplate|7e|u16|0..999
+Materials>Navarre's Cord Belt|80|u16|0..999
+Materials>Navarre's Sword Strap|82|u16|0..999
+Materials>Tiki's Anklet|84|u16|0..999
+Materials>Tiki's Hairpin|86|u16|0..999
+Materials>Celica's Shield|88|u16|0..999
+Materials>Celica's Circlet|8a|u16|0..999
+Materials>Lyn's Glove|8c|u16|0..999
+Materials>Lyn's Cord Belt|8e|u16|0..999
+Materials>Anna's Cap|90|u16|0..999
+Materials>Anna's Purse|92|u16|0..999
+Materials>Validar's Bracelet|94|u16|0..999
+Materials>Validar's Necklace|96|u16|0..999
+Materials>Iago's Dark Instrument|98|u16|0..999
+Materials>Iago's Half Mask|9a|u16|0..999
+Materials>Gharnef's Ring|9c|u16|0..999
+Materials>Gharnef's Orb|9e|u16|0..999
+Materials>Darios's Shield|a0|u16|0..999
+Materials>Darios's Circlet|a2|u16|0..999
+Materials>Chaos Dragon's Barbs|a4|u16|0..999
+Materials>Chaos Dragon's Jewel|a6|u16|0..999
+Materials>Myrmidon's Breechcloth|a8|u16|0..999
+Materials>Myrmidon's Head Guard|aa|u16|0..999
+Materials>Soldier's Waist Guard|ac|u16|0..999
+Materials>Soldier's Helmet|ae|u16|0..999
+Materials>Axe Fighter's Glove|b0|u16|0..999
+Materials>Axe Fighter's Helmet|b2|u16|0..999
+Materials>Archer's Breastplate|b4|u16|0..999
+Materials>Archer's Shoulder Pad|b6|u16|0..999
+Materials>Mage's Mask|b8|u16|0..999
+Materials>Mage's Robe|ba|u16|0..999
+Materials>Outlaw's Bracer|bc|u16|0..999
+Materials>Outlaw's Mask|be|u16|0..999
+Materials>Knight's Shield|c0|u16|0..999
+Materials>Knight's Pauldron|c2|u16|0..999
+Materials>Cavalier's Greaves|c4|u16|0..999
+Materials>Cavalier's Saddle|c6|u16|0..999
+Materials>Pegasus Knight's Down|c8|u16|0..999
+Materials>Pegasus Knight's Visor|ca|u16|0..999
+Materials>Wyvern Rider's Talon|cc|u16|0..999
+Materials>Wyvern Rider's Tasses|ce|u16|0..999
+Materials>Great Knight's Gauntlet|d0|u16|0..999
+Materials>Great Knight's Barding|d2|u16|0..999
+Materials>Manakete's Scale|d4|u16|0..999
+Materials>Manakete's Tail|d6|u16|0..999
+Materials>Monster's Fang|d8|u16|0..999
+Materials>Monster's Horns|da|u16|0..999
+Materials>Captain's Sword|dc|u16|0..999
+Materials>Captain's Lance|de|u16|0..999
+Materials>Captain's Axe|e0|u16|0..999
+Materials>Captain's Bow|e2|u16|0..999
+Materials>Captain's Tome|e4|u16|0..999
+Materials>Monster's Claw|e6|u16|0..999
+Materials>Enliron's Scroll|e8|u16|0..999
+Materials>Facinna's Scroll|ea|u16|0..999
+Materials>Falchion's Scroll|ec|u16|0..999
+Materials>Parallel Falchion's Scroll|ee|u16|0..999
+Materials>Thoron's Scroll|f0|u16|0..999
+Materials>Lissa's Axe's Scroll|f2|u16|0..999
+Materials>Frederick's Axe's Scroll|f4|u16|0..999
+Materials>Cordelia's Lance's Scroll|f6|u16|0..999
+Materials>Missiletainn's Scroll|f8|u16|0..999
+Materials>Yato's Scroll|fa|u16|0..999
+Materials>Raijinto's Scroll|fc|u16|0..999
+Materials>Hinoka's Scroll|fe|u16|0..999
+Materials>Fujin Yumi's Scroll|100|u16|0..999
+Materials>Spellbane Yumi's Scroll|102|u16|0..999
+Materials>Oboro's Spear's Scroll|104|u16|0..999
+Materials>Siegfried's Scroll|106|u16|0..999
+Materials>Camilla's Axe's Scroll|108|u16|0..999
+Materials>Brynhildr's Scroll|10a|u16|0..999
+Materials>Moonlight's Scroll|10c|u16|0..999
+Materials>Niles's Bow's Scroll|10e|u16|0..999
+Materials>Exalted Falchion's Scroll|110|u16|0..999
+Materials>Wing Spear's Scroll|112|u16|0..999
+Materials>Wo Dao's Scroll|114|u16|0..999
+Materials>Divinestone's Scroll|116|u16|0..999
+Materials>Lady Sword's Scroll|118|u16|0..999
+Materials>Sol Katti's Scroll|11a|u16|0..999
+Materials>Anna's Bow's Scroll|11c|u16|0..999
+Materials>Rowan's Essence|11e|u16|0..999
+Materials>Lianna's Essence|120|u16|0..999
+Materials>Chrom's Essence|122|u16|0..999
+Materials>Lucina's Essence|124|u16|0..999
+Materials>Robin's Essence|126|u16|0..999
+Materials>Lissa's Essence|128|u16|0..999
+Materials>Frederick's Essence|12a|u16|0..999
+Materials>Cordelia's Essence|12c|u16|0..999
+Materials>Owain's Essence|12e|u16|0..999
+Materials>Corrin's Essence|130|u16|0..999
+Materials>Ryoma's Essence|132|u16|0..999
+Materials>Hinoka's Essence|134|u16|0..999
+Materials>Takumi's Essence|136|u16|0..999
+Materials>Sakura's Essence|138|u16|0..999
+Materials>Oboro's Essence|13a|u16|0..999
+Materials>Xander's Essence|13c|u16|0..999
+Materials>Camilla's Essence|13e|u16|0..999
+Materials>Leo's Essence|140|u16|0..999
+Materials>Elise's Essence|142|u16|0..999
+Materials>Niles's Essence|144|u16|0..999
+Materials>Marth's Essence|146|u16|0..999
+Materials>Caeda's Essence|148|u16|0..999
+Materials>Navarre's Essence|14a|u16|0..999
+Materials>Tiki's Essence|14c|u16|0..999
+Materials>Celica's Essence|14e|u16|0..999
+Materials>Lyn's Essence|150|u16|0..999
+Materials>Anna's Essence|152|u16|0..999
+Materials>Azura's Opera Gloves|154|u16|0..999
+Materials>Azura's Pendant|156|u16|0..999
+Materials>Blessed Lance's Scroll|158|u16|0..999
+Materials>Azura's Essence|15a|u16|0..999
+Materials>Yato's Opus|15c|u16|0..999
+Materials>Raijinto's Opus|15e|u16|0..999
+Materials>Hinoka's Lance's Opus|160|u16|0..999
+Materials>Fujin Yumi's Opus|162|u16|0..999
+Materials>Spellbane Yumi's Opus|164|u16|0..999
+Materials>Oboro's Lance's Opus|166|u16|0..999
+Materials>Siegfried's Opus|168|u16|0..999
+Materials>Camilla's Axe's Opus|16a|u16|0..999
+Materials>Brynhildr's Opus|16c|u16|0..999
+Materials>Moonlight's Opus|16e|u16|0..999
+Materials>Niles's Bow's Opus|170|u16|0..999
+Materials>Blessed Lance's Opus|172|u16|0..999
+Materials>Linde's Bangle|174|u16|0..999
+Materials>Linde's Charm|176|u16|0..999
+Materials>Linde's Essence|178|u16|0..999
+Materials>Aura's Scroll|17a|u16|0..999
+Materials>Minerva's Whip|17c|u16|0..999
+Materials>Minerva's Red Armor|17e|u16|0..999
+Materials>Minerva's Essence|180|u16|0..999
+Materials>Hauteclere's Scroll|182|u16|0..999
+Materials>Enliron's Opus|184|u16|0..999
+Materials>Facinna's Opus|186|u16|0..999
+Materials>Exalted Falchion's Opus|188|u16|0..999
+Materials>Wing Spear's Opus|18a|u16|0..999
+Materials>Divinestone's Opus|18c|u16|0..999
+Materials>Lady Sword's Opus|18e|u16|0..999
+Materials>Sol Katti's Opus|190|u16|0..999
+Materials>Anna's Bow's Opus|192|u16|0..999
+Materials>Wo Dao's Opus|194|u16|0..999
+Materials>Aura's Opus|196|u16|0..999
+Materials>Hauteclere's Opus|198|u16|0..999
+Materials>Tharja's Crystal Ball|19a|u16|0..999
+Materials>Tharja's Liver-and-Eel Pie|19c|u16|0..999
+Materials>Tharja's Essence|19e|u16|0..999
+Materials>Tharja's Hex's Scroll|1a0|u16|0..999
+Materials>Olivia's Hair Band|1a2|u16|0..999
+Materials>Olivia's Model Theater|1a4|u16|0..999
+Materials>Olivia's Essence|1a6|u16|0..999
+Materials>Olivia's Blade's Scroll|1a8|u16|0..999
+Materials>Falchion's Opus|1aa|u16|0..999
+Materials>Parallel Falchion's Opus|1ac|u16|0..999
+Materials>Thoron's Opus|1ae|u16|0..999
+Materials>Lissa's Axe's Opus|1b0|u16|0..999
+Materials>Frederick's Axe's Opus|1b2|u16|0..999
+Materials>Cordelia's Lance's Opus|1b4|u16|0..999
+Materials>Missiletainn's Opus|588|u16|0..999
+Materials>Tharja's Hex's Opus|58a|u16|0..999
+Materials>Olivia's Blade's Opus|58c|u16|0..999
+Materials>Master Seal|1b6|u16|0..999
+%Characters|ff0c|d4|Rowan=0|Lianna=1|Corrin=2|Ryoma=3|Hinoka=4|Takumi=5|Sakura=6|Oboro=7|Xander=8|Camilla=9|Leo=10|Elise=11|Niles=12|Chrom=13|Lucina=14|Robin=15|Lissa=16|Frederick=17|Cordelia=18|Owain=19|Anna=20|Marth=21|Caeda=22|Navarre=23|Tiki=24|Celica=25|Lyn=26|Azura=27|Linde=28|Minerva=29|Olivia=30|Tharja=31
+Level|4|u8+1|1..150
+Experience|0|u32|0..15207807
+%

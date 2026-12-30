@@ -86093,3 +86093,501 @@ Slot 5: movies
 
 Slot 5: minigames
 = 슬롯 5: 미니게임
+
+main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first.
+= main.save. 암호, 열린 챕터, 각 미션에서 달성한 내용. 먼저 게임을 종료하세요.
+
+Cyphers
+= 암호
+
+Challenge leagues open
+= 열린 챌린지 리그
+
+Second campaign
+= 두 번째 캠페인
+
+Figurine
+= 피규어
+
+Second campaign missions
+= 두 번째 캠페인의 미션
+
+Legions
+= 군단
+
+CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first.
+= CL_UD0<N>.DAT. 스테이지, 보유 중이거나 사용 중인 군단. 먼저 게임을 종료하세요.
+
+Guilt
+= Guilt
+
+Hatred
+= Hatred
+
+Malice
+= Malice
+
+Arrogance
+= Arrogance
+
+Flawed
+= Flawed
+
+Blasphemy
+= Blasphemy
+
+Thanatos
+= Thanatos
+
+C3_SAVEDATA_<N>. Money, House watts and the open levels. Close the emulator first.
+= C3_SAVEDATA_<N>. 돈, 하우스 와트, 열린 레벨. 먼저 에뮬레이터를 종료하십시오.
+
+House watts
+= 하우스 와트
+
+World of the spaceship
+= 우주선의 월드
+
+Level of the spaceship
+= 우주선의 레벨
+
+USR-DATA. Souls, class, the eight attributes, HP, MP and stamina.
+= USR-DATA. 소울, 직업, 여덟 가지 능력치, HP, MP, 스태미나.
+
+Souls ever gained
+= 총 획득 소울
+
+Playthroughs finished
+= 완료한 회차
+
+scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first.
+= scenario<N>. 골드, 재료, 모든 영웅의 레벨과 경험치. 먼저 에뮬레이터를 종료하십시오.
+
+KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first.
+= KONUNG2.SA<N>. 골드, 파티 전원의 경험치, 능력치, 스킬. 먼저 게임을 종료하세요.
+
+Attributes with equipment
+= 장비 포함 능력치
+
+Mortal strike
+= 치명타
+
+Two-handed axe
+= 양손 도끼
+
+Two-handed club
+= 양손 곤봉
+
+Pathfinding
+= 길 찾기
+
+Identification
+= 감정
+
+Village management
+= 마을 관리
+
+LEGORac1. Unlocked racers, circuits and Time Race tracks. Close the game first.
+= LEGORac1. 해금된 레이서, 서킷, 타임 레이스 트랙. 먼저 게임을 종료하세요.
+
+Captain Redbeard
+= Captain Redbeard
+
+King Kahuka
+= King Kahuka
+
+Basil the Batlord
+= Basil the Batlord
+
+Johnny Thunder
+= Johnny Thunder
+
+Baron Von Barron
+= Baron Von Barron
+
+Gypsy Moth
+= Gypsy Moth
+
+Rocket Racer
+= Rocket Racer
+
+Veronica Voltage
+= Veronica Voltage
+
+Circuits
+= 서킷
+
+Circuit 2
+= 서킷 2
+
+Circuit 3
+= 서킷 3
+
+Circuit 4
+= 서킷 4
+
+Circuit 5
+= 서킷 5
+
+Circuit 6
+= 서킷 6
+
+Circuit 7
+= 서킷 7
+
+Time Race tracks
+= 타임 레이스 트랙
+
+Imperial Grand Prix
+= Imperial Grand Prix
+
+Dark Forest Dash
+= Dark Forest Dash
+
+Magma Moon Marathon
+= Magma Moon Marathon
+
+Desert Adventure Dragway
+= Desert Adventure Dragway
+
+Tribal Island Trail
+= Tribal Island Trail
+
+Royal Knights Raceway
+= Royal Knights Raceway
+
+Ice Planet Pathway
+= Ice Planet Pathway
+
+Amazon Adventure Alley
+= Amazon Adventure Alley
+
+Knightmare-Athon
+= Knightmare-Athon
+
+Pirate Skull Pass
+= Pirate Skull Pass
+
+Adventure Temple Trail
+= Adventure Temple Trail
+
+Alien Rally Asteroid
+= Alien Rally Asteroid
+
+profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level. Close the game first.
+= profiles.xml. 내 레벨, 악몽 모드, 각 스테이지의 해골과 최고 점수. 먼저 게임을 종료하세요.
+
+Hallway
+= Hallway
+
+The Fork
+= The Fork
+
+Corner
+= Corner
+
+The Corner 2
+= The Corner 2
+
+The Bridge
+= The Bridge
+
+The Squeeze
+= The Squeeze
+
+Gateway
+= Gateway
+
+Stream
+= Stream
+
+The Balcony
+= The Balcony
+
+Hard Climb
+= Hard Climb
+
+Chokepoint
+= Chokepoint
+
+Sludge Hole
+= Sludge Hole
+
+Overpass
+= Overpass
+
+Twin Halls
+= Twin Halls
+
+The Arena
+= The Arena
+
+Stairs of Doom
+= Stairs of Doom
+
+Killing Fields
+= Killing Fields
+
+Lunch Break
+= Lunch Break
+
+Rebirth
+= Rebirth
+
+The Baths
+= The Baths
+
+Chaos Chamber
+= Chaos Chamber
+
+Great Gorge
+= Great Gorge
+
+Reverse Tower
+= Reverse Tower
+
+The Pit
+= The Pit
+
+Triple Down
+= Triple Down
+
+Nightmare skulls
+= 악몽 해골
+
+Best score in Nightmare mode
+= 악몽 모드 최고 점수
+
+data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first.
+= data00.bin. 코인, HP, 색종이, 구출한 키노피오, 아이템. 먼저 에뮬레이터를 종료하십시오.
+
+Confetti
+= 색종이
+
+Max confetti
+= 최대 색종이
+
+Rescued Toads
+= 구출한 키노피오
+
+Boxer
+= 복서
+
+save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy. Close the game first.
+= save_<N>.dat. 돈, 스킬 포인트, 힘, 민첩, 스태미나, 음식, 기분, 에너지. 먼저 게임을 종료하세요.
+
+savedataArc.txt. Coins, Flow Balls and onions. Close the emulator first.
+= savedataArc.txt. 코인, 플로 볼, 양파. 먼저 에뮬레이터를 종료하십시오.
+
+Flow Balls
+= 플로 볼
+
+Silver onions
+= 은 양파
+
+Gold onions
+= 금 양파
+
+<name>.RRS. Cash, level, rider and bike. Close the game first.
+= <name>.RRS. 현금, 레벨, 라이더, 바이크. 먼저 게임을 종료하세요.
+
+Bike
+= 바이크
+
+<name>.brm. The round, Time Stones and Good Futures. Close the emulator first.
+= <name>.brm. 라운드, 타임 스톤, 좋은 미래. 먼저 에뮬레이터를 종료하십시오.
+
+Round
+= 라운드
+
+Rounds open in Time Attack
+= 타임어택에서 열린 라운드
+
+Next Special Stage
+= 다음 스페셜 스테이지
+
+Time Stones
+= 타임 스톤
+
+Good Futures
+= 좋은 미래
+
+Palmtree Panic
+= Palmtree Panic
+
+Collision Chaos
+= Collision Chaos
+
+Tidal Tempest
+= Tidal Tempest
+
+Quartz Quadrant
+= Quartz Quadrant
+
+Wacky Workbench
+= Wacky Workbench
+
+Stardust Speedway
+= Stardust Speedway
+
+Metallic Madness
+= Metallic Madness
+
+sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first.
+= sdata.bin. 저장된 게임 네 개, 타임 스톤, 옵션, 타임어택 기록. 먼저 게임을 종료하세요.
+
+Palmtree Panic 1
+= Palmtree Panic 1
+
+Palmtree Panic 2
+= Palmtree Panic 2
+
+Collision Chaos 1
+= Collision Chaos 1
+
+Collision Chaos 2
+= Collision Chaos 2
+
+Tidal Tempest 1
+= Tidal Tempest 1
+
+Tidal Tempest 2
+= Tidal Tempest 2
+
+Quartz Quadrant 1
+= Quartz Quadrant 1
+
+Quartz Quadrant 2
+= Quartz Quadrant 2
+
+Wacky Workbench 1
+= Wacky Workbench 1
+
+Wacky Workbench 2
+= Wacky Workbench 2
+
+Stardust Speedway 1
+= Stardust Speedway 1
+
+Stardust Speedway 2
+= Stardust Speedway 2
+
+Metallic Madness 1
+= Metallic Madness 1
+
+Metallic Madness 2
+= Metallic Madness 2
+
+Spin dash
+= 스핀 대시
+
+Tails unlocked
+= 테일즈 해금
+
+Video filter
+= 비디오 필터
+
+Holograms destroyed
+= 파괴한 홀로그램
+
+Time Attack (seconds)
+= 타임어택(초)
+
+1st
+= 1위
+
+2nd
+= 2위
+
+3rd
+= 3위
+
+Special Stages (seconds)
+= 스페셜 스테이지(초)
+
+monado0<N>. Money, the party and the level of every character. Close the emulator first.
+= monado0<N>. 돈, 파티, 모든 캐릭터의 레벨. 먼저 에뮬레이터를 종료하십시오.
+
+Game screen: cyphers, the open chapters, and what is done in every mission
+= 게임 화면: 암호, 열린 챕터, 각 미션에서 달성한 내용
+
+Game screen: the stage, and the legions you own and use
+= 게임 화면: 스테이지, 보유 중이거나 사용 중인 군단
+
+Game screen: money, House watts and the open levels
+= 게임 화면: 돈, 하우스 와트, 열린 레벨
+
+Game screen: souls, class, the eight attributes, HP, MP and stamina
+= 게임 화면: 소울, 직업, 여덟 가지 능력치, HP, MP, 스태미나
+
+Game screen: gold, materials, and the level and experience of every hero
+= 게임 화면: 골드, 재료, 모든 영웅의 레벨과 경험치
+
+Game screen: gold, and the experience, attributes and skills of the whole party
+= 게임 화면: 골드, 파티 전원의 경험치, 능력치, 스킬
+
+Game screen: unlocked racers, circuits and Time Race tracks
+= 게임 화면: 해금된 레이서, 서킷, 타임 레이스 트랙
+
+Game screen: your level, Nightmare mode, and the skulls and best score of each level
+= 게임 화면: 내 레벨, 악몽 모드, 각 스테이지의 해골과 최고 점수
+
+Game screen: coins, HP, confetti, rescued Toads and items
+= 게임 화면: 코인, HP, 색종이, 구출한 키노피오, 아이템
+
+Game screen: money, skill points, strength, agility, stamina, food, mood and energy
+= 게임 화면: 돈, 스킬 포인트, 힘, 민첩, 스태미나, 음식, 기분, 에너지
+
+Game screen: coins, Flow Balls and onions
+= 게임 화면: 코인, 플로 볼, 양파
+
+Game screen: cash, level, rider and bike
+= 게임 화면: 현금, 레벨, 라이더, 바이크
+
+Game screen: the four saved games, Time Stones, options and Time Attack times
+= 게임 화면: 저장된 게임 네 개, 타임 스톤, 옵션, 타임어택 기록
+
+Game screen: the round, Time Stones and Good Futures
+= 게임 화면: 라운드, 타임 스톤, 좋은 미래
+
+Game screen: money, the party and the level of every character
+= 게임 화면: 돈, 파티, 모든 캐릭터의 레벨
+
+Magician
+= 마술사
+
+Wanderer
+= 방랑자
+
+Barbarian
+= 야만인
+
+Temple Knight
+= 신전 기사
+
+Royalty
+= 귀족
+
+Special Stage {0}
+= 스페셜 스테이지 {0}
+
+Sharp
+= 선명하게
+
+Smooth
+= 부드럽게
+
+Nostalgia
+= 노스탤지어
+
+American
+= 미국판
+
+Robot machines destroyed
+= 파괴한 로봇 장치
+
+Legion 1
+= 군단 1
+
+Legion 2
+= 군단 2

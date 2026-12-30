@@ -16,6 +16,12 @@
 //!   a repeating key of 30 bytes. Worked out from a public save.
 //! - Bubble Bobble 4 Friends (`BBSaveData`): the number 8, then each byte of the JSON text XORed
 //!   with a repeating key of 12 bytes and written as three digits. Worked out from a public save.
+//! - Agent 64: Spies Never Die (`main.save`): base64 of AES-256-CBC, behind a byte order mark. Key and
+//!   IV as published by Agent64-Save-Editor (asd9176506911298, MIT).
+//! - Punch Club (`save_N.dat`): AES-256-CBC of JSON text in UTF-16. Key and IV as published by
+//!   Punch-Club-Save-Editor (EduardoMCF, MIT).
+//! - Paper Mario: The Origami King (`data00.bin`): not encrypted; the CRC-32 of the JSON text
+//!   follows it as eight hex digits (as PaperMarioTOK by turtle-insect, GPL-3.0, checks it).
 //! - Adam's Venture: Origins (`AVAutoSave`): not encrypted, but the JSON text is UTF-16 with zeros
 //!   after it up to a fixed size.
 //!
@@ -35,6 +41,16 @@ pub enum Wrap {
     Penariums,
     BubbleBobble,
     AdamsVenture,
+    Agent64,
+    PunchClub,
+    OrigamiKing,
+}
+
+impl Wrap {
+    /// Whether the save is scrambled, and not only followed by zeros or a checksum.
+    pub fn hides(&self) -> bool {
+        !matches!(self, Wrap::AdamsVenture | Wrap::OrigamiKing)
+    }
 }
 
 impl Wrap {
@@ -47,6 +63,9 @@ impl Wrap {
             Wrap::Penariums => "Penariums save encryption (XOR)",
             Wrap::BubbleBobble => "Bubble Bobble 4 Friends save encryption (XOR)",
             Wrap::AdamsVenture => "Adam's Venture save block (UTF-16)",
+            Wrap::Agent64 => "Agent 64 save encryption (AES)",
+            Wrap::PunchClub => "Punch Club save encryption (AES)",
+            Wrap::OrigamiKing => "Paper Mario: The Origami King checksum (CRC-32)",
         }
     }
     pub fn game(&self) -> &'static str {
@@ -58,12 +77,19 @@ impl Wrap {
             Wrap::Penariums => "Penariums",
             Wrap::BubbleBobble => "Bubble Bobble 4 Friends",
             Wrap::AdamsVenture => "Adam's Venture: Origins",
+            Wrap::Agent64 => "Agent 64: Spies Never Die",
+            Wrap::PunchClub => "Punch Club",
+            Wrap::OrigamiKing => "Paper Mario: The Origami King",
         }
     }
 }
 
 const MEGABONK_KEY: [u8; 32] = hex32("D940840D5AE7C7907B092437BC0C5B44AAF70E273E12D0FB4DA2B8C767CC911D");
 const MEGABONK_IV: [u8; 16] = hex16("37864EF15C24BC0ACBC60E3978EF1F06");
+const AGENT_KEY: [u8; 32] = hex32("F0A317DC89879CEB1DE871618871FA286C779C80E837BE207A14461865276569");
+const AGENT_IV: [u8; 16] = hex16("7E314232633344347535463667374838");
+const PUNCH_KEY: [u8; 32] = hex32("7bd94f0b1802552d72b81b702570ded1f118af90ad35c413181a11da83ec35d1");
+const PUNCH_IV: [u8; 16] = hex16("9240aba102037177e779dd704f207210");
 const EIYUDEN_KEY: [u8; 24] = hex24("b3ba76ead29507bad9e68bab87b6e920fe5193bdce92a870");
 const EIYUDEN_IV: [u8; 8] = hex8("2f6e9693c9779505");
 const SUIKODEN_PASSWORD: &[u8] = b"auDotXSC3fCBCwQk1nQ3aT7Xe1Vk3BmG";
@@ -175,6 +201,42 @@ fn open_bubble(d: &[u8]) -> Option<Vec<u8>> {
     Some(xor(&bytes?, BUBBLE_KEY)).filter(|p| looks_json(p))
 }
 
+fn open_agent(text: &[u8]) -> Option<Vec<u8>> {
+    // 24 letters hold the first block and two bytes more, enough to see the brace.
+    if text.len() < 24 || text.len() % 4 != 0 || !text[..24].iter().all(|c| c.is_ascii_alphanumeric() || matches!(c, b'+' | b'/')) {
+        return None;
+    }
+    let head = base64::engine::general_purpose::STANDARD.decode(&text[..24]).ok()?;
+    if first_block(&AGENT_KEY, &AGENT_IV, &head)?[0] != b'{' {
+        return None;
+    }
+    aes256_dec(&AGENT_KEY, &AGENT_IV, &base64::engine::general_purpose::STANDARD.decode(text).ok()?).filter(|p| looks_json(p))
+}
+
+fn open_punch(d: &[u8]) -> Option<Vec<u8>> {
+    if d.len() < 32 || d.len() % 16 != 0 || !first_block(&PUNCH_KEY, &PUNCH_IV, d)?.starts_with(b"{\0\"\0") {
+        return None;
+    }
+    let raw = aes256_dec(&PUNCH_KEY, &PUNCH_IV, d)?;
+    let units: Vec<u16> = raw.chunks(2).map(|c| u16::from_le_bytes([c[0], *c.get(1).unwrap_or(&0)])).collect();
+    let text = String::from_utf16(&units).ok()?.into_bytes();
+    (raw.len() % 2 == 0 && looks_json(&text)).then_some(text)
+}
+
+fn first_block(key: &[u8; 32], iv: &[u8; 16], d: &[u8]) -> Option<[u8; 16]> {
+    let mut first: [u8; 16] = d.get(..16)?.try_into().ok()?;
+    cbc::Decryptor::<aes::Aes256>::new(key.into(), iv.into()).decrypt_block_mut((&mut first).into());
+    Some(first)
+}
+
+fn open_origami(d: &[u8]) -> Option<Vec<u8>> {
+    if !d.starts_with(b"{") {
+        return None;
+    }
+    let (text, sum) = d.split_at(d.len().checked_sub(8)?);
+    (text.ends_with(b"}") && sum == format!("{:08x}", super::crc32(text)).as_bytes() && looks_json(text)).then(|| text.to_vec())
+}
+
 fn open_adam(d: &[u8]) -> Option<Vec<u8>> {
     if d.len() != ADAM_SIZE || !d.starts_with(b"{\0\"\0") {
         return None;
@@ -189,7 +251,7 @@ fn open_adam(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn open(d: &[u8]) -> Option<(Wrap, Vec<u8>)> {
-    for (w, plain) in [(Wrap::Penariums, open_penariums(d)), (Wrap::BubbleBobble, open_bubble(d)), (Wrap::AdamsVenture, open_adam(d))] {
+    for (w, plain) in [(Wrap::Penariums, open_penariums(d)), (Wrap::BubbleBobble, open_bubble(d)), (Wrap::AdamsVenture, open_adam(d)), (Wrap::Agent64, open_agent(d)), (Wrap::PunchClub, open_punch(d)), (Wrap::OrigamiKing, open_origami(d))] {
         if let Some(plain) = plain {
             return Some((w, plain));
         }
@@ -250,6 +312,12 @@ pub fn close(w: &Wrap, plain: &[u8]) -> Vec<u8> {
             out.resize(out.len().max(ADAM_SIZE), 0);
             out
         }
+        Wrap::Agent64 => base64::engine::general_purpose::STANDARD.encode(aes256_enc(&AGENT_KEY, &AGENT_IV, plain)).into_bytes(),
+        Wrap::PunchClub => {
+            let units: Vec<u8> = String::from_utf8_lossy(plain).encode_utf16().flat_map(u16::to_le_bytes).collect();
+            aes256_enc(&PUNCH_KEY, &PUNCH_IV, &units)
+        }
+        Wrap::OrigamiKing => [plain, format!("{:08x}", super::crc32(plain)).as_bytes()].concat(),
         Wrap::Megabonk => aes256_enc(&MEGABONK_KEY, &MEGABONK_IV, plain),
         Wrap::Eiyuden => cbc::Encryptor::<des::TdesEde3>::new(&EIYUDEN_KEY.into(), &EIYUDEN_IV.into()).encrypt_padded_vec_mut::<Pkcs7>(plain),
         Wrap::Suikoden(salt) => {
@@ -268,7 +336,7 @@ mod tests {
     #[test]
     fn round_trips() {
         let json = br#"{"gold": 123, "name": "x"}"#;
-        for w in [Wrap::Megabonk, Wrap::Eiyuden, Wrap::Suikoden(vec![7; 16]), Wrap::DaveTheDiver, Wrap::Penariums, Wrap::BubbleBobble, Wrap::AdamsVenture] {
+        for w in [Wrap::Megabonk, Wrap::Eiyuden, Wrap::Suikoden(vec![7; 16]), Wrap::DaveTheDiver, Wrap::Penariums, Wrap::BubbleBobble, Wrap::AdamsVenture, Wrap::Agent64, Wrap::PunchClub, Wrap::OrigamiKing] {
             let enc = close(&w, json);
             let (w2, plain) = open(&enc).unwrap();
             assert_eq!(w2, w);

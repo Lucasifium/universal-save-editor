@@ -1,0 +1,47 @@
+name = "LEGO Racers"
+tab = "Unlocks"
+accent = [210, 50, 40]
+kind = "LEGO Racers save"
+markers = ["/Racers/Rocket Racer"]
+subtitle = "LEGORac1. Unlocked racers, circuits and Time Race tracks. Close the game first."
+
+[[sections]]
+title = "Racers"
+rows = [
+    ["Captain Redbeard", "/Racers/Captain Redbeard"],
+    ["King Kahuka", "/Racers/King Kahuka"],
+    ["Basil the Batlord", "/Racers/Basil the Batlord"],
+    ["Johnny Thunder", "/Racers/Johnny Thunder"],
+    ["Baron Von Barron", "/Racers/Baron Von Barron"],
+    ["Gypsy Moth", "/Racers/Gypsy Moth"],
+    ["Rocket Racer", "/Racers/Rocket Racer"],
+    ["Veronica Voltage", "/Racers/Veronica Voltage"],
+]
+
+[[sections]]
+title = "Circuits"
+rows = [
+    ["Circuit 2", "/Circuits/Circuit 2"],
+    ["Circuit 3", "/Circuits/Circuit 3"],
+    ["Circuit 4", "/Circuits/Circuit 4"],
+    ["Circuit 5", "/Circuits/Circuit 5"],
+    ["Circuit 6", "/Circuits/Circuit 6"],
+    ["Circuit 7", "/Circuits/Circuit 7"],
+]
+
+[[sections]]
+title = "Time Race tracks"
+rows = [
+    ["Imperial Grand Prix", "/Time Race tracks/Imperial Grand Prix"],
+    ["Dark Forest Dash", "/Time Race tracks/Dark Forest Dash"],
+    ["Magma Moon Marathon", "/Time Race tracks/Magma Moon Marathon"],
+    ["Desert Adventure Dragway", "/Time Race tracks/Desert Adventure Dragway"],
+    ["Tribal Island Trail", "/Time Race tracks/Tribal Island Trail"],
+    ["Royal Knights Raceway", "/Time Race tracks/Royal Knights Raceway"],
+    ["Ice Planet Pathway", "/Time Race tracks/Ice Planet Pathway"],
+    ["Amazon Adventure Alley", "/Time Race tracks/Amazon Adventure Alley"],
+    ["Knightmare-Athon", "/Time Race tracks/Knightmare-Athon"],
+    ["Pirate Skull Pass", "/Time Race tracks/Pirate Skull Pass"],
+    ["Adventure Temple Trail", "/Time Race tracks/Adventure Temple Trail"],
+    ["Alien Rally Asteroid", "/Time Race tracks/Alien Rally Asteroid"],
+]

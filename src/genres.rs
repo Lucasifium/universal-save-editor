@@ -2968,6 +2968,21 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Breath of Fire IV (PlayStation)", "rpg"),
     ("Dino Crisis 2 (PlayStation)", "action"),
     ("Galerians (PlayStation)", "action"),
+    ("Agent 64: Spies Never Die", "action"),
+    ("Punch Club", "simulation"),
+    ("Orcs Must Die!", "action"),
+    ("Chaos Legion", "action"),
+    ("LEGO Racers", "simulation"),
+    ("Konung 2: Blood of Titans", "rpg"),
+    ("Road Rash (1996)", "simulation"),
+    ("Sonic CD", "action"),
+    ("Sonic CD (Sega CD, emulator saves)", "action"),
+    ("Chibi-Robo! Zip Lash (3DS, decrypted saves)", "action"),
+    ("Rhythm Heaven Megamix (3DS, decrypted saves)", "action"),
+    ("Fire Emblem Warriors (Switch)", "action"),
+    ("Paper Mario: The Origami King (Switch)", "rpg"),
+    ("Xenoblade Chronicles (Wii, decrypted saves)", "rpg"),
+    ("Demon's Souls (PS5, decrypted saves)", "soulslike"),
 ];
 
 #[cfg(test)]
