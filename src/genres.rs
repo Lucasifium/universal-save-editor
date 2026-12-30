@@ -2812,6 +2812,20 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Treasure Planet: Battle at Procyon", "strategy"),
     ("Railroad Tycoon II", "strategy"),
     ("Diner Dash", "simulation"),
+    ("Arc the Lad (PlayStation)", "rpg"),
+    ("Medal of Honor (PlayStation)", "shooter"),
+    ("Covert Ops: Nuclear Dawn (PlayStation)", "action"),
+    ("Jade Cocoon (PlayStation)", "rpg"),
+    ("Vigilante 8: 2nd Offense (PlayStation)", "action"),
+    ("Omega Boost (PlayStation)", "shooter"),
+    ("C-12: Final Resistance (PlayStation)", "shooter"),
+    ("Bugs Bunny & Taz: Time Busters (PlayStation)", "action"),
+    ("Ace Combat 2 (PlayStation)", "simulation"),
+    ("King's Field (PlayStation)", "rpg"),
+    ("Suikoden (PlayStation)", "rpg"),
+    ("Breath of Fire IV (PlayStation)", "rpg"),
+    ("Dino Crisis 2 (PlayStation)", "action"),
+    ("Galerians (PlayStation)", "action"),
 ];
 
 #[cfg(test)]

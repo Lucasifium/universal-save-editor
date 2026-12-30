@@ -84578,3 +84578,156 @@ V1
 
 X
 = X
+
+Game screen: every character's level, experience, HP, MP and stats, items and artifacts
+= 게임 화면: 모든 캐릭터의 레벨, 경험치, HP, MP와 능력치, 아이템과 유물
+
+A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 캐릭터의 레벨, 경험치, HP, MP와 능력치, 아이템과 유물.
+
+Game screen: medals, secret codes and the shooting records
+= 게임 화면: 훈장, 비밀 코드와 사격 기록
+
+A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 훈장, 비밀 코드와 사격 기록.
+
+Game screen: health, and the items carried and in the item box
+= 게임 화면: 체력, 소지품과 아이템 박스의 아이템
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력, 소지품과 아이템 박스의 아이템.
+
+Game screen: money, empty cocoons, HP and stats, and every minion's HP and MP
+= 게임 화면: 돈, 빈 고치, HP와 능력치, 모든 부하의 HP와 MP
+
+A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 빈 고치, HP와 능력치, 모든 부하의 HP와 MP.
+
+Game screen: the acceleration, speed, armor and target avoidance of every driver's car
+= 게임 화면: 모든 운전자 차량의 가속, 속도, 장갑과 조준 회피
+
+A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 운전자 차량의 가속, 속도, 장갑과 조준 회피.
+
+Game screen: the zones and boost levels unlocked
+= 게임 화면: 해금한 구역과 부스트 레벨
+
+A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 해금한 구역과 부스트 레벨.
+
+Game screen: health, shield and the ammo of every weapon
+= 게임 화면: 체력, 방어막과 모든 무기의 탄약
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력, 방어막과 모든 무기의 탄약.
+
+Game screen: carrots, and the gears, Acme boxes, boss tokens and characters of every level
+= 게임 화면: 당근, 각 레벨의 톱니바퀴, Acme 상자, 보스 토큰과 캐릭터
+
+A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 당근, 각 레벨의 톱니바퀴, Acme 상자, 보스 토큰과 캐릭터.
+
+Game screen: money and the aircraft owned in every slot
+= 게임 화면: 각 슬롯의 돈과 보유 기체
+
+A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 각 슬롯의 돈과 보유 기체.
+
+Game screen: HP, MP, weapons, armor, accessories and items
+= 게임 화면: HP, MP, 무기, 방어구, 장신구와 아이템
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: HP, MP, 무기, 방어구, 장신구와 아이템.
+
+Game screen: potch, and every character's level, experience, HP, stats and weapon level
+= 게임 화면: 포치, 모든 캐릭터의 레벨, 경험치, HP, 능력치와 무기 레벨
+
+A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 포치, 모든 캐릭터의 레벨, 경험치, HP, 능력치와 무기 레벨.
+
+A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 제니, 각 캐릭터의 레벨, 경험치, HP, AP, 능력치, 가방의 아이템, 무기, 방어구, 액세서리.
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력, 멸종 포인트, 탄약, 아이템.
+
+Boss token
+= 보스 토큰
+
+Acme boxes
+= Acme 상자
+
+Target avoidance
+= 조준 회피
+
+Secret codes
+= 비밀 코드
+
+Yan
+= 얀
+
+Catch
+= 받기
+
+Counterattack
+= 반격
+
+Empty cocoons
+= 빈 고치
+
+Characters found
+= 찾은 캐릭터
+
+Slot 1: aircraft
+= 슬롯 1: 기체
+
+Slot 2: aircraft
+= 슬롯 2: 기체
+
+Slot 3: aircraft
+= 슬롯 3: 기체
+
+Slot 4: aircraft
+= 슬롯 4: 기체
+
+Slot 5: aircraft
+= 슬롯 5: 기체
+
+Slot 6: aircraft
+= 슬롯 6: 기체
+
+Slot 7: aircraft
+= 슬롯 7: 기체
+
+Slot 8: aircraft
+= 슬롯 8: 기체
+
+Game screen: HP, AP, power level and the drugs carried
+= 게임 화면: HP, AP, 능력 레벨과 소지한 약물
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: HP, AP, 능력 레벨과 소지한 약물.
+
+Drugs
+= 약물
+
+Head hits
+= 머리 명중
+
+Torso hits
+= 몸통 명중
+
+Groin hits
+= 사타구니 명중
+
+Left leg hits
+= 왼쪽 다리 명중
+
+Left arm hits
+= 왼쪽 팔 명중
+
+Right leg hits
+= 오른쪽 다리 명중
+
+Right arm hits
+= 오른쪽 팔 명중

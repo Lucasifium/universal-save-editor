@@ -1,0 +1,21 @@
+!kind|Suikoden save
+!size|4000
+!is|4|827282748268826a826e82638264826d
+!copy|2000|1e00|1|200
+!skip|210|4
+!sum|u16|u8|0|1fe4|210
+Party>Potch|2a0|u32|0..9999999
+%Characters|51c|50|Hero=0|Gremio=1|Pahn=2|Cleo=3|Ted=4|Viktor=5|Odessa=6|Camille=7|Tai Ho=8|Kuromimi=9|Kirkis=10|Valeria=11|Eileen=12|Lorelai=13|Stallion=14|Yam Koo=15|Lepant=16|Krin=17|Juppo=18|Kimberly=19|Humphrey=20|Kreutz=21|Mose=22|Sheena=23|Hix=24|Kai=25|Sydonia=26|Fukien=27|Sylvina=28|Gen=29|Meg=30|Luc=31|Liukan=32|Ronnie=33|Kage=34|Fu Su Lu=35|Fuma=36|Mina=37|Blackman=38|Kirke=39|Sarah=40|Antonio=41|Lester=42|Clive=43|Crowley=44|Flik=45|Kasim=46|Sonya=47|Futch=48|Anji=49|Alen=50|Varkas=51|Kamandol=52|Eikei=53|Gon=54|Griffith=55|Grenseal=56|Hellion=57|Kasumi=58|Kessler=59|Kanal=60|Kwanda=61|Leonardo=62|Lotte=63|Rubi=64|Maas=65|Mace=66|Milich=67|Meese=68|Morgan=69|Milia=70|Moose=71|Pesmerga=72|Quincy=73|Sansuke=74|Sergei=75|Tengaar=76|Warren=77
+?0|u16|9999
+Level|9|u8|1..99
+Experience|a|u16|0..999
+HP|2|u16|0..999
+Max HP|0|u16|1..999
+Power|c|u8|0..255
+Skill|d|u8|0..255
+Defense|e|u8|0..255
+Speed|f|u8|0..255
+Magic|10|u8|0..255
+Luck|11|u8|0..255
+Weapon level|41|u8|1..16
+%

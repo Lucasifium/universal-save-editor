@@ -84613,3 +84613,156 @@ V1
 
 X
 = X
+
+Game screen: every character's level, experience, HP, MP and stats, items and artifacts
+= ゲーム画面：全キャラクターのレベル・経験値・HP・MP・能力値、アイテム、アーティファクト
+
+A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全キャラクターのレベル・経験値・HP・MP・能力値、アイテム、アーティファクト。
+
+Game screen: medals, secret codes and the shooting records
+= ゲーム画面：勲章、シークレットコード、射撃記録
+
+A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：勲章、シークレットコード、射撃記録。
+
+Game screen: health, and the items carried and in the item box
+= ゲーム画面：体力、所持アイテムとアイテムボックスの中身
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：体力、所持アイテムとアイテムボックスの中身。
+
+Game screen: money, empty cocoons, HP and stats, and every minion's HP and MP
+= ゲーム画面：所持金、空のまゆ、HPと能力値、全しもべのHP・MP
+
+A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：所持金、空のまゆ、HPと能力値、全しもべのHP・MP。
+
+Game screen: the acceleration, speed, armor and target avoidance of every driver's car
+= ゲーム画面：全ドライバーの車の加速・最高速・装甲・ロックオン回避
+
+A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全ドライバーの車の加速・最高速・装甲・ロックオン回避。
+
+Game screen: the zones and boost levels unlocked
+= ゲーム画面：解放済みのゾーンとブーストレベル
+
+A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：解放済みのゾーンとブーストレベル。
+
+Game screen: health, shield and the ammo of every weapon
+= ゲーム画面：体力、シールド、全武器の弾薬
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：体力、シールド、全武器の弾薬。
+
+Game screen: carrots, and the gears, Acme boxes, boss tokens and characters of every level
+= ゲーム画面：ニンジン、各ステージの歯車・アクメの箱・ボスのトークン・キャラクター
+
+A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ニンジン、各ステージの歯車・アクメの箱・ボスのトークン・キャラクター。
+
+Game screen: money and the aircraft owned in every slot
+= ゲーム画面：各スロットの所持金と所有機体
+
+A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：各スロットの所持金と所有機体。
+
+Game screen: HP, MP, weapons, armor, accessories and items
+= ゲーム画面：HP、MP、武器、防具、アクセサリー、アイテム
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：HP、MP、武器、防具、アクセサリー、アイテム。
+
+Game screen: potch, and every character's level, experience, HP, stats and weapon level
+= ゲーム画面：ポッチ、全キャラクターのレベル・経験値・HP・能力値・武器レベル
+
+A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ポッチ、全キャラクターのレベル・経験値・HP・能力値・武器レベル。
+
+A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゼニー、各キャラクターのレベル、経験値、HP、AP、能力値、バッグのアイテム、武器、防具、アクセサリー。
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：体力、絶滅ポイント、弾薬、アイテム。
+
+Boss token
+= ボスのトークン
+
+Acme boxes
+= アクメの箱
+
+Target avoidance
+= ロックオン回避
+
+Secret codes
+= シークレットコード
+
+Yan
+= ヤン
+
+Catch
+= キャッチ
+
+Counterattack
+= 反撃
+
+Empty cocoons
+= 空のまゆ
+
+Characters found
+= 見つけたキャラクター
+
+Slot 1: aircraft
+= スロット 1: 機体
+
+Slot 2: aircraft
+= スロット 2: 機体
+
+Slot 3: aircraft
+= スロット 3: 機体
+
+Slot 4: aircraft
+= スロット 4: 機体
+
+Slot 5: aircraft
+= スロット 5: 機体
+
+Slot 6: aircraft
+= スロット 6: 機体
+
+Slot 7: aircraft
+= スロット 7: 機体
+
+Slot 8: aircraft
+= スロット 8: 機体
+
+Game screen: HP, AP, power level and the drugs carried
+= ゲーム画面：HP、AP、能力レベル、所持している薬
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：HP、AP、能力レベル、所持している薬。
+
+Drugs
+= 薬
+
+Head hits
+= 頭部への命中
+
+Torso hits
+= 胴体への命中
+
+Groin hits
+= 股間への命中
+
+Left leg hits
+= 左脚への命中
+
+Left arm hits
+= 左腕への命中
+
+Right leg hits
+= 右脚への命中
+
+Right arm hits
+= 右腕への命中
