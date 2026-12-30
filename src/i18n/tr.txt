@@ -59518,6 +59518,21 @@ Place 4
 Place 5
 = 5. sıra
 
+Place 6
+= 6. sıra
+
+Place 7
+= 7. sıra
+
+Place 8
+= 8. sıra
+
+Place 9
+= 9. sıra
+
+Place 10
+= 10. sıra
+
 Poké Flute
 = Poké Flüt
 
@@ -82745,6 +82760,13 @@ Race track {0}
 
 Storage chest
 = Sandık
+
+kind
+= tür
+
+rounds
+= mermi
+
 Game screen: the puzzles you have solved in each game
 = Oyun ekranı: her oyunda çözdüğünüz bulmacalar
 

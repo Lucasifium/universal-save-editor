@@ -1297,7 +1297,7 @@ impl GameCtx<'_> {
             .into_iter()
             .filter(|p| self.can_edit(p))
             .filter_map(|p| {
-                if let Some(n) = self.get(p).and_then(|v| simple::picks::at(p, v)) {
+                if let Some(n) = self.get(p).and_then(|v| simple::picks::at(p, v, self.root)) {
                     return Some(n.shown);
                 }
                 let list = self.tree?.choices(p)?;
@@ -1354,7 +1354,7 @@ impl GameCtx<'_> {
             crate::layout_check::note_editor(p);
         }
         // An id the screen has names for: the name stands in for it until something is picked.
-        let named = simple::picks::at(p, &v);
+        let named = simple::picks::at(p, &v, self.root);
         let id = v.clone();
         let v = named.as_ref().map_or(v, |n| Value::String(n.shown.clone()));
         let choices = match &named {

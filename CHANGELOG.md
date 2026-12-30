@@ -938,6 +938,8 @@
 - New game: Tobu Tobu Girl (Game Boy, emulator saves) (the best scores and times of every level and of the infinite mode).
 - Jak and Daxter, Jak II, Jak 3 and Sly Cooper and the Thievius Raccoonus: PS Vita saves open too.
 - Trails from Zero: Switch saves open too.
+- Skies of Arcadia and Skies of Arcadia Legends: unused placeholder entries are no longer listed.
+- A few translated labels for slots and ranking places are fixed.
 
 ## 1.1.1
 

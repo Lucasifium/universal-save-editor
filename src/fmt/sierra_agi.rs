@@ -58,8 +58,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for at in (0..count).map(|i| i * ITEM) {
         let name = u16_at(items, at).and_then(|n| items.get(usize::from(n)..)).and_then(|n| n[..n.len().min(40)].split(|&c| c == 0).next());
         let (Some(name), Some(&place)) = (name.and_then(|n| std::str::from_utf8(n).ok()), items.get(at + 2)) else { continue };
-        // Unused places in the list are called "?".
-        if name.len() < 2 || !name.bytes().all(|c| c == b' ' || c.is_ascii_graphic()) {
+        // Unused places in the list are called "?" or "nothing".
+        if name.len() < 2 || name.eq_ignore_ascii_case("nothing") || !name.bytes().all(|c| c == b' ' || c.is_ascii_graphic()) {
             continue;
         }
         let mut name = name.to_string();

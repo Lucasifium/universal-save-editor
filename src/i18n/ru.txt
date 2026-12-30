@@ -59149,6 +59149,21 @@ Place 4
 Place 5
 = 5-е место
 
+Place 6
+= 6-е место
+
+Place 7
+= 7-е место
+
+Place 8
+= 8-е место
+
+Place 9
+= 9-е место
+
+Place 10
+= 10-е место
+
 Poké Flute
 = Поке-флейта
 
@@ -82744,6 +82759,13 @@ Race track {0}
 
 Storage chest
 = Сундук
+
+kind
+= тип
+
+rounds
+= патроны
+
 Game screen: the puzzles you have solved in each game
 = Экран игры: головоломки, решённые в каждой игре
 
