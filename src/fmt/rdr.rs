@@ -397,14 +397,19 @@ pub fn unpack_2(d: &[u8]) -> Option<Vec<u8>> {
     })
 }
 
+/// Writes every frame's checksum again.
+fn seal_2(p: &mut Vec<u8>) {
+    for (b, c) in regions(p).unwrap_or_default() {
+        let v = chks(p, b, c);
+        p[c + 12..c + 16].copy_from_slice(&v.to_be_bytes());
+    }
+}
+
 /// Writes every frame's checksum again and encrypts.
 pub fn pack_2(plain: &[u8]) -> Result<Vec<u8>, String> {
     let mut p = plain.to_vec();
-    let r = regions(&p).ok_or("the Red Dead Redemption 2 save's checksum records are missing")?;
-    for (b, c) in r {
-        let v = chks(&p, b, c);
-        p[c + 12..c + 16].copy_from_slice(&v.to_be_bytes());
-    }
+    regions(&p).ok_or("the Red Dead Redemption 2 save's checksum records are missing")?;
+    seal_2(&mut p);
     let head = head_2(&p);
     ecb_with(if head == HEAD_PS4 { &KEY_PS4 } else { &KEY_2 }, &mut p[head..], true);
     Ok(p)
@@ -1347,7 +1352,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
     if !title.is_empty() {
         b.info(&["Save", "Title"], title);
     }
-    any.then(|| b.finish_with(KIND_2, Checksum::None, Some(post_2)))
+    any.then(|| b.finish_with(KIND_2, Checksum::Custom(seal_2), Some(post_2)))
 }
 
 #[cfg(test)]
@@ -1453,6 +1458,13 @@ mod tests {
         assert_eq!(unpack_2(&enc).unwrap(), p);
         let grown = replace_blocks(&p, &[(1, vec![9; 32])]).unwrap();
         assert!(checks_ok(&grown) && head_2(&grown) == HEAD_PS4);
+        // A save that was already decrypted is written back that way, with its checksums right.
+        let mut edited = p.clone();
+        let other = p.len() - 100;
+        edited[other] ^= 1;
+        assert!(!checks_ok(&edited));
+        seal_2(&mut edited);
+        assert!(checks_ok(&edited) && edited[other] != p[other] && edited.len() == p.len());
     }
 
     /// A value edited in another chunk doesn't stop the first one from growing.
@@ -1508,7 +1520,8 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), plain.len(), "{name}: same size");
         let changed = out.iter().zip(plain).filter(|(a, b)| a != b).count();
-        assert!(changed <= want.len() * 8, "{name}: {changed} bytes changed for {} values", want.len());
+        // The checksums of the parts follow.
+        assert!(changed <= want.len() * 8 + 4 * regions(plain).unwrap().len(), "{name}: {changed} bytes changed for {} values", want.len());
         let again = parse_2(&unpack_2(&pack_2(&out).unwrap()).unwrap()).unwrap();
         for (k, v) in &want {
             assert_eq!(again.view.pointer(k).and_then(Value::as_f64), v.as_f64(), "{name} {k}");
