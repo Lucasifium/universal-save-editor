@@ -2962,9 +2962,9 @@ pub fn texts() -> Vec<&'static str> {
 
 /// See `game_ui::definition_words`.
 #[cfg_attr(not(test), allow(dead_code))]
-pub(super) fn definition_words(text: &str) -> (Vec<Vec<String>>, Vec<String>) {
+pub(super) fn definition_words(text: &str) -> (Vec<(String, Vec<String>)>, Vec<String>) {
     let def = defs::Def::parse(text).unwrap();
-    let picks = def.picks.iter().map(|g| g.names.iter().map(|n| n[1].clone()).collect()).collect();
+    let picks = def.picks.iter().map(|g| (g.at.first().cloned().unwrap_or_default(), g.names.iter().map(|n| n[1].clone()).collect())).collect();
     let rows = def.tables.iter().flat_map(|t| t.names.iter().map(|n| n[1].clone())).collect();
     (picks, rows)
 }

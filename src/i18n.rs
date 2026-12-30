@@ -308,21 +308,21 @@ mod tests {
         "sw_racer_dreamcast:@part6",
         "tenchu_wrath_of_heaven:@items",
         "zone_of_the_enders:@weapons",
-        "among-the-sleep:pick0",
-        "among-the-sleep:pick1",
-        "bonelab:pick0",
-        "bonelab:pick1",
-        "bonelab:pick2",
-        "bonelab:pick3",
-        "deltatraveler:pick0",
-        "deltatraveler:pick1",
-        "deltatraveler:pick2",
-        "supertux:pick0",
-        "undertale-yellow:pick0",
-        "undertale-yellow:pick1",
-        "undertale-yellow:pick2",
-        "undertale-yellow:pick3",
-        "undertale-yellow:pick4",
+        "among-the-sleep:/gameProgress/currentCheckpoint",
+        "among-the-sleep:/gameProgress/currentLevel",
+        "bonelab:/progression/level_state/*/SLZ.Bonelab.final_inventory/SideLf",
+        "bonelab:/progression/level_state/*/SLZ.Bonelab.final_inventory/BackLf",
+        "bonelab:/player_settings/current_avatar",
+        "bonelab:/progression/current_campaign_level",
+        "deltatraveler:/items/*",
+        "deltatraveler:/weapon/*",
+        "deltatraveler:/armor/*",
+        "supertux:/Tux/Bonus",
+        "undertale-yellow:/Save1/Weapon",
+        "undertale-yellow:/Save1/Ammo",
+        "undertale-yellow:/Save1/Armor",
+        "undertale-yellow:/Save1/Accessory",
+        "undertale-yellow:/Items/*",
     ];
 
     /// Screens whose table rows are named in the editor's own words ("Warrior 3", "Parry
@@ -354,11 +354,13 @@ mod tests {
         let mut out = vec![];
         for p in files("data/games").into_iter().filter(|p| p.extension().is_some_and(|x| x == "toml")) {
             let (picks, rows) = crate::game_ui::definition_words(&std::fs::read_to_string(&p).unwrap());
-            lists.extend(picks.into_iter().enumerate().map(|(i, names)| (format!("{}:pick{i}", stem(&p)), names)));
+            lists.extend(picks.into_iter().map(|(at, names)| (format!("{}:{at}", stem(&p)), names)));
             if WORDED_ROWS.contains(&stem(&p).as_str()) {
                 out.extend(rows);
             }
         }
+        let gone: Vec<&&str> = NAME_LISTS.iter().filter(|n| !lists.iter().any(|(id, _)| id == *n)).collect();
+        assert!(gone.is_empty(), "NAME_LISTS names lists that are not there: {gone:?}");
         // A list too long to be shown translated (see `choices_in_words`) keeps its own words.
         for (id, names) in lists {
             if names.len() <= 100 && !NAME_LISTS.contains(&id.as_str()) {
