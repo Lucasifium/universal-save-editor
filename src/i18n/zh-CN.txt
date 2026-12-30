@@ -25487,9 +25487,6 @@ Europa Universalis III save
 Europa Universalis IV save
 = Europa Universalis IV 存档
 
-Event
-= 事件
-
 Events
 = 事件
 
@@ -59149,6 +59146,21 @@ Place 4
 Place 5
 = 第 5 名
 
+Place 6
+= 第 6 名
+
+Place 7
+= 第 7 名
+
+Place 8
+= 第 8 名
+
+Place 9
+= 第 9 名
+
+Place 10
+= 第 10 名
+
 Poké Flute
 = 宝可梦之笛
 
@@ -82747,6 +82759,13 @@ Race track {0}
 
 Storage chest
 = 储物箱
+
+kind
+= 种类
+
+rounds
+= 弹药数
+
 Game screen: the puzzles you have solved in each game
 = 游戏界面：每局游戏中已解开的拼图
 
@@ -83112,6 +83131,25 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <关卡>_<日期>（无扩展名；名称保存在旁边的 .meta 文件中）
+
+# src/fmt/pc/first_light.rs
+data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
+= Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 及其旁边文件夹中的 data.save,每个存档位一个文件夹。最后一个检查点时的本能、小工具消耗的补给和难度。旁边的 index.save 保持不变。请先关闭游戏,并为它关闭 Steam 云。
+
+Game screen: instinct, gadget supplies and difficulty at the last checkpoint
+= 游戏界面:最后一个检查点时的本能、小工具补给和难度
+
+Gadget supply 1
+= 小工具补给 1
+
+Gadget supply 2
+= 小工具补给 2
+
+Difficulty (0–2)
+= 难度(0–2)
+
+Event
+= 事件
 
 Game screen: money, difficulty, every character's level, experience, stats and skill levels
 = 游戏界面：金钱、难度、每个角色的等级、经验和属性、技能等级

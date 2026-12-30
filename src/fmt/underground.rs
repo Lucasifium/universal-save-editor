@@ -176,14 +176,21 @@ fn seal(d: &mut Vec<u8>) {
     }
 }
 
+/// Disney's Extreme Skate Adventure is built like Pro Skater 4 and marks its saves the same way,
+/// but has other skaters.
+fn another_game(d: &[u8], game: &Game) -> bool {
+    game.kind.ends_with("Pro Skater 4 save") && memchr::memmem::find(d, b"Tony Hawk\0").is_none()
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    pro_skater(d).is_some() || game(d).is_some() && sums(d).is_some_and(|s| s == [le32_or_0(d, 0), le32_or_0(d, 4)])
+    pro_skater(d).is_some()
+        || game(d).is_some_and(|g| !another_game(d, &g)) && sums(d).is_some_and(|s| s == [le32_or_0(d, 0), le32_or_0(d, 4)])
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let third = pro_skater(d);
     let checked = third.is_none();
-    let game = third.or_else(|| game(d)).ok_or("not one of these games")?;
+    let game = third.or_else(|| game(d)).filter(|g| !another_game(d, g)).ok_or("not one of these games")?;
     let r = tree(d, game.start).ok_or("a value of this save can't be read")?;
     // The Pro Skater games have points to spend, the Underground ones don't.
     let pros = game.other.1 == "Points to spend";
@@ -253,6 +260,15 @@ mod tests {
     }
 
     #[test]
+    fn disneys_skate_game_is_not_pro_skater_4() {
+        let mut d = sample(false);
+        d[16] = 0x18;
+        seal(&mut d);
+        assert!(!looks(&d));
+        assert!(parse(&d).is_err());
+    }
+
+    #[test]
     fn a_stat_changes_in_place_with_the_check() {
         for second in [false, true] {
             let d = sample(second);
@@ -275,7 +291,7 @@ mod tests {
         d.extend([&[17][..], &CASH.to_le_bytes(), &7950u16.to_le_bytes(), &[0]].concat());
         let first = (d.len() - TREES) as u32;
         d.extend([&[STRUCT, 1, 2, 3, 4, 17][..], &CASH.to_le_bytes(), &7950u16.to_le_bytes(), &[0]].concat());
-        d.extend([&[STRUCT, 1, 2, 3, 4, STRUCT][..], &INFO.to_le_bytes(), &[0x83, 40], b"Player\0"].concat());
+        d.extend([&[STRUCT, 1, 2, 3, 4, STRUCT][..], &INFO.to_le_bytes(), &[0x83, 40], b"Tony Hawk\0"].concat());
         for i in 0..10 {
             d.extend([0x80 | BYTES[1], 51 + i, i % 9]);
         }
@@ -293,8 +309,8 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view.pointer("/Skaters/Player/Points to spend"), Some(&0.into()));
-        assert_eq!(doc.view.pointer("/Skaters/Player/Hang time"), Some(&2.into()));
+        assert_eq!(doc.view.pointer("/Skaters/Tony Hawk/Points to spend"), Some(&0.into()));
+        assert_eq!(doc.view.pointer("/Skaters/Tony Hawk/Hang time"), Some(&2.into()));
         doc.set("/Career/Cash", 60_000.into()).unwrap();
         let new = doc.to_bytes().unwrap();
         assert!(looks(&new));

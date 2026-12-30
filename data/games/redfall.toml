@@ -26,9 +26,14 @@ rows = [
 title = "Weapons"
 path = "/HostData/InventoryData/Inventory/WeaponItems"
 name = ["/Data/WeaponClass"]
+names = [["EArkWeaponClass::ArkWeaponClass_Handgun", "Handgun"], ["EArkWeaponClass::ArkWeaponClass_AssaultRifle", "Assault Rifle"], ["EArkWeaponClass::ArkWeaponClass_Shotgun", "Shotgun"], ["EArkWeaponClass::ArkWeaponClass_SniperRifle", "Sniper Rifle"], ["EArkWeaponClass::ArkWeaponClass_StakeLauncher", "Stake Launcher"], ["EArkWeaponClass::ArkWeaponClass_UVBeam", "UV Beam"], ["EArkWeaponClass::ArkWeaponClass_FlareGun", "Flare Gun"], ["EArkWeaponClass::ArkWeaponClass_NamedWeapon", "Named Weapon"]]
 cols = [["Level", "/Data/Level"], ["Rarity", "/Data/Rarity"], ["Rounds loaded", "/Data/CurrentAmountOfAmmoInClip"]]
 
 [[tables]]
 title = "Remnants and relics"
 path = "/HostData/InventoryData/Inventory/ArmorItems"
 cols = [["Level", "/Data/Level"], ["Rarity", "/Data/Rarity"]]
+
+[[picks]]
+at = ["/HostData/InventoryData/Inventory/WeaponItems/*/Data/Rarity", "/HostData/InventoryData/Inventory/ArmorItems/*/Data/Rarity"]
+names = [["EArkPickupRarity::ArkPickupRarity_Standard", "Standard"], ["EArkPickupRarity::ArkPickupRarity_Improved", "Improved"], ["EArkPickupRarity::ArkPickupRarity_Superior", "Superior"], ["EArkPickupRarity::ArkPickupRarity_HighEnd", "High End"], ["EArkPickupRarity::ArkPickupRarity_Unrivaled", "Unrivaled"]]

@@ -25553,9 +25553,6 @@ Europa Universalis III save
 Europa Universalis IV save
 = Partida de Europa Universalis IV
 
-Event
-= Evento
-
 Events
 = Eventos
 
@@ -59189,6 +59186,21 @@ Place 4
 Place 5
 = Puesto 5
 
+Place 6
+= Puesto 6
+
+Place 7
+= Puesto 7
+
+Place 8
+= Puesto 8
+
+Place 9
+= Puesto 9
+
+Place 10
+= Puesto 10
+
 Poké Flute
 = Poké Flauta
 
@@ -82749,6 +82761,13 @@ Race track {0}
 
 Storage chest
 = Cofre
+
+kind
+= tipo
+
+rounds
+= balas
+
 Game screen: the puzzles you have solved in each game
 = Pantalla del juego: los puzles que has resuelto en cada partida
 
@@ -83114,6 +83133,25 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <nivel>_<fecha> (sin extensión; el archivo .meta que lo acompaña guarda su nombre)
+
+# src/fmt/pc/first_light.rs
+data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
+= data.save en Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 y las carpetas de al lado, una por ranura de guardado. Tu instinto, los suministros que gastan tus gadgets y la dificultad en el último punto de control. El index.save de al lado se queda como está. Cierra antes el juego y desactiva Steam Cloud para él.
+
+Game screen: instinct, gadget supplies and difficulty at the last checkpoint
+= Pantalla del juego: instinto, suministros de gadgets y dificultad en el último punto de control
+
+Gadget supply 1
+= Suministro de gadgets 1
+
+Gadget supply 2
+= Suministro de gadgets 2
+
+Difficulty (0–2)
+= Dificultad (0–2)
+
+Event
+= Evento
 
 Game screen: money, difficulty, every character's level, experience, stats and skill levels
 = Pantalla del juego: dinero, dificultad, nivel, experiencia y atributos de cada personaje, niveles de habilidades

@@ -25487,9 +25487,6 @@ Europa Universalis III save
 Europa Universalis IV save
 = Europa Universalis IV のセーブ
 
-Event
-= イベント
-
 Events
 = イベント
 
@@ -59192,6 +59189,21 @@ Place 4
 Place 5
 = 5位
 
+Place 6
+= 6位
+
+Place 7
+= 7位
+
+Place 8
+= 8位
+
+Place 9
+= 9位
+
+Place 10
+= 10位
+
 Poké Flute
 = ポケモンのふえ
 
@@ -82752,6 +82764,13 @@ Race track {0}
 
 Storage chest
 = 収納箱
+
+kind
+= 種類
+
+rounds
+= 弾数
+
 Game screen: the puzzles you have solved in each game
 = ゲーム画面: 各ゲームで解いたパズル
 
@@ -83117,6 +83136,25 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <レベル>_<日付>（拡張子なし。名前は隣の.metaファイルにあります）
+
+# src/fmt/pc/first_light.rs
+data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
+= Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 とその隣のフォルダーにある data.save(セーブスロットごとに1フォルダー)。最後のチェックポイントでの本能、ガジェットが消費する物資、難易度。隣の index.save はそのままです。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+Game screen: instinct, gadget supplies and difficulty at the last checkpoint
+= ゲーム画面:最後のチェックポイントでの本能、ガジェット物資、難易度
+
+Gadget supply 1
+= ガジェット物資1
+
+Gadget supply 2
+= ガジェット物資2
+
+Difficulty (0–2)
+= 難易度(0~2)
+
+Event
+= イベント
 
 Game screen: money, difficulty, every character's level, experience, stats and skill levels
 = ゲーム画面：お金、難易度、各キャラクターのレベル・経験値・能力値、スキルレベル

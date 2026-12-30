@@ -68,6 +68,7 @@
 - New game: Railroad Tycoon II (the cash of every railroad company, in all editions).
 - New game: Diner Dash (open shifts and stars of every restaurant).
 - New game: The Grinch: Christmas Adventures (the puzzles you have solved in the main and the mirrored game).
+- New game: 007 First Light (instinct, gadget supplies and difficulty at the last checkpoint).
 - New game: Vangers (beebs, luck and dominance).
 - New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
 - New game: Grom (health, weapon skills and items).
@@ -973,6 +974,8 @@
 - New game: Tobu Tobu Girl (Game Boy, emulator saves) (the best scores and times of every level and of the infinite mode).
 - Jak and Daxter, Jak II, Jak 3 and Sly Cooper and the Thievius Raccoonus: PS Vita saves open too.
 - Trails from Zero: Switch saves open too.
+- Skies of Arcadia and Skies of Arcadia Legends: unused placeholder entries are no longer listed.
+- A few translated labels for slots and ranking places are fixed.
 
 ## 1.1.1
 
