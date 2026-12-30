@@ -63972,9 +63972,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Un salvataggio GameCube (.gci) o PlayStation 2. Missione attuale, punteggio migliore e medaglia di ogni missione, e le ricompense d'oro e di platino di ogni slot.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= Un salvataggio PlayStation (memory card, .mcs, .psx o .psv) di uno dei due dischi, oppure un salvataggio GameCube (.gci). Salute, inventario e tutti i 64 spazi del baule con oggetto e quantità.
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = Un salvataggio PlayStation (memory card, .mcs, .psx o .psv), oppure un salvataggio GameCube (.gci). Salute, e l'inventario e i 64 spazi del baule di Jill e Carlos con oggetto e quantità.
 
@@ -64217,9 +64214,6 @@ Game screen: level, experience, points, and every character and color bought in 
 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Schermata di gioco: livello attuale, pugni magici, maschere, Lum d'argento, gabbie ed eventi di ogni slot. Le gabbie rotte allungano la barra della salute
-
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Schermata di gioco: salute, inventario e tutti i 64 spazi del baule con oggetto e quantità
 
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Schermata di gioco: salute, e l'inventario e i 64 spazi del baule di Jill e Carlos con oggetto e quantità
@@ -83404,6 +83398,122 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <livello>_<data> (senza estensione; il file .meta accanto ne contiene il nome)
 
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= Fucile d'assalto
+
+Pipe Bombs
+= Bombe a tubo
+
+Assault Rifle and Firestorm Cannon
+= Fucile d'assalto e Firestorm Cannon
+
+Pistol and Mag 60
+= Pistola e Mag 60
+
+Shotgun and Fireswarm
+= Fucile a pompa e Fireswarm
+
+Danielle's weapons
+= Armi di Danielle
+
+Vampire Gun
+= Arma vampiro
+
+Life Force
+= Forza vitale
+
+Laser Trip Bombs
+= Mine laser
+
+Portable Medikit
+= Medikit portatile
+
+Vitamin X
+= Vitamina X
+
+Healing kit
+= Kit curativo
+
+Cure ampoule
+= Fiala curativa
+
+Purifying
+= Purificante
+
+Roast chicken
+= Pollo arrosto
+
+Roast beef
+= Arrosto di manzo
+
+Sun card
+= Carta del sole
+
+Moon card
+= Carta della luna
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= Un file del Controller Pak (.mpk, .srm o .n64). Puoi modificare salute, corazza, munizioni, armi ed equipaggiamento.
+
+Game screen: health, armor, ammo, weapons and equipment
+= Schermata di gioco: salute, corazza, munizioni, armi ed equipaggiamento
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= Un file del Controller Pak (.mpk, .srm o .n64). Puoi modificare salute, oro, gioielli rossi e oggetti curativi in ogni slot.
+
+Game screen: health, gold, red jewels and healing items in every slot
+= Schermata di gioco: salute, oro, gioielli rossi e oggetti curativi in ogni slot
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= Un file del Controller Pak (.mpk, .srm o .n64). Puoi modificare salute, forza vitale, munizioni e armi.
+
+Game screen: health, life force, ammo and weapons
+= Schermata di gioco: salute, forza vitale, munizioni e armi
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= Un file del Controller Pak (.mpk, .srm o .n64). Puoi modificare il denaro della modalità Big Game.
+
+Game screen: the money of the Big Game
+= Schermata di gioco: il denaro della modalità Big Game
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= Schermata di gioco: salute, inventario e tutti i 64 spazi del baule con oggetto e quantità; si aprono anche i salvataggi degli emulatori Nintendo 64
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd, <save>.mcs (un salvataggio per slot della card), <game>.gci, <game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= Un salvataggio PlayStation (memory card, .mcs, .psx o .psv) di uno dei due dischi, un salvataggio GameCube (.gci) o uno di un emulatore Nintendo 64 (.sra o .srm). Salute, inventario e tutti i 64 spazi del baule con oggetto e quantità.
+
+# src/fmt/pc/first_light.rs
+
 Pineapple
 = Ananas
 
@@ -83571,6 +83681,57 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Difficoltà (0–2)
+
+Alien weapon
+= Arma aliena
+
+Quad rocket launcher
+= Lanciarazzi quadruplo
+
+Particle accelerator
+= Acceleratore di particelle
+
+Fusion cannon
+= Cannone a fusione
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Puoi modificare Gabaro, PE, attacco e difesa. Chiudi prima l'emulatore.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Puoi modificare il denaro, i PV, i PF e i TP del gruppo. Chiudi prima l'emulatore.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Puoi modificare il denaro del gruppo. Chiudi prima l'emulatore.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Un file del Controller Pak (.mpk, .srm o .n64). Puoi modificare vite, forza vitale, munizioni e armi.
+
+Game screen: Gabaro, EP, attack and defense
+= Schermata di gioco: Gabaro, PE, attacco e difesa
+
+Game screen: lives, life force, ammo and weapons
+= Schermata di gioco: vite, forza vitale, munizioni e armi
+
+Game screen: the party's money
+= Schermata di gioco: il denaro del gruppo
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Schermata di gioco: il denaro del gruppo, e PV, PF e TP di Mag, Linear, Gre e Pepper
 
 More karts, first set
 = Altri kart, primo gruppo

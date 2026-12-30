@@ -4,6 +4,9 @@
 //! The GameCube versions keep the same block, without its picture and title, at the end of a .gci
 //! file, with its numbers big-endian and a sum of the bytes behind it.
 //!
+//! The Nintendo 64 version keeps up to fifteen saves in the cartridge's SRAM, big-endian too. Each
+//! has a checksum in front and the block without its first 0x24 bytes (`n64_slots`).
+//!
 //! Every item is four bytes: what it is, how many (255 never runs out), how it is drawn, and zero.
 //! Resident Evil 2 draws its big weapons over two inventory slots, marked 1 and 2, or 3 in the item
 //! box. Resident Evil 3 keeps the colour of the number there.
@@ -41,6 +44,71 @@ fn into_gamecube(file: &[u8], block: &[u8]) -> Vec<u8> {
     out
 }
 
+/// One save of the Nintendo 64 version, and where the block of the other versions is in it.
+const N64_SLOT: usize = 0x824;
+const N64_BLOCK: usize = 0x24;
+const N64_SRAM: usize = 0x8000;
+
+/// All words added up, with every carry added back in.
+fn n64_sum(d: &[u8]) -> u32 {
+    let sum = d[4..N64_SLOT].chunks_exact(4).map(|w| u64::from(be32(w, 0))).sum::<u64>();
+    // That is the rest of a division, with 0 only for no bits set.
+    if sum == 0 { 0 } else { ((sum - 1) % 0xFFFF_FFFF + 1) as u32 }
+}
+
+/// The block in one save of the Nintendo 64 version.
+fn n64(d: &[u8]) -> Option<&[u8]> {
+    (d.len() == N64_SLOT && d[8..12] == [0xDE, 0xAD, 0xBE, 0xEF] && be32(d, 0) == n64_sum(d)).then(|| &d[N64_BLOCK..])
+}
+
+fn into_n64(file: &[u8], block: &[u8]) -> Vec<u8> {
+    let mut out = file.to_vec();
+    out[N64_BLOCK..].copy_from_slice(block);
+    let sum = n64_sum(&out);
+    out[..4].copy_from_slice(&sum.to_be_bytes());
+    out
+}
+
+/// Where the SRAM is in an emulator's file, and whether the bytes of each word are turned round.
+fn n64_sram(d: &[u8]) -> Option<(usize, bool)> {
+    let at = match d.len() {
+        N64_SRAM => 0,
+        // RetroArch puts every kind of memory in one file.
+        0x4_8800 => 0x2_0800,
+        _ => return None,
+    };
+    match &d[at..at + 4] {
+        b"BIO2" => Some((at, false)),
+        b"2OIB" => Some((at, true)),
+        _ => None,
+    }
+}
+
+fn n64_plain(d: &[u8], (at, turned): (usize, bool)) -> Vec<u8> {
+    let mut out = d[at..at + N64_SRAM].to_vec();
+    if turned {
+        out.chunks_exact_mut(4).for_each(<[u8]>::reverse);
+    }
+    out
+}
+
+/// The saves in the SRAM of the Nintendo 64 version: the number of each and its bytes.
+pub fn n64_slots(d: &[u8]) -> Vec<(usize, Vec<u8>)> {
+    let Some(place) = n64_sram(d) else { return vec![] };
+    let slots = n64_plain(d, place);
+    slots[8..].chunks_exact(N64_SLOT).enumerate().filter(|(_, s)| looks_2(s)).map(|(i, s)| (i + 1, s.to_vec())).collect()
+}
+
+/// Puts one of them back.
+pub fn put_n64_slot(d: &[u8], number: usize, slot: &[u8]) -> Result<Vec<u8>, String> {
+    let place = n64_sram(d).filter(|_| slot.len() == N64_SLOT).ok_or("the save has to keep its size")?;
+    let mut sram = n64_plain(d, place);
+    sram[8..].chunks_exact_mut(N64_SLOT).nth(number - 1).ok_or("there is no such save")?.copy_from_slice(slot);
+    let mut out = d.to_vec();
+    out[place.0..place.0 + N64_SRAM].copy_from_slice(&n64_plain(&sram, (0, place.1)));
+    Ok(out)
+}
+
 fn gamecube_title(d: &[u8]) -> String {
     let t = String::from_utf8_lossy(&d[GC_TITLE..GC_TITLE + 0x20]);
     t.trim_end_matches('\0').split_whitespace().collect::<Vec<_>>().join(" ")
@@ -65,7 +133,7 @@ const BOX_2: usize = 0x5C4;
 const BIG: [u8; 5] = [0x0E, 0x0F, 0x10, 0x11, 0x12];
 
 pub fn looks_2(d: &[u8]) -> bool {
-    match gamecube(d, b"GHA") {
+    match gamecube(d, b"GHA").or_else(|| n64(d)) {
         Some(d) => like_2(d, be16(d, HEALTH_2)),
         None => starts(d, ["RE2", "BIO2"]) && like_2(d, le16(d, HEALTH_2)),
     }
@@ -80,10 +148,14 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Resident Evil 2 save".into());
     }
     let file = d;
-    let block = gamecube(d, b"GHA");
+    let block = gamecube(d, b"GHA").or_else(|| n64(d));
     let d = block.unwrap_or(d);
     let mut b = Builder::new(d);
-    let health = if block.is_some() {
+    let health = if file.len() == N64_SLOT {
+        b.big_endian = true;
+        b.inside(file, into_n64);
+        be16(d, HEALTH_2)
+    } else if block.is_some() {
         b.big_endian = true;
         b.inside(file, into_gamecube);
         b.info(&["Info", "Save title"], gamecube_title(file));
@@ -507,6 +579,30 @@ mod tests {
         d[..3].copy_from_slice(id);
         d[GC_TITLE..GC_TITLE + 14].copy_from_slice(b"RESIDENT EVIL ");
         into_gamecube(&d, &block[..GC_SUM - GC_BLOCK])
+    }
+
+    #[test]
+    fn nintendo_64_saves() {
+        let mut slot = vec![0u8; N64_SLOT];
+        slot[8..12].copy_from_slice(&[0xDE, 0xAD, 0xBE, 0xEF]);
+        slot[N64_BLOCK + HEALTH_2 + 1] = 129;
+        let slot = into_n64(&slot, &slot[N64_BLOCK..]);
+        assert!(looks_2(&slot) && !looks_3(&slot));
+        let mut sram = vec![0u8; N64_SRAM];
+        sram[..4].copy_from_slice(b"BIO2");
+        sram[8 + N64_SLOT..8 + 2 * N64_SLOT].copy_from_slice(&slot);
+        let mut turned = vec![0u8; 0x4_8800];
+        turned[0x2_0800..0x2_0800 + N64_SRAM].copy_from_slice(&n64_plain(&sram, (0, true)));
+        for file in [sram, turned] {
+            assert_eq!(n64_slots(&file), [(2, slot.clone())]);
+            assert_eq!(put_n64_slot(&file, 2, &slot).unwrap(), file);
+            let mut doc = parse_2(&slot).unwrap();
+            doc.set("/General/Health", 200.into()).unwrap();
+            let out = saved(&doc, parse_2);
+            assert_eq!(out[N64_BLOCK + HEALTH_2..][..2], [0, 200]);
+            assert_eq!(n64_slots(&put_n64_slot(&file, 2, &out).unwrap()), [(2, out)]);
+        }
+        assert!(put_n64_slot(&slot, 1, &slot).is_err());
     }
 
     #[test]

@@ -1,0 +1,43 @@
+name = "Turok: Dinosaur Hunter (N64, emulator saves)"
+tab = "Turok"
+accent = [110, 150, 60]
+kind = "Turok: Dinosaur Hunter (N64) save"
+markers = ["/Turok/Lives"]
+subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons."
+
+[[sections]]
+title = "Turok"
+rows = [
+    ["Lives", "/Turok/Lives"],
+    ["Life Force", "/Turok/Life Force"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Arrows", "/Ammo/Arrows"],
+    ["Tek arrows", "/Ammo/Tek arrows"],
+    ["Bullets", "/Ammo/Bullets"],
+    ["Shells", "/Ammo/Shells"],
+    ["Explosive shells", "/Ammo/Explosive shells"],
+    ["Energy cells", "/Ammo/Energy cells"],
+    ["Minigun rounds", "/Ammo/Minigun rounds"],
+    ["Grenades", "/Ammo/Grenades"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Bow", "/Weapons/Bow"],
+    ["Pistol", "/Weapons/Pistol"],
+    ["Shotgun", "/Weapons/Shotgun"],
+    ["Automatic shotgun", "/Weapons/Automatic shotgun"],
+    ["Assault rifle", "/Weapons/Assault rifle"],
+    ["Pulse rifle", "/Weapons/Pulse rifle"],
+    ["Minigun", "/Weapons/Minigun"],
+    ["Grenade launcher", "/Weapons/Grenade launcher"],
+    ["Alien weapon", "/Weapons/Alien weapon"],
+    ["Quad rocket launcher", "/Weapons/Quad rocket launcher"],
+    ["Particle accelerator", "/Weapons/Particle accelerator"],
+    ["Fusion cannon", "/Weapons/Fusion cannon"],
+]

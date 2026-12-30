@@ -63970,9 +63970,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = GameCube (.gci) veya PlayStation 2 kaydı. Her kayıt yuvasının geçerli görevi, her görevin en yüksek puanı ve madalyası, altın ve platin ödülleri.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= İki diskten herhangi birinin PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv) veya bir GameCube kaydı (.gci). Sağlık, envanter ve eşya sandığının 64 yuvası, eşya ve miktarıyla.
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv) veya bir GameCube kaydı (.gci). Sağlık ile Jill ve Carlos'un envanteri ve 64 sandık yuvası, eşya ve miktarıyla.
 
@@ -64215,9 +64212,6 @@ Game screen: level, experience, points, and every character and color bought in 
 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Oyun ekranı: her kayıt yuvasının bölümü, güçlü yumrukları, maskeleri, gümüş Lum'ları, kafesleri ve hikâye olayları. Kırılan kafesler can çubuğunu uzatır
-
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Oyun ekranı: sağlık, envanter ve eşya sandığının 64 yuvası, eşya ve miktarıyla
 
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Oyun ekranı: sağlık ile Jill ve Carlos'un envanteri ve 64 sandık yuvası, eşya ve miktarıyla
@@ -83399,6 +83393,122 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <bölüm>_<tarih> (uzantısız; adı yanındaki .meta dosyasında yazar)
 
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= Taarruz tüfeği
+
+Pipe Bombs
+= Boru bombaları
+
+Assault Rifle and Firestorm Cannon
+= Taarruz tüfeği ve Firestorm Cannon
+
+Pistol and Mag 60
+= Tabanca ve Mag 60
+
+Shotgun and Fireswarm
+= Pompalı tüfek ve Fireswarm
+
+Danielle's weapons
+= Danielle'in silahları
+
+Vampire Gun
+= Vampir Silahı
+
+Life Force
+= Yaşam gücü
+
+Laser Trip Bombs
+= Lazerli tuzak bombaları
+
+Portable Medikit
+= Taşınabilir ilk yardım çantası
+
+Vitamin X
+= X Vitamini
+
+Healing kit
+= Şifa kiti
+
+Cure ampoule
+= Şifa ampulü
+
+Purifying
+= Arındırma
+
+Roast chicken
+= Kızarmış tavuk
+
+Roast beef
+= Dana rosto
+
+Sun card
+= Güneş kartı
+
+Moon card
+= Ay kartı
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= Bir Controller Pak dosyası (.mpk, .srm veya .n64). Değiştirilebilenler: sağlık, zırh, cephane, silahlar ve teçhizat.
+
+Game screen: health, armor, ammo, weapons and equipment
+= Oyun ekranı: sağlık, zırh, cephane, silahlar ve teçhizat
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= Bir Controller Pak dosyası (.mpk, .srm veya .n64). Değiştirilebilenler: her kayıt yuvasında sağlık, altın, kırmızı mücevherler ve iyileştirme eşyaları.
+
+Game screen: health, gold, red jewels and healing items in every slot
+= Oyun ekranı: her kayıt yuvasında sağlık, altın, kırmızı mücevherler ve iyileştirme eşyaları
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= Bir Controller Pak dosyası (.mpk, .srm veya .n64). Değiştirilebilenler: sağlık, yaşam gücü, cephane ve silahlar.
+
+Game screen: health, life force, ammo and weapons
+= Oyun ekranı: sağlık, yaşam gücü, cephane ve silahlar
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= Bir Controller Pak dosyası (.mpk, .srm veya .n64). Değiştirilebilenler: Big Game modundaki para.
+
+Game screen: the money of the Big Game
+= Oyun ekranı: Big Game modundaki para
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= Oyun ekranı: sağlık, envanter ve eşya sandığının 64 yuvası, eşya ve miktarıyla; Nintendo 64 emülatör kayıtları da açılır
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd, <save>.mcs (kart yuvası başına bir kayıt), <game>.gci, <game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= İki diskten herhangi birinin PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv), bir GameCube kaydı (.gci) veya Nintendo 64 emülatör kaydı (.sra veya .srm). Sağlık, envanter ve eşya sandığının 64 yuvası, eşya ve miktarıyla.
+
+# src/fmt/pc/first_light.rs
+
 Pineapple
 = Ananas
 
@@ -83566,6 +83676,57 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Zorluk (0–2)
+
+Alien weapon
+= Uzaylı silahı
+
+Quad rocket launcher
+= Dörtlü roketatar
+
+Particle accelerator
+= Parçacık hızlandırıcı
+
+Fusion cannon
+= Füzyon topu
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Değiştirilebilenler: Gabaro, EP, saldırı ve savunma. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Değiştirilebilenler: grubun parası, HP, FP ve TP değerleri. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Değiştirilebilenler: grubun parası. Önce emülatörü kapatın.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Bir Controller Pak dosyası (.mpk, .srm veya .n64). Değiştirilebilenler: canlar, yaşam gücü, cephane ve silahlar.
+
+Game screen: Gabaro, EP, attack and defense
+= Oyun ekranı: Gabaro, EP, saldırı ve savunma
+
+Game screen: lives, life force, ammo and weapons
+= Oyun ekranı: canlar, yaşam gücü, cephane ve silahlar
+
+Game screen: the party's money
+= Oyun ekranı: grubun parası
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Oyun ekranı: grubun parası ile Mag, Linear, Gre ve Pepper'ın HP, FP ve TP değerleri
 
 More karts, first set
 = Ek kartlar, ilk set

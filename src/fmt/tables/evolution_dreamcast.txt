@@ -1,0 +1,5 @@
+!kind|Evolution: The World of Sacred Device (Dreamcast) save
+!size|1000
+!any|280|f04
+!sum|u16|u8|280|f04|f04
+Party>Money|2c8|u32|0..1114111

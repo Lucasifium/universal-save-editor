@@ -1,0 +1,40 @@
+!kind|Duke Nukem 64 save
+!pak|NDN
+!big
+!size|200
+!le|f|u8|40
+!le|28|u16|999|4|11
+!le|dc|u8|1|2|11
+!not|dc|u8
+!not|79|u8
+!le|78|u16|200
+Level|f|u8+1|-
+General>Health|78|u16|1..200
+General>Armor|d4|u16|0..100
+Ammo>Pistol|2c|u16|0..192
+Ammo>Shotgun|30|u16|0..50
+Ammo>SMG|34|u16|0..400
+Ammo>Grenade Launcher|38|u16|0..48
+Ammo>Pipe Bombs|3c|u16|0..48
+Ammo>Shrinker|40|u16|0..66
+Ammo>Expander|44|u16|0..99
+Ammo>Missile Launcher|48|u16|0..50
+Ammo>Laser Trip Bombs|4c|u16|0..10
+Ammo>Plasma Cannon|50|u16|0..99
+Weapons>Pistol|de|b0|
+Weapons>Shotgun|e0|b0|
+Weapons>SMG|e2|b0|
+Weapons>Grenade Launcher|e4|b0|
+Weapons>Pipe Bombs|e6|b0|
+Weapons>Shrinker|e8|b0|
+Weapons>Expander|ea|b0|
+Weapons>Missile Launcher|ec|b0|
+Weapons>Laser Trip Bombs|ee|b0|
+Weapons>Plasma Cannon|f0|b0|
+Equipment>Portable Medikit|70|u16|0..100
+Equipment>Night Vision|80|u16|0..1200
+Equipment>Holoduke|6c|u16|0..2400
+Equipment>Scuba Gear|c8|u16|0..6400
+Equipment>Jetpack|cc|u16|0..1600
+Equipment>Vitamin X|d0|u16|0..400
+Equipment>Protective Boots|d8|i16|0..200

@@ -1,0 +1,11 @@
+!kind|Elemental Gimmick Gear (Dreamcast) save
+!size|c00
+!not|68a|u16
+!le|68a|u16|400
+!sum|u16|u16|680|b9a|b9c
+!negsum|u16|u16|b9c|b9e|b9e|1
+Player>Gabaro|684|u32|0..99999
+Player>EP|688|u16|1..400
+Player>Max EP|68a|u16|1..400
+Player>Attack|698|u8|0..6
+Player>Defense|699|u8|0..6

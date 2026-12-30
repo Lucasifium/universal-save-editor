@@ -15,7 +15,8 @@ pub fn base(d: &[u8]) -> Option<usize> {
         0x8000 | 0x2_0000 => 0,
         296_960 => 0x800,
         // A DexDrive puts a header of its own in front.
-        0x9040 | 0x2_1040 if d.starts_with(b"123-456-STD") => 0x1040,
+        // Some tools leave out the empty end of the pak.
+        0x1640..=0x2_1040 if d.starts_with(b"123-456-STD") => 0x1040,
         _ => return None,
     };
     let o = b + 0x20;
@@ -41,6 +42,10 @@ pub fn notes(d: &[u8], b: usize) -> Vec<Note> {
         }
         let (mut pages, mut p, mut ok) = (vec![first], first, first >= 5 && first < 0x80);
         while ok {
+            if b + (p + 1) * PAGE > d.len() {
+                ok = false;
+                break;
+            }
             let next = usize::from(u16::from_be_bytes([d[b + PAGE + p * 2], d[b + PAGE + p * 2 + 1]]));
             if next == 1 {
                 break;
@@ -60,7 +65,7 @@ pub fn notes(d: &[u8], b: usize) -> Vec<Note> {
 }
 
 /// The notes `pick` accepts (only the first one unless `all`), joined.
-pub fn take(d: &[u8], pick: fn(&[u8; 4]) -> bool, all: bool) -> Option<(Vec<[u8; 4]>, Vec<u8>)> {
+pub fn take(d: &[u8], pick: impl Fn(&[u8; 4]) -> bool, all: bool) -> Option<(Vec<[u8; 4]>, Vec<u8>)> {
     let b = base(d)?;
     let mut codes = vec![];
     let mut data = vec![];
@@ -93,6 +98,28 @@ pub fn put(outer: &[u8], inner: &[u8], pick: fn(&[u8; 4]) -> bool, all: bool) ->
         }
     }
     o
+}
+
+/// Where the pages are of the first note with one of these game codes (without the region) and
+/// this size.
+fn first(d: &[u8], codes: &[&str], size: usize) -> Option<Vec<usize>> {
+    let b = base(d)?;
+    let ours = |n: &Note| codes.iter().any(|c| n.code.starts_with(c.as_bytes())) && n.pages.len() * PAGE == size;
+    notes(d, b).into_iter().find(ours).map(|n| n.pages.into_iter().map(|p| b + p * PAGE).collect())
+}
+
+/// The first note of a game that is `size` bytes long.
+pub fn note(d: &[u8], codes: &[&str], size: usize) -> Option<Vec<u8>> {
+    Some(first(d, codes, size)?.iter().flat_map(|&at| &d[at..at + PAGE]).copied().collect())
+}
+
+/// Writes what `note` gave back into the pak.
+pub fn put_note(outer: &[u8], codes: &[&str], size: usize, inner: &[u8]) -> Vec<u8> {
+    let mut out = outer.to_vec();
+    for (at, part) in first(outer, codes, size).unwrap_or_default().into_iter().zip(inner.chunks_exact(PAGE)) {
+        out[at..at + PAGE].copy_from_slice(part);
+    }
+    out
 }
 
 /// A pak holding one note per entry of `notes` (code, data), for tests.
@@ -128,7 +155,7 @@ pub fn build(notes: &[([u8; 4], Vec<u8>)]) -> Vec<u8> {
 const EEPROM: &[u8] = &[0x3B, 0xAD, 0xD1, 0xE5];
 
 /// One game on a pak: its notes start with `key` (the game code without the region, or the whole
-/// entry of a cartridge copy).
+/// entry of a cartridge copy or of one save of a game that makes a note for each).
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Game {
     pub name: String,
@@ -153,7 +180,9 @@ pub fn games(d: &[u8]) -> Vec<Game> {
         if copy && !whole.iter().any(|n| n.code == EEPROM && n.pages[0] == usize::from(e[7])) {
             continue;
         }
-        let key = if copy { e.to_vec() } else { e[..3].to_vec() };
+        let of_game = |c: &[u8; 4]| c[..3] == e[..3];
+        let alone = !copy && whole.iter().filter(|n| of_game(&n.code)).count() > 1 && super::tables::one_save_a_note(&e[..3]);
+        let key = if copy || alone { e.to_vec() } else { e[..3].to_vec() };
         if out.iter().any(|g| g.key == key) {
             continue;
         }
@@ -240,6 +269,22 @@ mod tests {
         let mut bad = d.clone();
         bad[0x3c] ^= 1;
         assert_eq!(base(&bad), None);
+    }
+
+    #[test]
+    fn a_cut_off_dexdrive_file() {
+        let pak = build(&[(*b"NAAE", vec![1u8; 0x200]), (*b"NBBE", vec![2u8; 0x100]), (*b"NAAP", vec![3u8; 0x200])]);
+        let mut d = b"123-456-STD".to_vec();
+        d.resize(0x1040, 0);
+        d.extend(&pak[..8 * PAGE]);
+        assert_eq!(base(&d), Some(0x1040));
+        // The third note is behind the end.
+        assert_eq!(notes(&d, 0x1040).len(), 2);
+        let one = note(&d, &["NAA", "NBB"], 0x200).unwrap();
+        assert_eq!(one, vec![1u8; 0x200]);
+        assert_eq!(put_note(&d, &["NAA"], 0x200, &one), d);
+        assert_eq!(note(&d, &["NBB"], 0x100).unwrap(), vec![2u8; 0x100]);
+        assert!(note(&d, &["NBB"], 0x200).is_none());
     }
 
     #[test]

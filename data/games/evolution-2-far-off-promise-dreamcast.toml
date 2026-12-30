@@ -1,0 +1,52 @@
+name = "Evolution 2: Far Off Promise (Dreamcast)"
+tab = "Party"
+accent = [170, 110, 60]
+kind = "Evolution 2: Far Off Promise (Dreamcast) save"
+markers = ["/Party/Money"]
+subtitle = "A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first."
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+]
+
+[[sections]]
+title = "Mag Launcher"
+rows = [
+    ["HP", "/Characters/Mag/HP"],
+    ["Max HP", "/Characters/Mag/Max HP"],
+    ["FP", "/Characters/Mag/FP"],
+    ["Max FP", "/Characters/Mag/Max FP"],
+    ["TP", "/Characters/Mag/TP"],
+]
+
+[[sections]]
+title = "Linear Cannon"
+rows = [
+    ["HP", "/Characters/Linear/HP"],
+    ["Max HP", "/Characters/Linear/Max HP"],
+    ["FP", "/Characters/Linear/FP"],
+    ["Max FP", "/Characters/Linear/Max FP"],
+    ["TP", "/Characters/Linear/TP"],
+]
+
+[[sections]]
+title = "Gre Nade"
+rows = [
+    ["HP", "/Characters/Gre/HP"],
+    ["Max HP", "/Characters/Gre/Max HP"],
+    ["FP", "/Characters/Gre/FP"],
+    ["Max FP", "/Characters/Gre/Max FP"],
+    ["TP", "/Characters/Gre/TP"],
+]
+
+[[sections]]
+title = "Pepper Box"
+rows = [
+    ["HP", "/Characters/Pepper/HP"],
+    ["Max HP", "/Characters/Pepper/Max HP"],
+    ["FP", "/Characters/Pepper/FP"],
+    ["Max FP", "/Characters/Pepper/Max FP"],
+    ["TP", "/Characters/Pepper/TP"],
+]

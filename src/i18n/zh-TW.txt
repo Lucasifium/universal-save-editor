@@ -63970,9 +63970,6 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = GameCube(.gci)或 PlayStation 2 存檔。包括每個存檔位的目前任務、各任務的最高分和獎牌,以及黃金和白金獎勵。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
-= 任一光碟的 PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)或 GameCube 存檔(.gci)。包括生命值、物品欄,以及道具箱全部 64 格的物品和數量。
-
 A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
 = PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)或 GameCube 存檔(.gci)。包括生命值,以及吉兒和卡洛斯各自的物品欄和 64 格道具箱的物品和數量。
 
@@ -64215,9 +64212,6 @@ Game screen: level, experience, points, and every character and color bought in 
 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = 遊戲畫面：每個存檔位的目前關卡、力量拳、面具、銀色 Lum、籠子和劇情事件。打破的籠子會延長生命條
-
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= 遊戲畫面：生命值、物品欄，以及道具箱全部 64 格的物品和數量
 
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = 遊戲畫面：生命值，以及吉兒和卡洛斯各自的物品欄和 64 格道具箱的物品和數量
@@ -83399,6 +83393,122 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <關卡>_<日期>（無副檔名；名稱儲存在旁邊的 .meta 檔案中）
 
+Cerebral Bore
+= Cerebral Bore
+
+Cerebral Burst
+= Cerebral Burst
+
+Energy Grapple
+= Energy Grapple
+
+Firestorm Cannon
+= Firestorm Cannon
+
+Fireswarm
+= Fireswarm
+
+Mag 60
+= Mag 60
+
+PSG
+= PSG
+
+Razor Wind
+= Razor Wind
+
+Tek Bow
+= Tek Bow
+
+Assault Rifle
+= 突擊步槍
+
+Pipe Bombs
+= 土製炸彈
+
+Assault Rifle and Firestorm Cannon
+= 突擊步槍和Firestorm Cannon
+
+Pistol and Mag 60
+= 手槍和Mag 60
+
+Shotgun and Fireswarm
+= 霰彈槍和Fireswarm
+
+Danielle's weapons
+= 丹妮爾的武器
+
+Vampire Gun
+= 吸血槍
+
+Life Force
+= 生命之力
+
+Laser Trip Bombs
+= 雷射絆雷
+
+Portable Medikit
+= 攜帶式醫療包
+
+Vitamin X
+= 維他命X
+
+Healing kit
+= 治療包
+
+Cure ampoule
+= 治癒安瓿
+
+Purifying
+= 淨化
+
+Roast chicken
+= 烤雞
+
+Roast beef
+= 烤牛肉
+
+Sun card
+= 太陽卡
+
+Moon card
+= 月亮卡
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment.
+= Controller Pak 檔案（.mpk、.srm 或 .n64）。可以修改生命值、護甲、彈藥、武器和裝備。
+
+Game screen: health, armor, ammo, weapons and equipment
+= 遊戲畫面：生命值、護甲、彈藥、武器和裝備
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot.
+= Controller Pak 檔案（.mpk、.srm 或 .n64）。可以修改每個存檔欄位的生命值、金幣、紅寶石和治療物品。
+
+Game screen: health, gold, red jewels and healing items in every slot
+= 遊戲畫面：每個存檔欄位的生命值、金幣、紅寶石和治療物品
+
+A Controller Pak file (.mpk, .srm or .n64). You can change health, life force, ammo and weapons.
+= Controller Pak 檔案（.mpk、.srm 或 .n64）。可以修改生命值、生命之力、彈藥和武器。
+
+Game screen: health, life force, ammo and weapons
+= 遊戲畫面：生命值、生命之力、彈藥和武器
+
+A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game.
+= Controller Pak 檔案（.mpk、.srm 或 .n64）。可以修改Big Game 模式的金錢。
+
+Game screen: the money of the Big Game
+= 遊戲畫面：Big Game 模式的金錢
+
+Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
+= 遊戲畫面：生命值、物品欄，以及道具箱全部 64 格的物品和數量；也能開啟 Nintendo 64 模擬器存檔
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
+= shared_card_1.mcd、<save>.mcs（每個儲存卡槽一個存檔）、<game>.gci、<game>.sra
+
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
+= 任一光碟的 PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)、GameCube 存檔(.gci)或 Nintendo 64 模擬器存檔(.sra 或 .srm)。包括生命值、物品欄,以及道具箱全部 64 格的物品和數量。
+
+# src/fmt/pc/first_light.rs
+
 Pineapple
 = 鳳梨
 
@@ -83566,6 +83676,57 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 難度(0–2)
+
+Alien weapon
+= 外星武器
+
+Quad rocket launcher
+= 四聯火箭發射器
+
+Particle accelerator
+= 粒子加速器
+
+Fusion cannon
+= 聚變炮
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可以修改Gabaro、EP、攻擊和防禦。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可以修改隊伍的金錢、生命、FP 和 TP。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可以修改隊伍的金錢。請先關閉模擬器。
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Controller Pak 檔案（.mpk、.srm 或 .n64）。可以修改生命數、生命之力、彈藥和武器。
+
+Game screen: Gabaro, EP, attack and defense
+= 遊戲畫面：Gabaro、EP、攻擊和防禦
+
+Game screen: lives, life force, ammo and weapons
+= 遊戲畫面：生命數、生命之力、彈藥和武器
+
+Game screen: the party's money
+= 遊戲畫面：隊伍的金錢
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= 遊戲畫面：隊伍的金錢，以及 Mag、Linear、Gre 和 Pepper 的生命、FP 和 TP
 
 More karts, first set
 = 更多卡丁車，第一組

@@ -1,0 +1,12 @@
+name = "Evolution: The World of Sacred Device (Dreamcast)"
+tab = "Party"
+accent = [190, 130, 50]
+kind = "Evolution: The World of Sacred Device (Dreamcast) save"
+markers = ["/Party/Money"]
+subtitle = "A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first."
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+]

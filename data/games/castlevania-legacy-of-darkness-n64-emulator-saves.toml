@@ -1,0 +1,66 @@
+name = "Castlevania: Legacy of Darkness (N64, emulator saves)"
+tab = "Hunters"
+accent = [120, 40, 60]
+kind = "Castlevania: Legacy of Darkness save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Health", "/Slot 1/Status/Health"],
+    ["Gold", "/Slot 1/Status/Gold"],
+    ["Red jewels", "/Slot 1/Status/Red jewels"],
+    ["Roast chicken", "/Slot 1/Items/Roast chicken"],
+    ["Roast beef", "/Slot 1/Items/Roast beef"],
+    ["Healing kit", "/Slot 1/Items/Healing kit"],
+    ["Purifying", "/Slot 1/Items/Purifying"],
+    ["Cure ampoule", "/Slot 1/Items/Cure ampoule"],
+    ["Sun card", "/Slot 1/Items/Sun card"],
+    ["Moon card", "/Slot 1/Items/Moon card"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Health", "/Slot 2/Status/Health"],
+    ["Gold", "/Slot 2/Status/Gold"],
+    ["Red jewels", "/Slot 2/Status/Red jewels"],
+    ["Roast chicken", "/Slot 2/Items/Roast chicken"],
+    ["Roast beef", "/Slot 2/Items/Roast beef"],
+    ["Healing kit", "/Slot 2/Items/Healing kit"],
+    ["Purifying", "/Slot 2/Items/Purifying"],
+    ["Cure ampoule", "/Slot 2/Items/Cure ampoule"],
+    ["Sun card", "/Slot 2/Items/Sun card"],
+    ["Moon card", "/Slot 2/Items/Moon card"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Health", "/Slot 3/Status/Health"],
+    ["Gold", "/Slot 3/Status/Gold"],
+    ["Red jewels", "/Slot 3/Status/Red jewels"],
+    ["Roast chicken", "/Slot 3/Items/Roast chicken"],
+    ["Roast beef", "/Slot 3/Items/Roast beef"],
+    ["Healing kit", "/Slot 3/Items/Healing kit"],
+    ["Purifying", "/Slot 3/Items/Purifying"],
+    ["Cure ampoule", "/Slot 3/Items/Cure ampoule"],
+    ["Sun card", "/Slot 3/Items/Sun card"],
+    ["Moon card", "/Slot 3/Items/Moon card"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Health", "/Slot 4/Status/Health"],
+    ["Gold", "/Slot 4/Status/Gold"],
+    ["Red jewels", "/Slot 4/Status/Red jewels"],
+    ["Roast chicken", "/Slot 4/Items/Roast chicken"],
+    ["Roast beef", "/Slot 4/Items/Roast beef"],
+    ["Healing kit", "/Slot 4/Items/Healing kit"],
+    ["Purifying", "/Slot 4/Items/Purifying"],
+    ["Cure ampoule", "/Slot 4/Items/Cure ampoule"],
+    ["Sun card", "/Slot 4/Items/Sun card"],
+    ["Moon card", "/Slot 4/Items/Moon card"],
+]
