@@ -2681,12 +2681,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (28)</summary>
+<summary><strong>SNES</strong> (31)</summary>
 
 | Game | Screen |
 |---|---|
 | ActRaiser | Level, lives, HP, the angel's HP and SP, magic and scrolls, the items carried, the best score of every act, and Professional Mode. |
 | Brain Lord | *Save*: gold in each save slot. |
+| Breath of Fire (SNES, emulator `.srm` saves) | *Party*: gold and every character's level, HP and AP. |
+| Breath of Fire II (SNES, emulator `.srm` saves) | *Party*: money, and each character's experience, HP, AP and stats. |
 | Chrono Trigger (SNES, emulator `.srm` saves) | *Slots*: gold and silver points, each character's experience, tech points, HP, MP, base stats and equipment. |
 | Donkey Kong Country | Who finished each level first, every bonus room and where the Kongs stand on the map, for all three slots and both players. The completion rate is counted again. |
 | Donkey Kong Country 2 | Kremkoins, every bonus room and Hero's Coin, for all three slots and both players of a contest. The completion rate and the coin count are worked out again. |
@@ -2694,6 +2696,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon View | *Items*: Jade, fruit, scales and the items you have found. |
 | EarthBound | *Party*: money, the bank and every character's level, HP, PP and stats. |
 | FEDA: The Emblem of Justice | *Characters*: the experience of each character, with their level, HP and MP. |
+| Final Fantasy IV (SNES, emulator saves) | *Party*: gil, and the experience, HP, MP and stats of each party member, in each save slot. |
 | Final Fantasy VI (SNES, emulator `.srm` saves) | *Slots*: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities. |
 | Illusion of Gaia | *Will*: HP, strength, defense, dark gems and red jewels in each save slot. |
 | Lagoon | *Hero*: gold, level, experience, HP, MP, strength and defense. |
@@ -3023,7 +3026,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (70)</summary>
+<summary><strong>GBA</strong> (68)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3031,9 +3034,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Advance Wars 2: Black Hole Rising | *Save*: coins and points. |
 | Boktai 2: Solar Boy Django | *Save*: Soll, stats and experience. |
 | Boktai: The Sun Is in Your Hand | *Save*: life, grenades and items, in each save slot. |
-| Breath of Fire | *Party*: gold and every character's level, HP and AP. |
 | Breath of Fire | *Party*: gold and every character's level, HP and AP, in each save slot. |
-| Breath of Fire II | *Party*: money, and each character's experience, HP, AP and stats. |
 | Breath of Fire II | *Party*: money and each character's experience, HP, AP and stats, in each save slot. |
 | Castlevania: Aria of Sorrow | *Slots* (GBA emulator `.sav` saves): level, experience, gold, HP, MP, the four stats and what is equipped. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Circle of the Moon | *Slots* (GBA emulator `.sav` saves): mode, level, experience, HP, MP, hearts and what is equipped. All twenty DSS cards, the magic items, warp rooms, the *Inventory* by name and the unlocked modes. |
@@ -3101,7 +3102,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (77)</summary>
+<summary><strong>Nintendo DS</strong> (76)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3123,8 +3124,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Quest V | *Characters*: gold, casino tokens, stats, and items in the bag. |
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
 | Drone Tactics | *General*: ore and each unit's experience. |
-| Final Fantasy IV | *Party*: gil, and the experience, HP, MP and stats of each party member, in each save slot. |
-| Final Fantasy IV | *Characters*: money and each character's level, experience, HP, MP and stats. |
+| Final Fantasy IV (DS, emulator saves) | *Characters*: money and each character's level, experience, HP, MP and stats. |
 | Final Fantasy Tactics A2: Grimoire of the Rift | *Clan*: gil, clan points, the clan's talents, every unit's level and stats, equipment. |
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
 | Freshly-Picked: Tingle's Rosy Rupeeland | *General*: rupees. |
