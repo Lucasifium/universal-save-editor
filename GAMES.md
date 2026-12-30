@@ -2680,7 +2680,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (30)</summary>
+<summary><strong>SNES</strong> (31)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2695,6 +2695,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon View | *Items*: Jade, fruit, scales and the items you have found. |
 | EarthBound | *Party*: money, the bank and every character's level, HP, PP and stats. |
 | FEDA: The Emblem of Justice | *Characters*: the experience of each character, with their level, HP and MP. |
+| Final Fantasy IV (SNES, emulator saves) | *Party*: gil, and the experience, HP, MP and stats of each party member, in each save slot. |
 | Final Fantasy VI (SNES, emulator `.srm` saves) | *Slots*: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities. |
 | Illusion of Gaia | *Will*: HP, strength, defense, dark gems and red jewels in each save slot. |
 | Lagoon | *Hero*: gold, level, experience, HP, MP, strength and defense. |
@@ -3096,7 +3097,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (77)</summary>
+<summary><strong>Nintendo DS</strong> (76)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3118,8 +3119,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Quest V | *Characters*: gold, casino tokens, stats, and items in the bag. |
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
 | Drone Tactics | *General*: ore and each unit's experience. |
-| Final Fantasy IV | *Party*: gil, and the experience, HP, MP and stats of each party member, in each save slot. |
-| Final Fantasy IV | *Characters*: money and each character's level, experience, HP, MP and stats. |
+| Final Fantasy IV (DS, emulator saves) | *Characters*: money and each character's level, experience, HP, MP and stats. |
 | Final Fantasy Tactics A2: Grimoire of the Rift | *Clan*: gil, clan points, the clan's talents, every unit's level and stats, equipment. |
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
 | Freshly-Picked: Tingle's Rosy Rupeeland | *General*: rupees. |
