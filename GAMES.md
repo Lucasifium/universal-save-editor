@@ -3046,7 +3046,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (69)</summary>
+<summary><strong>Nintendo DS</strong> (68)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3092,7 +3092,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mega Man Star Force | *General*: zenny. |
 | Mega Man ZX | *Stats*: lives and E-Crystals. |
 | Mega Man ZX Advent | *Status*: lives and E-Crystals, for each slot. |
-| Naruto RPG 2: Chidori vs Rasengan | *Characters*: money and each character's HP, chakra and experience. |
 | Naruto: Path of the Ninja 2 | *Characters*: money and each character's HP, chakra and experience. |
 | New Super Mario Bros. | *Mario*: for each of the three slots lives, coins, score and the Star Coins left to spend. |
 | Nostalgia | *Characters*: money and each character's level and experience. |

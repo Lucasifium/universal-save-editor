@@ -244,7 +244,6 @@ const TEXTS: &[&str] = &[
     include_str!("tables/motogp_3.txt"),
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
     include_str!("tables/naruto_path_of_the_ninja_2.txt"),
-    include_str!("tables/naruto_rpg_2.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
     include_str!("tables/nostalgia.txt"),

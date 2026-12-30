@@ -213,10 +213,11 @@ fn star_force_2_seal(d: &mut [u8], p: &Place, len: usize) {
     put16(d, p.head + 18, sum);
 }
 
+/// Both checksums count as zero.
 fn bank_sum(head: &[u8]) -> u32 {
     let mut h = [0; 28];
     h.copy_from_slice(&head[..28]);
-    h[12..16].fill(0);
+    h[12..20].fill(0);
     crc32(&h)
 }
 

@@ -26,7 +26,6 @@
 - New game: Sonic Rush Adventure (DS, emulator saves) (rings and materials).
 - New game: Sands of Destruction (DS, emulator saves) (money and each character's level and stats).
 - New game: Nostalgia (DS, emulator saves) (money and each character's level and experience).
-- New game: Naruto RPG 2: Chidori vs Rasengan (DS, emulator saves) (money and each character's HP, chakra and experience).
 - New game: Naruto: Path of the Ninja 2 (DS, emulator saves) (money and each character's HP, chakra and experience).
 - New game: Lufia: Curse of the Sinistrals (DS, emulator saves) (money and each character's level and stats).
 - New game: Hoshigami: Ruining Blue Earth Remix (DS, emulator saves) (money and each character's experience and stats).

@@ -22,7 +22,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Mega Man Star Force (DS, emulator saves)", "rpg"),
     ("Mega Man Star Force 2 (DS, emulator saves)", "rpg"),
     ("Mega Man Star Force 3 (DS, emulator saves)", "rpg"),
-    ("Naruto RPG 2: Chidori vs Rasengan (DS, emulator saves)", "rpg"),
     ("Naruto: Path of the Ninja 2 (DS, emulator saves)", "rpg"),
     ("Nostalgia (DS, emulator saves)", "rpg"),
     ("One Piece: Gigant Battle! (DS, emulator saves)", "action"),
