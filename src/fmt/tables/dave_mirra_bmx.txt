@@ -1,0 +1,13 @@
+!kind|Dave Mirra Freestyle BMX save
+!size|235c
+!game
+!is|0|1c51812a5c230000
+Riders unlocked|f|u8|1..12
+%Riders|10|104|Dave Mirra=0|Ryan Nyquist=1|Troy McMurray=2|Mike Laird=3|Chad Kagy=4|Tim Mirra=5|Kenan Harkin=6|Shaun Butler=7|Leigh Ramsdell=8|Joey Garcia=9|Slim Jim Guy=10|Amish Boy=11
+Levels unlocked|4|u8|1..12
+Styles unlocked|5|u8|1..5
+Bikes unlocked|6|u8|1..5
+%
+%Records|c44|1e0|Greenville Park=0|Vail Trails=1|Backyard Pools=2|Lot 8=3|Woodward Trails=4|Titanic=5|Eastwood=6|Sleepy's Ditch=7|San Jose=8|Acclaim Max Games Street=9|Acclaim Max Games Dirt=10|Acclaim Max Games Vert=11
+Best score|0|u32|0..4294967295
+%

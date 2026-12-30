@@ -1,0 +1,30 @@
+name = "Dave Mirra Freestyle BMX"
+tab = "Riders"
+accent = [60, 120, 200]
+kind = "Dave Mirra Freestyle BMX save"
+markers = ["/Riders", "/Records"]
+subtitle = "You can change the riders, levels, styles and bikes unlocked and best scores."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Riders unlocked", "/Riders unlocked"],
+]
+
+[[tables]]
+title = "Riders"
+path = "/Riders"
+name = []
+cols = [
+    ["Levels unlocked", "/Levels unlocked"],
+    ["Styles unlocked", "/Styles unlocked"],
+    ["Bikes unlocked", "/Bikes unlocked"],
+]
+
+[[tables]]
+title = "Records"
+path = "/Records"
+name = []
+cols = [
+    ["Best score", "/Best score"],
+]

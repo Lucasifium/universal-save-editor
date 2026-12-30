@@ -2,6 +2,45 @@
 
 ## Unreleased
 
+- New game: Worms 2 (every team's results).
+- New game: Worms World Party (every team's results and special weapon).
+- New game: Worms Armageddon (unlocks and every team's results and special weapon).
+- New game: FlatOut 4: Total Insanity (credits, event medals, cars and upgrades and challenge scores).
+- New game: Trine (experience, health and energy, skill points and levels unlocked).
+- New game: BlazBlue: Centralfiction (money).
+- New game: Abyss Odyssey (money, experience and skill points).
+- Deus Ex: Human Revolution has its own screen now (Praxis points and experience).
+- New game: Tomb Raider: The Angel of Darkness (money, health items and ammunition).
+- New game: The Summoning (the character's level, health and magic points, attributes and skill levels).
+- New game: Obscure (difficulty, play time and times saved).
+- New game: Dave Mirra Freestyle BMX (riders, levels, styles and bikes unlocked and best scores).
+- New game: Hardwar (money and your moth's shields and damage).
+- New game: Blur (fans and career events).
+- New game: Bladestorm: Nightmare (money and skill points).
+- New game: Red Faction: Guerrilla (salvage, ammunition, difficulty, EDF control of each sector and morale).
+- New game: Red Faction: Guerrilla Re-Mars-tered (salvage, ammunition, difficulty, EDF control of each sector and morale).
+- New game: Rogue Trooper (health).
+- New game: Reunion (money).
+- New game: Alone in the Dark (1992) (health, lamp oil and ammunition).
+- New game: MechWarrior (1989) (money).
+- New game: Grand Prix Manager (money).
+- New game: Driv3r (cheats and unlocks).
+- New game: Desperados: Wanted Dead or Alive (level reached).
+- New game: Alone in the Dark 3 (health and ammunition).
+- New game: Alone in the Dark 2 (health).
+- New game: Caesar II (money).
+- New game: Super Meat Boy (chapter progress and every level).
+- New game: Star Wars: The Force Unleashed on PC (Force spheres, concept art and cinematics).
+- New game: Two Worlds II (hero's level, attribute points, skill points and aura).
+- New game: Disgaea 5 Complete (every character's level, experience, stats, mana and aptitudes).
+- New game: Asterix & Obelix XXL 2 (helmets, figurines and postcards).
+- New game: Transformers: Devastation (money).
+- New game: The Legend of Korra (money).
+- New game: Shinobido 2: Revenge of Zen (PS Vita) (money, level, stats and ninja tools).
+- New game: Unleashed Recompiled (rings).
+- New game: Mega Man X4 (character, max health, armor and tanks).
+- New game: The Saboteur (contraband).
+- New game: Star Ocean: The Last Hope - 4K & Full HD Remaster (money, difficulty, every character's level, experience, stats and skill levels).
 - New game: One Piece: Gigant Battle! (DS, emulator saves) (money).
 - New game: Rhapsody: A Musical Adventure (DS, emulator saves) (money, and Cornet's level, experience, HP and SP).
 - New game: Luminous Arc (DS, emulator saves) (money).

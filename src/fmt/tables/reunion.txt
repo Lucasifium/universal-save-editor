@@ -1,0 +1,5 @@
+!kind|Reunion save
+!size|a000|a800
+!game
+!text|3b|There isn't enough living space
+General>Money|388c|i32|0..2147483647

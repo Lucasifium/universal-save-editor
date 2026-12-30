@@ -1,0 +1,107 @@
+name = "Star Ocean: The Last Hope - 4K & Full HD Remaster"
+tab = "Party"
+accent = [60, 90, 170]
+kind = "Star Ocean: The Last Hope save"
+markers = ["/General/Fol", "/Skills/Edge"]
+subtitle = "You can change the money, difficulty, every character's level, experience, stats and skill levels."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Fol", "/General/Fol"],
+    ["Party SP", "/General/Party SP"],
+    ["Arena money", "/General/Arena money"],
+    ["Difficulty", "/General/Difficulty"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["SP", "/SP"],
+    ["CP", "/CP"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Hit", "/Hit"],
+    ["GRD", "/GRD"],
+    ["Intelligence", "/Intelligence"],
+]
+
+[[tables]]
+title = "Edge"
+path = "/Skills/Edge"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Reimi"
+path = "/Skills/Reimi"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Faize"
+path = "/Skills/Faize"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Lymle"
+path = "/Skills/Lymle"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Bacchus"
+path = "/Skills/Bacchus"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Meracle"
+path = "/Skills/Meracle"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Sarah"
+path = "/Skills/Sarah"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Myuria"
+path = "/Skills/Myuria"
+name = []
+cols = [
+    ["Level", ""],
+]
+
+[[tables]]
+title = "Arumat"
+path = "/Skills/Arumat"
+name = []
+cols = [
+    ["Level", ""],
+]

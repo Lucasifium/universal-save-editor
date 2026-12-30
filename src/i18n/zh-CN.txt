@@ -85473,3 +85473,489 @@ Not finished
 
 100% complete
 = 100% 完成
+
+Event
+= 事件
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= 游戏界面：金钱、难度、每个角色的等级、经验和属性、技能等级
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= 可以修改：金钱、难度、每个角色的等级、经验和属性、技能等级。
+
+Arena money
+= 竞技场金钱
+
+Game screen: contraband
+= 游戏界面：走私品
+
+You can change the contraband.
+= 可以修改：走私品。
+
+Contraband
+= 走私品
+
+Game screen: character, max health, armor and tanks
+= 游戏界面：角色、最大生命值、装甲、能量罐
+
+You can change the character, max health, armor and tanks.
+= 可以修改：角色、最大生命值、装甲、能量罐。
+
+Game screen: rings
+= 游戏界面：金环
+
+You can change the rings.
+= 可以修改：金环。
+
+Game screen: money, level, stats and ninja tools
+= 游戏界面：金钱、等级、属性、忍具
+
+You can change the money, level, stats and ninja tools.
+= 可以修改：金钱、等级、属性、忍具。
+
+Zankoku
+= 残虐
+
+You can change the money.
+= 可以修改：金钱。
+
+Game screen: helmets, figurines and postcards
+= 游戏界面：头盔、手办、明信片
+
+You can change the helmets, figurines and postcards.
+= 可以修改：头盔、手办、明信片。
+
+Postcards
+= 明信片
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= 游戏界面：每个角色的等级、经验和属性、玛那、素质
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= 可以修改：每个角色的等级、经验和属性、玛那、素质。
+
+Stored levels
+= 累积等级
+
+Aptitudes
+= 素质
+
+Game screen: hero's level, attribute points, skill points and aura
+= 游戏界面：主角等级、属性点、技能点、灵气币
+
+You can change the hero's level, attribute points, skill points and aura.
+= 可以修改：主角等级、属性点、技能点、灵气币。
+
+Game screen: Force spheres, concept art and cinematics
+= 游戏界面：原力球、概念图、过场动画
+
+You can change the Force spheres, concept art and cinematics.
+= 可以修改：原力球、概念图、过场动画。
+
+Sith Master difficulty
+= 西斯大师难度
+
+Force combos
+= 原力连招
+
+Force talents
+= 原力天赋
+
+Cinematics
+= 过场动画
+
+Game screen: chapter progress and every level
+= 游戏界面：章节进度、所有关卡
+
+You can change the chapter progress and every level.
+= 可以修改：章节进度、所有关卡。
+
+Light levels beaten
+= 已通过光明关卡
+
+Dark levels beaten
+= 已通过黑暗关卡
+
+Warp zone levels beaten
+= 已通过传送区关卡
+
+Warp zones found
+= 已找到的传送区
+
+Light levels
+= 光明关卡
+
+Dark levels
+= 黑暗关卡
+
+Not beaten
+= 未通过
+
+Beaten, no A+
+= 已通过，无 A+
+
+Beaten with A+
+= 以 A+ 通过
+
+Beaten, warp zone found
+= 已通过，已找到传送区
+
+Beaten with A+, warp zone found
+= 以 A+ 通过，已找到传送区
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= 可以修改：生命值。
+
+You can change the health and ammunition.
+= 可以修改：生命值、弹药。
+
+Health after coming back from the dead
+= 复活后的生命值
+
+.38 Special rounds
+= .38 特种弹
+
+Winchester rounds
+= 温彻斯特子弹
+
+Gatling gun rounds
+= 加特林子弹
+
+Colt rounds
+= 柯尔特子弹
+
+Game screen: level reached
+= 游戏界面：已达到的关卡
+
+You can change the level reached.
+= 可以修改：已达到的关卡。
+
+Game screen: cheats and unlocks
+= 游戏界面：作弊项与解锁内容
+
+You can change the cheats and unlocks.
+= 可以修改：作弊项与解锁内容。
+
+All missions
+= 所有任务
+
+All weapons
+= 所有武器
+
+All vehicles
+= 所有车辆
+
+Cheat menu
+= 作弊菜单
+
+Game screen: health, lamp oil and ammunition
+= 游戏界面：生命值、灯油、弹药
+
+You can change the health, lamp oil and ammunition.
+= 可以修改：生命值、灯油、弹药。
+
+Pistol ammunition
+= 手枪弹药
+
+GRD
+= GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= 游戏界面：废料、弹药、难度、各区域的EDF控制度、士气
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= 可以修改：废料、弹药、难度、各区域的EDF控制度、士气。
+
+Ore mined
+= 已开采矿石
+
+Supply crates destroyed
+= 已摧毁的补给箱
+
+EDF control
+= EDF控制度
+
+Ammunition 1
+= 弹药 1
+
+Ammunition 2
+= 弹药 2
+
+Ammunition 3
+= 弹药 3
+
+Game screen: money and skill points
+= 游戏界面：金钱、技能点
+
+You can change the money and skill points.
+= 可以修改：金钱、技能点。
+
+Game screen: fans and career events
+= 游戏界面：粉丝、生涯赛事
+
+You can change the fans and career events.
+= 可以修改：粉丝、生涯赛事。
+
+Fan run
+= 粉丝挑战
+
+Fan level
+= 粉丝等级
+
+Moth
+= 飞蛾机
+
+Engine damage
+= 引擎损伤
+
+Structure damage
+= 结构损伤
+
+Computer damage
+= 计算机损伤
+
+Power damage
+= 动力损伤
+
+Weapons damage
+= 武器损伤
+
+Styles unlocked
+= 已解锁造型
+
+Bikes unlocked
+= 已解锁单车
+
+Play time (milliseconds)
+= 游戏时间（毫秒）
+
+Game screen: money and your moth's shields and damage
+= 游戏界面：金钱、飞蛾机的护盾和损伤
+
+You can change the money and your moth's shields and damage.
+= 可以修改：金钱、飞蛾机的护盾和损伤。
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= 游戏界面：已解锁的车手、关卡、造型和单车、最高分
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= 可以修改：已解锁的车手、关卡、造型和单车、最高分。
+
+Game screen: difficulty, play time and times saved
+= 游戏界面：难度、游戏时间、存档次数
+
+You can change the difficulty, play time and times saved.
+= 可以修改：难度、游戏时间、存档次数。
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= 游戏界面：角色的等级、生命和魔法点、属性、技能等级
+
+You can change the character's level, health and magic points, attributes and skill levels.
+= 可以修改：角色的等级、生命和魔法点、属性、技能等级。
+
+Max magic points
+= 最大魔法点
+
+Full
+= 完整值
+
+Wizardry
+= 巫术
+
+Projectile
+= 投射武器
+
+Long-edged
+= 长刃
+
+Game screen: money, health items and ammunition
+= 游戏界面：金钱、治疗物品、弹药
+
+You can change the money, health items and ammunition.
+= 可以修改：金钱、治疗物品、弹药。
+
+Game screen: Praxis points and experience
+= 游戏界面：Praxis 点数、经验
+
+You can change the Praxis points and experience.
+= 可以修改：Praxis 点数、经验。
+
+Praxis points
+= Praxis 点数
+
+XP toward next Praxis point
+= 距下一个 Praxis 点数的经验值
+
+Game screen: money, experience and skill points
+= 游戏界面：金钱、经验、技能点
+
+You can change the money, experience and skill points.
+= 可以修改：金钱、经验、技能点。
+
+Very hard difficulty unlocked
+= 已解锁“非常困难”难度
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= 游戏界面：经验、生命和能量、技能点、已解锁关卡
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= 可以修改：经验、生命和能量、技能点、已解锁关卡。
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= 游戏界面：点数、赛事奖牌、车辆和升级、挑战分数
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= 可以修改：点数、赛事奖牌、车辆和升级、挑战分数。
+
+Wheels and brakes
+= 车轮和刹车
+
+Cup
+= 杯赛
+
+Time trial
+= 计时赛
+
+Total challenge score
+= 挑战总分
+
+Game screen: unlocks and every team's results and special weapon
+= 游戏界面：解锁内容、每支队伍的战绩和特殊武器
+
+You can change the unlocks, and every team's results and special weapon.
+= 可以修改：解锁内容、每支队伍的战绩和特殊武器。
+
+Games drawn
+= 平局数
+
+Computer level
+= 电脑等级
+
+Deathmatches won
+= 死亡竞赛胜场
+
+Deathmatches lost
+= 死亡竞赛败场
+
+Deathmatches drawn
+= 死亡竞赛平局
+
+Deathmatch kills
+= 死亡竞赛击杀
+
+Deathmatch deaths
+= 死亡竞赛死亡
+
+Laser Sight
+= 激光瞄准器
+
+Fast Walk
+= 快速行走
+
+Invisibility
+= 隐身
+
+Low Gravity
+= 低重力
+
+Jet Pack
+= 喷气背包
+
+Grenade upgrade
+= 手榴弹升级
+
+Shotgun upgrade
+= 霰弹枪升级
+
+Cluster upgrade
+= 集束炸弹升级
+
+Longbow upgrade
+= 长弓升级
+
+Aqua Sheep
+= 水下绵羊
+
+God Worms
+= 无敌虫虫
+
+Sheep Heaven
+= 绵羊天堂
+
+Indestructible landscape and The Full Wormage
+= 不可破坏的地形和 The Full Wormage
+
+Game screen: every team's results and special weapon
+= 游戏界面：每支队伍的战绩和特殊武器
+
+You can change every team's results and special weapon.
+= 可以修改：每支队伍的战绩和特殊武器。
+
+Game screen: every team's results
+= 游戏界面：每支队伍的战绩
+
+You can change every team's results.
+= 可以修改：每支队伍的战绩。
+
+Easy, special mode
+= 简单（特殊模式）
+
+Normal, special mode
+= 普通（特殊模式）
+
+Hard, special mode
+= 困难（特殊模式）
+
+Universe
+= 宇宙

@@ -1,0 +1,48 @@
+name = "Disgaea 5 Complete"
+tab = "Party"
+accent = [200, 60, 60]
+kind = "Disgaea 5 save"
+markers = ["/Characters", "/Aptitudes"]
+subtitle = "You can change every character's level, experience, stats, mana and aptitudes."
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Stored levels", "/Stored levels"],
+    ["Mana", "/Mana"],
+    ["HP now", "/HP now"],
+    ["SP now", "/SP now"],
+]
+
+[[tables]]
+title = "Base stats"
+path = "/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["SP", "/SP"],
+    ["ATK", "/ATK"],
+    ["DEF", "/DEF"],
+    ["INT", "/INT"],
+    ["RES", "/RES"],
+    ["HIT", "/HIT"],
+    ["SPD", "/SPD"],
+]
+
+[[tables]]
+title = "Aptitudes"
+path = "/Aptitudes"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["SP", "/SP"],
+    ["ATK", "/ATK"],
+    ["DEF", "/DEF"],
+    ["INT", "/INT"],
+    ["RES", "/RES"],
+    ["HIT", "/HIT"],
+    ["SPD", "/SPD"],
+]

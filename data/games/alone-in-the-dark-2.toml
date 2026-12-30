@@ -1,0 +1,12 @@
+name = "Alone in the Dark 2"
+tab = "Character"
+accent = [120, 60, 50]
+kind = "Alone in the Dark 2 save"
+markers = ["/General/Health"]
+subtitle = "You can change the health."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Health", "/General/Health"],
+]

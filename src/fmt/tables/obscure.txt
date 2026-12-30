@@ -1,0 +1,9 @@
+!kind|Obscure save
+!size|5800
+!game
+!is|4|06
+!crc32|4|5800|0
+@difficulty|1=Easy|2=Normal|4=Hard|9=Easy, special mode|10=Normal, special mode|12=Hard, special mode
+General>Difficulty|11|u8|@difficulty
+General>Times saved|e|u8|0..255
+General>Play time (milliseconds)|a|u32|0..4294967295

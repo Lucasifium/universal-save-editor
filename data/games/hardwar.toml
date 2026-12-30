@@ -1,0 +1,25 @@
+name = "Hardwar"
+tab = "Pilot"
+accent = [200, 120, 40]
+kind = "Hardwar save"
+markers = ["/Pilot/Money"]
+subtitle = "You can change the money and your moth's shields and damage."
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Name", "/Pilot/Name"],
+    ["Money", "/Pilot/Money"],
+]
+
+[[sections]]
+title = "Moth"
+rows = [
+    ["Type", "/Moth/Type"],
+    ["Shields", "/Moth/Shields"],
+    ["Engine damage", "/Moth/Engine damage"],
+    ["Structure damage", "/Moth/Structure damage"],
+    ["Computer damage", "/Moth/Computer damage"],
+    ["Power damage", "/Moth/Power damage"],
+    ["Weapons damage", "/Moth/Weapons damage"],
+]

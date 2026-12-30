@@ -1,0 +1,7 @@
+!kind|Rogue Trooper save
+!size|3a0
+!game
+!is|0|39000000
+!is|10c|0000803f0000803f
+!is|130|0000803f0000803f9a99193f9a99193f
+General>Health|2c8|f32|1..200

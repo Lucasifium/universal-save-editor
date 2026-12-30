@@ -1,0 +1,14 @@
+!kind|Shinobido 2 save
+!size|3bda0
+!is|0|5344320050de320100100000
+!le|1444|u32|99
+General>Money|1434|u32|0..9999999
+General>Level|1444|u32|1..99
+General>SP|144c|u32|0..255
+General>Stamina|1450|u32|1..200
+General>Attack|1454|u32|0..100
+General>Defense|1458|u32|0..100
+General>Zankoku|1460|u32|0..100
+%Tools|a8e8|c0|$38|Tool 1=0|Tool 2=1|Tool 3=2|Tool 4=3|Tool 5=4|Tool 6=5|Tool 7=6|Tool 8=7|Tool 9=8|Tool 10=9|Tool 11=10|Tool 12=11|Tool 13=12|Tool 14=13|Tool 15=14|Tool 16=15|Tool 17=16
+Quantity|2|u16|0..99
+%

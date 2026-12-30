@@ -1,0 +1,15 @@
+name = "Alone in the Dark (1992)"
+tab = "Character"
+accent = [70, 90, 120]
+kind = "Alone in the Dark (1992) save"
+markers = ["/General/Pistol ammunition"]
+subtitle = "You can change the health, lamp oil and ammunition."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Health", "/General/Health"],
+    ["Lamp oil", "/General/Lamp oil"],
+    ["Rifle ammunition", "/General/Rifle ammunition"],
+    ["Pistol ammunition", "/General/Pistol ammunition"],
+]

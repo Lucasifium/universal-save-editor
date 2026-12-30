@@ -85473,3 +85473,489 @@ Not finished
 
 100% complete
 = Пройдено на 100%
+
+Event
+= Событие
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Экран игры: деньги, сложность, уровень, опыт и характеристики каждого персонажа, уровни навыков
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Можно изменить: деньги, сложность, уровень, опыт и характеристики каждого персонажа, уровни навыков.
+
+Arena money
+= Деньги арены
+
+Game screen: contraband
+= Экран игры: контрабанда
+
+You can change the contraband.
+= Можно изменить: контрабанда.
+
+Contraband
+= Контрабанда
+
+Game screen: character, max health, armor and tanks
+= Экран игры: персонаж, максимальное здоровье, броня, баки
+
+You can change the character, max health, armor and tanks.
+= Можно изменить: персонаж, максимальное здоровье, броня, баки.
+
+Game screen: rings
+= Экран игры: кольца
+
+You can change the rings.
+= Можно изменить: кольца.
+
+Game screen: money, level, stats and ninja tools
+= Экран игры: деньги, уровень, характеристики, инструменты ниндзя
+
+You can change the money, level, stats and ninja tools.
+= Можно изменить: деньги, уровень, характеристики, инструменты ниндзя.
+
+Zankoku
+= Дзанкоку
+
+You can change the money.
+= Можно изменить: деньги.
+
+Game screen: helmets, figurines and postcards
+= Экран игры: шлемы, фигурки, открытки
+
+You can change the helmets, figurines and postcards.
+= Можно изменить: шлемы, фигурки, открытки.
+
+Postcards
+= Открытки
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Экран игры: уровень, опыт и характеристики каждого персонажа, мана, способности
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Можно изменить: уровень, опыт и характеристики каждого персонажа, мана, способности.
+
+Stored levels
+= Накопленные уровни
+
+Aptitudes
+= Способности
+
+Game screen: hero's level, attribute points, skill points and aura
+= Экран игры: уровень героя, очки характеристик, очки навыков, аура
+
+You can change the hero's level, attribute points, skill points and aura.
+= Можно изменить: уровень героя, очки характеристик, очки навыков, аура.
+
+Game screen: Force spheres, concept art and cinematics
+= Экран игры: сферы Силы, концепт-арты, ролики
+
+You can change the Force spheres, concept art and cinematics.
+= Можно изменить: сферы Силы, концепт-арты, ролики.
+
+Sith Master difficulty
+= Сложность «Мастер-ситх»
+
+Force combos
+= Комбо Силы
+
+Force talents
+= Таланты Силы
+
+Cinematics
+= Ролики
+
+Game screen: chapter progress and every level
+= Экран игры: прогресс по главам, все уровни
+
+You can change the chapter progress and every level.
+= Можно изменить: прогресс по главам, все уровни.
+
+Light levels beaten
+= Пройдено светлых уровней
+
+Dark levels beaten
+= Пройдено тёмных уровней
+
+Warp zone levels beaten
+= Пройдено уровней варп-зон
+
+Warp zones found
+= Найдено варп-зон
+
+Light levels
+= Светлые уровни
+
+Dark levels
+= Тёмные уровни
+
+Not beaten
+= Не пройден
+
+Beaten, no A+
+= Пройден, без A+
+
+Beaten with A+
+= Пройден на A+
+
+Beaten, warp zone found
+= Пройден, варп-зона найдена
+
+Beaten with A+, warp zone found
+= Пройден на A+, варп-зона найдена
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Можно изменить: здоровье.
+
+You can change the health and ammunition.
+= Можно изменить: здоровье, боеприпасы.
+
+Health after coming back from the dead
+= Здоровье после возвращения из мёртвых
+
+.38 Special rounds
+= Патроны .38 Special
+
+Winchester rounds
+= Патроны для винчестера
+
+Gatling gun rounds
+= Патроны для Гатлинга
+
+Colt rounds
+= Патроны для кольта
+
+Game screen: level reached
+= Экран игры: достигнутый уровень
+
+You can change the level reached.
+= Можно изменить: достигнутый уровень.
+
+Game screen: cheats and unlocks
+= Экран игры: читы и открытия
+
+You can change the cheats and unlocks.
+= Можно изменить: читы и открытия.
+
+All missions
+= Все задания
+
+All weapons
+= Всё оружие
+
+All vehicles
+= Все машины
+
+Cheat menu
+= Меню читов
+
+Game screen: health, lamp oil and ammunition
+= Экран игры: здоровье, масло для лампы, боеприпасы
+
+You can change the health, lamp oil and ammunition.
+= Можно изменить: здоровье, масло для лампы, боеприпасы.
+
+Pistol ammunition
+= Патроны для пистолета
+
+GRD
+= GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Экран игры: лом, боеприпасы, сложность, контроль EDF в каждом секторе, боевой дух
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Можно изменить: лом, боеприпасы, сложность, контроль EDF в каждом секторе, боевой дух.
+
+Ore mined
+= Добыто руды
+
+Supply crates destroyed
+= Уничтожено ящиков с припасами
+
+EDF control
+= Контроль EDF
+
+Ammunition 1
+= Боеприпасы 1
+
+Ammunition 2
+= Боеприпасы 2
+
+Ammunition 3
+= Боеприпасы 3
+
+Game screen: money and skill points
+= Экран игры: деньги, очки навыков
+
+You can change the money and skill points.
+= Можно изменить: деньги, очки навыков.
+
+Game screen: fans and career events
+= Экран игры: поклонники, события карьеры
+
+You can change the fans and career events.
+= Можно изменить: поклонники, события карьеры.
+
+Fan run
+= Фанатский заезд
+
+Fan level
+= Уровень поклонников
+
+Moth
+= Мотылёк
+
+Engine damage
+= Повреждение двигателя
+
+Structure damage
+= Повреждение корпуса
+
+Computer damage
+= Повреждение компьютера
+
+Power damage
+= Повреждение питания
+
+Weapons damage
+= Повреждение оружия
+
+Styles unlocked
+= Открытые стили
+
+Bikes unlocked
+= Открытые велосипеды
+
+Play time (milliseconds)
+= Время игры (миллисекунды)
+
+Game screen: money and your moth's shields and damage
+= Экран игры: деньги, щиты и повреждения вашего мотылька
+
+You can change the money and your moth's shields and damage.
+= Можно изменить: деньги, щиты и повреждения вашего мотылька.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Экран игры: открытые райдеры, уровни, стили и велосипеды, лучшие результаты
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Можно изменить: открытые райдеры, уровни, стили и велосипеды, лучшие результаты.
+
+Game screen: difficulty, play time and times saved
+= Экран игры: сложность, время игры, число сохранений
+
+You can change the difficulty, play time and times saved.
+= Можно изменить: сложность, время игры, число сохранений.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Экран игры: уровень, здоровье и очки магии персонажа, характеристики, уровни навыков
+
+You can change the character's level, health and magic points, attributes and skill levels.
+= Можно изменить: уровень, здоровье и очки магии персонажа, характеристики, уровни навыков.
+
+Max magic points
+= Макс. очки магии
+
+Full
+= Полное
+
+Wizardry
+= Волшебство
+
+Projectile
+= Метательное оружие
+
+Long-edged
+= Длинные клинки
+
+Game screen: money, health items and ammunition
+= Экран игры: деньги, лечебные предметы, боеприпасы
+
+You can change the money, health items and ammunition.
+= Можно изменить: деньги, лечебные предметы, боеприпасы.
+
+Game screen: Praxis points and experience
+= Экран игры: очки Praxis, опыт
+
+You can change the Praxis points and experience.
+= Можно изменить: очки Praxis, опыт.
+
+Praxis points
+= Очки Praxis
+
+XP toward next Praxis point
+= Опыт до следующего очка Praxis
+
+Game screen: money, experience and skill points
+= Экран игры: деньги, опыт, очки навыков
+
+You can change the money, experience and skill points.
+= Можно изменить: деньги, опыт, очки навыков.
+
+Very hard difficulty unlocked
+= Открыта очень высокая сложность
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= Экран игры: опыт, здоровье и энергия, очки навыков, открытые уровни
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= Можно изменить: опыт, здоровье и энергия, очки навыков, открытые уровни.
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= Экран игры: кредиты, медали за события, машины и улучшения, очки за испытания
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= Можно изменить: кредиты, медали за события, машины и улучшения, очки за испытания.
+
+Wheels and brakes
+= Колёса и тормоза
+
+Cup
+= Кубок
+
+Time trial
+= Гонка на время
+
+Total challenge score
+= Общий счёт испытаний
+
+Game screen: unlocks and every team's results and special weapon
+= Экран игры: открытия, результаты и особое оружие каждой команды
+
+You can change the unlocks, and every team's results and special weapon.
+= Можно изменить: открытия, результаты и особое оружие каждой команды.
+
+Games drawn
+= Ничьи
+
+Computer level
+= Уровень компьютера
+
+Deathmatches won
+= Победы в смертельных матчах
+
+Deathmatches lost
+= Поражения в смертельных матчах
+
+Deathmatches drawn
+= Ничьи в смертельных матчах
+
+Deathmatch kills
+= Убийства в смертельных матчах
+
+Deathmatch deaths
+= Смерти в смертельных матчах
+
+Laser Sight
+= Лазерный прицел
+
+Fast Walk
+= Быстрая ходьба
+
+Invisibility
+= Невидимость
+
+Low Gravity
+= Низкая гравитация
+
+Jet Pack
+= Реактивный ранец
+
+Grenade upgrade
+= Улучшение гранаты
+
+Shotgun upgrade
+= Улучшение дробовика
+
+Cluster upgrade
+= Улучшение кассетных бомб
+
+Longbow upgrade
+= Улучшение лука
+
+Aqua Sheep
+= Водная овца
+
+God Worms
+= Черви-боги
+
+Sheep Heaven
+= Овечий рай
+
+Indestructible landscape and The Full Wormage
+= Неразрушимый ландшафт и The Full Wormage
+
+Game screen: every team's results and special weapon
+= Экран игры: результаты и особое оружие каждой команды
+
+You can change every team's results and special weapon.
+= Можно изменить: результаты и особое оружие каждой команды.
+
+Game screen: every team's results
+= Экран игры: результаты каждой команды
+
+You can change every team's results.
+= Можно изменить: результаты каждой команды.
+
+Easy, special mode
+= Лёгкая, особый режим
+
+Normal, special mode
+= Нормальная, особый режим
+
+Hard, special mode
+= Тяжёлая, особый режим
+
+Universe
+= Вселенная

@@ -1,0 +1,38 @@
+name = "Star Wars: The Force Unleashed"
+tab = "Force"
+accent = [60, 60, 150]
+kind = "The Force Unleashed save"
+markers = ["/Slots", "/Cinematics"]
+subtitle = "You can change the Force spheres, concept art and cinematics."
+
+[[tables]]
+title = "Slots"
+path = "/Slots"
+name = []
+cols = [
+    ["Force powers", "/Force powers"],
+    ["Force talents", "/Force talents"],
+    ["Force combos", "/Force combos"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Sith Master difficulty", "/General/Sith Master difficulty"],
+]
+
+[[tables]]
+title = "Concept art"
+path = "/Concept art"
+name = []
+cols = [
+    ["Unlocked", ""],
+]
+
+[[tables]]
+title = "Cinematics"
+path = "/Cinematics"
+name = []
+cols = [
+    ["Unlocked", ""],
+]

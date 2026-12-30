@@ -1,0 +1,44 @@
+name = "Worms Armageddon"
+tab = "Teams"
+accent = [60, 120, 200]
+kind = "Worms Armageddon teams"
+markers = ["/Unlocks/Laser Sight"]
+subtitle = "You can change the unlocks, and every team's results and special weapon."
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Laser Sight", "/Unlocks/Laser Sight"],
+    ["Fast Walk", "/Unlocks/Fast Walk"],
+    ["Invisibility", "/Unlocks/Invisibility"],
+    ["Low Gravity", "/Unlocks/Low Gravity"],
+    ["Jet Pack", "/Unlocks/Jet Pack"],
+    ["Grenade upgrade", "/Unlocks/Grenade upgrade"],
+    ["Shotgun upgrade", "/Unlocks/Shotgun upgrade"],
+    ["Cluster upgrade", "/Unlocks/Cluster upgrade"],
+    ["Longbow upgrade", "/Unlocks/Longbow upgrade"],
+    ["Aqua Sheep", "/Unlocks/Aqua Sheep"],
+    ["God Worms", "/Unlocks/God Worms"],
+    ["Blood", "/Unlocks/Blood"],
+    ["Sheep Heaven", "/Unlocks/Sheep Heaven"],
+    ["Indestructible landscape and The Full Wormage", "/Unlocks/Indestructible landscape and The Full Wormage"],
+]
+
+[[tables]]
+title = "Teams"
+path = "/Teams"
+name = []
+cols = [
+    ["Team", "/Team"],
+    ["Special weapon", "/Special weapon"],
+    ["Games won", "/Games won"],
+    ["Games lost", "/Games lost"],
+    ["Games drawn", "/Games drawn"],
+    ["Kills", "/Kills"],
+    ["Deaths", "/Deaths"],
+    ["Deathmatches won", "/Deathmatches won"],
+    ["Deathmatches lost", "/Deathmatches lost"],
+    ["Deathmatches drawn", "/Deathmatches drawn"],
+    ["Deathmatch kills", "/Deathmatch kills"],
+    ["Deathmatch deaths", "/Deathmatch deaths"],
+]

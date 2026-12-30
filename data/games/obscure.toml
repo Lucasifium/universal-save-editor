@@ -1,0 +1,14 @@
+name = "Obscure"
+tab = "Save"
+accent = [70, 110, 60]
+kind = "Obscure save"
+markers = ["/General/Times saved", "/General/Play time (milliseconds)"]
+subtitle = "You can change the difficulty, play time and times saved."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Difficulty", "/General/Difficulty"],
+    ["Times saved", "/General/Times saved"],
+    ["Play time (milliseconds)", "/General/Play time (milliseconds)"],
+]

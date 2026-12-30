@@ -1,0 +1,28 @@
+name = "Asterix & Obelix XXL 2"
+tab = "Collection"
+accent = [200, 150, 40]
+kind = "Asterix & Obelix XXL 2 save"
+markers = ["/General/Helmets", "/Figurines"]
+subtitle = "You can change the helmets, figurines and postcards."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Helmets", "/General/Helmets"],
+]
+
+[[tables]]
+title = "Figurines"
+path = "/Figurines"
+name = []
+cols = [
+    ["Owned", ""],
+]
+
+[[tables]]
+title = "Postcards"
+path = "/Postcards"
+name = []
+cols = [
+    ["Owned", ""],
+]

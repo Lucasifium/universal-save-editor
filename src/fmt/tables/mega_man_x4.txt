@@ -11,4 +11,4 @@
 Character|0|u8|@who
 Max health|1|u8|32..48
 Armor|3|u8|@armor
-Tanks|7|u8|@tanks
+Energy tanks|7|u8|@tanks

@@ -85476,3 +85476,489 @@ Not finished
 
 100% complete
 = 100% concluído
+
+Event
+= Evento
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Tela do jogo: dinheiro, dificuldade, nível, experiência e atributos de cada personagem, níveis das habilidades
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Dá para alterar: dinheiro, dificuldade, nível, experiência e atributos de cada personagem, níveis das habilidades.
+
+Arena money
+= Dinheiro da arena
+
+Game screen: contraband
+= Tela do jogo: contrabando
+
+You can change the contraband.
+= Dá para alterar: contrabando.
+
+Contraband
+= Contrabando
+
+Game screen: character, max health, armor and tanks
+= Tela do jogo: personagem, vida máxima, armadura, tanques
+
+You can change the character, max health, armor and tanks.
+= Dá para alterar: personagem, vida máxima, armadura, tanques.
+
+Game screen: rings
+= Tela do jogo: anéis
+
+You can change the rings.
+= Dá para alterar: anéis.
+
+Game screen: money, level, stats and ninja tools
+= Tela do jogo: dinheiro, nível, atributos, ferramentas ninja
+
+You can change the money, level, stats and ninja tools.
+= Dá para alterar: dinheiro, nível, atributos, ferramentas ninja.
+
+Zankoku
+= Zankoku
+
+You can change the money.
+= Dá para alterar: dinheiro.
+
+Game screen: helmets, figurines and postcards
+= Tela do jogo: capacetes, estatuetas, cartões-postais
+
+You can change the helmets, figurines and postcards.
+= Dá para alterar: capacetes, estatuetas, cartões-postais.
+
+Postcards
+= Cartões-postais
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Tela do jogo: nível, experiência e atributos de cada personagem, mana, aptidões
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Dá para alterar: nível, experiência e atributos de cada personagem, mana, aptidões.
+
+Stored levels
+= Níveis acumulados
+
+Aptitudes
+= Aptidões
+
+Game screen: hero's level, attribute points, skill points and aura
+= Tela do jogo: nível do herói, pontos de atributo, pontos de habilidade, aura
+
+You can change the hero's level, attribute points, skill points and aura.
+= Dá para alterar: nível do herói, pontos de atributo, pontos de habilidade, aura.
+
+Game screen: Force spheres, concept art and cinematics
+= Tela do jogo: esferas da Força, artes conceituais, cinemáticas
+
+You can change the Force spheres, concept art and cinematics.
+= Dá para alterar: esferas da Força, artes conceituais, cinemáticas.
+
+Sith Master difficulty
+= Dificuldade Mestre Sith
+
+Force combos
+= Combos da Força
+
+Force talents
+= Talentos da Força
+
+Cinematics
+= Cinemáticas
+
+Game screen: chapter progress and every level
+= Tela do jogo: progresso dos capítulos, todas as fases
+
+You can change the chapter progress and every level.
+= Dá para alterar: progresso dos capítulos, todas as fases.
+
+Light levels beaten
+= Fases claras vencidas
+
+Dark levels beaten
+= Fases escuras vencidas
+
+Warp zone levels beaten
+= Fases de warp zone vencidas
+
+Warp zones found
+= Warp zones encontradas
+
+Light levels
+= Fases claras
+
+Dark levels
+= Fases escuras
+
+Not beaten
+= Não vencida
+
+Beaten, no A+
+= Vencida, sem A+
+
+Beaten with A+
+= Vencida com A+
+
+Beaten, warp zone found
+= Vencida, warp zone encontrada
+
+Beaten with A+, warp zone found
+= Vencida com A+, warp zone encontrada
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Dá para alterar: vida.
+
+You can change the health and ammunition.
+= Dá para alterar: vida, munição.
+
+Health after coming back from the dead
+= Vida após voltar dos mortos
+
+.38 Special rounds
+= Munição .38 Special
+
+Winchester rounds
+= Munição de Winchester
+
+Gatling gun rounds
+= Munição de Gatling
+
+Colt rounds
+= Munição de Colt
+
+Game screen: level reached
+= Tela do jogo: fase alcançada
+
+You can change the level reached.
+= Dá para alterar: fase alcançada.
+
+Game screen: cheats and unlocks
+= Tela do jogo: trapaças e desbloqueios
+
+You can change the cheats and unlocks.
+= Dá para alterar: trapaças e desbloqueios.
+
+All missions
+= Todas as missões
+
+All weapons
+= Todas as armas
+
+All vehicles
+= Todos os veículos
+
+Cheat menu
+= Menu de trapaças
+
+Game screen: health, lamp oil and ammunition
+= Tela do jogo: vida, óleo da lamparina, munição
+
+You can change the health, lamp oil and ammunition.
+= Dá para alterar: vida, óleo da lamparina, munição.
+
+Pistol ammunition
+= Munição de pistola
+
+GRD
+= GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Tela do jogo: sucata, munição, dificuldade, controle da EDF em cada setor, moral
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Dá para alterar: sucata, munição, dificuldade, controle da EDF em cada setor, moral.
+
+Ore mined
+= Minério extraído
+
+Supply crates destroyed
+= Caixas de suprimentos destruídas
+
+EDF control
+= Controle da EDF
+
+Ammunition 1
+= Munição 1
+
+Ammunition 2
+= Munição 2
+
+Ammunition 3
+= Munição 3
+
+Game screen: money and skill points
+= Tela do jogo: dinheiro, pontos de habilidade
+
+You can change the money and skill points.
+= Dá para alterar: dinheiro, pontos de habilidade.
+
+Game screen: fans and career events
+= Tela do jogo: fãs, eventos da carreira
+
+You can change the fans and career events.
+= Dá para alterar: fãs, eventos da carreira.
+
+Fan run
+= Corrida dos fãs
+
+Fan level
+= Nível de fãs
+
+Moth
+= Moth
+
+Engine damage
+= Dano do motor
+
+Structure damage
+= Dano da estrutura
+
+Computer damage
+= Dano do computador
+
+Power damage
+= Dano da energia
+
+Weapons damage
+= Dano das armas
+
+Styles unlocked
+= Estilos desbloqueados
+
+Bikes unlocked
+= Bikes desbloqueadas
+
+Play time (milliseconds)
+= Tempo de jogo (milissegundos)
+
+Game screen: money and your moth's shields and damage
+= Tela do jogo: dinheiro, escudos e danos da sua moth
+
+You can change the money and your moth's shields and damage.
+= Dá para alterar: dinheiro, escudos e danos da sua moth.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Tela do jogo: pilotos, fases, estilos e bikes desbloqueados, melhores pontuações
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Dá para alterar: pilotos, fases, estilos e bikes desbloqueados, melhores pontuações.
+
+Game screen: difficulty, play time and times saved
+= Tela do jogo: dificuldade, tempo de jogo, vezes salvas
+
+You can change the difficulty, play time and times saved.
+= Dá para alterar: dificuldade, tempo de jogo, vezes salvas.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Tela do jogo: nível, saúde e pontos de magia do personagem, atributos, níveis das habilidades
+
+You can change the character's level, health and magic points, attributes and skill levels.
+= Dá para alterar: nível, saúde e pontos de magia do personagem, atributos, níveis das habilidades.
+
+Max magic points
+= Pontos de magia máx.
+
+Full
+= Cheio
+
+Wizardry
+= Feitiçaria
+
+Projectile
+= Projéteis
+
+Long-edged
+= Lâminas longas
+
+Game screen: money, health items and ammunition
+= Tela do jogo: dinheiro, itens de cura, munição
+
+You can change the money, health items and ammunition.
+= Dá para alterar: dinheiro, itens de cura, munição.
+
+Game screen: Praxis points and experience
+= Tela do jogo: pontos Praxis, experiência
+
+You can change the Praxis points and experience.
+= Dá para alterar: pontos Praxis, experiência.
+
+Praxis points
+= Pontos Praxis
+
+XP toward next Praxis point
+= XP para o próximo ponto Praxis
+
+Game screen: money, experience and skill points
+= Tela do jogo: dinheiro, experiência, pontos de habilidade
+
+You can change the money, experience and skill points.
+= Dá para alterar: dinheiro, experiência, pontos de habilidade.
+
+Very hard difficulty unlocked
+= Dificuldade muito difícil desbloqueada
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= Tela do jogo: experiência, saúde e energia, pontos de habilidade, níveis desbloqueados
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= Dá para alterar: experiência, saúde e energia, pontos de habilidade, níveis desbloqueados.
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= Tela do jogo: créditos, medalhas dos eventos, carros e melhorias, pontuações dos desafios
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= Dá para alterar: créditos, medalhas dos eventos, carros e melhorias, pontuações dos desafios.
+
+Wheels and brakes
+= Rodas e freios
+
+Cup
+= Copa
+
+Time trial
+= Contra o relógio
+
+Total challenge score
+= Pontuação total dos desafios
+
+Game screen: unlocks and every team's results and special weapon
+= Tela do jogo: desbloqueios, resultados e arma especial de cada equipe
+
+You can change the unlocks, and every team's results and special weapon.
+= Dá para alterar: desbloqueios, resultados e arma especial de cada equipe.
+
+Games drawn
+= Partidas empatadas
+
+Computer level
+= Nível do computador
+
+Deathmatches won
+= Mata-matas vencidos
+
+Deathmatches lost
+= Mata-matas perdidos
+
+Deathmatches drawn
+= Mata-matas empatados
+
+Deathmatch kills
+= Abates em mata-mata
+
+Deathmatch deaths
+= Mortes em mata-mata
+
+Laser Sight
+= Mira laser
+
+Fast Walk
+= Andar rápido
+
+Invisibility
+= Invisibilidade
+
+Low Gravity
+= Baixa gravidade
+
+Jet Pack
+= Mochila a jato
+
+Grenade upgrade
+= Melhoria da granada
+
+Shotgun upgrade
+= Melhoria da espingarda
+
+Cluster upgrade
+= Melhoria das bombas de fragmentação
+
+Longbow upgrade
+= Melhoria do arco longo
+
+Aqua Sheep
+= Ovelha aquática
+
+God Worms
+= Minhocas divinas
+
+Sheep Heaven
+= Paraíso das ovelhas
+
+Indestructible landscape and The Full Wormage
+= Cenário indestrutível e The Full Wormage
+
+Game screen: every team's results and special weapon
+= Tela do jogo: resultados e arma especial de cada equipe
+
+You can change every team's results and special weapon.
+= Dá para alterar: resultados e arma especial de cada equipe.
+
+Game screen: every team's results
+= Tela do jogo: resultados de cada equipe
+
+You can change every team's results.
+= Dá para alterar: resultados de cada equipe.
+
+Easy, special mode
+= Fácil, modo especial
+
+Normal, special mode
+= Normal, modo especial
+
+Hard, special mode
+= Difícil, modo especial
+
+Universe
+= Universo

@@ -1,0 +1,16 @@
+!kind|Mega Man X4 PC save
+!size|2000
+!game
+!slots|2a|3|200
+!le|0|u8|1
+!any|1|2
+!whole
+!is|0|7363
+!has|MAN X4
+@who|0=X|1=Zero
+@armor|0=None|15=All
+@tanks|0=None|240=All
+Character|0|u8|@who
+Max health|1|u8|32..48
+Armor|3|u8|@armor
+Energy tanks|7|u8|@tanks

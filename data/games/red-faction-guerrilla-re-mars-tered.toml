@@ -1,0 +1,63 @@
+name = "Red Faction: Guerrilla Re-Mars-tered"
+tab = "Saves"
+accent = [200, 90, 40]
+kind = "Red Faction: Guerrilla Re-Mars-tered save"
+markers = ["/Player", "/Control"]
+subtitle = "You can change the salvage, ammunition, difficulty, EDF control of each sector and morale."
+
+[[tables]]
+title = "Saves"
+path = "/Player"
+name = []
+cols = [
+    ["Saved on", "/Saved on"],
+    ["Salvage", "/Salvage"],
+    ["Difficulty", "/Difficulty"],
+    ["Ore mined", "/Ore mined"],
+    ["Supply crates destroyed", "/Supply crates destroyed"],
+    ["Hour", "/Hour"],
+    ["Minute", "/Minute"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [
+    ["Weapon 1", "/Weapon 1"],
+    ["Ammunition 1", "/Ammunition 1"],
+    ["Weapon 2", "/Weapon 2"],
+    ["Ammunition 2", "/Ammunition 2"],
+    ["Weapon 3", "/Weapon 3"],
+    ["Ammunition 3", "/Ammunition 3"],
+]
+
+[[tables]]
+title = "EDF control"
+path = "/Control"
+name = []
+cols = [
+    ["Parker", "/Parker"],
+    ["Dust", "/Dust"],
+    ["Badlands", "/Badlands"],
+    ["Oasis", "/Oasis"],
+    ["Free Fire Zone", "/Free Fire Zone"],
+    ["Eos", "/Eos"],
+    ["Mount Vogel", "/Mount Vogel"],
+    ["Mariner Valley", "/Mariner Valley"],
+]
+
+[[tables]]
+title = "Morale"
+path = "/Morale"
+name = []
+cols = [
+    ["Parker", "/Parker"],
+    ["Dust", "/Dust"],
+    ["Badlands", "/Badlands"],
+    ["Oasis", "/Oasis"],
+    ["Free Fire Zone", "/Free Fire Zone"],
+    ["Eos", "/Eos"],
+    ["Mount Vogel", "/Mount Vogel"],
+    ["Mariner Valley", "/Mariner Valley"],
+]

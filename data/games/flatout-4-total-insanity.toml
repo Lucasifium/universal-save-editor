@@ -1,0 +1,49 @@
+name = "FlatOut 4: Total Insanity"
+tab = "Career"
+accent = [200, 60, 30]
+kind = "FlatOut 4 save"
+markers = ["/Career/Credits", "/Career/Total challenge score"]
+subtitle = "You can change the credits, event medals, cars and upgrades and challenge scores."
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Credits", "/Career/Credits"],
+    ["Total challenge score", "/Career/Total challenge score"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/Cars"
+name = []
+cols = [
+    ["Car", "/Car"],
+    ["Class", "/Class"],
+    ["Status", "/Status"],
+    ["Engine", "/Engine"],
+    ["Gearbox", "/Gearbox"],
+    ["Exhaust", "/Exhaust"],
+    ["Nitro", "/Nitro"],
+    ["Wheels and brakes", "/Wheels and brakes"],
+    ["Chassis", "/Chassis"],
+]
+
+[[tables]]
+title = "Events"
+path = "/Events"
+name = []
+cols = [
+    ["Class", "/Class"],
+    ["Tier", "/Tier"],
+    ["Event", "/Event"],
+    ["Number", "/Number"],
+    ["Medal", "/Medal"],
+]
+
+[[tables]]
+title = "Challenges"
+path = "/Challenges"
+name = []
+cols = [
+    ["Best score", "/Best score"],
+]

@@ -2213,7 +2213,7 @@ fn first_known<T>(saves: &[T], read: impl Fn(&T) -> Vec<u8>) -> Option<&T> {
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
     // These readers unpack the file and pack it again on their own.
-    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::ninokuni::packed(data) || fmt::console_layouts::unpacks(data) || fmt::xanadu::unpacks(data) {
+    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::ninokuni::packed(data) || fmt::console_layouts::unpacks(data) || fmt::xanadu::unpacks(data) || fmt::pc::deus_ex_hr::looks(data) || fmt::pc::abyss_odyssey::looks(data) {
         return None;
     }
     if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {
@@ -2990,7 +2990,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Rgg(w), p));
     }
     // The level the player is in has a reader of its own; anything else is unpacked in place.
-    if fmt::rgmh::looks(data) && !fmt::bioshock_player::opens(data) && !fmt::red_alert3::looks(data) && !fmt::world_in_conflict::looks(data) {
+    if fmt::rgmh::looks(data) && !fmt::pc::two_worlds_2::looks(data) && !fmt::bioshock_player::opens(data) && !fmt::red_alert3::looks(data) && !fmt::world_in_conflict::looks(data) {
         if let Some((blocks, p)) = fmt::rgmh::unpack(data) {
             return Some((Layer::Rgmh { original: Arc::new(data.to_vec()), blocks: Arc::new(blocks) }, p));
         }

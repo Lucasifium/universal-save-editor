@@ -6,6 +6,7 @@ use serde_json::Value;
 use std::sync::Arc;
 
 mod abuse;
+pub mod abyss_odyssey;
 mod airline_tycoon;
 mod assassins_creed_2;
 mod auryn_quest;
@@ -13,6 +14,7 @@ mod avatar;
 mod awe_adventures;
 mod behind_the_frame;
 mod blake_stone;
+mod blazblue_cf;
 mod blood_omen_2;
 mod carmageddon_2;
 mod castles2;
@@ -23,6 +25,7 @@ mod cthulhu_wasted_land;
 mod cybermage;
 mod deaths_gambit;
 mod deathwatch;
+pub mod deus_ex_hr;
 mod dinner_with_an_owl;
 mod doom_legacy;
 mod dreadout2;
@@ -69,6 +72,12 @@ mod privateer;
 mod rage;
 mod raptor;
 mod raven_shield;
+mod blur;
+mod flatout_4;
+mod worms_teams;
+mod hardwar;
+mod red_faction_guerrilla;
+mod the_summoning;
 mod rise_of_the_triad;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
@@ -83,6 +92,7 @@ mod thea;
 mod thea_2;
 mod theos;
 mod transport_tycoon;
+pub mod two_worlds_2;
 mod vip;
 mod virtual_city;
 mod virus_the_game;
@@ -110,6 +120,9 @@ pub const READERS: &[Format] = &[
     (cybermage::looks, cybermage::parse),
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
+    (abyss_odyssey::looks, abyss_odyssey::parse),
+    (blazblue_cf::looks, blazblue_cf::parse),
+    (deus_ex_hr::looks, deus_ex_hr::parse),
     (dinner_with_an_owl::looks, dinner_with_an_owl::parse),
     (dreadout2::looks, dreadout2::parse),
     (doom_legacy::looks, doom_legacy::parse),
@@ -152,6 +165,12 @@ pub const READERS: &[Format] = &[
     (privateer::looks, privateer::parse),
     (rage::looks, rage::parse),
     (raven_shield::looks, raven_shield::parse),
+    (blur::looks, blur::parse),
+    (flatout_4::looks, flatout_4::parse),
+    (worms_teams::looks, worms_teams::parse),
+    (hardwar::looks, hardwar::parse),
+    (red_faction_guerrilla::looks, red_faction_guerrilla::parse),
+    (the_summoning::looks, the_summoning::parse),
     (rise_of_the_triad::looks, rise_of_the_triad::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
@@ -165,6 +184,7 @@ pub const READERS: &[Format] = &[
     (thea_2::looks, thea_2::parse),
     (theos::looks, theos::parse),
     (transport_tycoon::looks, transport_tycoon::parse),
+    (two_worlds_2::looks, two_worlds_2::parse),
     (vip::looks, vip::parse),
     (virtual_city::looks, virtual_city::parse),
     (virus_the_game::looks, virus_the_game::parse),

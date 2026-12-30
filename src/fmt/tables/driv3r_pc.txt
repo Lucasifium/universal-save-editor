@@ -1,0 +1,13 @@
+!kind|Driv3r save
+!size|c90
+!game
+!is|c|0100c0de
+!is|48|a115c0dea115c0de
+!le|196|u16|1|2|8
+General>All missions|196|u8?1|
+General>All weapons|198|u8?1|
+General>Unlimited ammo|19a|u8?1|
+General>Invincibility|19c|u8?1|
+General>Immunity|19e|u8?1|
+General>All vehicles|1a2|u8?1|
+General>Cheat menu|1a4|u8?1|

@@ -85474,3 +85474,489 @@ Not finished
 
 100% complete
 = %100 tamamlandı
+
+Event
+= Olay
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Oyun ekranı: para, zorluk, her karakterin seviyesi, deneyimi ve özellikleri, yetenek seviyeleri
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Değiştirilebilenler: para, zorluk, her karakterin seviyesi, deneyimi ve özellikleri, yetenek seviyeleri.
+
+Arena money
+= Arena parası
+
+Game screen: contraband
+= Oyun ekranı: kaçak mal
+
+You can change the contraband.
+= Değiştirilebilenler: kaçak mal.
+
+Contraband
+= Kaçak mal
+
+Game screen: character, max health, armor and tanks
+= Oyun ekranı: karakter, azami sağlık, zırh, tanklar
+
+You can change the character, max health, armor and tanks.
+= Değiştirilebilenler: karakter, azami sağlık, zırh, tanklar.
+
+Game screen: rings
+= Oyun ekranı: halkalar
+
+You can change the rings.
+= Değiştirilebilenler: halkalar.
+
+Game screen: money, level, stats and ninja tools
+= Oyun ekranı: para, seviye, özellikler, ninja aletleri
+
+You can change the money, level, stats and ninja tools.
+= Değiştirilebilenler: para, seviye, özellikler, ninja aletleri.
+
+Zankoku
+= Zankoku
+
+You can change the money.
+= Değiştirilebilenler: para.
+
+Game screen: helmets, figurines and postcards
+= Oyun ekranı: miğferler, figürler, kartpostallar
+
+You can change the helmets, figurines and postcards.
+= Değiştirilebilenler: miğferler, figürler, kartpostallar.
+
+Postcards
+= Kartpostallar
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Oyun ekranı: her karakterin seviyesi, deneyimi ve özellikleri, mana, yatkınlıklar
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Değiştirilebilenler: her karakterin seviyesi, deneyimi ve özellikleri, mana, yatkınlıklar.
+
+Stored levels
+= Biriken seviyeler
+
+Aptitudes
+= Yatkınlıklar
+
+Game screen: hero's level, attribute points, skill points and aura
+= Oyun ekranı: kahramanın seviyesi, özellik puanları, yetenek puanları, aura
+
+You can change the hero's level, attribute points, skill points and aura.
+= Değiştirilebilenler: kahramanın seviyesi, özellik puanları, yetenek puanları, aura.
+
+Game screen: Force spheres, concept art and cinematics
+= Oyun ekranı: Güç küreleri, konsept çizimler, ara sahneler
+
+You can change the Force spheres, concept art and cinematics.
+= Değiştirilebilenler: Güç küreleri, konsept çizimler, ara sahneler.
+
+Sith Master difficulty
+= Sith Ustası zorluğu
+
+Force combos
+= Güç komboları
+
+Force talents
+= Güç yetenekleri
+
+Cinematics
+= Ara sahneler
+
+Game screen: chapter progress and every level
+= Oyun ekranı: bölüm ilerlemesi, tüm seviyeler
+
+You can change the chapter progress and every level.
+= Değiştirilebilenler: bölüm ilerlemesi, tüm seviyeler.
+
+Light levels beaten
+= Geçilen aydınlık seviyeler
+
+Dark levels beaten
+= Geçilen karanlık seviyeler
+
+Warp zone levels beaten
+= Geçilen warp bölgesi seviyeleri
+
+Warp zones found
+= Bulunan warp bölgeleri
+
+Light levels
+= Aydınlık seviyeler
+
+Dark levels
+= Karanlık seviyeler
+
+Not beaten
+= Geçilmedi
+
+Beaten, no A+
+= Geçildi, A+ yok
+
+Beaten with A+
+= A+ ile geçildi
+
+Beaten, warp zone found
+= Geçildi, warp bölgesi bulundu
+
+Beaten with A+, warp zone found
+= A+ ile geçildi, warp bölgesi bulundu
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Değiştirilebilenler: sağlık.
+
+You can change the health and ammunition.
+= Değiştirilebilenler: sağlık, cephane.
+
+Health after coming back from the dead
+= Ölümden dönünce sağlık
+
+.38 Special rounds
+= .38 Special mermisi
+
+Winchester rounds
+= Winchester mermisi
+
+Gatling gun rounds
+= Gatling mermisi
+
+Colt rounds
+= Colt mermisi
+
+Game screen: level reached
+= Oyun ekranı: ulaşılan seviye
+
+You can change the level reached.
+= Değiştirilebilenler: ulaşılan seviye.
+
+Game screen: cheats and unlocks
+= Oyun ekranı: hileler ve açılanlar
+
+You can change the cheats and unlocks.
+= Değiştirilebilenler: hileler ve açılanlar.
+
+All missions
+= Tüm görevler
+
+All weapons
+= Tüm silahlar
+
+All vehicles
+= Tüm araçlar
+
+Cheat menu
+= Hile menüsü
+
+Game screen: health, lamp oil and ammunition
+= Oyun ekranı: sağlık, lamba yağı, cephane
+
+You can change the health, lamp oil and ammunition.
+= Değiştirilebilenler: sağlık, lamba yağı, cephane.
+
+Pistol ammunition
+= Tabanca cephanesi
+
+GRD
+= GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Oyun ekranı: hurda, cephane, zorluk, her bölgedeki EDF kontrolü, moral
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Değiştirilebilenler: hurda, cephane, zorluk, her bölgedeki EDF kontrolü, moral.
+
+Ore mined
+= Çıkarılan cevher
+
+Supply crates destroyed
+= Yok edilen ikmal sandıkları
+
+EDF control
+= EDF kontrolü
+
+Ammunition 1
+= Cephane 1
+
+Ammunition 2
+= Cephane 2
+
+Ammunition 3
+= Cephane 3
+
+Game screen: money and skill points
+= Oyun ekranı: para, yetenek puanı
+
+You can change the money and skill points.
+= Değiştirilebilenler: para, yetenek puanı.
+
+Game screen: fans and career events
+= Oyun ekranı: hayranlar, kariyer etkinlikleri
+
+You can change the fans and career events.
+= Değiştirilebilenler: hayranlar, kariyer etkinlikleri.
+
+Fan run
+= Hayran koşusu
+
+Fan level
+= Hayran seviyesi
+
+Moth
+= Moth
+
+Engine damage
+= Motor hasarı
+
+Structure damage
+= Gövde hasarı
+
+Computer damage
+= Bilgisayar hasarı
+
+Power damage
+= Güç hasarı
+
+Weapons damage
+= Silah hasarı
+
+Styles unlocked
+= Açılan stiller
+
+Bikes unlocked
+= Açılan bisikletler
+
+Play time (milliseconds)
+= Oynama süresi (milisaniye)
+
+Game screen: money and your moth's shields and damage
+= Oyun ekranı: para, moth’unun kalkanları ve hasarı
+
+You can change the money and your moth's shields and damage.
+= Değiştirilebilenler: para, moth’unun kalkanları ve hasarı.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Oyun ekranı: açılan sürücüler, bölümler, stiller ve bisikletler, en iyi skorlar
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Değiştirilebilenler: açılan sürücüler, bölümler, stiller ve bisikletler, en iyi skorlar.
+
+Game screen: difficulty, play time and times saved
+= Oyun ekranı: zorluk, oynama süresi, kayıt sayısı
+
+You can change the difficulty, play time and times saved.
+= Değiştirilebilenler: zorluk, oynama süresi, kayıt sayısı.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Oyun ekranı: karakterin seviyesi, sağlığı ve büyü puanları, nitelikler, yetenek seviyeleri
+
+You can change the character's level, health and magic points, attributes and skill levels.
+= Değiştirilebilenler: karakterin seviyesi, sağlığı ve büyü puanları, nitelikler, yetenek seviyeleri.
+
+Max magic points
+= Azami büyü puanı
+
+Full
+= Tam
+
+Wizardry
+= Büyücülük
+
+Projectile
+= Atış silahları
+
+Long-edged
+= Uzun kılıçlar
+
+Game screen: money, health items and ammunition
+= Oyun ekranı: para, sağlık eşyaları, cephane
+
+You can change the money, health items and ammunition.
+= Değiştirilebilenler: para, sağlık eşyaları, cephane.
+
+Game screen: Praxis points and experience
+= Oyun ekranı: Praxis puanları, deneyim
+
+You can change the Praxis points and experience.
+= Değiştirilebilenler: Praxis puanları, deneyim.
+
+Praxis points
+= Praxis puanları
+
+XP toward next Praxis point
+= Sonraki Praxis puanı için XP
+
+Game screen: money, experience and skill points
+= Oyun ekranı: para, deneyim, yetenek puanları
+
+You can change the money, experience and skill points.
+= Değiştirilebilenler: para, deneyim, yetenek puanları.
+
+Very hard difficulty unlocked
+= Çok zor zorluk seviyesi açıldı
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= Oyun ekranı: deneyim, sağlık ve enerji, yetenek puanları, açılan bölümler
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= Değiştirilebilenler: deneyim, sağlık ve enerji, yetenek puanları, açılan bölümler.
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= Oyun ekranı: krediler, etkinlik madalyaları, arabalar ve yükseltmeler, meydan okuma puanları
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= Değiştirilebilenler: krediler, etkinlik madalyaları, arabalar ve yükseltmeler, meydan okuma puanları.
+
+Wheels and brakes
+= Tekerlekler ve frenler
+
+Cup
+= Kupa
+
+Time trial
+= Zamana karşı
+
+Total challenge score
+= Toplam meydan okuma puanı
+
+Game screen: unlocks and every team's results and special weapon
+= Oyun ekranı: kilit açmalar, her takımın sonuçları ve özel silahı
+
+You can change the unlocks, and every team's results and special weapon.
+= Değiştirilebilenler: kilit açmalar, her takımın sonuçları ve özel silahı.
+
+Games drawn
+= Berabere biten oyunlar
+
+Computer level
+= Bilgisayar seviyesi
+
+Deathmatches won
+= Kazanılan ölüm maçları
+
+Deathmatches lost
+= Kaybedilen ölüm maçları
+
+Deathmatches drawn
+= Berabere biten ölüm maçları
+
+Deathmatch kills
+= Ölüm maçı öldürmeleri
+
+Deathmatch deaths
+= Ölüm maçı ölümleri
+
+Laser Sight
+= Lazer nişangâh
+
+Fast Walk
+= Hızlı yürüyüş
+
+Invisibility
+= Görünmezlik
+
+Low Gravity
+= Düşük yer çekimi
+
+Jet Pack
+= Jet çantası
+
+Grenade upgrade
+= El bombası yükseltmesi
+
+Shotgun upgrade
+= Pompalı tüfek yükseltmesi
+
+Cluster upgrade
+= Misket bombası yükseltmesi
+
+Longbow upgrade
+= Uzun yay yükseltmesi
+
+Aqua Sheep
+= Su koyunu
+
+God Worms
+= Tanrı solucanlar
+
+Sheep Heaven
+= Koyun cenneti
+
+Indestructible landscape and The Full Wormage
+= Yıkılmaz arazi ve The Full Wormage
+
+Game screen: every team's results and special weapon
+= Oyun ekranı: her takımın sonuçları ve özel silahı
+
+You can change every team's results and special weapon.
+= Değiştirilebilenler: her takımın sonuçları ve özel silahı.
+
+Game screen: every team's results
+= Oyun ekranı: her takımın sonuçları
+
+You can change every team's results.
+= Değiştirilebilenler: her takımın sonuçları.
+
+Easy, special mode
+= Kolay, özel mod
+
+Normal, special mode
+= Normal, özel mod
+
+Hard, special mode
+= Zor, özel mod
+
+Universe
+= Evren

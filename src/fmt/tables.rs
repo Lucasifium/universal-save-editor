@@ -4,7 +4,9 @@
 //!
 //! Lines that start with `!` tell the save apart. Numbers are hexadecimal unless noted.
 //! - `!kind|Name save`: the kind of the save, as the game's screen asks for it.
-//! - `!size|1dc0`: how long the save is (several lines: any of them).
+//! - `!size|1dc0`: how long the save is (several lines: any of them). `!size|1000|20000`: from 0x1000 to 0x20000.
+//! - `!find|1111bbaa`: the values count from where these bytes are, which must be one place only. The checks
+//!   still count from the start of the save, and there are no slots, copies or sums.
 //! - `!big`: numbers are big-endian.
 //! - `!slots|400|3|80`: three (decimal) equal slots of 0x400 bytes, the first at 0x80 (0 when left
 //!   out); everything below counts from the start of each, and a slot that doesn't pass the
@@ -75,10 +77,11 @@
 //!   The checksums are written after those of the slots.
 //!
 //! The values follow as in `layouts`: `@list|0=Off|1=On` and `Group>Name|offset|type|limits`, where
-//! a fifth part names further offsets that hold a copy. `%Characters|3b58|188|Ann=0|Bob=4` starts a
+//! a fifth part names further offsets that hold a copy (`2150/8`: an eighth of it). `%Characters|3b58|188|Ann=0|Bob=4` starts a
 //! block that is read once for each name, at 0x3b58 + 0x188 × its number (decimal); `%` ends it.
 //! `|@who:0:u32` before the names calls a record after the list `who` when the number at its start
-//! is in it. `?4|u32|4` right after leaves out the ones where the number at 4 is 0 or more than 4.
+//! is in it, and `|$38` after the names calls it after the UTF-16 text at 0x38 (`$8:38` for UTF-8) and leaves
+//! out one without. `?4|u32|4` right after leaves out the ones where the number at 4 is 0 or more than 4.
 //! Two more types: `u8?2` is a yes or no where anything but 0 is a yes and 2 is what a yes writes,
 //! and `u32*1ff` is a set of flags that can be emptied or filled as one.
 //! `&Items|abe0|8|500|items|0|u16|2|u16|1..99` is a bag of up to 500 (decimal) entries, 8 bytes
@@ -102,6 +105,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/activision_anthology.txt"),
     include_str!("tables/airforce_delta.txt"),
     include_str!("tables/alon_dar.txt"),
+    include_str!("tables/alone_in_the_dark.txt"),
+    include_str!("tables/alone_in_the_dark_2.txt"),
+    include_str!("tables/alone_in_the_dark_3.txt"),
     include_str!("tables/alter_echo.txt"),
     include_str!("tables/ape_escape.txt"),
     include_str!("tables/arc_the_lad.txt"),
@@ -110,6 +116,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_2_another_age.txt"),
     include_str!("tables/armored_core_master_of_arena.txt"),
     include_str!("tables/armored_core_project_phantasma.txt"),
+    include_str!("tables/asterix_xxl_2.txt"),
     include_str!("tables/azure_dreams.txt"),
     include_str!("tables/bakugan.txt"),
     include_str!("tables/baten_kaitos.txt"),
@@ -117,6 +124,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/baten_kaitos_origins.txt"),
     include_str!("tables/battlestar_galactica.txt"),
     include_str!("tables/beat_down.txt"),
+    include_str!("tables/bladestorm_nightmare.txt"),
     include_str!("tables/blue_dragon_awakened_shadow.txt"),
     include_str!("tables/blue_stinger.txt"),
     include_str!("tables/boktai.txt"),
@@ -133,6 +141,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/bujingai.txt"),
     include_str!("tables/c_12.txt"),
     include_str!("tables/cabelas_big_game_hunter.txt"),
+    include_str!("tables/caesar_2.txt"),
     include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/chibi_robo.txt"),
     include_str!("tables/children_of_mana.txt"),
@@ -141,12 +150,14 @@ const TEXTS: &[&str] = &[
     include_str!("tables/covert_ops.txt"),
     include_str!("tables/custom_robo_arena.txt"),
     include_str!("tables/dark_cloud_2.txt"),
+    include_str!("tables/dave_mirra_bmx.txt"),
     include_str!("tables/days_358.txt"),
     include_str!("tables/ddr_supernova.txt"),
     include_str!("tables/dead_aim.txt"),
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
+    include_str!("tables/desperados.txt"),
     include_str!("tables/devil_kings.txt"),
     include_str!("tables/devil_survivor.txt"),
     include_str!("tables/devil_survivor_2.txt"),
@@ -154,6 +165,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/digimon_ds.txt"),
     include_str!("tables/digital_devil_saga.txt"),
     include_str!("tables/digital_devil_saga_2.txt"),
+    include_str!("tables/disgaea_5.txt"),
     include_str!("tables/dinosaur_king.txt"),
     include_str!("tables/donkey_konga.txt"),
     include_str!("tables/donkey_konga_2.txt"),
@@ -166,6 +178,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dragon_warrior.txt"),
     include_str!("tables/dragon_warrior_2.txt"),
     include_str!("tables/dragonbone_staff.txt"),
+    include_str!("tables/driv3r_pc.txt"),
     include_str!("tables/drone_tactics.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
     include_str!("tables/duke_nukem_64.txt"),
@@ -190,6 +203,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/final_fantasy_4_advance.txt"),
     include_str!("tables/final_fantasy_6_advance.txt"),
     include_str!("tables/final_fantasy_explorers.txt"),
+    include_str!("tables/force_unleashed.txt"),
     include_str!("tables/fist_of_mars.txt"),
     include_str!("tables/forbidden_memories.txt"),
     include_str!("tables/four_heroes_of_light.txt"),
@@ -202,6 +216,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/giga_zombie.txt"),
     include_str!("tables/gitaroo_man.txt"),
     include_str!("tables/global_defence_force.txt"),
+    include_str!("tables/grand_prix_manager.txt"),
     include_str!("tables/grandia_3.txt"),
     include_str!("tables/great_greed.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
@@ -238,6 +253,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/last_bible_2.txt"),
     include_str!("tables/layton_unwound_future.txt"),
     include_str!("tables/legaia_2.txt"),
+    include_str!("tables/legend_of_korra.txt"),
     include_str!("tables/legacy_of_darkness.txt"),
     include_str!("tables/lego_star_wars_2_gc.txt"),
     include_str!("tables/lego_star_wars_gc.txt"),
@@ -260,6 +276,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/mario_and_luigi_paper_jam.txt"),
     include_str!("tables/maximo.txt"),
+    include_str!("tables/mechwarrior_1989.txt"),
     include_str!("tables/medal_of_honor.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
     include_str!("tables/medal_of_honor_underground.txt"),
@@ -269,6 +286,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/mega_man_8.txt"),
     include_str!("tables/mega_man_battle_network.txt"),
     include_str!("tables/mega_man_x4.txt"),
+    include_str!("tables/mega_man_x4_pc.txt"),
     include_str!("tables/mega_man_x5.txt"),
     include_str!("tables/mega_man_x6.txt"),
     include_str!("tables/mega_man_x8.txt"),
@@ -293,6 +311,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/naruto_path_of_the_ninja_2.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
+    include_str!("tables/obscure.txt"),
     include_str!("tables/nostalgia.txt"),
     include_str!("tables/omega_boost.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
@@ -315,14 +334,17 @@ const TEXTS: &[&str] = &[
     include_str!("tables/re_coded.txt"),
     include_str!("tables/ready_2_rumble_boxing.txt"),
     include_str!("tables/resident_evil_survivor.txt"),
-    include_str!("tables/rhapsody.txt"),
+    include_str!("tables/reunion.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
     include_str!("tables/road_rash_64.txt"),
     include_str!("tables/robot_wars.txt"),
     include_str!("tables/rocket_slime.txt"),
+    include_str!("tables/rogue_trooper.txt"),
+    include_str!("tables/rhapsody.txt"),
     include_str!("tables/rondo_of_swords.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
+    include_str!("tables/saboteur.txt"),
     include_str!("tables/saga_1.txt"),
     include_str!("tables/saga_2.txt"),
     include_str!("tables/saga_3.txt"),
@@ -340,6 +362,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/shantae_seven_sirens.txt"),
     include_str!("tables/shaun_palmer.txt"),
     include_str!("tables/shining_force_neo.txt"),
+    include_str!("tables/shinobido_2.txt"),
     include_str!("tables/shining_soul_2.txt"),
     include_str!("tables/shox.txt"),
     include_str!("tables/shrek_2.txt"),
@@ -360,6 +383,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/spyro_2.txt"),
     include_str!("tables/spyro_dragonfly.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
+    include_str!("tables/star_ocean_last_hope.txt"),
     include_str!("tables/spyro_year_of_the_dragon.txt"),
     include_str!("tables/ssx.txt"),
     include_str!("tables/ssx_3.txt"),
@@ -381,6 +405,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/summoner_2.txt"),
     include_str!("tables/sunny_garcia_surfing.txt"),
     include_str!("tables/super_bomberman_r.txt"),
+    include_str!("tables/super_meat_boy.txt"),
     include_str!("tables/super_mario_64_ds.txt"),
     include_str!("tables/super_robot_wars_alpha.txt"),
     include_str!("tables/sushi_striker_3ds.txt"),
@@ -405,7 +430,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/tokyo_xtreme_racer_zero.txt"),
     include_str!("tables/tomb_raider_chronicles_dreamcast.txt"),
     include_str!("tables/tony_hawk_2_dreamcast.txt"),
+    include_str!("tables/transformers_devastation.txt"),
     include_str!("tables/tricolore_crises.txt"),
+    include_str!("tables/unleashed_recompiled.txt"),
     include_str!("tables/turok_3.txt"),
     include_str!("tables/turok_n64.txt"),
     include_str!("tables/twewy.txt"),
@@ -430,12 +457,22 @@ const TEXTS: &[&str] = &[
 
 /// Choices in the tables that no screen has a word for.
 #[cfg(test)]
-const CHOICES: [&str; 2] = [crate::i18n::tx("Unlocked (15)"), crate::i18n::tx("Unlocked (255)")];
+const CHOICES: [&str; 7] = [
+    crate::i18n::tx("Unlocked (15)"),
+    crate::i18n::tx("Unlocked (255)"),
+    crate::i18n::tx("Not beaten"),
+    crate::i18n::tx("Beaten, no A+"),
+    crate::i18n::tx("Beaten with A+"),
+    crate::i18n::tx("Beaten, warp zone found"),
+    crate::i18n::tx("Beaten with A+, warp zone found"),
+];
 
 struct Table {
     kind: &'static str,
     text: &'static str,
-    sizes: Vec<usize>,
+    sizes: Vec<std::ops::RangeInclusive<usize>>,
+    /// Bytes that the values are counted from.
+    find: Option<Vec<u8>>,
     big: bool,
     /// Bytes, how many, and where the first one can be.
     slots: Option<(usize, usize, Vec<usize>)>,
@@ -561,6 +598,29 @@ fn number(d: &[u8], at: usize, size: usize, big: bool) -> Option<u64> {
     let b = d.get(at..at.checked_add(size)?)?;
     let add = |n: u64, x: &u8| n << 8 | u64::from(*x);
     Some(if big { b.iter().fold(0, add) } else { b.iter().rev().fold(0, add) })
+}
+
+/// Bytes written as pairs of hexadecimal digits.
+fn bytes(x: &str) -> Option<Vec<u8>> {
+    (0..x.len()).step_by(2).map(|i| u8::from_str_radix(x.get(i..i + 2)?, 16).ok()).collect()
+}
+
+/// Where `mark` is in the save, when it's there once.
+fn only_place(d: &[u8], mark: &[u8]) -> Option<usize> {
+    let mut places = d.windows(mark.len()).enumerate().filter(|(_, w)| *w == mark).map(|(i, _)| i);
+    places.next().filter(|_| places.next().is_none())
+}
+
+/// The UTF-16 text at a place, up to its end.
+fn wide(d: &[u8], at: usize) -> Option<String> {
+    let t = d.get(at..)?.chunks_exact(2).take(64).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|c| *c != 0);
+    Some(char::decode_utf16(t).map_while(Result::ok).filter(|c| !c.is_control()).collect::<String>()).filter(|t| !t.is_empty())
+}
+
+/// The same for a text in UTF-8.
+fn narrow(d: &[u8], at: usize) -> Option<String> {
+    let t = d.get(at..)?.iter().take(64).copied().take_while(|c| *c != 0).collect::<Vec<u8>>();
+    String::from_utf8(t).ok().filter(|t| !t.is_empty() && !t.contains(char::is_control))
 }
 
 /// Every byte is added to the low half of the sum, which is then turned left by one bit.
@@ -715,7 +775,7 @@ impl Table {
         let (kind, sizes, big, mask, cipher, pak) = main.map_or(("", vec![], false, Mask::None, None, vec![]), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher, m.pak.clone()));
         let (file_checks, file_sums) = main.map_or((vec![], vec![]), |m| (m.file_checks.clone(), m.file_sums.clone()));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
-        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, pak, copy: None, newest: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
+        let mut t = Table { kind, text, sizes, big, find: None, slots: None, number, used: None, mask, cipher, pak, copy: None, newest: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
         let mut whole = false;
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
             // A place, which `-4` counts from the end.
@@ -728,7 +788,8 @@ impl Table {
             let checks = if whole { &mut t.file_checks } else { &mut t.checks };
             match name {
                 "kind" => t.kind = f.get(1)?,
-                "size" => t.sizes.push(h(1)?),
+                "size" => t.sizes.push(h(1)?..=h(2).or(h(1))?),
+                "find" => t.find = Some(bytes(f.get(1)?)?),
                 "big" => t.big = true,
                 "slots" => {
                     let first = f.get(3).map_or(Some(vec![0]), |x| x.split(',').map(|x| hex(Some(x))).collect())?;
@@ -744,11 +805,7 @@ impl Table {
                 "copy" => t.copy = Some(Copies { on: h(1)?, len: h(2)?, times: n(3).unwrap_or(1), from: h(4).unwrap_or(0) }),
                 "newest" => t.newest = Some(Newest { at: h(1)?, size: size(2)?, times: n(3)?, step: h(4)? }),
                 "text" => checks.push(Check::Is(h(1)?, f.get(2)?.as_bytes().to_vec())),
-                "is" => {
-                    let x = f.get(2)?;
-                    let bytes = (0..x.len()).step_by(2).map(|i| u8::from_str_radix(x.get(i..i + 2)?, 16).ok()).collect::<Option<Vec<u8>>>()?;
-                    checks.push(Check::Is(h(1)?, bytes));
-                }
+                "is" => checks.push(Check::Is(h(1)?, bytes(f.get(2)?)?)),
                 "le" => checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
                 "not" => checks.push(Check::Not(h(1)?, size(2)?)),
                 "game" => {}
@@ -795,7 +852,7 @@ impl Table {
             }
         }
         let alone = t.slots.is_none() && t.copy.is_none() && t.sums.is_empty() && t.mask == Mask::None;
-        (!t.kind.is_empty() && !t.sizes.is_empty() && (t.cipher.is_none() || alone)).then_some(t)
+        (!t.kind.is_empty() && !t.sizes.is_empty() && ((t.cipher.is_none() && t.find.is_none()) || alone)).then_some(t)
     }
 
     /// Whether the save (or one slot) is this game's, not counting its checksum.
@@ -824,7 +881,7 @@ impl Table {
 
     /// The save itself: the note on a Controller Pak for a game that keeps it there.
     fn unpacked<'a>(&self, d: &'a [u8]) -> Option<Cow<'a, [u8]>> {
-        if self.pak.is_empty() { Some(d.into()) } else { mpk::note(d, &self.pak, self.sizes[0]).map(Cow::Owned) }
+        if self.pak.is_empty() { Some(d.into()) } else { mpk::note(d, &self.pak, *self.sizes[0].start()).map(Cow::Owned) }
     }
 
     /// Where the save or slot of `len` bytes at `at` is read from, when its checks and checksums pass.
@@ -840,11 +897,15 @@ impl Table {
 
     /// Where the slots in use start, with their number.
     fn starts(&self, d: &[u8]) -> Vec<(usize, usize)> {
-        if !self.sizes.contains(&d.len()) || !self.known(&self.file_checks, d) || !self.file_sums.iter().all(|x| x.holds(d, self.big, &self.skip)) {
+        if !self.sizes.iter().any(|x| x.contains(&d.len())) || !self.known(&self.file_checks, d) || !self.file_sums.iter().all(|x| x.holds(d, self.big, &self.skip)) {
             return vec![];
         }
         match &self.slots {
-            None => self.plain(d).and_then(|d| self.good(&d, 0, d.len())).map(|at| (1, at)).into_iter().collect(),
+            None => {
+                let start = self.plain(d).and_then(|d| self.good(&d, 0, d.len()));
+                let at = start.and_then(|at| self.find.as_ref().map_or(Some(at), |mark| only_place(d, mark)));
+                at.map(|at| (1, at)).into_iter().collect()
+            }
             Some((stride, count, first)) => {
                 let found = |at: &usize| -> Vec<(usize, usize)> {
                     let used = |i: usize| self.used.is_none_or(|(at, apart, size)| number(d, at + i * apart, size, false).is_some_and(|x| x != 0));
@@ -887,8 +948,13 @@ impl Table {
                     block = None;
                     continue;
                 };
-                let (mut names, mut seen, mut records) = (None, vec![], vec![]);
+                let (mut names, mut text_at, mut seen, mut records) = (None, None, vec![], vec![]);
                 for part in f {
+                    if let Some(place) = part.strip_prefix('$') {
+                        let (read, place): (fn(&[u8], usize) -> Option<String>, _) = place.strip_prefix("8:").map_or((wide, place), |p| (narrow, p));
+                        text_at = Some((read, hex(Some(place)).ok_or_else(bad)?));
+                        continue;
+                    }
                     if let Some((list, place)) = part.strip_prefix('@').and_then(|x| x.split_once(':')) {
                         let (at, ty) = place.split_once(':').ok_or_else(bad)?;
                         names = Some((lists.get(list).ok_or_else(bad)?, hex(Some(at)).ok_or_else(bad)?, width(ty).ok_or_else(bad)?));
@@ -900,7 +966,12 @@ impl Table {
                         let id = number(b.d, start + from + o, size, self.big)?;
                         list.iter().find(|x| x.1 == id)
                     });
-                    let who = super::fields::unique(&mut seen, named.map_or(who, |x| &x.0));
+                    let text = text_at.map(|(read, o)| read(b.d, start + from + o));
+                    if text == Some(None) {
+                        continue;
+                    }
+                    let who = text.flatten().unwrap_or_else(|| named.map_or(who, |x| &x.0).to_string());
+                    let who = super::fields::unique(&mut seen, &who);
                     records.push((format!("{name}>{who}>"), from));
                 }
                 block = Some(records);
@@ -908,7 +979,11 @@ impl Table {
             }
             let (Some(path), Some(at), Some(ty)) = (f.next(), hex(f.next()), f.next()) else { return Err(bad()) };
             let limits = f.next().unwrap_or("");
-            let copies = f.next().map(|c| c.split(',').map(|x| hex(Some(x))).collect::<Option<Vec<_>>>().ok_or_else(bad)).transpose()?.unwrap_or_default();
+            let copy = |x: &str| match x.split_once('/') {
+                Some((at, parts)) => Some((hex(Some(at))?, parts.parse().ok().filter(|n| *n > 0)?)),
+                None => Some((hex(Some(x))?, 1)),
+            };
+            let copies = f.next().map(|c| c.split(',').map(copy).collect::<Option<Vec<_>>>().ok_or_else(bad)).transpose()?.unwrap_or_default();
             let one = [(String::new(), 0)];
             for (who, base) in block.as_deref().unwrap_or(&one) {
                 let path = format!("{who}{path}");
@@ -917,9 +992,12 @@ impl Table {
                     continue;
                 }
                 value(b, slot, &path, start + base + at, ty, limits, &lists)?;
-                for c in &copies {
+                for &(c, parts) in &copies {
                     let p: Vec<&str> = slot.into_iter().chain(path.split('>')).collect();
-                    b.mirror(&p, start + base + c);
+                    match parts {
+                        1 => b.mirror(&p, start + base + c),
+                        _ => b.mirror_part(&p, start + base + c, 0, parts),
+                    }
                 }
             }
         }
@@ -1061,7 +1139,7 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
             let main = parts[0].0;
             let (mut out, before) = (notes.to_vec(), main.unpacked(file).unwrap_or_default());
             sums(&parts, &mut out, &before);
-            mpk::put_note(file, &main.pak, main.sizes[0], &out)
+            mpk::put_note(file, &main.pak, *main.sizes[0].start(), &out)
         });
     }
     b.big_endian = main.big;
@@ -1085,6 +1163,9 @@ fn fix(d: &mut Vec<u8>, before: &[u8]) {
 
 fn sums(parts: &Found, d: &mut [u8], before: &[u8]) {
     for (t, starts) in parts {
+        if t.find.is_some() {
+            continue;
+        }
         let len = t.slots.as_ref().map_or(d.len(), |s| s.0);
         for &(_, at) in starts {
             let end = d.len().min(at + len);
@@ -1123,7 +1204,7 @@ mod tests {
 
     /// A made up save with nothing done yet, all its slots in use.
     fn blank(parts: &[Table]) -> Vec<u8> {
-        let mut d = vec![0; parts[0].sizes[0]];
+        let mut d = vec![0; *parts[0].sizes[0].start()];
         for t in parts {
             let (len, count, first) = t.slots.clone().unwrap_or((d.len(), 1, vec![0]));
             if let Some((at, apart, _)) = t.used {
@@ -1137,6 +1218,10 @@ mod tests {
                 for line in t.text.lines() {
                     if let Some(l) = line.strip_prefix('%') {
                         block = hex(l.split('|').nth(1)).unwrap_or(0);
+                        // A record that is called after a text in it.
+                        if let Some(name) = l.split('|').find_map(|f| f.strip_prefix('$')) {
+                            s[block + hex(name.strip_prefix("8:").or(Some(name))).unwrap()] = b'A';
+                        }
                     } else if let Some(l) = line.strip_prefix('?') {
                         s[block + hex(l.split('|').next()).unwrap()] = 1;
                     } else if let Some(l) = line.strip_prefix('&').filter(|_| only_bags) {
@@ -1148,6 +1233,9 @@ mod tests {
                 t.sums.iter().for_each(|x| x.write(s, t.big, &t.skip));
             }
             fill(&t.file_checks, &mut d);
+            if let Some(mark) = &t.find {
+                d[0x200..0x200 + mark.len()].copy_from_slice(mark);
+            }
             t.file_sums.iter().for_each(|x| x.write(&mut d, t.big, &t.skip));
         }
         if let Some(code) = parts[0].pak.first() {
@@ -1161,19 +1249,35 @@ mod tests {
     fn every_table_opens_edits_and_saves() {
         assert_eq!(all().len(), TEXTS.len());
         assert!(CHOICES.iter().all(|c| TEXTS.iter().any(|t| t.contains(c))));
-        for t in all() {
-            let (d, kind) = (blank(t), t[0].kind);
-            parse(&d, &found(t, &d).unwrap_or_else(|| panic!("{kind}"))).unwrap();
-            let doc = open(&d).unwrap_or_else(|| panic!("{kind}"));
-            assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (kind, d.clone()));
-            // An empty file of the same length is nobody's save, though its sum is right.
-            // Nor is a cartridge that was only ever filled with one byte.
-            for x in [0, 0x5F, 0x60, 0x80, 0xFF] {
-                assert!(open(&vec![x; d.len()]).is_none(), "{kind} filled with {x}");
+        // One after another they take minutes, so four at a time.
+        std::thread::scope(|s| {
+            for part in 0..4 {
+                s.spawn(move || all().iter().skip(part).step_by(4).for_each(|t| opens_edits_and_saves(t)));
             }
-            assert!(open(&d[1..]).is_none(), "{kind}");
-            crate::edit_fuzz::edits_hold(kind, &d, 30);
+        });
+    }
+
+    fn opens_edits_and_saves(t: &'static [Table]) {
+        let (d, kind) = (blank(t), t[0].kind);
+        parse(&d, &found(t, &d).unwrap_or_else(|| panic!("{kind}"))).unwrap();
+        let doc = open(&d).unwrap_or_else(|| panic!("{kind}"));
+        assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (kind, d.clone()));
+        // An empty file of the same length is nobody's save, though its sum is right.
+        // Nor is a cartridge that was only ever filled with one byte.
+        for x in [0, 0x5F, 0x60, 0x80, 0xFF] {
+            assert!(open(&vec![x; d.len()]).is_none(), "{kind} filled with {x}");
         }
+        assert!(open(&d[1..]).is_none(), "{kind}");
+        crate::edit_fuzz::edits_hold(kind, &d, if d.len() > 1 << 20 { 2 } else { 30 });
+    }
+
+    #[test]
+    fn a_copy_can_be_an_eighth() {
+        let t = all().iter().find(|t| t[0].kind == "Disgaea 5 save").unwrap();
+        let mut doc = open(&blank(t)).unwrap();
+        *doc.view.pointer_mut("/Characters/A/HP").unwrap() = 1_000.into();
+        let d = t[0].cipher.unwrap().open(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((&d[0x17c0 + 0x2110..][..2], &d[0x17c0 + 0x2150..][..2]), (&[0xe8, 3][..], &[125, 0][..]));
     }
 
     #[test]
@@ -1219,7 +1323,7 @@ mod tests {
     fn the_newest_place_is_the_one_changed() {
         for t in all() {
             let Some(newest) = t[0].newest else { continue };
-            let (len, _, first) = t[0].slots.clone().unwrap_or((t[0].sizes[0], 1, vec![0]));
+            let (len, _, first) = t[0].slots.clone().unwrap_or((*t[0].sizes[0].start(), 1, vec![0]));
             let mut d = blank(t);
             let (at, to) = (first[0], first[0] + newest.step);
             let end = (at + newest.step).min(d.len() - newest.step);
