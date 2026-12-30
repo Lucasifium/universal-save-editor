@@ -25,6 +25,7 @@
 //!   mask, slot, copy and sum lines.
 //! - `!any|4|80`: something from 4 to 0x80 isn't zero.
 //! - `!text|0|AC04` and `!is|0|00ff0100`: what must be at an offset.
+//! - `!cartridge`: the save of a cartridge, which never starts like a block of a PlayStation memory card.
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
 //! - `!not|62a|u16`: a number that can't be 0. `!has|ACT`: a text that must be somewhere in the save.
 //! - `!sum|u32|u8|10|4b10|c`: the sum of all bytes from 0x10 to 0x4b10, kept as a u32 at 0xc. `!negsum`
@@ -75,10 +76,12 @@ use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32, crc32_msb, crc32_raw};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
+    include_str!("tables/ace_combat_2.txt"),
     include_str!("tables/activision_anthology.txt"),
     include_str!("tables/airforce_delta.txt"),
     include_str!("tables/alon_dar.txt"),
     include_str!("tables/alter_echo.txt"),
+    include_str!("tables/arc_the_lad.txt"),
     include_str!("tables/armored_core.txt"),
     include_str!("tables/armored_core_2.txt"),
     include_str!("tables/armored_core_2_another_age.txt"),
@@ -99,10 +102,12 @@ const TEXTS: &[&str] = &[
     include_str!("tables/breath_of_fire_2.txt"),
     include_str!("tables/breath_of_fire_dragon_quarter.txt"),
     include_str!("tables/bujingai.txt"),
+    include_str!("tables/c_12.txt"),
     include_str!("tables/cabelas_big_game_hunter.txt"),
     include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/chibi_robo.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
+    include_str!("tables/covert_ops.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/days_358.txt"),
     include_str!("tables/ddr_supernova.txt"),
@@ -141,6 +146,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/from_russia_with_love.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/futurama_extras.txt"),
+    include_str!("tables/galerians.txt"),
     include_str!("tables/genji.txt"),
     include_str!("tables/giga_zombie.txt"),
     include_str!("tables/gitaroo_man.txt"),
@@ -157,10 +163,12 @@ const TEXTS: &[&str] = &[
     include_str!("tables/hyrule_warriors_definitive.txt"),
     include_str!("tables/hyrule_warriors_legends.txt"),
     include_str!("tables/infamous.txt"),
+    include_str!("tables/jade_cocoon.txt"),
     include_str!("tables/jojo_all_star_battle.txt"),
     include_str!("tables/journey_to_jaburo.txt"),
     include_str!("tables/katamari_damacy.txt"),
     include_str!("tables/king_of_route_66.txt"),
+    include_str!("tables/kings_field.txt"),
     include_str!("tables/kirby_64.txt"),
     include_str!("tables/kirbys_blowout_blast.txt"),
     include_str!("tables/klonoa_2.txt"),
@@ -189,6 +197,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/mario_and_luigi_paper_jam.txt"),
     include_str!("tables/maximo.txt"),
+    include_str!("tables/medal_of_honor.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
     include_str!("tables/medal_of_honor_underground.txt"),
     include_str!("tables/medievil.txt"),
@@ -214,6 +223,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
+    include_str!("tables/omega_boost.txt"),
     include_str!("tables/one_piece_burning_blood.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
     include_str!("tables/onimusha_2.txt"),
@@ -269,6 +279,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/state_of_emergency.txt"),
     include_str!("tables/sticker_star.txt"),
     include_str!("tables/stuntman.txt"),
+    include_str!("tables/suikoden.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
@@ -288,6 +299,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/terminator_3_redemption.txt"),
     include_str!("tables/terranigma.txt"),
     include_str!("tables/test_drive_6.txt"),
+    include_str!("tables/time_busters.txt"),
     include_str!("tables/time_stalkers.txt"),
     include_str!("tables/tobu_tobu_girl.txt"),
     include_str!("tables/tokyo_bus_guide.txt"),
@@ -301,6 +313,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/vandal_hearts_2.txt"),
     include_str!("tables/vexx.txt"),
     include_str!("tables/viewtiful_joe_2_ps2.txt"),
+    include_str!("tables/vigilante_8_2nd_offense.txt"),
     include_str!("tables/virtua_tennis.txt"),
     include_str!("tables/way_of_the_samurai_2.txt"),
     include_str!("tables/wild_arms_5.txt"),
@@ -349,6 +362,7 @@ enum Mask {
 
 #[derive(Clone)]
 enum Check {
+    Cartridge,
     Is(usize, Vec<u8>),
     /// Where the number is and its size.
     Not(usize, usize),
@@ -586,6 +600,7 @@ impl Table {
                 "le" => checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
                 "not" => checks.push(Check::Not(h(1)?, size(2)?)),
                 "game" => {}
+                "cartridge" => t.file_checks.push(Check::Cartridge),
                 "skip" => t.skip = h(1)?..h(1)? + h(2)?,
                 "whole" => whole = true,
                 name => {
@@ -628,6 +643,7 @@ impl Table {
         checks.iter().all(|c| match c {
             Check::Is(at, b) => s.get(*at..at + b.len()) == Some(b),
             Check::Not(at, size) => number(s, *at, *size, self.big).is_some_and(|x| x != 0),
+            Check::Cartridge => !(s.starts_with(b"SC") && matches!(s.get(2), Some(0x11..=0x13))),
             Check::Has(t) => s.windows(t.len()).any(|w| w == t.as_bytes()),
             Check::Any(from, to) => s.get(*from..*to).is_some_and(|b| b.iter().any(|x| *x != 0)),
             Check::Le { at, size, max, stride, count } => (0..*count).all(|i| number(s, at + i * stride, *size, self.big).is_some_and(|x| x <= *max)),
@@ -897,7 +913,7 @@ mod tests {
                     let at = d.len() - t.len();
                     d[at..].copy_from_slice(t.as_bytes());
                 }
-                Check::Le { .. } => {}
+                Check::Le { .. } | Check::Cartridge => {}
             }
         }
     }

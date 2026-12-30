@@ -83148,3 +83148,138 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Difficulté (0–2)
+
+Game screen: every character's level, experience, HP, MP and stats, items and artifacts
+= Écran de jeu : niveau, expérience, PV, PM et caractéristiques de chaque personnage, objets et artefacts
+
+A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : niveau, expérience, PV, PM et caractéristiques de chaque personnage, objets et artefacts.
+
+Game screen: medals, secret codes and the shooting records
+= Écran de jeu : médailles, codes secrets et statistiques de tir
+
+A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : médailles, codes secrets et statistiques de tir.
+
+Game screen: health, and the items carried and in the item box
+= Écran de jeu : santé, objets portés et objets du coffre
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : santé, objets portés et objets du coffre.
+
+Game screen: money, empty cocoons, HP and stats, and every minion's HP and MP
+= Écran de jeu : argent, cocons vides, PV et caractéristiques, ainsi que les PV et PM de chaque créature
+
+A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, cocons vides, PV et caractéristiques, ainsi que les PV et PM de chaque créature.
+
+Game screen: the acceleration, speed, armor and target avoidance of every driver's car
+= Écran de jeu : accélération, vitesse, blindage et esquive de la voiture de chaque pilote
+
+A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : accélération, vitesse, blindage et esquive de la voiture de chaque pilote.
+
+Game screen: the zones and boost levels unlocked
+= Écran de jeu : zones et niveaux de boost débloqués
+
+A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : zones et niveaux de boost débloqués.
+
+Game screen: health, shield and the ammo of every weapon
+= Écran de jeu : santé, bouclier et munitions de chaque arme
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : santé, bouclier et munitions de chaque arme.
+
+Game screen: carrots, and the gears, Acme boxes, boss tokens and characters of every level
+= Écran de jeu : carottes, ainsi que les engrenages, caisses Acme, jetons de boss et personnages de chaque niveau
+
+A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : carottes, ainsi que les engrenages, caisses Acme, jetons de boss et personnages de chaque niveau.
+
+Game screen: money and the aircraft owned in every slot
+= Écran de jeu : argent et avions possédés dans chaque emplacement
+
+A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent et avions possédés dans chaque emplacement.
+
+Game screen: HP, MP, weapons, armor, accessories and items
+= Écran de jeu : PV, PM, armes, armures, accessoires et objets
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : PV, PM, armes, armures, accessoires et objets.
+
+Game screen: potch, and every character's level, experience, HP, stats and weapon level
+= Écran de jeu : potch, ainsi que le niveau, l'expérience, les PV, les caractéristiques et le niveau d'arme de chaque personnage
+
+A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, ainsi que le niveau, l'expérience, les PV, les caractéristiques et le niveau d'arme de chaque personnage.
+
+A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : zenny, niveau, expérience, PV, PA et caractéristiques de chaque personnage, ainsi que les objets, armes, armures et accessoires du sac.
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : santé, points d'extinction, munitions et objets.
+
+Boss token
+= Jeton de boss
+
+Acme boxes
+= Caisses Acme
+
+Target avoidance
+= Esquive
+
+Secret codes
+= Codes secrets
+
+Yan
+= Yan
+
+Catch
+= Attraper
+
+Counterattack
+= Contre-attaque
+
+Empty cocoons
+= Cocons vides
+
+Hangar
+= Hangar
+
+Characters found
+= Personnages trouvés
+
+Slot 1: aircraft
+= Emplacement 1 : avions
+
+Slot 2: aircraft
+= Emplacement 2 : avions
+
+Slot 3: aircraft
+= Emplacement 3 : avions
+
+Slot 4: aircraft
+= Emplacement 4 : avions
+
+Slot 5: aircraft
+= Emplacement 5 : avions
+
+Slot 6: aircraft
+= Emplacement 6 : avions
+
+Slot 7: aircraft
+= Emplacement 7 : avions
+
+Slot 8: aircraft
+= Emplacement 8 : avions
+
+Game screen: HP, AP, power level and the drugs carried
+= Écran de jeu : PV, AP, niveau de pouvoir et drogues transportées
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried.
+= Une sauvegarde PlayStation, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : PV, AP, niveau de pouvoir et drogues transportées.
+
+Drugs
+= Drogues

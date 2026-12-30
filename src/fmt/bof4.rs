@@ -7,6 +7,8 @@ use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 const LEN: usize = 6272;
+/// The PlayStation save has the same content in one block of the memory card.
+const BLOCK: usize = 0x2000;
 const SUM: usize = 0x184F;
 const PEOPLE: (usize, usize) = (0x180, 0x98);
 const ZENNY: usize = 0x5B4;
@@ -132,7 +134,7 @@ fn name(d: &[u8], i: usize) -> Option<String> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && d.starts_with(b"SC") && sum(d) == d[SUM] && (0..7).all(|i| name(d, i).is_some() && (1..=99).contains(&d[PEOPLE.0 + i * PEOPLE.1 + 10]))
+    (d.len() == LEN || d.len() == BLOCK) && d.starts_with(b"SC") && sum(d) == d[SUM] && (0..7).all(|i| name(d, i).is_some() && (1..=99).contains(&d[PEOPLE.0 + i * PEOPLE.1 + 10]))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -185,6 +187,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Bag", bag, &row], at + 1, Kind::U8, 1, 99);
         }
     }
+    if d.len() == BLOCK {
+        return Ok(b.finish("Breath of Fire IV (PlayStation) save", Checksum::Custom(fix)));
+    }
     Ok(b.finish("Breath of Fire IV save", Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first.")))
 }
 
@@ -221,6 +226,9 @@ mod tests {
         assert!(looks(&out));
         let c = PEOPLE.0 + 2 * PEOPLE.1;
         assert_eq!((le16(&out, c + 56), le16(&out, c + 92), le16(&out, ZENNY)), (900, 900, 5000));
+        let mut card = d.clone();
+        card.resize(BLOCK, 0);
+        assert_eq!(parse(&card).unwrap().kind_name, "Breath of Fire IV (PlayStation) save");
         d[SUM] ^= 1;
         assert!(!looks(&d));
     }

@@ -1,0 +1,57 @@
+name = "Bugs Bunny & Taz: Time Busters (PlayStation)"
+tab = "Levels"
+accent = [200, 120, 50]
+kind = "Bugs Bunny & Taz: Time Busters save"
+markers = ["/Info/Slots in use"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Carrots", "/Slot 1/Player/Carrots"],
+]
+
+[[tables]]
+title = "Slot 1: levels"
+path = "/Slot 1/Levels"
+name = []
+cols = [
+    ["Gears", "/Gears"],
+    ["Acme boxes", "/Acme boxes"],
+    ["Boss token", "/Boss token"],
+    ["Characters found", "/Characters found"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Carrots", "/Slot 2/Player/Carrots"],
+]
+
+[[tables]]
+title = "Slot 2: levels"
+path = "/Slot 2/Levels"
+name = []
+cols = [
+    ["Gears", "/Gears"],
+    ["Acme boxes", "/Acme boxes"],
+    ["Boss token", "/Boss token"],
+    ["Characters found", "/Characters found"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Carrots", "/Slot 3/Player/Carrots"],
+]
+
+[[tables]]
+title = "Slot 3: levels"
+path = "/Slot 3/Levels"
+name = []
+cols = [
+    ["Gears", "/Gears"],
+    ["Acme boxes", "/Acme boxes"],
+    ["Boss token", "/Boss token"],
+    ["Characters found", "/Characters found"],
+]

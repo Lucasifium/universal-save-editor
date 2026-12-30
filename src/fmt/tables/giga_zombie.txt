@@ -1,5 +1,6 @@
 !kind|Doraemon: The Revenge of Giga Zombie save
 !size|2000
+!cartridge
 !slots|600|2|300
 !any|90|94
 !not|90|u8

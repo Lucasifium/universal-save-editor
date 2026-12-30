@@ -1,0 +1,102 @@
+name = "Ace Combat 2 (PlayStation)"
+tab = "Hangar"
+accent = [70, 110, 160]
+kind = "Ace Combat 2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 1: aircraft"
+path = "/Slot 1/Aircraft"
+name = []
+cols = [["Owned", ""]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 2: aircraft"
+path = "/Slot 2/Aircraft"
+name = []
+cols = [["Owned", ""]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 3: aircraft"
+path = "/Slot 3/Aircraft"
+name = []
+cols = [["Owned", ""]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Money", "/Slot 4/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 4: aircraft"
+path = "/Slot 4/Aircraft"
+name = []
+cols = [["Owned", ""]]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Money", "/Slot 5/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 5: aircraft"
+path = "/Slot 5/Aircraft"
+name = []
+cols = [["Owned", ""]]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Money", "/Slot 6/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 6: aircraft"
+path = "/Slot 6/Aircraft"
+name = []
+cols = [["Owned", ""]]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Money", "/Slot 7/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 7: aircraft"
+path = "/Slot 7/Aircraft"
+name = []
+cols = [["Owned", ""]]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Money", "/Slot 8/Pilot/Money"],
+]
+
+[[tables]]
+title = "Slot 8: aircraft"
+path = "/Slot 8/Aircraft"
+name = []
+cols = [["Owned", ""]]

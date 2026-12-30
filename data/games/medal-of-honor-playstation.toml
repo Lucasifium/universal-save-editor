@@ -1,0 +1,23 @@
+name = "Medal of Honor (PlayStation)"
+tab = "Records"
+accent = [100, 100, 70]
+kind = "Medal of Honor save"
+markers = ["/Records/Shots fired", "/Unlocked/Medals"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records."
+tiles = [
+    ["Shots fired", "/Records/Shots fired"],
+    ["Enemies killed", "/Records/Enemies killed"],
+]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Medals", "/Unlocked/Medals"],
+    ["Secret codes", "/Unlocked/Secret codes"],
+]
+
+[[tables]]
+title = "Records"
+path = "/Records"
+name = []
+cols = [["Amount", ""]]

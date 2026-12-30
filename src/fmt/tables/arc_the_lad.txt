@@ -1,0 +1,113 @@
+!kind|Arc the Lad save
+!size|2000
+!is|4|82608271826281408273826782648140826b82608263
+!sum|u8|u8|100|a79|a79
+%Characters|538|60|Arc=0|Kukuru=1|Tosh=2|Poco=3|Gogen=4|Iga=5|Chongara=6|Keleck=7|Mofly=8|Fu-Jin=9|Rai-Jin=10|Odon=11|Hemo-Ji=12|Choko=13
+Level|0|u8|1..99
+Experience|8|u32|0..99999999
+HP|16|u16|0..999
+Max HP|14|u16|1..999
+MP|1a|u16|0..999
+Max MP|18|u16|0..999
+Attack|1c|u16|0..999
+Magic|1e|u16|0..999
+Defense|20|u16|0..999
+Agility|22|u16|0..999
+Range|2a|u16|0..9
+Jump|32|u8|0..9
+Throw|33|u8|0..9
+Catch|34|u8|0..9
+Counterattack|35|u8|0..9
+%
+Items>Neba Neba|110|u8|0..99
+Items>Power Jelly|111|u8|0..99
+Items>Power Apple|112|u8|0..99
+Items>Energy Fruit|113|u8|0..99
+Items>Paralysis Apple|114|u8|0..99
+Items>Stone|115|u8|0..99
+Items>Reco's Grass|116|u8|0..99
+Items>Herb|117|u8|0..99
+Items>Poison Berry|118|u8|0..99
+Items>Rue's Satchel|119|u8|0..99
+Items>Speed Satchel|11a|u8|0..99
+Items>Small Bomb|11b|u8|0..99
+Items>Big Bomb|11c|u8|0..99
+Items>Cure-All|11d|u8|0..99
+Items>Sacred Water|11e|u8|0..99
+Items>Revival Tonic|11f|u8|0..99
+Items>Attack Tonic|120|u8|0..99
+Items>Sleep Ball|121|u8|0..99
+Items>Atrophy Ball|122|u8|0..99
+Items>Power Nut|123|u8|0..99
+Items>Palo Nut|124|u8|0..99
+Items>Life Nut|125|u8|0..99
+Items>Magic Leaf|126|u8|0..99
+Items>Magic Sprig|127|u8|0..99
+Items>Blindness Grass|128|u8|0..99
+Items>Bitter Leaf|129|u8|0..99
+Items>Nettle|12a|u8|0..99
+Items>Hard Nettle|12b|u8|0..99
+Items>Summon Pot|12c|u8|0..99
+Artifacts>Fire Charm|130|u8|0..99
+Artifacts>Ice Charm|131|u8|0..99
+Artifacts>Anti Hemo-Ji|132|u8|0..99
+Artifacts>Healing Charm|133|u8|0..99
+Artifacts>Silk Belt|134|u8|0..99
+Artifacts>Magic Card|135|u8|0..99
+Artifacts>Insomnia Card|136|u8|0..99
+Artifacts>Power Gauntlet|137|u8|0..99
+Artifacts>Kaiser Glove|138|u8|0..99
+Artifacts>Phantom Gauntlet|139|u8|0..99
+Artifacts>Sunglasses|13a|u8|0..99
+Artifacts>Hit Scroll|13b|u8|0..99
+Artifacts>Throw Scroll|13c|u8|0..99
+Artifacts>Deity Fist|13d|u8|0..99
+Artifacts>Violet Necklace|13e|u8|0..99
+Artifacts>Necklace|13f|u8|0..99
+Artifacts>Prayer Beads|140|u8|0..99
+Artifacts>Senior Bandana|141|u8|0..99
+Artifacts>Whirlwind Bandana|142|u8|0..99
+Artifacts>Hyper Boots|143|u8|0..99
+Artifacts>Jump Boots|144|u8|0..99
+Artifacts>Counter Bracelet|145|u8|0..99
+Artifacts>Junk Bracelet|146|u8|0..99
+Artifacts>Skill Bracelet|147|u8|0..99
+Artifacts>Goddess Amulet|148|u8|0..99
+Artifacts>Power Wrist|149|u8|0..99
+Artifacts>Diel's Fang|14a|u8|0..99
+Artifacts>Monster's Fang|14b|u8|0..99
+Artifacts>Sea Breeze Harmony|14c|u8|0..99
+Artifacts>Shell|14d|u8|0..99
+Artifacts>Unicorn Horn|14e|u8|0..99
+Artifacts>Tragedy Glasses|14f|u8|0..99
+Artifacts>Mirror|150|u8|0..99
+Artifacts>Rune Ring|151|u8|0..99
+Artifacts>Phantom Ring|152|u8|0..99
+Artifacts>Magic Ring|153|u8|0..99
+Artifacts>Toy Ring|154|u8|0..99
+Artifacts>Antidote Ring|155|u8|0..99
+Artifacts>Phantom Shield|156|u8|0..99
+Artifacts>Warrior Charm|157|u8|0..99
+Artifacts>Elder's Charm|158|u8|0..99
+Artifacts>Great Cane|159|u8|0..99
+Artifacts>Hell Scope|15a|u8|0..99
+Artifacts>King's Image|15b|u8|0..99
+Artifacts>Hawk Statue|15c|u8|0..99
+Artifacts>Fiend Statue|15d|u8|0..99
+Artifacts>Short Sword|15e|u8|0..99
+Artifacts>Phantom Sword|15f|u8|0..99
+Artifacts>Raila's Hairpin|160|u8|0..99
+Artifacts>Confusion Amulet|161|u8|0..99
+Artifacts>Armor Stone|162|u8|0..99
+Artifacts>Romancing Stone 1|163|u8|0..99
+Artifacts>Romancing Stone 2|164|u8|0..99
+Artifacts>Romancing Stone 3|165|u8|0..99
+Artifacts>Romancing Stone 4|166|u8|0..99
+Artifacts>Sun Hat|167|u8|0..99
+Artifacts>Book of Flowers|168|u8|0..99
+Artifacts>Book of Cravis|169|u8|0..99
+Artifacts>Music Book|16a|u8|0..99
+Artifacts>Monolith Crest|16b|u8|0..99
+Artifacts>Yukari's Crest|16c|u8|0..99
+Artifacts>Flay's Crest|16d|u8|0..99
+Artifacts>Hero Crest|16e|u8|0..99
