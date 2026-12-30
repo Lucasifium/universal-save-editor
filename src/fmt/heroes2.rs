@@ -15,19 +15,19 @@ const MARK: [u8; 2] = [0xFF, 0x03];
 const VERSIONS: std::ops::RangeInclusive<u16> = 10_031..=10_036;
 const WORLD_MOST: usize = 64 << 20;
 /// Limits of fheroes2's own editor.
-const RESOURCES_MOST: i64 = 999_999;
+pub(super) const RESOURCES_MOST: i64 = 999_999;
 const ARMY_MOST: i64 = 500_000;
-const EXPERIENCE_MOST: i64 = 2_990_600;
-const SPELL_POINTS_MOST: i64 = 999;
-const SKILL_MOST: i64 = 99;
+pub(super) const EXPERIENCE_MOST: i64 = 2_990_600;
+pub(super) const SPELL_POINTS_MOST: i64 = 999;
+pub(super) const SKILL_MOST: i64 = 99;
 
-const COLORS: [(&str, u8); 6] = [("Blue", 1), ("Green", 2), ("Red", 4), ("Yellow", 8), ("Orange", 16), ("Purple", 32)];
-const RESOURCES: [&str; 7] = ["Wood", "Mercury", "Ore", "Sulfur", "Crystal", "Gems", "Gold"];
-const SKILLS: [&str; 14] = [
+pub(super) const COLORS: [(&str, u8); 6] = [("Blue", 1), ("Green", 2), ("Red", 4), ("Yellow", 8), ("Orange", 16), ("Purple", 32)];
+pub(super) const RESOURCES: [&str; 7] = ["Wood", "Mercury", "Ore", "Sulfur", "Crystal", "Gems", "Gold"];
+pub(super) const SKILLS: [&str; 14] = [
     "Pathfinding", "Archery", "Logistics", "Scouting", "Diplomacy", "Navigation", "Leadership", "Wisdom", "Mysticism", "Luck", "Ballistics",
     "Eagle Eye", "Necromancy", "Estates",
 ];
-const LEVELS: [(&str, u64); 3] = [("Basic", 1), ("Advanced", 2), ("Expert", 3)];
+pub(super) const LEVELS: [(&str, u64); 3] = [("Basic", 1), ("Advanced", 2), ("Expert", 3)];
 /// The building that brings a castle its weakest creatures; the other five follow, a bit each.
 const FIRST_DWELLING: u32 = 0x0010_0000;
 

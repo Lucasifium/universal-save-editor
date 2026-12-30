@@ -536,6 +536,7 @@ pub mod oblivion;
 pub mod oblivion_remastered;
 pub mod diablo;
 pub mod heroes2;
+mod heroes2_original;
 pub mod heroes3;
 pub mod pharaoh;
 pub mod zelda_nes;
@@ -678,6 +679,14 @@ pub mod okami;
 pub mod brc;
 pub mod grinch2;
 pub mod grindea;
+pub mod grindstone;
+mod arcania;
+mod caveblazers;
+mod crashday;
+mod diner_dash;
+mod kknd;
+mod railroad_tycoon2;
+mod treasure_planet;
 pub mod legend_of_legaia;
 pub mod legend_of_dragoon;
 pub mod gow_ps2;
@@ -1189,6 +1198,11 @@ pub mod tov;
 pub mod tov_items;
 pub mod jedi;
 pub mod sr3;
+pub mod code_vein;
+pub mod cthulhu_2018;
+pub mod danganronpa;
+pub mod serious_sam2;
+pub mod sandustry;
 pub mod sr4;
 pub mod wd2;
 pub mod tos;
@@ -1237,6 +1251,7 @@ pub mod supertux;
 pub mod dungeon_keeper;
 pub mod dungeons2;
 pub mod valheim;
+mod war_for_the_overworld;
 pub mod wasteland3;
 pub mod wasteland3_add;
 pub mod xml;
@@ -1414,7 +1429,7 @@ const PLAIN_PC: &[Format] = &[
 ];
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 34] = [
+const CLASSICS: [Format; 42] = [
     (albion::looks, albion::parse),
     (anno1602::looks, anno1602::parse),
     (arena::looks, arena::parse),
@@ -1429,6 +1444,14 @@ const CLASSICS: [Format; 34] = [
     (evil_genius::looks, evil_genius::parse),
     (eye_of_the_beholder::looks, eye_of_the_beholder::parse),
     (heroes2::looks, heroes2::parse),
+    (heroes2_original::looks, heroes2_original::parse),
+    (arcania::looks, arcania::parse),
+    (crashday::looks, crashday::parse),
+    (diner_dash::looks, diner_dash::parse),
+    (kknd::looks, kknd::parse),
+    (railroad_tycoon2::looks, railroad_tycoon2::parse),
+    (treasure_planet::looks, treasure_planet::parse),
+    (war_for_the_overworld::looks, war_for_the_overworld::parse),
     (imperialism2::looks, imperialism2::parse),
     (master_of_magic::looks, master_of_magic::parse),
     (master_of_orion::looks, master_of_orion::parse),
@@ -3670,6 +3693,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if serious_sam2::looks(d) {
+        if let Ok(t) = serious_sam2::parse(d) {
+            return Some(t);
+        }
+    }
+    if danganronpa::looks(d) {
+        if let Ok(t) = danganronpa::parse(d) {
+            return Some(t);
+        }
+    }
+    if danganronpa::looks_v3(d) {
+        if let Ok(t) = danganronpa::parse_v3(d) {
+            return Some(t);
+        }
+    }
+    if cthulhu_2018::looks(d) {
+        if let Ok(t) = cthulhu_2018::parse(d) {
+            return Some(t);
+        }
+    }
+    if code_vein::looks(d) {
+        if let Ok(t) = code_vein::parse(d) {
+            return Some(t);
+        }
+    }
+    if sr4::is_gat(d) {
+        if let Ok(t) = sr4::parse_gat(d) {
+            return Some(t);
+        }
+    }
     if sr4::looks(d) {
         if let Ok(t) = sr4::parse(d) {
             return Some(t);
@@ -4226,6 +4279,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     }
     if lua::looks_dst_session(t) {
         if let Ok(doc) = lua::parse_dst_session(text) {
+            return Some(doc);
+        }
+    }
+    if lua::looks_objects(text) {
+        if let Ok(doc) = lua::parse_objects(text) {
             return Some(doc);
         }
     }

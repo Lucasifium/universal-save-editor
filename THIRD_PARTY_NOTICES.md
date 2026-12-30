@@ -13,6 +13,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [YokaiWatch1-Archipelago (names of Yo-kai and items in Yo-kai Watch)](https://github.com/AntOne147C/YokaiWatch1-Archipelago) | AntOne147C | MIT |
 | [yo-docs (names of Yo-kai and items in Yo-kai Watch 2)](https://github.com/YKW-Modding/yo-docs) | YKW-Modding | MIT |
 | [SMT_IV_Save_Editor (Shin Megami Tensei IV save layout and the names of skills and demons)](https://github.com/waynelimt/SMT_IV_Save_Editor) | waynelimt | MIT |
+| [dr1-save-bridge (Danganronpa: Trigger Happy Havoc save layout and checksums)](https://github.com/muxira/dr1-psp2pc) | muxira | MIT |
+| [DR1 Coin Editor (where Danganronpa: Trigger Happy Havoc keeps Monocoins)](https://github.com/Dan-Banfield/DR1-Coin-Editor) | Dan Banfield | MIT |
+| [V3SaveManager (Danganronpa V3: Killing Harmony save layout and the experience of each level)](https://github.com/IndacoSub/V3SaveManager) | IndacoSub | ISC |
 | [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
 | [OriginEdit (where Okami HD keeps each slot's money, praise, items and treasures, and its checksum)](https://github.com/Shintensu/OriginEdit) | Shintensu | MIT |
 | [Wortoles (Wartales save layout and item names)](https://github.com/geofmigliacci/wortoles) | Geoffrey Migliacci | MIT |
@@ -31,6 +34,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [PKHeX (Pokémon Generation IV–IX, Colosseum, XD, Stadium and Stadium 2 save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [RanseiLink (Pokémon Conquest species and warrior order, and how link experience makes a link)](https://github.com/Deijin27/RanseiLink) | Deijin27 and contributors | GPL-3.0 |
 | [RhythmHeavenAdvance (Rhythm Tengoku save layout, checksum and names of games)](https://github.com/ShaffySwitcher/RhythmHeavenAdvance) | ShaffySwitcher and contributors | GPL-3.0 |
+| [BT3-Decompiled (Dragon Ball Z: Budokai Tenkaichi 3 save layout, checksum and most zeni)](https://github.com/z3xox/BT3-Decompiled) | z3xox and contributors | CC0-1.0 |
 | [Mario Party 4 and 5 decompilations (save layouts, limits and checksums)](https://github.com/mariopartyrd) | mariopartyrd contributors | CC0-1.0 |
 | [ACNL Editor (Animal Crossing: New Leaf save layout, item and villager names)](https://github.com/marcrobledo/acnl-editor) | Marc Robledo | MIT |
 | [NLTK (Animal Crossing: New Leaf Welcome amiibo offsets and checksums)](https://github.com/Slattz/NLTK) | Slattz, Cuyler | MIT |

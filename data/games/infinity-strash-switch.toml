@@ -1,0 +1,23 @@
+name = "Infinity Strash: Dragon Quest The Adventure of Dai (Switch)"
+tab = "Party"
+accent = [70, 120, 210]
+kind = "Unreal Engine save (StrashSaveGame)"
+markers = ["/SaveDataUint8/Items/=?ID=5150911266153995911/Num", "/SaveDataUint8/CharacterPersonals"]
+subtitle = "GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience."
+tiles = [
+    ["Gold", "/SaveDataUint8/Items/=?ID=5150911266153995911/Num"],
+    ["Amber", "/SaveDataUint8/Items/=?ID=9172270907532159292/Num"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/SaveDataUint8/Items/=?ID=5150911266153995911/Num"],
+    ["Amber", "/SaveDataUint8/Items/=?ID=9172270907532159292/Num"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/SaveDataUint8/CharacterPersonals"
+names = [["#", "Character {0}"]]
+cols = [["Experience", "/ExperiencePoint"]]

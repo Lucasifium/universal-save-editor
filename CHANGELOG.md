@@ -33,6 +33,35 @@
 - New game: Mega Man X4 (character, max health, armor and tanks).
 - New game: The Saboteur (contraband).
 - New game: Star Ocean: The Last Hope - 4K & Full HD Remaster (money, difficulty, every character's level, experience, stats and skill levels).
+- Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
+- Terraria: characters saved by version 1.3.0 open on the game screen too.
+- Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.
+- New game: Painkiller (2025) (gold and Ancient Souls).
+- New game: Saints Row: Gat Out of Hell (cash).
+- New game: Sandustry (gold, fluxite, artifacts, energy, tickets and creatures).
+- New game: Beltion: Beyond Ritual (gold, experience, health and stamina).
+- New game: Golden Trails: The New Western Rush (score, stars and hints).
+- New game: Code Vein (Haze, level and items).
+- New game: Infinity Strash: Dragon Quest The Adventure of Dai (Switch) (gold, amber and experience).
+- New game: Serious Sam 2 (health, armor, lives and score).
+- New game: Call of Cthulhu (2018) (the seven skills).
+- New game: REPLACED (healing charges, overdrive, cats and arcade records).
+- New game: One Piece: Burning Blood (Beli).
+- New game: Danganronpa V3: Killing Harmony (Monocoins, casino coins and level).
+- New game: Danganronpa: Trigger Happy Havoc (the Monocoins of each slot).
+- New game: Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) (zeni, characters and stages).
+- New game: War for the Overworld (mana, sins and creatures).
+- New game: Grindstone (Switch) (gems, gold and crafting materials).
+- New game: ArcaniA: Gothic 4 (experience and the size of every stack you carry; Fall of Setarrif saves open too).
+- New game: Caveblazers (Switch) (progress, and the arena's tokens, level and packs).
+- New game: Rescue Team 4 (score, and the stars, best score and best time of every level).
+- New game: Salvation Prophecy (money, rank, skill points and health).
+- New game: Cooking Academy 2: World Cuisine (score, and the score and grade of every recipe).
+- New game: Crashday (cash and respect points).
+- New game: KKnD: Krush Kill 'n' Destroy (the oil credits of both sides).
+- New game: Treasure Planet: Battle at Procyon (the campaign's victory points).
+- New game: Railroad Tycoon II (the cash of every railroad company, in all editions).
+- New game: Diner Dash (open shifts and stars of every restaurant).
 - New game: The Grinch: Christmas Adventures (the puzzles you have solved in the main and the mirrored game).
 - New game: Vangers (beebs, luck and dominance).
 - New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
@@ -150,6 +179,7 @@
 - New game: Beyond Good & Evil (GameCube) (units).
 - New game: The Incredibles: Rise of the Underminer (GameCube) (the experience, super moves and upgrades of both heroes).
 - New game: The SpongeBob SquarePants Movie (GameCube) (Manliness points and SpongeBob's and Patrick's upgrades).
+- Fixed: Grand Theft Auto 2 showed lives as the multiplier and the multiplier as lives.
 - Resident Evil 2, Resident Evil 3: Nemesis, The Simpsons: Hit & Run and SpongeBob SquarePants: Battle for Bikini Bottom also open GameCube saves (.gci).
 - New game: P.N.03 (GameCube) (points, continues, and suits).
 - New game: Naruto: Clash of Ninja 2 (GameCube) (money).

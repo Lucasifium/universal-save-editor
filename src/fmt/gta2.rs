@@ -1,7 +1,8 @@
 //! Grand Theft Auto 2 saves (`plyslot<n>.svg` in the player folder): the names of the level's three
 //! files in 24 bytes and a line feed each, then the player at fixed places. No checksum.
 //!
-//! The places are the ones listed for the game's saves in the GTA2 community's notes.
+//! The places are the ones listed for the game's saves in the GTA2 community's notes, with lives and
+//! multiplier told apart by the public decompilation of the game.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
@@ -45,9 +46,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Cash"], 0x64, Kind::I32, 0, MOST_CASH);
-    b.ranged(&["Player", "Lives"], 0x68, Kind::U8, 1, 99);
+    b.ranged(&["Player", "Lives"], 0xD4, Kind::U8, 1, 99);
     b.ranged(&["Player", "Health"], 0x6C, Kind::U8, 1, 100);
-    b.ranged(&["Player", tx("Multiplier")], 0xD4, Kind::U8, 1, 99);
+    b.ranged(&["Player", tx("Multiplier")], 0x68, Kind::U8, 1, 99);
     for (i, weapon) in AMMO.into_iter().enumerate() {
         b.ranged(&["Ammo", weapon], 0xBA + i, Kind::U8, 0, 99);
     }
@@ -79,7 +80,7 @@ mod tests {
         let raw = sample();
         let mut doc = crate::fmt::parse_binary(&raw).unwrap();
         assert_eq!(doc.kind_name, KIND);
-        assert_eq!(doc.view["Player"], json!({"Cash": 1_655_884, "Lives": 5, "Health": 100, "Multiplier": 7}));
+        assert_eq!(doc.view["Player"], json!({"Cash": 1_655_884, "Lives": 7, "Health": 100, "Multiplier": 5}));
         assert_eq!((&doc.view["Ammo"]["Pistol"], &doc.view["Ammo"]["Molotov cocktails"]), (&json!(99), &json!(12)));
         assert_eq!(doc.to_bytes().unwrap(), raw);
         doc.set("/Ammo/Shotgun", json!(99)).unwrap();

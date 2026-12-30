@@ -1,0 +1,24 @@
+name = "REPLACED"
+tab = "Progress"
+accent = [200, 80, 90]
+kind = "Odin Serializer data"
+markers = ["/Local/LocalVariables/items/fc5d9ed591b50d4485bd064956871336/items/=?$k~10=SadCatStudios.Character.CharacterHealingAbilityController, Assembly-CSharp/$v/HealingReady"]
+subtitle = "A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first."
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Healing charges", "/Local/LocalVariables/items/fc5d9ed591b50d4485bd064956871336/items/=?$k~10=SadCatStudios.Character.CharacterHealingAbilityController, Assembly-CSharp/$v/HealingReady"],
+    ["Overdrive", "/Local/LocalVariables/items/fc5d9ed591b50d4485bd064956871336/items/=?$k~10=SadCatStudios.Character.CharacterOverdriveController, Assembly-CSharp/$v/0"],
+]
+
+[[sections]]
+title = "Stations"
+rows = [
+    ["Cat found, station 1", "/Local/LocalVariables/items/eef7d7e5caf5f44e9f2a7c7cc3a9b3d2/items/=?$k~10=SadCatStudios.Quests.InventoryManager, Assembly-CSharp/$v/ArticyVariables/items/Quests.station1_sad_cat_found/0"],
+    ["Cat found, station 2", "/Local/LocalVariables/items/eef7d7e5caf5f44e9f2a7c7cc3a9b3d2/items/=?$k~10=SadCatStudios.Quests.InventoryManager, Assembly-CSharp/$v/ArticyVariables/items/Quests.station2_sad_cat_found/0"],
+    ["Cat found, station 3", "/Local/LocalVariables/items/eef7d7e5caf5f44e9f2a7c7cc3a9b3d2/items/=?$k~10=SadCatStudios.Quests.InventoryManager, Assembly-CSharp/$v/ArticyVariables/items/Quests.station3_sad_cat_found/0"],
+    ["Arcade record beaten, station 1", "/Local/LocalVariables/items/eef7d7e5caf5f44e9f2a7c7cc3a9b3d2/items/=?$k~10=SadCatStudios.Quests.InventoryManager, Assembly-CSharp/$v/ArticyVariables/items/Quests.station1_highscore_arcade1_beaten/0"],
+    ["Arcade record beaten, station 2", "/Local/LocalVariables/items/eef7d7e5caf5f44e9f2a7c7cc3a9b3d2/items/=?$k~10=SadCatStudios.Quests.InventoryManager, Assembly-CSharp/$v/ArticyVariables/items/Quests.station2_highscore_arcade2_beaten/0"],
+    ["Arcade record beaten, station 3", "/Local/LocalVariables/items/eef7d7e5caf5f44e9f2a7c7cc3a9b3d2/items/=?$k~10=SadCatStudios.Quests.InventoryManager, Assembly-CSharp/$v/ArticyVariables/items/Quests.station3_highscore_arcade3_beaten/0"],
+]
