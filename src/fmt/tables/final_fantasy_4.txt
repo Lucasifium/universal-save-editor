@@ -1,0 +1,21 @@
+!kind|Final Fantasy IV (SNES) save
+!size|2000
+!slots|800|4
+!is|7fe|e41b
+!carrysum|0|7fa|7fc
+@who|1=Cecil|2=Kain|3=Rydia|4=Tellah|5=Edward|6=Rosa|7=Yang|8=Palom|9=Porom|10=Tellah|11=Cecil|12=Tellah|13=Yang|14=Cid|15=Kain|16=Rosa|17=Rydia|18=Edge|19=FuSoYa|20=Kain|21=Golbez|22=Anna|65=Cecil|66=Kain|67=Rydia|68=Tellah|69=Edward|70=Rosa|71=Yang|72=Palom|73=Porom|74=Tellah|75=Cecil|76=Tellah|77=Yang|78=Cid|79=Kain|80=Rosa|81=Rydia|82=Edge|83=FuSoYa|84=Kain|85=Golbez|86=Anna|129=Cecil|130=Kain|131=Rydia|132=Tellah|133=Edward|134=Rosa|135=Yang|136=Palom|137=Porom|138=Tellah|139=Cecil|140=Tellah|141=Yang|142=Cid|143=Kain|144=Rosa|145=Rydia|146=Edge|147=FuSoYa|148=Kain|149=Golbez|150=Anna|193=Cecil|194=Kain|195=Rydia|196=Tellah|197=Edward|198=Rosa|199=Yang|200=Palom|201=Porom|202=Tellah|203=Cecil|204=Tellah|205=Yang|206=Cid|207=Kain|208=Rosa|209=Rydia|210=Edge|211=FuSoYa|212=Kain|213=Golbez|214=Anna
+Gil|6a0|u24|0..9999999
+%Characters|0|40|@who:0:u8|Member 1=0|Member 2=1|Member 3=2|Member 4=3|Member 5=4
+?0|u8|255
+Level|2|u8|-
+Experience|37|u24|0..9999999
+HP|7|u16|0..9999
+Max HP|9|u16|1..9999
+MP|b|u16|0..999
+Max MP|d|u16|0..999
+Strength|f|u8|1..99
+Agility|10|u8|1..99
+Vitality|11|u8|1..99
+Wisdom|12|u8|1..99
+Will|13|u8|1..99
+%

@@ -1,0 +1,43 @@
+name = "Zone of the Enders: The Fist of Mars (GBA, emulator saves)"
+tab = "Save"
+accent = [190, 80, 50]
+kind = "Zone of the Enders: The Fist of Mars save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/Money"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/Money"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/Money"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Money", "/Slot 4/Money"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Money", "/Slot 5/Money"],
+]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Money", "/Slot 6/Money"],
+]
+

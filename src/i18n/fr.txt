@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = L'inventaire n'a que {0} emplacements libres.
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = Marque de communication
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = Pas rencontré
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = Effacer la pression de chasse
@@ -79060,8 +79056,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Course rapide
 
-Game screen: the lives of each slot
-= Écran de jeu : vies de chaque emplacement
+Game screen: the lives, crystals and gems of each slot
+= Écran de jeu : les vies, les cristaux et les gemmes de chaque emplacement
 
 Game screen: the notebooks, old books, photos and maps found
 = Écran de jeu : carnets, vieux livres, photos et cartes trouvés
@@ -82761,6 +82757,231 @@ Race track {0}
 Storage chest
 = Coffre
 
+Gold triangles
+= Triangles dorés
+
+Jade
+= Jade
+
+Scales
+= Écailles
+
+Monster
+= Monstre
+
+Top records
+= Meilleurs scores
+
+Mario unlocked
+= Mario débloqué
+
+Luigi unlocked
+= Luigi débloqué
+
+Wario unlocked
+= Wario débloqué
+
+Star 7
+= Étoile 7
+
+Slot 1: courses
+= Emplacement 1 : niveaux
+
+Slot 2: courses
+= Emplacement 2 : niveaux
+
+Slot 3: courses
+= Emplacement 3 : niveaux
+
+Slot 1: cannons
+= Emplacement 1 : canons
+
+Slot 2: cannons
+= Emplacement 2 : canons
+
+Slot 3: cannons
+= Emplacement 3 : canons
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= Catcheurs créés sur un Controller Pak (.mpk ou .n64 de DexDrive), ou dans le fichier combiné d'un émulateur (.srm).
+
+A PlayStation save, on a memory card or as a single file.
+= Une sauvegarde PlayStation, sur une carte mémoire ou en fichier seul.
+
+Starchips
+= Jetons étoile
+
+Free Duel
+= Duel libre
+
+Game screen: lives, gold triangles and the state of every level
+= Écran de jeu : vies, triangles dorés et l'état de chaque niveau
+
+Game screen: Jade, fruit, scales and the items you have found
+= Écran de jeu : jade, fruits, écailles et les objets trouvés
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= Écran de jeu : Lufia, niveau, PV, SP et les objets portés et stockés
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= Écran de jeu : PV, force, défense, gemmes sombres et joyaux rouges de chaque emplacement
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= Écran de jeu : mon, et l'expérience, les PV, EP et caractéristiques de chaque personnage
+
+Game screen: HP and stats of every hero in each save slot
+= Écran de jeu : PV et caractéristiques de chaque héros dans chaque emplacement
+
+Game screen: gold, your monster's stats and wins, and every item
+= Écran de jeu : or, caractéristiques et victoires de votre monstre, et tous les objets
+
+Game screen: gold and your monster's stats and fame
+= Écran de jeu : or, caractéristiques et renommée de votre monstre
+
+Game screen: Ryo, and the health and chakra of your ninja
+= Écran de jeu : ryo, et la santé et le chakra de vos ninjas
+
+Game screen: the unlocked endings and the top record of every stage
+= Écran de jeu : les fins débloquées et le meilleur score de chaque mission
+
+Game screen: HP and MP of every character
+= Écran de jeu : PV et PM de chaque personnage
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= Écran de jeu : pour chacun des trois fichiers, les personnages, les étoiles et le record de pièces de chaque niveau, et les canons ouverts
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= Écran de jeu : les noms et noms de ring des catcheurs créés sur un Controller Pak, pour chacune de leurs quatre tenues
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= Écran de jeu : jetons étoile, le deck, toutes les cartes du coffre, et les victoires et défaites en duel libre
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= Lufia
+
+Mon
+= Mon
+
+Max PW
+= PW max.
+
+Max CN
+= CN max.
+
+Max IQ
+= IQ max.
+
+Status points
+= Points de statut
+
+Stat 1
+= Caractéristique 1
+
+Stat 2
+= Caractéristique 2
+
+Stat 3
+= Caractéristique 3
+
+Stat 4
+= Caractéristique 4
+
+Stat 5
+= Caractéristique 5
+
+Stat 6
+= Caractéristique 6
+
+Red jewels
+= Joyaux rouges
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Écran de jeu : argent, et les PV, PM et caractéristiques de chaque héros dans chaque emplacement
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 ou .srm (le Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Écran de jeu : guildes et herbes, avec la quantité de chaque objet
+
+Game screen: heart containers and lives in each save slot
+= Écran de jeu : réceptacles de cœur et vies de chaque emplacement
+
+Guilders (tens)
+= Guildes (dizaines)
+
+Spheres
+= Sphères
+
+Nuts
+= Noix
+
+A Master System save from an emulator.
+= Une sauvegarde Master System d'un émulateur.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Écran de jeu : argent, objets, et les caractéristiques et la renommée des monstres du ranch et du congélateur
+
+Breeder
+= Éleveur
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Écran de jeu : les gemmes et les orbes de chaque niveau, les niveaux ouverts et les mouvements appris de chaque emplacement
+
+Slot 1: gems
+= Emplacement 1 : gemmes
+
+Slot 1: orbs
+= Emplacement 1 : orbes
+
+Slot 1: open levels
+= Emplacement 1 : niveaux ouverts
+
+Slot 2: gems
+= Emplacement 2 : gemmes
+
+Slot 2: orbs
+= Emplacement 2 : orbes
+
+Slot 2: open levels
+= Emplacement 2 : niveaux ouverts
+
+Slot 3: gems
+= Emplacement 3 : gemmes
+
+Slot 3: orbs
+= Emplacement 3 : orbes
+
+Slot 3: open levels
+= Emplacement 3 : niveaux ouverts
+
+All orbs
+= Tous les orbes
+
+Headbash
+= Coup de tête
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Écran de jeu : les gemmes et les œufs de dragon de chaque niveau et les niveaux ouverts de chaque emplacement
+
+Slot 1: eggs
+= Emplacement 1 : œufs
+
+Slot 2: eggs
+= Emplacement 2 : œufs
+
+Slot 3: eggs
+= Emplacement 3 : œufs
+
+All eggs
+= Tous les œufs
+
 kind
 = type
 
@@ -82796,6 +83017,51 @@ Sled
 
 Mirror
 = Miroir
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= Écran de jeu : l'EXP, les BP et les niveaux d'énergie parasite d'Aya, et les munitions qu'elle porte
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= Écran de jeu : les gils, et l'expérience, les HP, les MP et les attributs de chaque membre de l'équipe
+
+Known as Final Fantasy II in North America.
+= Connu sous le nom de Final Fantasy II en Amérique du Nord.
+
+Game screen: the experience of each character, with their level, HP and MP
+= Écran de jeu : l'expérience de chaque personnage, avec son niveau, ses PV et ses PM
+
+Game screen: DP, and the stats and goods of each party member
+= Écran de jeu : les DP, ainsi que les stats et les objets de chaque membre de l'équipe
+
+Lucas
+= Lucas
+
+Duster
+= Duster
+
+Kumatora
+= Kumatora
+
+Boney
+= Boney
+
+Salsa
+= Salsa
+
+DP on hand
+= DP en poche
+
+DP in the bank
+= DP en banque
+
+Slot 1: goods
+= Emplacement 1 : objets
+
+Slot 2: goods
+= Emplacement 2 : objets
+
+Game screen: coins and points
+= Écran de jeu : pièces et points
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Cette sauvegarde contient une somme de contrôle du jeu que l'éditeur ne peut pas recalculer : elle est donc en lecture seule.
@@ -83132,6 +83398,159 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <niveau>_<date> (sans extension ; le fichier .meta à côté contient son nom)
+
+Pineapple
+= Ananas
+
+Rising Sun
+= Soleil levant
+
+Flash
+= Flash
+
+Scan
+= Scan
+
+Soll
+= Soll
+
+Soll in the bank
+= Soll à la banque
+
+Game screen: life, grenades and items
+= Écran de jeu : vie, grenades et objets
+
+Game screen: Soll, stats and experience
+= Écran de jeu : Soll, caractéristiques et expérience
+
+Game screen: stats, status points and skill points
+= Écran de jeu : caractéristiques, points de statut et points de compétence
+
+Money in the bank
+= Argent à la banque
+
+Solar station
+= Station solaire
+
+Neku
+= Neku
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= Écran de jeu : argent à la banque, station solaire et expérience
+
+Game screen: yen, drop rate and each character's bonuses
+= Écran de jeu : yens, taux de butin et bonus de chaque personnage
+
+Game screen: gold in both save slots
+= Écran de jeu : or dans les deux emplacements de sauvegarde
+
+Duelist level
+= Niveau de duelliste
+
+Deck capacity
+= Capacité du deck
+
+Game screen: duel points
+= Écran de jeu : points de duel
+
+Game screen: gil and every character's level, experience, HP and MP
+= Écran de jeu : gils, niveau, expérience, PV et PM de chaque personnage
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= Écran de jeu : gils, niveau, expérience, PV et PM de l'équipe, et objets du sac
+
+Battle save
+= Sauvegarde en combat
+
+Slot 1: units
+= Emplacement 1 : unités
+
+Slot 2: units
+= Emplacement 2 : unités
+
+Slot 3: units
+= Emplacement 3 : unités
+
+Game screen: money and units
+= Écran de jeu : argent et unités
+
+Leaves
+= Feuilles
+
+Petals
+= Pétales
+
+Dolls
+= Poupées
+
+Devil Horns
+= Cornes de diable
+
+Game screen: money, HP, MP, attack, defense and items
+= Écran de jeu : argent, PV, PM, attaque, défense et objets
+
+Game screen: money, HP, SP, attack, defense and items
+= Écran de jeu : argent, PV, SP, attaque, défense et objets
+
+Guardian beast experience
+= Expérience de la bête gardienne
+
+Game screen: money, HP and fishing points
+= Écran de jeu : argent, PV et points de pêche
+
+Game screen: money, and the HP and experience of every character
+= Écran de jeu : argent, PV et expérience de chaque personnage
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= Écran de jeu : âmes, et les objets et flèches de Samanosuke dans chaque emplacement
+
+Soul points
+= Points d'âme
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= Écran de jeu : le niveau, la force et les points d'âme de chaque personnage, armes et objets
+
+All characters
+= Tous les personnages
+
+All boards
+= Toutes les planches
+
+All outfits
+= Toutes les tenues
+
+All tricks
+= Toutes les figures
+
+Game screen: the money of every rider
+= Écran de jeu : l'argent de chaque rider
+
+Game screen: characters, and the boards and outfits of every rider
+= Écran de jeu : personnages, et les planches et tenues de chaque rider
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= Écran de jeu : personnages, et les figures, planches et tenues de chaque rider
+
+Gems collected
+= Gemmes récoltées
+
+Game screen: lives, and the gems and dragonflies of every level
+= Écran de jeu : vies, et les gemmes et libellules de chaque niveau
+
+Danger Room credits
+= Crédits de la Salle des dangers
+
+Game screen: the stats and points of every hero, Danger Room credits
+= Écran de jeu : les caractéristiques et les points de chaque héros, crédits de la Salle des dangers
+
+Game screen: the experience of both characters, with their names and levels
+= Écran de jeu : l'expérience des deux personnages, avec leur nom et leur niveau
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= Écran de jeu : les pièces, ainsi que les PV, BP et statistiques des deux frères dans chaque emplacement
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save dans Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 et les dossiers voisins, un dossier par emplacement de sauvegarde. Votre instinct, les fournitures qu'utilisent vos gadgets et la difficulté au dernier point de contrôle. Le fichier index.save à côté reste tel quel. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.

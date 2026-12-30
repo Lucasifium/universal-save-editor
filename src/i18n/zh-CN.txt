@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = 物品栏只有 {0} 个空位。
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = 交流印记
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = 未遇见
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = 清除狩猎压力
@@ -79059,8 +79055,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = 快速比赛
 
-Game screen: the lives of each slot
-= 游戏界面：每个存档位的命数
+Game screen: the lives, crystals and gems of each slot
+= 游戏界面：每个存档位的生命数、水晶和宝石
 
 Game screen: the notebooks, old books, photos and maps found
 = 游戏界面：已找到的笔记、古书、照片和地图
@@ -82760,6 +82756,231 @@ Race track {0}
 Storage chest
 = 储物箱
 
+Gold triangles
+= 金三角
+
+Jade
+= 翡翠
+
+Scales
+= 鳞片
+
+Monster
+= 怪兽
+
+Top records
+= 最高纪录
+
+Mario unlocked
+= 已解锁马力欧
+
+Luigi unlocked
+= 已解锁路易吉
+
+Wario unlocked
+= 已解锁瓦力欧
+
+Star 7
+= 星星 7
+
+Slot 1: courses
+= 存档位 1: 关卡
+
+Slot 2: courses
+= 存档位 2: 关卡
+
+Slot 3: courses
+= 存档位 3: 关卡
+
+Slot 1: cannons
+= 存档位 1: 大炮
+
+Slot 2: cannons
+= 存档位 2: 大炮
+
+Slot 3: cannons
+= 存档位 3: 大炮
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= 控制器记忆卡（.mpk 或 DexDrive 的 .n64）或模拟器合并文件（.srm）中的自创摔跤手。
+
+A PlayStation save, on a memory card or as a single file.
+= PlayStation 存档，可以是记忆卡或单独文件。
+
+Starchips
+= 星片
+
+Free Duel
+= 自由决斗
+
+Game screen: lives, gold triangles and the state of every level
+= 游戏界面：生命、金三角和每个关卡的状态
+
+Game screen: Jade, fruit, scales and the items you have found
+= 游戏界面：翡翠、果实、鳞片和已找到的物品
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= 游戏界面：卢菲亚、等级、HP、SP，以及携带和存放的物品
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= 游戏界面：每个存档位的 HP、力量、防御、黑暗宝石和红宝石
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= 游戏界面：文，以及每个角色的经验、HP、EP 和属性
+
+Game screen: HP and stats of every hero in each save slot
+= 游戏界面：每个存档位中每位主角的 HP 和属性
+
+Game screen: gold, your monster's stats and wins, and every item
+= 游戏界面：金币、怪兽的属性和胜场，以及所有物品
+
+Game screen: gold and your monster's stats and fame
+= 游戏界面：金币，以及怪兽的属性和名声
+
+Game screen: Ryo, and the health and chakra of your ninja
+= 游戏界面：两，以及忍者的生命和查克拉
+
+Game screen: the unlocked endings and the top record of every stage
+= 游戏界面：已解锁的结局和每个关卡的最高纪录
+
+Game screen: HP and MP of every character
+= 游戏界面：每个角色的 HP 和 MP
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= 游戏界面：三个档案各自的角色、每个关卡的星星和金币纪录，以及已开启的大炮
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= 游戏界面：控制器记忆卡中自创摔跤手四套服装各自的名字和擂台名
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= 游戏界面：星片、牌组、箱中的所有卡片，以及自由决斗的胜负
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= 卢菲亚
+
+Mon
+= 文
+
+Max PW
+= 最大PW
+
+Max CN
+= 最大CN
+
+Max IQ
+= 最大IQ
+
+Status points
+= 属性点
+
+Stat 1
+= 属性 1
+
+Stat 2
+= 属性 2
+
+Stat 3
+= 属性 3
+
+Stat 4
+= 属性 4
+
+Stat 5
+= 属性 5
+
+Stat 6
+= 属性 6
+
+Red jewels
+= 红宝石
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= 游戏界面：每个存档位的银币，以及每位主角的 HP、MP 和属性
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk、.n64 或 .srm（控制器记忆卡）
+
+Game screen: guilders and herbs, with the number of each item
+= 游戏界面：金币和药草，以及每种物品的数量
+
+Game screen: heart containers and lives in each save slot
+= 游戏界面：每个存档位的心之容器和生命数
+
+Guilders (tens)
+= 金币（以十为单位）
+
+Spheres
+= 宝珠
+
+Nuts
+= 坚果
+
+A Master System save from an emulator.
+= 来自模拟器的 Master System 存档。
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= 游戏界面：金钱、物品，以及牧场和冷冻库中怪兽的属性与名声
+
+Breeder
+= 培育师
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= 游戏界面：每个存档位中各关卡的宝石和魔球、已开放的关卡以及学会的动作
+
+Slot 1: gems
+= 存档位 1: 宝石
+
+Slot 1: orbs
+= 存档位 1: 魔球
+
+Slot 1: open levels
+= 存档位 1: 已开放关卡
+
+Slot 2: gems
+= 存档位 2: 宝石
+
+Slot 2: orbs
+= 存档位 2: 魔球
+
+Slot 2: open levels
+= 存档位 2: 已开放关卡
+
+Slot 3: gems
+= 存档位 3: 宝石
+
+Slot 3: orbs
+= 存档位 3: 魔球
+
+Slot 3: open levels
+= 存档位 3: 已开放关卡
+
+All orbs
+= 全部魔球
+
+Headbash
+= 头槌
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= 游戏界面：每个存档位中各关卡的宝石和龙蛋，以及已开放的关卡
+
+Slot 1: eggs
+= 存档位 1: 龙蛋
+
+Slot 2: eggs
+= 存档位 2: 龙蛋
+
+Slot 3: eggs
+= 存档位 3: 龙蛋
+
+All eggs
+= 全部龙蛋
+
 kind
 = 种类
 
@@ -82795,6 +83016,51 @@ Sled
 
 Mirror
 = 镜子
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= 游戏界面：亚雅的经验值、BP、寄生能量等级，以及携带的弹药
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= 游戏界面：吉尔，以及每位队员的经验值、HP、MP和属性
+
+Known as Final Fantasy II in North America.
+= 北美版名为 Final Fantasy II。
+
+Game screen: the experience of each character, with their level, HP and MP
+= 游戏界面：每个角色的经验值，以及等级、HP 和 MP
+
+Game screen: DP, and the stats and goods of each party member
+= 游戏界面：DP，以及每位队员的能力值和物品
+
+Lucas
+= 卢卡斯
+
+Duster
+= 达斯特
+
+Kumatora
+= 库玛托拉
+
+Boney
+= 伯尼
+
+Salsa
+= 萨尔萨
+
+DP on hand
+= 携带的 DP
+
+DP in the bank
+= 存放的 DP
+
+Slot 1: goods
+= 存档位 1：物品
+
+Slot 2: goods
+= 存档位 2：物品
+
+Game screen: coins and points
+= 游戏界面：金币和点数
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 此存档带有游戏的校验和，编辑器无法重新计算，因此只能查看。
@@ -83131,6 +83397,159 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <关卡>_<日期>（无扩展名；名称保存在旁边的 .meta 文件中）
+
+Pineapple
+= 菠萝
+
+Rising Sun
+= 旭日
+
+Flash
+= 闪光
+
+Scan
+= 扫描
+
+Soll
+= 索尔
+
+Soll in the bank
+= 银行里的索尔
+
+Game screen: life, grenades and items
+= 游戏界面：生命、手榴弹和物品
+
+Game screen: Soll, stats and experience
+= 游戏界面：索尔、属性和经验
+
+Game screen: stats, status points and skill points
+= 游戏界面：属性、状态点和技能点
+
+Money in the bank
+= 银行存款
+
+Solar station
+= 太阳能站
+
+Neku
+= 音操
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= 游戏界面：银行存款、太阳能站和经验
+
+Game screen: yen, drop rate and each character's bonuses
+= 游戏界面：日元、掉落率和每个角色的加成
+
+Game screen: gold in both save slots
+= 游戏界面：两个存档位的金币
+
+Duelist level
+= 决斗者等级
+
+Deck capacity
+= 卡组容量
+
+Game screen: duel points
+= 游戏界面：决斗点数
+
+Game screen: gil and every character's level, experience, HP and MP
+= 游戏界面：金币，以及每个角色的等级、经验、HP 和 MP
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= 游戏界面：金币，队伍的等级、经验、HP 和 MP，以及背包中的物品
+
+Battle save
+= 战斗中的存档
+
+Slot 1: units
+= 存档位 1: 单位
+
+Slot 2: units
+= 存档位 2: 单位
+
+Slot 3: units
+= 存档位 3: 单位
+
+Game screen: money and units
+= 游戏界面：金钱和单位
+
+Leaves
+= 树叶
+
+Petals
+= 花瓣
+
+Dolls
+= 人偶
+
+Devil Horns
+= 恶魔之角
+
+Game screen: money, HP, MP, attack, defense and items
+= 游戏界面：金钱、HP、MP、攻击、防御和物品
+
+Game screen: money, HP, SP, attack, defense and items
+= 游戏界面：金钱、HP、SP、攻击、防御和物品
+
+Guardian beast experience
+= 护卫兽经验值
+
+Game screen: money, HP and fishing points
+= 游戏界面：金钱、HP和钓鱼点数
+
+Game screen: money, and the HP and experience of every character
+= 游戏界面：金钱，以及每个角色的生命值和经验
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= 游戏界面：每个存档位的魂，以及左马介的道具和箭矢
+
+Soul points
+= 魂点数
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= 游戏界面：每个角色的等级、能力和魂点数，以及武器和道具
+
+All characters
+= 全部角色
+
+All boards
+= 全部滑板
+
+All outfits
+= 全部服装
+
+All tricks
+= 全部技巧
+
+Game screen: the money of every rider
+= 游戏界面：每个滑手的金钱
+
+Game screen: characters, and the boards and outfits of every rider
+= 游戏界面：角色，以及每个滑手的滑板和服装
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= 游戏界面：角色，以及每个滑手的技巧、滑板和服装
+
+Gems collected
+= 收集的宝石
+
+Game screen: lives, and the gems and dragonflies of every level
+= 游戏界面：生命，以及每个关卡的宝石和蜻蜓
+
+Danger Room credits
+= 危险室点数
+
+Game screen: the stats and points of every hero, Danger Room credits
+= 游戏界面：每位英雄的属性和点数，危险室点数
+
+Game screen: the experience of both characters, with their names and levels
+= 游戏界面：两名角色的经验值，并显示名字和等级
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= 游戏界面：金币，以及每个存档位中两兄弟的HP、BP和能力值
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 及其旁边文件夹中的 data.save,每个存档位一个文件夹。最后一个检查点时的本能、小工具消耗的补给和难度。旁边的 index.save 保持不变。请先关闭游戏,并为它关闭 Steam 云。

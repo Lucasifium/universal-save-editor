@@ -1,0 +1,100 @@
+!kind|Monster Rancher Advance save
+!size|10000
+!text|0|Monster Farm Advance  Save Data
+!sum|u32|u8|0|5b34|5b34
+Gold|38|u32|0..99999999
+Monster>Power|15cc|u16|0..999
+Monster>Intelligence|15ce|u16|0..999
+Monster>Accuracy|15d0|u16|0..999
+Monster>Speed|15d2|u16|0..999
+Monster>Defense|15d4|u16|0..999
+Monster>Life|15d6|u16|0..999
+Monster>Wins|1638|u8|0..99
+Items>Black Box|d0|u8|0..99
+Items>HoneyCandy|d1|u8|0..99
+Items>Cookies|d2|u8|0..99
+Items>Mango|d3|u8|0..99
+Items>Nitroberry|d4|u8|0..99
+Items>Roast Newt|d5|u8|0..99
+Items>Torles Wtr|d6|u8|0..99
+Items>Nuts Oil|d7|u8|0..99
+Items>Mint Leaf|d8|u8|0..99
+Items>Mint Candy|d9|u8|0..99
+Items>Lethe Rx1|da|u8|0..99
+Items>Lethe Rx2|db|u8|0..99
+Items>Lethe Rx3|dc|u8|0..99
+Items>Lethe Rx4|dd|u8|0..99
+Items>Lethe Rx5|de|u8|0..99
+Items>Lethe Rx6|df|u8|0..99
+Items>Bone|e0|u8|0..99
+Items>Flower|e1|u8|0..99
+Items>Mud Doll|e2|u8|0..99
+Items>Pretty Rock|e3|u8|0..99
+Items>Coral|e4|u8|0..99
+Items>BlackPearl|e5|u8|0..99
+Items>Crystal|e6|u8|0..99
+Items>Diamond|e7|u8|0..99
+Items>Fire Orb|e8|u8|0..99
+Items>Thnder Orb|e9|u8|0..99
+Items>Water Orb|ea|u8|0..99
+Items>Earth Orb|eb|u8|0..99
+Items>Wind Orb|ec|u8|0..99
+Items>Ice Orb|ed|u8|0..99
+Items>Mind Orb|ee|u8|0..99
+Items>Life Orb|ef|u8|0..99
+Items>Magic Orb|f0|u8|0..99
+Items>Phnx Feathr|f1|u8|0..99
+Items>Tiger Horn|f2|u8|0..99
+Items>ZillaBeard|f3|u8|0..99
+Items>MarkisWing|f4|u8|0..99
+Items>Jill Beard|f5|u8|0..99
+Items>Monol Frag|f6|u8|0..99
+Items>Gali Mask|f7|u8|0..99
+Items>Joker Mask|f8|u8|0..99
+Items>Bajarl Pot|f9|u8|0..99
+Items>Ghost Stik|fa|u8|0..99
+Items>Evil Knife|fb|u8|0..99
+Items>Dino Tail|fc|u8|0..99
+Items>Shell|fd|u8|0..99
+Items>Ribbon|fe|u8|0..99
+Items>Pollen|ff|u8|0..99
+Items>Banana|100|u8|0..99
+Items>Mock Seed|101|u8|0..99
+Items>Gaboo Soul|102|u8|0..99
+Items>Mirror|103|u8|0..99
+Items>Disc Frag|104|u8|0..99
+Items>Whip|105|u8|0..99
+Items>BeaclonHorn|106|u8|0..99
+Items>Scarf|107|u8|0..99
+Items>Biasin Z|108|u8|0..99
+Items>Larox A|109|u8|0..99
+Items>Tapaurin N|10a|u8|0..99
+Items>Trokatin X|10b|u8|0..99
+Items>Teromean S|10c|u8|0..99
+Items>Karianin S|10d|u8|0..99
+Items>Logimole V|10e|u8|0..99
+Items>Binoculars|10f|u8|0..99
+Items>Eye Drops|110|u8|0..99
+Items>Lozenges|111|u8|0..99
+Items>Scales|112|u8|0..99
+Items>Golem Frag|113|u8|0..99
+Items>SH Fruit|114|u8|0..99
+Items>Toe Shoes|116|u8|0..99
+Items>Megaphone|117|u8|0..99
+Items>Nail File|118|u8|0..99
+Items>Worm Fang|119|u8|0..99
+Items>Ava. Horn|11a|u8|0..99
+Items>Heat Paint|11b|u8|0..99
+Items>Cold Paint|11c|u8|0..99
+Items>Watr Paint|11d|u8|0..99
+Items>Elec Paint|11e|u8|0..99
+Items>Shiny Gem|11f|u8|0..99
+Items>Sparkle Gem|120|u8|0..99
+Items>Bright Gem|121|u8|0..99
+Items>Silver Cup|122|u8|0..99
+Items>Gold Cup|123|u8|0..99
+Items>Holy Cup|124|u8|0..99
+Items>Incense|125|u8|0..99
+Items>Aroma Pot|126|u8|0..99
+Items>Wind Flute|127|u8|0..99
+Items>Wind Drum|128|u8|0..99

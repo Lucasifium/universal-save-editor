@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = 物品欄只有 {0} 個空位。
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = 交流印記
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = 未遇見
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = 清除狩獵壓力
@@ -79060,8 +79056,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = 快速比賽
 
-Game screen: the lives of each slot
-= 遊戲畫面：每個存檔位的命數
+Game screen: the lives, crystals and gems of each slot
+= 遊戲畫面：每個存檔位的生命數、水晶和寶石
 
 Game screen: the notebooks, old books, photos and maps found
 = 遊戲畫面：已找到的筆記、古書、照片和地圖
@@ -82761,6 +82757,231 @@ Race track {0}
 Storage chest
 = 儲物箱
 
+Gold triangles
+= 金三角
+
+Jade
+= 翡翠
+
+Scales
+= 鱗片
+
+Monster
+= 怪獸
+
+Top records
+= 最高紀錄
+
+Mario unlocked
+= 已解鎖瑪利歐
+
+Luigi unlocked
+= 已解鎖路易吉
+
+Wario unlocked
+= 已解鎖瓦利歐
+
+Star 7
+= 星星 7
+
+Slot 1: courses
+= 存檔位 1: 關卡
+
+Slot 2: courses
+= 存檔位 2: 關卡
+
+Slot 3: courses
+= 存檔位 3: 關卡
+
+Slot 1: cannons
+= 存檔位 1: 大砲
+
+Slot 2: cannons
+= 存檔位 2: 大砲
+
+Slot 3: cannons
+= 存檔位 3: 大砲
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= 控制器記憶卡（.mpk 或 DexDrive 的 .n64）或模擬器合併檔（.srm）中的自創摔角手。
+
+A PlayStation save, on a memory card or as a single file.
+= PlayStation 存檔，可以是記憶卡或單獨檔案。
+
+Starchips
+= 星片
+
+Free Duel
+= 自由決鬥
+
+Game screen: lives, gold triangles and the state of every level
+= 遊戲介面：生命、金三角和每個關卡的狀態
+
+Game screen: Jade, fruit, scales and the items you have found
+= 遊戲介面：翡翠、果實、鱗片和已找到的物品
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= 遊戲介面：盧菲亞、等級、HP、SP，以及攜帶和存放的物品
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= 遊戲介面：每個存檔位的 HP、力量、防禦、黑暗寶石和紅寶石
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= 遊戲介面：文，以及每個角色的經驗、HP、EP 和屬性
+
+Game screen: HP and stats of every hero in each save slot
+= 遊戲介面：每個存檔位中每位主角的 HP 和屬性
+
+Game screen: gold, your monster's stats and wins, and every item
+= 遊戲介面：金幣、怪獸的屬性和勝場，以及所有物品
+
+Game screen: gold and your monster's stats and fame
+= 遊戲介面：金幣，以及怪獸的屬性和名聲
+
+Game screen: Ryo, and the health and chakra of your ninja
+= 遊戲介面：兩，以及忍者的生命和查克拉
+
+Game screen: the unlocked endings and the top record of every stage
+= 遊戲介面：已解鎖的結局和每個關卡的最高紀錄
+
+Game screen: HP and MP of every character
+= 遊戲介面：每個角色的 HP 和 MP
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= 遊戲介面：三個檔案各自的角色、每個關卡的星星和金幣紀錄，以及已開啟的大砲
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= 遊戲介面：控制器記憶卡中自創摔角手四套服裝各自的名字和擂台名
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= 遊戲介面：星片、牌組、箱中的所有卡片，以及自由決鬥的勝負
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= 盧菲亞
+
+Mon
+= 文
+
+Max PW
+= 最大PW
+
+Max CN
+= 最大CN
+
+Max IQ
+= 最大IQ
+
+Status points
+= 屬性點
+
+Stat 1
+= 屬性 1
+
+Stat 2
+= 屬性 2
+
+Stat 3
+= 屬性 3
+
+Stat 4
+= 屬性 4
+
+Stat 5
+= 屬性 5
+
+Stat 6
+= 屬性 6
+
+Red jewels
+= 紅寶石
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= 遊戲介面：每個存檔位的銀幣，以及每位主角的 HP、MP 和屬性
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk、.n64 或 .srm（控制器記憶卡）
+
+Game screen: guilders and herbs, with the number of each item
+= 遊戲介面：金幣和藥草，以及每種物品的數量
+
+Game screen: heart containers and lives in each save slot
+= 遊戲介面：每個存檔位的心之容器和生命數
+
+Guilders (tens)
+= 金幣（以十為單位）
+
+Spheres
+= 寶珠
+
+Nuts
+= 堅果
+
+A Master System save from an emulator.
+= 來自模擬器的 Master System 存檔。
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= 遊戲介面：金錢、物品，以及牧場和冷凍庫中怪獸的屬性與名聲
+
+Breeder
+= 培育師
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= 遊戲介面：每個存檔位中各關卡的寶石和魔球、已開放的關卡以及學會的動作
+
+Slot 1: gems
+= 存檔位 1: 寶石
+
+Slot 1: orbs
+= 存檔位 1: 魔球
+
+Slot 1: open levels
+= 存檔位 1: 已開放關卡
+
+Slot 2: gems
+= 存檔位 2: 寶石
+
+Slot 2: orbs
+= 存檔位 2: 魔球
+
+Slot 2: open levels
+= 存檔位 2: 已開放關卡
+
+Slot 3: gems
+= 存檔位 3: 寶石
+
+Slot 3: orbs
+= 存檔位 3: 魔球
+
+Slot 3: open levels
+= 存檔位 3: 已開放關卡
+
+All orbs
+= 全部魔球
+
+Headbash
+= 頭槌
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= 遊戲介面：每個存檔位中各關卡的寶石和龍蛋，以及已開放的關卡
+
+Slot 1: eggs
+= 存檔位 1: 龍蛋
+
+Slot 2: eggs
+= 存檔位 2: 龍蛋
+
+Slot 3: eggs
+= 存檔位 3: 龍蛋
+
+All eggs
+= 全部龍蛋
+
 kind
 = 種類
 
@@ -82796,6 +83017,51 @@ Sled
 
 Mirror
 = 鏡子
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= 遊戲介面：亞雅的經驗值、BP、寄生能量等級，以及攜帶的彈藥
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= 遊戲介面：吉爾，以及每位隊員的經驗值、HP、MP和屬性
+
+Known as Final Fantasy II in North America.
+= 北美版名為 Final Fantasy II。
+
+Game screen: the experience of each character, with their level, HP and MP
+= 遊戲介面：每個角色的經驗值，以及等級、HP 和 MP
+
+Game screen: DP, and the stats and goods of each party member
+= 遊戲介面：DP，以及每位隊員的能力值和物品
+
+Lucas
+= 盧卡斯
+
+Duster
+= 達斯特
+
+Kumatora
+= 庫瑪托拉
+
+Boney
+= 伯尼
+
+Salsa
+= 薩爾薩
+
+DP on hand
+= 攜帶的 DP
+
+DP in the bank
+= 存放的 DP
+
+Slot 1: goods
+= 存檔位 1：物品
+
+Slot 2: goods
+= 存檔位 2：物品
+
+Game screen: coins and points
+= 遊戲介面：金幣和點數
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 此存檔帶有遊戲的總和檢查碼，編輯器無法重新計算，因此只能檢視。
@@ -83132,6 +83398,159 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <關卡>_<日期>（無副檔名；名稱儲存在旁邊的 .meta 檔案中）
+
+Pineapple
+= 鳳梨
+
+Rising Sun
+= 旭日
+
+Flash
+= 閃光
+
+Scan
+= 掃描
+
+Soll
+= 索爾
+
+Soll in the bank
+= 銀行裡的索爾
+
+Game screen: life, grenades and items
+= 遊戲介面：生命、手榴彈和物品
+
+Game screen: Soll, stats and experience
+= 遊戲介面：索爾、屬性和經驗
+
+Game screen: stats, status points and skill points
+= 遊戲介面：屬性、狀態點和技能點
+
+Money in the bank
+= 銀行存款
+
+Solar station
+= 太陽能站
+
+Neku
+= 音操
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= 遊戲介面：銀行存款、太陽能站和經驗
+
+Game screen: yen, drop rate and each character's bonuses
+= 遊戲介面：日圓、掉落率和每個角色的加成
+
+Game screen: gold in both save slots
+= 遊戲介面：兩個存檔欄位的金幣
+
+Duelist level
+= 決鬥者等級
+
+Deck capacity
+= 牌組容量
+
+Game screen: duel points
+= 遊戲介面：決鬥點數
+
+Game screen: gil and every character's level, experience, HP and MP
+= 遊戲介面：金幣，以及每個角色的等級、經驗、HP 和 MP
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= 遊戲介面：金幣，隊伍的等級、經驗、HP 和 MP，以及背包中的物品
+
+Battle save
+= 戰鬥中的存檔
+
+Slot 1: units
+= 存檔位 1: 單位
+
+Slot 2: units
+= 存檔位 2: 單位
+
+Slot 3: units
+= 存檔位 3: 單位
+
+Game screen: money and units
+= 遊戲介面：金錢和單位
+
+Leaves
+= 樹葉
+
+Petals
+= 花瓣
+
+Dolls
+= 人偶
+
+Devil Horns
+= 惡魔之角
+
+Game screen: money, HP, MP, attack, defense and items
+= 遊戲介面：金錢、HP、MP、攻擊、防禦和物品
+
+Game screen: money, HP, SP, attack, defense and items
+= 遊戲介面：金錢、HP、SP、攻擊、防禦和物品
+
+Guardian beast experience
+= 護衛獸經驗值
+
+Game screen: money, HP and fishing points
+= 遊戲介面：金錢、HP和釣魚點數
+
+Game screen: money, and the HP and experience of every character
+= 遊戲介面：金錢，以及每個角色的生命值和經驗
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= 遊戲介面：每個存檔位的魂，以及左馬介的道具和箭矢
+
+Soul points
+= 魂點數
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= 遊戲介面：每個角色的等級、能力和魂點數，以及武器和道具
+
+All characters
+= 全部角色
+
+All boards
+= 全部滑板
+
+All outfits
+= 全部服裝
+
+All tricks
+= 全部技巧
+
+Game screen: the money of every rider
+= 遊戲介面：每個滑手的金錢
+
+Game screen: characters, and the boards and outfits of every rider
+= 遊戲介面：角色，以及每個滑手的滑板和服裝
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= 遊戲介面：角色，以及每個滑手的技巧、滑板和服裝
+
+Gems collected
+= 收集的寶石
+
+Game screen: lives, and the gems and dragonflies of every level
+= 遊戲介面：生命，以及每個關卡的寶石和蜻蜓
+
+Danger Room credits
+= 危險室點數
+
+Game screen: the stats and points of every hero, Danger Room credits
+= 遊戲介面：每位英雄的屬性和點數，危險室點數
+
+Game screen: the experience of both characters, with their names and levels
+= 遊戲介面：兩名角色的經驗值，並顯示名字和等級
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= 遊戲介面：金幣，以及每個存檔欄位中兩兄弟的HP、BP和能力值
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 及其旁邊資料夾中的 data.save,每個存檔欄位一個資料夾。最後一個檢查點時的本能、小工具消耗的補給和難度。旁邊的 index.save 保持不變。請先關閉遊戲,並為它關閉 Steam 雲端。

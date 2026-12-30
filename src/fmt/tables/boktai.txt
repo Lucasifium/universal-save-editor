@@ -1,0 +1,19 @@
+!kind|Boktai save
+!size|2000
+!size|10000
+!cipher|boktai one
+@items|0=Green Apple|1=Red Apple|2=Gold Apple|3=Heal Fruit|4=Solar Nut|5=See-All Nut|6=Tiptoe Nut|7=Speed Nut|8=Banana|9=Evil Banana|10=Redshroom|11=Blueshroom|12=Flame Nut|13=Ice Nut|14=Bearnut|15=Enduranut|16=Empty Gourd|17=Solar Leaf|18=Bad Pumpkin|19=Revivafruit|20=x2 Carrot|21=Fast Carrot|22=Life Fruit|23=Rotten Nut|24=Mr. Rainnot|25=Tonniar. RM
+%Slot|780|a80|1=0|2=1
+?40|u16|9000
+Life|fa|u16|0..9000
+Maximum life|40|u16|1000..9000
+Bombs|a|u16|0..20
+Pineapples|c|u16|-
+Rising Suns|e|u16|0..20
+Flashes|10|u16|0..20
+Scans|12|u16|0..20
+Changes|14|u16|0..20
+Nightmares|16|u16|0..20
+%
+&Slot 1 items|1842|2|42|items|0|u16|54|u16|1..99
+&Slot 2 items|1a42|2|42|items|0|u16|54|u16|1..99

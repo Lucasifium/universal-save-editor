@@ -1,0 +1,12 @@
+!kind|Star Ocean save
+!size|2000
+!text|3|StarOcean
+!is|1|3609
+!negsum|u8|u8|1|936|0
+%Characters|10|4a|Character 1=0|Character 2=1|Character 3=2|Character 4=3|Character 5=4|Character 6=5|Character 7=6|Character 8=7
+HP|0|u16|0..9999
+Max HP|2|u16|0..9999
+MP|6|u16|0..999
+Max MP|8|u16|0..999
+Level|c|u8|-
+%

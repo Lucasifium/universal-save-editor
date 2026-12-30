@@ -1,0 +1,47 @@
+name = "Boktai: The Sun Is in Your Hand (GBA, emulator saves)"
+tab = "Save"
+accent = [200, 150, 40]
+kind = "Boktai save"
+markers = ["/Slot"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Life", "/Slot/1/Life"],
+    ["Max life", "/Slot/1/Maximum life"],
+    ["Bomb", "/Slot/1/Bombs"],
+    ["Pineapple", "/Slot/1/Pineapples"],
+    ["Rising Sun", "/Slot/1/Rising Suns"],
+    ["Flash", "/Slot/1/Flashes"],
+    ["Scan", "/Slot/1/Scans"],
+    ["Change", "/Slot/1/Changes"],
+    ["Nightmare", "/Slot/1/Nightmares"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1 items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Life", "/Slot/2/Life"],
+    ["Max life", "/Slot/2/Maximum life"],
+    ["Bomb", "/Slot/2/Bombs"],
+    ["Pineapple", "/Slot/2/Pineapples"],
+    ["Rising Sun", "/Slot/2/Rising Suns"],
+    ["Flash", "/Slot/2/Flashes"],
+    ["Scan", "/Slot/2/Scans"],
+    ["Change", "/Slot/2/Changes"],
+    ["Nightmare", "/Slot/2/Nightmares"],
+]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2 items"
+name = []
+cols = [["Quantity", ""]]
+

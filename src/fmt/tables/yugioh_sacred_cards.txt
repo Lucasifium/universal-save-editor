@@ -1,0 +1,9 @@
+!kind|Yu-Gi-Oh! The Sacred Cards save
+!size|8000
+!size|10000
+!is|0|003032303332325f444d375f4b43454a
+!sum|u16|u8|40|401c|401e
+!copy|3fe0|3fe0|1|40
+Money|81c|u32|0..999999999
+Duelist level|42a|u32|-
+Deck capacity|426|u32|-

@@ -1,0 +1,26 @@
+name = "The World Ends with You (DS, emulator saves)"
+tab = "Characters"
+accent = [210, 90, 40]
+kind = "The World Ends with You save"
+markers = ["/Yen"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Yen", "/Yen"],
+]
+
+[[sections]]
+title = "Neku"
+rows = [
+    ["Level", "/Level"],
+    ["Drop rate", "/Drop rate"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Attack bonus", "/Attack bonus"], ["Defense bonus", "/Defense bonus"], ["Bravery", "/Bravery"]]
+

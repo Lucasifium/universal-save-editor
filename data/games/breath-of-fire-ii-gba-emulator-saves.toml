@@ -1,0 +1,43 @@
+name = "Breath of Fire II (GBA, emulator saves)"
+tab = "Party"
+accent = [180, 80, 50]
+kind = "Breath of Fire II (GBA) save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["AP", "/AP"], ["Max AP", "/Max AP"], ["Strength", "/Strength"], ["Stamina", "/Stamina"], ["Agility", "/Agility"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["AP", "/AP"], ["Max AP", "/Max AP"], ["Strength", "/Strength"], ["Stamina", "/Stamina"], ["Agility", "/Agility"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/General/Money"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["AP", "/AP"], ["Max AP", "/Max AP"], ["Strength", "/Strength"], ["Stamina", "/Stamina"], ["Agility", "/Agility"]]
+

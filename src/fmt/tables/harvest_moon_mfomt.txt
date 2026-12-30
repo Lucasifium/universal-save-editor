@@ -1,0 +1,9 @@
+!kind|Harvest Moon: More Friends of Mineral Town save
+!size|10000
+!size|8000
+!slots|4000|2
+!is|0|47424196718fea95
+!is|28|30350000
+!sum|u32|u8|2c|355c|355c
+!copy|8000|3560
+Gold|1ae4|u32|0..99999999

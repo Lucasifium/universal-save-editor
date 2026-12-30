@@ -1,0 +1,7 @@
+!kind|Zoids Legacy save
+!size|10000
+!text|4|ZOIDSSAGA2
+!text|130|ZOIDSSAGA2
+!text|6b44|ZOIDSSAGA2
+!negsum|u8|u8|13b|6b43|6b43|1
+G|6b3f|u32|0..99999999

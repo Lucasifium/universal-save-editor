@@ -19,7 +19,7 @@
 //!   kept as so many parts to one and shown in whole ones (six pellets to a shell). `i32/10` is an
 //!   amount kept in tenths. `c8`, `c16` and `c24` are decimal digits, two in a byte, and `u16r` has
 //!   its bytes the other way around from the rest of the save. `f32` is a number with a fraction. `u16&2` is written two bytes further on as well. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
-//!   `-` for a value that is only shown.
+//!   `-` for a value that is only shown (`@name-` shows its name in a list).
 
 use std::borrow::Cow;
 use std::collections::HashMap;
@@ -254,6 +254,13 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         return Ok(());
     }
     let bits: Option<(u32, u32)> = it.next().and_then(|s| s.parse().ok()).zip(it.next().and_then(|s| s.parse().ok()));
+    if let Some(name) = limits.strip_prefix('@').and_then(|l| l.strip_suffix('-')) {
+        let list = lists.get(name).ok_or_else(bad)?;
+        if let Some(n) = super::fields::read(b.d, at, kind, b.big_endian).and_then(|v| v.as_u64()) {
+            b.info(&p, list.iter().find(|x| x.1 == n).map_or_else(|| n.to_string(), |x| x.0.clone()));
+        }
+        return Ok(());
+    }
     if let Some(name) = limits.strip_prefix('@') {
         let list = lists.get(name).ok_or_else(bad)?;
         match bits {

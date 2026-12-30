@@ -1,0 +1,42 @@
+name = "Onimusha Blade Warriors (PlayStation 2)"
+tab = "Characters"
+accent = [140, 50, 40]
+kind = "Onimusha Blade Warriors save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Magic", "/Magic"], ["Soul points", "/Soul points"]]
+
+[[tables]]
+title = "Slot 1: weapons"
+path = "/Slot 1/Weapons"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Magic", "/Magic"], ["Soul points", "/Soul points"]]
+
+[[tables]]
+title = "Slot 2: weapons"
+path = "/Slot 2/Weapons"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Owned", ""]]

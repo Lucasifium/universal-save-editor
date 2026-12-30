@@ -1,0 +1,78 @@
+name = "Spyro: Year of the Dragon (PlayStation)"
+tab = "Levels"
+accent = [170, 90, 170]
+kind = "Spyro: Year of the Dragon save"
+markers = ["/Info/Slots in use"]
+subtitle = "A PlayStation save, on a memory card or as a single file."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Lives", "/Slot 1/Lives"],
+]
+
+[[tables]]
+title = "Slot 1: gems"
+path = "/Slot 1/Gems"
+name = []
+cols = [["Gems", ""]]
+
+[[tables]]
+title = "Slot 1: eggs"
+path = "/Slot 1/Eggs"
+name = []
+cols = [["All eggs", ""]]
+
+[[tables]]
+title = "Slot 1: open levels"
+path = "/Slot 1/Open levels"
+name = []
+cols = [["Open", ""]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Lives", "/Slot 2/Lives"],
+]
+
+[[tables]]
+title = "Slot 2: gems"
+path = "/Slot 2/Gems"
+name = []
+cols = [["Gems", ""]]
+
+[[tables]]
+title = "Slot 2: eggs"
+path = "/Slot 2/Eggs"
+name = []
+cols = [["All eggs", ""]]
+
+[[tables]]
+title = "Slot 2: open levels"
+path = "/Slot 2/Open levels"
+name = []
+cols = [["Open", ""]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Lives", "/Slot 3/Lives"],
+]
+
+[[tables]]
+title = "Slot 3: gems"
+path = "/Slot 3/Gems"
+name = []
+cols = [["Gems", ""]]
+
+[[tables]]
+title = "Slot 3: eggs"
+path = "/Slot 3/Eggs"
+name = []
+cols = [["All eggs", ""]]
+
+[[tables]]
+title = "Slot 3: open levels"
+path = "/Slot 3/Open levels"
+name = []
+cols = [["Open", ""]]

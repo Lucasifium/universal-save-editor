@@ -1,0 +1,24 @@
+name = "Miracle Warriors (Master System, emulator saves)"
+tab = "Party"
+accent = [170, 110, 60]
+kind = "Miracle Warriors save"
+markers = ["/Guilders"]
+subtitle = "A Master System save from an emulator."
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Guilders (tens)", "/Guilders"],
+    ["Herbs", "/Herbs"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Feathers", "/Items/Feathers"],
+    ["Staves", "/Items/Staves"],
+    ["Spheres", "/Items/Spheres"],
+    ["Stones", "/Items/Stones"],
+    ["Scrolls", "/Items/Scrolls"],
+    ["Nuts", "/Items/Nuts"],
+]

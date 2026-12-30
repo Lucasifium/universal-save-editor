@@ -1,0 +1,17 @@
+!kind|Shaman King: Master of Spirits 2 save
+!size|10000
+!is|0|1b000000
+!is|200|ec190003
+!negsum|u16|u16|0|388|388|1
+!copy|38c|38c|3
+Money|270|u32|0..9999999
+HP|204|u16|0..999
+Max HP|206|u16|0..999
+SP|20a|u16|0..999
+Max SP|20c|u16|0..999
+Attack|20e|u16|0..999
+Defense|210|u16|0..999
+Leaves|307|u8|0..99
+Petals|308|u8|0..99
+Dolls|309|u8|0..99
+Devil Horns|30a|u8|0..99
