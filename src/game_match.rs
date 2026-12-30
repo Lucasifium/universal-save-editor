@@ -130,6 +130,15 @@ mod tests {
     }
 
     #[test]
+    fn a_numbered_ubisoft_folder_names_only_its_own_game() {
+        let game = |n: &str| by_path(&p(&format!("/c/Program Files (x86)/Ubisoft/Ubisoft Game Launcher/savegames/user/{n}/1.save"))).map(|g| g.name);
+        assert_eq!(game("4740"), Some("Avatar: Frontiers of Pandora"));
+        assert_eq!(game("720"), Some("Assassin's Creed Unity"));
+        assert_eq!(game("1803"), None);
+        assert_eq!(game("99999"), None);
+    }
+
+    #[test]
     fn wrong_name_or_folder_finds_nothing() {
         assert!(by_path(&p("/home/u/Downloads/Story_Slot0.sav")).is_none(), "the folder says nothing");
         assert!(by_path(&p("/c/Users/u/AppData/Local/BloodstainedRotN/Saved/SaveGames/notes.txt")).is_none(), "not a save file name");

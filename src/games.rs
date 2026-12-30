@@ -367,7 +367,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Auryn Quest", "Game screen: points and unlocked levels", "the game's own folder", "savegame.aqs", [(ProgramFilesX86, r"Auryn Quest")], ["*.aqs", "*/*.aqs"], 1),
     game!("Autobahn Police Simulator", "Game screen: experience, level and kilometres driven", r"Steam\userdata\<account>\348510\remote", r"profiles.bin", [(SteamUser("348510"), "remote")], ["profiles.bin"], 1),
     game!("Avatar Legends: The Fighting Game", "Game screen: coins and the experience of every fighter in story mode", r"the game's own folder", r"savedata.dat", [(SteamGame("Avatar Legends The Fighting Game"), "")], ["savedata.dat"], 4),
-    game!("Avatar: Frontiers of Pandora", HEX, r"Ubisoft Connect: <Program Files (x86)>\Ubisoft\Ubisoft Game Launcher\savegames\<user>\<game number>", r"<number>.save", [(ProgramFilesX86, r"Ubisoft\Ubisoft Game Launcher\savegames\*\*")], ["*.save"], 1),
+    game!("Avatar: Frontiers of Pandora", HEX, r"Ubisoft Connect: <Program Files (x86)>\Ubisoft\Ubisoft Game Launcher\savegames\<user>\4740", r"<name>.save", [(ProgramFilesX86, r"Ubisoft\Ubisoft Game Launcher\savegames\*\4740")], ["*.save"], 1),
     game!("Avowed", "Game screen: the six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor", r"Saved Games\Avowed", r"*.sav", [(SavedGames, "Avowed")], ["*.sav"], 1),
     game!("Axiom Verge", "Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save", r"Documents\SavedGames\AxiomVerge\Saves\Player1", "Save<n>.sav", [(Documents, r"SavedGames\AxiomVerge\Saves\Player1")], ["Save*.sav"], 1),
     game!("Axiom Verge 2", "Game screen: skill points and totals", r"Documents\SavedGames\AxiomVerge2\Saves\Player1", r"Save0.sav", [(Documents, r"SavedGames\AxiomVerge2\Saves\*")], ["Save?.sav"], 1),
@@ -2922,6 +2922,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Tyranny", "Game screen: money, camping supplies and each character's experience, attribute and talent points, attributes and skills. The save's zip is repacked; the rest of its data is kept", r"Saved Games\Tyranny", "<id>.savegame", [(SavedGames, "Tyranny")], ["*.savegame"], 1),
     game!("TyranoScript and TyranoBuilder games", "Game screen: the story's variables in every save slot (numbers, on/off flags, texts and lists), and the variables all slots share, with a button for the gallery and the endings", r"the game's own folder", "<game>_tyrano_data.sav, <game>_sf.sav, <game>_tyrano_quick_save.sav", [(SteamGame(""), "*")], ["*_tyrano_data.sav", "*_sf.sav", "*_tyrano_quick_save.sav"], 1),
     game!("Tyrian", "Game screen: cash, weapon power and difficulty of every save", "<game folder>", "TYRIAN.SAV", [(SteamGame("Tyrian 2000"), "")], ["tyrian.sav"], 1),
+    game!("Ubisoft Connect saves (any other game)", HEX, r"Ubisoft Connect: <Program Files (x86)>\Ubisoft\Ubisoft Game Launcher\savegames\<user>\<game number>", r"<number>.save", [(ProgramFilesX86, r"Ubisoft\Ubisoft Game Launcher\savegames\*\*")], ["*.save", "*.save.z"], 1),
     game!("UFO: Aftermath", "Game screen: stats and experience of every soldier, and the items in storage", r"<install folder>\Profiles\<profile>\Saves", r"<save name>.vfs", [(SteamGame("UFO Aftermath"), "Profiles")], ["*.vfs"], 3),
     game!("UFO: Aftershock", "Game screen: resources, the items in storage and the experience of every soldier", r"<install folder>\Profiles\<profile>\Saves", r"<save name>.vfs", [(SteamGame("UFO Aftershock"), "Profiles")], ["*.vfs"], 3),
     game!("UFO: Extraterrestrials", "Game screen: money, staff, soldiers' attributes and the stores of each base", r"Steam\steamapps\common\UFO Extraterrestrials Gold\data\saves\<slot>", r"game.sav", [(SteamGame("UFO Extraterrestrials Gold"), r"data\saves")], ["game.sav"], 2),
@@ -3823,10 +3824,60 @@ pub fn consoles_of(name: &str) -> Vec<&'static str> {
 }
 
 /// Entries that cover many games (an engine or a launcher): their saves are listed by game.
-const MANY_GAMES: [&str; 15] = ["Naninovel games", "Twine games (SugarCube)", "TyranoScript and TyranoBuilder games", "Pokémon fan games (Pokémon Essentials)", "RPG Maker XP games", "RPG Maker VX and VX Ace games", "RPG Maker 2000 / 2003 games", "Koei Tecmo games (Nioh, Wo Long, Stranger of Paradise)", "Flash and AIR games (.sol saves)", "OpenFL and HaxeFlixel games (Haxe saves)", "Xbox app / PC Game Pass saves (any game)", "Ren'Py visual novels", "RPG Maker MV / MZ games", "Assassin's Creed (Ubisoft Connect games)", "Far Cry (Ubisoft Connect games)"];
+const MANY_GAMES: [&str; 16] = ["Naninovel games", "Twine games (SugarCube)", "TyranoScript and TyranoBuilder games", "Pokémon fan games (Pokémon Essentials)", "RPG Maker XP games", "RPG Maker VX and VX Ace games", "RPG Maker 2000 / 2003 games", "Koei Tecmo games (Nioh, Wo Long, Stranger of Paradise)", "Flash and AIR games (.sol saves)", "OpenFL and HaxeFlixel games (Haxe saves)", "Xbox app / PC Game Pass saves (any game)", "Ren'Py visual novels", "RPG Maker MV / MZ games", "Assassin's Creed (Ubisoft Connect games)", "Far Cry (Ubisoft Connect games)", "Ubisoft Connect saves (any other game)"];
 
 pub fn many_games(g: &GameInfo) -> bool {
     MANY_GAMES.contains(&g.name)
+}
+
+/// Ubisoft Connect keeps every game's saves side by side, in folders named by number.
+const UBISOFT_SAVES: &str = r"Ubisoft\Ubisoft Game Launcher\savegames\*\";
+
+/// The numbers of games without an entry of their own.
+const UBISOFT_NUMBERS: [(&str, &str); 15] = [
+    ("46", "Far Cry 3"),
+    ("205", "Far Cry 3: Blood Dragon"),
+    ("1803", "Far Cry 5"),
+    ("2010", "Far Cry Primal"),
+    ("3353", "Watch Dogs: Legion"),
+    ("5210", "Far Cry New Dawn"),
+    ("5211", "Far Cry New Dawn"),
+    ("5266", "Far Cry 6"),
+    ("6100", "Assassin's Creed Mirage"),
+    ("7017", "Watch Dogs: Legion"),
+    ("8006", "Assassin's Creed Shadows"),
+    ("11903", "Tom Clancy's Ghost Recon Breakpoint"),
+    ("13504", "Assassin's Creed Valhalla"),
+    ("65043", "Assassin's Creed Black Flag Resynced"),
+    ("66088", "Assassin's Creed Black Flag Resynced"),
+];
+
+/// The game number of a path in Ubisoft Connect's save folder.
+fn ubisoft_number(path: &Path) -> Option<String> {
+    let parts: Vec<String> = path.components().map(|c| c.as_os_str().to_string_lossy().to_string()).collect();
+    let at = parts.windows(2).position(|w| w[0].eq_ignore_ascii_case("Ubisoft Game Launcher") && w[1].eq_ignore_ascii_case("savegames"))?;
+    parts.get(at + 3).filter(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit())).cloned()
+}
+
+/// The numbers a game's places name in that folder ("*" for an entry that covers several games).
+fn ubisoft_places(g: &GameInfo) -> impl Iterator<Item = &'static str> {
+    g.places.iter().filter_map(|(_, rel)| rel.strip_prefix(UBISOFT_SAVES))
+}
+
+/// Whether a folder of Ubisoft Connect's belongs to another entry than `g`, so that each one is
+/// listed once: under its game, its series, or the entry for any other game.
+fn other_ubisoft_game(g: &GameInfo, dir: &Path) -> bool {
+    let Some(number) = ubisoft_number(dir) else { return false };
+    let mine: Vec<&str> = ubisoft_places(g).collect();
+    if mine.is_empty() || mine.contains(&number.as_str()) {
+        return false;
+    }
+    if !mine.contains(&"*") || GAMES.iter().any(|o| ubisoft_places(o).any(|n| n == number)) {
+        return true;
+    }
+    let known = UBISOFT_NUMBERS.iter().find(|(n, _)| *n == number).map_or("", |(_, name)| *name);
+    let series = ["Assassin's Creed", "Far Cry"].into_iter().find(|s| known.starts_with(s)).unwrap_or("Ubisoft Connect saves");
+    !g.name.starts_with(series)
 }
 
 /// Which game a save belongs to, for entries that cover many games: the folder the game
@@ -3854,6 +3905,9 @@ pub fn group_of(g: &GameInfo, path: &Path) -> String {
                 _ => name,
             };
             if name.bytes().all(|b| b.is_ascii_digit()) {
+                if let Some((_, known)) = ubisoft_number(path).and_then(|n| UBISOFT_NUMBERS.iter().find(|(k, _)| *k == n)) {
+                    return known.to_string();
+                }
                 return format!("Game #{name}");
             }
             return name;
@@ -3878,6 +3932,9 @@ fn finish(mut out: Vec<Found>) -> Vec<Found> {
 }
 
 fn look_in(g: &GameInfo, loc: &Located, out: &mut Vec<Found>) {
+    if other_ubisoft_game(g, &loc.dir) {
+        return;
+    }
     if loc.pass {
         game_pass_saves(&loc.dir, out);
     } else {
@@ -3907,7 +3964,7 @@ pub fn other_save_folders(g: &GameInfo) -> Vec<PathBuf> {
         let mut roots: Vec<(PathBuf, String)> = bases(*base).into_iter().map(|r| (r, rel.to_string())).collect();
         roots.extend(extra_places(*base, rel, home.as_deref()));
         for (root, rel) in roots {
-            for dir in expand(&root, &rel) {
+            for dir in expand(&root, &rel).into_iter().filter(|d| !other_ubisoft_game(g, d)) {
                 walk(&dir, g.depth.saturating_sub(1), g, &mut saves);
                 push_new(&mut usual, dir);
             }
@@ -4059,6 +4116,52 @@ mod tests {
         assert!(wildcard("*_[0-9]*", "MyFarm_123456789"));
         assert!(!wildcard("*_[0-9]*", "SaveGameInfo"));
         assert!(wildcard("Profile*.sav", "Profile1.sav"));
+    }
+
+    #[test]
+    fn ubisoft_folders_go_to_their_own_game() {
+        let tmp = std::env::temp_dir().join(format!("use_ubisoft_{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&tmp);
+        let user = tmp.join("Ubisoft/Ubisoft Game Launcher/savegames/user");
+        let known: Vec<Located> = ["4740", "1803", "13504", "720", "3353", "99999"]
+            .iter()
+            .map(|n| {
+                let dir = user.join(n);
+                std::fs::create_dir_all(&dir).unwrap();
+                std::fs::write(dir.join("1.save"), b"made up").unwrap();
+                Located { dir, pass: false }
+            })
+            .collect();
+        // Folders remembered by an older version are checked again too.
+        let numbers = |name: &str| {
+            let g = GAMES.iter().find(|g| g.name == name).unwrap();
+            let mut v: Vec<String> = find_in(g, &known).0.iter().filter_map(|f| ubisoft_number(&f.path)).collect();
+            v.sort();
+            v
+        };
+        assert_eq!(numbers("Avatar: Frontiers of Pandora"), ["4740"]);
+        assert_eq!(numbers("Assassin's Creed Unity"), ["720"]);
+        assert_eq!(numbers("Far Cry (Ubisoft Connect games)"), ["1803"]);
+        assert_eq!(numbers("Assassin's Creed (Ubisoft Connect games)"), ["13504"]);
+        assert_eq!(numbers("Ubisoft Connect saves (any other game)"), ["3353", "99999"]);
+        let _ = std::fs::remove_dir_all(&tmp);
+    }
+
+    #[test]
+    fn every_ubisoft_folder_is_listed_exactly_once() {
+        let named = UBISOFT_NUMBERS.iter().map(|(n, _)| *n);
+        for n in GAMES.iter().flat_map(ubisoft_places).filter(|n| *n != "*").chain(named).chain(["99999"]) {
+            let dir = PathBuf::from(format!("/x/Ubisoft/Ubisoft Game Launcher/savegames/user/{n}"));
+            let entries: Vec<&str> = GAMES.iter().filter(|g| ubisoft_places(g).next().is_some() && !other_ubisoft_game(g, &dir)).map(|g| g.name).collect();
+            assert_eq!(entries.len(), 1, "{n}: {entries:?}");
+        }
+    }
+
+    #[test]
+    fn only_entries_for_several_games_cover_every_ubisoft_folder() {
+        for g in GAMES {
+            assert!(many_games(g) || ubisoft_places(g).all(|n| n != "*"), "{}", g.name);
+        }
     }
 
     #[test]
