@@ -646,6 +646,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Gears of War 4", "shooter"),
     ("Gears of War: E-Day", "shooter"),
     ("Life is Strange: Before the Storm", "action"),
+    ("007 First Light", "action"),
     ("20 Minutes Till Dawn", "roguelike"),
     ("9 Monkeys of Shaolin", "action"),
     ("9 Years of Shadows", "action"),
