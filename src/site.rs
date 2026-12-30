@@ -81,7 +81,7 @@ fn search_name(name: &str) -> String {
         "Devil May Cry HD Collection" if name.ends_with("2)") => "Devil May Cry 2".into(),
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy" | "Final Fantasy VI" | "Final Fantasy VII" | "Final Fantasy IX" | "Chrono Trigger" | "Legend of Mana" if name.contains("PlayStation") => format!("{n} PlayStation"),
-        "Devil May Cry 3" | "Mega Man X8" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Silent Hill 2" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
+        "Devil May Cry 3" | "Star Wars: The Force Unleashed" | "Tomb Raider: The Angel of Darkness" | "Mega Man X4" | "Mega Man X8" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Silent Hill 2" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
         "Tales of Symphonia" | "Beyond Good & Evil" | "The SpongeBob SquarePants Movie" | "LEGO Star Wars: The Video Game" | "LEGO Star Wars II: The Original Trilogy" if name.contains("GameCube") => format!("{n} GameCube"),
         "Grand Theft Auto 2" | "Star Wars Episode I: Racer" | "Tokyo Xtreme Racer" | "Tomb Raider Chronicles" | "Tony Hawk's Pro Skater 2" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
         "Sushi Striker: The Way of Sushido" | "Super Mario Galaxy" | "Super Mario Galaxy 2" if name.contains("Switch") => format!("{n} Switch"),
@@ -90,7 +90,7 @@ fn search_name(name: &str) -> String {
         "Omikron: The Nomad Soul" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
         "One Piece: Pirate Warriors 4" if name.contains("Switch") => format!("{n} Switch"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
-        _ if [" (account)", " (skills)", " (2006)", " (1996)", " (2007)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
+        _ if [" (1992)", " (account)", " (skills)", " (2006)", " (1996)", " (2007)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),
     }
 }
