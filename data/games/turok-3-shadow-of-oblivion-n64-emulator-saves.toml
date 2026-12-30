@@ -9,7 +9,7 @@ subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change health, l
 title = "General"
 rows = [
     ["Health", "/General/Health"],
-    ["Life Force", "/General/Life Force"],
+    ["Life force", "/General/Life Force"],
 ]
 
 [[sections]]

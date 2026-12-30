@@ -204,9 +204,13 @@ fn new_ctx() -> egui::Context {
 /// Draws one frame the way the window's game tab does: with `active`, that tab open; with
 /// `None`, every tab shown at once, each laid out as it is when open.
 fn draw(ctx: &egui::Context, f: &Fixture, w: f32, active: Option<&str>) -> Drawn {
+    draw_high(ctx, f, w, HEIGHT, active)
+}
+
+fn draw_high(ctx: &egui::Context, f: &Fixture, w: f32, h: f32, active: Option<&str>) -> Drawn {
     STACKING.with(|s| s.set(active.is_none()));
     let (root, tree) = f.parts();
-    let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, HEIGHT))), ..Default::default() };
+    let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h))), ..Default::default() };
     let (mut clip, mut right) = (egui::Rect::NOTHING, 0.0);
     let out = ctx.run(input, |ctx| {
         egui::CentralPanel::default().show(ctx, |ui| {
@@ -962,4 +966,84 @@ fn text_on_every_screen_has_enough_contrast() {
         }
     }
     assert!(report.is_empty(), "{} pieces of text are hard to read:\n{}", report.len(), report.iter().take(3000).cloned().collect::<Vec<_>>().join("\n"));
+}
+
+/// The text of a drawn screen, one line for each row of it, with the controls in brackets.
+fn text_of(d: &Drawn) -> String {
+    let mut words: Vec<(f32, f32, String)> = vec![];
+    for cs in &d.out.shapes {
+        let mut stack = vec![&cs.shape];
+        while let Some(sh) = stack.pop() {
+            match sh {
+                egui::epaint::Shape::Vec(v) => stack.extend(v.iter()),
+                egui::epaint::Shape::Text(t) if cs.clip_rect.intersects(sh.visual_bounding_rect()) && !t.galley.text().trim().is_empty() => {
+                    words.push((t.pos.y + t.galley.size().y.min(20.0) / 2.0, t.pos.x, t.galley.text().replace('\n', " / ")));
+                }
+                _ => {}
+            }
+        }
+    }
+    words.sort_by(|a, b| a.0.total_cmp(&b.0));
+    let mut rows: Vec<(f32, Vec<(f32, String)>)> = vec![];
+    for (y, x, t) in words {
+        match rows.last_mut() {
+            Some((at, row)) if y - *at < 8.0 => row.push((x, t)),
+            _ => rows.push((y, vec![(x, t)])),
+        }
+    }
+    rows.iter_mut().fold(String::new(), |mut out, (_, row)| {
+        row.sort_by(|a, b| a.0.total_cmp(&b.0));
+        out.push_str(&row.iter().map(|(_, t)| t.as_str()).collect::<Vec<_>>().join(" | "));
+        out.push('\n');
+        out
+    })
+}
+
+/// The same checks on real saves, whose names and numbers are longer than the made-up ones:
+/// `SAVE_EDITOR_SCAN` is a list of files. `LAYOUT_LANG` picks the language, and with
+/// `LAYOUT_TEXT=<folder>` the text of every screen is written there, a file for each save.
+#[test]
+#[ignore]
+fn real_saves_lay_out_evenly() {
+    let lang = std::env::var("LAYOUT_LANG").unwrap_or_else(|_| "en".into());
+    let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).expect("the list of files");
+    let text = std::env::var_os("LAYOUT_TEXT").map(std::path::PathBuf::from);
+    let height = std::env::var("LAYOUT_HEIGHT").ok().and_then(|h| h.parse().ok()).unwrap_or(3000.0);
+    for (n, path) in list.lines().map(str::trim).filter(|l| !l.is_empty()).enumerate() {
+        let (path, lang, text) = (path.to_string(), lang.clone(), text.clone());
+        // A save read deep inside itself needs the room the window's thread has.
+        let done = std::thread::Builder::new().stack_size(64 << 20).spawn(move || {
+            crate::i18n::set(Some(&lang));
+            let Ok(raw) = std::fs::read(&path) else { return };
+            let d = decode_with(&raw, &Options::for_path(std::path::Path::new(&path)));
+            let game = match &d.content {
+                Content::Tree(t) => game_ui::detect(&t.kind_name, &t.view),
+                Content::Json { value, .. } => game_ui::detect("JSON", value),
+                _ => None,
+            };
+            let Some(game) = game else { return println!("NOSCREEN\t{path}") };
+            let f = Fixture { game, name: screen_name(game), source: "sample", doc: Some(d), root: Value::Null };
+            let ctx = new_ctx();
+            for w in [WIDE, PHONE] {
+                for b in check_screen(&ctx, &f, w).0 {
+                    if !allowed(&f.name, &b) {
+                        println!("LAYOUT\t{}\t{path}\t{w}\t{b}", f.name);
+                    }
+                }
+            }
+            if let Some(dir) = text {
+                let ctx = new_ctx();
+                for _ in 0..2 {
+                    draw_high(&ctx, &f, WIDE, height, None);
+                }
+                let editable = f.doc.as_ref().map_or(0, |d| if let Content::Tree(t) = &d.content { t.editable.len() } else { 1 });
+                let out = format!("# {}\n# {path}\n# {editable} values can be changed\n{}", f.name, text_of(&draw_high(&ctx, &f, WIDE, height, None)));
+                std::fs::write(dir.join(format!("{n:04}.txt")), out).unwrap();
+            }
+            println!("OK\t{}\t{path}", f.name);
+        });
+        if done.unwrap().join().is_err() {
+            println!("PANIC\t{n}");
+        }
+    }
 }

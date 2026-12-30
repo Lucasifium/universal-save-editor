@@ -3,7 +3,7 @@ tab = "Characters"
 accent = [60, 80, 170]
 kind = "Final Fantasy IV Advance save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP."
+subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gil, and each character's HP and MP."
 
 [[sections]]
 title = "Slot 1"

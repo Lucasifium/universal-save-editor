@@ -188,30 +188,25 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         columns(ui, 360.0, 2, |ui, i| {
             if i == 0 {
                 panel(ui, "Level and vitals", |ui| {
-                    egui::Grid::new(("e33_char", &base)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-                        for (label, prefix) in [
-                            ("Level", "CurrentLevel"),
-                            ("Experience", "CurrentExperience"),
-                            ("Available action points", "AvailableActionPoints"),
-                            ("Current HP", "CurrentHP"),
-                            ("Current MP", "CurrentMP"),
-                            ("Lumina from Colours of Lumina", "LuminaFromConsumables"),
-                        ] {
-                            if let Some(k) = find(cx, &base, prefix) {
-                                cx.grid_row(ui, label, &join(&base, &k), 110.0);
-                            }
-                        }
-                    });
+                    let rows: Vec<(&str, String, f32)> = [
+                        ("Level", "CurrentLevel"),
+                        ("Experience", "CurrentExperience"),
+                        ("Available action points", "AvailableActionPoints"),
+                        ("Current HP", "CurrentHP"),
+                        ("Current MP", "CurrentMP"),
+                        ("Lumina from Colours of Lumina", "LuminaFromConsumables"),
+                    ]
+                    .into_iter()
+                    .filter_map(|(label, prefix)| Some((label, join(&base, &find(cx, &base, prefix)?), 110.0)))
+                    .collect();
+                    cx.value_grid(ui, ("e33_char", &base), &rows);
                     ui.weak(tr("Levels don't follow experience by themselves: set both."));
                 });
             } else if let Some(k) = find(cx, &base, "AssignedAttributePoints") {
                 let ab = join(&base, &k);
                 panel(ui, "Attribute points", |ui| {
-                    egui::Grid::new(("e33_attr", &base)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-                        for a in keys(cx, &ab) {
-                            cx.grid_row(ui, &attribute(&a), &join(&ab, &a), 90.0);
-                        }
-                    });
+                    let rows: Vec<_> = keys(cx, &ab).iter().map(|a| (attribute(a), join(&ab, a), 90.0)).collect();
+                    cx.value_grid(ui, ("e33_attr", &base), &rows);
                 });
             }
         });

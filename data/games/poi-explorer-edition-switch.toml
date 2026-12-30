@@ -6,7 +6,7 @@ markers = ["/PlayerData/0/Flags", "/GenericData/NewGamePlusUnlocked"]
 subtitle = '''poi_save from the game's save data. Coins, tools and totals of all three save slots. Close the game first.'''
 
 [[sections]]
-title = "New Game Plus"
+title = "New game plus"
 rows = [
     ["Unlocked", "/GenericData/NewGamePlusUnlocked"],
     ["Finished", "/GenericData/NewGamePlusComplete"],

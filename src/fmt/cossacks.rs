@@ -27,19 +27,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() < at + NATIONS * STORE {
         return Err("the save ends early".into());
     }
+    // Places without a nation are left out, unless every store was emptied.
+    let empty = |n: usize| d[at + STORE * n..][..STORE].iter().all(|b| *b == 0);
+    let none = (0..NATIONS).all(empty);
     let mut b = Builder::new(d);
-    for nation in 0..NATIONS {
+    for nation in (0..NATIONS).filter(|&n| none || !empty(n)) {
         let store = at + STORE * nation;
-        if d[store..store + STORE].iter().all(|b| *b == 0) {
-            continue;
-        }
         let row = format!("Nation {}", nation + 1);
         for (i, name) in NAMES.iter().enumerate() {
             b.ranged(&["Nations", &row, name], store + 4 * i, Kind::I32, 0, MOST);
         }
-    }
-    if b.is_empty() {
-        return Err("no nation has anything yet".into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
 }
@@ -73,6 +70,17 @@ mod tests {
         let new = doc.to_bytes().unwrap();
         assert_eq!(new.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
         assert_eq!(parse(&new).unwrap().view["Nations"]["Nation 2"]["Gold"], json!(50_000));
+    }
+
+    #[test]
+    fn emptied_stores_can_be_filled_again() {
+        let mut d = save();
+        let at = d.len() - 300 - NATIONS * STORE;
+        d[at..at + NATIONS * STORE].fill(0);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Nations"].as_object().unwrap().len(), NATIONS);
+        doc.set("/Nations/Nation 1/Gold", json!(5)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Nations"].as_object().unwrap().len(), 1);
     }
 
     #[test]

@@ -107,11 +107,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                             cx.set(&format!("{base}/Experience"), Value::from(need));
                         }
                     }
-                    egui::Grid::new(("ffr_char", t)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
-                        for (label, key) in [("Experience", "Experience"), ("HP", "HitPoint"), ("MP", "MagicPoint"), ("Enemies defeated", "defeatUnitNum")] {
-                            cx.grid_row(ui, label, &format!("{base}/{key}"), 110.0);
-                        }
-                    });
+                    let rows = [("Experience", "Experience"), ("HP", "HitPoint"), ("MP", "MagicPoint"), ("Enemies defeated", "defeatUnitNum")]
+                        .map(|(label, key)| (label, format!("{base}/{key}"), 110.0));
+                    cx.value_grid(ui, ("ffr_char", t), &rows);
                     ui.weak(tr("The game may recalculate level and stats from experience."));
                 });
             } else {
@@ -130,10 +128,10 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                                 ui.end_row();
                             }
                         }
-                        for j in 0..count(cx, &format!("{base}/baseParameterList")) {
-                            cx.grid_row(ui, &trf("Bonus stat {0}", &[&j]), &format!("{base}/baseParameterList/{j}"), 90.0);
-                        }
                     });
+                    ui.add_space(6.0);
+                    let rows: Vec<_> = (0..count(cx, &format!("{base}/baseParameterList"))).map(|j| (trf("Bonus stat {0}", &[&j]), format!("{base}/baseParameterList/{j}"), 90.0)).collect();
+                    cx.value_grid(ui, ("ffr_bonus", t), &rows);
                 });
             }
         });

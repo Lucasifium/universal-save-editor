@@ -130,6 +130,8 @@ fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, "Equipment", |ui| {
         let who = &who[crate::game_ui::name_tabs(ui, "ffx_gear_who", &who).min(who.len() - 1)];
+        ui.add_space(4.0);
+        ui.weak(tr("Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed."));
         for kind in ["Weapons", "Armor"] {
             ui.add_space(6.0);
             ui.strong(crate::i18n::tr_any(kind));
@@ -174,7 +176,6 @@ fn ffx_gear(ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         }
-        ui.weak(tr("Save after adding a piece and it joins the list, ready for abilities. The gear of Seymour and the aeons isn't listed."));
     });
 }
 

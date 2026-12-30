@@ -13,6 +13,6 @@ rows = [
 ]
 
 [[lists]]
-title = "Job Points"
+title = "Job points"
 path = "/Job Points"
 shape = "map"

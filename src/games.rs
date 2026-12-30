@@ -4474,6 +4474,7 @@ pub fn shown_counts() -> (usize, usize) {
 }
 
 /// "1500+ PC games and 200+ console games".
+#[cfg(test)]
 pub fn count_label() -> String {
     let (pc, console) = shown_counts();
     format!("{pc}+ PC games and {console}+ console games")

@@ -131,39 +131,42 @@ fn equipment(ui: &mut Ui, cx: &mut GameCtx) {
     let have = carried(cx);
     let item = |cx: &GameCtx, n: usize| cx.get(&format!("{BAG}/{n}")).cloned().unwrap_or_default();
     panel(ui, tr("Equipment"), |ui| {
-        egui::Grid::new("mcd_worn").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
-            for (i, (slot, kind)) in SLOTS.into_iter().enumerate() {
-                let label = match i {
-                    0 => tr("Melee weapon").to_string(),
-                    1 => tr("Armor").to_string(),
-                    2 => tr("Ranged weapon").to_string(),
-                    _ => format!("{} {}", tr("Artifact"), i - 2),
-                };
-                let Some((now, _)) = have.iter().find(|(n, _)| item(cx, *n)["equipmentSlot"] == slot).copied() else { continue };
-                cx.label_as_is(ui, &label, &format!("{BAG}/{now}"));
-                let mut list: Vec<(usize, String)> = vec![];
-                for (n, k) in have.iter().filter(|(n, k)| k.0 == kind && (*n == now || !item(cx, *n)["inventoryIndex"].is_null())) {
-                    let e = item(cx, *n);
-                    let mut name = format!("{}, {}, {}", k.2, tr_rarity(e["rarity"].as_str().unwrap_or("")), shown_power(e["power"].as_f64().unwrap_or(1.0)));
-                    let twins = list.iter().filter(|l| l.1 == name || l.1.starts_with(&format!("{name} ("))).count();
-                    if twins > 0 {
-                        name = format!("{name} ({})", twins + 1);
+        row_columns(ui, 440.0, SLOTS.len(), |ui, range, col| {
+            egui::Grid::new(("mcd_worn", col)).num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
+                for i in range {
+                    let (slot, kind) = SLOTS[i];
+                    let label = match i {
+                        0 => tr("Melee weapon").to_string(),
+                        1 => tr("Armor").to_string(),
+                        2 => tr("Ranged weapon").to_string(),
+                        _ => format!("{} {}", tr("Artifact"), i - 2),
+                    };
+                    let Some((now, _)) = have.iter().find(|(n, _)| item(cx, *n)["equipmentSlot"] == slot).copied() else { continue };
+                    cx.label_as_is(ui, &label, &format!("{BAG}/{now}"));
+                    let mut list: Vec<(usize, String)> = vec![];
+                    for (n, k) in have.iter().filter(|(n, k)| k.0 == kind && (*n == now || !item(cx, *n)["inventoryIndex"].is_null())) {
+                        let e = item(cx, *n);
+                        let mut name = format!("{}, {}, {}", k.2, tr_rarity(e["rarity"].as_str().unwrap_or("")), shown_power(e["power"].as_f64().unwrap_or(1.0)));
+                        let twins = list.iter().filter(|l| l.1 == name || l.1.starts_with(&format!("{name} ("))).count();
+                        if twins > 0 {
+                            name = format!("{name} ({})", twins + 1);
+                        }
+                        list.push((*n, name));
                     }
-                    list.push((*n, name));
-                }
-                list.sort_by(|a, b| a.1.cmp(&b.1));
-                let was = list.iter().find(|l| l.0 == now).map_or(String::new(), |l| l.1.clone());
-                let names: Vec<String> = list.iter().map(|l| l.1.clone()).collect();
-                if let Some(to) = choice_editor_named(ui, slot, &was, &names, 260.0, &label) {
-                    if let Some(&(n, _)) = list.iter().find(|l| to == l.1.as_str() && l.0 != now) {
-                        if let Some((a, b)) = swapped(&item(cx, now), &item(cx, n)) {
-                            cx.set(&format!("{BAG}/{now}"), a);
-                            cx.set(&format!("{BAG}/{n}"), b);
+                    list.sort_by(|a, b| a.1.cmp(&b.1));
+                    let was = list.iter().find(|l| l.0 == now).map_or(String::new(), |l| l.1.clone());
+                    let names: Vec<String> = list.iter().map(|l| l.1.clone()).collect();
+                    if let Some(to) = choice_editor_named(ui, slot, &was, &names, 260.0, &label) {
+                        if let Some(&(n, _)) = list.iter().find(|l| to == l.1.as_str() && l.0 != now) {
+                            if let Some((a, b)) = swapped(&item(cx, now), &item(cx, n)) {
+                                cx.set(&format!("{BAG}/{now}"), a);
+                                cx.set(&format!("{BAG}/{n}"), b);
+                            }
                         }
                     }
+                    ui.end_row();
                 }
-                ui.end_row();
-            }
+            });
         });
         ui.weak(tr("Only items you carry are listed."));
     });

@@ -155,21 +155,23 @@ fn boxes(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, tr("Boxes to open"), |ui| {
-        egui::Grid::new("fos_boxes").num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
-            for (name, kind) in BOX_KINDS {
-                let was = list.iter().filter(|v| v.as_i64() == Some(kind)).count();
-                let mut now = was;
-                ui.label(tr(name));
-                let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(0..=999).clamp_existing_to_range(false).speed(0.2));
-                r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
-                if now != was {
-                    let next = catalog::settled(cx, BOXES, with_boxes(&list, kind, now));
-                    let n = next.as_array().map_or(0, Vec::len);
-                    cx.set(BOXES, next);
-                    cx.set("/vault/LunchBoxesCount", n.into());
+        super::row_columns(ui, 300.0, BOX_KINDS.len(), |ui, range, col| {
+            egui::Grid::new(("fos_boxes", col)).num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
+                for &(name, kind) in &BOX_KINDS[range] {
+                    let was = list.iter().filter(|v| v.as_i64() == Some(kind)).count();
+                    let mut now = was;
+                    ui.label(tr(name));
+                    let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(0..=999).clamp_existing_to_range(false).speed(0.2));
+                    r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
+                    if now != was {
+                        let next = catalog::settled(cx, BOXES, with_boxes(&list, kind, now));
+                        let n = next.as_array().map_or(0, Vec::len);
+                        cx.set(BOXES, next);
+                        cx.set("/vault/LunchBoxesCount", n.into());
+                    }
+                    ui.end_row();
                 }
-                ui.end_row();
-            }
+            });
         });
     });
 }

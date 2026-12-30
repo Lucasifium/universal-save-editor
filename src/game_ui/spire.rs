@@ -141,21 +141,23 @@ fn potions(ui: &mut Ui, cx: &mut GameCtx) {
         cx.row_fixed(ui, "Potion slots", "/potion_slots", 130.0, 60.0);
         // The game keeps one entry per slot; a save with more slots than entries gets the rest here.
         let slots = cx.int("/potion_slots").unwrap_or(0).clamp(0, 20) as usize;
-        for n in 0..held.len().max(slots) {
-            let id = held.get(n).and_then(Value::as_str).unwrap_or(EMPTY_POTION.0);
-            ui.horizontal(|ui| {
-                ui.allocate_ui_with_layout(egui::vec2(130.0, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
-                    ui.set_width(130.0);
-                    ui.label(trf("Inventory slot {0}", &[&(n + 1)]));
+        super::row_columns(ui, 360.0, held.len().max(slots), |ui, range, _| {
+            for n in range {
+                let id = held.get(n).and_then(Value::as_str).unwrap_or(EMPTY_POTION.0);
+                ui.horizontal(|ui| {
+                    ui.allocate_ui_with_layout(egui::vec2(130.0, 22.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+                        ui.set_width(130.0);
+                        ui.label(trf("Inventory slot {0}", &[&(n + 1)]));
+                    });
+                    if let Some(new) = pick(ui, &format!("sts_potion{n}"), &list, &(if id == EMPTY_POTION.0 { tr("Empty slot").to_string() } else { name_of(&list, id) }), 200.0, &trf("Inventory slot {0}", &[&(n + 1)])) {
+                        let mut all = held.clone();
+                        all.resize(all.len().max(n + 1), json!(EMPTY_POTION.0));
+                        all[n] = json!(new);
+                        cx.set("/potions", Value::Array(all));
+                    }
                 });
-                if let Some(new) = pick(ui, &format!("sts_potion{n}"), &list, &(if id == EMPTY_POTION.0 { tr("Empty slot").to_string() } else { name_of(&list, id) }), 200.0, &trf("Inventory slot {0}", &[&(n + 1)])) {
-                    let mut all = held.clone();
-                    all.resize(all.len().max(n + 1), json!(EMPTY_POTION.0));
-                    all[n] = json!(new);
-                    cx.set("/potions", Value::Array(all));
-                }
-            });
-        }
+            }
+        });
     });
 }
 

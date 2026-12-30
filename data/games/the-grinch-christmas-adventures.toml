@@ -18,7 +18,7 @@ cols = [
 title = "Puzzles solved"
 path = "/Puzzles solved"
 cols = [
-    ["Double Jump", "/Double Jump"],
+    ["Double jump", "/Double Jump"],
     ["Candy Lasso", "/Candy Lasso"],
     ["Snowboard", "/Snowboard"],
     ["Heart 1", "/Heart 1"],

@@ -19,6 +19,7 @@ rows = [
 title = "Subchips"
 path = "/Subchips"
 cols = [["Quantity", ""]]
+names = [["MiniEnrg", "MiniEnrg"], ["FullEnrg", "FullEnrg"], ["SneakRun", "SneakRun"], ["LocEnemy", "LocEnemy"]]
 
 [[tables]]
 title = "Battle Chips"

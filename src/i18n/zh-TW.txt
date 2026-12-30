@@ -13100,6 +13100,9 @@ Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill p
 Your mouse
 = 你的老鼠
 
+Challenge Mode
+= 挑戰模式
+
 Challenge mode
 = 挑戰模式
 
@@ -15091,17 +15094,11 @@ Bonus Strength
 Bonus Magic
 = 魔法加成
 
-Bonus Defense
-= 防禦加成
-
-Bonus Speed
+Bonus speed
 = 速度加成
 
 Bonus Spirit
 = 精神加成
-
-Bonus Vitality
-= 體力加成
 
 Bonus Luck
 = 幸運加成
@@ -17192,10 +17189,10 @@ Bonus MP
 = 加成 MP
 
 Bonus agility
-= 加成敏捷
+= 敏捷加成
 
 Bonus defense
-= 加成防禦
+= 防禦加成
 
 Bonus experience
 = 加成經驗
@@ -17204,10 +17201,10 @@ Bonus intelligence
 = 加成智力
 
 Bonus luck
-= 加成幸運
+= 幸運加成
 
 Bonus magic
-= 加成魔力
+= 魔法加成
 
 Bonus max HP
 = 加成最大 HP
@@ -17219,13 +17216,13 @@ Bonus power
 = 加成威力
 
 Bonus spirit
-= 加成精神
+= 精神加成
 
 Bonus strength
-= 加成力量
+= 力量加成
 
 Bonus vitality
-= 加成體質
+= 體力加成
 
 Boo Biscuit
 = Boo Biscuit
@@ -20523,9 +20520,6 @@ Missiles
 Missiles (max)
 = 導彈(最大)
 
-MissionControl
-= MissionControl
-
 Missions
 = 任務
 
@@ -20862,8 +20856,8 @@ No worlds found in this save.
 Nobility
 = 貴族
 
-NobleMetals
-= NobleMetals
+Noble metals
+= 貴金屬
 
 Nobody is in the party in this file.
 = 此檔案中隊伍裡沒有人。
@@ -27637,6 +27631,9 @@ Tess exchange tickets
 The script variables of the save (chapter, quest and story flags) and the dialogue flags. Attributes and items are in WORLD.SAV, which is not covered.
 = 存檔的腳本變數(章節、任務和劇情標記)與對話標記。屬性和物品位於 WORLD.SAV 中，暫不支援。
 
+Silver Points
+= 銀點數
+
 Silver points
 = 銀點
 
@@ -28196,12 +28193,6 @@ Yellow Gem
 = 黃色寶石
 
 # src/game_ui/simple/specs.rs (first-batch screens)
-SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata. Gems, Crystals, Growth Points, Skill Orbs (lower only), weapon elements and officers' skill points.
-= Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata 中的 SAVEDATA.BIN（原版）或 SAVEDATAU.BIN（Ultimate）。可修改寶石、水晶、成長點數、技能寶珠（只能調低）、武器元素和武將技能點。
-
-SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
-= Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata 中的 SAVEDATA0000.dat。可修改金幣、戰略書和每名武將的五項屬性加成。
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = 請先關閉遊戲並關閉 Steam 雲存檔。遊戲的兩個總和檢查碼會被重新寫入。選擇難度時會寫入遊戲儲存難度的每一處。
@@ -36950,9 +36941,6 @@ Close the emulator first. Health is in sixteenths of a heart. When a slot has an
 Close the emulator first. The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.
 = 請先關閉模擬器。顯示的是每個檔案最新的存檔。最大 HP 和最大 FP 包含已裝備的 HP Plus 與 FP Plus 徽章；儲存時據此算出基礎值。每個編輯過的存檔的兩個總和檢查碼都會重新計算。
 
-Coins Earned
-= 賺取的金幣
-
 Couple's Mask
 = 夫妻面具
 
@@ -40661,12 +40649,6 @@ Food, seafood and crafting materials (up to 999 each), the valuables (virtue, to
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Frank 的等級、PP、最大生命值和技能。儲存時會更新各資料塊的總和檢查碼。
 
-GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
-= 來自 Documents\KoeiTecmo\A18\SAVEDATA 的 GAMEDATA 存檔位檔案（2017 年原版）。Cole；物品品質和配方保持不變。
-
-GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
-= 來自 Documents\KoeiTecmo\A17\SAVEDATA 的 GAMEDATA00 至 GAMEDATA30（2017 年原版）。Cole 和 Tess 交換票券；物品品質和配方保持不變。
-
 Only what you already have is listed, up to 99 of each.
 = 只列出你已擁有的，每種最多 99。
 
@@ -44161,47 +44143,29 @@ An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot
 Slot 1: General
 = 存檔位 1: 常規
 
-Slot 1: Items
-= 存檔位 1: 物品
-
-Slot 1: Quest items
+Slot 1: quest items
 = 存檔位 1: 任務道具
 
-Slot 1: Dungeon keys
+Slot 1: dungeon keys
 = 存檔位 1: 迷宮鑰匙
-
-Slot 1: Options
-= 存檔位 1: 選項
 
 Slot 2: General
 = 存檔位 2: 常規
 
-Slot 2: Items
-= 存檔位 2: 物品
-
-Slot 2: Quest items
+Slot 2: quest items
 = 存檔位 2: 任務道具
 
-Slot 2: Dungeon keys
+Slot 2: dungeon keys
 = 存檔位 2: 迷宮鑰匙
-
-Slot 2: Options
-= 存檔位 2: 選項
 
 Slot 3: General
 = 存檔位 3: 常規
 
-Slot 3: Items
-= 存檔位 3: 物品
-
-Slot 3: Quest items
+Slot 3: quest items
 = 存檔位 3: 任務道具
 
-Slot 3: Dungeon keys
+Slot 3: dungeon keys
 = 存檔位 3: 迷宮鑰匙
-
-Slot 3: Options
-= 存檔位 3: 選項
 
 Slain monsters
 = 擊敗的怪物
@@ -44348,31 +44312,22 @@ Game screen: for each of the three slots health, heart pieces, rupees and wallet
 A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
 = GameCube 的 .gci 存檔(NTSC、PAL 或日版)。每個存檔位:心、盧比和錢包、裝備、道具、瓶子和炸彈袋、箭矢和種子以及光之淚。
 
-Slot 1: Equipment
-= 存檔位 1: 裝備
-
-Slot 1: Quantities
+Slot 1: quantities
 = 存檔位 1: 數量
 
-Slot 1: Light springs
+Slot 1: light springs
 = 存檔位 1: 光之泉
 
-Slot 2: Equipment
-= 存檔位 2: 裝備
-
-Slot 2: Quantities
+Slot 2: quantities
 = 存檔位 2: 數量
 
-Slot 2: Light springs
+Slot 2: light springs
 = 存檔位 2: 光之泉
 
-Slot 3: Equipment
-= 存檔位 3: 裝備
-
-Slot 3: Quantities
+Slot 3: quantities
 = 存檔位 3: 數量
 
-Slot 3: Light springs
+Slot 3: light springs
 = 存檔位 3: 光之泉
 
 Death count
@@ -47092,9 +47047,6 @@ Flower points
 
 Flower points (max)
 = 花朵點數(最大)
-
-Magic Attack
-= 魔法攻擊
 
 Magic Defense
 = 魔法防禦
@@ -50859,9 +50811,6 @@ Game screen: Mira, sepith, the levels of the characters and items by name. You c
 Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
 = 遊戲畫面：Mira、Sepith、VII班每名成員的等級、經驗、HP、EP、CP和九項屬性，以及按名稱列出的物品。可以添加沒有的物品
 
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
-= Saved Games\Falcom\ed8 中的 saveNNN.dat。Mira、Sepith、物品，以及每名成員的等級、經驗、HP、EP、CP和屬性。
-
 savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
 = savedata.dat 或 NNN_save.bin。隊伍、羈絆、Sepith和物品。
 
@@ -54018,6 +53967,9 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = 請先關閉模擬器。
+
+-1 means you don't have it. Close the emulator first.
+= -1 表示你沒有該物品。請先關閉模擬器。
 
 1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
 = AppData\\Roaming\\10tons\\Crimsonland\\profiles 中的 1.xml。擊殺數、射擊次數、最高分以及每種模式的遊玩次數。任務和武器在樹狀檢視中。請先關閉遊戲。
@@ -63780,9 +63732,6 @@ Growth items
 Bronze Points
 = 銅點數
 
-Silver Points
-= 銀點數
-
 Gold Points
 = 金點數
 
@@ -64197,8 +64146,8 @@ Ether defense
 Game screen: gold, and the level, HP, EP and stats of all eleven party members
 = 遊戲畫面：金幣，以及全部十一名隊員的等級、HP、EP 和屬性
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns.
-= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。生命值、每把武器的彈藥和攜帶上限、口糧、藥品和 Snake 的裝備。
+A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. -1 means you don't have it.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。生命值、每把武器的彈藥和攜帶上限、口糧、藥品和 Snake 的裝備。-1 表示你沒有該物品。
 
 Close the emulator first. A quantity of -1 means that Snake doesn't have the item.
 = 請先關閉模擬器。數量為 -1 表示 Snake 沒有該物品。
@@ -67286,9 +67235,6 @@ Bolt multiplier
 
 Challenge Mode available
 = 挑戰模式可用
-
-Challenge Mode
-= 挑戰模式
 
 Infinite health
 = 無限生命值
@@ -71646,8 +71592,8 @@ Bolin
 Bomb Run
 = Bomb Run
 
-Boss2
-= Boss2
+Boss 2
+= Boss 2
 
 BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
 = Belmont's Curse 的存檔資料夾 中的 BuildSave_0.sav。等級、經驗和強化碎片。請先關閉遊戲。
@@ -71658,8 +71604,8 @@ C scrolls
 Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
 = %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames 中的 Campaign.sav。MRP、分數和機庫欄位。請先關閉遊戲。
 
-CareLess
-= CareLess
+Care Less
+= Care Less
 
 Classy
 = Classy
@@ -71778,11 +71724,11 @@ Myriath
 Oni
 = Oni
 
-OrientalInsomniac
-= OrientalInsomniac
+Oriental Insomniac
+= Oriental Insomniac
 
-OrientalTechno
-= OrientalTechno
+Oriental Techno
+= Oriental Techno
 
 Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
 = %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames 中某個世界的 PlayerData 資料夾 中的 Player_<Steam id>.sav。金錢、需求、生命、技能和物品數量。請先關閉遊戲。
@@ -71823,8 +71769,8 @@ Saved money
 Smokin
 = Smokin
 
-SongOfTheSea
-= SongOfTheSea
+Song of the Sea
+= Song of the Sea
 
 Spins left
 = 剩餘旋轉
@@ -71934,17 +71880,17 @@ Game screen: your coins
 (open the file with the file browser)
 = （請用檔案瀏覽器開啟該檔案）
 
-RhythmWeightlifter
-= RhythmWeightlifter
+Rhythm Weightlifter
+= Rhythm Weightlifter
 
-OrientalDubstep
-= OrientalDubstep
+Oriental Dubstep
+= Oriental Dubstep
 
-IntimateH
-= IntimateH
+Intimate H
+= Intimate H
 
-GongXi
-= GongXi
+Gong Xi
+= Gong Xi
 
 Unreachable
 = Unreachable
@@ -71952,32 +71898,32 @@ Unreachable
 Pomeranian
 = Pomeranian
 
-SongOfTheSeaH
-= SongOfTheSeaH
+Song of the Sea H
+= Song of the Sea H
 
-BeansHopper
-= BeansHopper
+Beans Hopper
+= Beans Hopper
 
-MeetAndTweet
-= MeetAndTweet
+Meet and Tweet
+= Meet and Tweet
 
 Lounge
 = Lounge
 
-ClassyH
-= ClassyH
+Classy H
+= Classy H
 
-DistantDuet
-= DistantDuet
+Distant Duet
+= Distant Duet
 
-DistantDuetH
-= DistantDuetH
+Distant Duet H
+= Distant Duet H
 
 Lesmis
 = Lesmis
 
-BlackestLuxuryCar
-= BlackestLuxuryCar
+Blackest Luxury Car
+= Blackest Luxury Car
 
 Heldbeats
 = Heldbeats
@@ -71988,56 +71934,56 @@ Unbeatable
 Invisible
 = Invisible
 
-InvisibleH
-= InvisibleH
+Invisible H
+= Invisible H
 
 Steinway
 = Steinway
 
-KnowYou
-= KnowYou
+Know You
+= Know You
 
 Murmurs
 = Murmurs
 
-SparkLine
-= SparkLine
+Spark Line
+= Spark Line
 
-InsomniacHard
-= InsomniacHard
+Insomniac Hard
+= Insomniac Hard
 
-LuckyBreak
-= LuckyBreak
+Lucky Break
+= Lucky Break
 
 Freezeshot
 = Freezeshot
 
-VividStasis
-= VividStasis
+Vivid Stasis
+= Vivid Stasis
 
-FreezeshotH
-= FreezeshotH
+Freezeshot H
+= Freezeshot H
 
-AthleteTherapy
-= AthleteTherapy
+Athlete Therapy
+= Athlete Therapy
 
-StevensonsTango
-= StevensonsTango
+Stevenson's Tango
+= Stevenson's Tango
 
-AthleteFinale
-= AthleteFinale
+Athlete Finale
+= Athlete Finale
 
-HaileyDuet
-= HaileyDuet
+Hailey Duet
+= Hailey Duet
 
 Beatblock
 = Beatblock
 
-EdegaRave
-= EdegaRave
+Edega Rave
+= Edega Rave
 
-PaigesReckoning
-= PaigesReckoning
+Paige's Reckoning
+= Paige's Reckoning
 
 Blurred
 = Blurred
@@ -72927,7 +72873,7 @@ Minigames
 Game screen: duel locations and wins and losses
 = 遊戲畫面：決鬥地點、勝負場數
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations, wins and losses.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：決鬥地點、勝負場數。
 
 Locations
@@ -72966,7 +72912,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gilda and level and stats of the equipped weapons
 = 遊戲畫面：吉爾達、已裝備武器的等級和屬性
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda, and the level and stats of the equipped weapons.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：吉爾達、已裝備武器的等級和屬性。
 
 Chill
@@ -73011,7 +72957,7 @@ A Game Boy Advance save from an emulator or a cartridge. You can change gil and 
 Game screen: gil and HP and MP
 = 遊戲畫面：金幣、生命和MP
 
-A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+A Game Boy Advance save from an emulator or a cartridge. You can change gil, and each character's HP and MP.
 = Game Boy Advance 存檔，來自模擬器或卡帶。可以修改：金幣、生命和MP。
 
 Game screen: gold, lumber, and rucksack size
@@ -73251,52 +73197,52 @@ Final Fantasy II: Slot 3
 Final Fantasy II: Slot 3: characters
 = Final Fantasy II: 存檔位 3: 角色
 
-Slot 1: Hand moves
+Slot 1: hand moves
 = 存檔位 1: 手技
 
-Slot 1: Leg moves
+Slot 1: leg moves
 = 存檔位 1: 腿技
 
-Slot 1: Throws
+Slot 1: throws
 = 存檔位 1: 投技
 
-Slot 1: Capsule toys
+Slot 1: capsule toys
 = 存檔位 1: 扭蛋玩具
 
-Slot 2: Hand moves
+Slot 2: hand moves
 = 存檔位 2: 手技
 
-Slot 2: Leg moves
+Slot 2: leg moves
 = 存檔位 2: 腿技
 
-Slot 2: Throws
+Slot 2: throws
 = 存檔位 2: 投技
 
-Slot 2: Capsule toys
+Slot 2: capsule toys
 = 存檔位 2: 扭蛋玩具
 
-Slot 3: Hand moves
+Slot 3: hand moves
 = 存檔位 3: 手技
 
-Slot 3: Leg moves
+Slot 3: leg moves
 = 存檔位 3: 腿技
 
-Slot 3: Throws
+Slot 3: throws
 = 存檔位 3: 投技
 
-Slot 3: Capsule toys
+Slot 3: capsule toys
 = 存檔位 3: 扭蛋玩具
 
-Slot 4: Hand moves
+Slot 4: hand moves
 = 存檔位 4: 手技
 
-Slot 4: Leg moves
+Slot 4: leg moves
 = 存檔位 4: 腿技
 
-Slot 4: Throws
+Slot 4: throws
 = 存檔位 4: 投技
 
-Slot 4: Capsule toys
+Slot 4: capsule toys
 = 存檔位 4: 扭蛋玩具
 
 Slot 4: characters
@@ -74542,8 +74488,8 @@ Alpha Mods
 Omega Mods
 = Omega 模組
 
-The PlayStation 2 save. A gun's amount is what it is loaded with.
-= PlayStation 2 存檔。槍械的數量是已裝填的彈藥數。
+A save from the PlayStation 2, GameCube or Dreamcast. A gun's amount is what it is loaded with.
+= PlayStation 2、GameCube 或 Dreamcast 存檔。槍械的數量是已裝填的彈藥數。
 
 Steve
 = 史蒂夫
@@ -77248,9 +77194,6 @@ Skin 4
 The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
 = 解密後的 game0（每個存檔一個檔案）。吉爾、水晶點數、道具、幻石和素材。
 
-Crystal Points
-= 水晶點數
-
 Sets every material to 99, the most the game keeps of each.
 = 將每種素材設為 99，即遊戲允許持有的上限。
 
@@ -78210,16 +78153,16 @@ Laponette
 Minessa
 = Minessa
 
-Slot 1: Skills
+Slot 1: skills
 = 存檔位 1: 技能
 
-Slot 2: Skills
+Slot 2: skills
 = 存檔位 2: 技能
 
-Slot 3: Skills
+Slot 3: skills
 = 存檔位 3: 技能
 
-Slot 4: Skills
+Slot 4: skills
 = 存檔位 4: 技能
 
 save.001 and up
@@ -78282,7 +78225,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
 = 遊戲畫面：每名武將的能力和點數、武器經驗、物品、金幣、護衛點數
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold and bodyguard points.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：每名武將的能力和點數、武器經驗、物品、金幣、護衛點數。
 
 Game screen: items and stats of the officers you created
@@ -78294,7 +78237,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, items
 = 遊戲畫面：每名武將的能力和點數、物品
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, and items.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：每名武將的能力和點數、物品。
 
 Game screen: money, samurai points, weapon stats, and items
@@ -78330,7 +78273,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gella, every character's level, experience, HP and MP, items
 = 遊戲畫面：蓋拉、每名角色的等級、經驗、HP 和 MP、物品
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, and items.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：蓋拉、每名角色的等級、經驗、HP 和 MP、物品。
 
 Game screen: levels and mission ratings
@@ -78351,7 +78294,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
 = 遊戲畫面：金錢、每個角色的等級、經驗和能力、物品、裝備、魔法、魔力蛋、技能、技能書
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills and skill books.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢、每個角色的等級、經驗和能力、物品、裝備、魔法、魔力蛋、技能、技能書。
 
 Game screen: ammo of every sub-weapon and enemies defeated
@@ -78363,7 +78306,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
 = 遊戲畫面：吉爾、冒險團點數、冒險團的才能、每個單位的等級和能力、裝備
 
-The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, and equipment.
 = 模擬器中的卡帶存檔。可以修改：吉爾、冒險團點數、冒險團的才能、每個單位的等級和能力、裝備。
 
 Game screen: gil, artifacts, materials, food, and designs
@@ -79589,16 +79532,16 @@ Mix Flower
 Slot 2: Bros. Items
 = 存檔位 2: 兄弟道具
 
-Slot 1: Clothing
+Slot 1: clothing
 = 存檔位 1: 服裝
 
-Slot 1: Badges
+Slot 1: badges
 = 存檔位 1: 徽章
 
-Slot 2: Clothing
+Slot 2: clothing
 = 存檔位 2: 服裝
 
-Slot 2: Badges
+Slot 2: badges
 = 存檔位 2: 徽章
 
 Game screen: lives and E-Crystals, for each slot
@@ -79883,7 +79826,7 @@ Board records
 Game screen: money, level and experience, items
 = 遊戲畫面：金錢、等級和經驗、物品
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level, experience and items.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢、等級和經驗、物品。
 
 Game screen: options and extras
@@ -79898,7 +79841,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: health and armor, flashlight, ammo
 = 遊戲畫面：生命值和護甲、手電筒、彈藥
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health, armor, the flashlight and ammo.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：生命值和護甲、手電筒、彈藥。
 
 Endless Demolition Shots
@@ -80674,9 +80617,6 @@ Hint
 
 Infinite mode
 = 無盡模式
-
-Job Points
-= 職業點數
 
 Letters
 = 信件
@@ -83338,9 +83278,6 @@ Danielle's weapons
 Vampire Gun
 = 吸血槍
 
-Life Force
-= 生命之力
-
 Laser Trip Bombs
 = 雷射絆雷
 
@@ -85162,9 +85099,6 @@ Sub Cards
 Game screen: rupees
 = 遊戲畫面：盧比
 
-Game screen: duel points
-= 遊戲畫面：決鬥點數
-
 Game screen: gold, experience and stats of every saved game
 = 遊戲畫面：每個存檔的金幣、經驗和屬性
 
@@ -85179,12 +85113,6 @@ Game screen: money and stars
 
 Game screen: ore and each unit's experience
 = 遊戲畫面：礦石以及每個單位的經驗
-
-Slot 2: units
-= 存檔位 2: 單位
-
-Slot 1: units
-= 存檔位 1: 單位
 
 Game screen: money and recovery items
 = 遊戲畫面：金錢和恢復道具
@@ -86025,3 +85953,210 @@ Game screen: money, ore, samurai points, health and vitality, items, and every w
 
 Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
 = 遊戲畫面：金幣、賭場籌碼、每個角色和使魔的等級、HP、MP 和六項屬性
+
+This save was made with Games for Windows - Live and is locked to an account, so it can only be viewed.
+= 此存檔由 Games for Windows - Live 建立並綁定到帳戶，因此只能檢視。
+
+Muerta East
+= Muerta East
+
+Tacaño Research Facility
+= 塔卡諾研究設施
+
+Nail upgrades
+= 骨釘升級
+
+Nail damage
+= 骨釘傷害
+
+Geo in the bank
+= 存在銀行的吉歐
+
+God Mode level
+= 上帝模式等級
+
+Vessel fragments
+= 容器碎片
+
+Daily luck
+= 每日運氣
+
+Favorite thing
+= 最喜歡的東西
+
+Item slots
+= 物品欄位
+
+Status effect damage
+= 狀態效果傷害
+
+Mining speed
+= 採礦速度
+
+Move speed
+= 移動速度
+
+Max HP (extra)
+= 最大生命值(額外)
+
+Gold paid to Renon
+= 付給Renon的金幣
+
+Star Coins found
+= 找到的星星硬幣
+
+Star Coins spent
+= 花掉的星星硬幣
+
+Extra level
+= 額外關卡
+
+Secret level
+= 秘密關卡
+
+Max spirit
+= 最大氣力
+
+Highest TP
+= 最高TP
+
+Thief level
+= 盜賊等級
+
+Great power score
+= 列強分數
+
+Max manpower
+= 最大人力
+
+Max sailors
+= 最大水手
+
+League Points
+= 聯盟點數
+
+Sword Level
+= 劍的等級
+
+Shield Level
+= 盾的等級
+
+Bracelet Level
+= 手鐲的等級
+
+All modes completed
+= 所有模式已完成
+
+Magician Mode unlocked
+= 魔法師模式已解鎖
+
+Fighter Mode unlocked
+= 鬥士模式已解鎖
+
+Shooter Mode unlocked
+= 射手模式已解鎖
+
+Thief Mode unlocked
+= 盜賊模式已解鎖
+
+Health kits
+= 醫療包
+
+Talk to animals
+= 與動物交談
+
+Talk to humans
+= 與人類交談
+
+Hunger (3 is fed, 0 is starving)
+= 飢餓(3為吃飽，0為挨餓)
+
+Knocked out (time)
+= 昏迷(時間)
+
+Life, in eighths
+= 生命(以八分之一計)
+
+Highest life, in eighths
+= 最高生命(以八分之一計)
+
+Magic, in eighths
+= 魔力(以八分之一計)
+
+Highest magic, in eighths
+= 最高魔力(以八分之一計)
+
+Chest slot
+= 胸部欄位
+
+Legs slot
+= 腿部欄位
+
+Head slot
+= 頭部欄位
+
+Back slot
+= 背部欄位
+
+Chest cosmetic slot
+= 胸部外觀欄位
+
+Legs cosmetic slot
+= 腿部外觀欄位
+
+Head cosmetic slot
+= 頭部外觀欄位
+
+Back cosmetic slot
+= 背部外觀欄位
+
+Inspection tool
+= 檢查工具
+
+Paint tool
+= 塗色工具
+
+Wire tool
+= 接線工具
+
+Beam axe
+= 物質槍
+
+Shield health {0}
+= 護盾生命值 {0}
+
+Quiver size {0}
+= 箭袋容量 {0}
+
+Kunai level {0}
+= 苦無等級 {0}
+
+Slot 1: movies
+= 存檔位 1: 影片
+
+Slot 1: minigames
+= 存檔位 1: 小遊戲
+
+Slot 2: movies
+= 存檔位 2: 影片
+
+Slot 2: minigames
+= 存檔位 2: 小遊戲
+
+Slot 3: movies
+= 存檔位 3: 影片
+
+Slot 3: minigames
+= 存檔位 3: 小遊戲
+
+Slot 4: movies
+= 存檔位 4: 影片
+
+Slot 4: minigames
+= 存檔位 4: 小遊戲
+
+Slot 5: movies
+= 存檔位 5: 影片
+
+Slot 5: minigames
+= 存檔位 5: 小遊戲

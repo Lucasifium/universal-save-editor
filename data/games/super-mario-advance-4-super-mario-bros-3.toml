@@ -6,37 +6,37 @@ markers = []
 subtitle = '''Close the emulator first.'''
 
 [[sections]]
-title = "Slot 1: General"
+title = "Slot 1: general"
 rows = [
     ["Lives", "/Slot 1/General/Lives"],
     ["Coins", "/Slot 1/General/Coins"],
 ]
 
 [[tables]]
-title = "Slot 1: Items"
+title = "Slot 1: items"
 path = "/Slot 1/Items"
 cols = [["Item", "/Item"]]
 
 [[sections]]
-title = "Slot 2: General"
+title = "Slot 2: general"
 rows = [
     ["Lives", "/Slot 2/General/Lives"],
     ["Coins", "/Slot 2/General/Coins"],
 ]
 
 [[tables]]
-title = "Slot 2: Items"
+title = "Slot 2: items"
 path = "/Slot 2/Items"
 cols = [["Item", "/Item"]]
 
 [[sections]]
-title = "Slot 3: General"
+title = "Slot 3: general"
 rows = [
     ["Lives", "/Slot 3/General/Lives"],
     ["Coins", "/Slot 3/General/Coins"],
 ]
 
 [[tables]]
-title = "Slot 3: Items"
+title = "Slot 3: items"
 path = "/Slot 3/Items"
 cols = [["Item", "/Item"]]

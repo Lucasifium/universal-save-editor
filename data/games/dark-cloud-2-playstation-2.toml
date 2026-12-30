@@ -3,7 +3,7 @@ tab = "Weapons"
 accent = [70, 120, 180]
 kind = "Dark Cloud 2 save"
 markers = ["/General/Gilda", "/Weapons"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons."
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda, and the level and stats of the equipped weapons."
 tiles = [
     ["Gilda", "/General/Gilda"],
 ]

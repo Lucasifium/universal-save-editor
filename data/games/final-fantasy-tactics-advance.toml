@@ -26,8 +26,8 @@ cols = [
     ["MP", "/MP"],
     ["Weapon Attack", "/Weapon Attack"],
     ["Weapon Defense", "/Weapon Defense"],
-    ["Magic Power", "/Magic Power"],
-    ["Magic Resistance", "/Magic Resistance"],
+    ["Magic power", "/Magic Power"],
+    ["Magic resistance", "/Magic Resistance"],
     ["All abilities", "/All abilities"],
 ]
 

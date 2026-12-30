@@ -7,7 +7,7 @@ use super::simple::Spec;
 use super::{note_edited, panel, quick_action, row_columns, GameCtx};
 use crate::i18n::{tr, trf};
 use crate::widgets::{choice_editor_named, ListBox as _};
-use eframe::egui::{self, RichText, Ui};
+use eframe::egui::{self, Ui};
 use serde_json::{json, Value};
 
 fn text_of<'a>(v: &'a Value, key: &str) -> &'a str {
@@ -81,89 +81,91 @@ fn empty(old: &Value) -> Value {
 /// One group of slots as a table: item, count, quality and packaging, or the cash in it.
 fn slot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, group: &Slots, most_cash: f64) {
     let old = |v: &Value| text_of(v, "GameVersion").starts_with("0.3.");
-    egui::Grid::new(id).num_columns(5).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
-        for t in ["#", tr("Item"), tr("Count"), tr("Quality"), tr("Packaging")] {
-            ui.strong(t); // i18n-ok: translated above
-        }
-        ui.end_row();
-        for (n, (place, v)) in group.slots.iter().enumerate() {
-            let name = |what: &str| trf("Slot {0}: {1}", &[&(n + 1), &what]);
-            ui.weak((n + 1).to_string());
-            let key = format!("{id}_{n}");
-            if let Some(cash) = v.get("CashBalance").and_then(Value::as_f64) {
-                ui.label(tr("Cash"));
-                let mut c = cash;
-                let r = crate::widgets::drag_sized(ui, [110.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(0.0..=most_cash).clamp_existing_to_range(false).max_decimals(2).speed(10.0));
-                r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name(tr("Cash"))));
-                if c != cash && !super::only_left(&r, cash, c, most_cash, 2) {
-                    let mut new = v.clone();
-                    // The game keeps it as a 32-bit number.
-                    new["CashBalance"] = json!(f64::from(c as f32));
-                    cx.set(place, new);
-                }
-                ui.label("");
-                ui.label("");
-                ui.end_row();
-                continue;
-            }
-            let id_now = text_of(v, "ID");
-            let known = id_now.is_empty() || item(id_now).is_some() || v.get("PackagingID").is_some();
-            let now = item_name(id_now);
-            let none = tr("Empty").to_string();
-            let offered: Vec<&Item> = ITEMS.iter().filter(|i| !(i.4 && old(v))).collect();
-            let list: Vec<String> = std::iter::once(none.clone()).chain(offered.iter().map(|i| i.1.to_string())).collect();
-            if known {
-                if let Some(to) = choice_editor_named(ui, &key, &now, &list, 210.0, &name(tr("Item"))) {
-                    let to = to.as_str().unwrap_or_default();
-                    match offered.iter().find(|i| i.1 == to) {
-                        Some(i) => cx.set(place, entry(i, v)),
-                        None => cx.set(place, empty(v)),
-                    }
-                }
-            } else {
-                ui.label(&now); // i18n-ok: the game's own name
-            }
-            let count = v.get("Quantity").and_then(Value::as_i64).unwrap_or(0);
-            match stack(v).filter(|m| *m > 1) {
-                Some(most) => {
-                    let mut c = count;
-                    let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(1..=most).clamp_existing_to_range(false).speed(0.1));
-                    r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name(tr("Count"))));
-                    if c != count {
-                        let mut new = v.clone();
-                        new["Quantity"] = json!(c);
-                        cx.set(place, new);
-                    }
-                }
-                None if count > 0 => drop(ui.label(count.to_string())),
-                None => drop(ui.label("")),
-            }
-            match v.get("Quality").and_then(Value::as_str) {
-                Some(q) => {
-                    let list: Vec<String> = QUALITIES.iter().map(|q| q.to_string()).collect();
-                    if let Some(to) = choice_editor_named(ui, &format!("{key}_q"), q, &list, 110.0, &name(tr("Quality"))) {
-                        let mut new = v.clone();
-                        new["Quality"] = to;
-                        cx.set(place, new);
-                    }
-                }
-                None => drop(ui.label("")),
-            }
-            match v.get("PackagingID").and_then(Value::as_str) {
-                Some(p) => {
-                    let bare = tr("Not packaged").to_string();
-                    let shown = |p: &str| if p.is_empty() { bare.clone() } else { PACKAGES.iter().find(|x| x.0 == p).map_or(p, |x| x.1).to_string() };
-                    let list: Vec<String> = std::iter::once(bare.clone()).chain(PACKAGES.iter().map(|p| p.1.to_string())).collect();
-                    if let Some(to) = choice_editor_named(ui, &format!("{key}_p"), &shown(p), &list, 130.0, &name(tr("Packaging"))) {
-                        let mut new = v.clone();
-                        new["PackagingID"] = json!(PACKAGES.iter().find(|p| Some(p.1) == to.as_str()).map_or("", |p| p.0));
-                        cx.set(place, new);
-                    }
-                }
-                None => drop(ui.label("")),
+    row_columns(ui, 530.0, group.slots.len(), |ui, range, col| {
+        egui::Grid::new((id, col)).num_columns(5).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
+            for t in ["#", tr("Item"), tr("Count"), tr("Quality"), tr("Packaging")] {
+                ui.strong(t); // i18n-ok: translated above
             }
             ui.end_row();
-        }
+            for (n, (place, v)) in range.map(|n| (n, &group.slots[n])) {
+                let name = |what: &str| trf("Slot {0}: {1}", &[&(n + 1), &what]);
+                ui.weak((n + 1).to_string());
+                let key = format!("{id}_{n}");
+                if let Some(cash) = v.get("CashBalance").and_then(Value::as_f64) {
+                    ui.label(tr("Cash"));
+                    let mut c = cash;
+                    let r = crate::widgets::drag_sized(ui, [110.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(0.0..=most_cash).clamp_existing_to_range(false).max_decimals(2).speed(10.0));
+                    r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name(tr("Cash"))));
+                    if c != cash && !super::only_left(&r, cash, c, most_cash, 2) {
+                        let mut new = v.clone();
+                        // The game keeps it as a 32-bit number.
+                        new["CashBalance"] = json!(f64::from(c as f32));
+                        cx.set(place, new);
+                    }
+                    ui.label("");
+                    ui.label("");
+                    ui.end_row();
+                    continue;
+                }
+                let id_now = text_of(v, "ID");
+                let known = id_now.is_empty() || item(id_now).is_some() || v.get("PackagingID").is_some();
+                let now = item_name(id_now);
+                let none = tr("Empty").to_string();
+                let offered: Vec<&Item> = ITEMS.iter().filter(|i| !(i.4 && old(v))).collect();
+                let list: Vec<String> = std::iter::once(none.clone()).chain(offered.iter().map(|i| i.1.to_string())).collect();
+                if known {
+                    if let Some(to) = choice_editor_named(ui, &key, &now, &list, 210.0, &name(tr("Item"))) {
+                        let to = to.as_str().unwrap_or_default();
+                        match offered.iter().find(|i| i.1 == to) {
+                            Some(i) => cx.set(place, entry(i, v)),
+                            None => cx.set(place, empty(v)),
+                        }
+                    }
+                } else {
+                    ui.label(&now); // i18n-ok: the game's own name
+                }
+                let count = v.get("Quantity").and_then(Value::as_i64).unwrap_or(0);
+                match stack(v).filter(|m| *m > 1) {
+                    Some(most) => {
+                        let mut c = count;
+                        let r = crate::widgets::drag_sized(ui, [60.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut c).range(1..=most).clamp_existing_to_range(false).speed(0.1));
+                        r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name(tr("Count"))));
+                        if c != count {
+                            let mut new = v.clone();
+                            new["Quantity"] = json!(c);
+                            cx.set(place, new);
+                        }
+                    }
+                    None if count > 0 => drop(ui.label(count.to_string())),
+                    None => drop(ui.label("")),
+                }
+                match v.get("Quality").and_then(Value::as_str) {
+                    Some(q) => {
+                        let list: Vec<String> = QUALITIES.iter().map(|q| q.to_string()).collect();
+                        if let Some(to) = choice_editor_named(ui, &format!("{key}_q"), q, &list, 110.0, &name(tr("Quality"))) {
+                            let mut new = v.clone();
+                            new["Quality"] = to;
+                            cx.set(place, new);
+                        }
+                    }
+                    None => drop(ui.label("")),
+                }
+                match v.get("PackagingID").and_then(Value::as_str) {
+                    Some(p) => {
+                        let bare = tr("Not packaged").to_string();
+                        let shown = |p: &str| if p.is_empty() { bare.clone() } else { PACKAGES.iter().find(|x| x.0 == p).map_or(p, |x| x.1).to_string() };
+                        let list: Vec<String> = std::iter::once(bare.clone()).chain(PACKAGES.iter().map(|p| p.1.to_string())).collect();
+                        if let Some(to) = choice_editor_named(ui, &format!("{key}_p"), &shown(p), &list, 130.0, &name(tr("Packaging"))) {
+                            let mut new = v.clone();
+                            new["PackagingID"] = json!(PACKAGES.iter().find(|p| Some(p.1) == to.as_str()).map_or("", |p| p.0));
+                            cx.set(place, new);
+                        }
+                    }
+                    None => drop(ui.label("")),
+                }
+                ui.end_row();
+            }
+        });
     });
 }
 
@@ -400,9 +402,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx, s: &Spec) {
             let Some(group) = slots(cx.root, String::new(), "/Items") else { return };
             fill_buttons(ui, cx, std::slice::from_ref(&group));
             panel(ui, tr("Inventory"), |ui| {
-                slot_table(ui, cx, "schedule1_inventory", &group, 1e9);
+                ui.weak(tr("Pick an item to fill an empty slot. The last slot holds the cash you carry."));
                 ui.add_space(4.0);
-                ui.label(RichText::new(tr("Pick an item to fill an empty slot. The last slot holds the cash you carry.")).weak());
+                slot_table(ui, cx, "schedule1_inventory", &group, 1e9);
             });
         }
         STORAGE => {

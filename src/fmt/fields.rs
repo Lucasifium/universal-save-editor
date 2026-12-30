@@ -980,6 +980,13 @@ impl<'a> Builder<'a> {
         self.leaves.is_empty() && !self.shows
     }
 
+    /// Everything read so far is only shown.
+    pub fn lock(&mut self) {
+        self.leaves.clear();
+        self.editable.clear();
+        self.shows = true;
+    }
+
     /// The bytes given to `Builder::new` were taken out of `outer`; edits are put back with `put`.
     pub fn inside(&mut self, outer: &[u8], put: Wrap) {
         self.wrap = Some((Arc::new(outer.to_vec()), put));

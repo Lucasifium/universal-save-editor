@@ -624,19 +624,20 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
 }
 
 fn name_of(l: &List, id: &str) -> String {
+    // A list holds the game's own item codes; a map holds names the reader made.
+    let code = !matches!(l.shape, Shape::Map) && id.bytes().all(|b| b.is_ascii_alphanumeric());
     // Several of one item are told apart by the number after it: "ammo_9x18_fmj (box 12)".
     if let Some((of, n)) = id.strip_suffix(')').and_then(|s| s.rsplit_once(" (")).filter(|(of, _)| of.contains('_') && !of.contains(' ')) {
         return format!("{} ({})", name_of(l, of), n.trim_start_matches("box "));
     }
     // A map keyed by names (a binary save read by name) needs no table of names.
     if l.names.is_empty() && (matches!(l.shape, Shape::Map) || id.parse::<f64>().is_err()) {
-        // A list holds the game's own item codes; a map holds names the reader made.
-        let code = !matches!(l.shape, Shape::Map) && id.bytes().all(|b| b.is_ascii_alphanumeric());
         return if let Some(name) = readable_id(id) {
             name
         } else if id.starts_with('/') {
             short_item_name(id)
-        } else if code {
+        } else if code || id.contains('_') && !id.contains(' ') && id.starts_with(|c: char| c.is_ascii_alphabetic()) {
+            // "Item_0215" too.
             in_words(id)
         } else {
             capital(id)
@@ -647,7 +648,7 @@ fn name_of(l: &List, id: &str) -> String {
     }
     // Text ids (a game's own item names) read well in words; numeric ids get "Item <id>".
     l.names.iter().find(|(i, _)| *i == id).map_or_else(
-        || if id.parse::<f64>().is_ok() { format!("Item {id}") } else { readable_id(id).unwrap_or_else(|| capital(&short_item_name(id))) },
+        || if id.parse::<f64>().is_ok() { format!("Item {id}") } else { readable_id(id).unwrap_or_else(|| capital(&if code { in_words(id) } else { short_item_name(id) })) },
         |(_, n)| n.to_string(),
     )
 }
@@ -687,6 +688,7 @@ fn named_in_words(names: &[(&str, &str)], id: &str) -> Option<String> {
 /// A name without the colour and weight tags some games keep around it:
 /// `<color=#008000ff>Shotgun</color>` is "Shotgun".
 fn without_markup(name: String) -> String {
+    let name = if name.contains("&quot;") { name.replace("&quot;", "\"") } else { name };
     if !name.contains("</") {
         return name;
     }
@@ -918,13 +920,16 @@ fn max_gear_upgrades(ui: &Ui, cx: &mut GameCtx) {
 /// The Max button of one list, with the list's title in its label where the screen has several.
 fn max_button(ui: &Ui, cx: &mut GameCtx, l: &List, many: bool) {
     let Some(m) = &l.max else { return };
+    if !entries(cx, l).iter().any(|(id, p)| m.takes(item_part(id)) && cx.can_edit(p)) {
+        return;
+    }
     let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
     let mut label = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) }.to_string();
     if many {
         label = crate::i18n::labelled(&label, crate::i18n::tr_any(l.title));
     }
-    // The number only where every material goes to it.
-    if m.cap != 0 && m.caps.is_empty() {
+    // The number only where every material goes to it, and not for things that are found or not.
+    if m.cap > 1 && m.caps.is_empty() {
         label = format!("{label} ({})", m.cap);
     }
     if super::quick_button(ui, label, tip) {
@@ -946,7 +951,7 @@ pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
     let mut n = 0;
     for (id, p) in entries(cx, l) {
         let id = item_part(&id);
-        if !m.takes(id) {
+        if !m.takes(id) || !cx.can_edit(&p) {
             continue;
         }
         let mut cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);
@@ -1711,13 +1716,18 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             cx.choice_width(ui, paths()).unwrap_or_else(|| cx.box_width(ui, paths())).max(64.0)
                         })
                         .collect();
+                    let codes = named_by_codes(rows.iter().map(|(_, key, key_name)| row_name(cx, key, key_name)).collect::<Vec<_>>().iter().map(String::as_str));
                     // A row's name as stored, in full and as shown.
                     let names_of = |cx: &GameCtx, r: usize, key: &str, key_name: &String| {
                         let raw = row_name(cx, key, key_name);
                         let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
                         let name = without_markup(numbered_row(t, r, table_row_name(t, name)));
                         // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
-                        let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { readable_id(&name).unwrap_or_else(|| short_item_name(&name)) };
+                        let short = if t.names.iter().any(|(_, n)| *n == name) {
+                            name.clone()
+                        } else if codes {
+                            code_in_words(&name)
+                        } else { readable_id(&name).unwrap_or_else(|| short_item_name(&name)) };
                         (raw, name, short)
                     };
                     // Plain words such as "Handgun" and "Rifle" are translated; the game's own names of
@@ -1808,18 +1818,20 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));
                     // Names the game gives its own items are left as they are rather than translating
                     // the few that match a word of the editor.
-                    let translated = ffpr.is_none() && crate::i18n::current_index() != 0 && l.names.len() <= 100 && mostly_words(list.iter().map(|(id, _)| name_of(l, id)));
+                    let codes = matches!(l.shape, Shape::Map) && l.names.is_empty() && named_by_codes(list.iter().map(|(id, _)| id.as_str()));
+                    let name_of = |id: &str| if codes { code_in_words(id) } else { name_of(l, id) };
+                    let translated = ffpr.is_none() && crate::i18n::current_index() != 0 && l.names.len() <= 100 && mostly_words(list.iter().map(|(id, _)| name_of(id)));
                     let label = |name: &str| -> String { if translated { tr_text(name) } else { name.to_string() } };
                     let mut shown: Vec<(String, &String)> = list
                         .iter()
-                        .map(|(id, p)| (named(id).map_or_else(|| name_of(l, id), str::to_string), p))
-                        .filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q) || label(name).to_lowercase().contains(&q))
-                        .map(|(name, p)| (label(&name), p))
+                        .map(|(id, p)| (id, named(id).map_or_else(|| name_of(id), str::to_string), p))
+                        .filter(|(id, name, _)| q.is_empty() || name.to_lowercase().contains(&q) || label(name).to_lowercase().contains(&q) || id.to_lowercase().contains(&q))
+                        .map(|(_, name, p)| (label(&name), p))
                         .collect();
                     // A to Z, as the other lists of names are; entries without a name of their
                     // own ("Item 302") after the named ones. Each list keeps its rows in place
                     // while it is edited, as names don't change.
-                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && id.parse::<f64>().is_ok() && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
+                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && (id.parse::<f64>().is_ok() || is_hex_id(id)) && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
                     shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty;
                     // a long one scrolls in a box of steady size, as the other screens' lists do.
@@ -2176,6 +2188,20 @@ pub(crate) mod tests {
         assert_eq!(read("wpn_gauss_aes"), "Gauss Aes");
         assert_eq!(readable_id("Iron ore"), None);
         assert_eq!(readable_id("IronOre"), None);
+        assert!(named_by_codes(["GoldCoin", "FirstAidKit", "Pistol", "spaceGirl"].into_iter()));
+        assert!(!named_by_codes(["SolarBeam", "AncientPower", "PoisonPowder", "Ice Beam"].into_iter()), "names, one of them of two words");
+        assert!(!named_by_codes(["McCoy", "DeShawn", "LeBron", "VanDyke", "Anna"].into_iter()), "names of people");
+        assert!(named_by_codes(["MoonCompany", "CleverCompany", "SunCompany", "FE_LastCompany"].into_iter()));
+        assert!(named_by_codes(["arkanoid", "cowsprint", "bubbleShooter2"].into_iter()));
+        assert!(!named_by_codes(["anna", "tom", "eve"].into_iter()), "names a player typed");
+        assert_eq!(code_in_words("spaceGirl"), "Space Girl");
+        assert_eq!(code_in_words("arkanoid"), "Arkanoid");
+        assert_eq!(code_in_words("MoveAndBuild"), "Move and Build");
+        assert_eq!(code_in_words("MemoryCube02"), "Memory Cube 02");
+        assert_eq!(code_in_words("SMGAmmo"), "SMG Ammo");
+        assert_eq!(code_in_words("bLampLit"), "Lamp Lit");
+        assert_eq!(code_in_words("FE_LastCompany"), "FE Last Company");
+        assert_eq!(code_in_words("0401KKaraArrested"), "0401K Kara Arrested");
         let rounds = List { title: "Rounds", path: "/Rounds", shape: Shape::Map, names: &[("ammo_9x18_fmj", "9x18 mm")], max: None };
         assert_eq!(name_of(&rounds, "ammo_9x18_fmj (box 12)"), "9x18 mm (12)");
         assert_eq!(name_of(&rounds, "Medkit (large)"), "Medkit (large)");
@@ -2184,6 +2210,19 @@ pub(crate) mod tests {
         assert_eq!(short_item_name("Battle Scene / Final Boss"), "Battle Scene / Final Boss");
         assert_eq!(short_item_name("/Game/x/BP_Item.BP_Item_C"), "Item");
         assert_eq!(short_item_name("Quest.Main.LostKey"), "Lost Key");
+    }
+
+    #[test]
+    fn no_section_shows_a_value_twice() {
+        let twice: Vec<String> = all()
+            .iter()
+            .flat_map(|s| s.sections.iter().map(move |sec| (s.name, sec)))
+            .flat_map(|(name, sec)| {
+                let mut seen = std::collections::HashSet::new();
+                sec.rows.iter().filter(move |(_, p)| !seen.insert(*p)).map(move |(_, p)| format!("{name}, {}: {p}", sec.title))
+            })
+            .collect();
+        assert!(twice.is_empty(), "{twice:#?}");
     }
 
     #[test]
@@ -2998,6 +3037,62 @@ fn short_item_name(name: &str) -> String {
     let tag = !name.contains('/') && name.matches('.').count() > 1;
     let last = if tag { last.rsplit('.').next() } else { last.split('.').next() }.unwrap_or(last);
     if last.is_empty() { name.to_string() } else { in_words(last) }
+}
+
+/// The 32 hex digits Unreal games know a thing by.
+fn is_hex_id(id: &str) -> bool {
+    id.len() == 32 && id.bytes().all(|b| b.is_ascii_hexdigit())
+}
+
+/// Whether a list is named by codes ("GoldCoin", "firstAidKit", "arkanoid") rather than by names,
+/// a few of which may be written that way too ("SolarBeam").
+fn named_by_codes<'a>(names: impl Iterator<Item = &'a str>) -> bool {
+    let (mut all, mut joined, mut small) = (0, 0, 0);
+    for n in names {
+        if n.is_empty() || !n.bytes().all(|b| b.is_ascii_alphanumeric() || b == b'_') {
+            return false;
+        }
+        all += 1;
+        joined += usize::from(is_joined(n));
+        small += usize::from(n.starts_with(|c: char| c.is_ascii_lowercase()));
+    }
+    // All in small letters may also be how a player typed the names of a party.
+    all > 2 && joined > 0 && (joined > 2 && joined * 6 >= all || small == all)
+}
+
+/// Written as one word with a capital inside. Not "McKay", "LeBron" or "VanDyke", which people are called.
+fn is_joined(name: &str) -> bool {
+    let inside = |w: &[u8]| w[0].is_ascii_lowercase() && w[1].is_ascii_uppercase();
+    name.as_bytes().windows(2).position(inside).is_some_and(|first| first > 2 || name.as_bytes()[first + 1..].windows(2).any(inside))
+}
+
+/// "GoldCoin" as "Gold Coin", "MoveAndBuild" as "Move and Build", "spaceGirl2" as "Space Girl 2"
+/// and "0401KKaraArrested" as "0401K Kara Arrested".
+fn code_in_words(name: &str) -> String {
+    if name.contains('_') {
+        return capital(&readable_id(name).unwrap_or_else(|| in_words(name)));
+    }
+    // The letter some programmers put before a yes or no: "bLampLit".
+    let name = name.strip_prefix('b').filter(|n| n.starts_with(|c: char| c.is_ascii_uppercase())).unwrap_or(name);
+    let c = name.as_bytes();
+    let mut out = String::new();
+    for (i, ch) in name.char_indices() {
+        let small = |k: usize| c.get(k).is_some_and(u8::is_ascii_lowercase);
+        let word_ends = i > 0
+            && if ch.is_ascii_uppercase() {
+                small(i - 1) || c[i - 1].is_ascii_uppercase() && small(i + 1)
+            } else {
+                ch.is_ascii_digit() && i > 2 && small(i - 1) && small(i - 2)
+            };
+        out.push_str(if word_ends { " " } else { "" });
+        out.push(if i == 0 { ch.to_ascii_uppercase() } else { ch });
+    }
+    let last = out.split(' ').count() - 1;
+    let words = out.split(' ').enumerate().map(|(i, w)| match w {
+        "A" | "And" | "At" | "For" | "From" | "In" | "Of" | "On" | "Or" | "The" | "To" | "With" if i > 0 && i < last => w.to_ascii_lowercase(),
+        _ => w.to_string(),
+    });
+    words.collect::<Vec<_>>().join(" ")
 }
 
 /// A code name in words: `BP_PotionHeal` becomes `Potion Heal`.

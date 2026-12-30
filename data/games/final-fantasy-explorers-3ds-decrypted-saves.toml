@@ -6,14 +6,14 @@ markers = []
 subtitle = "The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials."
 tiles = [
     ["Gil", "/Party/Gil"],
-    ["Crystal Points", "/Party/Crystal Points"],
+    ["Crystal points", "/Party/Crystal Points"],
 ]
 
 [[sections]]
 title = "Party"
 rows = [
     ["Gil", "/Party/Gil"],
-    ["Crystal Points", "/Party/Crystal Points"],
+    ["Crystal points", "/Party/Crystal Points"],
 ]
 
 [[lists]]

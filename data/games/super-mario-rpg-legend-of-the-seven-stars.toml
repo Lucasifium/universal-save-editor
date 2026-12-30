@@ -63,8 +63,8 @@ cols = [
     ["Speed", "/Speed"],
     ["Attack", "/Attack"],
     ["Defense", "/Defense"],
-    ["Magic Attack", "/Magic Attack"],
-    ["Magic Defense", "/Magic Defense"],
+    ["Magic attack", "/Magic Attack"],
+    ["Magic defense", "/Magic Defense"],
 ]
 
 [[tables]]
@@ -78,8 +78,8 @@ cols = [
     ["Speed", "/Speed"],
     ["Attack", "/Attack"],
     ["Defense", "/Defense"],
-    ["Magic Attack", "/Magic Attack"],
-    ["Magic Defense", "/Magic Defense"],
+    ["Magic attack", "/Magic Attack"],
+    ["Magic defense", "/Magic Defense"],
 ]
 
 [[tables]]
@@ -93,8 +93,8 @@ cols = [
     ["Speed", "/Speed"],
     ["Attack", "/Attack"],
     ["Defense", "/Defense"],
-    ["Magic Attack", "/Magic Attack"],
-    ["Magic Defense", "/Magic Defense"],
+    ["Magic attack", "/Magic Attack"],
+    ["Magic defense", "/Magic Defense"],
 ]
 
 [[tables]]
@@ -108,6 +108,6 @@ cols = [
     ["Speed", "/Speed"],
     ["Attack", "/Attack"],
     ["Defense", "/Defense"],
-    ["Magic Attack", "/Magic Attack"],
-    ["Magic Defense", "/Magic Defense"],
+    ["Magic attack", "/Magic Attack"],
+    ["Magic defense", "/Magic Defense"],
 ]

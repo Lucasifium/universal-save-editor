@@ -18,6 +18,7 @@ rows = [
     ["Experience for the next level", "/Batman/Experience for the next level"],
     ["Level", "/Batman/Level"],
     ["Minutes played", "/Batman/Minutes played"],
+    ["Locked to an account", "/Batman/Locked to an account"],
 ]
 
 [[lists]]

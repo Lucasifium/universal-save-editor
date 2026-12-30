@@ -672,6 +672,14 @@ fn without_enum(text: &str) -> &str {
     }
 }
 
+/// The thing an Unreal asset path names: "/Game/Weapon/BP_Pistol.BP_Pistol_C" is "Pistol".
+fn asset_name(text: &str) -> Option<String> {
+    let (_, name) = text.strip_prefix("/Game/")?.rsplit_once('.')?;
+    let name = name.strip_suffix("_C").unwrap_or(name);
+    let name = name.strip_prefix("BP_").unwrap_or(name).replace('_', " ");
+    (!name.trim().is_empty() && name.chars().all(|c| c.is_alphanumeric() || c == ' ')).then_some(name)
+}
+
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
     if !editable {
         let why = opts.tree.map(|t| t.read_only_reason(id_src)).filter(|w| !w.is_empty()).unwrap_or_else(|| tr("Read-only: this value can't be edited safely").into());
@@ -688,6 +696,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                 let text = match without_enum(&text) {
                     "No" => tr("No").to_string(),
                     word @ ("Yes" | "None" | "Easy" | "Normal" | "Hard" | "Immune" | "Completed") => crate::i18n::tr_any(word).to_string(),
+                    path if asset_name(path).is_some() => asset_name(path).unwrap_or_default(),
                     plain => match plain.strip_prefix("File ").filter(|n| !n.is_empty() && n.bytes().all(|b| b.is_ascii_digit())) {
                         Some(n) => tr("File {0}").replace("{0}", n),
                         None => plain.to_string(),
@@ -698,7 +707,8 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
         };
         // A long line goes on below instead of running out of the window; a narrow cell scrolls.
         let room = ui.available_width();
-        let long = room >= 160.0 && ui.fonts(|f| f.layout_no_wrap(text.clone(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x) > room;
+        let font = ui.style().override_font_id.clone().unwrap_or_else(|| egui::TextStyle::Body.resolve(ui.style()));
+        let long = room >= 130.0 && ui.fonts(|f| f.layout_no_wrap(text.clone(), font, Color32::WHITE).size().x) > room;
         let label = egui::Label::new(RichText::new(text).color(theme::dim(ui)).italics());
         let r = ui.add(if long { label.wrap() } else { label }).on_hover_text(why);
         return (None, Some(r));
@@ -861,6 +871,14 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn an_asset_path_is_shown_as_its_name() {
+        assert_eq!(asset_name("/Game/Weapon/Pistol/BP_Pistol.BP_Pistol_C").as_deref(), Some("Pistol"));
+        assert_eq!(asset_name("/Game/Maps/Dock_02.Dock_02").as_deref(), Some("Dock 02"));
+        assert_eq!(asset_name("/Game/Maps/Dock"), None);
+        assert_eq!(asset_name("Pistol"), None);
+    }
 
     #[test]
     fn line_breaks_round_trip() {

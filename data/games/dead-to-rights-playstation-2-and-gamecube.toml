@@ -16,61 +16,61 @@ rows = [
 ]
 
 [[tables]]
-title = "Movies"
+title = "Slot 1: movies"
 path = "/Movies/Slot 1"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Minigames"
+title = "Slot 1: minigames"
 path = "/Minigames/Slot 1"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Movies"
+title = "Slot 2: movies"
 path = "/Movies/Slot 2"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Minigames"
+title = "Slot 2: minigames"
 path = "/Minigames/Slot 2"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Movies"
+title = "Slot 3: movies"
 path = "/Movies/Slot 3"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Minigames"
+title = "Slot 3: minigames"
 path = "/Minigames/Slot 3"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Movies"
+title = "Slot 4: movies"
 path = "/Movies/Slot 4"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Minigames"
+title = "Slot 4: minigames"
 path = "/Minigames/Slot 4"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Movies"
+title = "Slot 5: movies"
 path = "/Movies/Slot 5"
 name = []
 cols = [["Unlocked", ""]]
 
 [[tables]]
-title = "Minigames"
+title = "Slot 5: minigames"
 path = "/Minigames/Slot 5"
 name = []
 cols = [["Unlocked", ""]]

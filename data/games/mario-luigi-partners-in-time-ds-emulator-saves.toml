@@ -56,13 +56,13 @@ name = []
 cols = [["Quantity", ""]]
 
 [[tables]]
-title = "Slot 1: Clothing"
+title = "Slot 1: clothing"
 path = "/Slot 1/Clothing"
 name = []
 cols = [["Quantity", ""]]
 
 [[tables]]
-title = "Slot 1: Badges"
+title = "Slot 1: badges"
 path = "/Slot 1/Badges"
 name = []
 cols = [["Quantity", ""]]
@@ -80,13 +80,13 @@ name = []
 cols = [["Quantity", ""]]
 
 [[tables]]
-title = "Slot 2: Clothing"
+title = "Slot 2: clothing"
 path = "/Slot 2/Clothing"
 name = []
 cols = [["Quantity", ""]]
 
 [[tables]]
-title = "Slot 2: Badges"
+title = "Slot 2: badges"
 path = "/Slot 2/Badges"
 name = []
 cols = [["Quantity", ""]]

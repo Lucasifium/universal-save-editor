@@ -13100,6 +13100,9 @@ Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill p
 Your mouse
 = あなたのネズミ
 
+Challenge Mode
+= チャレンジモード
+
 Challenge mode
 = チャレンジモード
 
@@ -15091,17 +15094,11 @@ Bonus Strength
 Bonus Magic
 = 魔力ボーナス
 
-Bonus Defense
-= 防御ボーナス
-
-Bonus Speed
+Bonus speed
 = 素早さボーナス
 
 Bonus Spirit
 = 精神ボーナス
-
-Bonus Vitality
-= 体力ボーナス
 
 Bonus Luck
 = 運ボーナス
@@ -17192,10 +17189,10 @@ Bonus MP
 = ボーナスMP
 
 Bonus agility
-= ボーナス敏捷
+= 敏捷ボーナス
 
 Bonus defense
-= ボーナス防御
+= 防御ボーナス
 
 Bonus experience
 = ボーナス経験値
@@ -17204,10 +17201,10 @@ Bonus intelligence
 = ボーナス知力
 
 Bonus luck
-= ボーナス運
+= 運ボーナス
 
 Bonus magic
-= ボーナス魔力
+= 魔力ボーナス
 
 Bonus max HP
 = ボーナス最大HP
@@ -17219,13 +17216,13 @@ Bonus power
 = ボーナス攻撃力
 
 Bonus spirit
-= ボーナス精神
+= 精神ボーナス
 
 Bonus strength
-= ボーナス力
+= 力ボーナス
 
 Bonus vitality
-= ボーナス体力
+= 体力ボーナス
 
 Boo Biscuit
 = Boo Biscuit
@@ -20523,9 +20520,6 @@ Missiles
 Missiles (max)
 = ミサイル(最大)
 
-MissionControl
-= MissionControl
-
 Missions
 = ミッション
 
@@ -20862,8 +20856,8 @@ No worlds found in this save.
 Nobility
 = 貴族
 
-NobleMetals
-= NobleMetals
+Noble metals
+= 貴金属
 
 Nobody is in the party in this file.
 = このファイルではパーティに誰もいません。
@@ -27643,6 +27637,9 @@ Tess exchange tickets
 The script variables of the save (chapter, quest and story flags) and the dialogue flags. Attributes and items are in WORLD.SAV, which is not covered.
 = セーブのスクリプト変数(章、クエストやストーリーのフラグ)と会話フラグ。能力値とアイテムは WORLD.SAV にあり、対象外です。
 
+Silver Points
+= シルバーポイント
+
 Silver points
 = シルバーポイント
 
@@ -28202,12 +28199,6 @@ Yellow Gem
 = 黄色のジェム
 
 # src/game_ui/simple/specs.rs (first-batch screens)
-SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata. Gems, Crystals, Growth Points, Skill Orbs (lower only), weapon elements and officers' skill points.
-= Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata の SAVEDATA.BIN（オリジナル）または SAVEDATAU.BIN（Ultimate）。宝石、クリスタル、成長ポイント、スキルオーブ（減らすのみ）、武器エレメント、武将のスキルポイントを編集します。
-
-SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
-= Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata の SAVEDATA0000.dat。ゴールド、戦略書、各武将の5つの能力ボーナスを編集します。
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = 先にゲームを終了し、Steamクラウドセーブをオフにしてください。ゲームの2つのチェックサムは書き直されます。難易度を選ぶと、ゲームがそれを保存するすべての場所に書き込まれます。
@@ -36956,9 +36947,6 @@ Close the emulator first. Health is in sixteenths of a heart. When a slot has an
 Close the emulator first. The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.
 = 先にエミュレーターを閉じてください。各ファイルの最新のセーブを表示します。最大HPと最大FPには装備中のHPプラス・FPプラスのバッジが含まれ、保存時にそこから基本値を計算します。編集した各セーブの2つのチェックサムを作り直します。
 
-Coins Earned
-= かせいだコイン
-
 Couple's Mask
 = めおとのお面
 
@@ -40667,12 +40655,6 @@ Food, seafood and crafting materials (up to 999 each), the valuables (virtue, to
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Frank のレベル、PP、最大体力、スキル。ブロックのチェックサムは保存時に更新されます。
 
-GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
-= Documents\KoeiTecmo\A18\SAVEDATA の GAMEDATA スロットファイル（2017年発売の初期版）。Cole。アイテムの品質とレシピはそのままです。
-
-GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
-= Documents\KoeiTecmo\A17\SAVEDATA の GAMEDATA00～GAMEDATA30（2017年発売の初期版）。Cole と Tess はチケットを交換します。アイテムの品質とレシピはそのままです。
-
 Only what you already have is listed, up to 99 of each.
 = すでに持っているものだけを表示します。各 99 まで。
 
@@ -44160,47 +44142,29 @@ An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot
 Slot 1: General
 = スロット 1: 全般
 
-Slot 1: Items
-= スロット 1: アイテム
-
-Slot 1: Quest items
+Slot 1: quest items
 = スロット 1: クエストアイテム
 
-Slot 1: Dungeon keys
+Slot 1: dungeon keys
 = スロット 1: ダンジョンの鍵
-
-Slot 1: Options
-= スロット 1: オプション
 
 Slot 2: General
 = スロット 2: 全般
 
-Slot 2: Items
-= スロット 2: アイテム
-
-Slot 2: Quest items
+Slot 2: quest items
 = スロット 2: クエストアイテム
 
-Slot 2: Dungeon keys
+Slot 2: dungeon keys
 = スロット 2: ダンジョンの鍵
-
-Slot 2: Options
-= スロット 2: オプション
 
 Slot 3: General
 = スロット 3: 全般
 
-Slot 3: Items
-= スロット 3: アイテム
-
-Slot 3: Quest items
+Slot 3: quest items
 = スロット 3: クエストアイテム
 
-Slot 3: Dungeon keys
+Slot 3: dungeon keys
 = スロット 3: ダンジョンの鍵
-
-Slot 3: Options
-= スロット 3: オプション
 
 Slain monsters
 = 倒したモンスター
@@ -44347,31 +44311,22 @@ Game screen: for each of the three slots health, heart pieces, rupees and wallet
 A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
 = GameCubeの.gciセーブデータ(NTSC、PAL、日本版)。スロットごとに、ハート、ルピーと財布、装備、アイテム、ビンとばくだん袋、矢とタネ、光のしずく。
 
-Slot 1: Equipment
-= スロット 1: 装備
-
-Slot 1: Quantities
+Slot 1: quantities
 = スロット 1: 所持数
 
-Slot 1: Light springs
+Slot 1: light springs
 = スロット 1: 光の泉
 
-Slot 2: Equipment
-= スロット 2: 装備
-
-Slot 2: Quantities
+Slot 2: quantities
 = スロット 2: 所持数
 
-Slot 2: Light springs
+Slot 2: light springs
 = スロット 2: 光の泉
 
-Slot 3: Equipment
-= スロット 3: 装備
-
-Slot 3: Quantities
+Slot 3: quantities
 = スロット 3: 所持数
 
-Slot 3: Light springs
+Slot 3: light springs
 = スロット 3: 光の泉
 
 Death count
@@ -47072,9 +47027,6 @@ Flower points
 
 Flower points (max)
 = フラワーポイント(最大)
-
-Magic Attack
-= 魔法攻撃
 
 Magic Defense
 = 魔法防御
@@ -50861,9 +50813,6 @@ Game screen: Mira, sepith, the levels of the characters and items by name. You c
 Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
 = ゲーム画面: ミラ、セピス、VII組の各メンバーのレベル、経験値、HP、EP、CP、9つの能力値、アイテム (名前で表示)。持っていないアイテムも追加できます
 
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
-= Saved Games\Falcom\ed8 の saveNNN.dat。ミラ、セピス、アイテムと、各メンバーのレベル、経験値、HP、EP、CP、能力値。
-
 savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
 = savedata.dat または NNN_save.bin。パーティ、絆、セピス、アイテム。
 
@@ -54023,6 +53972,9 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = 先にエミュレーターを閉じてください。
 
+-1 means you don't have it. Close the emulator first.
+= -1 は未所持を表します。先にエミュレーターを閉じてください。
+
 1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
 = AppData\\Roaming\\10tons\\Crimsonland\\profiles の 1.xml。撃破数、発射数、ハイスコア、各モードのプレイ回数。クエストと武器はツリーにあります。先にゲームを終了してください。
 
@@ -55290,9 +55242,6 @@ Growth items
 
 Bronze Points
 = ブロンズポイント
-
-Silver Points
-= シルバーポイント
 
 Gold Points
 = ゴールドポイント
@@ -64198,8 +64147,8 @@ Ether defense
 Game screen: gold, and the level, HP, EP and stats of all eleven party members
 = ゲーム画面：所持金と、仲間11人のレベル、HP、EP、能力値
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns.
-= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。体力、各武器の弾数と最大所持数、レーション、薬、スネークの装備品。
+A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. -1 means you don't have it.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。体力、各武器の弾数と最大所持数、レーション、薬、スネークの装備品。-1 は未所持を表します。
 
 Close the emulator first. A quantity of -1 means that Snake doesn't have the item.
 = 先にエミュレーターを閉じてください。個数が-1のものは、スネークが持っていません。
@@ -67290,9 +67239,6 @@ Bolt multiplier
 
 Challenge Mode available
 = チャレンジモード解放
-
-Challenge Mode
-= チャレンジモード
 
 Infinite health
 = 体力無限
@@ -71650,8 +71596,8 @@ Bolin
 Bomb Run
 = Bomb Run
 
-Boss2
-= Boss2
+Boss 2
+= Boss 2
 
 BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
 = Belmont's Curse のセーブフォルダー の BuildSave_0.sav。レベル、経験値、強化の欠片。先にゲームを終了してください。
@@ -71662,8 +71608,8 @@ C scrolls
 Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
 = %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames の Campaign.sav。MRP、スコア、ハンガー枠。先にゲームを終了してください。
 
-CareLess
-= CareLess
+Care Less
+= Care Less
 
 Classy
 = Classy
@@ -71782,11 +71728,11 @@ Myriath
 Oni
 = Oni
 
-OrientalInsomniac
-= OrientalInsomniac
+Oriental Insomniac
+= Oriental Insomniac
 
-OrientalTechno
-= OrientalTechno
+Oriental Techno
+= Oriental Techno
 
 Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
 = %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames にあるワールドの PlayerData フォルダー の Player_<Steam id>.sav。所持金、欲求、体力、スキル、アイテムの個数。先にゲームを終了してください。
@@ -71827,8 +71773,8 @@ Saved money
 Smokin
 = Smokin
 
-SongOfTheSea
-= SongOfTheSea
+Song of the Sea
+= Song of the Sea
 
 Spins left
 = 残りスピン
@@ -71938,17 +71884,17 @@ Game screen: your coins
 (open the file with the file browser)
 = （ファイルブラウザーでファイルを開いてください）
 
-RhythmWeightlifter
-= RhythmWeightlifter
+Rhythm Weightlifter
+= Rhythm Weightlifter
 
-OrientalDubstep
-= OrientalDubstep
+Oriental Dubstep
+= Oriental Dubstep
 
-IntimateH
-= IntimateH
+Intimate H
+= Intimate H
 
-GongXi
-= GongXi
+Gong Xi
+= Gong Xi
 
 Unreachable
 = Unreachable
@@ -71956,32 +71902,32 @@ Unreachable
 Pomeranian
 = Pomeranian
 
-SongOfTheSeaH
-= SongOfTheSeaH
+Song of the Sea H
+= Song of the Sea H
 
-BeansHopper
-= BeansHopper
+Beans Hopper
+= Beans Hopper
 
-MeetAndTweet
-= MeetAndTweet
+Meet and Tweet
+= Meet and Tweet
 
 Lounge
 = Lounge
 
-ClassyH
-= ClassyH
+Classy H
+= Classy H
 
-DistantDuet
-= DistantDuet
+Distant Duet
+= Distant Duet
 
-DistantDuetH
-= DistantDuetH
+Distant Duet H
+= Distant Duet H
 
 Lesmis
 = Lesmis
 
-BlackestLuxuryCar
-= BlackestLuxuryCar
+Blackest Luxury Car
+= Blackest Luxury Car
 
 Heldbeats
 = Heldbeats
@@ -71992,56 +71938,56 @@ Unbeatable
 Invisible
 = Invisible
 
-InvisibleH
-= InvisibleH
+Invisible H
+= Invisible H
 
 Steinway
 = Steinway
 
-KnowYou
-= KnowYou
+Know You
+= Know You
 
 Murmurs
 = Murmurs
 
-SparkLine
-= SparkLine
+Spark Line
+= Spark Line
 
-InsomniacHard
-= InsomniacHard
+Insomniac Hard
+= Insomniac Hard
 
-LuckyBreak
-= LuckyBreak
+Lucky Break
+= Lucky Break
 
 Freezeshot
 = Freezeshot
 
-VividStasis
-= VividStasis
+Vivid Stasis
+= Vivid Stasis
 
-FreezeshotH
-= FreezeshotH
+Freezeshot H
+= Freezeshot H
 
-AthleteTherapy
-= AthleteTherapy
+Athlete Therapy
+= Athlete Therapy
 
-StevensonsTango
-= StevensonsTango
+Stevenson's Tango
+= Stevenson's Tango
 
-AthleteFinale
-= AthleteFinale
+Athlete Finale
+= Athlete Finale
 
-HaileyDuet
-= HaileyDuet
+Hailey Duet
+= Hailey Duet
 
 Beatblock
 = Beatblock
 
-EdegaRave
-= EdegaRave
+Edega Rave
+= Edega Rave
 
-PaigesReckoning
-= PaigesReckoning
+Paige's Reckoning
+= Paige's Reckoning
 
 Blurred
 = Blurred
@@ -72931,7 +72877,7 @@ Minigames
 Game screen: duel locations and wins and losses
 = ゲーム画面：決闘の場所、勝敗数
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations, wins and losses.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：決闘の場所、勝敗数。
 
 Locations
@@ -72970,7 +72916,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gilda and level and stats of the equipped weapons
 = ゲーム画面：ギルダ、装備中の武器のレベルと性能
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda, and the level and stats of the equipped weapons.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ギルダ、装備中の武器のレベルと性能。
 
 Chill
@@ -73015,7 +72961,7 @@ A Game Boy Advance save from an emulator or a cartridge. You can change gil and 
 Game screen: gil and HP and MP
 = ゲーム画面：ギル、HPとMP
 
-A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+A Game Boy Advance save from an emulator or a cartridge. You can change gil, and each character's HP and MP.
 = ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ギル、HPとMP。
 
 Game screen: gold, lumber, and rucksack size
@@ -73255,52 +73201,52 @@ Final Fantasy II: Slot 3
 Final Fantasy II: Slot 3: characters
 = Final Fantasy II: スロット 3: キャラクター
 
-Slot 1: Hand moves
+Slot 1: hand moves
 = スロット 1: 手技
 
-Slot 1: Leg moves
+Slot 1: leg moves
 = スロット 1: 足技
 
-Slot 1: Throws
+Slot 1: throws
 = スロット 1: 投げ技
 
-Slot 1: Capsule toys
+Slot 1: capsule toys
 = スロット 1: ガチャガチャ
 
-Slot 2: Hand moves
+Slot 2: hand moves
 = スロット 2: 手技
 
-Slot 2: Leg moves
+Slot 2: leg moves
 = スロット 2: 足技
 
-Slot 2: Throws
+Slot 2: throws
 = スロット 2: 投げ技
 
-Slot 2: Capsule toys
+Slot 2: capsule toys
 = スロット 2: ガチャガチャ
 
-Slot 3: Hand moves
+Slot 3: hand moves
 = スロット 3: 手技
 
-Slot 3: Leg moves
+Slot 3: leg moves
 = スロット 3: 足技
 
-Slot 3: Throws
+Slot 3: throws
 = スロット 3: 投げ技
 
-Slot 3: Capsule toys
+Slot 3: capsule toys
 = スロット 3: ガチャガチャ
 
-Slot 4: Hand moves
+Slot 4: hand moves
 = スロット 4: 手技
 
-Slot 4: Leg moves
+Slot 4: leg moves
 = スロット 4: 足技
 
-Slot 4: Throws
+Slot 4: throws
 = スロット 4: 投げ技
 
-Slot 4: Capsule toys
+Slot 4: capsule toys
 = スロット 4: ガチャガチャ
 
 Slot 4: characters
@@ -74546,8 +74492,8 @@ Alpha Mods
 Omega Mods
 = オメガモッド
 
-The PlayStation 2 save. A gun's amount is what it is loaded with.
-= PlayStation 2 のセーブです。銃の数は装填されている弾数です。
+A save from the PlayStation 2, GameCube or Dreamcast. A gun's amount is what it is loaded with.
+= PlayStation 2、GameCube、Dreamcast のセーブです。銃の数は装填されている弾数です。
 
 Steve
 = スティーブ
@@ -77252,9 +77198,6 @@ Skin 4
 The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
 = 復号した game0（セーブごとに1ファイル）。ギル、クリスタルポイント、アイテム、アトマライト、素材。
 
-Crystal Points
-= クリスタルポイント
-
 Sets every material to 99, the most the game keeps of each.
 = すべての素材を、ゲームで持てる上限の99にします。
 
@@ -78214,16 +78157,16 @@ Laponette
 Minessa
 = Minessa
 
-Slot 1: Skills
+Slot 1: skills
 = スロット 1: スキル
 
-Slot 2: Skills
+Slot 2: skills
 = スロット 2: スキル
 
-Slot 3: Skills
+Slot 3: skills
 = スロット 3: スキル
 
-Slot 4: Skills
+Slot 4: skills
 = スロット 4: スキル
 
 save.001 and up
@@ -78286,7 +78229,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
 = ゲーム画面：全武将の能力とポイント、武器の経験値、アイテム、ゴールド、護衛兵のポイント
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold and bodyguard points.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全武将の能力とポイント、武器の経験値、アイテム、ゴールド、護衛兵のポイント。
 
 Game screen: items and stats of the officers you created
@@ -78298,7 +78241,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, items
 = ゲーム画面：全武将の能力とポイント、アイテム
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, and items.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全武将の能力とポイント、アイテム。
 
 Game screen: money, samurai points, weapon stats, and items
@@ -78334,7 +78277,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gella, every character's level, experience, HP and MP, items
 = ゲーム画面：ギャラ、全キャラクターのレベル、経験値、HP、MP、アイテム
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, and items.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ギャラ、全キャラクターのレベル、経験値、HP、MP、アイテム。
 
 Game screen: levels and mission ratings
@@ -78355,7 +78298,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
 = ゲーム画面：お金、全キャラクターのレベル、経験値、能力、アイテム、装備、魔法、マナエッグ、スキル、スキルブック
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills and skill books.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、全キャラクターのレベル、経験値、能力、アイテム、装備、魔法、マナエッグ、スキル、スキルブック。
 
 Game screen: ammo of every sub-weapon and enemies defeated
@@ -78367,7 +78310,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
 = ゲーム画面：ギル、クランポイント、クランの才能、全ユニットのレベルと能力、装備
 
-The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, and equipment.
 = エミュレーターのカートリッジのセーブデータ。変更できる項目：ギル、クランポイント、クランの才能、全ユニットのレベルと能力、装備。
 
 Game screen: gil, artifacts, materials, food, and designs
@@ -79593,16 +79536,16 @@ Mix Flower
 Slot 2: Bros. Items
 = スロット 2: ブラザーアイテム
 
-Slot 1: Clothing
+Slot 1: clothing
 = スロット 1: ズボン
 
-Slot 1: Badges
+Slot 1: badges
 = スロット 1: バッジ
 
-Slot 2: Clothing
+Slot 2: clothing
 = スロット 2: ズボン
 
-Slot 2: Badges
+Slot 2: badges
 = スロット 2: バッジ
 
 Game screen: lives and E-Crystals, for each slot
@@ -79887,7 +79830,7 @@ Board records
 Game screen: money, level and experience, items
 = ゲーム画面：お金、レベルと経験値、アイテム
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level, experience and items.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、レベルと経験値、アイテム。
 
 Game screen: options and extras
@@ -79902,7 +79845,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: health and armor, flashlight, ammo
 = ゲーム画面：体力とアーマー、フラッシュライト、弾薬
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health, armor, the flashlight and ammo.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：体力とアーマー、フラッシュライト、弾薬。
 
 Endless Demolition Shots
@@ -80678,9 +80621,6 @@ Hint
 
 Infinite mode
 = エンドレスモード
-
-Job Points
-= ジョブポイント
 
 Letters
 = 手紙
@@ -83342,9 +83282,6 @@ Danielle's weapons
 Vampire Gun
 = ヴァンパイアガン
 
-Life Force
-= ライフフォース
-
 Laser Trip Bombs
 = レーザートリップボム
 
@@ -85166,9 +85103,6 @@ Sub Cards
 Game screen: rupees
 = ゲーム画面：ルピー
 
-Game screen: duel points
-= ゲーム画面：デュエルポイント
-
 Game screen: gold, experience and stats of every saved game
 = ゲーム画面：各セーブの所持金、経験値、能力値
 
@@ -85183,12 +85117,6 @@ Game screen: money and stars
 
 Game screen: ore and each unit's experience
 = ゲーム画面：鉱石と各ユニットの経験値
-
-Slot 2: units
-= スロット 2: ユニット
-
-Slot 1: units
-= スロット 1: ユニット
 
 Game screen: money and recovery items
 = ゲーム画面：所持金と回復アイテム
@@ -86029,3 +85957,210 @@ Game screen: money, ore, samurai points, health and vitality, items, and every w
 
 Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
 = ゲーム画面: ギルダー、カジノコイン、各キャラクターと使い魔のレベル、HP、MP、6 つのステータス
+
+This save was made with Games for Windows - Live and is locked to an account, so it can only be viewed.
+= このセーブは Games for Windows - Live で作られ、アカウントに紐づいているため、表示のみできます。
+
+Muerta East
+= Muerta East
+
+Tacaño Research Facility
+= タカーニョ研究施設
+
+Nail upgrades
+= ネイルの強化
+
+Nail damage
+= ネイルのダメージ
+
+Geo in the bank
+= 銀行のジオ
+
+God Mode level
+= ゴッドモードのレベル
+
+Vessel fragments
+= 器の欠片
+
+Daily luck
+= 今日の運勢
+
+Favorite thing
+= 好きなもの
+
+Item slots
+= アイテムスロット
+
+Status effect damage
+= 状態異常ダメージ
+
+Mining speed
+= 採掘速度
+
+Move speed
+= 移動速度
+
+Max HP (extra)
+= 最大HP(追加分)
+
+Gold paid to Renon
+= レノンに払ったゴールド
+
+Star Coins found
+= 見つけたスターコイン
+
+Star Coins spent
+= 使ったスターコイン
+
+Extra level
+= エクストラコース
+
+Secret level
+= シークレットコース
+
+Max spirit
+= 最大気力
+
+Highest TP
+= 最大TP
+
+Thief level
+= 盗賊レベル
+
+Great power score
+= 列強スコア
+
+Max manpower
+= 最大人的資源
+
+Max sailors
+= 最大水兵数
+
+League Points
+= リーグペイ
+
+Sword Level
+= 剣のレベル
+
+Shield Level
+= 盾のレベル
+
+Bracelet Level
+= 腕輪のレベル
+
+All modes completed
+= 全モードクリア
+
+Magician Mode unlocked
+= マジシャンモード解放済み
+
+Fighter Mode unlocked
+= ファイターモード解放済み
+
+Shooter Mode unlocked
+= シューターモード解放済み
+
+Thief Mode unlocked
+= シーフモード解放済み
+
+Health kits
+= 救急キット
+
+Talk to animals
+= 動物と話す
+
+Talk to humans
+= 人間と話す
+
+Hunger (3 is fed, 0 is starving)
+= 空腹度(3は満腹、0は飢餓)
+
+Knocked out (time)
+= 気絶(時間)
+
+Life, in eighths
+= ライフ(8分の1単位)
+
+Highest life, in eighths
+= 最大ライフ(8分の1単位)
+
+Magic, in eighths
+= 魔力(8分の1単位)
+
+Highest magic, in eighths
+= 最大魔力(8分の1単位)
+
+Chest slot
+= 胴スロット
+
+Legs slot
+= 脚スロット
+
+Head slot
+= 頭スロット
+
+Back slot
+= 背中スロット
+
+Chest cosmetic slot
+= 胴の見た目スロット
+
+Legs cosmetic slot
+= 脚の見た目スロット
+
+Head cosmetic slot
+= 頭の見た目スロット
+
+Back cosmetic slot
+= 背中の見た目スロット
+
+Inspection tool
+= 調査ツール
+
+Paint tool
+= 塗装ツール
+
+Wire tool
+= 配線ツール
+
+Beam axe
+= マターマニピュレーター
+
+Shield health {0}
+= シールドの体力 {0}
+
+Quiver size {0}
+= 矢筒の容量 {0}
+
+Kunai level {0}
+= クナイのレベル {0}
+
+Slot 1: movies
+= スロット 1: ムービー
+
+Slot 1: minigames
+= スロット 1: ミニゲーム
+
+Slot 2: movies
+= スロット 2: ムービー
+
+Slot 2: minigames
+= スロット 2: ミニゲーム
+
+Slot 3: movies
+= スロット 3: ムービー
+
+Slot 3: minigames
+= スロット 3: ミニゲーム
+
+Slot 4: movies
+= スロット 4: ムービー
+
+Slot 4: minigames
+= スロット 4: ミニゲーム
+
+Slot 5: movies
+= スロット 5: ムービー
+
+Slot 5: minigames
+= スロット 5: ミニゲーム

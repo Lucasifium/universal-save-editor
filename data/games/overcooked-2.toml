@@ -8,7 +8,7 @@ subtitle = "CoopSlot_SaveFile_0.save from AppData\\LocalLow\\Team17\\Overcooked2
 title = "Progress"
 rows = [
     ["Last level entered", "/^m_Keys=LastLevelEntered/m_Entries/m_JSON/m_Value"],
-    ["New Game Plus", "/^m_Keys=NewGamePlusEnabled/m_Entries/m_JSON/m_Value"],
+    ["New game plus", "/^m_Keys=NewGamePlusEnabled/m_Entries/m_JSON/m_Value"],
 ]
 
 [[tables]]
@@ -21,7 +21,7 @@ cols = [
     ["Shown on the map", "/m_JSON/m_Value/3"],
     ["Best score", "/m_JSON/m_Value/4"],
     ["Stars", "/m_JSON/m_Value/6"],
-    ["New Game Plus", "/m_JSON/m_Value/8"],
+    ["New game plus", "/m_JSON/m_Value/8"],
 ]
 names = [
     ["#", "Level {0}"],

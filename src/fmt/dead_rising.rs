@@ -16,6 +16,8 @@
 //! after. Off the Record also keeps level, PP and money in the load screen's header. Two
 //! arrangements of each game's file are known (one with an extra block of a few hundred bytes);
 //! the file's size and its CRCs decide which, and files that match neither are not opened.
+//! A Dead Rising 2 save made with Games for Windows - Live has the CRC-32 locked to the account, in
+//! a block of its own before and after the data, so it is only shown.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -152,8 +154,20 @@ fn layout_of(d: &[u8], layouts: &'static [Layout]) -> Option<&'static Layout> {
         .find(|l| d.len() == l.len && sections_ok(d, l.sections) && l.sections.iter().any(|&(a, _)| d[a..a + 4] != [0; 4]))
 }
 
+/// The Games for Windows - Live block that holds the CRC-32 of Dead Rising 2: how long it is, and how
+/// it starts.
+const LIVE_BLOCK: usize = 0x168;
+const LIVE_HEAD: [u8; 4] = [0x28, 1, 0, 0];
+
+/// Locked to an account: the same block stands before the data and after it.
+fn dr2_locked(d: &[u8]) -> Option<&'static Layout> {
+    let l = &DR2_LAYOUTS[0];
+    let last = d.len().checked_sub(LIVE_BLOCK)?;
+    (d.len() == l.len && d[..4] == LIVE_HEAD && d[LIVE_BLOCK - 0x44..][..4] == [4, 0, 0, 0] && d[..LIVE_BLOCK] == d[last..]).then_some(l)
+}
+
 pub fn looks_dr2(d: &[u8]) -> bool {
-    layout_of(d, DR2_LAYOUTS).is_some()
+    layout_of(d, DR2_LAYOUTS).is_some() || dr2_locked(d).is_some()
 }
 
 pub fn looks_otr(d: &[u8]) -> bool {
@@ -202,7 +216,8 @@ fn stats(b: &mut Builder, who: &str, at: usize) {
 }
 
 pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
-    let Some(l) = layout_of(d, DR2_LAYOUTS) else {
+    let locked = dr2_locked(d);
+    let Some(l) = locked.or_else(|| layout_of(d, DR2_LAYOUTS)) else {
         return Err("not a Dead Rising 2 save".into());
     };
     let mut b = Builder::new(d);
@@ -220,6 +235,11 @@ pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&[&who, "Combo card flags", &(i + 1).to_string()], cards + i, Kind::U8, 0, 1);
             }
         }
+    }
+    if locked.is_some() {
+        b.lock();
+        b.info(&["Locked to an account"], true);
+        return Ok(b.finish(KIND_DR2, Checksum::None).with_note(super::LOCKED_TO_ACCOUNT));
     }
     Ok(b.finish(KIND_DR2, Checksum::Custom(fix_dr2)).with_note(
         crate::i18n::tx("Chuck's level, PP, money and the five level-up stats."),
@@ -295,6 +315,25 @@ mod tests {
         }
         fix_sections(&mut d, l.sections);
         d
+    }
+
+    #[test]
+    fn a_dead_rising_2_save_locked_to_an_account_is_only_shown() {
+        let l = &DR2_LAYOUTS[0];
+        let mut d = vec![0; l.len];
+        d[l.stats..][..4].copy_from_slice(&7i32.to_le_bytes());
+        for at in [0, l.len - LIVE_BLOCK] {
+            d[at..][..4].copy_from_slice(&LIVE_HEAD);
+            d[at + LIVE_BLOCK - 0x44] = 4;
+        }
+        assert!(looks_dr2(&d));
+        let doc = parse_dr2(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Slot 1/Level").unwrap(), 7);
+        assert_eq!(doc.view["Locked to an account"], true);
+        assert!(doc.editable.is_empty());
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        d[9] = 1;
+        assert!(!looks_dr2(&d));
     }
 
     #[test]

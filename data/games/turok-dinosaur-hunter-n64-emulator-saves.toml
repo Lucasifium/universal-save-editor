@@ -9,7 +9,7 @@ subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change lives, li
 title = "Turok"
 rows = [
     ["Lives", "/Turok/Lives"],
-    ["Life Force", "/Turok/Life Force"],
+    ["Life force", "/Turok/Life Force"],
 ]
 
 [[sections]]

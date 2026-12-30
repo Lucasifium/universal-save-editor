@@ -50,10 +50,16 @@ fn worn(ui: &mut Ui, cx: &mut GameCtx) {
     let have = carried(cx);
     let used: Vec<i64> = cx.get("/player/slots").and_then(Value::as_array).map_or(vec![], |s| s.iter().filter_map(|s| s["items"].as_array()).flatten().filter_map(Value::as_i64).collect());
     panel(ui, tr("Equipment"), |ui| {
-        egui::Grid::new("hellpoint_worn").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
-            for (label, slot, kinds) in slots() {
+        let rows: Vec<_> = slots()
+            .into_iter()
+            .flat_map(|(label, slot, kinds)| {
                 let places = cx.get(&format!("/player/slots/{slot}/items")).and_then(Value::as_array).map_or(0, Vec::len);
-                for i in 0..places {
+                (0..places).map(move |i| (label, slot, kinds, places, i))
+            })
+            .collect();
+        row_columns(ui, 440.0, rows.len(), |ui, range, col| {
+            egui::Grid::new(("hellpoint_worn", col)).num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
+                for &(label, slot, kinds, places, i) in &rows[range] {
                     let at = format!("/player/slots/{slot}/items/{i}");
                     let Some(now) = cx.int(&at) else { continue };
                     let label = if places > 1 { format!("{label} {}", i + 1) } else { label.to_string() };
@@ -81,7 +87,7 @@ fn worn(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                     ui.end_row();
                 }
-            }
+            });
         });
         ui.weak(tr("Only items you carry are listed."));
     });

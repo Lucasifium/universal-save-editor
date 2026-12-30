@@ -1381,7 +1381,7 @@ pub const MINISH_CAP: Spec = Spec {
     tiles: &[(tx("Slots in use"), "/Info/Slots in use")],
     sections: &[
     Section {
-        title: tx("Slot 1: General"),
+        title: tx("Slot 1: general"),
         rows: &[
             (tx("Progression"), "/Slot 1/General/Progression"),
             (tx("Slain monsters"), "/Slot 1/General/Slain monsters"),
@@ -1394,7 +1394,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 1: Items"),
+        title: tx("Slot 1: items"),
         rows: &[
             (tx("Bomb count"), "/Slot 1/Items/Bomb count"),
             (tx("Bomb bag"), "/Slot 1/Items/Bomb bag"),
@@ -1427,7 +1427,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 1: Quest items"),
+        title: tx("Slot 1: quest items"),
         rows: &[
             (tx("Kinstone Bag"), "/Slot 1/Quest items/Kinstone Bag"),
             (tx("Tingle Trophy"), "/Slot 1/Quest items/Tingle Trophy"),
@@ -1451,7 +1451,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 1: Dungeon keys"),
+        title: tx("Slot 1: dungeon keys"),
         rows: &[
             (tx("Deepwood Shrine"), "/Slot 1/Dungeon keys/Deepwood Shrine"),
             (tx("Cave of Flames"), "/Slot 1/Dungeon keys/Cave of Flames"),
@@ -1462,9 +1462,9 @@ pub const MINISH_CAP: Spec = Spec {
             (tx("Royal Crypt"), "/Slot 1/Dungeon keys/Royal Crypt"),
         ],
     },
-    Section { title: tx("Slot 1: Options"), rows: &[(tx("Message speed"), "/Slot 1/Options/Message speed"), (tx("Brightness"), "/Slot 1/Options/Brightness")] },
+    Section { title: tx("Slot 1: options"), rows: &[(tx("Message speed"), "/Slot 1/Options/Message speed"), (tx("Brightness"), "/Slot 1/Options/Brightness")] },
     Section {
-        title: tx("Slot 2: General"),
+        title: tx("Slot 2: general"),
         rows: &[
             (tx("Progression"), "/Slot 2/General/Progression"),
             (tx("Slain monsters"), "/Slot 2/General/Slain monsters"),
@@ -1477,7 +1477,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: Items"),
+        title: tx("Slot 2: items"),
         rows: &[
             (tx("Bomb count"), "/Slot 2/Items/Bomb count"),
             (tx("Bomb bag"), "/Slot 2/Items/Bomb bag"),
@@ -1510,7 +1510,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: Quest items"),
+        title: tx("Slot 2: quest items"),
         rows: &[
             (tx("Kinstone Bag"), "/Slot 2/Quest items/Kinstone Bag"),
             (tx("Tingle Trophy"), "/Slot 2/Quest items/Tingle Trophy"),
@@ -1534,7 +1534,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: Dungeon keys"),
+        title: tx("Slot 2: dungeon keys"),
         rows: &[
             (tx("Deepwood Shrine"), "/Slot 2/Dungeon keys/Deepwood Shrine"),
             (tx("Cave of Flames"), "/Slot 2/Dungeon keys/Cave of Flames"),
@@ -1545,9 +1545,9 @@ pub const MINISH_CAP: Spec = Spec {
             (tx("Royal Crypt"), "/Slot 2/Dungeon keys/Royal Crypt"),
         ],
     },
-    Section { title: tx("Slot 2: Options"), rows: &[(tx("Message speed"), "/Slot 2/Options/Message speed"), (tx("Brightness"), "/Slot 2/Options/Brightness")] },
+    Section { title: tx("Slot 2: options"), rows: &[(tx("Message speed"), "/Slot 2/Options/Message speed"), (tx("Brightness"), "/Slot 2/Options/Brightness")] },
     Section {
-        title: tx("Slot 3: General"),
+        title: tx("Slot 3: general"),
         rows: &[
             (tx("Progression"), "/Slot 3/General/Progression"),
             (tx("Slain monsters"), "/Slot 3/General/Slain monsters"),
@@ -1560,7 +1560,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: Items"),
+        title: tx("Slot 3: items"),
         rows: &[
             (tx("Bomb count"), "/Slot 3/Items/Bomb count"),
             (tx("Bomb bag"), "/Slot 3/Items/Bomb bag"),
@@ -1593,7 +1593,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: Quest items"),
+        title: tx("Slot 3: quest items"),
         rows: &[
             (tx("Kinstone Bag"), "/Slot 3/Quest items/Kinstone Bag"),
             (tx("Tingle Trophy"), "/Slot 3/Quest items/Tingle Trophy"),
@@ -1617,7 +1617,7 @@ pub const MINISH_CAP: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: Dungeon keys"),
+        title: tx("Slot 3: dungeon keys"),
         rows: &[
             (tx("Deepwood Shrine"), "/Slot 3/Dungeon keys/Deepwood Shrine"),
             (tx("Cave of Flames"), "/Slot 3/Dungeon keys/Cave of Flames"),
@@ -1628,7 +1628,7 @@ pub const MINISH_CAP: Spec = Spec {
             (tx("Royal Crypt"), "/Slot 3/Dungeon keys/Royal Crypt"),
         ],
     },
-    Section { title: tx("Slot 3: Options"), rows: &[(tx("Message speed"), "/Slot 3/Options/Message speed"), (tx("Brightness"), "/Slot 3/Options/Brightness")] },
+    Section { title: tx("Slot 3: options"), rows: &[(tx("Message speed"), "/Slot 3/Options/Message speed"), (tx("Brightness"), "/Slot 3/Options/Brightness")] },
     ],
     lists: &[],
     tables: &[],
@@ -1646,7 +1646,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
     tiles: &[(tx("Slots in use"), "/Info/Slots in use")],
     sections: &[
     Section {
-        title: tx("Slot 1: General"),
+        title: tx("Slot 1: general"),
         rows: &[
             (tx("Death count"), "/Slot 1/General/Death count"),
             (tx("Health (quarter hearts)"), "/Slot 1/General/Health (quarter hearts)"),
@@ -1659,7 +1659,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 1: Equipment"),
+        title: tx("Slot 1: equipment"),
         rows: &[
             (tx("Sword"), "/Slot 1/Equipment/Sword"),
             (tx("Shield"), "/Slot 1/Equipment/Shield"),
@@ -1669,7 +1669,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 1: Items"),
+        title: tx("Slot 1: items"),
         rows: &[
             (tx("Gale Boomerang"), "/Slot 1/Items/Gale Boomerang"),
             (tx("Lantern"), "/Slot 1/Items/Lantern"),
@@ -1695,7 +1695,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 1: Quantities"),
+        title: tx("Slot 1: quantities"),
         rows: &[
             (tx("Arrows"), "/Slot 1/Quantities/Arrows"),
             (tx("Slingshot seeds"), "/Slot 1/Quantities/Slingshot seeds"),
@@ -1705,7 +1705,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 1: Light springs"),
+        title: tx("Slot 1: light springs"),
         rows: &[
             (tx("Faron: Tears of Light"), "/Slot 1/Light springs/Faron: Tears of Light"),
             (tx("Eldin: Tears of Light"), "/Slot 1/Light springs/Eldin: Tears of Light"),
@@ -1713,7 +1713,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: General"),
+        title: tx("Slot 2: general"),
         rows: &[
             (tx("Death count"), "/Slot 2/General/Death count"),
             (tx("Health (quarter hearts)"), "/Slot 2/General/Health (quarter hearts)"),
@@ -1726,7 +1726,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: Equipment"),
+        title: tx("Slot 2: equipment"),
         rows: &[
             (tx("Sword"), "/Slot 2/Equipment/Sword"),
             (tx("Shield"), "/Slot 2/Equipment/Shield"),
@@ -1736,7 +1736,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: Items"),
+        title: tx("Slot 2: items"),
         rows: &[
             (tx("Gale Boomerang"), "/Slot 2/Items/Gale Boomerang"),
             (tx("Lantern"), "/Slot 2/Items/Lantern"),
@@ -1762,7 +1762,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: Quantities"),
+        title: tx("Slot 2: quantities"),
         rows: &[
             (tx("Arrows"), "/Slot 2/Quantities/Arrows"),
             (tx("Slingshot seeds"), "/Slot 2/Quantities/Slingshot seeds"),
@@ -1772,7 +1772,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 2: Light springs"),
+        title: tx("Slot 2: light springs"),
         rows: &[
             (tx("Faron: Tears of Light"), "/Slot 2/Light springs/Faron: Tears of Light"),
             (tx("Eldin: Tears of Light"), "/Slot 2/Light springs/Eldin: Tears of Light"),
@@ -1780,7 +1780,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: General"),
+        title: tx("Slot 3: general"),
         rows: &[
             (tx("Death count"), "/Slot 3/General/Death count"),
             (tx("Health (quarter hearts)"), "/Slot 3/General/Health (quarter hearts)"),
@@ -1793,7 +1793,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: Equipment"),
+        title: tx("Slot 3: equipment"),
         rows: &[
             (tx("Sword"), "/Slot 3/Equipment/Sword"),
             (tx("Shield"), "/Slot 3/Equipment/Shield"),
@@ -1803,7 +1803,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: Items"),
+        title: tx("Slot 3: items"),
         rows: &[
             (tx("Gale Boomerang"), "/Slot 3/Items/Gale Boomerang"),
             (tx("Lantern"), "/Slot 3/Items/Lantern"),
@@ -1829,7 +1829,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: Quantities"),
+        title: tx("Slot 3: quantities"),
         rows: &[
             (tx("Arrows"), "/Slot 3/Quantities/Arrows"),
             (tx("Slingshot seeds"), "/Slot 3/Quantities/Slingshot seeds"),
@@ -1839,7 +1839,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
         ],
     },
     Section {
-        title: tx("Slot 3: Light springs"),
+        title: tx("Slot 3: light springs"),
         rows: &[
             (tx("Faron: Tears of Light"), "/Slot 3/Light springs/Faron: Tears of Light"),
             (tx("Eldin: Tears of Light"), "/Slot 3/Light springs/Eldin: Tears of Light"),

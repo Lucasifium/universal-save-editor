@@ -51,8 +51,7 @@ pub(super) fn grouped(ui: &mut Ui, cx: &mut GameCtx, title: &str, path: &str, he
     groups.sort();
     groups.sort_by_key(|g| ORDER.iter().position(|o| o == g).unwrap_or(last - 1) + usize::from(g == ORDER[last]));
     panel(ui, title, |ui| {
-        let shown: Vec<String> = groups.iter().map(|g| crate::i18n::tr_any(g).to_string()).collect();
-        let t = tabs(ui, path, &shown);
+        let t = tabs(ui, path, &groups);
         let base = join(path, &groups[t]);
         let q = super::screens2::filter_box(ui, path, tr("Type to filter…"));
         let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
@@ -389,7 +388,7 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool, accent: Color32) {
     use crate::fmt::hades_data as data;
     let st = "/GameState";
     let general: Vec<(&str, String)> = vec![
-        ("God Mode level", join(st, "EasyModeLevel")),
+        (tx("God Mode level"), join(st, "EasyModeLevel")),
         ("Hell Mode", join(&join(st, "Flags"), "HardMode")),
         ("Grasp limit", join(st, "MetaUpgradeLimitLevel")),
     ]
@@ -590,7 +589,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
     let farm = [join(p, "totalMoneyEarned"), join(p, "favoriteThing"), join(g, "isRaining"), join(g, "dailyLuck")];
     if farm.iter().any(|k| cx.get(k).is_some()) {
         panel(ui, "Farm", |ui| {
-            grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), ("Favorite thing", join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), ("Daily luck", join(g, "dailyLuck"))]);
+            grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), (tx("Favorite thing"), join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), (tx("Daily luck"), join(g, "dailyLuck"))]);
         });
     }
     let friends: usize = match cx.get(&join(p, "friendshipData/item")) {
@@ -785,7 +784,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     panel(ui, "Nail & soul", |ui| {
-        grid(ui, cx, "hk_nail", &[("Nail upgrades", join(p, "nailSmithUpgrades")), ("Nail damage", join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Reserve soul (33 per vessel)", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth")), ("Mask shards", join(p, "heartPieces")), ("Vessel fragments", join(p, "vesselFragments")), ("Geo in the bank", join(p, "bankerBalance"))]);
+        grid(ui, cx, "hk_nail", &[(tx("Nail upgrades"), join(p, "nailSmithUpgrades")), (tx("Nail damage"), join(p, "nailDamage")), ("Max soul", join(p, "maxMP")), ("Reserve soul (33 per vessel)", join(p, "MPReserveMax")), ("Health", join(p, "health")), ("Max health", join(p, "maxHealth")), ("Mask shards", join(p, "heartPieces")), (tx("Vessel fragments"), join(p, "vesselFragments")), (tx("Geo in the bank"), join(p, "bankerBalance"))]);
         ui.weak(tr("A nail does 5 damage plus 4 for each upgrade, 21 with all four. Nail upgrades and Nail damage are separate values in the save, so change them together."));
     });
     panel(ui, "Abilities", |ui| {
@@ -968,7 +967,7 @@ const BALATRO_KINDS: [(&str, &str); 9] = [
 ];
 
 /// A readable name for one of Balatro's ids: "j_greedy_joker" reads "Greedy Joker".
-fn balatro_name(id: &str) -> String {
+pub(crate) fn balatro_name(id: &str) -> String {
     let rest = ["tag_", "stake_", "j_", "v_", "b_", "c_", "e_", "m_", "p_", "bl_"].iter().find_map(|p| id.strip_prefix(p)).unwrap_or(id);
     rest.split('_')
         .filter(|w| !w.is_empty())

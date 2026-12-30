@@ -18,7 +18,7 @@ pub const MAJORA: Spec = Spec {
             (tx("Health (sixteenths of a heart)"), "/Slot 1/General/Health"),
             (tx("Max health (sixteenths of a heart)"), "/Slot 1/General/Max Health"),
             (tx("Heart Pieces"), "/Slot 1/General/Heart Pieces"),
-            (tx("Magic Level"), "/Slot 1/General/Magic Level"),
+            (tx("Magic level"), "/Slot 1/General/Magic Level"),
             (tx("Magic"), "/Slot 1/General/Magic"),
             (tx("Double Defense"), "/Slot 1/General/Double Defense"),
             (tx("Spin Attack"), "/Slot 1/General/Spin Attack"),
@@ -145,7 +145,7 @@ pub const MAJORA: Spec = Spec {
             (tx("Health (sixteenths of a heart)"), "/Slot 2/General/Health"),
             (tx("Max health (sixteenths of a heart)"), "/Slot 2/General/Max Health"),
             (tx("Heart Pieces"), "/Slot 2/General/Heart Pieces"),
-            (tx("Magic Level"), "/Slot 2/General/Magic Level"),
+            (tx("Magic level"), "/Slot 2/General/Magic Level"),
             (tx("Magic"), "/Slot 2/General/Magic"),
             (tx("Double Defense"), "/Slot 2/General/Double Defense"),
             (tx("Spin Attack"), "/Slot 2/General/Spin Attack"),
@@ -272,7 +272,7 @@ pub const MAJORA: Spec = Spec {
             (tx("Health (sixteenths of a heart)"), "/Slot 3/General/Health"),
             (tx("Max health (sixteenths of a heart)"), "/Slot 3/General/Max Health"),
             (tx("Heart Pieces"), "/Slot 3/General/Heart Pieces"),
-            (tx("Magic Level"), "/Slot 3/General/Magic Level"),
+            (tx("Magic level"), "/Slot 3/General/Magic Level"),
             (tx("Magic"), "/Slot 3/General/Magic"),
             (tx("Double Defense"), "/Slot 3/General/Double Defense"),
             (tx("Spin Attack"), "/Slot 3/General/Spin Attack"),
@@ -455,7 +455,7 @@ pub const PAPER_MARIO: Spec = Spec {
             (tx("Bow: rank"), "/File 1/Party/Bow/Rank"),
         ] },
         Section { title: tx("File 1: records"), rows: &[
-            (tx("Coins Earned"), "/File 1/Events/Miscellaneous/Coins Earned"),
+            (tx("Coins earned"), "/File 1/Events/Miscellaneous/Coins Earned"),
             (tx("Star Pieces Collected"), "/File 1/Events/Miscellaneous/Star Pieces Collected"),
             (tx("Rip Cheato Items Bought"), "/File 1/Events/Miscellaneous/Rip Cheato Items Bought"),
             (tx("Number of Battles"), "/File 1/Events/Miscellaneous/Number of Battles"),
@@ -514,7 +514,7 @@ pub const PAPER_MARIO: Spec = Spec {
             (tx("Bow: rank"), "/File 2/Party/Bow/Rank"),
         ] },
         Section { title: tx("File 2: records"), rows: &[
-            (tx("Coins Earned"), "/File 2/Events/Miscellaneous/Coins Earned"),
+            (tx("Coins earned"), "/File 2/Events/Miscellaneous/Coins Earned"),
             (tx("Star Pieces Collected"), "/File 2/Events/Miscellaneous/Star Pieces Collected"),
             (tx("Rip Cheato Items Bought"), "/File 2/Events/Miscellaneous/Rip Cheato Items Bought"),
             (tx("Number of Battles"), "/File 2/Events/Miscellaneous/Number of Battles"),
@@ -573,7 +573,7 @@ pub const PAPER_MARIO: Spec = Spec {
             (tx("Bow: rank"), "/File 3/Party/Bow/Rank"),
         ] },
         Section { title: tx("File 3: records"), rows: &[
-            (tx("Coins Earned"), "/File 3/Events/Miscellaneous/Coins Earned"),
+            (tx("Coins earned"), "/File 3/Events/Miscellaneous/Coins Earned"),
             (tx("Star Pieces Collected"), "/File 3/Events/Miscellaneous/Star Pieces Collected"),
             (tx("Rip Cheato Items Bought"), "/File 3/Events/Miscellaneous/Rip Cheato Items Bought"),
             (tx("Number of Battles"), "/File 3/Events/Miscellaneous/Number of Battles"),
@@ -632,7 +632,7 @@ pub const PAPER_MARIO: Spec = Spec {
             (tx("Bow: rank"), "/File 4/Party/Bow/Rank"),
         ] },
         Section { title: tx("File 4: records"), rows: &[
-            (tx("Coins Earned"), "/File 4/Events/Miscellaneous/Coins Earned"),
+            (tx("Coins earned"), "/File 4/Events/Miscellaneous/Coins Earned"),
             (tx("Star Pieces Collected"), "/File 4/Events/Miscellaneous/Star Pieces Collected"),
             (tx("Rip Cheato Items Bought"), "/File 4/Events/Miscellaneous/Rip Cheato Items Bought"),
             (tx("Number of Battles"), "/File 4/Events/Miscellaneous/Number of Battles"),
@@ -1027,7 +1027,7 @@ pub const DK64: Spec = Spec {
     sections: &[
         Section { title: tx("Slot 1: general"), rows: &[
             (tx("Playtime (seconds)"), "/Slot 1/General/Playtime (seconds)"),
-            (tx("Max Health"), "/Slot 1/General/Max Health"),
+            (tx("Max health"), "/Slot 1/General/Max Health"),
             (tx("Diddy Kong freed"), "/Slot 1/General/Characters/Diddy Kong"),
             (tx("Lanky Kong freed"), "/Slot 1/General/Characters/Lanky Kong"),
             (tx("Tiny Kong freed"), "/Slot 1/General/Characters/Tiny Kong"),
@@ -1107,7 +1107,7 @@ pub const DK64: Spec = Spec {
         ] },
         Section { title: tx("Slot 2: general"), rows: &[
             (tx("Playtime (seconds)"), "/Slot 2/General/Playtime (seconds)"),
-            (tx("Max Health"), "/Slot 2/General/Max Health"),
+            (tx("Max health"), "/Slot 2/General/Max Health"),
             (tx("Diddy Kong freed"), "/Slot 2/General/Characters/Diddy Kong"),
             (tx("Lanky Kong freed"), "/Slot 2/General/Characters/Lanky Kong"),
             (tx("Tiny Kong freed"), "/Slot 2/General/Characters/Tiny Kong"),
@@ -1187,7 +1187,7 @@ pub const DK64: Spec = Spec {
         ] },
         Section { title: tx("Slot 3: general"), rows: &[
             (tx("Playtime (seconds)"), "/Slot 3/General/Playtime (seconds)"),
-            (tx("Max Health"), "/Slot 3/General/Max Health"),
+            (tx("Max health"), "/Slot 3/General/Max Health"),
             (tx("Diddy Kong freed"), "/Slot 3/General/Characters/Diddy Kong"),
             (tx("Lanky Kong freed"), "/Slot 3/General/Characters/Lanky Kong"),
             (tx("Tiny Kong freed"), "/Slot 3/General/Characters/Tiny Kong"),

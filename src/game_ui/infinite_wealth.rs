@@ -192,7 +192,7 @@ fn sujimon(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn ship(ui: &mut Ui, cx: &mut GameCtx) {
     let rows = [(tx("Hull"), "/pirates/m_ship_status/hp_"), (tx("Boosts left"), "/pirates/m_ship_status/recoverd_boost_stock_")];
-    let rows: Vec<_> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).map(|(n, p)| (tr(n).to_string(), p.to_string())).collect();
+    let rows: Vec<_> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).map(|(n, p)| (n.to_string(), p.to_string())).collect();
     if !rows.is_empty() {
         panel(ui, "Goromaru", |ui| fit_rows(ui, cx, "py_ship", &rows, 130.0, 90.0));
     }
@@ -202,7 +202,7 @@ fn ship(ui: &mut Ui, cx: &mut GameCtx) {
 fn records(ui: &mut Ui, cx: &mut GameCtx) {
     let mut rows: Vec<(String, String)> = vec![];
     let golf = [(tx("Golf, closest to the pin (easy)"), "nearpin_easy"), (tx("Golf, closest to the pin (normal)"), "nearpin_normal"), (tx("Golf, closest to the pin (hard)"), "nearpin_hard"), (tx("Golf, bingo"), "bingo")];
-    rows.extend(golf.map(|(n, k)| (tr(n).to_string(), format!("/mg_golf/{k}_best_score_"))));
+    rows.extend(golf.map(|(n, k)| (n.to_string(), format!("/mg_golf/{k}_best_score_"))));
     rows.extend((0..3).map(|i| (trf("Can Quest, stage {0}", &[&(i + 1)]), format!("/mg_homeless/m_max_score/{i}"))));
     rows.extend((0..10).map(|i| (trf("Crazy Delivery, course {0}", &[&(i + 1)]), format!("/minigame_crazy_delivery/m_course_record_list/{i}/max_score"))));
     rows.extend((0..4).map(|i| (trf("Sicko Snap, course {0}", &[&(i + 1)]), format!("/minigame_snap_mode/m_high_score/{i}"))));

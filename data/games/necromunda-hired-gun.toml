@@ -15,7 +15,7 @@ rows = [
     ["Credits", "/Credits"],
     ["Level", "/CurrentLevel"],
     ["Experience", "/CurrentXP"],
-    ["New Game Plus", "/NewGamePlus"],
+    ["New game plus", "/NewGamePlus"],
 ]
 
 [[tables]]

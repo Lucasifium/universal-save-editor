@@ -14,6 +14,8 @@ rows = [
     ["Muerta", "/Money/Muerta"],
     ["Sorna", "/Money/Sorna"],
     ["Pena", "/Money/Pena"],
+    ["Tacaño Research Facility", "/Money/TacanoDLC"],
+    ["Muerta East", "/Money/MuertaDLC"],
 ]
 
 [[sections]]

@@ -103,7 +103,7 @@ fn cobra_ok(d: &[u8]) -> bool {
     d.len() >= 16 && d[..4] == [0xff, 0x00, 0xfe, 0x01] && d[4..8] == cobra_crc(&d[16..]).to_be_bytes()
 }
 
-/// (island name, offset of its four amount bytes) for each row of `GlobalMoney`.
+/// (island name, offset of its amount) for each row of `GlobalMoney`.
 fn money(c: &[u8]) -> Option<Vec<(String, usize)>> {
     // The string table: `Strings>`, a count, then `f3 name 00` for each.
     let s = crate::fmt::find_bytes(c, b"Strings>")? + 8;
@@ -143,16 +143,35 @@ fn money(c: &[u8]) -> Option<Vec<(String, usize)>> {
             }
             _ => return None,
         };
-        if c.get(p)? & 0xf0 != 0xe0 || p + 4 > c.len() {
+        // 28 bits in four bytes after the mark `e`, or `f0` and 32 bits.
+        let len = match c.get(p)? {
+            0xe0..=0xef => 4,
+            0xf0 => 5,
+            _ => return None,
+        };
+        if p + len > c.len() {
             return None;
         }
         rows.push((name, p));
-        p += 4;
+        p += len;
     }
     Some(rows)
 }
 
+fn size_be(b: &[u8]) -> i64 {
+    b.iter().fold(0, |n, &b| n << 8 | i64::from(b))
+}
+
+/// The most the amount at `p` may be: what its bytes hold, and no more than the game's own limit
+/// (an island that earns past it stays at 1,000,000,000 in public saves).
+fn most(c: &[u8], p: usize) -> i128 {
+    if c[p] == 0xf0 { 1_000_000_000 } else { MAX_MONEY }
+}
+
 fn amount(c: &[u8], p: usize) -> i64 {
+    if c[p] == 0xf0 {
+        return size_be(&c[p + 1..p + 5]);
+    }
     (((c[p] & 0x0f) as i64) << 24) | ((c[p + 1] as i64) << 16) | ((c[p + 2] as i64) << 8) | c[p + 3] as i64
 }
 
@@ -206,8 +225,8 @@ fn replace(d: &[u8], es: &[Entry], eocd: usize, ci: usize, mut body: Vec<u8>) ->
 #[derive(Clone, Debug)]
 struct Jwe {
     raw: Vec<u8>,
-    /// Offsets of the amounts inside `careerc`, one per editable leaf.
-    offsets: Vec<usize>,
+    /// Offsets of the amounts inside `careerc` and the most each may be, one per editable leaf.
+    offsets: Vec<(usize, i128)>,
 }
 
 impl Backend for Jwe {
@@ -220,15 +239,19 @@ impl Backend for Jwe {
         let ci = es.iter().position(|e| e.name == "careerc").ok_or("no careerc in the save")?;
         let mut body = read(d, &es[ci]).ok_or("careerc could not be unpacked")?;
         for (leaf, v) in changes {
-            let n = int_in(v, 0, MAX_MONEY, "This amount")? as u32;
-            let p = self.offsets[*leaf];
-            body[p..p + 4].copy_from_slice(&(n | 0xe000_0000).to_be_bytes());
+            let (p, most) = self.offsets[*leaf];
+            let n = int_in(v, 0, most, "This amount")? as u32;
+            if body[p] == 0xf0 {
+                body[p + 1..p + 5].copy_from_slice(&n.to_be_bytes());
+            } else {
+                body[p..p + 4].copy_from_slice(&(n | 0xe000_0000).to_be_bytes());
+            }
         }
         replace(d, &es, eocd, ci, body)
     }
 
-    fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
-        int_in(v, 0, MAX_MONEY, "This amount").map(|_| ())
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        int_in(v, 0, self.offsets[leaf].1, "This amount").map(|_| ())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -267,7 +290,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (name, p) in rows {
             editable.insert(format!("/Money/{}", crate::tree::esc(&name)), offsets.len());
             mo.insert(name, Value::from(amount(&careerc, p)));
-            offsets.push(p);
+            offsets.push((p, most(&careerc, p)));
         }
         root.insert("Money".into(), Value::Object(mo));
     }
@@ -387,6 +410,8 @@ fn park_name(id: &str) -> String {
 
 fn second(file: &[u8], d: &[u8], career: &Map<String, Value>) -> Option<TreeDoc> {
     let db = database(d)?;
+    // A park of the first game has a rating and guests, never money.
+    parks(&db).iter().any(|(_, p)| p.get("CurrentCash").is_some()).then_some(())?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     if let Some(Value::Object(c)) = career.get("Career") {
@@ -608,6 +633,20 @@ mod tests {
             assert!(database(&db[..n]).is_none());
         }
         crate::edit_fuzz::edits_hold("save_2", &d, 30);
+    }
+
+    #[test]
+    fn an_amount_past_28_bits_takes_five_bytes() {
+        let mut c = b"CobraSav\x03\x04Strings>\x02\xf3Tacano\x00\xf3Nublar\x00\xf3GlobalMoney\x00\x02\x02\x00\xf0".to_vec();
+        c.extend_from_slice(&1_000_000_000u32.to_be_bytes());
+        c.extend_from_slice(&[1, 0xe5, 0xf5, 0xe0, 0xff, b'<']);
+        let d = zip(&[("island1", cobra(b"island data")), ("metadata", cobra(b"{}")), ("careerc", cobra(&c)), ("careerdb", cobra(b"db"))]);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Money"], serde_json::json!({"Tacano": 1_000_000_000, "Nublar": 99_999_999}));
+        assert!(doc.set("/Money/Tacano", Value::from(1_000_000_001)).is_err());
+        doc.set("/Money/Tacano", Value::from(5)).unwrap();
+        doc.set("/Money/Nublar", Value::from(6)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Money"], serde_json::json!({"Tacano": 5, "Nublar": 6}));
     }
 
     #[test]

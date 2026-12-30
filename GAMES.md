@@ -183,7 +183,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Barrow Hill: The Dark Path | *Inventory*: which items you carry, and every variable of the story under its name in the game, from `save<NNN>.tdps`. |
 | Bastion | *The Kid*: fragments, and the upgrade items you hold for each weapon next to the upgrades it has, and the level of each building |
 | Baten Kaitos I & II HD Remaster | *Party*: money and the level, HP and stats of all six characters of the first game. |
-| Batman: Arkham Asylum | *Batman*: health and experience, with the level and the experience for the next one, and all character bios and trophies |
+| Batman: Arkham Asylum | *Batman*: health and experience, with the level and the experience for the next one, and all character bios and trophies. Saves from the Games for Windows Live version can only be viewed. |
 | Batman: Arkham City | *Progress*: difficulty, experience, player level and the upgrades bought for Batman and Catwoman. A brand-new game has no experience to edit yet. |
 | Batman: Arkham Knight | *Riddler*: tick a Riddler Trophy, riddle, breakable object or bomb rioter as done in every area you have been to, and the hours played, from `BAK1Save<slot>x<number>.sgd`. What is already done stays done. |
 | Batman: Arkham Origins | *Batman*: experience, level, upgrade points to spend and difficulty |
@@ -480,7 +480,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dead Island 2 | *Slayer*: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. |
 | Dead Island: Riptide | *Survivor*: the same screen as Dead Island, from `save_N.sav`. |
 | Dead Rising | *Survivor*: Frank's level, PP, maximum health and skills, with buttons to learn every skill or reach level 50. |
-| Dead Rising 2 | *Survivor*: Chuck's level, PP and money, plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them and one for every combo card, for each save slot in use. |
+| Dead Rising 2 | *Survivor*: Chuck's level, PP and money, plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them and one for every combo card, for each save slot in use. Saves from the Games for Windows Live version can only be viewed. |
 | Dead Rising 2: Off the Record | *Survivor*: Frank's level, PP and money (the load screen's copy follows), plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them. |
 | Dead Space (2008) | *Isaac*: credits, power nodes, health, air and stasis. *Inventory* and *Safe*: the count of each kind of ammunition, with everything else shown. From `ds_slot_NN.deadspacesaved`. |
 | Dead Space 2 | *Isaac*: credits, power nodes, health, stasis and air, and the quantity of every item in the inventory by slot (ammo, med packs, stasis packs, power nodes, schematics), from `ds_slot_NN.deadspace2saved`. |

@@ -11,7 +11,7 @@ path = "/Slot 1/Monsters"
 cols = [["Level", "/Level"], ["Experience", "/Experience"]]
 
 [[tables]]
-title = "Slot 1: Items"
+title = "Slot 1: items"
 path = "/Slot 1/Items"
 cols = [["Kind", "/Kind"], ["Level", "/Level"]]
 
@@ -21,7 +21,7 @@ path = "/Slot 2/Monsters"
 cols = [["Level", "/Level"], ["Experience", "/Experience"]]
 
 [[tables]]
-title = "Slot 2: Items"
+title = "Slot 2: items"
 path = "/Slot 2/Items"
 cols = [["Kind", "/Kind"], ["Level", "/Level"]]
 
@@ -31,6 +31,6 @@ path = "/Slot 3/Monsters"
 cols = [["Level", "/Level"], ["Experience", "/Experience"]]
 
 [[tables]]
-title = "Slot 3: Items"
+title = "Slot 3: items"
 path = "/Slot 3/Items"
 cols = [["Kind", "/Kind"], ["Level", "/Level"]]

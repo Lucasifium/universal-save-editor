@@ -48,6 +48,18 @@ struct Sweep {
     time: f64,
 }
 
+impl Sweep {
+    /// A value a button sets that the save doesn't take: it would change on screen and never be written.
+    fn only_shown(&mut self, button: &str, edits: &[(String, Value)]) {
+        let Content::Tree(t) = &doc(&self.app).content else { return };
+        let lost: Vec<&String> = edits.iter().map(|e| &e.0).filter(|p| !t.editable.contains_key(p)).collect();
+        if let Some(first) = lost.first() {
+            let what = format!("\"{button}\" sets {} values that are only shown: {first}", lost.len());
+            self.problem("BUTTON", what);
+        }
+    }
+}
+
 fn doc(app: &App) -> &Doc {
     app.doc.as_ref().unwrap()
 }
@@ -553,6 +565,7 @@ fn sweep(path: &Path, scratch: &Path, secs: u64, lines: &mut String) {
             continue;
         }
         did += 1;
+        s.only_shown(label, &edits);
         let refused = s.edit(&edits);
         if let Some((what, why)) = refused.first() {
             s.problem("BUTTON", format!("\"{label}\" asks for {} values the save refuses: {what}: {why}", refused.len()));
@@ -597,6 +610,7 @@ fn sweep(path: &Path, scratch: &Path, secs: u64, lines: &mut String) {
             continue;
         }
         clicked_edits += 1;
+        s.only_shown(&b.name, &edits);
         let refused = s.edit(&edits);
         // (− and + at the end of a range, and a name the game doesn't take, are answered on screen.)
         if edits.len() > 1 {

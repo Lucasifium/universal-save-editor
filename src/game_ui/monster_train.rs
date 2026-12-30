@@ -2,7 +2,7 @@
 //! numbers by splitting each into two doubles that add up to it, kept as sixteen bytes.
 
 use super::simple::monster_train_ids::{CARDS, CARDS_2};
-use super::{panel, GameCtx};
+use super::{panel, row_columns, GameCtx};
 use crate::i18n::{tr, trf};
 use crate::widgets::{choice_editor_named, ListBox as _};
 use eframe::egui::{self, Ui};
@@ -50,28 +50,30 @@ fn numbers(ui: &mut Ui, cx: &mut GameCtx) {
         (tr("Pact shards"), "hellforgedSaveData/crystals", 0, MOST),
     ];
     panel(ui, tr("Run"), |ui| {
-        egui::Grid::new("monster_train_run").num_columns(2).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
-            for (name, key, least, most) in rows {
-                let p = format!("/{key}/_values");
-                let Some(have) = number(cx, key) else { continue };
-                cx.label(ui, name, &p);
-                if let Some(v) = drag(ui, have, least..=most.max(least), name) {
-                    let first = cx.get(&p).and_then(halves).map_or(0.0, |h| h[0]);
-                    cx.set(&p, hidden(v as f64, first));
-                    // What it holds can't stay above a lowered maximum.
-                    let holds = match key {
-                        "maxTowerHP" => "towerHP",
-                        "dragonsHoardCap" => "dragonsHoard",
-                        _ => "",
-                    };
-                    if number(cx, holds).is_some_and(|now| now > v) {
-                        let p = format!("/{holds}/_values");
+        row_columns(ui, 300.0, rows.len(), |ui, range, col| {
+            egui::Grid::new(("monster_train_run", col)).num_columns(2).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+                for &(name, key, least, most) in &rows[range] {
+                    let p = format!("/{key}/_values");
+                    let Some(have) = number(cx, key) else { continue };
+                    cx.label(ui, name, &p);
+                    if let Some(v) = drag(ui, have, least..=most.max(least), name) {
                         let first = cx.get(&p).and_then(halves).map_or(0.0, |h| h[0]);
                         cx.set(&p, hidden(v as f64, first));
+                        // What it holds can't stay above a lowered maximum.
+                        let holds = match key {
+                            "maxTowerHP" => "towerHP",
+                            "dragonsHoardCap" => "dragonsHoard",
+                            _ => "",
+                        };
+                        if number(cx, holds).is_some_and(|now| now > v) {
+                            let p = format!("/{holds}/_values");
+                            let first = cx.get(&p).and_then(halves).map_or(0.0, |h| h[0]);
+                            cx.set(&p, hidden(v as f64, first));
+                        }
                     }
+                    ui.end_row();
                 }
-                ui.end_row();
-            }
+            });
         });
     });
 }

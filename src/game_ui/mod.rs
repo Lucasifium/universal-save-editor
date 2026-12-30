@@ -1333,7 +1333,7 @@ impl GameCtx<'_> {
             })
             .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
             .fold(0.0, f32::max);
-        (longest + 20.0).ceil().min(160.0)
+        (longest + 20.0).ceil().min(200.0)
     }
 
     /// The number `text` at `p` stands for, when the save wrote it with an exponent. Once edited
@@ -1659,7 +1659,7 @@ impl GameCtx<'_> {
                 }
             }
             if !levels.iter().any(|(_, v)| same(&cur, v)) {
-                ui.weak(trf("(now {0})", &[&(widgets::display(&cur))]));
+                ui.weak(trf("(now {0})", &[&(widgets::display_shown(&cur))]));
             }
         });
         if let Some(v) = pick {
@@ -1892,12 +1892,34 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
             theme::diamond(ui, egui::pos2(r.rect.left() - 7.0, r.rect.center().y));
             find_mark(ui, r.rect, title);
             ui.add_space(4.0);
-            add(ui);
+            held_to_width(ui, title, add);
             #[cfg(test)]
             crate::layout_check::note_panel(ui, title);
         });
         ui.add_space(8.0);
     });
+}
+
+/// Draws `add`, and once it turned out wider than the room it has (a table on a phone), inside an
+/// area that scrolls sideways by itself, so the rest of the page stays in place.
+fn held_to_width(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
+    let room = ui.available_width();
+    // Kept for one width of one screen's panel: known from the frame before.
+    let screen = ui.ctx().data(|d| d.get_temp::<egui::Id>(egui::Id::new(SCREEN_SALT))).unwrap_or(egui::Id::NULL);
+    let key = egui::Id::new(("panel_too_wide", screen, title));
+    if ui.ctx().data(|d| d.get_temp::<f32>(key)).is_some_and(|w| (w - room).abs() < 0.5) {
+        widgets::ScrollLock::show_wide(egui::ScrollArea::horizontal().id_salt(key).auto_shrink([false, true]), ui, |ui| {
+            ui.set_max_width(room);
+            add(ui);
+        });
+        return;
+    }
+    let left = ui.min_rect().left();
+    add(ui);
+    if ui.min_rect().right() > left + room + 1.0 {
+        ui.ctx().data_mut(|d| d.insert_temp(key, room));
+        ui.ctx().request_repaint();
+    }
 }
 
 /// Background for boxes inside a panel: distinct from both the panel and the text fields.
@@ -2137,16 +2159,26 @@ pub fn row_columns(ui: &mut Ui, min_w: f32, n: usize, mut add: impl FnMut(&mut U
 
 pub fn fmt_num(n: f64) -> String {
     let loc = crate::number_input::locale();
-    if n.fract().abs() > 1e-9 {
-        return format!("{n:.1}").replace('.', &loc.decimal.to_string());
+    // An idle game's fortune: 5.155e143.
+    if n.abs() >= 1e18 {
+        return format!("{n:.3e}").replace('.', &loc.decimal.to_string());
     }
-    let s = (n.abs() as u64).to_string();
+    // Tenths are kept, and rounded before the digits are grouped (999.96 reads 1,000.0).
+    let tenths = (n.fract().abs() > 1e-9).then(|| format!("{:.1}", n.abs()));
+    let (s, rest) = match &tenths {
+        Some(t) => t.split_once('.').map_or((t.clone(), None), |(a, b)| (a.to_string(), Some(b))),
+        None => ((n.abs() as u64).to_string(), None),
+    };
     let mut out = String::new();
     for (i, c) in s.chars().enumerate() {
         if i > 0 && (s.len() - i) % 3 == 0 {
             out.push(loc.group);
         }
         out.push(c);
+    }
+    if let Some(r) = rest {
+        out.push(loc.decimal);
+        out.push_str(r);
     }
     if n < 0.0 {
         out.insert(0, '-');
@@ -2662,6 +2694,10 @@ mod tests {
         assert_eq!(words("current_health"), "Current health");
         assert_eq!(fmt_num(1234567.0), "1,234,567");
         assert_eq!(fmt_num(-1500.0), "-1,500");
+        assert_eq!(fmt_num(-1234.56), "-1,234.6");
+        assert_eq!(fmt_num(999.96), "1,000.0");
+        assert_eq!(fmt_num(5.1551728307903655e143), "5.155e143");
+        assert_eq!(fmt_num(-1e24), "-1.000e24");
     }
 }
 

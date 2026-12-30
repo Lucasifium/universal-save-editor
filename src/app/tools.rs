@@ -293,6 +293,10 @@ impl App {
     pub(super) fn start_preset_apply(&mut self) {
         let mut list = crate::presets::list();
         list.extend(crate::presets::built_in().into_iter().map(|p| (PathBuf::new(), p)));
+        // The ones this save has values for come first.
+        if let Some(r) = self.doc.as_ref().and_then(|d| root(&d.content)) {
+            list.sort_by_key(|(_, p)| p.found_in(r) == 0);
+        }
         let picked = (!list.is_empty()).then_some(0);
         self.preset_apply = Some(PresetApply { list, picked, opened: None, confirm_delete: None });
         if WEB {
@@ -376,12 +380,14 @@ impl App {
                     }
                 });
             }
+            let mut nothing = false;
             let chosen = pa.opened.as_ref().or_else(|| pa.picked.and_then(|i| pa.list.get(i)).map(|(_, p)| p));
             if let Some(p) = chosen {
                 ui.separator();
                 ui.label(RichText::new(&p.name).strong());
-                if let Some(r) = self.doc.as_ref().and_then(|d| root(&d.content)).filter(|_| p.built_in || p.bytes.is_empty()) {
-                    if p.found_in(r) == 0 && !p.values.is_empty() {
+                if let Some(r) = self.doc.as_ref().and_then(|d| root(&d.content)) {
+                    if p.found_in(r) == 0 && !(p.values.is_empty() && p.bytes.is_empty()) {
+                        nothing = true;
                         ui.colored_label(theme::fg(ui, theme::ERR), tr("Nothing in this save matches this preset, so applying it changes nothing."));
                     }
                 }
@@ -396,7 +402,7 @@ impl App {
             }
             ui.add_space(6.0);
             ui.horizontal(|ui| {
-                let ok = chosen.is_some() && self.doc.is_some();
+                let ok = chosen.is_some() && !nothing && self.doc.is_some();
                 if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Apply")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
                     apply = chosen.cloned();
                 }

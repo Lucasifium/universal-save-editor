@@ -107,16 +107,28 @@ pub static LANG_TEST_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
 /// The translations of language `i` by text id, unpacked the first time that language is used
 /// (only the language in use, not all of them).
 fn table(i: usize) -> Option<&'static HashMap<u64, &'static str>> {
-    static T: OnceLock<Vec<OnceLock<HashMap<u64, &'static str>>>> = OnceLock::new();
+    Some(&unpacked(i)?.by_id)
+}
+
+struct Unpacked {
+    by_id: HashMap<u64, &'static str>,
+    /// Where the translations are in memory.
+    at: std::ops::Range<usize>,
+}
+
+fn unpacked(i: usize) -> Option<&'static Unpacked> {
+    static T: OnceLock<Vec<OnceLock<Unpacked>>> = OnceLock::new();
     let all = T.get_or_init(|| LANGS.iter().map(|_| OnceLock::new()).collect());
     Some(all.get(i)?.get_or_init(|| unpack(LANGS[i].packed)))
 }
 
-fn unpack(packed: &[u8]) -> HashMap<u64, &'static str> {
+fn unpack(packed: &[u8]) -> Unpacked {
     let text = crate::packed_text::unpack(packed);
     let ids = TEXT_IDS.chunks_exact(8).map(|b| u64::from_le_bytes([b[0], b[1], b[2], b[3], b[4], b[5], b[6], b[7]]));
     // An empty line is a text that isn't in this catalog.
-    ids.zip(text.split('\n')).filter(|(_, t)| !t.is_empty()).collect()
+    let by_id = ids.zip(text.split('\n')).filter(|(_, t)| !t.is_empty()).collect();
+    let start = text.as_ptr() as usize;
+    Unpacked { by_id, at: start..start + text.len() }
 }
 
 /// (English, translation) pairs of a catalog, in file order.
@@ -165,13 +177,18 @@ fn system_language() -> Option<String> {
 }
 
 /// `tr` for text that is not a literal (the texts of the data-driven game screens): translated
-/// when the catalog has it, as written otherwise.
+/// when the catalog has it, as written otherwise. A text that `tr` already translated stays as it
+/// is: German "Held" (Hero) is also an English text of the program, and came out as "In Besitz".
 pub fn tr_any(s: &str) -> &str {
     let i = chosen::get();
     if i == 0 {
         return s;
     }
-    table(i).and_then(|t| t.get(&pack::text_id(s)).copied()).unwrap_or(s)
+    let Some(t) = unpacked(i) else { return s };
+    if t.at.contains(&(s.as_ptr() as usize)) {
+        return s;
+    }
+    t.by_id.get(&pack::text_id(s)).copied().unwrap_or(s)
 }
 
 /// Whether the catalog of the language in use has `s`, be it a text that stays the same there.
@@ -964,6 +981,21 @@ mod tests {
         let src = "tr(\n    \"One \\\n     two.\",\n)\ntrf(\n    \"{0} left\", &[&n])";
         let keys = keys_in(src);
         assert!(keys.contains("One two.") && keys.contains("{0} left"), "{keys:?}");
+    }
+
+    /// Some translations are English texts of the program too. A title that `tr` already
+    /// translated is not looked up again by the panel, tab or row that shows it. (And no text is in
+    /// a catalog twice with two translations.)
+    #[test]
+    fn a_translated_text_is_not_translated_again() {
+        for l in &LANGS[1..] {
+            set(Some(l.code));
+            for (k, t) in parse(l.catalog) {
+                let once = tr_any(&k);
+                assert_eq!(once, t, "{}: {k}", l.code);
+                assert_eq!(tr_any(once), t, "{}: {k}", l.code);
+            }
+        }
     }
 
     #[test]

@@ -18,7 +18,7 @@ pub const WELL: &str = "Animal Well save";
 
 /// Row and column names from the layout files that screens show in the chosen language.
 #[allow(dead_code)]
-const LAYOUT_NAMES: [&str; 13] = [tx("Matchsticks"), tx("Gold hearts"), tx("Bubbles popped"), tx("Firecrackers collected"), tx("Prince"), tx("Champion {0}"), tx("Troop {0}"), tx("Horse {0}"), tx("Officer {0}"), tx("Clarity"), tx("Curing"), tx("Restore"), tx("Missile launcher")];
+const LAYOUT_NAMES: [&str; 50] = [tx("Matchsticks"), tx("Gold hearts"), tx("Bubbles popped"), tx("Firecrackers collected"), tx("Prince"), tx("Champion {0}"), tx("Troop {0}"), tx("Horse {0}"), tx("Officer {0}"), tx("Clarity"), tx("Curing"), tx("Restore"), tx("Missile launcher"), tx("Item slots"), tx("Status effect damage"), tx("Mining speed"), tx("Move speed"), tx("Max HP (extra)"), tx("Gold paid to Renon"), tx("Star Coins found"), tx("Star Coins spent"), tx("Extra level"), tx("Secret level"), tx("Max spirit"), tx("Highest TP"), tx("Thief level"), tx("Great power score"), tx("Max manpower"), tx("Max sailors"), tx("League Points"), tx("Sword Level"), tx("Shield Level"), tx("Bracelet Level"), tx("All modes completed"), tx("Magician Mode unlocked"), tx("Fighter Mode unlocked"), tx("Shooter Mode unlocked"), tx("Thief Mode unlocked"), tx("Health kits"), tx("Talk to animals"), tx("Talk to humans"), tx("Hunger (3 is fed, 0 is starving)"), tx("Knocked out (time)"), tx("Life, in eighths"), tx("Highest life, in eighths"), tx("Magic, in eighths"), tx("Highest magic, in eighths"), tx("Shield health {0}"), tx("Quiver size {0}"), tx("Kunai level {0}")];
 pub const SUPERSTAR: &str = "Superstar Saga (3DS) save";
 pub const WORLD_3D: &str = "Super Mario 3D World save";
 pub const KART: &str = "Mario Kart World save";

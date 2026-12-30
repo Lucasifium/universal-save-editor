@@ -22,9 +22,11 @@ title = "Stock"
 path = "/Root/jsonObject/ListData/=?@name=InventoryManager/dataObj/dataArray/anyType"
 name = ["/itemName"]
 cols = [["Count", "/inInventory"]]
+names = [["AleBarrelRes", "Ale barrel"], ["SausageBoxRes", "Sausage box"], ["VegetablesRes", "Vegetables"], ["MeatRes", "Meat"], ["VineBarrelRes", "Wine barrel"], ["CheeseRes", "Cheese"], ["FlourRes", "Flour"]]
 
 [[tables]]
 title = "Staff"
 path = "/Root/jsonObject/ListData/=?@name=StatManager/dataObj/dataArray/anyType"
 name = ["/prof"]
 cols = [["Experience", "/exp"]]
+names = [["waiter", "Waiter"], ["bartender", "Bartender"], ["cleaner", "Cleaner"], ["building", "Building"]]

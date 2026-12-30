@@ -533,21 +533,27 @@ fn dd2_profile(ui: &mut Ui, cx: &mut GameCtx) {
             });
         } else {
             panel(ui, "Confessions", |ui| {
-                egui::Grid::new("dd2_bosses").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
-                    ui.label(RichText::new(tr("Chapter")).strong());
-                    ui.label(RichText::new(tr("Chosen")).strong());
-                    ui.label(RichText::new(tr("Won")).strong());
-                    ui.end_row();
-                    let won: Vec<Value> = cx.get("/m_BossVictoryCounts").and_then(Value::as_array).cloned().unwrap_or_default();
-                    for e in cx.get("/m_BossSelectCounts").and_then(Value::as_array).cloned().unwrap_or_default() {
-                        let boss = e.get(0).and_then(Value::as_str).unwrap_or_default().to_string();
-                        let n = e.get(1).map(crate::widgets::display).unwrap_or_default();
-                        let w = won.iter().find(|x| x.get(0).and_then(Value::as_str) == Some(&boss)).and_then(|x| x.get(1)).map(crate::widgets::display).unwrap_or_else(|| "0".into());
-                        ui.label(words(&boss));
-                        ui.label(n); // i18n-ok: a name or value from the save, or already translated
-                        ui.label(w); // i18n-ok: a name or value from the save, or already translated
+                let won: Vec<Value> = cx.get("/m_BossVictoryCounts").and_then(Value::as_array).cloned().unwrap_or_default();
+                let chosen: Vec<Value> = cx.get("/m_BossSelectCounts").and_then(Value::as_array).cloned().unwrap_or_default();
+                if chosen.is_empty() {
+                    ui.weak(tr("Nothing here."));
+                }
+                super::row_columns(ui, 260.0, chosen.len(), |ui, range, col| {
+                    egui::Grid::new(("dd2_bosses", col)).num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+                        ui.label(RichText::new(tr("Chapter")).strong());
+                        ui.label(RichText::new(tr("Chosen")).strong());
+                        ui.label(RichText::new(tr("Won")).strong());
                         ui.end_row();
-                    }
+                        for e in &chosen[range] {
+                            let boss = e.get(0).and_then(Value::as_str).unwrap_or_default().to_string();
+                            let n = e.get(1).map(crate::widgets::display).unwrap_or_default();
+                            let w = won.iter().find(|x| x.get(0).and_then(Value::as_str) == Some(&boss)).and_then(|x| x.get(1)).map(crate::widgets::display).unwrap_or_else(|| "0".into());
+                            ui.label(words(&boss));
+                            ui.label(n); // i18n-ok: a name or value from the save, or already translated
+                            ui.label(w); // i18n-ok: a name or value from the save, or already translated
+                            ui.end_row();
+                        }
+                    });
                 });
             });
         }

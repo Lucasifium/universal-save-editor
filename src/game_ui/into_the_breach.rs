@@ -165,30 +165,33 @@ fn storage(ui: &mut Ui, cx: &mut GameCtx) {
     let names: Vec<String> = WEAPONS.iter().map(|w| w.1.to_string()).collect();
     panel(ui, tr("Storage"), |ui| {
         let mut next = None;
-        egui::Grid::new("breach_storage").num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
-            for slot in STORAGE.start..STORAGE.end.max((size as usize).min(100)) {
-                let key = stored(slot);
-                let at = format!("{SQUAD}/{key}");
-                ui.label((slot - 2).to_string());
-                let held = squad.get(&key);
-                if held.is_some_and(is_pilot) {
-                    ui.label(cx.text(&format!("{at}/name")).unwrap_or_default()); // i18n-ok: a pilot's name
-                    ui.label("");
-                    ui.end_row();
-                    continue;
-                }
-                let id = cx.text(&format!("{at}/weapon"));
-                let shown = id.as_deref().map_or(tr("Empty"), |id| WEAPONS.iter().find(|w| w.0 == id).map_or(id, |w| w.1));
-                if let Some(to) = choice_editor_named(ui, &at, shown, &names, 240.0, tr("Weapon")) {
-                    if let Some(w) = WEAPONS.iter().find(|w| w.1 == to) {
-                        next = Some(with_weapon(&squad, slot, Some(w.0)));
+        let last = STORAGE.end.max((size as usize).min(100));
+        row_columns(ui, 420.0, last - STORAGE.start, |ui, range, col| {
+            egui::Grid::new(("breach_storage", col)).num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                for slot in range.map(|n| n + STORAGE.start) {
+                    let key = stored(slot);
+                    let at = format!("{SQUAD}/{key}");
+                    ui.label((slot - 2).to_string());
+                    let held = squad.get(&key);
+                    if held.is_some_and(is_pilot) {
+                        ui.label(cx.text(&format!("{at}/name")).unwrap_or_default()); // i18n-ok: a pilot's name
+                        ui.label("");
+                        ui.end_row();
+                        continue;
                     }
+                    let id = cx.text(&format!("{at}/weapon"));
+                    let shown = id.as_deref().map_or(tr("Empty"), |id| WEAPONS.iter().find(|w| w.0 == id).map_or(id, |w| w.1));
+                    if let Some(to) = choice_editor_named(ui, &at, shown, &names, 240.0, tr("Weapon")) {
+                        if let Some(w) = WEAPONS.iter().find(|w| w.1 == to) {
+                            next = Some(with_weapon(&squad, slot, Some(w.0)));
+                        }
+                    }
+                    if ui.add_enabled(id.is_some(), egui::Button::new(tr("Remove"))).clicked() {
+                        next = Some(with_weapon(&squad, slot, None));
+                    }
+                    ui.end_row();
                 }
-                if ui.add_enabled(id.is_some(), egui::Button::new(tr("Remove"))).clicked() {
-                    next = Some(with_weapon(&squad, slot, None));
-                }
-                ui.end_row();
-            }
+            });
         });
         if let Some(squad) = next {
             cx.set(SQUAD, Value::Object(squad));

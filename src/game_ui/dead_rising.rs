@@ -55,11 +55,14 @@ pub fn dead_rising2(ui: &mut Ui, cx: &mut GameCtx) {
             cx.tile(ui, k, &p(k), ACCENT);
         }
     });
+    if cx.get("/Locked to an account").is_some() {
+        ui.weak(tr(crate::fmt::LOCKED_TO_ACCOUNT));
+    }
     panel(ui, "Level-up stats", |ui| {
         for (k, _, _) in DR2_STAT_NAMES.iter().skip(3) {
             cx.attribute_open(ui, k, &p(k));
         }
-        if super::quick_button(ui, tr("Max level and stats"), "") {
+        if cx.can_edit(&p("Level")) && super::quick_button(ui, tr("Max level and stats"), "") {
             for (k, _, hi) in DR2_STAT_NAMES {
                 if k != "PP" && k != "Money" {
                     cx.set(&p(k), Value::from(hi));

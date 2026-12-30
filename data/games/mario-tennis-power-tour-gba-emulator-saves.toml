@@ -5,35 +5,20 @@ kind = "Mario Tennis: Power Tour save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge."
 
-[[sections]]
-title = "Slot 1"
-rows = [
-    ["Character 1", "/Slot 1/Character 1/Name"],
-    ["Level", "/Slot 1/Character 1/Level"],
-    ["Experience", "/Slot 1/Character 1/Experience"],
-    ["Character 2", "/Slot 1/Character 2/Name"],
-    ["Level", "/Slot 1/Character 2/Level"],
-    ["Experience", "/Slot 1/Character 2/Experience"],
-]
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
 
-[[sections]]
-title = "Slot 2"
-rows = [
-    ["Character 1", "/Slot 2/Character 1/Name"],
-    ["Level", "/Slot 2/Character 1/Level"],
-    ["Experience", "/Slot 2/Character 1/Experience"],
-    ["Character 2", "/Slot 2/Character 2/Name"],
-    ["Level", "/Slot 2/Character 2/Level"],
-    ["Experience", "/Slot 2/Character 2/Experience"],
-]
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
 
-[[sections]]
-title = "Slot 3"
-rows = [
-    ["Character 1", "/Slot 3/Character 1/Name"],
-    ["Level", "/Slot 3/Character 1/Level"],
-    ["Experience", "/Slot 3/Character 1/Experience"],
-    ["Character 2", "/Slot 3/Character 2/Name"],
-    ["Level", "/Slot 3/Character 2/Level"],
-    ["Experience", "/Slot 3/Character 2/Experience"],
-]
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]

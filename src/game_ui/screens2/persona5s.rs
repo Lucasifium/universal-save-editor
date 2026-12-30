@@ -40,8 +40,9 @@ fn p5s_party(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     let list = join(base, "Party");
     let party: Vec<(String, String)> = keys(cx, &list).into_iter().map(|k| (crate::i18n::tr_any(&k).to_string(), join(&list, &k))).collect();
     panel(ui, "Party", |ui| {
-        p5s_levels(ui, cx, "p5s_party", &party);
         ui.weak(tr("Setting a level also sets the experience it starts at. Futaba always has the protagonist's level."));
+        ui.add_space(4.0);
+        p5s_levels(ui, cx, "p5s_party", &party);
     });
     let others: Vec<(String, String)> = party.into_iter().filter(|(_, p)| cx.get(&join(p, "Skill 1")).is_some()).collect();
     panel(ui, "Skills", |ui| persona_names(ui, cx, "p5s_party_skills", &others, false));
@@ -57,13 +58,14 @@ fn p5s_personas(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
         held = keys(cx, &all).into_iter().map(|n| (n.clone(), join(&all, &n))).collect();
     }
     let carried = |ui: &mut Ui, cx: &mut GameCtx| {
+        ui.weak(tr("Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay."));
+        ui.add_space(4.0);
         ui.horizontal_wrapped(|ui| {
             // The filled places and the next empty one.
             for (_, p) in slots.iter().take(held.len() + 1) {
                 cx.compact(ui, p, 150.0);
             }
         });
-        ui.weak(tr("Pick a Persona in the empty place to add it, or None to let the last one go. The one in use has to stay."));
     };
     if !slots.is_empty() {
         panel(ui, "Personas you carry", |ui| carried(ui, cx));

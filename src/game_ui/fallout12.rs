@@ -104,11 +104,13 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
         } else {
             let tagged: Vec<String> = keys(cx, "/Tagged skill slots").iter().filter_map(|k| cx.text(&join("/Tagged skill slots", k))).collect();
             panel(ui, "Skills", |ui| {
-                for k in keys(cx, "/Skills") {
-                    let tag = tagged.iter().any(|t| *t == k);
-                    let label = if tag { format!("\u{2605} {k}") } else { k.clone() };
-                    cx.row_fixed(ui, &label, &join("/Skills", &k), 150.0, 70.0);
-                }
+                let skills = keys(cx, "/Skills");
+                super::row_columns(ui, 340.0, skills.len(), |ui, range, _| {
+                    for k in &skills[range] {
+                        let label = if tagged.contains(k) { format!("\u{2605} {k}") } else { k.clone() };
+                        cx.row_fixed(ui, &label, &join("/Skills", k), 150.0, 70.0);
+                    }
+                });
                 ui.add_space(4.0);
                 ui.label(RichText::new(tr("Points put into each skill (the sheet adds the starting value from S.P.E.C.I.A.L. on top; tagged skills \u{2605} count them twice).")).size(crate::theme::size::CAPTION).color(DIM));
             });
@@ -118,13 +120,13 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
     columns(ui, 380.0, 2, |ui, i| {
         if i == 0 {
             panel(ui, "Traits and tagged skills", |ui| {
-                for k in keys(cx, "/Trait slots") {
-                    cx.row_fixed(ui, &k, &join("/Trait slots", &k), 90.0, 180.0);
-                }
-                ui.add_space(4.0);
-                for k in keys(cx, "/Tagged skill slots") {
-                    cx.row_fixed(ui, &k, &join("/Tagged skill slots", &k), 90.0, 180.0);
-                }
+                // Two slots beside four on a desktop, one list on a phone.
+                super::columns(ui, 300.0, 2, |ui, i| {
+                    let at = ["/Trait slots", "/Tagged skill slots"][i];
+                    for k in keys(cx, at) {
+                        cx.row_fixed(ui, &k, &join(at, &k), 90.0, 180.0);
+                    }
+                });
                 ui.label(RichText::new(tr("The fourth tag is the one the Tag! perk gives. Don't pick the same trait or skill twice.")).size(crate::theme::size::CAPTION).color(DIM));
             });
         } else {

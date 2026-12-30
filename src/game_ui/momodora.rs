@@ -33,39 +33,41 @@ fn worn(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, tr("Equipment"), |ui| {
-        egui::Grid::new("momodora_worn").num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
-            for i in 0..5 {
-                let at = format!("/equip/{i}");
-                let Some(now) = cx.get(&at).and_then(number) else { continue };
-                let (items, label): (&[(i64, &str)], _) = if i < 3 { (&ACTIVE, tr("Active item")) } else { (&PASSIVE, tr("Passive item")) };
-                let label = format!("{label} {}", if i < 3 { i + 1 } else { i - 2 });
-                cx.label_as_is(ui, &label, &at);
-                let name = |id: i64| items.iter().find(|x| x.0 == id).map(|x| x.1.to_string());
-                // An item this list doesn't know stays where it is.
-                if now > 0 && name(now).is_none() {
-                    ui.weak(now.to_string());
-                    ui.end_row();
-                    continue;
-                }
-                let was = name(now).unwrap_or_else(|| tr("Empty").to_string());
-                let mut list: Vec<String> = items.iter().filter(|x| x.0 == now || bag.contains(&x.0)).map(|x| x.1.to_string()).collect();
-                if name(now).is_none() {
-                    list.insert(0, was.clone());
-                }
-                if let Some(to) = choice_editor_named(ui, &at, &was, &list, 240.0, &label) {
-                    if let Some(&(id, _)) = items.iter().find(|x| x.1 == to && x.0 != now) {
-                        cx.set(&at, json!(id as f64));
-                        let mut bag = bag.clone();
-                        match (bag.iter().position(|&b| b == id), name(now)) {
-                            (Some(p), Some(_)) => bag[p] = now,
-                            (Some(p), None) => drop(bag.remove(p)),
-                            _ => {}
-                        }
-                        set_bag(cx, &bag);
+        row_columns(ui, 420.0, 5, |ui, range, col| {
+            egui::Grid::new(("momodora_worn", col)).num_columns(2).striped(true).spacing([14.0, 5.0]).show(ui, |ui| {
+                for i in range {
+                    let at = format!("/equip/{i}");
+                    let Some(now) = cx.get(&at).and_then(number) else { continue };
+                    let (items, label): (&[(i64, &str)], _) = if i < 3 { (&ACTIVE, tr("Active item")) } else { (&PASSIVE, tr("Passive item")) };
+                    let label = format!("{label} {}", if i < 3 { i + 1 } else { i - 2 });
+                    cx.label_as_is(ui, &label, &at);
+                    let name = |id: i64| items.iter().find(|x| x.0 == id).map(|x| x.1.to_string());
+                    // An item this list doesn't know stays where it is.
+                    if now > 0 && name(now).is_none() {
+                        ui.weak(now.to_string());
+                        ui.end_row();
+                        continue;
                     }
+                    let was = name(now).unwrap_or_else(|| tr("Empty").to_string());
+                    let mut list: Vec<String> = items.iter().filter(|x| x.0 == now || bag.contains(&x.0)).map(|x| x.1.to_string()).collect();
+                    if name(now).is_none() {
+                        list.insert(0, was.clone());
+                    }
+                    if let Some(to) = choice_editor_named(ui, &at, &was, &list, 240.0, &label) {
+                        if let Some(&(id, _)) = items.iter().find(|x| x.1 == to && x.0 != now) {
+                            cx.set(&at, json!(id as f64));
+                            let mut bag = bag.clone();
+                            match (bag.iter().position(|&b| b == id), name(now)) {
+                                (Some(p), Some(_)) => bag[p] = now,
+                                (Some(p), None) => drop(bag.remove(p)),
+                                _ => {}
+                            }
+                            set_bag(cx, &bag);
+                        }
+                    }
+                    ui.end_row();
                 }
-                ui.end_row();
-            }
+            });
         });
         ui.weak(tr("Only items you have are listed. What you take off goes back to your items."));
     });

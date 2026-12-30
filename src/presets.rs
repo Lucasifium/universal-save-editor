@@ -127,7 +127,7 @@ impl Preset {
             .values
             .iter()
             .map(|c| {
-                let v = crate::widgets::display(&c.value);
+                let v = crate::widgets::display_shown(&c.value);
                 let v = if c.at_least { crate::i18n::trf("at least {0}", &[&v]) } else { v };
                 if c.path.ends_with("/*") { crate::i18n::trf("{0} (each): {1}", &[&c.name, &v]) } else { format!("{}: {}", c.name, v) }
             })

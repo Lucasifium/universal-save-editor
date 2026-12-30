@@ -1297,6 +1297,36 @@ mod tests {
     }
 
     #[test]
+    fn dark_souls_3_ammunition_carried_and_stored_keeps_its_kind() {
+        use crate::fmt::ds3_inv::tests::{add, with_table};
+        let mut d = vec![0u8; DS3_SLOT];
+        let base = with_table(&mut d, &[(0x8080_0000, 400_000), (0x8080_0001, 2_010_003)]);
+        for (i, v) in [12u32, 10, 11, 13, 12, 9, 9, 7].iter().enumerate() {
+            put32(&mut d, base + i * 4, *v);
+        }
+        put32(&mut d, base + 0x28, 15);
+        put32(&mut d, base + 0x2C, 9);
+        put_name(&mut d, base + 0x44, "Ash");
+        for (o, v) in [(0x2C, 454), (0x28, 454), (0x24, 454)] {
+            put32(&mut d, base - o, v);
+        }
+        // Standard Arrows in both places with one item table entry between them.
+        add(&mut d, base, 0, 0, 0x8080_0000, 400_000, 50);
+        add(&mut d, base, 0, 1, 0x8080_0001, 2_010_003, 1);
+        add(&mut d, base, 1, 0, 0x8080_0000, 400_000, 200);
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.set("/Weapons/Slot 1/Item", Value::from("Dagger")).is_err(), "the stored arrows would change too");
+        assert!(doc.set("/Weapons/Storage 1/Item", Value::from("Dagger")).is_err());
+        assert!(doc.set("/Weapons/Storage 1/Item", Value::from("Empty")).is_err(), "the carried arrows would go too");
+        doc.set("/Weapons/Slot 1/Quantity", Value::from(60)).unwrap();
+        doc.set("/Weapons/Slot 2/Item", Value::from("Dagger")).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view.pointer("/Weapons/Slot 1/Quantity"), Some(&Value::from(60)));
+        assert_eq!(again.view.pointer("/Weapons/Storage 1/Quantity"), Some(&Value::from(200)));
+        assert_eq!(again.view.pointer("/Weapons/Slot 2/Item"), Some(&Value::from("Dagger")));
+    }
+
+    #[test]
     fn dark_souls_3_items() {
         use crate::fmt::ds3_inv::tests::{add, wear, with_table, worn_ids};
         let mut d = vec![0u8; DS3_SLOT];

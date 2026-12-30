@@ -25,18 +25,20 @@ pub fn andromeda(ui: &mut Ui, cx: &mut GameCtx) {
     };
     if !squad.is_empty() {
         panel(ui, "Squad", |ui| {
-            egui::Grid::new("mea_squad").striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
-                ui.strong("");
-                ui.strong(tr("Level"));
-                ui.strong(tr("Skill points"));
-                ui.end_row();
-                for n in &squad {
-                    let p = join("/Squad", n);
-                    ui.label(n); // i18n-ok: a name or value from the save, or already translated
-                    cx.compact(ui, &join(&p, "Level"), 52.0);
-                    cx.compact(ui, &join(&p, "Skill points"), 60.0);
+            crate::game_ui::row_columns(ui, 340.0, squad.len(), |ui, range, col| {
+                egui::Grid::new(("mea_squad", col)).striped(true).spacing([12.0, 4.0]).show(ui, |ui| {
+                    ui.strong("");
+                    ui.strong(tr("Level"));
+                    ui.strong(tr("Skill points"));
                     ui.end_row();
-                }
+                    for n in &squad[range] {
+                        let p = join("/Squad", n);
+                        ui.label(n); // i18n-ok: a name or value from the save, or already translated
+                        cx.compact(ui, &join(&p, "Level"), 52.0);
+                        cx.compact(ui, &join(&p, "Skill points"), 60.0);
+                        ui.end_row();
+                    }
+                });
             });
         });
     }

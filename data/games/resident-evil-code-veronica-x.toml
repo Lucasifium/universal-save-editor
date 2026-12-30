@@ -3,7 +3,7 @@ tab = "Health"
 accent = [150, 40, 50]
 kind = "Resident Evil Code: Veronica X save"
 markers = []
-subtitle = "The PlayStation 2 save. A gun's amount is what it is loaded with."
+subtitle = "A save from the PlayStation 2, GameCube or Dreamcast. A gun's amount is what it is loaded with."
 
 [[tables]]
 title = "Health"

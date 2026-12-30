@@ -3,7 +3,7 @@ tab = "Clan"
 accent = [90, 130, 190]
 kind = "Final Fantasy Tactics A2 save"
 markers = []
-subtitle = "The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment."
+subtitle = "The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, and equipment."
 
 [[tables]]
 title = "Status"

@@ -572,7 +572,12 @@ impl Inventory {
         if row.in_use {
             return Err(format!("this {what} is equipped \u{2014} take it off in the game first"));
         }
-        if name == EMPTY && !row.offered {
+        // Ammunition both carried and stored can share one item table entry.
+        let shared = self.rows.iter().any(|r| r.off != row.off && r.ga.is_some() && r.handle == row.handle);
+        if name != EMPTY && shared {
+            return Err("this ammunition is both carried and stored \u{2014} pick the new kind in an empty slot instead".into());
+        }
+        if name == EMPTY && (!row.offered || shared) {
             return Err(format!("this {what} can't be removed here \u{2014} drop or sell it in the game"));
         }
         if row.handle.is_none() && matches!(row.kind, Kind::Weapon | Kind::Armor) && self.table.is_none() {

@@ -2,9 +2,10 @@
 //! with LZO1X in runs of 128 KiB. The first part holds the challenge scores. The second is the story:
 //! the loaded maps, thousands of flags by name, then the player. It ends with a flag for each
 //! character's bio and trophy (placed by the PlayStation 3 codes in apollo-patches, GPL-3.0). Only the
-//! runs that change are packed again.
+//! runs that change are packed again. Games for Windows - Live puts a block in front with a hash of the
+//! save, locked to the account, so such a save is only shown.
 
-use super::bytes::size_be_at;
+use super::bytes::{size_at, size_be_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -85,7 +86,15 @@ fn player(s: &[u8]) -> Option<usize> {
     ((1..=200).contains(&size_be_at(s, at)?) && from <= xp && from < next && (0.0..100.0).contains(&level) && xp.fract() == 0.0).then_some(at)
 }
 
+/// The save behind the block that Games for Windows - Live puts in front: its own size without the
+/// first 12 bytes comes after its mark.
+fn live(d: &[u8]) -> Option<&[u8]> {
+    let size = size_at(d, 8)?;
+    (d.get(..8)? == b"\x80\x01\x01\0lvs3" && size < 0x1000).then(|| d.get(12 + size..)).flatten()
+}
+
 pub fn looks(d: &[u8]) -> bool {
+    let d = live(d).unwrap_or(d);
     story(d).is_some_and(|(s, _)| unpack(d, &s).is_some_and(|s| player(&s).is_some()))
 }
 
@@ -115,7 +124,8 @@ fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
     Some(out)
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
+    let d = live(file).unwrap_or(file);
     let bad = "This Batman: Arkham Asylum save is laid out in a way this editor does not know.";
     let (runs, _) = story(d).ok_or(bad)?;
     let story = unpack(d, &runs).ok_or(bad)?;
@@ -124,7 +134,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let whole = |i: usize| f32::from_be_bytes(me[i..i + 4].try_into().unwrap()) as i64;
     let mut b = Builder::new(&story);
     b.big_endian = true;
-    b.inside(d, put);
+    b.inside(file, put);
     b.ranged(&["Batman", "Health"], at, Kind::U32, 1, 200);
     // Never below what the level already took.
     b.ranged(&["Batman", "Experience"], at + 12, Kind::F32Int, whole(16), 99_999);
@@ -140,6 +150,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&[list, &format!("{entry} {}", i + 1)], f, Kind::U32, 0, 1);
             }
         }
+    }
+    if d.len() != file.len() {
+        b.lock();
+        b.inside(file, |file, _| file.to_vec());
+        b.info(&["Batman", "Locked to an account"], true);
+        return Ok(b.finish(KIND, Checksum::None).with_note(super::LOCKED_TO_ACCOUNT));
     }
     Ok(b.finish(KIND, Checksum::None))
 }
@@ -207,6 +223,16 @@ mod tests {
         let mut doc = parse(&padded).unwrap();
         doc.set("/Batman/Health", 5.into()).unwrap();
         assert_eq!(doc.to_bytes().unwrap().len(), padded.len());
+    }
+
+    #[test]
+    fn a_save_locked_to_an_account_is_only_shown() {
+        let d = [&b"\x80\x01\x01\0lvs3"[..], &376u32.to_le_bytes(), &[3; 376], &sample()].concat();
+        assert!(looks(&d));
+        let doc = parse(&d).unwrap();
+        assert_eq!((&doc.view["Batman"]["Health"], &doc.view["Batman"]["Locked to an account"]), (&162.into(), &true.into()));
+        assert!(doc.editable.is_empty());
+        assert_eq!(doc.to_bytes().unwrap(), d);
     }
 
     #[test]

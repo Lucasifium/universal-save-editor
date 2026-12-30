@@ -1359,6 +1359,9 @@ fn troubleshooter_items(mut t: TreeDoc) -> TreeDoc {
 /// Tells whether a file is of one format, and reads it.
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
+/// Shown with a save that carries a check only the account's own copy of the game can write.
+pub const LOCKED_TO_ACCOUNT: &str = crate::i18n::tx("This save was made with Games for Windows - Live and is locked to an account, so it can only be viewed.");
+
 /// Point-and-click and text adventures.
 const ADVENTURES: &[Format] = &[
     (sci_save::looks, sci_save::parse),

@@ -31,9 +31,12 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     };
     for pl in planets {
         panel(ui, &crate::i18n::trf("Terraformation: {0}", &[&pl.trim_start_matches("Planet ")]), |ui| {
-            for k in ["Oxygen", "Heat", "Pressure", "Plants", "Insects", "Animals"] {
-                cx.row_fixed(ui, k, &format!("/{pl}/{k}"), 120.0, 190.0);
-            }
+            let units = ["Oxygen", "Heat", "Pressure", "Plants", "Insects", "Animals"];
+            super::row_columns(ui, 340.0, units.len(), |ui, range, _| {
+                for k in &units[range] {
+                    cx.row_fixed(ui, k, &format!("/{pl}/{k}"), 120.0, 190.0);
+                }
+            });
             ui.weak(tr("Terraformation units; the planet's stage follows them when the save loads."));
         });
     }

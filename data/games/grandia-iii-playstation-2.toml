@@ -3,7 +3,7 @@ tab = "Party"
 accent = [190, 130, 60]
 kind = "Grandia III save"
 markers = ["/Party/Money", "/Characters/Yuki"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books."
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills and skill books."
 tiles = [
     ["Money", "/Party/Money"],
 ]

@@ -51,6 +51,18 @@
 - Fixed: a Tomb Raider II save from the PlayStation didn't open any more after every level and weapon was switched off.
 - Fixed: the save folders of The Grinch 2: Saving Christmas and The Grinch: Christmas Adventures.
 - Fixed: the items in Laura Bow in The Dagger of Amon Ra were missing, so nothing in the save could be changed.
+- Batman: Arkham Asylum and Dead Rising 2: saves from the Games for Windows Live versions open for viewing. Windows locks them to the player's account, so they can't be saved again.
+- Fixed: Jurassic World Evolution saves with a lot of island money opened on the screen of the second game. The money of every island can be changed now, the Tacaño Research Facility and Muerta East included.
+- Fixed: some screens in other languages showed a title that had been translated twice, such as "In Besitz" for "Held" in German.
+- More labels are translated, in all 12 languages.
+- Fixed: a Max button is no longer offered for values that are only shown.
+- Fixed: tables wider than the window ran past the edge of their panel. They scroll sideways inside it now.
+- Wide windows show the values of about 20 more games in columns instead of one long list.
+- Large numbers with decimals are written with separators, and the preset list starts with the presets that fit the open save.
+- Fixed: Dark Souls III arrows and bolts you carry and also store share one entry in the save. Picking another kind for one of them changed both.
+- Fixed: a Cossacks: European Wars save with every store emptied couldn't be opened again.
+- Fixed: Kurukuru Kururin showed every value twice. Mario Golf: Advance Tour, Mario Tennis: Power Tour and Dead to Rights say which character or slot a value belongs to.
+- Names the save writes as one word are spelled out, such as "Full House" for the hands of a Balatro profile and "First Aid Kit" in Zombotron. Very large numbers, such as those of Tap Tap Infinity, are shortened to fit.
 
 ## 1.2.0
 

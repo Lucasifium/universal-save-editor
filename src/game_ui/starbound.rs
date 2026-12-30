@@ -104,6 +104,10 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     }
 }
 
+/// What `words` makes of the places the character wears or holds something in.
+#[allow(dead_code)]
+const WORN: [&str; 12] = [tx("Chest slot"), tx("Legs slot"), tx("Head slot"), tx("Back slot"), tx("Chest cosmetic slot"), tx("Legs cosmetic slot"), tx("Head cosmetic slot"), tx("Back cosmetic slot"), tx("Inspection tool"), tx("Paint tool"), tx("Wire tool"), tx("Beam axe")];
+
 fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
     // 1.0 and later: named bags under itemBags; early-access saves: lists on the inventory.
     let mut bags: Vec<String> = keys(cx, "/inventory/itemBags").into_iter().map(|k| join("/inventory/itemBags", &k)).collect();
@@ -119,7 +123,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
         .filter(|k| k.ends_with("Slot") || matches!(k.as_str(), "beamAxe" | "wireTool" | "paintTool" | "inspectionTool"))
         .filter_map(|k| {
             let p = join("/inventory", &k);
-            stack_base(cx, &p).map(|b| (words(&k), item_name(cx, &b)))
+            stack_base(cx, &p).map(|b| (crate::i18n::tr_any(&words(&k)).to_string(), item_name(cx, &b)))
         })
         .collect();
     if !worn.is_empty() {
@@ -289,17 +293,22 @@ fn character(ui: &mut Ui, cx: &mut GameCtx) {
                 }
                 // The mod's ship quest writes these three from the crew and the ship's machines.
                 let reworked = cx.get("/quests/quests/fu_shipupgrades").is_some();
-                egui::Grid::new("sb_ship").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
-                    for (k, l) in [("shipLevel", "Ship level"), ("crewSize", "Crew size"), ("maxFuel", "Fuel tank"), ("fuelEfficiency", "Fuel efficiency"), ("shipSpeed", "Ship speed")] {
-                        let p = join(base, k);
-                        if !(reworked && matches!(k, "maxFuel" | "fuelEfficiency" | "shipSpeed")) {
-                            cx.grid_row(ui, l, &p, 100.0);
-                        } else if let Some(v) = cx.text(&p) {
-                            cx.label(ui, l, &p);
-                            ui.label(v); // i18n-ok: a number from the save
-                            ui.end_row();
+                let rows = [("shipLevel", "Ship level"), ("crewSize", "Crew size"), ("maxFuel", "Fuel tank"), ("fuelEfficiency", "Fuel efficiency"), ("shipSpeed", "Ship speed")];
+                super::row_columns(ui, 300.0, rows.len(), |ui, range, col| {
+                    egui::Grid::new(("sb_ship", col)).num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+                        for (k, l) in &rows[range] {
+                            let p = join(base, k);
+                            if !(reworked && matches!(*k, "maxFuel" | "fuelEfficiency" | "shipSpeed")) {
+                                cx.grid_row(ui, l, &p, 100.0);
+                            } else if let Some(v) = cx.num(&p) {
+                                let v = (v * 100.0).round() / 100.0;
+                                let v = if v.fract() == 0.0 { super::fmt_num(v) } else { crate::widgets::display_shown(&serde_json::json!(v)) };
+                                cx.label(ui, l, &p);
+                                ui.label(v); // i18n-ok: a number from the save
+                                ui.end_row();
+                            }
                         }
-                    }
+                    });
                 });
                 if reworked {
                     ui.weak(tr("Frackin' Universe works the fuel tank, fuel efficiency and ship speed out again aboard the ship, so they are only shown."));
@@ -314,11 +323,7 @@ fn character(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     panel(ui, "Record", |ui| {
-        egui::Grid::new("sb_log").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
-            cx.grid_row(ui, "Deaths", "/log/deathCount", 100.0);
-            cx.grid_row(ui, "Play time (seconds)", "/log/playTime", 140.0);
-            cx.grid_row(ui, "Intro done", "/log/introComplete", 100.0);
-        });
+        cx.value_grid(ui, "sb_log", &[("Deaths", "/log/deathCount", 100.0), ("Play time (seconds)", "/log/playTime", 140.0), ("Intro done", "/log/introComplete", 100.0)]);
         for (p, what) in [("/log/scannedObjects", tx("{0} objects scanned")), ("/log/cinematics", tx("{0} cinematics seen")), ("/log/radioMessages", tx("{0} radio messages heard"))] {
             if let Some(Value::Array(a)) = cx.get(p) {
                 ui.label(trf(what, &[&fmt_num(a.len() as f64)]));
@@ -340,11 +345,8 @@ fn currencies(ui: &mut Ui, cx: &mut GameCtx) {
             }
             return;
         }
-        egui::Grid::new("sb_cur").num_columns(2).spacing([14.0, 4.0]).striped(true).show(ui, |ui| {
-            for k in &ks {
-                cx.grid_row(ui, &label(k), &join("/inventory/currencies", k), 120.0);
-            }
-        });
+        let rows: Vec<_> = ks.iter().map(|k| (label(k), join("/inventory/currencies", k), 120.0)).collect();
+        cx.value_grid(ui, "sb_cur", &rows);
         ui.weak(tr("Each currency has a most the game allows; a larger amount may be cut when it loads. Currencies past pixels and ancient essence come from mods."));
     });
 }

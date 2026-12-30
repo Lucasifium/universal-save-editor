@@ -23,6 +23,7 @@ pub const EPIC: &str = "1638";
 /// Munny: the balance, and the earned and spent totals it must stay equal to the difference of.
 pub const MUNNY: usize = 0x28;
 pub const MUNNY_EARNED: usize = 0x840;
+#[cfg(test)]
 pub const MUNNY_SPENT: usize = 0x844;
 
 pub fn key(account: &str) -> [u8; 32] {

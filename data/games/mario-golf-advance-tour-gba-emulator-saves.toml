@@ -5,13 +5,8 @@ kind = "Mario Golf: Advance Tour save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge."
 
-[[sections]]
-title = "Slot 1"
-rows = [
-    ["Character 1", "/Slot 1/Character 1/Name"],
-    ["Level", "/Slot 1/Character 1/Level"],
-    ["Experience", "/Slot 1/Character 1/Experience"],
-    ["Character 2", "/Slot 1/Character 2/Name"],
-    ["Level", "/Slot 1/Character 2/Level"],
-    ["Experience", "/Slot 1/Character 2/Experience"],
-]
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]

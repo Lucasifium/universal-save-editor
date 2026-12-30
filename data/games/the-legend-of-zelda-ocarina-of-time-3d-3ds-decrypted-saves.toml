@@ -15,10 +15,10 @@ rows = [
     ["Age", "/General/Age"],
     ["Health (sixteenths of a heart)", "/General/Health (sixteenths of a heart)"],
     ["Max health (sixteenths of a heart)", "/General/Max health (sixteenths of a heart)"],
-    ["Heart Pieces", "/General/Heart Pieces"],
+    ["Heart pieces", "/General/Heart Pieces"],
     ["Rupees", "/General/Rupees"],
     ["Rupees max", "/General/Rupees max"],
-    ["Magic Level", "/General/Magic Level"],
+    ["Magic level", "/General/Magic Level"],
     ["Magic", "/General/Magic"],
     ["Skulltula Tokens", "/General/Skulltula Tokens"],
 ]

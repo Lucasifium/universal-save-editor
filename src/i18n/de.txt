@@ -1711,7 +1711,7 @@ Tick several values and set them all at once, or add to or multiply them
 = Mehrere Werte ankreuzen und alle auf einmal setzen, erhöhen oder multiplizieren
 
 Find on this screen  (Ctrl+F)
-= Auf diesem Bildschirm suchen  (Ctrl+F)
+= In dieser Ansicht suchen  (Ctrl+F)
 
 no match on this tab
 = keine Treffer in diesem Tab
@@ -1729,7 +1729,7 @@ Everything else in this save is in the Advanced tab.
 = Alles Weitere in diesem Spielstand steht im Tab Erweitert.
 
 Every value and the full structure of the save, for anything this screen doesn't show
-= Jeder Wert und die vollständige Struktur des Spielstands, für alles, was dieser Bildschirm nicht zeigt
+= Jeder Wert und die vollständige Struktur des Spielstands, für alles, was diese Ansicht nicht zeigt
 
 The filter looks at names, keys and current values.
 = Der Filter durchsucht Namen, Schlüssel und aktuelle Werte.
@@ -12198,7 +12198,7 @@ Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (
 # src/formats.rs
 
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.
-= Civilization-VII-Spielstand: wird für dich entpackt und beim Speichern wieder gepackt. Gold und Einfluss jeder Zivilisation stehen auf dem Spielbildschirm; jede andere Zahl findet die Wertsuche.
+= Civilization-VII-Spielstand: wird für dich entpackt und beim Speichern wieder gepackt. Gold und Einfluss jeder Zivilisation stehen in der Spielansicht; jede andere Zahl findet die Wertsuche.
 
 Game screen: every civilization's gold and influence, with its leader, who plays it, the turn, age, speed and map size. The packed game data is packed again on save
 = Spielansicht: Gold und Einfluss jeder Zivilisation mit Anführer und Spieler, dazu Runde, Zeitalter, Geschwindigkeit und Kartengröße. Die gepackten Spieldaten werden beim Speichern wieder gepackt
@@ -13099,6 +13099,9 @@ Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill p
 
 Your mouse
 = Deine Maus
+
+Challenge Mode
+= Herausforderungsmodus
 
 Challenge mode
 = Herausforderungsmodus
@@ -14771,7 +14774,7 @@ Look up/down
 = Blick hoch/runter
 
 Screen
-= Bildschirm
+= Ansicht
 
 Aim control
 = Zielsteuerung
@@ -15091,17 +15094,11 @@ Bonus Strength
 Bonus Magic
 = Magiebonus
 
-Bonus Defense
-= Verteidigungsbonus
-
-Bonus Speed
+Bonus speed
 = Tempobonus
 
 Bonus Spirit
 = Geistbonus
-
-Bonus Vitality
-= Vitalitätsbonus
 
 Bonus Luck
 = Glücksbonus
@@ -16020,9 +16017,6 @@ SMG ammo
 
 Sniper ammo
 = Scharfschützengewehr-Munition
-
-A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
-= Ein Charakter-Spielstand (1.sav, 2.sav …) aus Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam-ID oder Epic-Konto-ID>. Öffne ihn aus seinem eigenen Ordner, damit das passende Konto gefunden wird. Bargeld, Eridium, Stufe, Munition und Fertigkeitspunkte sowie jedes Ausrüstungsteil mit Art und Stufe; der Rest steht im Baum.
 
 # game screens (translation audit)
 
@@ -17192,10 +17186,10 @@ Bonus MP
 = Bonus-MP
 
 Bonus agility
-= Bonus-Beweglichkeit
+= Beweglichkeitsbonus
 
 Bonus defense
-= Bonus-Verteidigung
+= Verteidigungsbonus
 
 Bonus experience
 = Bonus-Erfahrung
@@ -17204,10 +17198,10 @@ Bonus intelligence
 = Bonus-Intelligenz
 
 Bonus luck
-= Bonus-Glück
+= Glücksbonus
 
 Bonus magic
-= Bonus-Magie
+= Magiebonus
 
 Bonus max HP
 = Bonus-Max.-HP
@@ -17219,13 +17213,13 @@ Bonus power
 = Bonus-Kraft
 
 Bonus spirit
-= Bonus-Geist
+= Geistbonus
 
 Bonus strength
-= Bonus-Stärke
+= Stärkebonus
 
 Bonus vitality
-= Bonus-Vitalität
+= Vitalitätsbonus
 
 Boo Biscuit
 = Boo Biscuit
@@ -20535,9 +20529,6 @@ Missiles
 Missiles (max)
 = Raketen (max.)
 
-MissionControl
-= MissionControl
-
 Missions
 = Missionen
 
@@ -20874,8 +20865,8 @@ No worlds found in this save.
 Nobility
 = Adel
 
-NobleMetals
-= NobleMetals
+Noble metals
+= Edelmetalle
 
 Nobody is in the party in this file.
 = In dieser Datei ist niemand im Team.
@@ -27643,6 +27634,9 @@ The script variables of the save (chapter, quest and story flags) and the dialog
 Hit
 = Trefferquote
 
+Silver Points
+= Silberpunkte
+
 Silver points
 = Silberpunkte
 
@@ -28202,12 +28196,6 @@ Yellow Gem
 = Gelber Edelstein
 
 # src/game_ui/simple/specs.rs (first-batch screens)
-SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata. Gems, Crystals, Growth Points, Skill Orbs (lower only), weapon elements and officers' skill points.
-= SAVEDATA.BIN (Original) oder SAVEDATAU.BIN (Ultimate) aus Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata. Edelsteine, Kristalle, Wachstumspunkte, Fertigkeitskugeln (nur senken), Waffenelemente und die Fertigkeitspunkte der Offiziere.
-
-SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
-= SAVEDATA0000.dat aus Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, Strategiebücher und die fünf Statusboni jedes Offiziers.
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = Spiel schließen und die Steam-Cloud-Speicherung ausschalten. Die beiden Prüfsummen des Spiels werden neu geschrieben. Die Wahl einer Schwierigkeit wird an jeder Stelle geschrieben, an der das Spiel sie speichert.
@@ -28372,7 +28360,7 @@ Slot 11: inventory
 = Speicherplatz 11: Inventar
 
 roster.xml from Documents\\KillHouseGames\\DoorKickers. The squad's experience and each trooper's experience, kills and mission results. doctrine.xml and unlocked.xml have their own small screens.
-= roster.xml aus Documents\KillHouseGames\DoorKickers. Die Erfahrung des Trupps sowie Erfahrung, Abschüsse und Missionsergebnisse jedes Soldaten. doctrine.xml und unlocked.xml haben eigene kleine Bildschirme.
+= roster.xml aus Documents\KillHouseGames\DoorKickers. Die Erfahrung des Trupps sowie Erfahrung, Abschüsse und Missionsergebnisse jedes Soldaten. doctrine.xml und unlocked.xml haben eigene kleine Ansichten.
 
 Squad experience
 = Erfahrung des Trupps
@@ -36953,9 +36941,6 @@ Close the emulator first. Health is in sixteenths of a heart. When a slot has an
 Close the emulator first. The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.
 = Schließe zuerst den Emulator. Angezeigt wird der neueste Spielstand jeder Datei. Max. KP und Max. BP enthalten die getragenen KP-Plus- und BP-Plus-Orden; die Grundwerte werden beim Speichern daraus berechnet. Beide Prüfsummen jedes bearbeiteten Spielstands werden neu berechnet.
 
-Coins Earned
-= Verdiente Münzen
-
 Couple's Mask
 = Maske der Liebenden
 
@@ -38415,7 +38400,7 @@ Files
 = Dateien
 
 Has a screen of its own for this game
-= Hat einen eigenen Bildschirm für dieses Spiel
+= Hat eine eigene Ansicht für dieses Spiel
 
 Hex
 = Hex
@@ -40536,7 +40521,7 @@ A character file. In a save folder the game loads the player from the .sav inste
 = Eine Charakterdatei. In einem Spielstand-Ordner lädt das Spiel den Spieler stattdessen aus der .sav: diese öffnen (player.bic wird mit aktualisiert).
 
 A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
-= Ein Charakter-Spielstand (1.sav, 2.sav …) aus Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Aus seinem eigenen Ordner öffnen, damit das Konto, das ihn freischaltet, gefunden werden kann. Bargeld, Eridium, Stufe, Munition und Fertigkeitspunkte sowie jedes Ausrüstungsteil mit Art und Stufe; der Rest steht im Baum.
+= Ein Charakter-Spielstand (1.sav, 2.sav …) aus Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam-ID oder Epic-Konto-ID>. Öffne ihn aus seinem eigenen Ordner, damit das passende Konto gefunden wird. Bargeld, Eridium, Stufe, Munition und Fertigkeitspunkte sowie jedes Ausrüstungsteil mit Art und Stufe; der Rest steht im Baum.
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx, wie in der aktuellen Karte gespeichert. Die Beschreibung des Spielstands im Laden-Menü des Spiels (Gesundheit, Harz und Munition) wird beim Speichern des Spiels geschrieben und zeigt daher die alten Zahlen, bis erneut gespeichert wird.
@@ -40670,12 +40655,6 @@ Food, seafood and crafting materials (up to 999 each), the valuables (virtue, to
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Franks Stufe, PP, maximale Gesundheit und Fertigkeiten. Die Blockprüfsummen werden beim Speichern aktualisiert.
 
-GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
-= GAMEDATA-Slot-Dateien aus Documents\KoeiTecmo\A18\SAVEDATA (die Originalversion von 2017). Cole; Gegenstandsqualitäten und Rezepte bleiben unverändert.
-
-GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
-= GAMEDATA00 bis GAMEDATA30 aus Documents\KoeiTecmo\A17\SAVEDATA (die Originalversion von 2017). Cole und Tess tauschen Tickets aus; Gegenstandsqualitäten und Rezepte bleiben unverändert.
-
 Only what you already have is listed, up to 99 of each.
 = Aufgeführt ist nur, was du schon hast, jeweils bis 99.
 
@@ -40761,7 +40740,7 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 = Die Katzen der Spielerfraktion. Die Charaktere jeder Truppe (Werte, Gesundheit) stehen im Platoon-Ordner des Spielstands: die nach deiner Fraktion benannte .platoon-Datei öffnen (Nameless_0.platoon, sofern du sie nicht umbenannt hast).
 
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
-= Dieser Charakter stammt aus einer Early-Access-Version von Starbound (vor 1.0); das Spiel konvertiert ihn beim Laden, und der Bildschirm zeigt nur, was dieses ältere Layout enthält.
+= Dieser Charakter stammt aus einer Early-Access-Version von Starbound (vor 1.0); das Spiel konvertiert ihn beim Laden, und die Ansicht zeigt nur, was dieses ältere Layout enthält.
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: Beim Speichern wird die Datei neu geschrieben, daher gehen Kommentare und eigene Formatierung verloren.
@@ -43225,7 +43204,7 @@ Click a save to open it. Nothing is written until you save, and the file on disk
 = Klicke auf einen Spielstand, um ihn zu öffnen. Geschrieben wird erst beim Speichern, und die Datei auf der Festplatte wird vorher gesichert.
 
 The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= Das Abzeichen neben jedem Spiel zeigt, wie weit die Bearbeitung geht: Bildschirm (eine eigene Ansicht), Werte (jeder Wert mit Namen) oder Hex (eine bekannte Zahl suchen und ändern).
+= Das Abzeichen neben jedem Spiel zeigt, wie weit die Bearbeitung geht: Ansicht (eine eigene Seite für das Spiel), Werte (jeder Wert mit Namen) oder Hex (eine bekannte Zahl suchen und ändern).
 
 Look through all the usual places on this computer again, for games added since.
 = Alle üblichen Orte auf diesem Computer noch einmal durchsuchen, nach inzwischen hinzugekommenen Spielen.
@@ -43832,10 +43811,10 @@ Items crafted
 = Hergestellte Gegenstände
 
 Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save
-= Spielansicht: Lei, Rangpunkte, Gesundheit, Tode, ausgegebene Lei, hergestellte Gegenstände und die Stapelgrößen im Inventar; ein zweiter Bildschirm für data00-1.bin bearbeitet CP und die Zahl der Durchgänge. Der Spielstand wird mit dem Schlüssel des Spiels entschlüsselt, seine Prüfsumme beim Speichern neu berechnet
+= Spielansicht: Lei, Rangpunkte, Gesundheit, Tode, ausgegebene Lei, hergestellte Gegenstände und die Stapelgrößen im Inventar; eine zweite Ansicht für data00-1.bin bearbeitet CP und die Zahl der Durchgänge. Der Spielstand wird mit dem Schlüssel des Spiels entschlüsselt, seine Prüfsumme beim Speichern neu berechnet
 
 data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, with every item by name. Close the game and turn Steam Cloud off for it first.
-= data000.bin (die automatische Speicherung) und dataNNNSlot.bin in Steam\userdata\<account>\1196590\remote\win64_save (CP und Durchgänge stehen in data00-1.bin, das sich auf einem eigenen Bildschirm öffnet). Der Schlüssel des Spiels öffnet sie, die Prüfsumme wird beim Speichern neu berechnet; der Spielstand bleibt an das Konto gebunden, das ihn erstellt hat. Lei, Rangpunkte, Statistiken und die Stapelgrößen im Inventar, jeder Gegenstand mit Namen. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.
+= data000.bin (die automatische Speicherung) und dataNNNSlot.bin in Steam\userdata\<account>\1196590\remote\win64_save (CP und Durchgänge stehen in data00-1.bin, das sich in einer eigenen Ansicht öffnet). Der Schlüssel des Spiels öffnet sie, die Prüfsumme wird beim Speichern neu berechnet; der Spielstand bleibt an das Konto gebunden, das ihn erstellt hat. Lei, Rangpunkte, Statistiken und die Stapelgrößen im Inventar, jeder Gegenstand mit Namen. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Close the game and turn Steam Cloud off for it first.
 = data00-1.bin in Steam\userdata\<account>\1196590\remote\win64_save: die CP für den Bonusinhalte-Shop und die Zahl der Durchgänge, für alle Slots gemeinsam. Der Schlüssel des Spiels öffnet die Datei, die Prüfsumme wird beim Speichern neu berechnet. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.
@@ -44163,47 +44142,29 @@ An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot
 Slot 1: General
 = Speicherplatz 1: Allgemein
 
-Slot 1: Items
-= Speicherplatz 1: Gegenstände
-
-Slot 1: Quest items
+Slot 1: quest items
 = Speicherplatz 1: Questgegenstände
 
-Slot 1: Dungeon keys
+Slot 1: dungeon keys
 = Speicherplatz 1: Dungeon-Schlüssel
-
-Slot 1: Options
-= Speicherplatz 1: Optionen
 
 Slot 2: General
 = Speicherplatz 2: Allgemein
 
-Slot 2: Items
-= Speicherplatz 2: Gegenstände
-
-Slot 2: Quest items
+Slot 2: quest items
 = Speicherplatz 2: Questgegenstände
 
-Slot 2: Dungeon keys
+Slot 2: dungeon keys
 = Speicherplatz 2: Dungeon-Schlüssel
-
-Slot 2: Options
-= Speicherplatz 2: Optionen
 
 Slot 3: General
 = Speicherplatz 3: Allgemein
 
-Slot 3: Items
-= Speicherplatz 3: Gegenstände
-
-Slot 3: Quest items
+Slot 3: quest items
 = Speicherplatz 3: Questgegenstände
 
-Slot 3: Dungeon keys
+Slot 3: dungeon keys
 = Speicherplatz 3: Dungeon-Schlüssel
-
-Slot 3: Options
-= Speicherplatz 3: Optionen
 
 Slain monsters
 = Besiegte Monster
@@ -44350,31 +44311,22 @@ Game screen: for each of the three slots health, heart pieces, rupees and wallet
 A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
 = Ein GameCube-.gci-Spielstand (NTSC, PAL oder japanisch). Pro Slot: Herzen, Rubine und Geldbeutel, die Ausrüstung, die Gegenstände, Flaschen und Bombentaschen, die Pfeile und Samen sowie die Lichttränen.
 
-Slot 1: Equipment
-= Speicherplatz 1: Ausrüstung
-
-Slot 1: Quantities
+Slot 1: quantities
 = Speicherplatz 1: Mengen
 
-Slot 1: Light springs
+Slot 1: light springs
 = Speicherplatz 1: Lichtquellen
 
-Slot 2: Equipment
-= Speicherplatz 2: Ausrüstung
-
-Slot 2: Quantities
+Slot 2: quantities
 = Speicherplatz 2: Mengen
 
-Slot 2: Light springs
+Slot 2: light springs
 = Speicherplatz 2: Lichtquellen
 
-Slot 3: Equipment
-= Speicherplatz 3: Ausrüstung
-
-Slot 3: Quantities
+Slot 3: quantities
 = Speicherplatz 3: Mengen
 
-Slot 3: Light springs
+Slot 3: light springs
 = Speicherplatz 3: Lichtquellen
 
 Death count
@@ -47084,7 +47036,7 @@ Wrestlers
 
 # Super Mario RPG
 Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
-= Schließe zuerst den Emulator. Prüfsummen des Spiels werden beim Speichern neu berechnet; alles, was dieser Bildschirm nicht zeigt, bleibt unverändert.
+= Schließe zuerst den Emulator. Prüfsummen des Spiels werden beim Speichern neu berechnet; alles, was diese Ansicht nicht zeigt, bleibt unverändert.
 
 Frog Coins
 = Froschmünzen
@@ -47094,9 +47046,6 @@ Flower points
 
 Flower points (max)
 = Blumenpunkte (max.)
-
-Magic Attack
-= Magischer Angriff
 
 Magic Defense
 = Magische Verteidigung
@@ -49991,7 +49940,7 @@ Level is worked out from your attributes, and HP, FP and Stamina from those when
 = Die Stufe ergibt sich aus deinen Attributen, und TP, FP und Ausdauer ergeben sich beim Laden des Spiels daraus. Der Ladebildschirm zeigt die alte Stufe, bis du im Spiel speicherst. Schließe das Spiel vor dem Speichern. Mit Werkzeuge › Weitere Datei in diesem Archiv öffnen wählst du einen anderen Charakterplatz.
 
 Next / previous section of a game's screen
-= Nächster / vorheriger Bereich des Spielbildschirms
+= Nächster / vorheriger Bereich der Spielansicht
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
 = Kronkorken, S.P.E.C.I.A.L. und die Anzahl jedes einfachen getragenen Gegenstands können geändert werden; Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden nur angezeigt. Gegenstandsanzahlen und S.P.E.C.I.A.L.
@@ -50697,7 +50646,7 @@ Job experience
 = Joberfahrung
 
 Job points
-= Jobpunkte
+= Job-Punkte
 
 Jack EXP
 = Jack: EP
@@ -50860,9 +50809,6 @@ Game screen: Mira, sepith, the levels of the characters and items by name. You c
 
 Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
 = Spielansicht: Mira, Sepith, Level, Erfahrung, HP, EP, CP und neun Werte jedes Mitglieds der Klasse VII sowie Gegenstände mit Namen. Fehlende Gegenstände lassen sich hinzufügen
-
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
-= saveNNN.dat aus Saved Games\Falcom\ed8. Mira, Sepith, Gegenstände sowie Level, Erfahrung, HP, EP, CP und Werte jedes Mitglieds.
 
 savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
 = savedata.dat oder NNN_save.bin. Gruppe, Bindungen, Sepith und Gegenstände.
@@ -54023,6 +53969,9 @@ Game screen: each player character's experience, vitality, attributes, abilities
 Close the emulator first.
 = Schließe zuerst den Emulator.
 
+-1 means you don't have it. Close the emulator first.
+= -1 bedeutet, dass du es nicht hast. Schließe zuerst den Emulator.
+
 1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
 = 1.xml aus AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, Schüsse, Highscores und wie oft du jeden Modus gespielt hast. Quests und Waffen stehen im Baum. Schließe zuerst das Spiel.
 
@@ -55281,9 +55230,6 @@ Growth items
 
 Bronze Points
 = Bronzepunkte
-
-Silver Points
-= Silberpunkte
 
 Gold Points
 = Goldpunkte
@@ -64200,8 +64146,8 @@ Ether defense
 Game screen: gold, and the level, HP, EP and stats of all eleven party members
 = Spielansicht: Gold sowie Level, HP, EP und Werte aller elf Gruppenmitglieder
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns.
-= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Gesundheit, Munition und Höchstmenge jeder Waffe, Rationen, Medizin und Snakes Ausrüstung.
+A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. -1 means you don't have it.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Gesundheit, Munition und Höchstmenge jeder Waffe, Rationen, Medizin und Snakes Ausrüstung. -1 bedeutet, dass du es nicht hast.
 
 Close the emulator first. A quantity of -1 means that Snake doesn't have the item.
 = Schließe zuerst den Emulator. Eine Menge von -1 bedeutet, dass Snake den Gegenstand nicht hat.
@@ -67289,9 +67235,6 @@ Bolt multiplier
 
 Challenge Mode available
 = Herausforderungsmodus verfügbar
-
-Challenge Mode
-= Herausforderungsmodus
 
 Infinite health
 = Unendliche Gesundheit
@@ -71649,8 +71592,8 @@ Bolin
 Bomb Run
 = Bomb Run
 
-Boss2
-= Boss2
+Boss 2
+= Boss 2
 
 BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
 = BuildSave_0.sav aus dem Speicherordner von Belmont's Curse. Stufe, Erfahrung und Verbesserungsfragmente. Schließe zuerst das Spiel.
@@ -71661,8 +71604,8 @@ C scrolls
 Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
 = Campaign.sav aus %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, Punktzahl und Hangarplätze. Schließe zuerst das Spiel.
 
-CareLess
-= CareLess
+Care Less
+= Care Less
 
 Classy
 = Classy
@@ -71781,11 +71724,11 @@ Myriath
 Oni
 = Oni
 
-OrientalInsomniac
-= OrientalInsomniac
+Oriental Insomniac
+= Oriental Insomniac
 
-OrientalTechno
-= OrientalTechno
+Oriental Techno
+= Oriental Techno
 
 Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
 = Player_<Steam id>.sav aus dem Ordner PlayerData einer Welt in %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Geld, Bedürfnisse, Gesundheit, Fertigkeiten und Gegenstandsstapel. Schließe zuerst das Spiel.
@@ -71826,8 +71769,8 @@ Saved money
 Smokin
 = Smokin
 
-SongOfTheSea
-= SongOfTheSea
+Song of the Sea
+= Song of the Sea
 
 Spins left
 = Übrige Drehungen
@@ -71937,17 +71880,17 @@ Game screen: your coins
 (open the file with the file browser)
 = (die Datei mit dem Dateibrowser öffnen)
 
-RhythmWeightlifter
-= RhythmWeightlifter
+Rhythm Weightlifter
+= Rhythm Weightlifter
 
-OrientalDubstep
-= OrientalDubstep
+Oriental Dubstep
+= Oriental Dubstep
 
-IntimateH
-= IntimateH
+Intimate H
+= Intimate H
 
-GongXi
-= GongXi
+Gong Xi
+= Gong Xi
 
 Unreachable
 = Unreachable
@@ -71955,32 +71898,32 @@ Unreachable
 Pomeranian
 = Pomeranian
 
-SongOfTheSeaH
-= SongOfTheSeaH
+Song of the Sea H
+= Song of the Sea H
 
-BeansHopper
-= BeansHopper
+Beans Hopper
+= Beans Hopper
 
-MeetAndTweet
-= MeetAndTweet
+Meet and Tweet
+= Meet and Tweet
 
 Lounge
 = Lounge
 
-ClassyH
-= ClassyH
+Classy H
+= Classy H
 
-DistantDuet
-= DistantDuet
+Distant Duet
+= Distant Duet
 
-DistantDuetH
-= DistantDuetH
+Distant Duet H
+= Distant Duet H
 
 Lesmis
 = Lesmis
 
-BlackestLuxuryCar
-= BlackestLuxuryCar
+Blackest Luxury Car
+= Blackest Luxury Car
 
 Heldbeats
 = Heldbeats
@@ -71991,56 +71934,56 @@ Unbeatable
 Invisible
 = Invisible
 
-InvisibleH
-= InvisibleH
+Invisible H
+= Invisible H
 
 Steinway
 = Steinway
 
-KnowYou
-= KnowYou
+Know You
+= Know You
 
 Murmurs
 = Murmurs
 
-SparkLine
-= SparkLine
+Spark Line
+= Spark Line
 
-InsomniacHard
-= InsomniacHard
+Insomniac Hard
+= Insomniac Hard
 
-LuckyBreak
-= LuckyBreak
+Lucky Break
+= Lucky Break
 
 Freezeshot
 = Freezeshot
 
-VividStasis
-= VividStasis
+Vivid Stasis
+= Vivid Stasis
 
-FreezeshotH
-= FreezeshotH
+Freezeshot H
+= Freezeshot H
 
-AthleteTherapy
-= AthleteTherapy
+Athlete Therapy
+= Athlete Therapy
 
-StevensonsTango
-= StevensonsTango
+Stevenson's Tango
+= Stevenson's Tango
 
-AthleteFinale
-= AthleteFinale
+Athlete Finale
+= Athlete Finale
 
-HaileyDuet
-= HaileyDuet
+Hailey Duet
+= Hailey Duet
 
 Beatblock
 = Beatblock
 
-EdegaRave
-= EdegaRave
+Edega Rave
+= Edega Rave
 
-PaigesReckoning
-= PaigesReckoning
+Paige's Reckoning
+= Paige's Reckoning
 
 Blurred
 = Blurred
@@ -72930,7 +72873,7 @@ Minigames
 Game screen: duel locations and wins and losses
 = Spielansicht: Duellorte, Siege und Niederlagen
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations, wins and losses.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Duellorte, Siege und Niederlagen.
 
 Locations
@@ -72969,7 +72912,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gilda and level and stats of the equipped weapons
 = Spielansicht: Gilda, Stufe und Werte der ausgerüsteten Waffen
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda, and the level and stats of the equipped weapons.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Gilda, Stufe und Werte der ausgerüsteten Waffen.
 
 Chill
@@ -73014,7 +72957,7 @@ A Game Boy Advance save from an emulator or a cartridge. You can change gil and 
 Game screen: gil and HP and MP
 = Spielansicht: Gil, HP und MP
 
-A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+A Game Boy Advance save from an emulator or a cartridge. You can change gil, and each character's HP and MP.
 = Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gil, HP und MP.
 
 Game screen: gold, lumber, and rucksack size
@@ -73254,52 +73197,52 @@ Final Fantasy II: Slot 3
 Final Fantasy II: Slot 3: characters
 = Final Fantasy II: Speicherplatz 3: Figuren
 
-Slot 1: Hand moves
+Slot 1: hand moves
 = Speicherplatz 1: Handtechniken
 
-Slot 1: Leg moves
+Slot 1: leg moves
 = Speicherplatz 1: Beintechniken
 
-Slot 1: Throws
+Slot 1: throws
 = Speicherplatz 1: Wurftechniken
 
-Slot 1: Capsule toys
+Slot 1: capsule toys
 = Speicherplatz 1: Kapselspielzeug
 
-Slot 2: Hand moves
+Slot 2: hand moves
 = Speicherplatz 2: Handtechniken
 
-Slot 2: Leg moves
+Slot 2: leg moves
 = Speicherplatz 2: Beintechniken
 
-Slot 2: Throws
+Slot 2: throws
 = Speicherplatz 2: Wurftechniken
 
-Slot 2: Capsule toys
+Slot 2: capsule toys
 = Speicherplatz 2: Kapselspielzeug
 
-Slot 3: Hand moves
+Slot 3: hand moves
 = Speicherplatz 3: Handtechniken
 
-Slot 3: Leg moves
+Slot 3: leg moves
 = Speicherplatz 3: Beintechniken
 
-Slot 3: Throws
+Slot 3: throws
 = Speicherplatz 3: Wurftechniken
 
-Slot 3: Capsule toys
+Slot 3: capsule toys
 = Speicherplatz 3: Kapselspielzeug
 
-Slot 4: Hand moves
+Slot 4: hand moves
 = Speicherplatz 4: Handtechniken
 
-Slot 4: Leg moves
+Slot 4: leg moves
 = Speicherplatz 4: Beintechniken
 
-Slot 4: Throws
+Slot 4: throws
 = Speicherplatz 4: Wurftechniken
 
-Slot 4: Capsule toys
+Slot 4: capsule toys
 = Speicherplatz 4: Kapselspielzeug
 
 Slot 4: characters
@@ -74545,8 +74488,8 @@ Alpha Mods
 Omega Mods
 = Omega-Mods
 
-The PlayStation 2 save. A gun's amount is what it is loaded with.
-= Der PlayStation-2-Spielstand. Die Anzahl bei einer Waffe ist ihre geladene Munition.
+A save from the PlayStation 2, GameCube or Dreamcast. A gun's amount is what it is loaded with.
+= Ein Spielstand von PlayStation 2, GameCube oder Dreamcast. Die Anzahl bei einer Waffe ist ihre geladene Munition.
 
 Steve
 = Steve
@@ -77251,9 +77194,6 @@ Skin 4
 The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
 = Das entschlüsselte game0 (eine Datei pro Spielstand). Gil, Kristallpunkte, Gegenstände, Atmalithe und Materialien.
 
-Crystal Points
-= Kristallpunkte
-
 Sets every material to 99, the most the game keeps of each.
 = Setzt jedes Material auf 99, so viel bewahrt das Spiel höchstens auf.
 
@@ -78213,16 +78153,16 @@ Laponette
 Minessa
 = Minessa
 
-Slot 1: Skills
+Slot 1: skills
 = Speicherplatz 1: Fertigkeiten
 
-Slot 2: Skills
+Slot 2: skills
 = Speicherplatz 2: Fertigkeiten
 
-Slot 3: Skills
+Slot 3: skills
 = Speicherplatz 3: Fertigkeiten
 
-Slot 4: Skills
+Slot 4: skills
 = Speicherplatz 4: Fertigkeiten
 
 save.001 and up
@@ -78285,7 +78225,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
 = Spielansicht: Werte und Punkte jedes Offiziers, Waffenerfahrung, Gegenstände, Gold, Punkte der Leibwache
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold and bodyguard points.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Werte und Punkte jedes Offiziers, Waffenerfahrung, Gegenstände, Gold, Punkte der Leibwache.
 
 Game screen: items and stats of the officers you created
@@ -78297,7 +78237,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, items
 = Spielansicht: Werte und Punkte jedes Offiziers, Gegenstände
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, and items.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Werte und Punkte jedes Offiziers, Gegenstände.
 
 Game screen: money, samurai points, weapon stats, and items
@@ -78333,7 +78273,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gella, every character's level, experience, HP and MP, items
 = Spielansicht: Gella, Level, Erfahrung, HP und MP jeder Figur, Gegenstände
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, and items.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Gella, Level, Erfahrung, HP und MP jeder Figur, Gegenstände.
 
 Game screen: levels and mission ratings
@@ -78354,7 +78294,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
 = Spielansicht: Geld, Level, Erfahrung und Werte jeder Figur, Gegenstände, Ausrüstung, Magie, Mana-Eier, Fähigkeiten, Fähigkeitenbücher
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills and skill books.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Geld, Level, Erfahrung und Werte jeder Figur, Gegenstände, Ausrüstung, Magie, Mana-Eier, Fähigkeiten, Fähigkeitenbücher.
 
 Game screen: ammo of every sub-weapon and enemies defeated
@@ -78366,7 +78306,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
 = Spielansicht: Gil, Clanpunkte, Talente des Clans, Level und Werte jeder Einheit, Ausrüstung
 
-The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, and equipment.
 = Der Spielstand des Moduls aus einem Emulator. Änderbar sind: Gil, Clanpunkte, Talente des Clans, Level und Werte jeder Einheit, Ausrüstung.
 
 Game screen: gil, artifacts, materials, food, and designs
@@ -79592,16 +79532,16 @@ Mix Flower
 Slot 2: Bros. Items
 = Speicherplatz 2: Bros.-Items
 
-Slot 1: Clothing
+Slot 1: clothing
 = Speicherplatz 1: Kleidung
 
-Slot 1: Badges
+Slot 1: badges
 = Speicherplatz 1: Orden
 
-Slot 2: Clothing
+Slot 2: clothing
 = Speicherplatz 2: Kleidung
 
-Slot 2: Badges
+Slot 2: badges
 = Speicherplatz 2: Orden
 
 Game screen: lives and E-Crystals, for each slot
@@ -79886,7 +79826,7 @@ Board records
 Game screen: money, level and experience, items
 = Spielansicht: Geld, Level und Erfahrung, Gegenstände
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level, experience and items.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Geld, Level und Erfahrung, Gegenstände.
 
 Game screen: options and extras
@@ -79901,7 +79841,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: health and armor, flashlight, ammo
 = Spielansicht: Gesundheit und Panzerung, Taschenlampe, Munition
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health, armor, the flashlight and ammo.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Gesundheit und Panzerung, Taschenlampe, Munition.
 
 Endless Demolition Shots
@@ -80677,9 +80617,6 @@ Hint
 
 Infinite mode
 = Endlosmodus
-
-Job Points
-= Job-Punkte
 
 Letters
 = Briefe
@@ -83341,9 +83278,6 @@ Danielle's weapons
 Vampire Gun
 = Vampirgewehr
 
-Life Force
-= Lebenskraft
-
 Laser Trip Bombs
 = Laser-Stolperminen
 
@@ -85165,9 +85099,6 @@ Sub Cards
 Game screen: rupees
 = Spielansicht: Rubine
 
-Game screen: duel points
-= Spielansicht: Duellpunkte
-
 Game screen: gold, experience and stats of every saved game
 = Spielansicht: Gold, Erfahrung und Werte jedes Spielstands
 
@@ -85182,12 +85113,6 @@ Game screen: money and stars
 
 Game screen: ore and each unit's experience
 = Spielansicht: Erz und die Erfahrung jeder Einheit
-
-Slot 2: units
-= Speicherplatz 2: Einheiten
-
-Slot 1: units
-= Speicherplatz 1: Einheiten
 
 Game screen: money and recovery items
 = Spielansicht: Geld und Heilgegenstände
@@ -86028,3 +85953,210 @@ Game screen: money, ore, samurai points, health and vitality, items, and every w
 
 Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
 = Spielansicht: Gulden, Casino-Münzen, Level, HP, MP und sechs Werte jedes Charakters und Vertrauten
+
+This save was made with Games for Windows - Live and is locked to an account, so it can only be viewed.
+= Dieser Spielstand wurde mit Games for Windows - Live erstellt und ist an ein Konto gebunden. Er lässt sich deshalb nur ansehen.
+
+Muerta East
+= Muerta East
+
+Tacaño Research Facility
+= Forschungsanlage Tacaño
+
+Nail upgrades
+= Nagel-Verbesserungen
+
+Nail damage
+= Nagelschaden
+
+Geo in the bank
+= Geo auf der Bank
+
+God Mode level
+= Stufe des Göttermodus
+
+Vessel fragments
+= Gefäßfragmente
+
+Daily luck
+= Tagesglück
+
+Favorite thing
+= Lieblingssache
+
+Item slots
+= Gegenstandsplätze
+
+Status effect damage
+= Statuseffekt-Schaden
+
+Mining speed
+= Abbaugeschwindigkeit
+
+Move speed
+= Bewegungstempo
+
+Max HP (extra)
+= Max. HP (zusätzlich)
+
+Gold paid to Renon
+= An Renon gezahltes Gold
+
+Star Coins found
+= Gefundene Sternenmünzen
+
+Star Coins spent
+= Ausgegebene Sternenmünzen
+
+Extra level
+= Extralevel
+
+Secret level
+= Geheimlevel
+
+Max spirit
+= Max. Geist
+
+Highest TP
+= Höchste TP
+
+Thief level
+= Diebesstufe
+
+Great power score
+= Großmachtwertung
+
+Max manpower
+= Max. Mannstärke
+
+Max sailors
+= Max. Seeleute
+
+League Points
+= Ligapunkte
+
+Sword Level
+= Schwertstufe
+
+Shield Level
+= Schildstufe
+
+Bracelet Level
+= Armbandstufe
+
+All modes completed
+= Alle Modi abgeschlossen
+
+Magician Mode unlocked
+= Magier-Modus freigeschaltet
+
+Fighter Mode unlocked
+= Kämpfer-Modus freigeschaltet
+
+Shooter Mode unlocked
+= Schützen-Modus freigeschaltet
+
+Thief Mode unlocked
+= Dieb-Modus freigeschaltet
+
+Health kits
+= Verbandskästen
+
+Talk to animals
+= Mit Tieren sprechen
+
+Talk to humans
+= Mit Menschen sprechen
+
+Hunger (3 is fed, 0 is starving)
+= Hunger (3 ist satt, 0 ist am Verhungern)
+
+Knocked out (time)
+= Bewusstlos (Zeit)
+
+Life, in eighths
+= Leben, in Achteln
+
+Highest life, in eighths
+= Höchstes Leben, in Achteln
+
+Magic, in eighths
+= Magie, in Achteln
+
+Highest magic, in eighths
+= Höchste Magie, in Achteln
+
+Chest slot
+= Brustplatz
+
+Legs slot
+= Beinplatz
+
+Head slot
+= Kopfplatz
+
+Back slot
+= Rückenplatz
+
+Chest cosmetic slot
+= Brustplatz (Aussehen)
+
+Legs cosmetic slot
+= Beinplatz (Aussehen)
+
+Head cosmetic slot
+= Kopfplatz (Aussehen)
+
+Back cosmetic slot
+= Rückenplatz (Aussehen)
+
+Inspection tool
+= Untersuchungswerkzeug
+
+Paint tool
+= Malwerkzeug
+
+Wire tool
+= Kabelwerkzeug
+
+Beam axe
+= Materiemanipulator
+
+Shield health {0}
+= Schildstärke {0}
+
+Quiver size {0}
+= Köchergröße {0}
+
+Kunai level {0}
+= Kunai-Stufe {0}
+
+Slot 1: movies
+= Speicherplatz 1: Videos
+
+Slot 1: minigames
+= Speicherplatz 1: Minispiele
+
+Slot 2: movies
+= Speicherplatz 2: Videos
+
+Slot 2: minigames
+= Speicherplatz 2: Minispiele
+
+Slot 3: movies
+= Speicherplatz 3: Videos
+
+Slot 3: minigames
+= Speicherplatz 3: Minispiele
+
+Slot 4: movies
+= Speicherplatz 4: Videos
+
+Slot 4: minigames
+= Speicherplatz 4: Minispiele
+
+Slot 5: movies
+= Speicherplatz 5: Videos
+
+Slot 5: minigames
+= Speicherplatz 5: Minispiele

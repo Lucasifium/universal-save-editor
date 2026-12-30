@@ -3,7 +3,7 @@
 
 use super::simple::hyper_light_ids::{GEARBITS, GUNS, KEYS, MODULES, PLACES, SKILLS};
 use super::{columns, panel, row_columns, GameCtx};
-use crate::i18n::{tr, trf};
+use crate::i18n::{tx, tr, trf};
 use crate::widgets::choice_editor_named;
 use eframe::egui::{self, RichText, Ui};
 use serde_json::{json, Value};
@@ -11,20 +11,21 @@ use crate::widgets::ScrollLock;
 
 const OUTFITS: i64 = 12;
 
+/// The English name; the drop-downs translate it themselves.
 fn outfit(id: i64) -> String {
     match id {
-        0 => tr("Red").to_string(),
-        1 => tr("Blue").to_string(),
-        2 => tr("Fuchsia").to_string(),
-        3 => tr("White").to_string(),
-        4 => tr("Yellow").to_string(),
-        5 => tr("Orange").to_string(),
-        6 => tr("Blue-green").to_string(),
-        7 => tr("Pink").to_string(),
-        8 => tr("Black").to_string(),
-        9 => tr("Ochre").to_string(),
-        10 => tr("Purple").to_string(),
-        11 => tr("New Game Plus").to_string(),
+        0 => tx("Red").to_string(),
+        1 => tx("Blue").to_string(),
+        2 => tx("Fuchsia").to_string(),
+        3 => tx("White").to_string(),
+        4 => tx("Yellow").to_string(),
+        5 => tx("Orange").to_string(),
+        6 => tx("Blue-green").to_string(),
+        7 => tx("Pink").to_string(),
+        8 => tx("Black").to_string(),
+        9 => tx("Ochre").to_string(),
+        10 => tx("Purple").to_string(),
+        11 => tx("New Game Plus").to_string(),
         n => n.to_string(),
     }
 }
@@ -220,7 +221,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, tr("Outfits"), |ui| {
         let ids: Vec<i64> = (0..OUTFITS).collect();
         // The red outfit is the one every drifter starts with.
-        let names: Vec<(i64, String)> = (1..OUTFITS).map(|i| (i, outfit(i))).collect();
+        let names: Vec<(i64, String)> = (1..OUTFITS).map(|i| (i, crate::i18n::tr_any(&outfit(i)).to_string())).collect();
         columns(ui, 420.0, 2, |ui, i| {
             if i == 0 {
                 super::row_grid(ui, "hld_worn", [14.0, 5.0], 200.0).striped(true).show(ui, |ui| {

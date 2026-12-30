@@ -361,19 +361,25 @@ fn world(ui: &mut Ui, cx: &mut GameCtx) {
                 number(ui, cx, &year, tr("Year"), 1.0..=999.0);
                 ui.end_row();
             }
-            let Some((p, now)) = points else { return };
-            for (i, name) in TECHNOLOGY.iter().enumerate() {
-                cx.label(ui, tr(name), &p);
-                let mut n = now[i];
-                let r = drag_box(ui, cx.can_edit(&p), &format!("{p}/{i}"), egui::DragValue::new(&mut n).range(0..=999_999).clamp_existing_to_range(false).speed(10.0));
-                r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
-                if n != now[i] {
-                    let mut all = now.clone();
-                    all[i] = n;
-                    cx.set(&p, all.iter().map(i64::to_string).collect::<Vec<_>>().join(" ").into());
+        });
+        let Some((p, now)) = points else { return };
+        ui.add_space(6.0);
+        super::row_columns(ui, 300.0, TECHNOLOGY.len(), |ui, range, col| {
+            egui::Grid::new(("md_tech", col)).num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
+                for i in range {
+                    let name = TECHNOLOGY[i];
+                    cx.label(ui, tr(name), &p);
+                    let mut n = now[i];
+                    let r = drag_box(ui, cx.can_edit(&p), &format!("{p}/{i}"), egui::DragValue::new(&mut n).range(0..=999_999).clamp_existing_to_range(false).speed(10.0));
+                    r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
+                    if n != now[i] {
+                        let mut all = now.clone();
+                        all[i] = n;
+                        cx.set(&p, all.iter().map(i64::to_string).collect::<Vec<_>>().join(" ").into());
+                    }
+                    ui.end_row();
                 }
-                ui.end_row();
-            }
+            });
         });
     });
 }

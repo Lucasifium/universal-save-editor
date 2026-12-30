@@ -514,7 +514,7 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
         let Some(serde_json::Value::Object(m)) = cx.get(&base).cloned() else { return };
         let on = m.values().filter(|v| v.as_bool() == Some(true)).count();
         ui.horizontal_wrapped(|ui| {
-            ui.label(format!("{on} of {}", m.len()));
+            ui.label(trf("{0} of {1}", &[&on, &m.len()]));
             let dlc: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_graces().collect();
             let tick = |cx: &mut GameCtx, pick: &dyn Fn(&str) -> bool| {
                 for k in m.keys().filter(|k| pick(k)) {
@@ -628,7 +628,12 @@ fn equipment(ui: &mut Ui, cx: &mut GameCtx) {
             let part = if k == 0 { hands } else { body };
             egui::Grid::new(("er_equipment", k)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
                 for (l, p) in part {
-                    cx.grid_row(ui, crate::i18n::tr_any(l), p, 260.0);
+                    // "Right hand 2": the place and its number.
+                    let name = match l.rsplit_once(' ') {
+                        Some((place, n)) if n.bytes().all(|b| b.is_ascii_digit()) => format!("{} {n}", crate::i18n::tr_any(place)),
+                        _ => l.clone(),
+                    };
+                    cx.grid_row(ui, &name, p, 260.0);
                 }
             });
         });

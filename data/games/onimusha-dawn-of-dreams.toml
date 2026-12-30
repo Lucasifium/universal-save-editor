@@ -6,111 +6,111 @@ markers = []
 subtitle = '''Close the emulator first.'''
 
 [[sections]]
-title = "Slot 1: Party"
+title = "Slot 1: party"
 rows = [
     ["Money", "/Slot 1/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 1: Items"
+title = "Slot 1: items"
 path = "/Slot 1/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 2: Party"
+title = "Slot 2: party"
 rows = [
     ["Money", "/Slot 2/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 2: Items"
+title = "Slot 2: items"
 path = "/Slot 2/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 3: Party"
+title = "Slot 3: party"
 rows = [
     ["Money", "/Slot 3/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 3: Items"
+title = "Slot 3: items"
 path = "/Slot 3/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 4: Party"
+title = "Slot 4: party"
 rows = [
     ["Money", "/Slot 4/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 4: Items"
+title = "Slot 4: items"
 path = "/Slot 4/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 5: Party"
+title = "Slot 5: party"
 rows = [
     ["Money", "/Slot 5/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 5: Items"
+title = "Slot 5: items"
 path = "/Slot 5/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 6: Party"
+title = "Slot 6: party"
 rows = [
     ["Money", "/Slot 6/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 6: Items"
+title = "Slot 6: items"
 path = "/Slot 6/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 7: Party"
+title = "Slot 7: party"
 rows = [
     ["Money", "/Slot 7/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 7: Items"
+title = "Slot 7: items"
 path = "/Slot 7/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 8: Party"
+title = "Slot 8: party"
 rows = [
     ["Money", "/Slot 8/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 8: Items"
+title = "Slot 8: items"
 path = "/Slot 8/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 9: Party"
+title = "Slot 9: party"
 rows = [
     ["Money", "/Slot 9/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 9: Items"
+title = "Slot 9: items"
 path = "/Slot 9/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
 
 [[sections]]
-title = "Slot 10: Party"
+title = "Slot 10: party"
 rows = [
     ["Money", "/Slot 10/Party/Money"],
 ]
 
 [[tables]]
-title = "Slot 10: Items"
+title = "Slot 10: items"
 path = "/Slot 10/Items"
 cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]

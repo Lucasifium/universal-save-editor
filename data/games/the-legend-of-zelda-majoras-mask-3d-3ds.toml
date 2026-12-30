@@ -15,8 +15,8 @@ rows = [
     ["Wallet", "/General/Wallet"],
     ["Health", "/General/Health"],
     ["Max health", "/General/Max health"],
-    ["Heart Pieces", "/General/Heart Pieces"],
-    ["Magic Level", "/General/Magic Level"],
+    ["Heart pieces", "/General/Heart Pieces"],
+    ["Magic level", "/General/Magic Level"],
     ["Magic", "/General/Magic"],
 ]
 
@@ -26,7 +26,7 @@ rows = [
     ["Sword", "/Equipment/Sword"],
     ["Shield", "/Equipment/Shield"],
     ["Quiver", "/Equipment/Quiver"],
-    ["Bomb Bag", "/Equipment/Bomb Bag"],
+    ["Bomb bag", "/Equipment/Bomb Bag"],
 ]
 
 [[sections]]

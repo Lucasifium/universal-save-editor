@@ -20,7 +20,7 @@ rows = [
 ]
 
 [[lists]]
-title = "Slot 1: Skills"
+title = "Slot 1: skills"
 path = "/Slot 1/Skills"
 shape = "map"
 
@@ -39,7 +39,7 @@ rows = [
 ]
 
 [[lists]]
-title = "Slot 2: Skills"
+title = "Slot 2: skills"
 path = "/Slot 2/Skills"
 shape = "map"
 
@@ -58,7 +58,7 @@ rows = [
 ]
 
 [[lists]]
-title = "Slot 3: Skills"
+title = "Slot 3: skills"
 path = "/Slot 3/Skills"
 shape = "map"
 
@@ -77,6 +77,6 @@ rows = [
 ]
 
 [[lists]]
-title = "Slot 4: Skills"
+title = "Slot 4: skills"
 path = "/Slot 4/Skills"
 shape = "map"

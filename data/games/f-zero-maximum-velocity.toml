@@ -16,7 +16,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 1: Options"
+title = "Slot 1: options"
 rows = [
     ["Spare machines", "/Slot 1/Options/Spare machines"],
     ["Controller", "/Slot 1/Options/Controller"],
@@ -59,7 +59,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 2: Options"
+title = "Slot 2: options"
 rows = [
     ["Spare machines", "/Slot 2/Options/Spare machines"],
     ["Controller", "/Slot 2/Options/Controller"],
@@ -102,7 +102,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 3: Options"
+title = "Slot 3: options"
 rows = [
     ["Spare machines", "/Slot 3/Options/Spare machines"],
     ["Controller", "/Slot 3/Options/Controller"],

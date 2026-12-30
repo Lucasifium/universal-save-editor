@@ -197,27 +197,29 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx, quick: &str) {
     }
     let before = cx.edits.len();
     panel(ui, "Flasks and pouches", |ui| {
-        egui::Grid::new("noita_flasks").num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
-            widgets::header_row(ui, "noita_flasks", [tr("Container"), tr("Material"), tr("Amount")]);
-            for (p, flask) in &list {
-                ui.label(if *flask { tr("Flask") } else { tr("Powder pouch") });
-                let table = if *flask { LIQUIDS } else { POWDERS };
-                let at = format!("{p}/@material");
-                let current = cx.text(&at).unwrap_or_default();
-                let name = table.iter().find(|m| m.0 == current).map_or(current.as_str(), |m| m.1).to_string();
-                let names: Vec<String> = table.iter().map(|m| m.1.to_string()).collect();
-                let picked = ui.horizontal(|ui| {
-                    if cx.modified(&at) {
-                        note_edited(ui);
+        super::row_columns(ui, 500.0, list.len(), |ui, range, col| {
+            egui::Grid::new(("noita_flasks", col)).num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                widgets::header_row(ui, "noita_flasks", [tr("Container"), tr("Material"), tr("Amount")]);
+                for (p, flask) in &list[range] {
+                    ui.label(if *flask { tr("Flask") } else { tr("Powder pouch") });
+                    let table = if *flask { LIQUIDS } else { POWDERS };
+                    let at = format!("{p}/@material");
+                    let current = cx.text(&at).unwrap_or_default();
+                    let name = table.iter().find(|m| m.0 == current).map_or(current.as_str(), |m| m.1).to_string();
+                    let names: Vec<String> = table.iter().map(|m| m.1.to_string()).collect();
+                    let picked = ui.horizontal(|ui| {
+                        if cx.modified(&at) {
+                            note_edited(ui);
+                        }
+                        widgets::choice_editor_named(ui, p, &name, &names, 220.0, tr("Material"))
+                    });
+                    if let Some(m) = picked.inner.and_then(|v| table.iter().find(|m| Some(m.1) == v.as_str())) {
+                        cx.set(&at, Value::from(m.0));
                     }
-                    widgets::choice_editor_named(ui, p, &name, &names, 220.0, tr("Material"))
-                });
-                if let Some(m) = picked.inner.and_then(|v| table.iter().find(|m| Some(m.1) == v.as_str())) {
-                    cx.set(&at, Value::from(m.0));
+                    ui.horizontal(|ui| cx.editor_named(ui, &format!("{p}/@count"), 70.0, &format!("{name}, {}", tr("Amount"))));
+                    ui.end_row();
                 }
-                ui.horizontal(|ui| cx.editor_named(ui, &format!("{p}/@count"), 70.0, &format!("{name}, {}", tr("Amount"))));
-                ui.end_row();
-            }
+            });
         });
         ui.weak(tr("A full flask or pouch holds 1000."));
     });

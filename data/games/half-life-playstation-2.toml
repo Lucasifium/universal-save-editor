@@ -3,7 +3,7 @@ tab = "Player"
 accent = [200, 120, 30]
 kind = "Half-Life save (PlayStation 2)"
 markers = []
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo."
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change health, armor, the flashlight and ammo."
 
 [[sections]]
 title = "Player"

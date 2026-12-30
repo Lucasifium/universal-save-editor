@@ -44,7 +44,7 @@ pub fn show(ui: &mut Ui, c: &Catalog) -> Option<(usize, i64)> {
         ui.weak(tr("Nothing here."));
         return None;
     }
-    let group = if used.len() > 1 { used[super::tabs(ui, c.id, &used.iter().map(|&g| tr(c.groups[g]).to_string()).collect::<Vec<_>>())] } else { used[0] };
+    let group = if used.len() > 1 { used[super::tabs(ui, c.id, &used.iter().map(|&g| c.groups[g].to_string()).collect::<Vec<_>>())] } else { used[0] };
     let in_group: Vec<usize> = (0..c.rows.len()).filter(|&i| c.rows[i].group == group && (c.rows[i].free || c.rows[i].count > 0 || c.rows[i].was > 0)).collect();
     let held: i64 = in_group.iter().map(|&i| c.rows[i].count).sum();
     ui.label(trf("{0} held", &[&held]));

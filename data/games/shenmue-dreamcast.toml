@@ -34,97 +34,97 @@ rows = [
 ]
 
 [[tables]]
-title = "Slot 1: Hand moves"
+title = "Slot 1: hand moves"
 path = "/Slot 1/Hand moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 1: Leg moves"
+title = "Slot 1: leg moves"
 path = "/Slot 1/Leg moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 1: Throws"
+title = "Slot 1: throws"
 path = "/Slot 1/Throws"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 1: Capsule toys"
+title = "Slot 1: capsule toys"
 path = "/Slot 1/Capsule toys"
 name = []
 cols = [["Quantity", ""]]
 
 [[tables]]
-title = "Slot 2: Hand moves"
+title = "Slot 2: hand moves"
 path = "/Slot 2/Hand moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 2: Leg moves"
+title = "Slot 2: leg moves"
 path = "/Slot 2/Leg moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 2: Throws"
+title = "Slot 2: throws"
 path = "/Slot 2/Throws"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 2: Capsule toys"
+title = "Slot 2: capsule toys"
 path = "/Slot 2/Capsule toys"
 name = []
 cols = [["Quantity", ""]]
 
 [[tables]]
-title = "Slot 3: Hand moves"
+title = "Slot 3: hand moves"
 path = "/Slot 3/Hand moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 3: Leg moves"
+title = "Slot 3: leg moves"
 path = "/Slot 3/Leg moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 3: Throws"
+title = "Slot 3: throws"
 path = "/Slot 3/Throws"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 3: Capsule toys"
+title = "Slot 3: capsule toys"
 path = "/Slot 3/Capsule toys"
 name = []
 cols = [["Quantity", ""]]
 
 [[tables]]
-title = "Slot 4: Hand moves"
+title = "Slot 4: hand moves"
 path = "/Slot 4/Hand moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 4: Leg moves"
+title = "Slot 4: leg moves"
 path = "/Slot 4/Leg moves"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 4: Throws"
+title = "Slot 4: throws"
 path = "/Slot 4/Throws"
 name = []
 cols = [["Training", ""]]
 
 [[tables]]
-title = "Slot 4: Capsule toys"
+title = "Slot 4: capsule toys"
 path = "/Slot 4/Capsule toys"
 name = []
 cols = [["Quantity", ""]]

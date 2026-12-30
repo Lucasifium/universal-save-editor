@@ -13100,6 +13100,9 @@ Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill p
 Your mouse
 = Ваша мышь
 
+Challenge Mode
+= Режим испытания
+
 Challenge mode
 = Режим испытания
 
@@ -15091,17 +15094,11 @@ Bonus Strength
 Bonus Magic
 = Бонус к магии
 
-Bonus Defense
-= Бонус к защите
-
-Bonus Speed
+Bonus speed
 = Бонус к скорости
 
 Bonus Spirit
 = Бонус к духу
-
-Bonus Vitality
-= Бонус к живучести
 
 Bonus Luck
 = Бонус к удаче
@@ -20535,9 +20532,6 @@ Missiles
 Missiles (max)
 = Ракеты (макс.)
 
-MissionControl
-= MissionControl
-
 Missions
 = Задания
 
@@ -20722,7 +20716,7 @@ Mysticism
 = Мистицизм
 
 Nail & soul
-= Ноготь и душа
+= Гвоздь и душа
 
 Nailgun, railcannon, rockets, arms
 = Гвоздомёт, рельсотрон, ракеты, руки
@@ -20874,8 +20868,8 @@ No worlds found in this save.
 Nobility
 = Знать
 
-NobleMetals
-= NobleMetals
+Noble metals
+= Благородные металлы
 
 Nobody is in the party in this file.
 = В этом файле в отряде никого нет.
@@ -27637,6 +27631,9 @@ The script variables of the save (chapter, quest and story flags) and the dialog
 Hit
 = Попадание
 
+Silver Points
+= Серебряные очки
+
 Silver points
 = Серебряные очки
 
@@ -28196,12 +28193,6 @@ Yellow Gem
 = Yellow Gem
 
 # src/game_ui/simple/specs.rs (first-batch screens)
-SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata. Gems, Crystals, Growth Points, Skill Orbs (lower only), weapon elements and officers' skill points.
-= SAVEDATA.BIN (оригинал) или SAVEDATAU.BIN (Ultimate) из Documents\KoeiTecmo\WARRIORS OROCHI 4\Savedata. Самоцветы, кристаллы, очки роста, сферы навыков (только нижние), стихии оружия и очки навыков офицеров.
-
-SAVEDATA0000.dat from Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
-= SAVEDATA0000.dat из Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Золото, трактаты по стратегии и пять бонусов к характеристикам каждого офицера.
-
 # src/fmt (first-batch screens)
 Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten. Choosing a difficulty writes every place the game keeps it.
 = Сначала закройте игру и отключите облачные сохранения Steam. Обе контрольные суммы игры перезаписываются. Выбор сложности записывается во все места, где игра её хранит.
@@ -36947,9 +36938,6 @@ Close the emulator first. Health is in sixteenths of a heart. When a slot has an
 Close the emulator first. The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.
 = Сначала закройте эмулятор. Показывается самое новое сохранение каждого файла. Максимум HP и максимум FP включают надетые значки HP Plus и FP Plus; базовые значения вычисляются из них при сохранении. Обе контрольные суммы каждого изменённого сохранения пересчитываются.
 
-Coins Earned
-= Заработано монет
-
 Couple's Mask
 = Couple's Mask
 
@@ -40661,12 +40649,6 @@ Food, seafood and crafting materials (up to 999 each), the valuables (virtue, to
 Frank's level, PP, maximum health and skills. The block checksums are updated when you save.
 = Уровень Фрэнка, PP, максимальное здоровье и навыки. Контрольные суммы блоков обновляются при сохранении.
 
-GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone.
-= Файлы слотов GAMEDATA из Documents\KoeiTecmo\A18\SAVEDATA (оригинальный релиз 2017 года). Cole; качества предметов и рецепты не затрагиваются.
-
-GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
-= GAMEDATA00–GAMEDATA30 из Documents\KoeiTecmo\A17\SAVEDATA (оригинальный релиз 2017 года). Cole и Tess обмениваются билетами; качества предметов и рецепты не затрагиваются.
-
 Only what you already have is listed, up to 99 of each.
 = Показано только то, что уже есть, до 99 штук каждого.
 
@@ -44161,47 +44143,29 @@ An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot
 Slot 1: General
 = Слот 1: Общее
 
-Slot 1: Items
-= Слот 1: Предметы
-
-Slot 1: Quest items
+Slot 1: quest items
 = Слот 1: Квестовые предметы
 
-Slot 1: Dungeon keys
+Slot 1: dungeon keys
 = Слот 1: Ключи подземелий
-
-Slot 1: Options
-= Слот 1: Параметры
 
 Slot 2: General
 = Слот 2: Общее
 
-Slot 2: Items
-= Слот 2: Предметы
-
-Slot 2: Quest items
+Slot 2: quest items
 = Слот 2: Квестовые предметы
 
-Slot 2: Dungeon keys
+Slot 2: dungeon keys
 = Слот 2: Ключи подземелий
-
-Slot 2: Options
-= Слот 2: Параметры
 
 Slot 3: General
 = Слот 3: Общее
 
-Slot 3: Items
-= Слот 3: Предметы
-
-Slot 3: Quest items
+Slot 3: quest items
 = Слот 3: Квестовые предметы
 
-Slot 3: Dungeon keys
+Slot 3: dungeon keys
 = Слот 3: Ключи подземелий
-
-Slot 3: Options
-= Слот 3: Параметры
 
 Slain monsters
 = Побеждено монстров
@@ -44348,31 +44312,22 @@ Game screen: for each of the three slots health, heart pieces, rupees and wallet
 A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
 = Сохранение .gci для GameCube (NTSC, PAL или японское). Для каждого слота: сердца, рупии и кошелёк, снаряжение, предметы, бутылки и сумки для бомб, стрелы и семена, слёзы света.
 
-Slot 1: Equipment
-= Слот 1: Снаряжение
-
-Slot 1: Quantities
+Slot 1: quantities
 = Слот 1: Количества
 
-Slot 1: Light springs
+Slot 1: light springs
 = Слот 1: Источники света
 
-Slot 2: Equipment
-= Слот 2: Снаряжение
-
-Slot 2: Quantities
+Slot 2: quantities
 = Слот 2: Количества
 
-Slot 2: Light springs
+Slot 2: light springs
 = Слот 2: Источники света
 
-Slot 3: Equipment
-= Слот 3: Снаряжение
-
-Slot 3: Quantities
+Slot 3: quantities
 = Слот 3: Количества
 
-Slot 3: Light springs
+Slot 3: light springs
 = Слот 3: Источники света
 
 Death count
@@ -47092,9 +47047,6 @@ Flower points
 
 Flower points (max)
 = Очки цветов (макс.)
-
-Magic Attack
-= Магическая атака
 
 Magic Defense
 = Магическая защита
@@ -50859,9 +50811,6 @@ Game screen: Mira, sepith, the levels of the characters and items by name. You c
 Game screen: Mira, sepith, each Class VII member's level, experience, HP, EP, CP and nine stats, and items by name. You can add items you don't have
 = Экран игры: Mira, Sepith, уровень, опыт, HP, EP, CP и девять характеристик каждого ученика класса VII, а также предметы по названиям. Можно добавлять предметы, которых у вас нет
 
-saveNNN.dat from Saved Games\Falcom\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.
-= saveNNN.dat из Saved Games\Falcom\ed8. Mira, Sepith, предметы, а также уровень, опыт, HP, EP, CP и характеристики каждого члена группы.
-
 savedata.dat or NNN_save.bin. The party, bonds, sepith and items.
 = savedata.dat или NNN_save.bin. Отряд, узы, Sepith и предметы.
 
@@ -54018,6 +53967,9 @@ Game screen: each player character's experience, vitality, attributes, abilities
 
 Close the emulator first.
 = Сначала закройте эмулятор.
+
+-1 means you don't have it. Close the emulator first.
+= -1 означает, что этого у вас нет. Сначала закройте эмулятор.
 
 1.xml from AppData\\Roaming\\10tons\\Crimsonland\\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree. Close the game first.
 = 1.xml из AppData\\Roaming\\10tons\\Crimsonland\\profiles. Убийства, выстрелы, рекорды и число игр в каждом режиме. Задания и оружие находятся в Дереве. Сначала закройте игру.
@@ -63779,9 +63731,6 @@ Growth items
 Bronze Points
 = Бронзовые очки
 
-Silver Points
-= Серебряные очки
-
 Gold Points
 = Золотые очки
 
@@ -64196,8 +64145,8 @@ Ether defense
 Game screen: gold, and the level, HP, EP and stats of all eleven party members
 = Экран игры: золото, а также уровень, HP, EP и характеристики всех одиннадцати членов отряда
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Здоровье, патроны и предел для каждого оружия, рационы, лекарства и снаряжение Снейка.
+A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. -1 means you don't have it.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Здоровье, патроны и предел для каждого оружия, рационы, лекарства и снаряжение Снейка. -1 означает, что этого у вас нет.
 
 Close the emulator first. A quantity of -1 means that Snake doesn't have the item.
 = Сначала закройте эмулятор. Количество -1 означает, что у Снейка нет этого предмета.
@@ -67285,9 +67234,6 @@ Bolt multiplier
 
 Challenge Mode available
 = Режим испытания доступен
-
-Challenge Mode
-= Режим испытания
 
 Infinite health
 = Бесконечное здоровье
@@ -71645,8 +71591,8 @@ Bolin
 Bomb Run
 = Bomb Run
 
-Boss2
-= Boss2
+Boss 2
+= Boss 2
 
 BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
 = BuildSave_0.sav из папки сохранений Belmont's Curse. Уровень, опыт и фрагменты улучшений. Сначала закройте игру.
@@ -71657,8 +71603,8 @@ C scrolls
 Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
 = Campaign.sav из %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, счёт и места в ангаре. Сначала закройте игру.
 
-CareLess
-= CareLess
+Care Less
+= Care Less
 
 Classy
 = Classy
@@ -71777,11 +71723,11 @@ Myriath
 Oni
 = Oni
 
-OrientalInsomniac
-= OrientalInsomniac
+Oriental Insomniac
+= Oriental Insomniac
 
-OrientalTechno
-= OrientalTechno
+Oriental Techno
+= Oriental Techno
 
 Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
 = Player_<Steam id>.sav из папки PlayerData мира в %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Деньги, потребности, здоровье, навыки и стопки предметов. Сначала закройте игру.
@@ -71822,8 +71768,8 @@ Saved money
 Smokin
 = Smokin
 
-SongOfTheSea
-= SongOfTheSea
+Song of the Sea
+= Song of the Sea
 
 Spins left
 = Осталось вращений
@@ -71933,17 +71879,17 @@ Game screen: your coins
 (open the file with the file browser)
 = (откройте файл через обозреватель файлов)
 
-RhythmWeightlifter
-= RhythmWeightlifter
+Rhythm Weightlifter
+= Rhythm Weightlifter
 
-OrientalDubstep
-= OrientalDubstep
+Oriental Dubstep
+= Oriental Dubstep
 
-IntimateH
-= IntimateH
+Intimate H
+= Intimate H
 
-GongXi
-= GongXi
+Gong Xi
+= Gong Xi
 
 Unreachable
 = Unreachable
@@ -71951,32 +71897,32 @@ Unreachable
 Pomeranian
 = Pomeranian
 
-SongOfTheSeaH
-= SongOfTheSeaH
+Song of the Sea H
+= Song of the Sea H
 
-BeansHopper
-= BeansHopper
+Beans Hopper
+= Beans Hopper
 
-MeetAndTweet
-= MeetAndTweet
+Meet and Tweet
+= Meet and Tweet
 
 Lounge
 = Lounge
 
-ClassyH
-= ClassyH
+Classy H
+= Classy H
 
-DistantDuet
-= DistantDuet
+Distant Duet
+= Distant Duet
 
-DistantDuetH
-= DistantDuetH
+Distant Duet H
+= Distant Duet H
 
 Lesmis
 = Lesmis
 
-BlackestLuxuryCar
-= BlackestLuxuryCar
+Blackest Luxury Car
+= Blackest Luxury Car
 
 Heldbeats
 = Heldbeats
@@ -71987,56 +71933,56 @@ Unbeatable
 Invisible
 = Invisible
 
-InvisibleH
-= InvisibleH
+Invisible H
+= Invisible H
 
 Steinway
 = Steinway
 
-KnowYou
-= KnowYou
+Know You
+= Know You
 
 Murmurs
 = Murmurs
 
-SparkLine
-= SparkLine
+Spark Line
+= Spark Line
 
-InsomniacHard
-= InsomniacHard
+Insomniac Hard
+= Insomniac Hard
 
-LuckyBreak
-= LuckyBreak
+Lucky Break
+= Lucky Break
 
 Freezeshot
 = Freezeshot
 
-VividStasis
-= VividStasis
+Vivid Stasis
+= Vivid Stasis
 
-FreezeshotH
-= FreezeshotH
+Freezeshot H
+= Freezeshot H
 
-AthleteTherapy
-= AthleteTherapy
+Athlete Therapy
+= Athlete Therapy
 
-StevensonsTango
-= StevensonsTango
+Stevenson's Tango
+= Stevenson's Tango
 
-AthleteFinale
-= AthleteFinale
+Athlete Finale
+= Athlete Finale
 
-HaileyDuet
-= HaileyDuet
+Hailey Duet
+= Hailey Duet
 
 Beatblock
 = Beatblock
 
-EdegaRave
-= EdegaRave
+Edega Rave
+= Edega Rave
 
-PaigesReckoning
-= PaigesReckoning
+Paige's Reckoning
+= Paige's Reckoning
 
 Blurred
 = Blurred
@@ -72926,7 +72872,7 @@ Minigames
 Game screen: duel locations and wins and losses
 = Экран игры: места дуэлей, победы и поражения
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations, wins and losses.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: места дуэлей, победы и поражения.
 
 Locations
@@ -72965,7 +72911,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gilda and level and stats of the equipped weapons
 = Экран игры: гильда, уровень и характеристики снаряжённого оружия
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda, and the level and stats of the equipped weapons.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: гильда, уровень и характеристики снаряжённого оружия.
 
 Chill
@@ -73010,7 +72956,7 @@ A Game Boy Advance save from an emulator or a cartridge. You can change gil and 
 Game screen: gil and HP and MP
 = Экран игры: Gil, HP и MP
 
-A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+A Game Boy Advance save from an emulator or a cartridge. You can change gil, and each character's HP and MP.
 = Сохранение Game Boy Advance из эмулятора или с картриджа. Можно изменить: Gil, HP и MP.
 
 Game screen: gold, lumber, and rucksack size
@@ -73250,52 +73196,52 @@ Final Fantasy II: Slot 3
 Final Fantasy II: Slot 3: characters
 = Final Fantasy II: Слот 3: персонажи
 
-Slot 1: Hand moves
+Slot 1: hand moves
 = Слот 1: Удары руками
 
-Slot 1: Leg moves
+Slot 1: leg moves
 = Слот 1: Удары ногами
 
-Slot 1: Throws
+Slot 1: throws
 = Слот 1: Броски
 
-Slot 1: Capsule toys
+Slot 1: capsule toys
 = Слот 1: Игрушки из капсул
 
-Slot 2: Hand moves
+Slot 2: hand moves
 = Слот 2: Удары руками
 
-Slot 2: Leg moves
+Slot 2: leg moves
 = Слот 2: Удары ногами
 
-Slot 2: Throws
+Slot 2: throws
 = Слот 2: Броски
 
-Slot 2: Capsule toys
+Slot 2: capsule toys
 = Слот 2: Игрушки из капсул
 
-Slot 3: Hand moves
+Slot 3: hand moves
 = Слот 3: Удары руками
 
-Slot 3: Leg moves
+Slot 3: leg moves
 = Слот 3: Удары ногами
 
-Slot 3: Throws
+Slot 3: throws
 = Слот 3: Броски
 
-Slot 3: Capsule toys
+Slot 3: capsule toys
 = Слот 3: Игрушки из капсул
 
-Slot 4: Hand moves
+Slot 4: hand moves
 = Слот 4: Удары руками
 
-Slot 4: Leg moves
+Slot 4: leg moves
 = Слот 4: Удары ногами
 
-Slot 4: Throws
+Slot 4: throws
 = Слот 4: Броски
 
-Slot 4: Capsule toys
+Slot 4: capsule toys
 = Слот 4: Игрушки из капсул
 
 Slot 4: characters
@@ -74541,8 +74487,8 @@ Alpha Mods
 Omega Mods
 = Омега-моды
 
-The PlayStation 2 save. A gun's amount is what it is loaded with.
-= Сохранение для PlayStation 2. Количество у оружия означает заряженные патроны.
+A save from the PlayStation 2, GameCube or Dreamcast. A gun's amount is what it is loaded with.
+= Сохранение для PlayStation 2, GameCube или Dreamcast. Количество у оружия означает заряженные патроны.
 
 Steve
 = Стив
@@ -77247,9 +77193,6 @@ Skin 4
 The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
 = Расшифрованный game0 (по файлу на сохранение). Гилы, очки кристаллов, предметы, атмалиты и материалы.
 
-Crystal Points
-= Очки кристаллов
-
 Sets every material to 99, the most the game keeps of each.
 = Ставит 99 каждого материала: больше игра не хранит.
 
@@ -78209,16 +78152,16 @@ Laponette
 Minessa
 = Minessa
 
-Slot 1: Skills
+Slot 1: skills
 = Слот 1: Навыки
 
-Slot 2: Skills
+Slot 2: skills
 = Слот 2: Навыки
 
-Slot 3: Skills
+Slot 3: skills
 = Слот 3: Навыки
 
-Slot 4: Skills
+Slot 4: skills
 = Слот 4: Навыки
 
 save.001 and up
@@ -78281,7 +78224,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
 = Экран игры: характеристики и очки каждого офицера, опыт оружия, предметы, золото, очки телохранителей
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold and bodyguard points.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: характеристики и очки каждого офицера, опыт оружия, предметы, золото, очки телохранителей.
 
 Game screen: items and stats of the officers you created
@@ -78293,7 +78236,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: every officer's stats and points, items
 = Экран игры: характеристики и очки каждого офицера, предметы
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, and items.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: характеристики и очки каждого офицера, предметы.
 
 Game screen: money, samurai points, weapon stats, and items
@@ -78329,7 +78272,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gella, every character's level, experience, HP and MP, items
 = Экран игры: гелла, уровень, опыт, HP и MP каждого персонажа, предметы
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, and items.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: гелла, уровень, опыт, HP и MP каждого персонажа, предметы.
 
 Game screen: levels and mission ratings
@@ -78350,7 +78293,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
 = Экран игры: деньги, уровень, опыт и характеристики каждого персонажа, предметы, снаряжение, магия, яйца маны, навыки, книги навыков
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills and skill books.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, уровень, опыт и характеристики каждого персонажа, предметы, снаряжение, магия, яйца маны, навыки, книги навыков.
 
 Game screen: ammo of every sub-weapon and enemies defeated
@@ -78362,7 +78305,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
 = Экран игры: гилы, очки клана, таланты клана, уровень и характеристики каждого бойца, снаряжение
 
-The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, and equipment.
 = Сохранение картриджа из эмулятора. Можно изменить: гилы, очки клана, таланты клана, уровень и характеристики каждого бойца, снаряжение.
 
 Game screen: gil, artifacts, materials, food, and designs
@@ -79588,16 +79531,16 @@ Mix Flower
 Slot 2: Bros. Items
 = Слот 2: Предметы Bros.
 
-Slot 1: Clothing
+Slot 1: clothing
 = Слот 1: Одежда
 
-Slot 1: Badges
+Slot 1: badges
 = Слот 1: Значки
 
-Slot 2: Clothing
+Slot 2: clothing
 = Слот 2: Одежда
 
-Slot 2: Badges
+Slot 2: badges
 = Слот 2: Значки
 
 Game screen: lives and E-Crystals, for each slot
@@ -79882,7 +79825,7 @@ Board records
 Game screen: money, level and experience, items
 = Экран игры: деньги, уровень и опыт, предметы
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level, experience and items.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, уровень и опыт, предметы.
 
 Game screen: options and extras
@@ -79897,7 +79840,7 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: health and armor, flashlight, ammo
 = Экран игры: здоровье и броня, фонарик, патроны
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health, armor, the flashlight and ammo.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: здоровье и броня, фонарик, патроны.
 
 Endless Demolition Shots
@@ -80673,9 +80616,6 @@ Hint
 
 Infinite mode
 = Бесконечный режим
-
-Job Points
-= Очки профессий
 
 Letters
 = Письма
@@ -83337,9 +83277,6 @@ Danielle's weapons
 Vampire Gun
 = Вампирская пушка
 
-Life Force
-= Жизненная сила
-
 Laser Trip Bombs
 = Лазерные мины
 
@@ -85161,9 +85098,6 @@ Sub Cards
 Game screen: rupees
 = Экран игры: рупии
 
-Game screen: duel points
-= Экран игры: очки дуэлей
-
 Game screen: gold, experience and stats of every saved game
 = Экран игры: золото, опыт и характеристики в каждом сохранении
 
@@ -85178,12 +85112,6 @@ Game screen: money and stars
 
 Game screen: ore and each unit's experience
 = Экран игры: руда и опыт каждого юнита
-
-Slot 2: units
-= Слот 2: юниты
-
-Slot 1: units
-= Слот 1: юниты
 
 Game screen: money and recovery items
 = Экран игры: деньги и лечебные предметы
@@ -86024,3 +85952,210 @@ Game screen: money, ore, samurai points, health and vitality, items, and every w
 
 Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
 = Экран игры: гульдены, жетоны казино, уровень, HP, MP и шесть характеристик каждого персонажа и фамильяра
+
+This save was made with Games for Windows - Live and is locked to an account, so it can only be viewed.
+= Это сохранение создано с Games for Windows - Live и привязано к учётной записи, поэтому его можно только просматривать.
+
+Muerta East
+= Muerta East
+
+Tacaño Research Facility
+= Исследовательский центр Такано
+
+Nail upgrades
+= Улучшения гвоздя
+
+Nail damage
+= Урон гвоздя
+
+Geo in the bank
+= Гео в банке
+
+God Mode level
+= Уровень режима бога
+
+Vessel fragments
+= Осколки сосуда
+
+Daily luck
+= Удача дня
+
+Favorite thing
+= Любимая вещь
+
+Item slots
+= Ячейки предметов
+
+Status effect damage
+= Урон от эффектов состояния
+
+Mining speed
+= Скорость добычи
+
+Move speed
+= Скорость передвижения
+
+Max HP (extra)
+= Макс. HP (дополнительно)
+
+Gold paid to Renon
+= Золото, уплаченное Ренону
+
+Star Coins found
+= Найдено звёздных монет
+
+Star Coins spent
+= Потрачено звёздных монет
+
+Extra level
+= Дополнительный уровень
+
+Secret level
+= Секретный уровень
+
+Max spirit
+= Макс. дух
+
+Highest TP
+= Наибольшие TP
+
+Thief level
+= Уровень вора
+
+Great power score
+= Счёт великой державы
+
+Max manpower
+= Макс. рекруты
+
+Max sailors
+= Макс. моряки
+
+League Points
+= Очки Лиги
+
+Sword Level
+= Уровень меча
+
+Shield Level
+= Уровень щита
+
+Bracelet Level
+= Уровень браслета
+
+All modes completed
+= Все режимы пройдены
+
+Magician Mode unlocked
+= Режим мага открыт
+
+Fighter Mode unlocked
+= Режим бойца открыт
+
+Shooter Mode unlocked
+= Режим стрелка открыт
+
+Thief Mode unlocked
+= Режим вора открыт
+
+Health kits
+= Аптечки
+
+Talk to animals
+= Говорить с животными
+
+Talk to humans
+= Говорить с людьми
+
+Hunger (3 is fed, 0 is starving)
+= Голод (3: сыт, 0: умирает от голода)
+
+Knocked out (time)
+= Без сознания (время)
+
+Life, in eighths
+= Жизнь, в восьмых долях
+
+Highest life, in eighths
+= Наибольшая жизнь, в восьмых долях
+
+Magic, in eighths
+= Магия, в восьмых долях
+
+Highest magic, in eighths
+= Наибольшая магия, в восьмых долях
+
+Chest slot
+= Ячейка для торса
+
+Legs slot
+= Ячейка для ног
+
+Head slot
+= Ячейка для головы
+
+Back slot
+= Ячейка для спины
+
+Chest cosmetic slot
+= Декоративная ячейка для торса
+
+Legs cosmetic slot
+= Декоративная ячейка для ног
+
+Head cosmetic slot
+= Декоративная ячейка для головы
+
+Back cosmetic slot
+= Декоративная ячейка для спины
+
+Inspection tool
+= Инструмент осмотра
+
+Paint tool
+= Инструмент покраски
+
+Wire tool
+= Инструмент проводки
+
+Beam axe
+= Манипулятор материи
+
+Shield health {0}
+= Прочность щита {0}
+
+Quiver size {0}
+= Размер колчана {0}
+
+Kunai level {0}
+= Уровень куная {0}
+
+Slot 1: movies
+= Слот 1: Ролики
+
+Slot 1: minigames
+= Слот 1: Мини-игры
+
+Slot 2: movies
+= Слот 2: Ролики
+
+Slot 2: minigames
+= Слот 2: Мини-игры
+
+Slot 3: movies
+= Слот 3: Ролики
+
+Slot 3: minigames
+= Слот 3: Мини-игры
+
+Slot 4: movies
+= Слот 4: Ролики
+
+Slot 4: minigames
+= Слот 4: Мини-игры
+
+Slot 5: movies
+= Слот 5: Ролики
+
+Slot 5: minigames
+= Слот 5: Мини-игры

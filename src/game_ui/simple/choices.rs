@@ -256,6 +256,10 @@ pub fn lookup_name(root: &serde_json::Value, spec: &str, table: &str, id: &str) 
     if spec == "Ready or Not" {
         return ready_or_not_mission(id);
     }
+    // Poker hands are kept without their spaces: "FullHouse", "ThreeofaKind".
+    if spec == "Balatro profile" {
+        return Some(if table == "/hand_usage" { super::in_words(&id.replace("ofa", " of a ")) } else { crate::game_ui::dashboards::balatro_name(id) });
+    }
     let (_, _, lists) = NAME_LOOKUPS.iter().find(|(s, t, _)| *s == spec && *t == table)?;
     for (list, id_ptr, name_ptr) in *lists {
         let list = super::resolve(root, list);

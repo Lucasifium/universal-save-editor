@@ -6,7 +6,7 @@ markers = []
 subtitle = '''Close the emulator first.'''
 
 [[sections]]
-title = "Slot 1: General"
+title = "Slot 1: general"
 rows = [
     ["Current level", "/Slot 1/General/Current level"],
     ["Furthest level", "/Slot 1/General/Furthest level"],
@@ -62,7 +62,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 2: General"
+title = "Slot 2: general"
 rows = [
     ["Current level", "/Slot 2/General/Current level"],
     ["Furthest level", "/Slot 2/General/Furthest level"],
@@ -118,7 +118,7 @@ rows = [
 ]
 
 [[sections]]
-title = "Slot 3: General"
+title = "Slot 3: general"
 rows = [
     ["Current level", "/Slot 3/General/Current level"],
     ["Furthest level", "/Slot 3/General/Furthest level"],
