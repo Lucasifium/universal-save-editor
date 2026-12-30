@@ -1,0 +1,34 @@
+name = "Tactics Ogre: The Knight of Lodis (GBA, emulator saves)"
+tab = "Units"
+accent = [120, 60, 60]
+kind = "Tactics Ogre: The Knight of Lodis save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Goth"
+rows = [
+    ["Slot 1", "/Slot 1/Goth"],
+    ["Slot 2", "/Slot 2/Goth"],
+    ["Slot 3", "/Slot 3/Goth"],
+    ["Battle save", "/Battle save/Goth"],
+]
+
+[[tables]]
+title = "Slot 1: units"
+path = "/Slot 1/Units"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Slot 2: units"
+path = "/Slot 2/Units"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Slot 3: units"
+path = "/Slot 3/Units"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+

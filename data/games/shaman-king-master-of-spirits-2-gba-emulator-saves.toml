@@ -1,0 +1,28 @@
+name = "Shaman King: Master of Spirits 2 (GBA, emulator saves)"
+tab = "Character"
+accent = [60, 110, 130]
+kind = "Shaman King: Master of Spirits 2 save"
+markers = ["/Money", "/Petals"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Money", "/Money"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["SP", "/SP"],
+    ["Max SP", "/Max SP"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Leaves", "/Leaves"],
+    ["Petals", "/Petals"],
+    ["Dolls", "/Dolls"],
+    ["Devil Horns", "/Devil Horns"],
+]
+

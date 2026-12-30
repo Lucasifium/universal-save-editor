@@ -117,6 +117,8 @@ Bound by Flame
 Bounty of One
 Brain Lord (SNES, emulator saves)
 Bravely Default II
+Breath of Fire (GBA, emulator saves)
+Breath of Fire II (GBA, emulator saves)
 Breath of Fire III (PlayStation)
 Breath of Fire IV
 Bright Memory: Infinite
@@ -291,6 +293,7 @@ Dynasty Warriors 3: Xtreme Legends (PlayStation 2)
 Dynasty Warriors 4 (PlayStation 2)
 Dynasty Warriors 4 Hyper
 Dynasty Warriors 4: Xtreme Legends (PlayStation 2)
+Dynasty Warriors 5 (PlayStation 2)
 Dynasty Warriors 5: Empires (PlayStation 2)
 Dynasty Warriors 5: Xtreme Legends (PlayStation 2)
 Earthlock
@@ -359,8 +362,10 @@ Final Fantasy Tactics (PlayStation)
 Final Fantasy Tactics A2: Grimoire of the Rift (DS, emulator saves)
 Final Fantasy Tactics Advance (GBA, emulator saves)
 Final Fantasy V (PlayStation)
+Final Fantasy V Advance (GBA, emulator saves)
 Final Fantasy VI (PlayStation)
 Final Fantasy VI (SNES, emulator saves)
+Final Fantasy VI Advance (GBA, emulator saves)
 Final Fantasy VII (2013 Steam)
 Final Fantasy VII (PlayStation)
 Final Fantasy VII Rebirth
@@ -462,6 +467,7 @@ Harry Potter and the Philosopher's Stone
 Harry Potter and the Prisoner of Azkaban
 Harvest Moon: Back to Nature (PlayStation)
 Harvest Moon: Friends of Mineral Town (GBA, emulator saves)
+Harvest Moon: More Friends of Mineral Town (GBA, emulator saves)
 Haven Park
 Headlander
 Heavy Metal: F.A.K.K. 2
@@ -625,12 +631,15 @@ Magicraft
 Maneater
 Manhunt (2003)
 Mario & Luigi: Dream Team (3DS, decrypted saves)
+Mario & Luigi: Superstar Saga (GBA, emulator saves)
 Mario & Luigi: Superstar Saga + Bowser's Minions (3DS, decrypted saves)
+Mario Golf: Advance Tour (GBA, emulator saves)
 Mario Kart DS (DS, emulator saves)
 Mario Party (N64, emulator saves)
 Mario Party 2 (N64, emulator saves)
 Mario Party 4 (GameCube)
 Mario Party 5 (GameCube)
+Mario Tennis: Power Tour (GBA, emulator saves)
 Mario vs. Donkey Kong 2: March of the Minis (DS, emulator saves)
 Mars: War Logs
 Marvel's Midnight Suns
@@ -759,6 +768,8 @@ Omikron: The Nomad Soul
 Omega Quintet
 OMORI
 Onimusha 2: Samurai's Destiny (PlayStation 2)
+Onimusha 3: Demon Siege (PlayStation 2)
+Onimusha Blade Warriors (PlayStation 2)
 Onimusha: Dawn of Dreams (PlayStation 2)
 Onimusha: Way of the Sword
 ONINAKI
@@ -909,6 +920,8 @@ Shadowgrounds: Survivor
 Shadowrun Returns
 Shadowrun: Dragonfall - Director's Cut
 Shadowrun: Hong Kong
+Shaman King: Master of Spirits (GBA, emulator saves)
+Shaman King: Master of Spirits 2 (GBA, emulator saves)
 Shenmue (Dreamcast)
 Shenmue I
 Shenmue II
@@ -970,7 +983,11 @@ SpongeBob SquarePants: The Cosmic Shake
 Spore
 Spyro 2: Ripto's Rage! (PlayStation)
 Spyro Reignited Trilogy
+Spyro: Enter the Dragonfly (PlayStation 2)
 Spyro: Year of the Dragon (PlayStation)
+SSX (PlayStation 2)
+SSX 3 (PlayStation 2 and GameCube)
+SSX Tricky (PlayStation 2 and GameCube)
 Stacklands
 Star Fox Command (DS, emulator saves)
 Star Ocean (SNES, emulator saves)
@@ -1009,6 +1026,8 @@ Suikoden III (PlayStation 2)
 Suikoden IV (PlayStation 2)
 Suikoden Tactics (PlayStation 2)
 Suikoden V (PlayStation 2)
+Summon Night: Swordcraft Story (GBA, emulator saves)
+Summon Night: Swordcraft Story 2 (GBA, emulator saves)
 Sundered: Eldritch Edition
 Sunless Sea
 Super Lucky's Tale
@@ -1033,6 +1052,7 @@ SurrounDead
 Swashbucklers: Blue vs. Grey
 System Shock (1994)
 Tactics Ogre (PlayStation)
+Tactics Ogre: The Knight of Lodis (GBA, emulator saves)
 Tails of Iron
 Tales of Destiny (PlayStation)
 Tales of Legendia (PlayStation 2)
@@ -1219,6 +1239,7 @@ West of Loathing
 while True: learn()
 Wild Arms (PlayStation)
 Wild Arms 2 (PlayStation)
+Wild Arms 3 (PlayStation 2)
 Wild Arms 4 (PlayStation 2)
 Wild Arms Alter Code: F (PlayStation 2)
 Wildcat Gun Machine
@@ -1239,6 +1260,7 @@ X Rebirth
 X-Blades
 X-COM: Terror from the Deep (original saves)
 X-COM: UFO Defense (original saves)
+X-Men Legends (PlayStation 2)
 X-Morph: Defense
 X2: The Threat
 X3: Albion Prelude
@@ -1274,7 +1296,10 @@ Youtubers Life
 Ys VIII: Lacrimosa of DANA
 Ys: The Oath in Felghana
 Yu-Gi-Oh! Forbidden Memories (PlayStation)
+Yu-Gi-Oh! Reshef of Destruction (GBA, emulator saves)
 Yu-Gi-Oh! The Duelists of the Roses (PlayStation 2)
+Yu-Gi-Oh! The Sacred Cards (GBA, emulator saves)
+Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel (GBA, emulator saves)
 Zeus: Master of Olympus
 Yuppie Psycho
 Zoids Legacy (GBA, emulator saves)
@@ -1576,3 +1601,4 @@ Samurai Western (PlayStation 2)
 Collapse
 Collapse: The Rage
 El Matador
+Zone of the Enders: The Fist of Mars (GBA, emulator saves)

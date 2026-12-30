@@ -1,0 +1,18 @@
+name = "X-Men Legends (PlayStation 2)"
+tab = "Heroes"
+accent = [60, 80, 160]
+kind = "X-Men Legends save"
+markers = ["/General/Danger Room credits", "/Heroes/Beast/Strike"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Danger Room credits", "/General/Danger Room credits"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+name = []
+cols = [["Level", "/Level"], ["Strike", "/Strike"], ["Agility", "/Agility"], ["Body", "/Body"], ["Focus", "/Focus"], ["Skill points", "/Skill points"], ["Stat points", "/Stat points"]]

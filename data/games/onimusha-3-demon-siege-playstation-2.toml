@@ -1,0 +1,81 @@
+name = "Onimusha 3: Demon Siege (PlayStation 2)"
+tab = "Items"
+accent = [120, 40, 60]
+kind = "Onimusha 3 save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "Souls"
+rows = [
+    ["Slot 1", "/Slot 1/Souls"],
+    ["Slot 2", "/Slot 2/Souls"],
+    ["Slot 3", "/Slot 3/Souls"],
+    ["Slot 4", "/Slot 4/Souls"],
+    ["Slot 5", "/Slot 5/Souls"],
+    ["Slot 6", "/Slot 6/Souls"],
+    ["Slot 7", "/Slot 7/Souls"],
+    ["Slot 8", "/Slot 8/Souls"],
+    ["Slot 9", "/Slot 9/Souls"],
+    ["Slot 10", "/Slot 10/Souls"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: items"
+path = "/Slot 4/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 5: items"
+path = "/Slot 5/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 6: items"
+path = "/Slot 6/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 7: items"
+path = "/Slot 7/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 8: items"
+path = "/Slot 8/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 9: items"
+path = "/Slot 9/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 10: items"
+path = "/Slot 10/Items"
+name = []
+cols = [["Quantity", ""]]

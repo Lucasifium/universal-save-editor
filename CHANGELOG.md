@@ -2,6 +2,33 @@
 
 ## Unreleased
 
+- New game: Mario Tennis: Power Tour for the Game Boy Advance (the experience of both characters, with their names and levels).
+- New game: Mario Golf: Advance Tour for the Game Boy Advance (the experience of both characters, with their names and levels).
+- New game: Mario & Luigi: Superstar Saga for the Game Boy Advance (coins, and the HP, BP and stats of both brothers in each save slot).
+- New game: X-Men Legends for the PlayStation 2 (the stats and points of every hero, Danger Room credits).
+- New game: Spyro: Enter the Dragonfly for the PlayStation 2 (lives, and the gems and dragonflies of every level).
+- Need for Speed: Underground 2 saves from the PlayStation 2 now open too (career money).
+- New game: Dynasty Warriors 5 for the PlayStation 2 (every officer's stats and points, items).
+- New game: SSX 3 for the PlayStation 2 and the GameCube (the money of every rider).
+- New game: SSX Tricky for the PlayStation 2 and the GameCube (characters, and the tricks, boards and outfits of every rider).
+- New game: SSX for the PlayStation 2 (characters, and the boards and outfits of every rider).
+- New game: Onimusha Blade Warriors for the PlayStation 2 (the level, strength and soul points of every character, weapons and items).
+- New game: Onimusha 3: Demon Siege for the PlayStation 2 (souls, and Samanosuke's items and arrows in each slot).
+- New game: Wild Arms 3 for the PlayStation 2 (money, and the HP and experience of every character).
+- New game: Summon Night: Swordcraft Story 2 for the Game Boy Advance (money, HP and fishing points).
+- New game: Summon Night: Swordcraft Story for the Game Boy Advance (money, experience and items).
+- New game: Shaman King: Master of Spirits 2 for the Game Boy Advance (money, HP, SP, attack, defense and four items).
+- New game: Shaman King: Master of Spirits for the Game Boy Advance (yen, HP, MP, attack, defense and three items).
+- New game: Harvest Moon: More Friends of Mineral Town for the Game Boy Advance (gold).
+- New game: Tactics Ogre: The Knight of Lodis for the Game Boy Advance (money, unit levels, HP and MP).
+- New game: Zone of the Enders: The Fist of Mars for the Game Boy Advance (money).
+- New game: Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel for the Game Boy Advance (duel points).
+- New game: Yu-Gi-Oh! Reshef of Destruction for the Game Boy Advance (money).
+- New game: Yu-Gi-Oh! The Sacred Cards for the Game Boy Advance (money).
+- New game: Final Fantasy VI Advance for the Game Boy Advance (gil, level, experience, HP and MP).
+- New game: Final Fantasy V Advance for the Game Boy Advance (gil, level, experience, HP, MP and items).
+- New game: Breath of Fire II for the Game Boy Advance (money, experience, HP, AP and stats).
+- New game: Breath of Fire for the Game Boy Advance (gold, level, HP and AP).
 - New game: Brain Lord for the Super Nintendo (gold).
 - New game: Zoids Legacy for the Game Boy Advance (money).
 - New game: The World Ends with You for the Nintendo DS (yen, drop rate and each character's bonuses).

@@ -83450,3 +83450,108 @@ Game screen: yen, drop rate and each character's bonuses
 
 Game screen: gold in both save slots
 = ゲーム画面：両方のセーブスロットの所持金
+
+Duelist level
+= デュエリストレベル
+
+Deck capacity
+= デッキキャパシティ
+
+Game screen: duel points
+= ゲーム画面：デュエルポイント
+
+Game screen: gil and every character's level, experience, HP and MP
+= ゲーム画面：ギル、全キャラクターのレベル、経験値、HP、MP
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= ゲーム画面：ギル、パーティーのレベル、経験値、HP、MP、所持アイテム
+
+Battle save
+= 戦闘中のセーブ
+
+Slot 1: units
+= スロット 1: ユニット
+
+Slot 2: units
+= スロット 2: ユニット
+
+Slot 3: units
+= スロット 3: ユニット
+
+Game screen: money and units
+= ゲーム画面：お金とユニット
+
+Leaves
+= 葉っぱ
+
+Petals
+= 花びら
+
+Dolls
+= 人形
+
+Devil Horns
+= 悪魔の角
+
+Game screen: money, HP, MP, attack, defense and items
+= ゲーム画面：お金、HP、MP、攻撃力、防御力、アイテム
+
+Game screen: money, HP, SP, attack, defense and items
+= ゲーム画面：お金、HP、SP、攻撃力、防御力、アイテム
+
+Guardian beast experience
+= 護衛獣の経験値
+
+Game screen: money, HP and fishing points
+= ゲーム画面：お金、HP、釣りポイント
+
+Game screen: money, and the HP and experience of every character
+= ゲーム画面：所持金、各キャラクターのHPと経験値
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= ゲーム画面：各スロットの魂、左馬介のアイテムと矢
+
+Soul points
+= 魂ポイント
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= ゲーム画面：各キャラクターのレベル・強さ・魂ポイント、武器、アイテム
+
+All characters
+= 全キャラクター
+
+All boards
+= 全ボード
+
+All outfits
+= 全コスチューム
+
+All tricks
+= 全トリック
+
+Game screen: the money of every rider
+= ゲーム画面：各ライダーの所持金
+
+Game screen: characters, and the boards and outfits of every rider
+= ゲーム画面：キャラクター、各ライダーのボードとコスチューム
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= ゲーム画面：キャラクター、各ライダーのトリック・ボード・コスチューム
+
+Gems collected
+= 集めた宝石
+
+Game screen: lives, and the gems and dragonflies of every level
+= ゲーム画面：残り数、各ステージの宝石とトンボ
+
+Danger Room credits
+= デンジャールームのクレジット
+
+Game screen: the stats and points of every hero, Danger Room credits
+= ゲーム画面：各ヒーローの能力値とポイント、デンジャールームのクレジット
+
+Game screen: the experience of both characters, with their names and levels
+= ゲーム画面：2人のキャラクターの経験値（名前とレベルも表示）
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= ゲーム画面：コイン、各セーブスロットの兄弟2人のHP・BP・ステータス

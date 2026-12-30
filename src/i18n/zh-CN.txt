@@ -83445,3 +83445,108 @@ Game screen: yen, drop rate and each character's bonuses
 
 Game screen: gold in both save slots
 = 游戏界面：两个存档位的金币
+
+Duelist level
+= 决斗者等级
+
+Deck capacity
+= 卡组容量
+
+Game screen: duel points
+= 游戏界面：决斗点数
+
+Game screen: gil and every character's level, experience, HP and MP
+= 游戏界面：金币，以及每个角色的等级、经验、HP 和 MP
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= 游戏界面：金币，队伍的等级、经验、HP 和 MP，以及背包中的物品
+
+Battle save
+= 战斗中的存档
+
+Slot 1: units
+= 存档位 1: 单位
+
+Slot 2: units
+= 存档位 2: 单位
+
+Slot 3: units
+= 存档位 3: 单位
+
+Game screen: money and units
+= 游戏界面：金钱和单位
+
+Leaves
+= 树叶
+
+Petals
+= 花瓣
+
+Dolls
+= 人偶
+
+Devil Horns
+= 恶魔之角
+
+Game screen: money, HP, MP, attack, defense and items
+= 游戏界面：金钱、HP、MP、攻击、防御和物品
+
+Game screen: money, HP, SP, attack, defense and items
+= 游戏界面：金钱、HP、SP、攻击、防御和物品
+
+Guardian beast experience
+= 护卫兽经验值
+
+Game screen: money, HP and fishing points
+= 游戏界面：金钱、HP和钓鱼点数
+
+Game screen: money, and the HP and experience of every character
+= 游戏界面：金钱，以及每个角色的生命值和经验
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= 游戏界面：每个存档位的魂，以及左马介的道具和箭矢
+
+Soul points
+= 魂点数
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= 游戏界面：每个角色的等级、能力和魂点数，以及武器和道具
+
+All characters
+= 全部角色
+
+All boards
+= 全部滑板
+
+All outfits
+= 全部服装
+
+All tricks
+= 全部技巧
+
+Game screen: the money of every rider
+= 游戏界面：每个滑手的金钱
+
+Game screen: characters, and the boards and outfits of every rider
+= 游戏界面：角色，以及每个滑手的滑板和服装
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= 游戏界面：角色，以及每个滑手的技巧、滑板和服装
+
+Gems collected
+= 收集的宝石
+
+Game screen: lives, and the gems and dragonflies of every level
+= 游戏界面：生命，以及每个关卡的宝石和蜻蜓
+
+Danger Room credits
+= 危险室点数
+
+Game screen: the stats and points of every hero, Danger Room credits
+= 游戏界面：每位英雄的属性和点数，危险室点数
+
+Game screen: the experience of both characters, with their names and levels
+= 游戏界面：两名角色的经验值，并显示名字和等级
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= 游戏界面：金币，以及每个存档位中两兄弟的HP、BP和能力值

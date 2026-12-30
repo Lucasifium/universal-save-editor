@@ -1,0 +1,13 @@
+!kind|Wild Arms 3 save
+!size|5ba0
+!crc16|2|5ba0|0
+!not|16b0|u32
+!le|16b0|u32|9999|b0|4
+!le|16ec|u16|100|b0|4
+General>Gella|1bac|u32|0..9999999
+%Characters|16a4|b0|Virginia=0|Jet=1|Clive=2|Gallows=3
+Level|48|u16|-
+Experience|0|u32|0..9999999
+HP|4|u32|0..9999
+Max HP|c|u32|1..9999
+%

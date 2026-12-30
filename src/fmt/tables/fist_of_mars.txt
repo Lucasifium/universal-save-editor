@@ -1,0 +1,7 @@
+!kind|Zone of the Enders: The Fist of Mars save
+!size|10000
+!slots|1000|6
+!text|0|Z.O.E Save File
+!sum|u16|u16|0|d70|d70|feb9
+!negsum|u16|u16|0|d70|d72|feba
+Money|10|u32|0..9870699
