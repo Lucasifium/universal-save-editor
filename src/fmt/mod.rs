@@ -2352,6 +2352,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if advancewars::looks2(d) {
+        if let Ok(t) = advancewars::parse2(d) {
+            return Some(t);
+        }
+    }
     if civ1::looks(d) {
         if let Ok(t) = civ1::parse(d) {
             return Some(t);

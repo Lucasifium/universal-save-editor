@@ -2272,7 +2272,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (78)</summary>
+<summary><strong>PlayStation</strong> (79)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2322,6 +2322,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Metal Gear Solid (PlayStation) | *Snake*: health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. |
 | Monster Rancher 2 | *Ranch*: money, items, and the stats and fame of the monsters on your ranch and in the freezer. |
 | Parasite Eve (PlayStation) | *Aya*: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage. |
+| Parasite Eve II | *Aya*: Aya's EXP and BP, the level of each parasite energy, and the ammo and items she carries. |
 | Persona 2: Eternal Punishment (PlayStation) | *Persona*: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item. |
 | Rayman (PlayStation) | *Rayman*: continues, lives, health, the powers, and every level's unlock and Electoon cages. The level totals and completion rate follow your edits. |
 | Resident Evil (PlayStation) | *Survivor*: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity. Director's Cut works too. |
@@ -2632,7 +2633,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (28)</summary>
+<summary><strong>SNES</strong> (30)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2645,6 +2646,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Donkey Kong Country 3 | DK Coins, Bear Coins and Bonus Coins, for all three slots and both players of a contest. |
 | Dragon View | *Items*: Jade, fruit, scales and the items you have found. |
 | EarthBound | *Party*: money, the bank and every character's level, HP, PP and stats. |
+| FEDA: The Emblem of Justice | *Characters*: the experience of each character, with their level, HP and MP. |
+| Final Fantasy IV | *Party*: gil, and the experience, HP, MP and stats of each party member, in each save slot. |
 | Final Fantasy VI (SNES, emulator `.srm` saves) | *Slots*: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities. |
 | Illusion of Gaia | *Will*: HP, strength, defense, dark gems and red jewels in each save slot. |
 | Lagoon | *Hero*: gold, level, experience, HP, MP, strength and defense. |
@@ -2965,11 +2968,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (45)</summary>
+<summary><strong>GBA</strong> (47)</summary>
 
 | Game | Screen |
 |---|---|
 | Advance Wars | *Save* (an emulator's `.sav` file): coins, points, unlocked COs and maps, the Advance Campaign, campaign ranks for each CO and War Room records of the newest save. |
+| Advance Wars 2: Black Hole Rising | *Save*: coins and points. |
 | Castlevania: Aria of Sorrow | *Slots* (GBA emulator `.sav` saves): level, experience, gold, HP, MP, the four stats and what is equipped. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Circle of the Moon | *Slots* (GBA emulator `.sav` saves): mode, level, experience, HP, MP, hearts and what is equipped. All twenty DSS cards, the magic items, warp rooms, the *Inventory* by name and the unlocked modes. |
 | Castlevania: Harmony of Dissonance | *Slots* (GBA emulator `.sav` saves): difficulty, level, experience, gold, HP, MP, hearts, stats and what is equipped. Spell books, relics, whip upgrades, collectibles and the *Inventory* by name. |
@@ -3002,6 +3006,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Metroid: Zero Mission | *Samus* and *Abilities* (`.sav`): energy, missiles, Super Missiles and Power Bombs with their maximums, beams, suits and abilities of every slot. |
 | Monster Rancher Advance | *Ranch*: gold, your monster's stats and wins, and every item. |
 | Monster Rancher Advance 2 | *Ranch*: gold and your monster's stats and fame. |
+| Mother 3 | *Party*: DP, and the stats and goods of each party member, in each save slot. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Pokémon Pinball: Ruby & Sapphire | *Pokédex*: the Pokédex and the high scores of both tables. |
 | Rhythm Tengoku | *Games*: medals and high scores of every game, perfects, reading material and drum kits. |

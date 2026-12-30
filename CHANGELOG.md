@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- New game: Advance Wars 2: Black Hole Rising for the Game Boy Advance (coins and points).
+- New game: Mother 3 for the Game Boy Advance (DP, stats and goods).
+- New game: FEDA: The Emblem of Justice for the Super Nintendo (each character's experience).
+- New game: Final Fantasy IV for the Super Nintendo (gil, experience, HP, MP and stats).
+- New game: Parasite Eve II for the PlayStation (EXP, BP, parasite energies and ammo).
 - New game: Spyro: Year of the Dragon for the PlayStation (gems, dragon eggs and open levels).
 - New game: Spyro 2: Ripto's Rage! for the PlayStation (gems, orbs, open levels and moves).
 - New game: Monster Rancher 2 for the PlayStation (money, items and your monsters' stats).

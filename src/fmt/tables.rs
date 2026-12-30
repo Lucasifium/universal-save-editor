@@ -34,6 +34,7 @@
 //! - `!placesum|u16|u8|0|2540|2540`: the sum of all numbers, each times its place (the first counts 0 times).
 //! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16. Its own place counts as zero.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
+//!   `!ipraw|a|1000|8|494b` starts from 0x494b and leaves the bits of the result as they are.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
 //! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
 //!   0x1017 and with its own two bytes counted as zero.
@@ -48,6 +49,10 @@
 //!   Its own four bytes count as zero.
 //! - `!xorshift|10|a4c|a4c`: every byte, moved up by its place from 0 to 23 bits (then from 0 again),
 //!   combined (XOR) into a u32.
+//! - `!carrysum|0|7fa|7fc`: a u16 for which the two bytes from each place on are added as one number,
+//!   and what goes over 65,535 counts as 1 in the next step.
+//! - `!twinsum|4|944|0`: the sum of the bytes as numbers from -128 to 127, a u16, and behind it
+//!   the same with every bit turned over. Its own four bytes count as -2, as they add up to that.
 //! - `!mc02|20b4|67c9|20a4`: the sum in EA's MC02 files, a u32.
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
 //!   where it was right.
@@ -73,6 +78,7 @@
 use std::borrow::Cow;
 use std::collections::HashMap;
 
+use super::bytes::le16_or_0;
 use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum, Kind};
 use super::layouts::{hex, value, Lists};
@@ -139,8 +145,10 @@ const TEXTS: &[&str] = &[
     include_str!("tables/earthbound_beginnings.txt"),
     include_str!("tables/extermination.txt"),
     include_str!("tables/fatal_frame_2.txt"),
+    include_str!("tables/feda.txt"),
     include_str!("tables/fifa_street.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
+    include_str!("tables/final_fantasy_4.txt"),
     include_str!("tables/final_fantasy_4_advance.txt"),
     include_str!("tables/final_fantasy_explorers.txt"),
     include_str!("tables/forbidden_memories.txt"),
@@ -226,6 +234,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/monster_rancher_4.txt"),
     include_str!("tables/monster_rancher_advance.txt"),
     include_str!("tables/monster_rancher_advance_2.txt"),
+    include_str!("tables/mother_3.txt"),
     include_str!("tables/motogp_3.txt"),
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
     include_str!("tables/naruto_path_of_the_ninja.txt"),
@@ -235,6 +244,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/onimusha_warlords.txt"),
     include_str!("tables/pac_man_world_2.txt"),
+    include_str!("tables/parasite_eve_2.txt"),
     include_str!("tables/partners_in_time.txt"),
     include_str!("tables/picross_3d_round_2.txt"),
     include_str!("tables/pn03.txt"),
@@ -385,8 +395,8 @@ enum How {
     Places { unit: usize },
     Xor { unit: usize, plus: u32 },
     Crc16Arc { start: u16 },
-    /// The u16s added up with every carry added back in, and each bit turned over.
-    Ip,
+    /// The u16s and `start` added up with every carry added back in, and each bit turned over or not.
+    Ip { start: u16, turned: bool },
     Crc32 { with: u32, high_first: bool },
     Sha1,
     Crc16,
@@ -406,6 +416,8 @@ enum How {
     /// Combined with each byte before that byte's place is added.
     XorPlace,
     XorShift,
+    Twin,
+    Carry,
 }
 
 /// Further copies of a part of the save, each `on` bytes after the one before it.
@@ -496,6 +508,14 @@ impl Sum {
                 part.zip(0..).fold(0, |sum: u32, (x, place)| (sum ^ x).wrapping_add(place))
             }
             How::XorShift => part.iter().zip((0..24).cycle()).fold(0, |sum, (x, by)| sum ^ (u32::from(*x) << by)),
+            How::Carry => (self.from..self.to).fold(0, |sum: u32, i| (sum & 0xFFFF) + (sum >> 16) + u32::from(le16_or_0(d, i))),
+            How::Twin => {
+                let own = self.at..self.at + self.size;
+                let inside = if own.start >= self.from && own.end <= self.to { -2i16 } else { 0 };
+                let part = part.iter().zip(self.from..).filter(|(_, i)| !own.contains(i));
+                let sum = part.fold(inside, |sum, (b, _)| sum.wrapping_add((*b as i8).into())) as u16;
+                u32::from(sum) | u32::from(!sum) << 16
+            }
             How::Crc16Back => {
                 let start = (part.len() as u16 - 1) & 0xFF;
                 let back: Vec<u8> = part.iter().rev().copied().collect();
@@ -526,10 +546,11 @@ impl Sum {
                 let part: Vec<u8> = part.iter().zip(self.from..).map(|(b, i)| if own.contains(&i) { 0 } else { *b }).collect();
                 u32::from(crc16_arc(start, &part))
             }
-            How::Ip => {
-                let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
+            How::Ip { start, turned } => {
+                let sum = u64::from(start) + (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 // Adding the carries back is the rest of a division by 65,535, with 0 only for no bytes set.
-                !(if sum == 0 { 0 } else { (sum - 1) % 0xFFFF + 1 } as u32)
+                let sum = if sum == 0 { 0 } else { (sum - 1) % 0xFFFF + 1 } as u32;
+                if turned { !sum } else { sum }
             }
             How::Xor { unit, plus } => {
                 let own = self.at..self.at + self.size;
@@ -628,12 +649,15 @@ impl Table {
                         "crc32z" => Sum { optional, how: How::Crc32Zero, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "placesum" => Sum { optional, how: How::Places { unit: size(2)? }, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? },
                         "crc16arc" => Sum { optional, how: How::Crc16Arc { start: h(4).unwrap_or(0) as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
-                        "ip" => Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "ip" => Sum { optional, how: How::Ip { start: 0, turned: true }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "ipraw" => Sum { optional, how: How::Ip { start: h(4)? as u16, turned: false }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ccitt" => Sum { optional, how: How::Ccitt { start: h(4).unwrap_or(0xffff) as u16 }, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
                         "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "turnxor" => Sum { optional, how: How::TurnXor { start: h(4)? as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "carrysum" => Sum { optional, how: How::Carry, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "twinsum" => Sum { optional, how: How::Twin, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "xorshift" => Sum { optional, how: How::XorShift, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "xorplace" => Sum { optional, how: How::XorPlace, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16b" => Sum { optional, how: How::Crc16Back, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },

@@ -1,0 +1,33 @@
+name = "Parasite Eve II (PlayStation)"
+tab = "Aya"
+accent = [60, 110, 170]
+kind = "Parasite Eve II save"
+markers = ["/Slot 1/Aya"]
+subtitle = "A PlayStation save, on a memory card or as a single file."
+
+[[sections]]
+title = "Aya"
+rows = [
+    ["EXP", "/Slot 1/Aya/EXP"],
+    ["BP", "/Slot 1/Aya/BP"],
+    ["Max HP", "/Slot 1/Aya/Max HP"],
+    ["Max MP", "/Slot 1/Aya/Max MP"],
+]
+
+[[tables]]
+title = "Parasite energies"
+path = "/Slot 1/Parasite energies"
+name = []
+cols = [["Level", ""]]
+
+[[tables]]
+title = "Ammo"
+path = "/Slot 1/Ammo"
+name = []
+cols = [["Count", ""]]
+
+[[tables]]
+title = "Items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Count", ""]]

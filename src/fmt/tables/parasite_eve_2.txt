@@ -1,0 +1,31 @@
+!kind|Parasite Eve II save
+!size|2000
+!slots|1400|1|200,100
+!twinsum|4|3c|1c
+!twinsum|4|944|0
+!twinsum|1304|1340|1300
+!twinsum|1344|1380|1340
+!copy|944|944
+!whole
+!text|0|SC
+!is|4|826f82648251
+@ammo|160=9mm P.B.|161=9mm Hydra|162=9mm Spartan|166=.44 Magnum|167=.44 Maeda SP|168=.44 Poison|169=Grenade|170=Grenade Round|171=Riot|172=Buckshot|173=Firefly|174=R. Slug|175=5.56 Rifle
+@item|1=Recovery 1|2=Recovery 2|3=Recovery 3|4=Stim|5=Cola|6=MP Boost 1|8=Penicillin|9=SMG Clip Holder|10=Rifle Clip Holder|11=Cylinder|12=Magazine|13=Pouch|14=MD Player|54=Skull Crystal|55=Woven Ring|56=Holy Water|57=Ofuda|58=Flare|59=Pepper Spray|60=Protein Capsule|61=Vinyl Pack|63=Goggles|64=GPS|65=Combat Light|66=Stun Gun|67=Pyke|68=Laser Attachment|69=M203|70=M9|96=Leather Jacket|97=Tactical Armor|98=Combat Armor|99=Assault Armor|100=PASGT Vest|101=Tactical Vest|102=EOD Suit|103=Turtle Vest|104=Chicken Plate|105=NBC Suit|106=Psysuit|107=Aya Special|108=Shoulder Holster|109=Monk Robe|128=P08 (S. Magazine)|129=M93R|130=M950|131=P08|132=P229|136=Mongoose|138=Grenade Pistol|139=MM1|140=PA3|141=SP12|142=AS12|143=M4A1 Rifle|144=M249|146=Tonfa Baton|147=M4A1 (+1)|148=M4A1 (+2)|149=Hypervelocity|150=Gunblade|151=M4A1 Hammer|152=M4A1 Bayonet|153=M4A1 Grenade|154=M4A1 Grenade (2)|155=M4A1 Pyke|156=M4A1 Javelin|157=MP5A5|158=MP5A5 (+1)|159=MP5A5 (+2)|176=Paralyzer
+Aya>EXP|14|u32|0..9999999|1308,1348
+Aya>BP|18|u32|0..9999999|130c,134c
+Aya>Max HP|131a|u16|-
+Aya>Max MP|131e|u16|-
+Parasite energies>Pyrokinesis|850|u8|0..3
+Parasite energies>Combustion|851|u8|0..3
+Parasite energies>Inferno|852|u8|0..3
+Parasite energies>Necrosis|853|u8|0..3
+Parasite energies>Plasma|854|u8|0..3
+Parasite energies>Apobiosis|855|u8|0..3
+Parasite energies>Metabolism|856|u8|0..3
+Parasite energies>Healing|857|u8|0..3
+Parasite energies>Lifedrain|858|u8|0..3
+Parasite energies>Antibody|859|u8|0..3
+Parasite energies>Energyshot|85a|u8|0..3
+Parasite energies>Energyball|85b|u8|0..3
+&Ammo|1ac|4|50|ammo|0|u8|2|u16|1..999
+&Items|1ac|4|50|item|0|u8|2|u16|-

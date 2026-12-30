@@ -1,10 +1,11 @@
 !kind|Lunar: Dragon Song save
 !size|2000
-!text|0|LUNARGENESIS
 !slots|a40|3|10
 !not|18|u32
 !le|1c|u32|9999|5c|5
 !xorshift|0|a3c|a3c
+!whole
+!text|0|LUNARGENESIS
 Silver|1d8|u32|0..999999
 %Characters|18|5c|Jian=0|Lucia=1|Gabryel=2|Flora=3|Rufus=4
 Level|0|u32|-

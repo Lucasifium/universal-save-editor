@@ -1,0 +1,44 @@
+name = "Mother 3 (GBA, emulator saves)"
+tab = "Party"
+accent = [190, 90, 60]
+kind = "Mother 3 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["DP on hand", "/Slot 1/DP on hand"],
+    ["DP in the bank", "/Slot 1/DP in the bank"],
+]
+
+[[tables]]
+title = "Slot 1: party"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["PP", "/PP"], ["Max PP", "/Max PP"], ["Offense", "/Offense"], ["Defense", "/Defense"], ["IQ", "/IQ"], ["Speed", "/Speed"]]
+
+[[tables]]
+title = "Slot 1: goods"
+path = "/Slot 1/Goods"
+name = []
+cols = [["Flint", "/Flint"], ["Lucas", "/Lucas"], ["Duster", "/Duster"], ["Kumatora", "/Kumatora"], ["Boney", "/Boney"], ["Salsa", "/Salsa"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["DP on hand", "/Slot 2/DP on hand"],
+    ["DP in the bank", "/Slot 2/DP in the bank"],
+]
+
+[[tables]]
+title = "Slot 2: party"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["PP", "/PP"], ["Max PP", "/Max PP"], ["Offense", "/Offense"], ["Defense", "/Defense"], ["IQ", "/IQ"], ["Speed", "/Speed"]]
+
+[[tables]]
+title = "Slot 2: goods"
+path = "/Slot 2/Goods"
+name = []
+cols = [["Flint", "/Flint"], ["Lucas", "/Lucas"], ["Duster", "/Duster"], ["Kumatora", "/Kumatora"], ["Boney", "/Boney"], ["Salsa", "/Salsa"]]
