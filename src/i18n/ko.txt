@@ -39485,8 +39485,8 @@ Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's i
 Game screen: the stud counter (the save's checksum is rewritten)
 = 게임 화면: 스터드 카운터(세이브의 체크섬이 다시 기록됨)
 
-Game screen: the stud counter (the save's checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with it)
-= 게임 화면: 스터드 카운터(세이브의 체크섬이 다시 기록되며, LSW.BIN 옆의 CODE.BIN도 함께 다시 기록됨)
+Game screen: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
+= 게임 화면: 스터드와 챕터별로 찾은 미니 키트. LSW.BIN 옆의 CODE.BIN도 스터드에 맞춰 다시 기록됨
 
 Game screen: the stud wallet (the game keeps it in several places in the save; all are written, and it has no checksum)
 = 게임 화면: 스터드 지갑(게임이 세이브의 여러 곳에 보관하며 모두 기록되고, 체크섬은 없습니다)
@@ -72483,8 +72483,8 @@ Game screen: each hero's level, experience, and hero and tower stat points
 Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
 = 게임 화면: 모든 무장의 레벨, 경험치, 처치 수, 무기의 공격 보너스와 속성, 말
 
-Game screen: money, items, and the experience, HP, MP and attributes of every hero
-= 게임 화면: 돈, 아이템, 모든 영웅의 경험치, HP, MP, 능력치
+Game screen: money, and the experience, HP and MP of every hero
+= 게임 화면: 돈, 모든 영웅의 경험치, HP, MP
 
 Game screen: money, items, and the level, experience, HP and MP of every hero
 = 게임 화면: 돈, 아이템, 모든 영웅의 레벨, 경험치, HP, MP
@@ -85678,11 +85678,11 @@ Mount Vogel
 Mariner Valley
 = Mariner Valley
 
-Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
-= 게임 화면: 고철, 탄약, 난이도, 각 구역의 EDF 장악력, 사기
+Game screen: salvage, difficulty, EDF control of each sector and morale
+= 게임 화면: 고철, 난이도, 각 구역의 EDF 장악력, 사기
 
-You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
-= 바꿀 수 있는 값: 고철, 탄약, 난이도, 각 구역의 EDF 장악력, 사기.
+You can change the salvage, difficulty, EDF control of each sector and morale.
+= 바꿀 수 있는 값: 고철, 난이도, 각 구역의 EDF 장악력, 사기.
 
 Ore mined
 = 채굴한 광석

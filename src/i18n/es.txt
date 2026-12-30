@@ -39494,8 +39494,8 @@ Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's i
 Game screen: the stud counter (the save's checksum is rewritten)
 = Pantalla del juego: el contador de studs (se reescribe la suma de comprobación de la partida)
 
-Game screen: the stud counter (the save's checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with it)
-= Pantalla del juego: el contador de studs (se reescribe la suma de comprobación de la partida, y con ella se reescribe CODE.BIN junto a LSW.BIN)
+Game screen: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
+= Pantalla del juego: studs y los minikits encontrados en cada capítulo; CODE.BIN, junto a LSW.BIN, se reescribe con los studs
 
 Game screen: the stud wallet (the game keeps it in several places in the save; all are written, and it has no checksum)
 = Pantalla del juego: la cartera de studs (el juego la guarda en varios sitios de la partida; se escriben todos, y no tiene suma de comprobación)
@@ -72515,8 +72515,8 @@ Game screen: each hero's level, experience, and hero and tower stat points
 Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
 = Pantalla del juego: el nivel, la experiencia y las bajas de cada oficial, las armas con su bono de ataque y elemento, y los caballos
 
-Game screen: money, items, and the experience, HP, MP and attributes of every hero
-= Pantalla del juego: dinero, objetos, y la experiencia, los HP, los MP y los atributos de cada héroe
+Game screen: money, and the experience, HP and MP of every hero
+= Pantalla del juego: dinero, y la experiencia, los HP y los MP de cada héroe
 
 Game screen: money, items, and the level, experience, HP and MP of every hero
 = Pantalla del juego: dinero, objetos, y el nivel, la experiencia, los HP y los MP de cada héroe
@@ -85710,11 +85710,11 @@ Mount Vogel
 Mariner Valley
 = Mariner Valley
 
-Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
-= Pantalla del juego: chatarra, munición, dificultad, control de la EDF en cada sector, moral
+Game screen: salvage, difficulty, EDF control of each sector and morale
+= Pantalla del juego: chatarra, dificultad, control de la EDF en cada sector, moral
 
-You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
-= Se puede cambiar: chatarra, munición, dificultad, control de la EDF en cada sector, moral.
+You can change the salvage, difficulty, EDF control of each sector and morale.
+= Se puede cambiar: chatarra, dificultad, control de la EDF en cada sector, moral.
 
 Ore mined
 = Mineral extraído

@@ -331,6 +331,7 @@ mod tests {
         for spare in [0, 9] {
             let mut d = count(&[&text[..], &vec![0; spare]].concat());
             d.resize(2000, 0);
+            assert!(crate::fmt::framed::open(&d).is_none());
             let mut doc = parse_picto(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view, json!({"Player": {"Gold": 120, "Extra hearts": 2, "Mistakes": 0}, "Puzzles": {"Coin (5x5)": {"Solved": true}, "Chicken leg (10x10)": {"Solved": false}, "Quest 1": {"Solved": false}}}));

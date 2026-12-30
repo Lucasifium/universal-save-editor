@@ -1,9 +1,10 @@
 !kind|LEGO Star Wars: The Video Game save
+!game
 !size|214
 !is|0|0005
 !le|114|u32|10|8|19
 !sum|u32|u32|0|210|210
-General>Studs|204|u32|0..4000000000
+General>Studs|204|u32|0..9999999
 Minikits>Negotiations|114|u32|-
 Minikits>Invasion of Naboo|11c|u32|-
 Minikits>Escape from Naboo|124|u32|-

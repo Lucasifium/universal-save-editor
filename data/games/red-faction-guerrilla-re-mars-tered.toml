@@ -3,7 +3,7 @@ tab = "Saves"
 accent = [200, 90, 40]
 kind = "Red Faction: Guerrilla Re-Mars-tered save"
 markers = ["/Player", "/Control"]
-subtitle = "You can change the salvage, ammunition, difficulty, EDF control of each sector and morale."
+subtitle = "You can change the salvage, difficulty, EDF control of each sector and morale."
 
 [[tables]]
 title = "Saves"

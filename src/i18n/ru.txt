@@ -39485,8 +39485,8 @@ Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's i
 Game screen: the stud counter (the save's checksum is rewritten)
 = Экран игры: счётчик шипов (контрольная сумма сохранения перезаписывается)
 
-Game screen: the stud counter (the save's checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with it)
-= Экран игры: счётчик шипов (контрольная сумма сохранения перезаписывается, а вместе с ней перезаписывается и CODE.BIN рядом с LSW.BIN)
+Game screen: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
+= Экран игры: studs и мини-наборы, найденные в каждой главе; CODE.BIN рядом с LSW.BIN перезаписывается вместе со studs
 
 Game screen: the stud wallet (the game keeps it in several places in the save; all are written, and it has no checksum)
 = Экран игры: кошелёк шипов (игра хранит его в нескольких местах сохранения; записываются все, контрольной суммы нет)
@@ -72513,8 +72513,8 @@ Game screen: each hero's level, experience, and hero and tower stat points
 Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
 = Экран игры: уровень, опыт и убийства каждого офицера, оружие с бонусом атаки и стихией, а также лошади
 
-Game screen: money, items, and the experience, HP, MP and attributes of every hero
-= Экран игры: деньги, предметы, а также опыт, HP, MP и характеристики каждого героя
+Game screen: money, and the experience, HP and MP of every hero
+= Экран игры: деньги, а также опыт, HP и MP каждого героя
 
 Game screen: money, items, and the level, experience, HP and MP of every hero
 = Экран игры: деньги, предметы, а также уровень, опыт, HP и MP каждого героя
@@ -85708,11 +85708,11 @@ Mount Vogel
 Mariner Valley
 = Mariner Valley
 
-Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
-= Экран игры: лом, боеприпасы, сложность, контроль EDF в каждом секторе, боевой дух
+Game screen: salvage, difficulty, EDF control of each sector and morale
+= Экран игры: лом, сложность, контроль EDF в каждом секторе, боевой дух
 
-You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
-= Можно изменить: лом, боеприпасы, сложность, контроль EDF в каждом секторе, боевой дух.
+You can change the salvage, difficulty, EDF control of each sector and morale.
+= Можно изменить: лом, сложность, контроль EDF в каждом секторе, боевой дух.
 
 Ore mined
 = Добыто руды

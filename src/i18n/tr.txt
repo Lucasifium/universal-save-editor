@@ -39485,8 +39485,8 @@ Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's i
 Game screen: the stud counter (the save's checksum is rewritten)
 = Oyun ekranı: stud sayacı (kaydın sağlama toplamı yeniden yazılır)
 
-Game screen: the stud counter (the save's checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with it)
-= Oyun ekranı: stud sayacı (kaydın sağlama toplamı yeniden yazılır ve LSW.BIN yanındaki CODE.BIN de onunla birlikte yeniden yazılır)
+Game screen: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
+= Oyun ekranı: studs ve her bölümde bulunan mini kitler; LSW.BIN yanındaki CODE.BIN, studs ile birlikte yeniden yazılır
 
 Game screen: the stud wallet (the game keeps it in several places in the save; all are written, and it has no checksum)
 = Oyun ekranı: stud cüzdanı (oyun bunu kayıtta birkaç yerde tutar; hepsi yazılır ve sağlama toplamı yoktur)
@@ -72514,8 +72514,8 @@ Game screen: each hero's level, experience, and hero and tower stat points
 Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
 = Oyun ekranı: her subayın seviyesi, deneyimi ve öldürmeleri, silahlar, saldırı bonusları ve elementleri, atlar
 
-Game screen: money, items, and the experience, HP, MP and attributes of every hero
-= Oyun ekranı: para, eşyalar ve her kahramanın deneyimi, HP, MP ve nitelikleri
+Game screen: money, and the experience, HP and MP of every hero
+= Oyun ekranı: para ve her kahramanın deneyimi, HP ve MP
 
 Game screen: money, items, and the level, experience, HP and MP of every hero
 = Oyun ekranı: para, eşyalar ve her kahramanın seviyesi, deneyimi, HP ve MP'si
@@ -85709,11 +85709,11 @@ Mount Vogel
 Mariner Valley
 = Mariner Valley
 
-Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
-= Oyun ekranı: hurda, cephane, zorluk, her bölgedeki EDF kontrolü, moral
+Game screen: salvage, difficulty, EDF control of each sector and morale
+= Oyun ekranı: hurda, zorluk, her bölgedeki EDF kontrolü, moral
 
-You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
-= Değiştirilebilenler: hurda, cephane, zorluk, her bölgedeki EDF kontrolü, moral.
+You can change the salvage, difficulty, EDF control of each sector and morale.
+= Değiştirilebilenler: hurda, zorluk, her bölgedeki EDF kontrolü, moral.
 
 Ore mined
 = Çıkarılan cevher

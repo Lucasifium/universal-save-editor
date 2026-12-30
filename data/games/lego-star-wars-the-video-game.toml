@@ -1,9 +1,9 @@
-name = "LEGO Star Wars: The Video Game (PlayStation 2)"
+name = "LEGO Star Wars: The Video Game"
 tab = "Studs"
 accent = [200, 160, 30]
 kind = "LEGO Star Wars: The Video Game save"
 markers = ["/General/Studs"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = '''Close the game first.'''
 tiles = [
     ["Studs", "/General/Studs"],
 ]

@@ -15,7 +15,8 @@ const BEST: usize = 0x4C;
 const WEAPONS: usize = 0x1BC;
 const WEAPON: usize = 24;
 const NAME: usize = 20;
-const MOST_AMMO: i64 = 999;
+/// The most ammunition in public saves.
+const MOST_AMMO: i64 = 220;
 
 fn weapon(d: &[u8], slot: usize) -> Option<String> {
     let name = &d[WEAPONS + WEAPON * slot..][..NAME];
@@ -67,9 +68,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Weapons"]["2"], serde_json::json!({"Weapon": "Autogun", "Ammo": 207}));
-        doc.set("/Weapons/1/Ammo", 999.into()).unwrap();
-        assert!(doc.set("/Weapons/1/Ammo", 1_000.into()).is_err());
-        assert_eq!(le32(&doc.to_bytes().unwrap(), WEAPONS + NAME), 999);
+        doc.set("/Weapons/1/Ammo", 220.into()).unwrap();
+        assert!(doc.set("/Weapons/1/Ammo", 221.into()).is_err());
+        assert_eq!(le32(&doc.to_bytes().unwrap(), WEAPONS + NAME), 220);
         assert!(!looks(&vec![0; LEN]));
     }
 

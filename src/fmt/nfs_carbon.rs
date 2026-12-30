@@ -28,7 +28,8 @@ const PIECE_HEAD: usize = 24;
 /// The career line, and the place of the money in it.
 const LINE: &[u8] = b"\n2287685084:\t";
 const MONEY: usize = 6;
-const MOST: i64 = 999_999_999;
+/// The most money in a public save.
+const MOST: i64 = 3_000_000;
 
 const MODULUS: &[u8] = b"ef620ebb3403d099478fe08aaa365e57fc98e72983fe82cf691328bc47c81de807f34ea0a0a20e969b8ddf94c6dec0b987284be4d4406b7e4a50abe5860b960d";
 const EXPONENT: &[u8] = b"2829285589e575f2b149d71f0c6d70a88c4d4ec2ed4d1ebf135ece7fbfff37dce999a2ae905ce2a0aa219daa065152b845208a6e676f4f8bd129d25360bdd0e1";

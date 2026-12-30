@@ -179,6 +179,10 @@ impl Frame {
 }
 
 pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    // Its text can fill the length in front of it, and it has a reader of its own.
+    if super::counted_texts::looks_picto(d) {
+        return None;
+    }
     if let Some(found) = switch_blob(d).or_else(|| padded_text(d)) {
         return Some(found);
     }

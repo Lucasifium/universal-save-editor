@@ -202,7 +202,8 @@ fn values(b: &mut Builder, d: &[u8], at: usize, path: impl Fn(&'static str, &str
         let row = (place + 1).to_string();
         let p = path("Weapons", &row, "Weapon");
         b.info(&p.iter().map(String::as_str).collect::<Vec<_>>(), name);
-        put(b, path("Weapons", &row, "Ammunition"), at + ammo, Kind::I32, i32::MAX.into());
+        let p = path("Weapons", &row, "Ammunition");
+        b.info(&p.iter().map(String::as_str).collect::<Vec<_>>(), u32_at(w, ammo)? as i32);
     }
     let (list, _) = blocks[DISTRICTS];
     let many = u32_at(w, list)? as usize;
@@ -333,8 +334,8 @@ mod tests {
         assert_eq!(doc.view["Weapons"]["Save 3"]["Ammunition 2"], 120);
         assert_eq!(doc.to_bytes().unwrap(), d);
         // The last slot reaches past the end of the file.
-        doc.set("/Weapons/Save 12/Ammunition 2", 7.into()).unwrap();
+        doc.set("/Player/Save 12/Salvage", 7.into()).unwrap();
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!(again.view["Weapons"]["Save 12"]["Ammunition 2"], 7);
+        assert_eq!(again.view["Player"]["Save 12"]["Salvage"], 7);
     }
 }

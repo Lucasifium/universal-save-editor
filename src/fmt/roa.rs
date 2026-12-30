@@ -49,6 +49,8 @@ fn characters(d: &[u8]) -> Option<(usize, Vec<usize>)> {
         at.reverse();
         at
     } else {
+        // A list of characters to choose from starts alike, but without this word.
+        d.get(16..20).filter(|w| **w == *b"DESC")?;
         let start = [0x120, 0x12C][game - 1];
         (0..PLACES).map(|i| start + i * LATER).filter(|p| p + LATER <= d.len()).collect()
     };
@@ -126,7 +128,8 @@ mod tests {
 
     fn sample(game: u8) -> Vec<u8> {
         let mut d = b"DSA VERSION\0".to_vec();
-        d.extend([1, game]);
+        d.extend([1, game, 1, 0]);
+        d.extend(b"DESC");
         let (start, len) = [(0x400, FIRST), (0x120, LATER), (0x12C, LATER)][usize::from(game) - 1];
         d.resize(start, 0);
         for who in [&b"TALIMEE"[..], b"GUIDO"] {

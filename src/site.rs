@@ -1176,7 +1176,7 @@ fn row_consoles(name: &str) -> Vec<&'static str> {
 
 /// The README's "Game screens" section as one collapsible table per first letter (digits and
 /// symbols under #) for PC games, then one per console for console games, rows sorted by name.
-/// Rows added anywhere in the section, in any order, are folded into their group; `build_site`
+/// Rows added anywhere in the section, in any order, are folded into their group and listed once; `build_site`
 /// rewrites the README with this.
 fn group_readme_screens(text: &str) -> String {
     let Some(at) = text.find("## Game screens") else { return text.to_string() };
@@ -1199,6 +1199,7 @@ fn group_readme_screens(text: &str) -> String {
         }
     }
     rows.sort_by(|a, b| ((a.0 != '#'), a.0, &a.1).cmp(&((b.0 != '#'), b.0, &b.1)));
+    rows.dedup_by(|a, b| a.2 == b.2);
     console_rows.sort_by(|a, b| (a.0, &a.1).cmp(&(b.0, &b.1)));
     console_rows.dedup_by(|a, b| a.0 == b.0 && a.2 == b.2);
     let mut out = intro.join("\n").trim_end().to_string();

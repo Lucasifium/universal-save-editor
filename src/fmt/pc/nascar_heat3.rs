@@ -17,6 +17,9 @@ const CAR: [(&str, &str); 3] = [("engine", "Engine"), ("aerodynamics", "Aerodyna
 const SKILLS: [(&str, &str); 3] = [("engineSkill", "Engine"), ("aerodynamicsSkill", "Aerodynamics"), ("suspensionSkill", "Suspension")];
 /// The best skill of a team member seen in a saved career.
 const SKILL: i64 = 15;
+/// The most money and fans in a saved career.
+const MONEY: i64 = 489_632;
+const FANS: i64 = 461;
 
 fn turned(d: &[u8]) -> Vec<u8> {
     d.iter().zip(KEY.iter().cycle()).map(|(a, k)| a ^ k).collect()
@@ -75,9 +78,9 @@ fn career(b: &mut Builder, base: &str, v: &Value) {
             b.info(&["Driver", if key.contains("First") { tx("First name") } else { tx("Last name") }], name);
         }
     }
-    whole(b, &["Driver", tx("Money")], &state["wallet"], &format!("{base_state}/wallet"), "balance", 999_999_999);
-    whole(b, &["Driver", tx("Money earned in all")], &state["wallet"], &format!("{base_state}/wallet"), "totalEarnings", 999_999_999);
-    whole(b, &["Driver", tx("Fans")], &state["fans"], &format!("{base_state}/fans"), "fans", 99_999_999);
+    whole(b, &["Driver", tx("Money")], &state["wallet"], &format!("{base_state}/wallet"), "balance", MONEY);
+    whole(b, &["Driver", tx("Money earned in all")], &state["wallet"], &format!("{base_state}/wallet"), "totalEarnings", MONEY);
+    whole(b, &["Driver", tx("Fans")], &state["fans"], &format!("{base_state}/fans"), "fans", FANS);
     let mut seen = Vec::new();
     for (series, title) in SERIES {
         let mut cars = 0;
@@ -115,7 +118,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             Some("PlayerState") => {
                 let own = &part["data"]["shared_stats"];
                 for (key, label) in [("wins", tx("Wins")), ("races", tx("Races"))] {
-                    whole(&mut b, &["Record", label], own, &format!("{base}/shared_stats"), key, 99_999);
+                    if let Some(n) = own[key].as_i64() {
+                        b.info(&["Record", label], n);
+                    }
                 }
             }
             _ => {}
@@ -229,14 +234,14 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Cars"]["Xtreme Dirt 2"], serde_json::json!({"Engine": 11}));
-        doc.set("/Driver/Money", 999_999_999.into()).unwrap();
+        doc.set("/Driver/Money", MONEY.into()).unwrap();
         doc.set("/Cars/Xtreme Dirt 1/Engine", 100.into()).unwrap();
         doc.set("/Team/Sam Hill/Engine", SKILL.into()).unwrap();
         assert!(doc.set("/Team/Sam Hill/Engine", (SKILL + 1).into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         let again = parse(&out).unwrap();
-        assert_eq!((&again.view["Driver"]["Money"], &again.view["Cars"]["Xtreme Dirt 1"]["Engine"]), (&999_999_999.into(), &100.into()));
+        assert_eq!((&again.view["Driver"]["Money"], &again.view["Cars"]["Xtreme Dirt 1"]["Engine"]), (&MONEY.into(), &100.into()));
         assert_eq!(open(&out).unwrap().matches("77.37101").count(), 1);
         let mut bad = d.clone();
         bad[900] ^= 1;

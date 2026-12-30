@@ -15,6 +15,11 @@ const FIRST: usize = 0x58;
 const PARTY: u32 = 200;
 /// The bag keeps the money as an item.
 const MONEY: i64 = 1;
+/// The most money and experience in public saves.
+const MOST_MONEY: i64 = 99_999_899;
+const MOST_EXPERIENCE: i64 = 61_441_602;
+/// The limit of a value that is shown and not changed.
+const SHOWN: i64 = -1;
 
 /// Where the record with the party starts and how long its data is.
 fn party(d: &[u8]) -> Option<(usize, usize)> {
@@ -185,9 +190,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for item in text.list(&stash, "Items") {
             let (Some((id, _)), Some((n, at))) = (text.number(&item, "ID"), text.number(&item, "Count")) else { continue };
             if id == MONEY {
-                s.add("Party", None, "Money", n, vec![at], 0, 99_999_999);
+                s.add("Party", None, "Money", n, vec![at], 0, MOST_MONEY);
             } else {
-                s.add("Items", None, &format!("Item {id}"), n, vec![at], 1, 999);
+                s.add("Items", None, &format!("Item {id}"), n, vec![at], 0, SHOWN);
             }
         }
     }
@@ -196,19 +201,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let row = format!("Hero {id}");
         let inner = |name: &str| text.find(&role, format!("\"{name}\":").as_bytes()).and_then(|at| text.block(at));
         let (Some(base), now) = (inner("BaseData"), inner("NowData")) else { continue };
-        for (label, key) in [("HP", "HP"), ("MP", "MP")] {
-            if let Some((n, at)) = now.as_ref().and_then(|r| text.number(r, key)) {
-                s.add("Heroes", Some(&row), label, n, vec![at], 0, 99_999);
-            }
+        for key in ["HP", "MP"] {
+            let Some((n, at)) = now.as_ref().and_then(|r| text.number(r, key)) else { continue };
+            let most = text.number(&base, key).map_or(SHOWN, |(most, _)| most);
+            s.add("Heroes", Some(&row), key, n, vec![at], 0, most);
         }
-        for (label, key, most) in [(tx("Max HP"), "HP", 99_999), (tx("Max MP"), "MP", 99_999), ("Attack", "Power", 9999), (tx("Inner force"), "IForce", 9999), (tx("Strength"), "Strong", 9999), ("Defense", "Defend", 9999), ("Speed", "Speed", 9999), ("Experience", "Exp", 99_999_999)] {
+        for (label, key, most) in [(tx("Max HP"), "HP", SHOWN), (tx("Max MP"), "MP", SHOWN), ("Attack", "Power", SHOWN), (tx("Inner force"), "IForce", SHOWN), (tx("Strength"), "Strong", SHOWN), ("Defense", "Defend", SHOWN), ("Speed", "Speed", SHOWN), ("Experience", "Exp", MOST_EXPERIENCE)] {
             let Some((n, at)) = text.number(&base, key) else { continue };
-            let mut places = vec![at];
-            // The current value follows while nothing raises or lowers it.
-            if !["HP", "MP", "Exp"].contains(&key) {
-                places.extend(now.as_ref().and_then(|r| text.number(r, key)).filter(|(m, _)| *m == n).map(|(_, at)| at));
-            }
-            s.add("Heroes", Some(&row), label, n, places, 0, most);
+            s.add("Heroes", Some(&row), label, n, vec![at], 0, most);
         }
     }
     if s.places.is_empty() {
@@ -250,11 +250,11 @@ mod tests {
         assert_eq!(doc.view["Items"], json!({"Item 3": 65}));
         assert_eq!(doc.view["Heroes"]["Hero 4"]["Attack"], json!(309));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Party/Money", json!(99_999_999)).unwrap();
-        doc.set("/Heroes/Hero 1/Attack", json!(9999)).unwrap();
+        doc.set("/Party/Money", json!(MOST_MONEY)).unwrap();
+        assert!(!doc.editable.contains_key("/Heroes/Hero 1/Attack"));
         doc.set("/Heroes/Hero 4/HP", json!(1)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out.len(), raw.len() + 2 * (3 + 2 - 3));
+        assert_eq!(out.len(), raw.len());
         let again = crate::fmt::parse_binary(&out).unwrap();
         assert_eq!(again.view, doc.view);
     }

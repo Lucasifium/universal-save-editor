@@ -39485,8 +39485,8 @@ Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's i
 Game screen: the stud counter (the save's checksum is rewritten)
 = Schermata di gioco: il contatore degli stud (il checksum del salvataggio viene riscritto)
 
-Game screen: the stud counter (the save's checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with it)
-= Schermata di gioco: il contatore degli stud (il checksum del salvataggio viene riscritto, e con esso anche CODE.BIN accanto a LSW.BIN)
+Game screen: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
+= Schermata di gioco: studs e i minikit trovati in ogni capitolo; CODE.BIN accanto a LSW.BIN viene riscritto con gli studs
 
 Game screen: the stud wallet (the game keeps it in several places in the save; all are written, and it has no checksum)
 = Schermata di gioco: il portafoglio degli stud (il gioco lo conserva in più punti del salvataggio; vengono scritti tutti e non ha checksum)
@@ -72519,8 +72519,8 @@ Game screen: each hero's level, experience, and hero and tower stat points
 Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
 = Schermata di gioco: livello, esperienza e uccisioni di ogni ufficiale, le armi con bonus d'attacco ed elemento, e i cavalli
 
-Game screen: money, items, and the experience, HP, MP and attributes of every hero
-= Schermata di gioco: denaro, oggetti, ed esperienza, HP, MP e attributi di ogni eroe
+Game screen: money, and the experience, HP and MP of every hero
+= Schermata di gioco: denaro, ed esperienza, HP e MP di ogni eroe
 
 Game screen: money, items, and the level, experience, HP and MP of every hero
 = Schermata di gioco: denaro, oggetti, e livello, esperienza, HP e MP di ogni eroe
@@ -85714,11 +85714,11 @@ Mount Vogel
 Mariner Valley
 = Mariner Valley
 
-Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
-= Schermata di gioco: rottami, munizioni, difficoltà, controllo dell’EDF in ogni settore, morale
+Game screen: salvage, difficulty, EDF control of each sector and morale
+= Schermata di gioco: rottami, difficoltà, controllo dell’EDF in ogni settore, morale
 
-You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
-= Modificabili: rottami, munizioni, difficoltà, controllo dell’EDF in ogni settore, morale.
+You can change the salvage, difficulty, EDF control of each sector and morale.
+= Modificabili: rottami, difficoltà, controllo dell’EDF in ogni settore, morale.
 
 Ore mined
 = Minerale estratto

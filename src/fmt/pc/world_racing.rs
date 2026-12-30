@@ -10,7 +10,8 @@ use crate::tree::TreeDoc;
 
 const FIRST: &str = "World Racing career";
 const SECOND: &str = "World Racing 2 career";
-const MOST_SCORE: i64 = 99_999_999;
+/// The highest score in a public save.
+const MOST_SCORE: i64 = 2_517_484;
 /// The table of what can be unlocked, the list on the screen and one entry of it.
 const UNLOCKS: [(&str, &str, &str); 4] =
     [("CarsDB", "Cars", "Car"), ("TracksDB", "Tracks", "Race track"), ("ChampShipsDB", "Championships", "Championship"), ("MissionsDB", "Missions", "Mission")];

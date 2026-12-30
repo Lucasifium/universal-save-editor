@@ -39494,8 +39494,8 @@ Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's i
 Game screen: the stud counter (the save's checksum is rewritten)
 = ゲーム画面: スタッドカウンター (セーブのチェックサムは書き直されます)
 
-Game screen: the stud counter (the save's checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with it)
-= ゲーム画面: スタッドカウンター (セーブのチェックサムは書き直され、LSW.BIN の隣にある CODE.BIN も一緒に書き直されます)
+Game screen: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
+= ゲーム画面:スタッドと、各チャプターで見つけたミニキット。LSW.BIN の隣にある CODE.BIN もスタッドに合わせて書き直されます
 
 Game screen: the stud wallet (the game keeps it in several places in the save; all are written, and it has no checksum)
 = ゲーム画面: スタッドウォレット (ゲームはセーブ内の複数の場所に保持しており、すべてに書き込みます。チェックサムはありません)
@@ -72518,8 +72518,8 @@ Game screen: each hero's level, experience, and hero and tower stat points
 Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
 = ゲーム画面：全武将のレベル、経験値、撃破数、武器の攻撃ボーナスと属性、馬
 
-Game screen: money, items, and the experience, HP, MP and attributes of every hero
-= ゲーム画面：お金、アイテム、全キャラクターの経験値、HP、MP、能力値
+Game screen: money, and the experience, HP and MP of every hero
+= ゲーム画面：お金、全キャラクターの経験値、HP、MP
 
 Game screen: money, items, and the level, experience, HP and MP of every hero
 = ゲーム画面：お金、アイテム、全キャラクターのレベル、経験値、HP、MP
@@ -85713,11 +85713,11 @@ Mount Vogel
 Mariner Valley
 = Mariner Valley
 
-Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
-= ゲーム画面：スクラップ、弾薬、難易度、各セクターのEDF支配度、士気
+Game screen: salvage, difficulty, EDF control of each sector and morale
+= ゲーム画面：スクラップ、難易度、各セクターのEDF支配度、士気
 
-You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
-= 変更できる項目：スクラップ、弾薬、難易度、各セクターのEDF支配度、士気。
+You can change the salvage, difficulty, EDF control of each sector and morale.
+= 変更できる項目：スクラップ、難易度、各セクターのEDF支配度、士気。
 
 Ore mined
 = 採掘した鉱石

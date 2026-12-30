@@ -50,7 +50,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Traveller", "Symbol"], SYMBOL, Kind::U32, 0, 20);
     b.ranged(&["Traveller", "Scarf length"], SCARF, Kind::U32, 0, LONGEST_SCARF);
     b.named(&["Traveller", "Place"], PLACE, Kind::U32, &PLACES);
-    b.ranged(&["Traveller", "Journeys completed"], JOURNEYS, Kind::U32, 0, 9999);
+    b.info(&["Traveller", "Journeys completed"], u32_at(d, JOURNEYS).unwrap_or(0));
     for (i, (part, most)) in SYMBOLS.iter().enumerate() {
         for n in 0..*most {
             b.tick(&["Symbols found", part, &format!("Symbol {}", n + 1)], PARTS + i * PART, Kind::U32, n);

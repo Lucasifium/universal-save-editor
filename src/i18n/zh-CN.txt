@@ -39494,8 +39494,8 @@ Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's i
 Game screen: the stud counter (the save's checksum is rewritten)
 = 游戏界面：studs 计数器（存档的校验和会重新写入）
 
-Game screen: the stud counter (the save's checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with it)
-= 游戏界面：studs 计数器（存档的校验和会重新写入，LSW.BIN 旁边的 CODE.BIN 也会随之重写）
+Game screen: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
+= 游戏界面：积木币，以及各章节找到的迷你套件；LSW.BIN 旁边的 CODE.BIN 会随积木币一起重写
 
 Game screen: the stud wallet (the game keeps it in several places in the save; all are written, and it has no checksum)
 = 游戏界面：studs 钱包（游戏在存档的多处保存它；全部都会写入，且没有校验和）
@@ -72513,8 +72513,8 @@ Game screen: each hero's level, experience, and hero and tower stat points
 Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
 = 游戏界面：每名武将的等级、经验和击破数，武器的攻击加成和属性，以及马匹
 
-Game screen: money, items, and the experience, HP, MP and attributes of every hero
-= 游戏界面：金钱、物品，以及每位英雄的经验、HP、MP 和属性
+Game screen: money, and the experience, HP and MP of every hero
+= 游戏界面：金钱，以及每位英雄的经验、HP 和 MP
 
 Game screen: money, items, and the level, experience, HP and MP of every hero
 = 游戏界面：金钱、物品，以及每位英雄的等级、经验、HP 和 MP
@@ -85708,11 +85708,11 @@ Mount Vogel
 Mariner Valley
 = Mariner Valley
 
-Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
-= 游戏界面：废料、弹药、难度、各区域的EDF控制度、士气
+Game screen: salvage, difficulty, EDF control of each sector and morale
+= 游戏界面：废料、难度、各区域的EDF控制度、士气
 
-You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
-= 可以修改：废料、弹药、难度、各区域的EDF控制度、士气。
+You can change the salvage, difficulty, EDF control of each sector and morale.
+= 可以修改：废料、难度、各区域的EDF控制度、士气。
 
 Ore mined
 = 已开采矿石

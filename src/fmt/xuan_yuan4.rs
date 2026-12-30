@@ -45,6 +45,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, close);
     let seconds = le32_or_0(&raw, 0x10);
     b.info(&["Game", tx("Play time")], format!("{}:{:02}", seconds / 3600, seconds / 60 % 60));
+    // Public saves hold more than each of these limits.
     b.ranged(&["Game", "Money"], MONEY, Kind::U32, 0, 9_999_999);
     for i in 0..3 {
         let at = size_at(&raw, PARTS + 12).unwrap_or(0) + PARTY + i * RECORD;
