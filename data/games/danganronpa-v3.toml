@@ -1,0 +1,16 @@
+name = "Danganronpa V3: Killing Harmony"
+tab = "Student"
+accent = [70, 190, 200]
+kind = "Danganronpa V3: Killing Harmony save"
+markers = ["/Monocoins"]
+subtitle = '''A SAVE-DATA file from Steam\userdata\<your Steam ID>\567640\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.'''
+
+[[sections]]
+title = "Student"
+rows = [
+    ["Monocoins", "/Monocoins"],
+    ["Casino coins", "/Casino coins"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Chapter", "/Chapter"],
+]

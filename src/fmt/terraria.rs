@@ -18,7 +18,7 @@ const DIFFICULTY: [&str; 4] = ["Classic", "Mediumcore", "Hardcore", "Journey"];
 
 /// The difficulties the version of the game has: Journey came with 1.4.
 fn difficulties(version: i32) -> &'static [&'static str] {
-    if is_1_3(version) { &DIFFICULTY[..3] } else { &DIFFICULTY }
+    if before_1_4(version) { &DIFFICULTY[..3] } else { &DIFFICULTY }
 }
 pub(crate) const MIN_VERSION: i32 = 230; // Terraria 1.4.0
 
@@ -26,41 +26,52 @@ pub(crate) const MIN_VERSION: i32 = 230; // Terraria 1.4.0
 pub(crate) fn is_1_3(version: i32) -> bool {
     (190..=194).contains(&version)
 }
-/// What 1.3.5 knows: item ids below this (it empties a slot with another), modifiers up to
-/// this one, and stacks of this many.
+/// Whether a player file was written by Terraria 1.3.0, before the Defender's Forge, the Old
+/// One's Army and the hotbar's D-pad slots.
+fn is_1_3_0(version: i32) -> bool {
+    (145..=163).contains(&version)
+}
+
+fn before_1_4(version: i32) -> bool {
+    is_1_3(version) || is_1_3_0(version)
+}
+
+/// What 1.3.5 and 1.3.0 know: item ids below these (they empty a slot with another), modifiers
+/// up to this one, and stacks of this many.
 const ITEMS_1_3: i32 = 3930;
+const ITEMS_1_3_0: i32 = 3601;
 const LAST_PREFIX_1_3: u8 = 83;
 const STACK_1_3: i64 = 999;
 const STACK: i64 = 9999;
 
 /// The largest stack to offer where there are `now`: mods lift the game's own limit.
 pub(crate) fn stack_cap(version: i32, now: i64) -> i64 {
-    if is_1_3(version) { STACK_1_3.max(now) } else { STACK }
+    if before_1_4(version) { STACK_1_3.max(now) } else { STACK }
 }
 
 /// The id of an item the version of the game knows.
 pub(crate) fn known_item(version: i32, name: &str) -> Option<i32> {
-    item_id(name).filter(|&i| !is_1_3(version) || i < ITEMS_1_3)
+    item_id(name).filter(|&i| !before_1_4(version) || i < if is_1_3_0(version) { ITEMS_1_3_0 } else { ITEMS_1_3 })
 }
 
 pub(crate) fn known_prefix(version: i32, name: &str) -> Option<u8> {
-    prefix_id(name).filter(|&p| !is_1_3(version) || p <= LAST_PREFIX_1_3)
+    prefix_id(name).filter(|&p| !before_1_4(version) || p <= LAST_PREFIX_1_3)
 }
 
 /// The items to choose from, by name or by id, and the modifiers.
 pub(crate) fn item_choices(version: i32, by_id: bool) -> Arc<Vec<String>> {
-    static OLD: OnceLock<[Arc<Vec<String>>; 2]> = OnceLock::new();
+    static OLD: [OnceLock<[Arc<Vec<String>>; 2]>; 2] = [const { OnceLock::new() }; 2];
     let t = tables();
     let all = [&t.item_list, &t.item_list_by_id];
-    if !is_1_3(version) {
+    if !before_1_4(version) {
         return all[usize::from(by_id)].clone();
     }
-    OLD.get_or_init(|| all.map(|l| Arc::new(l.iter().filter(|n| known_item(version, n).is_some()).cloned().collect())))[usize::from(by_id)].clone()
+    OLD[usize::from(is_1_3_0(version))].get_or_init(|| all.map(|l| Arc::new(l.iter().filter(|n| known_item(version, n).is_some()).cloned().collect())))[usize::from(by_id)].clone()
 }
 
 pub(crate) fn prefix_choices(version: i32) -> Arc<Vec<String>> {
     let all = &tables().prefix_list;
-    if is_1_3(version) { Arc::new(all.iter().filter(|n| known_prefix(version, n).is_some()).cloned().collect()) } else { all.clone() }
+    if before_1_4(version) { Arc::new(all.iter().filter(|n| known_prefix(version, n).is_some()).cloned().collect()) } else { all.clone() }
 }
 
 pub(crate) struct Tables {
@@ -246,7 +257,7 @@ impl Builder {
         if stack {
             let s = r.take(4)?;
             let n = i32::from_le_bytes(r.d[s..s + 4].try_into().unwrap());
-            if n < 0 || (n > 1_000_000 && !is_1_3(self.version)) {
+            if n < 0 || (n > 1_000_000 && !before_1_4(self.version)) {
                 return Err("unexpected player layout".into());
             }
             self.add(&mut m, &ptr, "Stack", Value::from(n), Field::Stack { at: s, max: stack_cap(self.version, n.into()) });
@@ -374,7 +385,7 @@ pub fn old_version_hint(d: &[u8]) -> Option<String> {
         2 => (225, crate::i18n::tx("This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.")),
         _ => return None,
     };
-    ((0..min).contains(&v) && !is_1_3(v)).then(|| crate::i18n::trf(text, &[&v]))
+    ((0..min).contains(&v) && !is_1_3(v) && !(d[11] == 3 && is_1_3_0(v))).then(|| crate::i18n::trf(text, &[&v]))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -386,7 +397,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Terraria player".into());
     }
     let v = i32::from_le_bytes(d[0..4].try_into().unwrap());
-    if v < MIN_VERSION && !is_1_3(v) {
+    if v < MIN_VERSION && !before_1_4(v) {
         return Err(format!("player file version {v} is older than Terraria 1.4"));
     }
     // File versions above 318 (Terraria 1.4.5) come in two layouts seen in real files: with the
@@ -405,7 +416,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 /// What follows the containers, up to the golf score: where the number of finished angler quests
-/// and that score are (1.3.5 has no golf, and ends before it). None when anything on the way isn't what the game writes there.
+/// and that score are (1.3 has no golf, and ends before it). None when anything on the way isn't what the game writes there.
 fn tail(r: &mut Reader, v: i32) -> Option<(usize, usize)> {
     let flags = |r: &mut Reader, n: usize| (0..n).all(|_| r.u8().is_ok_and(|b| b <= 1));
     if v >= 199 {
@@ -435,6 +446,9 @@ fn tail(r: &mut Reader, v: i32) -> Option<(usize, usize)> {
         return None;
     }
     let angler = r.take(4).ok()?;
+    if is_1_3_0(v) {
+        return (i32::from_le_bytes(r.d[angler..angler + 4].try_into().unwrap()) >= 0).then_some((angler, angler));
+    }
     // Four hotbar slots of the D-pad and the switches of the building accessories.
     let in_range = |r: &mut Reader, n: usize, lo: i32, hi: i32| (0..n).all(|_| r.i32().is_ok_and(|x| (lo..=hi).contains(&x)));
     if !in_range(r, 4, -1, 58) || !in_range(r, if is_1_3(v) { 10 } else { 12 }, 0, 10) {
@@ -517,7 +531,9 @@ fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
             flag(&mut b, &mut r, &mut upgrades, Some(k))?;
         }
     }
-    flag(&mut b, &mut r, &mut upgrades, Some(tx("Old One's Army defeated")))?;
+    if !is_1_3_0(v) {
+        flag(&mut b, &mut r, &mut upgrades, Some(tx("Old One's Army defeated")))?;
+    }
     // Files with the longer equipment slots from before version 322 have an extra byte
     // somewhere around the tax field, so tax isn't editable in those.
     if new && v < 322 {
@@ -556,8 +572,10 @@ fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
     root.insert("Equipment".into(), Value::Object(eq));
     b.container(&mut r, &mut root, "Piggy bank", 40, true, false)?;
     b.container(&mut r, &mut root, "Safe", 40, true, false)?;
-    b.container(&mut r, &mut root, "Defender's Forge", 40, true, false)?;
-    let counts = if is_1_3(v) {
+    if !is_1_3_0(v) {
+        b.container(&mut r, &mut root, "Defender's Forge", 40, true, false)?;
+    }
+    let counts = if before_1_4(v) {
         // The last thing in the file: anything left over, or short, is another layout.
         let angler = tail(&mut r, v).filter(|_| r.pos == d.len()).ok_or("unexpected player layout")?.0;
         vec![("Angler quests completed", angler)]
@@ -674,9 +692,10 @@ mod tests {
     }
 
     /// A made-up 1.3.5 player: Iron Bars in the first slot, an endless stack from a mod in the bank.
-    fn synthetic_1_3() -> Vec<u8> {
+    fn synthetic_1_3(version: i32) -> Vec<u8> {
+        let first = version < 190;
         let mut d = synthetic(279, &[], &[])[..24].to_vec();
-        d[..4].copy_from_slice(&194i32.to_le_bytes());
+        d[..4].copy_from_slice(&version.to_le_bytes());
         d.extend(net_string("Tester"));
         d.push(0); // classic
         d.extend(36_000_000_000i64.to_le_bytes());
@@ -684,40 +703,52 @@ mod tests {
         for n in [100i32, 100, 20, 20] {
             d.extend(n.to_le_bytes());
         }
-        d.extend([1, 0]); // the extra accessory slot, the Old One's Army
+        d.push(1); // the extra accessory slot
+        if !first {
+            d.push(0); // the Old One's Army
+        }
         d.extend([0; 4 + 21 + 30 * 5]);
         d.extend([22i32.to_le_bytes(), 7i32.to_le_bytes()].concat());
         d.extend([0; 2 + 57 * 10 + 10 * 5]);
         d.extend([22i32.to_le_bytes(), i32::MAX.to_le_bytes()].concat());
-        d.extend([0; 1 + 119 * 9 + 22 * 8]);
+        d.resize(d.len() + 1 + if first { 79 } else { 119 } * 9 + 22 * 8, 0);
         d.extend((-1i32).to_le_bytes()); // no spawn points
         d.extend([0; 14]);
         d.extend(12i32.to_le_bytes()); // angler quests
-        d.extend([0xFF; 16]);
-        d.extend([0; 10 * 4 + 4]);
+        if !first {
+            d.extend([0xFF; 16]);
+            d.extend([0; 10 * 4 + 4]);
+        }
         d
     }
 
     #[test]
     fn version_1_3_players_read() {
-        let d = synthetic_1_3();
-        let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view["Character"]["Angler quests completed"], 12);
-        assert_eq!((&doc.view["Inventory"]["Slot 1"]["Item"], &doc.view["Piggy bank"]["Slot 1"]["Stack"]), (&"Iron Bar".into(), &i32::MAX.into()));
-        assert!(doc.view.get("Void Vault").is_none() && doc.view["Character"].get("Golf score").is_none());
-        // Only what that version of the game knows can be put in.
-        let item = "/Inventory/Slot 1/Item";
-        assert!(doc.set(item, "Zenith".into()).is_err() && !doc.choices(item).unwrap().iter().any(|n| n == "Zenith"));
-        assert!(doc.set("/Inventory/Slot 1/Stack", 1000.into()).is_err());
-        assert!(doc.set("/Character/Difficulty", "Journey".into()).is_err() && doc.choices("/Character/Difficulty").unwrap().len() == 3);
-        doc.set("/Inventory/Slot 1/Stack", 999.into()).unwrap();
-        doc.set(item, "Terra Blade".into()).unwrap();
-        doc.set("/Character/Angler quests completed", 30.into()).unwrap();
-        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
-        // The file has to end where the layout says it does.
-        assert!(parse(&d[..d.len() - 1]).is_err() && parse(&[&d[..], &[0]].concat()).is_err());
-        crate::edit_fuzz::edits_hold("1.3.5", &d, 30);
+        for version in [155, 194] {
+            let d = synthetic_1_3(version);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            assert_eq!(doc.view["Character"]["Angler quests completed"], 12);
+            assert_eq!((&doc.view["Inventory"]["Slot 1"]["Item"], &doc.view["Piggy bank"]["Slot 1"]["Stack"]), (&"Iron Bar".into(), &i32::MAX.into()));
+            assert!(doc.view.get("Void Vault").is_none() && doc.view["Character"].get("Golf score").is_none());
+            // Only what that version of the game knows can be put in.
+            let item = "/Inventory/Slot 1/Item";
+            assert!(doc.set(item, "Zenith".into()).is_err() && !doc.choices(item).unwrap().iter().any(|n| n == "Zenith"));
+            assert!(doc.set("/Inventory/Slot 1/Stack", 1000.into()).is_err());
+            assert!(doc.set("/Character/Difficulty", "Journey".into()).is_err() && doc.choices("/Character/Difficulty").unwrap().len() == 3);
+            doc.set("/Inventory/Slot 1/Stack", 999.into()).unwrap();
+            doc.set(item, "Terra Blade".into()).unwrap();
+            doc.set("/Character/Angler quests completed", 30.into()).unwrap();
+            assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+            assert_eq!(doc.view.get("Defender's Forge").is_some(), version == 194);
+            // The file has to end where the layout says it does.
+            assert!(parse(&d[..d.len() - 1]).is_err() && parse(&[&d[..], &[0]].concat()).is_err());
+            crate::edit_fuzz::edits_hold("1.3", &d, 30);
+            // 1.3.0 fills the file up with zeros.
+            let file = super::super::crypto::terraria_encrypt(&d);
+            assert_eq!(file.len() == 2000, version == 155);
+            assert_eq!(super::super::crypto::terraria_decrypt(&file).unwrap(), d);
+        }
     }
 
     #[test]

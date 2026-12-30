@@ -60557,8 +60557,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = fheroes2 在 %APPDATA%\fheroes2\files\save 中產生的 .sav、.savc、.savh 或 .savm 檔案。每位玩家的資源，英雄的技能、軍隊和寶物，以及城堡中的部隊。請先關閉遊戲。
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= 遊戲畫面：每位玩家的金幣和資源，每位英雄的經驗、屬性、法術點數、技能等級、軍隊和寶物，以及城堡駐軍和可招募生物。適用於 fheroes2 存檔
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= 遊戲畫面：每位玩家的金幣和資源，每位英雄的經驗、屬性、法術點數、技能等級、軍隊和寶物，以及城堡駐軍和可招募生物。適用於原版遊戲和 fheroes2 存檔
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = Pharaoh 或 Pharaoh + Cleopatra 的 Save 資料夾中的 .sav 檔案。國庫、家族積蓄、稅收、工資、評價、眾神的心情，以及糧倉和貨場中的貨物。請先關閉遊戲。
@@ -60686,8 +60686,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 遊戲畫面：水晶、Rot、生命值升級、能力和帽子
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (戰役), .savh (熱座), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (戰役), .savh (熱座), .savm; <name>.GM1, .GMC (戰役), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Emperor: Rise of the Middle Kingdom 的 Save 資料夾中的 .sav 檔案。設定國庫中有多少錢。請先關閉遊戲。
@@ -82774,6 +82774,342 @@ Sled
 
 Mirror
 = 鏡子
+
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= 此存檔帶有遊戲的總和檢查碼，編輯器無法重新計算，因此只能檢視。
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= 請先關閉遊戲。現金以美分計（500000 即 $5,000）。
+
+Game screen: gold and Ancient Souls
+= 遊戲畫面：金幣和遠古靈魂
+
+Ancient Souls
+= 遠古靈魂
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav。你的金幣和遠古靈魂。存檔的雜湊會重新寫入。請先關閉遊戲。
+
+Game screen: cash (in cents)
+= 遊戲畫面：現金（以美分計）
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= Steam remote 資料夾中的 srgsave_NN.srgs_pc。你的現金，以美分儲存。請先關閉遊戲。
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= 遊戲畫面：金幣、通量石、神器、能量、門票和生物
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= %APPDATA%\\sandustry\\saves 中的 .save 檔案。金幣、通量石、神器、能量和生物。選單中的存檔清單也會顯示新的數量。請先關閉遊戲。
+
+Fluxite
+= 通量石
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= 遊戲畫面：金幣、經驗、生命值和耐力
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= Documents\\My Games\\Beltion\\Saves 中的 globalgamestate.lua。金幣、經驗、生命值和耐力。請先關閉遊戲。
+
+Unspent experience
+= 未使用的經驗
+
+Game screen: score, stars and hints
+= 遊戲畫面：分數、星星和提示
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl、2.tbl 等，每位玩家一個檔案。分數、星星和提示。請先關閉遊戲。
+
+Hints
+= 提示
+
+Game screen: Haze, level and items
+= 遊戲畫面：Haze、等級和物品
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames 中的 GameData_Slot0v011.sav。Haze、等級，以及攜帶的素材、貴重品和補給品（以遊戲自己的物品代碼顯示）。在遊戲中存檔之前，選單仍顯示舊等級。請先關閉遊戲。
+
+Haze
+= Haze
+
+Game screen: gold, amber and experience
+= 遊戲畫面：金幣、琥珀和經驗
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= 來自模擬器或自己主機轉儲的 GameData000。金幣、琥珀和隊伍的經驗。
+
+Game screen: health, armor, lives and score
+= 遊戲畫面：生命值、護甲、命數和分數
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= 遊戲資料夾中 Content\\SeriousSam2\\PlayerProfiles 裡的 Profile.dat。繼續戰役時攜帶的生命值、護甲和命數。請先關閉遊戲。
+
+Game screen: the seven skills
+= 遊戲畫面：七項技能
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames 中的 SaveSlot_00.sav。愛德華·皮爾斯的七項技能（百分比）。請先關閉遊戲。
+
+Eloquence
+= 口才
+
+Investigation
+= 調查
+
+Spot Hidden
+= 偵查
+
+Occultism
+= 神秘學
+
+Game screen: healing charges, overdrive, cats and arcade records
+= 遊戲畫面：治療次數、超載、貓和街機紀錄
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= AppData\\LocalLow\\Sad Cat Studios\\REPLACED 中的 Scene 檔案。治療次數、超載，以及各站的貓和街機紀錄。請先關閉遊戲。
+
+Overdrive
+= 超載
+
+Stations
+= 車站
+
+Cat found, station 1
+= 找到貓，1號站
+
+Arcade record beaten, station 1
+= 打破街機紀錄，1號站
+
+Cat found, station 2
+= 找到貓，2號站
+
+Arcade record beaten, station 2
+= 打破街機紀錄，2號站
+
+Cat found, station 3
+= 找到貓，3號站
+
+Arcade record beaten, station 3
+= 打破街機紀錄，3號站
+
+Game screen: Beli
+= 遊戲畫面：貝里
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= Steam\\userdata\\<你的 Steam ID>\\425220\\remote 中的 SYSTEM-DATA。你的貝里。請先關閉遊戲。
+
+Monocoins
+= 黑白熊獎章
+
+Game screen: the Monocoins of each slot
+= 遊戲畫面：每個欄位的黑白熊獎章
+
+Game screen: Monocoins, casino coins and level
+= 遊戲畫面：黑白熊獎章、賭場硬幣和等級
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= Documents\\My Games\\Danganronpa 中的 savedata.vfs。每個欄位的黑白熊獎章，最多 999。在遊戲內存檔之前，讀取選單仍顯示舊數字。請先關閉遊戲。
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Steam\\userdata\\<你的 Steam ID>\\567640\\remote 中的 SAVE-DATA 檔案。黑白熊獎章、賭場硬幣和等級。更改等級時，經驗值會變為該等級的起始值。請先關閉遊戲。
+
+Game screen: zeni, characters and stages
+= 遊戲畫面：齊尼、角色和場景
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= 記憶卡上或匯出為單一檔案的 PlayStation 2 存檔。齊尼，以及可選的角色和場景，依存檔中的順序編號。
+
+Character 161
+= 角色 161
+
+Characters 1 to 32
+= 角色 1 至 32
+
+Characters 33 to 64
+= 角色 33 至 64
+
+Characters 65 to 96
+= 角色 65 至 96
+
+Characters 97 to 128
+= 角色 97 至 128
+
+Characters 129 to 160
+= 角色 129 至 160
+
+Stages 1 to 32
+= 場景 1 至 32
+
+Stages 33 to 35
+= 場景 33 至 35
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= 遊戲畫面：每位地下領主的法力和罪孽，以及其生物的等級和幸福度
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= 已儲存的關卡。每位地下領主的法力和罪孽，以及其麾下生物的等級和幸福度。
+
+Underlords
+= 地下領主
+
+Sins to spend
+= 可用罪孽
+
+Sins earned
+= 獲得的罪孽
+
+Aether points
+= 乙太點數
+
+Game screen: gems, gold and crafting materials
+= 遊戲畫面：寶石、金幣和製作材料
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= 來自模擬器或你自己主機的 grindstone.save。你的寶石、金幣和製作材料。
+
+Bat wings
+= 蝙蝠翅膀
+
+Bone dust
+= 骨粉
+
+Ectoplasm
+= 靈質
+
+Magma
+= 岩漿
+
+Bad seeds
+= 壞種子
+
+Royal crowns
+= 皇冠
+
+Game screen: experience and the size of every stack you carry
+= 遊戲畫面：經驗值和你攜帶的每一疊物品的數量
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= 《ArcaniA: Gothic 4》或《Fall of Setarrif》的 .sav 檔案。距下一級的經驗值和你攜帶的每一疊物品。存檔按編號列出物品：請根據遊戲中的持有數量辨認。
+
+Experience since the last level
+= 升級後獲得的經驗值
+
+Experience the next level takes
+= 下一級所需經驗值
+
+Game screen: progress, and the arena's tokens, level and packs
+= 遊戲畫面：進度，以及競技場的代幣、等級和卡包
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= 來自模擬器或你自己主機的 savegame.sav。你的進度，以及競技場的代幣、等級和卡包。
+
+Arena tokens
+= 競技場代幣
+
+Arena progress
+= 競技場進度
+
+Game screen: score, and the stars, best score and best time of every level
+= 遊戲畫面：分數，以及每個關卡的星數、最高分和最佳時間
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000 中的 middle.dat。你的分數，以及每個關卡的星數、最高分和最佳時間。每個關卡最多三顆星。請先關閉遊戲。
+
+Game screen: money, rank, skill points and health
+= 遊戲畫面：金錢、軍階、技能點和生命值
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Documents\\Salvation Prophecy\\Saved Games 中的 .xml 存檔。你的金錢、軍階、技能點和生命值。請先關閉遊戲。
+
+Ships destroyed
+= 擊毀的飛船
+
+Game screen: score, and the score and grade of every recipe
+= 遊戲畫面：分數，以及每個食譜的分數和評級
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= C:\\ProgramData\\Fugazo\\Cooking Academy 2 中的 profiles.xml。第一個檔案：它的分數，以及每個食譜的分數和評級。請先關閉遊戲。
+
+America
+= 美國
+
+China
+= 中國
+
+France
+= 法國
+
+India
+= 印度
+
+Italy
+= 義大利
+
+Mexico
+= 墨西哥
+
+Thailand
+= 泰國
+
+Game screen: cash and respect points
+= 遊戲畫面：現金和聲望點
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= 遊戲資料夾中 savegame 資料夾裡的 .sav 檔案。生涯模式的現金和聲望點。請先關閉遊戲。
+
+Game screen: the oil credits of both sides
+= 遊戲畫面：雙方的石油資金
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= 遊戲資料夾 KKNDLEVS 中 SURVIVER 或 EVOLVED 資料夾裡的 GAME0.SAV 至 GAME9.SAV。雙方的石油資金。請先關閉遊戲。
+
+Survivors' oil credits
+= Survivors 的石油資金
+
+Evolved oil credits
+= Evolved 的石油資金
+
+Game screen: the campaign's victory points
+= 遊戲畫面：戰役的勝利點數
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= 遊戲資料夾 SavedGames 中的 .twt 存檔。戰役的勝利點數，用來支付艦隊費用。請先關閉遊戲。
+
+Victory points
+= 勝利點數
+
+Game screen: the cash of every railroad company
+= 遊戲畫面：每家鐵路公司的現金
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= 遊戲存檔（.GAM，Second Century、Gold 和 Platinum 版為 .GM2）。每家鐵路公司的現金。請先關閉遊戲。
+
+Company cash
+= 公司現金
+
+Game screen: open shifts and stars of every restaurant
+= 遊戲畫面：每家餐廳已開放的班次和星星
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs 中的 lunchprefs.txt。每個檔案中每家餐廳哪些班次已開放、哪些已獲得星星。請先關閉遊戲。
+
+Shifts
+= 班次
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= 原版遊戲的存檔（.GM1、.GMC、.GX1 或 .GXC），位於遊戲的 GAMES 資料夾中。每位玩家的資源，英雄的技能、軍隊和寶物，以及城堡中的部隊。請先關閉遊戲。
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <關卡>_<日期>（無副檔名；名稱儲存在旁邊的 .meta 檔案中）
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
