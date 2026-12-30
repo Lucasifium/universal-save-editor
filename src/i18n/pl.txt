@@ -25481,6 +25481,9 @@ Europa Universalis III save
 Europa Universalis IV save
 = Zapis gry Europa Universalis IV
 
+Event
+= Wydarzenie
+
 Events
 = Wydarzenia
 
@@ -83438,7 +83441,7 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = Ekran gry: poziom, zdrowie i punkty magii postaci, atrybuty, poziomy umiejętności
 
-You can change the the character's level, health and magic points, attributes and skill levels.
+You can change the character's level, health and magic points, attributes and skill levels.
 = Można zmienić: poziom, zdrowie i punkty magii postaci, atrybuty, poziomy umiejętności.
 
 Max magic points
@@ -83461,3 +83464,33 @@ Game screen: money, health items and ammunition
 
 You can change the money, health items and ammunition.
 = Można zmienić: pieniądze, przedmioty leczące, amunicja.
+
+Game screen: Praxis points and experience
+= Ekran gry: punkty Praxis, doświadczenie
+
+You can change the Praxis points and experience.
+= Można zmienić: punkty Praxis, doświadczenie.
+
+Praxis points
+= Punkty Praxis
+
+XP toward next Praxis point
+= XP do następnego punktu Praxis
+
+Game screen: money, experience and skill points
+= Ekran gry: pieniądze, doświadczenie, punkty umiejętności
+
+You can change the money, experience and skill points.
+= Można zmienić: pieniądze, doświadczenie, punkty umiejętności.
+
+Very hard difficulty unlocked
+= Odblokowany bardzo trudny poziom trudności
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= Ekran gry: doświadczenie, zdrowie i energia, punkty umiejętności, odblokowane poziomy
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= Można zmienić: doświadczenie, zdrowie i energia, punkty umiejętności, odblokowane poziomy.

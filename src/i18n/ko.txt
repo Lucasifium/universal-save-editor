@@ -25481,6 +25481,9 @@ Europa Universalis III save
 Europa Universalis IV save
 = Europa Universalis IV 세이브
 
+Event
+= 이벤트
+
 Events
 = 이벤트
 
@@ -83404,7 +83407,7 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = 게임 화면: 캐릭터의 레벨, 체력, 마법 점수, 능력치, 스킬 레벨
 
-You can change the the character's level, health and magic points, attributes and skill levels.
+You can change the character's level, health and magic points, attributes and skill levels.
 = 바꿀 수 있는 값: 캐릭터의 레벨, 체력, 마법 점수, 능력치, 스킬 레벨.
 
 Max magic points
@@ -83427,3 +83430,33 @@ Game screen: money, health items and ammunition
 
 You can change the money, health items and ammunition.
 = 바꿀 수 있는 값: 돈, 회복 아이템, 탄약.
+
+Game screen: Praxis points and experience
+= 게임 화면: Praxis 포인트, 경험치
+
+You can change the Praxis points and experience.
+= 바꿀 수 있는 값: Praxis 포인트, 경험치.
+
+Praxis points
+= Praxis 포인트
+
+XP toward next Praxis point
+= 다음 Praxis 포인트까지의 XP
+
+Game screen: money, experience and skill points
+= 게임 화면: 돈, 경험치, 스킬 포인트
+
+You can change the money, experience and skill points.
+= 바꿀 수 있는 값: 돈, 경험치, 스킬 포인트.
+
+Very hard difficulty unlocked
+= 매우 어려움 난이도 잠금 해제
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= 게임 화면: 경험치, 체력과 에너지, 스킬 포인트, 잠금 해제한 레벨
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= 바꿀 수 있는 값: 경험치, 체력과 에너지, 스킬 포인트, 잠금 해제한 레벨.

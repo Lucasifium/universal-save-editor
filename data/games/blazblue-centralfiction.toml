@@ -1,0 +1,12 @@
+name = "BlazBlue: Centralfiction"
+tab = "Player"
+accent = [40, 80, 170]
+kind = "BlazBlue: Centralfiction save"
+markers = ["/Player/P$"]
+subtitle = "You can change the money."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["P$", "/Player/P$"],
+]

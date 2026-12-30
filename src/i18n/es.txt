@@ -25553,6 +25553,9 @@ Europa Universalis III save
 Europa Universalis IV save
 = Partida de Europa Universalis IV
 
+Event
+= Evento
+
 Events
 = Eventos
 
@@ -83398,7 +83401,7 @@ Structure damage
 = Daño de la estructura
 
 Computer damage
-= Daño del ordenador
+= Daño del sistema informático
 
 Power damage
 = Daño de la energía
@@ -83436,7 +83439,7 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = Pantalla del juego: nivel, salud y puntos de magia del personaje, atributos, niveles de habilidades
 
-You can change the the character's level, health and magic points, attributes and skill levels.
+You can change the character's level, health and magic points, attributes and skill levels.
 = Se puede cambiar: nivel, salud y puntos de magia del personaje, atributos, niveles de habilidades.
 
 Max magic points
@@ -83459,3 +83462,33 @@ Game screen: money, health items and ammunition
 
 You can change the money, health items and ammunition.
 = Se puede cambiar: dinero, objetos de curación, munición.
+
+Game screen: Praxis points and experience
+= Pantalla del juego: puntos Praxis, experiencia
+
+You can change the Praxis points and experience.
+= Se puede cambiar: puntos Praxis, experiencia.
+
+Praxis points
+= Puntos Praxis
+
+XP toward next Praxis point
+= EXP para el siguiente punto Praxis
+
+Game screen: money, experience and skill points
+= Pantalla del juego: dinero, experiencia, puntos de habilidad
+
+You can change the money, experience and skill points.
+= Se puede cambiar: dinero, experiencia, puntos de habilidad.
+
+Very hard difficulty unlocked
+= Dificultad muy difícil desbloqueada
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= Pantalla del juego: experiencia, salud y energía, puntos de habilidad, niveles desbloqueados
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= Se puede cambiar: experiencia, salud y energía, puntos de habilidad, niveles desbloqueados.

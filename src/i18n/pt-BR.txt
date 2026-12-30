@@ -25553,6 +25553,9 @@ Europa Universalis III save
 Europa Universalis IV save
 = Save de Europa Universalis IV
 
+Event
+= Evento
+
 Events
 = Eventos
 
@@ -83437,7 +83440,7 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = Tela do jogo: nível, saúde e pontos de magia do personagem, atributos, níveis das habilidades
 
-You can change the the character's level, health and magic points, attributes and skill levels.
+You can change the character's level, health and magic points, attributes and skill levels.
 = Dá para alterar: nível, saúde e pontos de magia do personagem, atributos, níveis das habilidades.
 
 Max magic points
@@ -83460,3 +83463,33 @@ Game screen: money, health items and ammunition
 
 You can change the money, health items and ammunition.
 = Dá para alterar: dinheiro, itens de cura, munição.
+
+Game screen: Praxis points and experience
+= Tela do jogo: pontos Praxis, experiência
+
+You can change the Praxis points and experience.
+= Dá para alterar: pontos Praxis, experiência.
+
+Praxis points
+= Pontos Praxis
+
+XP toward next Praxis point
+= XP para o próximo ponto Praxis
+
+Game screen: money, experience and skill points
+= Tela do jogo: dinheiro, experiência, pontos de habilidade
+
+You can change the money, experience and skill points.
+= Dá para alterar: dinheiro, experiência, pontos de habilidade.
+
+Very hard difficulty unlocked
+= Dificuldade muito difícil desbloqueada
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= Tela do jogo: experiência, saúde e energia, pontos de habilidade, níveis desbloqueados
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= Dá para alterar: experiência, saúde e energia, pontos de habilidade, níveis desbloqueados.

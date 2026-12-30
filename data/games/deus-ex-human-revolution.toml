@@ -1,0 +1,13 @@
+name = "Deus Ex: Human Revolution"
+tab = "Player"
+accent = [170, 120, 20]
+kind = "Deus Ex: Human Revolution save"
+markers = ["/Player/Praxis points"]
+subtitle = "You can change the Praxis points and experience."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Praxis points", "/Player/Praxis points"],
+    ["XP toward next Praxis point", "/Player/XP toward next Praxis point"],
+]

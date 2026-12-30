@@ -1161,6 +1161,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Medieval Dynasty | *Settler*: health, stamina, food and water, reputation, tax, the four technology point pools, the six skills with their unspent points, and the bag and village storage by item name. Money is the Coin item. *Villagers*: affection, mood and skills. Recipes can be unlocked all at once, and the world rules (days per season, unlimited needs and more) changed. Saves of the co-op versions have a screen of their own, with every player's needs, skills and bag, the storage, the villagers, the season, the technology points and the rules. |
 | Mega Man X DiVE Offline | *Player*: experience and the count of every item, by the game's own item numbers |
 | Mega Man X8 | *Slots*: the metals of each save slot, with its play time and date |
+| Trine | *Party*: experience, health and energy, skill points and levels unlocked. |
+| BlazBlue: Centralfiction | *Player*: money. |
+| Abyss Odyssey | *Player*: money, experience and skill points. |
+| Deus Ex: Human Revolution | *Player*: Praxis points and experience. |
 | Tomb Raider: The Angel of Darkness | *Lara*: money, health items and ammunition. |
 | The Summoning | *Character*: the character's level, health and magic points, attributes and skill levels. |
 | Obscure | *Save*: difficulty, play time and times saved. |

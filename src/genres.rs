@@ -2,6 +2,9 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Trine", "action"),
+    ("BlazBlue: Centralfiction", "action"),
+    ("Abyss Odyssey", "action"),
     ("Tomb Raider: The Angel of Darkness", "action"),
     ("The Summoning", "rpg"),
     ("Obscure", "action"),

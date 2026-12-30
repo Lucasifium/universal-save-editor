@@ -4,4 +4,4 @@
 !is|404|00e00600ff00ff00
 !is|420c0|ffffffff00000000
 General>Money|430|u32|0..4294967295
-Skill points|434|u32|0..4294967295
+General>Skill points|434|u32|0..4294967295

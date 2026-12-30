@@ -1,0 +1,21 @@
+name = "Abyss Odyssey"
+tab = "Player"
+accent = [70, 60, 130]
+kind = "Abyss Odyssey profile"
+markers = ["/Characters/Katrien/Skill points"]
+subtitle = "You can change the money, experience and skill points."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Money", "/Player/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Experience", "/Experience"],
+    ["Skill points", "/Skill points"],
+]

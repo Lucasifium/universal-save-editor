@@ -2208,7 +2208,7 @@ fn first_known<T>(saves: &[T], read: impl Fn(&T) -> Vec<u8>) -> Option<&T> {
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
     // These readers unpack the file and pack it again on their own.
-    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::ninokuni::packed(data) || fmt::console_layouts::unpacks(data) || fmt::xanadu::unpacks(data) {
+    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::ninokuni::packed(data) || fmt::console_layouts::unpacks(data) || fmt::xanadu::unpacks(data) || fmt::pc::deus_ex_hr::looks(data) || fmt::pc::abyss_odyssey::looks(data) {
         return None;
     }
     if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {

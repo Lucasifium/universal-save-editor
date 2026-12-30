@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- New game: Trine (experience, health and energy, skill points and levels unlocked).
+- New game: BlazBlue: Centralfiction (money).
+- New game: Abyss Odyssey (money, experience and skill points).
+- Deus Ex: Human Revolution has its own screen now (Praxis points and experience).
 - New game: Tomb Raider: The Angel of Darkness (money, health items and ammunition).
 - New game: The Summoning (the character's level, health and magic points, attributes and skill levels).
 - New game: Obscure (difficulty, play time and times saved).

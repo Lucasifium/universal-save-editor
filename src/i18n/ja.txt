@@ -25487,6 +25487,9 @@ Europa Universalis III save
 Europa Universalis IV save
 = Europa Universalis IV のセーブ
 
+Event
+= イベント
+
 Events
 = イベント
 
@@ -83439,7 +83442,7 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = ゲーム画面：キャラクターのレベル、体力、魔法ポイント、能力値、スキルレベル
 
-You can change the the character's level, health and magic points, attributes and skill levels.
+You can change the character's level, health and magic points, attributes and skill levels.
 = 変更できる項目：キャラクターのレベル、体力、魔法ポイント、能力値、スキルレベル。
 
 Max magic points
@@ -83462,3 +83465,33 @@ Game screen: money, health items and ammunition
 
 You can change the money, health items and ammunition.
 = 変更できる項目：お金、回復アイテム、弾薬。
+
+Game screen: Praxis points and experience
+= ゲーム画面：Praxis ポイント、経験値
+
+You can change the Praxis points and experience.
+= 変更できる項目：Praxis ポイント、経験値。
+
+Praxis points
+= Praxis ポイント
+
+XP toward next Praxis point
+= 次の Praxis ポイントまでのXP
+
+Game screen: money, experience and skill points
+= ゲーム画面：お金、経験値、スキルポイント
+
+You can change the money, experience and skill points.
+= 変更できる項目：お金、経験値、スキルポイント。
+
+Very hard difficulty unlocked
+= 難易度「とても難しい」を解放
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= ゲーム画面：経験値、体力とエネルギー、スキルポイント、解放したレベル
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= 変更できる項目：経験値、体力とエネルギー、スキルポイント、解放したレベル。

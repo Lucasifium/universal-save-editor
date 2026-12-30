@@ -234,7 +234,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let save = format!("Save {}", slot + 1);
         let date = |i: usize| le32_or_0(d, at + 4 + 4 * i);
-        b.info(&["Player", &save, "Saved on"], format!("{:04}-{:02}-{:02}", date(7), date(6), date(5)));
+        b.info(&["Player", &save, "Saved on"], format!("{:04}-{:02}-{:02}", date(7) + if date(7) < 100 { 2000 } else { 0 }, date(6), date(5)));
         values(&mut b, d, at + WORLD, |list, row, name| match list {
             "Weapons" => vec![list.into(), save.clone(), format!("{name} {row}")],
             _ => vec![list.into(), save.clone(), name.into()],
@@ -286,7 +286,7 @@ mod tests {
                     d.extend(5362u32.to_le_bytes());
                     d.extend([0; 260 + DIFFICULTY_FROM_END]);
                 }
-                _ => d.extend([0; 3]),
+                _ => d.extend([0; 4]),
             }
             let end = d.len() as u32;
             put32(&mut d, start + 4, end);

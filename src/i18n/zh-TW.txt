@@ -25481,6 +25481,9 @@ Europa Universalis III save
 Europa Universalis IV save
 = Europa Universalis IV 存檔
 
+Event
+= 事件
+
 Events
 = 事件
 
@@ -83435,7 +83438,7 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = 遊戲畫面：角色的等級、生命和魔法點、屬性、技能等級
 
-You can change the the character's level, health and magic points, attributes and skill levels.
+You can change the character's level, health and magic points, attributes and skill levels.
 = 可以修改：角色的等級、生命和魔法點、屬性、技能等級。
 
 Max magic points
@@ -83458,3 +83461,33 @@ Game screen: money, health items and ammunition
 
 You can change the money, health items and ammunition.
 = 可以修改：金錢、治療物品、彈藥。
+
+Game screen: Praxis points and experience
+= 遊戲畫面：Praxis 點數、經驗
+
+You can change the Praxis points and experience.
+= 可以修改：Praxis 點數、經驗。
+
+Praxis points
+= Praxis 點數
+
+XP toward next Praxis point
+= 距下一個 Praxis 點數的經驗值
+
+Game screen: money, experience and skill points
+= 遊戲畫面：金錢、經驗、技能點
+
+You can change the money, experience and skill points.
+= 可以修改：金錢、經驗、技能點。
+
+Very hard difficulty unlocked
+= 已解鎖「非常困難」難度
+
+P$
+= P$
+
+Game screen: experience, health and energy, skill points and levels unlocked
+= 遊戲畫面：經驗、生命和能量、技能點、已解鎖關卡
+
+You can change the experience, health and energy, skill points and levels unlocked.
+= 可以修改：經驗、生命和能量、技能點、已解鎖關卡。

@@ -6,6 +6,7 @@ use serde_json::Value;
 use std::sync::Arc;
 
 mod abuse;
+pub mod abyss_odyssey;
 mod airline_tycoon;
 mod assassins_creed_2;
 mod auryn_quest;
@@ -13,6 +14,7 @@ mod avatar;
 mod awe_adventures;
 mod behind_the_frame;
 mod blake_stone;
+mod blazblue_cf;
 mod blood_omen_2;
 mod carmageddon_2;
 mod castles2;
@@ -23,6 +25,7 @@ mod cthulhu_wasted_land;
 mod cybermage;
 mod deaths_gambit;
 mod deathwatch;
+pub mod deus_ex_hr;
 mod dinner_with_an_owl;
 mod doom_legacy;
 mod dreadout2;
@@ -114,6 +117,9 @@ pub const READERS: &[Format] = &[
     (cybermage::looks, cybermage::parse),
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
+    (abyss_odyssey::looks, abyss_odyssey::parse),
+    (blazblue_cf::looks, blazblue_cf::parse),
+    (deus_ex_hr::looks, deus_ex_hr::parse),
     (dinner_with_an_owl::looks, dinner_with_an_owl::parse),
     (dreadout2::looks, dreadout2::parse),
     (doom_legacy::looks, doom_legacy::parse),
