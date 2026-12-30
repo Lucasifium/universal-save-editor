@@ -83246,3 +83246,19 @@ shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
 
 A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
 = 任一光碟的 PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)、GameCube 存檔(.gci)或 Nintendo 64 模擬器存檔(.sra 或 .srm)。包括生命值、物品欄,以及道具箱全部 64 格的物品和數量。
+
+# src/fmt/pc/first_light.rs
+data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
+= Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 及其旁邊資料夾中的 data.save,每個存檔欄位一個資料夾。最後一個檢查點時的本能、小工具消耗的補給和難度。旁邊的 index.save 保持不變。請先關閉遊戲,並為它關閉 Steam 雲端。
+
+Game screen: instinct, gadget supplies and difficulty at the last checkpoint
+= 遊戲畫面:最後一個檢查點時的本能、小工具補給和難度
+
+Gadget supply 1
+= 小工具補給 1
+
+Gadget supply 2
+= 小工具補給 2
+
+Difficulty (0–2)
+= 難度(0–2)

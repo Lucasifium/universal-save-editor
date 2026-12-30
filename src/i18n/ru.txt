@@ -83245,3 +83245,19 @@ shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
 
 A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity.
 = Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) с любого из двух дисков, сохранение GameCube (.gci) или эмулятора Nintendo 64 (.sra или .srm). Здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством.
+
+# src/fmt/pc/first_light.rs
+data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
+= data.save в Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 и соседних папках, по одной на ячейку сохранения. Твой инстинкт, припасы, которые тратят гаджеты, и сложность на последней контрольной точке. Файл index.save рядом остаётся как есть. Сначала закрой игру и отключи для неё Steam Cloud.
+
+Game screen: instinct, gadget supplies and difficulty at the last checkpoint
+= Экран игры: инстинкт, припасы для гаджетов и сложность на последней контрольной точке
+
+Gadget supply 1
+= Припасы для гаджетов 1
+
+Gadget supply 2
+= Припасы для гаджетов 2
+
+Difficulty (0–2)
+= Сложность (0–2)
