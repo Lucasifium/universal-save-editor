@@ -116,7 +116,7 @@ mod tests {
         assert!(doc.set("/Items/Magic Flute", serde_json::Value::from(100)).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(le32(&out, 0xEF54), 99_999_999);
-        assert_eq!(out[0xEFA4], 99);
+        assert_eq!(out[0xEF94], 99);
         assert_eq!(le32(&out, 0x14), xor_sum(&out));
         assert_ne!(le32(&out, 0x14), le32(&d, 0x14));
         assert!(looks(&out));

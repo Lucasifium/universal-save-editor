@@ -34,6 +34,8 @@
 - Fixed: Bayonetta showed the counts of five items (Magic Flute, Arcade Bullet, Red Hot Shot, Broken Heart and Broken Pearl) under the wrong names.
 - Fixed: LEGO Star Wars II showed and wrote the wrong number of studs.
 
+### Fixes
+
 - Fixed: saves of other Ubisoft Connect games were listed as Avatar: Frontiers of Pandora. Far Cry 3, 5, 6, New Dawn and Primal, and Assassin's Creed Valhalla, Mirage and Shadows are listed by name now, and saves of any other Ubisoft game have an entry of their own.
 
 ## 1.2.0

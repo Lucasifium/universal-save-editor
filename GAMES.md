@@ -436,7 +436,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (172)</summary>
+<summary><strong>D</strong> (173)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1341,7 +1341,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>O</strong> (39)</summary>
+<summary><strong>O</strong> (41)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1612,7 +1612,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (232)</summary>
+<summary><strong>S</strong> (233)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2436,7 +2436,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (202)</summary>
+<summary><strong>PlayStation 2</strong> (203)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2555,10 +2555,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ninja Assault | *Missions*: completed chapters and missions and unlocked weapons. |
 | Okami (PlayStation 2) | *Amaterasu*: money, health and items. |
 | Onimusha 2: Samurai's Destiny (PlayStation 2) | *Items*: gold, items, ammunition, and gifts. |
-| Onimusha 3: Demon Siege | *Items*: souls, and Samanosuke's items and arrows in each slot. |
+| Onimusha 3: Demon Siege (PlayStation 2) | *Items*: souls, and Samanosuke's items and arrows in each slot. |
 | Onimusha Blade Warriors | *Characters*: the level, strength and soul points of every character, weapons and items. |
 | Onimusha: Dawn of Dreams | *Party*: money, weapons and items. |
-| Onimusha: Warlords | *Samanosuke*: enhancement points and items. |
+| Onimusha: Warlords (PlayStation 2) | *Samanosuke*: enhancement points and items. |
 | Pac-Man World 2 | *Pac-Man*: tokens and lives. |
 | Persona 3 (PlayStation 2) | *Protagonist*: yen, level, difficulty and the three social stats. The party's levels, stats, skills and equipment effects, the Personas you carry with their skills, every item, new weapons and armor, and Social Link ranks. Persona 3 FES works too, both The Journey and The Answer. |
 | Persona 4 (PlayStation 2) | *Protagonist*: yen, level, experience, HP, SP and the five social stats. *Personas*: the twelve slots, with level, experience, stats and skills by name. Pick a new Persona for any slot and it arrives as it starts out. *Party*: the friends' levels, HP, SP, stats and skills. *Compendium*, *Social Links* and every item by name. USA and Europe. |

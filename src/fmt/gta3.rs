@@ -406,7 +406,7 @@ mod tests {
             fix_sum(&mut d);
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
-            assert_eq!(doc.view.pointer("/Player/Health"), Some(&Value::from(100.0)));
+            assert_eq!(doc.view.pointer("/Player/Health"), Some(&Value::from(100)));
             let ammo = format!("/Weapons/{}/Ammo", l.slots[1].1);
             assert_eq!(doc.view.pointer(&ammo), Some(&Value::from(40)));
             doc.set(&ammo, Value::from(500)).unwrap();
