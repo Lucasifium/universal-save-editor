@@ -1179,9 +1179,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mega Man X DiVE Offline | *Player*: experience and the count of every item, by the game's own item numbers |
 | Mega Man X4 | *Slots*: character, max health, armor and tanks. |
 | Mega Man X8 | *Slots*: the metals of each save slot, with its play time and date |
-| Worms 2 | *Teams*: every team's results. |
-| Worms World Party | *Teams*: every team's results and special weapon. |
-| Worms Armageddon | *Teams*: unlocks and every team's results and special weapon. |
 | Mega Man X8 | *Slots*: the metals of each save slot, with its play time and date |
 | Megabonk | *Progress*: silver, gold, shop upgrades, every character's XP and runs, and a tick for each character, weapon, tome, item and skin you can unlock. *Statistics*: the totals in `stats.json`. |
 | Megadimension Neptunia VII | *Party*: credits, and each character's level, experience, HP and SP. |
@@ -2190,7 +2187,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (74)</summary>
+<summary><strong>W</strong> (77)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2259,11 +2256,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | World War II Sniper: Call to Victory | *Player*: health. *Ammo*: every kind the save lists. |
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards, from `user_progression.dat`. *Weapons*: weapon levels, from `user_firearms.dat`. |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources, from `map.wbox`. |
+| Worms 2 | *Teams*: every team's results. |
 | Worms 3D | *Weapons*, *Maps*, *Challenges*, *Game styles*, *Voices* and *Wormapedia*: unlock or lock each one. GameCube saves (`.gci`) open too. |
 | Worms 4 Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
+| Worms Armageddon | *Teams*: unlocks and every team's results and special weapon. |
 | Worms Forts: Under Siege | *Weapons*, *Missions*, *Maps*, *Hats*, *Flags*, *Gravestones*, *Game styles*, *Voices* and *Fortapedia*: unlock or lock each one |
 | Worms Revolution | *Team*: credits earned and spent, and kills, deaths, damage, wins and more for every worm. |
 | Worms Ultimate Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
+| Worms World Party | *Teams*: every team's results and special weapon. |
 | WRATH: Aeon of Ruin | *Player*: health, armor, dark armor and the ammunition of every weapon. |
 | Wreckfest | *Driver*: credits, experience and tournament fame, from `career.cres`. *Paint*: a color for each car, or one for all of them, from `cars5.ccrs`. |
 | WUCHANG: Fallen Feathers | *Wuchang*: Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage. |
