@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New game: Call of the Wild: The Angler (money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics).
+
 ### PC and console versions of the same game
 
 - Resident Evil 4 (2007): how far each weapon is tuned and the treasures you carry, in all 20 slots.
@@ -42,6 +44,13 @@
 - Fixed: Dynasty Warriors 4 for the PlayStation 2 showed the stats and weapon experience of one officer under the name of another.
 - Fixed: Bayonetta showed the counts of five items (Magic Flute, Arcade Bullet, Red Hot Shot, Broken Heart and Broken Pearl) under the wrong names.
 - Fixed: LEGO Star Wars II showed and wrote the wrong number of studs.
+
+### New screens
+
+- PC: Agent 64: Spies Never Die, Chaos Legion, Konung 2: Blood of Titans, LEGO Racers, Orcs Must Die!, Punch Club, Road Rash (1996) and Sonic CD.
+- Nintendo 3DS: Chibi-Robo! Zip Lash and Rhythm Heaven Megamix.
+- Switch: Fire Emblem Warriors and Paper Mario: The Origami King.
+- Xenoblade Chronicles for the Wii, Demon's Souls for the PlayStation 5, and Sonic CD for the Sega CD.
 
 ### Fixes
 

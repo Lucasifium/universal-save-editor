@@ -1,0 +1,8 @@
+!kind|Rhythm Heaven Megamix save
+!size|7558
+!is|0|01ef00005875000000000000000000000000000000000000
+General>Coins|2dbc|u16|0..9999
+General>Flow Balls|2dbe|u16|0..65535
+General>Onions|3006|u8|0..255
+General>Silver onions|3007|u8|0..255
+General>Gold onions|3008|u8|0..255

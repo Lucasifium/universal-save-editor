@@ -86148,3 +86148,582 @@ Slot 5: movies
 
 Slot 5: minigames
 = Slot 5: Mini oyunlar
+
+Reserves
+= Koruma alanları
+
+Gold tokens
+= Altın jetonlar
+
+Diamond tokens
+= Elmas jetonlar
+
+Legendary tokens
+= Efsanevi jetonlar
+
+Stored bait
+= Depodaki yem
+
+Gear mastery
+= Ekipman ustalığı
+
+Perfect casts
+= Kusursuz atışlar
+
+Lines snapped
+= Kopan misinalar
+
+Fish escaped
+= Kaçan balıklar
+
+Falls from a boat
+= Tekneden düşme
+
+Escaped
+= Kaçan
+
+Heaviest (kg)
+= En ağır (kg)
+
+Minnow
+= Golyan
+
+Dough
+= Hamur
+
+Hot dog
+= Sosisli
+
+Leech
+= Sülük
+
+Liver
+= Ciğer
+
+Marshmallow
+= Marşmelov
+
+Redworm
+= Kırmızı solucan
+
+Bloodworm
+= Kan kurdu
+
+Pearl barley
+= İnci arpa
+
+Starter rod
+= Başlangıç kamışı
+
+Starter reel
+= Başlangıç makarası
+
+Game screen: money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics
+= Oyun ekranı: para, XP, her koruma alanının itibarı ve kupa jetonları, yem, ekipman ustalığı ve istatistikler
+
+player_save_data in Saved Games\Avalanche Studios\CotWTheAngler\Saves, in the folder with your Steam id. Your level follows from your XP. A reserve gets its reputation once you have been there.
+= player_save_data, Saved Games\Avalanche Studios\CotWTheAngler\Saves içinde, Steam kimliğinin adını taşıyan klasördedir. Seviyeniz XP değerine bağlıdır. Bir koruma alanının itibarı, oraya gittikten sonra oluşur.
+
+Close the game first. If there are several copies of the save, change the newest one.
+= Önce oyunu kapatın. Kaydın birden fazla kopyası varsa en yenisini değiştirin.
+
+Caught in
+= Yakalandığı yer
+
+main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first.
+= main.save. Şifreler, açık bölümler ve her görevde yapılanlar. Önce oyunu kapatın.
+
+Cyphers
+= Şifreler
+
+Challenge leagues open
+= Açık meydan okuma ligleri
+
+Second campaign
+= İkinci sefer
+
+Figurine
+= Figürin
+
+Second campaign missions
+= İkinci seferin görevleri
+
+Legions
+= Lejyonlar
+
+CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first.
+= CL_UD0<N>.DAT. Aşama ile sahip olduğun ve kullandığın lejyonlar. Önce oyunu kapatın.
+
+Guilt
+= Guilt
+
+Hatred
+= Hatred
+
+Malice
+= Malice
+
+Arrogance
+= Arrogance
+
+Flawed
+= Flawed
+
+Blasphemy
+= Blasphemy
+
+Thanatos
+= Thanatos
+
+C3_SAVEDATA_<N>. Money, House watts and the open levels. Close the emulator first.
+= C3_SAVEDATA_<N>. Para, ev vatları ve açık bölümler. Önce emülatörü kapatın.
+
+House watts
+= Ev vatları
+
+World of the spaceship
+= Uzay gemisinin dünyası
+
+Level of the spaceship
+= Uzay gemisinin bölümü
+
+USR-DATA. Souls, class, the eight attributes, HP, MP and stamina.
+= USR-DATA. Ruhlar, sınıf, sekiz özellik, HP, MP ve dayanıklılık.
+
+Souls ever gained
+= Toplam kazanılan ruhlar
+
+Playthroughs finished
+= Bitirilen oynanışlar
+
+scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first.
+= scenario<N>. Altın, malzemeler ve her kahramanın seviyesi ile deneyimi. Önce emülatörü kapatın.
+
+KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first.
+= KONUNG2.SA<N>. Altın ile tüm takımın deneyimi, özellikleri ve yetenekleri. Önce oyunu kapatın.
+
+Attributes with equipment
+= Teçhizatla özellikler
+
+Mortal strike
+= Ölümcül vuruş
+
+Two-handed axe
+= Çift elli balta
+
+Two-handed club
+= Çift elli sopa
+
+Pathfinding
+= Yol bulma
+
+Identification
+= Tanımlama
+
+Village management
+= Köy yönetimi
+
+LEGORac1. Unlocked racers, circuits and Time Race tracks. Close the game first.
+= LEGORac1. Açılan yarışçılar, turnuvalar ve zaman yarışı pistleri. Önce oyunu kapatın.
+
+Captain Redbeard
+= Captain Redbeard
+
+King Kahuka
+= King Kahuka
+
+Basil the Batlord
+= Basil the Batlord
+
+Johnny Thunder
+= Johnny Thunder
+
+Baron Von Barron
+= Baron Von Barron
+
+Gypsy Moth
+= Gypsy Moth
+
+Rocket Racer
+= Rocket Racer
+
+Veronica Voltage
+= Veronica Voltage
+
+Circuits
+= Turnuvalar
+
+Circuit 2
+= Turnuva 2
+
+Circuit 3
+= Turnuva 3
+
+Circuit 4
+= Turnuva 4
+
+Circuit 5
+= Turnuva 5
+
+Circuit 6
+= Turnuva 6
+
+Circuit 7
+= Turnuva 7
+
+Time Race tracks
+= Zaman yarışı pistleri
+
+Imperial Grand Prix
+= Imperial Grand Prix
+
+Dark Forest Dash
+= Dark Forest Dash
+
+Magma Moon Marathon
+= Magma Moon Marathon
+
+Desert Adventure Dragway
+= Desert Adventure Dragway
+
+Tribal Island Trail
+= Tribal Island Trail
+
+Royal Knights Raceway
+= Royal Knights Raceway
+
+Ice Planet Pathway
+= Ice Planet Pathway
+
+Amazon Adventure Alley
+= Amazon Adventure Alley
+
+Knightmare-Athon
+= Knightmare-Athon
+
+Pirate Skull Pass
+= Pirate Skull Pass
+
+Adventure Temple Trail
+= Adventure Temple Trail
+
+Alien Rally Asteroid
+= Alien Rally Asteroid
+
+profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level. Close the game first.
+= profiles.xml. Seviyen, Kâbus modu ve her bölümün kafatasları ile en iyi puanı. Önce oyunu kapatın.
+
+Hallway
+= Hallway
+
+The Fork
+= The Fork
+
+Corner
+= Corner
+
+The Corner 2
+= The Corner 2
+
+The Bridge
+= The Bridge
+
+The Squeeze
+= The Squeeze
+
+Gateway
+= Gateway
+
+Stream
+= Stream
+
+The Balcony
+= The Balcony
+
+Hard Climb
+= Hard Climb
+
+Chokepoint
+= Chokepoint
+
+Sludge Hole
+= Sludge Hole
+
+Overpass
+= Overpass
+
+Twin Halls
+= Twin Halls
+
+The Arena
+= The Arena
+
+Stairs of Doom
+= Stairs of Doom
+
+Killing Fields
+= Killing Fields
+
+Lunch Break
+= Lunch Break
+
+Rebirth
+= Rebirth
+
+The Baths
+= The Baths
+
+Chaos Chamber
+= Chaos Chamber
+
+Great Gorge
+= Great Gorge
+
+Reverse Tower
+= Reverse Tower
+
+The Pit
+= The Pit
+
+Triple Down
+= Triple Down
+
+Nightmare skulls
+= Kâbus kafatasları
+
+Best score in Nightmare mode
+= Kâbus modunda en iyi puan
+
+data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first.
+= data00.bin. Paralar, HP, konfeti, kurtarılan Toadlar ve eşyalar. Önce emülatörü kapatın.
+
+Confetti
+= Konfeti
+
+Max confetti
+= Maks. konfeti
+
+Rescued Toads
+= Kurtarılan Toadlar
+
+Boxer
+= Boksör
+
+save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy. Close the game first.
+= save_<N>.dat. Para, yetenek puanları, güç, çeviklik, dayanıklılık, yiyecek, ruh hâli ve enerji. Önce oyunu kapatın.
+
+savedataArc.txt. Coins, Flow Balls and onions. Close the emulator first.
+= savedataArc.txt. Paralar, Flow topları ve soğanlar. Önce emülatörü kapatın.
+
+Flow Balls
+= Flow topları
+
+Silver onions
+= Gümüş soğanlar
+
+Gold onions
+= Altın soğanlar
+
+<name>.RRS. Cash, level, rider and bike. Close the game first.
+= <name>.RRS. Nakit, seviye, sürücü ve motosiklet. Önce oyunu kapatın.
+
+Bike
+= Motosiklet
+
+<name>.brm. The round, Time Stones and Good Futures. Close the emulator first.
+= <name>.brm. Raunt, Zaman Taşları ve iyi gelecekler. Önce emülatörü kapatın.
+
+Round
+= Raunt
+
+Rounds open in Time Attack
+= Zamana karşıda açık rauntlar
+
+Next Special Stage
+= Sıradaki özel bölüm
+
+Time Stones
+= Zaman Taşları
+
+Good Futures
+= İyi gelecekler
+
+Palmtree Panic
+= Palmtree Panic
+
+Collision Chaos
+= Collision Chaos
+
+Tidal Tempest
+= Tidal Tempest
+
+Quartz Quadrant
+= Quartz Quadrant
+
+Wacky Workbench
+= Wacky Workbench
+
+Stardust Speedway
+= Stardust Speedway
+
+Metallic Madness
+= Metallic Madness
+
+sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first.
+= sdata.bin. Dört kayıtlı oyun, Zaman Taşları, seçenekler ve zamana karşı süreleri. Önce oyunu kapatın.
+
+Palmtree Panic 1
+= Palmtree Panic 1
+
+Palmtree Panic 2
+= Palmtree Panic 2
+
+Collision Chaos 1
+= Collision Chaos 1
+
+Collision Chaos 2
+= Collision Chaos 2
+
+Tidal Tempest 1
+= Tidal Tempest 1
+
+Tidal Tempest 2
+= Tidal Tempest 2
+
+Quartz Quadrant 1
+= Quartz Quadrant 1
+
+Quartz Quadrant 2
+= Quartz Quadrant 2
+
+Wacky Workbench 1
+= Wacky Workbench 1
+
+Wacky Workbench 2
+= Wacky Workbench 2
+
+Stardust Speedway 1
+= Stardust Speedway 1
+
+Stardust Speedway 2
+= Stardust Speedway 2
+
+Metallic Madness 1
+= Metallic Madness 1
+
+Metallic Madness 2
+= Metallic Madness 2
+
+Spin dash
+= Spin Dash
+
+Tails unlocked
+= Tails açık
+
+Video filter
+= Görüntü filtresi
+
+Holograms destroyed
+= Yok edilen hologramlar
+
+Time Attack (seconds)
+= Zamana karşı (saniye)
+
+1st
+= 1.
+
+2nd
+= 2.
+
+3rd
+= 3.
+
+Special Stages (seconds)
+= Özel bölümler (saniye)
+
+monado0<N>. Money, the party and the level of every character. Close the emulator first.
+= monado0<N>. Para, takım ve her karakterin seviyesi. Önce emülatörü kapatın.
+
+Game screen: cyphers, the open chapters, and what is done in every mission
+= Oyun ekranı: şifreler, açık bölümler ve her görevde yapılanlar
+
+Game screen: the stage, and the legions you own and use
+= Oyun ekranı: aşama ile sahip olduğun ve kullandığın lejyonlar
+
+Game screen: money, House watts and the open levels
+= Oyun ekranı: para, ev vatları ve açık bölümler
+
+Game screen: souls, class, the eight attributes, HP, MP and stamina
+= Oyun ekranı: ruhlar, sınıf, sekiz özellik, HP, MP ve dayanıklılık
+
+Game screen: gold, materials, and the level and experience of every hero
+= Oyun ekranı: altın, malzemeler ve her kahramanın seviyesi ile deneyimi
+
+Game screen: gold, and the experience, attributes and skills of the whole party
+= Oyun ekranı: altın ile tüm takımın deneyimi, özellikleri ve yetenekleri
+
+Game screen: unlocked racers, circuits and Time Race tracks
+= Oyun ekranı: açılan yarışçılar, turnuvalar ve zaman yarışı pistleri
+
+Game screen: your level, Nightmare mode, and the skulls and best score of each level
+= Oyun ekranı: seviyen, Kâbus modu ve her bölümün kafatasları ile en iyi puanı
+
+Game screen: coins, HP, confetti, rescued Toads and items
+= Oyun ekranı: paralar, HP, konfeti, kurtarılan Toadlar ve eşyalar
+
+Game screen: money, skill points, strength, agility, stamina, food, mood and energy
+= Oyun ekranı: para, yetenek puanları, güç, çeviklik, dayanıklılık, yiyecek, ruh hâli ve enerji
+
+Game screen: coins, Flow Balls and onions
+= Oyun ekranı: paralar, Flow topları ve soğanlar
+
+Game screen: cash, level, rider and bike
+= Oyun ekranı: nakit, seviye, sürücü ve motosiklet
+
+Game screen: the four saved games, Time Stones, options and Time Attack times
+= Oyun ekranı: dört kayıtlı oyun, Zaman Taşları, seçenekler ve zamana karşı süreleri
+
+Game screen: the round, Time Stones and Good Futures
+= Oyun ekranı: raunt, Zaman Taşları ve iyi gelecekler
+
+Game screen: money, the party and the level of every character
+= Oyun ekranı: para, takım ve her karakterin seviyesi
+
+Magician
+= Büyücü
+
+Wanderer
+= Gezgin
+
+Barbarian
+= Barbar
+
+Temple Knight
+= Tapınak şövalyesi
+
+Royalty
+= Soylu
+
+Special Stage {0}
+= Özel bölüm {0}
+
+Sharp
+= Keskin
+
+Smooth
+= Yumuşak
+
+Nostalgia
+= Nostalji
+
+American
+= Amerikan
+
+Robot machines destroyed
+= Yok edilen robot makineleri
+
+Legion 1
+= Lejyon 1
+
+Legion 2
+= Lejyon 2

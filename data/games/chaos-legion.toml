@@ -1,0 +1,31 @@
+name = "Chaos Legion"
+tab = "Legions"
+accent = [120, 50, 140]
+kind = "Chaos Legion save"
+markers = ["/Legions/Thanatos"]
+subtitle = "CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first."
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Stage", "/Progress/Stage"],
+]
+
+[[sections]]
+title = "Equipped"
+rows = [
+    ["Legion 1", "/Equipped/Legion 1"],
+    ["Legion 2", "/Equipped/Legion 2"],
+]
+
+[[sections]]
+title = "Legions"
+rows = [
+    ["Guilt", "/Legions/Guilt"],
+    ["Hatred", "/Legions/Hatred"],
+    ["Malice", "/Legions/Malice"],
+    ["Arrogance", "/Legions/Arrogance"],
+    ["Flawed", "/Legions/Flawed"],
+    ["Blasphemy", "/Legions/Blasphemy"],
+    ["Thanatos", "/Legions/Thanatos"],
+]

@@ -1,0 +1,40 @@
+!kind|Sonic CD Sega CD save
+!size|2000
+!size|4000
+!size|8000
+!size|10000
+!size|12000
+!size|20000
+!size|40000
+!size|80000
+!any|40|190
+!le|40|u8|0|4|84
+!le|41|u8|5|4|84
+!le|42|u8|59|4|84
+!le|43|u8|59|4|84
+!le|193|u8|0|4|84
+!not|190|u8
+!le|2e4|u8|6
+!le|2e5|u8|21
+!is|2e6|00
+!is|2e9|000000
+!has|SEGA_CD_ROM
+@round|0=Palmtree Panic|1=Collision Chaos|2=Tidal Tempest|3=Quartz Quadrant|4=Wacky Workbench|5=Stardust Speedway|6=Metallic Madness
+@rounds|0=None|3=Palmtree Panic|6=Collision Chaos|9=Tidal Tempest|12=Quartz Quadrant|15=Wacky Workbench|18=Stardust Speedway|21=Metallic Madness
+Progress>Round|2e4|u8|@round
+Progress>Rounds open in Time Attack|2e5|u8|@rounds
+Progress>Next Special Stage|2ec|u8+1|1..7
+Time Stones>Green|2ed|b0|
+Time Stones>Orange|2ed|b1|
+Time Stones>Yellow|2ed|b2|
+Time Stones>Blue|2ed|b3|
+Time Stones>Light blue|2ed|b4|
+Time Stones>Purple|2ed|b5|
+Time Stones>Red|2ed|b6|
+Good Futures>Palmtree Panic|2e7|b0|
+Good Futures>Collision Chaos|2e7|b1|
+Good Futures>Tidal Tempest|2e7|b2|
+Good Futures>Quartz Quadrant|2e7|b3|
+Good Futures>Wacky Workbench|2e7|b4|
+Good Futures>Stardust Speedway|2e7|b5|
+Good Futures>Metallic Madness|2e7|b6|

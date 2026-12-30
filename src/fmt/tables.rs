@@ -64,6 +64,9 @@
 //!   and what goes over 65,535 counts as 1 in the next step.
 //! - `!twinsum|4|944|0`: the sum of the bytes as numbers from -128 to 127, a u16, and behind it
 //!   the same with every bit turned over. Its own four bytes count as -2, as they add up to that.
+//! - `!pagesum|0|1600|80`: from 0 to 0x1600, the last byte of every 0x80 is the sum of the others.
+//! - `!roadrash|4|a0|0`: Road Rash's u32: the sum of the bytes, that of the odd places less that of the even ones,
+//!   and the sum of each byte times how many are left.
 //! - `!u16bytes|48|16880|40`: the sum of all u16s, kept as two u32s at 0x40: its second byte, then its first.
 //! - `!mc02|20b4|67c9|20a4`: the sum in EA's MC02 files, a u32.
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
@@ -145,7 +148,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/cabelas_big_game_hunter.txt"),
     include_str!("tables/caesar_2.txt"),
     include_str!("tables/champions_of_norrath.txt"),
+    include_str!("tables/chaos_legion.txt"),
     include_str!("tables/chibi_robo.txt"),
+    include_str!("tables/chibi_robo_zip_lash.txt"),
     include_str!("tables/children_of_mana.txt"),
     include_str!("tables/code_geass.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
@@ -205,6 +210,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/final_fantasy_4_advance.txt"),
     include_str!("tables/final_fantasy_6_advance.txt"),
     include_str!("tables/final_fantasy_explorers.txt"),
+    include_str!("tables/fire_emblem_warriors.txt"),
     include_str!("tables/force_unleashed.txt"),
     include_str!("tables/fist_of_mars.txt"),
     include_str!("tables/forbidden_memories.txt"),
@@ -247,6 +253,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/kirby_64.txt"),
     include_str!("tables/kirbys_blowout_blast.txt"),
     include_str!("tables/klonoa_2.txt"),
+    include_str!("tables/konung_2.txt"),
     include_str!("tables/kurukuru_kururin_a.txt"),
     include_str!("tables/kurukuru_kururin_b.txt"),
     include_str!("tables/lagoon.txt"),
@@ -257,6 +264,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/legend_of_korra.txt"),
     include_str!("tables/legacy_of_darkness.txt"),
+    include_str!("tables/lego_racers.txt"),
     include_str!("tables/lego_star_wars_2.txt"),
     include_str!("tables/lego_star_wars_2_gc.txt"),
     include_str!("tables/lego_star_wars_gc.txt"),
@@ -340,6 +348,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/resident_evil_survivor.txt"),
     include_str!("tables/reunion.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
+    include_str!("tables/rhythm_heaven_megamix.txt"),
+    include_str!("tables/road_rash.txt"),
     include_str!("tables/road_rash_64.txt"),
     include_str!("tables/robot_wars.txt"),
     include_str!("tables/rocket_slime.txt"),
@@ -378,6 +388,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/sly_cooper_2_vita.txt"),
     include_str!("tables/sly_cooper_3.txt"),
     include_str!("tables/sonic_2006.txt"),
+    include_str!("tables/sonic_cd.txt"),
+    include_str!("tables/sonic_cd_sega_cd.txt"),
     include_str!("tables/sonic_frontiers.txt"),
     include_str!("tables/sonic_rush_adventure.txt"),
     include_str!("tables/soul_blazer.txt"),
@@ -449,6 +461,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/wild_arms_3.txt"),
     include_str!("tables/wild_arms_5.txt"),
     include_str!("tables/wild_arms_alter_code_f.txt"),
+    include_str!("tables/xenoblade_wii.txt"),
     include_str!("tables/yanya_caballista.txt"),
     include_str!("tables/yugioh_reshef.txt"),
     include_str!("tables/yugioh_sacred_cards.txt"),
@@ -553,6 +566,7 @@ enum How {
     XorShift,
     Twin,
     Carry,
+    RoadRash,
 }
 
 /// Further copies of a part of the save, each `on` bytes after the one before it.
@@ -693,6 +707,13 @@ impl Sum {
                 let sum = part.fold(inside, |sum, (b, _)| sum.wrapping_add((*b as i8).into())) as u16;
                 u32::from(sum) | u32::from(!sum) << 16
             }
+            How::RoadRash => {
+                let count = |f: fn(u32, u32) -> u32| part.iter().zip(0..).fold(0, |sum: u32, (b, i)| sum.wrapping_add(f(i, u32::from(*b))));
+                let all = count(|_, b| b);
+                let odd = count(|i, b| if i % 2 == 0 { b.wrapping_neg() } else { b });
+                let placed = (part.len() as u32).wrapping_mul(all).wrapping_sub(count(|i, b| i * b));
+                (odd << 16 | all & 0xFFFF) ^ placed
+            }
             How::Crc16Back => {
                 let start = (part.len() as u16 - 1) & 0xFF;
                 let back: Vec<u8> = part.iter().rev().copied().collect();
@@ -816,6 +837,12 @@ impl Table {
                 "cartridge" => t.file_checks.push(Check::Cartridge),
                 "skip" => t.skip = h(1)?..h(1)? + h(2)?,
                 "whole" => whole = true,
+                "pagesum" => {
+                    let page = h(3)?;
+                    let how = How::Add { unit: 1, negative: false, signed: false, plus: 0 };
+                    let sums = (h(1)?..h(2)?).step_by(page).map(|from| Sum { how: how.clone(), optional, from, to: from + page - 1, at: from + page - 1, size: 1 });
+                    t.sums.extend(sums);
+                }
                 name => {
                     let sum = match name {
                         "sum" | "negsum" | "xor" | "signed" => {
@@ -837,6 +864,7 @@ impl Table {
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "turnxor" => Sum { optional, how: How::TurnXor { start: h(4)? as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "carrysum" => Sum { optional, how: How::Carry, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "roadrash" => Sum { optional, how: How::RoadRash, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "twinsum" => Sum { optional, how: How::Twin, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "xorshift" => Sum { optional, how: How::XorShift, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "xorplace" => Sum { optional, how: How::XorPlace, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },

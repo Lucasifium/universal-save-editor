@@ -1,0 +1,38 @@
+name = "Sonic CD (Sega CD)"
+tab = "Progress"
+accent = [40, 90, 200]
+kind = "Sonic CD Sega CD save"
+markers = ["/Progress/Rounds open in Time Attack", "/Good Futures"]
+subtitle = "<name>.brm. The round, Time Stones and Good Futures. Close the emulator first."
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Round", "/Progress/Round"],
+    ["Rounds open in Time Attack", "/Progress/Rounds open in Time Attack"],
+    ["Next Special Stage", "/Progress/Next Special Stage"],
+]
+
+[[sections]]
+title = "Time Stones"
+rows = [
+    ["Green", "/Time Stones/Green"],
+    ["Orange", "/Time Stones/Orange"],
+    ["Yellow", "/Time Stones/Yellow"],
+    ["Blue", "/Time Stones/Blue"],
+    ["Light blue", "/Time Stones/Light blue"],
+    ["Purple", "/Time Stones/Purple"],
+    ["Red", "/Time Stones/Red"],
+]
+
+[[sections]]
+title = "Good Futures"
+rows = [
+    ["Palmtree Panic", "/Good Futures/Palmtree Panic"],
+    ["Collision Chaos", "/Good Futures/Collision Chaos"],
+    ["Tidal Tempest", "/Good Futures/Tidal Tempest"],
+    ["Quartz Quadrant", "/Good Futures/Quartz Quadrant"],
+    ["Wacky Workbench", "/Good Futures/Wacky Workbench"],
+    ["Stardust Speedway", "/Good Futures/Stardust Speedway"],
+    ["Metallic Madness", "/Good Futures/Metallic Madness"],
+]

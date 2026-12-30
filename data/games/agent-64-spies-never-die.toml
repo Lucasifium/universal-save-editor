@@ -1,0 +1,53 @@
+name = "Agent 64: Spies Never Die"
+tab = "Campaign"
+accent = [60, 110, 80]
+markers = ["/MainCampaignData/StageSet", "/arenaGunUnlock", "/ChallengeLeagueUnlocked"]
+subtitle = "main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first."
+tiles = [
+    ["Cyphers", "/MainCampaignData/Cyphers"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Cyphers", "/MainCampaignData/Cyphers"],
+    ["Chapters open", "/MainCampaignData/ChapterUnlocked"],
+    ["Challenge leagues open", "/ChallengeLeagueUnlocked"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/MainCampaignData/StageSet"
+name = []
+cols = [
+    ["Easy", "/Easy"],
+    ["Normal", "/Normal"],
+    ["Hard", "/Hard"],
+    ["Figurine", "/Figurine"],
+    ["Cyphers", "/CyphersGot"],
+]
+names = [
+    ["#", "Mission {0}"],
+]
+
+[[sections]]
+title = "Second campaign"
+rows = [
+    ["Cyphers", "/SecondCampaignData/Cyphers"],
+    ["Chapters open", "/SecondCampaignData/ChapterUnlocked"],
+]
+
+[[tables]]
+title = "Second campaign missions"
+path = "/SecondCampaignData/StageSet"
+name = []
+cols = [
+    ["Easy", "/Easy"],
+    ["Normal", "/Normal"],
+    ["Hard", "/Hard"],
+    ["Figurine", "/Figurine"],
+    ["Cyphers", "/CyphersGot"],
+]
+names = [
+    ["#", "Mission {0}"],
+]

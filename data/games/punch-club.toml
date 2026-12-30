@@ -1,0 +1,34 @@
+name = "Punch Club"
+tab = "Boxer"
+accent = [180, 70, 50]
+markers = ["/ch/_char_res/_res_type", "/ch/all_leagues"]
+subtitle = "save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy. Close the game first."
+tiles = [
+    ["Money", "/ch/_char_res/^_res_type=_money/_res_v"],
+    ["Skill points", "/ch/_char_res/^_res_type=_sp/_res_v"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/ch/_char_res/^_res_type=_money/_res_v"],
+    ["Skill points", "/ch/_char_res/^_res_type=_sp/_res_v"],
+    ["Fame", "/ch/_char_res/^_res_type=_fame/_res_v"],
+]
+
+[[sections]]
+title = "Attribute points"
+rows = [
+    ["Strength", "/ch/_char_res/^_res_type=_str/_res_v"],
+    ["Agility", "/ch/_char_res/^_res_type=_agl/_res_v"],
+    ["Stamina", "/ch/_char_res/^_res_type=_stm/_res_v"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Health", "/ch/_char_res/^_res_type=_hp/_res_v"],
+    ["Food", "/ch/_char_res/^_res_type=_hunger/_res_v"],
+    ["Mood", "/ch/_char_res/^_res_type=_mood/_res_v"],
+    ["Energy", "/ch/_char_res/^_res_type=_energy/_res_v"],
+]

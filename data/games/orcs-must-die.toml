@@ -1,0 +1,152 @@
+name = "Orcs Must Die!"
+tab = "Progress"
+accent = [90, 140, 60]
+kind = "XML"
+markers = ["/Profiles/Profile/Entry/=?@key=CharacterLevel/Data/#text", "/Profiles/Profile/Entry/=?@key=Nightmare/Data/#text"]
+subtitle = "profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level. Close the game first."
+tiles = [
+    ["Level", "/Profiles/Profile/Entry/=?@key=CharacterLevel/Data/#text"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Level", "/Profiles/Profile/Entry/=?@key=CharacterLevel/Data/#text"],
+    ["Nightmare", "/Profiles/Profile/Entry/=?@key=Nightmare/Data/#text"],
+]
+
+[[sections]]
+title = "Skulls"
+rows = [
+    ["Hallway", "/Profiles/Profile/Entry/=?@key=LevelStat|Hallway|1/Data/#text"],
+    ["The Fork", "/Profiles/Profile/Entry/=?@key=LevelStat|The Fork|1/Data/#text"],
+    ["Corner", "/Profiles/Profile/Entry/=?@key=LevelStat|Corner|1/Data/#text"],
+    ["The Corner 2", "/Profiles/Profile/Entry/=?@key=LevelStat|The Corner 2|1/Data/#text"],
+    ["The Bridge", "/Profiles/Profile/Entry/=?@key=LevelStat|The Bridge|1/Data/#text"],
+    ["The Squeeze", "/Profiles/Profile/Entry/=?@key=LevelStat|The Squeeze|1/Data/#text"],
+    ["Library", "/Profiles/Profile/Entry/=?@key=LevelStat|Library|1/Data/#text"],
+    ["Gateway", "/Profiles/Profile/Entry/=?@key=LevelStat|Gateway|1/Data/#text"],
+    ["Stream", "/Profiles/Profile/Entry/=?@key=LevelStat|Stream|1/Data/#text"],
+    ["Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|Tower|1/Data/#text"],
+    ["The Balcony", "/Profiles/Profile/Entry/=?@key=LevelStat|The Balcony|1/Data/#text"],
+    ["Hard Climb", "/Profiles/Profile/Entry/=?@key=LevelStat|Hard Climb|1/Data/#text"],
+    ["Chokepoint", "/Profiles/Profile/Entry/=?@key=LevelStat|Chokepoint|1/Data/#text"],
+    ["Sludge Hole", "/Profiles/Profile/Entry/=?@key=LevelStat|Sludge Hole|1/Data/#text"],
+    ["Overpass", "/Profiles/Profile/Entry/=?@key=LevelStat|Overpass|1/Data/#text"],
+    ["Twin Halls", "/Profiles/Profile/Entry/=?@key=LevelStat|Twin Halls|1/Data/#text"],
+    ["The Arena", "/Profiles/Profile/Entry/=?@key=LevelStat|The Arena|1/Data/#text"],
+    ["Stairs of Doom", "/Profiles/Profile/Entry/=?@key=LevelStat|Stairs of Doom|1/Data/#text"],
+    ["Killing Fields", "/Profiles/Profile/Entry/=?@key=LevelStat|Killing Fields|1/Data/#text"],
+    ["Lunch Break", "/Profiles/Profile/Entry/=?@key=LevelStat|Lunch Break|1/Data/#text"],
+    ["Rebirth", "/Profiles/Profile/Entry/=?@key=LevelStat|Rebirth|1/Data/#text"],
+    ["The Baths", "/Profiles/Profile/Entry/=?@key=LevelStat|The Baths|1/Data/#text"],
+    ["Chaos Chamber", "/Profiles/Profile/Entry/=?@key=LevelStat|Chaos Chamber|1/Data/#text"],
+    ["Finale", "/Profiles/Profile/Entry/=?@key=LevelStat|Finale|1/Data/#text"],
+    ["Double Trouble", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC020_DoubleTrouble|1/Data/#text"],
+    ["Great Gorge", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC021_GreatGorge|1/Data/#text"],
+    ["Reverse Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC022_ReverseTower|1/Data/#text"],
+    ["The Pit", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC023_ThePit|1/Data/#text"],
+    ["Triple Down", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC024_TripleDown|1/Data/#text"],
+]
+
+[[sections]]
+title = "Nightmare skulls"
+rows = [
+    ["Hallway", "/Profiles/Profile/Entry/=?@key=LevelStat|Hallway|6/Data/#text"],
+    ["The Fork", "/Profiles/Profile/Entry/=?@key=LevelStat|The Fork|6/Data/#text"],
+    ["Corner", "/Profiles/Profile/Entry/=?@key=LevelStat|Corner|6/Data/#text"],
+    ["The Corner 2", "/Profiles/Profile/Entry/=?@key=LevelStat|The Corner 2|6/Data/#text"],
+    ["The Bridge", "/Profiles/Profile/Entry/=?@key=LevelStat|The Bridge|6/Data/#text"],
+    ["The Squeeze", "/Profiles/Profile/Entry/=?@key=LevelStat|The Squeeze|6/Data/#text"],
+    ["Library", "/Profiles/Profile/Entry/=?@key=LevelStat|Library|6/Data/#text"],
+    ["Gateway", "/Profiles/Profile/Entry/=?@key=LevelStat|Gateway|6/Data/#text"],
+    ["Stream", "/Profiles/Profile/Entry/=?@key=LevelStat|Stream|6/Data/#text"],
+    ["Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|Tower|6/Data/#text"],
+    ["The Balcony", "/Profiles/Profile/Entry/=?@key=LevelStat|The Balcony|6/Data/#text"],
+    ["Hard Climb", "/Profiles/Profile/Entry/=?@key=LevelStat|Hard Climb|6/Data/#text"],
+    ["Chokepoint", "/Profiles/Profile/Entry/=?@key=LevelStat|Chokepoint|6/Data/#text"],
+    ["Sludge Hole", "/Profiles/Profile/Entry/=?@key=LevelStat|Sludge Hole|6/Data/#text"],
+    ["Overpass", "/Profiles/Profile/Entry/=?@key=LevelStat|Overpass|6/Data/#text"],
+    ["Twin Halls", "/Profiles/Profile/Entry/=?@key=LevelStat|Twin Halls|6/Data/#text"],
+    ["The Arena", "/Profiles/Profile/Entry/=?@key=LevelStat|The Arena|6/Data/#text"],
+    ["Stairs of Doom", "/Profiles/Profile/Entry/=?@key=LevelStat|Stairs of Doom|6/Data/#text"],
+    ["Killing Fields", "/Profiles/Profile/Entry/=?@key=LevelStat|Killing Fields|6/Data/#text"],
+    ["Lunch Break", "/Profiles/Profile/Entry/=?@key=LevelStat|Lunch Break|6/Data/#text"],
+    ["Rebirth", "/Profiles/Profile/Entry/=?@key=LevelStat|Rebirth|6/Data/#text"],
+    ["The Baths", "/Profiles/Profile/Entry/=?@key=LevelStat|The Baths|6/Data/#text"],
+    ["Chaos Chamber", "/Profiles/Profile/Entry/=?@key=LevelStat|Chaos Chamber|6/Data/#text"],
+    ["Finale", "/Profiles/Profile/Entry/=?@key=LevelStat|Finale|6/Data/#text"],
+    ["Double Trouble", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC020_DoubleTrouble|6/Data/#text"],
+    ["Great Gorge", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC021_GreatGorge|6/Data/#text"],
+    ["Reverse Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC022_ReverseTower|6/Data/#text"],
+    ["The Pit", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC023_ThePit|6/Data/#text"],
+    ["Triple Down", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC024_TripleDown|6/Data/#text"],
+]
+
+[[sections]]
+title = "Best score"
+rows = [
+    ["Hallway", "/Profiles/Profile/Entry/=?@key=LevelStat|Hallway|0/Data/#text"],
+    ["The Fork", "/Profiles/Profile/Entry/=?@key=LevelStat|The Fork|0/Data/#text"],
+    ["Corner", "/Profiles/Profile/Entry/=?@key=LevelStat|Corner|0/Data/#text"],
+    ["The Corner 2", "/Profiles/Profile/Entry/=?@key=LevelStat|The Corner 2|0/Data/#text"],
+    ["The Bridge", "/Profiles/Profile/Entry/=?@key=LevelStat|The Bridge|0/Data/#text"],
+    ["The Squeeze", "/Profiles/Profile/Entry/=?@key=LevelStat|The Squeeze|0/Data/#text"],
+    ["Library", "/Profiles/Profile/Entry/=?@key=LevelStat|Library|0/Data/#text"],
+    ["Gateway", "/Profiles/Profile/Entry/=?@key=LevelStat|Gateway|0/Data/#text"],
+    ["Stream", "/Profiles/Profile/Entry/=?@key=LevelStat|Stream|0/Data/#text"],
+    ["Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|Tower|0/Data/#text"],
+    ["The Balcony", "/Profiles/Profile/Entry/=?@key=LevelStat|The Balcony|0/Data/#text"],
+    ["Hard Climb", "/Profiles/Profile/Entry/=?@key=LevelStat|Hard Climb|0/Data/#text"],
+    ["Chokepoint", "/Profiles/Profile/Entry/=?@key=LevelStat|Chokepoint|0/Data/#text"],
+    ["Sludge Hole", "/Profiles/Profile/Entry/=?@key=LevelStat|Sludge Hole|0/Data/#text"],
+    ["Overpass", "/Profiles/Profile/Entry/=?@key=LevelStat|Overpass|0/Data/#text"],
+    ["Twin Halls", "/Profiles/Profile/Entry/=?@key=LevelStat|Twin Halls|0/Data/#text"],
+    ["The Arena", "/Profiles/Profile/Entry/=?@key=LevelStat|The Arena|0/Data/#text"],
+    ["Stairs of Doom", "/Profiles/Profile/Entry/=?@key=LevelStat|Stairs of Doom|0/Data/#text"],
+    ["Killing Fields", "/Profiles/Profile/Entry/=?@key=LevelStat|Killing Fields|0/Data/#text"],
+    ["Lunch Break", "/Profiles/Profile/Entry/=?@key=LevelStat|Lunch Break|0/Data/#text"],
+    ["Rebirth", "/Profiles/Profile/Entry/=?@key=LevelStat|Rebirth|0/Data/#text"],
+    ["The Baths", "/Profiles/Profile/Entry/=?@key=LevelStat|The Baths|0/Data/#text"],
+    ["Chaos Chamber", "/Profiles/Profile/Entry/=?@key=LevelStat|Chaos Chamber|0/Data/#text"],
+    ["Finale", "/Profiles/Profile/Entry/=?@key=LevelStat|Finale|0/Data/#text"],
+    ["Double Trouble", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC020_DoubleTrouble|0/Data/#text"],
+    ["Great Gorge", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC021_GreatGorge|0/Data/#text"],
+    ["Reverse Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC022_ReverseTower|0/Data/#text"],
+    ["The Pit", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC023_ThePit|0/Data/#text"],
+    ["Triple Down", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC024_TripleDown|0/Data/#text"],
+]
+
+[[sections]]
+title = "Best score in Nightmare mode"
+rows = [
+    ["Hallway", "/Profiles/Profile/Entry/=?@key=LevelStat|Hallway|5/Data/#text"],
+    ["The Fork", "/Profiles/Profile/Entry/=?@key=LevelStat|The Fork|5/Data/#text"],
+    ["Corner", "/Profiles/Profile/Entry/=?@key=LevelStat|Corner|5/Data/#text"],
+    ["The Corner 2", "/Profiles/Profile/Entry/=?@key=LevelStat|The Corner 2|5/Data/#text"],
+    ["The Bridge", "/Profiles/Profile/Entry/=?@key=LevelStat|The Bridge|5/Data/#text"],
+    ["The Squeeze", "/Profiles/Profile/Entry/=?@key=LevelStat|The Squeeze|5/Data/#text"],
+    ["Library", "/Profiles/Profile/Entry/=?@key=LevelStat|Library|5/Data/#text"],
+    ["Gateway", "/Profiles/Profile/Entry/=?@key=LevelStat|Gateway|5/Data/#text"],
+    ["Stream", "/Profiles/Profile/Entry/=?@key=LevelStat|Stream|5/Data/#text"],
+    ["Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|Tower|5/Data/#text"],
+    ["The Balcony", "/Profiles/Profile/Entry/=?@key=LevelStat|The Balcony|5/Data/#text"],
+    ["Hard Climb", "/Profiles/Profile/Entry/=?@key=LevelStat|Hard Climb|5/Data/#text"],
+    ["Chokepoint", "/Profiles/Profile/Entry/=?@key=LevelStat|Chokepoint|5/Data/#text"],
+    ["Sludge Hole", "/Profiles/Profile/Entry/=?@key=LevelStat|Sludge Hole|5/Data/#text"],
+    ["Overpass", "/Profiles/Profile/Entry/=?@key=LevelStat|Overpass|5/Data/#text"],
+    ["Twin Halls", "/Profiles/Profile/Entry/=?@key=LevelStat|Twin Halls|5/Data/#text"],
+    ["The Arena", "/Profiles/Profile/Entry/=?@key=LevelStat|The Arena|5/Data/#text"],
+    ["Stairs of Doom", "/Profiles/Profile/Entry/=?@key=LevelStat|Stairs of Doom|5/Data/#text"],
+    ["Killing Fields", "/Profiles/Profile/Entry/=?@key=LevelStat|Killing Fields|5/Data/#text"],
+    ["Lunch Break", "/Profiles/Profile/Entry/=?@key=LevelStat|Lunch Break|5/Data/#text"],
+    ["Rebirth", "/Profiles/Profile/Entry/=?@key=LevelStat|Rebirth|5/Data/#text"],
+    ["The Baths", "/Profiles/Profile/Entry/=?@key=LevelStat|The Baths|5/Data/#text"],
+    ["Chaos Chamber", "/Profiles/Profile/Entry/=?@key=LevelStat|Chaos Chamber|5/Data/#text"],
+    ["Finale", "/Profiles/Profile/Entry/=?@key=LevelStat|Finale|5/Data/#text"],
+    ["Double Trouble", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC020_DoubleTrouble|5/Data/#text"],
+    ["Great Gorge", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC021_GreatGorge|5/Data/#text"],
+    ["Reverse Tower", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC022_ReverseTower|5/Data/#text"],
+    ["The Pit", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC023_ThePit|5/Data/#text"],
+    ["Triple Down", "/Profiles/Profile/Entry/=?@key=LevelStat|DLC024_TripleDown|5/Data/#text"],
+]

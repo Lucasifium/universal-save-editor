@@ -1,0 +1,39 @@
+name = "Demon's Souls (PS5)"
+tab = "Character"
+accent = [90, 110, 130]
+kind = "Demon's Souls (PS5) save"
+markers = ["/Character/Souls", "/Attributes/Luck"]
+subtitle = "USR-DATA. Souls, class, the eight attributes, HP, MP and stamina."
+tiles = [
+    ["Souls", "/Character/Souls"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Souls", "/Character/Souls"],
+    ["Souls ever gained", "/Character/Souls ever gained"],
+    ["Class", "/Character/Class"],
+    ["Playthroughs finished", "/Character/Playthroughs finished"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Vitality", "/Attributes/Vitality"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Endurance", "/Attributes/Endurance"],
+    ["Strength", "/Attributes/Strength"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Magic", "/Attributes/Magic"],
+    ["Faith", "/Attributes/Faith"],
+    ["Luck", "/Attributes/Luck"],
+]
+
+[[sections]]
+title = "Health"
+rows = [
+    ["HP", "/Health/HP"],
+    ["MP", "/Health/MP"],
+    ["Stamina", "/Health/Stamina"],
+]

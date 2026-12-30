@@ -1,0 +1,18 @@
+!kind|Chaos Legion save
+!size|250
+!game
+!not|0|u32
+!is|4|0000000000000000
+!is|220|0000000000000000000000000000000000000000000000000000000000000000
+!is|130|00000000000000000000000000000000
+@legion|255=Empty|0=Guilt|1=Hatred|2=Malice|4=Arrogance|5=Flawed|6=Blasphemy|7=Thanatos
+Progress>Stage|201|u8|0..255
+Equipped>Legion 1|16|u8|@legion
+Equipped>Legion 2|17|u8|@legion
+Legions>Guilt|15|b0|
+Legions>Hatred|15|b1|
+Legions>Malice|15|b2|
+Legions>Arrogance|15|b4|
+Legions>Flawed|15|b5|
+Legions>Blasphemy|15|b6|
+Legions>Thanatos|15|b7|

@@ -1,0 +1,84 @@
+name = "Sonic CD"
+tab = "Games"
+accent = [40, 90, 200]
+kind = "Sonic CD save"
+markers = ["/Options/Spin dash"]
+subtitle = "sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first."
+
+[[tables]]
+title = "Games"
+path = "/Games"
+name = []
+cols = [
+    ["Character", "/Character"],
+    ["Stage", "/Stage"],
+    ["Lives", "/Lives"],
+    ["Score", "/Score"],
+    ["Next Special Stage", "/Next Special Stage"],
+    ["Holograms destroyed", "/Holograms destroyed"],
+]
+
+[[tables]]
+title = "Time Stones"
+path = "/Time Stones"
+name = []
+cols = [
+    ["Green", "/Green"],
+    ["Orange", "/Orange"],
+    ["Yellow", "/Yellow"],
+    ["Blue", "/Blue"],
+    ["Light blue", "/Light blue"],
+    ["Purple", "/Purple"],
+    ["Red", "/Red"],
+]
+
+[[tables]]
+title = "Robot machines destroyed"
+path = "/Robot machines destroyed"
+name = []
+cols = [
+    ["Palmtree Panic 1", "/Palmtree Panic 1"],
+    ["Palmtree Panic 2", "/Palmtree Panic 2"],
+    ["Collision Chaos 1", "/Collision Chaos 1"],
+    ["Collision Chaos 2", "/Collision Chaos 2"],
+    ["Tidal Tempest 1", "/Tidal Tempest 1"],
+    ["Tidal Tempest 2", "/Tidal Tempest 2"],
+    ["Quartz Quadrant 1", "/Quartz Quadrant 1"],
+    ["Quartz Quadrant 2", "/Quartz Quadrant 2"],
+    ["Wacky Workbench 1", "/Wacky Workbench 1"],
+    ["Wacky Workbench 2", "/Wacky Workbench 2"],
+    ["Stardust Speedway 1", "/Stardust Speedway 1"],
+    ["Stardust Speedway 2", "/Stardust Speedway 2"],
+    ["Metallic Madness 1", "/Metallic Madness 1"],
+    ["Metallic Madness 2", "/Metallic Madness 2"],
+]
+
+[[sections]]
+title = "Options"
+rows = [
+    ["Spin dash", "/Options/Spin dash"],
+    ["Tails unlocked", "/Options/Tails unlocked"],
+    ["Video filter", "/Options/Video filter"],
+    ["Soundtrack", "/Options/Soundtrack"],
+    ["Rounds open in Time Attack", "/Options/Rounds open in Time Attack"],
+]
+
+[[tables]]
+title = "Time Attack (seconds)"
+path = "/Time Attack"
+name = []
+cols = [
+    ["1st", "/1st"],
+    ["2nd", "/2nd"],
+    ["3rd", "/3rd"],
+]
+
+[[tables]]
+title = "Special Stages (seconds)"
+path = "/Special Stage times"
+name = []
+cols = [
+    ["1st", "/1st"],
+    ["2nd", "/2nd"],
+    ["3rd", "/3rd"],
+]

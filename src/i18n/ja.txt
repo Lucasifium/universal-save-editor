@@ -86152,3 +86152,582 @@ Slot 5: movies
 
 Slot 5: minigames
 = スロット 5: ミニゲーム
+
+Reserves
+= 保護区
+
+Gold tokens
+= ゴールドトークン
+
+Diamond tokens
+= ダイヤモンドトークン
+
+Legendary tokens
+= レジェンダリートークン
+
+Stored bait
+= 保管中の餌
+
+Gear mastery
+= 装備の熟練度
+
+Perfect casts
+= 完璧なキャスト
+
+Lines snapped
+= 切れたライン
+
+Fish escaped
+= 逃げた魚
+
+Falls from a boat
+= ボートからの転落
+
+Escaped
+= 逃げた数
+
+Heaviest (kg)
+= 最重量 (kg)
+
+Minnow
+= ミノー
+
+Dough
+= 練り餌
+
+Hot dog
+= ホットドッグ
+
+Leech
+= ヒル
+
+Liver
+= レバー
+
+Marshmallow
+= マシュマロ
+
+Redworm
+= レッドワーム
+
+Bloodworm
+= アカムシ
+
+Pearl barley
+= 精白大麦
+
+Starter rod
+= 初期ロッド
+
+Starter reel
+= 初期リール
+
+Game screen: money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics
+= ゲーム画面：所持金、経験値、各保護区の評判とトロフィートークン、餌、装備の熟練度、統計
+
+player_save_data in Saved Games\Avalanche Studios\CotWTheAngler\Saves, in the folder with your Steam id. Your level follows from your XP. A reserve gets its reputation once you have been there.
+= player_save_data は Saved Games\Avalanche Studios\CotWTheAngler\Saves の、Steam ID のフォルダーにあります。レベルは経験値で決まります。保護区の評判は、一度訪れると表示されます。
+
+Close the game first. If there are several copies of the save, change the newest one.
+= 先にゲームを閉じてください。セーブのコピーが複数ある場合は、最新のものを変更してください。
+
+Caught in
+= 釣った場所
+
+main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first.
+= main.save。暗号、開放済みのチャプター、各ミッションの達成状況。先にゲームを閉じてください。
+
+Cyphers
+= 暗号
+
+Challenge leagues open
+= 開放済みのチャレンジリーグ
+
+Second campaign
+= 2つ目のキャンペーン
+
+Figurine
+= フィギュア
+
+Second campaign missions
+= 2つ目のキャンペーンのミッション
+
+Legions
+= レギオン
+
+CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first.
+= CL_UD0<N>.DAT。ステージと、所持・使用しているレギオン。先にゲームを閉じてください。
+
+Guilt
+= Guilt
+
+Hatred
+= Hatred
+
+Malice
+= Malice
+
+Arrogance
+= Arrogance
+
+Flawed
+= Flawed
+
+Blasphemy
+= Blasphemy
+
+Thanatos
+= Thanatos
+
+C3_SAVEDATA_<N>. Money, House watts and the open levels. Close the emulator first.
+= C3_SAVEDATA_<N>。お金、ハウスワット、開放済みのステージ。先にエミュレーターを閉じてください。
+
+House watts
+= ハウスワット
+
+World of the spaceship
+= 宇宙船のワールド
+
+Level of the spaceship
+= 宇宙船のステージ
+
+USR-DATA. Souls, class, the eight attributes, HP, MP and stamina.
+= USR-DATA。ソウル、素性、8つの能力値、HP、MP、スタミナ。
+
+Souls ever gained
+= 獲得したソウルの合計
+
+Playthroughs finished
+= クリア回数
+
+scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first.
+= scenario<N>。ゴールド、素材、全英雄のレベルと経験値。先にエミュレーターを閉じてください。
+
+KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first.
+= KONUNG2.SA<N>。ゴールドと、パーティ全員の経験値、能力値、スキル。先にゲームを閉じてください。
+
+Attributes with equipment
+= 装備込みの能力値
+
+Mortal strike
+= 致命の一撃
+
+Two-handed axe
+= 両手斧
+
+Two-handed club
+= 両手棍棒
+
+Pathfinding
+= 道探し
+
+Identification
+= 鑑定
+
+Village management
+= 村の管理
+
+LEGORac1. Unlocked racers, circuits and Time Race tracks. Close the game first.
+= LEGORac1。解放済みのレーサー、サーキット、タイムレースのコース。先にゲームを閉じてください。
+
+Captain Redbeard
+= Captain Redbeard
+
+King Kahuka
+= King Kahuka
+
+Basil the Batlord
+= Basil the Batlord
+
+Johnny Thunder
+= Johnny Thunder
+
+Baron Von Barron
+= Baron Von Barron
+
+Gypsy Moth
+= Gypsy Moth
+
+Rocket Racer
+= Rocket Racer
+
+Veronica Voltage
+= Veronica Voltage
+
+Circuits
+= サーキット
+
+Circuit 2
+= サーキット2
+
+Circuit 3
+= サーキット3
+
+Circuit 4
+= サーキット4
+
+Circuit 5
+= サーキット5
+
+Circuit 6
+= サーキット6
+
+Circuit 7
+= サーキット7
+
+Time Race tracks
+= タイムレースのコース
+
+Imperial Grand Prix
+= Imperial Grand Prix
+
+Dark Forest Dash
+= Dark Forest Dash
+
+Magma Moon Marathon
+= Magma Moon Marathon
+
+Desert Adventure Dragway
+= Desert Adventure Dragway
+
+Tribal Island Trail
+= Tribal Island Trail
+
+Royal Knights Raceway
+= Royal Knights Raceway
+
+Ice Planet Pathway
+= Ice Planet Pathway
+
+Amazon Adventure Alley
+= Amazon Adventure Alley
+
+Knightmare-Athon
+= Knightmare-Athon
+
+Pirate Skull Pass
+= Pirate Skull Pass
+
+Adventure Temple Trail
+= Adventure Temple Trail
+
+Alien Rally Asteroid
+= Alien Rally Asteroid
+
+profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level. Close the game first.
+= profiles.xml。自分のレベル、ナイトメアモード、各ステージのドクロとベストスコア。先にゲームを閉じてください。
+
+Hallway
+= Hallway
+
+The Fork
+= The Fork
+
+Corner
+= Corner
+
+The Corner 2
+= The Corner 2
+
+The Bridge
+= The Bridge
+
+The Squeeze
+= The Squeeze
+
+Gateway
+= Gateway
+
+Stream
+= Stream
+
+The Balcony
+= The Balcony
+
+Hard Climb
+= Hard Climb
+
+Chokepoint
+= Chokepoint
+
+Sludge Hole
+= Sludge Hole
+
+Overpass
+= Overpass
+
+Twin Halls
+= Twin Halls
+
+The Arena
+= The Arena
+
+Stairs of Doom
+= Stairs of Doom
+
+Killing Fields
+= Killing Fields
+
+Lunch Break
+= Lunch Break
+
+Rebirth
+= Rebirth
+
+The Baths
+= The Baths
+
+Chaos Chamber
+= Chaos Chamber
+
+Great Gorge
+= Great Gorge
+
+Reverse Tower
+= Reverse Tower
+
+The Pit
+= The Pit
+
+Triple Down
+= Triple Down
+
+Nightmare skulls
+= ナイトメアのドクロ
+
+Best score in Nightmare mode
+= ナイトメアモードのベストスコア
+
+data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first.
+= data00.bin。コイン、HP、紙吹雪、助けたキノピオ、アイテム。先にエミュレーターを閉じてください。
+
+Confetti
+= 紙吹雪
+
+Max confetti
+= 紙吹雪の最大量
+
+Rescued Toads
+= 助けたキノピオ
+
+Boxer
+= ボクサー
+
+save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy. Close the game first.
+= save_<N>.dat。お金、スキルポイント、力、敏捷、スタミナ、食べ物、気分、エネルギー。先にゲームを閉じてください。
+
+savedataArc.txt. Coins, Flow Balls and onions. Close the emulator first.
+= savedataArc.txt。コイン、ノリノリ玉、タマネギ。先にエミュレーターを閉じてください。
+
+Flow Balls
+= ノリノリ玉
+
+Silver onions
+= 銀のタマネギ
+
+Gold onions
+= 金のタマネギ
+
+<name>.RRS. Cash, level, rider and bike. Close the game first.
+= <name>.RRS。所持金、レベル、ライダー、バイク。先にゲームを閉じてください。
+
+Bike
+= バイク
+
+<name>.brm. The round, Time Stones and Good Futures. Close the emulator first.
+= <name>.brm。ラウンド、タイムストーン、グッドフューチャー。先にエミュレーターを閉じてください。
+
+Round
+= ラウンド
+
+Rounds open in Time Attack
+= タイムアタックで開放済みのラウンド
+
+Next Special Stage
+= 次のスペシャルステージ
+
+Time Stones
+= タイムストーン
+
+Good Futures
+= グッドフューチャー
+
+Palmtree Panic
+= Palmtree Panic
+
+Collision Chaos
+= Collision Chaos
+
+Tidal Tempest
+= Tidal Tempest
+
+Quartz Quadrant
+= Quartz Quadrant
+
+Wacky Workbench
+= Wacky Workbench
+
+Stardust Speedway
+= Stardust Speedway
+
+Metallic Madness
+= Metallic Madness
+
+sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first.
+= sdata.bin。4つのセーブデータ、タイムストーン、オプション、タイムアタックの記録。先にゲームを閉じてください。
+
+Palmtree Panic 1
+= Palmtree Panic 1
+
+Palmtree Panic 2
+= Palmtree Panic 2
+
+Collision Chaos 1
+= Collision Chaos 1
+
+Collision Chaos 2
+= Collision Chaos 2
+
+Tidal Tempest 1
+= Tidal Tempest 1
+
+Tidal Tempest 2
+= Tidal Tempest 2
+
+Quartz Quadrant 1
+= Quartz Quadrant 1
+
+Quartz Quadrant 2
+= Quartz Quadrant 2
+
+Wacky Workbench 1
+= Wacky Workbench 1
+
+Wacky Workbench 2
+= Wacky Workbench 2
+
+Stardust Speedway 1
+= Stardust Speedway 1
+
+Stardust Speedway 2
+= Stardust Speedway 2
+
+Metallic Madness 1
+= Metallic Madness 1
+
+Metallic Madness 2
+= Metallic Madness 2
+
+Spin dash
+= スピンダッシュ
+
+Tails unlocked
+= テイルス解放済み
+
+Video filter
+= 映像フィルター
+
+Holograms destroyed
+= 壊したホログラム
+
+Time Attack (seconds)
+= タイムアタック（秒）
+
+1st
+= 1位
+
+2nd
+= 2位
+
+3rd
+= 3位
+
+Special Stages (seconds)
+= スペシャルステージ（秒）
+
+monado0<N>. Money, the party and the level of every character. Close the emulator first.
+= monado0<N>。お金、パーティ、全キャラクターのレベル。先にエミュレーターを閉じてください。
+
+Game screen: cyphers, the open chapters, and what is done in every mission
+= ゲーム画面：暗号、開放済みのチャプター、各ミッションの達成状況
+
+Game screen: the stage, and the legions you own and use
+= ゲーム画面：ステージと、所持・使用しているレギオン
+
+Game screen: money, House watts and the open levels
+= ゲーム画面：お金、ハウスワット、開放済みのステージ
+
+Game screen: souls, class, the eight attributes, HP, MP and stamina
+= ゲーム画面：ソウル、素性、8つの能力値、HP、MP、スタミナ
+
+Game screen: gold, materials, and the level and experience of every hero
+= ゲーム画面：ゴールド、素材、全英雄のレベルと経験値
+
+Game screen: gold, and the experience, attributes and skills of the whole party
+= ゲーム画面：ゴールドと、パーティ全員の経験値、能力値、スキル
+
+Game screen: unlocked racers, circuits and Time Race tracks
+= ゲーム画面：解放済みのレーサー、サーキット、タイムレースのコース
+
+Game screen: your level, Nightmare mode, and the skulls and best score of each level
+= ゲーム画面：自分のレベル、ナイトメアモード、各ステージのドクロとベストスコア
+
+Game screen: coins, HP, confetti, rescued Toads and items
+= ゲーム画面：コイン、HP、紙吹雪、助けたキノピオ、アイテム
+
+Game screen: money, skill points, strength, agility, stamina, food, mood and energy
+= ゲーム画面：お金、スキルポイント、力、敏捷、スタミナ、食べ物、気分、エネルギー
+
+Game screen: coins, Flow Balls and onions
+= ゲーム画面：コイン、ノリノリ玉、タマネギ
+
+Game screen: cash, level, rider and bike
+= ゲーム画面：所持金、レベル、ライダー、バイク
+
+Game screen: the four saved games, Time Stones, options and Time Attack times
+= ゲーム画面：4つのセーブデータ、タイムストーン、オプション、タイムアタックの記録
+
+Game screen: the round, Time Stones and Good Futures
+= ゲーム画面：ラウンド、タイムストーン、グッドフューチャー
+
+Game screen: money, the party and the level of every character
+= ゲーム画面：お金、パーティ、全キャラクターのレベル
+
+Magician
+= 魔術師
+
+Wanderer
+= 放浪者
+
+Barbarian
+= 蛮族
+
+Temple Knight
+= 神殿騎士
+
+Royalty
+= 貴族
+
+Special Stage {0}
+= スペシャルステージ{0}
+
+Sharp
+= くっきり
+
+Smooth
+= なめらか
+
+Nostalgia
+= ノスタルジア
+
+American
+= アメリカ版
+
+Robot machines destroyed
+= 壊したロボット転送装置
+
+Legion 1
+= レギオン 1
+
+Legion 2
+= レギオン 2

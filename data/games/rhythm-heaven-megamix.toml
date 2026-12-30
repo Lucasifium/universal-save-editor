@@ -1,0 +1,20 @@
+name = "Rhythm Heaven Megamix (3DS)"
+tab = "Items"
+accent = [220, 90, 140]
+kind = "Rhythm Heaven Megamix save"
+markers = ["/General/Flow Balls"]
+subtitle = "savedataArc.txt. Coins, Flow Balls and onions. Close the emulator first."
+tiles = [
+    ["Coins", "/General/Coins"],
+    ["Flow Balls", "/General/Flow Balls"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Coins", "/General/Coins"],
+    ["Flow Balls", "/General/Flow Balls"],
+    ["Onions", "/General/Onions"],
+    ["Silver onions", "/General/Silver onions"],
+    ["Gold onions", "/General/Gold onions"],
+]

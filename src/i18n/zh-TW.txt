@@ -86148,3 +86148,582 @@ Slot 5: movies
 
 Slot 5: minigames
 = 存檔位 5: 小遊戲
+
+Reserves
+= 保護區
+
+Gold tokens
+= 黃金代幣
+
+Diamond tokens
+= 鑽石代幣
+
+Legendary tokens
+= 傳奇代幣
+
+Stored bait
+= 存放的誘餌
+
+Gear mastery
+= 裝備熟練度
+
+Perfect casts
+= 完美拋竿
+
+Lines snapped
+= 斷線次數
+
+Fish escaped
+= 逃脫的魚
+
+Falls from a boat
+= 落水次數
+
+Escaped
+= 逃脫
+
+Heaviest (kg)
+= 最重 (公斤)
+
+Minnow
+= 米諾魚
+
+Dough
+= 麵團
+
+Hot dog
+= 熱狗
+
+Leech
+= 水蛭
+
+Liver
+= 肝臟
+
+Marshmallow
+= 棉花糖
+
+Redworm
+= 紅蚯蚓
+
+Bloodworm
+= 紅蟲
+
+Pearl barley
+= 珍珠大麥
+
+Starter rod
+= 初始釣竿
+
+Starter reel
+= 初始捲線器
+
+Game screen: money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics
+= 遊戲畫面：金錢、經驗、每個保護區的聲望和獎盃代幣、誘餌、裝備熟練度和統計
+
+player_save_data in Saved Games\Avalanche Studios\CotWTheAngler\Saves, in the folder with your Steam id. Your level follows from your XP. A reserve gets its reputation once you have been there.
+= player_save_data 位於 Saved Games\Avalanche Studios\CotWTheAngler\Saves 中以你的 Steam ID 命名的資料夾。等級由經驗決定。去過某個保護區後才會有該處的聲望。
+
+Close the game first. If there are several copies of the save, change the newest one.
+= 請先關閉遊戲。如果存檔有多個副本，請修改最新的那個。
+
+Caught in
+= 捕獲地點
+
+main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first.
+= main.save。密碼、已解鎖的章節以及每個任務的完成情況。請先關閉遊戲。
+
+Cyphers
+= 密碼
+
+Challenge leagues open
+= 已解鎖的挑戰聯賽
+
+Second campaign
+= 第二戰役
+
+Figurine
+= 小雕像
+
+Second campaign missions
+= 第二戰役的任務
+
+Legions
+= 軍團
+
+CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first.
+= CL_UD0<N>.DAT。關卡，以及你擁有和使用的軍團。請先關閉遊戲。
+
+Guilt
+= Guilt
+
+Hatred
+= Hatred
+
+Malice
+= Malice
+
+Arrogance
+= Arrogance
+
+Flawed
+= Flawed
+
+Blasphemy
+= Blasphemy
+
+Thanatos
+= Thanatos
+
+C3_SAVEDATA_<N>. Money, House watts and the open levels. Close the emulator first.
+= C3_SAVEDATA_<N>。金錢、房屋瓦特和已開放的關卡。請先關閉模擬器。
+
+House watts
+= 房屋瓦特
+
+World of the spaceship
+= 飛船所在世界
+
+Level of the spaceship
+= 飛船所在關卡
+
+USR-DATA. Souls, class, the eight attributes, HP, MP and stamina.
+= USR-DATA。靈魂、職業、八項屬性、生命、MP 和耐力。
+
+Souls ever gained
+= 累計獲得的靈魂
+
+Playthroughs finished
+= 已完成周目
+
+scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first.
+= scenario<N>。金幣、材料，以及每位英雄的等級和經驗。請先關閉模擬器。
+
+KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first.
+= KONUNG2.SA<N>。金幣，以及全隊的經驗、屬性和技能。請先關閉遊戲。
+
+Attributes with equipment
+= 含裝備的屬性
+
+Mortal strike
+= 致命一擊
+
+Two-handed axe
+= 雙手斧
+
+Two-handed club
+= 雙手棍
+
+Pathfinding
+= 尋路
+
+Identification
+= 鑑定
+
+Village management
+= 村莊管理
+
+LEGORac1. Unlocked racers, circuits and Time Race tracks. Close the game first.
+= LEGORac1。已解鎖的車手、巡迴賽和計時賽賽道。請先關閉遊戲。
+
+Captain Redbeard
+= Captain Redbeard
+
+King Kahuka
+= King Kahuka
+
+Basil the Batlord
+= Basil the Batlord
+
+Johnny Thunder
+= Johnny Thunder
+
+Baron Von Barron
+= Baron Von Barron
+
+Gypsy Moth
+= Gypsy Moth
+
+Rocket Racer
+= Rocket Racer
+
+Veronica Voltage
+= Veronica Voltage
+
+Circuits
+= 巡迴賽
+
+Circuit 2
+= 巡迴賽 2
+
+Circuit 3
+= 巡迴賽 3
+
+Circuit 4
+= 巡迴賽 4
+
+Circuit 5
+= 巡迴賽 5
+
+Circuit 6
+= 巡迴賽 6
+
+Circuit 7
+= 巡迴賽 7
+
+Time Race tracks
+= 計時賽賽道
+
+Imperial Grand Prix
+= Imperial Grand Prix
+
+Dark Forest Dash
+= Dark Forest Dash
+
+Magma Moon Marathon
+= Magma Moon Marathon
+
+Desert Adventure Dragway
+= Desert Adventure Dragway
+
+Tribal Island Trail
+= Tribal Island Trail
+
+Royal Knights Raceway
+= Royal Knights Raceway
+
+Ice Planet Pathway
+= Ice Planet Pathway
+
+Amazon Adventure Alley
+= Amazon Adventure Alley
+
+Knightmare-Athon
+= Knightmare-Athon
+
+Pirate Skull Pass
+= Pirate Skull Pass
+
+Adventure Temple Trail
+= Adventure Temple Trail
+
+Alien Rally Asteroid
+= Alien Rally Asteroid
+
+profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level. Close the game first.
+= profiles.xml。你的等級、惡夢模式，以及每個關卡的骷髏和最高分。請先關閉遊戲。
+
+Hallway
+= Hallway
+
+The Fork
+= The Fork
+
+Corner
+= Corner
+
+The Corner 2
+= The Corner 2
+
+The Bridge
+= The Bridge
+
+The Squeeze
+= The Squeeze
+
+Gateway
+= Gateway
+
+Stream
+= Stream
+
+The Balcony
+= The Balcony
+
+Hard Climb
+= Hard Climb
+
+Chokepoint
+= Chokepoint
+
+Sludge Hole
+= Sludge Hole
+
+Overpass
+= Overpass
+
+Twin Halls
+= Twin Halls
+
+The Arena
+= The Arena
+
+Stairs of Doom
+= Stairs of Doom
+
+Killing Fields
+= Killing Fields
+
+Lunch Break
+= Lunch Break
+
+Rebirth
+= Rebirth
+
+The Baths
+= The Baths
+
+Chaos Chamber
+= Chaos Chamber
+
+Great Gorge
+= Great Gorge
+
+Reverse Tower
+= Reverse Tower
+
+The Pit
+= The Pit
+
+Triple Down
+= Triple Down
+
+Nightmare skulls
+= 惡夢骷髏
+
+Best score in Nightmare mode
+= 惡夢模式最高分
+
+data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first.
+= data00.bin。金幣、生命、紙屑、救出的奇諾比奧和道具。請先關閉模擬器。
+
+Confetti
+= 紙屑
+
+Max confetti
+= 紙屑上限
+
+Rescued Toads
+= 救出的奇諾比奧
+
+Boxer
+= 拳手
+
+save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy. Close the game first.
+= save_<N>.dat。金錢、技能點、力量、敏捷、耐力、食物、心情和精力。請先關閉遊戲。
+
+savedataArc.txt. Coins, Flow Balls and onions. Close the emulator first.
+= savedataArc.txt。金幣、節奏球和洋蔥。請先關閉模擬器。
+
+Flow Balls
+= 節奏球
+
+Silver onions
+= 銀洋蔥
+
+Gold onions
+= 金洋蔥
+
+<name>.RRS. Cash, level, rider and bike. Close the game first.
+= <name>.RRS。現金、等級、騎手和摩托車。請先關閉遊戲。
+
+Bike
+= 摩托車
+
+<name>.brm. The round, Time Stones and Good Futures. Close the emulator first.
+= <name>.brm。回合、時間石和美好未來。請先關閉模擬器。
+
+Round
+= 回合
+
+Rounds open in Time Attack
+= 計時挑戰已開放回合
+
+Next Special Stage
+= 下一個特殊關卡
+
+Time Stones
+= 時間石
+
+Good Futures
+= 美好未來
+
+Palmtree Panic
+= Palmtree Panic
+
+Collision Chaos
+= Collision Chaos
+
+Tidal Tempest
+= Tidal Tempest
+
+Quartz Quadrant
+= Quartz Quadrant
+
+Wacky Workbench
+= Wacky Workbench
+
+Stardust Speedway
+= Stardust Speedway
+
+Metallic Madness
+= Metallic Madness
+
+sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first.
+= sdata.bin。四個已儲存的遊戲、時間石、選項和計時挑戰成績。請先關閉遊戲。
+
+Palmtree Panic 1
+= Palmtree Panic 1
+
+Palmtree Panic 2
+= Palmtree Panic 2
+
+Collision Chaos 1
+= Collision Chaos 1
+
+Collision Chaos 2
+= Collision Chaos 2
+
+Tidal Tempest 1
+= Tidal Tempest 1
+
+Tidal Tempest 2
+= Tidal Tempest 2
+
+Quartz Quadrant 1
+= Quartz Quadrant 1
+
+Quartz Quadrant 2
+= Quartz Quadrant 2
+
+Wacky Workbench 1
+= Wacky Workbench 1
+
+Wacky Workbench 2
+= Wacky Workbench 2
+
+Stardust Speedway 1
+= Stardust Speedway 1
+
+Stardust Speedway 2
+= Stardust Speedway 2
+
+Metallic Madness 1
+= Metallic Madness 1
+
+Metallic Madness 2
+= Metallic Madness 2
+
+Spin dash
+= 旋轉衝刺
+
+Tails unlocked
+= 已解鎖塔爾斯
+
+Video filter
+= 畫面濾鏡
+
+Holograms destroyed
+= 已摧毀的全息影像
+
+Time Attack (seconds)
+= 計時挑戰（秒）
+
+1st
+= 第1名
+
+2nd
+= 第2名
+
+3rd
+= 第3名
+
+Special Stages (seconds)
+= 特殊關卡（秒）
+
+monado0<N>. Money, the party and the level of every character. Close the emulator first.
+= monado0<N>。金錢、隊伍，以及每個角色的等級。請先關閉模擬器。
+
+Game screen: cyphers, the open chapters, and what is done in every mission
+= 遊戲畫面：密碼、已解鎖的章節以及每個任務的完成情況
+
+Game screen: the stage, and the legions you own and use
+= 遊戲畫面：關卡，以及你擁有和使用的軍團
+
+Game screen: money, House watts and the open levels
+= 遊戲畫面：金錢、房屋瓦特和已開放的關卡
+
+Game screen: souls, class, the eight attributes, HP, MP and stamina
+= 遊戲畫面：靈魂、職業、八項屬性、生命、MP 和耐力
+
+Game screen: gold, materials, and the level and experience of every hero
+= 遊戲畫面：金幣、材料，以及每位英雄的等級和經驗
+
+Game screen: gold, and the experience, attributes and skills of the whole party
+= 遊戲畫面：金幣，以及全隊的經驗、屬性和技能
+
+Game screen: unlocked racers, circuits and Time Race tracks
+= 遊戲畫面：已解鎖的車手、巡迴賽和計時賽賽道
+
+Game screen: your level, Nightmare mode, and the skulls and best score of each level
+= 遊戲畫面：你的等級、惡夢模式，以及每個關卡的骷髏和最高分
+
+Game screen: coins, HP, confetti, rescued Toads and items
+= 遊戲畫面：金幣、生命、紙屑、救出的奇諾比奧和道具
+
+Game screen: money, skill points, strength, agility, stamina, food, mood and energy
+= 遊戲畫面：金錢、技能點、力量、敏捷、耐力、食物、心情和精力
+
+Game screen: coins, Flow Balls and onions
+= 遊戲畫面：金幣、節奏球和洋蔥
+
+Game screen: cash, level, rider and bike
+= 遊戲畫面：現金、等級、騎手和摩托車
+
+Game screen: the four saved games, Time Stones, options and Time Attack times
+= 遊戲畫面：四個已儲存的遊戲、時間石、選項和計時挑戰成績
+
+Game screen: the round, Time Stones and Good Futures
+= 遊戲畫面：回合、時間石和美好未來
+
+Game screen: money, the party and the level of every character
+= 遊戲畫面：金錢、隊伍，以及每個角色的等級
+
+Magician
+= 魔法師
+
+Wanderer
+= 流浪者
+
+Barbarian
+= 野蠻人
+
+Temple Knight
+= 神殿騎士
+
+Royalty
+= 貴族
+
+Special Stage {0}
+= 特殊關卡 {0}
+
+Sharp
+= 銳利
+
+Smooth
+= 平滑
+
+Nostalgia
+= 懷舊
+
+American
+= 美版
+
+Robot machines destroyed
+= 已摧毀的機器人裝置
+
+Legion 1
+= 軍團 1
+
+Legion 2
+= 軍團 2

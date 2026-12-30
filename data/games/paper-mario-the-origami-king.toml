@@ -1,0 +1,42 @@
+name = "Paper Mario: The Origami King (Switch)"
+tab = "Mario"
+accent = [200, 60, 50]
+markers = ["/Pouch/confetti_paper", "/Pouch/kinopio_point"]
+subtitle = "data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first."
+tiles = [
+    ["Coins", "/Pouch/coin"],
+    ["HP", "/Pouch/hp"],
+]
+
+[[sections]]
+title = "Mario"
+rows = [
+    ["Coins", "/Pouch/coin"],
+    ["HP", "/Pouch/hp"],
+    ["Max HP", "/Pouch/hp_max"],
+    ["Confetti", "/Pouch/confetti_paper"],
+    ["Max confetti", "/Pouch/confetti_paper_max"],
+    ["Rescued Toads", "/Pouch/kinopio_point"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Pouch/equipment/bag"
+name = ["/itemId"]
+cols = [
+    ["Count", "/stackCount"],
+]
+only = ["KINOKO", "SUPER_KINOKO", "GREAT_KINOKO", "FIRE_FLOWER", "SUPER_FIRE_FLOWER", "ICE_FLOWER", "SUPER_ICE_FLOWER", "TAIL", "SUPER_TAIL", "POW_BLOCK", "SUPER_POW_BLOCK"]
+names = [
+    ["KINOKO", "Mushroom"],
+    ["SUPER_KINOKO", "Shiny Mushroom"],
+    ["GREAT_KINOKO", "Flashy Mushroom"],
+    ["FIRE_FLOWER", "Fire Flower"],
+    ["SUPER_FIRE_FLOWER", "Shiny Fire Flower"],
+    ["ICE_FLOWER", "Ice Flower"],
+    ["SUPER_ICE_FLOWER", "Shiny Ice Flower"],
+    ["TAIL", "Tail"],
+    ["SUPER_TAIL", "Shiny Tail"],
+    ["POW_BLOCK", "POW Block"],
+    ["SUPER_POW_BLOCK", "Shiny POW Block"],
+]

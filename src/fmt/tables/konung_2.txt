@@ -1,0 +1,60 @@
+!kind|Konung 2 save
+!size|cc72f
+!game
+!le|26060|u8|16
+!not|26060|u8
+!not|4b3bf|u8
+!le|4b31a|u16|1600|100|8
+General>Gold|4b2f2|u32|0..4294967295
+%Heroes|4b2ee|100|Hero 1=0|Hero 2=1|Hero 3=2|Hero 4=3|Hero 5=4|Hero 6=5|Hero 7=6|Hero 8=7
+?d1|u8|255
+Level|d1|u8|-
+Experience|0|u32|0..4294967295
+Experience for the next level|8|u32|-
+Free points|26|u16|0..65535
+Health (%)|2c|u16/16|0..100
+%
+%Attributes|4b2ee|100|Hero 1=0|Hero 2=1|Hero 3=2|Hero 4=3|Hero 5=4|Hero 6=5|Hero 7=6|Hero 8=7
+?d1|u8|255
+Charisma|9e|u8|0..255
+Agility|9f|u8|0..255
+Intelligence|a0|u8|0..255
+Learning|a1|u8|0..255
+Strength|a2|u8|0..255
+Vitality|a3|u8|0..255
+%
+%Attributes with equipment|4b2ee|100|Hero 1=0|Hero 2=1|Hero 3=2|Hero 4=3|Hero 5=4|Hero 6=5|Hero 7=6|Hero 8=7
+?d1|u8|255
+Charisma|aa|u8|0..255
+Agility|ab|u8|0..255
+Intelligence|ac|u8|0..255
+Learning|ad|u8|0..255
+Strength|ae|u8|0..255
+Vitality|af|u8|0..255
+%
+%Weapon skills|4b2ee|100|Hero 1=0|Hero 2=1|Hero 3=2|Hero 4=3|Hero 5=4|Hero 6=5|Hero 7=6|Hero 8=7
+?d1|u8|255
+Unarmed|b0|u8|0..255
+Dual wielding|b1|u8|0..255
+Mortal strike|b2|u8|0..255
+Sword|b3|u8|0..255
+Axe|b4|u8|0..255
+Club|b5|u8|0..255
+Two-handed swords|b6|u8|0..255
+Two-handed axe|b7|u8|0..255
+Two-handed club|b8|u8|0..255
+Crossbow|b9|u8|0..255
+Bow|ba|u8|0..255
+%
+%Other skills|4b2ee|100|Hero 1=0|Hero 2=1|Hero 3=2|Hero 4=3|Hero 5=4|Hero 6=5|Hero 7=6|Hero 8=7
+?d1|u8|255
+Healing|bb|u8|0..255
+Alchemy|bc|u8|0..255
+Pathfinding|bd|u8|0..255
+Merchant|be|u8|0..255
+Identification|bf|u8|0..255
+Magic|c0|u8|0..255
+Smithing|c1|u8|0..255
+Masonry|c2|u8|0..255
+Village management|c3|u8|0..255
+%
