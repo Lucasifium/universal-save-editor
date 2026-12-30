@@ -1,7 +1,7 @@
 //! Sid Meier's Pirates! saves (`*.pirates_savegame`): a title line, five numbers and 128 place names,
 //! then fixed tables (the player, 128 ships, places, the log, maps). There is no checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -14,7 +14,7 @@ const PLACE: usize = SHIPS + 2 * PLACES * SHIP;
 /// The year the career began, near the end of the tables, and where the ship names follow.
 const START_YEAR: usize = 887_276;
 const TABLES: usize = 1_024_994;
-const MOST_GOLD: i64 = 999_999;
+const MOST_GOLD: i64 = OPEN;
 /// Only the first 44 places are cities with a governor.
 const CITIES: usize = 44;
 

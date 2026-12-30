@@ -27,7 +27,7 @@ const BLOCK: usize = 16 * 1024;
 const LZ_BLOCK: usize = 128 * 1024;
 /// The record in front of the bonecharm crafting state.
 const CRAFT: &[u8] = b"SCHK\x15\x00\x00\x2b\x00";
-pub const WHALEBONE_MAX: i64 = 999;
+pub const WHALEBONE_MAX: i64 = 1 << 24;
 
 fn check(body: &[u8]) -> u32 {
     let h = md5::Md5::digest(body);
@@ -600,7 +600,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Inventory/Crossbow bolts").unwrap(), 20);
         assert!(doc.view.pointer("/Inventory/Grenades").is_none());
         assert!(doc.set("/Inventory/Crossbow bolts", Value::from(21)).is_err());
-        assert!(doc.set("/Crafting/Raw Whalebone", Value::from(1000)).is_err());
+        assert!(doc.set("/Crafting/Raw Whalebone", Value::from(5_000_000_000i64)).is_err());
         doc.set("/Crafting/Raw Whalebone", Value::from(999)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));

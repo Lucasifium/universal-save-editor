@@ -4,7 +4,7 @@
 //! Offsets from the Dungeon Lords Save Editor (MIT).
 
 use super::bytes::le16_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 /// (version at the start of the file, how far the protections and everything after them moved)
@@ -58,9 +58,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if name.is_ascii() {
         b.info(&["Hero", "Name"], String::from_utf8_lossy(&name).into_owned());
     }
-    b.ranged(&["Hero", "Gold"], at + 161 + shift, Kind::U32, 0, 2_000_000_000);
-    b.ranged(&["Hero", "Experience"], at + 165 + shift, Kind::U32, 0, 2_000_000_000);
-    b.ranged(&["Hero", "Advancement points"], at + 169 + shift, Kind::U32, 0, 2_000_000_000);
+    b.ranged(&["Hero", "Gold"], at + 161 + shift, Kind::U32, 0, OPEN);
+    b.ranged(&["Hero", "Experience"], at + 165 + shift, Kind::U32, 0, OPEN);
+    b.ranged(&["Hero", "Advancement points"], at + 169 + shift, Kind::U32, 0, OPEN);
     // Each number is kept twice: as raised, and as it is now with what is worn.
     let mut pair = |group: &str, name: &str, own: usize, hi: i64| {
         let path = [group, name];
@@ -70,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.mirror(&path, own + 2);
         }
     };
-    pair("Hero", "Life", at + 83, 9999);
+    pair("Hero", "Life", at + 83, open_to(9_999));
     for (i, name) in ATTRIBUTES.iter().enumerate() {
         pair("Attributes", name, at + 59 + 4 * i, 255);
     }

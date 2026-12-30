@@ -11,7 +11,7 @@
 //! form ids from starfield-item-ids (MIT).
 
 use super::bytes::{size16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
 use std::io::Read;
@@ -36,8 +36,8 @@ const DIGIPICK: u32 = 0x0A;
 const AFTER_ITEMS: u32 = 0x2BC;
 /// Forms the player's own references hold, which are never items.
 const NOT_ITEMS: [u32; 5] = [0, 0x07, 0x14, 0x15_7D47, 0x15_7D48];
-const ADD_MAX: i64 = 99_999;
-const MONEY_MAX: i64 = 999_999_999;
+const ADD_MAX: i64 = i32::MAX as i64;
+const MONEY_MAX: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC) && d.get(0x44..0x48) == Some(b"ZIP ")

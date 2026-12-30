@@ -18,7 +18,7 @@ const ROW: usize = 64;
 /// A dynasty has a handful of files.
 const MOST_FILES: usize = 64;
 const KEY: &[u8] = b"\n\tswiss_account = ";
-const MOST: i64 = 999_999_999;
+const MOST: i64 = i32::MAX as i64;
 
 /// The files of the archive: where the row of each is and its bytes. The names come first.
 fn files(d: &[u8]) -> Option<Vec<(usize, Range<usize>)>> {

@@ -6,7 +6,7 @@
 //! Bools are 4 bytes, enums 1 byte, lists a count then their items, text an FString.
 //! Numbers are changed in place; nothing moves.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 use std::sync::OnceLock;
@@ -222,7 +222,7 @@ fn walk(r: &mut R) -> Result<(), String> {
     // Paragon and Renegade are plot integers 47 and 46.
     for (i, label) in [(47, "Paragon"), (46, "Renegade")] {
         if i < ints {
-            r.b.ranged(&["Shepard", label], ints_at + 4 * i, Kind::I32, 0, 9999);
+            r.b.ranged(&["Shepard", label], ints_at + 4 * i, Kind::I32, 0, OPEN);
         }
     }
     // Named story flags and numbers, from Trilogy Save Editor's plot database (Karlitos,
@@ -269,7 +269,7 @@ fn walk(r: &mut R) -> Result<(), String> {
         r.talents(&["Squad", &name, "Talents"])?;
         r.items(&["Squad", &name, "Equipment"], &mut names)?;
         r.items(&["Squad", &name, "Quick slots"], &mut names)?;
-        r.ranged(&["Squad", &name, "Talent points"], Kind::I32, 0, 9999)?;
+        r.ranged(&["Squad", &name, "Talent points"], Kind::I32, 0, OPEN)?;
         r.skip(4 * 4 + 1 + 8 + 2 + 4 + 16 + 2 + 8)?; // pool, auto level-up, names … health, shield
         r.ranged(&["Squad", &name, "Level"], Kind::I32, 1, 60)?;
         r.bool()?;
@@ -294,7 +294,7 @@ fn player(r: &mut R) -> Result<(), String> {
     r.b.named(&["Shepard", "Reputation"], r.pos, Kind::U8, &["None", "Survivor", "War Hero", "Ruthless"]);
     r.skip(1)?;
     r.skip(4 + 1)?; // specialization, spectre rank
-    r.ranged(&["Shepard", "Talent points"], Kind::I32, 0, 9999)?;
+    r.ranged(&["Shepard", "Talent points"], Kind::I32, 0, OPEN)?;
     r.skip(4)?; // talent pool points
     r.string()?; // mapped talent
     if r.bool()? {
@@ -305,8 +305,8 @@ fn player(r: &mut R) -> Result<(), String> {
     for part in ["Equipment", "Quick slots", "Inventory", "Buy pack"] {
         r.items(&["Items", part], &mut names)?;
     }
-    r.ranged(&["Resources", "Credits"], Kind::I32, 0, 9_999_999)?;
-    r.ranged(&["Resources", "Medi-gel"], Kind::I32, 0, 999)?;
+    r.ranged(&["Resources", "Credits"], Kind::I32, 0, OPEN)?;
+    r.ranged(&["Resources", "Medi-gel"], Kind::I32, 0, OPEN)?;
     r.float(&["Resources", "Grenades"])?;
     r.float(&["Resources", "Omni-gel"])?;
     r.string()?; // face code

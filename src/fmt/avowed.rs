@@ -5,7 +5,7 @@
 //! picked up at. The attributes of the player come next, before those of the companions.
 //! The layout was worked out from public saves.
 
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
 use memchr::memmem::find_iter;
@@ -87,7 +87,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         if gear || id.starts_with(|c: char| c.is_ascii_digit()) || id.starts_with("Quest") {
             b.info(&["Bag", &n, "Count"], u(d, stack)? as u64);
         } else {
-            b.ranged(&["Bag", &n, "Count"], stack, Kind::I32, 1, 999)?;
+            b.ranged(&["Bag", &n, "Count"], stack, Kind::I32, 1, OPEN)?;
         }
         if gear && len >= 20 {
             b.pick_from(&["Bag", &n, "Quality"], details + 4 + 16, Kind::I32, &tiers);
@@ -109,7 +109,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         if ATTRIBUTES.contains(&name) {
             b.ranged(&["Attributes", name], v, Kind::F32Int, 1, 15)?;
         } else if ["Health", "Essence"].contains(&name) {
-            b.ranged(&["Attributes", name], v, Kind::F32, 0, 99_999_999)?;
+            b.ranged(&["Attributes", name], v, Kind::F32, 0, OPEN)?;
         }
     }
     ATTRIBUTES.iter().all(|a| seen.contains(a)).then(|| b.finish(KIND, Checksum::None))

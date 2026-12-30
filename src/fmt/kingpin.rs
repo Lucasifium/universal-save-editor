@@ -1,7 +1,7 @@
 //! Kingpin: Life of Crime saves: `game.ssv` holds the player between levels, exactly as the game
 //! keeps it in memory. The level files next to it hold the rest, health among it.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -14,7 +14,7 @@ const ITEMS: usize = 0xb5c;
 /// The most of each kind of ammunition, higher once the larger ammo pack is found.
 const LIMITS: usize = 0xf5c;
 const CASH: usize = 0xf88;
-const MOST_CASH: i64 = 9_999;
+const MOST_CASH: i64 = OPEN;
 
 const WEAPONS: [(&str, usize); 9] = [
     (tx("Pipe"), 7),

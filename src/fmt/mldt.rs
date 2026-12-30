@@ -5,7 +5,7 @@
 //! level at +0x2b / experience at +0x28 (three bytes) / HP, BP, Power, Defense, Speed and Stache
 //! from the brother's block (Mario 0x74e, Luigi 0x836), and one byte of count per item or bean.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Mario & Luigi: Dream Team save";
@@ -37,22 +37,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Mario & Luigi: Dream Team save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Coins"], 0x91c, Kind::U32, 0, 999_999);
+    b.ranged(&["Coins"], 0x91c, Kind::U32, 0, OPEN);
     for (name, at) in [("Mario", MARIO), ("Luigi", LUIGI)] {
         b.ranged(&[name, "Level"], at + 0x2d, Kind::U8, 1, MAX_LEVEL.into());
         b.bits(&[name, "Experience"], at + 0x2a, Kind::U32, 0, 24, 0, 0, 16_777_215);
-        b.ranged(&[name, "HP"], at, Kind::U16, 0, 999);
-        b.ranged(&[name, "Max HP"], at + 4, Kind::U16, 1, 999);
-        b.ranged(&[name, "BP"], at + 2, Kind::U16, 0, 999);
-        b.ranged(&[name, "Max BP"], at + 6, Kind::U16, 1, 999);
-        b.ranged(&[name, "Power"], at + 8, Kind::U16, 0, 999);
-        b.ranged(&[name, "Defense"], at + 10, Kind::U16, 0, 999);
-        b.ranged(&[name, "Speed"], at + 12, Kind::U16, 0, 999);
-        b.ranged(&[name, "Stache"], at + 14, Kind::U16, 0, 999);
+        b.ranged(&[name, "HP"], at, Kind::U16, 0, OPEN);
+        b.ranged(&[name, "Max HP"], at + 4, Kind::U16, 1, OPEN);
+        b.ranged(&[name, "BP"], at + 2, Kind::U16, 0, OPEN);
+        b.ranged(&[name, "Max BP"], at + 6, Kind::U16, 1, OPEN);
+        b.ranged(&[name, "Power"], at + 8, Kind::U16, 0, OPEN);
+        b.ranged(&[name, "Defense"], at + 10, Kind::U16, 0, OPEN);
+        b.ranged(&[name, "Speed"], at + 12, Kind::U16, 0, OPEN);
+        b.ranged(&[name, "Stache"], at + 14, Kind::U16, 0, OPEN);
     }
     for (title, list) in [("Recovery items", &ITEMS[..]), ("Battle items", &BATTLE[..]), ("Beans", &BEANS[..])] {
         for (name, at) in list {
-            b.ranged(&[title, name], *at, Kind::U8, 0, 99);
+            b.ranged(&[title, name], *at, Kind::U8, 0, OPEN);
         }
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. A 3DS save must be the decrypted one (from Checkpoint, JKSM or GodMode9); counts are limited to 99.")))
@@ -87,7 +87,7 @@ mod tests {
         assert_eq!(out[0x920], 99);
         assert_eq!(out.len(), SIZE);
         assert_eq!(out[LUIGI + 0x2d], 20);
-        assert!(doc.set("/Recovery items/Mushroom", 100.into()).is_err());
+        assert!(doc.set("/Recovery items/Mushroom", 5_000_000_000i64.into()).is_err());
     }
 
     #[test]

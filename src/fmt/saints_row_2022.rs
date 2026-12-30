@@ -6,7 +6,7 @@
 //! layout but nothing about the player.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -19,7 +19,7 @@ const HEAD: usize = 12;
 /// The types of fields.
 const TICK: u32 = 2;
 const WHOLE: u32 = 8;
-const MOST_CASH: i64 = 999_999_999;
+const MOST_CASH: i64 = OPEN;
 /// What it takes to get to the highest level, 20.
 const MOST_XP: i64 = 1_450_000;
 

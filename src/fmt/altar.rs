@@ -262,7 +262,7 @@ fn aftermath_store(s: &mut Shown, file: usize, d: &[u8]) {
             "AVAILABLE" => {
                 if let Some(n) = amount.take().filter(|_| !item.is_empty()) {
                     let path = format!("/Storage/{}/Amount", s.row("Storage"));
-                    let n = s.edit(path, file, n, 0, 999);
+                    let n = s.edit(path, file, n, 0, i32::MAX.into());
                     s.list("Storage", Map::from_iter([("Item".into(), item.into()), ("Amount".into(), n)]));
                 }
             }
@@ -297,7 +297,7 @@ fn aftermath_crew(s: &mut Shown, file: usize, d: &[u8]) {
                 }
                 for (words, label) in STATS {
                     if let Some(n) = number(at, line, words).filter(|_| !row.is_empty() && !row.contains_key(label)) {
-                        let most = if label == "Experience" { 1_000_000 } else { 6 };
+                        let most = if label == "Experience" { i32::MAX.into() } else { 6 };
                         let path = format!("/Soldiers/{}/{label}", s.row("Soldiers"));
                         let n = s.edit(path, file, n, 0, most);
                         row.insert(label.into(), n);
@@ -331,7 +331,7 @@ fn aftershock(s: &mut Shown, file: usize, d: &[u8]) {
             "resources" => {
                 for (words, label) in RESOURCES {
                     if let Some(n) = number(at, line, words) {
-                        let n = s.edit(format!("/Resources/{label}"), file, n, 0, 1_000_000_000);
+                        let n = s.edit(format!("/Resources/{label}"), file, n, 0, i32::MAX.into());
                         if let Some(map) = s.view.entry("Resources").or_insert_with(|| json!({})).as_object_mut() {
                             map.insert(label.into(), n);
                         }
@@ -346,7 +346,7 @@ fn aftershock(s: &mut Shown, file: usize, d: &[u8]) {
                 } else if let Some(item) = quoted(line, "itemTemplateStringId STR") {
                     if let Some(n) = count.take() {
                         let path = format!("/Storage/{}/Amount", s.row("Storage"));
-                        let n = s.edit(path, file, n, 0, 2_000_000_000);
+                        let n = s.edit(path, file, n, 0, i32::MAX.into());
                         s.list("Storage", Map::from_iter([("Item".into(), item.into()), ("Amount".into(), n)]));
                     }
                 }
@@ -363,7 +363,7 @@ fn aftershock(s: &mut Shown, file: usize, d: &[u8]) {
                         row.insert("Level".into(), n.into());
                     } else if let Some(n) = number(at, line, "experience INT").filter(|_| !row.is_empty() && !row.contains_key("Experience")) {
                         let path = format!("/Soldiers/{}/Experience", s.row("Soldiers"));
-                        let n = s.edit(path, file, n, 0, 100_000_000);
+                        let n = s.edit(path, file, n, 0, i32::MAX.into());
                         row.insert("Experience".into(), n);
                     }
                 }
@@ -451,7 +451,7 @@ mod tests {
         assert_eq!(doc.kind_name, AFTERMATH);
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view, json!({"Storage": [{"Item": "P-COLT", "Amount": 9}], "Soldiers": [{"Name": "Ann Lee", "Strength": 3, "Agility": 2, "Experience": 900}]}));
-        assert!(doc.set("/Storage/0/Amount", 1000.into()).is_err());
+        assert!(doc.set("/Storage/0/Amount", 5_000_000_000i64.into()).is_err());
         assert!(doc.set("/Soldiers/0/Strength", 7.into()).is_err());
         doc.set("/Storage/0/Amount", 999.into()).unwrap();
         doc.set("/Soldiers/0/Experience", 5.into()).unwrap();

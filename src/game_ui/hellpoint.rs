@@ -9,8 +9,8 @@ use eframe::egui::{self, Ui};
 use serde_json::{json, Value};
 
 const BAG: &str = "/player/items";
-/// Only keeps typing slips out; the game's own limits aren't known.
-const MOST: i64 = 999_999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST: i64 = i32::MAX as i64;
 
 type Known = (Kind, &'static str, &'static str, bool);
 

@@ -8,7 +8,7 @@ use serde_json::{Map, Value};
 
 const KIND: &str = "WRATH: Aeon of Ruin save";
 /// Higher than anything the game hands out.
-const MOST: i64 = 999;
+const MOST: i64 = i32::MAX as i64;
 /// The label, the field and its second name.
 const VALUES: [(&str, &str, &str); 10] = [
     ("Health", "health", "VARFLD[0]"),
@@ -67,7 +67,7 @@ mod tests {
         assert_eq!(t.to_bytes().unwrap(), save);
         t.set("/Player/Health", json!(100)).unwrap();
         t.set("/Player/Armor", json!(99.0)).unwrap();
-        assert!(t.set("/Player/Revolver rounds", json!(1000)).is_err());
+        assert!(t.set("/Player/Revolver rounds", json!(5_000_000_000i64)).is_err());
         let text = String::from_utf8(save.to_vec()).unwrap();
         let new = text.replacen("\"health\" \"61\"\n\"VARFLD[0]\" \"61\"", "\"health\" \"100\"\n\"VARFLD[0]\" \"100\"", 1).replace("10.5", "99.0");
         assert_eq!(String::from_utf8(t.to_bytes().unwrap()).unwrap(), new);

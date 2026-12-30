@@ -2,7 +2,7 @@
 //! header and the squad twice, as it is now and as it was when the mission began.
 
 use super::bytes::{i32_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -20,8 +20,8 @@ const RECORD: usize = 400;
 const MOST_PERKS: u32 = 64;
 /// In both lists together: a squad has about a dozen.
 const MOST_AGENTS: usize = 200;
-const MOST_EXPERIENCE: i64 = 99_999;
-const MOST: i64 = 999_999;
+const MOST_EXPERIENCE: i64 = OPEN;
+const MOST: i64 = OPEN;
 
 /// The first perk of each class (`D3_` in Hangar 6 R&D).
 const CLASSES: [(&str, &str); 10] = [
@@ -92,7 +92,7 @@ fn agent(d: &[u8], at: usize, perks: usize, class: &'static str) -> Option<Agent
     let experience = p + 4;
     let level = i32_at(d, experience + Agent::LEVEL)?;
     let numbers = [0, 8, Agent::KILLS_NOW, Agent::KILLS];
-    if !(-1..1000).contains(&nickname) || !(1..=10).contains(&level) || numbers.iter().any(|n| !i32_at(d, experience + n).is_some_and(|v| (0..=MOST as i32).contains(&v))) {
+    if !(-1..1000).contains(&nickname) || !(1..=10).contains(&level) || numbers.iter().any(|n| !i32_at(d, experience + n).is_some_and(|v| v >= 0)) {
         return None;
     }
     let (_, p) = text(d, experience + 32)?;

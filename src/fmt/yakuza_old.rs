@@ -8,7 +8,7 @@
 //! so one known value pins every other.
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND_Y3: &str = "Yakuza 3 Remastered save";
@@ -76,23 +76,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     match w {
         Which::Y3 => {
-            b.ranged(&["Kiryu", "Money"], Y3_MONEY, Kind::U32, 0, 999_999_999);
-            b.ranged(&["Kiryu", "Club money"], Y3_CLUB, Kind::U32, 0, 999_999_999);
-            b.ranged(&["Kiryu", "Casino chips"], Y3_CHIPS, Kind::U32, 0, 99_999_999);
-            b.ranged(&["Kiryu", "Wooden tags"], Y3_TAGS, Kind::U32, 0, 99_999_999);
-            b.ranged(&["Kiryu", "Total experience"], Y3_EXP, Kind::U32, 0, 999_999);
-            b.ranged(&["Kiryu", "Experience in hand"], Y3_EXP + 4, Kind::U32, 0, 999_999);
+            b.ranged(&["Kiryu", "Money"], Y3_MONEY, Kind::U32, 0, OPEN);
+            b.ranged(&["Kiryu", "Club money"], Y3_CLUB, Kind::U32, 0, OPEN);
+            b.ranged(&["Kiryu", "Casino chips"], Y3_CHIPS, Kind::U32, 0, OPEN);
+            b.ranged(&["Kiryu", "Wooden tags"], Y3_TAGS, Kind::U32, 0, OPEN);
+            b.ranged(&["Kiryu", "Total experience"], Y3_EXP, Kind::U32, 0, OPEN);
+            b.ranged(&["Kiryu", "Experience in hand"], Y3_EXP + 4, Kind::U32, 0, OPEN);
             Ok(b.finish(KIND_Y3, Checksum::None).with_note(
                 crate::i18n::tx("Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first."),
             ))
         }
         Which::Y4 => {
             for (name, money, exp) in Y4_CHARS {
-                b.ranged(&[name, "Money"], money, Kind::U32, 0, 999_999_999);
-                b.ranged(&[name, "Experience"], exp, Kind::U32, 0, 999_999);
-                b.ranged(&[name, "Experience to next level"], exp + 4, Kind::U32, 0, 999_999);
-                b.ranged(&[name, "Skill orbs"], exp + 0x10, Kind::U8, 0, 99);
-                b.ranged(&[name, "Eco points"], money + Y4_ECO_AFTER_MONEY, Kind::U32, 0, 999_999);
+                b.ranged(&[name, "Money"], money, Kind::U32, 0, OPEN);
+                b.ranged(&[name, "Experience"], exp, Kind::U32, 0, OPEN);
+                b.ranged(&[name, "Experience to next level"], exp + 4, Kind::U32, 0, OPEN);
+                b.ranged(&[name, "Skill orbs"], exp + 0x10, Kind::U8, 0, OPEN);
+                b.ranged(&[name, "Eco points"], money + Y4_ECO_AFTER_MONEY, Kind::U32, 0, OPEN);
             }
             Ok(b.finish(KIND_Y4, Checksum::None).with_note(
                 crate::i18n::tx("Each of the four playable characters' money, experience, skill orbs and eco points (each is kept apart). The save has no checksum; close the game first."),
@@ -100,11 +100,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         Which::Y5 => {
             for (name, money, exp) in Y5_CHARS {
-                b.ranged(&[name, "Money"], money, Kind::U32, 0, 999_999_999);
+                b.ranged(&[name, "Money"], money, Kind::U32, 0, OPEN);
                 // A character with nothing left to the next level holds 162,600.
-                b.ranged(&[name, "Experience"], exp, Kind::U32, 0, 999_999);
-                b.ranged(&[name, "Experience to next level"], exp + 4, Kind::U32, 0, 99_999);
-                b.ranged(&[name, "Skill orbs"], exp + 8, Kind::U8, 0, 99);
+                b.ranged(&[name, "Experience"], exp, Kind::U32, 0, OPEN);
+                b.ranged(&[name, "Experience to next level"], exp + 4, Kind::U32, 0, OPEN);
+                b.ranged(&[name, "Skill orbs"], exp + 8, Kind::U8, 0, OPEN);
             }
             Ok(b.finish(KIND_Y5, Checksum::None).with_note(
                 crate::i18n::tx("Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first."),

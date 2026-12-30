@@ -11,7 +11,7 @@
 //! Offsets and checks follow Sanrenan's Universal Koei Tecmo Save Editor (MIT).
 
 use super::bytes::le32_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 
@@ -302,7 +302,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for i in 0..47usize {
             let name = PW3_NAMES.iter().find(|(k, _)| *k == i).map_or(format!("Character {:02}", i + 1), |(_, n)| n.to_string());
             let at = i * 0x1f0;
-            b.ranged(&["Characters", &name, "Health"], 0x654 + at, Kind::U16, 0, 10_000);
+            b.ranged(&["Characters", &name, "Health"], 0x654 + at, Kind::U16, 0, OPEN);
             b.ranged(&["Characters", &name, "Attack"], 0x656 + at, Kind::U16, 0, 1_000);
             b.ranged(&["Characters", &name, "Defence"], 0x658 + at, Kind::U16, 0, 1_000);
             b.ranged(&["Characters", &name, "Special bars"], 0x65a + at, Kind::U8, 1, 4);

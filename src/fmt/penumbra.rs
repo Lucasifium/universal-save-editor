@@ -12,7 +12,7 @@ pub const REQUIEM: &str = "Penumbra: Requiem save";
 const FULL: f64 = 100.0;
 /// A flare burns this long.
 const FLARE: f64 = 160.0;
-const MOST_ITEMS: i128 = 99;
+const MOST_ITEMS: i128 = i32::MAX as i128;
 
 pub fn looks(text: &str) -> bool {
     let t = text.trim_start_matches('\u{feff}').trim_start();

@@ -141,7 +141,7 @@ pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
 
 // ---------------------------------------------------------------------------- the stream
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use super::bytes::i32_at;
 use super::zlib::{unzlib, zlib};
@@ -233,7 +233,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let n = seen.entry(s.name).or_insert(0);
         *n += 1;
         let name = if *n > 1 { format!("{} ({n})", s.name) } else { s.name.to_string() };
-        b.ranged(&[s.group, &name], s.at, Kind::I32, 0, 99_999);
+        b.ranged(&[s.group, &name], s.at, Kind::I32, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None))
 }

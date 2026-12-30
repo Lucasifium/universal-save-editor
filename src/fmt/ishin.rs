@@ -8,7 +8,7 @@
 //! Ryo (the money) is not mapped: no sample holds a Ryo figure that isn't maxed and the
 //! table doesn't list it, so it stays in the Tree/Hex view.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Like a Dragon: Ishin! save";
@@ -285,10 +285,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     for (name, at) in EXPERIENCE {
-        b.ranged(&["Style experience", name], at, Kind::U32, 0, 999_999);
+        b.ranged(&["Style experience", name], at, Kind::U32, 0, OPEN);
     }
     for (name, at) in ORBS {
-        b.ranged(&["Orbs", name], at, Kind::U8, 0, 99);
+        b.ranged(&["Orbs", name], at, Kind::U8, 0, OPEN);
     }
     for (group, items) in [("Food", FOOD), ("Seafood", SEAFOOD), ("Materials", MATERIALS)] {
         for &(name, at) in items {
@@ -296,10 +296,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     for &(name, at) in VALUABLES {
-        b.ranged(&["Valuables", name], at, Kind::U32, 0, 999_999_999);
+        b.ranged(&["Valuables", name], at, Kind::U32, 0, OPEN);
     }
     for &(name, at) in AMMO {
-        b.ranged(&["Ammo", name], at, Kind::U8, 0, 99);
+        b.ranged(&["Ammo", name], at, Kind::U8, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None).with_note(
         crate::i18n::tx("Food, seafood and crafting materials (up to 999 each), the valuables (virtue, tokens, tickets), ammunition, style experience and training orbs. The wrapper's checksum is rewritten."),

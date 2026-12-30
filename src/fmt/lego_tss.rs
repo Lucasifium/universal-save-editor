@@ -5,14 +5,11 @@
 //! `UInt64Val`; both copies are written. The file has no checksum and its size doesn't change.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "LEGO Star Wars: The Skywalker Saga collectables";
 const CLASS: &[u8] = b"collectables::GameSaveTable\0";
-/// What the screen accepts (the game keeps more than 50 billion in public saves).
-pub const MAX_STUDS: i64 = 99_999_999_999;
-
 fn str32(name: &str) -> Vec<u8> {
     let mut v = ((name.len() + 1) as u32).to_le_bytes().to_vec();
     v.extend_from_slice(name.as_bytes());
@@ -60,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (value, permanent) =
         total(d, "StudCollectables", "MainTotal").ok_or("the stud total isn't in this save")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Studs"], value, Kind::U64, 0, MAX_STUDS);
+    b.ranged(&["Studs"], value, Kind::U64, 0, OPEN);
     b.mirror(&["Studs"], permanent);
     Ok(b.finish(KIND, Checksum::None).with_note(
         crate::i18n::tx("Close the game first. This is COLLECTABLES.BLOB in a SLOTn folder; the stud wallet is saved twice and both copies are written."),

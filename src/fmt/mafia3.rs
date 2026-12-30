@@ -8,7 +8,7 @@
 //! here is written for this editor and finds the values by the class description instead of fixed offsets.
 
 use super::crc32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Mafia III save";
@@ -73,8 +73,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let (wallet, stash) = money_at(d).ok_or("not a Mafia III save")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Money", "Wallet"], wallet, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Money", "Stash"], stash, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Money", "Wallet"], wallet, Kind::U32, 0, OPEN);
+    b.ranged(&["Money", "Stash"], stash, Kind::U32, 0, OPEN);
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
 }
 
@@ -117,7 +117,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Money/Stash").unwrap(), 357);
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Money/Wallet", serde_json::Value::from(1_000_000)).unwrap();
-        assert!(doc.set("/Money/Stash", serde_json::Value::from(100_000_000)).is_err());
+        assert!(doc.set("/Money/Stash", serde_json::Value::from(5_000_000_000i64)).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(out, made(1_000_000, 357));
         assert!(looks(&out));

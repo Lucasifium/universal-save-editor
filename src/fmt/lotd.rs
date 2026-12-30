@@ -3,7 +3,7 @@
 //! the campaign and the card list are those of the Lotd tools by pixeltris (facts only).
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const KIND: &str = "Yu-Gi-Oh! Legacy of the Duelist save";
@@ -197,7 +197,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (misc, packs) = layout(d).ok_or("not a Legacy of the Duelist save")?;
     let p = Parts::of(d);
     let mut b = Builder::new(d);
-    b.ranged(&["Duelist", "Duel points"], misc + 16, Kind::U64, 0, 99_999_999);
+    b.ranged(&["Duelist", "Duel points"], misc + 16, Kind::U64, 0, OPEN);
     for list in [CARDS, RECIPES, AVATARS] {
         if has_all(d, list) {
             b.info(&["Unlocks", list], true);
@@ -231,7 +231,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let numbers = (packs - STATS) / 8;
     for (i, name) in STAT_NAMES.iter().enumerate().take(numbers) {
-        b.ranged(&["Statistics", name], STATS + 8 * i, Kind::U64, 0, 2_000_000_000);
+        b.ranged(&["Statistics", name], STATS + 8 * i, Kind::U64, 0, OPEN);
     }
     Ok(b.finish_with(KIND, Checksum::Custom(sign), Some(fill)).with_note(crate::i18n::tx("Close the game first. The save's signature is written again when you save. Decks are not edited.")))
 }

@@ -31,7 +31,7 @@ const ORG_TAG: &[u8] = b"\x09\x00\x00\x00Xenonauts";
 /// Stat names in the order the save keeps them.
 const STATS: [&str; 6] = ["Health", "Strength", "Accuracy", "Reflexes", "Bravery", "Time units"];
 const STAT_MAX: i128 = 100;
-const FUNDS_MAX: i128 = 2_000_000_000;
+const FUNDS_MAX: i128 = i32::MAX as i128;
 
 /// A length-prefixed string at `p` (at most `max` bytes, no control characters): its text
 /// and where it ends.

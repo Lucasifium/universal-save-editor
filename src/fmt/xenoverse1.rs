@@ -3,7 +3,7 @@
 //!
 //! The layout follows the Xenoverse 2 tools' reader of this file (LazyBone152, MIT).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Dragon Ball Xenoverse save";
@@ -34,16 +34,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         let slot = format!("Slot {} - {}", i + 1, name);
-        b.ranged(&["Characters", &slot, "Level"], at + 140, Kind::I32, 1, 99);
-        b.ranged(&["Characters", &slot, "Experience"], at + 144, Kind::I32, 0, 99_999_999);
-        b.ranged(&["Characters", &slot, "Attribute points"], at + 148, Kind::I32, 0, 9_999);
+        b.ranged(&["Characters", &slot, "Level"], at + 140, Kind::I32, 1, OPEN);
+        b.ranged(&["Characters", &slot, "Experience"], at + 144, Kind::I32, 0, OPEN);
+        b.ranged(&["Characters", &slot, "Attribute points"], at + 148, Kind::I32, 0, OPEN);
         for (k, s) in ["Health", "Ki", "Basic attack", "Strike supers", "Ki blast supers", "Stamina"].iter().enumerate() {
             b.ranged(&["Characters", &slot, s], at + 152 + 4 * k, Kind::I32, 0, 100);
         }
     }
     for (name, at) in MASTERS.iter().zip((BONDS..).step_by(8)) {
         if d[at + 4..at + 8] == [1, 0, 0, 0] {
-            b.ranged(&["Masters", name, "Bond"], at, Kind::I32, 0, 1_000);
+            b.ranged(&["Masters", name, "Bond"], at, Kind::I32, 0, OPEN);
         }
     }
     if b.is_empty() {

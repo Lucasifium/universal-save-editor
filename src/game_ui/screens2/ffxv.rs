@@ -64,7 +64,7 @@ pub fn ffxv(ui: &mut Ui, cx: &mut GameCtx) {
             if cx.get("/Items/Treasures").is_some() {
                 crate::game_ui::crafting::offer(crate::game_ui::Game::Ffxv, ui, cx);
             }
-            ui.weak(tr("Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set."));
+            ui.weak(tr("Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number."));
         });
     }
 }

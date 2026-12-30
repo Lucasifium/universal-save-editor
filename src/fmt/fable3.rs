@@ -4,7 +4,7 @@
 //! made with Games for Windows - Live keeps the CRC-32 locked to the account, so it is only shown.
 
 use super::bytes::size_be_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::io::{Read as _, Write as _};
 use std::path::{Path, PathBuf};
@@ -18,11 +18,11 @@ const TAIL: &str = "_herosave.bin";
 const HERO: [&str; 4] = ["HeroSave", "HeroSaveData", "HeroEntity", "EntityComponents"];
 /// Value in the save, where it is shown, its type there, and its range.
 const VALUES: [(&str, &str, u8, Kind, i64, i64); 5] = [
-    ("MoneyAmount", "Gold", 3, Kind::I32, 0, 999_999_999),
-    ("NumGuildSealsPure", "Guild seals", 3, Kind::I32, 0, 99_999),
-    ("NumGuildSealsRenown", "Guild seals (renown)", 3, Kind::I32, 0, 99_999),
+    ("MoneyAmount", "Gold", 3, Kind::I32, 0, OPEN),
+    ("NumGuildSealsPure", "Guild seals", 3, Kind::I32, 0, OPEN),
+    ("NumGuildSealsRenown", "Guild seals (renown)", 3, Kind::I32, 0, OPEN),
     ("Morality", "Morality", 4, Kind::F32, -1000, 1000),
-    ("Treasury", "Royal treasury", 3, Kind::I32, 0, 999_999_999),
+    ("Treasury", "Royal treasury", 3, Kind::I32, 0, OPEN),
 ];
 
 /// The game's CRC-32: the usual one without the inverted start and end.

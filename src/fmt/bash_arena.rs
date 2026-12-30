@@ -9,7 +9,7 @@ use std::ops::Range;
 
 pub const KIND: &str = "Hot Wheels Bash Arena tournament";
 
-const MOST: i64 = 999_999_999;
+const MOST: i64 = i32::MAX as i64;
 const CAR: [(&str, &str, Kind); 4] = [
     ("locked", "Locked", Kind::Truth),
     ("pointsEarned", "Points earned", Kind::Number(0, MOST)),

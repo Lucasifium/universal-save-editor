@@ -5,7 +5,7 @@
 //! experience, points and money stand around a fixed mark, as in the PlayStation 3 codes of
 //! apollo-patches (GPL-3.0).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::u32_at;
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -28,11 +28,11 @@ const HERO: &[u8] = &0x53CB_55CFu32.to_le_bytes();
 const TOP_LEVEL: usize = 15;
 /// Name, place counted from the mark, and the most a published code sets.
 const VALUES: [(&str, isize, i64); 5] = [
-    ("Experience", -24, 10_000),
-    ("Upgrade points", -16, 99),
-    ("Perk points", -12, 99),
-    ("Money (in cents)", 1660, 100_000_000),
-    ("Canadian money (in cents)", 1708, 1_000_000),
+    ("Experience", -24, OPEN),
+    ("Upgrade points", -16, OPEN),
+    ("Perk points", -12, OPEN),
+    ("Money (in cents)", 1660, OPEN),
+    ("Canadian money (in cents)", 1708, OPEN),
 ];
 
 /// Icons whose own name says too little.

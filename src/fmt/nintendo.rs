@@ -7,7 +7,7 @@
 
 use super::bytes::le32;
 use super::crc32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const SMASH_KIND: &str = "Super Smash Bros. Ultimate save";
@@ -36,14 +36,14 @@ const FIGHTERS: &[(usize, &str)] = &[
 ];
 
 pub fn smash_looks(d: &[u8]) -> bool {
-    // Other files can have this size, so the amounts must be ones the game allows.
+    // Other files can have this size, so the amounts must look like a game's.
     d.len() == SMASH_SIZE && d[0x5506cc] <= 99 && d[0x555e5c] <= 9 && le32(d, 0x5506dc) <= 999_999 && le32(d, 0x4831e4) <= 999_999
 }
 pub fn mk7_looks(d: &[u8]) -> bool {
     d.len() == MK7_SIZE && crc32(&d[..MK7_SIZE - 4]).to_le_bytes() == d[MK7_SIZE - 4..]
 }
 pub fn skc_looks(d: &[u8]) -> bool {
-    // Other files can have this size, so the amounts must be ones the game allows.
+    // Other files can have this size, so the amounts must look like a game's.
     let shards = |at: usize| u16::from_le_bytes([d[at], d[at + 1]]) <= 9999;
     d.len() == SKC_SIZE && le32(d, 0x3ef0) <= 99_999 && [0x3f20, 0x3f24, 0x3f28, 0x3f2c].into_iter().all(shards)
 }
@@ -53,20 +53,20 @@ pub fn parse_smash(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Super Smash Bros. Ultimate system_data.bin".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Main", "Tickets"], 0x5506cc, Kind::U8, 0, 99);
-    b.ranged(&["Main", "Gold"], 0x5506dc, Kind::U32, 0, 999_999);
+    b.ranged(&["Main", "Tickets"], 0x5506cc, Kind::U8, 0, open_to(99));
+    b.ranged(&["Main", "Gold"], 0x5506dc, Kind::U32, 0, open_to(999_999));
     b.ranged(&["Main", "Hammers"], 0x555e5c, Kind::U8, 0, 9);
     b.ranged(&["Spirits", "Snacks (S)"], 0x4831ce, Kind::U16, 0, 999);
     b.ranged(&["Spirits", "Snacks (M)"], 0x4831d0, Kind::U16, 0, 999);
     b.ranged(&["Spirits", "Snacks (L)"], 0x4831d2, Kind::U16, 0, 999);
-    b.ranged(&["Spirits", "SP"], 0x4831e4, Kind::U32, 0, 999_999);
+    b.ranged(&["Spirits", "SP"], 0x4831e4, Kind::U32, 0, open_to(999_999));
     let items = [
         ("Shuffle all", 0x4831c0), ("All primaries", 0x4831c1), ("All supports", 0x4831c2), ("Filler", 0x4831c3), ("Rematch", 0x4831c4),
         ("50% damage", 0x4831c6), ("Slow FS charging", 0x4831c7), ("Weaken minions", 0x4831c8), ("Health drain", 0x4831c9),
         ("Disable items", 0x4831ca), ("Shield spacer", 0x4831cb), ("Sluggish shield", 0x4831cc),
     ];
     for (name, at) in items {
-        b.ranged(&["Spirit board items", name], at, Kind::U8, 0, 99);
+        b.ranged(&["Spirit board items", name], at, Kind::U8, 0, OPEN);
     }
     for &(i, name) in FIGHTERS {
         b.tick(&["Fighters", name, "Unlocked"], 0x53_ff40 + 8 * i, Kind::U8, 0);
@@ -81,11 +81,11 @@ pub fn parse_mk7(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let name: String = d[0x22..0x36].chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).filter_map(|u| char::from_u32(u.into())).collect();
     b.info(&["Player", "Name"], name);
-    b.bits(&["Player", "Coins"], 0x4c28, Kind::U32, 0, 24, 0, 0, 99_999);
-    b.bits(&["Player", "StreetPass"], 0x4e24, Kind::U32, 0, 24, 0, 0, 99_999);
-    b.ranged(&["Player", "Online wins"], 0x4e34, Kind::U16, 0, 99_999);
-    b.ranged(&["Player", "Online losses"], 0x4e38, Kind::U16, 0, 99_999);
-    b.ranged(&["Player", "VR points"], 0x4e3c, Kind::U16, 0, 99_999);
+    b.bits(&["Player", "Coins"], 0x4c28, Kind::U32, 0, 24, 0, 0, OPEN);
+    b.bits(&["Player", "StreetPass"], 0x4e24, Kind::U32, 0, 24, 0, 0, OPEN);
+    b.ranged(&["Player", "Online wins"], 0x4e34, Kind::U16, 0, OPEN);
+    b.ranged(&["Player", "Online losses"], 0x4e38, Kind::U16, 0, OPEN);
+    b.ranged(&["Player", "VR points"], 0x4e3c, Kind::U16, 0, OPEN);
     Ok(b.finish(MK7_KIND, Checksum::Custom(fix_mk7)).with_note(crate::i18n::tx("Close the emulator first. The save is a decrypted system file (system0.dat or another number). Where the folder holds several, make the same change in each.")))
 }
 
@@ -101,7 +101,7 @@ pub fn parse_skc(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Super Kirby Clash savedata.dat".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Resources", "Apple gems"], 0x3ef0, Kind::U32, 0, 99_999);
+    b.ranged(&["Resources", "Apple gems"], 0x3ef0, Kind::U32, 0, open_to(99_999));
     b.ranged(&["Resources", "Apple gems bought"], 0x3f00, Kind::U16, 0, 5000);
     b.ranged(&["Resources", "Red shards"], 0x3f20, Kind::U16, 0, 9999);
     b.ranged(&["Resources", "Blue shards"], 0x3f24, Kind::U16, 0, 9999);

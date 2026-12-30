@@ -5,7 +5,7 @@
 //! Saves changed with a trainer hold three that disagree, so only the money is written.
 
 use super::deadspace2::mc02_sum;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::unreal_package::u32_at;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -20,7 +20,7 @@ const VERSION: u32 = 7;
 const FIRST: u32 = 0x76B9_A55F;
 const BOOKS: u32 = 0x6E72_5EF1;
 const DATE: u32 = 0xA889_6ED8;
-const MOST: i64 = 9_999_999;
+const MOST: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE && d.starts_with(b"20CM") && [(4, SIZE as u32), (8, 0x160), (12, 0x20000), (BODY, VERSION), (BODY + 4, FIRST)].iter().all(|(at, v)| u32_at(d, *at) == Some(*v)) && block(d, BOOKS).is_some()

@@ -3,7 +3,7 @@
 //! the map they stand on. Every object starts with a version, two ids and its type; lists of
 //! numbers have a size, a count and a bit for each place in use.
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -18,8 +18,8 @@ const GOLD: u8 = 8;
 /// The hero's 28 stats come within this many bytes; a pile of gold is smaller than the second.
 const NEAR: usize = 600;
 const PILE: usize = 200;
-const XP_MAX: i64 = 2_000_000_000;
-const GOLD_MAX: i64 = 999_999;
+const XP_MAX: i64 = OPEN;
+const GOLD_MAX: i64 = OPEN;
 const STATS: [&str; 8] = [tx("Strength"), tx("Dexterity"), tx("Constitution"), tx("Beauty"), tx("Intelligence"), tx("Perception"), tx("Willpower"), tx("Charisma")];
 const LEVEL: usize = 17;
 const XP: usize = 18;

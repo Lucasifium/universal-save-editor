@@ -3,7 +3,7 @@
 //! 0x1E, a length and the value.
 
 use super::bytes::{u16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use memchr::memmem;
 use std::collections::HashMap;
@@ -149,15 +149,15 @@ fn fill(b: &mut Builder, raw: &[u8]) -> Option<()> {
     let hero = memmem::rfind(&raw[..first], &voice)?..first;
     let near = first.checked_sub(32)?;
     let experience = (near + memmem::find(&raw[near..first], &NEAR)?).checked_sub(EXPERIENCE)?;
-    b.ranged(&["Hero", "Level"], g.whole(&hero, "Level", "long")?, Kind::I32, 0, 999)?;
-    b.ranged(&["Hero", "Experience"], experience, Kind::I32, 0, 99_999_999)?;
-    b.ranged(&["Hero", "Learning points"], experience + 4, Kind::I32, 0, 9_999)?;
+    b.ranged(&["Hero", "Level"], g.whole(&hero, "Level", "long")?, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Hero", "Experience"], experience, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Hero", "Learning points"], experience + 4, Kind::I32, 0, OPEN)?;
     if let Some(gold) = memmem::find(&raw[hero.clone()], &GOLD).map(|i| hero.start + i) {
         let amount = g.property("Amount", "int", 4)?;
         // One thing in the bag is about 200 bytes long.
         let near = gold.saturating_sub(200).max(hero.start);
         if let Some(i) = memmem::rfind(&raw[near..gold], &amount) {
-            b.ranged(&["Hero", "Gold"], near + i + amount.len(), Kind::I32, 0, 99_999_999);
+            b.ranged(&["Hero", "Gold"], near + i + amount.len(), Kind::I32, 0, OPEN);
         }
     }
     let find = |list: &[(&[u8], Range<usize>)], tag: &str| list.iter().find(|(t, _)| *t == tag.as_bytes()).map(|(_, at)| at.clone());
@@ -165,10 +165,10 @@ fn fill(b: &mut Builder, raw: &[u8]) -> Option<()> {
     for (tag, now, most, bonus) in STATS {
         let Some(at) = find(&stats, tag) else { continue };
         if let Some(i) = g.whole(&at, "Value", "int") {
-            b.ranged(&["Stats", now], i, Kind::I32, 0, 99_999);
+            b.ranged(&["Stats", now], i, Kind::I32, 0, OPEN);
         }
         if let Some(i) = g.whole(&at, "BaseMaximum", "int") {
-            b.ranged(&["Stats", most], i, Kind::I32, 0, 99_999);
+            b.ranged(&["Stats", most], i, Kind::I32, 0, OPEN);
         }
         if let Some(v) = g.whole(&at, "MaximumModifier", "int").and_then(shown) {
             b.info(&["Stats (bonus)", bonus], v);
@@ -177,13 +177,13 @@ fn fill(b: &mut Builder, raw: &[u8]) -> Option<()> {
     for (tag, name) in ATTRIBUTES {
         let Some(at) = find(&attributes, tag) else { continue };
         if let Some(i) = g.whole(&at, "Value", "int") {
-            b.ranged(&["Attributes", name], i, Kind::I32, 0, 9_999);
+            b.ranged(&["Attributes", name], i, Kind::I32, 0, OPEN);
         }
     }
     for (tag, name) in PROTECTIONS {
         let Some(at) = find(&attributes, tag) else { continue };
         if let Some(i) = g.whole(&at, "Value", "int") {
-            b.ranged(&["Protection (base)", name], i, Kind::I32, 0, 999);
+            b.ranged(&["Protection (base)", name], i, Kind::I32, 0, OPEN);
         }
         if let Some(v) = g.whole(&at, "Modifier", "int").and_then(shown) {
             b.info(&["Protection (bonus)", name], v);

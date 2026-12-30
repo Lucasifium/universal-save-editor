@@ -2,7 +2,7 @@
 //! of the checkpoint and one property list. Unreal Engine 3 writes no byte between a property's
 //! head and its value, so the numbers are found by name.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Remember Me save";
@@ -39,7 +39,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&["Progress", label], v);
         }
     }
-    for (label, name, least, most) in [("PMP", "CurrentPMP", 0, 999_999_999), ("Health", "CurNilinHealth", 1, 999_999_999)] {
+    for (label, name, least, most) in [("PMP", "CurrentPMP", 0, OPEN), ("Health", "CurNilinHealth", 1, OPEN)] {
         if let Some(at) = place(d, name) {
             b.ranged(&["Nilin", label], at, Kind::I32, least, most);
         }

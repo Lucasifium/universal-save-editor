@@ -6,7 +6,7 @@
 //! ids and limits from Baistus's bioshock-infinite-profile-manager (MIT).
 
 use super::bytes::{i32_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "BioShock Infinite save";
@@ -17,7 +17,7 @@ const CURRENCY: [u8; 4] = [0xB2, 0x81, 0x25, 0xC1];
 const INFUSIONS: [(u64, &str); 3] = [(276, "Health"), (329, "Shield"), (235, "Salts")];
 pub const INFUSION_MAX: i64 = 10;
 pub const EAGLES_MAX: i64 = 99_999;
-pub const LOCKPICKS_MAX: i64 = 999;
+pub const LOCKPICKS_MAX: i64 = open_to(100_000);
 
 struct Player {
     /// (item id, offset of its count).
@@ -62,7 +62,7 @@ fn player_at(d: &[u8], s: usize) -> Option<Player> {
     while let Some(k) = b.get(i..).and_then(|r| super::find_bytes(r, &CURRENCY)).map(|k| k + i) {
         let v: Option<Vec<i32>> = (0..9).map(|j| i32_at(b, k + 4 + 4 * j)).collect();
         if let Some(v) = v {
-            if v[0] >= 0 && v[1..5].iter().all(|&z| z == 0) && v[8] == 0 && (0..=1000).contains(&v[5]) && (0..=100_000).contains(&v[6]) && (0..=100_000).contains(&v[7]) {
+            if v[0] >= 0 && v[1..5].iter().all(|&z| z == 0) && v[8] == 0 && v[5..8].iter().all(|n| (0..=100_000).contains(n)) {
                 found.push(s + k + 4);
             }
         }
@@ -91,7 +91,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     if let Some(c) = p.currency {
         b.ranged(&["Booker", "Silver Eagles"], c, Kind::I32, 0, EAGLES_MAX);
-        b.ranged(&["Booker", "Salts"], c + 20, Kind::I32, 0, 1000);
+        b.ranged(&["Booker", "Salts"], c + 20, Kind::I32, 0, open_to(100_000));
         b.ranged(&["Booker", "Lockpicks"], c + 28, Kind::I32, 0, LOCKPICKS_MAX);
     }
     for (id, name) in INFUSIONS {

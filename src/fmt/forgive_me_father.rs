@@ -2,7 +2,7 @@
 //! player stands, the length of the property list and the list itself. The game keeps the most of
 //! each kind of ammunition, health and armor next to what is left.
 
-use super::fields::{read, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, read, OPEN};
 use super::uprops::{get, int, int_at, props4, u32_at, Props};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -14,7 +14,7 @@ const HEAD: usize = 48;
 const TAG: [u8; 16] = [0xC1, 0x83, 0x2A, 0x9E, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0];
 const CHUNK: usize = 0x2_0000;
 const LIST: usize = 52;
-const MOST_POINTS: i64 = 99;
+const MOST_POINTS: i64 = OPEN;
 
 const AMMO: [(&str, &str); 6] = [
     ("Ammo_1_Lite", tx("Light ammo")),

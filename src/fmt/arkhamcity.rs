@@ -6,7 +6,7 @@
 //! THIRD_PARTY_NOTICES.md). Segment boundaries stay where they are; every segment is compressed again.
 
 use super::bytes::u32_be_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Batman: Arkham City save";
@@ -210,12 +210,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, put);
     let g = "Progress";
     b.named(&["Options", "Difficulty"], 0, Kind::U32, &["Easy", "Normal", "Hard"]);
-    b.ranged(&[g, "Experience"], 4, Kind::F32Int, 0, 99_999_999);
-    b.ranged(&[g, "Experience at the last upgrade point"], 8, Kind::F32Int, 0, 99_999_999);
-    b.ranged(&[g, "Experience for the next upgrade point"], 12, Kind::F32Int, 0, 99_999_999);
-    b.ranged(&[g, "Player level"], 16, Kind::U32, 0, 999);
-    b.ranged(&[g, "Upgrades bought (Batman)"], 20, Kind::U32, 0, 999);
-    b.ranged(&[g, "Upgrades bought (Catwoman)"], 24, Kind::U32, 0, 999);
+    b.ranged(&[g, "Experience"], 4, Kind::F32Int, 0, OPEN);
+    b.ranged(&[g, "Experience at the last upgrade point"], 8, Kind::F32Int, 0, OPEN);
+    b.ranged(&[g, "Experience for the next upgrade point"], 12, Kind::F32Int, 0, OPEN);
+    b.ranged(&[g, "Player level"], 16, Kind::U32, 0, OPEN);
+    b.ranged(&[g, "Upgrades bought (Batman)"], 20, Kind::U32, 0, OPEN);
+    b.ranged(&[g, "Upgrades bought (Catwoman)"], 24, Kind::U32, 0, OPEN);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("The save is compressed again when you write it. Experience is checked by the game at the next load.")))
 }
 

@@ -28,12 +28,12 @@ const INTS: usize = 3;
 
 /// (label, value name, largest value)
 const FIELDS: [(&str, &str, i64); 6] = [
-    ("Money", "Money", 99_999_999),
-    ("Face XP", "Standing", 50_000),
-    ("Cop XP", "CopXP", 50_000),
-    ("Triad XP", "TriadXP", 50_000),
-    ("Cop upgrade points", "CopUpgradePoint", 999),
-    ("Triad upgrade points", "TriadUpgradePoint", 999),
+    ("Money", "Money", i32::MAX as i64),
+    ("Face XP", "Standing", i32::MAX as i64),
+    ("Cop XP", "CopXP", i32::MAX as i64),
+    ("Triad XP", "TriadXP", i32::MAX as i64),
+    ("Cop upgrade points", "CopUpgradePoint", i32::MAX as i64),
+    ("Triad upgrade points", "TriadUpgradePoint", i32::MAX as i64),
 ];
 
 fn crc(d: &[u8]) -> u32 {
@@ -210,7 +210,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Wei/Cop XP").unwrap(), 12_000);
         doc.set("/Wei/Money", Value::from(50_000_000)).unwrap();
         doc.set("/Wei/Triad XP", Value::from(50_000)).unwrap();
-        assert!(doc.set("/Wei/Cop XP", Value::from(60_000)).is_err());
+        assert!(doc.set("/Wei/Cop XP", Value::from(5_000_000_000i64)).is_err());
         assert_eq!(doc.view.pointer("/Wei/Cop upgrade points").unwrap(), 10);
         doc.set("/Wei/Triad upgrade points", Value::from(40)).unwrap();
         let out = doc.to_bytes().unwrap();

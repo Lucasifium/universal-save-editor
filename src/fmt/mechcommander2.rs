@@ -38,7 +38,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             t.show(&["Company", label], String::from_utf8_lossy(&d[at]).trim_matches('"'));
         }
     }
-    t.whole(&["Company", "C-Bills"], line(d, &general, "l CBills"), 0, 999_999_999);
+    t.whole(&["Company", "C-Bills"], line(d, &general, "l CBills"), 0, i32::MAX.into());
     for at in memmem::find_iter(d, PILOT) {
         let part = section(d, at);
         let Some(file) = line(d, &part, "st FileName") else { continue };
@@ -50,7 +50,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         t.decimal(&["Pilots", who, "Gunnery"], line(d, &part, "f Gunnery"), 0.0, 100.0, 6);
         t.decimal(&["Pilots", who, "Piloting"], line(d, &part, "f Piloting"), 0.0, 100.0, 6);
-        t.whole(&["Pilots", who, "Kills"], line(d, &part, "l Kills"), 0, 9999);
+        t.whole(&["Pilots", who, "Kills"], line(d, &part, "l Kills"), 0, i32::MAX.into());
     }
     Ok(t.finish("MechCommander 2 save"))
 }

@@ -13,8 +13,8 @@ const BAG: &str = "/CharacterSaveV1/Inventory/Entries";
 const RARITIES: [&str; 4] = ["Common", "Rare", "Special", "Unique"];
 /// The most effects an item has, its own included.
 const MOST_EFFECTS: usize = 4;
-/// Only keeps typing slips out; the game's own limit isn't known.
-const MOST_POWER: i64 = 9_999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST_POWER: i64 = i32::MAX as i64;
 /// The enchantment points in an enchantment at each tier, by rarity.
 const POINTS: [[i64; 3]; 4] = [[1, 3, 6], [1, 4, 9], [2, 6, 12], [3, 8, 15]];
 /// An item id as the list knows it, and whether it is the Unique version.

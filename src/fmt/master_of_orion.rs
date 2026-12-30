@@ -2,7 +2,7 @@
 //! way, the empires, their ship designs, then the state of the galaxy. Places as described by the
 //! 1oom project.
 
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Master of Orion save";
@@ -26,9 +26,9 @@ const RACES: [&str; 10] = ["Human", "Mrrshan", "Silicoid", "Sakkra", "Psilon", "
 const LEVELS: [&str; 5] = ["Simple", "Easy", "Average", "Hard", "Impossible"];
 const SIZES: [&str; 4] = ["Small", "Medium", "Large", "Huge"];
 
-const MONEY_MOST: i64 = 999_999;
+const MONEY_MOST: i64 = OPEN;
 const FACTORIES_MOST: i64 = 2500;
-const BASES_MOST: i64 = 999;
+const BASES_MOST: i64 = OPEN;
 const SHIPS_MOST: i64 = 32_000;
 
 fn short(d: &[u8], at: usize) -> usize {

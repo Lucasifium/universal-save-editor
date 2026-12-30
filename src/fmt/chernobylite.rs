@@ -5,7 +5,7 @@
 //! per stack its item, a second text with the fitted parts, the amount, the place and the parts.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 
@@ -103,7 +103,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     if let Some(at) = number(d, "SkillPoints") {
-        b.ranged(&["Skill points"], at, Kind::I32, 0, 999);
+        b.ranged(&["Skill points"], at, Kind::I32, 0, OPEN);
     }
     let boxes = [("Backpack", "InventoryItems"), ("Storage", "StorageItems")];
     for (label, name) in boxes {

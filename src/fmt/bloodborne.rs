@@ -15,7 +15,7 @@
 //! rune bonuses, and the base would have to be written together with the other two.
 
 use super::bytes::le32_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Bloodborne save";
@@ -203,9 +203,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = |rel: isize| (name as isize + rel) as usize;
     let mut b = Builder::new(d);
     b.info(&["Hunter", "Name"], text(d, name).unwrap_or_default());
-    b.ranged(&["Hunter", "Level"], at(-23), Kind::U32, 1, 9999);
+    b.ranged(&["Hunter", "Level"], at(-23), Kind::U32, 1, open_to(9_999));
     b.ranged(&["Hunter", "Blood Echoes"], at(-19), Kind::U32, 0, 4_000_000_000);
-    b.ranged(&["Hunter", "Insight"], at(-35), Kind::U32, 0, 9999);
+    b.ranged(&["Hunter", "Insight"], at(-35), Kind::U32, 0, OPEN);
     // Current, maximum and base values: the base one is the character's own.
     b.info(&["Hunter", "Health"], le32_or_0(d, at(-139)));
     b.info(&["Hunter", "Stamina"], le32_or_0(d, at(-111)));

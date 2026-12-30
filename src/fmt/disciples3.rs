@@ -9,11 +9,11 @@ use std::ops::Range;
 
 /// `playside_res_num` counts these from 0. The game's own totals name the kinds of mana.
 const RESOURCES: [(&str, &str); 6] = [("0", "Gold"), ("1", "Stone"), ("3", "Empire mana"), ("4", "Legions mana"), ("5", "Elves mana"), ("7", "Undead mana")];
-const MOST: i64 = 99_999;
+const MOST: i64 = i32::MAX as i64;
 
 /// (name in the file, name on the screen, lowest, highest)
 const STATS: [(&str, &str, i64, i64); 8] = [
-    ("hp", "HP", 1, 9_999),
+    ("hp", "HP", 1, MOST),
     ("str", "Strength", 0, 200),
     ("int", "Intelligence", 0, 200),
     ("dex", "Dexterity", 0, 200),
@@ -122,7 +122,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if find(&text, " leader;", r.clone()).is_some() {
             if let Some((at, n)) = value(&text, "skillgrid_freepoint ", r.clone()) {
                 row.insert("Skill points".into(), n.into());
-                s.spot(format!("/Units/{}/Skill points", units.len()), vec![at], What::Number(0, 99.max(n)));
+                s.spot(format!("/Units/{}/Skill points", units.len()), vec![at], What::Number(0, MOST.max(n)));
             }
         }
         units.push(Value::Object(row));
@@ -133,7 +133,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let Some(tail) = text.get(from..r.end.min(from + 20)) else { continue };
             let Some(comma) = tail.iter().position(|b| *b == b',') else { continue };
             let Some(n) = number(&tail[..comma]).filter(|_| tail[comma..].starts_with(b",0;")) else { continue };
-            s.spot(format!("/Items/{}/Count", items.len()), vec![from..from + comma], What::Number(1.min(n), 99.max(n)));
+            s.spot(format!("/Items/{}/Count", items.len()), vec![from..from + comma], What::Number(1.min(n), MOST.max(n)));
             items.push(json!({"Item": sentence(&item), "Unit": name, "Count": n}));
         }
     }
@@ -179,7 +179,7 @@ mod tests {
         doc.set("/Resources/Gold", json!(12_345)).unwrap();
         doc.set("/Units/0/Strength", json!(99)).unwrap();
         doc.set("/Items/1/Count", json!(50)).unwrap();
-        assert!(doc.set("/Items/1/Count", json!(100)).is_err());
+        assert!(doc.set("/Items/1/Count", json!(5_000_000_000i64)).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len() + 3);
         assert_eq!(parse(&out).unwrap().view, doc.view);

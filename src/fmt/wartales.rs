@@ -7,7 +7,7 @@
 //! index, so all of it is read to find where the values are. Whole numbers take one or five
 //! bytes; an edited one is put in place of the old, and nothing in the file points past it.
 
-use super::fields::{unique, Builder, Checksum};
+use super::fields::{Builder, Checksum, unique, OPEN};
 use super::zlib::zlib;
 use crate::tree::TreeDoc;
 use sha1::{Digest, Sha1};
@@ -22,7 +22,7 @@ const DEEPEST: usize = 256;
 /// Every stack keeps `SALT ^ 31 * count` beside its count.
 const SALT: i32 = 1_533_205_357;
 /// Only keeps a number inside its field: the game has no such limit.
-const MOST: i64 = 999_999_999;
+const MOST: i64 = OPEN;
 /// The game's own limits.
 const MAX_LEVEL: i64 = 15;
 const MAX_JOB: i64 = 5;

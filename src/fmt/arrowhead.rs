@@ -8,7 +8,7 @@
 //! 0 opens a table and 1 closes it, 3 is a text behind its length, 4 is true or false and 9 is a
 //! 64-bit float at a multiple of eight. Inside a table each value stands in front of its name.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
 use flate2::{bufread::ZlibDecoder, write::ZlibEncoder, Compression, Crc};
@@ -20,7 +20,7 @@ const HEAD: usize = 20;
 const BLOCK: usize = 65_536;
 const MAX_SIZE: usize = 1 << 26;
 const START: usize = 16;
-const MOST: i64 = 999_999_999;
+const MOST: i64 = OPEN;
 
 fn sum(d: &[u8]) -> u32 {
     let mut c = Crc::new();

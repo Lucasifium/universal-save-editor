@@ -2,7 +2,7 @@
 //! facts about the save, the names behind every number, the map with its buildings, and the units.
 //! What your team's cores hold is kept in each of its core buildings.
 
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::BTreeMap;
 
@@ -187,7 +187,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (i, &(id, at)) in group[0].items.iter().enumerate() {
             let name = names.get(id).map_or_else(|| format!("Item {id}"), |n| title(n));
             let path = [&*group_name, &*unique(&mut used, &name)];
-            b.ranged(&path, at, Kind::I32, 0, 999_999_999);
+            b.ranged(&path, at, Kind::I32, 0, OPEN);
             for other in &group[1..] {
                 b.mirror(&path, other.items[i].1);
             }

@@ -3,7 +3,7 @@
 //! holds the player as a zlib stream of named properties, then the worlds.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::{unique_key, TreeDoc};
 use flate2::{Decompress, FlushDecompress, Status};
 use serde_json::{Map, Value};
@@ -24,7 +24,7 @@ const MENU: usize = 37;
 const HEAD: usize = MENU + 20;
 const MOST_BYTES: usize = 16 << 20;
 
-const MOST_SOULS: i64 = 9_999_999;
+const MOST_SOULS: i64 = OPEN;
 const PER_HEALTH_STONE: usize = 100;
 const PER_WRATH_STONE: usize = 50;
 const DIFFICULTIES: [&str; 3] = ["Easy", "Normal", "Apocalyptic"];

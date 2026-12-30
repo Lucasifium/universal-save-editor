@@ -3,7 +3,7 @@
 //! and then says whose camp it is.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Act of War save";
@@ -22,7 +22,7 @@ const INT: u32 = 0;
 const SHORT: u32 = 0x21;
 /// How far after its resources a camp's owner can stand.
 const REACH: usize = 400;
-const MOST: i64 = 999_999;
+const MOST: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     let size = d.len().checked_sub(HEADER).and_then(|n| u32::try_from(n).ok());

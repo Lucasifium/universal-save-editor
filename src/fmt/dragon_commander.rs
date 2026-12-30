@@ -6,14 +6,14 @@
 //! `Commanders` holds the gold and the research points of everyone in the campaign, in the order
 //! of `GameInfos`, where their names are. The numbers are changed in place.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
 pub const KIND: &str = "Dragon Commander save";
 const HEAD: usize = 40;
-const MOST: i64 = 9_999;
+const MOST: i64 = OPEN;
 
 struct Reader<'a> {
     d: &'a [u8],
@@ -210,7 +210,7 @@ mod tests {
         assert_eq!(doc.view["Commanders"]["Karthan"], json!({"Gold": 17, "Research points": 7, "Cards": 0}));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Commanders/Dragon Knight/Gold", json!(500)).unwrap();
-        assert!(doc.set("/Commanders/Dragon Knight/Gold", json!(10_000)).is_err());
+        assert!(doc.set("/Commanders/Dragon Knight/Gold", json!(5_000_000_000i64)).is_err());
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!((&back.view["Commanders"]["Dragon Knight"]["Gold"], &back.view["Commanders"]["Karthan"]["Gold"]), (&json!(500), &json!(17)));
     }

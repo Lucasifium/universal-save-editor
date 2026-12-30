@@ -5,7 +5,7 @@
 //!
 //! The order of the community's resources comes from SoD2-Editor's list of the game's own names.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, int_at, props4, spaced, structs4, text, text_of, u32_at, Prop, Props};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -14,9 +14,6 @@ use std::collections::HashMap;
 pub const KIND: &str = "State of Decay 2 save";
 
 const RESOURCES: [&str; 8] = ["Ammo", "Food", "Fuel", "Influence", "Materials", "Medicine", "Parts", "Prestige"];
-/// What a public save holds of each resource.
-const MOST_RESOURCE: i64 = 6000;
-const MOST_PRESTIGE: i64 = 9999;
 /// The largest stack in that save's storage.
 const MOST_STACK: i64 = 240;
 const SKILLS: [&str; 4] = ["Cardio", "Wits", "Fighting", "Shooting"];
@@ -160,9 +157,8 @@ fn read(d: &[u8], at: usize, file: Option<&[u8]>) -> Option<TreeDoc> {
         rows(d, &inner(d, &home, "Enclave")?, "SurvivorSaves")?
     } else {
         let pool = inner(d, &top, "LegacySave")?;
-        if let Some((at, now)) = inner(d, &top, "AccountResources").and_then(|r| float(d, &r, "Prestige")) {
-            // A profile can hold more than the usual most; its own number stays in range.
-            b.ranged(&["Resources", "Prestige"], at, Kind::F32Int, 0, MOST_PRESTIGE.max(now as i64));
+        if let Some((at, _)) = inner(d, &top, "AccountResources").and_then(|r| float(d, &r, "Prestige")) {
+            b.ranged(&["Resources", "Prestige"], at, Kind::F32Int, 0, OPEN);
         }
         rows(d, &pool, "LegacySurvivors")?
     };
@@ -188,7 +184,7 @@ fn community(d: &[u8], b: &mut Builder, top: &[Prop], home: &[Prop]) -> Option<(
     // One property for each resource, told apart by the number ahead of its value.
     for p in home.iter().filter(|p| p.name == "CommunityResources" && p.ty == "FloatProperty") {
         if let Some(name) = u32_at(d, p.at - 5).and_then(|i| RESOURCES.get(i)) {
-            b.ranged(&["Resources", name], p.at, Kind::F32Int, 0, if *name == "Prestige" { MOST_PRESTIGE } else { MOST_RESOURCE });
+            b.ranged(&["Resources", name], p.at, Kind::F32Int, 0, OPEN);
         }
     }
     storage(d, b, home);
@@ -383,7 +379,7 @@ mod tests {
             for (path, v) in [("/Resources/Food", 500), ("/Resources/Parts", 900), ("/Storage/9mm rounds", 200), ("/Survivors/Ann Reed/Cardio", 7), ("/Survivors/Ann Reed/Fatigue", 0), ("/Specializations/Ann Reed: Scouting (Wits)", 7), ("/Vehicles/Pickup Truck/Fuel", 100)] {
                 t.set(path, Value::from(v)).unwrap();
             }
-            for (path, v) in [("/Resources/Food", 6001), ("/Survivors/Ann Reed/Cardio", 8), ("/Survivors/Ann Reed/Fatigue", 90), ("/Vehicles/Pickup Truck/Engine", 101)] {
+            for (path, v) in [("/Resources/Food", 5_000_000_000i64), ("/Survivors/Ann Reed/Cardio", 8), ("/Survivors/Ann Reed/Fatigue", 90), ("/Vehicles/Pickup Truck/Engine", 101)] {
                 assert!(t.set(path, Value::from(v)).is_err(), "{path}");
             }
             let out = t.to_bytes().unwrap();
@@ -406,15 +402,6 @@ mod tests {
         let mut t = parse(&d).unwrap();
         t.set("/Resources/Prestige", Value::from(9999)).unwrap();
         assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view["Resources"]["Prestige"], 9999);
-    }
-
-    #[test]
-    fn prestige_over_the_usual_most_stays_in_range() {
-        let pool = group("LegacySave", &[groups("LegacySurvivors", &[vec![name("FirstName", "Bo")]])]);
-        let d = [head("DaytonSaveUser"), list(&[pool, group("AccountResources", &[real("Prestige", 10014.0)])])].concat();
-        let mut t = parse(&d).unwrap();
-        t.set("/Resources/Prestige", Value::from(10010)).unwrap();
-        assert!(t.set("/Resources/Prestige", Value::from(10015)).is_err());
     }
 
     #[test]

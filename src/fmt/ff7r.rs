@@ -12,7 +12,7 @@
 
 use super::bytes::u32_at;
 use super::ff7r_items as items;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
 use std::sync::Arc;
@@ -624,7 +624,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let table = Table::of(d, rebirth);
     if let Some(t) = table {
         let money: &[(&str, i32, Option<u32>, i64)] = if rebirth {
-            &[("Gil", 1, None, 9_999_999), ("Moogle Medals", 2, None, 9_999_999), ("Gold Saucer Points", 11, None, 9_999_999)]
+            &[("Gil", 1, None, OPEN), ("Moogle Medals", 2, None, OPEN), ("Gold Saucer Points", 11, None, OPEN)]
         } else {
             &[("Gil", 20, Some(1), 99_999_999)]
         };
@@ -644,11 +644,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let w = who.as_str();
         // Levels above the game's cap are kept as they are (they can come from other editors).
         b.ranged(&["Party", w, "Level"], r, Kind::U8, 1, i64::from(d[r].max(cap)));
-        b.ranged(&["Party", w, "HP"], r + 0x10, Kind::U32, 0, 99_999);
-        b.ranged(&["Party", w, "Max HP"], r + 0x14, Kind::U32, 1, 99_999);
-        b.ranged(&["Party", w, "MP"], r + 0x18, Kind::U32, 0, 99_999);
-        b.ranged(&["Party", w, "Max MP"], r + 0x1C, Kind::U32, 0, 99_999);
-        b.ranged(&["Party", w, "Experience"], r + 0x20, Kind::U32, 0, 99_999_999);
+        b.ranged(&["Party", w, "HP"], r + 0x10, Kind::U32, 0, open_to(99_999));
+        b.ranged(&["Party", w, "Max HP"], r + 0x14, Kind::U32, 1, open_to(99_999));
+        b.ranged(&["Party", w, "MP"], r + 0x18, Kind::U32, 0, open_to(99_999));
+        b.ranged(&["Party", w, "Max MP"], r + 0x1C, Kind::U32, 0, open_to(99_999));
+        b.ranged(&["Party", w, "Experience"], r + 0x20, Kind::U32, 0, OPEN);
     }
     if let Some(t) = table {
         inventory(&mut b, d, t);
@@ -745,7 +745,7 @@ pub(crate) mod tests {
         assert!(doc.set("/Inventory/Armor/Bronze Bangle", serde_json::Value::from(0)).is_err());
         assert!(doc.view.pointer("/Remove items/Armor").is_none());
         doc.set("/Gil", serde_json::Value::from(99_999_999)).unwrap();
-        assert!(doc.set("/Gil", serde_json::Value::from(100_000_000)).is_err());
+        assert!(doc.set("/Gil", serde_json::Value::from(5_000_000_000i64)).is_err());
         doc.set("/Remove items/Items/Potion", serde_json::Value::from("Remove")).unwrap();
         doc.set("/Add items/Items/Elixir", serde_json::Value::from("Add 99")).unwrap();
         doc.set("/Add items/Accessories/Talisman", serde_json::Value::from("Add")).unwrap();

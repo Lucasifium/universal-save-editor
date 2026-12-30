@@ -13,7 +13,7 @@
 
 use super::bytes::u32_at;
 use super::crc32c;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Wreckfest career";
@@ -180,10 +180,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let p = 16 + n;
     let mut b = Builder::new(d);
     b.info(&["Driver", "Name"], name);
-    b.ranged(&["Driver", "Credits"], p, Kind::U32, 0, 2_000_000_000).ok_or_else(bad)?;
-    b.ranged(&["Driver", "Experience"], p + 4, Kind::U32, 0, 2_000_000_000).ok_or_else(bad)?;
+    b.ranged(&["Driver", "Credits"], p, Kind::U32, 0, OPEN).ok_or_else(bad)?;
+    b.ranged(&["Driver", "Experience"], p + 4, Kind::U32, 0, OPEN).ok_or_else(bad)?;
     if let Some(at) = fame_at(d) {
-        b.ranged(&["Driver", "Fame"], at, Kind::U32, 0, 2_000_000_000);
+        b.ranged(&["Driver", "Fame"], at, Kind::U32, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first. The file is written again in its block format with fresh checksums.")))
 }

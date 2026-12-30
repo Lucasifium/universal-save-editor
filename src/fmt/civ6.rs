@@ -8,7 +8,7 @@
 //! Gold sits in the zlib-packed game state; how it is found follows civ6-cheat (Tuomas Jaakola, MIT).
 //! Faith and the rest of that state are not mapped.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 const GAME_TURN: u32 = u32::from_le_bytes([0x9D, 0x2C, 0xE6, 0xBD]);
@@ -414,7 +414,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // Each player's block in the game state comes in slot order.
         if let Some(&at) = golds.get(slot) {
             let pp = p("Gold");
-            b.ranged(&[&pp[0], &pp[1], &pp[2]], d.len() + at, Kind::Fixed8U32, 0, 1_000_000);
+            b.ranged(&[&pp[0], &pp[1], &pp[2]], d.len() + at, Kind::Fixed8U32, 0, open_to(8_388_607));
             gold_shown = true;
         }
     }
@@ -546,7 +546,7 @@ fn gold_places(s: &[u8]) -> Vec<usize> {
             })
             .collect();
         match hits[..] {
-            [a] if u(a).is_some_and(|g| g <= 1_000_000 << 8) => out.push(a),
+            [a] if u(a).is_some_and(|g| g <= 0x7FFF_FFFF) => out.push(a),
             _ => return vec![],
         }
     }
@@ -664,7 +664,7 @@ pub(crate) mod tests {
         assert_eq!(back.view.pointer("/Civilizations/02 Egypt/Gold"), Some(&5_000.into()));
         assert_eq!(back.view.pointer("/Civilizations/01 Rome/Gold"), Some(&431.into()));
         assert_eq!(back.view.pointer("/Civilizations/02 Egypt/Played by"), Some(&"Human".into()));
-        assert!(doc.set("/Civilizations/02 Egypt/Gold", 2_000_000.into()).is_err());
+        assert!(doc.set("/Civilizations/02 Egypt/Gold", 5_000_000_000i64.into()).is_err());
         // A block that doesn't close: no gold for anyone.
         assert_eq!(gold_places(&state).len(), 2);
         let mut odd = state.clone();

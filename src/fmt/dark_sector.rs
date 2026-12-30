@@ -7,7 +7,7 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Dark Sector save";
 const TYPE: &[u8] = b"\x16\0\0\0/Types/PlayerInventory";
-const MOST_MONEY: i64 = 9_999_999;
+const MOST_MONEY: i64 = i32::MAX as i64;
 
 const WEAPONS: [(&str, &str); 6] =
     [("RazorDiscWeapon", "Glaive"), ("EmptyFragGrenade", "Grenades"), ("FragGrenade", "Grenades"), ("HandCannonWeapon", "Hand cannon"), ("BMTar", "Assault rifle"), ("M1PlayerTAR", "Assault rifle")];

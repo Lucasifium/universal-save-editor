@@ -5,7 +5,7 @@
 //! how many are there, and whether they are new. No checksum.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -20,14 +20,14 @@ const HAVE: u32 = 0x0800_1000;
 
 /// What the save calls it, its group and name on the screen, and the most that can be set.
 const THINGS: [(&str, &str, &str, i64); 8] = [
-    ("cash", "Agency", tx("Cash"), 9_999_999),
-    ("intel", "Agency", tx("Intel"), 9999),
-    ("dark_matter_core", "Agency", tx("Dark matter cores"), 999),
-    ("dark_matter_shard", "Agency", tx("Dark matter shards"), 9999),
-    ("tech_common", "Tech", tx("Common tech"), 99_999),
-    ("tech_rare_a", "Tech", tx("Rare tech A"), 99_999),
-    ("tech_rare_b", "Tech", tx("Rare tech B"), 99_999),
-    ("tech_rare_c", "Tech", tx("Rare tech C"), 99_999),
+    ("cash", "Agency", tx("Cash"), OPEN),
+    ("intel", "Agency", tx("Intel"), OPEN),
+    ("dark_matter_core", "Agency", tx("Dark matter cores"), OPEN),
+    ("dark_matter_shard", "Agency", tx("Dark matter shards"), OPEN),
+    ("tech_common", "Tech", tx("Common tech"), OPEN),
+    ("tech_rare_a", "Tech", tx("Rare tech A"), OPEN),
+    ("tech_rare_b", "Tech", tx("Rare tech B"), OPEN),
+    ("tech_rare_c", "Tech", tx("Rare tech C"), OPEN),
 ];
 
 /// Where a record of this name has its count.

@@ -3,7 +3,7 @@
 //! SNEAK shows them, and then the state of the city. The Dreamcast version has room for four saved
 //! games of 8,232 bytes behind the header of its .VMS file.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -29,8 +29,8 @@ const RINGS_BEFORE: usize = 0x6a4;
 /// Label, place and highest value.
 const VALUES: [(&str, usize, i64); 9] = [
     (tx("Energy"), 0x10e, 200),
-    (tx("Seteks"), 0x110, 9_999),
-    (tx("Magic rings"), RINGS, 99),
+    (tx("Seteks"), 0x110, OPEN),
+    (tx("Magic rings"), RINGS, OPEN),
     (tx("Attack"), 0x104, 200),
     (tx("Dodge"), 0x108, 200),
     (tx("Body resistance"), 0x106, 200),

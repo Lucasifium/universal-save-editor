@@ -7,7 +7,7 @@
 //! the game writes a character where it is first met, as the target of another one for example.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use memchr::memmem;
@@ -23,11 +23,11 @@ const TREE: &[u8] = b"\0\0\0\0\0\0VobTree\0\0";
 const TALENTS: [usize; 2] = [12, 22];
 /// Pages of the inventory in Gothic; Gothic II has a single one.
 const PAGES: usize = 9;
-const MOST_POINTS: i64 = 999;
-const MOST_HEALTH: i64 = 9_999;
-const MOST_ITEMS: i64 = 9_999;
+const MOST_POINTS: i64 = OPEN;
+const MOST_HEALTH: i64 = OPEN;
+const MOST_ITEMS: i64 = open_to(999_999_999);
 /// Ore and gold.
-const MOST_MONEY: i64 = 999_999;
+const MOST_MONEY: i64 = open_to(999_999_999);
 
 /// The four weapon skills come first in the list of talents.
 const WEAPONS: [&str; 4] = [tx("One-handed"), tx("Two-handed"), tx("Bow"), tx("Crossbow")];

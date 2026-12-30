@@ -11,7 +11,7 @@
 //! Real saves have a further world whose player holds the same amount, and that one is written with it.
 //! The node layout follows the description in far-cry-primal-map by programgames (MIT).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Far Cry 4 save";
@@ -151,7 +151,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // The game stores each number in as few bytes as it needs, so a value can only grow up to
     // what its current width holds.
     match size {
-        4 => b.ranged(&["Ajay", "Money"], at, Kind::I32, 0, 9_999_999),
+        4 => b.ranged(&["Ajay", "Money"], at, Kind::I32, 0, OPEN),
         2 => b.ranged(&["Ajay", "Money"], at, Kind::U16, 0, 65_535),
         1 => b.ranged(&["Ajay", "Money"], at, Kind::U8, 0, 255),
         _ => None,
@@ -250,7 +250,7 @@ mod tests {
             assert_eq!(doc.view.pointer("/Ajay/Completion (%)"), Some(&Value::from(45.25)));
             assert_eq!(doc.to_bytes().unwrap(), d);
             doc.set("/Ajay/Money", Value::from(999_999)).unwrap();
-            assert!(doc.set("/Ajay/Money", Value::from(10_000_000)).is_err());
+            assert!(doc.set("/Ajay/Money", Value::from(5_000_000_000i64)).is_err());
             let out = doc.to_bytes().unwrap();
             assert_eq!(out.len(), d.len());
             let n = out.len();

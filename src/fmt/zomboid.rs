@@ -9,7 +9,7 @@
 //! layout for that file. Fixed-size values are edited in place; traits are added and taken out of
 //! the record's own list.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sqlite::Temp;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -757,9 +757,9 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
                 }
             }
         }
-        b.ranged(&["Characters", &who, "Hours survived"], o + w.hours, Kind::F64Int, 0, 999_999)?;
-        b.ranged(&["Characters", &who, "Zombie kills"], o + w.kills, Kind::I32, 0, 999_999)?;
-        b.ranged(&["Characters", &who, "Survivor kills"], o + w.survivor_kills, Kind::I32, 0, 999_999)?;
+        b.ranged(&["Characters", &who, "Hours survived"], o + w.hours, Kind::F64Int, 0, OPEN)?;
+        b.ranged(&["Characters", &who, "Zombie kills"], o + w.kills, Kind::I32, 0, OPEN)?;
+        b.ranged(&["Characters", &who, "Survivor kills"], o + w.survivor_kills, Kind::I32, 0, OPEN)?;
         b.ranged(&["Characters", &who, "Weight (kg)"], o + w.weight, Kind::F32, 30, 150)?;
         b.field(&["Characters", &who, "Dead"], o + r.data.len(), Kind::B8);
         let stat = |name: &str| STATS.iter().position(|s| *s == name).map(|n| o + w.stats + n * 4);
@@ -783,15 +783,15 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
                 b.field(&["Wounds", &who, part, name], o + at, Kind::B8);
             }
             for (name, at) in TIMES.iter().zip(p.times) {
-                b.ranged(&["Wounds", &who, part, name], o + at, Kind::F32, 0, 999_999)?;
+                b.ranged(&["Wounds", &who, part, name], o + at, Kind::F32, 0, OPEN)?;
             }
             b.mirror(&["Wounds", &who, part, TIMES[0]], o + p.cut_again);
             if let Some(at) = p.infected {
-                b.ranged(&["Wounds", &who, part, INFECTED], o + at, Kind::F32, 0, 999_999)?;
+                b.ranged(&["Wounds", &who, part, INFECTED], o + at, Kind::F32, 0, OPEN)?;
             }
         }
-        b.ranged(&["Infection", &who, "Began at (hours, -1 for never)"], o + w.infection, Kind::F32, -1, 999_999)?;
-        b.ranged(&["Infection", &who, "Lasts (hours, -1 for never)"], o + w.infection + 4, Kind::F32, -1, 999_999)?;
+        b.ranged(&["Infection", &who, "Began at (hours, -1 for never)"], o + w.infection, Kind::F32, -1, OPEN)?;
+        b.ranged(&["Infection", &who, "Lasts (hours, -1 for never)"], o + w.infection + 4, Kind::F32, -1, OPEN)?;
         let mut perks: Vec<(&str, Option<usize>, Option<usize>)> = w.perks.iter().map(|(id, l, x)| (id.as_str(), *l, *x)).collect();
         if ours {
             // Skills the character hasn't used yet are not in the record.

@@ -1,6 +1,6 @@
 //! Mario Kart 8 Deluxe (Switch): `userdata.dat`, with a CRC-32 of its body in the header.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -32,7 +32,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     for (name, at) in COUNTS {
-        b.ranged(&["Records", name], at, Kind::U32, 0, 99_999);
+        b.ranged(&["Records", name], at, Kind::U32, 0, OPEN);
     }
     let checksum = Checksum::Custom(|d| {
         let c = crc(d);

@@ -3,15 +3,13 @@
 //! is what an empty one holds. The player's score is the total of the scores by character.
 
 use super::super::bytes::i32_at;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::{Walk, ODD};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const FIRST: &str = "World Racing career";
 const SECOND: &str = "World Racing 2 career";
-/// The highest score in a public save.
-const MOST_SCORE: i64 = 2_517_484;
 /// The table of what can be unlocked, the list on the screen and one entry of it.
 const UNLOCKS: [(&str, &str, &str); 4] =
     [("CarsDB", "Cars", "Car"), ("TracksDB", "Tracks", "Race track"), ("ChampShipsDB", "Championships", "Championship"), ("MissionsDB", "Missions", "Mission")];
@@ -107,7 +105,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let all = open(d).ok_or(ODD)?;
     let (score, _) = scores(&all).ok_or(ODD)?;
     let mut b = Builder::new(d);
-    b.ranged(&["Player", tx("Score")], score, Kind::I32, 0, MOST_SCORE);
+    b.ranged(&["Player", tx("Score")], score, Kind::I32, 0, OPEN);
     if let Some((TEXT, at)) = all.iter().find(|c| c.table == "GameplayDrivers" && c.name == "Name").and_then(|c| c.cells.first()) {
         let mut w = Walk { d, at: *at };
         b.info(&["Player", "Name"], text(&mut w).map(|t| String::from_utf8_lossy(t).into_owned()).unwrap_or_default());

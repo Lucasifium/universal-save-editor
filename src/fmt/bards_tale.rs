@@ -1,7 +1,7 @@
 //! The Bard's Tale (2004) saves (`RU0000` and up): `NXL`, a header, a 32-bit sum of every byte
 //! from 0x14 on, then the name of the place and the Bard's own values at fixed places.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Bard's Tale save";
@@ -28,7 +28,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Experience"], 0x60, Kind::U32, 0, 2_000_000_000);
-    b.ranged(&["Silver"], 0x6C, Kind::U32, 0, 999_999_999);
+    b.ranged(&["Silver"], 0x6C, Kind::U32, 0, OPEN);
     b.ranged(&["Health"], 0x118, Kind::U16, 1, 32_767);
     b.ranged(&["Maximum health"], 0x11A, Kind::U16, 1, 32_767);
     b.ranged(&["Mana"], 0x120, Kind::U16, 0, 32_767);

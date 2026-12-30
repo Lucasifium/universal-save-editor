@@ -8,7 +8,7 @@
 //! data).
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ykcmp::{pack, unpack};
 use crate::tree::TreeDoc;
 
@@ -121,10 +121,10 @@ fn sjis(b: &[u8]) -> String {
 fn character(b: &mut Builder, u: &[u8], i: usize, at: usize, name_at: usize) {
     let name = sjis(&u[at + name_at..at + name_at + 0x20]);
     let label = format!("{:03} - {}", i + 1, if name.is_empty() { "?" } else { &name });
-    b.ranged(&["Characters", &label, "Level"], at + 0x660, Kind::U16, 1, 9_999);
+    b.ranged(&["Characters", &label, "Level"], at + 0x660, Kind::U16, 1, OPEN);
     b.ranged(&["Characters", &label, "Experience"], at, Kind::U64, 0, 2_147_483_647);
-    b.ranged(&["Characters", &label, "HP now"], at + 0x5C4, Kind::U32, 0, 9_999_999);
-    b.ranged(&["Characters", &label, "SP now"], at + 0x5C8, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Characters", &label, "HP now"], at + 0x5C4, Kind::U32, 0, OPEN);
+    b.ranged(&["Characters", &label, "SP now"], at + 0x5C8, Kind::U32, 0, OPEN);
     // The character's own eight stats come after the eight with the equipment added, and the
     // game adds the equipment to those again. So the own stat moves with the one shown, and
     // what the equipment gives stays.
@@ -132,12 +132,12 @@ fn character(b: &mut Builder, u: &[u8], i: usize, at: usize, name_at: usize) {
     for (k, s) in ["HP", "SP", "ATK", "DEF", "INT", "SPD", "HIT", "RES"].iter().enumerate() {
         let (shown, own) = (at + 0x5CC + 4 * k, at + 0x5EC + 4 * k);
         let worn = stat(shown) - stat(own);
-        b.ranged(&["Characters", &label, s], shown, Kind::U32, worn.max(0), 9_999_999);
+        b.ranged(&["Characters", &label, s], shown, Kind::U32, worn.max(0), OPEN);
         if worn >= 0 {
             b.mirror_less(&["Characters", &label, s], own, worn);
         }
     }
-    b.ranged(&["Characters", &label, "Mana"], at + 0x62C, Kind::U32, 0, 999_999_999);
+    b.ranged(&["Characters", &label, "Mana"], at + 0x62C, Kind::U32, 0, OPEN);
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -292,7 +292,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Characters/001 - La/ATK").unwrap(), 12);
         assert_eq!(doc.to_bytes().unwrap(), f);
         doc.set("/Characters/001 - La/Level", serde_json::Value::from(9_999)).unwrap();
-        assert!(doc.set("/Characters/001 - La/Level", serde_json::Value::from(10_000)).is_err());
+        assert!(doc.set("/Characters/001 - La/Level", serde_json::Value::from(5_000_000_000i64)).is_err());
         doc.set("/Characters/002 - Et/ATK", serde_json::Value::from(5_000_000)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));

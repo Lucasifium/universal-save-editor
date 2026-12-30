@@ -20,7 +20,7 @@ pub const KIND: &str = "X4: Foundations save";
 /// Credits the screen accepts (the game keeps them as a 64-bit number; the screen's box stops here too).
 pub const MAX_CREDITS: i64 = i64::MAX / 4;
 /// The most of one item the screen accepts.
-const MAX_ITEMS: i128 = 99_999;
+const MAX_ITEMS: i128 = i32::MAX as i128;
 /// Five stars.
 pub const MAX_SKILL: i128 = 15;
 

@@ -4,7 +4,7 @@
 //! and the experience. Tags are four letters, stored backwards.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
 
@@ -49,7 +49,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let (hired, balance) = ledger(d).ok_or("the list of payments is cut short")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Campaign", "Money"], MONEY, Kind::I32, 0, 9_999_999);
+    b.ranged(&["Campaign", "Money"], MONEY, Kind::I32, 0, OPEN);
     if balance != MONEY && u32_at(d, balance) == u32_at(d, MONEY) {
         b.mirror(&["Campaign", "Money"], balance);
     }

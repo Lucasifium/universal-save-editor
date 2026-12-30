@@ -2,7 +2,7 @@
 //! each, the pilot's and the galaxy's, then the name of the ship. The game scrambles both records
 //! when it saves, and also reads them plain. Places as described by the Drydock project.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "EV Nova pilot";
@@ -20,8 +20,8 @@ const CREDITS: usize = 10_270;
 const RATING: usize = 59_730;
 const CARGO: usize = 8;
 
-const CREDITS_MOST: i64 = 999_999_999;
-const RATING_MOST: i64 = 999_999;
+const CREDITS_MOST: i64 = OPEN;
+const RATING_MOST: i64 = OPEN;
 const GOODS: [&str; 6] = ["Food", "Industrial Goods", "Medical Supplies", "Luxury Goods", "Metal", "Equipment"];
 /// Outfits by number, with how many of each a ship can take.
 const UPGRADES: [(usize, &str, i64); 32] = [

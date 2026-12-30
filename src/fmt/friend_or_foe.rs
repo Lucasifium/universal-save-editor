@@ -6,7 +6,7 @@
 //! named here are the ones a public save has picked: the upgrades bought with each of them stand
 //! at the place its number gives.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::u32_at;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -23,7 +23,7 @@ const TOKENS: usize = 0xC4;
 /// Levels finished in each of the five places, five levels each.
 const LEVELS: usize = 0xC8;
 /// A finished game has earned a few thousand and the game's own code gives 5,000.
-const MOST: i64 = 9_999;
+const MOST: i64 = OPEN;
 
 /// Where the 512 bytes start.
 fn body(d: &[u8]) -> Option<usize> {

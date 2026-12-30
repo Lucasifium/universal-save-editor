@@ -6,7 +6,7 @@
 //! save, locked to the account, so such a save is only shown.
 
 use super::bytes::{size_at, size_be_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Batman: Arkham Asylum save";
@@ -137,7 +137,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     b.inside(file, put);
     b.ranged(&["Batman", "Health"], at, Kind::U32, 1, 200);
     // Never below what the level already took.
-    b.ranged(&["Batman", "Experience"], at + 12, Kind::F32Int, whole(16), 99_999);
+    b.ranged(&["Batman", "Experience"], at + 12, Kind::F32Int, whole(16), OPEN);
     b.info(&["Batman", "Experience for the next level"], whole(20));
     b.info(&["Batman", "Level"], whole(24));
     b.info(&["Batman", "Minutes played"], whole(8) / 60);

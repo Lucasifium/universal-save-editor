@@ -13,7 +13,7 @@
 //! read the same; weapon records are 20 bytes in GTA III, with health and armor 172 bytes before.
 //! In Vice City the ped is 20 bytes further into its block.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "GTA III save";
@@ -65,12 +65,12 @@ const GTA3: Layout = Layout {
         ("Days passed", 148, false, 99_999),
         ("Unique stunt jumps found", 176, false, 20),
         ("Total unique stunt jumps", 180, false, 20),
-        ("Missions given", 184, false, 999),
-        ("Missions passed", 188, false, 999),
+        ("Missions given", 184, false, OPEN),
+        ("Missions passed", 188, false, OPEN),
         ("Times arrested", 140, false, 99_999),
         ("Times died", 144, false, 99_999),
-        ("People killed by the player", 0, false, 9_999_999),
-        ("Cars exploded", 8, false, 9_999_999),
+        ("People killed by the player", 0, false, OPEN),
+        ("Cars exploded", 8, false, OPEN),
         ("Rounds fired", 12, false, 99_999_999),
         ("Helicopters destroyed", 108, false, 99_999),
     ],
@@ -104,12 +104,12 @@ const VC: Layout = Layout {
         ("Days passed", 156, false, 99_999),
         ("Unique stunt jumps found", 188, false, 36),
         ("Total unique stunt jumps", 192, false, 36),
-        ("Missions given", 196, false, 999),
+        ("Missions given", 196, false, OPEN),
         ("Times arrested", 148, false, 99_999),
         ("Times died", 152, false, 99_999),
-        ("People killed by the player", 0, false, 9_999_999),
-        ("Cars exploded", 8, false, 9_999_999),
-        ("Boats exploded", 12, false, 9_999_999),
+        ("People killed by the player", 0, false, OPEN),
+        ("Cars exploded", 8, false, OPEN),
+        ("Boats exploded", 12, false, OPEN),
         ("Rounds fired", 20, false, 99_999_999),
         ("Helicopters destroyed", 116, false, 99_999),
     ],

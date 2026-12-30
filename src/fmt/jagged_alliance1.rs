@@ -3,7 +3,7 @@
 //! sector also has the people in play in front, 512 bytes each, with the attributes and the level
 //! of the hired ones written again. Those are changed in both places from the sector's list.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const PEOPLE: usize = 60;
@@ -105,7 +105,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let day = d.get(start + DAY..start + DAY + 4).map(|n| u32::from_le_bytes([n[0], n[1], n[2], n[3]]));
     if let Some(day) = day.filter(|n| (1..10_000).contains(n)) {
         b.info(&["Island", "Day"], day);
-        b.ranged(&["Island", "Money"], start + MONEY, Kind::I32, 0, 9_999_999);
+        b.ranged(&["Island", "Money"], start + MONEY, Kind::I32, 0, OPEN);
     }
     // (where the entry starts, skill) of the roster values that a person in play carries along.
     let mut carried = std::collections::HashSet::new();

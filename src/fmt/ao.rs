@@ -18,7 +18,7 @@
 //! wears is not in it.
 
 use super::ao_items::ITEMS;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use sha2::{Digest, Sha256};
@@ -259,10 +259,10 @@ pub fn group(kind: u8) -> &'static str {
 
 /// Party money, difficulty, play time and sepith; `at` is where the detective points are.
 fn party(b: &mut Builder, d: &[u8], at: usize, difficulty: usize, most_points: i64) {
-    b.ranged(&["Party", "Mira"], at + 0x10, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Party", "Mira"], at + 0x10, Kind::U32, 0, OPEN);
     let points = u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]]);
     b.count(&["Party", "Detective points (DP)"], points.into(), 0, most_points.max(points.into()), "points".into());
-    b.ranged(&["Party", "Medals"], at + 0x18, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Party", "Medals"], at + 0x18, Kind::U32, 0, OPEN);
     b.named(&["Party", "Difficulty"], difficulty, Kind::U8, &["Normal", "Hard", "Nightmare", "Easy"]);
     b.ranged(&["Party", "Play time (seconds)"], at + 0x68, Kind::U32, 0, u32::MAX as i64);
     for (i, s) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage"].iter().enumerate() {
@@ -272,8 +272,8 @@ fn party(b: &mut Builder, d: &[u8], at: usize, difficulty: usize, most_points: i
 
 fn character(b: &mut Builder, name: &str, at: usize, level: i64, experience: i64) {
     b.ranged(&["Characters", name, "Level"], at + 0x08, Kind::U16, 1, level);
-    b.ranged(&["Characters", name, "Max HP"], at, Kind::U32, 1, 999_999);
-    b.ranged(&["Characters", name, "HP"], at + 0x04, Kind::U32, 0, 999_999);
+    b.ranged(&["Characters", name, "Max HP"], at, Kind::U32, 1, OPEN);
+    b.ranged(&["Characters", name, "HP"], at + 0x04, Kind::U32, 0, OPEN);
     b.ranged(&["Characters", name, "Max EP"], at + 0x0A, Kind::U16, 0, 9_999);
     b.ranged(&["Characters", name, "EP"], at + 0x0C, Kind::U16, 0, 9_999);
     b.ranged(&["Characters", name, "CP"], at + 0x0E, Kind::U16, 0, 200);

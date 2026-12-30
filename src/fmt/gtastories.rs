@@ -5,7 +5,7 @@
 //! Where the money, rewards and statistics sit comes from public notes on the Liberty City
 //! Stories format (facts). The weapons held are not in these blocks.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -34,17 +34,17 @@ const GAMES: [Game; 2] = [
         fields: &[
             ("Progress made", 120, true, 171),
             ("Total progress in the game", 124, true, 171),
-            ("Days passed", 160, false, 99_999),
+            ("Days passed", 160, false, OPEN),
             ("Unique stunt jumps found", 192, false, 26),
             ("Total unique stunt jumps", 196, false, 26),
-            ("Missions given", 200, false, 9_999),
-            ("Times arrested", 152, false, 99_999),
-            ("Times died", 156, false, 99_999),
-            ("People killed by the player", 0, false, 9_999_999),
-            ("Cars exploded", 8, false, 9_999_999),
-            ("Boats exploded", 12, false, 9_999_999),
+            ("Missions given", 200, false, OPEN),
+            ("Times arrested", 152, false, OPEN),
+            ("Times died", 156, false, OPEN),
+            ("People killed by the player", 0, false, OPEN),
+            ("Cars exploded", 8, false, OPEN),
+            ("Boats exploded", 12, false, OPEN),
             ("Rounds fired", 20, false, 99_999_999),
-            ("Helicopters destroyed", 116, false, 99_999),
+            ("Helicopters destroyed", 116, false, OPEN),
         ],
     },
     Game {
@@ -56,17 +56,17 @@ const GAMES: [Game; 2] = [
         fields: &[
             ("Progress made", 120, true, 240),
             ("Total progress in the game", 124, true, 240),
-            ("Days passed", 156, false, 99_999),
+            ("Days passed", 156, false, OPEN),
             ("Unique stunt jumps found", 188, false, 36),
             ("Total unique stunt jumps", 192, false, 36),
-            ("Missions given", 196, false, 9_999),
-            ("Times arrested", 148, false, 99_999),
-            ("Times died", 152, false, 99_999),
-            ("People killed by the player", 0, false, 9_999_999),
-            ("Cars exploded", 8, false, 9_999_999),
-            ("Boats exploded", 12, false, 9_999_999),
+            ("Missions given", 196, false, OPEN),
+            ("Times arrested", 148, false, OPEN),
+            ("Times died", 152, false, OPEN),
+            ("People killed by the player", 0, false, OPEN),
+            ("Cars exploded", 8, false, OPEN),
+            ("Boats exploded", 12, false, OPEN),
             ("Rounds fired", 20, false, 99_999_999),
-            ("Helicopters destroyed", 116, false, 99_999),
+            ("Helicopters destroyed", 116, false, OPEN),
         ],
     },
 ];

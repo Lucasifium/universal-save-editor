@@ -17,7 +17,7 @@
 //! Appeal. Every value is changed in place.
 
 use super::bytes::{i16_be_at, i32_be_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 
@@ -806,15 +806,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let level = i32_be_at(d, l.pc + 4).unwrap_or(1);
     b.ranged(&["Character", "Level"], l.pc + 4, Kind::I32, 1, level.max(if f2 { 99 } else { 21 }).into());
     b.ranged(&["Character", "Experience"], l.pc + 8, Kind::I32, 0, i32::MAX as i64);
-    b.ranged(&["Character", "Skill points"], l.pc, Kind::I32, 0, 9999);
+    b.ranged(&["Character", "Skill points"], l.pc, Kind::I32, 0, open_to(1_000_000));
     b.ranged(&["Character", "Hit points"], crit + 32, Kind::I32, 1, 999);
     let stat = |i: usize| l.proto + 8 + 4 * i;
     let bonus = |i: usize| i32_be_at(d, l.proto + 148 + 4 * i).unwrap_or(0);
     // From 11: up to 10 it could be one of the attributes when the file is read again.
     b.ranged(&["Character", "Max hit points (base)"], stat(7), Kind::I32, 11, 999);
     b.info(&["Character", "Max hit points"], i64::from(i32_be_at(d, stat(7)).unwrap_or(0) + bonus(7)));
-    b.ranged(&["Character", "Radiation"], crit + 36, Kind::I32, 0, 2000);
-    b.ranged(&["Character", "Poison"], crit + 40, Kind::I32, 0, 2000);
+    b.ranged(&["Character", "Radiation"], crit + 36, Kind::I32, 0, OPEN);
+    b.ranged(&["Character", "Poison"], crit + 40, Kind::I32, 0, OPEN);
     if i32_be_at(d, stat(33)).is_some_and(|a| (1..=200).contains(&a)) {
         b.ranged(&["Character", "Age"], stat(33), Kind::I32, 16, 120);
     } else {
@@ -848,7 +848,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let kill_names: &[&str] = if f2 { &KILLS_F2 } else { &KILLS_F1 };
     for (i, name) in kill_names.iter().enumerate() {
-        b.ranged(&["Kills", name], l.kills + 4 * i, Kind::I32, 0, 999_999);
+        b.ranged(&["Kills", name], l.kills + 4 * i, Kind::I32, 0, OPEN);
     }
 
     // Inventory: one entry per stack, items inside containers after their container.
@@ -862,7 +862,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if l.ambiguous {
             b.info(&["Inventory", &label, "Count"], i64::from(qty));
         } else {
-            b.ranged(&["Inventory", &label, "Count"], it.qty_at, Kind::I32, 1, 99_999_999);
+            b.ranged(&["Inventory", &label, "Count"], it.qty_at, Kind::I32, 1, OPEN);
             if idx == CAPS_PID && it.depth == 0 && caps.is_none() {
                 caps = Some(format!("/Inventory/{}/Count", crate::tree::esc(&label)));
             }

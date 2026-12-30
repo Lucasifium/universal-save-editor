@@ -103,7 +103,7 @@ const MAX_STACKS: usize = 512;
 /// More map events than a campaign has at once.
 const MAX_EVENTS: usize = 10_000;
 /// Largest troop count the screen sets in one stack.
-const MAX_STACK: i64 = 999;
+const MAX_STACK: i64 = i32::MAX as i64;
 
 struct Cur<'a> {
     d: &'a [u8],
@@ -1051,7 +1051,7 @@ pub(crate) mod tests {
         // No Inventory Management: 36 visible slots, two used.
         assert_eq!(v.pointer("/Free inventory slots"), Some(&json!(34)));
         assert!(doc.set("/Troops/0/Troops", json!(0)).is_err());
-        assert!(doc.set("/Troops/0/Troops", json!(1000)).is_err());
+        assert!(doc.set("/Troops/0/Troops", json!(5_000_000_000i64)).is_err());
         doc.set("/Troops/0/Troops", json!(4)).unwrap();
         doc.set("/Prisoners/0/Wounded", json!(1)).unwrap();
         doc.set("/Inventory/Item 9", json!(3)).unwrap();

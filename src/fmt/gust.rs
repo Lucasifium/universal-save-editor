@@ -5,7 +5,7 @@
 //! by Sanrenan (MIT). Atelier Escha & Logy Plus on the PS Vita (`USR-DATA0000`..., 68 2A 33 01) has the
 //! same root blocks, with the Cole straight behind the name of its own block, in little-endian order.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const SOPHIE: &str = "Atelier Sophie save";
@@ -93,7 +93,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.big_endian = true;
     b.info(&["Save", "Game"], if tickets.is_some() { "Atelier Sophie" } else { "Atelier Firis" });
-    b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, OPEN);
     if let Some(t) = tickets {
         b.ranged(&["Resources", "Tess exchange tickets"], t, Kind::U32, 0, 9_999);
     }

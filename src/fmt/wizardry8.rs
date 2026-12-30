@@ -1,7 +1,7 @@
 //! Wizardry 8 saves: a list of named segments. `GSTA` holds the party's record, then eight character
 //! records, each after its size. Everything here is overwritten in place; there is no checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::u32_at;
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -18,7 +18,7 @@ const ITEMS: usize = 0x21;
 const ITEM: usize = 12;
 const ITEM_COUNT: usize = 0x1791;
 const MOST_ITEMS: usize = 500;
-const MOST_GOLD: i64 = 9_999_999;
+const MOST_GOLD: i64 = OPEN;
 
 // A character.
 const SIZE: usize = 0x1862;

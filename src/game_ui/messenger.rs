@@ -7,8 +7,8 @@ use crate::i18n::{tr, trf};
 use eframe::egui::{self, RichText, Ui};
 use serde_json::{json, Value};
 
-/// Far more than the shop asks for; only keeps typing slips out.
-const MOST: i64 = 999_999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST: i64 = i32::MAX as i64;
 /// The slot's items as `(number, count)`, or `None` when the lists don't match up.
 fn items(cx: &GameCtx, at: &str) -> Option<Vec<(i64, i64)>> {
     let whole = |key: &str| cx.get(&format!("{at}/items/{key}"))?.as_array()?.iter().map(Value::as_i64).collect::<Option<Vec<i64>>>();

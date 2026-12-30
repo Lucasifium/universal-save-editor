@@ -413,7 +413,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     let id = le32(e + 8);
                     if id != 0 && i32_at(d, e + 12) > 0 {
                         let key = item_name(id);
-                        b.ranged(&["Items", list, &key], e + 12, Kind::I32, 0, 999);
+                        b.ranged(&["Items", list, &key], e + 12, Kind::I32, 0, i32_at(d, e + 12).max(99));
                     }
                 }
                 o += 16 * n;

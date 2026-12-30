@@ -10,7 +10,7 @@
 //! safehouse: going on a mission moves rounds from the locker to the reserve. A gadget slot is
 //! `SLOT_GADGET_n_Value` (which gadget, 0 for none) with its count in `SLOT_GADGET_n_Num`.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -68,9 +68,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let (group, short, hi): (&str, &str, i64) = if let Some(s) = name.strip_prefix("SKILL_").and_then(|s| s.strip_suffix("_Level")) {
             ("Skills", s, 99)
         } else if let Some(s) = name.strip_prefix("AMMO_").and_then(|s| s.strip_suffix("_Reserve")) {
-            ("Ammunition", s, 9999)
+            ("Ammunition", s, OPEN)
         } else if let Some(s) = name.strip_prefix("AMMO_").and_then(|s| s.strip_suffix("_Locker")) {
-            ("Locker", s, 99_999)
+            ("Locker", s, OPEN)
         } else if let Some(s) = name.strip_prefix("GADGET_").and_then(|s| s.strip_suffix("_Num")).filter(|s| s.len() == 2 && s.bytes().all(|c| c.is_ascii_digit())) {
             ("Gadgets", s, 99)
         } else {

@@ -1,7 +1,7 @@
 //! Donkey Kong Country: Tropical Freeze (Switch): `save.bin`, big-endian, with a checksum of
 //! everything after it at the start.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -39,9 +39,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.big_endian = true;
     let at = |n: usize| GAME + 12 + n * 4;
-    b.ranged(&["Items", "Banana Coins"], at(0), Kind::U32, 0, 999);
+    b.ranged(&["Items", "Banana Coins"], at(0), Kind::U32, 0, OPEN);
     for (name, n) in ITEMS {
-        b.ranged(&["Items", name], at(n), Kind::U32, 0, 99);
+        b.ranged(&["Items", name], at(n), Kind::U32, 0, OPEN);
     }
     let checksum = Checksum::Custom(|d| {
         let c = crc(d);

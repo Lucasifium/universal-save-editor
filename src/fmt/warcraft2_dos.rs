@@ -2,7 +2,7 @@
 //! "FWar2" or "GWar2", the game's version, then its memory. Gold, lumber and oil are lists of sixteen players; the cheat that hands out 10,000
 //! gold with 5,000 of the others shows which list is which. No checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::unreal_package::u32_at;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (name, at) in STOCK {
         let at = at + 4 * usize::from(d[SIDE]);
         let now = u32_at(d, at).map_or(0, i64::from);
-        b.ranged(&["Resources", name], at, Kind::U32, 0, now.max(999_999));
+        b.ranged(&["Resources", name], at, Kind::U32, 0, now.max(OPEN));
     }
     Ok(b.finish(kind(d).unwrap_or(KIND), Checksum::None))
 }
@@ -71,7 +71,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Save/Name").unwrap(), "Orc Campaign: 13");
         assert_eq!(doc.view.pointer("/Resources/Lumber").unwrap(), 2000);
-        assert!(doc.set("/Resources/Gold", 1_000_000.into()).is_err());
+        assert!(doc.set("/Resources/Gold", 5_000_000_000i64.into()).is_err());
         doc.set("/Resources/Gold", 50_000.into()).unwrap();
         doc.set("/Resources/Oil", 0.into()).unwrap();
         let new = doc.to_bytes().unwrap();

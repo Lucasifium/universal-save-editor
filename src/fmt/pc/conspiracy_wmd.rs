@@ -2,7 +2,7 @@
 //! ammunition.
 
 use super::super::bytes::le32;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -15,8 +15,6 @@ const BEST: usize = 0x4C;
 const WEAPONS: usize = 0x1BC;
 const WEAPON: usize = 24;
 const NAME: usize = 20;
-/// The most ammunition in public saves.
-const MOST_AMMO: i64 = 220;
 
 fn weapon(d: &[u8], slot: usize) -> Option<String> {
     let name = &d[WEAPONS + WEAPON * slot..][..NAME];
@@ -40,7 +38,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let row = (slot + 1).to_string();
         let at = WEAPONS + WEAPON * slot + NAME;
         b.info(&["Weapons", &row, tx("Weapon")], name);
-        b.ranged(&["Weapons", &row, tx("Ammo")], at, Kind::U32, 0, MOST_AMMO.max(le32(d, at).into()));
+        b.ranged(&["Weapons", &row, tx("Ammo")], at, Kind::U32, 0, OPEN);
     }
     b.info(&["Save", tx("Missions finished")], le32(d, MISSION));
     Ok(b.finish(KIND, Checksum::None))
@@ -69,7 +67,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Weapons"]["2"], serde_json::json!({"Weapon": "Autogun", "Ammo": 207}));
         doc.set("/Weapons/1/Ammo", 220.into()).unwrap();
-        assert!(doc.set("/Weapons/1/Ammo", 221.into()).is_err());
+        assert!(doc.set("/Weapons/1/Ammo", 5_000_000_000i64.into()).is_err());
         assert_eq!(le32(&doc.to_bytes().unwrap(), WEAPONS + NAME), 220);
         assert!(!looks(&vec![0; LEN]));
     }

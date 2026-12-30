@@ -17,7 +17,7 @@
 //! The save layout matches the public BioWare GFF/ERF descriptions, xoreos, KotOR Savegame
 //! Editor and sotor (all GPL; facts only).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::gff::{entry_gff, erf_entries, is_erf, replace_entry, At, Gff, Rebuild, T_IFO, T_SAV, T_UTC};
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
@@ -257,7 +257,7 @@ fn creature(b: &mut Builder, base: &[&str], c: At, copies: &[At]) {
     };
     one(&["Experience"], "Experience", 0, i32::MAX as i64);
     one(&["Alignment"], "GoodEvil", 0, 100);
-    one(&["Skill points"], "SkillPoints", 0, 9999);
+    one(&["Skill points"], "SkillPoints", 0, OPEN);
     for (name, label) in [("Strength", "Str"), ("Dexterity", "Dex"), ("Constitution", "Con"), ("Intelligence", "Int"), ("Wisdom", "Wis"), ("Charisma", "Cha")] {
         one(&["Attributes", name], label, 1, 100);
     }
@@ -275,7 +275,7 @@ fn creature(b: &mut Builder, base: &[&str], c: At, copies: &[At]) {
     let theirs: Vec<Vec<At>> = copies.iter().map(|x| x.list("SkillList")).collect();
     for (i, s) in skills.iter().enumerate().take(SKILLS.len()) {
         let mirrors: Vec<At> = theirs.iter().filter_map(|l| l.get(i).copied()).collect();
-        s.edit(b, &at(&["Skills", SKILLS[i]]), "Rank", 0, 99, &mirrors);
+        s.edit(b, &at(&["Skills", SKILLS[i]]), "Rank", 0, OPEN, &mirrors);
     }
     let classes: Vec<(i64, i64)> = c.list("ClassList").iter().filter_map(|x| Some((x.int("Class")?, x.int("ClassLevel")?))).collect();
     if !classes.is_empty() {
@@ -387,7 +387,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
             let n = it.int("StackSize").unwrap_or(1).max(1);
             if it.has("StackSize") {
                 let key = crate::tree::insert_unique(&mut keys, if tag.is_empty() { "(no tag)" } else { &tag }, Value::Null);
-                it.edit(&mut b, &["Items", &key], "StackSize", 1, 9999, &[]);
+                it.edit(&mut b, &["Items", &key], "StackSize", 1, OPEN, &[]);
             }
             match seen.iter_mut().find(|x| x.0 == tag) {
                 Some(x) => x.1 += n,

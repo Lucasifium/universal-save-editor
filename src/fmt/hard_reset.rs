@@ -4,14 +4,14 @@
 //! (5), a count of values (6), or an object (15), which is its class name, then names and values
 //! up to an empty name.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Hard Reset save";
 
 const MAGIC: &[u8] = b"BIN\x0D\xF0\xAD\xBA";
-const MOST: i64 = 999_999_999;
+const MOST: i64 = OPEN;
 
 struct Reader<'a> {
     d: &'a [u8],

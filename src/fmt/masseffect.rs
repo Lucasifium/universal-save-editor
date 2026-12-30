@@ -6,7 +6,7 @@
 //! (Rick Gibbed, zlib licence). We walk the file up to the end of the squad records and
 //! edit numbers in place; everything else is kept byte for byte.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -148,7 +148,7 @@ impl R<'_, '_> {
             let mut p: Vec<&str> = base.to_vec();
             p.push(&label);
             p.push("Spare ammo");
-            self.b.ranged(&p, self.pos, Kind::I32, 0, 9999);
+            self.b.ranged(&p, self.pos, Kind::I32, 0, OPEN);
             self.skip(4 + 4 + 4)?; // total ammo, current, last
             if self.version >= 17 {
                 self.string()?;
@@ -228,7 +228,7 @@ fn walk(r: &mut R) -> Result<(), String> {
         r.powers(&["Squad", &name, "Powers"])?;
         let cap = if me3 { 60 } else { 30 };
         r.ranged(&["Squad", &name, "Level"], Kind::I32, 1, cap)?;
-        r.ranged(&["Squad", &name, "Talent points"], Kind::I32, 0, 9999)?;
+        r.ranged(&["Squad", &name, "Talent points"], Kind::I32, 0, OPEN)?;
         if r.version >= 23 {
             r.loadout()?;
         }
@@ -242,7 +242,7 @@ fn walk(r: &mut R) -> Result<(), String> {
                     r.strings()?;
                 }
             }
-            r.ranged(&["Squad", &name, "Grenades"], Kind::I32, 0, 99)?;
+            r.ranged(&["Squad", &name, "Grenades"], Kind::I32, 0, OPEN)?;
             r.weapons(&["Squad", &name, "Weapons"])?;
         }
     }
@@ -333,7 +333,7 @@ fn player(r: &mut R) -> Result<(), String> {
     r.skip(1)?;
     r.b.named(&["Shepard", "Reputation"], r.pos, Kind::U8, &["None", "Survivor", tx("War Hero"), tx("Ruthless")]);
     r.skip(1)?;
-    r.ranged(&["Shepard", "Talent points"], Kind::I32, 0, 9999)?;
+    r.ranged(&["Shepard", "Talent points"], Kind::I32, 0, OPEN)?;
     for _ in 0..3 {
         r.string()?;
     }
@@ -373,15 +373,15 @@ fn player(r: &mut R) -> Result<(), String> {
         r.skip(4)?; // current health
     }
     r.ranged(&["Resources", "Credits"], Kind::I32, 0, i32::MAX as i64)?;
-    r.ranged(&["Resources", "Medi-gel"], Kind::I32, 0, 999)?;
+    r.ranged(&["Resources", "Medi-gel"], Kind::I32, 0, OPEN)?;
     r.ranged(&["Resources", "Element zero"], Kind::I32, 0, i32::MAX as i64)?;
     r.ranged(&["Resources", "Iridium"], Kind::I32, 0, i32::MAX as i64)?;
     r.ranged(&["Resources", "Palladium"], Kind::I32, 0, i32::MAX as i64)?;
     r.ranged(&["Resources", "Platinum"], Kind::I32, 0, i32::MAX as i64)?;
-    r.ranged(&["Resources", "Probes"], Kind::I32, 0, 9999)?;
-    r.ranged(&["Resources", "Fuel"], Kind::F32, 0, 100_000)?;
+    r.ranged(&["Resources", "Probes"], Kind::I32, 0, OPEN)?;
+    r.ranged(&["Resources", "Fuel"], Kind::F32, 0, OPEN)?;
     if me3 && r.version >= 54 {
-        r.ranged(&["Resources", "Grenades"], Kind::I32, 0, 99)?;
+        r.ranged(&["Resources", "Grenades"], Kind::I32, 0, OPEN)?;
     }
     if r.version >= 25 {
         let face = r.string()?;

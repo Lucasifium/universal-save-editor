@@ -6,7 +6,7 @@
 //! of the hero's points, the table of stats and each stat's value.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
 
@@ -103,9 +103,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Hero", "Level"], level as u64);
     }
     for (name, at, most) in [
-        ("Gold", 0x29, 9_999_999),
-        ("Experience", 0x25, 9_999_999),
-        ("Experience debt", 0x2D, 9_999_999),
+        ("Gold", 0x29, OPEN),
+        ("Experience", 0x25, OPEN),
+        ("Experience debt", 0x2D, OPEN),
         ("Unspent attribute points", 9, 500),
         ("Unspent skill points", 13, 500),
         ("Unspent dragon skill points", 17, 100),

@@ -2,7 +2,7 @@
 //! 1 list, 2 names and values, 3 yes or no, 4 and 5 fractions, 6 whole number, 7 text,
 //! 8 list of whole numbers, 9 two fractions.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const DEPTH: usize = 32;
@@ -117,7 +117,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.named(&["Players", &row, "Potion"], p, Kind::I32, &POTIONS);
         }
         if let Some(p) = place(&all, d, "deaths", 6) {
-            b.ranged(&["Players", &row, "Deaths"], p, Kind::I32, 0, 9_999);
+            b.ranged(&["Players", &row, "Deaths"], p, Kind::I32, 0, OPEN);
         }
         seen.push(row);
     }

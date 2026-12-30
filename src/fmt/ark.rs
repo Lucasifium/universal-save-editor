@@ -8,7 +8,7 @@
 //! ark-savegame-toolkit (MIT).
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 use std::collections::{BTreeMap, HashMap, HashSet};
@@ -20,7 +20,7 @@ pub const EMPTY: &str = "Empty";
 /// A stat keeps its levels in one byte, and 255 is where the game starts over.
 pub const MOST_POINTS: i64 = 254;
 /// Every engram in the game together costs about a tenth of this.
-pub const MOST_ENGRAM_POINTS: i64 = 99_999;
+pub const MOST_ENGRAM_POINTS: i64 = OPEN;
 /// Slots a survivor has.
 const SLOTS: usize = 45;
 /// Free slots listed.

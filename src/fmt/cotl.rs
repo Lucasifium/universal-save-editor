@@ -21,7 +21,7 @@ use std::sync::{Arc, OnceLock};
 pub const KIND: &str = "Cult of the Lamb save";
 
 /// The most of one item the editor writes. The game shows no limit of its own.
-pub const MAX_ITEMS: i64 = 999_999;
+pub const MAX_ITEMS: i64 = i32::MAX as i64;
 
 // ---------------------------------------------------------------- wrappers
 
@@ -750,7 +750,7 @@ pub(crate) mod tests {
         let out = t.to_bytes().unwrap();
         assert_eq!(out.len(), plain.len());
         assert_eq!(out.iter().zip(&plain).filter(|(a, b)| a != b).count(), 1);
-        assert!(t.set("/items/0/quantity", json!(1_000_000)).is_err());
+        assert!(t.set("/items/0/quantity", json!(5_000_000_000i64)).is_err());
         assert!(t.set("/items/0/quantity", json!(-1)).is_err());
     }
 

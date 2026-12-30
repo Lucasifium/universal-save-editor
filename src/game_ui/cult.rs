@@ -204,14 +204,17 @@ fn amount_of(root: &Value, id: i64) -> Option<i64> {
 
 const FOLLOWERS: &str = "/Followers";
 
+/// The highest number the save keeps, for values the game sets no known limit on.
+const MOST: f64 = i32::MAX as f64;
+
 /// A follower's values: label, where the field is (packed save, JSON save), and
 /// its lowest and highest value.
 fn fields() -> [(&'static str, [&'static str; 2], f64, f64); 11] {
     [
-        (tr("Level"), ["/XPLevel", "/XPLevel"], 1.0, 999.0),
+        (tr("Level"), ["/XPLevel", "/XPLevel"], 1.0, MOST),
         (tr("Loyalty"), ["/Adoration", "/Adoration"], 0.0, 100.0),
-        (tr("Age"), ["/Age", "/Age"], 0.0, 9999.0),
-        (tr("Life expectancy"), ["/LifeExpectancy", "/LifeExpectancy"], 1.0, 9999.0),
+        (tr("Age"), ["/Age", "/Age"], 0.0, MOST),
+        (tr("Life expectancy"), ["/LifeExpectancy", "/LifeExpectancy"], 1.0, MOST),
         (tr("Happiness"), ["/_happiness", "/Happiness"], 0.0, 100.0),
         (tr("Food"), ["/_satiation", "/Satiation"], 0.0, 100.0),
         (tr("Rest"), ["/_rest", "/Rest"], 0.0, 100.0),

@@ -5,7 +5,7 @@
 //! No checksum. Where the hero's values are: facts from the SpellForce Freegame Save Editor.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use super::zlib::{unzlib, zlib};
 
@@ -190,17 +190,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let units: Vec<u16> = data[at + 5..at + 45].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
     b.info(&["Hero", "Name"], String::from_utf16_lossy(&units));
     b.ranged(&["Hero", "Level"], at + 4, Kind::U8, 1, 50);
-    b.ranged(&["Hero", "Experience"], at + 185, Kind::U32, 0, 100_000_000);
-    b.ranged(&["Hero", "Free ability points"], at + 189, Kind::U16, 0, 999);
-    b.ranged(&["Hero", "Free attribute points"], at + 191, Kind::U16, 0, 999);
+    b.ranged(&["Hero", "Experience"], at + 185, Kind::U32, 0, OPEN);
+    b.ranged(&["Hero", "Free ability points"], at + 189, Kind::U16, 0, OPEN);
+    b.ranged(&["Hero", "Free attribute points"], at + 191, Kind::U16, 0, OPEN);
     // An exported hero often holds no purse, only leftover numbers where it would be.
     if id == HERO {
         for (i, name) in ["Gold", "Silver", "Copper"].iter().enumerate() {
-            b.ranged(&["Money", name], at + 169 - 4 * i, Kind::U32, 0, 999_999);
+            b.ranged(&["Money", name], at + 169 - 4 * i, Kind::U32, 0, OPEN);
         }
     }
     for (i, name) in ATTRIBUTES.iter().enumerate() {
-        b.ranged(&["Attributes", name], at + 101 + 2 * i, Kind::U16, 1, 999);
+        b.ranged(&["Attributes", name], at + 101 + 2 * i, Kind::U16, 1, open_to(1_999));
     }
     for (i, name) in RESISTANCES.iter().enumerate() {
         b.ranged(&["Resistances", name], at + 115 + 2 * i, Kind::U16, 0, 100);

@@ -26,7 +26,7 @@
 
 use super::oblivion::ATTRIBUTES;
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use std::collections::{HashMap, HashSet};
 use std::sync::{Arc, OnceLock};
 use crate::tree::TreeDoc;
@@ -404,7 +404,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if member {
             b.ranged(&["Factions", &name, "Rank"], at, Kind::I32, 0, 9);
         }
-        b.ranged(&["Factions", &name, "Reputation"], at + 4, Kind::I32, 0, 1000);
+        b.ranged(&["Factions", &name, "Reputation"], at + 4, Kind::I32, 0, OPEN);
     }
 
     for (i, name) in ATTRIBUTES.iter().enumerate() {

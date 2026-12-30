@@ -5,7 +5,7 @@
 //! ends in a CRC-32 (highest bit first) of everything behind the file's header.
 
 use super::bytes::be32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sums::crc32_msb;
 use crate::tree::TreeDoc;
 
@@ -30,7 +30,7 @@ const BOUGHT: usize = 608;
 /// After the levels: the current level and mission, the furthest ones, a flag and the coins.
 const PROGRESS: usize = LEVELS + 7 * LEVEL;
 const COINS: usize = PROGRESS + 20;
-const MOST_COINS: i64 = 999_999;
+const MOST_COINS: i64 = OPEN;
 /// The card gallery, the last seven bytes: one per level, one bit per card.
 const GALLERY: usize = SIZE - 7;
 

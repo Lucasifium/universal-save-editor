@@ -6,7 +6,7 @@
 use md5::{Digest, Md5};
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -22,7 +22,7 @@ const TRUTH: [u8; 4] = [0x4f, 0xc6, 0xe2, 0x84];
 const END: [u8; 8] = [0, 0, 0, 0, 0x26, 0x6b, 0x84, 0xf2];
 const HEAD: usize = 1301;
 const DEEPEST: usize = 32;
-const MOST_COUNT: i64 = 99_999;
+const MOST_COUNT: i64 = OPEN;
 
 enum Node<'a> {
     Dict(Vec<(String, Node<'a>)>),
@@ -206,7 +206,7 @@ fn payday(d: &[u8], root: &Node) -> Option<TreeDoc> {
     for (key, name) in [("1", tx("Assault")), ("2", tx("Sharpshooter")), ("3", tx("Support")), ("4", tx("Technician"))] {
         count(&mut b, &["Levels", name], root.get(&["UpgradesManager", "progress", key]), 49);
     }
-    count(&mut b, &["Crew", tx("Total earned")], Some(earned), 16_000_000);
+    count(&mut b, &["Crew", tx("Total earned")], Some(earned), OPEN);
     let next = root.get(&["ExperienceManager", "next_level_data"]);
     let of = |key| next.and_then(|n| n.get(&[key]));
     if let Some(at) = of("points").and_then(Node::number) {
@@ -271,7 +271,7 @@ fn heist(key: &str) -> Option<&'static str> {
     })
 }
 
-const TERMINATOR_AMMO: i64 = 999;
+const TERMINATOR_AMMO: i64 = OPEN;
 
 fn terminator(d: &[u8], root: &Node) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
@@ -416,7 +416,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.kind_name, TERMINATOR);
         doc.set("/Checkpoints/9-2/M4 Carbine", 999.into()).unwrap();
-        assert!(doc.set("/Checkpoints/9-2/M4 Carbine", 1000.into()).is_err());
+        assert!(doc.set("/Checkpoints/9-2/M4 Carbine", 5_000_000_000i64.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(sums_right(&out));
         assert_eq!(out.len(), d.len());

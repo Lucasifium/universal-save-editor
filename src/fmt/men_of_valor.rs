@@ -10,7 +10,7 @@ use std::ops::Range;
 pub const KIND: &str = "Men of Valor save";
 const PLAYER: &str = "Class=VietnamCharacters.PlayerCharacter Name=";
 const RECORD: &str = "Class=VietnamGame.VietnamPlayerReplicationInfo Name=";
-const MOST_COUNT: i64 = 99_999;
+const MOST_COUNT: i64 = i32::MAX as i64;
 
 /// Label, class and the most a full kit holds.
 const AMMO: [(&str, &str, i64); 9] = [

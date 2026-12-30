@@ -9,7 +9,7 @@
 //! level tells which volume a save is from.
 
 use super::bytes::le16;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -64,10 +64,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         set("Level", 0, Kind::U16, 1, v.top);
         set("Experience", 2, Kind::U16, 0, 999);
         set("GP", 4, Kind::U32, 0, 99_999_999);
-        set("HP", 8, Kind::U32, 1, 99_999);
-        set("SP", 12, Kind::U32, 1, 99_999);
+        set("HP", 8, Kind::U32, 1, OPEN);
+        set("SP", 12, Kind::U32, 1, OPEN);
         for (i, k) in ["Physical attack", "Physical defense", "Magic attack", "Magic defense", "Fire", "Water", "Wind", "Earth", "Light", "Dark"].into_iter().enumerate() {
-            set(k, 16 + 2 * i, Kind::U16, 0, 9999);
+            set(k, 16 + 2 * i, Kind::U16, 0, OPEN);
         }
     }
     Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.")))

@@ -12,7 +12,7 @@
 
 use super::bloodborne::put;
 use super::bytes::{size_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
 use md5::Digest;
@@ -667,20 +667,20 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         Game::Three => {
             for (name, at, hi) in [
                 ("Progress made", 0x70, 154),
-                ("Missions passed", 0xBC, 9999),
-                ("Missions given", 0xB8, 9999),
+                ("Missions passed", 0xBC, OPEN),
+                ("Missions given", 0xB8, OPEN),
                 ("Days passed", 0x94, 99_999),
-                ("Times busted", 0x8C, 999_999),
-                ("Times wasted", 0x90, 999_999),
-                ("People killed by the player", 0x00, 9_999_999),
-                ("Cars exploded", 0x08, 9_999_999),
-                ("Helicopters destroyed", 0x6C, 9_999_999),
-                ("Rounds fired", 0x0C, 99_999_999),
-                ("Taxi fares", 0xC0, 999_999),
-                ("Lives saved", 0xF0, 999_999),
+                ("Times busted", 0x8C, OPEN),
+                ("Times wasted", 0x90, OPEN),
+                ("People killed by the player", 0x00, OPEN),
+                ("Cars exploded", 0x08, OPEN),
+                ("Helicopters destroyed", 0x6C, OPEN),
+                ("Rounds fired", 0x0C, OPEN),
+                ("Taxi fares", 0xC0, OPEN),
+                ("Lives saved", 0xF0, OPEN),
                 ("Highest Paramedic level", 0xF8, 12),
-                ("Criminals killed", 0xF4, 999_999),
-                ("Fires extinguished", 0xFC, 999_999),
+                ("Criminals killed", 0xF4, OPEN),
+                ("Fires extinguished", 0xFC, OPEN),
             ] {
                 b.ranged(&["Statistics", name], st + at, Kind::I32, 0, hi);
             }
@@ -744,7 +744,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 ("Ice cream sold", 340, Kind::F32Int),
                 ("Photos taken", 280, Kind::I32),
             ] {
-                b.ranged(&["Statistics", name], st + at, kind, 0, 99_999_999);
+                b.ranged(&["Statistics", name], st + at, kind, 0, OPEN);
             }
         }
         Game::Andreas => {
@@ -789,16 +789,16 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
             for (name, id, hi) in [
                 ("Progress made", 0, 187),
-                ("Missions passed", 147, 9999),
+                ("Missions passed", 147, OPEN),
                 ("Days passed", 134, 99_999),
-                ("Territories held", 236, 999),
-                ("Times busted", 133, 999_999),
-                ("Times wasted", 135, 999_999),
-                ("Times cheated", 137, 999_999),
-                ("People killed by the player", 121, 9_999_999),
-                ("Cars exploded", 122, 9_999_999),
-                ("Boats exploded", 123, 9_999_999),
-                ("Rounds fired", 126, 99_999_999),
+                ("Territories held", 236, OPEN),
+                ("Times busted", 133, OPEN),
+                ("Times wasted", 135, OPEN),
+                ("Times cheated", 137, OPEN),
+                ("People killed by the player", 121, OPEN),
+                ("Cars exploded", 122, OPEN),
+                ("Boats exploded", 123, OPEN),
+                ("Rounds fired", 126, OPEN),
                 ("Highest Vigilante level", 157, 12),
                 ("Highest Paramedic level", 158, 12),
                 ("Highest Firefighter level", 159, 12),

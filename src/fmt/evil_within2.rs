@@ -5,7 +5,7 @@
 //! are and, for ammo and syringes, how many fit.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use md5::{Digest, Md5};
@@ -22,8 +22,8 @@ const ITEMS_MARK: &[u8] = b"\xc8\x95\x40\xa4";
 const MOST_ITEMS: u32 = 2_000;
 /// No limit of its own.
 const NO_LIMIT: i32 = -1;
-const MOST_GEL: i64 = 9_999_999;
-const MOST_MATERIAL: i64 = 9_999;
+const MOST_GEL: i64 = OPEN;
+const MOST_MATERIAL: i64 = OPEN;
 
 /// The game's name, the group and label it is shown with.
 const NAMES: &[(&[u8], &str, &str)] = &[

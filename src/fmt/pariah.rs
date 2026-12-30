@@ -2,14 +2,14 @@
 //! player carries at the start of each chapter and at the last checkpoint, and `SP_LEVEL` is the
 //! running level. A value at the game's default is not in `SP_LEVEL`, so it isn't shown either.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::unreal_package::{cidx, get, int, Pkg, Prop, MAGIC};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Pariah save";
 const MOST_HEALTH: i64 = 150;
-const MOST_CORES: i64 = 99;
+const MOST_CORES: i64 = OPEN;
 const MOST_UPGRADE: i64 = 3;
 /// The weapon's class, its name and the most rounds it takes when upgraded.
 const WEAPONS: [(&str, &str, i64); 7] = [

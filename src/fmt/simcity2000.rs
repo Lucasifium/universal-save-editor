@@ -2,13 +2,13 @@
 //! money, taxes and ordinances are in the `MISC` part, 1200 big-endian numbers. Places as
 //! described by the OpenSC2K and SC2k-docs projects.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "SimCity 2000 city";
 const MISC: usize = 4800;
 
-const MONEY_MOST: i64 = 99_999_999;
+const MONEY_MOST: i64 = OPEN;
 /// Where each budget line starts: how many there are, then the rate now in force.
 const TAXES: [(&str, usize); 3] = [("Residential", 0x77C), ("Commercial", 0x7E8), ("Industrial", 0x854)];
 const FUNDING: [(&str, usize); 11] = [

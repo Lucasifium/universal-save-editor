@@ -20,7 +20,7 @@
 //! in place.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::BTreeMap;
 
@@ -398,7 +398,7 @@ fn parse_alyx(d: &[u8], c: &Container, map: &str, lv: &Level, pf: &[(String, Rec
     if let Some(ch) = c.header_text(d, "m_sComment").as_deref().and_then(chapter) {
         b.info(&["Save", "Chapter"], ch);
     }
-    for (label, field, lo, hi) in [("Health", "m_iHealth", 1, 999), ("Max health", "m_iMaxHealth", 1, 999), ("Resin", "m_nCraftingCurrency", 0, 9999)] {
+    for (label, field, lo, hi) in [("Health", "m_iHealth", 1, OPEN), ("Max health", "m_iMaxHealth", 1, OPEN), ("Resin", "m_nCraftingCurrency", 0, OPEN)] {
         match get(pf, field).filter(|r| r.len == 4) {
             Some(r) => {
                 b.ranged(&["Player", label], r.at, Kind::I32, lo, hi);
@@ -410,12 +410,12 @@ fn parse_alyx(d: &[u8], c: &Container, map: &str, lv: &Level, pf: &[(String, Rec
         Some(r) => {
             for &(t, label) in ALYX_AMMO {
                 if 4 * t + 4 <= r.len {
-                    b.ranged(&["Ammo", label], r.at + 4 * t, Kind::I32, 0, 9999);
+                    b.ranged(&["Ammo", label], r.at + 4 * t, Kind::I32, 0, OPEN);
                 }
             }
             for t in 0..r.len / 4 {
                 if !ALYX_AMMO.iter().any(|a| a.0 == t) && i32_at(d, r.at + 4 * t).unwrap_or(0) != 0 {
-                    b.ranged(&["Ammo", &format!("Ammo type {t}")], r.at + 4 * t, Kind::I32, 0, 9999);
+                    b.ranged(&["Ammo", &format!("Ammo type {t}")], r.at + 4 * t, Kind::I32, 0, OPEN);
                 }
             }
         }
@@ -460,7 +460,7 @@ fn dark_messiah(d: &[u8], map: &str, pf: &[(String, Rec)]) -> TreeDoc {
     }
     for (label, field) in [("Skill points", "m_iSkillPoints"), ("Arrows", "m_iAmmoArrow")] {
         match get(pf, field).filter(|r| r.len == 4) {
-            Some(r) => _ = b.ranged(&["Sareth", label], r.at, Kind::I32, 0, 99),
+            Some(r) => _ = b.ranged(&["Sareth", label], r.at, Kind::I32, 0, OPEN),
             // The game leaves a value of zero out of the save.
             None => b.info(&["Sareth", label], 0),
         }
@@ -524,7 +524,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Health and suit.
     let (health, max_health, armor) = if gs { ("health", "max_health", "armorvalue") } else { ("m_iHealth", "m_iMaxHealth", "m_ArmorValue") };
     let kind = if gs { Kind::F32 } else { Kind::I32 };
-    for (label, field, lo, hi) in [("Health", health, 1, 999), ("Max health", max_health, 1, 999), ("Armor", armor, 0, 999)] {
+    for (label, field, lo, hi) in [("Health", health, 1, OPEN), ("Max health", max_health, 1, OPEN), ("Armor", armor, 0, OPEN)] {
         match get(&pf, field).filter(|r| r.len == 4) {
             Some(r) => {
                 b.ranged(&["Player", label], r.at, kind, lo, hi);
@@ -621,7 +621,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 if used.contains(&label) {
                     label = format!("{label} (type {t})");
                 }
-                b.ranged(&["Ammo", &label], r.at + 4 * t, Kind::I32, 0, 9999);
+                b.ranged(&["Ammo", &label], r.at + 4 * t, Kind::I32, 0, OPEN);
                 used.push(label);
             }
         }
@@ -653,7 +653,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             match get(&f, field).filter(|r| r.len == 4) {
                 Some(r) if i32_at(d, r.at).unwrap_or(-1) >= 0 => {
-                    b.ranged(&["Weapons", &name, label], r.at, Kind::I32, 0, 999);
+                    b.ranged(&["Weapons", &name, label], r.at, Kind::I32, 0, OPEN);
                 }
                 Some(_) => {}
                 // Only weapons that take magazines matter here: those with an ammo type.
@@ -862,7 +862,7 @@ pub(crate) mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (KIND_DARK_MESSIAH, d.clone()));
         assert_eq!(doc.view.pointer("/Sareth/Arrows").unwrap(), 0);
-        assert!(doc.set("/Sareth/Health", 81.into()).is_err() && doc.set("/Sareth/Skill points", 100.into()).is_err());
+        assert!(doc.set("/Sareth/Health", 81.into()).is_err() && doc.set("/Sareth/Skill points", 5_000_000_000i64.into()).is_err());
         doc.set("/Sareth/Health", 80.into()).unwrap();
         doc.set("/Sareth/Skill points", 99.into()).unwrap();
         let out = doc.to_bytes().unwrap();

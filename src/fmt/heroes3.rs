@@ -6,7 +6,7 @@
 //! values are edited in place and the length never changes. Only the backpack is moved around:
 //! the game keeps it without gaps, with the number of artifacts in it at byte 4 of the hero record.
 
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
@@ -208,7 +208,7 @@ fn put_army(bl: &mut Builder, group: &str, owner: &str, ids: usize, counts: usiz
         }
         let row = format!("{owner} / slot {}", slot + 1);
         if bl.pick_from(&[group, &row, "Creature"], ids + 4 * slot, Kind::U32, creatures).is_some() {
-            bl.ranged(&[group, &row, "Count"], counts + 4 * slot, Kind::U32, 0, 1_000_000);
+            bl.ranged(&[group, &row, "Count"], counts + 4 * slot, Kind::U32, 0, OPEN);
         }
     }
 }
@@ -406,7 +406,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         bl.ranged(&["Heroes", key, "Spell power"], s + 240, Kind::U8, 1, 99);
         bl.ranged(&["Heroes", key, "Knowledge"], s + 241, Kind::U8, 1, 99);
         bl.ranged(&["Heroes", key, "Spell points"], s + 47, Kind::U16, 0, 65_535);
-        bl.ranged(&["Heroes", key, "Movement left"], s + 35, Kind::U32, 0, 1_000_000);
+        bl.ranged(&["Heroes", key, "Movement left"], s + 35, Kind::U32, 0, OPEN);
         // The game works the full movement out again at the start of every day (slowest creature,
         // Logistics, artifacts), so it is shown and only today's points can be changed.
         if s + 35 <= d.len() {

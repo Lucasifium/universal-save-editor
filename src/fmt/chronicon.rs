@@ -5,7 +5,7 @@
 //! The offsets follow ChroniconSaveEditor (PowerCleanX, MIT). The section is opened as bytes and
 //! put back as hex in the same place and letter case.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Chronicon character";
@@ -99,8 +99,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Character", "Level"], 24, Kind::F64Int, 1, 300);
-    b.ranged(&["Character", "Free skill points"], 48, Kind::F64Int, 0, 1_000_000);
-    b.ranged(&["Character", "Free mastery points"], 204, Kind::F64Int, 0, 1_000_000);
+    b.ranged(&["Character", "Free skill points"], 48, Kind::F64Int, 0, OPEN);
+    b.ranged(&["Character", "Free mastery points"], 204, Kind::F64Int, 0, OPEN);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.")))
 }
 

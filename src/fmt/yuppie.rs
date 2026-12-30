@@ -12,8 +12,8 @@ pub const KIND: &str = "Yuppie Psycho save";
 
 const LIST: &[u8] = b"\x1egame.persistence.ISerializable";
 const ITEM: &str = "game.persistence.pojo.ItemPojo";
-const CREDITS: i64 = 9_999;
-const STACK: i64 = 99;
+const CREDITS: i64 = i32::MAX as i64;
+const STACK: i64 = i32::MAX as i64;
 
 struct Texts<'a> {
     d: &'a [u8],
@@ -183,7 +183,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Credits", json!(9999)).unwrap();
         doc.set("/Items/1/Count", json!(20)).unwrap();
-        assert!(doc.set("/Items/1/Count", json!(100)).is_err());
+        assert!(doc.set("/Items/1/Count", json!(5_000_000_000i64)).is_err());
         assert!(doc.set("/Credits", json!(-1)).is_err());
         assert_eq!(doc.to_bytes().unwrap(), save("9999", "20"));
     }

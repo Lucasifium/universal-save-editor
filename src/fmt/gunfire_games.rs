@@ -5,7 +5,7 @@
 //! property of the outer one. Every value here keeps its size, so nothing moves.
 
 use super::bytes::size16_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{spaced, text, u32_at};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -273,10 +273,9 @@ fn items<'a, 'b>(a: &'b Archive<'a>, objects: &'b [Object<'b>]) -> Option<Vec<(&
 const ATTRIBUTES: [(&str, &str); 5] = [("HealthAttrib", "Health"), ("StaminaAttrib", "Stamina"), ("Strength", "Strength"), ("Arcane", "Arcane"), ("WrathAttrib", "Wrath")];
 /// Fury stops at level 100, and each level gives a point.
 const MOST_ATTRIBUTE: i64 = 100;
-const MOST_SOULS: i64 = 9_999_999;
-/// The highest weapon level and the largest count in a public save.
-const MOST_WEAPON: i64 = 13;
-const MOST_ITEM: i64 = 35;
+const MOST_SOULS: i64 = OPEN;
+const MOST_WEAPON: i64 = OPEN;
+const MOST_ITEM: i64 = OPEN;
 const DARKSIDERS_NAMES: [(&str, &str); 9] = [
     ("Item_AdamantineShard_Small", "Adamantine sliver"),
     ("Item_AdamantineShard", "Adamantine fragment"),
@@ -395,17 +394,16 @@ fn close_darksiders(d: &mut Vec<u8>, touched: &[usize]) {
 // ---- Remnant: From the Ashes ----
 
 const MOST_TRAIT: i64 = 20;
-/// What public saves hold at most.
-const MOST_CONSUMABLE: i64 = 290;
+const MOST_CONSUMABLE: i64 = OPEN;
 const RESOURCES: [(&str, &str, i64); 8] = [
-    ("Resource_Scraps", "Scrap", 396_527),
-    ("Resource_Rare_Iron", "Iron", 4891),
-    ("Resource_Rare_ForgedIron", "Forged Iron", 4891),
-    ("Resource_Rare_GalvanizedIron", "Galvanized Iron", 4891),
-    ("Resource_Rare_HardenedIron", "Hardened Iron", 4891),
-    ("Resource_Special_LumeniteCrystal", "Lumenite Crystal", 1458),
-    ("Resource_Special_Simulacrum", "Simulacrum", 20),
-    ("Resource_Special_GlowingFragment", "Glowing Fragment", 1219),
+    ("Resource_Scraps", "Scrap", OPEN),
+    ("Resource_Rare_Iron", "Iron", OPEN),
+    ("Resource_Rare_ForgedIron", "Forged Iron", OPEN),
+    ("Resource_Rare_GalvanizedIron", "Galvanized Iron", OPEN),
+    ("Resource_Rare_HardenedIron", "Hardened Iron", OPEN),
+    ("Resource_Special_LumeniteCrystal", "Lumenite Crystal", OPEN),
+    ("Resource_Special_Simulacrum", "Simulacrum", OPEN),
+    ("Resource_Special_GlowingFragment", "Glowing Fragment", OPEN),
 ];
 
 /// Where each character's archive starts, with the character's own values.

@@ -13,7 +13,7 @@
 
 use super::bethesda::HeaderText;
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -581,7 +581,7 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     let av = player.at + 28;
     let slot = |array: usize, code: usize| av + (array * n_av + code) * 5;
     if player.len >= 28 + 3 * n_av * 5 && d[slot(0, 0) + 4] == 0x7C && d[slot(2, n_av - 1) + 4] == 0x7C {
-        b.ranged(&["Character", "Experience"], slot(1, AV_XP), Kind::F32Int, 0, 10_000_000);
+        b.ranged(&["Character", "Experience"], slot(1, AV_XP), Kind::F32Int, 0, OPEN);
         b.ranged(&["Character", "Karma"], slot(1, AV_KARMA), Kind::F32Int, -1000, 1000);
         // The same array holds each skill's permanent bonus, such as what skill books gave. The
         // points spent at level-up are not in it: a character of level 9 can have 0 everywhere.
@@ -653,7 +653,7 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
             }
             let path = ["Items", tab, &name];
             if s.plain && tab != "Keys" {
-                b.ranged(&path, s.count_at, Kind::I32, i64::from(s.count > 0), 999_999);
+                b.ranged(&path, s.count_at, Kind::I32, i64::from(s.count > 0), open_to(10_000_000));
             } else {
                 b.info(&path, s.count);
             }
@@ -671,7 +671,7 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         list.sort_unstable();
         for (kind, name, form) in list {
             if used.insert((kind, name.to_string())) {
-                b.count(&["Add items", kind, name], 0, 0, 99_999, format!("I{form:08X}"));
+                b.count(&["Add items", kind, name], 0, 0, open_to(10_000_000), format!("I{form:08X}"));
             }
         }
     }
@@ -750,8 +750,8 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     // Reputation with each faction the player has dealt with: fame and infamy.
     reps.sort();
     for (name, at) in reps {
-        b.ranged(&["Story numbers", "Reputation", &format!("{name} fame")], at, Kind::F32Int, 0, 10_000);
-        b.ranged(&["Story numbers", "Reputation", &format!("{name} infamy")], at + 5, Kind::F32Int, 0, 10_000);
+        b.ranged(&["Story numbers", "Reputation", &format!("{name} fame")], at, Kind::F32Int, 0, OPEN);
+        b.ranged(&["Story numbers", "Reputation", &format!("{name} infamy")], at + 5, Kind::F32Int, 0, OPEN);
     }
     let mut doc = b.finish_with(KIND, Checksum::None, Some(add));
     doc.attach(std::sync::Arc::new(texts));

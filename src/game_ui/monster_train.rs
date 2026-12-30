@@ -9,9 +9,8 @@ use eframe::egui::{self, Ui};
 use serde_json::{json, Value};
 
 const DECK: &str = "/deckState";
-/// Far more than a run hands out; only keeps typing slips out.
-const MOST: i64 = 99_999;
-const MOST_ON_CARD: i64 = 999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST: i64 = i32::MAX as i64;
 
 /// The two halves of a hidden number.
 fn halves(v: &Value) -> Option<[f64; 2]> {
@@ -112,7 +111,7 @@ fn deck(ui: &mut Ui, cx: &mut GameCtx, cards: &'static [(&'static str, &'static 
                         let p = format!("{at}/cardModifiers/{key}");
                         match cx.int(&p) {
                             Some(have) => {
-                                if let Some(v) = drag(ui, have, least..=MOST_ON_CARD, &format!("{name}, {head}")) {
+                                if let Some(v) = drag(ui, have, least..=MOST, &format!("{name}, {head}")) {
                                     cx.set(&p, json!(v));
                                 }
                             }

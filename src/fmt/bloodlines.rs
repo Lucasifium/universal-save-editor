@@ -13,7 +13,7 @@
 //! Values are edited in place; the map file is then packed again and written back into the container.
 
 use super::bytes::{size16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use super::zlib::unzlib_up_to;
 
@@ -263,7 +263,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, put);
     b.info(&["About", "Map"], current_map(d).unwrap_or_default());
     if let Some(o) = at("m_iMoney") {
-        b.ranged(&["Character", "Money"], o, Kind::I32, 0, 9_999_999);
+        b.ranged(&["Character", "Money"], o, Kind::I32, 0, OPEN);
     }
     let both = |b: &mut Builder, path: [&str; 2], base: &str, cur: &str, lo: i64, hi: i64| {
         let (Some(x), y) = (at(base), at(cur)) else { return };
@@ -276,7 +276,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     };
-    both(&mut b, ["Character", "Experience to spend"], "m_iVAttributesBase[ v_attribute_experience ]", "m_iVAttributesCurrent[ v_attribute_experience ]", 0, 99_999);
+    both(&mut b, ["Character", "Experience to spend"], "m_iVAttributesBase[ v_attribute_experience ]", "m_iVAttributesCurrent[ v_attribute_experience ]", 0, OPEN);
     both(&mut b, ["Character", "Humanity"], "m_iVAttributesBase[ v_attribute_humanity ]", "m_iVAttributesCurrent[ v_attribute_humanity ]", 0, 10);
     for (label, key) in ATTRIBUTES {
         both(&mut b, ["Attributes", label], &format!("m_iVAttributesBase[ v_attribute_{key} ]"), &format!("m_iVAttributesCurrent[ v_attribute_{key} ]"), 1, 5);

@@ -12,7 +12,7 @@
 //! game does.
 
 use super::bytes::{u16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ninokuni2_names::GROUPS;
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -21,7 +21,7 @@ use std::collections::HashMap;
 pub const KIND: &str = "Ni no Kuni II save";
 
 /// The most of one item the game holds.
-const MOST: i64 = 999;
+const MOST: i64 = OPEN;
 
 fn crc(name: &str) -> u32 {
     super::crc32(name.as_bytes())
@@ -218,28 +218,28 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let play = find(&play, "m_Permanent").and_then(|r| r.inside.first()).ok_or_else(bad)?;
     let at = |name: &str, len| place(play, crc(name), len);
     for (label, name, top) in [
-        ("Guilders", "money", 99_999_999),
-        ("Kingsguilders", "m_kingdom_point", 99_999_999),
-        ("Tokens", "m_tsubakuro_point", 999_999),
+        ("Guilders", "money", OPEN),
+        ("Kingsguilders", "m_kingdom_point", OPEN),
+        ("Tokens", "m_tsubakuro_point", OPEN),
         ("Play time (seconds)", "m_play_time", 3_599_999),
-        ("Enemies defeated", "m_killEnemyNum", 9_999_999),
+        ("Enemies defeated", "m_killEnemyNum", OPEN),
         ("Total damage dealt", "m_allDamage", i32::MAX.into()),
-        ("Highest damage in one hit", "m_maxOneDamage", 9_999_999),
-        ("Skills used", "m_runSkillNum", 9_999_999),
-        ("Jumps", "m_jumpNum", 9_999_999),
-        ("Meals cooked", "m_cookNum", 9_999_999),
-        ("Weapons made", "m_createWeaponNum", 9_999_999),
-        ("Weapon upgrades", "m_updateWeaponNum", 9_999_999),
-        ("Spell upgrades", "m_updateMagicNum", 9_999_999),
-        ("Skirmishes won", "m_clearArmyMissionNum", 9_999_999),
-        ("Dreamers' Mazes cleared", "m_clearInfiniteLabyrinthNum", 9_999_999),
+        ("Highest damage in one hit", "m_maxOneDamage", OPEN),
+        ("Skills used", "m_runSkillNum", OPEN),
+        ("Jumps", "m_jumpNum", OPEN),
+        ("Meals cooked", "m_cookNum", OPEN),
+        ("Weapons made", "m_createWeaponNum", OPEN),
+        ("Weapon upgrades", "m_updateWeaponNum", OPEN),
+        ("Spell upgrades", "m_updateMagicNum", OPEN),
+        ("Skirmishes won", "m_clearArmyMissionNum", OPEN),
+        ("Dreamers' Mazes cleared", "m_clearInfiniteLabyrinthNum", OPEN),
     ] {
         if let Some(at) = at(name, 4) {
             b.ranged(&["Save", label], at, Kind::U32, 0, top);
         }
     }
     if let Some(at) = at("m_clearSubQstNum", 2) {
-        b.ranged(&["Save", "Side quests finished"], at, Kind::U16, 0, 999);
+        b.ranged(&["Save", "Side quests finished"], at, Kind::U16, 0, OPEN);
     }
     if let Some(at) = at("m_GameDifficulty", 1) {
         b.named(&["Save", "Difficulty"], at, Kind::U8, &["Normal", "Hard", "Expert"]);

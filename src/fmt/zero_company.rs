@@ -4,7 +4,7 @@
 //!
 //! Layout and item names follow zero-company-save-editor (starmast, MIT).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{elements, get, int, int_at, props, text_of, Prop, Props};
 use crate::tree::TreeDoc;
 
@@ -175,9 +175,9 @@ fn items(d: &[u8], strategy: &[Prop], b: &mut Builder) {
         let (Some(asset), Some(count)) = (text_of(d, &item, "ItemAsset"), int_at(&item, "ItemCount")) else { continue };
         let id = asset.rsplit('.').next().unwrap_or_default();
         match id {
-            "Resource_Credits" => b.ranged(&["Campaign", "Credits"], count, Kind::I32, 0, 9_999_999),
+            "Resource_Credits" => b.ranged(&["Campaign", "Credits"], count, Kind::I32, 0, OPEN),
             "Resource_Intelligence" => b.ranged(&["Campaign", "Intel"], count, Kind::I32, 0, 500),
-            "Resource_UpgradeFacilityResource" => b.ranged(&["Campaign", "Facility upgrade resource"], count, Kind::I32, 0, 9_999),
+            "Resource_UpgradeFacilityResource" => b.ranged(&["Campaign", "Facility upgrade resource"], count, Kind::I32, 0, OPEN),
             _ => {
                 let list = if asset.contains("/UtilityItems/") {
                     "Utility items"
@@ -218,7 +218,7 @@ fn facts(d: &[u8], strategy: &[Prop], b: &mut Builder) {
             "Facts.Values.MaximumRosterCount" => ("Roster capacity", 1, 100),
             "Facts.Values.CurrentFieldTaskPerTurn" => ("Field tasks left this cycle", 0, 20),
             "Facts.Values.MaximumFieldTaskPerTurn" => ("Field tasks per cycle", 0, 20),
-            "Facts.Values.ShopRefreshBaseCost" => ("Black Market refresh cost", 0, 100_000),
+            "Facts.Values.ShopRefreshBaseCost" => ("Black Market refresh cost", 0, OPEN),
             _ => continue,
         };
         b.ranged(&["Campaign", name], value, Kind::F32Int, lo, hi);
@@ -284,10 +284,10 @@ fn bonds(d: &[u8], strategy: &[Prop], names: &[(Guid, String)], b: &mut Builder)
             b.ranged(&["Bonds", &pair, "Level"], at, Kind::I32, -4, 4);
         }
         if let Some(at) = int_at(&bond, "BondProgress") {
-            b.ranged(&["Bonds", &pair, "Progress"], at, Kind::I32, 0, 1000);
+            b.ranged(&["Bonds", &pair, "Progress"], at, Kind::I32, 0, OPEN);
         }
         if let Some(at) = int_at(&bond, "AvailableCrossTrainings") {
-            b.ranged(&["Bonds", &pair, "Cross-trainings available"], at, Kind::I32, 0, 1000);
+            b.ranged(&["Bonds", &pair, "Cross-trainings available"], at, Kind::I32, 0, OPEN);
         }
     }
 }
@@ -302,7 +302,7 @@ fn zones(d: &[u8], strategy: &[Prop], b: &mut Builder) {
         let id = tag.rsplit('.').next().unwrap_or_default();
         let Some((_, name)) = ZONES.iter().find(|(k, _)| k.eq_ignore_ascii_case(id)) else { continue };
         if let Some(at) = int_at(&zone, "Influence") {
-            b.ranged(&["Zone influence", name], at, Kind::I32, 0, 1000);
+            b.ranged(&["Zone influence", name], at, Kind::I32, 0, OPEN);
         }
     }
 }

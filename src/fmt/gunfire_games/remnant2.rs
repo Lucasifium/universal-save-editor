@@ -5,7 +5,7 @@
 //! archive again. Layout as in lib.remnant2.saves (AndrewSav, MIT).
 
 use super::{add, apostrophe, get, items, nested_at, offset, part, short, spaced, text, u32_at, Archive, Object, Prop};
-use crate::fmt::fields::{Builder, Checksum, Kind};
+use crate::fmt::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::{Rules, TreeDoc};
 use serde_json::{Map, Value};
 use std::sync::Arc;
@@ -56,23 +56,21 @@ const MOST_TRAIT: i64 = 10;
 const MOST_POINTS: i64 = 65;
 const MOST_MUTATOR: i64 = 10;
 const MOST_FRAGMENT: i64 = 31;
-/// What a public save holds at most.
-const MOST_CONSUMABLE: i64 = 213;
-const MATERIALS: [(&str, &str, i64); 14] = [
-    ("Material_Scraps", "Scrap", 383_500),
-    ("Material_RelicDust", "Relic Dust", 2006),
-    ("Material_LumeniteCrystal", "Lumenite Crystal", 999),
-    ("Material_LumeniteCorrupted", "Corrupted Lumenite Crystal", 999),
-    ("Material_CorruptedShard", "Corrupted Shard", 10),
-    ("Material_Simulacrum", "Simulacrum", 999),
-    ("Material_Iron", "Iron", 999),
-    ("Material_ForgedIron", "Forged Iron", 999),
-    ("Material_GalvanizedIron", "Galvanized Iron", 999),
-    ("Material_HardenedIron", "Hardened Iron", 999),
-    ("Material_AlienAlloy", "Alien Alloy", 999),
-    ("Material_MythrilAlloy", "Mythril Alloy", 999),
-    ("Material_AncientAlloy", "Ancient Alloy", 999),
-    ("Material_BloodMoonEssence", "Blood Moon Essence", 999),
+const MATERIALS: [(&str, &str); 14] = [
+    ("Material_Scraps", "Scrap"),
+    ("Material_RelicDust", "Relic Dust"),
+    ("Material_LumeniteCrystal", "Lumenite Crystal"),
+    ("Material_LumeniteCorrupted", "Corrupted Lumenite Crystal"),
+    ("Material_CorruptedShard", "Corrupted Shard"),
+    ("Material_Simulacrum", "Simulacrum"),
+    ("Material_Iron", "Iron"),
+    ("Material_ForgedIron", "Forged Iron"),
+    ("Material_GalvanizedIron", "Galvanized Iron"),
+    ("Material_HardenedIron", "Hardened Iron"),
+    ("Material_AlienAlloy", "Alien Alloy"),
+    ("Material_MythrilAlloy", "Mythril Alloy"),
+    ("Material_AncientAlloy", "Ancient Alloy"),
+    ("Material_BloodMoonEssence", "Blood Moon Essence"),
 ];
 /// Names the ids write in another way.
 const NAMES: [(&str, &str); 14] = [
@@ -192,10 +190,10 @@ fn profile(d: &[u8], at: usize) -> Option<TreeDoc> {
                     let id = short(path);
                     let mut put = |group: &str, name: &str, at: usize, lo: i64, hi: i64| b.ranged(&[group, &add(&mut used, &mine(name))], at, Kind::I32, lo, hi);
                     if let Some((at, now)) = a.int(values, "Quantity") {
-                        if let Some((_, name, most)) = MATERIALS.iter().find(|m| m.0 == id) {
-                            put("Materials", name, at, now.min(1), *most);
+                        if let Some((_, name)) = MATERIALS.iter().find(|m| m.0 == id) {
+                            put("Materials", name, at, now.min(1), OPEN);
                         } else if id.starts_with("Consumable_") {
-                            put("Consumables", &named(id, "Consumable_"), at, now.min(1), MOST_CONSUMABLE);
+                            put("Consumables", &named(id, "Consumable_"), at, now.min(1), OPEN);
                         }
                     }
                     let Some((at, now)) = a.int(values, "Level").filter(|_| id != "Weapon_Fist") else { continue };

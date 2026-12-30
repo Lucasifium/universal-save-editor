@@ -27,7 +27,7 @@ const BASE: usize = 0x200;
 const SHARDS: [u8; 16] = [
     0xf7, 0xd8, 0xda, 0x0e, 0x21, 0x24, 0x36, 0x1a, 0x81, 0xbe, 0x39, 0x25, 0x1b, 0x2b, 0xe0, 0xec,
 ];
-const MAX_SHARDS: i64 = 9_999_999;
+const MAX_SHARDS: i64 = 1 << 24;
 
 struct R<'a> {
     d: &'a [u8],
@@ -447,7 +447,7 @@ const SHARDS_LEAF: usize = 0;
 const PERKS_LEAF: usize = 1;
 const MAT_LEAF: usize = 2;
 /// Most of one resource the screen accepts.
-const MAX_MATERIAL: i64 = 99_999;
+const MAX_MATERIAL: i64 = 1 << 24;
 
 #[derive(Clone, Debug)]
 struct B(Save);

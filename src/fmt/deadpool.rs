@@ -3,7 +3,7 @@
 //! Engine 3 profile. One setting is the points to spend, another lists everything bought by name.
 
 use super::bytes::{size_at, u32_be_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use sha1::{Digest, Sha1};
@@ -150,7 +150,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut b = Builder::new(&open);
     b.big_endian = true;
-    b.ranged(&["Player", tx("Deadpool points")], points, Kind::F32, 0, 9_999_999);
+    b.ranged(&["Player", tx("Deadpool points")], points, Kind::F32, 0, OPEN);
     for (weapon, owned, upgrades) in WEAPONS {
         if let Some(name) = owned {
             b.choose_at(&["Weapons", weapon, "Owned"], has(name), name.into());

@@ -284,17 +284,17 @@ fn fields<'a>(text: &'a str, base: usize, a: &str, b: &str) -> Vec<(&'a str, usi
 }
 
 const CAMPAIGN: &[(&str, &str, i128, i128)] = &[
-    ("CYCLENUM", "Cycle", 0, 100_000),
+    ("CYCLENUM", "Cycle", 0, i32::MAX as i128),
     ("FOOD", "Food", 0, 20),
-    ("TOTFOOD", "Food eaten", 0, 1_000_000),
-    ("TOTTIME", "Seconds alive", 0, 10_000_000),
+    ("TOTFOOD", "Food eaten", 0, i32::MAX as i128),
+    ("TOTTIME", "Seconds alive", 0, i32::MAX as i128),
 ];
 const PERSIST: &[(&str, &str, i128, i128)] = &[
     ("KARMA", "Karma (0 to 9)", 0, 9),
     ("KARMACAP", "Karma cap (0 to 9)", 0, 9),
     ("REINFORCEDKARMA", "Karma flower (0 or 1)", 0, 1),
-    ("DEATHS", "Deaths", 0, 1_000_000),
-    ("SURVIVES", "Cycles survived", 0, 1_000_000),
+    ("DEATHS", "Deaths", 0, i32::MAX as i128),
+    ("SURVIVES", "Cycles survived", 0, i32::MAX as i128),
 ];
 
 /// The slugcats' names; the save has short ones for some.

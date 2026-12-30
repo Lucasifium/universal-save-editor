@@ -21,8 +21,8 @@ pub const CAMPUS: &str = "Two Point Campus save";
 const LEVEL_BALANCE: usize = 5;
 const CAREER_KUDOSH: usize = 4;
 /// The game counts money in whole numbers of 32 bits. This leaves room to earn more.
-const MOST_MONEY: i64 = 2_000_000_000;
-const MOST_SALARY: i64 = 1_000_000;
+const MOST_MONEY: i64 = i32::MAX as i64;
+const MOST_SALARY: i64 = i32::MAX as i64;
 /// Staff start at 0 and are promoted four times.
 const TOP_RANK: f64 = 4.0;
 

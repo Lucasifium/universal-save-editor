@@ -1,7 +1,7 @@
 //! The Ascent `SaveProfiles.sav`: an Unreal save with ten character slots. What a character owns is
 //! kept in each part's `SerializedData`, a property list of its own packed into a byte array.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, int, int_at, props4 as props, structs4 as structs, text, u32_at, Prop, Props};
 use crate::tree::TreeDoc;
 
@@ -57,7 +57,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
             b.info(&path("Level"), level);
         }
         if let Some(at) = int_at(&wallet, "Credits") {
-            b.ranged(&path("Credits"), at, Kind::I32, 0, 99_999_999);
+            b.ranged(&path("Credits"), at, Kind::I32, 0, OPEN);
         }
         if let Some(growth) = packed(d, &player, "PlayerProgressionBundle") {
             if let Some(at) = int_at(&growth, "ProficiencyPoints") {
@@ -75,7 +75,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
                 let (pile, next) = props(d, at)?;
                 at = next;
                 if let Some(at) = int_at(&pile, "Amount") {
-                    b.ranged(&path(name), at, Kind::I32, 0, 999);
+                    b.ranged(&path(name), at, Kind::I32, 0, OPEN);
                 }
             }
         }

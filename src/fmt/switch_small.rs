@@ -9,7 +9,7 @@
 //!   that count too, and more zeros up to the size of the file.
 
 use super::bytes::le32_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::text_values::{between, TextValues};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -30,10 +30,9 @@ pub fn parse_touryst(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_touryst(d) {
         return Err("not a save of The Touryst".into());
     }
-    // The limits are the most that is known from saves.
     let mut t = TextValues::new(d);
-    t.whole(&["Player", tx("Coins")], between(d, 0, "\"numCoins\":", b','), 0, 1_000_365);
-    t.whole(&["Player", tx("Tokens")], between(d, 0, "\"numTokens\":", b','), 0, 78);
+    t.whole(&["Player", tx("Coins")], between(d, 0, "\"numCoins\":", b','), 0, OPEN);
+    t.whole(&["Player", tx("Tokens")], between(d, 0, "\"numTokens\":", b','), 0, OPEN);
     Ok(t.finish(TOURYST))
 }
 
@@ -84,8 +83,7 @@ pub fn looks_voez(d: &[u8]) -> bool {
 pub fn parse_voez(d: &[u8]) -> Result<TreeDoc, String> {
     let at = voez_keys(d).ok_or("not a VOEZ save")?;
     let mut b = Builder::new(d);
-    // The most that is known from saves.
-    b.ranged(&["Player", tx("Keys")], at, Kind::U32, 0, 16_777_046);
+    b.ranged(&["Player", tx("Keys")], at, Kind::U32, 0, OPEN);
     Ok(b.finish(VOEZ, Checksum::None).with_note(tx("Close the emulator first.")))
 }
 
@@ -181,13 +179,12 @@ pub fn parse_tangledeep(d: &[u8]) -> Result<TreeDoc, String> {
     });
     let end = memchr::memmem::find(raw, b"</hero>").unwrap_or(raw.len());
     let hero = &raw[..end];
-    // The limits are the most that is known from saves.
-    t.whole(&["Hero", tx("Money")], between(hero, 0, "<money>", b'<'), 0, 741_953);
+    t.whole(&["Hero", tx("Money")], between(hero, 0, "<money>", b'<'), 0, OPEN);
     let mut from = memchr::memmem::find(hero, b"<herojobs>").unwrap_or(end);
     for job in JOBS {
         let Some(at) = between(hero, from, "<jp>", b'<') else { break };
         from = at.end;
-        t.decimal(&["Job Points", job], Some(at), 0.0, 3700.0, 2);
+        t.decimal(&["Job Points", job], Some(at), 0.0, f64::from(i32::MAX), 2);
     }
     if let Some(n) = between(hero, from, "<lv>", b'<').and_then(|r| std::str::from_utf8(&hero[r]).ok()?.parse::<i64>().ok()) {
         t.show(&["Hero", tx("Level")], n);

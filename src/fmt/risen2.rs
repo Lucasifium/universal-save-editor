@@ -3,7 +3,7 @@
 //! by the one that names the "Player" party. Only whole numbers are changed.
 
 use super::bytes::{size16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Risen 2 save";
@@ -90,9 +90,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut b = Builder::new(d);
     if let Some(at) = gold(d, bag) {
-        b.ranged(&["Hero", "Gold"], at, Kind::I32, 1, 999_999);
+        b.ranged(&["Hero", "Gold"], at, Kind::I32, 1, OPEN);
     }
-    b.ranged(&["Hero", "Glory"], place("Glory").ok_or_else(bad)?, Kind::I32, 0, 999_999);
+    b.ranged(&["Hero", "Glory"], place("Glory").ok_or_else(bad)?, Kind::I32, 0, OPEN);
     for name in ["Blades", "Firearms", "Toughness", "Cunning", "Voodoo"] {
         b.ranged(&["Talents", name], place(name).ok_or_else(bad)?, Kind::I32, 0, 10);
     }

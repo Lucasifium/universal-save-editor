@@ -4,7 +4,7 @@
 //! record with their name, experience and portrait. The last portrait ends the file.
 
 use super::bytes::{f32_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -98,12 +98,13 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let party = party(d).ok_or("The party isn't in this Redemption save. Open the file !main.nsg.")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Money"], party[0].0 - MONEY_BEFORE, Kind::I32, 0, 999_999);
+    b.ranged(&["Party", "Money"], party[0].0 - MONEY_BEFORE, Kind::I32, 0, OPEN);
     for &(record, short) in &party {
         let Some(name) = text(d, short + NAME, 32) else { continue };
         let (unspent, earned) = (u32_at(d, short + UNSPENT).unwrap_or(0), u32_at(d, short + EARNED).unwrap_or(0));
-        if earned <= 9_999_999 {
-            let most = (9_999_999 - i64::from(earned - unspent)).min(999_999);
+        if earned <= 0x7FFF_FFFF {
+            // The game's own limit isn't known; the total has to fit as well.
+            let most = i64::from(i32::MAX) - i64::from(earned.saturating_sub(unspent));
             b.ranged(&["Members", name, "Experience to spend"], short + UNSPENT, Kind::I32, 0, most);
             // What has been spent stays the same, so the total goes up and down with it.
             b.mirror_less(&["Members", name, "Experience to spend"], short + EARNED, i64::from(unspent) - i64::from(earned));

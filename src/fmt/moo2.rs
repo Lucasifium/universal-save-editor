@@ -4,7 +4,7 @@
 //! and the length never changes; no checksum is kept.
 
 use super::bytes::size16_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Master of Orion II save";
@@ -49,9 +49,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let row = format!("{}. {} ({}{})", i + 1, emperor, race, if human { ", you" } else { "" });
         names.push(row.clone());
         let row = row.as_str();
-        b.ranged(&["Empires", row, "BC reserve"], at + 0x32, Kind::I32, -2_000_000_000, 2_000_000_000);
-        b.ranged(&["Empires", row, "Research points"], at + 0x1eb, Kind::I32, 0, 2_000_000_000);
-        b.ranged(&["Empires", row, "Fuel range (parsecs)"], at + 0x324, Kind::I16, 0, 99);
+        b.ranged(&["Empires", row, "BC reserve"], at + 0x32, Kind::I32, -2_000_000_000, OPEN);
+        b.ranged(&["Empires", row, "Research points"], at + 0x1eb, Kind::I32, 0, OPEN);
+        b.ranged(&["Empires", row, "Fuel range (parsecs)"], at + 0x324, Kind::I16, 0, OPEN);
     }
     let colonies = size16_at(d, NUM_COLONIES).unwrap_or(0).min(250);
     let stars = size16_at(d, NUM_STARS).unwrap_or(0).min(72);
@@ -69,8 +69,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let row = format!("{star_name} {orbit} ({})", names.get(owner as usize).and_then(|n| n.split(' ').next()).unwrap_or("?").trim_end_matches('.'));
         let row = row.as_str();
         b.ranged(&["Colonies", row, "Production stored"], at + 0x125, Kind::I16, 0, 32_000);
-        b.ranged(&["Colonies", row, "Marines"], at + 0x130, Kind::I16, 0, 99);
-        b.ranged(&["Colonies", row, "Tanks"], at + 0x132, Kind::I16, 0, 99);
+        b.ranged(&["Colonies", row, "Marines"], at + 0x130, Kind::I16, 0, OPEN);
+        b.ranged(&["Colonies", row, "Tanks"], at + 0x132, Kind::I16, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Edit a copy of a SAVEn.GAM, then load it in the game. The treasury and research points are the values the game itself keeps.")))
 }

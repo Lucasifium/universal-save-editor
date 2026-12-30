@@ -3,7 +3,7 @@
 //! at the end), `s` a text, `f` a number with decimals, `i` a whole number, `.` nothing, `F`, `I`,
 //! `S` and `M` lists (a count first) of decimals, whole numbers, texts and values, `R` bytes.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -135,7 +135,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&["Saves", &slot, "Saved at"], String::from_utf8_lossy(t).into_owned());
         }
         if let Some(Value::Whole(at)) = save.get(&["weather", "day"]) {
-            b.ranged(&["Saves", &slot, "Day"], *at, Kind::I32, 1, 999);
+            b.ranged(&["Saves", &slot, "Day"], *at, Kind::I32, 1, OPEN);
         }
         for (label, name) in [("Thirst", "thirst"), ("Sickness", "sickness"), ("Tiredness", "tiredness")] {
             // The game spells it this way.

@@ -17,7 +17,7 @@
 //! Asterkarn item, stash-tab, item-skill and hotbar details from gd-edit (facts only); cipher
 //! as in GDParser (Chris Elison, MIT).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 use std::collections::HashMap;
@@ -364,7 +364,7 @@ fn block(c: &mut Cur, id: u32, end: usize, header_level: usize) -> R<()> {
             c.recs.push(Rec::Mirror(p(&["Character", "Level"]), header_level));
             c.field(&["Character", "Experience"], Kind::U32, 0, i32::MAX as i64)?;
             for k in ["Attribute points", "Skill points", "Devotion points"] {
-                c.field(&["Points", k], Kind::U32, 0, 10_000)?;
+                c.field(&["Points", k], Kind::U32, 0, OPEN)?;
             }
             let total = c.u32()?;
             c.info(&["Points", "Devotion points unlocked"], total);

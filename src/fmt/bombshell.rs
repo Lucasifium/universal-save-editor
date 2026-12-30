@@ -11,9 +11,9 @@ use std::ops::Range;
 pub const KIND: &str = "Bombshell save";
 const START: &[u8] = b"\x01\0\0\0\xFF\xFF\xFF\xFF\x0C\0\0\0DukeEpisode\0";
 const TAG: &[u8] = b"\x0B\0\0\0PlayerData\0\x0C\0\0\0StrProperty\0";
-const MOST_DOLLARS: i64 = 999_999;
-const MOST_POINTS: i64 = 99;
-const MOST_ITEMS: i64 = 99;
+const MOST_DOLLARS: i64 = i32::MAX as i64;
+const MOST_POINTS: i64 = i32::MAX as i64;
+const MOST_ITEMS: i64 = i32::MAX as i64;
 const MOST_SLOTS: usize = 40;
 
 const ITEMS: [(&str, &str); 4] = [
@@ -103,7 +103,7 @@ mod tests {
         assert_eq!(t.view["Items"].as_object().unwrap().len(), 2);
         t.set("/Shelly/Money", 46_704.into()).unwrap();
         t.set("/Items/Health packs", 9.into()).unwrap();
-        assert!(t.set("/Items/Health packs", 100.into()).is_err());
+        assert!(t.set("/Items/Health packs", 5_000_000_000i64.into()).is_err());
         let out = t.to_bytes().unwrap();
         assert!(looks(&out));
         let t = parse(&out).unwrap();

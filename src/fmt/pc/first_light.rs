@@ -7,7 +7,7 @@
 //! checkpoint's time is set to bring the CRC-32 back to what it was. That way the index stays right.
 
 use super::super::bytes::u32_at;
-use super::super::fields::{Builder, Checksum, Kind};
+use super::super::fields::{Builder, Checksum, Kind, OPEN};
 use super::super::sums::crc32;
 use super::super::zlib::{unzlib_up_to, zlib};
 use super::ODD;
@@ -23,9 +23,6 @@ const START: &[u8] = b"\x03\0\0\0\x01\x0e\0\0\x80ZDynamicObject\0\0\0\0\x01\0\0\
 const STEAM: [u8; 4] = [0x01, 0x00, 0x10, 0x01];
 /// The two supplies gadgets use up, by the game's own ids.
 const SUPPLIES: [(&str, &str); 2] = [("Gadget supply 1", "15971143372959322058"), ("Gadget supply 2", "16849249777646539032")];
-/// The most of each that public saves of finished games hold.
-const MOST_SUPPLY: i64 = 12;
-const MOST_INSTINCT: i64 = 6;
 
 fn xor(d: &[u8], key: [u8; 8]) -> Vec<u8> {
     d.iter().zip(key.iter().cycle()).map(|(a, b)| a ^ b).collect()
@@ -306,9 +303,9 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&d);
     b.info(&["Bond", "Last checkpoint"], s.checkpoint);
     b.ranged(&["Bond", "Difficulty (0–2)"], s.difficulty, Kind::F64Int, 0, 2);
-    b.ranged(&["Bond", "Instinct"], s.instinct, Kind::F64Int, 0, MOST_INSTINCT);
+    b.ranged(&["Bond", "Instinct"], s.instinct, Kind::F64Int, 0, OPEN);
     for (name, at) in s.supplies {
-        b.ranged(&["Bond", name], at, Kind::F64Int, 0, MOST_SUPPLY);
+        b.ranged(&["Bond", name], at, Kind::F64Int, 0, OPEN);
     }
     b.inside(outer, |outer, d| repack(outer, d.to_vec()));
     Ok(b.finish(KIND, Checksum::None))
@@ -425,7 +422,7 @@ mod tests {
         assert_eq!(doc.view["Bond"]["Gadget supply 2"], 4);
         doc.set("/Bond/Instinct", 6.into()).unwrap();
         doc.set("/Bond/Gadget supply 1", 12.into()).unwrap();
-        assert!(doc.set("/Bond/Gadget supply 1", 13.into()).is_err());
+        assert!(doc.set("/Bond/Gadget supply 1", (-1).into()).is_err());
         assert!(doc.set("/Bond/Difficulty (0–2)", 3.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);

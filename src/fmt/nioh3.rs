@@ -5,7 +5,7 @@
 //! whose attributes and gear list read sensibly is used.
 
 use super::bytes::{le16, le32, le64};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use super::nioh3_items::{ITEMS, KINDS};
 use crate::tree::TreeDoc;
 
@@ -43,7 +43,7 @@ const ITEM_SIZE: usize = 0xE8;
 const ITEM_SLOTS: usize = 1500;
 const STORAGE_SLOTS: usize = 393;
 /// The most of one item a stack is given here; the game states no limit in its data we can read.
-const MAX_COUNT: i64 = 9_999;
+const MAX_COUNT: i64 = OPEN;
 /// Items whose count is only shown: keys, texts that teach or unlock something, summoning
 /// seals and the like, which the game hands out once.
 const ONCE: [&str; 9] = [" Key", "Text", "Craft Guide", "Summoning Seal", "Memorandum", "Guiding Mirror", "Sacred Brush", "Summoner's Candle", "Spirit Stone Arm"];
@@ -86,7 +86,7 @@ fn fits(d: &[u8], l: &Layout) -> bool {
     if (0..7).any(|i| !(1..=999).contains(&le32(d, at(l.attrs) + 4 * i))) {
         return false;
     }
-    if le64(d, at(l.amrita)) > 9_999_999_999_999 || le64(d, at(l.gold)) > 9_999_999_999_999 {
+    if le64(d, at(l.amrita)) > 1_000_000_000_000 || le64(d, at(l.gold)) > 1_000_000_000_000 {
         return false;
     }
     let (mut filled, mut known) = (0, 0);
@@ -181,15 +181,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let l = layout(d).ok_or("not a Nioh 3 save")?;
     let at = |o: usize| o - HEADER;
     let mut b = Builder::new(d);
-    b.ranged(&["Character", "Amrita"], at(l.amrita), Kind::U64, 0, 9_999_999_999_999);
-    b.ranged(&["Character", "Gold"], at(l.gold), Kind::U64, 0, 9_999_999_999_999);
+    b.ranged(&["Character", "Amrita"], at(l.amrita), Kind::U64, 0, open_to(1_000_000_000_000));
+    b.ranged(&["Character", "Gold"], at(l.gold), Kind::U64, 0, open_to(1_000_000_000_000));
     for (i, n) in ATTRS.iter().enumerate() {
         let o = at(l.attrs) + 4 * i;
-        if le32(d, o) <= 99 {
-            b.ranged(&["Attributes", n], o, Kind::U32, 1, 99);
-        } else {
-            b.info(&["Attributes", n], serde_json::Value::from(le32(d, o)));
-        }
+        b.ranged(&["Attributes", n], o, Kind::U32, 1, open_to(999));
     }
     let mut seen = Seen::new();
     gear(&mut b, d, &mut seen, at(l.gear));

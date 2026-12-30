@@ -2,7 +2,7 @@
 //! whole world in `world.xdat`, where every value stands behind its name. The game keeps gold and
 //! skills in both, so both are written. Every skill has experience and a level that follows from it.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::tank::{after, Tank};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -10,8 +10,6 @@ use std::ops::Range;
 
 pub const KIND: &str = "Dungeon Siege save";
 const MAGIC: &[u8; 8] = b"DSigTank";
-/// The most gold in a public save.
-const MOST_GOLD: i64 = 6_787_127;
 const MOST_LEVEL: i64 = 150;
 
 /// How `world.xdat` and `party.gas` call the skills, in the order the first keeps them.
@@ -242,7 +240,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Every hero and the party itself name the same gold, in the text and in the world.
     let same = party.gold_text.iter().all(|r| party.text[r.clone()] == party.text[party.gold_text[0].clone()]);
     if same && i32::try_from(party.gold).is_ok() && party.gold_text.len() == party.heroes.len() + 1 && (party.world.is_none() || party.gold_world.len() == party.heroes.len()) {
-        b.ranged(&["Overview", "Gold"], 0, Kind::I32, 0, MOST_GOLD);
+        b.ranged(&["Overview", "Gold"], 0, Kind::I32, 0, OPEN);
     } else {
         b.info(&["Overview", "Gold"], party.gold);
     }

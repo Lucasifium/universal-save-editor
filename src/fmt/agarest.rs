@@ -2,7 +2,7 @@
 //! sum of all the ones before it.
 
 use super::bytes::le32_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
 
@@ -44,23 +44,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not an Agarest save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Gold"], GOLD, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Party", "TP"], TP, Kind::U32, 0, 9_999_999);
-    b.ranged(&["Party", "EP"], EP, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Party", "Gold"], GOLD, Kind::U32, 0, OPEN);
+    b.ranged(&["Party", "TP"], TP, Kind::U32, 0, OPEN);
+    b.ranged(&["Party", "EP"], EP, Kind::U32, 0, OPEN);
     let mut seen = HashSet::new();
     for at in (0..COUNT).map(|i| PEOPLE + i * PERSON) {
         let Some(who) = name(d, at).filter(|who| le32_or_0(d, at + LEVEL) > 0 && seen.insert(*who)) else { continue };
         b.ranged(&["Characters", who, "Level"], at + LEVEL, Kind::U32, 1, 100);
-        b.ranged(&["Characters", who, "Experience"], at + EXPERIENCE, Kind::U32, 0, 9_999_999);
-        b.ranged(&["Characters", who, "HP"], at + HP, Kind::U32, 0, 99_999);
+        b.ranged(&["Characters", who, "Experience"], at + EXPERIENCE, Kind::U32, 0, OPEN);
+        b.ranged(&["Characters", who, "HP"], at + HP, Kind::U32, 0, OPEN);
         let more = |place: usize, equipped: usize| i64::from(le32_or_0(d, place)) - i64::from(le32_or_0(d, equipped));
         let (place, equipped) = (at + MAX_HP, at + MAX_HP + HP_EQUIPPED);
         // Gear can lower a value, and the copy with gear never goes below zero.
-        b.ranged(&["Characters", who, "Max HP"], place, Kind::U32, more(place, equipped).max(1), 99_999);
+        b.ranged(&["Characters", who, "Max HP"], place, Kind::U32, more(place, equipped).max(1), OPEN);
         b.mirror_less(&["Characters", who, "Max HP"], equipped, more(place, equipped));
         for (i, stat) in STAT_NAMES.iter().enumerate() {
             let (place, equipped) = (at + STATS + i * 4, at + STATS + EQUIPPED + i * 4);
-            b.ranged(&["Stats", who, stat], place, Kind::U32, more(place, equipped).max(1), 999);
+            b.ranged(&["Stats", who, stat], place, Kind::U32, more(place, equipped).max(1), OPEN);
             b.mirror_less(&["Stats", who, stat], equipped, more(place, equipped));
         }
     }

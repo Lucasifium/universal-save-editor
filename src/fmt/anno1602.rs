@@ -4,7 +4,7 @@
 //! `WIFF`, is the sum of all 32-bit words in the blocks before it. The layout follows the notes
 //! of Open1602 (GPL-3.0).
 
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use super::pharaoh::u32_at;
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -81,7 +81,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let name = text(&d[player(0) + 0x3C0..player(0) + 0x400]);
     b.info(&["Player", "Name"], name);
-    b.ranged(&["Player", "Money"], player(0), Kind::I32, 0, 999_999_999);
+    b.ranged(&["Player", "Money"], player(0), Kind::I32, 0, OPEN);
 
     let (mut people, mut seen) = (0, vec![]);
     for (n, city) in d[cities].chunks_exact(CITY).enumerate().filter(|(_, c)| c[2] == 0) {
@@ -96,9 +96,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Cities", &name, "Inhabitants"], living);
         for (i, (good, id)) in GOODS.iter().enumerate() {
             let slot = store + 0x2C + 20 * i;
-            // The two bytes after the stock are always 0.
+            // The stock is 16 bits, and the two bytes after it are always 0.
             if u16::from_le_bytes([d[slot + 16], d[slot + 17]]) == *id && d[slot + 14..slot + 16] == [0, 0] {
-                b.ranged(&["Cities", &name, good], slot + 12, Kind::PartsI32(32), 0, 999);
+                b.ranged(&["Cities", &name, good], slot + 12, Kind::PartsU16(32), 0, OPEN);
             }
         }
     }
@@ -115,7 +115,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = format!("Player {}", n + 1);
         b.info(&["Rivals", &name, "Played by"], kind);
         b.info(&["Rivals", &name, "Color"], COLOURS.get(d[at + 7] as usize).copied().unwrap_or("Unknown"));
-        b.ranged(&["Rivals", &name, "Money"], at, Kind::I32, 0, 999_999_999);
+        b.ranged(&["Rivals", &name, "Money"], at, Kind::I32, 0, OPEN);
         // Both players keep the treaty.
         for (label, from) in [("Peace with you", 0xC0), ("Trade with you", 0x140)] {
             let (theirs, yours) = (at + from, player(0) + from + 8 * n);

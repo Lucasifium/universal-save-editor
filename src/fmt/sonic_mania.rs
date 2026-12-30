@@ -9,7 +9,7 @@
 //! Extras: one byte for each Blue Spheres stage at 0x56 (1 silver, 2 gold) and the totals the
 //! game keeps of them, gold at 0x11C and silver or better at 0x120.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
 
@@ -60,12 +60,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.named(&[name, "State"], o + 0x58, Kind::U8, &STATES);
         b.named(&[name, "Character"], o + 0x5C, Kind::U8, &CHARACTERS);
         b.named(&[name, "Zone"], o + 0x60, Kind::U8, &STAGES);
-        b.ranged(&[name, "Lives"], o + 0x64, Kind::U8, 0, 99);
-        b.ranged(&[name, "Score"], o + 0x68, Kind::U32, 0, 9_999_999);
+        b.ranged(&[name, "Lives"], o + 0x64, Kind::U8, 0, OPEN);
+        b.ranged(&[name, "Score"], o + 0x68, Kind::U32, 0, OPEN);
         for (i, e) in EMERALDS.iter().enumerate() {
             b.tick(&[name, e], o + 0x70, Kind::U8, i as u32);
         }
-        b.ranged(&[name, "Continues"], o + 0x74, Kind::U8, 0, 99);
+        b.ranged(&[name, "Continues"], o + 0x74, Kind::U8, 0, OPEN);
         // Stored from 0; the game's stages are counted from 1.
         b.bits(&[name, "Next special stage"], o + 0x7C, Kind::U8, 0, 8, 1, 1, 7);
         if name.starts_with("Mania") {

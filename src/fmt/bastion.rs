@@ -2,7 +2,7 @@
 //! to a fixed size. The counters sit in named groups; each is a name, a number and a date.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::adler32;
 use crate::tree::TreeDoc;
 
@@ -14,7 +14,7 @@ const MOST_COUNTERS: usize = 4096;
 /// After a counter's number: the date it last changed.
 const DATE: usize = 8;
 
-const MOST_FRAGMENTS: i64 = 99_999;
+const MOST_FRAGMENTS: i64 = OPEN;
 /// A weapon is upgraded five times, with one item each time.
 const MOST_MATERIALS: i64 = 5;
 const WEAPONS: [(&str, &str); 11] = [

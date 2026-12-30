@@ -2,7 +2,7 @@
 //! rest in front. Places from the headers of the SADX Mod Loader. The GameCube game keeps the same
 //! table with its numbers the other way around, behind the banner and icon of its `.gci` file.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -18,7 +18,7 @@ const EVENTS: usize = 608;
 const RINGS: usize = 1244;
 const METAL: usize = 1388;
 const MOST_EMBLEMS: u32 = 130;
-const MOST_RINGS: i64 = 99_999;
+const MOST_RINGS: i64 = OPEN;
 /// The lives are kept in one signed byte.
 const MOST_LIVES: i64 = 127;
 

@@ -8,7 +8,7 @@
 //! weapon's own level, a spirit's at 8.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::ops::Range;
 
@@ -86,7 +86,7 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
     let int = |at: usize| size_at(d, at).map_or(0, |n| i64::from(n as i32));
     let number = |g: &Range<usize>, name: &str| member(d, g, name).filter(|v| v.len() == 4).map(|v| v.start);
     let mut b = Builder::new(d);
-    b.ranged(&["Game", "Money"], number(&p, "money")?, Kind::I32, 0, 9_999_999);
+    b.ranged(&["Game", "Money"], number(&p, "money")?, Kind::I32, 0, OPEN);
     for (name, at) in ITEMS.iter().zip(numbers(d, &p, "Items", 12)?) {
         b.ranged(&["Items", name], at, Kind::I32, 0, CARRY.max(int(at)));
     }
@@ -106,9 +106,9 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
         let (exp, next) = (number(c, "EXP")?, int(number(c, "nextEXP")?));
         // Up to the next level: the game works out one level at a time.
         b.ranged(&["Party", who, "Experience"], exp, Kind::I32, 0, next.max(int(exp)));
-        b.ranged(&["Party", who, "HP"], number(c, "currentHP")?, Kind::I32, 1, 999);
+        b.ranged(&["Party", who, "HP"], number(c, "currentHP")?, Kind::I32, 1, OPEN);
         if h > 0 {
-            b.ranged(&["Party", who, "MP"], number(c, "currentMP")?, Kind::I32, 0, 99);
+            b.ranged(&["Party", who, "MP"], number(c, "currentMP")?, Kind::I32, 0, OPEN);
         }
         for (i, at) in numbers(d, c, "weaponEXP", 8)?.into_iter().enumerate() {
             b.ranged(&["Weapons", WEAPONS[i], who], at, Kind::I32, 0, (int(forged[i]) * 100).max(int(at)));

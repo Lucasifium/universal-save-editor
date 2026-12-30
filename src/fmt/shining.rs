@@ -2,7 +2,7 @@
 //! count, and every character's record, is at a fixed place.
 //! Offsets and names from the Shining Resonance Refrain save editor (GPL-3.0).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const LEN: usize = 395_264;
@@ -120,8 +120,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         b.ranged(&["Characters", name, "Experience"], at, Kind::U32, 0, 9_999_999);
-        b.ranged(&["Characters", name, "HP"], at + 4, Kind::U32, 1, 99_999);
-        b.ranged(&["Characters", name, "MP"], at + 8, Kind::U32, 0, 9999);
+        b.ranged(&["Characters", name, "HP"], at + 4, Kind::U32, 1, OPEN);
+        b.ranged(&["Characters", name, "MP"], at + 8, Kind::U32, 0, OPEN);
         // Yuma has no bond with himself.
         if i > 0 {
             b.ranged(&["Characters", name, "Affection"], at + 0x3C, Kind::U32, 0, 500);

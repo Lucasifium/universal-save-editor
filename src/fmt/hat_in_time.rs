@@ -2,7 +2,7 @@
 //! as text. Only whole numbers are changed, so nothing in the file moves. The Switch file holds
 //! the save among the game's other files.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::spaced;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -10,8 +10,8 @@ use std::collections::HashMap;
 pub const KIND: &str = "A Hat in Time save";
 const START: usize = 8;
 const FIRST: &[u8] = b"\x0D\0\0\0LastPlayTime\0\x0C\0\0\0IntProperty\0";
-const MOST_PONS: i64 = 999_999;
-const MOST_THINGS: i64 = 999;
+const MOST_PONS: i64 = OPEN;
+const MOST_THINGS: i64 = OPEN;
 /// The badge seller has two more pins to sell on top of the first.
 const MOST_PINS: i64 = 2;
 const TOKEN: &str = "Hat_Collectible_RouletteToken";

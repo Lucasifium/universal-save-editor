@@ -21,7 +21,7 @@ use super::zlib::zlib;
 pub const KIND: &str = "F1 Manager save";
 const MARKER: &[u8] = b"\x00\x05\x00\x00\x00None\x00\x05\x00\x00\x00None\x00";
 const MAX_UNPACKED: usize = 512 << 20;
-const MAX_BALANCE: i128 = 2_000_000_000;
+const MAX_BALANCE: i128 = i32::MAX as i128;
 
 struct Parts {
     /// Everything before the compressed-size field.

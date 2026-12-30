@@ -16,7 +16,7 @@
 //!         u32 33, u32 money, u32 0, u32 40
 //! ```
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::wasteland3_add::spaced;
 use crate::tree::TreeDoc;
 
@@ -185,9 +185,9 @@ fn belongings(b: &mut Builder, bags: &[Bag]) {
                 let name = if *n > 1 { format!("{name} ({n})") } else { name };
                 // What wears out comes one at a time; the rest is counted.
                 if i.condition >= 0.0 && (i.count == 1 || i.name.contains("Melee_")) {
-                    b.ranged(&[title, &name, "Condition"], i.at + 4, Kind::F32, 0, 9_999);
+                    b.ranged(&[title, &name, "Condition"], i.at + 4, Kind::F32, 0, OPEN);
                 } else if i.ammo >= 0 {
-                    b.ranged(&[title, &name, "Rounds loaded"], i.at, Kind::I32, 0, 999);
+                    b.ranged(&[title, &name, "Rounds loaded"], i.at, Kind::I32, 0, OPEN);
                 } else if i.count >= 0 {
                     // One of a thing that wears out would be listed with its condition instead.
                     let least = if i.condition >= 0.0 { 2 } else { 0 };
@@ -196,7 +196,7 @@ fn belongings(b: &mut Builder, bags: &[Bag]) {
             }
         }
         for &(kind, at) in &bag.ammo {
-            b.ranged(&[ammo, &ammo_name(kind)], at, Kind::U32, 0, 9_999);
+            b.ranged(&[ammo, &ammo_name(kind)], at, Kind::U32, 0, OPEN);
         }
     }
 }
@@ -208,7 +208,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let bags = bags(d);
     if let Some(b0) = bags.first() {
-        b.ranged(&["Player", "Money"], b0.money, Kind::U32, 0, 99_999_999);
+        b.ranged(&["Player", "Money"], b0.money, Kind::U32, 0, OPEN);
     }
     let mut any = false;
     for (key, label) in TREES {
@@ -239,7 +239,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.mirror(&["Skill trees", label], at);
         }
         if let Some(at) = experience {
-            b.ranged(&["Experience", label], at, Kind::U32, 0, 999_999_999);
+            b.ranged(&["Experience", label], at, Kind::U32, 0, OPEN);
         }
         any = true;
     }

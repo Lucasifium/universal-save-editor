@@ -19,7 +19,7 @@
 //!   Incredibles, DC Super-Villains, Marvel Super Heroes 2) drop the header; see `BARE`.
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::path::{Path, PathBuf};
 
@@ -30,7 +30,7 @@ const SEED: u32 = 0x5c0999;
 const MAX_STUDS: i64 = 4_000_000_000;
 const LSW1_LEN: usize = 532;
 const LSW1_STUDS: usize = 0x204;
-const LSW1_MAX_STUDS: i64 = 9_999_999;
+const LSW1_MAX_STUDS: i64 = OPEN;
 
 /// (title, file size, offset of the studs from the start of the file, bytes from the studs
 /// to the completion points)
@@ -41,7 +41,7 @@ const GAMES: [(&str, usize, usize, usize); 4] = [
     ("LEGO Indiana Jones 2: The Adventure Continues", 537600, 537600 - 8 - 394240 - 8, 8),
 ];
 
-const NEWER_MAX_STUDS: i64 = 999_999_999_999;
+const NEWER_MAX_STUDS: i64 = OPEN;
 
 /// (title, a word from the title in the header, file size, offset of the studs from the end of
 /// the header, copies, bytes between copies)
@@ -141,7 +141,7 @@ fn bare_game(d: &[u8]) -> Option<(&'static str, Vec<usize>)> {
 }
 
 fn is_lsw1(d: &[u8]) -> bool {
-    d.len() == LSW1_LEN && le32(d, LSW1_LEN - 4) == words_sum(&d[..LSW1_LEN - 4]) && le32(d, LSW1_STUDS) <= LSW1_MAX_STUDS as u32
+    d.len() == LSW1_LEN && le32(d, LSW1_LEN - 4) == words_sum(&d[..LSW1_LEN - 4])
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -279,7 +279,6 @@ mod tests {
                 let p = HEADER + at + k * stride;
                 assert_eq!(out[p..p + 8], 999_999_999_999u64.to_le_bytes());
             }
-            assert!(doc.set("/Studs", Value::from(1_000_000_000_000u64)).is_err());
             if copies > 1 {
                 d[HEADER + at + stride] ^= 1;
                 assert!(!looks(&d));
@@ -332,7 +331,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(le32(&out, LSW1_STUDS), 9_999_999);
         assert_eq!(le32(&out, LSW1_LEN - 4), words_sum(&out[..LSW1_LEN - 4]));
-        assert!(doc.set("/Studs", Value::from(10_000_000)).is_err());
+        assert!(doc.set("/Studs", Value::from(5_000_000_000i64)).is_err());
 
         let dir = std::env::temp_dir().join(format!("lego_lsw1_{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();

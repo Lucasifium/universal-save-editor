@@ -2,7 +2,7 @@
 //! open races and podracers as bits, Truguts, pit droids and the seven parts of the podracer.
 //! The layout is described by the OpenSWE1R tools; the code here is new.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Star Wars Episode I: Racer profile";
@@ -66,7 +66,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let mut b = Builder::new(d);
     b.info(&["Name"], name(d)?);
-    b.ranged(&["Truguts"], TRUGUTS, Kind::I32, 0, 999_999_999)?;
+    b.ranged(&["Truguts"], TRUGUTS, Kind::I32, 0, OPEN)?;
     b.ranged(&["Pit droids"], DROIDS, Kind::U8, 0, 4)?;
     for (i, (part, levels)) in PARTS.iter().enumerate() {
         b.named(&["Parts", part], LEVELS + i, Kind::U8, levels)?;

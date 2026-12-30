@@ -3,7 +3,7 @@
 //! own copies of the money and the debt, kept beside them. The world state also has a table of
 //! names and numbers that repeats how much money, skill points and painkillers Samson has.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, props, text, u32_at, Prop};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
@@ -124,13 +124,13 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
     }
     let count = |id: &str| items.iter().find(|(x, _)| x == id).map(|(_, at)| *at);
     if let Some(at) = count("Money") {
-        b.ranged(&["Samson", "Money"], at, Kind::I32, 0, 9_999_999);
+        b.ranged(&["Samson", "Money"], at, Kind::I32, 0, OPEN);
         if let Some(copy) = four(&menu, "Cash", "FloatProperty") {
             b.mirror_as(&["Samson", "Money"], copy, Kind::F32Int);
         }
     }
     if let Some(at) = count("SP") {
-        b.ranged(&["Samson", "Skill points"], at, Kind::I32, 0, 99);
+        b.ranged(&["Samson", "Skill points"], at, Kind::I32, 0, OPEN);
     }
     if let Some(at) = count("Painkillers") {
         b.ranged(&["Samson", "Painkillers"], at, Kind::I32, 0, 7);

@@ -321,7 +321,7 @@ impl Build<'_> {
         if let Some(&J::Num(s, e)) = xp.and_then(|x| x.get("tier")) {
             m.insert("Tier".into(), number(self.d, (s, e)).into());
         }
-        self.number(&mut m, ptr, "XP to spend", xp.and_then(|x| x.get("unspentXP")), home, (0, 1_000_000), total);
+        self.number(&mut m, ptr, "XP to spend", xp.and_then(|x| x.get("unspentXP")), home, (0, i32::MAX.into()), total);
         for (label, pool) in POOLS {
             let Some(p) = stats.get(pool) else { continue };
             self.number(&mut m, ptr, label, p.get("_current"), home, (-999, 999), None);
@@ -391,7 +391,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut view = Map::new();
 
     if let Some(money) = objects.iter().find_map(|o| component(o, "InXile.Inventory.PartyInventory")) {
-        b.number(&mut view, "", "Shins", money.at(&["money", "amount"]), 0, (0, 9_999_999), None);
+        b.number(&mut view, "", "Shins", money.at(&["money", "amount"]), 0, (0, i32::MAX.into()), None);
     }
     let (mut people, mut supplies, mut here) = (Map::new(), Map::new(), vec![]);
     for o in objects {
@@ -409,7 +409,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let item = item_name(asset);
             let label = if name == PLAYER { item } else { format!("{item} ({name})") };
             let key = unique_key(&supplies, &label);
-            b.number(&mut supplies, "/Supplies", &key, Some(count), 0, (1, 999), None);
+            b.number(&mut supplies, "/Supplies", &key, Some(count), 0, (1, i32::MAX.into()), None);
         }
     }
     if people.is_empty() {

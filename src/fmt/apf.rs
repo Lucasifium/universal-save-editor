@@ -10,7 +10,7 @@ use std::sync::Arc;
 pub const ATLANTIS: &str = "Atlantis Underwater Tycoon character";
 pub const BERKLEY: &str = "Berkley Bass Tournament Tycoon character";
 
-const MOST: i64 = 1_000;
+const MOST: i64 = i32::MAX as i64;
 const LEVELS: [(&str, &str); 5] = [
     ("CHARM_LEVEL", "Charm"),
     ("COMPASSION_LEVEL", "Compassion"),
@@ -96,7 +96,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!((doc.kind_name.as_str(), &doc.view["Skill points"], &doc.view["Charm"]), (ATLANTIS, &json!(8), &json!(2)));
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Skill points", json!(1001)).is_err());
+        assert!(doc.set("/Skill points", json!(5_000_000_000i64)).is_err());
         doc.set("/Skill points", json!(250)).unwrap();
         let new: Vec<u8> = SAVE.replace("] 8\r", "] 250\r").chars().map(|c| c as u8).collect();
         assert_eq!(doc.to_bytes().unwrap(), new);

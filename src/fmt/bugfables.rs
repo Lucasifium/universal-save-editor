@@ -5,7 +5,7 @@
 //! The line order, the field order and the names follow aldelaro5/Bug-Fables-Save-Editor (MIT; see
 //! THIRD_PARTY_NOTICES.md). Only the values that change are rewritten; every other character is kept.
 
-use super::fields::{Builder, Checksum, Choices};
+use super::fields::{Builder, Checksum, Choices, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 use std::sync::{Arc, OnceLock};
@@ -24,15 +24,15 @@ const LIBRARY: usize = 10;
 const GLOBALS: [(&str, &str, usize, i64); 13] = [
     ("Bug Fables", "Berries", 5, 999),
     ("Bug Fables", "Rank", 0, 27),
-    ("Bug Fables", "Experience", 1, 9999),
-    ("Bug Fables", "Experience needed", 2, 9999),
-    ("Bug Fables", "TP", 4, 999),
-    ("Bug Fables", "Max TP", 3, 999),
-    ("Bug Fables", "MP", 8, 999),
-    ("Bug Fables", "Max MP", 9, 999),
+    ("Bug Fables", "Experience", 1, OPEN),
+    ("Bug Fables", "Experience needed", 2, OPEN),
+    ("Bug Fables", "TP", 4, OPEN),
+    ("Bug Fables", "Max TP", 3, OPEN),
+    ("Bug Fables", "MP", 8, OPEN),
+    ("Bug Fables", "Max MP", 9, OPEN),
     ("Bug Fables", "Inventory slots", 10, 99),
     ("Bug Fables", "Storage slots", 11, 99),
-    ("Play time", "Hours", 12, 99_999),
+    ("Play time", "Hours", 12, OPEN),
     ("Play time", "Minutes", 13, 59),
     ("Play time", "Seconds", 14, 59),
 ];

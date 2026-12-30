@@ -12,8 +12,8 @@ use crate::widgets::ScrollLock;
 const SQUAD: &str = "/SquadData";
 const FOUND: &str = "/pilots";
 const DIFFICULTY: &str = "/GameData/difficulty";
-/// Far more than a run hands out; only keeps typing slips out.
-const MOST: i64 = 99;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST: i64 = i32::MAX as i64;
 /// Storage follows the three mechs, and the game itself was seen making three places in it.
 const STORAGE: std::ops::Range<usize> = 3..6;
 /// What a pilot needs to reach the next level; at the last one it stays there.

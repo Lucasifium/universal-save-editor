@@ -630,7 +630,7 @@ fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
         // Only a real limit: a storage type's range is noise ("-2147483648 to 2147483647").
         if let Some((lo, hi)) = real_cap(opts, ptr) {
             lines.push(trf("The save file accepts {0} to {1} (the game may expect less). Right-click for Max.", &[&display(&lo), &display(&hi)]));
-        } else if opts.tree.is_some_and(|t| t.no_known_limit(ptr)) {
+        } else if opts.tree.is_some_and(|t| t.no_known_limit(ptr) || t.range(ptr).is_some_and(|(_, hi)| hi == i32::MAX)) {
             lines.push(tr("The game's own limit isn't known. Very high numbers may cause trouble in the game.").into());
         }
     }

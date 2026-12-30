@@ -17,9 +17,9 @@ const FIELDS: [(&str, &str, i128, i128, bool); 5] = [
     // Cash keeps fractions once the company earns money; the others are whole numbers.
     ("Cash", "cash", -9_000_000_000_000_000, 9_000_000_000_000_000, false),
     ("Fans", "fans", 0, 9_000_000_000_000_000, true),
-    ("Research points", "researchPoints", 0, 999_999_999, true),
-    ("Staff limit", "maxStaff", 1, 99, true),
-    ("Company level", "currentLevel", 1, 99, true),
+    ("Research points", "researchPoints", 0, 9_000_000_000_000_000, true),
+    ("Staff limit", "maxStaff", 1, i32::MAX as i128, true),
+    ("Company level", "currentLevel", 1, i32::MAX as i128, true),
 ];
 
 #[derive(Clone, Copy, Debug, PartialEq)]

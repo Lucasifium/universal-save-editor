@@ -2,7 +2,7 @@
 //! header. Each part of the campaign is an object packed into the `PersistentModelData` bytes, as its
 //! class name and then a property list of its own. There is no checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, int, int_at, props4, structs4, text, text_of, u32_at, Prop, Props};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
@@ -15,7 +15,7 @@ const MODEL: &[u8] = b"/Script/MechWarrior.";
 const SKILLS: [(&str, &str); 6] =
     [("Ballistics", "Ballistics"), ("Energy", "Energy"), ("Missile", "Missiles"), ("Evasiveness", "Evasion"), ("Shielding", "Shielding"), ("HeatManagement", "Heat management")];
 /// Pilots stop gaining experience in a skill here.
-const MOST_XP: i64 = 20_000;
+const MOST_XP: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(START) && super::find_bytes(&d[..d.len().min(4096)], MODEL).is_some()
@@ -137,7 +137,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
     if let Some(inv) = model(d, &models, "InventoryModel") {
         if let Some(p) = inner(d, &inv, "AvailableCBills").and_then(|m| get(&m, "Value").filter(|p| p.ty == "Int64Property" && p.end - p.at == 8).cloned()) {
-            b.ranged(&["Company", "C-Bills"], p.at, Kind::U64, 0, 999_999_999);
+            b.ranged(&["Company", "C-Bills"], p.at, Kind::U64, 0, OPEN);
         }
         for (key, what, id) in [("WeaponInventory", "Weapons", "WeaponId"), ("EquipmentInventory", "Equipment", "EquipmentId")] {
             let mut seen = HashSet::new();
@@ -146,7 +146,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
                 let Some(id) = asset(d, &data, id) else { continue };
                 let fit = text_of(d, &data, "HealthState").is_none_or(|h| h.ends_with("::Healthy"));
                 let name = title(&id) + if fit { "" } else { " (damaged)" };
-                b.ranged(&[what, &unique(&mut seen, name)], at, Kind::I32, 1, 99);
+                b.ranged(&[what, &unique(&mut seen, name)], at, Kind::I32, 1, OPEN);
             }
         }
     }

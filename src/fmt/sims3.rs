@@ -25,7 +25,7 @@
 
 use super::bytes::u32_at;
 use super::dbpf::qfs;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::{insert_unique, TreeDoc};
 use serde_json::{Map, Value};
@@ -630,7 +630,7 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
     shown.sort_by(|a, b| b.0.partial_cmp(&a.0).unwrap_or(std::cmp::Ordering::Equal));
     let mut b = Builder::new(f);
     for (_, label, money, members) in &shown {
-        b.ranged(&["Households", label, "Funds"], money + 4, Kind::I32, 0, 99_999_999);
+        b.ranged(&["Households", label, "Funds"], money + 4, Kind::I32, 0, OPEN);
         let mut names = std::collections::HashSet::new();
         for (j, s) in members.iter().enumerate() {
             let s = &sims[s];
@@ -646,11 +646,11 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
                 let p: Vec<&str> = p.iter().map(String::as_str).collect();
                 b.ranged(&p, at + 4, kind, lo, hi);
             };
-            go(&mut b, &["Lifetime happiness"], s.happiness, Kind::F32Int, 0, 99_999_999);
-            go(&mut b, &["Lifetime reward points"], s.points, Kind::F32Int, 0, 99_999_999);
+            go(&mut b, &["Lifetime happiness"], s.happiness, Kind::F32Int, 0, OPEN);
+            go(&mut b, &["Lifetime reward points"], s.points, Kind::F32Int, 0, OPEN);
             if let Some((l, p)) = s.fame {
                 go(&mut b, &["Celebrity level"], l, Kind::U32, 0, 5);
-                go(&mut b, &["Celebrity points"], p, Kind::U32, 0, 99_999_999);
+                go(&mut b, &["Celebrity points"], p, Kind::U32, 0, OPEN);
             }
             if let Some(o) = s.occult {
                 b.info(&[&base[..], &["Supernatural"]].concat(), o);

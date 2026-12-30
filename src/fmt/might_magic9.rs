@@ -3,7 +3,7 @@
 
 use std::sync::OnceLock;
 
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Might and Magic IX save";
@@ -35,9 +35,9 @@ const SPELLS: [&str; 49] = [
 ];
 const QUALITY: [&str; 3] = ["Normal", "Good", "Excellent"];
 const LEVEL_MOST: i64 = 200;
-const STAT_MOST: i64 = 999;
+const STAT_MOST: i64 = OPEN;
 const SKILL_MOST: i64 = 60;
-const POINTS_MOST: i64 = 9_999;
+const POINTS_MOST: i64 = OPEN;
 /// What an item can carry before anything looks wrong in the file.
 const PACK_MOST: usize = 500;
 
@@ -174,15 +174,15 @@ fn item(b: &mut Builder, list: &str, row: &str, at: usize) {
     b.pick(&[list, row, "Quality"], at + 8, Kind::U32, &numbered(&QUALITY, 0));
     b.tick(&[list, row, "Identified"], at + 16, Kind::U8, 0);
     b.tick(&[list, row, "Broken"], at + 17, Kind::U8, 0);
-    b.ranged(&[list, row, "Charges"], at + 18, Kind::U32, 0, 999);
-    b.ranged(&[list, row, "Added value"], at + 22, Kind::U32, 0, 1_000_000);
+    b.ranged(&[list, row, "Charges"], at + 18, Kind::U32, 0, OPEN);
+    b.ranged(&[list, row, "Added value"], at + 22, Kind::U32, 0, OPEN);
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let Party { people, gold } = party(d).ok_or("This is not a Might and Magic IX save.")?;
     let u32_at = |at: usize| Walk { d, at }.u32().unwrap_or_default();
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Gold"], gold, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Party", "Gold"], gold, Kind::U32, 0, OPEN);
     let place: String = d[7..].iter().take(40).take_while(|c| c.is_ascii_graphic()).map(|c| *c as char).collect();
     b.info(&["Party", "Place"], place);
     let mastery = numbered(&MASTERY, -1);
@@ -190,7 +190,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let row = |c: &'static str| ["Characters", p.name.as_str(), c];
         b.info(&row("Class"), class(u32_at(p.rest)));
         b.ranged(&row("Level"), p.at + 65, Kind::U32, 1, LEVEL_MOST);
-        b.ranged(&row("Experience"), p.at + 69, Kind::U32, 0, 2_000_000_000);
+        b.ranged(&row("Experience"), p.at + 69, Kind::U32, 0, OPEN);
         b.ranged(&row("Hit points"), p.at + 77, Kind::I32, 0, POINTS_MOST);
         b.info(&row("Max hit points"), u32_at(p.rest + 40) as i32);
         b.ranged(&row("Spell points"), p.rest + 44, Kind::I32, 0, POINTS_MOST);

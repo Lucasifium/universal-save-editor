@@ -9,7 +9,7 @@
 //! place.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Salt and Sanctuary character";
@@ -81,13 +81,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = |n: usize| l.hardcore + 1 + 4 * n;
     b.field(&["Character", "Hardcore"], l.hardcore, Kind::B8);
     b.ranged(&["Character", "Level"], l.stats, Kind::I32, 1, 549);
-    b.ranged(&["Character", "Salt"], l.after_creeds + 4 * 33, Kind::I32, 0, 99_999_999);
-    b.ranged(&["Character", "Gold"], l.after_creeds + 4 * 34, Kind::I32, 0, 99_999_999);
-    b.ranged(&["Character", "Kills"], at(0), Kind::I32, 0, 99_999_999);
-    b.ranged(&["Character", "Deaths"], at(1), Kind::I32, 0, 99_999_999);
-    b.ranged(&["Character", "Sanctuary rests"], at(2), Kind::I32, 0, 99_999_999);
-    b.ranged(&["Character", "Corruption"], at(3), Kind::I32, 0, 99_999_999);
-    b.ranged(&["Character", "Playthrough"], at(5) + 8, Kind::I32, 0, 99);
+    b.ranged(&["Character", "Salt"], l.after_creeds + 4 * 33, Kind::I32, 0, OPEN);
+    b.ranged(&["Character", "Gold"], l.after_creeds + 4 * 34, Kind::I32, 0, OPEN);
+    b.ranged(&["Character", "Kills"], at(0), Kind::I32, 0, OPEN);
+    b.ranged(&["Character", "Deaths"], at(1), Kind::I32, 0, OPEN);
+    b.ranged(&["Character", "Sanctuary rests"], at(2), Kind::I32, 0, OPEN);
+    b.ranged(&["Character", "Corruption"], at(3), Kind::I32, 0, OPEN);
+    b.ranged(&["Character", "Playthrough"], at(5) + 8, Kind::I32, 0, OPEN);
     let mut creeds = vec![("None".to_string(), 0)];
     creeds.extend(CREEDS.iter().map(|&(n, i)| (n.to_string(), i)));
     b.pick(&["Character", "Creed"], at(5) + 16, Kind::U32, &creeds);

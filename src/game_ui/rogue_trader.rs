@@ -9,8 +9,8 @@ use eframe::egui::{self, Ui};
 use serde_json::Value;
 
 const UNITS: &str = "/party/m_EntityData";
-/// The most a stack is set to; the game itself names no limit.
-const STACK_MAX: i64 = 999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const STACK_MAX: i64 = i32::MAX as i64;
 
 const CHARACTERISTICS: [(&str, &str); 9] = [
     ("WarhammerWeaponSkill", tx("Weapon skill")),

@@ -2,7 +2,7 @@
 //! texts, then one container for every object, in the order of the classes. Named resources hold
 //! the coins, and there is one object for everything that can be unlocked.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::u32_at;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -19,7 +19,7 @@ const MARK: &[u8] = b"CTNR";
 /// The mark and three bytes of flags stand before what an object holds.
 const BODY: usize = 7;
 const MOST_TYPES: usize = 256;
-const MOST_COINS: i64 = 9_999;
+const MOST_COINS: i64 = OPEN;
 const LOCKED: usize = 0;
 const UNLOCKED: usize = 2;
 
@@ -235,7 +235,7 @@ mod tests {
         doc.set("/Shop/Coins", 9_999.into()).unwrap();
         doc.set("/Hats/Space Worm Grey/Unlocked", true.into()).unwrap();
         doc.set("/Maps/Rob In The Hood/Unlocked", true.into()).unwrap();
-        assert!(doc.set("/Shop/Coins", 10_000.into()).is_err());
+        assert!(doc.set("/Shop/Coins", 5_000_000_000i64.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let doc = parse(&out).unwrap();
@@ -244,10 +244,10 @@ mod tests {
     }
 
     #[test]
-    fn the_later_game_keeps_its_own_limit() {
+    fn the_coins_of_the_later_game_change() {
         let mut doc = parse(&save(true)).unwrap();
         assert_eq!(doc.kind_name, ULTIMATE);
         doc.set("/Shop/Coins", 11_000.into()).unwrap();
-        assert!(doc.set("/Shop/Coins", 11_001.into()).is_err());
+        assert!(doc.set("/Shop/Coins", 5_000_000_000i64.into()).is_err());
     }
 }

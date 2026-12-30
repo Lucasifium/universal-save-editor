@@ -3,7 +3,7 @@
 //! byte before it, in the dword at 0x22E94. Offsets follow the Universal Koei Tecmo Save Editor
 //! by Sanrenan (MIT).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Samurai Warriors 2 save";
@@ -35,7 +35,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Samurai Warriors 2 save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Army", "Money"], 0x2150, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Army", "Money"], 0x2150, Kind::U32, 0, OPEN);
     for (i, name) in NAMES.iter().enumerate() {
         // The ownership bitset at 0x214C says which officers are unlocked.
         if d[0x214C + i / 8] & (1 << (i % 8)) == 0 {
@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let at = 0xC + i * 0xEC;
         for (k, stat) in ["Life", "Musou", "Attack", "Defense", "Riding", "Speed", "Dexterity", "Luck"].iter().enumerate() {
-            b.ranged(&["Officers", name, stat], at + 4 * k, Kind::U32, 0, 999);
+            b.ranged(&["Officers", name, stat], at + 4 * k, Kind::U32, 0, OPEN);
         }
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Only unlocked officers are listed; the stat limits are estimates, not the game's own.")))

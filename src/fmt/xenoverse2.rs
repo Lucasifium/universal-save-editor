@@ -13,7 +13,7 @@
 //! the clear. Everything in it sits 8 bytes earlier than on PC, so 8 zero bytes are put near the
 //! start while it is open. Its sums and MD5 are redone when the tools encrypt it again.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use md5::{Digest, Md5};
@@ -255,8 +255,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         None => open(d).ok_or("not a Dragon Ball Xenoverse 2 save")?.data,
     };
     let mut b = Builder::new(&data);
-    b.ranged(&["Account", "Zeni"], 44, Kind::U32, 0, 999_999_999);
-    b.ranged(&["Account", "TP medals"], 48, Kind::U32, 0, 999_999_999);
+    b.ranged(&["Account", "Zeni"], 44, Kind::U32, 0, OPEN);
+    b.ranged(&["Account", "TP medals"], 48, Kind::U32, 0, OPEN);
     for i in 0..8 {
         let at = CAC + i * CAC_SIZE;
         let Some(raw) = data.get(at + NAME..at + NAME + 64) else { break };
@@ -267,7 +267,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let slot = format!("Slot {} - {}", i + 1, String::from_utf8_lossy(&raw[..end]));
         b.ranged(&["Characters", &slot, "Level"], at + LEVEL, Kind::I32, 1, 99);
         b.ranged(&["Characters", &slot, "Experience"], at + LEVEL + 4, Kind::I32, 0, 171_324_100);
-        b.ranged(&["Characters", &slot, "Attribute points"], at + LEVEL + 8, Kind::I32, 0, 9_999);
+        b.ranged(&["Characters", &slot, "Attribute points"], at + LEVEL + 8, Kind::I32, 0, OPEN);
         for (k, s) in ["Health", "Ki", "Basic attack", "Strike supers", "Ki blast supers", "Stamina"].iter().enumerate() {
             b.ranged(&["Characters", &slot, s], at + LEVEL + 12 + 4 * k, Kind::I32, 0, 125);
         }

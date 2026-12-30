@@ -1,7 +1,7 @@
 //! Master of Magic saves (`SAVE1.GAM` to `SAVE9.GAM`): the game's tables as they stand in memory,
 //! always 123,300 bytes. Records and names as described by the ReMoM project.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Master of Magic save";
@@ -15,7 +15,7 @@ const SPELLS_AT: usize = WIZARD + 0x264;
 const CITIES: usize = 0x8AAC;
 const CITY: usize = 114;
 
-const MONEY_MOST: i64 = 30_000;
+const MONEY_MOST: i64 = OPEN;
 const DIFFICULTIES: [&str; 5] = ["Intro", "Easy", "Normal", "Hard", "Impossible"];
 const TAXES: [&str; 7] = ["0", "0.5", "1", "1.5", "2", "2.5", "3"];
 const BOOKS: [&str; 5] = ["Nature", "Sorcery", "Chaos", "Life", "Death"];
@@ -151,7 +151,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Cities/York/Race").unwrap(), "High Men");
         assert_eq!(doc.view.pointer("/Cities").unwrap().as_object().unwrap().len(), 1);
         assert_eq!(doc.view.pointer("/Spells/Nature/Earth to Mud/State").unwrap(), "Known");
-        assert!(doc.set("/Wizard/Gold", 30_001.into()).is_err());
+        assert!(doc.set("/Wizard/Gold", 5_000_000_000i64.into()).is_err());
         doc.set("/Wizard/Gold", 30_000.into()).unwrap();
         assert!(doc.set("/Spells/Arcane/Summon Hero/State", "Offered for research".into()).is_err());
         doc.set("/Spells/Arcane/Summon Hero/State", "Known".into()).unwrap();

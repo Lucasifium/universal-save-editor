@@ -5,7 +5,7 @@
 
 use super::bytes::{size_be_at, u32_at};
 use super::carried::{AWAY, CARRIED};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const MOST: usize = 4 << 20;
@@ -56,7 +56,7 @@ fn ihnm(o: &[u8], b: &mut Builder) -> Option<()> {
     let flags = start + 24;
     b.info(&["Chapter"], u32_at(o, start + 4)?);
     for (i, name) in PEOPLE.iter().enumerate() {
-        b.ranged(&["Barometer", name], flags + 4 + 2 * (i + 1), Kind::I16, 0, 999);
+        b.ranged(&["Barometer", name], flags + 4 + 2 * (i + 1), Kind::I16, 0, OPEN);
     }
     b.tick(&["Story", "Gorrister won"], flags, Kind::U32, 0);
     b.tick(&["Story", "Gorrister failed but lives"], flags, Kind::U32, 1);

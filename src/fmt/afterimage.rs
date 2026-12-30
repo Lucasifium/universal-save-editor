@@ -11,17 +11,17 @@ use super::bytes::size_at;
 
 pub const KIND: &str = "Afterimage save";
 
-/// The most of one item this can write.
-const STACK: i64 = 99;
+/// The highest whole number a 32-bit float holds exactly.
+const WHOLE: i64 = 1 << 24;
 const LUA_TABLE: [u8; 3] = [0xE1, 0x01, 0x8B];
 
 const STATS: [(&str, &str, i64); 7] = [
-    ("prop_item_coin", "Coins", 9_999_999),
-    ("prop_status_hp_max", "Maximum health", 9_999),
-    ("prop_status_mp_max", "Maximum mana", 9_999),
-    ("prop_status_atk", "Attack", 9_999),
-    ("prop_status_magatk", "Magic attack", 9_999),
-    ("prop_status_def", "Defence", 9_999),
+    ("prop_item_coin", "Coins", WHOLE),
+    ("prop_status_hp_max", "Maximum health", WHOLE),
+    ("prop_status_mp_max", "Maximum mana", WHOLE),
+    ("prop_status_atk", "Attack", WHOLE),
+    ("prop_status_magatk", "Magic attack", WHOLE),
+    ("prop_status_def", "Defence", WHOLE),
     ("prop_status_level", "Level", 0),
 ];
 const BAG: [(&str, &str); 4] = [("Potion_", "Potions"), ("Cook_", "Ingredients"), ("Food_", "Food"), ("Trade_", "Trade goods")];
@@ -179,7 +179,9 @@ impl Backend for Afterimage {
         let whole = matches!(self.leaves[leaf], Leaf::Stack(..));
         let most = match self.leaves[leaf] {
             Leaf::Number(_, most) => most,
-            Leaf::Stack(..) => STACK,
+            // One byte or two behind the type.
+            Leaf::Stack(_, ref at) if at.len() == 2 => 255,
+            Leaf::Stack(..) => 65_535,
         };
         match v.as_f64() {
             Some(n) if (0.0..=most as f64).contains(&n) && (!whole || v.is_u64()) => Ok(()),
@@ -314,7 +316,7 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             doc.set("/Coins", json!(9000)).unwrap();
             doc.set("/Trade goods/0/Count", json!(99)).unwrap();
-            assert!(doc.set("/Trade goods/0/Count", json!(100)).is_err());
+            assert!(doc.set("/Trade goods/0/Count", json!(100_000)).is_err());
             assert!(doc.set("/Coins", json!(-1)).is_err());
             let new = doc.to_bytes().unwrap();
             assert_eq!(new.windows(4).filter(|w| *w == 9000f32.to_le_bytes()).count(), 2);

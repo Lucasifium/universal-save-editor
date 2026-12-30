@@ -4,7 +4,7 @@
 use super::bytes::{size16_at, u32_at};
 use std::sync::OnceLock;
 
-use super::fields::{unique, Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, unique, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Albion save";
@@ -29,7 +29,7 @@ const STACK_MOST: i64 = 99;
 /// The most gold (in whole pieces) and rations a companion can carry.
 const GOLD_MOST: i64 = 3276;
 const RATIONS_MOST: i64 = 32_767;
-const XP_MOST: i64 = 9_999_999;
+const XP_MOST: i64 = OPEN;
 
 const ATTRIBUTES: [(&str, usize); 8] = [
     ("Strength", 0x2A), ("Intelligence", 0x32), ("Dexterity", 0x3A), ("Speed", 0x42), ("Stamina", 0x4A), ("Luck", 0x52), ("Magic resistance", 0x5A),

@@ -8,7 +8,7 @@
 //! with a value of an unknown type is left out, never guessed at.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sqlite::Temp;
 use crate::tree::TreeDoc;
 use rusqlite::{Connection, OpenFlags};
@@ -283,18 +283,18 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
         }
         if let Some(e) = entity {
             for (grp, title, rows) in [
-                ("health", "Health", &[("currenthealth", "Health", 0, 100_000), ("maxhealth", "Max health", 1, 100_000), ("basemaxhealth", "Base max health", 1, 100_000)][..]),
+                ("health", "Health", &[("currenthealth", "Health", 0, OPEN), ("maxhealth", "Max health", 1, OPEN), ("basemaxhealth", "Base max health", 1, OPEN)][..]),
                 (
                     "hunger",
                     "Hunger",
                     &[
-                        ("currentsaturation", "Saturation", 0, 100_000),
-                        ("maxsaturation", "Max saturation", 1, 100_000),
-                        ("fruitLevel", "Fruit", 0, 100_000),
-                        ("vegetableLevel", "Vegetables", 0, 100_000),
-                        ("grainLevel", "Grain", 0, 100_000),
-                        ("proteinLevel", "Protein", 0, 100_000),
-                        ("dairyLevel", "Dairy", 0, 100_000),
+                        ("currentsaturation", "Saturation", 0, OPEN),
+                        ("maxsaturation", "Max saturation", 1, OPEN),
+                        ("fruitLevel", "Fruit", 0, OPEN),
+                        ("vegetableLevel", "Vegetables", 0, OPEN),
+                        ("grainLevel", "Grain", 0, OPEN),
+                        ("proteinLevel", "Protein", 0, OPEN),
+                        ("dairyLevel", "Dairy", 0, OPEN),
                     ][..],
                 ),
             ] {
@@ -344,7 +344,7 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
                 let Some(place) = place else { continue };
                 let label = format!("{place}: {item}");
                 if i32_at(&buf, s.count_at)? >= 1 {
-                    b.ranged(&[&title, &label], s.count_at, Kind::I32, 1, 9999)?;
+                    b.ranged(&[&title, &label], s.count_at, Kind::I32, 1, OPEN)?;
                     any = true;
                 }
             }

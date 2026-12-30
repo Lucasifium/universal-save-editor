@@ -8,7 +8,7 @@
 //! 0), the loaded rounds, and its place in the attaché case; the last byte is 1 while it is in
 //! there. Item numbers after nipkownix/re4_tweaks (facts only).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Resident Evil 4 (GameCube and PlayStation 2) save";
@@ -106,7 +106,7 @@ fn carried(b: &mut Builder, d: &[u8], p: &Places, base: usize, named: impl Fn(&s
                 }
             }
             What::Ammo(most) => _ = b.ranged(&[list, &name, "Quantity"], at + 2, Kind::U16, 1, i64::from(*most.max(&count))),
-            What::Treasure => _ = b.ranged(&[list, &name, "Quantity"], at + 2, Kind::U16, 1, i64::from(count.max(99))),
+            What::Treasure => _ = b.ranged(&[list, &name, "Quantity"], at + 2, Kind::U16, 1, OPEN),
             What::One => b.info(&[list, &name, "Quantity"], count),
         }
     }

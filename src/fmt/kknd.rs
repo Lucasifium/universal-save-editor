@@ -3,11 +3,11 @@
 //! records of 32 bytes start with a 1, and the first six are empty otherwise.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "KKnD save";
-/// The most a public save holds.
+/// More than a game reaches. The game's own limit isn't known.
 const OIL_MOST: i64 = 0xFF_FFFF;
 const RECORDS: std::ops::Range<usize> = 0x20..0xE4;
 
@@ -25,8 +25,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a KKnD save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Oil credits", "Survivors"], 8, Kind::U32, 0, OIL_MOST);
-    b.ranged(&["Oil credits", "Evolved"], 12, Kind::U32, 0, OIL_MOST);
+    b.ranged(&["Oil credits", "Survivors"], 8, Kind::U32, 0, open_to(OIL_MOST));
+    b.ranged(&["Oil credits", "Evolved"], 12, Kind::U32, 0, open_to(OIL_MOST));
     Ok(b.finish(KIND, Checksum::None))
 }
 

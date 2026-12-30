@@ -19,7 +19,7 @@
 //! A Dead Rising 2 save made with Games for Windows - Live has the CRC-32 locked to the account, in
 //! a block of its own before and after the data, so it is only shown.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND_DR1: &str = "Dead Rising save";
@@ -71,7 +71,7 @@ pub fn parse_dr1(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Frank", "Level"], raw(0x1C), Kind::U32, 1, 50);
-    b.ranged(&["Frank", "PP"], raw(0x90), Kind::U32, 0, 999_999_999);
+    b.ranged(&["Frank", "PP"], raw(0x90), Kind::U32, 0, OPEN);
     b.ranged(&["Frank", "Max health"], raw(0x20), Kind::U32, 1000, 12_000);
     b.ranged(&["Frank", "Skills"], raw(0x24), Kind::U32, 0, DR1_ALL_SKILLS);
     let area: String = (0xC..0x10).map(|i| d[raw(i)]).take_while(|&c| c.is_ascii_alphanumeric()).map(char::from).collect();
@@ -192,8 +192,8 @@ fn fix_otr(out: &mut Vec<u8>) {
 /// The eight values from level to throwing, with the highest level the game reaches.
 pub const DR2_STAT_NAMES: [(&str, i64, i64); 8] = [
     ("Level", 1, 50),
-    ("PP", 0, 999_999_999),
-    ("Money", 0, 1_000_000_000),
+    ("PP", 0, OPEN),
+    ("Money", 0, OPEN),
     ("Attack", 0, 7),
     ("Speed", 0, 3),
     ("Health", 1, 12),

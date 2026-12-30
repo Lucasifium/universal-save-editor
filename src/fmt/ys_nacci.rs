@@ -4,7 +4,7 @@
 
 use super::bytes::{le32, put32};
 use super::crc32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ysf::{nacci, text};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -86,12 +86,12 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let mut b = Builder::new(&p);
         b.info(&["Adol", "Level"], le32(&p, 0x34));
         // The load menu shows whole numbers; the game itself plays on with decimals.
-        b.ranged(&["Adol", "HP"], 0x38, Kind::U32, 1, 999);
+        b.ranged(&["Adol", "HP"], 0x38, Kind::U32, 1, OPEN);
         b.mirror_as(&["Adol", "HP"], 0x250, Kind::F32Int);
-        b.ranged(&["Adol", "Max HP"], 0x3C, Kind::U32, 1, 999);
+        b.ranged(&["Adol", "Max HP"], 0x3C, Kind::U32, 1, OPEN);
         b.mirror_as(&["Adol", "Max HP"], 0x254, Kind::F32Int);
         b.info(&["Adol", "Experience"], le32(&p, 0x40));
-        b.ranged(&["Adol", "Gold"], 0x44, Kind::U32, 0, 999_999);
+        b.ranged(&["Adol", "Gold"], 0x44, Kind::U32, 0, OPEN);
         b.mirror(&["Adol", "Gold"], 0x278);
         b.info(&["Save", "Date"], text(&p, 0x60, 11));
         b.info(&["Save", "Time"], text(&p, 0x6B, 9));
@@ -105,7 +105,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let p = ORIGIN.unpack(d)?;
     let mut b = Builder::new(&p);
-    b.ranged(&["Save", "SP"], 0x4C, Kind::U32, 0, 999_999);
+    b.ranged(&["Save", "SP"], 0x4C, Kind::U32, 0, OPEN);
     b.mirror(&["Save", "SP"], 0x48C);
     let s = le32(&p, 0x64) / 60;
     b.info(&["Save", "Time played"], format!("{}:{:02}:{:02}", s / 3600, s / 60 % 60, s % 60));
@@ -142,7 +142,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), p);
         doc.set("/Adol/HP", 554.into()).unwrap();
         doc.set("/Adol/Gold", 100_000.into()).unwrap();
-        assert!(doc.set("/Adol/Gold", 1_000_000.into()).is_err());
+        assert!(doc.set("/Adol/Gold", 5_000_000_000i64.into()).is_err());
         let q = VI.unpack(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!((le32(&q, 0x44), le32(&q, 0x278), le32(&q, 0x38)), (100_000, 100_000, 554));
         assert_eq!(f32::from_bits(le32(&q, 0x250)), 554.0);

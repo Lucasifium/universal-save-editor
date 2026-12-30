@@ -5,7 +5,7 @@
 //! The places come from the published cheat list (almarsguides.com) and were worked out from
 //! public saves.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ps1::{is_save, opts, title};
 use crate::tree::TreeDoc;
 
@@ -33,7 +33,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
-    b.ranged(&["General", "Credits"], CREDITS, Kind::U32, 0, 999_999_999);
+    b.ranged(&["General", "Credits"], CREDITS, Kind::U32, 0, OPEN);
     let medals = opts(&[("-", 0), (crate::i18n::tx("Below bronze"), 1), ("Bronze", 2), ("Silver", 3), ("Gold", 4)]);
     for test in 0..10 {
         for (i, class) in CLASSES.iter().enumerate() {

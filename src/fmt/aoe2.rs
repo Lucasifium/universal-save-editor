@@ -3,7 +3,7 @@
 //! stone and gold. The layout comes from aoc-mgz (MIT, by happyleavesaoc).
 
 use super::bytes::u32_at;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use super::zlib::{deflate, inflate_up_to};
 use crate::tree::TreeDoc;
 
@@ -13,7 +13,7 @@ pub const KIND_DE: &str = "Age of Empires II: Definitive Edition save";
 /// The Age of Kings, then The Conquerors and everything after it.
 const VERSIONS: [&[u8]; 2] = [b"VER 9.3\0", b"VER 9.4\0"];
 const MOST_UNPACKED: usize = 400 << 20;
-const MOST: i64 = 999_999;
+const MOST: i64 = OPEN;
 /// How many numbers a player has: 189 in The Age of Kings, 198 in The Conquerors, more later.
 const NUMBERS: std::ops::RangeInclusive<u32> = 189..=2000;
 const CLASSIC: u32 = 198;

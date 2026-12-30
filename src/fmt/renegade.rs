@@ -8,7 +8,7 @@
 use std::ops::Range;
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -132,11 +132,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for weapon in all(d, me, WEAPON) {
         let (Some(loaded), Some(spare)) = (four(d, &weapon, LOADED), four(d, &weapon, SPARE)) else { continue };
         // The pistol's -1 stands for ammo that never runs out.
-        let (Some(rounds), Some(0..=9999)) = (u32_at(d, loaded), u32_at(d, spare)) else { continue };
+        let (Some(rounds), Some(0..=0x7FFF_FFFF)) = (u32_at(d, loaded), u32_at(d, spare)) else { continue };
         n += 1;
         let row = format!("{} {n}", crate::i18n::tr("Weapon"));
         b.info(&["Weapons", &row, "Loaded"], rounds);
-        b.ranged(&["Weapons", &row, tx("Spare ammo")], spare, Kind::I32, 0, 999);
+        b.ranged(&["Weapons", &row, tx("Spare ammo")], spare, Kind::I32, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None))
 }

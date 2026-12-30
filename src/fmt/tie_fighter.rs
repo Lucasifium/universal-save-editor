@@ -1,7 +1,7 @@
 //! Star Wars: TIE Fighter pilots (`.TFR`): the pilot's record, 1,928 bytes, then the copy from
 //! before the last mission. Places as described by the TIE Fighter Pilot Editor project.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "TIE Fighter pilot";
@@ -41,7 +41,7 @@ const TARGETS: [(usize, &str); 46] = [
 const RECORD: [(&str, usize); 7] =
     [("Kills", 1626), ("Captures", 1628), ("Lasers fired", 1908), ("Lasers hit", 1912), ("Warheads fired", 1920), ("Warheads hit", 1922), ("Craft lost", 1926)];
 
-const SCORE_MOST: i64 = 99_999_999;
+const SCORE_MOST: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE

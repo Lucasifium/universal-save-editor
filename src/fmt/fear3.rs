@@ -1,8 +1,7 @@
 //! F.E.A.R. 3 (`User.profile`): 66,480 bytes with no checksum. The rank reached and the points
 //! towards it stand after the name of the character class, `Assault`.
 
-use super::bytes::le32_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "F.E.A.R. 3 profile";
@@ -11,10 +10,10 @@ const CLASS: usize = 0x38;
 const RANK: usize = 0x48;
 const POINTS: usize = 0x4C;
 const RANKS: i64 = 20;
-const MOST_POINTS: i64 = 9_999_999;
+const MOST_POINTS: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && d[CLASS..].starts_with(b"Assault\0") && i64::from(d[RANK]) <= RANKS && i64::from(le32_or_0(d, POINTS)) <= MOST_POINTS
+    d.len() == SIZE && d[CLASS..].starts_with(b"Assault\0") && i64::from(d[RANK]) <= RANKS
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

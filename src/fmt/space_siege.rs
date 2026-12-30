@@ -1,7 +1,7 @@
 //! Space Siege saves (`.ss1save`, `.ss1asave`, `.ss1arsave`): a tank archive whose `hero.ss1save`
 //! lists what Seth carries as names with a count behind each.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::tank::Tank;
 use super::uprops::u32_at;
 use crate::i18n::tx;
@@ -11,19 +11,19 @@ pub const KIND: &str = "Space Siege save";
 const MAGIC: &[u8; 8] = b"SSg1Tank";
 const HERO: &str = "hero.ss1save";
 
-/// What the game calls each supply, and the most of it in a public save.
-const SUPPLIES: [(&str, &str, i64); 11] = [
-    ("parts", tx("Upgrade parts"), 99_999),
-    ("health_pack", tx("Health packs"), 4),
-    ("eng_grenade_physical", tx("Grenades"), 51),
-    ("eng_grenade_plasma", tx("Plasma grenades"), 21),
-    ("eng_mine_fire", tx("Fire mines"), 35),
-    ("eng_mine_gravity_well", tx("Gravity mines"), 20),
-    ("eng_stun_gadget", tx("Stun gadgets"), 31),
-    ("robotics_drone_kamikazee", tx("Kamikaze drones"), 25),
-    ("robotics_drone_melee", tx("Melee drones"), 25),
-    ("robotics_drone_ranged", tx("Ranged drones"), 25),
-    ("robotics_sentry_physical", tx("Sentries"), 25),
+/// What the game calls each supply.
+const SUPPLIES: [(&str, &str); 11] = [
+    ("parts", tx("Upgrade parts")),
+    ("health_pack", tx("Health packs")),
+    ("eng_grenade_physical", tx("Grenades")),
+    ("eng_grenade_plasma", tx("Plasma grenades")),
+    ("eng_mine_fire", tx("Fire mines")),
+    ("eng_mine_gravity_well", tx("Gravity mines")),
+    ("eng_stun_gadget", tx("Stun gadgets")),
+    ("robotics_drone_kamikazee", tx("Kamikaze drones")),
+    ("robotics_drone_melee", tx("Melee drones")),
+    ("robotics_drone_ranged", tx("Ranged drones")),
+    ("robotics_sentry_physical", tx("Sentries")),
 ];
 
 pub fn looks(d: &[u8]) -> bool {
@@ -62,9 +62,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let found = supplies(&hero).ok_or("The supplies in this Space Siege save can't be read.")?;
     let mut b = Builder::new(&hero);
     b.inside(d, pack);
-    for (name, label, most) in SUPPLIES {
+    for (name, label) in SUPPLIES {
         if let Some(&(_, at)) = found.iter().find(|x| x.0 == name) {
-            b.ranged(&["Supplies", label], at, Kind::U32, 0, most);
+            b.ranged(&["Supplies", label], at, Kind::U32, 0, OPEN);
         }
     }
     Ok(b.finish(KIND, Checksum::None))

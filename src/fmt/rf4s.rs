@@ -6,7 +6,7 @@
 //! and tourists. Ranges are the game's own clamps where that editor found them.
 
 use super::crc32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Rune Factory 4 Special save";
@@ -30,7 +30,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Rune Factory 4 Special save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Player", "Money"], 0x4C, Kind::I32, 0, 2_000_000_000);
+    b.ranged(&["Player", "Money"], 0x4C, Kind::I32, 0, OPEN);
     let max_hp = i32::from_le_bytes(d[0x54..0x58].try_into().unwrap()).max(1) as i64;
     b.ranged(&["Player", "Max HP"], 0x54, Kind::I32, 1, i32::MAX as i64);
     b.ranged(&["Player", "HP"], 0x58, Kind::I32, 0, max_hp);
@@ -40,8 +40,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (k, at) in [("Strength", 0x60), ("Intelligence", 0x64), ("Vitality", 0x68)] {
         b.bits(&["Player", k], at, Kind::U32, 0, 24, 0, 1, 16_777_215);
     }
-    b.ranged(&["Player", "Order points"], 0x20710, Kind::I32, 0, 99_999);
-    b.ranged(&["Player", "Tourists"], 0x20714, Kind::I32, 0, 99_999_999);
+    b.ranged(&["Player", "Order points"], 0x20710, Kind::I32, 0, OPEN);
+    b.ranged(&["Player", "Tourists"], 0x20714, Kind::I32, 0, OPEN);
     b.ranged(&["Materials", "Lumber"], 0x3C, Kind::I32, 0, MATERIAL_CAP);
     b.ranged(&["Materials", "Material stone"], 0x40, Kind::I32, 0, MATERIAL_CAP);
     b.ranged(&["Materials", "Fertilizer"], 0x44, Kind::I32, 0, MATERIAL_CAP);

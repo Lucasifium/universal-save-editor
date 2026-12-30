@@ -7,7 +7,7 @@
 //! (big-endian) and room for the photos behind it.
 
 use super::bytes::{be32, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -22,14 +22,14 @@ const LAST_PHOTO: usize = 0x3e70;
 const PS2_LEN: usize = 0x64000;
 /// How many of each thing Jade holds, a u32 each. The order is that of the PlayStation 3 edition.
 const ITEMS: [(&str, usize, i64); 8] = [
-    ("K-bups", 0xa88, 99),
-    ("Starkos", 0xaa4, 99),
-    ("PA-1", 0xa9c, 99),
+    ("K-bups", 0xa88, OPEN),
+    ("Starkos", 0xaa4, OPEN),
+    ("PA-1", 0xa9c, OPEN),
     ("Pearls", 0xae0, 88),
-    ("Hovercraft: Meca-Impulser", 0xbf4, 99),
-    ("Hovercraft: P-O-D", 0xbf8, 99),
-    ("Hovercraft: Set of pods", 0xbfc, 99),
-    ("Hovercraft: Boost", 0xc50, 99),
+    ("Hovercraft: Meca-Impulser", 0xbf4, OPEN),
+    ("Hovercraft: P-O-D", 0xbf8, OPEN),
+    ("Hovercraft: Set of pods", 0xbfc, OPEN),
+    ("Hovercraft: Boost", 0xc50, OPEN),
 ];
 /// Numbers that are the same in every save.
 const FIXED: [(usize, u32); 6] = [(4, 12), (8, 8), (0x31c, 12), (0x350, 12), (0x390, 12), (0x3e4, 12)];
@@ -54,7 +54,7 @@ fn parse_gamecube(d: &[u8], slots: &[(usize, usize)]) -> Result<TreeDoc, String>
     b.info(&["Info", "Slots in use"], slots.len());
     for (i, at) in slots {
         let slot = format!("Slot {i}");
-        b.ranged(&[&slot, tx("Units")], at + UNITS, Kind::I32, 0, 999_999);
+        b.ranged(&[&slot, tx("Units")], at + UNITS, Kind::I32, 0, OPEN);
         for (name, off, most) in ITEMS {
             b.ranged(&[&slot, "Items", name], at + off, Kind::U32, 0, most);
         }
@@ -80,7 +80,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return parse_gamecube(d, &slots);
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Player", tx("Units")], UNITS, Kind::I32, 0, 999_999);
+    b.ranged(&["Player", tx("Units")], UNITS, Kind::I32, 0, OPEN);
     for (name, at, most) in ITEMS {
         b.ranged(&["Items", name], at, Kind::U32, 0, most);
     }

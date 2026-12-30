@@ -3,7 +3,7 @@
 //! it was at the last obelisk and as it is now.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use memchr::memmem;
 use std::io::Read;
@@ -104,10 +104,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     put_in(["Trooper", "Bits"], "bits", 0, 999_999_999);
     for (label, name) in ATTRIBUTES {
-        put_in(["Attributes", label], name, 1, 99);
+        put_in(["Attributes", label], name, 1, OPEN);
     }
     for (label, name) in THINGS {
-        put_in(["Items", label], name, 0, 99);
+        put_in(["Items", label], name, 0, OPEN);
     }
     if !any {
         return Err(bad.into());

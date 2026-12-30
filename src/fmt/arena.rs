@@ -3,7 +3,7 @@
 //! described by the OpenTESArena and tes-arena-rs projects.
 
 use super::oblivion::ATTRIBUTES;
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Elder Scrolls: Arena save";
@@ -55,10 +55,10 @@ const POTIONS: [&str; 15] = [
     "Cure Poison", "Invisibility", "Purification",
 ];
 
-const GOLD_MOST: i64 = 9_999_999;
-const EXPERIENCE_MOST: i64 = 99_999_999;
+const GOLD_MOST: i64 = OPEN;
+const EXPERIENCE_MOST: i64 = OPEN;
 const POINTS_MOST: i64 = 32_767;
-const POTIONS_MOST: i64 = 99;
+const POTIONS_MOST: i64 = OPEN;
 
 fn short(d: &[u8], at: usize) -> i64 {
     u16::from_le_bytes([d[at], d[at + 1]]).into()

@@ -11,8 +11,8 @@ use serde_json::{json, Value};
 const BAG: &str = "/items";
 /// The most items the bag holds.
 const MOST_ITEMS: usize = 300;
-/// Only keeps typing slips out; the game's own limit isn't known.
-const MOST_POWER: i64 = 999;
+/// The game's own limit isn't known. Far above this the save no longer keeps a tenth of a level.
+const MOST_POWER: i64 = 1_000_000;
 /// The level whose experience still fits the number the save keeps.
 const MOST_LEVEL: i64 = 2_675;
 const TIERS: [&str; 4] = ["0", "1", "2", "3"];

@@ -17,7 +17,7 @@
 
 use super::bytes::{i32_at, u16_at};
 use super::dbpf::{self, flat_entries};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -122,7 +122,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let lot = i32_at(f.body, 12).unwrap_or(0);
         if let Some(at) = funds_at(f.body) {
-            b.ranged(&["Families", &name, "Funds"], f.at + at, Kind::I32, 0, 99_999_999);
+            b.ranged(&["Families", &name, "Funds"], f.at + at, Kind::I32, 0, OPEN);
             if let Some(copy) = business_money_at(f.body, at) {
                 b.mirror(&["Families", &name, "Funds"], f.at + copy);
             }

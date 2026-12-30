@@ -4,7 +4,7 @@
 //! and client chunks.
 
 use super::bytes::{le32_or_0, put32};
-use super::fields::{Builder, Checksum};
+use super::fields::{Builder, Checksum, OPEN};
 use super::raven::check;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -26,15 +26,15 @@ enum Copy {
 const CARRIED: [(&str, &str, &str, i64, Copy); 16] = [
     ("health", "Player", "Health", 100, Copy::Client(764)),
     ("armor", "Player", "Armor", 100, Copy::At(316)),
-    ("a9mm", "Ammunition", tx("9 mm rounds"), 999, Copy::At(268)),
-    ("a44", "Ammunition", tx(".44 rounds"), 999, Copy::At(264)),
-    ("a556", "Ammunition", tx("5.56 mm rounds"), 999, Copy::At(276)),
-    ("shells", "Ammunition", "Shotgun shells", 999, Copy::At(272)),
-    ("rockets", "Ammunition", "Rockets", 999, Copy::At(280)),
-    ("slug", "Ammunition", tx("Slugger rounds"), 999, Copy::At(292)),
-    ("battery", "Ammunition", "Batteries", 999, Copy::At(284)),
-    ("fuel", "Ammunition", "Fuel", 999, Copy::At(288)),
-    ("aknife", "Ammunition", "Throwing knives", 99, Copy::At(260)),
+    ("a9mm", "Ammunition", tx("9 mm rounds"), OPEN, Copy::At(268)),
+    ("a44", "Ammunition", tx(".44 rounds"), OPEN, Copy::At(264)),
+    ("a556", "Ammunition", tx("5.56 mm rounds"), OPEN, Copy::At(276)),
+    ("shells", "Ammunition", "Shotgun shells", OPEN, Copy::At(272)),
+    ("rockets", "Ammunition", "Rockets", OPEN, Copy::At(280)),
+    ("slug", "Ammunition", tx("Slugger rounds"), OPEN, Copy::At(292)),
+    ("battery", "Ammunition", "Batteries", OPEN, Copy::At(284)),
+    ("fuel", "Ammunition", "Fuel", OPEN, Copy::At(288)),
+    ("aknife", "Ammunition", "Throwing knives", OPEN, Copy::At(260)),
     ("medkit", "Items", "Medkits", 2, Copy::Item(5)),
     ("grenade", "Items", "Grenades", 6, Copy::Item(6)),
     ("fpak", "Items", tx("Flash packs"), 5, Copy::Item(1)),

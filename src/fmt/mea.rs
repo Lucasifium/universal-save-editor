@@ -486,12 +486,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let p = path("Level");
         int_field(&mut b, &p.iter().map(String::as_str).collect::<Vec<_>>(), m.snap_level, 1, 1, 200);
         let p = path("Skill points");
-        int_field(&mut b, &p.iter().map(String::as_str).collect::<Vec<_>>(), m.snap_points, 0, 0, 9999);
+        int_field(&mut b, &p.iter().map(String::as_str).collect::<Vec<_>>(), m.snap_points, 0, 0, i32::MAX.into());
         if m.id != 0 {
             continue;
         }
         if let Some(c) = m.items.iter().find(|i| i.name.eq_ignore_ascii_case("game/items/stackables/credit")) {
-            int_field(&mut b, &["Ryder", "Credits"], c.qty, 0, 0, 999_999_999);
+            int_field(&mut b, &["Ryder", "Credits"], c.qty, 0, 0, i32::MAX.into());
         }
         let mut seen: Vec<(String, String)> = vec![];
         for it in &m.items {
@@ -501,7 +501,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 n = format!("{n} ({})", k + 1);
             }
             seen.push((g.to_string(), n.clone()));
-            int_field(&mut b, &["Resources", g, &n], it.qty, 0, 0, 999_999_999);
+            int_field(&mut b, &["Resources", g, &n], it.qty, 0, 0, i32::MAX.into());
         }
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(

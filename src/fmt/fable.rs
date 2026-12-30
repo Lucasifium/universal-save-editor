@@ -51,16 +51,16 @@ const fn field(label: &'static str, component: &'static [u8], name: &'static str
 
 /// `StatExperiencePoints` is a list: a count of 3, then strength, skill and will.
 const FIELDS: [FieldSpec; 9] = [
-    field("Gold", STATS, "Money", 0, Ty::I32, 0, 999_999_999),
+    field("Gold", STATS, "Money", 0, Ty::I32, 0, i32::MAX as i64),
     field("Morality", STATS, "Morality", 0, Ty::I32, -2000, 2000),
     field("Renown level", STATS, "RenownLevel", 0, Ty::I32, 0, 7),
     field("Age", STATS, "Age", 0, Ty::F32, 0, 65),
-    field("General experience", EXPERIENCE, "TotalExperiencePoints", 8, Ty::I32, 0, 999_999),
-    field("Strength experience", EXPERIENCE, "StatExperiencePoints", 4, Ty::I32, 0, 999_999),
-    field("Skill experience", EXPERIENCE, "StatExperiencePoints", 8, Ty::I32, 0, 999_999),
-    field("Will experience", EXPERIENCE, "StatExperiencePoints", 12, Ty::I32, 0, 999_999),
+    field("General experience", EXPERIENCE, "TotalExperiencePoints", 8, Ty::I32, 0, i32::MAX as i64),
+    field("Strength experience", EXPERIENCE, "StatExperiencePoints", 4, Ty::I32, 0, i32::MAX as i64),
+    field("Skill experience", EXPERIENCE, "StatExperiencePoints", 8, Ty::I32, 0, i32::MAX as i64),
+    field("Will experience", EXPERIENCE, "StatExperiencePoints", 12, Ty::I32, 0, i32::MAX as i64),
     // The renown earned: the level goes up with it (about 20,000 is level 6, 36,000 and more level 7).
-    field("Renown", STATS, "RenownTotal", 0, Ty::I32, 0, 999_999),
+    field("Renown", STATS, "RenownTotal", 0, Ty::I32, 0, i32::MAX as i64),
 ];
 
 #[derive(Clone, Copy, Debug, PartialEq)]

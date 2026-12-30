@@ -10,7 +10,7 @@
 //! behind its length, and then the save itself as one zlib stream.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::zlib::{unzlib_up_to, zlib};
 use crate::tree::TreeDoc;
 
@@ -47,8 +47,8 @@ const MARK: &[u8] = &[0xFF, 0xFE, 0xFE, 0xFF];
 const FAMILIAR: u8 = 0x0D;
 const AFTER_MONEY: u8 = 0x80;
 const MOST_FAMILIARS: usize = 1000;
-const MOST_MONEY: i64 = 99_999_999;
-const MOST_COINS: i64 = 999_999;
+const MOST_MONEY: i64 = OPEN;
+const MOST_COINS: i64 = OPEN;
 
 /// The kind of familiar behind a number, `hex<TAB>name` on each line.
 fn species(id: u32) -> Option<&'static str> {
@@ -152,10 +152,10 @@ fn characters(b: &mut Builder, first: usize, l: &Layout) {
             b.ranged(&["Characters", &slot, f], at + off, kind, lo, hi);
         };
         put("Level", 36, Kind::U8, 1, 99);
-        put("HP", 38, Kind::U16, 0, 9999);
-        put("Max HP", 40, Kind::U16, 1, 9999);
-        put("MP", 42, Kind::U16, 0, 9999);
-        put("Max MP", 44, Kind::U16, 1, 9999);
+        put("HP", 38, Kind::U16, 0, OPEN);
+        put("Max HP", 40, Kind::U16, 1, OPEN);
+        put("MP", 42, Kind::U16, 0, OPEN);
+        put("Max MP", 44, Kind::U16, 1, OPEN);
         stats(b, ["Characters", &slot], at, 9999);
     }
 }

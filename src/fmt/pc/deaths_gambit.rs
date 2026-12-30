@@ -2,7 +2,7 @@
 //! Each is an INI text, once as base64 and right behind it once more with every letter moved up
 //! by 0x7F, then zeros up to a fixed size.
 
-use super::super::fields::{Builder, Checksum};
+use super::super::fields::{Builder, Checksum, OPEN};
 use super::ODD;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -14,7 +14,6 @@ const KIND: &str = "Death's Gambit save";
 const UP: u32 = 0x7F;
 
 /// What can be changed: the section and key in the text, the path on the screen and the highest value.
-/// Shards and talent points go up to the most in a public save.
 const VALUES: [(&str, &str, [&str; 2], i64); 14] = [
     ("STATS", "VITALITY", ["Attributes", "Vitality"], 100),
     ("STATS", "ENDURANCE", ["Attributes", "Endurance"], 100),
@@ -27,8 +26,8 @@ const VALUES: [(&str, &str, [&str; 2], i64); 14] = [
     ("BOSSESKILLED", "normal", ["Sorun", "Bosses killed"], 0),
     ("BOSSESKILLED", "heroic", ["Sorun", "Heroic bosses killed"], 0),
     ("FEATHERS", "PotionMax", ["Sorun", "Phoenix Plumes"], 0),
-    ("savepoint", "hope", ["Sorun", "Shards"], 1_182_196),
-    ("STATS", "TALENTPOINTS", ["Sorun", "Talent points"], 862),
+    ("savepoint", "hope", ["Sorun", "Shards"], OPEN),
+    ("STATS", "TALENTPOINTS", ["Sorun", "Talent points"], OPEN),
     ("STATS", "SPENTTALENTPOINTS", ["Sorun", "Talent points spent"], 0),
 ];
 

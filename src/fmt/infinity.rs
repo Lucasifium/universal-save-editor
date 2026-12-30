@@ -28,7 +28,7 @@
 //! its creatures use PST's own RACE.IDS.
 
 use super::bytes::{u16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 
@@ -283,7 +283,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             (false, None) => b.info(&p("Race"), format!("race #{race}")),
             (true, None) => {}
         }
-        b.ranged(&p("Experience"), cre + 0x18, Kind::U32, 0, 99_999_999);
+        b.ranged(&p("Experience"), cre + 0x18, Kind::U32, 0, OPEN);
         // Signed: Planescape: Torment keeps the current number without the Constitution bonus, so a
         // hurt character's can be below 0.
         b.ranged(&p("Hit points"), cre + 0x24, Kind::I16, -32768, 32767);

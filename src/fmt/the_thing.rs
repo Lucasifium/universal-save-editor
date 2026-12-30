@@ -4,20 +4,20 @@
 //! primary inventory comes twice, as it was when the level began and as it is now; right behind its
 //! name is a list of ammunition: what it is, how much is loaded and how much is carried besides.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Thing: Remastered save";
 const INVENTORY: &[u8] = b"Player's primary inventory\x02\0\0\0\0\xB3\x8B\xEE\x96";
 /// Weapon by the number of its ammunition, and the most of it the game lets one carry, loaded
-/// rounds included. The sniper rifle's is the most seen in play.
+/// rounds included. The sniper rifle's isn't known.
 const WEAPONS: [(u32, &str, i64); 6] = [
     (12, "Compact flamethrower", 50),
     (13, "Pistol", 200),
     (15, "Machine gun", 500),
     (16, "Shotgun", 100),
-    (17, "Sniper rifle", 26),
+    (17, "Sniper rifle", OPEN),
     (19, "Flamethrower", 50),
 ];
 

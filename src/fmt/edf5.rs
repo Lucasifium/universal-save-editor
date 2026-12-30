@@ -8,7 +8,7 @@
 //! The key recipe, the checksum range and the armor offsets follow the EDFSaveEditor by FevGrave (CC0-1.0).
 
 use super::crc32c;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use aes::Aes256;
@@ -70,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&plain);
     b.inside(d, put);
     for (n, at) in ARMOR {
-        b.ranged(&["Armor", n], at, Kind::U32, 0, 99_999);
+        b.ranged(&["Armor", n], at, Kind::U32, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.")))
 }
@@ -104,7 +104,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Armor/Wing Diver").unwrap(), 19627);
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Armor/Fencer", serde_json::Value::from(20000)).unwrap();
-        assert!(doc.set("/Armor/Fencer", serde_json::Value::from(100_000)).is_err());
+        assert!(doc.set("/Armor/Fencer", serde_json::Value::from(5_000_000_000i64)).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(out, made([12969, 19627, 12970, 20000]));
         assert!(looks(&out));

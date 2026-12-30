@@ -36,8 +36,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let find = |name: &str| all.iter().find(|p| p.0 == name).map(|p| p.1.clone());
 
     let mut t = TextValues::new(d);
-    t.counted(&["D-Tritus", "Money"], find("Money"), 0, 9_999_999);
-    t.counted(&["D-Tritus", "Lives"], find("Player.NumLives"), 0, 99);
+    t.counted(&["D-Tritus", "Money"], find("Money"), 0, i32::MAX.into());
+    t.counted(&["D-Tritus", "Lives"], find("Player.NumLives"), 0, i32::MAX.into());
     let place = String::from_utf8_lossy(&d[place]).into_owned();
     let (district, time) = place.rsplit_once(" - ").unwrap_or((&place, ""));
     t.show(&["D-Tritus", "Location"], district);

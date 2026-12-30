@@ -5,7 +5,7 @@
 //!
 //! Layout and checksum follow The-Evil-Within-Checksum-Scripts (xymox12, MIT).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use md5::{Digest, Md5};
@@ -92,10 +92,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Weapon upgrades", "Agony Crossbow", "Stock"], e + 43 + 4 + 16 + 4, Kind::U32, 1, 9);
     }
     if let Some(e) = name_end(d, b"zwei/player/upgrade_item") {
-        b.ranged(&["Resources", "Green gel"], e, Kind::U32, 0, 999_999);
+        b.ranged(&["Resources", "Green gel"], e, Kind::U32, 0, OPEN);
     }
     if let Some(e) = name_end(d, b"zwei/player/trap_parts") {
-        b.ranged(&["Resources", "Trap parts"], e, Kind::U32, 0, 999);
+        b.ranged(&["Resources", "Trap parts"], e, Kind::U32, 0, OPEN);
     }
     for (name, shown) in CARRIED {
         if let Some((at, most)) = stack(d, name) {

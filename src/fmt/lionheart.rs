@@ -12,7 +12,7 @@ pub const KIND: &str = "Lionheart character";
 const HEAD: usize = 9;
 const BIGGEST: usize = 16 << 20;
 const START: &[u8] = b"CSavedCharacter\r\n{";
-const MOST_POINTS: i64 = 9_999;
+const MOST_POINTS: i64 = i32::MAX as i64;
 
 const ATTRIBUTES: [(&str, &str); 7] = [("Strength", "ST"), ("Perception", "PE"), ("Endurance", "EN"), ("Charisma", "CH"), ("Intelligence", "IN"), ("Agility", "AG"), ("Luck", "LK")];
 /// The part of the screen, and the game's name for the branch.

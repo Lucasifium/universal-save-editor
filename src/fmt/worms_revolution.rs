@@ -1,7 +1,7 @@
 //! Worms Revolution `MainData.dat`: a text of names and values in braces at the start of a file
 //! of 5 MB. The rest is zeros but for the last four bytes, which say how long the text is.
 
-use super::fields::unique;
+use super::fields::{unique, OPEN};
 use super::pharaoh::u32_at;
 use super::text_values::{between, TextValues};
 use crate::tree::TreeDoc;
@@ -11,7 +11,7 @@ const HEAD: &[u8] = b"MainFile =";
 /// The game always writes 5 MB. This leaves room for other versions.
 const MOST: usize = 64 << 20;
 const MOST_WORMS: usize = 64;
-const MOST_COUNT: i64 = 999_999;
+const MOST_COUNT: i64 = OPEN;
 const COUNTS: [(&str, &str); 9] = [
     ("Kills", "Kills"), ("Deaths", "Deaths"), ("EnemiesDrowned", "Enemies drowned"), ("DamageDealtToEnemies", "Damage dealt"),
     ("HighestTurnDamage", "Most damage in a turn"), ("Wins", "Wins"), ("Losses", "Losses"), ("ShotsFired", "Shots fired"), ("CratesCollected", "Crates collected"),

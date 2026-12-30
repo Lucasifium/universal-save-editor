@@ -9,7 +9,7 @@
 //! (MIT) and tqrespec (facts only). Every number is changed in place.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::grimdawn::record_name;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -129,7 +129,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for (key, label) in [("modifierPoints", "Attribute points"), ("skillPoints", "Skill points")] {
         if let Some(t) = word(key) {
-            b.ranged(&["Points", label], t.at, Kind::U32, 0, 10_000);
+            b.ranged(&["Points", label], t.at, Kind::U32, 0, OPEN);
         }
     }
     for (key, label, hi) in [("masteriesAllowed", "Masteries allowed", 2), ("skillReclamationPointsUsed", "Skill points bought back", 10_000)] {
@@ -142,7 +142,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let temps: Vec<&Tok> = toks[i + 1..].iter().filter(|t| t.key != "begin_block" && t.key != "end_block").take(5).collect();
         if temps.len() == 5 && temps.iter().all(|t| t.key == "temp" && t.ty == Ty::Word) {
             for (t, label) in temps.iter().zip(["Strength", "Dexterity", "Intelligence", "Health", "Energy"]) {
-                b.ranged(&["Attributes", label], t.at, Kind::F32, 0, 100_000);
+                b.ranged(&["Attributes", label], t.at, Kind::F32, 0, OPEN);
             }
         }
     }
@@ -174,7 +174,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for (key, label) in [("numberOfKills", "Kills"), ("numberOfDeaths", "Deaths")] {
         if let Some(t) = word(key) {
-            b.ranged(&["Statistics", label], t.at, Kind::U32, 0, 999_999_999);
+            b.ranged(&["Statistics", label], t.at, Kind::U32, 0, OPEN);
         }
     }
     Ok(b.finish("Titan Quest character", Checksum::None).with_note(

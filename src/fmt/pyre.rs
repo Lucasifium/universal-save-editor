@@ -2,7 +2,7 @@
 //! After a header comes the game's Lua state in the luabins format, and zeros fill the end.
 //! Numbers there are always eight bytes, so everything here changes in place.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use super::adler32;
 use super::uprops::u32_at;
 use crate::tree::TreeDoc;
@@ -154,7 +154,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
             b.info(&["Nightwings", label], n);
         }
     }
-    b.ranged(&["Nightwings", "Sol"], team.int("Money")?.1, Kind::F64Int, 0, 99_999);
+    b.ranged(&["Nightwings", "Sol"], team.int("Money")?.1, Kind::F64Int, 0, open_to(1_000_000_000_000));
     for (name, one) in &exiles {
         let Some((level, _)) = one.int("Level") else { continue };
         b.info(&["Exiles", name, "Level"], level);

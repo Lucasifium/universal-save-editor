@@ -1,7 +1,7 @@
 //! Mafia: The Old Country. An Unreal save whose parts are whole Unreal saves of their own, packed
 //! into byte arrays. `Collectibles.sav` holds the dinari, `StoryProgression.sav` what Enzo carries.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, int_at, props, text_of, Props};
 use crate::tree::TreeDoc;
 
@@ -16,13 +16,13 @@ const SETS: [(&str, &str); 4] = [
     ("OverrideLastInventory", "Set by the chapter"),
 ];
 const COUNTS: [(&str, &str, i64); 7] = [
-    ("BandageCount", "Bandages", 99),
-    ("WhetstoneCount", "Whetstones", 99),
-    ("GrenadeCount", "Grenades", 99),
-    ("CoinCount", "Coins to throw", 99),
-    ("PistolAmmo", "Pistol ammo", 999),
-    ("ShotgunAmmo", "Shotgun ammo", 999),
-    ("RifleAmmo", "Rifle ammo", 999),
+    ("BandageCount", "Bandages", OPEN),
+    ("WhetstoneCount", "Whetstones", OPEN),
+    ("GrenadeCount", "Grenades", OPEN),
+    ("CoinCount", "Coins to throw", OPEN),
+    ("PistolAmmo", "Pistol ammo", OPEN),
+    ("ShotgunAmmo", "Shotgun ammo", OPEN),
+    ("RifleAmmo", "Rifle ammo", OPEN),
 ];
 
 pub fn looks(d: &[u8]) -> bool {
@@ -39,7 +39,7 @@ fn part(d: &[u8], class: &[u8]) -> Option<Props> {
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
     if let Some(p) = part(d, PROFILE) {
-        b.ranged(&["Dinari"], int_at(&p, "Dinari")?, Kind::I32, 0, 9_999_999);
+        b.ranged(&["Dinari"], int_at(&p, "Dinari")?, Kind::I32, 0, OPEN);
     }
     if let Some(p) = part(d, PLAYER) {
         for (id, set) in SETS {
@@ -112,7 +112,7 @@ mod tests {
         let mut t = parse(&d).unwrap();
         assert_eq!(t.to_bytes().unwrap(), d);
         assert_eq!((&t.view["Gear"]["Story"]["Pistol"], t.view["Gear"].get("Man of Honor")), (&"Big Gun 2".into(), None));
-        assert!(t.set("/Gear/Story/Bandages", Value::from(100)).is_err());
+        assert!(t.set("/Gear/Story/Bandages", Value::from(5_000_000_000i64)).is_err());
         t.set("/Gear/Story/Bandages", Value::from(9)).unwrap();
         assert_eq!(t.to_bytes().unwrap().iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
     }

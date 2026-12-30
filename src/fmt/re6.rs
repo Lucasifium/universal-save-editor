@@ -5,7 +5,7 @@
 //! then the version and length, the sum at 0x30 of the words from 0x34 on (the place is the one
 //! save-decrypters uses, GPL-3.0) and the body.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -16,7 +16,7 @@ const SIZE: usize = 39_416;
 const VERSION: u32 = 0x1207_1801;
 const BODY: usize = 0x18;
 const POINTS: usize = 0x70C;
-const MOST: i64 = 9_999_999;
+const MOST: i64 = OPEN;
 /// The skills by number, from 1. Their marks, a byte each, start 8 bytes after the points: 3 is a skill
 /// you own, the lower numbers are for one in the shop or still locked. The names and the meaning of the
 /// marks come from the PlayStation 3 cheat codes in apollo-patches, whose saves have the same block.
@@ -89,10 +89,10 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!((&doc.view["Skill points"], &doc.view["Saved"]), (&json!(79_000), &json!("2013-04-08 18:59")));
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Skill points", json!(MOST + 1)).is_err());
-        doc.set("/Skill points", json!(MOST)).unwrap();
+        assert!(doc.set("/Skill points", json!(i64::from(i32::MAX) + 1)).is_err());
+        doc.set("/Skill points", json!(i32::MAX)).unwrap();
         let new = doc.to_bytes().unwrap();
-        assert_eq!(parse(&new).unwrap().view["Skill points"], json!(MOST));
+        assert_eq!(parse(&new).unwrap().view["Skill points"], json!(i32::MAX));
         assert_eq!(new[POINTS + 4..], d[POINTS + 4..]);
     }
 

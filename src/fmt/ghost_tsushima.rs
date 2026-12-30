@@ -16,7 +16,7 @@
 //! a name and three u32 values (available, spent, total).
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Ghost of Tsushima save";
@@ -143,7 +143,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if let Some(cur) = currencies(&d[..n]) {
         let get = |k: &str| cur.iter().find(|(n, _)| n == k).map(|(_, at)| *at);
         if let Some(at) = get("Talent") {
-            b.ranged(&["Progress", "Technique points to spend"], at, Kind::U32, 0, 999);
+            b.ranged(&["Progress", "Technique points to spend"], at, Kind::U32, 0, OPEN);
         }
         if let Some(at) = get("Xp") {
             if let Some(v) = u32_at(d, at + 8) {

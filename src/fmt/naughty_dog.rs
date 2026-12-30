@@ -5,7 +5,7 @@
 //! every chapter. Things go by the FNV-1a hash of the game's own name for them.
 
 use super::bytes::u64_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use super::crc32c;
 use super::cyberpunk::fnv1a64 as hash;
@@ -202,7 +202,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     b.mirror(&[group, name, who], o.at + COUNT);
                 }
             } else if let Some((_, name)) = WEAPONS.iter().find(|x| is(t.code, x.0)) {
-                b.ranged(&["Rounds loaded", name, who], t.at + LOADED, Kind::U32, 0, 999);
+                b.ranged(&["Rounds loaded", name, who], t.at + LOADED, Kind::U32, 0, OPEN);
                 for o in others.iter().filter(|o| o.code == t.code && o.loaded == t.loaded) {
                     b.mirror(&["Rounds loaded", name, who], o.at + LOADED);
                 }

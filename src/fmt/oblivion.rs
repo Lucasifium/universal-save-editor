@@ -19,7 +19,7 @@
 //! of the format (Wrye Bash, GPL-3.0).
 
 use super::bytes::{u16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
@@ -301,7 +301,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // The Remastered game keeps only what the level-ups added here (4 at level 2 with an
         // Endurance of 42) and adds the share of Endurance itself.
         let label = if remastered { "Health gained by levelling" } else { "Base health" };
-        b.ranged(&["Character", label], h, Kind::U16, 1, 9999);
+        b.ranged(&["Character", label], h, Kind::U16, 1, OPEN);
     }
     let base_game = plugins.first().is_some_and(|p| p.eq_ignore_ascii_case("Oblivion.esm"));
     // Adding makes the save longer. The Unreal file around a Remastered save has to keep its
@@ -535,7 +535,7 @@ fn section(kind: &str) -> &'static str {
 }
 
 /// The most of one item "Add items" puts in.
-const ADD_MAX: i64 = 9999;
+const ADD_MAX: i64 = OPEN;
 
 /// Lists the base game's items the character doesn't carry under "Add items", one per name.
 /// Left out: keys, quest items, diaries and journals (most belong to a quest), gold and the

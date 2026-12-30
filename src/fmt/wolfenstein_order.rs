@@ -4,7 +4,7 @@
 //! minus one and zero. The first four bytes are the MD5 of the rest, its four words XORed.
 
 use super::bytes::{be32_or_0, le32_or_0, size_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use md5::{Digest, Md5};
@@ -36,7 +36,7 @@ const AMMO: [(&str, &str); 21] = [
     ("heavy", tx("Heavy ammo")),
     ("mg46", tx("MG 46 rounds")),
 ];
-const MOST: i64 = 999;
+const MOST: i64 = OPEN;
 /// Things farther apart than this belong to another list.
 const APART: usize = 0x400;
 
@@ -71,7 +71,7 @@ fn things(d: &[u8]) -> Vec<(usize, &str, usize)> {
             let at = name.checked_sub(4)?;
             let end = name.checked_add(size_at(d, at).filter(|n| *n <= 80)?)?;
             let name = std::str::from_utf8(d.get(name..end)?).ok()?;
-            let listed = be32_or_0(d, end) <= 9_999 && be32_or_0(d, end + 4) == u32::MAX && end + 12 <= d.len();
+            let listed = be32_or_0(d, end) <= 0x7FFF_FFFF && be32_or_0(d, end + 4) == u32::MAX && end + 12 <= d.len();
             listed.then_some((at, name, end))
         })
         .collect();

@@ -7,7 +7,7 @@
 //! 0x14, and the most minions the player may lead is value 0x1C.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
 use std::io::{Read, Write};
@@ -97,10 +97,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if first {
         b.inside(d, pack);
     }
-    b.ranged(&["Gold"], gold, Kind::I32, 0, 9_999_999);
+    b.ranged(&["Gold"], gold, Kind::I32, 0, OPEN);
     if first {
         if let Some(at) = number(data, 0x1C) {
-            b.ranged(&["Most minions"], at, Kind::I32, 1, 99_999);
+            b.ranged(&["Most minions"], at, Kind::I32, 1, OPEN);
         }
     }
     Ok(b.finish(if first { KIND } else { KIND2 }, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))

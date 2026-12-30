@@ -10,7 +10,7 @@
 //! checksummed; the header's health and energy are written again from the edited values.
 
 use super::bytes::ReadBytes;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Ori and the Blind Forest save";
@@ -194,9 +194,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Save", "Completion (%)"], i32at(l.head));
     b.info(&["Save", "Play time"], format!("{}:{:02}:{:02}", i32at(l.head + 20), i32at(l.head + 24), i32at(l.head + 28)));
     if let Some(o) = l.obj(SEIN_LEVEL, 12) {
-        b.ranged(&["Ori", "Level"], o, Kind::I32, 0, 999);
-        b.ranged(&["Ori", "Experience"], o + 4, Kind::I32, 0, 9_999_999);
-        b.ranged(&["Ori", "Ability points"], o + 8, Kind::I32, 0, 999);
+        b.ranged(&["Ori", "Level"], o, Kind::I32, 0, OPEN);
+        b.ranged(&["Ori", "Experience"], o + 4, Kind::I32, 0, OPEN);
+        b.ranged(&["Ori", "Ability points"], o + 8, Kind::I32, 0, OPEN);
     }
     if let Some(o) = l.obj(HEALTH, 8) {
         b.ranged(&["Ori", "Life (4 per cell)"], o, Kind::F32Int, 0, 80);
@@ -207,11 +207,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Ori", "Max energy"], o + 4, Kind::F32Int, 0, 20);
     }
     if let Some(o) = l.obj(SEIN_INVENTORY, 8) {
-        b.ranged(&["Ori", "Keystones"], o, Kind::I32, 0, 99);
-        b.ranged(&["Ori", "Mapstones"], o + 4, Kind::I32, 0, 99);
+        b.ranged(&["Ori", "Keystones"], o, Kind::I32, 0, OPEN);
+        b.ranged(&["Ori", "Mapstones"], o + 4, Kind::I32, 0, OPEN);
     }
     if let Some(o) = l.obj(DEATHS, 4) {
-        b.ranged(&["Ori", "Deaths"], o, Kind::I32, 0, 999_999);
+        b.ranged(&["Ori", "Deaths"], o, Kind::I32, 0, OPEN);
     }
     if let Some((o, len)) = l.sized(ABILITIES, ORIGINAL_ABILITIES) {
         let known = if len < ABILITY_NAMES.len() { ORIGINAL_ABILITIES } else { ABILITY_NAMES.len() };

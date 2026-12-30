@@ -1,7 +1,7 @@
 //! FlatOut 2 driver profiles (`player001.sav`, 16,384 bytes): the driver's name in UTF-16, twice,
 //! then the money. No checksum. Where the money sits is in a tip on cyberly.org.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::unreal_package::u32_at;
 use crate::tree::TreeDoc;
 
@@ -13,7 +13,7 @@ const NAME: usize = 0x64;
 const LISTED: usize = 4;
 const NAME_LEN: usize = 32;
 const MONEY: usize = 0x88;
-const MOST: i64 = 9_999_999;
+const MOST: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE && [(0, VERSION), (0x44, 0x0101_0000), (0x60, 24)].iter().all(|(at, v)| u32_at(d, *at) == Some(*v)) && name(d, NAME) == name(d, LISTED)

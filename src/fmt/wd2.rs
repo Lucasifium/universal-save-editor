@@ -9,7 +9,7 @@
 //! Watch Dogs (2014) writes the same header and tree. Its `PlayerProgression` node holds `XP`
 //! and no follower count, which tells the two games apart.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Watch Dogs 2 save";
@@ -121,7 +121,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // only grow up to what its current width holds.
         match values.iter().find(|v| v.0 == hash).map(|v| (v.1, v.2)) {
             Some((at, 4)) => {
-                b.ranged(&[group, label], at, Kind::I32, 0, 999_999_999);
+                b.ranged(&[group, label], at, Kind::I32, 0, OPEN);
             }
             Some((at, 2)) => {
                 b.ranged(&[group, label], at, Kind::U16, 0, 65_535);

@@ -3,7 +3,7 @@
 //! they stand, so no size or offset inside the save moves.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::spaced;
 use crate::tree::TreeDoc;
 
@@ -162,7 +162,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Character", "Level"], size_at(p, info.start + 3).ok_or_else(bad)? as u64);
     if let Some(at) = skill_points(p, info) {
-        b.ranged(&["Character", "Skill points"], base + at, Kind::I32, 0, 999);
+        b.ranged(&["Character", "Skill points"], base + at, Kind::I32, 0, OPEN);
     }
     items.sort_by(|a, b| (a.0, &a.1).cmp(&(b.0, &b.1)));
     for (group, name, at) in &items {

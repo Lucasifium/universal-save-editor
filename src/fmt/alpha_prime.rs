@@ -16,7 +16,7 @@ const START: [&str; 2] = ["DifficultyLevel = \"", "Health = \""];
 /// Saves of Alpha Prime from late in the game hold this many seconds of slow motion.
 const MOST_SLOW: f64 = 40.0;
 const MOST_HEALTH: i64 = 5000;
-const MOST_AMMO: i64 = 999;
+const MOST_AMMO: i64 = i32::MAX as i64;
 /// The slot of the grenades, and how many can be carried.
 const GRENADES: (i64, i64) = (8, 9);
 /// The sword is improved four times.

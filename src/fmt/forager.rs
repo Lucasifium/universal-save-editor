@@ -16,8 +16,8 @@ use super::bytes::{ReadBytes, size_at};
 
 pub const KIND: &str = "Forager save";
 /// Above any amount a long game reaches, and well inside what the game's numbers hold.
-const MOST_COINS: i64 = 999_999_999;
-const MOST_ITEMS: i64 = 999_999;
+const MOST_COINS: i64 = i32::MAX as i64;
+const MOST_ITEMS: i64 = i32::MAX as i64;
 /// A part never unpacks to more than this (real ones are under 100 KB).
 const LIMIT: u64 = 64 << 20;
 

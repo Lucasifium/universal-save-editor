@@ -43,7 +43,7 @@ const FACTIONS: Factions = &[
 /// server's count of players killed, and all three stay 0 in a single-player game, which counts
 /// ships destroyed and missions by type in its `[mPlayer]` section.
 const NUMBERS: [(&str, &str, i64); 2] = [
-    ("money", "Credits", 999_999_999),
+    ("money", "Credits", i32::MAX as i64),
     ("rank", "Level", 38),
 ];
 

@@ -19,7 +19,7 @@ use super::zlib::unzlib_up_to;
 pub const KIND: &str = "Tropico 4 save";
 pub(super) const BLOCK: usize = 0x1_0000;
 const MAX_INNER: usize = 400 << 20;
-pub(super) const MOST: i64 = 999_999_999;
+pub(super) const MOST: i64 = i32::MAX as i64;
 
 pub(super) use super::bytes::u32_at;
 

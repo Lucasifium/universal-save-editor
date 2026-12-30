@@ -10,8 +10,8 @@ use eframe::egui::{self, Ui};
 use serde_json::{json, Value};
 
 const PROFILE: &str = "/serializedSaveData/values/0";
-/// Only keeps typing slips out; the game's own limits differ between its versions.
-const MOST: i64 = 999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST: i64 = i32::MAX as i64;
 
 /// One item, with every place the save keeps it in: the stash is written more than once.
 struct Item {

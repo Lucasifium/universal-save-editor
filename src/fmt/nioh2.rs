@@ -5,7 +5,7 @@
 //! taken from the data after the header.
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::nioh2_effects::{Cap, EFFECTS};
 use super::nioh2_items::{ITEMS, KINDS};
 use crate::tree::TreeDoc;
@@ -211,14 +211,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Nioh 2 save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Character", "Amrita"], AMRITA, Kind::U64, 0, 9_999_999_999_999);
-    b.ranged(&["Character", "Gold"], GOLD, Kind::U64, 0, 9_999_999_999);
+    b.ranged(&["Character", "Amrita"], AMRITA, Kind::U64, 0, OPEN);
+    b.ranged(&["Character", "Gold"], GOLD, Kind::U64, 0, OPEN);
     b.ranged(&["Character", "Level"], LEVEL, Kind::U32, 1, 9999);
     for (n, a) in ATTRS {
         b.ranged(&["Attributes", n], a - HEADER, Kind::U32, 1, 9999);
     }
     for (n, a) in PROFS {
-        b.ranged(&["Proficiency", n], a - HEADER, Kind::U32, 0, 99_999_999);
+        b.ranged(&["Proficiency", n], a - HEADER, Kind::U32, 0, OPEN);
     }
     let mut seen = Seen::new();
     slots(&mut b, d, &mut seen, ITEMS_AT, ITEM_SIZE, ITEM_SLOTS);

@@ -12,7 +12,7 @@
 //! Property and class names come from the save itself. Values are changed in place: properties the game left out
 //! (at their defaults) can't be set.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::unreal_package::{float, get, int, u32_at, Pkg, Prop, MAGIC};
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -189,13 +189,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     };
 
-    ranged(&mut b, &["JC Denton", "Credits"], get(&player, "Credits"), 0, 99_999_999);
-    ranged(&mut b, &["JC Denton", "Skill points"], get(&player, "SkillPointsAvail"), 0, 9_999_999);
-    ranged(&mut b, &["JC Denton", "Skill points earned"], get(&player, "SkillPointsTotal"), 0, 9_999_999);
-    if ranged_f(&mut b, &["JC Denton", "Bioelectric energy"], get(&player, "Energy"), 0, 1000).is_none() {
+    ranged(&mut b, &["JC Denton", "Credits"], get(&player, "Credits"), 0, OPEN);
+    ranged(&mut b, &["JC Denton", "Skill points"], get(&player, "SkillPointsAvail"), 0, OPEN);
+    ranged(&mut b, &["JC Denton", "Skill points earned"], get(&player, "SkillPointsTotal"), 0, OPEN);
+    if ranged_f(&mut b, &["JC Denton", "Bioelectric energy"], get(&player, "Energy"), 0, OPEN).is_none() {
         b.info(&["JC Denton", "Bioelectric energy"], "not stored (at the game's default)");
     }
-    ranged_f(&mut b, &["JC Denton", "Bioelectric energy max"], get(&player, "EnergyMax"), 0, 1000);
+    ranged_f(&mut b, &["JC Denton", "Bioelectric energy max"], get(&player, "EnergyMax"), 0, OPEN);
     // The game works this one out from the body parts whenever JC is hurt or healed (the limbs'
     // average, averaged with that of head and torso), so it is only shown.
     let overall = int(get(&player, "Health")).and_then(|p| u32_at(d, p.at)).map_or(100, |v| v as i32);
@@ -208,7 +208,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         (crate::i18n::tx("Left leg"), "HealthLegLeft"),
         (crate::i18n::tx("Right leg"), "HealthLegRight"),
     ] {
-        if ranged(&mut b, &["Health", label], get(&player, prop), 0, 1000).is_none() {
+        if ranged(&mut b, &["Health", label], get(&player, prop), 0, OPEN).is_none() {
             // Left out of the save: at full health (100).
             b.info(&["Health", label], 100);
         }
@@ -235,7 +235,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let (group, prop, default) = if class.starts_with("Ammo") { ("Ammo", "AmmoAmount", "default amount (not stored)") } else { ("Items", "NumCopies", "1 (not stored)") };
         let label = unique(&mut used, group, item_name(&class));
-        if ranged(&mut b, &[group, &label], get(&props, prop), 0, 9999).is_none() {
+        if ranged(&mut b, &[group, &label], get(&props, prop), 0, OPEN).is_none() {
             b.info(&[group, &label], default);
         }
     }

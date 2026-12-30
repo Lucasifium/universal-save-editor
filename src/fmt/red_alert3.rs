@@ -3,7 +3,7 @@
 //! zero earlier in the same record marks the person playing.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Command & Conquer: Red Alert 3 save";
@@ -18,7 +18,7 @@ const BEFORE: &[u8] = b"\x88\x13\0\0\0\x01";
 const AFTER: &[u8] = b"\0\0\0\0\x3F\x42\x0F\0";
 /// How far before `BEFORE` the count stands that tells the player from the other sides.
 const OWN: usize = 24;
-const MOST: i64 = 999_999;
+const MOST: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     let title: Vec<u8> = TITLE.encode_utf16().flat_map(u16::to_le_bytes).collect();
@@ -96,7 +96,7 @@ mod tests {
         crate::edit_fuzz::edits_hold("sample", &d, 30);
         assert_eq!(doc.view["Sides"], json!({"You": {"Credits": 15_433}, "Side 2": {"Credits": 10_000}, "Side 3": {"Credits": 0}}));
         doc.set("/Sides/You/Credits", json!(500_000)).unwrap();
-        assert!(doc.set("/Sides/You/Credits", json!(1_000_000)).is_err());
+        assert!(doc.set("/Sides/You/Credits", json!(5_000_000_000i64)).is_err());
         assert_eq!(doc.to_bytes().unwrap(), save(&[side(0, 10_000), side(13, 500_000), side(-4, 0)]));
     }
 

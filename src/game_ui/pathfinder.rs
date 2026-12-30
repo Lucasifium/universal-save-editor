@@ -367,8 +367,8 @@ fn stackable(item: &Value) -> bool {
     (kind.starts_with("Kingmaker.Items.ItemEntitySimple,") || kind.starts_with("Kingmaker.Items.ItemEntityUsable,")) && item.get("m_Count").and_then(Value::as_i64).is_some_and(|n| n >= 2)
 }
 
-/// Highest stack the editor writes; the game itself sets none.
-const STACK_MAX: i64 = 99_999;
+/// The highest number the save keeps; the game itself sets no limit.
+const STACK_MAX: i64 = i32::MAX as i64;
 
 fn inventory(ui: &mut Ui, cx: &mut GameCtx, desc: &str) {
     let Some(inv) = child(cx.root, desc, "m_Inventory") else { return };
@@ -406,7 +406,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, desc: &str) {
                     e.1 = Value::from(e.1.as_i64().unwrap_or(1).clamp(1, STACK_MAX));
                 }
             }
-            ui.weak(tr("How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999."));
+            ui.weak(tr("How many are in each stack the party carries (potions, scrolls, gems, ingredients)."));
         } else {
             let mut rows: Vec<&(String, i64)> = other.iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             rows.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));

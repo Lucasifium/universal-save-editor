@@ -3,7 +3,7 @@
 //! Later versions end the file with a SHA-256 of the rest and a fixed text.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use sha2::{Digest, Sha256};
 
@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if matches!(ending, Ending::Unknown) {
         b.info(&["Pilot", "Credits"], i32_at(d, at));
     } else {
-        b.ranged(&["Pilot", "Credits"], at, Kind::I32, 0, 99_999_999);
+        b.ranged(&["Pilot", "Credits"], at, Kind::I32, 0, OPEN);
     }
     for (name, off) in [("Level", 24), ("Kills", 16), ("Missions completed", 20)] {
         b.info(&["Pilot", name], i32_at(d, at + off));

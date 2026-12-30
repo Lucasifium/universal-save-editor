@@ -17,7 +17,8 @@ static OWNER: &str = "Ownership";
 static SCHEMES: &str = "Schemes";
 /// The highest level of a skill.
 const LEVEL: f64 = 10.0;
-const MOST: i64 = 99_999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST: i64 = i32::MAX as i64;
 
 /// The switches and numbers of a custom game, and how far each number goes (0 for a switch).
 static RULES: [(&str, &str, f64); 21] = [
@@ -358,7 +359,7 @@ fn world(ui: &mut Ui, cx: &mut GameCtx) {
             }
             if !year.is_empty() {
                 cx.label(ui, tr("Year"), &year);
-                number(ui, cx, &year, tr("Year"), 1.0..=999.0);
+                number(ui, cx, &year, tr("Year"), 1.0..=MOST as f64);
                 ui.end_row();
             }
         });
@@ -370,7 +371,7 @@ fn world(ui: &mut Ui, cx: &mut GameCtx) {
                     let name = TECHNOLOGY[i];
                     cx.label(ui, tr(name), &p);
                     let mut n = now[i];
-                    let r = drag_box(ui, cx.can_edit(&p), &format!("{p}/{i}"), egui::DragValue::new(&mut n).range(0..=999_999).clamp_existing_to_range(false).speed(10.0));
+                    let r = drag_box(ui, cx.can_edit(&p), &format!("{p}/{i}"), egui::DragValue::new(&mut n).range(0..=MOST).clamp_existing_to_range(false).speed(10.0));
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
                     if n != now[i] {
                         let mut all = now.clone();

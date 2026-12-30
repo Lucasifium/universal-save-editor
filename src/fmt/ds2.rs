@@ -14,7 +14,7 @@
 //! binsento-netizen/ds2-peko-check (MIT); the key derivation is from
 //! mi5hmash/DeathStrandingSaveDataResigner (MIT).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
 
@@ -338,9 +338,9 @@ pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
     }
     if let Some((at, end)) = sec(0x2026_59D5).filter(|(a, e)| e - a >= 48) {
         let _ = end;
-        b.ranged(&["Likes", "From NPCs"], at + 4, Kind::U32, 0, 999_999_999);
-        b.ranged(&["Likes", "From other porters"], at + 12, Kind::U32, 0, 999_999_999);
-        b.ranged(&["Likes", "Given"], at + 44, Kind::U32, 0, 999_999_999);
+        b.ranged(&["Likes", "From NPCs"], at + 4, Kind::U32, 0, OPEN);
+        b.ranged(&["Likes", "From other porters"], at + 12, Kind::U32, 0, OPEN);
+        b.ranged(&["Likes", "Given"], at + 44, Kind::U32, 0, OPEN);
     }
     // Facilities: 112-byte records from +106: u32 code, u16 index, u16 connection level; the six
     // material stocks (u32, 8 bytes apart) start 96 bytes before the code.
@@ -357,7 +357,7 @@ pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
                 let name = FACILITIES.iter().find(|f| f.0 == code).map_or_else(|| format!("Facility {code}"), |f| f.1.to_string());
                 b.info(&["Facilities", &name, "Connection level"], level as u32);
                 for (i, m) in MATERIALS.iter().enumerate() {
-                    b.ranged(&["Facilities", &name, m], o - 96 + 8 * i, Kind::U32, 0, 9_999_999);
+                    b.ranged(&["Facilities", &name, m], o - 96 + 8 * i, Kind::U32, 0, OPEN);
                 }
             }
             o += 112;

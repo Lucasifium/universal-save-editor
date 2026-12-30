@@ -7,7 +7,7 @@ use serde_json::{Map, Value};
 
 pub const KIND: &str = "Warrior Kings save";
 
-const MOST: i64 = 999_999_999;
+const MOST: i64 = i32::MAX as i64;
 const STOCK: [(&str, &str); 3] = [("food", "Food"), ("wood", "Wood"), ("gold", "Gold")];
 const COUNTS: [(&str, &str); 2] = [("population count", "Population"), ("number of enemies killed", "Enemies killed")];
 

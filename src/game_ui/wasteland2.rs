@@ -8,8 +8,8 @@ use crate::widgets::{choice_editor_named, ListBox as _};
 use eframe::egui::{self, Ui};
 use serde_json::{json, Value};
 
-/// Far more than a pack holds; only keeps typing slips out.
-const MOST: i64 = 9_999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const MOST: i64 = i32::MAX as i64;
 
 /// What is at `at`: one entry per element, also when there is only one and it stands alone.
 fn each(cx: &GameCtx, at: &str) -> Vec<String> {

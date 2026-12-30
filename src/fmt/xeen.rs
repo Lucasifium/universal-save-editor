@@ -3,7 +3,7 @@
 //! by ScummVM's Xeen engine.
 
 use super::mm7::ATTRIBUTES as STATS;
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "World of Xeen save";
@@ -26,7 +26,7 @@ const CONDITIONS: [&str; 16] = [
 ];
 /// Where a character's things start: nine of each kind, four bytes long.
 const BAGS: [(&str, usize, &[&str]); 4] = [("Weapons", 166, &WEAPONS), ("Armor", 202, &ARMOR), ("Accessories", 238, &ACCESSORIES), ("Devices", 274, &DEVICES)];
-const MONEY_MOST: i64 = 99_999_999;
+const MONEY_MOST: i64 = OPEN;
 
 const WEAPONS: [&str; 40] = [
     "Long Sword", "Short Sword", "Broad Sword", "Scimitar", "Cutlass", "Sabre", "Club", "Hand Axe", "Katana", "Nunchakas", "Wakizashi", "Dagger",
@@ -143,7 +143,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Characters", who, "Experience"], at + 348, Kind::U32, 0, 4_000_000_000);
         for (field, at) in [("Hit points", at + 342), ("Spell points", at + 344)] {
             let now = short(d, at) as i16;
-            b.ranged(&["Characters", who, field], at, Kind::I16, i64::from(now).min(0), i64::from(now).max(9999));
+            b.ranged(&["Characters", who, field], at, Kind::I16, i64::from(now).min(0), i64::from(now).max(OPEN));
         }
         // Each is a value and then the part of it that wears off.
         for (i, stat) in STATS.iter().enumerate() {

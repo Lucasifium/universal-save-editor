@@ -234,8 +234,8 @@ impl Backend for GrimBackend {
 
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_f64() {
-            Some(f) if f.is_finite() && (0.0..=100_000.0).contains(&f) => Ok(()),
-            _ => Err("must be between 0 and 100000".into()),
+            Some(f) if f.is_finite() && (0.0..=1e9).contains(&f) => Ok(()),
+            _ => Err("must be between 0 and 1000000000".into()),
         }
     }
 

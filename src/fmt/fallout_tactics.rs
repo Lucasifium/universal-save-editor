@@ -6,7 +6,7 @@
 //! with a `GuiSlot`. The layout follows fot-save-edit (GPL-3.0).
 
 use super::bytes::{size16_at, size_at, ReadBytes};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use super::zlib::zlib;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -226,8 +226,8 @@ fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, se
         b.ranged(&["Squad", row, "Health"], at, Kind::I32, 1, most.max(int(at)).max(1));
     }
     b.ranged(&["Squad", row, "Experience"], base + 4 * EXPERIENCE, Kind::I32, 0, i32::MAX.into());
-    b.ranged(&["Squad", row, "Skill points"], base + 4 * SKILL_POINTS, Kind::I32, 0, 9_999);
-    b.ranged(&["Squad", row, "Perks to take"], base + 4 * PERKS_TO_TAKE, Kind::I32, 0, 99);
+    b.ranged(&["Squad", row, "Skill points"], base + 4 * SKILL_POINTS, Kind::I32, 0, OPEN);
+    b.ranged(&["Squad", row, "Perks to take"], base + 4 * PERKS_TO_TAKE, Kind::I32, 0, OPEN);
     // The soldier's own numbers; what armor and effects add is kept apart, in `Modifiers`.
     for (i, name) in SPECIAL.iter().enumerate() {
         b.ranged(&["Squad", row, name], base + 4 * i, Kind::I32, 1, 10);
@@ -242,7 +242,7 @@ fn soldier(b: &mut Builder, w: &[u8], all: &HashMap<usize, Props>, p: &Props, se
         let Some((at, 4)) = bag.get(&format!("ILinkCnt{i}")).copied() else { continue };
         let Some(thing) = id(bag, &format!("ILink{i}")).and_then(|i| all.get(&i)) else { continue };
         let Some(name) = thing.get("Display Name").and_then(|(at, _)| Reader { d: w, at: *at }.text()) else { continue };
-        b.ranged(&["Items", &format!("{} ({row})", unique(&mut things, &item(&name)))], at, Kind::I32, 1, 9_999);
+        b.ranged(&["Items", &format!("{} ({row})", unique(&mut things, &item(&name)))], at, Kind::I32, 1, OPEN);
     }
     Some(())
 }

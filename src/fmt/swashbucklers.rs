@@ -2,7 +2,7 @@
 //! numbers. The block `Backup` holds an earlier copy of the save with its own list, which the
 //! game goes back to after a lost battle, so the money and skill points are set there too.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use memchr::memmem::{find, find_iter};
 
@@ -71,7 +71,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if matches!(name, "HeroStoryStage" | "Epoch") {
                 b.info(&[label], super::spans::u32_at(d, *at));
             } else {
-                b.ranged(&[label], *at, Kind::I32, 0, 2_000_000_000);
+                b.ranged(&[label], *at, Kind::I32, 0, OPEN);
             }
         }
     }

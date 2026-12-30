@@ -6,7 +6,7 @@
 //! The layout and the item names follow the rood-reverse decompilation (CC0), checked against
 //! public saves.
 
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use super::ps1::{is_save, title};
 use crate::tree::TreeDoc;
 
@@ -164,7 +164,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         out
     });
     b.info(&["Info", "Save title"], title(d));
-    b.ranged(&["General", "Times cleared"], TIMES_CLEARED, Kind::U8, 0, 99);
+    b.ranged(&["General", "Times cleared"], TIMES_CLEARED, Kind::U8, 0, OPEN);
     b.mirror(&["General", "Times cleared"], 0x19D);
     // The first page repeats some of these for the list of saves.
     for (name, off, hi, copy) in [("HP", 4, 999, 0x198), ("Max HP", 6, 999, 0x19A), ("MP", 8, 999, 0x1A0), ("Max MP", 0xA, 999, 0x1A2)] {
@@ -173,12 +173,12 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     }
     // Kept twice: the value now and the usual one. Worn equipment is part of both.
     for (name, off) in [("Strength", 0xC), ("Intelligence", 0x10), ("Agility", 0x14)] {
-        b.ranged(&["Ashley", name], PERSON + off + 2, Kind::U16, 1, 999);
+        b.ranged(&["Ashley", name], PERSON + off + 2, Kind::U16, 1, OPEN);
         b.mirror(&["Ashley", name], PERSON + off);
     }
     b.ranged(&["Ashley", "Risk"], PERSON + 0x18, Kind::U16, 0, 100);
     for (k, name) in WEAPON_KINDS.iter().enumerate() {
-        b.ranged(&["Kills", name], KILLS + k * 2, Kind::U16, 0, 9999);
+        b.ranged(&["Kills", name], KILLS + k * 2, Kind::U16, 0, OPEN);
     }
 
     let blade_id = |place: u8| (1..=16).contains(&place).then(|| d[BLADES + (place as usize - 1) * 0x2C] as usize);

@@ -7,7 +7,7 @@
 //! over the block without the checksum itself. Worked out from public saves.
 
 use super::bytes::{le32_or_0, put32};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -21,9 +21,7 @@ const MEMBERS: usize = 0x700;
 const MEMBER: usize = 0x84C;
 const MOST_MEMBERS: usize = 100;
 const NONE: u32 = u32::MAX;
-/// The most that is known from saves.
 const MOST_GIL: i64 = 9_999_999;
-const MOST_EXPERIENCE: i64 = 5_674_852;
 const MOST_ITEMS: i64 = 999;
 
 fn sum(block: &[u8]) -> u32 {
@@ -58,7 +56,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = d[at + 0x10..at + 0x40].split(|c| *c == 0).next().unwrap_or(&[]);
         let Some(name) = std::str::from_utf8(name).ok().filter(|n| !n.is_empty() && id != 0 && id != NONE) else { continue };
         let name = unique(&mut seen, name);
-        b.ranged(&["Mirages", &name, tx("Experience")], at + 4, Kind::U32, 0, MOST_EXPERIENCE);
+        b.ranged(&["Mirages", &name, tx("Experience")], at + 4, Kind::U32, 0, OPEN);
     }
     let mut seen = vec![];
     for at in (BAG.0 + 16..BAG.0 + BAG.1).step_by(8) {

@@ -45,8 +45,8 @@ const SCENES: [&str; 27] = [
 const COLUMNS: [(&str, &str, Kind); 4] = [
     ("levels.dat", "Unlocked", Kind::Tick),
     ("hardlevels.dat", "Unlocked on hard", Kind::Tick),
-    ("highscore", "High score", Kind::Number(0, 99_999_999)),
-    ("hardscore", "High score on hard", Kind::Number(0, 99_999_999)),
+    ("highscore", "High score", Kind::Number(0, i32::MAX as i64)),
+    ("hardscore", "High score on hard", Kind::Number(0, i32::MAX as i64)),
 ];
 
 struct File<'a> {

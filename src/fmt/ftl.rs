@@ -8,7 +8,7 @@
 //! missiles, drone parts and scrap, each crew member's health, skills and records, the reactor
 //! and the level of every system. What follows can't be found without the ship's floor plan.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "FTL saved game";
@@ -191,23 +191,23 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
     b.named(&["Run", "Difficulty"], diff_at, Kind::I32, &["Easy", "Normal", "Hard"])?;
     b.info(&["Run", "Sector"], sector);
-    b.ranged(&["Run", "Ships defeated"], defeated, Kind::I32, 0, 99_999)?;
-    b.ranged(&["Run", "Beacons explored"], explored, Kind::I32, 0, 99_999)?;
-    b.ranged(&["Run", "Scrap collected"], collected, Kind::I32, 0, 9_999_999)?;
-    b.ranged(&["Run", "Crew hired"], hired, Kind::I32, 0, 99_999)?;
+    b.ranged(&["Run", "Ships defeated"], defeated, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Run", "Beacons explored"], explored, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Run", "Scrap collected"], collected, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Run", "Crew hired"], hired, Kind::I32, 0, OPEN)?;
     b.info(&["Ship", "Ship"], format!("{ship_name} ({ship_blueprint})"));
-    b.ranged(&["Ship", "Scrap"], scrap, Kind::I32, 0, 99_999)?;
-    b.ranged(&["Ship", "Fuel"], fuel, Kind::I32, 0, 999)?;
-    b.ranged(&["Ship", "Missiles"], missiles, Kind::I32, 0, 999)?;
-    b.ranged(&["Ship", "Drone parts"], drones, Kind::I32, 0, 999)?;
+    b.ranged(&["Ship", "Scrap"], scrap, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Ship", "Fuel"], fuel, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Ship", "Missiles"], missiles, Kind::I32, 0, OPEN)?;
+    b.ranged(&["Ship", "Drone parts"], drones, Kind::I32, 0, OPEN)?;
     b.ranged(&["Ship", "Hull"], hull, Kind::I32, 1, 30)?;
     for (n, name, race, health, records, skills) in crew {
         let who = format!("{} - {name} ({race})", n + 1);
-        b.ranged(&["Crew", &who, "Health"], health, Kind::I32, 1, 1000)?;
-        b.ranged(&["Crew", &who, "Repairs"], records, Kind::I32, 0, 99_999)?;
-        b.ranged(&["Crew", &who, "Combat kills"], records + 4, Kind::I32, 0, 99_999)?;
-        b.ranged(&["Crew", &who, "Piloted evasions"], records + 8, Kind::I32, 0, 99_999)?;
-        b.ranged(&["Crew", &who, "Jumps survived"], records + 12, Kind::I32, 0, 99_999)?;
+        b.ranged(&["Crew", &who, "Health"], health, Kind::I32, 1, OPEN)?;
+        b.ranged(&["Crew", &who, "Repairs"], records, Kind::I32, 0, OPEN)?;
+        b.ranged(&["Crew", &who, "Combat kills"], records + 4, Kind::I32, 0, OPEN)?;
+        b.ranged(&["Crew", &who, "Piloted evasions"], records + 8, Kind::I32, 0, OPEN)?;
+        b.ranged(&["Crew", &who, "Jumps survived"], records + 12, Kind::I32, 0, OPEN)?;
         for (i, (skill, human, other)) in SKILLS.iter().enumerate() {
             let at = skills + i * 4;
             let now = i64::from(R { d, at }.i32()?);

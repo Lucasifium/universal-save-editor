@@ -10,7 +10,7 @@
 //! a base value beside the value in use. There is no checksum, and numbers have a fixed width, so
 //! they are changed in place.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
 
@@ -225,7 +225,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     for (name, c) in COINS.iter().zip(coins) {
         // Only the coin itself follows the empty field block.
-        b.ranged(&["Party", name], c.from + 4, Kind::I32, 0, 999_999).filter(|_| c.to - c.from == 8)?;
+        b.ranged(&["Party", name], c.from + 4, Kind::I32, 0, OPEN).filter(|_| c.to - c.from == 8)?;
     }
     let mut names: Map<String, Value> = Map::new();
     let mut stacks = Map::new();

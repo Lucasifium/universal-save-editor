@@ -13,7 +13,7 @@
 
 use super::borderlands::{level_xp, xp_level};
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Borderlands save";
@@ -170,9 +170,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Character", "Class"], class);
     b.ranged(&["Character", "Level"], p, Kind::U32, 1, TOP_LEVEL).ok_or_else(bad)?;
-    b.ranged(&["Character", "Experience"], p + 4, Kind::U32, 0, 2_000_000_000).ok_or_else(bad)?;
-    b.ranged(&["Character", "Skill points"], p + 8, Kind::U32, 0, 999).ok_or_else(bad)?;
-    b.ranged(&["Character", "Money"], p + 16, Kind::U32, 0, 2_000_000_000).ok_or_else(bad)?;
+    b.ranged(&["Character", "Experience"], p + 4, Kind::U32, 0, OPEN).ok_or_else(bad)?;
+    b.ranged(&["Character", "Skill points"], p + 8, Kind::U32, 0, OPEN).ok_or_else(bad)?;
+    b.ranged(&["Character", "Money"], p + 16, Kind::U32, 0, OPEN).ok_or_else(bad)?;
     p += 24;
     // Skills: name, level, experience, artifact mode.
     let n = u32_at(d, p).ok_or_else(bad)? as usize;
@@ -203,7 +203,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let pool = pool.rsplit('.').next().unwrap_or(&pool);
         // "Ammo_Combat_Rifle_Pool" is the combat rifle's.
         let pool = pool.trim_start_matches("Ammo_").trim_end_matches("_Pool").replace('_', " ");
-        b.ranged(&["Ammunition", &pool, "Quantity"], q, Kind::F32Int, 0, 9_999);
+        b.ranged(&["Ammunition", &pool, "Quantity"], q, Kind::F32Int, 0, OPEN);
         b.ranged(&["Ammunition", &pool, "Upgrade level"], q + 4, Kind::I32, 0, 9);
         p = q + 8;
     }

@@ -5,7 +5,7 @@
 //! follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::bytes::{le16, le32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 
@@ -85,8 +85,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..MATERIAL_IDS {
         for s in 0..9usize {
             let at = SB + s * LB + 0x2F10 + 2 * i;
-            if (1..=9_999).contains(&le16(&p, at)) {
-                b.ranged(&["Materials", &format!("Material ID {i}"), &format!("Slot {}", s + 1)], at, Kind::U16, 0, 9_999);
+            if le16(&p, at) > 0 {
+                b.ranged(&["Materials", &format!("Material ID {i}"), &format!("Slot {}", s + 1)], at, Kind::U16, 0, OPEN);
             }
         }
     }
@@ -117,7 +117,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Slot 1/Gold", 9_999_999.into()).unwrap();
         doc.set("/Materials/Material ID 2/Slot 1", 9999.into()).unwrap();
-        assert!(doc.set("/Materials/Material ID 2/Slot 1", 10_000.into()).is_err());
+        assert!(doc.set("/Materials/Material ID 2/Slot 1", 5_000_000_000i64.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(unpack(&out).is_some());
     }

@@ -5,7 +5,7 @@
 //! which starts at 0 and isn't inverted.
 
 use super::bytes::{le16_or_0, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::crc32_msb;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -31,7 +31,7 @@ const ITEMS: usize = 0x3524;
 const ITEM: usize = 12;
 const PLACES: usize = 384;
 
-const MOST_PESETAS: i64 = 9_999_999;
+const MOST_PESETAS: i64 = OPEN;
 const MOST_HEALTH: i64 = 2400;
 
 /// Ammunition, and how much of it one place in the case holds.

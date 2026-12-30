@@ -51,14 +51,14 @@ const DECORATIONS: &[u8] = b"\x05SRDZR\x01\x00\x00\x00\x00\x30";
 
 /// What the refinery holds of each thing at most.
 pub const MAX_REFINERY: i64 = 999;
-/// Far above what a day of selling puts on the market (the rare gold plort starts at 25,000).
-const MAX_MARKET: f64 = 100_000.0;
+/// The highest whole number a 32-bit float holds exactly.
+const MAX_MARKET: f64 = 16_777_216.0;
 
 const FIELDS: [(&str, usize, i64); 5] = [
-    ("Newbucks", 12, 999_999_999),
-    ("Health", 0, 1000),
-    ("Energy", 4, 1000),
-    ("Radiation", 8, 1000),
+    ("Newbucks", 12, i32::MAX as i64),
+    ("Health", 0, i32::MAX as i64),
+    ("Energy", 4, i32::MAX as i64),
+    ("Radiation", 8, i32::MAX as i64),
     ("Slime keys", 16, 999),
 ];
 

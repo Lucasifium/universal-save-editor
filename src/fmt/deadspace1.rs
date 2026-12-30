@@ -7,7 +7,7 @@
 //! THIRD_PARTY_NOTICES.md).
 
 use super::deadspace2::{chunks, find, mc02_sum, tag, u32le, MC02};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
 use std::sync::OnceLock;
@@ -73,9 +73,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
     let after = |t: [u8; 4]| find(&d[MC02..], &tag(t)).map(|p| MC02 + p + 24);
     let inventory = after(INVENTORY)?;
-    b.ranged(&["Isaac", "Credits"], inventory + 12, Kind::U32, 0, 999_999)?;
+    b.ranged(&["Isaac", "Credits"], inventory + 12, Kind::U32, 0, OPEN)?;
     if let Some(m) = after(ISAAC) {
-        b.ranged(&["Isaac", "Power nodes"], m + 24, Kind::U32, 0, 999);
+        b.ranged(&["Isaac", "Power nodes"], m + 24, Kind::U32, 0, OPEN);
         b.ranged(&["Isaac", "Health"], m + 12, Kind::F32, 1, 200);
         b.ranged(&["Isaac", "Air"], m + 16, Kind::F32, 0, 130);
         b.ranged(&["Isaac", "Stasis"], m + 20, Kind::F32, 0, 160);

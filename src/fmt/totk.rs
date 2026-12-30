@@ -8,7 +8,7 @@
 //! marcrobledo/savegame-editors (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::totk_armour;
 use super::totk_names::name as item_label;
 use crate::i18n::tx;
@@ -166,7 +166,7 @@ fn gear(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, g: &Gear) {
         b.ranged(&[g.group, &row, "Durability"], l_at + i * 4, Kind::I32, 1, i64::from(i32::MAX));
         let options: Vec<(String, u64)> = g.bonuses.iter().map(|(label, h)| (label.to_string(), *h as u64)).collect();
         b.pick(&[g.group, &row, "Bonus"], k_at + i * 4, Kind::U32, &options);
-        b.ranged(&[g.group, &row, "Bonus value"], v_at + i * 4, Kind::I32, -1, 2_100_000_000);
+        b.ranged(&[g.group, &row, "Bonus value"], v_at + i * 4, Kind::I32, -1, OPEN);
     }
 }
 
@@ -245,7 +245,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Player", "Battery size"], p, Kind::F32Int, 3000, 48_000);
     }
     if let Some(p) = at(PONY_POINTS) {
-        b.ranged(&["Player", "Pony points"], p, Kind::U32, 0, 999_999);
+        b.ranged(&["Player", "Pony points"], p, Kind::U32, 0, OPEN);
     }
     pouch(&mut b, d, &map, "Materials", MATERIAL_NAMES, MATERIAL_STOCK);
     pouch(&mut b, d, &map, "Arrows", ARROW_NAMES, ARROW_STOCK);

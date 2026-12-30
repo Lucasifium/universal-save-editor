@@ -3,7 +3,7 @@
 //! - Recompile: a length byte, the name, then one byte for a tick or four for a number.
 //! - Itorah: a length, the name, a length and a .NET message that holds the one value.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const RECOMPILE: &str = "Recompile save";
@@ -11,7 +11,7 @@ pub const ITORAH: &str = "Itorah save";
 
 /// The label, the game's own name, and the highest number (0 for a tick).
 const RECOMPILE_VALUES: [(&str, &str, &str, i64); 16] = [
-    ("Player", "Bits", "bitsCollected", 999_999),
+    ("Player", "Bits", "bitsCollected", OPEN),
     ("Player", "Jumps in the air", "jumpCount", 999),
     ("Player", "Dashes in the air", "dashCount", 999),
     ("Abilities", "Air jump", "airJump", 0),
@@ -35,8 +35,8 @@ const ITORAH_VALUES: [(&str, &str, Kind, i64); 7] = [
     ("Stamina", "CurrentStamina", Kind::F32Int, 999),
     ("Most stamina", "MaximumStamina", Kind::F32Int, 999),
     ("Life restored by a heal", "CurrentHealAmount", Kind::F32Int, 999),
-    ("Heals left", "CurrentHealCharges", Kind::I32, 99),
-    ("Most heals", "MaximumHealCharges", Kind::I32, 99),
+    ("Heals left", "CurrentHealCharges", Kind::I32, OPEN),
+    ("Most heals", "MaximumHealCharges", Kind::I32, OPEN),
 ];
 
 /// Where the value behind this name starts: the only place the name is at.
@@ -107,7 +107,7 @@ fn read_itorah(d: &[u8]) -> Builder<'_> {
         let count = |at: usize| super::spans::u32_at(d, at + 4);
         let money = d.get(ids + 8 + 6..).is_some_and(|x| x.starts_with(MONEY));
         if money && count(ids) == count(amounts) && d.get(amounts + 8) == Some(&8) {
-            b.ranged(&["Player", "Money"], amounts + 9, Kind::I32, 0, 999_999);
+            b.ranged(&["Player", "Money"], amounts + 9, Kind::I32, 0, OPEN);
         }
     }
     b

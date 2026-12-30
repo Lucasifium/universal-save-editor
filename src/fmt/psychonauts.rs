@@ -4,7 +4,7 @@
 //! The player object's table keeps the same numbers again (`player.stats.arrowheads|701`); that
 //! line is written with the variable.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Psychonauts save";
@@ -14,13 +14,13 @@ const FIELDS: [(&str, &str, i64, Cap); 11] = [
     ("Mental health", "psiHealth", 1, Cap::Of("maxHealth")),
     ("Maximum mental health", "maxHealth", 1, Cap::At(9_999)),
     ("Lives", "dartLives", 0, Cap::At(9_999)),
-    ("Arrowheads", "arrowheads", 0, Cap::At(999)),
+    ("Arrowheads", "arrowheads", 0, Cap::At(OPEN)),
     ("Psi Blast ammo", "psiBlastAmmo", 0, Cap::Of("psiBlastMaxAmmo")),
     ("Maximum Psi Blast ammo", "psiBlastMaxAmmo", 1, Cap::At(55)),
     ("Confusion ammo", "confusionAmmo", 0, Cap::Of("confusionMaxAmmo")),
-    ("PSI Cards", "cardsInInv", 0, Cap::At(99)),
-    ("PSI Challenge Cores", "coresInInv", 0, Cap::At(99)),
-    ("Mental cobwebs", "websInInv", 0, Cap::At(99)),
+    ("PSI Cards", "cardsInInv", 0, Cap::At(OPEN)),
+    ("PSI Challenge Cores", "coresInInv", 0, Cap::At(OPEN)),
+    ("Mental cobwebs", "websInInv", 0, Cap::At(OPEN)),
     ("Brains carried", "totalBrainsHeld", 0, Cap::Shown),
 ];
 
@@ -100,7 +100,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             Cap::Shown => None,
         };
         match high {
-            Some(high) if (0..=99_999).contains(&now) => _ = b.ranged(&["Raz", label], 4 * i, Kind::I32, *low, high.max(now)),
+            Some(high) if now >= 0 => _ = b.ranged(&["Raz", label], 4 * i, Kind::I32, *low, high.max(now)),
             _ => b.info(&["Raz", label], now),
         }
     }

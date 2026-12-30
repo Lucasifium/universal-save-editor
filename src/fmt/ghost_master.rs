@@ -2,7 +2,7 @@
 //! the ghosts it can free, then the haunters of the team in records of 526 bytes. No checksum.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -16,7 +16,7 @@ const HAUNTING_COUNT: usize = 14;
 /// Within a haunting's record, which the numbers of the ghosts follow.
 const SCORE: usize = 0;
 const FINISHED: usize = 24;
-const OPEN: usize = 28;
+const REACHED: usize = 28;
 const GHOSTS: usize = 32;
 const MOST_GHOSTS: usize = 32;
 /// After the hauntings: three numbers and how many haunters come next.
@@ -24,7 +24,7 @@ const TEAM: usize = 12;
 const HAUNTER: usize = 526;
 const NAME: usize = 50;
 const MOST_PLASM: f64 = 99_999.0;
-const MOST_SCORE: i64 = 9_999_999;
+const MOST_SCORE: i64 = OPEN;
 
 struct Save {
     hauntings: Vec<usize>,
@@ -37,14 +37,14 @@ fn walk(d: &[u8]) -> Option<Save> {
         return None;
     }
     let plasm = f32::from_bits(u32_at(d, PLASM)?);
-    if !(0.0..=1e7).contains(&plasm) {
+    if !(0.0..=2e9).contains(&plasm) {
         return None;
     }
     let mut at = HAUNTINGS;
     let mut hauntings = Vec::new();
     for _ in 0..HAUNTING_COUNT {
         let ghosts = u32_at(d, at + GHOSTS)? as usize;
-        if ghosts > MOST_GHOSTS || u32_at(d, at + FINISHED)? > 1 || u32_at(d, at + OPEN)? > 1 {
+        if ghosts > MOST_GHOSTS || u32_at(d, at + FINISHED)? > 1 || u32_at(d, at + REACHED)? > 1 {
             return None;
         }
         hauntings.push(at);
@@ -83,7 +83,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if whole(at + FINISHED) == 1 {
             b.ranged(&["Hauntings", &row, "Score"], at + SCORE, Kind::I32, 0, MOST_SCORE);
         }
-        b.tick(&["Hauntings", &row, "Unlocked"], at + OPEN, Kind::U32, 0);
+        b.tick(&["Hauntings", &row, "Unlocked"], at + REACHED, Kind::U32, 0);
         b.info(&["Hauntings", &row, "Finished"], whole(at + FINISHED) == 1);
     }
     for (i, name) in save.haunters.iter().enumerate() {

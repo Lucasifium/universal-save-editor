@@ -7,7 +7,7 @@
 //! are changed in place.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum};
+use super::fields::{Builder, Checksum, OPEN};
 use super::gff::{Field, Gff};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -64,13 +64,13 @@ fn name_of(g: &Gff, f: &Field) -> Option<String> {
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let g = open(d)?;
     let mut b = Builder::new(d);
-    g.edit(&mut b, &["Geralt", "Orens"], 0, "Gold", 0, 999_999)?;
-    g.edit(&mut b, &["Geralt", "Experience"], 0, "Experience", 0, 9_999_999)?;
+    g.edit(&mut b, &["Geralt", "Orens"], 0, "Gold", 0, OPEN)?;
+    g.edit(&mut b, &["Geralt", "Experience"], 0, "Experience", 0, OPEN)?;
     if let Some(level) = g.int(0, "ExpLevel") {
         b.info(&["Geralt", "Level"], level);
     }
     for (label, key) in [("Bronze talents", "TalentBronze"), ("Silver talents", "TalentSilver"), ("Gold talents", "TalentGold")] {
-        g.edit(&mut b, &["Geralt", label], 0, key, 0, 99);
+        g.edit(&mut b, &["Geralt", label], 0, key, 0, OPEN);
     }
     if let Some((at, kind)) = g.get(0, "CurrentToxicity").and_then(|f| g.number(&f)) {
         b.ranged(&["Geralt", "Toxicity"], at, kind, 0, 100);

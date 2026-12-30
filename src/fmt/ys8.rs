@@ -4,7 +4,7 @@
 //! hsuanpai/Ys8SaveEditor.
 
 use super::bytes::le16;
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use super::ys8_items as items;
 use crate::tree::TreeDoc;
 
@@ -70,14 +70,14 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
 /// Every item with a count that can be changed: list, group, most.
 const COUNTED: [(&str, &[(u16, &str)], i64); 9] = [
     ("Crafting materials", items::MATERIALS, 999),
-    ("Medicine and food", items::MEDICINE, 99),
-    ("Cooking ingredients", items::INGREDIENTS, 99),
-    ("Fish and bait", items::FISH, 99),
-    ("Fish and bait", &[(BAIT, "Bait")], 999),
-    ("Armor and accessories", items::ARMOR, 99),
-    ("Armor and accessories", items::ARMOR_MEN, 99),
-    ("Armor and accessories", items::ARMOR_WOMEN, 99),
-    ("Armor and accessories", items::ARMS, 99),
+    ("Medicine and food", items::MEDICINE, OPEN),
+    ("Cooking ingredients", items::INGREDIENTS, OPEN),
+    ("Fish and bait", items::FISH, OPEN),
+    ("Fish and bait", &[(BAIT, "Bait")], OPEN),
+    ("Armor and accessories", items::ARMOR, OPEN),
+    ("Armor and accessories", items::ARMOR_MEN, OPEN),
+    ("Armor and accessories", items::ARMOR_WOMEN, OPEN),
+    ("Armor and accessories", items::ARMS, OPEN),
 ];
 
 /// What `ids` are called, with an empty slot first when it may be empty.
@@ -100,10 +100,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let accessories = choices(&[items::ACCESSORIES], true);
     for (i, (who, weapons)) in items::PARTY.iter().enumerate() {
         let at = STATS + i * STATS_STRIDE;
-        b.ranged(&["Party", who, "Level"], at, Kind::U32, 1, 99);
-        b.ranged(&["Party", who, "Experience"], at + 20, Kind::F32, 0, 99_999_999);
-        b.ranged(&["Party", who, "Strength"], at + 12, Kind::F32, 0, 9_999);
-        b.ranged(&["Party", who, "Defense"], at + 16, Kind::F32, 0, 9_999);
+        b.ranged(&["Party", who, "Level"], at, Kind::U32, 1, OPEN);
+        b.ranged(&["Party", who, "Experience"], at + 20, Kind::F32, 0, OPEN);
+        b.ranged(&["Party", who, "Strength"], at + 12, Kind::F32, 0, OPEN);
+        b.ranged(&["Party", who, "Defense"], at + 16, Kind::F32, 0, OPEN);
         let own = if ["Laxia", "Ricotta", "Dana"].contains(who) { items::ARMOR_WOMEN } else { items::ARMOR_MEN };
         let (weapons, body) = (choices(&[weapons], true), choices(&[items::ARMOR, own], true));
         let at = EQUIP + i * EQUIP_STRIDE;

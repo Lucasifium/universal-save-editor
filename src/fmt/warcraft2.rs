@@ -3,7 +3,7 @@
 //! at 0x1B4, 0x1F4 and 0x234. What everyone has mined, for the score at the end, is kept in the
 //! same way at 0x426 (gold), 0x466 (lumber) and 0x4A6 (oil). The file has no checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, open_to};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
 
@@ -12,7 +12,8 @@ pub const KIND: &str = "Warcraft II save";
 const COLOURS: [&str; 8] = ["Red", "Blue", "Green", "Purple", "Orange", "Black", "White", "Yellow"];
 const NOW: [(&str, usize); 3] = [("Gold", 0x1F4), ("Lumber", 0x1B4), ("Oil", 0x234)];
 const MINED: [(&str, usize); 3] = [("Gold mined", 0x426), ("Lumber cut", 0x466), ("Oil pumped", 0x4A6)];
-const MOST: i64 = 1_000_000;
+/// More than this is not taken for a save.
+const MOST: u32 = 100_000_000;
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if d.len() < 0x8_0000 || &d[0x28..0x2C] != b"War2" || u32_at(d, 0x2C)? != 169 {
@@ -23,10 +24,10 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.info(&["Name"], name);
     for (i, colour) in COLOURS.iter().enumerate() {
         for (label, at) in NOW {
-            if i64::from(u32_at(d, at + 4 * i)?) > 100 * MOST {
+            if u32_at(d, at + 4 * i)? > MOST {
                 return None;
             }
-            b.ranged(&["Players", colour, label], at + 4 * i, Kind::U32, 0, MOST)?;
+            b.ranged(&["Players", colour, label], at + 4 * i, Kind::U32, 0, open_to(MOST.into()))?;
         }
         for (label, at) in MINED {
             b.info(&["Players", colour, label], u32_at(d, at + 4 * i)?);

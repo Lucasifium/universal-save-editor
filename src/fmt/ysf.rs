@@ -7,7 +7,7 @@
 
 use super::bytes::{le32, put32};
 use super::crc32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
 
@@ -126,16 +126,16 @@ pub(super) fn text(d: &[u8], at: usize, n: usize) -> String {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let p = unpack(d)?;
     let mut b = Builder::new(&p);
-    b.ranged(&["Adol", "Level"], 0x34, Kind::U32, 1, 99);
+    b.ranged(&["Adol", "Level"], 0x34, Kind::U32, 1, OPEN);
     b.mirror(&["Adol", "Level"], 0x298);
-    b.ranged(&["Adol", "Max HP"], 0x38, Kind::U32, 1, 99_999);
+    b.ranged(&["Adol", "Max HP"], 0x38, Kind::U32, 1, OPEN);
     b.mirror(&["Adol", "Max HP"], 0x40);
     // The header's whole numbers are for the load menu; the game plays on with the decimals in the second block
     // (HP, then the most), just before its own gold and level.
     b.mirror_as(&["Adol", "Max HP"], 0x264, Kind::F32Int);
     b.mirror_as(&["Adol", "Max HP"], 0x268, Kind::F32Int);
-    b.ranged(&["Adol", "Experience"], 0x48, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Adol", "Gold"], 0x4C, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Adol", "Experience"], 0x48, Kind::U32, 0, OPEN);
+    b.ranged(&["Adol", "Gold"], 0x4C, Kind::U32, 0, OPEN);
     b.mirror(&["Adol", "Gold"], 0x294);
     b.info(&["Adol", "Play time (frames, 60 per second)"], le32(&p, 0x64));
     b.info(&["Save", "Date"], text(&p, 0x68, 11));

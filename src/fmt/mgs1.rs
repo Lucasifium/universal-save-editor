@@ -4,7 +4,7 @@
 //! The places follow from the memory addresses in the cheat lists on almarsguides.com. The
 //! first Japanese release and the VR training data are laid out differently and are left alone.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::ps1::{is_save, title};
 use crate::tree::TreeDoc;
 
@@ -56,8 +56,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["General", "Maximum health"], HEALTH_MAX, Kind::I16, 1, MAX_LIFE);
     let rows = WEAPONS.iter().enumerate().map(|(i, n)| ("Weapons", *n, AMMO + 2 * i, AMMO_MAX + 2 * i));
     for (group, name, now, most) in rows.chain(SUPPLIES.iter().map(|&(n, now, most)| ("Supplies", n, now, most))) {
-        b.ranged(&[group, name, "Quantity"], now, Kind::I16, -1, 999);
-        b.ranged(&[group, name, "Maximum"], most, Kind::I16, 0, 999);
+        b.ranged(&[group, name, "Quantity"], now, Kind::I16, -1, OPEN);
+        b.ranged(&[group, name, "Maximum"], most, Kind::I16, 0, OPEN);
     }
     for (name, at) in GEAR {
         b.pick(&["Gear", name], at, Kind::U16, &[("No".to_string(), 0xFFFF), ("Yes".to_string(), 1)]);
@@ -93,7 +93,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Weapons/SOCOM/Quantity").unwrap(), -1);
         doc.set("/Weapons/SOCOM/Quantity", 50.into()).unwrap();
         doc.set("/Gear/Stealth", "Yes".into()).unwrap();
-        assert!(doc.set("/Supplies/Ration/Quantity", 1000.into()).is_err());
+        assert!(doc.set("/Supplies/Ration/Quantity", 5_000_000_000i64.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
         assert_eq!(out[AMMO + 2 * COPY..AMMO + 2 * COPY + 2], [50, 0]);

@@ -19830,8 +19830,8 @@ Item stacks
 Items and currencies
 = Objets et monnaies
 
-Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
-= Les noms des objets viennent des données du jeu ; un objet encore inconnu de l'éditeur apparaît comme Item suivi de son numéro. 999 est le maximum que l'éditeur permet.
+Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number.
+= Les noms des objets viennent des données du jeu ; un objet encore inconnu de l'éditeur apparaît comme Item suivi de son numéro.
 
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = Objets par nom de ressource du jeu. Les tailles de pile (flèches, potions) et les charges (baguettes) peuvent être modifiées ; les objets sans l'un ni l'autre affichent –. Les objets ne peuvent pas être ajoutés ici.
@@ -50207,8 +50207,8 @@ Feats and features are shown, not changed: they hang together with class levels 
 Gear and other items
 = Équipement et autres objets
 
-How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999.
-= Combien il y en a dans chaque pile que porte le groupe (potions, parchemins, gemmes, ingrédients), de 1 à 99 999.
+How many are in each stack the party carries (potions, scrolls, gems, ingredients).
+= Combien il y en a dans chaque pile que porte le groupe (potions, parchemins, gemmes, ingrédients).
 
 Level {0} ({1})
 = Niveau {0} ({1})

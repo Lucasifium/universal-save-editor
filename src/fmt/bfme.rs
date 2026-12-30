@@ -3,7 +3,7 @@
 //! current one, with the units that march from mission to mission in every army.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Battle for Middle-earth save";
@@ -20,7 +20,7 @@ const MOST_UNITS: u32 = 1_000;
 const MOST_UPGRADES: u16 = 64;
 /// The highest level seen in play is a hero's 20.
 const MOST_LEVEL: i64 = 20;
-const MOST: i64 = 99_999;
+const MOST: i64 = open_to(9_999_999);
 const SIDES: [&str; 4] = ["Rohan", "Gondor", "Isengard", "Mordor"];
 
 /// A text with its length in a byte, and where it ends.

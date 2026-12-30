@@ -10,7 +10,7 @@
 //!   the last. A check (CRC-16 of 0xC to 0x1E4), lives (u16 at 0x38), and from 0x3C on 5 worlds of 10 scores, each one
 //!   more than it is and 0 for a level that isn't finished.
 
-use super::fields::{read, Builder, Checksum, Kind};
+use super::fields::{read, Builder, Checksum, Kind, OPEN};
 use super::sums::crc16_ccitt;
 use crate::tree::TreeDoc;
 
@@ -19,8 +19,6 @@ pub const GBA: &str = "Super Mario Advance 3 save";
 pub const DS: &str = "Yoshi's Island DS save";
 
 const LIVES: i64 = 999;
-/// The most seen in a save of the DS game, which has no known limit.
-const LIVES_DS: i64 = 218;
 const LEVELS: [&str; 10] = ["Level 1", "Level 2", "Level 3", "Level 4", "Level 5", "Level 6", "Level 7", "Level 8", "Extra level", "Secret level"];
 
 fn half(d: &[u8], at: usize) -> u16 {
@@ -196,7 +194,7 @@ fn ds(d: &[u8]) -> Option<TreeDoc> {
     }
     let at = ds_last(d)?;
     let mut p = Pages { b: Builder::new(d), slot: None, copy: None };
-    p.lives(at + 0x38, LIVES_DS);
+    p.lives(at + 0x38, OPEN);
     for w in 0..5 {
         for (n, level) in LEVELS.iter().enumerate() {
             let at = at + 0x3C + w * 10 + n;

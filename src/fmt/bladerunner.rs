@@ -5,7 +5,7 @@
 //! The layout follows ScummVM's Blade Runner engine, which reads the same files.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -50,11 +50,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = variables(d).ok_or("This is not a Blade Runner save.")?;
     let mut b = Builder::new(d);
     b.info(&["McCoy", "Act"], i32_at(d, SETTINGS + 8).unwrap_or(0));
-    b.ranged(&["McCoy", tx("Chinyen")], at + CHINYEN * 4, Kind::I32, 0, 999_999);
+    b.ranged(&["McCoy", tx("Chinyen")], at + CHINYEN * 4, Kind::I32, 0, OPEN);
     b.pick(&["McCoy", tx("Difficulty")], SETTINGS + 20, Kind::I32, &["Easy", "Medium", "Hard"].map(String::from).into_iter().zip(0..).collect::<Vec<_>>());
     // Plain bullets never run out, so only the two special kinds are counted.
-    b.ranged(&["Ammo", tx("Bullet Bob's rounds")], SETTINGS + 32, Kind::I32, 0, 999);
-    b.ranged(&["Ammo", tx("Izo's rounds")], SETTINGS + 36, Kind::I32, 0, 999);
+    b.ranged(&["Ammo", tx("Bullet Bob's rounds")], SETTINGS + 32, Kind::I32, 0, OPEN);
+    b.ranged(&["Ammo", tx("Izo's rounds")], SETTINGS + 36, Kind::I32, 0, OPEN);
     Ok(b.finish(KIND, Checksum::None))
 }
 

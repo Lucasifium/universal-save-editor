@@ -4,7 +4,7 @@
 //! expansion (version 10). Places are written in the order they were visited,
 //! so the player's own parts in the last one are what the game goes on with.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{elements, get, int_at, props, props4, structs4, text, text_of, u32_at, Props};
 use crate::tree::TreeDoc;
 use flate2::{read::ZlibDecoder, write::ZlibEncoder, Compression};
@@ -27,14 +27,14 @@ const SKILLS: [(&str, &str); 8] = [
 /// Things in the backpack: class, name, and the most to set. The Auto-9 never runs out.
 const ITEMS: [(&str, &str, i64); 9] = [
     ("B_OCP_Battery01_C", "OCP batteries", 5),
-    ("B_AccGrenadePipe_C", "Pipe bombs", 999),
-    ("B_AmmoShotgun_C", "Shotgun shells", 9999),
-    ("B_AmmoRifle_C", "Rifle rounds", 9999),
-    ("B_AmmoGrenade_C", "Launcher grenades", 9999),
-    ("B_AmmoSmall_MetaHuman_C", "Small-calibre rounds", 9999),
-    ("B_AmmoSmg_C", "Submachine gun rounds", 9999),
-    ("B_AmmoCobra_C", "Cobra assault cannon rounds", 9999),
-    ("B_AmmoGattlingGun_C", "Minigun rounds", 9999),
+    ("B_AccGrenadePipe_C", "Pipe bombs", OPEN),
+    ("B_AmmoShotgun_C", "Shotgun shells", OPEN),
+    ("B_AmmoRifle_C", "Rifle rounds", OPEN),
+    ("B_AmmoGrenade_C", "Launcher grenades", OPEN),
+    ("B_AmmoSmall_MetaHuman_C", "Small-calibre rounds", OPEN),
+    ("B_AmmoSmg_C", "Submachine gun rounds", OPEN),
+    ("B_AmmoCobra_C", "Cobra assault cannon rounds", OPEN),
+    ("B_AmmoGattlingGun_C", "Minigun rounds", OPEN),
 ];
 
 pub fn looks(d: &[u8]) -> bool {
@@ -115,7 +115,7 @@ fn read(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
     if let Some(at) = int_at(&player, "ExpLevel") {
         b.info(&["Murphy", "Level"], super::fields::read(d, at, Kind::I32, false)?);
     }
-    b.ranged(&["Murphy", "Free skill points"], int_at(&player, "FreeSkillPoints")?, Kind::I32, 0, 99);
+    b.ranged(&["Murphy", "Free skill points"], int_at(&player, "FreeSkillPoints")?, Kind::I32, 0, OPEN);
     let skills = structs(d, &player, "AttributeCache")?;
     for (id, name) in SKILLS {
         let of = skills.iter().find(|s| text_of(d, s, "AttributeName").as_deref() == Some(id));

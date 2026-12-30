@@ -6,7 +6,7 @@
 //! Hashes, item ids, English names and limits after marcrobledo/savegame-editors (MIT; names
 //! datamined by MrCheeze, see THIRD_PARTY_NOTICES.md).
 
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -212,13 +212,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Player", "Korok seeds found"], p, Kind::U32, 0, 900);
     }
     if let Some(&p) = ent.get(&0x54679940) {
-        b.ranged(&["Player", "Hinox defeated"], p, Kind::U32, 0, 99_999);
+        b.ranged(&["Player", "Hinox defeated"], p, Kind::U32, 0, OPEN);
     }
     if let Some(&p) = ent.get(&0x698266be) {
-        b.ranged(&["Player", "Talus defeated"], p, Kind::U32, 0, 99_999);
+        b.ranged(&["Player", "Talus defeated"], p, Kind::U32, 0, OPEN);
     }
     if let Some(&p) = ent.get(&0x441b7231) {
-        b.ranged(&["Player", "Molduga defeated"], p, Kind::U32, 0, 99_999);
+        b.ranged(&["Player", "Molduga defeated"], p, Kind::U32, 0, OPEN);
     }
     if let Some(&p) = ent.get(&0x73c29681) {
         b.ranged(&["Player", "Play time (seconds)"], p, Kind::U32, 0, 4_000_000_000);
@@ -259,7 +259,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // The charges of the three champion abilities that have more than one.
     for (name, hash) in [("Urbosa's Fury", 0x97f925c3u32), ("Daruk's Protection", 0xf1cf4807), ("Revali's Gale", 0xfda0cde4)] {
         if let Some(&p) = ent.get(&hash) {
-            b.ranged(&["Champion abilities", name, "Uses left"], p, Kind::U32, 0, 99);
+            b.ranged(&["Champion abilities", name, "Uses left"], p, Kind::U32, 0, OPEN);
         }
     }
     if let (Some(&names), Some(&bond)) = (ent.get(&0x7b74e117), ent.get(&0xe1a0ca54)) {

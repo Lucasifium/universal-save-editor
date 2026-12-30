@@ -4,7 +4,7 @@
 //! the state of the game, which starts with everyone's minerals and gas.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::implode::{explode, implode};
 use crate::tree::TreeDoc;
 
@@ -13,7 +13,7 @@ pub const KIND: &str = "StarCraft save";
 const BLOCK: usize = 8192;
 const PLAYERS: usize = 12 * 36;
 const STATE: usize = 96_000;
-const MOST: i64 = 1_000_000;
+const MOST: i64 = OPEN;
 const RACES: [&str; 3] = ["Zerg", "Terran", "Protoss"];
 
 /// The checksum here is a CRC-32 without the last step, which turns all its bits over.

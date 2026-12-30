@@ -7,7 +7,7 @@
 //! (alfizari, Apache-2.0); the item names come from that project's list.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use hmac::{Hmac, Mac};
@@ -237,7 +237,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let n = seen.entry(name.clone()).or_insert(0);
         *n += 1;
         let label = if *n > 1 { format!("{name} #{n}") } else { name };
-        b.ranged(&["Inventory", cat, &label, "Quantity"], *at, Kind::U32, 0, 99_999);
+        b.ranged(&["Inventory", cat, &label, "Quantity"], *at, Kind::U32, 0, OPEN);
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Quantity of every weapon, costume, accessory, bullet and material in the inventory, found by scanning for the item codes. Weapon memory chips are not editable yet.")))
 }

@@ -26,7 +26,7 @@ const GEAR: [(&str, &str); 11] = [
     ("WeaponTwo", "two-handed"),
     ("Artefact", "artefact"),
 ];
-const MOST_ITEMS: i64 = 99;
+const MOST_ITEMS: i64 = i32::MAX as i64;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"GVAS") && super::find_bytes(&d[..d.len().min(16 << 10)], CLASS).is_some()

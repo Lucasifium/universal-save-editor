@@ -72,11 +72,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(at) = number(d, &hero, "name", 1) {
         t.show(&["Hero", "Name"], String::from_utf8_lossy(&d[at]).trim_matches('"'));
     }
-    t.whole(&["Hero", "Memory"], number(d, &hero, "memory", 1), 0, 99_999_999);
+    t.whole(&["Hero", "Memory"], number(d, &hero, "memory", 1), 0, i32::MAX.into());
     // The healing item (the "HealthPotion" of the bag) is filled up to this at every rest.
-    t.whole(&["Hero", "Heroic Icon charges"], number(d, &hero, "maxIconUses", 1), 1, 99);
+    t.whole(&["Hero", "Heroic Icon charges"], number(d, &hero, "maxIconUses", 1), 1, i32::MAX.into());
     for (label, name) in STATS {
-        t.whole(&["Stats", label], number(d, &hero, name, 1), 1, 99);
+        t.whole(&["Stats", label], number(d, &hero, name, 1), 1, i32::MAX.into());
     }
     let bag = memmem::find(&d[hero.clone()], b"\n    \"inventory\": [").map(|i| hero.start + i);
     if let Some(bag) = bag {
@@ -90,7 +90,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let Some(name) = item_name(String::from_utf8_lossy(&d[id]).trim_matches('"')) else { continue };
             let copies = names.entry(name.clone()).and_modify(|n| *n += 1).or_insert(1);
             let row = if *copies == 1 { name } else { format!("{name} ({copies})") };
-            t.whole(&["Items", &row], number(d, &one, "uses", 3), 1, 99);
+            t.whole(&["Items", &row], number(d, &one, "uses", 3), 1, i32::MAX.into());
         }
     }
     Ok(t.finish("The Last Hero of Nostalgaia save"))

@@ -8,7 +8,7 @@
 //! The order of the values follows serpentiem/ddmk (facts only) and, for the PC, dmc3-save-converter
 //! (MIT), checked against public saves.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Devil May Cry 3 (PlayStation 2) save";
@@ -82,7 +82,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let slot = format!("Slot {n}");
         let vergil = d[at + weapons] >= 0x0B;
         b.info(&["Slots", &slot, "Character"], if vergil { "Vergil" } else { "Dante" });
-        b.ranged(&["Slots", &slot, "Red orbs"], at + 4, Kind::U32, 0, 999_999_999);
+        b.ranged(&["Slots", &slot, "Red orbs"], at + 4, Kind::U32, 0, OPEN);
         b.ranged(&["Slots", &slot, "Health"], at + health, Kind::F32Int, 1, 20_000);
         // The Devil Trigger gauge is the next number: 3,000 with the power, and 1,000 more for each
         // purple orb. The orbs among the items are only the count of them.

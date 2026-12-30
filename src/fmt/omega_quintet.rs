@@ -2,7 +2,7 @@
 //! numbers at fixed places. The bag is a row of records with the item's id and how many there are.
 
 use super::bytes::le32_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::omega_quintet_items::{EQUIPMENT, ITEMS, MATERIALS, WEAPONS};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
@@ -39,7 +39,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not an Omega Quintet save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Money"], MONEY, Kind::U32, 0, 999_999_999);
+    b.ranged(&["Party", "Money"], MONEY, Kind::U32, 0, OPEN);
     if le32_or_0(d, MONEY_COPY) == le32_or_0(d, MONEY) {
         b.mirror(&["Party", "Money"], MONEY_COPY);
     }
@@ -49,10 +49,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if !named || le32_or_0(d, at + LEVEL) == 0 {
             continue;
         }
-        b.ranged(&["Characters", who, "Level"], at + LEVEL, Kind::U32, 1, 999);
-        b.ranged(&["Characters", who, "Experience"], at + EXPERIENCE, Kind::U32, 0, 999_999_999);
-        b.ranged(&["Characters", who, "HP"], at + HP, Kind::U32, 1, 99_999);
-        b.ranged(&["Characters", who, "SP"], at + SP, Kind::U32, 0, 99_999);
+        b.ranged(&["Characters", who, "Level"], at + LEVEL, Kind::U32, 1, OPEN);
+        b.ranged(&["Characters", who, "Experience"], at + EXPERIENCE, Kind::U32, 0, OPEN);
+        b.ranged(&["Characters", who, "HP"], at + HP, Kind::U32, 1, OPEN);
+        b.ranged(&["Characters", who, "SP"], at + SP, Kind::U32, 0, OPEN);
     }
     let mut seen = HashSet::new();
     for at in (0..MOST_ENTRIES).map(|i| BAG + i * ENTRY).take_while(|at| le32_or_0(d, *at) != 0) {

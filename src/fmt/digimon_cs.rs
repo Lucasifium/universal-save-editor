@@ -11,7 +11,7 @@
 //! One file of the later versions holds both stories, each with a party, items and money of its own.
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -122,7 +122,7 @@ fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
         return;
     }
     let money = s.money - less;
-    b.ranged(&["Stories", s.name, "Yen"], money, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Stories", s.name, "Yen"], money, Kind::U32, 0, OPEN);
     // The sleuth rank in the first story, the hacker rank in the second.
     b.info(&["Stories", s.name, "Rank"], le32(p, money + 8));
     b.ranged(&["Stories", s.name, "Party memory"], money + 12, Kind::U32, 0, 255);
@@ -140,9 +140,9 @@ fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
     for at in (0..s.slots).map(|i| s.items - less + i * ITEM) {
         // Only things that stack: supplies, equipment and farm goods. Key items and medals stay as they are.
         let (used, kind, id) = (p[at] & 1 == 1, le32(p, at + 8), le32(p, at + 12));
-        if used && kind <= 2 && (1..=99).contains(&p[at + 20]) {
+        if used && kind <= 2 && p[at + 20] > 0 {
             let row = super::fields::unique(&mut seen, &name("I", id));
-            b.ranged(&["Items", s.name, &row], at + 20, Kind::U8, 1, 99);
+            b.ranged(&["Items", s.name, &row], at + 20, Kind::U8, 1, OPEN);
         }
     }
 }

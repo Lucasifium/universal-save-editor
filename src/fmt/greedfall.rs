@@ -15,7 +15,7 @@
 //! Of Orcs and Men, the oldest, has two heroes, the orc `orp` and the goblin `gop`, and no money.
 
 use super::bytes::size_be_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use flate2::read::GzDecoder;
 use std::collections::HashMap;
@@ -453,7 +453,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut seen = vec![];
         for (id, at) in &party {
             if let Some(name) = supply(id).filter(|n| !seen.contains(n)) {
-                b.ranged(&["Supplies", &name], *at, Kind::I32, 0, 9_999);
+                b.ranged(&["Supplies", &name], *at, Kind::I32, 0, OPEN);
                 seen.push(name);
             }
         }

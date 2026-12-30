@@ -7,7 +7,7 @@
 //! the same image with 0x20 more bytes ahead of the statistics and 0x230 ahead of the player.
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Saints Row: The Third save";
@@ -52,10 +52,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Player", "Cash (in cents)"], player + 0x4A70, Kind::U32, 0, 2_000_000_000);
     b.ranged(&["Player", "Crib money stash (in cents)"], player + 0x4F58, Kind::U32, 0, 2_000_000_000);
     b.ranged(&["Player", "Respect level"], player + 0x4420, Kind::U32, 0, 50);
-    b.ranged(&["Player", "Respect in this level"], player + 0x441C, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Player", "Total respect"], player + 0x4418, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Statistics", "Barnstorms found"], game + 0x3F0, Kind::U32, 0, 99);
-    b.ranged(&["Statistics", "Stunt jumps found"], game + 0x3F8, Kind::U32, 0, 99);
+    b.ranged(&["Player", "Respect in this level"], player + 0x441C, Kind::U32, 0, OPEN);
+    b.ranged(&["Player", "Total respect"], player + 0x4418, Kind::U32, 0, OPEN);
+    b.ranged(&["Statistics", "Barnstorms found"], game + 0x3F0, Kind::U32, 0, OPEN);
+    b.ranged(&["Statistics", "Stunt jumps found"], game + 0x3F8, Kind::U32, 0, OPEN);
     b.ranged(&["Game", "Difficulty index"], game + 0x2B64, Kind::U32, 0, 2);
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Cash is in cents (500000 is $5,000). Changing the respect level alone doesn't change the respect the game thinks you have earned, so set total respect with it.")))
 }

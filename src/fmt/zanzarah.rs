@@ -2,7 +2,7 @@
 //! each scene, then the cards: items, spells and fairies. The layout follows Helco/zzio (MIT, see
 //! THIRD_PARTY_NOTICES).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -90,11 +90,11 @@ fn fill(b: &mut Builder, d: &[u8]) -> Option<()> {
         r.skip(5)?;
         match kind {
             ITEM if id == GOLD => {
-                b.ranged(&["Bag", "Gold"], amount, Kind::U32, 0, 99_999);
+                b.ranged(&["Bag", "Gold"], amount, Kind::U32, 0, OPEN);
             }
             ITEM => {
                 if let Some((_, name)) = ITEMS.iter().find(|x| x.0 == id) {
-                    b.ranged(&["Items", name], amount, Kind::U32, 1, 99);
+                    b.ranged(&["Items", name], amount, Kind::U32, 1, OPEN);
                 }
             }
             SPELL => {

@@ -4,7 +4,7 @@
 //! and a count. Some items keep notes of their own after the count.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Anachronox save";
@@ -63,13 +63,13 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = party(d).ok_or("This is not an Anachronox save.")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Money"], at + 12, Kind::U32, 0, 999_999);
+    b.ranged(&["Party", "Money"], at + 12, Kind::U32, 0, OPEN);
     b.info(&["Party", "Members"], u32_at(d, at + 16).unwrap_or(0));
     // The gear of each member comes first and varies in size, so look for the list that ends well.
     let carried = (at + 20..at + 40_000).take_while(|p| *p < d.len()).find_map(|p| items(d, p));
     for (item, count) in carried.unwrap_or_default() {
         if SUPPLIES.contains(&item.as_str()) {
-            b.ranged(&["Supplies", &item], count, Kind::U32, 1, 999);
+            b.ranged(&["Supplies", &item], count, Kind::U32, 1, OPEN);
         } else {
             b.info(&["Other items", &item], u32_at(d, count).unwrap_or(0));
         }

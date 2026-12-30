@@ -2,7 +2,7 @@
 //! 76 bytes: a name in 64 bytes, 0 for a decimal or 1 for a whole number, the value and the
 //! value a new profile starts with. The last four bytes are a CRC-32 of everything before them.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const MAGIC: &[u8] = b"ENP2VN02";
@@ -44,7 +44,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         ("Treasures found", "player_NOfTreasures"),
     ] {
         if let Some(at) = number(d, name) {
-            b.ranged(&[label], at, Kind::I32, 0, 9_999_999);
+            b.ranged(&[label], at, Kind::I32, 0, OPEN);
         }
     }
     if b.is_empty() {

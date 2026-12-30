@@ -6,7 +6,7 @@
 
 use super::bytes::{le16, le32};
 use super::falcom_bag::Records;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sky_items::{SC, SKY, THIRD};
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -18,7 +18,7 @@ pub const KIND_THIRD: &str = "Trails in the Sky the 3rd save";
 pub const KINDS: [&str; 3] = [KIND_SKY, KIND_SC, KIND_THIRD];
 
 const MIRA_CAP: i64 = 9_999_999;
-const SEPITH_CAP: i64 = 9_999;
+const SEPITH_CAP: i64 = OPEN;
 /// No character of a save goes beyond this level.
 const LEVEL_MOST: u16 = 200;
 

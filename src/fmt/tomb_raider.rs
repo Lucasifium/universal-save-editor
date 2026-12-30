@@ -4,15 +4,15 @@
 //! objects of the level, whose number differs; it is found by what it must hold.
 //! Offsets as documented by TRR-SaveMaster (JulianOzelRose); facts only.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, open_to};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
 
 pub const KIND: &str = "Tomb Raider I-III Remastered save";
 pub const KIND_LATER: &str = "Tomb Raider IV-VI Remastered save";
 const SLOTS: usize = 32;
-/// Well above anything a playthrough collects; saves with more keep their number.
-const MOST_AMMO: i64 = 10_000;
+/// Two bytes, whose highest number means that it never runs out.
+const MOST_AMMO: i64 = 65_534;
 
 /// A gun: its name, its bit (or its byte), its place among the stored ammunition and how far its
 /// second number is into that block.
@@ -276,7 +276,7 @@ impl Shown {
             let each = if gun.0 == "Shotgun" { 6 } else { 1 };
             if slot.live.is_some() {
                 self.cell(d, [t, GUNS, &row, gun.0], slot.guns, Keep::Bit(gun.1), 1)?;
-                self.cell(d, [t, AMMO, &row, gun.0], ammo, Keep::Rounds(each), MOST_AMMO)?;
+                self.cell(d, [t, AMMO, &row, gun.0], ammo, Keep::Rounds(each), open_to(MOST_AMMO / each))?;
             } else {
                 self.fact([t, GUNS, &row, gun.0], slot.has(d, gun));
                 self.fact([t, AMMO, &row, gun.0], read(d, ammo, Keep::Rounds(each))?);
@@ -291,7 +291,7 @@ impl Shown {
         let Some(row) = Self::row(rows, int(d, from)?, int(d, from + 4)?, level, game.levels)? else { return Some(()) };
         let t = game.title;
         for (name, at) in [("Small medipacks", 0x1BA), ("Large medipacks", 0x1BC), ("Flares", 0x1BE)] {
-            self.cell(d, [t, SUPPLIES, &row, name], from + at, Keep::Rounds(1), MOST_AMMO)?;
+            self.cell(d, [t, SUPPLIES, &row, name], from + at, Keep::Rounds(1), open_to(MOST_AMMO))?;
         }
         self.cell(d, [t, SUPPLIES, &row, "New Game+"], from + 0x18, Keep::Int, 1)?;
         self.fact([t, SUPPLIES, &row, "Time"], clock(int(d, from + 0x22C)? / 30));
@@ -306,7 +306,7 @@ impl Shown {
             }
         }
         for &(name, at, each) in game.ammo {
-            self.cell(d, [t, AMMO, &row, name], from + at, Keep::Rounds(each), MOST_AMMO)?;
+            self.cell(d, [t, AMMO, &row, name], from + at, Keep::Rounds(each), open_to(MOST_AMMO / each))?;
         }
         Some(())
     }

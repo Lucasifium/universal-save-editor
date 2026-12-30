@@ -3,7 +3,7 @@
 //! the values of the whole game stand the chapters, then the checkpoints passed on the way.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use sha1::{Digest, Sha1};
@@ -14,8 +14,8 @@ const SUM: usize = 20;
 const NAMES: usize = 432;
 /// The game's saves hold 48 names, 17 chapters and 157 checkpoints.
 const MOST: usize = 2_000;
-const MOST_ORBS: i64 = 99_999_999;
-const MOST_AMMO: i64 = 99;
+const MOST_ORBS: i64 = OPEN;
+const MOST_AMMO: i64 = OPEN;
 
 /// A text with its length in front and a zero at the end.
 fn text(d: &[u8], at: usize) -> Option<(&str, usize)> {
@@ -193,7 +193,7 @@ mod tests {
         assert_eq!((&doc.view["Monkey"]["Tech orbs"], &doc.view["Monkey"]["Combat upgrades"]), (&1_200.into(), &3.into()));
         doc.set("/Monkey/Tech orbs", 50_000.into()).unwrap();
         doc.set("/Chapters/4/Plasma ammo", 99.into()).unwrap();
-        assert!(doc.set("/Chapters/4/Stun ammo", 100.into()).is_err());
+        assert!(doc.set("/Chapters/4/Stun ammo", 5_000_000_000i64.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         let back = parse(&out).unwrap();

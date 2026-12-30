@@ -29,7 +29,7 @@
 
 use super::bytes::u32_at;
 use super::crc32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN, open_to};
 use super::rdr2_labels::item as item_name;
 use crate::apollo::hash::jenkins_oaat;
 use crate::tree::TreeDoc;
@@ -147,8 +147,8 @@ const RDR1_SUPPLIES: &[(&str, &str)] = &[
     ("bait", "Bait"),
     ("edible_meat", "Edible Meat"),
 ];
-/// Most of one consumable the screen lets you set.
-pub const RDR1_SUPPLY_MAX: i64 = 99;
+/// How many of one consumable you can carry isn't known.
+pub const RDR1_SUPPLY_MAX: i64 = OPEN;
 
 /// Other things the inventory can hold, listed (read-only) under their names.
 const RDR1_OWNED: &[(&str, &str)] = &[
@@ -250,7 +250,7 @@ pub fn parse_1(d: &[u8]) -> Option<TreeDoc> {
         let f = |c: usize| f32::from_le_bytes(d[s.at + c * 8..s.at + c * 8 + 4].try_into().unwrap());
         // Undead Nightmare leaves these at -1: they aren't used there.
         if f(1) >= 0.0 {
-            b.ranged(&["John", "Money ($)"], s.at + 8, Kind::CentsF32, 0, 99_999);
+            b.ranged(&["John", "Money ($)"], s.at + 8, Kind::CentsF32, 0, OPEN);
             b.ranged(&["John", "Honor"], s.at + 16, Kind::F32Int, -10_000, 10_000);
             b.ranged(&["John", "Fame"], s.at + 32, Kind::F32Int, 0, 10_000);
             any = true;
@@ -1004,11 +1004,11 @@ fn post_2(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result
 /// Most of one item the screen lets you set: the stack size items reach with the Legend of
 /// the East satchel.
 pub const RDR2_STACK_MAX: i64 = 99;
-/// Most bonding XP the screen lets a horse have. A horse with the highest stats reaches
+/// The most bonding XP isn't known. A horse with the highest stats reaches
 /// bonding level 4 at 2,450 (others sooner); real saves keep counting a little past that.
-pub const RDR2_BONDING_MAX: i64 = 9_999;
-/// Most ammunition of one type the screen lets you set.
-pub const RDR2_AMMO_MAX: i64 = 999;
+pub const RDR2_BONDING_MAX: i64 = OPEN;
+/// How much ammunition of one type you can carry depends on the satchels and belts.
+pub const RDR2_AMMO_MAX: i64 = open_to(i32::MAX as i64);
 
 pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
     if !looks_2(p) || !plain_2(p) || !checks_ok(p) {
@@ -1038,7 +1038,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             .map(|(_, _, _, m)| m[2] + 4)
             .collect();
         if let [at] = hits[..] {
-            b.ranged(&["Arthur", "Cash ($)"], at, Kind::CentsI32, 0, 9_999_999);
+            b.ranged(&["Arthur", "Cash ($)"], at, Kind::CentsI32, 0, OPEN);
             any = true;
         }
     }
@@ -1101,7 +1101,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
         if let (Some(at), Some(st)) = (scalar(4283 + 325, 5), s.stat(&stats, "GANG_SAVINGS_CASH")) {
             let v = be32(p, at)? as i32;
             if v >= 0 && be32(p, st) == be32(p, at) {
-                b.ranged(&["Camp", "Camp funds ($)"], at, Kind::CentsI32, 0, 9_999_999);
+                b.ranged(&["Camp", "Camp funds ($)"], at, Kind::CentsI32, 0, OPEN);
                 b.mirror(&["Camp", "Camp funds ($)"], st);
             }
         }
@@ -1410,7 +1410,7 @@ mod tests {
         let again = parse_1(&out).unwrap();
         assert_eq!(again.view.pointer("/John/Money ($)"), Some(&serde_json::json!(9999.99)));
         assert_eq!(again.view.pointer("/Supplies/Snake Oil"), Some(&serde_json::json!(99)));
-        assert!(doc.set("/Supplies/Snake Oil", serde_json::json!(100)).is_err());
+        assert!(doc.set("/Supplies/Snake Oil", serde_json::json!(5_000_000_000i64)).is_err());
     }
 
     /// A save of two chunks, each one frame with a single block of 16 bytes.

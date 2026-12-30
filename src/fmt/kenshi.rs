@@ -8,7 +8,7 @@ pub use bags::left_over;
 pub use world::{subjects, Subject};
 
 use super::bytes::{ReadBytes, i32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -310,11 +310,11 @@ pub fn parse_platoon(d: &[u8]) -> Result<TreeDoc, String> {
             for (i, part) in PARTS.iter().enumerate() {
                 if let Some(at) = med.float(&format!("flesh{i}")) {
                     // A lost limb reads far below zero.
-                    b.ranged(&["Members", m, "Health", part], at, Kind::F32, -1000, 1000);
+                    b.ranged(&["Members", m, "Health", part], at, Kind::F32, -1000, OPEN);
                 }
             }
             // "hung" is how fed the character is, a hundredth of the game's number: 3 for its 300.
-            for (k, label, lo, hi) in [("blood", "Blood", 0, 1000), ("bleeding", "Bleeding", 0, 1000), ("hung", "Hunger (3 is fed, 0 is starving)", 0, 1000), ("KO", "Knocked out (time)", 0, 1000)] {
+            for (k, label, lo, hi) in [("blood", "Blood", 0, OPEN), ("bleeding", "Bleeding", 0, OPEN), ("hung", "Hunger (3 is fed, 0 is starving)", 0, OPEN), ("KO", "Knocked out (time)", 0, OPEN)] {
                 if let Some(at) = med.float(k) {
                     b.ranged(&["Members", m, "Condition", label], at, Kind::F32, lo, hi);
                 }

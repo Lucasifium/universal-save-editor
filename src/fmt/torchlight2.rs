@@ -12,7 +12,7 @@
 //! Older saves (version 0x40) are laid out differently and aren't read.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -250,15 +250,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Progress", k], r.pos, Kind::I32, lo, hi);
         r.take(4)?;
     }
-    b.ranged(&["Health and mana", "Health"], r.pos, Kind::F32, 1, 1_000_000);
+    b.ranged(&["Health and mana", "Health"], r.pos, Kind::F32, 1, OPEN);
     r.take(4 + 4 + 4)?;
-    b.ranged(&["Health and mana", "Mana"], r.pos, Kind::F32, 0, 1_000_000);
+    b.ranged(&["Health and mana", "Mana"], r.pos, Kind::F32, 0, OPEN);
     r.take(4 + 4 + 12)?;
     let play = f32::from_le_bytes(r.take(4)?.try_into().unwrap());
     b.info(&["Hero", "Play time (seconds)"], play.round() as i64);
     r.take(4)?;
     for k in ["Attribute points", "Skill points"] {
-        b.ranged(&["Points", k], r.pos, Kind::I32, 0, 10_000);
+        b.ranged(&["Points", k], r.pos, Kind::I32, 0, OPEN);
         r.take(4)?;
     }
     r.take(48)?;
@@ -274,7 +274,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     r.take(28)?;
     for k in ["Strength", "Dexterity", "Vitality", "Focus"] {
-        b.ranged(&["Stats", k], r.pos, Kind::I32, 0, 100_000);
+        b.ranged(&["Stats", k], r.pos, Kind::I32, 0, OPEN);
         r.take(4)?;
     }
     b.ranged(&["Progress", "Gold"], r.pos, Kind::I32, 0, i32_max);
@@ -301,7 +301,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let n = seen.entry(name.clone()).or_default();
             *n += 1;
             let label = if *n > 1 { format!("{name} ({n})") } else { name };
-            b.ranged(&["Items", &label], at, Kind::I32, 1, 100_000);
+            b.ranged(&["Items", &label], at, Kind::I32, 1, OPEN);
         }
     }
     Ok(b.finish("Torchlight II character", Checksum::None).with_note(

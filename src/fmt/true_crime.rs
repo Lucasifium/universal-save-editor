@@ -1,7 +1,7 @@
 //! True Crime: New York City saves (`slot00` and on, no extension): 3,568 bytes without a check
 //! value, with the money near the start.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "True Crime New York City save";
@@ -13,7 +13,7 @@ const RANK: usize = 48;
 /// Two numbers that are the same in every save.
 const MARK: usize = 2216;
 
-const MONEY_MOST: i64 = 9_999_999;
+const MONEY_MOST: i64 = OPEN;
 
 fn le(d: &[u8], at: usize) -> i64 {
     i32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes")).into()
@@ -49,7 +49,7 @@ mod tests {
         (d[RANK], d[RANK + 4]) = (5, 6);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Marcus/Money", 10_000_000.into()).is_err());
+        assert!(doc.set("/Marcus/Money", 5_000_000_000i64.into()).is_err());
         doc.set("/Marcus/Money", 9_999_999.into()).unwrap();
         d[MONEY..MONEY + 4].copy_from_slice(&9_999_999i32.to_le_bytes());
         assert_eq!(doc.to_bytes().unwrap(), d);

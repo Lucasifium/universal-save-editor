@@ -19,7 +19,7 @@
 //! port of FreeSO's NBRS reader.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -153,7 +153,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if let Some(v) = i32_at(d, c.body + 24) {
             b.info(&["Families", fam, "House value"], v as i64);
         }
-        b.ranged(&["Families", fam, "Family friends"], c.body + 28, Kind::I32, 0, 999);
+        b.ranged(&["Families", fam, "Family friends"], c.body + 28, Kind::I32, 0, OPEN);
         for m in 0..members {
             let Some(guid) = i32_at(d, c.body + 40 + 4 * m).map(|g| g as u32) else { break };
             let Some(sim) = by_guid.get(&guid) else { continue };

@@ -17,7 +17,7 @@ const NONE: &str = "EItemType::ITEM_ID_NONE";
 /// The most the ring menu takes of one item.
 const RING_MOST: i64 = 9;
 /// The most this editor puts in the bag.
-const MOST: i64 = 99;
+const MOST: i64 = i32::MAX as i64;
 /// The most of the items that raise a stat for good: the game hands out no more than ten of each.
 const MOST_SERUM: i64 = 10;
 

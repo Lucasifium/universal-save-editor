@@ -3,7 +3,7 @@
 //! member is its number in the list of names, `FF FF` and the value. The number is changed in
 //! place, so the text keeps its length.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
 use base64::{engine::general_purpose::STANDARD, Engine};
@@ -12,7 +12,7 @@ use std::ops::Range;
 pub const KIND: &str = "République save";
 /// `\x06SerV10\0` as Base64, up to the last whole letter.
 const START: &[u8] = b"BlNlclYxMA";
-const MOST: i64 = 99_999;
+const MOST: i64 = OPEN;
 
 fn text(d: &[u8]) -> Option<Range<usize>> {
     let from = super::find_bytes(d.get(..64.min(d.len()))?, START)?;
@@ -97,7 +97,7 @@ mod tests {
         assert_eq!(doc.view, json!({"Currency": 100, "Hacker level": 4}));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Currency", json!(25_000)).unwrap();
-        assert!(doc.set("/Currency", json!(100_000)).is_err());
+        assert!(doc.set("/Currency", json!(5_000_000_000i64)).is_err());
         let new = doc.to_bytes().unwrap();
         assert_eq!(new.len(), d.len());
         assert_eq!(parse(&new).unwrap().view["Currency"], json!(25_000));

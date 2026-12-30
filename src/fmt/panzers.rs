@@ -3,7 +3,7 @@
 //! time, as they go on to the next one once it is won, and then the battlefield. No checksum.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND_ONE: &str = "Codename: Panzers Phase One save";
@@ -20,8 +20,8 @@ const MOST_UNITS: u32 = 500;
 /// Units carry others, and those carry nothing in turn.
 const DEEPEST: u8 = 6;
 /// A hundred points for each of the ten levels.
-const MOST_EXPERIENCE: i64 = 1_000;
-const MOST_PRESTIGE: i64 = 99_999;
+const MOST_EXPERIENCE: i64 = open_to(1_000_000);
+const MOST_PRESTIGE: i64 = OPEN;
 const OBJECT: &[u8] = b"_mcl";
 
 /// A text with its length in two bytes, and where it ends.

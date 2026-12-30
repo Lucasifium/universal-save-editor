@@ -18,7 +18,7 @@
 //! approval sit at the same field ids as in Origins. Values are edited in place; the file has
 //! no checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::gff4::{Gff4, St};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -217,7 +217,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             // Dragon Age II keeps gear in the same list: only stacks of two or more are edited.
             let min = if ed == Edition::Two { 2 } else { 1 };
             if super::fields::read(d, at, kind, false).and_then(|v| v.as_i64()).is_some_and(|n| n >= min) {
-                b.ranged(&["Backpack", &key], at, kind, 1, 999);
+                b.ranged(&["Backpack", &key], at, kind, 1, OPEN);
             } else {
                 b.info(&["Backpack", &key], super::fields::read(d, at, kind, false).unwrap_or_default());
             }

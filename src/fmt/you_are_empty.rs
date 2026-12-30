@@ -2,7 +2,7 @@
 //! A name is a byte of length and the text, followed by a few bytes of type and the value. The
 //! player is the character marked as player controlled, and each weapon carries its own reserve.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
 
@@ -13,7 +13,7 @@ const LOADED: &[u8] = b"\x0bloaded_ammo\x06\x01\x04";
 const RESERVE: &[u8] = b"\x08all_ammo\x06\x01\x04";
 const MAXIMUM: &[u8] = b"\x08max_ammo\x04\x01\x04";
 const SLOT: &[u8] = b"\x09slot_name\x04\x0b";
-const MOST_HEALTH: i64 = 999;
+const MOST_HEALTH: i64 = OPEN;
 const MOST_ARMOR: i64 = 100;
 /// The weapons that hold rounds, by the name of their slot.
 const WEAPONS: [(&str, &str); 7] = [

@@ -1,7 +1,7 @@
 //! Darklands saves (`DKSAVE0.SAV`…): the world and the party's purse, who is in the party, then a
 //! record of 554 bytes for every character. Places as described by Wendigo's Darklands project.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Darklands save";
@@ -17,7 +17,7 @@ const RECORD: usize = 554;
 const EVENT: usize = 0x30;
 const LOCATIONS: u16 = 0x19E;
 
-const FLORINS_MOST: i64 = 30_000;
+const FLORINS_MOST: i64 = OPEN;
 const ATTRIBUTES: [&str; 7] = ["Endurance", "Strength", "Agility", "Perception", "Intelligence", "Charisma", "Divine Favor"];
 const SKILLS: [&str; 19] = [
     "Edged Weapon", "Impact Weapon", "Flail Weapon", "Polearm", "Thrown Weapon", "Bow", "Missile Weapon", "Alchemy", "Religion", "Virtue", "Speak Common",

@@ -64,8 +64,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         seen.insert(who.to_string());
         t.whole(&["Party", who, "Level"], line(&text, &part, 16, "Level"), 1, 30);
-        t.whole(&["Party", who, "Experience"], line(&text, &part, 16, "ExperiencePts"), 0, 9_999_999);
-        t.whole(&["Party", who, "Advancement points"], line(&text, &part, 16, "AdvancementPts"), 0, 999);
+        t.whole(&["Party", who, "Experience"], line(&text, &part, 16, "ExperiencePts"), 0, i32::MAX.into());
+        t.whole(&["Party", who, "Advancement points"], line(&text, &part, 16, "AdvancementPts"), 0, i32::MAX.into());
         for (label, name) in [("Health", "Health"), ("Spell points", "SpellPts")] {
             // What is left, a comma and the most there can be.
             let Some(at) = line(&text, &part, 16, name) else { continue };

@@ -22,7 +22,7 @@
 //! version gates, the packed item record and its item-name list).
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
 use crate::i18n::tx;
@@ -148,7 +148,7 @@ pub const REMOVE: &str = "Remove";
 pub const COLUMNS: usize = 8;
 const ROWS: usize = 4;
 /// The most of one item a slot can be given (the largest stack size in the game's list).
-const MOST: i64 = 999;
+const MOST: i64 = OPEN;
 
 /// The powers of the Forsaken: what the character stores and the name shown.
 const POWERS: [(&str, &str); 8] = [
@@ -703,7 +703,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
                 for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
                     if idx < stats {
                         // Counters kept as whole floats; past 16 million a float skips numbers.
-                        r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, 16_000_000);
+                        r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, OPEN);
                     }
                 }
             }
@@ -722,7 +722,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         let at = r.take(stats.saturating_mul(4))?;
         for (k, idx) in [("Kills", 6usize), ("Deaths", 0), ("Crafts", 1), ("Builds", 2)] {
             if idx < stats {
-                r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, 2_000_000_000);
+                r.b.ranged(&["Stats", k], at + idx * 4, Kind::F32Int, 0, OPEN);
             }
         }
     } else {
@@ -795,7 +795,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
     let max = r.f32()?;
     r.b.info(&["Vitals", "Max health"], crate::tree::f32_value(max));
     let at = r.take(4)?;
-    r.b.ranged(&["Vitals", "Health"], at, Kind::F32, 0, 100_000);
+    r.b.ranged(&["Vitals", "Health"], at, Kind::F32, 0, OPEN);
     r.f32()?; // max stamina, worked out from the food again on load
     if pv < 28 {
         r.u8()?; // first spawn (player data versions 8 to 27)
@@ -884,7 +884,7 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
     if pv >= 26 {
         r.pairs()?; // custom data
         let at = r.take(4)?;
-        r.b.ranged(&["Vitals", "Stamina"], at, Kind::F32, 0, 100_000);
+        r.b.ranged(&["Vitals", "Stamina"], at, Kind::F32, 0, OPEN);
         r.take(8)?; // max eitr, eitr
     }
     if pv >= 33 || pv == 31 {

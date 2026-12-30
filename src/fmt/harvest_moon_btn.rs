@@ -6,7 +6,7 @@
 //! The places and the item numbers come from the published cheat list (almarsguides.com) and
 //! were worked out from public saves.
 
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use super::ps1::{is_save, title};
 use crate::tree::TreeDoc;
 
@@ -64,10 +64,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&inner);
     b.inside(d, put);
     b.info(&["Info", "Save title"], title(d));
-    b.ranged(&["General", "Money"], MONEY, Kind::U32, 0, 9_999_999);
-    b.ranged(&["General", "Medals"], MEDALS, Kind::U32, 0, 9_999_999);
+    b.ranged(&["General", "Money"], MONEY, Kind::U32, 0, OPEN);
+    b.ranged(&["General", "Medals"], MEDALS, Kind::U32, 0, OPEN);
     for (name, at) in [("Lumber", LUMBER), ("Fodder", FODDER), ("Chicken feed", CHICKEN_FEED), ("Fish food", FISH_FOOD)] {
-        b.ranged(&["General", name], at, Kind::U16, 0, 999);
+        b.ranged(&["General", name], at, Kind::U16, 0, OPEN);
     }
     b.ranged(&["General", "Stamina"], STAMINA, Kind::U16, 0, 200);
     b.ranged(&["General", "Max stamina"], STAMINA + 2, Kind::U16, 1, 200);

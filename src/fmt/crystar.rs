@@ -4,7 +4,7 @@
 //! Places, names and limits follow apollo-patches (GPL-3.0; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -15,7 +15,6 @@ const FIGHTERS: usize = 0x0C;
 const FIGHTER: usize = 0x1E8;
 const NAMES: [&str; 4] = ["Rei", "Kokoro", "Sen", "777"];
 const STATS: [&str; 8] = ["HP", "SP", "Physical attack", "Physical defense", "Magic attack", "Magic defense", "Luck", "Mentality"];
-const MOST_EXPERIENCE: i64 = 1_279_662;
 
 const BAG: usize = 0x7AC;
 const ITEM: usize = 48;
@@ -49,7 +48,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in NAMES.iter().enumerate() {
         let at = FIGHTERS + i * FIGHTER;
         b.ranged(&["Fighters", name, "Level"], at, Kind::U32, 1, 99);
-        b.ranged(&["Fighters", name, "Experience"], at + 4, Kind::U32, 0, most(at + 4, MOST_EXPERIENCE));
+        b.ranged(&["Fighters", name, "Experience"], at + 4, Kind::U32, 0, most(at + 4, OPEN));
         for (k, stat) in STATS.iter().enumerate() {
             let at = at + 8 + 4 * k;
             b.ranged(&["Fighters", name, stat], at, Kind::U32, 0, most(at, 9_999));

@@ -21,8 +21,8 @@ const MOST_FILES: usize = 1_000_000;
 const MOST_MEMBERS: usize = 32;
 /// Between the texts that are shown.
 const MARK: u8 = 0;
-const MOST_GOLD: i64 = 999_999;
-const MOST_LOOT: i64 = 999;
+const MOST_GOLD: i64 = i32::MAX as i64;
+const MOST_LOOT: i64 = i32::MAX as i64;
 
 struct Entry {
     head: usize,

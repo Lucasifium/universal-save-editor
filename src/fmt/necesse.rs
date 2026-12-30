@@ -118,9 +118,9 @@ fn block(lines: &[(usize, &str)], i: &mut usize, depth: usize) -> Option<Vec<(St
 fn editable(chain: &[&str], key: &str) -> Option<Kind> {
     let parent = chain.last().copied().unwrap_or("");
     match (parent, key) {
-        ("MOB" | "PLAYER", "health") => Some(Kind::Int(1, 1_000_000)),
-        ("MOB" | "PLAYER", "mana") => Some(Kind::Float(0.0, 1_000_000.0)),
-        ("ITEM", "amount") => Some(Kind::Int(1, 9999)),
+        ("MOB" | "PLAYER", "health") => Some(Kind::Int(1, i32::MAX as i64)),
+        ("MOB" | "PLAYER", "mana") => Some(Kind::Float(0.0, i32::MAX as f64)),
+        ("ITEM", "amount") => Some(Kind::Int(1, i32::MAX as i64)),
         _ => None,
     }
 }

@@ -12,7 +12,7 @@
 //! Values are edited in place; the pieces are packed again and the container written anew.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Witcher 2 save";
@@ -350,7 +350,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.ranged(&["Geralt", "Experience"], xp, Kind::I32, 0, 99_999_999);
     if let Some(t) = player_value(&inner, "talents", "Int") {
-        b.ranged(&["Geralt", "Talent points"], t, Kind::I32, 0, 999);
+        b.ranged(&["Geralt", "Talent points"], t, Kind::I32, 0, OPEN);
     }
     // Geralt's own inventory comes right after his properties; a copy of it kept elsewhere in the
     // save (with nearly the same amount) is changed together with it.

@@ -3,7 +3,7 @@
 //! only the person playing has a limit on the second.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "World in Conflict save";
@@ -11,8 +11,8 @@ const MAGIC: &[u8] = b"RGMH";
 const BODY: &[u8] = b"MSVWIC";
 /// Where the battle starts when the picture has its usual size.
 const START: usize = 0xE060;
-const MOST_POINTS: i64 = 100_000;
-const MOST_AID: i64 = 1_000;
+const MOST_POINTS: i64 = OPEN;
+const MOST_AID: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(MAGIC) && d.get(START..START + BODY.len()) == Some(BODY)

@@ -16,7 +16,7 @@ use std::collections::{HashMap, HashSet};
 use std::ops::Range;
 use std::sync::Arc;
 
-const MOST: i64 = 1_000_000;
+const MOST: i64 = i32::MAX as i64;
 const NOTE: &str = "Close the game first.";
 
 /// One side: its name, and where its credits and what it has in storage are.

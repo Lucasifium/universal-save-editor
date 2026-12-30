@@ -4,7 +4,7 @@
 //! and both copies always agree.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Far Cry 2 save";
@@ -49,7 +49,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (_, end) = text(d, 20).ok_or(bad)?;
     let mut b = Builder::new(&d[first..first + 4]);
     b.inside(d, put);
-    b.ranged(&["Player", "Diamonds"], 0, Kind::U32, 0, 9_999);
+    b.ranged(&["Player", "Diamonds"], 0, Kind::U32, 0, OPEN);
     b.info(&["Player", "Character"], text(d, end).ok_or(bad)?.0.replace('_', " "));
     for at in memchr::memmem::find_iter(d, &KILLS).map(|at| at + KILLS.len()) {
         let Some(&size) = d.get(at + TO_NAME) else { break };

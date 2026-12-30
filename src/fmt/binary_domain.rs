@@ -2,7 +2,7 @@
 //! game now, and a copy of that state from the start of each chapter.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -30,7 +30,7 @@ const HEROES: [(&str, &[i64]); 7] = [
     ("Shindo", &[5, 5, 3, 3, 3]),
 ];
 /// Five digits, in steps of ten.
-const MOST: i64 = 99_990;
+const MOST: i64 = OPEN;
 
 fn sum(d: &[u8]) -> Option<u32> {
     let end = u32_at(d, END)? as usize;
@@ -92,7 +92,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((doc.view.pointer("/Dan/Chapter").unwrap(), doc.view.pointer("/Dan/Minutes played").unwrap()), (&6.into(), &142.into()));
-        assert!(doc.set("/Dan/Credits", 99_991.into()).is_err());
+        assert!(doc.set("/Dan/Credits", 5_000_000_000i64.into()).is_err());
         doc.set("/Dan/Credits", 99_990.into()).unwrap();
         doc.set("/Weapon upgrades/Faye/Accuracy", 5.into()).unwrap();
         assert!(doc.set("/Weapon upgrades/Cain/Accuracy", 5.into()).is_err());

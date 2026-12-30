@@ -2,7 +2,7 @@
 //! file of a fixed size. The bag is a list of records, each a name, a rarity and a count. The
 //! last byte is the sum of all the others.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Ruined King save";
@@ -166,8 +166,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("This Ruined King save is damaged: its checksum does not match.".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Gold"], save.gold, Kind::I32, 0, 9_999_999);
-    b.ranged(&["Party", "Shadow coins"], save.coins, Kind::I32, 0, 99_999);
+    b.ranged(&["Party", "Gold"], save.gold, Kind::I32, 0, OPEN);
+    b.ranged(&["Party", "Shadow coins"], save.coins, Kind::I32, 0, OPEN);
     b.info(&["Party", "Area"], save.area);
     for (id, level) in save.heroes {
         b.info(&["Heroes", hero(id)], level);
@@ -180,7 +180,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // The same item can fill more than one place in the bag.
         copies = if before.as_ref().is_some_and(|(g, n)| *g == group && *n == name) { copies + 1 } else { 1 };
         let shown = if copies == 1 { name.clone() } else { format!("{name} {copies}") };
-        b.ranged(&[group, &shown], at, Kind::I32, 1, 9_999);
+        b.ranged(&[group, &shown], at, Kind::I32, 1, OPEN);
         before = Some((group, name));
     }
     Ok(b.finish(KIND, Checksum::Custom(reseal)))

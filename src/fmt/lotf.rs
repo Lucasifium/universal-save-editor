@@ -5,7 +5,7 @@
 //! in `PlayerStatsData`, `PlayerInventoryData` and `PlayerStorageData`.
 
 use super::crc32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use super::ue_tags::{tag, tags, text, within, Tag};
 use crate::tree::TreeDoc;
@@ -190,8 +190,8 @@ const STATS: [(&str, &str); 6] =
 /// The level is the sum of the six attributes less this.
 const LEVEL_LESS: u32 = 53;
 const MOST_STAT: i64 = 99;
-const MOST_ITEMS: i64 = 9999;
-const MOST_VIGOR: i64 = 999_999_999;
+const MOST_ITEMS: i64 = OPEN;
+const MOST_VIGOR: i64 = OPEN;
 
 /// Where the level and the attributes are.
 fn stats(d: &[u8]) -> Option<(usize, [usize; 6], Option<usize>)> {

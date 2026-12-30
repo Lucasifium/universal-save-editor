@@ -3,7 +3,7 @@
 //! the time of day as text. The credits sit 17 bytes before the first item id, a `$` and 36
 //! letters of a GUID, behind three numbers and a zero byte. No checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Cloudpunk save";
@@ -36,7 +36,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let at = credits(d).ok_or("the credits weren't found in this save")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Credits"], at, Kind::U32, 0, 999_999_999);
+    b.ranged(&["Credits"], at, Kind::U32, 0, open_to(999_999_999));
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
 }
 
@@ -61,7 +61,7 @@ mod tests {
         assert_eq!(t.to_bytes().unwrap(), d);
         t.set("/Credits", 999_999.into()).unwrap();
         assert_eq!(t.to_bytes().unwrap(), sample(999_999));
-        assert!(t.set("/Credits", 1_000_000_000i64.into()).is_err());
+        assert!(t.set("/Credits", 5_000_000_000i64.into()).is_err());
     }
 
     #[test]

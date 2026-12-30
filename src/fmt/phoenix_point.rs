@@ -2,7 +2,7 @@
 //! A name is a number into that list; an object or a list starts with its size. The world is a flat
 //! list of numbered objects that refer to each other. Numbers keep their size, so nothing moves.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::u32_at;
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
@@ -28,7 +28,7 @@ const MOST_XP: i64 = 2350;
 /// The game sets no limit on skill points and resources.
 const ANY: i64 = i32::MAX as i64;
 /// The same for a resource, which is a decimal number: one it holds exactly.
-const ANY_RESOURCE: i64 = 1_000_000_000;
+const ANY_RESOURCE: i64 = OPEN;
 
 #[derive(Clone, Copy)]
 enum Val {

@@ -33,7 +33,7 @@ const KEY: [u8; 16] = [0x18, 0xF6, 0x32, 0x66, 0x05, 0xBD, 0x17, 0x8A, 0x55, 0x2
 const STATES: usize = 5120;
 const ENTRIES: usize = 3065;
 /// The most Murks or Sigs the screen writes (the game's own cap isn't published).
-const MAX_AMOUNT: i128 = 999_999_999;
+const MAX_AMOUNT: i128 = i32::MAX as i128;
 /// The kind name the screen matches.
 pub const KIND: &str = "Elden Ring Nightreign save";
 /// An empty effect or curse slot.

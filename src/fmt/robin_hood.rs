@@ -2,7 +2,7 @@
 //! and every merry man with his skills and supplies. Layout as described by the OpenSherwood project.
 
 use super::bytes::{size16_at, size_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Robin Hood: The Legend of Sherwood save";
@@ -22,7 +22,7 @@ const SUPPLIES: [(&str, i64); 9] = [
     ("Ale", 8), ("Apples", 8), ("Arrows", 15), ("Nets", 8), ("Healing herbs", 15), ("Purses", 8), ("Meat", 8), ("Stones", 15), ("Wasp nests", 8),
 ];
 const MEN_MOST: usize = 1000;
-const MONEY_MOST: i64 = 9_999_999;
+const MONEY_MOST: i64 = OPEN;
 const CLOVERS_MOST: i64 = 10;
 
 fn find(d: &[u8], mark: &[u8], from: usize) -> Option<usize> {
@@ -91,7 +91,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.ranged(&["Campaign", "Money"], counter(1), Kind::I32, 0, MONEY_MOST);
     b.ranged(&["Campaign", "Clovers"], counter(0), Kind::I32, 0, CLOVERS_MOST);
-    b.ranged(&["Campaign", "Score"], counter(2), Kind::I32, 0, 99_999_999);
+    b.ranged(&["Campaign", "Score"], counter(2), Kind::I32, 0, OPEN);
     b.field(&["Campaign", "Enemies spared"], counter(4), Kind::I32);
     b.field(&["Campaign", "Enemies killed"], counter(5), Kind::I32);
     b.info(&["Campaign", "Men so far"], men.len());

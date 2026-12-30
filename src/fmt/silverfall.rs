@@ -2,7 +2,7 @@
 //! same way: its name, a type (`f32`), some fixed bytes and the value. Points to spend are stored a
 //! hundred times over.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Silverfall character";
@@ -14,15 +14,15 @@ const LEN: &[u8] = &[9, 0, 0, 0];
 
 /// The label, the name in the file, how many times over it is stored, and the lowest and highest value.
 const FIELDS: [(&str, &str, f32, i64, i64); 9] = [
-    ("Gold", "Gold", 1.0, 0, 9_999_999),
-    ("Skill points to spend", "SkillPointsToSpend", 100.0, 0, 999),
-    ("Attribute points to spend", "AttributesPointsToSpend", 100.0, 0, 999),
+    ("Gold", "Gold", 1.0, 0, open_to(1 << 24)),
+    ("Skill points to spend", "SkillPointsToSpend", 100.0, 0, open_to(167_000)),
+    ("Attribute points to spend", "AttributesPointsToSpend", 100.0, 0, open_to(167_000)),
     ("Experience", "CurrentXP", 1.0, 0, 0),
     ("Power", "CurrentPower", 1.0, 0, 0),
-    ("Strength", "Strength", 1.0, 1, 999),
-    ("Agility", "Agility", 1.0, 1, 999),
-    ("Constitution", "constitution", 1.0, 1, 999),
-    ("Intelligence", "Intellect", 1.0, 1, 999),
+    ("Strength", "Strength", 1.0, 1, open_to(1 << 24)),
+    ("Agility", "Agility", 1.0, 1, open_to(1 << 24)),
+    ("Constitution", "constitution", 1.0, 1, open_to(1 << 24)),
+    ("Intelligence", "Intellect", 1.0, 1, open_to(1 << 24)),
 ];
 
 /// Where the number called `name` stands. The character's own numbers come before any item's.

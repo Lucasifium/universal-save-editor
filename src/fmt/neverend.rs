@@ -24,7 +24,7 @@ pub const KIND: &str = "Neverend save";
 const MAGIC: &[u8] = b"\xE3\x7B\xCF\x18";
 const START: &[u8] = b"%savegame\n{\n";
 const MAX_TEXT: u64 = 1 << 26;
-const MOST: i64 = 999_999_999;
+const MOST: i64 = i32::MAX as i64;
 /// No game file has longer names or paths than this.
 const LONGEST: usize = 256;
 const LONGEST_PATH: usize = 1024;

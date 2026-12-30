@@ -11,7 +11,7 @@
 //! lists `ItemContainer`s, those list `Item`s, and an item refers to its `ItemId` for its name.
 //! A count or condition is only offered from there, so that it has a name.
 
-use super::fields::{read, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, read, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -182,7 +182,7 @@ fn list_items(b: &mut Builder, d: &[u8], stash: bool, items: &[&Fields], owned: 
         if list_of(id) == "Weapons" {
             // Bows never wear out, which the game writes as -1.
             if u32_at(d, cond_at).is_some_and(|v| f32::from_bits(v as u32) >= 0.0) {
-                b.ranged(&[list, &name, "Condition"], cond_at, Kind::F32, 0, 9999);
+                b.ranged(&[list, &name, "Condition"], cond_at, Kind::F32, 0, OPEN);
                 if let Some(at) = at("RepairsDone", Kind::I32) {
                     b.ranged(&[list, &name, "Repairs done"], at, Kind::I32, 0, 99);
                 }

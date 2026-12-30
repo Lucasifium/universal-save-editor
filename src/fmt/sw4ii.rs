@@ -6,7 +6,7 @@
 //! Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::bytes::{le16, le32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Samurai Warriors 4-II save";
@@ -94,7 +94,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Officers", &n, "Level"], i64::from(level));
         b.info(&["Officers", &n, "Experience"], i64::from(le32(&p, at + 8)));
         for (k, stat) in ["Health", "Attack", "Defense", "Riding", "Speed"].iter().enumerate() {
-            b.ranged(&["Officers", &n, stat], at + 0x20 + 2 * k, Kind::U16, 0, 1000);
+            b.ranged(&["Officers", &n, stat], at + 0x20 + 2 * k, Kind::U16, 0, OPEN);
         }
     }
     Ok(b.finish(KIND, Checksum::Repack(pack)).with_note(crate::i18n::tx("Close the game first. The stream cipher, the four section sums and the word checksum are written again. Officers are shown by their number in the save; levels and experience are read only.")))

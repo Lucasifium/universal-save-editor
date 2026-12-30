@@ -24,19 +24,19 @@ const HERO: u32 = 0xf2d6_0b24;
 
 /// Things held in numbers, by the id of what they are: the name shown and the most one can hold.
 const HELD: [(&str, &str, i128); 8] = [
-    ("88a946f601acfae8", "Crime tokens", 999),
-    ("92453b45c4aab55f", "Challenge tokens", 999),
-    ("bd2b928b34e57585", "Base tokens", 999),
-    ("880d4f9f8732b182", "Backpack tokens", 999),
-    ("b0cd586726eecf10", "Landmark tokens", 999),
-    ("89e69a8d1d66f952", "Research tokens", 999),
-    ("823a6e29f2785bd0", "Activity tokens", 999),
-    ("923dfbb3baacc5d5", "Tech parts", 9_999),
+    ("88a946f601acfae8", "Crime tokens", i32::MAX as i128),
+    ("92453b45c4aab55f", "Challenge tokens", i32::MAX as i128),
+    ("bd2b928b34e57585", "Base tokens", i32::MAX as i128),
+    ("880d4f9f8732b182", "Backpack tokens", i32::MAX as i128),
+    ("b0cd586726eecf10", "Landmark tokens", i32::MAX as i128),
+    ("89e69a8d1d66f952", "Research tokens", i32::MAX as i128),
+    ("823a6e29f2785bd0", "Activity tokens", i32::MAX as i128),
+    ("923dfbb3baacc5d5", "Tech parts", i32::MAX as i128),
 ];
 
 /// The same in Marvel's Spider-Man 2, whose items are objects with named fields.
 const ITEMS_2: &str = "/Section 65f6fa6e/Systems/13674975/SaveData/Obj/InventoryActors/Inventories/0/Inventory/Obj/Items";
-const HELD_2: [(&str, i128); 2] = [("0xa647bf58317413f1", 99), ("0xa28bfe321d998759", 9_999)];
+const HELD_2: [(&str, i128); 2] = [("0xa647bf58317413f1", i32::MAX as i128), ("0xa28bfe321d998759", i32::MAX as i128)];
 
 /// Sections whose contents say what they are. The rest are named by their tag.
 const NAMES: [(u32, &str); 11] = [
@@ -148,14 +148,14 @@ impl Build<'_> {
             return None;
         }
         // The two games differ in how many skills they have.
-        let (kind, xp) = match u32_at(self.d, at + 29)? {
-            174 => ("Marvel's Spider-Man Remastered save", 450_000),
-            126 => ("Marvel's Spider-Man: Miles Morales save", 200_000),
+        let kind = match u32_at(self.d, at + 29)? {
+            174 => "Marvel's Spider-Man Remastered save",
+            126 => "Marvel's Spider-Man: Miles Morales save",
             _ => return None,
         };
         let mut map = Map::new();
-        self.number(&mut map, ptr, "Experience", at + 9, xp)?;
-        self.number(&mut map, ptr, "Skill points", at + 13, 99)?;
+        self.number(&mut map, ptr, "Experience", at + 9, i32::MAX.into())?;
+        self.number(&mut map, ptr, "Skill points", at + 13, i32::MAX.into())?;
         Some((Value::Object(map), kind))
     }
 
@@ -496,7 +496,7 @@ mod tests {
         assert_eq!(doc.kind_name, "Marvel's Spider-Man Remastered save");
         assert_eq!(doc.view["Progress"], json!({"Experience": 92_594, "Skill points": 3}));
         doc.set("/Progress/Skill points", json!(99)).unwrap();
-        assert!(doc.set("/Progress/Skill points", json!(100)).is_err());
+        assert!(doc.set("/Progress/Skill points", json!(5_000_000_000i64)).is_err());
         assert!(doc.set("/Progress/Experience", json!(-1)).is_err());
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }

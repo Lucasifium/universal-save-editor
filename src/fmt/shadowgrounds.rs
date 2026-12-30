@@ -10,14 +10,14 @@ pub const KIND: &str = "Shadowgrounds: Survivor save";
 
 /// The three survivors: the name the script uses, and their weapons with the ammunition for each.
 const SURVIVORS: [(&str, &str, &[Weapon]); 3] = [
-    ("Marine", "marine", &[("Assault rifle", "rifle", 999), ("Rocket launcher", "rocketlauncher", 99), ("Grenades", "grenade", 16)]),
-    ("Napalm", "napalm", &[("Shotgun", "shotgun", 999), ("Flamethrower", "flamethrower", 1_999), ("Minigun", "minigun", 1_999), ("Grenades", "grenade", 16)]),
-    ("Sniper", "sniper", &[("Railgun", "railgun", 99), ("Laser rifle", "laserrifle", 1_999), ("Grenades", "grenade", 16)]),
+    ("Marine", "marine", &[("Assault rifle", "rifle", i32::MAX as i64), ("Rocket launcher", "rocketlauncher", i32::MAX as i64), ("Grenades", "grenade", 16)]),
+    ("Napalm", "napalm", &[("Shotgun", "shotgun", i32::MAX as i64), ("Flamethrower", "flamethrower", i32::MAX as i64), ("Minigun", "minigun", i32::MAX as i64), ("Grenades", "grenade", 16)]),
+    ("Sniper", "sniper", &[("Railgun", "railgun", i32::MAX as i64), ("Laser rifle", "laserrifle", i32::MAX as i64), ("Grenades", "grenade", 16)]),
 ];
 /// The name on screen, the name in the script, and the most ammunition.
 type Weapon = (&'static str, &'static str, i64);
 
-const SUPPLIES: [(&str, &str, i64); 3] = [("Medikits", "medikit", 5), ("Weapon parts", "upgradepart", 999), ("Character parts", "characterpart", 99)];
+const SUPPLIES: [(&str, &str, i64); 3] = [("Medikits", "medikit", 5), ("Weapon parts", "upgradepart", i32::MAX as i64), ("Character parts", "characterpart", i32::MAX as i64)];
 
 /// Where the first player's value of a list stands.
 fn first(d: &[u8], name: &str) -> Option<Range<usize>> {

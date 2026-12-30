@@ -44,9 +44,9 @@ const PARTS: u64 = 58_420_311_722_090_081;
 
 /// Most crafting parts the editor writes into a stack.
 pub const PARTS_CAP: i64 = 999;
-const CREDITS_MAX: i64 = 999_999_999;
-const PRAXIS_MAX: i64 = 999;
-const AMMO_MAX: i64 = 9_999;
+const CREDITS_MAX: i64 = i32::MAX as i64;
+const PRAXIS_MAX: i64 = i32::MAX as i64;
+const AMMO_MAX: i64 = i32::MAX as i64;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 12 + 24 * 5 && d.starts_with(b"SGD6\x01\x00")

@@ -12,8 +12,8 @@ use serde_json::{json, Value};
 const STORE: &str = "/vault/inventory/items";
 const BOXES: &str = "/vault/LunchBoxesByType";
 const PEOPLE: &str = "/dwellers/dwellers";
-/// Only keeps typing slips out: a vault full of storage rooms holds a couple of thousand items.
-const MOST: i64 = 500;
+/// The game's own limit isn't known. Every item and box takes room of its own in the save.
+const MOST: i64 = 99_999;
 
 struct Item {
     /// `Weapon`, `Outfit` or `Junk`, as the save writes it.
@@ -161,7 +161,7 @@ fn boxes(ui: &mut Ui, cx: &mut GameCtx) {
                     let was = list.iter().filter(|v| v.as_i64() == Some(kind)).count();
                     let mut now = was;
                     ui.label(tr(name));
-                    let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(0..=999).clamp_existing_to_range(false).speed(0.2));
+                    let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], egui::DragValue::new(&mut now).range(0..=MOST as usize).clamp_existing_to_range(false).speed(0.2));
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
                     if now != was {
                         let next = catalog::settled(cx, BOXES, with_boxes(&list, kind, now));

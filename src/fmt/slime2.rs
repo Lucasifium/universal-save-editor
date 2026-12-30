@@ -30,10 +30,10 @@ const CURRENCY: &[u8] = b"\x07SRCRNCY\x01\x00\x00\x00\x00\x30";
 const END: &[u8] = b"\x00\x40";
 pub(super) const PAIR: &[u8] = b"\x00\x20";
 
-/// Items the refinery holds; the first game's cap, and safe to show in three digits.
-const MAX_REFINERY: i64 = 999;
-const MAX_PARTS: i64 = 99;
-const MAX_MONEY: i64 = 999_999_999;
+/// No limit on what the refinery holds, on parts or on money is known.
+const MAX_REFINERY: i64 = i32::MAX as i64;
+const MAX_PARTS: i64 = i32::MAX as i64;
+const MAX_MONEY: i64 = i32::MAX as i64;
 
 /// `(id, name, levels)` of the vacpack upgrades, in the order the screen lists them.
 pub const UPGRADES: &[(i32, &str, i64)] = &[
@@ -567,7 +567,7 @@ impl B {
         match leaf {
             // Limits of the editor, not of the game, so they aren't shown as a maximum.
             Leaf::Money(_) | Leaf::Vital(_) => {
-                let max = if matches!(leaf, Leaf::Money(_)) { MAX_MONEY } else { 1000 };
+                let max = MAX_MONEY;
                 if v.as_i64().is_some_and(|n| (0..=max).contains(&n)) { Ok(()) } else { Err(format!("Must be a whole number from 0 to {max}")) }
             }
             Leaf::Upgrade(i, before) => {
@@ -1096,7 +1096,7 @@ pub(crate) mod tests {
             ("/Pack/0/Count", json!(101)),
             ("/Storage/0/Item", json!("Tabby Slime")),
             ("/Storage/1/Count", json!(201)),
-            ("/Refinery/Jellystone", json!(1000)),
+            ("/Refinery/Jellystone", json!(5_000_000_000i64)),
             ("/Upgrades/Jetpack", json!(3)),
             ("/Player/Newbucks", json!(-1)),
         ] {

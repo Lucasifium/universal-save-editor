@@ -3,7 +3,7 @@
 //! his gold, the seventh the ammunition he carries.
 
 use super::bytes::{le32_or_0, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -39,8 +39,8 @@ fn player(d: &[u8]) -> Option<usize> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let start = player(d).filter(|_| looks(d)).ok_or("B.J. isn't in this save.")?;
     let mut b = Builder::new(d);
-    if le32_or_0(d, start + GOLD) <= 9_999_999 {
-        b.ranged(&["Player", "Gold"], start + GOLD, Kind::U32, 0, 9_999_999);
+    if le32_or_0(d, start + GOLD) <= 0x7FFF_FFFF {
+        b.ranged(&["Player", "Gold"], start + GOLD, Kind::U32, 0, OPEN);
     }
     let carried = start + LENGTHS[..6].iter().sum::<usize>() + END.len();
     for (i, name, most) in AMMO {

@@ -3,7 +3,7 @@
 //! money in hand, everything earned and everything spent, and the first is the second less the third.
 //! Profiles changed with a trainer hold three that disagree, so only the money is written.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::adler32;
 use super::unreal_package::u32_at;
 use crate::tree::TreeDoc;
@@ -16,7 +16,7 @@ const TIME: usize = 0x16;
 const MONEY: usize = 0x767B;
 const EARNED: usize = MONEY + 4;
 const SPENT: usize = MONEY + 8;
-const MOST: i64 = 999_999_999;
+const MOST: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE && d.starts_with(&[0x13, 0, 0, 0]) && d[TIME + 2] == b':' && u32_at(d, SUM) == Some(adler32(&d[PROFILE..SUM]))

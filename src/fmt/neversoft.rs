@@ -4,7 +4,7 @@
 //! packed again on save. The rest of the file, which never changes its size, is filled with "i".
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Gun save";
@@ -256,7 +256,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else if kind == KIND_GH3 {
         guitar_hero(&mut b, &wide, &found, &texts);
     } else if let Some(cash) = at(&["globalinfo", "career", "cashmoney"]) {
-        b.ranged(&["Career", "Cash"], cash, Kind::I32, 0, 9_999_999);
+        b.ranged(&["Career", "Cash"], cash, Kind::I32, 0, OPEN);
         if let Some(days) = at(&["globalinfo", "career", "dayspassed"]) {
             b.info(&["Career", "Days passed"], super::fields::read(&wide, days, Kind::I32, false).unwrap_or_default());
         }
@@ -331,7 +331,7 @@ fn cole(b: &mut Builder, wide: &[u8], found: &Found, at: impl Fn(&[&str]) -> Opt
         found.iter().find(|f| f.0.first() == Some(&id("globalinfo")) && f.0.get(1) == Some(&0x8819_FF92) && f.0.ends_with(&rest)).map(|f| f.1)
     };
     if let Some(cash) = own(&["cash"]) {
-        b.ranged(&["Colton", "Cash"], cash, Kind::I32, 0, 9_999_999);
+        b.ranged(&["Colton", "Cash"], cash, Kind::I32, 0, OPEN);
     }
     for (key, name) in [("health", "Health"), ("gunhand", "Guns"), ("melee", "Melee"), ("quickdraw", "Quickdraw"), ("horse", "Horse")] {
         if let Some(at) = own(&["stats", key]) {

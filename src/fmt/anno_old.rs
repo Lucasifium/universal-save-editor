@@ -466,14 +466,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut money = Map::new();
     for (name, i, n) in world.money.get(&world.me).into_iter().flatten() {
         // Anno 1404 has three numbers without a name. The third one is not known.
-        let (label, most) = match (name.as_str(), *i) {
-            ("Credits", _) => ("Credits", 2_000_000),
-            ("Licences", _) => ("Licences", 9_999),
-            ("i", 0) => ("Gold", 100_000_000),
-            ("i", 1) => ("Honour", 1_000_000),
+        let label = match (name.as_str(), *i) {
+            ("Credits", _) => "Credits",
+            ("Licences", _) => "Licences",
+            ("i", 0) => "Gold",
+            ("i", 1) => "Honour",
             _ => continue,
         };
-        money.insert(label.into(), s.edit(format!("/Money/{label}"), n, MONEY, most, matches!(label, "Gold" | "Credits")));
+        money.insert(label.into(), s.edit(format!("/Money/{label}"), n, MONEY, i32::MAX as i64, matches!(label, "Gold" | "Credits")));
     }
     view.insert("Money".into(), money.into());
 

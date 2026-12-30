@@ -8,7 +8,7 @@
 //! OpenLoco (MIT); see THIRD_PARTY_NOTICES.md.
 
 use super::bytes::u16_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sv6::{decode_chunk, rle_encode, sum};
 use super::spans::u32_at;
 use crate::tree::TreeDoc;
@@ -22,7 +22,7 @@ const COMPANIES: usize = 0xB96C;
 const COMPANY: usize = 0x8FA8;
 const TEXTS: usize = 0x43_2A44;
 const MONTHS: [&str; 12] = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"];
-const MOST: i64 = 1_000_000_000;
+const MOST: i64 = OPEN;
 
 /// Where the packed game state is in the file (its chunk head included), and the state itself.
 fn state(d: &[u8]) -> Option<(std::ops::Range<usize>, Vec<u8>)> {

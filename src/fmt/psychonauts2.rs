@@ -2,7 +2,7 @@
 //! his parts, and then each saved value as part, name, size and bytes. The inventory is one of them:
 //! the game's path of every item, and how many Raz has. There is no checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, props4, text, u32_at};
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
@@ -14,8 +14,8 @@ const CLASS: &[u8] = b"/Script/Psychonauts2.P2SaveGame\0";
 const RAZ: [(&str, &str, Option<i64>); 10] = [
     ("INV_PSIMoney", "Psitanium", Some(5000)),
     ("INV_UpgradePoint", "Upgrade points", Some(100)),
-    ("INV_PsiChallengeCard", "PSI Cards", Some(99)),
-    ("INV_PsiChallengeCore", "PSI Challenge Cores", Some(99)),
+    ("INV_PsiChallengeCard", "PSI Cards", Some(OPEN)),
+    ("INV_PsiChallengeCore", "PSI Challenge Cores", Some(OPEN)),
     ("INV_SupplyChestKey_Base", "Supply Chest Keys", Some(9)),
     ("CONSUME_DreamFluff", "Dream Fluffs", Some(8)),
     ("CONSUME_DreamFluffRevive", "Reviving Dream Fluffs", Some(8)),

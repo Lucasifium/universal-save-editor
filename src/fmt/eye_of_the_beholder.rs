@@ -3,7 +3,7 @@
 //! starts with a name and has longer characters, with more room for the hit points. Places as
 //! described by the ScummVM project.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Eye of the Beholder save";
@@ -45,7 +45,7 @@ const ALIGNMENTS: [&str; 9] = [
 /// Each attribute now, with what it returns to right behind it.
 const STATS: [(&str, usize); 6] = [("Strength", 13), ("Intelligence", 17), ("Wisdom", 19), ("Dexterity", 21), ("Constitution", 23), ("Charisma", 25)];
 const PARTS_OF: [[&str; 2]; 3] = [["Level", "Experience"], ["Second class level", "Second class experience"], ["Third class level", "Third class experience"]];
-const EXPERIENCE_MOST: i64 = 9_999_999;
+const EXPERIENCE_MOST: i64 = OPEN;
 
 fn people(d: &[u8]) -> Option<(&'static Game, Vec<(usize, String)>)> {
     let game = GAMES.iter().find(|g| g.len == d.len())?;
@@ -93,8 +93,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Characters", who, "Class"], CLASSES[class]);
         b.named(&["Characters", who, "Alignment"], rest + 33, Kind::U8, &ALIGNMENTS);
         if game.wider > 0 {
-            b.ranged(&["Characters", who, "Hit points"], at + 27, Kind::I16, 0, 999);
-            b.ranged(&["Characters", who, "Max hit points"], at + 29, Kind::I16, 1, 999);
+            b.ranged(&["Characters", who, "Hit points"], at + 27, Kind::I16, 0, OPEN);
+            b.ranged(&["Characters", who, "Max hit points"], at + 29, Kind::I16, 1, OPEN);
         // Below zero is kept as a number above 127: such a character can't be helped from here.
         } else if d[at + 27] < 128 && d[at + 28] < 128 {
             b.ranged(&["Characters", who, "Hit points"], at + 27, Kind::U8, 0, 127);

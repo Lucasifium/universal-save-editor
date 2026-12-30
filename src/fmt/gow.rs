@@ -23,7 +23,7 @@
 //! the result back before it is saved.
 
 use super::bytes::{size16_at, size_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
 use std::sync::OnceLock;
@@ -661,8 +661,8 @@ pub fn parse_ragnarok(d: &[u8]) -> Result<TreeDoc, String> {
     // Health and rage.
     if let Some(m) = find(d, &unhex("2BC947DCFC98D20F"), HEALTH_BLOCK, d.len().saturating_sub(256)) {
         let at = if m >= 151 && size16_at(d, m - 151) == Some(1530) { m - 138 } else { m - 42 };
-        b.ranged(&["Kratos", "Health"], at, Kind::F32, 0, 2_000_000_000);
-        b.ranged(&["Kratos", "Rage"], at + 8, Kind::F32, 0, 2_000_000_000);
+        b.ranged(&["Kratos", "Health"], at, Kind::F32, 0, OPEN);
+        b.ranged(&["Kratos", "Rage"], at + 8, Kind::F32, 0, OPEN);
     }
     // Equipment levels (campaign saves): each piece can become the same piece at another level
     // that no other piece in the inventory already is.

@@ -11,7 +11,7 @@
 //! Block and tag layout as described by the MIT-licensed sn2-save-tools (Joey Fisher).
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -334,8 +334,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for name in ["Health", "Oxygen", "Food", "Water"] {
         if let Some(a) = f.attrs.iter().find(|a| a.name == name) {
-            b.ranged(&["Survival", name], a.cur, Kind::F32, 0, 100_000);
-            b.ranged(&["Survival", &format!("{name} (base)")], a.base, Kind::F32, 0, 100_000);
+            b.ranged(&["Survival", name], a.cur, Kind::F32, 0, OPEN);
+            b.ranged(&["Survival", &format!("{name} (base)")], a.base, Kind::F32, 0, OPEN);
         }
     }
     let mut used: HashMap<String, u32> = HashMap::new();

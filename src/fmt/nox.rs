@@ -6,7 +6,7 @@ use super::bytes::u32_at;
 use blowfish::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
 use blowfish::Blowfish;
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Nox save";
@@ -21,8 +21,8 @@ const INVENTORY: u32 = 4;
 const SPELLBOOK: u32 = 5;
 const LAST_SECTION: u32 = 12;
 
-const GOLD_MOST: i64 = 999_999;
-const POINTS_MOST: i64 = 999;
+const GOLD_MOST: i64 = OPEN;
+const POINTS_MOST: i64 = OPEN;
 const SPELL_MOST: i64 = 5;
 /// The first bytes after an item's name: the version of its record, then 64.
 const VERSIONS: std::ops::RangeInclusive<u8> = 0x3C..=0x40;

@@ -8,7 +8,7 @@
 //! NieR-Replicant editor for most of the field decoding; the code is a new implementation.
 
 use super::bytes::le32;
-use super::fields::{Builder, Choices, Checksum, Kind};
+use super::fields::{Builder, Checksum, Choices, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "NieR Replicant save";
@@ -74,18 +74,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if !used {
             continue;
         }
-        b.ranged(&[name, "Health"], o + 76, Kind::I32, 1, 9_999_999);
-        b.ranged(&[name, "Health (Kaine)"], o + 80, Kind::I32, 1, 9_999_999);
-        b.ranged(&[name, "Health (Emil)"], o + 84, Kind::I32, 1, 9_999_999);
-        b.ranged(&[name, "Magic"], o + 88, Kind::F32, 0, 999);
+        b.ranged(&[name, "Health"], o + 76, Kind::I32, 1, OPEN);
+        b.ranged(&[name, "Health (Kaine)"], o + 80, Kind::I32, 1, OPEN);
+        b.ranged(&[name, "Health (Emil)"], o + 84, Kind::I32, 1, OPEN);
+        b.ranged(&[name, "Magic"], o + 88, Kind::F32, 0, OPEN);
         b.ranged(&[name, "Level (shown level minus one)"], o + 100, Kind::I32, 0, 98);
-        b.ranged(&[name, "Experience"], o + 112, Kind::I32, 0, 99_999_999);
+        b.ranged(&[name, "Experience"], o + 112, Kind::I32, 0, OPEN);
         // Like health, these come in threes: NieR's (above), Kaine's and Emil's.
         b.ranged(&[name, "Level (Kaine, shown level minus one)"], o + 104, Kind::I32, 0, 98);
-        b.ranged(&[name, "Experience (Kaine)"], o + 116, Kind::I32, 0, 99_999_999);
+        b.ranged(&[name, "Experience (Kaine)"], o + 116, Kind::I32, 0, OPEN);
         b.ranged(&[name, "Level (Emil, shown level minus one)"], o + 108, Kind::I32, 0, 98);
-        b.ranged(&[name, "Experience (Emil)"], o + 120, Kind::I32, 0, 99_999_999);
-        b.ranged(&[name, "Money"], o + 188, Kind::I32, 0, 999_999_999);
+        b.ranged(&[name, "Experience (Emil)"], o + 120, Kind::I32, 0, OPEN);
+        b.ranged(&[name, "Money"], o + 188, Kind::I32, 0, OPEN);
         for (item, at) in RECOVERY {
             b.ranged(&[name, "Recovery items", item], o + at, Kind::U8, 0, RECOVERY_MOST);
         }

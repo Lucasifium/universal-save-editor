@@ -26,7 +26,8 @@ pub const KIND: &str = "This War of Mine save";
 const SIZE_AT: usize = 5;
 /// A state's name is followed by this many bytes.
 const STATE: usize = 21;
-const MOST: i64 = 999;
+/// Every piece takes room in the save.
+const MOST: i64 = 99_999;
 const LIMIT: u32 = 256 << 20;
 
 /// Items that lie in the storage by the piece and don't wear, so any number can be set.
@@ -312,7 +313,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Survivors/1"), Some(&json!({ "Name": "Anna", "Hunger": 30, "Illness": 0, "Wounds": 0, "Tiredness": 0 })));
         assert_eq!((doc.view.pointer("/Storage/Parts"), doc.view.pointer("/Storage/Meds")), (Some(&json!(4)), Some(&json!(0))));
         assert!(doc.set("/Survivors/1/Hunger", json!(50)).is_err());
-        assert!(doc.set("/Storage/Knife", json!(0)).is_err() && doc.set("/Storage/Wood", json!(1000)).is_err());
+        assert!(doc.set("/Storage/Knife", json!(0)).is_err() && doc.set("/Storage/Wood", json!(100_000)).is_err());
         for (path, n) in [("/Survivors/1/Hunger", 0), ("/Storage/Parts", 9), ("/Storage/Knife", 2), ("/Storage/Water", 0), ("/Storage/Meds", 3), ("/Storage/Wood", 200)] {
             doc.set(path, json!(n)).unwrap();
         }

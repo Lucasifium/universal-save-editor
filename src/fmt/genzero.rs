@@ -7,7 +7,7 @@
 //! Layout and item hashes follow GrimChan/GenZ-Save-File-Editor (MIT). Nothing is checksummed.
 
 use super::bytes::{u32_at, u64_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::genzero_names::ITEMS;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -135,7 +135,7 @@ fn items(b: &mut Builder, a: &Adf, d: &[u8], path: &[&str], at: usize) -> Option
         let mut p = path.to_vec();
         p.push(&key);
         p.push("Amount");
-        b.ranged(&p, o + amount_at, Kind::U32, 0, 999_999);
+        b.ranged(&p, o + amount_at, Kind::U32, 0, OPEN);
     }
     Some(())
 }
@@ -169,9 +169,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         let name = format!("Character {}", i + 1);
-        b.ranged(&[&name, "Skill points"], o + sp, Kind::U32, 0, 9_999);
-        b.ranged(&[&name, "Experience"], o + xp, Kind::U32, 0, 99_999_999);
-        b.ranged(&[&name, "Level"], o + lv, Kind::U16, 1, 99);
+        b.ranged(&[&name, "Skill points"], o + sp, Kind::U32, 0, OPEN);
+        b.ranged(&[&name, "Experience"], o + xp, Kind::U32, 0, OPEN);
+        b.ranged(&[&name, "Level"], o + lv, Kind::U16, 1, OPEN);
         items(&mut b, &a, d, &[&name, "Inventory"], o + inv).ok_or_else(bad)?;
     }
     // Profile: the crafting resource store and the safehouse storage.
@@ -183,7 +183,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for i in 0..n {
             let o = start + i * size;
             let name = item_name(u32_at(d, o + ni).ok_or_else(bad)?).map_or_else(|| format!("Resource {}", u32_at(d, o + ni).unwrap_or(0)), str::to_string);
-            b.ranged(&["Resource storage", &name], o + ai, Kind::U32, 0, 999_999);
+            b.ranged(&["Resource storage", &name], o + ai, Kind::U32, 0, OPEN);
         }
     }
     if let Some(at) = pm("SafehouseStorage") {

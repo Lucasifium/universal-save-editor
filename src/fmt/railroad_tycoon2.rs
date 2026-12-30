@@ -5,7 +5,7 @@
 //! four kinds of property, stock, what is owed and what is left for the shareholders.
 
 use super::bytes::{i32_at, u32_at, u64_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{open_to, unique, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use memchr::memmem;
 
@@ -14,8 +14,6 @@ pub const KIND: &str = "Railroad Tycoon II save";
 const EDITIONS: [(u32, usize); 2] = [(0x233C, 0x1248), (0x2348, 0x4762)];
 const SHEET: usize = 64;
 const BONDS: usize = 64;
-/// The most a company has in a public save.
-const CASH_MOST: i64 = 3_381_143;
 
 fn sheets(d: &[u8]) -> Option<usize> {
     let edition = u32_at(d, 0)?;
@@ -69,7 +67,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let mut names = vec![];
     for (name, at) in companies(d) {
-        b.ranged(&["Company cash", &unique(&mut names, name)], at, Kind::F64Int, 0, CASH_MOST);
+        b.ranged(&["Company cash", &unique(&mut names, name)], at, Kind::F64Int, 0, open_to(99_999_999_999));
     }
     if b.is_empty() {
         return Err("the save has no railroad company".into());

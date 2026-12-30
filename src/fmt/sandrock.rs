@@ -3,7 +3,7 @@
 //! `ProficiencyModule` holds the four knowledge trees, `SocialModule` the friendships.
 //! No checksum. Counts are changed where they stand.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 use std::collections::HashMap;
@@ -201,7 +201,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         })
         .collect();
     let mut b = Builder::new(d);
-    b.ranged(&["Builder", "Gols"], money, Kind::I32, 0, 9_999_999);
+    b.ranged(&["Builder", "Gols"], money, Kind::I32, 0, OPEN);
     let mut levels = Levels(vec![]);
     for t in knowledge(d).unwrap_or_default() {
         b.info(&["Knowledge", t.name, "Level"], t.level.1);

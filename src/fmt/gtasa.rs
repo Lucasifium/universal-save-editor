@@ -5,7 +5,7 @@
 //! Where the values sit follows the public documentation of the layout (facts). Offsets below
 //! are counted from the end of a section's `BLOCK` marker.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "GTA San Andreas save";
@@ -360,7 +360,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for slot in 0..13 {
         let name = format!("Slot {}", slot + 1);
         b.pick(&["Weapons", &name, "Weapon"], b2 + 0x28 + 28 * slot, Kind::I32, &all);
-        b.ranged(&["Weapons", &name, "Ammo"], b2 + 0x34 + 28 * slot, Kind::I32, 0, 99_999);
+        b.ranged(&["Weapons", &name, "Ammo"], b2 + 0x34 + 28 * slot, Kind::I32, 0, OPEN);
     }
     // Integer statistics sit in the statistics section from stat id 120 on.
     for (label, id, world, total, mx) in COLLECTIBLES {

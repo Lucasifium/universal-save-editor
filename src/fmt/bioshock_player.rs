@@ -9,7 +9,7 @@ use std::collections::{HashMap, HashSet};
 use std::io::{Read, Write};
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::unreal_package::{cidx, u32_at, MAGIC};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -405,7 +405,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Player", "Money"], at, Kind::I32, 0, whole(at).max(if l.second { 600 } else { 500 }));
     }
     if let Some(at) = p.number(player, "ADAM", 2) {
-        b.ranged(&["Player", "ADAM"], at, Kind::I32, 0, whole(at).max(9_999));
+        b.ranged(&["Player", "ADAM"], at, Kind::I32, 0, whole(at).max(OPEN));
     }
     for (name, now, most) in [(tx("EVE"), "BioAmmo", "MaxBioAmmo"), (tx("Health"), "Health", "MaxHealth")] {
         let (Some(at), Some(most)) = (p.number(player, now, 4), p.number(player, most, 4)) else { continue };

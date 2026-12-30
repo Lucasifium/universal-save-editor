@@ -6,7 +6,7 @@
 //! repository; the code here is written for this editor.
 
 use super::bytes::{u16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::path::{Path, PathBuf};
 
@@ -80,7 +80,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = l.chars + i * l.stride;
         let slot = format!("Slot {} - {}", i + 1, name);
         b.ranged(&["Characters", &slot, "Level"], at + l.level, Kind::U16, 1, l.top_level.into());
-        b.ranged(&["Characters", &slot, "Experience"], at + l.experience, Kind::U32, 0, 2_000_000_000);
+        b.ranged(&["Characters", &slot, "Experience"], at + l.experience, Kind::U32, 0, OPEN);
         b.ranged(&["Characters", &slot, "HP"], at + l.hp, Kind::U32, 1, l.top_hp);
         b.ranged(&["Characters", &slot, "SP"], at + l.sp, Kind::U32, 0, 99_999);
         if l.one_hp {

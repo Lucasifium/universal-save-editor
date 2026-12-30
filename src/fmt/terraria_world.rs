@@ -910,7 +910,7 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
     flag!(b, &mut r, &mut world, wp, Some("Shadow Orb / Crimson Heart smashed"))?;
     flag!(b, &mut r, &mut world, wp, Some("Meteor due"))?;
     r.take(1)?; // orbs smashed (counter)
-    int(b, &mut r, &mut world, wp, "Altars smashed", 0, 100_000)?;
+    int(b, &mut r, &mut world, wp, "Altars smashed", 0, i32::MAX.into())?;
     flag!(b, &mut r, &mut world, wp, Some("Hardmode"))?;
     if v >= 257 {
         flag!(b, &mut r, &mut events, ep, Some("Party of Doom over"))?;

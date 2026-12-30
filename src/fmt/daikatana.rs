@@ -4,7 +4,7 @@
 //! and without boosts).
 
 use super::bytes::le32_or_0;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -56,8 +56,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Level"], le32_or_0(d, at + 4));
     b.ranged(&["Player", "Health"], at + 0x98, Kind::F32Int, 1, 400);
     b.ranged(&["Player", "Armor"], at + 0x90, Kind::F32Int, 0, 400);
-    b.ranged(&["Player", "Experience"], at, Kind::U32, 0, 999_999);
-    b.ranged(&["Player", tx("Daikatana experience")], at + 8, Kind::U32, 0, 5000);
+    b.ranged(&["Player", "Experience"], at, Kind::U32, 0, open_to(9_999_999));
+    b.ranged(&["Player", tx("Daikatana experience")], at + 8, Kind::U32, 0, open_to(9_999_999));
     if let Some(at) = skills(d, at) {
         for (i, name) in SKILLS.iter().enumerate() {
             b.ranged(&["Skills", name], at + 20 + i * 4, Kind::F32Int, 0, 5);

@@ -1,7 +1,7 @@
 //! NASCAR Heat 3 saves: `savedata0_y0.dat` with the career and `savedata0_ag.dat` with the
 //! driver. A JSON text under a repeating key, with a CRC-32 of the text in its first object.
 
-use super::super::fields::{unique, Builder, Checksum};
+use super::super::fields::{unique, Builder, Checksum, OPEN};
 use super::super::sums::crc32;
 use super::{set_json, ODD};
 use crate::i18n::tx;
@@ -15,11 +15,6 @@ const START: &[u8] = b"{\r\n  \"$type\": \"MGI.Utility.MemCard.";
 const SERIES: [(&str, &str); 4] = [("dirt", "Xtreme Dirt"), ("truck", "Truck Series"), ("xfinity", "Xfinity Series"), ("cup", "Cup Series")];
 const CAR: [(&str, &str); 3] = [("engine", "Engine"), ("aerodynamics", "Aerodynamics"), ("suspension", "Suspension")];
 const SKILLS: [(&str, &str); 3] = [("engineSkill", "Engine"), ("aerodynamicsSkill", "Aerodynamics"), ("suspensionSkill", "Suspension")];
-/// The best skill of a team member seen in a saved career.
-const SKILL: i64 = 15;
-/// The most money and fans in a saved career.
-const MONEY: i64 = 489_632;
-const FANS: i64 = 461;
 
 fn turned(d: &[u8]) -> Vec<u8> {
     d.iter().zip(KEY.iter().cycle()).map(|(a, k)| a ^ k).collect()
@@ -78,9 +73,9 @@ fn career(b: &mut Builder, base: &str, v: &Value) {
             b.info(&["Driver", if key.contains("First") { tx("First name") } else { tx("Last name") }], name);
         }
     }
-    whole(b, &["Driver", tx("Money")], &state["wallet"], &format!("{base_state}/wallet"), "balance", MONEY);
-    whole(b, &["Driver", tx("Money earned in all")], &state["wallet"], &format!("{base_state}/wallet"), "totalEarnings", MONEY);
-    whole(b, &["Driver", tx("Fans")], &state["fans"], &format!("{base_state}/fans"), "fans", FANS);
+    whole(b, &["Driver", tx("Money")], &state["wallet"], &format!("{base_state}/wallet"), "balance", OPEN);
+    whole(b, &["Driver", tx("Money earned in all")], &state["wallet"], &format!("{base_state}/wallet"), "totalEarnings", OPEN);
+    whole(b, &["Driver", tx("Fans")], &state["fans"], &format!("{base_state}/fans"), "fans", OPEN);
     let mut seen = Vec::new();
     for (series, title) in SERIES {
         let mut cars = 0;
@@ -99,7 +94,7 @@ fn career(b: &mut Builder, base: &str, v: &Value) {
             for (i, person) in list(&team["employees"]) {
                 let row = unique(&mut seen, person["name"].as_str().unwrap_or(title));
                 for (key, label) in SKILLS {
-                    whole(b, &["Team", &row, label], person, &format!("{at}/employees/$values/{i}"), key, SKILL);
+                    whole(b, &["Team", &row, label], person, &format!("{at}/employees/$values/{i}"), key, OPEN);
                 }
             }
         }
@@ -234,14 +229,14 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Cars"]["Xtreme Dirt 2"], serde_json::json!({"Engine": 11}));
-        doc.set("/Driver/Money", MONEY.into()).unwrap();
+        doc.set("/Driver/Money", i32::MAX.into()).unwrap();
         doc.set("/Cars/Xtreme Dirt 1/Engine", 100.into()).unwrap();
-        doc.set("/Team/Sam Hill/Engine", SKILL.into()).unwrap();
-        assert!(doc.set("/Team/Sam Hill/Engine", (SKILL + 1).into()).is_err());
+        doc.set("/Team/Sam Hill/Engine", i32::MAX.into()).unwrap();
+        assert!(doc.set("/Team/Sam Hill/Engine", (i64::from(i32::MAX) + 1).into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         let again = parse(&out).unwrap();
-        assert_eq!((&again.view["Driver"]["Money"], &again.view["Cars"]["Xtreme Dirt 1"]["Engine"]), (&MONEY.into(), &100.into()));
+        assert_eq!((&again.view["Driver"]["Money"], &again.view["Cars"]["Xtreme Dirt 1"]["Engine"]), (&i32::MAX.into(), &100.into()));
         assert_eq!(open(&out).unwrap().matches("77.37101").count(), 1);
         let mut bad = d.clone();
         bad[900] ^= 1;

@@ -5,7 +5,7 @@
 //! gold and the items, and at the end of the file its own size. The layout is the forerunner of
 //! Torchlight II's (see [`super::torchlight2`]). Every number is changed in place.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::torchlight2::Rd;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -113,9 +113,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Progress", k], v);
     }
     // Each is followed by its highest value before the stats and gear are counted.
-    b.ranged(&["Health and mana", "Health"], r.pos, Kind::F32, 1, 1_000_000);
+    b.ranged(&["Health and mana", "Health"], r.pos, Kind::F32, 1, OPEN);
     r.take(12)?;
-    b.ranged(&["Health and mana", "Mana"], r.pos, Kind::F32, 0, 1_000_000);
+    b.ranged(&["Health and mana", "Mana"], r.pos, Kind::F32, 0, OPEN);
     r.take(20)?;
     let play = f32::from_le_bytes(r.take(4)?.try_into().unwrap());
     if !play.is_finite() || play < 0.0 {
@@ -139,7 +139,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     r.take(28)?;
     for k in ["Strength", "Dexterity", "Defense", "Magic"] {
-        b.ranged(&["Stats", k], r.pos, Kind::I32, 0, 100_000);
+        b.ranged(&["Stats", k], r.pos, Kind::I32, 0, OPEN);
         r.take(4)?;
     }
     b.ranged(&["Progress", "Gold"], r.pos, Kind::I32, 0, max);

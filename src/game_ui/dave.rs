@@ -14,8 +14,8 @@ use serde_json::{json, Value};
 const MOST: i64 = 9999;
 /// cap: staff are trained up to level 20.
 const STAFF_MOST: i64 = 20;
-/// Far above what training reaches; only keeps typing slips out.
-const STAT_MOST: i64 = 9999;
+/// The game's own limit isn't known, so this is the highest number the save keeps.
+const STAT_MOST: i64 = i32::MAX as i64;
 const BAG: &str = "/InventoryItemSlot";
 
 fn item(id: i64) -> Option<&'static (u32, &'static str, Kind)> {

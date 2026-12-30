@@ -9,7 +9,7 @@
 //! health is there once he has been hurt.
 
 use super::bytes::{i32_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
@@ -24,7 +24,7 @@ const MARK: &[u8] = b"\xde\xad\xbe\xefSAVEDESC\0";
 const BLOCK_HEAD: usize = 24;
 /// The game counts the health of a fresh Garrett from at least this much.
 const HEALTH: i64 = 10;
-const MOST: i64 = 999;
+const MOST: i64 = OPEN;
 
 /// The class of each thing that comes in stacks, and what the game calls it.
 const ITEMS: [(&str, &str); 21] = [

@@ -7,7 +7,7 @@
 //! mark, its packed size and its unpacked size.
 
 use crate::i18n::tx;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, is_open, OPEN};
 use super::unreal_package::{cidx, get, u32_at, Pkg, Prop, COMMANDO, MAGIC};
 use crate::tree::TreeDoc;
 use std::io::Read;
@@ -53,12 +53,12 @@ const GAMES: [Game; 15] = [
         ],
         values: &[("Health", "Health", 1, Is(100))],
         carried: &[
-            ("Ammo", tx("Phaser rifle"), "DS9_FederationPhaserRifleAmmo", AMMO, Is(999)),
-            ("Ammo", tx("Cardassian disruptor"), "DS9_CardDisruptorAmmo", AMMO, Is(999)),
-            ("Ammo", tx("EM pulse rifle"), "DS9_EMPulseRifleAmmo", AMMO, Is(999)),
-            ("Ammo", tx("Plasma thrower"), "DS9_PlasmaThrowerAmmo", AMMO, Is(999)),
-            ("Ammo", tx("Photon grenades"), "DS9_FederationPhotonGrenadeAmmo", AMMO, Is(999)),
-            ("Ammo", tx("Phaser mines"), "DS9_FederationPhaserMineDummyAmmo", AMMO, Is(999)),
+            ("Ammo", tx("Phaser rifle"), "DS9_FederationPhaserRifleAmmo", AMMO, Is(OPEN)),
+            ("Ammo", tx("Cardassian disruptor"), "DS9_CardDisruptorAmmo", AMMO, Is(OPEN)),
+            ("Ammo", tx("EM pulse rifle"), "DS9_EMPulseRifleAmmo", AMMO, Is(OPEN)),
+            ("Ammo", tx("Plasma thrower"), "DS9_PlasmaThrowerAmmo", AMMO, Is(OPEN)),
+            ("Ammo", tx("Photon grenades"), "DS9_FederationPhotonGrenadeAmmo", AMMO, Is(OPEN)),
+            ("Ammo", tx("Phaser mines"), "DS9_FederationPhaserMineDummyAmmo", AMMO, Is(OPEN)),
             ("Items", tx("Red hyposprays"), "DS9_HypoSprayRed", COPIES, Is(3)),
             ("Items", tx("Yellow hyposprays"), "DS9_HypoSprayYellow", COPIES, Is(3)),
             ("Items", tx("Bajoran hyposprays"), "DS9_BajoranHypoSpray", COPIES, Is(3)),
@@ -141,7 +141,7 @@ const GAMES: [Game; 15] = [
             ("Ammo", "Shotgun", "ammoInvShotgun", AMMO, Is(64)),
             ("Ammo", tx("Magnum pistol"), "AmmoInvPistol", AMMO, Is(45)),
             ("Ammo", tx("Energy rifle"), "ammoInvEnergyRifle", AMMO, Is(320)),
-            ("Ammo", tx("Flamethrower"), "ammoInvFlamethrower", AMMO, Is(400)),
+            ("Ammo", tx("Flamethrower"), "ammoInvFlamethrower", AMMO, Is(OPEN)),
             ("Ammo", tx("Laser rifle"), "ammoInvLaserRifle", AMMO, Is(250)),
             ("Ammo", tx("Leech gun"), "ammoInvLeechGun", AMMO, Is(90)),
             ("Ammo", "Rocket launcher", "ammoInvRocketLauncher", AMMO, Is(25)),
@@ -170,7 +170,7 @@ const GAMES: [Game; 15] = [
         // A full bar is 300, and a health pipe takes it to 375.
         values: &[("Health", "Health", 1, Is(375)), ("Armor", "Armor", 0, Is(150))],
         carried: &[
-            ("Items", "Money", "MoneyInv", "Amount", Is(50_000)),
+            ("Items", "Money", "MoneyInv", "Amount", Is(OPEN)),
             ("Items", tx("Health pipes"), "CrackInv", "Amount", Is(100)),
             ("Items", tx("Dog treats"), "DogTreatInv", "Amount", Is(100)),
             ("Items", tx("Fast food"), "FastFoodInv", "Amount", Is(100)),
@@ -233,17 +233,16 @@ const GAMES: [Game; 15] = [
         versions: 70..=79,
         player: &["Harry", "InvisibleHarry"],
         values: &[
-            ("Bertie Bott's Beans", "numBeans", 0, Is(999)),
-            ("Points Harry earned", "numHousePointsHarry", 0, Is(400)),
-            ("Gryffindor", "numHousePointsGryffindor", 0, Is(400)),
-            ("Slytherin", "numHousePointsSlytherin", 0, Is(400)),
-            ("Hufflepuff", "numHousePointsHufflepuff", 0, Is(400)),
-            ("Ravenclaw", "numHousePointsRavenclaw", 0, Is(400)),
+            ("Bertie Bott's Beans", "numBeans", 0, Is(OPEN)),
+            ("Points Harry earned", "numHousePointsHarry", 0, Is(OPEN)),
+            ("Gryffindor", "numHousePointsGryffindor", 0, Is(OPEN)),
+            ("Slytherin", "numHousePointsSlytherin", 0, Is(OPEN)),
+            ("Hufflepuff", "numHousePointsHufflepuff", 0, Is(OPEN)),
+            ("Ravenclaw", "numHousePointsRavenclaw", 0, Is(OPEN)),
         ],
         carried: &[],
         owned: true,
     },
-    // The most of each is what a finished save holds.
     Game {
         kind: "Harry Potter and the Chamber of Secrets save",
         versions: 70..=79,
@@ -251,14 +250,14 @@ const GAMES: [Game; 15] = [
         values: &[],
         carried: &[
             ("Player", "Health", "StatusItemHealth", "nCount", In("nCurrCountPotential", 200)),
-            ("Player", "Bertie Bott's Beans", "StatusItemJellybeans", "nCount", Is(1531)),
-            ("Player", "Wiggenweld potions", "StatusItemWiggenwell", "nCount", Is(14)),
-            ("Player", "Wiggentree bark", "StatusItemWiggenBark", "nCount", Is(9)),
-            ("Player", "Flobberworm mucus", "StatusItemFlobberMucus", "nCount", Is(2)),
-            ("House points", "Gryffindor", "StatusItemGryffindorPts", "nCount", Is(839)),
-            ("House points", "Slytherin", "StatusItemSlytherinPts", "nCount", Is(839)),
-            ("House points", "Hufflepuff", "StatusItemHufflePuffPts", "nCount", Is(839)),
-            ("House points", "Ravenclaw", "StatusItemRavenclawPts", "nCount", Is(839)),
+            ("Player", "Bertie Bott's Beans", "StatusItemJellybeans", "nCount", Is(OPEN)),
+            ("Player", "Wiggenweld potions", "StatusItemWiggenwell", "nCount", Is(OPEN)),
+            ("Player", "Wiggentree bark", "StatusItemWiggenBark", "nCount", Is(OPEN)),
+            ("Player", "Flobberworm mucus", "StatusItemFlobberMucus", "nCount", Is(OPEN)),
+            ("House points", "Gryffindor", "StatusItemGryffindorPts", "nCount", Is(OPEN)),
+            ("House points", "Slytherin", "StatusItemSlytherinPts", "nCount", Is(OPEN)),
+            ("House points", "Hufflepuff", "StatusItemHufflePuffPts", "nCount", Is(OPEN)),
+            ("House points", "Ravenclaw", "StatusItemRavenclawPts", "nCount", Is(OPEN)),
         ],
         owned: false,
     },
@@ -268,9 +267,9 @@ const GAMES: [Game; 15] = [
         player: &["harry"],
         values: &[],
         carried: &[
-            ("Player", "Bertie Bott's Beans", "JellybeanCollection", "iNumItems", OrHeld(3000)),
-            ("Player", "Pumpkin Pasties", "PumpkinPastyCollection", "iNumItems", OrHeld(300)),
-            ("Player", "Cauldron Cakes", "CauldronCakeCollection", "iNumItems", OrHeld(100)),
+            ("Player", "Bertie Bott's Beans", "JellybeanCollection", "iNumItems", OrHeld(OPEN)),
+            ("Player", "Pumpkin Pasties", "PumpkinPastyCollection", "iNumItems", OrHeld(OPEN)),
+            ("Player", "Cauldron Cakes", "CauldronCakeCollection", "iNumItems", OrHeld(OPEN)),
         ],
         owned: false,
     },
@@ -289,11 +288,11 @@ const GAMES: [Game; 15] = [
         player: &["UT2K4GameProfile"],
         values: &[
             ("Credits", "Balance", 0, Is(999_999)),
-            (tx("Kills"), "Kills", 0, Is(99_999)),
-            (tx("Deaths"), "Deaths", 0, Is(99_999)),
-            (tx("Goals"), "Goals", 0, Is(99_999)),
-            (tx("Wins"), "Wins", 0, Is(99_999)),
-            (tx("Matches"), "Matches", 0, Is(99_999)),
+            (tx("Kills"), "Kills", 0, Is(OPEN)),
+            (tx("Deaths"), "Deaths", 0, Is(OPEN)),
+            (tx("Goals"), "Goals", 0, Is(OPEN)),
+            (tx("Wins"), "Wins", 0, Is(OPEN)),
+            (tx("Matches"), "Matches", 0, Is(OPEN)),
         ],
         carried: &[],
         owned: false,
@@ -303,11 +302,11 @@ const GAMES: [Game; 15] = [
         versions: 118..=122,
         player: &["UT2003GameProfile"],
         values: &[
-            (tx("Kills"), "Kills", 0, Is(99_999)),
-            (tx("Deaths"), "Deaths", 0, Is(99_999)),
-            (tx("Goals"), "Goals", 0, Is(99_999)),
-            (tx("Wins"), "Wins", 0, Is(99_999)),
-            (tx("Matches"), "Matches", 0, Is(99_999)),
+            (tx("Kills"), "Kills", 0, Is(OPEN)),
+            (tx("Deaths"), "Deaths", 0, Is(OPEN)),
+            (tx("Goals"), "Goals", 0, Is(OPEN)),
+            (tx("Wins"), "Wins", 0, Is(OPEN)),
+            (tx("Matches"), "Matches", 0, Is(OPEN)),
         ],
         carried: &[],
         owned: false,
@@ -398,7 +397,7 @@ fn show(b: &mut Builder, d: &[u8], path: &[&str], props: &[Prop], name: &str, lo
         In(name, or) => held(name).unwrap_or(or),
         OrHeld(most) => held(name).map_or(most, |v| v.max(most)),
     };
-    if !(1..=999_999).contains(&most) {
+    if !is_open(most) && !(1..=999_999).contains(&most) {
         return;
     }
     if name == COPIES {
@@ -521,16 +520,16 @@ mod tests {
     }
 
     #[test]
-    fn azkaban_counts_go_up_to_the_limit_or_what_the_save_holds() {
+    fn azkaban_counts_have_no_known_limit() {
         let count = "/Player/Pumpkin Pasties";
         let mut doc = parse(&save(120, "harry", "PumpkinPastyCollection", "iNumItems")).unwrap();
-        assert!(doc.set(count, 301.into()).is_err());
+        assert!(doc.set(count, 5_000_000_000i64.into()).is_err());
         doc.set(count, 300.into()).unwrap();
         let mut d = doc.to_bytes().unwrap();
         let at = d.windows(4).rposition(|w| w == 300i32.to_le_bytes()).unwrap();
         d[at..at + 4].copy_from_slice(&387i32.to_le_bytes());
         let mut doc = parse(&d).unwrap();
-        assert!(doc.set(count, 388.into()).is_err());
+        assert!(doc.set(count, 5_000_000_000i64.into()).is_err());
         doc.set(count, 300.into()).unwrap();
         doc.set(count, 387.into()).unwrap();
     }

@@ -3,7 +3,7 @@
 //! own size, which gives the numbers away. The last 16 bytes are the MD5 of the file before them.
 
 use super::bytes::{le16, le32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -41,7 +41,7 @@ const ITEMS: [([&str; 2], &str, u16); 7] = [
     (SUPPLIES, tx("Ampoules"), 10),
     (SUPPLIES, tx("Portable medical kits"), 11),
 ];
-const MOST: i64 = 999;
+const MOST: i64 = OPEN;
 
 /// The list of saves and the saves, with the size each starts with.
 fn parts() -> impl Iterator<Item = (usize, usize)> {

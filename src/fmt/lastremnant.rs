@@ -10,7 +10,7 @@
 //! an unused u32. An item found for the first time gets the mark and the next free place among its kind.
 
 use super::bytes::le16;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::lastremnant_items::ITEMS;
 use crate::tree::TreeDoc;
 use sha1::{Digest, Sha1};
@@ -100,8 +100,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&[g, "Battle Rank experience"], 0x259DF, Kind::I16, 0, 499);
     b.ranged(&[g, "Play time (seconds)"], 0x4F4C, Kind::I32, 0, 2_147_483_647);
     b.ranged(&[g, "Monsters defeated"], 0x1D2DA, Kind::U16, 0, 65_535);
-    b.ranged(&["Mr. Diggs", "Attempts"], 0x4F5C, Kind::I32, 0, 999_999);
-    b.ranged(&["Mr. Diggs", "Most attempts allowed"], 0x4F60, Kind::I32, 0, 999_999);
+    b.ranged(&["Mr. Diggs", "Attempts"], 0x4F5C, Kind::I32, 0, OPEN);
+    b.ranged(&["Mr. Diggs", "Most attempts allowed"], 0x4F60, Kind::I32, 0, OPEN);
     if table_fits(d) {
         for (row, &(name, kind)) in ITEMS.iter().enumerate() {
             let held = i64::from(d[TABLE + row * RECORD + 4]);

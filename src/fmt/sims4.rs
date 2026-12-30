@@ -37,7 +37,7 @@
 
 use super::bytes::{ReadBytes, u32_at};
 use super::dbpf::qfs;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use serde_json::Value;
@@ -52,7 +52,7 @@ const FLAT: &[u8; 4] = b"S4F4";
 const FRIENDSHIP: u64 = 16650;
 const ROMANCE: u64 = 16651;
 /// Highest satisfaction points the editor writes.
-const MAX_POINTS: u32 = 9_999_999;
+const MAX_POINTS: u32 = i32::MAX as u32;
 
 /// The species (field 60) of a person; pets and horses have other numbers.
 const HUMAN: u64 = 1;
@@ -1061,7 +1061,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         shown.iter().flat_map(|(h, sims, _)| sims.iter().filter(|(_, s)| s.id != 0).map(move |(n, s)| (s.id, (h.as_str(), n.as_str())))).collect();
     let full_name: HashMap<u64, String> = ss.iter().map(|s| (s.id, format!("{} {}", s.first, s.last).trim().to_string())).collect();
     for (label, sims, money_at) in &shown {
-        b.ranged(&["Households", label, "Funds"], *money_at, Kind::U32, 0, 99_999_999);
+        b.ranged(&["Households", label, "Funds"], *money_at, Kind::U32, 0, OPEN);
         for (who, s) in sims {
             let base = ["Households", label.as_str(), "Sims", who.as_str()];
             fn at<'a>(base: &[&'a str], k: &'a str) -> Vec<&'a str> {

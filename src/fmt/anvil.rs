@@ -571,32 +571,23 @@ const ITEMS: &[(u64, &str)] = &[
     (0x0000_0150_6FB5_C137, "Ancient Tablets"),
 ];
 
-/// The most money the screens allow.
-pub const MONEY_MAX: i64 = 99_999_999;
-pub const DRACHMAE_MAX: i64 = 9_999_999;
+/// For everything the games set no known limit to.
+const NO_LIMIT: i64 = i32::MAX as i64;
 /// Black Flag: the Jackdaw's hold, fully upgraded, takes 2,000 of each cargo.
 pub const BLACK_FLAG_CARGO: i64 = 2_000;
 /// Rogue: the Morrigan's hold, fully upgraded, takes 2,500.
 pub const ROGUE_CARGO: i64 = 2_500;
-/// Syndicate: no public source states a limit for crafting materials (estimate).
-pub const SYNDICATE_MATERIALS: i64 = 9_999;
-/// Odyssey: no public source states a limit; real saves hold over 60,000 (estimate).
-pub const ODYSSEY_MATERIALS: i64 = 99_999;
-pub const TOOLS_MAX: i64 = 999;
-pub const XP_MAX: i64 = 99_999_999;
-pub const POINTS_MAX: i64 = 9_999;
 
 fn cap(game: Ac, name: &str, group: Group) -> i64 {
     match group {
-        Group::Money => MONEY_MAX,
+        Group::Money => NO_LIMIT,
         Group::Materials | Group::Trade => match game {
             Ac::BlackFlag => BLACK_FLAG_CARGO,
             Ac::Rogue => ROGUE_CARGO,
-            Ac::Syndicate => SYNDICATE_MATERIALS,
             _ if name == "Stone" => ROGUE_CARGO,
-            _ => 9_999,
+            _ => NO_LIMIT,
         },
-        Group::Tools => TOOLS_MAX,
+        Group::Tools => NO_LIMIT,
     }
 }
 
@@ -733,17 +724,17 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
         };
         if let Some(s) = by_id.iter().find(|(id, _)| *id == DRACHMAE).and_then(|(_, s)| pick(s)) {
-            add("Money", "Drachmae", s, DRACHMAE_MAX, &mut money, &mut leaves_out);
+            add("Money", "Drachmae", s, NO_LIMIT, &mut money, &mut leaves_out);
         }
         for &(id, name) in ITEMS {
             if game == Ac::Origins && name != "Hard Leather" {
                 continue;
             }
             if let Some(s) = by_id.iter().find(|(x, _)| *x == id).and_then(|(_, s)| pick(s)) {
-                add("Crafting materials", name, s, ODYSSEY_MATERIALS, &mut materials, &mut leaves_out);
+                add("Crafting materials", name, s, NO_LIMIT, &mut materials, &mut leaves_out);
             }
         }
-        for (key, name, max) in [(K_XP, "XP", XP_MAX), (K_POINTS, "Ability points", POINTS_MAX)] {
+        for (key, name, max) in [(K_XP, "XP", NO_LIMIT), (K_POINTS, "Ability points", NO_LIMIT)] {
             let all: Vec<Spot> = conts.iter().enumerate().flat_map(|(ci, c)| leaves(&c.data, key, T_U32).into_iter().map(move |o| (ci, o))).collect();
             if let Some((s, min)) = live(&conts, &all) {
                 add("Progress", name, vec![s], max, &mut progress, &mut leaves_out);

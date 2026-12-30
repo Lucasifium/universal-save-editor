@@ -3,7 +3,7 @@
 //! made seconds apart differ only in the time and a few counters. Money (u64) and the
 //! experience Kiryu hasn't spent yet (u32) sit in a block laid out like Yakuza 0's.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const MONEY: usize = 0xC760;
@@ -18,8 +18,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Yakuza Kiwami save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Kiryu", "Money"], MONEY, Kind::U64, 0, 9_999_999_999);
-    b.ranged(&["Kiryu", "Experience to spend"], EXP, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Kiryu", "Money"], MONEY, Kind::U64, 0, OPEN);
+    b.ranged(&["Kiryu", "Experience to spend"], EXP, Kind::U32, 0, OPEN);
     // Year, month, day of the week, day, hour, minute, second.
     let t: Vec<u16> = (0..7).map(|i| u16::from_le_bytes([d[8 + 2 * i], d[9 + 2 * i]])).collect();
     b.info(&["Game", "Saved"], format!("{:04}-{:02}-{:02} {:02}:{:02}:{:02}", t[0], t[1], t[3], t[4], t[5], t[6]));

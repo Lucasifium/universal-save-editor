@@ -2,7 +2,7 @@
 //! memory, always 420,314 bytes. The balance stands after the bank statement, which begins with
 //! the balance from before its oldest entry.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Theme Hospital save";
@@ -16,7 +16,7 @@ const BALANCE: usize = 400_021;
 const LOAN: usize = 400_029;
 const LOAN_LIMIT: usize = 400_033;
 
-const MONEY_MOST: i64 = 999_999;
+const MONEY_MOST: i64 = open_to(99_999_999);
 
 fn le(d: &[u8], at: usize) -> i64 {
     i32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes")).into()
@@ -61,7 +61,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Hospital/Loan").unwrap(), 10_000);
-        assert!(doc.set("/Hospital/Money", 1_000_000.into()).is_err());
+        assert!(doc.set("/Hospital/Money", 5_000_000_000i64.into()).is_err());
         doc.set("/Hospital/Money", 999_999.into()).unwrap();
         d[BALANCE..BALANCE + 4].copy_from_slice(&999_999i32.to_le_bytes());
         assert_eq!(doc.to_bytes().unwrap(), d);

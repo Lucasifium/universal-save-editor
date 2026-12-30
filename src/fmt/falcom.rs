@@ -5,7 +5,7 @@
 use super::bytes::{le16, le32};
 use super::falcom_bag::Records;
 use super::falcom_cs_items::CS1;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN, open_to};
 use crate::tree::{Rules, TreeDoc};
 use serde_json::Value;
 use std::ops::Range;
@@ -49,9 +49,9 @@ pub fn parse_cs1(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Trails of Cold Steel save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Mira"], 0x65814, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Party", "Mira"], 0x65814, Kind::U32, 0, open_to(99_999_999));
     for (i, name) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage", "Mass"].iter().enumerate() {
-        b.ranged(&["Sepith", name], 0x657D4 + 4 * i, Kind::U32, 0, 99_999);
+        b.ranged(&["Sepith", name], 0x657D4 + 4 * i, Kind::U32, 0, OPEN);
     }
     const NAMES: [&str; 12] = ["Rean", "Alisa", "Elliot", "Laura", "Machias", "Emma", "Jusis", "Fie", "Gaius", "Millium", "Crow", "Sara"];
     let mut characters = vec![];
@@ -62,15 +62,15 @@ pub fn parse_cs1(d: &[u8]) -> Result<TreeDoc, String> {
         }
         characters.push((format!("/Characters/{name}"), i));
         b.ranged(&["Characters", name, "Level"], at + 36, Kind::U16, 1, 99);
-        b.ranged(&["Characters", name, "Experience"], at + 40, Kind::U32, 0, 99_999_999);
-        b.ranged(&["Characters", name, "HP"], at, Kind::U32, 0, 99_999);
-        b.ranged(&["Characters", name, "Max HP"], at + 4, Kind::U32, 1, 99_999);
-        b.ranged(&["Characters", name, "EP"], at + 8, Kind::U16, 0, 9999);
-        b.ranged(&["Characters", name, "Max EP"], at + 10, Kind::U16, 0, 9999);
+        b.ranged(&["Characters", name, "Experience"], at + 40, Kind::U32, 0, OPEN);
+        b.ranged(&["Characters", name, "HP"], at, Kind::U32, 0, OPEN);
+        b.ranged(&["Characters", name, "Max HP"], at + 4, Kind::U32, 1, OPEN);
+        b.ranged(&["Characters", name, "EP"], at + 8, Kind::U16, 0, OPEN);
+        b.ranged(&["Characters", name, "Max EP"], at + 10, Kind::U16, 0, OPEN);
         b.ranged(&["Characters", name, "CP"], at + 12, Kind::U16, 0, 200);
         b.ranged(&["Characters", name, "Max CP"], at + 14, Kind::U16, 0, 200);
         for (k, stat) in ["STR", "DEF", "ATS", "ADF", "SPD", "DEX", "AGL", "MOV", "RNG"].iter().enumerate() {
-            b.ranged(&["Characters", name, stat], at + 16 + 2 * k, Kind::U16, 0, 9999);
+            b.ranged(&["Characters", name, stat], at + 16 + 2 * k, Kind::U16, 0, OPEN);
         }
     }
     BAG.offer(&mut b, &d[CS1_BAG], CS1, |_, _| 99);

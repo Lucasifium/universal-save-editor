@@ -6,7 +6,7 @@
 //!
 //! Section layouts as described by OpenCiv3's QueryCiv3 (MIT) and c3sat (MIT).
 
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use super::implode::{explode, implode};
 use super::pharaoh::{i32_at, u32_at};
 use crate::tree::TreeDoc;
@@ -154,9 +154,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = unique(&mut seen, civ);
         b.info(&["Civilizations", &name, "Played by"], if humans >> i & 1 == 1 { "You" } else { "The computer" });
         let gold = i64::from(i32_at(&inner, i * 4));
-        b.ranged(&["Civilizations", &name, "Gold"], i * 4, Kind::I32, gold.min(0), gold.max(9_999_999));
+        b.ranged(&["Civilizations", &name, "Gold"], i * 4, Kind::I32, gold.min(0), gold.max(OPEN));
         let science = i64::from(i32_at(&save, lead + LEAD.science));
-        b.ranged(&["Civilizations", &name, "Research done"], from + lead + LEAD.science, Kind::I32, science.min(0), science.max(99_999));
+        b.ranged(&["Civilizations", &name, "Research done"], from + lead + LEAD.science, Kind::I32, science.min(0), science.max(OPEN));
         b.info(&["Civilizations", &name, "Cities"], i32_at(&save, lead + LEAD.cities));
         b.info(&["Civilizations", &name, "Units"], i32_at(&save, lead + LEAD.units));
     }

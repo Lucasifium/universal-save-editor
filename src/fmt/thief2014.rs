@@ -12,7 +12,7 @@ use super::bytes::u32_at;
 use std::io::{Read, Write};
 use std::ops::Range;
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -26,8 +26,8 @@ const PAGE: usize = 65_504;
 const IN_MEMORY: usize = 32;
 const LAST: u32 = u32::MAX;
 const CAPS: &[u8] = b"Prog_GP_InventoryItemDatabase.";
-const MOST_GOLD: i64 = 999_999;
-const MOST_FOCUS: i64 = 99;
+const MOST_GOLD: i64 = OPEN;
+const MOST_FOCUS: i64 = OPEN;
 
 const NAMES: &[(&str, &str)] = &[
     ("BroadHeadArrow", tx("Broadhead arrows")),

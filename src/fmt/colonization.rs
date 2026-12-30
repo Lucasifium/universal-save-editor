@@ -2,7 +2,7 @@
 //! European nations, then a record for each colony, each unit and each nation's treasury and
 //! trade. Places as described by the smcol_saves_utility project.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Colonization save";
@@ -17,7 +17,7 @@ const DIFFICULTIES: [&str; 5] = ["Discoverer", "Explorer", "Conquistador", "Gove
 const GOODS: [&str; 16] = [
     "Food", "Sugar", "Tobacco", "Cotton", "Furs", "Lumber", "Ore", "Silver", "Horses", "Rum", "Cigars", "Cloth", "Coats", "Trade goods", "Tools", "Muskets",
 ];
-const GOLD_MOST: i64 = 999_999;
+const GOLD_MOST: i64 = OPEN;
 /// The steps of a building with up to three: each keeps the ones before it.
 const STEPS: [u64; 4] = [0, 1, 3, 7];
 /// Buildings, from which bit their steps start, how many bits, and what the steps are called.
@@ -72,7 +72,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Nation", "Crosses"], nation + 0x2E, Kind::U16, 0, next.max(word(d, nation + 0x2E) as i64));
     b.info(&["Nation", "Crosses for the next immigrant"], next);
     for (name, at) in [("Regulars", 0x6A), ("Cavalry", 0x6C), ("Men-O-War", 0x6E), ("Artillery", 0x70)] {
-        b.ranged(&["King's army", name], at, Kind::U16, 0, 999);
+        b.ranged(&["King's army", name], at, Kind::U16, 0, OPEN);
     }
     for (i, good) in GOODS.iter().enumerate() {
         b.tick(&["Boycotts", good, "Boycotted"], nation + 0x20, Kind::U16, i as u32);

@@ -10,7 +10,7 @@
 //! game puts in the size word while it adds up the bytes stays accounted for.
 
 use super::bytes::size_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "GTA IV save";
@@ -28,7 +28,7 @@ const WEAPONS: [(u32, &str); 19] = [
 /// Statistics on the screen: (label, id, highest value taken). Ids up to 252 are floats, the rest integers.
 /// Progress is the percentage the game's own completion figure shows; the stunt jumps are the 50 in the city.
 const STATS: [(&str, usize, i64); 6] = [
-    ("Progress", 0, 100), ("Missions passed", 253, 999), ("Days passed", 260, 99_999), ("People killed", 257, 999_999), ("Times busted", 419, 99_999), ("Unique stunt jumps found", 269, 50),
+    ("Progress", 0, 100), ("Missions passed", 253, OPEN), ("Days passed", 260, OPEN), ("People killed", 257, OPEN), ("Times busted", 419, OPEN), ("Unique stunt jumps found", 269, 50),
 ];
 
 /// Start of each section, and where the sum is kept (right after the last section).

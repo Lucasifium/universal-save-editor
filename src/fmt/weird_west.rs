@@ -2,7 +2,7 @@
 //! zlib behind twelve bytes: the unpacked size, the size of the file and a version. The posse
 //! stands in `PlayerSaveData`, the journey's hero first.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, int, int_at, props4, spaced, structs4, text_of, u32_at};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -15,9 +15,9 @@ const VERSION: usize = 9_999;
 const BIGGEST: usize = 512 << 20;
 /// The game keeps a stack of this many and starts another.
 const STACK: i64 = 5;
-const MOST_MONEY: i64 = 999_999;
-const MOST_AMMO: i64 = 999;
-const MOST_TOKENS: i64 = 99;
+const MOST_MONEY: i64 = OPEN;
+const MOST_AMMO: i64 = OPEN;
+const MOST_TOKENS: i64 = OPEN;
 /// The counts follow the game's list of ammunition, which starts with "none".
 const AMMO: [&str; 4] = [tx("Pistol rounds"), tx("Shotgun shells"), tx("Rifle rounds"), tx("Arrows")];
 

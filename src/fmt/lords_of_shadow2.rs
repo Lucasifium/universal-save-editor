@@ -16,7 +16,7 @@ const TITLE: &[u8] = b"Castlevania Lords Of Shadow 2 savegame";
 const FIRST: usize = 0x2028;
 const BLOCK: usize = 0x8_0000;
 const SAVES: usize = 2;
-const MOST_POINTS: i64 = 9_999_999;
+const MOST_POINTS: i64 = i32::MAX as i64;
 /// The most of each kind the game lets you carry once every upgrade is bought.
 const MOST_ITEMS: i64 = 5;
 

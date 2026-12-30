@@ -2,7 +2,7 @@
 //! the version it was written with; the hero comes at a fixed place after `Agents`. `inv.b0`: every
 //! inventory in the game one after the other, 40 bytes an item, the hero's first.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 const TITLE: &[u8] = b"Divinity Save Game (C)Copyright";
@@ -30,7 +30,7 @@ fn hero(d: &[u8]) -> Option<usize> {
         return None;
     }
     let at = memchr::memmem::find(d, b"AgentsV0.")? + HERO;
-    let sound = (1..=200).contains(&int(d, at + LEVEL)?) && int(d, at + EXPERIENCE)? >= 0 && ATTRIBUTES.iter().all(|a| int(d, at + BASE + a.1).is_some_and(|n| (1..10_000).contains(&n)) && int(d, at + TOTALS + a.1).is_some_and(|n| n.abs() < 10_000));
+    let sound = (1..=200).contains(&int(d, at + LEVEL)?) && int(d, at + EXPERIENCE)? >= 0 && ATTRIBUTES.iter().all(|a| int(d, at + BASE + a.1).is_some_and(|n| (1..10_000).contains(&n)) && int(d, at + TOTALS + a.1).is_some_and(|n| n.abs() < 1_000_000));
     sound.then_some(at)
 }
 
@@ -42,10 +42,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = hero(d).ok_or("the hero was not found in this save")?;
     let mut b = Builder::new(d);
     b.info(&["Hero", "Level"], int(d, at + LEVEL));
-    b.ranged(&["Hero", "Experience"], at + EXPERIENCE, Kind::I32, 0, 99_999_999);
+    b.ranged(&["Hero", "Experience"], at + EXPERIENCE, Kind::I32, 0, OPEN);
     for (name, place) in ATTRIBUTES {
         let path = ["Attributes", name];
-        b.ranged(&path, at + BASE + place, Kind::I32, 1, 999);
+        b.ranged(&path, at + BASE + place, Kind::I32, 1, open_to(9_999));
         // The value in use has what the hero wears added.
         let (own, total) = (int(d, at + BASE + place).unwrap_or(0), int(d, at + TOTALS + place).unwrap_or(0));
         b.mirror_less(&path, at + TOTALS + place, own - total);

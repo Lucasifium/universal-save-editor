@@ -9,7 +9,7 @@
 //! Only Cole is edited: it is the first of the three words of the `money` node, and the same
 //! number is kept in the header preview, which is updated with it.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::sync::OnceLock;
 
@@ -341,7 +341,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&env.payload);
     b.big_endian = true;
     b.info(&["Save", "Game"], if name == RYZA { "Atelier Ryza" } else { "Atelier Ryza 2" });
-    b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, OPEN);
     b.inside(d, put);
     Ok(b.finish(name, Checksum::None).with_note(crate::i18n::tx("Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.")))
 }
@@ -418,7 +418,7 @@ mod tests {
             assert_eq!(doc.view.pointer("/Resources/Cole").unwrap(), 76_709);
             assert_eq!(doc.to_bytes().unwrap(), f);
             doc.set("/Resources/Cole", serde_json::Value::from(99_000_000)).unwrap();
-            assert!(doc.set("/Resources/Cole", serde_json::Value::from(100_000_000)).is_err());
+            assert!(doc.set("/Resources/Cole", serde_json::Value::from(5_000_000_000i64)).is_err());
             let out = doc.to_bytes().unwrap();
             assert_ne!(out, f);
             assert_eq!(out[100], 0x5A);

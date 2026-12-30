@@ -2,7 +2,7 @@
 //! actors of every place visited, each with its own list of Unreal 4 properties. What the player
 //! carries is written twice, once before the money and once after it.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, int_at, props4, structs4, text, u32_at};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -127,7 +127,7 @@ fn read(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
     if let Some(at) = only(d, "ExpLevel") {
         b.info(&["Rivers", "Level"], super::fields::read(d, at, Kind::I32, false)?);
     }
-    b.ranged(&["Rivers", "Scrip"], money, Kind::I32, 0, 999_999);
+    b.ranged(&["Rivers", "Scrip"], money, Kind::I32, 0, OPEN);
     if let Some(at) = only(d, "FreeSkillPoints") {
         // One for each level up to the last, 28.
         b.ranged(&["Rivers", "Free skill points"], at, Kind::I32, 0, 28);

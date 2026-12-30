@@ -15,9 +15,8 @@ const FIRST: usize = 0x58;
 const PARTY: u32 = 200;
 /// The bag keeps the money as an item.
 const MONEY: i64 = 1;
-/// The most money and experience in public saves.
-const MOST_MONEY: i64 = 99_999_899;
-const MOST_EXPERIENCE: i64 = 61_441_602;
+/// No limit is known for the money and the experience.
+const NO_LIMIT: i64 = i32::MAX as i64;
 /// The limit of a value that is shown and not changed.
 const SHOWN: i64 = -1;
 
@@ -190,7 +189,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for item in text.list(&stash, "Items") {
             let (Some((id, _)), Some((n, at))) = (text.number(&item, "ID"), text.number(&item, "Count")) else { continue };
             if id == MONEY {
-                s.add("Party", None, "Money", n, vec![at], 0, MOST_MONEY);
+                s.add("Party", None, "Money", n, vec![at], 0, NO_LIMIT);
             } else {
                 s.add("Items", None, &format!("Item {id}"), n, vec![at], 0, SHOWN);
             }
@@ -206,7 +205,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let most = text.number(&base, key).map_or(SHOWN, |(most, _)| most);
             s.add("Heroes", Some(&row), key, n, vec![at], 0, most);
         }
-        for (label, key, most) in [(tx("Max HP"), "HP", SHOWN), (tx("Max MP"), "MP", SHOWN), ("Attack", "Power", SHOWN), (tx("Inner force"), "IForce", SHOWN), (tx("Strength"), "Strong", SHOWN), ("Defense", "Defend", SHOWN), ("Speed", "Speed", SHOWN), ("Experience", "Exp", MOST_EXPERIENCE)] {
+        for (label, key, most) in [(tx("Max HP"), "HP", SHOWN), (tx("Max MP"), "MP", SHOWN), ("Attack", "Power", SHOWN), (tx("Inner force"), "IForce", SHOWN), (tx("Strength"), "Strong", SHOWN), ("Defense", "Defend", SHOWN), ("Speed", "Speed", SHOWN), ("Experience", "Exp", NO_LIMIT)] {
             let Some((n, at)) = text.number(&base, key) else { continue };
             s.add("Heroes", Some(&row), label, n, vec![at], 0, most);
         }
@@ -250,7 +249,7 @@ mod tests {
         assert_eq!(doc.view["Items"], json!({"Item 3": 65}));
         assert_eq!(doc.view["Heroes"]["Hero 4"]["Attack"], json!(309));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Party/Money", json!(MOST_MONEY)).unwrap();
+        doc.set("/Party/Money", json!(99_999_899)).unwrap();
         assert!(!doc.editable.contains_key("/Heroes/Hero 1/Attack"));
         doc.set("/Heroes/Hero 4/HP", json!(1)).unwrap();
         let out = doc.to_bytes().unwrap();

@@ -8,7 +8,7 @@
 //! by its properties. All edits keep the length. Layout from astroneer-viewer (GPL-3.0).
 
 use super::bytes::{ReadBytes, i32_at};
-use super::fields::{read, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, read, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::Value;
 use std::collections::HashMap;
@@ -16,9 +16,8 @@ use std::collections::HashMap;
 pub const KIND: &str = "Astroneer save";
 /// Parts in one resource, one tether and so on.
 const ONE: u32 = 138_600;
-/// Every schematic together costs well under this, and an old save's 32-bit float still holds
-/// it exactly.
-const MOST_BYTES: i64 = 9_999_999;
+/// Every schematic together costs well under ten million. The game's own limit isn't known.
+const MOST_BYTES: i64 = OPEN;
 /// Stacks and canisters listed.
 const MOST_LISTED: usize = 20_000;
 
@@ -329,7 +328,7 @@ fn research(d: &[u8], l: &Level) -> Option<(usize, Kind, i32)> {
             let value = read(d, at + 17, kind, false).and_then(|v| v.as_f64()).unwrap_or(-1.0);
             if name == total {
                 earned = value;
-            } else if (0.0..1e9).contains(&value) && best.as_ref().is_none_or(|b| earned > b.0) {
+            } else if (0.0..=9_007_199_254_740_992.0).contains(&value) && best.as_ref().is_none_or(|b| earned > b.0) {
                 // Every place for an astroneer has its own; the one that earned most is in use.
                 best = Some((earned, (at + 17, kind, known)));
             }
@@ -562,7 +561,7 @@ pub mod tests {
         for (p, n) in [("/Research/Bytes", json!(500000)), ("/World/2/Amount", json!(400)), ("/Backpack/1/Amount", json!(1))] {
             doc.set(p, n).unwrap();
         }
-        for (p, n) in [("/Research/Bytes", json!(10_000_000)), ("/World/2/Amount", json!(400.5)), ("/Backpack/1/Amount", json!(-1)), ("/Backpack/3/Amount", json!(4.5))] {
+        for (p, n) in [("/Research/Bytes", json!(10_000_000_000_000_000i64)), ("/World/2/Amount", json!(400.5)), ("/Backpack/1/Amount", json!(-1)), ("/Backpack/3/Amount", json!(4.5))] {
             assert!(doc.set(p, n).is_err(), "{p}");
         }
         let out = doc.to_bytes().unwrap();

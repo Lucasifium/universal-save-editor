@@ -4,7 +4,7 @@
 //! carried at the save point: other amounts than at the scene's start. There is no checksum.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -65,9 +65,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let at = table + place * PLACE;
             let name = d[at..at + AMMO].split(|&c| c == 0).next().unwrap_or_default();
             let Some((_, gun)) = GUNS.iter().find(|(known, _)| known.as_bytes() == name) else { continue };
-            if i32_at(d, at + AMMO).is_some_and(|n| (0..=999).contains(&n)) {
+            if i32_at(d, at + AMMO).is_some_and(|n| n >= 0) {
                 b.info(&["Weapons", &row, label], crate::i18n::tr(gun));
-                b.ranged(&["Weapons", &row, ammo], at + AMMO, Kind::I32, 0, 999);
+                b.ranged(&["Weapons", &row, ammo], at + AMMO, Kind::I32, 0, OPEN);
             }
         }
     }

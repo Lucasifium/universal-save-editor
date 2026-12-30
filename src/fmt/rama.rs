@@ -3,7 +3,7 @@
 //! name and an end but no type, so only fields whose type is known are shown.
 
 use super::bytes::u64_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{props4 as tagged, structs4 as structs};
 use super::uprops::{get, int, int_at, text, text_of, u32_at};
 use crate::tree::TreeDoc;
@@ -133,17 +133,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 /// Drug Dealer Simulator: the actor each value belongs to, its name in the save, the group and
 /// name to show, its type and its limits.
 const DEALER_FIELDS: [(&str, &str, &str, &str, Kind, i64, i64); 19] = [
-    ("", "playerBankMoney", "Money", "Bank account", Kind::F32, 0, 999_999_999),
-    ("", "playerCryptoCount", "Money", "Cryptocurrency", Kind::F32, 0, 999_999_999),
-    ("", "PlayerEddieDebt", "Money", "Debt to Eddie", Kind::F32, 0, 999_999_999),
-    ("", "MoneyToLaunder", "Money", "Money being laundered", Kind::F32, 0, 999_999_999),
-    ("statisticsManager_C", "playerLevel", "Player", "Level", Kind::I32, 1, 999),
-    ("statisticsManager_C", "playerExp", "Player", "Experience", Kind::F32, 0, 999_999_999),
-    ("statisticsManager_C", "playerSkillPoints", "Player", "Skill points", Kind::I32, 0, 9_999),
+    ("", "playerBankMoney", "Money", "Bank account", Kind::F32, 0, OPEN),
+    ("", "playerCryptoCount", "Money", "Cryptocurrency", Kind::F32, 0, OPEN),
+    ("", "PlayerEddieDebt", "Money", "Debt to Eddie", Kind::F32, 0, OPEN),
+    ("", "MoneyToLaunder", "Money", "Money being laundered", Kind::F32, 0, OPEN),
+    ("statisticsManager_C", "playerLevel", "Player", "Level", Kind::I32, 1, OPEN),
+    ("statisticsManager_C", "playerExp", "Player", "Experience", Kind::F32, 0, OPEN),
+    ("statisticsManager_C", "playerSkillPoints", "Player", "Skill points", Kind::I32, 0, OPEN),
     ("statisticsManager_C", "reputationFactorLevel", "Player", "Reputation", Kind::F32, 0, 100),
     ("statisticsManager_C", "expoFactorLevel", "Player", "Exposure", Kind::F32, 0, 1_000),
     ("statisticsManager_C", "riskFactorLevel", "Player", "Risk", Kind::F32, 0, 100),
-    ("gangManager_C", "gangSatisfaction", "Player", "Gang satisfaction", Kind::F32, 0, 9_999),
+    ("gangManager_C", "gangSatisfaction", "Player", "Gang satisfaction", Kind::F32, 0, OPEN),
     ("statisticsManager_C", "skillLevelLockpick", "Skills", "Lockpicking", Kind::F32, 0, 100),
     ("statisticsManager_C", "skillLevelPockets", "Skills", "Pockets", Kind::F32, 0, 100),
     ("statisticsManager_C", "skillLevelStamina", "Skills", "Stamina", Kind::F32, 0, 100),
@@ -264,9 +264,9 @@ fn ranch(d: &[u8], save: &Save) -> Option<TreeDoc> {
     let (state, _) = fields(d, state.at, state.end)?;
     let mut b = Builder::new(d);
     let money = get(&state, "Money").filter(|p| p.ty == "FloatProperty" && p.end - p.at == 4)?;
-    b.ranged(&["Ranch", "Money"], money.at, Kind::F32, 0, 99_999_999);
+    b.ranged(&["Ranch", "Money"], money.at, Kind::F32, 0, OPEN);
     if let Some(at) = int_at(&state, "BulletsToSave") {
-        b.ranged(&["Ranch", "Bullets"], at, Kind::I32, 0, 9_999);
+        b.ranged(&["Ranch", "Bullets"], at, Kind::I32, 0, OPEN);
     }
     if let Some((tools, _)) = get(&state, "ToolStruct").and_then(|p| fields(d, p.at, p.end)) {
         for (key, name) in [("HasWeapon?", "Rifle"), ("HasAxe?", "Axe"), ("HasCrowbar?", "Crowbar"), ("HasHammer?", "Hammer"), ("HasPaintBrush?", "Paint brush")] {

@@ -19839,8 +19839,8 @@ Item stacks
 Items and currencies
 = 아이템과 화폐
 
-Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set.
-= 아이템 이름은 게임 데이터에서 가져옵니다. 편집기가 아직 알지 못하는 아이템은 아이템과 번호로 표시됩니다. 편집기에서 설정할 수 있는 최대값은 999입니다.
+Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number.
+= 아이템 이름은 게임 데이터에서 가져옵니다. 편집기가 아직 알지 못하는 아이템은 아이템과 번호로 표시됩니다.
 
 Items by their game resource name. Stack sizes (arrows, potions) and charges (wands) can be changed; items without either show –. Items can't be added here.
 = 게임 리소스 이름 기준 아이템입니다. 스택 크기(화살, 포션)와 충전 횟수(지팡이)는 변경할 수 있으며, 해당 없는 아이템은 –로 표시됩니다. 여기서는 아이템을 추가할 수 없습니다.
@@ -50208,8 +50208,8 @@ Feats and features are shown, not changed: they hang together with class levels 
 Gear and other items
 = 장비와 기타 아이템
 
-How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999.
-= 파티가 가진 각 묶음의 개수(물약, 두루마리, 보석, 재료), 1부터 99,999까지.
+How many are in each stack the party carries (potions, scrolls, gems, ingredients).
+= 파티가 가진 각 묶음의 개수(물약, 두루마리, 보석, 재료).
 
 Level {0} ({1})
 = 레벨 {0} ({1})

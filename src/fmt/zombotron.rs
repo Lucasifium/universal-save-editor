@@ -1,7 +1,7 @@
 //! Zombotron `SaveData.zsav`: a tree of named values. A name has its length in one byte in front
 //! and the type of its value behind it. Each level that was entered keeps the player as he came in.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
 
@@ -114,7 +114,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if let Some(stats) = player.get("Characteristics") {
             for (label, name) in [("Level", "level"), ("Experience", "exp"), ("Points to spend", "availPoints"), ("Strength", "strength"), ("Dexterity", "dexterity"), ("Vitality", "vitality")] {
                 if let Some(at) = stats.int(name) {
-                    b.ranged(&[slot, label], at, Kind::I32, 0, 1_000_000);
+                    b.ranged(&[slot, label], at, Kind::I32, 0, OPEN);
                 }
             }
         }
@@ -122,7 +122,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut names = vec![];
         for thing in things.iter().map(|(_, t)| t) {
             if let (Some(name), Some(at)) = (thing.text("name"), thing.int("quantity")) {
-                b.ranged(&[slot, "Backpack", &names.len().to_string(), "Amount"], at, Kind::I32, 1, 1_000_000);
+                b.ranged(&[slot, "Backpack", &names.len().to_string(), "Amount"], at, Kind::I32, 1, OPEN);
                 names.push(name);
             }
         }

@@ -1,7 +1,7 @@
 //! Wizardry: Bane of the Cosmic Forge saves (`SAVEGAME.DBS`): the state of the dungeon in a fixed
 //! layout, with the party at the end, in six records of 432 bytes. No checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -24,7 +24,7 @@ const REALMS: [&str; 6] = ["Fire", "Water", "Air", "Earth", "Mental", "Magic"];
 const ATTRIBUTES: usize = 0x12C;
 const NAMES: [&str; 8] = ["Strength", "Intelligence", "Piety", "Vitality", "Dexterity", "Speed", "Personality", "Karma"];
 const MOST_ATTRIBUTE: i64 = 18;
-const MOST: i64 = 9_999_999;
+const MOST: i64 = OPEN;
 
 fn u16_at(d: &[u8], at: usize) -> i64 {
     i64::from(u16::from_le_bytes([d[at], d[at + 1]]))

@@ -4,7 +4,7 @@
 //! for every character number, with the experience and the HP and SP they have left.
 
 use super::bytes::size16_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 struct Layout {
@@ -60,14 +60,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let bad = "not a Megadimension Neptunia save";
     let l = layout(d).ok_or(bad)?;
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Credits"], l.credits, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Party", "Credits"], l.credits, Kind::U32, 0, OPEN);
     for (id, at) in joined(d, l).ok_or(bad)? {
         let name = NAMES.get(id - 1).map_or_else(|| format!("Character {id}"), |n| (*n).to_string());
         let stats = l.stats.0 + (id - 1) * l.stats.1;
         b.ranged(&["Characters", &name, "Level"], at + l.level, Kind::U16, 1, l.top_level);
-        b.ranged(&["Characters", &name, "Experience"], stats + 8, Kind::U32, 0, 2_000_000_000);
-        b.ranged(&["Characters", &name, "HP"], stats, Kind::U32, 0, 999_999);
-        b.ranged(&["Characters", &name, "SP"], stats + 0x10, Kind::U32, 0, 99_999);
+        b.ranged(&["Characters", &name, "Experience"], stats + 8, Kind::U32, 0, OPEN);
+        b.ranged(&["Characters", &name, "HP"], stats, Kind::U32, 0, OPEN);
+        b.ranged(&["Characters", &name, "SP"], stats + 0x10, Kind::U32, 0, OPEN);
     }
     Ok(b.finish(l.kind, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
 }

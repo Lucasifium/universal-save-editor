@@ -2,7 +2,7 @@
 //! of properties. The bag is a list of piles, and the ammunition of a weapon is counted there and
 //! again in the weapon itself, split between the magazine and the rest.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::{get, int, int_at, props4, structs4, text, u32_at, Props};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -10,7 +10,7 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "The Sinking City save";
 /// What one resource can pile up to before any skill raises it.
 const PILE: i64 = 20;
-const MOST_POINTS: i64 = 99;
+const MOST_POINTS: i64 = OPEN;
 /// Ammunition and packs; the game keeps more than this without trouble.
 const MOST: i64 = 50;
 /// The game's id for an item, the part of the screen it is on, and its name.

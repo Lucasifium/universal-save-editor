@@ -4,7 +4,7 @@
 //! No checksum.
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -18,7 +18,7 @@ const ALL_HUNTS: usize = 0x9c;
 const TROPHIES: usize = 0xac;
 const TROPHY: usize = 56;
 const PLACES: usize = 24;
-const MOST_POINTS: i64 = 1_000_000;
+const MOST_POINTS: i64 = OPEN;
 
 /// The rank the game gives a score, which it writes next to the points every time it saves.
 fn rank(points: u32) -> u32 {
@@ -55,7 +55,6 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE
         && name(d).is_some()
         && le32(d, NAME) == 0
-        && le32(d, POINTS) as i64 <= MOST_POINTS
         && le32(d, RANK) < 3
         && is_hunt(d, LAST_HUNT)
         && is_hunt(d, ALL_HUNTS)

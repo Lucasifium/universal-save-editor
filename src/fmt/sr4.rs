@@ -12,7 +12,7 @@
 //! Saints Row: Gat Out of Hell (`srgsave_NN.srgs_pc`) writes the same kind of image, all of it.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Saints Row IV save";
@@ -30,8 +30,6 @@ pub const GAT_KIND: &str = "Saints Row: Gat Out of Hell save";
 const GAT: usize = 0x26000;
 const GAT_VERSION: u32 = 0xBC;
 const GAT_CASH: usize = 0xFF90;
-/// The most cash a public save holds.
-const GAT_MOST: i64 = 12_653_340;
 
 pub fn is_gat(d: &[u8]) -> bool {
     d.len() == GAT && u32_at(d, 4) == Some(0) && u32_at(d, 8) == Some(GAT_VERSION) && u32_at(d, 0) == Some(super::crc32_raw(0, &d[4..]))
@@ -42,8 +40,8 @@ pub fn parse_gat(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Saints Row: Gat Out of Hell save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Player", "Cash (in cents)"], GAT_CASH, Kind::U32, 0, GAT_MOST);
-    b.ranged(&["Player", "Data clusters"], GAT_CASH + 4, Kind::U32, 0, 999_999);
+    b.ranged(&["Player", "Cash (in cents)"], GAT_CASH, Kind::U32, 0, OPEN);
+    b.ranged(&["Player", "Data clusters"], GAT_CASH + 4, Kind::U32, 0, OPEN);
     Ok(b.finish(GAT_KIND, Checksum::Custom(|d| {
         let c = super::crc32_raw(0, &d[4..]);
         d[..4].copy_from_slice(&c.to_le_bytes());
@@ -119,10 +117,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     // Cash is kept in hundredths of a dollar, as in Saints Row: The Third.
     b.ranged(&["Player", "Cash (in cents)"], cash, Kind::U32, 0, 2_000_000_000);
-    b.ranged(&["Player", "Data clusters"], cash + 4, Kind::U32, 0, 999_999);
+    b.ranged(&["Player", "Data clusters"], cash + 4, Kind::U32, 0, OPEN);
     b.ranged(&["Player", "Respect level"], respect + 8, Kind::U32, 0, 49);
-    b.ranged(&["Player", "Respect in this level"], respect + 4, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Player", "Total respect"], respect, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Player", "Respect in this level"], respect + 4, Kind::U32, 0, OPEN);
+    b.ranged(&["Player", "Total respect"], respect, Kind::U32, 0, OPEN);
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it.")))
 }
 

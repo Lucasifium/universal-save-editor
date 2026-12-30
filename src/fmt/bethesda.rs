@@ -631,12 +631,12 @@ impl Backend for BethBackend {
 }
 
 /// The most of one item "Add items" puts in.
-const ADD_MAX: i128 = 999_999;
+const ADD_MAX: i128 = i32::MAX as i128;
 
-/// The highest base value offered (the largest one met in a public save).
-const BASE_MAX: i128 = 100_000;
-/// The most dragon souls offered (a public save holds 919).
-const SOULS_MAX: i128 = 999;
+/// The highest whole number the save keeps exactly. The game's own limit isn't known.
+const BASE_MAX: i128 = 1 << 24;
+/// No limit on dragon souls is known either.
+const SOULS_MAX: i128 = 1 << 24;
 /// Skyrim's actor value index of the dragon souls.
 const DRAGON_SOULS: u8 = 133;
 

@@ -6,11 +6,11 @@
 //! before is a small count (the rewire tools, runes or similar) and the one after is an
 //! ordinary 1. Only a single clear candidate is offered.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Dishonored save";
-pub const COINS_MAX: i64 = 999_999;
+pub const COINS_MAX: i64 = open_to(5_000_000);
 /// The coins are found by a count of at least 100, so a save with fewer would no longer open.
 pub const COINS_MIN: i64 = 100;
 

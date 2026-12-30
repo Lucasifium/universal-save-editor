@@ -5,7 +5,7 @@
 //! The layout (offsets of the slot headers and of the money in each) follows the public notes
 //! of ReGlacier's BloodMoneySaveEditorWeb (no licence given, so only the facts are used).
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Hitman: Blood Money profile";
@@ -48,7 +48,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Profile", "Name"], name(d).unwrap_or_default());
     for s in 0..SLOTS {
         let at = NAME + s * HEADER + MONEY;
-        b.ranged(&["Slots", &format!("Slot {}", s + 1), "Money"], at, Kind::I32, 0, 99_999_999).ok_or("not a Hitman: Blood Money profile")?;
+        b.ranged(&["Slots", &format!("Slot {}", s + 1), "Money"], at, Kind::I32, 0, OPEN).ok_or("not a Hitman: Blood Money profile")?;
     }
     Ok(b.finish(KIND, Checksum::None))
 }

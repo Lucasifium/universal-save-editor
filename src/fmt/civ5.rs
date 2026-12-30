@@ -13,7 +13,7 @@
 
 use crate::i18n::tx;
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::sync::Arc;
 
@@ -332,7 +332,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&["Civilizations", &key, "Civilization"], name);
             b.info(&["Civilizations", &key, "Played by"], ["", "AI", "Defeated", "Human"][slots[i] as usize]);
             if let Some((_, at)) = gold {
-                b.ranged(&["Civilizations", &key, "Gold"], 8 + h.len() + at, Kind::CentsI32, 0, 1_000_000);
+                b.ranged(&["Civilizations", &key, "Gold"], 8 + h.len() + at, Kind::CentsI32, 0, OPEN);
             }
         }
     }

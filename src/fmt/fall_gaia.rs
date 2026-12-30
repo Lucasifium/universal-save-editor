@@ -114,9 +114,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if let Some(level) = whole(d, &value(d, own, "level")) {
             t.show(&["Party", who, "Level"], level);
         }
-        t.whole(&["Party", who, "Experience"], value(d, own, "experience"), 0, 9_999_999);
-        t.whole(&["Party", who, "Skill points"], value(d, own, "skill_points_left"), 0, 999);
-        t.whole(&["Party", who, "Attribute points"], value(d, own, "attribute_points_left"), 0, 99);
+        t.whole(&["Party", who, "Experience"], value(d, own, "experience"), 0, i32::MAX.into());
+        t.whole(&["Party", who, "Skill points"], value(d, own, "skill_points_left"), 0, i32::MAX.into());
+        t.whole(&["Party", who, "Attribute points"], value(d, own, "attribute_points_left"), 0, i32::MAX.into());
         let most = text(d, own, "maxhitpoints").and_then(|s| s.parse::<f64>().ok()).filter(|m| m.is_finite()).unwrap_or(0.0);
         t.decimal(&["Party", who, "Health"], value(d, own, "hitpoints"), 0.0, most, 16);
         for (group, list, top) in [("Attributes", &ATTRIBUTES[..], 20), ("Skills", &SKILLS[..], 100)] {

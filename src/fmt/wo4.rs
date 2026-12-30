@@ -6,7 +6,7 @@
 //! offsets follow the Universal Koei Tecmo Save Editor by Sanrenan (MIT).
 
 use super::bytes::le32;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 
@@ -87,9 +87,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&p);
     b.info(&["Save", "Edition"], if ultimate { "Ultimate" } else { "Original" });
     b.info(&["Save", "Revision"], rev.to_string());
-    b.ranged(&["Resources", "Gems"], 0x274, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Resources", "Gems"], 0x274, Kind::U32, 0, OPEN);
     b.ranged(&["Resources", "Crystals"], 0x27C, Kind::U16, 0, 999);
-    b.ranged(&["Resources", "Growth Points"], 0x280, Kind::U32, 0, if ultimate { 99_999_999 } else { 999_999 });
+    b.ranged(&["Resources", "Growth Points"], 0x280, Kind::U32, 0, OPEN);
     let orbs = le16(&p, 0x30E);
     if (1..=999).contains(&orbs) {
         b.ranged(&["Resources", "Skill Orbs (can only be lowered)"], 0x30E, Kind::U16, 0, i64::from(orbs));
@@ -108,7 +108,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let exp = le32(&p, at);
             if (1..=999_999).contains(&exp) {
                 b.info(&["Officers", &format!("Officer {}", id + 1), "Experience"], i64::from(exp));
-                b.ranged(&["Officers", &format!("Officer {}", id + 1), "Skill points"], at + 20, Kind::U8, 0, 99);
+                b.ranged(&["Officers", &format!("Officer {}", id + 1), "Skill points"], at + 20, Kind::U8, 0, OPEN);
             }
         }
     }

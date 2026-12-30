@@ -6,7 +6,7 @@
 //! more, less for armour, and 0 for a fighter who isn't in a fight, a companion left behind
 //! included. The game has no character levels.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use memchr::memmem;
 use std::collections::HashMap;
@@ -61,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // 10, and 5 more for each point of constitution.
         let most = (10 + 5 * read(8)).max(read(HEALTH));
         b.ranged(&["Fighters", &who, "Health"], at + HEALTH, Kind::I32, 1, most);
-        b.ranged(&["Fighters", &who, "Skill points"], at + POINTS, Kind::I32, 0, 999);
+        b.ranged(&["Fighters", &who, "Skill points"], at + POINTS, Kind::I32, 0, OPEN);
         for (i, stat) in STAT_NAMES.iter().enumerate() {
             b.ranged(&["Stats", &who, stat], at + i * 4, Kind::I32, 1, 10);
         }

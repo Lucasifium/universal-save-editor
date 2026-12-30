@@ -9,7 +9,7 @@
 //! wiki's "User file format" page (facts).
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Plants vs. Zombies profile";
@@ -81,10 +81,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Plants vs. Zombies profile".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Adventure", "Current level (1–50)"], 4, Kind::U32, 1, 999);
+    b.ranged(&["Adventure", "Current level (1–50)"], 4, Kind::U32, 1, open_to(999));
     b.ranged(&["Adventure", "Money (the game shows this × 10)"], 8, Kind::U32, 0, 9999);
-    b.ranged(&["Adventure", "Times completed"], 0xC, Kind::U32, 0, 999);
-    b.ranged(&["Adventure", "Tree of Wisdom height (feet)"], 0xD4, Kind::U32, 0, 9999);
+    b.ranged(&["Adventure", "Times completed"], 0xC, Kind::U32, 0, OPEN);
+    b.ranged(&["Adventure", "Tree of Wisdom height (feet)"], 0xD4, Kind::U32, 0, OPEN);
     b.ranged(&["Adventure", "Seed slot upgrades"], 0x1F4, Kind::U32, 0, 4);
     b.ranged(&["Adventure", "Mini-games unlocked (1 = yes)"], 0x300, Kind::U32, 0, 1);
     b.ranged(&["Adventure", "Puzzle mode unlocked (1 = yes)"], 0x304, Kind::U32, 0, 1);
@@ -92,7 +92,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Survival", &format!("{name}: rounds completed")], at, Kind::U32, 0, max);
     }
     for (name, at) in ENDLESS {
-        b.ranged(&["Survival", &format!("Endless {name}: best streak")], at, Kind::U32, 0, 9999);
+        b.ranged(&["Survival", &format!("Endless {name}: best streak")], at, Kind::U32, 0, OPEN);
     }
     for (i, name) in MINIGAMES.iter().enumerate() {
         b.ranged(&["Trophies", "Mini-games", name], 0x4C + 4 * i, Kind::U32, 0, 1);
@@ -101,12 +101,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = 0xD8 + 4 * i;
         // The two streak counters sit among the trophies.
         if *name == "Vasebreaker Endless streak" {
-            b.ranged(&["Trophies", "Puzzle", name], at, Kind::U32, 0, 9999);
+            b.ranged(&["Trophies", "Puzzle", name], at, Kind::U32, 0, OPEN);
         } else {
             b.ranged(&["Trophies", "Puzzle", name], at, Kind::U32, 0, 1);
         }
     }
-    b.ranged(&["Trophies", "Puzzle", "I, Zombie Endless streak"], 0x124, Kind::U32, 0, 9999);
+    b.ranged(&["Trophies", "Puzzle", "I, Zombie Endless streak"], 0x124, Kind::U32, 0, OPEN);
     for (name, at) in SHOP {
         b.ranged(&["Shop", name, "Owned (1 = yes)"], at, Kind::U32, 0, 1);
     }

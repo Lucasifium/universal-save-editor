@@ -3,7 +3,7 @@
 //! and the squads, each with a record of every mission it fought in.
 
 use super::bytes::{put32, u32_at};
-use super::fields::{unique, Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Ground Control save";
@@ -18,7 +18,7 @@ const MOST_SQUADS: usize = 100;
 const LONGEST_NAME: usize = 64;
 /// What a mission's record holds after the experience.
 const COUNTS: usize = 11 * 4;
-const MOST: i64 = 1_000;
+const MOST: i64 = OPEN;
 /// The first mission of Dark Conspiracy starts with more squads than any other first mission.
 const FEW_SQUADS: usize = 4;
 

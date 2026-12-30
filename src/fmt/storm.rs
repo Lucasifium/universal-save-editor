@@ -188,22 +188,22 @@ const fn real(least: u32, most: u32) -> Kind {
     Kind { least: least as f64, most: most as f64, whole: false }
 }
 
-const MANY: Kind = whole(0, 2_000_000_000);
-const POINTS: Kind = whole(0, 9999);
+const MANY: Kind = whole(0, i32::MAX as u32);
+const POINTS: Kind = whole(0, i32::MAX as u32);
 const SHARE: Kind = real(0, 100);
 
 const CAPTAIN: [(&str, &str, Kind); 15] = [
     ("Money", "money", MANY),
     ("Doubloons", "dublon", MANY),
-    ("Level", "rank", whole(1, 9999)),
+    ("Level", "rank", whole(1, i32::MAX as u32)),
     ("Experience", "experience", MANY),
     ("Reputation", "reputation", real(1, 90)),
     ("Fame", "reputation/fame", SHARE),
     ("Nobility", "reputation/nobility", SHARE),
     ("Authority", "reputation/authority", SHARE),
-    ("Health", "chr_ai/hp", real(1, 1_000_000)),
+    ("Health", "chr_ai/hp", real(1, i32::MAX as u32)),
     // Health stays at or below this.
-    ("Max health", "chr_ai/hp_max", real(1, 1_000_000)),
+    ("Max health", "chr_ai/hp_max", real(1, i32::MAX as u32)),
     ("Skill points", "skill/freeskill", POINTS),
     ("Attribute points", "skill/freespecial", POINTS),
     ("Ability points", "perks/freepoints", POINTS),
@@ -238,9 +238,9 @@ const ATTRIBUTES: [(&str, &str); 7] =
     [("Strength", "strength"), ("Perception", "perception"), ("Endurance", "endurance"), ("Charisma", "charisma"), ("Intellect", "intellect"), ("Agility", "agility"), ("Luck", "luck")];
 
 const SHIP: [(&str, &str, Kind); 7] = [
-    ("Hull", "ship/hp", real(1, 1_000_000)),
+    ("Hull", "ship/hp", real(1, i32::MAX as u32)),
     ("Sails", "ship/sp", SHARE),
-    ("Crew", "ship/crew/quantity", whole(0, 10_000)),
+    ("Crew", "ship/crew/quantity", whole(0, i32::MAX as u32)),
     ("Crew morale", "ship/crew/morale", SHARE),
     ("Sailors' experience", "ship/crew/exp/sailors", SHARE),
     ("Cannoneers' experience", "ship/crew/exp/cannoners", SHARE),

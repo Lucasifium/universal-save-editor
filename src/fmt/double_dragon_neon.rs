@@ -1,7 +1,7 @@
 //! Double Dragon Neon saves (`save0.sav`): the game's name in a 128-byte field, then a list of
 //! shop prices, unlock flags and the money at fixed places. No checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Double Dragon Neon save";
@@ -16,6 +16,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Double Dragon Neon save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Money"], 856, Kind::U32, 0, 999_999);
+    b.ranged(&["Money"], 856, Kind::U32, 0, OPEN);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
 }

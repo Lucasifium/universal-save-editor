@@ -9,7 +9,7 @@
 //!
 //! Neverwinter Nights 2 keeps its characters the same way, with three skills gone and two new.
 
-use super::fields::{Builder, Checksum};
+use super::fields::{Builder, Checksum, OPEN};
 use super::gff::{entry_gff, erf_entries, is_erf, At, Gff, T_IFO, T_SAV};
 use crate::tree::TreeDoc;
 use serde_json::{Map, Value};
@@ -64,7 +64,7 @@ pub fn looks(d: &[u8]) -> bool {
 const NUMBERS: [(&str, &[&str], i64, i64); 14] = [
     ("Gold", &["Gold"], 0, i32::MAX as i64),
     ("Experience", &["Experience"], 0, i32::MAX as i64),
-    ("SkillPoints", &["Skill points"], 0, 9999),
+    ("SkillPoints", &["Skill points"], 0, OPEN),
     ("GoodEvil", &["Alignment", "Good\u{2013}evil"], 0, 100),
     ("LawfulChaotic", &["Alignment", "Law\u{2013}chaos"], 0, 100),
     ("Str", &["Attributes", "Strength"], 1, 100),
@@ -117,7 +117,7 @@ fn character(b: &mut Builder, c: At) {
         let n = it.int("StackSize").unwrap_or(1).max(1);
         if it.has("StackSize") {
             let key = crate::tree::insert_unique(&mut keys, if tag.is_empty() { "(no tag)" } else { &tag }, Value::Null);
-            it.edit(b, &["Items", &key], "StackSize", 1, 9999, &[]);
+            it.edit(b, &["Items", &key], "StackSize", 1, OPEN, &[]);
         }
         match seen.iter_mut().find(|x| x.0 == tag) {
             Some(x) => x.1 += n,

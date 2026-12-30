@@ -4,7 +4,7 @@
 //! and has to agree with the first. Offsets read from TR-SaveMaster.
 
 use super::bytes::{le16, le32};
-use super::fields::{read, Builder, Checksum, Kind};
+use super::fields::{open_to, Builder, Checksum, Kind, read};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -16,7 +16,8 @@ pub const TR4: &str = "Tomb Raider: The Last Revelation save";
 pub const TR5: &str = "Tomb Raider: Chronicles save";
 
 const NAME: usize = 75;
-const MOST: i64 = 9999;
+/// 65,535 stands for ammunition that never runs out.
+const MOST: i64 = open_to(65_534);
 /// The shotgun's ammunition is kept as pellets, six to a shell, and shown in shells.
 const PELLETS: u16 = 6;
 const SHELLS: Kind = Kind::WholesU16(PELLETS);
@@ -308,7 +309,7 @@ impl Early {
                 Next => (at + 1, 0),
             };
             let ammo = self.ammo + shift + 2 * i;
-            let (kind, most) = if g.name == "Shotgun" { (SHELLS, MOST / i64::from(PELLETS)) } else { (Kind::U16, MOST) };
+            let (kind, most) = if g.name == "Shotgun" { (SHELLS, open_to(65_534 / PELLETS as i64)) } else { (Kind::U16, MOST) };
             if live {
                 b.tick(&["Weapons", g.name], at, Kind::U8, bit);
                 b.ranged(&["Ammo", g.ammo], ammo, kind, 0, most);
@@ -341,7 +342,7 @@ impl Late {
         }
         for (name, at) in self.ammo {
             let shells = name.starts_with("Shotgun");
-            let (kind, most) = if shells { (SHELLS, MOST / i64::from(PELLETS)) } else { (Kind::U16, MOST) };
+            let (kind, most) = if shells { (SHELLS, open_to(65_534 / PELLETS as i64)) } else { (Kind::U16, MOST) };
             count(&mut b, d, &["Ammo", name], *at, kind, most);
         }
         b.finish(self.kind, Checksum::Custom(settle))

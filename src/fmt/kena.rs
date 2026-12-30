@@ -3,7 +3,7 @@
 //! properties, each with its size in front. The world is left as it is; what Kena has is in the
 //! second list, which is not packed. There is no checksum.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::spans::u32_at;
 use super::ue_tags::{tag, text, within, Tag};
 use crate::tree::TreeDoc;
@@ -16,7 +16,7 @@ const MOST_ROT: i64 = 100;
 /// And this many meditation spots, each of which adds to the health.
 const MOST_HEALTH: i64 = 12;
 /// Where the game gives no limit of its own.
-const NO_LIMIT: i64 = 1000;
+const NO_LIMIT: i64 = OPEN;
 
 /// The abilities that are bought in the upgrade menu, by the names the save has for them. The
 /// others come with the story.

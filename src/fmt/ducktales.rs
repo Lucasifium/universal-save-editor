@@ -4,7 +4,7 @@
 //! What was ever earned is what is left plus what the gallery took, in every save of a whole
 //! playthrough that was looked at.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::uprops::u32_at;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -21,7 +21,7 @@ const MONEY: usize = 0x1C8;
 const SPENT: usize = 0x1CC;
 const EARNED: usize = 0x1F0;
 /// A finished game with the whole gallery bought has earned 67 million.
-const MOST: i64 = 99_999_999;
+const MOST: i64 = OPEN;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN && d.starts_with(NAME)

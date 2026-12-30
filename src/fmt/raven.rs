@@ -6,7 +6,7 @@
 //! player's own record, and the health stands once more in the first entity.
 
 use super::bytes::i32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 use std::ops::Range;
 
@@ -35,7 +35,7 @@ const JEDI_AMMO: [(usize, &str, i64); 7] = [
     (9, "Detonation packs", 5),
 ];
 /// The cheats of the Jedi games and the big dispensers of Elite Force fill past the usual limits.
-const MOST_AMMO: i64 = 999;
+const MOST_AMMO: i64 = OPEN;
 const STAR_TREK_AMMO: [(usize, &str, i64); 2] = [(1, "Starfleet ammunition", 300), (2, "Alien ammunition", 300)];
 const JEDI_WEAPONS: [&str; 11] = [
     "Blaster pistol",

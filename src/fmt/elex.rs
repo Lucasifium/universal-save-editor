@@ -4,7 +4,7 @@
 //! A stack in a bag is `GEC2` and its name, without the name in front that other sections have.
 
 use super::bytes::{u16_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::tree::TreeDoc;
 
 pub const RISEN3: &str = "Risen 3 save";
@@ -17,7 +17,7 @@ const TALENTS: u32 = 0x4254_3946;
 const STACK: u32 = 0x2590_F0E9;
 const TEMPLATE: u32 = 0xCAD5_B895;
 /// Only keeps a number inside its field: the games have no such limit.
-const MOST: i64 = 999_999_999;
+const MOST: i64 = OPEN;
 /// The hash of the text in front of an attribute's name, and in front of the other values'.
 const ATTRIBUTE: u32 = 0x4FB6_7C94;
 const VALUE: u32 = 0x130A_282F;

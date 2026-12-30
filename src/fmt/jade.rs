@@ -13,7 +13,7 @@
 //! Format, limits and names from JadeForge (MIT, Nils Feierabend).
 
 use super::bytes::{size_at, u32_at};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::jade_names::{ITEMS, STYLES};
 use crate::tree::TreeDoc;
 
@@ -261,14 +261,14 @@ pub fn parse(original: &[u8]) -> Option<TreeDoc> {
         }
     };
     number(&["Character", "Level"], player, "Level", 1, 32);
-    number(&["Character", "Experience"], player, "CurrentXP", 0, 1_000_000);
+    number(&["Character", "Experience"], player, "CurrentXP", 0, OPEN);
     for (label, name, lo, hi) in [
-        ("Silver", "Gold", 0, 99_999_999),
+        ("Silver", "Gold", 0, OPEN),
         ("Unspent attribute points", "UnassignedPts", 0, 97),
-        ("Health", "Health", 1, 9999),
-        ("Health (maximum)", "HealthBase", 1, 9999),
-        ("Chi", "Chi", 0, 9999),
-        ("Chi (maximum)", "ChiBase", 0, 9999),
+        ("Health", "Health", 1, OPEN),
+        ("Health (maximum)", "HealthBase", 1, OPEN),
+        ("Chi", "Chi", 0, OPEN),
+        ("Chi (maximum)", "ChiBase", 0, OPEN),
         ("Body", "Body", 1, 255),
         ("Mind", "Mind", 1, 255),
         ("Spirit", "Spirit", 1, 255),
@@ -280,8 +280,8 @@ pub fn parse(original: &[u8]) -> Option<TreeDoc> {
         number(&["Character", label], stats, name, lo, hi);
     }
     if let Some(focus) = g.inside(stats, "Focus") {
-        number(&["Character", "Focus"], focus, "STAT_CUR", 0, 9999);
-        number(&["Character", "Focus (maximum)"], focus, "STAT_MAX", 0, 9999);
+        number(&["Character", "Focus"], focus, "STAT_CUR", 0, OPEN);
+        number(&["Character", "Focus (maximum)"], focus, "STAT_MAX", 0, OPEN);
     }
     if let Some(p) = g.inside(player, "Progress") {
         number(&["Character", "Enemies defeated"], p, "Kills", 0, i32::MAX.into());
@@ -307,7 +307,7 @@ pub fn parse(original: &[u8]) -> Option<TreeDoc> {
         let name = style(id);
         b.info(&["Styles", &name, "Level"], g.number(s, "StyleLevel").unwrap_or(1));
         if let Some((8, at)) = g.field(s, "TimeSpentInStyle") {
-            b.ranged(&["Styles", &name, "Time used (seconds)"], g.start + at, Kind::F32Int, 0, 9_999_999);
+            b.ranged(&["Styles", &name, "Time used (seconds)"], g.start + at, Kind::F32Int, 0, OPEN);
         }
     }
     if let Some(h) = g.inside(player, "Henchmen") {

@@ -145,7 +145,7 @@ fn read_entry(d: &[u8], p: &mut usize, placed: bool) -> Option<Entry> {
     };
     let (item, content, count) = (u32_at(*p)?, u32_at(*p + 4)?, u32_at(*p + 8)?);
     let known = |i: u32| items().by_id.contains_key(&i);
-    if !known(item) || (content != 0 && !known(content)) || count >= 100_000 {
+    if !known(item) || (content != 0 && !known(content)) || i32::try_from(count).is_err() {
         return None;
     }
     *p += 12;
@@ -426,7 +426,7 @@ impl Backend for CairnBackend {
                         continue;
                     }
                     let content = item_id(row.get("Contents").and_then(Value::as_str).unwrap_or(NONE)).ok_or("unknown contents")?;
-                    let count = row.get("Count").and_then(Value::as_u64).unwrap_or(1).min(99_999) as u32;
+                    let count = row.get("Count").and_then(Value::as_u64).unwrap_or(1).min(i32::MAX as u64) as u32;
                     let mut x = match self.lists.lists[li].get(ri) {
                         Some(old) => old.clone(),
                         None => {
@@ -483,7 +483,7 @@ impl Backend for CairnBackend {
         if let Some(at) = stats_at(&out) {
             for (leaf, v) in changes {
                 if let Field::Stat { off } = self.fields[*leaf] {
-                    let n = int_in(v, 0, 99_999_999, "This value")? as u32;
+                    let n = int_in(v, 0, i32::MAX.into(), "This value")? as u32;
                     out[at + off..at + off + 4].copy_from_slice(&n.to_le_bytes());
                 }
             }
@@ -493,17 +493,17 @@ impl Backend for CairnBackend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.fields[leaf] {
-            Field::Stat { .. } => int_in(v, 0, 99_999_999, "This value").map(|_| ()),
+            Field::Stat { .. } => int_in(v, 0, i32::MAX.into(), "This value").map(|_| ()),
             Field::Climber { .. } => CLIMBERS.contains(&v.as_str().unwrap_or("")).then_some(()).ok_or_else(|| "pick Aava or Marco".into()),
             Field::Item | Field::Content => {
                 let s = v.as_str().ok_or("expected text")?;
                 item_id(s).map(|_| ()).ok_or_else(|| format!("there's no item called \u{201C}{s}\u{201D}"))
             }
-            Field::Count => int_in(v, 0, 99_999, "Count").map(|_| ()),
+            Field::Count => int_in(v, 0, i32::MAX.into(), "Count").map(|_| ()),
             Field::BuffTime(i) => {
                 let t = v.as_f64().ok_or("expected a number")?;
-                if !(0.0..=999_999.0).contains(&t) {
-                    return Err("Seconds left must be between 0 and 999999".into());
+                if !(0.0..=16_777_216.0).contains(&t) {
+                    return Err("Seconds left must be between 0 and 16777216".into());
                 }
                 let empty = self.boosts.as_ref().is_none_or(|b| b.slots[i].is_empty());
                 if t > 0.0 && empty && BUFF_DEFAULTS[i].is_none() {

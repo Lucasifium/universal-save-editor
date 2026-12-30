@@ -4,7 +4,7 @@
 //! by the list of ammo types owned. Texts have their length with a closing zero first. No checksum.
 
 use super::bytes::u32_at;
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
@@ -19,7 +19,7 @@ const BEFORE_LIST: usize = 27;
 const MOST_ENERGY: i64 = 1_000_000;
 /// What the cheat codes of the PlayStation 3 version set.
 const MOST_SCRAP: i64 = 9_999_999;
-const MOST_AMMO: i64 = 999;
+const MOST_AMMO: i64 = OPEN;
 
 const NAMES: &[(&[u8], &str)] = &[
     (b"Halberd", tx("Halberd rifle")),

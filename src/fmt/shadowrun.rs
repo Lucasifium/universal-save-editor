@@ -20,7 +20,7 @@ const NUYEN: u64 = 9;
 const ATTRIBUTES: [&str; 6] = ["Body", "Quickness", "Strength", "Charisma", "Intelligence", "Willpower"];
 /// A human can go from 1 to 9; every other metatype reaches at least as many points.
 const MOST_POINTS: i64 = 8;
-const MOST_NUYEN: i64 = 999_999;
+const MOST_NUYEN: i64 = i32::MAX as i64;
 
 fn varint(d: &[u8], at: &mut usize) -> Option<u64> {
     let mut v = 0u64;

@@ -18,7 +18,7 @@
 //! materials can be changed. Counts are changed in place, so nothing moves. Skills and stats
 //! are stored as experience whose scale isn't known, so they aren't shown.
 
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::kcd2_items::{GROUPS, ITEMS};
 use crate::tree::TreeDoc;
 
@@ -26,9 +26,9 @@ pub const KIND: &str = "Kingdom Come: Deliverance II save";
 
 /// Groschen, as the GUID's bytes are stored.
 const MONEY: [u8; 16] = [0x59, 0x30, 0xf6, 0x5e, 0x2e, 0x32, 0x1b, 0x4e, 0xab, 0xe8, 0x92, 0x6e, 0x10, 0x0c, 0x77, 0x0e];
-const MAX_GROSCHEN: i64 = 9_999_999;
+const MAX_GROSCHEN: i64 = OPEN;
 /// The most one stack may be given here; the game itself states no stack size.
-const MAX_STACK: i64 = 9_999;
+const MAX_STACK: i64 = OPEN;
 /// Groups whose stacks can be changed: things used up a piece at a time. Gear, documents,
 /// keys and other single items keep their count.
 const COUNTED: [&str; 4] = ["Ammunition", "Herbs", "Food and potions", "Crafting materials"];
