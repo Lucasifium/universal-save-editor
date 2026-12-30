@@ -1,0 +1,95 @@
+name = "Shining Soul II (GBA, emulator saves)"
+tab = "Characters"
+accent = [80, 110, 170]
+kind = "Shining Soul II save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Strength", "/Slot 1/Strength"],
+    ["Dexterity", "/Slot 1/Dexterity"],
+    ["Intelligence", "/Slot 1/Intelligence"],
+    ["Vitality", "/Slot 1/Vitality"],
+    ["Status points", "/Slot 1/Status points"],
+    ["Skill points", "/Slot 1/Skill points"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Strength", "/Slot 2/Strength"],
+    ["Dexterity", "/Slot 2/Dexterity"],
+    ["Intelligence", "/Slot 2/Intelligence"],
+    ["Vitality", "/Slot 2/Vitality"],
+    ["Status points", "/Slot 2/Status points"],
+    ["Skill points", "/Slot 2/Skill points"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Strength", "/Slot 3/Strength"],
+    ["Dexterity", "/Slot 3/Dexterity"],
+    ["Intelligence", "/Slot 3/Intelligence"],
+    ["Vitality", "/Slot 3/Vitality"],
+    ["Status points", "/Slot 3/Status points"],
+    ["Skill points", "/Slot 3/Skill points"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Strength", "/Slot 4/Strength"],
+    ["Dexterity", "/Slot 4/Dexterity"],
+    ["Intelligence", "/Slot 4/Intelligence"],
+    ["Vitality", "/Slot 4/Vitality"],
+    ["Status points", "/Slot 4/Status points"],
+    ["Skill points", "/Slot 4/Skill points"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Strength", "/Slot 5/Strength"],
+    ["Dexterity", "/Slot 5/Dexterity"],
+    ["Intelligence", "/Slot 5/Intelligence"],
+    ["Vitality", "/Slot 5/Vitality"],
+    ["Status points", "/Slot 5/Status points"],
+    ["Skill points", "/Slot 5/Skill points"],
+]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Strength", "/Slot 6/Strength"],
+    ["Dexterity", "/Slot 6/Dexterity"],
+    ["Intelligence", "/Slot 6/Intelligence"],
+    ["Vitality", "/Slot 6/Vitality"],
+    ["Status points", "/Slot 6/Status points"],
+    ["Skill points", "/Slot 6/Skill points"],
+]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Strength", "/Slot 7/Strength"],
+    ["Dexterity", "/Slot 7/Dexterity"],
+    ["Intelligence", "/Slot 7/Intelligence"],
+    ["Vitality", "/Slot 7/Vitality"],
+    ["Status points", "/Slot 7/Status points"],
+    ["Skill points", "/Slot 7/Skill points"],
+]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Strength", "/Slot 8/Strength"],
+    ["Dexterity", "/Slot 8/Dexterity"],
+    ["Intelligence", "/Slot 8/Intelligence"],
+    ["Vitality", "/Slot 8/Vitality"],
+    ["Status points", "/Slot 8/Status points"],
+    ["Skill points", "/Slot 8/Skill points"],
+]
+

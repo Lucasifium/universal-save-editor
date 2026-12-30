@@ -83380,3 +83380,51 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <Level>_<Datum> (ohne Endung; die .meta-Datei daneben enthält den Namen)
+
+Pineapple
+= Ananas
+
+Rising Sun
+= Aufgehende Sonne
+
+Flash
+= Blitz
+
+Scan
+= Scan
+
+Soll
+= Soll
+
+Soll in the bank
+= Soll auf der Bank
+
+Game screen: life, grenades and items
+= Spielansicht: Leben, Granaten und Gegenstände
+
+Game screen: Soll, stats and experience
+= Spielansicht: Soll, Werte und Erfahrung
+
+Game screen: stats, status points and skill points
+= Spielansicht: Werte, Statuspunkte und Fertigkeitspunkte
+
+Money in the bank
+= Geld auf der Bank
+
+Solar station
+= Solarstation
+
+Neku
+= Neku
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= Spielansicht: Geld auf der Bank, Solarstation und Erfahrung
+
+Game screen: yen, drop rate and each character's bonuses
+= Spielansicht: Yen, Drop-Rate und die Boni jeder Figur
+
+Game screen: gold in both save slots
+= Spielansicht: Gold in beiden Speicherplätzen

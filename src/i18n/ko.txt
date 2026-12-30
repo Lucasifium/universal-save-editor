@@ -83346,3 +83346,51 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <레벨>_<날짜> (확장자 없음, 이름은 옆에 있는 .meta 파일에 있음)
+
+Pineapple
+= 파인애플
+
+Rising Sun
+= 라이징 선
+
+Flash
+= 플래시
+
+Scan
+= 스캔
+
+Soll
+= 솔
+
+Soll in the bank
+= 은행의 솔
+
+Game screen: life, grenades and items
+= 게임 화면: 생명력, 수류탄, 아이템
+
+Game screen: Soll, stats and experience
+= 게임 화면: 솔, 능력치, 경험치
+
+Game screen: stats, status points and skill points
+= 게임 화면: 능력치, 스테이터스 포인트, 스킬 포인트
+
+Money in the bank
+= 은행 잔고
+
+Solar station
+= 솔라 스테이션
+
+Neku
+= 네쿠
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= 게임 화면: 은행 잔고, 솔라 스테이션, 경험치
+
+Game screen: yen, drop rate and each character's bonuses
+= 게임 화면: 엔, 드롭률, 각 캐릭터의 보너스
+
+Game screen: gold in both save slots
+= 게임 화면: 두 저장 슬롯의 골드

@@ -83377,3 +83377,51 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <bölüm>_<tarih> (uzantısız; adı yanındaki .meta dosyasında yazar)
+
+Pineapple
+= Ananas
+
+Rising Sun
+= Doğan Güneş
+
+Flash
+= Parlama
+
+Scan
+= Tarama
+
+Soll
+= Soll
+
+Soll in the bank
+= Bankadaki Soll
+
+Game screen: life, grenades and items
+= Oyun ekranı: can, el bombaları ve eşyalar
+
+Game screen: Soll, stats and experience
+= Oyun ekranı: Soll, özellikler ve deneyim
+
+Game screen: stats, status points and skill points
+= Oyun ekranı: özellikler, durum puanları ve beceri puanları
+
+Money in the bank
+= Bankadaki para
+
+Solar station
+= Güneş istasyonu
+
+Neku
+= Neku
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= Oyun ekranı: bankadaki para, güneş istasyonu ve deneyim
+
+Game screen: yen, drop rate and each character's bonuses
+= Oyun ekranı: yen, düşme oranı ve her karakterin bonusları
+
+Game screen: gold in both save slots
+= Oyun ekranı: iki kayıt yuvasındaki altın

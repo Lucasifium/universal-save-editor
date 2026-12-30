@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- New game: Brain Lord for the Super Nintendo (gold).
+- New game: Zoids Legacy for the Game Boy Advance (money).
+- New game: The World Ends with You for the Nintendo DS (yen, drop rate and each character's bonuses).
+- New game: Lunar Knights for the Nintendo DS (money in the bank, solar station and experience).
+- New game: Shining Soul II for the Game Boy Advance (stats, status points and skill points).
+- New game: Boktai 2: Solar Boy Django for the Game Boy Advance (Soll, stats and experience).
+- New game: Boktai: The Sun Is in Your Hand for the Game Boy Advance (life, grenades and items).
 - New game: Advance Wars 2: Black Hole Rising for the Game Boy Advance (coins and points).
 - New game: Mother 3 for the Game Boy Advance (DP, stats and goods).
 - New game: FEDA: The Emblem of Justice for the Super Nintendo (each character's experience).

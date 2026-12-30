@@ -19,6 +19,13 @@ pub(super) enum Cipher {
     /// there twice, the second time with its halves swapped. Plain, the 0x100 bytes come first and
     /// what the unused halves hold after them. The word at 0xfe is the sum of the bytes before it.
     Saga,
+    /// Boktai 2. The cartridge keeps every eight bytes the other way round. There are two saves
+    /// of three blocks each, and the byte at 8 tells which one is the newest: plain, that one
+    /// comes first. Behind each block are the XOR and the sum of its words, its size and 0xffff.
+    Boktai,
+    /// The first Boktai, turned round and checked the same way. Its two slots stay where they
+    /// are, and an empty one has nothing behind its blocks.
+    BoktaiOne,
 }
 
 /// What 0x5963 looks like in the upper half of Monster Hunter's checksum.
@@ -26,6 +33,11 @@ const MH_MARK: u32 = 0x5963 << 16;
 /// Where MotoGP 3's table starts naming the sizes, how far apart they are and where the blocks start.
 const GP_TABLE: usize = 8;
 const GP_BLOCKS: usize = 80;
+/// Where the blocks of Boktai 2's two saves start, and their size.
+const BOKTAI: [(usize, usize, usize); 3] = [(0x88, 0x490, 0x400), (0x898, 0xda0, 0x3b8), (0x12a8, 0x18b0, 0x570)];
+/// Where the blocks of the first Boktai start, and their size. Every save has the first one.
+const BOKTAI_ONE: [(usize, usize); 9] =
+    [(0, 0x18), (0xc0, 0x28), (0x200, 0x28), (0x340, 0x400), (0x780, 0x418), (0xdc0, 0x400), (0x1200, 0x418), (0x1840, 0x168), (0x1a40, 0x168)];
 
 impl Cipher {
     pub(super) fn named(name: &str) -> Option<Self> {
@@ -34,6 +46,8 @@ impl Cipher {
             "tekken" => Some(Self::Tekken),
             "motogp" => Some(Self::MotoGp),
             "saga" => Some(Self::Saga),
+            "boktai" => Some(Self::Boktai),
+            "boktai one" => Some(Self::BoktaiOne),
             _ => None,
         }
     }
@@ -67,6 +81,26 @@ impl Cipher {
                 }
                 (le16(&p, 0xfe) == saga_sum(&p)).then_some(p)
             }
+            Self::Boktai => {
+                if d.len() < 0x2000 {
+                    return None;
+                }
+                turn_eights(&mut p);
+                if p[8] > 1 || p[0x28..0x30] != boktai_check(&p[..0x28]) {
+                    return None;
+                }
+                boktai_swap(&mut p);
+                let right = |&(at, _, size): &(usize, usize, usize)| p[at + size..at + size + 8] == boktai_check(&p[at..at + size]);
+                BOKTAI.iter().all(right).then_some(p)
+            }
+            Self::BoktaiOne => {
+                if d.len() < 0x2000 {
+                    return None;
+                }
+                turn_eights(&mut p);
+                let right = |&(at, size): &(usize, usize)| (at > 0 && !boktai_used(&p, at, size)) || p[at + size..at + size + 8] == boktai_check(&p[at..at + size]);
+                BOKTAI_ONE.iter().all(right).then_some(p)
+            }
         }
     }
 
@@ -98,6 +132,23 @@ impl Cipher {
                     w[1] = b.rotate_left(4) ^ unused << 4;
                 }
             }
+            Self::Boktai if d.len() >= 0x2000 => {
+                for (at, size) in BOKTAI.map(|b| (b.0, b.2)).into_iter().chain([(0, 0x28)]) {
+                    let check = boktai_check(&d[at..at + size]);
+                    d[at + size..at + size + 8].copy_from_slice(&check);
+                }
+                boktai_swap(&mut d);
+                turn_eights(&mut d);
+            }
+            Self::BoktaiOne if d.len() >= 0x2000 => {
+                for (at, size) in BOKTAI_ONE {
+                    if at == 0 || boktai_used(&d, at, size) {
+                        let check = boktai_check(&d[at..at + size]);
+                        d[at + size..at + size + 8].copy_from_slice(&check);
+                    }
+                }
+                turn_eights(&mut d);
+            }
             _ => {}
         }
         d
@@ -106,6 +157,33 @@ impl Cipher {
 
 fn saga_sum(plain: &[u8]) -> u16 {
     plain[..0xfe].iter().map(|b| u16::from(*b)).fold(0, u16::wrapping_add)
+}
+
+fn turn_eights(d: &mut [u8]) {
+    d.chunks_exact_mut(8).for_each(<[u8]>::reverse);
+}
+
+/// Puts the newest of Boktai 2's two saves first, or back where it was.
+fn boktai_swap(p: &mut [u8]) {
+    if p[8] == 1 {
+        for (first, second, size) in BOKTAI {
+            let (a, b) = p.split_at_mut(second);
+            a[first..first + size + 8].swap_with_slice(&mut b[..size + 8]);
+        }
+    }
+}
+
+/// Whether the first Boktai has something in a block: its size is behind it.
+fn boktai_used(p: &[u8], at: usize, size: usize) -> bool {
+    p[at + size + 4..at + size + 8] == [size as u8, (size >> 8) as u8, 0xff, 0xff]
+}
+
+fn boktai_check(block: &[u8]) -> [u8; 8] {
+    let words = || block.chunks_exact(2).map(|w| u16::from_le_bytes([w[0], w[1]]));
+    let xor = words().fold(0, |a, w| a ^ w).to_le_bytes();
+    let sum = words().fold(0u16, u16::wrapping_add).to_le_bytes();
+    let size = (block.len() as u16).to_le_bytes();
+    [xor[0], xor[1], sum[0], sum[1], size[0], size[1], 0xff, 0xff]
 }
 
 /// Puts Monster Hunter's run of numbers on, or takes it off.
@@ -170,6 +248,40 @@ mod tests {
         assert_eq!(p[..0x100], plain[..0x100]);
         assert_eq!(Cipher::Saga.close(&p), filled);
         assert_eq!(Cipher::Saga.open(&[7; 0x200]), None);
+    }
+
+    #[test]
+    fn the_newest_boktai_save_comes_first() {
+        let mut plain: Vec<u8> = (0..0x2000u32).map(|i| (i * i / 5) as u8).collect();
+        for newest in [0, 1] {
+            plain[8] = newest;
+            let d = Cipher::Boktai.close(&plain);
+            let p = Cipher::Boktai.open(&d).unwrap();
+            assert_eq!((p[0x88..0x488] == plain[0x88..0x488], Cipher::Boktai.close(&p) == d), (true, true));
+            // The first byte of the newest save, in the file.
+            assert_eq!(d[if newest == 1 { 0x497 } else { 0x8f }], plain[0x88]);
+            let mut bad = d.clone();
+            bad[if newest == 1 { 0x1900 } else { 0x1300 }] ^= 1;
+            assert_eq!(Cipher::Boktai.open(&bad), None);
+        }
+        assert_eq!(Cipher::Boktai.open(&[0; 0x2000]), None);
+        assert_eq!(Cipher::Boktai.open(&[]), None);
+    }
+
+    #[test]
+    fn an_empty_slot_of_the_first_boktai_stays_empty() {
+        let mut plain: Vec<u8> = (0..0x2000u32).map(|i| (i * i / 5) as u8).collect();
+        plain[0xb9c..0xba0].copy_from_slice(&[0x18, 4, 0xff, 0xff]);
+        let d = Cipher::BoktaiOne.close(&plain);
+        let p = Cipher::BoktaiOne.open(&d).unwrap();
+        assert_eq!(p[0x780..0xb98], plain[0x780..0xb98]);
+        assert_eq!(p[0x1200..0x1620], plain[0x1200..0x1620]);
+        assert_eq!(Cipher::BoktaiOne.close(&p), d);
+        let mut bad = d.clone();
+        bad[0x800] ^= 1;
+        assert_eq!(Cipher::BoktaiOne.open(&bad), None);
+        assert_eq!(Cipher::BoktaiOne.open(&[0; 0x2000]), None);
+        assert_eq!(Cipher::BoktaiOne.open(&[]), None);
     }
 
     #[test]

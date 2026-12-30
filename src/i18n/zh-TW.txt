@@ -83377,3 +83377,51 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <關卡>_<日期>（無副檔名；名稱儲存在旁邊的 .meta 檔案中）
+
+Pineapple
+= 鳳梨
+
+Rising Sun
+= 旭日
+
+Flash
+= 閃光
+
+Scan
+= 掃描
+
+Soll
+= 索爾
+
+Soll in the bank
+= 銀行裡的索爾
+
+Game screen: life, grenades and items
+= 遊戲介面：生命、手榴彈和物品
+
+Game screen: Soll, stats and experience
+= 遊戲介面：索爾、屬性和經驗
+
+Game screen: stats, status points and skill points
+= 遊戲介面：屬性、狀態點和技能點
+
+Money in the bank
+= 銀行存款
+
+Solar station
+= 太陽能站
+
+Neku
+= 音操
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= 遊戲介面：銀行存款、太陽能站和經驗
+
+Game screen: yen, drop rate and each character's bonuses
+= 遊戲介面：日圓、掉落率和每個角色的加成
+
+Game screen: gold in both save slots
+= 遊戲介面：兩個存檔欄位的金幣

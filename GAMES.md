@@ -2656,11 +2656,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (30)</summary>
+<summary><strong>SNES</strong> (31)</summary>
 
 | Game | Screen |
 |---|---|
 | ActRaiser | Level, lives, HP, the angel's HP and SP, magic and scrolls, the items carried, the best score of every act, and Professional Mode. |
+| Brain Lord | *Save*: gold in each save slot. |
 | Breath of Fire | *Party*: gold and every character's level, HP and AP. |
 | Breath of Fire II | *Party*: money, and each character's experience, HP, AP and stats. |
 | Chrono Trigger (SNES, emulator `.srm` saves) | *Slots*: gold and silver points, each character's experience, tech points, HP, MP, base stats and equipment. |
@@ -2994,12 +2995,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (47)</summary>
+<summary><strong>GBA</strong> (51)</summary>
 
 | Game | Screen |
 |---|---|
 | Advance Wars | *Save* (an emulator's `.sav` file): coins, points, unlocked COs and maps, the Advance Campaign, campaign ranks for each CO and War Room records of the newest save. |
 | Advance Wars 2: Black Hole Rising | *Save*: coins and points. |
+| Boktai 2: Solar Boy Django | *Save*: Soll, stats and experience. |
+| Boktai: The Sun Is in Your Hand | *Save*: life, grenades and items, in each save slot. |
 | Castlevania: Aria of Sorrow | *Slots* (GBA emulator `.sav` saves): level, experience, gold, HP, MP, the four stats and what is equipped. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Circle of the Moon | *Slots* (GBA emulator `.sav` saves): mode, level, experience, HP, MP, hearts and what is equipped. All twenty DSS cards, the magic items, warp rooms, the *Inventory* by name and the unlocked modes. |
 | Castlevania: Harmony of Dissonance | *Slots* (GBA emulator `.sav` saves): difficulty, level, experience, gold, HP, MP, hearts, stats and what is equipped. Spell books, relics, whip upgrades, collectibles and the *Inventory* by name. |
@@ -3036,6 +3039,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Pokémon Pinball: Ruby & Sapphire | *Pokédex*: the Pokédex and the high scores of both tables. |
 | Rhythm Tengoku | *Games*: medals and high scores of every game, perfects, reading material and drum kits. |
+| Shining Soul II | *Characters*: stats, status points and skill points, in each save slot. |
 | Sonic Advance | How far each character has come, the Chaos Emeralds, versus wins and losses, and the rings for the Tiny Chao Garden. |
 | Sonic Advance 2 | Unlocked characters and modes, each character's Chaos Emeralds, versus records and the rings for the Tiny Chao Garden. |
 | Sonic Advance 3 | Cleared acts and medals, the Chao of every zone, special keys, unlocked characters and extras, and versus records. |
@@ -3045,11 +3049,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wario Land 4 | Money, medals, minigame scores, difficulty, and the jewel pieces, CD and Keyzer of every level, for both slots. |
 | WarioWare, Inc.: Mega Microgame$! | *Games*: unlocked stages, microgames and minigames, high scores. |
 | Yoshi's Island: Super Mario Advance 3 | *Yoshi*: your lives, and the score of every level and whether it is finished. |
+| Zoids Legacy | *Save*: money. |
 
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (38)</summary>
+<summary><strong>Nintendo DS</strong> (40)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3071,6 +3076,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdom Hearts Re:coded | *Status*: munny and Bug:Removers. |
 | Lost in Blue | *Survivors*: both survivors' health, stamina, water and food. |
 | LostMagic | *Monsters*: the monsters' levels and experience and the items they carry. |
+| Lunar Knights | *Characters*: money in the bank, solar station and experience, in each save slot. |
 | Lunar: Dragon Song | *Party*: silver, and the HP, MP and stats of every hero in each save slot. |
 | Mario & Luigi: Bowser's Inside Story | *Stats*: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser. |
 | Mario & Luigi: Partners in Time | *Status*: coins, stats, items, Bros. Items, clothing and badges, for each slot. |
@@ -3090,6 +3096,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic Rush | How far Sonic and Blaze have come, their lives, the Chaos Emeralds, Time Attack, the sound test and the best score of every act. |
 | Star Fox Command | *Records*: the unlocked endings and the top record of every stage. |
 | Super Mario 64 DS | *Courses*: for each of the three files the characters, every course's stars and coin record, and the open cannons. |
+| The World Ends with You | *Characters*: yen, drop rate and each character's bonuses. |
 | Yoshi's Island DS | *Yoshi*: your lives, and the score of every level you have finished. |
 
 </details>

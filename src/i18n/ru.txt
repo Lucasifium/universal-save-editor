@@ -83376,3 +83376,51 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <уровень>_<дата> (без расширения; имя хранится в файле .meta рядом)
+
+Pineapple
+= Ананас
+
+Rising Sun
+= Восходящее солнце
+
+Flash
+= Вспышка
+
+Scan
+= Скан
+
+Soll
+= Солл
+
+Soll in the bank
+= Солл в банке
+
+Game screen: life, grenades and items
+= Экран игры: здоровье, гранаты и предметы
+
+Game screen: Soll, stats and experience
+= Экран игры: солл, характеристики и опыт
+
+Game screen: stats, status points and skill points
+= Экран игры: характеристики, очки характеристик и очки навыков
+
+Money in the bank
+= Деньги в банке
+
+Solar station
+= Солнечная станция
+
+Neku
+= Неку
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= Экран игры: деньги в банке, солнечная станция и опыт
+
+Game screen: yen, drop rate and each character's bonuses
+= Экран игры: иены, шанс добычи и бонусы каждого персонажа
+
+Game screen: gold in both save slots
+= Экран игры: золото в обоих слотах сохранений

@@ -1,0 +1,13 @@
+name = "Zoids Legacy (GBA, emulator saves)"
+tab = "Save"
+accent = [150, 60, 60]
+kind = "Zoids Legacy save"
+markers = ["/G"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Money"
+rows = [
+    ["G", "/G"],
+]
+
