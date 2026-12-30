@@ -2295,26 +2295,33 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (79)</summary>
+<summary><strong>PlayStation</strong> (93)</summary>
 
 | Game | Screen |
 |---|---|
+| Ace Combat 2 | *Hangar*: money and the aircraft owned in every slot. |
 | Alundra (PlayStation) | *Adventure*: money, life and magic, gear. |
 | Ape Escape | *Levels*: lives, gold triangles and the state of every level. |
+| Arc the Lad | *Party*: every character's level, experience, HP, MP and stats, items and artifacts. |
 | Armored Core | *Raven*: credits. |
 | Armored Core: Master of Arena | *Raven*: credits. |
 | Armored Core: Project Phantasma | *Pilot*: credits. |
 | Azure Dreams | *Koh*: money. |
 | Breath of Fire III (PlayStation) | *Party*: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories. |
+| Breath of Fire IV (PlayStation) | *Party*: Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag. |
+| Bugs Bunny & Taz: Time Busters | *Levels*: carrots, and the gears, Acme boxes, boss tokens and characters of every level. |
+| C-12: Final Resistance | *Player*: health, shield and the ammo of every weapon. |
 | Castlevania: Symphony of the Night | *Alucard*: level, experience, HP, MP, hearts, the four stats, gold, kills, play time, subweapon, equipped gear, every relic, form and familiar card, spells, familiar levels, warp rooms, and the count of every weapon, shield, armor, accessory and potion. Memory card saves (`.mcs`, `.psx` or `.psv`). |
 | Chrono Cross (PlayStation) | *Party*: gold, each character's HP, stats and equipment, and every inventory and element slot. USA or Japanese memory card saves. |
 | Chrono Trigger (PlayStation) | *Party*: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items. |
+| Covert Ops: Nuclear Dawn | *Player*: health, and the items carried and in the item box. |
 | Crash Bandicoot (PlayStation) | *Bandicoot*: the level reached, every gem, both keys and the volumes. The gem and key counts and the completion rate follow your edits. For the 1996 game. |
 | Crash Bandicoot 2: Cortex Strikes Back | *Crash*: the lives, the 25 crystals and the 42 gems of each slot. |
 | Crash Bandicoot: Warped | *Crash*: lives, the super powers and the 25 crystals of each slot. |
 | Crash Team Racing (PlayStation) | *Racer*: the unlocked characters, tracks and menus, and for each adventure slot in use the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge. |
 | Digimon World (PlayStation) | *Partner*: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage. |
 | Digimon World 3 (PlayStation) | *Partners*: bits, and the level, experience, HP, MP, stats and resistances of all eight partners. |
+| Dino Crisis 2 (PlayStation) | *Player*: health, extinction points, ammo and items. |
 | Dragon Warrior VII (PlayStation) | *Characters*: gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions. |
 | Final Fantasy (PlayStation) | *Characters*: Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag. |
 | Final Fantasy II (PlayStation) | *Characters*: Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag. |
@@ -2324,16 +2331,20 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy VI (PlayStation) | *Party*: Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items. |
 | Final Fantasy VII (PlayStation) | *Party*: gil, GP and play time, every character's level, experience, HP, MP, stats, equipment, materia and limit breaks. Any item, weapon, armor or accessory can be added to the bag, and the chocobos in the stables can be edited. All regions open from a memory card or a single save. |
 | Final Fantasy VIII (PlayStation) | *Squall*: gil, story progression, Triple Triad record and cards, each party slot's experience, HP and stat bonuses and stocked magic, the Guardian Forces, and all 198 bag slots, with a **Max crafting materials** button for the weapon parts (100 each). |
+| Galerians | *Player*: HP, AP, power level and the drugs carried. |
 | Gran Turismo (PlayStation) | *Driver*: credits, days, every licence test medal and the result of every league, special event and spot race. Garage car colour and dirtiness can be changed, but tuning parts aren't editable yet. For the 1997 game. |
 | Gran Turismo 2 (PlayStation) | *Licenses*: credits and the medal of every licence test. |
 | Grandia (PlayStation) | *Party*: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. USA, Europe, France, Germany and Japan. |
 | Harvest Moon: Back to Nature (PlayStation) | *Farm*: money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf. |
+| Jade Cocoon | *Player*: money, empty cocoons, HP and stats, and every minion's HP and MP. |
 | Kagero: Deception II (PlayStation) | The Ark you hold and the total earned, clear count, slain enemies, endings seen, and every trap with how often you used it, from USA and Europe saves. |
+| King's Field | *Player*: HP, MP, weapons, armor, accessories and items. |
 | Legacy of Kain: Soul Reaver (PlayStation) | *Raziel*: health, glyph power, abilities and glyphs. |
 | Legend of Legaia (PlayStation) | *Party*: gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items. |
 | Legend of Mana (PlayStation) | *Characters*: Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. |
 | Lunar 2: Eternal Blue Complete (PlayStation) | *Lunar*: Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item. |
 | Lunar: Silver Star Story Complete (PlayStation) | *Party*: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag. |
+| Medal of Honor | *Records*: medals, secret codes and the shooting records. |
 | Medal of Honor: Underground | *Levels*: levels and mission ratings. |
 | MediEvil | *Dan*: gold, health, weapons and shields. |
 | MediEvil II | *Dan*: health, gold, weapons, ammunition and shields. |
@@ -2344,6 +2355,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mega Man X6 (PlayStation) | *X*: max health, weapon energy and Nightmare Souls of X and Zero. |
 | Metal Gear Solid (PlayStation) | *Snake*: health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. |
 | Monster Rancher 2 | *Ranch*: money, items, and the stats and fame of the monsters on your ranch and in the freezer. |
+| Omega Boost | *Zones*: the zones and boost levels unlocked. |
 | Parasite Eve (PlayStation) | *Aya*: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage. |
 | Parasite Eve II | *Aya*: Aya's EXP and BP, the level of each parasite energy, and the ammo and items she carries. |
 | Persona 2: Eternal Punishment (PlayStation) | *Persona*: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item. |
@@ -2359,6 +2371,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Spyro the Dragon | *Spyro*: the gems, freed dragons and dragon eggs of every level. |
 | Spyro: Year of the Dragon | *Levels*: the gems and dragon eggs of every level, and open levels, in each save slot. |
 | Star Ocean: The Second Story (PlayStation) | *Party*: money, every character's level and stats, skills. |
+| Suikoden | *Party*: potch, and every character's level, experience, HP, stats and weapon level. |
 | Suikoden II (PlayStation) | *Characters*: money, every character's level and stats, spells, weapon levels. |
 | Syphon Filter 2 | *Missions*: the health, armor, weapons and ammunition kept for every level. |
 | Syphon Filter 3 | *Missions*: the health, armor, weapons and ammunition kept for every level. |
@@ -2374,6 +2387,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tony Hawk's Skateboarding (PlayStation) | *Skater*: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels. |
 | Vagrant Story (PlayStation) | *Ashley*: Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon. |
 | Vandal Hearts II | *Party*: gold and who is in the party. |
+| Vigilante 8: 2nd Offense | *Cars*: the acceleration, speed, armor and target avoidance of every driver's car. |
 | Wild Arms (PlayStation) | *Party*: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia. |
 | Wild Arms 2 (PlayStation) | *Party*: gella, the level, experience, HP, stats and equipment of every character, and the items. |
 | Xenogears (PlayStation) | *Party*: gold, and the level, HP, EP and stats of all eleven party members. |

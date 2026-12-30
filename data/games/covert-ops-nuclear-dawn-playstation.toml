@@ -1,0 +1,27 @@
+name = "Covert Ops: Nuclear Dawn (PlayStation)"
+tab = "Player"
+accent = [70, 90, 120]
+kind = "Covert Ops: Nuclear Dawn save"
+markers = ["/Player/Health"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box."
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Amount", ""]]
+
+[[tables]]
+title = "Item box"
+path = "/Item box"
+name = []
+cols = [["Amount", ""]]

@@ -1,0 +1,37 @@
+!kind|Omega Boost save
+!size|2000
+!is|4|81798275826882648276817a
+!le|200|u8|1|1|33
+!sum|u32|u32|200|310|310
+Zones>1st zone|200|u8?1|
+Zones>2nd zone|201|u8?1|
+Zones>3rd zone|202|u8?1|
+Zones>4th zone|203|u8?1|
+Zones>5th zone|204|u8?1|
+Zones>6th zone|205|u8?1|
+Zones>7th zone|206|u8?1|
+Zones>8th zone|207|u8?1|
+Zones>Last zone|208|u8?1|
+Zones>Zone U1|209|u8?1|
+Zones>Zone U2|20a|u8?1|
+Zones>Zone U3|20b|u8?1|
+Zones>Zone U4|20c|u8?1|
+Zones>Zone U5|20d|u8?1|
+Zones>Zone U6|20e|u8?1|
+Zones>Zone U7|20f|u8?1|
+Zones>Zone U8|210|u8?1|
+Zones>Zone U9|211|u8?1|
+Zones>Zone V5|212|u8?1|
+Levels>Level 2|214|u8?1|
+Levels>Level 3|215|u8?1|
+Levels>Level 4|216|u8?1|
+Levels>Level 5|217|u8?1|
+Levels>Level 6|218|u8?1|
+Levels>Level 7|219|u8?1|
+Levels>Level 8|21a|u8?1|
+Levels>Level 9|21b|u8?1|
+Levels>Level A|21c|u8?1|
+Levels>Level B|21d|u8?1|
+Levels>Level C|21e|u8?1|
+Levels>Level D|21f|u8?1|
+Levels>Level E|220|u8?1|

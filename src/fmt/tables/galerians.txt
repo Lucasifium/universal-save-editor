@@ -1,0 +1,14 @@
+!kind|Galerians save
+!size|2000
+!is|4|82668281828c8285829282898281828e82938140827282818296
+!not|622|u16
+!le|61c|u16|100
+!le|622|u16|200
+!le|628|u16|200|4|3
+!le|644|u8|3
+Player>HP|622|u16|1..200
+Player>AP|61c|u16|0..100
+Player>Power level|644|u8|1..3
+Drugs>Nalcon|628|u16|0..200
+Drugs>Red|62c|u16|0..200
+Drugs>D-Felon|630|u16|0..200
