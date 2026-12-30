@@ -186,7 +186,9 @@ fn everything(b: &mut Builder, first: usize, l: &Layout) {
     characters(b, first, l);
     let after = familiars(b, first, l);
     let start = [MARK, &[0; 2][..l.tag], &[AFTER_MONEY]].concat();
-    if let Some(at) = memchr::memmem::find(&b.d[after..], &start).map(|n| after + n - l.purse) {
+    // A damaged save can end before the last character.
+    let rest = b.d.get(after..).unwrap_or_default();
+    if let Some(at) = memchr::memmem::find(rest, &start).map(|n| after + n - l.purse) {
         b.ranged(&["Save", "Guilders"], at, Kind::U32, 0, MOST_MONEY);
         b.ranged(&["Save", "Casino coins"], at + 4, Kind::U32, 0, MOST_COINS);
     }
@@ -333,6 +335,11 @@ mod tests {
         crate::edit_fuzz::edits_hold("ninokuni.sav", &d, 20);
         for n in 0..head + 20 {
             assert!(!looks(&d[..n]));
+        }
+        for size in [NX_FIRST + 18, NX_FIRST + 100, NX_FIRST + 7700, NX_FIRST + 8000] {
+            let short = [&d[..head], &zlib(&inner[..size], 6)].concat();
+            let level = parse(&short).unwrap().view["Characters"]["1. Player"]["Level"].as_u64();
+            assert_eq!(level, (size > NX_FIRST + 36).then_some(50));
         }
     }
 
