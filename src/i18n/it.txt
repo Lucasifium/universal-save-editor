@@ -86129,3 +86129,84 @@ Slot 5: movies
 
 Slot 5: minigames
 = Slot 5: Minigiochi
+
+Reserves
+= Riserve
+
+Gold tokens
+= Gettoni d'oro
+
+Diamond tokens
+= Gettoni di diamante
+
+Legendary tokens
+= Gettoni leggendari
+
+Stored bait
+= Esche in deposito
+
+Gear mastery
+= Maestria dell'attrezzatura
+
+Perfect casts
+= Lanci perfetti
+
+Lines snapped
+= Lenze spezzate
+
+Fish escaped
+= Pesci scappati
+
+Falls from a boat
+= Cadute dalla barca
+
+Escaped
+= Scappati
+
+Heaviest (kg)
+= Più pesante (kg)
+
+Minnow
+= Pesciolino
+
+Dough
+= Impasto
+
+Hot dog
+= Hot dog
+
+Leech
+= Sanguisuga
+
+Liver
+= Fegato
+
+Marshmallow
+= Marshmallow
+
+Redworm
+= Verme rosso
+
+Bloodworm
+= Larva di chironomide
+
+Pearl barley
+= Orzo perlato
+
+Starter rod
+= Canna iniziale
+
+Starter reel
+= Mulinello iniziale
+
+Game screen: money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics
+= Schermata di gioco: denaro, XP, reputazione e gettoni trofeo di ogni riserva, esche, maestria dell'attrezzatura e statistiche
+
+player_save_data in Saved Games\Avalanche Studios\CotWTheAngler\Saves, in the folder with your Steam id. Your level follows from your XP. A reserve gets its reputation once you have been there.
+= player_save_data in Saved Games\Avalanche Studios\CotWTheAngler\Saves, nella cartella con il tuo ID Steam. Il tuo livello dipende dagli XP. Una riserva ha una reputazione solo dopo che ci sei stato.
+
+Close the game first. If there are several copies of the save, change the newest one.
+= Chiudi prima il gioco. Se ci sono più copie del salvataggio, modifica la più recente.
+
+Caught in
+= Catturato a

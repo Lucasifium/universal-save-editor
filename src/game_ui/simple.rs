@@ -1666,12 +1666,14 @@ fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
     // Plain words such as "Handgun" and "Rifle" are translated; the game's own names of
     // items and people stay as they are, also where a few match a word of the editor.
     let translated = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(r, key, key_name)| names_of(cx, *r, key, key_name).2));
+    // Brands of rods and reels ("Scope") stay as they are beside the bait.
+    let brand = |name: &str| s.kind == Some(crate::fmt::angler::KIND) && crate::fmt::angler::is_brand(name);
     let mut longest = 0;
     let shown: Vec<TableRow> = rows
         .iter()
         .map(|(r, key, key_name)| {
             let (raw, name, short) = names_of(cx, *r, key, key_name);
-            let label = if name.is_empty() { format!("#{}", r + 1) } else if translated { tr_text(&short) } else { short };
+            let label = if name.is_empty() { format!("#{}", r + 1) } else if translated && !brand(&short) { tr_text(&short) } else { short };
             longest = longest.max(label.chars().count());
             // The search finds a row by the name it is shown with or by its id.
             TableRow { key: key.clone(), searched: [label.clone(), name.clone(), raw], label, name: if translated { String::new() } else { name } }

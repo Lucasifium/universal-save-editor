@@ -163,6 +163,7 @@ pub mod acnl;
 pub mod fe_engage;
 pub mod adf;
 pub mod adf_pop;
+pub mod angler;
 pub mod cotw_species;
 pub mod forest;
 pub mod forest_items;
@@ -3537,6 +3538,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if forest::looks(d) {
         if let Ok(t) = forest::parse(d) {
+            return Some(t);
+        }
+    }
+    if angler::looks(d) {
+        if let Ok(t) = angler::parse(d) {
             return Some(t);
         }
     }

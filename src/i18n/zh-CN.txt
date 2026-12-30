@@ -86126,3 +86126,84 @@ Slot 5: movies
 
 Slot 5: minigames
 = 存档位 5: 小游戏
+
+Reserves
+= 保护区
+
+Gold tokens
+= 黄金代币
+
+Diamond tokens
+= 钻石代币
+
+Legendary tokens
+= 传奇代币
+
+Stored bait
+= 存放的诱饵
+
+Gear mastery
+= 装备熟练度
+
+Perfect casts
+= 完美抛竿
+
+Lines snapped
+= 断线次数
+
+Fish escaped
+= 逃脱的鱼
+
+Falls from a boat
+= 落水次数
+
+Escaped
+= 逃脱
+
+Heaviest (kg)
+= 最重 (公斤)
+
+Minnow
+= 米诺鱼
+
+Dough
+= 面团
+
+Hot dog
+= 热狗
+
+Leech
+= 水蛭
+
+Liver
+= 肝脏
+
+Marshmallow
+= 棉花糖
+
+Redworm
+= 红蚯蚓
+
+Bloodworm
+= 红虫
+
+Pearl barley
+= 珍珠大麦
+
+Starter rod
+= 初始鱼竿
+
+Starter reel
+= 初始渔轮
+
+Game screen: money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics
+= 游戏界面：金钱、经验、每个保护区的声望和奖杯代币、诱饵、装备熟练度和统计
+
+player_save_data in Saved Games\Avalanche Studios\CotWTheAngler\Saves, in the folder with your Steam id. Your level follows from your XP. A reserve gets its reputation once you have been there.
+= player_save_data 位于 Saved Games\Avalanche Studios\CotWTheAngler\Saves 中以你的 Steam ID 命名的文件夹。等级由经验决定。去过某个保护区后才会有该处的声望。
+
+Close the game first. If there are several copies of the save, change the newest one.
+= 请先关闭游戏。如果存档有多个副本，请修改最新的那个。
+
+Caught in
+= 捕获地点

@@ -586,6 +586,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Breathedge", "survival"),
     ("Bubble Bobble 4 Friends", "action"),
     ("Call of the Sea", "action"),
+    ("Call of the Wild: The Angler", "simulation"),
     ("Chasm: The Rift", "shooter"),
     ("Cleopatra: Riddle of the Tomb", "action"),
     ("Clickpocalypse II", "rpg"),

@@ -284,7 +284,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (144)</summary>
+<summary><strong>C</strong> (145)</summary>
 
 | Game | Screen |
 |---|---|
@@ -307,6 +307,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Call of Duty: World at War | *Player*: health, max health, the difficulty, the rounds of every weapon carried, loaded and spare, and the grenades. |
 | Call of Juarez: Gunslinger | *Silas*: experience up to the next level, and spare ammo and dynamite |
 | Call of the Sea | *Journal*: the journal finds and murals of each chapter, from `SlotsSaveGame.sav`. |
+| Call of the Wild: The Angler | *Angler* (`player_save_data`): money, XP, and the reputation and gold, diamond and legendary trophy tokens of every reserve. How much of each bait you carry or have stored, the mastery of rods, reels and bait, and casting statistics. The fish you have caught are listed with your heaviest and best. |
 | Can 'Em All | *Factory*: money, upgrade points and the day. |
 | Car Dealer Simulator | *Dealership*: money, reputation, bills, and the mileage and condition of every car. |
 | Car Dealership Simulator 2 | *Dealership*: money, popularity, staff and the condition and price of each car. |

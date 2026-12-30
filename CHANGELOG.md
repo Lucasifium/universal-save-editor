@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New game: Call of the Wild: The Angler (money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics).
+
 ### PC and console versions of the same game
 
 - Resident Evil 4 (2007): how far each weapon is tuned and the treasures you carry, in all 20 slots.
