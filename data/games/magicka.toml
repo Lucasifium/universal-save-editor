@@ -11,7 +11,7 @@ title = "Players"
 path = "/Players"
 cols = [
     ["Name", "/Name"],
-    ["Staff", "/Staff"],
+    ["Wizard staff", "/Wizard staff"],
     ["Weapon", "/Weapon"],
 ]
 

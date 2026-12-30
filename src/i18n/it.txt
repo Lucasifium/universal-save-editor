@@ -83250,6 +83250,7 @@ A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube 
 = Un salvataggio PlayStation (memory card, .mcs, .psx o .psv) di uno dei due dischi, un salvataggio GameCube (.gci) o uno di un emulatore Nintendo 64 (.sra o .srm). Salute, inventario e tutti i 64 spazi del baule con oggetto e quantità.
 
 # src/fmt/pc/first_light.rs
+
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 e nelle cartelle accanto, una per slot di salvataggio. Il tuo istinto, le scorte usate dai gadget e la difficoltà all'ultimo checkpoint. Il file index.save accanto resta com'è. Chiudi prima il gioco e disattiva Steam Cloud per questo gioco.
 
@@ -83315,3 +83316,24 @@ Game screen: the party's money
 
 Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
 = Schermata di gioco: il denaro del gruppo, e PV, PF e TP di Mag, Linear, Gre e Pepper
+
+More karts, first set
+= Altri kart, primo gruppo
+
+More karts, second set
+= Altri kart, secondo gruppo
+
+All 36 karts
+= Tutti i 36 kart
+
+Wizard staff
+= Bastone magico
+
+Sense of balance
+= Equilibrio
+
+Can be played
+= Giocabile
+
+Won, perfect
+= Vinto, perfetto

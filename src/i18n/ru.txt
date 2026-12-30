@@ -83244,6 +83244,7 @@ A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube 
 = Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) с любого из двух дисков, сохранение GameCube (.gci) или эмулятора Nintendo 64 (.sra или .srm). Здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством.
 
 # src/fmt/pc/first_light.rs
+
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save в Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 и соседних папках, по одной на ячейку сохранения. Твой инстинкт, припасы, которые тратят гаджеты, и сложность на последней контрольной точке. Файл index.save рядом остаётся как есть. Сначала закрой игру и отключи для неё Steam Cloud.
 
@@ -83309,3 +83310,24 @@ Game screen: the party's money
 
 Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
 = Экран игры: деньги группы, а также HP, FP и TP персонажей Mag, Linear, Gre и Pepper
+
+More karts, first set
+= Дополнительные карты, первый набор
+
+More karts, second set
+= Дополнительные карты, второй набор
+
+All 36 karts
+= Все 36 картов
+
+Wizard staff
+= Посох
+
+Sense of balance
+= Равновесие
+
+Can be played
+= Доступен
+
+Won, perfect
+= Пройден идеально
