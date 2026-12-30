@@ -760,8 +760,7 @@ impl Table {
         let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, Mask::None, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
         let (file_checks, file_sums) = main.map_or((vec![], vec![]), |m| (m.file_checks.clone(), m.file_sums.clone()));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
-        let mut t = Table { kind, text, sizes, big, find: None, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
-        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, newest: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
+        let mut t = Table { kind, text, sizes, big, find: None, slots: None, number, used: None, mask, cipher, copy: None, newest: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
         let mut whole = false;
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
             // A place, which `-4` counts from the end.
@@ -881,12 +880,11 @@ impl Table {
             return vec![];
         }
         match &self.slots {
-            None if self.plain(d).is_some_and(|d| self.whole(&d)) => match &self.find {
-                Some(mark) => only_place(d, mark).map(|at| (1, at)).into_iter().collect(),
-                None => vec![(1, 0)],
-            },
-            None => vec![],
-            None => self.plain(d).and_then(|d| self.good(&d, 0, d.len())).map(|at| (1, at)).into_iter().collect(),
+            None => {
+                let start = self.plain(d).and_then(|d| self.good(&d, 0, d.len()));
+                let at = start.and_then(|at| self.find.as_ref().map_or(Some(at), |mark| only_place(d, mark)));
+                at.map(|at| (1, at)).into_iter().collect()
+            }
             Some((stride, count, first)) => {
                 let found = |at: &usize| -> Vec<(usize, usize)> {
                     let used = |i: usize| self.used.is_none_or(|(at, apart, size)| number(d, at + i * apart, size, false).is_some_and(|x| x != 0));
@@ -1278,7 +1276,7 @@ mod tests {
     fn the_newest_place_is_the_one_changed() {
         for t in all() {
             let Some(newest) = t[0].newest else { continue };
-            let (len, _, first) = t[0].slots.clone().unwrap_or((t[0].sizes[0], 1, vec![0]));
+            let (len, _, first) = t[0].slots.clone().unwrap_or((*t[0].sizes[0].start(), 1, vec![0]));
             let mut d = blank(t);
             let (at, to) = (first[0], first[0] + newest.step);
             let end = (at + newest.step).min(d.len() - newest.step);
