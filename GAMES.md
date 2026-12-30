@@ -3032,42 +3032,70 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (32)</summary>
+<summary><strong>Nintendo DS</strong> (60)</summary>
 
 | Game | Screen |
 |---|---|
 | Animal Crossing: Wild World | *Town* (`.sav`): the wallet, savings, Nook Points and pockets of every resident, the home loan, donations and how much each neighbor likes you. American and European saves. |
+| Bakugan Battle Brawlers | *General*: money. |
 | Blue Dragon: Awakened Shadow | *Party*: gold. |
 | Castlevania: Dawn of Sorrow | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): difficulty, level, experience, gold, HP, MP, and the souls and gear of both equipment sets. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Order of Ecclesia | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP, hearts, the glyphs of all four sets and what is worn. Every glyph and relic, the *Inventory* by name and the extra modes. |
 | Castlevania: Portrait of Ruin | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP and the gear of Jonathan and Charlotte. *Inventory* by name, every skill and relic, the points toward mastering a skill and the extra modes. |
+| Code Geass: Hangyaku no Lelouch | *Characters*: each character's HP and experience. |
+| Digimon World Dawn and Dusk | *Characters*: money and each character's HP, MP and stats. |
+| Digimon World DS | *Characters*: money and each character's HP, MP and stats. |
+| Dinosaur King | *General*: money. |
 | Dragon Quest Heroes: Rocket Slime | *Tank*: gold, the tank's HP and its upgrades. |
 | Dragon Quest IV: Chapters of the Chosen | *Characters*: every character's level, HP and MP. |
 | Dragon Quest IX: Sentinels of the Starry Skies | *Party* (`.sav`): gold, the bank, mini medals, everyone's skill points to spend, and how many of each item, weapon and piece of armor the bag holds. |
 | Dragon Quest V | *Characters*: gold, casino tokens, stats, and items in the bag. |
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
+| Final Fantasy IV | *Characters*: money and each character's level, experience, HP, MP and stats. |
 | Final Fantasy Tactics A2: Grimoire of the Rift | *Clan*: gil, clan points, the clan's talents, every unit's level and stats, equipment. |
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
+| Freshly-Picked: Tingle's Rosy Rupeeland | *General*: rupees. |
+| Harvest Moon DS Cute | *General*: gold. |
+| Hoshigami: Ruining Blue Earth Remix | *Characters*: money and each character's experience and stats. |
 | Kingdom Hearts 358/2 Days | *Status*: munny, heart points and the crown and Nobody symbols. |
 | Kingdom Hearts Re:coded | *Status*: munny and Bug:Removers. |
+| Legacy of Ys: Books I & II | *Ys I, Ys II*: gold, experience and stats of every saved game. |
 | Lost in Blue | *Survivors*: both survivors' health, stamina, water and food. |
 | LostMagic | *Monsters*: the monsters' levels and experience and the items they carry. |
+| Lufia: Curse of the Sinistrals | *Characters*: money and each character's level and stats. |
 | Mario & Luigi: Bowser's Inside Story | *Stats*: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser. |
 | Mario & Luigi: Partners in Time | *Status*: coins, stats, items, Bros. Items, clothing and badges, for each slot. |
 | Mario Kart DS | *Records* (`.sav`): unlocked drivers, karts and cups, the trophy and rank of every cup, and the rank of every mission. |
 | Mario vs. Donkey Kong 2: March of the Minis | *High scores*: high scores and MINIMARIO cards. |
+| Mega Man Star Force 2 | *General*: zenny. |
+| Mega Man Star Force 3 | *General*: zenny and sub cards. |
+| Mega Man Star Force | *General*: zenny. |
 | Mega Man ZX | *Stats*: lives and E-Crystals. |
 | Mega Man ZX Advent | *Status*: lives and E-Crystals, for each slot. |
+| Naruto RPG 2: Chidori vs Rasengan | *Characters*: money and each character's HP, chakra and experience. |
+| Naruto: Path of the Ninja 2 | *Characters*: money and each character's HP, chakra and experience. |
 | New Super Mario Bros. | *Mario*: for each of the three slots lives, coins, score and the Star Coins left to spend. |
+| Nostalgia | *Characters*: money and each character's level and experience. |
 | Pokémon Conquest | *Pokémon*: every warrior's Pokémon: species, link experience and IVs. |
 | Pokémon Mystery Dungeon: Explorers of Sky | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Explorers of Time and Darkness | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Pokémon Ranger | *Records*: captures, Poké Assists, conversations, high scores and the other records. |
 | Professor Layton and the Unwound Future | *Progress*: picarats and hint coins. |
+| Sands of Destruction | *Characters*: money and each character's level and stats. |
+| Shin Megami Tensei: Devil Survivor 2 | *Characters*: money, and the level and stats of every character and demon. |
+| Shin Megami Tensei: Devil Survivor | *Characters*: money, and the level and stats of every character and demon. |
+| Shin Megami Tensei: Strange Journey | *General*: money. |
 | Solatorobo: Red the Hunter | Level, rings, P Crystals, Hunter Rank and quest points, every robot part, fuselage and racing craft, all quests, songs and theater scenes, and the library's counters. |
+| Sonic Rush Adventure | *General*: rings and materials. |
 | Sonic Rush | How far Sonic and Blaze have come, their lives, the Chaos Emeralds, Time Attack, the sound test and the best score of every act. |
+| Suikoden Tierkreis | *General*: money. |
 | Yoshi's Island DS | *Yoshi*: your lives, and the score of every level you have finished. |
+| Yu-Gi-Oh! 5D's World Championship 2009 | *General*: duel points. |
+| Yu-Gi-Oh! 5D's World Championship 2010 | *General*: duel points. |
+| Yu-Gi-Oh! GX Spirit Caller | *General*: duel points. |
+| Yu-Gi-Oh! World Championship 2007 | *General*: duel points. |
+| Yu-Gi-Oh! World Championship 2008 | *General*: duel points. |
 
 </details>
 

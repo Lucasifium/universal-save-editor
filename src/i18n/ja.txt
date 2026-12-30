@@ -83152,3 +83152,93 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 難易度(0~2)
+
+Game screen: each character's HP and experience
+= ゲーム画面：各キャラクターのHPと経験値
+
+Game screen: money, and the level and stats of every character and demon
+= ゲーム画面：所持金と、すべてのキャラクターと悪魔のレベルと能力値
+
+Game screen: money and each character's HP, MP and stats
+= ゲーム画面：所持金と、各キャラクターのHP、MP、能力値
+
+Tamer points
+= テイマーポイント
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= ゲーム画面：所持金と、各キャラクターのレベル、経験値、HP、MP、能力値
+
+Game screen: money and each character's experience and stats
+= ゲーム画面：所持金と、各キャラクターの経験値と能力値
+
+Devotion
+= 信仰
+
+Game screen: money and each character's level and stats
+= ゲーム画面：所持金と、各キャラクターのレベルと能力値
+
+Game screen: money and each character's HP, chakra and experience
+= ゲーム画面：所持金と、各キャラクターのHP、チャクラ、経験値
+
+Game screen: money and each character's level and experience
+= ゲーム画面：所持金と、各キャラクターのレベルと経験値
+
+Game screen: rings and materials
+= ゲーム画面：リングと素材
+
+Aqua
+= アクア
+
+Auction rating
+= オークション評価
+
+Slot 1: demons
+= スロット 1: 悪魔
+
+Slot 3: demons
+= スロット 3: 悪魔
+
+Slot 2: demons
+= スロット 2: 悪魔
+
+Game screen: zenny
+= ゲーム画面：ゼニー
+
+Game screen: zenny and sub cards
+= ゲーム画面：ゼニーとサブカード
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= サブカード
+
+Game screen: rupees
+= ゲーム画面：ルピー
+
+Game screen: duel points
+= ゲーム画面：デュエルポイント
+
+Game screen: gold, experience and stats of every saved game
+= ゲーム画面：各セーブの所持金、経験値、能力値
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II

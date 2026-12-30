@@ -37,6 +37,11 @@ pub(crate) fn crc16_arc(start: u16, d: &[u8]) -> u16 {
     d.iter().fold(start, |c, &b| (0..8).fold(c ^ u16::from(b), |c, _| if c & 1 != 0 { c >> 1 ^ 0xA001 } else { c >> 1 }))
 }
 
+/// CRC-16/X-25: the lowest bit first, all bits set at the start and turned over at the end.
+pub(crate) fn crc16_x25(d: &[u8]) -> u16 {
+    !d.iter().fold(u16::MAX, |c, &b| (0..8).fold(c ^ u16::from(b), |c, _| if c & 1 != 0 { c >> 1 ^ 0x8408 } else { c >> 1 }))
+}
+
 const fn lsb_table(poly: u32) -> [u32; 256] {
     let mut t = [0u32; 256];
     let mut i = 0;
@@ -99,6 +104,7 @@ mod tests {
         assert_eq!((super::crc32(d), super::crc32c(d)), (0xCBF4_3926, 0xE306_9283));
         assert_eq!((super::crc32_bzip2(d), super::crc32_msb(!0, d)), (0xFC89_1918, 0x0376_E6E7));
         assert_eq!((super::adler32(d), super::crc16_ccitt(0xFFFF, d), super::crc16_arc(0, d)), (0x091E_01DE, 0x29B1, 0xBB3D));
+        assert_eq!(super::crc16_x25(d), 0x906E);
     }
 
     #[test]

@@ -1,0 +1,17 @@
+!kind|Sonic Rush Adventure save
+!size|10000
+!size|40000
+!newest|104|u32|3|3700
+!not|104|u32
+!le|29c|u32|999999
+!crc32|104|2b0|100
+General>Rings|29c|u32|0..999999
+Materials>Blue|2a4|u8|0..99
+Materials>Iron|2a5|u8|0..99
+Materials>Green|2a6|u8|0..99
+Materials>Bronze|2a7|u8|0..99
+Materials>Red|2a8|u8|0..99
+Materials>Silver|2a9|u8|0..99
+Materials>Aqua|2aa|u8|0..99
+Materials>Gold|2ab|u8|0..99
+Materials>Black|2ac|u8|0..99

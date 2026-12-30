@@ -1,0 +1,21 @@
+!kind|Sands of Destruction save
+!size|40000
+!slots|8108|4|14
+!used|2049c|4
+!le|530|u32|99999999
+!whole
+!text|0|W_Destruction
+!sum|u32|u8|14|811c|2049c
+!sum|u32|u8|811c|10224|204a0
+!sum|u32|u8|10224|1832c|204a4
+!sum|u32|u8|1832c|20434|204a8
+General>Money|530|u32|0..99999999
+%Characters|554|5b0|Kyrie=0|Morte=1|Agan=2|Naja=3|Rhi'a=4|Taupy=5|Rajiv=6
+?0|u8|255
+Level|0|u8|1..99
+CP|50|u32|0..99999
+Strength|28|u16|0..99
+Vitality|2a|u16|0..99
+Agility|2c|u16|0..99
+Wisdom|2e|u16|0..99
+%

@@ -2,6 +2,34 @@
 
 ## Unreleased
 
+- New game: Legacy of Ys: Books I & II (DS, emulator saves) (gold, experience and stats of every saved game).
+- New game: Yu-Gi-Oh! GX Spirit Caller (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! 5D's World Championship 2010 (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! 5D's World Championship 2009 (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! World Championship 2008 (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! World Championship 2007 (DS, emulator saves) (duel points).
+- New game: Suikoden Tierkreis (DS, emulator saves) (money).
+- New game: Freshly-Picked: Tingle's Rosy Rupeeland (DS, emulator saves) (rupees).
+- New game: Mega Man Star Force 3 (DS, emulator saves) (zenny and sub cards).
+- New game: Mega Man Star Force 2 (DS, emulator saves) (zenny).
+- New game: Mega Man Star Force (DS, emulator saves) (zenny).
+- New game: Shin Megami Tensei: Strange Journey (DS, emulator saves) (money).
+- New game: Sonic Rush Adventure (DS, emulator saves) (rings and materials).
+- New game: Sands of Destruction (DS, emulator saves) (money and each character's level and stats).
+- New game: Nostalgia (DS, emulator saves) (money and each character's level and experience).
+- New game: Naruto RPG 2: Chidori vs Rasengan (DS, emulator saves) (money and each character's HP, chakra and experience).
+- New game: Naruto: Path of the Ninja 2 (DS, emulator saves) (money and each character's HP, chakra and experience).
+- New game: Lufia: Curse of the Sinistrals (DS, emulator saves) (money and each character's level and stats).
+- New game: Hoshigami: Ruining Blue Earth Remix (DS, emulator saves) (money and each character's experience and stats).
+- New game: Harvest Moon DS Cute (DS, emulator saves) (gold).
+- New game: Final Fantasy IV (DS, emulator saves) (money and each character's level, experience, HP, MP and stats).
+- New game: Dinosaur King (DS, emulator saves) (money).
+- New game: Digimon World DS (DS, emulator saves) (money and each character's HP, MP and stats).
+- New game: Digimon World Dawn and Dusk (DS, emulator saves) (money and each character's HP, MP and stats).
+- New game: Shin Megami Tensei: Devil Survivor 2 (DS, emulator saves) (money, and the level and stats of every character and demon).
+- New game: Shin Megami Tensei: Devil Survivor (DS, emulator saves) (money, and the level and stats of every character and demon).
+- New game: Code Geass: Hangyaku no Lelouch (DS, emulator saves) (each character's HP and experience).
+- New game: Bakugan Battle Brawlers (DS, emulator saves) (money).
 - Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
 - Terraria: characters saved by version 1.3.0 open on the game screen too.
 - Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.

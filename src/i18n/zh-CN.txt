@@ -83147,3 +83147,93 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 难度(0–2)
+
+Game screen: each character's HP and experience
+= 游戏界面：每个角色的 HP 和经验
+
+Game screen: money, and the level and stats of every character and demon
+= 游戏界面：金钱，以及所有角色和恶魔的等级与属性
+
+Game screen: money and each character's HP, MP and stats
+= 游戏界面：金钱，以及每个角色的 HP、MP 和属性
+
+Tamer points
+= 驯兽师点数
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= 游戏界面：金钱，以及每个角色的等级、经验、HP、MP 和属性
+
+Game screen: money and each character's experience and stats
+= 游戏界面：金钱，以及每个角色的经验和属性
+
+Devotion
+= 信仰
+
+Game screen: money and each character's level and stats
+= 游戏界面：金钱，以及每个角色的等级和属性
+
+Game screen: money and each character's HP, chakra and experience
+= 游戏界面：金钱，以及每个角色的 HP、查克拉和经验
+
+Game screen: money and each character's level and experience
+= 游戏界面：金钱，以及每个角色的等级和经验
+
+Game screen: rings and materials
+= 游戏界面：金环和材料
+
+Aqua
+= 水蓝
+
+Auction rating
+= 拍卖评分
+
+Slot 1: demons
+= 存档位 1: 恶魔
+
+Slot 3: demons
+= 存档位 3: 恶魔
+
+Slot 2: demons
+= 存档位 2: 恶魔
+
+Game screen: zenny
+= 游戏界面：金币
+
+Game screen: zenny and sub cards
+= 游戏界面：金币和辅助卡片
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= 子卡片
+
+Game screen: rupees
+= 游戏界面：卢比
+
+Game screen: duel points
+= 游戏界面：决斗点数
+
+Game screen: gold, experience and stats of every saved game
+= 游戏界面：每个存档的金币、经验和属性
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
