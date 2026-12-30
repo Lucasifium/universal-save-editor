@@ -262,6 +262,13 @@ mod tests {
     /// read as the game writes them. Every other list of choices holds words, which are
     /// translated. A new list goes here only if it is made of names.
     const NAME_LISTS: &[&str] = &[
+        "final_fantasy_6_advance:@who",
+        "monster_rancher_2:@type",
+        "breath_of_fire_gba:@names",
+        "final_fantasy_4:@who",
+        "parasite_eve_2:@ammo",
+        "parasite_eve_2:@item",
+        "boktai:@items",
         "agent_under_fire:@missions",
         "krazy_racers:@classes",
         "krazy_racers:@titles",
