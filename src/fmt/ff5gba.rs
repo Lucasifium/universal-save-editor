@@ -143,4 +143,10 @@ mod tests {
         d[FIRST + 2 * SLOT + 0x20] ^= 1;
         assert!(!looks_like(&d) && !looks_like(&d[..0x7000]) && !looks_like(&[]));
     }
+
+    /// Runs of edits save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("game.sav", &made(), 10);
+    }
 }

@@ -49,9 +49,9 @@
 - New game: Lunar: Dragon Song for the Nintendo DS (silver, and the HP, MP and stats of every hero).
 - New game: Live A Live for the Super Nintendo (HP and stats of every hero).
 - New game: Illusion of Gaia for the Super Nintendo (HP, strength, defense, dark gems and red jewels).
-- New game: From the Abyss for the Nintendo DS (Lufia, level, stats and items).
+- New game: From the Abyss for the Nintendo DS (Lufia, level, HP, SP and items).
 - New game: InuYasha: Secret of the Divine Jewel for the Nintendo DS (Mon, and every character's HP, EP and stats).
-- New game: Naruto: Path of the Ninja for the Nintendo DS (Ryo, health, chakra and stats).
+- New game: Naruto: Path of the Ninja for the Nintendo DS (Ryo, health and chakra).
 - New game: Ape Escape for the PlayStation (lives, gold triangles and finished levels).
 - New game: Dragon View for the Super Nintendo (Jade, fruit, scales and found items).
 - New game: Star Ocean for the Super Nintendo (HP and MP of every character).

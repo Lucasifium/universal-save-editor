@@ -9,8 +9,8 @@ Level|0|u16|-
 Experience|10|u32|-
 Max HP|2|u16|1..999
 Max chakra|4|u16|1..999
-Stat 1|6|u16|0..999
-Stat 2|8|u16|0..999
-Stat 3|a|u16|0..999
-Stat 4|c|u16|0..999
+Stat 1|6|u16|-
+Stat 2|8|u16|-
+Stat 3|a|u16|-
+Stat 4|c|u16|-
 %

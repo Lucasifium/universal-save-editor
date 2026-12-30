@@ -18,7 +18,7 @@ pub const KIND_2: &str = "Summon Night: Swordcraft Story 2 save";
 const SIZE: usize = 0x2000;
 /// The two blocks of the first game whose values can be changed, with the place of their sums.
 const BLOCKS: [(Range<usize>, usize); 2] = [(0x78..0x398, 0x9C8), (0x3DC..0x45C, 0x9CC)];
-const ITEMS: usize = 0x2CB;
+const ITEMS: usize = 0x2CF;
 
 /// The items in the order of the bag.
 #[rustfmt::skip]
@@ -140,8 +140,8 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         value("Money", 0x3E8, Kind::U32, 99_999_999);
-        value("Experience", 0xB4, Kind::U32, 99_999_999);
-        value("Guardian beast experience", 0x194, Kind::U32, 99_999_999);
+        value("Experience", 0xB8, Kind::U32, 99_999_999);
+        value("Guardian beast experience", 0x198, Kind::U32, 99_999_999);
         for (n, name) in ITEM_NAMES.iter().enumerate() {
             b.ranged(&[&slot, "Items", name, "Quantity"], at + ITEMS + n, Kind::U8, 0, 99);
         }
@@ -189,7 +189,7 @@ mod tests {
     fn items_have_their_places() {
         let mut t = parse(&made(Game::First)).unwrap();
         t.set("/Slot 1/Items/Storm Amulet/Quantity", 5.into()).unwrap();
-        assert_eq!(t.to_bytes().unwrap()[0x30 + 0x355], 5);
+        assert_eq!(t.to_bytes().unwrap()[0x30 + 0x359], 5);
     }
 
     #[test]
@@ -198,5 +198,13 @@ mod tests {
         d[0x30 + 0x80] ^= 1;
         d[0x30 + 0xA80 + 0x80] ^= 1;
         assert!(!looks_like(&d) && !looks_like(&d[..0x1000]) && !looks_like(&[]) && !looks_like(&vec![0; SIZE]));
+    }
+
+    /// Runs of edits save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        for game in [Game::First, Game::Second] {
+            crate::edit_fuzz::edits_hold("game.sav", &made(game), 10);
+        }
     }
 }

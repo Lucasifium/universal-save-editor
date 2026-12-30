@@ -82820,8 +82820,8 @@ Game screen: lives, gold triangles and the state of every level
 Game screen: Jade, fruit, scales and the items you have found
 = Oyun ekranı: yeşim, meyve, pullar ve bulduğun eşyalar
 
-Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
-= Oyun ekranı: Lufia, seviye, HP, SP, özellikler ile taşıdığın ve depoladığın eşyalar
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= Oyun ekranı: Lufia, seviye, HP, SP ile taşıdığın ve depoladığın eşyalar
 
 Game screen: HP, strength, defense, dark gems and red jewels in each save slot
 = Oyun ekranı: her slottaki HP, güç, savunma, karanlık taşlar ve kırmızı mücevherler
@@ -82838,8 +82838,8 @@ Game screen: gold, your monster's stats and wins, and every item
 Game screen: gold and your monster's stats and fame
 = Oyun ekranı: altın ile canavarının özellikleri ve ünü
 
-Game screen: Ryo, and the health, chakra and stats of your ninja
-= Oyun ekranı: ryo ile ninjalarının canı, çakrası ve özellikleri
+Game screen: Ryo, and the health and chakra of your ninja
+= Oyun ekranı: ryo ile ninjalarının canı ve çakrası
 
 Game screen: the unlocked endings and the top record of every stage
 = Oyun ekranı: açılan sonlar ve her görevin en iyi rekoru

@@ -82789,8 +82789,8 @@ Game screen: lives, gold triangles and the state of every level
 Game screen: Jade, fruit, scales and the items you have found
 = 게임 화면: 제이드, 과일, 비늘, 찾은 아이템
 
-Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
-= 게임 화면: 루피아, 레벨, HP, SP, 능력치, 소지한 아이템과 보관한 아이템
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= 게임 화면: 루피아, 레벨, HP, SP, 소지한 아이템과 보관한 아이템
 
 Game screen: HP, strength, defense, dark gems and red jewels in each save slot
 = 게임 화면: 각 슬롯의 HP, 힘, 방어, 어둠의 보석, 붉은 보석
@@ -82807,8 +82807,8 @@ Game screen: gold, your monster's stats and wins, and every item
 Game screen: gold and your monster's stats and fame
 = 게임 화면: 골드, 몬스터의 능력치와 명성
 
-Game screen: Ryo, and the health, chakra and stats of your ninja
-= 게임 화면: 료, 닌자들의 체력, 차크라, 능력치
+Game screen: Ryo, and the health and chakra of your ninja
+= 게임 화면: 료, 닌자들의 체력과 차크라
 
 Game screen: the unlocked endings and the top record of every stage
 = 게임 화면: 해금한 엔딩과 각 스테이지의 최고 기록

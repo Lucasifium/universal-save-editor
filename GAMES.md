@@ -3099,7 +3099,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
 | Final Fantasy Tactics A2: Grimoire of the Rift | *Clan*: gil, clan points, the clan's talents, every unit's level and stats, equipment. |
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
-| From the Abyss | *Character*: Lufia, level, HP, SP, stats, and the items you carry and store. |
+| From the Abyss | *Character*: Lufia, level, HP, SP, and the items you carry and store. |
 | InuYasha: Secret of the Divine Jewel | *Party*: Mon, and every character's experience, HP, EP and stats. |
 | Kingdom Hearts 358/2 Days | *Status*: munny, heart points and the crown and Nobody symbols. |
 | Kingdom Hearts Re:coded | *Status*: munny and Bug:Removers. |
@@ -3113,7 +3113,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario vs. Donkey Kong 2: March of the Minis | *High scores*: high scores and MINIMARIO cards. |
 | Mega Man ZX | *Stats*: lives and E-Crystals. |
 | Mega Man ZX Advent | *Status*: lives and E-Crystals, for each slot. |
-| Naruto: Path of the Ninja | *Party*: Ryo, and the health, chakra and stats of your ninja. |
+| Naruto: Path of the Ninja | *Party*: Ryo, and the health and chakra of your ninja. |
 | New Super Mario Bros. | *Mario*: for each of the three slots lives, coins, score and the Star Coins left to spend. |
 | Pokémon Conquest | *Pokémon*: every warrior's Pokémon: species, link experience and IVs. |
 | Pokémon Mystery Dungeon: Explorers of Sky | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |

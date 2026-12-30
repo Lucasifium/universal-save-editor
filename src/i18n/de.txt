@@ -82823,8 +82823,8 @@ Game screen: lives, gold triangles and the state of every level
 Game screen: Jade, fruit, scales and the items you have found
 = Spielansicht: Jade, Früchte, Schuppen und die gefundenen Gegenstände
 
-Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
-= Spielansicht: Lufia, Level, HP, SP, Werte und die getragenen und gelagerten Gegenstände
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= Spielansicht: Lufia, Level, HP, SP und die getragenen und gelagerten Gegenstände
 
 Game screen: HP, strength, defense, dark gems and red jewels in each save slot
 = Spielansicht: HP, Stärke, Verteidigung, Dunkelsteine und rote Juwelen in jedem Speicherplatz
@@ -82841,8 +82841,8 @@ Game screen: gold, your monster's stats and wins, and every item
 Game screen: gold and your monster's stats and fame
 = Spielansicht: Gold sowie Werte und Ruhm deines Monsters
 
-Game screen: Ryo, and the health, chakra and stats of your ninja
-= Spielansicht: Ryo sowie Gesundheit, Chakra und Werte deiner Ninja
+Game screen: Ryo, and the health and chakra of your ninja
+= Spielansicht: Ryo sowie Gesundheit und Chakra deiner Ninja
 
 Game screen: the unlocked endings and the top record of every stage
 = Spielansicht: die freigeschalteten Enden und der Bestwert jeder Mission

@@ -11,12 +11,12 @@ Status points|25d0|u8|0..99
 Level|25be|u16|1..99
 HP|25c0|u16|1..9999
 SP|25c2|u16|0..9999
-Stat 1|25c4|u8|0..130
-Stat 2|25c5|u8|0..130
-Stat 3|25c6|u8|0..130
-Stat 4|25c7|u8|0..130
-Stat 5|25c8|u8|0..130
-Stat 6|25c9|u8|0..130
+Stat 1|25c4|u8|-
+Stat 2|25c5|u8|-
+Stat 3|25c6|u8|-
+Stat 4|25c7|u8|-
+Stat 5|25c8|u8|-
+Stat 6|25c9|u8|-
 %Items|25d8|1|Slot 1=0|Slot 2=1|Slot 3=2|Slot 4=3|Slot 5=4|Slot 6=5|Slot 7=6|Slot 8=7|Slot 9=8|Slot 10=9|Slot 11=10|Slot 12=11|Slot 13=12|Slot 14=13|Slot 15=14|Slot 16=15|Slot 17=16|Slot 18=17|Slot 19=18|Slot 20=19|Slot 21=20|Slot 22=21|Slot 23=22|Slot 24=23|Slot 25=24|Slot 26=25|Slot 27=26|Slot 28=27|Slot 29=28|Slot 30=29|Slot 31=30|Slot 32=31
 Item|0|u8|@item
 %

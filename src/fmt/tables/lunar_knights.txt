@@ -14,6 +14,6 @@
 !copy|8000|1db0
 Money in the bank|96c|u32|0..999999
 Solar station|b4c|u32|0..9999
-%Characters|0|2|Aaron=0|Lucian=1
+%Characters|0|4|Aaron=0|Lucian=1
 Experience|74|u32|0..999999
 %

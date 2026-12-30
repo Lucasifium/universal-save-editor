@@ -82819,8 +82819,8 @@ Game screen: lives, gold triangles and the state of every level
 Game screen: Jade, fruit, scales and the items you have found
 = 游戏界面：翡翠、果实、鳞片和已找到的物品
 
-Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
-= 游戏界面：卢菲亚、等级、HP、SP、属性，以及携带和存放的物品
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= 游戏界面：卢菲亚、等级、HP、SP，以及携带和存放的物品
 
 Game screen: HP, strength, defense, dark gems and red jewels in each save slot
 = 游戏界面：每个存档位的 HP、力量、防御、黑暗宝石和红宝石
@@ -82837,8 +82837,8 @@ Game screen: gold, your monster's stats and wins, and every item
 Game screen: gold and your monster's stats and fame
 = 游戏界面：金币，以及怪兽的属性和名声
 
-Game screen: Ryo, and the health, chakra and stats of your ninja
-= 游戏界面：两，以及忍者的生命、查克拉和属性
+Game screen: Ryo, and the health and chakra of your ninja
+= 游戏界面：两，以及忍者的生命和查克拉
 
 Game screen: the unlocked endings and the top record of every stage
 = 游戏界面：已解锁的结局和每个关卡的最高纪录

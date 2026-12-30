@@ -156,4 +156,10 @@ mod tests {
         d[0x20] ^= 1;
         assert!(!looks_like(&d) && !looks_like(&vec![0; SIZE]) && !looks_like(&[]));
     }
+
+    /// Runs of edits save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("game.dat", &made(), 10);
+    }
 }

@@ -82819,8 +82819,8 @@ Game screen: lives, gold triangles and the state of every level
 Game screen: Jade, fruit, scales and the items you have found
 = Экран игры: нефрит, фрукты, чешуя и найденные предметы
 
-Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
-= Экран игры: луфии, уровень, HP, SP, характеристики, предметы при себе и на складе
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= Экран игры: луфии, уровень, HP, SP, предметы при себе и на складе
 
 Game screen: HP, strength, defense, dark gems and red jewels in each save slot
 = Экран игры: HP, сила, защита, тёмные самоцветы и красные самоцветы в каждом слоте
@@ -82837,8 +82837,8 @@ Game screen: gold, your monster's stats and wins, and every item
 Game screen: gold and your monster's stats and fame
 = Экран игры: золото, характеристики и слава монстра
 
-Game screen: Ryo, and the health, chakra and stats of your ninja
-= Экран игры: рё, а также здоровье, чакра и характеристики ваших ниндзя
+Game screen: Ryo, and the health and chakra of your ninja
+= Экран игры: рё, а также здоровье и чакра ваших ниндзя
 
 Game screen: the unlocked endings and the top record of every stage
 = Экран игры: открытые концовки и лучший рекорд каждой миссии
