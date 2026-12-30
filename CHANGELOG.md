@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
+
+> Over a thousand more games
 
 ### More saves open, and fixes
 
