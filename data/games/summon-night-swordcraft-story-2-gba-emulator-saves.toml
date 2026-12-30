@@ -1,0 +1,25 @@
+name = "Summon Night: Swordcraft Story 2 (GBA, emulator saves)"
+tab = "Party"
+accent = [60, 120, 170]
+kind = "Summon Night: Swordcraft Story 2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/Money"],
+    ["HP", "/Slot 1/HP"],
+    ["Max HP", "/Slot 1/Max HP"],
+    ["Fishing points", "/Slot 1/Fishing points"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/Money"],
+    ["HP", "/Slot 2/HP"],
+    ["Max HP", "/Slot 2/Max HP"],
+    ["Fishing points", "/Slot 2/Fishing points"],
+]
+

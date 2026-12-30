@@ -1,0 +1,12 @@
+!kind|Monster Rancher Advance 2 save
+!size|10000
+!text|0|Monster Farm Advance2 Save Data
+!sum|u32|u8|0|77ec|77ec
+Gold|44|u32|0..99999999
+Monster>Power|42ac|u16|0..999
+Monster>Intelligence|42ae|u16|0..999
+Monster>Accuracy|42b0|u16|0..999
+Monster>Speed|42b2|u16|0..999
+Monster>Defense|42b4|u16|0..999
+Monster>Life|42b6|u16|0..999
+Monster>Fame|4301|u8|0..100

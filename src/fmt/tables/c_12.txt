@@ -1,0 +1,16 @@
+!kind|C-12: Final Resistance save
+!size|2000
+!text|0|SC
+!text|200|MS
+!not|234|u16
+!le|234|u16|1000
+!le|240|u16|1000
+!sum|u32|u8|20c|2000|208
+Player>Health|234|u16|1..1000
+Player>Shield|240|u16|0..1000
+Ammo>AG 35|248|u16|0..999
+Ammo>AG 35 (second)|24a|u16|0..999
+Ammo>RV 40|24c|u16|0..999
+Ammo>XK 50|24e|u16|0..999
+Ammo>Ion Cannon|250|u16|0..999
+Ammo>Plasma|252|u16|0..999

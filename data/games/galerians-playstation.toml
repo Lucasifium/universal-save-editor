@@ -1,0 +1,24 @@
+name = "Galerians (PlayStation)"
+tab = "Player"
+accent = [150, 50, 70]
+kind = "Galerians save"
+markers = ["/Player/AP", "/Drugs/Red"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried."
+tiles = [
+    ["HP", "/Player/HP"],
+    ["AP", "/Player/AP"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["HP", "/Player/HP"],
+    ["AP", "/Player/AP"],
+    ["Power level", "/Player/Power level"],
+]
+
+[[tables]]
+title = "Drugs"
+path = "/Drugs"
+name = []
+cols = [["Amount", ""]]

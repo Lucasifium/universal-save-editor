@@ -1,0 +1,35 @@
+!kind|Mother 3 save
+!size|10000
+!slots|6000|2|4000
+!is|0|02004d33
+!is|1000|02004d33
+!is|2000|02004d33
+!negsum|u16|u16|0|1000|4|1
+!negsum|u16|u16|1000|2000|1004|1
+!negsum|u16|u16|2000|3000|2004|1
+!copy|3000|3000
+!whole
+!is|0|02004d33
+@goods|0=Empty|1=Lighter's Lumber|2=Fresh Lumber|3=Stick|4=Better Stick|5=Easy-Grip Stick|6=Good Stick|7=Very Good Stick|8=Funny Stick|9=Vigor Stick|10=Clever Stick|11=Master Stick|12=Mystical Stick|13=Gloves|14=Durable Gloves|15=Sharp Gloves|16=Strong Gloves|17=Magic Gloves|18=Sevolg|19=Expensive Gloves|20=Angel Gloves|21=Mystical Gloves|22=Ordinary Shoes|23=Durable Shoes|24=Sharp Shoes|25=Ultimate Shoes|26=Mystical Shoes|27=Good Shoes|28=Rubber Boots|29=Barefoot Shoes|30=Non-Slip Shoes|31=Handy Yo-Yo|32=Canine Weapon|33=DCMC Pamphlet|34=Fake Bat|35=Fake Frying Pan|36=Real Bat|37=Mini-Mini Charm|38=Flea Charm|39=Mosquito Charm|40=Fly Charm|41=Bantam Charm|42=Feather Charm|43=Pumice Charm|44=Heavy Charm|45=Thud Charm|46=White Collar|47=Brown Collar|48=Black Collar|49=Striped Collar|50=Red Collar|51=DCMC Shirt|52=Rubber Cape|53=Aloha Coat|54=Warm Sweater|55=Goddess Bustier|56=Awesome Cloak|57=Manly Bandana|58=Chick Bandana|59=Sparrow Bandana|60=Rail Bandana|61=Swallow Bandana|62=Crow Bandana|63=Kite Bandana|64=Horus Bandana|65=Ordinary Hat|66=Cow Hat|67=Alligator Hat|68=Bear Hat|69=Otter Hat|70=Scarlet Ribbon|71=Azure Ribbon|72=Boing Ribbon|73=Fairy Ribbon|74=Angel Ribbon|75=Goddess Ribbon|76=DCMC Hat|77=Awesome Crown|78=Capricorn Bracelet|79=Aquarius Bracelet|80=Pisces Bracelet|81=Aries Bracelet|82=Taurus Bracelet|83=Gemini Bracelet|84=Cancer Bracelet|85=Leo Bracelet|86=Virgo Bracelet|87=Libra Bracelet|88=Scorpio Bracelet|89=Sagittarius Bracelet|90=DCMC Ring|91=Awesome Ring|92=Favorite food|93=Nut|94=Nut Bread|95=Nut Cookie|96=Fresh Milk|97=Rotten Milk|98=Yogurt|99=Edible Mushroom|100=Innit Tea|101=Beef Jerky|102=Fresh Egg|103=Rotten Eclair|104=Rotten Bavarois|105=Peculiar Cheese|106=Bag of Pork Chips|107=Luxury Banana|108=Bread Roll|109=Fizzy Soda|110=Big City Soda|111=Big City Cola|112=Big City Burger|113=Bag of Big City Fries|114=Doggy Biscuit|115=Doggy Jerky|116=White Croissant|117=Cup of Pork Noodles|118=Pork Stew|119=Sincerity Dumplings|120=Strawberry Tofu|121=Lucky Rice|122=Lotto Meal|123=Jumbo Shrimp Soup|124=Giant Abalone Steak|125=Double Jerky|126=Grilled Chicken|127=Grilled Fish|128=Pasta with a Past|129=Favorite Pizza|130=King Burger|131=Beefsteak|132=Rich Kid Stew|133=Rich Parfait|134=Hot Dog Sushi|135=Magic Gelatin|136=Magic Tart|137=Magic Pudding|138=Magic Cake|139=Antidote|140=Anti-Paralysis|141=Alarm Cicada|142=Fresh Mint|143=Paper Fan|144=Recollection Bell|145=Eye Drops|146=Flea Powder|147=Secret Herb|148=Cup of Lifenoodles|149=Hot Spring Egg|150=Thunder Bomb|151=Running Bomb|152=Sprinting Bomb|153=Pencil Rocket|154=Bomb|155=Super Bomb|156=New Year's Eve Bomb|157=Honey Shower|158=Ancient Banana|159=Doorknob|160=Bug Spray|161=Saltwater Gun|162=Offense Spray|163=Defense Spray|164=Enemy Bufferizer|165=Enemy Wimperizer|166=Attack Attractor|167=Made You Look|168=Dragonfly|169=Silver Dragonfly|170=Chick|171=Chicken
+DP on hand|10|u32|0..999999
+DP in the bank|14|u32|0..999999
+%Characters|8a0|6c|Flint=0|Lucas=1|Duster=2|Kumatora=3|Boney=4|Salsa=5
+Level|12|u8|-
+Experience|14|u32|0..9999999
+HP|18|u32|0..999
+Max HP|20|u32|1..999
+PP|1c|u32|0..999
+Max PP|24|u32|0..999
+Offense|28|u8|0..255
+Defense|29|u8|0..255
+IQ|2a|u8|0..255
+Speed|2b|u8|0..255
+%
+%Goods|8dc|1|Item 1=0|Item 2=1|Item 3=2|Item 4=3|Item 5=4|Item 6=5|Item 7=6|Item 8=7|Item 9=8|Item 10=9|Item 11=10|Item 12=11|Item 13=12|Item 14=13|Item 15=14|Item 16=15
+Flint|0|u8|@goods
+Lucas|6c|u8|@goods
+Duster|d8|u8|@goods
+Kumatora|144|u8|@goods
+Boney|1b0|u8|@goods
+Salsa|21c|u8|@goods
+%

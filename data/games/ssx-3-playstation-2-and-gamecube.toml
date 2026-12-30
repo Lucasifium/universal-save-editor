@@ -1,0 +1,12 @@
+name = "SSX 3 (PlayStation 2 and GameCube)"
+tab = "Riders"
+accent = [70, 110, 200]
+kind = "SSX 3 save"
+markers = ["/Riders"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Riders"
+path = "/Riders"
+name = []
+cols = [["Money", "/Money"]]

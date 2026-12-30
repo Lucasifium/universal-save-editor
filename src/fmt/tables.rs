@@ -27,6 +27,7 @@
 //!   game code (several with commas). `!size` is that of the note.
 //! - `!any|4|80`: something from 4 to 0x80 isn't zero.
 //! - `!text|0|AC04` and `!is|0|00ff0100`: what must be at an offset.
+//! - `!cartridge`: the save of a cartridge, which never starts like a block of a PlayStation memory card.
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
 //! - `!not|62a|u16`: a number that can't be 0. `!has|ACT`: a text that must be somewhere in the save.
 //! - `!sum|u32|u8|10|4b10|c`: the sum of all bytes from 0x10 to 0x4b10, kept as a u32 at 0xc. `!negsum`
@@ -36,6 +37,7 @@
 //! - `!placesum|u16|u8|0|2540|2540`: the sum of all numbers, each times its place (the first counts 0 times).
 //! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16. Its own place counts as zero.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
+//!   `!ipraw|a|1000|8|494b` starts from 0x494b and leaves the bits of the result as they are.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
 //! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
 //!   0x1017 and with its own two bytes counted as zero.
@@ -45,6 +47,16 @@
 //!   a last `|fffffff8` starts from there) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
 //!   `!crc32z|40|2340|2088` starts from 0 too, ends with every bit turned over and counts its own
 //!   place as zero.
+//! - `!turnxor|a|4e|0|30f`: starts from 0x30f, and for each byte turns a u16 left by one bit and then
+//!   combines it (XOR) with the byte.
+//! - `!xorplace|0|1c4|10`: for each byte, combines a u32 (XOR) with it and then adds the byte's place.
+//!   Its own four bytes count as zero.
+//! - `!xorshift|10|a4c|a4c`: every byte, moved up by its place from 0 to 23 bits (then from 0 again),
+//!   combined (XOR) into a u32.
+//! - `!carrysum|0|7fa|7fc`: a u16 for which the two bytes from each place on are added as one number,
+//!   and what goes over 65,535 counts as 1 in the next step.
+//! - `!twinsum|4|944|0`: the sum of the bytes as numbers from -128 to 127, a u16, and behind it
+//!   the same with every bit turned over. Its own four bytes count as -2, as they add up to that.
 //! - `!u16bytes|48|16880|40`: the sum of all u16s, kept as two u32s at 0x40: its second byte, then its first.
 //! - `!mc02|20b4|67c9|20a4`: the sum in EA's MC02 files, a u32.
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
@@ -71,6 +83,7 @@
 use std::borrow::Cow;
 use std::collections::HashMap;
 
+use super::bytes::le16_or_0;
 use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum, Kind};
 use super::layouts::{hex, value, Lists};
@@ -79,10 +92,13 @@ use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32_msb, crc32_raw};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
+    include_str!("tables/ace_combat_2.txt"),
     include_str!("tables/activision_anthology.txt"),
     include_str!("tables/airforce_delta.txt"),
     include_str!("tables/alon_dar.txt"),
     include_str!("tables/alter_echo.txt"),
+    include_str!("tables/ape_escape.txt"),
+    include_str!("tables/arc_the_lad.txt"),
     include_str!("tables/armored_core.txt"),
     include_str!("tables/armored_core_2.txt"),
     include_str!("tables/armored_core_2_another_age.txt"),
@@ -90,23 +106,30 @@ const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_project_phantasma.txt"),
     include_str!("tables/azure_dreams.txt"),
     include_str!("tables/baten_kaitos.txt"),
-    include_str!("tables/budokai_tenkaichi_3.txt"),
     include_str!("tables/baten_kaitos_hd.txt"),
     include_str!("tables/baten_kaitos_origins.txt"),
     include_str!("tables/battlestar_galactica.txt"),
     include_str!("tables/beat_down.txt"),
     include_str!("tables/blue_dragon_awakened_shadow.txt"),
     include_str!("tables/blue_stinger.txt"),
+    include_str!("tables/boktai.txt"),
+    include_str!("tables/boktai_2.txt"),
     include_str!("tables/bounty_hunter.txt"),
     include_str!("tables/bowsers_inside_story.txt"),
+    include_str!("tables/brain_lord.txt"),
     include_str!("tables/breath_of_fire.txt"),
     include_str!("tables/breath_of_fire_2.txt"),
+    include_str!("tables/breath_of_fire_2_gba.txt"),
     include_str!("tables/breath_of_fire_dragon_quarter.txt"),
+    include_str!("tables/breath_of_fire_gba.txt"),
+    include_str!("tables/budokai_tenkaichi_3.txt"),
     include_str!("tables/bujingai.txt"),
+    include_str!("tables/c_12.txt"),
     include_str!("tables/cabelas_big_game_hunter.txt"),
     include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/chibi_robo.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
+    include_str!("tables/covert_ops.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/days_358.txt"),
     include_str!("tables/ddr_supernova.txt"),
@@ -124,6 +147,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dragon_quest_4.txt"),
     include_str!("tables/dragon_quest_4_nes.txt"),
     include_str!("tables/dragon_quest_5.txt"),
+    include_str!("tables/dragon_view.txt"),
     include_str!("tables/dragon_warrior.txt"),
     include_str!("tables/dragon_warrior_2.txt"),
     include_str!("tables/dragonbone_staff.txt"),
@@ -131,21 +155,32 @@ const TEXTS: &[&str] = &[
     include_str!("tables/duke_nukem_64.txt"),
     include_str!("tables/dynasty_warriors_3_xl.txt"),
     include_str!("tables/dynasty_warriors_4_xl.txt"),
+    include_str!("tables/dynasty_warriors_5.txt"),
     include_str!("tables/dynasty_warriors_5_empires.txt"),
     include_str!("tables/dynasty_warriors_5_xl.txt"),
     include_str!("tables/dynasty_warriors_5_xl_japan.txt"),
     include_str!("tables/earthbound.txt"),
     include_str!("tables/earthbound_beginnings.txt"),
+    include_str!("tables/elemental_gimmick_gear.txt"),
+    include_str!("tables/evolution_2_dreamcast.txt"),
+    include_str!("tables/evolution_dreamcast.txt"),
     include_str!("tables/extermination.txt"),
     include_str!("tables/fatal_frame_2.txt"),
+    include_str!("tables/feda.txt"),
     include_str!("tables/fifa_street.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
+    include_str!("tables/final_fantasy_4.txt"),
     include_str!("tables/final_fantasy_4_advance.txt"),
+    include_str!("tables/final_fantasy_6_advance.txt"),
     include_str!("tables/final_fantasy_explorers.txt"),
+    include_str!("tables/fist_of_mars.txt"),
+    include_str!("tables/forbidden_memories.txt"),
     include_str!("tables/four_heroes_of_light.txt"),
     include_str!("tables/from_russia_with_love.txt"),
+    include_str!("tables/from_the_abyss.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/futurama_extras.txt"),
+    include_str!("tables/galerians.txt"),
     include_str!("tables/genji.txt"),
     include_str!("tables/giga_zombie.txt"),
     include_str!("tables/gitaroo_man.txt"),
@@ -155,17 +190,22 @@ const TEXTS: &[&str] = &[
     include_str!("tables/gta_2_dreamcast.txt"),
     include_str!("tables/gungrave.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
+    include_str!("tables/harvest_moon_mfomt.txt"),
     include_str!("tables/herdy_gerdy.txt"),
     include_str!("tables/hot_shots_golf_3.txt"),
     include_str!("tables/hoyle_casino.txt"),
     include_str!("tables/hyrule_warriors.txt"),
     include_str!("tables/hyrule_warriors_definitive.txt"),
     include_str!("tables/hyrule_warriors_legends.txt"),
+    include_str!("tables/illusion_of_gaia.txt"),
     include_str!("tables/infamous.txt"),
+    include_str!("tables/inuyasha_divine_jewel.txt"),
+    include_str!("tables/jade_cocoon.txt"),
     include_str!("tables/jojo_all_star_battle.txt"),
     include_str!("tables/journey_to_jaburo.txt"),
     include_str!("tables/katamari_damacy.txt"),
     include_str!("tables/king_of_route_66.txt"),
+    include_str!("tables/kings_field.txt"),
     include_str!("tables/kirby_64.txt"),
     include_str!("tables/kirbys_blowout_blast.txt"),
     include_str!("tables/klonoa_2.txt"),
@@ -181,6 +221,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/lego_star_wars_2_gc.txt"),
     include_str!("tables/lego_star_wars_gc.txt"),
     include_str!("tables/lego_star_wars_ps2.txt"),
+    include_str!("tables/live_a_live.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
     include_str!("tables/lost_child.txt"),
@@ -191,10 +232,13 @@ const TEXTS: &[&str] = &[
     include_str!("tables/lufia_1.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
+    include_str!("tables/lunar_dragon_song.txt"),
+    include_str!("tables/lunar_knights.txt"),
     include_str!("tables/mad_maestro.txt"),
     include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/mario_and_luigi_paper_jam.txt"),
     include_str!("tables/maximo.txt"),
+    include_str!("tables/medal_of_honor.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
     include_str!("tables/medal_of_honor_underground.txt"),
     include_str!("tables/medievil.txt"),
@@ -214,28 +258,37 @@ const TEXTS: &[&str] = &[
     include_str!("tables/metroid_2.txt"),
     include_str!("tables/metropolis_street_racer.txt"),
     include_str!("tables/mike_tyson_boxing.txt"),
+    include_str!("tables/miracle_warriors.txt"),
     include_str!("tables/monster_hunter_ps2.txt"),
+    include_str!("tables/monster_rancher_2.txt"),
     include_str!("tables/monster_rancher_4.txt"),
+    include_str!("tables/monster_rancher_advance.txt"),
+    include_str!("tables/monster_rancher_advance_2.txt"),
+    include_str!("tables/mother_3.txt"),
     include_str!("tables/motogp_3.txt"),
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
+    include_str!("tables/naruto_path_of_the_ninja.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
-    include_str!("tables/one_piece_burning_blood.txt"),
+    include_str!("tables/omega_boost.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
+    include_str!("tables/one_piece_burning_blood.txt"),
     include_str!("tables/onimusha_2.txt"),
-    include_str!("tables/picross_3d_round_2.txt"),
-    include_str!("tables/pokemon_shuffle.txt"),
-    include_str!("tables/ratchet_clank_vita.txt"),
-    include_str!("tables/ready_2_rumble_boxing.txt"),
+    include_str!("tables/onimusha_blade_warriors.txt"),
     include_str!("tables/onimusha_warlords.txt"),
     include_str!("tables/pac_man_world_2.txt"),
+    include_str!("tables/parasite_eve_2.txt"),
     include_str!("tables/partners_in_time.txt"),
+    include_str!("tables/picross_3d_round_2.txt"),
     include_str!("tables/pn03.txt"),
+    include_str!("tables/pokemon_shuffle.txt"),
     include_str!("tables/polar_express.txt"),
     include_str!("tables/pride_fc.txt"),
     include_str!("tables/raidou_soulless_army.txt"),
     include_str!("tables/raidou_soulless_army_japan.txt"),
+    include_str!("tables/ratchet_clank_vita.txt"),
     include_str!("tables/re_coded.txt"),
+    include_str!("tables/ready_2_rumble_boxing.txt"),
     include_str!("tables/resident_evil_survivor.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
     include_str!("tables/road_rash_64.txt"),
@@ -252,11 +305,14 @@ const TEXTS: &[&str] = &[
     include_str!("tables/scott_pilgrim.txt"),
     include_str!("tables/secret_of_evermore.txt"),
     include_str!("tables/secret_of_the_stars.txt"),
-    include_str!("tables/shining_force_neo.txt"),
     include_str!("tables/seventh_cross.txt"),
     include_str!("tables/shadow_hearts.txt"),
+    include_str!("tables/shaman_king_spirits.txt"),
+    include_str!("tables/shaman_king_spirits_2.txt"),
     include_str!("tables/shantae_seven_sirens.txt"),
     include_str!("tables/shaun_palmer.txt"),
+    include_str!("tables/shining_force_neo.txt"),
+    include_str!("tables/shining_soul_2.txt"),
     include_str!("tables/shox.txt"),
     include_str!("tables/shrek_2.txt"),
     include_str!("tables/skyward_sword_hd.txt"),
@@ -272,16 +328,30 @@ const TEXTS: &[&str] = &[
     include_str!("tables/speed_devils.txt"),
     include_str!("tables/speed_kings.txt"),
     include_str!("tables/spyhunter.txt"),
+    include_str!("tables/spyro_2.txt"),
+    include_str!("tables/spyro_dragonfly.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
+    include_str!("tables/spyro_year_of_the_dragon.txt"),
+    include_str!("tables/ssx.txt"),
+    include_str!("tables/ssx_3.txt"),
+    include_str!("tables/ssx_3_gamecube.txt"),
+    include_str!("tables/ssx_pal.txt"),
+    include_str!("tables/ssx_tricky.txt"),
+    include_str!("tables/ssx_tricky_gamecube.txt"),
+    include_str!("tables/star_fox_command.txt"),
+    include_str!("tables/star_ocean.txt"),
+    include_str!("tables/startropics.txt"),
     include_str!("tables/state_of_emergency.txt"),
     include_str!("tables/sticker_star.txt"),
     include_str!("tables/stuntman.txt"),
+    include_str!("tables/suikoden.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
     include_str!("tables/summoner_2.txt"),
     include_str!("tables/sunny_garcia_surfing.txt"),
     include_str!("tables/super_bomberman_r.txt"),
+    include_str!("tables/super_mario_64_ds.txt"),
     include_str!("tables/super_robot_wars_alpha.txt"),
     include_str!("tables/sushi_striker_3ds.txt"),
     include_str!("tables/sushi_striker_switch.txt"),
@@ -295,6 +365,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/terminator_3_redemption.txt"),
     include_str!("tables/terranigma.txt"),
     include_str!("tables/test_drive_6.txt"),
+    include_str!("tables/time_busters.txt"),
     include_str!("tables/time_stalkers.txt"),
     include_str!("tables/tobu_tobu_girl.txt"),
     include_str!("tables/tokyo_bus_guide.txt"),
@@ -307,18 +378,22 @@ const TEXTS: &[&str] = &[
     include_str!("tables/tricolore_crises.txt"),
     include_str!("tables/turok_3.txt"),
     include_str!("tables/turok_n64.txt"),
-    include_str!("tables/elemental_gimmick_gear.txt"),
-    include_str!("tables/evolution_dreamcast.txt"),
-    include_str!("tables/evolution_2_dreamcast.txt"),
+    include_str!("tables/twewy.txt"),
     include_str!("tables/vandal_hearts_2.txt"),
     include_str!("tables/vexx.txt"),
     include_str!("tables/viewtiful_joe_2_ps2.txt"),
+    include_str!("tables/vigilante_8_2nd_offense.txt"),
     include_str!("tables/virtua_tennis.txt"),
     include_str!("tables/way_of_the_samurai_2.txt"),
+    include_str!("tables/wild_arms_3.txt"),
     include_str!("tables/wild_arms_5.txt"),
     include_str!("tables/wild_arms_alter_code_f.txt"),
     include_str!("tables/yanya_caballista.txt"),
+    include_str!("tables/yugioh_reshef.txt"),
+    include_str!("tables/yugioh_sacred_cards.txt"),
+    include_str!("tables/yugioh_worldwide.txt"),
     include_str!("tables/zelda_ii.txt"),
+    include_str!("tables/zoids_legacy.txt"),
     include_str!("tables/zone_of_the_enders.txt"),
     include_str!("tables/zx_advent.txt"),
 ];
@@ -363,6 +438,7 @@ enum Mask {
 
 #[derive(Clone)]
 enum Check {
+    Cartridge,
     Is(usize, Vec<u8>),
     /// Where the number is and its size.
     Not(usize, usize),
@@ -377,8 +453,8 @@ enum How {
     Places { unit: usize },
     Xor { unit: usize, plus: u32 },
     Crc16Arc { start: u16 },
-    /// The u16s added up with every carry added back in, and each bit turned over.
-    Ip,
+    /// The u16s and `start` added up with every carry added back in, and each bit turned over or not.
+    Ip { start: u16, turned: bool },
     Crc32 { start: u32, with: u32, high_first: bool },
     Sha1,
     Crc16,
@@ -395,6 +471,13 @@ enum How {
     /// Like `Crc16`, with the bits left as they are.
     Ccitt { start: u16 },
     Md5 { reversed: bool },
+    /// Turned left by one bit before each byte is combined with it.
+    TurnXor { start: u16 },
+    /// Combined with each byte before that byte's place is added.
+    XorPlace,
+    XorShift,
+    Twin,
+    Carry,
 }
 
 /// Further copies of a part of the save, each `on` bytes after the one before it.
@@ -481,6 +564,22 @@ impl Sum {
                 u32::from(crc16_arc(start, &part))
             }
             How::Adler => adler32(part),
+            How::TurnXor { start } => part.iter().fold(start, |sum, x| sum.rotate_left(1) ^ u16::from(*x)).into(),
+            How::XorPlace => {
+                // The checksum's own place counts as zero.
+                let own = self.at..self.at + self.size;
+                let part = part.iter().zip(self.from..).map(|(b, i)| if own.contains(&i) { 0 } else { u32::from(*b) });
+                part.zip(0..).fold(0, |sum: u32, (x, place)| (sum ^ x).wrapping_add(place))
+            }
+            How::XorShift => part.iter().zip((0..24).cycle()).fold(0, |sum, (x, by)| sum ^ (u32::from(*x) << by)),
+            How::Carry => (self.from..self.to).fold(0, |sum: u32, i| (sum & 0xFFFF) + (sum >> 16) + u32::from(le16_or_0(d, i))),
+            How::Twin => {
+                let own = self.at..self.at + self.size;
+                let inside = if own.start >= self.from && own.end <= self.to { -2i16 } else { 0 };
+                let part = part.iter().zip(self.from..).filter(|(_, i)| !own.contains(i));
+                let sum = part.fold(inside, |sum, (b, _)| sum.wrapping_add((*b as i8).into())) as u16;
+                u32::from(sum) | u32::from(!sum) << 16
+            }
             How::Crc16Back => {
                 let start = (part.len() as u16 - 1) & 0xFF;
                 let back: Vec<u8> = part.iter().rev().copied().collect();
@@ -512,10 +611,11 @@ impl Sum {
                 let part: Vec<u8> = part.iter().zip(self.from..).map(|(b, i)| if own.contains(&i) { 0 } else { *b }).collect();
                 u32::from(crc16_arc(start, &part))
             }
-            How::Ip => {
-                let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
+            How::Ip { start, turned } => {
+                let sum = u64::from(start) + (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 // Adding the carries back is the rest of a division by 65,535, with 0 only for no bytes set.
-                !(if sum == 0 { 0 } else { (sum - 1) % 0xFFFF + 1 } as u32)
+                let sum = if sum == 0 { 0 } else { (sum - 1) % 0xFFFF + 1 } as u32;
+                if turned { !sum } else { sum }
             }
             How::Xor { unit, plus } => {
                 let own = self.at..self.at + self.size;
@@ -602,6 +702,7 @@ impl Table {
                 "le" => checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
                 "not" => checks.push(Check::Not(h(1)?, size(2)?)),
                 "game" => {}
+                "cartridge" => t.file_checks.push(Check::Cartridge),
                 "skip" => t.skip = h(1)?..h(1)? + h(2)?,
                 "whole" => whole = true,
                 name => {
@@ -616,11 +717,17 @@ impl Table {
                         "crc32z" => Sum { optional, how: How::Crc32Zero, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "placesum" => Sum { optional, how: How::Places { unit: size(2)? }, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? },
                         "crc16arc" => Sum { optional, how: How::Crc16Arc { start: h(4).unwrap_or(0) as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
-                        "ip" => Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "ip" => Sum { optional, how: How::Ip { start: 0, turned: true }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "ipraw" => Sum { optional, how: How::Ip { start: h(4)? as u16, turned: false }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ccitt" => Sum { optional, how: How::Ccitt { start: h(4).unwrap_or(0xffff) as u16 }, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
                         "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "turnxor" => Sum { optional, how: How::TurnXor { start: h(4)? as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "carrysum" => Sum { optional, how: How::Carry, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "twinsum" => Sum { optional, how: How::Twin, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "xorshift" => Sum { optional, how: How::XorShift, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "xorplace" => Sum { optional, how: How::XorPlace, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16b" => Sum { optional, how: How::Crc16Back, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "evermore" => Sum { optional, how: How::Evermore, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {
@@ -644,6 +751,7 @@ impl Table {
         checks.iter().all(|c| match c {
             Check::Is(at, b) => s.get(*at..at + b.len()) == Some(b),
             Check::Not(at, size) => number(s, *at, *size, self.big).is_some_and(|x| x != 0),
+            Check::Cartridge => !(s.starts_with(b"SC") && matches!(s.get(2), Some(0x11..=0x13))),
             Check::Has(t) => s.windows(t.len()).any(|w| w == t.as_bytes()),
             Check::Any(from, to) => s.get(*from..*to).is_some_and(|b| b.iter().any(|x| *x != 0)),
             Check::Le { at, size, max, stride, count } => (0..*count).all(|i| number(s, at + i * stride, *size, self.big).is_some_and(|x| x <= *max)),
@@ -821,7 +929,12 @@ type Found = Vec<(&'static Table, Vec<(usize, usize)>)>;
 
 fn all() -> &'static [Vec<Table>] {
     static ALL: std::sync::OnceLock<Vec<Vec<Table>>> = std::sync::OnceLock::new();
-    ALL.get_or_init(|| TEXTS.iter().filter_map(|t| Table::read(t)).collect())
+    ALL.get_or_init(|| {
+        let mut all: Vec<Vec<Table>> = TEXTS.iter().filter_map(|t| Table::read(t)).collect();
+        // A save with a name written in it is that game's before one that only fits by its numbers.
+        all.sort_by_key(|parts| !parts[0].text.contains("\n!text|"));
+        all
+    })
 }
 
 /// Whether a game with this code (without the region) makes a note on the Controller Pak for each
@@ -940,7 +1053,7 @@ mod tests {
                     let at = d.len() - t.len();
                     d[at..].copy_from_slice(t.as_bytes());
                 }
-                Check::Le { .. } => {}
+                Check::Le { .. } | Check::Cartridge => {}
             }
         }
     }
@@ -1041,7 +1154,7 @@ mod tests {
     /// A Japanese Final Fantasy save starts four bytes earlier, and either game can be the only one.
     #[test]
     fn slots_are_found_at_either_start_and_in_either_part() {
-        let t = all().iter().find(|t| t.len() > 1).unwrap();
+        let t = all().iter().find(|t| t.len() > 1 && t[0].slots.as_ref().is_some_and(|s| s.2.len() > 1)).unwrap();
         let d = blank(t);
         let doc = open(&d).unwrap();
         assert!(doc.view.pointer("/Slot 1").is_some() && doc.view.pointer("/Slot 4").is_some());

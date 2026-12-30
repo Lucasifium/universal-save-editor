@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = В инвентаре свободно только {0} ячеек.
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = Метка общения
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = Не встречено
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = Сбросить охотничье давление
@@ -79053,8 +79049,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Быстрая гонка
 
-Game screen: the lives of each slot
-= Экран игры: жизни в каждом слоте
+Game screen: the lives, crystals and gems of each slot
+= Экран игры: жизни, кристаллы и самоцветы в каждом слоте
 
 Game screen: the notebooks, old books, photos and maps found
 = Экран игры: найденные записные книжки, старые книги, фотографии и карты
@@ -82754,6 +82750,231 @@ Race track {0}
 Storage chest
 = Сундук
 
+Gold triangles
+= Золотые треугольники
+
+Jade
+= Нефрит
+
+Scales
+= Чешуя
+
+Monster
+= Монстр
+
+Top records
+= Лучшие рекорды
+
+Mario unlocked
+= Марио открыт
+
+Luigi unlocked
+= Луиджи открыт
+
+Wario unlocked
+= Варио открыт
+
+Star 7
+= Звезда 7
+
+Slot 1: courses
+= Слот 1: курсы
+
+Slot 2: courses
+= Слот 2: курсы
+
+Slot 3: courses
+= Слот 3: курсы
+
+Slot 1: cannons
+= Слот 1: пушки
+
+Slot 2: cannons
+= Слот 2: пушки
+
+Slot 3: cannons
+= Слот 3: пушки
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= Созданные рестлеры на Controller Pak (.mpk или .n64 от DexDrive) или в общем файле эмулятора (.srm).
+
+A PlayStation save, on a memory card or as a single file.
+= Сохранение PlayStation: на карте памяти или отдельным файлом.
+
+Starchips
+= Звёздные фишки
+
+Free Duel
+= Свободная дуэль
+
+Game screen: lives, gold triangles and the state of every level
+= Экран игры: жизни, золотые треугольники и состояние каждого уровня
+
+Game screen: Jade, fruit, scales and the items you have found
+= Экран игры: нефрит, фрукты, чешуя и найденные предметы
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= Экран игры: луфии, уровень, HP, SP, предметы при себе и на складе
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= Экран игры: HP, сила, защита, тёмные самоцветы и красные самоцветы в каждом слоте
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= Экран игры: моны, а также опыт, HP, EP и характеристики каждого персонажа
+
+Game screen: HP and stats of every hero in each save slot
+= Экран игры: HP и характеристики каждого героя в каждом слоте
+
+Game screen: gold, your monster's stats and wins, and every item
+= Экран игры: золото, характеристики и победы монстра и все предметы
+
+Game screen: gold and your monster's stats and fame
+= Экран игры: золото, характеристики и слава монстра
+
+Game screen: Ryo, and the health and chakra of your ninja
+= Экран игры: рё, а также здоровье и чакра ваших ниндзя
+
+Game screen: the unlocked endings and the top record of every stage
+= Экран игры: открытые концовки и лучший рекорд каждой миссии
+
+Game screen: HP and MP of every character
+= Экран игры: HP и MP каждого персонажа
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= Экран игры: для каждого из трёх файлов персонажи, звёзды и рекорд монет каждого курса и открытые пушки
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= Экран игры: имена и имена на ринге созданных рестлеров на Controller Pak для каждого из четырёх костюмов
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= Экран игры: звёздные фишки, колода, все карты в сундуке, победы и поражения в свободной дуэли
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= Луфии
+
+Mon
+= Моны
+
+Max PW
+= Макс. PW
+
+Max CN
+= Макс. CN
+
+Max IQ
+= Макс. IQ
+
+Status points
+= Очки характеристик
+
+Stat 1
+= Характеристика 1
+
+Stat 2
+= Характеристика 2
+
+Stat 3
+= Характеристика 3
+
+Stat 4
+= Характеристика 4
+
+Stat 5
+= Характеристика 5
+
+Stat 6
+= Характеристика 6
+
+Red jewels
+= Красные самоцветы
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Экран игры: серебро, а также HP, MP и характеристики каждого героя в каждом слоте
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 или .srm (Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Экран игры: гульдены и травы, а также количество каждого предмета
+
+Game screen: heart containers and lives in each save slot
+= Экран игры: контейнеры сердец и жизни в каждом слоте
+
+Guilders (tens)
+= Гульдены (десятки)
+
+Spheres
+= Сферы
+
+Nuts
+= Орехи
+
+A Master System save from an emulator.
+= Сохранение Master System из эмулятора.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Экран игры: деньги, предметы, а также характеристики и слава монстров на ранчо и в морозильнике
+
+Breeder
+= Заводчик
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Экран игры: самоцветы и сферы каждого уровня, открытые уровни и изученные движения в каждом слоте
+
+Slot 1: gems
+= Слот 1: самоцветы
+
+Slot 1: orbs
+= Слот 1: сферы
+
+Slot 1: open levels
+= Слот 1: открытые уровни
+
+Slot 2: gems
+= Слот 2: самоцветы
+
+Slot 2: orbs
+= Слот 2: сферы
+
+Slot 2: open levels
+= Слот 2: открытые уровни
+
+Slot 3: gems
+= Слот 3: самоцветы
+
+Slot 3: orbs
+= Слот 3: сферы
+
+Slot 3: open levels
+= Слот 3: открытые уровни
+
+All orbs
+= Все сферы
+
+Headbash
+= Удар головой
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Экран игры: самоцветы и драконьи яйца каждого уровня и открытые уровни в каждом слоте
+
+Slot 1: eggs
+= Слот 1: яйца
+
+Slot 2: eggs
+= Слот 2: яйца
+
+Slot 3: eggs
+= Слот 3: яйца
+
+All eggs
+= Все яйца
+
 kind
 = тип
 
@@ -82789,6 +83010,51 @@ Sled
 
 Mirror
 = Зеркало
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= Экран игры: опыт, BP и уровни паразитических энергий Аи, а также её боеприпасы
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= Экран игры: гили, а также опыт, HP, MP и характеристики каждого члена отряда
+
+Known as Final Fantasy II in North America.
+= В Северной Америке вышла под названием Final Fantasy II.
+
+Game screen: the experience of each character, with their level, HP and MP
+= Экран игры: опыт каждого персонажа, его уровень, ОЗ и ОМ
+
+Game screen: DP, and the stats and goods of each party member
+= Экран игры: DP, а также характеристики и вещи каждого члена отряда
+
+Lucas
+= Лукас
+
+Duster
+= Дастер
+
+Kumatora
+= Куматора
+
+Boney
+= Бони
+
+Salsa
+= Сальса
+
+DP on hand
+= DP при себе
+
+DP in the bank
+= DP в банке
+
+Slot 1: goods
+= Слот 1: вещи
+
+Slot 2: goods
+= Слот 2: вещи
+
+Game screen: coins and points
+= Экран игры: монеты и очки
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = В этом сохранении есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.
@@ -83201,9 +83467,6 @@ Roast chicken
 Roast beef
 = Ростбиф
 
-Red jewels
-= Красные самоцветы
-
 Sun card
 = Карта солнца
 
@@ -83244,6 +83507,159 @@ A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube 
 = Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) с любого из двух дисков, сохранение GameCube (.gci) или эмулятора Nintendo 64 (.sra или .srm). Здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством.
 
 # src/fmt/pc/first_light.rs
+
+Pineapple
+= Ананас
+
+Rising Sun
+= Восходящее солнце
+
+Flash
+= Вспышка
+
+Scan
+= Скан
+
+Soll
+= Солл
+
+Soll in the bank
+= Солл в банке
+
+Game screen: life, grenades and items
+= Экран игры: здоровье, гранаты и предметы
+
+Game screen: Soll, stats and experience
+= Экран игры: солл, характеристики и опыт
+
+Game screen: stats, status points and skill points
+= Экран игры: характеристики, очки характеристик и очки навыков
+
+Money in the bank
+= Деньги в банке
+
+Solar station
+= Солнечная станция
+
+Neku
+= Неку
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= Экран игры: деньги в банке, солнечная станция и опыт
+
+Game screen: yen, drop rate and each character's bonuses
+= Экран игры: иены, шанс добычи и бонусы каждого персонажа
+
+Game screen: gold in both save slots
+= Экран игры: золото в обоих слотах сохранений
+
+Duelist level
+= Уровень дуэлянта
+
+Deck capacity
+= Вместимость колоды
+
+Game screen: duel points
+= Экран игры: очки дуэли
+
+Game screen: gil and every character's level, experience, HP and MP
+= Экран игры: гилы, уровень, опыт, HP и MP каждого персонажа
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= Экран игры: гилы, уровень, опыт, HP и MP отряда и предметы в сумке
+
+Battle save
+= Сохранение в бою
+
+Slot 1: units
+= Слот 1: юниты
+
+Slot 2: units
+= Слот 2: юниты
+
+Slot 3: units
+= Слот 3: юниты
+
+Game screen: money and units
+= Экран игры: деньги и юниты
+
+Leaves
+= Листья
+
+Petals
+= Лепестки
+
+Dolls
+= Куклы
+
+Devil Horns
+= Рога дьявола
+
+Game screen: money, HP, MP, attack, defense and items
+= Экран игры: деньги, HP, MP, атака, защита и предметы
+
+Game screen: money, HP, SP, attack, defense and items
+= Экран игры: деньги, HP, SP, атака, защита и предметы
+
+Guardian beast experience
+= Опыт зверя-хранителя
+
+Game screen: money, HP and fishing points
+= Экран игры: деньги, HP и очки рыбалки
+
+Game screen: money, and the HP and experience of every character
+= Экран игры: деньги, здоровье и опыт каждого персонажа
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= Экран игры: души, а также предметы и стрелы Саманоскэ в каждом слоте
+
+Soul points
+= Очки душ
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= Экран игры: уровень, сила и очки душ каждого персонажа, оружие и предметы
+
+All characters
+= Все персонажи
+
+All boards
+= Все доски
+
+All outfits
+= Все костюмы
+
+All tricks
+= Все трюки
+
+Game screen: the money of every rider
+= Экран игры: деньги каждого райдера
+
+Game screen: characters, and the boards and outfits of every rider
+= Экран игры: персонажи, доски и костюмы каждого райдера
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= Экран игры: персонажи, трюки, доски и костюмы каждого райдера
+
+Gems collected
+= Собранные самоцветы
+
+Game screen: lives, and the gems and dragonflies of every level
+= Экран игры: жизни, самоцветы и стрекозы каждого уровня
+
+Danger Room credits
+= Кредиты Комнаты опасности
+
+Game screen: the stats and points of every hero, Danger Room credits
+= Экран игры: характеристики и очки каждого героя, кредиты Комнаты опасности
+
+Game screen: the experience of both characters, with their names and levels
+= Экран игры: опыт обоих персонажей, их имена и уровни
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= Экран игры: монеты, а также HP, BP и характеристики обоих братьев в каждом слоте
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save в Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 и соседних папках, по одной на ячейку сохранения. Твой инстинкт, припасы, которые тратят гаджеты, и сложность на последней контрольной точке. Файл index.save рядом остаётся как есть. Сначала закрой игру и отключи для неё Steam Cloud.
@@ -83331,3 +83747,156 @@ Can be played
 
 Won, perfect
 = Пройден идеально
+
+Game screen: every character's level, experience, HP, MP and stats, items and artifacts
+= Экран игры: уровень, опыт, ОЗ, ОМ и характеристики каждого персонажа, предметы и артефакты
+
+A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: уровень, опыт, ОЗ, ОМ и характеристики каждого персонажа, предметы и артефакты.
+
+Game screen: medals, secret codes and the shooting records
+= Экран игры: медали, секретные коды и статистика стрельбы
+
+A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: медали, секретные коды и статистика стрельбы.
+
+Game screen: health, and the items carried and in the item box
+= Экран игры: здоровье, предметы при себе и в ящике
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: здоровье, предметы при себе и в ящике.
+
+Game screen: money, empty cocoons, HP and stats, and every minion's HP and MP
+= Экран игры: деньги, пустые коконы, ОЗ и характеристики, а также ОЗ и ОМ каждого существа
+
+A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: деньги, пустые коконы, ОЗ и характеристики, а также ОЗ и ОМ каждого существа.
+
+Game screen: the acceleration, speed, armor and target avoidance of every driver's car
+= Экран игры: ускорение, скорость, броня и уклонение от наведения машины каждого водителя
+
+A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: ускорение, скорость, броня и уклонение от наведения машины каждого водителя.
+
+Game screen: the zones and boost levels unlocked
+= Экран игры: открытые зоны и уровни ускорения
+
+A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: открытые зоны и уровни ускорения.
+
+Game screen: health, shield and the ammo of every weapon
+= Экран игры: здоровье, щит и боеприпасы для каждого оружия
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: здоровье, щит и боеприпасы для каждого оружия.
+
+Game screen: carrots, and the gears, Acme boxes, boss tokens and characters of every level
+= Экран игры: морковь, а также шестерни, ящики Acme, жетоны боссов и персонажи каждого уровня
+
+A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: морковь, а также шестерни, ящики Acme, жетоны боссов и персонажи каждого уровня.
+
+Game screen: money and the aircraft owned in every slot
+= Экран игры: деньги и самолёты в каждом слоте
+
+A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: деньги и самолёты в каждом слоте.
+
+Game screen: HP, MP, weapons, armor, accessories and items
+= Экран игры: ОЗ, ОМ, оружие, броня, аксессуары и предметы
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: ОЗ, ОМ, оружие, броня, аксессуары и предметы.
+
+Game screen: potch, and every character's level, experience, HP, stats and weapon level
+= Экран игры: потчи, а также уровень, опыт, ОЗ, характеристики и уровень оружия каждого персонажа
+
+A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: потчи, а также уровень, опыт, ОЗ, характеристики и уровень оружия каждого персонажа.
+
+A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: зенни, уровень, опыт, HP, AP и характеристики каждого персонажа, а также предметы, оружие, броня и аксессуары в сумке.
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: здоровье, очки вымирания, боеприпасы и предметы.
+
+Boss token
+= Жетон босса
+
+Acme boxes
+= Ящики Acme
+
+Target avoidance
+= Уклонение от наведения
+
+Secret codes
+= Секретные коды
+
+Yan
+= Ян
+
+Catch
+= Ловля
+
+Counterattack
+= Контратака
+
+Empty cocoons
+= Пустые коконы
+
+Characters found
+= Найденные персонажи
+
+Slot 1: aircraft
+= Слот 1: самолёты
+
+Slot 2: aircraft
+= Слот 2: самолёты
+
+Slot 3: aircraft
+= Слот 3: самолёты
+
+Slot 4: aircraft
+= Слот 4: самолёты
+
+Slot 5: aircraft
+= Слот 5: самолёты
+
+Slot 6: aircraft
+= Слот 6: самолёты
+
+Slot 7: aircraft
+= Слот 7: самолёты
+
+Slot 8: aircraft
+= Слот 8: самолёты
+
+Game screen: HP, AP, power level and the drugs carried
+= Экран игры: ОЗ, AP, уровень силы и имеющиеся препараты
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: ОЗ, AP, уровень силы и имеющиеся препараты.
+
+Drugs
+= Препараты
+
+Head hits
+= Попадания в голову
+
+Torso hits
+= Попадания в туловище
+
+Groin hits
+= Попадания в пах
+
+Left leg hits
+= Попадания в левую ногу
+
+Left arm hits
+= Попадания в левую руку
+
+Right leg hits
+= Попадания в правую ногу
+
+Right arm hits
+= Попадания в правую руку

@@ -1,0 +1,35 @@
+name = "Jade Cocoon (PlayStation)"
+tab = "Player"
+accent = [60, 130, 100]
+kind = "Jade Cocoon save"
+markers = ["/Player/Yan"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP."
+tiles = [
+    ["Yan", "/Player/Yan"],
+    ["HP", "/Player/HP"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Yan", "/Player/Yan"],
+    ["Empty cocoons", "/Player/Empty cocoons"],
+    ["HP", "/Player/HP"],
+    ["Max HP", "/Player/Max HP"],
+    ["Attack", "/Player/Attack"],
+    ["Defense", "/Player/Defense"],
+    ["Magic attack", "/Player/Magic attack"],
+    ["Magic defense", "/Player/Magic defense"],
+    ["Speed", "/Player/Speed"],
+]
+
+[[tables]]
+title = "Minions"
+path = "/Minions"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]

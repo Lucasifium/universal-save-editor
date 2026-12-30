@@ -1,0 +1,159 @@
+!kind|Onimusha Blade Warriors save
+!size|9210
+!slots|3608|2|a00
+!is|2f8|03
+!le|58|u8|3|130|21
+!le|6c|u32|4400|130|21
+!le|78|u32|99999|130|21
+!whole
+!sum|u32|u8|c|9210|8|19210
+%Characters|58|130|Samanosuke=0|Kaede=1|Keijiro=2|Jubei=3|Oyu=4|Kotaro=5|Magoichi=6|Ekei=7|Musashi=8|Kojiro=9|MegaMan EXE=10|MegaMan Zero=11|Grunt=12|Zombie=13|Three-Eyes=14|Marcellus=15|Jujudormah=16|Gogandantess=17|Nobunaga=18|Gargant=19|Juju-Ran=20
+Level|0|u8|0..3
+Experience|10|u32|0..9999
+Attack|14|u32|0..4400
+Defense|18|u32|0..4400
+Magic|1c|u32|0..4400
+Soul points|20|u32|0..99999
+%
+Weapons>Samanosuke: Normal Sword|1949|u8?81
+Weapons>Samanosuke: Raizan|194a|u8?81
+Weapons>Samanosuke: Enryuu|194b|u8?81
+Weapons>Samanosuke: Bishamon Sword|194c|u8?81
+Weapons>Samanosuke: Muramasa|194d|u8?81
+Weapons>Samanosuke: Excalibur|194e|u8?81
+Weapons>Samanosuke: True Shippuu|198e|u8?81
+Weapons>Samanosuke: Blue Saber|198f|u8?81
+Weapons>Samanosuke: Bamboo Sword|19da|u8?81
+Weapons>Kaede: Knife|194f|u8?81
+Weapons>Kaede: Jambiya|1950|u8?81
+Weapons>Kaede: Hocho Masamune|1951|u8?81
+Weapons>Kaede: Sacred Knife|1952|u8?81
+Weapons>Keijiro: Nagamaki|1953|u8?81
+Weapons>Keijiro: Long Nagamaki|1954|u8?81
+Weapons>Keijiro: Ichimonji|1955|u8?81
+Weapons>Keijiro: Blue Dragon|1956|u8?81
+Weapons>Jubei: Yagyu Sword|195a|u8?81
+Weapons>Jubei: Buraitou|195b|u8?81
+Weapons>Jubei: Rekka-Ken|195c|u8?81
+Weapons>Jubei: Dojikiri|195d|u8?81
+Weapons>Jubei: Soshu Masamune|195e|u8?81
+Weapons>Jubei: True Senpumaru|199e|u8?81
+Weapons>Jubei: Red Saber|199f|u8?81
+Weapons>Jubei: Bamboo Sword|19dc|u8?81
+Weapons>Jubei: Bishamon Sword|19a0|u8?81
+Weapons>Oyu: Broad Sword|195f|u8?81
+Weapons>Oyu: Phirangi|1960|u8?81
+Weapons>Oyu: Gladius|1961|u8?81
+Weapons>Oyu: Lion's Heart|1962|u8?81
+Weapons>Oyu: Chinese Combo|19a4|u8?81
+Weapons>Oyu: Bamboo Sword|19dd|u8?81
+Weapons>Kotaro: Kunai|1967|u8?81
+Weapons>Kotaro: Gabishi|1968|u8?81
+Weapons>Kotaro: Roga-Kunai|1969|u8?81
+Weapons>Kotaro: Swordbreaker|196a|u8?81
+Weapons>Kotaro: Dinner Special|19ad|u8?81
+Weapons>Kotaro: Hungry Wolf|19ae|u8?81
+Weapons>Kotaro: Swordeater|19af|u8?81
+Weapons>Magoichi: Tri-Barrel Gun|196b|u8?81
+Weapons>Magoichi: Machine Gun|19b0|u8?81
+Weapons>Magoichi: Beam Rifle|19b1|u8?81
+Weapons>Ekei: Normal Spear|1963|u8?81
+Weapons>Ekei: Houtengeki|1964|u8?81
+Weapons>Ekei: Halberd|1965|u8?81
+Weapons>Ekei: Snake Spear|1966|u8?81
+Weapons>Musashi: Musashi Blade|196c|u8?81
+Weapons>Musashi: Onikiri|196d|u8?81
+Weapons>Musashi: Kansho/Bakuya|196e|u8?81
+Weapons>Musashi: Scallion & Ladle|19b2|u8?81
+Weapons>Musashi: Raiden|19b3|u8?81
+Weapons>Musashi: Bakuen|19b4|u8?81
+Weapons>Musashi: Suzukaze|19b5|u8?81
+Weapons>Musashi: Basara|19b6|u8?81
+Weapons>Musashi: W Saber|1a02|u8?81
+Weapons>Kojiro: Nagamitsu|196f|u8?81
+Weapons>Kojiro: Kogitsunemaru|1970|u8?81
+Weapons>Kojiro: Death Bringer|1971|u8?81
+Weapons>Kojiro: Raizan|19b7|u8?81
+Weapons>Kojiro: Enryuu|19b8|u8?81
+Weapons>Kojiro: True Shippuu|19b9|u8?81
+Weapons>Kojiro: Bishamon Sword|19bb|u8?81
+Weapons>Kojiro: Blue Saber|19ba|u8?81
+Weapons>Kojiro: Bamboo Sword|19de|u8?81
+Weapons>MegaMan EXE: Long Sword|19d5|u8?81
+Weapons>MegaMan EXE: Muramasa Blade|19d6|u8?81
+Weapons>MegaMan EXE: Paladin Sword|19d7|u8?81
+Weapons>MegaMan Zero: Z-Weapon 1|19d8|u8?81
+Weapons>MegaMan Zero: Z-Weapon 2|19d9|u8?81
+Weapons>Grunt: Katana|1957|u8?81
+Weapons>Grunt: Nodachi|1958|u8?81
+Weapons>Grunt: Dotanuki|1959|u8?81
+Weapons>Grunt: Blue Saber|19d0|u8?81
+Weapons>Grunt: Bamboo Sword|19db|u8?81
+Weapons>Zombie: Broken Nodachi|1972|u8?81
+Weapons>Zombie: Nobunaga Sword|1973|u8?81
+Weapons>Zombie: Blood Sword|1974|u8?81
+Weapons>Zombie: Bamboo Sword|19df|u8?81
+Weapons>Three-Eyes: Arm Blade|1975|u8?81
+Weapons>Three-Eyes: Yin-Yang Claws|1976|u8?81
+Weapons>Three-Eyes: Adam Eve Claws|1977|u8?81
+Weapons>Three-Eyes: Life and Death|19ef|u8?81
+Weapons>Marcellus: Man Killer|1978|u8?81
+Weapons>Marcellus: Oni's Bane|197a|u8?81
+Weapons>Marcellus: Extinction|197c|u8?81
+Weapons>Marcellus: Horse Killer|1979|u8?81
+Weapons>Marcellus: Claymore|197b|u8?81
+Weapons>Marcellus: Despair|197d|u8?81
+Weapons>Marcellus: Oni Splitter|198b|u8?81
+Weapons>Marcellus: Morning Star|198c|u8?81
+Weapons>Marcellus: Metal Club|19c4|u8?81
+Weapons>Marcellus: Rhomphair|198d|u8?81
+Weapons>Jujudormah: Spring Tide|197e|u8?81
+Weapons>Jujudormah: Grace|197f|u8?81
+Weapons>Gogandantess: Oni Slayer|1982|u8?81
+Weapons>Gogandantess: Oni Eater|1983|u8?81
+Weapons>Gogandantess: Red Saber|19cb|u8?81
+Weapons>Gogandantess: Bamboo Sword|19e1|u8?81
+Weapons>Nobunaga: Heshikiri|1984|u8?81
+Weapons>Nobunaga: Provider|1985|u8?81
+Weapons>Nobunaga: Red Saber|1999|u8?81
+Weapons>Nobunaga: Bamboo Sword|19e2|u8?81
+Weapons>Gargant: Garblade|1986|u8?81
+Weapons>Juju-Ran: Beauty|1980|u8?81
+Weapons>Juju-Ran: Patriarch|1981|u8?81
+Weapons>Juju-Ran: Bamboo Sword|19e0|u8?81
+Items>Anti-Shell 1|1a13|u8?81
+Items>Anti-Shell 2|1a14|u8?81
+Items>Anti-Shell 3|1a15|u8?81
+Items>Purity Charm 1|1a16|u8?81
+Items>Purity Charm 2|1a17|u8?81
+Items>Purity Charm 3|1a18|u8?81
+Items>Red Rosary|1a19|u8?81
+Items>Blue Rosary|1a1a|u8?81
+Items>Green Rosary|1a1b|u8?81
+Items>Yellow Rosary|1a1c|u8?81
+Items>Yang Soul 1|1a1d|u8?81
+Items>Yang Soul 2|1a1e|u8?81
+Items>Yin Soul 1|1a1f|u8?81
+Items>Yin Soul 2|1a20|u8?81
+Items>Red Necklace|1a21|u8?81
+Items>Blue Necklace|1a22|u8?81
+Items>Green Necklace|1a23|u8?81
+Items>Purple Necklace|1a24|u8?81
+Items>Orange Necklace|1a25|u8?81
+Items>White Necklace 1|1a26|u8?81
+Items>White Necklace 2|1a27|u8?81
+Items>Black Necklace 1|1a28|u8?81
+Items>Black Necklace 2|1a29|u8?81
+Items>Sacred Gem 1|1a2a|u8?81
+Items>Sacred Gem 2|1a2b|u8?81
+Items>Sacred Gem 3|1a2c|u8?81
+Items>Gold Chicken|1a2d|u8?81
+Items>Bell of Warding|1a2e|u8?81
+Items>Exorcism Flute|1a2f|u8?81
+Items>Oni Incense 1|1a30|u8?81
+Items>Oni Incense 2|1a31|u8?81
+Items>Oni Incense 3|1a32|u8?81
+Items>Seiryu Scroll|1a33|u8?81
+Items>Byakko Scroll|1a34|u8?81
+Items>Suzaku Scroll|1a35|u8?81
+Items>Genbu Scroll|1a36|u8?81

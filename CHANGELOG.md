@@ -2,6 +2,65 @@
 
 ## Unreleased
 
+- New game: Mario Tennis: Power Tour for the Game Boy Advance (the experience of both characters, with their names and levels).
+- New game: Mario Golf: Advance Tour for the Game Boy Advance (the experience of both characters, with their names and levels).
+- New game: Mario & Luigi: Superstar Saga for the Game Boy Advance (coins, and the HP, BP and stats of both brothers in each save slot).
+- New game: X-Men Legends for the PlayStation 2 (the stats and points of every hero, Danger Room credits).
+- New game: Spyro: Enter the Dragonfly for the PlayStation 2 (lives, and the gems and dragonflies of every level).
+- Need for Speed: Underground 2 saves from the PlayStation 2 now open too (career money).
+- New game: Dynasty Warriors 5 for the PlayStation 2 (every officer's stats and points, items).
+- New game: SSX 3 for the PlayStation 2 and the GameCube (the money of every rider).
+- New game: SSX Tricky for the PlayStation 2 and the GameCube (characters, and the tricks, boards and outfits of every rider).
+- New game: SSX for the PlayStation 2 (characters, and the boards and outfits of every rider).
+- New game: Onimusha Blade Warriors for the PlayStation 2 (the level, strength and soul points of every character, weapons and items).
+- New game: Onimusha 3: Demon Siege for the PlayStation 2 (souls, and Samanosuke's items and arrows in each slot).
+- New game: Wild Arms 3 for the PlayStation 2 (money, and the HP and experience of every character).
+- New game: Summon Night: Swordcraft Story 2 for the Game Boy Advance (money, HP and fishing points).
+- New game: Summon Night: Swordcraft Story for the Game Boy Advance (money, experience and items).
+- New game: Shaman King: Master of Spirits 2 for the Game Boy Advance (money, HP, SP, attack, defense and four items).
+- New game: Shaman King: Master of Spirits for the Game Boy Advance (yen, HP, MP, attack, defense and three items).
+- New game: Harvest Moon: More Friends of Mineral Town for the Game Boy Advance (gold).
+- New game: Tactics Ogre: The Knight of Lodis for the Game Boy Advance (money, unit levels, HP and MP).
+- New game: Zone of the Enders: The Fist of Mars for the Game Boy Advance (money).
+- New game: Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel for the Game Boy Advance (duel points).
+- New game: Yu-Gi-Oh! Reshef of Destruction for the Game Boy Advance (money).
+- New game: Yu-Gi-Oh! The Sacred Cards for the Game Boy Advance (money).
+- New game: Final Fantasy VI Advance for the Game Boy Advance (gil, level, experience, HP and MP).
+- New game: Final Fantasy V Advance for the Game Boy Advance (gil, level, experience, HP, MP and items).
+- New game: Breath of Fire II for the Game Boy Advance (money, experience, HP, AP and stats).
+- New game: Breath of Fire for the Game Boy Advance (gold, level, HP and AP).
+- New game: Brain Lord for the Super Nintendo (gold).
+- New game: Zoids Legacy for the Game Boy Advance (money).
+- New game: The World Ends with You for the Nintendo DS (yen, drop rate and each character's bonuses).
+- New game: Lunar Knights for the Nintendo DS (money in the bank, solar station and experience).
+- New game: Shining Soul II for the Game Boy Advance (stats, status points and skill points).
+- New game: Boktai 2: Solar Boy Django for the Game Boy Advance (Soll, stats and experience).
+- New game: Boktai: The Sun Is in Your Hand for the Game Boy Advance (life, grenades and items).
+- New game: Advance Wars 2: Black Hole Rising for the Game Boy Advance (coins and points).
+- New game: Mother 3 for the Game Boy Advance (DP, stats and goods).
+- New game: FEDA: The Emblem of Justice for the Super Nintendo (each character's experience).
+- New game: Final Fantasy IV for the Super Nintendo (gil, experience, HP, MP and stats).
+- New game: Parasite Eve II for the PlayStation (EXP, BP, parasite energies and ammo).
+- New game: Spyro: Year of the Dragon for the PlayStation (gems, dragon eggs and open levels).
+- New game: Spyro 2: Ripto's Rage! for the PlayStation (gems, orbs, open levels and moves).
+- New game: Monster Rancher 2 for the PlayStation (money, items and your monsters' stats).
+- New game: Miracle Warriors for the Master System (guilders and herbs).
+- New game: StarTropics for the NES (heart containers).
+- New game: Lunar: Dragon Song for the Nintendo DS (silver, and the HP, MP and stats of every hero).
+- New game: Live A Live for the Super Nintendo (HP and stats of every hero).
+- New game: Illusion of Gaia for the Super Nintendo (HP, strength, defense, dark gems and red jewels).
+- New game: From the Abyss for the Nintendo DS (Lufia, level, HP, SP and items).
+- New game: InuYasha: Secret of the Divine Jewel for the Nintendo DS (Mon, and every character's HP, EP and stats).
+- New game: Naruto: Path of the Ninja for the Nintendo DS (Ryo, health and chakra).
+- New game: Ape Escape for the PlayStation (lives, gold triangles and finished levels).
+- New game: Dragon View for the Super Nintendo (Jade, fruit, scales and found items).
+- New game: Star Ocean for the Super Nintendo (HP and MP of every character).
+- New game: Star Fox Command for the Nintendo DS (unlocked endings and top records).
+- New game: Monster Rancher Advance 2 for the Game Boy Advance (gold, your monster's stats and fame).
+- New game: Monster Rancher Advance for the Game Boy Advance (gold, your monster's stats and wins, and items).
+- New game: WWF No Mercy for the Nintendo 64 (the names of created wrestlers on a Controller Pak).
+- New game: Yu-Gi-Oh! Forbidden Memories for the PlayStation (starchips, the deck, the cards in the chest, and Free Duel records).
+- New game: Super Mario 64 DS for the Nintendo DS (characters, the stars and coin record of every course, and cannons).
 - Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
 - Terraria: characters saved by version 1.3.0 open on the game screen too.
 - Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.
@@ -215,7 +274,7 @@
 - New game: Breath of Fire: Dragon Quarter (PlayStation 2) (zenny, party experience, the D-Counter, and the level and stats of every character).
 - New game: Bujingai: The Forsaken City (PlayStation 2) (the level of Lau Wong's swords, health, spells and defense).
 - New game: Cool Boarders 2001 (PlayStation 2) (the speed, jumping, strength and stamina of every rider).
-- New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives of each slot).
+- New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives, crystals and gems of each slot).
 - New game: Dance Dance Revolution SuperNOVA (PlayStation 2) (the shop points).
 - New game: Doraemon: The Revenge of Giga Zombie (NES) (gold and every character's level and HP).
 - New game: Dragon Quest IV: Chapters of the Chosen (DS) (every character's level, HP and MP).
@@ -945,6 +1004,20 @@
 - New game: Yoshi's Island: Super Mario Advance 3 (GBA, emulator saves) (your lives, and the score of every level and whether it is finished).
 - New game: Yoshi's Island DS (DS, emulator saves) (your lives, and the score of every level you have finished).
 - New game: Tobu Tobu Girl (Game Boy, emulator saves) (the best scores and times of every level and of the infinite mode).
+- New game: Arc the Lad for the PlayStation (every character's level, experience, HP, MP and stats, items and artifacts).
+- New game: Medal of Honor for the PlayStation (medals, secret codes and the shooting records).
+- New game: Covert Ops: Nuclear Dawn for the PlayStation (health, and the items carried and in the item box).
+- New game: Jade Cocoon for the PlayStation (money, empty cocoons, HP and stats, and every minion's HP and MP).
+- New game: Vigilante 8: 2nd Offense for the PlayStation (the acceleration, speed, armor and target avoidance of every driver's car).
+- New game: Omega Boost for the PlayStation (the zones and boost levels unlocked).
+- New game: C-12: Final Resistance for the PlayStation (health, shield and the ammo of every weapon).
+- New game: Bugs Bunny & Taz: Time Busters for the PlayStation (carrots, and the gears, Acme boxes, boss tokens and characters of every level).
+- New game: Ace Combat 2 for the PlayStation (money and the aircraft owned in every slot).
+- New game: King's Field for the PlayStation (HP, MP, weapons, armor, accessories and items).
+- New game: Suikoden for the PlayStation (potch, and every character's level, experience, HP, stats and weapon level).
+- New game: Breath of Fire IV for the PlayStation (Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag).
+- New game: Dino Crisis 2 for the PlayStation (health, extinction points, ammo and items).
+- New game: Galerians for the PlayStation (HP, AP, power level and the drugs carried).
 - Jak and Daxter, Jak II, Jak 3 and Sly Cooper and the Thievius Raccoonus: PS Vita saves open too.
 - Trails from Zero: Switch saves open too.
 - Skies of Arcadia and Skies of Arcadia Legends: unused placeholder entries are no longer listed.

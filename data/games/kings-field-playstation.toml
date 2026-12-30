@@ -1,0 +1,49 @@
+name = "King's Field (PlayStation)"
+tab = "Player"
+accent = [110, 90, 70]
+kind = "King's Field save"
+markers = ["/Player/HP", "/Items/Earth Herb"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items."
+tiles = [
+    ["HP", "/Player/HP"],
+    ["MP", "/Player/MP"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["HP", "/Player/HP"],
+    ["Max HP", "/Player/Max HP"],
+    ["MP", "/Player/MP"],
+    ["Max MP", "/Player/Max MP"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [["Amount", ""]]
+
+[[tables]]
+title = "Armor"
+path = "/Armor"
+name = []
+cols = [["Amount", ""]]
+
+[[tables]]
+title = "Accessories"
+path = "/Accessories"
+name = []
+cols = [["Amount", ""]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Amount", ""]]
+
+[[tables]]
+title = "Key items"
+path = "/Key items"
+name = []
+cols = [["Amount", ""]]

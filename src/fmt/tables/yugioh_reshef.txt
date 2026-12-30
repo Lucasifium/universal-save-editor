@@ -1,0 +1,10 @@
+!kind|Yu-Gi-Oh! Reshef of Destruction save
+!size|8000
+!size|10000
+!is|0|003032313032345f444d385f4b43454a
+!is|758|00000000
+!sum|u16|u8|40|401c|401e
+!copy|3fe0|3fe0|1|40
+Money|754|u32|0..99999999
+Duelist level|3c6|u32|-
+Deck capacity|3c2|u32|-

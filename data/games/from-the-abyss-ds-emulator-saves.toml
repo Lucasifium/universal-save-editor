@@ -1,0 +1,39 @@
+name = "From the Abyss (DS, emulator saves)"
+tab = "Character"
+accent = [80, 60, 140]
+kind = "From the Abyss save"
+markers = ["/Lufia", "/Status points"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["SP", "/SP"],
+    ["Status points", "/Status points"],
+    ["Lufia", "/Lufia"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Stat 1", "/Stat 1"],
+    ["Stat 2", "/Stat 2"],
+    ["Stat 3", "/Stat 3"],
+    ["Stat 4", "/Stat 4"],
+    ["Stat 5", "/Stat 5"],
+    ["Stat 6", "/Stat 6"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Item", "/Item"]]
+
+[[tables]]
+title = "Storage"
+path = "/Storage"
+name = []
+cols = [["Item", "/Item"]]

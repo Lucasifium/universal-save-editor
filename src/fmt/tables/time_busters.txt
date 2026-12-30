@@ -1,0 +1,65 @@
+!kind|Bugs Bunny & Taz: Time Busters save
+!size|2000
+!slots|300|3|300
+!not|4|u32
+!le|58|u16|100
+Player>Carrots|58|u16|0..100
+Levels>Golden City>Gears|5c|u16|0..500
+Levels>Golden City>Acme boxes|be|u8|0..5
+Levels>Golden City>Boss token|d2|u8|0..1
+Levels>Golden City>Characters found|e6|u8|0..2
+Levels>Baboon Realm>Gears|5e|u16|0..500
+Levels>Baboon Realm>Acme boxes|bf|u8|0..5
+Levels>Baboon Realm>Boss token|d3|u8|0..1
+Levels>Baboon Realm>Characters found|e7|u8|0..2
+Levels>Sacred Ride>Gears|60|u16|0..200
+Levels>Sacred Ride>Acme boxes|c0|u8|0..5
+Levels>Sacred Ride>Boss token|d4|u8|0..1
+Levels>Sam's Temple>Gears|62|u16|0..300
+Levels>Sam's Temple>Acme boxes|c1|u8|0..5
+Levels>Sam's Temple>Characters found|e8|u8|0..1
+Levels>Shore Village>Gears|64|u16|0..500
+Levels>Shore Village>Acme boxes|c2|u8|0..5
+Levels>Shore Village>Boss token|d5|u8|0..1
+Levels>Shore Village>Characters found|e9|u8|0..2
+Levels>Moon Valley>Gears|66|u16|0..300
+Levels>Moon Valley>Acme boxes|c3|u8|0..5
+Levels>Moon Valley>Boss token|d6|u8|0..1
+Levels>Moon Valley>Characters found|ea|u8|0..2
+Levels>Shield Race>Gears|68|u16|0..200
+Levels>Shield Race>Acme boxes|c4|u8|0..5
+Levels>Shield Race>Boss token|d7|u8|0..1
+Levels>Elmer's Domain>Gears|6a|u16|0..500
+Levels>Elmer's Domain>Acme boxes|c5|u8|0..5
+Levels>Elmer's Domain>Characters found|eb|u8|0..1
+Levels>Sunset Alleys>Gears|6c|u16|0..500
+Levels>Sunset Alleys>Acme boxes|c6|u8|0..5
+Levels>Sunset Alleys>Boss token|d8|u8|0..1
+Levels>Sunset Alleys>Characters found|ec|u8|0..2
+Levels>Royal Gardens>Gears|6e|u16|0..400
+Levels>Royal Gardens>Acme boxes|c7|u8|0..5
+Levels>Royal Gardens>Boss token|d9|u8|0..1
+Levels>Royal Gardens>Characters found|ed|u8|0..2
+Levels>Carpet Chase>Gears|70|u16|0..300
+Levels>Carpet Chase>Acme boxes|c8|u8|0..5
+Levels>Carpet Chase>Boss token|da|u8|0..1
+Levels>Babba's Cave>Gears|72|u16|0..300
+Levels>Babba's Cave>Acme boxes|c9|u8|0..5
+Levels>Babba's Cave>Characters found|ee|u8|0..1
+Levels>Ghost Town>Gears|74|u16|0..500
+Levels>Ghost Town>Acme boxes|ca|u8|0..5
+Levels>Ghost Town>Boss token|db|u8|0..1
+Levels>Ghost Town>Characters found|ef|u8|0..2
+Levels>Zoovania>Gears|76|u16|0..500
+Levels>Zoovania>Acme boxes|cb|u8|0..5
+Levels>Zoovania>Boss token|dc|u8|0..1
+Levels>Zoovania>Characters found|f0|u8|0..2
+Levels>Haunted River>Gears|78|u16|0..300
+Levels>Haunted River>Acme boxes|cc|u8|0..5
+Levels>Haunted River>Boss token|dd|u8|0..1
+Levels>Count's Castle>Gears|7a|u16|0..200
+Levels>Count's Castle>Acme boxes|cd|u8|0..5
+Levels>Count's Castle>Characters found|f1|u8|0..1
+!whole
+!is|4|826182958287829381408195814082738281829a8146
+!signed|u32|u8|204|300|200

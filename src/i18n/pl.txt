@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = W ekwipunku jest tylko {0} wolnych miejsc.
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = Znak porozumienia
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = Niespotkane
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = Wyczyść presję łowiecką
@@ -79057,8 +79053,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Szybki wyścig
 
-Game screen: the lives of each slot
-= Ekran gry: życia w każdym slocie
+Game screen: the lives, crystals and gems of each slot
+= Ekran gry: życia, kryształy i klejnoty w każdym slocie
 
 Game screen: the notebooks, old books, photos and maps found
 = Ekran gry: znalezione notatniki, stare księgi, zdjęcia i mapy
@@ -82758,6 +82754,231 @@ Race track {0}
 Storage chest
 = Skrzynia
 
+Gold triangles
+= Złote trójkąty
+
+Jade
+= Jadeit
+
+Scales
+= Łuski
+
+Monster
+= Potwór
+
+Top records
+= Najlepsze wyniki
+
+Mario unlocked
+= Mario odblokowany
+
+Luigi unlocked
+= Luigi odblokowany
+
+Wario unlocked
+= Wario odblokowany
+
+Star 7
+= Gwiazdka 7
+
+Slot 1: courses
+= Slot 1: trasy
+
+Slot 2: courses
+= Slot 2: trasy
+
+Slot 3: courses
+= Slot 3: trasy
+
+Slot 1: cannons
+= Slot 1: armaty
+
+Slot 2: cannons
+= Slot 2: armaty
+
+Slot 3: cannons
+= Slot 3: armaty
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= Stworzeni zapaśnicy z Controller Pak (.mpk lub .n64 z DexDrive) albo z połączonego pliku emulatora (.srm).
+
+A PlayStation save, on a memory card or as a single file.
+= Zapis z PlayStation, na karcie pamięci albo jako osobny plik.
+
+Starchips
+= Gwiezdne żetony
+
+Free Duel
+= Wolny pojedynek
+
+Game screen: lives, gold triangles and the state of every level
+= Ekran gry: życia, złote trójkąty i stan każdego poziomu
+
+Game screen: Jade, fruit, scales and the items you have found
+= Ekran gry: jadeit, owoce, łuski i znalezione przedmioty
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= Ekran gry: Lufia, poziom, HP, SP oraz noszone i przechowywane przedmioty
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= Ekran gry: HP, siła, obrona, mroczne klejnoty i czerwone klejnoty w każdym slocie
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= Ekran gry: mony oraz doświadczenie, HP, EP i statystyki każdej postaci
+
+Game screen: HP and stats of every hero in each save slot
+= Ekran gry: HP i statystyki każdego bohatera w każdym slocie
+
+Game screen: gold, your monster's stats and wins, and every item
+= Ekran gry: złoto, statystyki i zwycięstwa potwora oraz wszystkie przedmioty
+
+Game screen: gold and your monster's stats and fame
+= Ekran gry: złoto oraz statystyki i sława potwora
+
+Game screen: Ryo, and the health and chakra of your ninja
+= Ekran gry: ryo oraz zdrowie i chakra twoich ninja
+
+Game screen: the unlocked endings and the top record of every stage
+= Ekran gry: odblokowane zakończenia i najlepszy wynik każdej misji
+
+Game screen: HP and MP of every character
+= Ekran gry: HP i MP każdej postaci
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= Ekran gry: dla każdego z trzech plików postacie, gwiazdki i rekord monet każdej trasy oraz otwarte armaty
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= Ekran gry: imiona i pseudonimy ringowe stworzonych zapaśników z Controller Pak, dla każdego z czterech strojów
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= Ekran gry: gwiezdne żetony, talia, każda karta w skrzyni oraz wygrane i przegrane w wolnym pojedynku
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= Lufia
+
+Mon
+= Mony
+
+Max PW
+= Maks. PW
+
+Max CN
+= Maks. CN
+
+Max IQ
+= Maks. IQ
+
+Status points
+= Punkty statystyk
+
+Stat 1
+= Statystyka 1
+
+Stat 2
+= Statystyka 2
+
+Stat 3
+= Statystyka 3
+
+Stat 4
+= Statystyka 4
+
+Stat 5
+= Statystyka 5
+
+Stat 6
+= Statystyka 6
+
+Red jewels
+= Czerwone klejnoty
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Ekran gry: srebro oraz HP, MP i statystyki każdego bohatera w każdym slocie
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 lub .srm (Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Ekran gry: guldeny i zioła oraz liczba każdego przedmiotu
+
+Game screen: heart containers and lives in each save slot
+= Ekran gry: pojemniki serc i życia w każdym slocie
+
+Guilders (tens)
+= Guldeny (dziesiątki)
+
+Spheres
+= Kule
+
+Nuts
+= Orzechy
+
+A Master System save from an emulator.
+= Zapis z Master System z emulatora.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Ekran gry: pieniądze, przedmioty oraz statystyki i sława potworów na ranczu i w zamrażarce
+
+Breeder
+= Hodowca
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Ekran gry: klejnoty i kule każdego poziomu, otwarte poziomy i poznane ruchy w każdym slocie
+
+Slot 1: gems
+= Slot 1: klejnoty
+
+Slot 1: orbs
+= Slot 1: kule
+
+Slot 1: open levels
+= Slot 1: otwarte poziomy
+
+Slot 2: gems
+= Slot 2: klejnoty
+
+Slot 2: orbs
+= Slot 2: kule
+
+Slot 2: open levels
+= Slot 2: otwarte poziomy
+
+Slot 3: gems
+= Slot 3: klejnoty
+
+Slot 3: orbs
+= Slot 3: kule
+
+Slot 3: open levels
+= Slot 3: otwarte poziomy
+
+All orbs
+= Wszystkie kule
+
+Headbash
+= Uderzenie głową
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Ekran gry: klejnoty i smocze jaja każdego poziomu oraz otwarte poziomy w każdym slocie
+
+Slot 1: eggs
+= Slot 1: jaja
+
+Slot 2: eggs
+= Slot 2: jaja
+
+Slot 3: eggs
+= Slot 3: jaja
+
+All eggs
+= Wszystkie jaja
+
 kind
 = rodzaj
 
@@ -82793,6 +83014,51 @@ Sled
 
 Mirror
 = Lustro
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= Ekran gry: EXP, BP i poziomy energii pasożytniczych Ayi oraz noszona amunicja
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= Ekran gry: gile oraz doświadczenie, HP, MP i statystyki każdego członka drużyny
+
+Known as Final Fantasy II in North America.
+= W Ameryce Północnej znana jako Final Fantasy II.
+
+Game screen: the experience of each character, with their level, HP and MP
+= Ekran gry: doświadczenie każdej postaci oraz jej poziom, PŻ i PM
+
+Game screen: DP, and the stats and goods of each party member
+= Ekran gry: DP oraz statystyki i przedmioty każdego członka drużyny
+
+Lucas
+= Lucas
+
+Duster
+= Duster
+
+Kumatora
+= Kumatora
+
+Boney
+= Boney
+
+Salsa
+= Salsa
+
+DP on hand
+= DP przy sobie
+
+DP in the bank
+= DP w banku
+
+Slot 1: goods
+= Slot 1: przedmioty
+
+Slot 2: goods
+= Slot 2: przedmioty
+
+Game screen: coins and points
+= Ekran gry: monety i punkty
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Ten zapis zawiera sumę kontrolną gry, której edytor nie potrafi obliczyć na nowo, więc można go tylko przeglądać.
@@ -83205,9 +83471,6 @@ Roast chicken
 Roast beef
 = Pieczeń wołowa
 
-Red jewels
-= Czerwone klejnoty
-
 Sun card
 = Karta słońca
 
@@ -83248,6 +83511,159 @@ A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube 
 = Zapis z PlayStation (karta pamięci, .mcs, .psx lub .psv) z dowolnej z dwóch płyt, zapis z GameCube (.gci) albo z emulatora Nintendo 64 (.sra lub .srm). Zdrowie, ekwipunek i wszystkie 64 miejsca skrzyni z przedmiotem i liczbą.
 
 # src/fmt/pc/first_light.rs
+
+Pineapple
+= Ananas
+
+Rising Sun
+= Wschodzące słońce
+
+Flash
+= Błysk
+
+Scan
+= Skan
+
+Soll
+= Soll
+
+Soll in the bank
+= Soll w banku
+
+Game screen: life, grenades and items
+= Ekran gry: życie, granaty i przedmioty
+
+Game screen: Soll, stats and experience
+= Ekran gry: Soll, statystyki i doświadczenie
+
+Game screen: stats, status points and skill points
+= Ekran gry: statystyki, punkty statystyk i punkty umiejętności
+
+Money in the bank
+= Pieniądze w banku
+
+Solar station
+= Stacja słoneczna
+
+Neku
+= Neku
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= Ekran gry: pieniądze w banku, stacja słoneczna i doświadczenie
+
+Game screen: yen, drop rate and each character's bonuses
+= Ekran gry: jeny, szansa na łup i premie każdej postaci
+
+Game screen: gold in both save slots
+= Ekran gry: złoto w obu slotach zapisu
+
+Duelist level
+= Poziom pojedynkowicza
+
+Deck capacity
+= Pojemność talii
+
+Game screen: duel points
+= Ekran gry: punkty pojedynku
+
+Game screen: gil and every character's level, experience, HP and MP
+= Ekran gry: gil oraz poziom, doświadczenie, HP i MP każdej postaci
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= Ekran gry: gil, poziom, doświadczenie, HP i MP drużyny oraz przedmioty w torbie
+
+Battle save
+= Zapis z bitwy
+
+Slot 1: units
+= Slot 1: jednostki
+
+Slot 2: units
+= Slot 2: jednostki
+
+Slot 3: units
+= Slot 3: jednostki
+
+Game screen: money and units
+= Ekran gry: pieniądze i jednostki
+
+Leaves
+= Liście
+
+Petals
+= Płatki
+
+Dolls
+= Lalki
+
+Devil Horns
+= Diabelskie rogi
+
+Game screen: money, HP, MP, attack, defense and items
+= Ekran gry: pieniądze, HP, MP, atak, obrona i przedmioty
+
+Game screen: money, HP, SP, attack, defense and items
+= Ekran gry: pieniądze, HP, SP, atak, obrona i przedmioty
+
+Guardian beast experience
+= Doświadczenie bestii strażniczej
+
+Game screen: money, HP and fishing points
+= Ekran gry: pieniądze, HP i punkty wędkarskie
+
+Game screen: money, and the HP and experience of every character
+= Ekran gry: pieniądze oraz PZ i doświadczenie każdej postaci
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= Ekran gry: dusze oraz przedmioty i strzały Samanosukego w każdym slocie
+
+Soul points
+= Punkty dusz
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= Ekran gry: poziom, siła i punkty dusz każdej postaci, broń i przedmioty
+
+All characters
+= Wszystkie postacie
+
+All boards
+= Wszystkie deski
+
+All outfits
+= Wszystkie stroje
+
+All tricks
+= Wszystkie triki
+
+Game screen: the money of every rider
+= Ekran gry: pieniądze każdego zawodnika
+
+Game screen: characters, and the boards and outfits of every rider
+= Ekran gry: postacie oraz deski i stroje każdego zawodnika
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= Ekran gry: postacie oraz triki, deski i stroje każdego zawodnika
+
+Gems collected
+= Zebrane klejnoty
+
+Game screen: lives, and the gems and dragonflies of every level
+= Ekran gry: życia oraz klejnoty i ważki na każdym poziomie
+
+Danger Room credits
+= Kredyty Sali Zagrożeń
+
+Game screen: the stats and points of every hero, Danger Room credits
+= Ekran gry: statystyki i punkty każdego bohatera, kredyty Sali Zagrożeń
+
+Game screen: the experience of both characters, with their names and levels
+= Ekran gry: doświadczenie obu postaci wraz z imionami i poziomami
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= Ekran gry: monety oraz HP, PB i statystyki obu braci w każdym miejscu zapisu
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save w Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 i sąsiednich folderach, jeden folder na każdy slot zapisu. Twój instynkt, zapasy zużywane przez gadżety i poziom trudności w ostatnim punkcie kontrolnym. Plik index.save obok zostaje bez zmian. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
@@ -83335,3 +83751,156 @@ Can be played
 
 Won, perfect
 = Wygrany perfekcyjnie
+
+Game screen: every character's level, experience, HP, MP and stats, items and artifacts
+= Ekran gry: poziom, doświadczenie, PŻ, PM i statystyki każdej postaci, przedmioty i artefakty
+
+A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: poziom, doświadczenie, PŻ, PM i statystyki każdej postaci, przedmioty i artefakty.
+
+Game screen: medals, secret codes and the shooting records
+= Ekran gry: medale, tajne kody i statystyki strzelania
+
+A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: medale, tajne kody i statystyki strzelania.
+
+Game screen: health, and the items carried and in the item box
+= Ekran gry: zdrowie oraz przedmioty noszone i te w skrzyni
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: zdrowie oraz przedmioty noszone i te w skrzyni.
+
+Game screen: money, empty cocoons, HP and stats, and every minion's HP and MP
+= Ekran gry: pieniądze, puste kokony, PŻ i statystyki oraz PŻ i PM każdego sługi
+
+A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pieniądze, puste kokony, PŻ i statystyki oraz PŻ i PM każdego sługi.
+
+Game screen: the acceleration, speed, armor and target avoidance of every driver's car
+= Ekran gry: przyspieszenie, prędkość, pancerz i unikanie namierzania auta każdego kierowcy
+
+A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: przyspieszenie, prędkość, pancerz i unikanie namierzania auta każdego kierowcy.
+
+Game screen: the zones and boost levels unlocked
+= Ekran gry: odblokowane strefy i poziomy dopalacza
+
+A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: odblokowane strefy i poziomy dopalacza.
+
+Game screen: health, shield and the ammo of every weapon
+= Ekran gry: zdrowie, tarcza i amunicja do każdej broni
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: zdrowie, tarcza i amunicja do każdej broni.
+
+Game screen: carrots, and the gears, Acme boxes, boss tokens and characters of every level
+= Ekran gry: marchewki oraz zębatki, skrzynie Acme, żetony bossów i postacie z każdego poziomu
+
+A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: marchewki oraz zębatki, skrzynie Acme, żetony bossów i postacie z każdego poziomu.
+
+Game screen: money and the aircraft owned in every slot
+= Ekran gry: pieniądze i posiadane samoloty w każdym slocie
+
+A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pieniądze i posiadane samoloty w każdym slocie.
+
+Game screen: HP, MP, weapons, armor, accessories and items
+= Ekran gry: PŻ, PM, broń, zbroje, akcesoria i przedmioty
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: PŻ, PM, broń, zbroje, akcesoria i przedmioty.
+
+Game screen: potch, and every character's level, experience, HP, stats and weapon level
+= Ekran gry: potch oraz poziom, doświadczenie, PŻ, statystyki i poziom broni każdej postaci
+
+A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: potch oraz poziom, doświadczenie, PŻ, statystyki i poziom broni każdej postaci.
+
+A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: zenny, poziom, doświadczenie, HP, AP i cechy każdej postaci oraz przedmioty, broń, pancerze i akcesoria w torbie.
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: zdrowie, punkty wymierania, amunicja i przedmioty.
+
+Boss token
+= Żeton bossa
+
+Acme boxes
+= Skrzynie Acme
+
+Target avoidance
+= Unikanie namierzania
+
+Secret codes
+= Tajne kody
+
+Yan
+= Yan
+
+Catch
+= Chwytanie
+
+Counterattack
+= Kontratak
+
+Empty cocoons
+= Puste kokony
+
+Characters found
+= Odnalezione postacie
+
+Slot 1: aircraft
+= Slot 1: samoloty
+
+Slot 2: aircraft
+= Slot 2: samoloty
+
+Slot 3: aircraft
+= Slot 3: samoloty
+
+Slot 4: aircraft
+= Slot 4: samoloty
+
+Slot 5: aircraft
+= Slot 5: samoloty
+
+Slot 6: aircraft
+= Slot 6: samoloty
+
+Slot 7: aircraft
+= Slot 7: samoloty
+
+Slot 8: aircraft
+= Slot 8: samoloty
+
+Game screen: HP, AP, power level and the drugs carried
+= Ekran gry: PŻ, AP, poziom mocy i noszone środki
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: PŻ, AP, poziom mocy i noszone środki.
+
+Drugs
+= Środki
+
+Head hits
+= Trafienia w głowę
+
+Torso hits
+= Trafienia w tułów
+
+Groin hits
+= Trafienia w pachwinę
+
+Left leg hits
+= Trafienia w lewą nogę
+
+Left arm hits
+= Trafienia w lewą rękę
+
+Right leg hits
+= Trafienia w prawą nogę
+
+Right arm hits
+= Trafienia w prawą rękę

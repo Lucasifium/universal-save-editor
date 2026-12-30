@@ -1,0 +1,79 @@
+name = "Final Fantasy V Advance (GBA, emulator saves)"
+tab = "Party"
+accent = [60, 100, 190]
+kind = "Final Fantasy V Advance save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gil", "/Slot 1/Gil"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Party"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Slot 1: inventory"
+path = "/Slot 1/Inventory"
+name = []
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gil", "/Slot 2/Gil"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Party"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Slot 2: inventory"
+path = "/Slot 2/Inventory"
+name = []
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gil", "/Slot 3/Gil"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Party"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Slot 3: inventory"
+path = "/Slot 3/Inventory"
+name = []
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Gil", "/Slot 4/Gil"],
+]
+
+[[tables]]
+title = "Slot 4: characters"
+path = "/Slot 4/Party"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Slot 4: inventory"
+path = "/Slot 4/Inventory"
+name = []
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+

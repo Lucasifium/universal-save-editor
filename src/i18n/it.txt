@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = L'inventario ha solo {0} spazi liberi.
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = Marchio della comunicazione
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = Non incontrato
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = Azzera la pressione venatoria
@@ -79059,8 +79055,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Gara veloce
 
-Game screen: the lives of each slot
-= Schermata di gioco: vite di ogni slot
+Game screen: the lives, crystals and gems of each slot
+= Schermata di gioco: le vite, i cristalli e le gemme di ogni slot
 
 Game screen: the notebooks, old books, photos and maps found
 = Schermata di gioco: taccuini, vecchi libri, foto e mappe trovati
@@ -82760,6 +82756,231 @@ Race track {0}
 Storage chest
 = Forziere
 
+Gold triangles
+= Triangoli d'oro
+
+Jade
+= Giada
+
+Scales
+= Scaglie
+
+Monster
+= Mostro
+
+Top records
+= Record migliori
+
+Mario unlocked
+= Mario sbloccato
+
+Luigi unlocked
+= Luigi sbloccato
+
+Wario unlocked
+= Wario sbloccato
+
+Star 7
+= Stella 7
+
+Slot 1: courses
+= Slot 1: percorsi
+
+Slot 2: courses
+= Slot 2: percorsi
+
+Slot 3: courses
+= Slot 3: percorsi
+
+Slot 1: cannons
+= Slot 1: cannoni
+
+Slot 2: cannons
+= Slot 2: cannoni
+
+Slot 3: cannons
+= Slot 3: cannoni
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= Wrestler creati su un Controller Pak (.mpk o .n64 di DexDrive) o nel file combinato di un emulatore (.srm).
+
+A PlayStation save, on a memory card or as a single file.
+= Un salvataggio PlayStation, su una memory card o come file singolo.
+
+Starchips
+= Stelle chip
+
+Free Duel
+= Duello libero
+
+Game screen: lives, gold triangles and the state of every level
+= Schermata di gioco: vite, triangoli d'oro e lo stato di ogni livello
+
+Game screen: Jade, fruit, scales and the items you have found
+= Schermata di gioco: giada, frutti, scaglie e gli oggetti trovati
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= Schermata di gioco: Lufia, livello, PV, PS e gli oggetti trasportati e in deposito
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= Schermata di gioco: PV, forza, difesa, gemme scure e gioielli rossi di ogni slot
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= Schermata di gioco: mon, e l'esperienza, PV, PE e statistiche di ogni personaggio
+
+Game screen: HP and stats of every hero in each save slot
+= Schermata di gioco: PV e statistiche di ogni eroe in ogni slot
+
+Game screen: gold, your monster's stats and wins, and every item
+= Schermata di gioco: oro, statistiche e vittorie del tuo mostro e tutti gli oggetti
+
+Game screen: gold and your monster's stats and fame
+= Schermata di gioco: oro, statistiche e fama del tuo mostro
+
+Game screen: Ryo, and the health and chakra of your ninja
+= Schermata di gioco: ryo, e la salute e il chakra dei tuoi ninja
+
+Game screen: the unlocked endings and the top record of every stage
+= Schermata di gioco: i finali sbloccati e il record migliore di ogni missione
+
+Game screen: HP and MP of every character
+= Schermata di gioco: PV e PM di ogni personaggio
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= Schermata di gioco: per ognuno dei tre file i personaggi, le stelle e il record di monete di ogni percorso e i cannoni aperti
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= Schermata di gioco: i nomi e i nomi sul ring dei wrestler creati su un Controller Pak, per ognuno dei loro quattro costumi
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= Schermata di gioco: stelle chip, il mazzo, ogni carta nel baule e le vittorie e sconfitte del duello libero
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= Lufia
+
+Mon
+= Mon
+
+Max PW
+= PW max
+
+Max CN
+= CN max
+
+Max IQ
+= IQ max
+
+Status points
+= Punti stato
+
+Stat 1
+= Statistica 1
+
+Stat 2
+= Statistica 2
+
+Stat 3
+= Statistica 3
+
+Stat 4
+= Statistica 4
+
+Stat 5
+= Statistica 5
+
+Stat 6
+= Statistica 6
+
+Red jewels
+= Gioielli rossi
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Schermata di gioco: argento, e PV, PM e statistiche di ogni eroe in ogni slot
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 o .srm (il Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Schermata di gioco: fiorini ed erbe, con la quantità di ogni oggetto
+
+Game screen: heart containers and lives in each save slot
+= Schermata di gioco: portacuori e vite di ogni slot
+
+Guilders (tens)
+= Fiorini (decine)
+
+Spheres
+= Sfere
+
+Nuts
+= Noci
+
+A Master System save from an emulator.
+= Un salvataggio per Master System da un emulatore.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Schermata di gioco: denaro, oggetti, e statistiche e fama dei mostri del ranch e del congelatore
+
+Breeder
+= Allevatore
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Schermata di gioco: le gemme e le sfere di ogni livello, i livelli aperti e le mosse imparate di ogni slot
+
+Slot 1: gems
+= Slot 1: gemme
+
+Slot 1: orbs
+= Slot 1: sfere
+
+Slot 1: open levels
+= Slot 1: livelli aperti
+
+Slot 2: gems
+= Slot 2: gemme
+
+Slot 2: orbs
+= Slot 2: sfere
+
+Slot 2: open levels
+= Slot 2: livelli aperti
+
+Slot 3: gems
+= Slot 3: gemme
+
+Slot 3: orbs
+= Slot 3: sfere
+
+Slot 3: open levels
+= Slot 3: livelli aperti
+
+All orbs
+= Tutte le sfere
+
+Headbash
+= Testata
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Schermata di gioco: le gemme e le uova di drago di ogni livello e i livelli aperti di ogni slot
+
+Slot 1: eggs
+= Slot 1: uova
+
+Slot 2: eggs
+= Slot 2: uova
+
+Slot 3: eggs
+= Slot 3: uova
+
+All eggs
+= Tutte le uova
+
 kind
 = tipo
 
@@ -82795,6 +83016,51 @@ Sled
 
 Mirror
 = Specchio
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= Schermata di gioco: EXP, BP e livelli delle energie parassite di Aya, e le munizioni che porta
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= Schermata di gioco: i guil e l'esperienza, gli HP, gli MP e le statistiche di ogni membro del gruppo
+
+Known as Final Fantasy II in North America.
+= Noto come Final Fantasy II in Nord America.
+
+Game screen: the experience of each character, with their level, HP and MP
+= Schermata di gioco: l'esperienza di ogni personaggio, con livello, PV e PM
+
+Game screen: DP, and the stats and goods of each party member
+= Schermata di gioco: i DP, le statistiche e gli oggetti di ogni membro del gruppo
+
+Lucas
+= Lucas
+
+Duster
+= Duster
+
+Kumatora
+= Kumatora
+
+Boney
+= Boney
+
+Salsa
+= Salsa
+
+DP on hand
+= DP in tasca
+
+DP in the bank
+= DP in banca
+
+Slot 1: goods
+= Slot 1: oggetti
+
+Slot 2: goods
+= Slot 2: oggetti
+
+Game screen: coins and points
+= Schermata di gioco: monete e punti
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Questo salvataggio contiene un checksum del gioco che l'editor non può ricalcolare, quindi si può solo visualizzare.
@@ -83207,9 +83473,6 @@ Roast chicken
 Roast beef
 = Arrosto di manzo
 
-Red jewels
-= Gioielli rossi
-
 Sun card
 = Carta del sole
 
@@ -83250,6 +83513,159 @@ A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube 
 = Un salvataggio PlayStation (memory card, .mcs, .psx o .psv) di uno dei due dischi, un salvataggio GameCube (.gci) o uno di un emulatore Nintendo 64 (.sra o .srm). Salute, inventario e tutti i 64 spazi del baule con oggetto e quantità.
 
 # src/fmt/pc/first_light.rs
+
+Pineapple
+= Ananas
+
+Rising Sun
+= Sole nascente
+
+Flash
+= Lampo
+
+Scan
+= Scansione
+
+Soll
+= Soll
+
+Soll in the bank
+= Soll in banca
+
+Game screen: life, grenades and items
+= Schermata di gioco: vita, granate e oggetti
+
+Game screen: Soll, stats and experience
+= Schermata di gioco: Soll, statistiche ed esperienza
+
+Game screen: stats, status points and skill points
+= Schermata di gioco: statistiche, punti stato e punti abilità
+
+Money in the bank
+= Denaro in banca
+
+Solar station
+= Stazione solare
+
+Neku
+= Neku
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= Schermata di gioco: denaro in banca, stazione solare ed esperienza
+
+Game screen: yen, drop rate and each character's bonuses
+= Schermata di gioco: yen, tasso di drop e i bonus di ogni personaggio
+
+Game screen: gold in both save slots
+= Schermata di gioco: oro in entrambi gli slot di salvataggio
+
+Duelist level
+= Livello duellante
+
+Deck capacity
+= Capacità del deck
+
+Game screen: duel points
+= Schermata di gioco: punti duello
+
+Game screen: gil and every character's level, experience, HP and MP
+= Schermata di gioco: guil e livello, esperienza, HP e MP di ogni personaggio
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= Schermata di gioco: guil, livello, esperienza, HP e MP del gruppo e gli oggetti nella borsa
+
+Battle save
+= Salvataggio in battaglia
+
+Slot 1: units
+= Slot 1: unità
+
+Slot 2: units
+= Slot 2: unità
+
+Slot 3: units
+= Slot 3: unità
+
+Game screen: money and units
+= Schermata di gioco: denaro e unità
+
+Leaves
+= Foglie
+
+Petals
+= Petali
+
+Dolls
+= Bambole
+
+Devil Horns
+= Corna di diavolo
+
+Game screen: money, HP, MP, attack, defense and items
+= Schermata di gioco: denaro, HP, MP, attacco, difesa e oggetti
+
+Game screen: money, HP, SP, attack, defense and items
+= Schermata di gioco: denaro, HP, SP, attacco, difesa e oggetti
+
+Guardian beast experience
+= Esperienza della bestia guardiana
+
+Game screen: money, HP and fishing points
+= Schermata di gioco: denaro, HP e punti pesca
+
+Game screen: money, and the HP and experience of every character
+= Schermata di gioco: denaro, PV ed esperienza di ogni personaggio
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= Schermata di gioco: anime, e gli oggetti e le frecce di Samanosuke in ogni slot
+
+Soul points
+= Punti anima
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= Schermata di gioco: livello, forza e punti anima di ogni personaggio, armi e oggetti
+
+All characters
+= Tutti i personaggi
+
+All boards
+= Tutte le tavole
+
+All outfits
+= Tutti i completi
+
+All tricks
+= Tutte le acrobazie
+
+Game screen: the money of every rider
+= Schermata di gioco: il denaro di ogni rider
+
+Game screen: characters, and the boards and outfits of every rider
+= Schermata di gioco: personaggi, e le tavole e i completi di ogni rider
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= Schermata di gioco: personaggi, e le acrobazie, le tavole e i completi di ogni rider
+
+Gems collected
+= Gemme raccolte
+
+Game screen: lives, and the gems and dragonflies of every level
+= Schermata di gioco: vite, e le gemme e le libellule di ogni livello
+
+Danger Room credits
+= Crediti della Stanza del pericolo
+
+Game screen: the stats and points of every hero, Danger Room credits
+= Schermata di gioco: le caratteristiche e i punti di ogni eroe, crediti della Stanza del pericolo
+
+Game screen: the experience of both characters, with their names and levels
+= Schermata di gioco: l'esperienza dei due personaggi, con nomi e livelli
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= Schermata di gioco: monete, e i PV, PB e le statistiche dei due fratelli in ogni slot
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 e nelle cartelle accanto, una per slot di salvataggio. Il tuo istinto, le scorte usate dai gadget e la difficoltà all'ultimo checkpoint. Il file index.save accanto resta com'è. Chiudi prima il gioco e disattiva Steam Cloud per questo gioco.
@@ -83337,3 +83753,156 @@ Can be played
 
 Won, perfect
 = Vinto, perfetto
+
+Game screen: every character's level, experience, HP, MP and stats, items and artifacts
+= Schermata di gioco: livello, esperienza, PV, PM e statistiche di ogni personaggio, oggetti e artefatti
+
+A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: livello, esperienza, PV, PM e statistiche di ogni personaggio, oggetti e artefatti.
+
+Game screen: medals, secret codes and the shooting records
+= Schermata di gioco: medaglie, codici segreti e statistiche di tiro
+
+A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: medaglie, codici segreti e statistiche di tiro.
+
+Game screen: health, and the items carried and in the item box
+= Schermata di gioco: salute, oggetti addosso e nel baule
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: salute, oggetti addosso e nel baule.
+
+Game screen: money, empty cocoons, HP and stats, and every minion's HP and MP
+= Schermata di gioco: denaro, bozzoli vuoti, PV e statistiche, e PV e PM di ogni creatura
+
+A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: denaro, bozzoli vuoti, PV e statistiche, e PV e PM di ogni creatura.
+
+Game screen: the acceleration, speed, armor and target avoidance of every driver's car
+= Schermata di gioco: accelerazione, velocità, corazza ed elusione dell'auto di ogni pilota
+
+A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: accelerazione, velocità, corazza ed elusione dell'auto di ogni pilota.
+
+Game screen: the zones and boost levels unlocked
+= Schermata di gioco: zone e livelli di boost sbloccati
+
+A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: zone e livelli di boost sbloccati.
+
+Game screen: health, shield and the ammo of every weapon
+= Schermata di gioco: salute, scudo e munizioni di ogni arma
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: salute, scudo e munizioni di ogni arma.
+
+Game screen: carrots, and the gears, Acme boxes, boss tokens and characters of every level
+= Schermata di gioco: carote, e gli ingranaggi, le casse Acme, i gettoni dei boss e i personaggi di ogni livello
+
+A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: carote, e gli ingranaggi, le casse Acme, i gettoni dei boss e i personaggi di ogni livello.
+
+Game screen: money and the aircraft owned in every slot
+= Schermata di gioco: denaro e velivoli posseduti in ogni slot
+
+A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: denaro e velivoli posseduti in ogni slot.
+
+Game screen: HP, MP, weapons, armor, accessories and items
+= Schermata di gioco: PV, PM, armi, armature, accessori e oggetti
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: PV, PM, armi, armature, accessori e oggetti.
+
+Game screen: potch, and every character's level, experience, HP, stats and weapon level
+= Schermata di gioco: potch, e livello, esperienza, PV, statistiche e livello dell'arma di ogni personaggio
+
+A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: potch, e livello, esperienza, PV, statistiche e livello dell'arma di ogni personaggio.
+
+A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: zenny, livello, esperienza, PV, PA e statistiche di ogni personaggio, e gli oggetti, le armi, le armature e gli accessori nella borsa.
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: salute, punti estinzione, munizioni e oggetti.
+
+Boss token
+= Gettone del boss
+
+Acme boxes
+= Casse Acme
+
+Target avoidance
+= Elusione
+
+Secret codes
+= Codici segreti
+
+Yan
+= Yan
+
+Catch
+= Presa
+
+Counterattack
+= Contrattacco
+
+Empty cocoons
+= Bozzoli vuoti
+
+Characters found
+= Personaggi trovati
+
+Slot 1: aircraft
+= Slot 1: velivoli
+
+Slot 2: aircraft
+= Slot 2: velivoli
+
+Slot 3: aircraft
+= Slot 3: velivoli
+
+Slot 4: aircraft
+= Slot 4: velivoli
+
+Slot 5: aircraft
+= Slot 5: velivoli
+
+Slot 6: aircraft
+= Slot 6: velivoli
+
+Slot 7: aircraft
+= Slot 7: velivoli
+
+Slot 8: aircraft
+= Slot 8: velivoli
+
+Game screen: HP, AP, power level and the drugs carried
+= Schermata di gioco: PV, AP, livello di potere e droghe possedute
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried.
+= Un salvataggio PlayStation, su una memory card o esportato come file singolo. Modificabili: PV, AP, livello di potere e droghe possedute.
+
+Drugs
+= Droghe
+
+Head hits
+= Colpi alla testa
+
+Torso hits
+= Colpi al busto
+
+Groin hits
+= Colpi all'inguine
+
+Left leg hits
+= Colpi alla gamba sinistra
+
+Left arm hits
+= Colpi al braccio sinistro
+
+Right leg hits
+= Colpi alla gamba destra
+
+Right arm hits
+= Colpi al braccio destro

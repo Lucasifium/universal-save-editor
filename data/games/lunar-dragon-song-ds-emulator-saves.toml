@@ -1,0 +1,42 @@
+name = "Lunar: Dragon Song (DS, emulator saves)"
+tab = "Party"
+accent = [90, 120, 200]
+kind = "Lunar: Dragon Song save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Silver", "/Slot 1/Silver"],
+]
+
+[[tables]]
+title = "Slot 1: party"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Agility", "/Agility"], ["Intelligence", "/Intelligence"], ["Dexterity", "/Dexterity"], ["Luck", "/Luck"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Silver", "/Slot 2/Silver"],
+]
+
+[[tables]]
+title = "Slot 2: party"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Agility", "/Agility"], ["Intelligence", "/Intelligence"], ["Dexterity", "/Dexterity"], ["Luck", "/Luck"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Silver", "/Slot 3/Silver"],
+]
+
+[[tables]]
+title = "Slot 3: party"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Agility", "/Agility"], ["Intelligence", "/Intelligence"], ["Dexterity", "/Dexterity"], ["Luck", "/Luck"]]

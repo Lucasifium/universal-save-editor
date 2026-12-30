@@ -1,0 +1,7 @@
+!kind|Brain Lord save
+!size|2000
+!slots|800|2
+!text|0|brain
+!negsum|u16|u16|a|2ea|8
+!copy|1000|800
+Gold|20|u32|0..246588

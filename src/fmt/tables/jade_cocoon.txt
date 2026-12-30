@@ -1,0 +1,20 @@
+!kind|Jade Cocoon save
+!size|2000
+!is|4|826982818284828581408262828f8283828f828f828e
+!sum|u32|u8|300|1fc0|2c0
+Player>Yan|324|u32|0..9999999|2bc
+Player>Empty cocoons|5a8|u32|0..99999
+Player>HP|ad0|u16|1..999
+Player>Max HP|ad2|u16|1..999
+Player>Attack|af4|u8|0..255
+Player>Defense|af5|u8|0..255
+Player>Magic attack|af6|u8|0..255
+Player>Magic defense|af7|u8|0..255
+Player>Speed|af8|u8|0..255
+%Minions|ccc|a0|Minion 1=0|Minion 2=1|Minion 3=2|Minion 4=3|Minion 5=4|Minion 6=5|Minion 7=6|Minion 8=7|Minion 9=8|Minion 10=9|Minion 11=10|Minion 12=11|Minion 13=12|Minion 14=13|Minion 15=14
+?2|u16|999
+HP|0|u16|0..999
+Max HP|2|u16|1..999
+MP|4|u16|0..999
+Max MP|6|u16|0..999
+%

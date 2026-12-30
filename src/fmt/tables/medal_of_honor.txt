@@ -1,0 +1,18 @@
+!kind|Medal of Honor save
+!size|2000
+!is|4|826c826e8267817c82
+!text|200|MOH
+Records>Shots fired|210|u32|0..9999999
+Records>Hits|214|u32|0..9999999
+Records>Hits taken|218|u32|0..9999999
+Records>Objects destroyed|21c|u32|0..9999999
+Records>Enemies killed|220|u32|0..9999999
+Records>Head hits|224|u32|0..9999999
+Records>Torso hits|228|u32|0..9999999
+Records>Groin hits|22c|u32|0..9999999
+Records>Left leg hits|230|u32|0..9999999
+Records>Left arm hits|234|u32|0..9999999
+Records>Right leg hits|238|u32|0..9999999
+Records>Right arm hits|23c|u32|0..9999999
+Unlocked>Medals|2d0|u32*ffff|
+Unlocked>Secret codes|2d4|u32*ff|

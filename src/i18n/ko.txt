@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = 인벤토리의 빈 칸이 {0}개뿐입니다.
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = 소통의 표식
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = 만나지 않음
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = 사냥 압력 지우기
@@ -79023,8 +79019,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = 퀵 레이스
 
-Game screen: the lives of each slot
-= 게임 화면: 각 슬롯의 목숨
+Game screen: the lives, crystals and gems of each slot
+= 게임 화면: 각 슬롯의 목숨, 크리스털, 보석
 
 Game screen: the notebooks, old books, photos and maps found
 = 게임 화면: 찾은 수첩, 고서, 사진, 지도
@@ -82724,6 +82720,231 @@ Race track {0}
 Storage chest
 = 보관함
 
+Gold triangles
+= 황금 삼각형
+
+Jade
+= 제이드
+
+Scales
+= 비늘
+
+Monster
+= 몬스터
+
+Top records
+= 최고 기록
+
+Mario unlocked
+= 마리오 해금됨
+
+Luigi unlocked
+= 루이지 해금됨
+
+Wario unlocked
+= 와리오 해금됨
+
+Star 7
+= 별 7
+
+Slot 1: courses
+= 슬롯 1: 코스
+
+Slot 2: courses
+= 슬롯 2: 코스
+
+Slot 3: courses
+= 슬롯 3: 코스
+
+Slot 1: cannons
+= 슬롯 1: 대포
+
+Slot 2: cannons
+= 슬롯 2: 대포
+
+Slot 3: cannons
+= 슬롯 3: 대포
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= 컨트롤러 팩(.mpk 또는 DexDrive의 .n64)이나 에뮬레이터 통합 파일(.srm)에 있는 생성 레슬러입니다.
+
+A PlayStation save, on a memory card or as a single file.
+= 플레이스테이션 세이브입니다. 메모리 카드나 단일 파일을 엽니다.
+
+Starchips
+= 스타 칩
+
+Free Duel
+= 프리 듀얼
+
+Game screen: lives, gold triangles and the state of every level
+= 게임 화면: 목숨, 황금 삼각형, 각 레벨의 상태
+
+Game screen: Jade, fruit, scales and the items you have found
+= 게임 화면: 제이드, 과일, 비늘, 찾은 아이템
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= 게임 화면: 루피아, 레벨, HP, SP, 소지한 아이템과 보관한 아이템
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= 게임 화면: 각 슬롯의 HP, 힘, 방어, 어둠의 보석, 붉은 보석
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= 게임 화면: 몬, 각 캐릭터의 경험치, HP, EP, 능력치
+
+Game screen: HP and stats of every hero in each save slot
+= 게임 화면: 각 슬롯에 있는 모든 영웅의 HP와 능력치
+
+Game screen: gold, your monster's stats and wins, and every item
+= 게임 화면: 골드, 몬스터의 능력치와 승리, 모든 아이템
+
+Game screen: gold and your monster's stats and fame
+= 게임 화면: 골드, 몬스터의 능력치와 명성
+
+Game screen: Ryo, and the health and chakra of your ninja
+= 게임 화면: 료, 닌자들의 체력과 차크라
+
+Game screen: the unlocked endings and the top record of every stage
+= 게임 화면: 해금한 엔딩과 각 스테이지의 최고 기록
+
+Game screen: HP and MP of every character
+= 게임 화면: 각 캐릭터의 HP와 MP
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= 게임 화면: 세 파일 각각의 캐릭터, 코스별 별과 코인 기록, 열린 대포
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= 게임 화면: 컨트롤러 팩에 있는 생성 레슬러의 이름과 링네임(네 가지 복장별)
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= 게임 화면: 스타 칩, 덱, 상자의 모든 카드, 프리 듀얼 승패
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= 루피아
+
+Mon
+= 몬
+
+Max PW
+= 최대 PW
+
+Max CN
+= 최대 CN
+
+Max IQ
+= 최대 IQ
+
+Status points
+= 스탯 포인트
+
+Stat 1
+= 능력치 1
+
+Stat 2
+= 능력치 2
+
+Stat 3
+= 능력치 3
+
+Stat 4
+= 능력치 4
+
+Stat 5
+= 능력치 5
+
+Stat 6
+= 능력치 6
+
+Red jewels
+= 붉은 보석
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= 게임 화면: 각 슬롯의 은화와 모든 주인공의 HP, MP, 능력치
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 또는 .srm (컨트롤러 팩)
+
+Game screen: guilders and herbs, with the number of each item
+= 게임 화면: 길더와 약초, 각 아이템의 수
+
+Game screen: heart containers and lives in each save slot
+= 게임 화면: 각 슬롯의 하트 그릇과 목숨
+
+Guilders (tens)
+= 길더 (10 단위)
+
+Spheres
+= 구슬
+
+Nuts
+= 열매
+
+A Master System save from an emulator.
+= 에뮬레이터의 마스터 시스템 저장 파일입니다.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= 게임 화면: 돈, 아이템, 목장과 냉동고에 있는 몬스터의 능력치와 명성
+
+Breeder
+= 브리더
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= 게임 화면: 각 슬롯의 모든 레벨의 보석과 오브, 열린 레벨, 배운 동작
+
+Slot 1: gems
+= 슬롯 1: 보석
+
+Slot 1: orbs
+= 슬롯 1: 오브
+
+Slot 1: open levels
+= 슬롯 1: 열린 레벨
+
+Slot 2: gems
+= 슬롯 2: 보석
+
+Slot 2: orbs
+= 슬롯 2: 오브
+
+Slot 2: open levels
+= 슬롯 2: 열린 레벨
+
+Slot 3: gems
+= 슬롯 3: 보석
+
+Slot 3: orbs
+= 슬롯 3: 오브
+
+Slot 3: open levels
+= 슬롯 3: 열린 레벨
+
+All orbs
+= 모든 오브
+
+Headbash
+= 박치기
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= 게임 화면: 각 슬롯의 모든 레벨의 보석과 드래곤 알, 열린 레벨
+
+Slot 1: eggs
+= 슬롯 1: 알
+
+Slot 2: eggs
+= 슬롯 2: 알
+
+Slot 3: eggs
+= 슬롯 3: 알
+
+All eggs
+= 모든 알
+
 kind
 = 종류
 
@@ -82759,6 +82980,51 @@ Sled
 
 Mirror
 = 거울
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= 게임 화면: 아야의 EXP, BP, 패러사이트 에너지 레벨, 소지한 탄약
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= 게임 화면: 길과 각 파티원의 경험치, HP, MP, 능력치
+
+Known as Final Fantasy II in North America.
+= 북미판 제목은 Final Fantasy II입니다.
+
+Game screen: the experience of each character, with their level, HP and MP
+= 게임 화면: 각 캐릭터의 경험치와 레벨, HP, MP
+
+Game screen: DP, and the stats and goods of each party member
+= 게임 화면: DP와 각 동료의 능력치, 굿즈
+
+Lucas
+= 류카
+
+Duster
+= 더스터
+
+Kumatora
+= 쿠마토라
+
+Boney
+= 보니
+
+Salsa
+= 살사
+
+DP on hand
+= 소지 DP
+
+DP in the bank
+= 맡긴 DP
+
+Slot 1: goods
+= 슬롯 1: 굿즈
+
+Slot 2: goods
+= 슬롯 2: 굿즈
+
+Game screen: coins and points
+= 게임 화면: 코인과 포인트
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 이 세이브에는 편집기가 다시 계산할 수 없는 게임의 체크섬이 들어 있어 보기만 할 수 있습니다.
@@ -83171,9 +83437,6 @@ Roast chicken
 Roast beef
 = 로스트 비프
 
-Red jewels
-= 붉은 보석
-
 Sun card
 = 태양 카드
 
@@ -83214,6 +83477,159 @@ A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube 
 = 두 디스크 중 어느 쪽이든 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv), 게임큐브 세이브(.gci) 또는 닌텐도 64 에뮬레이터 세이브(.sra, .srm)입니다. 체력, 소지품, 아이템 박스 64칸의 아이템과 수량을 다룹니다.
 
 # src/fmt/pc/first_light.rs
+
+Pineapple
+= 파인애플
+
+Rising Sun
+= 라이징 선
+
+Flash
+= 플래시
+
+Scan
+= 스캔
+
+Soll
+= 솔
+
+Soll in the bank
+= 은행의 솔
+
+Game screen: life, grenades and items
+= 게임 화면: 생명력, 수류탄, 아이템
+
+Game screen: Soll, stats and experience
+= 게임 화면: 솔, 능력치, 경험치
+
+Game screen: stats, status points and skill points
+= 게임 화면: 능력치, 스테이터스 포인트, 스킬 포인트
+
+Money in the bank
+= 은행 잔고
+
+Solar station
+= 솔라 스테이션
+
+Neku
+= 네쿠
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= 게임 화면: 은행 잔고, 솔라 스테이션, 경험치
+
+Game screen: yen, drop rate and each character's bonuses
+= 게임 화면: 엔, 드롭률, 각 캐릭터의 보너스
+
+Game screen: gold in both save slots
+= 게임 화면: 두 저장 슬롯의 골드
+
+Duelist level
+= 듀얼리스트 레벨
+
+Deck capacity
+= 덱 용량
+
+Game screen: duel points
+= 게임 화면: 듀얼 포인트
+
+Game screen: gil and every character's level, experience, HP and MP
+= 게임 화면: 길, 모든 캐릭터의 레벨, 경험치, HP, MP
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= 게임 화면: 길, 파티의 레벨, 경험치, HP, MP, 가방의 아이템
+
+Battle save
+= 전투 중 저장
+
+Slot 1: units
+= 슬롯 1: 유닛
+
+Slot 2: units
+= 슬롯 2: 유닛
+
+Slot 3: units
+= 슬롯 3: 유닛
+
+Game screen: money and units
+= 게임 화면: 돈과 유닛
+
+Leaves
+= 잎
+
+Petals
+= 꽃잎
+
+Dolls
+= 인형
+
+Devil Horns
+= 악마의 뿔
+
+Game screen: money, HP, MP, attack, defense and items
+= 게임 화면: 돈, HP, MP, 공격력, 방어력, 아이템
+
+Game screen: money, HP, SP, attack, defense and items
+= 게임 화면: 돈, HP, SP, 공격력, 방어력, 아이템
+
+Guardian beast experience
+= 호위수 경험치
+
+Game screen: money, HP and fishing points
+= 게임 화면: 돈, HP, 낚시 포인트
+
+Game screen: money, and the HP and experience of every character
+= 게임 화면: 돈, 모든 캐릭터의 HP와 경험치
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= 게임 화면: 각 슬롯의 혼, 사마노스케의 아이템과 화살
+
+Soul points
+= 혼 포인트
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= 게임 화면: 모든 캐릭터의 레벨, 능력치, 혼 포인트, 무기, 아이템
+
+All characters
+= 모든 캐릭터
+
+All boards
+= 모든 보드
+
+All outfits
+= 모든 의상
+
+All tricks
+= 모든 트릭
+
+Game screen: the money of every rider
+= 게임 화면: 모든 라이더의 돈
+
+Game screen: characters, and the boards and outfits of every rider
+= 게임 화면: 캐릭터, 모든 라이더의 보드와 의상
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= 게임 화면: 캐릭터, 모든 라이더의 트릭, 보드, 의상
+
+Gems collected
+= 모은 보석
+
+Game screen: lives, and the gems and dragonflies of every level
+= 게임 화면: 목숨, 모든 레벨의 보석과 잠자리
+
+Danger Room credits
+= 데인저 룸 크레딧
+
+Game screen: the stats and points of every hero, Danger Room credits
+= 게임 화면: 모든 영웅의 능력치와 포인트, 데인저 룸 크레딧
+
+Game screen: the experience of both characters, with their names and levels
+= 게임 화면: 두 캐릭터의 경험치(이름과 레벨도 표시)
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= 게임 화면: 코인, 각 저장 슬롯의 두 형제 HP, BP, 능력치
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 및 옆 폴더의 data.save(저장 슬롯마다 폴더 하나). 마지막 체크포인트의 본능, 가젯이 쓰는 보급품, 난이도. 옆의 index.save는 그대로 둡니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
@@ -83301,3 +83717,156 @@ Can be played
 
 Won, perfect
 = 완벽하게 클리어
+
+Game screen: every character's level, experience, HP, MP and stats, items and artifacts
+= 게임 화면: 모든 캐릭터의 레벨, 경험치, HP, MP와 능력치, 아이템과 유물
+
+A PlayStation save, on a memory card or exported as a single file. You can change every character's level, experience, HP, MP and stats, items and artifacts.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 캐릭터의 레벨, 경험치, HP, MP와 능력치, 아이템과 유물.
+
+Game screen: medals, secret codes and the shooting records
+= 게임 화면: 훈장, 비밀 코드와 사격 기록
+
+A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 훈장, 비밀 코드와 사격 기록.
+
+Game screen: health, and the items carried and in the item box
+= 게임 화면: 체력, 소지품과 아이템 박스의 아이템
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력, 소지품과 아이템 박스의 아이템.
+
+Game screen: money, empty cocoons, HP and stats, and every minion's HP and MP
+= 게임 화면: 돈, 빈 고치, HP와 능력치, 모든 부하의 HP와 MP
+
+A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 빈 고치, HP와 능력치, 모든 부하의 HP와 MP.
+
+Game screen: the acceleration, speed, armor and target avoidance of every driver's car
+= 게임 화면: 모든 운전자 차량의 가속, 속도, 장갑과 조준 회피
+
+A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 운전자 차량의 가속, 속도, 장갑과 조준 회피.
+
+Game screen: the zones and boost levels unlocked
+= 게임 화면: 해금한 구역과 부스트 레벨
+
+A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 해금한 구역과 부스트 레벨.
+
+Game screen: health, shield and the ammo of every weapon
+= 게임 화면: 체력, 방어막과 모든 무기의 탄약
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력, 방어막과 모든 무기의 탄약.
+
+Game screen: carrots, and the gears, Acme boxes, boss tokens and characters of every level
+= 게임 화면: 당근, 각 레벨의 톱니바퀴, Acme 상자, 보스 토큰과 캐릭터
+
+A PlayStation save, on a memory card or exported as a single file. You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 당근, 각 레벨의 톱니바퀴, Acme 상자, 보스 토큰과 캐릭터.
+
+Game screen: money and the aircraft owned in every slot
+= 게임 화면: 각 슬롯의 돈과 보유 기체
+
+A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 각 슬롯의 돈과 보유 기체.
+
+Game screen: HP, MP, weapons, armor, accessories and items
+= 게임 화면: HP, MP, 무기, 방어구, 장신구와 아이템
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: HP, MP, 무기, 방어구, 장신구와 아이템.
+
+Game screen: potch, and every character's level, experience, HP, stats and weapon level
+= 게임 화면: 포치, 모든 캐릭터의 레벨, 경험치, HP, 능력치와 무기 레벨
+
+A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 포치, 모든 캐릭터의 레벨, 경험치, HP, 능력치와 무기 레벨.
+
+A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 제니, 각 캐릭터의 레벨, 경험치, HP, AP, 능력치, 가방의 아이템, 무기, 방어구, 액세서리.
+
+A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력, 멸종 포인트, 탄약, 아이템.
+
+Boss token
+= 보스 토큰
+
+Acme boxes
+= Acme 상자
+
+Target avoidance
+= 조준 회피
+
+Secret codes
+= 비밀 코드
+
+Yan
+= 얀
+
+Catch
+= 받기
+
+Counterattack
+= 반격
+
+Empty cocoons
+= 빈 고치
+
+Characters found
+= 찾은 캐릭터
+
+Slot 1: aircraft
+= 슬롯 1: 기체
+
+Slot 2: aircraft
+= 슬롯 2: 기체
+
+Slot 3: aircraft
+= 슬롯 3: 기체
+
+Slot 4: aircraft
+= 슬롯 4: 기체
+
+Slot 5: aircraft
+= 슬롯 5: 기체
+
+Slot 6: aircraft
+= 슬롯 6: 기체
+
+Slot 7: aircraft
+= 슬롯 7: 기체
+
+Slot 8: aircraft
+= 슬롯 8: 기체
+
+Game screen: HP, AP, power level and the drugs carried
+= 게임 화면: HP, AP, 능력 레벨과 소지한 약물
+
+A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: HP, AP, 능력 레벨과 소지한 약물.
+
+Drugs
+= 약물
+
+Head hits
+= 머리 명중
+
+Torso hits
+= 몸통 명중
+
+Groin hits
+= 사타구니 명중
+
+Left leg hits
+= 왼쪽 다리 명중
+
+Left arm hits
+= 왼쪽 팔 명중
+
+Right leg hits
+= 오른쪽 다리 명중
+
+Right arm hits
+= 오른쪽 팔 명중

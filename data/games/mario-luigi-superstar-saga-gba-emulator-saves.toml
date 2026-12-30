@@ -1,0 +1,30 @@
+name = "Mario & Luigi: Superstar Saga (GBA, emulator saves)"
+tab = "Party"
+accent = [60, 140, 70]
+kind = "Mario & Luigi: Superstar Saga save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Coins", "/Slot 1/Coins"],
+]
+
+[[tables]]
+title = "Slot 1: party"
+path = "/Slot 1/Brothers"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["BP", "/BP"], ["Max BP", "/Max BP"], ["Power", "/Power"], ["Defense", "/Defense"], ["Speed", "/Speed"], ["Stache", "/Stache"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Coins", "/Slot 2/Coins"],
+]
+
+[[tables]]
+title = "Slot 2: party"
+path = "/Slot 2/Brothers"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["BP", "/BP"], ["Max BP", "/Max BP"], ["Power", "/Power"], ["Defense", "/Defense"], ["Speed", "/Speed"], ["Stache", "/Stache"]]

@@ -1,0 +1,58 @@
+name = "Ape Escape (PlayStation)"
+tab = "Levels"
+accent = [220, 140, 40]
+kind = "Ape Escape save"
+markers = ["/Info/Slots in use"]
+subtitle = "A PlayStation save, on a memory card or as a single file."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Lives", "/Slot 1/Lives"],
+    ["Gold triangles", "/Slot 1/Gold triangles"],
+]
+
+[[tables]]
+title = "Slot 1: levels"
+path = "/Slot 1/Levels"
+name = []
+cols = [["Progress", ""]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Lives", "/Slot 2/Lives"],
+    ["Gold triangles", "/Slot 2/Gold triangles"],
+]
+
+[[tables]]
+title = "Slot 2: levels"
+path = "/Slot 2/Levels"
+name = []
+cols = [["Progress", ""]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Lives", "/Slot 3/Lives"],
+    ["Gold triangles", "/Slot 3/Gold triangles"],
+]
+
+[[tables]]
+title = "Slot 3: levels"
+path = "/Slot 3/Levels"
+name = []
+cols = [["Progress", ""]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Lives", "/Slot 4/Lives"],
+    ["Gold triangles", "/Slot 4/Gold triangles"],
+]
+
+[[tables]]
+title = "Slot 4: levels"
+path = "/Slot 4/Levels"
+name = []
+cols = [["Progress", ""]]

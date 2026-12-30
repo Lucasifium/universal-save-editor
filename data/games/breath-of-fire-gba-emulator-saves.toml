@@ -1,0 +1,43 @@
+name = "Breath of Fire (GBA, emulator saves)"
+tab = "Party"
+accent = [180, 70, 40]
+kind = "Breath of Fire (GBA) save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["AP", "/AP"], ["Max AP", "/Max AP"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["AP", "/AP"], ["Max AP", "/Max AP"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gold", "/Slot 3/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["AP", "/AP"], ["Max AP", "/Max AP"]]
+
