@@ -14,7 +14,7 @@ cols = [
     ["Speed", "/Speed"],
     ["Acceleration", "/Acceleration"],
     ["Agility", "/Agility"],
-    ["Balance", "/Balance"],
+    ["Sense of balance", "/Balance"],
     ["Endurance", "/Endurance"],
     ["Puck control", "/Puck control"],
     ["Deking", "/Deking"],

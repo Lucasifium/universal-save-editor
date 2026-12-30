@@ -22313,7 +22313,7 @@ Slime keys
 = Schleimschlüssel
 
 Slot 1
-= Slot 1
+= Speicherplatz 1
 
 Slot 1: Bubblegloop Swamp jiggies
 = Speicherplatz 1: Jiggies in Bubblegloop Swamp
@@ -22370,7 +22370,7 @@ Slot 1: weapons
 = Speicherplatz 1: Waffen
 
 Slot 2
-= Slot 2
+= Speicherplatz 2
 
 Slot 2: Bubblegloop Swamp jiggies
 = Speicherplatz 2: Jiggies in Bubblegloop Swamp
@@ -22427,7 +22427,7 @@ Slot 2: weapons
 = Speicherplatz 2: Waffen
 
 Slot 3
-= Slot 3
+= Speicherplatz 3
 
 Slot 3: Bubblegloop Swamp jiggies
 = Speicherplatz 3: Jiggies in Bubblegloop Swamp
@@ -22484,7 +22484,7 @@ Slot 3: weapons
 = Speicherplatz 3: Waffen
 
 Slot 4
-= Slot 4
+= Speicherplatz 4
 
 Slot 4: cheats
 = Speicherplatz 4: Cheats
@@ -22496,16 +22496,16 @@ Slot 4: options
 = Speicherplatz 4: Optionen
 
 Slot 5
-= Slot 5
+= Speicherplatz 5
 
 Slot 6
-= Slot 6
+= Speicherplatz 6
 
 Slot 7
-= Slot 7
+= Speicherplatz 7
 
 Slot 8
-= Slot 8
+= Speicherplatz 8
 
 Slot points
 = Slot-Punkte
@@ -34808,7 +34808,7 @@ Shared skill points
 = Gemeinsame Fertigkeitspunkte
 
 Slot 9
-= Slot 9
+= Speicherplatz 9
 
 Stock EXP
 = EXP-Vorrat
@@ -59693,16 +59693,16 @@ Highest MP
 = Höchste MP
 
 Level 1
-= Stufe 1
+= Level 1
 
 Level 2
-= Stufe 2
+= Level 2
 
 Level 3
-= Stufe 3
+= Level 3
 
 Level 4
-= Stufe 4
+= Level 4
 
 Items someone wears can be changed once they are taken off in the game.
 = Angelegte Gegenstände lassen sich ändern, sobald sie im Spiel abgelegt sind.
@@ -66316,16 +66316,16 @@ Game screen: Your gil, the job, level, experience, HP, MP, stats and equipment o
 = Spielansicht: die Gil, dazu Beruf, Stufe, Erfahrung, HP, MP, Werte und Ausrüstung der vier Helden sowie die Gegenstände im Inventar
 
 Level 5
-= Stufe 5
+= Level 5
 
 Level 6
-= Stufe 6
+= Level 6
 
 Level 7
-= Stufe 7
+= Level 7
 
 Level 8
-= Stufe 8
+= Level 8
 
 A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag.
 = Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Die Gil und Schritte, dazu Klasse, Stufe, Erfahrung, HP, MP, Werte und Ausrüstung der vier Helden sowie die Gegenstände im Beutel.
@@ -82388,16 +82388,16 @@ data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, whic
 = data001Slot.bin in Steam\userdata\<account>\3046600\remote\win64_save; darin stehen alle Speicherplätze. Der eigene Schlüssel des Spielstands öffnet ihn, und seine Prüfsumme wird beim Speichern neu berechnet; er bleibt an das Konto gebunden, das ihn erstellt hat. Geld, Seelen und die Anzahl der Gegenstände, Munition und Geschenke in jedem benutzten Speicherplatz. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten.
 
 Slot 17
-= Slot 17
+= Speicherplatz 17
 
 Slot 18
-= Slot 18
+= Speicherplatz 18
 
 Slot 19
-= Slot 19
+= Speicherplatz 19
 
 Slot 20
-= Slot 20
+= Speicherplatz 20
 
 Slot 9: items
 = Speicherplatz 9: Gegenstände
@@ -83136,7 +83136,6 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <Level>_<Datum> (ohne Endung; die .meta-Datei daneben enthält den Namen)
 
-# src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 und den Ordnern daneben, ein Ordner pro Speicherplatz. Dein Instinkt, die Vorräte, die deine Gadgets verbrauchen, und der Schwierigkeitsgrad am letzten Kontrollpunkt. Die index.save daneben bleibt, wie sie ist. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.
 
@@ -83151,6 +83150,27 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Schwierigkeitsgrad (0–2)
+
+More karts, first set
+= Weitere Karts, erste Reihe
+
+More karts, second set
+= Weitere Karts, zweite Reihe
+
+All 36 karts
+= Alle 36 Karts
+
+Wizard staff
+= Zauberstab
+
+Sense of balance
+= Gleichgewicht
+
+Can be played
+= Spielbar
+
+Won, perfect
+= Gewonnen, perfekt
 
 Game screen: each character's HP and experience
 = Spielansicht: HP und Erfahrung jedes Charakters

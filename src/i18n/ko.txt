@@ -83102,7 +83102,6 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <레벨>_<날짜> (확장자 없음, 이름은 옆에 있는 .meta 파일에 있음)
 
-# src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 및 옆 폴더의 data.save(저장 슬롯마다 폴더 하나). 마지막 체크포인트의 본능, 가젯이 쓰는 보급품, 난이도. 옆의 index.save는 그대로 둡니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
 
@@ -83117,6 +83116,27 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 난이도 (0–2)
+
+More karts, first set
+= 추가 카트 1차
+
+More karts, second set
+= 추가 카트 2차
+
+All 36 karts
+= 카트 36대 전부
+
+Wizard staff
+= 마법 지팡이
+
+Sense of balance
+= 균형 감각
+
+Can be played
+= 플레이 가능
+
+Won, perfect
+= 완벽하게 클리어
 
 Game screen: each character's HP and experience
 = 게임 화면: 각 캐릭터의 HP와 경험치

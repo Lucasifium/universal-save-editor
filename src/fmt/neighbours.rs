@@ -2,13 +2,14 @@
 //! and the audience rating of every episode.
 
 use super::fields::{Builder, Checksum};
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::sync::Arc;
 
 pub const KIND: &str = "Neighbours From Hell progress";
 
 const KEY: u8 = 0x2F;
-const STATES: [(&str, &str); 2] = [("playable", "Can be played"), ("perfect", "Won, perfect")];
+const STATES: [(&str, &str); 2] = [("playable", tx("Can be played")), ("perfect", tx("Won, perfect"))];
 
 fn open(d: &[u8]) -> Option<String> {
     if d.len() % 2 != 0 || d.len() > 1 << 20 || !d.starts_with(&[0xFF ^ KEY, 0xFE ^ KEY]) {

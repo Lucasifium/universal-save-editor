@@ -684,6 +684,30 @@ fn named_in_words(names: &[(&str, &str)], id: &str) -> Option<String> {
     })
 }
 
+/// A name without the colour and weight tags some games keep around it:
+/// `<color=#008000ff>Shotgun</color>` is "Shotgun".
+fn without_markup(name: String) -> String {
+    if !name.contains("</") {
+        return name;
+    }
+    let mut out = String::new();
+    let mut rest = name.as_str();
+    while let Some(at) = rest.find('<') {
+        out.push_str(&rest[..at]);
+        rest = &rest[at..];
+        let tag = rest[1..].strip_prefix('/').unwrap_or(&rest[1..]);
+        let tagged = ["color=", "color>", "size=", "size>", "b>", "i>"].iter().any(|t| tag.starts_with(t));
+        match rest.find('>').filter(|_| tagged) {
+            Some(end) => rest = &rest[end + 1..],
+            None => {
+                out.push('<');
+                rest = &rest[1..];
+            }
+        }
+    }
+    out + rest
+}
+
 /// Compares names the way a person sorts them: letters without regard to case, and runs of
 /// digits by their value ("Slot 2" before "Slot 10").
 pub(crate) fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
@@ -978,6 +1002,12 @@ fn tr_text(s: &str) -> String {
     let t = tr_any(s);
     if t != s {
         return t.to_string();
+    }
+    // Several of one item: "Item 106 (2)".
+    if let Some((head, n)) = s.strip_suffix(')').and_then(|s| s.rsplit_once(" (")) {
+        if !n.is_empty() && n.chars().all(|c| c.is_ascii_digit()) {
+            return format!("{} ({n})", tr_text(head));
+        }
     }
     if let Some((head, rest)) = s.split_once(": ") {
         return crate::i18n::labelled(&tr_text(head), &tr_text(rest));
@@ -1533,11 +1563,13 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // A drop-down of names needs more room than a number, but has no −/+.
                 let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v, cx.root).is_some());
                 let any_pick = shown[range.clone()].iter().any(|(_, p)| is_pick(cx, p));
-                let boxes = if any_pick { f32::max(170.0, 110.0 + steppers) } else { 110.0 + steppers };
+                // A long decimal gets a wider box, so none of it is cut off.
+                let typed = cx.box_width(ui, shown[range.clone()].iter().filter(|(_, p)| !is_pick(cx, p)).map(|(_, p)| p.as_str())).max(110.0);
+                let boxes = if any_pick { f32::max(170.0, typed + steppers) } else { typed + steppers };
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - boxes - 14.0).max(90.0));
                 grid.show(ui, |ui| {
                     for (label, p) in &shown[range] {
-                        let width = if is_pick(cx, p) { 170.0 } else { 110.0 };
+                        let width = if is_pick(cx, p) { 170.0 } else { typed };
                         if own_names && !label.contains(' ') {
                             cx.label_as_is(ui, label, p);
                             ui.horizontal(|ui| cx.editor_named(ui, p, width, label));
@@ -1683,7 +1715,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     let names_of = |cx: &GameCtx, r: usize, key: &str, key_name: &String| {
                         let raw = row_name(cx, key, key_name);
                         let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
-                        let name = numbered_row(t, r, table_row_name(t, name));
+                        let name = without_markup(numbered_row(t, r, table_row_name(t, name)));
                         // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
                         let short = if t.names.iter().any(|(_, n)| *n == name) { name.clone() } else { readable_id(&name).unwrap_or_else(|| short_item_name(&name)) };
                         (raw, name, short)
@@ -2210,6 +2242,13 @@ pub(crate) mod tests {
         assert_eq!(detect("XML", &fs17).map(game_name), Some("Farming Simulator 17"));
         let fs19 = json!({"careerSavegame": {"settings": {"mapId": "MapUS"}, "statistics": {"money": 1, "playTime": 3}}});
         assert_eq!(detect("XML", &fs19).map(game_name), Some("Farming Simulator 19, 22 and 25: savegame"));
+    }
+
+    #[test]
+    fn tags_around_a_name_are_left_out() {
+        let shown = |name: &str| without_markup(name.to_string());
+        assert_eq!(shown("<color=#008000ff>Shotgun</color>"), "Shotgun");
+        assert_eq!(shown("<b>A</b> <- B </x>"), "A <- B </x>");
     }
 
     #[test]

@@ -13,7 +13,7 @@ const SECOND: &str = "World Racing 2 career";
 const MOST_SCORE: i64 = 99_999_999;
 /// The table of what can be unlocked, the list on the screen and one entry of it.
 const UNLOCKS: [(&str, &str, &str); 4] =
-    [("CarsDB", "Cars", "Car"), ("TracksDB", "Tracks", "Track"), ("ChampShipsDB", "Championships", "Championship"), ("MissionsDB", "Missions", "Mission")];
+    [("CarsDB", "Cars", "Car"), ("TracksDB", "Tracks", "Race track"), ("ChampShipsDB", "Championships", "Championship"), ("MissionsDB", "Missions", "Mission")];
 
 struct Column<'a> {
     table: &'a str,
