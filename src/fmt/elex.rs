@@ -21,6 +21,10 @@ const MOST: i64 = 999_999_999;
 /// The hash of the text in front of an attribute's name, and in front of the other values'.
 const ATTRIBUTE: u32 = 0x4FB6_7C94;
 const VALUE: u32 = 0x130A_282F;
+/// The names of three values of Risen 3 as they are in the save.
+const DEXTERITY: u32 = 0xECE2_3B17;
+const HEALTH: u32 = 0xA8FB_7085;
+const MOST_HEALTH: u32 = 0x4A2D_0E9F;
 /// A section's head: its name, `GEC2`, its name again, a version, the size and one more number.
 const HEAD: usize = 18;
 
@@ -127,6 +131,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for (name, label) in attributes {
         b.ranged(&["Attributes", label], place(hash(ATTRIBUTE, name)).ok_or_else(bad)?, Kind::I32, 0, MOST);
+    }
+    if kind == RISEN3 {
+        // Two more places, known from the PlayStation 3 cheat codes in apollo-patches.
+        if let Some(at) = place(DEXTERITY) {
+            b.ranged(&["Attributes", "Dexterity"], at, Kind::I32, 0, MOST);
+        }
+        if let (Some(at), Some(most)) = (place(HEALTH), place(MOST_HEALTH).and_then(|at| u32_at(d, at)?.checked_add(u32_at(d, at + 4)?))) {
+            b.ranged(&["Hero", "Health"], at, Kind::I32, 1, i64::from(most));
+            b.info(&["Hero", "Maximum health"], most);
+        }
     }
     Ok(b.finish(kind, Checksum::None))
 }

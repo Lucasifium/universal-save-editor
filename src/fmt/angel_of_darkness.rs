@@ -233,10 +233,27 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.inside(d, put_back);
     if packed.len() + SPARE <= FILE - 4 {
         b.ranged(&["Lara", "Money"], MONEY, Kind::U32, 0, 99_999_999);
+        carried(&mut b, &plain);
     } else {
         b.info(&["Lara", "Money"], u32_at(&plain, MONEY)?);
     }
     Some(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+}
+
+/// The medicine and ammunition of both.
+fn carried(b: &mut Builder, plain: &[u8]) {
+    let lists = items(plain).unwrap_or_default();
+    let mut row = 0;
+    for (who, (at, many)) in ["Lara", "Kurtis"].into_iter().zip(lists) {
+        for at in (0..many).map(|i| at + i * ITEM) {
+            let Some((name, has)) = item(plain, at).and_then(|(id, has)| Some((NAMES.iter().find(|n| n.0 == id)?.1, has))) else { continue };
+            row += 1;
+            let key = format!("{row:02}");
+            b.info(&["Items", &key, "Owner"], who);
+            b.info(&["Items", &key, "Item"], name);
+            b.ranged(&["Items", &key, "Quantity"], at + 6, Kind::I32, 0, MOST.max(has.into()));
+        }
+    }
 }
 
 fn parse_pc(d: &[u8]) -> Option<TreeDoc> {
@@ -249,18 +266,7 @@ fn parse_pc(d: &[u8]) -> Option<TreeDoc> {
     b.inside(d, put_back_pc);
     if packed.len() + SPARE <= FILE - 4 {
         b.ranged(&["Lara", "Money"], MONEY, Kind::I32, 0, 99_999_999);
-        let lists = items(&plain).unwrap_or_default();
-        let mut row = 0;
-        for (who, (at, many)) in ["Lara", "Kurtis"].into_iter().zip(lists) {
-            for at in (0..many).map(|i| at + i * ITEM) {
-                let Some((name, has)) = item(&plain, at).and_then(|(id, has)| Some((NAMES.iter().find(|n| n.0 == id)?.1, has))) else { continue };
-                row += 1;
-                let key = format!("{row:02}");
-                b.info(&["Items", &key, "Owner"], who);
-                b.info(&["Items", &key, "Item"], name);
-                b.ranged(&["Items", &key, "Quantity"], at + 6, Kind::I32, 0, MOST.max(has.into()));
-            }
-        }
+        carried(&mut b, &plain);
     } else {
         b.info(&["Lara", "Money"], u32_at(&plain, MONEY)?);
     }

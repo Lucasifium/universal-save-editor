@@ -18,6 +18,14 @@ const SIZE: usize = HEAD + SLOTS * (FACTS + SLOT);
 /// Where the metals are among the facts and, twice, in the slot.
 const FACT_METALS: usize = 0x1A;
 const METALS: [usize; 2] = [0x1C, 0x20];
+/// A byte for each chip, 1 once it is made; the PlayStation 2 game keeps them in the same order.
+const CHIPS: [(&str, usize, std::ops::RangeInclusive<usize>); 3] = [("X's chips", 0x203, 0..=0xD), ("Zero's chips", 0x24B, 0..=0x16), ("Axl's chips", 0x293, 0..=0x16)];
+/// An empty name is a place that isn't used; Axl goes without the ones only Zero has.
+const CHIP_NAMES: [&str; 23] = [
+    "Life Up", "Life Up +1", "Life Up +2", "", "Weapon Up", "Weapon Up +1", "Weapon Up +2", "", "Double Barrier", "Speedy Recovery", "Chain Combo", "Super Recover",
+    "Spike Walker", "Weapon Converter", "Shock Absorber", "Saber Skill +1", "Saber Skill +2", "D Glaive", "K Knuckle", "B Fan", "T Breaker", "X Blade", "Shield Armor",
+];
+const NOT_AXLS: [usize; 8] = [0xD, 0xF, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15];
 const MOST_METALS: i64 = 999_999;
 
 fn facts(slot: usize) -> usize {
@@ -76,6 +84,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let seconds = le32(d, slot);
         b.info(&["Slots", &name, tx("Play time")], format!("{}:{:02}:{:02}", seconds / 3600, seconds / 60 % 60, seconds % 60));
         b.info(&["Slots", &name, tx("Saved on")], format!("{year}-{month:02}-{day:02} {hour:02}:{minute:02}"));
+        for (whose, first, all) in CHIPS {
+            for n in all.filter(|n| !CHIP_NAMES[*n].is_empty() && !(whose == "Axl's chips" && NOT_AXLS.contains(n))) {
+                b.pick(&[&name, whose, CHIP_NAMES[n]], slot + first + n, Kind::U8, &[("No".into(), 0), ("Yes".into(), 1)]);
+            }
+        }
     }
     if b.is_empty() {
         return Err(ODD.into());
@@ -113,8 +126,10 @@ mod tests {
         assert_eq!((&doc.view["Slots"]["Slot 5"]["Play time"], &doc.view["Slots"]["Slot 5"]["Saved on"]), (&"8:11:06".into(), &"2005-07-31 10:05".into()));
         assert_eq!(doc.view["Slots"].as_object().unwrap().len(), 2);
         doc.set("/Slots/Slot 5/Metals", 999_999.into()).unwrap();
+        doc.set("/Slot 5/Zero's chips/D Glaive", "Yes".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
+        assert_eq!(out[data(4) + 0x24B + 17], 1);
         assert_eq!([le32(&out, facts(4) + FACT_METALS), le32(&out, data(4) + METALS[1])], [999_999; 2]);
         assert_eq!(out[..facts(4)], d[..facts(4)]);
         let mut bad = d.clone();

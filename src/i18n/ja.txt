@@ -3495,9 +3495,6 @@ save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPl
 save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
 = <ゲームのインストールフォルダー>\saves の save_<time>（セーブごとに1ファイル、名前はセーブ名と同じ）。クレジット、持っているアイテムの数。先にゲームを終了してください。
 
-savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
-= Steam\userdata\<account>\221040\remote の savedata.bin。スキルポイント。先にゲームを終了してください。
-
 savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
 = <ゲームのインストールフォルダー> の savegame.<number>（セーブごとに1ファイル、名前はセーブ名と同じ）。全陣営のクレジット。先にゲームを終了してください。
 
@@ -15955,11 +15952,8 @@ Wrenches spent
 Yellow orbs
 = 黄オーブ
 
-dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
-= Steam\userdata\<account>\631510\remote の dmc1.sav：使用中の各スロットのオーブとプレイ時間。
-
-inventory.zwei from Documents\\My Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, weapon upgrade levels and stat upgrades.
-= Documents\My Games\TangoGameworks\The Evil Within\base\savegame\<slot> の inventory.zwei：グリーンジェル、罠パーツ、武器強化レベル、能力強化。
+dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.
+= Steam\userdata\<account>\631510\remote の dmc1.sav：使用中の各スロットのオーブ、難易度、ミッション、体力、スキル、ランク、統計。
 
 savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: skill points, experience, level, inventory amounts, the resource store and the safehouse storage.
 = Documents\Avalanche Studios\GenerationZero\Saves\<account> の savegame：スキルポイント、経験値、レベル、インベントリの数量、資源ストレージ、隠れ家の倉庫。
@@ -38861,8 +38855,8 @@ Game screen (the original PC release): money and the stored stats of each unlock
 Game screen for .hack//Infection, Mutation, Outbreak and Quarantine: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven; each dhdata file of the save folder is one slot, and its checksum and preview in the system file are written again
 = .hack//Infection、Mutation、Outbreak、Quarantineのゲーム画面：プレイ時間、解放したサーバー、各パーティーメンバーのクラス、レベル、経験値、所持金、親密度、ステータス、Elf's Havenのアイテム。セーブフォルダー内の各dhdataファイルが1スロットで、システムファイル内のチェックサムとプレビューも書き直されます
 
-Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play time for each used slot
-= Devil May Cry 1（dmc1.sav）のゲーム画面：使用中の各スロットのレッド、イエロー、ブルーオーブとプレイ時間
+Game screen for Devil May Cry 1 (dmc1.sav): orbs, difficulty, mission, health, skills, ranks and statistics of each used slot
+= Devil May Cry 1（dmc1.sav）のゲーム画面：使用中の各スロットのオーブ、難易度、ミッション、体力、スキル、ランク、統計
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = JC Dentonのゲーム画面：クレジット、スキルポイント、バイオ電気エネルギー、部位ごとの体力、弾薬、医療キットなどの所持数、スキルと強化のレベル（ゲームが省いた値は設定できません）。
@@ -39044,9 +39038,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right
 = ゲーム画面: 各キャラクターの体力、攻撃、防御、スペシャルゲージ、スキルスロット。暗号化されたセーブを開き、チェックサムを正しく保ちます
 
-Game screen: each custom character's level, experience, attribute points and the six attributes
-= ゲーム画面: 各カスタムキャラクターのレベル、経験値、能力ポイント、6 つの能力値
-
 Game screen: each empire's treasury (BC), research points and ship range, and each colony's stored production, marines and tanks. The save has no checksum
 = ゲーム画面: 各帝国の国庫 (BC)、研究ポイント、艦船の航続距離、各植民地の蓄積された生産力、海兵隊、戦車。このセーブにはチェックサムがありません
 
@@ -39214,9 +39205,6 @@ Game screen: gold, wood, iron, stone, mana crystals and loan
 
 Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out)
 = ゲーム画面: ゴールド、各パーティメンバーのレベル、経験値、アクションポイント、体力、能力ポイント、Colours of Lumina の Lumina、各武器のレベル、アイテム数 (コスメティックは対象外)
-
-Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
-= ゲーム画面: グリーンジェル、トラップ部品、ハンドガン、ショットガン、ライフル、マグナム、Agony Crossbow の武器アップグレードレベル、inventory.zwei のステータス強化 (保存時にそのチェックサムが書き直されます)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = ゲーム画面: 体力、アーマー、種類別の弾薬 (9mm、.357、バックショット、ウランなど) と各武器のマガジン。その場で変更します。ゲームが 0 のため省略した値 (アーマーなし、空のマガジン) は設定できません。
@@ -47345,11 +47333,8 @@ Toughness
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = 先にゲームを閉じてください。セーブデータのチェックサムは自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
 
-Game screen: your Lucre. The save's sum is written again
-= ゲーム画面: 所持金（ルク）。セーブデータのチェックサムは書き直されます
-
-data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
-= Documents\Legend of Mana\Steam\<Steam ID> の data_000_NNNN.bin（2021 年のリマスター版）。所持金（ルク）。セーブデータのチェックサムは自動で書き直されます。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Documents\Legend of Mana\Steam\<Steam ID> の data_000_NNNN.bin（2021 年のリマスター版）。ルクと、主人公、仲間、ペットのレベル、経験値、HP、能力値。セーブデータのチェックサムは自動で書き直されます。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
 
 # Nioh 2
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
@@ -58982,12 +58967,6 @@ Bullet Bob's rounds
 Izo's rounds
 = イゾの弾
 
-slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
-= ゲームフォルダーにある slot0.sav から slot4.sav。ユニット。先にゲームを閉じてください。
-
-Game screen: units
-= ゲーム画面: ユニット
-
 The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
 = ゲームフォルダーの SaveGames\SP0 など、セーブのフォルダーにある !main.nsg ファイル。お金、経験値、体力、血、人間性、筋力、器用さ、スタミナ。先にゲームを閉じてください。
 
@@ -61080,11 +61059,8 @@ A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the g
 Game screen: essence
 = ゲーム画面: エッセンス
 
-savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
-= ゲームフォルダーの savedata.dat。リメイク版と Ultimate HD Edition はセーブ形式が異なります。ペセタ、体力、弾薬。先にゲームを閉じてください。
-
-Game screen: pesetas, health and ammo
-= ゲーム画面: ペセタ、体力、弾薬
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned. Close the game first.
+= ゲームフォルダーの savedata.dat。リメイク版と Ultimate HD Edition はセーブ形式が異なります。ペセタ、体力、弾薬、財宝、各武器の改造段階。先にゲームを閉じてください。
 
 Handgun ammo
 = ハンドガンの弾
@@ -62018,10 +61994,6 @@ Game screen: prestige, units and experience
 
 # Lost Planet 3
 
-SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
-= プレイ中の SaveSlot フォルダーにある SPCheckpoint0.sav。弾薬は持っている武器の分を変更できます。サーマルエナジー、弾薬。先にゲームを閉じてください。
-Game screen: T-Energy and ammo
-= ゲーム画面: サーマルエナジー、弾薬
 T-Energy
 = サーマルエナジー
 Halberd rifle
@@ -63284,9 +63256,6 @@ Flobberworm mucus
 Game screen: seteks, magic rings and character attributes
 = ゲーム画面: セテク、マジックリング、キャラクターの能力値
 
-A playdata file from the savedata folder. Credits. Close the game first.
-= savedata フォルダーの playdata ファイル。クレジット。先にゲームを閉じてください。
-
 Game screen: credits
 = ゲーム画面: クレジット
 
@@ -63922,9 +63891,6 @@ WayneTech Chips
 
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = ゲーム画面: スタッド、ウェインテックチップ、プレイ時間。暗号化は自動で処理され、その他はすべてツリーにあります。
-
-Game screen: money, weapons and ammunition, hidden packages and the main statistics
-= ゲーム画面: 所持金、武器と弾薬、隠しパッケージ、主な統計
 
 Game screen: money, the clock, hidden packages, mission rewards and the main statistics
 = ゲーム画面: 所持金、時刻、隠しパッケージ、ミッション報酬、主な統計
@@ -66582,9 +66548,6 @@ Game screen: crypto, reputation level and reputation points
 Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
 = ゲーム画面: 各ヒーローのレベル、経験値、スキルポイント、ステータス、指令員ランク、ハッキングのライフ
 
-Game screen: gold, glory, soul and seven attributes
-= ゲーム画面: ゴールド、栄光、魂、7つの能力値
-
 Game screen: gold, witch coins, experience, skill points and materials
 = ゲーム画面: ゴールド、魔女のコイン、経験値、スキルポイント、素材
 
@@ -66800,9 +66763,6 @@ SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, 
 
 SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
 = %USERPROFILE%\\Saved Games\\ELEX\\SaveGames の SaveData_<number>.save。エレクシット、経験値、未使用ポイント、冷淡さ、5つの能力値を編集できます。ジャックスの装備によるボーナスは含みません。先にゲームを終了してください。
-
-SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
-= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames の SaveData_<number>.save。ゴールド、栄光、魂、能力値を編集できます。主人公の装備によるボーナスは含みません。先にゲームを終了してください。
 
 SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
 = %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames の SaveSlot<number>.sav。各ヒーローのレベル、経験値、スキルポイント、ステータス、指令員ランク、ハッキングのライフを、それらを含む最新のシーンの値で編集できます。先にゲームを終了してください。
@@ -67056,8 +67016,8 @@ Closet Key
 Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
 = ゲーム画面: アドルのゴールド、HP、最大HP。セーブの2層の暗号化とチェックサムは自動で処理されます
 
-Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
-= ゲーム画面: ファイル内の各セーブの難易度、解放した特典、レベッカとビリーの所持品。暗号化とチェックサムは自動で処理されます
+Game screen: difficulty, health, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= ゲーム画面: ファイル内の各セーブの難易度、体力、解放した特典、レベッカとビリーの所持品。暗号化とチェックサムは自動で処理されます
 
 Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
 = ゲーム画面: カルマトークンと、ヤギが持てるすべての装備。セーブの暗号化は自動で処理されます
@@ -67110,8 +67070,14 @@ This save can take new entries here, but not lose any.
 biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
 = Steam\\userdata\\<account>\\304240\\remoteのbiodata.bin（暗号化とチェックサムは自動で処理されます）。ファイル内の各セーブで所持またはアイテムボックスに保管している弾薬、ハーブ、スプレー、インクリボン、護身用アイテム。
 
-data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
-= Steam\\userdata\\<account>\\339340\\remoteのdata0.bin（暗号化とチェックサムは自動で処理されます）。ファイル内の各セーブの難易度、特典、レベッカとビリーの所持品。
+Rebecca's health
+= レベッカの体力
+
+Billy's health
+= ビリーの体力
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry.
+= Steam\\userdata\\<account>\\339340\\remoteのdata0.bin（暗号化とチェックサムは自動で処理されます）。ファイル内の各セーブの難易度、レベッカとビリーの体力、特典、レベッカとビリーの所持品。
 
 # How to Fish
 <name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
@@ -70769,8 +70735,8 @@ Game screen: money, yuanbao, food, vegetables and meat
 the game's Flash save folder
 = ゲームのFlashセーブフォルダー
 
-Game screen: money, praise, items and treasures of every save slot
-= ゲーム画面：各スロットの所持金、幸玉、道具、お宝
+Game screen: money, praise, health, food, ink, items and treasures of every save slot
+= ゲーム画面：各スロットの所持金、幸玉、体力、食べ物、墨、道具、お宝
 
 Game screen: money, sponsor standing and park objects
 = ゲーム画面：所持金、スポンサー評価、パークオブジェクト
@@ -72884,11 +72850,11 @@ Game screen: money, experience and items
 fs<slot>.sav. Money, experience and items. Close the game first.
 = fs<slot>.sav。所持金、経験値、アイテム。先にゲームを終了してください。
 
-Game screen: the metals of each save slot
-= ゲーム画面: 各セーブスロットのメタル
+Game screen: the metals of each save slot, and the chips of X, Zero and Axl
+= ゲーム画面: 各セーブスロットのメタルと、エックス、ゼロ、アクセルのチップ
 
-gamedata.wss. The metals of each save slot. Close the game first.
-= gamedata.wss。各セーブスロットのメタル。先にゲームを終了してください。
+gamedata.wss. The metals and the chips of each save slot. Close the game first.
+= gamedata.wss。各セーブスロットのメタルとチップ。先にゲームを終了してください。
 
 Game screen: money, and the party's HP and MP
 = ゲーム画面: 所持金、パーティのHPとMP
@@ -76647,9 +76613,6 @@ Game screen: money, every character's level and stats, skills, items
 Game screen: money, health and items
 = ゲーム画面：お金、体力、アイテム
 
-Game screen: every officer's stats and weapon experience
-= ゲーム画面：全武将の能力値、武器の経験値
-
 Game screen: money, aircraft and special weapons
 = ゲーム画面：お金、機体、特殊兵装
 
@@ -76709,9 +76672,6 @@ Game screen: points, films, healing items and which files you have found
 
 Game screen: fight money
 = ゲーム画面：ファイトマネー
-
-Game screen: healing items and ammo
-= ゲーム画面：回復アイテム、弾薬
 
 Socks to trade in
 = 交換できるくつ下
@@ -78059,14 +78019,8 @@ Fiona
 storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
 = Steam\userdata\<account>\234670\remote の storm3.s または storm3trilogy.S。所持金（両）。先にゲームを終了してください。
 
-stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
-= Steam\userdata\<account>\272510\remote の stormr.s。所持金（両）とメダル。先にゲームを終了してください。
-
 Game screen: Ryo
 = ゲーム画面: 両
-
-Game screen: Ryo and medals
-= ゲーム画面: 両とメダル
 
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = ゲーム画面：JC Dentonのクレジット、スキルポイント、生体電気エネルギー
@@ -79975,8 +79929,8 @@ Game screen: options and extras
 A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：オプション、おまけ。
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
-= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金。
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, health items and ammunition.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、回復アイテム、弾薬。
 
 Game screen: health and armor, flashlight, ammo
 = ゲーム画面：体力とアーマー、フラッシュライト、弾薬
@@ -80076,6 +80030,9 @@ Slot 3: Episode III
 
 A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
 = ゲームキューブのセーブデータ（.gci）。変更できる項目：スタッド、クリア済みチャプター、ミニキット、ゴールドブロック、レッドブロック。
+
+savegame.bin from the game folder. You can change studs, finished chapters, minikits, gold bricks, and red bricks. Close the game first.
+= ゲームフォルダーの savegame.bin。変更できる項目：スタッド、クリア済みチャプター、ミニキット、ゴールドブロック、レッドブロック。先にゲームを閉じてください。
 
 Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
 = ゲーム画面：スタッド、クリア済みチャプター、ミニキット、ゴールドブロック、レッドブロック
@@ -80178,9 +80135,6 @@ Upgrade 5
 
 shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 = shared_card_1.mcd、<save>.mcs (カードスロットごとに 1 つのセーブ)、<game>.gci
-
-A GameCube save (.gci). You can change units.
-= ゲームキューブのセーブデータ（.gci）。変更できる項目：ユニット。
 
 A GameCube save (.gci). You can change coins and lives.
 = ゲームキューブのセーブデータ（.gci）。変更できる項目：コインと残機。
@@ -83070,12 +83024,6 @@ Ancient Souls
 PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
 = PKSave_PlayerCore_N.sav。ゴールドと古の魂。セーブのハッシュは書き直されます。先にゲームを閉じてください。
 
-Game screen: cash (in cents)
-= ゲーム画面: 所持金（セント単位）
-
-srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
-= Steam の remote フォルダーにある srgsave_NN.srgs_pc。所持金はセント単位で保存されます。先にゲームを閉じてください。
-
 Game screen: gold, fluxite, artifacts, energy, tickets and creatures
 = ゲーム画面: ゴールド、フラクサイト、アーティファクト、エネルギー、チケット、生き物
 
@@ -85964,3 +85912,108 @@ Hard, special mode
 
 Universe
 = ユニバース
+
+The SAVE file of the PC game, or a PlayStation 2 save.
+= PC版のSAVEファイル、またはPlayStation 2のセーブです。
+
+save.dat from Steam, or the save file of the Switch version.
+= Steam版のsave.dat、またはSwitch版のセーブファイルです。
+
+A sh2pcsave file from the game's data\\save folder, or the save of the Xbox version. Maria's revolver is listed with the other weapons.
+= ゲームのdata\\saveフォルダーにあるsh2pcsaveファイル、またはXbox版のセーブです。マリアのリボルバーは他の武器と一緒に表示されます。
+
+Game screen: units, items and hovercraft parts
+= ゲーム画面: ユニット、アイテム、ホバークラフトのパーツ
+
+A GameCube save (.gci). You can change units, what Jade carries and the parts of the hovercraft.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ユニット、ジェイドの持ち物、ホバークラフトのパーツ。
+
+slot0.sav to slot4.sav, in the game folder, or a PlayStation 2 save. Units, what Jade carries and the parts of the hovercraft. Close the game first.
+= ゲームフォルダーにある slot0.sav から slot4.sav、またはPlayStation 2のセーブ。ユニット、ジェイドの持ち物、ホバークラフトのパーツ。先にゲームを閉じてください。
+
+Game screen: every officer's stats and points, weapon experience, items
+= ゲーム画面：全武将の能力とポイント、武器の経験値、アイテム
+
+Game screen: money, health, armor, weapons and ammunition, hidden packages and the main statistics
+= ゲーム画面: 所持金、体力、アーマー、武器と弾薬、隠しパッケージ、主な統計
+
+Burst shot
+= バーストショット
+
+Charge shot
+= チャージショット
+
+Game screen: credits and weapon upgrades
+= ゲーム画面: クレジット、武器の強化
+
+Lucky tickets
+= ラッキーチケット
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence, health, magic and healing items. Close the game first.
+= ドキュメント\KoeiTecmo のゲームのフォルダーにある .DAT ファイル。エッセンス、体力、魔法、回復アイテム。先にゲームを閉じてください。
+
+Game screen: essence, health, magic and healing items
+= ゲーム画面: エッセンス、体力、魔法、回復アイテム
+
+A playdata file from the savedata folder. Credits and weapon upgrades. Close the game first.
+= savedata フォルダーの playdata ファイル。クレジット、武器の強化。先にゲームを閉じてください。
+
+Game screen: cash (in cents) and data clusters
+= ゲーム画面: 所持金（セント単位）、データクラスター
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents, and data clusters. Close the game first.
+= Steam の remote フォルダーにある srgsave_NN.srgs_pc。所持金（セント単位で保存）とデータクラスター。先にゲームを閉じてください。
+
+Game screen: Ryo, medals and tickets
+= ゲーム画面: 両、メダル、チケット
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo, medals and tickets. Close the game first.
+= Steam\userdata\<account>\272510\remote の stormr.s。所持金（両）、メダル、チケット。先にゲームを終了してください。
+
+Small herbs
+= 小さな薬草
+
+Grains of spiritual life
+= 霊命の粒
+
+Game screen: skill points and skills
+= ゲーム画面: スキルポイント、スキル
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points and skills. Close the game first.
+= Steam\userdata\<account>\221040\remote の savedata.bin。スキルポイント、スキル。先にゲームを終了してください。
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= %USERPROFILE%\\Saved Games\\Risen3\\SaveGames の SaveData_<number>.save。体力、ゴールド、栄光、魂、能力値を編集できます。主人公の装備によるボーナスは含みません。先にゲームを終了してください。
+
+Game screen: health, gold, glory, soul and eight attributes
+= ゲーム画面: 体力、ゴールド、栄光、魂、8つの能力値
+
+Game screen: T-Energy, scrap and ammo
+= ゲーム画面: サーマルエナジー、スクラップ、弾薬
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy, scrap and ammo. Close the game first.
+= プレイ中の SaveSlot フォルダーにある SPCheckpoint0.sav。弾薬は持っている武器の分を変更できます。サーマルエナジー、スクラップ、弾薬。先にゲームを閉じてください。
+
+inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.
+= Saved Games\TangoGameworks\The Evil Within\base\savegame\<slot> の inventory.zwei：グリーンジェル、罠パーツ、所持アイテムと弾薬、武器強化レベル、能力強化。
+
+Game screen: green gel, trap parts, carried items and ammo, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
+= ゲーム画面: グリーンジェル、トラップ部品、所持アイテムと弾薬、ハンドガン、ショットガン、ライフル、マグナム、Agony Crossbow の武器アップグレードレベル、inventory.zwei のステータス強化 (保存時にそのチェックサムが書き直されます)
+
+Flame bolts
+= フレイムボルト
+
+Flash bolts
+= フラッシュボルト
+
+Freeze bolts
+= フリーズボルト
+
+Masters
+= 師匠
+
+dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and the bond with each master. Close the game first.
+= Steam\\userdata\\<account>\\323470\\remote の dbxv.sav。自分のキャラクターと各師匠との絆。先にゲームを終了してください。
+
+Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
+= ゲーム画面: 各カスタムキャラクターのレベル、経験値、能力ポイント、6 つの能力値、各師匠との絆

@@ -3,6 +3,7 @@
 !slots|824|8|200
 !is|624|ffffffffffffffffffffffff10ff0010
 !sum|u32|u32|4|820|0
+!xor|u32|u32|4|820|820
 @items|1=Herb|2=Medicine|3=Talisman|4=Soul Absorber|5=Power Jewel|6=Magic Jewel|7=Fluorite|23=Normal Arrows|24=Fire Arrows|25=Bullets|26=Burst Bullets|30=Kunai
 General>Enhancement points|608|u32|0..9999
 General>Souls collected in total|60c|u32|-

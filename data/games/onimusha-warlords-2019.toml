@@ -1,0 +1,266 @@
+name = "Onimusha: Warlords (2019)"
+tab = "Samanosuke"
+accent = [130, 50, 50]
+kind = "Onimusha: Warlords (2019) save"
+markers = ["/Info/Slots in use"]
+subtitle = "save.dat from Steam, or the save file of the Switch version."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Enhancement points", "/Slot 1/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 1/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Enhancement points", "/Slot 2/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 2/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Enhancement points", "/Slot 3/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 3/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Enhancement points", "/Slot 4/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 4/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Enhancement points", "/Slot 5/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 5/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Enhancement points", "/Slot 6/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 6/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Enhancement points", "/Slot 7/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 7/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Enhancement points", "/Slot 8/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 8/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 9"
+rows = [
+    ["Enhancement points", "/Slot 9/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 9/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 10"
+rows = [
+    ["Enhancement points", "/Slot 10/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 10/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 11"
+rows = [
+    ["Enhancement points", "/Slot 11/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 11/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 12"
+rows = [
+    ["Enhancement points", "/Slot 12/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 12/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 13"
+rows = [
+    ["Enhancement points", "/Slot 13/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 13/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 14"
+rows = [
+    ["Enhancement points", "/Slot 14/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 14/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 15"
+rows = [
+    ["Enhancement points", "/Slot 15/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 15/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 16"
+rows = [
+    ["Enhancement points", "/Slot 16/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 16/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 17"
+rows = [
+    ["Enhancement points", "/Slot 17/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 17/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 18"
+rows = [
+    ["Enhancement points", "/Slot 18/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 18/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 19"
+rows = [
+    ["Enhancement points", "/Slot 19/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 19/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 20"
+rows = [
+    ["Enhancement points", "/Slot 20/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 20/General/Souls collected in total"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: items"
+path = "/Slot 4/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 5: items"
+path = "/Slot 5/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 6: items"
+path = "/Slot 6/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 7: items"
+path = "/Slot 7/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 8: items"
+path = "/Slot 8/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 9: items"
+path = "/Slot 9/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 10: items"
+path = "/Slot 10/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 11: items"
+path = "/Slot 11/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 12: items"
+path = "/Slot 12/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 13: items"
+path = "/Slot 13/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 14: items"
+path = "/Slot 14/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 15: items"
+path = "/Slot 15/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 16: items"
+path = "/Slot 16/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 17: items"
+path = "/Slot 17/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 18: items"
+path = "/Slot 18/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 19: items"
+path = "/Slot 19/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 20: items"
+path = "/Slot 20/Items"
+name = []
+cols = [["Quantity", ""]]

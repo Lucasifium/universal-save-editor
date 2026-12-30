@@ -4,6 +4,8 @@
 //! 0xEF64 and the item counts in a table of 4-byte entries at 0xEF78, as the open-source Bayonetta
 //! save editor by type0dev (GPL-3.0) documents. The PC release keeps both 16 bytes earlier: its
 //! saves hold the halos (99,999,999 at the most) at 0xEF54 and the three compounds from 0xEF68.
+//! The last five items go by the PlayStation 3 cheat codes in apollo-patches, which have them in the order of
+//! the item menu, each broken piece before the whole one. Two halves make a pearl, so three can't be left over.
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
@@ -31,11 +33,11 @@ const ITEMS: [(&str, usize); 16] = [
     ("Mega Bloody Rose", 0xEF98),
     ("Yellow Moon", 0xEF9C),
     ("Mega Yellow Moon", 0xEFA0),
-    ("Broken Heart", 0xEFA4),
-    ("Broken Pearl", 0xEFA8),
-    ("Arcade Bullet", 0xEFAC),
-    ("Red Hot Shot", 0xEFB0),
-    ("Magic Flute", 0xEFB4),
+    ("Magic Flute", 0xEFA4),
+    ("Arcade Bullet", 0xEFA8),
+    ("Red Hot Shot", 0xEFAC),
+    ("Broken Heart", 0xEFB4),
+    ("Broken Pearl", 0xEFBC),
 ];
 
 fn xor_sum(d: &[u8]) -> u32 {

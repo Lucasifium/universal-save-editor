@@ -45,6 +45,8 @@ pub fn looks(d: &[u8]) -> bool {
 // Yakuza 3: Kiryu alone. Experience: the u32 at EXP is the total, the one after it the
 // experience in hand.
 const Y3_MONEY: usize = 0x7ca8;
+const Y3_CHIPS: usize = 0x7cac;
+const Y3_TAGS: usize = 0x7cb0;
 const Y3_CLUB: usize = 0x7cbc;
 const Y3_EXP: usize = 0x58c8;
 
@@ -76,6 +78,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Which::Y3 => {
             b.ranged(&["Kiryu", "Money"], Y3_MONEY, Kind::U32, 0, 999_999_999);
             b.ranged(&["Kiryu", "Club money"], Y3_CLUB, Kind::U32, 0, 999_999_999);
+            b.ranged(&["Kiryu", "Casino chips"], Y3_CHIPS, Kind::U32, 0, 99_999_999);
+            b.ranged(&["Kiryu", "Wooden tags"], Y3_TAGS, Kind::U32, 0, 99_999_999);
             b.ranged(&["Kiryu", "Total experience"], Y3_EXP, Kind::U32, 0, 999_999);
             b.ranged(&["Kiryu", "Experience in hand"], Y3_EXP + 4, Kind::U32, 0, 999_999);
             Ok(b.finish(KIND_Y3, Checksum::None).with_note(

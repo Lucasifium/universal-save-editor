@@ -8,9 +8,15 @@ subtitle = '''Close the emulator first.'''
 [[tables]]
 title = "Officers"
 path = "/Officers"
-cols = [["Life", "/Life"], ["Musou", "/Musou"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Points", "/Points"]]
+cols = [["Playable", "/Playable"], ["Life", "/Life"], ["Musou", "/Musou"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Points", "/Points"]]
 
 [[tables]]
 title = "Weapons"
 path = "/Weapons"
 cols = [["Experience", "/Experience"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Level", ""]]

@@ -12,6 +12,7 @@ Supplies>Holy Bone S|25e|u16|0..99
 Supplies>Exorcism Slip L|150|u16|0..99
 Supplies>Exorcism Slip M|152|u16|0..99
 Supplies>Exorcism Slip S|154|u16|0..99
+Supplies>Peace Bell|156|u16|0..99
 Supplies>Vengeance Slip|158|u16|0..99
 Supplies>Inkfinity Stone|15a|u16|0..99
 Supplies>Golden Peach|15e|u16|0..99
@@ -24,6 +25,7 @@ Supplies>Steel Fist Sake|272|u16|0..99
 Supplies>Steel Soul Sake|274|u16|0..99
 Supplies>Godly Charm|276|u16|0..99
 Supplies>Gold Dust|27c|u16|0..99
+Supplies>Traveler's Charm|220|u16|0..99
 Supplies>Demon Fang|17e|u16|0..999
 Treasures>Fog Pot|27e|u16|0..99
 Treasures>White Porcelain Pot|280|u16|0..99

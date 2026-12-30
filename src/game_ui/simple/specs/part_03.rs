@@ -1052,24 +1052,100 @@ pub(super) const DAGGERFALL_UNITY: Spec = Spec {
 
 // ------------------------------------------------------------------ Devil May Cry 1
 
+const DMC1_SLOTS: &[&str] = &["Slot 1", "Slot 2", "Slot 3", "Slot 4", "Slot 5", "Slot 6", "Slot 7", "Slot 8", "Slot 9", "Slot 10"];
+
 pub(super) const DMC1: Spec = Spec {
     name: "Devil May Cry HD Collection (Devil May Cry 1)",
     tab: "Slots",
     accent: (200, 40, 50),
     kind: Some(crate::fmt::dmc1::KIND),
     markers: &[],
-    subtitle: "dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.",
+    subtitle: "dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.",
     tiles: &[],
     sections: &[],
     lists: &[],
-    tables: &[Table {
-        title: "Slots",
-        path: "",
-        name: &[],
-        only: &["Slot 1", "Slot 2", "Slot 3", "Slot 4", "Slot 5", "Slot 6", "Slot 7", "Slot 8", "Slot 9", "Slot 10"],
-        cols: &[("Red orbs", "/Red orbs"), ("Yellow orbs", "/Yellow orbs"), ("Purchased blue orbs", "/Purchased blue orbs"), ("Blue orb fragments", "/Blue orb fragments"), ("Play time (frames)", "/Play time (frames, 60 per second)")],
-        names: &[],
-    }],
+    tables: &[
+        Table {
+            title: "Slots",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Red orbs", "/Orbs/Red orbs"), ("Yellow orbs", "/Orbs/Yellow orbs"), ("Purchased blue orbs", "/Orbs/Purchased blue orbs"), ("Blue orb fragments", "/Orbs/Blue orb fragments"), ("Purchased purple orbs", "/Orbs/Purchased purple orbs"), ("Play time (frames)", "/Play time (frames, 60 per second)")],
+            names: &[],
+        },
+        Table {
+            title: "General",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Clear count", "/General/Clear count"), ("Save count", "/General/Save count"), ("Character", "/General/Character"), ("Difficulty", "/General/Difficulty"), ("Mission", "/General/Mission"), ("Maximum health (units of 100)", "/General/Maximum health (units of 100)")],
+            names: &[],
+        },
+        Table {
+            title: "Alastor skills",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Stringer level 1", "/Alastor skills/Stringer level 1"), ("Stringer level 2", "/Alastor skills/Stringer level 2"), ("Round Trip", "/Alastor skills/Round Trip"), ("Air Hike", "/Alastor skills/Air Hike"), ("Air Raid", "/Alastor skills/Air Raid"), ("Vortex level 1", "/Alastor skills/Vortex level 1"), ("Vortex level 2", "/Alastor skills/Vortex level 2")],
+            names: &[],
+        },
+        Table {
+            title: "Ifrit skills",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Magma Drive", "/Ifrit skills/Magma Drive"), ("Kick 13 level 1", "/Ifrit skills/Kick 13 level 1"), ("Kick 13 level 2", "/Ifrit skills/Kick 13 level 2"), ("Rolling Blaze", "/Ifrit skills/Rolling Blaze"), ("Meteor level 1", "/Ifrit skills/Meteor level 1"), ("Meteor level 2", "/Ifrit skills/Meteor level 2"), ("Inferno", "/Ifrit skills/Inferno")],
+            names: &[],
+        },
+        Table {
+            title: "Ranks: Normal",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Mission 1", "/Ranks/Normal/Mission 1"), ("Mission 2", "/Ranks/Normal/Mission 2"), ("Mission 3", "/Ranks/Normal/Mission 3"), ("Mission 4", "/Ranks/Normal/Mission 4"), ("Mission 5", "/Ranks/Normal/Mission 5"), ("Mission 6", "/Ranks/Normal/Mission 6"), ("Mission 7", "/Ranks/Normal/Mission 7"), ("Mission 8", "/Ranks/Normal/Mission 8"), ("Mission 9", "/Ranks/Normal/Mission 9"), ("Mission 10", "/Ranks/Normal/Mission 10"), ("Mission 11", "/Ranks/Normal/Mission 11"), ("Mission 12", "/Ranks/Normal/Mission 12"), ("Mission 13", "/Ranks/Normal/Mission 13"), ("Mission 14", "/Ranks/Normal/Mission 14"), ("Mission 15", "/Ranks/Normal/Mission 15"), ("Mission 16", "/Ranks/Normal/Mission 16"), ("Mission 17", "/Ranks/Normal/Mission 17"), ("Mission 18", "/Ranks/Normal/Mission 18"), ("Mission 19", "/Ranks/Normal/Mission 19"), ("Mission 20", "/Ranks/Normal/Mission 20"), ("Mission 21", "/Ranks/Normal/Mission 21"), ("Mission 22", "/Ranks/Normal/Mission 22"), ("Mission 23", "/Ranks/Normal/Mission 23")],
+            names: &[],
+        },
+        Table {
+            title: "Ranks: Hard",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Mission 1", "/Ranks/Hard/Mission 1"), ("Mission 2", "/Ranks/Hard/Mission 2"), ("Mission 3", "/Ranks/Hard/Mission 3"), ("Mission 4", "/Ranks/Hard/Mission 4"), ("Mission 5", "/Ranks/Hard/Mission 5"), ("Mission 6", "/Ranks/Hard/Mission 6"), ("Mission 7", "/Ranks/Hard/Mission 7"), ("Mission 8", "/Ranks/Hard/Mission 8"), ("Mission 9", "/Ranks/Hard/Mission 9"), ("Mission 10", "/Ranks/Hard/Mission 10"), ("Mission 11", "/Ranks/Hard/Mission 11"), ("Mission 12", "/Ranks/Hard/Mission 12"), ("Mission 13", "/Ranks/Hard/Mission 13"), ("Mission 14", "/Ranks/Hard/Mission 14"), ("Mission 15", "/Ranks/Hard/Mission 15"), ("Mission 16", "/Ranks/Hard/Mission 16"), ("Mission 17", "/Ranks/Hard/Mission 17"), ("Mission 18", "/Ranks/Hard/Mission 18"), ("Mission 19", "/Ranks/Hard/Mission 19"), ("Mission 20", "/Ranks/Hard/Mission 20"), ("Mission 21", "/Ranks/Hard/Mission 21"), ("Mission 22", "/Ranks/Hard/Mission 22"), ("Mission 23", "/Ranks/Hard/Mission 23")],
+            names: &[],
+        },
+        Table {
+            title: "Ranks: Dante Must Die!",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Mission 1", "/Ranks/Dante Must Die!/Mission 1"), ("Mission 2", "/Ranks/Dante Must Die!/Mission 2"), ("Mission 3", "/Ranks/Dante Must Die!/Mission 3"), ("Mission 4", "/Ranks/Dante Must Die!/Mission 4"), ("Mission 5", "/Ranks/Dante Must Die!/Mission 5"), ("Mission 6", "/Ranks/Dante Must Die!/Mission 6"), ("Mission 7", "/Ranks/Dante Must Die!/Mission 7"), ("Mission 8", "/Ranks/Dante Must Die!/Mission 8"), ("Mission 9", "/Ranks/Dante Must Die!/Mission 9"), ("Mission 10", "/Ranks/Dante Must Die!/Mission 10"), ("Mission 11", "/Ranks/Dante Must Die!/Mission 11"), ("Mission 12", "/Ranks/Dante Must Die!/Mission 12"), ("Mission 13", "/Ranks/Dante Must Die!/Mission 13"), ("Mission 14", "/Ranks/Dante Must Die!/Mission 14"), ("Mission 15", "/Ranks/Dante Must Die!/Mission 15"), ("Mission 16", "/Ranks/Dante Must Die!/Mission 16"), ("Mission 17", "/Ranks/Dante Must Die!/Mission 17"), ("Mission 18", "/Ranks/Dante Must Die!/Mission 18"), ("Mission 19", "/Ranks/Dante Must Die!/Mission 19"), ("Mission 20", "/Ranks/Dante Must Die!/Mission 20"), ("Mission 21", "/Ranks/Dante Must Die!/Mission 21"), ("Mission 22", "/Ranks/Dante Must Die!/Mission 22"), ("Mission 23", "/Ranks/Dante Must Die!/Mission 23")],
+            names: &[],
+        },
+        Table {
+            title: "Secret missions",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Secret mission 1", "/Secret missions/Secret mission 1"), ("Secret mission 2", "/Secret missions/Secret mission 2"), ("Secret mission 3", "/Secret missions/Secret mission 3"), ("Secret mission 4", "/Secret missions/Secret mission 4"), ("Secret mission 5", "/Secret missions/Secret mission 5"), ("Secret mission 6", "/Secret missions/Secret mission 6"), ("Secret mission 7", "/Secret missions/Secret mission 7"), ("Secret mission 8", "/Secret missions/Secret mission 8"), ("Secret mission 9", "/Secret missions/Secret mission 9"), ("Secret mission 10", "/Secret missions/Secret mission 10"), ("Secret mission 11", "/Secret missions/Secret mission 11"), ("Secret mission 12", "/Secret missions/Secret mission 12")],
+            names: &[],
+        },
+        Table {
+            title: "Statistics",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Total retries", "/Statistics/Total retries"), ("Damage received", "/Statistics/Damage received"), ("Red orbs obtained", "/Statistics/Red orbs obtained")],
+            names: &[],
+        },
+        Table {
+            title: "Combo rankings",
+            path: "",
+            name: &[],
+            only: DMC1_SLOTS,
+            cols: &[("Dull", "/Combo rankings/Dull"), ("Cool", "/Combo rankings/Cool"), ("Bravo", "/Combo rankings/Bravo"), ("Absolute", "/Combo rankings/Absolute"), ("Stylish", "/Combo rankings/Stylish")],
+            names: &[],
+        },
+    ],
 };
 
 // ------------------------------------------------------------------ Mewgenics

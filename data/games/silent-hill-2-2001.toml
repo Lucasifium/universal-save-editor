@@ -1,0 +1,17 @@
+name = "Silent Hill 2 (2001)"
+tab = "Items"
+accent = [120, 120, 110]
+kind = "Silent Hill 2 (2001) save"
+markers = ["/Items/Health drinks"]
+subtitle = '''A sh2pcsave file from the game's data\save folder, or the save of the Xbox version. Maria's revolver is listed with the other weapons.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Health (%)", "/General/Health (%)"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Quantity", ""]]

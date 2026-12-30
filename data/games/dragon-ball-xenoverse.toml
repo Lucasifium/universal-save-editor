@@ -1,0 +1,28 @@
+name = "Dragon Ball Xenoverse"
+tab = "Characters"
+accent = [240, 140, 40]
+kind = "Dragon Ball Xenoverse save"
+markers = []
+subtitle = '''dbxv.sav from Steam\userdata\<account>\323470\remote. Your characters and the bond with each master. Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Attribute points", "/Attribute points"],
+    ["Health", "/Health"],
+    ["Ki", "/Ki"],
+    ["Basic attack", "/Basic attack"],
+    ["Strike supers", "/Strike supers"],
+    ["Ki blast supers", "/Ki blast supers"],
+    ["Stamina", "/Stamina"],
+]
+
+[[tables]]
+title = "Masters"
+path = "/Masters"
+name = []
+cols = [["Bond", "/Bond"]]

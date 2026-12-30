@@ -3,7 +3,7 @@ tab = "Slots"
 accent = [153, 115, 51]
 kind = "Resident Evil 4 save"
 markers = ["/Slots"]
-subtitle = '''savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.'''
+subtitle = '''savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned. Close the game first.'''
 
 [[tables]]
 title = "Slots"
@@ -30,3 +30,13 @@ cols = [
     ["Bowgun bolts", "/Bowgun bolts"],
     ["Arrows", "/Arrows"],
 ]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Firepower", "/Firepower"], ["Firing speed", "/Firing speed"], ["Reload speed", "/Reload speed"], ["Capacity", "/Capacity"]]
+
+[[tables]]
+title = "Treasures"
+path = "/Treasures"
+cols = [["Quantity", "/Quantity"]]

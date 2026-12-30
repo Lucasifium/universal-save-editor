@@ -3,7 +3,7 @@ tab = "Units"
 accent = [70, 150, 90]
 kind = "Beyond Good & Evil (GameCube) save"
 markers = ["/Info/Slots in use"]
-subtitle = "A GameCube save (.gci). You can change units."
+subtitle = "A GameCube save (.gci). You can change units, what Jade carries and the parts of the hovercraft."
 
 [[sections]]
 title = "Slot 1"
@@ -22,3 +22,21 @@ title = "Slot 3"
 rows = [
     ["Units", "/Slot 3/Units"],
 ]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["Quantity", ""]]

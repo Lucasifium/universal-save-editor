@@ -3495,9 +3495,6 @@ save_<n>_0 (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\VladimirPl
 save_<time> (one file per save, named after it) from <game folder>\\saves. Credits, and how many of each item you carry. Close the game first.
 = save_<time> (un file per salvataggio, con lo stesso nome) da <cartella del gioco>\saves. Crediti, e quanti esemplari di ogni oggetto porti. Chiudi prima il gioco.
 
-savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points. Close the game first.
-= savedata.bin da Steam\userdata\<account>\221040\remote. Punti abilità. Chiudi prima il gioco.
-
 savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side. Close the game first.
 = savegame.<number> (un file per salvataggio, con lo stesso nome) da <cartella del gioco>. I crediti di ogni fazione. Chiudi prima il gioco.
 
@@ -15955,11 +15952,8 @@ Wrenches spent
 Yellow orbs
 = Sfere gialle
 
-dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: orbs and play time of each used slot.
-= dmc1.sav da Steam\userdata\<account>\631510\remote: sfere e tempo di gioco di ogni slot usato.
-
-inventory.zwei from Documents\\My Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, weapon upgrade levels and stat upgrades.
-= inventory.zwei da Documents\My Games\TangoGameworks\The Evil Within\base\savegame\<slot>: gel verde, parti di trappola, livelli di potenziamento delle armi e potenziamenti delle statistiche.
+dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.
+= dmc1.sav da Steam\userdata\<account>\631510\remote: sfere, difficoltà, missione, salute, abilità, gradi e statistiche di ogni slot usato.
 
 savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: skill points, experience, level, inventory amounts, the resource store and the safehouse storage.
 = savegame da Documents\Avalanche Studios\GenerationZero\Saves\<account>: punti abilità, esperienza, livello, quantità dell'inventario, il deposito risorse e il deposito del rifugio.
@@ -38852,8 +38846,8 @@ Game screen (the original PC release): money and the stored stats of each unlock
 Game screen for .hack//Infection, Mutation, Outbreak and Quarantine: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven; each dhdata file of the save folder is one slot, and its checksum and preview in the system file are written again
 = Schermata di gioco per .hack//Infection, Mutation, Outbreak e Quarantine: tempo di gioco, server sbloccati, classe, livello, esperienza, denaro, affetto e statistiche di ogni membro del gruppo, e gli oggetti nell'Elf's Haven; ogni file dhdata della cartella di salvataggio è uno slot, e il suo checksum e l'anteprima nel file di sistema vengono riscritti
 
-Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play time for each used slot
-= Schermata di gioco per Devil May Cry 1 (dmc1.sav): sfere rosse, gialle e blu e tempo di gioco per ogni slot usato
+Game screen for Devil May Cry 1 (dmc1.sav): orbs, difficulty, mission, health, skills, ranks and statistics of each used slot
+= Schermata di gioco per Devil May Cry 1 (dmc1.sav): sfere, difficoltà, missione, salute, abilità, gradi e statistiche per ogni slot usato
 
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set).
 = Schermata di gioco per JC Denton: crediti, punti abilità, energia bioelettrica, salute per parte del corpo, munizioni, kit medici e altri conteggi di oggetti, livelli di abilità e potenziamenti (i valori omessi dal gioco non possono essere impostati).
@@ -39035,9 +39029,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right
 = Schermata di gioco: salute, attacco, difesa, barre speciali e slot abilità di ogni personaggio. Il salvataggio cifrato viene aperto e il suo checksum mantenuto corretto
 
-Game screen: each custom character's level, experience, attribute points and the six attributes
-= Schermata di gioco: livello, esperienza, punti attributo e i sei attributi di ogni personaggio personalizzato
-
 Game screen: each empire's treasury (BC), research points and ship range, and each colony's stored production, marines and tanks. The save has no checksum
 = Schermata di gioco: tesoreria (BC), punti ricerca e raggio delle navi di ogni impero, e produzione accumulata, marine e carri armati di ogni colonia. Il salvataggio non ha checksum
 
@@ -39205,9 +39196,6 @@ Game screen: gold, wood, iron, stone, mana crystals and loan
 
 Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out)
 = Schermata di gioco: oro; livello, esperienza, punti azione, salute, punti attributo e Lumina di ogni membro del gruppo da Colours of Lumina; il livello di ogni arma; quantità degli oggetti (cosmetici esclusi)
-
-Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
-= Schermata di gioco: gel verde, parti di trappola, livelli di potenziamento delle armi per pistola, fucile a pompa, fucile, magnum e Agony Crossbow, e potenziamenti delle statistiche da inventory.zwei (il suo checksum viene riscritto al salvataggio)
 
 Game screen: health, armour, ammo by type (9mm, .357, buckshot, uranium and the rest) and each weapon's magazine, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
 = Schermata di gioco: salute, armatura, munizioni per tipo (9mm, .357, pallettoni, uranio e il resto) e il caricatore di ogni arma, modificati sul posto. I valori che il gioco omette perché sono zero (nessuna armatura, caricatore vuoto) non possono essere impostati.
@@ -47021,11 +47009,8 @@ Toughness
 Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
 = Chiudi prima il gioco. Il checksum del salvataggio viene riscritta per te. Disattiva Steam Cloud per il gioco, altrimenti la copia nel cloud può sostituire un salvataggio modificato.
 
-Game screen: your Lucre. The save's sum is written again
-= Schermata di gioco: i tuoi Lucre. Il checksum del salvataggio viene riscritta
-
-data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
-= data_000_NNNN.bin da Documents\Legend of Mana\Steam\<id Steam> (il remaster del 2021). I tuoi Lucre. Il checksum del salvataggio viene riscritta per te. Disattiva Steam Cloud per il gioco prima di modificare e chiudi il gioco.
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= data_000_NNNN.bin da Documents\Legend of Mana\Steam\<id Steam> (il remaster del 2021). Lucre e livello, esperienza, HP e statistiche dell'eroe, del compagno e dell'animale. Il checksum del salvataggio viene riscritta per te. Disattiva Steam Cloud per il gioco prima di modificare e chiudi il gioco.
 
 Lucre
 = Lucre
@@ -58983,12 +58968,6 @@ Bullet Bob's rounds
 Izo's rounds
 = Proiettili di Izo
 
-slot0.sav to slot4.sav, in the game folder. Units. Close the game first.
-= Da slot0.sav a slot4.sav, nella cartella del gioco. Unità. Chiudi prima il gioco.
-
-Game screen: units
-= Schermata di gioco: unità
-
 The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.
 = Il file !main.nsg nella cartella di un salvataggio, ad esempio SaveGames\SP0 nella cartella del gioco. Denaro, esperienza, salute, sangue, umanità, forza, destrezza e costituzione. Chiudi prima il gioco.
 
@@ -61081,11 +61060,8 @@ A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence. Close the g
 Game screen: essence
 = Schermata di gioco: essenza
 
-savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health and ammo. Close the game first.
-= savedata.dat dalla cartella del gioco. Il remake e la Ultimate HD Edition salvano in altri formati. Pesetas, salute e munizioni. Chiudi prima il gioco.
-
-Game screen: pesetas, health and ammo
-= Schermata di gioco: pesetas, salute e munizioni
+savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned. Close the game first.
+= savedata.dat dalla cartella del gioco. Il remake e la Ultimate HD Edition salvano in altri formati. Pesetas, salute, munizioni, tesori e i potenziamenti di ogni arma. Chiudi prima il gioco.
 
 Handgun ammo
 = Munizioni per pistola
@@ -62019,10 +61995,6 @@ Game screen: prestige, units and experience
 
 # Lost Planet 3
 
-SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy and ammo. Close the game first.
-= SPCheckpoint0.sav nella cartella SaveSlot della tua partita. Le munizioni si possono modificare per le armi che porti. Energia termica e munizioni. Chiudi prima il gioco.
-Game screen: T-Energy and ammo
-= Schermata di gioco: energia termica e munizioni
 T-Energy
 = Energia termica
 Halberd rifle
@@ -63285,9 +63257,6 @@ Flobberworm mucus
 Game screen: seteks, magic rings and character attributes
 = Schermata di gioco: setek, anelli magici e caratteristiche del personaggio
 
-A playdata file from the savedata folder. Credits. Close the game first.
-= Un file playdata dalla cartella savedata. Crediti. Chiudi prima il gioco.
-
 Game screen: credits
 = Schermata di gioco: crediti
 
@@ -63923,9 +63892,6 @@ WayneTech Chips
 
 Game screen: studs, WayneTech Chips and play time; the encryption is handled for you and everything else is in the Tree.
 = Schermata di gioco: studs, chip WayneTech e tempo di gioco; la cifratura è gestita per te e tutto il resto è nell'Albero.
-
-Game screen: money, weapons and ammunition, hidden packages and the main statistics
-= Schermata di gioco: denaro, armi e munizioni, pacchetti nascosti e le statistiche principali
 
 Game screen: money, the clock, hidden packages, mission rewards and the main statistics
 = Schermata di gioco: denaro, l'orologio, pacchetti nascosti, ricompense delle missioni e le statistiche principali
@@ -66583,9 +66549,6 @@ Game screen: crypto, reputation level and reputation points
 Game screen: each hero's level, experience, skill points and stats, your dispatcher rank and hacking lives
 = Schermata di gioco: livello, esperienza, punti abilità e statistiche di ogni eroe, il tuo grado da centralinista e le vite di hacking
 
-Game screen: gold, glory, soul and seven attributes
-= Schermata di gioco: oro, gloria, anima e sette attributi
-
 Game screen: gold, witch coins, experience, skill points and materials
 = Schermata di gioco: oro, monete delle streghe, esperienza, punti abilità e materiali
 
@@ -66801,9 +66764,6 @@ SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX2\\SaveGames. Elexit, 
 
 SaveData_<number>.save in %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears. Close the game first.
 = SaveData_<number>.save da %USERPROFILE%\\Saved Games\\ELEX\\SaveGames. Elexit, esperienza, punti da spendere, freddezza e i cinque attributi, senza i bonus di ciò che indossa Jax. Chiudi prima il gioco.
-
-SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
-= SaveData_<number>.save da %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Oro, gloria, anima e gli attributi, senza i bonus di ciò che indossa l'eroe. Chiudi prima il gioco.
 
 SaveSlot<number>.sav from %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.
 = SaveSlot<number>.sav da %LOCALAPPDATA%\\Dispatch\\Saved\\SaveGames. Livello, esperienza, punti abilità e statistiche di ogni eroe, il tuo grado da centralinista e le vite di hacking, come sono nella scena più recente che li contiene. Chiudi prima il gioco.
@@ -67057,8 +67017,8 @@ Closet Key
 Game screen: Adol's gold, HP and maximum HP; the save's two cipher layers and checksums are handled
 = Schermata di gioco: oro, PV e PV massimi di Adol; i due strati di cifratura e i checksum del salvataggio sono gestiti
 
-Game screen: difficulty, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
-= Schermata di gioco: difficoltà, ricompense sbloccate e ciò che portano Rebecca e Billy, per ogni salvataggio nel file; la cifratura e il checksum sono gestiti
+Game screen: difficulty, health, unlocked rewards, and what Rebecca and Billy carry, for every save in the file; the encryption and checksum are handled
+= Schermata di gioco: difficoltà, salute, ricompense sbloccate e ciò che portano Rebecca e Billy, per ogni salvataggio nel file; la cifratura e il checksum sono gestiti
 
 Game screen: karma tokens and all the gear your goat can own; the save's encryption is handled
 = Schermata di gioco: gettoni karma e tutto l'equipaggiamento che la tua capra può possedere; la cifratura del salvataggio è gestita
@@ -67111,8 +67071,14 @@ This save can take new entries here, but not lose any.
 biodata.bin from Steam\\userdata\\<account>\\304240\\remote (the encryption and checksum are handled). The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.
 = biodata.bin da Steam\\userdata\\<account>\\304240\\remote (la cifratura e il checksum sono gestiti). Le munizioni, le erbe, gli spray, i nastri d'inchiostro e gli oggetti di difesa che porti o tieni nel baule oggetti, per ogni salvataggio nel file.
 
-data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, the rewards, and what Rebecca and Billy carry.
-= data0.bin da Steam\\userdata\\<account>\\339340\\remote (la cifratura e il checksum sono gestiti). Per ogni salvataggio nel file: la difficoltà, le ricompense e ciò che portano Rebecca e Billy.
+Rebecca's health
+= Salute di Rebecca
+
+Billy's health
+= Salute di Billy
+
+data0.bin from Steam\\userdata\\<account>\\339340\\remote (the encryption and checksum are handled). For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry.
+= data0.bin da Steam\\userdata\\<account>\\339340\\remote (la cifratura e il checksum sono gestiti). Per ogni salvataggio nel file: la difficoltà, la salute di Rebecca e Billy, le ricompense e ciò che portano Rebecca e Billy.
 
 # How to Fish
 <name>.txt from %USERPROFILE%\\AppData\\LocalLow\\Dazed Games\\How to Fish\\Saves. Money, islands, the boat and its radar, and each player's health and hunger. Close the game first.
@@ -70770,8 +70736,8 @@ Game screen: money, yuanbao, food, vegetables and meat
 the game's Flash save folder
 = la cartella dei salvataggi Flash del gioco
 
-Game screen: money, praise, items and treasures of every save slot
-= Schermata di gioco: denaro, lode, oggetti e tesori di ogni slot
+Game screen: money, praise, health, food, ink, items and treasures of every save slot
+= Schermata di gioco: denaro, lode, salute, cibo, inchiostro, oggetti e tesori di ogni slot
 
 Game screen: money, sponsor standing and park objects
 = Schermata di gioco: denaro, livello con gli sponsor e oggetti per il park
@@ -72885,11 +72851,11 @@ Game screen: money, experience and items
 fs<slot>.sav. Money, experience and items. Close the game first.
 = fs<slot>.sav. Denaro, esperienza e oggetti. Chiudi prima il gioco.
 
-Game screen: the metals of each save slot
-= Schermata di gioco: i metalli di ogni slot
+Game screen: the metals of each save slot, and the chips of X, Zero and Axl
+= Schermata di gioco: i metalli di ogni slot e i chip di X, Zero e Axl
 
-gamedata.wss. The metals of each save slot. Close the game first.
-= gamedata.wss. I metalli di ogni slot. Chiudi prima il gioco.
+gamedata.wss. The metals and the chips of each save slot. Close the game first.
+= gamedata.wss. I metalli e i chip di ogni slot. Chiudi prima il gioco.
 
 Game screen: money, and the party's HP and MP
 = Schermata di gioco: denaro, PV e PM del gruppo
@@ -76648,9 +76614,6 @@ Game screen: money, every character's level and stats, skills, items
 Game screen: money, health and items
 = Schermata di gioco: denaro, salute e oggetti
 
-Game screen: every officer's stats and weapon experience
-= Schermata di gioco: statistiche di ogni ufficiale e esperienza delle armi
-
 Game screen: money, aircraft and special weapons
 = Schermata di gioco: denaro, aerei e armi speciali
 
@@ -76710,9 +76673,6 @@ Game screen: points, films, healing items and which files you have found
 
 Game screen: fight money
 = Schermata di gioco: denaro dei combattimenti
-
-Game screen: healing items and ammo
-= Schermata di gioco: oggetti curativi e munizioni
 
 Socks to trade in
 = Calzini da scambiare
@@ -78060,14 +78020,8 @@ Fiona
 storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
 = storm3.s o storm3trilogy.S da Steam\userdata\<account>\234670\remote. I tuoi ryo. Chiudi prima il gioco.
 
-stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
-= stormr.s da Steam\userdata\<account>\272510\remote. I tuoi ryo e le medaglie. Chiudi prima il gioco.
-
 Game screen: Ryo
 = Schermata di gioco: ryo
-
-Game screen: Ryo and medals
-= Schermata di gioco: ryo e medaglie
 
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = Schermata di gioco: crediti, punti abilità ed energia bioelettrica di JC Denton
@@ -79976,8 +79930,8 @@ Game screen: options and extras
 A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
 = Un salvataggio PlayStation 2, su una memory card o esportato come file singolo. Modificabili: opzioni, extra.
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
-= Un salvataggio PlayStation 2, su una memory card o esportato come file singolo. Modificabili: denaro.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, health items and ammunition.
+= Un salvataggio PlayStation 2, su una memory card o esportato come file singolo. Modificabili: denaro, oggetti curativi, munizioni.
 
 Game screen: health and armor, flashlight, ammo
 = Schermata di gioco: salute e armatura, torcia, munizioni
@@ -80077,6 +80031,9 @@ Slot 3: Episode III
 
 A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
 = Un salvataggio GameCube (.gci). Modificabili: studs, capitoli completati, minikit, mattoncini d'oro, mattoncini rossi.
+
+savegame.bin from the game folder. You can change studs, finished chapters, minikits, gold bricks, and red bricks. Close the game first.
+= savegame.bin dalla cartella del gioco. Modificabili: studs, capitoli completati, minikit, mattoncini d'oro, mattoncini rossi. Chiudi prima il gioco.
 
 Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
 = Schermata di gioco: studs, capitoli completati, minikit, mattoncini d'oro, mattoncini rossi
@@ -80179,9 +80136,6 @@ Upgrade 5
 
 shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 = shared_card_1.mcd, <save>.mcs (un salvataggio per slot della card), <game>.gci
-
-A GameCube save (.gci). You can change units.
-= Un salvataggio GameCube (.gci). Modificabili: unità.
 
 A GameCube save (.gci). You can change coins and lives.
 = Un salvataggio GameCube (.gci). Modificabili: monete e vite.
@@ -83071,12 +83025,6 @@ Ancient Souls
 PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
 = PKSave_PlayerCore_N.sav. Il tuo oro e le tue anime antiche. L'hash del salvataggio viene riscritto. Chiudi prima il gioco.
 
-Game screen: cash (in cents)
-= Schermata di gioco: contanti (in centesimi)
-
-srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
-= srgsave_NN.srgs_pc nella cartella remote di Steam. I tuoi contanti, salvati in centesimi. Chiudi prima il gioco.
-
 Game screen: gold, fluxite, artifacts, energy, tickets and creatures
 = Schermata di gioco: oro, fluxite, artefatti, energia, biglietti e creature
 
@@ -85965,3 +85913,108 @@ Hard, special mode
 
 Universe
 = Universo
+
+The SAVE file of the PC game, or a PlayStation 2 save.
+= Il file SAVE del gioco per PC, o un salvataggio per PlayStation 2.
+
+save.dat from Steam, or the save file of the Switch version.
+= save.dat di Steam, o il file di salvataggio della versione Switch.
+
+A sh2pcsave file from the game's data\\save folder, or the save of the Xbox version. Maria's revolver is listed with the other weapons.
+= Un file sh2pcsave dalla cartella data\\save del gioco, o il salvataggio della versione Xbox. Il revolver di Maria è elencato con le altre armi.
+
+Game screen: units, items and hovercraft parts
+= Schermata di gioco: unità, oggetti e parti dell'hovercraft
+
+A GameCube save (.gci). You can change units, what Jade carries and the parts of the hovercraft.
+= Un salvataggio GameCube (.gci). Modificabili: unità, ciò che Jade porta con sé e le parti dell'hovercraft.
+
+slot0.sav to slot4.sav, in the game folder, or a PlayStation 2 save. Units, what Jade carries and the parts of the hovercraft. Close the game first.
+= Da slot0.sav a slot4.sav, nella cartella del gioco, o un salvataggio PlayStation 2. Unità, ciò che Jade porta con sé e le parti dell'hovercraft. Chiudi prima il gioco.
+
+Game screen: every officer's stats and points, weapon experience, items
+= Schermata di gioco: statistiche e punti di ogni ufficiale, esperienza delle armi, oggetti
+
+Game screen: money, health, armor, weapons and ammunition, hidden packages and the main statistics
+= Schermata di gioco: denaro, salute, armatura, armi e munizioni, pacchetti nascosti e le statistiche principali
+
+Burst shot
+= Colpo a raffica
+
+Charge shot
+= Colpo caricato
+
+Game screen: credits and weapon upgrades
+= Schermata di gioco: crediti e potenziamenti delle armi
+
+Lucky tickets
+= Biglietti fortunati
+
+A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence, health, magic and healing items. Close the game first.
+= Un file .DAT di Documenti\KoeiTecmo, nella cartella del gioco. Essenza, salute, magia e oggetti curativi. Chiudi prima il gioco.
+
+Game screen: essence, health, magic and healing items
+= Schermata di gioco: essenza, salute, magia e oggetti curativi
+
+A playdata file from the savedata folder. Credits and weapon upgrades. Close the game first.
+= Un file playdata dalla cartella savedata. Crediti e potenziamenti delle armi. Chiudi prima il gioco.
+
+Game screen: cash (in cents) and data clusters
+= Schermata di gioco: contanti (in centesimi) e cluster di dati
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents, and data clusters. Close the game first.
+= srgsave_NN.srgs_pc nella cartella remote di Steam. I tuoi contanti, salvati in centesimi, e i cluster di dati. Chiudi prima il gioco.
+
+Game screen: Ryo, medals and tickets
+= Schermata di gioco: ryo, medaglie e biglietti
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo, medals and tickets. Close the game first.
+= stormr.s da Steam\userdata\<account>\272510\remote. I tuoi ryo, le medaglie e i biglietti. Chiudi prima il gioco.
+
+Small herbs
+= Erbe piccole
+
+Grains of spiritual life
+= Grani di vita spirituale
+
+Game screen: skill points and skills
+= Schermata di gioco: punti abilità e abilità
+
+savedata.bin from Steam\\userdata\\<account>\\221040\\remote. Skill points and skills. Close the game first.
+= savedata.bin da Steam\userdata\<account>\221040\remote. Punti abilità e abilità. Chiudi prima il gioco.
+
+SaveData_<number>.save in %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.
+= SaveData_<number>.save da %USERPROFILE%\\Saved Games\\Risen3\\SaveGames. Salute, oro, gloria, anima e gli attributi, senza i bonus di ciò che indossa l'eroe. Chiudi prima il gioco.
+
+Game screen: health, gold, glory, soul and eight attributes
+= Schermata di gioco: salute, oro, gloria, anima e otto attributi
+
+Game screen: T-Energy, scrap and ammo
+= Schermata di gioco: energia termica, rottami e munizioni
+
+SPCheckpoint0.sav from the SaveSlot folder you play. Ammo can be changed for the weapons you carry. T-Energy, scrap and ammo. Close the game first.
+= SPCheckpoint0.sav nella cartella SaveSlot della tua partita. Le munizioni si possono modificare per le armi che porti. Energia termica, rottami e munizioni. Chiudi prima il gioco.
+
+inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.
+= inventory.zwei da Saved Games\TangoGameworks\The Evil Within\base\savegame\<slot>: gel verde, parti di trappola, oggetti e munizioni trasportati, livelli di potenziamento delle armi e potenziamenti delle statistiche.
+
+Game screen: green gel, trap parts, carried items and ammo, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save)
+= Schermata di gioco: gel verde, parti di trappola, oggetti e munizioni trasportati, livelli di potenziamento delle armi per pistola, fucile a pompa, fucile, magnum e Agony Crossbow, e potenziamenti delle statistiche da inventory.zwei (il suo checksum viene riscritto al salvataggio)
+
+Flame bolts
+= Dardi infuocati
+
+Flash bolts
+= Dardi accecanti
+
+Freeze bolts
+= Dardi congelanti
+
+Masters
+= Maestri
+
+dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and the bond with each master. Close the game first.
+= dbxv.sav da Steam\\userdata\\<account>\\323470\\remote. I tuoi personaggi e il legame con ogni maestro. Chiudi prima il gioco.
+
+Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
+= Schermata di gioco: livello, esperienza, punti attributo e i sei attributi di ogni personaggio personalizzato, e il legame con ogni maestro

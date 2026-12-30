@@ -73,19 +73,27 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["General", &format!("{who}: health")], p.health + 4 * i, Kind::U16, 1, i64::from(full.max(now)));
         b.ranged(&["General", &format!("{who}: maximum health")], p.health + 4 * i + 2, Kind::U16, most / 2, i64::from(full).max(most));
     }
-    let tuned = |id: u16| (0..LEVELS).map(|i| p.levels + 8 * i).find(|&at| p.u16(d, at) == id).map(|at| [d[at + 2], d[at + 3], d[at + 4], d[at + 5]]);
+    carried(&mut b, d, p, 0, |name| name.to_string(), true);
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. A weapon can be tuned as far as the merchant offers in this save.")))
+}
+
+/// What the hero carries, in a save whose tables start `base` bytes in; `named` words the row of an
+/// item. Without `case`, only the weapons and treasures.
+fn carried(b: &mut Builder, d: &[u8], p: &Places, base: usize, named: impl Fn(&str) -> String, case: bool) {
+    let tuned = |id: u16| (0..LEVELS).map(|i| base + p.levels + 8 * i).find(|&at| p.u16(d, at) == id).map(|at| [d[at + 2], d[at + 3], d[at + 4], d[at + 5]]);
     let mut seen = std::collections::HashMap::new();
     for i in 0..ITEMS {
-        let at = p.items + 12 * i;
+        let at = base + p.items + 12 * i;
         let (id, count) = (p.u16(d, at), p.u16(d, at + 2));
         let Some((_, name, what)) = NAMES.iter().find(|n| n.0 == id) else { continue };
         let list = match what {
             What::Weapon => "Weapons",
             What::Treasure => "Treasures",
+            _ if !case => continue,
             _ => "Attaché case",
         };
         let n = seen.entry(id).and_modify(|n| *n += 1).or_insert(1);
-        let name = if *n == 1 { name.to_string() } else { format!("{name} ({n})") };
+        let name = named(&if *n == 1 { name.to_string() } else { format!("{name} ({n})") });
         match what {
             What::Weapon => {
                 let levels = tuned(id);
@@ -102,7 +110,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             What::One => b.info(&[list, &name, "Quantity"], count),
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. A weapon can be tuned as far as the merchant offers in this save.")))
+}
+
+/// The weapons and treasures of a slot of the 2007 PC version, which is a whole PlayStation 2 save.
+pub(super) fn weapons_and_treasures(b: &mut Builder, d: &[u8], base: usize, slot: &str) {
+    carried(b, d, &PS2, base, |name| format!("{name} ({slot})"), false);
 }
 
 fn fix(d: &mut Vec<u8>) {

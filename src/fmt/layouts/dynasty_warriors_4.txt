@@ -1,8 +1,45 @@
-%Officers|d1|18|Zhao Yun,Guan Yu,Zhang Fei,Xiahou Dun,Dian Wei,Xu Zhu,Zhou Yu,Lu Xun,Taishi Ci,Diao Chan,Zhuge Liang,Cao Cao,Lu Bu,Sun Shang Xiang,Liu Bei,Sun Jian,Sun Quan,Dong Zhuo,Yuan Shao,Ma Chao,Huang Zhong,Xiahou Yuan,Zhang Liao,Sim Yi,Lu Meng,Gan Ning,Jiang Wei,Zhang Jiao,Xu Huang,Zhang He,Zhen Ji-Wei,Huang Gai,Sun Ce,Wei Yan,Pang Tong,Meng Huo,Zhu Rong,Da Qiao,Xiao Qiao,Cao Ren,Zhou Tai,Yue Ying
-Life|0|u8|1..255
-Musou|1|u8|0..255
-Attack|2|u8|0..255
-Defense|3|u8|0..255
-Points|f|u32|0..99999
-%Weapons|7b0|2|Zhao Yun,Guan Yu,Zhang Fei,Xiahou Dun,Dian Wei,Xu Zhu,Zhou Yu,Lu Xun,Taishi Ci,Diao Chan,Zhuge Liang,Cao Cao,Lu Bu,Sun Shang Xiang,Liu Bei,Sun Jian,Sun Quan,Dong Zhuo,Yuan Shao,Ma Chao,Huang Zhong,Xiahou Yuan,Zhang Liao,Sim Yi,Lu Meng,Gan Ning,Jiang Wei,Zhang Jiao,Xu Huang,Zhang He,Zhen Ji-Wei,Huang Gai,Sun Ce,Wei Yan,Pang Tong,Meng Huo,Zhu Rong,Da Qiao,Xiao Qiao,Cao Ren,Zhou Tai,Yue Ying
+@lock|0=Locked|1=Unlocked
+@twenty|255=Locked|0=Level 1|1=Level 2|2=Level 3|3=Level 4|4=Level 5|5=Level 6|6=Level 7|7=Level 8|8=Level 9|9=Level 10|10=Level 11|11=Level 12|12=Level 13|13=Level 14|14=Level 15|15=Level 16|16=Level 17|17=Level 18|18=Level 19|19=Level 20
+@four|255=Locked|0=Level 1|1=Level 2|2=Level 3|3=Level 4
+@own|255=Locked|0=Owned
+Items>Peacock Urn|7f6|u8|@twenty
+Items>Dragon Amulet|7f7|u8|@twenty
+Items>Tiger Amulet|7f8|u8|@twenty
+Items>Tortoise Amulet|7f9|u8|@twenty
+Items>Speed Scroll|7fa|u8|@twenty
+Items>Wing Boots|7fb|u8|@twenty
+Items>Huang's Bow|7fc|u8|@twenty
+Items>Nanman Armor|7fd|u8|@twenty
+Items>Horned Helm|7fe|u8|@twenty
+Items>Cavalry Armor|7ff|u8|@twenty
+Items>Seven Star Sash|800|u8|@twenty
+Items>Elixir|801|u8|@twenty
+Items>Herbal Remedy|802|u8|@twenty
+Items>Fire Orb|803|u8|@four
+Items>Lightning Orb|804|u8|@four
+Items>Vorpal Orb|805|u8|@four
+Items>Ice Orb|806|u8|@four
+Items>Blast Orb|807|u8|@four
+Items>Poison Orb|808|u8|@four
+Items>Red Hare Harness|809|u8|@own
+Items>Hex Mark Harness|80a|u8|@own
+Items>Storm Harness|80b|u8|@own
+Items>Shadow Harness|80c|u8|@own
+Items>Elephant Harness|80d|u8|@own
+Items>Art of War|80e|u8|@own
+Items>Survival Guide|80f|u8|@own
+Items>Bodyguard Manual|810|u8|@own
+Items>Way of Musou|811|u8|@own
+Items>Power Scroll|812|u8|@own
+Items>Wind Scroll|813|u8|@own
+Items>Fire Arrows|814|u8|@own
+Items>Charge Bracer|815|u8|@own
+%Officers|b8|18|Zhao Yun,Guan Yu,Zhang Fei,Xiahou Dun,Dian Wei,Xu Zhu,Zhou Yu,Lu Xun,Taishi Ci,Diao Chan,Zhuge Liang,Cao Cao,Lu Bu,Sun Shang Xiang,Liu Bei,Sun Jian,Sun Quan,Dong Zhuo,Yuan Shao,Ma Chao,Huang Zhong,Xiahou Yuan,Zhang Liao,Sima Yi,Lu Meng,Gan Ning,Jiang Wei,Zhang Jiao,Xu Huang,Zhang He,Zhen Ji,Huang Gai,Sun Ce,Wei Yan,Pang Tong,Meng Huo,Zhu Rong,Da Qiao,Xiao Qiao,Cao Ren,Zhou Tai,Yue Ying
+Playable|0|u8|@lock
+Life|1|u8|1..255
+Musou|2|u8|0..255
+Attack|3|u8|0..255
+Defense|4|u8|0..255
+Points|10|u32|0..99999
+%Weapons|798|2|Zhao Yun,Guan Yu,Zhang Fei,Xiahou Dun,Dian Wei,Xu Zhu,Zhou Yu,Lu Xun,Taishi Ci,Diao Chan,Zhuge Liang,Cao Cao,Lu Bu,Sun Shang Xiang,Liu Bei,Sun Jian,Sun Quan,Dong Zhuo,Yuan Shao,Ma Chao,Huang Zhong,Xiahou Yuan,Zhang Liao,Sima Yi,Lu Meng,Gan Ning,Jiang Wei,Zhang Jiao,Xu Huang,Zhang He,Zhen Ji,Huang Gai,Sun Ce,Wei Yan,Pang Tong,Meng Huo,Zhu Rong,Da Qiao,Xiao Qiao,Cao Ren,Zhou Tai,Yue Ying
 Experience|0|u16|0..50000

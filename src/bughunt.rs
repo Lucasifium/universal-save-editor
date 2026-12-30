@@ -1146,7 +1146,7 @@ fn screens_per_game() {
 }
 
 /// Research aid: SAVE_EDITOR_UNPACK = save; writes what's left after the outer layers
-/// (decryption, unpacking) to UNPACK_OUT, when it's plain binary.
+/// (decryption, unpacking) to UNPACK_OUT, unless it's text.
 #[test]
 #[ignore]
 fn unpack_save() {
@@ -1154,10 +1154,13 @@ fn unpack_save() {
     let raw = std::fs::read(&path).unwrap();
     let d = decode_with(&raw, &Options::for_path(std::path::Path::new(&path)));
     println!("layers {:?}", d.layers.iter().map(|l| format!("{l:?}").chars().take(60).collect::<String>()).collect::<Vec<_>>());
-    if let Content::Binary(b) = &d.content {
-        std::fs::write(std::env::var("UNPACK_OUT").unwrap(), b).unwrap();
-        println!("wrote {} bytes", b.len());
-    }
+    let inner = match &d.content {
+        Content::Binary(b) => b.clone(),
+        Content::Tree(t) => t.to_bytes().unwrap(),
+        _ => return,
+    };
+    std::fs::write(std::env::var("UNPACK_OUT").unwrap(), &inner).unwrap();
+    println!("wrote {} bytes", inner.len());
 }
 
 /// Research aid: SAVE_EDITOR_DETECT = a file listing paths (one per line); prints each

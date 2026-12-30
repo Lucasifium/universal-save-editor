@@ -128,6 +128,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.count(&["Ammo", slot, name], now, stacks.len() as i64, room, format!("{n} {kind}"));
             }
         }
+        super::re4::weapons_and_treasures(&mut b, d, at, slot);
     }
     Ok(b.finish_with(KIND, Checksum::Custom(seal), Some(refill)))
 }
@@ -137,6 +138,7 @@ mod tests {
     use super::*;
 
     const NO_ITEM: u16 = 0xffff;
+    const SPINEL: u16 = 87;
 
     fn put(d: &mut [u8], at: usize, v: u16) {
         d[at..at + 2].copy_from_slice(&v.to_le_bytes());
@@ -154,10 +156,11 @@ mod tests {
                 put(&mut d, s + at, v);
             }
             (0..PLACES).for_each(|k| put(&mut d, s + ITEMS + k * ITEM, NO_ITEM));
-            for (k, id, many) in [(0, 35, 0), (1, 4, 50), (2, 24, 19), (5, 4, 7)] {
+            for (k, id, many) in [(0, 35, 0), (1, 4, 50), (2, 24, 19), (5, 4, 7), (6, SPINEL, 3)] {
                 put(&mut d, s + ITEMS + k * ITEM, id);
                 put(&mut d, s + ITEMS + k * ITEM + 2, many);
             }
+            d[s + 0xA458..s + 0xA45E].copy_from_slice(&[35, 0, 7, 3, 3, 6]);
         }
         seal(&mut d);
         d
@@ -176,8 +179,12 @@ mod tests {
         assert!(doc.set("/Slots/Slot 1/Health", 2001.into()).is_err());
         doc.set("/Ammo/Slot 1/Handgun ammo", 61.into()).unwrap();
         assert!(doc.set("/Ammo/Slot 1/Handgun ammo", 101.into()).is_err());
+        doc.set("/Treasures/Spinel (Slot 1)/Quantity", 40.into()).unwrap();
+        doc.set("/Weapons/Handgun (Slot 1)/Firepower", 3.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let again = parse(&out).unwrap();
+        assert_eq!(again.view["Treasures"], doc.view["Treasures"]);
+        assert_eq!(again.view["Weapons"], doc.view["Weapons"]);
         assert_eq!(again.view["Slots"]["Slot 1"]["Pesetas"], 123_456);
         assert_eq!(stacks(&out, slot_at(0), 4).iter().map(|s| s.1).collect::<Vec<_>>(), [50, 11]);
         assert_eq!(out[slot_at(1)..], d[slot_at(1)..]);

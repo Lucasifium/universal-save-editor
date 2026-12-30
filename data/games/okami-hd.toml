@@ -11,7 +11,7 @@ tiles = [
 title = "Slots"
 path = "/General"
 name = []
-cols = [["Money", "/Money"], ["Praise", "/Praise"], ["Total praise", "/Total praise"]]
+cols = [["Money", "/Money"], ["Praise", "/Praise"], ["Total praise", "/Total praise"], ["Health", "/Health"], ["Max health", "/Max health"], ["Food", "/Food"], ["Max food", "/Max food"], ["Ink", "/Ink"], ["Max ink", "/Max ink"]]
 
 [[tables]]
 title = "Items"

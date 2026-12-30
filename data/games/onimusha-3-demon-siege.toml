@@ -1,9 +1,9 @@
-name = "Onimusha 3: Demon Siege (PlayStation 2)"
+name = "Onimusha 3: Demon Siege"
 tab = "Items"
 accent = [120, 40, 60]
 kind = "Onimusha 3 save"
 markers = ["/Info/Slots in use"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The SAVE file of the PC game, or a PlayStation 2 save."
 
 [[sections]]
 title = "Souls"

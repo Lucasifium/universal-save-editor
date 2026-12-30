@@ -302,6 +302,7 @@ mod tests {
         "ocarina_of_time_3d:@strength",
         "ocarina_of_time_3d:@scale",
         "onimusha_warlords:@items",
+        "onimusha_warlords_pc:@items",
         "picross_3d_round_2:@background",
         "picross_3d_round_2:@music",
         "resident_evil_survivor:@items",

@@ -30,16 +30,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
     b.ranged(&["General", "Lucre"], LUCRE, Kind::U32, 0, 9_999_999);
-    for (i, who) in ["Hero", "Companion", "Pet"].iter().enumerate() {
-        let at = CHARACTERS + i * STRIDE;
-        b.ranged(&["Characters", who, "Level"], at, Kind::U8, 1, 99);
-        b.ranged(&["Characters", who, "Experience"], at + 1, Kind::U24, 0, 999_999);
-        b.ranged(&["Characters", who, "HP"], at + 4, Kind::U16, 1, 999);
-        for (k, name) in ["Power", "Skill", "Defense", "Magic", "Stamina", "Spirit", "Charm", "Luck"].iter().enumerate() {
-            b.bits(&["Stats", who, name], at + 0x10 + k * 2, Kind::U16, 9, 7, 0, 1, 99);
-        }
+    for (i, who) in WHO.iter().enumerate() {
+        character(&mut b, who, CHARACTERS + i * STRIDE);
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+}
+
+pub(super) const WHO: [&str; 3] = ["Hero", "Companion", "Pet"];
+
+/// The record of one character, the same in the remaster.
+pub(super) fn character(b: &mut Builder, who: &str, at: usize) {
+    b.ranged(&["Characters", who, "Level"], at, Kind::U8, 1, 99);
+    b.ranged(&["Characters", who, "Experience"], at + 1, Kind::U24, 0, 999_999);
+    b.ranged(&["Characters", who, "HP"], at + 4, Kind::U16, 1, 999);
+    for (k, name) in ["Power", "Skill", "Defense", "Magic", "Stamina", "Spirit", "Charm", "Luck"].iter().enumerate() {
+        b.bits(&["Stats", who, name], at + 0x10 + k * 2, Kind::U16, 9, 7, 0, 1, 99);
+    }
 }
 
 fn fix(d: &mut Vec<u8>) {
