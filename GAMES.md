@@ -3032,7 +3032,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (60)</summary>
+<summary><strong>Nintendo DS</strong> (69)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3042,7 +3042,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Castlevania: Dawn of Sorrow | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): difficulty, level, experience, gold, HP, MP, and the souls and gear of both equipment sets. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Order of Ecclesia | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP, hearts, the glyphs of all four sets and what is worn. Every glyph and relic, the *Inventory* by name and the extra modes. |
 | Castlevania: Portrait of Ruin | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP and the gear of Jonathan and Charlotte. *Inventory* by name, every skill and relic, the points toward mastering a skill and the extra modes. |
+| Children of Mana | *General*: money and recovery items. |
 | Code Geass: Hangyaku no Lelouch | *Characters*: each character's HP and experience. |
+| Custom Robo Arena | *General*: money and stars. |
 | Digimon World Dawn and Dusk | *Characters*: money and each character's HP, MP and stats. |
 | Digimon World DS | *Characters*: money and each character's HP, MP and stats. |
 | Dinosaur King | *General*: money. |
@@ -3051,18 +3053,22 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Quest IX: Sentinels of the Starry Skies | *Party* (`.sav`): gold, the bank, mini medals, everyone's skill points to spend, and how many of each item, weapon and piece of armor the bag holds. |
 | Dragon Quest V | *Characters*: gold, casino tokens, stats, and items in the bag. |
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
+| Drone Tactics | *General*: ore and each unit's experience. |
 | Final Fantasy IV | *Characters*: money and each character's level, experience, HP, MP and stats. |
 | Final Fantasy Tactics A2: Grimoire of the Rift | *Clan*: gil, clan points, the clan's talents, every unit's level and stats, equipment. |
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
 | Freshly-Picked: Tingle's Rosy Rupeeland | *General*: rupees. |
+| Grand Theft Auto: Chinatown Wars | *General*: cash. |
 | Harvest Moon DS Cute | *General*: gold. |
 | Hoshigami: Ruining Blue Earth Remix | *Characters*: money and each character's experience and stats. |
+| Inazuma Eleven | *General*: money and friendship points. |
 | Kingdom Hearts 358/2 Days | *Status*: munny, heart points and the crown and Nobody symbols. |
 | Kingdom Hearts Re:coded | *Status*: munny and Bug:Removers. |
 | Legacy of Ys: Books I & II | *Ys I, Ys II*: gold, experience and stats of every saved game. |
 | Lost in Blue | *Survivors*: both survivors' health, stamina, water and food. |
 | LostMagic | *Monsters*: the monsters' levels and experience and the items they carry. |
 | Lufia: Curse of the Sinistrals | *Characters*: money and each character's level and stats. |
+| Luminous Arc | *General*: money. |
 | Mario & Luigi: Bowser's Inside Story | *Stats*: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser. |
 | Mario & Luigi: Partners in Time | *Status*: coins, stats, items, Bros. Items, clothing and badges, for each slot. |
 | Mario Kart DS | *Records* (`.sav`): unlocked drivers, karts and cups, the trophy and rank of every cup, and the rank of every mission. |
@@ -3076,12 +3082,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Naruto: Path of the Ninja 2 | *Characters*: money and each character's HP, chakra and experience. |
 | New Super Mario Bros. | *Mario*: for each of the three slots lives, coins, score and the Star Coins left to spend. |
 | Nostalgia | *Characters*: money and each character's level and experience. |
+| One Piece: Gigant Battle! | *General*: money. |
 | Pokémon Conquest | *Pokémon*: every warrior's Pokémon: species, link experience and IVs. |
 | Pokémon Mystery Dungeon: Explorers of Sky | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Explorers of Time and Darkness | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Pokémon Ranger | *Records*: captures, Poké Assists, conversations, high scores and the other records. |
 | Professor Layton and the Unwound Future | *Progress*: picarats and hint coins. |
+| Rhapsody: A Musical Adventure | *Characters*: money, and Cornet's level, experience, HP and SP. |
+| Rondo of Swords | *General*: gold. |
 | Sands of Destruction | *Characters*: money and each character's level and stats. |
 | Shin Megami Tensei: Devil Survivor 2 | *Characters*: money, and the level and stats of every character and demon. |
 | Shin Megami Tensei: Devil Survivor | *Characters*: money, and the level and stats of every character and demon. |

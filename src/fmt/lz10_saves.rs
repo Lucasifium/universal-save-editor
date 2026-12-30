@@ -83,7 +83,7 @@ games! {
         // The money for the menu is with the name.
         Game { size: 0x3C00, places: tierkreis_places, seal: tierkreis_seal, fits: |_, v| v[0x848..0x84C] == v[0x1FF8..0x1FFC], follow: |new, _| new.copy_within(0x1FF8..0x1FFC, 0x848), ..PLAIN };
     TINGLE TINGLE_KIND = "Freshly-Picked: Tingle's Rosy Rupeeland save", "#Slot|5ed4|3\nGeneral>Rupees|0|u32|0..9999999\n",
-        Game { size: 0x5ED4, saves: 3, apart: 0xAA00, places: tingle_places, seal: tingle_seal, fits: |d, v| v[..4] == d[0x3C..0x40], ..PLAIN };
+        Game { size: 0x5ED4, saves: 3, apart: 0xAA00, places: tingle_places, seal: tingle_seal, fits: |d, v| tingle_places(d).iter().any(|p| part(d, p.head + 0x3C, 4) == Some(&v[..4])), ..PLAIN };
 }
 
 impl Game {
@@ -422,7 +422,7 @@ mod tests {
         for head in [0, 0x1FE00] {
             d[head + 4..head + 9].copy_from_slice(&[0x8A, 0xA6, 0xE8, 0x13, 0x3D]);
         }
-        fill(&TINGLE, &mut d, &file(TINGLE.size, &[(0, &600u32.to_le_bytes())]), &[0, 0x1FE00].map(|head| place(0, head, head + 0x40)));
+        fill(&TINGLE, &mut d, &file(TINGLE.size, &[(0, &600u32.to_le_bytes()), (0x100, &[1])]), &[0, 0x1FE00].map(|head| place(0, head, head + 0x40)));
         let out = edited(&d, TINGLE_KIND, "/Slot 1/General/Rupees", 600);
         assert_eq!((le32(&out, 0x3C), le32(&out, 0x1FE3C)), (77, 77));
     }

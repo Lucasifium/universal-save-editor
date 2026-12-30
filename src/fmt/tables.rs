@@ -52,7 +52,8 @@
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
 //!   where it was right.
 //!   `!crc16b` is a CRC-16 that goes from the last byte to the first, and `!evermore` the checksum of
-//!   Secret of Evermore. `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
+//!   Secret of Evermore. `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1
+//!   and `!crc8|1|4c4|0` a CRC-8 (0x07), one byte.
 //!   `!ccitt` is `!crc16` without the turning over, and a last `|3a3a` starts it from there. These two and the CRC-32s can count the end and
 //!   the checksum's place from the end of the save: `-4`, or `-0` for the end itself.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
@@ -108,8 +109,10 @@ const TEXTS: &[&str] = &[
     include_str!("tables/cabelas_big_game_hunter.txt"),
     include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/chibi_robo.txt"),
+    include_str!("tables/children_of_mana.txt"),
     include_str!("tables/code_geass.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
+    include_str!("tables/custom_robo_arena.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/days_358.txt"),
     include_str!("tables/ddr_supernova.txt"),
@@ -135,6 +138,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dragon_warrior.txt"),
     include_str!("tables/dragon_warrior_2.txt"),
     include_str!("tables/dragonbone_staff.txt"),
+    include_str!("tables/drone_tactics.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
     include_str!("tables/dynasty_warriors_3_xl.txt"),
     include_str!("tables/dynasty_warriors_4_xl.txt"),
@@ -161,6 +165,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/grandia_3.txt"),
     include_str!("tables/great_greed.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
+    include_str!("tables/gta_chinatown_wars.txt"),
     include_str!("tables/gungrave.txt"),
     include_str!("tables/harvest_moon_ds_cute.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
@@ -171,6 +176,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/hyrule_warriors.txt"),
     include_str!("tables/hyrule_warriors_definitive.txt"),
     include_str!("tables/hyrule_warriors_legends.txt"),
+    include_str!("tables/inazuma_eleven.txt"),
     include_str!("tables/infamous.txt"),
     include_str!("tables/jojo_all_star_battle.txt"),
     include_str!("tables/journey_to_jaburo.txt"),
@@ -235,6 +241,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/nostalgia.txt"),
     include_str!("tables/one_piece_burning_blood.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
+    include_str!("tables/one_piece_gigant_battle.txt"),
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/picross_3d_round_2.txt"),
     include_str!("tables/pokemon_shuffle.txt"),
@@ -250,9 +257,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/raidou_soulless_army_japan.txt"),
     include_str!("tables/re_coded.txt"),
     include_str!("tables/resident_evil_survivor.txt"),
+    include_str!("tables/rhapsody.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
     include_str!("tables/robot_wars.txt"),
     include_str!("tables/rocket_slime.txt"),
+    include_str!("tables/rondo_of_swords.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
     include_str!("tables/saga_1.txt"),
@@ -389,6 +398,7 @@ enum How {
     /// The u16s added up with every carry added back in, and each bit turned over.
     Ip,
     Crc32 { with: u32, high_first: bool },
+    Crc8,
     Sha1,
     Crc16,
     Crc16Low { start: u16 },
@@ -492,6 +502,7 @@ impl Sum {
                 let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 return Some([(sum >> 8) as u8, 0, 0, 0, sum as u8, 0, 0, 0].to_vec());
             }
+            How::Crc8 => part.iter().fold(0u8, |c, b| (0..8).fold(c ^ b, |c, _| c << 1 ^ if c & 0x80 == 0 { 0 } else { 7 })).into(),
             How::Sha1 => {
                 use sha1::{Digest, Sha1};
                 return Some(Sha1::digest(part).to_vec());
@@ -653,6 +664,7 @@ impl Table {
                             Sum { optional, how: How::Crc32 { with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? }
                         }
                         "md5" | "md5r" | "md5z" => Sum { optional, how: How::Md5 { reversed: name == "md5r", zero: name == "md5z" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "crc8" => Sum { optional, how: How::Crc8, size: 1, from: h(1)?, to: h(2)?, at: h(3)? },
                         "sha1" => Sum { optional, how: How::Sha1, size: 20, from: h(1)?, to: h(2)?, at: h(3)? },
                         _ => return None,
                     };

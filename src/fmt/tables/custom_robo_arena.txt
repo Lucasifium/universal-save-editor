@@ -1,0 +1,9 @@
+!kind|Custom Robo Arena save
+!size|40000
+!text|200|j7Y5bFE4VBhDq1G
+!le|210|u32|5|4|1
+!not|224|u32
+!copy|5d00|56b8|1|200
+!crc32|200|58b4|58b4
+General>Money|218|u32|0..9999999
+General>Stars|21c|u32|0..9999

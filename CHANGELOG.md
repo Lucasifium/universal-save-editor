@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- New game: One Piece: Gigant Battle! (DS, emulator saves) (money).
+- New game: Rhapsody: A Musical Adventure (DS, emulator saves) (money, and Cornet's level, experience, HP and SP).
+- New game: Luminous Arc (DS, emulator saves) (money).
+- New game: Grand Theft Auto: Chinatown Wars (DS, emulator saves) (cash).
+- New game: Inazuma Eleven (DS, emulator saves) (money and friendship points).
+- New game: Children of Mana (DS, emulator saves) (money and recovery items).
+- New game: Drone Tactics (DS, emulator saves) (ore and each unit's experience).
+- New game: Rondo of Swords (DS, emulator saves) (gold).
+- New game: Custom Robo Arena (DS, emulator saves) (money and stars).
 - New game: Legacy of Ys: Books I & II (DS, emulator saves) (gold, experience and stats of every saved game).
 - New game: Yu-Gi-Oh! GX Spirit Caller (DS, emulator saves) (duel points).
 - New game: Yu-Gi-Oh! 5D's World Championship 2010 (DS, emulator saves) (duel points).

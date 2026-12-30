@@ -1,0 +1,15 @@
+!kind|Rhapsody: A Musical Adventure DS save
+!size|40000
+!size|10000
+!slots|7e0|4|80
+!le|0|u8|0|1|1
+!crc32|0|590|590
+!whole
+!text|0|The Puppet Princess of the Marl Kingdom DS
+General>Money|8|u32|0..999999
+%Characters|39c|18|Cornet=0
+Level|2|u16|1..99
+Experience|4|u32|0..999999
+HP|8|u16|0..999
+SP|a|u16|0..999
+%

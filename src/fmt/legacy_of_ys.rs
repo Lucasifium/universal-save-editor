@@ -29,8 +29,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     for (book, start) in BOOKS {
-        for (i, at) in slots(d, start).enumerate() {
-            let slot = format!("Slot {}", i + 1);
+        for at in slots(d, start) {
+            let slot = format!("Slot {}", (at - start) / STEP + 1);
             let gold = at + if start == 0 { 0x70 } else { 0x74 };
             b.ranged(&[book, &slot, "Gold"], gold, Kind::U32, 0, 999_999.max(le32(d, gold).into()));
             b.ranged(&[book, &slot, "Experience"], at + EXPERIENCE, Kind::U32, 0, 500_000.max(le32(d, at + EXPERIENCE).into()));
