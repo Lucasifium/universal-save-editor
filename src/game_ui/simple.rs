@@ -2923,6 +2923,7 @@ pub fn texts() -> Vec<&'static str> {
     let mut out = vec![];
     for s in all().iter() {
         let from = out.len();
+        out.push(s.tab);
         out.push(s.subtitle);
         out.extend(s.tiles.iter().map(|(c, _)| *c));
         for sec in s.sections {
@@ -2957,6 +2958,15 @@ pub fn texts() -> Vec<&'static str> {
     out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
     out.retain(|t| !t.is_empty());
     out
+}
+
+/// See `game_ui::definition_words`.
+#[cfg_attr(not(test), allow(dead_code))]
+pub(super) fn definition_words(text: &str) -> (Vec<Vec<String>>, Vec<String>) {
+    let def = defs::Def::parse(text).unwrap();
+    let picks = def.picks.iter().map(|g| g.names.iter().map(|n| n[1].clone()).collect()).collect();
+    let rows = def.tables.iter().flat_map(|t| t.names.iter().map(|n| n[1].clone())).collect();
+    (picks, rows)
 }
 
 /// The lowest whole number there is, which a game writes for a score that was never set.

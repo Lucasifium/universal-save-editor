@@ -254,7 +254,119 @@ mod tests {
         keys.extend(label_literals());
         keys.extend(crate::game_ui::spec_texts().into_iter().map(str::to_string));
         keys.extend(crate::games::translatable_texts().into_iter().map(str::to_string));
+        keys.extend(data_file_words());
         keys
+    }
+
+    /// Lists in the data files that hold a game's own names (items, characters, places): they
+    /// read as the game writes them. Every other list of choices holds words, which are
+    /// translated. A new list goes here only if it is made of names.
+    const NAME_LISTS: &[&str] = &[
+        "agent_under_fire:@missions",
+        "krazy_racers:@classes",
+        "krazy_racers:@titles",
+        "krazy_racers:@characters",
+        "krazy_racers:@items",
+        "lostmagic:@item",
+        "rayman_2:@levels",
+        "super_mario_advance_4:@item",
+        "tomb_raider_2:@locations",
+        "wild_arms_4:@battle",
+        "wild_arms_4:@guard",
+        "wild_arms_4:@badge",
+        "wild_arms_4:@field",
+        "wild_arms_4:@book",
+        "breath_of_fire:@names",
+        "dragon_warrior:@item",
+        "dragon_warrior:@weapon",
+        "dragon_warrior:@armor",
+        "dragon_warrior:@shield",
+        "looney_tunes_collector_alert:@items",
+        "looney_tunes_collector_revenge:@items",
+        "majoras_mask_3d:@sword",
+        "majoras_mask_3d:@shield",
+        "majoras_mask_3d:@wallet",
+        "majoras_mask_3d:@quiver",
+        "majoras_mask_3d:@bombs",
+        "maximo:@sword",
+        "maximo:@boxers",
+        "metroid_2:@beams",
+        "ocarina_of_time_3d:@quest",
+        "ocarina_of_time_3d:@strength",
+        "ocarina_of_time_3d:@scale",
+        "onimusha_warlords:@items",
+        "picross_3d_round_2:@background",
+        "picross_3d_round_2:@music",
+        "resident_evil_survivor:@items",
+        "suikoden_5:@rank",
+        "sw_racer_dreamcast:@part0",
+        "sw_racer_dreamcast:@part1",
+        "sw_racer_dreamcast:@part2",
+        "sw_racer_dreamcast:@part3",
+        "sw_racer_dreamcast:@part4",
+        "sw_racer_dreamcast:@part5",
+        "sw_racer_dreamcast:@part6",
+        "tenchu_wrath_of_heaven:@items",
+        "zone_of_the_enders:@weapons",
+        "among-the-sleep:pick0",
+        "among-the-sleep:pick1",
+        "bonelab:pick0",
+        "bonelab:pick1",
+        "bonelab:pick2",
+        "bonelab:pick3",
+        "deltatraveler:pick0",
+        "deltatraveler:pick1",
+        "deltatraveler:pick2",
+        "supertux:pick0",
+        "undertale-yellow:pick0",
+        "undertale-yellow:pick1",
+        "undertale-yellow:pick2",
+        "undertale-yellow:pick3",
+        "undertale-yellow:pick4",
+    ];
+
+    /// Screens whose table rows are named in the editor's own words ("Warrior 3", "Parry
+    /// damage 1") rather than by the game.
+    const WORDED_ROWS: &[&str] = &[
+        "dakar-18", "gods-will-fall", "knights-of-braveland", "no-straight-roads", "unruly-heroes", "x-morph-defense",
+    ];
+
+    /// The words held in data files: the choices of the drop-downs (`@list` lines of the table
+    /// files, `[[picks]]` of data/games) and the row names of the screens above.
+    fn data_file_words() -> Vec<String> {
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+        let files = |dir: &str| {
+            let mut v: Vec<_> = std::fs::read_dir(root.join(dir)).unwrap().flatten().map(|e| e.path()).collect();
+            v.sort();
+            v
+        };
+        let stem = |p: &std::path::Path| p.file_stem().unwrap().to_string_lossy().into_owned();
+        let mut lists: Vec<(String, Vec<String>)> = vec![];
+        for dir in ["src/fmt/tables", "src/fmt/layouts"] {
+            for p in files(dir) {
+                for line in std::fs::read_to_string(&p).unwrap().lines().filter(|l| l.starts_with('@')) {
+                    let mut parts = line.split('|');
+                    let list = parts.next().unwrap_or_default();
+                    lists.push((format!("{}:{list}", stem(&p)), parts.filter_map(|x| x.split_once('=').map(|(_, n)| n.to_string())).collect()));
+                }
+            }
+        }
+        let mut out = vec![];
+        for p in files("data/games").into_iter().filter(|p| p.extension().is_some_and(|x| x == "toml")) {
+            let (picks, rows) = crate::game_ui::definition_words(&std::fs::read_to_string(&p).unwrap());
+            lists.extend(picks.into_iter().enumerate().map(|(i, names)| (format!("{}:pick{i}", stem(&p)), names)));
+            if WORDED_ROWS.contains(&stem(&p).as_str()) {
+                out.extend(rows);
+            }
+        }
+        // A list too long to be shown translated (see `choices_in_words`) keeps its own words.
+        for (id, names) in lists {
+            if names.len() <= 100 && !NAME_LISTS.contains(&id.as_str()) {
+                out.extend(names);
+            }
+        }
+        out.retain(|t| t.chars().filter(|c| c.is_alphabetic()).count() >= 2);
+        out
     }
 
     #[test]

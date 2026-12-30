@@ -2093,7 +2093,7 @@ Assist shards
 = Éclats d'assistance
 
 Attack power
-= Attack power
+= Puissance d'attaque
 
 BTC
 = BTC
@@ -2426,7 +2426,7 @@ Max grenades
 = Grenades max.
 
 Max shield
-= Max shield
+= Bouclier max.
 
 Mean McCluckin
 = Mean McCluckin
@@ -2456,7 +2456,7 @@ MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wi
 = MutantsSaveData1 dans AppData\LocalLow\aheartfulofgames\mutants_unleashed. La sagesse, les jetons, les éclats de combat, le jour et le niveau de chaque allié. Fermez d'abord le jeu.
 
 New game plus
-= New game plus
+= Nouvelle partie +
 
 Owls
 = Hiboux
@@ -83168,3 +83168,1444 @@ Can be played
 
 Won, perfect
 = Réussi à la perfection
+
+# data files: tabs, choices and rows
+Europa
+= Europa
+
+Trucker
+= Routier
+
+Fugitive
+= Fugitif
+
+Journey
+= Périple
+
+Ezio
+= Ezio
+
+Envoy
+= Émissaire
+
+Indra
+= Indra
+
+Trace
+= Trace
+
+Koh
+= Koh
+
+The Kid
+= The Kid
+
+Riddler
+= Riddler
+
+Madelyn
+= Madelyn
+
+Evan
+= Evan
+
+Rapture
+= Rapture
+
+Vasilisa
+= Vasilisa
+
+Bloodstained
+= Bloodstained
+
+Hoard
+= Butin
+
+Shelia
+= Shelia
+
+Team Snakemouth
+= Team Snakemouth
+
+Investigator
+= Enquêteur
+
+Journal
+= Journal
+
+Giraffe
+= Girafe
+
+Dracula
+= Dracula
+
+Chibi-Robo
+= Chibi-Robo
+
+Chocobo
+= Chocobo
+
+Revenant
+= Revenant
+
+Rodan
+= Rodan
+
+Dawn
+= Dawn
+
+Crash
+= Crash
+
+Nights
+= Nuits
+
+Lea
+= Lea
+
+Rally
+= Rallye
+
+Ring altar
+= Autel des anneaux
+
+Slayer
+= Tueur
+
+Crow
+= Crow
+
+Diver
+= Plongeur
+
+Sleuth
+= Limier
+
+Scribbler
+= Scribbler
+
+TK
+= TK
+
+Arrakis
+= Arrakis
+
+Galand
+= Galand
+
+Lilac
+= Lilac
+
+Jesse
+= Jesse
+
+Racer
+= Pilote
+
+Forager
+= Cueilleur
+
+Fort
+= Fort
+
+Exorcist
+= Exorciste
+
+Goat
+= Chèvre
+
+Gene
+= Gene
+
+Sheriff
+= Shérif
+
+Office
+= Bureau
+
+Kat
+= Kat
+
+De Sardet
+= De Sardet
+
+Grave
+= Grave
+
+Starbase
+= Base stellaire
+
+Major O'Neil
+= Major O'Neil
+
+Helldiver
+= Helldiver
+
+Kingdoms
+= Royaumes
+
+Clubhouse
+= Club-house
+
+Casino
+= Casino
+
+Finds
+= Trouvailles
+
+Trooper
+= Soldat
+
+Itta
+= Itta
+
+Jak
+= Jak
+
+Kave
+= Kave
+
+Ariane
+= Ariane
+
+Islands
+= Îles
+
+Retirement
+= Retraite
+
+Riku / Sora
+= Riku / Sora
+
+Graham
+= Graham
+
+Gwydion
+= Gwydion
+
+Rosella
+= Rosella
+
+Alexander
+= Alexander
+
+Kirby
+= Kirby
+
+Klonoa
+= Klonoa
+
+Tabby
+= Tabby
+
+Helirin
+= Helirin
+
+Laura
+= Laura
+
+Larry
+= Larry
+
+Castle
+= Château
+
+Adam
+= Adam
+
+Babo
+= Babo
+
+Roster
+= Effectif
+
+Molty
+= Molty
+
+Racers
+= Pilotes
+
+Brothers
+= Frères
+
+Abbey
+= Abbaye
+
+Dean
+= Dean
+
+PMC
+= PMC
+
+Talion
+= Talion
+
+Semilla
+= Semilla
+
+Marina
+= Marina
+
+Bunker
+= Bunker
+
+Kaho
+= Kaho
+
+Striver
+= Striver
+
+Jack Pepper
+= Jack Pepper
+
+Woody
+= Woody
+
+Heaven
+= Paradis
+
+Lucky
+= Lucky
+
+Travis
+= Travis
+
+Bunk Bed Junction
+= Bunk Bed Junction
+
+Amaterasu
+= Amaterasu
+
+Pirates
+= Pirates
+
+Samanosuke
+= Samanosuke
+
+Cutter
+= Cutter
+
+Over the Hill
+= Over the Hill
+
+Kitchens
+= Cuisines
+
+Overlord
+= Overlord
+
+Pac-Man
+= Pac-Man
+
+Jobski
+= Jobski
+
+Haruspex
+= Haruspex
+
+Adrienne
+= Adrienne
+
+Postal Dude
+= Postal Dude
+
+Prey
+= Prey
+
+Sectors
+= Secteurs
+
+Rad
+= Rad
+
+Rambo
+= Rambo
+
+Ratchet & Clank
+= Ratchet & Clank
+
+Reign
+= Reign
+
+Ethan
+= Ethan
+
+Ward
+= Ward
+
+Manor
+= Manoir
+
+Scrapnaut
+= Scrapnaut
+
+Shantae
+= Shantae
+
+Shelter
+= Abri
+
+Anomalies
+= Anomalies
+
+Shrek
+= Shrek
+
+SIGNALIS
+= SIGNALIS
+
+Simon
+= Simon
+
+Skul
+= Skul
+
+Seth
+= Seth
+
+Inkling
+= Inkling
+
+Spyro
+= Spyro
+
+Lylat
+= Lylat
+
+Kyle
+= Kyle
+
+Mara
+= Mara
+
+Community
+= Communauté
+
+Bikers
+= Motards
+
+Stray
+= Stray
+
+Styx
+= Styx
+
+Eshe
+= Eshe
+
+Plumber
+= Plombier
+
+Redgi
+= Redgi
+
+Zelda
+= Zelda
+
+Terabytes
+= Téraoctets
+
+Tribes
+= Tribus
+
+Taran
+= Taran
+
+Cyrus
+= Cyrus
+
+Heist
+= Braquage
+
+Majora
+= Majora
+
+Link
+= Link
+
+Clone
+= Clone
+
+Contestant
+= Candidat
+
+Springfield
+= Springfield
+
+Landlord
+= Propriétaire
+
+Clementine
+= Clementine
+
+Bigby
+= Bigby
+
+Last day
+= Dernier jour
+
+Lunais
+= Lunais
+
+TABS
+= TABS
+
+Limits
+= Limiteurs
+
+Turnip Boy
+= Turnip Boy
+
+Chicken Horse
+= Chicken Horse
+
+Clover
+= Clover
+
+Metro
+= Métro
+
+To-do list
+= Liste de choses à faire
+
+Crawlers
+= Crawlers
+
+Moonrider
+= Moonrider
+
+Prisoner
+= Prisonnier
+
+Train
+= Train
+
+Robospider
+= Robospider
+
+Cadmus
+= Cadmus
+
+Coder
+= Codeur
+
+Kara
+= Kara
+
+Burrow
+= Terrier
+
+Command
+= Commandement
+
+Yoku
+= Yoku
+
+Story run
+= Partie histoire
+
+Zorro
+= Zorro
+
+SoulCalibur
+= SoulCalibur
+
+Goemon
+= Goemon
+
+Gecko
+= Gecko
+
+Leon
+= Leon
+
+Bracers
+= Bracers
+
+Paper Mario
+= Paper Mario
+
+Banjo-Tooie
+= Banjo-Tooie
+
+DK64
+= DK64
+
+Alucard
+= Alucard
+
+Squall
+= Squall
+
+Ramza
+= Ramza
+
+Bandicoot
+= Bandicoot
+
+Dante
+= Dante
+
+SaGa
+= SaGa
+
+Lunar
+= Lunar
+
+Mega Man
+= Mega Man
+
+Doctrine
+= Doctrine
+
+Lord
+= Seigneur
+
+Cult
+= Culte
+
+Products
+= Produits
+
+Inkwell Isle
+= Inkwell Isle
+
+Dimensions
+= Dimensions
+
+Space program
+= Programme spatial
+
+Booker
+= Booker
+
+Prison
+= Prison
+
+Pinocchio
+= Pinocchio
+
+Clicker
+= Clicker
+
+Banjo
+= Banjo
+
+Nathan
+= Nathan
+
+Juste
+= Juste
+
+Soma
+= Soma
+
+Shanoa
+= Shanoa
+
+Finland
+= Finland
+
+Saga
+= Saga
+
+Settler
+= Colon
+
+Fallgrim
+= Fallgrim
+
+Harbinger
+= Héraut
+
+Cal Kestis
+= Cal Kestis
+
+President
+= Président
+
+Marcus
+= Marcus
+
+Albion
+= Albion
+
+Jianghu
+= Jianghu
+
+Hugh & Diana
+= Hugh & Diana
+
+Wei
+= Wei
+
+Kongs
+= Kongs
+
+Report
+= Rapport
+
+Bonecharms
+= Charmes d'os
+
+Corvo
+= Corvo
+
+Aveline
+= Aveline
+
+Edward
+= Edward
+
+Shay
+= Shay
+
+Arno
+= Arno
+
+Frye twins
+= Jumeaux Frye
+
+Bayek
+= Bayek
+
+Misthios
+= Misthios
+
+Kart
+= Kart
+
+Clash
+= Clash
+
+Cowpoke
+= Cow-boy
+
+Youtuber
+= Youtubeur
+
+Icarus
+= Icarus
+
+Not played
+= Non joué
+
+Unavailable
+= Indisponible
+
+Breacher
+= Ouvreur de brèche
+
+Intimidator
+= Intimidateur
+
+Kicker
+= Enfonceur
+
+Morale Officer
+= Officier chargé du moral
+
+Negotiator
+= Négociateur
+
+Paramedic
+= Secouriste
+
+SBAGS
+= SBAGS
+
+Improved
+= Amélioré
+
+High End
+= Haut de gamme
+
+Unrivaled
+= Inégalé
+
+English
+= Anglais
+
+French
+= Français
+
+Italian
+= Italien
+
+German
+= Allemand
+
+Spanish
+= Espagnol
+
+Polish
+= Polonais
+
+Russian
+= Russe
+
+Pacifist
+= Pacifiste
+
+Genocide
+= Génocide
+
+Handgun rounds
+= Munitions de pistolet
+
+Shotgun rounds
+= Cartouches de fusil à pompe
+
+Grenade rounds
+= Grenades à fusil
+
+Magnum rounds
+= Munitions Magnum
+
+Assault rifle rounds
+= Munitions de fusil d'assaut
+
+Automatic
+= Automatique
+
+Teacher
+= Maître
+
+Professor
+= Professeur
+
+Straight
+= Droit
+
+Wavy
+= Ondulé
+
+Bicolor
+= Bicolore
+
+Striped
+= Rayé
+
+Thorns
+= Épines
+
+Flowers 1
+= Fleurs 1
+
+Stars 1
+= Étoiles 1
+
+Stars 2
+= Étoiles 2
+
+Arrow
+= Flèche
+
+Flowers 2
+= Fleurs 2
+
+Light blue and yellow
+= Bleu clair et jaune
+
+Yellow and purple
+= Jaune et violet
+
+Red and light blue
+= Rouge et bleu clair
+
+Blue and yellow
+= Bleu et jaune
+
+Green and blue
+= Vert et bleu
+
+Blinking red
+= Rouge clignotant
+
+Blinking rainbow
+= Arc-en-ciel clignotant
+
+Double
+= Double
+
+Normal armor
+= Armure normale
+
+Gold armor
+= Armure d'or
+
+Normal shield
+= Bouclier normal
+
+Silver shield
+= Bouclier d'argent
+
+Gold shield
+= Bouclier d'or
+
+Solved (Read)
+= Résolu (lu)
+
+Not available
+= Pas en vente
+
+On sale
+= En vente
+
+Not completed
+= Non terminé
+
+With laser sight
+= Avec visée laser
+
+Normal ammo
+= Munitions normales
+
+No medal
+= Aucune médaille
+
+Type 1
+= Type 1
+
+Type 2
+= Type 2
+
+Type 3
+= Type 3
+
+Type 4
+= Type 4
+
+Type 5
+= Type 5
+
+Type 6
+= Type 6
+
+Unread
+= Non lu
+
+Interplanetary
+= Interplanétaire
+
+Hyperdrive Class 1
+= Hyperpropulsion de classe 1
+
+Hyperdrive Class 2
+= Hyperpropulsion de classe 2
+
+Hyperdrive Class 3
+= Hyperpropulsion de classe 3
+
+Hyperdrive Class 4
+= Hyperpropulsion de classe 4
+
+Hyperdrive Class 5
+= Hyperpropulsion de classe 5
+
+Hyperdrive Class 6
+= Hyperpropulsion de classe 6
+
+Hyperdrive Class 7
+= Hyperpropulsion de classe 7
+
+Hyperdrive Class 8
+= Hyperpropulsion de classe 8
+
+Military Class 1
+= Classe militaire 1
+
+Military Class 2
+= Classe militaire 2
+
+Military Class 3
+= Classe militaire 3
+
+Military Class 4
+= Classe militaire 4
+
+Unseen
+= Non vu
+
+Shared
+= Partagé
+
+Seen and shared
+= Vu et partagé
+
+Hidden
+= Caché
+
+Appearing
+= En apparition
+
+Trainee
+= Stagiaire
+
+Cadet
+= Cadet
+
+Ensign
+= Enseigne
+
+Flight Leader
+= Chef de patrouille
+
+Squad Leader
+= Chef d'escadrille
+
+Gold Leader
+= Leader Or
+
+Line Admiral
+= Amiral de ligne
+
+Fleet Admiral
+= Amiral de la flotte
+
+Supreme Allied Commander
+= Commandant suprême allié
+
+Game Cleared
+= Jeu terminé
+
+Insanity
+= Démence
+
+Suicide
+= Suicidaire
+
+Maniacal
+= Maniaque
+
+Zinglon
+= Zinglon
+
+Motorbike
+= Moto
+
+Quad
+= Quad
+
+SxS
+= SxS
+
+Warrior 1
+= Guerrier 1
+
+Warrior 2
+= Guerrier 2
+
+Warrior 3
+= Guerrier 3
+
+Warrior 4
+= Guerrier 4
+
+Warrior 5
+= Guerrier 5
+
+Warrior 6
+= Guerrier 6
+
+Warrior 7
+= Guerrier 7
+
+Warrior 8
+= Guerrier 8
+
+Warrior 9
+= Guerrier 9
+
+Warrior 10
+= Guerrier 10
+
+Warrior 11
+= Guerrier 11
+
+Warrior 12
+= Guerrier 12
+
+Warrior 13
+= Guerrier 13
+
+Warrior 14
+= Guerrier 14
+
+Warrior 15
+= Guerrier 15
+
+Warrior 16
+= Guerrier 16
+
+Warrior 17
+= Guerrier 17
+
+Warrior 18
+= Guerrier 18
+
+Warrior 19
+= Guerrier 19
+
+Warrior 20
+= Guerrier 20
+
+Adventure chest
+= Coffre d'aventure
+
+Armor speed
+= Vitesse d'armure
+
+Coins from chest
+= Pièces des coffres
+
+Damage gadget
+= Dégâts des gadgets
+
+Damage weapon
+= Dégâts des armes
+
+Elixir dmg upgrade
+= Amélioration des dégâts d'élixir
+
+Elixir from chest
+= Élixirs des coffres
+
+Elixir heal upgrade
+= Amélioration des soins d'élixir
+
+Elixir talent bonus
+= Bonus du talent d'élixir
+
+Energy restore bonus
+= Bonus de récupération d'énergie
+
+Food from chest
+= Nourriture des coffres
+
+Health bonus
+= Bonus de santé
+
+Health for move
+= Santé par déplacement
+
+Mage cauldron
+= Chaudron du mage
+
+Material conversion
+= Conversion de matériaux
+
+Material for boss
+= Matériaux des boss
+
+Resurrection
+= Résurrection
+
+Shop extra lot
+= Article de boutique supplémentaire
+
+Shop sale
+= Soldes en boutique
+
+Smith set
+= Panoplie de forgeron
+
+Smith set upgrade
+= Amélioration de la panoplie de forgeron
+
+Start equip
+= Équipement de départ
+
+Start food bonus
+= Bonus de nourriture de départ
+
+Tools drop
+= Butin d'outils
+
+Finisher damage 1
+= Dégâts des coups de grâce 1
+
+Finisher damage 2
+= Dégâts des coups de grâce 2
+
+Finisher damage 3
+= Dégâts des coups de grâce 3
+
+Melee damage 1
+= Dégâts de mêlée 1
+
+Melee damage 2
+= Dégâts de mêlée 2
+
+Movement speed 1
+= Vitesse de déplacement 1
+
+Movement speed 2
+= Vitesse de déplacement 2
+
+Movement speed 3
+= Vitesse de déplacement 3
+
+Parry damage 1
+= Dégâts de parade 1
+
+Parry damage 2
+= Dégâts de parade 2
+
+Parry damage 3
+= Dégâts de parade 3
+
+Parry radius 1
+= Rayon de parade 1
+
+Parry radius 2
+= Rayon de parade 2
+
+Parry radius 3
+= Rayon de parade 3
+
+Ranged damage 1
+= Dégâts à distance 1
+
+Ranged damage 2
+= Dégâts à distance 2
+
+Ranged damage 3
+= Dégâts à distance 3
+
+Special moves 1
+= Coups spéciaux 1
+
+Special moves 2
+= Coups spéciaux 2
+
+Transformation speed 1
+= Vitesse de transformation 1
+
+Transformation speed 2
+= Vitesse de transformation 2
+
+DJ Subatomic Supernova
+= DJ Subatomic Supernova
+
+Sayu
+= Sayu
+
+Yinu
+= Yinu
+
+Tatiana
+= Tatiana
+
+DK West
+= DK West
+
+World 1, level 1
+= Monde 1, niveau 1
+
+World 1, level 1 (part 2)
+= Monde 1, niveau 1 (partie 2)
+
+World 1, level 2
+= Monde 1, niveau 2
+
+World 1, level 2 (part 2)
+= Monde 1, niveau 2 (partie 2)
+
+World 1, level 3
+= Monde 1, niveau 3
+
+World 1, level 3 (part 2)
+= Monde 1, niveau 3 (partie 2)
+
+World 1, level 4
+= Monde 1, niveau 4
+
+World 1, level 4 (part 2)
+= Monde 1, niveau 4 (partie 2)
+
+World 1, level 5
+= Monde 1, niveau 5
+
+World 1, level 5 (part 2)
+= Monde 1, niveau 5 (partie 2)
+
+World 2, level 1
+= Monde 2, niveau 1
+
+World 2, level 1 (part 2)
+= Monde 2, niveau 1 (partie 2)
+
+World 2, level 2
+= Monde 2, niveau 2
+
+World 2, level 2 (part 2)
+= Monde 2, niveau 2 (partie 2)
+
+World 2, level 3
+= Monde 2, niveau 3
+
+World 2, level 3 (part 2)
+= Monde 2, niveau 3 (partie 2)
+
+World 2, level 4
+= Monde 2, niveau 4
+
+World 2, level 4 (part 2)
+= Monde 2, niveau 4 (partie 2)
+
+World 2, level 5
+= Monde 2, niveau 5
+
+World 2, level 5 (part 2)
+= Monde 2, niveau 5 (partie 2)
+
+World 3, level 1
+= Monde 3, niveau 1
+
+World 3, level 1 (part 2)
+= Monde 3, niveau 1 (partie 2)
+
+World 3, level 2
+= Monde 3, niveau 2
+
+World 3, level 2 (part 2)
+= Monde 3, niveau 2 (partie 2)
+
+World 3, level 3
+= Monde 3, niveau 3
+
+World 3, level 3 (part 2)
+= Monde 3, niveau 3 (partie 2)
+
+World 3, level 4
+= Monde 3, niveau 4
+
+World 3, level 4 (part 2)
+= Monde 3, niveau 4 (partie 2)
+
+World 3, level 5
+= Monde 3, niveau 5
+
+World 3, level 5 (part 2)
+= Monde 3, niveau 5 (partie 2)
+
+World 4, level 1
+= Monde 4, niveau 1
+
+World 4, level 1 (part 2)
+= Monde 4, niveau 1 (partie 2)
+
+World 4, level 2
+= Monde 4, niveau 2
+
+World 4, level 2 (part 2)
+= Monde 4, niveau 2 (partie 2)
+
+World 4, level 3
+= Monde 4, niveau 3
+
+World 4, level 3 (part 2)
+= Monde 4, niveau 3 (partie 2)
+
+World 4, level 4
+= Monde 4, niveau 4
+
+World 4, level 4 (part 2)
+= Monde 4, niveau 4 (partie 2)
+
+World 4, level 5
+= Monde 4, niveau 5
+
+World 4, level 5 (part 2)
+= Monde 4, niveau 5 (partie 2)
+
+Argentina
+= Argentine
+
+Australia
+= Australie
+
+Britain
+= Grande-Bretagne
+
+Canada
+= Canada
+
+Germany
+= Allemagne
+
+Hawaii
+= Hawaï
+
+Nigeria
+= Nigéria
+
+Russia
+= Russie
+
+South Africa
+= Afrique du Sud
+
+Charged plasma
+= Plasma chargé
+
+Charged plasma upgrade
+= Amélioration du plasma chargé
+
+Charged missiles
+= Missiles chargés
+
+Charged missiles upgrade
+= Amélioration des missiles chargés
+
+Charged bombs
+= Bombes chargées
+
+Charged bombs upgrade
+= Amélioration des bombes chargées
+
+Charged laser
+= Laser chargé
+
+Charged laser upgrade
+= Amélioration du laser chargé
+
+Air: basic
+= Air : de base
+
+Air: laser
+= Air : laser
+
+Air: missile
+= Air : missiles
+
+Ground: basic
+= Sol : de base
+
+Ground: artillery
+= Sol : artillerie
+
+Ground: flamer
+= Sol : lance-flammes
+
+Ground: flame artillery
+= Sol : artillerie incendiaire
+
+Ground: laser
+= Sol : laser
+
+Ground: railgun
+= Sol : canon électrique
+
+Ground: shockwave
+= Sol : onde de choc
+
+P-3
+= P-3
+
+V1
+= V1
+
+X
+= X

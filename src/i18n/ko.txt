@@ -2093,7 +2093,7 @@ Assist shards
 = 지원 조각
 
 Attack power
-= Attack power
+= 공격력
 
 BTC
 = BTC
@@ -2426,7 +2426,7 @@ Max grenades
 = 최대 수류탄
 
 Max shield
-= Max shield
+= 최대 보호막
 
 Mean McCluckin
 = 민 맥클러킨
@@ -2456,7 +2456,7 @@ MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wi
 = AppData\LocalLow\aheartfulofgames\mutants_unleashed의 MutantsSaveData1. 지혜, 토큰, 전투 조각, 날짜, 모든 동료의 레벨. 먼저 게임을 종료하세요.
 
 New game plus
-= New game plus
+= 새 게임+
 
 Owls
 = 부엉이
@@ -83137,3 +83137,1444 @@ Can be played
 
 Won, perfect
 = 완벽하게 클리어
+
+# data files: tabs, choices and rows
+Europa
+= Europa
+
+Trucker
+= 트럭 기사
+
+Fugitive
+= 도망자
+
+Journey
+= 여정
+
+Ezio
+= Ezio
+
+Envoy
+= 사절
+
+Indra
+= Indra
+
+Trace
+= Trace
+
+Koh
+= Koh
+
+The Kid
+= The Kid
+
+Riddler
+= Riddler
+
+Madelyn
+= Madelyn
+
+Evan
+= Evan
+
+Rapture
+= Rapture
+
+Vasilisa
+= Vasilisa
+
+Bloodstained
+= Bloodstained
+
+Hoard
+= 보물 더미
+
+Shelia
+= Shelia
+
+Team Snakemouth
+= Team Snakemouth
+
+Investigator
+= 조사관
+
+Journal
+= 일지
+
+Giraffe
+= 기린
+
+Dracula
+= Dracula
+
+Chibi-Robo
+= Chibi-Robo
+
+Chocobo
+= Chocobo
+
+Revenant
+= 망령
+
+Rodan
+= Rodan
+
+Dawn
+= Dawn
+
+Crash
+= Crash
+
+Nights
+= 밤
+
+Lea
+= Lea
+
+Rally
+= 랠리
+
+Ring altar
+= 반지 제단
+
+Slayer
+= 사냥꾼
+
+Crow
+= Crow
+
+Diver
+= 잠수부
+
+Sleuth
+= 탐정
+
+Scribbler
+= Scribbler
+
+TK
+= TK
+
+Arrakis
+= Arrakis
+
+Galand
+= Galand
+
+Lilac
+= Lilac
+
+Jesse
+= Jesse
+
+Racer
+= 레이서
+
+Forager
+= 채집꾼
+
+Fort
+= 요새
+
+Exorcist
+= 퇴마사
+
+Goat
+= 염소
+
+Gene
+= Gene
+
+Sheriff
+= 보안관
+
+Office
+= 사무실
+
+Kat
+= Kat
+
+De Sardet
+= De Sardet
+
+Grave
+= Grave
+
+Starbase
+= 우주 기지
+
+Major O'Neil
+= Major O'Neil
+
+Helldiver
+= Helldiver
+
+Kingdoms
+= 왕국
+
+Clubhouse
+= 클럽하우스
+
+Casino
+= 카지노
+
+Finds
+= 발견물
+
+Trooper
+= 병사
+
+Itta
+= Itta
+
+Jak
+= Jak
+
+Kave
+= Kave
+
+Ariane
+= Ariane
+
+Islands
+= 섬
+
+Retirement
+= 은퇴
+
+Riku / Sora
+= Riku / Sora
+
+Graham
+= Graham
+
+Gwydion
+= Gwydion
+
+Rosella
+= Rosella
+
+Alexander
+= Alexander
+
+Kirby
+= Kirby
+
+Klonoa
+= Klonoa
+
+Tabby
+= Tabby
+
+Helirin
+= Helirin
+
+Laura
+= Laura
+
+Larry
+= Larry
+
+Castle
+= 성
+
+Adam
+= Adam
+
+Babo
+= Babo
+
+Roster
+= 선수단
+
+Molty
+= Molty
+
+Racers
+= 레이서
+
+Brothers
+= 형제
+
+Abbey
+= 수도원
+
+Dean
+= Dean
+
+PMC
+= PMC
+
+Talion
+= Talion
+
+Semilla
+= Semilla
+
+Marina
+= Marina
+
+Bunker
+= 벙커
+
+Kaho
+= Kaho
+
+Striver
+= Striver
+
+Jack Pepper
+= Jack Pepper
+
+Woody
+= Woody
+
+Heaven
+= 천국
+
+Lucky
+= Lucky
+
+Travis
+= Travis
+
+Bunk Bed Junction
+= Bunk Bed Junction
+
+Amaterasu
+= Amaterasu
+
+Pirates
+= 해적
+
+Samanosuke
+= Samanosuke
+
+Cutter
+= Cutter
+
+Over the Hill
+= Over the Hill
+
+Kitchens
+= 주방
+
+Overlord
+= Overlord
+
+Pac-Man
+= Pac-Man
+
+Jobski
+= Jobski
+
+Haruspex
+= Haruspex
+
+Adrienne
+= Adrienne
+
+Postal Dude
+= Postal Dude
+
+Prey
+= Prey
+
+Sectors
+= 구역
+
+Rad
+= Rad
+
+Rambo
+= Rambo
+
+Ratchet & Clank
+= Ratchet & Clank
+
+Reign
+= Reign
+
+Ethan
+= Ethan
+
+Ward
+= Ward
+
+Manor
+= 저택
+
+Scrapnaut
+= Scrapnaut
+
+Shantae
+= Shantae
+
+Shelter
+= 대피소
+
+Anomalies
+= 이상 현상
+
+Shrek
+= Shrek
+
+SIGNALIS
+= SIGNALIS
+
+Simon
+= Simon
+
+Skul
+= Skul
+
+Seth
+= Seth
+
+Inkling
+= Inkling
+
+Spyro
+= Spyro
+
+Lylat
+= Lylat
+
+Kyle
+= Kyle
+
+Mara
+= Mara
+
+Community
+= 공동체
+
+Bikers
+= 라이더
+
+Stray
+= Stray
+
+Styx
+= Styx
+
+Eshe
+= Eshe
+
+Plumber
+= 배관공
+
+Redgi
+= Redgi
+
+Zelda
+= Zelda
+
+Terabytes
+= 테라바이트
+
+Tribes
+= 부족
+
+Taran
+= Taran
+
+Cyrus
+= Cyrus
+
+Heist
+= 강도 작전
+
+Majora
+= Majora
+
+Link
+= Link
+
+Clone
+= 클론
+
+Contestant
+= 참가자
+
+Springfield
+= Springfield
+
+Landlord
+= 집주인
+
+Clementine
+= Clementine
+
+Bigby
+= Bigby
+
+Last day
+= 마지막 날
+
+Lunais
+= Lunais
+
+TABS
+= TABS
+
+Limits
+= 리미터
+
+Turnip Boy
+= Turnip Boy
+
+Chicken Horse
+= Chicken Horse
+
+Clover
+= Clover
+
+Metro
+= 지하철
+
+To-do list
+= 할 일 목록
+
+Crawlers
+= Crawlers
+
+Moonrider
+= Moonrider
+
+Prisoner
+= 죄수
+
+Train
+= 열차
+
+Robospider
+= Robospider
+
+Cadmus
+= Cadmus
+
+Coder
+= 프로그래머
+
+Kara
+= Kara
+
+Burrow
+= 굴
+
+Command
+= 사령부
+
+Yoku
+= Yoku
+
+Story run
+= 스토리 진행
+
+Zorro
+= Zorro
+
+SoulCalibur
+= SoulCalibur
+
+Goemon
+= Goemon
+
+Gecko
+= Gecko
+
+Leon
+= Leon
+
+Bracers
+= Bracers
+
+Paper Mario
+= Paper Mario
+
+Banjo-Tooie
+= Banjo-Tooie
+
+DK64
+= DK64
+
+Alucard
+= Alucard
+
+Squall
+= Squall
+
+Ramza
+= Ramza
+
+Bandicoot
+= Bandicoot
+
+Dante
+= Dante
+
+SaGa
+= SaGa
+
+Lunar
+= Lunar
+
+Mega Man
+= Mega Man
+
+Doctrine
+= 교리
+
+Lord
+= 군주
+
+Cult
+= 교단
+
+Products
+= 제품
+
+Inkwell Isle
+= Inkwell Isle
+
+Dimensions
+= 차원
+
+Space program
+= 우주 계획
+
+Booker
+= Booker
+
+Prison
+= 교도소
+
+Pinocchio
+= Pinocchio
+
+Clicker
+= 클리커
+
+Banjo
+= Banjo
+
+Nathan
+= Nathan
+
+Juste
+= Juste
+
+Soma
+= Soma
+
+Shanoa
+= Shanoa
+
+Finland
+= Finland
+
+Saga
+= 사가
+
+Settler
+= 정착민
+
+Fallgrim
+= Fallgrim
+
+Harbinger
+= 선구자
+
+Cal Kestis
+= Cal Kestis
+
+President
+= 대통령
+
+Marcus
+= Marcus
+
+Albion
+= Albion
+
+Jianghu
+= Jianghu
+
+Hugh & Diana
+= Hugh & Diana
+
+Wei
+= Wei
+
+Kongs
+= Kongs
+
+Report
+= 보고서
+
+Bonecharms
+= 뼈 부적
+
+Corvo
+= Corvo
+
+Aveline
+= Aveline
+
+Edward
+= Edward
+
+Shay
+= Shay
+
+Arno
+= Arno
+
+Frye twins
+= 프라이 쌍둥이
+
+Bayek
+= Bayek
+
+Misthios
+= Misthios
+
+Kart
+= 카트
+
+Clash
+= Clash
+
+Cowpoke
+= 카우보이
+
+Youtuber
+= 유튜버
+
+Icarus
+= Icarus
+
+Not played
+= 플레이 안 함
+
+Unavailable
+= 이용 불가
+
+Breacher
+= 돌파병
+
+Intimidator
+= 위협 담당
+
+Kicker
+= 발차기 담당
+
+Morale Officer
+= 사기 담당관
+
+Negotiator
+= 협상가
+
+Paramedic
+= 구급대원
+
+SBAGS
+= SBAGS
+
+Improved
+= 개량형
+
+High End
+= 고급
+
+Unrivaled
+= 독보적
+
+English
+= 영어
+
+French
+= 프랑스어
+
+Italian
+= 이탈리아어
+
+German
+= 독일어
+
+Spanish
+= 스페인어
+
+Polish
+= 폴란드어
+
+Russian
+= 러시아어
+
+Pacifist
+= 불살
+
+Genocide
+= 몰살
+
+Handgun rounds
+= 권총 탄약
+
+Shotgun rounds
+= 산탄
+
+Grenade rounds
+= 유탄
+
+Magnum rounds
+= 매그넘 탄약
+
+Assault rifle rounds
+= 돌격소총 탄약
+
+Automatic
+= 자동
+
+Teacher
+= 선생
+
+Professor
+= 교수
+
+Straight
+= 곧은 모양
+
+Wavy
+= 물결
+
+Bicolor
+= 두 가지 색
+
+Striped
+= 줄무늬
+
+Thorns
+= 가시
+
+Flowers 1
+= 꽃 1
+
+Stars 1
+= 별 1
+
+Stars 2
+= 별 2
+
+Arrow
+= 화살표
+
+Flowers 2
+= 꽃 2
+
+Light blue and yellow
+= 하늘색과 노란색
+
+Yellow and purple
+= 노란색과 보라색
+
+Red and light blue
+= 빨간색과 하늘색
+
+Blue and yellow
+= 파란색과 노란색
+
+Green and blue
+= 초록색과 파란색
+
+Blinking red
+= 빨간색 점멸
+
+Blinking rainbow
+= 무지개 점멸
+
+Double
+= 2배
+
+Normal armor
+= 일반 갑옷
+
+Gold armor
+= 황금 갑옷
+
+Normal shield
+= 일반 방패
+
+Silver shield
+= 은 방패
+
+Gold shield
+= 황금 방패
+
+Solved (Read)
+= 해결함(읽음)
+
+Not available
+= 판매 전
+
+On sale
+= 판매 중
+
+Not completed
+= 미완료
+
+With laser sight
+= 레이저 조준기 장착
+
+Normal ammo
+= 일반 탄약
+
+No medal
+= 메달 없음
+
+Type 1
+= 타입 1
+
+Type 2
+= 타입 2
+
+Type 3
+= 타입 3
+
+Type 4
+= 타입 4
+
+Type 5
+= 타입 5
+
+Type 6
+= 타입 6
+
+Unread
+= 읽지 않음
+
+Interplanetary
+= 행성 간
+
+Hyperdrive Class 1
+= 하이퍼드라이브 1등급
+
+Hyperdrive Class 2
+= 하이퍼드라이브 2등급
+
+Hyperdrive Class 3
+= 하이퍼드라이브 3등급
+
+Hyperdrive Class 4
+= 하이퍼드라이브 4등급
+
+Hyperdrive Class 5
+= 하이퍼드라이브 5등급
+
+Hyperdrive Class 6
+= 하이퍼드라이브 6등급
+
+Hyperdrive Class 7
+= 하이퍼드라이브 7등급
+
+Hyperdrive Class 8
+= 하이퍼드라이브 8등급
+
+Military Class 1
+= 군용 1등급
+
+Military Class 2
+= 군용 2등급
+
+Military Class 3
+= 군용 3등급
+
+Military Class 4
+= 군용 4등급
+
+Unseen
+= 못 봄
+
+Shared
+= 공유됨
+
+Seen and shared
+= 보고 공유함
+
+Hidden
+= 숨김
+
+Appearing
+= 나타나는 중
+
+Trainee
+= 훈련생
+
+Cadet
+= 생도
+
+Ensign
+= 소위
+
+Flight Leader
+= 편대장
+
+Squad Leader
+= 분대장
+
+Gold Leader
+= 골드 리더
+
+Line Admiral
+= 전열 제독
+
+Fleet Admiral
+= 원수
+
+Supreme Allied Commander
+= 연합군 최고 사령관
+
+Game Cleared
+= 게임 클리어
+
+Insanity
+= 광기
+
+Suicide
+= 자살 행위
+
+Maniacal
+= 광란
+
+Zinglon
+= Zinglon
+
+Motorbike
+= 오토바이
+
+Quad
+= 쿼드
+
+SxS
+= SxS
+
+Warrior 1
+= 전사 1
+
+Warrior 2
+= 전사 2
+
+Warrior 3
+= 전사 3
+
+Warrior 4
+= 전사 4
+
+Warrior 5
+= 전사 5
+
+Warrior 6
+= 전사 6
+
+Warrior 7
+= 전사 7
+
+Warrior 8
+= 전사 8
+
+Warrior 9
+= 전사 9
+
+Warrior 10
+= 전사 10
+
+Warrior 11
+= 전사 11
+
+Warrior 12
+= 전사 12
+
+Warrior 13
+= 전사 13
+
+Warrior 14
+= 전사 14
+
+Warrior 15
+= 전사 15
+
+Warrior 16
+= 전사 16
+
+Warrior 17
+= 전사 17
+
+Warrior 18
+= 전사 18
+
+Warrior 19
+= 전사 19
+
+Warrior 20
+= 전사 20
+
+Adventure chest
+= 모험 상자
+
+Armor speed
+= 방어구 속도
+
+Coins from chest
+= 상자의 코인
+
+Damage gadget
+= 가젯 피해
+
+Damage weapon
+= 무기 피해
+
+Elixir dmg upgrade
+= 엘릭서 피해 강화
+
+Elixir from chest
+= 상자의 엘릭서
+
+Elixir heal upgrade
+= 엘릭서 회복 강화
+
+Elixir talent bonus
+= 엘릭서 특성 보너스
+
+Energy restore bonus
+= 에너지 회복 보너스
+
+Food from chest
+= 상자의 음식
+
+Health bonus
+= 체력 보너스
+
+Health for move
+= 이동 시 체력
+
+Mage cauldron
+= 마법사의 가마솥
+
+Material conversion
+= 재료 변환
+
+Material for boss
+= 보스 재료
+
+Resurrection
+= 부활
+
+Shop extra lot
+= 상점 추가 품목
+
+Shop sale
+= 상점 할인
+
+Smith set
+= 대장장이 세트
+
+Smith set upgrade
+= 대장장이 세트 강화
+
+Start equip
+= 시작 장비
+
+Start food bonus
+= 시작 음식 보너스
+
+Tools drop
+= 도구 드롭
+
+Finisher damage 1
+= 마무리 공격 피해 1
+
+Finisher damage 2
+= 마무리 공격 피해 2
+
+Finisher damage 3
+= 마무리 공격 피해 3
+
+Melee damage 1
+= 근접 피해 1
+
+Melee damage 2
+= 근접 피해 2
+
+Movement speed 1
+= 이동 속도 1
+
+Movement speed 2
+= 이동 속도 2
+
+Movement speed 3
+= 이동 속도 3
+
+Parry damage 1
+= 패리 피해 1
+
+Parry damage 2
+= 패리 피해 2
+
+Parry damage 3
+= 패리 피해 3
+
+Parry radius 1
+= 패리 범위 1
+
+Parry radius 2
+= 패리 범위 2
+
+Parry radius 3
+= 패리 범위 3
+
+Ranged damage 1
+= 원거리 피해 1
+
+Ranged damage 2
+= 원거리 피해 2
+
+Ranged damage 3
+= 원거리 피해 3
+
+Special moves 1
+= 특수 기술 1
+
+Special moves 2
+= 특수 기술 2
+
+Transformation speed 1
+= 변신 속도 1
+
+Transformation speed 2
+= 변신 속도 2
+
+DJ Subatomic Supernova
+= DJ Subatomic Supernova
+
+Sayu
+= Sayu
+
+Yinu
+= Yinu
+
+Tatiana
+= Tatiana
+
+DK West
+= DK West
+
+World 1, level 1
+= 월드 1, 레벨 1
+
+World 1, level 1 (part 2)
+= 월드 1, 레벨 1 (2부)
+
+World 1, level 2
+= 월드 1, 레벨 2
+
+World 1, level 2 (part 2)
+= 월드 1, 레벨 2 (2부)
+
+World 1, level 3
+= 월드 1, 레벨 3
+
+World 1, level 3 (part 2)
+= 월드 1, 레벨 3 (2부)
+
+World 1, level 4
+= 월드 1, 레벨 4
+
+World 1, level 4 (part 2)
+= 월드 1, 레벨 4 (2부)
+
+World 1, level 5
+= 월드 1, 레벨 5
+
+World 1, level 5 (part 2)
+= 월드 1, 레벨 5 (2부)
+
+World 2, level 1
+= 월드 2, 레벨 1
+
+World 2, level 1 (part 2)
+= 월드 2, 레벨 1 (2부)
+
+World 2, level 2
+= 월드 2, 레벨 2
+
+World 2, level 2 (part 2)
+= 월드 2, 레벨 2 (2부)
+
+World 2, level 3
+= 월드 2, 레벨 3
+
+World 2, level 3 (part 2)
+= 월드 2, 레벨 3 (2부)
+
+World 2, level 4
+= 월드 2, 레벨 4
+
+World 2, level 4 (part 2)
+= 월드 2, 레벨 4 (2부)
+
+World 2, level 5
+= 월드 2, 레벨 5
+
+World 2, level 5 (part 2)
+= 월드 2, 레벨 5 (2부)
+
+World 3, level 1
+= 월드 3, 레벨 1
+
+World 3, level 1 (part 2)
+= 월드 3, 레벨 1 (2부)
+
+World 3, level 2
+= 월드 3, 레벨 2
+
+World 3, level 2 (part 2)
+= 월드 3, 레벨 2 (2부)
+
+World 3, level 3
+= 월드 3, 레벨 3
+
+World 3, level 3 (part 2)
+= 월드 3, 레벨 3 (2부)
+
+World 3, level 4
+= 월드 3, 레벨 4
+
+World 3, level 4 (part 2)
+= 월드 3, 레벨 4 (2부)
+
+World 3, level 5
+= 월드 3, 레벨 5
+
+World 3, level 5 (part 2)
+= 월드 3, 레벨 5 (2부)
+
+World 4, level 1
+= 월드 4, 레벨 1
+
+World 4, level 1 (part 2)
+= 월드 4, 레벨 1 (2부)
+
+World 4, level 2
+= 월드 4, 레벨 2
+
+World 4, level 2 (part 2)
+= 월드 4, 레벨 2 (2부)
+
+World 4, level 3
+= 월드 4, 레벨 3
+
+World 4, level 3 (part 2)
+= 월드 4, 레벨 3 (2부)
+
+World 4, level 4
+= 월드 4, 레벨 4
+
+World 4, level 4 (part 2)
+= 월드 4, 레벨 4 (2부)
+
+World 4, level 5
+= 월드 4, 레벨 5
+
+World 4, level 5 (part 2)
+= 월드 4, 레벨 5 (2부)
+
+Argentina
+= 아르헨티나
+
+Australia
+= 오스트레일리아
+
+Britain
+= 영국
+
+Canada
+= 캐나다
+
+Germany
+= 독일
+
+Hawaii
+= 하와이
+
+Nigeria
+= 나이지리아
+
+Russia
+= 러시아
+
+South Africa
+= 남아프리카 공화국
+
+Charged plasma
+= 충전 플라즈마
+
+Charged plasma upgrade
+= 충전 플라즈마 강화
+
+Charged missiles
+= 충전 미사일
+
+Charged missiles upgrade
+= 충전 미사일 강화
+
+Charged bombs
+= 충전 폭탄
+
+Charged bombs upgrade
+= 충전 폭탄 강화
+
+Charged laser
+= 충전 레이저
+
+Charged laser upgrade
+= 충전 레이저 강화
+
+Air: basic
+= 대공: 기본
+
+Air: laser
+= 대공: 레이저
+
+Air: missile
+= 대공: 미사일
+
+Ground: basic
+= 대지: 기본
+
+Ground: artillery
+= 대지: 포격
+
+Ground: flamer
+= 대지: 화염 방사
+
+Ground: flame artillery
+= 대지: 화염 포격
+
+Ground: laser
+= 대지: 레이저
+
+Ground: railgun
+= 대지: 레일건
+
+Ground: shockwave
+= 대지: 충격파
+
+P-3
+= P-3
+
+V1
+= V1
+
+X
+= X
