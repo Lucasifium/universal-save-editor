@@ -1,0 +1,17 @@
+name = "Star Fox Command (DS, emulator saves)"
+tab = "Records"
+accent = [60, 110, 190]
+kind = "Star Fox Command save"
+markers = ["/Unlocked", "/Top records"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[tables]]
+title = "Unlocked"
+path = "/Unlocked"
+name = []
+cols = [["Unlocked", ""]]
+
+[[lists]]
+title = "Top records"
+path = "/Top records"
+shape = "map"

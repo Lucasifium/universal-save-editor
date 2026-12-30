@@ -1,0 +1,39 @@
+!kind|Monster Rancher 2 save
+!size|2000
+!text|0|SC
+!is|4|826c828f82
+!sum|u32|u8|0|1ffc|1ffc
+@item|0=Potato|1=Fish|2=Meat|3=Milk|4=Cup Jelly|5=Tablet|6=Sculpture|7=Gemini's Pot|8=Lump of Ice|9=Fire Stone|10=Pure Gold|11=Pure Gold (2)|12=Pure Silver|13=Pure Platina|14=Mango|15=Candy|16=Smoked Snake|17=Apple Cake|18=Mint Leaf|19=Powder|20=Sweet Jelly|21=Sour Jelly|22=Crab's Claw|23=Nuts Oil|24=Nuts Oil (2)|25=Star Prune|26=Gold Peach|27=Silver Peach|28=Magic Banana|29=Magic Banana (2)|30=Magic Banana (3)|31=Half Eaten Nuts|32=Irritator|33=Griever|34=Telomeann|35=Manseitan|36=Larox|37=Kasseitan|38=Troron|39=Nageel|40=Item 40|41=Paradoxina|42=Tiger's Disc|43=Hopper's Disc|44=Hare's Disc|45=Kato's Disc|46=Suezo's Disc|47=Naga's Disc|48=Gaboo's Disc|49=Jell's Disc|50=Niton's Disc|51=Plant's Disc|52=Mew's Disc|53=Mocchi's Disc|54=Zuum's Disc|55=Arrow Head's Disc|56=Ape's Disc|57=Monol's Disc|58=Bay Shrimp|59=Incense|60=Shoes|61=Rice Cracker|62=Item 62|63=Olive Oil|64=Kaleidoscope|65=Torles Water|66=Item 66|67=Perfume|68=Stick|69=Bone|70=Perfume Oil|71=Wood Ball|72=Cedar Log|73=Pile of Meat|74=Soil|75=Rock Candy|76=Dummy|77=Ice of Papas|78=Grease|79=DNA Capsule (Red)|80=DNA Capsule (Yellow)|81=DNA Capsule (Pink)|82=DNA Capsule (Gray)|83=DNA Capsule (White)|84=DNA Capsule (Green)|85=DNA Capsule (Black)|86=God's Slate|87=Hero Badge|88=Heel Badge|89=Quack Doll (pieces)|90=Dragon Tusk|91=Old Sheath|92=Double-Edged|93=Magic Pot|94=Mask|95=Big Footstep|96=Big Boots|97=Fire Feather|98=Taurus' Horn|99=Dino's Tail|100=Zilla Beard|101=Fun Can|102=Strong Glue|103=Quack Doll (built)|104=Mystic Seed|105=Parepare Tea|106=Match|107=Toothpick|108=Playmate|109=Whetstone|110=Polish|111=Silk Cloth|112=Disc Dish|113=Gramophone|114=Shiny Stone|115=Meteorite|116=Steamed Bun|117=Razor Blade|118=Ice Candy|119=Fish Bone|120=Sun Lamp|121=Silk Hat|122=Half Cake|123=Shaved Ice|124=Sweet Potato|125=Medal|126=Gold Medal|127=Silver Medal|128=Music Box|129=Medallion|130=Item 130|131=Item 131|132=Item 132|133=Item 133|134=Mirror|135=Colart Tea|136=Galoe Nut|137=Stick of Ice|138=Ocean Stone|139=Seaweed|140=Clay Doll #1|141=Clay Doll #2|142=Clay Doll #3|143=Mock Nut|144=Colt's Cake|145=Flower|146=Pixie's Disc|147=Dragon's Disc|148=Centaur's Disc|149=Color Pandora's Disc|150=Beaclon's Disc|151=Henger's Disc|152=Wracky's Disc|153=Golem's Disc|154=Durahan's Disc|155=Baku's Disc|156=Gali's Disc|157=Zilla's Disc|158=Bajarl's Disc|159=Phoenix's Disc|160=Ghost's Disc|161=Metalner's Disc|162=Jill's Disc|163=Joker's Disc|164=Undine's Disc|165=Mock's Disc|166=Ducken's Disc|167=Worm's Disc|168=Gali Mask|169=Crystal|170=Undine Slate|171=Reward #1|172=Reward #2|173=Stick (2)|174=Cup Jelly (2)|175=Spear|176=Wracky Doll|177=Quack Doll|178=Empty
+@type|0=Pixie|1=Dragon|2=Centaur|3=Color Pandora|4=Beaclon|5=Henger|6=Wracky|7=Golem|8=Zuum|9=Durahan|10=Arrow Head|11=Tiger|12=Hopper|13=Hare|14=Baku|15=Gali|16=Kato|17=Zilla|18=Bajarl|19=Mew|20=Phoenix|21=Ghost|22=Metalner|23=Suezo|24=Jill|25=Mocchi|26=Joker|27=Gaboo|28=Jell|29=Undine|30=Niton|31=Mock|32=Ducken|33=Plant|34=Monol|35=Ape|36=Worm|37=Naga
+Money|1428|u32|0..99999999
+Breeder>Wins|1430|u16|-
+Breeder>Losses|1432|u16|-
+%Ranch|1a74|1|Monster=0
+?8|u16|999
+Type|0|u8|@type-
+Life|8|u16|1..999
+Power|a|u16|0..999
+Intelligence|12|u16|0..999
+Skill|e|u16|0..999
+Speed|10|u16|0..999
+Defense|c|u16|0..999
+Fame|20|u8|0..100
+Wins|4e|u16|0..999
+Losses|50|u16|0..999
+%
+%Freezer|21c|1cc|Slot 1=0|Slot 2=1|Slot 3=2|Slot 4=3|Slot 5=4|Slot 6=5|Slot 7=6|Slot 8=7|Slot 9=8|Slot 10=9
+?8|u16|999
+Type|0|u8|@type-
+Life|8|u16|1..999
+Power|a|u16|0..999
+Intelligence|12|u16|0..999
+Skill|e|u16|0..999
+Speed|10|u16|0..999
+Defense|c|u16|0..999
+Fame|20|u8|0..100
+Wins|4e|u16|0..999
+Losses|50|u16|0..999
+%
+%Items|16a8|4|Slot 1=0|Slot 2=1|Slot 3=2|Slot 4=3|Slot 5=4|Slot 6=5|Slot 7=6|Slot 8=7|Slot 9=8|Slot 10=9|Slot 11=10|Slot 12=11|Slot 13=12|Slot 14=13|Slot 15=14|Slot 16=15|Slot 17=16|Slot 18=17|Slot 19=18|Slot 20=19
+Item|0|u8|@item
+%

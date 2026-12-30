@@ -1,0 +1,8 @@
+!kind|SSX 3 save
+!size|9b61
+!is|9b5f|0000
+!le|ad0|u32|99999999|f88|10
+!crc16arc|0|9b5d|9b5d|fbea
+%Riders|ad0|f88|Moby=0|Kaori=1|Allegra=2|Mac=3|Zoe=4|Griff=5|Elise=6|Nate=7|Psymon=8|Viggo=9
+Money|0|u32|0..99999999
+%

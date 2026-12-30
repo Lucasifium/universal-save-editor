@@ -5719,8 +5719,6 @@ Set how many you want. New items go into free slots of the inventory.
 The inventory only has {0} free slots.
 = 持ち物の空き枠は{0}個だけです。
 
-# src/game_ui/rain_world.rs
-
 Mark of communication
 = 会話の印
 
@@ -5792,8 +5790,6 @@ Not used
 
 Not met
 = 未遭遇
-
-# src/game_ui/cotw.rs
 
 Clear hunting pressure
 = 狩猟圧を消す
@@ -79064,8 +79060,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = クイックレース
 
-Game screen: the lives of each slot
-= ゲーム画面：各スロットの残機
+Game screen: the lives, crystals and gems of each slot
+= ゲーム画面：各スロットの残機、クリスタル、ジェム
 
 Game screen: the notebooks, old books, photos and maps found
 = ゲーム画面：見つけた手帳、古書、写真、地図
@@ -82765,6 +82761,231 @@ Race track {0}
 Storage chest
 = 収納箱
 
+Gold triangles
+= 金の三角
+
+Jade
+= ジェイド
+
+Scales
+= ウロコ
+
+Monster
+= モンスター
+
+Top records
+= トップ記録
+
+Mario unlocked
+= マリオ解放済み
+
+Luigi unlocked
+= ルイージ解放済み
+
+Wario unlocked
+= ワリオ解放済み
+
+Star 7
+= 星7
+
+Slot 1: courses
+= スロット 1: コース
+
+Slot 2: courses
+= スロット 2: コース
+
+Slot 3: courses
+= スロット 3: コース
+
+Slot 1: cannons
+= スロット 1: 大砲
+
+Slot 2: cannons
+= スロット 2: 大砲
+
+Slot 3: cannons
+= スロット 3: 大砲
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= コントローラパック（.mpk、またはDexDriveの.n64）か、エミュレーターの統合ファイル（.srm）にあるエディットレスラー。
+
+A PlayStation save, on a memory card or as a single file.
+= プレイステーションのセーブデータ（メモリーカードまたは単体ファイル）。
+
+Starchips
+= スターチップ
+
+Free Duel
+= フリーデュエル
+
+Game screen: lives, gold triangles and the state of every level
+= ゲーム画面：残機、金の三角、各ステージの状態
+
+Game screen: Jade, fruit, scales and the items you have found
+= ゲーム画面：ジェイド、果物、ウロコ、見つけたアイテム
+
+Game screen: Lufia, level, HP, SP, and the items you carry and store
+= ゲーム画面：ルフィア、レベル、HP、SP、所持品と保管品
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= ゲーム画面：各スロットのHP、ちから、防御、ダークジェム、赤い宝石
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= ゲーム画面：文、各キャラクターの経験値、HP、EP、能力値
+
+Game screen: HP and stats of every hero in each save slot
+= ゲーム画面：各スロットの全主人公のHPと能力値
+
+Game screen: gold, your monster's stats and wins, and every item
+= ゲーム画面：ゴールド、モンスターの能力値と勝利数、全アイテム
+
+Game screen: gold and your monster's stats and fame
+= ゲーム画面：ゴールド、モンスターの能力値と名声
+
+Game screen: Ryo, and the health and chakra of your ninja
+= ゲーム画面：両、忍者たちの体力とチャクラ
+
+Game screen: the unlocked endings and the top record of every stage
+= ゲーム画面：解放したエンディングと各ステージのトップ記録
+
+Game screen: HP and MP of every character
+= ゲーム画面：各キャラクターのHPとMP
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= ゲーム画面：3つのファイルごとのキャラクター、各コースのスターとコイン記録、開いた大砲
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= ゲーム画面：コントローラパックにあるエディットレスラーの名前とリングネーム（4つのコスチュームごと）
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= ゲーム画面：スターチップ、デッキ、チェストの全カード、フリーデュエルの勝敗
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= ルフィア
+
+Mon
+= 文
+
+Max PW
+= 最大PW
+
+Max CN
+= 最大CN
+
+Max IQ
+= 最大IQ
+
+Status points
+= ステータスポイント
+
+Stat 1
+= 能力値1
+
+Stat 2
+= 能力値2
+
+Stat 3
+= 能力値3
+
+Stat 4
+= 能力値4
+
+Stat 5
+= 能力値5
+
+Stat 6
+= 能力値6
+
+Red jewels
+= 赤い宝石
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= ゲーム画面：各スロットの銀貨と、全主人公のHP、MP、能力値
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk、.n64 または .srm（コントローラパック）
+
+Game screen: guilders and herbs, with the number of each item
+= ゲーム画面：ギルダーと薬草、各アイテムの数
+
+Game screen: heart containers and lives in each save slot
+= ゲーム画面：各スロットのハートの器と残機
+
+Guilders (tens)
+= ギルダー（10単位）
+
+Spheres
+= 宝珠
+
+Nuts
+= 木の実
+
+A Master System save from an emulator.
+= エミュレータのマスターシステム用セーブ。
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= ゲーム画面：お金、アイテム、牧場と冷凍庫にいるモンスターの能力値と名声
+
+Breeder
+= ブリーダー
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= ゲーム画面：各スロットの全レベルのジェムとオーブ、開放済みレベル、習得した動き
+
+Slot 1: gems
+= スロット 1: ジェム
+
+Slot 1: orbs
+= スロット 1: オーブ
+
+Slot 1: open levels
+= スロット 1: 開放済みレベル
+
+Slot 2: gems
+= スロット 2: ジェム
+
+Slot 2: orbs
+= スロット 2: オーブ
+
+Slot 2: open levels
+= スロット 2: 開放済みレベル
+
+Slot 3: gems
+= スロット 3: ジェム
+
+Slot 3: orbs
+= スロット 3: オーブ
+
+Slot 3: open levels
+= スロット 3: 開放済みレベル
+
+All orbs
+= 全オーブ
+
+Headbash
+= 頭突き
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= ゲーム画面：各スロットの全レベルのジェムとドラゴンの卵、開放済みレベル
+
+Slot 1: eggs
+= スロット 1: 卵
+
+Slot 2: eggs
+= スロット 2: 卵
+
+Slot 3: eggs
+= スロット 3: 卵
+
+All eggs
+= 全ての卵
+
 kind
 = 種類
 
@@ -82800,6 +83021,51 @@ Sled
 
 Mirror
 = 鏡
+
+Game screen: Aya's EXP, BP and parasite energy levels, and the ammo she carries
+= ゲーム画面：アヤのEXP、BP、パラサイトエナジーのレベル、所持している弾薬
+
+Game screen: gil, and the experience, HP, MP and stats of each party member
+= ゲーム画面：ギル、各メンバーの経験値、HP、MP、能力値
+
+Known as Final Fantasy II in North America.
+= 北米版のタイトルはFinal Fantasy IIです。
+
+Game screen: the experience of each character, with their level, HP and MP
+= ゲーム画面：各キャラクターの経験値とレベル、HP、MP
+
+Game screen: DP, and the stats and goods of each party member
+= ゲーム画面：DPと、各メンバーの能力値とグッズ
+
+Lucas
+= リュカ
+
+Duster
+= ダスター
+
+Kumatora
+= クマトラ
+
+Boney
+= ボニー
+
+Salsa
+= サルサ
+
+DP on hand
+= 所持DP
+
+DP in the bank
+= 預けているDP
+
+Slot 1: goods
+= スロット 1：グッズ
+
+Slot 2: goods
+= スロット 2：グッズ
+
+Game screen: coins and points
+= ゲーム画面：コインとポイント
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = このセーブデータにはエディターで計算し直せないゲームのチェックサムが入っているため、表示のみできます。
@@ -83136,6 +83402,159 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <レベル>_<日付>（拡張子なし。名前は隣の.metaファイルにあります）
+
+Pineapple
+= パイン
+
+Rising Sun
+= ライジングサン
+
+Flash
+= フラッシュ
+
+Scan
+= スキャン
+
+Soll
+= ソル
+
+Soll in the bank
+= 銀行のソル
+
+Game screen: life, grenades and items
+= ゲーム画面：ライフ、グレネード、アイテム
+
+Game screen: Soll, stats and experience
+= ゲーム画面：ソル、能力値、経験値
+
+Game screen: stats, status points and skill points
+= ゲーム画面：能力値、ステータスポイント、スキルポイント
+
+Money in the bank
+= 銀行のお金
+
+Solar station
+= 太陽ステーション
+
+Neku
+= ネク
+
+G
+= G
+
+Game screen: money in the bank, solar station and experience
+= ゲーム画面：銀行のお金、太陽ステーション、経験値
+
+Game screen: yen, drop rate and each character's bonuses
+= ゲーム画面：円、ドロップ率、各キャラクターのボーナス
+
+Game screen: gold in both save slots
+= ゲーム画面：両方のセーブスロットの所持金
+
+Duelist level
+= デュエリストレベル
+
+Deck capacity
+= デッキキャパシティ
+
+Game screen: duel points
+= ゲーム画面：デュエルポイント
+
+Game screen: gil and every character's level, experience, HP and MP
+= ゲーム画面：ギル、全キャラクターのレベル、経験値、HP、MP
+
+Game screen: gil, the party's level, experience, HP and MP, and the items in the bag
+= ゲーム画面：ギル、パーティーのレベル、経験値、HP、MP、所持アイテム
+
+Battle save
+= 戦闘中のセーブ
+
+Slot 1: units
+= スロット 1: ユニット
+
+Slot 2: units
+= スロット 2: ユニット
+
+Slot 3: units
+= スロット 3: ユニット
+
+Game screen: money and units
+= ゲーム画面：お金とユニット
+
+Leaves
+= 葉っぱ
+
+Petals
+= 花びら
+
+Dolls
+= 人形
+
+Devil Horns
+= 悪魔の角
+
+Game screen: money, HP, MP, attack, defense and items
+= ゲーム画面：お金、HP、MP、攻撃力、防御力、アイテム
+
+Game screen: money, HP, SP, attack, defense and items
+= ゲーム画面：お金、HP、SP、攻撃力、防御力、アイテム
+
+Guardian beast experience
+= 護衛獣の経験値
+
+Game screen: money, HP and fishing points
+= ゲーム画面：お金、HP、釣りポイント
+
+Game screen: money, and the HP and experience of every character
+= ゲーム画面：所持金、各キャラクターのHPと経験値
+
+Game screen: souls, and Samanosuke's items and arrows in each slot
+= ゲーム画面：各スロットの魂、左馬介のアイテムと矢
+
+Soul points
+= 魂ポイント
+
+Game screen: the level, strength and soul points of every character, weapons and items
+= ゲーム画面：各キャラクターのレベル・強さ・魂ポイント、武器、アイテム
+
+All characters
+= 全キャラクター
+
+All boards
+= 全ボード
+
+All outfits
+= 全コスチューム
+
+All tricks
+= 全トリック
+
+Game screen: the money of every rider
+= ゲーム画面：各ライダーの所持金
+
+Game screen: characters, and the boards and outfits of every rider
+= ゲーム画面：キャラクター、各ライダーのボードとコスチューム
+
+Game screen: characters, and the tricks, boards and outfits of every rider
+= ゲーム画面：キャラクター、各ライダーのトリック・ボード・コスチューム
+
+Gems collected
+= 集めた宝石
+
+Game screen: lives, and the gems and dragonflies of every level
+= ゲーム画面：残り数、各ステージの宝石とトンボ
+
+Danger Room credits
+= デンジャールームのクレジット
+
+Game screen: the stats and points of every hero, Danger Room credits
+= ゲーム画面：各ヒーローの能力値とポイント、デンジャールームのクレジット
+
+Game screen: the experience of both characters, with their names and levels
+= ゲーム画面：2人のキャラクターの経験値（名前とレベルも表示）
+
+Game screen: coins, and the HP, BP and stats of both brothers in each save slot
+= ゲーム画面：コイン、各セーブスロットの兄弟2人のHP・BP・ステータス
 
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 とその隣のフォルダーにある data.save(セーブスロットごとに1フォルダー)。最後のチェックポイントでの本能、ガジェットが消費する物資、難易度。隣の index.save はそのままです。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。

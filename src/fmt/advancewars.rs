@@ -6,12 +6,16 @@
 //!
 //! Offsets follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
 //! THIRD_PARTY_NOTICES.md).
+//!
+//! Advance Wars 2 keeps its saves the same way: the sectors start with "2ars", and those of a save
+//! have the type 0x05CC. Its coins are a u32 at 0x442 and its points a u32 at 0x446.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::retro::flag;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Advance Wars save";
+pub const KIND2: &str = "Advance Wars 2 save";
 const SECTOR: usize = 0x1000;
 /// The maps (group, byte, bit and name) and the campaign's missions (number, whose ranks they
 /// have and where, name).
@@ -26,21 +30,38 @@ fn check(d: &[u8], at: usize) -> u16 {
     (((!s) << 8) | (s & 0xff)) as u16
 }
 
-fn valid(d: &[u8], at: usize) -> bool {
-    d[at + 0x50..at + 0x52] == [0x18, 0x05] && u16::from_le_bytes([d[at + 6], d[at + 7]]) == check(d, at)
+fn valid(d: &[u8], at: usize, second: bool) -> bool {
+    let known = if second { d[at..].starts_with(b"2ars") && d[at + 0x50..at + 0x52] == [0xCC, 0x05] } else { d[at + 0x50..at + 0x52] == [0x18, 0x05] };
+    known && u16::from_le_bytes([d[at + 6], d[at + 7]]) == check(d, at)
 }
 
 /// The sector with the newest save, if any.
-fn newest(d: &[u8]) -> Option<usize> {
-    (0..0x10000usize.min(d.len())).step_by(SECTOR).filter(|&at| valid(d, at)).max_by_key(|&at| u32::from_le_bytes([d[at + 8], d[at + 9], d[at + 10], d[at + 11]]))
+fn newest(d: &[u8], second: bool) -> Option<usize> {
+    (0..0x10000usize.min(d.len())).step_by(SECTOR).filter(|&at| valid(d, at, second)).max_by_key(|&at| u32::from_le_bytes([d[at + 8], d[at + 9], d[at + 10], d[at + 11]]))
+}
+
+fn has_save(d: &[u8], second: bool) -> bool {
+    (d.len() == 0x10000 || d.len() == 0x20000) && newest(d, second).is_some()
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    (d.len() == 0x10000 || d.len() == 0x20000) && newest(d).is_some()
+    has_save(d, false)
+}
+
+pub fn looks2(d: &[u8]) -> bool {
+    has_save(d, true)
+}
+
+pub fn parse2(d: &[u8]) -> Result<TreeDoc, String> {
+    let at = newest(d, true).filter(|_| looks2(d)).ok_or("not an Advance Wars 2 save")?;
+    let mut b = Builder::new(d);
+    b.ranged(&["Save", "Coins"], at + 0x442, Kind::U32, 0, 50_000);
+    b.ranged(&["Save", "Points"], at + 0x446, Kind::U32, 0, 9999);
+    Ok(b.finish(KIND2, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = newest(d).filter(|_| looks(d)).ok_or("not an Advance Wars save")?;
+    let at = newest(d, false).filter(|_| looks(d)).ok_or("not an Advance Wars save")?;
     let mut b = Builder::new(d);
     // Japanese saves keep the name in Shift-JIS: it is shown only when it is plain ASCII.
     let raw: Vec<u8> = d[at + 0x372..at + 0x37a].iter().copied().take_while(|&c| c != 0).collect();
@@ -138,8 +159,30 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(u16::from_le_bytes([out[0xf382], out[0xf383]]), 999);
         assert_eq!(out[0xf560] & 1, 1);
-        assert!(valid(&out, 0xf000));
+        assert!(valid(&out, 0xf000, false));
         assert_eq!(&out[..0xf000], &d[..0xf000]);
+    }
+
+    #[test]
+    fn the_second_game_has_its_own_places() {
+        let mut d = sample();
+        for at in [0xe000, 0xf000] {
+            d[at..at + 4].copy_from_slice(b"2ars");
+            d[at + 0x50] = 0xCC;
+            d[at + 0x442..at + 0x44a].copy_from_slice(&[0x2e, 0, 0, 0, 0x0f, 0x27, 0, 0]);
+            let c = check(&d, at);
+            d[at + 6..at + 8].copy_from_slice(&c.to_le_bytes());
+        }
+        assert!(!looks(&d) && looks2(&d));
+        let mut doc = parse2(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!((doc.view["Save"]["Coins"].as_u64(), doc.view["Save"]["Points"].as_u64()), (Some(46), Some(9999)));
+        doc.set("/Save/Coins", 50_000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(valid(&out, 0xf000, true));
+        assert_eq!(&out[..0xf000], &d[..0xf000]);
+        assert_eq!(parse2(&out).unwrap().view, doc.view);
+        crate::edit_fuzz::edits_hold("second", &d, 20);
     }
 
     #[test]
@@ -157,7 +200,7 @@ mod tests {
         doc.set("/Advance Campaign ranks/Rivals!/Andy", "A".into()).unwrap();
         assert!(doc.view.pointer("/Campaign ranks/It's War!/Max").is_none());
         let out = doc.to_bytes().unwrap();
-        assert!(valid(&out, 0xf000));
+        assert!(valid(&out, 0xf000, false));
         assert_eq!((out[0xf549], out[0xf422 + 4 * 20 + 2], out[0xf4aa + 4 * 33]), (0xFD, 5, 4));
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }

@@ -1,0 +1,10 @@
+!kind|SSX save
+!size|1274
+!is|1270|03003012
+!crc16arc|0|1274|126c|fbea
+!le|cc|u32|255|c4|8
+Unlocked>Characters|4|u32*ff|
+%Riders|cc|c4|Hiro=0|Kaori=1|Jurgen=2|Mac=3|Moby=4|Zoe=5|JP=6|Elise=7
+Boards|58|u32*7ff|
+Outfits|5c|u32*f|
+%

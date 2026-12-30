@@ -1,0 +1,19 @@
+!kind|Breath of Fire II (GBA) save
+!size|8000
+!size|10000
+!slots|6dc|3
+!text|2|CAPCOM
+!sum|u16|u8|2|514|0
+General>Money|50|u32|0..999999
+%Characters|1dc|38|1=0|2=1|3=2|4=3|5=4|6=5|7=6|8=7|9=8
+?a|u16|65535
+Level|7|u8|-
+Experience|30|u24|0..9999999
+HP|8|u16|0..999
+Max HP|a|u16|1..999
+AP|c|u16|0..999
+Max AP|e|u16|0..999
+Strength|11|u8|0..255
+Stamina|12|u8|0..255
+Agility|14|u16|0..999
+%

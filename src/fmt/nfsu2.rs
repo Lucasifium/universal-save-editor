@@ -8,6 +8,8 @@
 //! The GameCube game keeps the same container (`MC02`) with its numbers the other way around in a
 //! `.gci` file, behind the banner and icon. Its profile is laid out more loosely; the money stands
 //! before the same run of numbers as in the PC file.
+//!
+//! The PlayStation 2 game writes the container of the PC game, 0x2B0 bytes shorter.
 
 use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -110,10 +112,36 @@ pub fn parse_gamecube(d: &[u8]) -> Result<TreeDoc, String> {
     })))
 }
 
+const PS2_LEN: usize = 0xD406;
+const PS2_MONEY: usize = 0xA1A0;
+const PS2_NAME: usize = 0xD3AA;
+
+pub fn looks_ps2(d: &[u8]) -> bool {
+    looks_like(d, PS2_LEN)
+}
+
+pub fn parse_ps2(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_ps2(d) {
+        return Err("This is not a Need for Speed: Underground 2 save.".into());
+    }
+    let mut b = Builder::new(d);
+    // The name of the profile is also part of the save's name on the card, so it stays.
+    let name: String = d[PS2_NAME..].iter().take(NAME_LEN).take_while(|c| **c != 0).map(|c| *c as char).collect();
+    b.info(&["Profile", "Driver name"], name);
+    b.ranged(&["Profile", "Money"], PS2_MONEY, Kind::U32, 0, i64::from(i32::MAX));
+    Ok(b.finish(KIND, Checksum::Custom(|d| {
+        fix_checksums(d);
+    })))
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN
+    looks_like(d, LEN)
+}
+
+fn looks_like(d: &[u8], len: usize) -> bool {
+    d.len() == len
         && d.starts_with(b"20CM")
-        && le32_or_0(d, 4) as usize == LEN
+        && le32_or_0(d, 4) as usize == len
         && {
             let mut fixed = d.to_vec();
             fix_checksums(&mut fixed).is_some() && fixed[0x10..0x1C] == d[0x10..0x1C]
@@ -266,6 +294,23 @@ mod tests {
         doc.set("/Profile/Money", 250_000.into()).unwrap();
         d[GC_AT + GC_MONEY..][..4].copy_from_slice(&250_000u32.to_be_bytes());
         seal(&mut d);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn a_playstation_2_profile_keeps_its_checksums() {
+        let mut d = sample();
+        d.truncate(PS2_LEN);
+        d[4..8].copy_from_slice(&(PS2_LEN as u32).to_le_bytes());
+        d[12..16].copy_from_slice(&((PS2_LEN - HEADER - 8) as u32).to_le_bytes());
+        d[PS2_NAME..PS2_NAME + 5].copy_from_slice(b"ALEX\0");
+        fix_checksums(&mut d).unwrap();
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap() == d), (KIND, true));
+        assert_eq!(doc.view["Profile"]["Driver name"], "ALEX");
+        doc.set("/Profile/Money", 250_000.into()).unwrap();
+        d[PS2_MONEY..][..4].copy_from_slice(&250_000u32.to_le_bytes());
+        fix_checksums(&mut d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
     }
 }

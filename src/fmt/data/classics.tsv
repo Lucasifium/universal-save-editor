@@ -9631,6 +9631,73 @@ spyro	Dragon eggs	Alpine Ridge	301	0	u8	0	1
 spyro	Dragon eggs	High Caves	302	0	u8	0	2	
 spyro	Dragon eggs	Wizard Peak	303	0	u8	0	2	
 crash2	Status	Lives	21	0	u8	0	99	
+crash2	Crystals	Crystal 1	45	0	b2	0	1	
+crash2	Crystals	Crystal 2	45	0	b4	0	1	
+crash2	Crystals	Crystal 3	45	0	b5	0	1	
+crash2	Crystals	Crystal 4	45	0	b6	0	1	
+crash2	Crystals	Crystal 5	45	0	b7	0	1	
+crash2	Crystals	Crystal 6	46	0	b0	0	1	
+crash2	Crystals	Crystal 7	46	0	b1	0	1	
+crash2	Crystals	Crystal 8	46	0	b2	0	1	
+crash2	Crystals	Crystal 9	46	0	b3	0	1	
+crash2	Crystals	Crystal 10	46	0	b5	0	1	
+crash2	Crystals	Crystal 11	46	0	b6	0	1	
+crash2	Crystals	Crystal 12	46	0	b7	0	1	
+crash2	Crystals	Crystal 13	47	0	b0	0	1	
+crash2	Crystals	Crystal 14	47	0	b1	0	1	
+crash2	Crystals	Crystal 15	47	0	b2	0	1	
+crash2	Crystals	Crystal 16	47	0	b3	0	1	
+crash2	Crystals	Crystal 17	47	0	b5	0	1	
+crash2	Crystals	Crystal 18	47	0	b6	0	1	
+crash2	Crystals	Crystal 19	47	0	b7	0	1	
+crash2	Crystals	Crystal 20	48	0	b0	0	1	
+crash2	Crystals	Crystal 21	48	0	b1	0	1	
+crash2	Crystals	Crystal 22	48	0	b2	0	1	
+crash2	Crystals	Crystal 23	48	0	b3	0	1	
+crash2	Crystals	Crystal 24	48	0	b4	0	1	
+crash2	Crystals	Crystal 25	48	0	b6	0	1	
+crash2	Gems	Gem 1	4C	0	b1	0	1	
+crash2	Gems	Gem 2	4C	0	b2	0	1	
+crash2	Gems	Gem 3	4C	0	b3	0	1	
+crash2	Gems	Gem 4	4C	0	b4	0	1	
+crash2	Gems	Gem 5	4C	0	b5	0	1	
+crash2	Gems	Gem 6	4C	0	b6	0	1	
+crash2	Gems	Gem 7	4C	0	b7	0	1	
+crash2	Gems	Gem 8	4D	0	b0	0	1	
+crash2	Gems	Gem 9	4D	0	b1	0	1	
+crash2	Gems	Gem 10	4D	0	b2	0	1	
+crash2	Gems	Gem 11	4D	0	b4	0	1	
+crash2	Gems	Gem 12	4D	0	b5	0	1	
+crash2	Gems	Gem 13	4D	0	b6	0	1	
+crash2	Gems	Gem 14	4D	0	b7	0	1	
+crash2	Gems	Gem 15	4E	0	b0	0	1	
+crash2	Gems	Gem 16	4E	0	b1	0	1	
+crash2	Gems	Gem 17	4E	0	b2	0	1	
+crash2	Gems	Gem 18	4E	0	b3	0	1	
+crash2	Gems	Gem 19	4E	0	b5	0	1	
+crash2	Gems	Gem 20	4E	0	b6	0	1	
+crash2	Gems	Gem 21	4E	0	b7	0	1	
+crash2	Gems	Gem 22	4F	0	b0	0	1	
+crash2	Gems	Gem 23	4F	0	b1	0	1	
+crash2	Gems	Gem 24	4F	0	b2	0	1	
+crash2	Gems	Gem 25	4F	0	b3	0	1	
+crash2	Gems	Gem 26	4F	0	b5	0	1	
+crash2	Gems	Gem 27	4F	0	b6	0	1	
+crash2	Gems	Gem 28	4F	0	b7	0	1	
+crash2	Gems	Gem 29	50	0	b0	0	1	
+crash2	Gems	Gem 30	50	0	b1	0	1	
+crash2	Gems	Gem 31	50	0	b2	0	1	
+crash2	Gems	Gem 32	50	0	b3	0	1	
+crash2	Gems	Gem 33	50	0	b4	0	1	
+crash2	Gems	Gem 34	50	0	b5	0	1	
+crash2	Gems	Gem 35	50	0	b6	0	1	
+crash2	Gems	Gem 36	50	0	b7	0	1	
+crash2	Gems	Gem 37	53	0	b1	0	1	
+crash2	Gems	Gem 38	53	0	b2	0	1	
+crash2	Gems	Gem 39	53	0	b3	0	1	
+crash2	Gems	Gem 40	53	0	b4	0	1	
+crash2	Gems	Gem 41	53	0	b5	0	1	
+crash2	Gems	Gem 42	53	0	b6	0	1	
 crash3	Status	Lives	8	0	u8	0	99	
 crash3	Super Powers	Super Charged Body Slam	38	0	b0	0	1	
 crash3	Super Powers	Double Jump	38	0	b1	0	1	

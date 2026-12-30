@@ -1,0 +1,33 @@
+name = "Yu-Gi-Oh! Forbidden Memories (PlayStation)"
+tab = "Cards"
+accent = [150, 110, 40]
+kind = "Forbidden Memories save"
+markers = ["/Starchips", "/Deck"]
+subtitle = "A PlayStation save, on a memory card or as a single file."
+
+tiles = [
+    ["Starchips", "/Starchips"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Starchips", "/Starchips"],
+]
+
+[[lists]]
+title = "Chest"
+path = "/Chest"
+shape = "map"
+
+[[tables]]
+title = "Deck"
+path = "/Deck"
+name = []
+cols = [["Card", "/Card"]]
+
+[[tables]]
+title = "Free Duel"
+path = "/Free Duel"
+name = []
+cols = [["Wins", "/Wins"], ["Losses", "/Losses"]]

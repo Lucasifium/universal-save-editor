@@ -1,0 +1,12 @@
+!kind|SSX Tricky save
+!size|a040
+!big
+!text|0|GST
+!crc16arc|5884|822c|8226|fbea
+!le|5980|u32|255|1f8|12
+Unlocked>Characters|5888|u32*fff|
+%Riders|5980|1f8|Eddie=0|Kaori=1|Luther=2|Mac=3|Moby=4|Zoe=5|JP=6|Elise=7|Psymon=8|Seeiah=9|Brodi=10|Marisol=11
+Tricks|18|u32*3fffffff|
+Boards|88|u32*fff|
+Outfits|8c|u32*7f|
+%

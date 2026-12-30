@@ -1,0 +1,12 @@
+!kind|FEDA save
+!size|2000
+!text|0|FedaIK35
+!ipraw|a|1000|8|494b
+%Characters|800|32|Brian=0|Ain=1|Roiss=2|Tobikage=3|Arby=4|Shelly=5|Lance=6|Chris=7|Jenny=8|Eris=9|Aria=10|Ryoukhan=11|Shane=12|Meraneus=13|Teita=14|Jeda=15|Dan=16|Shishi=17|Shim Ems=18|Richard=19|Bertz=20|Dora=21|Stinger=22|Elle=23|Connolly=24|Sonia=25|Gust=26|Gorg=27|Friday=28|Bolbo=29
+Level|24|u8|-
+Experience|21|u8|0..99
+HP|15|u8|-
+Max HP|16|u8|-
+MP|17|u8|-
+Max MP|18|u8|-
+%

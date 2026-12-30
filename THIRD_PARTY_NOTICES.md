@@ -357,6 +357,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [ltd-save-editor (Tomodachi Life: Living the Dream variable names, item names and limits)](https://github.com/alexislours/ltd-save-editor) | Alexis Lours | facts only (ids and names), credited |
 | [Aidyn (Aidyn Chronicles field positions, item names and limits)](https://github.com/blackgamma7/Aidyn) | blackgamma7 | facts only, credited |
 | [pikmin (layout and checksum of a Pikmin save)](https://github.com/projectPiki/pikmin) | projectPiki | CC0-1.0 |
+| [sm64ds-decomp (layout and check of a Super Mario 64 DS save)](https://github.com/tangosdev/sm64ds-decomp) | Tango | MIT |
 | [silent-hill-3-decomp (how a Silent Hill 3 save is scrambled and summed, and what its parts are)](https://github.com/HUNK2/silent-hill-3-decomp) | HUNK2 | MIT |
 | [PDSaveEditor (layout and checksums of Perfect Dark saves)](https://github.com/MaikelChan/PDSaveEditor) | MaikelChan | MIT |
 | [sh2SaveTools (how a Silent Hill 2 save is mixed and summed)](https://github.com/TheMachineAmbassador/sh2SaveTools) | TheMachineAmbassador | MIT |
@@ -749,6 +750,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Miitopia-Save-Editor-Switch-Version (Miitopia save layout and names): Copyright (c) 2021 Brionjv. Licensed under MIT.
 - Paper-Mario-SS-Save-Editor (Paper Mario: Sticker Star save layout and sticker names): Copyright (c) 2017 Brionjv. Licensed under MIT.
 - dq11_3ds (Dragon Quest XI 3DS field positions): Copyright (c) turtle-insect. Licensed under GPL-3.0.
+- sm64ds-decomp (layout and check of a Super Mario 64 DS save): Copyright (c) 2026 Tango. Licensed under MIT.
 - silent-hill-3-decomp (how a Silent Hill 3 save is scrambled and summed, and what its parts are): Copyright (c) 2026 HUNK2. Licensed under MIT.
 - PDSaveEditor (layout and checksums of Perfect Dark saves): Copyright (c) 2024 MaikelChan. Licensed under MIT.
 - sh2SaveTools (how a Silent Hill 2 save is mixed and summed): Copyright (c) 2022 The Machine Ambassador. Licensed under MIT.

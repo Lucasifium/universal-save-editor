@@ -1,0 +1,18 @@
+!kind|The World Ends with You save
+!size|40000
+!size|80000
+!text|a8c0|rAsikiKonosEkai
+!not|0|u32
+!ip|0|a8dc|a8dc
+Yen|c|u32|0..9999999
+Level|6|u16|-
+Drop rate|14|u16|1..999
+%Characters|10|18|Neku=0
+Attack bonus|0|u16|0..999
+Defense bonus|2|u16|0..999
+Bravery|6|u16|0..999
+%Characters|2c|18|Shiki=0|Joshua=1|Beat=2
+Attack bonus|0|u16|0..999
+Defense bonus|2|u16|0..999
+Bravery|6|u16|0..999
+%

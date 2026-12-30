@@ -1,0 +1,27 @@
+!kind|Spyro: Enter the Dragonfly save
+!size|5388
+!is|2d2|00010002000300040005000600070008
+!is|31c|01
+!le|34|u32|10|4|9
+!le|58|u32|900|4|9
+!not|30|u32
+General>Lives|2c|u32|0..99
+General>Gems|7c|u32|0..7000
+Dragonflies>Dragon Realms|34|u32|0..10
+Dragonflies>Dragonfly Dojo|38|u32|0..10
+Dragonflies>Crop Circle Country|3c|u32|0..10
+Dragonflies>Luau Island|40|u32|0..10
+Dragonflies>Cloud 9|44|u32|0..10
+Dragonflies>Monkey Monastery|48|u32|0..10
+Dragonflies>Honey Marsh|4c|u32|0..10
+Dragonflies>Thieves Den|50|u32|0..10
+Dragonflies>Jurassic Jungle|54|u32|0..10
+Gems>Dragon Realms|58|u32|0..800
+Gems>Dragonfly Dojo|5c|u32|0..700
+Gems>Crop Circle Country|60|u32|0..800
+Gems>Luau Island|64|u32|0..900
+Gems>Cloud 9|68|u32|0..800
+Gems>Monkey Monastery|6c|u32|0..900
+Gems>Honey Marsh|70|u32|0..800
+Gems>Thieves Den|74|u32|0..700
+Gems>Jurassic Jungle|78|u32|0..600

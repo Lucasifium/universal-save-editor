@@ -1,0 +1,25 @@
+name = "Boktai 2: Solar Boy Django (GBA, emulator saves)"
+tab = "Save"
+accent = [190, 80, 50]
+kind = "Boktai 2 save"
+markers = ["/Soll"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Soll", "/Soll"],
+    ["Soll in the bank", "/Soll in the bank"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Vitality", "/Vitality"],
+    ["Spirit", "/Spirit"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Stat points", "/Stat points"],
+    ["Experience", "/Experience"],
+]
+

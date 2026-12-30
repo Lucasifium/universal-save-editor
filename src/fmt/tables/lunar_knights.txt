@@ -1,0 +1,19 @@
+!kind|Lunar Knights save
+!size|40000
+!slots|1e00|4|800
+!is|c2c|280cffff
+!is|1214|0804ffff
+!is|1dac|900bffff
+!not|0|u32
+!xor|u16|u16|0|c28|c28
+!sum|u16|u16|0|c28|c2a
+!xor|u16|u16|e08|1210|1210
+!sum|u16|u16|e08|1210|1212
+!xor|u16|u16|1218|1da8|1da8
+!sum|u16|u16|1218|1da8|1daa
+!copy|8000|1db0
+Money in the bank|96c|u32|0..999999
+Solar station|b4c|u32|0..9999
+%Characters|0|4|Aaron=0|Lucian=1
+Experience|74|u32|0..999999
+%
