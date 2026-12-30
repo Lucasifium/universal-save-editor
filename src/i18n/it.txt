@@ -83138,7 +83138,6 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <livello>_<data> (senza estensione; il file .meta accanto ne contiene il nome)
 
-# src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 e nelle cartelle accanto, una per slot di salvataggio. Il tuo istinto, le scorte usate dai gadget e la difficoltà all'ultimo checkpoint. Il file index.save accanto resta com'è. Chiudi prima il gioco e disattiva Steam Cloud per questo gioco.
 
@@ -83153,6 +83152,27 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Difficoltà (0–2)
+
+More karts, first set
+= Altri kart, primo gruppo
+
+More karts, second set
+= Altri kart, secondo gruppo
+
+All 36 karts
+= Tutti i 36 kart
+
+Wizard staff
+= Bastone magico
+
+Sense of balance
+= Equilibrio
+
+Can be played
+= Giocabile
+
+Won, perfect
+= Vinto, perfetto
 
 Event
 = Evento

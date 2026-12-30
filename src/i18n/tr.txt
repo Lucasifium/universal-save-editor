@@ -83133,7 +83133,6 @@ A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in th
 <level>_<date> (no extension; the .meta file beside it holds its name)
 = <bölüm>_<tarih> (uzantısız; adı yanındaki .meta dosyasında yazar)
 
-# src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
 = Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 ve yanındaki klasörlerdeki data.save, her kayıt yuvası için bir klasör. Son kontrol noktasındaki içgüdün, aletlerinin harcadığı malzemeler ve zorluk. Yanındaki index.save olduğu gibi kalır. Önce oyunu kapat ve bu oyun için Steam Cloud'u kapat.
 
@@ -83148,6 +83147,27 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Zorluk (0–2)
+
+More karts, first set
+= Ek kartlar, ilk set
+
+More karts, second set
+= Ek kartlar, ikinci set
+
+All 36 karts
+= 36 kartın tamamı
+
+Wizard staff
+= Büyü asası
+
+Sense of balance
+= Denge
+
+Can be played
+= Oynanabilir
+
+Won, perfect
+= Kazanıldı, kusursuz
 
 Event
 = Olay
