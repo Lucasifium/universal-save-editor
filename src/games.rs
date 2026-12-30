@@ -789,7 +789,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Deltatraveler", "Game screen: name, gold, experience, play time and party members, and the items, weapons and armor by name", r"the folder the game writes SAVE0.sav to (a Deltatraveler folder under LocalLow is searched; otherwise open the file with the file browser)", "SAVE0.sav, SAVE1.sav, SAVE2.sav", [(LocalLow, "Deltatraveler")], ["SAVE*.sav"], 1),
     game!("Demon Slayer: The Hinokami Chronicles", "Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions", r"a save exported from the console", "DefaultData", [(AppData, r"shadPS4\user\savedata\1")], ["DefaultData*","ue4savegame.ps4.sav"], 4),
     game!("Demon Slayer: The Hinokami Chronicles 2", "Game screen: your Kimetsu Points", r"%LOCALAPPDATA%\APK2\Saved\SaveGames", "DefaultData", [(LocalAppData, r"APK2\Saved\SaveGames")], ["DefaultData"], 2),
-    game!("Demon's Souls (PS5, decrypted saves)", "Game screen: souls, class, the eight attributes, HP, MP and stamina", "A decrypted PS5 save", "USR-DATA", [], ["USR-DATA"], 1),
+    game!("Demon's Souls (PS5, decrypted saves)", "Game screen: souls, class, the eight attributes, HP, MP and stamina", "A decrypted PS5 save", "USR-DATA", [(UserProfile, "Downloads")], ["USR-DATA"], 1),
     game!("Demon's Tier+ (Switch)", "Game screen: dragon coins, keys, ropes and potions", SWITCH_FOLDER, "savedata.sav (title id 0100161011458000)", [(AppData, r"yuzu\nand\user\save\0000000000000000"), (AppData, r"Ryujinx\bis\user\save")], ["savedata.sav"], 4),
     game!("Depth Hunter 2: Deep Dive", "Game screen: coins, gold coins and experience", r"Documents\DepthHunterDeepDive", r"default, default_<N>", [(Documents, "DepthHunterDeepDive")], ["default", "default_?"], 1),
     game!("Descent", "Game screen: energy, shields, lives, weapons and missiles", "the game's own folder", "<pilot>.SG<number>", [(SteamGame("Descent"), "")], ["*.sg?"], 2),
@@ -3789,6 +3789,7 @@ pub const CONSOLES: &[(&str, &[&str])] = &[
     ("Dreamcast", &["Dreamcast"]),
     ("Master System", &["Master System"]),
     ("Sega Genesis", &["Genesis", "Mega Drive"]),
+    ("Sega CD", &["Sega CD"]),
     ("Sega Saturn", &["Saturn"]),
     ("Amiga", &["Amiga"]),
 ];

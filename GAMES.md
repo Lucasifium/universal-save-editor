@@ -27,7 +27,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (127)</summary>
+<summary><strong>A</strong> (128)</summary>
 
 | Game | Screen |
 |---|---|
@@ -59,6 +59,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Age of Mythology | *Players*: food, wood, gold and favor of every player, in Age of Mythology and The Titans, from `<save name>.sav`, `.svx`. Favor stops at the player's own limit. |
 | Age of Pirates 2: City of Abandoned Ships | *Captain*: money, level, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Age of Pirates: Caribbean Tales | *Captain*: money, level, skill points, all eleven skills, the ship and its cargo. |
+| Agent 64: Spies Never Die | *Campaign* (`main.save`): cyphers, the open chapters and challenge leagues, and what is done in every mission of both campaigns. |
 | Agents of Mayhem | *Agency*: cash, intel, dark matter shards and cores. *Tech*: common and rare tech |
 | AGON: The Lost Sword of Toledo | *Story*: the state of the story under the names the game itself uses |
 | AGON: The Mysterious Codex | *Story*: the state of the story under the names the game itself uses |
@@ -284,7 +285,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (145)</summary>
+<summary><strong>C</strong> (146)</summary>
 
 | Game | Screen |
 |---|---|
@@ -335,6 +336,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Celeste | *Save*: strawberries, deaths, jumps and the other totals, chapters unlocked, the assist options, and for every chapter the cassette and the A, B and C sides' completion, full clear and heart. Open `0.celeste`. |
 | CelSector | *Ammo*: ammo reserves. |
 | Chaos Domain | *Profile*: credits, the upgrade level of each weapon, and the stars and score of every mission. |
+| Chaos Legion | *Legions* (`CL_UD0<n>.DAT`): the stage, the two legions in use, and which legions you own. |
 | Charlie Murder | *Band*: cash, followers, skill and level points and stats of every fighter, and how many of each item is in the bag. |
 | Chasm: The Rift | *Player*: health, from `save_NN.chsav` of the remastered release. |
 | Chef: A Restaurant Tycoon Game | *Restaurant*: the budget, ingredient points, restaurant level, rating, seats and city map points. |
@@ -999,7 +1001,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (38)</summary>
+<summary><strong>K</strong> (39)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1040,12 +1042,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Knights of Braveland | *Camp*: fame, crystals, the weapon, armor, gadget and hat level of every hero, and the level of every starting bonus. |
 | Knights of the Temple: Infernal Crusade | *Paul*: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. |
 | Kona II: Brume | *Inventory*: health, flashlight charge, medkits, batteries, matches, ammunition, herbs and building materials. |
+| Konung 2: Blood of Titans | *Party* (`KONUNG2.SA<n>`): gold, and the experience, free points, health, attributes and skills of up to eight heroes. |
 | Krater | *Party*: money and the experience of every character. `dummy_backend` |
 
 </details>
 
 <details>
-<summary><strong>L</strong> (65)</summary>
+<summary><strong>L</strong> (66)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1076,6 +1079,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | LEGO Marvel Super Heroes 2 | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO Marvel's Avengers | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO Pirates of the Caribbean | *Studs*: the stud wallet. The save keeps five copies of it, and all are written. |
+| LEGO Racers | *Unlocks* (`LEGORac1`): racers, circuits and Time Race tracks. |
 | LEGO Star Wars II: The Original Trilogy | *Chapters*: studs, finished chapters, minikits, gold bricks, and red bricks, in `savegame.bin`. |
 | LEGO Star Wars III: The Clone Wars | *Studs*: the stud wallet. |
 | LEGO Star Wars: The Complete Saga | *Studs*: the stud counter. *Chapters*: open, story finished, True Jedi, minikits and red brick for all 36. Characters and vehicles, extras, bounty hunter missions and bonus levels can be ticked, and the gold brick total follows. |
@@ -1342,7 +1346,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>O</strong> (41)</summary>
+<summary><strong>O</strong> (42)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1372,6 +1376,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | OpenXcom (X-COM: UFO Defense) | *Base*: funds, months and days passed, difficulty, the scientists and engineers not assigned to a project, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended `.sav`. |
 | Operation Matriarchy | *Player*: health and the ammunition of each weapon. |
 | Operation Thunderstorm | *Player*: health. *Ammo*: every kind the save lists. |
+| Orcs Must Die! | *Progress* (`profiles.xml`): your level, Nightmare mode, and the skulls and best score of each level, in normal and Nightmare mode. |
 | Orcs Must Die! Deathtrap | *Profile*: skulls, gold skulls and rift points kept for the next mission. |
 | Ori and the Blind Forest | *Ori*: level, experience, ability points, life and energy cells, keystones, mapstones and deaths, and every skill and ability-tree upgrade to tick on or off, in Definitive Edition and original saves (`saveFile0.sav` and the others). The load menu's copy of life and energy follows. |
 | Ori and the Will of the Wisps | *Ori*: Spirit Light, Gorlek Ore, Keystones, health, energy, shard slots and the difficulty, plus every ability and spirit shard by name. |
@@ -1391,7 +1396,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (83)</summary>
+<summary><strong>P</strong> (84)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1476,6 +1481,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Psychonauts | *Raz*: mental health, lives, ammo, arrowheads, PSI Cards, PSI Challenge Cores and mental cobwebs, with his rank, vaults and baggage shown |
 | Psychonauts 2 | *Raz*: Psitanium up to 5,000, upgrade points, PSI Cards and Challenge Cores, Supply Chest Keys and Dream Fluffs, with Nuggets of Wisdom and Half-A-Minds shown. *Pins*: which ones you own. From `Psychonauts2Save_N.sav`. |
 | Pumpkin Jack | *Player*: crow skulls you have spent, unlocked weapons and levels, and deaths. |
+| Punch Club | *Boxer* (`save_<n>.dat`): money, skill points, fame, strength, agility, stamina, health, food, mood and energy. |
 | Punch Club 2: Fast Forward | *Fighter*: money, Good Person Points, the day, strength, agility and stamina, health, food, energy and mood, faction reputation, and the items in the backpack and fridge. |
 | Pyre | *Team*: Sol, and each exile's enlightenment and unspent mastery points. Levels, masteries, Glory, Quickness, Presence and Hope are shown. `ProfileN.sav` |
 
@@ -1500,7 +1506,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (105)</summary>
+<summary><strong>R</strong> (106)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1585,6 +1591,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | River City Ransom: Underground | *Characters*: money, and the experience of each character played |
 | River Tails: Stronger Together | *Progress*: the radishes you spend on outfits. |
 | Road 96 | *Road*: money, energy and karma (and their values before the current stop), from `context.sav`. |
+| Road Rash (1996) | *Career* (`.RRS` files): cash, level, rider and bike. |
 | Road Redemption | *Rider*: the permanent upgrade ranks, unlocks, bikes and armor, kills, wins and the XP carried over, from `N_N.save`. |
 | RoadCraft | *Company*: company name, money, company experience, recovery coins of every map and statistics. |
 | Robin Hood: The Legend of Sherwood | *Campaign*: money, clovers and score, and the health, combat and archery skill, arrows, purses, apples, nets, herbs and other supplies of every merry man |
@@ -1613,7 +1620,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (233)</summary>
+<summary><strong>S</strong> (234)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1723,6 +1730,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic 3 A.I.R. | A fan remaster of Sonic the Hedgehog 3 & Knuckles. *Saves*: lives, continues and emeralds. |
 | Sonic Adventure 2 | *Progress* (`SONIC2B__S01`): lives, rings, the three stories, upgrades, kart racing, and the rank, best score, time and rings of every mission. *Chao garden* (`SONIC2B__ALF`): races, and every Chao's type, garden, stats, looks, animal parts, medals and lessons. |
 | Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found. GameCube saves (`.gci`) open too. |
+| Sonic CD | *Games* (`sdata.bin`): the character, stage, lives, score, Time Stones and destroyed robot machines of each saved game, the options, and the Time Attack and Special Stage times. |
 | Sonic Forces | *Stages*: the rank and score of every stage, SOS missions cleared, and the voice and text languages. |
 | Sonic Frontiers | *Sonic*: rings, ring, speed, attack and defense levels, skill points, seeds, Purple Coins, Treasure Tokens, Gold Cards and skills, and the same for Amy, Knuckles and Tails in the Final Horizon story. Switch saves open too. |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, each Chaos Emerald, continues, next special stage), Debug Mode and the other Mania Mode options, and the 32 Blue Spheres medallions. |
@@ -2680,6 +2688,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
+<summary><strong>PlayStation 5</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Demon's Souls | *Character* (a decrypted `USR-DATA`): souls, class, the eight attributes, HP, MP and stamina. The soul level goes along with the attributes. |
+
+</details>
+
+<details>
 <summary><strong>PS Vita</strong> (16)</summary>
 
 | Game | Screen |
@@ -2872,7 +2889,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Wii</strong> (9)</summary>
+<summary><strong>Wii</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2885,6 +2902,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Paper Mario | *Party*: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps. |
 | Super Smash Bros. Brawl | The hidden fighters, stages, modes, assist trophies, stage parts and masterpieces, all 544 trophies and 699 stickers with how many are owned, songs, movies, every square of the challenge walls, coins, Golden Hammers and the match records. Opens autosv0.bin. |
 | The Legend of Zelda: Skyward Sword | *Link* (`wiiking2.sav`): rupees, health, and every treasure and bug with a Max crafting materials button, for each slot. |
+| Xenoblade Chronicles | *Party* (a decrypted `monado0<n>`): money, the party, and the level of every character. |
 
 </details>
 
@@ -2906,7 +2924,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (117)</summary>
+<summary><strong>Switch</strong> (119)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2937,6 +2955,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | FAST RMX | *Racing* (`save.bin`): how many vehicles are unlocked, the cups of the three leagues and online points. |
 | Fight of Gods | *Skins* (`DictStr`): the four skins of every fighter. |
 | Fire Emblem Engage | *Army* (`Auto` and `Manual` files): money, bond fragments, difficulty and mode, every character's class, level, experience, skill points, stats, inherited skills and equipment, the convoy, items, ingots with a Max crafting materials button, Emblem bonds, supports and bond rings. |
+| Fire Emblem Warriors | *Party* (`scenario<n>`): gold, the level and experience of every hero, and every material, with a Max crafting materials button. |
 | Fire Emblem: Three Houses | *Units* (`slot00` and up): gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with the uses left. Each stat stops at that character's own limit. |
 | Garden Story (Switch) | *Player*: amber and leaflets, from `switchini.txt`. |
 | Garfield Kart: Furious Racing | *Tracks* (`progession`): the puzzle pieces found on every track, with the coins shown. |
@@ -2980,6 +2999,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | One Piece: Pirate Warriors 4 (Switch) | *Pirates* (`SlotData0`): Beli and the quantity of every coin you own. |
 | One Step From Eden | *Heroes* (`SaveData`): unlock level, hell passes and the heroes and kits you can pick. |
 | Overcooked: Special Edition | *Kitchens* (`CampaignSave0`): whether each level is done and its stars, with the best score shown. |
+| Paper Mario: The Origami King | *Mario* (`data00.bin`): coins, HP, confetti, rescued Toads and how many of each item you carry. |
 | Part Time UFO | *Jobski* (`RootData.json`): coins, plane tickets and unlocked costumes. |
 | PictoQuest | *Puzzles* (`saveData`): which puzzles are solved, with gold, extra hearts and mistakes shown. |
 | Pikmin 3 | *Pikmin* (`single0.sav` and up): leaf, bud and flower Pikmin of all five colors, and the juice left. Wii U and Deluxe saves. |
@@ -3229,13 +3249,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (32)</summary>
+<summary><strong>3DS</strong> (34)</summary>
 
 | Game | Screen |
 |---|---|
 | Animal Crossing: New Leaf | *Town* (`garden.dat`, or `garden_plus.dat` after the Welcome amiibo update): each resident's Bells, medals, MEOW Coupons and every item in their pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers. From a decrypted 3DS save. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
 | Cave Story 3D | *Player*: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo. Equipment and items are listed. |
+| Chibi-Robo! Zip Lash | *Progress* (`C3_SAVEDATA_<n>`): money, House watts, completion, where the spaceship is, and which levels are open. |
 | Donkey Kong Country Returns 3D | *Items*: bananas, Banana Coins and red balloons. |
 | Dragon Quest VII | *Characters*: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters. |
 | Dragon Quest XI | *Party*: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points. |
@@ -3253,6 +3274,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Paper Mario: Sticker Star | *Album*: coins, HP, album pages, play time, and every sticker in the album. |
 | Picross 3D: Round 2 | *Puzzles* (`SAVEDATA`): the state, points, errors and time of every puzzle, and each slot's difficulty, background and music. |
 | Pokémon Shuffle | *Stages* (`savedata.bin`): coins, jewels, hearts, items and enhancements. |
+| Rhythm Heaven Megamix | *Items* (`savedataArc.txt`): coins, Flow Balls, and the three kinds of onions. |
 | Shin Megami Tensei IV | *Party*: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. |
 | Super Kirby Clash | *Resources*: apple gems and the red, blue, yellow and rare shards, from a decrypted 3DS `savedata.dat`. |
 | Sushi Striker: The Way of Sushido | *Items* (`backup_slot1.dat`): charms, canned food and renewal beans. |
@@ -3333,6 +3355,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shining Force | Gold, who has joined and who is in the squad, every character's level, HP, MP and stats, and the four items and four spells each one carries, for all three slots. |
 | Soleil | Also known as Crusader of Centy. For all four slots: health, Malins, the five abilities, the animals that joined, and the items. |
 | Sonic 3 & Knuckles | Character, zone, lives and continues of all eight slots, and for Sonic 3 on its own the character, zone, next special stage and Chaos Emeralds of all six. |
+
+</details>
+
+<details>
+<summary><strong>Sega CD</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Sonic CD (Sega CD) | *Progress* (`.brm`): the round, the rounds open in Time Attack, the next Special Stage, Time Stones and Good Futures. |
 
 </details>
 
