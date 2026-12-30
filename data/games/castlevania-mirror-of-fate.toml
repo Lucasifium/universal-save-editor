@@ -14,9 +14,9 @@ title = "Belmonts"
 rows = [
     ["Experience points", "/PLAYER_INVENTORY/ITEM_PX"],
     ["Health", "/PLAYER_INVENTORY/ITEM_CURRENT_LIFE"],
-    ["Maximum health", "/PLAYER_INVENTORY/ITEM_MAX_LIFE"],
+    ["Max health", "/PLAYER_INVENTORY/ITEM_MAX_LIFE"],
     ["Magic", "/PLAYER_INVENTORY/ITEM_CURRENT_MAGIC"],
-    ["Maximum magic", "/PLAYER_INVENTORY/ITEM_MAX_MAGIC"],
+    ["Max magic", "/PLAYER_INVENTORY/ITEM_MAX_MAGIC"],
     ["Secondary weapon ammo", "/PLAYER_INVENTORY/ITEM_SECONDARY_WEAPON_AMMUNITION"],
     ["Maximum secondary weapon ammo", "/PLAYER_INVENTORY/ITEM_MAX_SECONDARY_WEAPON_AMMUNITION"],
 ]

@@ -15,7 +15,7 @@ rows = [
     ["Level", "/Level"],
     ["Health", "/Health"],
     ["Mana", "/Mana"],
-    ["Armour", "/Armour"],
+    ["Armor", "/Armour"],
 ]
 
 [[sections]]

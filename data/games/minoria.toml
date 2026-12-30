@@ -6,7 +6,7 @@ subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\BOMBSERVICE\Mino
 tiles = [
     ["Money", "/current/player_money"],
     ["Level", "/current/player_level"],
-    ["Maximum health", "/current/player_maxhp"],
+    ["Max health", "/current/player_maxhp"],
 ]
 
 [[sections]]

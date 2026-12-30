@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = Manuscrits
 
-Maximum hull
+Max hull
 = Coque maximale
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= Magie maximale
-
 Current save
 = Sauvegarde actuelle
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = Marketing
-
-Maximum stamina
-= Endurance maximale
 
 Mini-Qwasas
 = Mini-Qwasas
@@ -20281,19 +20275,19 @@ Max
 = Max
 
 Max BP
-= BP max
+= BP max.
 
 Max CP
-= CP max
+= CP max.
 
 Max Candy
-= Bonbons max
+= Bonbons max.
 
 Max EP
-= EP max
+= EP max.
 
 Max GMP
-= GMP max
+= GMP max.
 
 Max HP includes bonuses; base HP is before them. Current HP is counted without the bonuses too: at full health it equals base HP, not max HP.
 = Les PV max incluent les bonus ; les PV de base sont ceux avant bonus. Les PV actuels sont eux aussi comptés sans les bonus : à pleine santé, ils sont égaux aux PV de base, pas aux PV max.
@@ -20302,25 +20296,25 @@ Max IVs (party)
 = IV max (équipe)
 
 Max Mushroom
-= Champignon max
+= Champignon max.
 
 Max Nut
-= Noix max
+= Noix max.
 
 Max PP
-= PP max
+= PP max.
 
 Max RP
-= RP max
+= RP max.
 
 Max SP
-= SP max
+= SP max.
 
 Max Syrup Jar
-= Pot de sirop max
+= Pot de sirop max.
 
 Max TP
-= TP max
+= TP max.
 
 Max all skills
 = Maximiser toutes les compétences
@@ -20329,7 +20323,7 @@ Max ammo (0 = unlimited)
 = Munitions max (0 = illimitées)
 
 Max energy
-= Énergie max
+= Énergie max.
 
 Max everyone's stats
 = Maximiser les stats de tous
@@ -20338,7 +20332,7 @@ Max focus +
 = Concentration max +
 
 Max gold
-= Or max
+= Or max.
 
 Max health (8 per heart)
 = Santé max (8 par cœur)
@@ -20353,16 +20347,16 @@ Max health and stamina come from the food eaten; the game works them out again o
 = La santé et l'endurance max viennent de la nourriture consommée ; le jeu les recalcule au chargement.
 
 Max health cap
-= Plafond de santé max
+= Plafond de santé max.
 
 Max health {0}
 = Santé max {0}
 
 Max heroism
-= Héroïsme max
+= Héroïsme max.
 
 Max hit points
-= Points de vie max
+= Points de vie max.
 
 Max hit points (base)
 = Points de vie max (base)
@@ -20371,7 +20365,7 @@ Max level ({0})
 = Niveau max ({0})
 
 Max level and stats
-= Niveau et stats max
+= Niveau et stats max.
 
 Max life (4 per cell)
 = Vie max (4 par cellule)
@@ -20383,28 +20377,25 @@ Max life goes up to 500 with Life Crystals and Life Fruit (more with buffs); max
 = La vie max monte jusqu'à 500 avec les Cristaux de vie et les Fruits de vie (plus avec des bonus) ; le mana max jusqu'à 200.
 
 Max money
-= Argent max
+= Argent max.
 
 Max morale
-= Moral max
+= Moral max.
 
 Max proficiency
-= Maîtrise max
+= Maîtrise max.
 
 Max sanity
-= Santé mentale max
+= Santé mentale max.
 
 Max stat bonus
-= Bonus de stat max
+= Bonus de stat max.
 
 Max this character
 = Maximiser ce personnage
 
 Max upgrade materials ({0})
 = Matériaux d'amélioration max ({0})
-
-Maximum health
-= Santé maximale
 
 Maximum loan
 = Prêt maximal
@@ -21203,9 +21194,6 @@ Platform
 
 Play time (frames, 60 a second)
 = Temps de jeu (images, 60 par seconde)
-
-Play time (s)
-= Temps de jeu (s)
 
 Play time (ticks)
 = Temps de jeu (ticks)
@@ -34969,9 +34957,6 @@ Healing charges
 Level points
 = Points de niveau
 
-Maximum energy
-= Énergie maximale
-
 Maximum healing charges
 = Charges de soin maximales
 
@@ -34986,9 +34971,6 @@ Synergy
 
 Thirty-Four
 = Trente-Quatre
-
-Time played (seconds)
-= Temps de jeu (secondes)
 
 Watcher
 = Veilleur
@@ -43385,7 +43367,7 @@ Blue hexagons
 Bombs and keys
 = Bombes et clés
 
-Defence (Effigy)
+Defense (Effigy)
 = Défense (Effigie)
 
 Firebombs
@@ -47050,18 +47032,6 @@ Flower points (max)
 Magic Defense
 = Défense magique
 
-Slot 1 party
-= Emplacement 1 : Équipe
-
-Slot 2 party
-= Emplacement 2 : Équipe
-
-Slot 3 party
-= Emplacement 3 : Équipe
-
-Slot 4 party
-= Emplacement 4 : Équipe
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = Une sauvegarde .srm / .sav d'un émulateur SNES. Pour chaque emplacement utilisé : les pièces, pièces grenouille, points de fleur et morceaux d'étoile, ainsi que le niveau, l'expérience, les PV et les stats de chaque membre de l'équipe.
 
@@ -47992,7 +47962,7 @@ Melee weapons
 Ranged weapons
 = Armes à distance
 
-Clothing and armour
+Clothing and armor
 = Vêtements et armures
 
 Horse gear
@@ -51329,7 +51299,7 @@ Wands
 = Baguettes
 
 Mana max
-= Mana max
+= Mana max.
 
 Mana charge speed
 = Vitesse de recharge du mana
@@ -51783,7 +51753,7 @@ Line {0}, column {1}: {2}
 = {0} (compte {1})
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = Teinte
 
 Enchantment level
@@ -64189,7 +64159,7 @@ WHP
 = WHP
 
 Max WHP
-= WHP max
+= WHP max.
 
 Bag size
 = Taille du sac
@@ -65939,7 +65909,7 @@ DP
 = DP
 
 Max DP
-= DP max
+= DP max.
 
 Phantom
 = Fantôme
@@ -66038,19 +66008,19 @@ LP
 = LP
 
 Max LP
-= LP max
+= LP max.
 
 WP
 = WP
 
 Max WP
-= WP max
+= WP max.
 
 JP
 = JP
 
 Max JP
-= JP max
+= JP max.
 
 A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag.
 = Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). L'argent, les HP, LP, WP, JP, attributs et équipement de chaque personnage et les objets du sac.
@@ -71637,7 +71607,7 @@ D scrolls
 Data points
 = Points de données
 
-Defence upgrades
+Defense upgrades
 = Améliorations de défense
 
 Drakkan
@@ -76110,9 +76080,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Points de progression et niveaux de chaque Rider. Fermez d'abord le jeu.
-
-Defence level
-= Niveau de défense
 
 Rider {0}
 = Rider {0}
@@ -85907,7 +85874,7 @@ Character trophies
 = Trophées des personnages
 
 Max soul
-= Âme max
+= Âme max.
 
 Money (cents)
 = Argent (cents)
@@ -86015,10 +85982,10 @@ Secret level
 = Niveau secret
 
 Max spirit
-= Esprit max
+= Esprit max.
 
 Highest TP
-= TP max
+= TP max.
 
 Thief level
 = Niveau de voleur
@@ -86027,10 +85994,10 @@ Great power score
 = Score de grande puissance
 
 Max manpower
-= Main-d'œuvre max
+= Main-d'œuvre max.
 
 Max sailors
-= Marins max
+= Marins max.
 
 League Points
 = Points de Ligue

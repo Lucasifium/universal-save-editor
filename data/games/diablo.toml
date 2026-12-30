@@ -30,7 +30,7 @@ rows = [
     ["Life", "/Attributes/Life"],
     ["Maximum life", "/Attributes/Maximum life"],
     ["Mana", "/Attributes/Mana"],
-    ["Maximum mana", "/Attributes/Maximum mana"],
+    ["Max mana", "/Attributes/Maximum mana"],
 ]
 
 [[lists]]

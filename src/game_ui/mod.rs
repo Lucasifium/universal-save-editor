@@ -62,6 +62,7 @@ mod larian;
 mod last_epoch;
 mod nwn;
 mod lego;
+mod long_rows;
 mod lego_tcs;
 mod xenoverse2;
 mod octopath;
@@ -132,6 +133,11 @@ pub fn begin_find(ctx: &egui::Context, needle: &str, target: usize) {
         d.insert_temp(egui::Id::new(FIND_TARGET), target);
         d.insert_temp(egui::Id::new(FIND_SEEN), 0usize);
     });
+}
+
+/// Whether the find box is in use: a long list then draws every row, so that all matches count.
+fn finding(ctx: &egui::Context) -> bool {
+    ctx.data(|d| d.get_temp::<String>(egui::Id::new(FIND_NEEDLE))).is_some_and(|n| !n.is_empty())
 }
 
 /// A label that matches the find box gets a highlight, and the current match is scrolled to.
@@ -243,6 +249,7 @@ use crate::tree::TreeDoc;
 use crate::widgets;
 use eframe::egui::{self, Color32, FontId, RichText, Sense, Ui};
 use serde_json::Value;
+use std::collections::HashSet;
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Game {
@@ -877,6 +884,7 @@ fn end_sections(ctx: &egui::Context) {
         d.remove_temp(egui::Id::new(SEC_NOW))
     })
     .unwrap_or_default();
+    let now = slots_together(now);
     let shown: Vec<Section> = ctx.data(|d| d.get_temp(egui::Id::new(SEC_SHOWN))).unwrap_or_default();
     if now != shown {
         ctx.request_repaint();
@@ -894,6 +902,21 @@ fn end_sections(ctx: &egui::Context) {
             }
         }
     });
+}
+
+/// The tabs with those of one save slot next to each other: "Slot 1", "Slot 2", "Slot 1: items",
+/// "Slot 2: items" becomes "Slot 1", "Slot 1: items", "Slot 2", "Slot 2: items".
+fn slots_together(tabs: Vec<Section>) -> Vec<Section> {
+    // What a title says before its colon, when that has a number. "Items (12)" has only a count.
+    let slot = |title: &str| {
+        let head = title.split([':', '\u{FF1A}']).next().unwrap_or(title).trim();
+        let head = head.split_once(" (").map_or(head, |(h, _)| h);
+        head.bytes().any(|b| b.is_ascii_digit()).then(|| head.to_string())
+    };
+    let mut first = std::collections::HashMap::new();
+    let mut placed: Vec<(usize, Section)> = tabs.into_iter().enumerate().map(|(i, s)| (slot(&s.title).map_or(i, |k| *first.entry(k).or_insert(i)), s)).collect();
+    placed.sort_by_key(|(at, _)| *at);
+    placed.into_iter().map(|(_, s)| s).collect()
 }
 
 /// The screen's pages (see [`pages`]) as drawn last frame: the id they are remembered under and
@@ -1300,17 +1323,21 @@ impl GameCtx<'_> {
     /// column of them lines up; `None` when none of them is a drop-down.
     pub fn choice_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> Option<f32> {
         let font = egui::TextStyle::Button.resolve(ui.style());
+        let picks = simple::picks::any();
         let widest = paths
             .into_iter()
-            .filter(|p| self.can_edit(p))
             .filter_map(|p| {
-                if let Some(n) = self.get(p).and_then(|v| simple::picks::at(p, v, self.root)) {
-                    return Some(n.shown);
+                if picks && self.can_edit(p) {
+                    if let Some(n) = self.get(p).and_then(|v| simple::picks::at(p, v, self.root)) {
+                        return Some(n.shown);
+                    }
                 }
                 let list = self.tree?.choices(p)?;
                 let text = self.text(p)?;
                 Some(widgets::choice_text(&text, widgets::choices_in_words(&list)).to_string())
             })
+            .collect::<HashSet<String>>()
+            .into_iter()
             .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
             .reduce(f32::max)?;
         let sp = ui.spacing();
@@ -1321,19 +1348,42 @@ impl GameCtx<'_> {
     /// longest value at `paths` that can be edited, within reason.
     pub fn box_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> f32 {
         let font = egui::TextStyle::Body.resolve(ui.style());
+        // A table can have thousands of rows with the same few numbers.
+        let mut measured = HashSet::new();
         let longest = paths
             .into_iter()
-            .filter(|p| self.can_edit(p))
             .filter_map(|p| match self.get(p)? {
-                Value::Number(n) => Some(widgets::number_shown(n)),
+                Value::Number(n) if measured.contains(n) => None,
+                _ if !self.can_edit(p) => None,
+                Value::Number(n) => {
+                    measured.insert(n);
+                    Some(widgets::number_shown(n))
+                }
                 Value::String(s) if gamemaker_number(s).is_some() => gamemaker_number(s).and_then(serde_json::Number::from_f64).map(|n| widgets::number_shown(&n)),
                 Value::String(s) if self.exponent(p, s).is_some() => self.exponent(p, s).map(|n| widgets::number_shown(&n)),
                 Value::String(s) => Some(s.chars().take(40).collect()),
                 _ => None,
             })
+            .collect::<HashSet<String>>()
+            .into_iter()
             .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
             .fold(0.0, f32::max);
         (longest + 20.0).ceil().min(200.0)
+    }
+
+    /// The width of the longest text at `paths` among the values that are only shown.
+    pub fn text_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> f32 {
+        let font = egui::TextStyle::Body.resolve(ui.style());
+        let texts: HashSet<String> = paths
+            .into_iter()
+            .filter(|p| !self.can_edit(p))
+            .filter_map(|p| match self.get(p)? {
+                Value::Number(n) => Some(widgets::number_shown(n)),
+                Value::Object(_) | Value::Array(_) => None,
+                v => Some(widgets::display(v)),
+            })
+            .collect();
+        texts.into_iter().map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x)).fold(0.0, f32::max).min(400.0)
     }
 
     /// The number `text` at `p` stands for, when the save wrote it with an exponent. Once edited
@@ -2685,6 +2735,17 @@ mod tests {
         assert!(!super::same_tab("Loot (2)", "Bank (2)"));
         assert!(!super::same_tab("Slot 1 (Main)", "Slot 1 (Alt)"));
         assert!(!super::same_tab("Skills", "Skills (old)"));
+    }
+
+    #[test]
+    fn tabs_of_one_slot_stay_together() {
+        let order = |titles: &[&str]| -> Vec<String> {
+            let tabs = titles.iter().map(|t| super::Section { title: t.to_string(), edited: false }).collect();
+            super::slots_together(tabs).into_iter().map(|s| s.title).collect()
+        };
+        assert_eq!(order(&["Slot 1", "Slot 2", "Slot 1: items (3)", "Slot 2: items (4)"]), ["Slot 1", "Slot 1: items (3)", "Slot 2", "Slot 2: items (4)"]);
+        assert_eq!(order(&["Emplacement 1", "Emplacement 2", "Emplacement 1\u{A0}: objets"]), ["Emplacement 1", "Emplacement 1\u{A0}: objets", "Emplacement 2"]);
+        assert_eq!(order(&["Hero", "Items (3)", "Slot 1", "Loot", "Skills (3)"]), ["Hero", "Items (3)", "Slot 1", "Loot", "Skills (3)"]);
     }
 
     #[test]

@@ -21,7 +21,7 @@ cols = [
     ["Rank", "/attributes/rank"],
     ["Experience", "/attributes/experience"],
     ["Health", "/AgentRecord+agentAttributes/health/Stat`1+baseValue"],
-    ["Maximum health", "/AgentRecord+agentAttributes/maxHealth/Stat`1+baseValue"],
+    ["Max health", "/AgentRecord+agentAttributes/maxHealth/Stat`1+baseValue"],
     ["Offense", "/attributes/offense/Stat`1+baseValue"],
     ["Defense", "/attributes/defense/Stat`1+baseValue"],
     ["Guile", "/attributes/guile/Stat`1+baseValue"],

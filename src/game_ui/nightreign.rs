@@ -1,6 +1,7 @@
 //! Elden Ring Nightreign: each character's relics, with their effects and curses, and the
 //! relics in each hero's vessels.
 
+use super::long_rows::every_row;
 use super::{inset_fill, panel, select, selection, tabs, GameCtx};
 use crate::fmt::nightreign::{COLOURS, EMPTY_SLOT, FX_KEYS, VESSEL_KEYS};
 use crate::i18n::{tr, tr_any, trf, tx};
@@ -72,6 +73,12 @@ pub fn relics(ui: &mut Ui, cx: &mut GameCtx) {
         egui::ScrollArea::vertical().show_list(ui, ("nr_relics", ci), 320.0, |ui| {
             ui.set_width(ui.available_width());
             for &n in &shown {
+                // There can be hundreds of relics: those out of view only take up their room.
+                let room = egui::vec2(ui.available_width(), row_h);
+                if !every_row() && !ui.is_rect_visible(egui::Rect::from_min_size(ui.cursor().min, room)) {
+                    ui.allocate_space(room);
+                    continue;
+                }
                 let r = &list[n];
                 let p = format!("{base}/{n}");
                 let colour = text(r, "Colour");

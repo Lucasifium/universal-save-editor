@@ -22,7 +22,7 @@ rows = [
 title = "Attributes"
 rows = [
     ["Attack", "/allUnit/**/q/1"],
-    ["Defence", "/allUnit/**/q/2"],
+    ["Defense", "/allUnit/**/q/2"],
     ["Luck", "/allUnit/**/q/4"],
     ["Comprehension", "/allUnit/**/q/k"],
     ["Charm", "/allUnit/**/q/i"],

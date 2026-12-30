@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = Рукописи
 
-Maximum hull
+Max hull
 = Максимум корпуса
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= Максимальная магия
-
 Current save
 = Текущее сохранение
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = Маркетинг
-
-Maximum stamina
-= Максимальная выносливость
 
 Mini-Qwasas
 = Мини-квасы
@@ -15512,7 +15506,7 @@ Life gauge
 = Шкала жизни
 
 Max health
-= Максимум здоровья
+= Макс. здоровье
 
 Skill points from levels
 = Очки навыков за уровни
@@ -20415,9 +20409,6 @@ Max this character
 Max upgrade materials ({0})
 = Макс. материалов для улучшения ({0})
 
-Maximum health
-= Максимальное здоровье
-
 Maximum loan
 = Максимальный заём
 
@@ -21215,9 +21206,6 @@ Platform
 
 Play time (frames, 60 a second)
 = Время игры (кадры, 60 в секунду)
-
-Play time (s)
-= Время игры (с)
 
 Play time (ticks)
 = Время игры (тики)
@@ -34963,9 +34951,6 @@ Healing charges
 Level points
 = Очки уровня
 
-Maximum energy
-= Максимум энергии
-
 Maximum healing charges
 = Максимум зарядов лечения
 
@@ -34980,9 +34965,6 @@ Synergy
 
 Thirty-Four
 = Thirty-Four
-
-Time played (seconds)
-= Время игры (секунды)
 
 Watcher
 = Watcher
@@ -43386,7 +43368,7 @@ Blue hexagons
 Bombs and keys
 = Бомбы и ключи
 
-Defence (Effigy)
+Defense (Effigy)
 = Защита (Идол)
 
 Firebombs
@@ -47051,18 +47033,6 @@ Flower points (max)
 Magic Defense
 = Магическая защита
 
-Slot 1 party
-= Слот 1: Отряд
-
-Slot 2 party
-= Слот 2: Отряд
-
-Slot 3 party
-= Слот 3: Отряд
-
-Slot 4 party
-= Слот 4: Отряд
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = Сохранение .srm / .sav эмулятора SNES. Для каждого занятого слота: монеты, лягушачьи монеты, очки цветов и Star Pieces, а также уровень, опыт, HP и характеристики каждого участника отряда.
 
@@ -47993,7 +47963,7 @@ Melee weapons
 Ranged weapons
 = Оружие дальнего боя
 
-Clothing and armour
+Clothing and armor
 = Одежда и доспехи
 
 Horse gear
@@ -51784,7 +51754,7 @@ Line {0}, column {1}: {2}
 = {0} (аккаунт {1})
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = Цвет краски
 
 Enchantment level
@@ -71636,7 +71606,7 @@ D scrolls
 Data points
 = Очки данных
 
-Defence upgrades
+Defense upgrades
 = Улучшения защиты
 
 Drakkan
@@ -76109,9 +76079,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Очки развития и уровни каждого райдера. Сначала закройте игру.
-
-Defence level
-= Уровень защиты
 
 Rider {0}
 = Райдер {0}

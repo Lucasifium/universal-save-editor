@@ -12,4 +12,4 @@ rows = [["Money", "/GameSlotSaveData/PlayerStorageData/Coins"], ["Data disks", "
 
 [[sections]]
 title = "Rayton"
-rows = [["Health", "/GameSlotSaveData/PlayerCharacterData/CurrentHealth"], ["Maximum health", "/GameSlotSaveData/PlayerCharacterData/MaxHealth"], ["Maximum stamina", "/GameSlotSaveData/PlayerCharacterData/MaxStamina"]]
+rows = [["Health", "/GameSlotSaveData/PlayerCharacterData/CurrentHealth"], ["Max health", "/GameSlotSaveData/PlayerCharacterData/MaxHealth"], ["Max stamina", "/GameSlotSaveData/PlayerCharacterData/MaxStamina"]]

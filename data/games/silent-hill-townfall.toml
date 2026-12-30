@@ -10,7 +10,7 @@ tiles = [["Health", "/SavedFloatMap/TFPC_Health"]]
 title = "Health"
 rows = [
     ["Health", "/SavedFloatMap/TFPC_Health"],
-    ["Maximum health", "/SavedFloatMap/TFPC_MaxHealth"],
+    ["Max health", "/SavedFloatMap/TFPC_MaxHealth"],
 ]
 
 [[sections]]

@@ -33,7 +33,7 @@ cols = [
     ["Dexterity", "/Dexterity"],
     ["Agility", "/Agility"],
     ["Vitality", "/Vitality"],
-    ["Defence", "/Defence"],
+    ["Defense", "/Defence"],
     ["Initiative", "/Initiative"],
     ["Skill points", "/Skill points"],
 ]

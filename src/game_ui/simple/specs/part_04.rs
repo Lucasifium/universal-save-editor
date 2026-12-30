@@ -240,7 +240,7 @@ pub(super) const STS2: Spec = Spec {
                 ("Losses", "/total_losses"),
                 ("Win streak", "/current_streak"),
                 ("Best win streak", "/best_win_streak"),
-                ("Play time (s)", "/playtime"),
+                ("Play time (seconds)", "/playtime"),
             ],
             names: &[("CHARACTER.IRONCLAD", "Ironclad"), ("CHARACTER.SILENT", "Silent"), ("CHARACTER.DEFECT", "Defect"), ("CHARACTER.NECROBINDER", "Necrobinder"), ("CHARACTER.REGENT", "Regent")],
         },

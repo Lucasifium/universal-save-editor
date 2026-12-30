@@ -89,7 +89,7 @@ path = "/GameSaveData/BaseManager/Generators/GeneratorSaveData"
 name = ["/DisplayName"]
 cols = [
     ["Health", "/Health"],
-    ["Maximum health", "/MaxHealth"],
+    ["Max health", "/MaxHealth"],
     ["Output", "/Output"],
     ["Highest output", "/MaxOutput"],
     ["Fuel a day", "/DailyFuelRequired"],

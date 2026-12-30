@@ -7,7 +7,7 @@ subtitle = 'SixInchesSave1.sav (one file per slot) from AppData\Local\SupralandS
 tiles = [
     ["Coins", "/PlayerCoins"],
     ["Health", "/PlayerHealth"],
-    ["Maximum health", "/PlayerMaxHealth"],
+    ["Max health", "/PlayerMaxHealth"],
 ]
 
 [[sections]]

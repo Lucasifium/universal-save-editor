@@ -63,6 +63,9 @@
 - Fixed: a Cossacks: European Wars save with every store emptied couldn't be opened again.
 - Fixed: Kurukuru Kururin showed every value twice. Mario Golf: Advance Tour, Mario Tennis: Power Tour and Dead to Rights say which character or slot a value belongs to.
 - Names the save writes as one word are spelled out, such as "Full House" for the hands of a Balatro profile and "First Aid Kit" in Zombotron. Very large numbers, such as those of Tap Tap Infinity, are shortened to fit.
+- Long tables and lists scroll and edit smoothly. A Pro Evolution Soccer 6, Madden NFL or NBA 2K roster with thousands of players could take seconds to answer a click, as could the equipment of an Elden Ring character who owns everything.
+- The tabs of one save slot are next to each other in about 75 console games. Some had the first tab of every slot, then the second.
+- The same value has the same name everywhere, such as "Max health", "Play time" and "Armor".
 
 ## 1.2.0
 

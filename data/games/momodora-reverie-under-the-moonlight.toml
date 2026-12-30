@@ -6,5 +6,5 @@ subtitle = 'slot1.sav (one file per slot) from AppData\Local\MomodoraRUtM. Munny
 tiles = [
     ["Munny", "/money"],
     ["Health", "/hp"],
-    ["Maximum health", "/maxhp"],
+    ["Max health", "/maxhp"],
 ]

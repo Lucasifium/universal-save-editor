@@ -17,5 +17,5 @@ rows = [
 [[tables]]
 title = "Characters"
 path = "/Characters"
-cols = [["Level", "/23"], ["Experience", "/25"], ["Maximum health", "/1"]]
+cols = [["Level", "/23"], ["Experience", "/25"], ["Max health", "/1"]]
 names = [["0", "Irving"], ["1", "Garrick"], ["2", "Maren"], ["3", "Alden"], ["4", "Cia"], ["5", "Elias"], ["6", "Lincoln"], ["7", "Bianca"], ["8", "Sloane"], ["9", "Sophia"], ["10", "Brooke"], ["11", "Benji"], ["12", "Caius"], ["13", "Sara"], ["14", "Samara"], ["15", "Corvan"], ["16", "Helena"], ["17", "Aurima"], ["18", "Vesta"], ["19", "Monroe"], ["20", "Ford"], ["21", "Iris"], ["22", "Maeve"], ["23", "Thae'Lanel"], ["24", "Wren"], ["25", "Faust"], ["26", "Fenton"], ["27", "Rose"], ["28", "Alexa"], ["29", "Liberty"]]

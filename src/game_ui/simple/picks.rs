@@ -44,6 +44,11 @@ pub fn with<R>(spec: &str, f: impl FnOnce() -> R) -> R {
     r
 }
 
+/// Whether the screen being drawn has any ids with names.
+pub fn any() -> bool {
+    !NOW.get().is_empty()
+}
+
 /// The names the value at `p` can be set to on the screen being drawn, with the value it has now.
 pub fn at(p: &str, v: &Value, root: &Value) -> Option<Named> {
     let picks = NOW.get().iter().find(|g| g.at.iter().any(|a| fits(a, p, root)))?;

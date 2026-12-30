@@ -169,7 +169,7 @@ const GTAVC_DE: Spec = Spec {
                 (tx("Money"), "/Player/Money"),
                 (tx("Health"), "/Player/Health"),
                 (tx("Armor"), "/Player/Armor"),
-                (tx("Maximum health"), "/Player/Maximum health"),
+                (tx("Max health"), "/Player/Maximum health"),
                 (tx("Maximum armor"), "/Player/Maximum armor"),
                 (tx("Hidden packages collected"), "/Player/Hidden packages collected"),
                 (tx("Infinite sprint"), "/Player/Infinite sprint"),
@@ -263,7 +263,7 @@ const GTASA_DE: Spec = Spec {
         Section {
             title: tx("Physique"),
             rows: &[
-                (tx("Maximum health"), "/Body/Maximum health"),
+                (tx("Max health"), "/Body/Maximum health"),
                 (tx("Respect"), "/Body/Respect"),
                 (tx("Total respect"), "/Body/Total respect"),
                 (tx("Fat"), "/Body/Fat"),

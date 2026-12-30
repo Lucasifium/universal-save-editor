@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = 手稿
 
-Maximum hull
+Max hull
 = 最大船體值
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= 最大魔力
-
 Current save
 = 目前存檔
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = 行銷
-
-Maximum stamina
-= 最大耐力
 
 Mini-Qwasas
 = 迷你 Qwasa
@@ -20403,9 +20397,6 @@ Max this character
 Max upgrade materials ({0})
 = 最大升級材料({0})
 
-Maximum health
-= 最大生命值
-
 Maximum loan
 = 最大貸款額
 
@@ -21203,9 +21194,6 @@ Platform
 
 Play time (frames, 60 a second)
 = 遊戲時間（幀，每秒 60 幀）
-
-Play time (s)
-= 遊戲時間（秒）
 
 Play time (ticks)
 = 遊戲時間（刻）
@@ -34963,9 +34951,6 @@ Healing charges
 Level points
 = 等級點數
 
-Maximum energy
-= 最大能量
-
 Maximum healing charges
 = 治療次數上限
 
@@ -34980,9 +34965,6 @@ Synergy
 
 Thirty-Four
 = 三十四
-
-Time played (seconds)
-= 遊戲時間(秒)
 
 Watcher
 = 守望者
@@ -43386,7 +43368,7 @@ Blue hexagons
 Bombs and keys
 = 炸彈和鑰匙
 
-Defence (Effigy)
+Defense (Effigy)
 = 防禦（雕像）
 
 Firebombs
@@ -47051,18 +47033,6 @@ Flower points (max)
 Magic Defense
 = 魔法防禦
 
-Slot 1 party
-= 存檔位 1：隊伍
-
-Slot 2 party
-= 存檔位 2：隊伍
-
-Slot 3 party
-= 存檔位 3：隊伍
-
-Slot 4 party
-= 槽位4：隊伍
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = SNES 模擬器的 .srm / .sav 存檔。每個已用存檔位：硬幣、青蛙硬幣、花朵點數、星之碎片，以及每位隊員的等級、經驗、HP 與屬性。
 
@@ -47993,7 +47963,7 @@ Melee weapons
 Ranged weapons
 = 遠程武器
 
-Clothing and armour
+Clothing and armor
 = 服裝和護甲
 
 Horse gear
@@ -51784,7 +51754,7 @@ Line {0}, column {1}: {2}
 = {0}（帳號 {1}）
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = 染色
 
 Enchantment level
@@ -71637,7 +71607,7 @@ D scrolls
 Data points
 = 資料點
 
-Defence upgrades
+Defense upgrades
 = 防禦強化
 
 Drakkan
@@ -76110,9 +76080,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS（標題 ID 0100BDC00A664000）。每位騎士的培育點數和等級。請先關閉遊戲。
-
-Defence level
-= 防禦等級
 
 Rider {0}
 = 騎士 {0}

@@ -29,7 +29,7 @@ const ONINAKI: Spec = Spec {
         },
         Section {
             title: "Record",
-            rows: &[("Time played (seconds)", "/playTime"), ("Enemies defeated for souls", "/spiritDropKillEnemyNum"), ("Enemies transmuted", "/transmutationData/enemyKillNum")],
+            rows: &[("Play time (seconds)", "/playTime"), ("Enemies defeated for souls", "/spiritDropKillEnemyNum"), ("Enemies transmuted", "/transmutationData/enemyKillNum")],
         },
     ],
     lists: &[],
@@ -79,7 +79,7 @@ const GESTALT: Spec = Spec {
             title: "Aletheia",
             rows: &[
                 ("Level", "/m_list/=game/data/statsAletheia/experience/currentLevel"), ("Experience", "/m_list/=game/data/statsAletheia/experience/currentExperience"), ("Level points", "/m_list/=game/data/statsAletheia/experience/levelPoints"),
-                ("Maximum health", "/m_list/=game/data/statsAletheia/health/maxHealth"), ("Maximum energy", "/m_list/=game/data/statsAletheia/health/maxEnergy"), ("Endurance", "/m_list/=game/data/statsAletheia/core/endurance"),
+                ("Max health", "/m_list/=game/data/statsAletheia/health/maxHealth"), ("Max energy", "/m_list/=game/data/statsAletheia/health/maxEnergy"), ("Endurance", "/m_list/=game/data/statsAletheia/core/endurance"),
                 ("Strength", "/m_list/=game/data/statsAletheia/core/strength_Power"), ("Dexterity", "/m_list/=game/data/statsAletheia/core/dexterity_Torque"), ("Luck", "/m_list/=game/data/statsAletheia/core/luck"),
                 ("Synergy", "/m_list/=game/data/statsAletheia/core/synergy"),
             ],
@@ -88,7 +88,7 @@ const GESTALT: Spec = Spec {
             title: "Thirty-Four",
             rows: &[
                 ("Level", "/m_list/=game/data/statsThirtyFour/experience/currentLevel"), ("Experience", "/m_list/=game/data/statsThirtyFour/experience/currentExperience"), ("Level points", "/m_list/=game/data/statsThirtyFour/experience/levelPoints"),
-                ("Maximum health", "/m_list/=game/data/statsThirtyFour/health/maxHealth"), ("Maximum energy", "/m_list/=game/data/statsThirtyFour/health/maxEnergy"), ("Endurance", "/m_list/=game/data/statsThirtyFour/core/endurance"),
+                ("Max health", "/m_list/=game/data/statsThirtyFour/health/maxHealth"), ("Max energy", "/m_list/=game/data/statsThirtyFour/health/maxEnergy"), ("Endurance", "/m_list/=game/data/statsThirtyFour/core/endurance"),
                 ("Strength", "/m_list/=game/data/statsThirtyFour/core/strength_Power"), ("Dexterity", "/m_list/=game/data/statsThirtyFour/core/dexterity_Torque"), ("Luck", "/m_list/=game/data/statsThirtyFour/core/luck"),
                 ("Synergy", "/m_list/=game/data/statsThirtyFour/core/synergy"),
             ],
@@ -96,7 +96,7 @@ const GESTALT: Spec = Spec {
         Section {
             title: "Record",
             rows: &[
-                ("Time played (seconds)", "/m_list/=game/data/totalPlaytime"),
+                ("Play time (seconds)", "/m_list/=game/data/totalPlaytime"),
                 ("Deaths", "/m_list/=game/data/persistentData/numDeaths"),
                 ("Enemies defeated", "/m_list/=game/data/persistentData/numKills"),
             ],

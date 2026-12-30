@@ -748,7 +748,7 @@ pub const GTA_LCS: Spec = Spec {
         Section {
             title: "Rewards",
             rows: &[
-                ("Maximum health", "/Rewards/Maximum health"), ("Maximum armor", "/Rewards/Maximum armor"), ("Infinite sprint", "/Rewards/Infinite sprint"),
+                ("Max health", "/Rewards/Maximum health"), ("Maximum armor", "/Rewards/Maximum armor"), ("Infinite sprint", "/Rewards/Infinite sprint"),
                 ("Fast reload", "/Rewards/Fast reload"), ("Fireproof", "/Rewards/Fireproof"), ("Get out of jail free", "/Rewards/Get out of jail free"),
                 ("Get out of hospital free", "/Rewards/Get out of hospital free"),
             ],
@@ -881,9 +881,9 @@ pub const GOD_OF_WAR_PS2: Spec = Spec {
         Section { title: tx("General"), rows: &[
             (tx("Red orbs"), "/General/Red orbs"),
             (tx("Health"), "/General/Health"),
-            (tx("Maximum health"), "/General/Maximum health"),
+            (tx("Max health"), "/General/Maximum health"),
             (tx("Magic"), "/General/Magic"),
-            (tx("Maximum magic"), "/General/Maximum magic"),
+            (tx("Max magic"), "/General/Maximum magic"),
             (tx("Rage"), "/General/Rage"),
             (tx("Gorgon Eyes"), "/General/Gorgon Eyes"),
             (tx("Phoenix Feathers"), "/General/Phoenix Feathers"),
@@ -905,9 +905,9 @@ pub const GOD_OF_WAR_2: Spec = Spec {
         Section { title: tx("General"), rows: &[
             (tx("Red orbs"), "/General/Red orbs"),
             (tx("Health"), "/General/Health"),
-            (tx("Maximum health"), "/General/Maximum health"),
+            (tx("Max health"), "/General/Maximum health"),
             (tx("Magic"), "/General/Magic"),
-            (tx("Maximum magic"), "/General/Maximum magic"),
+            (tx("Max magic"), "/General/Maximum magic"),
             (tx("Gorgon Eyes"), "/General/Gorgon Eyes"),
             (tx("Phoenix Feathers"), "/General/Phoenix Feathers"),
         ] },

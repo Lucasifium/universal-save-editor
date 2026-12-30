@@ -12,7 +12,7 @@ tiles = [
 [[sections]]
 title = "Skill levels"
 rows = [
-    ["Maximum health", "/Root/HealthPoints"],
+    ["Max health", "/Root/HealthPoints"],
     ["Melee damage", "/Root/MeleeDamage"],
     ["Critical chance", "/Root/CriticalChance"],
     ["Critical damage", "/Root/CriticalDamage"],

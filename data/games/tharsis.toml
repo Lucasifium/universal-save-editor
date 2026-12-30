@@ -14,7 +14,7 @@ title = "Ship"
 rows = [
     ["Supplies", "/progress/supplies"],
     ["Hull", "/progress/hull"],
-    ["Maximum hull", "/progress/maxHull"],
+    ["Max hull", "/progress/maxHull"],
     ["Research", "/progress/research"],
     ["Turn", "/progress/numTurns"],
 ]
@@ -23,4 +23,4 @@ rows = [
 title = "Crew"
 path = "/progress/*?version=2"
 name = ["/firstName"]
-cols = [["Health", "/health"], ["Maximum health", "/maxHealth"], ["Dice", "/ap"], ["Maximum dice", "/maxAp"], ["Stress", "/stress"]]
+cols = [["Health", "/health"], ["Max health", "/maxHealth"], ["Dice", "/ap"], ["Maximum dice", "/maxAp"], ["Stress", "/stress"]]

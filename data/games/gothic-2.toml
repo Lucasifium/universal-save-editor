@@ -18,9 +18,9 @@ rows = [
     ["Next level at", "/Hero/Next level at"],
     ["Learning points", "/Hero/Learning points"],
     ["Health", "/Hero/Health"],
-    ["Maximum health", "/Hero/Maximum health"],
+    ["Max health", "/Hero/Maximum health"],
     ["Mana", "/Hero/Mana"],
-    ["Maximum mana", "/Hero/Maximum mana"],
+    ["Max mana", "/Hero/Maximum mana"],
     ["Strength", "/Hero/Strength"],
     ["Dexterity", "/Hero/Dexterity"],
 ]

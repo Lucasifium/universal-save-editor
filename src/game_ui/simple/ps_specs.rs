@@ -594,7 +594,7 @@ pub const RAYMAN: Spec = Spec {
         Section { title: tx("General"), rows: &[
             (tx("Continues"), "/General/Continues"),
             (tx("Lives"), "/General/Lives"),
-            (tx("Maximum health"), "/General/Maximum health"),
+            (tx("Max health"), "/General/Maximum health"),
             (tx("Health"), "/General/Health"),
             ("Tings", "/General/Tings"),
         ] },
@@ -2607,7 +2607,7 @@ pub const METAL_GEAR_SOLID: Spec = Spec {
     sections: &[
         Section { title: tx("General"), rows: &[
             (tx("Health"), "/General/Health"),
-            (tx("Maximum health"), "/General/Maximum health"),
+            (tx("Max health"), "/General/Maximum health"),
         ] },
     ],
     lists: &[],

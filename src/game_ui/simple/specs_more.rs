@@ -120,8 +120,8 @@ const PROJECT_WARLOCK: Spec = Spec {
             title: tx("Warlock"),
             rows: &[
                 (tx("Level"), "/IntData/=CharLevel/Value"), (tx("Experience"), "/FloatData/=CurrentEXP/Value"), (tx("Experience needed"), "/IntData/=MaxEXP/Value"), (tx("Score"), "/IntData/=Score/Value"),
-                (tx("Lives"), "/IntData/=Lives/Value"), (tx("Health"), "/IntData/=Health/Value"), (tx("Maximum health"), "/IntData/=MaxHealth/Value"), (tx("Mana"), "/IntData/=Mana/Value"),
-                (tx("Maximum mana"), "/IntData/=MaxMana/Value"), (tx("Strength"), "/IntData/=Strength/Value"), (tx("Vitality"), "/IntData/=Vitality/Value"), (tx("Wisdom"), "/IntData/=Wisdom/Value"),
+                (tx("Lives"), "/IntData/=Lives/Value"), (tx("Health"), "/IntData/=Health/Value"), (tx("Max health"), "/IntData/=MaxHealth/Value"), (tx("Mana"), "/IntData/=Mana/Value"),
+                (tx("Max mana"), "/IntData/=MaxMana/Value"), (tx("Strength"), "/IntData/=Strength/Value"), (tx("Vitality"), "/IntData/=Vitality/Value"), (tx("Wisdom"), "/IntData/=Wisdom/Value"),
                 (tx("Capacity"), "/IntData/=Capacity/Value"), (tx("Stat points to spend"), "/IntData/=StatPoints/Value"), (tx("Perk points to spend"), "/IntData/=PerkPoint/Value"),
                 (tx("Upgrade points to spend"), "/IntData/=UnlockPoints/Value"), (tx("Upgrade points earned"), "/IntData/=UnlockPointsTotal/Value"), (tx("Difficulty"), "/IntData/=Difficulty/Value"),
             ],

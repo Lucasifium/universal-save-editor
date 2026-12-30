@@ -53,7 +53,7 @@ rows = [
 ]
 
 [[tables]]
-title = "Slot 1 party"
+title = "Slot 1: party"
 path = "/Slot 1/Party"
 cols = [
     ["Level", "/Level"],
@@ -68,7 +68,7 @@ cols = [
 ]
 
 [[tables]]
-title = "Slot 2 party"
+title = "Slot 2: party"
 path = "/Slot 2/Party"
 cols = [
     ["Level", "/Level"],
@@ -83,7 +83,7 @@ cols = [
 ]
 
 [[tables]]
-title = "Slot 3 party"
+title = "Slot 3: party"
 path = "/Slot 3/Party"
 cols = [
     ["Level", "/Level"],
@@ -98,7 +98,7 @@ cols = [
 ]
 
 [[tables]]
-title = "Slot 4 party"
+title = "Slot 4: party"
 path = "/Slot 4/Party"
 cols = [
     ["Level", "/Level"],

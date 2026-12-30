@@ -16,8 +16,8 @@ title = "Hero"
 rows = [
     ["Gold", "/Hero/Gold"],
     ["Learning points", "/Hero/Learning points"],
-    ["Maximum health", "/Hero/Maximum health"],
-    ["Maximum mana", "/Hero/Maximum mana"],
+    ["Max health", "/Hero/Maximum health"],
+    ["Max mana", "/Hero/Maximum mana"],
     ["Strength", "/Hero/Strength"],
     ["Dexterity", "/Hero/Dexterity"],
     ["Wisdom", "/Hero/Wisdom"],

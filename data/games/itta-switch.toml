@@ -10,6 +10,6 @@ title = "Health"
 rows = [
     ["Health", "/stats/hp"],
     ["Heart pieces", "/stats/true_hp"],
-    ["Maximum health", "/stats/max_true_hp"],
+    ["Max health", "/stats/max_true_hp"],
     ["Spirit", "/stats/spirit"],
 ]

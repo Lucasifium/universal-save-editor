@@ -18,9 +18,9 @@ rows = [
     ["Keystones", "/Ori/Keystones"],
     ["Shard slots", "/Ori/Shard slots"],
     ["Health", "/Ori/Health"],
-    ["Maximum health", "/Ori/Maximum health"],
+    ["Max health", "/Ori/Maximum health"],
     ["Energy", "/Ori/Energy"],
-    ["Maximum energy", "/Ori/Maximum energy"],
+    ["Max energy", "/Ori/Maximum energy"],
     ["Difficulty", "/Ori/Difficulty"],
 ]
 

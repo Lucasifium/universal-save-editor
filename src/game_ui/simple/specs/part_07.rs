@@ -1486,14 +1486,14 @@ pub(super) const RAFT: Spec = Spec {
     kind: Some(".NET BinaryFormatter (RGD_Game)"),
     markers: &["/World/DayCounter", "/TimePlayedSeconds"],
     subtitle: "A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.",
-    tiles: &[("Day", "/World/DayCounter"), ("Time played", "/TimePlayedSeconds"), ("Time of day", "/World/TimeOfDay")],
+    tiles: &[("Day", "/World/DayCounter"), ("Play time", "/TimePlayedSeconds"), ("Time of day", "/World/TimeOfDay")],
     sections: &[
         Section {
             title: "World",
             rows: &[
                 ("World name", "/WorldName"),
                 ("Day", "/World/DayCounter"),
-                ("Time played", "/TimePlayedSeconds"),
+                ("Play time", "/TimePlayedSeconds"),
                 ("Time of day", "/World/TimeOfDay"),
                 ("Weather", "/World/WeatherTypeIndex"),
                 ("Radio tower reached", "/World/RadioTowerReached"),
@@ -1532,13 +1532,13 @@ pub(super) const MAGICRAFT: Spec = Spec {
             rows: &[
                 ("Wand limit", "/levelOfWandLimit"),
                 ("Bag limit", "/levelOfBagLimit"),
-                ("Maximum health", "/levelOfMaxHP"),
+                ("Max health", "/levelOfMaxHP"),
                 ("Health room", "/levelOfHPRoom"),
                 ("Starting coins", "/levelOfInitialCoin"),
                 ("Coin room", "/levelOfCoinRoom"),
                 ("Spell room", "/levelOfSpellRoom"),
                 ("Relic room", "/levelOfRelicRoom"),
-                ("Maximum mana", "/levelOfMaxMP"),
+                ("Max mana", "/levelOfMaxMP"),
                 ("Mana recovery", "/levelOfMPRecover"),
             ],
         },

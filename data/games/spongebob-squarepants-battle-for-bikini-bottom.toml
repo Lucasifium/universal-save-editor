@@ -10,7 +10,7 @@ title = "General"
 rows = [
     ["Shiny objects", "/General/Shiny objects"],
     ["Golden spatulas", "/General/Golden spatulas"],
-    ["Maximum health", "/General/Maximum health"],
+    ["Max health", "/General/Maximum health"],
     ["Socks to trade in", "/General/Socks to trade in"],
 ]
 

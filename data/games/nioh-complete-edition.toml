@@ -133,7 +133,7 @@ path = "/Gear/Ranged weapons"
 cols = [["Level", "/Level"]]
 
 [[tables]]
-title = "Armour"
+title = "Armor"
 path = "/Gear/Armour"
 cols = [["Level", "/Level"]]
 

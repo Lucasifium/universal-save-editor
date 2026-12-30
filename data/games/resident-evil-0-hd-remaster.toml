@@ -9,7 +9,7 @@ subtitle = '''data0.bin from Steam\userdata\<account>\339340\remote (the encrypt
 title = "Saves"
 path = "/Saves"
 name = []
-cols = [["Difficulty", "/Difficulty"], ["Time played", "/Time played"], ["Times saved", "/Times saved"], ["Rebecca's health", "/Rebecca's health"], ["Billy's health", "/Billy's health"]]
+cols = [["Difficulty", "/Difficulty"], ["Play time", "/Time played"], ["Times saved", "/Times saved"], ["Rebecca's health", "/Rebecca's health"], ["Billy's health", "/Billy's health"]]
 
 [[tables]]
 title = "Items"

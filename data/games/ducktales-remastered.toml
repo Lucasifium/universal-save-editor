@@ -6,7 +6,7 @@ markers = ["/Scrooge/Money"]
 subtitle = '''save0.sav from %APPDATA%\Wayforward Technologies\DuckTales, one file per slot. Money. Close the game first.'''
 tiles = [
     ["Money", "/Scrooge/Money"],
-    ["Time played", "/Scrooge/Time played"],
+    ["Play time", "/Scrooge/Time played"],
 ]
 
 [[sections]]

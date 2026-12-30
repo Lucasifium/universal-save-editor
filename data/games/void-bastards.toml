@@ -6,7 +6,7 @@ markers = ["/SaveData/serializedData/DataContainer/=?value~1#text=PistolBullet/+
 subtitle = 'VB.xml from AppData\LocalLow\BlueManchu\VoidBastards\Standalone. Health, ammunition, fuel, food, materials and every part on board. Close the game first.'
 tiles = [
     ["Health", "/SaveData/serializedData/DataContainer/=?key=playerDamageHandler.CurrentHealth/value/#text"],
-    ["Maximum health", "/SaveData/serializedData/DataContainer/=?key=playerDamageHandler.MaxHealth/value/#text"],
+    ["Max health", "/SaveData/serializedData/DataContainer/=?key=playerDamageHandler.MaxHealth/value/#text"],
     ["Day", "/SaveData/serializedData/DataContainer/=?key=campaign.days/value/#text"],
 ]
 

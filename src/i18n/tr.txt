@@ -2423,10 +2423,10 @@ Mary's mode
 = Mary modu
 
 Max grenades
-= Azami el bombası
+= Maks. el bombası
 
 Max shield
-= Maksimum kalkan
+= Maks. kalkan
 
 Mean McCluckin
 = Mean McCluckin
@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = El yazmaları
 
-Maximum hull
+Max hull
 = En yüksek gövde
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= Azami büyü
-
 Current save
 = Şu anki kayıt
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = Pazarlama
-
-Maximum stamina
-= Azami dayanıklılık
 
 Mini-Qwasas
 = Mini-Qwasa
@@ -14888,16 +14882,16 @@ War funds
 = Savaş fonu
 
 Max HP
-= Azami HP
+= Maks. HP
 
 AT and DF here are your own. Weapon AT and Armor DF are saved apart from the weapon and armor: set them too when you change either one.
 = Buradaki AT ve DF size aittir. Silah AT'si ve zırh DF'si silah ve zırhtan ayrı saklanır: birini değiştirdiğinizde onları da ayarlayın.
 
 Max MP
-= Azami MP
+= Maks. MP
 
 Max AP
-= Azami AP
+= Maks. AP
 
 Defense without equipment
 = Teçhizatsız savunma
@@ -15305,7 +15299,7 @@ Health (sixteenths of a heart)
 = Sağlık (kalbin on altıda biri)
 
 Max health (sixteenths of a heart)
-= Maksimum sağlık (kalbin on altıda biri)
+= Maks. sağlık (kalbin on altıda biri)
 
 An emulator's .eep save. Grand Prix cups for each class, the Time Trial records (five places and a best lap, with the character) of all sixteen courses, and the sound mode.
 = Bir emülatörün .eep kaydı. Her sınıf için Grand Prix kupaları, on altı pistin tamamının Time Trial rekorları (beş sıra ve karakterle birlikte en iyi tur) ve ses modu.
@@ -15512,7 +15506,7 @@ Life gauge
 = Can göstergesi
 
 Max health
-= Maksimum sağlık
+= Maks. sağlık
 
 Skill points from levels
 = Seviyelerden gelen yetenek puanları
@@ -16667,7 +16661,7 @@ Base armor
 = Temel zırh
 
 Max nitro
-= Azami nitro
+= Maks. nitro
 
 Nitro gain
 = Nitro kazanımı
@@ -20293,100 +20287,100 @@ Max
 = Azami
 
 Max BP
-= Azami BP
+= Maks. BP
 
 Max CP
-= Azami CP
+= Maks. CP
 
 Max Candy
-= Azami şeker
+= Maks. şeker
 
 Max EP
-= Azami EP
+= Maks. EP
 
 Max GMP
-= Azami GMP
+= Maks. GMP
 
 Max HP includes bonuses; base HP is before them. Current HP is counted without the bonuses too: at full health it equals base HP, not max HP.
 = Azami HP bonusları içerir; temel HP bonuslardan öncesidir. Mevcut HP de bonuslar olmadan sayılır: tam sağlıkta azami HP'ye değil temel HP'ye eşittir.
 
 Max IVs (party)
-= Azami IV (takım)
+= Maks. IV (takım)
 
 Max Mushroom
-= Azami mantar
+= Maks. mantar
 
 Max Nut
-= Azami fındık
+= Maks. fındık
 
 Max PP
-= Azami PP
+= Maks. PP
 
 Max RP
-= Azami RP
+= Maks. RP
 
 Max SP
-= Azami SP
+= Maks. SP
 
 Max Syrup Jar
-= Azami şurup kavanozu
+= Maks. şurup kavanozu
 
 Max TP
-= Azami TP
+= Maks. TP
 
 Max all skills
 = Tüm yetenekleri en üste çıkar
 
 Max ammo (0 = unlimited)
-= Azami cephane (0 = sınırsız)
+= Maks. cephane (0 = sınırsız)
 
 Max energy
-= Azami enerji
+= Maks. enerji
 
 Max everyone's stats
 = Herkesin istatistiklerini en üste çıkar
 
 Max focus +
-= Azami odak +
+= Maks. odak +
 
 Max gold
-= Azami altın
+= Maks. altın
 
 Max health (8 per heart)
-= Azami sağlık (kalp başına 8)
+= Maks. sağlık (kalp başına 8)
 
 Max health (stored)
-= Azami sağlık (kayıtlı)
+= Maks. sağlık (kayıtlı)
 
 Max health +
-= Azami sağlık +
+= Maks. sağlık +
 
 Max health and stamina come from the food eaten; the game works them out again on load.
 = Azami sağlık ve dayanıklılık yenen yemeklerden gelir; oyun bunları yüklemede yeniden hesaplar.
 
 Max health cap
-= Azami sağlık sınırı
+= Maks. sağlık sınırı
 
 Max health {0}
-= Azami sağlık {0}
+= Maks. sağlık {0}
 
 Max heroism
-= Azami kahramanlık
+= Maks. kahramanlık
 
 Max hit points
-= Azami can puanı
+= Maks. can puanı
 
 Max hit points (base)
-= Azami can puanı (temel)
+= Maks. can puanı (temel)
 
 Max level ({0})
 = Maks. seviye ({0})
 
 Max level and stats
-= Azami seviye ve istatistikler
+= Maks. seviye ve istatistikler
 
 Max life (4 per cell)
-= Azami can (hücre başına 4)
+= Maks. can (hücre başına 4)
 
 Max life and mana here are the base values, before items.
 = Buradaki azami can ve mana, eşyalardan önceki temel değerlerdir.
@@ -20395,28 +20389,25 @@ Max life goes up to 500 with Life Crystals and Life Fruit (more with buffs); max
 = Azami can, Yaşam Kristalleri ve Yaşam Meyveleriyle 500'e kadar çıkar (güçlendirmelerle daha fazla); azami mana 200'e kadar.
 
 Max money
-= Azami para
+= Maks. para
 
 Max morale
-= Azami moral
+= Maks. moral
 
 Max proficiency
-= Azami ustalık
+= Maks. ustalık
 
 Max sanity
-= Azami akıl sağlığı
+= Maks. akıl sağlığı
 
 Max stat bonus
-= Azami istatistik bonusu
+= Maks. istatistik bonusu
 
 Max this character
 = Bu karakteri en üste çıkar
 
 Max upgrade materials ({0})
-= Azami geliştirme malzemesi ({0})
-
-Maximum health
-= Azami sağlık
+= Maks. geliştirme malzemesi ({0})
 
 Maximum loan
 = Azami kredi
@@ -21215,9 +21206,6 @@ Platform
 
 Play time (frames, 60 a second)
 = Oynama süresi (kare, saniyede 60)
-
-Play time (s)
-= Oynama süresi (sn)
 
 Play time (ticks)
 = Oynama süresi (tik)
@@ -26239,7 +26227,7 @@ Max FP
 = Maks. FP
 
 Max Star Energy
-= Azami Yıldız Enerjisi
+= Maks. Yıldız Enerjisi
 
 Max Health
 = Maks. can
@@ -27544,10 +27532,10 @@ Korok seeds found
 = Bulunan Korok tohumları
 
 Max hearts (4 per heart)
-= Maksimum kalp (kalp başına 4)
+= Maks. kalp (kalp başına 4)
 
 Max stamina (1000 per wheel)
-= Maksimum dayanıklılık (tekerlek başına 1000)
+= Maks. dayanıklılık (tekerlek başına 1000)
 
 Molduga defeated
 = Yenilen Molduga sayısı
@@ -28818,7 +28806,7 @@ Levels 0–10. Raising XP is the natural way: the game levels the skill up overn
 = Seviyeler 0–10. XP'yi artırmak doğal yoldur: oyun beceriyi gece boyunca seviye atlatır ve 5. ve 10. seviyede meslek seçmenize izin verir. Seviyeyi doğrudan ayarlamak bu seçimleri atlar.
 
 Max consumables ({0} each)
-= Azami sarf malzemeleri (her biri {0})
+= Maks. sarf malzemeleri (her biri {0})
 
 Objective: {0}
 = Hedef: {0}
@@ -34963,9 +34951,6 @@ Healing charges
 Level points
 = Seviye puanları
 
-Maximum energy
-= Azami enerji
-
 Maximum healing charges
 = Azami iyileştirme hakları
 
@@ -34980,9 +34965,6 @@ Synergy
 
 Thirty-Four
 = Thirty-Four
-
-Time played (seconds)
-= Oynama süresi (saniye)
 
 Watcher
 = Watcher
@@ -40440,10 +40422,10 @@ Hook level
 = Kanca seviyesi
 
 Max bombs
-= Azami bomba
+= Maks. bomba
 
 Max health (quarter hearts)
-= Azami sağlık (çeyrek kalp)
+= Maks. sağlık (çeyrek kalp)
 
 Mystery seeds
 = Gizemli tohumlar
@@ -42478,7 +42460,7 @@ List this program under “Open with” for some save file types
 = Bu programı bazı kayıt dosyası türleri için “Birlikte aç” altında listele
 
 Max gold (RPG Maker MV / MZ)
-= Azami altın (RPG Maker MV / MZ)
+= Maks. altın (RPG Maker MV / MZ)
 
 Nothing in this save matches this preset, so applying it changes nothing.
 = Bu kayıttaki hiçbir şey bu hazır ayarla eşleşmiyor, bu yüzden uygulamak hiçbir şeyi değiştirmez.
@@ -43386,7 +43368,7 @@ Blue hexagons
 Bombs and keys
 = Bombalar ve anahtarlar
 
-Defence (Effigy)
+Defense (Effigy)
 = Savunma (Heykel)
 
 Firebombs
@@ -44340,7 +44322,7 @@ Lantern oil
 = Fener yağı
 
 Max lantern oil
-= Azami fener yağı
+= Maks. fener yağı
 
 Form
 = Biçim
@@ -47051,18 +47033,6 @@ Flower points (max)
 Magic Defense
 = Büyü savunması
 
-Slot 1 party
-= Slot 1: Takım
-
-Slot 2 party
-= Slot 2: Takım
-
-Slot 3 party
-= Slot 3: Takım
-
-Slot 4 party
-= Slot 4: Takım
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = Bir SNES emülatörünün .srm / .sav kaydı. Kullanılan her slot için: paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri.
 
@@ -47993,7 +47963,7 @@ Melee weapons
 Ranged weapons
 = Menzilli silahlar
 
-Clothing and armour
+Clothing and armor
 = Giysi ve zırh
 
 Horse gear
@@ -51784,7 +51754,7 @@ Line {0}, column {1}: {2}
 = {0} (hesap {1})
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = Boya rengi
 
 Enchantment level
@@ -58030,10 +58000,10 @@ Life energy
 = Yaşam enerjisi
 
 Max life energy
-= Azami yaşam enerjisi
+= Maks. yaşam enerjisi
 
 Max endurance
-= Azami dayanıklılık
+= Maks. dayanıklılık
 
 Hunting skill
 = Avcılık becerisi
@@ -64189,7 +64159,7 @@ WHP
 = WHP
 
 Max WHP
-= Azami WHP
+= Maks. WHP
 
 Bag size
 = Çanta boyutu
@@ -65822,16 +65792,16 @@ Close the emulator first. Every 1,000 experience is one level, up to level 99.
 = Önce emülatörü kapatın. Her 1.000 deneyim bir seviyedir, en fazla 99. seviye.
 
 Max level 1
-= Azami seviye 1
+= Maks. seviye 1
 
 Max level 2
-= Azami seviye 2
+= Maks. seviye 2
 
 Max level 3
-= Azami seviye 3
+= Maks. seviye 3
 
 Max level 4
-= Azami seviye 4
+= Maks. seviye 4
 
 SKL
 = SKL
@@ -65939,7 +65909,7 @@ DP
 = DP
 
 Max DP
-= Azami DP
+= Maks. DP
 
 Phantom
 = Hayalet
@@ -71323,13 +71293,13 @@ Money (hellers)
 = Para (heller)
 
 Max life points
-= Azami yaşam puanı
+= Maks. yaşam puanı
 
 Astral points
 = Astral puan
 
 Max astral points
-= Azami astral puan
+= Maks. astral puan
 
 Negative attributes
 = Olumsuz özellikler
@@ -71637,7 +71607,7 @@ D scrolls
 Data points
 = Veri puanları
 
-Defence upgrades
+Defense upgrades
 = Savunma yükseltmeleri
 
 Drakkan
@@ -71995,7 +71965,7 @@ Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, 
 = oyunun SaveGames klasöründeki Save1.sav - Save3.sav ve AutoSave.sav. Altın, can, cesaret, seviye ve deneyim. Önce oyunu kapatın.
 
 Max courage
-= Azami cesaret
+= Maks. cesaret
 
 Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
 = DXMTS\Saved\SaveGames klasöründeki Auto04.sav ve diğer yuvalar. Para, puanlar ve eşya sayıları. Önce oyunu kapatın.
@@ -72052,7 +72022,7 @@ Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, fo
 = Daedalic Entertainment GmbH\Skyhill\Savegames klasöründeki Db.xml. Can, yiyecek, seviye ve yetenek puanları. Önce oyunu kapatın.
 
 Max food
-= Azami yiyecek
+= Maks. yiyecek
 
 savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
 = oyunun kayıt klasöründeki savegame1.save ve diğer yuvalar. Para ve aktif ekibin seviyeleri. Önce oyunu kapatın.
@@ -72814,16 +72784,16 @@ MP 4
 = MP 4
 
 Max MP 1
-= Azami MP 1
+= Maks. MP 1
 
 Max MP 2
-= Azami MP 2
+= Maks. MP 2
 
 Max MP 3
-= Azami MP 3
+= Maks. MP 3
 
 Max MP 4
-= Azami MP 4
+= Maks. MP 4
 
 Party SP
 = Grup BP'si
@@ -74225,7 +74195,7 @@ AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the 
 = AutoSave.sav ve QuickSave.sav. Can, zırh, iblis enerjisi ve cephane. Önce oyunu kapatın.
 
 Max armor
-= Azami zırh
+= Maks. zırh
 
 Demon energy
 = İblis enerjisi
@@ -74777,7 +74747,7 @@ Squad 3
 = Manga 3
 
 Max mood
-= Azami ruh hali
+= Maks. ruh hali
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = Bir kaydın .cache dosyaları, %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData içinde. Tek tek açın: ekran karakterleri tutan dosyada görünür. Yetiştiriciniz bunların ilkidir. Önce oyunu kapatın.
@@ -76110,9 +76080,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (başlık kimliği 0100BDC00A664000). Her Rider’ın gelişim puanları ve seviyeleri. Önce oyunu kapatın.
-
-Defence level
-= Savunma seviyesi
 
 Rider {0}
 = Rider {0}
@@ -78346,7 +78313,7 @@ Icol
 = Icol
 
 Max icol
-= Azami icol
+= Maks. icol
 
 Slide
 = Kayma
@@ -78502,7 +78469,7 @@ VFX gauge
 = VFX göstergesi
 
 Max VFX gauge
-= Azami VFX göstergesi
+= Maks. VFX göstergesi
 
 Pouch
 = Kese
@@ -79884,7 +79851,7 @@ Happy Points
 = Happy Points
 
 Max battery
-= Azami pil
+= Maks. pil
 
 A GameCube save (.gci). You can change SB Points and reputation.
 = Bir GameCube kaydı (.gci). Değiştirilebilenler: SB Points, itibar.
@@ -80220,22 +80187,22 @@ Marine Tornado
 = Marine Tornado
 
 Max glyph power
-= Azami glif gücü
+= Maks. glif gücü
 
 Max health (X)
-= Azami sağlık (X)
+= Maks. sağlık (X)
 
 Max health (Zero)
-= Azami sağlık (Zero)
+= Maks. sağlık (Zero)
 
 Max missiles
-= Azami füze
+= Maks. füze
 
 Max weapon energy (X)
-= Azami silah enerjisi (X)
+= Maks. silah enerjisi (X)
 
 Max weapon energy (Zero)
-= Azami silah enerjisi (Zero)
+= Maks. silah enerjisi (Zero)
 
 Mega Man Zero
 = Mega Man Zero
@@ -82706,13 +82673,13 @@ Mon
 = Mon
 
 Max PW
-= Azami PW
+= Maks. PW
 
 Max CN
-= Azami CN
+= Maks. CN
 
 Max IQ
-= Azami IQ
+= Maks. IQ
 
 Status points
 = Durum puanları
@@ -85634,7 +85601,7 @@ You can change the character's experience.
 = Değiştirilebilenler: deneyim.
 
 Max magic points
-= Azami büyü puanı
+= Maks. büyü puanı
 
 Full
 = Tam
@@ -85907,7 +85874,7 @@ Character trophies
 = Karakter kupaları
 
 Max soul
-= Azami ruh
+= Maks. ruh
 
 Money (cents)
 = Para (sent)
@@ -86015,7 +85982,7 @@ Secret level
 = Gizli bölüm
 
 Max spirit
-= En yüksek ruh
+= Maks. ruh
 
 Highest TP
 = En yüksek TP

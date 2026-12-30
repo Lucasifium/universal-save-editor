@@ -13,8 +13,8 @@ tiles = [
 [[sections]]
 title = "Umbra"
 rows = [
-    ["Maximum health", "/PlayerStats/MaxHealth_9_9ACF69B4474D76AACA0E349806254782"],
-    ["Maximum stamina", "/PlayerStats/MaxStamina_8_A0DAE7564A0F01238D8F6BBC0D00D733"],
+    ["Max health", "/PlayerStats/MaxHealth_9_9ACF69B4474D76AACA0E349806254782"],
+    ["Max stamina", "/PlayerStats/MaxStamina_8_A0DAE7564A0F01238D8F6BBC0D00D733"],
     ["Spirit slots", "/PlayerStats/SpiritSlots_55_CB306EB747E6D8A63CE10DBF4E9B69B5"],
     ["Ore collected in total", "/PlayerStats/TotalCurrencyCollected_70_D7E181AC47F7D24E2A6216AF1D81EE79"],
 ]

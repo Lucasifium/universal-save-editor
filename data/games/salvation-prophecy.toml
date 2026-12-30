@@ -18,6 +18,6 @@ rows = [
     ["Rank points", "/**/?rank_data/rank_data/rank_points"],
     ["Skill points", "/**/?rank_data/skill_data/combat_skill_points"],
     ["Health", "/**/?rank_data/health_data/health"],
-    ["Maximum health", "/**/?rank_data/health_data/max_health"],
+    ["Max health", "/**/?rank_data/health_data/max_health"],
     ["Ships destroyed", "/**/?rank_data/combat_data/ship_kills"],
 ]

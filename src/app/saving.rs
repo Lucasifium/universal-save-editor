@@ -363,6 +363,7 @@ impl App {
             // it is and counts as unsaved. Changes are listed, and reverted, against the file
             // as it now is.
             d.baseline = check.content;
+            self.edit_gen += 1;
             self.model_from_baseline = false;
             self.dirty = true;
             let later = tr("Saved, but changes made while saving aren't in the file yet. Save again to keep them.");

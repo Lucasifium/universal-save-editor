@@ -745,7 +745,7 @@ pub(super) const BOTW: Spec = Spec {
             only: &[],
             names: &[],
         },
-        Table { title: tx("Armour"), path: "/Armour", name: &["/Item"], cols: &[(tx("Upgrade"), "/Upgrade"), (tx("Dye colour"), "/Dye colour")], only: &[], names: &[] },
+        Table { title: tx("Armor"), path: "/Armour", name: &["/Item"], cols: &[(tx("Upgrade"), "/Upgrade"), (tx("Dye color"), "/Dye colour")], only: &[], names: &[] },
         Table { title: tx("Horses"), path: "/Horses", name: &["/Name"], cols: &[(tx("Bond (%)"), "/Bond (%)")], only: &[], names: &[] },
         Table { title: tx("Champion abilities"), path: "/Champion abilities", name: &[], cols: &[(tx("Uses left"), "/Uses left")], only: &[], names: &[] },
     ],

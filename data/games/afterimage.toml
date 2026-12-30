@@ -13,11 +13,11 @@ tiles = [
 title = "Renee"
 rows = [
     ["Coins", "/Coins"],
-    ["Maximum health", "/Maximum health"],
-    ["Maximum mana", "/Maximum mana"],
+    ["Max health", "/Maximum health"],
+    ["Max mana", "/Maximum mana"],
     ["Attack", "/Attack"],
     ["Magic attack", "/Magic attack"],
-    ["Defence", "/Defence"],
+    ["Defense", "/Defence"],
 ]
 
 [[tables]]

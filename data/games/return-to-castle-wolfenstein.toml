@@ -6,7 +6,7 @@ markers = ["/Ammo/Venom rounds"]
 subtitle = '''A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.'''
 tiles = [
     ["Map", "/Save/Map"],
-    ["Time played", "/Save/Time played"],
+    ["Play time", "/Save/Time played"],
     ["Health", "/Player/Health"],
 ]
 

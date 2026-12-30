@@ -10,4 +10,4 @@ tiles = []
 title = "Hero"
 path = "/cvi_PlayerData/Aka/cvi_SinglePlayerData/Heri/SinglePlayerData_CampaignHeroInfo/CampaignMissions/SinglePlayerData_HeroesInfoList/*/MissionHeroes/SinglePlayerData_HeroInfo"
 names = [["#", "Mission {0}"]]
-cols = [["Gold", "/Money"], ["Level", "/Abilities/HeroVariableStorage/Level"], ["Experience", "/Abilities/HeroVariableStorage/Experience"], ["Health", "/MoreCharacter/Life"], ["Maximum mana", "/MoreCharacter/MaxMana"], ["Speed", "/MoreCharacter/Speed"]]
+cols = [["Gold", "/Money"], ["Level", "/Abilities/HeroVariableStorage/Level"], ["Experience", "/Abilities/HeroVariableStorage/Experience"], ["Health", "/MoreCharacter/Life"], ["Max mana", "/MoreCharacter/MaxMana"], ["Speed", "/MoreCharacter/Speed"]]

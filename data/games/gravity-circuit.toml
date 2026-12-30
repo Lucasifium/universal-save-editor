@@ -20,7 +20,7 @@ rows = [
 [[sections]]
 title = "Health and burst"
 rows = [
-    ["Maximum health", "/maxHealth"],
+    ["Max health", "/maxHealth"],
     ["Health with every booster", "/maxBoostedHealth"],
     ["Health boosters found", "/healthBoostersPickedUp"],
     ["Maximum burst", "/maxBurst"],

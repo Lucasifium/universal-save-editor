@@ -6,7 +6,7 @@ subtitle = 'char.sav from %LOCALAPPDATA%\Endeavor\Saved\SaveGames (the game writ
 tiles = [
     ["Level", "/DocLevel/LevelInstance/Level"],
     ["Experience", "/DocLevel/LevelInstance/ExperiencePoints"],
-    ["Time played (seconds)", "/TimePlayed"],
+    ["Play time (seconds)", "/TimePlayed"],
 ]
 
 [[sections]]
@@ -14,7 +14,7 @@ title = "Marine"
 rows = [
     ["Level", "/DocLevel/LevelInstance/Level"],
     ["Experience", "/DocLevel/LevelInstance/ExperiencePoints"],
-    ["Time played (seconds)", "/TimePlayed"],
+    ["Play time (seconds)", "/TimePlayed"],
     ["Rank", "/PromotionRank"],
     ["Last difficulty", "/LastUsedDifficulty"],
     ["Highest difficulty unlocked", "/MaxUnlockedDifficulty"],

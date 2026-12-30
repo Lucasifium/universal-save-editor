@@ -48,6 +48,11 @@ pub(crate) fn stacking() -> bool {
     STACKING.with(|s| s.get())
 }
 
+/// Read by `game_ui::long_rows`: every row of a long table is drawn, also those out of view.
+pub(crate) fn every_row() -> bool {
+    stacking() || EDITORS.with(|e| e.borrow().is_some())
+}
+
 /// Called by `GameCtx::get`: notes the pointer while a save is being made up.
 pub(crate) fn note_read(p: &str) {
     READS.with(|r| {
@@ -1045,5 +1050,52 @@ fn real_saves_lay_out_evenly() {
         if done.unwrap().join().is_err() {
             println!("PANIC\t{n}");
         }
+    }
+}
+
+/// How long a frame takes on real saves, in a window of ordinary size once the screen has
+/// settled: a line for each screen with a tab that takes longer than `FRAME_MS` (30 by default),
+/// or ten times that to be drawn first or to be read. `SAVE_EDITOR_SCAN` is a list of files.
+#[test]
+#[ignore]
+fn real_saves_draw_quickly() {
+    let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).expect("the list of files");
+    let slow: f32 = std::env::var("FRAME_MS").ok().and_then(|m| m.parse().ok()).unwrap_or(30.0);
+    for path in list.lines().map(str::trim).filter(|l| !l.is_empty()) {
+        let path = path.to_string();
+        let done = std::thread::Builder::new().stack_size(64 << 20).spawn(move || {
+            let Ok(raw) = std::fs::read(&path) else { return };
+            let t = std::time::Instant::now();
+            let d = decode_with(&raw, &Options::for_path(std::path::Path::new(&path)));
+            let read = t.elapsed().as_secs_f32() * 1000.0;
+            let game = match &d.content {
+                Content::Tree(t) => game_ui::detect(&t.kind_name, &t.view),
+                Content::Json { value, .. } => game_ui::detect("JSON", value),
+                _ => None,
+            };
+            let Some(game) = game else { return };
+            let f = Fixture { game, name: screen_name(game), source: "sample", doc: Some(d), root: Value::Null };
+            let ctx = new_ctx();
+            // The tabs out of sight are left alone while the save stays as it is, as in the window.
+            game_ui::set_data_version(&ctx, 1);
+            let draw = |tab: &str| draw_high(&ctx, &f, WIDE, 900.0, Some(tab));
+            let t = std::time::Instant::now();
+            draw("");
+            let opened = t.elapsed().as_secs_f32() * 1000.0;
+            let mut worst = (0.0, String::new());
+            for tab in game_ui::sections(&ctx) {
+                (0..3).for_each(|_| drop(draw(&tab.title)));
+                let t = std::time::Instant::now();
+                draw(&tab.title);
+                let took = t.elapsed().as_secs_f32() * 1000.0;
+                if took > worst.0 {
+                    worst = (took, tab.title);
+                }
+            }
+            if worst.0 > slow || opened.max(read) > slow * 10.0 {
+                println!("FRAME\t{:.0} ms\t{opened:.0} ms\t{read:.0} ms\t{}: {}\t{path}", worst.0, f.name, worst.1);
+            }
+        });
+        let _ = done.unwrap().join();
     }
 }

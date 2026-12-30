@@ -5,14 +5,14 @@ markers = ["/clients/0/pers/inventory", "/game/level_entries"]
 subtitle = '''save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.'''
 tiles = [
     ["Health", "/clients/0/pers/health"],
-    ["Maximum health", "/clients/0/pers/max_health"],
+    ["Max health", "/clients/0/pers/max_health"],
 ]
 
 [[sections]]
 title = "Marine"
 rows = [
     ["Health", "/clients/0/pers/health"],
-    ["Maximum health", "/clients/0/pers/max_health"],
+    ["Max health", "/clients/0/pers/max_health"],
 ]
 
 [[lists]]

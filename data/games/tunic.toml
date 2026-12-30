@@ -55,7 +55,7 @@ rows = [
     ["Potion efficiency (Ash)", "/inventory quantity Upgrade Offering - PotionEfficiency Swig - Ash"],
     ["Health (Flower)", "/inventory quantity Upgrade Offering - Health HP - Flower"],
     ["Attack (Tooth)", "/inventory quantity Upgrade Offering - Attack - Tooth"],
-    ["Defence (Effigy)", "/inventory quantity Upgrade Offering - DamageResist - Effigy"],
+    ["Defense (Effigy)", "/inventory quantity Upgrade Offering - DamageResist - Effigy"],
     ["Stamina (Feather)", "/inventory quantity Upgrade Offering - Stamina SP - Feather"],
     ["Magic (Mushroom)", "/inventory quantity Upgrade Offering - Magic MP - Mushroom"],
 ]

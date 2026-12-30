@@ -8,7 +8,7 @@ tiles = [
     ["Money", "/D-Tritus/Money"],
     ["Lives", "/D-Tritus/Lives"],
     ["Location", "/D-Tritus/Location"],
-    ["Time played", "/D-Tritus/Time played"],
+    ["Play time", "/D-Tritus/Time played"],
 ]
 
 [[sections]]
@@ -17,5 +17,5 @@ rows = [
     ["Money", "/D-Tritus/Money"],
     ["Lives", "/D-Tritus/Lives"],
     ["Location", "/D-Tritus/Location"],
-    ["Time played", "/D-Tritus/Time played"],
+    ["Play time", "/D-Tritus/Time played"],
 ]

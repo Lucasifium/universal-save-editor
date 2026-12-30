@@ -44,7 +44,7 @@ path = "/Gear/Weapons"
 shape = "map"
 
 [[lists]]
-title = "Armour"
+title = "Armor"
 path = "/Gear/Armour"
 shape = "map"
 

@@ -8,4 +8,4 @@ tiles = [["SP", "/Save/SP"]]
 
 [[sections]]
 title = "Saved game"
-rows = [["SP", "/Save/SP"], ["Place", "/Save/Place"], ["Time played", "/Save/Time played"], ["Date", "/Save/Date"], ["Time", "/Save/Time"]]
+rows = [["SP", "/Save/SP"], ["Place", "/Save/Place"], ["Play time", "/Save/Time played"], ["Date", "/Save/Date"], ["Time", "/Save/Time"]]

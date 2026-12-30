@@ -28,7 +28,7 @@ rows = [
 title = "Health and stamina"
 rows = [
     ["Health", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mHp"],
-    ["Maximum health", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mHpMax"],
+    ["Max health", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mHpMax"],
     ["Stamina", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mStamina"],
     ["Base stamina", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mStaminaBase"],
 ]
@@ -76,7 +76,7 @@ rows = [
     ["Level", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mLevel"],
     ["Experience", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mExp"],
     ["Experience for the next level", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mNextExp"],
-    ["Maximum health", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mHpMax"],
+    ["Max health", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mHpMax"],
     ["Base stamina", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam/mStaminaBase"],
 ]
 

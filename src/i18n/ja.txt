@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = 写本
 
-Maximum hull
+Max hull
 = 最大船体
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= 最大魔力
-
 Current save
 = 現在のセーブ
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = マーケティング
-
-Maximum stamina
-= 最大スタミナ
 
 Mini-Qwasas
 = ミニクワサ
@@ -20403,9 +20397,6 @@ Max this character
 Max upgrade materials ({0})
 = 強化素材を最大にする({0})
 
-Maximum health
-= 最大体力
-
 Maximum loan
 = 最大ローン額
 
@@ -21203,9 +21194,6 @@ Platform
 
 Play time (frames, 60 a second)
 = プレイ時間（フレーム、毎秒60）
-
-Play time (s)
-= プレイ時間（秒）
 
 Play time (ticks)
 = プレイ時間（ティック）
@@ -34969,9 +34957,6 @@ Healing charges
 Level points
 = レベルポイント
 
-Maximum energy
-= 最大エネルギー
-
 Maximum healing charges
 = 回復チャージ上限
 
@@ -34986,9 +34971,6 @@ Synergy
 
 Thirty-Four
 = サーティフォー
-
-Time played (seconds)
-= プレイ時間(秒)
 
 Watcher
 = ウォッチャー
@@ -43385,7 +43367,7 @@ Blue hexagons
 Bombs and keys
 = 爆弾と鍵
 
-Defence (Effigy)
+Defense (Effigy)
 = 防御（偶像）
 
 Firebombs
@@ -47031,18 +47013,6 @@ Flower points (max)
 Magic Defense
 = 魔法防御
 
-Slot 1 party
-= スロット 1：パーティ
-
-Slot 2 party
-= スロット 2：パーティ
-
-Slot 3 party
-= スロット 3：パーティ
-
-Slot 4 party
-= スロット4：パーティ
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = SNESエミュレーターの .srm / .sav セーブ。使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。
 
@@ -47995,7 +47965,7 @@ Melee weapons
 Ranged weapons
 = 遠距離武器
 
-Clothing and armour
+Clothing and armor
 = 衣服と防具
 
 Horse gear
@@ -51786,7 +51756,7 @@ Line {0}, column {1}: {2}
 = {0} (アカウント {1})
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = 染色
 
 Enchantment level
@@ -71641,7 +71611,7 @@ D scrolls
 Data points
 = データポイント
 
-Defence upgrades
+Defense upgrades
 = 防御の強化
 
 Drakkan
@@ -76114,9 +76084,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS（タイトルID 0100BDC00A664000）。各ライダーの育成ポイントとレベル。先にゲームを終了してください。
-
-Defence level
-= 防御レベル
 
 Rider {0}
 = ライダー{0}

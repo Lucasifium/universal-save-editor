@@ -14,7 +14,7 @@ pub const GTASA: Spec = Spec {
     sections: &[
     Section { title: tx("Player"), rows: &[
         (tx("Money"), "/Player/Money"), (tx("Money shown on screen"), "/Player/Money shown on screen"), (tx("Health"), "/Player/Health"), (tx("Armor"), "/Player/Armor"),
-        (tx("Maximum health"), "/Player/Maximum health"), (tx("Respect"), "/Player/Respect"), (tx("Fat"), "/Player/Fat"), (tx("Stamina"), "/Player/Stamina"),
+        (tx("Max health"), "/Player/Maximum health"), (tx("Respect"), "/Player/Respect"), (tx("Fat"), "/Player/Fat"), (tx("Stamina"), "/Player/Stamina"),
         (tx("Muscle"), "/Player/Muscle"), (tx("Sex appeal"), "/Player/Sex appeal"), (tx("Story line"), "/Player/Story line"),
     ] },
     Section { title: tx("Skills"), rows: &[
@@ -68,7 +68,7 @@ pub const GTA4: Spec = Spec {
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Progress"), "/Statistics/Progress"), (tx("Days passed"), "/Statistics/Days passed")],
     sections: &[
     Section { title: tx("Player"), rows: &[
-        (tx("Money"), "/Player/Money"), (tx("Health"), "/Player/Health"), (tx("Armor"), "/Player/Armor"), (tx("Maximum health"), "/Player/Maximum health"),
+        (tx("Money"), "/Player/Money"), (tx("Health"), "/Player/Health"), (tx("Armor"), "/Player/Armor"), (tx("Max health"), "/Player/Maximum health"),
     ] },
     Section { title: tx("Statistics"), rows: &[
         (tx("Progress"), "/Statistics/Progress"), (tx("Missions passed"), "/Statistics/Missions passed"), (tx("Days passed"), "/Statistics/Days passed"),
@@ -199,10 +199,10 @@ pub const DQB2: Spec = Spec {
     tiles: &[(tx("Level"), "/Builder/Level"), (tx("Experience"), "/Builder/Experience"), (tx("Mini medals"), "/Mini medals/Held"), (tx("Mini medals handed in"), "/Mini medals/Deposited")],
     sections: &[
     Section { title: tx("Stats"), rows: &[
-        (tx("Hit points"), "/Builder/Hit points"), (tx("Extra hit points"), "/Builder/Hit points bonus"), (tx("Attack"), "/Builder/Attack"), (tx("Defence"), "/Builder/Defence"),
+        (tx("Hit points"), "/Builder/Hit points"), (tx("Extra hit points"), "/Builder/Hit points bonus"), (tx("Attack"), "/Builder/Attack"), (tx("Defense"), "/Builder/Defence"),
     ] },
     Section { title: tx("Equipment"), rows: &[
-        (tx("Weapon"), "/Equipment/Weapon"), (tx("Hammer"), "/Equipment/Hammer"), (tx("Shield"), "/Equipment/Shield"), (tx("Armour"), "/Equipment/Armour"),
+        (tx("Weapon"), "/Equipment/Weapon"), (tx("Hammer"), "/Equipment/Hammer"), (tx("Shield"), "/Equipment/Shield"), (tx("Armor"), "/Equipment/Armour"),
     ] },
     ],
     lists: &[],
@@ -311,7 +311,7 @@ pub const ZERO: Spec = Spec {
         (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("EP"), "/EP"), (tx("Max EP"), "/Max EP"), (tx("CP"), "/CP"),
     ], only: &[], names: &[] },
     Table { title: tx("Stats"), path: "/Characters", name: &[], cols: &[
-        (tx("Strength"), "/Strength"), (tx("Defence"), "/Defence"), (tx("Arts strength"), "/Arts strength"), (tx("Arts defence"), "/Arts defence"),
+        (tx("Strength"), "/Strength"), (tx("Defense"), "/Defence"), (tx("Arts strength"), "/Arts strength"), (tx("Arts defence"), "/Arts defence"),
     ], only: &[], names: &[] },
     ],
 };
@@ -336,7 +336,7 @@ pub const AZURE: Spec = Spec {
         (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("EP"), "/EP"), (tx("Max EP"), "/Max EP"), (tx("CP"), "/CP"),
     ], only: &[], names: &[] },
     Table { title: tx("Stats"), path: "/Characters", name: &[], cols: &[
-        (tx("Strength"), "/Strength"), (tx("Defence"), "/Defence"), (tx("Arts strength"), "/Arts strength"), (tx("Arts defence"), "/Arts defence"),
+        (tx("Strength"), "/Strength"), (tx("Defense"), "/Defence"), (tx("Arts strength"), "/Arts strength"), (tx("Arts defence"), "/Arts defence"),
     ], only: &[], names: &[] },
     ],
 };

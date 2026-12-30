@@ -28,7 +28,7 @@ rows = [
 title = "Fritzy"
 rows = [
     ["Magic", "/numerics/DogeMP"],
-    ["Maximum magic", "/numerics/DogeMaxMP"],
+    ["Max magic", "/numerics/DogeMaxMP"],
 ]
 
 [[sections]]

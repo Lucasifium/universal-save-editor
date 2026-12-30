@@ -18,7 +18,7 @@ rows = [
     ["School rank", "/Scene/object/=?@name=Player1/@School_Rank"],
     ["Experience", "/Scene/object/=?@name=Player1/@Cur_Exp"],
     ["Mana", "/Scene/object/=?@name=Player1/@Mana"],
-    ["Maximum mana", "/Scene/object/=?@name=Player1/@MaxMana"],
+    ["Max mana", "/Scene/object/=?@name=Player1/@MaxMana"],
     ["Mana recovery", "/Scene/object/=?@name=Player1/@mpr"],
 ]
 

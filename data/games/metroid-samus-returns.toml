@@ -13,7 +13,7 @@ tiles = [
 [[sections]]
 title = "Samus"
 rows = [
-    ["Maximum energy", "/Samus/Maximum energy"],
+    ["Max energy", "/Samus/Maximum energy"],
     ["Maximum missiles", "/Samus/Maximum missiles"],
     ["Maximum Power Bombs", "/Samus/Maximum Power Bombs"],
     ["Super Missiles", "/Samus/Super Missiles"],

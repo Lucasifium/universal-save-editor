@@ -6,7 +6,7 @@ markers = ["/Sareth/Skill points"]
 subtitle = '''A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.'''
 tiles = [
     ["Map", "/Save/Map"],
-    ["Maximum health", "/Sareth/Maximum health"],
+    ["Max health", "/Sareth/Maximum health"],
     ["Mana", "/Sareth/Mana"],
     ["Adrenaline", "/Sareth/Adrenaline"],
 ]

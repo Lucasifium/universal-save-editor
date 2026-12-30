@@ -21,7 +21,7 @@ title = "Officers"
 path = "/Officers"
 cols = [
     ["Attack", "/Attack"],
-    ["Defence", "/Defence"],
+    ["Defense", "/Defence"],
     ["Health", "/Health"],
 ]
 

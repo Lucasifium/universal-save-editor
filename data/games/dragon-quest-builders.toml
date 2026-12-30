@@ -11,7 +11,7 @@ rows = [
     ["HP", "/Builder/HP"],
     ["Max HP", "/Builder/Max HP"],
     ["Attack", "/Builder/Attack"],
-    ["Defence", "/Builder/Defence"],
+    ["Defense", "/Builder/Defence"],
 ]
 
 [[tables]]

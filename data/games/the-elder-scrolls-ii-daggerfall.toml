@@ -18,7 +18,7 @@ rows = [
     ["Level", "/Character/Level"],
     ["Gold carried", "/Character/Gold carried"],
     ["Health", "/Character/Health"],
-    ["Maximum health", "/Character/Maximum health"],
+    ["Max health", "/Character/Maximum health"],
     ["Spell points", "/Character/Spell points"],
     ["Maximum spell points", "/Character/Maximum spell points"],
 ]

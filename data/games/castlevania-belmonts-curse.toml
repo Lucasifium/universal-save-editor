@@ -15,5 +15,5 @@ rows = [
     ["Health fragments", "/playerSave/healthUpgradeFragmentCount"],
     ["Mana fragments", "/playerSave/manaUpgradeFragmentCount"],
     ["Attack upgrades", "/playerSave/atkBonusUpgradeCount"],
-    ["Defence upgrades", "/playerSave/defBonusUpgradeCount"],
+    ["Defense upgrades", "/playerSave/defBonusUpgradeCount"],
 ]

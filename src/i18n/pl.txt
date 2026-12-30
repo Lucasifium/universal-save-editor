@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = Manuskrypty
 
-Maximum hull
+Max hull
 = Maksymalny kadłub
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= Maksymalna magia
-
 Current save
 = Bieżący zapis
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = Marketing
-
-Maximum stamina
-= Maksymalna wytrzymałość
 
 Mini-Qwasas
 = Mini-Qwasy
@@ -15512,7 +15506,7 @@ Life gauge
 = Pasek życia
 
 Max health
-= Maksymalne zdrowie
+= Maks. zdrowie
 
 Skill points from levels
 = Punkty umiejętności z poziomów
@@ -20338,7 +20332,7 @@ Max ammo (0 = unlimited)
 = Maks. amunicji (0 = bez limitu)
 
 Max energy
-= Maks. energii
+= Maks. energia
 
 Max everyone's stats
 = Maksymalizuj statystyki wszystkich
@@ -20347,7 +20341,7 @@ Max focus +
 = Maks. skupienia +
 
 Max gold
-= Maks. złota
+= Maks. złoto
 
 Max health (8 per heart)
 = Maks. zdrowie (8 na serce)
@@ -20392,7 +20386,7 @@ Max life goes up to 500 with Life Crystals and Life Fruit (more with buffs); max
 = Maks. życie rośnie do 500 dzięki Kryształom Życia i Owocom Życia (więcej z bonusami); maks. mana do 200.
 
 Max money
-= Maks. pieniędzy
+= Maks. pieniądze
 
 Max morale
 = Maks. morale
@@ -20411,9 +20405,6 @@ Max this character
 
 Max upgrade materials ({0})
 = Maks. materiałów do ulepszeń ({0})
-
-Maximum health
-= Maksymalne zdrowie
 
 Maximum loan
 = Maksymalna pożyczka
@@ -21212,9 +21203,6 @@ Platform
 
 Play time (frames, 60 a second)
 = Czas gry (klatki, 60 na sekundę)
-
-Play time (s)
-= Czas gry (s)
 
 Play time (ticks)
 = Czas gry (tyknięcia)
@@ -34960,9 +34948,6 @@ Healing charges
 Level points
 = Punkty poziomu
 
-Maximum energy
-= Maksymalna energia
-
 Maximum healing charges
 = Maksymalne ładunki leczenia
 
@@ -34977,9 +34962,6 @@ Synergy
 
 Thirty-Four
 = Thirty-Four
-
-Time played (seconds)
-= Czas gry (sekundy)
 
 Watcher
 = Watcher
@@ -43386,7 +43368,7 @@ Blue hexagons
 Bombs and keys
 = Bomby i klucze
 
-Defence (Effigy)
+Defense (Effigy)
 = Obrona (Podobizna)
 
 Firebombs
@@ -47051,18 +47033,6 @@ Flower points (max)
 Magic Defense
 = Obrona magiczna
 
-Slot 1 party
-= Slot 1: Drużyna
-
-Slot 2 party
-= Slot 2: Drużyna
-
-Slot 3 party
-= Slot 3: Drużyna
-
-Slot 4 party
-= Slot 4: Drużyna
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = Zapis .srm / .sav z emulatora SNES. Dla każdego używanego slotu: monety, żabie monety, punkty kwiatów i Fragmenty Gwiazd oraz poziom, doświadczenie, HP i statystyki każdego członka drużyny.
 
@@ -47993,7 +47963,7 @@ Melee weapons
 Ranged weapons
 = Broń dystansowa
 
-Clothing and armour
+Clothing and armor
 = Ubrania i zbroje
 
 Horse gear
@@ -51784,7 +51754,7 @@ Line {0}, column {1}: {2}
 = {0} (konto {1})
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = Kolor farby
 
 Enchantment level
@@ -71637,7 +71607,7 @@ D scrolls
 Data points
 = Punkty danych
 
-Defence upgrades
+Defense upgrades
 = Ulepszenia obrony
 
 Drakkan
@@ -76110,9 +76080,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Punkty rozwoju i poziomy każdego Ridera. Najpierw zamknij grę.
-
-Defence level
-= Poziom obrony
 
 Rider {0}
 = Rider {0}

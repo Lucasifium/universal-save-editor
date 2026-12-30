@@ -5,6 +5,7 @@
 //! Values are found by pointer and simply left out when a save doesn't have them.
 
 use crate::i18n::{tr, tr_any};
+use super::long_rows::{self, LongRows};
 use super::{columns, hero, panel, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
@@ -1333,6 +1334,8 @@ struct TableRow {
     key: String,
     label: String,
     name: String,
+    /// What the filter looks at.
+    searched: [String; 3],
 }
 
 /// How a table fills the width it has.
@@ -1370,10 +1373,14 @@ struct TableGrid<'a> {
     widths: &'a [f32],
     /// The letters of the longest row name, also when the search leaves that row out.
     longest: usize,
+    name_width: f32,
+    texts: &'a [f32],
+    /// What the filter says.
+    q: &'a str,
 }
 
 impl TableGrid<'_> {
-    fn show(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[TableRow], all: bool) {
+    fn show(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[&TableRow], all: bool) {
         let avail = ui.available_width();
         // The width of the table in one piece, known once it has been drawn that way twice (a grid
         // finds its column widths in its first frame).
@@ -1422,25 +1429,39 @@ impl TableGrid<'_> {
         crate::widgets::note_headers(ui, self.head_key, heads);
     }
 
+    /// The widths of the names and of the values that are only shown.
+    fn min_widths(&self) -> Vec<f32> {
+        std::iter::once(self.name_width).chain(self.used.iter().map(|&ci| self.texts[ci])).collect()
+    }
+
     /// Rows one under the other, below the headings; returns the width taken.
-    fn block(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[TableRow], n: usize, tight: bool, heads: &mut Vec<(egui::Rect, String)>) -> f32 {
-        let grid = egui::Grid::new(self.id.with(n)).num_columns(self.used.len() + 1).spacing([8.0, 4.0]).striped(true);
+    fn block(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[&TableRow], n: usize, tight: bool, heads: &mut Vec<(egui::Rect, String)>) -> f32 {
+        const GAP: [f32; 2] = [8.0, 4.0];
+        let grid = egui::Grid::new(self.id.with(n)).num_columns(self.used.len() + 1).spacing(GAP).striped(true);
+        let widths: Vec<i32> = self.widths.iter().map(|w| w.round() as i32).collect();
+        let mut long = LongRows::new(ui, self.id.with(n), (rows.len(), self.used.len() + 1), GAP, &self.min_widths(), (self.q, widths, tight, self.path, crate::i18n::current().code));
         let r = grid.show(ui, |ui| {
             let cells: Vec<(String, f32)> = self.used.iter().map(|&ci| self.heading_text(ui, ci, if tight { 84.0 } else { HEADING_W })).collect();
             heads.extend(crate::widgets::header_cells(ui, std::iter::once(("", 0.0)).chain(cells.iter().map(|(h, w)| (h.as_str(), *w)))));
-            for row in rows {
+            for (r, row) in rows.iter().enumerate() {
+                if long.skip(ui, r) {
+                    continue;
+                }
                 Self::name(ui, row);
+                long.cell(ui);
                 for &ci in self.used {
                     self.value(ui, cx, row, ci, self.widths[ci], tight);
+                    long.cell(ui);
                 }
-                ui.end_row();
+                long.end_row(ui, r);
             }
+            long.finish(ui);
         });
         r.response.rect.width()
     }
 
     /// Each row of the save as a column, each of its values as a row.
-    fn turned(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[TableRow]) {
+    fn turned(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[&TableRow]) {
         let width = self.used.iter().map(|&ci| self.widths[ci]).fold(64.0, f32::max);
         egui::Grid::new(self.id.with("turned")).num_columns(rows.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
             ui.label("");
@@ -1510,6 +1531,205 @@ impl TableGrid<'_> {
 
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     picks::with(all()[i as usize].name, || show_spec(i, ui, cx));
+}
+
+/// What a table shows, worked out from every row of it.
+struct TableData {
+    /// Where its rows are in the save.
+    path: String,
+    /// Each row's number, its key and the name the key gives it.
+    rows: Vec<(usize, String, String)>,
+    shown: Vec<TableRow>,
+    /// The columns with a value in any row.
+    used: Vec<usize>,
+    mixed: Vec<bool>,
+    yes_no: Vec<bool>,
+    widths: Vec<f32>,
+    /// The letters of the longest row name, and the width of the widest.
+    longest: usize,
+    name_width: f32,
+    /// The widest text in each column among the values that are only shown.
+    texts: Vec<f32>,
+    /// A value of it was changed since the save was opened.
+    edited: bool,
+}
+
+/// `None` when the save has no rows for the table.
+fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
+    // Rows of an array are numbered; rows of an object (the nodes of a text save, or the
+    // named records of a binary one) are its keys, which name the row when `name` is empty.
+    let nested = nested_rows(cx.root, t.path);
+    let path = nested.as_ref().map_or_else(|| resolve(cx.root, t.path), |(base, _)| base.clone());
+    let t_path = path.as_str();
+    let rows: Vec<(String, String)> = match cx.get(t_path) {
+        Some(_) if nested.is_some() => {
+            // A record is named by its own key; array entries are only numbered.
+            let named = |key: String| {
+                let own = key.rsplit('/').next().filter(|k| k.parse::<usize>().is_err()).unwrap_or_default();
+                let own = own.replace("~1", "/").replace("~0", "~");
+                (key, own)
+            };
+            nested.map(|(_, rows)| rows).unwrap_or_default().into_iter().map(named).collect()
+        }
+        Some(Value::Array(a)) => (0..a.len()).map(|i| (i.to_string(), String::new())).collect(),
+        Some(Value::Object(o)) if !o.is_empty() && o.iter().all(|(k, v)| v.is_object() && !k.starts_with('@')) => {
+            o.keys().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
+        }
+        // Records among plain values (Nuclear Throne's per-character stats beside its play time).
+        Some(Value::Object(o)) if !o.keys().any(|k| k.starts_with('@')) && o.values().any(Value::is_object) => {
+            o.iter().filter(|(_, v)| v.is_object()).map(|(k, _)| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
+        }
+        // Records that are plain lists, each with a number and a known name (Dark Deity).
+        Some(Value::Object(o)) if !t.names.is_empty() && !o.is_empty() && o.values().all(Value::is_array) => {
+            let mut keys: Vec<&String> = o.keys().collect();
+            keys.sort_by_key(|k| k.parse::<u32>().unwrap_or(u32::MAX));
+            keys.into_iter().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
+        }
+        // Plain values by name (times each relic was taken), shown in a column of their own.
+        Some(Value::Object(o)) if t.cols.iter().all(|c| c.1.is_empty()) && !o.values().any(|v| v.is_object() || v.is_array()) => {
+            o.keys().map(|k| (crate::json_view::pointer_escape(k), k.clone())).collect()
+        }
+        // A lone XML element (one hired crew member) is a single row.
+        Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
+        _ => Vec::new(),
+    };
+    // The raw name text of a row (its id before any name table), which `only` is matched against.
+    let row_name = |cx: &GameCtx, key: &str, key_name: &String| -> String {
+        if t.name.is_empty() {
+            key_name.clone()
+        } else {
+            t.name.iter().filter_map(|k| cx.text(&name_path(cx.root, t_path, key, k))).collect::<Vec<_>>().join(" ")
+        }
+    };
+    let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(r, (key, key_name))| {
+            // `only` may give the row's id or the name it is shown with, or `#2` for the second row of rows without either.
+            let raw = row_name(cx, key, key_name);
+            let shown = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
+            let shown = table_row_name(t, shown);
+            let shown = if raw.is_empty() { format!("#{}", r + 1) } else { shown };
+            only_keeps(t.only, &[&raw, &shown])
+        }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
+    // A row none of the columns has a value for (a truck's chassis among its guns) is left out.
+    let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| t.cols.iter().any(|(_, k)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k))).is_some())).collect();
+    // Where each column's values are, row by row.
+    let cells: Vec<Vec<String>> = t.cols.iter().map(|(_, k)| rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect()).collect();
+    // A column no row has a value in (a Balatro stake no deck has won at) is left out
+    // rather than shown as an empty heading that widens the table.
+    let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| cells[ci].iter().any(|p| cx.get(p).is_some())).collect();
+    if rows.is_empty() || used.is_empty() && !t.cols.is_empty() {
+        return None;
+    }
+    // Small numbers get −/+ and big ones don't. A column with both gets none, so its
+    // boxes line up, and neither do its sisters with the same limit (six skills up to 20,000).
+    let kinds: Vec<(bool, Option<String>)> = cells
+        .iter()
+        .map(|paths| {
+            let nums: Vec<bool> = paths.iter().filter_map(|p| cx.get(p)).filter(|v| v.is_number() && !not_set(v)).map(crate::widgets::steps).collect();
+            let cap = paths.first().and_then(|p| crate::widgets::cap_shown(cx.tree, p)).map(|(_, text)| text);
+            (nums.iter().any(|&b| b) && nums.iter().any(|&b| !b), cap)
+        })
+        .collect();
+    let mixed: Vec<bool> = kinds.iter().map(|(m, cap)| *m || (cap.is_some() && kinds.iter().any(|(m, c)| *m && c == cap))).collect();
+    let yes_no: Vec<bool> = t
+        .cols
+        .iter()
+        .zip(&cells)
+        .map(|((h, _), paths)| {
+            let flags = || paths.iter().filter_map(|p| cx.get(p)).all(|v| matches!(v.as_i64(), Some(0 | 1)));
+            // "Found" may also head a count that is still 0, so the save has to allow no more than 1.
+            let one_at_most = || paths.iter().all(|p| !cx.can_edit(p) || cx.tree.and_then(|t| t.range(p)).is_some_and(|(_, most)| most.as_i64() == Some(1)));
+            YES_NO.contains(h) && flags() && (!MAY_COUNT.contains(h) || one_at_most())
+        })
+        .collect();
+    // A column is as wide as its widest value or choice, so its boxes line up.
+    let widths: Vec<f32> = cells
+        .iter()
+        .map(|paths| {
+            let paths = || paths.iter().map(String::as_str).filter(|p| !cx.get(p).is_some_and(not_set));
+            cx.choice_width(ui, paths()).unwrap_or_else(|| cx.box_width(ui, paths())).max(64.0)
+        })
+        .collect();
+    let codes = named_by_codes(rows.iter().map(|(_, key, key_name)| row_name(cx, key, key_name)).collect::<Vec<_>>().iter().map(String::as_str));
+    // A row's name as stored, in full and as shown.
+    let names_of = |cx: &GameCtx, r: usize, key: &str, key_name: &String| {
+        let raw = row_name(cx, key, key_name);
+        let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
+        let name = without_markup(numbered_row(t, r, table_row_name(t, name)));
+        // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
+        let short = if t.names.iter().any(|(_, n)| *n == name) {
+            name.clone()
+        } else if codes {
+            code_in_words(&name)
+        } else { readable_id(&name).unwrap_or_else(|| short_item_name(&name)) };
+        (raw, name, short)
+    };
+    // Plain words such as "Handgun" and "Rifle" are translated; the game's own names of
+    // items and people stay as they are, also where a few match a word of the editor.
+    let translated = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(r, key, key_name)| names_of(cx, *r, key, key_name).2));
+    let mut longest = 0;
+    let shown: Vec<TableRow> = rows
+        .iter()
+        .map(|(r, key, key_name)| {
+            let (raw, name, short) = names_of(cx, *r, key, key_name);
+            let label = if name.is_empty() { format!("#{}", r + 1) } else if translated { tr_text(&short) } else { short };
+            longest = longest.max(label.chars().count());
+            // The search finds a row by the name it is shown with or by its id.
+            TableRow { key: key.clone(), searched: [label.clone(), name.clone(), raw], label, name: if translated { String::new() } else { name } }
+        })
+        .collect();
+    let font = egui::TextStyle::Body.resolve(ui.style());
+    let name_width = shown.iter().map(|r| ui.fonts(|f| f.layout_no_wrap(r.label.clone(), font.clone(), Color32::WHITE).size().x)).fold(0.0, f32::max);
+    let texts = cells.iter().map(|paths| cx.text_width(ui, paths.iter().map(String::as_str))).collect();
+    let inside = cells.iter().flatten().all(|p| p.starts_with(t_path));
+    let edited = (!inside || cx.modified(t_path)) && cells.iter().flatten().any(|p| cx.modified(p));
+    Some(TableData { path, rows, shown, used, mixed, yes_no, widths, longest, name_width, texts, edited })
+}
+
+/// A row of a list of names and counts: where its value is and the name shown.
+struct ListRow {
+    path: String,
+    label: String,
+    /// What the filter looks at.
+    searched: [String; 3],
+}
+
+/// What a list shows, worked out from every row of it.
+struct ListData {
+    shown: Vec<ListRow>,
+    /// The width of the widest name.
+    name_width: f32,
+    /// A value of it was changed since the save was opened.
+    edited: bool,
+}
+
+fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
+    let list = entries(cx, l);
+    // The Pixel Remasters share one screen, but an item's id means something else in each game.
+    let ffpr = (s.name == "Final Fantasy Pixel Remaster (I-VI)").then(|| crate::fmt::ffpr_names::which_game(cx.root)).flatten();
+    let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));
+    // Names the game gives its own items are left as they are rather than translating
+    // the few that match a word of the editor.
+    let codes = matches!(l.shape, Shape::Map) && l.names.is_empty() && named_by_codes(list.iter().map(|(id, _)| id.as_str()));
+    let name_of = |id: &str| if codes { code_in_words(id) } else { name_of(l, id) };
+    let translated = ffpr.is_none() && crate::i18n::current_index() != 0 && l.names.len() <= 100 && mostly_words(list.iter().map(|(id, _)| name_of(id)));
+    let label = |name: &str| -> String { if translated { tr_text(name) } else { name.to_string() } };
+    let mut shown: Vec<ListRow> = list
+        .iter()
+        .map(|(id, p)| {
+            let name = named(id).map_or_else(|| name_of(id), str::to_string);
+            let label = label(&name);
+            ListRow { path: p.clone(), searched: [label.clone(), name, id.clone()], label }
+        })
+        .collect();
+    // A to Z, as the other lists of names are; entries without a name of their
+    // own ("Item 302") after the named ones. Each list keeps its rows in place
+    // while it is edited, as names don't change.
+    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && (id.parse::<f64>().is_ok() || is_hex_id(id)) && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
+    shown.sort_by(|a, b| unnamed.contains(a.path.as_str()).cmp(&unnamed.contains(b.path.as_str())).then_with(|| natural_cmp(&a.label, &b.label)));
+    let font = egui::TextStyle::Body.resolve(ui.style());
+    let name_width = shown.iter().map(|r| ui.fonts(|f| f.layout_no_wrap(r.label.clone(), font.clone(), Color32::WHITE).size().x)).fold(0.0, f32::max);
+    let edited = shown.iter().any(|r| cx.modified(&r.path));
+    ListData { shown, name_width, edited }
 }
 
 fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
@@ -1592,68 +1812,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     for second in [false, true] {
         if second == lists_first {
             for (ti, t) in s.tables.iter().enumerate() {
-                // Rows of an array are numbered; rows of an object (the nodes of a text save, or the
-                // named records of a binary one) are its keys, which name the row when `name` is empty.
-                let nested = nested_rows(cx.root, t.path);
-                let t_path = nested.as_ref().map_or_else(|| resolve(cx.root, t.path), |(base, _)| base.clone());
-                let t_path = t_path.as_str();
-                let rows: Vec<(String, String)> = match cx.get(t_path) {
-                    Some(_) if nested.is_some() => {
-                        // A record is named by its own key; array entries are only numbered.
-                        let named = |key: String| {
-                            let own = key.rsplit('/').next().filter(|k| k.parse::<usize>().is_err()).unwrap_or_default();
-                            let own = own.replace("~1", "/").replace("~0", "~");
-                            (key, own)
-                        };
-                        nested.map(|(_, rows)| rows).unwrap_or_default().into_iter().map(named).collect()
-                    }
-                    Some(Value::Array(a)) => (0..a.len()).map(|i| (i.to_string(), String::new())).collect(),
-                    Some(Value::Object(o)) if !o.is_empty() && o.iter().all(|(k, v)| v.is_object() && !k.starts_with('@')) => {
-                        o.keys().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
-                    }
-                    // Records among plain values (Nuclear Throne's per-character stats beside its play time).
-                    Some(Value::Object(o)) if !o.keys().any(|k| k.starts_with('@')) && o.values().any(Value::is_object) => {
-                        o.iter().filter(|(_, v)| v.is_object()).map(|(k, _)| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
-                    }
-                    // Records that are plain lists, each with a number and a known name (Dark Deity).
-                    Some(Value::Object(o)) if !t.names.is_empty() && !o.is_empty() && o.values().all(Value::is_array) => {
-                        let mut keys: Vec<&String> = o.keys().collect();
-                        keys.sort_by_key(|k| k.parse::<u32>().unwrap_or(u32::MAX));
-                        keys.into_iter().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
-                    }
-                    // Plain values by name (times each relic was taken), shown in a column of their own.
-                    Some(Value::Object(o)) if t.cols.iter().all(|c| c.1.is_empty()) && !o.values().any(|v| v.is_object() || v.is_array()) => {
-                        o.keys().map(|k| (crate::json_view::pointer_escape(k), k.clone())).collect()
-                    }
-                    // A lone XML element (one hired crew member) is a single row.
-                    Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
-                    _ => Vec::new(),
-                };
-                // The raw name text of a row (its id before any name table), which `only` is matched against.
-                let row_name = |cx: &GameCtx, key: &str, key_name: &String| -> String {
-                    if t.name.is_empty() {
-                        key_name.clone()
-                    } else {
-                        t.name.iter().filter_map(|k| cx.text(&name_path(cx.root, t_path, key, k))).collect::<Vec<_>>().join(" ")
-                    }
-                };
-                let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(r, (key, key_name))| {
-                        // `only` may give the row's id or the name it is shown with, or `#2` for the second row of rows without either.
-                        let raw = row_name(cx, key, key_name);
-                        let shown = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
-                        let shown = table_row_name(t, shown);
-                        let shown = if raw.is_empty() { format!("#{}", r + 1) } else { shown };
-                        only_keeps(t.only, &[&raw, &shown])
-                    }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
-                // A row none of the columns has a value for (a truck's chassis among its guns) is left out.
-                let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| t.cols.iter().any(|(_, k)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k))).is_some())).collect();
-                let n = rows.len();
-                // A column no row has a value in (a Balatro stake no deck has won at) is left out
-                // rather than shown as an empty heading that widens the table.
-                let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
-                if n == 0 || used.is_empty() && !t.cols.is_empty() {
-                    continue;
-                }
+                let Some(data) = &*long_rows::kept(ui, egui::Id::new(("simple_table_data", i, ti)), || table_data(ui, cx, s, t)) else { continue };
+                let TableData { rows, .. } = data;
+                let (t_path, n) = (data.path.as_str(), rows.len());
                 panel(ui, &format!("{} ({n})", tr_text(t.title)), |ui| {
                     if lists_first && t.path == "/Skills" {
                         equip_all_skills(ui, cx, t_path, &rows.iter().map(|(_, k, n)| (k.clone(), n.clone())).collect::<Vec<_>>());
@@ -1682,73 +1843,12 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     let q = filter(ui, &format!("t{i}/{ti}"), n);
                     // A table wider than the window scrolls sideways; a solid bar (only when it overflows) shows that more is there.
                     ui.style_mut().spacing.scroll = crate::widgets::solid_bar();
-                    // Small numbers get −/+ and big ones don't. A column with both gets none, so its
-                    // boxes line up, and neither do its sisters with the same limit (six skills up to 20,000).
-                    let kinds: Vec<(bool, Option<String>)> = t
-                        .cols
-                        .iter()
-                        .map(|(_, k)| {
-                            let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
-                            let nums: Vec<bool> = paths.iter().filter_map(|p| cx.get(p)).filter(|v| v.is_number() && !not_set(v)).map(crate::widgets::steps).collect();
-                            let cap = paths.first().and_then(|p| crate::widgets::cap_shown(cx.tree, p)).map(|(_, text)| text);
-                            (nums.iter().any(|&b| b) && nums.iter().any(|&b| !b), cap)
-                        })
-                        .collect();
-                    let mixed: Vec<bool> = kinds.iter().map(|(m, cap)| *m || (cap.is_some() && kinds.iter().any(|(m, c)| *m && c == cap))).collect();
-                    let yes_no: Vec<bool> = t
-                        .cols
-                        .iter()
-                        .map(|(h, k)| {
-                            let cells = || rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k)));
-                            let flags = || cells().filter_map(|p| cx.get(&p)).all(|v| matches!(v.as_i64(), Some(0 | 1)));
-                            // "Found" may also head a count that is still 0, so the save has to allow no more than 1.
-                            let one_at_most = || cells().all(|p| !cx.can_edit(&p) || cx.tree.and_then(|t| t.range(&p)).is_some_and(|(_, most)| most.as_i64() == Some(1)));
-                            YES_NO.contains(h) && flags() && (!MAY_COUNT.contains(h) || one_at_most())
-                        })
-                        .collect();
-                    // A column is as wide as its widest value or choice, so its boxes line up.
-                    let widths: Vec<f32> = t
-                        .cols
-                        .iter()
-                        .map(|(_, k)| {
-                            let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
-                            let paths = || paths.iter().map(String::as_str).filter(|p| !cx.get(p).is_some_and(not_set));
-                            cx.choice_width(ui, paths()).unwrap_or_else(|| cx.box_width(ui, paths())).max(64.0)
-                        })
-                        .collect();
-                    let codes = named_by_codes(rows.iter().map(|(_, key, key_name)| row_name(cx, key, key_name)).collect::<Vec<_>>().iter().map(String::as_str));
-                    // A row's name as stored, in full and as shown.
-                    let names_of = |cx: &GameCtx, r: usize, key: &str, key_name: &String| {
-                        let raw = row_name(cx, key, key_name);
-                        let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
-                        let name = without_markup(numbered_row(t, r, table_row_name(t, name)));
-                        // A name from the table is shown whole: "S.T.A.R.S. Badge" is no class path.
-                        let short = if t.names.iter().any(|(_, n)| *n == name) {
-                            name.clone()
-                        } else if codes {
-                            code_in_words(&name)
-                        } else { readable_id(&name).unwrap_or_else(|| short_item_name(&name)) };
-                        (raw, name, short)
-                    };
-                    // Plain words such as "Handgun" and "Rifle" are translated; the game's own names of
-                    // items and people stay as they are, also where a few match a word of the editor.
-                    let translated = crate::i18n::current_index() != 0 && mostly_words(rows.iter().map(|(r, key, key_name)| names_of(cx, *r, key, key_name).2));
-                    let mut longest = 0;
-                    let shown: Vec<TableRow> = rows
-                        .iter()
-                        .filter_map(|(r, key, key_name)| {
-                            let (raw, name, short) = names_of(cx, *r, key, key_name);
-                            let label = if name.is_empty() { format!("#{}", r + 1) } else if translated { tr_text(&short) } else { short };
-                            longest = longest.max(label.chars().count());
-                            // The search finds a row by the name it is shown with or by its id.
-                            if !q.is_empty() && ![&label, &name, &raw].iter().any(|t| t.to_lowercase().contains(&q)) {
-                                return None;
-                            }
-                            Some(TableRow { key: key.clone(), label, name: if translated { String::new() } else { name } })
-                        })
-                        .collect();
+                    let shown: Vec<&TableRow> = data.shown.iter().filter(|r| q.is_empty() || r.searched.iter().any(|t| t.to_lowercase().contains(&q))).collect();
+                    if data.edited {
+                        super::note_edited(ui);
+                    }
                     let head_key = format!("simple_table/{i}/{ti}");
-                    let grid = TableGrid { id: egui::Id::new(("simple_table", i, ti)), head_key: &head_key, path: t_path, cols: t.cols, used: &used, mixed: &mixed, yes_no: &yes_no, widths: &widths, longest };
+                    let grid = TableGrid { id: egui::Id::new(("simple_table", i, ti)), head_key: &head_key, path: t_path, cols: t.cols, used: &data.used, mixed: &data.mixed, yes_no: &data.yes_no, widths: &data.widths, longest: data.longest, name_width: data.name_width, texts: &data.texts, q: &q };
                     let area = crate::widgets::ListBox::show_list(egui::ScrollArea::both(), ui, ("simple_table_scroll", i, ti), 520.0, |ui| grid.show(ui, cx, &shown, q.is_empty()));
                     crate::widgets::sticky_headers(ui, &head_key, area.inner_rect);
                 });
@@ -1790,8 +1890,8 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     owned::show(ui, cx, i, li, l);
                     continue;
                 }
-                let list = entries(cx, l);
-                if list.is_empty() {
+                let data = long_rows::kept(ui, egui::Id::new(("simple_list_data", i, li)), || list_data(ui, cx, s, l));
+                if data.shown.is_empty() {
                     continue;
                 }
                 panel(ui, crate::i18n::tr_any(l.title), |ui| {
@@ -1812,46 +1912,40 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if s.name == "Monster Hunter Wilds" {
                         super::mhwilds::add_item(ui, cx, l);
                     }
-                    let q = filter(ui, &format!("{i}/{li}"), list.len());
-                    // The Pixel Remasters share one screen, but an item's id means something else in each game.
-                    let ffpr = (s.name == "Final Fantasy Pixel Remaster (I-VI)").then(|| crate::fmt::ffpr_names::which_game(cx.root)).flatten();
-                    let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));
-                    // Names the game gives its own items are left as they are rather than translating
-                    // the few that match a word of the editor.
-                    let codes = matches!(l.shape, Shape::Map) && l.names.is_empty() && named_by_codes(list.iter().map(|(id, _)| id.as_str()));
-                    let name_of = |id: &str| if codes { code_in_words(id) } else { name_of(l, id) };
-                    let translated = ffpr.is_none() && crate::i18n::current_index() != 0 && l.names.len() <= 100 && mostly_words(list.iter().map(|(id, _)| name_of(id)));
-                    let label = |name: &str| -> String { if translated { tr_text(name) } else { name.to_string() } };
-                    let mut shown: Vec<(String, &String)> = list
-                        .iter()
-                        .map(|(id, p)| (id, named(id).map_or_else(|| name_of(id), str::to_string), p))
-                        .filter(|(id, name, _)| q.is_empty() || name.to_lowercase().contains(&q) || label(name).to_lowercase().contains(&q) || id.to_lowercase().contains(&q))
-                        .map(|(_, name, p)| (label(&name), p))
-                        .collect();
-                    // A to Z, as the other lists of names are; entries without a name of their
-                    // own ("Item 302") after the named ones. Each list keeps its rows in place
-                    // while it is edited, as names don't change.
-                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| (ffpr.is_some() || !l.names.is_empty()) && (id.parse::<f64>().is_ok() || is_hex_id(id)) && named(id).is_none() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
-                    shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
+                    let q = filter(ui, &format!("{i}/{li}"), data.shown.len());
+                    let shown: Vec<&ListRow> = data.shown.iter().filter(|r| q.is_empty() || r.searched.iter().any(|t| t.to_lowercase().contains(&q))).collect();
+                    if data.edited {
+                        super::note_edited(ui);
+                    }
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty;
                     // a long one scrolls in a box of steady size, as the other screens' lists do.
                     crate::widgets::ListBox::show_list(egui::ScrollArea::vertical(), ui, ("simple_list_box", i, li), 420.0, |ui| super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                         // A long item name is held to the room left of its box and wraps (on a desktop too,
                         // where it otherwise left the panel one half-empty column).
-                        let grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
-                        grid.show(ui, |ui| {
-                            for (name, p) in &shown[range] {
-                                cx.label_as_is(ui, name, p);
+                        const GAP: [f32; 2] = [14.0, 4.0];
+                        let id = egui::Id::new(("simple_list", i, li, col));
+                        let room = (ui.available_width() - 110.0 - GAP[0] - 84.0).max(90.0);
+                        egui::Grid::new(id).num_columns(2).spacing(GAP).max_col_width(room).show(ui, |ui| {
+                            let rows = &shown[range];
+                            let mut long = LongRows::new(ui, id, (rows.len(), 2), GAP, &[data.name_width.min(room)], (&q, room.round() as i32, crate::i18n::current().code));
+                            for (r, ListRow { label, path, .. }) in rows.iter().enumerate() {
+                                if long.skip(ui, r) {
+                                    continue;
+                                }
+                                cx.label_as_is(ui, label, path);
+                                long.cell(ui);
                                 let n = cx.edits.len();
-                                ui.horizontal(|ui| cx.editor(ui, p, 110.0));
+                                ui.horizontal(|ui| cx.editor(ui, path, 110.0));
+                                long.cell(ui);
                                 if cx.edits.len() > n {
                                     if let Some((_, v)) = cx.edits.last().cloned() {
                                         cx.edits.pop();
-                                        set_count(cx, l, p, v);
+                                        set_count(cx, l, path, v);
                                     }
                                 }
-                                ui.end_row();
+                                long.end_row(ui, r);
                             }
+                            long.finish(ui);
                         });
                     }));
                 });

@@ -7,5 +7,5 @@ subtitle = 'Slot0.sav (one file per slot) from AppData\Local\CosmicShake\Saved\S
 tiles = [
     ["Jelly", "/PersistentPlayerData/JellyBeans"],
     ["Gold doubloons", "/PersistentPlayerData/Doubloons"],
-    ["Maximum health", "/PersistentPlayerData/MaxHealth"],
+    ["Max health", "/PersistentPlayerData/MaxHealth"],
 ]

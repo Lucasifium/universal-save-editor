@@ -40,7 +40,7 @@ rows = [
     ["Damage", "/0/value/LevelForUpgrades/0"],
     ["Pickup radius", "/0/value/LevelForUpgrades/1"],
     ["Revive speed", "/0/value/LevelForUpgrades/2"],
-    ["Maximum health", "/0/value/LevelForUpgrades/3"],
+    ["Max health", "/0/value/LevelForUpgrades/3"],
     ["Critical damage", "/0/value/LevelForUpgrades/4"],
     ["XP gain", "/0/value/LevelForUpgrades/5"],
     ["Revive zone size", "/0/value/LevelForUpgrades/6"],

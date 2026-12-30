@@ -14,9 +14,9 @@ rows = [
     ["Coins", "/saveData/players/0/playerCurrentGold"],
     ["Merits", "/saveData/players/0/playerCurrentMeritPoint"],
     ["Stamina", "/saveData/players/0/playerStatistics/EC_PlayerStatistic::Stamina/currentValue"],
-    ["Maximum stamina", "/saveData/players/0/playerStatistics/EC_PlayerStatistic::Stamina/maximumValue"],
+    ["Max stamina", "/saveData/players/0/playerStatistics/EC_PlayerStatistic::Stamina/maximumValue"],
     ["Health", "/saveData/players/0/playerStatistics/EC_PlayerStatistic::Health/currentValue"],
-    ["Maximum health", "/saveData/players/0/playerStatistics/EC_PlayerStatistic::Health/maximumValue"],
+    ["Max health", "/saveData/players/0/playerStatistics/EC_PlayerStatistic::Health/maximumValue"],
     ["Enchantment points", "/saveData/players/0/enchantmentSaveData/enchantmentPoint"],
     ["Arcade tickets", "/saveData/players/0/arcadeData/currentTicketCount"],
 ]

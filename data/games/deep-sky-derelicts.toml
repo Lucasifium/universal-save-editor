@@ -14,7 +14,7 @@ title = "Mothership"
 rows = [
     ["Credits", "/State/Credits"],
     ["Energy", "/State/Energy"],
-    ["Maximum energy", "/State/MaxEnergy"],
+    ["Max energy", "/State/MaxEnergy"],
 ]
 
 [[tables]]

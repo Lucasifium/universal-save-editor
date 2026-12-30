@@ -7,7 +7,7 @@ tiles = [["Level", "/level"], ["Mana", "/manaItarus"], ["Diggers' souls", "/arch
 
 [[sections]]
 title = "Necromancer"
-rows = [["Level", "/level"], ["Experience", "/exp"], ["Mana", "/manaItarus"], ["Maximum mana", "/maximumManaIratus"], ["Diggers' souls", "/architectResource"]]
+rows = [["Level", "/level"], ["Experience", "/exp"], ["Mana", "/manaItarus"], ["Max mana", "/maximumManaIratus"], ["Diggers' souls", "/architectResource"]]
 
 [[tables]]
 title = "Minions"

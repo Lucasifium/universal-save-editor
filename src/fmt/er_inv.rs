@@ -132,7 +132,7 @@ fn counts(d: &[u8], count_at: usize, used: usize) -> bool {
     (used..=used + 8).contains(&(le32_or_0(d, count_at) as usize))
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
 enum Kind {
     Good,
     Weapon,
@@ -432,6 +432,8 @@ pub struct Inventory {
     known_spells: Arc<Vec<String>>,
     /// Leaves after the extras'.
     worn: Vec<WornSlot>,
+    /// What the carried items are called there, by their place in the file.
+    worn_labels: OnceLock<HashMap<usize, String>>,
     /// The places that can be left empty.
     bare: BTreeSet<usize>,
 }
@@ -751,6 +753,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         worn_ids: loc.refill_at + 4 + 8 * le32_or_0(d, loc.refill_at) as usize,
         known_spells: Arc::new(vec![]),
         worn: vec![],
+        worn_labels: OnceLock::new(),
         bare: BTreeSet::new(),
     };
     let ga = table.map(|t| t.0).unwrap_or_default();
@@ -2006,7 +2009,7 @@ impl Inventory {
     }
 
     /// What a carried item is called in the equipment slots: its slot tells copies apart.
-    fn worn_label(&self, row: &Row) -> String {
+    fn worn_label<'a>(&'a self, row: &'a Row) -> &'a str {
         let title = |r: &Row| match (r.kind, r.ga) {
             (Kind::Weapon, Some(g)) => {
                 let (level, aff) = (g.id % 100, ((g.id / 100) % 100) as usize);
@@ -2015,12 +2018,20 @@ impl Inventory {
             }
             _ => r.orig_name.clone(),
         };
-        let t = title(row);
-        if self.rows.iter().any(|r| r.list == 0 && r.kind == row.kind && r.off != row.off && r.handle.is_some() && title(r) == t) {
-            format!("{t} (Slot {})", (row.off - self.lists[0].start) / ENTRY + 1)
-        } else {
-            t
-        }
+        let labels = self.worn_labels.get_or_init(|| {
+            let carried = |r: &Row| r.list == 0 && r.handle.is_some();
+            let mut copies: HashMap<(Kind, String), usize> = HashMap::new();
+            for r in self.rows.iter().filter(|r| carried(r)) {
+                *copies.entry((r.kind, title(r))).or_default() += 1;
+            }
+            let label = |r: &Row| {
+                let t = title(r);
+                let others = copies.get(&(r.kind, t.clone())).copied().unwrap_or(0) - usize::from(carried(r));
+                if others > 0 { format!("{t} (Slot {})", (r.off - self.lists[0].start) / ENTRY + 1) } else { t }
+            };
+            self.rows.iter().filter(|r| r.list == 0).map(|r| (r.off, label(r))).collect()
+        });
+        labels.get(&row.off).map_or(row.orig_name.as_str(), String::as_str)
     }
 
     /// The equipment slots, when every copy of them agrees with the items carried.
@@ -2056,7 +2067,7 @@ impl Inventory {
             let bare = matches!(h, 0 | u32::MAX) || table.get(&h).is_some_and(|g| is_bare(g.id));
             let orig = match row {
                 _ if bare => EMPTY.to_string(),
-                Some(r) => self.worn_label(r),
+                Some(r) => self.worn_label(r).to_string(),
                 None => return,
             };
             let ptr = format!("/Equipment/{name}");
@@ -2103,9 +2114,9 @@ impl Inventory {
                 let id = |r: &Row| r.handle.unwrap_or(0) & 0x0FFF_FFFF;
                 r.kind != Kind::Talisman || !taken.iter().any(|t| t.kind == Kind::Talisman && same_kind(id(t), id(r)))
             })
-            .map(|r| self.worn_label(r))
+            .map(|r| self.worn_label(r).to_string())
             .collect();
-        all.sort_by_key(|n| n.to_lowercase());
+        all.sort_by_cached_key(|n| n.to_lowercase());
         if w.orig == EMPTY || self.bare.contains(&w.place) {
             all.insert(0, EMPTY.into());
         }

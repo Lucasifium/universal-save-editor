@@ -23,5 +23,5 @@ rows = [
     ["Enemies defeated", "/SaveData/EnemyKillCount_44_B5DD99A84A90233FAB21F5B0D019FD4D"],
     ["Dungeons cleared", "/SaveData/DungeonCount_54_7F7EA0BE46604B07C1C02BB020F9DAAA"],
     ["Longest combo", "/SaveData/MaxComboCount_46_083F62E542E1A1CBE8EC9EA7F39EDC27"],
-    ["Time played (seconds)", "/SaveData/PlayTime_57_DD4EA3E4437F09E1E29692A3BAB8A3DB"],
+    ["Play time (seconds)", "/SaveData/PlayTime_57_DD4EA3E4437F09E1E29692A3BAB8A3DB"],
 ]

@@ -10,7 +10,7 @@ tiles = [["Gold", "/Hero/Gold"], ["Glory", "/Hero/Glory"]]
 title = "Hero"
 rows = [
     ["Health", "/Hero/Health"],
-    ["Maximum health", "/Hero/Maximum health"],
+    ["Max health", "/Hero/Maximum health"],
     ["Gold", "/Hero/Gold"],
     ["Glory", "/Hero/Glory"],
     ["Soul", "/Hero/Soul"],

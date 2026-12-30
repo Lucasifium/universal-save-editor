@@ -52,7 +52,7 @@ path = "/Inventory/Ranged weapons"
 shape = "map"
 
 [[lists]]
-title = "Clothing and armour"
+title = "Clothing and armor"
 path = "/Inventory/Clothing and armour"
 shape = "map"
 

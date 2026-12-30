@@ -14,7 +14,7 @@ title = "Ship"
 rows = [
     ["Experience", "/PlayerExperience"],
     ["Level", "/PlayerLevel"],
-    ["Maximum hull", "/HullMaxValue"],
+    ["Max hull", "/HullMaxValue"],
     ["Hull repair rate", "/HullRegenRate"],
     ["Maximum shield", "/ShieldMaxValue"],
     ["Shield recharge rate", "/ShieldRegenRate"],

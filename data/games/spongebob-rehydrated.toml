@@ -14,7 +14,7 @@ tiles = [
 title = "Health"
 rows = [
     ["Health", "/PlayerStats/Health"],
-    ["Maximum health", "/PlayerStats/MaxHealth"],
+    ["Max health", "/PlayerStats/MaxHealth"],
 ]
 
 [[tables]]

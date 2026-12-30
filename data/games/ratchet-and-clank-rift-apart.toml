@@ -8,7 +8,7 @@ tiles = [
     ["Bolts collected", "/General/CareerBolts"],
     ["Bolts spent", "/General/SpentBolts"],
     ["Raritanium collected", "/General/CareerRaritanium"],
-    ["Play time (s)", "/General/Playtime"],
+    ["Play time (seconds)", "/General/Playtime"],
 ]
 
 [[sections]]

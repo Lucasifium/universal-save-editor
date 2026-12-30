@@ -21,7 +21,7 @@ cols = [
     ["Growth points", "/NurturePoint"],
     ["Life level", "/LifeLevel"],
     ["Power level", "/PowLevel"],
-    ["Defence level", "/DefLevel"],
+    ["Defense level", "/DefLevel"],
     ["Speed level", "/SpdLevel"],
 ]
 names = [

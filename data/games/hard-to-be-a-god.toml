@@ -16,9 +16,9 @@ rows = [
     ["Experience", "/Root/hero/rpg/params/@xp"],
     ["Skill points", "/Root/hero/rpg/params/@sp"],
     ["Health", "/Root/hero/rpg/params/@hp"],
-    ["Maximum health", "/Root/hero/rpg/params/@max_hp"],
+    ["Max health", "/Root/hero/rpg/params/@max_hp"],
     ["Energy", "/Root/hero/rpg/params/@ep"],
-    ["Maximum energy", "/Root/hero/rpg/params/@max_ep"],
+    ["Max energy", "/Root/hero/rpg/params/@max_ep"],
 ]
 
 [[sections]]

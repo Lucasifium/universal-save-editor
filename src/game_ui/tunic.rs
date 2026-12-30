@@ -11,7 +11,7 @@ const PLACES: i64 = 4;
 
 /// What each upgrade raises, in the order of `LEVELS` and `RELICS`.
 fn stats() -> [&'static str; 6] {
-    [tr("Attack"), tr("Defence"), tr("Potions"), tr("Health"), tr("Stamina"), tr("Magic")]
+    [tr("Attack"), tr("Defense"), tr("Potions"), tr("Health"), tr("Stamina"), tr("Magic")]
 }
 
 /// A tick box, with its name beside it when `shown`.

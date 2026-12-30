@@ -13,6 +13,6 @@ tiles = [
 title = "Bard"
 rows = [
     ["Health", "/Health"],
-    ["Maximum health", "/Maximum health"],
+    ["Max health", "/Maximum health"],
     ["Mana", "/Mana"],
 ]

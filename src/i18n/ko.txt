@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = 필사본
 
-Maximum hull
+Max hull
 = 최대 선체
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= 최대 마력
-
 Current save
 = 현재 저장
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = 마케팅
-
-Maximum stamina
-= 최대 지구력
 
 Mini-Qwasas
 = 미니 콰사
@@ -20412,9 +20406,6 @@ Max this character
 Max upgrade materials ({0})
 = 강화 재료 최대로 ({0})
 
-Maximum health
-= 최대 체력
-
 Maximum loan
 = 최대 대출금
 
@@ -21212,9 +21203,6 @@ Platform
 
 Play time (frames, 60 a second)
 = 플레이 시간 (프레임, 초당 60)
-
-Play time (s)
-= 플레이 시간 (초)
 
 Play time (ticks)
 = 플레이 시간 (틱)
@@ -34960,9 +34948,6 @@ Healing charges
 Level points
 = 레벨 포인트
 
-Maximum energy
-= 최대 에너지
-
 Maximum healing charges
 = 최대 치유 횟수
 
@@ -34977,9 +34962,6 @@ Synergy
 
 Thirty-Four
 = Thirty-Four
-
-Time played (seconds)
-= 플레이 시간(초)
 
 Watcher
 = Watcher
@@ -43386,7 +43368,7 @@ Blue hexagons
 Bombs and keys
 = 폭탄과 열쇠
 
-Defence (Effigy)
+Defense (Effigy)
 = 방어(우상)
 
 Firebombs
@@ -47051,18 +47033,6 @@ Flower points (max)
 Magic Defense
 = 마법 방어
 
-Slot 1 party
-= 슬롯 1: 파티
-
-Slot 2 party
-= 슬롯 2: 파티
-
-Slot 3 party
-= 슬롯 3: 파티
-
-Slot 4 party
-= 슬롯 4: 파티
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = SNES 에뮬레이터의 .srm / .sav 세이브입니다. 사용 중인 슬롯마다 코인, 개구리 코인, 플라워 포인트, Star Pieces, 각 파티원의 레벨, 경험치, HP, 능력치를 다룹니다.
 
@@ -47993,7 +47963,7 @@ Melee weapons
 Ranged weapons
 = 원거리 무기
 
-Clothing and armour
+Clothing and armor
 = 의복과 방어구
 
 Horse gear
@@ -51784,7 +51754,7 @@ Line {0}, column {1}: {2}
 = {0}(계정 {1})
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = 염색 색상
 
 Enchantment level
@@ -71603,7 +71573,7 @@ D scrolls
 Data points
 = 데이터 포인트
 
-Defence upgrades
+Defense upgrades
 = 방어 강화
 
 Drakkan
@@ -76076,9 +76046,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (타이틀 ID 0100BDC00A664000). 각 라이더의 육성 포인트와 레벨. 먼저 게임을 종료하세요.
-
-Defence level
-= 방어 레벨
 
 Rider {0}
 = 라이더 {0}

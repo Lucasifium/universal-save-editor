@@ -705,7 +705,7 @@ pub(super) const MDREAD: Spec = Spec {
     sections: &[Section {
         title: "Samus",
         rows: &[
-            ("Maximum energy", "/Samus/Maximum energy"), ("Maximum missiles", "/Samus/Maximum missiles"), ("Maximum Power Bombs", "/Samus/Maximum Power Bombs"),
+            ("Max energy", "/Samus/Maximum energy"), ("Maximum missiles", "/Samus/Maximum missiles"), ("Maximum Power Bombs", "/Samus/Maximum Power Bombs"),
             ("Area", "/Samus/Area"), ("Play time (seconds)", "/Samus/Play time (seconds)"),
         ],
     }],

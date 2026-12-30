@@ -2927,7 +2927,7 @@ Laser damage
 Manuscripts
 = Manuscritos
 
-Maximum hull
+Max hull
 = Casco máximo
 
 Maximum shield
@@ -9555,9 +9555,6 @@ Weapon shards
 Fritzy
 = Fritzy
 
-Maximum magic
-= Magia máxima
-
 Current save
 = Save atual
 
@@ -10036,9 +10033,6 @@ Management
 
 Marketing
 = Marketing
-
-Maximum stamina
-= Vigor máximo
 
 Mini-Qwasas
 = Mini-Qwasas
@@ -15512,7 +15506,7 @@ Life gauge
 = Barra de vida
 
 Max health
-= Vida máxima
+= Vida máx.
 
 Skill points from levels
 = Pontos de habilidade dos níveis
@@ -20430,9 +20424,6 @@ Max this character
 Max upgrade materials ({0})
 = Materiais de upgrade máx. ({0})
 
-Maximum health
-= Vida máxima
-
 Maximum loan
 = Empréstimo máximo
 
@@ -21230,9 +21221,6 @@ Platform
 
 Play time (frames, 60 a second)
 = Tempo de jogo (quadros, 60 por segundo)
-
-Play time (s)
-= Tempo de jogo (s)
 
 Play time (ticks)
 = Tempo de jogo (ticks)
@@ -34966,9 +34954,6 @@ Healing charges
 Level points
 = Pontos de nível
 
-Maximum energy
-= Energia máxima
-
 Maximum healing charges
 = Cargas de cura máximas
 
@@ -34983,9 +34968,6 @@ Synergy
 
 Thirty-Four
 = Trinta e Quatro
-
-Time played (seconds)
-= Tempo jogado (segundos)
 
 Watcher
 = Vigia
@@ -43385,7 +43367,7 @@ Blue hexagons
 Bombs and keys
 = Bombas e chaves
 
-Defence (Effigy)
+Defense (Effigy)
 = Defesa (Efígie)
 
 Firebombs
@@ -47050,18 +47032,6 @@ Flower points (max)
 Magic Defense
 = Defesa mágica
 
-Slot 1 party
-= Slot 1: Grupo
-
-Slot 2 party
-= Slot 2: Grupo
-
-Slot 3 party
-= Slot 3: Grupo
-
-Slot 4 party
-= Slot 4: Grupo
-
 A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
 = Um save .srm / .sav de um emulador de SNES. Para cada slot usado: moedas, moedas de sapo, pontos de flor e pedaços de estrela, além do nível, da experiência, do HP e dos atributos de cada membro do grupo.
 
@@ -47992,7 +47962,7 @@ Melee weapons
 Ranged weapons
 = Armas de longo alcance
 
-Clothing and armour
+Clothing and armor
 = Roupas e armaduras
 
 Horse gear
@@ -51783,7 +51753,7 @@ Line {0}, column {1}: {2}
 = {0} (conta {1})
 
 # src/fmt/totk.rs
-Dye colour
+Dye color
 = Cor do tingimento
 
 Enchantment level
@@ -71636,7 +71606,7 @@ D scrolls
 Data points
 = Pontos de dados
 
-Defence upgrades
+Defense upgrades
 = Melhorias de defesa
 
 Drakkan
@@ -76109,9 +76079,6 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Pontos de evolução e níveis de cada Rider. Feche o jogo primeiro.
-
-Defence level
-= Nível de defesa
 
 Rider {0}
 = Rider {0}
@@ -85906,7 +85873,7 @@ Character trophies
 = Troféus dos personagens
 
 Max soul
-= Alma máxima
+= Alma máx.
 
 Money (cents)
 = Dinheiro (centavos)

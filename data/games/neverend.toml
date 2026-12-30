@@ -16,7 +16,7 @@ rows = [
     ["Experience", "/character/HERO/experience"],
     ["Experience for the next level", "/character/HERO/next-level-experience"],
     ["Health", "/character/HERO/hp"],
-    ["Maximum health", "/character/HERO/max-hp"],
+    ["Max health", "/character/HERO/max-hp"],
 ]
 
 [[sections]]

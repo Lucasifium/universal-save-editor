@@ -14,7 +14,7 @@ tiles = [
 [[sections]]
 title = "Maximums"
 rows = [
-    ["Maximum health", "/gameData/@maxHealth"],
+    ["Max health", "/gameData/@maxHealth"],
     ["Maximum balloons", "/gameData/@maxBalloons"],
-    ["Maximum magic", "/gameData/@maxMp"],
+    ["Max magic", "/gameData/@maxMp"],
 ]

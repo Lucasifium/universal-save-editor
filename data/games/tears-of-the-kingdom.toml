@@ -368,7 +368,7 @@ name = ["/Item"]
 cols = [["Durability", "/Durability"], ["Bonus", "/Bonus"], ["Bonus value", "/Bonus value"], ["Fused with", "/Fused with"]]
 
 [[tables]]
-title = "Armour"
+title = "Armor"
 path = "/Armour"
 name = ["/Item"]
-cols = [["Upgrade", "/Upgrade"], ["Dye colour", "/Dye colour"]]
+cols = [["Upgrade", "/Upgrade"], ["Dye color", "/Dye colour"]]
