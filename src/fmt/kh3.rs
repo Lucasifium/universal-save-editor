@@ -175,12 +175,15 @@ fn addable(id: u16) -> bool {
     within(&CONSUMABLES, id) || weapon(id) || within(&EQUIPMENT, id)
 }
 
-/// The size field of saves from before version 1.09, whose values sit at other places.
+/// The size field of saves from before version 1.09 (PlayStation 4), whose munny totals and
+/// characters sit a little earlier. Items and abilities have other numbers there.
 const OLD_SIZE: usize = 0x94_E8E0;
+const OLD_MUNNY_EARNED: usize = 0x838;
+const OLD_CHAR_BASE: usize = 0x17F8;
 
 /// A plain (decrypted) save, which the game screen reads.
 pub fn looks(d: &[u8]) -> bool {
-    d.len() >= CHAR_BASE + 16 * CHAR_SIZE && &d[..4] == MAGIC && size(d) != OLD_SIZE && crc_ok(d)
+    d.len() >= CHAR_BASE + 16 * CHAR_SIZE && &d[..4] == MAGIC && crc_ok(d)
 }
 
 /// The game screen's values. Munny is kept equal to earned minus spent, as the game checks.
@@ -190,10 +193,19 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
         return Err("not a Kingdom Hearts III save".into());
     }
     let mut b = Builder::new(d);
+    let old = size(d) == OLD_SIZE;
     b.ranged(&["Sora", "Munny"], MUNNY, Kind::U32, 0, 9_999_999);
     b.ranged(&["Sora", "Level"], 0x2C, Kind::U8, 1, 99);
     b.field(&["Sora", "Total EXP"], 0x24, Kind::U32);
     b.field(&["Sora", "Play time (seconds)"], 0x20, Kind::U32);
+    if old {
+        for (i, name) in CHARS.iter().enumerate().take(3) {
+            let base = OLD_CHAR_BASE + i * CHAR_SIZE;
+            b.field(&["Characters", name, "HP"], base + 0x984, Kind::I32);
+            b.field(&["Characters", name, "MP"], base + 0x988, Kind::I32);
+        }
+        return Ok(b.finish(KIND, Checksum::Touched(keep_ledger)));
+    }
     b.field(&["Sora", "Enemies defeated"], 0x70, Kind::U32);
     // The game keeps this count twice.
     if le32(d, 0x504) == le32(d, 0x70) {
@@ -264,6 +276,10 @@ fn keep_ledger(d: &mut Vec<u8>, touched: &[usize]) {
     if touched.contains(&MUNNY) {
         ledger(d);
     }
+    if size(d) == OLD_SIZE {
+        let _ = reseal(d);
+        return;
+    }
     // An added item gets the flags of a newly found one; one set to 0 loses them, so the menu
     // doesn't list it at x0.
     for &(id, _) in super::kh3_tables::ITEMS.iter().filter(|(id, _)| addable(*id)) {
@@ -297,8 +313,10 @@ fn keep_ledger(d: &mut Vec<u8>, touched: &[usize]) {
 
 fn ledger(d: &mut [u8]) {
     let rd = |d: &[u8], at: usize| u32::from_le_bytes(d[at..at + 4].try_into().unwrap());
+    let at = if size(d) == OLD_SIZE { OLD_MUNNY_EARNED } else { MUNNY_EARNED };
     let munny = rd(d, MUNNY);
-    let mut spent = rd(d, MUNNY_SPENT);
+    // The spent total follows the earned one.
+    let mut spent = rd(d, at + 4);
     let earned = match munny.checked_add(spent) {
         Some(e) => e,
         None => {
@@ -306,8 +324,8 @@ fn ledger(d: &mut [u8]) {
             u32::MAX
         }
     };
-    d[MUNNY_EARNED..MUNNY_EARNED + 4].copy_from_slice(&earned.to_le_bytes());
-    d[MUNNY_SPENT..MUNNY_SPENT + 4].copy_from_slice(&spent.to_le_bytes());
+    d[at..at + 4].copy_from_slice(&earned.to_le_bytes());
+    d[at + 4..at + 8].copy_from_slice(&spent.to_le_bytes());
 }
 
 #[cfg(test)]
@@ -388,12 +406,22 @@ mod tests {
     }
 
     #[test]
-    fn the_older_layout_is_not_read() {
+    fn the_older_layout_has_its_own_places() {
         let mut p = vec![0u8; OLD_SIZE + 16];
         p[..4].copy_from_slice(MAGIC);
         p[4..8].copy_from_slice(&(OLD_SIZE as u32).to_le_bytes());
+        for (at, v) in [(MUNNY, 77u32), (OLD_MUNNY_EARNED, 80), (OLD_MUNNY_EARNED + 4, 3), (0x2C, 1), (OLD_CHAR_BASE + 0x984, 100)] {
+            p[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        }
         reseal(&mut p).unwrap();
-        assert!(!looks(&p));
+        let mut doc = parse(&p).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), p);
+        assert_eq!((&doc.view["Sora"]["Munny"], &doc.view["Characters"]["Sora"]["HP"]), (&77.into(), &100.into()));
+        assert!(doc.view.get("Abilities").is_none() && doc.view.get("Items").is_none());
+        doc.set("/Sora/Munny", 5000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((le32(&out, MUNNY), le32(&out, OLD_MUNNY_EARNED), le32(&out, OLD_MUNNY_EARNED + 4)), (5000, 5003, 3));
+        assert!(crc_ok(&out));
     }
 
     #[test]

@@ -59518,6 +59518,21 @@ Place 4
 Place 5
 = 5. sıra
 
+Place 6
+= 6. sıra
+
+Place 7
+= 7. sıra
+
+Place 8
+= 8. sıra
+
+Place 9
+= 9. sıra
+
+Place 10
+= 10. sıra
+
 Poké Flute
 = Poké Flüt
 
@@ -60595,8 +60610,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = %APPDATA%\fheroes2\files\save içinde, fheroes2'nin oluşturduğu bir .sav, .savc, .savh veya .savm dosyası. Her oyuncunun kaynakları, becerileri, orduları ve artefaktlarıyla kahramanlar ve kalelerdeki birlikler. Önce oyunu kapatın.
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= Oyun ekranı: her oyuncunun altını ve kaynakları, her kahramanın deneyimi, özellikleri, büyü puanları, beceri seviyeleri, ordusu ve artefaktları, ayrıca kale garnizonları ve kiralanabilir yaratıklar. fheroes2 kayıtları için
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= Oyun ekranı: her oyuncunun altını ve kaynakları, her kahramanın deneyimi, özellikleri, büyü puanları, beceri seviyeleri, ordusu ve artefaktları, ayrıca kale garnizonları ve kiralanabilir yaratıklar. Orijinal oyunun ve fheroes2'nin kayıtları için
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = Pharaoh veya Pharaoh + Cleopatra'nın Save klasöründen bir .sav dosyası. Hazine, ailenizin birikimi, vergiler, ücretler, derecelendirmeler, tanrıların ruh hali ve ambarlar ile depolardaki mallar. Önce oyunu kapatın.
@@ -60724,8 +60739,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (sefer), .savh (sırayla oynama), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (sefer), .savh (sırayla oynama), .savm; <name>.GM1, .GMC (sefer), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Emperor: Rise of the Middle Kingdom'ın Save klasöründen bir .sav dosyası. Hazinede ne kadar para olacağını belirleyin. Önce oyunu kapatın.
@@ -82745,6 +82760,13 @@ Race track {0}
 
 Storage chest
 = Sandık
+
+kind
+= tür
+
+rounds
+= mermi
+
 Game screen: the puzzles you have solved in each game
 = Oyun ekranı: her oyunda çözdüğünüz bulmacalar
 
@@ -82774,6 +82796,342 @@ Sled
 
 Mirror
 = Ayna
+
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Bu kayıtta oyunun, düzenleyicinin yeniden hesaplayamadığı bir sağlama toplamı var; bu yüzden yalnızca görüntülenebilir.
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= Önce oyunu kapatın. Nakit sent cinsindendir (500000 = 5.000 $).
+
+Game screen: gold and Ancient Souls
+= Oyun ekranı: altın ve kadim ruhlar
+
+Ancient Souls
+= Kadim ruhlar
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav. Altınınız ve kadim ruhlarınız. Kaydın özeti yeniden yazılır. Önce oyunu kapatın.
+
+Game screen: cash (in cents)
+= Oyun ekranı: nakit (sent olarak)
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= Steam remote klasöründeki srgsave_NN.srgs_pc. Nakitiniz, sent olarak saklanır. Önce oyunu kapatın.
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= Oyun ekranı: altın, fluksit, eserler, enerji, biletler ve yaratıklar
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= %APPDATA%\\sandustry\\saves içindeki bir .save dosyası. Altın, fluksit, eserler, enerji ve yaratıklar. Menüdeki kayıt listesi de yeni miktarları gösterir. Önce oyunu kapatın.
+
+Fluxite
+= Fluksit
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= Oyun ekranı: altın, deneyim, sağlık ve dayanıklılık
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= Belgeler\\My Games\\Beltion\\Saves klasöründeki globalgamestate.lua. Altın, deneyim, sağlık ve dayanıklılık. Önce oyunu kapatın.
+
+Unspent experience
+= Harcanmamış deneyim
+
+Game screen: score, stars and hints
+= Oyun ekranı: puan, yıldızlar ve ipuçları
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl, 2.tbl ve devamı, her oyuncu için bir dosya. Puan, yıldızlar ve ipuçları. Önce oyunu kapatın.
+
+Hints
+= İpuçları
+
+Game screen: Haze, level and items
+= Oyun ekranı: Haze, seviye ve eşyalar
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames klasöründeki GameData_Slot0v011.sav. Haze, seviye ve taşıdığın malzemeler, değerli eşyalar ve ikmaller, oyunun kendi eşya kodlarıyla. Oyunda kaydedene kadar menü eski seviyeyi gösterir. Önce oyunu kapatın.
+
+Haze
+= Haze
+
+Game screen: gold, amber and experience
+= Oyun ekranı: altın, kehribar ve deneyim
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= Bir emülatörden GameData000 veya kendi konsolunun dökümü. Altın, kehribar ve ekibin deneyimi.
+
+Game screen: health, armor, lives and score
+= Oyun ekranı: sağlık, zırh, canlar ve puan
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= Oyun klasöründeki Content\\SeriousSam2\\PlayerProfiles içinden Profile.dat. Seferi sürdürdüğünde yanında olanlar: sağlık, zırh ve canlar. Önce oyunu kapatın.
+
+Game screen: the seven skills
+= Oyun ekranı: yedi yetenek
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames klasöründeki SaveSlot_00.sav. Edward Pierce'ın yedi yeteneği, yüzde olarak. Önce oyunu kapatın.
+
+Eloquence
+= Hitabet
+
+Investigation
+= Araştırma
+
+Spot Hidden
+= Gizliyi Fark Etme
+
+Occultism
+= Okültizm
+
+Game screen: healing charges, overdrive, cats and arcade records
+= Oyun ekranı: iyileştirme hakları, overdrive, kediler ve atari rekorları
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= AppData\\LocalLow\\Sad Cat Studios\\REPLACED klasöründen bir Scene dosyası. İyileştirme hakları, overdrive ve istasyonlardaki kediler ile atari rekorları. Önce oyunu kapatın.
+
+Overdrive
+= Overdrive
+
+Stations
+= İstasyonlar
+
+Cat found, station 1
+= Kedi bulundu, istasyon 1
+
+Arcade record beaten, station 1
+= Atari rekoru kırıldı, istasyon 1
+
+Cat found, station 2
+= Kedi bulundu, istasyon 2
+
+Arcade record beaten, station 2
+= Atari rekoru kırıldı, istasyon 2
+
+Cat found, station 3
+= Kedi bulundu, istasyon 3
+
+Arcade record beaten, station 3
+= Atari rekoru kırıldı, istasyon 3
+
+Game screen: Beli
+= Oyun ekranı: Beli
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= Steam\\userdata\\<Steam kimliğin>\\425220\\remote klasöründeki SYSTEM-DATA. Belilerin. Önce oyunu kapatın.
+
+Monocoins
+= Monocoin
+
+Game screen: the Monocoins of each slot
+= Oyun ekranı: her yuvadaki Monocoinler
+
+Game screen: Monocoins, casino coins and level
+= Oyun ekranı: Monocoinler, kumarhane jetonları ve seviye
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= Documents\\My Games\\Danganronpa klasöründeki savedata.vfs. Her yuvadaki Monocoinler, en fazla 999. Yükleme menüsü, oyunda kaydedene kadar eski sayıyı gösterir. Önce oyunu kapatın.
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Steam\\userdata\\<Steam kimliğin>\\567640\\remote klasöründen bir SAVE-DATA dosyası. Monocoinler, kumarhane jetonları ve seviye. Yeni bir seviye, başladığı deneyimi de getirir. Önce oyunu kapatın.
+
+Game screen: zeni, characters and stages
+= Oyun ekranı: zeni, karakterler ve sahneler
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= Hafıza kartında ya da tek dosya olarak dışa aktarılmış bir PlayStation 2 kaydı. Zeni ile seçebileceğin karakterler ve sahneler, kayıttaki sıraya göre sayılır.
+
+Character 161
+= Karakter 161
+
+Characters 1 to 32
+= Karakterler 1-32
+
+Characters 33 to 64
+= Karakterler 33-64
+
+Characters 65 to 96
+= Karakterler 65-96
+
+Characters 97 to 128
+= Karakterler 97-128
+
+Characters 129 to 160
+= Karakterler 129-160
+
+Stages 1 to 32
+= Sahneler 1-32
+
+Stages 33 to 35
+= Sahneler 33-35
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= Oyun ekranı: her yeraltı lordunun manası ve günahları, yaratıklarının seviyesi ve mutluluğu
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= Kaydedilmiş bir bölüm. Her yeraltı lordunun manası ve günahları, komuta ettikleri yaratıkların seviyesi ve mutluluğu.
+
+Underlords
+= Yeraltı lordları
+
+Sins to spend
+= Harcanacak günahlar
+
+Sins earned
+= Kazanılan günahlar
+
+Aether points
+= Eter puanları
+
+Game screen: gems, gold and crafting materials
+= Oyun ekranı: mücevherler, altın ve üretim malzemeleri
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= Bir emülatörden veya kendi konsolunuzdan alınan grindstone.save. Mücevherleriniz, altınınız ve üretim malzemeleriniz.
+
+Bat wings
+= Yarasa kanatları
+
+Bone dust
+= Kemik tozu
+
+Ectoplasm
+= Ektoplazma
+
+Magma
+= Magma
+
+Bad seeds
+= Kötü tohumlar
+
+Royal crowns
+= Kraliyet taçları
+
+Game screen: experience and the size of every stack you carry
+= Oyun ekranı: deneyim ve taşıdığınız her yığının miktarı
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= ArcaniA: Gothic 4 veya Fall of Setarrif'in bir .sav dosyası. Sonraki seviyeye giden deneyim ve taşıdığınız her yığın. Kayıt eşyaları numarayla listeler: oyunda kaç tane olduğuna bakarak eşleştirin.
+
+Experience since the last level
+= Son seviyeden beri deneyim
+
+Experience the next level takes
+= Sonraki seviye için gereken deneyim
+
+Game screen: progress, and the arena's tokens, level and packs
+= Oyun ekranı: ilerleme ile arena jetonları, seviyesi ve paketleri
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= Bir emülatörden veya kendi konsolunuzdan alınan savegame.sav. İlerlemeniz ile arena jetonları, seviyesi ve paketleri.
+
+Arena tokens
+= Arena jetonları
+
+Arena progress
+= Arena ilerlemesi
+
+Game screen: score, and the stars, best score and best time of every level
+= Oyun ekranı: puan ve her bölümün yıldızları, en iyi puanı ve en iyi süresi
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000 içindeki middle.dat. Puanınız ve her bölümün yıldızları, en iyi puanı ve en iyi süresi. Bir bölüm en fazla üç yıldız verir. Önce oyunu kapatın.
+
+Game screen: money, rank, skill points and health
+= Oyun ekranı: para, rütbe, yetenek puanları ve sağlık
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Belgeler\\Salvation Prophecy\\Saved Games içindeki bir .xml kaydı. Paranız, rütbeniz, yetenek puanlarınız ve sağlığınız. Önce oyunu kapatın.
+
+Ships destroyed
+= Yok edilen gemiler
+
+Game screen: score, and the score and grade of every recipe
+= Oyun ekranı: puan ve her tarifin puanı ile notu
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= C:\\ProgramData\\Fugazo\\Cooking Academy 2 içindeki profiles.xml. İlk profil: puanı ve her tarifin puanı ile notu. Önce oyunu kapatın.
+
+America
+= Amerika
+
+China
+= Çin
+
+France
+= Fransa
+
+India
+= Hindistan
+
+Italy
+= İtalya
+
+Mexico
+= Meksika
+
+Thailand
+= Tayland
+
+Game screen: cash and respect points
+= Oyun ekranı: para ve saygı puanları
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= Oyun klasöründeki savegame klasöründen bir .sav profili. Kariyerinizin parası ve saygı puanları. Önce oyunu kapatın.
+
+Game screen: the oil credits of both sides
+= Oyun ekranı: iki tarafın petrol kredileri
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= Oyun klasöründeki KKNDLEVS içinde SURVIVER veya EVOLVED klasöründen GAME0.SAV ile GAME9.SAV arası. İki tarafın petrol kredileri. Önce oyunu kapatın.
+
+Survivors' oil credits
+= Survivors petrol kredisi
+
+Evolved oil credits
+= Evolved petrol kredisi
+
+Game screen: the campaign's victory points
+= Oyun ekranı: seferin zafer puanları
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= Oyun klasöründeki SavedGames içinden bir .twt kaydı. Filonuzun bedelini ödeyen seferin zafer puanları. Önce oyunu kapatın.
+
+Victory points
+= Zafer puanları
+
+Game screen: the cash of every railroad company
+= Oyun ekranı: her demiryolu şirketinin nakdi
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= Bir kayıt (.GAM ya da Second Century, Gold ve Platinum sürümlerinde .GM2). Her demiryolu şirketinin nakdi. Önce oyunu kapatın.
+
+Company cash
+= Şirket nakdi
+
+Game screen: open shifts and stars of every restaurant
+= Oyun ekranı: her restoranın açık vardiyaları ve yıldızları
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs içindeki lunchprefs.txt. Her profil için her restoranın hangi vardiyaları açık, hangilerinin yıldızı var. Önce oyunu kapatın.
+
+Shifts
+= Vardiyalar
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= Oyunun GAMES klasöründeki, orijinal oyuna ait bir kayıt (.GM1, .GMC, .GX1 veya .GXC). Her oyuncunun kaynakları, becerileri, orduları ve artefaktlarıyla kahramanlar ve kalelerdeki birlikler. Önce oyunu kapatın.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <bölüm>_<tarih> (uzantısız; adı yanındaki .meta dosyasında yazar)
 
 More karts, first set
 = Ek kartlar, ilk set

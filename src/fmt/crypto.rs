@@ -223,14 +223,25 @@ pub fn terraria_decrypt(data: &[u8]) -> Option<Vec<u8>> {
     if &first[4..11] != b"relogic" || first[11] != 3 {
         return None;
     }
-    let plain = cbc::Decryptor::<aes::Aes128>::new(&k.into(), &k.into()).decrypt_padded_vec_mut::<Pkcs7>(data).ok()?;
+    let padded = data.len() == TERRARIA_1_3_0_SIZE && first[0] <= TERRARIA_1_3_0_LAST && first[1..4] == [0; 3];
+    let end = if padded { data.len() - data.rchunks_exact(16).take_while(|b| **b == [0; 16]).count() * 16 } else { data.len() };
+    let plain = cbc::Decryptor::<aes::Aes128>::new(&k.into(), &k.into()).decrypt_padded_vec_mut::<Pkcs7>(&data[..end]).ok()?;
     // Version, then the "relogic" file signature with file type 3 (player).
-    (plain.len() > 12 && &plain[4..11] == b"relogic" && plain[11] == 3).then_some(plain)
+    (plain.len() > 12 && &plain[4..11] == b"relogic" && plain[11] == 3 && (end == data.len() || terraria_encrypt(&plain) == data)).then_some(plain)
 }
+
+/// Terraria 1.3.0 fills a shorter player file up with zeros to this size.
+const TERRARIA_1_3_0_SIZE: usize = 2000;
+/// The last file version of 1.3.0.
+const TERRARIA_1_3_0_LAST: u8 = 163;
 
 pub fn terraria_encrypt(plain: &[u8]) -> Vec<u8> {
     let k = terraria_key();
-    cbc::Encryptor::<aes::Aes128>::new(&k.into(), &k.into()).encrypt_padded_vec_mut::<Pkcs7>(plain)
+    let mut out = cbc::Encryptor::<aes::Aes128>::new(&k.into(), &k.into()).encrypt_padded_vec_mut::<Pkcs7>(plain);
+    if plain.get(1..4) == Some(&[0; 3]) && plain[0] <= TERRARIA_1_3_0_LAST && out.len() < TERRARIA_1_3_0_SIZE {
+        out.resize(TERRARIA_1_3_0_SIZE, 0);
+    }
+    out
 }
 
 /// Hollow Knight `user*.dat`: a .NET BinaryFormatter string holding base64 of

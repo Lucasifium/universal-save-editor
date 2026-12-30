@@ -1,0 +1,13 @@
+!kind|One Piece: Burning Blood save
+!game
+!size|1e0c0
+!le|80|u32|999999999
+!le|0|u32|255
+!le|4|u32|255
+!le|40|u32|255
+!le|44|u32|255
+!not|8|u16
+!u16bytes|48|16880|40
+!u16bytes|16888|1e0c0|16880
+!u16bytes|8|1e0c0|0
+Beli|80|u32|0..999999999

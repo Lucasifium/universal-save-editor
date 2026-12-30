@@ -1,0 +1,11 @@
+name = "Saints Row: Gat Out of Hell"
+tab = "Player"
+accent = [200, 60, 40]
+kind = "Saints Row: Gat Out of Hell save"
+markers = ["/Player/Cash (in cents)"]
+subtitle = '''srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.'''
+tiles = [["Cash (in cents)", "/Player/Cash (in cents)"]]
+
+[[sections]]
+title = "Player"
+rows = [["Cash (in cents)", "/Player/Cash (in cents)"]]

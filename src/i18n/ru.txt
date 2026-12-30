@@ -59149,6 +59149,21 @@ Place 4
 Place 5
 = 5-е место
 
+Place 6
+= 6-е место
+
+Place 7
+= 7-е место
+
+Place 8
+= 8-е место
+
+Place 9
+= 9-е место
+
+Place 10
+= 10-е место
+
 Poké Flute
 = Поке-флейта
 
@@ -60559,8 +60574,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Файл .sav, .savc, .savh или .savm, созданный fheroes2, в %APPDATA%\fheroes2\files\save. Ресурсы каждого игрока, герои с навыками, армиями и артефактами и войска в замках. Сначала закройте игру.
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= Экран игры: золото и ресурсы каждого игрока, опыт, характеристики, очки магии, уровни навыков, армия и артефакты каждого героя, а также гарнизоны замков и существа для найма. Для сохранений fheroes2
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= Экран игры: золото и ресурсы каждого игрока, опыт, характеристики, очки магии, уровни навыков, армия и артефакты каждого героя, а также гарнизоны замков и существа для найма. Для сохранений оригинальной игры и fheroes2
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = Файл .sav из папки Save игры Pharaoh или Pharaoh + Cleopatra. Казна, сбережения семьи, налоги, жалованье, рейтинги, настроение богов и товары в зернохранилищах и на складах. Сначала закройте игру.
@@ -60688,8 +60703,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (кампания), .savh (хотсит), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (кампания), .savh (хотсит), .savm; <name>.GM1, .GMC (кампания), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Файл .sav из папки Save игры Emperor: Rise of the Middle Kingdom. Задайте, сколько денег в казне. Сначала закройте игру.
@@ -82744,6 +82759,13 @@ Race track {0}
 
 Storage chest
 = Сундук
+
+kind
+= тип
+
+rounds
+= патроны
+
 Game screen: the puzzles you have solved in each game
 = Экран игры: головоломки, решённые в каждой игре
 
@@ -82773,6 +82795,342 @@ Sled
 
 Mirror
 = Зеркало
+
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= В этом сохранении есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000).
+
+Game screen: gold and Ancient Souls
+= Экран игры: золото и древние души
+
+Ancient Souls
+= Древние души
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav. Ваше золото и древние души. Хеш сохранения записывается заново. Сначала закройте игру.
+
+Game screen: cash (in cents)
+= Экран игры: наличные (в центах)
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= srgsave_NN.srgs_pc в папке remote Steam. Ваши наличные, хранятся в центах. Сначала закройте игру.
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= Экран игры: золото, флюксит, артефакты, энергия, билеты и существа
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= Файл .save из %APPDATA%\\sandustry\\saves. Золото, флюксит, артефакты, энергия и существа. Список сохранений в меню тоже покажет новые количества. Сначала закройте игру.
+
+Fluxite
+= Флюксит
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= Экран игры: золото, опыт, здоровье и выносливость
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= globalgamestate.lua из папки Documents\\My Games\\Beltion\\Saves. Золото, опыт, здоровье и выносливость. Сначала закройте игру.
+
+Unspent experience
+= Неизрасходованный опыт
+
+Game screen: score, stars and hints
+= Экран игры: очки, звёзды и подсказки
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl, 2.tbl и так далее, по одному файлу на игрока. Очки, звёзды и подсказки. Сначала закройте игру.
+
+Hints
+= Подсказки
+
+Game screen: Haze, level and items
+= Экран игры: Haze, уровень и предметы
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= GameData_Slot0v011.sav из папки %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, уровень, а также материалы, ценности и припасы при себе, под кодами предметов из игры. Меню показывает старый уровень, пока вы не сохранитесь в игре. Сначала закройте игру.
+
+Haze
+= Haze
+
+Game screen: gold, amber and experience
+= Экран игры: золото, янтарь и опыт
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= GameData000 из эмулятора или дамп вашей консоли. Золото, янтарь и опыт группы.
+
+Game screen: health, armor, lives and score
+= Экран игры: здоровье, броня, жизни и очки
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= Profile.dat из Content\\SeriousSam2\\PlayerProfiles в папке игры. С чем вы продолжаете кампанию: здоровье, броня и жизни. Сначала закройте игру.
+
+Game screen: the seven skills
+= Экран игры: семь навыков
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= SaveSlot_00.sav из папки %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Семь навыков Эдварда Пирса в процентах. Сначала закройте игру.
+
+Eloquence
+= Красноречие
+
+Investigation
+= Расследование
+
+Spot Hidden
+= Поиск
+
+Occultism
+= Оккультизм
+
+Game screen: healing charges, overdrive, cats and arcade records
+= Экран игры: заряды лечения, овердрайв, коты и рекорды автоматов
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= Файл Scene из папки AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Заряды лечения, овердрайв, а также коты и рекорды автоматов на станциях. Сначала закройте игру.
+
+Overdrive
+= Овердрайв
+
+Stations
+= Станции
+
+Cat found, station 1
+= Кот найден, станция 1
+
+Arcade record beaten, station 1
+= Рекорд автомата побит, станция 1
+
+Cat found, station 2
+= Кот найден, станция 2
+
+Arcade record beaten, station 2
+= Рекорд автомата побит, станция 2
+
+Cat found, station 3
+= Кот найден, станция 3
+
+Arcade record beaten, station 3
+= Рекорд автомата побит, станция 3
+
+Game screen: Beli
+= Экран игры: белли
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= SYSTEM-DATA из папки Steam\\userdata\\<ваш Steam ID>\\425220\\remote. Ваши белли. Сначала закройте игру.
+
+Monocoins
+= Монокоины
+
+Game screen: the Monocoins of each slot
+= Экран игры: монокоины каждого слота
+
+Game screen: Monocoins, casino coins and level
+= Экран игры: монокоины, монеты казино и уровень
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= savedata.vfs из папки Documents\\My Games\\Danganronpa. Монокоины каждого слота, до 999. Меню загрузки показывает прежнее число, пока вы не сохранитесь в игре. Сначала закройте игру.
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Файл SAVE-DATA из папки Steam\\userdata\\<ваш Steam ID>\\567640\\remote. Монокоины, монеты казино и уровень. Новый уровень приносит опыт, с которого он начинается. Сначала закройте игру.
+
+Game screen: zeni, characters and stages
+= Экран игры: зени, персонажи и арены
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= Сохранение PlayStation 2 на карте памяти или в виде отдельного файла. Зени, а также доступные персонажи и арены в том порядке, в каком их хранит сохранение.
+
+Character 161
+= Персонаж 161
+
+Characters 1 to 32
+= Персонажи с 1 по 32
+
+Characters 33 to 64
+= Персонажи с 33 по 64
+
+Characters 65 to 96
+= Персонажи с 65 по 96
+
+Characters 97 to 128
+= Персонажи с 97 по 128
+
+Characters 129 to 160
+= Персонажи с 129 по 160
+
+Stages 1 to 32
+= Арены с 1 по 32
+
+Stages 33 to 35
+= Арены с 33 по 35
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= Экран игры: мана и грехи каждого владыки подземелья, уровень и счастье их существ
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= Сохранённый уровень. Мана и грехи каждого владыки подземелья, уровень и счастье подвластных им существ.
+
+Underlords
+= Владыки подземелья
+
+Sins to spend
+= Неистраченные грехи
+
+Sins earned
+= Полученные грехи
+
+Aether points
+= Очки эфира
+
+Game screen: gems, gold and crafting materials
+= Экран игры: самоцветы, золото и материалы для создания
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= grindstone.save из эмулятора или с вашей консоли. Ваши самоцветы, золото и материалы для создания.
+
+Bat wings
+= Крылья летучей мыши
+
+Bone dust
+= Костная пыль
+
+Ectoplasm
+= Эктоплазма
+
+Magma
+= Магма
+
+Bad seeds
+= Дурные семена
+
+Royal crowns
+= Королевские короны
+
+Game screen: experience and the size of every stack you carry
+= Экран игры: опыт и размер каждой стопки в сумке
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= Файл .sav из ArcaniA: Gothic 4 или Fall of Setarrif. Опыт до следующего уровня и каждая стопка в сумке. В сохранении предметы указаны по номерам: узнать их можно по количеству в игре.
+
+Experience since the last level
+= Опыт с последнего уровня
+
+Experience the next level takes
+= Опыт для следующего уровня
+
+Game screen: progress, and the arena's tokens, level and packs
+= Экран игры: прогресс, а также жетоны, уровень и наборы арены
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= savegame.sav из эмулятора или с вашей консоли. Ваш прогресс, а также жетоны, уровень и наборы арены.
+
+Arena tokens
+= Жетоны арены
+
+Arena progress
+= Прогресс арены
+
+Game screen: score, and the stars, best score and best time of every level
+= Экран игры: счёт, а также звёзды, лучший счёт и лучшее время каждого уровня
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= middle.dat из %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Ваш счёт, а также звёзды, лучший счёт и лучшее время каждого уровня. За уровень дают не больше трёх звёзд. Сначала закройте игру.
+
+Game screen: money, rank, skill points and health
+= Экран игры: деньги, ранг, очки навыков и здоровье
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Сохранение .xml из Documents\\Salvation Prophecy\\Saved Games. Ваши деньги, ранг, очки навыков и здоровье. Сначала закройте игру.
+
+Ships destroyed
+= Уничтожено кораблей
+
+Game screen: score, and the score and grade of every recipe
+= Экран игры: счёт, а также счёт и оценка каждого рецепта
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= profiles.xml из C:\\ProgramData\\Fugazo\\Cooking Academy 2. Первый профиль: его счёт, а также счёт и оценка каждого рецепта. Сначала закройте игру.
+
+America
+= Америка
+
+China
+= Китай
+
+France
+= Франция
+
+India
+= Индия
+
+Italy
+= Италия
+
+Mexico
+= Мексика
+
+Thailand
+= Таиланд
+
+Game screen: cash and respect points
+= Экран игры: деньги и очки уважения
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= Профиль .sav из папки savegame в папке игры. Деньги и очки уважения вашей карьеры. Сначала закройте игру.
+
+Game screen: the oil credits of both sides
+= Экран игры: нефтяные кредиты обеих сторон
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= Файлы от GAME0.SAV до GAME9.SAV из папки SURVIVER или EVOLVED в KKNDLEVS, в папке игры. Нефтяные кредиты обеих сторон. Сначала закройте игру.
+
+Survivors' oil credits
+= Нефтяные кредиты Survivors
+
+Evolved oil credits
+= Нефтяные кредиты Evolved
+
+Game screen: the campaign's victory points
+= Экран игры: победные очки кампании
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= Сохранение .twt из SavedGames в папке игры. Победные очки кампании, которыми оплачивается флот. Сначала закройте игру.
+
+Victory points
+= Победные очки
+
+Game screen: the cash of every railroad company
+= Экран игры: деньги каждой железнодорожной компании
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= Сохранение (.GAM или .GM2 в изданиях Second Century, Gold и Platinum). Деньги каждой железнодорожной компании. Сначала закройте игру.
+
+Company cash
+= Деньги компаний
+
+Game screen: open shifts and stars of every restaurant
+= Экран игры: открытые смены и звёзды каждого ресторана
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= lunchprefs.txt из %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Какие смены каждого ресторана открыты и какие получили звезду, для каждого профиля. Сначала закройте игру.
+
+Shifts
+= Смены
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= Сохранение оригинальной игры (.GM1, .GMC, .GX1 или .GXC) в папке GAMES игры. Ресурсы каждого игрока, герои с навыками, армиями и артефактами и войска в замках. Сначала закройте игру.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <уровень>_<дата> (без расширения; имя хранится в файле .meta рядом)
 
 More karts, first set
 = Дополнительные карты, первый набор

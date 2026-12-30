@@ -1022,6 +1022,10 @@ fn tr_text(s: &str) -> String {
             }
         }
     }
+    // "Ammo slot 2, kind": one of the things kept for a numbered place.
+    if let Some((head, what @ ("kind" | "rounds"))) = s.rsplit_once(", ") {
+        return format!("{}, {}", tr_text(head), tr_any(what));
+    }
     if let Some(name) = s.strip_suffix(" jiggies") {
         return format!("{name} {}", tr_any("jiggies"));
     }
@@ -1557,7 +1561,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // column; the label column is held to the room left of the box (and its −/+) and wraps.
                 let steppers = if ui.ctx().screen_rect().width() < 640.0 { 24.0 } else { 84.0 };
                 // A drop-down of names needs more room than a number, but has no −/+.
-                let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v).is_some());
+                let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v, cx.root).is_some());
                 let any_pick = shown[range.clone()].iter().any(|(_, p)| is_pick(cx, p));
                 // A long decimal gets a wider box, so none of it is cut off.
                 let typed = cx.box_width(ui, shown[range.clone()].iter().filter(|(_, p)| !is_pick(cx, p)).map(|(_, p)| p.as_str())).max(110.0);
@@ -2048,7 +2052,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::khbbs::KIND) {
         super::xc3::birth_by_sleep(ui, cx);
     }
-    if [crate::fmt::kh3::KIND, crate::fmt::khbbs::KIND].map(Some).contains(&s.kind) {
+    if [crate::fmt::kh3::KIND, crate::fmt::khbbs::KIND].map(Some).contains(&s.kind) && cx.get("/Abilities").is_some() {
         super::panel(ui, tr("Abilities"), |ui| super::ff12::ticks(ui, cx, "/Abilities", tr("Learn all abilities")));
     }
     if s.kind == Some(crate::fmt::xc3::KIND) {

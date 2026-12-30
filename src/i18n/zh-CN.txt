@@ -59146,6 +59146,21 @@ Place 4
 Place 5
 = 第 5 名
 
+Place 6
+= 第 6 名
+
+Place 7
+= 第 7 名
+
+Place 8
+= 第 8 名
+
+Place 9
+= 第 9 名
+
+Place 10
+= 第 10 名
+
 Poké Flute
 = 宝可梦之笛
 
@@ -60556,8 +60571,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = fheroes2 在 %APPDATA%\fheroes2\files\save 中生成的 .sav、.savc、.savh 或 .savm 文件。每位玩家的资源，英雄的技能、军队和宝物，以及城堡中的部队。请先关闭游戏。
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= 游戏界面：每位玩家的金币和资源，每位英雄的经验、属性、法术点数、技能等级、军队和宝物，以及城堡驻军和可招募生物。适用于 fheroes2 存档
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= 游戏界面：每位玩家的金币和资源，每位英雄的经验、属性、法术点数、技能等级、军队和宝物，以及城堡驻军和可招募生物。适用于原版游戏和 fheroes2 存档
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = Pharaoh 或 Pharaoh + Cleopatra 的 Save 文件夹中的 .sav 文件。国库、家族积蓄、税收、工资、评价、众神的心情，以及粮仓和货场中的货物。请先关闭游戏。
@@ -60685,8 +60700,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 游戏界面：水晶、Rot、生命值升级、能力和帽子
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (战役), .savh (热座), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (战役), .savh (热座), .savm; <name>.GM1, .GMC (战役), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Emperor: Rise of the Middle Kingdom 的 Save 文件夹中的 .sav 文件。设置国库中有多少钱。请先关闭游戏。
@@ -82744,6 +82759,13 @@ Race track {0}
 
 Storage chest
 = 储物箱
+
+kind
+= 种类
+
+rounds
+= 弹药数
+
 Game screen: the puzzles you have solved in each game
 = 游戏界面：每局游戏中已解开的拼图
 
@@ -82773,6 +82795,342 @@ Sled
 
 Mirror
 = 镜子
+
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= 此存档带有游戏的校验和，编辑器无法重新计算，因此只能查看。
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= 请先关闭游戏。现金以美分计（500000 即 $5,000）。
+
+Game screen: gold and Ancient Souls
+= 游戏界面：金币和远古灵魂
+
+Ancient Souls
+= 远古灵魂
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav。你的金币和远古灵魂。存档的哈希会重新写入。请先关闭游戏。
+
+Game screen: cash (in cents)
+= 游戏界面：现金（以美分计）
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= Steam remote 文件夹中的 srgsave_NN.srgs_pc。你的现金，以美分保存。请先关闭游戏。
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= 游戏界面：金币、通量石、神器、能量、门票和生物
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= %APPDATA%\\sandustry\\saves 中的 .save 文件。金币、通量石、神器、能量和生物。菜单中的存档列表也会显示新的数量。请先关闭游戏。
+
+Fluxite
+= 通量石
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= 游戏界面：金币、经验、生命值和耐力
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= Documents\\My Games\\Beltion\\Saves 中的 globalgamestate.lua。金币、经验、生命值和耐力。请先关闭游戏。
+
+Unspent experience
+= 未使用的经验
+
+Game screen: score, stars and hints
+= 游戏界面：分数、星星和提示
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl、2.tbl 等，每位玩家一个文件。分数、星星和提示。请先关闭游戏。
+
+Hints
+= 提示
+
+Game screen: Haze, level and items
+= 游戏界面：Haze、等级和物品
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames 中的 GameData_Slot0v011.sav。Haze、等级，以及携带的素材、贵重品和补给品（以游戏自己的物品代码显示）。在游戏中存档之前，菜单仍显示旧等级。请先关闭游戏。
+
+Haze
+= Haze
+
+Game screen: gold, amber and experience
+= 游戏界面：金币、琥珀和经验
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= 来自模拟器或自己主机转储的 GameData000。金币、琥珀和队伍的经验。
+
+Game screen: health, armor, lives and score
+= 游戏界面：生命值、护甲、命数和分数
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= 游戏文件夹中 Content\\SeriousSam2\\PlayerProfiles 里的 Profile.dat。继续战役时携带的生命值、护甲和命数。请先关闭游戏。
+
+Game screen: the seven skills
+= 游戏界面：七项技能
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames 中的 SaveSlot_00.sav。爱德华·皮尔斯的七项技能（百分比）。请先关闭游戏。
+
+Eloquence
+= 口才
+
+Investigation
+= 调查
+
+Spot Hidden
+= 侦查
+
+Occultism
+= 神秘学
+
+Game screen: healing charges, overdrive, cats and arcade records
+= 游戏界面：治疗次数、超载、猫和街机纪录
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= AppData\\LocalLow\\Sad Cat Studios\\REPLACED 中的 Scene 文件。治疗次数、超载，以及各站的猫和街机纪录。请先关闭游戏。
+
+Overdrive
+= 超载
+
+Stations
+= 车站
+
+Cat found, station 1
+= 找到猫，1号站
+
+Arcade record beaten, station 1
+= 打破街机纪录，1号站
+
+Cat found, station 2
+= 找到猫，2号站
+
+Arcade record beaten, station 2
+= 打破街机纪录，2号站
+
+Cat found, station 3
+= 找到猫，3号站
+
+Arcade record beaten, station 3
+= 打破街机纪录，3号站
+
+Game screen: Beli
+= 游戏界面：贝利
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= Steam\\userdata\\<你的 Steam ID>\\425220\\remote 中的 SYSTEM-DATA。你的贝利。请先关闭游戏。
+
+Monocoins
+= 黑白熊奖章
+
+Game screen: the Monocoins of each slot
+= 游戏界面：每个栏位的黑白熊奖章
+
+Game screen: Monocoins, casino coins and level
+= 游戏界面：黑白熊奖章、赌场硬币和等级
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= Documents\\My Games\\Danganronpa 中的 savedata.vfs。每个栏位的黑白熊奖章，最多 999。在游戏内存档之前，读取菜单仍显示旧数字。请先关闭游戏。
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Steam\\userdata\\<你的 Steam ID>\\567640\\remote 中的 SAVE-DATA 文件。黑白熊奖章、赌场硬币和等级。更改等级时，经验值会变为该等级的起始值。请先关闭游戏。
+
+Game screen: zeni, characters and stages
+= 游戏界面：齐尼、角色和场景
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= 存储卡上或导出为单个文件的 PlayStation 2 存档。齐尼，以及可选的角色和场景，按存档中的顺序编号。
+
+Character 161
+= 角色 161
+
+Characters 1 to 32
+= 角色 1 至 32
+
+Characters 33 to 64
+= 角色 33 至 64
+
+Characters 65 to 96
+= 角色 65 至 96
+
+Characters 97 to 128
+= 角色 97 至 128
+
+Characters 129 to 160
+= 角色 129 至 160
+
+Stages 1 to 32
+= 场景 1 至 32
+
+Stages 33 to 35
+= 场景 33 至 35
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= 游戏界面：每位地下领主的法力和罪孽，以及其生物的等级和幸福度
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= 已保存的关卡。每位地下领主的法力和罪孽，以及其麾下生物的等级和幸福度。
+
+Underlords
+= 地下领主
+
+Sins to spend
+= 可用罪孽
+
+Sins earned
+= 获得的罪孽
+
+Aether points
+= 以太点数
+
+Game screen: gems, gold and crafting materials
+= 游戏界面：宝石、金币和制作材料
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= 来自模拟器或你自己主机的 grindstone.save。你的宝石、金币和制作材料。
+
+Bat wings
+= 蝙蝠翅膀
+
+Bone dust
+= 骨粉
+
+Ectoplasm
+= 灵质
+
+Magma
+= 岩浆
+
+Bad seeds
+= 坏种子
+
+Royal crowns
+= 皇冠
+
+Game screen: experience and the size of every stack you carry
+= 游戏界面：经验值和你携带的每一叠物品的数量
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= 《ArcaniA: Gothic 4》或《Fall of Setarrif》的 .sav 文件。距下一级的经验值和你携带的每一叠物品。存档按编号列出物品：请根据游戏中的持有数量辨认。
+
+Experience since the last level
+= 升级后获得的经验值
+
+Experience the next level takes
+= 下一级所需经验值
+
+Game screen: progress, and the arena's tokens, level and packs
+= 游戏界面：进度，以及竞技场的代币、等级和卡包
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= 来自模拟器或你自己主机的 savegame.sav。你的进度，以及竞技场的代币、等级和卡包。
+
+Arena tokens
+= 竞技场代币
+
+Arena progress
+= 竞技场进度
+
+Game screen: score, and the stars, best score and best time of every level
+= 游戏界面：分数，以及每个关卡的星数、最高分和最佳时间
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000 中的 middle.dat。你的分数，以及每个关卡的星数、最高分和最佳时间。每个关卡最多三颗星。请先关闭游戏。
+
+Game screen: money, rank, skill points and health
+= 游戏界面：金钱、军衔、技能点和生命值
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Documents\\Salvation Prophecy\\Saved Games 中的 .xml 存档。你的金钱、军衔、技能点和生命值。请先关闭游戏。
+
+Ships destroyed
+= 击毁的飞船
+
+Game screen: score, and the score and grade of every recipe
+= 游戏界面：分数，以及每个食谱的分数和评级
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= C:\\ProgramData\\Fugazo\\Cooking Academy 2 中的 profiles.xml。第一个档案：它的分数，以及每个食谱的分数和评级。请先关闭游戏。
+
+America
+= 美国
+
+China
+= 中国
+
+France
+= 法国
+
+India
+= 印度
+
+Italy
+= 意大利
+
+Mexico
+= 墨西哥
+
+Thailand
+= 泰国
+
+Game screen: cash and respect points
+= 游戏界面：现金和声望点
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= 游戏文件夹中 savegame 文件夹里的 .sav 档案。生涯模式的现金和声望点。请先关闭游戏。
+
+Game screen: the oil credits of both sides
+= 游戏界面：双方的石油资金
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= 游戏文件夹 KKNDLEVS 中 SURVIVER 或 EVOLVED 文件夹里的 GAME0.SAV 至 GAME9.SAV。双方的石油资金。请先关闭游戏。
+
+Survivors' oil credits
+= Survivors 的石油资金
+
+Evolved oil credits
+= Evolved 的石油资金
+
+Game screen: the campaign's victory points
+= 游戏界面：战役的胜利点数
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= 游戏文件夹 SavedGames 中的 .twt 存档。战役的胜利点数，用来支付舰队费用。请先关闭游戏。
+
+Victory points
+= 胜利点数
+
+Game screen: the cash of every railroad company
+= 游戏界面：每家铁路公司的现金
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= 游戏存档（.GAM，Second Century、Gold 和 Platinum 版为 .GM2）。每家铁路公司的现金。请先关闭游戏。
+
+Company cash
+= 公司现金
+
+Game screen: open shifts and stars of every restaurant
+= 游戏界面：每家餐厅已开放的班次和星星
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs 中的 lunchprefs.txt。每个档案中每家餐厅哪些班次已开放、哪些已获得星星。请先关闭游戏。
+
+Shifts
+= 班次
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= 原版游戏的存档（.GM1、.GMC、.GX1 或 .GXC），位于游戏的 GAMES 文件夹中。每位玩家的资源，英雄的技能、军队和宝物，以及城堡中的部队。请先关闭游戏。
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <关卡>_<日期>（无扩展名；名称保存在旁边的 .meta 文件中）
 
 More karts, first set
 = 更多卡丁车，第一组

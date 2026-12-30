@@ -59128,6 +59128,21 @@ Place 4
 Place 5
 = 5위
 
+Place 6
+= 6위
+
+Place 7
+= 7위
+
+Place 8
+= 8위
+
+Place 9
+= 9위
+
+Place 10
+= 10위
+
 Poké Flute
 = 포켓몬 피리
 
@@ -60538,8 +60553,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = %APPDATA%\fheroes2\files\save에 있는 fheroes2의 .sav, .savc, .savh 또는 .savm 파일입니다. 모든 플레이어의 자원, 영웅의 기술과 군대와 유물, 성의 부대. 먼저 게임을 종료하세요.
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= 게임 화면: 모든 플레이어의 금화와 자원, 각 영웅의 경험치, 능력치, 주문 점수, 기술 레벨, 군대와 유물, 성 수비대와 고용 가능한 생물. fheroes2 세이브용
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= 게임 화면: 모든 플레이어의 금화와 자원, 각 영웅의 경험치, 능력치, 주문 점수, 기술 레벨, 군대와 유물, 성 수비대와 고용 가능한 생물. 원작과 fheroes2 세이브용
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = Pharaoh 또는 Pharaoh + Cleopatra의 Save 폴더에 있는 .sav 파일입니다. 국고, 가문의 저축, 세금, 임금, 평가, 신들의 기분, 곡물 창고와 저장소의 물품. 먼저 게임을 종료하세요.
@@ -60667,8 +60682,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 게임 화면: 크리스탈, Rot, 체력 강화, 능력, 모자
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (캠페인), .savh (핫시트), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (캠페인), .savh (핫시트), .savm; <name>.GM1, .GMC (캠페인), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Emperor: Rise of the Middle Kingdom의 Save 폴더에 있는 .sav 파일입니다. 국고의 금액을 정할 수 있습니다. 먼저 게임을 종료하세요.
@@ -82714,6 +82729,13 @@ Race track {0}
 
 Storage chest
 = 보관함
+
+kind
+= 종류
+
+rounds
+= 탄 수
+
 Game screen: the puzzles you have solved in each game
 = 게임 화면: 각 게임에서 푼 퍼즐
 
@@ -82743,6 +82765,342 @@ Sled
 
 Mirror
 = 거울
+
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= 이 세이브에는 편집기가 다시 계산할 수 없는 게임의 체크섬이 들어 있어 보기만 할 수 있습니다.
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= 먼저 게임을 종료하세요. 현금은 센트 단위입니다 (500000은 $5,000).
+
+Game screen: gold and Ancient Souls
+= 게임 화면: 골드와 고대의 영혼
+
+Ancient Souls
+= 고대의 영혼
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav. 골드와 고대의 영혼. 세이브의 해시는 다시 기록됩니다. 먼저 게임을 종료하세요.
+
+Game screen: cash (in cents)
+= 게임 화면: 현금(센트 단위)
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= Steam remote 폴더의 srgsave_NN.srgs_pc. 현금은 센트 단위로 저장됩니다. 먼저 게임을 종료하세요.
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= 게임 화면: 골드, 플럭사이트, 유물, 에너지, 티켓, 생물
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= %APPDATA%\\sandustry\\saves의 .save 파일. 골드, 플럭사이트, 유물, 에너지, 생물. 메뉴의 세이브 목록에도 새 수량이 표시됩니다. 먼저 게임을 종료하세요.
+
+Fluxite
+= 플럭사이트
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= 게임 화면: 골드, 경험치, 체력, 스태미나
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= Documents\\My Games\\Beltion\\Saves의 globalgamestate.lua. 골드, 경험치, 체력, 스태미나. 먼저 게임을 종료하세요.
+
+Unspent experience
+= 사용하지 않은 경험치
+
+Game screen: score, stars and hints
+= 게임 화면: 점수, 별, 힌트
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl, 2.tbl 등 플레이어마다 파일 하나. 점수, 별, 힌트. 먼저 게임을 종료하세요.
+
+Hints
+= 힌트
+
+Game screen: Haze, level and items
+= 게임 화면: 헤이즈, 레벨, 아이템
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames의 GameData_Slot0v011.sav. 헤이즈, 레벨, 그리고 가지고 있는 재료, 귀중품, 보급품을 게임의 아이템 코드로 보여 줍니다. 메뉴에는 게임에서 저장할 때까지 이전 레벨이 표시됩니다. 먼저 게임을 종료하세요.
+
+Haze
+= 헤이즈
+
+Game screen: gold, amber and experience
+= 게임 화면: 골드, 호박, 경험치
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= 에뮬레이터 또는 본인 콘솔에서 덤프한 GameData000. 골드, 호박, 파티의 경험치.
+
+Game screen: health, armor, lives and score
+= 게임 화면: 체력, 방어구, 목숨, 점수
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= 게임 폴더의 Content\\SeriousSam2\\PlayerProfiles에 있는 Profile.dat. 캠페인을 이어 할 때의 체력, 방어구, 목숨. 먼저 게임을 종료하세요.
+
+Game screen: the seven skills
+= 게임 화면: 일곱 가지 기술
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames의 SaveSlot_00.sav. 에드워드 피어스의 일곱 가지 기술(퍼센트). 먼저 게임을 종료하세요.
+
+Eloquence
+= 화술
+
+Investigation
+= 조사
+
+Spot Hidden
+= 숨겨진 것 찾기
+
+Occultism
+= 오컬트
+
+Game screen: healing charges, overdrive, cats and arcade records
+= 게임 화면: 치유 횟수, 오버드라이브, 고양이, 오락실 기록
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= AppData\\LocalLow\\Sad Cat Studios\\REPLACED의 Scene 파일. 치유 횟수, 오버드라이브, 각 역의 고양이와 오락실 기록. 먼저 게임을 종료하세요.
+
+Overdrive
+= 오버드라이브
+
+Stations
+= 역
+
+Cat found, station 1
+= 고양이 발견, 1번 역
+
+Arcade record beaten, station 1
+= 오락실 기록 경신, 1번 역
+
+Cat found, station 2
+= 고양이 발견, 2번 역
+
+Arcade record beaten, station 2
+= 오락실 기록 경신, 2번 역
+
+Cat found, station 3
+= 고양이 발견, 3번 역
+
+Arcade record beaten, station 3
+= 오락실 기록 경신, 3번 역
+
+Game screen: Beli
+= 게임 화면: 베리
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= Steam\\userdata\\<Steam ID>\\425220\\remote의 SYSTEM-DATA. 가진 베리. 먼저 게임을 종료하세요.
+
+Monocoins
+= 모노쿠마 메달
+
+Game screen: the Monocoins of each slot
+= 게임 화면: 각 슬롯의 모노쿠마 메달
+
+Game screen: Monocoins, casino coins and level
+= 게임 화면: 모노쿠마 메달, 카지노 코인, 레벨
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= Documents\\My Games\\Danganronpa의 savedata.vfs. 각 슬롯의 모노쿠마 메달, 최대 999. 게임에서 저장하기 전까지 불러오기 메뉴에는 이전 숫자가 표시됩니다. 먼저 게임을 종료하세요.
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Steam\\userdata\\<Steam ID>\\567640\\remote의 SAVE-DATA 파일. 모노쿠마 메달, 카지노 코인, 레벨. 레벨을 바꾸면 경험치도 그 레벨의 시작 값이 됩니다. 먼저 게임을 종료하세요.
+
+Game screen: zeni, characters and stages
+= 게임 화면: 제니, 캐릭터, 스테이지
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= 메모리 카드나 단일 파일로 내보낸 PlayStation 2 세이브. 제니와 선택할 수 있는 캐릭터와 스테이지(세이브에 기록된 순서).
+
+Character 161
+= 캐릭터 161
+
+Characters 1 to 32
+= 캐릭터 1~32
+
+Characters 33 to 64
+= 캐릭터 33~64
+
+Characters 65 to 96
+= 캐릭터 65~96
+
+Characters 97 to 128
+= 캐릭터 97~128
+
+Characters 129 to 160
+= 캐릭터 129~160
+
+Stages 1 to 32
+= 스테이지 1~32
+
+Stages 33 to 35
+= 스테이지 33~35
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= 게임 화면: 모든 언더로드의 마나와 죄악, 부하 생물의 레벨과 행복도
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= 저장된 레벨입니다. 모든 언더로드의 마나와 죄악, 거느린 생물의 레벨과 행복도.
+
+Underlords
+= 언더로드
+
+Sins to spend
+= 사용할 죄악
+
+Sins earned
+= 얻은 죄악
+
+Aether points
+= 에테르 점수
+
+Game screen: gems, gold and crafting materials
+= 게임 화면: 보석, 골드, 제작 재료
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= 에뮬레이터나 본인 콘솔에서 꺼낸 grindstone.save. 보석, 골드, 제작 재료.
+
+Bat wings
+= 박쥐 날개
+
+Bone dust
+= 뼛가루
+
+Ectoplasm
+= 엑토플라즘
+
+Magma
+= 마그마
+
+Bad seeds
+= 나쁜 씨앗
+
+Royal crowns
+= 왕관
+
+Game screen: experience and the size of every stack you carry
+= 게임 화면: 경험치와 소지한 모든 묶음의 개수
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= ArcaniA: Gothic 4 또는 Fall of Setarrif의 .sav 파일. 다음 레벨까지의 경험치와 소지한 모든 묶음. 세이브에는 아이템이 번호로 나오니 게임에서 가진 개수로 찾으세요.
+
+Experience since the last level
+= 지난 레벨 이후 경험치
+
+Experience the next level takes
+= 다음 레벨에 필요한 경험치
+
+Game screen: progress, and the arena's tokens, level and packs
+= 게임 화면: 진행도와 아레나 토큰, 레벨, 팩
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= 에뮬레이터나 본인 콘솔에서 꺼낸 savegame.sav. 진행도와 아레나 토큰, 레벨, 팩.
+
+Arena tokens
+= 아레나 토큰
+
+Arena progress
+= 아레나 진행도
+
+Game screen: score, and the stars, best score and best time of every level
+= 게임 화면: 점수와 모든 레벨의 별, 최고 점수, 최고 기록
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000의 middle.dat. 점수와 모든 레벨의 별, 최고 점수, 최고 기록. 별은 레벨마다 최대 세 개입니다. 먼저 게임을 종료하세요.
+
+Game screen: money, rank, skill points and health
+= 게임 화면: 돈, 계급, 스킬 포인트, 체력
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Documents\\Salvation Prophecy\\Saved Games의 .xml 세이브. 돈, 계급, 스킬 포인트, 체력. 먼저 게임을 종료하세요.
+
+Ships destroyed
+= 격추한 함선
+
+Game screen: score, and the score and grade of every recipe
+= 게임 화면: 점수와 모든 요리법의 점수와 등급
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= C:\\ProgramData\\Fugazo\\Cooking Academy 2의 profiles.xml. 첫 번째 프로필의 점수와 모든 요리법의 점수와 등급. 먼저 게임을 종료하세요.
+
+America
+= 미국
+
+China
+= 중국
+
+France
+= 프랑스
+
+India
+= 인도
+
+Italy
+= 이탈리아
+
+Mexico
+= 멕시코
+
+Thailand
+= 태국
+
+Game screen: cash and respect points
+= 게임 화면: 돈과 존경 점수
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= 게임 폴더의 savegame 폴더에 있는 .sav 프로필. 커리어의 돈과 존경 점수. 먼저 게임을 종료하세요.
+
+Game screen: the oil credits of both sides
+= 게임 화면: 양 진영의 석유 크레딧
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= 게임 폴더의 KKNDLEVS 안 SURVIVER 또는 EVOLVED 폴더에 있는 GAME0.SAV~GAME9.SAV. 양 진영의 석유 크레딧. 먼저 게임을 종료하세요.
+
+Survivors' oil credits
+= Survivors의 석유 크레딧
+
+Evolved oil credits
+= Evolved의 석유 크레딧
+
+Game screen: the campaign's victory points
+= 게임 화면: 캠페인의 승점
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= 게임 폴더의 SavedGames에 있는 .twt 세이브. 함대 비용으로 쓰는 캠페인의 승점. 먼저 게임을 종료하세요.
+
+Victory points
+= 승점
+
+Game screen: the cash of every railroad company
+= 게임 화면: 모든 철도 회사의 현금
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= 저장된 게임 (.GAM, Second Century·Gold·Platinum 판에서는 .GM2). 모든 철도 회사의 현금. 먼저 게임을 종료하세요.
+
+Company cash
+= 회사 현금
+
+Game screen: open shifts and stars of every restaurant
+= 게임 화면: 모든 식당의 열린 근무와 별
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs의 lunchprefs.txt. 프로필마다 모든 식당의 열린 근무와 별 획득 여부. 먼저 게임을 종료하세요.
+
+Shifts
+= 근무
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= 게임의 GAMES 폴더에 있는 원작의 세이브(.GM1, .GMC, .GX1 또는 .GXC)입니다. 모든 플레이어의 자원, 영웅의 기술과 군대와 유물, 성의 부대. 먼저 게임을 종료하세요.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <레벨>_<날짜> (확장자 없음, 이름은 옆에 있는 .meta 파일에 있음)
 
 More karts, first set
 = 추가 카트 1차
