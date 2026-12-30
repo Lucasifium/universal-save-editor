@@ -64216,9 +64216,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = 游戏界面：每个存档位的当前关卡、力量拳、面具、银色 Lum、笼子和剧情事件。打破的笼子会延长生命条
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= 游戏界面：生命值、物品栏，以及道具箱全部 64 格的物品和数量
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = 游戏界面：生命值，以及吉尔和卡洛斯各自的物品栏和 64 格道具箱的物品和数量
 
@@ -83261,3 +83258,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 难度(0–2)
+
+Alien weapon
+= 外星武器
+
+Quad rocket launcher
+= 四联火箭发射器
+
+Particle accelerator
+= 粒子加速器
+
+Fusion cannon
+= 聚变炮
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可以修改Gabaro、EP、攻击和防御。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可以修改队伍的金钱、生命、FP 和 TP。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可以修改队伍的金钱。请先关闭模拟器。
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Controller Pak 文件（.mpk、.srm 或 .n64）。可以修改生命数、生命之力、弹药和武器。
+
+Game screen: Gabaro, EP, attack and defense
+= 游戏界面：Gabaro、EP、攻击和防御
+
+Game screen: lives, life force, ammo and weapons
+= 游戏界面：生命数、生命之力、弹药和武器
+
+Game screen: the party's money
+= 游戏界面：队伍的金钱
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= 游戏界面：队伍的金钱，以及 Mag、Linear、Gre 和 Pepper 的生命、FP 和 TP

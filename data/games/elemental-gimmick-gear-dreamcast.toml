@@ -1,0 +1,16 @@
+name = "Elemental Gimmick Gear (Dreamcast)"
+tab = "Player"
+accent = [80, 130, 150]
+kind = "Elemental Gimmick Gear (Dreamcast) save"
+markers = ["/Player/Gabaro"]
+subtitle = "A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Gabaro", "/Player/Gabaro"],
+    ["EP", "/Player/EP"],
+    ["Max EP", "/Player/Max EP"],
+    ["Attack", "/Player/Attack"],
+    ["Defense", "/Player/Defense"],
+]

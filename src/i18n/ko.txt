@@ -64192,9 +64192,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = 게임 화면: 슬롯별 현재 레벨, 파워 주먹, 가면, 실버 럼, 우리, 스토리 이벤트. 부순 우리만큼 체력 바가 늘어납니다
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= 게임 화면: 체력, 소지품, 아이템 박스 64칸의 아이템과 수량
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = 게임 화면: 체력과 질, 카를로스 각각의 소지품 및 아이템 박스 64칸의 아이템과 수량
 
@@ -83231,3 +83228,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 난이도 (0–2)
+
+Alien weapon
+= 외계인 무기
+
+Quad rocket launcher
+= 4연장 로켓 발사기
+
+Particle accelerator
+= 입자 가속기
+
+Fusion cannon
+= 융합포
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 바꿀 수 있는 항목: Gabaro, EP, 공격, 방어력. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 바꿀 수 있는 항목: 파티의 돈, HP, FP, TP. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 바꿀 수 있는 항목: 파티의 돈. 먼저 에뮬레이터를 종료하십시오.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= 컨트롤러 팩 파일(.mpk, .srm 또는 .n64). 바꿀 수 있는 항목: 생명, 생명력, 탄약, 무기.
+
+Game screen: Gabaro, EP, attack and defense
+= 게임 화면: Gabaro, EP, 공격, 방어력
+
+Game screen: lives, life force, ammo and weapons
+= 게임 화면: 생명, 생명력, 탄약, 무기
+
+Game screen: the party's money
+= 게임 화면: 파티의 돈
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= 게임 화면: 파티의 돈과 Mag, Linear, Gre, Pepper의 HP, FP, TP

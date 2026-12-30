@@ -1,0 +1,28 @@
+!kind|Turok: Dinosaur Hunter (N64) save
+!pak|NTU
+!big
+!size|1000
+!is|0|000000030000001800000110
+!le|fc|u32|99
+Turok>Lives|fc|u32|0..99
+Turok>Life Force|f8|u32|0..99
+Ammo>Arrows|64|u32|0..30
+Ammo>Tek arrows|5c|u32|0..15
+Ammo>Bullets|50|u32|0..200
+Ammo>Shells|54|u32|0..40
+Ammo>Explosive shells|60|u32|0..20
+Ammo>Energy cells|58|u32|0..100
+Ammo>Minigun rounds|68|u32|0..500
+Ammo>Grenades|6c|u32|0..30
+Weapons>Bow|1f|b0|
+Weapons>Pistol|23|b0|
+Weapons>Shotgun|27|b0|
+Weapons>Automatic shotgun|2b|b0|
+Weapons>Assault rifle|2f|b0|
+Weapons>Pulse rifle|33|b0|
+Weapons>Minigun|37|b0|
+Weapons>Grenade launcher|3b|b0|
+Weapons>Alien weapon|3f|b0|
+Weapons>Quad rocket launcher|43|b0|
+Weapons>Particle accelerator|47|b0|
+Weapons>Fusion cannon|4b|b0|

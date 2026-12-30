@@ -1,0 +1,13 @@
+!kind|Evolution 2: Far Off Promise (Dreamcast) save
+!size|1400
+!not|280|u32
+!is|284|e8100000
+!sum|u32|u8|284|1368|280
+Party>Money|2c0|u32|0..15745599
+%Characters|300|74|Mag=0|Linear=1|Gre=2|Pepper=4
+HP|8|u16|1..9999
+Max HP|24|u16|1..9999
+FP|c|u16|0..9999
+Max FP|28|u16|0..9999
+TP|e|u16|0..9999
+%

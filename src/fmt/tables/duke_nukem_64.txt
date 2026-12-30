@@ -6,7 +6,7 @@
 !le|28|u16|999|4|11
 !le|dc|u8|1|2|11
 !not|dc|u8
-!not|78|u16
+!not|79|u8
 !le|78|u16|200
 Level|f|u8+1|-
 General>Health|78|u16|1..200

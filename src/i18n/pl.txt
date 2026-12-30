@@ -64217,9 +64217,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Ekran gry: obecny poziom, moc pięści, maski, srebrne lumy, klatki i wydarzenia każdego slotu. Rozbite klatki wydłużają pasek zdrowia
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Ekran gry: zdrowie, ekwipunek i wszystkie 64 miejsca skrzyni z przedmiotem i liczbą
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Ekran gry: zdrowie oraz ekwipunek i 64 miejsca skrzyni Jill i Carlosa z przedmiotem i liczbą
 
@@ -83265,3 +83262,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Poziom trudności (0–2)
+
+Alien weapon
+= Broń obcych
+
+Quad rocket launcher
+= Poczwórna wyrzutnia rakiet
+
+Particle accelerator
+= Akcelerator cząstek
+
+Fusion cannon
+= Działo fuzyjne
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Możesz zmienić Gabaro, EP, atak i obronę. Najpierw zamknij emulator.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Możesz zmienić pieniądze, HP, FP i TP drużyny. Najpierw zamknij emulator.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Możesz zmienić pieniądze drużyny. Najpierw zamknij emulator.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Plik Controller Paka (.mpk, .srm lub .n64). Możesz zmienić życia, siłę życiową, amunicję i broń.
+
+Game screen: Gabaro, EP, attack and defense
+= Ekran gry: Gabaro, EP, atak i obrona
+
+Game screen: lives, life force, ammo and weapons
+= Ekran gry: życia, siła życiowa, amunicja i broń
+
+Game screen: the party's money
+= Ekran gry: pieniądze drużyny
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Ekran gry: pieniądze drużyny oraz HP, FP i TP postaci Mag, Linear, Gre i Pepper

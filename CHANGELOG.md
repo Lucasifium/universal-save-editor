@@ -8,6 +8,10 @@
 - New game: Castlevania: Legacy of Darkness for the Nintendo 64 (health, gold, red jewels and healing items in every slot).
 - New game: Duke Nukem 64 for the Nintendo 64 (health, armor, ammo, weapons and equipment).
 - New game: Road Rash 64 for the Nintendo 64 (the money of the Big Game).
+- New game: Elemental Gimmick Gear (Dreamcast) (Gabaro, EP, attack and defense).
+- New game: Evolution: The World of Sacred Device (Dreamcast) (the party's money).
+- New game: Evolution 2: Far Off Promise (Dreamcast) (the party's money, and HP, FP and TP of four characters).
+- New game: Turok: Dinosaur Hunter for the Nintendo 64 (lives, life force, ammo and weapons).
 - New game: Turok 3: Shadow of Oblivion for the Nintendo 64 (health, life force, ammo and weapons).
 - Resident Evil 2: saves of the Nintendo 64 version open too, one slot at a time.
 - New game: Painkiller (2025) (gold and Ancient Souls).

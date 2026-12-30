@@ -64218,9 +64218,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = ゲーム画面：セーブスロットごとの現在のレベル、パワーフィスト、マスク、シルバーラム、檻、ストーリーの出来事を編集できます。檻を壊すと体力ゲージが伸びます
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= ゲーム画面：体力、所持品、アイテムボックス64枠のアイテムと個数
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = ゲーム画面：体力と、ジルとカルロスそれぞれの所持品とアイテムボックス64枠のアイテムと個数
 
@@ -83266,3 +83263,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = 難易度(0~2)
+
+Alien weapon
+= エイリアンウェポン
+
+Quad rocket launcher
+= 4連装ロケットランチャー
+
+Particle accelerator
+= 粒子加速器
+
+Fusion cannon
+= フュージョンキャノン
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。Gabaro、EP、攻撃、防御を変更できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。パーティのお金、HP、FP、TPを変更できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。パーティのお金を変更できます。先にエミュレーターを閉じてください。
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= コントローラパックのファイル（.mpk、.srm、.n64）。残機、ライフフォース、弾薬、武器を変更できます。
+
+Game screen: Gabaro, EP, attack and defense
+= ゲーム画面: Gabaro、EP、攻撃、防御
+
+Game screen: lives, life force, ammo and weapons
+= ゲーム画面: 残機、ライフフォース、弾薬、武器
+
+Game screen: the party's money
+= ゲーム画面: パーティのお金
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= ゲーム画面: パーティのお金と、Mag、Linear、Gre、PepperのHP、FP、TP

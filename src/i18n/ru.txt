@@ -64216,9 +64216,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Экран игры: текущий уровень, сила кулака, маски, серебряные Lums, клетки и события каждого слота. Разбитые клетки удлиняют полосу здоровья
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Экран игры: здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Экран игры: здоровье, а также инвентарь и 64 ячейки сундука Джилл и Карлоса с предметом и количеством
 
@@ -83261,3 +83258,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Сложность (0–2)
+
+Alien weapon
+= Инопланетное оружие
+
+Quad rocket launcher
+= Счетверённый ракетомёт
+
+Particle accelerator
+= Ускоритель частиц
+
+Fusion cannon
+= Термоядерная пушка
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Можно изменить Gabaro, EP, атаку и защиту. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Можно изменить деньги, HP, FP и TP группы. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Можно изменить деньги группы. Сначала закройте эмулятор.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Файл Controller Pak (.mpk, .srm или .n64). Можно изменить жизни, жизненную силу, боеприпасы и оружие.
+
+Game screen: Gabaro, EP, attack and defense
+= Экран игры: Gabaro, EP, атака и защита
+
+Game screen: lives, life force, ammo and weapons
+= Экран игры: жизни, жизненная сила, боеприпасы и оружие
+
+Game screen: the party's money
+= Экран игры: деньги группы
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Экран игры: деньги группы, а также HP, FP и TP персонажей Mag, Linear, Gre и Pepper

@@ -64220,9 +64220,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Spielansicht: aktuelles Level, Zauberfäuste, Masken, silberne Lums, Käfige und Ereignisse jedes Speicherplatzes. Zerbrochene Käfige verlängern die Lebensleiste
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Spielansicht: Gesundheit, das Inventar und alle 64 Plätze der Gegenstandskiste mit Gegenstand und Anzahl
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Spielansicht: Gesundheit sowie Inventar und 64 Kistenplätze von Jill und Carlos mit Gegenstand und Anzahl
 
@@ -83265,3 +83262,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Schwierigkeitsgrad (0–2)
+
+Alien weapon
+= Alienwaffe
+
+Quad rocket launcher
+= Vierfach-Raketenwerfer
+
+Particle accelerator
+= Teilchenbeschleuniger
+
+Fusion cannon
+= Fusionskanone
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Bearbeitbar sind Gabaro, EP, Angriff und Verteidigung. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Bearbeitbar sind Geld, HP, FP und TP der Gruppe. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Bearbeitbar ist das Geld der Gruppe. Schließe zuerst den Emulator.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Eine Controller-Pak-Datei (.mpk, .srm oder .n64). Bearbeitbar sind Leben, Lebenskraft, Munition und Waffen.
+
+Game screen: Gabaro, EP, attack and defense
+= Spielansicht: Gabaro, EP, Angriff und Verteidigung
+
+Game screen: lives, life force, ammo and weapons
+= Spielansicht: Leben, Lebenskraft, Munition und Waffen
+
+Game screen: the party's money
+= Spielansicht: das Geld der Gruppe
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Spielansicht: das Geld der Gruppe sowie HP, FP und TP von Mag, Linear, Gre und Pepper

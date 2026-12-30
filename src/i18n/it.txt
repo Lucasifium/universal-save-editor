@@ -64219,9 +64219,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Schermata di gioco: livello attuale, pugni magici, maschere, Lum d'argento, gabbie ed eventi di ogni slot. Le gabbie rotte allungano la barra della salute
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Schermata di gioco: salute, inventario e tutti i 64 spazi del baule con oggetto e quantità
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Schermata di gioco: salute, e l'inventario e i 64 spazi del baule di Jill e Carlos con oggetto e quantità
 
@@ -83267,3 +83264,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Difficoltà (0–2)
+
+Alien weapon
+= Arma aliena
+
+Quad rocket launcher
+= Lanciarazzi quadruplo
+
+Particle accelerator
+= Acceleratore di particelle
+
+Fusion cannon
+= Cannone a fusione
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Puoi modificare Gabaro, PE, attacco e difesa. Chiudi prima l'emulatore.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Puoi modificare il denaro, i PV, i PF e i TP del gruppo. Chiudi prima l'emulatore.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Puoi modificare il denaro del gruppo. Chiudi prima l'emulatore.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Un file del Controller Pak (.mpk, .srm o .n64). Puoi modificare vite, forza vitale, munizioni e armi.
+
+Game screen: Gabaro, EP, attack and defense
+= Schermata di gioco: Gabaro, PE, attacco e difesa
+
+Game screen: lives, life force, ammo and weapons
+= Schermata di gioco: vite, forza vitale, munizioni e armi
+
+Game screen: the party's money
+= Schermata di gioco: il denaro del gruppo
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Schermata di gioco: il denaro del gruppo, e PV, PF e TP di Mag, Linear, Gre e Pepper

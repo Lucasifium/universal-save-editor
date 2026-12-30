@@ -64217,9 +64217,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Écran de jeu : niveau actuel, poings magiques, masques, Lums argentés, cages et événements de chaque emplacement. Les cages brisées allongent la barre de vie
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Écran de jeu : santé, inventaire et les 64 emplacements du coffre, avec objet et quantité
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Écran de jeu : santé, inventaire et 64 emplacements de coffre de Jill et de Carlos, avec objet et quantité
 
@@ -83239,7 +83236,7 @@ Game screen: the money of the Big Game
 = Écran de jeu : l'argent du mode Big Game
 
 Game screen: health, the inventory and all 64 item box slots with item and quantity; Nintendo 64 emulator saves open too
-= Écran de jeu : santé, inventaire et les 64 emplacements du coffre, avec objet et quantité ; les sauvegardes d'émulateur Nintendo 64 s'ouvrent aussi
+= Écran de jeu : santé, inventaire et les 64 emplacements du coffre, avec objet et quantité ; les sauvegardes d'émulateur Nintendo 64 s'ouvrent aussi
 
 shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci, <game>.sra
 = shared_card_1.mcd, <save>.mcs (une sauvegarde par emplacement de carte), <game>.gci, <game>.sra
@@ -83262,3 +83259,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Difficulté (0–2)
+
+Alien weapon
+= Arme alien
+
+Quad rocket launcher
+= Lance-roquettes quadruple
+
+Particle accelerator
+= Accélérateur de particules
+
+Fusion cannon
+= Canon à fusion
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Vous pouvez modifier les Gabaro, les EP, l'attaque et la défense. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Vous pouvez modifier l'argent, les PV, les PF et les TP du groupe. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Vous pouvez modifier l'argent du groupe. Fermez d'abord l'émulateur.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Un fichier Controller Pak (.mpk, .srm ou .n64). Vous pouvez modifier les vies, la force vitale, les munitions et les armes.
+
+Game screen: Gabaro, EP, attack and defense
+= Écran de jeu : Gabaro, EP, attaque et défense
+
+Game screen: lives, life force, ammo and weapons
+= Écran de jeu : vies, force vitale, munitions et armes
+
+Game screen: the party's money
+= Écran de jeu : l'argent du groupe
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Écran de jeu : l'argent du groupe, et PV, PF et TP de Mag, Linear, Gre et Pepper

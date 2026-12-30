@@ -64217,9 +64217,6 @@ Game screen: level, experience, points, and every character and color bought in 
 Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar
 = Oyun ekranı: her kayıt yuvasının bölümü, güçlü yumrukları, maskeleri, gümüş Lum'ları, kafesleri ve hikâye olayları. Kırılan kafesler can çubuğunu uzatır
 
-Game screen: health, the inventory and all 64 item box slots with item and quantity
-= Oyun ekranı: sağlık, envanter ve eşya sandığının 64 yuvası, eşya ve miktarıyla
-
 Game screen: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity
 = Oyun ekranı: sağlık ile Jill ve Carlos'un envanteri ve 64 sandık yuvası, eşya ve miktarıyla
 
@@ -83262,3 +83259,54 @@ Gadget supply 2
 
 Difficulty (0–2)
 = Zorluk (0–2)
+
+Alien weapon
+= Uzaylı silahı
+
+Quad rocket launcher
+= Dörtlü roketatar
+
+Particle accelerator
+= Parçacık hızlandırıcı
+
+Fusion cannon
+= Füzyon topu
+
+Gabaro
+= Gabaro
+
+Mag Launcher
+= Mag Launcher
+
+Linear Cannon
+= Linear Cannon
+
+Gre Nade
+= Gre Nade
+
+Pepper Box
+= Pepper Box
+
+A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Değiştirilebilenler: Gabaro, EP, saldırı ve savunma. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Değiştirilebilenler: grubun parası, HP, FP ve TP değerleri. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. You can change the party's money. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Değiştirilebilenler: grubun parası. Önce emülatörü kapatın.
+
+A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons.
+= Bir Controller Pak dosyası (.mpk, .srm veya .n64). Değiştirilebilenler: canlar, yaşam gücü, cephane ve silahlar.
+
+Game screen: Gabaro, EP, attack and defense
+= Oyun ekranı: Gabaro, EP, saldırı ve savunma
+
+Game screen: lives, life force, ammo and weapons
+= Oyun ekranı: canlar, yaşam gücü, cephane ve silahlar
+
+Game screen: the party's money
+= Oyun ekranı: grubun parası
+
+Game screen: the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper
+= Oyun ekranı: grubun parası ile Mag, Linear, Gre ve Pepper'ın HP, FP ve TP değerleri

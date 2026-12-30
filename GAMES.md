@@ -2682,7 +2682,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N64</strong> (38)</summary>
+<summary><strong>N64</strong> (39)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2721,6 +2721,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` or `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key. All other flags are in the Tree. |
 | Turok 3: Shadow of Oblivion | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): health, life force, ammo and weapons. |
+| Turok: Dinosaur Hunter | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): lives, life force, ammo and weapons. |
 | WCW/nWo Revenge | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
 | WWF WrestleMania 2000 | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
 | Yoshi's Story | Black and White Yoshi, every course of Trial mode, and the best scores of the story and each course. |
@@ -3125,13 +3126,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (26)</summary>
+<summary><strong>Dreamcast</strong> (29)</summary>
 
 | Game | Screen |
 |---|---|
 | AirForce Delta | *Pilot*: money. |
 | Blue Stinger | *Player*: money. |
 | Ducati World | *Career*: credits. |
+| Elemental Gimmick Gear (Dreamcast) | *Player* (`.vms`, `.dci`): Gabaro, EP, attack and defense. |
+| Evolution 2: Far Off Promise (Dreamcast) | *Party* (`.vms`, `.dci`): the party's money, and HP, FP and TP of Mag, Linear, Gre and Pepper. |
+| Evolution: The World of Sacred Device (Dreamcast) | *Party* (`.vms`, `.dci`): the party's money. |
 | Gauntlet Legends | *Hero* (`.vms`, `.dci`): strength, speed, armor, magic, health and gold, up to each hero's own limits. |
 | Grand Theft Auto 2 (Dreamcast) | *Player* (`.vms`, `.dci`): cash, lives, health and the ammo of every weapon, for each saved game. |
 | Hoyle Casino | *Casino* (`.vms`, `.dci`): the player's bankroll. |
