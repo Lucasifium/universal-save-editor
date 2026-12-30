@@ -38885,9 +38885,6 @@ Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), 
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too)
 = ゲーム画面: Chris または Jill、体力、毒、使用したインクリボン、8 つのインベントリスロット、アイテムボックスの全 48 スロットのアイテムと数量 (Director's Cut のセーブにも対応)
 
-Game screen: Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
-= ゲーム画面: Chuck のレベル、PP、所持金、攻撃、スピード、体力、アイテムスロット、投擲の強化 (すべて最大にするボタン付き)。CRC-32 は書き直されます
-
 Game screen: Clams, each friend's level, experience, heart and juice in Headspace and Faraway Town, and the count of every snack, toy, weapon and charm by name
 = ゲーム画面: Clams、Headspace と Faraway Town の各フレンドのレベル、経験値、ハート、ジュース、すべてのスナック、おもちゃ、武器、チャームの所持数 (名前付き)
 
@@ -47316,9 +47313,6 @@ Sole Survivor
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 先にゲームを閉じてください。このゲームの Steam クラウド同期をオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
-
-Game screen: each character's and familiar's level, HP, MP and six stats
-= ゲーム画面: 各キャラクターと使い魔のレベル、HP、MP、6 つのステータス
 
 savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
 = Steam\userdata\<アカウント>\798460\remote の savedata00 とその他のスロット。各キャラクターと使い魔のレベル、HP、MP、6 つのステータス。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
@@ -56062,9 +56056,6 @@ Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, 
 Raz
 = ラズ
 
-Game screen: how many of each consumable you carry, up to 10, with your level and place shown
-= ゲーム画面: 持っている消耗品それぞれの数(最大10)。レベルと場所も表示
-
 Save Slot and Checkpoint files from Documents\\My Games\\South Park - The Stick of Truth\\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game. Close the game first.
 = Documents\My Games\South Park - The Stick of Truth\save の Save Slot と Checkpoint ファイル。バックパックには各消耗品を10個まで入れられます。名前はアイテムの画像のもので、ゲーム内と違うことがあります。先にゲームを終了してください。
 
@@ -56346,9 +56337,6 @@ Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one
 
 Wrath powers
 = ラースパワー
-
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
-= ゲーム画面: ギルト、体力とラースのポーション、デスが覚えた各スキルのポイント。渡し守のコインは表示のみです
 
 dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
 = dssave*.dsav はスロットごとに 1 ファイルで、元のゲームと Deathinitive Edition のどちらにも対応します。覚えたスキルには 3 ポイントまで振れます。先にゲームを終了してください。
@@ -56727,9 +56715,6 @@ Game screen: money, and each character's HP and SP
 
 sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.
 = SAVESLOT フォルダーの sudeki.fish。お金と各キャラクターの HP・SP。先にゲームを閉じてください。
-
-Game screen: Batman's health and experience
-= ゲーム画面: バットマンの体力と経験値
 
 Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Close the game first and let Steam Cloud finish.
 = Save0.sgd から Save3.sgd。体力と経験値。経験値が次のレベルに届くと次のアップグレードがもらえます。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。
@@ -57969,9 +57954,6 @@ Game screen: level, experience, free points, money, attributes and schools, also
 
 S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4 の S4-DATA_<NN>（スロットごとに1ファイル）。お金、侍ポイント、体力と活力、アイテム、すべての武器の攻撃力、耐久度、品質。先にゲームを終了してください。
-
-Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
-= ゲーム画面：お金、侍ポイント、体力と活力、アイテム、すべての武器の攻撃力、耐久度、品質
 
 Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
 = 通常の素材をすべて、ゲームで持てる上限の99にします。楽譜と音符は変えません。
@@ -70612,9 +70594,6 @@ Passive skill experience
 Game screen: COAM, loghunt points and the best rank of each replay mission
 = ゲーム画面: COAM、ログハントポイント、リプレイミッションごとの最高ランク
 
-Game screen: experience, level and difficulty
-= ゲーム画面: 経験値、レベル、難易度
-
 Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
 = ゲーム画面: 登場人物どうしの関係、物語の出来事、ボーナスポイント、エクストラメニューのすべて、読んだ雑誌
 
@@ -78205,9 +78184,6 @@ Game screen: each character's level, experience, current HP and SP, the eight st
 Game screen: essence, the level, experience and stats of all four fighters, materials and food
 = ゲーム画面：エッセンス、4人の戦士のレベル・経験値・能力値、素材、料理
 
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
-= ゲーム画面：金、体力と怒りのポーション、デスが覚えた各スキルのポイント（全スロット）
-
 Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
 = ゲーム画面：ゴールド、ブラッド・シャード、クラフト素材、グレーターリフトの鍵（通常、ハードコア、シーズンのヒーロー別）
 
@@ -78783,9 +78759,6 @@ Game screen: coins, jewels, hearts, items and enhancements
 
 Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
 = ゲーム画面：各ポケモンのレベル。PMチケット、電池の残り、食材も表示。保存時に復号して再び暗号化します
-
-Game screen: each character's level, HP, MP and six stats, with the play time and place shown
-= ゲーム画面：各キャラクターのレベル、HP、MP、6つの能力値。プレイ時間と場所も表示
 
 Game screen: lives and the level reached in each save slot, with lums and cages shown
 = ゲーム画面：各スロットの残機と到達レベル。ルムとケージも表示
@@ -85999,3 +85972,60 @@ dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and th
 
 Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
 = ゲーム画面: 各カスタムキャラクターのレベル、経験値、能力ポイント、6 つの能力値、各師匠との絆
+
+Get every combo card
+= すべてのコンボカードを入手
+
+Character bios
+= キャラクター紹介
+
+Character trophies
+= キャラクタートロフィー
+
+Max soul
+= ソウル最大値
+
+Money (cents)
+= 所持金（セント）
+
+Canadian money (cents)
+= カナダの通貨（セント）
+
+Stones of Power
+= 力の石
+
+Stones of Mystics
+= 神秘の石
+
+Stones of Resistance
+= 抵抗の石
+
+Sets every entry in this list to 1, which means found.
+= このリストの項目をすべて1（発見済み）にします。
+
+Sets the Scrap Metal, Ground Metal and Dojima Steel you already have to 999. Hihiirokane is left alone.
+= すでに持っている Scrap Metal、Ground Metal、Dojima Steel を999にします。Hihiirokane は変わりません。
+
+Game screen: Batman's health and experience, character bios, character trophies
+= ゲーム画面: バットマンの体力と経験値、キャラクター紹介、キャラクタートロフィー
+
+Game screen: experience, upgrade points, level and difficulty
+= ゲーム画面: 経験値、強化ポイント、レベル、難易度
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
+= ゲーム画面: ギルト、スキルポイント、体力とラースのポーション、デスが覚えた各スキルのポイント。渡し守のコインは表示のみです
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned, for every slot
+= ゲーム画面：金、スキルポイント、体力と怒りのポーション、デスが覚えた各スキルのポイント（全スロット）
+
+Game screen: combo cards, Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
+= ゲーム画面: コンボカード、Chuck のレベル、PP、所持金、攻撃、スピード、体力、アイテムスロット、投擲の強化 (すべて最大にするボタン付き)。CRC-32 は書き直されます
+
+Game screen: money, perk points, how many of each consumable you carry, up to 10, with your level and place shown
+= ゲーム画面: お金、パークポイント、持っている消耗品それぞれの数(最大10)。レベルと場所も表示
+
+Game screen: money, ore, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= ゲーム画面：お金、鉱石、侍ポイント、体力と活力、アイテム、すべての武器の攻撃力、耐久度、品質
+
+Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
+= ゲーム画面: ギルダー、カジノコイン、各キャラクターと使い魔のレベル、HP、MP、6 つのステータス

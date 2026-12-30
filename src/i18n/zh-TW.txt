@@ -38879,9 +38879,6 @@ Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), 
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too)
 = 遊戲畫面：Chris 或 Jill、生命值、中毒狀態、已使用的墨帶數、八個物品欄位以及全部 48 個物品箱欄位的物品和數量（Director's Cut 存檔同樣支援）
 
-Game screen: Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
-= 遊戲畫面：Chuck 的等級、PP、金錢，以及攻擊、速度、生命值、物品欄位和投擲升級（帶有一鍵拉滿的按鈕）；CRC-32 會重新寫入
-
 Game screen: Clams, each friend's level, experience, heart and juice in Headspace and Faraway Town, and the count of every snack, toy, weapon and charm by name
 = 遊戲畫面：Clams、Headspace 和 Faraway Town 中每位朋友的等級、經驗、heart 和 juice，以及按名稱列出的每種零食、玩具、武器和護符的數量
 
@@ -46989,9 +46986,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 請先關閉遊戲。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
-
-Game screen: each character's and familiar's level, HP, MP and six stats
-= 遊戲畫面：每個角色和使魔的等級、HP、MP 和六項屬性
 
 savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
 = 位於 Steam\userdata\<帳號>\798460\remote 的 savedata00 及其他存檔欄位。每個角色和使魔的等級、HP、MP 和六項屬性。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
@@ -56011,9 +56005,6 @@ Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, 
 Raz
 = Raz
 
-Game screen: how many of each consumable you carry, up to 10, with your level and place shown
-= 遊戲畫面：攜帶的每種消耗品數量，最多 10 個，並顯示等級和地點
-
 Save Slot and Checkpoint files from Documents\\My Games\\South Park - The Stick of Truth\\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game. Close the game first.
 = Documents\My Games\South Park - The Stick of Truth\save 中的 Save Slot 和 Checkpoint 檔案。背包裡每種消耗品最多放 10 個。名稱來自物品圖片，少數與遊戲中不同。請先關閉遊戲。
 
@@ -56295,9 +56286,6 @@ Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one
 
 Wrath powers
 = 怒氣能力
-
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
-= 遊戲畫面：金幣、生命與怒氣藥水，以及死神已學會的每個技能的點數。船夫硬幣僅供檢視
 
 dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
 = dssave*.dsav，每個存檔位一個檔案，來自原版遊戲或 Deathinitive Edition。已學會的技能最多可加三點。請先關閉遊戲。
@@ -56685,9 +56673,6 @@ Game screen: money, and each character's HP and SP
 
 sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.
 = SAVESLOT 資料夾中的 sudeki.fish。金錢，以及每個角色的生命和 SP。請先關閉遊戲。
-
-Game screen: Batman's health and experience
-= 遊戲畫面：蝙蝠俠的生命值和經驗
 
 Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Close the game first and let Steam Cloud finish.
 = Save0.sgd 至 Save3.sgd。生命值和經驗；經驗達到下一級時獲得下一次升級。請先關閉遊戲並等待 Steam 雲端同步完成。
@@ -57927,9 +57912,6 @@ Game screen: level, experience, free points, money, attributes and schools, also
 
 S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4 中的 S4-DATA_<NN>（每個存檔位一個檔案）。金錢、武士點數、生命和活力、物品，以及每把武器的攻擊、耐久和品質。請先關閉遊戲。
-
-Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
-= 遊戲畫面：金錢、武士點數、生命和活力、物品，以及每把武器的攻擊、耐久和品質
 
 Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
 = 把每種普通材料設為99，也就是遊戲允許攜帶的上限。樂譜和音符保持不變。
@@ -70608,9 +70590,6 @@ Passive skill experience
 Game screen: COAM, loghunt points and the best rank of each replay mission
 = 遊戲畫面：COAM、獵取日誌點數和每個可重玩任務的最佳評級
 
-Game screen: experience, level and difficulty
-= 遊戲畫面：經驗、等級和難度
-
 Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
 = 遊戲畫面：角色之間的關係、劇情中發生過的事件、獎勵點數、額外內容選單的全部項目和讀過的雜誌
 
@@ -78201,9 +78180,6 @@ Game screen: each character's level, experience, current HP and SP, the eight st
 Game screen: essence, the level, experience and stats of all four fighters, materials and food
 = 遊戲畫面：精華、四名戰士的等級、經驗和屬性、材料以及食物
 
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
-= 遊戲畫面：金幣、生命與憤怒藥水，以及死神已學會的每項技能的點數（每個存檔位）
-
 Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
 = 遊戲畫面：金幣、血岩碎片、製作材料和大祕境鑰石，一般、專家和賽季英雄分開
 
@@ -78779,9 +78755,6 @@ Game screen: coins, jewels, hearts, items and enhancements
 
 Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
 = 遊戲介面：每隻寶可夢的等級，並顯示PM券、電池電量和食材。儲存時解密並重新加密
-
-Game screen: each character's level, HP, MP and six stats, with the play time and place shown
-= 遊戲介面：每個角色的等級、HP、MP和六項能力，並顯示遊戲時間與地點
 
 Game screen: lives and the level reached in each save slot, with lums and cages shown
 = 遊戲介面：每個存檔槽的生命數與到達的關卡，並顯示光精靈與籠子
@@ -85995,3 +85968,60 @@ dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and th
 
 Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
 = 遊戲畫面：每個自定義角色的等級、經驗、屬性點和六項屬性，以及與每位師父的羈絆
+
+Get every combo card
+= 取得所有組合卡
+
+Character bios
+= 角色檔案
+
+Character trophies
+= 角色獎盃
+
+Max soul
+= 靈魂上限
+
+Money (cents)
+= 金錢（美分）
+
+Canadian money (cents)
+= 加拿大幣（分）
+
+Stones of Power
+= 力量之石
+
+Stones of Mystics
+= 秘法之石
+
+Stones of Resistance
+= 抗性之石
+
+Sets every entry in this list to 1, which means found.
+= 將此清單中的每一項設為 1，即已找到。
+
+Sets the Scrap Metal, Ground Metal and Dojima Steel you already have to 999. Hihiirokane is left alone.
+= 將已擁有的 Scrap Metal、Ground Metal 和 Dojima Steel 設為 999。Hihiirokane 不變。
+
+Game screen: Batman's health and experience, character bios, character trophies
+= 遊戲畫面：蝙蝠俠的生命值和經驗、角色檔案、角色獎盃
+
+Game screen: experience, upgrade points, level and difficulty
+= 遊戲畫面：經驗、升級點數、等級和難度
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
+= 遊戲畫面：金幣、技能點、生命與怒氣藥水，以及死神已學會的每個技能的點數。船夫硬幣僅供檢視
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned, for every slot
+= 遊戲畫面：金幣、技能點、生命與憤怒藥水，以及死神已學會的每項技能的點數（每個存檔位）
+
+Game screen: combo cards, Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
+= 遊戲畫面：組合卡、Chuck 的等級、PP、金錢，以及攻擊、速度、生命值、物品欄位和投擲升級（帶有一鍵拉滿的按鈕）；CRC-32 會重新寫入
+
+Game screen: money, perk points, how many of each consumable you carry, up to 10, with your level and place shown
+= 遊戲畫面：金錢、特長點數、攜帶的每種消耗品數量，最多 10 個，並顯示等級和地點
+
+Game screen: money, ore, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= 遊戲畫面：金錢、礦石、武士點數、生命和活力、物品，以及每把武器的攻擊、耐久和品質
+
+Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
+= 遊戲畫面：金幣、賭場籌碼、每個角色和使魔的等級、HP、MP 和六項屬性

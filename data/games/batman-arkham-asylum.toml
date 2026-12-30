@@ -19,3 +19,25 @@ rows = [
     ["Level", "/Batman/Level"],
     ["Minutes played", "/Batman/Minutes played"],
 ]
+
+[[lists]]
+title = "Character bios"
+path = "/Character bios"
+shape = "map"
+
+[lists.max]
+ids = ["Bio 1", "Bio 2", "Bio 3", "Bio 4", "Bio 5", "Bio 6", "Bio 7", "Bio 8", "Bio 9", "Bio 10", "Bio 11", "Bio 12", "Bio 13", "Bio 14", "Bio 15", "Bio 16", "Bio 17", "Bio 18", "Bio 19", "Bio 20", "Bio 21", "Bio 22", "Bio 23", "Bio 24", "Bio 25", "Bio 26", "Bio 27", "Bio 28", "Bio 29", "Bio 30", "Bio 31", "Bio 32", "Bio 33", "Bio 34", "Bio 35", "Bio 36", "Bio 37", "Bio 38", "Bio 39", "Bio 40", "Bio 41", "Bio 42"]
+cap = 1
+label = "Unlock everything in this list"
+about = "Sets every entry in this list to 1, which means found."
+
+[[lists]]
+title = "Character trophies"
+path = "/Character trophies"
+shape = "map"
+
+[lists.max]
+ids = ["Trophy 1", "Trophy 2", "Trophy 3", "Trophy 4", "Trophy 5", "Trophy 6", "Trophy 7", "Trophy 8", "Trophy 9", "Trophy 10", "Trophy 11", "Trophy 12", "Trophy 13", "Trophy 14", "Trophy 15", "Trophy 16", "Trophy 17", "Trophy 18", "Trophy 19", "Trophy 20"]
+cap = 1
+label = "Unlock everything in this list"
+about = "Sets every entry in this list to 1, which means found."

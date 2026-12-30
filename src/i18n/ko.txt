@@ -38876,9 +38876,6 @@ Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), 
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too)
 = 게임 화면: Chris 또는 Jill, 체력, 독, 사용한 잉크 리본, 인벤토리 슬롯 8개와 아이템 상자 슬롯 48개 전체의 아이템과 수량(Director's Cut 세이브 포함)
 
-Game screen: Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
-= 게임 화면: Chuck의 레벨, PP, 돈, 공격, 속도, 체력, 아이템 슬롯, 투척 강화(최대로 올리는 버튼 포함). CRC-32는 다시 기록됩니다
-
 Game screen: Clams, each friend's level, experience, heart and juice in Headspace and Faraway Town, and the count of every snack, toy, weapon and charm by name
 = 게임 화면: Clams, Headspace와 Faraway Town에 있는 각 친구의 레벨, 경험치, 하트, 주스, 그리고 모든 간식, 장난감, 무기, 참의 개수(이름별)
 
@@ -46992,9 +46989,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 먼저 게임을 종료하세요. 이 게임의 Steam 클라우드 동기화를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
-
-Game screen: each character's and familiar's level, HP, MP and six stats
-= 게임 화면: 각 캐릭터와 사역마의 레벨, HP, MP, 능력치 6종
 
 savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
 = Steam\userdata\<계정>\798460\remote의 savedata00 및 다른 슬롯. 각 캐릭터와 사역마의 레벨, HP, MP, 능력치 6종. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
@@ -56016,9 +56010,6 @@ Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, 
 Raz
 = 라즈
 
-Game screen: how many of each consumable you carry, up to 10, with your level and place shown
-= 게임 화면: 가지고 있는 소모품별 수량(최대 10). 레벨과 장소도 표시
-
 Save Slot and Checkpoint files from Documents\\My Games\\South Park - The Stick of Truth\\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game. Close the game first.
 = Documents\My Games\South Park - The Stick of Truth\save의 Save Slot 및 Checkpoint 파일. 배낭에는 소모품을 종류별로 10개까지 넣을 수 있습니다. 이름은 아이템 그림에서 온 것이라 게임과 다를 수 있습니다. 먼저 게임을 종료하세요.
 
@@ -56300,9 +56291,6 @@ Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one
 
 Wrath powers
 = 분노 능력
-
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
-= 게임 화면: 금화, 체력 및 분노 물약, 데스가 배운 각 기술의 포인트. 뱃사공의 동전은 표시됩니다
 
 dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
 = 원작 또는 Deathinitive Edition의 dssave*.dsav 파일로, 슬롯마다 하나씩 있습니다. 배운 기술에는 최대 3포인트까지 넣을 수 있습니다. 먼저 게임을 종료하세요.
@@ -56690,9 +56678,6 @@ Game screen: money, and each character's HP and SP
 
 sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.
 = SAVESLOT 폴더의 sudeki.fish. 돈과 각 캐릭터의 HP, SP. 먼저 게임을 종료하세요.
-
-Game screen: Batman's health and experience
-= 게임 화면: 배트맨의 체력과 경험치
 
 Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Close the game first and let Steam Cloud finish.
 = Save0.sgd부터 Save3.sgd까지. 체력과 경험치. 경험치가 다음 레벨에 닿으면 다음 업그레이드를 받습니다. 먼저 게임을 종료하고 Steam 클라우드 동기화가 끝날 때까지 기다리세요.
@@ -57935,9 +57920,6 @@ Game screen: level, experience, free points, money, attributes and schools, also
 
 S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4의 S4-DATA_<NN>(슬롯마다 파일 하나). 돈, 사무라이 포인트, 체력과 활력, 아이템, 모든 무기의 공격력, 내구도, 품질. 먼저 게임을 종료하세요.
-
-Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
-= 게임 화면: 돈, 사무라이 포인트, 체력과 활력, 아이템, 모든 무기의 공격력, 내구도, 품질
 
 Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
 = 일반 재료를 모두 게임에서 가질 수 있는 최대치인 99로 맞춥니다. 악보와 음표는 그대로 둡니다.
@@ -70577,9 +70559,6 @@ Passive skill experience
 Game screen: COAM, loghunt points and the best rank of each replay mission
 = 게임 화면: COAM, 로그헌트 포인트, 리플레이 미션별 최고 랭크
 
-Game screen: experience, level and difficulty
-= 게임 화면: 경험치, 레벨, 난이도
-
 Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
 = 게임 화면: 인물 사이의 관계, 이야기에서 일어난 일, 보너스 포인트, 엑스트라 메뉴 전체, 읽은 잡지
 
@@ -78170,9 +78149,6 @@ Game screen: each character's level, experience, current HP and SP, the eight st
 Game screen: essence, the level, experience and stats of all four fighters, materials and food
 = 게임 화면: 정수, 네 전사의 레벨과 경험치와 능력치, 재료, 음식
 
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
-= 게임 화면: 금화, 체력 및 분노 물약, 데스가 배운 모든 기술의 포인트(모든 슬롯)
-
 Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
 = 게임 화면: 금화, 핏빛 파편, 제작 재료, 대균열 쇠돌(일반, 하드코어, 시즌 영웅별)
 
@@ -78748,9 +78724,6 @@ Game screen: coins, jewels, hearts, items and enhancements
 
 Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
 = 게임 화면: 포켓몬별 레벨. PM티켓, 배터리 충전, 재료도 표시합니다. 저장할 때 복호화 후 다시 암호화합니다
-
-Game screen: each character's level, HP, MP and six stats, with the play time and place shown
-= 게임 화면: 캐릭터별 레벨, HP, MP와 능력치 6가지. 플레이 시간과 장소도 표시
 
 Game screen: lives and the level reached in each save slot, with lums and cages shown
 = 게임 화면: 슬롯별 목숨과 도달한 레벨. 럼과 우리도 표시
@@ -85964,3 +85937,60 @@ dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and th
 
 Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
 = 게임 화면: 각 커스텀 캐릭터의 레벨, 경험치, 속성 포인트, 여섯 가지 속성, 각 스승과의 유대
+
+Get every combo card
+= 모든 콤보 카드 받기
+
+Character bios
+= 캐릭터 소개
+
+Character trophies
+= 캐릭터 트로피
+
+Max soul
+= 최대 영혼
+
+Money (cents)
+= 돈(센트)
+
+Canadian money (cents)
+= 캐나다 돈(센트)
+
+Stones of Power
+= 힘의 돌
+
+Stones of Mystics
+= 신비의 돌
+
+Stones of Resistance
+= 저항의 돌
+
+Sets every entry in this list to 1, which means found.
+= 이 목록의 모든 항목을 1(발견함)로 설정합니다.
+
+Sets the Scrap Metal, Ground Metal and Dojima Steel you already have to 999. Hihiirokane is left alone.
+= 이미 가지고 있는 Scrap Metal, Ground Metal, Dojima Steel을 999로 설정합니다. Hihiirokane는 그대로 둡니다.
+
+Game screen: Batman's health and experience, character bios, character trophies
+= 게임 화면: 배트맨의 체력과 경험치, 캐릭터 소개, 캐릭터 트로피
+
+Game screen: experience, upgrade points, level and difficulty
+= 게임 화면: 경험치, 강화 포인트, 레벨, 난이도
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
+= 게임 화면: 금화, 스킬 포인트, 체력 및 분노 물약, 데스가 배운 각 기술의 포인트. 뱃사공의 동전은 표시됩니다
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned, for every slot
+= 게임 화면: 금화, 스킬 포인트, 체력 및 분노 물약, 데스가 배운 모든 기술의 포인트(모든 슬롯)
+
+Game screen: combo cards, Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
+= 게임 화면: 콤보 카드, Chuck의 레벨, PP, 돈, 공격, 속도, 체력, 아이템 슬롯, 투척 강화(최대로 올리는 버튼 포함). CRC-32는 다시 기록됩니다
+
+Game screen: money, perk points, how many of each consumable you carry, up to 10, with your level and place shown
+= 게임 화면: 돈, 퍽 포인트, 가지고 있는 소모품별 수량(최대 10). 레벨과 장소도 표시
+
+Game screen: money, ore, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= 게임 화면: 돈, 광석, 사무라이 포인트, 체력과 활력, 아이템, 모든 무기의 공격력, 내구도, 품질
+
+Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
+= 게임 화면: 길더, 카지노 코인, 각 캐릭터와 사역마의 레벨, HP, MP, 능력치 6종

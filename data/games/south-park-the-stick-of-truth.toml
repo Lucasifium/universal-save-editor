@@ -13,6 +13,16 @@ tiles = [
     ["Patches and strap-ons", "/Save/Patches and strap-ons"],
 ]
 
+[[sections]]
+title = "Hero"
+rows = [
+    ["Experience", "/Hero/Experience"],
+    ["Upgrade points", "/Hero/Upgrade points"],
+    ["Perk points", "/Hero/Perk points"],
+    ["Money (cents)", "/Hero/Money (in cents)"],
+    ["Canadian money (cents)", "/Hero/Canadian money (in cents)"],
+]
+
 [[lists]]
 title = "Consumables"
 path = "/Consumables"

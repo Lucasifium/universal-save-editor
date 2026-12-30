@@ -190,6 +190,11 @@ pub const DR2_STAT_NAMES: [(&str, i64, i64); 8] = [
 /// How far apart the three save slots of Dead Rising 2 are.
 const DR2_SLOT: usize = 100_000;
 
+/// A flag for each combo card, right after the stats; the published code for all of them sets this
+/// many.
+pub const DR2_CARDS: usize = 164;
+const DR2_TO_CARDS: usize = 40;
+
 fn stats(b: &mut Builder, who: &str, at: usize) {
     for (i, (k, lo, hi)) in DR2_STAT_NAMES.into_iter().enumerate() {
         b.ranged(&[who, k], at + 4 * i, Kind::I32, lo, hi);
@@ -207,7 +212,14 @@ pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("no saved game in this Dead Rising 2 save".into());
     }
     for s in used {
-        stats(&mut b, &format!("Slot {}", s + 1), l.stats + s * DR2_SLOT);
+        let (who, at) = (format!("Slot {}", s + 1), l.stats + s * DR2_SLOT);
+        stats(&mut b, &who, at);
+        let cards = at + DR2_TO_CARDS;
+        if d[cards..cards + DR2_CARDS].iter().all(|&c| c < 2) {
+            for i in 0..DR2_CARDS {
+                b.ranged(&[&who, "Combo card flags", &(i + 1).to_string()], cards + i, Kind::U8, 0, 1);
+            }
+        }
     }
     Ok(b.finish(KIND_DR2, Checksum::Custom(fix_dr2)).with_note(
         crate::i18n::tx("Chuck's level, PP, money and the five level-up stats."),
@@ -298,6 +310,9 @@ mod tests {
             assert_eq!(doc.view.pointer("/Slot 1/Money"), Some(&Value::from(1234)), "{}", l.len);
             assert!(doc.view.get("Slot 2").is_none());
             assert!(doc.set("/Slot 1/Attack", Value::from(8)).is_err());
+            assert!(doc.set(&format!("/Slot 1/Combo card flags/{DR2_CARDS}"), Value::from(2)).is_err());
+            doc.set(&format!("/Slot 1/Combo card flags/{DR2_CARDS}"), Value::from(1)).unwrap();
+            assert_eq!(doc.to_bytes().unwrap()[l.stats + DR2_TO_CARDS + DR2_CARDS - 1], 1);
             doc.set("/Slot 1/Attack", Value::from(7)).unwrap();
             let out = doc.to_bytes().unwrap();
             assert!(looks_dr2(&out));

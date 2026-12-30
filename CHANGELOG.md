@@ -26,6 +26,15 @@
 - New: Silent Hill 2 (2001) for PC and Xbox (health, healing items and ammo). The PlayStation 2 screen has the health too.
 - New: Onimusha: Warlords (2019) for PC and Switch (enhancement points and items).
 - New: Onimusha 3: Demon Siege for PC (souls, items and arrows).
+- Ni no Kuni: Wrath of the White Witch, on PC and Switch: guilders, casino coins, and the level, experience, bond and stats of every familiar.
+- South Park: The Stick of Truth: money, Canadian money, experience, upgrade points and perk points.
+- Darksiders II: skill points, and the Stones of Power, Mystics and Resistance.
+- Way of the Samurai 4: the blacksmith's ore, soul, and the maximum of each meter.
+- Dead Rising 2: a button for every combo card.
+- Batman: Arkham Asylum: character bios and character trophies.
+- Batman: Arkham Origins: upgrade points.
+- Fixed: some Ni no Kuni: Wrath of the White Witch Remastered saves did not open, and four of the six stats had the wrong names.
+- Fixed: Way of the Samurai 4 showed health as vitality, and maximum health as health.
 - Fixed: a second checksum in Onimusha: Warlords saves for the PlayStation 2 is now updated.
 - Grand Theft Auto: Vice City for the PlayStation 2: health and armor.
 - Beyond Good & Evil: K-bups, Starkos, PA-1s, pearls and the parts of the hovercraft, on PC and GameCube. PlayStation 2 saves open too.

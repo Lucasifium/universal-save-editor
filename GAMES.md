@@ -183,10 +183,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Barrow Hill: The Dark Path | *Inventory*: which items you carry, and every variable of the story under its name in the game, from `save<NNN>.tdps`. |
 | Bastion | *The Kid*: fragments, and the upgrade items you hold for each weapon next to the upgrades it has, and the level of each building |
 | Baten Kaitos I & II HD Remaster | *Party*: money and the level, HP and stats of all six characters of the first game. |
-| Batman: Arkham Asylum | *Batman*: health and experience, with the level and the experience for the next one |
+| Batman: Arkham Asylum | *Batman*: health and experience, with the level and the experience for the next one, and all character bios and trophies |
 | Batman: Arkham City | *Progress*: difficulty, experience, player level and the upgrades bought for Batman and Catwoman. A brand-new game has no experience to edit yet. |
 | Batman: Arkham Knight | *Riddler*: tick a Riddler Trophy, riddle, breakable object or bomb rioter as done in every area you have been to, and the hours played, from `BAK1Save<slot>x<number>.sgd`. What is already done stays done. |
-| Batman: Arkham Origins | *Batman*: experience, level and difficulty |
+| Batman: Arkham Origins | *Batman*: experience, level, upgrade points to spend and difficulty |
 | Batman: The Telltale Series | *Bruce*: what happened in each episode, from the autosave of a slot. |
 | Battle Brothers | *Company*: crowns, ammunition, tools and medical supplies. *Mercenaries*: level, experience, perk points, attributes and talent stars. |
 | Battle Mages | *Mage*: mana, skills and experience, and the people and stores of the towns. |
@@ -463,7 +463,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Darklands | *Party*: florins, groschen and pfennigs, bank notes, fame, the philosopher's stone, and the attributes and all 19 skills of every member |
 | Darksiders | *Hero*: souls, health, wrath and difficulty of every save in the file, and the level of each weapon and Wrath power. Works for the original game and the Warmastered Edition |
 | Darksiders Genesis | *Horsemen*: souls, coins, keys, health potions, creature cores, weapons and gadgets, Strife's and War's powers, play time, and each horseman's wrath and health and wrath shards, from `SaveSlot_N.sav`. |
-| Darksiders II | *Hero*: gilt, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown. Works for the original game and the Deathinitive Edition |
+| Darksiders II | *Hero*: gilt, skill points, health and wrath potions, the Stones of Power, Mystics and Resistance you carry, and the points in every skill Death has learned. Boatman coins are shown. Works for the original game and the Deathinitive Edition |
 | Darksiders III | Souls, and Health, Stamina, Strength, Arcane and Wrath up to 100, with the attribute points kept in step. *Weapons*: levels up to 13. *Items*: potions, artifacts, adamantine and other stacks you already carry. Level, experience and play time are shown. `save_N.sav` |
 | Darkwood | *Survivor*: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount, from `sav.dat`. |
 | DARQ | *Dreams*: unlocked levels and found journals. |
@@ -480,7 +480,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dead Island 2 | *Slayer*: money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon. |
 | Dead Island: Riptide | *Survivor*: the same screen as Dead Island, from `save_N.sav`. |
 | Dead Rising | *Survivor*: Frank's level, PP, maximum health and skills, with buttons to learn every skill or reach level 50. |
-| Dead Rising 2 | *Survivor*: Chuck's level, PP and money, plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them, for each save slot in use. |
+| Dead Rising 2 | *Survivor*: Chuck's level, PP and money, plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them and one for every combo card, for each save slot in use. |
 | Dead Rising 2: Off the Record | *Survivor*: Frank's level, PP and money (the load screen's copy follows), plus attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them. |
 | Dead Space (2008) | *Isaac*: credits, power nodes, health, air and stasis. *Inventory* and *Safe*: the count of each kind of ammunition, with everything else shown. From `ds_slot_NN.deadspacesaved`. |
 | Dead Space 2 | *Isaac*: credits, power nodes, health, stasis and air, and the quantity of every item in the inventory by slot (ammo, med packs, stasis packs, power nodes, schematics), from `ds_slot_NN.deadspace2saved`. |
@@ -1315,7 +1315,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Neverwinter Nights: Enhanced Edition | *Character*: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module `.sav`, with `player.bic` kept in step) or a vault character (`.bic`). |
 | New Super Lucky's Tale | *Lucky*: coins, lives and points. |
 | Ni no Kuni II: Revenant Kingdom | *Saved game*: guilders, kingsguilders, tokens and difficulty. *Party*: each member's experience, HP and MP. *Items*: all 554 remedies, sweets, meals, ingredients and materials by name, with a Max crafting materials button (999 each). *Statistics*. |
-| Ni no Kuni: Wrath of the White Witch Remastered | *Party*: each character's and familiar's level, HP, MP and six stats, from `savedata00` and the other slots. Turn Steam Cloud off for the game first. |
+| Ni no Kuni: Wrath of the White Witch Remastered | *Party*: guilders, casino coins, each character's level, experience, HP, MP and six stats, and the level, experience, bond and stats of every familiar, from `savedata00` and the other slots. Turn Steam Cloud off for the game first. |
 | Nickelodeon Kart Racers 3: Slime Speedway | *Racer*: currency earned and spent, and slime tokens. |
 | NieR Replicant ver.1.22474487139... | *Slots*: health, level, experience, money, weapons and their levels, recovery items, seeds, crops, bait, fish and materials, with Max crafting materials (99 each), from `GAMEDATA`. |
 | NieR:Automata | Money, experience (with the level it gives), every recovery item and material by name (99 each), weapons and their levels (1 to 4), plug-in chips (level, storage cost, new chips) and a *Max crafting materials* button. |
@@ -1731,7 +1731,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sons of the Forest | *Companions* (`SaveData.json`): Kelvin's and Virginia's health, energy, hydration and affection, and a **Bring back** button if one of them died. *Game* (`GameStateSaveData.json`): the day and time, and whether a companion is dead. *Weather* (`WeatherSystemSaveData.json`): the season's starting day offset. *Player* (`PlayerStateSaveData.json`): health, stamina, hydration, rest, strength and its level. *Inventory* (`PlayerInventorySaveData.json`): the items carried, by name, and more than 80 others to add. Its **Max crafting materials** button fills logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin to the game's own carrying limit for each, and leaves weapons, ammo, food, blueprints and story items alone. |
 | Soulmask | *Players*: each player's technology points and the unspent attribute points of the body they use, from `world.db`. |
 | South of Midnight | *Hazel*: floofs and health filament to spend. |
-| South Park: The Stick of Truth | *Backpack*: how many of each consumable you carry, up to 10, with level, place and the number of weapons, costume pieces and patches shown. From `Save Slot NNN.sav` and `Checkpoint N.sav`. |
+| South Park: The Stick of Truth | *Backpack*: money, Canadian money, experience, upgrade and perk points, and how many of each consumable you carry, up to 10, with level, place and the number of weapons, costume pieces and patches shown. From `Save Slot NNN.sav` and `Checkpoint N.sav`. |
 | Space Engineers | *World*: the world's rules from `Sandbox.sbc` (inventory, assembler, refinery, welder, grinder and hacking multipliers, environment damage, player limit) and a table of the credits of every identity. Ships, blocks and inventories are in the Tree and in `SANDBOX_0_0_0_.sbs`. |
 | Space Haven | *Fleet*: credits, the day and time, the difficulty options, and a table of each ship's crew with health, rest, mood, the four attributes and every skill level. The items in each ship's storage, up to what it holds. |
 | Space Quest IV: Roger Wilco and the Time Rippers | *Roger*: score and the items Roger carries, from `SQ4SG.000` and up. |
@@ -2199,7 +2199,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wasteland 3 | *Rangers*: money, each ranger's level, XP, hit points, attributes and unspent points, every skill (new ones can be learned) and a tick list of perks, item quantities in the inventory and stash by name, weapons, armor, mods, ammo, consumables and crafting parts to add, Fame, each faction's reputation (negative allowed) and the quest counters the game keeps. Buttons max every skill or learn every perk for the ranger shown. |
 | Watch Dogs | *Aiden*: money, unspent skill points and experience. |
 | Watch Dogs 2 | *Marcus*: money, followers and research points (while some are unspent), and the lifetime totals. |
-| Way of the Samurai 4 | *Samurai*: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. |
+| Way of the Samurai 4 | *Samurai*: money, samurai points, health, vitality and soul, the blacksmith's ore, items, and every weapon's attack, durability and quality. |
 | We Happy Few | *Bag*: the amount and condition of everything you carry, wear or keep in the Pneumatic Stash, and the skills you have learned. |
 | Weapon Shop Fantasy | *Shop*: money, storage and the stats of your staff. |
 | WEBFISHING | *Fishing*: money, level, bait, rod and buddy upgrades, the camp loan, quest progress, how many of each fish you caught with its record size, and which lures, bait, clothes and titles you own, from `webfishing_save_slot_0.sav`. |
@@ -2926,7 +2926,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Creature in the Well | *Engineer* (`CITW`): health, energy and core upgrades of every save slot. |
 | Croc's World 3 (Switch) | *Progress*: how many levels are finished in each half. |
 | Cruis'n Blast | *Garage*: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track. |
-| Darksiders II: Deathinitive Edition | *Hero*: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot. |
+| Darksiders II: Deathinitive Edition | *Hero*: gilt, skill points, health and wrath potions, and the points in every skill Death has learned, for every slot. |
 | Demon's Tier+ (Switch) | *Hero*: dragon coins, keys, magic ropes and potions. |
 | Diablo III | *Currencies*: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes. |
 | Disgaea 1 Complete | *Characters*: each character's level, experience, current HP and SP, the eight stats and mana. |
@@ -2974,7 +2974,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Morphies Law (Switch) | *Player*: coins, experience and player level. |
 | Must Dash Amigos | *Garage* (`mda`): money and unlocked outfits. |
 | New Super Mario Bros. U Deluxe | *Mario* (`rp_savedata.dat`): lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included. |
-| Ni no Kuni: Wrath of the White Witch | *Party* (`ninokuni.sav`): each character's level, HP, MP and six stats, with the play time and place shown. |
+| Ni no Kuni: Wrath of the White Witch | *Party* (`ninokuni.sav`): guilders, casino coins, each character's level, experience, HP, MP and six stats, and the level, experience, bond and stats of every familiar, with the play time and place shown. |
 | No More Heroes 3 | *Travis* (`JCTSaveSlot`): money, WESN, skill levels, sushi and story unlocks. |
 | One Piece: Pirate Warriors 4 (Switch) | *Pirates* (`SlotData0`): Beli and the quantity of every coin you own. |
 | One Step From Eden | *Heroes* (`SaveData`): unlock level, hell passes and the heroes and kits you can pick. |

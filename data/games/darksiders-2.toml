@@ -16,6 +16,10 @@ rows = [
     ["Boatman coins", "/Hero/Boatman coins"],
     ["Health potions", "/Hero/Health potions"],
     ["Wrath potions", "/Hero/Wrath potions"],
+    ["Skill points", "/Hero/Skill points"],
+    ["Stones of Power", "/Hero/Stones of Power"],
+    ["Stones of Mystics", "/Hero/Stones of Mystics"],
+    ["Stones of Resistance", "/Hero/Stones of Resistance"],
 ]
 
 [[lists]]

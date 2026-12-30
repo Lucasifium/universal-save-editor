@@ -1,7 +1,9 @@
 //! South Park: The Stick of Truth saves (`Checkpoint N.sav`, `Save Slot NNN.sav`): "SAVE", version
 //! 5, the time, and the line the load screen shows ("LV 15, 10:00:06, place"). Everything after
 //! that is plain, with no checksum. The backpack is a count and then one 416-byte record per item:
-//! an "item<number>" name, the item's icon, and a block with its kind, grade and count.
+//! an "item<number>" name, the item's icon, and a block with its kind, grade and count. The hero's
+//! experience, points and money stand around a fixed mark, as in the PlayStation 3 codes of
+//! apollo-patches (GPL-3.0).
 
 use super::fields::{Builder, Checksum, Kind};
 use super::uprops::u32_at;
@@ -20,6 +22,18 @@ const SLOT: usize = 0x90;
 const HAND: usize = 4;
 /// The most of one consumable the backpack holds.
 const MOST: i64 = 10;
+
+/// Stands behind the hero's level, experience and points; the money follows it.
+const HERO: &[u8] = &0x53CB_55CFu32.to_le_bytes();
+const TOP_LEVEL: usize = 15;
+/// Name, place counted from the mark, and the most a published code sets.
+const VALUES: [(&str, isize, i64); 5] = [
+    ("Experience", -24, 10_000),
+    ("Upgrade points", -16, 99),
+    ("Perk points", -12, 99),
+    ("Money (in cents)", 1660, 100_000_000),
+    ("Canadian money (in cents)", 1708, 1_000_000),
+];
 
 /// Icons whose own name says too little.
 const NAMES: [(&str, &str); 12] = [
@@ -66,6 +80,13 @@ fn backpack(d: &[u8]) -> Option<(usize, usize)> {
     (12..d.len().saturating_sub(RECORD)).filter_map(start).take(64).find(|&(at, n)| (0..n).all(|i| fits(at + i * RECORD).is_some()))
 }
 
+/// Where the mark is. The level stands twice in front of it.
+fn hero(d: &[u8]) -> Option<usize> {
+    let fits = |&at: &usize| at >= 48 && at + 1712 <= d.len() && u32_at(d, at - 28) == u32_at(d, at - 36) && u32_at(d, at - 28).is_some_and(|n| (1..=TOP_LEVEL).contains(&n));
+    let mut all = memchr::memmem::find_iter(d, HERO).filter(fits);
+    all.next().filter(|_| all.next().is_none())
+}
+
 fn title(icon: &str) -> String {
     if let Some((_, name)) = NAMES.iter().find(|(i, _)| *i == icon) {
         return name.to_string();
@@ -87,6 +108,11 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
     for name in ["Play time", "Place"] {
         if let Some(v) = parts.next() {
             b.info(&["Save", name], v);
+        }
+    }
+    if let Some(at) = hero(d) {
+        for (name, from, most) in VALUES {
+            b.ranged(&["Hero", name], at.checked_add_signed(from)?, Kind::U32, 0, most);
         }
     }
     let (first, n) = backpack(d)?;
@@ -132,6 +158,13 @@ mod tests {
         let mut d = b"SAVE\x05\0\0\0\0\0\0\0\0\0\0\0\x01\0\0\0LV 7, 02:03:04, Home\0old".to_vec();
         d.resize(0x98, 0);
         d.extend_from_slice(b"OPF_");
+        // The hero: the level twice, experience, points, the mark, and the money further on.
+        d.extend([1u32, 0, 1, 7, 0, 7, 900, 50, 2, 3, 0, 0].iter().flat_map(|n| n.to_le_bytes()));
+        let mark = d.len();
+        d.extend_from_slice(HERO);
+        d.resize(mark + 1720, 0);
+        d[mark + 1660..mark + 1664].copy_from_slice(&30_959u32.to_le_bytes());
+        d[mark + 1708..mark + 1712].copy_from_slice(&11_691u32.to_le_bytes());
         let items = [
             record("ic_temp", u32::MAX, 1, 1),
             record("ic_wpn_hammer", 4, 5, 1),
@@ -155,6 +188,7 @@ mod tests {
         assert_eq!(doc.view.pointer("/Save/Level").and_then(Value::as_i64), Some(7));
         assert_eq!(doc.view.pointer("/Save/Place").and_then(Value::as_str), Some("Home"));
         assert_eq!(doc.view.pointer("/Consumables").and_then(Value::as_object).map(|o| o.len()), Some(3));
+        assert_eq!(doc.view["Hero"], serde_json::json!({"Experience": 900, "Upgrade points": 2, "Perk points": 3, "Money (in cents)": 30_959, "Canadian money (in cents)": 11_691}));
         doc.set("/Consumables/Cheesy poofs", Value::from(10)).unwrap();
         assert!(doc.set("/Consumables/Cheesy poofs", Value::from(11)).is_err());
         let out = doc.to_bytes().unwrap();

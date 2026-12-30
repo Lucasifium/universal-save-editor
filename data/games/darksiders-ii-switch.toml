@@ -12,6 +12,10 @@ rows = [
     ["Boatman coins", "/Slot 1/Hero/Boatman coins"],
     ["Health potions", "/Slot 1/Hero/Health potions"],
     ["Wrath potions", "/Slot 1/Hero/Wrath potions"],
+    ["Skill points", "/Slot 1/Hero/Skill points"],
+    ["Stones of Power", "/Slot 1/Hero/Stones of Power"],
+    ["Stones of Mystics", "/Slot 1/Hero/Stones of Mystics"],
+    ["Stones of Resistance", "/Slot 1/Hero/Stones of Resistance"],
     ["Level", "/Slot 1/Hero/Level"],
 ]
 
@@ -27,6 +31,10 @@ rows = [
     ["Boatman coins", "/Slot 2/Hero/Boatman coins"],
     ["Health potions", "/Slot 2/Hero/Health potions"],
     ["Wrath potions", "/Slot 2/Hero/Wrath potions"],
+    ["Skill points", "/Slot 2/Hero/Skill points"],
+    ["Stones of Power", "/Slot 2/Hero/Stones of Power"],
+    ["Stones of Mystics", "/Slot 2/Hero/Stones of Mystics"],
+    ["Stones of Resistance", "/Slot 2/Hero/Stones of Resistance"],
     ["Level", "/Slot 2/Hero/Level"],
 ]
 
@@ -42,6 +50,10 @@ rows = [
     ["Boatman coins", "/Slot 3/Hero/Boatman coins"],
     ["Health potions", "/Slot 3/Hero/Health potions"],
     ["Wrath potions", "/Slot 3/Hero/Wrath potions"],
+    ["Skill points", "/Slot 3/Hero/Skill points"],
+    ["Stones of Power", "/Slot 3/Hero/Stones of Power"],
+    ["Stones of Mystics", "/Slot 3/Hero/Stones of Mystics"],
+    ["Stones of Resistance", "/Slot 3/Hero/Stones of Resistance"],
     ["Level", "/Slot 3/Hero/Level"],
 ]
 
@@ -57,6 +69,10 @@ rows = [
     ["Boatman coins", "/Slot 4/Hero/Boatman coins"],
     ["Health potions", "/Slot 4/Hero/Health potions"],
     ["Wrath potions", "/Slot 4/Hero/Wrath potions"],
+    ["Skill points", "/Slot 4/Hero/Skill points"],
+    ["Stones of Power", "/Slot 4/Hero/Stones of Power"],
+    ["Stones of Mystics", "/Slot 4/Hero/Stones of Mystics"],
+    ["Stones of Resistance", "/Slot 4/Hero/Stones of Resistance"],
     ["Level", "/Slot 4/Hero/Level"],
 ]
 
