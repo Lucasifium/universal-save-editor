@@ -37,6 +37,8 @@ pub(super) struct LongRows {
     left: f32,
     col: usize,
     held: bool,
+    /// In the first frame of a table laid out anew, the grid still has the sizes of the one before.
+    settled: bool,
     popup: bool,
     /// What `typing` and `drawn` will be in the next frame.
     next_typing: Option<usize>,
@@ -48,10 +50,12 @@ impl LongRows {
     /// are what the first columns need.
     pub fn new(ui: &Ui, id: egui::Id, (rows, cols): (usize, usize), gap: [f32; 2], widths: &[f32], of: impl std::hash::Hash) -> LongRows {
         let id = id.with("long_rows");
+        let mut settled = false;
         let seen = (rows > LONG && !every_row() && !super::finding(ui.ctx())).then(|| {
             let of = egui::Id::new((of, rows, cols, font_state(ui))).value();
             let was: Seen = ui.data_mut(|d| d.remove_temp(id)).unwrap_or_default();
             if was.of == of {
+                settled = true;
                 was
             } else {
                 let mut widths = widths.to_vec();
@@ -61,7 +65,7 @@ impl LongRows {
         });
         let usual = seen.as_ref().map_or(0.0, |s| s.heights[..ALWAYS].iter().copied().fold(ui.spacing().interact_size.y, f32::max));
         let next_drawn = vec![false; if seen.is_some() { rows } else { 0 }];
-        LongRows { id, seen, gap, usual, top: 0.0, left: 0.0, col: 0, held: false, popup: ui.memory(|m| m.any_popup_open()), next_typing: None, next_drawn }
+        LongRows { id, seen, gap, usual, top: 0.0, left: 0.0, col: 0, held: false, settled, popup: ui.memory(|m| m.any_popup_open()), next_typing: None, next_drawn }
     }
 
     /// Whether row `r` is out of view. Its room is then taken and the row is done.
@@ -92,7 +96,7 @@ impl LongRows {
     pub fn cell(&mut self, ui: &Ui) {
         let Some(seen) = &mut self.seen else { return };
         let left = ui.cursor().left();
-        if let Some(w) = seen.cols.get_mut(self.col) {
+        if let Some(w) = seen.cols.get_mut(self.col).filter(|_| self.settled) {
             *w = w.max(left - self.left - self.gap[0]);
         }
         (self.left, self.col) = (left, self.col + 1);
@@ -103,7 +107,9 @@ impl LongRows {
         ui.end_row();
         let Some(seen) = &mut self.seen else { return };
         let bottom = ui.cursor().top();
-        seen.heights[r] = (bottom - self.top - self.gap[1]).max(1.0);
+        if self.settled {
+            seen.heights[r] = (bottom - self.top - self.gap[1]).max(1.0);
+        }
         let typing = ui.memory(|m| m.focused()).and_then(|id| ui.ctx().read_response(id)).is_some_and(|f| (self.top..bottom).contains(&f.rect.center().y));
         self.next_drawn[r] = true;
         // Until its row is drawn the box is still where it was in the frame before, which another
@@ -160,6 +166,10 @@ mod tests {
     /// Draws a table of `rows` rows scrolled down by `scroll` twice; returns the rows drawn last, the
     /// size of the whole table and where its second column begins.
     fn table(ctx: &egui::Context, rows: usize, scroll: f32, focus: Option<usize>) -> (Vec<usize>, egui::Vec2, f32) {
+        sized_table(ctx, rows, scroll, focus, 60.0)
+    }
+
+    fn sized_table(ctx: &egui::Context, rows: usize, scroll: f32, focus: Option<usize>, width: f32) -> (Vec<usize>, egui::Vec2, f32) {
         let (mut drawn, mut size, mut second) = (vec![], egui::Vec2::ZERO, 0.0);
         for _ in 0..2 {
             drawn.clear();
@@ -168,7 +178,7 @@ mod tests {
                 egui::CentralPanel::default().show(ctx, |ui| {
                     let out = egui::ScrollArea::vertical().auto_shrink([false, false]).max_height(300.0).vertical_scroll_offset(scroll).show(ui, |ui| {
                         egui::Grid::new("grid").num_columns(2).spacing(GAP).show(ui, |ui| {
-                            let mut long = LongRows::new(ui, egui::Id::new("grid"), (rows, 2), GAP, &[200.0], ());
+                            let mut long = LongRows::new(ui, egui::Id::new("grid"), (rows, 2), GAP, &[200.0], width as i32);
                             for r in 0..rows {
                                 if long.skip(ui, r) {
                                     continue;
@@ -178,7 +188,7 @@ mod tests {
                                 long.cell(ui);
                                 second = ui.cursor().left();
                                 let mut text = String::from("12");
-                                let edit = ui.add(egui::TextEdit::singleline(&mut text).id(egui::Id::new(("edit", r))).desired_width(60.0));
+                                let edit = ui.add(egui::TextEdit::singleline(&mut text).id(egui::Id::new(("edit", r))).desired_width(width));
                                 if focus == Some(r) {
                                     edit.request_focus();
                                 }
@@ -205,6 +215,15 @@ mod tests {
         assert!((size - far_size).length() < 1.0, "the table keeps its size while it scrolls: {size} then {far_size}");
         assert!((second - far_second).abs() < 0.1, "and its columns their places");
         assert_eq!(table(&egui::Context::default(), 60, 0.0, None).0.len(), 60, "a short one draws every row");
+    }
+
+    #[test]
+    fn columns_get_narrower_with_their_boxes() {
+        let ctx = egui::Context::default();
+        let (_, wide, _) = sized_table(&ctx, 1000, 0.0, None, 160.0);
+        sized_table(&ctx, 1000, 0.0, None, 60.0);
+        let (_, narrow, _) = sized_table(&ctx, 1000, 0.0, None, 60.0);
+        assert!((wide.x - narrow.x - 100.0).abs() < 1.0, "{wide} then {narrow}");
     }
 
     #[test]
