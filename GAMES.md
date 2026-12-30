@@ -2680,7 +2680,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (29)</summary>
+<summary><strong>SNES</strong> (28)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2693,7 +2693,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon View | *Items*: Jade, fruit, scales and the items you have found. |
 | EarthBound | *Party*: money, the bank and every character's level, HP, PP and stats. |
 | FEDA: The Emblem of Justice | *Characters*: the experience of each character, with their level, HP and MP. |
-| Final Fantasy IV | *Party*: gil, and the experience, HP, MP and stats of each party member, in each save slot. |
 | Final Fantasy VI (SNES, emulator `.srm` saves) | *Slots*: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities. |
 | Illusion of Gaia | *Will*: HP, strength, defense, dark gems and red jewels in each save slot. |
 | Lagoon | *Hero*: gold, level, experience, HP, MP, strength and defense. |
@@ -3097,7 +3096,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (76)</summary>
+<summary><strong>Nintendo DS</strong> (77)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3119,6 +3118,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Quest V | *Characters*: gold, casino tokens, stats, and items in the bag. |
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
 | Drone Tactics | *General*: ore and each unit's experience. |
+| Final Fantasy IV | *Party*: gil, and the experience, HP, MP and stats of each party member, in each save slot. |
 | Final Fantasy IV | *Characters*: money and each character's level, experience, HP, MP and stats. |
 | Final Fantasy Tactics A2: Grimoire of the Rift | *Clan*: gil, clan points, the clan's talents, every unit's level and stats, equipment. |
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
@@ -3142,13 +3142,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario & Luigi: Partners in Time | *Status*: coins, stats, items, Bros. Items, clothing and badges, for each slot. |
 | Mario Kart DS | *Records* (`.sav`): unlocked drivers, karts and cups, the trophy and rank of every cup, and the rank of every mission. |
 | Mario vs. Donkey Kong 2: March of the Minis | *High scores*: high scores and MINIMARIO cards. |
+| Mega Man Star Force | *General*: zenny. |
 | Mega Man Star Force 2 | *General*: zenny. |
 | Mega Man Star Force 3 | *General*: zenny and sub cards. |
-| Mega Man Star Force | *General*: zenny. |
 | Mega Man ZX | *Stats*: lives and E-Crystals. |
 | Mega Man ZX Advent | *Status*: lives and E-Crystals, for each slot. |
-| Naruto: Path of the Ninja 2 | *Characters*: money and each character's HP, chakra and experience. |
 | Naruto: Path of the Ninja | *Party*: Ryo, and the health and chakra of your ninja. |
+| Naruto: Path of the Ninja 2 | *Characters*: money and each character's HP, chakra and experience. |
 | New Super Mario Bros. | *Mario*: for each of the three slots lives, coins, score and the Star Coins left to spend. |
 | Nostalgia | *Characters*: money and each character's level and experience. |
 | One Piece: Gigant Battle! | *General*: money. |
@@ -3161,12 +3161,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rhapsody: A Musical Adventure | *Characters*: money, and Cornet's level, experience, HP and SP. |
 | Rondo of Swords | *General*: gold. |
 | Sands of Destruction | *Characters*: money and each character's level and stats. |
-| Shin Megami Tensei: Devil Survivor 2 | *Characters*: money, and the level and stats of every character and demon. |
 | Shin Megami Tensei: Devil Survivor | *Characters*: money, and the level and stats of every character and demon. |
+| Shin Megami Tensei: Devil Survivor 2 | *Characters*: money, and the level and stats of every character and demon. |
 | Shin Megami Tensei: Strange Journey | *General*: money. |
 | Solatorobo: Red the Hunter | Level, rings, P Crystals, Hunter Rank and quest points, every robot part, fuselage and racing craft, all quests, songs and theater scenes, and the library's counters. |
-| Sonic Rush Adventure | *General*: rings and materials. |
 | Sonic Rush | How far Sonic and Blaze have come, their lives, the Chaos Emeralds, Time Attack, the sound test and the best score of every act. |
+| Sonic Rush Adventure | *General*: rings and materials. |
 | Star Fox Command | *Records*: the unlocked endings and the top record of every stage. |
 | Suikoden Tierkreis | *General*: money. |
 | Super Mario 64 DS | *Courses*: for each of the three files the characters, every course's stars and coin record, and the open cannons. |
