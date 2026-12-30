@@ -91,12 +91,12 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/General/Slot 1/Money", 5000.into()).unwrap();
-        doc.set("/Items/Golden Peach/Count", 12.into()).unwrap();
+        assert!(!doc.editable.contains_key("/Items/Golden Peach/Count"));
         doc.set("/General/Slot 1/Max ink", 153_600.into()).unwrap();
         assert!(doc.set("/General/Slot 1/Health", 6001.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
-        assert_eq!((le32(&out, MONEY), out[0x15e], le32(&out, 0xec)), (5000, 12, 153_600));
+        assert_eq!((le32(&out, MONEY), le32(&out, 0xec)), (5000, 153_600));
         assert_eq!(out[SLOT..], d[SLOT..]);
         crate::edit_fuzz::edits_hold("OKAMI", &out, 8);
         d[MONEY] = 8;

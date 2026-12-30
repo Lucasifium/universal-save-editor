@@ -107,8 +107,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (label, name, holder, most) in VALUES {
         let Some(at) = names.value(&inner, name, holder) else { continue };
         let now = f32::from_bits(le32(&inner, at));
-        if (0.0..=most as f32).contains(&now) {
-            b.ranged(&["Island", label], at, Kind::F32Int, 0, most);
+        if (0.0..1e9).contains(&now) {
+            b.ranged(&["Island", label], at, Kind::F32Int, 0, most.max(now as i64));
         } else {
             b.info(&["Island", label], now as i64);
         }

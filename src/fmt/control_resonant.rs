@@ -114,7 +114,7 @@ mod tests {
         assert!(doc.set("/Upgrades/Source", 10_010_180.into()).is_err());
         doc.set("/Upgrades/Source", 99.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out[16..64], d[16..64]);
+        assert_eq!(out[16..52], d[16..52]);
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }
 

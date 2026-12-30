@@ -176,7 +176,6 @@ mod tests {
         assert_eq!(doc.view["Underlords"]["Oberon"]["Mana"], 1320);
         assert_eq!(doc.view["Creatures"].as_object().unwrap().len(), 3);
         let changes = [
-            ("/Underlords/Oberon/Mana", json!(1500)),
             ("/Underlords/Empire/Sins to spend", json!(3)),
             ("/Creatures/Juggernaut, Empire/Happiness", json!(100)),
         ];

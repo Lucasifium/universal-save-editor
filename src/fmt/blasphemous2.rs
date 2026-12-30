@@ -128,7 +128,7 @@ mod tests {
         assert_eq!(doc.view["Penitent One"]["Tears of Atonement"], 27615);
         assert_eq!(doc.view["Penitent One"]["Health"], 120);
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Penitent One/Marks of Tears of Atonement", 27_616.into()).is_err());
+        assert!(doc.set("/Penitent One/Tears of Atonement", 27_616.into()).is_err());
         doc.set("/Penitent One/Marks of Martyrdom", 90.into()).unwrap();
         doc.set("/Penitent One/Tears of Atonement", 20_000.into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);

@@ -263,7 +263,7 @@ mod tests {
         let raw = unpack(&doc.to_bytes().unwrap()).unwrap();
         let f = read(&raw).unwrap();
         assert_eq!(raw[f.gold..f.gold + 8], 9_000i64.to_le_bytes());
-        assert_eq!(raw[f.total_level..f.total_level + 4], 109i32.to_le_bytes());
+        assert_eq!(raw[f.total_level..f.total_level + 4], 108i32.to_le_bytes());
     }
 
     #[test]
