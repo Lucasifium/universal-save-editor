@@ -38552,6 +38552,9 @@ Writing {0}…
 the file is being saved
 = dosya kaydediliyor
 
+this value tells the editor which game the save is from
+= bu değer, kayıt dosyasının hangi oyuna ait olduğunu düzenleyiciye bildirir
+
 %APPDATA%\\bitburner\\saves (or the browser's Export Save button)
 = %APPDATA%\bitburner\saves (veya tarayıcının Export Save düğmesi)
 

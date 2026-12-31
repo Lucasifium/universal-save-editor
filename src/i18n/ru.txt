@@ -38552,6 +38552,9 @@ Writing {0}…
 the file is being saved
 = файл сохраняется
 
+this value tells the editor which game the save is from
+= это значение сообщает редактору, из какой игры сохранение
+
 %APPDATA%\\bitburner\\saves (or the browser's Export Save button)
 = %APPDATA%\bitburner\saves (или кнопка «Export Save» в браузере)
 

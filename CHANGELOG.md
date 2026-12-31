@@ -4,6 +4,7 @@
 
 - Fixed: a Jurassic World Evolution 2 sandbox save, which holds no money, opened without its screen.
 - Fixed: changing the ID of an item in an Infinity Strash save made the save open without its screen.
+- Fixed: about 60 game screens find the save by a name or ID it holds, such as an item name or a title. Changing that value in the full list made the save open without its screen the next time, so it can't be edited any more.
 
 ## 1.2.1
 

@@ -382,3 +382,176 @@ fn opens_without_a_screen() {
         }
     }
 }
+
+/// Every pointer to a leaf of `v` whose last step is `field` and that holds `wanted`.
+fn keyed_leaves(v: &serde_json::Value, at: &str, field: &str, wanted: &str, out: &mut Vec<String>) {
+    use serde_json::Value;
+    match v {
+        Value::Object(m) => {
+            for (k, c) in m {
+                let p = format!("{at}/{}", k.replace('~', "~0").replace('/', "~1"));
+                let same = match c {
+                    Value::String(s) => s == wanted,
+                    Value::Number(n) => n.to_string() == wanted,
+                    _ => false,
+                };
+                if same && k == field {
+                    out.push(p.clone());
+                }
+                keyed_leaves(c, &p, field, wanted, out);
+            }
+        }
+        Value::Array(a) => {
+            for (i, c) in a.iter().enumerate() {
+                keyed_leaves(c, &format!("{at}/{i}"), field, wanted, out);
+            }
+        }
+        _ => {}
+    }
+}
+
+/// Research aid: does a game whose marker names an entry by a value (`=?Name=Gold`) still open on
+/// its screen after that value is edited? One path per line in SAVE_EDITOR_SCAN.
+#[test]
+#[ignore]
+fn keyed_markers_after_edits() {
+    use serde_json::Value;
+    let list = std::fs::read_to_string(std::env::var("SAVE_EDITOR_SCAN").expect("SAVE_EDITOR_SCAN")).unwrap();
+    for path in list.lines().map(str::trim).filter(|l| !l.is_empty()) {
+        let p = Path::new(path);
+        let Ok(raw) = std::fs::read(p) else { continue };
+        let opts = Options::for_path(p);
+        let r = catch_unwind(AssertUnwindSafe(|| {
+            let d = decode_with(&raw, &opts);
+            let Some(name) = screen_of(&d) else { return };
+            let Some(spec) = simple::all().iter().find(|s| s.name == name && s.markers.iter().any(|m| m.contains("=?"))) else { return };
+            let mut keys = vec![];
+            for m in spec.markers {
+                for seg in m.split('/').filter(|s| s.starts_with("=?")) {
+                    if let Some((f, w)) = seg[2..].split_once('=') {
+                        keys.push((f.replace("~1", "/"), w.replace("~1", "/")));
+                    }
+                }
+            }
+            let (kind, view): (String, Value) = match &d.content {
+                Content::Tree(t) => (t.kind_name.clone(), (*t.view).clone()),
+                Content::Json { value, .. } => ("JSON".into(), (**value).clone()),
+                _ => return,
+            };
+            for (f, w) in &keys {
+                let mut at = vec![];
+                keyed_leaves(&view, "", f, w, &mut at);
+                if at.is_empty() {
+                    println!("NOLEAF\t{name}\t{f}={w}\t{path}");
+                }
+                for ptr in at.into_iter().take(2) {
+                    let new = match view.pointer(&ptr) {
+                        Some(Value::Number(n)) => Value::from(n.as_i64().unwrap_or(0).wrapping_add(7)),
+                        _ => Value::from(format!("{w}x")),
+                    };
+                    let after = match &d.content {
+                        Content::Tree(t) => {
+                            let mut t = t.clone();
+                            match t.set(&ptr, new) {
+                                Err(_) => {
+                                    println!("LOCKED\t{name}\t{ptr}");
+                                    continue;
+                                }
+                                Ok(_) => (*t.view).clone(),
+                            }
+                        }
+                        _ => {
+                            let mut v = view.clone();
+                            *v.pointer_mut(&ptr).unwrap() = new;
+                            v
+                        }
+                    };
+                    let holds = spec.matches(&kind, &after);
+                    println!("{}\t{name}\t{ptr}\t{}", if holds { "OK" } else { "BREAKS" }, matches!(d.content, Content::Json { .. }).then_some("json").unwrap_or("tree"));
+                }
+            }
+        }));
+        if r.is_err() {
+            println!("PANIC\t{path}");
+        }
+    }
+}
+
+/// Builds a save that satisfies the plain places of a marker (`/Game/=?Id=KQ1`). `false`: the
+/// marker uses a step this does not build.
+fn grow(cur: &mut serde_json::Value, segs: &[&str]) -> bool {
+    use serde_json::Value;
+    let Some(seg) = segs.first() else { return true };
+    let rest = &segs[1..];
+    if let Some((field, want)) = seg.strip_prefix("=?").and_then(|s| s.split_once('=')) {
+        let (field, want) = (field.replace("~1", "/"), want.replace("~1", "/"));
+        if cur.is_null() {
+            *cur = Value::Array(vec![]);
+        }
+        let Some(list) = cur.as_array_mut() else { return false };
+        let at = match list.iter().position(|e| e.get(&field).and_then(Value::as_str) == Some(&want)) {
+            Some(at) => at,
+            None => {
+                list.push(serde_json::json!({ field.clone(): want }));
+                list.len() - 1
+            }
+        };
+        return grow(&mut list[at], rest);
+    }
+    if seg.is_empty() || seg.bytes().all(|b| b.is_ascii_digit()) || seg.contains(['$', '*', '^', '+', '?', '=']) {
+        return false;
+    }
+    if cur.is_null() {
+        *cur = Value::Object(Default::default());
+    }
+    let Some(m) = cur.as_object_mut() else { return false };
+    let key = seg.replace("~1", "/");
+    let next = m.entry(key).or_insert(Value::Null);
+    if rest.is_empty() {
+        if next.is_null() {
+            *next = Value::from(0);
+        }
+        return true;
+    }
+    grow(next, rest)
+}
+
+/// What a marker names by value (`=?Name=Gold`) cannot be edited: the save would no longer open
+/// on its screen. This builds a save from each such game's markers and checks that every named
+/// value is refused as an edit, and that changing it would indeed lose the screen.
+#[test]
+fn the_values_that_name_a_game_cannot_be_edited() {
+    use serde_json::Value;
+    let (mut built, mut checked) = (0, 0);
+    for (i, spec) in simple::all().iter().enumerate() {
+        if !spec.markers.iter().any(|m| m.contains("=?")) {
+            continue;
+        }
+        let mut root = Value::Null;
+        if !spec.markers.iter().all(|m| grow(&mut root, &m.split('/').skip(1).collect::<Vec<_>>())) {
+            continue;
+        }
+        let kind = spec.kind.unwrap_or("JSON");
+        if !spec.matches(kind, &root) {
+            continue;
+        }
+        built += 1;
+        for m in spec.markers {
+            for seg in m.split('/').filter_map(|s| s.strip_prefix("=?")) {
+                let Some((field, want)) = seg.split_once('=') else { continue };
+                let (field, want) = (field.replace("~1", "/"), want.replace("~1", "/"));
+                let mut at = vec![];
+                keyed_leaves(&root, "", &field, &want, &mut at);
+                assert!(!at.is_empty(), "{}: no value {field}={want} in the built save", spec.name);
+                for ptr in at {
+                    assert!(simple::names_the_game(i as u16, &root, &ptr), "{}: {ptr} names the game but can be edited", spec.name);
+                    let mut changed = root.clone();
+                    *changed.pointer_mut(&ptr).unwrap() = Value::from(format!("{want}x"));
+                    assert!(!spec.matches(kind, &changed), "{}: {ptr} does not name the game", spec.name);
+                    checked += 1;
+                }
+            }
+        }
+    }
+    assert!(built >= 30 && checked >= 40, "only {built} games and {checked} values built");
+}

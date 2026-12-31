@@ -38561,6 +38561,9 @@ Writing {0}…
 the file is being saved
 = 文件正在保存
 
+this value tells the editor which game the save is from
+= 该值用于让编辑器识别存档属于哪款游戏
+
 %APPDATA%\\bitburner\\saves (or the browser's Export Save button)
 = %APPDATA%\bitburner\saves（或浏览器中的 Export Save 按钮）
 

@@ -28,6 +28,11 @@ impl App {
         if self.saving.is_some() {
             return Err(tr("the file is being saved").into());
         }
+        if let Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), content, .. }) = &self.doc {
+            if root(content).is_some_and(|r| crate::game_ui::simple::names_the_game(*i, r, ptr)) {
+                return Err(tr("this value tells the editor which game the save is from").into());
+            }
+        }
         if let Some(Doc { content: Content::Tree(t), .. }) = &mut self.doc {
             return t.set(ptr, v);
         }

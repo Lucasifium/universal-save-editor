@@ -38561,6 +38561,9 @@ Writing {0}…
 the file is being saved
 = ファイルを保存中です
 
+this value tells the editor which game the save is from
+= この値は、セーブデータがどのゲームのものかをエディタに知らせています
+
 %APPDATA%\\bitburner\\saves (or the browser's Export Save button)
 = %APPDATA%\bitburner\saves（またはブラウザーの「Export Save」ボタン）
 
