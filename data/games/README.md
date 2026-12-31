@@ -110,6 +110,12 @@ row, for saves that keep one list per value (`/Money/{row}` beside `/Level/{row}
 A dictionary saved as two lists side by side (`keys` and `values`): `/^keys=Gold/values` is the
 value whose key is `Gold`, and a table of `values` names its rows with `name = ["/^keys"]`.
 
+### Limits
+
+`../limits.tsv` holds the highest value a game allows for a field, for every screen: one line with
+the screen's name, the pointer and the limit, with a tab between them. Add a line only when a
+source states the game's own limit. A value that is already higher in a save stays as it is.
+
 ### Rules
 
 - Unknown keys, a pointer that does not start with `/`, or a list without the keys its shape

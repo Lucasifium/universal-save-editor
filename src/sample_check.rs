@@ -45,7 +45,7 @@ pub(crate) fn screen_name(g: Game) -> String {
 }
 
 /// Every screen: the `Game` variants (read from the enum's source) and the table-driven games.
-fn all_screens() -> BTreeSet<String> {
+pub(crate) fn all_screens() -> BTreeSet<String> {
     let src = include_str!("game_ui/mod.rs");
     let src = src.replace("\r\n", "\n");
     let body = src.split("pub enum Game {").nth(1).expect("Game enum").split("\n}").next().unwrap();

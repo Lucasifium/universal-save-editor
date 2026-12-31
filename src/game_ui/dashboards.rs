@@ -1084,7 +1084,7 @@ fn percent_box(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
                 cx.set(p, Value::from(pct.clamp(0.0, 100.0) / 100.0));
             }
         });
-        let opts = crate::widgets::EditOpts { tree: cx.tree, baseline: Some(cx.baseline), name: None, spoken: Some(name), kind: None, show_in_tree: false, reset_button: true };
+        let opts = crate::widgets::EditOpts { tree: cx.tree, baseline: Some(cx.baseline), name: None, spoken: Some(name), kind: None, show_in_tree: false, reset_button: true, most: cx.most(p) };
         if let Some(orig) = cx.get(p).cloned().and_then(|cur| crate::widgets::reset_button(ui, p, &cur, editable, &opts)) {
             cx.set(p, orig);
         }

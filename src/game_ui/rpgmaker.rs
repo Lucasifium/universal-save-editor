@@ -412,7 +412,7 @@ fn carried(ui: &mut Ui, cx: &mut GameCtx, l: &Layout, db: Option<&Db>, title: &s
 /// The count box of an entry that is saved as part of its whole list.
 fn whole_count(ui: &mut Ui, cx: &GameCtx, p: &str, open: bool, name: &str) -> Option<i64> {
     let v = cx.get(p)?.clone();
-    let opts = widgets::EditOpts { tree: None, baseline: Some(cx.baseline), name: Some(name), spoken: Some(name), kind: None, show_in_tree: false, reset_button: false };
+    let opts = widgets::EditOpts { tree: None, baseline: Some(cx.baseline), name: Some(name), spoken: Some(name), kind: None, show_in_tree: false, reset_button: false, most: None };
     ui.horizontal(|ui| widgets::value_editor_ex(ui, p, &v, open, 70.0, &opts)).inner.edit?.as_i64()
 }
 
@@ -482,7 +482,7 @@ fn play_time(ui: &mut Ui, cx: &mut GameCtx, p: &str, fps: f64) {
         note_edited(ui);
     }
     let name = tr("Play time (hours)");
-    let opts = widgets::EditOpts { tree: None, baseline: None, name: Some(name), spoken: Some(name), kind: None, show_in_tree: false, reset_button: false };
+    let opts = widgets::EditOpts { tree: None, baseline: None, name: Some(name), spoken: Some(name), kind: None, show_in_tree: false, reset_button: false, most: None };
     let new = ui.horizontal(|ui| widgets::value_editor_ex(ui, p, &hours(f), cx.can_edit(p), 110.0, &opts)).inner.edit;
     if let Some(h) = new.and_then(|v| v.as_f64()).filter(|h| (0.0..=2000.0).contains(h)) {
         cx.set(p, Value::from((h * 3600.0 * fps).round() as i64));
@@ -547,7 +547,7 @@ fn slot(ui: &mut Ui, cx: &mut GameCtx, name: &str, p: &str, numbers: bool) {
         note_edited(ui);
     }
     if numbers {
-        let opts = widgets::EditOpts { tree: cx.tree, baseline: None, name: Some(label), spoken: Some(label), kind: None, show_in_tree: false, reset_button: false };
+        let opts = widgets::EditOpts { tree: cx.tree, baseline: None, name: Some(label), spoken: Some(label), kind: None, show_in_tree: false, reset_button: false, most: None };
         let new = ui.horizontal(|ui| widgets::value_editor_ex(ui, p, &Value::from(0), cx.can_edit(p), 100.0, &opts)).inner.edit;
         if let Some(n) = new {
             cx.set(p, n);

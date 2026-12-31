@@ -13384,8 +13384,8 @@ Game screen: the passive tree and specialised skill trees point by point (kept w
 Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.
 = 家庭资金、需求和技能等级会写回游戏数据，数据以未压缩形式存放在包中（文件会变大）。请先关闭游戏。青少年及以上模拟市民的性格特征可以换成其他特征（只选你拥有的资料片中的特征）。满意度点数以及每对模拟市民的友谊和浪漫也会写回。
 
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
-= 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。工作等级保持在当前职业的路线或分支内，不会发放晋升奖励。最高等级未知的资料片技能和工作只列出、不更改。青少年及以上模拟市民的性格特征可以逐个换成其他特征；只选你拥有的资料片中的特征。资金最多 99,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 9,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
+= 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。工作等级保持在当前职业的路线或分支内，不会发放晋升奖励。最高等级未知的资料片技能和工作只列出、不更改。青少年及以上模拟市民的性格特征可以逐个换成其他特征；只选你拥有的资料片中的特征。资金最多 9,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。
 
 progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed and upgraded (0 to 4); food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
 = 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心、体力、电池、小马点数,以及材料和箭的数量。可编辑武器、弓和盾的耐久度与加成,防具可以染色和强化(0 至 4);食物和关键道具不可编辑。耐久度最高可设为存档能容纳的最大数值,请保持在物品自身最大值附近。使用已编辑的存档进行在线游戏可能导致主机被封禁。
@@ -38485,6 +38485,9 @@ Templates folder: {0}
 
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = 存档文件可接受 {0} 到 {1}（游戏可能期望更小的值）。右键可设为最大。
+
+The most the game allows is {0}. Right-click for Max.
+= 游戏允许的最大值为 {0}。右键可设为最大。
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = 游戏本身的上限未知。数值过高可能会在游戏中引发问题。

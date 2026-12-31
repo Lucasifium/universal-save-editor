@@ -69,8 +69,8 @@ fn position(picks: &Picks, raw: &str) -> Option<usize> {
     })
 }
 
-/// A `=?name=value` step stands for the entry whose field `name` holds that text.
-fn fits(at: &str, p: &str, root: &Value) -> bool {
+/// A `=?name=value` step stands for the entry whose field `name` holds that text or number.
+pub(crate) fn fits(at: &str, p: &str, root: &Value) -> bool {
     let mut a = at.split('/');
     let mut steps = p.split('/');
     let mut seen = 0;
@@ -84,7 +84,12 @@ fn fits(at: &str, p: &str, root: &Value) -> bool {
                     let field = field.replace("~1", "/").replace("~0", "~");
                     let prefix: Vec<&str> = p.split('/').take(seen).collect();
                     let held = root.pointer(&prefix.join("/")).and_then(|e| e.get(&field));
-                    if held.and_then(Value::as_str) != Some(wanted) {
+                    let same = match held {
+                        Some(Value::String(s)) => s == wanted,
+                        Some(Value::Number(n)) => n.to_string() == wanted,
+                        _ => false,
+                    };
+                    if !same {
                         return false;
                     }
                 } else if x != "*" && x != y {

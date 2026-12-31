@@ -1625,7 +1625,7 @@ fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
         .iter()
         .map(|paths| {
             let nums: Vec<bool> = paths.iter().filter_map(|p| cx.get(p)).filter(|v| v.is_number() && !not_set(v)).map(crate::widgets::steps).collect();
-            let cap = paths.first().and_then(|p| crate::widgets::cap_shown(cx.tree, p)).map(|(_, text)| text);
+            let cap = paths.first().and_then(|p| crate::widgets::cap_shown(cx.tree, p, cx.most(p))).map(|(_, text)| text);
             (nums.iter().any(|&b| b) && nums.iter().any(|&b| !b), cap)
         })
         .collect();

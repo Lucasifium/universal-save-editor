@@ -431,6 +431,8 @@ pub struct EditOpts<'a> {
     pub show_in_tree: bool,
     /// Draw a one-click reset beside a changed value (screens whose rows have no revert of their own).
     pub reset_button: bool,
+    /// The most the game allows here, where the save itself has no such limit.
+    pub most: Option<i64>,
 }
 
 /// An editor's result: the new value if it changed, and whether "Show in Tree" was chosen.
@@ -454,6 +456,30 @@ pub fn clamp_to(range: Option<(Value, Value)>, v: Value) -> Value {
     } else {
         v
     }
+}
+
+/// The range of the field at `ptr`: what the save takes, up to the most the game allows where
+/// that is known. A number that is already past it, now or in the opened file, stays allowed.
+fn range_of(opts: &EditOpts, ptr: &str, v: &Value) -> Option<(Value, Value)> {
+    let own = opts.tree.and_then(|t| t.range(ptr));
+    let Some(most) = opts.most else { return own };
+    let number = |v: &Value| v.as_f64().or_else(|| v.as_str()?.parse().ok());
+    let held = [Some(v), opts.baseline.and_then(|b| b.pointer(ptr))].into_iter().flatten().filter(|v| number(v).is_some());
+    let (mut lo, mut hi) = (Value::from(0), Value::from(most));
+    for v in held {
+        let x = number(v).unwrap_or_default();
+        let v = if v.is_number() { v.clone() } else { Value::from(x) };
+        if Some(x) < lo.as_f64() {
+            lo = v.clone();
+        }
+        if Some(x) > hi.as_f64() {
+            hi = v;
+        }
+    }
+    Some(match own {
+        Some((l, h)) => (l, if h.as_f64() < hi.as_f64() { h } else { hi }),
+        None => (lo, hi),
+    })
 }
 
 /// `v` as the same kind of number as `template`: a whole number for a float field becomes a
@@ -518,7 +544,7 @@ fn value_menu(resp: &Response, ptr: &str, v: &Value, editable: bool, opts: &Edit
             ui.close_menu();
         }
         if editable {
-            if let Some((lo, hi)) = opts.tree.and_then(|t| t.range(ptr)).map(|(lo, hi)| (same_kind(v, lo), same_kind(v, hi))) {
+            if let Some((lo, hi)) = range_of(opts, ptr, v).map(|(lo, hi)| (same_kind(v, lo), same_kind(v, hi))) {
                 ui.separator();
                 if &hi != v && ui.button(trf("Set to maximum ({0})", &[&display(&hi)])).on_hover_text(tr("The largest value this field accepts")).clicked() {
                     out.edit = Some(hi);
@@ -570,11 +596,16 @@ pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
 /// The limit shown faintly after a field's box ("9,999"), with its value: none for a type's own
 /// range, an on/off field kept as 0 or 1, or a limit so high that it only keeps the number
 /// inside its field ("999,999,999"). Screens that lay out columns of fields measure it.
-pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Value, String)> {
-    let (lo, hi) = tree.filter(|t| !t.no_known_limit(ptr)).and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
+pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str, most: Option<i64>) -> Option<(Value, String)> {
+    let own = tree.filter(|t| !t.no_known_limit(ptr)).and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi));
+    let (lo, hi) = match (own, most) {
+        (Some((lo, hi)), Some(most)) if hi.as_f64() > Some(most as f64) => (lo, Value::from(most)),
+        (Some(own), _) => own,
+        (None, most) => (Value::from(0), Value::from(most?)),
+    };
     // A hundred million and up only keeps a number inside its type; the game has no such limit.
     let game_limit = hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8 && h != f64::from(i16::MAX));
-    if !game_limit || crate::number_input::is_bit_width(&lo, &hi) {
+    if !game_limit || (most.is_none() && crate::number_input::is_bit_width(&lo, &hi)) {
         return None;
     }
     let text = match &hi {
@@ -628,7 +659,10 @@ fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
             lines.push(display_shown(v));
         }
         // Only a real limit: a storage type's range is noise ("-2147483648 to 2147483647").
-        if let Some((lo, hi)) = real_cap(opts, ptr) {
+        let own = real_cap(opts, ptr);
+        if let Some(most) = opts.most.filter(|&m| !own.as_ref().is_some_and(|(_, hi)| hi.as_f64() < Some(m as f64))) {
+            lines.push(trf("The most the game allows is {0}. Right-click for Max.", &[&display(&Value::from(most))]));
+        } else if let Some((lo, hi)) = own {
             lines.push(trf("The save file accepts {0} to {1} (the game may expect less). Right-click for Max.", &[&display(&lo), &display(&hi)]));
         } else if opts.tree.is_some_and(|t| t.no_known_limit(ptr) || t.range(ptr).is_some_and(|(_, hi)| hi == i32::MAX)) {
             lines.push(tr("The game's own limit isn't known. Very high numbers may cause trouble in the game.").into());
@@ -744,7 +778,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             let integer = n.as_i64().is_some() || n.as_u64().is_some();
             let id = ui.make_persistent_id(("num", id_src));
             let focused = ui.memory(|m| m.has_focus(id));
-            let range = opts.tree.and_then(|t| t.range(id_src));
+            let range = range_of(opts, id_src, v);
             // The typing buffer only lives while the box has focus; otherwise it could
             // resurface stale text after the value changed via −/+, undo or revert.
             if !focused {
@@ -852,7 +886,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             // fields kept as 0 or 1.
             if !COMPACT.with(|c| c.get()) && ui.ctx().screen_rect().width() >= 520.0 {
                 // A value already past the limit ("102 / 99") shows that the game's own is higher.
-                if let Some((hi, text)) = cap_shown(opts.tree, id_src).filter(|(hi, _)| v.as_f64() <= hi.as_f64()) {
+                if let Some((hi, text)) = cap_shown(opts.tree, id_src, opts.most).filter(|(hi, _)| v.as_f64() <= hi.as_f64()) {
                     let r = ui.add(egui::Button::new(RichText::new(format!("/ {text}")).color(theme::dim(ui))).frame(false).min_size(egui::vec2(MIN_TARGET, 0.0))).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text]));
                     let hi = same_kind(v, hi);
                     if r.clicked() && hi != *v {

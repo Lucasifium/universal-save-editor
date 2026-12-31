@@ -1,0 +1,688 @@
+# The highest values games allow, where the save file itself sets no limit.
+# Screen, pointer and limit, with a tab between them. In a pointer, * stands for any key and
+# =?name=value for the entry whose field "name" holds that text or number. The first line that fits counts.
+# Only limits with a source go in: a game's own cap, not the highest value anyone has seen.
+20 Minutes Till Dawn	/difficultyUnlocked	15
+A Short Hike	/tags/ints/ITEM_GoldenFeather	20
+ABZÛ	/DataPermanent/Seashells	19
+ABZÛ	/DataPermanent/Craters	20
+Aliens: Fireteam Elite	/GeneralInventory/Items/*/Count	100000
+Amnesia: Rebirth	/Items/=?Item=Matchbook/Amount	10
+Amnesia: Rebirth	/Items/=?Item=Herbert oil/Amount	100
+Amnesia: Rebirth	/Items/=?Item=Modern oil/Amount	100
+Amnesia: Rebirth	/Items/=?Item=Alchemist oil/Amount	100
+Amnesia: Rebirth	/Items/=?Item=Lantern/Amount	10
+Amnesia: The Dark Descent	/SaveGame/class0/mPlayer/mfHealth	100
+Amnesia: The Dark Descent	/SaveGame/class0/mPlayer/mfSanity	100
+Amnesia: The Dark Descent	/SaveGame/class0/mPlayer/mfLampOil	100
+Assassin's Creed II	/Tools and ammunition/Throwing knives	25
+Banjo-Tooie	/Inventory/Eggs	200
+Banjo-Tooie	/Inventory/Fire Eggs	100
+Banjo-Tooie	/Inventory/Ice Eggs	100
+Banjo-Tooie	/Inventory/Grenade Eggs	50
+Banjo-Tooie	/Inventory/Clockwork Kazooie Eggs	20
+Banjo-Tooie	/Inventory/Red Feathers	200
+Banjo-Tooie	/Inventory/Gold Feathers	20
+Battlefleet Gothic: Armada	/Profile/AdmiralSave/Level	8
+Borderlands	/Currency/Money	99999999
+Borderlands	/Currency/Eridium	500
+Borderlands	/Currency/Moonstone	500
+Borderlands	/Currency/Torgue tokens	999
+Borderlands (2009) and Borderlands Game of the Year Enhanced	/Character/Experience	8451341
+Borderlands (2009) and Borderlands Game of the Year Enhanced	/Character/Money	2147483647
+Borderlands (2009) and Borderlands Game of the Year Enhanced	/Ammunition/Combat Rifle/Quantity	1120
+Borderlands (2009) and Borderlands Game of the Year Enhanced	/Ammunition/*/Upgrade level	6
+Castlevania: Belmont's Curse	/playerSave/level	99
+Castlevania: Belmont's Curse	/playerSave/atkBonusUpgradeCount	14
+Castlevania: Belmont's Curse	/playerSave/defBonusUpgradeCount	14
+Cave Story 3D (3DS, decrypted saves)	/Profile/Health	98
+Cave Story 3D (3DS, decrypted saves)	/Profile/Max health	98
+Chicken Assassin: Reloaded	/UserData/_iUser/souls	100000000
+Chrono Trigger (PlayStation)	/Party/*/Speed	16
+Chrono Trigger (SNES)	/Party/*/Speed	16
+Clicker Heroes	/outsiders/outsiders/2/level	150
+Company of Heroes	/*/squads/*/veterancy_rank	3
+Cookie Clicker	/Cookie Clicker/santaLevel	14
+Coral Island	/saveData/players/0/playerMasteryLevel/*/Level	10
+CrossCode	/slots/*/player/level	99
+CrossCode	/autoSlot/player/level	99
+DC's Justice League: Cosmic Chaos	/game/inventoryChunk/level	30
+Death's Gambit	/Attributes/Endurance	30
+Death's Gambit	/Attributes/Haste	30
+Def Jam Vendetta (PlayStation 2)	/General/Money	99999999
+DeusEx	/Ammo/7.62x51mm Ammo	300
+DeusEx	/Ammo/10mm Ammo	150
+DeusEx	/Ammo/30.06 Ammo	96
+DeusEx	/Ammo/Napalm Canister	400
+DeusEx	/Ammo/WP Rockets	20
+DeusEx	/Ammo/12 Gauge Buckshot Shells	96
+DeusEx	/Ammo/12 Gauge Sabot Shells	96
+DeusEx	/Ammo/Darts	60
+DeusEx	/Ammo/Flare Darts	60
+DeusEx	/Ammo/Tranquilizer Darts	60
+DeusEx	/Ammo/Pepper Cartridge	400
+DeusEx	/Ammo/Plasma Clip	84
+DeusEx	/Ammo/Prod Charger	40
+DeusEx	/Ammo/Rockets	20
+DeusEx	/Items/Medkits	15
+DeusEx	/Items/Multitools	20
+DeusEx	/Health/Torso	100
+DeusEx	/Health/Left arm	100
+DeusEx	/Health/Right arm	100
+DeusEx	/Health/Left leg	100
+DeusEx	/Health/Right leg	100
+Devil May Cry 5	/#05114cb5/RedOrbCount	99999999
+Diablo2	/Progress/Gold	990000
+Diablo2	/Progress/Stash gold	2500000
+Diablo2	/Skills/*	20
+Disciples: Liberation	/Player/Units/*/Stats/Level	80
+Disgaea PC	/Characters/*/Level	9999
+Donkey Kong Country: Tropical Freeze	/Items/Banana Coins	999
+Dragon Ball Xenoverse	/Characters/*/Level	99
+Dragon's Dogma: Dark Arisen	/*/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mGold	98999999
+Dragon's Dogma: Dark Arisen	/*/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mLevel	200
+Dragon's Dogma: Dark Arisen	/*/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mJobLevel/*	9
+Dragon's Dogma: Dark Arisen	/*/mPlayerDataManual/mPlCmcEditAndParam/mCmc/*/mParam/mLevel	200
+Dragon's Dogma: Dark Arisen	/*/mPlayerDataManual/mPlCmcEditAndParam/mCmc/*/mParam/mJobLevel/*	9
+Dungeon Siege	/Overview/Gold	9999999
+DYSMANTLE	/root/array/*/node/*/@level	300
+ENDER MAGNOLIA: Bloom in the Mist	/Player/Stats/Level	100
+Fable III	/Hero/Gold	999999999
+Far Cry 4	/Ajay/Money	5000000
+Farming Simulator 2013	/careerSavegame/@loan	200000
+FTL: Faster Than Light	/Crew/*/Health	150
+Generation Zero	/*/Level	10000
+Geometry Dash	/GS_value/16	100
+Geometry Dash	/GS_value/17	100
+Geometry Dash	/GS_value/18	100
+Geometry Dash	/GS_value/19	100
+Geometry Dash	/GS_value/20	100
+Geometry Dash	/GS_value/23	100
+Geometry Dash	/GS_value/24	100
+Geometry Dash	/GS_value/25	100
+Geometry Dash	/GS_value/26	100
+Geometry Dash	/GS_value/27	100
+Gravity Circuit	/healthBoostersPickedUp	4
+Gravity Circuit	/energyBoostersPickedUp	4
+GrimDawn	/Points/Devotion points	55
+HalfLife2	/Ammo/Pistol rounds	150
+HalfLife2	/Ammo/SMG rounds	225
+HalfLife2	/Ammo/SMG grenades	3
+HalfLife2	/Ammo/Grenades	5
+HalfLife2	/Ammo/Pulse rounds	60
+HalfLife2	/Ammo/Energy balls	3
+Harvest Moon: Back to Nature	/General/Money	9999999
+HollowKnight	/playerData/geo	9999999
+HollowKnight	/playerData/bankerBalance	4500
+HollowKnight	/playerData/maxMP	99
+HollowKnight	/playerData/MPReserveMax	99
+HollowKnight	/playerData/rancidEggs	101
+HollowKnight	/playerData/nailSmithUpgrades	4
+HollowKnight	/playerData/nailDamage	21
+Kingdom Rush and Kingdom Rush Frontiers	/levels/*/stars	3
+Kingdoms of Amalur: Re-Reckoning	/Skills/*	10
+LastEpoch	/level	100
+LastEpoch	/savedCharacterTree/unspentPoints	113
+Legend of Grimrock	/Party/*/Skills/*	50
+Lollipop Chainsaw RePOP	/SaveData/StoryModeData/PlayStage/Bullet	99
+Lollipop Chainsaw RePOP	/SaveData/RankingModeData/PlayStage/Bullet	99
+Lollipop Chainsaw RePOP	/SaveData/StoryModeData/PlayStage/NickRouletteCount	9
+Lollipop Chainsaw RePOP	/SaveData/RankingModeData/PlayStage/NickRouletteCount	9
+Luck be a Landlord	/~1root~1Main~1Pop-up Sprite~1Pop-up/current_floor	20
+Luck be a Landlord	/~1root~1Main~1Pop-up Sprite~1Pop-up/highest_unlocked_floor	20
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/HP	999
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/BP	999
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/Max HP	999
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/Max BP	999
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/Power	999
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/Speed	999
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/Defense	999
+Mario & Luigi: Superstar Saga (GBA, emulator saves)	/*/Brothers/*/Stache	999
+MassEffect	/Resources/Probes	60
+MassEffect	/Resources/Omni-gel	999
+Mega Man X8	/Slots/*/Metals	9999999
+Middle-earth: Shadow of War	/Statistics/MaxLevelReached	80
+Minit	/gamedataslots/*/*/coins/0	19
+Minit	/gamedataslots/*/*/hpups/0	6
+Minit	/gamedataslots/*/*/tents/0	8
+Monster Hunter Rise	/#1322883a/_Snapshot/zenny	99999999
+Monster Hunter Rise	/#1322883a/_Snapshot/village_point	99999999
+Monster Sanctuary	/ActiveMonster/*/Level	42
+Monster Sanctuary	/InactiveMonster/*/Level	42
+Monster Train	/classXP/*/level	10
+Monster Train	/currentAscensionLevel	25
+Monster Train	/maxAscensionLevel	25
+Monster Train 2	/currentAscensionLevel	10
+Mouse: P.I. For Hire	/Player/health	100
+Mouse: P.I. For Hire	/Player/armor	100
+Mouse: P.I. For Hire	/Player/inventory/ownedWeaponUpgrades/*/level	3
+Nine Sols	/slot/level	30
+Nine Sols	/slot/skillPointLeft	54
+Nine Sols	/slot/totalSkillLevel	54
+Nioh 2	/Character/Level	750
+Nioh 2	/Attributes/*	200
+Nioh 3	/Items/Storehouse/Elixir	9999
+Nioh 3	/Items/Storehouse/Spirit Stone	9999
+Nioh 3	/Items/Storehouse/Lumicite Crystal	9999
+Nioh 3	/Items/Storehouse/Saisetsu-shin's Sake	9999
+Nioh 3	/Items/Carried/Spirit Stone	99
+Nioh 3	/Items/Carried/Lumicite Crystal	99
+Nioh 3	/Items/Carried/Saisetsu-shin's Sake	10
+Okami HD	/General/*/Money	99999999
+Okami HD	/Items/*/Count	99
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Hallway|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Fork|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Corner|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Corner 2|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Bridge|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Squeeze|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Library|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Gateway|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Stream|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Tower|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Balcony|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Hard Climb|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Chokepoint|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Sludge Hole|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Overpass|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Twin Halls|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Arena|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Stairs of Doom|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Killing Fields|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Lunch Break|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Rebirth|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Baths|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Chaos Chamber|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Finale|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC020_DoubleTrouble|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC021_GreatGorge|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC022_ReverseTower|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC023_ThePit|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC024_TripleDown|1/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Hallway|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Fork|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Corner|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Corner 2|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Bridge|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Squeeze|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Library|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Gateway|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Stream|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Tower|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Balcony|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Hard Climb|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Chokepoint|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Sludge Hole|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Overpass|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Twin Halls|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Arena|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Stairs of Doom|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Killing Fields|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Lunch Break|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Rebirth|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|The Baths|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Chaos Chamber|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|Finale|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC020_DoubleTrouble|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC021_GreatGorge|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC022_ReverseTower|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC023_ThePit|6/Data/#text	5
+Orcs Must Die!	/Profiles/Profile/Entry/=?@key=LevelStat|DLC024_TripleDown|6/Data/#text	5
+Ori and the Will of the Wisps	/Ori/Gorlek Ore	40
+Overcooked	/GameProgressData/Levels/LevelProgress/*/ScoreStars	3
+Overcooked! 2	/m_Entries/*/m_JSON/m_Value/6	4
+Overlord	/Most minions	50
+Paper Mario: The Origami King (Switch)	/Pouch/hp	200
+Paper Mario: The Origami King (Switch)	/Pouch/hp_max	200
+Paper Mario: The Origami King (Switch)	/Pouch/coin	999999
+Paper Mario: The Origami King (Switch)	/Pouch/confetti_paper	2000
+Paper Mario: The Origami King (Switch)	/Pouch/confetti_paper_max	2000
+Project Wingman	/AlertLevel	30
+Rambo: The Video Game	/RANK	25
+Red Dead Redemption	/John/Money ($)	999999
+Red Dead Redemption	/Supplies/Horse Pills	10
+Red Dead Redemption	/Supplies/Chewing Tobacco	10
+Red Dead Redemption	/Supplies/Bait	10
+Red Dead Redemption	/Supplies/Apple	10
+Red Dead Redemption	/Supplies/Tonic	10
+Red Dead Redemption	/Supplies/Medicine	10
+Red Dead Redemption 2	/Ammunition/Arrow	40
+Red Dead Redemption 2	/Ammunition/Tomahawk	3
+Red Dead Redemption 2	/Ammunition/Homing Tomahawk	3
+Red Dead Redemption 2	/Ammunition/Improved Tomahawk	3
+Rogue Legacy (manor)	/Manor/Health Up	75
+Rogue Legacy (manor)	/Manor/Mana Up	75
+Rogue Legacy (manor)	/Manor/Attack Up	75
+Rogue Legacy (manor)	/Manor/Magic Damage Up	75
+Rogue Legacy (manor)	/Manor/Crit Chance Up	25
+Rogue Legacy (manor)	/Manor/Crit Damage Up	25
+Rogue Legacy (manor)	/Manor/Down Strike Up	5
+Rogue Legacy (manor)	/Manor/Gold Gain Up	5
+Rogue Legacy (manor)	/Manor/Potion Up	5
+Rogue Legacy (manor)	/Manor/Invulnerability Time Up	5
+Rogue Legacy (manor)	/Manor/Mana Cost Down	5
+Rogue Legacy (manor)	/Manor/Haggle	5
+Rogue Legacy (manor)	/Manor/Death Defy	10
+Rune Factory 4 Special	/Player/Money	2000000000
+RuneScape: Dragonwilds	/Chests/=?Item=Stone/Count	99
+RuneScape: Dragonwilds	/Chests/=?Item=Astral Rune/Count	9999
+RuneScape: Dragonwilds	/Chests/=?Item=Earth Rune/Count	9999
+RuneScape: Dragonwilds	/Chests/=?Item=Law Rune/Count	9999
+RuneScape: Dragonwilds	/Chests/=?Item=Nature Rune/Count	9999
+RuneScape: Dragonwilds	/Chests/=?Item=Water Rune/Count	9999
+RuneScape: Dragonwilds	/Chests/=?Item=Soul Fragment/Count	9999
+RuneScape: Dragonwilds	/Chests/=?Item=Infernal Fragment/Count	9999
+RuneScape: Dragonwilds	/Chests/=?Item=Weak Healing Potion/Count	50
+RuneScape: Dragonwilds	/Chests/=?Item=Vault Core/Count	25
+RuneScape: Dragonwilds	/Chests/=?Item=Plant Cure/Count	20
+Saints Row IV	/Player/Data clusters	1255
+Saints Row: The Third (and Remastered)	/Statistics/Barnstorms found	50
+Saints Row: The Third (and Remastered)	/Statistics/Stunt jumps found	63
+Sea of Stars	/currencySaveData/currencyQuantities/values/0	999
+Sea of Stars	/partyProgressData/currentLevel	30
+Serial Cleaner	/gameLevels/*/bloodPercentage	100
+Shadow Fight 2	/Root/Warriors/Warrior/@Level	52
+Sheltered	/root/FamilyMembers/*/BaseStats/*/level	20
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_1	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_2	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_3	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_4	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_5	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_6	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_7	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_8	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_9	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_10	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_11	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_12	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_13	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_14	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_15	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_16	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_17	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_18	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_19	7
+Shovel Knight: Treasure Trove	/uPlayerMagicUpgrade_20	7
+SILENT HILL f	/Items/Bandage	3
+SILENT HILL f	/Items/First Aid Kit	1
+Sims2	/Families/*/Funds	9999999
+Sims3	/Households/*/Funds	99999999
+Sims4	/Households/*/Funds	9999999
+Slay the Spire 2	/character_stats/*/max_ascension	10
+Slay the Spire 2	/character_stats/*/preferred_ascension	10
+Slay the Spire 2	/max_multiplayer_ascension	10
+Slay the Spire 2	/preferred_multiplayer_ascension	10
+Slay the Spire 2 run	/players/*/current_hp	999999999
+Slay the Spire 2 run	/players/*/max_hp	999999999
+Slay the Spire 2 run	/players/*/base_orb_slot_count	10
+Slay the Spire character record	/ASCENSION_LEVEL	20
+Slay the Spire character record	/LAST_ASCENSION_LEVEL	20
+SlayTheSpire	/ascension_level	20
+SlayTheSpire	/max_orbs	10
+Slime Rancher	/Player/Energy	250
+Slime Rancher	/Player/Slime keys	12
+Slime Rancher 2	/Player/Energy	300
+Slime Rancher 2	/Player/Health	300
+Slime Rancher 2	/Refinery/*	999
+SnowRunner	/CompleteSave/SslValue/persistentProfileData/rank	30
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=78/TotalCount	2
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=340/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=341/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=346/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=353/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=354/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=356/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=358/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=359/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=362/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=363/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=364/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=365/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=367/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=368/TotalCount	15
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=369/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=374/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=375/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=376/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=378/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=379/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=380/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=386/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=387/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=388/TotalCount	6
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=390/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=391/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=392/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=393/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=394/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=396/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=397/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=398/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=399/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=400/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=403/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=405/TotalCount	16
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=412/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=414/TotalCount	6
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=415/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=418/TotalCount	100
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=419/TotalCount	100
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=421/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=422/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=425/TotalCount	4
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=426/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=428/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=430/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=431/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=432/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=433/TotalCount	7
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=434/TotalCount	6
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=435/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=436/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=437/TotalCount	6
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=438/TotalCount	6
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=439/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=440/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=441/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=443/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=444/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=445/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=446/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=447/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=448/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=449/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=450/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=451/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=452/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=453/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=454/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=455/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=456/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=457/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=459/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=461/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=462/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=464/TotalCount	5
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=465/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=466/TotalCount	5
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=467/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=468/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=469/TotalCount	4
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=471/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=473/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=474/TotalCount	5
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=476/TotalCount	30
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=477/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=479/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=480/TotalCount	2
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=481/TotalCount	2
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=482/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=483/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=484/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=485/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=486/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=487/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=490/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=491/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=492/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=493/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=494/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=496/TotalCount	1000000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=499/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=500/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=502/TotalCount	1000
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=503/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=504/TotalCount	5
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=506/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=507/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=508/TotalCount	6
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=517/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=518/TotalCount	50
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=519/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=522/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=524/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=525/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=527/TotalCount	6
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=529/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=553/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=554/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=555/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=556/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=557/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=558/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=569/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=570/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=571/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=572/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=593/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=594/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=595/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=596/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=597/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=598/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=599/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=600/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=601/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=602/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=603/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=604/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=605/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=606/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=618/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=619/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=626/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=634/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=635/TotalCount	8
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=637/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=639/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=640/TotalCount	4
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=661/TotalCount	3
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=703/TotalCount	1
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=724/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=725/TotalCount	20
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=727/TotalCount	10
+Sons of the Forest: inventory	/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks/=?ItemId=749/TotalCount	1
+Sons of the Forest: player	/Data/PlayerState/_entries/=?Name=StrengthLevel/IntValue	100
+South Park: The Stick of Truth	/Hero/Upgrade points	14
+Space Siege	/Supplies/Health packs	4
+Space Siege	/Supplies/Grenades	51
+Space Siege	/Supplies/Plasma grenades	41
+Space Siege	/Supplies/Fire mines	35
+Space Siege	/Supplies/Gravity mines	25
+Space Siege	/Supplies/Stun gadgets	31
+Space Siege	/Supplies/Sentries	25
+Space Siege	/Supplies/Kamikaze drones	25
+Space Siege	/Supplies/Melee drones	25
+Space Siege	/Supplies/Ranged drones	25
+SpongeBob SquarePants: Battle for Bikini Bottom	/General/Shiny objects	99999
+SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated	/PlayerStats/Spatulas	100
+SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated	/StatProgressMap/STAT_SPATULA_COLLECTED	100
+Spyro Reignited Trilogy	/saveDataMapArray/*/levelObjectMap/Global/objectDataMap/FalconGameState_C_0/saveDataList/=?itemData~1ItemType=EInventoryType::EIT_Life/itemParamList/saveParams/0/paramValue	99
+Star Ocean: The Last Hope - 4K & Full HD Remaster	/General/Party SP	9999
+Stardew	/SaveGame/player/maxStamina	508
+Stardew	/SaveGame/player/maxHealth	205
+Stardew	/SaveGame/player/houseUpgradeLevel	3
+Stardew	/SaveGame/player/farmingLevel	10
+Stardew	/SaveGame/player/miningLevel	10
+Stardew	/SaveGame/player/combatLevel	10
+Stardew	/SaveGame/player/foragingLevel	10
+Stardew	/SaveGame/player/fishingLevel	10
+Stardew	/SaveGame/player/friendshipData/item/*/value/Friendship/Points	3749
+Stardew	/SaveGame/player/items/Item/*/quality	4
+Stardew	/SaveGame/player/items/Item/*/upgradeLevel	4
+Steven Universe: Unleash the Light	/StringData/*/Value/characters/*/level	35
+Stoneshard	/characterDataMap/LVL	30
+Stoneshard	/characterDataMap/STR	30
+Stoneshard	/characterDataMap/AGL	30
+Stoneshard	/characterDataMap/PRC	30
+Stoneshard	/characterDataMap/Vitality	30
+Stoneshard	/characterDataMap/WIL	30
+Subnautica 2	/Survival/Food	100
+Subnautica 2	/Survival/Water	100
+Subnautica 2	/Survival/Health	100
+Subnautica 2	/Survival/Oxygen	225
+Super Mario Advance 4: Super Mario Bros. 3	/*/General/Lives	999
+Super Paper Mario	/Records/Arcade tokens	9999
+SWAT 4	/*/availableIndex	13
+Tales of Legendia	/Characters/*/Defense	9999
+Tales of Legendia	/Characters/*/Defense bonus	9999
+Tales of Legendia	/Characters/*/Intelligence	999
+Tales of Legendia	/Characters/*/Intelligence bonus	999
+Tales of Legendia	/Characters/*/Accuracy	999
+Tales of Legendia	/Characters/*/Accuracy bonus	999
+Tales of Legendia	/Characters/*/Evasion	999
+Tales of Legendia	/Characters/*/Evasion bonus	999
+Tales of Legendia	/Characters/*/Luck	100
+Teardown	/registry/savegame/tool/blowtorch/ammo/@value	60
+Teardown	/registry/savegame/tool/wire/ammo/@value	24
+Teardown	/registry/savegame/tool/gun/ammo/@value	36
+Teardown	/registry/savegame/tool/rifle/ammo/@value	18
+Teardown	/registry/savegame/tool/explosive/ammo/@value	16
+Teardown	/registry/savegame/tool/pipebomb/ammo/@value	36
+Teardown	/registry/savegame/tool/plank/ammo/@value	64
+Teardown	/registry/savegame/tool/booster/ammo/@value	24
+Teardown	/registry/savegame/tool/rocket/ammo/@value	24
+Teardown	/registry/savegame/tool/shotgun/ammo/@value	96
+Teardown	/registry/savegame/tool/turbo/ammo/@value	24
+Teardown	/registry/savegame/tool/leafblower/power/@value	50
+Terraria	/Character/Golf score	1000000000
+Terraria	/Character/Tax money collected (copper)	500000
+Tharsis	/progress/research	6
+The Alters	/Resources/Organic matter	800
+The Banner Saga	/caravans/*/vars/morale	100
+The Banner Saga 2	/cast_info/*/stat_ups/RANK	10
+The Beast Within: A Gabriel Knight Mystery	/Score	679
+The Evil Within	/Resources/Green gel	99999999
+The Legend of Zelda (NES, emulator saves)	/*/Bombs	16
+The Legend of Zelda (NES, emulator saves)	/*/Bomb capacity	16
+The Legend of Zelda (NES, emulator saves)	/*/Heart containers	16
+The Legend of Zelda (NES, emulator saves)	/*/Rupees	255
+The Legend of Zelda: Breath of the Wild	/Champion abilities/Urbosa's Fury/Uses left	3
+The Legend of Zelda: Breath of the Wild	/Champion abilities/Daruk's Protection/Uses left	3
+The Legend of Zelda: Breath of the Wild	/Champion abilities/Revali's Gale/Uses left	3
+The Legend of Zelda: Breath of the Wild	/Player/Talus defeated	40
+The Legend of Zelda: Breath of the Wild	/Player/Hinox defeated	40
+The Legend of Zelda: Breath of the Wild	/Player/Molduga defeated	4
+The Long Dark	/m_Dict/global/m_Hunger_Serialized/m_CurrentReserveCaloriesProxy	2500
+The Long Dark	/m_Dict/global/m_Condition_Serialized/m_CurrentHPProxy	115
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_ArcherySerialized/m_Points	125
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_CookingSerialized/m_Points	350
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_FirestartingSerialized/m_Points	200
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_IceFishingSerialized/m_Points	250
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_ClothingRepairSerialized/m_Points	350
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_RifleSerialized/m_Points	100
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_RevolverSerialized/m_Points	100
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_CarcassHarvestingSerialized/m_Points	100
+The Long Dark	/m_Dict/global/m_SkillsManagerSerialized/m_Skill_GunsmithingSerialized/m_Points	100
+The Plucky Squire	/ActiveState/Header/PlayerUpgrades/SwordAttackLevel	3
+The Plucky Squire	/ActiveState/Header/PlayerUpgrades/SwordThrowLevel	3
+The Plucky Squire	/ActiveState/Header/PlayerUpgrades/SpinAttackLevel	3
+theHunter: Call of the Wild	/Hunter/Level	60
+This Is the Police 2	/GameSave/FinishedDays/GameState/*/Employees/Employees/Employee/*/Stats/Strength	3
+This Is the Police 2	/GameSave/FinishedDays/GameState/*/Employees/Employees/Employee/*/Stats/Intelligence	3
+This Is the Police 2	/GameSave/FinishedDays/GameState/*/Employees/Employees/Employee/*/Stats/Stealth	3
+This Is the Police 2	/GameSave/FinishedDays/GameState/*/Employees/Employees/Employee/*/Stats/Speed	3
+This Is the Police 2	/GameSave/FinishedDays/GameState/*/Employees/Employees/Employee/*/Stats/Shooting	3
+This Is the Police 2	/GameSave/FinishedDays/GameState/*/Employees/Employees/Employee/*/Stats/Negotiation	3
+Titan Quest II	/m_SerializedSaveGameData/DataArray/*/m_CharacterLevel	55
+Torchlight III	/traits/=?traitName=Level/value	60
+Transport Tycoon	/Companies/*/Money	2000000000
+Travellers Rest	/tavernRep	55
+Trepang2	/SavedPlayerPersistentInventory/GrenadeInventory/*/NumGrenades	5
+Trials of Mana	/CharacterInfo/CharacterParamList/*/CharactorParam/Level	99
+Trials of Mana	/InventoryListInfo/InventoryList/*/Num	99
+Trials of Mana	/InventoryListInfo/InRingCommandList/*/Num	99
+Ultima III: Exodus	/Characters/*/Max hit points	2550
+Ultima III: Exodus	/Characters/*/Hit points	2550
+Underrail	/TG:PC/C1:L	30
+Undertale	/Character/Max HP	99
+Undertale	/Character/EXP	99999
+Undertale Yellow	/*/LV	20
+Vampire: The Masquerade - Bloodlines 2	/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirBlood.PI_ElixirBlood	10
+Vampire: The Masquerade - Bloodlines 2	/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirBlood_Fabien.PI_ElixirBlood_Fabien	10
+Vampire: The Masquerade - Bloodlines 2	/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirBrujah.PI_ElixirBrujah	10
+Vampire: The Masquerade - Bloodlines 2	/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirHealth.PI_ElixirHealth	10
+Vampire: The Masquerade - Bloodlines 2	/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirTK.PI_ElixirTK	10
+Vampire: The Masquerade - Bloodlines 2	/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1Elixirs~1PI_ElixirVentrue.PI_ElixirVentrue	10
+Vintage Story	/Hunger/Saturation	1500
+Vintage Story	/Hunger/Max saturation	1500
+Voices of the Void	/upgrades/upg_processLvl_14_FA6136B44E749353CEF771AB0493F1A8	3
+Voices of the Void	/upgrades/upg_radarHist_93_3D85E50D4EA72B5864C6E0815C87CEB7	4
+Voices of the Void	/upgrades/upg_coordPingSpeed_98_1F24EADD4D27B653A932A48987669FCB	16
+Voices of the Void	/upgrades/upg_coordCooldown_77_DFB1A6684A3BDDFEF94C6689D37CD2E8	16
+Voices of the Void	/upgrades/upg_coordRadarSpeed_96_FBB3C8E541C23756B2F8A294D600F145	16
+Voices of the Void	/upgrades/upg_coordMovementSpeed_97_16B378034FDC97CB0628CBABB7674074	16
+Voices of the Void	/upgrades/upg_triangleProb_103_C4D06BDA4C93B8ADC417EDA7DE68FA73	16
+Voices of the Void	/upgrades/upg_detecQual_54_0111E1654106C524D03278820389DDB3	16
+Warhammer 40,000: Mechanicus	/Techpriests/*/Augment capacity	25
+Wasteland 2	/save/pcs/pc/*/attributes/pair/*/value	10
+Wasteland 2 (original release)	/UserData/data/pcs/PcData/*/attributes2/KeyValuePairOfStringInt32/*/Value	10
+Wasteland3	/Rangers/*/Level	35
+Wasteland3	/Rangers/*/Coordination	11
+Wasteland3	/Rangers/*/Luck	11
+Wasteland3	/Rangers/*/Awareness	11
+Wasteland3	/Rangers/*/Strength	11
+Wasteland3	/Rangers/*/Speed	11
+Wasteland3	/Rangers/*/Intelligence	11
+Wasteland3	/Rangers/*/Charisma	11
+Wasteland3	/Rangers/*/Skills/*	10
+Way of the Samurai 4	/Weapons/*/*/Durability	2000
+Way of the Samurai 4	/Weapons/*/*/Top durability	2000
+West of Loathing	/PLAYER/skills/muscle	37
+West of Loathing	/PLAYER/skills/mysticality	37
+West of Loathing	/PLAYER/skills/moxie	37
+West of Loathing	/PLAYER/skills/grit	37
+West of Loathing	/PLAYER/skills/gumption	37
+West of Loathing	/PLAYER/skills/glamour	37
+Wild Arms 4	/Characters/*/Level	99
+Wild Arms 4	/Characters/*/HP	9999
+Wild Arms 4	/Characters/*/Max HP	9999
+Wild Arms 4	/Characters/*/Experience	99999999
+World War Z (and Aftermath)	/UserProgression/PVE/perksProgressionJson/data/*/level	30
+World War Z weapons	/UserFirearms/firearmsProgressionRevampJson/firearms/*/level	15
+Xcom	/Objects/*/m_kSoldier/iRank	7
+Xenosaga Episode I	/Characters/*/Level	99
+Xenosaga Episode I	/Characters/*/EP	99
+Xenosaga Episode I	/Characters/*/Max EP	99
+Xenosaga Episode I	/Characters/*/Dexterity	99
+Xenosaga Episode I	/Characters/*/Evasion	99
+Xenosaga Episode I	/Characters/*/Agility	99
+Xenosaga Episode I	/Characters/*/Experience	9999999
+Xenosaga Episode I	/Characters/*/HP	9999
+Xenosaga Episode I	/Characters/*/Max HP	9999
+Xenosaga Episode I	/Characters/*/Strength	999
+Xenosaga Episode I	/Characters/*/Vitality	999
+Xenosaga Episode I	/Characters/*/Ether attack	999
+Xenosaga Episode I	/Characters/*/Ether defense	999
+Xenosaga Episode I	/Characters/*/Tech points	9999
+Xenosaga Episode I	/Characters/*/Ether points	9999
+Xenosaga Episode I	/Characters/*/Skill points	9999
+Xenosaga Episode I	/Party/Money	999999999
+Xenosaga Episode I	/Items/*	99
+Xenosaga Episode I	/Weapons/*	99
+Xenosaga Episode I	/Accessories/*	99
+Xenosaga Episode I	/A.G.W.S. accessories/*	99
+Xenosaga Episode I	/Ammo/MAKAROV Bullets	99
+Xenosaga Episode II	/Characters/*/Vitality	999
+Xenosaga Episode II	/Characters/*/Ether attack	999
+Xenosaga Episode II	/Characters/*/Ether defense	999
+Xenosaga Episode II	/Characters/*/Dexterity	99
+Xenosaga Episode II	/Characters/*/Evasion	99
+Xenosaga Episode II	/Characters/*/Agility	99
+Xenosaga Episode III	/Characters/*/Level	99
+Xenosaga Episode III	/Characters/*/Break limit	9999
+Xenosaga Episode III	/Characters/*/Max HP	9999
+Xenosaga Episode III	/Characters/*/Strength	999
+Xenosaga Episode III	/Characters/*/Vitality	999
+Xenosaga Episode III	/Characters/*/Ether attack	999
+Xenosaga Episode III	/Characters/*/Ether defense	999
+Xenosaga Episode III	/Characters/*/Dexterity	99
+Xenosaga Episode III	/Characters/*/Evasion	99
+Xenosaga Episode III	/Characters/*/Agility	99
+Xenosaga Episode III	/Characters/*/Luck	99
+YakuzaDe	/player/m_chara/*/exp/m_level	99
+Yooka-Laylee	/player/specialExtenderTokenCount	6
+Yooka-Laylee	/player/unspentPagies	145
+Yooka-Laylee and the Impossible Lair	/player/TrowzaTokenCount	200
+Yoshi's Woolly World (Wii U, 3DS)	/Status/Beads	999999
+Ys VIII: Lacrimosa of DANA	/Party/*/Level	99

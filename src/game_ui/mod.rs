@@ -14,6 +14,7 @@ pub(crate) mod balatro;
 mod brotato;
 mod inscryption;
 mod noita;
+pub(crate) mod limits;
 mod unlocks;
 mod vampire;
 mod isaac;
@@ -829,6 +830,14 @@ fn quick_strip(ui: &mut Ui) {
     ui.add_space(8.0);
 }
 
+/// The name a screen goes by in `data/limits.tsv`.
+pub(crate) fn screen_key(game: Game) -> String {
+    match game {
+        Game::Simple(i) => simple::game_name(i).to_string(),
+        other => format!("{other:?}"),
+    }
+}
+
 pub fn show(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
     // What `columns` remembers about widths belongs to this game's screen only.
     let screen = egui::Id::new(("game_screen", format!("{game:?}")));
@@ -845,7 +854,7 @@ pub fn show(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
     });
     quick_strip(ui);
     begin_sections(ui.ctx());
-    show_screen(game, ui, cx);
+    limits::with(&screen_key(game), || show_screen(game, ui, cx));
     end_sections(ui.ctx());
 }
 
@@ -1371,6 +1380,11 @@ impl GameCtx<'_> {
         (longest + 20.0).ceil().min(200.0)
     }
 
+    /// The most the game allows at `p`, for a save whose format sets no limit of its own.
+    pub fn most(&self, p: &str) -> Option<i64> {
+        limits::at(p, self.root)
+    }
+
     /// The width of the longest text at `paths` among the values that are only shown.
     pub fn text_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> f32 {
         let font = egui::TextStyle::Body.resolve(ui.style());
@@ -1420,7 +1434,7 @@ impl GameCtx<'_> {
             None => self.tree.and_then(|t| t.choices(p)),
         };
         // One group, so a number's box and its −/+ stay in one cell of a grid.
-        let mut opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
+        let mut opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true, most: self.most(p) };
         // A value shown twice on one screen (a hero tile and its panel row) got the same widget
         // ids for both boxes: they shared focus and the debug build painted ID-clash warnings.
         // The first box keeps its ids; later ones this frame are told apart by their count.
@@ -2839,7 +2853,7 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
     // The faint limit after a box ("/ 99") takes room too, or it runs into the next column's names.
     let cap_w = rows
         .iter()
-        .filter_map(|(_, p)| widgets::cap_shown(cx.tree, p))
+        .filter_map(|(_, p)| widgets::cap_shown(cx.tree, p, cx.most(p)))
         .map(|(_, t)| ui.fonts(|f| f.layout_no_wrap(format!("/ {t}"), font.clone(), color).size().x) + gap + 8.0)
         .fold(0.0_f32, f32::max);
     // Drop-downs are as wide as the widest choice in them, so they line up.
