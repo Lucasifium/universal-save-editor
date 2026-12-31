@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: a Jurassic World Evolution 2 sandbox save, which holds no money, opened without its screen.
+- Fixed: changing the ID of an item in an Infinity Strash save made the save open without its screen.
+
 ## 1.2.1
 
 > The Angler, 15 more game screens and no more guessed limits

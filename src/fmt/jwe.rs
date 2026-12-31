@@ -408,8 +408,14 @@ fn park_name(id: &str) -> String {
 
 fn second(file: &[u8], d: &[u8], career: &Map<String, Value>) -> Option<TreeDoc> {
     let db = database(d)?;
-    // A park of the first game has a rating and guests, never money.
-    parks(&db).iter().any(|(_, p)| p.get("CurrentCash").is_some()).then_some(())?;
+    // A park of the first game has a rating and guests, never money, and a bare name such as
+    // "Tacano". The second game's parks are "Campaign_04_Alpine" or "Classic_02_Desert" and hold
+    // their money, or a sandbox's settings.
+    let ids = db.get("_tIslands").map_or(&[][..], Db::rows);
+    let second_game = ids.iter().any(|(id, p)| {
+        p.get("CurrentCash").is_some() || id.split('_').nth(1).is_some_and(|w| !w.is_empty() && w.bytes().all(|b| b.is_ascii_digit()))
+    });
+    second_game.then_some(())?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     if let Some(Value::Object(c)) = career.get("Career") {
@@ -600,6 +606,22 @@ mod tests {
         };
         let db = table(&[("sCareerID", text("Classic")), ("_tIslands", table(&[("Classic_02_Desert", park(1, 13_662_472)), ("Later", park(0, 0))]))]);
         zip(&[("careerc", cobra(b"CobraSav\x03\x04")), ("careerdb", cobra(&db[1..])), ("metadata", cobra(br#"{"career":"Classic","playtime":{"hours":18,"mins":5}}"#)), ("island1", cobra(b"island"))])
+    }
+
+    fn sandbox_2(id: &str) -> Vec<u8> {
+        let float = |f: f32| [&[5][..], &f.to_be_bytes()].concat();
+        let genome = table(&[("bExists", vec![10, 1]), ("nPercentage", float(48.0))]);
+        let park = table(&[("Visited", vec![10, 1]), ("CurrentIslandRating", float(0.58)), ("GenomeLibrary", table(&[("Maiasaura", genome)]))]);
+        let db = table(&[("_tIslands", table(&[(id, park)]))]);
+        zip(&[("careerc", cobra(b"CobraSav\x03\x04")), ("careerdb", cobra(&db[1..])), ("metadata", cobra(b"{}")), ("island1", cobra(b"island"))])
+    }
+
+    #[test]
+    fn a_sandbox_park_without_money_is_the_second_game_and_a_bare_name_is_not() {
+        let doc = parse(&sandbox_2("Classic_02_Desert")).unwrap();
+        assert_eq!(doc.kind_name, KIND_2);
+        assert_eq!(doc.view.pointer("/Genomes/Maiasaura").and_then(Value::as_f64), Some(48.0));
+        assert_ne!(parse(&sandbox_2("Tacano")).map(|d| d.kind_name).unwrap_or_default(), KIND_2);
     }
 
     #[test]
