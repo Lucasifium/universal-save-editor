@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.2.2
+
 - Fixed: a Jurassic World Evolution 2 sandbox save, which holds no money, opened without its screen.
 - Fixed: changing the ID of an item in an Infinity Strash save made the save open without its screen.
 - The highest value a game allows is now known for hundreds more fields on about 200 game screens: hover over a value to see it, or right-click for Max.
