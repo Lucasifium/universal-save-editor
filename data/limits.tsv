@@ -686,3 +686,171 @@ Yooka-Laylee	/player/unspentPagies	145
 Yooka-Laylee and the Impossible Lair	/player/TrowzaTokenCount	200
 Yoshi's Woolly World (Wii U, 3DS)	/Status/Beads	999999
 Ys VIII: Lacrimosa of DANA	/Party/*/Level	99
+
+1080° Snowboarding (N64, emulator saves)	/Best scores/*/Score	999999
+Azure Dreams (PlayStation)	/General/Money	1000000000
+Banjo-Kazooie	/General/Eggs	200
+Banjo-Kazooie	/General/Red Feathers	100
+Banjo-Kazooie	/General/Gold Feathers	20
+Castlevania: Portrait of Ruin	/Status/Gold/*	9999999
+Descent	/Ammunition/Vulcan rounds	784
+Digimon Story: Cyber Sleuth (PS Vita)	/Stories/Cyber Sleuth/Yen	9999999
+Digimon Story: Cyber Sleuth (PS Vita)	/Items/*/*	99
+Don't Starve Together (player)	/data/moisture/moisture	100
+Dragon Ball Xenoverse 2	/Characters/*/Attribute points	9999
+Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2)	/Zeni	9999999
+Dragon Quest VII (3DS)	/Characters/*/Experience	9999999
+Dragon Quest VII (3DS)	/Characters/*/HP	999
+Dragon Quest VII (3DS)	/Characters/*/Max HP	999
+Dragon Quest VII (3DS)	/Characters/*/MP	999
+Dragon Quest VII (3DS)	/Characters/*/Max MP	999
+Dragon Quest VII (3DS)	/Characters/*/Strength	999
+Dragon Quest VII (3DS)	/Characters/*/Resilience	999
+Dragon Quest VII (3DS)	/Characters/*/Agility	999
+Dragon Quest VII (3DS)	/Characters/*/Wisdom	999
+Dragon Quest VII (3DS)	/Characters/*/Style	999
+HalfLife	/Ammo/9mm	250
+HalfLife	/Ammo/.357	36
+HalfLife	/Ammo/Buckshot	125
+HalfLife	/Ammo/Crossbow bolts	50
+HalfLife	/Ammo/Rockets	5
+HalfLife	/Ammo/Uranium	100
+HalfLife	/Ammo/Hand grenades	10
+HalfLife	/Ammo/Satchel charges	5
+HalfLife	/Ammo/Tripmines	5
+HalfLife	/Ammo/Snarks	15
+HalfLife	/Ammo/Hornets	8
+HalfLife	/Ammo/AR grenades	10
+HalfLife	/Ammo/5.56mm	200
+HalfLife	/Ammo/Spores	20
+HalfLife	/Ammo/7.62mm	15
+HalfLife	/Player/Armor	100
+HalfLife2	/Player/Armor	100
+Harvest Moon: Back to Nature	/General/Medals	9999999
+Harvest Moon: Back to Nature	/General/Lumber	999
+Harvest Moon: Back to Nature	/General/Fodder	999
+Harvest Moon: Back to Nature	/General/Fish food	999
+Harvest Moon: Back to Nature	/General/Chicken feed	999
+Hyrule Warriors Legends (3DS, decrypted saves)	/Player/Rupees	9999999
+Illusion of Gaia (SNES, emulator saves)	/*/Strength	99
+Illusion of Gaia (SNES, emulator saves)	/*/Defense	99
+King's Field (PlayStation)	/Weapons/*	99
+King's Field (PlayStation)	/Armor/*	99
+King's Field (PlayStation)	/Items/*	99
+King's Field (PlayStation)	/Key items/*	99
+Little Big Adventure 2	/Twinsen/Kashes	999
+Little Big Adventure 2	/Twinsen/Zlitos	999
+Luigi's Mansion: Dark Moon (3DS, decrypted saves)	/General/Treasure	999999
+Mario & Luigi: Dream Team	/Coins	999999
+Mario & Luigi: Dream Team	/*/HP	999
+Mario & Luigi: Dream Team	/*/Max HP	999
+Mario & Luigi: Dream Team	/*/BP	999
+Mario & Luigi: Dream Team	/*/Max BP	999
+Mario & Luigi: Dream Team	/*/Power	999
+Mario & Luigi: Dream Team	/*/Defense	999
+Mario & Luigi: Dream Team	/*/Speed	999
+Mario & Luigi: Dream Team	/*/Stache	999
+Mario & Luigi: Dream Team	/Recovery items/*	99
+Mario & Luigi: Dream Team	/Battle items/*	99
+Mario & Luigi: Dream Team	/Beans/*	99
+Mario Kart 7	/Player/Coins	99999
+Mario Kart 7	/Player/StreetPass	99999
+Mario Kart 8 Deluxe	/Records/*	99999
+Mario Party 5	/*/Statistics/Total stars	10000
+Mario Party 5	/*/Boards/*	99
+Mario Party 5	/*/Board records/*/Times played	99
+Miracle Warriors (Master System, emulator saves)	/Guilders	60000
+Moria	/Character/Experience	9999999
+Ni no Kuni: Wrath of the White Witch (Switch)	/Save/Guilders	99999999
+Ni no Kuni: Wrath of the White Witch Remastered	/Characters/*/HP	9999
+Ni no Kuni: Wrath of the White Witch Remastered	/Characters/*/Max HP	9999
+Ogre Battle 64 (N64, emulator saves)	/*/Goth	9999999
+Ogre Battle 64 (N64, emulator saves)	/*/Spare equipment/*	99
+Quake II (2023)	/clients/*/pers/inventory/ammo_bullets	300
+Quake II (2023)	/clients/*/pers/inventory/ammo_cells	300
+Quake II (2023)	/clients/*/pers/inventory/ammo_shells	200
+Quake II (2023)	/clients/*/pers/inventory/ammo_rockets	100
+Quake II (2023)	/clients/*/pers/inventory/ammo_grenades	100
+Quake II (2023)	/clients/*/pers/inventory/ammo_slugs	100
+Quake II (2023)	/clients/*/pers/inventory/ammo_magslug	100
+Quake II (2023)	/clients/*/pers/inventory/ammo_flechettes	300
+Quake II (2023)	/clients/*/pers/inventory/ammo_disruptor	30
+Quake II (2023)	/clients/*/pers/inventory/ammo_tesla	5
+Quake II (2023)	/clients/*/pers/inventory/ammo_trap	5
+Quake II (2023)	/clients/*/pers/inventory/ammo_prox	50
+Rune Factory 4 Special	/Player/Order points	99999
+Star Ocean: The Last Hope - 4K & Full HD Remaster	/General/Fol	999999999
+Star Ocean: The Last Hope - 4K & Full HD Remaster	/General/Arena money	99999
+Star Ocean: The Last Hope - 4K & Full HD Remaster	/Characters/*/Experience	999999999
+Super Kirby Clash	/Resources/Apple gems	99999
+Super Mario 64 DS (DS, emulator saves)	/*/Courses/*/Coin record	255
+Super Smash Bros. Ultimate	/Spirit board items/*	99
+Super Smash Bros. Ultimate	/Main/Tickets	99
+The Legend of Zelda: Tears of the Kingdom	/Player/Pony points	999999
+The Sword of Hope II (Game Boy, emulator saves)	/*/Characters/*/Agility	999
+The Sword of Hope II (Game Boy, emulator saves)	/*/Characters/*/Defense	999
+Trimps	/portal/Agility/level	20
+Trimps	/portal/Agility/radLevel	20
+Trimps	/portal/Anticipation/level	10
+Trimps	/portal/Anticipation/radLevel	10
+Trimps	/portal/Capable/level	10
+Trimps	/portal/Capable/radLevel	10
+Trimps	/portal/Classy/level	75
+Trimps	/portal/Classy/radLevel	75
+Trimps	/portal/Greed/level	40
+Trimps	/portal/Greed/radLevel	40
+Trimps	/portal/Hunger/level	30
+Trimps	/portal/Hunger/radLevel	30
+Trimps	/portal/Masterfulness/level	10
+Trimps	/portal/Masterfulness/radLevel	10
+Trimps	/portal/Meditation/level	7
+Trimps	/portal/Meditation/radLevel	7
+Trimps	/portal/Observation/level	50
+Trimps	/portal/Observation/radLevel	50
+Trimps	/portal/Overkill/level	30
+Trimps	/portal/Overkill/radLevel	30
+Trimps	/portal/Prismal/level	100
+Trimps	/portal/Prismal/radLevel	100
+Trimps	/portal/Range/level	10
+Trimps	/portal/Range/radLevel	10
+Trimps	/portal/Siphonology/level	3
+Trimps	/portal/Siphonology/radLevel	3
+Trimps	/portal/Tenacity/level	40
+Trimps	/portal/Tenacity/radLevel	40
+Ultima IV: Quest of the Avatar	/Attributes/*/Strength	50
+Ultima IV: Quest of the Avatar	/Attributes/*/Dexterity	50
+Ultima IV: Quest of the Avatar	/Attributes/*/Intelligence	50
+Vagrant Story	/General/Times cleared	99
+Vagrant Story	/Kills/Bare hands	340
+Vagrant Story	/Kills/Daggers	425
+Vagrant Story	/Kills/Swords	485
+Vagrant Story	/Kills/Great swords	420
+Vagrant Story	/Kills/Axes and maces	465
+Vagrant Story	/Kills/Great axes	410
+Vagrant Story	/Kills/Staves	385
+Vagrant Story	/Kills/Heavy maces	405
+Vagrant Story	/Kills/Polearms	430
+Vagrant Story	/Kills/Crossbows	460
+VVVVVV	/Save/Data/minutes	59
+VVVVVV	/Save/Data/seconds	59
+WEBFISHING	/max_bait	50
+WEBFISHING	/bait_inv/*	50
+WEBFISHING	/buddy_level	5
+WEBFISHING	/buddy_speed	5
+WEBFISHING	/level	50
+WEBFISHING	/loan_level	3
+WEBFISHING	/money	999999999
+WEBFISHING	/rod_power	8
+WEBFISHING	/rod_speed	5
+WEBFISHING	/rod_chance	5
+WEBFISHING	/rod_luck	5
+Wonderlands	/Ammo/Assault rifle	1680
+Wonderlands	/Ammo/Pistol	1200
+Wonderlands	/Ammo/SMG	2160
+Wonderlands	/Ammo/Shotgun	280
+Wonderlands	/Ammo/Sniper rifle	204
+Wonderlands	/Ammo/Heavy weapons	51
+World of Final Fantasy (Switch, PS Vita)	/Mirages/*/Experience	10881386
+Yoshi's Island DS (DS, emulator saves)	/Player/Lives	999
+Ys VIII: Lacrimosa of DANA	/Medicine and food/*	999
+Ys VIII: Lacrimosa of DANA	/Cooking ingredients/*	999
