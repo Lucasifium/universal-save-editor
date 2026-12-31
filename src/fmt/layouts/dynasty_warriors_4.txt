@@ -40,6 +40,6 @@ Life|1|u8|1..*
 Musou|2|u8|0..*
 Attack|3|u8|0..*
 Defense|4|u8|0..*
-Points|10|u32|0..79373
+Points|10|u32|0..99999
 %Weapons|798|2|Zhao Yun,Guan Yu,Zhang Fei,Xiahou Dun,Dian Wei,Xu Zhu,Zhou Yu,Lu Xun,Taishi Ci,Diao Chan,Zhuge Liang,Cao Cao,Lu Bu,Sun Shang Xiang,Liu Bei,Sun Jian,Sun Quan,Dong Zhuo,Yuan Shao,Ma Chao,Huang Zhong,Xiahou Yuan,Zhang Liao,Sima Yi,Lu Meng,Gan Ning,Jiang Wei,Zhang Jiao,Xu Huang,Zhang He,Zhen Ji,Huang Gai,Sun Ce,Wei Yan,Pang Tong,Meng Huo,Zhu Rong,Da Qiao,Xiao Qiao,Cao Ren,Zhou Tai,Yue Ying
 Experience|0|u16|0..*

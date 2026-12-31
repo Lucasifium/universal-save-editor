@@ -225,8 +225,10 @@ fn since_1_4(id: i32) -> bool {
     matches!(id, 609..=611 | 17100..=17105 | 18001 | 19000..=19007)
 }
 
-/// The most a slot can hold with every tank upgrade.
+/// The most a slot of the vacpack holds with every tank upgrade.
 pub const MAX_COUNT: i64 = 100;
+/// The most a slot of a silo or a warp depot holds.
+const MAX_STORED: i64 = 300;
 
 fn find_once(d: &[u8], pat: &[u8]) -> Option<usize> {
     let mut it = d.windows(pat.len()).enumerate().filter(|(_, w)| *w == pat).map(|(i, _)| i);
@@ -609,10 +611,13 @@ impl Backend for B {
                 Some(f) if (0.0..=MAX_MARKET).contains(&f) => Ok(()),
                 _ => Err(format!("Must be a number from 0 to {MAX_MARKET}")),
             },
-            Leaf::Count(..) => match v.as_i64() {
-                Some(n) if (0..=MAX_COUNT).contains(&n) => Ok(()),
-                _ => Err(format!("Must be a whole number from 0 to {MAX_COUNT}")),
-            },
+            Leaf::Count(stored, _) => {
+                let most = if stored { MAX_STORED } else { MAX_COUNT };
+                match v.as_i64() {
+                    Some(n) if (0..=most).contains(&n) => Ok(()),
+                    _ => Err(format!("Must be a whole number from 0 to {most}")),
+                }
+            }
         }
     }
     fn normalize(&self, leaf: usize, v: Value) -> Value {

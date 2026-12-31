@@ -69,7 +69,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = unique(&mut names, &name);
         // The classes are named after their first costume.
         b.info(&["Heroes", &name, "Class"], if class == "Recruit" { "Monk" } else if class == "Initiate" { "Huntress" } else { &class });
-        b.ranged(&["Heroes", &name, "Level"], at, Kind::U32, 1, 74);
+        b.ranged(&["Heroes", &name, "Level"], at, Kind::U32, 1, 100);
         b.ranged(&["Heroes", &name, "Experience"], at + 4 + 4 * POINTS, Kind::U32, 0, OPEN);
         for (i, label) in
             [tx("Hero health"), tx("Hero speed"), tx("Hero damage"), tx("Casting rate"), tx("Ability 1"), tx("Ability 2"), tx("Tower health"), tx("Tower attack rate"), tx("Tower damage"), tx("Tower range")].into_iter().enumerate()
@@ -124,7 +124,7 @@ mod tests {
         assert_eq!(doc.view["Heroes"]["Bo"]["Experience"], 3_279_707);
         assert_eq!(doc.to_bytes().unwrap(), raw);
         doc.set("/Heroes/Bo/Tower damage", json!(70)).unwrap();
-        assert!(doc.set("/Heroes/Bo/Level", json!(75)).is_err());
+        assert!(doc.set("/Heroes/Bo/Level", json!(101)).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         assert_eq!(crate::fmt::parse_binary(&out).unwrap().view, doc.view);

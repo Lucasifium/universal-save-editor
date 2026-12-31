@@ -427,9 +427,9 @@ const VS_POWERUPS: [(&str, &str, Option<usize>); 20] = [
     ("CURSE", "Curse", Some(5)),
     ("REVIVAL", "Revival", Some(1)),
     ("SHIELD", "Shield", Some(1)),
-    ("REROLL", "Reroll", None),
-    ("SKIP", "Skip", None),
-    ("BANISH", "Banish", None),
+    ("REROLL", "Reroll", Some(5)),
+    ("SKIP", "Skip", Some(5)),
+    ("BANISH", "Banish", Some(5)),
 ];
 
 pub fn vampire_survivors(ui: &mut Ui, cx: &mut GameCtx) {

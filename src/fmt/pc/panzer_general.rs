@@ -13,8 +13,8 @@ const NAME: usize = 20;
 const SIDE: usize = 20;
 const STRENGTH: usize = 31;
 const SIDES: [(u8, &str); 2] = [(8, "Axis units"), (16, "Allied units")];
-/// Only experienced units go above this.
-const FULL_STRENGTH: i64 = 10;
+/// New units have 10; experienced ones can be built up to this.
+const FULL_STRENGTH: u8 = 15;
 /// Fewer units than this in a row are not taken for the list.
 const FEWEST: usize = 6;
 const MONTHS: [&str; 12] = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -26,7 +26,7 @@ fn text(d: &[u8]) -> Option<&str> {
 }
 
 fn is_unit(u: &[u8]) -> bool {
-    text(&u[..NAME]).is_some_and(|n| n.len() > 3) && SIDES.iter().any(|(s, _)| *s == u[SIDE]) && (1..=15).contains(&u[STRENGTH])
+    text(&u[..NAME]).is_some_and(|n| n.len() > 3) && SIDES.iter().any(|(s, _)| *s == u[SIDE]) && (1..=FULL_STRENGTH).contains(&u[STRENGTH])
 }
 
 /// Where the list of units starts and how many there are.
@@ -53,13 +53,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut seen: Vec<String> = vec![];
     for (i, u) in d[start..].chunks_exact(UNIT).take(n).enumerate() {
         let (Some(name), Some((_, side))) = (text(&u[..NAME]), SIDES.iter().find(|(s, _)| *s == u[SIDE])) else { continue };
-        if !(1..=15).contains(&u[STRENGTH]) {
+        if !(1..=FULL_STRENGTH).contains(&u[STRENGTH]) {
             continue;
         }
         let same = seen.iter().filter(|s| *s == name).count();
         seen.push(name.to_string());
         let name = if same == 0 { name.to_string() } else { format!("{name} #{}", same + 1) };
-        b.ranged(&[side, &name], start + i * UNIT + STRENGTH, Kind::U8, 1, FULL_STRENGTH.max(u[STRENGTH].into()));
+        b.ranged(&[side, &name], start + i * UNIT + STRENGTH, Kind::U8, 1, FULL_STRENGTH.into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
 }
@@ -88,7 +88,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Allied units"].as_object().unwrap().keys().collect::<Vec<_>>(), ["1st PO TK3", "2nd PO Infantry", "3rd PO Infantry", "3rd PO Infantry #2"]);
-        assert!(doc.set("/Axis units/2nd 39 Wehr Inf", 11.into()).is_err());
+        assert!(doc.set("/Axis units/2nd 39 Wehr Inf", 16.into()).is_err());
         doc.set("/Axis units/2nd 39 Wehr Inf", 10.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((0..d.len()).filter(|i| out[*i] != d[*i]).collect::<Vec<_>>(), [0x545 + 2 * UNIT + STRENGTH]);

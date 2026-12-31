@@ -20,16 +20,16 @@ const START: usize = 11;
 const SLOT: usize = 22;
 const NO_LIMIT: u16 = u16::MAX;
 
-/// The most of an item a slot takes in Survival, by the stack sizes scrapmechanic.online lists. Nothing is
+/// The most of an item a slot takes in Survival, by the stack sizes the game's wikis list. Nothing is
 /// known about the rest.
 fn stack(item: &str) -> Option<u16> {
     Some(match item {
-        "Scrap Wood" => 512,
-        "Gasoline" => 50,
-        "Component Kit" | "Circuit Board" => 25,
-        "Banana" | "Blueberry" | "Broccoli" | "Carrot" | "Orange" | "Pineapple" | "Redbeet" | "Tomato" => 25,
+        "Scrap Wood" => 500,
+        "Gasoline" | "Circuit Board" => 20,
+        "Component Kit" => 25,
+        "Banana" | "Blueberry" | "Broccoli" | "Carrot" | "Orange" | "Pineapple" | "Redbeet" | "Tomato" => 10,
         _ if item.ends_with(" Seed") => 50,
-        _ if item.ends_with(" Block") || item.contains(" Block Level ") => 512,
+        _ if item.ends_with(" Block") || item.contains(" Block Level ") => 500,
         _ => return None,
     })
 }

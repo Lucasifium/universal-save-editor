@@ -8,8 +8,8 @@ use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Sinking City save";
-/// What one resource can pile up to before any skill raises it.
-const PILE: i64 = 20;
+/// What one resource can pile up to with the Smart Packing skill; 20 without it.
+const PILE: i64 = 25;
 const MOST_POINTS: i64 = OPEN;
 /// Ammunition and packs; the game keeps more than this without trouble.
 const MOST: i64 = 50;
@@ -153,11 +153,11 @@ mod tests {
         let mut t = parse(&d).unwrap();
         assert_eq!(t.to_bytes().unwrap(), d);
         assert_eq!((&t.view["Reed"]["Free skill points"], &t.view["Resources"]["Rags"], &t.view["Supplies"]["Pistol rounds"]), (&2.into(), &3.into(), &5.into()));
-        assert!(t.set("/Resources/Rags", Value::from(21)).is_err());
+        assert!(t.set("/Resources/Rags", Value::from(26)).is_err());
         assert!(t.set("/Supplies/Revolver rounds", Value::from(5)).is_err(), "six are in the magazine");
         assert!(!t.editable.contains_key("/Supplies/Pistol rounds"), "its two counts do not agree");
         t.set("/Supplies/Revolver rounds", Value::from(40)).unwrap();
-        t.set("/Resources/Rags", Value::from(20)).unwrap();
+        t.set("/Resources/Rags", Value::from(25)).unwrap();
         let out = t.to_bytes().unwrap();
         assert_eq!(super::weapons(&out).unwrap()[0].1, 6);
         assert_eq!(u32_at(&out, super::weapons(&out).unwrap()[0].2), Some(34));

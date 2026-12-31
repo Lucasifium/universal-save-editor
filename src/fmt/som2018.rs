@@ -19,8 +19,8 @@ const WEAPONS: [&str; 8] = ["Gloves", "Sword", "Axe", "Spear", "Whip", "Bow", "B
 const SPIRITS: [&str; 8] = ["Gnome", "Undine", "Salamando", "Sylphid", "Luna", "Dryad", "Shade", "Lumina"];
 /// The items the bag holds several of, in the order of the save.
 const ITEMS: [&str; 6] = ["Candy", "Chocolate", "Royal Jam", "Faerie Walnut", "Medical Herb", "Cup of Wishes"];
-/// The most of one item the bag holds, unless the game's own option for more was used.
-const CARRY: i64 = 4;
+/// The most of one item the bag holds with the item limit option at its highest (4 at first).
+const CARRY: i64 = 12;
 
 /// The value at `at` (behind its size, version and kind).
 fn value(d: &[u8], at: usize) -> Option<Range<usize>> {
@@ -162,7 +162,7 @@ mod tests {
             rec("isJoinParty", 3, &many(&joined)),
             ints("magicPower", &[1, 1, 1, 0, 0, 0, 1, 1]),
             ints("weaponLevel", &[3; 8]),
-            ints("Items", &[1, 2, 0, 0, 6, 0, 1, 0, 0, 0, 1, 0]),
+            ints("Items", &[1, 2, 0, 0, 14, 0, 1, 0, 0, 0, 1, 0]),
             rec("Characters", 3, &many(&[hero.clone(), hero.clone(), hero])),
             int("money", 300),
         ]);
@@ -177,12 +177,12 @@ mod tests {
         let d = sample();
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        for (p, n) in [("/Game/Money", 9_999_999), ("/Items/Candy", 4), ("/Party/Randi/Experience", 5000), ("/Weapons/Sword/Primm", 300), ("/Magic/Gnome/Primm", 800)] {
+        for (p, n) in [("/Game/Money", 9_999_999), ("/Items/Candy", 12), ("/Party/Randi/Experience", 5000), ("/Weapons/Sword/Primm", 300), ("/Magic/Gnome/Primm", 800)] {
             doc.set(p, Value::from(n)).unwrap();
         }
-        assert!(doc.set("/Items/Chocolate", Value::from(5)).is_err());
+        assert!(doc.set("/Items/Chocolate", Value::from(13)).is_err());
         assert!(doc.set("/Weapons/Sword/Randi", Value::from(400)).is_err(), "a skill stops at the weapon's level");
-        assert_eq!(doc.range("/Items/Medical Herb").map(|r| r.1), Some(Value::from(6)), "more than usual is kept");
+        assert_eq!(doc.range("/Items/Medical Herb").map(|r| r.1), Some(Value::from(14)), "more than usual is kept");
         for p in ["/Party/Popoi", "/Magic/Sylphid", "/Magic/Shade", "/Party/Randi/MP"] {
             assert!(doc.view.pointer(p).is_none(), "{p}");
         }

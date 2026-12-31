@@ -402,7 +402,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&inner);
     b.info(&["Save", "Game"], if l.second { "BioShock 2" } else { "BioShock" });
     if let Some(at) = p.number(player, "Credits", 2) {
-        b.ranged(&["Player", "Money"], at, Kind::I32, 0, whole(at).max(if l.second { 600 } else { 500 }));
+        b.ranged(&["Player", "Money"], at, Kind::I32, 0, whole(at).max(if l.second { 800 } else { 500 }));
     }
     if let Some(at) = p.number(player, "ADAM", 2) {
         b.ranged(&["Player", "ADAM"], at, Kind::I32, 0, whole(at).max(OPEN));
@@ -562,7 +562,7 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view.pointer("/Player/Money").unwrap(), 121);
             assert_eq!(doc.view.pointer("/Items/First Aid Kits").unwrap(), 2);
-            assert!(doc.set("/Player/Money", 601.into()).is_err());
+            assert!(doc.set("/Player/Money", (if second { 801 } else { 501 }).into()).is_err());
             assert!(doc.set("/Player/EVE", 48.into()).is_err());
             let other = if second { "/Items/Drill Fuel" } else { "/Components/Glue" };
             assert_eq!(doc.view.pointer(other).unwrap(), 20);

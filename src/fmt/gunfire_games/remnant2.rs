@@ -53,7 +53,7 @@ fn blob(list: &[Prop], name: &str) -> Option<(usize, usize)> {
 
 const MOST_TRAIT: i64 = 10;
 /// What the traits of one character can take together.
-const MOST_POINTS: i64 = 65;
+const MOST_POINTS: i64 = 85;
 const MOST_MUTATOR: i64 = 10;
 const MOST_FRAGMENT: i64 = 31;
 const MATERIALS: [(&str, &str); 14] = [
@@ -490,13 +490,13 @@ mod tests {
 
     #[test]
     fn traits_together_stay_within_the_games_limit() {
-        let traits: Vec<String> = (0..8).map(|n| format!("/t/{n}")).collect();
+        let traits: Vec<String> = (0..10).map(|n| format!("/t/{n}")).collect();
         let rule = Points(vec![("/p".into(), traits)]);
-        let view = serde_json::json!({ "p": 61, "t": [10, 10, 10, 10, 10, 10, 1, 0] });
-        assert!(rule.check("/t/6", &5.into(), &view).is_ok());
-        assert!(rule.check("/t/6", &6.into(), &view).is_err());
-        assert!(rule.check("/p", &60.into(), &view).is_err());
-        assert!(rule.check("/p", &65.into(), &view).is_ok());
+        let view = serde_json::json!({ "p": 81, "t": [10, 10, 10, 10, 10, 10, 10, 10, 1, 0] });
+        assert!(rule.check("/t/8", &5.into(), &view).is_ok());
+        assert!(rule.check("/t/8", &6.into(), &view).is_err());
+        assert!(rule.check("/p", &80.into(), &view).is_err());
+        assert!(rule.check("/p", &85.into(), &view).is_ok());
     }
 
     /// A container with actors, each a class, a name and its own values.

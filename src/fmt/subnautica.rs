@@ -260,16 +260,17 @@ fn free(list: &[Object]) -> Option<usize> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let l = layout(d).ok_or("not a Subnautica player file")?;
+    // Only the first game's items and blueprints are listed: Below Zero has its own.
+    let first_game = l.parts.iter().any(|p| p.name == "InfectedMixin");
+    // The richest meal of each game, eaten at 99.
+    let food = if first_game { 174 } else { 184 };
     let mut b = Builder::new(d);
-    for (part, number, name, top) in [("LiveMixin", 1, "Health", 100), ("Survival", 2, "Food", 100), ("Survival", 3, "Water", 100), ("Oxygen", 1, "Oxygen", 45)] {
+    for (part, number, name, top) in [("LiveMixin", 1, "Health", 100), ("Survival", 2, "Food", food), ("Survival", 3, "Water", 100), ("Oxygen", 1, "Oxygen", 45)] {
         if let Some(at) = l.part(d, part).and_then(|(_, f)| float(&f, number)) {
-            // Eating well can push food past 100.
             let now = super::fields::read(d, at, Kind::F32, false).and_then(|v| v.as_f64()).unwrap_or(0.0);
             b.ranged(&["Player", name], at, Kind::F32, 0, top.max(now.ceil() as i64));
         }
     }
-    // Only the first game's items and blueprints are listed: Below Zero has its own.
-    let first_game = l.parts.iter().any(|p| p.name == "InfectedMixin");
     b.info(&["Game"], if first_game { "Subnautica" } else { "Subnautica: Below Zero" });
     let bag = l.bag(d).and_then(|(_, list)| objects(d, &list.body));
     if let Some((_, list)) = &bag {

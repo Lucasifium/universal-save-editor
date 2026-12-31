@@ -4,6 +4,9 @@
 
 - Fixed: a Jurassic World Evolution 2 sandbox save, which holds no money, opened without its screen.
 - Fixed: changing the ID of an item in an Infinity Strash save made the save open without its screen.
+- The highest value a game allows is now known for hundreds more fields on more than 200 game screens: hover over a value to see it, or right-click for Max.
+- Values the game allows but the editor refused can now be set: gold and SP in Super Smash Bros. Ultimate, food in Subnautica and Below Zero, money in BioShock 2 and SimTower, resources in The Sinking City, items in Secret of Mana (2018), silos and the vacpack in Slime Rancher, trait points in Remnant II, emeralds and Echo Shards in Minecraft Dungeons II, points in Dynasty Warriors 4, Pikmin in Pikmin 3, hero levels in Dungeon Defenders and unit strength in Panzer General (1994).
+- Fixed: stacks in Scrap Mechanic went above what the game holds.
 
 ## 1.2.1
 

@@ -254,6 +254,9 @@ fn job_range(career: u64, on_track: u64, shown: u64) -> Option<(u8, u8)> {
     let first = shown.checked_sub(on_track)?;
     let top = match first {
         1 => TOP_LEVELS.iter().find(|t| t.0 == career)?.1,
+        // The Villain branch of the Secret Agent career is the only one with an eleventh level. Which
+        // branch a Sim took isn't known below it.
+        2..=10 if career == 27931 && shown == 11 => 11,
         // A branch.
         2..=10 => 10,
         _ => return None,
@@ -1581,6 +1584,7 @@ pub(crate) mod tests {
         // A branch starts where the first track ends and goes to 10.
         assert_eq!(job_range(9231, 4, 10), Some((6, 10)));
         assert_eq!(job_range(107230, 7, 8), Some((1, 10)));
+        assert_eq!((job_range(27931, 3, 11), job_range(9231, 5, 11)), (Some((8, 11)), None), "a Triple Agent");
         assert_eq!(job_range(9231, 5, 6), None, "above the first track's end");
         assert_eq!(job_range(186513, 0, 1), None, "a career without known levels");
         assert_eq!(job_range(135363, 0, 0), None);

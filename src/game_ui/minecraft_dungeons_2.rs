@@ -173,8 +173,8 @@ fn number_box(ui: &mut Ui, id: &str, name: &str, now: i64, range: std::ops::Rang
 fn hero(ui: &mut Ui, cx: &mut GameCtx) {
     // The caps are the game's own.
     let rows = [
-        (tr("Emeralds"), "Emeralds", 0, 99_999),
-        (tr("Echo Shards"), "SpringStone", 0, 100),
+        (tr("Emeralds"), "Emeralds", 0, 999_999),
+        (tr("Echo Shards"), "SpringStone", 0, 999),
         (tr("Enchantment points"), "EnchantmentPoints", 0, 99),
         (tr("Level"), "Level", 1, 100),
         (tr("XP"), "XP", 0, i64::from(i32::MAX)),

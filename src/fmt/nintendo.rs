@@ -35,9 +35,12 @@ const FIGHTERS: &[(usize, &str)] = &[
     (64, "Richter"), (65, "Inkling"), (66, "Ridley"), (67, "King K. Rool"), (68, "Simon"), (69, "Isabelle"), (70, "Incineroar"),
 ];
 
+/// The most Gold, and the most SP, the game lets a player hold.
+const SMASH_MONEY: u32 = 9_999_999;
+
 pub fn smash_looks(d: &[u8]) -> bool {
     // Other files can have this size, so the amounts must look like a game's.
-    d.len() == SMASH_SIZE && d[0x5506cc] <= 99 && d[0x555e5c] <= 9 && le32(d, 0x5506dc) <= 999_999 && le32(d, 0x4831e4) <= 999_999
+    d.len() == SMASH_SIZE && d[0x5506cc] <= 99 && d[0x555e5c] <= 9 && le32(d, 0x5506dc) <= SMASH_MONEY && le32(d, 0x4831e4) <= SMASH_MONEY
 }
 pub fn mk7_looks(d: &[u8]) -> bool {
     d.len() == MK7_SIZE && crc32(&d[..MK7_SIZE - 4]).to_le_bytes() == d[MK7_SIZE - 4..]
@@ -54,12 +57,12 @@ pub fn parse_smash(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Main", "Tickets"], 0x5506cc, Kind::U8, 0, open_to(99));
-    b.ranged(&["Main", "Gold"], 0x5506dc, Kind::U32, 0, open_to(999_999));
+    b.ranged(&["Main", "Gold"], 0x5506dc, Kind::U32, 0, SMASH_MONEY.into());
     b.ranged(&["Main", "Hammers"], 0x555e5c, Kind::U8, 0, 9);
     b.ranged(&["Spirits", "Snacks (S)"], 0x4831ce, Kind::U16, 0, 999);
     b.ranged(&["Spirits", "Snacks (M)"], 0x4831d0, Kind::U16, 0, 999);
     b.ranged(&["Spirits", "Snacks (L)"], 0x4831d2, Kind::U16, 0, 999);
-    b.ranged(&["Spirits", "SP"], 0x4831e4, Kind::U32, 0, open_to(999_999));
+    b.ranged(&["Spirits", "SP"], 0x4831e4, Kind::U32, 0, SMASH_MONEY.into());
     let items = [
         ("Shuffle all", 0x4831c0), ("All primaries", 0x4831c1), ("All supports", 0x4831c2), ("Filler", 0x4831c3), ("Rematch", 0x4831c4),
         ("50% damage", 0x4831c6), ("Slow FS charging", 0x4831c7), ("Weaken minions", 0x4831c8), ("Health drain", 0x4831c9),
@@ -243,10 +246,11 @@ mod tests {
         let mut d = vec![0u8; SMASH_SIZE];
         d[0x5506dc] = 5;
         let mut doc = parse_smash(&d).unwrap();
-        doc.set("/Main/Gold", 999_999.into()).unwrap();
+        doc.set("/Main/Gold", 9_999_999.into()).unwrap();
         doc.set("/Main/Hammers", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(u32::from_le_bytes([out[0x5506dc], out[0x5506dd], out[0x5506de], out[0x5506df]]), 999_999);
+        assert_eq!(u32::from_le_bytes([out[0x5506dc], out[0x5506dd], out[0x5506de], out[0x5506df]]), 9_999_999);
+        assert!(smash_looks(&out));
         // The places are the game's own fighter numbers: Richter 64, King K. Rool 67, Incineroar 70.
         for (name, at) in [("Ness", 0x53_ff90), ("Bayonetta", 0x54_0138), ("Richter", 0x54_0140), ("King K. Rool", 0x54_0158), ("Incineroar", 0x54_0170)] {
             let mut doc = parse_smash(&d).unwrap();

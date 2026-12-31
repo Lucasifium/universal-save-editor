@@ -939,21 +939,21 @@ smw	Switch Palaces|Green	85	b0	0	1
 smw	Switch Palaces|Yellow	86	b0	0	1	
 smw	Switch Palaces|Blue	87	b0	0	1	
 smw	Switch Palaces|Red	88	b0	0	1	
-pk3	Pikmin|Red, leaf	A1	u32	0	999	
-pk3	Pikmin|Red, bud	A5	u32	0	999	
-pk3	Pikmin|Red, flower	A9	u32	0	999	
-pk3	Pikmin|Yellow, leaf	B9	u32	0	999	
-pk3	Pikmin|Yellow, bud	BD	u32	0	999	
-pk3	Pikmin|Yellow, flower	C1	u32	0	999	
-pk3	Pikmin|Blue, leaf	95	u32	0	999	
-pk3	Pikmin|Blue, bud	99	u32	0	999	
-pk3	Pikmin|Blue, flower	9D	u32	0	999	
-pk3	Pikmin|Rock, leaf	D1	u32	0	999	
-pk3	Pikmin|Rock, bud	D5	u32	0	999	
-pk3	Pikmin|Rock, flower	D9	u32	0	999	
-pk3	Pikmin|Winged, leaf	C5	u32	0	999	
-pk3	Pikmin|Winged, bud	C9	u32	0	999	
-pk3	Pikmin|Winged, flower	CD	u32	0	999	
+pk3	Pikmin|Red, leaf	A1	u32	0	9999	
+pk3	Pikmin|Red, bud	A5	u32	0	9999	
+pk3	Pikmin|Red, flower	A9	u32	0	9999	
+pk3	Pikmin|Yellow, leaf	B9	u32	0	9999	
+pk3	Pikmin|Yellow, bud	BD	u32	0	9999	
+pk3	Pikmin|Yellow, flower	C1	u32	0	9999	
+pk3	Pikmin|Blue, leaf	95	u32	0	9999	
+pk3	Pikmin|Blue, bud	99	u32	0	9999	
+pk3	Pikmin|Blue, flower	9D	u32	0	9999	
+pk3	Pikmin|Rock, leaf	D1	u32	0	9999	
+pk3	Pikmin|Rock, bud	D5	u32	0	9999	
+pk3	Pikmin|Rock, flower	D9	u32	0	9999	
+pk3	Pikmin|Winged, leaf	C5	u32	0	9999	
+pk3	Pikmin|Winged, bud	C9	u32	0	9999	
+pk3	Pikmin|Winged, flower	CD	u32	0	9999	
 ycw	Status|Coins	18	u32	0	9999	
 =toad	3.1.7:Plucky Pass Beginnings	4.1.7:Walleye Tumble Temple	5.1.7:Touchstone Trouble	6.1.7:Mushroom Mesa	8.1.7:Double Cherry Palace	9.1.7:Shy Guy Heights	10.1.7:Spinwheel Library	11.1.7:Mine Cart Tunnel Throwdown	12.1.7:Spinwheel Bullet Bill Base	13.1.7:The King of Pyropuff Peak	15.1.7:Piranha Creeper Cove	16.1.7:Briny Bowl Swimming Hole	17.1.7:Turnip Cannon Jungle	19.1.7:Pop-Up Prairie Town	20.1.7:Drop-Road Dash	21.1.7:Dodgy Doors at Boo Mansion	22.1.7:Blizzard on the Star Express	24.1.7:Wingo's Watchtower	29.2.7:Chute Scoot Slopes	30.2.7:Stumper Sneakaround	31.2.7:Sundown Mine Cart Rundown	32.2.7:Sinister Street Signs	34.2.7:Floaty Fun Water Park	35.2.7:Drift-Along Canyon	36.2.7:Sliding Slab Shuffle	37.2.7:Spooky Spectres at Shadow Manor	38.2.7:Draggadon's Revenge	40.2.7:Spinwheel Cog Ruins	41.2.7:Wind-Up Stairs	42.2.7:Up 'n' Down Terrace	43.2.7:Clear Pipe Puzzleplex	45.2.7:Midnight in the Wandering Woods	46.2.7:Double Cherry Spires	47.2.7:Bullet Bill's Touchy Trials	48.2.7:Spinwheel Sky Fort	50.2.7:Battle Tower Blitz	56.3.7:Rolling Inferno	57.3.7:Seesaw Sizzle	58.3.7:Beep Block Sky Plaza	59.3.7:Pickaxe Cave Plummet	61.3.7:Stumpy Springs Sanctuary	62.3.7:Biddybud Snow Stroll	63.3.7:Cagey Conkdor Caper	64.3.7:Up 'n' Down Desert	65.3.7:Mine Cart Ruins Rumble	67.3.7:Multi-Vator Mayhem	68.3.7:Flip Panel Footpath	69.3.7:Rock Block Badlands	70.3.7:Secret of the Golden Realm	72.3.7:Shy Guy Shadow Den	73.3.7:Razzle-Dazzle Slider	74.3.7:Poison Canal Cannon Run	75.3.7:Fright Train Flight	76.3.7:No Sleep at Kamek Keep	78.3.7:Retro Ramp-Up	79.3.7:Twisty-Turny Planet	80.3.7:Ghost Gallery Gambit	81.3.7:Touchstone Turmoil	82.3.7:Color Crate Carousel	83.3.7:Trick Track Hall	84.3.7:Deep Space Gyromajig	85.3.7:Magma Road Marathon	86.3.7:Scalding Scaffold Sinkhole	88.3.7:Wingo's Whackdown	93.4.10:Super Bell Hill	94.4.10:Conkdor Canyon	95.4.10:Shadow-Play Alley	96.4.10:Clear Pipe Cruise	93.4.19:Secret of the Inverted Pyramid	94.4.19:Mine Cart Cascade Crusade	95.4.19:Uptown, Downtown	96.4.19:Cookatiel's Sizzling Sprint	98.4.2:Toad Brigade to Mushroom Mesa!	99.4.2:Toad Brigade to Trick Track Hall!	100.4.2:Toad Brigade to Bullet Bill Base!	101.4.2:Toad Brigade to Kamek Keep!	103.4.2:Mummy-Me on Flip Panel Footpath	104.4.2:Mummy-Me on Drop-Road Dash	105.4.2:Mummy-Me at Pyropuff Peak	107.4.2:Episode 1 Prologue	108.4.2:Episode 2 Prologue	109.4.2:Episode 3 Prologue	111.4.2:Mummy-Me Maze Forever	113.4.0:Coins Galore	114.4.0:More Coins Galore	115.4.0:Even More Coins Galore	120.5.3:Shifty Shrine	121.5.3:Crown Capture at Mushroom Ruins	122.5.3:Boo Spotting at Darkly Cove	123.5.3:Goomba Galleon	124.5.3:Crown Capture on the Touchstone	125.5.3:Boo Spotting at Shadow Den	126.5.3:Mine Cart Scalding Scaffold	128.5.3:Cocoa Meltdown	129.5.3:Crown Capture at Up 'n' Down Terrace	130.5.3:Boo Spotting at Shy Guy Heights	131.5.3:Flip Panel Panic	132.5.3:Crown Capture at Pop-Up Prairie Town	133.5.3:Boo Spotting on the Fright Train	134.5.3:Spinning Starmaze	135.5.3:Boo Spotting at Multi-Vator Mayhem	136.5.2:Wingo's Double Trouble	138.5.3:Crown Capture in Wandering Woods	139.5.2:Chaos in the Grand Labyrinth	144.6.1:The Treasure at Mushroom Ruins	145.6.1:Walleye Tumble Temple	146.6.1:Briny Bowl Swimming Hole	147.6.1:Mine Cart Tunnel Throwdown
 pk2	Status|Pokos	834	u32	0	999999	
