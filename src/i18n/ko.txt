@@ -38552,6 +38552,9 @@ Writing {0}…
 the file is being saved
 = 파일을 저장하는 중입니다
 
+this value tells the editor which game the save is from
+= 이 값은 세이브 파일이 어느 게임의 것인지 편집기에 알려 줍니다
+
 %APPDATA%\\bitburner\\saves (or the browser's Export Save button)
 = %APPDATA%\bitburner\saves (또는 브라우저의 Export Save 버튼)
 

@@ -185,6 +185,19 @@ fn is_luna_nights(root: &Value) -> bool {
     root.as_array().is_some_and(|a| a.len() == 1000 && time(&a[107]) && a.iter().all(|v| v.is_number() || v.is_string()))
 }
 
+/// Is the value at `ptr` one that tells this game's saves from another game's (`=?Name=Gold` in a
+/// marker)? Changing it would make the save open without its screen the next time.
+pub fn names_the_game(i: u16, root: &Value, ptr: &str) -> bool {
+    let Some(spec) = all().get(usize::from(i)) else { return false };
+    let Some(last) = ptr.rsplit_once('/').map(|(_, l)| l.replace("~1", "/").replace("~0", "~")) else { return false };
+    let text = match root.pointer(ptr) {
+        Some(Value::String(t)) => t.clone(),
+        Some(Value::Number(n)) => n.to_string(),
+        _ => return false,
+    };
+    spec.markers.iter().flat_map(|m| m.split('/')).filter_map(|seg| seg.strip_prefix("=?")?.split_once('=')).any(|(field, want)| field.replace("~1", "/") == last && want.replace("~1", "/") == text)
+}
+
 /// Index of the spec that recognises this save.
 pub fn detect(kind: &str, root: &Value) -> Option<u16> {
     // Places in a list ("/118") say less than names do, so a game known only by those comes last.

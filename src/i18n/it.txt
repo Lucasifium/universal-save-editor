@@ -38552,6 +38552,9 @@ Writing {0}…
 the file is being saved
 = il file è in corso di salvataggio
 
+this value tells the editor which game the save is from
+= questo valore indica all'editor di quale gioco è il salvataggio
+
 %APPDATA%\\bitburner\\saves (or the browser's Export Save button)
 = %APPDATA%\bitburner\saves (o il pulsante Export Save del browser)
 
