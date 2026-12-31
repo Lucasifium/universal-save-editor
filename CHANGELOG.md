@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.2.1
+
+> The Angler, 15 more game screens and no more guessed limits
 
 - New game: Call of the Wild: The Angler (money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics).
 
