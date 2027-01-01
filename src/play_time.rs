@@ -6,10 +6,13 @@ use std::cell::RefCell;
 use std::collections::HashMap;
 
 /// The captions a play time goes by when its unit follows in brackets ("Play time (seconds)").
-const NAMES: [&str; 6] = ["Play time", "Playing time", "Time played", "Game time", "Time in game", "Time alive"];
+const NAMES: [&str; 7] = ["Play time", "Playtime", "Playing time", "Time played", "Game time", "Time in game", "Time alive"];
 
 /// Captions that name their unit in words.
-const WORDED: [(&str, f64); 7] = [
+const WORDED: [(&str, f64); 10] = [
+    ("Play time hours", 3600.0),
+    ("Play time minutes", 60.0),
+    ("Play time seconds", 1.0),
     ("Hours played", 3600.0),
     ("Hours used", 3600.0),
     ("Minutes played", 60.0),
@@ -36,15 +39,22 @@ pub fn unit(label: &str) -> Option<f64> {
         "microseconds" => 1e-6,
         // .NET counts time in steps of 100 nanoseconds.
         "ticks" => 1e-7,
-        "frames, 60 a second" | "frames, 60 per second" => 1.0 / 60.0,
+        "1/60 s" | "frames, 60 a second" | "frames, 60 per second" => 1.0 / 60.0,
         "frames, 30 a second" | "frames, 30 per second" => 1.0 / 30.0,
         _ => return None,
     })
 }
 
 /// The caption a play time is shown under, without the unit the save counts in.
-pub fn caption(label: &str) -> &'static str {
-    if label.starts_with("Time alive") { "Time alive" } else { "Play time" }
+/// A time named after something else, such as a level, keeps its name.
+pub fn caption(label: &str) -> &str {
+    if label.starts_with("Time alive") {
+        "Time alive"
+    } else if unit(label).is_some() || NAMES.contains(&label) {
+        "Play time"
+    } else {
+        label
+    }
 }
 
 /// "15 h 17 min", and "12 min" below an hour.
@@ -142,7 +152,8 @@ pub fn at(root: &Value, label: &str, p: &str) -> Option<Time> {
     if let Some(secs) = written(label, v) {
         return Some(Time::Text(secs));
     }
-    let per = unit(label)?;
+    // A list of levels names each time after its level; the save's own name for it has the unit.
+    let per = unit(label).or_else(|| unit(&p.rsplit('/').next()?.replace("~1", "/")))?;
     let n = v.as_f64()?;
     if per == 3600.0 && !v.is_f64() {
         if let Some(m) = beside(root, p, "minutes") {
@@ -180,7 +191,7 @@ pub fn clear() {
 }
 
 /// Notes what stands at `p` by its caption, and returns the caption to show.
-pub fn note(root: &Value, label: &str, p: &str) -> Option<&'static str> {
+pub fn note<'a>(root: &Value, label: &'a str, p: &str) -> Option<&'a str> {
     let time = at(root, label, p)?;
     TIMES.with(|t| t.borrow_mut().insert(p.to_string(), time));
     Some(caption(label))
@@ -252,6 +263,7 @@ mod tests {
             ("Play time (milliseconds)", json!(55_020_000)),
             ("Play time (ticks)", json!(550_200_000_000_i64)),
             ("Play time (frames, 60 a second)", json!(3_301_200)),
+            ("Playtime (1/60 s)", json!(3_301_200)),
         ] {
             assert_eq!(text(v.as_f64().unwrap() * unit(label).unwrap()), "15 h 17 min", "{label}");
         }
@@ -281,6 +293,15 @@ mod tests {
         assert_eq!(at(&json!({"t": "unknown"}), "Play time", "/t"), None);
         assert_eq!(at(&json!({"t": -5}), "Play time (seconds)", "/t"), None);
         assert_eq!(at(&json!({"t": 1e12}), "Play time (seconds)", "/t"), None);
+    }
+
+    #[test]
+    fn a_time_named_after_its_level_keeps_that_name() {
+        let root = json!({"Witchyworld": {"Playtime (seconds)": 725}, "Play time hours": 15, "Play time minutes": 17});
+        assert_eq!(at(&root, "Witchyworld", "/Witchyworld/Playtime (seconds)"), Some(Time::Count(1.0)));
+        assert_eq!(caption("Witchyworld"), "Witchyworld");
+        assert_eq!(at(&root, "Play time hours", "/Play time hours"), Some(Time::Clock("/Play time minutes".into())));
+        assert_eq!(caption("Play time hours"), "Play time");
     }
 
     #[test]

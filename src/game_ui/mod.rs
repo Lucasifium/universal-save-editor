@@ -1454,7 +1454,12 @@ impl GameCtx<'_> {
                 let places = [p, m.as_str()];
                 ui.horizontal(|ui| {
                     widgets::time_boxes(ui, |ui, i| {
+                        let before = self.edits.len();
                         widgets::compact(|| self.own_editor(ui, places[i], [44.0, 32.0][i], name, copyable, false));
+                        // The hours are in the other box.
+                        for (_, v) in self.edits[before..].iter_mut().filter(|(at, v)| at == m && v.as_f64() > Some(59.0)) {
+                            *v = Value::from(59);
+                        }
                         true
                     });
                 });

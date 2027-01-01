@@ -2326,7 +2326,7 @@ pub(crate) mod tests {
         for s in all() {
             let rows = s.tiles.iter().chain(s.sections.iter().flat_map(|sec| sec.rows)).chain(s.tables.iter().flat_map(|t| t.cols));
             for (label, _) in rows {
-                let named = ["Play time (", "Playing time", "Time played (", "Hours played", "Minutes played", "Seconds played"].iter().any(|n| label.starts_with(n));
+                let named = ["Play time ", "Playtime", "Playing time", "Time played (", "Hours played", "Minutes played", "Seconds played"].iter().any(|n| label.starts_with(n));
                 assert!(!named || play_time::unit(label).is_some(), "{}: {label}", s.name);
             }
         }
