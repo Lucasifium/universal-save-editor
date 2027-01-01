@@ -4,9 +4,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Online Save Editor: Edit Game Saves in Your Browser | Universal Save Editor</title>
-<meta name="description" content="Free online save editor that runs in your browser: open a PC game save, change money, items and stats, and download the edited file. Nothing is uploaded. Or get the offline app.">
+<title>Save Editor Online: Free, No Upload, Works Offline | Universal Save Editor</title>
+<meta name="description" content="Free online save editor for thousands of games. Open a save in your browser, change money, items and stats, and save it back. Nothing is uploaded. No ads.">
 <link rel="canonical" href="https://universalsaveeditor.com/app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Universal Save Editor">
+<meta property="og:title" content="Save Editor Online: Free, No Upload, Works Offline">
+<meta property="og:description" content="Open a game save in your browser, change money, items and stats, and save it back. Nothing is uploaded.">
+<meta property="og:url" content="https://universalsaveeditor.com/app/">
+<meta property="og:image" content="https://universalsaveeditor.com/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://universalsaveeditor.com/app/#app","name":"Universal Save Editor (browser version)","alternateName":"Save editor online","url":"https://universalsaveeditor.com/app/","description":"Free online save editor for thousands of games. Open a save in your browser, change money, items and stats, and save it back. Nothing is uploaded.","applicationCategory":"UtilitiesApplication","applicationSubCategory":"Game save editor","operatingSystem":"Any","browserRequirements":"A recent browser with WebAssembly and WebGL","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"license":"https://www.gnu.org/licenses/gpl-3.0.html","image":"https://universalsaveeditor.com/social-preview.png","featureList":["Edits saves in the browser with nothing uploaded","Works offline after the first visit","No ads, tracking or account","Game screens with named values for thousands of games","Value search for games that aren't listed"],"isPartOf":{"@id":"https://universalsaveeditor.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Universal Save Editor","item":"https://universalsaveeditor.com/"},{"@type":"ListItem","position":2,"name":"Save editor online","item":"https://universalsaveeditor.com/app/"}]},{"@type":"FAQPage","@id":"https://universalsaveeditor.com/app/#questions","mainEntity":[{"@type":"Question","name":"Is my save uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The file is opened by the page itself, on your computer, and the edited copy is made there too."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. There's no price, no ads, no account and no paid version, and no limit on how many saves you edit. The code is open source under the GPL-3.0."}},{"@type":"Question","name":"Does it work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes, after the first visit. The browser keeps the page and the program, and no part of the editing needs a connection."}},{"@type":"Question","name":"Why does the first load take a moment?","acceptedAnswer":{"@type":"Answer","text":"The whole editor, with every game screen, is one download of about 22 MB. Your browser keeps it, so later visits start quickly."}},{"@type":"Question","name":"Will my game load the edited save?","acceptedAnswer":{"@type":"Answer","text":"The editor writes the file back in the game's own format and reads it back to check it. A game can still trip over a value it never expects, so change a little at a time and keep your original."}},{"@type":"Question","name":"Can I use an edited save in online play?","acceptedAnswer":{"@type":"Answer","text":"Keep it to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged."}}]}]}</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/favicon-48.png" sizes="48x48">
 <link rel="icon" type="image/png" href="/favicon-96.png" sizes="96x96">
@@ -17,19 +25,27 @@
 <style>
 :root{--bg:#0d111f;--card:#161d36;--line:#27304d;--text:#eaeefb;--muted:#9ba6c6;--accent:#ffc247;--focus:#ffc247;--accent2:#9fb0ff;--track:#232c4b;--head:ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN","Arial Rounded MT Bold","Segoe UI Variable Display","Segoe UI",system-ui,sans-serif}
 @media (prefers-color-scheme: light){:root{--bg:#eef1f8;--card:#fff;--line:#d3daea;--text:#121a30;--muted:#4f5b78;--accent:#f2a900;--focus:#2a45d6;--accent2:#2a45d6;--track:#dbe1f1}}
-html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-#top{position:absolute;inset:0 0 auto 0;height:40px;display:flex;align-items:center;gap:12px;padding:0 12px;background:var(--card);border-bottom:1px solid var(--line);box-sizing:border-box;font-size:.9rem;z-index:2}
+html,body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#top{position:sticky;top:0;height:40px;display:flex;align-items:center;gap:12px;padding:0 12px;background:var(--card);border-bottom:1px solid var(--line);box-sizing:border-box;font-size:.9rem;z-index:2}
 #top a{color:var(--text);text-decoration:none;font-weight:700;white-space:nowrap;padding:8px 2px}#top a:hover{color:var(--accent)}#top a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
 #top .brand{display:flex;align-items:center;gap:8px;font-family:var(--head);font-weight:800}#top .brand img{width:20px;height:20px}
 #top .dl{margin-left:auto;background:var(--accent);color:#1a1400;border-radius:8px;padding:6px 12px}#top .dl:hover{color:#1a1400;filter:brightness(1.05)}
 @media (max-width:420px){#top .full,#top .home{display:none}}
-#wrap{position:absolute;inset:40px 0 0 0;overflow:hidden}
+@media (max-width:520px){#top .about{display:none}}
+#wrap{position:relative;height:calc(100vh - 40px);height:calc(100dvh - 40px);overflow:hidden}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block;outline:none}
 canvas:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
-#status{position:absolute;inset:40px 0 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;background:var(--bg)}
+#status{position:absolute;top:40px;left:0;right:0;height:calc(100vh - 40px);height:calc(100dvh - 40px);z-index:1;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;background:var(--bg)}
 #status .t{font:800 1.4rem/1.2 var(--head);letter-spacing:-.015em}
 #status small{color:var(--muted);max-width:46ch}
 #status a{color:var(--accent2);text-underline-offset:3px}#status a:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+#about{max-width:72ch;margin:0 auto;padding:40px 20px 64px}
+#about h1{font:800 2rem/1.15 var(--head);letter-spacing:-.02em;margin:0 0 12px}
+#about h2{font:800 1.35rem/1.25 var(--head);margin:36px 0 8px}
+#about h3{font-size:1.05rem;margin:20px 0 4px}
+#about p,#about li{color:var(--text)}#about p{margin:8px 0}
+#about a{color:var(--accent2);text-underline-offset:3px}#about a:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+#about code{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:.9em}
 .bar{width:min(280px,70vw);height:8px;border-radius:99px;background:var(--track);overflow:hidden;position:relative}
 .bar::after{content:"";position:absolute;inset:0 auto 0 0;width:40%;background:var(--accent);border-radius:99px;animation:s 1.2s ease-in-out infinite alternate}
 @keyframes s{to{transform:translateX(150%)}}
@@ -39,16 +55,67 @@ canvas:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
 </style>
 </head>
 <body data-wasm-size="">
-<nav id="top" aria-label="Site"><a class="brand" href="/"><img src="../favicon-32.png" alt="">&#8203;<span><span class="full">Universal </span>Save Editor</span></a><a class="home" href="/#games" data-t="games">All games</a><a class="dl" href="/#download" data-t="dl">Download the app</a></nav>
+<nav id="top" aria-label="Site"><a class="brand" href="/"><img src="../favicon-32.png" alt="">&#8203;<span><span class="full">Universal </span>Save Editor</span></a><a class="home" href="/#games" data-t="games">All games</a><a class="about" href="#about">About</a><a class="dl" href="/#download" data-t="dl">Download the app</a></nav>
 <main id="wrap"><canvas id="app"></canvas></main>
-<div id="status" role="status">
+<div id="status" role="status" data-nosnippet>
   <div class="bar" id="bar" role="progressbar" aria-label="Loading"></div>
   <div class="t">Loading Universal Save Editor&hellip;</div>
   <div id="got" aria-hidden="true"></div>
   <small>It runs entirely in this tab: your save is read and edited on your own computer and is never uploaded.</small>
   <noscript>This page needs JavaScript and WebAssembly. You can also <a href="/#download">download the app</a>.</noscript>
 </div>
-<script>(function(){var t={de:["Alle Spiele","App herunterladen"],es:["Todos los juegos","Descargar la app"],fr:["Tous les jeux","Télécharger l’app"],pt:["Todos os jogos","Baixar o app"],ja:["すべてのゲーム","アプリをダウンロード"],zh:["所有游戏","下载应用"]};var l=(navigator.language||"en").toLowerCase().slice(0,2),v=t[l];if(!v)return;document.querySelector('[data-t="games"]').textContent=v[0];document.querySelector('[data-t="dl"]').textContent=v[1];document.documentElement.lang=navigator.language})()</script>
+<article id="about">
+<h1>Save editor online</h1>
+<p>This is Universal Save Editor running in your browser. Open a save file, change money, items, levels or stats, and save it back. The file is read and edited on your own computer and is never uploaded. It's free, with no ads, no tracking and no account.</p>
+
+<h2>How to edit a save online</h2>
+<ol>
+<li>Find your save file. <a href="/#games">Each game's page</a> says which folder it is in.</li>
+<li>Press <em>Open a save file</em> in the editor above, or drop the file on the page.</li>
+<li>Change what you want. Saves of games the editor knows open on a screen made for that game, with every value named. Other saves open as a list of values, and value search finds a number you know, like your gold.</li>
+<li>Press <em>Save</em>. The edited file is downloaded, so put it where the original was. Keep a copy of the original first.</li>
+</ol>
+<p>In Chrome and Edge, <em>File &gt; Open to save in place</em> lets <em>Save</em> write straight back to the same file once you allow it.</p>
+
+<h2>Which saves it opens</h2>
+<p>The browser version has the same game screens as the download: <a href="/#games">thousands of PC and console games</a>, each with its own page. Saves from common engines open with their values by name:</p>
+<ul>
+<li><a href="/renpy-visual-novels-save-editor/">Ren'Py</a> (<code>.save</code>)</li>
+<li><a href="/rpg-maker-mv-mz-games-save-editor/">RPG Maker MV and MZ</a> (<code>.rpgsave</code>, <code>.rmmzsave</code>)</li>
+<li><a href="/rpg-maker-xp-games-save-editor/">RPG Maker XP</a>, <a href="/rpg-maker-vx-and-vx-ace-games-save-editor/">VX and VX Ace</a> (<code>.rxdata</code>, <code>.rvdata</code>, <code>.rvdata2</code>)</li>
+<li><a href="/rpg-maker-2000-2003-games-save-editor/">RPG Maker 2000 and 2003</a> (<code>.lsd</code>)</li>
+<li><a href="/unreal-engine-save-editor/">Unreal Engine</a> (<code>.sav</code>)</li>
+<li><a href="/unity-games-save-editor/">Unity</a>, <a href="/godot-save-editor/">Godot</a> and <a href="/gamemaker-save-editor/">GameMaker</a> save files</li>
+<li><a href="/kirikiri-save-editor/">KiriKiri</a>, <a href="/twine-games-save-editor/">Twine</a>, <a href="/tyranoscript-and-tyranobuilder-games-save-editor/">TyranoScript</a> and <a href="/naninovel-games-save-editor/">Naninovel</a></li>
+<li><a href="/pokemon-save-editor/">Pokémon</a> and other console and emulator saves</li>
+</ul>
+<p>If your game isn't listed, try the file anyway. JSON, XML, INI and many packed formats open as a list of values, and value search works on any file.</p>
+
+<h2>Your save stays on your computer</h2>
+<p>The editor is a program your browser downloads once, about 22 MB, and runs inside this tab. There is no server behind it that could receive a save: the site is only static pages. You can check this in your browser's developer tools, where the Network tab shows no request when you open or save a file.</p>
+<p>After the first visit the browser keeps the program, so this page also opens with no connection. Chrome and Edge can install it as an app from their menu.</p>
+
+<h2>When to get the download instead</h2>
+<p>The browser version can't look through your folders for saves or keep backups the way the app does. It also can't open database saves, Flash saves, saves packed with a compression library that comes with the game or files over 512 MB. The <a href="/#download">offline download</a> for Windows, Linux, macOS and Android does all of that, finds the saves of your installed games and backs up every file before it changes it.</p>
+
+<h2>Questions</h2>
+<h3>Is my save uploaded anywhere?</h3>
+<p>No. The file is opened by the page itself, on your computer, and the edited copy is made there too.</p>
+<h3>Is it free?</h3>
+<p>Yes. There's no price, no ads, no account and no paid version, and no limit on how many saves you edit. The code is open source under the GPL-3.0.</p>
+<h3>Does it work offline?</h3>
+<p>Yes, after the first visit. The browser keeps the page and the program, and no part of the editing needs a connection.</p>
+<h3>Why does the first load take a moment?</h3>
+<p>The whole editor, with every game screen, is one download of about 22 MB. Your browser keeps it, so later visits start quickly.</p>
+<h3>Will my game load the edited save?</h3>
+<p>The editor writes the file back in the game's own format and reads it back to check it. A game can still trip over a value it never expects, so change a little at a time and keep your original.</p>
+<h3>Can I use an edited save in online play?</h3>
+<p>Keep it to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.</p>
+
+<p>More answers are in the <a href="/faq/">FAQ</a>. The program is written in Rust, and its <a href="https://github.com/Lucasifium/universal-save-editor">source code is on GitHub</a>.</p>
+<p><a href="#top">Back to the editor</a></p>
+</article>
+<script>(function(){var t={de:["Alle Spiele","App herunterladen"],es:["Todos los juegos","Descargar la app"],fr:["Tous les jeux","Télécharger l’app"],pt:["Todos os jogos","Baixar o app"],ja:["すべてのゲーム","アプリをダウンロード"],zh:["所有游戏","下载应用"]};var l=(navigator.language||"en").toLowerCase().slice(0,2),v=t[l];if(!v)return;document.querySelector('[data-t="games"]').textContent=v[0];document.querySelector('[data-t="dl"]').textContent=v[1] })()</script>
 <script src="fsa.js"></script>
 <script type="module">
 import init, { start } from './universal_save_editor.js';

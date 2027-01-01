@@ -585,14 +585,14 @@ impl Chrome {
             games_href: format!("{root}#games"),
             save_manager: "Save manager".into(),
             whats_new: "What's new".into(),
-            browser: "Use in browser".into(),
+            browser: "Online editor".into(),
             download: "Download".into(),
             source: "Source".into(),
             light: "Light theme".into(),
             dark: "Dark theme".into(),
             to_light: "Switch to light theme".into(),
             to_dark: "Switch to dark theme".into(),
-            footer: format!(r#"Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners.<br><a href="{root}faq/">FAQ</a> · <a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
+            footer: format!(r#"Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners.<br><a href="{root}app/">Save editor online</a> · <a href="{root}faq/">FAQ</a> · <a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
             og_alt: format!("Universal Save Editor: free, offline save editor for {}", crate::games::count_label()),
             dl_windows: "Download for Windows".into(),
             dl_version: "Version {0}:".into(),
@@ -1058,7 +1058,7 @@ fn home_schema(desc: &str) -> String {
         "Automatic and named backups with one-click restore",
         "Finds the saves of installed games",
         "Value search for games that aren't listed",
-        "Runs on Windows, Linux, macOS, Android and in the browser",
+        "Runs offline on Windows, Linux, macOS and Android, and online in the browser",
     ]);
     let mut all: serde_json::Value = serde_json::from_str(&website_schema(&app.to_string(), None)).unwrap();
     all["@graph"].as_array_mut().unwrap().push(faq_schema(&format!("{SITE}/"), &home_questions()));
@@ -1918,7 +1918,7 @@ fn build_site() {
 {guide}{faq}{in_game}{related}"#,
             lead = format!("{} {FREE_LINE}", game_lead(g).replace("{0}", &esc(g.name))),
             web_button = if needs_app(g) { String::new() } else { format!(r#"<a class="btn alt" href="../{WEB_APP}">Use it in your browser</a>"#) },
-            or_web = if needs_app(g) { String::new() } else { format!(r#", or <a href="../{WEB_APP}">open it in your browser</a>"#) },
+            or_web = if needs_app(g) { String::new() } else { format!(r#", or use the <a href="../{WEB_APP}">online save editor</a> in your browser"#) },
             find = if needs_app(g) {
                 "In the downloaded editor, <em>Find my game's saves</em> lists them for you.".to_string()
             } else {
@@ -1990,14 +1990,17 @@ fn build_site() {
 <div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Android · Browser</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
 <section class="feature"><div><h2>Save manager built in</h2><p>Every time you save, the editor backs up the file first, automatically. Make a named backup before a boss or a big choice, restore any backup with one click, compare two of them, or put a save aside to start a new game and come back to it later. Backups stay next to your saves, on your computer.</p><a class="btn alt" href="save-manager/">How the save manager works</a></div></section>
+<h2>Offline save editor</h2>
+<p>The download runs on your own computer with no connection at all. It finds the saves of your installed games, backs up each file before changing it, and never sends a save anywhere. The only time it goes online is an optional check for a new version, which it asks about on first launch. There are builds for Windows, Linux, macOS and Android, and a portable mode for a USB stick.</p>
 <h2>Save editor online</h2>
 <p>{online}</p>
+<p><a class="btn alt" href="{WEB_APP}">Open the save editor online</a></p>
 <figure class="shot"><picture><source media="(max-width: 600px)" type="image/webp" srcset="screenshot-phone.webp" width="780" height="1500"><source media="(max-width: 600px)" srcset="screenshot-phone.png" width="780" height="1500"><source type="image/webp" srcset="screenshot.webp"><img src="screenshot.png" width="2000" height="1322" alt="The editor with a save open: named values in groups, with fields you can type in and buttons to raise or lower them" loading="lazy" decoding="async"></picture><figcaption>A save open in the editor: every value has a name and is edited where it sits.</figcaption></figure>
 <h2>What is a save editor?</h2>
 <p>A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {count} in one program and writes the file back the way the game expects it.</p>
 <h2>How to edit a save file</h2>
 <ol>
-<li><a href="{DOWNLOAD}">Download the editor</a>, or open <a href="{WEB_APP}">the browser version</a>.</li>
+<li><a href="{DOWNLOAD}">Download the editor</a>, or open <a href="{WEB_APP}">the save editor online</a>.</li>
 <li>In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself.</li>
 <li>Change what you want. {full} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.</li>
 <li>{how4}</li>
@@ -2035,7 +2038,7 @@ fn build_site() {
         series_links = series_links_html(&skip),
         genre_links = GENRES.iter().filter(|g| genre_items.contains_key(g.0)).map(|g| format!(r#"<li><a href="{}/"><span>{}</span><small>{} games</small></a></li>"#, g.1, g.2, genre_items[g.0].len())).collect::<String>(),
     );
-    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {pc}+ PC Games and {console}+ Console Games | Universal Save Editor"), &desc, "", &body, &home_schema(&desc), &lang::alternates(&skip, None))).unwrap();
+    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor, Offline or Online: {pc}+ PC and {console}+ Console Games | Universal Save Editor"), &desc, "", &body, &home_schema(&desc), &lang::alternates(&skip, None))).unwrap();
 
     // Pages about one feature or one series rather than one game; engine guides join them once
     // they are out of the page queue.
