@@ -149,11 +149,11 @@ impl App {
                             }
                         } else { theme::card(ui, |ui| {
                             ui.label(crate::theme::panel_title(tr("What it can open")));
-                            let games = trf("Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more \u{00B7} Pok\u{00E9}mon Gen I\u{2013}III (emulator saves) \u{00B7} {3}",
+                            let games = trf("Supports {0}+ PC games and {1}+ console games, {2} of them with a dedicated editor: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more \u{00B7} Pok\u{00E9}mon Gen I\u{2013}III (emulator saves) \u{00B7} {3}",
                                 &[
                                     &crate::games::shown_counts().0,
                                     &crate::games::shown_counts().1,
-                                    &crate::games::GAMES.iter().filter(|g| g.support.starts_with("Game screen")).count(),
+                                    &crate::games::GAMES.iter().filter(|g| g.support.starts_with("Dedicated editor")).count(),
                                     &if WEB { tr("the full list is on the website") } else { tr("Find my game's saves lists them all") },
                                 ],
                             );

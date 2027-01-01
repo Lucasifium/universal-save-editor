@@ -101,7 +101,7 @@ impl App {
             egui::Button::new(widgets::icon_text(ui, theme::ICONS, icon::SAVE, &label))
         };
         // As wide as "Save (999)", so the buttons after it don't move as the count changes.
-        let b = ui.add_enabled(self.dirty, save_btn.min_size(egui::vec2(count_width(ui, tr("Save")), 0.0)));
+        let b = add_if(ui, self.dirty, save_btn.min_size(egui::vec2(count_width(ui, tr("Save")), 0.0)));
         if widgets::named(b, egui::WidgetType::Button, &label).on_hover_text(crate::platform::keys(tr("Save changes to the file (Ctrl+S)"))).clicked() {
             self.save_clicked();
         }
@@ -142,7 +142,7 @@ impl App {
     fn undo_button(&mut self, ui: &mut egui::Ui, undo: bool, words: bool) {
         let (glyph, name, keys) = if undo { (icon::UNDO, tr("Undo"), tr("Ctrl+Z")) } else { (icon::REDO, tr("Redo"), tr("Ctrl+Y")) };
         let can = if undo { !self.undo.is_empty() } else { !self.redo.is_empty() };
-        let b = ui.add_enabled(can, egui::Button::new(widgets::icon_text(ui, theme::ICONS, glyph, if words { name } else { "" })));
+        let b = add_if(ui, can, egui::Button::new(widgets::icon_text(ui, theme::ICONS, glyph, if words { name } else { "" })));
         let keys = crate::platform::keys(keys);
         if widgets::named(b, egui::WidgetType::Button, name).on_hover_text(if words { keys.to_string() } else { format!("{name} ({keys})") }).clicked() {
             self.undo_redo(undo);
@@ -307,7 +307,7 @@ impl App {
                 if self.doc.is_some() && widgets::symbol_button(ui, "\u{00D7}", tr("Close save"), &crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
                     self.close_clicked();
                 }
-                let b = ui.add_enabled(!self.undo.is_empty(), egui::Button::new(RichText::new(icon::UNDO).family(theme::icons_family()).size(17.0)));
+                let b = add_if(ui, !self.undo.is_empty(), egui::Button::new(RichText::new(icon::UNDO).family(theme::icons_family()).size(17.0)));
                 if widgets::named(b, egui::WidgetType::Button, tr("Undo")).on_hover_text(tr("Undo")).clicked() {
                     self.undo_redo(true);
                 }
@@ -535,6 +535,12 @@ fn cut_middle(text: &str, room: f32, width: impl Fn(&str) -> f32) -> String {
         }
     }
     cut(fits)
+}
+
+/// `ui.add_enabled` for a button Tab has to get past: egui drops the focus on a disabled control
+/// that could take it, and Tab then starts over at the first menu.
+fn add_if(ui: &mut egui::Ui, enabled: bool, button: egui::Button) -> egui::Response {
+    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()) })
 }
 
 /// The width of a button showing `glyph` and `text` (either can be empty).
