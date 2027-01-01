@@ -43170,8 +43170,8 @@ How this works
 Click a save to open it. Nothing is written until you save, and the file on disk is backed up first.
 = Clique em um save para abri-lo. Nada é gravado até você salvar, e o arquivo no disco ganha um backup antes.
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= O selo ao lado de cada jogo diz até onde vai a edição: Editor dedicado (feito para o jogo), Valores (cada valor pelo nome) ou Hex (encontre um número que você conhece e mude-o).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= Um selo marca os jogos sem editor dedicado: Valores (cada valor pelo nome) ou Hex (encontre um número que você conhece e mude-o).
 
 Look through all the usual places on this computer again, for games added since.
 = Procurar de novo em todos os lugares de sempre deste computador, por jogos adicionados desde então.
@@ -86810,3 +86810,18 @@ The original save is kept as a named backup. Restore it in the Save manager.
 
 The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
 = O arquivo .bak ao lado do save: o save como estava antes de este app gravar sobre ele pela primeira vez, a menos que o próprio jogo tenha criado esse arquivo.
+
+Something wrong with this editor?
+= Algo errado com este editor?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= Abre um formulário no GitHub com o nome do jogo e a versão do programa já preenchidos. Nada sobre seu save ou seu computador é enviado.
+
+High contrast
+= Alto contraste
+
+White text on black, with brighter edges around buttons and boxes.
+= Texto branco sobre preto, com bordas mais claras em botões e caixas.
+
+More buttons
+= Mais botões

@@ -8,6 +8,12 @@
 - The "Save changes?" list uses the same value names as the dedicated editor, writes old and new numbers the same way, and warns about very large amounts only when you enter one.
 - Fixed: counts of one no longer read "1 backups" and the like.
 - Fixed: saving an Xbox app save no longer leaves a .bak file in the folder the Xbox app syncs.
+- The buttons have the same icons on Windows, Linux, macOS, Android and in the browser. Before, only Windows had them.
+- The toolbar stays on one line in a small window: Save manager and Close save move into a menu, and a long file name is shortened in the middle.
+- New High contrast theme, in Preferences and the View menu.
+- "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
+- The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
+- Fixed: the Tab key could not get past the Save button while there was nothing to save.
 
 ## 1.2.2
 

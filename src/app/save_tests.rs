@@ -46,7 +46,7 @@ fn window() -> egui::Context {
 }
 
 fn opened(ctx: &egui::Context, path: &Path) -> App {
-    let mut app = App::with(ctx, Settings::default(), false);
+    let mut app = App::with(ctx, Settings::default());
     app.load(path);
     assert!(matches!(app.doc.as_ref().map(|d| &d.content), Some(Content::Json { .. })), "{}", app.status);
     app
@@ -63,7 +63,7 @@ fn frame(app: &mut App, ctx: &egui::Context, mut raw: egui::RawInput) -> Vec<egu
 fn first_launch_update_question_defaults_to_yes_on_enter() {
     let _locks = locks();
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     assert!(!app.settings.update_question_answered && !app.settings.check_updates);
     app.update_question = true;
     for _ in 0..3 {
@@ -280,7 +280,7 @@ fn what_the_save_has_no_room_for_is_taken_back() {
     let ctx = window();
     let path = s.0.join("sg00.sav");
     std::fs::write(&path, crate::fmt::warband::tests::sample()).unwrap();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.load(&path);
     // The bag has some 30 places.
     app.apply_edits(vec![("/Inventory/Item 9".into(), json!(96))], 0.0);
@@ -877,7 +877,7 @@ fn undo_after_a_save_leaves_out_what_was_added_to_it() {
     let ctx = window();
     let path = s.0.join("Profile1.sav");
     std::fs::write(&path, crate::fmt::luabins::tests::small_hades()).unwrap();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.load(&path);
     let (axe, shards) = ("/Unlocks/Weapons/Moonstone Axe/Unlocked", "/GameState/Resources/MemPointsCommon");
     app.apply_edit(shards.into(), json!(60), 0.0);
@@ -1263,6 +1263,12 @@ fn on_disk(path: &Path) -> (Vec<u8>, Vec<Vec<u8>>) {
     (std::fs::read(path).unwrap(), backed_up(path))
 }
 
+/// Close save, from the toolbar's menu: this window has no room for the button itself.
+fn click_close_save(app: &mut App, ctx: &egui::Context) {
+    click(app, ctx, icon::MORE);
+    click(app, ctx, "Close save");
+}
+
 #[test]
 fn close_save_asks_first_and_never_drops_unsaved_changes_silently() {
     let _l = locks();
@@ -1272,11 +1278,11 @@ fn close_save_asks_first_and_never_drops_unsaved_changes_silently() {
     std::fs::write(&path, br#"{"gold": 5}"#).unwrap();
     let before = std::fs::read(&path).unwrap();
     let mut app = opened(&ctx, &path);
-    assert!(shown(&mut app, &ctx, "Close save"), "the toolbar has the button");
+    assert!(shown(&mut app, &ctx, icon::MORE), "the toolbar has the menu with the button");
     app.apply_edit("/gold".into(), json!(9), 0.0);
     assert!(app.dirty);
     // Unsaved changes: the button asks; Cancel keeps everything.
-    click(&mut app, &ctx, "Close save");
+    click_close_save(&mut app, &ctx);
     assert!(app.pending_close && app.doc.is_some());
     click(&mut app, &ctx, "Cancel");
     assert!(app.doc.is_some() && app.dirty && !app.undo.is_empty(), "cancel changed nothing");
@@ -1287,11 +1293,11 @@ fn close_save_asks_first_and_never_drops_unsaved_changes_silently() {
     click(&mut app, &ctx, "Close without saving");
     assert!(app.doc.is_none() && !app.dirty && app.undo.is_empty() && app.redo.is_empty());
     assert_eq!(std::fs::read(&path).unwrap(), before, "the file on disk is untouched");
-    assert!(!shown(&mut app, &ctx, "Close save"), "no button on the start page");
+    assert!(!shown(&mut app, &ctx, icon::MORE), "no button on the start page");
     // Save and close writes first.
     let mut app = opened(&ctx, &path);
     app.apply_edit("/gold".into(), json!(7), 0.0);
-    click(&mut app, &ctx, "Close save");
+    click_close_save(&mut app, &ctx);
     click(&mut app, &ctx, "Save and close");
     wait(&mut app, &ctx);
     assert!(app.doc.is_none());
@@ -1483,7 +1489,7 @@ fn reading_the_file_another_way_keeps_its_handle() {
     let p = dir.0.join("save.json");
     std::fs::write(&p, br#"{"gold": 1}"#).unwrap();
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     assert!(open_with_handle(&mut app, &p, 5));
     app.open_as(formats::ReadAs::Bytes);
     assert!(matches!(app.doc.as_ref().map(|d| &d.content), Some(Content::Binary(_))));
@@ -1518,7 +1524,7 @@ fn handle_goes_with_its_document_when_closed() {
     let p = dir.0.join("save.json");
     std::fs::write(&p, br#"{"gold": 1}"#).unwrap();
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     assert!(open_with_handle(&mut app, &p, 7));
     assert_eq!(handle_of(&app), Some(7));
     app.close_file();
@@ -1543,7 +1549,7 @@ fn save_as_never_borrows_or_keeps_a_handle() {
     std::fs::write(&save, br#"{"gold": 1}"#).unwrap();
     std::fs::write(&slot, br#"{"gold": 5}"#).unwrap();
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     assert!(open_with_handle(&mut app, &save, 3));
     app.open_in_tab(slot.clone());
     assert_eq!(app.tab_count(), 2);
@@ -1572,7 +1578,7 @@ fn two_tabs_with_the_same_file_name_share_no_handle() {
     std::fs::write(&save, br#"{"gold": 1}"#).unwrap();
     std::fs::write(&other, br#"{"gold": 2}"#).unwrap();
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     assert!(open_with_handle(&mut app, &other, 1));
     assert!(open_with_handle(&mut app, &save, 2));
     assert_eq!(app.tab_count(), 2);

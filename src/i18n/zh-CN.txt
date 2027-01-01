@@ -43170,8 +43170,8 @@ How this works
 Click a save to open it. Nothing is written until you save, and the file on disk is backed up first.
 = 点击存档即可打开。保存之前不会写入任何内容，写入前会先备份磁盘上的文件。
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= 每个游戏旁的标记表示可编辑的程度：专用编辑器（按游戏定制）、数值（按名称列出所有数值）或十六进制（找到你知道的数字后修改）。
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= 没有专用编辑器的游戏旁会有标记：数值（按名称列出所有数值）或十六进制（找到你知道的数字后修改）。
 
 Look through all the usual places on this computer again, for games added since.
 = 重新查找这台电脑上所有常见位置，找出之后新增的游戏。
@@ -86810,3 +86810,18 @@ The original save is kept as a named backup. Restore it in the Save manager.
 
 The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
 = 存档旁的 .bak 文件：本程序首次覆盖存档之前的内容；如果该文件是游戏自己生成的则除外。
+
+Something wrong with this editor?
+= 这个编辑器有问题吗？
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= 在 GitHub 上打开表单，游戏名称和程序版本已自动填写。不会发送有关你的存档或电脑的任何信息。
+
+High contrast
+= 高对比度
+
+White text on black, with brighter edges around buttons and boxes.
+= 黑底白字，按钮和输入框的边缘更亮。
+
+More buttons
+= 更多按钮

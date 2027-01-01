@@ -43165,8 +43165,8 @@ Strategy
 Survival and crafting
 = Sopravvivenza e creazione
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= Il badge accanto a ogni gioco indica fin dove arriva la modifica: Editor dedicato (fatto per il gioco), Valori (ogni valore per nome) o Hex (trova un numero che conosci, poi modificalo).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= Un badge segnala i giochi senza un editor dedicato: Valori (ogni valore per nome) o Esadecimale (trova un numero che conosci, poi modificalo).
 
 The most this field takes. Click to set it to {0}.
 = Il massimo accettato da questo campo. Fai clic per impostarlo a {0}.
@@ -86813,3 +86813,18 @@ The original save is kept as a named backup. Restore it in the Save manager.
 
 The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
 = Il file .bak accanto al salvataggio: il salvataggio com'era prima che questa app lo sovrascrivesse per la prima volta, a meno che il file non l'abbia creato il gioco.
+
+Something wrong with this editor?
+= Qualcosa non va in questo editor?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= Apre un modulo su GitHub con il nome del gioco e la versione del programma già compilati. Non viene inviato nulla sul tuo salvataggio o sul tuo computer.
+
+High contrast
+= Contrasto elevato
+
+White text on black, with brighter edges around buttons and boxes.
+= Testo bianco su nero, con bordi più chiari attorno a pulsanti e caselle.
+
+More buttons
+= Altri pulsanti

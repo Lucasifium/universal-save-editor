@@ -43170,8 +43170,8 @@ How this works
 Click a save to open it. Nothing is written until you save, and the file on disk is backed up first.
 = セーブをクリックすると開きます。保存するまで何も書き込まれず、書き込む前にディスク上のファイルがバックアップされます。
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= 各ゲームの横のバッジは編集できる範囲を示します：専用エディター（ゲームに合わせた画面）、値（すべての値を名前で表示）、16進（知っている数値を探して変更）。
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= バッジは専用エディターのないゲームに付きます：値（すべての値を名前で表示）、16進（知っている数値を探して変更）。
 
 Look through all the usual places on this computer again, for games added since.
 = このコンピューターのいつもの場所をもう一度すべて探し、その後に追加されたゲームを見つけます。
@@ -86815,3 +86815,18 @@ The original save is kept as a named backup. Restore it in the Save manager.
 
 The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
 = セーブの隣にある .bak ファイル：このアプリが最初に上書きする前の状態です。ゲーム自体が作ったファイルの場合を除きます。
+
+Something wrong with this editor?
+= このエディターに問題がありますか？
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= ゲーム名とプログラムのバージョンが入力済みの GitHub のフォームを開きます。セーブデータやパソコンの情報は送信されません。
+
+High contrast
+= ハイコントラスト
+
+White text on black, with brighter edges around buttons and boxes.
+= 黒地に白い文字で、ボタンや入力欄の枠が明るくなります。
+
+More buttons
+= その他のボタン
