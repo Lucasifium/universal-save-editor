@@ -238,7 +238,7 @@ impl Tools {
         let odd = self.verdicts.values().filter(|v| matches!(v, Verdict::Odd(_))).count();
         Some(match (bad, odd) {
             (0, 0) => Ok(trf("Checked {0} backups: every one reads fine.", &[&total])),
-            _ => Err(trf("Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.", &[&total, &bad, &odd])),
+            _ => Err(trf("Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.", &[&total, &bad, &odd])),
         })
     }
 }
@@ -350,7 +350,7 @@ impl App {
         match r {
             Ok(done) => {
                 reopen(self);
-                self.ok(trf("Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.", &[&done.written, &done.removed]));
+                self.ok(trf("Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.", &[&done.written, &done.removed]));
             }
             Err(e) if e.unchanged => self.fail(trf("Couldn't restore the folder: {0}. Nothing in it was changed.", &[&e.error])),
             Err(e) => {
@@ -382,9 +382,9 @@ impl App {
                 self.backup_tools.survey = None;
                 let other = !i.from.is_empty() && Some(i.from.as_str()) != save.file_name().and_then(|n| n.to_str());
                 self.ok(if other {
-                    trf("Imported {0} backups ({1} were already here). They were exported from {2}.", &[&i.added, &i.already, &i.from])
+                    trf("Backups imported: {0}. Already here: {1}. They were exported from {2}.", &[&i.added, &i.already, &i.from])
                 } else {
-                    trf("Imported {0} backups ({1} were already here).", &[&i.added, &i.already])
+                    trf("Backups imported: {0}. Already here: {1}.", &[&i.added, &i.already])
                 });
             }
             Err(e) => self.fail(trf("Couldn't import the backups: {0}. The save wasn't changed.", &[&e])),
@@ -424,7 +424,7 @@ impl App {
         egui::Window::new(tr("Backup space")).open(&mut open).collapsible(false).default_pos(super::modal::start_pos(ctx, fit(ctx, 600.0))).default_width(fit(ctx, 600.0)).max_width(fit(ctx, 900.0)).show(ctx, |ui| {
             // With nothing counted, "0 bytes in all: 0 backups of 0 saves" only repeats the line below.
             if !s.saves.is_empty() {
-                ui.label(RichText::new(trf("Backups take {0} in all: {1} backups of {2} saves.", &[&size(s.bytes), &s.files, &s.saves.len()])).strong());
+                ui.label(RichText::new(trf("Backups take {0} in all. Backups: {1}. Saves: {2}.", &[&size(s.bytes), &s.files, &s.saves.len()])).strong());
             }
             ui.weak(tr("Counted: every backups folder this app has written to, the backups of recent files, and the editor's own backups folder."));
             ui.add_space(4.0);
@@ -534,7 +534,7 @@ impl App {
             if n == want {
                 self.ok(trf("Deleted {0} automatic backups and freed {1}.", &[&n, &size(bytes)]));
             } else {
-                self.fail(trf("Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.", &[&n, &want, &size(bytes)]));
+                self.fail(trf("Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.", &[&n, &want, &size(bytes)]));
             }
         }
         if let Some(gb) = cap_changed {

@@ -806,7 +806,7 @@ fn a_file_written_while_the_new_one_was_built_is_kept() {
     let d = app.doc.as_ref().unwrap();
     let was = d.stamp.clone();
     std::fs::write(&path, br#"{"gold": 50, "autosave": true}"#).unwrap();
-    assert!(write_save(&path, &d.layers, &d.content, &d.opts, was.as_ref()).is_err());
+    assert!(write_save(&path, &d.layers, &d.content, &d.opts, was.as_ref(), None).is_err());
     assert_eq!(gold_on_disk(&path), json!(50));
     app.save_to(&path);
     assert!(app.stale_save.is_some() && app.dirty, "asks before writing over it");
@@ -936,13 +936,13 @@ fn a_companion_file_that_cant_be_written_puts_the_save_back() {
     let edited = Content::Json { value: json!({"gold": 2}).into(), layout: crate::formats::Layout::Compact };
     // The .binslot can't be replaced.
     std::fs::create_dir_all(s.0.join("data0001.binslot.partial").join("x")).unwrap();
-    let r = write_save(&path, &d.layers, &edited, &opts, None);
+    let r = write_save(&path, &d.layers, &edited, &opts, None, None);
     assert!(r.is_err(), "reported as not saved");
     assert_eq!(std::fs::read(&path).unwrap(), original, "the save still matches its .binslot");
     assert_eq!(std::fs::read(&slot_path).unwrap(), slot);
     // Once it can be, both are written.
     std::fs::remove_dir_all(s.0.join("data0001.binslot.partial")).unwrap();
-    let w = write_save(&path, &d.layers, &edited, &opts, None).unwrap();
+    let w = write_save(&path, &d.layers, &edited, &opts, None, None).unwrap();
     assert_eq!(w.stamp, safety::stamp(&path));
     use md5::Digest;
     assert_eq!(std::fs::read(&slot_path).unwrap()[0x18..0x28], md5::Md5::digest(std::fs::read(&path).unwrap())[..]);
@@ -1597,7 +1597,7 @@ fn a_step_failing_after_the_file_is_written_still_counts_as_saved() {
     app.apply_edit("/gold".into(), json!(2), 0.0);
     // What a failed registry import after writing a PlayerPrefs export comes back as.
     let d = app.doc.as_ref().unwrap();
-    let mut w = write_save(&path, &d.layers, &d.content, &d.opts, None).unwrap();
+    let mut w = write_save(&path, &d.layers, &d.content, &d.opts, None, None).unwrap();
     w.warning = Some("Saved the file, but reg import failed".into());
     app.close_after_save = true;
     assert!(!app.finish_save(&path, Ok(w), false), "what follows the save waits");
@@ -1738,4 +1738,43 @@ fn a_single_open_save_has_its_tab() {
     app.close_tab(0);
     assert!(app.doc.is_none());
     assert!(!has_tab_row(&mut app), "the welcome page has no tabs");
+}
+
+/// Each backup says what the save that replaced it changed.
+#[test]
+fn a_backup_says_what_the_next_save_changed() {
+    let f = super::review::tests::Fixture::new("backup-summary", br#"{"gold": 1234, "level": 3}"#);
+    let mut app = f.app();
+    app.apply_edit("/gold".into(), json!(99999), 0.0);
+    app.save_to(&f.path);
+    let first = crate::backups::list(&f.path)[0].clone();
+    let size = "40 bytes";
+    assert!(crate::backups::row_label(&first, size).ends_with("(40 bytes) \u{00B7} Gold 1,234 to 99,999"), "{}", crate::backups::row_label(&first, size));
+    app.apply_edits(vec![("/gold".into(), json!(5)), ("/level".into(), json!(50))], 10.0);
+    app.save_to(&f.path);
+    let versions = crate::backups::list(&f.path);
+    assert_eq!(versions.len(), 2, "the note beside a backup is never listed as one");
+    assert_eq!(crate::backups::summary(&versions[0].path).map(|s| s.text()).as_deref(), Some("2 changes"));
+    // Deleting a backup takes its note with it.
+    for v in &versions {
+        crate::backups::remove(v).unwrap();
+    }
+    assert!(!f.dir.join(crate::backups::BESIDE).exists());
+}
+
+#[test]
+fn a_save_from_the_xbox_app_gets_no_file_beside_it() {
+    let f = super::review::tests::Fixture::new("xbox-original", br#"{"gold": 1}"#);
+    // Its backups go to the editor's own folder: a scratch one here.
+    crate::backups::tests::set_app_dir(Some(Some(f.dir.join("app"))));
+    std::fs::write(f.dir.join("containers.index"), b"x").unwrap();
+    let mut app = f.app();
+    app.apply_edit("/gold".into(), json!(2), 0.0);
+    app.save_to(&f.path);
+    assert!(!f.dir.join("save.json.bak").exists() && !f.dir.join(crate::backups::BESIDE).exists(), "{}", app.status);
+    let versions = crate::backups::list(&f.path);
+    assert_eq!(versions.len(), 1, "{}", app.status);
+    assert_eq!(versions[0].name.as_deref(), Some("original"));
+    assert_eq!(std::fs::read(&versions[0].path).unwrap(), br#"{"gold": 1}"#);
+    crate::backups::tests::set_app_dir(None);
 }

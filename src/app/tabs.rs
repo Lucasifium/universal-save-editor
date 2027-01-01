@@ -390,7 +390,7 @@ impl App {
             (0, 0) => self.info(crate::i18n::trf("{0}: this save already has the same values.", &[what])),
             (0, _) => self.fail(crate::i18n::trf("{0} isn't in this save in the same place, so nothing was pasted.", &[what])),
             (_, 0) => self.ok(crate::i18n::trf("Pasted {0} from {1}. Save to keep it, or Undo.", &[what, &clip.from])),
-            _ => self.ok(crate::i18n::trf("Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.", &[&pasted, what, &clip.from, &skipped])),
+            _ => self.ok(crate::i18n::trf("Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.", &[&pasted, what, &clip.from, &skipped])),
         }
         self.tabs.clip = Some(clip);
     }

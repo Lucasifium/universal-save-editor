@@ -292,6 +292,7 @@ impl App {
         self.hex = HexState::default();
         self.load_labels();
         self.model = model;
+        crate::game_ui::forget_labels();
         self.model_gen += 1;
         self.model_from_baseline = true;
         self.settings.push_recent(path);
@@ -316,6 +317,7 @@ impl App {
         };
         self.model_gen += 1;
         self.model_from_baseline = false;
+        crate::game_ui::forget_labels();
     }
 
     pub(super) fn locate_data_dir(&mut self) {

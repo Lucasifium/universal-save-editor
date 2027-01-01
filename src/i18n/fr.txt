@@ -14259,9 +14259,6 @@ Copy all of {0} for another save
 Pasted {0} from {1}. Save to keep it, or Undo.
 = {0} : collé depuis {1}. Enregistrez pour le garder, ou annulez.
 
-Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.
-= {0} valeurs de {1} collées depuis {2} ; {3} n'existent pas dans cette sauvegarde et ont été ignorées.
-
 # added in the translation audit
 
 About {0}
@@ -38429,9 +38426,6 @@ Opening {0}…
 Opens in the hex view: find a number you know with Value search, then change it
 = S'ouvre dans la vue hexadécimale : trouvez un nombre connu avec la Recherche de valeur, puis modifiez-le
 
-Original backed up as {0}.
-= Original copié sous {0}.
-
 Re-read the file: {0} › {1} possible locations.
 = Fichier relu : {0} › {1} emplacements possibles.
 
@@ -40372,9 +40366,6 @@ type a name for the backup
 
 Original save (.bak)
 = Sauvegarde d'origine (.bak)
-
-The original save, from before this app first saved over it
-= La sauvegarde d'origine, avant que ce programme ne l'écrase pour la première fois
 
 the backup didn't match the save (the game may have just written to it)
 = la copie ne correspondait pas à la sauvegarde (le jeu vient peut-être d'y écrire)
@@ -42804,9 +42795,6 @@ Backup space
 Backup space…
 = Espace des copies…
 
-Backups take {0} in all: {1} backups of {2} saves.
-= Les copies occupent {0} au total : {1} copies de {2} sauvegardes.
-
 Can't be read: {0}
 = Illisible : {0}
 
@@ -42818,9 +42806,6 @@ Check this one
 
 Checked {0} backups: every one reads fine.
 = {0} copies vérifiées : toutes se lisent correctement.
-
-Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.
-= {0} copies vérifiées : {1} endommagées, {2} qui se lisent autrement que la sauvegarde ouverte. Elles sont signalées dans le gestionnaire de sauvegardes.
 
 Checking backups…
 = Vérification des copies…
@@ -42864,9 +42849,6 @@ Delete them
 Deleted {0} automatic backups and freed {1}.
 = {0} copies automatiques supprimées, {1} libérés.
 
-Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.
-= {0} copies automatiques sur {1} supprimées, {2} libérés. Les autres n'ont pas pu être supprimées et sont toujours là.
-
 Delete…
 = Supprimer…
 
@@ -42893,12 +42875,6 @@ Import backups from which file?
 
 Import backups…
 = Importer des copies…
-
-Imported {0} backups ({1} were already here).
-= {0} copies importées ({1} étaient déjà là).
-
-Imported {0} backups ({1} were already here). They were exported from {2}.
-= {0} copies importées ({1} étaient déjà là). Elles ont été exportées depuis {2}.
 
 Limit all backups to
 = Limiter l'ensemble des copies à
@@ -42929,9 +42905,6 @@ Reads every backup of this save to make sure it can still be restored. Nothing i
 
 Reads fine
 = Se lit correctement
-
-Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.
-= Tout le dossier a été restauré ({0} fichiers écrits, {1} supprimés). Le dossier tel qu'il était a aussi été copié, vous pouvez donc revenir en arrière.
 
 The file is empty.
 = Le fichier est vide.
@@ -86736,3 +86709,105 @@ Legion 1
 
 Legion 2
 = Légion 2
+
+This save's backups take {0} ({1} backup).
+= Les sauvegardes de secours de cette partie occupent {0} ({1} copie).
+
+This deletes {0} automatic backup ({1}). It can't be brought back.
+= Cela supprime {0} copie automatique ({1}). Elle ne pourra pas être récupérée.
+
+Exported {0} backup ({1}) to {2}.
+= {0} copie de secours ({1}) exportée vers {2}.
+
+{0} (the {1} backup added before this stays)
+= {0} (la {1} copie ajoutée avant cela est conservée)
+
+For games that keep a save as several files: backs up every file in {0} as one backup ({1} file, {2}). Restoring puts the folder back exactly as it was.
+= Pour les jeux qui enregistrent une partie dans plusieurs fichiers : copie tous les fichiers de {0} en une seule sauvegarde de secours ({1} fichier, {2}). La restauration remet le dossier exactement comme il était.
+
+Copied {0} ({1} value). Open another save (or tab) and use Paste.
+= {0} copié ({1} valeur). Ouvrez une autre sauvegarde (ou un autre onglet) et utilisez Coller.
+
+Copied: {0} ({1} value) from {2}
+= Copié : {0} ({1} valeur) de {2}
+
+{0} place holds that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} emplacement contient ce nombre. Changez-le dans le jeu (dépensez ou gagnez-en), sauvegardez, saisissez le nouveau nombre et appuyez sur Affiner. Répétez jusqu'à ce qu'il en reste peu. Vous avez une sauvegarde plus ancienne avec un autre nombre ? Saisissez ce nombre et appuyez sur Affiner avec une autre sauvegarde.
+
+Also show engine internals and read-only values ({0} section hidden now)
+= Afficher aussi les données internes du moteur et les valeurs en lecture seule ({0} section masquée pour le moment)
+
+{0} save. Pick it to open it.
+= {0} sauvegarde. Sélectionnez-la pour l'ouvrir.
+
+Loaded {0} name from {1}
+= {0} nom chargé depuis {1}
+
+{0} change
+= {0} modification
+
+{0} body
+= {0} corps
+
+{0} deposit
+= {0} gisement
+
+{0} stack
+= {0} pile
+
+{0} slot
+= {0} emplacement
+
+{0} tab
+= {0} onglet
+
+{0} facility connected
+= {0} installation connectée
+
+{0} line and scene seen
+= {0} réplique et scène vue
+
+{0} flag
+= {0} indicateur
+
+{0} number
+= {0} nombre
+
+{0} changes
+= {0} modifications
+
+{0} {1} to {2}
+= {0} : de {1} à {2}
+
+{0} changed
+= {0} modifié
+
+Backups imported: {0}. Already here: {1}. They were exported from {2}.
+= Copies de secours importées : {0}. Déjà présentes : {1}. Elles avaient été exportées depuis {2}.
+
+Backups imported: {0}. Already here: {1}.
+= Copies de secours importées : {0}. Déjà présentes : {1}.
+
+Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.
+= Copies de secours vérifiées : {0}. Endommagées : {1}. Lues différemment de la sauvegarde ouverte : {2}. Elles sont signalées dans le gestionnaire de sauvegardes.
+
+Backups take {0} in all. Backups: {1}. Saves: {2}.
+= Les copies de secours occupent {0} au total. Copies : {1}. Sauvegardes : {2}.
+
+Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.
+= Le dossier entier a été restauré. Fichiers écrits : {0}, supprimés : {1}. Le dossier tel qu'il était a aussi été copié, vous pouvez donc revenir en arrière.
+
+Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.
+= Valeurs de {1} collées depuis {2} : {0}. Absentes de cette sauvegarde et laissées de côté : {3}.
+
+Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.
+= Copies automatiques supprimées : {0} sur {1}. Espace libéré : {2}. Les autres n'ont pas pu être supprimées et sont toujours là.
+
+Original save kept as {0}, next to the save. Restore it in the Save manager.
+= La sauvegarde d'origine est conservée sous le nom {0}, à côté de la sauvegarde. Vous pouvez la restaurer dans le gestionnaire de sauvegardes.
+
+The original save is kept as a named backup. Restore it in the Save manager.
+= La sauvegarde d'origine est conservée comme copie nommée. Vous pouvez la restaurer dans le gestionnaire de sauvegardes.
+
+The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
+= Le fichier .bak à côté de la sauvegarde : la sauvegarde telle qu'elle était avant que cette application ne l'écrase pour la première fois, sauf si le jeu a créé ce fichier lui-même.

@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one.
+- The Save manager lists the original save (the .bak file) along with the other backups.
+- Times are shown in your computer's time zone.
+- The "Save changes?" list uses the same value names as the dedicated editor, writes old and new numbers the same way, and warns about very large amounts only when you enter one.
+- Fixed: counts of one no longer read "1 backups" and the like.
+- Fixed: saving an Xbox app save no longer leaves a .bak file in the folder the Xbox app syncs.
+
 ## 1.2.2
 
 > Highest values on about 200 game screens, and fixes for saves that opened without their screen

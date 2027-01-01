@@ -69,6 +69,27 @@ pub fn group_digits(plain: &str, sep: char) -> String {
     out
 }
 
+/// Two numbers shown side by side, written alike: when one has its digits grouped, the other
+/// one does too.
+pub fn alike(old: String, new: String) -> (String, String) {
+    let sep = group_separator();
+    let group = |s: &str, other: &str| {
+        let digits = s.strip_prefix('-').unwrap_or(s);
+        if !other.contains(sep) || digits.len() < 4 || !digits.bytes().all(|b| b.is_ascii_digit()) {
+            return s.to_string();
+        }
+        let mut out = s[..s.len() - digits.len()].to_string();
+        for (i, c) in digits.chars().enumerate() {
+            if i > 0 && (digits.len() - i) % 3 == 0 {
+                out.push(sep);
+            }
+            out.push(c);
+        }
+        out
+    };
+    (group(&old, &new), group(&new, &old))
+}
+
 /// A number's text for typing into, in `loc`'s style: plain digits, and the language's decimal
 /// mark ("2,5" in German), so that what the box starts with reads back as the same number.
 pub fn edit_text(n: &Number, loc: NumLocale) -> String {
@@ -627,5 +648,15 @@ mod tests {
         assert!(!b(0, 999_999));
         assert!(!b(0, 1), "an on/off field");
         assert!(!b(0, 15), "too small to be anything but a real limit");
+    }
+
+    #[test]
+    fn old_and_new_numbers_are_written_alike() {
+        crate::i18n::set(Some("en"));
+        let both = |a: &str, b: &str| alike(a.into(), b.into());
+        assert_eq!(both("1234", "99,999"), ("1,234".into(), "99,999".into()));
+        assert_eq!(both("99,999", "-1500"), ("99,999".into(), "-1,500".into()));
+        assert_eq!(both("1234", "2000"), ("1234".into(), "2000".into()));
+        assert_eq!(both("Ann", "99,999"), ("Ann".into(), "99,999".into()));
     }
 }

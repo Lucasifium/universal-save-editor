@@ -3,6 +3,9 @@
 
 use super::*;
 
+/// What the ".bak" file beside a save is, for the menu and the Save manager.
+pub(super) const ORIGINAL_NOTE: &str = crate::i18n::tx("The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.");
+
 pub(super) fn v_when(v: &[crate::backups::Version], p: &PathBuf) -> u64 {
     v.iter().find(|x| x.path == *p).map(|x| x.when).unwrap_or(0)
 }
@@ -146,6 +149,14 @@ impl App {
             return;
         }
         let versions = crate::backups::list(&path);
+        // The ".bak" copy beside the save, with the line it is listed as.
+        let bak = crate::backups::with_suffix(&path, ".bak");
+        let original = std::fs::metadata(&bak).ok().filter(|m| m.is_file()).map(|m| {
+            let size = human_size(m.len() as usize);
+            let made = m.modified().ok().and_then(|t| t.duration_since(std::time::UNIX_EPOCH).ok());
+            let label = made.map_or(size.clone(), |t| format!("{} ({size})", crate::backups::describe(t.as_secs())));
+            (bak, label)
+        });
         let mut open = true;
         let mut restore = None;
         let mut compare = None;
@@ -199,10 +210,35 @@ impl App {
             });
             ui.weak(tr("For games with a single save: use \u{201C}Back up and start a new game\u{201D}, play a new run, and restore the old backup later."));
             ui.separator();
-            if versions.is_empty() {
+            if versions.is_empty() && original.is_none() {
                 ui.label(tr("No backups yet. One is made automatically each time you save, or press \u{201C}Back up this save\u{201D}."));
             }
             ScrollArea::vertical().show_list_fit(ui, "app_list3", 380.0, |ui| {
+                if let Some((bak, label)) = &original {
+                    ui.strong(tr("Original save (.bak)"));
+                    ui.weak(tr(ORIGINAL_NOTE));
+                    ui.horizontal_wrapped(|ui| {
+                        ui.label(label);
+                        let of_row = |r: egui::Response, what: &str| crate::widgets::named(r, egui::WidgetType::Button, &format!("{what}: {}", tr("Original save (.bak)")));
+                        if confirm.as_ref().is_some_and(|(p, _)| p == bak) {
+                            if ui.button(if has_doc && dirty { tr("Restore and drop unsaved changes") } else { tr("Restore now") }).clicked() {
+                                restore = Some(bak.clone());
+                                confirm = None;
+                            }
+                            if ui.button(tr("Cancel")).clicked() {
+                                confirm = None;
+                            }
+                        } else {
+                            if of_row(crate::widgets::small_button(ui, tr("Restore this backup")).on_hover_text(tr("Replaces the current save with this backup. The current save is backed up first, so you can undo it.")), tr("Restore this backup")).clicked() {
+                                confirm = Some((bak.clone(), true));
+                            }
+                            if has_doc && path.is_file() && of_row(crate::widgets::small_button(ui, tr("Compare")).on_hover_text(tr("Shows what differs between this backup and the open save")), tr("Compare")).clicked() {
+                                compare = Some(bak.clone());
+                            }
+                        }
+                    });
+                    ui.add_space(6.0);
+                }
                 for (title, named) in [(tr("Named backups (kept until you delete them)"), true), (trf("Automatic backups (made each time you save; newest {0} kept)", &[&crate::backups::keep()]).as_str(), false)] {
                     let rows: Vec<&crate::backups::Version> = versions.iter().filter(|v| v.name.is_some() == named).collect();
                     if rows.is_empty() {
@@ -211,11 +247,7 @@ impl App {
                     ui.strong(title);
                     for v in rows {
                         ui.horizontal_wrapped(|ui| {
-                            let when = crate::backups::describe(v.when);
-                            let label = match &v.name {
-                                Some(n) => format!("\u{201C}{n}\u{201D} \u{00B7} {when} ({})", human_size(v.size as usize)),
-                                None => format!("{when} ({})", human_size(v.size as usize)),
-                            };
+                            let label = crate::backups::row_label(v, &human_size(v.size as usize));
                             ui.label(&label);
                             // The same buttons sit on every row, so a screen reader is told which backup.
                             let of_row = |r: egui::Response, what: &str| crate::widgets::named(r, egui::WidgetType::Button, &format!("{what}: {label}"));
@@ -287,7 +319,7 @@ impl App {
             return;
         }
         if let Some(p) = restore {
-            let what = find(&p).map(|v| v.name.as_ref().map(|n| format!("\u{201C}{n}\u{201D}")).unwrap_or_else(|| trf("the backup from {0}", &[&crate::backups::describe(v_when(&versions, &p))]))).unwrap_or_default();
+            let what = original.as_ref().filter(|(bak, _)| *bak == p).map(|_| tr("the original save").to_string()).or_else(|| find(&p).map(|v| v.name.as_ref().map(|n| format!("\u{201C}{n}\u{201D}")).unwrap_or_else(|| trf("the backup from {0}", &[&crate::backups::describe(v_when(&versions, &p))])))).unwrap_or_default();
             self.restore_to(&path, &p, &what);
         }
         if let Some(p) = compare {

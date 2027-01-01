@@ -240,7 +240,7 @@ pub fn over_cap<'a>(s: &'a Survey, cap: u64, protect: &[&Path]) -> Vec<&'a Versi
 /// Removes `versions`. Returns how many went and the bytes freed; one that can't be removed is
 /// skipped (it is still listed next time).
 pub fn remove(versions: &[&Version]) -> (usize, u64) {
-    versions.iter().filter(|v| std::fs::remove_file(&v.path).is_ok()).fold((0, 0), |(n, b), v| (n + 1, b + v.size))
+    versions.iter().filter(|v| super::delete(&v.path).is_ok()).fold((0, 0), |(n, b), v| (n + 1, b + v.size))
 }
 
 /// After a backup was made: when a size limit is set and passed, removes the oldest automatic

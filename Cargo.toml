@@ -89,6 +89,10 @@ encoding_rs = "0.8"
 # Diablo II characters and shared stashes: the bit-packed item lists, read and written exactly.
 d2s = { version = "0.1", default-features = false, features = ["embedded-data"] }
 
+# The computer's time zone (already among the dependencies).
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
 # Not in the browser version: SQLite is C built against the platform's C library, and there
 # are no installed games to load Oodle from.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]

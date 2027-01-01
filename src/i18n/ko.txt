@@ -14259,9 +14259,6 @@ Copy all of {0} for another save
 Pasted {0} from {1}. Save to keep it, or Undo.
 = {1}에서 {0}을(를) 붙여넣었습니다. 유지하려면 저장하거나 실행 취소하세요.
 
-Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.
-= {2}의 {1} 중 값 {0}개를 붙여넣었습니다. {3}개는 이 세이브에 없어서 제외했습니다.
-
 # added in the translation audit
 
 About {0}
@@ -38420,9 +38417,6 @@ Opening {0}…
 Opens in the hex view: find a number you know with Value search, then change it
 = 16진수 보기에서 열립니다. 값 검색으로 아는 숫자를 찾은 다음 변경하세요
 
-Original backed up as {0}.
-= 원본을 {0}(으)로 백업했습니다.
-
 Re-read the file: {0} › {1} possible locations.
 = 파일을 다시 읽었습니다: {0} › 가능한 위치 {1}곳.
 
@@ -40363,9 +40357,6 @@ type a name for the backup
 
 Original save (.bak)
 = 원본 세이브 (.bak)
-
-The original save, from before this app first saved over it
-= 이 앱이 처음으로 덮어쓰기 전의 원본 세이브
 
 the backup didn't match the save (the game may have just written to it)
 = 백업이 세이브와 일치하지 않았습니다 (게임이 방금 기록했을 수 있습니다)
@@ -42798,9 +42789,6 @@ Backup space
 Backup space…
 = 백업 공간…
 
-Backups take {0} in all: {1} backups of {2} saves.
-= 백업이 총 {0}을(를) 차지합니다: 세이브 {2}개의 백업 {1}개.
-
 Can't be read: {0}
 = 읽을 수 없음: {0}
 
@@ -42812,9 +42800,6 @@ Check this one
 
 Checked {0} backups: every one reads fine.
 = 백업 {0}개를 확인했습니다. 모두 정상적으로 읽힙니다.
-
-Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.
-= 백업 {0}개를 확인했습니다. 손상됨 {1}개, 열린 세이브와 내용이 다름 {2}개. 세이브 관리자에 표시해 두었습니다.
 
 Checking backups…
 = 백업 확인 중…
@@ -42858,9 +42843,6 @@ Delete them
 Deleted {0} automatic backups and freed {1}.
 = 자동 백업 {0}개를 삭제하여 {1}을(를) 확보했습니다.
 
-Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.
-= 자동 백업 {1}개 중 {0}개를 삭제하여 {2}을(를) 확보했습니다. 나머지는 삭제할 수 없어 그대로 남아 있습니다.
-
 Delete…
 = 삭제…
 
@@ -42887,12 +42869,6 @@ Import backups from which file?
 
 Import backups…
 = 백업 가져오기…
-
-Imported {0} backups ({1} were already here).
-= 백업 {0}개를 가져왔습니다({1}개는 이미 있었습니다).
-
-Imported {0} backups ({1} were already here). They were exported from {2}.
-= 백업 {0}개를 가져왔습니다({1}개는 이미 있었습니다). {2}에서 내보낸 것입니다.
 
 Limit all backups to
 = 모든 백업 제한
@@ -42923,9 +42899,6 @@ Reads every backup of this save to make sure it can still be restored. Nothing i
 
 Reads fine
 = 정상적으로 읽힘
-
-Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.
-= 폴더 전체를 복원했습니다(파일 {0}개 기록, {1}개 제거). 이전 상태의 폴더도 백업되어 있으므로 다시 전환할 수 있습니다.
 
 The file is empty.
 = 파일이 비어 있습니다.
@@ -86702,3 +86675,105 @@ Legion 1
 
 Legion 2
 = 군단 2
+
+This save's backups take {0} ({1} backup).
+= 이 세이브의 백업이 {0}를 차지합니다(백업 {1}개).
+
+This deletes {0} automatic backup ({1}). It can't be brought back.
+= 자동 백업 {0}개({1})를 삭제합니다. 되살릴 수 없습니다.
+
+Exported {0} backup ({1}) to {2}.
+= 백업 {0}개({1})를 {2}(으)로 내보냈습니다.
+
+{0} (the {1} backup added before this stays)
+= {0} (그 전에 추가한 백업 {1}개는 남습니다)
+
+For games that keep a save as several files: backs up every file in {0} as one backup ({1} file, {2}). Restoring puts the folder back exactly as it was.
+= 세이브 하나를 여러 파일로 저장하는 게임용: {0}의 모든 파일을 백업 하나로 저장합니다(파일 {1}개, {2}). 복원하면 폴더가 그때 그대로 돌아옵니다.
+
+Copied {0} ({1} value). Open another save (or tab) and use Paste.
+= {0} 복사함(값 {1}개). 다른 세이브(또는 탭)를 열고 붙여넣기를 사용하세요.
+
+Copied: {0} ({1} value) from {2}
+= 복사됨: {0}(값 {1}개), 원본: {2}
+
+{0} place holds that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0}곳에 그 숫자가 있습니다. 게임에서 숫자를 바꾸고(조금 쓰거나 벌기) 저장한 뒤 새 숫자를 입력하고 좁히기를 누르세요. 몇 곳만 남을 때까지 반복합니다. 숫자가 다른 예전 세이브가 있나요? 그 숫자를 입력하고 다른 세이브로 좁히기를 누르세요.
+
+Also show engine internals and read-only values ({0} section hidden now)
+= 엔진 내부 데이터와 읽기 전용 값도 표시(현재 {0}개 구역 숨김)
+
+{0} save. Pick it to open it.
+= 세이브 {0}개. 선택하면 열립니다.
+
+Loaded {0} name from {1}
+= {1}에서 이름 {0}개를 불러왔습니다
+
+{0} change
+= 변경 {0}개
+
+{0} body
+= 천체 {0}개
+
+{0} deposit
+= 매장지 {0}곳
+
+{0} stack
+= 묶음 {0}개
+
+{0} slot
+= 슬롯 {0}개
+
+{0} tab
+= 탭 {0}개
+
+{0} facility connected
+= 연결된 시설 {0}곳
+
+{0} line and scene seen
+= 본 대사와 장면 {0}개
+
+{0} flag
+= 플래그 {0}개
+
+{0} number
+= 숫자 {0}개
+
+{0} changes
+= 변경 {0}개
+
+{0} {1} to {2}
+= {0}: {1} → {2}
+
+{0} changed
+= {0} 변경
+
+Backups imported: {0}. Already here: {1}. They were exported from {2}.
+= 가져온 백업: {0}개. 이미 있던 것: {1}개. 내보낸 원본: {2}.
+
+Backups imported: {0}. Already here: {1}.
+= 가져온 백업: {0}개. 이미 있던 것: {1}개.
+
+Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.
+= 확인한 백업: {0}개. 손상: {1}개. 열린 세이브와 다르게 읽힘: {2}개. 세이브 관리자에 표시했습니다.
+
+Backups take {0} in all. Backups: {1}. Saves: {2}.
+= 백업이 모두 {0}를 차지합니다. 백업: {1}개. 세이브: {2}개.
+
+Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.
+= 폴더 전체를 복원했습니다. 쓴 파일: {0}개, 삭제: {1}개. 복원 전 폴더도 백업했으므로 되돌릴 수 있습니다.
+
+Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.
+= {2}의 {1} 값을 붙여넣음: {0}개. 이 세이브에 없어서 제외: {3}개.
+
+Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.
+= 삭제한 자동 백업: {1}개 중 {0}개. 확보한 공간: {2}. 나머지는 삭제하지 못해 남아 있습니다.
+
+Original save kept as {0}, next to the save. Restore it in the Save manager.
+= 원본 세이브를 세이브 옆에 {0}(으)로 남겼습니다. 세이브 관리자에서 복원할 수 있습니다.
+
+The original save is kept as a named backup. Restore it in the Save manager.
+= 원본 세이브는 이름 있는 백업으로 보관합니다. 세이브 관리자에서 복원할 수 있습니다.
+
+The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
+= 세이브 옆의 .bak 파일: 이 앱이 처음 덮어쓰기 전의 상태입니다. 게임이 직접 만든 파일이라면 예외입니다.

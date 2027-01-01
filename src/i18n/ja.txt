@@ -14259,9 +14259,6 @@ Copy all of {0} for another save
 Pasted {0} from {1}. Save to keep it, or Undo.
 = {1} の {0} を貼り付けました。保存して確定するか、元に戻してください。
 
-Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.
-= {2} の {1} から {0} 個の値を貼り付けました。{3} 個はこのセーブデータにないため除外しました。
-
 # added in the translation audit
 
 About {0}
@@ -38432,9 +38429,6 @@ Opening {0}…
 Opens in the hex view: find a number you know with Value search, then change it
 = 16進ビューで開きます：「値の検索」で分かっている数値を探して変更します
 
-Original backed up as {0}.
-= 元のファイルを {0} としてバックアップしました。
-
 Re-read the file: {0} › {1} possible locations.
 = ファイルを読み直しました：候補 {0} › {1} か所。
 
@@ -40375,9 +40369,6 @@ type a name for the backup
 
 Original save (.bak)
 = 元のセーブデータ (.bak)
-
-The original save, from before this app first saved over it
-= このアプリが最初に上書き保存する前の元のセーブデータ
 
 the backup didn't match the save (the game may have just written to it)
 = バックアップがセーブデータと一致しませんでした（ゲームが書き込んだ直後かもしれません）
@@ -42804,9 +42795,6 @@ Backup space
 Backup space…
 = バックアップの容量…
 
-Backups take {0} in all: {1} backups of {2} saves.
-= バックアップの合計は {0} です（{2} 件のセーブのバックアップ {1} 件）。
-
 Can't be read: {0}
 = 読み込めません：{0}
 
@@ -42818,9 +42806,6 @@ Check this one
 
 Checked {0} backups: every one reads fine.
 = {0} 件のバックアップを確認しました。すべて正常に読み込めます。
-
-Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.
-= {0} 件のバックアップを確認しました。破損 {1} 件、開いているセーブと読み込み結果が異なるもの {2} 件。セーブマネージャーに印が付いています。
 
 Checking backups…
 = バックアップを確認しています…
@@ -42864,9 +42849,6 @@ Delete them
 Deleted {0} automatic backups and freed {1}.
 = 自動バックアップを {0} 件削除し、{1} を空けました。
 
-Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.
-= 自動バックアップ {1} 件のうち {0} 件を削除し、{2} を空けました。残りは削除できず、そのまま残っています。
-
 Delete…
 = 削除…
 
@@ -42893,12 +42875,6 @@ Import backups from which file?
 
 Import backups…
 = バックアップをインポート…
-
-Imported {0} backups ({1} were already here).
-= バックアップを {0} 件インポートしました（{1} 件はすでにありました）。
-
-Imported {0} backups ({1} were already here). They were exported from {2}.
-= バックアップを {0} 件インポートしました（{1} 件はすでにありました）。{2} からエクスポートされたものです。
 
 Limit all backups to
 = すべてのバックアップの上限：
@@ -42929,9 +42905,6 @@ Reads every backup of this save to make sure it can still be restored. Nothing i
 
 Reads fine
 = 正常
-
-Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.
-= フォルダー全体を復元しました（{0} ファイルを書き込み、{1} ファイルを削除）。復元前のフォルダーもバックアップしたので、元に戻せます。
 
 The file is empty.
 = ファイルが空です。
@@ -86740,3 +86713,105 @@ Legion 1
 
 Legion 2
 = レギオン 2
+
+This save's backups take {0} ({1} backup).
+= このセーブのバックアップは {0} を使用しています（{1} 件）。
+
+This deletes {0} automatic backup ({1}). It can't be brought back.
+= 自動バックアップ {0} 件（{1}）を削除します。元に戻すことはできません。
+
+Exported {0} backup ({1}) to {2}.
+= バックアップ {0} 件（{1}）を {2} にエクスポートしました。
+
+{0} (the {1} backup added before this stays)
+= {0}（この前に追加したバックアップ {1} 件は残ります）
+
+For games that keep a save as several files: backs up every file in {0} as one backup ({1} file, {2}). Restoring puts the folder back exactly as it was.
+= 1つのセーブを複数のファイルに分けて保存するゲーム向け：{0} 内のすべてのファイルを1つのバックアップにまとめます（{1} ファイル、{2}）。復元するとフォルダーはそのままの状態に戻ります。
+
+Copied {0} ({1} value). Open another save (or tab) and use Paste.
+= {0} をコピーしました（{1} 個の値）。別のセーブ（またはタブ）を開いて「貼り付け」を使ってください。
+
+Copied: {0} ({1} value) from {2}
+= コピー済み：{0}（{1} 個の値）、コピー元：{2}
+
+{0} place holds that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} か所がその数値を持っています。ゲームで数値を変え（少し使うか増やす）、セーブして、新しい数値を入力し「絞り込む」を押してください。数か所になるまで繰り返します。別の数値を持つ古いセーブがある場合は、その数値を入力して「別のセーブで絞り込む」を押してください。
+
+Also show engine internals and read-only values ({0} section hidden now)
+= エンジン内部のデータと読み取り専用の値も表示（現在 {0} セクションを非表示）
+
+{0} save. Pick it to open it.
+= {0} 件のセーブ。選ぶと開きます。
+
+Loaded {0} name from {1}
+= {1} から {0} 件の名前を読み込みました
+
+{0} change
+= {0} 件の変更
+
+{0} body
+= 天体 {0} 個
+
+{0} deposit
+= 鉱床 {0} 件
+
+{0} stack
+= {0} スタック
+
+{0} slot
+= {0} スロット
+
+{0} tab
+= {0} タブ
+
+{0} facility connected
+= 接続済みの施設 {0} 件
+
+{0} line and scene seen
+= セリフとシーン {0} 件を閲覧済み
+
+{0} flag
+= フラグ {0} 個
+
+{0} number
+= 数値 {0} 個
+
+{0} changes
+= {0} 件の変更
+
+{0} {1} to {2}
+= {0}：{1} → {2}
+
+{0} changed
+= {0} を変更
+
+Backups imported: {0}. Already here: {1}. They were exported from {2}.
+= インポートしたバックアップ：{0} 件。すでにあったもの：{1} 件。エクスポート元：{2}。
+
+Backups imported: {0}. Already here: {1}.
+= インポートしたバックアップ：{0} 件。すでにあったもの：{1} 件。
+
+Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.
+= 確認したバックアップ：{0} 件。破損：{1} 件。開いているセーブと読み方が違うもの：{2} 件。セーブマネージャーで印が付いています。
+
+Backups take {0} in all. Backups: {1}. Saves: {2}.
+= バックアップは合計 {0} を使用しています。バックアップ：{1} 件。セーブ：{2} 件。
+
+Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.
+= フォルダー全体を復元しました。書き込んだファイル：{0}、削除：{1}。復元前のフォルダーもバックアップしたので、元に戻せます。
+
+Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.
+= {2} の {1} の値を貼り付けました：{0} 個。このセーブにないため除外：{3} 個。
+
+Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.
+= 削除した自動バックアップ：{1} 件中 {0} 件。空いた容量：{2}。残りは削除できず、そのままです。
+
+Original save kept as {0}, next to the save. Restore it in the Save manager.
+= 元のセーブはセーブの隣に {0} として残しました。セーブマネージャーから復元できます。
+
+The original save is kept as a named backup. Restore it in the Save manager.
+= 元のセーブは名前付きバックアップとして残ります。セーブマネージャーから復元できます。
+
+The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
+= セーブの隣にある .bak ファイル：このアプリが最初に上書きする前の状態です。ゲーム自体が作ったファイルの場合を除きます。

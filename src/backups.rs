@@ -7,6 +7,7 @@
 //! folder (`<config>/backups`) are still listed. A copy the player names
 //! (`<unix seconds>~<name>`) is a slot and is kept for good: only unnamed copies are pruned.
 
+use serde_json::Value;
 use std::path::{Path, PathBuf};
 use crate::i18n::{tr, trf};
 use std::time::{SystemTime, UNIX_EPOCH};
@@ -465,7 +466,9 @@ pub fn unlock(v: &Version) -> Result<(), String> {
         dest = v.path.with_file_name(format!("{secs}-{n}{ext}"));
         n += 1;
     }
-    std::fs::rename(&v.path, dest).map_err(|e| e.to_string())
+    std::fs::rename(&v.path, &dest).map_err(|e| e.to_string())?;
+    let _ = std::fs::rename(summary_path(&v.path), summary_path(&dest));
+    Ok(())
 }
 
 fn copy(save: &Path, name: Option<&str>, keep: Option<&Path>) -> Result<Option<PathBuf>, String> {
@@ -528,7 +531,7 @@ fn copy(save: &Path, name: Option<&str>, keep: Option<&Path>) -> Result<Option<P
     let shared = folded_dirs(save);
     let own = versions.iter().filter(|v| !v.path.parent().is_some_and(|d| shared.iter().any(|f| f == d)));
     for old in own.filter(|v| v.name.is_none() && Some(v.path.as_path()) != keep).skip(self::keep() - 1) {
-        let _ = std::fs::remove_file(&old.path);
+        let _ = delete(&old.path);
     }
     if let Some(dir) = dest.parent() {
         space::remember(dir);
@@ -568,7 +571,7 @@ pub fn restore(save: &Path, from: &Path) -> Result<(), String> {
 
 /// Deletes one kept copy (a slot or a backup); drops the folder if it was the last.
 pub fn remove(v: &Version) -> Result<(), String> {
-    std::fs::remove_file(&v.path).map_err(|e| e.to_string())?;
+    delete(&v.path).map_err(|e| e.to_string())?;
     if let Some(dir) = v.path.parent() {
         let _ = std::fs::remove_dir(dir); // only succeeds when empty
         if dir.parent().and_then(|p| p.file_name()).is_some_and(|n| n == BESIDE) {
@@ -596,13 +599,82 @@ pub fn set_aside(save: &Path, name: &str) -> Result<PathBuf, String> {
     Ok(kept)
 }
 
-/// "3 minutes ago, 2024-05-01 14:02 UTC"-style label for a version; just the date for one
-/// stamped in the future.
+/// What a save changed, kept beside the backup of the version it replaced, so backups can be
+/// told apart. The name and values are only filled in for a single change.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct Summary {
+    pub count: usize,
+    pub name: String,
+    /// Old and new value, when both are numbers or on/off.
+    pub values: Option<(Value, Value)>,
+}
+
+impl Summary {
+    /// "Gil 1,234 to 99,999", or "3 changes".
+    pub fn text(&self) -> String {
+        match &self.values {
+            _ if self.count != 1 || self.name.is_empty() => trf("{0} changes", &[&self.count]),
+            Some((from, to)) => {
+                let (from, to) = crate::number_input::alike(crate::widgets::display_shown(from), crate::widgets::display_shown(to));
+                trf("{0} {1} to {2}", &[&self.name, &from, &to])
+            }
+            None => trf("{0} changed", &[&self.name]),
+        }
+    }
+}
+
+/// Where the summary for the copy at `copy` is kept. The name doesn't start with a time, so it
+/// is never taken for a backup.
+fn summary_path(copy: &Path) -> PathBuf {
+    let mut name = std::ffi::OsString::from("changes-");
+    name.push(copy.file_name().unwrap_or_default());
+    name.push(".txt");
+    copy.with_file_name(name)
+}
+
+/// Keeps `s` beside the copy at `copy`. It only describes the copy, so a failure is ignored.
+pub fn set_summary(copy: &Path, s: &Summary) {
+    let (from, to) = s.values.clone().unzip();
+    let text = serde_json::json!({ "count": s.count, "name": s.name, "from": from, "to": to }).to_string();
+    let _ = std::fs::write(summary_path(copy), text);
+}
+
+pub fn summary(copy: &Path) -> Option<Summary> {
+    let v: Value = serde_json::from_slice(&std::fs::read(summary_path(copy)).ok()?).ok()?;
+    let value = |k: &str| v.get(k).filter(|x| !x.is_null()).cloned();
+    Some(Summary { count: usize::try_from(v.get("count")?.as_u64()?).ok()?, name: v.get("name")?.as_str()?.to_string(), values: value("from").zip(value("to")) })
+}
+
+/// Deletes the file of a backup, and its summary with it.
+fn delete(copy: &Path) -> std::io::Result<()> {
+    std::fs::remove_file(copy)?;
+    let _ = std::fs::remove_file(summary_path(copy));
+    Ok(())
+}
+
+/// The line a backup is listed as: when, how big and, if known, what the save changed.
+pub fn row_label(v: &Version, size: &str) -> String {
+    let mut label = match &v.name {
+        Some(n) => format!("\u{201C}{n}\u{201D} \u{00B7} {} ({size})", describe(v.when)),
+        None => format!("{} ({size})", describe(v.when)),
+    };
+    if let Some(s) = summary(&v.path) {
+        label.push_str(" \u{00B7} ");
+        label.push_str(&s.text());
+    }
+    label
+}
+
+/// "3 minutes ago, 2024-05-01 14:02"-style label for a version, in the computer's own time
+/// (marked "UTC" where that isn't known); just the date for one stamped in the future.
 pub fn describe(when: u64) -> String {
     let now = now();
-    let (y, m, d) = civil(when / 86_400);
-    let (hh, mm) = ((when % 86_400) / 3600, (when % 3600) / 60);
-    let date = format!("{y}-{m:02}-{d:02} {hh:02}:{mm:02} UTC");
+    let offset = crate::localtime::offset(when);
+    let local = when.saturating_add_signed(offset.unwrap_or(0));
+    let (y, m, d) = civil(local / 86_400);
+    let (hh, mm) = ((local % 86_400) / 3600, (local % 3600) / 60);
+    let zone = if offset.is_some() { "" } else { " UTC" };
+    let date = format!("{y}-{m:02}-{d:02} {hh:02}:{mm:02}{zone}");
     if is_future(when, now) {
         return date;
     }

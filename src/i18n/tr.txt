@@ -14259,9 +14259,6 @@ Copy all of {0} for another save
 Pasted {0} from {1}. Save to keep it, or Undo.
 = {0}, {1} kaynağından yapıştırıldı. Korumak için Kaydet’i kullanın veya Geri al.
 
-Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.
-= {1} değerden {0} tanesi {2} kaynağından yapıştırıldı; {3} bu kayıtta bulunmadığı için dışarıda bırakıldı.
-
 # added in the translation audit
 
 About {0}
@@ -38423,9 +38420,6 @@ Opening {0}…
 Opens in the hex view: find a number you know with Value search, then change it
 = Hex görünümünde açılır: bildiğiniz bir sayıyı Değer aramasıyla bulun, sonra değiştirin
 
-Original backed up as {0}.
-= Orijinal {0} olarak yedeklendi.
-
 Re-read the file: {0} › {1} possible locations.
 = Dosya yeniden okundu: {0} › {1} olası konum.
 
@@ -40366,9 +40360,6 @@ type a name for the backup
 
 Original save (.bak)
 = Orijinal kayıt (.bak)
-
-The original save, from before this app first saved over it
-= Bu uygulama üzerine ilk kez kaydetmeden önceki orijinal kayıt
 
 the backup didn't match the save (the game may have just written to it)
 = yedek kayıtla eşleşmedi (oyun az önce yazmış olabilir)
@@ -42798,9 +42789,6 @@ Backup space
 Backup space…
 = Yedek alanı…
 
-Backups take {0} in all: {1} backups of {2} saves.
-= Yedekler toplam {0} yer kaplıyor: {2} kaydın {1} yedeği.
-
 Can't be read: {0}
 = Okunamıyor: {0}
 
@@ -42812,9 +42800,6 @@ Check this one
 
 Checked {0} backups: every one reads fine.
 = {0} yedek denetlendi: hepsi sorunsuz okunuyor.
-
-Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.
-= {0} yedek denetlendi: {1} hasarlı, {2} tanesi açık kayıttan farklı okunuyor. Kayıt yöneticisinde işaretlendiler.
 
 Checking backups…
 = Yedekler denetleniyor…
@@ -42858,9 +42843,6 @@ Delete them
 Deleted {0} automatic backups and freed {1}.
 = {0} otomatik yedek silindi ve {1} yer açıldı.
 
-Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.
-= {1} otomatik yedekten {0} tanesi silindi ve {2} yer açıldı. Diğerleri silinemedi ve hâlâ duruyor.
-
 Delete…
 = Sil…
 
@@ -42887,12 +42869,6 @@ Import backups from which file?
 
 Import backups…
 = Yedekleri içe aktar…
-
-Imported {0} backups ({1} were already here).
-= {0} yedek içe aktarıldı ({1} tanesi zaten buradaydı).
-
-Imported {0} backups ({1} were already here). They were exported from {2}.
-= {0} yedek içe aktarıldı ({1} tanesi zaten buradaydı). {2} konumundan dışa aktarılmışlardı.
 
 Limit all backups to
 = Tüm yedekleri şununla sınırla
@@ -42923,9 +42899,6 @@ Reads every backup of this save to make sure it can still be restored. Nothing i
 
 Reads fine
 = Sorunsuz okunuyor
-
-Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.
-= Tüm klasör geri yüklendi ({0} dosya yazıldı, {1} kaldırıldı). Klasörün önceki hâli de yedeklendi, böylece geri dönebilirsiniz.
 
 The file is empty.
 = Dosya boş.
@@ -86736,3 +86709,105 @@ Legion 1
 
 Legion 2
 = Lejyon 2
+
+This save's backups take {0} ({1} backup).
+= Bu kaydın yedekleri {0} yer kaplıyor ({1} yedek).
+
+This deletes {0} automatic backup ({1}). It can't be brought back.
+= Bu işlem {0} otomatik yedeği siler ({1}). Geri getirilemez.
+
+Exported {0} backup ({1}) to {2}.
+= {0} yedek ({1}) {2} dosyasına dışa aktarıldı.
+
+{0} (the {1} backup added before this stays)
+= {0} (bundan önce eklenen {1} yedek kalır)
+
+For games that keep a save as several files: backs up every file in {0} as one backup ({1} file, {2}). Restoring puts the folder back exactly as it was.
+= Bir kaydı birkaç dosyada tutan oyunlar için: {0} içindeki tüm dosyaları tek yedek olarak yedekler ({1} dosya, {2}). Geri yükleme klasörü tam eski haline getirir.
+
+Copied {0} ({1} value). Open another save (or tab) and use Paste.
+= {0} kopyalandı ({1} değer). Başka bir kayıt (veya sekme) açıp Yapıştır'ı kullanın.
+
+Copied: {0} ({1} value) from {2}
+= Kopyalanan: {0} ({1} değer), kaynak: {2}
+
+{0} place holds that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} konum bu sayıyı tutuyor. Oyunda değiştirin (biraz harcayın veya kazanın), kaydedin, yeni sayıyı yazıp Daralt'a basın. Birkaç tane kalana kadar yineleyin. Başka sayı içeren eski bir kaydınız var mı? O sayıyı yazıp Başka kayıtla daralt'a basın.
+
+Also show engine internals and read-only values ({0} section hidden now)
+= Motorun iç verilerini ve salt okunur değerleri de göster (şu an {0} bölüm gizli)
+
+{0} save. Pick it to open it.
+= {0} kayıt. Açmak için seçin.
+
+Loaded {0} name from {1}
+= {1} kaynağından {0} ad yüklendi
+
+{0} change
+= {0} değişiklik
+
+{0} body
+= {0} gök cismi
+
+{0} deposit
+= {0} yatak
+
+{0} stack
+= {0} yığın
+
+{0} slot
+= {0} yuva
+
+{0} tab
+= {0} sekme
+
+{0} facility connected
+= {0} tesis bağlı
+
+{0} line and scene seen
+= {0} replik ve sahne görüldü
+
+{0} flag
+= {0} bayrak
+
+{0} number
+= {0} sayı
+
+{0} changes
+= {0} değişiklik
+
+{0} {1} to {2}
+= {0}: {1} → {2}
+
+{0} changed
+= {0} değişti
+
+Backups imported: {0}. Already here: {1}. They were exported from {2}.
+= İçe aktarılan yedekler: {0}. Zaten burada olanlar: {1}. Dışa aktarıldıkları yer: {2}.
+
+Backups imported: {0}. Already here: {1}.
+= İçe aktarılan yedekler: {0}. Zaten burada olanlar: {1}.
+
+Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.
+= Denetlenen yedekler: {0}. Bozuk: {1}. Açık kayıttan farklı okunan: {2}. Kayıt yöneticisinde işaretlendiler.
+
+Backups take {0} in all. Backups: {1}. Saves: {2}.
+= Yedekler toplam {0} yer kaplıyor. Yedek: {1}. Kayıt: {2}.
+
+Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.
+= Klasörün tamamı geri yüklendi. Yazılan dosya: {0}, silinen: {1}. Klasörün önceki hali de yedeklendi, geri dönebilirsiniz.
+
+Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.
+= {2} kaynağından yapıştırılan {1} değerleri: {0}. Bu kayıtta olmadığı için atlanan: {3}.
+
+Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.
+= Silinen otomatik yedekler: {0} / {1}. Boşalan yer: {2}. Diğerleri silinemedi ve hâlâ duruyor.
+
+Original save kept as {0}, next to the save. Restore it in the Save manager.
+= Özgün kayıt, kaydın yanında {0} adıyla saklandı. Kayıt yöneticisinden geri yükleyebilirsiniz.
+
+The original save is kept as a named backup. Restore it in the Save manager.
+= Özgün kayıt adlandırılmış bir yedek olarak saklanır. Kayıt yöneticisinden geri yükleyebilirsiniz.
+
+The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
+= Kaydın yanındaki .bak dosyası: bu uygulama kaydın üzerine ilk kez yazmadan önceki hali; dosyayı oyunun kendisi oluşturmadıysa.

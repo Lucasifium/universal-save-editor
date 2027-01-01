@@ -3,6 +3,9 @@
 
 use super::*;
 
+/// The name of the backup that stands in for the ".bak" copy of a save from the Xbox app.
+const ORIGINAL: &str = "original";
+
 /// Saves at least this big are written on a worker thread, so the window keeps responding:
 /// a file on disk this size (like `BACKGROUND_LOAD`), or this many values in the Values list
 /// (a small packed file can hold a great many).
@@ -93,7 +96,7 @@ pub(super) fn build_save(layers: &[Layer], content: &Content, opts: &formats::Op
 /// thread or a worker thread alike. Every failure says what happened, in the player's language.
 /// `was`: the file as it should still be on disk. When something else wrote it while the new
 /// one was built (a big save takes seconds), nothing is written, and the next save asks.
-pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts: &formats::Options, was: Option<&Stamp>) -> Result<Written, String> {
+pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts: &formats::Options, was: Option<&Stamp>, summary: Option<&crate::backups::Summary>) -> Result<Written, String> {
     let (bytes, check) = build_save(layers, content, opts)?;
 
     let mut note: Option<String> = None;
@@ -105,19 +108,32 @@ pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts:
         }
         note = Some(tr("Your browser downloaded the edited file. Keep a copy of the old save, then put this one in its place.").into());
     } else {
+        // The backup of the version being replaced, which gets the note of what changed.
+        let mut copy = None;
         if path.exists() {
             let bak = crate::backups::with_suffix(path, ".bak");
-            if !bak.exists() {
+            // A ".bak" an earlier version of the editor made there already holds the original.
+            if crate::xgp::is_container_file(path) && !bak.exists() {
+                // Nothing is added to the folder the Xbox app syncs: the original is kept for
+                // good in the editor's own folder instead.
+                if !crate::backups::list(path).iter().any(|v| v.name.as_deref() == Some(ORIGINAL)) {
+                    crate::backups::take_named(path, ORIGINAL).map_err(|e| trf("Couldn't save: the current save couldn't be backed up first ({0}). The save on disk wasn't changed.", &[&e]))?;
+                    note = Some(tr("The original save is kept as a named backup. Restore it in the Save manager.").into());
+                }
+            } else if !bak.exists() {
                 // Written whole or not at all: a copy cut off half way (a full disk) would
                 // otherwise stay as the "original" for good, as it is never made again.
                 crate::vfs::read(path)
                     .map_err(|e| e.to_string())
                     .and_then(|b| crate::backups::write_verified(&bak, &b, false))
                     .map_err(|e| trf("Couldn't save: the backup {0} couldn't be made ({1}). The save on disk wasn't changed.", &[&bak.display(), &e]))?;
-                note = Some(trf("Original backed up as {0}.", &[&file_name(&bak)]));
+                note = Some(trf("Original save kept as {0}, next to the save. Restore it in the Save manager.", &[&file_name(&bak)]));
             }
             // Every earlier version stays restorable from Backups \u{203A} Quick restore.
-            crate::backups::take(path).map_err(|e| trf("Couldn't save: the current save couldn't be backed up first ({0}). The save on disk wasn't changed.", &[&e]))?;
+            copy = crate::backups::take(path)
+                .map_err(|e| trf("Couldn't save: the current save couldn't be backed up first ({0}). The save on disk wasn't changed.", &[&e]))?
+                // Nothing new was copied: the newest backup already holds this version.
+                .or_else(|| crate::backups::list(path).into_iter().next().map(|v| v.path));
         }
         if safety::changed(path, was) {
             return Err(trf("{0} changed on disk after you opened it. Most likely the game saved, or a cloud sync brought in another copy.", &[&file_name(path)]));
@@ -129,6 +145,9 @@ pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts:
         write_in_place(path, &bytes).map_err(|e| trf("Couldn't write {0}: {1}. The file on disk wasn't changed.", &[&path.display(), &e]))?;
         if let Some(before) = before {
             crate::backups::write_companions(&before, companions, true).map_err(|e| companion_failed(&e))?;
+        }
+        if let (Some(copy), Some(summary)) = (&copy, summary) {
+            crate::backups::set_summary(copy, summary);
         }
         #[cfg(not(target_arch = "wasm32"))]
         match crate::playerprefs::after_save(path) {
@@ -234,6 +253,9 @@ impl App {
         }
         // Checked again just before the file is written.
         let was = if !anyway && doc.path == path { doc.stamp.clone() } else { safety::stamp(path) };
+        // Only a save over the open file itself has changes to tell its backup about.
+        let summary = self.doc.as_ref().filter(|d| !anyway && d.path == path).and_then(|_| self.change_summary());
+        let Some(doc) = &self.doc else { return };
         // Only this document's own handle, and only for its own file.
         #[cfg(target_arch = "wasm32")]
         if let Some(id) = doc.handle.as_ref().map(|h| h.0).filter(|_| !download && doc.path == path) {
@@ -242,9 +264,9 @@ impl App {
         if background && !WEB {
             // The worker gets its own copy: what is on screen can't change under it.
             let (p, layers, content, opts) = (path.to_path_buf(), doc.layers.clone(), doc.content.clone(), doc.opts.clone());
-            return self.spawn_save(path, then, move || write_save(&p, &layers, &content, &opts, was.as_ref()));
+            return self.spawn_save(path, then, move || write_save(&p, &layers, &content, &opts, was.as_ref(), summary.as_ref()));
         }
-        let r = guarded(|| write_save(path, &doc.layers, &doc.content, &doc.opts, was.as_ref())).unwrap_or_else(|| Err(stopped().into()));
+        let r = guarded(|| write_save(path, &doc.layers, &doc.content, &doc.opts, was.as_ref(), summary.as_ref())).unwrap_or_else(|| Err(stopped().into()));
         if self.finish_save(path, r, false) {
             self.after_save(then);
         }

@@ -114,11 +114,47 @@ fn label_id(p: &str) -> egui::Id {
     egui::Id::new(("game_row_label", p))
 }
 
+thread_local! {
+    /// The labels the game screen has drawn beside its values, for the file they were drawn for,
+    /// so the lists of changes name a value the way the screen does.
+    static SHOWN: std::cell::RefCell<(std::path::PathBuf, HashMap<String, String>)> = Default::default();
+}
+
+/// Called before the screen is drawn for `file`: another file's labels are dropped.
+pub fn labels_for(file: &std::path::Path) {
+    SHOWN.with_borrow_mut(|(of, labels)| {
+        if of != file {
+            *of = file.to_path_buf();
+            labels.clear();
+        }
+    });
+}
+
+/// Dropped when the file is read again or its values move, as a label may name an item that
+/// is no longer there.
+pub fn forget_labels() {
+    SHOWN.with_borrow_mut(|(_, labels)| labels.clear());
+}
+
+/// The label the game screen gave the value at `p` of `file`.
+pub fn shown_label(file: &std::path::Path, p: &str) -> Option<String> {
+    SHOWN.with_borrow(|(of, labels)| labels.get(p).filter(|_| of == file).cloned())
+}
+
+pub(crate) fn note_shown(p: &str, label: &str) {
+    SHOWN.with_borrow_mut(|(_, labels)| {
+        if !label.is_empty() && labels.get(p).map(String::as_str) != Some(label) {
+            labels.insert(p.to_string(), label.to_string());
+        }
+    });
+}
+
 /// What a screen reader says for a value: the label drawn for it this frame, or else its field
 /// name, from the last part of its path that isn't a number ("/hero/max_hp" is "max hp").
 fn spoken_name(ui: &Ui, p: &str) -> String {
     if let Some((frame, label)) = ui.ctx().data(|d| d.get_temp::<(u64, String)>(label_id(p))) {
         if frame == ui.ctx().cumulative_pass_nr() {
+            note_shown(p, &label);
             return label;
         }
     }
@@ -250,7 +286,7 @@ use crate::tree::TreeDoc;
 use crate::widgets;
 use eframe::egui::{self, Color32, FontId, RichText, Sense, Ui};
 use serde_json::Value;
-use std::collections::HashSet;
+use std::collections::{HashMap, HashSet};
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub enum Game {
@@ -1411,6 +1447,7 @@ impl GameCtx<'_> {
 
     /// `editor`, whose controls are named `name` for a screen reader.
     pub fn editor_named(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str) {
+        note_shown(p, name);
         self.editor_as(ui, p, width, name, true, false);
     }
 
@@ -1610,6 +1647,7 @@ impl GameCtx<'_> {
                 } else {
                     (ui.available_width() - 8.0).clamp(60.0, 160.0f32.max(need))
                 };
+                note_shown(p, caption);
                 widgets::with_steppers(|| self.editor_as(ui, p, w, caption, false, false));
             });
         });
@@ -1687,6 +1725,7 @@ impl GameCtx<'_> {
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
             // A value that is only shown keeps that width too, so the bars start in line.
             let left = ui.cursor().left();
+            note_shown(p, name);
             widgets::with_steppers(|| self.editor_as(ui, p, box_w, name, false, false));
             if let Some((max, color)) = cap {
                 ui.add_space((left + box_w - ui.cursor().left()).max(0.0));
@@ -1701,6 +1740,7 @@ impl GameCtx<'_> {
     pub fn difficulty(&mut self, ui: &mut Ui, caption: &str, p: &str, levels: &[(&str, Value)]) {
         let caption = tr_any(caption);
         let Some(cur) = self.get(p).cloned() else { return };
+        note_shown(p, caption);
         let editable = self.can_edit(p);
         let levels = levels_as_saved(&cur, levels);
         let same = |a: &Value, b: &Value| match (a.as_f64(), b.as_f64()) {
@@ -1739,6 +1779,7 @@ impl GameCtx<'_> {
     /// `chip` for a name that is never translated (a character's or an item's name from the game).
     pub fn chip_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, color: Color32) {
         let Some(v) = self.get(p).cloned() else { return };
+        note_shown(p, label);
         let on = self.flag(p);
         let editable = self.can_edit(p);
         let modified = self.modified(p);
