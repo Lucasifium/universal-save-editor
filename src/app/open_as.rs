@@ -8,7 +8,7 @@ use crate::formats::ReadAs;
 fn choices() -> [(ReadAs, &'static str, &'static str); 5] {
     [
         (ReadAs::Detected, tr("As detected"), tr("The way the editor reads this file on its own.")),
-        (ReadAs::NoScreen, tr("Values only, without the game screen"), tr("For when the game screen belongs to another game: the same data, as the list of values.")),
+        (ReadAs::NoScreen, tr("Values only, without the dedicated editor"), tr("For when the dedicated editor belongs to another game: the same data, as the list of values.")),
         (ReadAs::Unpacked, tr("Unpacked data in the hex view"), tr("The data inside the file's packing (compression, encryption, archive) as bytes. Saving packs it again the same way.")),
         (ReadAs::Text, tr("The whole file as text"), tr("The file as plain text, nothing unpacked. Saving writes the text as it is.")),
         (ReadAs::Bytes, tr("The file's own bytes in the hex view"), tr("Exactly what is on disk, nothing unpacked. Saving writes the bytes as they are.")),
@@ -78,7 +78,7 @@ impl App {
 pub(super) fn chosen_label(way: ReadAs) -> Option<&'static str> {
     match way {
         ReadAs::Detected => None,
-        ReadAs::NoScreen => Some(tr("Opened without the game screen")),
+        ReadAs::NoScreen => Some(tr("Opened without the dedicated editor")),
         ReadAs::Unpacked => Some(tr("Opened as unpacked bytes")),
         ReadAs::Text => Some(tr("Opened as text")),
         ReadAs::Bytes => Some(tr("Opened as the file's bytes")),

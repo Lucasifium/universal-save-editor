@@ -523,18 +523,18 @@ mod tests {
             ("pt-BR", &["«", "»", "soma de verificação", "somas de verificação", "Tela de jogo:"]),
         ];
         const SCREEN: &[(&str, &[&str])] = &[
-            ("de", &["Spielansicht: "]),
-            ("fr", &["Écran de jeu\u{a0}: "]),
-            ("es", &["Pantalla del juego: "]),
-            ("it", &["Schermata di gioco: "]),
-            ("pt-BR", &["Tela do jogo: "]),
-            ("ja", &["ゲーム画面"]),
-            ("ko", &["게임 화면"]),
-            ("pl", &["Ekran gry"]),
-            ("ru", &["Экран игры", "Игровой экран"]),
-            ("tr", &["Oyun ekranı"]),
-            ("zh-CN", &["游戏"]),
-            ("zh-TW", &["遊戲"]),
+            ("de", &["Eigener Editor: "]),
+            ("fr", &["Éditeur dédié\u{a0}: "]),
+            ("es", &["Editor dedicado: "]),
+            ("it", &["Editor dedicato: "]),
+            ("pt-BR", &["Editor dedicado: "]),
+            ("ja", &["専用エディター"]),
+            ("ko", &["전용 편집기"]),
+            ("pl", &["Dedykowany edytor"]),
+            ("ru", &["Отдельный редактор"]),
+            ("tr", &["Özel düzenleyici"]),
+            ("zh-CN", &["专用编辑器"]),
+            ("zh-TW", &["專用編輯器"]),
         ];
         let of = |code: &str, table: &[(&str, &'static [&'static str])]| table.iter().find(|t| t.0 == code).map_or(&[][..], |t| t.1);
         let mut bad = vec![];
@@ -551,8 +551,8 @@ mod tests {
                 if l.code == "de" && says_sie(v) {
                     bad.push(format!("de: formal address in {v:?}"));
                 }
-                if k.starts_with("Game screen: ") && !screen.iter().any(|s| v.starts_with(s)) {
-                    bad.push(format!("{}: a game screen text starts otherwise: {v:?}", l.code));
+                if k.starts_with("Dedicated editor: ") && !screen.iter().any(|s| v.starts_with(s)) {
+                    bad.push(format!("{}: a dedicated editor text starts otherwise: {v:?}", l.code));
                 }
             }
         }
