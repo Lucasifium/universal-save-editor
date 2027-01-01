@@ -14372,6 +14372,9 @@ Show in grid — 0x{0} as {1}
 Slot
 = Ranura
 
+This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below.
+= Este programa es gratuito. Si alguien te cobró por él, pagaste por algo que no cuesta nada. Las descargas oficiales están en el sitio web y en la página de GitHub que aparece abajo.
+
 Source code and releases
 = Código fuente y versiones
 

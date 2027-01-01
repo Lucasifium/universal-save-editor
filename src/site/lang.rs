@@ -207,6 +207,7 @@ fn chrome(l: &SiteLang, depth: usize) -> Chrome {
         dl_version: t("Version {0}:"),
         dl_for: for_label,
         dl_all: t("All versions and release notes"),
+        dl_free: t("This editor is free. If someone charged you for it, you paid for something that costs nothing. Official downloads are only on this site and on GitHub."),
         skip: t("Skip to content"),
         root,
     }

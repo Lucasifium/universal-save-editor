@@ -14372,6 +14372,9 @@ Show in grid — 0x{0} as {1}
 Slot
 = Emplacement
 
+This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below.
+= Ce programme est gratuit. Si quelqu'un vous l'a fait payer, vous avez payé pour quelque chose qui ne coûte rien. Les téléchargements officiels se trouvent sur le site web et sur la page GitHub ci-dessous.
+
 Source code and releases
 = Code source et versions
 

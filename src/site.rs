@@ -529,9 +529,10 @@ fn with_downloads(body: &str, c: &Chrome) -> String {
         .collect::<Vec<_>>()
         .join(" · ");
     let more = format!(
-        r#"<p class="dl-more" id="download"><span>{version}</span> {links}<br><a href="{RELEASES}">{all}</a></p>"#,
+        r#"<p class="dl-more" id="download"><span>{version}</span> {links}<br><a href="{RELEASES}">{all}</a><br><small>{free}</small></p>"#,
         version = c.dl_version.replace("{0}", env!("CARGO_PKG_VERSION")),
         all = c.dl_all,
+        free = c.dl_free,
     );
     let after = at + button_len;
     let close = body[after..].find("</div>").map_or(body.len(), |i| after + i);
@@ -570,6 +571,8 @@ pub(super) struct Chrome {
     pub dl_version: String,
     pub dl_for: String,
     pub dl_all: String,
+    /// The line under the download links saying the editor costs nothing.
+    pub dl_free: String,
     /// The link that jumps past the menu to the page's content.
     pub skip: String,
 }
@@ -598,6 +601,7 @@ impl Chrome {
             dl_version: "Version {0}:".into(),
             dl_for: "Download for ".into(),
             dl_all: "All versions and release notes".into(),
+            dl_free: "This editor is free. If someone charged you for it, you paid for something that costs nothing. Official downloads are only on this site and on GitHub.".into(),
             skip: "Skip to content".into(),
             root,
         }

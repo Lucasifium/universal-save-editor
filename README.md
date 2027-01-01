@@ -19,6 +19,8 @@ On Windows you can also install it with Scoop: `scoop install https://raw.github
 
 On Android, open the APK on the device and allow the install. The app asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed.
 
+Universal Save Editor is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on this page's [Releases](../../releases/latest), on [universalsaveeditor.com](https://universalsaveeditor.com/) and through the Scoop command above. A copy from anywhere else is not from this project, so check it against the checksums below.
+
 ### Verify your download
 
 Each release has a `SHA256SUMS.txt`. Put it next to the file and run `sha256sum -c --ignore-missing SHA256SUMS.txt` on Linux. On Windows, run `certutil -hashfile <file> SHA256` and compare the result with the matching line.
@@ -67,5 +69,7 @@ You need Rust. `cargo run --release -- path/to/save` starts the editor, and `car
 ## Licence
 
 Copyright (C) 2026 Lucasifium. Universal Save Editor is free software under the [GNU General Public License v3.0 or later](LICENSE). You can use, share and change it, and any version you share must stay free and open source under the same licence. It comes with no warranty.
+
+The name "Universal Save Editor" and the project's logo are not licensed for use on modified copies. If you publish a changed version, you must mark it as changed, keep the copyright notices and not present it as the original or as made by the original author, as section 7 of the GPL allows ([ADDITIONAL_TERMS.md](ADDITIONAL_TERMS.md)).
 
 The editor ships no game code or assets. Game names are used only to say which saves it opens, and the project is not affiliated with any game company. Libraries and save layouts from other open-source projects are credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

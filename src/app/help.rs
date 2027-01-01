@@ -200,6 +200,8 @@ impl App {
                     ui.add_space(4.0);
                     ui.label(tr("Edit game saves safely. Everything stays on your device: nothing is uploaded, and every save is backed up before it is written."));
                     ui.add_space(6.0);
+                    ui.label(tr("This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below."));
+                    ui.add_space(6.0);
                     ui.hyperlink_to(tr("Website"), SITE);
                     ui.hyperlink_to(tr("Source code and releases"), REPO);
                     if let Some(d) = platform::portable_dir() {

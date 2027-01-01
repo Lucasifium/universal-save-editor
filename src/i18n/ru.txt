@@ -14372,6 +14372,9 @@ Show in grid — 0x{0} as {1}
 Slot
 = Слот
 
+This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below.
+= Эта программа бесплатна. Если с вас взяли за неё деньги, вы заплатили за то, что ничего не стоит. Официальные загрузки находятся на сайте и на странице GitHub ниже.
+
 Source code and releases
 = Исходный код и релизы
 
