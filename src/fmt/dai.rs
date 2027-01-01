@@ -141,7 +141,7 @@ impl Bits<'_> {
     fn skip(&mut self, n: usize) -> Result<(), String> {
         match self.p.checked_add(n) {
             Some(e) if e <= self.end => self.p = e,
-            _ => return Err("the save ends too soon".into()),
+            _ => return Err(problem!(CutOff, "the save ends too soon").into()),
         }
         Ok(())
     }
@@ -154,7 +154,7 @@ impl Bits<'_> {
         let l = self.u(n)? as usize;
         match self.p.checked_add(l) {
             Some(e) if e <= self.end => Ok(e),
-            _ => Err("a section runs past the end of the save".into()),
+            _ => Err(problem!(CutOff, "a section runs past the end of the save").into()),
         }
     }
     /// An asset reference: (type, id), or None for an empty one.
@@ -209,17 +209,17 @@ struct Walk {
 
 /// Bit positions here count from the start of the file.
 fn walk(d: &[u8]) -> Result<Walk, String> {
-    let (_, (ds, dl)) = blocks(d).ok_or("not a Dragon Age: Inquisition save")?;
+    let (_, (ds, dl)) = blocks(d).ok_or(problem!(OtherFile, "not a Dragon Age: Inquisition save"))?;
     let base = (ds + 4) * 8;
     let mut r = Bits { d, p: base, end: (ds + dl) * 8 };
     if r.u(64)? != SAVE_MAGIC {
-        return Err("not a Dragon Age: Inquisition save (data magic)".into());
+        return Err(problem!(OtherFile, "not a Dragon Age: Inquisition save (data magic)").into());
     }
     r.skip(1 + 64)?; // time saved
     r.text()?; // file name
     let (game, version) = (r.u(16)?, r.u(16)?);
     if game != 3 || version != 17 {
-        return Err("this version of the save isn't supported".into());
+        return Err(problem!(Version, "this version of the save isn't supported").into());
     }
     r.skip(16 + 16 + 32)?;
     r.text()?; // level
@@ -238,7 +238,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     r.skip(128 + 20)?;
     let entity = r.u(16)?;
     if entity != 9 {
-        return Err("this version of the save isn't supported".into());
+        return Err(problem!(Version, "this version of the save isn't supported").into());
     }
     r.skip(16 + 1)?;
     let mut pointers = vec![r.p, r.p + 26];
@@ -247,7 +247,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     let here = r.p - base;
     r.p = r.frame(6)?;
     if r.u(26)? as usize != here {
-        return Err("the save's agent data isn't where it should be".into());
+        return Err(problem!(Layout, "the save's agent data isn't where it should be").into());
     }
     let bulk_len = r.p;
     let bulk_end = r.frame(32)?;
@@ -261,13 +261,13 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
         let inner = r.p;
         let end = r.frame(24)?;
         if doubled && get(d, outer, 24) as usize != end - inner {
-            return Err("an agent isn't the length it says".into());
+            return Err(problem!(Damaged, "an agent isn't the length it says").into());
         }
         parts.push((outer, inner, end));
         r.p = end;
     }
     if r.p != bulk_end {
-        return Err("the agent data isn't the length it says".into());
+        return Err(problem!(Damaged, "the agent data isn't the length it says").into());
     }
     for _ in 0..r.u(4)? {
         r.skip(8)?;
@@ -288,11 +288,11 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     }
     r.p = e;
     if r.p - base != agents_at {
-        return Err("the save's agent list isn't where it should be".into());
+        return Err(problem!(Layout, "the save's agent list isn't where it should be").into());
     }
     r.p = r.frame(24)?;
     if r.p - base != client_at {
-        return Err("the save's client data isn't where it should be".into());
+        return Err(problem!(Layout, "the save's client data isn't where it should be").into());
     }
     let used = r.frame(32)?;
     let padded = r.end - used < 8 && get(d, used, r.end - used) == 0;
@@ -311,7 +311,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
         for _ in 0..q.u(16)? {
             let e = q.frame(24)?;
             if e > list_end {
-                return Err("an item runs past the inventory".into());
+                return Err(problem!(CutOff, "an item runs past the inventory").into());
             }
             let (version, stack) = item(&mut q, e)?;
             current &= version == ITEM_VERSION;
@@ -319,7 +319,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
             q.p = e;
         }
         if q.p != list_end {
-            return Err("the inventory isn't the length it says".into());
+            return Err(problem!(Damaged, "the inventory isn't the length it says").into());
         }
         if current && padded {
             room = Some(Room { at: list_end, count, lengths: vec![(bulk_len, 32), (outer, 24), (inner, 24), (manager, 24), (list, 24)], pointers, used });
@@ -342,7 +342,7 @@ fn party(d: &[u8], q: &mut Bits, end: usize) -> Result<Vec<Member>, String> {
         members.push(member(d, id, start, q.p));
     }
     if q.p != end {
-        return Err("the party isn't the length it says".into());
+        return Err(problem!(Damaged, "the party isn't the length it says").into());
     }
     Ok(members)
 }
@@ -446,10 +446,10 @@ fn float(d: &[u8], at: usize) -> Option<i64> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (header_block, data_block) = blocks(d).ok_or("not a Dragon Age: Inquisition save")?;
+    let (header_block, data_block) = blocks(d).ok_or(problem!(OtherFile, "not a Dragon Age: Inquisition save"))?;
     for (s, l) in [header_block, data_block] {
         if u32::from_le_bytes(d[s..s + 4].try_into().unwrap()) != crc32(&d[s + 4..s + l], CRC_SEED) {
-            return Err("the save's checksum is wrong (damaged file?)".into());
+            return Err(problem!(Checksum, "the save's checksum is wrong (damaged file?)").into());
         }
     }
     let w = walk(d)?;
@@ -516,7 +516,7 @@ fn fix_crcs(d: &mut Vec<u8>) {
 fn raise(d: &mut [u8], at: usize, width: usize, by: usize) -> Result<(), String> {
     let v = get(d, at, width) as usize + by;
     if v >> width != 0 {
-        return Err("the save has no room for more items".into());
+        return Err(problem!(NoRoom, "the save has no room for more items").into());
     }
     put(d, at, width, v as u64);
     Ok(())
@@ -526,32 +526,32 @@ fn raise(d: &mut [u8], at: usize, width: usize, by: usize) -> Result<(), String>
 fn apply(d: &mut Vec<u8>, changes: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
     let mut added = vec![];
     for (tag, value) in changes {
-        let v: i64 = value.parse().map_err(|_| "not a whole number")?;
+        let v: i64 = value.parse().map_err(|_| problem!(Whole))?;
         let (what, arg) = tag.split_at(1);
         if what == "a" {
-            let kind = u32::from_str_radix(arg, 16).ok().and_then(kind_of).ok_or("unknown item")?;
+            let kind = u32::from_str_radix(arg, 16).ok().and_then(kind_of).ok_or(problem!(NotInGame))?;
             if v > 0 {
                 added.push((kind, v.min(STACK) as u64));
             }
             continue;
         }
-        let at: usize = arg.parse().map_err(|_| "unknown value")?;
+        let at: usize = arg.parse().map_err(|_| problem!(NotInGame))?;
         let (width, bits) = match what {
             "i" => (32, v as u32 as u64),
             "f" => (32, u64::from((v as f32).to_bits())),
             "s" => (8, v.clamp(0, 255) as u64),
-            _ => return Err("unknown value".into()),
+            _ => return Err(problem!(NotInGame).into()),
         };
         if at + width > d.len() * 8 {
-            return Err("unknown value".into());
+            return Err(problem!(NotInGame).into());
         }
         put(d, at, width, bits);
     }
     if added.is_empty() {
         return Ok(());
     }
-    let room = walk(d)?.room.ok_or("this save's inventory can't take new items")?;
-    let (_, (ds, dl)) = blocks(d).ok_or("not a Dragon Age: Inquisition save")?;
+    let room = walk(d)?.room.ok_or(problem!(CantAdd, "this save's inventory can't take new items"))?;
+    let (_, (ds, dl)) = blocks(d).ok_or(problem!(OtherFile, "not a Dragon Age: Inquisition save"))?;
     let base = (ds + 4) * 8;
     let mut new: Vec<bool> = vec![];
     for (kind, n) in &added {
@@ -570,7 +570,7 @@ fn apply(d: &mut Vec<u8>, changes: &[(std::sync::Arc<str>, String)]) -> Result<(
     let grown = new.len();
     let count = get(d, room.count, 16) as usize + added.len();
     if count > i16::MAX as usize {
-        return Err("the inventory is full".into());
+        return Err(problem!(NoRoom).into());
     }
     put(d, room.count, 16, count as u64);
     for (at, width) in &room.lengths {

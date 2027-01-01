@@ -235,12 +235,12 @@ fn put_back(original: &[u8], wide: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Gun, Tony Hawk's American Wasteland or Guitar Hero III save".into());
+        return Err(problem!(OtherFile, "not a Gun, Tony Hawk's American Wasteland or Guitar Hero III save").into());
     }
     if used(d).and_then(|n| Some(u32_at(d, 0)? == crc(&[&[0; 4], &d[4..n]]))) != Some(true) {
-        return Err("the save is damaged: its checksum doesn't match".into());
+        return Err(problem!(Checksum, "the save is damaged: its checksum doesn't match").into());
     }
-    let (wide, found, texts) = widen(d).ok_or("the save's values could not be read")?;
+    let (wide, found, texts) = widen(d).ok_or(problem!(Damaged, "the save's values could not be read"))?;
     let at = |path: &[&str]| {
         let path: Vec<u32> = path.iter().map(|x| id(x)).collect();
         found.iter().find(|f| f.0 == path).map(|f| f.1)
@@ -262,7 +262,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("the save has no career in it yet".into());
+        return Err(problem!(Missing, "the save has no career in it yet").into());
     }
     b.inside(d, put_back);
     let doc = b.finish(kind, Checksum::None);

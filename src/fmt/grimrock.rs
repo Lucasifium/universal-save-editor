@@ -221,11 +221,11 @@ impl Backend for GrimBackend {
         let mut out = (*self.data).clone();
         for (leaf, v) in changes {
             let l = &self.leaves[*leaf];
-            let new = v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?;
+            let new = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             let delta = new - l.shown;
             for &t in &l.targets {
                 // What this number carries on top of the base (an item's bonus) stays.
-                let cur = f64_at(&out, t).ok_or("the save is cut off")?;
+                let cur = f64_at(&out, t).ok_or(problem!(CutOff))?;
                 out[t..t + 8].copy_from_slice(&(cur + delta).to_le_bytes());
             }
         }
@@ -235,7 +235,7 @@ impl Backend for GrimBackend {
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_f64() {
             Some(f) if f.is_finite() && (0.0..=1e9).contains(&f) => Ok(()),
-            _ => Err("must be between 0 and 1000000000".into()),
+            _ => Err("this must be a number from 0 to 1000000000".into()),
         }
     }
 
@@ -253,7 +253,7 @@ fn shown(f: f64) -> Value {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let cs = chunks(d).ok_or("not a Legend of Grimrock save")?;
+    let cs = chunks(d).ok_or(problem!(OtherFile, "not a Legend of Grimrock save"))?;
     let mut party = Vec::new();
     let mut leaves: Vec<Leaf> = Vec::new();
     let mut editable = HashMap::new();
@@ -325,7 +325,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         party.push(Value::Object(m));
     }
     if party.is_empty() {
-        return Err("no party members".into());
+        return Err(problem!(Missing, "no party members").into());
     }
     let mut root = Map::new();
     root.insert("Party".into(), Value::Array(party));

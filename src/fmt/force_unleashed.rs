@@ -29,7 +29,7 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 
 pub fn pack(file: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
     if text.len() >= file.len() {
-        return Err("The save has no room for this".into());
+        return Err(problem!(NoRoom, "The save has no room for this").into());
     }
     let mut out = mask(file);
     out[..text.len()].copy_from_slice(text);
@@ -112,7 +112,7 @@ impl Slot<'_> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Force Unleashed II save".into());
+        return Err(problem!(OtherFile, "not a Force Unleashed II save").into());
     }
     let all = lines(d);
     let active = all.get("Persistence.ActiveSlot").and_then(|r| std::str::from_utf8(&d[r.clone()]).ok()?.parse::<f64>().ok()).unwrap_or(0.0);
@@ -156,10 +156,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         view.insert("Saber crystals".into(), crystals.into());
     }
     if slots.is_empty() {
-        return Err("no slot is in use yet".into());
+        return Err(problem!(Missing, "no slot is in use yet").into());
     }
     let mut all_view = json!({ "Slots": slots });
-    all_view.as_object_mut().ok_or("no view")?.extend(view);
+    all_view.as_object_mut().ok_or(problem!(Missing, "no view"))?.extend(view);
     Ok(finish(d, all_view, spans, KIND))
 }
 

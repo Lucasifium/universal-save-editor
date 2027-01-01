@@ -120,10 +120,10 @@ fn put(file: &[u8], plain: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let (d, _, game) = upright(file).ok_or("not a Summon Night: Swordcraft Story save")?;
+    let (d, _, game) = upright(file).ok_or(problem!(OtherFile, "not a Summon Night: Swordcraft Story save"))?;
     let used = game.used(&d);
     if used.is_empty() {
-        return Err("no slot of the save is in use".into());
+        return Err(problem!(Missing, "no slot of the save is in use").into());
     }
     let mut b = Builder::new(&d);
     b.inside(file, put);

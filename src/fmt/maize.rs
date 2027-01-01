@@ -42,17 +42,17 @@ fn plain(id: &str) -> String {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Maize save".into());
+        return Err(problem!(OtherFile, "not a Maize save").into());
     }
     let mut b = Builder::new(d);
-    let chapter = value(d, "m_iCurrentChapter", "UInt32Property").ok_or("the save has no chapter")?;
-    b.ranged(&["Game", "Chapter"], chapter, Kind::U32, 1, LAST_CHAPTER).ok_or("the save ends before the chapter")?;
+    let chapter = value(d, "m_iCurrentChapter", "UInt32Property").ok_or(problem!(Missing, "the save has no chapter"))?;
+    b.ranged(&["Game", "Chapter"], chapter, Kind::U32, 1, LAST_CHAPTER).ok_or(problem!(CutOff, "the save ends before the chapter"))?;
     if let (Some((mut at, count)), Some((used, flags))) = (list(d, "m_lInventoryItemNames", "StrProperty"), list(d, "m_lInventoryItemsUsed", "BoolProperty")) {
         let both = Choices::new(&[("Yes".to_string(), 0), ("No".to_string(), 1)]);
         let mut seen = vec![];
         for i in 0..count.min(flags) {
-            let len = size_at(d, at).filter(|n| *n < 200).ok_or("an item has no name")?;
-            let name = d.get(at + 4..(at + 4 + len).saturating_sub(1)).ok_or("an item has no name")?;
+            let len = size_at(d, at).filter(|n| *n < 200).ok_or(problem!(Missing, "an item has no name"))?;
+            let name = d.get(at + 4..(at + 4 + len).saturating_sub(1)).ok_or(problem!(Missing, "an item has no name"))?;
             let name = unique(&mut seen, &plain(&String::from_utf8_lossy(name)));
             b.pick_from(&["Items", &name, "Carried"], used + i, Kind::U8, &both);
             at += 4 + len;

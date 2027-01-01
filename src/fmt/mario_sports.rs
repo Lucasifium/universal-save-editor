@@ -65,7 +65,7 @@ fn seal(d: &mut Vec<u8>, old: &[u8]) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (game, slots) = read(d).ok_or("This is not a Mario Golf or Mario Tennis save.")?;
+    let (game, slots) = read(d).ok_or(problem!(OtherFile, "This is not a Mario Golf or Mario Tennis save"))?;
     let mut b = Builder::new(d);
     b.info(&["Info", "Slots in use"], slots.len());
     for (number, at) in slots {

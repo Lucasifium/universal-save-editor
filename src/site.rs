@@ -123,7 +123,7 @@ fn norm(s: &str) -> String {
 
 /// Games that open on a screen of their own ("Game screen", or "Game screen: what it shows").
 fn has_screen(g: &GameInfo) -> bool {
-    g.support.starts_with("Game screen")
+    g.has_screen()
 }
 
 /// What the page says can be edited: the README row for this game, or else (for games whose

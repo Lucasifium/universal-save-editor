@@ -48,7 +48,7 @@ fn finish(out: &mut Vec<u8>, _: &[usize]) -> Result<Vec<u8>, String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Brilliant Diamond / Shining Pearl save".into());
+        return Err(problem!(OtherFile, "not a Brilliant Diamond / Shining Pearl save").into());
     }
     let g = Gen::G8b;
     let kind = if d[STATUS + 0x2B] == 0 { "Pokémon Brilliant Diamond" } else { "Pokémon Shining Pearl" };

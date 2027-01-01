@@ -93,7 +93,7 @@ impl Backend for Text {
             Some((file, put)) => {
                 let out = put(file, &text);
                 if out.is_empty() {
-                    return Err("The edited save could not be put back into its file".into());
+                    return Err(problem!(Repack, "The edited save could not be put back into its file").into());
                 }
                 out
             }
@@ -113,9 +113,9 @@ impl Backend for Text {
         match self.leaves[leaf].kind {
             Kind::Whole(low, high) | Kind::Padded(low, high, _) => crate::tree::int_in(v, low.into(), most_as_text(high).into(), "This").map(|_| ()),
             Kind::Decimal(low, high, _) if v.as_f64().is_some_and(|n| (low..=high).contains(&n)) => Ok(()),
-            Kind::Decimal(low, high, _) => Err(format!("must be between {low} and {high}")),
+            Kind::Decimal(low, high, _) => Err(format!("this must be a number from {low} to {high}")),
             Kind::Tick | Kind::Flag | Kind::Bit(..) | Kind::Piece if v.is_boolean() => Ok(()),
-            Kind::Tick | Kind::Flag | Kind::Bit(..) | Kind::Piece => Err("must be on or off".into()),
+            Kind::Tick | Kind::Flag | Kind::Bit(..) | Kind::Piece => Err(problem!(OnOff).into()),
         }
     }
     fn no_known_limit(&self, leaf: usize) -> bool {

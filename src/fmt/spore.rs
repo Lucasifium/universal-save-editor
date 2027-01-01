@@ -315,14 +315,14 @@ fn hold(b: &mut Builder, d: &[u8], parts: &HashMap<u32, Range<usize>>) -> Option
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (parts, flat) = unpack(d).ok_or("This Spore save is damaged.")?;
+    let (parts, flat) = unpack(d).ok_or(problem!(Damaged, "This Spore save is damaged"))?;
     let parts: HashMap<u32, Range<usize>> = parts.into_iter().map(|(e, r)| (e.kind, r)).collect();
     let mut b = Builder::new(&flat);
     b.big_endian = true;
     b.inside(d, put_back);
     match parts.get(&EMPIRES) {
-        Some(p) => empires(&mut b, &flat, p.clone()).ok_or("No played empires were found in this galaxy.")?,
-        None => hold(&mut b, &flat, &parts).ok_or("The ship in this save carries nothing that can be changed.")?,
+        Some(p) => empires(&mut b, &flat, p.clone()).ok_or(problem!(Missing, "No played empires were found in this galaxy"))?,
+        None => hold(&mut b, &flat, &parts).ok_or(problem!(Nothing, "The ship in this save carries nothing that can be changed"))?,
     }
     Ok(b.finish(KIND, Checksum::None))
 }

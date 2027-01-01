@@ -44,7 +44,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Tokyo Xanadu eX+ save".into());
+        return Err(problem!(OtherFile, "not a Tokyo Xanadu eX+ save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Yen"], YEN, Kind::U32, 0, YEN_CAP);

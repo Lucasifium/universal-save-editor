@@ -415,7 +415,7 @@ fn stored(d: &[u8], l: &Layout, from: usize) -> Vec<(u64, u64)> {
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let (l, from) = find(d).ok_or("The save changed while it was open.")?;
+    let (l, from) = find(d).ok_or(problem!(Moved))?;
     let whole = || "this must be a whole number".to_string();
     let other = if from == 0 { l.second } else { 0 };
     // The older copy stays as it is, unless it can't be read or says the same.
@@ -429,14 +429,14 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
         let (Some(what), Some(a), Some(b)) = (parts.next(), parts.next().and_then(|a| a.parse::<usize>().ok()), parts.next()) else { continue };
         match what {
             "bits" | "move" => {
-                let v = if what == "move" { l.moves().value(value).ok_or("There is no such move.")? } else { value.parse().map_err(|_| whole())? };
+                let v = if what == "move" { l.moves().value(value).ok_or(problem!(NotInGame, "There is no such move"))? } else { value.parse().map_err(|_| whole())? };
                 for spot in b.split(',').filter_map(|s| s.parse().ok()) {
                     set_bits(d, spot, a, v);
                 }
             }
             "bag" => {
                 let spot: usize = b.parse().map_err(|_| whole())?;
-                let id = bag_choices(l).value(value).ok_or("There is no such item.")?;
+                let id = bag_choices(l).value(value).ok_or(problem!(NotInGame, "There is no such item"))?;
                 set_bits(d, spot + l.bag_item.0, l.bag_item.1, id);
                 let (off, width) = l.bag_amount;
                 let now = bits(d, spot + off, width);

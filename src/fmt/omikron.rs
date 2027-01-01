@@ -58,7 +58,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a save from Omikron: The Nomad Soul.".into());
+        return Err(problem!(OtherFile, "This is not a save from Omikron: The Nomad Soul").into());
     }
     let mut b = Builder::new(d);
     let (first, size, places) = if on_card(d) { (CARD_START + HEADER, CARD_PLACE, CARD_PLACES) } else { (HEADER, PLACE, PLACES) };

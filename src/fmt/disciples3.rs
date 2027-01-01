@@ -75,13 +75,13 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Disciples III save".into());
+        return Err(problem!(OtherFile, "not a Disciples III save").into());
     }
     let text = readable(d);
     let all: Vec<usize> = memchr::memmem::find_iter(&text, b"playsideinmission ").chain([text.len()]).collect();
     let sides = all.windows(2).map(|w| w[0]..w[1]);
     // The side a person plays.
-    let mine = sides.into_iter().find(|r| value(&text, "playside_player_type ", r.clone()).is_some_and(|v| v.1 == 1)).ok_or("no side is played by a person")?;
+    let mine = sides.into_iter().find(|r| value(&text, "playside_player_type ", r.clone()).is_some_and(|v| v.1 == 1)).ok_or(problem!(Missing, "no side is played by a person"))?;
     let from = mine.start + "playsideinmission ".len();
     let side: String = text[from..mine.end].iter().take_while(|b| b.is_ascii_alphanumeric()).take(30).map(|b| char::from(*b)).collect();
 

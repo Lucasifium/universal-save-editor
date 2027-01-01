@@ -245,7 +245,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    build(d).ok_or_else(|| "not a Vintage Story world this editor can read".to_string())
+    build(d).ok_or_else(|| problem!(OtherFile, "not a Vintage Story world this editor can read").to_string())
 }
 
 /// A string field of the game data (world name, game version, play style, creator).

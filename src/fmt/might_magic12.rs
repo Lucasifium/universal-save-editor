@@ -99,7 +99,7 @@ fn twice(b: &mut Builder, d: &[u8], path: &[&str], at: usize, now: usize, kind: 
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let second = d.len() == LEN_2;
-    let people = people(d, second).ok_or("This is not a Might and Magic roster.")?;
+    let people = people(d, second).ok_or(problem!(OtherFile, "This is not a Might and Magic roster"))?;
     let first = u64::from(!second);
     let (sex, side, race, class) = if second { (0x0C, 0x0D, 0x0E, 0x0F) } else { (0x10, 0x11, 0x13, 0x14) };
     let classes = numbered(if second { &CLASSES_2 } else { &CLASSES_1 }, first);

@@ -112,15 +112,15 @@ fn add(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         let n: u16 = match value.as_str() {
             "true" => 1,
             "false" => 0,
-            v => v.parse().map_err(|_| "not a number")?,
+            v => v.parse().map_err(|_| problem!(Number))?,
         };
         if n == 0 {
             continue;
         }
         let (own, tag) = tag.strip_prefix('=').map_or((false, &**tag), |t| (true, t));
         let v: Vec<i64> = tag.split('|').filter_map(|x| x.parse().ok()).collect();
-        let [at, id, wear, shots] = v[..] else { return Err("unknown item".into()) };
-        let at = if own { at as usize } else { (0..BOX).map(|i| at as usize + 16 * i).find(|at| le16(d, *at) == 0).ok_or("The item box is full.")? };
+        let [at, id, wear, shots] = v[..] else { return Err(problem!(NotInGame).into()) };
+        let at = if own { at as usize } else { (0..BOX).map(|i| at as usize + 16 * i).find(|at| le16(d, *at) == 0).ok_or(problem!(NoRoom, "The item box is full"))? };
         let entry = [(id as u16).to_le_bytes(), (wear as i16).to_le_bytes(), (shots as i16).to_le_bytes(), n.to_le_bytes()].concat();
         d[at..at + 8].copy_from_slice(&entry);
         d[at + 8..at + 16].fill(0);
@@ -133,7 +133,7 @@ const MAX_YEN: i64 = 9_999_999_999_999;
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Yakuza 0 save".into());
+        return Err(problem!(OtherFile, "not a Yakuza 0 save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Kiryu", "Money"], 0xF2C0, Kind::U64, 0, MAX_YEN);

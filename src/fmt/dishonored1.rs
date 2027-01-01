@@ -53,7 +53,7 @@ fn coins_at(d: &[u8], o: usize) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = coins(d).ok_or("not a Dishonored save")?;
+    let at = coins(d).ok_or(problem!(OtherFile, "not a Dishonored save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Corvo", "Coins"], at, Kind::U32, COINS_MIN, COINS_MAX);
     Ok(b.finish(KIND, Checksum::None).with_note(

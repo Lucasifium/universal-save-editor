@@ -38,7 +38,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for line in d.split(|b| *b == b'\n') {
         let start = at;
         at += line.len() + 1;
-        let text = std::str::from_utf8(line).map_err(|_| "this save isn't UTF-8 text")?.trim_end_matches('\r');
+        let text = std::str::from_utf8(line).map_err(|_| problem!(Encoding, "this save isn't UTF-8 text"))?.trim_end_matches('\r');
         match (block, text) {
             ("", "playerLoadout={") => block = "player",
             ("", "variables={") => block = "variables",
@@ -77,7 +77,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if spans.is_empty() {
-        return Err("no player in this save".into());
+        return Err(problem!(NoPlayer, "no player in this save").into());
     }
     Ok(finish(d, serde_json::json!({ "Player": player }), spans, KIND).with_note(tx("Close the game first.")))
 }

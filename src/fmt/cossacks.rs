@@ -22,10 +22,10 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut found = memchr::memmem::find_iter(d, RESOURCES);
     let (Some(at), None) = (found.next().map(|at| at + RESOURCES.len()), found.next()) else {
-        return Err("no store of resources".into());
+        return Err(problem!(Missing, "no store of resources").into());
     };
     if d.len() < at + NATIONS * STORE {
-        return Err("the save ends early".into());
+        return Err(problem!(CutOff).into());
     }
     // Places without a nation are left out, unless every store was emptied.
     let empty = |n: usize| d[at + STORE * n..][..STORE].iter().all(|b| *b == 0);

@@ -74,7 +74,7 @@ impl Backend for Ufo {
         }
         let mut patches = Patches::default();
         for (leaf, v) in changes {
-            let spot = self.spots.get(*leaf).ok_or("couldn't locate an edited value")?;
+            let spot = self.spots.get(*leaf).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             let n = int_in(v, 0, spot.most as i128, "this number")? as i64;
             patches.add(spot.at.start, spot.at.end, n.to_string().into_bytes());
             if let Some((at, _)) = spot.limit.as_ref().filter(|l| n > l.1) {
@@ -104,7 +104,7 @@ impl Backend for Ufo {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let spot = self.spots.get(leaf).ok_or("missing value")?;
+        let spot = self.spots.get(leaf).ok_or(problem!(Lost, "missing value"))?;
         int_in(v, 0, spot.most as i128, "this number").map(|_| ())
     }
 

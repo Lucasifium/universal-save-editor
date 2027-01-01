@@ -112,8 +112,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let root = read(d).filter(|_| looks(d)).ok_or("not a Final Fantasy IX save")?;
-    let common = root.get("40000_Common").ok_or("not a Final Fantasy IX save")?;
+    let root = read(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Final Fantasy IX save"))?;
+    let common = root.get("40000_Common").ok_or(problem!(OtherFile, "not a Final Fantasy IX save"))?;
     let int = |at: usize| i64::from(i32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]]));
     let mut b = Builder::new(d);
     let sl = "Saved game";

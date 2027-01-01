@@ -49,9 +49,9 @@ impl Backend for NecesseBackend {
             let text = match l.kind {
                 Kind::Int(lo, hi) => int_in(v, lo.into(), hi.into(), "This value")?.to_string(),
                 Kind::Float(lo, hi) => {
-                    let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?;
+                    let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
                     if f < lo || f > hi {
-                        return Err(format!("must be between {lo} and {hi}"));
+                        return Err(format!("this must be a number from {lo} to {hi}"));
                     }
                     format!("{f:?}")
                 }
@@ -65,8 +65,8 @@ impl Backend for NecesseBackend {
             Kind::Int(lo, hi) => int_in(v, lo.into(), hi.into(), "This value").map(|_| ()),
             Kind::Float(lo, hi) => match v.as_f64() {
                 Some(f) if f.is_finite() && f >= lo && f <= hi => Ok(()),
-                Some(_) => Err(format!("must be between {lo} and {hi}")),
-                None => Err("expected a number".into()),
+                Some(_) => Err(format!("this must be a number from {lo} to {hi}")),
+                None => Err(problem!(Number).into()),
             },
         }
     }
@@ -221,9 +221,9 @@ impl Additions for Adds {
         let doc = parse(&file)?;
         let text = std::str::from_utf8(&file).map_err(|e| e.to_string())?;
         // Past the head of the main inventory: its size line, which every one has.
-        let bag = text.find("INVENTORY = {").and_then(|i| Some(i + text[i..].find("MAIN = {")?)).ok_or("no main inventory in this file")?;
-        let size = bag + text[bag..].find("size = ").ok_or("the inventory has no size")?;
-        let end = size + text[size..].find('\n').ok_or("the inventory ends early")?;
+        let bag = text.find("INVENTORY = {").and_then(|i| Some(i + text[i..].find("MAIN = {")?)).ok_or(problem!(Lost, "no main inventory in this file"))?;
+        let size = bag + text[bag..].find("size = ").ok_or(problem!(Lost, "the inventory has no size"))?;
+        let end = size + text[size..].find('\n').ok_or(problem!(CutOff, "the inventory ends early"))?;
         let line = text[size..end].trim_end();
         let nl = if text[..end].ends_with('\r') { "\r\n" } else { "\n" };
         let tabs = &text[text[..size].rfind('\n').map_or(0, |i| i + 1)..size];
@@ -280,7 +280,7 @@ fn offer(t: &mut TreeDoc) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let text = std::str::from_utf8(d).map_err(|_| "not a Necesse player file".to_string())?;
+    let text = std::str::from_utf8(d).map_err(|_| problem!(OtherFile, "not a Necesse player file").to_string())?;
     let mut lines = Vec::new();
     let mut at = 0;
     for l in text.split('\n') {
@@ -288,10 +288,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         at += l.len() + 1;
     }
     let mut i = 0;
-    let nodes = block(&lines, &mut i, 0).ok_or("not a Necesse player file")?;
+    let nodes = block(&lines, &mut i, 0).ok_or(problem!(OtherFile, "not a Necesse player file"))?;
     // The whole file is the one block; nothing but blank lines may follow.
     if lines[i..].iter().any(|(_, l)| !l.trim().is_empty()) || !matches!(nodes.as_slice(), [(k, Node::Block(_))] if k == "PLAYER" || k == "CHARACTER") {
-        return Err("not a Necesse player file".into());
+        return Err(problem!(OtherFile, "not a Necesse player file").into());
     }
     let mut cx = Ctx { text, leaves: Vec::new(), editable: HashMap::new() };
     let view = emit(&mut cx, &nodes, "", &mut Vec::new());

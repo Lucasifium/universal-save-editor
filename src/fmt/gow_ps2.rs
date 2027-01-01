@@ -41,7 +41,7 @@ pub fn looks_like(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = game(d).ok_or("not a God of War save")?;
+    let g = game(d).ok_or(problem!(OtherFile, "not a God of War save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["General", "Red orbs"], g.orbs, Kind::U32, 0, 999_999);
     b.ranged(&["General", "Health"], g.health, Kind::F32Int, 1, 200);

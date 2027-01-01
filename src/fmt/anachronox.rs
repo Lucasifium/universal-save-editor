@@ -61,7 +61,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = party(d).ok_or("This is not an Anachronox save.")?;
+    let at = party(d).ok_or(problem!(OtherFile, "This is not an Anachronox save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Money"], at + 12, Kind::U32, 0, OPEN);
     b.info(&["Party", "Members"], u32_at(d, at + 16).unwrap_or(0));

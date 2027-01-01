@@ -78,7 +78,7 @@ fn yes_no() -> Vec<(String, u64)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, s) = sram(d, valid).ok_or("not an F-Zero X save")?;
+    let (_, s) = sram(d, valid).ok_or(problem!(OtherFile, "not an F-Zero X save"))?;
     let mut b = Builder::new(&s);
     b.inside(d, put);
     b.big_endian = true;

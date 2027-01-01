@@ -265,7 +265,7 @@ fn gear_patches(top: &[pb::Field], proto_len: usize, num: u32, wrapped: bool, le
         if removed.contains(&i) {
             patches.add(f.start, f.end, vec![]);
         } else if let Some(s) = levels.get(&i) {
-            let body = if wrapped { pb::replace(f.bytes().ok_or("unreadable gear")?, 1, &pb::bytes_field(1, s)).ok_or("unreadable gear")? } else { s.clone() };
+            let body = if wrapped { pb::replace(f.bytes().ok_or(problem!(Damaged, "unreadable gear"))?, 1, &pb::bytes_field(1, s)).ok_or(problem!(Damaged, "unreadable gear"))? } else { s.clone() };
             patches.add(f.start, f.end, pb::bytes_field(num, &body));
         }
     }
@@ -287,12 +287,12 @@ fn gear_check(g: &Gear, v: &Value) -> Result<(), String> {
         Gear::Level { .. } => {
             let n = whole(v)?;
             if !(1..=bl3_gear::MAX_LEVEL).contains(&n) {
-                return Err(format!("must be between 1 and {}", bl3_gear::MAX_LEVEL));
+                return Err(format!("this must be a number from 1 to {}", bl3_gear::MAX_LEVEL));
             }
             Ok(())
         }
-        Gear::Remove(_) => v.as_bool().map(|_| ()).ok_or_else(|| "expected yes or no".to_string()),
-        Gear::Add => bl3_gear::import_codes(v.as_str().ok_or("expected text")?).map(|_| ()),
+        Gear::Remove(_) => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).to_string()),
+        Gear::Add => bl3_gear::import_codes(v.as_str().ok_or(problem!(Text))?).map(|_| ()),
     }
 }
 
@@ -413,7 +413,7 @@ struct Bl3Backend {
 }
 
 fn whole(v: &Value) -> Result<i64, String> {
-    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| "expected a whole number".to_string())
+    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| problem!(Whole).to_string())
 }
 
 impl Bl3Backend {
@@ -439,7 +439,7 @@ impl Backend for Bl3Backend {
             return Ok(self.file.to_vec());
         }
         let proto = self.proto.as_slice();
-        let top = pb::fields(proto).ok_or("the character data couldn't be read")?;
+        let top = pb::fields(proto).ok_or(problem!(Damaged, "the character data couldn't be read"))?;
         let bad = || "the character data couldn't be read".to_string();
         let mut patches = Patches::default();
         // A field-`num` entry with a field inside it replaced (or added).
@@ -459,7 +459,7 @@ impl Backend for Bl3Backend {
             let n = whole(v)?;
             let (lo, hi) = self.range(t);
             if n < lo || n > hi {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
             let n = n as u64;
             match t {
@@ -532,7 +532,7 @@ impl Backend for Bl3Backend {
                 }
                 let before = gear.removed.iter().filter(|&&r| (r as u64) < idx).count() as u64;
                 if gear.removed.contains(&(idx as usize)) {
-                    return Err("equipped gear can't be removed".into());
+                    return Err(problem!(CantRemove, "equipped gear can't be removed").into());
                 }
                 if before > 0 {
                     patches.add(f.start, f.end, rewrite(&f, 1, &pb::int_field(1, idx - before))?);
@@ -555,7 +555,7 @@ impl Backend for Bl3Backend {
         let n = whole(v)?;
         let (lo, hi) = self.range(&self.targets[leaf]);
         if n < lo || n > hi {
-            return Err(format!("must be between {lo} and {hi}"));
+            return Err(format!("this must be a number from {lo} to {hi}"));
         }
         Ok(())
     }
@@ -595,15 +595,15 @@ pub const KIND: &str = "Borderlands 3 character";
 pub const KIND_WL: &str = "Tiny Tina's Wonderlands character";
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let lay = layout(d).ok_or("not a Borderlands 3 or Wonderlands character")?;
+    let lay = layout(d).ok_or(problem!(OtherFile, "not a Borderlands 3 or Wonderlands character"))?;
     if lay.profile {
         return parse_profile(d, &lay);
     }
     let wl = lay.wl;
     let mut proto = d[lay.len_at + 4..].to_vec();
     decrypt_with(&mut proto, false, lay.ps4);
-    let top = pb::fields(&proto).ok_or("the character data couldn't be read (is this a console save?)")?;
-    let class_path = pb::first(&top, 4).and_then(|f| f.bytes()).and_then(|b| pb::first(&pb::fields(b)?, 1)?.text()).ok_or("no character class")?;
+    let top = pb::fields(&proto).ok_or(problem!(Damaged, "the character data couldn't be read (is this a console save?)"))?;
+    let class_path = pb::first(&top, 4).and_then(|f| f.bytes()).and_then(|b| pb::first(&pb::fields(b)?, 1)?.text()).ok_or(problem!(NoPlayer, "no character class"))?;
 
     let mut view = Map::new();
     let mut editable = HashMap::new();
@@ -1024,13 +1024,13 @@ impl Backend for ProfileBackend {
         let t = &self.targets[leaf];
         match t {
             PTarget::Gear(g) => return gear_check(g, v),
-            PTarget::Cosmetics(_) => return v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".to_string()),
+            PTarget::Cosmetics(_) => return v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).to_string()),
             _ => {}
         }
         let n = whole(v)?;
         let (lo, hi) = self.range(t);
         if n < lo || n > hi {
-            return Err(format!("must be between {lo} and {hi}"));
+            return Err(format!("this must be a number from {lo} to {hi}"));
         }
         Ok(())
     }
@@ -1071,7 +1071,7 @@ fn parse_profile(d: &[u8], lay: &Layout) -> Result<TreeDoc, String> {
     let wl = lay.wl;
     let mut proto = d[lay.len_at + 4..].to_vec();
     decrypt_with(&mut proto, true, lay.ps4);
-    let top = pb::fields(&proto).ok_or("the profile couldn't be read (is this a console profile?)")?;
+    let top = pb::fields(&proto).ok_or(problem!(Damaged, "the profile couldn't be read (is this a console profile?)"))?;
     let mut view = Map::new();
     let mut editable = HashMap::new();
     let mut targets = vec![];

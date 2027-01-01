@@ -81,12 +81,12 @@ pub fn looks(d: &[u8]) -> bool {
 /// The whole file decrypted, checked against its signature.
 pub fn decrypt(raw: &[u8]) -> Result<Vec<u8>, String> {
     if !looks(raw) {
-        return Err("not a Monster Hunter: World save".into());
+        return Err(problem!(OtherFile, "not a Monster Hunter: World save").into());
     }
     let mut d = raw.to_vec();
     blowfish_all(&mut d, false);
     if d[12..32] != sha_field(&d) {
-        return Err("the save's SHA-1 signature doesn't match (damaged file?)".into());
+        return Err(problem!(Checksum, "the save's SHA-1 signature doesn't match (damaged file?)").into());
     }
     Ok(d)
 }
@@ -94,7 +94,7 @@ pub fn decrypt(raw: &[u8]) -> Result<Vec<u8>, String> {
 /// Encrypts plain save bytes again: SHA-1 signature, then Blowfish.
 pub fn encrypt(plain: &[u8]) -> Result<Vec<u8>, String> {
     if plain.len() != BASE_SIZE || !header_ok(plain) {
-        return Err("not a decrypted Monster Hunter: World save".into());
+        return Err(problem!(Decrypt, "not a decrypted Monster Hunter: World save").into());
     }
     let mut d = plain.to_vec();
     let sig = sha_field(&d);
@@ -142,7 +142,7 @@ impl Backend for MhwBackend {
         let mut d = self.plain.clone();
         for (id, v) in changes {
             self.check(*id, v)?;
-            let (off, f) = *self.leaves.get(*id).ok_or("couldn't locate an edited value")?;
+            let (off, f) = *self.leaves.get(*id).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             let (lo, hi) = range(f);
             let n = int_in(v, lo, hi, "this number")? as u32;
             d[off..off + 4].copy_from_slice(&n.to_le_bytes());
@@ -151,7 +151,7 @@ impl Backend for MhwBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let (_, f) = *self.leaves.get(leaf).ok_or("missing value")?;
+        let (_, f) = *self.leaves.get(leaf).ok_or(problem!(Lost, "missing value"))?;
         let (lo, hi) = range(f);
         int_in(v, lo, hi, "this number").map(|_| ())
     }

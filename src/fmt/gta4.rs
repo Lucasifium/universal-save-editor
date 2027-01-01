@@ -84,8 +84,8 @@ fn weapon_name(id: u32) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (bl, _) = blocks(d).ok_or("not a GTA IV save")?;
-    let pl = player(d, &bl).ok_or("the player section of this GTA IV save is not the known layout")?;
+    let (bl, _) = blocks(d).ok_or(problem!(OtherFile, "not a GTA IV save"))?;
+    let pl = player(d, &bl).ok_or(problem!(Layout, "the player section of this GTA IV save is not the known layout"))?;
     let info = pl + 0x14;
     let mut b = Builder::new(d);
     let g = "Player";
@@ -126,7 +126,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Statistics", label], at, if id <= 252 { Kind::F32Int } else { Kind::I32 }, 0, max);
         }
         if let Some(raw) = d.get(start + 4 * 44..start + 4 * 45) {
-            let ms = f32::from_le_bytes(raw.try_into().map_err(|_| "short statistics section")?);
+            let ms = f32::from_le_bytes(raw.try_into().map_err(|_| problem!(CutOff, "short statistics section"))?);
             b.info(&["Statistics", "Hours played"], (f64::from(ms) / 3_600_000.0 * 10.0).round() / 10.0);
         }
     }

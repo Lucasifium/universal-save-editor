@@ -34,6 +34,7 @@ mod picker_extra;
 pub(crate) use picker_extra::popular_indices as popular_games;
 mod pinning;
 mod open_as;
+mod needs;
 mod review;
 mod slots;
 use slots::CopySlots;
@@ -92,6 +93,8 @@ enum Ask {
     /// A second save to test the places of a value search against.
     RefineWith,
     BackupDir,
+    /// The library or file the open save can't be read without.
+    Needed,
     Import,
     Patch,
     PresetFile,
@@ -151,6 +154,9 @@ struct Doc {
     /// file is read again (another way, or newer from disk), and goes when the document is
     /// saved under another name; another file opened under the same name never gets it.
     handle: Option<HandleId>,
+    /// What the save can't be opened without: a panel asks for it in place of the bytes, until
+    /// the player has them shown anyway.
+    needs: Option<formats::Needs>,
 }
 
 /// Browser version: a document's file handle, by id (see `web.rs`). The browser lets go of the
@@ -582,7 +588,7 @@ impl App {
         self.status_kind = StatusKind::Ok;
     }
     fn fail(&mut self, msg: impl Into<String>) {
-        self.status = msg.into();
+        self.status = crate::problem::shown(&msg.into());
         self.status_kind = StatusKind::Err;
         self.banner = Some(self.status.clone());
     }
@@ -598,6 +604,7 @@ impl App {
             Ask::Compare => (tr("Compare with which save?"), file_browser::Mode::OpenFile),
             Ask::RefineWith => (tr("Check against which save?"), file_browser::Mode::OpenFile),
             Ask::BackupDir => (tr("Keep backups in which folder?"), file_browser::Mode::Folder),
+            Ask::Needed => (tr("Choose the file"), file_browser::Mode::OpenFile),
             Ask::Import => (tr("Import which edited data?"), file_browser::Mode::OpenFile),
             Ask::Patch => (tr("Open which patch file (.savepatch)?"), file_browser::Mode::OpenFile),
             Ask::PresetFile => (tr("Open which preset?"), file_browser::Mode::OpenFile),
@@ -656,6 +663,7 @@ impl App {
             Ask::Export => self.export_to(&p),
             Ask::Compare => self.compare_with(p),
             Ask::RefineWith => self.refine_with(&p),
+            Ask::Needed => self.use_needed(&p),
             Ask::Import => self.import_from(&p),
             Ask::Patch => self.load_patch_file(&p),
             Ask::PresetFile => self.open_preset_file(&p),

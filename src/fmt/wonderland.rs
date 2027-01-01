@@ -60,7 +60,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (name_end, now, before) = bags(d).ok_or("not a Wonderland Adventures save")?;
+    let (name_end, now, before) = bags(d).ok_or(problem!(OtherFile, "not a Wonderland Adventures save"))?;
     let text = |from: usize, to: usize| d[from..to].iter().map(|b| super::bethesda::cp1252(*b)).collect::<String>();
     let mut b = Builder::new(d);
     b.info(&["Player", "Name"], text(4, name_end));

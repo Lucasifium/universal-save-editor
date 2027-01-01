@@ -55,15 +55,15 @@ impl<'a> Gff4<'a> {
     pub fn open(d: &'a [u8], file_type: &[u8; 4]) -> Result<Self, String> {
         let v41 = d.len() >= 0x24 && &d[0..8] == b"GFF V4.1";
         if d.len() < 0x1C || (&d[0..8] != b"GFF V4.0" && !v41) || &d[8..12] != b"PC  " || &d[12..16] != file_type {
-            return Err("not a GFF V4 PC file".into());
+            return Err(problem!(OtherFile, "not a GFF V4 PC file").into());
         }
-        let count = u32_at(d, 0x14).ok_or("short header")? as usize;
+        let count = u32_at(d, 0x14).ok_or(problem!(CutOff, "short header"))? as usize;
         let (data, first, strings) = if v41 {
-            let n = u32_at(d, 0x18).ok_or("short header")? as usize;
-            let at = u32_at(d, 0x1C).ok_or("short header")? as usize;
-            let data = u32_at(d, 0x20).ok_or("short header")? as usize;
+            let n = u32_at(d, 0x18).ok_or(problem!(CutOff, "short header"))? as usize;
+            let at = u32_at(d, 0x1C).ok_or(problem!(CutOff, "short header"))? as usize;
+            let data = u32_at(d, 0x20).ok_or(problem!(CutOff, "short header"))? as usize;
             if at > data || data > d.len() || n > 1_000_000 {
-                return Err("bad GFF string table".into());
+                return Err(problem!(Damaged, "bad GFF string table").into());
             }
             let mut v = Vec::with_capacity(n);
             let mut s = at;
@@ -74,10 +74,10 @@ impl<'a> Gff4<'a> {
             }
             (data, 0x24, Some(v))
         } else {
-            (u32_at(d, 0x18).ok_or("short header")? as usize, 0x1C, None)
+            (u32_at(d, 0x18).ok_or(problem!(CutOff, "short header"))? as usize, 0x1C, None)
         };
         if count == 0 || count > 10_000 || data > d.len() || first + 16 * count > d.len() {
-            return Err("bad GFF header".into());
+            return Err(problem!(Damaged, "bad GFF header").into());
         }
         let mut templates = Vec::with_capacity(count);
         for i in 0..count {
@@ -85,7 +85,7 @@ impl<'a> Gff4<'a> {
             let label: [u8; 4] = d[t..t + 4].try_into().unwrap();
             let (n, fo, size) = (u32_at(d, t + 4).unwrap() as usize, u32_at(d, t + 8).unwrap() as usize, u32_at(d, t + 12).unwrap() as usize);
             if n > 10_000 || fo.checked_add(12 * n).is_none_or(|e| e > d.len()) {
-                return Err("bad struct template".into());
+                return Err(problem!(Damaged, "bad struct template").into());
             }
             let fields = (0..n)
                 .map(|k| {
@@ -99,7 +99,7 @@ impl<'a> Gff4<'a> {
             templates.push(Template { label, size, fields });
         }
         if templates[0].size + data > d.len() {
-            return Err("root struct outside the file".into());
+            return Err(problem!(CutOff, "root struct outside the file").into());
         }
         Ok(Self { d, data, templates, strings })
     }

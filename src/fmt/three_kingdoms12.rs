@@ -26,7 +26,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a file of made officers.".into());
+        return Err(problem!(OtherFile, "Not a file of made officers").into());
     }
     let japanese = record(d, HAN_XIN.0).is_some_and(|r| r[5..7] == HAN_XIN.1);
     let mut b = Builder::new(d);
@@ -47,7 +47,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let doc = b.finish(KIND, Checksum::None);
     if doc.view.get("Officers").is_none() {
-        return Err("No officer has been made in this file yet.".into());
+        return Err(problem!(Missing, "No officer has been made in this file yet").into());
     }
     Ok(doc)
 }

@@ -204,8 +204,8 @@ pub(super) fn pack(outer: &[u8], head: usize, segs: &[Seg], rec: &[u8]) -> Optio
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, rec) = unpack(d, CITY).ok_or("not a Batman: Arkham City save")?;
-    let inner = view(&rec).ok_or("not a Batman: Arkham City save")?;
+    let (_, rec) = unpack(d, CITY).ok_or(problem!(OtherFile, "not a Batman: Arkham City save"))?;
+    let inner = view(&rec).ok_or(problem!(OtherFile, "not a Batman: Arkham City save"))?;
     let mut b = Builder::new(&inner);
     b.inside(d, put);
     let g = "Progress";

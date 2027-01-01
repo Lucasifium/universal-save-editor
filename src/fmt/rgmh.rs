@@ -58,16 +58,16 @@ pub fn unpack(d: &[u8]) -> Option<(Blocks, Vec<u8>)> {
 /// Packs the view again: blocks whose data didn't change keep the original bytes; a changed
 /// block is packed into exactly the space it had.
 pub fn pack_from(original: &[u8], blocks: &Blocks, view: &[u8]) -> Result<Vec<u8>, String> {
-    let (_, old) = unpack(original).ok_or("the original save can't be read")?;
+    let (_, old) = unpack(original).ok_or(problem!(Damaged, "the original save can't be read"))?;
     let mut out = Vec::with_capacity(original.len());
     let mut v = 0;
     for &(at, space, from, raw) in blocks {
         if from < v || from + raw > view.len() {
-            return Err("this save's data can't change size".into());
+            return Err(problem!(SameSize, "this save's data can't change size").into());
         }
         out.extend(&view[v..from]);
         if out.len() != at {
-            return Err("this save's data can't change size".into());
+            return Err(problem!(SameSize, "this save's data can't change size").into());
         }
         let data = &view[from..from + raw];
         if old.get(from..from + raw) == Some(data) {

@@ -196,7 +196,7 @@ fn everything(b: &mut Builder, first: usize, l: &Layout) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Ni no Kuni save".into());
+        return Err(problem!(OtherFile, "not a Ni no Kuni save").into());
     }
     if let (Some((text, _)), Some(inner)) = (nx_head(d), nx_open(d)) {
         let mut b = Builder::new(&inner);

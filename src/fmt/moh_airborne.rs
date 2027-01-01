@@ -79,16 +79,16 @@ fn ammunition(d: &[u8], start: usize) -> Option<Vec<(String, usize, usize)>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let start = stream(d).ok_or("not a Medal of Honor: Airborne save")?;
+    let start = stream(d).ok_or(problem!(OtherFile, "not a Medal of Honor: Airborne save"))?;
     let mut b = Builder::new(d);
-    for (class, at, most) in ammunition(d, start).ok_or("the ammunition of this save can't be read")? {
+    for (class, at, most) in ammunition(d, start).ok_or(problem!(Damaged, "the ammunition of this save can't be read"))? {
         let class = class.rsplit('.').next().unwrap_or_default();
         if let Some((_, label)) = AMMUNITION.iter().find(|a| a.0 == class) {
             b.ranged(&["Ammunition", label], at, Kind::I32, 0, le32_or_0(d, most).into());
         }
     }
     if b.is_empty() {
-        return Err("this save holds no ammunition".into());
+        return Err(problem!(Missing, "this save holds no ammunition").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

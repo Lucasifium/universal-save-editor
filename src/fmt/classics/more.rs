@@ -223,7 +223,7 @@ fn beaten(d: &[u8], slot: usize) -> usize {
 
 /// Writes what isn't a plain number (see `value`).
 pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &str) -> Option<Result<(), String>> {
-    let number = || value.parse::<usize>().map_err(|_| "this must be a whole number".to_string());
+    let number = || value.parse::<usize>().map_err(|_| problem!(Whole).to_string());
     let digits = |n: usize| (n / 10 << 4 | n % 10) as u8;
     let done = match kind {
         "own" => number().and_then(|n| {

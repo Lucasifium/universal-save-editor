@@ -85,10 +85,10 @@ const FLAGS: [(&str, &str, &str); 9] = [
 ];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let o = unpack(d).ok_or("the save is cut short or damaged")?;
-    let (texts, entries) = read(&o).ok_or("the list of values was not found in this save")?;
+    let o = unpack(d).ok_or(problem!(CutOff))?;
+    let (texts, entries) = read(&o).ok_or(problem!(Missing, "the list of values was not found in this save"))?;
     let number = |t: &str| texts.iter().filter(|x| *x.1 == t).map(|x| *x.0).min();
-    let (no, yes) = number("0").zip(number("1")).ok_or("this save holds no flags")?;
+    let (no, yes) = number("0").zip(number("1")).ok_or(problem!(Missing, "this save holds no flags"))?;
     let mut b = Builder::new(&o);
     for pair in entries.chunks_exact(2) {
         let name = match pair[0] {

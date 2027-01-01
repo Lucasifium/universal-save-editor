@@ -36,7 +36,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let version = version(d).ok_or("not a Dawn of War II save")?;
+    let version = version(d).ok_or(problem!(OtherFile, "not a Dawn of War II save"))?;
     let mut b = Builder::new(d);
     // The level stops at 20 in the first game and at 30 in Chaos Rising.
     let (experience, traits) = if version == FIRST { (20_000, 20) } else { (30_000, 30) };
@@ -51,7 +51,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no squads in this save".into());
+        return Err(problem!(Missing, "no squads in this save").into());
     }
     let kind = if version == FIRST { "Dawn of War II save" } else { "Chaos Rising save" };
     Ok(b.finish(kind, Checksum::None))

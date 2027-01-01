@@ -48,7 +48,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = Some(d).filter(|d| looks(d)).and_then(raziel).ok_or("not a Soul Reaver (PlayStation) save")?;
+    let at = Some(d).filter(|d| looks(d)).and_then(raziel).ok_or(problem!(OtherFile, "not a Soul Reaver (PlayStation) save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Raziel", "Health level"], at + 12, Kind::U32, 1, 4);
     b.ranged(&["Raziel", "Health pieces"], at + 16, Kind::U32, 0, 15);

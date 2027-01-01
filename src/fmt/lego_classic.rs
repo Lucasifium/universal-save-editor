@@ -201,7 +201,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             crate::i18n::tx("Close the game first. The checksum is rewritten, and CODE.BIN beside LSW.BIN is rewritten with the stud count."),
         ));
     }
-    Err("not an older LEGO save".into())
+    Err(problem!(OtherFile, "not an older LEGO save").into())
 }
 
 /// After `LSW.BIN` is written: `CODE.BIN` beside it holds the same stud count.

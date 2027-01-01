@@ -43,7 +43,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let [state, objects, items, ..] = blocks(d).filter(|_| looks(d)).ok_or("not a save of an early Sierra adventure")?;
+    let [state, objects, items, ..] = blocks(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a save of an early Sierra adventure"))?;
     let mut b = Builder::new(d);
     b.info(&["Game", "Id"], game(d).unwrap_or_default());
     let vars = NAME + 2 + ID;

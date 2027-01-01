@@ -190,7 +190,7 @@ pub fn flat_entries(f: &[u8]) -> Option<Vec<Flat<'_>>> {
 /// the originals that differ.
 pub fn rebuild(original: &[u8], flat: &[u8], editable: impl Fn(&[u32; 4]) -> bool) -> Result<Vec<u8>, String> {
     let idx = index(original).ok_or("the package changed")?;
-    let old = flat_entries(flat).ok_or("the package data is damaged")?;
+    let old = flat_entries(flat).ok_or(problem!(Damaged, "the package data is damaged"))?;
     let comp: std::collections::HashSet<[u32; 4]> = dir_keys(original, &idx).into_iter().collect();
     let mut changed: std::collections::HashMap<[u32; 4], &[u8]> = Default::default();
     let mut seen: std::collections::HashMap<[u32; 4], usize> = Default::default();
@@ -200,11 +200,11 @@ pub fn rebuild(original: &[u8], flat: &[u8], editable: impl Fn(&[u32; 4]) -> boo
         }
         // Two resources can share a key: pair them up in order.
         let nth = seen.entry(f.key).or_default();
-        let e = idx.iter().filter(|e| e.key == f.key).nth(*nth).ok_or("a resource is missing")?;
+        let e = idx.iter().filter(|e| e.key == f.key).nth(*nth).ok_or(problem!(Missing, "a resource is missing"))?;
         *nth += 1;
-        let cur = resource(original, e, comp.contains(&f.key)).ok_or("a resource can't be read")?;
+        let cur = resource(original, e, comp.contains(&f.key)).ok_or(problem!(Damaged, "a resource can't be read"))?;
         if cur.len() != f.body.len() {
-            return Err("this save's resources can't change size".into());
+            return Err(problem!(SameSize, "this save's resources can't change size").into());
         }
         if cur != f.body {
             if idx.iter().filter(|e| e.key == f.key).count() > 1 {

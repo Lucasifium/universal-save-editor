@@ -266,7 +266,7 @@ struct Table {
 fn tables(p: &[u8]) -> Result<Vec<Table>, String> {
     let bad = || "the franchise data is damaged".to_string();
     if !p.starts_with(b"FrTk") {
-        return Err("not a franchise file (no FrTk data inside)".into());
+        return Err(problem!(OtherFile, "not a franchise file (no FrTk data inside)").into());
     }
     let count = u32_be_at(p, 0x14).ok_or_else(bad)? as usize;
     let refs = u32_be_at(p, 0x24).ok_or_else(bad)? as usize;
@@ -343,30 +343,30 @@ fn unpack(d: &[u8]) -> Result<Vec<u8>, String> {
 /// gives, and unpack to at most `limit` bytes.
 fn unpack_limited(d: &[u8], limit: usize) -> Result<Vec<u8>, String> {
     use flate2::{Decompress, FlushDecompress, Status};
-    let n = size_at(d, 0x4A).ok_or("not a franchise file")?;
-    let packed = d.get(DATA..DATA + n).ok_or("the packed data is cut short")?;
+    let n = size_at(d, 0x4A).ok_or(problem!(OtherFile, "not a franchise file"))?;
+    let packed = d.get(DATA..DATA + n).ok_or(problem!(CutOff, "the packed data is cut short"))?;
     let mut z = Decompress::new(true);
     let mut out: Vec<u8> = Vec::with_capacity(packed.len().saturating_mul(8).min(limit) + 1);
     loop {
         if out.len() == out.capacity() {
             if out.len() > limit {
-                return Err("the packed data unpacks to more than this reader handles".into());
+                return Err(problem!(Unpack, "the packed data unpacks to more than this reader handles").into());
             }
             out.reserve((out.len() / 2).max(1 << 20));
         }
         let read = z.total_in() as usize;
-        let status = z.decompress_vec(&packed[read..], &mut out, FlushDecompress::Finish).map_err(|e| format!("the packed data doesn't unpack: {e}"))?;
+        let status = z.decompress_vec(&packed[read..], &mut out, FlushDecompress::Finish).map_err(|e| problem!(Unpack, fmt "the packed data doesn't unpack: {e}"))?;
         if out.len() > limit {
-            return Err("the packed data unpacks to more than this reader handles".into());
+            return Err(problem!(Unpack, "the packed data unpacks to more than this reader handles").into());
         }
         match status {
             Status::StreamEnd => break,
-            _ if z.total_in() as usize == packed.len() && out.len() < out.capacity() => return Err("the packed data is cut short".into()),
+            _ if z.total_in() as usize == packed.len() && out.len() < out.capacity() => return Err(problem!(CutOff, "the packed data is cut short").into()),
             _ => {}
         }
     }
     if z.total_in() as usize != packed.len() {
-        return Err("the packed data ends before the length its header gives".into());
+        return Err(problem!(CutOff, "the packed data ends before the length its header gives").into());
     }
     Ok(out)
 }
@@ -378,18 +378,18 @@ impl Backend for MaddenBackend {
         }
         let mut plain = self.plain.to_vec();
         for (leaf, v) in changes {
-            let l = self.leaves.get(*leaf).ok_or("unknown value")?;
+            let l = self.leaves.get(*leaf).ok_or(problem!(NotInGame))?;
             let n = (int_in(v, l.min, l.max, "this value")? - l.bias) as u32;
             let s = l.slot;
             let mask = (((1u64 << s.width) - 1) as u32) << s.shift;
-            let w = u32_be_at(&plain, s.word).ok_or("value outside the data")?;
+            let w = u32_be_at(&plain, s.word).ok_or(problem!(CutOff, "value outside the data"))?;
             let w = (w & !mask) | ((n << s.shift) & mask);
             plain[s.word..s.word + 4].copy_from_slice(&w.to_be_bytes());
         }
         let packed = zlib(&plain, 9);
         let room = self.raw.len() - DATA;
         if packed.len() > room {
-            return Err("the packed franchise data no longer fits the file's reserved size; nothing was written".into());
+            return Err(problem!(WontFit, "the packed franchise data no longer fits the file's reserved size; nothing was written").into());
         }
         // Like the game: the stream, then the rest of the unpacked data up to the reserved size.
         let mut out = self.raw[..DATA].to_vec();
@@ -404,7 +404,7 @@ impl Backend for MaddenBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let l = self.leaves.get(leaf).ok_or("unknown value")?;
+        let l = self.leaves.get(leaf).ok_or(problem!(NotInGame))?;
         int_in(v, l.min, l.max, "this value").map(|_| ())
     }
 
@@ -421,7 +421,7 @@ fn c_string(p: &[u8], start: usize, end: usize) -> String {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Madden NFL franchise file".into());
+        return Err(problem!(OtherFile, "not a Madden NFL franchise file").into());
     }
     let plain = unpack(d)?;
     // The bytes after the stream must be what the game leaves there (the end of the unpacked
@@ -433,10 +433,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let tail = &d[DATA + n..];
     let expect = plain.get(n..plain.len().min(room)).unwrap_or(&[]);
     if !tail.starts_with(expect) || tail[expect.len()..].iter().any(|&b| b != 0) {
-        return Err("the bytes after the packed data are not the layout this reader knows".into());
+        return Err(problem!(Layout, "the bytes after the packed data are not the layout this reader knows").into());
     }
     let all = tables(&plain)?;
-    let t = all.iter().find(|t| t.name == "Player").ok_or("this franchise file has no player table")?;
+    let t = all.iter().find(|t| t.name == "Player").ok_or(problem!(NoPlayer, "this franchise file has no player table"))?;
     let layout = LAYOUTS
         .iter()
         .find(|l| {
@@ -444,11 +444,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 && l.field_count == t.offsets.len()
                 && l.fields.iter().all(|&(_, i, bit)| t.offsets.get(i as usize) == Some(&(bit as u32)))
         })
-        .ok_or("this Madden version's player layout is not known (Madden NFL 25 and 26 franchise files are read)")?;
+        .ok_or(problem!(Version, "this Madden version's player layout is not known (Madden NFL 25 and 26 franchise files are read)"))?;
     let stride = t.record_words * 4;
-    let records_end = t.records.checked_add(t.capacity.checked_mul(stride).ok_or("damaged player table")?).ok_or("damaged player table")?;
+    let records_end = t.records.checked_add(t.capacity.checked_mul(stride).ok_or(problem!(Damaged, "damaged player table"))?).ok_or(problem!(Damaged, "damaged player table"))?;
     if records_end > t.strings || t.strings + t.strings_len > plain.len() {
-        return Err("the player table is damaged".into());
+        return Err(problem!(Damaged, "the player table is damaged").into());
     }
     let slot = |r: usize, f: F| -> Slot {
         let bit = layout.fields.iter().find(|x| x.0 == f).map_or(0, |x| x.2 as usize);
@@ -502,7 +502,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         groups[g].push((ovr, name, row));
     }
     if players == 0 {
-        return Err("no players in this franchise file".into());
+        return Err(problem!(NoPlayer, "no players in this franchise file").into());
     }
     let mut root = Map::new();
     root.insert("Game".into(), json!(layout.game));

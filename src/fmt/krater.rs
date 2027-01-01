@@ -40,9 +40,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Krater save.".into());
+        return Err(problem!(OtherFile, "Not a Krater save").into());
     }
-    let tokens = tokens(d).ok_or("Not a Krater save.")?;
+    let tokens = tokens(d).ok_or(problem!(OtherFile, "Not a Krater save"))?;
     let mut b = Builder::new(d);
     let mut seen = Vec::new();
     // Experience waiting for the name that follows it, then the names in order for the second copy.
@@ -72,7 +72,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("No money and no characters in this save.".into());
+        return Err(problem!(NoPlayer, "No money and no characters in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

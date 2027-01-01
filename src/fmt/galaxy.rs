@@ -179,11 +179,11 @@ fn put(b: &mut Builder, d: &[u8], two: bool, prefix: &[&str], tag: &[u8; 4], bas
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (two, count, slots) = which(d).ok_or("not a Galaxy save")?;
+    let (two, count, slots) = which(d).ok_or(problem!(OtherFile, "not a Galaxy save"))?;
     if !looks(d) {
-        return Err("not a Galaxy save".into());
+        return Err(problem!(OtherFile, "not a Galaxy save").into());
     }
-    let t = table(d, count).ok_or("not a Galaxy save")?;
+    let t = table(d, count).ok_or(problem!(OtherFile, "not a Galaxy save"))?;
     let mut b = Builder::new(d);
     b.info(&["Info", "Slots in use"], (1..=slots).filter(|&k| used(d, &t, k)).count());
     for k in (1..=slots).filter(|&k| used(d, &t, k)) {

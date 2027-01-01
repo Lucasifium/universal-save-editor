@@ -183,8 +183,8 @@ fn seal(d: &mut Vec<u8>) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = tables(d).ok_or("not one of these saves")?;
-    let p = Records::of(d, &all, b"PLAY").ok_or("this save has no list of players")?;
+    let all = tables(d).ok_or(problem!(OtherFile, "not one of these saves"))?;
+    let p = Records::of(d, &all, b"PLAY").ok_or(problem!(Missing, "this save has no list of players"))?;
     let college = p.field("PLNA").is_none();
     let team_list = Records::of(d, &all, b"TEAM");
     let teams: std::collections::HashMap<u32, String> = team_list.iter().flat_map(|t| (0..t.count).filter_map(|i| Some((t.number(i, "TGID")?, t.text(i, "TDNA")?)))).collect();
@@ -253,7 +253,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         lowest = highest + 1;
     }
     if b.is_empty() {
-        return Err("no players in this save".into());
+        return Err(problem!(NoPlayer, "no players in this save").into());
     }
     Ok(b.finish(if college { COLLEGE } else { MADDEN }, Checksum::Custom(seal)))
 }

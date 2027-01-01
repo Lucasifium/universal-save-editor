@@ -196,7 +196,7 @@ fn item_ids(d: &[u8], s: &[([u8; 4], usize, usize)]) -> Vec<(String, usize)> {
 /// Puts `parts` (where, what) into the record whose body starts at `start`.
 fn insert(out: &mut Vec<u8>, start: usize, mut parts: Vec<(usize, Vec<u8>)>) -> Result<(), String> {
     let more: usize = parts.iter().map(|p| p.1.len()).sum();
-    let size = size_at(out, start - 12).and_then(|n| u32::try_from(n + more).ok()).ok_or("the save is too big")?;
+    let size = size_at(out, start - 12).and_then(|n| u32::try_from(n + more).ok()).ok_or(problem!(WontFit))?;
     out[start - 12..start - 8].copy_from_slice(&size.to_le_bytes());
     // The later place first, so the earlier one stays where it was found.
     parts.sort_by_key(|p| std::cmp::Reverse(p.0));
@@ -215,7 +215,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         let mut name = [0u8; 32];
         name[..id.len()].copy_from_slice(id.as_bytes());
         if tag.starts_with('I') {
-            let n: i32 = v.parse().map_err(|_| "expected a whole number")?;
+            let n: i32 = v.parse().map_err(|_| problem!(Whole))?;
             if n > 0 {
                 items.extend(*b"NPCO\x24\0\0\0");
                 items.extend(n.to_le_bytes());
@@ -226,9 +226,9 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
             spells.extend(name);
         }
     }
-    let (start, s) = player(out).ok_or("the save no longer reads")?;
+    let (start, s) = player(out).ok_or(problem!(Reread, "the save no longer reads"))?;
     let after = |tags: &[&[u8; 4]]| s.iter().rev().find(|x| tags.contains(&&x.0)).map(|x| x.1 + x.2);
-    let items_at = after(&[b"NPCO"]).or_else(|| after(&[b"FLAG"])).ok_or("the inventory wasn't found")?;
+    let items_at = after(&[b"NPCO"]).or_else(|| after(&[b"FLAG"])).ok_or(problem!(Lost, "the inventory wasn't found"))?;
     let spells_at = after(&[b"NPCS"]).unwrap_or(items_at);
     let carried = carrier(out);
     // The other list gets the new items as well where the two hold the same ones.
@@ -241,9 +241,9 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     insert(out, start, parts)?;
     if carried.is_some() {
-        let (start, s) = carrier(out).ok_or("the save no longer reads")?;
+        let (start, s) = carrier(out).ok_or(problem!(Reread, "the save no longer reads"))?;
         let worn = s.iter().find(|x| &x.0 == b"WIDX").map(|x| x.1 - 8);
-        let at = worn.or_else(|| s.last().map(|x| x.1 + x.2)).ok_or("the inventory wasn't found")?;
+        let at = worn.or_else(|| s.last().map(|x| x.1 + x.2)).ok_or(problem!(Lost, "the inventory wasn't found"))?;
         insert(out, start, vec![(at, items)])?;
     }
     Ok(())
@@ -251,9 +251,9 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !d.starts_with(b"TES3") {
-        return Err("not a Morrowind save".into());
+        return Err(problem!(OtherFile, "not a Morrowind save").into());
     }
-    let npc = player(d).ok_or("not a Morrowind save (no player record)")?.1;
+    let npc = player(d).ok_or(problem!(OtherFile, "not a Morrowind save (no player record)"))?.1;
     let mut refr = None;
     let mut gmdt = None;
     let mut pcdt = vec![];
@@ -298,9 +298,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             _ => {}
         }
     }
-    let refr = refr.ok_or("not a Morrowind save (no player data)")?;
-    let acdt = refr.iter().find(|x| &x.0 == b"ACDT" && x.2 >= ACDT_LEN).map(|x| x.1).ok_or("no actor data")?;
-    let chrd = refr.iter().find(|x| &x.0 == b"CHRD" && x.2 >= 27 * 8).map(|x| x.1).ok_or("no skills")?;
+    let refr = refr.ok_or(problem!(OtherFile, "not a Morrowind save (no player data)"))?;
+    let acdt = refr.iter().find(|x| &x.0 == b"ACDT" && x.2 >= ACDT_LEN).map(|x| x.1).ok_or(problem!(Missing, "no actor data"))?;
+    let chrd = refr.iter().find(|x| &x.0 == b"CHRD" && x.2 >= 27 * 8).map(|x| x.1).ok_or(problem!(Missing, "no skills"))?;
 
     let mut b = Builder::new(d);
     if let Some(n) = sub_text(d, &npc, b"FNAM") {

@@ -462,7 +462,7 @@ impl Inventory {
                     t
                 } else {
                     // Another module's items, and Native items not offered new, are only copied from one the player has.
-                    *held.first().map(|&k| &slots[k]).ok_or("this item can't be added")?
+                    *held.first().map(|&k| &slots[k]).ok_or(problem!(CantAdd))?
                 };
                 add.extend(std::iter::repeat_n(template, n - held.len()));
             }
@@ -481,7 +481,7 @@ impl Inventory {
 /// A troop count of a stack. The game sets no limit; the screen keeps to whole numbers up to
 /// `MAX_STACK`, worded so that the screen doesn't show it as the game's cap.
 fn troops(v: &Value, min: i32) -> Result<i32, String> {
-    let n = v.as_i64().ok_or("must be a whole number")?;
+    let n = v.as_i64().ok_or(problem!(Whole))?;
     if n < i64::from(min) {
         return Err(if min > 0 { "a stack needs at least one troop".into() } else { "can't be negative".into() });
     }
@@ -493,15 +493,15 @@ fn troops(v: &Value, min: i32) -> Result<i32, String> {
 
 impl WbBackend {
     fn checked(&self, leaf: usize, v: &Value) -> Result<Field, String> {
-        let f = *self.fields.get(leaf).ok_or("missing value")?;
+        let f = *self.fields.get(leaf).ok_or(problem!(Lost, "missing value"))?;
         match f {
             Field::Int { min, max, .. } => {
                 int_in(v, min.into(), max.into(), "this value")?;
             }
             Field::Float { max, .. } => {
-                let x = v.as_f64().ok_or("must be a number")?;
+                let x = v.as_f64().ok_or(problem!(Number))?;
                 if !(0.0..=max).contains(&x) {
-                    return Err(format!("this value must be between 0 and {max}"));
+                    return Err(format!("this must be a number from 0 to {max}"));
                 }
             }
             Field::Nibble { .. } | Field::Bag { .. } => {
@@ -568,7 +568,7 @@ impl Backend for WbBackend {
             }
         }
         if !items.is_empty() {
-            let inv = self.inventory.as_ref().ok_or("this save has no inventory")?;
+            let inv = self.inventory.as_ref().ok_or(problem!(Lost, "this save has no inventory"))?;
             let slots = inv.apply(&self.raw, &items)?;
             for (k, s) in slots.iter().enumerate() {
                 if *s != slot(&self.raw, inv.at, k) {
@@ -688,10 +688,10 @@ impl Builder<'_> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Mount & Blade: Warband save".into());
+        return Err(problem!(OtherFile, "not a Mount & Blade: Warband save").into());
     }
-    let s = read(d).ok_or("this save's layout isn't one the editor knows (a newer game version or a module that changes the save)")?;
-    let player_troop = s.troops.first().filter(|t| t.gold.is_some()).ok_or("the player's character is missing")?;
+    let s = read(d).ok_or(problem!(Layout, "this save's layout isn't one the editor knows (a newer game version or a module that changes the save)"))?;
+    let player_troop = s.troops.first().filter(|t| t.gold.is_some()).ok_or(problem!(NoPlayer, "the player's character is missing"))?;
     let mut b = Builder { d, editable: HashMap::new(), fields: vec![] };
     let mut view = Map::new();
     view.insert("Save name".into(), json!(s.name));

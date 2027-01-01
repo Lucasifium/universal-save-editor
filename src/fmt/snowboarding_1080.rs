@@ -87,7 +87,7 @@ fn holder(b: &mut Builder, d: &[u8], place: &[&str], at: usize, name: usize) {
 }
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
-    let (_, d) = sram(save, valid).ok_or("not a 1080° Snowboarding save")?;
+    let (_, d) = sram(save, valid).ok_or(problem!(OtherFile, "not a 1080° Snowboarding save"))?;
     let mut b = Builder::new(&d);
     b.inside(save, put);
     b.big_endian = true;

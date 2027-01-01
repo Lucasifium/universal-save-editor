@@ -61,12 +61,12 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Some((at, sizes)) = body(d) else { return Err("not a State of Decay 2 save".into()) };
+    let Some((at, sizes)) = body(d) else { return Err(problem!(OtherFile, "not a State of Decay 2 save").into()) };
     let made = match sizes {
         None => read(d, at, None),
         Some((packed, plain)) => d.get(at..at.saturating_add(packed)).and_then(|b| super::lz4_block(b, plain)).and_then(|open| read(&open, 0, Some(d))),
     };
-    made.ok_or_else(|| "this State of Decay 2 save holds no community or could not be read".into())
+    made.ok_or_else(|| problem!(Missing, "this State of Decay 2 save holds no community or could not be read").into())
 }
 
 /// Puts a changed property list back into the packed file it came from.

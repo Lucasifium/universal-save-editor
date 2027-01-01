@@ -196,7 +196,7 @@ impl Backend for Text {
         // A person's skills were found last to first; new ones are written in order.
         changes.sort_by_key(|c| std::cmp::Reverse(c.0));
         for (leaf, v) in changes {
-            let n = v.as_i64().ok_or("a whole number is needed")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             let text = n.to_string();
             match &self.places[*leaf] {
                 Place::Credits(spans, amount) => {
@@ -463,7 +463,7 @@ impl Reader<'_> {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not an X4: Foundations save".into());
+        return Err(problem!(OtherFile, "not an X4: Foundations save").into());
     }
     let b = text.as_bytes();
     let bad = || "unexpected X4: Foundations save layout".to_string();

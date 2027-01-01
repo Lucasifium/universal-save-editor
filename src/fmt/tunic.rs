@@ -51,11 +51,11 @@ impl Backend for TunicBackend {
                 }
                 continue;
             }
-            let (s, e, is_int) = *self.spans.get(*id).ok_or("couldn't locate an edited value")?;
+            let (s, e, is_int) = *self.spans.get(*id).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             let text = if is_int {
                 int_in(v, i64::MIN as i128, i64::MAX as i128, "this number")?.to_string()
             } else {
-                v.as_str().ok_or("must be text")?.to_string()
+                v.as_str().ok_or(problem!(Text))?.to_string()
             };
             p.add(s, e, text.into_bytes());
         }
@@ -69,14 +69,14 @@ impl Backend for TunicBackend {
         let is_int = match self.spans.get(leaf) {
             Some(s) => s.2,
             None if leaf - self.spans.len() < self.absent.len() => true,
-            None => return Err("missing value".into()),
+            None => return Err(problem!(Lost, "missing value").into()),
         };
         if is_int {
             int_in(v, i64::MIN as i128, i64::MAX as i128, "this number").map(|_| ())
         } else {
-            let t = v.as_str().ok_or("must be text")?;
+            let t = v.as_str().ok_or(problem!(Text))?;
             if t.contains(['\n', '\r', '|']) {
-                return Err("can't hold a line break or a bar".into());
+                return Err(problem!(Letters, "can't hold a line break or a bar").into());
             }
             Ok(())
         }
@@ -89,7 +89,7 @@ impl Backend for TunicBackend {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a TUNIC save".into());
+        return Err(problem!(OtherFile, "not a TUNIC save").into());
     }
     let mut view = Map::new();
     let mut editable = HashMap::new();

@@ -206,25 +206,25 @@ impl B {
 
     fn encode(&self, e: &Entry, v: &Value) -> Result<Vec<u8>, String> {
         let mut body = self.raw[e.body..e.body + 5].to_vec();
-        match e.ty.ok_or("This value can't be changed")? {
-            Ty::F32 => body.extend((v.as_f64().ok_or("Must be a number")? as f32).to_le_bytes()),
-            Ty::I32 => body.extend((v.as_i64().ok_or("Must be a whole number")? as i32).to_le_bytes()),
-            Ty::Bool => body.push(v.as_bool().ok_or("Must be true or false")? as u8),
+        match e.ty.ok_or(problem!(Fixed))? {
+            Ty::F32 => body.extend((v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes()),
+            Ty::I32 => body.extend((v.as_i64().ok_or(problem!(Whole))? as i32).to_le_bytes()),
+            Ty::Bool => body.push(v.as_bool().ok_or(problem!(OnOff))? as u8),
             Ty::Str => {
-                let s = v.as_str().ok_or("Must be text")?;
+                let s = v.as_str().ok_or(problem!(Text))?;
                 write_len(s.len(), &mut body);
                 body.extend(s.as_bytes());
             }
-            Ty::Bolts => return Err("This value can't be changed".into()),
+            Ty::Bolts => return Err(problem!(Fixed).into()),
         }
         Ok(self.finish(e, body))
     }
 
     fn encode_bolts(&self, e: &Entry, changes: &[(usize, &Value)]) -> Result<Vec<u8>, String> {
         let b = &self.raw[e.body..e.end];
-        let mut all = bolts(b).ok_or("This value can't be changed")?;
+        let mut all = bolts(b).ok_or(problem!(Fixed))?;
         for (k, v) in changes {
-            *all.get_mut(*k).ok_or("There is no such bolt")? = v.as_i64().ok_or("Must be a whole number")?;
+            *all.get_mut(*k).ok_or(problem!(NotInGame, "There is no such bolt"))? = v.as_i64().ok_or(problem!(Whole))?;
         }
         let mut body = b[..11].to_vec();
         for n in all {
@@ -257,7 +257,7 @@ impl Backend for B {
             }
             by.insert(*id, v);
             if let Some(at) = id.checked_sub(self.entries.len()).and_then(|i| self.numbers.get(i)) {
-                let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("Must be a whole number")?;
+                let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or(problem!(Whole))?;
                 raw[*at..*at + 4].copy_from_slice(&n.to_le_bytes());
             }
         }
@@ -279,17 +279,17 @@ impl Backend for B {
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if leaf >= BOLT {
-            return if v.as_i64().is_some_and(|n| (0..=TIGHT).contains(&n)) { Ok(()) } else { Err("Must be a whole number from 0 to 8".into()) };
+            return if v.as_i64().is_some_and(|n| (0..=TIGHT).contains(&n)) { Ok(()) } else { Err("this must be a whole number from 0 to 8".into()) };
         }
         match self.kind(leaf) {
             Some(Ty::F32) if v.as_f64().is_some_and(f64::is_finite) => Ok(()),
             Some(Ty::I32) if v.as_i64().is_some_and(|n| i32::try_from(n).is_ok()) => Ok(()),
             Some(Ty::Bool) if v.is_boolean() => Ok(()),
             Some(Ty::Str) if v.is_string() => Ok(()),
-            Some(Ty::F32) => Err("Must be a number".into()),
-            Some(Ty::I32) => Err("Must be a whole number from -2,147,483,648 to 2,147,483,647".into()),
-            Some(Ty::Bool) => Err("Must be true or false".into()),
-            _ => Err("Must be text".into()),
+            Some(Ty::F32) => Err(problem!(Number).into()),
+            Some(Ty::I32) => Err("this must be a whole number from -2,147,483,648 to 2,147,483,647".into()),
+            Some(Ty::Bool) => Err(problem!(OnOff).into()),
+            _ => Err(problem!(Text).into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

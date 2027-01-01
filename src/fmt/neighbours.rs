@@ -39,10 +39,10 @@ fn label(id: &str) -> String {
 }
 
 fn write(d: &mut Vec<u8>, edits: &[(Arc<str>, String)]) -> Result<(), String> {
-    let mut text = open(d).ok_or("not a save of Neighbours From Hell")?;
+    let mut text = open(d).ok_or(problem!(OtherFile, "not a save of Neighbours From Hell"))?;
     for (tag, new) in edits {
-        let (level, attr) = tag.split_once('/').ok_or("no such value")?;
-        let at = value(&text, "level", level, attr).ok_or("no such value")?;
+        let (level, attr) = tag.split_once('/').ok_or(problem!(Lost, "no such value"))?;
+        let at = value(&text, "level", level, attr).ok_or(problem!(Lost, "no such value"))?;
         let new = STATES.iter().find(|s| s.1 == new).map_or(new.as_str(), |s| s.0);
         text.replace_range(at, new);
     }

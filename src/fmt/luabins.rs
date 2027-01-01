@@ -64,14 +64,14 @@ struct P<'a> {
 
 impl P<'_> {
     fn u32(&mut self) -> Result<u32, String> {
-        let b = self.d.get(self.i..self.i + 4).ok_or("unexpected end")?;
+        let b = self.d.get(self.i..self.i + 4).ok_or(problem!(CutOff))?;
         self.i += 4;
         Ok(u32::from_le_bytes(b.try_into().unwrap()))
     }
 
     fn str_body(&mut self) -> Result<String, String> {
         let n = self.u32()? as usize;
-        let b = self.d.get(self.i..self.i + n).ok_or("unexpected end")?;
+        let b = self.d.get(self.i..self.i + n).ok_or(problem!(CutOff))?;
         self.i += n;
         Ok(String::from_utf8_lossy(b).into_owned())
     }
@@ -79,13 +79,13 @@ impl P<'_> {
     /// Read one value; `ptr` is where it goes in the view (None for table keys).
     fn value(&mut self, ptr: Option<&str>) -> Result<Value, String> {
         let start = self.i;
-        let tag = *self.d.get(self.i).ok_or("unexpected end")?;
+        let tag = *self.d.get(self.i).ok_or(problem!(CutOff))?;
         self.i += 1;
         let (v, kind) = match tag {
             b'-' => (Value::Null, None),
             b'0' | b'1' => (Value::Bool(tag == b'1'), Some(Kind::Bool)),
             b'N' => {
-                let b = self.d.get(self.i..self.i + 8).ok_or("unexpected end")?;
+                let b = self.d.get(self.i..self.i + 8).ok_or(problem!(CutOff))?;
                 self.i += 8;
                 let f = f64::from_le_bytes(b.try_into().unwrap());
                 let v = if f.fract() == 0.0 && f.abs() < 9e15 { Value::from(f as i64) } else { num(f) };
@@ -95,7 +95,7 @@ impl P<'_> {
             b'T' => {
                 self.depth += 1;
                 if self.depth > 250 {
-                    return Err("tables nested too deeply".into());
+                    return Err(problem!(Layout, "tables nested too deeply").into());
                 }
                 let n = self.u32()? as usize + self.u32()? as usize;
                 let mut map = Map::new();
@@ -113,7 +113,7 @@ impl P<'_> {
                 self.depth -= 1;
                 return Ok(Value::Object(map));
             }
-            _ => return Err(format!("unknown value tag {tag:#x}")),
+            _ => return Err(problem!(Layout, fmt "unknown value tag {tag:#x}")),
         };
         if let (Some(p), Some(kind)) = (ptr, kind) {
             self.editable.insert(p.to_string(), self.spans.len());
@@ -182,10 +182,10 @@ impl Backend for LuabinsBackend {
                 continue;
             }
             let bytes = match (s.kind, v) {
-                (Kind::Num, Value::Number(n)) => [&[b'N'][..], &n.as_f64().ok_or("bad number")?.to_le_bytes()].concat(),
+                (Kind::Num, Value::Number(n)) => [&[b'N'][..], &n.as_f64().ok_or(problem!(Damaged, "bad number"))?.to_le_bytes()].concat(),
                 (Kind::Bool, Value::Bool(b)) => vec![if *b { b'1' } else { b'0' }],
                 (Kind::Str, Value::String(t)) => [&[b'S'][..], &(t.len() as u32).to_le_bytes(), t.as_bytes()].concat(),
-                _ => return Err("this value has to keep its type".into()),
+                _ => return Err(problem!(Kind, "this value has to keep its type").into()),
             };
             p.add(s.start, s.end, bytes);
         }
@@ -202,9 +202,9 @@ impl Backend for LuabinsBackend {
                 Some(&(lo, hi)) => {
                     let f = n.as_f64().unwrap_or(f64::NAN);
                     if f.fract() != 0.0 && f.is_finite() {
-                        Err("must be a whole number".into())
+                        Err(problem!(Whole).into())
                     } else if f < lo as f64 || f > hi as f64 || f.is_nan() {
-                        Err(format!("must be between {lo} and {hi}"))
+                        Err(format!("this must be a number from {lo} to {hi}"))
                     } else {
                         Ok(())
                     }
@@ -212,7 +212,7 @@ impl Backend for LuabinsBackend {
                 None => Ok(()),
             },
             (Kind::Bool, Value::Bool(_)) | (Kind::Str, Value::String(_)) => Ok(()),
-            _ => Err("this value has to keep its type".into()),
+            _ => Err(problem!(Kind, "this value has to keep its type").into()),
         }
     }
 
@@ -255,7 +255,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         root.insert(key, v);
     }
     if p.i != d.len() {
-        return Err("unexpected data after the game state".into());
+        return Err(problem!(Layout, "unexpected data after the game state").into());
     }
     // Unwrap a single table so its fields become the top-level sections.
     let (mut view, mut editable): (Value, HashMap<String, usize>) = match root.into_iter().next() {

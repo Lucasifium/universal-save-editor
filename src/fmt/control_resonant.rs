@@ -57,10 +57,10 @@ fn sign(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a CONTROL Resonant save".into());
+        return Err(problem!(OtherFile, "Not a CONTROL Resonant save").into());
     }
     if le32_or_0(d, 12) != super::sums::crc32(&d[16..]) {
-        return Err("This CONTROL Resonant save is damaged (its checksum is wrong)".into());
+        return Err(problem!(Checksum, "This CONTROL Resonant save is damaged (its checksum is wrong)").into());
     }
     let mut b = Builder::new(d);
     let start = NUMBERS + 4;
@@ -73,7 +73,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This CONTROL Resonant save holds nothing to edit yet".into());
+        return Err(problem!(Nothing, "This CONTROL Resonant save holds nothing to edit yet").into());
     }
     let rest = start + 16 * count;
     b.info(&["Upgrades", "World level"], size_at(d, rest).and_then(|n| size_at(d, rest + 4 + 9 * n)).unwrap_or(0));

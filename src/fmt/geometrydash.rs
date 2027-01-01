@@ -157,21 +157,21 @@ fn unescape(s: &str) -> String {
 
 impl GdBackend {
     fn text_for(&self, leaf: usize, v: &Value) -> Result<String, String> {
-        let s = self.spans.get(leaf).ok_or("unknown value")?;
+        let s = self.spans.get(leaf).ok_or(problem!(NotInGame))?;
         Ok(match (s.kind, v) {
             (Kind::Int, Value::Number(n)) if n.is_i64() => n.to_string(),
-            (Kind::Int, _) => return Err("must be a whole number".into()),
+            (Kind::Int, _) => return Err(problem!(Whole).into()),
             (Kind::Real, Value::Number(n)) => {
-                let f = n.as_f64().ok_or("must be a number")?;
+                let f = n.as_f64().ok_or(problem!(Number))?;
                 if !f.is_finite() {
-                    return Err("must be a number".into());
+                    return Err(problem!(Number).into());
                 }
                 n.to_string()
             }
-            (Kind::Real, _) => return Err("must be a number".into()),
+            (Kind::Real, _) => return Err(problem!(Number).into()),
             (Kind::Str, Value::Number(n)) if text_to_value(&s.orig).is_number() => {
                 if n.is_f64() && !s.orig.contains('.') {
-                    return Err("must be a whole number".into());
+                    return Err(problem!(Whole).into());
                 }
                 n.to_string()
             }
@@ -267,12 +267,12 @@ struct P<'a> {
 impl<'a> P<'a> {
     fn tag(&mut self) -> Result<Tag<'a>, String> {
         let rest = &self.s[self.i..];
-        let off = rest.find('<').ok_or("unexpected end of the list")?;
+        let off = rest.find('<').ok_or(problem!(CutOff, "unexpected end of the list"))?;
         if !rest[..off].trim().is_empty() {
-            return Err("unexpected text in the list".into());
+            return Err(problem!(Layout, "unexpected text in the list").into());
         }
         let start = self.i + off;
-        let len = self.s[start..].find('>').ok_or("unclosed tag")?;
+        let len = self.s[start..].find('>').ok_or(problem!(Damaged, "unclosed tag"))?;
         let inner = &self.s[start + 1..start + len];
         let close = inner.starts_with('/');
         let empty = inner.ends_with('/');
@@ -284,7 +284,7 @@ impl<'a> P<'a> {
     /// The text up to `</name>`, and the end of that closing tag.
     fn text(&mut self, name: &str) -> Result<(&'a str, usize), String> {
         let close = format!("</{name}>");
-        let at = self.s[self.i..].find(&close).ok_or("unclosed value")?;
+        let at = self.s[self.i..].find(&close).ok_or(problem!(Damaged, "unclosed value"))?;
         let t = &self.s[self.i..self.i + at];
         self.i += at + close.len();
         Ok((t, self.i))
@@ -293,14 +293,14 @@ impl<'a> P<'a> {
     fn dict(&mut self, ptr: &str) -> Result<Value, String> {
         self.depth += 1;
         if self.depth > 200 {
-            return Err("the list is nested too deeply".into());
+            return Err(problem!(Layout, "the list is nested too deeply").into());
         }
         let mut map = Map::new();
         loop {
             let t = self.tag()?;
             if t.close {
                 if !matches!(t.name, "d" | "dict") {
-                    return Err("unexpected closing tag".into());
+                    return Err(problem!(Layout, "unexpected closing tag").into());
                 }
                 if ptr == KEEPER {
                     self.keeper.end = t.start;
@@ -349,7 +349,7 @@ impl<'a> P<'a> {
             "i" | "integer" => Kind::Int,
             "r" | "real" => Kind::Real,
             "s" | "string" => Kind::Str,
-            _ => return Err(format!("unknown value tag <{}>", t.name)),
+            _ => return Err(problem!(Layout, fmt "unknown value tag <{}>", t.name)),
         };
         let (raw, end) = if t.empty { ("", t.end) } else { self.text(t.name)? };
         let text = unescape(raw);
@@ -409,18 +409,18 @@ fn icons(root: &mut Value, p: &mut P) -> Vec<Icons> {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a Geometry Dash list".into());
+        return Err(problem!(OtherFile, "not a Geometry Dash list").into());
     }
-    let start = text.find("<plist").ok_or("not a Geometry Dash list")?;
+    let start = text.find("<plist").ok_or(problem!(OtherFile, "not a Geometry Dash list"))?;
     let mut p = P { s: text, i: start, spans: vec![], editable: HashMap::new(), depth: 0, keeper: Keeper::default() };
     let plist = p.tag()?;
     if plist.name != "plist" {
-        return Err("not a Geometry Dash list".into());
+        return Err(problem!(OtherFile, "not a Geometry Dash list").into());
     }
     let mut root = p.value("")?;
     let end = p.tag()?;
     if !(end.close && end.name == "plist") || !text[p.i..].trim().is_empty() {
-        return Err("unexpected text after the list".into());
+        return Err(problem!(Layout, "unexpected text after the list").into());
     }
     let icons = icons(&mut root, &mut p);
     let backend = GdBackend { raw: text.as_bytes().to_vec(), spans: p.spans, icons, keeper: p.keeper, short: text.contains("<k>") };

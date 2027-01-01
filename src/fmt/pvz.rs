@@ -78,7 +78,7 @@ const PLACES: [&str; 4] = ["Zen Garden", "Mushroom Garden", "Wheel Barrow", "Aqu
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Plants vs. Zombies profile".into());
+        return Err(problem!(OtherFile, "not a Plants vs. Zombies profile").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Adventure", "Current level (1–50)"], 4, Kind::U32, 1, open_to(999));

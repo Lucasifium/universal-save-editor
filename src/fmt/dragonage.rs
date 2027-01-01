@@ -147,11 +147,11 @@ fn creature(g: &Gff4, b: &mut Builder, base: &[&str], c: St, ed: Edition) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let ed = edition(d).ok_or("not a Dragon Age save")?;
+    let ed = edition(d).ok_or(problem!(OtherFile, "not a Dragon Age save"))?;
     let g = Gff4::open(d, b"SAVE")?;
     let root = g.root();
-    let party = g.child(root, 16003).filter(|&p| g.label(p) == b"PRTY").ok_or("no party in this save")?;
-    let player = g.child(root, 16002).and_then(|p| g.child(p, 16208)).ok_or("no player in this save")?;
+    let party = g.child(root, 16003).filter(|&p| g.label(p) == b"PRTY").ok_or(problem!(Missing, "no party in this save"))?;
+    let player = g.child(root, 16002).and_then(|p| g.child(p, 16208)).ok_or(problem!(NoPlayer, "no player in this save"))?;
     let mut b = Builder::new(d);
 
     if let Some(c) = g.child(root, 16000) {
@@ -164,7 +164,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&["Party", "Campaign"], if awakening { format!("Awakening ({camp})") } else { camp });
         }
     }
-    let (at, kind) = g.num(party, 16212).ok_or("no party money")?;
+    let (at, kind) = g.num(party, 16212).ok_or(problem!(Missing, "no party money"))?;
     b.ranged(&["Party", "Money (copper)"], at, kind, 0, i32::MAX as i64);
     if let Some(n) = g.value(party, 16226) {
         b.info(&["Party", "Backpack size"], n as i64);

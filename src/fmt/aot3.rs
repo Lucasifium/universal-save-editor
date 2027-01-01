@@ -95,7 +95,7 @@ fn decrypt(d: &[u8]) -> Option<Vec<u8>> {
 fn encrypt(tag: usize, plain: &[u8], size: usize) -> Result<Vec<u8>, String> {
     let len = plain.len();
     if len.checked_add(12).is_none_or(|n| n > size) {
-        return Err("The edited data no longer fits in this save file".into());
+        return Err(problem!(WontFit, "The edited data no longer fits in this save file").into());
     }
     let aes = cipher();
     let mut prev = IV[(len + 1) & 0xff];
@@ -231,9 +231,9 @@ fn game_exponents(json: Vec<u8>) -> Vec<u8> {
 
 /// The file again, from the original file and the edited JSON text of `open`.
 pub fn close(original: &[u8], edited: &[u8]) -> Result<Vec<u8>, String> {
-    let (tag, full) = plain_json(original).ok_or("This is not an Attack on Titan 3 save file")?;
+    let (tag, full) = plain_json(original).ok_or(problem!(OtherFile, "This is not an Attack on Titan 3 save file"))?;
     let mut rest: Value = serde_json::from_slice(edited).map_err(|e| e.to_string())?;
-    let top = rest.get_mut(0).and_then(Value::as_object_mut).ok_or("This is not an Attack on Titan 3 save file")?;
+    let top = rest.get_mut(0).and_then(Value::as_object_mut).ok_or(problem!(OtherFile, "This is not an Attack on Titan 3 save file"))?;
     if let Some(Value::Object(tabs)) = top.get(VIEW_ITEMS) {
         let mut counts = match full.pointer(&format!("/0/{ITEMS}")) {
             Some(Value::Object(m)) => m.clone(),

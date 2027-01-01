@@ -103,7 +103,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if missions.is_empty() {
-        return Err("no mission was played yet".into());
+        return Err(problem!(Missing, "no mission was played yet").into());
     }
     for (name, group) in [("Difficulty", difficulty), ("Missions", missions), ("Totals", totals)] {
         if !group.is_empty() {

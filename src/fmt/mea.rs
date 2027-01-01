@@ -79,7 +79,7 @@ struct Bits<'a> {
 impl Bits<'_> {
     fn u(&mut self, n: usize) -> Result<u64, String> {
         if self.p.saturating_add(n) > self.len {
-            return Err("the save ends too soon".into());
+            return Err(problem!(CutOff, "the save ends too soon").into());
         }
         let mut v = 0u64;
         for i in 0..n {
@@ -94,7 +94,7 @@ impl Bits<'_> {
     }
     fn skip(&mut self, n: usize) -> Result<(), String> {
         if self.p.saturating_add(n) > self.len {
-            return Err("the save ends too soon".into());
+            return Err(problem!(CutOff, "the save ends too soon").into());
         }
         self.p += n;
         Ok(())
@@ -108,13 +108,13 @@ impl Bits<'_> {
         let l = self.u(n)? as usize;
         let end = self.p + l;
         if end > self.len {
-            return Err("a section runs past the end of the save".into());
+            return Err(problem!(CutOff, "a section runs past the end of the save").into());
         }
         Ok(end)
     }
     fn end(&mut self, end: usize) -> Result<(), String> {
         if self.p != end {
-            return Err("a section isn't the length it says".into());
+            return Err(problem!(Damaged, "a section isn't the length it says").into());
         }
         Ok(())
     }
@@ -124,7 +124,7 @@ impl Bits<'_> {
     }
     fn skip_save_magic(&mut self) -> Result<(), String> {
         if self.u(64)? != SAVE_MAGIC {
-            return Err("not a Mass Effect: Andromeda save (data magic)".into());
+            return Err(problem!(OtherFile, "not a Mass Effect: Andromeda save (data magic)").into());
         }
         if self.u(1)? == 1 {
             self.skip(27)?;
@@ -200,7 +200,7 @@ fn read_meta(m: &[u8]) -> Vec<(String, String)> {
 }
 
 fn walk(d: &[u8]) -> Result<Walk, String> {
-    let ((ms, ml), (ds, dl)) = blocks(d).ok_or("not a Mass Effect: Andromeda save")?;
+    let ((ms, ml), (ds, dl)) = blocks(d).ok_or(problem!(OtherFile, "not a Mass Effect: Andromeda save"))?;
     let meta = read_meta(&d[ms + 4..ms + ml]);
     let mut r = Bits { d, base: ds + 4, len: (dl - 4) * 8, p: 0 };
 
@@ -210,7 +210,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     r.string()?; // save file name
     let (game_version, save_version) = (r.u(16)?, r.u(16)?);
     if game_version != 3 || !(20..=22).contains(&save_version) || r.u(16)? != 10 || r.u(16)? != 0 {
-        return Err("this version of the save isn't supported".into());
+        return Err(problem!(Version, "this version of the save isn't supported").into());
     }
     r.skip(32)?;
     r.string()?; // level name
@@ -230,7 +230,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     }
     r.skip(128)?; // level hash
     if r.u(20)? != 0 {
-        return Err("this save has a section that isn't supported".into());
+        return Err(problem!(Layout, "this save has a section that isn't supported").into());
     }
     let u3 = r.u(16)?;
     if u3 >= 5 {
@@ -245,7 +245,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     let e = r.frame(if save_version >= 18 { 24 } else { 6 })?;
     r.p = e;
     if r.u(26)? as usize != here {
-        return Err("the save's agent table isn't where it should be".into());
+        return Err(problem!(Layout, "the save's agent table isn't where it should be").into());
     }
     let agent_bulk = r.u(32)? as usize;
     let (bulk_start, bulk_end) = (r.p, r.p + agent_bulk);
@@ -262,7 +262,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     let e = r.frame(24)?; // entity table
     r.p = e;
     if r.p != frame_position {
-        return Err("the save's agent list isn't where it should be".into());
+        return Err(problem!(Layout, "the save's agent list isn't where it should be").into());
     }
     let e = r.frame(24)?;
     let party_hash = u64::from(djb("MEPartyManagerSaveGameAgent"));
@@ -275,13 +275,13 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
         }
     }
     r.end(e)?;
-    let party = party.ok_or("the save has no party data")?;
+    let party = party.ok_or(problem!(Missing, "the save has no party data"))?;
     let at = offsets.iter().find(|(i, _)| *i == party).map(|(_, o)| o[3]).unwrap_or(0);
     if at == 0 {
         return Ok(Walk { meta, members: vec![] });
     }
     if at < bulk_start || at > bulk_end {
-        return Err("the party data isn't where it should be".into());
+        return Err(problem!(Layout, "the party data isn't where it should be").into());
     }
 
     // PartyManagerAgent, part 4: the squad.
@@ -293,7 +293,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     }
     let version = r.u(32)?;
     if !(11..=12).contains(&version) {
-        return Err(format!("squad data version {version} isn't supported"));
+        return Err(problem!(Version, fmt "squad data version {version} isn't supported"));
     }
     for _ in 0..r.u(16)? {
         let e = r.frame(24)?;
@@ -333,7 +333,7 @@ fn member(q: &mut Bits, m: &mut Member) -> Result<(), String> {
     q.skip_save_magic()?;
     let base_version = q.u(32)?;
     if !(1..=11).contains(&base_version) {
-        return Err("party member data version isn't supported".into());
+        return Err(problem!(Version, "party member data version isn't supported").into());
     }
     let version = if base_version >= 11 { q.u(16)? } else if base_version >= 8 { 9 } else { 4 };
     let e = q.frame(24)?; // unknown component
@@ -446,11 +446,11 @@ fn int_field(b: &mut Builder, path: &[&str], at: usize, bias: i64, lo: i64, hi: 
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let ((ms, ml), (ds, dl)) = blocks(d).ok_or("not a Mass Effect: Andromeda save")?;
+    let ((ms, ml), (ds, dl)) = blocks(d).ok_or(problem!(OtherFile, "not a Mass Effect: Andromeda save"))?;
     if u32::from_le_bytes(d[ms..ms + 4].try_into().unwrap()) != crc32(&d[ms + 4..ms + ml], CRC_SEED)
         || u32::from_le_bytes(d[ds..ds + 4].try_into().unwrap()) != crc32(&d[ds + 4..ds + dl], CRC_SEED)
     {
-        return Err("the save's checksum is wrong (damaged file?)".into());
+        return Err(problem!(Checksum, "the save's checksum is wrong (damaged file?)").into());
     }
     let w = walk(d)?;
     let mut b = Builder::new(d);

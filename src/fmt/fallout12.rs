@@ -693,7 +693,7 @@ fn pc_ok(d: &[u8], at: usize) -> bool {
 }
 
 fn layout(d: &[u8]) -> Result<Layout, String> {
-    if version(d).ok_or("not a Fallout SAVE.DAT")? == 1 {
+    if version(d).ok_or(problem!(OtherFile, "not a Fallout SAVE.DAT"))? == 1 {
         return layout_of(d, false);
     }
     // Fallout begins in 2161 and Fallout 2 in 2241.
@@ -711,12 +711,12 @@ fn layout_of(d: &[u8], f2: bool) -> Result<Layout, String> {
             let len = 4 * n + extra;
             (d.get(end..end + len)? == d.get(start..start + len)?).then_some((n, maps, end + len))
         })
-        .ok_or("couldn't find the global variables")?;
+        .ok_or(problem!(Missing, "couldn't find the global variables"))?;
     let player = after_maps;
     let d_ = d;
-    let (pid, inv_len) = (i32_be_at(d, player + 44).ok_or("short file")?, i32_be_at(d, player + 72).ok_or("short file")?);
+    let (pid, inv_len) = (i32_be_at(d, player + 44).ok_or(problem!(CutOff, "short file"))?, i32_be_at(d, player + 72).ok_or(problem!(CutOff, "short file"))?);
     if pid != 0x0100_0000 || !(0..1000).contains(&inv_len) {
-        return Err("the player object isn't where it should be".into());
+        return Err(problem!(NoPlayer, "the player object isn't where it should be").into());
     }
     let proto_len = if f2 { 376 } else { 372 };
     let kill_n = if f2 { 19 } else { 15 };
@@ -761,7 +761,7 @@ fn layout_of(d: &[u8], f2: bool) -> Result<Layout, String> {
         hits.dedup();
         match hits.as_slice() {
             [pc] => (*pc, *pc + 20),
-            [] => return Err("couldn't find the level and experience".into()),
+            [] => return Err(problem!(Missing, "couldn't find the level and experience").into()),
             _ => return Err("the level and experience could be in more than one place".into()),
         }
     } else {
@@ -778,7 +778,7 @@ fn layout_of(d: &[u8], f2: bool) -> Result<Layout, String> {
                 break;
             }
         }
-        found.ok_or("couldn't find the level and experience")?
+        found.ok_or(problem!(Missing, "couldn't find the level and experience"))?
     };
     Ok(Layout { f2, globals, maps, player, items, ambiguous, proto, kills, tags, perks, pc, traits })
 }

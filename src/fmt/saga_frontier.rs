@@ -42,7 +42,7 @@ fn choices(ids: std::ops::Range<usize>) -> Vec<(String, u64)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a SaGa Frontier save".into());
+        return Err(problem!(OtherFile, "not a SaGa Frontier save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

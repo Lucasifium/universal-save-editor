@@ -100,7 +100,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let start = people(d).ok_or("not a Jagged Alliance save")?;
+    let start = people(d).ok_or(problem!(OtherFile, "not a Jagged Alliance save"))?;
     let mut b = Builder::new(d);
     let day = d.get(start + DAY..start + DAY + 4).map(|n| u32::from_le_bytes([n[0], n[1], n[2], n[3]]));
     if let Some(day) = day.filter(|n| (1..10_000).contains(n)) {

@@ -50,7 +50,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let open = open(d).ok_or("not a Gun Metal save")?;
+    let open = open(d).ok_or(problem!(OtherFile, "not a Gun Metal save"))?;
     let mut b = Builder::new(&open);
     b.inside(d, |outer, open| turn(open, &key(outer)));
     let name: Vec<u16> = open[..0x80].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|c| *c != 0).collect();

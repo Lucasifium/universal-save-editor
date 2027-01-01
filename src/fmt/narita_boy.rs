@@ -18,7 +18,7 @@ struct Slots {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !d.windows(18).take(400).any(|w| w == b"GlobalSaveGameData") {
-        return Err("not a Narita Boy save".into());
+        return Err(problem!(OtherFile, "not a Narita Boy save").into());
     }
     let inner = nrbf::parse(d)?;
     let (mut view, mut editable, mut places) = (Map::new(), vec![], vec![]);
@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if view.is_empty() {
-        return Err("no started game in this save".into());
+        return Err(problem!(Missing, "no started game in this save").into());
     }
     let editable: std::collections::HashMap<String, usize> = editable.into_iter().collect();
     Ok(TreeDoc::new(view.into(), editable, KIND, Box::new(Slots { inner, places })))
@@ -66,7 +66,7 @@ impl Backend for Slots {
         match v {
             Value::Bool(_) => Ok(()),
             _ if v.as_i64().is_some_and(|n| (1..=MOST_HEALTH).contains(&n)) => Ok(()),
-            _ => Err(format!("must be between 1 and {MOST_HEALTH}")),
+            _ => Err(format!("this must be a number from 1 to {MOST_HEALTH}")),
         }
     }
 

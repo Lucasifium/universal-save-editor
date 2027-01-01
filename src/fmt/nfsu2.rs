@@ -97,7 +97,7 @@ pub fn looks_gamecube(d: &[u8]) -> bool {
 
 pub fn parse_gamecube(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_gamecube(d) {
-        return Err("This is not a Need for Speed: Underground 2 save.".into());
+        return Err(problem!(OtherFile, "This is not a Need for Speed: Underground 2 save").into());
     }
     let mut b = Builder::new(d);
     b.big_endian = true;
@@ -122,7 +122,7 @@ pub fn looks_ps2(d: &[u8]) -> bool {
 
 pub fn parse_ps2(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_ps2(d) {
-        return Err("This is not a Need for Speed: Underground 2 save.".into());
+        return Err(problem!(OtherFile, "This is not a Need for Speed: Underground 2 save").into());
     }
     let mut b = Builder::new(d);
     // The name of the profile is also part of the save's name on the card, so it stays.
@@ -154,13 +154,13 @@ fn name_of(d: &[u8]) -> String {
 
 fn check_name(s: &str) -> Result<(), String> {
     if s.is_empty() {
-        return Err("The name cannot be empty".into());
+        return Err(problem!(Empty).into());
     }
     if s.chars().count() > NAME_LEN - 1 {
-        return Err(format!("The name can have at most {} characters", NAME_LEN - 1));
+        return Err(format!("a name can have {} letters at most", NAME_LEN - 1));
     }
     if s.chars().any(|c| (c as u32) > 0xFF || (c as u32) < 0x20) {
-        return Err("The name can only use Latin-1 characters".into());
+        return Err(problem!(Letters, "The name can only use Latin-1 characters").into());
     }
     Ok(())
 }
@@ -173,10 +173,10 @@ impl Backend for B {
         let mut p = Patches::default();
         for (id, v) in changes {
             if *id == 0 {
-                let n = v.as_u64().ok_or("Must be a whole number")?;
+                let n = v.as_u64().ok_or(problem!(Whole))?;
                 p.add(MONEY, MONEY + 4, (n as u32).to_le_bytes().to_vec());
             } else {
-                let s = v.as_str().ok_or("Must be text")?;
+                let s = v.as_str().ok_or(problem!(Text))?;
                 check_name(s)?;
                 let mut field = vec![0u8; NAME_LEN];
                 for (i, c) in s.chars().enumerate() {
@@ -186,17 +186,17 @@ impl Backend for B {
             }
         }
         let mut out = p.apply(&self.0)?;
-        fix_checksums(&mut out).ok_or("The save's header does not match its size")?;
+        fix_checksums(&mut out).ok_or(problem!(Damaged, "The save's header does not match its size"))?;
         Ok(out)
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if leaf == 0 {
             return match v.as_u64() {
                 Some(n) if n <= i32::MAX as u64 => Ok(()),
-                _ => Err("Must be a whole number from 0 to 2,147,483,647".into()),
+                _ => Err("this must be a whole number from 0 to 2,147,483,647".into()),
             };
         }
-        check_name(v.as_str().ok_or("Must be text")?)
+        check_name(v.as_str().ok_or(problem!(Text))?)
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())

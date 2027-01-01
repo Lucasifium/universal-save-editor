@@ -101,7 +101,7 @@ impl Rules for Homes {
         let new = v.as_str().map_or_else(|| v.to_string(), str::to_string);
         let is_base = labels(view).contains(&new);
         if ptr.starts_with("/Soldiers/") && ptr.ends_with("/base") && ptr.matches('/').count() == 3 {
-            return if is_base { Ok(()) } else { Err("pick one from the list".into()) };
+            return if is_base { Ok(()) } else { Err(problem!(PickOne).into()) };
         }
         let Some(base) = renamed(ptr) else { return Ok(()) };
         let names: Vec<String> = view["bases"].as_array().into_iter().flatten().map(base_name).collect();
@@ -144,7 +144,7 @@ fn present(mut data: Value) -> Value {
 
 fn restore(view: &Value) -> Result<Value, String> {
     let mut data = view.clone();
-    let root = data.as_object_mut().ok_or("not an OpenXcom save")?;
+    let root = data.as_object_mut().ok_or(problem!(OtherFile, "not an OpenXcom save"))?;
     if let Some(Value::Object(m)) = root.get("funds").cloned() {
         let mut f: Vec<Value> = match m.get("Earlier months") {
             Some(Value::Array(a)) => a.clone(),
@@ -176,19 +176,19 @@ fn restore(view: &Value) -> Result<Value, String> {
             }
         }
     }
-    if rest.is_empty() { Ok(data) } else { Err("a soldier is in a base that isn't in the save".into()) }
+    if rest.is_empty() { Ok(data) } else { Err(problem!(Lost, "a soldier is in a base that isn't in the save").into()) }
 }
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not an OpenXcom save".into());
+        return Err(problem!(OtherFile, "not an OpenXcom save").into());
     }
     let t = text.trim_start_matches('\u{feff}');
-    let at = t.find("\n---\n").ok_or("no data document")? + 1;
+    let at = t.find("\n---\n").ok_or(problem!(Missing, "no data document"))? + 1;
     let header = t[..at].to_string();
     let data: Value = serde_yaml::from_str(&t[at + 4..]).map_err(|e| e.to_string())?;
     if !data.is_object() {
-        return Err("not an OpenXcom save".into());
+        return Err(problem!(OtherFile, "not an OpenXcom save").into());
     }
     let view = present(data);
     let mut editable = HashMap::new();

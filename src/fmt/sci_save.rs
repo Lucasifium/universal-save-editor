@@ -263,13 +263,13 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let game = game(d).ok_or("not a Gabriel Knight save")?;
-    let (inner, _) = unpack(d).ok_or("the save is cut short or damaged")?;
-    let heap = Heap::read(&inner, game.head).ok_or("the game's memory was not found in this save")?;
+    let game = game(d).ok_or(problem!(OtherFile, "not a Gabriel Knight save"))?;
+    let (inner, _) = unpack(d).ok_or(problem!(CutOff))?;
+    let heap = Heap::read(&inner, game.head).ok_or(problem!(Missing, "the game's memory was not found in this save"))?;
     let named: Vec<(&str, u16, usize, usize)> = heap.order.iter().filter_map(|b| Some((heap.name(*b)?, b.0, b.1, b.2))).collect();
     let mut holders = vec![("Not found yet".to_string(), NOBODY), ("Used up".to_string(), GONE)];
     for (object, shown) in game.people {
-        let person = named.iter().find(|n| n.0 == *object).ok_or("the player is missing from this save")?;
+        let person = named.iter().find(|n| n.0 == *object).ok_or(problem!(NoPlayer, "the player is missing from this save"))?;
         holders.push((shown.to_string(), u64::from(person.1)));
     }
     let mut b = Builder::new(&inner);

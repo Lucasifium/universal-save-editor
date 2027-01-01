@@ -74,7 +74,7 @@ pub fn find(d: &[u8], accounts: &[u32]) -> Option<(u32, Vec<u8>)> {
 
 pub fn encrypt(plain: &[u8], account: u32, seed: u32) -> Result<Vec<u8>, String> {
     if plain.len() != SIZE - 4 {
-        return Err("not a Samurai Warriors 5 save".into());
+        return Err(problem!(OtherFile, "not a Samurai Warriors 5 save").into());
     }
     let mut p = plain.to_vec();
     let n = p.len();
@@ -104,7 +104,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !valid(d) {
-        return Err("not a Samurai Warriors 5 save".into());
+        return Err(problem!(OtherFile, "not a Samurai Warriors 5 save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Resources", "Gold"], 0xD4, Kind::U32, 0, 9_999_999);

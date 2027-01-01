@@ -78,7 +78,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    build(d).ok_or_else(|| "not a Secret of Mana (2018) save".to_string())
+    build(d).ok_or_else(|| problem!(OtherFile, "not a Secret of Mana (2018) save").to_string())
 }
 
 fn build(d: &[u8]) -> Option<TreeDoc> {

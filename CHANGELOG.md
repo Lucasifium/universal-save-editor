@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Error messages are now in your language. They say what you can do next, and what the editor found wrong in the file follows under "Details".
+- A save packed with a game's own compression library, such as one from Atomic Heart or Palworld, no longer opens as raw bytes when that library isn't found. The editor says which file is missing and where your games keep it, and lets you choose it. Animal Crossing: New Horizons saves without their header file work the same way.
+
 ## 1.2.2
 
 > Highest values on about 200 game screens, and fixes for saves that opened without their screen

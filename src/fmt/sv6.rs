@@ -235,16 +235,16 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
 }
 
 pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
-    let tail = tail_at(data).ok_or("the park data has the wrong size")?;
+    let tail = tail_at(data).ok_or(problem!(Damaged, "the park data has the wrong size"))?;
     let mut inner = data.to_vec();
-    let cash = u32_at(&inner, tail + CASH).ok_or("short park data")?;
+    let cash = u32_at(&inner, tail + CASH).ok_or(problem!(CutOff, "short park data"))?;
     inner[tail + CASH..tail + CASH + 4].copy_from_slice(&scramble(cash).to_le_bytes());
     if inner == **p.original {
         return Ok((*p.file).clone());
     }
-    let before = tail_at(&p.original).ok_or("the park data has the wrong size")?;
+    let before = tail_at(&p.original).ok_or(problem!(Damaged, "the park data has the wrong size"))?;
     if loan_hash(&p.original, before) == u32_at(&p.original, before + LOAN_HASH) {
-        let hash = loan_hash(&inner, tail).ok_or("short park data")?;
+        let hash = loan_hash(&inner, tail).ok_or(problem!(CutOff, "short park data"))?;
         inner[tail + LOAN_HASH..tail + LOAN_HASH + 4].copy_from_slice(&hash.to_le_bytes());
     }
     let packed = rle_encode(&inner);
@@ -262,7 +262,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let t = tail_at(d).ok_or("not a RollerCoaster Tycoon 2 save")?;
+    let t = tail_at(d).ok_or(problem!(OtherFile, "not a RollerCoaster Tycoon 2 save"))?;
     let mut b = Builder::new(d);
     let money = |b: &mut Builder, name: &str, at: usize, hi: i64| {
         b.ranged(&["Park", name], t + at, Kind::TenthsI32, -100_000, hi);

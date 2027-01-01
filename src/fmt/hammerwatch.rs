@@ -88,12 +88,12 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (root, _) = entries(d, 0, 0).ok_or("not a Hammerwatch save")?;
+    let (root, _) = entries(d, 0, 0).ok_or(problem!(OtherFile, "not a Hammerwatch save"))?;
     let mut b = Builder::new(d);
     if let Some(at) = place(&root, d, "difficulty", 6) {
         b.named(&["Game", "Difficulty"], at, Kind::I32, &DIFFICULTIES);
     }
-    let found = root.iter().find(|e| e.0 == "players").map(|e| e.1).filter(|p| d.get(*p) == Some(&1)).ok_or("the save has no players")?;
+    let found = root.iter().find(|e| e.0 == "players").map(|e| e.1).filter(|p| d.get(*p) == Some(&1)).ok_or(problem!(NoPlayer, "the save has no players"))?;
     let mut at = found + 5;
     let mut seen: Vec<String> = vec![];
     for _ in 0..size(d, found + 1).unwrap_or(0).min(16) {

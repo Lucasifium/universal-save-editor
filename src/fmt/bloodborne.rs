@@ -143,9 +143,9 @@ fn add_item(out: &mut [u8], name: usize, place: usize, id: u32, count: u32) -> R
     let (counter, last) = (name + BOXES[place].0, name + BOXES[place].1);
     let first = counter + 4;
     let order = le32_or_0(out, last).saturating_add(1);
-    let sort = addable().find(|a| a.id == id).ok_or("This item can't be added.")?.sort;
+    let sort = addable().find(|a| a.id == id).ok_or(problem!(CantAdd))?.sort;
     let at = (0..SLOTS).map(|i| first + i * 16).find(|&at| le32_or_0(out, at) == 0 && le32_or_0(out, at + 4) == u32::MAX);
-    let Some(at) = at.filter(|_| order < 0x1000) else { return Err("There's no room for another item.".into()) };
+    let Some(at) = at.filter(|_| order < 0x1000) else { return Err(problem!(NoRoom, "There's no room for another item").into()) };
     for (i, v) in [0xB000_0000 | id, 0x4000_0000 | id, count, sort << 12 | order].into_iter().enumerate() {
         put(out, at + 4 * i, v);
     }
@@ -175,13 +175,13 @@ fn set_level(out: &mut [u8], at: usize, level: u32) -> Result<(), String> {
 
 /// Adds the items that were at 0 and sets the weapon levels.
 fn apply(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
-    let name = name_at(out).ok_or("not a Bloodborne save")?;
+    let name = name_at(out).ok_or(problem!(OtherFile, "not a Bloodborne save"))?;
     for (tag, value) in chosen {
         let mut t = tag.split(':');
         let kind = t.next().unwrap_or_default();
         let mut n = || t.next().and_then(|x| x.parse::<usize>().ok()).unwrap_or_default();
         let (a, b) = (n(), n());
-        let value: u32 = value.parse().map_err(|_| "This value must be a whole number")?;
+        let value: u32 = value.parse().map_err(|_| problem!(Whole))?;
         match kind {
             "add" if value > 0 => add_item(out, name, a, b as u32, value)?,
             "level" => set_level(out, a, value)?,
@@ -199,7 +199,7 @@ fn item_name(id: u32) -> Option<&'static str> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let name = name_at(d).filter(|&n| stats_ok(d, n)).ok_or("not a Bloodborne save")?;
+    let name = name_at(d).filter(|&n| stats_ok(d, n)).ok_or(problem!(OtherFile, "not a Bloodborne save"))?;
     let at = |rel: isize| (name as isize + rel) as usize;
     let mut b = Builder::new(d);
     b.info(&["Hunter", "Name"], text(d, name).unwrap_or_default());

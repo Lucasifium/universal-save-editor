@@ -41,7 +41,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (true, Some(tokens), Some(lives), Some(guns), Some(ammo)) = (looks(d), part(d, TOKENS), part(d, LIVES), part(d, GUNS), part(d, AMMO)) else {
-        return Err("not a Turok save".into());
+        return Err(problem!(OtherFile, "not a Turok save").into());
     };
     let mut b = Builder::new(d);
     b.ranged(&["Turok", "Lives"], lives, Kind::U32, 0, 99);

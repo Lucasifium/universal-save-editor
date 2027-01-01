@@ -291,7 +291,7 @@ fn replace(d: &mut Vec<u8>, id: u32, new: &[u8]) -> Option<()> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    view(d).ok_or_else(|| "This Stronghold save is damaged or laid out in a way this program doesn't know.".into())
+    view(d).ok_or_else(|| problem!(Layout, "This Stronghold save is damaged or laid out in a way this program doesn't know").into())
 }
 
 fn view(d: &[u8]) -> Option<TreeDoc> {
@@ -377,7 +377,7 @@ impl Rules for Room {
             let middle = most + (over - most) / 2;
             if fits(middle) { most = middle } else { over = middle }
         }
-        Err(format!("must be between 0 and {most}"))
+        Err(format!("this must be a number from 0 to {most}"))
     }
 }
 

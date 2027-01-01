@@ -57,10 +57,10 @@ fn put(_: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = inflate_up_to(d, MOST_UNPACKED).ok_or("the save is damaged")?;
+    let inner = inflate_up_to(d, MOST_UNPACKED).ok_or(problem!(Damaged))?;
     let players = players(&inner);
     if !players.first().is_some_and(|p| p.name.eq_ignore_ascii_case("gaia")) {
-        return Err("no players".into());
+        return Err(problem!(NoPlayer, "no players").into());
     }
     let kind = if players[0].numbers > CLASSIC { KIND_DE } else { KIND };
     let mut b = Builder::new(&inner);
@@ -72,7 +72,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no players".into());
+        return Err(problem!(NoPlayer, "no players").into());
     }
     b.inside(d, put);
     Ok(b.finish(kind, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))

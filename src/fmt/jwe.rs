@@ -235,9 +235,9 @@ impl Backend for Jwe {
             return Ok(self.raw.clone());
         }
         let d = &self.raw;
-        let (es, eocd) = entries(d).ok_or("the save's layout changed")?;
-        let ci = es.iter().position(|e| e.name == "careerc").ok_or("no careerc in the save")?;
-        let mut body = read(d, &es[ci]).ok_or("careerc could not be unpacked")?;
+        let (es, eocd) = entries(d).ok_or(problem!(Layout, "the save's layout changed"))?;
+        let ci = es.iter().position(|e| e.name == "careerc").ok_or(problem!(Lost, "no careerc in the save"))?;
+        let mut body = read(d, &es[ci]).ok_or(problem!(Unpack, "careerc could not be unpacked"))?;
         for (leaf, v) in changes {
             let (p, most) = self.offsets[*leaf];
             let n = int_in(v, 0, most, "This amount")? as u32;
@@ -261,11 +261,11 @@ impl Backend for Jwe {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Jurassic World Evolution save".into());
+        return Err(problem!(OtherFile, "not a Jurassic World Evolution save").into());
     }
-    let (es, _) = entries(d).ok_or("bad layout")?;
+    let (es, _) = entries(d).ok_or(problem!(Layout, "bad layout"))?;
     let get = |n: &str| es.iter().find(|e| e.name == n).and_then(|e| read(d, e));
-    let careerc = get("careerc").filter(|c| cobra_ok(c)).ok_or("careerc is damaged")?;
+    let careerc = get("careerc").filter(|c| cobra_ok(c)).ok_or(problem!(Damaged, "careerc is damaged"))?;
     let mut root = Map::new();
     if let Some(meta) = get("metadata").filter(|m| m.len() > 16) {
         if let Ok(Value::Object(m)) = serde_json::from_slice::<Value>(&meta[16..]) {

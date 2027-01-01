@@ -294,7 +294,7 @@ impl Backend for Roster {
             return Ok(());
         }
         let (least, most) = place.range();
-        Err(if place.choices().is_some() { "pick one from the list".into() } else { format!("must be a whole number between {least} and {most}") })
+        Err(if place.choices().is_some() { "pick one from the list".into() } else { format!("this must be a whole number from {least} to {most}") })
     }
 
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
@@ -432,7 +432,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (kind, players) = read(d).ok_or("Not an NBA 2K roster.")?;
+    let (kind, players) = read(d).ok_or(problem!(OtherFile, "Not an NBA 2K roster"))?;
     let packed = kind == KIND_13;
     let (mut view, mut editable, mut places, mut names) = (Map::new(), HashMap::new(), vec![], vec![]);
     for player in players {

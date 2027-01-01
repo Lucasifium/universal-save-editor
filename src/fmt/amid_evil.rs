@@ -38,7 +38,7 @@ fn number(d: &[u8], name: &str) -> Option<usize> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not an AMID EVIL save.".into());
+        return Err(problem!(OtherFile, "This is not an AMID EVIL save").into());
     }
     let mut b = Builder::new(d);
     let map = values(d, "LevelName").next().and_then(|at| text(d, at)).map_or_else(String::new, |(name, _)| name);

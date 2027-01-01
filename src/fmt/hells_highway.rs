@@ -85,7 +85,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = read(d).ok_or("Not a Hell's Highway checkpoint.")?;
+    let save = read(d).ok_or(problem!(OtherFile, "Not a Hell's Highway checkpoint"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     b.info(&["Game", tx("Checkpoint")], save.name);

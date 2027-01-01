@@ -78,7 +78,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let head = &d[..blocks.first().map_or(d.len(), |b| b.start)];
     let general = |name: &str| between(head, 0, &format!("\n{name}="), b'\n');
     let named = |name: &str, names: [&'static str; 3]| general(name).and_then(|at| names.get(word(d, &at).parse::<usize>().ok()?).copied());
-    let cash = general("Cash").ok_or("This Evil Genius save has no money in it.")?;
+    let cash = general("Cash").ok_or(problem!(Missing, "This Evil Genius save has no money in it"))?;
     let now = word(d, &cash).parse::<i64>().unwrap_or_default();
 
     let mut t = TextValues::new(d);

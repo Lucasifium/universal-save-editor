@@ -39,7 +39,7 @@ pub fn close(plain: &[u8]) -> Result<Vec<u8>, String> {
     z.resize(z.len() + pad, pad as u8);
     let c = Aes256::new(&KEY.into());
     z.chunks_exact_mut(16).for_each(|b| c.encrypt_block(Block::from_mut_slice(b)));
-    let size = |n: usize| u32::try_from(n).map(u32::to_le_bytes).map_err(|_| "The save is too big".to_string());
+    let size = |n: usize| u32::try_from(n).map(u32::to_le_bytes).map_err(|_| problem!(WontFit).to_string());
     let mut out = MAGIC.to_vec();
     out.extend(size(plain.len())?);
     out.extend(size(z.len())?);

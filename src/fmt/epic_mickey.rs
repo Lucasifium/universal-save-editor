@@ -37,7 +37,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let values = values(d).ok_or("not an Epic Mickey save")?;
+    let values = values(d).ok_or(problem!(OtherFile, "not an Epic Mickey save"))?;
     let find = |name: &str| values.iter().find(|(n, _)| *n == name).map(|v| v.1);
     let mut b = Builder::new(d);
     b.big_endian = true;

@@ -50,7 +50,7 @@ fn gem(i: usize) -> (usize, u32) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Crash Bandicoot save".into());
+        return Err(problem!(OtherFile, "not a Crash Bandicoot save").into());
     }
     let s = base(d);
     let mut b = Builder::new(d);

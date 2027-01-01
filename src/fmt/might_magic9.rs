@@ -179,7 +179,7 @@ fn item(b: &mut Builder, list: &str, row: &str, at: usize) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Party { people, gold } = party(d).ok_or("This is not a Might and Magic IX save.")?;
+    let Party { people, gold } = party(d).ok_or(problem!(OtherFile, "This is not a Might and Magic IX save"))?;
     let u32_at = |at: usize| Walk { d, at }.u32().unwrap_or_default();
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Gold"], gold, Kind::U32, 0, OPEN);

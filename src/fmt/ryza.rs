@@ -337,7 +337,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (env, name, cole) = open(d).ok_or("not an Atelier Ryza save")?;
+    let (env, name, cole) = open(d).ok_or(problem!(OtherFile, "not an Atelier Ryza save"))?;
     let mut b = Builder::new(&env.payload);
     b.big_endian = true;
     b.info(&["Save", "Game"], if name == RYZA { "Atelier Ryza" } else { "Atelier Ryza 2" });

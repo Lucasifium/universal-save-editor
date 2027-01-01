@@ -28,7 +28,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, inner) = sram(d, valid).ok_or("not a Super Smash Bros. save")?;
+    let (_, inner) = sram(d, valid).ok_or(problem!(OtherFile, "not a Super Smash Bros. save"))?;
     let mut b = Builder::new(&inner);
     b.inside(d, put);
     add(&mut b, &[], 0, smash64::SLOT);

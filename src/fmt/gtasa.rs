@@ -305,7 +305,7 @@ fn options(list: &[(&str, u64)]) -> Vec<(String, u64)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let bl = blocks(d).ok_or("not a GTA San Andreas save")?;
+    let bl = blocks(d).ok_or(problem!(OtherFile, "not a GTA San Andreas save"))?;
     let mut b = Builder::new(d);
     let (b0, b2, b15, b16) = (bl[0], bl[2], bl[15], bl[16]);
     let (c15, c16) = (bl[30], bl[31]);

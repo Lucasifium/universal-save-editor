@@ -26,7 +26,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let cash = player(d).ok_or("not a Crashday profile")?;
+    let cash = player(d).ok_or(problem!(OtherFile, "not a Crashday profile"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Cash"], cash, Kind::U32, 0, CASH_MOST);
     b.ranged(&["Respect"], cash + 4, Kind::U32, 0, RESPECT_MOST);

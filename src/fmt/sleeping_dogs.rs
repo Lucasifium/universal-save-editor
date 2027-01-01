@@ -129,8 +129,8 @@ impl Backend for B {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = self.0.plain.clone();
         for (id, v) in changes {
-            let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("Must be a whole number")?;
-            let at = *self.0.at.get(*id).ok_or("Not editable")?;
+            let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or(problem!(Whole))?;
+            let at = *self.0.at.get(*id).ok_or(problem!(Fixed))?;
             p[at..at + 4].copy_from_slice(&n.to_le_bytes());
         }
         let n = p.len();
@@ -142,7 +142,7 @@ impl Backend for B {
         let max = FIELDS.get(leaf).map_or(0, |f| f.2);
         match v.as_i64() {
             Some(n) if (0..=max).contains(&n) => Ok(()),
-            _ => Err(format!("Must be a whole number from 0 to {max}")),
+            _ => Err(format!("this must be a whole number from 0 to {max}")),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

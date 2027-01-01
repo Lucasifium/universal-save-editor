@@ -154,7 +154,7 @@ fn put(b: &mut Builder, d: &[u8], path: &[&str], at: usize, least: i64, most: f3
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = read(d).ok_or("this save has a list the editor doesn't know")?;
+    let all = read(d).ok_or(problem!(Layout, "this save has a list the editor doesn't know"))?;
     let mut b = Builder::new(d);
     let player = |name: &str| {
         let mut found = all.values.values().filter(|v| v.name == name);
@@ -176,7 +176,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         names.insert(name, true.into());
     }
     if b.is_empty() {
-        return Err("no player in this save".into());
+        return Err(problem!(NoPlayer, "no player in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
 }

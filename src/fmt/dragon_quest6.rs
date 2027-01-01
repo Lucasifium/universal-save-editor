@@ -54,7 +54,7 @@ fn sums(d: &mut Vec<u8>, places: &[usize]) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    looks(d).then_some(()).ok_or("This is not a Dragon Quest VI save the editor knows.")?;
+    looks(d).then_some(()).ok_or(problem!(OtherFile, "This is not a Dragon Quest VI save the editor knows"))?;
     let mut b = Builder::new(d);
     for (i, at) in SLOTS.into_iter().enumerate().filter(|(_, at)| used(d, *at)) {
         let slot = format!("Slot {}", i + 1);

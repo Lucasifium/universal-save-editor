@@ -93,7 +93,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         return Ok(b.finish(KIND_DC, Checksum::Against(fix_slots)));
     }
-    let g = game(d).ok_or("not a Shenmue save")?;
+    let g = game(d).ok_or(problem!(OtherFile, "not a Shenmue save"))?;
     values(&mut b, d, g, None, SUMMED.start);
     Ok(match g.ids {
         Some(_) => b.finish(KIND_1, Checksum::Custom(fix)),

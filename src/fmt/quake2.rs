@@ -185,7 +185,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (g, items) = game(d).ok_or("This Quake II save is laid out in a way this editor does not know.")?;
+    let (g, items) = game(d).ok_or(problem!(Layout, "This Quake II save is laid out in a way this editor does not know"))?;
     let mut b = Builder::new(d);
     let item = |i: usize| items + 4 * i;
     b.info(&["Player", "Maximum health"], le(d, items - (g.items - g.health)));

@@ -187,7 +187,7 @@ fn area_name(id: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not an Ori and the Blind Forest save")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not an Ori and the Blind Forest save"))?;
     let mut b = Builder::new(d);
     let i32at = |at: usize| i32::from_le_bytes(d[at..at + 4].try_into().unwrap());
     b.info(&["Save", "Area"], area_name(&l.area));

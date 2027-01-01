@@ -72,7 +72,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let gems = find(d, &GEMS, NUMBER).filter(|_| looks(d)).ok_or("not a Gravity Rush 2 save")?;
+    let gems = find(d, &GEMS, NUMBER).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Gravity Rush 2 save"))?;
     let mut b = Builder::new(d);
     // From 65,536 on, the number goes on in a second one.
     let more = find(d, &["GemInfo", "PreciousGemNum", "Hi"], NUMBER).map_or(0.0, |at| f32::from_bits(le32_or_0(d, at)));

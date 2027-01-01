@@ -110,7 +110,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (people, count, party) = layout(d).ok_or("This is not a World of Xeen save.")?;
+    let (people, count, party) = layout(d).ok_or(problem!(OtherFile, "This is not a World of Xeen save"))?;
     let long = |at: usize| i64::from(u32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes")));
     let choices = |names: &[&str], first: &str| -> Choices {
         Choices::new(&std::iter::once(&first).chain(names).zip(0..).map(|(n, v)| (n.to_string(), v)).collect::<Vec<_>>())
@@ -171,7 +171,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         names.push(name);
     }
     if names.is_empty() {
-        return Err("This World of Xeen save has no party.".into());
+        return Err(problem!(Missing, "This World of Xeen save has no party").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

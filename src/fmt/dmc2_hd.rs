@@ -27,7 +27,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Devil May Cry 2 save.".into());
+        return Err(problem!(OtherFile, "Not a Devil May Cry 2 save").into());
     }
     let mut b = Builder::new(d);
     for (i, s) in d[FIRST..].chunks_exact(SLOT).enumerate() {

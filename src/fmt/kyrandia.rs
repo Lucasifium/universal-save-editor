@@ -117,11 +117,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         pockets(&mut b, OWN_POCKETS);
         return Ok(b.finish(KIND_1, Checksum::None));
     }
-    let (game, start) = head(d).filter(|_| looks(d)).ok_or("not a Kyrandia save")?;
+    let (game, start) = head(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Kyrandia save"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     let (state, kind) = if game == 0 { (first(&mut b, start), KIND_1) } else { (second(&mut b, start), KIND_2) };
-    state.ok_or("the save ends before the state of the game does")?;
+    state.ok_or(problem!(CutOff, "the save ends before the state of the game does"))?;
     Ok(b.finish(kind, Checksum::None))
 }
 

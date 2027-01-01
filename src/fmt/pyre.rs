@@ -138,12 +138,12 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Pyre save".into());
+        return Err(problem!(OtherFile, "not a Pyre save").into());
     }
     if u32_at(d, 0) != Some(adler32(&d[4..]) as usize) {
-        return Err("the checksum of this Pyre save is wrong; it may be damaged".into());
+        return Err(problem!(Checksum, "the checksum of this Pyre save is wrong; it may be damaged").into());
     }
-    read(d).ok_or_else(|| "this Pyre save could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "this Pyre save could not be read").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

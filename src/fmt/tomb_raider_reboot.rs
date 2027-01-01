@@ -151,7 +151,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = game(d).ok_or("not a save of these games")?;
+    let g = game(d).ok_or(problem!(OtherFile, "not a save of these games"))?;
     let mut b = Builder::new(d);
     let xp = g.items + g.experience;
     b.info(&["Lara", "Level"], size_at(d, xp + 8).unwrap_or(0) as u64);

@@ -96,7 +96,7 @@ fn sound(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a The Simpsons: Hit & Run save".into());
+        return Err(problem!(OtherFile, "not a The Simpsons: Hit & Run save").into());
     }
     let file = d;
     let record = gamecube(d);

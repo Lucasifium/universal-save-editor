@@ -155,7 +155,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let found = located(d).ok_or("not a Shadow of War save")?;
+    let found = located(d).ok_or(problem!(OtherFile, "not a Shadow of War save"))?;
     let mut b = Builder::new(d);
     for (name, at) in found {
         b.field(&["Statistics", name], at, Kind::U32);

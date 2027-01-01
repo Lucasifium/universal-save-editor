@@ -36,9 +36,9 @@ fn packed(d: &[u8], player: &[Prop], part: &str) -> Option<Props> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a save of The Ascent".into());
+        return Err(problem!(OtherFile, "not a save of The Ascent").into());
     }
-    read(d).ok_or_else(|| "The Ascent's characters could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "The Ascent's characters could not be read").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

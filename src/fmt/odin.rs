@@ -84,18 +84,18 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         Kind::I64 => (ranged(i64::MIN as i128, i64::MAX as i128)? as i64).to_le_bytes().to_vec(),
         Kind::U64 => (ranged(0, u64::MAX as i128)? as u64).to_le_bytes().to_vec(),
         Kind::F32 => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?;
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             if f.abs() > f32::MAX as f64 {
-                return Err("this number is too large".into());
+                return Err(problem!(OutOfRange).into());
             }
             (f as f32).to_le_bytes().to_vec()
         }
-        Kind::F64 => v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?.to_le_bytes().to_vec(),
-        Kind::Bool => vec![v.as_bool().ok_or("must be on/off")? as u8],
+        Kind::F64 => v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?.to_le_bytes().to_vec(),
+        Kind::Bool => vec![v.as_bool().ok_or(problem!(OnOff))? as u8],
         Kind::Str(wide) => {
-            let t = v.as_str().ok_or("must be text")?;
+            let t = v.as_str().ok_or(problem!(Text))?;
             if t.chars().count() > 1_000_000 {
-                return Err("this text is too long".into());
+                return Err(problem!(TextTooLong, "this text is too long").into());
             }
             if !wide && t.chars().all(|c| (c as u32) < 256) {
                 let mut out = vec![0u8];
@@ -145,7 +145,7 @@ impl Backend for OdinBackend {
         // A list that is written whole already holds the edits of its entries.
         let whole: Vec<&Target> = changes.iter().filter_map(|(id, _)| self.targets.get(*id)).filter(|t| t.is_list()).collect();
         for (id, v) in changes {
-            let t = self.targets.get(*id).ok_or("couldn't locate an edited value")?;
+            let t = self.targets.get(*id).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             if !t.is_list() && whole.iter().any(|w| (w.start..w.end).contains(&t.start)) {
                 continue;
             }
@@ -156,7 +156,7 @@ impl Backend for OdinBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let t = self.targets.get(leaf).ok_or("missing value")?;
+        let t = self.targets.get(leaf).ok_or(problem!(Lost, "missing value"))?;
         encode(t.kind, v).map(|_| ())
     }
 
@@ -211,7 +211,7 @@ impl<'a> Walk<'a> {
     }
 
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or("the save ends early")?;
+        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or(problem!(CutOff))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -228,7 +228,7 @@ impl<'a> Walk<'a> {
 
     fn i64(&mut self) -> Result<i64, String> {
         let b = self.take(8)?;
-        Ok(i64::from_le_bytes(b.try_into().map_err(|_| "the save ends early")?))
+        Ok(i64::from_le_bytes(b.try_into().map_err(|_| problem!(CutOff))?))
     }
 
     /// Returns the text and whether it was stored as UTF-16.
@@ -244,7 +244,7 @@ impl<'a> Walk<'a> {
         }
         let n = n as usize;
         if wide {
-            let b = self.take(n.checked_mul(2).ok_or("a text is too long")?)?;
+            let b = self.take(n.checked_mul(2).ok_or(problem!(TextTooLong, "a text is too long"))?)?;
             let units: Vec<u16> = b.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
             Ok((String::from_utf16_lossy(&units), true))
         } else {
@@ -266,7 +266,7 @@ impl<'a> Walk<'a> {
                 Ok(Some(self.types.get(&id).cloned().ok_or("a type refers to one not yet named")?))
             }
             0x2E => Ok(None),
-            _ => Err("expected a type name".into()),
+            _ => Err(problem!(Layout, "expected a type name").into()),
         }
     }
 
@@ -282,7 +282,7 @@ impl<'a> Walk<'a> {
         macro_rules! le {
             ($ty:ty, $n:expr) => {{
                 let b = self.take($n)?;
-                <$ty>::from_le_bytes(b.try_into().map_err(|_| "the save ends early")?)
+                <$ty>::from_le_bytes(b.try_into().map_err(|_| problem!(CutOff))?)
             }};
         }
         Ok(match t {
@@ -354,11 +354,11 @@ impl<'a> Walk<'a> {
     fn entry(&mut self, code: u8) -> Result<(Option<String>, N), String> {
         self.entries += 1;
         if self.entries > MAX_ENTRIES {
-            return Err("the save is too large".into());
+            return Err(problem!(WontFit).into());
         }
         self.depth += 1;
         if self.depth > 200 {
-            return Err("nested too deeply".into());
+            return Err(problem!(Layout, "nested too deeply").into());
         }
         let named = code % 2 == 1;
         let r = match code {
@@ -436,7 +436,7 @@ impl<'a> Walk<'a> {
                 let name = if named { Some(self.string()?.0) } else { None };
                 (name, self.primitive(code)?)
             }
-            _ => return Err("an entry type this reader doesn't know".into()),
+            _ => return Err(problem!(Layout, "an entry type this reader doesn't know").into()),
         };
         self.depth -= 1;
         Ok(r)
@@ -609,7 +609,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 /// Reads a save with a header of `head` bytes in front.
 pub fn parse_after(d: &[u8], head: usize) -> Result<TreeDoc, String> {
     if !d.get(head..).is_some_and(looks) {
-        return Err("not an Odin Serializer save".into());
+        return Err(problem!(OtherFile, "not an Odin Serializer save").into());
     }
     let mut w = Walk::new(d);
     w.pos = head;
@@ -626,7 +626,7 @@ pub fn parse_after(d: &[u8], head: usize) -> Result<TreeDoc, String> {
     let mut editable = HashMap::new();
     let view = build(root, "", &mut editable, !OWN_SCREEN.contains(&root_type.split(',').next().unwrap_or_default().trim()));
     if !(view.is_object() || view.is_array()) {
-        return Err("not an Odin Serializer save".into());
+        return Err(problem!(OtherFile, "not an Odin Serializer save").into());
     }
     let kind = kind_name(&root_type, &view);
     let mut lists = vec![];

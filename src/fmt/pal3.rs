@@ -28,7 +28,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Sword and Fairy 3 save.".into());
+        return Err(problem!(OtherFile, "Not a Sword and Fairy 3 save").into());
     }
     let mut b = Builder::new(d);
     if let Some(seconds) = d.get(0x48..0x4C).map(|s| f32::from_le_bytes([s[0], s[1], s[2], s[3]])).filter(|s| (0.0..1e8).contains(s)) {

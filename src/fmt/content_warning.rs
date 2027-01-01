@@ -41,7 +41,7 @@ pub fn pack(json: &[u8]) -> Result<Vec<u8>, String> {
 const GONE: &str = "The save's parts are no longer in place";
 
 fn join(json: &[u8]) -> Result<Vec<u8>, String> {
-    let root: Value = serde_json::from_slice(json).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
+    let root: Value = serde_json::from_slice(json).map_err(|e| problem!(Json, fmt "The save is no longer valid JSON: {e}"))?;
     let header = root["Header"].as_str().filter(|h| !h.contains('\n')).ok_or(GONE)?;
     let parts = root["Parts"].as_array().filter(|p| !p.is_empty()).ok_or(GONE)?;
     let part = |p: &Value| Some(format!("{}|{}", p["Type"].as_str().filter(|t| !t.contains('|'))?, p.get("Data")?));

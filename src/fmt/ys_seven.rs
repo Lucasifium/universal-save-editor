@@ -43,7 +43,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Ys Seven save.".into());
+        return Err(problem!(OtherFile, "Not a Ys Seven save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Gold"], GOLD, Kind::U32, 0, OPEN);

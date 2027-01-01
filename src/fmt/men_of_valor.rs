@@ -50,7 +50,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = player(d).ok_or("This Men of Valor save has no player in it.")?;
+    let all = player(d).ok_or(problem!(NoPlayer, "This Men of Valor save has no player in it"))?;
     let mut t = TextValues::new(d);
     match block(d, &all, PLAYER).and_then(|b| line(d, &b, "Health")) {
         Some(at) => t.whole(&["Dean", "Health"], Some(at), 1, 100),

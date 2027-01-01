@@ -120,9 +120,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 /// Puts the ticked things in the list, after those already there.
 fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let mut list = carried(d).ok_or("the list of what is carried is damaged")?;
+    let mut list = carried(d).ok_or(problem!(Damaged, "the list of what is carried is damaged"))?;
     for (tag, on) in changes {
-        let item: u16 = tag.parse().map_err(|_| "an unknown item")?;
+        let item: u16 = tag.parse().map_err(|_| problem!(NotInGame))?;
         list.retain(|v| *v != item);
         if on == "true" {
             list.push(item);
@@ -136,7 +136,7 @@ fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> 
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let list = carried(d).filter(|_| looks(d)).ok_or("not a Buried in Time save")?;
+    let list = carried(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Buried in Time save"))?;
     let mut b = Builder::new(d);
     if let Some(era) = usize::from(d[PLACE]).checked_sub(1).and_then(|i| ERAS.get(i)) {
         b.info(&["Agent 5", "Place"], *era);

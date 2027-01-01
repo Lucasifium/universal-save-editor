@@ -268,7 +268,7 @@ impl Rules for Packs {
         let Some((slot, n)) = ptr.strip_suffix("/Count").zip(v.as_i64()) else { return Ok(()) };
         match self.range(slot, view) {
             Some((_, 0)) if n > 0 => Err(tx("Choose an item for this slot before its count").into()),
-            Some((lo, hi)) if n < lo || n > hi => Err(format!("must be between {lo} and {hi}")),
+            Some((lo, hi)) if n < lo || n > hi => Err(format!("this must be a number from {lo} to {hi}")),
             _ => Ok(()),
         }
     }
@@ -279,7 +279,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = Layout::of(d).filter(|_| intact(d)).ok_or("not an Animal Crossing: New Leaf save")?;
+    let l = Layout::of(d).filter(|_| intact(d)).ok_or(problem!(OtherFile, "not an Animal Crossing: New Leaf save"))?;
     let list = items(l.items);
     let choices = item_choices(list);
     let mut b = Builder::new(d);
@@ -330,14 +330,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// Changes that take more than writing a number in place: a tag says what goes where.
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let list = items(Layout::of(d).ok_or("not a known version of the game")?.items);
+    let list = items(Layout::of(d).ok_or(problem!(Version, "not a known version of the game"))?.items);
     let place = |t: &str, kind: char| -> Option<usize> { t.strip_prefix(kind)?.parse().ok() };
     let stack = |id: u16| list.by_id.get(&id).map_or(0, |i| i.stack);
     // Items first, so a count is checked against the item that is there in the end.
     for (tag, name) in chosen {
         let Some(at) = place(tag, 'i') else { continue };
-        let slot = d.get_mut(at..at + 4).ok_or("this slot is outside the save")?;
-        let id = if name == EMPTY_NAME { EMPTY } else { *list.ids.get(name.as_str()).ok_or("pick an item from the list")? };
+        let slot = d.get_mut(at..at + 4).ok_or(problem!(CutOff, "this slot is outside the save"))?;
+        let id = if name == EMPTY_NAME { EMPTY } else { *list.ids.get(name.as_str()).ok_or(problem!(PickOne))? };
         // The number shown stays as it was, down to what the new item allows.
         let had = if stack(u16_at(slot, 0)) > 1 { i64::from(slot[2]) + 1 } else { 1 };
         slot[..2].copy_from_slice(&id.to_le_bytes());
@@ -346,9 +346,9 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     for (tag, value) in chosen {
         if let Some(at) = place(tag, 'm') {
-            MONEY.write(d, at, value.parse().map_err(|_| "this amount must be a whole number")?);
+            MONEY.write(d, at, value.parse().map_err(|_| problem!(Whole))?);
         } else if let Some(at) = place(tag, 'n') {
-            let n: i64 = value.parse().map_err(|_| "a count must be a whole number")?;
+            let n: i64 = value.parse().map_err(|_| problem!(Whole))?;
             let Some(item) = list.by_id.get(&u16_at(d, at)) else {
                 if n > 0 {
                     return Err(tx("Choose an item for this slot before its count").into());

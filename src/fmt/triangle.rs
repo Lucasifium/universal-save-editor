@@ -327,10 +327,10 @@ const BAGS: [(&str, &[(&str, &str)]); 4] = [("Battle items", &BATTLE), ("Upgrade
 
 /// Writes the changed counts: an item set to 0 leaves its list and a new one goes to its end.
 fn put(p: &mut Vec<u8>, chosen: &[(Arc<str>, String)], version: u16) -> Result<(), String> {
-    let mut at = places(p, version).ok_or("This save could not be read back")?;
+    let mut at = places(p, version).ok_or(problem!(Reread, "This save could not be read back"))?;
     for (id, n) in chosen {
-        let n: i32 = n.parse().map_err(|_| "This value is out of range")?;
-        let b = BAGS.iter().position(|b| b.1.iter().any(|x| x.0 == &**id)).ok_or("This item is not known")?;
+        let n: i32 = n.parse().map_err(|_| problem!(OutOfRange))?;
+        let b = BAGS.iter().position(|b| b.1.iter().any(|x| x.0 == &**id)).ok_or(problem!(Layout, "This item is not known"))?;
         let held = &mut at.bags[b].held;
         match held.iter().position(|e| e.0 == **id) {
             Some(i) if n == 0 => {
@@ -344,7 +344,7 @@ fn put(p: &mut Vec<u8>, chosen: &[(Arc<str>, String)], version: u16) -> Result<(
     for b in at.bags.iter().rev() {
         p.splice(b.from..b.to, b.write());
     }
-    let size = i32_at(p, at.length).ok_or("This save could not be read back")? as i64 + p.len() as i64 - before as i64;
+    let size = i32_at(p, at.length).ok_or(problem!(Reread, "This save could not be read back"))? as i64 + p.len() as i64 - before as i64;
     p[at.length..at.length + 4].copy_from_slice(&(size as i32).to_le_bytes());
     Ok(())
 }
@@ -362,7 +362,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (start, _) = block(d).ok_or_else(bad)?;
     let version = u16::from_le_bytes([d[start + 4], d[start + 5]]);
     let p = open(d).ok_or_else(bad)?;
-    let at = places(&p, version).ok_or("this version of the game's saves is not known")?;
+    let at = places(&p, version).ok_or(problem!(Version, "this version of the game's saves is not known"))?;
     let mut b = Builder::new(&p);
     b.inside(d, close);
     b.ranged(&["Money"], at.money, Kind::I32, 0, MONEY);

@@ -59,14 +59,14 @@ fn part(d: &[u8], name: &[u8; 4], size: usize) -> Option<usize> {
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     if !looks(file) {
-        return Err("not an MDK save".into());
+        return Err(problem!(OtherFile, "not an MDK save").into());
     }
     if le32(file, 4) != sum(file) {
-        return Err("the checksum of this save is wrong; it may be damaged".into());
+        return Err(problem!(Checksum, "the checksum of this save is wrong; it may be damaged").into());
     }
     let mut d = file.to_vec();
     turn(&mut d);
-    let game = part(&d, b"GAME", 24).ok_or("the player is missing from this save")?;
+    let game = part(&d, b"GAME", 24).ok_or(problem!(NoPlayer, "the player is missing from this save"))?;
     let mut b = Builder::new(&d);
     b.ranged(&["Player", "Health"], game + HEALTH, Kind::I32, 1, MOST_HEALTH);
     if let Some(running) = part(&d, b"PLAY", 4) {

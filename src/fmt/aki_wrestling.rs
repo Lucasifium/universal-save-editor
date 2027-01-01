@@ -79,7 +79,7 @@ impl Backend for Names {
         if changes.is_empty() {
             return Ok(self.save.clone());
         }
-        let (_, mut d) = sram(&self.save, valid).ok_or("not a wrestling save")?;
+        let (_, mut d) = sram(&self.save, valid).ok_or(problem!(OtherFile, "not a wrestling save"))?;
         for (leaf, v) in changes {
             self.check(*leaf, v)?;
             let (at, room, wrestler) = self.names[*leaf];
@@ -95,9 +95,9 @@ impl Backend for Names {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let room = self.names[leaf].1;
-        let s = v.as_str().ok_or("expected text")?;
+        let s = v.as_str().ok_or(problem!(Text))?;
         if s.is_empty() || s.len() > room || !s.bytes().all(|c| (0x20..0x7f).contains(&c)) {
-            return Err(format!("expected 1 to {room} plain letters, digits or signs"));
+            return Err(problem!(Letters, fmt "expected 1 to {room} plain letters, digits or signs"));
         }
         Ok(())
     }
@@ -108,8 +108,8 @@ impl Backend for Names {
 }
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
-    let (_, d) = sram(save, valid).ok_or("not a wrestling save")?;
-    let game = Game::of(&d).ok_or("not a wrestling save")?;
+    let (_, d) = sram(save, valid).ok_or(problem!(OtherFile, "not a wrestling save"))?;
+    let game = Game::of(&d).ok_or(problem!(OtherFile, "not a wrestling save"))?;
     let (mut names, mut editable, mut outfits) = (vec![], std::collections::HashMap::new(), Map::new());
     for outfit in 0..OUTFITS {
         let mut wrestlers = Map::new();

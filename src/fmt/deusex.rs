@@ -148,7 +148,7 @@ fn save_info(pkg: &Pkg, b: &mut Builder) -> Option<String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let pkg = Pkg::open(d).ok_or("not an Unreal package")?;
+    let pkg = Pkg::open(d).ok_or(problem!(OtherFile, "not an Unreal package"))?;
     let mut b = Builder::new(d);
     b.info(&["Save", "Game"], "Deus Ex");
     if let Some(map) = save_info(&pkg, &mut b) {
@@ -161,7 +161,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let players: Vec<usize> = (0..pkg.exports.len()).filter(|&i| pkg.class(&pkg.exports[i]) == "JCDentonMale" && objs[i].is_some()).collect();
     let live = |i: &usize| objs[*i].as_ref().is_some_and(|p| get(p, "SkillSystem").is_some() || get(p, "AugmentationSystem").is_some());
     let Some(pi) = players.iter().copied().find(live).or_else(|| players.first().copied()) else {
-        return Err("no JC Denton in this file".into());
+        return Err(problem!(Missing, "no JC Denton in this file").into());
     };
     let is_live = live(&pi);
     let player = objs[pi].clone().unwrap_or_default();

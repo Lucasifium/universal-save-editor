@@ -121,9 +121,9 @@ pub fn open(data: &[u8]) -> Option<(String, Vec<u8>)> {
 /// Puts the edited (unpacked) LSF back into the package. Unchanged, the package is
 /// returned as it was.
 pub fn save(archive: &[u8], file: &str, plain: &[u8]) -> Result<Vec<u8>, String> {
-    let pkg = lspk::read(archive).ok_or("the save package no longer reads")?;
-    let e = pkg.find(file).ok_or_else(|| format!("{file} is missing from the save"))?;
-    let raw = pkg.file(archive, e).ok_or_else(|| format!("{file} doesn't unpack"))?;
+    let pkg = lspk::read(archive).ok_or(problem!(Reread, "the save package no longer reads"))?;
+    let e = pkg.find(file).ok_or_else(|| problem!(Missing, fmt "{file} is missing from the save"))?;
+    let raw = pkg.file(archive, e).ok_or_else(|| problem!(Unpack, fmt "{file} doesn't unpack"))?;
     if lsf::unpack(&raw).as_deref() == Some(plain) {
         return Ok(archive.to_vec());
     }
@@ -141,8 +141,8 @@ pub fn save(archive: &[u8], file: &str, plain: &[u8]) -> Result<Vec<u8>, String>
     // Baldur's Gate 3: flag edits are mirrored in the story's own flag list.
     if is_bg3(&pkg) && file.eq_ignore_ascii_case("Globals.lsf") {
         if let Some(se) = pkg.find("StorySave.bin") {
-            let story = pkg.file(archive, se).ok_or("StorySave.bin doesn't unpack")?;
-            let old = lsf::unpack(&raw).ok_or("Globals.lsf doesn't unpack")?;
+            let story = pkg.file(archive, se).ok_or(problem!(Unpack, "StorySave.bin doesn't unpack"))?;
+            let old = lsf::unpack(&raw).ok_or(problem!(Unpack, "Globals.lsf doesn't unpack"))?;
             if let Some(new_story) = super::bg3_flags::sync_story(&old, plain, &story)? {
                 replace.insert(se.name.clone(), new_story);
             }
@@ -284,14 +284,14 @@ fn add_post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resu
     let mut learn: BTreeMap<usize, Vec<&str>> = BTreeMap::new();
     for (t, _) in chosen.iter().filter(|(_, c)| c == "true") {
         if let Some((who, id)) = t.strip_prefix('L').and_then(|t| t.split_once(' ')) {
-            learn.entry(who.parse().map_err(|_| "that character isn't in the save")?).or_default().push(id);
+            learn.entry(who.parse().map_err(|_| problem!(Lost, "that character isn't in the save"))?).or_default().push(id);
         }
     }
     for (who, ids) in learn {
         let new = {
-            let l = Lsf::read(out).ok_or("the game data no longer reads")?;
+            let l = Lsf::read(out).ok_or(problem!(Reread, "the game data no longer reads"))?;
             let party: Vec<usize> = dos2_party(&l).into_iter().map(|p| p.1).collect();
-            super::larian_add::teach(out, &party, *party.get(who).ok_or("that character isn't in the save")?, &ids)?
+            super::larian_add::teach(out, &party, *party.get(who).ok_or(problem!(Lost, "that character isn't in the save"))?, &ids)?
         };
         *out = new;
     }
@@ -301,13 +301,13 @@ fn add_post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resu
     }
     let who = chosen.iter().find(|(t, _)| &**t == "W").map(|(_, c)| c.clone());
     let new = {
-        let l = Lsf::read(out).ok_or("the game data no longer reads")?;
+        let l = Lsf::read(out).ok_or(problem!(Reread, "the game data no longer reads"))?;
         let party = dos2_party(&l);
         let node = match &who {
             Some(w) => party.iter().find(|p| &p.0 == w),
             None => party.first(),
         }
-        .ok_or("that character isn't in the save")?
+        .ok_or(problem!(Lost, "that character isn't in the save"))?
         .1;
         super::larian_add::add(out, node, &adds)?
     };
@@ -547,13 +547,13 @@ fn bg3_add_post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> 
     }
     let who = chosen.iter().find(|(t, _)| &**t == "W").map(|(_, c)| c.clone());
     let new = {
-        let l = Lsf::read(out).ok_or("the game data no longer reads")?;
+        let l = Lsf::read(out).ok_or(problem!(Reread, "the game data no longer reads"))?;
         let party = bg3_recipients(&l, out);
         let node = match &who {
             Some(w) => party.iter().find(|p| &p.0 == w),
             None => party.first(),
         }
-        .ok_or("that character isn't in the save")?
+        .ok_or(problem!(Lost, "that character isn't in the save"))?
         .1;
         super::bg3_add::add_items(out, &party, node, &adds)?
     };

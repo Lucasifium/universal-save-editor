@@ -52,7 +52,7 @@ fn machine(d: &[u8], name: &str) -> Option<Machine> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Clue Chronicles save".into());
+        return Err(problem!(OtherFile, "not a Clue Chronicles save").into());
     }
     let mut b = Builder::new(d);
     for (item, name, have, _) in ITEMS {
@@ -65,8 +65,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 fn carry(d: &mut Vec<u8>, picks: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, place) in picks {
-        let &(_, name, have, away) = ITEMS.iter().find(|i| i.1 == &**tag).ok_or("this item is not known")?;
-        let m = machine(d, name).ok_or("this item is missing")?;
+        let &(_, name, have, away) = ITEMS.iter().find(|i| i.1 == &**tag).ok_or(problem!(Layout, "this item is not known"))?;
+        let m = machine(d, name).ok_or(problem!(Lost, "this item is missing"))?;
         let to = if place == carried::CARRIED { have } else { away };
         let state = [&(to.len() as u32).to_le_bytes()[..], to.as_bytes()].concat();
         super::bytes::put32(d, m.size, (m.state + state.len() - m.size - 4) as u32);

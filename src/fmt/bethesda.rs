@@ -37,7 +37,7 @@ struct R<'a> {
 
 impl R<'_> {
     fn bytes(&mut self, n: usize) -> Result<&[u8], String> {
-        let b = self.d.get(self.i..self.i + n).ok_or("unexpected end of save")?;
+        let b = self.d.get(self.i..self.i + n).ok_or(problem!(CutOff, "unexpected end of save"))?;
         self.i += n;
         Ok(b)
     }
@@ -216,11 +216,11 @@ fn container(d: &[u8]) -> Result<Container, String> {
     } else if d.starts_with(b"FO4_SAVEGAME") {
         (Game::Fallout4, 12)
     } else {
-        return Err("not a Bethesda save".into());
+        return Err(problem!(OtherFile, "not a Bethesda save").into());
     };
     let mut r = R { d, i: magic };
     let header_size = r.u32()? as usize;
-    let header_end = r.i.checked_add(header_size).ok_or("truncated save")?;
+    let header_end = r.i.checked_add(header_size).ok_or(problem!(CutOff))?;
     let version = r.u32()?;
     let save_number = r.u32()?;
     let mut h = Map::new();
@@ -251,20 +251,20 @@ fn container(d: &[u8]) -> Result<Container, String> {
             0 => Compression::None,
             1 => Compression::Zlib,
             2 => Compression::Lz4,
-            _ => return Err("unknown compression".into()),
+            _ => return Err(problem!(Layout, "unknown compression").into()),
         }
     } else {
         Compression::None
     };
     if r.i != header_end {
-        return Err("unexpected save header layout".into());
+        return Err(problem!(Layout, "unexpected save header layout").into());
     }
     let bpp = if game == Game::Skyrim && version < 12 { 3 } else { 4 };
     let prefix = width
         .checked_mul(height)
         .and_then(|n| n.checked_mul(bpp)?.checked_add(header_end))
         .filter(|&p| p <= d.len())
-        .ok_or("truncated save")?;
+        .ok_or(problem!(CutOff))?;
     Ok(Container { game, prefix, compression, header: h, level_at, xp_at, texts })
 }
 
@@ -276,12 +276,12 @@ fn decompress(d: &[u8], c: &Container) -> Result<Vec<u8>, String> {
             let mut r = R { d: rest, i: 0 };
             let len = r.u32()? as usize;
             let clen = r.u32()? as usize;
-            let body = rest.get(8..8 + clen).ok_or("truncated save")?;
+            let body = rest.get(8..8 + clen).ok_or(problem!(CutOff))?;
             if 8 + clen != rest.len() {
-                return Err("unexpected data after the compressed save".into());
+                return Err(problem!(Layout, "unexpected data after the compressed save").into());
             }
             let out = match c.compression {
-                Compression::Lz4 => super::lz4_block(body, len).ok_or("the compressed save doesn't unpack")?,
+                Compression::Lz4 => super::lz4_block(body, len).ok_or(problem!(Unpack, "the compressed save doesn't unpack"))?,
                 _ => {
                     let mut out = Vec::new();
                     flate2::read::ZlibDecoder::new(body).read_to_end(&mut out).map_err(|e| e.to_string())?;
@@ -289,7 +289,7 @@ fn decompress(d: &[u8], c: &Container) -> Result<Vec<u8>, String> {
                 }
             };
             if out.len() != len {
-                return Err("decompressed size doesn't match".into());
+                return Err(problem!(Unpack, "decompressed size doesn't match").into());
             }
             Ok(out)
         }
@@ -449,28 +449,28 @@ impl Backend for BethBackend {
             let (at, bytes) = match self.fields[*leaf] {
                 Field::Caps { at, others } => {
                     let n = crate::tree::int_in(v, i128::from(others), i32::MAX as i128, "Caps")? as i32 - others;
-                    let p = self.player.as_ref().ok_or("no item list")?;
+                    let p = self.player.as_ref().ok_or(problem!(Lost, "no item list"))?;
                     let data = player.get_or_insert_with(|| p.data.clone());
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
                 }
                 Field::Count { at, base, .. } => {
                     let n = crate::tree::int_in(v, 0, i32::MAX as i128, "The count")? as i32 - base;
-                    let p = self.player.as_ref().ok_or("no item list")?;
+                    let p = self.player.as_ref().ok_or(problem!(Lost, "no item list"))?;
                     let data = player.get_or_insert_with(|| p.data.clone());
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
                 }
                 Field::Special { at } => {
                     let n = crate::tree::int_in(v, 1, 100, "This value")? as f32;
-                    let p = self.player.as_ref().ok_or("no item list")?;
+                    let p = self.player.as_ref().ok_or(problem!(Lost, "no item list"))?;
                     let data = player.get_or_insert_with(|| p.data.clone());
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
                 }
                 Field::Skill { at, stat } => {
                     let n = crate::tree::int_in(v, 15, 100, "The skill")? as f32;
-                    let p = self.player.as_ref().ok_or("no skill list")?;
+                    let p = self.player.as_ref().ok_or(problem!(Lost, "no skill list"))?;
                     let data = player.get_or_insert_with(|| p.data.clone());
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     skill_stat = Some(stat);
@@ -478,16 +478,16 @@ impl Backend for BethBackend {
                 }
                 Field::PerkRank { at, max } => {
                     let n = crate::tree::int_in(v, 1, i128::from(max), "Issues read")? as u8;
-                    let p = self.player.as_ref().ok_or("no perk list")?;
+                    let p = self.player.as_ref().ok_or(problem!(Lost, "no perk list"))?;
                     let data = player.get_or_insert_with(|| p.data.clone());
                     data[at] = n;
                     continue;
                 }
                 Field::I32(at) => (at, (crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value")? as i32).to_le_bytes()),
-                Field::F32(at) => (at, (v.as_f64().ok_or("expected a number")? as f32).to_le_bytes()),
+                Field::F32(at) => (at, (v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes()),
                 Field::Level { npc_at, header_at, xp } => {
                     let n = crate::tree::int_in(v, 1, 32767, "The level")? as u16;
-                    let p = self.npc.as_ref().ok_or("no level")?;
+                    let p = self.npc.as_ref().ok_or(problem!(Lost, "no level"))?;
                     npc.get_or_insert_with(|| p.data.clone())[npc_at..npc_at + 2].copy_from_slice(&n.to_le_bytes());
                     raw[header_at..header_at + 4].copy_from_slice(&u32::from(n).to_le_bytes());
                     if let Some(xp) = xp {
@@ -495,7 +495,7 @@ impl Backend for BethBackend {
                         let (next, total) = fallout4_xp(n);
                         raw[xp.progress_at..xp.progress_at + 4].copy_from_slice(&progress.to_le_bytes());
                         raw[xp.progress_at + 4..xp.progress_at + 8].copy_from_slice(&(next as f32).to_le_bytes());
-                        let p = self.player.as_ref().ok_or("no experience")?;
+                        let p = self.player.as_ref().ok_or(problem!(Lost, "no experience"))?;
                         let data = player.get_or_insert_with(|| p.data.clone());
                         data[xp.av_at..xp.av_at + 4].copy_from_slice(&((total + f64::from(progress)) as f32).to_le_bytes());
                     }
@@ -515,7 +515,7 @@ impl Backend for BethBackend {
                 }
                 Field::Base { at } => {
                     let n = crate::tree::int_in(v, 1, BASE_MAX, "This value")? as f32;
-                    let p = self.player.as_ref().ok_or("no value list")?;
+                    let p = self.player.as_ref().ok_or(problem!(Lost, "no value list"))?;
                     let data = player.get_or_insert_with(|| p.data.clone());
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
@@ -524,7 +524,7 @@ impl Backend for BethBackend {
                     let n = (crate::tree::int_in(v, 0, SOULS_MAX, "Dragon souls")? as i32 - others) as f32;
                     match at {
                         Some(at) => {
-                            let p = self.player.as_ref().ok_or("no value list")?;
+                            let p = self.player.as_ref().ok_or(problem!(Lost, "no value list"))?;
                             let data = player.get_or_insert_with(|| p.data.clone());
                             data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                         }
@@ -533,7 +533,7 @@ impl Backend for BethBackend {
                     continue;
                 }
                 Field::Spell { spell } => {
-                    if v.as_bool().ok_or("tick or untick it")? {
+                    if v.as_bool().ok_or(problem!(OnOff))? {
                         spells_added.push(spell);
                     }
                     continue;
@@ -544,31 +544,31 @@ impl Backend for BethBackend {
         // The statistic as the screen shows it (it follows skill edits there and can't be
         // changed on its own while the skills are offered).
         if let Some(stat) = skill_stat {
-            let v = view.pointer(SKILL_INCREASES).ok_or("no statistics")?;
+            let v = view.pointer(SKILL_INCREASES).ok_or(problem!(Lost, "no statistics"))?;
             let now = crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "Skill Increases")? as i32;
-            body.get_mut(stat..stat + 4).ok_or("no statistics")?.copy_from_slice(&now.to_le_bytes());
+            body.get_mut(stat..stat + 4).ok_or(problem!(Lost, "no statistics"))?.copy_from_slice(&now.to_le_bytes());
         }
         if !perks_added.is_empty() || !items_added.is_empty() || !spells_added.is_empty() || souls_added.is_some() {
-            let p = self.player.as_ref().ok_or("no player")?;
+            let p = self.player.as_ref().ok_or(problem!(NoPlayer, "no player"))?;
             let mut data = player.take().unwrap_or_else(|| p.data.clone());
             // Each list that grows, with where it is: the last one first, so the earlier ones
             // haven't moved.
             type Grow<'a> = Box<dyn Fn(&[u8]) -> Option<Vec<u8>> + 'a>;
             let mut lists: Vec<(usize, Grow)> = Vec::new();
             if !perks_added.is_empty() {
-                let span = self.perk_span.as_ref().ok_or("no perk list")?;
+                let span = self.perk_span.as_ref().ok_or(problem!(Lost, "no perk list"))?;
                 lists.push((span.start, Box::new(|d| achr::perks_with(d, span.clone(), &perks_added))));
             }
             if !items_added.is_empty() {
-                let (count_at, end) = self.inv_span.ok_or("no item list")?;
+                let (count_at, end) = self.inv_span.ok_or(problem!(Lost, "no item list"))?;
                 lists.push((count_at, Box::new(move |d| if self.fallout { fallout4_items_with(d, count_at, end, &items_added) } else { skyrim_items_with(d, count_at, end, &items_added) })));
             }
             if !spells_added.is_empty() {
-                let c = self.changes.as_ref().ok_or("no spell list")?;
+                let c = self.changes.as_ref().ok_or(problem!(Lost, "no spell list"))?;
                 lists.push((c.spells_at, Box::new(|d| skyrim_spells_with(d, c, &spells_added))));
             }
             if let Some(n) = souls_added {
-                let c = self.changes.as_ref().ok_or("no value list")?;
+                let c = self.changes.as_ref().ok_or(problem!(Lost, "no value list"))?;
                 lists.push((c.span.start, Box::new(move |d| achr::skyrim_changes_with(d, c, DRAGON_SOULS, n))));
             }
             lists.sort_by_key(|(at, _)| std::cmp::Reverse(*at));
@@ -610,10 +610,10 @@ impl Backend for BethBackend {
             Field::AddItem { .. } => crate::tree::int_in(v, 0, ADD_MAX, "The count").map(|_| ()),
             Field::Base { .. } => crate::tree::int_in(v, 1, BASE_MAX, "This value").map(|_| ()),
             Field::Souls { .. } => crate::tree::int_in(v, 0, SOULS_MAX, "Dragon souls").map(|_| ()),
-            Field::Spell { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "tick or untick it".into()),
+            Field::Spell { .. } => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
             Field::Skill { .. } => crate::tree::int_in(v, 15, 100, "The skill").map(|_| ()),
             Field::I32(_) => crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value").map(|_| ()),
-            Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| "expected a number".into()),
+            Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| problem!(Number).into()),
         }
     }
 
@@ -714,7 +714,7 @@ fn location_table(body: &[u8], game: Game) -> Result<usize, String> {
             return Ok(p);
         }
     }
-    Err("couldn't find the save's data tables".into())
+    Err(problem!(Missing, "couldn't find the save's data tables").into())
 }
 
 fn global_name(form: u32) -> Option<&'static str> {
@@ -868,7 +868,7 @@ fn replace_form(body: &[u8], p: &PlayerForm, data: &[u8]) -> Result<Vec<u8>, Str
         let v = u(o);
         if v > form_at {
             let moved = i64::from(v) + packed.len() as i64 - f.l1 as i64;
-            out[o..o + 4].copy_from_slice(&u32::try_from(moved).map_err(|_| "the save would grow too large")?.to_le_bytes());
+            out[o..o + 4].copy_from_slice(&u32::try_from(moved).map_err(|_| problem!(WontFit, "the save would grow too large"))?.to_le_bytes());
         }
     }
     Ok(out)
@@ -1274,7 +1274,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let len = r.u32()? as usize;
         let start = r.i;
         // A length running past the data is a damaged save: it doesn't open here.
-        let data_end = start.checked_add(len).filter(|&e| e <= body.len()).ok_or("unexpected end of save")?;
+        let data_end = start.checked_add(len).filter(|&e| e <= body.len()).ok_or(problem!(CutOff, "unexpected end of save"))?;
         match kind {
             0 => {
                 let mut s = R { d: &body[..data_end], i: start };

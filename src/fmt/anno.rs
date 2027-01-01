@@ -234,17 +234,17 @@ impl Backend for B {
             return Ok(self.raw.to_vec());
         }
         let d = &self.raw[..];
-        let entries = rda(d).ok_or("the save archive no longer reads")?;
-        let get = |name: &str| entries.iter().find(|e| e.name == name).ok_or(format!("{name} is missing"));
+        let entries = rda(d).ok_or(problem!(Reread, "the save archive no longer reads"))?;
+        let get = |name: &str| entries.iter().find(|e| e.name == name).ok_or(problem!(Lost, fmt "{name} is missing"));
         let de = get("data.a7s")?;
-        let mut data = unpack(&d[de.data.0..de.data.0 + de.data.1]).ok_or("data.a7s doesn't unpack")?;
-        let (at, size) = player_storage(&data).ok_or("the player's storage wasn't found")?;
+        let mut data = unpack(&d[de.data.0..de.data.0 + de.data.1]).ok_or(problem!(Unpack, "data.a7s doesn't unpack"))?;
+        let (at, size) = player_storage(&data).ok_or(problem!(Lost, "the player's storage wasn't found"))?;
         let n = size / 8;
         let mut coins = None;
         for (id, v) in changes {
-            let a = v.as_i64().filter(|a| i32::try_from(*a).is_ok()).ok_or("Must be a whole number")? as i32;
+            let a = v.as_i64().filter(|a| i32::try_from(*a).is_ok()).ok_or(problem!(Whole))? as i32;
             if *id >= n {
-                return Err("unknown value".into());
+                return Err(problem!(NotInGame).into());
             }
             let p = at + (n + id) * 4;
             data[p..p + 4].copy_from_slice(&a.to_le_bytes());
@@ -255,7 +255,7 @@ impl Backend for B {
         let mut replace = HashMap::from([("data.a7s".to_string(), pack(&data))]);
         if let Some(c) = coins {
             let he = get("header.a7s")?;
-            let mut h = unpack(&d[he.data.0..he.data.0 + he.data.1]).ok_or("header.a7s doesn't unpack")?;
+            let mut h = unpack(&d[he.data.0..he.data.0 + he.data.1]).ok_or(problem!(Unpack, "header.a7s doesn't unpack"))?;
             if let Some(p) = total_money(&h) {
                 h[p..p + 4].copy_from_slice(&c.to_le_bytes());
                 replace.insert("header.a7s".into(), pack(&h));
@@ -266,7 +266,7 @@ impl Backend for B {
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
             Some(n) if (0..=i32::MAX as i64).contains(&n) => Ok(()),
-            _ => Err("Must be a whole number from 0 to 2,147,483,647".into()),
+            _ => Err("this must be a whole number from 0 to 2,147,483,647".into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

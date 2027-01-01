@@ -53,7 +53,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (inner, remastered, _) = player(d).ok_or("not a player file")?;
+    let (inner, remastered, _) = player(d).ok_or(problem!(OtherFile, "not a player file"))?;
     let mut b = Builder::new(&inner);
     for (name, at, last) in CAMPAIGNS {
         let now = u32_at(&inner, at).unwrap_or(0);

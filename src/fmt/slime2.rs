@@ -568,7 +568,7 @@ impl B {
             // Limits of the editor, not of the game, so they aren't shown as a maximum.
             Leaf::Money(_) | Leaf::Vital(_) => {
                 let max = MAX_MONEY;
-                if v.as_i64().is_some_and(|n| (0..=max).contains(&n)) { Ok(()) } else { Err(format!("Must be a whole number from 0 to {max}")) }
+                if v.as_i64().is_some_and(|n| (0..=max).contains(&n)) { Ok(()) } else { Err(format!("this must be a whole number from 0 to {max}")) }
             }
             Leaf::Upgrade(i, before) => {
                 // Taking tanks away would take what is in them.
@@ -581,9 +581,9 @@ impl B {
             Leaf::PackItem(_) | Leaf::StoreItem(..) => {
                 let name = v.as_str().ok_or("must be an item's name")?;
                 let own = self.slot(leaf).is_some_and(|(s, _)| self.item_name(s.id) == name);
-                if own || self.ids.contains_key(name) { Ok(()) } else { Err("not an item a slot can hold".into()) }
+                if own || self.ids.contains_key(name) { Ok(()) } else { Err(problem!(WrongPlace, "not an item a slot can hold").into()) }
             }
-            Leaf::PlotUpgrade(..) => v.as_bool().map(|_| ()).ok_or("must be on or off".into()),
+            Leaf::PlotUpgrade(..) => v.as_bool().map(|_| ()).ok_or(problem!(OnOff).into()),
         }
     }
     fn slot(&self, leaf: Leaf) -> Option<(&Slot, i64)> {
@@ -626,7 +626,7 @@ impl Backend for B {
         let mut water = false;
         for (id, v) in changes {
             let leaf = self.leaves[*id];
-            let int = || v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("must be a whole number");
+            let int = || v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or(problem!(Whole));
             match leaf {
                 Leaf::Money(i) => {
                     let (m, n) = (&s.money[i], int()?);
@@ -649,7 +649,7 @@ impl Backend for B {
                 Leaf::Part(k) => parts.push((k, int()?)),
                 Leaf::Refinery(k) => refinery.push((k, int()?)),
                 Leaf::PackItem(_) | Leaf::PackCount(_) | Leaf::StoreItem(..) | Leaf::StoreCount(..) => {
-                    let (slot, _) = self.slot(leaf).ok_or("no such slot")?;
+                    let (slot, _) = self.slot(leaf).ok_or(problem!(Lost, "no such slot"))?;
                     if !slots.iter().any(|(at, ..)| *at == slot.from) {
                         let at = match leaf {
                             Leaf::PackItem(i) | Leaf::PackCount(i) => format!("/Pack/{i}"),
@@ -666,7 +666,7 @@ impl Backend for B {
                     });
                     let list = &mut plots[at].1;
                     list.retain(|x| *x != u);
-                    if v.as_bool().ok_or("must be on or off")? {
+                    if v.as_bool().ok_or(problem!(OnOff))? {
                         list.push(u);
                     }
                 }
@@ -680,7 +680,7 @@ impl Backend for B {
         // More tanks need more slots. The water tank is always the last one,
         // and these are added first so that an edit of that slot comes after them.
         if let (Some((at, pack)), true) = (&s.pack, tanks > 0 || water) {
-            let last = pack.last().ok_or("the vacpack has no slots")?;
+            let last = pack.last().ok_or(problem!(Lost, "the vacpack has no slots"))?;
             let had_water = s.level(WATER_TANK) > 0;
             let empty = last.holding(d, -1, 0);
             let n = pack.len() + tanks.max(0) as usize + usize::from(water);
@@ -689,10 +689,10 @@ impl Backend for B {
             p.add(place, place, empty.repeat(n - pack.len()));
         }
         for (_, slot, row) in slots {
-            let name = row["Item"].as_str().ok_or("missing item")?;
-            let count = row["Count"].as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("missing count")?;
+            let name = row["Item"].as_str().ok_or(problem!(Lost, "missing item"))?;
+            let count = row["Count"].as_i64().and_then(|n| i32::try_from(n).ok()).ok_or(problem!(Lost, "missing count"))?;
             // An empty slot has neither an item nor a count.
-            let id = if name == self.item_name(slot.id) { slot.id } else { *self.ids.get(name).ok_or("not an item a slot can hold")? };
+            let id = if name == self.item_name(slot.id) { slot.id } else { *self.ids.get(name).ok_or(problem!(WrongPlace, "not an item a slot can hold"))? };
             let (id, count) = if id == -1 || count == 0 { (-1, 0) } else { (id, count) };
             if id == slot.id {
                 p.add(slot.body + 4, slot.body + 8, count.to_le_bytes().to_vec());

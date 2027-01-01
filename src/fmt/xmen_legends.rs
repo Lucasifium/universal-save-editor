@@ -63,7 +63,7 @@ fn seal(d: &mut Vec<u8>) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let heroes = looks_like(d).then(|| heroes(d)).flatten().ok_or("This is not an X-Men Legends save, or its checksum doesn't match.")?;
+    let heroes = looks_like(d).then(|| heroes(d)).flatten().ok_or(problem!(Checksum, "This is not an X-Men Legends save, or its checksum doesn't match"))?;
     let mut b = Builder::new(d);
     let line = d[..LINE].iter().take_while(|c| **c != 0).map(|c| char::from(*c)).collect::<String>();
     b.info(&["Info", "Save"], line);

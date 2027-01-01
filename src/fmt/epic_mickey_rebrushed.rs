@@ -20,7 +20,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut doc = super::gvas::parse(d)?;
     if doc.view.pointer(PLAYER).is_none() {
-        return Err("not an Epic Mickey save".into());
+        return Err(problem!(OtherFile, "not an Epic Mickey save").into());
     }
     doc.kind_name = KIND.into();
     let number = |doc: &TreeDoc, p: &str| doc.view.pointer(p).and_then(|v| v.as_f64());

@@ -138,7 +138,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let armies = armies(d).ok_or("Not a The Battle for Middle-earth campaign save.")?;
+    let armies = armies(d).ok_or(problem!(OtherFile, "Not a The Battle for Middle-earth campaign save"))?;
     let mut b = Builder::new(d);
     let mut row = 0;
     // The rows so far: their army, the unit and the places of its three numbers.

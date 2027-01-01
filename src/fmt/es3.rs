@@ -46,7 +46,7 @@ impl Backend for Es3Backend {
                 (Tok::Text, Value::String(_)) => serde_json::to_string(v).map_err(|e| e.to_string())?,
                 (Tok::Int | Tok::Float, Value::Number(n)) => n.to_string(),
                 (Tok::Bool, Value::Bool(b)) => b.to_string(),
-                _ => return Err("value of the wrong type".into()),
+                _ => return Err(problem!(Kind, "value of the wrong type").into()),
             };
             p.add(l.start, l.end, text.into_bytes());
         }
@@ -57,11 +57,11 @@ impl Backend for Es3Backend {
         match (self.leaves[leaf].tok, v) {
             (Tok::Text, Value::String(_)) | (Tok::Bool, Value::Bool(_)) => Ok(()),
             (Tok::Int, Value::Number(n)) if n.is_i64() || n.is_u64() => Ok(()),
-            (Tok::Int, _) => Err("a whole number is needed here".into()),
+            (Tok::Int, _) => Err(problem!(Whole).into()),
             (Tok::Float, Value::Number(_)) => Ok(()),
-            (Tok::Float, _) => Err("a number is needed here".into()),
+            (Tok::Float, _) => Err(problem!(Number).into()),
             (Tok::Text, _) => Err("text is needed here".into()),
-            (Tok::Bool, _) => Err("true or false is needed here".into()),
+            (Tok::Bool, _) => Err(problem!(OnOff).into()),
         }
     }
 

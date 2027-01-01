@@ -92,7 +92,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (g, [simple, p, stats]) = places(d).ok_or("not a GTA Liberty City Stories or Vice City Stories save")?;
+    let (g, [simple, p, stats]) = places(d).ok_or(problem!(OtherFile, "not a GTA Liberty City Stories or Vice City Stories save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Money"], p, Kind::I32, 0, 99_999_999);
     b.ranged(&["Player", "Money shown on screen"], p + 15, Kind::I32, 0, 99_999_999);

@@ -28,9 +28,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let player = memchr::memmem::find(d, b"\n\"classname\" \"player\"\n").ok_or("the player was not found")?;
-    let start = memchr::memmem::rfind(&d[..=player], b"\n{\n").ok_or("the player was not found")? + 2;
-    let end = player + memchr::memmem::find(&d[player..], b"\n}").ok_or("the player was not found")?;
+    let player = memchr::memmem::find(d, b"\n\"classname\" \"player\"\n").ok_or(problem!(NoPlayer, "the player was not found"))?;
+    let start = memchr::memmem::rfind(&d[..=player], b"\n{\n").ok_or(problem!(NoPlayer, "the player was not found"))? + 2;
+    let end = player + memchr::memmem::find(&d[player..], b"\n}").ok_or(problem!(NoPlayer, "the player was not found"))?;
     let place = |field: &str| {
         let key = format!("\n\"{field}\" \"");
         let from = start + memchr::memmem::find(&d[start..end], key.as_bytes())? + key.len();
@@ -47,7 +47,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         spans.push((format!("/Player/{label}"), Span { at: [Some(at), twin].into_iter().flatten().collect(), lengths: vec![], kind }));
     }
     if view.is_empty() {
-        return Err("the player has no values".into());
+        return Err(problem!(Missing, "the player has no values").into());
     }
     Ok(finish(d, Value::from(Map::from_iter([("Player".to_owned(), view.into())])), spans, KIND))
 }

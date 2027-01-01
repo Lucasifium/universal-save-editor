@@ -37,7 +37,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Final Remix save".into());
+        return Err(problem!(OtherFile, "not a Final Remix save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Yen"], DATA + 12, Kind::U32, 0, 9_999_999);

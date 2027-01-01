@@ -75,7 +75,7 @@ struct Dat1Backend {
 }
 
 fn to_bytes(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
-    let float = || v.as_f64().ok_or("must be a number");
+    let float = || v.as_f64().ok_or(problem!(Number));
     Ok(match kind {
         Kind::Int(n, signed) => {
             let bits = 8 * n as u32;
@@ -85,12 +85,12 @@ fn to_bytes(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         Kind::F32 => {
             let f = float()? as f32;
             if !f.is_finite() {
-                return Err("this number is too large".into());
+                return Err(problem!(OutOfRange).into());
             }
             f.to_le_bytes().to_vec()
         }
         Kind::F64 => float()?.to_le_bytes().to_vec(),
-        Kind::Bool => vec![u8::from(v.as_bool().ok_or("must be on/off")?)],
+        Kind::Bool => vec![u8::from(v.as_bool().ok_or(problem!(OnOff))?)],
     })
 }
 
@@ -300,7 +300,7 @@ impl Build<'_> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "this DAT1 file holds nothing that can be read".into())
+    read(d).ok_or_else(|| problem!(Nothing, "this DAT1 file holds nothing that can be read").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

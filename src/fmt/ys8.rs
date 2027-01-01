@@ -92,7 +92,7 @@ fn choices(lists: &[&[(u16, &str)]], empty: bool) -> Choices {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Ys VIII save".into());
+        return Err(problem!(OtherFile, "not a Ys VIII save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Play time (frames, 30 per second)"], 0x2844, Kind::U32, 0, u32::MAX as i64);

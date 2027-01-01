@@ -132,7 +132,7 @@ fn owner(d: &[u8], at: usize) -> Option<&[u8]> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = pieces(d).and_then(|at| ue_pieces::unpack(&d[at..], MOST)).ok_or("The city was not found in this save")?;
+    let raw = pieces(d).and_then(|at| ue_pieces::unpack(&d[at..], MOST)).ok_or(problem!(Missing, "The city was not found in this save"))?;
     let mut b = Builder::new(&raw);
     let mut places = 0;
     for at in memmem::find_iter(&raw, b"\x06\0\0\0Stock\0") {
@@ -161,7 +161,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if places == 0 {
-        return Err("The stockpile was not found in this save".into());
+        return Err(problem!(Missing, "The stockpile was not found in this save").into());
     }
     b.inside(d, put);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))

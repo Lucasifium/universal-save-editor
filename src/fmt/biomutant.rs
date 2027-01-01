@@ -72,7 +72,7 @@ fn pack(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let d = &unpack(file).ok_or("this isn't a Biomutant save, or it is damaged")?;
+    let d = &unpack(file).ok_or(problem!(OtherFile, "this isn't a Biomutant save, or it is damaged"))?;
     let bad = "what the character has was not found";
     let player = tags(d, 0).find(|t| t.name == "PlayerSaveData").ok_or(bad)?;
     let character = within(d, &player, "CharacterSave").ok_or(bad)?;

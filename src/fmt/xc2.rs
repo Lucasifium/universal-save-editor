@@ -115,7 +115,7 @@ struct Save {
 
 /// Puts an item in the first empty slot of its pocket.
 fn add_item(d: &mut [u8], p: Pocket, id: u16, amount: i64) -> Result<(), String> {
-    let at = (0..p.slots).map(|i| p.at + i * SLOT).find(|&at| d[at..at + SLOT].iter().all(|&b| b == 0)).ok_or("The bag has no free slot.")?;
+    let at = (0..p.slots).map(|i| p.at + i * SLOT).find(|&at| d[at..at + SLOT].iter().all(|&b| b == 0)).ok_or(problem!(NoRoom, "The bag has no free slot"))?;
     let serial = le32(d, SERIALS + 4 * p.serial).max(used(d, p).map(|(at, ..)| le32(d, at + 8) & 0x3ff_ffff).max().unwrap_or(0)).saturating_add(1);
     put32(d, SERIALS + 4 * p.serial, serial);
     put32(d, at, u32::from(id) | p.kind << 13 | (amount as u32) << 19);
@@ -238,7 +238,7 @@ fn name(row: Option<&Item>, id: u16) -> String {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Xenoblade Chronicles 2 save".into());
+        return Err(problem!(OtherFile, "not a Xenoblade Chronicles 2 save").into());
     }
     let mut b = Build::default();
     let mut root = Map::new();

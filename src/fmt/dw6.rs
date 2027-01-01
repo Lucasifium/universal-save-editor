@@ -33,7 +33,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Dynasty Warriors 6 save.".into());
+        return Err(problem!(OtherFile, "Not a Dynasty Warriors 6 save").into());
     }
     let mut b = Builder::new(d);
     let weapon_names = Choices::new(&WEAPON_NAMES.split(',').zip(0..).map(|(n, i)| (n.to_string(), i)).collect::<Vec<_>>());

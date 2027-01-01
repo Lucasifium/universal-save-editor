@@ -109,7 +109,7 @@ pub(crate) fn slot_fields(b: &mut Builder, d: &[u8], s: usize, at: &[&str]) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Chrono Trigger (SNES) save".into());
+        return Err(problem!(OtherFile, "not a Chrono Trigger (SNES) save").into());
     }
     let mut b = Builder::new(d);
     let mut found = 0;

@@ -295,7 +295,7 @@ impl Edits {
             }
         }
         // The two counts only tell the game how much room to make: their sum is what matters.
-        let total = (list + named + added).checked_sub(gone).ok_or("bad table size")?;
+        let total = (list + named + added).checked_sub(gone).ok_or(problem!(Damaged, "bad table size"))?;
         let list = list.min(total);
         if (added, gone) != (0, 0) {
             out.push((pos + 1, pos + 9, [list.to_le_bytes(), (total - list).to_le_bytes()].concat()));
@@ -330,12 +330,12 @@ impl Edit {
 }
 
 fn long(raw: &[u8], i: usize) -> Result<u32, String> {
-    raw.get(i..i + 4).map(|b| u32::from_le_bytes(b.try_into().expect("four bytes"))).ok_or_else(|| "unexpected end".into())
+    raw.get(i..i + 4).map(|b| u32::from_le_bytes(b.try_into().expect("four bytes"))).ok_or_else(|| problem!(CutOff).into())
 }
 
 /// Where the value that starts at `i` ends.
 fn skip(raw: &[u8], i: usize) -> Result<usize, String> {
-    let end = match raw.get(i).ok_or("unexpected end")? {
+    let end = match raw.get(i).ok_or(problem!(CutOff))? {
         b'-' | b'0' | b'1' => i + 1,
         b'N' => i + 9,
         b'S' => i + 5 + long(raw, i + 1)? as usize,
@@ -346,9 +346,9 @@ fn skip(raw: &[u8], i: usize) -> Result<usize, String> {
             }
             at
         }
-        t => return Err(format!("unknown value tag {t:#x}")),
+        t => return Err(problem!(Layout, fmt "unknown value tag {t:#x}")),
     };
-    (end <= raw.len()).then_some(end).ok_or_else(|| "unexpected end".into())
+    (end <= raw.len()).then_some(end).ok_or_else(|| problem!(CutOff).into())
 }
 
 /// A table key as the view shows it.
@@ -379,8 +379,8 @@ fn text(t: &str) -> Vec<u8> {
 fn bytes(v: &Value) -> Result<Vec<u8>, String> {
     Ok(match v {
         Value::Bool(b) => vec![if *b { b'1' } else { b'0' }],
-        Value::Number(n) => number(n.as_f64().ok_or("bad number")?),
+        Value::Number(n) => number(n.as_f64().ok_or(problem!(Damaged, "bad number"))?),
         Value::String(t) => text(t),
-        _ => return Err("this value can't be written".into()),
+        _ => return Err(problem!(Repack).into()),
     })
 }

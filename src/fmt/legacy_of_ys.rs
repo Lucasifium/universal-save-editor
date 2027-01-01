@@ -25,7 +25,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Legacy of Ys save.".into());
+        return Err(problem!(OtherFile, "This is not a Legacy of Ys save").into());
     }
     let mut b = Builder::new(d);
     for (book, start) in BOOKS {

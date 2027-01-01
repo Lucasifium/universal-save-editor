@@ -42,10 +42,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         SKY
     } else if d.starts_with(IHNM_HEAD) {
-        ihnm(d, &mut b).ok_or("the save is cut short")?;
+        ihnm(d, &mut b).ok_or(problem!(CutOff))?;
         IHNM
     } else {
-        return Err("this game is not known".into());
+        return Err(problem!(Layout, "this game is not known").into());
     };
     Ok(b.finish(kind, Checksum::None))
 }

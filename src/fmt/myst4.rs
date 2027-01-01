@@ -124,7 +124,7 @@ fn variables(d: &[u8]) -> Option<(Vec<Variable>, usize)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (found, behind) = variables(d).ok_or("no list of variables")?;
+    let (found, behind) = variables(d).ok_or(problem!(Missing, "no list of variables"))?;
     let mut b = Builder::new(d);
     let title = 2 * size_at(d, NAME).unwrap_or(0);
     let letters: Vec<u16> = d[NAME + 4..NAME + 4 + title].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();

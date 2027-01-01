@@ -153,7 +153,7 @@ impl App {
                                 &[
                                     &crate::games::shown_counts().0,
                                     &crate::games::shown_counts().1,
-                                    &crate::games::GAMES.iter().filter(|g| g.support.starts_with("Game screen")).count(),
+                                    &crate::games::GAMES.iter().filter(|g| g.has_screen()).count(),
                                     &if WEB { tr("the full list is on the website") } else { tr("Find my game's saves lists them all") },
                                 ],
                             );

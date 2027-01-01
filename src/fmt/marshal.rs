@@ -110,14 +110,14 @@ pub(super) fn w_long(x: i64) -> Vec<u8> {
 
 /// Reads a Marshal integer: (its value, the bytes it takes).
 pub(super) fn r_long(d: &[u8]) -> Result<(i64, usize), String> {
-    let c = *d.first().ok_or("unexpected end of data")? as i8;
+    let c = *d.first().ok_or(problem!(CutOff, "unexpected end of data"))? as i8;
     Ok(match c {
         0 => (0, 1),
         5..=127 => (c as i64 - 5, 1),
         -128..=-5 => (c as i64 + 5, 1),
         _ => {
             let n = c.unsigned_abs() as usize;
-            let b = d.get(1..1 + n).ok_or("unexpected end of data")?;
+            let b = d.get(1..1 + n).ok_or(problem!(CutOff, "unexpected end of data"))?;
             let mut x: i64 = if c > 0 { 0 } else { -1 };
             for (i, &b) in b.iter().enumerate() {
                 x &= !(0xff << (8 * i));
@@ -141,12 +141,12 @@ pub(super) fn big_number(n: i64) -> Vec<u8> {
 
 impl P<'_> {
     fn byte(&mut self) -> Result<u8, String> {
-        let b = *self.d.get(self.pos).ok_or("unexpected end of data")?;
+        let b = *self.d.get(self.pos).ok_or(problem!(CutOff, "unexpected end of data"))?;
         self.pos += 1;
         Ok(b)
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -159,7 +159,7 @@ impl P<'_> {
     fn count(&mut self) -> Result<usize, String> {
         let n = self.long()?;
         if n < 0 || n as usize > self.d.len() {
-            return Err("bad length".into());
+            return Err(problem!(Damaged, "bad length").into());
         }
         Ok(n as usize)
     }
@@ -169,7 +169,7 @@ impl P<'_> {
     }
     fn symbol(&mut self, depth: usize) -> Result<String, String> {
         if depth > 400 {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         match self.byte()? {
             b':' => {
@@ -179,7 +179,7 @@ impl P<'_> {
             }
             b';' => {
                 let i = self.count()?;
-                self.syms.get(i).cloned().ok_or_else(|| "bad symbol link".into())
+                self.syms.get(i).cloned().ok_or_else(|| problem!(Damaged, "bad symbol link").into())
             }
             // Symbols with an encoding ivar: I : name, count, (sym, value)…
             b'I' => {
@@ -191,7 +191,7 @@ impl P<'_> {
                 }
                 Ok(s)
             }
-            t => Err(format!("expected a symbol, found 0x{t:02X}")),
+            t => Err(problem!(Layout, fmt "expected a symbol, found 0x{t:02X}")),
         }
     }
     fn leaf(&mut self, ptr: Option<&str>, start: usize, kind: Kind, v: Value) -> Value {
@@ -224,7 +224,7 @@ impl P<'_> {
     }
     fn value_in(&mut self, ptr: Option<&str>, depth: usize) -> Result<Value, String> {
         if depth > 400 {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         let start = self.pos;
         let sub = |key: &str| ptr.map(|p| child(p, key));
@@ -389,7 +389,7 @@ impl P<'_> {
                 let i = self.long()?;
                 Value::String(self.classes.get(&i).cloned().unwrap_or_else(|| format!("<same object as #{i}>")))
             }
-            t => return Err(format!("unknown Marshal type 0x{t:02X} at byte {start}")),
+            t => return Err(problem!(Layout, fmt "unknown Marshal type 0x{t:02X} at byte {start}")),
         })
     }
 }
@@ -404,7 +404,7 @@ struct MarshalBackend {
 
 fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
     Ok(match kind {
-        Kind::Bool => vec![if v.as_bool().ok_or("must be on/off")? { b'T' } else { b'F' }],
+        Kind::Bool => vec![if v.as_bool().ok_or(problem!(OnOff))? { b'T' } else { b'F' }],
         Kind::Fixnum => {
             let n = int_in(v, FIX_MIN, FIX_MAX, "This number")? as i64;
             [vec![b'i'], w_long(n)].concat()
@@ -413,18 +413,18 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         Kind::NilBool => return encode(Kind::Bool, v),
         Kind::NilNum => return encode(Kind::Fixnum, v),
         Kind::IntMap => {
-            let m = v.as_object().ok_or("must be a list")?;
+            let m = v.as_object().ok_or(problem!(Kind, "must be a list"))?;
             let mut out = vec![b'{'];
             out.extend(w_long(m.len() as i64));
             for (k, n) in m {
-                let k = k.parse::<i64>().map_err(|_| "an id must be a whole number")?;
+                let k = k.parse::<i64>().map_err(|_| "an id: this must be a whole number")?;
                 out.extend(encode(Kind::Fixnum, &Value::from(k))?);
                 out.extend(encode(Kind::Fixnum, n)?);
             }
             out
         }
         Kind::IntList => {
-            let a = v.as_array().ok_or("must be a list")?;
+            let a = v.as_array().ok_or(problem!(Kind, "must be a list"))?;
             let mut out = vec![b'['];
             out.extend(w_long(a.len() as i64));
             for n in a {
@@ -438,15 +438,15 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
             [vec![b'l', b[0]], w_long((b.len() as i64 - 1) / 2), b[1..].to_vec()].concat()
         }
         Kind::Float => {
-            let f = v.as_f64().ok_or("must be a number")?;
+            let f = v.as_f64().ok_or(problem!(Number))?;
             if !f.is_finite() {
-                return Err("must be a finite number".into());
+                return Err(problem!(Number).into());
             }
             let s = format!("{f}");
             [vec![b'f'], w_long(s.len() as i64), s.into_bytes()].concat()
         }
         Kind::Str => {
-            let s = v.as_str().ok_or("must be text")?;
+            let s = v.as_str().ok_or(problem!(Text))?;
             [vec![b'"'], w_long(s.len() as i64), s.as_bytes().to_vec()].concat()
         }
         Kind::Tree => return Err("can't be patched in place".into()),
@@ -547,7 +547,7 @@ impl MarshalBackend {
             if done.iter().any(|d| p.strip_prefix(d).is_some_and(|r| r.starts_with('/'))) {
                 continue;
             }
-            let old = was.view.pointer(p).ok_or("a changed value is missing from the save")?;
+            let old = was.view.pointer(p).ok_or(problem!(Missing, "a changed value is missing from the save"))?;
             g.set(p, old, v)?;
             if essentials::whole_value(p) {
                 done.push(p);
@@ -557,7 +557,7 @@ impl MarshalBackend {
         let again = read(&out)?;
         for (p, v) in todo {
             if again.view.pointer(p) != Some(v) {
-                return Err(format!("{p} doesn't read back as it was set"));
+                return Err(problem!(Reread, fmt "{p} doesn't read back as it was set"));
             }
         }
         Ok(out)
@@ -575,7 +575,7 @@ fn read(d: &[u8]) -> Result<Read, String> {
     let mut parts = Vec::new();
     while p.pos < d.len() {
         if p.take(2)? != [4, 8] {
-            return Err("not Ruby Marshal 4.8".into());
+            return Err(problem!(OtherFile, "not Ruby Marshal 4.8").into());
         }
         p.syms.clear();
         p.objects = 0;

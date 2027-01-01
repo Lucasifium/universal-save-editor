@@ -157,16 +157,16 @@ fn things(d: &[u8], list: usize) -> Vec<Thing> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    end(d).ok_or("this isn't a save of The Last of Us")?;
+    end(d).ok_or(problem!(OtherFile, "this isn't a save of The Last of Us"))?;
     let lists = lists(d);
     if lists.len() < 2 * PEOPLE * LISTS {
-        return Err("what the characters carry was not found".into());
+        return Err(problem!(NoPlayer, "what the characters carry was not found").into());
     }
     let (now, before) = lists.split_at(PEOPLE * LISTS);
-    let people = now[0].checked_sub(NAMES).ok_or("the characters were not found")?;
+    let people = now[0].checked_sub(NAMES).ok_or(problem!(NoPlayer, "the characters were not found"))?;
     let who = |n: usize| ["Joel", "Ellie", "Abby"].into_iter().find(|name| u64_at(d, people + n * 8) == Some(hash(&name.to_lowercase())));
     let (Some(first), Some(second)) = (who(0), who(1)) else {
-        return Err("the characters were not found".into());
+        return Err(problem!(NoPlayer, "the characters were not found").into());
     };
     let mut b = Builder::new(d);
     for (n, who) in [first, second].into_iter().enumerate() {
@@ -210,7 +210,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("what the characters carry was not found".into());
+        return Err(problem!(NoPlayer, "what the characters carry was not found").into());
     }
     let kind = if first == "Joel" { KIND_1 } else { KIND_2 };
     Ok(b.finish(kind, Checksum::Custom(sum)).with_note(crate::i18n::tx("Four pieces of a crafting material make one.")))

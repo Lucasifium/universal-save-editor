@@ -188,9 +188,9 @@ impl Backend for RaftBackend {
         let mut p = Patches::default();
         new.sort_by_key(|c| c.0);
         // The edited texts may have taken a number each.
-        let mut id = self.inner.top_id.checked_add(old.len() as i32).ok_or("the file has no object numbers left")?;
+        let mut id = self.inner.top_id.checked_add(old.len() as i32).ok_or(problem!(Lost, "the file has no object numbers left"))?;
         let mut next = || {
-            id = id.checked_add(1).ok_or("the file has no object numbers left")?;
+            id = id.checked_add(1).ok_or(problem!(Lost, "the file has no object numbers left"))?;
             Ok::<i32, String>(id)
         };
         let mut added: Vec<Vec<u8>> = vec![vec![]; self.boxes.list.len()];
@@ -204,20 +204,20 @@ impl Backend for RaftBackend {
             objects.extend(slot_id.to_le_bytes());
             objects.extend(&self.boxes.head);
             for x in [slot, item.into(), stack.into(), 1] {
-                objects.extend(i16::try_from(x).map_err(|_| "This value is out of range")?.to_le_bytes());
+                objects.extend(i16::try_from(x).map_err(|_| problem!(OutOfRange))?.to_le_bytes());
             }
             objects.extend(super::string_record(next()?, ""));
         }
         for (b, refs) in self.boxes.list.iter().zip(added).filter(|(_, r)| !r.is_empty()) {
             let (len_at, end) = b.array;
-            let len = self.inner.raw.get(len_at..len_at + 4).and_then(|l| l.try_into().ok()).map(i32::from_le_bytes).ok_or("bad slot list")?;
+            let len = self.inner.raw.get(len_at..len_at + 4).and_then(|l| l.try_into().ok()).map(i32::from_le_bytes).ok_or(problem!(Damaged, "bad slot list"))?;
             p.add(len_at, len_at + 4, (len + (refs.len() / 5) as i32).to_le_bytes().to_vec());
             p.add(end, end, refs);
         }
         let learn: Vec<u8> = new.iter().filter(|c| c.1 == true).filter_map(|c| self.recipe(c.0)).flat_map(i32::to_le_bytes).collect();
         if let (Some(l), false) = (self.boxes.learned, learn.is_empty()) {
             let used = l.array.0 + 5 + l.size * 4;
-            let size = i32::try_from(l.size + learn.len() / 4).map_err(|_| "bad recipe list")?.to_le_bytes();
+            let size = i32::try_from(l.size + learn.len() / 4).map_err(|_| problem!(Damaged, "bad recipe list"))?.to_le_bytes();
             // The spare room goes; the list then fills its array exactly.
             p.add(l.array.0, l.array.0 + 4, size.to_vec());
             p.add(used, l.array.1, learn);
@@ -237,8 +237,8 @@ impl Backend for RaftBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.place(leaf) {
             Some(_) if v == EMPTY || item(v).is_some() => Ok(()),
-            Some(_) => Err("pick one from the list".into()),
-            None if self.recipe(leaf).is_some() => v.as_bool().map(|_| ()).ok_or_else(|| "tick or untick it".into()),
+            Some(_) => Err(problem!(PickOne).into()),
+            None if self.recipe(leaf).is_some() => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
             None => self.inner.check(leaf, v),
         }
     }

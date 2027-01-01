@@ -60,7 +60,7 @@ impl Backend for PaBackend {
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if self.leaves.get(leaf).is_some_and(|l| l.progress) && !v.as_f64().is_some_and(|f| (0.0..=1.0).contains(&f)) {
-            return Err("must be between 0 and 1".into());
+            return Err("this must be a number from 0 to 1".into());
         }
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r', ' '])) {
             return Err("A value can't contain a space or a line break".into());
@@ -80,7 +80,7 @@ pub fn looks(text: &str) -> bool {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a Prison Architect save".into());
+        return Err(problem!(OtherFile, "not a Prison Architect save").into());
     }
     let mut leaves: Vec<Leaf> = vec![];
     let mut settings = Map::new();

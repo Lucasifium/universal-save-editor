@@ -62,9 +62,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a South Park: The Stick of Truth save".into());
+        return Err(problem!(OtherFile, "not a South Park: The Stick of Truth save").into());
     }
-    read(d).ok_or_else(|| "this South Park: The Stick of Truth save could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "this South Park: The Stick of Truth save could not be read").into())
 }
 
 /// The first item record and how many there are: the count sits twelve bytes ahead of them, and

@@ -96,7 +96,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let party = party(d).ok_or("The party isn't in this Redemption save. Open the file !main.nsg.")?;
+    let party = party(d).ok_or(problem!(Missing, "The party isn't in this Redemption save. Open the file !main.nsg"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Money"], party[0].0 - MONEY_BEFORE, Kind::I32, 0, OPEN);
     for &(record, short) in &party {

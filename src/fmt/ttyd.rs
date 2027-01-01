@@ -33,7 +33,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Paper Mario: The Thousand-Year Door save".into());
+        return Err(problem!(OtherFile, "not a Paper Mario: The Thousand-Year Door save").into());
     }
     let mut b = Builder::new(d);
     b.big_endian = true;

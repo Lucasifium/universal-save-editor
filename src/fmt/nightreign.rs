@@ -402,7 +402,7 @@ fn plain_of<'a>(raw: &[u8], plains: &'a mut HashMap<usize, Vec<u8>>, off: usize,
         std::collections::hash_map::Entry::Occupied(o) => o.into_mut(),
         std::collections::hash_map::Entry::Vacant(slot) => {
             let e = Entry { name: String::new(), offset: off, size };
-            slot.insert(decrypt(raw, &e).ok_or("the save's character data no longer decrypts")?)
+            slot.insert(decrypt(raw, &e).ok_or(problem!(Decrypt, "the save's character data no longer decrypts"))?)
         }
     })
 }
@@ -478,11 +478,11 @@ impl Backend for NrBackend {
         let mut plains: HashMap<usize, Vec<u8>> = HashMap::new();
         let mut done = HashSet::new();
         for (id, v) in changes {
-            match self.leaves.get(*id).ok_or("couldn't locate an edited value")? {
+            match self.leaves.get(*id).ok_or(problem!(Lost, "couldn't locate an edited value"))? {
                 Leaf::Amount { off, size, at } => {
                     let n = int_in(v, 0, MAX_AMOUNT, "this amount")? as u32;
                     let p = plain_of(&self.raw, &mut plains, *off, *size)?;
-                    p.get_mut(*at..*at + 4).ok_or("couldn't locate an edited value")?.copy_from_slice(&n.to_le_bytes());
+                    p.get_mut(*at..*at + 4).ok_or(problem!(Lost, "couldn't locate an edited value"))?.copy_from_slice(&n.to_le_bytes());
                 }
                 Leaf::Vessel { off, size, at, base, ch, colours, preset_at, .. } => {
                     if !done.insert((*off, *at, 0u8)) {
@@ -494,7 +494,7 @@ impl Backend for NrBackend {
                     }
                     let p = plain_of(&self.raw, &mut plains, *off, *size)?;
                     for (k, h) in hs.iter().enumerate() {
-                        p.get_mut(at + k * 4..at + k * 4 + 4).ok_or("couldn't locate an edited vessel")?.copy_from_slice(&h.to_le_bytes());
+                        p.get_mut(at + k * 4..at + k * 4 + 4).ok_or(problem!(Lost, "couldn't locate an edited vessel"))?.copy_from_slice(&h.to_le_bytes());
                     }
                     // The hero's relics no longer come from a saved preset.
                     if let Some(b) = preset_at.and_then(|i| p.get_mut(i)) {
@@ -505,20 +505,20 @@ impl Backend for NrBackend {
                     if !done.insert((*off, *rec, 2u8)) {
                         continue;
                     }
-                    let name = view.pointer(&format!("{base}/Colour")).and_then(Value::as_str).ok_or("couldn't locate an edited relic")?;
+                    let name = view.pointer(&format!("{base}/Colour")).and_then(Value::as_str).ok_or(problem!(Lost, "couldn't locate an edited relic"))?;
                     let c = COLOURS.iter().position(|&x| x == name).ok_or("not a relic colour")? as u8;
-                    let new = sibling(*relic, c).ok_or("the game has no relic like this one in that colour")?;
+                    let new = sibling(*relic, c).ok_or(problem!(Lost, "the game has no relic like this one in that colour"))?;
                     if !self.vessels_fit(view, *ch) || !self.colour_options(view, *relic, *handle, *ch).iter().any(|x| x == name) {
                         return Err("a relic's new colour doesn't fit a vessel slot it is in, so the save wasn't written".into());
                     }
                     let p = plain_of(&self.raw, &mut plains, *off, *size)?;
                     let word = |p: &Vec<u8>, at: usize| p.get(at..at + 4).and_then(|b| b.try_into().ok()).map(u32::from_le_bytes);
                     if word(p, *rec) != Some(*handle) || word(p, rec + 4).map(|s| family(s & 0x00FF_FFFF)) != Some(family(*relic)) {
-                        return Err("couldn't locate an edited relic".into());
+                        return Err(problem!(Lost, "couldn't locate an edited relic").into());
                     }
                     // The id is kept twice in the record.
                     for at in [rec + 4, rec + 8] {
-                        p.get_mut(at..at + 4).ok_or("couldn't locate an edited relic")?.copy_from_slice(&(new | 0x8000_0000).to_le_bytes());
+                        p.get_mut(at..at + 4).ok_or(problem!(Lost, "couldn't locate an edited relic"))?.copy_from_slice(&(new | 0x8000_0000).to_le_bytes());
                     }
                 }
                 Leaf::Effect { off, size, rec, relic, base, .. } => {
@@ -535,19 +535,19 @@ impl Backend for NrBackend {
                     let stored = p.get(*rec + 4..*rec + 8).and_then(|b| b.try_into().ok()).map(u32::from_le_bytes);
                     // The colour may be changed in the same save: same family, same pools.
                     if stored.map(|s| family(s & 0x00FF_FFFF)) != Some(family(*relic)) {
-                        return Err("couldn't locate an edited relic".into());
+                        return Err(problem!(Lost, "couldn't locate an edited relic").into());
                     }
                     for (k, at) in FX_AT.iter().enumerate() {
-                        p.get_mut(rec + at..rec + at + 4).ok_or("couldn't locate an edited relic")?.copy_from_slice(&fx[k].to_le_bytes());
+                        p.get_mut(rec + at..rec + at + 4).ok_or(problem!(Lost, "couldn't locate an edited relic"))?.copy_from_slice(&fx[k].to_le_bytes());
                     }
                 }
             }
         }
         for (off, mut p) in plains {
             fix_sum(&mut p);
-            let iv: [u8; 16] = out[off..off + 16].try_into().map_err(|_| "bad IV")?;
+            let iv: [u8; 16] = out[off..off + 16].try_into().map_err(|_| problem!(Decrypt, "bad IV"))?;
             let n = p.len();
-            cbc::Encryptor::<aes::Aes128>::new(&KEY.into(), &iv.into()).encrypt_padded_mut::<NoPadding>(&mut p, n).map_err(|_| "the character data must stay a multiple of 16 bytes")?;
+            cbc::Encryptor::<aes::Aes128>::new(&KEY.into(), &iv.into()).encrypt_padded_mut::<NoPadding>(&mut p, n).map_err(|_| problem!(SameSize, "the character data must stay a multiple of 16 bytes"))?;
             out[off + 16..off + 16 + n].copy_from_slice(&p);
         }
         Ok(out)
@@ -555,11 +555,11 @@ impl Backend for NrBackend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.leaves.get(leaf) {
-            Some(Leaf::Effect { .. }) => v.as_str().and_then(effect_id).map(|_| ()).ok_or_else(|| "Pick an effect from the list".to_string()),
-            Some(Leaf::Colour { .. }) => v.as_str().filter(|n| COLOURS[..4].contains(n)).map(|_| ()).ok_or_else(|| "Pick a colour from the list".to_string()),
+            Some(Leaf::Effect { .. }) => v.as_str().and_then(effect_id).map(|_| ()).ok_or_else(|| problem!(PickOne).to_string()),
+            Some(Leaf::Colour { .. }) => v.as_str().filter(|n| COLOURS[..4].contains(n)).map(|_| ()).ok_or_else(|| problem!(PickOne).to_string()),
             Some(Leaf::Vessel { ch, .. }) => match v.as_str() {
                 Some(l) if l == EMPTY_SLOT || self.chars.get(*ch).is_some_and(|o| o.by_label.contains_key(l)) => Ok(()),
-                _ => Err("Pick a relic from the list".to_string()),
+                _ => Err(problem!(PickOne).to_string()),
             },
             _ => int_in(v, 0, MAX_AMOUNT, "this amount").map(|_| ()),
         }
@@ -574,11 +574,11 @@ impl Backend for NrBackend {
         if let Some(Leaf::Vessel { base, ch, colours, slot, .. }) = self.leaves.get(leaf) {
             self.check(leaf, v)?;
             let ok = self.vessel_options(view, base, *ch, colours, *slot).is_some_and(|o| o.iter().any(|x| Some(x.as_str()) == v.as_str()));
-            return if ok { Ok(()) } else { Err("That relic doesn't fit this slot (colour, deep or already in the vessel)".into()) };
+            return if ok { Ok(()) } else { Err(problem!(WrongPlace, "That relic doesn't fit this slot (colour, deep or already in the vessel)").into()) };
         }
         let Some(Leaf::Effect { relic, base, slot, .. }) = self.leaves.get(leaf) else { return self.check(leaf, v) };
         self.check(leaf, v)?;
-        let fx = Self::effects_in(view, base).ok_or("Pick an effect from the list")?;
+        let fx = Self::effects_in(view, base).ok_or(problem!(PickOne))?;
         if options(*relic, fx, *slot).iter().any(|o| Some(o.as_str()) == v.as_str()) {
             Ok(())
         } else {
@@ -740,7 +740,7 @@ fn loadout(p: &[u8], inv_end: usize) -> Vec<VesselAt> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let es = entries(d).ok_or("not a Nightreign save")?;
+    let es = entries(d).ok_or(problem!(OtherFile, "not a Nightreign save"))?;
     let mut chars = vec![];
     let mut editable = HashMap::new();
     let mut leaves = vec![];
@@ -748,12 +748,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for e in es.iter().filter(|e| e.name.starts_with("USER_DATA") && e.name[9..].parse::<u32>().is_ok_and(|n| n < 10)) {
         let Some(p) = decrypt(d, e) else { continue };
         if !sum_ok(&p) {
-            return Err(format!("{} doesn't match its checksum", e.name));
+            return Err(problem!(Damaged, fmt "{} doesn't match its checksum", e.name));
         }
         let Some(s) = slot(&p) else { continue };
         let i = chars.len();
-        let murks = u32_at(&p, s.name_at + 52).ok_or("the save ends early")?;
-        let sigs = u32_at(&p, s.name_at - 64).ok_or("the save ends early")?;
+        let murks = u32_at(&p, s.name_at + 52).ok_or(problem!(CutOff))?;
+        let sigs = u32_at(&p, s.name_at - 64).ok_or(problem!(CutOff))?;
         editable.insert(format!("/Characters/{i}/Murks"), leaves.len());
         leaves.push(Leaf::Amount { off: e.offset, size: e.size, at: s.name_at + 52 });
         editable.insert(format!("/Characters/{i}/Sigs"), leaves.len());
@@ -846,7 +846,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         chars.push(Value::Object(m));
     }
     if chars.is_empty() {
-        return Err("this Nightreign save holds no character".into());
+        return Err(problem!(NoPlayer, "this Nightreign save holds no character").into());
     }
     let view = json!({ "Characters": chars });
     Ok(TreeDoc::new(view, editable, KIND, Box::new(NrBackend { raw: d.to_vec(), leaves, chars: owned_by_char })))

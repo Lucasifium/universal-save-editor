@@ -87,7 +87,7 @@ pub fn close(p: &Packed, inner: &[u8]) -> Result<Vec<u8>, String> {
     out[p.size_at..p.size_at + 4].copy_from_slice(&(z.len() as u32 + 4).to_le_bytes());
     out[p.count_at..p.count_at + 4].copy_from_slice(&(z.len() as u32).to_le_bytes());
     if told {
-        out.get_mut(length_at..length_at + 4).ok_or("the save ends early")?.copy_from_slice(&(inner.len() as u32).to_le_bytes());
+        out.get_mut(length_at..length_at + 4).ok_or(problem!(CutOff))?.copy_from_slice(&(inner.len() as u32).to_le_bytes());
     }
     Ok(out)
 }
@@ -444,9 +444,9 @@ const WINDOW: usize = 0x40_0000;
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Jedi: Fallen Order save".into());
+        return Err(problem!(OtherFile, "not a Jedi: Fallen Order save").into());
     }
-    let player = record(d, PLAYER, 0, WINDOW).ok_or("the player's record wasn't found")?;
+    let player = record(d, PLAYER, 0, WINDOW).ok_or(problem!(Missing, "the player's record wasn't found"))?;
     let mut b = Builder::new(d);
     let int = |b: &mut Builder, path: &[&str], props: &[Prop], name: &str, hi: i64| {
         if let Some(p) = props.iter().find(|p| p.name == name && p.typ == "IntProperty" && p.size == 4) {

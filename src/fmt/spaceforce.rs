@@ -15,7 +15,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Spaceforce profile.".into());
+        return Err(problem!(OtherFile, "This is not a Spaceforce profile").into());
     }
     let mut t = TextValues::new(d);
     t.decimal(&["Pilot", "Money"], between(d, 0, "\n   money: ", b'\n'), 0.0, 9_999_999.0, 6);

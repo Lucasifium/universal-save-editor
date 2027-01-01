@@ -40,7 +40,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Hero { kind, at } = hero(d).ok_or("Not a Blade & Sword save.")?;
+    let Hero { kind, at } = hero(d).ok_or(problem!(OtherFile, "Not a Blade & Sword save"))?;
     let mut b = Builder::new(d);
     let name = d[4..].split(|&b| b == 0).next().unwrap_or_default();
     b.info(&["Hero", "Name"], encoding_rs::GBK.decode(name).0.to_string());

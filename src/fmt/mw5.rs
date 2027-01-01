@@ -23,9 +23,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a MechWarrior 5 save".into());
+        return Err(problem!(OtherFile, "not a MechWarrior 5 save").into());
     }
-    read(d).ok_or_else(|| "this MechWarrior 5 save could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "this MechWarrior 5 save could not be read").into())
 }
 
 /// The property list inside a struct property.

@@ -167,16 +167,16 @@ fn put(v: &V, old: bool, out: &mut Vec<u8>) {
 type Path = Vec<usize>;
 
 fn apply(v: &mut V, path: &[usize], new: &Value) -> Result<(), String> {
-    let float = || new.as_f64().filter(|f| f.is_finite()).ok_or("must be a number");
+    let float = || new.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number));
     match (v, path) {
         (V::Real(f), []) => *f = float()?,
-        (V::Bool(f), []) => *f = f64::from(u8::from(new.as_bool().ok_or("must be on/off")?)),
+        (V::Bool(f), []) => *f = f64::from(u8::from(new.as_bool().ok_or(problem!(OnOff))?)),
         (V::Int32(n), []) => *n = int_in(new, i32::MIN.into(), i32::MAX.into(), "This number")? as i32,
         (V::Int64(n), []) => *n = int_in(new, i64::MIN.into(), i64::MAX.into(), "This number")? as i64,
-        (V::Text(b), []) => *b = new.as_str().ok_or("must be text")?.as_bytes().to_vec(),
+        (V::Text(b), []) => *b = new.as_str().ok_or(problem!(Text))?.as_bytes().to_vec(),
         (V::Dump(d), path) => d.set(path, new)?,
-        (V::Array(_, rows), [i, rest @ ..]) => apply(rows.iter_mut().flatten().nth(*i).ok_or("bad place")?, rest, new)?,
-        _ => return Err("this value can't be edited".into()),
+        (V::Array(_, rows), [i, rest @ ..]) => apply(rows.iter_mut().flatten().nth(*i).ok_or(problem!(Lost, "bad place"))?, rest, new)?,
+        _ => return Err(problem!(Fixed).into()),
     }
     Ok(())
 }
@@ -201,8 +201,8 @@ impl Dump {
         path.split_first().is_some_and(|(i, rest)| self.items.get(*i).is_some_and(|v| at(v, rest)))
     }
     pub fn set(&mut self, path: &[usize], new: &Value) -> Result<(), String> {
-        let (i, rest) = path.split_first().ok_or("this value can't be edited")?;
-        apply(self.items.get_mut(*i).ok_or("bad place")?, rest, new)
+        let (i, rest) = path.split_first().ok_or(problem!(Fixed))?;
+        apply(self.items.get_mut(*i).ok_or(problem!(Lost, "bad place"))?, rest, new)
     }
     /// What it holds, with the place of each value that can be edited added to `out`.
     pub fn view(&self, ptr: &str, path: &mut Path, out: &mut Vec<(String, Path)>) -> Value {
@@ -304,7 +304,7 @@ impl Backend for Doc {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match &self.leaves[leaf] {
             Leaf::In(n, path) => self.dumps[*n].2.clone().set(path, v),
-            Leaf::Line(..) if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) => Err("One line of the file can't hold a line break".into()),
+            Leaf::Line(..) if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) => Err(problem!(Letters, "One line of the file can't hold a line break").into()),
             Leaf::Line(..) => Ok(()),
         }
     }

@@ -61,7 +61,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Silverfall character.".into());
+        return Err(problem!(OtherFile, "This is not a Silverfall character").into());
     }
     let inner = gather(d);
     let mut b = Builder::new(&inner);

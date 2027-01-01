@@ -25,14 +25,14 @@ const HEADER: &[u8] = b"\x0bLcfSaveData";
 fn number(d: &[u8], pos: &mut usize) -> Result<u32, String> {
     let mut v: u32 = 0;
     for _ in 0..5 {
-        let b = *d.get(*pos).ok_or("unexpected end of data")?;
+        let b = *d.get(*pos).ok_or(problem!(CutOff, "unexpected end of data"))?;
         *pos += 1;
         v = (v << 7) | u32::from(b & 0x7F);
         if b < 0x80 {
             return Ok(v);
         }
     }
-    Err("bad number".into())
+    Err(problem!(Damaged, "bad number").into())
 }
 
 fn put_number(out: &mut Vec<u8>, v: u32) {
@@ -71,7 +71,7 @@ impl Chunks {
                 break;
             }
             let n = number(d, pos)? as usize;
-            let end = pos.checked_add(n).filter(|e| *e <= d.len()).ok_or("chunk runs past the end")?;
+            let end = pos.checked_add(n).filter(|e| *e <= d.len()).ok_or(problem!(CutOff, "chunk runs past the end"))?;
             out.list.push((id, d[*pos..end].to_vec()));
             *pos = end;
         }
@@ -81,7 +81,7 @@ impl Chunks {
         let mut pos = 0;
         let c = Chunks::read(d, &mut pos)?;
         if pos != d.len() {
-            return Err("data after the last chunk".into());
+            return Err(problem!(Damaged, "data after the last chunk").into());
         }
         Ok(c)
     }
@@ -125,7 +125,7 @@ fn read_array(d: &[u8]) -> Result<Vec<(u32, Chunks)>, String> {
     let mut pos = 0;
     let n = number(d, &mut pos)? as usize;
     if n > d.len() {
-        return Err("bad count".into());
+        return Err(problem!(Damaged, "bad count").into());
     }
     let mut out = Vec::with_capacity(n);
     for _ in 0..n {
@@ -137,7 +137,7 @@ fn read_array(d: &[u8]) -> Result<Vec<(u32, Chunks)>, String> {
         out.push((id, c));
     }
     if pos != d.len() {
-        return Err("data after the last record".into());
+        return Err(problem!(Damaged, "data after the last record").into());
     }
     Ok(out)
 }
@@ -252,13 +252,13 @@ struct Lsd {
 
 impl Lsd {
     fn read(d: &[u8]) -> Result<Lsd, String> {
-        let body = d.strip_prefix(HEADER).ok_or("not an RPG Maker 2000/2003 save")?;
+        let body = d.strip_prefix(HEADER).ok_or(problem!(OtherFile, "not an RPG Maker 2000/2003 save"))?;
         let top = Chunks::all(body)?;
-        let part = |id: u32| top.get(id).ok_or("a part of the save is missing").map(Chunks::all).map_err(String::from)?;
+        let part = |id: u32| top.get(id).ok_or(problem!(Missing, "a part of the save is missing")).map(Chunks::all).map_err(String::from)?;
         let title = top.get(S_TITLE).map(Chunks::all).transpose()?;
         let system = part(S_SYSTEM)?;
         let party = part(S_PARTY)?;
-        let actors = read_array(top.get(S_ACTORS).ok_or("a part of the save is missing")?)?;
+        let actors = read_array(top.get(S_ACTORS).ok_or(problem!(Missing, "a part of the save is missing"))?)?;
         let mut texts: Vec<&[u8]> = title.as_ref().and_then(|t| t.get(0x0B)).into_iter().collect();
         texts.extend(actors.iter().flat_map(|(_, a)| [0x01, 0x02, 0x0B].into_iter().filter_map(|c| a.get(c))));
         let enc = guess(&texts);
@@ -292,7 +292,7 @@ impl Lsd {
     }
 
     fn set_items(&mut self, want: &BTreeMap<i64, i64>) -> Result<(), String> {
-        let mut list = self.items().ok_or("the item list can't be read")?;
+        let mut list = self.items().ok_or(problem!(Damaged, "the item list can't be read"))?;
         let sorted = list.windows(2).all(|w| w[0].0 < w[1].0);
         list.retain(|(id, _, _)| want.contains_key(id));
         for (&id, &n) in want {
@@ -323,7 +323,7 @@ impl Lsd {
         let n = v.as_i64().unwrap_or(0);
         match leaf {
             Leaf::Int(S_SYSTEM, c, ..) => self.system.set(c, int_bytes(n)),
-            Leaf::Int(S_TITLE, c, ..) => self.title.as_mut().ok_or("no title part")?.set(c, int_bytes(n)),
+            Leaf::Int(S_TITLE, c, ..) => self.title.as_mut().ok_or(problem!(Lost, "no title part"))?.set(c, int_bytes(n)),
             Leaf::Int(_, c, ..) => self.party.set(c, int_bytes(n)),
             Leaf::ActorInt(i, c, ..) => self.actors[i].1.set(c, int_bytes(n)),
             Leaf::ActorText(i, c) => {
@@ -332,7 +332,7 @@ impl Lsd {
             }
             Leaf::HeroName => {
                 let b = self.bytes_of(v)?;
-                self.title.as_mut().ok_or("no title part")?.set(0x0B, b);
+                self.title.as_mut().ok_or(problem!(Lost, "no title part"))?.set(0x0B, b);
             }
             Leaf::Skills(i) => {
                 let b = shorts(v);
@@ -340,8 +340,8 @@ impl Lsd {
                 self.actors[i].1.set(0x34, b);
             }
             Leaf::Gear(i, slot) => {
-                let mut b = self.actors[i].1.get(0x3D).ok_or("no equipment")?.to_vec();
-                b.get_mut(slot * 2..slot * 2 + 2).ok_or("no equipment")?.copy_from_slice(&(n as i16).to_le_bytes());
+                let mut b = self.actors[i].1.get(0x3D).ok_or(problem!(Lost, "no equipment"))?.to_vec();
+                b.get_mut(slot * 2..slot * 2 + 2).ok_or(problem!(Lost, "no equipment"))?.copy_from_slice(&(n as i16).to_le_bytes());
                 self.actors[i].1.set(0x3D, b);
             }
             Leaf::Members => {
@@ -354,13 +354,13 @@ impl Lsd {
                 self.set_items(&want)?;
             }
             Leaf::Variable(i) => {
-                let mut b = self.system.get(0x22).ok_or("no variables")?.to_vec();
-                b.get_mut(i * 4..i * 4 + 4).ok_or("no such variable")?.copy_from_slice(&(n as i32).to_le_bytes());
+                let mut b = self.system.get(0x22).ok_or(problem!(Lost, "no variables"))?.to_vec();
+                b.get_mut(i * 4..i * 4 + 4).ok_or(problem!(Lost, "no such variable"))?.copy_from_slice(&(n as i32).to_le_bytes());
                 self.system.set(0x22, b);
             }
             Leaf::Switch(i) => {
-                let mut b = self.system.get(0x20).ok_or("no switches")?.to_vec();
-                *b.get_mut(i).ok_or("no such switch")? = u8::from(v.as_bool().unwrap_or(false));
+                let mut b = self.system.get(0x20).ok_or(problem!(Lost, "no switches"))?.to_vec();
+                *b.get_mut(i).ok_or(problem!(Lost, "no such switch"))? = u8::from(v.as_bool().unwrap_or(false));
                 self.system.set(0x20, b);
             }
         }
@@ -368,13 +368,13 @@ impl Lsd {
     }
 
     fn bytes_of(&self, v: &Value) -> Result<Vec<u8>, String> {
-        let s = v.as_str().ok_or("must be text")?;
+        let s = v.as_str().ok_or(problem!(Text))?;
         let Some(enc) = self.enc else {
-            return if s.chars().all(|c| matches!(c, ' '..='~')) { Ok(s.as_bytes().to_vec()) } else { Err("This save has only plain English letters, so what else its game can show isn't known".into()) };
+            return if s.chars().all(|c| matches!(c, ' '..='~')) { Ok(s.as_bytes().to_vec()) } else { Err(problem!(Layout, "This save has only plain English letters, so what else its game can show isn't known").into()) };
         };
         let (b, _, bad) = enc.encode(s);
         if bad || s.contains(['\n', '\r', '\u{1}']) {
-            return Err(format!("This game keeps its text in {}, which doesn't have all of these letters", enc.name()));
+            return Err(problem!(Letters, fmt "This game keeps its text in {}, which doesn't have all of these letters", enc.name()));
         }
         Ok(b.into_owned())
     }
@@ -483,7 +483,7 @@ impl Lsd {
 /// Whether `v` can go where `leaf` is.
 fn check(leaf: Leaf, v: &Value) -> Result<(), String> {
     let id_list = |most: usize| -> Result<(), String> {
-        let a = v.as_array().ok_or("must be a list")?;
+        let a = v.as_array().ok_or(problem!(Kind, "must be a list"))?;
         if a.len() > most {
             return Err(format!("There is room for {most}"));
         }
@@ -491,16 +491,16 @@ fn check(leaf: Leaf, v: &Value) -> Result<(), String> {
     };
     match leaf {
         Leaf::Int(_, _, lo, hi) | Leaf::ActorInt(_, _, lo, hi) => int_in(v, lo as i128, hi as i128, "This number").map(|_| ()),
-        Leaf::ActorText(..) | Leaf::HeroName => v.as_str().map(|_| ()).ok_or("must be text".into()),
+        Leaf::ActorText(..) | Leaf::HeroName => v.as_str().map(|_| ()).ok_or(problem!(Text).into()),
         Leaf::Skills(_) => id_list(5000),
         Leaf::Members => id_list(4),
         Leaf::Gear(..) => int_in(v, 0, 5000, "An id").map(|_| ()),
-        Leaf::Items => v.as_object().ok_or("must be a list")?.iter().try_for_each(|(k, n)| {
-            k.parse::<i64>().ok().filter(|k| (1..=5000).contains(k)).ok_or("An id must be between 1 and 5000")?;
+        Leaf::Items => v.as_object().ok_or(problem!(Kind, "must be a list"))?.iter().try_for_each(|(k, n)| {
+            k.parse::<i64>().ok().filter(|k| (1..=5000).contains(k)).ok_or("An id: this must be a number from 1 to 5000")?;
             int_in(n, 1, 99, "A count").map(|_| ())
         }),
         Leaf::Variable(_) => int_in(v, -9_999_999, 9_999_999, "This number").map(|_| ()),
-        Leaf::Switch(_) => v.as_bool().map(|_| ()).ok_or("must be on/off".into()),
+        Leaf::Switch(_) => v.as_bool().map(|_| ()).ok_or(problem!(OnOff).into()),
     }
 }
 
@@ -537,7 +537,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut save = Lsd::read(d)?;
     if Lsd::write(&save) != d {
-        return Err("this save doesn't pack back to the same bytes".into());
+        return Err(problem!(Reread, "this save doesn't pack back to the same bytes").into());
     }
     let (view, editable) = save.view();
     Ok(TreeDoc::new(view, editable, KIND, Box::new(save)))

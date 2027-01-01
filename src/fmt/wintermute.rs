@@ -146,12 +146,12 @@ impl<'a> Objects<'a> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let own = &d[header(d).ok_or("not a Wintermute Engine save")?..];
-    let size = size_at(own, 16).filter(|n| *n <= MOST && own.len() > HEAD).ok_or("not a Wintermute Engine save")?;
-    let inner = super::zlib::unzlib(&own[HEAD..], size).ok_or("the save is cut short or damaged")?;
-    let objects = Objects::read(&inner).ok_or("the list of objects was not found in this save")?;
+    let own = &d[header(d).ok_or(problem!(OtherFile, "not a Wintermute Engine save"))?..];
+    let size = size_at(own, 16).filter(|n| *n <= MOST && own.len() > HEAD).ok_or(problem!(OtherFile, "not a Wintermute Engine save"))?;
+    let inner = super::zlib::unzlib(&own[HEAD..], size).ok_or(problem!(CutOff))?;
+    let objects = Objects::read(&inner).ok_or(problem!(Missing, "the list of objects was not found in this save"))?;
     let variables: HashMap<u32, Variable> = objects.of("CScValue").into_iter().filter_map(|(id, at)| Some((id, objects.variable(at)?))).collect();
-    let global = variables.values().find(|v| v.holds.iter().any(|h| h.0 == CONSTANT)).ok_or("the story was not found in this save")?;
+    let global = variables.values().find(|v| v.holds.iter().any(|h| h.0 == CONSTANT)).ok_or(problem!(Missing, "the story was not found in this save"))?;
     let mut b = Builder::new(&inner);
     for (name, id) in &global.holds {
         // Constants of the engine and settings of the game are in capitals.
@@ -179,9 +179,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn carry(d: &mut Vec<u8>, picks: &[(Arc<str>, String)]) -> Result<(), String> {
-    let objects = Objects::read(d).ok_or("the list of objects is missing")?;
-    let class = objects.classes.get("CAdItem").ok_or("the items are missing")?.0;
-    let (mut bag, start, end) = objects.bag(&objects.items()).ok_or("the inventory is missing")?;
+    let objects = Objects::read(d).ok_or(problem!(Lost, "the list of objects is missing"))?;
+    let class = objects.classes.get("CAdItem").ok_or(problem!(Lost, "the items are missing"))?.0;
+    let (mut bag, start, end) = objects.bag(&objects.items()).ok_or(problem!(Lost, "the inventory is missing"))?;
     carried::apply(&mut bag, picks, |tag| tag.parse().ok())?;
     let mut list = (bag.len() as u32).to_le_bytes().to_vec();
     for id in bag {

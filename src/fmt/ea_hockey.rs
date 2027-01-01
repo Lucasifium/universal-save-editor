@@ -146,7 +146,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let find = |name| Table::find(d, name).ok_or("not a roster of NHL 06 or NHL 07");
+    let find = |name| Table::find(d, name).ok_or(problem!(OtherFile, "not a roster of NHL 06 or NHL 07"));
     let people = find(b"SPBT")?;
     let mut b = Builder::new(d);
     b.info(&["Info", "Players"], people.count);
@@ -162,7 +162,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let of_player = [("Jersey number", "JERS", 0, 0, 99), ("Height (inches)", "HEIG", 54, 60, 85), ("Weight (lb)", "WEIG", 150, 150, 405)];
             let rated = columns.iter().map(|(label, field)| (&ratings, i, (*label, *field, BASE, BASE, 99)));
             for (t, row, (label, field, bias, lo, hi)) in of_player.map(|c| (&people, who, c)).into_iter().chain(rated) {
-                let (at, shift, width) = t.place(row, field).ok_or("an unknown player layout")?;
+                let (at, shift, width) = t.place(row, field).ok_or(problem!(Layout, "an unknown player layout"))?;
                 b.bits(&[group, &name, label], at, Kind::U32, shift, width, bias, lo, hi);
             }
         }

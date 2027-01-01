@@ -467,11 +467,11 @@ impl Backend for B {
             }
         };
         for (id, v) in changes {
-            let n = v.as_i64().ok_or("Must be a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             match *id {
                 SHARDS_LEAF => amount(&mut p, s.shards, n),
                 PERKS_LEAF => p.add(s.perks.at, s.perks.at + s.perks.width, put(s.perks, n as i32)),
-                m => amount(&mut p, s.mats.get(m - MAT_LEAF).ok_or("Not editable")?.amount, n),
+                m => amount(&mut p, s.mats.get(m - MAT_LEAF).ok_or(problem!(Fixed))?.amount, n),
             }
         }
         let mut out = p.apply(&s.raw)?;
@@ -505,7 +505,7 @@ impl Backend for B {
         };
         match v.as_i64() {
             Some(n) if (0..=max).contains(&n) => Ok(()),
-            _ => Err(format!("Must be a whole number from 0 to {max}")),
+            _ => Err(format!("this must be a whole number from 0 to {max}")),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

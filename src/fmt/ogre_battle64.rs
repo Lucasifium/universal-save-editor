@@ -113,7 +113,7 @@ fn put_back(outer: &[u8], new: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
-    let d = open(save).ok_or("not an Ogre Battle 64 save")?;
+    let d = open(save).ok_or(problem!(OtherFile, "not an Ogre Battle 64 save"))?;
     let games: Vec<usize> = SLOTS.into_iter().filter(|at| used(&d, *at)).collect();
     let inner: Vec<u8> = games
         .iter()

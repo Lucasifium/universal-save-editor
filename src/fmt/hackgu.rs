@@ -53,7 +53,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let v = volume(d).ok_or("not a .hack//G.U. slot")?;
+    let v = volume(d).ok_or(problem!(OtherFile, "not a .hack//G.U. slot"))?;
     let mut b = Builder::new(d);
     b.info(&["General", "Game"], v.name);
     for &who in v.party {

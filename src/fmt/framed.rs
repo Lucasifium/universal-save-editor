@@ -267,7 +267,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             out.extend_from_slice(d);
             // At least one zero stays after the text, which is how the file is told apart.
             if out.len() >= *size {
-                return Err("The save no longer fits in its file.".into());
+                return Err(problem!(WontFit, "The save no longer fits in its file").into());
             }
             out.resize(*size, 0);
             Ok(out)
@@ -277,23 +277,23 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             Ok([&version[..], &text].concat())
         }
         Frame::SizedJson => {
-            let size = u32::try_from(d.len()).map_err(|_| "The save is too big")?;
+            let size = u32::try_from(d.len()).map_err(|_| problem!(WontFit))?;
             Ok([&size.to_le_bytes()[..], d].concat())
         }
         Frame::SettingJson(front, size) => {
             use base64::Engine;
             let text = base64::engine::general_purpose::STANDARD.encode(d);
-            let long = u32::try_from(SETTING_JSON.len() + text.len()).map_err(|_| "The save is too big")?;
+            let long = u32::try_from(SETTING_JSON.len() + text.len()).map_err(|_| problem!(WontFit))?;
             let mut out = [&front[..], &long.to_le_bytes(), SETTING_JSON, text.as_bytes()].concat();
             if out.len() > *size {
-                return Err("The save no longer fits in its file.".into());
+                return Err(problem!(WontFit, "The save no longer fits in its file").into());
             }
             out.resize(*size, 0);
             Ok(out)
         }
         Frame::SwitchBlob { file, at, len } => {
             if d.len() != *len {
-                return Err("The save no longer fits in its file.".into());
+                return Err(problem!(WontFit, "The save no longer fits in its file").into());
             }
             let mut out = file.to_vec();
             out[*at..*at + *len].copy_from_slice(d);
@@ -306,7 +306,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::JsonLeftover(left) => Ok([d, &left[..]].concat()),
         Frame::RoguePrince(old) => super::rogue_prince::pack(old, d),
         Frame::GameMakerText => {
-            let size = u32::try_from(d.len()).map_err(|_| "The save is too big")?;
+            let size = u32::try_from(d.len()).map_err(|_| problem!(WontFit))?;
             let list = [&GAMEMAKER_LIST[..], &size.to_le_bytes(), d].concat();
             let mut out: Vec<u8> = list.iter().flat_map(|b| [b >> 4, b & 15]).map(|n| b"0123456789ABCDEF"[usize::from(n)]).collect();
             out.push(0);
@@ -333,7 +333,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         }
         Frame::TenTons(parts) => {
             let (before, after) = &**parts;
-            let n = u32::try_from(d.len()).map_err(|_| "The save is too big")?;
+            let n = u32::try_from(d.len()).map_err(|_| problem!(WontFit))?;
             let mut c = before[..before.len() - 8].to_vec();
             c.extend((n + 4).to_le_bytes());
             c.extend_from_slice(XML_TAG);
@@ -394,12 +394,12 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         Frame::NetTexts(old) => {
             let edited: serde_json::Map<String, serde_json::Value> = serde_json::from_slice(d).map_err(|e| e.to_string())?;
             let (mut out, mut from) = (vec![], 0);
-            let pairs = net_pairs(old).ok_or("the message can't be read")?;
+            let pairs = net_pairs(old).ok_or(problem!(Damaged, "the message can't be read"))?;
             if edited.len() != pairs.len() {
-                return Err("parts of the save can't be added or removed".into());
+                return Err(problem!(CantAdd, "parts of the save can't be added or removed").into());
             }
             for (key, at) in pairs {
-                let new = edited.get(&key).ok_or("a part of the save is missing")?;
+                let new = edited.get(&key).ok_or(problem!(Missing, "a part of the save is missing"))?;
                 if serde_json::from_slice::<serde_json::Value>(&old[at.text.clone()]).ok().as_ref() == Some(new) {
                     continue;
                 }
@@ -486,16 +486,16 @@ fn gotham(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
 }
 
 fn pack_gotham(old: &[u8], d: &[u8]) -> Result<Vec<u8>, String> {
-    let p = gotham_parts(old).ok_or("the parts of the save can't be read")?;
+    let p = gotham_parts(old).ok_or(problem!(Damaged, "the parts of the save can't be read"))?;
     let front = [b"GVAS", &old[8..p.table], HEROES].concat();
     let part = d.strip_prefix(&front[..]).ok_or("the header of the save can't be changed")?;
-    let size = u32::try_from(part.len()).map_err(|_| "The save is too big")?;
+    let size = u32::try_from(part.len()).map_err(|_| problem!(WontFit))?;
     let rest = [&old[8..p.size_at], &size.to_le_bytes(), &old[p.size_at + 4..p.part.start], part, &old[p.part.end..]].concat();
     Ok([b"gKsG", &crc32(&rest)[..], &rest].concat())
 }
 
 fn pack_sha1_size(d: &[u8]) -> Result<Vec<u8>, String> {
-    let size = u32::try_from(d.len()).map_err(|_| "The save is too big")?;
+    let size = u32::try_from(d.len()).map_err(|_| problem!(WontFit))?;
     Ok([&sha1::Sha1::digest(d)[..], &size.to_le_bytes(), d].concat())
 }
 
@@ -764,7 +764,7 @@ fn text_end(d: &[u8]) -> usize {
 
 fn pad(mut d: Vec<u8>, size: usize) -> Result<Vec<u8>, String> {
     if d.len() > size {
-        return Err(format!("The save no longer fits: the game's file holds {size} bytes and this needs {}", d.len()));
+        return Err(problem!(WontFit, fmt "The save no longer fits: the game's file holds {size} bytes and this needs {}", d.len()));
     }
     d.resize(size, 0);
     Ok(d)
@@ -843,7 +843,7 @@ fn string_end(d: &[u8], mut i: usize) -> usize {
 /// The elements of a JSON array, as written.
 fn elements(d: &[u8]) -> Result<Vec<&[u8]>, String> {
     let d = d.trim_ascii();
-    let body = d.strip_prefix(b"[").and_then(|d| d.strip_suffix(b"]")).ok_or("The save must stay a list of documents")?;
+    let body = d.strip_prefix(b"[").and_then(|d| d.strip_suffix(b"]")).ok_or(problem!(Kind, "The save must stay a list of documents"))?;
     let (mut out, mut depth, mut start, mut i) = (vec![], 0usize, 0, 0);
     while i < body.len() {
         match body[i] {

@@ -400,27 +400,27 @@ impl Inventory {
             2 => return int_in(v, 0, 15, "Level").map(|_| ()),
             3 => {
                 let known = v.as_str().is_some_and(|s| s == NO_AFFINITY || INFUSIONS.contains(&s));
-                return if known { Ok(()) } else { Err("pick an infusion from the list".into()) };
+                return if known { Ok(()) } else { Err(problem!(PickOne).into()) };
             }
             _ => {}
         }
-        let name = v.as_str().ok_or("pick an item from the list")?;
+        let name = v.as_str().ok_or(problem!(PickOne))?;
         let what = row.kind.word().to_lowercase();
         if name == row.orig_name {
             return Ok(());
         }
         if !offers(row.kind).iter().any(|n| n == name) {
-            return Err(format!("\u{201C}{name}\u{201D} isn't a Dark Souls {what} that can go here"));
+            return Err(problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls {what} that can go here"));
         }
         if row.id.is_some_and(|id| is_fixed(row.kind, id)) || row.kind == Kind::Key && row.id.is_some() && !row.offered {
             return Err(format!("{} has to stay: the game counts on it", row.orig_name));
         }
         if row.in_use {
-            return Err(format!("this {what} is equipped \u{2014} take it off in the game first"));
+            return Err(problem!(InUse, fmt "this {what} is equipped \u{2014} take it off in the game first"));
         }
         // Items elsewhere would drop out of the list (only the reserved entries are listed empty).
         if name == EMPTY && row.id.is_some() && !row.offered {
-            return Err(format!("this {what} can't be removed here \u{2014} drop or sell it in the game"));
+            return Err(problem!(CantRemove, fmt "this {what} can't be removed here \u{2014} drop or sell it in the game"));
         }
         Ok(())
     }
@@ -434,7 +434,7 @@ impl Inventory {
         let name = v.as_str().unwrap_or(EMPTY);
         let now = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
         if row.kind == Kind::Good && name != now && attuned(view).contains(&now) {
-            return Err(format!("{now} is attuned: take it out of its spell slot first"));
+            return Err(problem!(InUse, fmt "{now} is attuned: take it out of its spell slot first"));
         }
         if name != EMPTY && name != row.orig_name && self.taken(row, view).contains(name) {
             return Err(is_there(name));
@@ -529,7 +529,7 @@ impl Inventory {
             let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1) as u32;
             let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0) as u32;
             let what = row.kind.word().to_lowercase();
-            let base = if name == EMPTY { None } else { Some(Self::id_in(row, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't a Dark Souls {what}"))?) };
+            let base = if name == EMPTY { None } else { Some(Self::id_in(row, name).ok_or_else(|| problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls {what}"))?) };
             let shown = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
             let infusion = INFUSIONS.iter().position(|i| *i == shown).unwrap_or(0) as u32;
             let full = base.map(|b| match row.kind {

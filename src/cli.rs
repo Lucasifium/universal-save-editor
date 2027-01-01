@@ -61,7 +61,7 @@ pub fn run(args: &[String]) -> Option<i32> {
     let code = match go(cmd, &args[1..]) {
         Ok(()) => 0,
         Err(e) => {
-            eprintln!("error: {e}");
+            eprintln!("error: {}", crate::problem::shown(&e));
             if e.starts_with("usage") {
                 2
             } else {

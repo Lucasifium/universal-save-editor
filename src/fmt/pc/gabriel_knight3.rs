@@ -102,14 +102,14 @@ fn hour(block: &str) -> Option<String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, packed) = parts(d).ok_or("not a Gabriel Knight 3 save")?;
-    let inner = unzlib_up_to(&d[packed..], MOST).ok_or("the save is cut short or damaged")?;
+    let (_, packed) = parts(d).ok_or(problem!(OtherFile, "not a Gabriel Knight 3 save"))?;
+    let inner = unzlib_up_to(&d[packed..], MOST).ok_or(problem!(CutOff))?;
     let i = &inner[..];
-    let score = score(i).ok_or("the score was not found in this save")?;
+    let score = score(i).ok_or(problem!(Missing, "the score was not found in this save"))?;
     let mut b = Builder::new(i);
     b.ranged(&["Score"], score, Kind::U32, 0, MOST_SCORE.into());
 
-    for (name, owner, _) in items(i).ok_or("the inventory was not found in this save")? {
+    for (name, owner, _) in items(i).ok_or(problem!(Missing, "the inventory was not found in this save"))? {
         let now = text(i, owner).and_then(|(now, _)| PLACES.iter().position(|p| p.0 == now)).unwrap_or(0);
         b.option_at(&["Inventory", &plain(name), "Who has it"], PLACES.iter().map(|p| p.1.into()).collect(), now, name.into());
     }
@@ -145,7 +145,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 fn hand_over(d: &mut Vec<u8>, picks: &[(Arc<str>, String)]) -> Result<(), String> {
     for (item, who) in picks {
-        let who = PLACES.iter().find(|p| p.1 == who).ok_or("nobody has this name")?.0;
+        let who = PLACES.iter().find(|p| p.1 == who).ok_or(problem!(NoPlayer, "nobody has this name"))?.0;
         let (from, to) = items(d)
             .and_then(|all| all.into_iter().find(|i| i.0 == &**item).map(|i| (i.1, i.2)))
             .ok_or("this item is not in the save")?;

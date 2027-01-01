@@ -21,7 +21,7 @@ use std::sync::Arc;
 pub fn lzf_decompress(src: &[u8], size: usize) -> Result<Vec<u8>, String> {
     let out = lzf_inflate(src, size)?;
     if out.len() != size {
-        return Err(format!("LZF data unpacks to {} bytes, the header says {size}", out.len()));
+        return Err(problem!(Unpack, fmt "LZF data unpacks to {} bytes, the header says {size}", out.len()));
     }
     Ok(out)
 }
@@ -35,16 +35,16 @@ pub fn lzf_inflate(src: &[u8], size: usize) -> Result<Vec<u8>, String> {
         i += 1;
         if ctrl < 32 {
             let n = ctrl + 1;
-            let lit = src.get(i..i + n).ok_or("LZF data ends inside a literal run")?;
+            let lit = src.get(i..i + n).ok_or(problem!(CutOff, "LZF data ends inside a literal run"))?;
             out.extend_from_slice(lit);
             i += n;
         } else {
             let mut n = ctrl >> 5;
             if n == 7 {
-                n += *src.get(i).ok_or("LZF data ends inside a match")? as usize;
+                n += *src.get(i).ok_or(problem!(CutOff, "LZF data ends inside a match"))? as usize;
                 i += 1;
             }
-            let lo = *src.get(i).ok_or("LZF data ends inside a match")? as usize;
+            let lo = *src.get(i).ok_or(problem!(CutOff, "LZF data ends inside a match"))? as usize;
             i += 1;
             let dist = ((ctrl & 31) << 8 | lo) + 1;
             if dist > out.len() {
@@ -60,7 +60,7 @@ pub fn lzf_inflate(src: &[u8], size: usize) -> Result<Vec<u8>, String> {
             }
         }
         if out.len() > size {
-            return Err("LZF data unpacks to more than the header says".into());
+            return Err(problem!(Unpack, "LZF data unpacks to more than the header says").into());
         }
     }
     Ok(out)
@@ -153,13 +153,13 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 /// packed afresh with `DataSize` and `SaveDataSize` updated (the other header lines, in
 /// their order, and anything after the packed data are kept).
 pub fn pack(original: &[u8], xml: &[u8]) -> Result<Vec<u8>, String> {
-    let (_, start, end) = header(original).ok_or("not a Wasteland 3 save")?;
+    let (_, start, end) = header(original).ok_or(problem!(OtherFile, "not a Wasteland 3 save"))?;
     if open(original).as_deref() == Some(xml) {
         return Ok(original.to_vec());
     }
     let packed = lzf_compress(xml);
     if lzf_decompress(&packed, xml.len()).as_deref() != Ok(xml) {
-        return Err("LZF packing didn't read back the same (not saved)".into());
+        return Err(problem!(Reread, "LZF packing didn't read back the same (not saved)").into());
     }
     let mut out = Vec::with_capacity(start + packed.len() + 64);
     out.extend_from_slice(b"XLZF\n");
@@ -202,7 +202,7 @@ struct P<'a> {
 
 impl P<'_> {
     fn skip(&mut self, end: &[u8]) -> Result<(), String> {
-        let n = crate::fmt::find_bytes(&self.d[self.pos..], end).ok_or("unterminated XML")?;
+        let n = crate::fmt::find_bytes(&self.d[self.pos..], end).ok_or(problem!(Damaged, "unterminated XML"))?;
         self.pos += n + end.len();
         Ok(())
     }
@@ -230,17 +230,17 @@ impl P<'_> {
     }
     fn element(&mut self, depth: usize) -> Result<Node, String> {
         if depth > 256 {
-            return Err("XML nested too deep".into());
+            return Err(problem!(Layout, "XML nested too deep").into());
         }
         if self.d.get(self.pos) != Some(&b'<') {
-            return Err(format!("expected '<' at byte {}", self.pos));
+            return Err(problem!(Layout, fmt "expected '<' at byte {}", self.pos));
         }
         self.pos += 1;
         let name = self.name();
         // Attributes (none in these saves, but skip them safely).
         let mut quote = None;
         loop {
-            let b = *self.d.get(self.pos).ok_or("unterminated tag")?;
+            let b = *self.d.get(self.pos).ok_or(problem!(Damaged, "unterminated tag"))?;
             self.pos += 1;
             match (quote, b) {
                 (Some(q), _) if b == q => quote = None,
@@ -256,7 +256,7 @@ impl P<'_> {
         let cs = self.pos;
         let mut kids = vec![];
         loop {
-            let n = self.d[self.pos..].iter().position(|&b| b == b'<').ok_or_else(|| format!("unclosed <{name}>"))?;
+            let n = self.d[self.pos..].iter().position(|&b| b == b'<').ok_or_else(|| problem!(Damaged, fmt "unclosed <{name}>"))?;
             self.pos += n;
             let rest = &self.d[self.pos..];
             if rest.starts_with(b"</") {
@@ -264,7 +264,7 @@ impl P<'_> {
                 self.pos += 2;
                 let end = self.name();
                 if end != name {
-                    return Err(format!("</{end}> doesn't match <{name}>"));
+                    return Err(problem!(Damaged, fmt "</{end}> doesn't match <{name}>"));
                 }
                 self.skip(b">")?;
                 return Ok(Node { name, cs, ce, kids });
@@ -421,9 +421,9 @@ pub const RANGER_FIELDS: [(&str, &str); 13] = [
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let save = root(d)?;
     if save.name != "save" {
-        return Err("not a Wasteland 3 save".into());
+        return Err(problem!(OtherFile, "not a Wasteland 3 save").into());
     }
-    let pcs = save.kid("pcs").ok_or("no party in this save")?;
+    let pcs = save.kid("pcs").ok_or(problem!(Missing, "no party in this save"))?;
     let mut b = Build { d, spans: vec![], editable: HashMap::new() };
     let mut view = Map::new();
 

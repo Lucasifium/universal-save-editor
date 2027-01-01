@@ -321,7 +321,7 @@ fn fix_gs2(out: &mut Vec<u8>, touched: &[usize]) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (g, slots) = scan(d).ok_or("not a Golden Sun save")?;
+    let (g, slots) = scan(d).ok_or(problem!(OtherFile, "not a Golden Sun save"))?;
     let mut b = Builder::new(d);
     for s in &slots {
         let file = format!("File {}", s.file + 1);

@@ -154,11 +154,11 @@ impl Backend for Grim2 {
         // From the back, so the places in front stay where they are.
         todo.sort_by_key(|(l, _)| std::cmp::Reverse(l.at));
         for (l, v) in todo {
-            let new = number(v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?);
+            let new = number(v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?);
             let grown = new.len() as i64 - (l.end - l.at) as i64;
             out.splice(l.at..l.end, new);
             for at in l.lengths.iter().filter(|a| **a != 0) {
-                let len = i64::from(u32_at(&out, *at).ok_or("the save is cut off")?) + grown;
+                let len = i64::from(u32_at(&out, *at).ok_or(problem!(CutOff))?) + grown;
                 let len = u32::try_from(len).map_err(|e| e.to_string())?;
                 out[*at..*at + 4].copy_from_slice(&len.to_le_bytes());
             }
@@ -174,9 +174,9 @@ impl Backend for Grim2 {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let Leaf { most, whole, .. } = self.leaves[leaf];
         match v.as_f64() {
-            Some(f) if whole && f.fract() != 0.0 => Err("must be a whole number".into()),
+            Some(f) if whole && f.fract() != 0.0 => Err(problem!(Whole).into()),
             Some(f) if (0.0..=most).contains(&f) => Ok(()),
-            _ => Err(format!("must be between 0 and {most}")),
+            _ => Err(format!("this must be a number from 0 to {most}")),
         }
     }
 
@@ -293,7 +293,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         rows.push(party.champion(c, rows.len()).ok_or(bad)?);
     }
     if rows.is_empty() || party.leaves.is_empty() {
-        return Err("no party members".into());
+        return Err(problem!(Missing, "no party members").into());
     }
     let view = serde_json::json!({ "Party": rows });
     let backend = Grim2 { data: Arc::new(d.to_vec()), leaves: party.leaves };

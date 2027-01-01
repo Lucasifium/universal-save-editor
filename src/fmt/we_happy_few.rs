@@ -115,14 +115,14 @@ fn pack(file: &[u8], data: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let (_, stream) = places(file).ok_or("Not a We Happy Few save")?;
+    let (_, stream) = places(file).ok_or(problem!(OtherFile, "Not a We Happy Few save"))?;
     let mut d = vec![];
     ZlibDecoder::new(&file[stream..]).take(MOST + 1).read_to_end(&mut d).map_err(|e| e.to_string())?;
     if d.len() as u64 > MOST {
-        return Err("This save is too large".into());
+        return Err(problem!(TooBig).into());
     }
     let all = 0..d.len();
-    let player = find(&d, &all, "Player").ok_or("This save has no player in it")?.value;
+    let player = find(&d, &all, "Player").ok_or(problem!(NoPlayer, "This save has no player in it"))?.value;
     let classes: Vec<&str> = find(&d, &all, "ClassMap")
         .and_then(|map| find(&d, &map.value, "Classes"))
         .map_or(vec![], |list| items(&d, &list))
@@ -163,7 +163,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("Nothing is carried in this save yet".into());
+        return Err(problem!(Nothing, "Nothing is carried in this save yet").into());
     }
     b.inside(file, pack);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))

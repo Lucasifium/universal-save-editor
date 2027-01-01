@@ -382,9 +382,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a save from Duke Nukem 3D or Redneck Rampage.".into());
+        return Err(problem!(OtherFile, "This is not a save from Duke Nukem 3D or Redneck Rampage").into());
     }
-    let s = read(d).ok_or("This save has a layout from another version of the game.")?;
+    let s = read(d).ok_or(problem!(Version, "This save has a layout from another version of the game"))?;
     let (g, inner) = (s.game, inner(&s));
     let open = |i: usize| g.open(d, &s.blocks, i).unwrap_or_default();
     let mut b = Builder::new(&inner);

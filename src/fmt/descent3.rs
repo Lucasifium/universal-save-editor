@@ -97,10 +97,10 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Descent 3 save.".into());
+        return Err(problem!(OtherFile, "This is not a Descent 3 save").into());
     }
-    let ship = ship(d).ok_or("The ship was not found in this save.")?;
-    let at = player(d, ship).ok_or("The player was not found in this save.")?;
+    let ship = ship(d).ok_or(problem!(Missing, "The ship was not found in this save"))?;
+    let at = player(d, ship).ok_or(problem!(NoPlayer, "The player was not found in this save"))?;
     let mut b = Builder::new(d);
     let name = &d[..32];
     b.info(&["Save", "Name"], String::from_utf8_lossy(&name[..name.iter().position(|c| *c == 0).unwrap_or(32)]).into_owned());
