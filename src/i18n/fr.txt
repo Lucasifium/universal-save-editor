@@ -43197,8 +43197,8 @@ How this works
 Click a save to open it. Nothing is written until you save, and the file on disk is backed up first.
 = Cliquez sur une sauvegarde pour l'ouvrir. Rien n'est écrit avant que vous enregistriez, et le fichier sur le disque est d'abord sauvegardé.
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= Le badge à côté de chaque jeu indique jusqu'où va l'édition : Éditeur dédié (conçu pour le jeu), Valeurs (chaque valeur par son nom) ou Hex (trouver un nombre connu, puis le modifier).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= Un badge signale un jeu sans éditeur dédié : Valeurs (chaque valeur par son nom) ou Hex (trouver un nombre connu, puis le modifier).
 
 Look through all the usual places on this computer again, for games added since.
 = Chercher à nouveau dans tous les emplacements habituels de cet ordinateur, pour les jeux ajoutés depuis.
@@ -86703,3 +86703,18 @@ Legion 1
 
 Legion 2
 = Légion 2
+
+Something wrong with this editor?
+= Un problème avec cet éditeur ?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= Ouvre un formulaire sur GitHub où le nom du jeu et la version du programme sont déjà remplis. Rien sur votre sauvegarde ni sur votre ordinateur n'est envoyé.
+
+High contrast
+= Contraste élevé
+
+White text on black, with brighter edges around buttons and boxes.
+= Texte blanc sur fond noir, avec des bords plus clairs autour des boutons et des champs.
+
+More buttons
+= Autres boutons

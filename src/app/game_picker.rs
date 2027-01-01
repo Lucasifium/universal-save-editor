@@ -351,14 +351,10 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 None => tr("looking\u{2026}").to_string(),
                             };
                             let drawn = ui.horizontal_top(|ui| {
-                                let l = crate::game_search::facts(i).level;
-                                let color = match l {
-                                    crate::games::Level::Screen => theme::OK,
-                                    crate::games::Level::Values => theme::ACCENT,
-                                    crate::games::Level::Hex => theme::WARN,
-                                };
+                                // Most games have a dedicated editor: only the others get a badge.
+                                let level = Some(crate::game_search::facts(i).level).filter(|l| *l != crate::games::Level::Screen);
                                 // A long name wraps, and the badge stays beside it.
-                                let chip_w = ui.fonts(|f| f.layout_no_wrap(l.label().to_string(), crate::theme::font(crate::theme::size::CAPTION), color).size().x) + 16.0;
+                                let chip_w = level.map_or(0.0, |l| App::chip_width(ui, l.label()) + ui.spacing().item_spacing.x);
                                 // The star: starred games are listed first, and on the start page.
                                 let fav = is_fav(i);
                                 let star = ui
@@ -367,7 +363,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 if star.clicked() {
                                     star_clicked.set(Some(i));
                                 }
-                                let name_w = (ui.available_width() - chip_w - ui.spacing().item_spacing.x).max(60.0);
+                                let name_w = (ui.available_width() - chip_w).max(60.0);
                                 let text = format!("{}  \u{00B7}  {n}", g.name);
                                 let r = ui
                                     .allocate_ui_with_layout(egui::vec2(name_w, ui.spacing().interact_size.y), egui::Layout::top_down(egui::Align::Min), |ui| {
@@ -378,7 +374,10 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 if r.clicked() {
                                     *picked = Some(i);
                                 }
-                                App::chip(ui, l.label(), color).on_hover_text(l.hint());
+                                if let Some(l) = level {
+                                    let color = if l == crate::games::Level::Hex { theme::WARN } else { theme::ACCENT };
+                                    App::chip(ui, l.label(), color).on_hover_text(l.hint());
+                                }
                             });
                             let height = drawn.response.rect.height();
                             ui.data_mut(|d| d.insert_temp(seen, height));
@@ -465,7 +464,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         ui.add_space(4.0);
                         ui.label(tr("Click a save to open it. Nothing is written until you save, and the file on disk is backed up first."));
                         ui.add_space(4.0);
-                        ui.label(tr("The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it)."));
+                        ui.label(tr("A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it)."));
                         ui.add_space(4.0);
                         ui.weak(tr("Type part of a name, or a short name such as bg3 or ff7. The closest match comes first."));
                         return;

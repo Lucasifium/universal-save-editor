@@ -911,6 +911,8 @@ Item, tile and element names and ids are facts about each game, used only so the
 
 The interface is set in [Nunito Sans](https://github.com/googlefonts/NunitoSans), copyright 2016 The Nunito Sans Project Authors, under the SIL Open Font License 1.1. The licence text is in `assets/fonts/OFL.txt`.
 
+The icons in `assets/fonts/Icons.ttf` are 13 glyphs of [Material Symbols Sharp](https://github.com/google/material-design-icons), copyright Google LLC, under the Apache License 2.0 (its text is further down this page). They were made a fifth larger and put in a font of their own.
+
 ## Rust crates compiled into the program
 
 | Crate | Version | Licence |

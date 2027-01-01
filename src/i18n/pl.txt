@@ -43192,8 +43192,8 @@ Strategy
 Survival and crafting
 = Przetrwanie i wytwarzanie
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= Odznaka obok każdej gry mówi, jak daleko sięga edycja: Dedykowany edytor (zrobiony pod grę), Wartości (każda wartość według nazwy) lub Hex (znajdź znaną liczbę, a potem ją zmień).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= Odznaka oznacza grę bez dedykowanego edytora: Wartości (każda wartość według nazwy) lub Hex (znajdź znaną liczbę, a potem ją zmień).
 
 The most this field takes. Click to set it to {0}.
 = Maksimum, jakie przyjmuje to pole. Kliknij, aby ustawić {0}.
@@ -86703,3 +86703,18 @@ Legion 1
 
 Legion 2
 = Legion 2
+
+Something wrong with this editor?
+= Coś jest nie tak z tym edytorem?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= Otwiera formularz na GitHubie z wypełnioną nazwą gry i wersją programu. Żadne dane o Twoim zapisie ani komputerze nie są wysyłane.
+
+High contrast
+= Wysoki kontrast
+
+White text on black, with brighter edges around buttons and boxes.
+= Biały tekst na czarnym tle, z jaśniejszymi krawędziami przycisków i pól.
+
+More buttons
+= Więcej przycisków
