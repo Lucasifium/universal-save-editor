@@ -114,7 +114,7 @@ pub fn parse_codes(prefix: &str, text: &str) -> Result<Vec<Vec<u8>>, String> {
     let mut from = 0;
     while let Some(i) = lower[from..].find(&open) {
         let start = from + i + open.len();
-        let Some(len) = flat[start..].find(')') else { return Err(format!("a {prefix}( code isn't closed")) };
+        let Some(len) = flat[start..].find(')') else { return Err(problem!(Damaged, fmt "a {prefix}( code isn't closed")) };
         let body = &flat[start..start + len];
         let bytes = base64::engine::general_purpose::STANDARD.decode(body).map_err(|_| format!("{prefix}({body}) isn't a valid code"))?;
         out.push(bytes);

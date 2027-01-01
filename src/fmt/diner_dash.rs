@@ -56,14 +56,14 @@ fn shifts(d: &[u8]) -> Option<Vec<(String, [usize; 2])>> {
 
 fn write(d: &mut Vec<u8>, changed: &[(Arc<str>, String)]) -> Result<(), String> {
     for (at, on) in changed {
-        let at: usize = at.parse().map_err(|_| "unknown shift")?;
+        let at: usize = at.parse().map_err(|_| problem!(Lost, "unknown shift"))?;
         d[at] = if on == "true" { b'1' } else { b'0' };
     }
     Ok(())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let shifts = shifts(d).ok_or("the profiles can't be read")?;
+    let shifts = shifts(d).ok_or(problem!(Damaged, "the profiles can't be read"))?;
     let mut b = Builder::new(d);
     for (name, digits) in &shifts {
         for ((label, _), &at) in MARKS.iter().zip(digits) {

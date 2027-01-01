@@ -160,9 +160,9 @@ impl Backpack {
     pub fn check(&self, f: Field, v: &Value) -> Result<(), String> {
         match self.choices(f) {
             Some(list) if v.as_str().is_some_and(|s| list.iter().any(|n| n == s)) => Ok(()),
-            Some(_) => Err("not one of the choices".into()),
+            Some(_) => Err(problem!(PickOne).into()),
             None if v.as_i64().is_some_and(|n| (1..=STACK).contains(&n)) => Ok(()),
-            None => Err(format!("Must be a whole number between 1 and {STACK}")),
+            None => Err(format!("this must be a whole number from 1 to {STACK}")),
         }
     }
 

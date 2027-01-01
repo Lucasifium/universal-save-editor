@@ -64,7 +64,7 @@ fn follow(d: &mut Vec<u8>, touched: &[usize]) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = list(d).ok_or("no GameMisc block in this save")?;
+    let all = list(d).ok_or(problem!(Missing, "no GameMisc block in this save"))?;
     let mut b = Builder::new(d);
     for (name, label) in SHOWN {
         if let Some((_, at)) = all.iter().find(|(n, _)| *n == name.as_bytes()) {

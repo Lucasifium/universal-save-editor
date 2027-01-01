@@ -338,10 +338,10 @@ pub fn decode_text(k: Txt, b: &[u8]) -> Option<String> {
 pub fn encode_text(k: Txt, s: &str, max: usize, len: usize) -> Result<Vec<u8>, String> {
     let chars: Vec<char> = s.chars().collect();
     if chars.is_empty() {
-        return Err("a name can't be empty".into());
+        return Err(problem!(Empty).into());
     }
     if chars.len() > max {
-        return Err(format!("names can be at most {max} characters"));
+        return Err(format!("a name can have {max} letters at most"));
     }
     let mut out = vec![0u8; len];
     for (i, &c) in chars.iter().enumerate() {
@@ -869,7 +869,7 @@ pub struct PkBackend {
 }
 
 fn as_str(v: &Value) -> Result<&str, String> {
-    v.as_str().ok_or_else(|| "expected text".into())
+    v.as_str().ok_or_else(|| problem!(Text).into())
 }
 
 fn num_at(view: &Value, ptr: &str) -> u32 {
@@ -1052,7 +1052,7 @@ impl PkBackend {
         }
         let id = r.item_id(as_str(v)?).unwrap_or(0);
         if id != 0 && (0..p.slots).any(|s| s != slot && Self::item_in(r, p, s, view) == id) {
-            return Err(format!("\u{201C}{}\u{201D} is already in this pocket", as_str(v)?));
+            return Err(problem!(AlreadyThere, fmt "\u{201C}{}\u{201D} is already in this pocket", as_str(v)?));
         }
         if id != 0 && slot > 0 && !r.has_gaps() && Self::item_in(r, p, slot - 1, view) == 0 {
             return Err("fill the free slot before this one first".into());
@@ -1180,7 +1180,7 @@ fn set_shiny(pk: &mut Pk, on: bool) -> Result<(), String> {
         return Ok(());
     }
     let nature = pk.nature() as u32;
-    let pid = find_pid(pk, on, nature).ok_or("couldn't find a shiny personality value that keeps this Pokémon's nature and gender")?;
+    let pid = find_pid(pk, on, nature).ok_or(problem!(Lost, "couldn't find a shiny personality value that keeps this Pokémon's nature and gender"))?;
     pk.put(lay(pk.g).pid, 4, pid);
     Ok(())
 }
@@ -1229,7 +1229,7 @@ impl Backend for PkBackend {
                 }
                 Field::Gender { off } => out[*off] = u8::from(as_str(v)? == "Girl"),
                 Field::Bit { off, bit } => {
-                    let on = v.as_bool().ok_or("expected true or false")?;
+                    let on = v.as_bool().ok_or(problem!(OnOff))?;
                     out[*off] = if on { out[*off] | 1 << bit } else { out[*off] & !(1 << bit) };
                 }
                 Field::Dex { species } => {
@@ -1239,7 +1239,7 @@ impl Backend for PkBackend {
                 }
                 Field::ItemId { off, slot } => {
                     let s = as_str(v)?;
-                    let id = self.rules.map_or_else(|| index_of(&n.items, s), |r| r.item_id(s)).ok_or("unknown item")?;
+                    let id = self.rules.map_or_else(|| index_of(&n.items, s), |r| r.item_id(s)).ok_or(problem!(NotInGame))?;
                     slot_put(&mut out, *off, *slot, Some(id), None);
                     // A slot that gets an item with no quantity yet starts at one.
                     if id != 0 && slot_get(&out, *off, *slot).1 == 0 {
@@ -1255,7 +1255,7 @@ impl Backend for PkBackend {
                     if let (Slot::Bdsp, Some(r), true) = (*slot, self.rules, c > 0 && le16(&out, *off + 12) == 0) {
                         // An item you never had goes last in its pocket.
                         let start = *off - *id * 16;
-                        let pocket = r.pockets.iter().find(|p| p.items.has(*id)).ok_or("unknown item")?;
+                        let pocket = r.pockets.iter().find(|p| p.items.has(*id)).ok_or(problem!(NotInGame))?;
                         let last = pocket.items.iter().map(|i| le16(&out, start + i * 16 + 12)).max().unwrap_or(0);
                         out[*off + 12..*off + 14].copy_from_slice(&last.saturating_add(1).to_le_bytes());
                     }
@@ -1267,7 +1267,7 @@ impl Backend for PkBackend {
                     let int = |max: i128| int_in(v, 0, max, "This value").map(|x| x as u32);
                     match *part {
                         Part::Species => {
-                            let sp = index_of(&n.species, as_str(v)?).ok_or("unknown Pokémon")?;
+                            let sp = index_of(&n.species, as_str(v)?).ok_or(problem!(NotInGame))?;
                             pk.set_species(sp);
                             // The view has the form and gender it got with the species.
                             if g != Gen::G7b {
@@ -1282,7 +1282,7 @@ impl Backend for PkBackend {
                             }
                         }
                         Part::Form => {
-                            let form = if g == Gen::G7b { lgpe::form_number(pk.species(), as_str(v)?) } else { form_number(pk.species(), as_str(v)?).ok_or("unknown form")? };
+                            let form = if g == Gen::G7b { lgpe::form_number(pk.species(), as_str(v)?) } else { form_number(pk.species(), as_str(v)?).ok_or(problem!(NotInGame, "unknown form"))? };
                             pk.set_form(form);
                             new_shape.insert(*mon);
                             if g == Gen::G7b {
@@ -1301,7 +1301,7 @@ impl Backend for PkBackend {
                         Part::Hyper(i) => {
                             if let Some(o) = l.hyper {
                                 let bit = 1 << HYPER_BITS[i];
-                                let on = v.as_bool().ok_or("expected true or false")?;
+                                let on = v.as_bool().ok_or(problem!(OnOff))?;
                                 let cur = pk.u8(o);
                                 pk.put(o, 1, if on { cur | bit } else { cur & !bit });
                             }
@@ -1309,11 +1309,11 @@ impl Backend for PkBackend {
                         Part::DynamaxLevel => pk.put(0x90, 1, int(10)?),
                         Part::Gigantamax => {
                             let cur = pk.u8(0x16) & !16;
-                            pk.put(0x16, 1, cur | u32::from(v.as_bool().ok_or("expected true or false")?) << 4);
+                            pk.put(0x16, 1, cur | u32::from(v.as_bool().ok_or(problem!(OnOff))?) << 4);
                         }
                         Part::Tera => {
                             let want = as_str(v)?;
-                            let t = tera_types().find(|t| t.1 == want).ok_or("unknown type")?.0;
+                            let t = tera_types().find(|t| t.1 == want).ok_or(problem!(NotInGame, "unknown type"))?.0;
                             let as_caught = t == pk.u8(0x94);
                             pk.put(0x95, 1, if as_caught { TERA_AS_CAUGHT } else { t });
                         }
@@ -1329,11 +1329,11 @@ impl Backend for PkBackend {
                         }
                         Part::HeldItem => {
                             let s = as_str(v)?;
-                            let id = self.rules.map_or_else(|| index_of(&n.items, s), |r| r.item_id(s)).ok_or("unknown item")?;
+                            let id = self.rules.map_or_else(|| index_of(&n.items, s), |r| r.item_id(s)).ok_or(problem!(NotInGame))?;
                             pk.put(l.item, 2, id as u32);
                         }
                         Part::Experience => pk.put(l.exp, 4, int(u32::MAX as i128)?),
-                        Part::Move(i) => pk.put(l.moves + i * 2, 2, index_of(&n.moves, as_str(v)?).ok_or("unknown move")? as u32),
+                        Part::Move(i) => pk.put(l.moves + i * 2, 2, index_of(&n.moves, as_str(v)?).ok_or(problem!(NotInGame))? as u32),
                         Part::Pp(i) => pk.put(l.pp + i, 1, int(255)?),
                         Part::PpUp(i) => pk.put(l.ppups + i, 1, int(3)?),
                         Part::Ev(i) => pk.put(l.evs + i, 1, int(255)?),
@@ -1343,7 +1343,7 @@ impl Backend for PkBackend {
                         }
                         Part::Ability => {
                             let want = as_str(v)?;
-                            let id = index_of(&n.abilities, want).ok_or("unknown ability")?;
+                            let id = index_of(&n.abilities, want).ok_or(problem!(NotInGame))?;
                             if l.ability_u16 {
                                 pk.put(l.ability, 2, id as u32);
                             } else {
@@ -1353,7 +1353,7 @@ impl Backend for PkBackend {
                         }
                         Part::Nature => {
                             let want = as_str(v)?;
-                            let nat = NATURES.iter().position(|x| x.eq_ignore_ascii_case(want)).ok_or("unknown nature")?;
+                            let nat = NATURES.iter().position(|x| x.eq_ignore_ascii_case(want)).ok_or(problem!(NotInGame))?;
                             match l.nature {
                                 Some(o) => {
                                     pk.put(o, 1, nat as u32);
@@ -1364,16 +1364,16 @@ impl Backend for PkBackend {
                                 }
                                 // In Generation 4 the nature comes from the personality value.
                                 None if pk.nature() != nat => {
-                                    let pid = find_pid(pk, pk.shiny(), nat as u32).ok_or("couldn't find a personality value with this nature that keeps the rest of this Pokémon")?;
+                                    let pid = find_pid(pk, pk.shiny(), nat as u32).ok_or(problem!(Lost, "couldn't find a personality value with this nature that keeps the rest of this Pokémon"))?;
                                     pk.put(l.pid, 4, pid);
                                 }
                                 None => {}
                             }
                         }
-                        Part::Shiny => set_shiny(pk, v.as_bool().ok_or("expected true or false")?)?,
+                        Part::Shiny => set_shiny(pk, v.as_bool().ok_or(problem!(OnOff))?)?,
                         Part::Ball => {
                             let want = as_str(v)?;
-                            let ball = BALLS.iter().position(|b| !b.is_empty() && *b == want).ok_or("unknown ball")?;
+                            let ball = BALLS.iter().position(|b| !b.is_empty() && *b == want).ok_or(problem!(NotInGame))?;
                             pk.set_ball(ball);
                         }
                         Part::Level if m.party => pk.put(l.level, 1, int(100)?),
@@ -1432,7 +1432,7 @@ impl Backend for PkBackend {
         let n = names();
         let known = |table: &[String], what: &str| -> Result<(), String> {
             let s = as_str(v)?;
-            index_of(table, s).map(|_| ()).ok_or_else(|| format!("there's no {what} called \u{201C}{s}\u{201D}"))
+            index_of(table, s).map(|_| ()).ok_or_else(|| problem!(NotInGame, fmt "there's no {what} called \u{201C}{s}\u{201D}"))
         };
         if g == Gen::G7b {
             match &self.fields[leaf] {
@@ -1449,15 +1449,15 @@ impl Backend for PkBackend {
                 Field::ItemId { off, .. } => {
                     let s = as_str(v)?;
                     let (p, _, r) = self.slot_at(*off).ok_or("not a bag slot")?;
-                    let id = r.item_id(s).ok_or_else(|| format!("there's no item called \u{201C}{s}\u{201D}"))?;
-                    return (id == 0 || r.pockets[p.kind].items.has(id)).then_some(()).ok_or_else(|| format!("\u{201C}{s}\u{201D} doesn't go in this pocket"));
+                    let id = r.item_id(s).ok_or_else(|| problem!(NotInGame, fmt "there's no item called \u{201C}{s}\u{201D}"))?;
+                    return (id == 0 || r.pockets[p.kind].items.has(id)).then_some(()).ok_or_else(|| problem!(WrongPlace, fmt "\u{201C}{s}\u{201D} doesn't go in this pocket"));
                 }
                 Field::Mon { part, .. } => match part {
                     Part::Species if !index_of(&n.species, as_str(v)?).is_some_and(|i| r.has_species(i)) => return Err("this game doesn't have that Pokémon".into()),
                     Part::Move(_) if !index_of(&n.moves, as_str(v)?).is_some_and(|i| r.has_move(i)) => return Err("this game doesn't have that move".into()),
                     Part::HeldItem => {
                         let s = as_str(v)?;
-                        return r.item_id(s).is_some_and(|i| r.can_hold(i)).then_some(()).ok_or_else(|| format!("\u{201C}{s}\u{201D} can't be held in this game"));
+                        return r.item_id(s).is_some_and(|i| r.can_hold(i)).then_some(()).ok_or_else(|| problem!(WrongPlace, fmt "\u{201C}{s}\u{201D} can't be held in this game"));
                     }
                     Part::Ball if !balls(g, r).any(|b| BALLS[b] == v) => return Err("this game doesn't have that ball".into()),
                     _ => {}
@@ -1469,8 +1469,8 @@ impl Backend for PkBackend {
             Field::Int { max, .. } | Field::ItemQty { max, .. } => int_in(v, 0, *max as i128, "This value").map(|_| ()),
             Field::Text { chars, kind, bytes, .. } => encode_text(*kind, as_str(v)?, *chars, *bytes).map(|_| ()),
             Field::Gender { .. } => matches!(as_str(v)?, "Boy" | "Girl").then_some(()).ok_or_else(|| "choose Boy or Girl".into()),
-            Field::Dex { .. } => STATES.iter().any(|s| s == v).then_some(()).ok_or_else(|| "unknown state".into()),
-            Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".into()),
+            Field::Dex { .. } => STATES.iter().any(|s| s == v).then_some(()).ok_or_else(|| problem!(NotInGame).into()),
+            Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
             Field::ItemId { .. } => known(&n.items, "item"),
             Field::Mon { part, .. } => match part {
                 Part::Species => known(&n.species, "Pokémon"),
@@ -1483,16 +1483,16 @@ impl Backend for PkBackend {
                 Part::Ability => known(&n.abilities, "ability"),
                 Part::Nature => {
                     let s = as_str(v)?;
-                    NATURES.iter().any(|x| x.eq_ignore_ascii_case(s)).then_some(()).ok_or_else(|| "unknown nature".into())
+                    NATURES.iter().any(|x| x.eq_ignore_ascii_case(s)).then_some(()).ok_or_else(|| problem!(NotInGame).into())
                 }
                 Part::Gender => matches!(as_str(v)?, "Male" | "Female").then_some(()).ok_or_else(|| "choose Male or Female".into()),
                 Part::DynamaxLevel => int_in(v, 0, 10, "Dynamax Level").map(|_| ()),
                 Part::Tera => {
                     let s = as_str(v)?;
-                    tera_types().any(|t| t.1 == s).then_some(()).ok_or_else(|| "unknown type".into())
+                    tera_types().any(|t| t.1 == s).then_some(()).ok_or_else(|| problem!(NotInGame, "unknown type").into())
                 }
-                Part::Shiny | Part::Hyper(_) | Part::Gigantamax => v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".into()),
-                Part::Form if g == Gen::G7b => lgpe::FORMS.iter().any(|f| *f == v).then_some(()).ok_or_else(|| "unknown form".into()),
+                Part::Shiny | Part::Hyper(_) | Part::Gigantamax => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
+                Part::Form if g == Gen::G7b => lgpe::FORMS.iter().any(|f| *f == v).then_some(()).ok_or_else(|| problem!(NotInGame, "unknown form").into()),
                 Part::Form => as_str(v).map(|_| ()),
                 Part::Cp => int_in(v, 0, lgpe::MAX_CP as i128, "CP").map(|_| ()),
                 Part::Ball => Ok(()),
@@ -1530,7 +1530,7 @@ impl Backend for PkBackend {
             Part::Move(i) => {
                 let known = |k: usize| at(&format!("Moves/Move {}", k + 1));
                 if v != NONE && (0..4).any(|k| k != *i && known(k) == Some(v)) {
-                    return Err("this Pokémon already knows that move".into());
+                    return Err(problem!(AlreadyThere, "this Pokémon already knows that move").into());
                 }
                 let free = |k: usize| known(k).is_none_or(|m| m == NONE);
                 if v == NONE && (*i == 0 || !(i + 1..4).all(free)) || v != NONE && (0..*i).any(free) {

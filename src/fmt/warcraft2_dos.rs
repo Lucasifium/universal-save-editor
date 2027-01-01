@@ -34,7 +34,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Warcraft II save of the DOS version.".into());
+        return Err(problem!(OtherFile, "This is not a Warcraft II save of the DOS version").into());
     }
     let mut b = Builder::new(d);
     let name: String = d[..0x20].iter().take_while(|c| **c >= b' ').map(|c| if c.is_ascii() { char::from(*c) } else { '?' }).collect();

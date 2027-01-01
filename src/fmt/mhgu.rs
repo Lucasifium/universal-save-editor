@@ -229,7 +229,7 @@ impl Talisman {
                 }
                 continue;
             }
-            let (lo, hi) = *charm.skills[i].get(&id).ok_or("pick a skill from the list")?;
+            let (lo, hi) = *charm.skills[i].get(&id).ok_or(problem!(PickOne))?;
             if !(lo..=hi).contains(&n) || n == 0 {
                 return Err(trf("{0} takes {1} to {2} points on this talisman", &[&t.skills.get(&id).unwrap_or(&""), &lo, &hi]));
             }
@@ -356,7 +356,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
             put_stack(d, at, slot, 0, 0);
             continue;
         }
-        let id = *t.ids.get(name.as_str()).ok_or("pick an item from the list")?;
+        let id = *t.ids.get(name.as_str()).ok_or(problem!(PickOne))?;
         let n = stack(d, at, slot).1.max(1);
         put_stack(d, at, slot, id, n);
         // The game notes every item that was ever owned; the Smithy lists by that.
@@ -367,7 +367,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let mut talismans: Vec<(usize, Talisman)> = vec![];
     for (tag, value) in chosen {
         let kind = tag.as_bytes().first().copied().unwrap_or(0);
-        let number = || value.parse::<i64>().map_err(|_| "this must be a whole number");
+        let number = || value.parse::<i64>().map_err(|_| problem!(Whole));
         let at = part(tag, 0);
         match kind {
             b'h' => {
@@ -390,12 +390,12 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
                 let i = match talismans.iter().position(|(p, _)| *p == at) {
                     Some(i) => i,
                     None => {
-                        talismans.push((at, Talisman::read(&d[at..at + PIECE]).ok_or("the talisman can't be read back")?));
+                        talismans.push((at, Talisman::read(&d[at..at + PIECE]).ok_or(problem!(Reread, "the talisman can't be read back"))?));
                         talismans.len() - 1
                     }
                 };
                 let new = &mut talismans[i].1;
-                let skill = || if value == NO_SKILL { Some(0) } else { t.skill_ids.get(value.as_str()).copied() }.ok_or("pick a skill from the list");
+                let skill = || if value == NO_SKILL { Some(0) } else { t.skill_ids.get(value.as_str()).copied() }.ok_or(problem!(PickOne));
                 match tag.split(':').nth(1) {
                     Some("s0") => new.skills[0] = skill()?,
                     Some("s1") => {
@@ -421,7 +421,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Monster Hunter Generations Ultimate save".into());
+        return Err(problem!(OtherFile, "not a Monster Hunter Generations Ultimate save").into());
     }
     let mut b = Builder::new(d);
     let all = hunters(d);

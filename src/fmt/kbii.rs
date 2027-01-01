@@ -58,7 +58,7 @@ impl Backend for Back {
         let more = new.len() as i64 - (self.end - self.from) as i64;
         let mut out = self.d.clone();
         for &at in &self.sizes {
-            let size = u32_at(&out, at).ok_or("a size is missing")? as i64 + more;
+            let size = u32_at(&out, at).ok_or(problem!(Lost, "a size is missing"))? as i64 + more;
             out[at..at + 4].copy_from_slice(&u32::try_from(size).map_err(|e| e.to_string())?.to_le_bytes());
         }
         out.splice(self.from..self.end, new);
@@ -184,9 +184,9 @@ fn part<'a>(json: &'a str, key: &str) -> Option<(usize, &'a str)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a King's Bounty II save".into());
+        return Err(problem!(OtherFile, "not a King's Bounty II save").into());
     }
-    read(d).ok_or_else(|| "the hero in this King's Bounty II save could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "the hero in this King's Bounty II save could not be read").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

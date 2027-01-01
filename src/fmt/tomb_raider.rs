@@ -362,7 +362,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let shown = Shown::new(d).ok_or("this save could not be read")?;
+    let shown = Shown::new(d).ok_or(problem!(Damaged))?;
     let buf = shown.numbers();
     let mut b = Builder::new(&buf);
     let mut facts = shown.facts.iter().peekable();

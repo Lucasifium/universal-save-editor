@@ -150,7 +150,7 @@ pub fn close(k: Kind, original: &[u8], inner: &[u8]) -> Result<Vec<u8>, String> 
     let room = end - from;
     let (inner, rest) = inner.split_at(inner.len().min(room));
     if inner.len() < entry || inner.is_empty() || room % inner.len() != 0 || rest.iter().any(|b| *b != 0xFF) {
-        return Err("a save in this kind of file keeps its size".into());
+        return Err(problem!(SameSize, "a save in this kind of file keeps its size").into());
     }
     if inner.len() < room && repeats(&original[from..end], inner.len()) {
         out[from..end].chunks_mut(inner.len()).for_each(|c| c.copy_from_slice(inner));

@@ -37,7 +37,7 @@ pub fn is_gat(d: &[u8]) -> bool {
 
 pub fn parse_gat(d: &[u8]) -> Result<TreeDoc, String> {
     if !is_gat(d) {
-        return Err("not a Saints Row: Gat Out of Hell save".into());
+        return Err(problem!(OtherFile, "not a Saints Row: Gat Out of Hell save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Cash (in cents)"], GAT_CASH, Kind::U32, 0, OPEN);
@@ -108,7 +108,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Saints Row IV save".into());
+        return Err(problem!(OtherFile, "not a Saints Row IV save").into());
     }
     let (cash, respect) = match player(d) {
         Some(p) => (p + 4, p + 12),

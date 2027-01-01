@@ -162,16 +162,16 @@ fn to_bytes(kind: &Kind, v: &Value) -> Result<Vec<u8>, String> {
     let int = |min: i128, max: i128| int_in(v, min, max, "this number");
     Ok(match kind {
         Kind::Text => {
-            let s = v.as_str().ok_or("must be text")?;
-            let mut b = u32::try_from(s.len()).map_err(|_| "this text is too long")?.to_le_bytes().to_vec();
+            let s = v.as_str().ok_or(problem!(Text))?;
+            let mut b = u32::try_from(s.len()).map_err(|_| problem!(TextTooLong, "this text is too long"))?.to_le_bytes().to_vec();
             b.extend(s.as_bytes());
             b
         }
-        Kind::Name => pack_name(v.as_str().ok_or("must be text")?)?.to_le_bytes().to_vec(),
+        Kind::Name => pack_name(v.as_str().ok_or(problem!(Text))?)?.to_le_bytes().to_vec(),
         Kind::F32 => {
-            let f = v.as_f64().ok_or("must be a number")? as f32;
+            let f = v.as_f64().ok_or(problem!(Number))? as f32;
             if !f.is_finite() {
-                return Err("this number is too large".into());
+                return Err(problem!(OutOfRange).into());
             }
             f.to_le_bytes().to_vec()
         }
@@ -181,16 +181,16 @@ fn to_bytes(kind: &Kind, v: &Value) -> Result<Vec<u8>, String> {
         Kind::U32 => (int(0, u32::MAX.into())? as u32).to_le_bytes().to_vec(),
         Kind::I64 => (int(i64::MIN.into(), i64::MAX.into())? as i64).to_le_bytes().to_vec(),
         Kind::U64 => (int(0, u64::MAX.into())? as u64).to_le_bytes().to_vec(),
-        Kind::Bool => vec![u8::from(v.as_bool().ok_or("must be on/off")?)],
+        Kind::Bool => vec![u8::from(v.as_bool().ok_or(problem!(OnOff))?)],
         Kind::Choice(c) => {
-            let s = v.as_str().ok_or("must be text")?;
+            let s = v.as_str().ok_or(problem!(Text))?;
             let found = c.iter().find(|(_, name)| name == s).ok_or_else(|| {
                 let names: Vec<&str> = c.iter().map(|(_, n)| n.as_str()).collect();
                 format!("must be one of: {}", names.join(", "))
             })?;
             found.0.to_le_bytes().to_vec()
         }
-        Kind::Link | Kind::Placement | Kind::Row(..) | Kind::List(_) => return Err("this value can't be edited".into()),
+        Kind::Link | Kind::Placement | Kind::Row(..) | Kind::List(_) => return Err(problem!(Fixed).into()),
     })
 }
 
@@ -344,7 +344,7 @@ fn walk<'a>(b: &mut Build<'a>, mut unit: impl FnMut(&mut Build<'a>, &Structure) 
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "this binary SII file is damaged or of a newer kind".into())
+    read(d).ok_or_else(|| problem!(Damaged, "this binary SII file is damaged or of a newer kind").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

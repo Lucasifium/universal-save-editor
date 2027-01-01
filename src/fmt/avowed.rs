@@ -48,7 +48,7 @@ fn item(path: &str) -> Option<&str> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "the bag or the attributes of this save are laid out differently".to_string())
+    read(d).ok_or_else(|| problem!(Layout, "the bag or the attributes of this save are laid out differently").to_string())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

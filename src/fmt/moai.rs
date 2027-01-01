@@ -75,13 +75,13 @@ impl Scan<'_> {
         }
         self.ws();
         if !self.eat("0x") {
-            return Err("expected an object id".into());
+            return Err(problem!(Layout, "expected an object id").into());
         }
         let start = self.i;
         while self.i < self.s.len() && self.s[self.i].is_ascii_hexdigit() {
             self.i += 1;
         }
-        let id = u32::from_str_radix(std::str::from_utf8(&self.s[start..self.i]).unwrap_or(""), 16).map_err(|_| "bad object id")?;
+        let id = u32::from_str_radix(std::str::from_utf8(&self.s[start..self.i]).unwrap_or(""), 16).map_err(|_| problem!(Damaged, "bad object id"))?;
         self.ws();
         if !self.eat("]") {
             return Err("expected ]".into());
@@ -100,7 +100,7 @@ impl Scan<'_> {
                 self.i += 1;
             }
             if self.i == start {
-                return Err("bad key".into());
+                return Err(problem!(Damaged, "bad key").into());
             }
             Ok(String::from_utf8_lossy(&self.s[start..self.i]).into_owned())
         }
@@ -112,9 +112,9 @@ impl Scan<'_> {
         while let Some(&c) = self.s.get(self.i) {
             self.i += 1;
             match c {
-                b'"' => return String::from_utf8(out).map_err(|_| "bad text".to_string()),
+                b'"' => return String::from_utf8(out).map_err(|_| problem!(Damaged, "bad text").to_string()),
                 b'\\' => {
-                    let e = *self.s.get(self.i).ok_or("bad escape")?;
+                    let e = *self.s.get(self.i).ok_or(problem!(Damaged, "bad escape"))?;
                     self.i += 1;
                     out.push(match e {
                         b'n' => b'\n',
@@ -126,7 +126,7 @@ impl Scan<'_> {
                 _ => out.push(c),
             }
         }
-        Err("unterminated string".into())
+        Err(problem!(Damaged, "unterminated string").into())
     }
 
     fn value(&mut self) -> Result<Val, String> {
@@ -139,7 +139,7 @@ impl Scan<'_> {
             self.i += 4;
             let from = self.i;
             let rest = &self.s[self.i..];
-            let at = crate::fmt::find_bytes(rest, b"]==]").ok_or("unterminated long string")?;
+            let at = crate::fmt::find_bytes(rest, b"]==]").ok_or(problem!(Damaged, "unterminated long string"))?;
             self.i += at + 4;
             return Ok(Val::Text(String::from_utf8_lossy(&self.s[from..from + at]).into_owned()));
         }
@@ -155,14 +155,14 @@ impl Scan<'_> {
         while self.i < self.s.len() && (self.s[self.i].is_ascii_alphanumeric() || b"+-.".contains(&self.s[self.i])) {
             self.i += 1;
         }
-        let t = std::str::from_utf8(&self.s[start..self.i]).map_err(|_| "bad number")?;
+        let t = std::str::from_utf8(&self.s[start..self.i]).map_err(|_| problem!(Damaged, "bad number"))?;
         let span = Span { start, end: self.i, kind: Kind::Num };
         if let Ok(n) = t.parse::<i64>() {
             return Ok(Val::Num(Value::from(n), span));
         }
         match t.parse::<f64>() {
             Ok(f) if f.is_finite() => Ok(Val::Num(num(f), span)),
-            _ => Err(format!("unsupported value {t}")),
+            _ => Err(problem!(Layout, fmt "unsupported value {t}")),
         }
     }
 }
@@ -175,7 +175,7 @@ struct Objects {
 
 fn scan(text: &str) -> Result<Objects, String> {
     let s = text.as_bytes();
-    let init = text.find("local function init").ok_or("no init function")?;
+    let init = text.find("local function init").ok_or(problem!(Missing, "no init function"))?;
     let mut sc = Scan { s, i: init };
     sc.skip_line();
     let mut tables: HashMap<u32, Vec<(String, Val)>> = HashMap::new();
@@ -193,7 +193,7 @@ fn scan(text: &str) -> Result<Objects, String> {
             if sc.eat("=") {
                 sc.ws();
                 if !sc.eat("objects") {
-                    return Err("expected objects".into());
+                    return Err(problem!(Layout, "expected objects").into());
                 }
                 let id = sc.object_id()?;
                 tables.entry(id).or_default();
@@ -206,26 +206,26 @@ fn scan(text: &str) -> Result<Objects, String> {
                 }
                 sc.ws();
                 if !sc.eat("=") {
-                    return Err("expected =".into());
+                    return Err(problem!(Layout, "expected =").into());
                 }
                 let v = sc.value()?;
-                tables.get_mut(&cur.ok_or("a field before any table")?).ok_or("unknown table")?.push((key, v));
+                tables.get_mut(&cur.ok_or("a field before any table")?).ok_or(problem!(Layout, "unknown table"))?.push((key, v));
             } else {
-                return Err("unexpected text in init".into());
+                return Err(problem!(Layout, "unexpected text in init").into());
             }
         } else if sc.starts("end") {
             break;
         } else {
-            return Err("unexpected text in init".into());
+            return Err(problem!(Layout, "unexpected text in init").into());
         }
     }
     // The returned object is the root.
-    let ret = text.rfind("return objects").ok_or("no return")?;
+    let ret = text.rfind("return objects").ok_or(problem!(Missing, "no return"))?;
     let mut sc = Scan { s, i: ret + "return ".len() };
     sc.eat("objects");
     let root = sc.object_id()?;
     if !tables.contains_key(&root) {
-        return Err("the returned table is missing".into());
+        return Err(problem!(Missing, "the returned table is missing").into());
     }
     Ok(Objects { tables, root })
 }
@@ -282,7 +282,7 @@ impl Backend for MoaiBackend {
             let text = match (s.kind, v) {
                 (Kind::Num, Value::Number(n)) => n.to_string(),
                 (Kind::Bool, Value::Bool(b)) => b.to_string(),
-                _ => return Err("this value has to keep its type".into()),
+                _ => return Err(problem!(Kind, "this value has to keep its type").into()),
             };
             p.add(s.start, s.end, text.into_bytes());
         }
@@ -292,7 +292,7 @@ impl Backend for MoaiBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match (self.spans[leaf].kind, v) {
             (Kind::Num, Value::Number(_)) | (Kind::Bool, Value::Bool(_)) => Ok(()),
-            _ => Err("this value has to keep its type".into()),
+            _ => Err(problem!(Kind, "this value has to keep its type").into()),
         }
     }
 
@@ -303,7 +303,7 @@ impl Backend for MoaiBackend {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a MOAI save".into());
+        return Err(problem!(OtherFile, "not a MOAI save").into());
     }
     let objects = scan(text)?;
     let mut b = Build { o: &objects, spans: vec![], editable: HashMap::new(), seen: HashSet::new() };

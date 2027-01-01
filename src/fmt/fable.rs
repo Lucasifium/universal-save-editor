@@ -244,7 +244,7 @@ impl Save {
         out.extend(sig.to_le_bytes());
         if self.outer.is_none() {
             if out.len() > SLAB {
-                return Err("The save got too big for the game to load".into());
+                return Err(problem!(WontFit, "The save got too big for the game to load").into());
             }
             out.resize(SLAB, 0);
         }
@@ -265,10 +265,10 @@ impl Backend for B {
                 .get(*id)
                 .copied()
                 .flatten()
-                .ok_or("This value isn't in the save")?;
+                .ok_or(problem!(Lost, "This value isn't in the save"))?;
             let bytes = match FIELDS[*id].ty {
-                Ty::I32 => (v.as_i64().ok_or("Must be a whole number")? as i32).to_le_bytes(),
-                Ty::F32 => (v.as_f64().ok_or("Must be a number")? as f32).to_le_bytes(),
+                Ty::I32 => (v.as_i64().ok_or(problem!(Whole))? as i32).to_le_bytes(),
+                Ty::F32 => (v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes(),
             };
             cell[at..at + 4].copy_from_slice(&bytes);
         }

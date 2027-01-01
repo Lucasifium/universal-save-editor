@@ -47,7 +47,7 @@ pub fn pack(original: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
     }
     let out = lzf_compress(data);
     if lzf_inflate(&out, data.len()).as_deref() != Ok(data) {
-        return Err("LZF packing didn't read back the same (not saved)".into());
+        return Err(problem!(Reread, "LZF packing didn't read back the same (not saved)").into());
     }
     Ok(out)
 }
@@ -241,7 +241,7 @@ impl Backend for Backing {
         for (leaf, v) in changes {
             let l = &self.leaves[*leaf];
             let new = int_in(v, l.range.0, l.range.1, "This value")? as i64;
-            let old = number(d, l.span).ok_or("a number in the save can't be read")?;
+            let old = number(d, l.span).ok_or(problem!(Damaged, "a number in the save can't be read"))?;
             let mut put = |span: (usize, usize), n: i64| {
                 let text = n.to_string().into_bytes();
                 grown[l.home] += text.len() as isize - (span.1 - span.0) as isize;
@@ -249,13 +249,13 @@ impl Backend for Backing {
             };
             put(l.span, new);
             if let Some(span) = l.with {
-                let total = number(d, span).ok_or("a number in the save can't be read")?;
+                let total = number(d, span).ok_or(problem!(Damaged, "a number in the save can't be read"))?;
                 put(span, total.saturating_add(new - old).clamp(0, i64::from(i32::MAX)));
             }
         }
         for (home, by) in self.homes.iter().zip(grown).filter(|(_, by)| *by != 0) {
             let mut size = |at: usize| -> Result<(), String> {
-                let n = size_at(d, at).and_then(|n| n.checked_add_signed(by)).and_then(|n| u32::try_from(n).ok()).ok_or("the save's lengths don't add up")?;
+                let n = size_at(d, at).and_then(|n| n.checked_add_signed(by)).and_then(|n| u32::try_from(n).ok()).ok_or(problem!(Damaged, "the save's lengths don't add up"))?;
                 p.add(at, at + 4, n.to_le_bytes().to_vec());
                 Ok(())
             };
@@ -268,7 +268,7 @@ impl Backend for Backing {
                     if by > 0 {
                         let cut = slot_end - by as usize;
                         if cut < end || d[cut..slot_end].iter().any(|&b| b != 0) {
-                            return Err("there is no room left in this companion's slot".into());
+                            return Err(problem!(NoRoom, "there is no room left in this companion's slot").into());
                         }
                         p.add(cut, slot_end, vec![]);
                     } else {

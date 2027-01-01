@@ -136,7 +136,7 @@ fn casts(d: &[u8], person: usize) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = places(d).ok_or("this save could not be read")?;
+    let at = places(d).ok_or(problem!(Damaged))?;
     // Behind the save, for every spell of every character: whether it is known.
     let mut buf = d.to_vec();
     for p in at.people {

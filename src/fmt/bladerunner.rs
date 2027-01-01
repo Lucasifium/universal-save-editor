@@ -47,7 +47,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = variables(d).ok_or("This is not a Blade Runner save.")?;
+    let at = variables(d).ok_or(problem!(OtherFile, "This is not a Blade Runner save"))?;
     let mut b = Builder::new(d);
     b.info(&["McCoy", "Act"], i32_at(d, SETTINGS + 8).unwrap_or(0));
     b.ranged(&["McCoy", tx("Chinyen")], at + CHINYEN * 4, Kind::I32, 0, OPEN);

@@ -92,7 +92,7 @@ fn choices(names: &[&str], first: usize) -> Choices {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a The Legend of Dragoon save".into());
+        return Err(problem!(OtherFile, "not a The Legend of Dragoon save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

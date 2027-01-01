@@ -96,7 +96,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         _ => None,
     }
     .filter(|()| !b.is_empty())
-    .ok_or("the player is missing from this save")?;
+    .ok_or(problem!(NoPlayer, "the player is missing from this save"))?;
     Ok(b.finish(KIND, Checksum::None))
 }
 

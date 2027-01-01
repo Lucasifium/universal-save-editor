@@ -130,7 +130,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let mut d = vec![];
     ZlibDecoder::new(&file[4..]).take(MOST as u64 + 1).read_to_end(&mut d).map_err(|e| e.to_string())?;
     if d.len() > MOST {
-        return Err("This save is too large".into());
+        return Err(problem!(TooBig).into());
     }
     let bunker = all(&d, "msInventoryName").next().is_some();
     let mut b = Builder::new(&d);
@@ -161,7 +161,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("Nothing is carried in this save yet".into());
+        return Err(problem!(Nothing, "Nothing is carried in this save yet").into());
     }
     b.inside(file, pack);
     Ok(b.finish(if bunker { BUNKER } else { REBIRTH }, Checksum::None))

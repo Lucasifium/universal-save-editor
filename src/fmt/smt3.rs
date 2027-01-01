@@ -55,7 +55,7 @@ fn data() -> Data {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Lucifer's Call save".into());
+        return Err(problem!(OtherFile, "not a Lucifer's Call save").into());
     }
     let data = data();
     let mut b = Builder::new(d);

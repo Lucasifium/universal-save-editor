@@ -49,7 +49,7 @@ pub(crate) fn used(d: &[u8], n: usize) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Super Mario 64 save".into());
+        return Err(problem!(OtherFile, "not a Super Mario 64 save").into());
     }
     let mut b = Builder::new(d);
     b.big_endian = true;
@@ -92,7 +92,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Files in use"], found);
     if found == 0 {
-        return Err("no Super Mario 64 file in this save has been started".into());
+        return Err(problem!(Nothing, "no Super Mario 64 file in this save has been started").into());
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Star bits are kept per course; a course's six stars and its 100-coin star are separate bits.")))
 }

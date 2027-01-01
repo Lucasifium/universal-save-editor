@@ -32,7 +32,7 @@ struct StashBackend {
 }
 
 fn whole(v: &Value) -> Result<i64, String> {
-    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| "expected a whole number".to_string())
+    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| problem!(Whole).to_string())
 }
 
 impl StashBackend {
@@ -49,26 +49,26 @@ impl Backend for StashBackend {
         if changes.is_empty() {
             return Ok(self.data.as_ref().clone());
         }
-        let mut s = ::d2s::D2StashSave::from_bytes_with(&self.data, &Data).map_err(|e| format!("the stash couldn't be read: {e}"))?;
+        let mut s = ::d2s::D2StashSave::from_bytes_with(&self.data, &Data).map_err(|e| problem!(Damaged, fmt "the stash couldn't be read: {e}"))?;
         for (leaf, v) in changes {
             self.check(*leaf, v)?;
             let n = whole(v)?;
             match &self.targets[*leaf] {
-                Target::Gold(t) => s.0.get_mut(*t).ok_or("no such tab")?.gold = n as u32,
+                Target::Gold(t) => s.0.get_mut(*t).ok_or(problem!(Lost, "no such tab"))?.gold = n as u32,
                 Target::Item { tab, index, field, .. } => {
-                    let it = s.0.get_mut(*tab).and_then(|t| t.items.0.get_mut(*index)).ok_or("an edited item wasn't found")?;
+                    let it = s.0.get_mut(*tab).and_then(|t| t.items.0.get_mut(*index)).ok_or(problem!(Lost, "an edited item wasn't found"))?;
                     set_item_field(it, *field, n);
                 }
             }
         }
-        s.to_bytes_with(&Data).map_err(|e| format!("the stash couldn't be written: {e}"))
+        s.to_bytes_with(&Data).map_err(|e| problem!(Repack, fmt "the stash couldn't be written: {e}"))
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let n = whole(v)?;
         let (lo, hi) = self.range(leaf);
         if n < lo || n > hi {
-            return Err(format!("must be between {lo} and {hi}"));
+            return Err(format!("this must be a number from {lo} to {hi}"));
         }
         Ok(())
     }
@@ -80,9 +80,9 @@ impl Backend for StashBackend {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Diablo II shared stash".into());
+        return Err(problem!(OtherFile, "not a Diablo II shared stash").into());
     }
-    let stash = ::d2s::D2StashSave::from_bytes_with(d, &Data).map_err(|e| format!("the stash couldn't be read: {e}"))?;
+    let stash = ::d2s::D2StashSave::from_bytes_with(d, &Data).map_err(|e| problem!(Damaged, fmt "the stash couldn't be read: {e}"))?;
     let exact = stash.to_bytes_with(&Data).ok().as_deref() == Some(d);
     let mut view = Map::new();
     let mut editable = HashMap::new();

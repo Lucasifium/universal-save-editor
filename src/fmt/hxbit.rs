@@ -400,7 +400,7 @@ impl Builder<'_> {
                 let (uid, before) = match old {
                     Some(Node::Object { uid, fields, .. }) => (*uid, fields.as_slice()),
                     _ => {
-                        self.last = self.last.checked_add(1).ok_or("no object number is left")?;
+                        self.last = self.last.checked_add(1).ok_or(problem!(Missing, "no object number is left"))?;
                         (self.last, &[][..])
                     }
                 };

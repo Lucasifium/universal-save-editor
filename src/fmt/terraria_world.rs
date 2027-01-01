@@ -118,7 +118,7 @@ impl Reader<'_> {
     fn take(&mut self, n: usize) -> Result<usize, String> {
         let at = self.pos;
         if at.saturating_add(n) > self.d.len() {
-            return Err("unexpected end of world file".into());
+            return Err(problem!(CutOff, "unexpected end of world file").into());
         }
         self.pos += n;
         Ok(at)
@@ -153,7 +153,7 @@ impl Reader<'_> {
             }
             shift += 7;
             if shift > 28 {
-                return Err("bad string".into());
+                return Err(problem!(Damaged, "bad string").into());
             }
         }
         let o = self.take(len)?;
@@ -215,7 +215,7 @@ fn read_cell(r: &mut Reader, imp: &[bool]) -> Result<(Cell, usize), String> {
             t |= (r.u8()? as u16) << 8;
         }
         if t as usize >= imp.len() {
-            return Err("unexpected tile data".into());
+            return Err(problem!(Layout, "unexpected tile data").into());
         }
         c.tile = Some(t);
         if imp[t as usize] {
@@ -661,11 +661,11 @@ pub fn op_ok(op: &Op, map: &WorldMap) -> Result<(), String> {
         }
         PAINT_LIQUID => {
             if !(1..=4).contains(&op.value) || (op.value == 4 && !map.shimmer_ok()) {
-                return Err("unknown liquid".into());
+                return Err(problem!(NotInGame).into());
             }
         }
         ERASE_BLOCK | ERASE_WALL | DRAIN_LIQUID => {}
-        _ => return Err("unknown map edit".into()),
+        _ => return Err(problem!(Lost, "unknown map edit").into()),
     }
     if op.size == 0 || op.points.iter().any(|&(x, y)| x as usize >= map.width || y as usize >= map.height) {
         return Err("map edit outside the world".into());
@@ -831,7 +831,7 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
     let old = is_1_3(v);
     let at = r.take(if old { 1 } else { 4 })?;
     let mode = if old { d[at].into() } else { i32::from_le_bytes(d[at..at + 4].try_into().unwrap()) };
-    let mode_name = MODES[..if old { 2 } else { 4 }].get(mode as usize).ok_or("unexpected world info")?;
+    let mode_name = MODES[..if old { 2 } else { 4 }].get(mode as usize).ok_or(problem!(Layout, "unexpected world info"))?;
     b.add(&mut world, wp, "Difficulty", Value::from(*mode_name), if old { Field::Expert { at } } else { Field::Mode { at } });
 
     let mut bools: Vec<(usize, u8)> = vec![]; // for the sanity check
@@ -926,7 +926,7 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
     r.f32()?; // wind
     let anglers = r.i32()?;
     if !(0..=255).contains(&anglers) {
-        return Err("unexpected world info".into());
+        return Err(problem!(Layout, "unexpected world info").into());
     }
     for _ in 0..anglers {
         r.string()?;
@@ -941,13 +941,13 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
     r.take(4 + 4)?; // invasion start size, cultist delay
     let kills = r.i16()?;
     if !(0..=5000).contains(&kills) {
-        return Err("unexpected world info".into());
+        return Err(problem!(Layout, "unexpected world info").into());
     }
     r.take(4 * kills as usize)?;
     if newer {
         let n = r.i16()?;
         if !(0..=5000).contains(&n) {
-            return Err("unexpected world info".into());
+            return Err(problem!(Layout, "unexpected world info").into());
         }
         r.take(2 * n as usize)?;
     }
@@ -968,7 +968,7 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
     r.take(2 + 4)?; // party
     let n = r.i32()?;
     if !(0..=1000).contains(&n) {
-        return Err("unexpected world info".into());
+        return Err(problem!(Layout, "unexpected world info").into());
     }
     r.take(4 * n as usize)?;
     r.take(1 + 4 + 4 + 4)?; // sandstorm
@@ -977,7 +977,7 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
         flag!(b, &mut r, &mut events, ep, Some(k))?;
     }
     if old && r.pos != end {
-        return Err("unexpected world info".into());
+        return Err(problem!(Layout, "unexpected world info").into());
     }
     // 1.3.5 ends here.
     if !old {
@@ -986,7 +986,7 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
     r.take(4 + 3)?; // lantern night
     let n = r.i32()?;
     if !(0..=1000).contains(&n) {
-        return Err("unexpected world info".into());
+        return Err(problem!(Layout, "unexpected world info").into());
     }
     r.take(4 * n as usize)?;
     r.take(2)?; // forced Halloween / Christmas
@@ -1027,7 +1027,7 @@ fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &
     // Sanity: everything read as on/off is 0 or 1, and positions are inside the world.
     let inside = |x: i64, y: i64| (0..max_x as i64).contains(&x) && (0..max_y as i64).contains(&y);
     if bools.iter().any(|&(_, v)| v > 1) || !inside(sx, sy) || !inside(dx, dy) || !(1.0..max_y as f64).contains(&surface) || !(surface..max_y as f64).contains(&rock) || !(0.0..=86400.0).contains(&time) {
-        return Err("unexpected world info".into());
+        return Err(problem!(Layout, "unexpected world info").into());
     }
     let mut root = vec![("World".to_string(), world)];
     if !seeds.is_empty() {
@@ -1063,7 +1063,7 @@ fn world_size(d: &[u8], start: usize) -> Result<(usize, usize), String> {
     let h = r.i32()?;
     let w = r.i32()?;
     if !(100..=20_000).contains(&w) || !(100..=20_000).contains(&h) {
-        return Err("unexpected world size".into());
+        return Err(problem!(Layout, "unexpected world size").into());
     }
     Ok((w as usize, h as usize))
 }
@@ -1075,7 +1075,7 @@ fn read_chests(d: &[u8], start: usize, end: usize, per_chest: bool) -> Result<(V
     let n = r.i16()?;
     let mut per = if per_chest { 0 } else { r.i16()? };
     if n < 0 || per < 0 || per > 200 {
-        return Err("unexpected chests".into());
+        return Err(problem!(Layout, "unexpected chests").into());
     }
     let mut out = Vec::with_capacity(n as usize);
     for _ in 0..n {
@@ -1085,7 +1085,7 @@ fn read_chests(d: &[u8], start: usize, end: usize, per_chest: bool) -> Result<(V
         let slots = if per_chest {
             let k = r.i32()?;
             if !(0..=200).contains(&k) {
-                return Err("unexpected chests".into());
+                return Err(problem!(Layout, "unexpected chests").into());
             }
             k as usize
         } else {
@@ -1105,7 +1105,7 @@ fn read_chests(d: &[u8], start: usize, end: usize, per_chest: bool) -> Result<(V
         out.push(Chest { x, y, name, slots: s });
     }
     if r.pos != end {
-        return Err("unexpected chests".into());
+        return Err(problem!(Layout, "unexpected chests").into());
     }
     if per_chest {
         per = 0;
@@ -1150,7 +1150,7 @@ fn read_signs(d: &[u8], start: usize, end: usize) -> Result<Vec<Sign>, String> {
         out.push(Sign { x, y, text });
     }
     if r.pos != end {
-        return Err("unexpected signs".into());
+        return Err(problem!(Layout, "unexpected signs").into());
     }
     Ok(out)
 }
@@ -1171,7 +1171,7 @@ fn read_npcs(d: &[u8], start: usize, end: usize, v: i32, extra: bool) -> Result<
     if v >= 268 {
         let n = r.i32()?;
         if !(0..=1000).contains(&n) {
-            return Err("unexpected NPCs".into());
+            return Err(problem!(Layout, "unexpected NPCs").into());
         }
         r.take(4 * n as usize)?;
     }
@@ -1195,7 +1195,7 @@ fn read_npcs(d: &[u8], start: usize, end: usize, v: i32, extra: bool) -> Result<
         r.take(12)?; // other saved NPCs: type and position
     }
     if r.pos != end {
-        return Err("unexpected NPCs".into());
+        return Err(problem!(Layout, "unexpected NPCs").into());
     }
     Ok(out)
 }
@@ -1278,7 +1278,7 @@ impl Backend for WldBackend {
         let mut signs: Option<Vec<Sign>> = None;
         let mut ops: Option<Vec<Op>> = None;
         for (leaf, v) in changes {
-            let s = || v.as_str().ok_or_else(|| "expected text".to_string());
+            let s = || v.as_str().ok_or_else(|| problem!(Text).to_string());
             let mut put = |at: usize, bytes: &[u8]| parts[0][at - h0..at - h0 + bytes.len()].copy_from_slice(bytes);
             match &self.fields[*leaf] {
                 Field::Name => name = Some(s()?.to_string()),
@@ -1289,14 +1289,14 @@ impl Backend for WldBackend {
                         _ => put(*at, &(n as i32).to_le_bytes()),
                     }
                 }
-                Field::Bool { at } => put(*at, &[u8::from(v.as_bool().ok_or("expected on/off")?)]),
+                Field::Bool { at } => put(*at, &[u8::from(v.as_bool().ok_or(problem!(OnOff))?)]),
                 Field::Ticks { at } => put(*at, &(int_in(v, 0, 54_000, "Time")? as f64).to_le_bytes()),
-                Field::Mode { at } => put(*at, &(MODES.iter().position(|m| Some(*m) == v.as_str()).ok_or("unknown difficulty")? as i32).to_le_bytes()),
+                Field::Mode { at } => put(*at, &(MODES.iter().position(|m| Some(*m) == v.as_str()).ok_or(problem!(NotInGame))? as i32).to_le_bytes()),
                 Field::Expert { at } => put(*at, &[u8::from(v.as_str() == Some(MODES[1]))]),
                 Field::Evil { at } => put(*at, &[u8::from(v.as_str() == Some(EVIL[1]))]),
                 Field::ChestName(c) => chests.get_or_insert_with(|| self.chests.to_vec())[*c].name = s()?.to_string(),
                 Field::Item(c, k) => {
-                    let id = known_item(self.map.version, s()?).ok_or("unknown item")?;
+                    let id = known_item(self.map.version, s()?).ok_or(problem!(NotInGame))?;
                     chests.get_or_insert_with(|| self.chests.to_vec())[*c].slots[*k].1 = id;
                 }
                 Field::Stack(c, k) => {
@@ -1304,7 +1304,7 @@ impl Backend for WldBackend {
                     chests.get_or_insert_with(|| self.chests.to_vec())[*c].slots[*k].0 = n;
                 }
                 Field::Prefix(c, k) => {
-                    let p = known_prefix(self.map.version, s()?).ok_or("unknown prefix")?;
+                    let p = known_prefix(self.map.version, s()?).ok_or(problem!(NotInGame))?;
                     chests.get_or_insert_with(|| self.chests.to_vec())[*c].slots[*k].2 = p;
                 }
                 Field::Sign(i) => signs.get_or_insert_with(|| self.signs.to_vec())[*i].text = s()?.to_string(),
@@ -1342,23 +1342,23 @@ impl Backend for WldBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let s = || v.as_str().ok_or_else(|| "expected text".to_string());
+        let s = || v.as_str().ok_or_else(|| problem!(Text).to_string());
         match &self.fields[leaf] {
             Field::Name => match s()?.chars().count() {
-                0 => Err("the name can't be empty".into()),
+                0 => Err(problem!(Empty).into()),
                 n if n > MAX_NAME => Err(format!("world names can be at most {MAX_NAME} characters")),
                 _ => Ok(()),
             },
             Field::Int { min, max, .. } => int_in(v, *min as i128, *max as i128, "This value").map(|_| ()),
             Field::Ticks { .. } => int_in(v, 0, 54_000, "Time").map(|_| ()),
-            Field::Bool { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "expected on/off".into()),
-            Field::Mode { .. } => MODES.contains(&s()?).then_some(()).ok_or_else(|| "unknown difficulty".into()),
-            Field::Expert { .. } => MODES[..2].contains(&s()?).then_some(()).ok_or_else(|| "unknown difficulty".into()),
-            Field::Evil { .. } => EVIL.contains(&s()?).then_some(()).ok_or_else(|| "expected Corruption or Crimson".into()),
+            Field::Bool { .. } => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
+            Field::Mode { .. } => MODES.contains(&s()?).then_some(()).ok_or_else(|| problem!(NotInGame).into()),
+            Field::Expert { .. } => MODES[..2].contains(&s()?).then_some(()).ok_or_else(|| problem!(NotInGame).into()),
+            Field::Evil { .. } => EVIL.contains(&s()?).then_some(()).ok_or_else(|| problem!(Layout, "expected Corruption or Crimson").into()),
             Field::ChestName(_) => (s()?.chars().count() <= 20).then_some(()).ok_or_else(|| "chest names can be at most 20 characters".into()),
-            Field::Item(..) => known_item(self.map.version, s()?).map(|_| ()).ok_or_else(|| format!("there's no item called \u{201C}{}\u{201D}", s().unwrap_or_default())),
+            Field::Item(..) => known_item(self.map.version, s()?).map(|_| ()).ok_or_else(|| problem!(NotInGame, fmt "there's no item called \u{201C}{}\u{201D}", s().unwrap_or_default())),
             Field::Stack(c, k) => int_in(v, 0, self.stack_max(*c, *k).into(), "Stack").map(|_| ()),
-            Field::Prefix(..) => known_prefix(self.map.version, s()?).map(|_| ()).ok_or_else(|| "unknown prefix".into()),
+            Field::Prefix(..) => known_prefix(self.map.version, s()?).map(|_| ()).ok_or_else(|| problem!(NotInGame).into()),
             Field::Sign(_) => s().map(|_| ()),
             Field::Edits => parse_ops(s()?)?.iter().try_for_each(|op| op_ok(op, &self.map)),
         }
@@ -1411,17 +1411,17 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Terraria world".into());
+        return Err(problem!(OtherFile, "not a Terraria world").into());
     }
     let mut r = Reader { d, pos: 0 };
     let v = r.i32()?;
     if v < MIN_VERSION && !is_1_3(v) {
-        return Err(format!("world file version {v} is older than Terraria 1.4"));
+        return Err(problem!(Version, fmt "world file version {v} is older than Terraria 1.4"));
     }
     r.take(7 + 1 + 4 + 8)?; // signature, file type, revision, favourite flags
     let n = r.i16()?;
     if !(10..=32).contains(&n) {
-        return Err("unexpected world layout".into());
+        return Err(problem!(Layout, "unexpected world layout").into());
     }
     let mut sections = Vec::new();
     for _ in 0..n {
@@ -1435,7 +1435,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = r.take(nt.div_ceil(8))?;
     let important: Vec<bool> = (0..nt).map(|i| d[at + i / 8] >> (i % 8) & 1 != 0).collect();
     if sections[0] != r.pos || sections.windows(2).any(|w| w[0] >= w[1]) || *sections.last().unwrap() >= d.len() {
-        return Err("unexpected world layout".into());
+        return Err(problem!(Layout, "unexpected world layout").into());
     }
 
     let mut b = Builder::default();
@@ -1498,7 +1498,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     columns.push(r.pos);
     if r.pos != sections[2] {
-        return Err("unexpected tile data".into());
+        return Err(problem!(Layout, "unexpected tile data").into());
     }
 
     let signs = read_signs(d, sections[3], sections[4])?;

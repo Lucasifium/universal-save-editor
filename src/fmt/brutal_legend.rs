@@ -36,7 +36,7 @@ fn all(d: &[u8], within: &Range<usize>, key: &[u8], end: u8) -> Vec<Range<usize>
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let t = text(d).ok_or("not a Brütal Legend save")?;
+    let t = text(d).ok_or(problem!(OtherFile, "not a Brütal Legend save"))?;
     let mut view = Map::new();
     let mut spans = vec![];
     // The second of the 13 numbers.
@@ -59,7 +59,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if spans.is_empty() {
-        return Err("no campaign values in this save".into());
+        return Err(problem!(Missing, "no campaign values in this save").into());
     }
     Ok(finish(d, Value::Object(view), spans, KIND))
 }

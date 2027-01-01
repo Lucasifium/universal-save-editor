@@ -18,7 +18,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an Ace Attorney Trilogy save".into());
+        return Err(problem!(OtherFile, "not an Ace Attorney Trilogy save").into());
     }
     let mut b = Builder::new(d);
     for (i, (game, n)) in GAMES.iter().enumerate() {

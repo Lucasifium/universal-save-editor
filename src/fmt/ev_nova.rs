@@ -98,14 +98,14 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not an EV Nova pilot.".into());
+        return Err(problem!(OtherFile, "This is not an EV Nova pilot").into());
     }
     let file = d;
     let d = &plain(file)[..];
     // The galaxy's record starts with the version of the save, 300 or a little more. A pilot moved
     // over from a Mac has its numbers the other way round.
     if !(300..0x800).contains(&short(d, GALAXY_AT)) {
-        return Err("This is not an EV Nova pilot in the Windows format.".into());
+        return Err(problem!(OtherFile, "This is not an EV Nova pilot in the Windows format").into());
     }
     let text = |d: &[u8]| -> String { d.iter().take_while(|&&c| c != 0).map(|&c| c as char).collect() };
     let mut b = Builder::new(d);

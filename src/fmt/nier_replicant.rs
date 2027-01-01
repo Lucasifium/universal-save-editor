@@ -62,7 +62,7 @@ const SLOTS: [&str; 7] = ["NieR 1", "NieR 2", "NieR 3", "Kaine 1", "Kaine 2", "K
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a NieR Replicant save".into());
+        return Err(problem!(OtherFile, "not a NieR Replicant save").into());
     }
     let mut b = Builder::new(d);
     let steps: Vec<(String, u64)> = LEVELS.iter().zip(0..).map(|(n, v)| (n.to_string(), v)).collect();

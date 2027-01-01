@@ -113,9 +113,9 @@ fn is_havoc(d: &[u8], soldier: &Range<usize>) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut havoc = all(d, &(0..d.len()), SOLDIER);
     havoc.retain(|s| is_havoc(d, s));
-    let [me] = &havoc[..] else { return Err("Havoc isn't in this Renegade save.".into()) };
+    let [me] = &havoc[..] else { return Err(problem!(Missing, "Havoc isn't in this Renegade save").into()) };
     let defense = all(d, me, DEFENSE);
-    let [defense] = &defense[..] else { return Err("Havoc's health isn't in this Renegade save.".into()) };
+    let [defense] = &defense[..] else { return Err(problem!(Missing, "Havoc's health isn't in this Renegade save").into()) };
 
     let mut b = Builder::new(d);
     let map = chunks(d, 0..d.len()).and_then(|c| value(d, &c[0].data, MAP)).and_then(|v| std::str::from_utf8(&d[v]).ok());

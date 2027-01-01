@@ -105,7 +105,7 @@ fn int_at(d: &[u8], at: usize) -> i32 {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Gears Tactics save".into());
+        return Err(problem!(OtherFile, "not a Gears Tactics save").into());
     }
     let levels = tags(d, "Level", "IntProperty");
     let healths = tags(d, "Health", "IntProperty");
@@ -153,7 +153,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut o = Map::new();
         o.insert("Name".into(), json!(format!("{}. {}", n + 1, who)));
         o.insert("Health".into(), json!(int_at(d, h_val)));
-        o.insert("Accuracy".into(), json!(crate::tree::round_f32(json!(f32::from_le_bytes(d[a[0].1..a[0].1 + 4].try_into().map_err(|_| "short")?) as f64)).as_f64().unwrap_or(0.0)));
+        o.insert("Accuracy".into(), json!(crate::tree::round_f32(json!(f32::from_le_bytes(d[a[0].1..a[0].1 + 4].try_into().map_err(|_| problem!(CutOff))?) as f64)).as_f64().unwrap_or(0.0)));
         o.insert("Strength".into(), json!(int_at(d, s[0].1)));
         o.insert("MovementPoints".into(), json!(int_at(d, m[0].1)));
         o.insert("CurrentAbilityPoints".into(), json!(int_at(d, p[0].1)));
@@ -165,7 +165,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         soldiers.push(Value::Object(o));
     }
     if soldiers.is_empty() {
-        return Err("no soldiers found".into());
+        return Err(problem!(Missing, "no soldiers found").into());
     }
     root.insert("Soldiers".into(), Value::Array(soldiers));
     let roster = tags(d, "SoldierRosterSize", "IntProperty");
@@ -204,14 +204,14 @@ impl Backend for Backing {
 }
 
 fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
-    let n = v.as_f64().ok_or("must be a number")?;
+    let n = v.as_f64().ok_or(problem!(Number))?;
     if !n.is_finite() || n < l.min || n > l.max {
-        return Err(format!("must be between {} and {}", l.min, l.max));
+        return Err(format!("this must be a number from {} to {}", l.min, l.max));
     }
     Ok(match l.kind {
         Kind::Int => {
             if n.fract() != 0.0 {
-                return Err("must be a whole number".into());
+                return Err(problem!(Whole).into());
             }
             (n as i32).to_le_bytes().to_vec()
         }

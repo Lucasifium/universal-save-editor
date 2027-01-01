@@ -183,7 +183,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if second(d) {
         return Ok(parse_second(d));
     }
-    let people = third(d).ok_or("This is not an Ultima save.")?;
+    let people = third(d).ok_or(problem!(OtherFile, "This is not an Ultima save"))?;
     Ok(parse_third(d, &people))
 }
 

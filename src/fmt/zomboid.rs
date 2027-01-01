@@ -641,7 +641,7 @@ fn change_lists(buf: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), 
     let mut per_row: std::collections::BTreeMap<usize, (i32, Vec<Change>)> = Default::default();
     for (tag, v) in chosen {
         let mut f = tag.splitn(4, '/');
-        let (row, ver, what, id) = (|| Some((f.next()?.parse().ok()?, f.next()?.parse().ok()?, f.next()?, f.next()?)))().ok_or("unknown choice")?;
+        let (row, ver, what, id) = (|| Some((f.next()?.parse().ok()?, f.next()?.parse().ok()?, f.next()?, f.next()?)))().ok_or(problem!(NotInGame))?;
         per_row.entry(row).or_insert((ver, vec![])).1.push((what, id, v));
     }
     let broken = "The character's record could not be read back";
@@ -655,7 +655,7 @@ fn change_lists(buf: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), 
             // From the back, so the places before stay as they were read.
             for (what, list) in [("Level", w.levels_at), ("XP", w.xp_at)] {
                 for (_, id, v) in wanted.iter().filter(|c| c.0 == what) {
-                    let n: f32 = v.parse().map_err(|_| "This value must be a number")?;
+                    let n: f32 = v.parse().map_err(|_| problem!(Number))?;
                     let value = if what == "XP" { n.to_be_bytes() } else { (n as i32).to_be_bytes() };
                     let count = i32::from_be_bytes(record[list..list + 4].try_into().map_err(|_| broken)?) + 1;
                     record[list..list + 4].copy_from_slice(&count.to_be_bytes());
@@ -710,7 +710,7 @@ fn skill_name(id: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    build(d).ok_or_else(|| "not a Project Zomboid players.db this editor can read".to_string())
+    build(d).ok_or_else(|| problem!(OtherFile, "not a Project Zomboid players.db this editor can read").to_string())
 }
 
 fn build(d: &[u8]) -> Option<TreeDoc> {

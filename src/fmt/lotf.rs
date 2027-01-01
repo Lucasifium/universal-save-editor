@@ -223,7 +223,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
-    let (at, all, vigor) = stats(d).ok_or("the player was not found")?;
+    let (at, all, vigor) = stats(d).ok_or(problem!(NoPlayer, "the player was not found"))?;
     let now = u32_at(d, at).unwrap_or(0);
     b.info(&["Player", "Level"], now);
     if let Some(at) = vigor {
@@ -239,7 +239,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (part, stored) in [("PlayerInventoryData", false), ("PlayerStorageData", true)] {
         let Some(of) = tags(d, 4).find(|t| t.name == part) else { continue };
         let mut lists: BTreeMap<&str, Vec<(String, Thing)>> = BTreeMap::new();
-        for thing in things(d, &of).ok_or("the player's things could not be read")? {
+        for thing in things(d, &of).ok_or(problem!(Damaged, "the player's things could not be read"))? {
             if let Some(group) = group(thing.code) {
                 lists.entry(group).or_default().push((name(thing.code), thing));
             }

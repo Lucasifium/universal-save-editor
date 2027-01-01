@@ -44,9 +44,9 @@ fn get<'a>(v: &'a P, path: &[Seg]) -> Option<&'a P> {
 /// Convert an edited value back to the plist type it had originally.
 fn convert(orig: &P, v: &Value) -> Result<P, String> {
     Ok(match orig {
-        P::Boolean(_) => P::Boolean(v.as_bool().ok_or("must be on/off")?),
-        P::String(_) => P::String(v.as_str().ok_or("must be text")?.to_string()),
-        P::Real(_) => P::Real(v.as_f64().ok_or("must be a number")?),
+        P::Boolean(_) => P::Boolean(v.as_bool().ok_or(problem!(OnOff))?),
+        P::String(_) => P::String(v.as_str().ok_or(problem!(Text))?.to_string()),
+        P::Real(_) => P::Real(v.as_f64().ok_or(problem!(Number))?),
         P::Integer(i) if i.as_signed().is_none() => {
             let n = int_in(v, 0, u64::MAX as i128, "this number")?;
             P::Integer((n as u64).into())
@@ -55,7 +55,7 @@ fn convert(orig: &P, v: &Value) -> Result<P, String> {
             let n = int_in(v, i64::MIN as i128, i64::MAX as i128, "this number")?;
             P::Integer((n as i64).into())
         }
-        _ => return Err("this value can't be edited".into()),
+        _ => return Err(problem!(Fixed).into()),
     })
 }
 
@@ -66,7 +66,7 @@ impl Backend for PlistBackend {
         }
         let mut tree = self.tree.clone();
         for (id, v) in changes {
-            let slot = get_mut(&mut tree, &self.paths[*id]).ok_or("couldn't locate an edited value")?;
+            let slot = get_mut(&mut tree, &self.paths[*id]).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             *slot = convert(slot, v)?;
         }
         let mut out = Vec::new();
@@ -79,7 +79,7 @@ impl Backend for PlistBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let orig = get(&self.tree, &self.paths[leaf]).ok_or("missing value")?;
+        let orig = get(&self.tree, &self.paths[leaf]).ok_or(problem!(Lost, "missing value"))?;
         convert(orig, v).map(|_| ())
     }
 
@@ -248,11 +248,11 @@ fn big(b: &[u8]) -> u64 {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if too_deep(d) {
-        return Err("nested too deeply".into());
+        return Err(problem!(Layout, "nested too deeply").into());
     }
     let tree = P::from_reader(std::io::Cursor::new(d)).map_err(|e| e.to_string())?;
     if !matches!(tree, P::Dictionary(_) | P::Array(_)) {
-        return Err("not a property list document".into());
+        return Err(problem!(OtherFile, "not a property list document").into());
     }
     let binary = d.starts_with(b"bplist");
     let mut b = B { paths: vec![], editable: HashMap::new() };

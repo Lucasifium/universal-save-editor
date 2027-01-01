@@ -419,7 +419,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let game = game(d).ok_or("not a Nancy Drew save")?;
+    let game = game(d).ok_or(problem!(OtherFile, "not a Nancy Drew save"))?;
     let mut b = Builder::new(d);
     b.info(&["Game", "Title"], game.title);
     if let Some(time) = game.time {

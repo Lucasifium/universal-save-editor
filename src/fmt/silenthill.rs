@@ -40,7 +40,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Silent Hill save".into());
+        return Err(problem!(OtherFile, "not a Silent Hill save").into());
     }
     let mut b = Builder::new(d);
     let items: Vec<(String, u64)> = ITEMS.iter().map(|(i, n)| (n.to_string(), *i as u64)).chain([("-".to_string(), 0xff)]).collect();

@@ -95,7 +95,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Robot Alchemic Drive save the editor knows.".into());
+        return Err(problem!(OtherFile, "This is not a Robot Alchemic Drive save the editor knows").into());
     }
     let p = turn(d);
     let mut b = Builder::new(&p);
@@ -125,7 +125,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This Robot Alchemic Drive file holds no saves.".into());
+        return Err(problem!(Nothing, "This Robot Alchemic Drive file holds no saves").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

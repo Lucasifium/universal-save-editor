@@ -86,10 +86,10 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let text = plain(d).ok_or("This Duke Nukem Forever save has text the editor can't read.")?;
+    let text = plain(d).ok_or(problem!(Encoding, "This Duke Nukem Forever save has text the editor can't read"))?;
     let mut t = TextValues::new(&text);
     let objects = objects(&text);
-    let duke = objects.iter().find(|o| o.0.starts_with("DukePlayer")).ok_or("Duke isn't in this save.")?;
+    let duke = objects.iter().find(|o| o.0.starts_with("DukePlayer")).ok_or(problem!(Missing, "Duke isn't in this save"))?;
     let number = |at: Range<usize>| std::str::from_utf8(&text[at]).ok()?.trim().parse::<f64>().ok();
     let cap = value(&text, &duke.1, "HealthCap").and_then(number).ok_or("This save doesn't say how much ego Duke has.")?;
     t.padded(&["Player", tx("Ego")], value(&text, &duke.1, "Health"), 1, cap as i64, 6);

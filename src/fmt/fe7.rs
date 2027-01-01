@@ -254,7 +254,7 @@ fn item(b: &mut Builder, t: &'static Tables, path: &[&str], uses: &str, [(at, sh
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let g = GAMES.iter().find(|g| d.starts_with(g.tag)).ok_or("not a Fire Emblem save")?;
+    let g = GAMES.iter().find(|g| d.starts_with(g.tag)).ok_or(problem!(OtherFile, "not a Fire Emblem save"))?;
     let t = (g.tables)();
     let changes: Vec<(&str, Spot, &str)> = changes
         .iter()
@@ -266,7 +266,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
             Some((kind, [item, spot().unwrap_or(item)], v.as_str()))
         })
         .collect();
-    let number = |v: &str| v.parse::<i64>().map_err(|_| "this must be a whole number");
+    let number = |v: &str| v.parse::<i64>().map_err(|_| problem!(Whole));
     for &(kind, [(at, shift), (left_at, left_shift)], v) in &changes {
         match kind {
             "i" => {
@@ -299,7 +299,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = Game::of(d).ok_or("not a Fire Emblem save")?;
+    let g = Game::of(d).ok_or(problem!(OtherFile, "not a Fire Emblem save"))?;
     let t = (g.tables)();
     let mut b = Builder::new(d);
     for n in (0..3).filter(|&n| used(g, d, n)) {

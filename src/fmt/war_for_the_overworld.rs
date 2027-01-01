@@ -95,7 +95,7 @@ fn put_back(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let inner = lzf_inflate(d, UNPACKED_MOST)?;
-    view(d, &inner).ok_or_else(|| "This War for the Overworld save can't be read.".into())
+    view(d, &inner).ok_or_else(|| problem!(Damaged, "This War for the Overworld save can't be read").into())
 }
 
 fn view(outer: &[u8], d: &[u8]) -> Option<TreeDoc> {

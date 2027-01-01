@@ -72,7 +72,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    view(d).ok_or_else(|| "This is not an ArcaniA save.".into())
+    view(d).ok_or_else(|| problem!(OtherFile, "This is not an ArcaniA save").into())
 }
 
 fn view(d: &[u8]) -> Option<TreeDoc> {

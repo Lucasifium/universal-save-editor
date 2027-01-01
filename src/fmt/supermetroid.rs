@@ -25,7 +25,7 @@ pub(crate) fn used(d: &[u8], n: usize) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Super Metroid save".into());
+        return Err(problem!(OtherFile, "not a Super Metroid save").into());
     }
     let mut b = Builder::new(d);
     let mut found = 0;
@@ -68,7 +68,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Slots in use"], found);
     if found == 0 {
-        return Err("no Super Metroid slot has been started".into());
+        return Err(problem!(Nothing, "no Super Metroid slot has been started").into());
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Energy and ammunition are limited to what the game can show; each slot's sums (and their copies at the end of the file) are kept right.")))
 }

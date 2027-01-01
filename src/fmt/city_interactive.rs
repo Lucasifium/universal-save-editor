@@ -245,7 +245,7 @@ fn put(d: &[u8], new: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = find(d).ok_or("The player was not found in this save.")?;
+    let p = find(d).ok_or(problem!(NoPlayer, "The player was not found in this save"))?;
     let game = &GAMES[p.game];
     let inner = take(d, &p);
     let mut b = Builder::new(&inner);

@@ -29,7 +29,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Super Mario RPG save".into());
+        return Err(problem!(OtherFile, "not a Super Mario RPG save").into());
     }
     let mut b = Builder::new(d);
     let mut found = 0;

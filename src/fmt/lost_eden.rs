@@ -72,7 +72,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Lost Eden save".into());
+        return Err(problem!(OtherFile, "not a Lost Eden save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Game", "Day"], u16_at(d, DAY).unwrap_or(0));
@@ -86,7 +86,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 /// Gives or takes things the way the game does.
 fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, now) in changes {
-        let id = tag.parse::<usize>().ok().filter(|i| (1..=NUMBER).contains(i)).ok_or("unknown item")?;
+        let id = tag.parse::<usize>().ok().filter(|i| (1..=NUMBER).contains(i)).ok_or(problem!(NotInGame))?;
         let at = THINGS + (id - 1) * THING;
         let give = now == "true";
         d[at + COUNT..at + COUNT + 2].copy_from_slice(&[u8::from(give), 0]);

@@ -86,7 +86,7 @@ fn found(d: &mut Vec<u8>, old: &[u8]) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let t = Table::new(d).ok_or("not a Tomodachi Life: Living the Dream save")?;
+    let t = Table::new(d).ok_or(problem!(OtherFile, "not a Tomodachi Life: Living the Dream save"))?;
     let mut b = Builder::new(d);
     if let Some(money) = t.value("Player.Money") {
         b.info(&["Info", "File"], "Player.sav");

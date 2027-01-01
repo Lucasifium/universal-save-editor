@@ -266,7 +266,7 @@ fn strings(root: &Value, was: &[(String, As)]) -> Vec<(String, As)> {
 
 /// Makes the strings again, packs, encrypts and encodes.
 pub fn pack(w: &Wrapped, bom: bool, data: &[u8]) -> Result<Vec<u8>, String> {
-    let mut root: Value = serde_json::from_slice(data).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
+    let mut root: Value = serde_json::from_slice(data).map_err(|e| problem!(Json, fmt "The save is no longer valid JSON: {e}"))?;
     let list = strings(&root, &w.0);
     restring(&mut root, &list)?;
     let text = serde_json::to_vec(&root).map_err(|e| e.to_string())?;

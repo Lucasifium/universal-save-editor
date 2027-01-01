@@ -30,7 +30,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not the saved games of Paris 1313".into());
+        return Err(problem!(OtherFile, "not the saved games of Paris 1313").into());
     }
     let mut b = Builder::new(d);
     let chapters: Vec<String> = (1..=CHAPTERS).map(|n| n.to_string()).collect();

@@ -746,7 +746,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(e) = early(d) {
         return parse_early(e, d);
     }
-    let g = game(d).ok_or("This is not a save of a game this editor knows.")?;
+    let g = game(d).ok_or(problem!(OtherFile, "This is not a save of a game this editor knows"))?;
     let bad = "This save could not be unpacked.";
     let parts = segments(g, d).ok_or(bad)?;
     let part = |n: usize| unpack(g.pack, &d[parts.get(g.parts[n])?.clone()]);
@@ -900,7 +900,7 @@ fn records(e: &Early, body: &[u8]) -> Option<Records> {
 }
 
 fn parse_early(e: &Early, d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, body) = early_body(e, d).ok_or("This save could not be unpacked.")?;
+    let (_, body) = early_body(e, d).ok_or(problem!(Unpack, "This save could not be unpacked"))?;
     let r = records(e, &body).ok_or(NO_PLAYER)?;
     let open = [&r.client.1[..], &r.object.1].concat();
     let mut b = Builder::new(&open);

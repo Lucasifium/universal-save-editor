@@ -189,17 +189,17 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, value) in changes {
         let (kind, rest) = tag.split_once(':').unwrap_or((tag, ""));
         if kind == "bag" {
-            super::consoles_b::put_in_bag(d, rest, value).ok_or("the bag has no room for this")?;
+            super::consoles_b::put_in_bag(d, rest, value).ok_or(problem!(NoRoom, "the bag has no room for this"))?;
             continue;
         }
-        let number: usize = rest.parse().map_err(|_| "this place is unknown")?;
+        let number: usize = rest.parse().map_err(|_| problem!(Lost, "this place is unknown"))?;
         match kind {
-            "q" => d[number] = value.parse::<u8>().ok().and_then(|n| n.checked_mul(4)).ok_or("this must be a whole number")?,
+            "q" => d[number] = value.parse::<u8>().ok().and_then(|n| n.checked_mul(4)).ok_or(problem!(Whole))?,
             "stamps" | "wool" => super::consoles_d::find_all(d, kind, number, value == "true"),
             "cup" => put32(d, number, if value == "true" { 2 } else { 0 }),
             "lv" => {
-                let level: usize = value.parse().map_err(|_| "this must be a whole number")?;
-                put32(d, number, *EXPERIENCE.get(level.wrapping_sub(1)).ok_or("there is no such level")?);
+                let level: usize = value.parse().map_err(|_| problem!(Whole))?;
+                put32(d, number, *EXPERIENCE.get(level.wrapping_sub(1)).ok_or(problem!(NotInGame, "there is no such level"))?);
                 d[number + 4] = level as u8;
             }
             _ => own_driver(d, number as u32, value == "true"),

@@ -85,7 +85,7 @@ fn string_line(line: &str, key: &str) -> Option<String> {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a Mechanicus save".into());
+        return Err(problem!(OtherFile, "not a Mechanicus save").into());
     }
     let mut leaves: Vec<Leaf> = vec![];
     let mut editable: HashMap<String, usize> = HashMap::new();
@@ -193,7 +193,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     }
     finish(&mut cur, &mut priests);
     if ark.is_empty() {
-        return Err("no Mechanicus values found".into());
+        return Err(problem!(Missing, "no Mechanicus values found").into());
     }
     let mut root = Map::new();
     root.insert("Ark".into(), Value::Object(ark));

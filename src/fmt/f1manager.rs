@@ -74,7 +74,7 @@ impl Backend for F1Backend {
             let conn = Connection::open(&tmp.0).map_err(|e| e.to_string())?;
             let n = conn.execute("UPDATE Finance_TeamBalance SET Balance = ?1 WHERE TeamID = ?2", rusqlite::params![balance, self.team]).map_err(|e| e.to_string())?;
             if n != 1 {
-                return Err("The team's money was not found in the save".into());
+                return Err(problem!(Lost, "The team's money was not found in the save").into());
             }
         }
         let new_main = std::fs::read(&tmp.0).map_err(|e| e.to_string())?;
@@ -83,7 +83,7 @@ impl Backend for F1Backend {
         let packed = zlib(&all, 6);
         let mut out = self.raw[..self.head].to_vec();
         for n in [packed.len(), new_main.len(), self.sizes[1], self.sizes[2]] {
-            out.extend(u32::try_from(n).map_err(|_| "The save is too large".to_string())?.to_le_bytes());
+            out.extend(u32::try_from(n).map_err(|_| problem!(WontFit).to_string())?.to_le_bytes());
         }
         out.extend(packed);
         Ok(out)
@@ -97,7 +97,7 @@ impl Backend for F1Backend {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    build(d).ok_or_else(|| "not an F1 Manager save this editor can read".to_string())
+    build(d).ok_or_else(|| problem!(OtherFile, "not an F1 Manager save this editor can read").to_string())
 }
 
 fn build(d: &[u8]) -> Option<TreeDoc> {

@@ -19,7 +19,7 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(old: &[u8], d: &[u8]) -> Result<Vec<u8>, String> {
-    let head = old.get(..HEAD).ok_or("the save is cut off")?;
+    let head = old.get(..HEAD).ok_or(problem!(CutOff))?;
     let mut z = GzEncoder::new(head.to_vec(), Compression::default());
     z.write_all(d).map_err(|e| e.to_string())?;
     z.finish().map_err(|e| e.to_string())

@@ -78,7 +78,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
         return Ok((*p.file).clone());
     }
     let gz = gzip(data, 6);
-    let len_at = layout(&p.file).ok_or("not a GreedFall save")?.1;
+    let len_at = layout(&p.file).ok_or(problem!(OtherFile, "not a GreedFall save"))?.1;
     let mut out = p.head.to_vec();
     out[len_at..len_at + 4].copy_from_slice(&(gz.len() as u32).to_be_bytes());
     out.extend(gz);
@@ -379,10 +379,10 @@ fn items(b: &mut Builder, section: &str, list: &[(String, usize)], hi: i64) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a GreedFall save".into());
+        return Err(problem!(OtherFile, "not a GreedFall save").into());
     }
-    let p = Pssg::open(d).ok_or("unreadable PSSG header")?;
-    let top = p.node(p.first, d.len()).ok_or("no database")?;
+    let p = Pssg::open(d).ok_or(problem!(Damaged, "unreadable PSSG header"))?;
+    let top = p.node(p.first, d.len()).ok_or(problem!(Missing, "no database"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     let mut older = None;
@@ -394,7 +394,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         .collect();
     let id_of = |n: Node| p.text(n, "id").unwrap_or_default();
     let duo: Vec<(Node, &str)> = DUO.iter().filter_map(|(id, name)| Some((actors.iter().copied().find(|n| id_of(*n) == *id)?, *name))).collect();
-    let player = actors.iter().copied().find(|n| id_of(*n).starts_with("pla_hero") || p.kids(*n).iter().any(|c| p.text(*c, "id").is_some_and(|i| i.starts_with("CharacterState_") && i.contains("(PlayerGameState)")))).ok_or("no player in this save")?;
+    let player = actors.iter().copied().find(|n| id_of(*n).starts_with("pla_hero") || p.kids(*n).iter().any(|c| p.text(*c, "id").is_some_and(|i| i.starts_with("CharacterState_") && i.contains("(PlayerGameState)")))).ok_or(problem!(NoPlayer, "no player in this save"))?;
     let state = actors.iter().copied().find(|n| id_of(*n) == "GameState");
 
     if let Some(g) = state.and_then(|s| p.kids(s).into_iter().find(|k| p.name(*k) == "GAMEACTOR")) {
@@ -418,7 +418,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Party", "Favor points"], l.2, Kind::I32, 0, 9_999_999);
         }
         let found = duo.iter().filter(|(n, name)| one_of_two(&p, &mut b, name, *n)).count();
-        return if found > 0 { Ok(b.finish(ORCS, Checksum::None)) } else { Err("no experience record for the heroes".into()) };
+        return if found > 0 { Ok(b.finish(ORCS, Checksum::None)) } else { Err(problem!(Missing, "no experience record for the heroes").into()) };
     }
     let party = state.map(|s| inventory(&p, s)).unwrap_or_default();
     if let Some((_, at)) = party.iter().find(|(id, _)| id.split('#').next() == Some("item_gold")) {
@@ -430,7 +430,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // The Technomancer leaves `UsedSkillPoints` at zero and counts the points by skill tree.
     let spent = older != Some(OLDER[2].1);
     if !character(&p, &mut b, &["Player"], player, spent) {
-        return Err("no experience record for the player".into());
+        return Err(problem!(Missing, "no experience record for the player").into());
     }
     let mut used: Vec<String> = vec![];
     for a in &actors {

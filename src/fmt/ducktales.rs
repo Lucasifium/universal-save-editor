@@ -29,7 +29,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a DuckTales: Remastered save.".into());
+        return Err(problem!(OtherFile, "Not a DuckTales: Remastered save").into());
     }
     let word = |at| u32_at(d, at).unwrap_or(0);
     let mut b = Builder::new(d);

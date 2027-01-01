@@ -224,7 +224,7 @@ impl<'a> P<'a> {
         if self.stopped.get().is_some() {
             return Err("stopped".into());
         }
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.limit).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.limit).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -313,7 +313,7 @@ impl<'a> P<'a> {
             Kind::Bool => Value::Bool(rd!(u8) != 0),
             Kind::TagBool(_) => Value::Bool(rd!(u8) & TAG_BOOL_TRUE != 0),
             Kind::Str | Kind::Enum => Value::String(self.fstring()?),
-            Kind::NewField(..) | Kind::Passive(_) | Kind::Add(_) | Kind::AddName(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err("not a value kind".into()),
+            Kind::NewField(..) | Kind::Passive(_) | Kind::Add(_) | Kind::AddName(_) | Kind::Stack(_) | Kind::JsonNumber(_) | Kind::JsonBool => return Err(problem!(OtherFile, "not a value kind").into()),
         };
         Ok(self.leaf(ptr, start, kind, sizes, v))
     }
@@ -352,7 +352,7 @@ impl<'a> P<'a> {
             0xFF => match self.i32()? {
                 0 => Ok(Value::String(String::new())),
                 1 => self.scalar(Kind::Str, ptr, sizes),
-                _ => Err("unknown text".into()),
+                _ => Err(problem!(Layout, "unknown text").into()),
             },
             0 => {
                 self.fstring()?;
@@ -363,7 +363,7 @@ impl<'a> P<'a> {
                 self.fstring()?;
                 self.fstring().map(Value::String)
             }
-            _ => Err("unknown text".into()),
+            _ => Err(problem!(Layout, "unknown text").into()),
         }
     }
     /// The ways an entry of type `ty` can be written, likeliest first.
@@ -376,7 +376,7 @@ impl<'a> P<'a> {
             "BoolProperty" => vec![As::Scalar(Kind::Bool)],
             "NameProperty" | "ObjectProperty" | "EnumProperty" | "SoftObjectProperty" => vec![As::Name],
             "TextProperty" => vec![As::Text],
-            other => vec![As::Scalar(Self::kind_of(other).ok_or("unsupported type in a list")?)],
+            other => vec![As::Scalar(Self::kind_of(other).ok_or(problem!(Layout, "unsupported type in a list"))?)],
         })
     }
     fn entry(&mut self, way: As, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
@@ -452,14 +452,14 @@ impl<'a> P<'a> {
     /// The counted list of save objects that follows the properties in some UE 5 saves.
     fn save_objects(&mut self) -> Result<Map<String, Value>, String> {
         if self.i32()? != 0 {
-            return Err("no save objects".into());
+            return Err(problem!(Missing, "no save objects").into());
         }
         let n = self.count()?;
         let mut out = Map::new();
         for _ in 0..n {
             let class = self.fstring()?;
             if !class.starts_with('/') {
-                return Err("bad save object".into());
+                return Err(problem!(Damaged, "bad save object").into());
             }
             self.take(16)?; // GUID
             self.i32()?;
@@ -492,14 +492,14 @@ impl<'a> P<'a> {
             out.insert(key, Value::Object(props));
         }
         if self.d.len() - self.pos != 4 {
-            return Err("save objects end early".into());
+            return Err(problem!(CutOff, "save objects end early").into());
         }
         Ok(out)
     }
     /// A property list terminated by "None".
     fn props(&mut self, ptr: &str, sizes: &[usize], end: Option<usize>) -> Result<Map<String, Value>, String> {
         if self.depth >= MAX_DEPTH {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         self.depth += 1;
         let m = self.prop_list(ptr, sizes, end);
@@ -574,7 +574,7 @@ impl<'a> P<'a> {
         let size = self.i32()?;
         let _index = self.i32()?;
         if size < 0 || size as usize > self.d.len() {
-            return Err("bad property size".into());
+            return Err(problem!(Damaged, "bad property size").into());
         }
         let size = size as usize;
         let mut chain = sizes.to_vec();
@@ -651,7 +651,7 @@ impl<'a> P<'a> {
                 self.guid()?;
                 let start = self.pos;
                 if self.pos.saturating_add(size) > self.d.len() {
-                    return Err("property runs past the file".into());
+                    return Err(problem!(CutOff, "property runs past the file").into());
                 }
                 let value = self.value_or_skip(start, size, |p| p.legacy_container(&kt, &vt, ptr, &chain));
                 Ok(match value {
@@ -676,7 +676,7 @@ impl<'a> P<'a> {
         let name = self.fstring()?;
         let n = self.i32()?;
         if !(0..=8).contains(&n) || depth > 16 {
-            return Err("bad property type".into());
+            return Err(problem!(Damaged, "bad property type").into());
         }
         let inner = (0..n).map(|_| self.type_name(depth + 1)).collect::<Result<_, _>>()?;
         Ok(TypeName { name, inner })
@@ -691,13 +691,13 @@ impl<'a> P<'a> {
         let size_off = self.pos;
         let size = self.i32()?;
         if size < 0 || size as usize > self.d.len() {
-            return Err("bad property size".into());
+            return Err(problem!(Damaged, "bad property size").into());
         }
         let size = size as usize;
         let flags_at = self.pos;
         let flags = self.u8()?;
         if flags & !0x1F != 0 || flags & TAG_EXTENSIONS != 0 {
-            return Err("unsupported property tag flags".into());
+            return Err(problem!(Layout, "unsupported property tag flags").into());
         }
         if flags & TAG_ARRAY_INDEX != 0 {
             self.i32()?;
@@ -793,7 +793,7 @@ impl<'a> P<'a> {
             }
             other => match Self::kind_of(other) {
                 Some(k) => self.scalar(k, ptr, sizes),
-                None => Err(format!("unsupported type {other}")),
+                None => Err(problem!(Layout, fmt "unsupported type {other}")),
             },
         }
     }
@@ -801,7 +801,7 @@ impl<'a> P<'a> {
     fn count(&mut self) -> Result<usize, String> {
         let n = self.i32()?;
         if n < 0 || n as usize > self.limit.saturating_sub(self.pos) {
-            return Err("bad element count".into());
+            return Err(problem!(Damaged, "bad element count").into());
         }
         Ok(n as usize)
     }
@@ -852,7 +852,7 @@ impl<'a> P<'a> {
         let zeros = self.take(5)? == [0; 5];
         let class = self.fstring()?;
         if !zeros || !class.starts_with('/') {
-            return Err("not an object".into());
+            return Err(problem!(OtherFile, "not an object").into());
         }
         Ok(class.rsplit('.').next().unwrap_or(&class).to_string())
     }
@@ -878,7 +878,7 @@ impl<'a> P<'a> {
             texts.push(self.json_text(at, &t, &format!("{ptr}/{i}"), chain).unwrap_or(Value::String(t)));
         }
         if self.pos != end {
-            return Err("not a list of texts".into());
+            return Err(problem!(OtherFile, "not a list of texts").into());
         }
         Ok(Value::Array(texts))
     }
@@ -1017,7 +1017,7 @@ impl<'a> P<'a> {
             let package = self.fstring()?;
             let asset = self.fstring()?;
             if self.pos > end || !package.starts_with('/') {
-                return Err("not an item handle".into());
+                return Err(problem!(OtherFile, "not an item handle").into());
             }
             self.pos = end;
             let item = asset.rsplit(['.', '/']).next().unwrap_or(&asset).to_string();
@@ -1038,7 +1038,7 @@ impl<'a> P<'a> {
             while self.pos < end && parts.len() < 3 {
                 parts.push(self.fstring()?);
             }
-            let within = parts.pop().ok_or("not a path")?;
+            let within = parts.pop().ok_or(problem!(OtherFile, "not a path"))?;
             let mut path = parts.join(".");
             if !within.is_empty() {
                 path = format!("{path}:{within}");
@@ -1176,7 +1176,7 @@ impl<'a> P<'a> {
         let count_at = self.pos;
         let n = self.i32()?;
         if n < 0 {
-            return Err("bad array length".into());
+            return Err(problem!(Damaged, "bad array length").into());
         }
         let n = n as usize;
         if inner == "ByteProperty" && self.pal && end.checked_sub(self.pos) == Some(n) && pal::character_raw(ptr) {
@@ -1240,9 +1240,9 @@ impl<'a> P<'a> {
                         let name = self.fstring()?;
                         let class = self.fstring()?;
                         let block_off = self.pos;
-                        let size = usize::try_from(self.i32()?).map_err(|_| "bad block size")?;
+                        let size = usize::try_from(self.i32()?).map_err(|_| problem!(Damaged, "bad block size"))?;
                         let start = self.pos;
-                        let block_end = start.checked_add(size).filter(|&e| e <= end).ok_or("block runs past its array")?;
+                        let block_end = start.checked_add(size).filter(|&e| e <= end).ok_or(problem!(CutOff, "block runs past its array"))?;
                         // Later versions put a flag byte before the properties.
                         let name_len = self.d.get(start..start + 4).map_or(0, |b| i32::from_le_bytes([b[0], b[1], b[2], b[3]]));
                         let plain = (2..=256).contains(&name_len) && self.d.get(start + 3 + name_len as usize) == Some(&0);
@@ -1305,7 +1305,7 @@ impl<'a> P<'a> {
             }
             "TextProperty" => (0..n).try_for_each(|i| self.text(&item(i), sizes).map(|v| out.push(v)))?,
             other => {
-                let k = Self::kind_of(other).ok_or("unsupported array type")?;
+                let k = Self::kind_of(other).ok_or(problem!(Layout, "unsupported array type"))?;
                 // Every listed number is an editable value of its own, about a hundred bytes of
                 // tree: a count that is damaged (or a list of millions) would take gigabytes.
                 // A long list that fills the property is kept as it is.
@@ -1412,26 +1412,26 @@ fn encode(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         Kind::U16 => int!(u16),
         Kind::U32 => int!(u32),
         Kind::U64 => int!(u64),
-        Kind::F32 => (v.as_f64().ok_or("must be a number")? as f32).to_le_bytes().to_vec(),
-        Kind::F64 => v.as_f64().ok_or("must be a number")?.to_le_bytes().to_vec(),
-        Kind::Bool => vec![v.as_bool().ok_or("must be on/off")? as u8],
-        Kind::TagBool(rest) => vec![rest | if v.as_bool().ok_or("must be on/off")? { TAG_BOOL_TRUE } else { 0 }],
-        Kind::Str | Kind::Enum => fstring_bytes(v.as_str().ok_or("must be text")?),
+        Kind::F32 => (v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes().to_vec(),
+        Kind::F64 => v.as_f64().ok_or(problem!(Number))?.to_le_bytes().to_vec(),
+        Kind::Bool => vec![v.as_bool().ok_or(problem!(OnOff))? as u8],
+        Kind::TagBool(rest) => vec![rest | if v.as_bool().ok_or(problem!(OnOff))? { TAG_BOOL_TRUE } else { 0 }],
+        Kind::Str | Kind::Enum => fstring_bytes(v.as_str().ok_or(problem!(Text))?),
         Kind::JsonNumber(false) => match v.as_i64() {
             Some(n) => n.to_string().into_bytes(),
-            None => return Err("must be a whole number".into()),
+            None => return Err(problem!(Whole).into()),
         },
         // The games write four decimals.
-        Kind::JsonNumber(true) => format!("{:.4}", v.as_f64().filter(|n| n.is_finite()).ok_or("must be a number")?).into_bytes(),
-        Kind::JsonBool => v.as_bool().ok_or("must be on/off")?.to_string().into_bytes(),
+        Kind::JsonNumber(true) => format!("{:.4}", v.as_f64().filter(|n| n.is_finite()).ok_or(problem!(Number))?).into_bytes(),
+        Kind::JsonBool => v.as_bool().ok_or(problem!(OnOff))?.to_string().into_bytes(),
         Kind::Stack(cap) => (int_in(v, 1, cap as i128, "This number")? as i32).to_le_bytes().to_vec(),
         Kind::NewField(f, early) => new_field(f as usize, early, v)?,
-        Kind::Passive(_) => match v.as_str().ok_or("must be text")? {
+        Kind::Passive(_) => match v.as_str().ok_or(problem!(Text))? {
             "" => vec![],
             id if pal::passive_name(id).is_some() => fstring_bytes(id),
-            _ => return Err("not a passive skill this editor knows".into()),
+            _ => return Err(problem!(NotInGame, "not a passive skill this editor knows").into()),
         },
-        Kind::Add(_) | Kind::AddName(_) => return Err("not a value kind".into()),
+        Kind::Add(_) | Kind::AddName(_) => return Err(problem!(Fixed, "not a value kind").into()),
     })
 }
 
@@ -1467,7 +1467,7 @@ fn rewrite_list(p: &mut P, ptr: &str, with: &mut dyn FnMut(&str) -> Option<Put>,
         let here = child(ptr, &name);
         let ty = p.fstring()?;
         out.extend(&p.d[from..p.pos]);
-        let size = usize::try_from(p.i32()?).map_err(|_| "bad property size")?;
+        let size = usize::try_from(p.i32()?).map_err(|_| problem!(Damaged, "bad property size"))?;
         let tag = p.pos;
         p.i32()?; // array index
         let put = with(&here);
@@ -1521,7 +1521,7 @@ fn rewrite_list(p: &mut P, ptr: &str, with: &mut dyn FnMut(&str) -> Option<Put>,
                     (Put::Bytes(b), _) if inner == "Guid" && size == b.len() => b,
                     (Put::Text(t), Some(Kind::Str)) => fstring_bytes(&t),
                     (Put::Int(n), Some(k)) if !matches!(k, Kind::Str) => encode(k, &Value::from(n))?,
-                    _ => return Err(format!("{name} is another kind of value")),
+                    _ => return Err(problem!(Kind, fmt "{name} is another kind of value")),
                 }
             }
         };
@@ -1585,7 +1585,7 @@ impl Backend for GvasBackend {
                 continue;
             }
             if let (Kind::AddName(i), Some(a)) = (l.kind, &self.name_adder) {
-                if v.as_bool().ok_or("must be on/off")? {
+                if v.as_bool().ok_or(problem!(OnOff))? {
                     let (list, id) = a.items[i as usize];
                     let (spot, bytes) = (&a.lists[list].1, add::entry_bytes(id));
                     for &s in spot.sizes.iter() {
@@ -1646,14 +1646,14 @@ impl Backend for GvasBackend {
         let kind = self.leaves[leaf].kind;
         if let (Kind::Enum, Some(s)) = (kind, v.as_str()) {
             if !self.choices(leaf, &Value::Null).is_some_and(|l| l.iter().any(|x| x == s)) {
-                return Err("must be one of the values the save uses".into());
+                return Err(problem!(PickOne).into());
             }
         }
         if let (Kind::Add(i), Some(a)) = (kind, &self.adder) {
             return a.amount(i as usize, v).map(|_| ());
         }
         if let Kind::AddName(_) = kind {
-            return v.as_bool().map(|_| ()).ok_or_else(|| "must be on/off".into());
+            return v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into());
         }
         encode(kind, v).map(|_| ())
     }
@@ -1780,7 +1780,7 @@ fn retry(first: Result<TreeDoc, String>, second: impl FnOnce() -> Result<TreeDoc
 fn parse_checked(d: &[u8], own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
     match parse_as(d, false, 0, own) {
         Err(e) if e == TOO_BIG || e == "cancelled" => Err(e),
-        Err(e) if e.starts_with("unexpected data after properties") => retry(parse_as(d, true, 0, own), || parse_as_magic(d, false, 0, b"GVAS", true, own), e),
+        Err(e) if e.contains("unexpected data after properties") => retry(parse_as(d, true, 0, own), || parse_as_magic(d, false, 0, b"GVAS", true, own), e),
         // Mortal Shell (UE 4.25) puts an 8-byte timestamp between the class name and the
         // properties; Wandering Sword (UE 4.26) a 4-byte zero.
         Err(e) => retry(parse_as(d, false, 8, own), || parse_as(d, false, 4, own), e),
@@ -1880,7 +1880,7 @@ fn commander_checksum(view: &Value) -> bool {
 /// Milestone's racing games (Ride, MotoGP, Supercross) write `mgvs` where other games have `GVAS`.
 /// Some follow the class name with a version and the time of saving.
 pub fn parse_milestone(d: &[u8]) -> Result<TreeDoc, String> {
-    [0, 16, 20].iter().find_map(|&stamp| parse_as_magic(d, false, stamp, MILESTONE, true, None).ok()).ok_or_else(|| "not a Milestone save".into())
+    [0, 16, 20].iter().find_map(|&stamp| parse_as_magic(d, false, stamp, MILESTONE, true, None).ok()).ok_or_else(|| problem!(OtherFile, "not a Milestone save").into())
 }
 
 pub const MILESTONE: &[u8] = b"mgvs";
@@ -1903,14 +1903,14 @@ pub fn parse_bare(d: &[u8]) -> Result<TreeDoc, String> {
         [1, 0, 0, 0, ..] => (4, Dialect::Plain, "Unreal Engine properties"),
         // The Pathless: the list from the first byte on.
         _ if starts_with_property(d) => (0, Dialect::Plain, "Unreal Engine properties"),
-        _ => return Err("not a property list".into()),
+        _ => return Err(problem!(OtherFile, "not a property list").into()),
     };
     let stopped = std::cell::Cell::new(None);
     let mut p = P::new(d, at, &stopped);
     p.dialect = dialect;
     let props = p.props("", &[], None)?;
     if props.is_empty() || d[p.pos..].iter().any(|&b| b != 0) || d.len() - p.pos > 16 {
-        return Err("unexpected data after properties".into());
+        return Err(problem!(Layout, "unexpected data after properties").into());
     }
     Ok(document(p, props, name.to_string(), Arc::new(d.to_vec()), None, None))
 }
@@ -1925,12 +1925,12 @@ pub fn parse_headed(d: &[u8]) -> Result<TreeDoc, String> {
         let class = p.fstring()?;
         p.take(4)?;
         if !p.fstring()?.starts_with("5.0") {
-            return Err("a different engine".into());
+            return Err(problem!(Layout, "a different engine").into());
         }
         p.lwc = true;
         let props = p.props("", &[], None)?;
         if props.is_empty() || d[p.pos..] != [0; 4] {
-            return Err("unexpected data after properties".into());
+            return Err(problem!(Layout, "unexpected data after properties").into());
         }
         return Ok(document(p, props, format!("Unreal Engine save ({class})"), Arc::new(d.to_vec()), None, None));
     }
@@ -1941,7 +1941,7 @@ pub fn parse_headed(d: &[u8]) -> Result<TreeDoc, String> {
         p.full_types = (engine[0], engine[2]) >= (5, 4);
         p.lwc = true;
         if !p.full_types || p.fstring()? != "UE5" || p.i32()? != 3 {
-            return Err("a different engine".into());
+            return Err(problem!(Layout, "a different engine").into());
         }
         p.dialect = Dialect::Tempest;
         let versions = p.count()?;
@@ -1949,18 +1949,18 @@ pub fn parse_headed(d: &[u8]) -> Result<TreeDoc, String> {
         let class = p.fstring()?;
         let size_at = p.pos;
         let size = p.count()?;
-        let end = p.pos.checked_add(size).filter(|&e| e <= d.len()).ok_or("the properties run past the end")?;
+        let end = p.pos.checked_add(size).filter(|&e| e <= d.len()).ok_or(problem!(CutOff, "the properties run past the end"))?;
         if p.u8()? != 0 {
-            return Err("a different layout".into());
+            return Err(problem!(Layout, "a different layout").into());
         }
         let props = p.props("", &[size_at], Some(end))?;
         if props.is_empty() || p.pos > end || d[p.pos..] != [0; 8] || end != d.len() - 4 {
-            return Err("unexpected data after properties".into());
+            return Err(problem!(Layout, "unexpected data after properties").into());
         }
         let short = class.rsplit('.').next().unwrap_or_default().to_string();
         return Ok(document(p, props, format!("Unreal Engine save ({short})"), Arc::new(d.to_vec()), None, None));
     }
-    Err("no such head".into())
+    Err(problem!(Missing, "no such head").into())
 }
 
 /// `Player.sav` of the Easy Multi Save plugin (Of Ash and Steel): the size of all that follows,
@@ -1988,11 +1988,11 @@ pub fn parse_multi_save(d: &[u8]) -> Result<TreeDoc, String> {
     fn part(p: &mut P, ptr: &str) -> Result<Map<String, Value>, String> {
         let at = p.pos;
         let end = usize::try_from(p.i32()?).ok().and_then(|n| p.pos.checked_add(n)).filter(|&e| e <= p.d.len());
-        let end = end.ok_or("a part runs past the end")?;
+        let end = end.ok_or(problem!(CutOff, "a part runs past the end"))?;
         let props = p.props(ptr, &[0, at], Some(end))?;
         // Four or eight zeros can follow the list.
         if end < p.pos || end - p.pos > 8 || p.d[p.pos..end].iter().any(|&b| b != 0) {
-            return Err("unexpected data after properties".into());
+            return Err(problem!(Layout, "unexpected data after properties").into());
         }
         p.pos = end;
         Ok(props)
@@ -2046,7 +2046,7 @@ fn parse_as_magic(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok:
 fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool, stopped: &std::cell::Cell<Option<Stop>>, own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
     let mut p = P::new(d, 0, stopped);
     if p.take(4)? != magic {
-        return Err("not GVAS".into());
+        return Err(problem!(OtherFile, "not GVAS").into());
     }
     let save_version = p.i32()?;
     let package = p.i32()?; // UE4 package version
@@ -2071,7 +2071,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
         p.i32()?; // custom version format
         let n = p.i32()?;
         if !(0..10_000).contains(&n) {
-            return Err("bad custom version count".into());
+            return Err(problem!(Damaged, "bad custom version count").into());
         }
         p.take((n as usize).saturating_mul(20))?;
     }
@@ -2103,7 +2103,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
             p.take(4)?;
             outer.push(p.pos);
             if p.count()? != d.len() - p.pos {
-                return Err("unexpected data after properties".into());
+                return Err(problem!(Layout, "unexpected data after properties").into());
             }
         }
     }
@@ -2177,7 +2177,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     // Wandering Sword (the 4-byte header variant) follows its properties with its own
     // binary records; they are kept byte for byte.
     if trailing > 16 && stamp != 4 && !tail_ok && d[p.pos..].iter().any(|&b| b != 0) {
-        return Err(format!("unexpected data after properties ({trailing} bytes)"));
+        return Err(problem!(Layout, fmt "unexpected data after properties ({trailing} bytes)"));
     }
     // Fields a Palworld save left out are written the way its other characters' are.
     let early = p.pal_early.unwrap_or(false);

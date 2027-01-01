@@ -176,7 +176,7 @@ fn upgrade(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let be = order(d).ok_or("not a Breath of the Wild save")?;
+    let be = order(d).ok_or(problem!(OtherFile, "not a Breath of the Wild save"))?;
     let mut b = Builder::new(d);
     b.big_endian = be;
     let mut from = 0x0c;

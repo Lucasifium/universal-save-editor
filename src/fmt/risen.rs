@@ -170,7 +170,7 @@ fn pack(outer: &[u8], new: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let bad = || "This Risen save is laid out in a way this editor does not know.".to_string();
-    let all = inflate(d).ok_or("This Risen save is damaged: its data does not unpack.")?;
+    let all = inflate(d).ok_or(problem!(Unpack, "This Risen save is damaged: its data does not unpack"))?;
     let layers = u32::from_le_bytes([d[20], d[21], d[22], d[23]]) as usize;
     let (start, end) = hero(&all, layers).ok_or_else(bad)?;
     let skills = end.checked_sub(SKILLS).filter(|&s| s > start && all[s..].starts_with(&SKILLS_HEAD)).ok_or_else(bad)? + SKILLS_HEAD.len();

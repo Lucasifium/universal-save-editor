@@ -558,19 +558,19 @@ impl Inventory {
             3 => return Ok(()),
             _ => {}
         }
-        let name = v.as_str().ok_or("pick an item from the list")?;
+        let name = v.as_str().ok_or(problem!(PickOne))?;
         let what = row.kind.word().to_lowercase();
         if name == row.orig_name {
             return Ok(());
         }
         if !offers(row.kind, row.list == KEYS).iter().any(|n| n == name) {
-            return Err(format!("\u{201C}{name}\u{201D} isn't a Dark Souls III {what} that can go here"));
+            return Err(problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls III {what} that can go here"));
         }
         if row.kind == Kind::Good && row.handle.is_some() && (is_fixed(row.id) || (row.list == KEYS && !row.offered)) {
             return Err(format!("{} has to stay: the game counts on it", row.orig_name));
         }
         if row.in_use {
-            return Err(format!("this {what} is equipped \u{2014} take it off in the game first"));
+            return Err(problem!(InUse, fmt "this {what} is equipped \u{2014} take it off in the game first"));
         }
         // Ammunition both carried and stored can share one item table entry.
         let shared = self.rows.iter().any(|r| r.off != row.off && r.ga.is_some() && r.handle == row.handle);
@@ -578,10 +578,10 @@ impl Inventory {
             return Err("this ammunition is both carried and stored \u{2014} pick the new kind in an empty slot instead".into());
         }
         if name == EMPTY && (!row.offered || shared) {
-            return Err(format!("this {what} can't be removed here \u{2014} drop or sell it in the game"));
+            return Err(problem!(CantRemove, fmt "this {what} can't be removed here \u{2014} drop or sell it in the game"));
         }
         if row.handle.is_none() && matches!(row.kind, Kind::Weapon | Kind::Armor) && self.table.is_none() {
-            return Err("new weapons and armor can't be added to this save".into());
+            return Err(problem!(CantAdd, "new weapons and armor can't be added to this save").into());
         }
         Ok(())
     }
@@ -669,14 +669,14 @@ impl Inventory {
         let mut added: Vec<(usize, Kind, u32)> = vec![];
         for r in touched {
             let row = &self.rows[r];
-            let list = self.lists.iter().find(|l| l.which == row.list).ok_or("unknown list")?;
+            let list = self.lists.iter().find(|l| l.which == row.list).ok_or(problem!(Lost, "unknown list"))?;
             let name = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
             let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1).max(1) as u32;
             let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0) as u32;
             let what = row.kind.word().to_lowercase();
             let same = name == row.orig_name && row.handle.is_some();
             // The id without its kind bits; a weapon's with its infusion and level.
-            let id = if name == EMPTY { None } else { Some(Self::id_in(row, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't a Dark Souls III {what}"))?) };
+            let id = if name == EMPTY { None } else { Some(Self::id_in(row, name).ok_or_else(|| problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls III {what}"))?) };
             let id = id.map(|id| match row.kind {
                 Kind::Weapon if !is_ammo(id) => {
                     let infusion = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
@@ -712,7 +712,7 @@ impl Inventory {
                     h
                 }
                 (k, None) => {
-                    let &(at, pos) = free.next().ok_or("the item table is full")?;
+                    let &(at, pos) = free.next().ok_or(problem!(NoRoom, "the item table is full"))?;
                     // The low 16 bits are the entry's position in the table.
                     let h = if k == Kind::Weapon { 0x8080_0000 } else { 0x9080_0000 } | pos as u32;
                     let mut e = Vec::with_capacity(GA_EQUIP_LEN);
@@ -751,17 +751,17 @@ impl Inventory {
             }
         }
         for (which, kind, handle) in added {
-            let l = self.lists.iter().find(|l| l.which == which).ok_or("unknown list")?;
+            let l = self.lists.iter().find(|l| l.which == which).ok_or(problem!(Lost, "unknown list"))?;
             if (0..l.cap).filter(|k| le32_or_0(out, l.start + k * ENTRY) == handle).count() > 1 {
                 return Err(is_there(&name_of(kind, handle & 0x0FFF_FFFF)));
             }
         }
         if !table_ops.is_empty() {
-            let table = self.table.as_ref().ok_or("new weapons and armor can't be added to this save")?;
+            let table = self.table.as_ref().ok_or(problem!(CantAdd, "new weapons and armor can't be added to this save"))?;
             let len = out.len();
             let grow: i64 = table_ops.iter().map(|(_, old, new)| new.len() as i64 - *old as i64).sum();
             if grow > table.room as i64 {
-                return Err("there is no room left in this save for that many new weapons and armor".into());
+                return Err(problem!(NoRoom, "there is no room left in this save for that many new weapons and armor").into());
             }
             table.sections.grow(out, grow);
             table_ops.sort_by(|a, b| b.0.cmp(&a.0));

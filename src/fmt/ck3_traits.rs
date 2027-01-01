@@ -97,7 +97,7 @@ pub fn change(had: &[String], want: &[&str], known: &[String], tracked: &HashSet
         if want.contains(&h.as_str()) {
             out.push(h.clone());
         } else if get(h).is_none() || tracked.contains(h) {
-            return Err(format!("the trait {h} can't be taken away here"));
+            return Err(problem!(CantRemove, fmt "the trait {h} can't be taken away here"));
         }
     }
     for (i, w) in want.iter().enumerate() {
@@ -108,10 +108,10 @@ pub fn change(had: &[String], want: &[&str], known: &[String], tracked: &HashSet
             continue;
         }
         let Some((g, set)) = get(w).filter(|(g, _)| g.can_add() && !tracked.contains(*w)) else {
-            return Err(format!("the trait {w} can't be added here"));
+            return Err(problem!(CantAdd, fmt "the trait {w} can't be added here"));
         };
         if !known.iter().any(|k| k == w) {
-            return Err(format!("this version of the game has no trait {w}"));
+            return Err(problem!(NotInGame, fmt "this version of the game has no trait {w}"));
         }
         if let Some(o) = out.iter().find(|o| get(o).is_some_and(|x| x.1 == set)) {
             return Err(format!("{w} and {o} can't be held together"));

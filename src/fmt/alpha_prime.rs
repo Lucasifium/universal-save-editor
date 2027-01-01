@@ -82,7 +82,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let sum = between(d, 0, CHECKSUM, b'\n').and_then(|at| std::str::from_utf8(&d[at]).ok()?.parse::<i32>().ok());
     if sum.is_none() || sum != seal(d) {
-        return Err("This save is damaged: its checksum does not match.".into());
+        return Err(problem!(Checksum, "This save is damaged: its checksum does not match").into());
     }
     let mut t = TextValues::new(d);
     t.inside(d, put);

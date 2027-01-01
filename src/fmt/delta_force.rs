@@ -57,7 +57,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let kind = kind(d).ok_or("not a Delta Force save")?;
+    let kind = kind(d).ok_or(problem!(OtherFile, "not a Delta Force save"))?;
     let mut b = Builder::new(d);
     match kind {
         FIRST => {
@@ -80,14 +80,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
         BLACK_HAWK_DOWN => {
-            for (player, at) in PLAYERS.iter().zip(players(d, HAWK_PLAYER).ok_or("this save is damaged")?) {
+            for (player, at) in PLAYERS.iter().zip(players(d, HAWK_PLAYER).ok_or(problem!(Damaged))?) {
                 if named(&mut b, player, &d[at + 4..at + 0x14]) {
                     black_hawk_down(&mut b, d, player, at + 0xD4);
                 }
             }
         }
         _ => {
-            for (player, at) in PLAYERS.iter().zip(players(d, XTREME_PLAYER).ok_or("this save is damaged")?) {
+            for (player, at) in PLAYERS.iter().zip(players(d, XTREME_PLAYER).ok_or(problem!(Damaged))?) {
                 if named(&mut b, player, &d[at + 4..at + 0x14]) {
                     let known = if kind == XTREME { [7, 5, 8] } else { [5, 5, 0] };
                     for (c, known) in known.into_iter().enumerate() {
@@ -101,7 +101,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no player in this save".into());
+        return Err(problem!(NoPlayer, "no player in this save").into());
     }
     let post = (kind == BLACK_HAWK_DOWN).then_some(set_records as super::fields::Post);
     Ok(b.finish_with(kind, Checksum::None, post))
@@ -155,7 +155,7 @@ fn set_records(d: &mut Vec<u8>, edits: &[(Arc<str>, String)]) -> Result<(), Stri
     for (tag, value) in edits {
         let mut parts = tag.split(' ').filter_map(|p| p.parse::<usize>().ok());
         let (Some(at), Some(campaign), Some(mission)) = (parts.next(), parts.next(), parts.next()) else { continue };
-        let record = d.get_mut(at..at + HAWK_RECORD).ok_or("this save is damaged")?;
+        let record = d.get_mut(at..at + HAWK_RECORD).ok_or(problem!(Damaged))?;
         if value == "true" {
             // Tries stay above failures.
             let failures = record[3].min(u8::MAX - 1);

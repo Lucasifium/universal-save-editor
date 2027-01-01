@@ -70,7 +70,7 @@ fn text(d: &[u8], at: usize, len: usize) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    view(d).ok_or_else(|| "This is not a Heroes of Might and Magic II save.".into())
+    view(d).ok_or_else(|| problem!(OtherFile, "This is not a Heroes of Might and Magic II save").into())
 }
 
 fn view(d: &[u8]) -> Option<TreeDoc> {

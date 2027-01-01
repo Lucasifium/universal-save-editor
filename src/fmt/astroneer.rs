@@ -345,8 +345,8 @@ fn missions(d: &[u8], l: &Level, list: &str) -> Option<i32> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = levels(d).ok_or("This Astroneer save has a layout this version doesn't know.")?;
-    let world = all.first().ok_or("no world")?;
+    let all = levels(d).ok_or(problem!(Version, "This Astroneer save has a layout this version doesn't know"))?;
+    let world = all.first().ok_or(problem!(Missing, "no world"))?;
     let mut b = Builder::new(d);
     if let Some((at, kind, unlocked)) = research(d, world) {
         b.ranged(&["Research", "Bytes"], at, kind, 0, MOST_BYTES);

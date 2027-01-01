@@ -125,7 +125,7 @@ impl PcBackend {
             return Ok(cuts);
         }
         let gone: HashSet<usize> = cuts.iter().map(|c| c.0).collect();
-        let kept = self.records.iter().rev().find(|r| !gone.contains(&r.0)).ok_or("the save has no other objects")?;
+        let kept = self.records.iter().rev().find(|r| !gone.contains(&r.0)).ok_or(problem!(Missing, "the save has no other objects"))?;
         cuts.retain(|c| c.0 < kept.0);
         cuts.push((kept.1, body_end));
         Ok(cuts)
@@ -159,8 +159,8 @@ impl Backend for PcBackend {
                     }
                     p.add(*start, *end, text);
                 }
-                Leaf::Material { gid } => mats.push((gid, v.as_u64().ok_or("not a whole number")? as usize)),
-                Leaf::Blueprint { gid } => plans.push((gid, v.as_bool().ok_or("true or false")?)),
+                Leaf::Material { gid } => mats.push((gid, v.as_u64().ok_or(problem!(Whole))? as usize)),
+                Leaf::Blueprint { gid } => plans.push((gid, v.as_bool().ok_or(problem!(OnOff))?)),
             }
         }
         if let (false, Some((s, e))) = (plans.is_empty(), self.unlocked) {
@@ -223,10 +223,10 @@ impl Backend for PcBackend {
                 Some(n) if n <= 100_000 => Ok(()),
                 _ => Err("A material count is a whole number from 0 to 100000".into()),
             },
-            Leaf::Blueprint { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "true or false".into()),
+            Leaf::Blueprint { .. } => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
             Leaf::Scalar { orig, .. } => {
                 if orig == "true" || orig == "false" {
-                    return v.as_bool().map(|_| ()).ok_or_else(|| "true or false".into());
+                    return v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into());
                 }
                 match v.as_f64() {
                     Some(n) if n.is_finite() && n >= 0.0 => Ok(()),
@@ -247,7 +247,7 @@ impl Backend for PcBackend {
         }
         let fixed = self.pack.iter().filter(|p| self.gid_of.get(p) == Some(gid) && !self.lines.contains_key(p)).count() as u64;
         if want < fixed {
-            return Err(format!("{fixed} of these can't be removed"));
+            return Err(problem!(CantRemove, fmt "{fixed} of these can't be removed"));
         }
         Ok(())
     }
@@ -376,7 +376,7 @@ fn str_after<'a>(rec: &'a str, key: &str) -> Option<&'a str> {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a Planet Crafter save".into());
+        return Err(problem!(OtherFile, "not a Planet Crafter save").into());
     }
     let secs = sections(text);
     if secs.len() < 9 {
@@ -388,7 +388,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
 
     // Progress.
     let head = records(text, secs[0]);
-    let (hs, _, hb) = *head.first().ok_or("no progress record")?;
+    let (hs, _, hb) = *head.first().ok_or(problem!(Missing, "no progress record"))?;
     for (key, name) in [("terraTokens", "Terra tokens"), ("allTimeTerraTokens", "Terra tokens earned in all")] {
         num_key(&mut root, &["Progress", name], &mut leaves, &mut editable, hs, hb, key);
     }
@@ -463,7 +463,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
             size = int_after(rec, "size").unwrap_or(0) as usize;
         }
     }
-    let woids = woids.ok_or("no backpack in this save")?;
+    let woids = woids.ok_or(problem!(Missing, "no backpack in this save"))?;
     let gid_of: HashMap<u64, String> = pack.iter().filter_map(|i| gid_all.get(i).map(|g| (*i, g.clone()))).collect();
     let mut counts: HashMap<&str, usize> = HashMap::new();
     for g in gid_of.values() {

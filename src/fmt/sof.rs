@@ -81,7 +81,7 @@ fn find(chunks: &[Chunk], tag: &[u8; 4]) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = chunks(d).ok_or("this Soldier of Fortune save is damaged")?;
+    let all = chunks(d).ok_or(problem!(Damaged, "this Soldier of Fortune save is damaged"))?;
     let mut b = Builder::new(d);
     let title = text(&d[all[0].at.clone()]).trim_end_matches('\0');
     if let Some((difficulty, map)) = title.strip_prefix("ENTERING/").and_then(|t| t.split_once('/')) {
@@ -102,7 +102,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// Writes the new texts, and the same numbers in the inventory where they agreed before.
 fn store(d: &mut Vec<u8>, edits: &[(Arc<str>, String)]) -> Result<(), String> {
-    let all = chunks(d).ok_or("this Soldier of Fortune save is damaged")?;
+    let all = chunks(d).ok_or(problem!(Damaged, "this Soldier of Fortune save is damaged"))?;
     let mut data: Vec<Vec<u8>> = all.iter().map(|c| d[c.at.clone()].to_vec()).collect();
     let (client, inventory) = (find(&all, b"TNLC"), find(&all, b"NVNI"));
     for (name, new) in edits {

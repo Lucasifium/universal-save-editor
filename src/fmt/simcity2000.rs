@@ -102,7 +102,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let misc = part(d, b"MISC").filter(|_| looks(d)).and_then(|(at, len)| unpack(&d[at..at + len])).filter(|m| m.len() == MISC);
-    let misc = misc.ok_or("This is not a SimCity 2000 city.")?;
+    let misc = misc.ok_or(problem!(OtherFile, "This is not a SimCity 2000 city"))?;
     let int = |at: usize| i64::from(i32::from_be_bytes(misc[at..at + 4].try_into().expect("four bytes")));
     let mut b = Builder::new(&misc);
     b.inside(d, put_back);

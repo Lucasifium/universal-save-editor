@@ -78,7 +78,7 @@ pub fn unpack(d: &[u8]) -> Option<Vec<u8>> {
 
 /// Writes the checksum again and encrypts.
 pub fn pack(plain: &[u8]) -> Result<Vec<u8>, String> {
-    let at = chks_at(plain).filter(|_| (plain.len() - HEAD) % 16 == 0).ok_or("the Grand Theft Auto V save's checksum record is missing")?;
+    let at = chks_at(plain).filter(|_| (plain.len() - HEAD) % 16 == 0).ok_or(problem!(Missing, "the Grand Theft Auto V save's checksum record is missing"))?;
     let mut p = plain.to_vec();
     let sum = chks(&p, at);
     p[at + 12..at + 16].copy_from_slice(&sum.to_be_bytes());

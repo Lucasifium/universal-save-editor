@@ -155,12 +155,12 @@ fn encode_scalar(orig_code: u8, v: &Value) -> Result<Vec<u8>, String> {
             }
         }
         Value::Number(n) if matches!(orig_code, b'F' | b'G') => {
-            let f = n.as_f64().ok_or("not a number")?;
+            let f = n.as_f64().ok_or(problem!(Number))?;
             out.push(b'G');
             out.extend_from_slice(&f.to_be_bytes());
         }
         Value::Number(n) => {
-            let i = n.as_i64().ok_or("integer out of range")?;
+            let i = n.as_i64().ok_or(problem!(OutOfRange))?;
             let is_long = matches!(orig_code, b'L' | 0x8a | 0x8b);
             if !is_long && (0..=0xFF).contains(&i) {
                 out.extend_from_slice(&[b'K', i as u8]);
@@ -195,7 +195,7 @@ fn encode_scalar(orig_code: u8, v: &Value) -> Result<Vec<u8>, String> {
             out.extend_from_slice(&(s.len() as u32).to_le_bytes());
             out.extend_from_slice(s.as_bytes());
         }
-        _ => return Err("unsupported value type".into()),
+        _ => return Err(problem!(Layout, "unsupported value type").into()),
     }
     Ok(out)
 }
@@ -209,7 +209,7 @@ struct Reader<'a> {
 
 impl<'a> Reader<'a> {
     fn take(&mut self, n: usize) -> Result<&'a [u8], String> {
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -228,7 +228,7 @@ impl<'a> Reader<'a> {
     }
     fn line(&mut self) -> Result<String, String> {
         let rest = &self.d[self.pos..];
-        let n = rest.iter().position(|&b| b == b'\n').ok_or("unterminated line")?;
+        let n = rest.iter().position(|&b| b == b'\n').ok_or(problem!(Damaged, "unterminated line"))?;
         self.pos += n + 1;
         Ok(String::from_utf8_lossy(&rest[..n]).into_owned())
     }
@@ -401,7 +401,7 @@ fn run(data: &[u8]) -> Result<(Vec<Op>, PV, HashSet<usize>), String> {
     // Scalars fetched from the memo are referenced in more than one place.
     let mut shared: HashSet<usize> = HashSet::new();
     let mut fetch = |memo: &HashMap<usize, PV>, i: usize| -> Result<PV, String> {
-        let v = memo.get(&i).cloned().ok_or("bad memo ref")?;
+        let v = memo.get(&i).cloned().ok_or(problem!(Damaged, "bad memo ref"))?;
         if let Some(op) = scalar_op(&v) {
             shared.insert(op);
         }
@@ -412,7 +412,7 @@ fn run(data: &[u8]) -> Result<(Vec<Op>, PV, HashSet<usize>), String> {
         stack.pop().ok_or_else(|| "stack underflow".to_string())
     }
     fn pop_mark(stack: &mut Vec<PV>) -> Result<Vec<PV>, String> {
-        let idx = stack.iter().rposition(|v| matches!(v, PV::Mark)).ok_or("missing MARK")?;
+        let idx = stack.iter().rposition(|v| matches!(v, PV::Mark)).ok_or(problem!(Missing, "missing MARK"))?;
         let items = stack.split_off(idx + 1);
         stack.pop();
         Ok(items)
@@ -484,10 +484,10 @@ fn run(data: &[u8]) -> Result<(Vec<Op>, PV, HashSet<usize>), String> {
             0x8f => stack.push(PV::Set(Rc::new(RefCell::new(vec![])))),
             0x90 => { let items = pop_mark(&mut stack)?; append_to(stack.last(), items); }
             0x91 => { let items = pop_mark(&mut stack)?; stack.push(PV::Set(Rc::new(RefCell::new(items)))); }
-            b'g' => { let i: usize = r.line()?.trim().parse().map_err(|_| "bad GET")?; stack.push(fetch(&memo, i)?); }
+            b'g' => { let i: usize = r.line()?.trim().parse().map_err(|_| problem!(Damaged, "bad GET"))?; stack.push(fetch(&memo, i)?); }
             b'h' => { let i = r.u8()?; stack.push(fetch(&memo, i)?); }
             b'j' => { let i = r.u32()?; stack.push(fetch(&memo, i)?); }
-            b'p' => { let i: usize = r.line()?.trim().parse().map_err(|_| "bad PUT")?; memo.insert(i, stack.last().cloned().ok_or("stack underflow")?); }
+            b'p' => { let i: usize = r.line()?.trim().parse().map_err(|_| problem!(Damaged, "bad PUT"))?; memo.insert(i, stack.last().cloned().ok_or("stack underflow")?); }
             b'q' => { let i = r.u8()?; memo.insert(i, stack.last().cloned().ok_or("stack underflow")?); }
             b'r' => { let i = r.u32()?; memo.insert(i, stack.last().cloned().ok_or("stack underflow")?); }
             0x94 => { let i = memo.len(); memo.insert(i, stack.last().cloned().ok_or("stack underflow")?); }
@@ -544,7 +544,7 @@ fn run(data: &[u8]) -> Result<(Vec<Op>, PV, HashSet<usize>), String> {
             b'Q' => { pop(&mut stack)?; stack.push(PV::Global("<persistent id>".into())); }
             0x97 => stack.push(PV::Bytes(0)),
             0x98 => {}
-            other => return Err(format!("unknown pickle opcode 0x{other:02X} at byte {start}")),
+            other => return Err(problem!(Layout, fmt "unknown pickle opcode 0x{other:02X} at byte {start}")),
         }
         ops.push(Op { code, start, end: r.pos });
         if stop {

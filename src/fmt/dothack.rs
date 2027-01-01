@@ -47,7 +47,7 @@ fn member(i: usize) -> usize {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a .hack slot".into());
+        return Err(problem!(OtherFile, "not a .hack slot").into());
     }
     let mut b = Builder::new(d);
     // Kept in sixtieths of a second.

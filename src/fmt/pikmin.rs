@@ -92,7 +92,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Pikmin save with a game in it".into());
+        return Err(problem!(OtherFile, "not a Pikmin save with a game in it").into());
     }
     let inner = numbers(d);
     let mut b = Builder::new(&inner);

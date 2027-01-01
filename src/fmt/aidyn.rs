@@ -141,7 +141,7 @@ fn member(b: &mut Builder, note: &[u8], path: [&str; 2], from: usize, sheet: usi
 }
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
-    let d = open(save).ok_or("not an Aidyn Chronicles save")?;
+    let d = open(save).ok_or(problem!(OtherFile, "not an Aidyn Chronicles save"))?;
     let mut b = Builder::new(&d);
     b.inside(save, |outer, inner| mpk::put(outer, inner, ours, true));
     b.info(&["Info", "Saved games"], d.chunks_exact(NOTE).filter(|n| sum(n) == be32(n, SUM)).count());

@@ -61,7 +61,7 @@ pub fn is_world(names: &[String]) -> bool {
 /// The database of `archive`, opened in memory, and the memory it lives in.
 fn open(archive: &[u8]) -> Result<(DB, Rc<Box<dyn Env>>), String> {
     if archive.len() > MAX {
-        return Err("the world is too big to open".into());
+        return Err(problem!(TooBig, "the world is too big to open").into());
     }
     let mut zip = zip::ZipArchive::new(Cursor::new(archive)).map_err(|e| e.to_string())?;
     let mut files = vec![];
@@ -75,13 +75,13 @@ fn open(archive: &[u8]) -> Result<(DB, Rc<Box<dyn Env>>), String> {
         }
         let room = MAX.saturating_sub(total);
         if f.size() as usize > room {
-            return Err("the world's database is too big to open".into());
+            return Err(problem!(TooBig, "the world's database is too big to open").into());
         }
         let mut b = vec![];
         (&mut f).take(room as u64 + 1).read_to_end(&mut b).map_err(|e| e.to_string())?;
         total += b.len();
         if total > MAX {
-            return Err("the world's database is too big to open".into());
+            return Err(problem!(TooBig, "the world's database is too big to open").into());
         }
         files.push((name, b));
     }
@@ -188,7 +188,7 @@ fn read_player_inner(archive: &[u8]) -> Option<Vec<u8>> {
 /// archive is read back and must hold `player`. (A panic in the database library is an error:
 /// nothing is written.)
 pub fn write_player(archive: &[u8], player: &[u8]) -> Result<Vec<u8>, String> {
-    std::panic::catch_unwind(|| write_player_inner(archive, player)).unwrap_or_else(|_| Err("the world's database couldn't be read".into()))
+    std::panic::catch_unwind(|| write_player_inner(archive, player)).unwrap_or_else(|_| Err(problem!(Damaged, "the world's database couldn't be read").into()))
 }
 
 fn write_player_inner(archive: &[u8], player: &[u8]) -> Result<Vec<u8>, String> {
@@ -197,7 +197,7 @@ fn write_player_inner(archive: &[u8], player: &[u8]) -> Result<Vec<u8>, String> 
     }
     let (mut db, env) = open(archive)?;
     if player_of(&mut db).is_none() {
-        return Err("the world has no local player".into());
+        return Err(problem!(Lost, "the world has no local player").into());
     }
     db.put(KEY, player).map_err(|e| e.to_string())?;
     db.flush().map_err(|e| e.to_string())?;
@@ -241,7 +241,7 @@ fn write_player_inner(archive: &[u8], player: &[u8]) -> Result<Vec<u8>, String> 
     }
     let new = out.finish().map_err(err)?.into_inner();
     if read_player(&new).as_deref() != Some(player) {
-        return Err("the edited world didn't read back as expected; nothing was written".into());
+        return Err(problem!(Reread, "the edited world didn't read back as expected; nothing was written").into());
     }
     Ok(new)
 }

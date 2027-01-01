@@ -86,7 +86,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Save { campaign, men } = read(d).ok_or("This is not a Robin Hood: The Legend of Sherwood save.")?;
+    let Save { campaign, men } = read(d).ok_or(problem!(OtherFile, "This is not a Robin Hood: The Legend of Sherwood save"))?;
     let counter = |i: usize| campaign + COUNTERS + 4 * i;
     let mut b = Builder::new(d);
     b.ranged(&["Campaign", "Money"], counter(1), Kind::I32, 0, MONEY_MOST);

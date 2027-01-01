@@ -142,13 +142,13 @@ impl Wrap {
                 put_length(&mut out, text.len());
                 out.extend(text);
                 if out.len() > *size {
-                    return Err("the save no longer fits its file".into());
+                    return Err(problem!(WontFit, "the save no longer fits its file").into());
                 }
                 out.resize(*size, 0);
                 Ok(out)
             }
             Wrap::BugFablesXbox { original, slot } => {
-                let parts = xbox_parts(original).ok_or("not a Bug Fables save")?;
+                let parts = xbox_parts(original).ok_or(problem!(OtherFile, "not a Bug Fables save"))?;
                 let text = unscramble(inner)?;
                 let mut out = vec![4, 0, 0, 0];
                 for (i, part) in parts.iter().enumerate() {
@@ -160,7 +160,7 @@ impl Wrap {
                 Ok(out)
             }
             Wrap::InquisitionBody => {
-                let (_, (at, len)) = mea::blocks(inner).ok_or("not a Dragon Age: Inquisition save")?;
+                let (_, (at, len)) = mea::blocks(inner).ok_or(problem!(OtherFile, "not a Dragon Age: Inquisition save"))?;
                 Ok(inner[at..at + len].to_vec())
             }
             Wrap::DeusExMap(map) => map.pack(inner),

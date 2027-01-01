@@ -69,7 +69,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = unpack(d).ok_or("not a Warriors All-Stars save")?;
+    let p = unpack(d).ok_or(problem!(OtherFile, "not a Warriors All-Stars save"))?;
     let mut b = Builder::new(&p);
     for s in 0..9usize {
         let base = SB + s * LB;
@@ -91,7 +91,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no campaign slot in use".into());
+        return Err(problem!(Missing, "no campaign slot in use").into());
     }
     Ok(b.finish(KIND, Checksum::Repack(pack)).with_note(crate::i18n::tx("All ten encrypted blocks are written again with their own seeds. Only slots in use are listed; materials are shown by their number in the save and only the ones you own.")))
 }

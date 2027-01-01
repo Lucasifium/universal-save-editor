@@ -156,7 +156,7 @@ pub fn save(kind: Kind, original: &[u8], data: &[u8]) -> Result<Vec<u8>, String>
         Kind::Bup => "bup",
         _ => "",
     })
-    .ok_or("the save no longer reads")?;
+    .ok_or(problem!(Reread, "the save no longer reads"))?;
     if old == data {
         return Ok(original.to_vec());
     }
@@ -176,22 +176,22 @@ pub fn save(kind: Kind, original: &[u8], data: &[u8]) -> Result<Vec<u8>, String>
         }
         Kind::Xml => {
             let s = std::str::from_utf8(original).map_err(|_| "the save is no longer text")?;
-            let (at, body) = tag(s, "data").ok_or("the save has no data")?;
+            let (at, body) = tag(s, "data").ok_or(problem!(Missing, "the save has no data"))?;
             let mut out = format!("{}{}{}", &s[..at], b64().encode(data), &s[at + body.len()..]);
             if data.len() != old.len() {
-                let (at, body) = tag(&out, "size").ok_or("the save has no size")?;
+                let (at, body) = tag(&out, "size").ok_or(problem!(Missing, "the save has no size"))?;
                 out = format!("{}{}{}", &out[..at], data.len(), &out[at + body.len()..]);
             }
             Ok(out.into_bytes())
         }
         Kind::B64 => {
-            let nl = original.iter().position(|&b| b == b'\n').ok_or("bad save")?;
+            let nl = original.iter().position(|&b| b == b'\n').ok_or(problem!(Damaged, "bad save"))?;
             let crlf = nl > 0 && original[nl - 1] == b'\r';
             let eol: &[u8] = if crlf { b"\r\n" } else { b"\n" };
             let rest = &original[nl + 1..];
             let lines: Vec<&[u8]> = rest.split(|&b| b == b'\n').map(|l| l.strip_suffix(b"\r").unwrap_or(l)).filter(|l| !l.is_empty()).collect();
             let width = if lines.len() > 1 { lines[0].len() } else { usize::MAX };
-            let mut head = b64().decode(&original[..56]).map_err(|_| "bad save header")?;
+            let mut head = b64().decode(&original[..56]).map_err(|_| problem!(Damaged, "bad save header"))?;
             head[32..36].copy_from_slice(&size32);
             let mut out = b64().encode(&head).into_bytes();
             out.extend_from_slice(eol);
@@ -207,10 +207,10 @@ pub fn save(kind: Kind, original: &[u8], data: &[u8]) -> Result<Vec<u8>, String>
         }
         Kind::Cms => {
             if data.len() != old.len() {
-                return Err("a Comms Link save can't change size".into());
+                return Err(problem!(SameSize, "a Comms Link save can't change size").into());
             }
             let mut out = original.to_vec();
-            for (p, &b) in cms_positions(original).ok_or("the save no longer reads")?.iter().zip(data) {
+            for (p, &b) in cms_positions(original).ok_or(problem!(Reread, "the save no longer reads"))?.iter().zip(data) {
                 out[*p] = b;
             }
             Ok(out)

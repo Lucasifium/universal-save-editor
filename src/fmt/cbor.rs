@@ -43,14 +43,14 @@ fn get<'a>(v: &'a C, path: &[usize]) -> Option<&'a C> {
 
 fn convert(orig: &C, v: &Value) -> Result<C, String> {
     Ok(match orig {
-        C::Bool(_) => C::Bool(v.as_bool().ok_or("must be on/off")?),
-        C::Text(_) => C::Text(v.as_str().ok_or("must be text")?.to_string()),
-        C::Float(_) => C::Float(v.as_f64().ok_or("must be a number")?),
+        C::Bool(_) => C::Bool(v.as_bool().ok_or(problem!(OnOff))?),
+        C::Text(_) => C::Text(v.as_str().ok_or(problem!(Text))?.to_string()),
+        C::Float(_) => C::Float(v.as_f64().ok_or(problem!(Number))?),
         C::Integer(_) => {
             let n = int_in(v, i64::MIN as i128, u64::MAX as i128, "this number")?;
-            C::Integer(ciborium::value::Integer::try_from(n).map_err(|_| "out of range")?)
+            C::Integer(ciborium::value::Integer::try_from(n).map_err(|_| problem!(OutOfRange))?)
         }
-        _ => return Err("this value can't be edited".into()),
+        _ => return Err(problem!(Fixed).into()),
     })
 }
 
@@ -67,14 +67,14 @@ impl Backend for CborBackend {
         }
         let mut tree = self.tree.clone();
         for (id, v) in changes {
-            let slot = get_mut(&mut tree, &self.paths[*id]).ok_or("couldn't locate an edited value")?;
+            let slot = get_mut(&mut tree, &self.paths[*id]).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             *slot = convert(slot, v)?;
         }
         encode(&tree).ok_or_else(|| "couldn't write the CBOR document".into())
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        convert(get(&self.tree, &self.paths[leaf]).ok_or("missing value")?, v).map(|_| ())
+        convert(get(&self.tree, &self.paths[leaf]).ok_or(problem!(Lost, "missing value"))?, v).map(|_| ())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -147,12 +147,12 @@ impl B {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // A CBOR map starts with major type 5.
     if d.len() < 3 || d[0] >> 5 != 5 {
-        return Err("not a CBOR document".into());
+        return Err(problem!(OtherFile, "not a CBOR document").into());
     }
     let tree: C = ciborium::from_reader(d).map_err(|e| e.to_string())?;
     let strict = matches!(&tree, C::Map(m) if m.len() >= 2 && m.iter().all(|(k, _)| k.is_text()));
     if !strict || encode(&tree).as_deref() != Some(d) {
-        return Err("not a CBOR document".into());
+        return Err(problem!(OtherFile, "not a CBOR document").into());
     }
     let mut b = B { paths: vec![], editable: HashMap::new() };
     let view = b.view(&tree, "", &mut vec![]);

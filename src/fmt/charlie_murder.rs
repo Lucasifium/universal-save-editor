@@ -150,7 +150,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = read(d).ok_or("not a Charlie Murder save")?;
+    let all = read(d).ok_or(problem!(OtherFile, "not a Charlie Murder save"))?;
     let mut b = Builder::new(d);
     for (i, f) in all.iter().enumerate().filter(|(_, f)| f.played) {
         let who = if i < 5 { NAMES[i].to_string() } else { format!("{} (band {})", NAMES[i % 5], i / 5 + 1) };
@@ -178,7 +178,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no character of this save has been played yet".into());
+        return Err(problem!(NoPlayer, "no character of this save has been played yet").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

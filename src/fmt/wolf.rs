@@ -64,10 +64,10 @@ impl Doc {
         match leaf {
             Leaf::Number(at) => Ok((at, at + 4, (int_in(v, i32::MIN.into(), i32::MAX.into(), "This number")? as i32).to_le_bytes().to_vec())),
             Leaf::Text(a, b, zero) => {
-                let s = v.as_str().ok_or("must be text")?;
+                let s = v.as_str().ok_or(problem!(Text))?;
                 let (t, _, bad) = self.enc.encode(s);
                 if bad || s.contains('\0') {
-                    return Err(format!("This game keeps its text in {}, which doesn't have all of these letters", self.enc.name()));
+                    return Err(problem!(Letters, fmt "This game keeps its text in {}, which doesn't have all of these letters", self.enc.name()));
                 }
                 let mut t = t.into_owned();
                 if zero {
@@ -112,7 +112,7 @@ struct R<'a> {
 
 impl<'a> R<'a> {
     fn take(&mut self, n: usize) -> Res<&'a [u8]> {
-        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let b = &self.d[self.pos..end];
         self.pos = end;
         Ok(b)
@@ -130,13 +130,13 @@ impl<'a> R<'a> {
     fn count(&mut self) -> Res<usize> {
         let n = self.u32()? as usize;
         if n > self.d.len() - self.pos {
-            return Err("bad count".into());
+            return Err(problem!(Damaged, "bad count").into());
         }
         Ok(n)
     }
     /// Passes over `n` numbers of 4 bytes.
     fn words(&mut self, n: usize) -> Res<()> {
-        self.take(n.checked_mul(4).ok_or("bad count")?).map(|_| ())
+        self.take(n.checked_mul(4).ok_or(problem!(Damaged, "bad count"))?).map(|_| ())
     }
     /// A run of bytes with its length in 4 bytes (or 2) in front.
     fn long(&mut self) -> Res<&'a [u8]> {
@@ -155,7 +155,7 @@ impl<'a> R<'a> {
             let (rows, cols) = (self.u32()? as usize, self.u32()? as usize);
             if self.u32()? != u32::MAX {
                 self.pos -= 4;
-                self.words(rows.checked_mul(cols).and_then(|n| n.checked_mul(3)).ok_or("bad count")?)?;
+                self.words(rows.checked_mul(cols).and_then(|n| n.checked_mul(3)).ok_or(problem!(Damaged, "bad count"))?)?;
             }
         }
         for _ in 0..1 + if self.v >= 0x8A { 31 } else if self.v >= 0x73 { 15 } else { 7 } {
@@ -406,7 +406,7 @@ struct Names {
 fn names(raw: &[u8], enc: &'static Encoding) -> Res<Vec<Names>> {
     let mut d = raw.to_vec();
     if d.len() < 4 {
-        return Err("too short".into());
+        return Err(problem!(CutOff, "too short").into());
     }
     if d[1..4] != [0; 3] {
         let start = |seed: u8| Rand(i32::from(seed as i8) as u32);
@@ -416,7 +416,7 @@ fn names(raw: &[u8], enc: &'static Encoding) -> Res<Vec<Names>> {
                 let first: Vec<u8> = d[..4].iter().map(|b| b ^ r.next() as u8).collect();
                 first[1..] == [0; 3]
             })
-            .ok_or("can't be unscrambled")?;
+            .ok_or(problem!(Decrypt, "can't be unscrambled"))?;
         let mut r = start(seed);
         d.iter_mut().for_each(|b| *b ^= r.next() as u8);
     }
@@ -475,7 +475,7 @@ pub fn looks(d: &[u8]) -> bool {
 /// The save's values. `path`: where the save is, to find the game's names beside it.
 pub fn parse(d: &[u8], path: Option<&Path>) -> Res<TreeDoc> {
     if !looks(d) {
-        return Err("not a WOLF RPG Editor save".into());
+        return Err(problem!(OtherFile, "not a WOLF RPG Editor save").into());
     }
     let mut plain = d.to_vec();
     if sealed(d) {
@@ -499,7 +499,7 @@ fn read(plain: Vec<u8>, scrambled: bool, path: Option<&Path>) -> Res<TreeDoc> {
     let title = text(enc, r.short()?);
     r.v = r.u16()?;
     if r.v == 0 || r.v > NEWEST {
-        return Err(format!("version 0x{:X} isn't known", r.v));
+        return Err(problem!(Version, fmt "version 0x{:X} isn't known", r.v));
     }
     let (first, n) = r.part1()?;
     r.part2()?;
@@ -537,13 +537,13 @@ fn read(plain: Vec<u8>, scrambled: bool, path: Option<&Path>) -> Res<TreeDoc> {
         let kinds = (0..n).map(|_| r.u32()).collect::<Res<Vec<_>>>()?;
         let count = r.u32()? as usize;
         if count > if kinds.is_empty() { 100_000 } else { (plain.len() - r.pos) / 4 } {
-            return Err("bad count".into());
+            return Err(problem!(Damaged, "bad count").into());
         }
         // Entries without fields take no room in the file, so nothing else limits them.
         if kinds.is_empty() {
             empty += count;
             if empty > 200_000 {
-                return Err("bad count".into());
+                return Err(problem!(Damaged, "bad count").into());
             }
         }
         let known = names.get(t).filter(|n| n.fields.len() >= kinds.len());
@@ -584,7 +584,7 @@ fn read(plain: Vec<u8>, scrambled: bool, path: Option<&Path>) -> Res<TreeDoc> {
     }
     r.part7()?;
     if r.u8()? != MARK || r.pos != plain.len() {
-        return Err("data after the last part".into());
+        return Err(problem!(Damaged, "data after the last part").into());
     }
     let view = Map::from_iter([("Game".to_string(), Value::String(title)), (DATABASE.into(), Value::Object(database)), (VARIABLES.into(), Value::Array(variables))]);
     Ok(TreeDoc::new(Value::Object(view), places, KIND, Box::new(Doc { plain, scrambled, enc, leaves })))

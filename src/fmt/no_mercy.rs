@@ -76,7 +76,7 @@ impl Backend for Names {
         if changes.is_empty() {
             return Ok(self.save.clone());
         }
-        let mut note = open(&self.save).ok_or("not a WWF No Mercy save")?;
+        let mut note = open(&self.save).ok_or(problem!(OtherFile, "not a WWF No Mercy save"))?;
         for (leaf, v) in changes {
             self.check(*leaf, v)?;
             let n = self.names[*leaf];
@@ -90,9 +90,9 @@ impl Backend for Names {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let room = self.names[leaf].letters;
-        let s = v.as_str().ok_or("expected text")?;
+        let s = v.as_str().ok_or(problem!(Text))?;
         if s.is_empty() || s.len() > room || !s.bytes().all(|c| (0x20..0x7f).contains(&c)) {
-            return Err(format!("expected 1 to {room} plain letters, digits or signs"));
+            return Err(problem!(Letters, fmt "expected 1 to {room} plain letters, digits or signs"));
         }
         Ok(())
     }
@@ -107,7 +107,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
-    let note = open(save).ok_or("not a WWF No Mercy save")?;
+    let note = open(save).ok_or(problem!(OtherFile, "not a WWF No Mercy save"))?;
     let (mut names, mut editable, mut outfits) = (vec![], std::collections::HashMap::new(), Map::new());
     for outfit in 0..OUTFITS {
         let mut rows = Map::new();

@@ -92,7 +92,7 @@ pub mod switch {
 
     pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if !looks(d) {
-            return Err("not a Darksiders II save".into());
+            return Err(problem!(OtherFile, "not a Darksiders II save").into());
         }
         let mut b = Builder::new(d);
         let mut any = false;
@@ -100,7 +100,7 @@ pub mod switch {
             any |= read(&mut b, Some(&format!("Slot {}", i + 1)), slot, FIRST + i * SLOT).is_ok();
         }
         if !any {
-            return Err("no slot of this save is in use".into());
+            return Err(problem!(Missing, "no slot of this save is in use").into());
         }
         Ok(b.finish(KIND, Checksum::None))
     }
@@ -138,10 +138,10 @@ fn path<'a>(slot: Option<&'a str>, group: &'a str, row: &'a str) -> Vec<&'a str>
 /// Everything a save shows, for the save `d` that starts at `from` in its file.
 fn read(b: &mut Builder, slot: Option<&str>, d: &[u8], from: usize) -> Result<(), String> {
     if !looks(d) {
-        return Err("not a Darksiders II save".into());
+        return Err(problem!(OtherFile, "not a Darksiders II save").into());
     }
-    let level = u32_at(d, LEVEL).filter(|n| (1..=TOP_LEVEL).contains(n)).ok_or("the hero's level could not be read")?;
-    let purse = purse(d).ok_or("the hero's gilt could not be found in this save")?;
+    let level = u32_at(d, LEVEL).filter(|n| (1..=TOP_LEVEL).contains(n)).ok_or(problem!(Damaged, "the hero's level could not be read"))?;
+    let purse = purse(d).ok_or(problem!(Missing, "the hero's gilt could not be found in this save"))?;
 
     // Cheat tools go past the game's limit: what the save has can stay.
     b.ranged(&path(slot, "Hero", "Gilt"), from + purse, Kind::I32, 0, MOST_GILT.max(u32_at(d, purse).map_or(0, i64::from)));

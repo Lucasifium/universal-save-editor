@@ -144,7 +144,7 @@ impl Backend for Twom {
         let mut p = Patches::default();
         let (mut kinds, mut added, mut grown) = (0i64, vec![], 0i64);
         for (i, v) in changes {
-            let n = v.as_i64().ok_or("expected a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             match &self.leaves[*i] {
                 Leaf::State(at, now) if n != *now => at.iter().for_each(|at| p.add(*at, at + 8, vec![0; 8])),
                 Leaf::State(..) => {}
@@ -182,14 +182,14 @@ impl Backend for Twom {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let n = v.as_i64().ok_or("must be a whole number")?;
+        let n = v.as_i64().ok_or(problem!(Whole))?;
         match &self.leaves[leaf] {
             Leaf::State(_, now) if n == 0 || n == *now => Ok(()),
             Leaf::State(..) => Err("can only be set to 0".into()),
-            Leaf::Held(s) if n == 0 && wears(s, &self.data) => Err(format!("must be between 1 and {MOST}")),
+            Leaf::Held(s) if n == 0 && wears(s, &self.data) => Err(format!("this must be a number from 1 to {MOST}")),
             Leaf::Held(s) if n == (s.pieces.len() / 5) as i64 => Ok(()),
             _ if (0..=MOST).contains(&n) => Ok(()),
-            _ => Err(format!("must be between 0 and {MOST}")),
+            _ => Err(format!("this must be a number from 0 to {MOST}")),
         }
     }
 

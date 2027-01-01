@@ -160,8 +160,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let ed = edition(d).ok_or("not a Rayman Legends save")?;
-    let save = read(d, ed).ok_or("not a Rayman Legends save")?;
+    let ed = edition(d).ok_or(problem!(OtherFile, "not a Rayman Legends save"))?;
+    let save = read(d, ed).ok_or(problem!(OtherFile, "not a Rayman Legends save"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     let free = save.levels.iter().flat_map(|l| &l.teensies).filter(|at| be32_or_0(d, **at) == 1).count();

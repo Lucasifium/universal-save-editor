@@ -63,7 +63,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Carnivores 2 hunter.".into());
+        return Err(problem!(OtherFile, "Not a Carnivores 2 hunter").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Name"], name(d));

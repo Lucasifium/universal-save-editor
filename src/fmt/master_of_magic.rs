@@ -77,7 +77,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Master of Magic save.".into());
+        return Err(problem!(OtherFile, "This is not a Master of Magic save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Wizard", "Name"], text(&d[WIZARD + 1..WIZARD + 21]));

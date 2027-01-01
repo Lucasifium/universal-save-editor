@@ -203,16 +203,16 @@ fn crc(d: &[u8]) -> u32 {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (class, at) = class(d).filter(|_| looks(d)).ok_or("not a Darksiders III, Remnant or Alone in the Dark save")?;
+    let (class, at) = class(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Darksiders III, Remnant or Alone in the Dark save"))?;
     if u32_at(d, 0) != Some(crc(d) as usize) {
-        return Err("the checksum of this save is wrong; it may be damaged".into());
+        return Err(problem!(Checksum, "the checksum of this save is wrong; it may be damaged").into());
     }
     let made = match class.as_str() {
         REMNANT_CLASS => remnant(d, at),
         ALONE_CLASS => alone(d, at),
         _ => darksiders(d, at),
     };
-    made.ok_or_else(|| "this save could not be read".into())
+    made.ok_or_else(|| problem!(Damaged).into())
 }
 
 /// The archive a file is, with its objects read by `then`.

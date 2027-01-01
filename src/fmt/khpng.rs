@@ -117,7 +117,7 @@ pub fn looks(file: &[u8]) -> bool {
 /// The chosen slot (by its listed name; the first when none is picked), every slot's name, and
 /// the slot's save.
 pub fn unpack(png: &[u8], pick: Option<&str>) -> Result<(usize, Vec<String>, Vec<u8>), String> {
-    let (c, l, all) = archive(png).ok_or("no saved game in this file yet")?;
+    let (c, l, all) = archive(png).ok_or(problem!(Nothing, "no saved game in this file yet"))?;
     let i = pick.and_then(|n| all.iter().position(|e| e.1 == n)).unwrap_or(0);
     let at = all[i].2;
     let data = c[at..at + l.save].to_vec();
@@ -126,11 +126,11 @@ pub fn unpack(png: &[u8], pick: Option<&str>) -> Result<(usize, Vec<String>, Vec
 
 /// The archive with slot `slot` (its position in the list) replaced by `data`.
 pub fn repack(png: &[u8], slot: usize, data: &[u8]) -> Result<Vec<u8>, String> {
-    let (c, l, all) = archive(png).ok_or("the save archive is damaged")?;
+    let (c, l, all) = archive(png).ok_or(problem!(Damaged, "the save archive is damaged"))?;
     if data.len() != l.save {
-        return Err("a Kingdom Hearts save must keep its size".into());
+        return Err(problem!(SameSize, "a Kingdom Hearts save must keep its size").into());
     }
-    let at = all.get(slot).ok_or("no such save slot")?.2;
+    let at = all.get(slot).ok_or(problem!(Missing, "no such save slot"))?.2;
     let mut out = c.to_vec();
     out[at..at + l.save].copy_from_slice(data);
     Ok(out)

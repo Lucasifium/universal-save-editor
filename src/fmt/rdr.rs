@@ -118,7 +118,7 @@ pub fn unpack_1(d: &[u8]) -> Option<Vec<u8>> {
 
 /// Encrypts the records again and writes the CRC-32.
 pub fn pack_1(plain: &[u8]) -> Result<Vec<u8>, String> {
-    records_1(plain).ok_or("the Red Dead Redemption save no longer reads as records")?;
+    records_1(plain).ok_or(problem!(Reread, "the Red Dead Redemption save no longer reads as records"))?;
     let mut out = plain.to_vec();
     rounds_1(&mut out[BODY_1..], true);
     let c = crc32(&out[0x20..]);
@@ -408,7 +408,7 @@ fn seal_2(p: &mut Vec<u8>) {
 /// Writes every frame's checksum again and encrypts.
 pub fn pack_2(plain: &[u8]) -> Result<Vec<u8>, String> {
     let mut p = plain.to_vec();
-    regions(&p).ok_or("the Red Dead Redemption 2 save's checksum records are missing")?;
+    regions(&p).ok_or(problem!(Missing, "the Red Dead Redemption 2 save's checksum records are missing"))?;
     seal_2(&mut p);
     let head = head_2(&p);
     ecb_with(if head == HEAD_PS4 { &KEY_PS4 } else { &KEY_2 }, &mut p[head..], true);
@@ -914,7 +914,7 @@ fn add_items(p: &[u8], req: &[(u32, i64)]) -> Result<Vec<u8>, String> {
     let s = Save2 { p, frames };
     let mut plan = s.plan().ok_or(NO)?;
     if req.iter().any(|(h, _)| plan.owned.contains(h)) {
-        return Err("an item to add is already in the satchel; change its amount instead".into());
+        return Err(problem!(AlreadyThere, "an item to add is already in the satchel; change its amount instead").into());
     }
     let f = &s.frames[0];
     let block = |n: usize| -> Vec<u8> {
@@ -991,8 +991,8 @@ fn post_2(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result
     let mut req = Vec::new();
     for (tag, name) in chosen {
         let Some(n) = name.strip_prefix("Add ") else { continue };
-        let q: i64 = n.parse().map_err(|_| "unknown amount".to_string())?;
-        let h = u32::from_str_radix(tag, 16).map_err(|_| "unknown item".to_string())?;
+        let q: i64 = n.parse().map_err(|_| problem!(Lost, "unknown amount").to_string())?;
+        let h = u32::from_str_radix(tag, 16).map_err(|_| problem!(NotInGame).to_string())?;
         req.push((h, q));
     }
     if !req.is_empty() {

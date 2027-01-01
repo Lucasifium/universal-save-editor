@@ -303,7 +303,7 @@ fn keep_perk_total(was: &Value, v: &mut Value) -> Result<(), String> {
 
 pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     let b = blocks(original).ok_or("The PAYDAY 2 save this was opened from is not valid")?;
-    let skel = Rd { d: &b[1], p: 0 }.node(0).ok_or("The PAYDAY 2 save data could not be read")?;
+    let skel = Rd { d: &b[1], p: 0 }.node(0).ok_or(problem!(Damaged, "The PAYDAY 2 save data could not be read"))?;
     let mut v: Value = serde_json::from_slice(json).map_err(|e| e.to_string())?;
     if let Some(was) = to_json(&skel) {
         keep_perk_total(&was, &mut v)?;

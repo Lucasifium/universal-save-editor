@@ -263,7 +263,7 @@ fn resize(d: &mut Vec<u8>, was: usize, last: usize) -> Result<(), String> {
     let size = u32_at(d, n - 16).unwrap_or(0) as usize;
     let at = SIZE_AT + u32_at(d, SIZE_AT - 4).unwrap_or(0) as usize;
     if size > was - 16 || at + 4 > size || last > size || u32_at(d, at) != Some(size as u32) {
-        return Err("This save's length is stored in a way the editor doesn't know, so items can't be added or used up.".into());
+        return Err(problem!(CantAdd, "This save's length is stored in a way the editor doesn't know, so items can't be added or used up").into());
     }
     let new = size + n - was;
     d.truncate(new);
@@ -343,7 +343,7 @@ impl Build {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dragon Quest XI S save".into());
+        return Err(problem!(OtherFile, "not a Dragon Quest XI S save").into());
     }
     let mut b = Build::default();
     let (mut party, mut chars) = (Map::new(), Map::new());
@@ -380,7 +380,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let bags = shared_bags(d, places.last().copied().unwrap_or(0));
     if chars.is_empty() && bags.is_none() {
-        return Err("no characters or item bags found".into());
+        return Err(problem!(NoPlayer, "no characters or item bags found").into());
     }
     let mut root = Map::new();
     let mut kept = vec![];

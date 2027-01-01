@@ -107,11 +107,11 @@ fn real(f: f64) -> String {
 fn token(kind: Kind, v: &Value) -> Result<String, String> {
     Ok(match kind {
         Kind::Int => int_in(v, i64::MIN.into(), i64::MAX.into(), "This number")?.to_string(),
-        Kind::Real => real(v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?),
+        Kind::Real => real(v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?),
         Kind::Text => {
-            let s = v.as_str().ok_or("must be text")?;
+            let s = v.as_str().ok_or(problem!(Text))?;
             if s.chars().any(|c| c < ' ' && !matches!(c, '\n' | '\r' | '\t')) {
-                return Err("must be text".into());
+                return Err(problem!(Text).into());
             }
             let s = [("\\", "\\\\"), ("\"", "\\\""), ("'", "\\'"), ("\n", "\\n"), ("\r", "\\r"), ("\t", "\\t")].iter().fold(s.to_string(), |s, (a, b)| s.replace(a, b));
             format!("\"{s}\"")

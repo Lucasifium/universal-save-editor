@@ -65,8 +65,8 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let x = unpacked(file).ok_or("not a Gran Turismo 3 save")?;
-    let (cars, tests) = places(&x).ok_or("the garage of this save is cut short")?;
+    let x = unpacked(file).ok_or(problem!(OtherFile, "not a Gran Turismo 3 save"))?;
+    let (cars, tests) = places(&x).ok_or(problem!(CutOff, "the garage of this save is cut short"))?;
     let mut b = Builder::new(&x);
     b.inside(file, put);
     b.ranged(&["Career", "Credits"], 16, Kind::I64, 0, MAX_CREDITS);

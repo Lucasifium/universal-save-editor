@@ -201,7 +201,7 @@ impl crate::tree::Rules for Coats {
 
 /// Writes what isn't a plain number (see `value`).
 pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &str) -> Option<Result<(), String>> {
-    let number = || value.parse::<usize>().map_err(|_| "this must be a whole number".to_string());
+    let number = || value.parse::<usize>().map_err(|_| problem!(Whole).to_string());
     let code = |list: &str| tables().lists[list].iter().find(|(n, _)| n == value).map_or(0, |o| o.1 as u8);
     Some(match kind {
         "part" => number().map(|n| {

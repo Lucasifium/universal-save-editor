@@ -337,13 +337,13 @@ fn inventory(d: &[u8], xp: usize) -> Vec<Item> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Witcher 2 save".into());
+        return Err(problem!(OtherFile, "not a Witcher 2 save").into());
     }
-    let inner = if bare(d) { d.to_vec() } else { unpack(d).ok_or("the save could not be unpacked")? };
+    let inner = if bare(d) { d.to_vec() } else { unpack(d).ok_or(problem!(Unpack, "the save could not be unpacked"))? };
     if !inner.starts_with(b"SAVY") {
-        return Err("the unpacked save is not a SAVY file".into());
+        return Err(problem!(Unpack, "the unpacked save is not a SAVY file").into());
     }
-    let xp = player_value(&inner, "experience", "Int").ok_or("Geralt's experience was not found in this save")?;
+    let xp = player_value(&inner, "experience", "Int").ok_or(problem!(Missing, "Geralt's experience was not found in this save"))?;
     let mut b = Builder::new(&inner);
     if !bare(d) {
         b.inside(d, pack);

@@ -46,7 +46,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let n = count(d).ok_or("This is not a Darklands save.")?;
+    let n = count(d).ok_or(problem!(OtherFile, "This is not a Darklands save"))?;
     let at = |i: usize| short(d, i).unwrap_or_default();
     let mut b = Builder::new(d);
     b.info(&["Party", "Place"], name(&d[..21]));

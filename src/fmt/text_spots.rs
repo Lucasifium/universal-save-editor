@@ -53,8 +53,8 @@ impl Backend for Spots {
                 (What::Switch, Value::Bool(b)) => u8::from(*b).to_string(),
                 (What::Flag(off, on), Value::Bool(b)) => if *b { on } else { off }.clone(),
                 (What::Number(lo, hi), v) => int_in(v, (*lo).into(), (*hi).into(), "This number")?.to_string(),
-                (What::Choice(all), Value::String(s)) => all.iter().find(|(_, shown)| shown == s).ok_or("This isn't one of the choices")?.0.clone(),
-                _ => return Err("This value doesn't fit here".into()),
+                (What::Choice(all), Value::String(s)) => all.iter().find(|(_, shown)| shown == s).ok_or(problem!(PickOne))?.0.clone(),
+                _ => return Err(problem!(WrongPlace, "This value doesn't fit here").into()),
             };
             edits.extend(l.at.iter().map(|at| (self.put)(at, &text)));
         }
@@ -77,7 +77,7 @@ impl Backend for Spots {
             What::Number(lo, hi) => int_in(v, (*lo).into(), (*hi).into(), "This number").map(|_| ()),
             What::Switch | What::Flag(..) if v.is_boolean() => Ok(()),
             What::Choice(all) if all.iter().any(|(_, shown)| v == shown) => Ok(()),
-            _ => Err("This isn't one of the choices".into()),
+            _ => Err(problem!(PickOne).into()),
         }
     }
 

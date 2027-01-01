@@ -187,7 +187,7 @@ fn details(b: &mut Builder, s: &str, base: usize, table: &Choices) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() != P5S_SIZE {
-        return Err("not a Persona 5 Strikers save".into());
+        return Err(problem!(OtherFile, "not a Persona 5 Strikers save").into());
     }
     let mut b = Builder::new(d);
     let mut table: Vec<(String, u64)> = SKILLS.iter().map(|&(i, n)| (n.to_string(), u64::from(i))).collect();
@@ -217,7 +217,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no occupied save slot".into());
+        return Err(problem!(Missing, "no occupied save slot").into());
     }
     let mut doc = b.finish(KIND_P5S, Checksum::Custom(p5s_fix)).with_note(crate::i18n::tx("Money, items, the party's levels and skills, and the Personas you carry, for each save slot."));
     let original = doc.editable.iter().map(|(p, _)| p).filter(|p| p.ends_with("/Level") || p.ends_with("/Experience")).filter_map(|p| Some((p.clone(), doc.view.pointer(&p)?.clone()))).collect();
@@ -264,7 +264,7 @@ impl Rules for Links {
         }
         if let Some(slot) = carried_slot(ptr) {
             if self.used.get(slot) == Some(&old) {
-                return Err("The Persona in use has to stay. Switch to another one in the game first".into());
+                return Err(problem!(InUse, "The Persona in use has to stay. Switch to another one in the game first").into());
             }
             let list = view.pointer(&format!("{slot}/Carried")).and_then(Value::as_object);
             let held: Vec<&str> = list.into_iter().flat_map(|m| m.values()).filter_map(Value::as_str).filter(|n| *n != NONE).collect();
@@ -287,7 +287,7 @@ impl Rules for Links {
             return if i == 1 || skill(i + 1) != NONE { Err("Only the last skill can be removed".into()) } else { Ok(()) };
         }
         if (1..=8).any(|k| k != i && skill(k) == new) {
-            return Err("This Persona already has that skill".into());
+            return Err(problem!(AlreadyThere, "This Persona already has that skill").into());
         }
         if i > 1 && skill(i - 1) == NONE {
             return Err("Fill the skill slot before this one first".into());

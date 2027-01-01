@@ -139,11 +139,11 @@ impl Finds {
 
 impl Additions for Finds {
     fn check(&self, _: usize, v: &Value) -> Result<(), String> {
-        v.as_bool().map(|_| ()).ok_or_else(|| "must be on/off".into())
+        v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into())
     }
 
     fn write(&self, mut file: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
-        self.put(&mut file, changes).ok_or("this save isn't laid out as expected")?;
+        self.put(&mut file, changes).ok_or(problem!(Layout, "this save isn't laid out as expected"))?;
         Ok(file)
     }
 

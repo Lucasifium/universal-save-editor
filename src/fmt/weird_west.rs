@@ -45,8 +45,8 @@ fn pack(_: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = looks(d).then(|| unpack(d)).flatten().ok_or("This is not a Weird West save.")?;
-    read(d, &inner).ok_or_else(|| "The posse in this Weird West save could not be read.".into())
+    let inner = looks(d).then(|| unpack(d)).flatten().ok_or(problem!(OtherFile, "This is not a Weird West save"))?;
+    read(d, &inner).ok_or_else(|| problem!(Damaged, "The posse in this Weird West save could not be read").into())
 }
 
 fn read(file: &[u8], d: &[u8]) -> Option<TreeDoc> {

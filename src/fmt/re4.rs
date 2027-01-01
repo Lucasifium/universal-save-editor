@@ -64,7 +64,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = places(d).ok_or("not a Resident Evil 4 save")?;
+    let p = places(d).ok_or(problem!(OtherFile, "not a Resident Evil 4 save"))?;
     let mut b = Builder::new(d);
     b.big_endian = p.big_endian;
     b.ranged(&["General", "Pesetas"], p.money, Kind::U32, 0, 99_999_999);

@@ -154,8 +154,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// The score, the room and the things to carry: the objects that `is_item` picks out.
 pub(super) fn story(d: &[u8], game: &Names, kind: &str, is_item: impl Fn(&[u8], usize) -> bool) -> Result<TreeDoc, String> {
-    let (m, _) = memory(d).ok_or("not a save of this game")?;
-    let vars = globals(&m, game).ok_or("not a save of this game")?;
+    let (m, _) = memory(d).ok_or(problem!(OtherFile, "not a save of this game"))?;
+    let vars = globals(&m, game).ok_or(problem!(OtherFile, "not a save of this game"))?;
     let var = |n: usize| u16_at(&m, vars + 2 * n).unwrap_or(0);
     let mut b = Builder::new(&m);
     b.inside(d, put);

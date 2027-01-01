@@ -83,7 +83,7 @@ impl Backend for Plague {
         }
         let mut block = self.block.clone();
         for (i, v) in changes {
-            let n = v.as_f64().ok_or("expected a number")?;
+            let n = v.as_f64().ok_or(problem!(Number))?;
             match VALUES[*i].1 {
                 What::Points => {
                     for key in ["evoPoints", "_ep2"] {
@@ -93,7 +93,7 @@ impl Backend for Plague {
                 What::Cost(key) => block = set(&block, key, &format!("{n}")),
                 What::Cure => {
                     let part = n / 100.0;
-                    let needed = number(&block, "cureRequirements").ok_or("the cure has no size")?;
+                    let needed = number(&block, "cureRequirements").ok_or(problem!(Lost, "the cure has no size"))?;
                     block = set(&block, "globalCureResearch", &format!("{}", (needed * part).round()));
                     for key in ["cureCompletePercent", "cureCompletePerc"] {
                         block = set(&block, key, &format!("{}", part as f32));
@@ -115,17 +115,17 @@ impl Backend for Plague {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let n = v.as_f64().ok_or("must be a number")?;
+        let n = v.as_f64().ok_or(problem!(Number))?;
         let (most, whole) = match VALUES[leaf].1 {
             What::Points => (MOST_POINTS, true),
             What::Cure => (100.0, false),
             What::Cost(_) => (999.0, true),
         };
         if whole && n.fract() != 0.0 {
-            return Err("must be a whole number".into());
+            return Err(problem!(Whole).into());
         }
         if !(0.0..=most).contains(&n) {
-            return Err(format!("must be from 0 to {most}"));
+            return Err(format!("this must be a number from 0 to {most}"));
         }
         Ok(())
     }
@@ -136,7 +136,7 @@ impl Backend for Plague {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "not a Plague Inc: Evolved save".to_string())
+    read(d).ok_or_else(|| problem!(OtherFile, "not a Plague Inc: Evolved save").to_string())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

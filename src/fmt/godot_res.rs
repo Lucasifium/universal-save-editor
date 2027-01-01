@@ -47,10 +47,10 @@ fn text_bytes(s: &str) -> Vec<u8> {
 impl Doc {
     fn token(&self, kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
         let int = |lo: i64, hi: i64| int_in(v, lo.into(), hi.into(), "This number").map(|n| n as i64);
-        let float = || v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number");
+        let float = || v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number));
         let typed = |t: u32, b: &[u8]| [&t.to_le_bytes()[..], b].concat();
         Ok(match kind {
-            Kind::Bool => u32::from(v.as_bool().ok_or("must be on/off")?).to_le_bytes().to_vec(),
+            Kind::Bool => u32::from(v.as_bool().ok_or(problem!(OnOff))?).to_le_bytes().to_vec(),
             Kind::Int => {
                 let n = int(i64::MIN, i64::MAX)?;
                 i32::try_from(n).map_or_else(|_| typed(40, &n.to_le_bytes()), |n| typed(3, &n.to_le_bytes()))
@@ -66,9 +66,9 @@ impl Doc {
                 }
             }
             Kind::Text => {
-                let s = v.as_str().ok_or("must be text")?;
+                let s = v.as_str().ok_or(problem!(Text))?;
                 if s.contains('\0') {
-                    return Err("must be text".into());
+                    return Err(problem!(Text).into());
                 }
                 text_bytes(s)
             }
@@ -78,7 +78,7 @@ impl Doc {
             Kind::F32 => {
                 let f = float()?;
                 if f.abs() > f32::MAX.into() {
-                    return Err("this number is too large".into());
+                    return Err(problem!(OutOfRange).into());
                 }
                 (f as f32).to_le_bytes().to_vec()
             }
@@ -101,7 +101,7 @@ impl Backend for Doc {
             let old = u64::from_le_bytes(self.raw[at..at + 8].try_into().unwrap());
             let by: i64 = grown.iter().filter(|(s, _)| (*s as u64) < old).map(|(_, d)| d).sum();
             if old > 0 && by != 0 {
-                p.add(at, at + 8, old.checked_add_signed(by).ok_or("the file would get too big")?.to_le_bytes().to_vec());
+                p.add(at, at + 8, old.checked_add_signed(by).ok_or(problem!(WontFit, "the file would get too big"))?.to_le_bytes().to_vec());
             }
         }
         p.apply(&self.raw)
@@ -147,7 +147,7 @@ struct P<'a> {
 
 impl P<'_> {
     fn take(&mut self, n: usize) -> Res<&[u8]> {
-        let end = self.pos.checked_add(n).filter(|e| *e <= self.end).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|e| *e <= self.end).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let b = &self.d[self.pos..end];
         self.pos = end;
         Ok(b)
@@ -162,7 +162,7 @@ impl P<'_> {
     fn count(&mut self, size: usize) -> Res<usize> {
         let n = (self.u32()? & 0x7FFF_FFFF) as usize;
         if n > (self.end - self.pos) / size {
-            return Err("bad count".into());
+            return Err(problem!(Damaged, "bad count").into());
         }
         Ok(n)
     }
@@ -170,7 +170,7 @@ impl P<'_> {
         let n = self.count(1)?;
         let b = self.take(n)?;
         let b = b.strip_suffix(&[0]).unwrap_or(b);
-        Ok(std::str::from_utf8(b).map_err(|_| "text isn't UTF-8")?.to_string())
+        Ok(std::str::from_utf8(b).map_err(|_| problem!(Encoding, "text isn't UTF-8"))?.to_string())
     }
     fn name(&mut self) -> Res<String> {
         let id = self.u32()?;
@@ -178,12 +178,12 @@ impl P<'_> {
             self.pos -= 4;
             return self.text();
         }
-        let n = self.strings.get(id as usize).ok_or("bad name number")?.len();
+        let n = self.strings.get(id as usize).ok_or(problem!(Damaged, "bad name number"))?.len();
         self.copy(n)?;
         Ok(self.strings[id as usize].clone())
     }
     fn copy(&mut self, n: usize) -> Res<()> {
-        self.names = self.names.checked_sub(n).ok_or("its names are too long")?;
+        self.names = self.names.checked_sub(n).ok_or(problem!(TextTooLong, "its names are too long"))?;
         Ok(())
     }
     fn leaf(&mut self, ptr: Option<&str>, start: usize, kind: Kind) {
@@ -211,7 +211,7 @@ impl P<'_> {
 
     fn value(&mut self, ptr: Option<&str>, depth: usize) -> Res<Value> {
         if depth > 200 {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         let start = self.pos;
         let real = if self.wide { Kind::F64 } else { Kind::F32 };
@@ -220,7 +220,7 @@ impl P<'_> {
             2 => {
                 let b = self.u32()?;
                 if b > 1 {
-                    return Err("bad on/off value".into());
+                    return Err(problem!(Damaged, "bad on/off value").into());
                 }
                 self.leaf(ptr, start + 4, Kind::Bool);
                 Value::Bool(b == 1)
@@ -292,7 +292,7 @@ impl P<'_> {
                     let i = self.u32()? as usize;
                     let named = format!("local://{i}");
                     let i = if self.named { i } else { self.inside.iter().position(|(n, _)| *n == named).unwrap_or(i) };
-                    let n = self.inside.get(i).ok_or("bad resource number")?.0.len();
+                    let n = self.inside.get(i).ok_or(problem!(Damaged, "bad resource number"))?.0.len();
                     self.copy(n)?;
                     match ptr {
                         Some(p) if !self.shown[i] => {
@@ -306,11 +306,11 @@ impl P<'_> {
                 }
                 3 => {
                     let i = self.u32()? as usize;
-                    let n = self.outside.get(i).ok_or("bad resource number")?.len();
+                    let n = self.outside.get(i).ok_or(problem!(Damaged, "bad resource number"))?.len();
                     self.copy(n)?;
                     Value::String(format!("<{}>", self.outside[i]))
                 }
-                _ => return Err("unknown reference".into()),
+                _ => return Err(problem!(Layout, "unknown reference").into()),
             },
             26 => {
                 let n = self.count(8)?;
@@ -363,7 +363,7 @@ impl P<'_> {
                 };
                 self.row(ptr, n * per, kind)?
             }
-            t => return Err(format!("unknown value type {t}")),
+            t => return Err(problem!(Layout, fmt "unknown value type {t}")),
         })
     }
 
@@ -404,7 +404,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Res<TreeDoc> {
-    let start = start(d).ok_or("not a Godot resource")?;
+    let start = start(d).ok_or(problem!(OtherFile, "not a Godot resource"))?;
     let mut p = P { d, pos: start, end: d.len(), names: 16 << 20, wide: false, new: false, named: false, format: 0, strings: vec![], inside: vec![], outside: vec![], shown: vec![], leaves: vec![], editable: HashMap::new() };
     if p.u32()? != 0 {
         return Err("a resource for another kind of processor".into());
@@ -413,7 +413,7 @@ pub fn parse(d: &[u8]) -> Res<TreeDoc> {
     let (_, _) = (p.u32()?, p.u32()?);
     p.format = p.u32()?;
     if !(1..=6).contains(&p.format) {
-        return Err("a newer kind of Godot resource".into());
+        return Err(problem!(Layout, "a newer kind of Godot resource").into());
     }
     p.new = p.format >= 4;
     p.text()?;
@@ -448,9 +448,9 @@ pub fn parse(d: &[u8]) -> Res<TreeDoc> {
     for _ in 0..p.count(12)? {
         let name = p.text()?;
         places.push(p.pos);
-        let at = usize::try_from(p.u64()?).ok().filter(|a| *a >= p.pos && *a < d.len()).ok_or("a resource is outside the file")?;
+        let at = usize::try_from(p.u64()?).ok().filter(|a| *a >= p.pos && *a < d.len()).ok_or(problem!(CutOff, "a resource is outside the file"))?;
         if p.inside.last().is_some_and(|(_, before)| at <= *before) {
-            return Err("the resources are out of order".into());
+            return Err(problem!(Damaged, "the resources are out of order").into());
         }
         p.inside.push((name, at));
     }

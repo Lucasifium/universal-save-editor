@@ -62,7 +62,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let recompile = recompile_looks(d);
     let b = if recompile { read_recompile(d) } else { read_itorah(d) };
     if b.is_empty() {
-        return Err("the values were not found".into());
+        return Err(problem!(Missing, "the values were not found").into());
     }
     let kind = if recompile { RECOMPILE } else { ITORAH };
     Ok(b.finish(kind, Checksum::None))

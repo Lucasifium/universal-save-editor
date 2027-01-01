@@ -215,7 +215,7 @@ fn shown(name: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let h = looks(d).then(|| hero(d)).flatten().ok_or("The hero isn't in this world. Open the file of the world you saved in.")?;
+    let h = looks(d).then(|| hero(d)).flatten().ok_or(problem!(NoPlayer, "The hero isn't in this world. Open the file of the world you saved in"))?;
     let mut b = Builder::new(d);
     let now = |at: usize| size_at(d, at).unwrap_or(0) as i64;
     // A limit never leaves out what the save already holds.

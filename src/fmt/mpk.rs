@@ -231,10 +231,10 @@ pub fn game(d: &[u8], g: &Game) -> Option<Vec<u8>> {
 
 /// Puts what `game` gave back into the pak.
 pub fn put_game(outer: &[u8], g: &Game, inner: &[u8]) -> Result<Vec<u8>, String> {
-    let b = base(outer).ok_or("the Controller Pak no longer reads")?;
+    let b = base(outer).ok_or(problem!(Reread, "the Controller Pak no longer reads"))?;
     if let Some(pages) = is_copy(outer, b, g) {
         if inner.len() != pages.len() * PAGE {
-            return Err("the save on the Controller Pak has to keep its size".into());
+            return Err(problem!(SameSize, "the save on the Controller Pak has to keep its size").into());
         }
         let mut out = outer.to_vec();
         for (p, part) in pages.iter().zip(inner.chunks(PAGE)) {
@@ -243,7 +243,7 @@ pub fn put_game(outer: &[u8], g: &Game, inner: &[u8]) -> Result<Vec<u8>, String>
         return Ok(out);
     }
     if inner.len() != outer.len() {
-        return Err("the Controller Pak has to keep its size".into());
+        return Err(problem!(SameSize, "the Controller Pak has to keep its size").into());
     }
     let mut out = inner.to_vec();
     for r in entries(b).filter(|r| !outer[r.clone()].starts_with(&g.key)) {

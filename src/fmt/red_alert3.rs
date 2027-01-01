@@ -32,9 +32,9 @@ fn body(d: &[u8]) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let from = body(d).ok_or("no game state")?;
-    let chunk = from + memchr::memmem::find(&d[from..], PLAYERS).ok_or("no players")? + PLAYERS.len();
-    let end = u32_at(d, chunk).map(|n| n as usize).filter(|n| (chunk..=d.len()).contains(n)).ok_or("the save ends early")?;
+    let from = body(d).ok_or(problem!(Missing, "no game state"))?;
+    let chunk = from + memchr::memmem::find(&d[from..], PLAYERS).ok_or(problem!(NoPlayer, "no players"))? + PLAYERS.len();
+    let end = u32_at(d, chunk).map(|n| n as usize).filter(|n| (chunk..=d.len()).contains(n)).ok_or(problem!(CutOff))?;
     let mut sides: Vec<(bool, usize)> = vec![];
     for at in memchr::memmem::find_iter(&d[chunk..end], BEFORE).map(|at| at + chunk) {
         let credits = at + BEFORE.len();
@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if sides.iter().filter(|s| s.0).count() != 1 {
-        return Err("no sides".into());
+        return Err(problem!(Missing, "no sides").into());
     }
     let mut b = Builder::new(d);
     sides.sort_by_key(|s| !s.0);

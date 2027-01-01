@@ -247,14 +247,14 @@ impl Backend for YamlBackend {
             let max = crate::fmt::bl4_serial::MAX_LEVEL;
             return match v.as_i64() {
                 Some(n) if (1..=max).contains(&n) => Ok(()),
-                _ => Err(format!("Must be between 1 and {max}")),
+                _ => Err(format!("this must be a number from 1 to {max}")),
             };
         }
         if self.by_serial.contains_key(&leaf) && !v.as_str().is_some_and(|s| crate::fmt::bl4_serial::decode(s).is_some()) {
             return Err("Not a Borderlands 4 item code (@Ug…)".into());
         }
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) {
-            return Err("This value can't contain line breaks".into());
+            return Err(problem!(Letters, "This value can't contain line breaks").into());
         }
         Ok(())
     }
@@ -442,7 +442,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let mut p = P { lines, pos: 0, leaves: vec![], editable: HashMap::new() };
     let root = p.block(0, "", None);
     if !root.is_object() || root.as_object().is_some_and(|m| m.is_empty()) {
-        return Err("not a Borderlands 4 save".into());
+        return Err(problem!(OtherFile, "not a Borderlands 4 save").into());
     }
     let mut root = root;
     let mut backend = YamlBackend { raw: text.as_bytes().to_vec(), leaves: p.leaves, rows: vec![], by_serial: HashMap::new(), by_level: HashMap::new(), curves: vec![] };

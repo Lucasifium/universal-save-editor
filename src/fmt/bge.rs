@@ -73,7 +73,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Beyond Good & Evil save.".into());
+        return Err(problem!(OtherFile, "This is not a Beyond Good & Evil save").into());
     }
     let slots = gamecube_slots(d);
     if !slots.is_empty() {

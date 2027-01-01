@@ -82,7 +82,7 @@ fn cap_text(gb: u64) -> String {
 fn check_file(path: &Path, opts: &formats::Options, want: Option<&(Vec<String>, String)>) -> Verdict {
     let bytes = match std::fs::read(path) {
         Ok(b) => b,
-        Err(e) => return Verdict::Bad(trf("Can't be read: {0}", &[&e])),
+        Err(e) => return Verdict::Bad(crate::problem::shown(&trf("Can't be read: {0}", &[&e]))),
     };
     if bytes.is_empty() {
         return Verdict::Bad(tr("The file is empty.").into());

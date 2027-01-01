@@ -33,7 +33,7 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Devil May Cry 1 save".into());
+        return Err(problem!(OtherFile, "not a Devil May Cry 1 save").into());
     }
     let mut b = Builder::new(d);
     for i in 0..10 {

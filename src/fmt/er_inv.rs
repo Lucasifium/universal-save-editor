@@ -633,7 +633,7 @@ fn note_acquired(d: &mut [u8], at: usize, ids: &BTreeSet<u32>) -> Result<(), Str
         .ok_or(NOT_UNDERSTOOD)?;
     let new: Vec<u32> = ids.iter().copied().filter(|id| have.binary_search(id).is_err()).collect();
     if have.len() + new.len() > ACQUIRED_CAP {
-        return Err("this save's list of items ever acquired is full".into());
+        return Err(problem!(NoRoom, "this save's list of items ever acquired is full").into());
     }
     let mut entries: Vec<Vec<u8>> = (0..n).map(|i| d[first + i * len..first + (i + 1) * len].to_vec()).collect();
     for id in &new {
@@ -1040,7 +1040,7 @@ impl Inventory {
             Setting::FlaskLevel => int_in(v, 0, 12, "Flask level").map(|_| ()),
             // A pouch the character has can't be taken away again.
             Setting::TalismanPouches => int_in(v, e.orig.as_u64().unwrap_or(0).into(), MAX_POUCHES.into(), "Talisman pouches").map(|_| ()),
-            Setting::Tear | Setting::GreatRune => v.as_str().map(|_| ()).ok_or_else(|| "pick one from the list".into()),
+            Setting::Tear | Setting::GreatRune => v.as_str().map(|_| ()).ok_or_else(|| problem!(PickOne).into()),
         }
     }
 
@@ -1103,50 +1103,50 @@ impl Inventory {
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if self.worn_slot(leaf).is_some() {
-            return v.as_str().map(|_| ()).ok_or_else(|| "pick one from the list".into());
+            return v.as_str().map(|_| ()).ok_or_else(|| problem!(PickOne).into());
         }
         if let Some(e) = self.extra(leaf) {
             return self.check_extra(e, v);
         }
         if let Some(f) = self.flag(leaf) {
-            let on = v.as_bool().ok_or_else(|| "tick or untick it".to_string())?;
+            let on = v.as_bool().ok_or_else(|| problem!(OnOff).to_string())?;
             if f.on_wheel && !on {
-                return Err("this gesture is on your gesture wheel \u{2014} take it off in the game first".into());
+                return Err(problem!(InUse, "this gesture is on your gesture wheel \u{2014} take it off in the game first").into());
             }
             return Ok(());
         }
         if let Some(s) = self.spell(leaf) {
-            let name = v.as_str().ok_or("pick a spell from the list")?;
+            let name = v.as_str().ok_or(problem!(PickOne))?;
             if name != s.orig && !self.known_spells.iter().any(|k| k == name) {
                 return Err(format!("you don't carry \u{201C}{name}\u{201D} \u{2014} only spells you have can be memorised"));
             }
             return Ok(());
         }
-        let (row, f) = self.row(leaf).ok_or("unknown value")?;
+        let (row, f) = self.row(leaf).ok_or(problem!(NotInGame))?;
         match f {
             // The item's own limit depends on what the entry holds by then: see `check_with`.
             1 => return int_in(v, 0, 999.max(row.orig_qty.into()), "Quantity").map(|_| ()),
             2 => return int_in(v, 0, 25, "Level").map(|_| ()),
-            3 | 4 => return v.as_str().map(|_| ()).ok_or_else(|| "pick one from the list".into()),
+            3 | 4 => return v.as_str().map(|_| ()).ok_or_else(|| problem!(PickOne).into()),
             _ => {}
         }
-        let name = v.as_str().ok_or("pick an item from the list")?;
+        let name = v.as_str().ok_or(problem!(PickOne))?;
         let what = kind_word(row.kind).to_lowercase();
         if name != row.orig_name && name != EMPTY && Self::id_of(row.kind, name).is_none() {
-            return Err(format!("\u{201C}{name}\u{201D} isn't an Elden Ring {what}"));
+            return Err(problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't an Elden Ring {what}"));
         }
         if row.equipped && name != row.orig_name {
-            return Err(format!("this {what} is equipped or in a quick slot \u{2014} take it off in the game first"));
+            return Err(problem!(InUse, fmt "this {what} is equipped or in a quick slot \u{2014} take it off in the game first"));
         }
         // Ammunition both carried and stored can share one item table entry.
         if name != row.orig_name && name != EMPTY && self.rows.iter().any(|r| r.off != row.off && r.ga.is_some() && r.handle == row.handle) {
             return Err("this ammunition is both carried and stored \u{2014} pick the new kind in an empty slot instead".into());
         }
         if name == EMPTY && row.handle.is_some() && !self.removable(row) {
-            return Err(format!("this {what} can't be removed here"));
+            return Err(problem!(CantRemove, fmt "this {what} can't be removed here"));
         }
         if name != EMPTY && row.handle.is_none() && matches!(row.kind, Kind::Weapon | Kind::Armor | Kind::Ash) && self.table.is_none() {
-            return Err("new weapons, armor and Ashes of War can't be added to this save".into());
+            return Err(problem!(CantAdd, "new weapons, armor and Ashes of War can't be added to this save").into());
         }
         if name != row.orig_name && row.stays() {
             return Err(format!("{} can't be swapped for something else", row.orig_name));
@@ -1258,20 +1258,20 @@ impl Inventory {
                 let name = v.as_str().unwrap_or(EMPTY);
                 let now = Self::get(row, view, 0).and_then(Value::as_str).unwrap_or(EMPTY);
                 if name != now && row.kind == Kind::Good && row.list < 2 && self.spells.iter().any(|s| now != EMPTY && view.pointer(&s.ptr).and_then(Value::as_str) == Some(now)) {
-                    return Err(format!("\u{201C}{now}\u{201D} is memorised \u{2014} take it out of its memory slot first"));
+                    return Err(problem!(InUse, fmt "\u{201C}{now}\u{201D} is memorised \u{2014} take it out of its memory slot first"));
                 }
                 if name != now && row.list < 2 && self.extras.iter().any(|e| matches!(e.kind, Setting::Tear | Setting::GreatRune) && now != EMPTY && view.pointer(&e.ptr).and_then(Value::as_str) == Some(now)) {
-                    return Err(format!("\u{201C}{now}\u{201D} is in use \u{2014} take it off first"));
+                    return Err(problem!(InUse, fmt "\u{201C}{now}\u{201D} is in use \u{2014} take it off first"));
                 }
                 if row.kind == Kind::Ash && name != now && self.fitted(now, view) >= self.rows.iter().filter(|r| r.kind == Kind::Ash && Self::get(r, view, 0).and_then(Value::as_str) == Some(now)).count() && now != EMPTY {
-                    return Err(format!("\u{201C}{now}\u{201D} is on a weapon \u{2014} take it off first"));
+                    return Err(problem!(InUse, fmt "\u{201C}{now}\u{201D} is on a weapon \u{2014} take it off first"));
                 }
                 if name != now && self.worn_by(row, view).is_some() {
-                    return Err(format!("\u{201C}{now}\u{201D} is equipped \u{2014} pick something else for that equipment slot first"));
+                    return Err(problem!(InUse, fmt "\u{201C}{now}\u{201D} is equipped \u{2014} pick something else for that equipment slot first"));
                 }
                 if name != EMPTY && name != now {
                     if let Some(&l) = self.elsewhere(row, view).get(name) {
-                        return Err(format!("{} already has {name} \u{2014} change its quantity instead", self.lists[l].section));
+                        return Err(problem!(AlreadyThere, fmt "{} already has {name} \u{2014} change its quantity instead", self.lists[l].section));
                     }
                 }
                 if name != EMPTY && name != row.orig_name {
@@ -1287,7 +1287,7 @@ impl Inventory {
                     return Ok(());
                 }
                 if row.handle == Some(GOOD | TALISMAN_POUCH) && v.as_u64().is_some_and(|n| n < row.orig_qty.into()) {
-                    return Err("talisman slots can't be taken away".into());
+                    return Err(problem!(CantRemove, "talisman slots can't be taken away").into());
                 }
                 match self.room(row, name, view) {
                     (max, Some(c)) if v.as_u64().is_some_and(|n| n > max.max(1) as u64) => Err(format!("you have {c} for {max} of these")),
@@ -1306,7 +1306,7 @@ impl Inventory {
             4 => {
                 let now = Self::get(row, view, 4);
                 if Some(v) != now && !self.ashes_for(row, view).iter().any(|a| Some(a.as_str()) == v.as_str()) {
-                    return Err("that Ash of War doesn't fit this weapon, or none is free".into());
+                    return Err(problem!(WrongPlace, "that Ash of War doesn't fit this weapon, or none is free").into());
                 }
                 if Some(v) != now && self.table.is_none() {
                     return Err("Ashes of War can't be changed on this save".into());
@@ -1522,7 +1522,7 @@ impl Inventory {
                 let (id, second) = if name == EMPTY {
                     (u32::MAX, 0)
                 } else {
-                    let id = Self::id_of(Kind::Good, name).filter(|&id| is_spell(id)).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't an Elden Ring spell"))?;
+                    let id = Self::id_of(Kind::Good, name).filter(|&id| is_spell(id)).ok_or_else(|| problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't an Elden Ring spell"))?;
                     (id, u32::MAX)
                 };
                 put32(out, s.at, id);
@@ -1632,7 +1632,7 @@ impl Inventory {
             let Some(id) = Self::id_of(Kind::Good, name) else { continue };
             let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| le32_or_0(out, l.start + k * ENTRY) == GOOD | id));
             if !carried && (e.orig != *name || self.carried(|i| i == id).is_some()) {
-                return Err(format!("\u{201C}{name}\u{201D} is in use \u{2014} take it off before removing it"));
+                return Err(problem!(InUse, fmt "\u{201C}{name}\u{201D} is in use \u{2014} take it off before removing it"));
             }
             if self.extras.iter().any(|o| o.kind == e.kind && o.ptr != e.ptr && view.pointer(&o.ptr) == Some(&Value::from(name)) && (e.orig != *name || o.orig != *name)) {
                 return Err(format!("\u{201C}{name}\u{201D} is in both tear slots \u{2014} pick another"));
@@ -1643,7 +1643,7 @@ impl Inventory {
             let Some(id) = Self::id_of(Kind::Good, name).filter(|_| self.known_spells.iter().any(|k| k == name)) else { continue };
             let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| le32_or_0(out, l.start + k * ENTRY) == GOOD | id));
             if !carried {
-                return Err(format!("\u{201C}{name}\u{201D} is memorised \u{2014} take it out of its memory slot before removing it"));
+                return Err(problem!(InUse, fmt "\u{201C}{name}\u{201D} is memorised \u{2014} take it out of its memory slot before removing it"));
             }
         }
         // Last, the two sections that change length, the later one first. The slot keeps its
@@ -1655,7 +1655,7 @@ impl Inventory {
         if let Some(t) = table {
             let was = self.table.as_ref().map_or(0, |t| t.len);
             if t.len() > was + spare {
-                return Err("there's no room left in this save for more weapons and armor".into());
+                return Err(problem!(NoRoom, "there's no room left in this save for more weapons and armor").into());
             }
             spare = spare + was - t.len();
             vigor = vigor + t.len() - was;
@@ -1681,7 +1681,7 @@ impl Inventory {
     }
 
     fn write_setting(&self, out: &mut [u8], e: &Extra, view: &Value) -> Result<(), String> {
-        let v = view.pointer(&e.ptr).ok_or("unknown value")?;
+        let v = view.pointer(&e.ptr).ok_or(problem!(NotInGame))?;
         self.check_extra(e, v)?;
         let n = v.as_u64().unwrap_or(0) as u8;
         let id = v.as_str().filter(|n| *n != EMPTY).and_then(|n| Self::id_of(Kind::Good, n));
@@ -1734,7 +1734,7 @@ impl Inventory {
             (Some(_), Some(g)) if name == row.orig_name && row.kind == Kind::Weapon => g.id - g.id % 10_000,
             (Some(_), Some(g)) if name == row.orig_name => return Ok(Some(g.id)),
             (Some(h), None) if name == row.orig_name => h & 0x0FFF_FFFF,
-            _ => Self::id_of(row.kind, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't an Elden Ring {}", kind_word(row.kind).to_lowercase()))?,
+            _ => Self::id_of(row.kind, name).ok_or_else(|| problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't an Elden Ring {}", kind_word(row.kind).to_lowercase()))?,
         };
         Ok(Some(match row.kind {
             Kind::Weapon => {
@@ -1753,7 +1753,7 @@ impl Inventory {
         let l = &self.lists[row.list];
         if (0..l.cap).filter(|k| le32_or_0(d, l.start + k * ENTRY) == handle).count() > 1 {
             let name = names(row.kind).name(handle & 0x0FFF_FFFF, kind_word(row.kind));
-            return Err(format!("{} already has {name} \u{2014} change its quantity instead", l.section));
+            return Err(problem!(AlreadyThere, fmt "{} already has {name} \u{2014} change its quantity instead", l.section));
         }
         Ok(())
     }
@@ -1784,7 +1784,7 @@ impl Inventory {
                 Kind::Talisman => TALISMAN | id,
                 k => {
                     let e = entries.as_mut().ok_or(NOT_UNDERSTOOD)?;
-                    let index = (0..GA_COUNT as u32).find(|i| !used.contains(i)).ok_or("the item table is full")?;
+                    let index = (0..GA_COUNT as u32).find(|i| !used.contains(i)).ok_or(problem!(NoRoom, "the item table is full"))?;
                     used.insert(index);
                     let h = part
                         | index
@@ -1806,7 +1806,7 @@ impl Inventory {
             let held: BTreeSet<usize> = self.rows.iter().filter(|r| r.handle.is_some()).map(|r| r.off).collect();
             let free = |k: &usize| le32_or_0(out, l.start + k * ENTRY) == 0 && !held.contains(&(l.start + k * ENTRY));
             let after = (0..l.cap).rfind(|k| !free(k)).map_or(0, |k| k + 1);
-            let slot = (after..l.cap).chain(0..after).find(free).ok_or_else(|| format!("{} is full", l.section))?;
+            let slot = (after..l.cap).chain(0..after).find(free).ok_or_else(|| problem!(NoRoom, fmt "{} is full", l.section))?;
             let (equip, order) = (le32_or_0(out, l.next_at), le32_or_0(out, l.next_at + 4));
             let o = l.start + slot * ENTRY;
             put32(out, o, handle);
@@ -2135,7 +2135,7 @@ impl Inventory {
         if name == EMPTY {
             return Err("this slot can't be emptied here: pick something else for it".into());
         }
-        Err(format!("\u{201C}{name}\u{201D} can't go in this slot, or it's in use in another one"))
+        Err(problem!(WrongPlace, fmt "\u{201C}{name}\u{201D} can't go in this slot, or it's in use in another one"))
     }
 
     /// Writes the equipment slots that changed, and those whose weapon changed its level or affinity.
@@ -2154,7 +2154,7 @@ impl Inventory {
             } else {
                 let row = self.worn_row(w, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't among the items"))?;
                 if Self::get(row, view, 0).and_then(Value::as_str) != Some(&row.orig_name) {
-                    return Err(format!("\u{201C}{name}\u{201D} is equipped \u{2014} pick something else for that equipment slot first"));
+                    return Err(problem!(InUse, fmt "\u{201C}{name}\u{201D} is equipped \u{2014} pick something else for that equipment slot first"));
                 }
                 if self.worn.iter().any(|o| o.place != w.place && self.worn_row(o, Self::worn_name(o, view)).is_some_and(|r| r.off == row.off)) {
                     return Err(format!("\u{201C}{name}\u{201D} is in two equipment slots"));

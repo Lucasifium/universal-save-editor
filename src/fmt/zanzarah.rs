@@ -54,7 +54,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
-    fill(&mut b, d).filter(|_| looks(d) && !b.is_empty()).ok_or("not a Zanzarah save")?;
+    fill(&mut b, d).filter(|_| looks(d) && !b.is_empty()).ok_or(problem!(OtherFile, "not a Zanzarah save"))?;
     Ok(b.finish("Zanzarah save", Checksum::None))
 }
 

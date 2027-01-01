@@ -43,12 +43,12 @@ fn get<'a>(doc: &'a Document, path: &[Seg]) -> Option<&'a Bson> {
 
 fn convert(orig: &Bson, v: &Value) -> Result<Bson, String> {
     Ok(match orig {
-        Bson::Boolean(_) => Bson::Boolean(v.as_bool().ok_or("must be on/off")?),
-        Bson::String(_) => Bson::String(v.as_str().ok_or("must be text")?.to_string()),
-        Bson::Double(_) => Bson::Double(v.as_f64().ok_or("must be a number")?),
+        Bson::Boolean(_) => Bson::Boolean(v.as_bool().ok_or(problem!(OnOff))?),
+        Bson::String(_) => Bson::String(v.as_str().ok_or(problem!(Text))?.to_string()),
+        Bson::Double(_) => Bson::Double(v.as_f64().ok_or(problem!(Number))?),
         Bson::Int32(_) => Bson::Int32(int_in(v, i32::MIN as i128, i32::MAX as i128, "this number")? as i32),
         Bson::Int64(_) => Bson::Int64(int_in(v, i64::MIN as i128, i64::MAX as i128, "this number")? as i64),
-        _ => return Err("this value can't be edited".into()),
+        _ => return Err(problem!(Fixed).into()),
     })
 }
 
@@ -59,7 +59,7 @@ impl Backend for BsonBackend {
         }
         let mut doc = self.doc.clone();
         for (id, v) in changes {
-            let slot = get_mut(&mut doc, &self.paths[*id]).ok_or("couldn't locate an edited value")?;
+            let slot = get_mut(&mut doc, &self.paths[*id]).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             *slot = convert(slot, v)?;
         }
         let mut out = Vec::new();
@@ -68,7 +68,7 @@ impl Backend for BsonBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        convert(get(&self.doc, &self.paths[leaf]).ok_or("missing value")?, v).map(|_| ())
+        convert(get(&self.doc, &self.paths[leaf]).ok_or(problem!(Lost, "missing value"))?, v).map(|_| ())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -140,7 +140,7 @@ fn too_deep(d: &bson::RawDocument, depth: usize) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if bson::RawDocument::from_bytes(d).is_ok_and(|r| too_deep(r, 0)) {
-        return Err("nested too deeply".into());
+        return Err(problem!(Layout, "nested too deeply").into());
     }
     let doc = Document::from_reader(&mut std::io::Cursor::new(d)).map_err(|e| e.to_string())?;
     if doc.is_empty() {

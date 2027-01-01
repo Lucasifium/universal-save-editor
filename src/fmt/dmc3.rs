@@ -76,7 +76,7 @@ const ITEMS: [(&str, usize, i64); 9] = [
 const STYLES: [&str; 6] = ["Swordmaster", "Gunslinger", "Trickster", "Royalguard", "Quicksilver", "Doppelganger"];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Shape { weapons, health, levels, experience, record, .. } = shape(d).filter(|_| looks(d)).ok_or("not a Devil May Cry 3 save")?;
+    let Shape { weapons, health, levels, experience, record, .. } = shape(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Devil May Cry 3 save"))?;
     let mut b = Builder::new(d);
     for (n, at) in slots(d) {
         let slot = format!("Slot {n}");

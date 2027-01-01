@@ -64,7 +64,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let d = unpack(file).ok_or("not a Dune save")?;
+    let d = unpack(file).ok_or(problem!(OtherFile, "not a Dune save"))?;
     let mut b = Builder::new(&d);
     b.inside(file, |outer, inner| if unpack(outer).as_deref() == Some(inner) { outer.to_vec() } else { pack(inner) });
     b.ranged(&["Stock", "Spice (tens of kg)"], SPICE, Kind::U16, 0, 65_535);

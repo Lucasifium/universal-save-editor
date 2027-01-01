@@ -82,7 +82,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (p, steps) = unpack(d).ok_or("not a Dynasty Warriors 7 save")?;
+    let (p, steps) = unpack(d).ok_or(problem!(OtherFile, "not a Dynasty Warriors 7 save"))?;
     let mut b = Builder::new(&p);
     // The file holds the army and the officers a second time further on. Where that copy has
     // the same number, it is written too, so the two stay in step.

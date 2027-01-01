@@ -30,9 +30,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Psychonauts 2 save".into());
+        return Err(problem!(OtherFile, "not a Psychonauts 2 save").into());
     }
-    read(d).ok_or_else(|| "Raz's items could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "Raz's items could not be read").into())
 }
 
 /// Every item's name without its folders, and where its count is.

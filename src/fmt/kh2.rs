@@ -90,9 +90,9 @@ fn magic(base: &str) -> Vec<(String, u64)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Kingdom Hearts II save".into());
+        return Err(problem!(OtherFile, "not a Kingdom Hearts II save").into());
     }
-    let r = Region::of(d).ok_or("not a Kingdom Hearts II save")?;
+    let r = Region::of(d).ok_or(problem!(OtherFile, "not a Kingdom Hearts II save"))?;
     let mut b = Builder::new(d);
     let mut modes = opts(&[("Beginner Mode", 0), ("Standard Mode", 1), ("Proud Mode", 2)]);
     if r == Region::FinalMix {

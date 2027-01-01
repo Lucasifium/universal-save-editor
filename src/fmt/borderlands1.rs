@@ -163,7 +163,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Borderlands save".into());
+        return Err(problem!(OtherFile, "not a Borderlands save").into());
     }
     let bad = || "unexpected Borderlands save layout".to_string();
     let (class, mut p) = string(d, 15).ok_or_else(bad)?;

@@ -155,10 +155,10 @@ fn read(d: &[u8]) -> Option<Vec<Var>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let vars = read(d).ok_or("not a Gothic save data file")?;
+    let vars = read(d).ok_or(problem!(OtherFile, "not a Gothic save data file"))?;
     // Both games keep the chapter in KAPITEL; other ZenGin files don't have it.
     if !vars.iter().any(|v| v.name == "KAPITEL") {
-        return Err("not a Gothic save data file".into());
+        return Err(problem!(OtherFile, "not a Gothic save data file").into());
     }
     let mut b = Builder::new(d);
     let mut seen: HashMap<String, usize> = HashMap::new();
@@ -175,7 +175,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[group, &label], v.at, Kind::I32, i64::from(i32::MIN), i64::from(i32::MAX));
     }
     if b.is_empty() {
-        return Err("no variables".into());
+        return Err(problem!(Missing, "no variables").into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("The script variables of the save (chapter, quest and story flags) and the dialogue flags. Attributes and items are in WORLD.SAV, which is not covered.")))
 }

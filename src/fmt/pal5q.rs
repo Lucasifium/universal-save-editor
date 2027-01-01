@@ -40,7 +40,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Sword and Fairy 5 Prequel save.".into());
+        return Err(problem!(OtherFile, "Not a Sword and Fairy 5 Prequel save").into());
     }
     let mut b = Builder::new(d);
     let people = people(d);

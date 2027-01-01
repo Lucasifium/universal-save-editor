@@ -72,11 +72,11 @@ fn block(text: &str, name: &str) -> Option<Range<usize>> {
 
 fn put(text: &mut String, name: &str, now: &str) -> Result<(), String> {
     if name == SOULS {
-        let at = value(text, head(text), SOULS, 'i').ok_or("The souls aren't in the save any more")?;
+        let at = value(text, head(text), SOULS, 'i').ok_or(problem!(Lost, "The souls aren't in the save any more"))?;
         text.replace_range(at, now);
         return Ok(());
     }
-    let bought = block(text, BOUGHT).ok_or("The skills aren't in the save any more")?;
+    let bought = block(text, BOUGHT).ok_or(problem!(Lost, "The skills aren't in the save any more"))?;
     let line = value(text, bought.clone(), name, 'b');
     // A skill that was never bought has no line, so unlearning one takes its line out.
     if now != "true" {
@@ -101,7 +101,7 @@ fn put(text: &mut String, name: &str, now: &str) -> Result<(), String> {
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let mut text = String::from_utf8(std::mem::take(d)).map_err(|_| "This save isn't plain text")?;
+    let mut text = String::from_utf8(std::mem::take(d)).map_err(|_| problem!(Encoding, "This save isn't plain text"))?;
     for (name, now) in changes {
         put(&mut text, name, now)?;
     }
@@ -110,7 +110,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "This save has a layout that is not known yet.".into())
+    read(d).ok_or_else(|| problem!(Layout, "This save has a layout that is not known yet").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

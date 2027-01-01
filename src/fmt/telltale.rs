@@ -158,7 +158,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (m, found) = open(d).ok_or("This save has no story values with a known name.")?;
+    let (m, found) = open(d).ok_or(problem!(Missing, "This save has no story values with a known name"))?;
     let mut b = Builder::new(&m);
     b.inside(d, put);
     let place = |l: &[(u64, usize)], name: &str| l.iter().find(|f| f.0 == key(name)).map(|f| f.1);

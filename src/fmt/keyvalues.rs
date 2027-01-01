@@ -43,7 +43,7 @@ impl Backend for Kv {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let Some(s) = v.as_str() else { return Ok(()) };
         if s.contains(['\n', '\r']) {
-            return Err("this value can't contain line breaks".into());
+            return Err(problem!(Letters, "this value can't contain line breaks").into());
         }
         if self.leaves[leaf].quoted {
             if s.contains('"') || s.ends_with('\\') {

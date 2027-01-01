@@ -78,10 +78,10 @@ impl Bag {
     }
     /// Puts `n` of an item in the first empty place that isn't in `taken`.
     fn add(self, d: &mut [u8], id: u16, n: u16, taken: &[u16]) -> Result<usize, String> {
-        let (i, at) = self.places().enumerate().find(|(i, at)| d[at + 0x10] == 0 && !taken.contains(&(*i as u16))).ok_or("The bag has no free slot.")?;
+        let (i, at) = self.places().enumerate().find(|(i, at)| d[at + 0x10] == 0 && !taken.contains(&(*i as u16))).ok_or(problem!(NoRoom, "The bag has no free slot"))?;
         let counter = SERIALS + 4 * usize::from(self.kind);
         let last = self.places().filter(|at| d[at + 0x10] != 0).map(|at| le32(d, at + 0xc)).max().unwrap_or(0).max(le32(d, counter));
-        let serial = last.checked_add(1).ok_or("The bag has no free slot.")?;
+        let serial = last.checked_add(1).ok_or(problem!(NoRoom, "The bag has no free slot"))?;
         put32(d, counter, serial);
         d[at..at + self.size].fill(0);
         for (k, v) in [i as u16, self.kind, id, self.kind, n].into_iter().enumerate() {
@@ -297,7 +297,7 @@ impl Build {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let layout = Layout::of(d).filter(|l| l.fits(d)).ok_or("not a Xenoblade Chronicles: Definitive Edition save")?;
+    let layout = Layout::of(d).filter(|l| l.fits(d)).ok_or(problem!(OtherFile, "not a Xenoblade Chronicles: Definitive Edition save"))?;
     let mut b = Build::default();
     let mut root = Map::new();
     let mut m = Map::new();

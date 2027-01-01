@@ -72,7 +72,7 @@ const Y5_CHARS: [(&str, usize, usize); 5] = [
 ];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Some(w) = which(d) else { return Err("not a Yakuza 3, 4 or 5 Remastered save".into()) };
+    let Some(w) = which(d) else { return Err(problem!(OtherFile, "not a Yakuza 3, 4 or 5 Remastered save").into()) };
     let mut b = Builder::new(d);
     match w {
         Which::Y3 => {

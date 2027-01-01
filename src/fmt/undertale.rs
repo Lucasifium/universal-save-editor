@@ -95,14 +95,14 @@ fn num_text(v: &Value) -> Result<String, String> {
             if let Some(i) = n.as_i64() {
                 return Ok(i.to_string());
             }
-            n.as_f64().ok_or("not a number")?
+            n.as_f64().ok_or(problem!(Number))?
         }
         Value::Bool(b) => return Ok(i64::from(*b).to_string()),
         Value::String(s) if numeric(s.trim()) => s.trim().parse::<f64>().map_err(|e| e.to_string())?,
-        _ => return Err("must be a number".into()),
+        _ => return Err(problem!(Number).into()),
     };
     if !f.is_finite() {
-        return Err("must be a number".into());
+        return Err(problem!(Number).into());
     }
     Ok(if f.fract() == 0.0 && f.abs() < 9.0e15 { (f as i64).to_string() } else { format!("{f}") })
 }
@@ -120,10 +120,10 @@ impl LineBackend {
         match &self.leaves[leaf].kind {
             Kind::Num => num_text(v),
             Kind::Text => match v {
-                Value::String(s) if s.contains(['\n', '\r']) => Err("can't contain line breaks".into()),
+                Value::String(s) if s.contains(['\n', '\r']) => Err(problem!(Letters, "can't contain line breaks").into()),
                 Value::String(s) => Ok(s.clone()),
                 Value::Number(n) => Ok(n.to_string()),
-                _ => Err("must be text".into()),
+                _ => Err(problem!(Text).into()),
             },
             Kind::Named(list) => match v {
                 Value::String(s) => match list.iter().find(|e| e.1 == *s) {
@@ -266,12 +266,12 @@ pub const DELTARUNE_LATER: &str = "Deltarune save (Chapter 2 or later)";
 /// Undertale `file0` / `file9` / `file8`: 549 lines.
 pub fn parse_undertale(text: &str) -> Result<TreeDoc, String> {
     if line_count(text) != 549 || !text.contains('\r') {
-        return Err("not an Undertale save".into());
+        return Err(problem!(OtherFile, "not an Undertale save").into());
     }
     let mut d = Doc::new(text);
     // Stats, inventory, equipment, room and time are all numbers; LV is 1 to 20.
     if !(2..=30).chain([548, 549]).all(|l| numeric(d.get(l))) || !d.get(2).parse::<f64>().is_ok_and(|lv| (1.0..=20.0).contains(&lv)) {
-        return Err("not an Undertale save".into());
+        return Err(problem!(OtherFile, "not an Undertale save").into());
     }
     let c = "Character";
     d.add(c, "Name", 1, Kind::Text);
@@ -336,11 +336,11 @@ pub fn parse_deltarune(text: &str) -> Result<TreeDoc, String> {
     let ch1 = match n {
         10318 => true,
         3055 => false,
-        _ => return Err("not a Deltarune save".into()),
+        _ => return Err(problem!(OtherFile, "not a Deltarune save").into()),
     };
     let mut d = Doc::new(text);
     if !text.contains('\r') || !(8..=16).chain([n - 2, n - 1, n]).all(|l| numeric(d.get(l))) {
-        return Err("not a Deltarune save".into());
+        return Err(problem!(OtherFile, "not a Deltarune save").into());
     }
     // A character's block: 54 lines in Chapter 1, 62 later; 1 Kris, 2 Susie, 3 Ralsei, 4 Noelle.
     let (block, members) = if ch1 { (54, 3) } else { (62, 4) };

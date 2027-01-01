@@ -221,7 +221,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, value) in changes {
         let p: Vec<&str> = tag.split(':').collect();
         let n = |i: usize| -> usize { p.get(i).and_then(|v| v.parse().ok()).unwrap_or(0) };
-        let v: i64 = value.parse().map_err(|_| "this must be a whole number")?;
+        let v: i64 = value.parse().map_err(|_| problem!(Whole))?;
         let at = n(1);
         match p[0] {
             "l" => {
@@ -364,7 +364,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = GAMES.iter().find(|g| looks(d) && g.magic(d)).ok_or("not a Castlevania save")?;
+    let g = GAMES.iter().find(|g| looks(d) && g.magic(d)).ok_or(problem!(OtherFile, "not a Castlevania save"))?;
     let mut b = Builder::new(d);
     fill(&mut b, g, 0, None, None);
     let checksum = if matches!(g.key, "hod" | "aos") { Checksum::None } else { Checksum::Custom(seal) };
@@ -378,7 +378,7 @@ pub fn looks_collection(d: &[u8]) -> bool {
 pub fn parse_collection(d: &[u8]) -> Result<TreeDoc, String> {
     let images: Vec<_> = unpack(d);
     if !images.iter().any(|(g, _, _, i)| g.any_used(i)) {
-        return Err("no saved game in this Castlevania collection".into());
+        return Err(problem!(Nothing, "no saved game in this Castlevania collection").into());
     }
     let kind = if images.iter().any(|(g, ..)| matches!(g.key, "dos" | "por" | "ooe")) { DOMINUS } else { ADVANCE };
     let inner: Vec<u8> = images.iter().flat_map(|(_, _, _, i)| i.iter().copied()).collect();

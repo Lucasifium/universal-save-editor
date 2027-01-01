@@ -98,10 +98,10 @@ pub fn open(d: &[u8]) -> Option<(Info, Vec<u8>)> {
 
 pub fn pack(info: &Info, data: &[u8]) -> Result<Vec<u8>, String> {
     if !data.starts_with(TAG) {
-        return Err("Not an unpacked Civilization VII save".into());
+        return Err(problem!(Unpack, "Not an unpacked Civilization VII save").into());
     }
-    let hl = u32_at(data, 4).ok_or("short")? as usize;
-    let header = data.get(8..8 + hl).ok_or("short")?;
+    let hl = u32_at(data, 4).ok_or(problem!(CutOff))? as usize;
+    let header = data.get(8..8 + hl).ok_or(problem!(CutOff))?;
     let body = &data[8 + hl..];
     let mut z = Compress::new(Compression::default(), true);
     let mut comp: Vec<u8> = Vec::with_capacity(body.len() / 2 + 1024);
@@ -155,7 +155,7 @@ impl Backend for Civ7Backend {
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
             Some(n) if (0..=MAX).contains(&n) => Ok(()),
-            _ => Err("Must be a whole number between 0 and 8000000".into()),
+            _ => Err("this must be a whole number from 0 to 8000000".into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

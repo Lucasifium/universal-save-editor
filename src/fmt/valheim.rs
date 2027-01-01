@@ -270,7 +270,7 @@ impl R<'_, '_> {
     fn take(&mut self, n: usize) -> Result<usize, String> {
         let at = self.pos;
         if at.saturating_add(n) > self.end {
-            return Err("the character ends early".into());
+            return Err(problem!(CutOff, "the character ends early").into());
         }
         self.pos += n;
         Ok(at)
@@ -296,7 +296,7 @@ impl R<'_, '_> {
                 return if n <= self.end - self.pos { Ok(n) } else { Err("a list in the character is too long".into()) };
             }
         }
-        Err("bad number".into())
+        Err(problem!(Damaged, "bad number").into())
     }
     /// A list of text and number pairs.
     fn dict(&mut self) -> Result<(), String> {
@@ -327,7 +327,7 @@ impl R<'_, '_> {
                 return Ok(String::from_utf8_lossy(&self.b.d[at..at + n]).into_owned());
             }
         }
-        Err("bad text length".into())
+        Err(problem!(Damaged, "bad text length").into())
     }
     /// Text that can be replaced later: what it says and where it is.
     fn string_at(&mut self) -> Result<(String, (usize, usize)), String> {
@@ -367,7 +367,7 @@ fn read_only(d: &[u8], version: i32, why: String) -> TreeDoc {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Valheim character".into());
+        return Err(problem!(OtherFile, "not a Valheim character").into());
     }
     let n = i32_at(d, 0).unwrap() as usize;
     let version = i32_at(d, 4).unwrap();
@@ -542,12 +542,12 @@ fn rebuild(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
     let mut add: [Vec<String>; 4] = Default::default();
     let mut all = [false; 4];
     // Read the layout again from the bytes about to be changed.
-    let n = i32_at(out, 0).filter(|&n| n >= 8).ok_or("not a Valheim character")? as usize;
+    let n = i32_at(out, 0).filter(|&n| n >= 8).ok_or(problem!(OtherFile, "not a Valheim character"))? as usize;
     let version = i32_at(out, 4).unwrap_or(0);
     let snapshot = out.clone();
     let mut b = Builder::new(&snapshot);
     let mut r = R { b: &mut b, pos: 8, end: 4 + n, at: Layout::default() };
-    read_profile(&mut r, version).map_err(|e| format!("The character's layout changed while saving ({e})."))?;
+    read_profile(&mut r, version).map_err(|e| problem!(Moved, fmt "The character's layout changed while saving ({e})"))?;
     let at = r.at;
     let iv = at.inventory.0;
     // What goes where: start, end, new bytes.
@@ -578,11 +578,11 @@ fn rebuild(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
             }
             'K' => skills.extend(rest.parse().ok().map(|id| (id, number())).filter(|k| k.1 > 0)),
             'G' => {
-                let power = POWERS.iter().find(|p| p.1 == name).ok_or("pick a power from the list")?;
+                let power = POWERS.iter().find(|p| p.1 == name).ok_or(problem!(PickOne))?;
                 splices.push((at.power.0, at.power.1, text(power.0)));
             }
-            'B' => splices.push((at.beard.0, at.beard.1, replace(&styles("Beard"), name).ok_or("pick a beard from the list")?)),
-            'H' => splices.push((at.hair.0, at.hair.1, replace(&styles("Hair"), name).ok_or("pick a hair style from the list")?)),
+            'B' => splices.push((at.beard.0, at.beard.1, replace(&styles("Beard"), name).ok_or(problem!(PickOne))?)),
+            'H' => splices.push((at.hair.0, at.hair.1, replace(&styles("Hair"), name).ok_or(problem!(PickOne))?)),
             _ => {}
         }
     }

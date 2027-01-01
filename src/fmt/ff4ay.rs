@@ -116,12 +116,12 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
         let lost = || "This item isn't in the save".to_string();
         let (slot, id) = tag.split_once(':').ok_or_else(lost)?;
         let (slot, id): (usize, u16) = (slot.parse().map_err(|_| lost())?, id.parse().map_err(|_| lost())?);
-        let n: u8 = n.parse().map_err(|_| "This value is out of range")?;
+        let n: u8 = n.parse().map_err(|_| problem!(OutOfRange))?;
         if n == 0 {
             continue;
         }
         let s = &mut d[slot * SLOT..(slot + 1) * SLOT];
-        let free = (0..BAG_LEN).find(|&i| entry(s, i).0 == 0).ok_or("The bag is full")?;
+        let free = (0..BAG_LEN).find(|&i| entry(s, i).0 == 0).ok_or(problem!(NoRoom))?;
         let at = BAG + free * 4;
         s[at..at + 2].copy_from_slice(&id.to_le_bytes());
         s[at + 2] = n;
@@ -131,7 +131,7 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Final Fantasy IV: The After Years save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy IV: The After Years save").into());
     }
     let mut b = Builder::new(d);
     b.inside(d, check);

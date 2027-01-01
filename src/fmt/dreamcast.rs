@@ -55,7 +55,7 @@ pub fn vms_open(d: &[u8], off: usize) -> Vec<u8> {
 }
 
 pub fn vms_close(d: &[u8], off: usize) -> Result<Vec<u8>, String> {
-    let n = vms_span(d, off).ok_or("the VMS header no longer reads (its icon count or size changed)")?;
+    let n = vms_span(d, off).ok_or(problem!(Reread, "the VMS header no longer reads (its icon count or size changed)"))?;
     let mut v = d.to_vec();
     let c = crc(&v, off, n);
     v[off + CRC_AT..off + CRC_AT + 2].copy_from_slice(&c.to_le_bytes());
@@ -84,7 +84,7 @@ pub fn dci_open(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
 
 pub fn dci_close(header: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
     if data.len() != le16(header, 0x18) * BLOCK {
-        return Err("a Dreamcast save keeps its size in whole 512-byte blocks".into());
+        return Err(problem!(SameSize, "a Dreamcast save keeps its size in whole 512-byte blocks").into());
     }
     let mut out = header.to_vec();
     let mut body = data.to_vec();

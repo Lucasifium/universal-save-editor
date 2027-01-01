@@ -31,21 +31,21 @@ pub fn checksum(body: &[u8]) -> u32 {
 /// The save's JSON text and the layout needed to pack it again.
 pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     if !looks(d) {
-        return Err("not a Deathloop save".into());
+        return Err(problem!(OtherFile, "not a Deathloop save").into());
     }
     if u32::from_le_bytes(d[..4].try_into().unwrap()) != checksum(&d[4..]) {
-        return Err("the Deathloop save's checksum doesn't match".into());
+        return Err(problem!(Checksum, "the Deathloop save's checksum doesn't match").into());
     }
     let raw = u32::from_le_bytes(d[0x54..0x58].try_into().unwrap()) as usize;
     if raw == 0 || raw > 256 << 20 {
-        return Err("unexpected size in the Deathloop save".into());
+        return Err(problem!(Layout, "unexpected size in the Deathloop save").into());
     }
-    let out = crate::oodle::decompress(&d[HEAD..], raw).ok_or("Couldn't unpack the save's data (no compression library found)")?;
+    let out = crate::oodle::decompress(&d[HEAD..], raw).ok_or(problem!(Library))?;
     Ok((Layout { mid: d[4..0x54].to_vec() }, out))
 }
 
 pub fn pack(l: &Layout, json: &[u8]) -> Result<Vec<u8>, String> {
-    let packed = crate::oodle::compress(json).ok_or("Couldn't pack the save again (no compression library found)")?;
+    let packed = crate::oodle::compress(json).ok_or(problem!(RepackLibrary))?;
     let mut body = l.mid.clone();
     body.extend((json.len() as u32).to_le_bytes());
     body.extend(packed);

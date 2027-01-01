@@ -42,7 +42,7 @@ fn stacks(d: &[u8]) -> Vec<(usize, &str, i64, i64)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Callisto Protocol save".into());
+        return Err(problem!(OtherFile, "Not a Callisto Protocol save").into());
     }
     let mut b = Builder::new(d);
     let mut seen: HashMap<&str, usize> = HashMap::new();
@@ -72,7 +72,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This Callisto Protocol save has nothing in the inventory".into());
+        return Err(problem!(Nothing, "This Callisto Protocol save has nothing in the inventory").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

@@ -343,7 +343,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<()
     if perks.is_empty() && items.is_empty() {
         return Ok(());
     }
-    let f = frame(out).ok_or("the save no longer reads")?;
+    let f = frame(out).ok_or(problem!(Reread, "the save no longer reads"))?;
     // A form is written as its place in the save's form id array; one the save hasn't
     // met yet goes on the end of that array.
     let mut fids = f.fids.clone();
@@ -354,28 +354,28 @@ fn add(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<()
         });
         let r = i as u32 + 1;
         if r >> 22 != 0 {
-            return Err("the save's form list is full".into());
+            return Err(problem!(NoRoom, "the save's form list is full").into());
         }
         Ok([(r >> 16) as u8, (r >> 8) as u8, r as u8])
     };
     // What each list gets: where, how many bytes there are replaced, and the new ones.
     let mut edits: Vec<(usize, usize, Vec<u8>)> = vec![];
-    let perks_before = if perks.is_empty() { None } else { Some(perk_list(out, &f).ok_or("the perk list wasn't found")?) };
+    let perks_before = if perks.is_empty() { None } else { Some(perk_list(out, &f).ok_or(problem!(Lost, "the perk list wasn't found"))?) };
     if let Some((count_at, width, n)) = perks_before {
         if n + perks.len() > max_perks(width) {
-            return Err("the perk list is full".into());
+            return Err(problem!(NoRoom, "the perk list is full").into());
         }
         let mut new = vec![];
         for form in &perks {
             new.extend(place(*form)?);
             new.extend([0x7C, 1, 0x7C]);
         }
-        edits.push((count_at, width, put_count(n + perks.len(), width).ok_or("the perk list is full")?));
+        edits.push((count_at, width, put_count(n + perks.len(), width).ok_or(problem!(NoRoom, "the perk list is full"))?));
         edits.push((count_at + width + 1 + 6 * n, 0, new));
     }
     let mut stacks = 0;
     if !items.is_empty() {
-        let list = inventory(out, items_from(&f), f.player.at + f.player.len, &f.fids).ok_or("the item list wasn't found")?;
+        let list = inventory(out, items_from(&f), f.player.at + f.player.len, &f.fids).ok_or(problem!(Lost, "the item list wasn't found"))?;
         let mut new = vec![];
         for (form, count) in &items {
             new.extend(place(*form)?);
@@ -385,7 +385,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<()
         }
         stacks = list.stacks.len() + items.len();
         let width = [1, 2, 4, 4][(out[list.count_at] & 3) as usize];
-        edits.push((list.count_at, width, put_count(stacks, width).ok_or("the item list is full")?));
+        edits.push((list.count_at, width, put_count(stacks, width).ok_or(problem!(NoRoom, "the item list is full"))?));
         edits.push((list.end, 0, new));
     }
     let head = f.player.head;
@@ -398,7 +398,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<()
         _ => len <= u32::MAX as usize,
     };
     if !fits {
-        return Err("the player's record has no room".into());
+        return Err(problem!(NoRoom, "the player's record has no room").into());
     }
     // The last place first, so the earlier ones stay where they were found.
     edits.sort_by_key(|e| std::cmp::Reverse(e.0));
@@ -414,7 +414,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<()
     // after it and the second block of global data.
     for i in [0, 1, 4] {
         let o = f.table + 4 * i;
-        let v = u32_at(out, o).ok_or("the save no longer reads")? as usize;
+        let v = u32_at(out, o).ok_or(problem!(Reread, "the save no longer reads"))? as usize;
         if v > head {
             out[o..o + 4].copy_from_slice(&((v + grow) as u32).to_le_bytes());
         }
@@ -423,28 +423,28 @@ fn add(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<()
     // table behind it moved along.
     let extra: Vec<u8> = fids[f.fids.len()..].iter().flat_map(|x| x.to_le_bytes()).collect();
     if !extra.is_empty() {
-        let array = u32_at(out, f.table).ok_or("the save no longer reads")? as usize;
+        let array = u32_at(out, f.table).ok_or(problem!(Reread, "the save no longer reads"))? as usize;
         let end = array + 4 + 4 * f.fids.len();
         if u32_at(out, array) != Some(f.fids.len() as u32) || end > out.len() {
-            return Err("the save's form list wasn't found".into());
+            return Err(problem!(Lost, "the save's form list wasn't found").into());
         }
         out[array..array + 4].copy_from_slice(&(fids.len() as u32).to_le_bytes());
         let o = f.table + 4;
-        let v = u32_at(out, o).ok_or("the save no longer reads")? as usize;
+        let v = u32_at(out, o).ok_or(problem!(Reread, "the save no longer reads"))? as usize;
         if v >= end {
             out[o..o + 4].copy_from_slice(&((v + extra.len()) as u32).to_le_bytes());
         }
         out.splice(end..end, extra);
     }
     // Both lists have to read back with what was added.
-    let again = frame(out).ok_or("the save doesn't read after adding to it")?;
+    let again = frame(out).ok_or(problem!(Reread, "the save doesn't read after adding to it"))?;
     if let Some((_, w, n)) = perks_before {
         if !perk_list(out, &again).is_some_and(|(_, w2, m)| w2 == w && m == n + perks.len()) {
-            return Err("the perk list doesn't read after adding the perks".into());
+            return Err(problem!(Reread, "the perk list doesn't read after adding the perks").into());
         }
     }
     if !items.is_empty() && !inventory(out, items_from(&again), again.player.at + again.player.len, &again.fids).is_some_and(|l| l.stacks.len() == stacks) {
-        return Err("the item list doesn't read after adding the items".into());
+        return Err(problem!(Reread, "the item list doesn't read after adding the items").into());
     }
     Ok(())
 }
@@ -464,7 +464,7 @@ struct Record {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    parse_inner(d).ok_or_else(|| "not a readable Fallout 3 / New Vegas save".to_string())
+    parse_inner(d).ok_or_else(|| problem!(OtherFile, "not a readable Fallout 3 / New Vegas save").to_string())
 }
 
 /// What both reading and the perk step need from a save: the header's facts, the plugin

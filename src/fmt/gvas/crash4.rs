@@ -159,14 +159,14 @@ impl Rules for Counted {
     fn check(&self, ptr: &str, v: &Value, _: &Value) -> Result<(), String> {
         let text = v.as_str().unwrap_or("");
         if ptr == LIVES && !text.parse::<i64>().is_ok_and(|n| (0..=MOST).contains(&n) && n.to_string() == text) {
-            return Err(format!("must be between 0 and {MOST}"));
+            return Err(format!("this must be a number from 0 to {MOST}"));
         }
         if ptr.starts_with("/Skins/") && !matches!(text, "Locked" | "UNLOCKED") {
             return Err("must be Locked or UNLOCKED".into());
         }
         // Every text of the game is a plain word, and an empty one would be the number 0.
         if v.is_string() && (text.is_empty() || !text.bytes().all(plain)) {
-            return Err("must be plain letters and digits".into());
+            return Err(problem!(Letters, "must be plain letters and digits").into());
         }
         Ok(())
     }

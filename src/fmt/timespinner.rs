@@ -299,7 +299,7 @@ fn section(text: &str, list: &str) -> Option<(usize, usize)> {
 
 /// Puts new `<Item />` lines at the end of a list, laid out like the rest of the file.
 fn append(text: &mut String, list: &str, lines: &[String]) -> Result<(), String> {
-    let (start, end) = section(text, list).ok_or("the inventory isn't laid out as expected")?;
+    let (start, end) = section(text, list).ok_or(problem!(Layout, "the inventory isn't laid out as expected"))?;
     let line = text[..start].rfind('\n').map_or(0, |n| n + 1);
     let indent = text[line..start].to_string();
     let nl = match (line, text[..line].ends_with("\r\n")) {
@@ -322,16 +322,16 @@ fn append(text: &mut String, list: &str, lines: &[String]) -> Result<(), String>
 
 impl Additions for Adds {
     fn check(&self, _n: usize, v: &Value) -> Result<(), String> {
-        v.as_bool().map(|_| ()).ok_or_else(|| "must be on/off".into())
+        v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into())
     }
 
     fn write(&self, file: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
-        let mut text = String::from_utf8(file).map_err(|_| "this save isn't UTF-8 text")?;
+        let mut text = String::from_utf8(file).map_err(|_| problem!(Encoding, "this save isn't UTF-8 text"))?;
         let (on_orbs, new): (Vec<&Add>, Vec<&Add>) = self.ticked(changes).partition(|a| a.on_orb());
         for add in on_orbs {
-            let (start, end) = section(&text, add.list).ok_or("the inventory isn't laid out as expected")?;
+            let (start, end) = section(&text, add.list).ok_or(problem!(Layout, "the inventory isn't laid out as expected"))?;
             let key = format!("<Item Key=\"{}\"", add.key);
-            let at = start + text[start..end].find(&key).ok_or("this orb isn't laid out as expected")? + key.len();
+            let at = start + text[start..end].find(&key).ok_or(problem!(Layout, "this orb isn't laid out as expected"))? + key.len();
             text.insert_str(at, &format!(" {}=\"True\"", add.attr));
         }
         for list in ["Orbs", "Familiars", "Relics", "UseItems", "Equipment"] {

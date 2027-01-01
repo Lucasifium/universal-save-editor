@@ -6,6 +6,8 @@
 - The reminder to close the game now appears once, when you save, instead of at the top of every game.
 - Numbers from 1,000 up have their digits grouped everywhere. Years stay as they are.
 - In a list, either every number has − and + buttons or none has, and the filter box appears only on lists of 15 rows or more.
+- Error messages are now in your language. They say what you can do next, and what the editor found wrong in the file follows under "Details".
+- A save packed with a game's own compression library, such as one from Atomic Heart or Palworld, no longer opens as raw bytes when that library isn't found. The editor says which file is missing and where your games keep it, and lets you choose it. Final Fantasy XVI saves without the game, and Animal Crossing: New Horizons saves without their header file, work the same way.
 - The buttons have the same icons on Windows, Linux, macOS, Android and in the browser. Before, only Windows had them.
 - The toolbar stays on one line in a small window: Save manager and Close save move into a menu, and a long file name is shortened in the middle.
 - New High contrast theme, in Preferences and the View menu.

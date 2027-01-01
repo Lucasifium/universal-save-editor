@@ -62,7 +62,7 @@ impl Backend for KspBackend {
     }
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) {
-            return Err("A value can't contain a line break".into());
+            return Err(problem!(Letters, "A value can't contain a line break").into());
         }
         Ok(())
     }
@@ -81,7 +81,7 @@ pub fn looks(text: &str) -> bool {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if text.starts_with('\u{feff}') || !looks(text) {
-        return Err("not a ConfigNode file".into());
+        return Err(problem!(OtherFile, "not a ConfigNode file").into());
     }
     // Split into trimmed lines with their offsets.
     let mut lines: Vec<(usize, &str)> = vec![];
@@ -106,7 +106,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         if t == "{" {
             let head = pending.take().ok_or("a { with no node name")?;
             if stack.len() >= 200 {
-                return Err("nested too deeply".into());
+                return Err(problem!(Layout, "nested too deeply").into());
             }
             stack.push(Node { head, items: vec![] });
             continue;
@@ -138,7 +138,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         }
     }
     if !stack.is_empty() {
-        return Err("a node is not closed".into());
+        return Err(problem!(Damaged, "a node is not closed").into());
     }
     let mut editable = HashMap::new();
     let mut map = Map::new();

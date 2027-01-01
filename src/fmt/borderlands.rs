@@ -257,7 +257,7 @@ pub fn pack_like(original: &[u8], inner: &[u8]) -> Result<Vec<u8>, String> {
 /// The file for a WSG blob: LZO1X, size, SHA-1.
 pub fn pack(inner: &[u8]) -> Result<Vec<u8>, String> {
     if inner.len() > BLOCK {
-        return Err("this character's data is too big for one LZO block (not supported)".into());
+        return Err(problem!(WontFit, "this character's data is too big for one LZO block (not supported)").into());
     }
     let packed = lzokay_native::compress(inner).map_err(|e| format!("LZO: {e:?}"))?;
     let mut out = vec![0u8; 20];
@@ -393,22 +393,22 @@ fn huff_encode(d: &[u8]) -> Vec<u8> {
 /// The character data (protobuf) in a WSG blob, if its CRC matches.
 pub fn decode(d: &[u8]) -> Result<Vec<u8>, String> {
     if !looks(d) {
-        return Err("not a Borderlands character".into());
+        return Err(problem!(OtherFile, "not a Borderlands character").into());
     }
-    let h = header(d).ok_or("unknown save version")?;
+    let h = header(d).ok_or(problem!(Version, "unknown save version"))?;
     if h.len > 64 << 20 {
-        return Err("the character data's size is wrong".into());
+        return Err(problem!(Damaged, "the character data's size is wrong").into());
     }
-    let proto = huff_decode(&d[19..], h.len).ok_or("the character data couldn't be unpacked")?;
+    let proto = huff_decode(&d[19..], h.len).ok_or(problem!(Unpack, "the character data couldn't be unpacked"))?;
     if crc32(&proto) != h.crc {
-        return Err("the character data's checksum doesn't match".into());
+        return Err(problem!(Checksum, "the character data's checksum doesn't match").into());
     }
     Ok(proto)
 }
 
 /// A WSG blob for this character data, in the byte order of `like`.
 fn encode(like: &[u8], proto: &[u8]) -> Result<Vec<u8>, String> {
-    let h = header(like).ok_or("unknown save version")?;
+    let h = header(like).ok_or(problem!(Version, "unknown save version"))?;
     let w = |v: u32| if h.big_endian { v.to_be_bytes() } else { v.to_le_bytes() };
     let body = huff_encode(proto);
     let mut out = vec![0u8; 4];
@@ -565,7 +565,7 @@ pub fn with_level(s: &[u8], level: i64) -> Result<Vec<u8>, String> {
     if !level_editable(s) {
         return Err("this item's level can't be changed".into());
     }
-    let mut plain = bl_serial::decrypt(s).ok_or("unreadable item")?;
+    let mut plain = bl_serial::decrypt(s).ok_or(problem!(Damaged, "unreadable item"))?;
     let at = level_at(s[0] & 0x80 != 0);
     bl_serial::set_bits(&mut plain, at, 7, level as u64);
     bl_serial::set_bits(&mut plain, at + 7, 7, level as u64);
@@ -591,9 +591,9 @@ fn import_serial(rules: GearRules, code: &[u8], n: usize) -> Result<Vec<u8>, Str
     if !(8..=40).contains(&code.len()) {
         return Err("a gear code doesn't have the right length".into());
     }
-    let plain = bl_serial::decrypt(code).ok_or("a gear code couldn't be read")?;
+    let plain = bl_serial::decrypt(code).ok_or(problem!(Damaged, "a gear code couldn't be read"))?;
     if !bl_serial::check_ok(&plain, true) {
-        return Err("a gear code's check doesn't match (is it complete?)".into());
+        return Err(problem!(Damaged, "a gear code's check doesn't match (is it complete?)").into());
     }
     if code[0] & 0x7F != rules.version {
         return Err("a gear code isn't from this game".into());
@@ -669,7 +669,7 @@ struct Bl2Backend {
 }
 
 fn whole(v: &Value) -> Result<i64, String> {
-    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| "expected a whole number".to_string())
+    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| problem!(Whole).to_string())
 }
 
 impl Bl2Backend {
@@ -695,12 +695,12 @@ impl Backend for Bl2Backend {
             return Ok(self.blob.to_vec());
         }
         let proto = self.proto.as_slice();
-        let top = pb::fields(proto).ok_or("the character data couldn't be read")?;
+        let top = pb::fields(proto).ok_or(problem!(Damaged, "the character data couldn't be read"))?;
         let mut patches = Patches::default();
         // A packed list: its span in the message and its values.
         let list = |num: u32| -> Result<((usize, usize), Vec<u64>), String> {
-            let f = pb::first(&top, num).ok_or("missing list")?;
-            Ok(((f.start, f.end), f.bytes().and_then(pb::packed).ok_or("the list couldn't be read")?))
+            let f = pb::first(&top, num).ok_or(problem!(Lost, "missing list"))?;
+            Ok(((f.start, f.end), f.bytes().and_then(pb::packed).ok_or(problem!(Damaged, "the list couldn't be read"))?))
         };
         let mut currency = None;
         let mut market = None;
@@ -728,11 +728,11 @@ impl Backend for Bl2Backend {
             let n = whole(v)?;
             let (lo, hi) = self.range(t);
             if n < lo || n > hi {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
             match t {
                 Target::Int(num) => {
-                    let f = pb::first(&top, *num).ok_or("missing value")?;
+                    let f = pb::first(&top, *num).ok_or(problem!(Lost, "missing value"))?;
                     patches.add(f.start, f.end, pb::int_field(*num, n as u64));
                 }
                 Target::Currency(i) | Target::BlackMarket(i) => {
@@ -794,7 +794,7 @@ impl Backend for Bl2Backend {
             if removed.contains(&(f.num, i)) {
                 patches.add(f.start, f.end, vec![]);
             } else if let Some(s) = levels.get(&(f.num, i)) {
-                let msg = pb::replace(f.bytes().ok_or("unreadable gear")?, 1, &pb::bytes_field(1, s)).ok_or("unreadable gear")?;
+                let msg = pb::replace(f.bytes().ok_or(problem!(Damaged, "unreadable gear"))?, 1, &pb::bytes_field(1, s)).ok_or(problem!(Damaged, "unreadable gear"))?;
                 patches.add(f.start, f.end, pb::bytes_field(f.num, &msg));
             }
         }
@@ -802,8 +802,8 @@ impl Backend for Bl2Backend {
         inserts.append(std::mem::take(&mut patches));
         let mut patches = inserts;
         if slots.iter().any(Option::is_some) {
-            let f = pb::first(&top, 13).ok_or("missing inventory slot data")?;
-            let inner = pb::fields(f.bytes().ok_or("missing inventory slot data")?).ok_or("the inventory slot data couldn't be read")?;
+            let f = pb::first(&top, 13).ok_or(problem!(Lost, "missing inventory slot data"))?;
+            let inner = pb::fields(f.bytes().ok_or(problem!(Lost, "missing inventory slot data"))?).ok_or(problem!(Damaged, "the inventory slot data couldn't be read"))?;
             let body = f.bytes().unwrap();
             let mut out = vec![];
             let mut done = [false; 2];
@@ -844,14 +844,14 @@ impl Backend for Bl2Backend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match &self.targets[leaf] {
-            Target::Remove { .. } => return v.as_bool().map(|_| ()).ok_or_else(|| "expected yes or no".to_string()),
-            Target::AddCodes => return import_codes(self.gear, v.as_str().ok_or("expected text")?).map(|_| ()),
+            Target::Remove { .. } => return v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).to_string()),
+            Target::AddCodes => return import_codes(self.gear, v.as_str().ok_or(problem!(Text))?).map(|_| ()),
             _ => {}
         }
         let n = whole(v)?;
         let (lo, hi) = self.range(&self.targets[leaf]);
         if n < lo || n > hi {
-            return Err(format!("must be between {lo} and {hi}"));
+            return Err(format!("this must be a number from {lo} to {hi}"));
         }
         Ok(())
     }
@@ -906,9 +906,9 @@ pub const KIND_TPS: &str = "Borderlands: The Pre-Sequel character";
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let proto = decode(d)?;
-    let top = pb::fields(&proto).ok_or("the character data couldn't be read")?;
+    let top = pb::fields(&proto).ok_or(problem!(Damaged, "the character data couldn't be read"))?;
     let int = |n: u32| pb::first(&top, n).and_then(|f| f.int());
-    let class_path = pb::first(&top, 1).and_then(|f| f.text()).ok_or("no character class")?;
+    let class_path = pb::first(&top, 1).and_then(|f| f.text()).ok_or(problem!(NoPlayer, "no character class"))?;
     let class_obj = class_path.rsplit('.').next().unwrap_or("").to_string();
     let class = CLASSES.iter().find(|c| c.0.eq_ignore_ascii_case(&class_obj));
     let resources: Vec<(String, Option<f32>, usize)> = pb::all(&top, 11)

@@ -63,7 +63,7 @@ fn ff6_text(b: &[u8]) -> String {
 
 pub fn parse_ct(d: &[u8]) -> Result<TreeDoc, String> {
     if !is_ct(d) {
-        return Err("not a Chrono Trigger (PlayStation) save".into());
+        return Err(problem!(OtherFile, "not a Chrono Trigger (PlayStation) save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
@@ -83,7 +83,7 @@ pub fn parse_ct(d: &[u8]) -> Result<TreeDoc, String> {
 
 pub fn parse_ff6(d: &[u8]) -> Result<TreeDoc, String> {
     if !is_ff6(d) {
-        return Err("not a Final Fantasy VI (PlayStation) save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy VI (PlayStation) save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

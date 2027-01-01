@@ -96,12 +96,12 @@ impl Map {
         // The size of a map is kept in other places too, and an edit never changes it.
         let len = u32_at(&self.original, self.at - 8).unwrap_or(0) as usize;
         if inner.len() != len {
-            return Err("the map can't change its size".into());
+            return Err(problem!(SameSize, "the map can't change its size").into());
         }
         if zlib::inflate_up_to(place, len + 1).as_deref() == Some(inner) {
             return Ok(out);
         }
-        let packed = padded(&zlib::deflate(inner, 9), self.size).or_else(|| padded(&zlib::deflate_small(inner), self.size)).ok_or("the changed map no longer fits its place in the save")?;
+        let packed = padded(&zlib::deflate(inner, 9), self.size).or_else(|| padded(&zlib::deflate_small(inner), self.size)).ok_or(problem!(WontFit, "the changed map no longer fits its place in the save"))?;
         place.copy_from_slice(&packed);
         Ok(out)
     }
@@ -137,7 +137,7 @@ fn player(d: &[u8]) -> Option<Vec<Prop>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let jc = player(d).ok_or("no JC Denton in this file")?;
+    let jc = player(d).ok_or(problem!(Missing, "no JC Denton in this file"))?;
     let mut b = Builder::new(d);
     // The package starts after the map's length.
     let at = |p: &Prop| p.at + 4;

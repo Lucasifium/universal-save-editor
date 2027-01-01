@@ -43,7 +43,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = &d[text(d).ok_or("not a save of this game")?];
+    let raw = &d[text(d).ok_or(problem!(OtherFile, "not a save of this game"))?];
     let mut t = TextValues::new(raw);
     t.inside(d, put);
     let value = |name: &str| {

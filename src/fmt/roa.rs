@@ -63,7 +63,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (game, places) = characters(d).ok_or("not a Realms of Arkania save")?;
+    let (game, places) = characters(d).ok_or(problem!(OtherFile, "not a Realms of Arkania save"))?;
     let mut b = Builder::new(d);
     let mut seen = vec![];
     for r in places {

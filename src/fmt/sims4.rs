@@ -1039,7 +1039,7 @@ fn unique(used: &mut HashSet<String>, label: String, n: usize) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (hs, ss, rs) = read_flat(d).ok_or("damaged Sims 4 data")?;
+    let (hs, ss, rs) = read_flat(d).ok_or(problem!(Damaged, "damaged Sims 4 data"))?;
     let f32_at = |o: usize| f32::from_le_bytes(d[o..o + 4].try_into().unwrap());
     let mut by_house: HashMap<u64, Vec<&FlatSim>> = HashMap::new();
     for s in &ss {
@@ -1166,9 +1166,9 @@ pub fn skill_max(name: &str) -> u8 {
 
 pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let (es, ioff, per) = index(original).ok_or("the package changed")?;
-    let e = es.iter().find(|e| e.ty == SAVE).ok_or("the save data is missing")?;
-    let mut body = save_bytes(original, e).ok_or("the save data can't be read")?;
-    let old = flat_of(&body).ok_or("the save data can't be read")?;
+    let e = es.iter().find(|e| e.ty == SAVE).ok_or(problem!(Missing, "the save data is missing"))?;
+    let mut body = save_bytes(original, e).ok_or(problem!(Damaged, "the save data can't be read"))?;
+    let old = flat_of(&body).ok_or(problem!(Damaged, "the save data can't be read"))?;
     if old == flat {
         return Ok(original.to_vec());
     }
@@ -1176,7 +1176,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let (oh, os, or) = read_flat(&old).ok_or_else(damaged)?;
     let (nh, ns, nr) = read_flat(flat).ok_or_else(damaged)?;
     if oh.len() != nh.len() || os.len() != ns.len() || or.len() != nr.len() {
-        return Err("households and Sims can't be added or removed".into());
+        return Err(problem!(CantAdd, "households and Sims can't be added or removed").into());
     }
     let sims = sims_at(&body).ok_or_else(damaged)?;
     let u32_of = |d: &[u8], o: usize| u32::from_le_bytes(d[o..o + 4].try_into().unwrap());
@@ -1347,8 +1347,8 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
         body = out;
     }
     // Read back: what the new save shows must be what was asked for.
-    let back = flat_of(&body).ok_or("the edited save can't be read back")?;
-    let (bh, bs, br) = read_flat(&back).ok_or("the edited save can't be read back")?;
+    let back = flat_of(&body).ok_or(problem!(Reread, "the edited save can't be read back"))?;
+    let (bh, bs, br) = read_flat(&back).ok_or(problem!(Reread, "the edited save can't be read back"))?;
     let same_money = bh.iter().zip(&nh).all(|(a, b)| u32_of(&back, a.money_at) == u32_of(flat, b.money_at));
     // By id: a skill just learnt sits with the others now.
     let levels = |d: &[u8], s: &FlatSim| -> Vec<(u64, u8)> {
@@ -1376,7 +1376,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let same_rels = br.len() == rel_want.len()
         && br.iter().zip(&rel_want).all(|(r, want)| [r.friend, r.romance].iter().zip(want).all(|(o, w)| o.map(|o| u32_of(&back, o)) == *w));
     if bh.len() != nh.len() || bs.len() != ns.len() || !same_money || !same_sims || !same_rels {
-        return Err("the edited save didn't read back as expected; nothing was written".into());
+        return Err(problem!(Reread, "the edited save didn't read back as expected; nothing was written").into());
     }
     // The package: the header, every resource in order (the save stored uncompressed), the index.
     let first = es.first().map_or(ioff, |e| e.at);
@@ -1398,7 +1398,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let at = out.len();
     out.extend(idx);
     if out.len() > u32::MAX as usize {
-        return Err("the save is too big".into());
+        return Err(problem!(WontFit).into());
     }
     out[64..68].copy_from_slice(&(at as u32).to_le_bytes());
     Ok(out)

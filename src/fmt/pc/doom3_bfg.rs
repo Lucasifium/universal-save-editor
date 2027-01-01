@@ -112,7 +112,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (map, plain) = unpack(d).ok_or(ODD)?;
-    let at = inventory(&plain).ok_or("The player's inventory was not found in this save.")?;
+    let at = inventory(&plain).ok_or(problem!(Missing, "The player's inventory was not found in this save"))?;
     let mut b = Builder::new(&plain);
     b.big_endian = true;
     b.inside(d, pack);

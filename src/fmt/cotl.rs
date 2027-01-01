@@ -527,32 +527,32 @@ impl Slot {
     fn put(&self, out: &mut Vec<u8>, ty: &Ty, new: &Value, old: Option<(&Value, usize)>) -> Result<(), String> {
         let d = &self.raw[..];
         if let Some((_, at)) = old.filter(|(o, _)| *o == new) {
-            let end = skip(d, at, 0).ok_or("damaged data")?;
+            let end = skip(d, at, 0).ok_or(problem!(Damaged))?;
             out.extend(&d[at..end]);
             return Ok(());
         }
         match ty {
-            Ty::Bool => out.push(if new.as_bool().ok_or("must be on or off")? { 0xc3 } else { 0xc2 }),
+            Ty::Bool => out.push(if new.as_bool().ok_or(problem!(OnOff))? { 0xc3 } else { 0xc2 }),
             Ty::Int => put_int(out, int_in(new, i32::MIN.into(), i32::MAX.into(), "this number")? as i64),
             Ty::F32 => {
-                let f = new.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")? as f32;
+                let f = new.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))? as f32;
                 out.push(0xca);
                 out.extend(f.to_be_bytes());
             }
             Ty::Str => {
-                let t = new.as_str().ok_or("must be text")?;
+                let t = new.as_str().ok_or(problem!(Text))?;
                 put_len(out, t.len(), Some((0xa0, 32)), [0xd9, 0xda, 0xdb]);
                 out.extend(t.as_bytes());
             }
             Ty::List(of) => {
-                let list = new.as_array().ok_or("must be a list")?;
+                let list = new.as_array().ok_or(problem!(Kind, "must be a list"))?;
                 put_len(out, list.len(), Some((0x90, 16)), [0, 0xdc, 0xdd]);
                 let mut before = Vec::new();
                 if let Some((Value::Array(o), at)) = old {
-                    let (_, mut at) = token(d, at).ok_or("damaged data")?;
+                    let (_, mut at) = token(d, at).ok_or(problem!(Damaged))?;
                     for v in o {
                         before.push((v, at));
-                        at = skip(d, at, 0).ok_or("damaged data")?;
+                        at = skip(d, at, 0).ok_or(problem!(Damaged))?;
                     }
                 }
                 for (i, v) in list.iter().enumerate() {
@@ -568,10 +568,10 @@ impl Slot {
                 let m = new.as_object().ok_or(CHANGED)?;
                 match old {
                     Some((Value::Object(o), at)) => {
-                        let (Token::Array(n), mut at) = token(d, at).ok_or("damaged data")? else { return Err(CHANGED.into()) };
+                        let (Token::Array(n), mut at) = token(d, at).ok_or(problem!(Damaged))? else { return Err(CHANGED.into()) };
                         put_len(out, n, Some((0x90, 16)), [0, 0xdc, 0xdd]);
                         for i in 0..n {
-                            let next = skip(d, at, 0).ok_or("damaged data")?;
+                            let next = skip(d, at, 0).ok_or(problem!(Damaged))?;
                             match record.fields.get(i).and_then(Option::as_ref) {
                                 Some(f) => self.put(out, &f.ty, m.get(&f.name).ok_or(CHANGED)?, o.get(&f.name).map(|v| (v, at)))?,
                                 None => out.extend(&d[at..next]),
@@ -606,7 +606,7 @@ fn unknown(v: &Value) -> impl Iterator<Item = (&String, &Value)> {
 fn fits(ty: &Ty, v: &Value) -> Result<(), String> {
     match ty {
         Ty::Int => int_in(v, i32::MIN.into(), i32::MAX.into(), "this number").map(|_| ()),
-        Ty::Str => v.as_str().map(|_| ()).ok_or("must be text".into()),
+        Ty::Str => v.as_str().map(|_| ()).ok_or(problem!(Text).into()),
         Ty::Record(r) => {
             let (m, fields) = (v.as_object().ok_or(CHANGED)?, &schema()[*r].fields);
             for f in fields.iter().flatten() {
@@ -632,15 +632,15 @@ impl Backend for Slot {
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match &self.leaves[leaf] {
-            Leaf::Bool => v.as_bool().map(|_| ()).ok_or("must be on or off".into()),
+            Leaf::Bool => v.as_bool().map(|_| ()).ok_or(problem!(OnOff).into()),
             Leaf::Int(lo, hi) => int_in(v, (*lo).into(), (*hi).into(), "this number").map(|_| ()),
             Leaf::F32(lo, hi) => match v.as_f64().map(|f| f64::from(f as f32)) {
                 Some(f) if f >= *lo && f <= *hi => Ok(()),
-                Some(_) => Err(format!("this number must be between {lo} and {hi}")),
-                None => Err("must be a number".into()),
+                Some(_) => Err(format!("this must be a number from {lo} to {hi}")),
+                None => Err(problem!(Number).into()),
             },
-            Leaf::Str => v.as_str().map(|_| ()).ok_or("must be text".into()),
-            Leaf::List(Ty::List(of)) => v.as_array().ok_or("must be a list")?.iter().try_for_each(|e| fits(of, e)),
+            Leaf::Str => v.as_str().map(|_| ()).ok_or(problem!(Text).into()),
+            Leaf::List(Ty::List(of)) => v.as_array().ok_or(problem!(Kind, "must be a list"))?.iter().try_for_each(|e| fits(of, e)),
             Leaf::List(_) => Err(CHANGED.into()),
         }
     }

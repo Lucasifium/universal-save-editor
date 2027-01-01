@@ -59,7 +59,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let records = records(d).ok_or("not a Serpent's Gaze save")?;
+    let records = records(d).ok_or(problem!(OtherFile, "not a Serpent's Gaze save"))?;
     let mut b = Builder::new(d);
     let mut seen = vec![];
     for (label, tag) in [("Started", "Progression.Meta.Run.Started"), ("Won", "Progression.Meta.Run.Victory")] {

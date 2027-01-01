@@ -1145,8 +1145,8 @@ fn find(d: &[u8]) -> Option<Found> {
 fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
     let main = parts[0].0;
     let file = d;
-    let d = &main.unpacked(d).ok_or("no note of the game")?[..];
-    let plain = if main.mask == Mask::None { main.plain(d).ok_or("bad checksum")? } else { unmask(d, main.mask).into() };
+    let d = &main.unpacked(d).ok_or(problem!(Missing, "no note of the game"))?[..];
+    let plain = if main.mask == Mask::None { main.plain(d).ok_or(problem!(Checksum, "bad checksum"))? } else { unmask(d, main.mask).into() };
     let mut b = Builder::new(&plain);
     if main.mask != Mask::None {
         b.inside(d, |file, plain| match find(file) {

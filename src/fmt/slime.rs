@@ -507,9 +507,9 @@ impl B {
     fn gadgets(&self, v: &Value) -> Result<Vec<i32>, String> {
         let own = self.0.blueprints.as_ref().map_or(&[][..], |b| &b.2);
         let mut ids: Vec<i32> = vec![];
-        for name in v.as_array().ok_or("Must be a list")? {
+        for name in v.as_array().ok_or(problem!(Kind, "Must be a list"))? {
             let id = own.iter().copied().chain(self.buildable().map(|g| g.0)).find(|&id| Some(gadget(id).as_str()) == name.as_str());
-            let id = id.ok_or("Not a gadget that has a blueprint")?;
+            let id = id.ok_or(problem!(OtherFile, "Not a gadget that has a blueprint"))?;
             if ids.contains(&id) && own.iter().filter(|x| **x == id).count() < 2 {
                 return Err("A blueprint is known once".into());
             }
@@ -528,7 +528,7 @@ impl Backend for B {
         for (id, v) in changes {
             match self.1[*id] {
                 Leaf::Field(f) => {
-                    let n = int(v).ok_or("Must be a whole number")?;
+                    let n = int(v).ok_or(problem!(Whole))?;
                     let at = self.0.player + FIELDS[f].1;
                     p.add(at, at + 4, n.to_le_bytes().to_vec());
                     if f == 0 {
@@ -539,17 +539,17 @@ impl Backend for B {
                 }
                 Leaf::Upgrade(u) => {
                     let list = upgrades.get_or_insert_with(|| self.0.upgrades.as_ref().map(|u| u.2.clone()).unwrap_or_default());
-                    let on = v.as_bool().ok_or("Must be on or off")?;
+                    let on = v.as_bool().ok_or(problem!(OnOff))?;
                     list.retain(|x| *x != u);
                     if on {
                         list.push(u);
                     }
                 }
                 Leaf::Blueprints => blueprints = Some(self.gadgets(v)?),
-                Leaf::Refinery(item) => refinery.push((item, int(v).ok_or("Must be a whole number")?)),
+                Leaf::Refinery(item) => refinery.push((item, int(v).ok_or(problem!(Whole))?)),
                 Leaf::Market(i) => {
                     let at = self.0.market[i].2;
-                    p.add(at, at + 4, (v.as_f64().ok_or("Must be a number")? as f32).to_le_bytes().to_vec());
+                    p.add(at, at + 4, (v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes().to_vec());
                 }
                 Leaf::Item(st, i) | Leaf::Count(st, i) => {
                     if !slots.contains(&(st, i)) {
@@ -572,8 +572,8 @@ impl Backend for B {
             let s = self.slot(st, i);
             let key = if st { "Storage" } else { "Pack" };
             let at = |k: &str| view.pointer(&format!("/{key}/{i}/{k}"));
-            let mut id = at("Item").and_then(Value::as_str).and_then(id_of).ok_or("Missing item")?;
-            let mut count = at("Count").and_then(int).ok_or("Missing count")?;
+            let mut id = at("Item").and_then(Value::as_str).and_then(id_of).ok_or(problem!(Lost, "Missing item"))?;
+            let mut count = at("Count").and_then(int).ok_or(problem!(Lost, "Missing count"))?;
             // An empty slot has neither an item nor a count.
             if id == 0 || count == 0 {
                 (id, count) = (0, 0);
@@ -594,11 +594,11 @@ impl Backend for B {
                 let max = FIELDS[f].2;
                 match v.as_i64() {
                     Some(n) if (0..=max).contains(&n) => Ok(()),
-                    _ => Err(format!("Must be a whole number from 0 to {max}")),
+                    _ => Err(format!("this must be a whole number from 0 to {max}")),
                 }
             }
             Leaf::Blueprints => self.gadgets(v).map(|_| ()),
-            Leaf::Upgrade(_) => v.as_bool().map(|_| ()).ok_or_else(|| "Must be on or off".to_string()),
+            Leaf::Upgrade(_) => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).to_string()),
             Leaf::Item(st, i) => {
                 let own = i32_at(&self.0.raw, self.slot(st, i).id).map(shown);
                 match v.as_str() {
@@ -609,13 +609,13 @@ impl Backend for B {
             Leaf::Refinery(_) => int_in(v, 0, MAX_REFINERY.into(), "this number").map(|_| ()),
             Leaf::Market(_) => match v.as_f64() {
                 Some(f) if (0.0..=MAX_MARKET).contains(&f) => Ok(()),
-                _ => Err(format!("Must be a number from 0 to {MAX_MARKET}")),
+                _ => Err(format!("this must be a number from 0 to {MAX_MARKET}")),
             },
             Leaf::Count(stored, _) => {
                 let most = if stored { MAX_STORED } else { MAX_COUNT };
                 match v.as_i64() {
                     Some(n) if (0..=most).contains(&n) => Ok(()),
-                    _ => Err(format!("Must be a whole number from 0 to {most}")),
+                    _ => Err(format!("this must be a whole number from 0 to {most}")),
                 }
             }
         }

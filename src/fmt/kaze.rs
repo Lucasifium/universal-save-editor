@@ -110,7 +110,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Kaze and the Wild Masks save.".into());
+        return Err(problem!(OtherFile, "Not a Kaze and the Wild Masks save").into());
     }
     let slots = slots(d);
     let text = slots.iter().map(|s| &s.json[..]).collect::<Vec<_>>().join(&b'\n');

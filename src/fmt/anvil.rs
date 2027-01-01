@@ -258,7 +258,7 @@ fn pack(ctype: u8, data: &[u8]) -> Result<Vec<u8>, String> {
     };
     // Never write a block that doesn't read back to exactly what was meant.
     if out.len() == data.len() || unpack(ctype, &out, data.len()).as_deref() != Some(data) {
-        return Err("A part of the save could not be packed again safely".into());
+        return Err(problem!(Repack, "A part of the save could not be packed again safely").into());
     }
     Ok(out)
 }
@@ -852,7 +852,7 @@ impl B {
             let gap_start = out.len();
             out.extend(&s.body[from..old.pos]);
             if delta != 0 {
-                let f = old.size_field.ok_or("The save's layout isn't fully understood here, so it can't be changed")?;
+                let f = old.size_field.ok_or(problem!(Layout, "The save's layout isn't fully understood here, so it can't be changed"))?;
                 let at = gap_start + (f - from);
                 let v = u32_at(&out, at).unwrap() as i64 + delta;
                 out[at..at + 4].copy_from_slice(&(v as u32).to_le_bytes());
@@ -873,8 +873,8 @@ impl Backend for B {
         }
         let mut conts = s.conts.clone();
         for (leaf, v) in changes {
-            let l = s.leaves.get(*leaf).ok_or("Not editable")?;
-            let n = v.as_i64().filter(|n| (l.min..=l.max).contains(n)).ok_or("Value out of range")?;
+            let l = s.leaves.get(*leaf).ok_or(problem!(Fixed))?;
+            let n = v.as_i64().filter(|n| (l.min..=l.max).contains(n)).ok_or(problem!(OutOfRange))?;
             for &(c, o) in &l.spots {
                 conts[c].data[o..o + 4].copy_from_slice(&(n as u32).to_le_bytes());
             }
@@ -897,9 +897,9 @@ impl Backend for B {
         let mut body = self.rebuild(&conts)?;
         // Read it back before handing it out.
         let first = s.conts[0].pos;
-        let back = containers(&body, first).ok_or("The save could not be packed again safely")?;
+        let back = containers(&body, first).ok_or(problem!(Repack, "The save could not be packed again safely"))?;
         if back.len() != conts.len() || back.iter().zip(&conts).any(|(a, b)| a.data != b.data) {
-            return Err("The save could not be packed again safely".into());
+            return Err(problem!(Repack, "The save could not be packed again safely").into());
         }
         let n = s.off + body.len();
         xor(&mut body, s.off, n, &s.key);
@@ -915,7 +915,7 @@ impl Backend for B {
         let (min, max) = self.0.leaves.get(leaf).map_or((0, 0), |l| (l.min, l.max));
         match v.as_i64() {
             Some(n) if (min..=max).contains(&n) => Ok(()),
-            _ => Err(format!("Must be a whole number from {min} to {max}")),
+            _ => Err(format!("this must be a whole number from {min} to {max}")),
         }
     }
 

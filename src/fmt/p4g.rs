@@ -135,7 +135,7 @@ fn health(b: &mut Builder, d: &[u8], path: &[&str], n: usize) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Persona 4 Golden save".into());
+        return Err(problem!(OtherFile, "not a Persona 4 Golden save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Protagonist", "Yen"], 88, Kind::U32, 0, 9_999_999);

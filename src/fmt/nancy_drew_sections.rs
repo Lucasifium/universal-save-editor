@@ -297,7 +297,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "not a Nancy Drew save".into())
+    read(d).ok_or_else(|| problem!(OtherFile, "not a Nancy Drew save").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {
@@ -352,9 +352,9 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
 /// Puts names in the list of what has happened, or takes them out, and corrects its count and length.
 fn write_flags(out: &mut Vec<u8>, changed: &[(Arc<str>, String)]) -> Result<(), String> {
     for (flag, now) in changed {
-        let parts = Parts::read(out).ok_or("the save's parts do not add up")?;
-        let part = parts.find("ENGINEFLAGS").ok_or("the save has no list of events")?;
-        let names = parts.names(&part, 0).ok_or("the save's list of events does not add up")?;
+        let parts = Parts::read(out).ok_or(problem!(Damaged, "the save's parts do not add up"))?;
+        let part = parts.find("ENGINEFLAGS").ok_or(problem!(Lost, "the save has no list of events"))?;
+        let names = parts.names(&part, 0).ok_or(problem!(Damaged, "the save's list of events does not add up"))?;
         let there = names.iter().position(|(n, _)| *n == &**flag);
         let place = there.unwrap_or_else(|| names.partition_point(|(n, _)| *n < &**flag));
         let found = there.is_some();

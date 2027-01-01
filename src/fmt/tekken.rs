@@ -107,7 +107,7 @@ const T3: &[&str] = &[
 ];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = game(d).ok_or("not a Tekken save")?;
+    let g = game(d).ok_or(problem!(OtherFile, "not a Tekken save"))?;
     let data = if g == Game::One { d.to_vec() } else { unscramble(d) };
     let mut b = Builder::new(&data);
     let o = if g == Game::One { 0 } else { 0x200 };

@@ -27,10 +27,10 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
-    let (_, [first, inside, last, after]) = split(old).ok_or("the save is cut off")?;
+    let (_, [first, inside, last, after]) = split(old).ok_or(problem!(CutOff))?;
     let new = STANDARD.encode([text, &[after]].concat()).into_bytes();
     if new.len() < FRONT {
-        return Err("the save is cut off".into());
+        return Err(problem!(CutOff).into());
     }
     Ok([&[first], &new[..FRONT], &[inside], &new[FRONT..], &[last]].concat())
 }

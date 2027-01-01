@@ -36,7 +36,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (title, start) = angel(d).ok_or("not a Requiem: Avenging Angel save")?;
+    let (title, start) = angel(d).ok_or(problem!(OtherFile, "not a Requiem: Avenging Angel save"))?;
     let mut b = Builder::new(d);
     b.info(&["Title"], title);
     let health = le32_or_0(d, start + HEALTH);
@@ -58,7 +58,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("the angel's health isn't where it should be in this save".into());
+        return Err(problem!(Layout, "the angel's health isn't where it should be in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

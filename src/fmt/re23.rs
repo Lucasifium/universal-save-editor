@@ -101,7 +101,7 @@ pub fn n64_slots(d: &[u8]) -> Vec<(usize, Vec<u8>)> {
 
 /// Puts one of them back.
 pub fn put_n64_slot(d: &[u8], number: usize, slot: &[u8]) -> Result<Vec<u8>, String> {
-    let place = n64_sram(d).filter(|_| slot.len() == N64_SLOT).ok_or("the save has to keep its size")?;
+    let place = n64_sram(d).filter(|_| slot.len() == N64_SLOT).ok_or(problem!(SameSize, "the save has to keep its size"))?;
     let mut sram = n64_plain(d, place);
     sram[8..].chunks_exact_mut(N64_SLOT).nth(number - 1).ok_or("there is no such save")?.copy_from_slice(slot);
     let mut out = d.to_vec();
@@ -145,7 +145,7 @@ fn like_2(d: &[u8], health: u16) -> bool {
 
 pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_2(d) {
-        return Err("not a Resident Evil 2 save".into());
+        return Err(problem!(OtherFile, "not a Resident Evil 2 save").into());
     }
     let file = d;
     let block = gamecube(d, b"GHA").or_else(|| n64(d));
@@ -258,7 +258,7 @@ fn like_3(d: &[u8], health: u16) -> bool {
 
 pub fn parse_3(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_3(d) {
-        return Err("not a Resident Evil 3 save".into());
+        return Err(problem!(OtherFile, "not a Resident Evil 3 save").into());
     }
     let file = d;
     let block = gamecube(d, b"GLE");

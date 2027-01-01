@@ -146,9 +146,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (m, at) = members(d).ok_or("not a theHunter profile")?;
+    let (m, at) = members(d).ok_or(problem!(OtherFile, "not a theHunter profile"))?;
     if !m.iter().any(|(n, ..)| n == "Cash") {
-        return Err("not a theHunter profile".into());
+        return Err(problem!(OtherFile, "not a theHunter profile").into());
     }
     let mut b = Builder::new(d);
     for (label, key) in [("Cash", "Cash"), ("Level", "Level"), ("XP", "Xp"), ("Skill points", "SkillPoints"), ("Perk points", "PerkPoints")] {

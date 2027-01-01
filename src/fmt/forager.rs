@@ -172,7 +172,7 @@ struct Forager {
 
 impl Leaf {
     fn encode(&self, v: &Value) -> Result<Vec<u8>, String> {
-        let n = v.as_i64().ok_or("expected a whole number")?;
+        let n = v.as_i64().ok_or(problem!(Whole))?;
         Ok(match self.spot.kind {
             1 | 2 | 10 => vec![n as u8],
             3 | 4 => (n as u16).to_le_bytes().to_vec(),
@@ -221,7 +221,7 @@ impl Backend for Forager {
         let Leaf { least, most, .. } = self.leaves[leaf];
         match v.as_i64() {
             Some(n) if (least..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between {least} and {most}")),
+            _ => Err(format!("this must be a whole number from {least} to {most}")),
         }
     }
 

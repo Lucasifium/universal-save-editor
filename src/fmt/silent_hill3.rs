@@ -130,7 +130,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let used = slots(d);
     if used.is_empty() {
-        return Err("no slot in use".into());
+        return Err(problem!(Missing, "no slot in use").into());
     }
     let whole = plain(d).1;
     let mut b = Builder::new(&whole);

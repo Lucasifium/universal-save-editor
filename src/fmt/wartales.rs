@@ -550,14 +550,14 @@ fn name_of(of: &str, id: &str) -> String {
 fn write(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     let mut puts: Vec<(usize, usize, i32)> = vec![];
     for (tag, v) in changes {
-        let v: i32 = v.parse().map_err(|_| "not a whole number")?;
+        let v: i32 = v.parse().map_err(|_| problem!(Whole))?;
         let tag: Vec<usize> = tag.split(' ').filter_map(|n| n.parse().ok()).collect();
         match tag[..] {
             [at, n] => puts.push((at, n, v)),
             [at, n, check, m] => puts.extend([(at, n, v), (check, m, SALT ^ v.wrapping_mul(31))]),
             // A number the save has twice.
             [at, n, copy, m, _] => puts.extend([(at, n, v), (copy, m, v)]),
-            _ => return Err("the save could not be written".into()),
+            _ => return Err(problem!(Repack, "the save could not be written").into()),
         }
     }
     puts.sort_unstable();
@@ -576,10 +576,10 @@ fn write(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> 
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Wartales save".into());
+        return Err(problem!(OtherFile, "not a Wartales save").into());
     }
-    let (body, _) = open(d).ok_or("the save is damaged or cut short")?;
-    view(d, &body).ok_or_else(|| "the company could not be read".into())
+    let (body, _) = open(d).ok_or(problem!(CutOff))?;
+    view(d, &body).ok_or_else(|| problem!(Damaged, "the company could not be read").into())
 }
 
 fn whole(b: &mut Builder, path: &[&str], v: &Val, lo: i64, hi: i64) {

@@ -138,7 +138,7 @@ impl Backend for Altar {
         }
         let mut todo = vec![];
         for (i, v) in changes {
-            todo.push((&self.places[*i], v.as_i64().ok_or("expected a whole number")?));
+            todo.push((&self.places[*i], v.as_i64().ok_or(problem!(Whole))?));
         }
         // From the back, so the places in front stay where they are.
         todo.sort_by_key(|(p, _)| std::cmp::Reverse(p.at.start));
@@ -167,7 +167,7 @@ impl Backend for Altar {
             };
             let blocks = new.len().div_ceil(disk.block).max(1);
             if next + blocks > disk.room {
-                return Err("The save is too big".into());
+                return Err(problem!(WontFit).into());
             }
             put(file.entry + 76, next + 1)?;
             put(file.entry + 80, new.len())?;
@@ -190,7 +190,7 @@ impl Backend for Altar {
         let Place { least, most, .. } = self.places[leaf];
         match v.as_i64() {
             Some(n) if (least..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between {least} and {most}")),
+            _ => Err(format!("this must be a whole number from {least} to {most}")),
         }
     }
 
@@ -374,8 +374,8 @@ fn aftershock(s: &mut Shown, file: usize, d: &[u8]) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let disk = disk(d).ok_or("the list of files can't be read")?;
-    let kind = game(&disk).ok_or("not one of these games")?;
+    let disk = disk(d).ok_or(problem!(Damaged, "the list of files can't be read"))?;
+    let kind = game(&disk).ok_or(problem!(OtherFile, "not one of these games"))?;
     if md5::Md5::digest(&d[SUM.end..])[..] != d[SUM] {
         return Err("the checksum doesn't fit".into());
     }
@@ -389,12 +389,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             "crew.txt" if !packed => aftermath_crew,
             _ => continue,
         };
-        let text = if packed { unpack(bytes).ok_or("the save can't be unpacked")? } else { bytes.to_vec() };
+        let text = if packed { unpack(bytes).ok_or(problem!(Unpack, "the save can't be unpacked"))? } else { bytes.to_vec() };
         read(&mut s, i, &text);
         texts.insert(i, text);
     }
     if s.places.is_empty() {
-        return Err("nothing in this save can be changed".into());
+        return Err(problem!(Nothing, "nothing in this save can be changed").into());
     }
     let backend = Altar { save: Arc::new(d.to_vec()), disk, texts: Arc::new(texts), packed, places: s.places };
     Ok(TreeDoc::new(s.view.into(), s.editable, kind, Box::new(backend)))

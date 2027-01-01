@@ -466,12 +466,12 @@ fn pointer_counts(b: &[u8], at: &[usize], lo: usize, hi: usize, elem: usize) -> 
 /// that something else points to as well); the result is checked to point to every old row at
 /// least as often as before, and to every new one.
 pub fn add(b: &[u8], adds: &[Dup]) -> Result<(Vec<u8>, Vec<(usize, [u8; 16], usize)>), String> {
-    let s = Store::read(b).ok_or("the entity store doesn't read")?;
+    let s = Store::read(b).ok_or(problem!(Damaged, "the entity store doesn't read"))?;
     let (c_member, c_eid, c_csd, c_md) = (
-        s.comp(MEMBER).ok_or("no inventory records")?,
-        s.comp(ENTITY_ID).ok_or("no entity ids")?,
-        s.comp(SLOT_DATA).ok_or("no inventory slots")?,
-        s.comp(MEMBER_DATA).ok_or("no inventory records")?,
+        s.comp(MEMBER).ok_or(problem!(Lost, "no inventory records"))?,
+        s.comp(ENTITY_ID).ok_or(problem!(Lost, "no entity ids"))?,
+        s.comp(SLOT_DATA).ok_or(problem!(Lost, "no inventory slots"))?,
+        s.comp(MEMBER_DATA).ok_or(problem!(Lost, "no inventory records"))?,
     );
     let (eid, csd, md) = (&s.comps[c_eid], &s.comps[c_csd], &s.comps[c_md]);
     if s.ent != eid.off || [csd.elem, md.elem] != [16, 16] {
@@ -529,15 +529,15 @@ pub fn add(b: &[u8], adds: &[Dup]) -> Result<(Vec<u8>, Vec<(usize, [u8; 16], usi
     let mut rows: BTreeMap<usize, Vec<(u32, Vec<u8>)>> = BTreeMap::new();
     for (j, &(src, guid, target)) in news.iter().enumerate() {
         let me = (s.n + j) as u32;
-        let (_, src_inv, handle) = s.member(src).ok_or("an item's inventory record doesn't read")?;
-        let holder = s.named_row(src_inv, "game.inventory.v1.IsOwnedComponent").and_then(|(_, r)| s.referent(u64_at(r, 0)?)).map(|r| r.0).ok_or("an item's holder isn't known")?;
-        let bag = s.bag(target).ok_or("the character's bag isn't known")?;
+        let (_, src_inv, handle) = s.member(src).ok_or(problem!(Damaged, "an item's inventory record doesn't read"))?;
+        let holder = s.named_row(src_inv, "game.inventory.v1.IsOwnedComponent").and_then(|(_, r)| s.referent(u64_at(r, 0)?)).map(|r| r.0).ok_or(problem!(Layout, "an item's holder isn't known"))?;
+        let bag = s.bag(target).ok_or(problem!(Layout, "the character's bag isn't known"))?;
         let gen = s.container(src_inv).and_then(|c| c.items.iter().find(|i| i.0 == Some(src)).map(|i| i.2)).unwrap_or(0);
         if let std::collections::btree_map::Entry::Vacant(v) = conts.entry(bag) {
-            v.insert(s.container(bag).ok_or("the character's bag doesn't read")?);
+            v.insert(s.container(bag).ok_or(problem!(Damaged, "the character's bag doesn't read"))?);
         }
         let cont = conts.get_mut(&bag).unwrap();
-        let key = (0..=u16::MAX).find(|k| !cont.keys.contains(k)).ok_or("the bag is full")?;
+        let key = (0..=u16::MAX).find(|k| !cont.keys.contains(k)).ok_or(problem!(NoRoom))?;
         let cell = (0..).find(|c| !cont.items.iter().any(|i| i.1 == *c)).unwrap();
         let mut slot = new_ref(&mut r, guid)?.to_le_bytes().to_vec();
         slot.extend(cell.to_le_bytes());
@@ -626,7 +626,7 @@ pub fn add(b: &[u8], adds: &[Dup]) -> Result<(Vec<u8>, Vec<(usize, [u8; 16], usi
         let k0 = r.put_plain(&keys, 8);
         let v0 = r.put(&vals, 8);
         patches.push((cont.row, [k0, k0 + keys.len() as u64, v0, v0 + vals.len() as u64].iter().flat_map(|v| v.to_le_bytes()).collect()));
-        let (at, d) = s.named_row(*bag, CONTAINER_DATA).ok_or("the bag's record doesn't read")?;
+        let (at, d) = s.named_row(*bag, CONTAINER_DATA).ok_or(problem!(Damaged, "the bag's record doesn't read"))?;
         if d.len() != 8 {
             return Err("the bag's record is an unexpected size".into());
         }
@@ -638,7 +638,7 @@ pub fn add(b: &[u8], adds: &[Dup]) -> Result<(Vec<u8>, Vec<(usize, [u8; 16], usi
     // The owner sets.
     for (&(ch, c), extra) in &sets {
         let name = &s.comps[c].name;
-        let (row, mut members) = s.set(ch, name).ok_or("an owner record doesn't read")?;
+        let (row, mut members) = s.set(ch, name).ok_or(problem!(Damaged, "an owner record doesn't read"))?;
         if !members.is_empty() {
             let a = abs(u64_at(b, row).unwrap_or(FF)).unwrap_or(0);
             dead.push((a, a + 8 * members.len()));
@@ -651,7 +651,7 @@ pub fn add(b: &[u8], adds: &[Dup]) -> Result<(Vec<u8>, Vec<(usize, [u8; 16], usi
     // Component columns and their entity lists, grown.
     for (c, new) in &rows {
         let comp = &s.comps[*c];
-        let rec = s.recs.get(c).ok_or("a component has no entity list")?;
+        let rec = s.recs.get(c).ok_or(problem!(Lost, "a component has no entity list"))?;
         let mut col = b[comp.off..comp.off + comp.rows * comp.elem].to_vec();
         let mut list = b[rec.start..rec.start + 4 * rec.count].to_vec();
         for (e, row) in new {

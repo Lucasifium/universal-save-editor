@@ -162,14 +162,14 @@ fn garage(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if names.is_empty() {
-        return Err("no cars in this Wreckfest garage".into());
+        return Err(problem!(Missing, "no cars in this Wreckfest garage").into());
     }
     Ok(b.finish(KIND_GARAGE, Checksum::None).with_note(crate::i18n::tr("The file is written again in its block format with fresh checksums.")))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Wreckfest career".into());
+        return Err(problem!(OtherFile, "not a Wreckfest career").into());
     }
     if d.get(4..8) == Some(GARAGE_TAG) {
         return garage(d);

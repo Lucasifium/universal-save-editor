@@ -125,7 +125,7 @@ const LISTS: [(&str, &str, usize, &str); 7] = [
 ];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (t, all) = read(d).ok_or("not an Ape Escape 2 save")?;
+    let (t, all) = read(d).ok_or(problem!(OtherFile, "not an Ape Escape 2 save"))?;
     let inner = numbers(&t, &all);
     let mut b = Builder::new(&inner);
     b.inside(d, put);
@@ -134,11 +134,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Some(4 * all[..i].iter().map(|e| e.at.len()).sum::<usize>())
     };
     for (label, name, most) in ONES {
-        let at = place(name, 1).ok_or("a value is missing")?;
+        let at = place(name, 1).ok_or(problem!(Missing, "a value is missing"))?;
         b.ranged(&["General", label], at, Kind::U32, 0, most);
     }
     for (title, name, count, one) in LISTS {
-        let at = place(name, count).ok_or("a list is missing")?;
+        let at = place(name, count).ok_or(problem!(Missing, "a list is missing"))?;
         for i in 0..count {
             b.field(&[title, &format!("{one} {}", i + 1)], at + 4 * i, Kind::B32);
         }

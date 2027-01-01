@@ -37,7 +37,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dynasty Warriors 4 Hyper save".into());
+        return Err(problem!(OtherFile, "not a Dynasty Warriors 4 Hyper save").into());
     }
     let mut b = Builder::new(d);
     b.pick(&["Difficulty"], 0x9A, Kind::U8, &[("Easy".to_string(), 0), ("Normal".to_string(), 1), ("Hard".to_string(), 2)]);

@@ -113,7 +113,7 @@ fn extra_list(r: &mut R) -> Result<(), String> {
 /// A counted array (variable-size count) of fixed-size entries.
 fn skip_vs(r: &mut R, each: usize) -> Result<(), String> {
     let n = r.vsval()? as usize;
-    r.bytes(n.checked_mul(each).ok_or("bad array size")?)?;
+    r.bytes(n.checked_mul(each).ok_or(problem!(Damaged, "bad array size"))?)?;
     Ok(())
 }
 
@@ -218,11 +218,11 @@ fn extra(r: &mut R) -> Result<(), String> {
         }
         175 => {
             let n = r.u32()? as usize;
-            n.checked_mul(7).ok_or("bad array size")?
+            n.checked_mul(7).ok_or(problem!(Damaged, "bad array size"))?
         }
         176 => 8,
         // 45 (leveled creature) carries a whole base-actor record; not read here.
-        _ => return Err(format!("extra data of a kind this reader doesn't know ({ty})")),
+        _ => return Err(problem!(Layout, fmt "extra data of a kind this reader doesn't know ({ty})")),
     };
     r.bytes(fixed)?;
     Ok(())

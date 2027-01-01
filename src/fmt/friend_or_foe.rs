@@ -38,7 +38,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = body(d).ok_or("Not a Spider-Man: Friend or Foe save, or it is damaged.")?;
+    let at = body(d).ok_or(problem!(OtherFile, "Not a Spider-Man: Friend or Foe save, or it is damaged"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Progress", tx("Tech tokens")], at + TOKENS, Kind::U32, 0, MOST);
     for (i, place) in [tx("Tokyo"), tx("Tangaroa"), tx("Egypt"), tx("Transylvania"), tx("Nepal")].into_iter().enumerate() {

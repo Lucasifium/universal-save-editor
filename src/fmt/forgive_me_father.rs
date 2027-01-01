@@ -55,7 +55,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = unpack(d).ok_or("This is not a Forgive Me Father save.")?;
+    let inner = unpack(d).ok_or(problem!(OtherFile, "This is not a Forgive Me Father save"))?;
     let list = player(&inner).ok_or("This Forgive Me Father file does not hold the player. Open the one that ends in _Player.sav.")?;
     let mut b = Builder::new(&inner);
     b.inside(d, pack);

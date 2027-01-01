@@ -205,7 +205,7 @@ fn necro(file: &[u8], script: &[u8]) -> TreeDoc {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let shown = entries(d).map(|l| scripts(d, &l)).filter(|s| !s.is_empty()).ok_or("This is not a Painkiller save.")?;
+    let shown = entries(d).map(|l| scripts(d, &l)).filter(|s| !s.is_empty()).ok_or(problem!(OtherFile, "This is not a Painkiller save"))?;
     if !shown.iter().any(|s| has(&s.1, GOLD)) {
         return Ok(necro(d, &shown[0].1));
     }
@@ -218,7 +218,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let (start, script) = part(n);
         number_at(script, name).map(|at| start + at.start..start + at.end)
     };
-    let campaign = shown.iter().rposition(|s| gold(&s.1).is_some()).ok_or("This Painkiller save has no campaign in it.")?;
+    let campaign = shown.iter().rposition(|s| gold(&s.1).is_some()).ok_or(problem!(Missing, "This Painkiller save has no campaign in it"))?;
     let script = part(campaign).1;
     // The same scripts, with another hero and other weapons.
     let overdose = has(script, " = \"RazorCube\"");

@@ -39,10 +39,10 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Pathologic 2 save".into());
+        return Err(problem!(OtherFile, "Not a Pathologic 2 save").into());
     }
     let all = objects(d);
-    let player = all.iter().find(|o| text(d, o, "Name") == Some("Player")).ok_or("This Pathologic 2 save has no player")?;
+    let player = all.iter().find(|o| text(d, o, "Name") == Some("Player")).ok_or(problem!(NoPlayer, "This Pathologic 2 save has no player"))?;
     let id = text(d, player, "Id").unwrap_or_default();
     let mut t = TextValues::new(d);
     for name in CONDITIONS {

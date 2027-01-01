@@ -186,9 +186,9 @@ fn mark(count: usize, who: usize, m: usize) -> usize {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Binding of Isaac save".into());
+        return Err(problem!(OtherFile, "not a Binding of Isaac save").into());
     }
-    let s = sections(d).ok_or("the save's sections don't add up")?;
+    let s = sections(d).ok_or(problem!(Damaged, "the save's sections don't add up"))?;
     let mut b = Builder::new(d);
     // Counters live in the second section (a 4-byte entry list).
     let c = s[1];

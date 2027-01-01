@@ -47,7 +47,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Stranger of Paradise save".into());
+        return Err(problem!(OtherFile, "not a Stranger of Paradise save").into());
     }
     let mut b = Builder::new(d);
     // Money the player has not come across yet stays out.

@@ -43,7 +43,7 @@ fn name(d: &[u8], end: usize) -> Option<String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dungeon Rats save".into());
+        return Err(problem!(OtherFile, "not a Dungeon Rats save").into());
     }
     let mut b = Builder::new(d);
     let mut names: HashMap<String, usize> = HashMap::new();
@@ -70,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if names.is_empty() {
-        return Err("no fighters in this save".into());
+        return Err(problem!(Missing, "no fighters in this save").into());
     }
     Ok(b.finish("Dungeon Rats save", Checksum::None))
 }

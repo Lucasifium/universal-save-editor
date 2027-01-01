@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.tick(&["Mini-games", &format!("{n:02}"), "Unlocked"], at, Kind::U32, 0);
     }
     if b.is_empty() {
-        return Err("This save is from before the first upgrade, so there is nothing to change yet.".into());
+        return Err(problem!(Nothing, "This save is from before the first upgrade, so there is nothing to change yet").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

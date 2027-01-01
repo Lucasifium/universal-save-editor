@@ -223,7 +223,7 @@ fn post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(
             if choice != "Remove" {
                 continue;
             }
-            let k: usize = k.parse().map_err(|_| "bad request")?;
+            let k: usize = k.parse().map_err(|_| problem!(Lost))?;
             let r = t.rec(k);
             match t {
                 Table::Remake => {
@@ -247,13 +247,13 @@ fn post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(
             "Add 99" => 99,
             _ => continue,
         };
-        let (id, kind) = rest.split_once(':').ok_or("bad request")?;
-        let id: u32 = id.parse().map_err(|_| "bad request")?;
-        let kind: u32 = kind.parse().map_err(|_| "bad request")?;
+        let (id, kind) = rest.split_once(':').ok_or(problem!(Lost))?;
+        let id: u32 = id.parse().map_err(|_| problem!(Lost))?;
+        let kind: u32 = kind.parse().map_err(|_| problem!(Lost))?;
         if (0..SLOTS).any(|k| !t.empty(out, k) && t.id(out, k) == id as i32) {
             continue;
         }
-        let k = (0..SLOTS).find(|&k| t.empty(out, k)).ok_or("the inventory has no free slot left; remove something first")?;
+        let k = (0..SLOTS).find(|&k| t.empty(out, k)).ok_or(problem!(NoRoom, "the inventory has no free slot left; remove something first"))?;
         let r = t.rec(k);
         match t {
             Table::Remake => {
@@ -454,9 +454,9 @@ fn post_weapons(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Res
     let put = |out: &mut [u8], at: usize, v: u32| out[at..at + 4].copy_from_slice(&v.to_le_bytes());
     for (tag, choice) in chosen {
         let Some(id) = tag.strip_prefix("MW").filter(|_| choice == "Add") else { continue };
-        let id: u32 = id.parse().map_err(|_| "bad request")?;
-        let k = weapon_place(out).ok_or("There is no room for another weapon")?;
-        let up = unowned_upgrades(out, id).ok_or("This weapon can't be added to this save")?;
+        let id: u32 = id.parse().map_err(|_| problem!(Lost))?;
+        let k = weapon_place(out).ok_or(problem!(NoRoom, "There is no room for another weapon"))?;
+        let up = unowned_upgrades(out, id).ok_or(problem!(CantAdd, "This weapon can't be added to this save"))?;
         put(out, WEAPONS + k * 0x10, id);
         put(out, WEAPONS + k * 0x10 + 4, 8 + k as u32);
         put(out, WEAPON_SHEETS + k * 0x30 + 4, id);
@@ -548,7 +548,7 @@ fn post_materia(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Res
         if choice != "Remove" {
             continue;
         }
-        let k: usize = k.parse().map_err(|_| "bad request")?;
+        let k: usize = k.parse().map_err(|_| problem!(Lost))?;
         emptied.push(k);
         if rebirth {
             let a = REBIRTH_MATERIA_INV + k * 0x20;
@@ -577,10 +577,10 @@ fn post_materia(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Res
             "Add 5" => 5,
             _ => continue,
         };
-        let id: u32 = id.parse().map_err(|_| "bad request")?;
+        let id: u32 = id.parse().map_err(|_| problem!(Lost))?;
         for _ in 0..n {
             if rebirth {
-                let k = (0..MATERIA_SLOTS).find(|&k| !emptied.contains(&k) && u32_at(out, REBIRTH_MATERIA_INV + k * 0x20 + 8) == Some(u32::MAX)).ok_or("no free materia slot left; remove some materia first")?;
+                let k = (0..MATERIA_SLOTS).find(|&k| !emptied.contains(&k) && u32_at(out, REBIRTH_MATERIA_INV + k * 0x20 + 8) == Some(u32::MAX)).ok_or(problem!(NoRoom, "no free materia slot left; remove some materia first"))?;
                 let order = (0..MATERIA_SLOTS).filter_map(|j| u32_at(out, REBIRTH_MATERIA_INV + j * 0x20 + 0x10)).max().unwrap_or(0);
                 let a = REBIRTH_MATERIA_INV + k * 0x20;
                 out[a + 2] = 6;
@@ -594,7 +594,7 @@ fn post_materia(out: &mut [u8], chosen: &[(std::sync::Arc<str>, String)]) -> Res
                 out[r + 0x10] = 1;
                 out[r + 0x11] = 16;
             } else {
-                let k = (0..MATERIA_SLOTS).find(|&k| !emptied.contains(&k) && out[REMAKE_MATERIA + k * 0x20 + 2] == 0 && u32_at(out, REMAKE_MATERIA + k * 0x20 + 4) == Some(0)).ok_or("no free materia slot left; remove some materia first")?;
+                let k = (0..MATERIA_SLOTS).find(|&k| !emptied.contains(&k) && out[REMAKE_MATERIA + k * 0x20 + 2] == 0 && u32_at(out, REMAKE_MATERIA + k * 0x20 + 4) == Some(0)).ok_or(problem!(NoRoom, "no free materia slot left; remove some materia first"))?;
                 let newest = (0..MATERIA_SLOTS).filter_map(|j| u32_at(out, REMAKE_MATERIA + j * 0x20 + 0x10)).max().unwrap_or(0);
                 let r = REMAKE_MATERIA + k * 0x20;
                 out[r..r + 0x20].fill(0);
@@ -615,7 +615,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (stride, n) = layout(d).ok_or("not a Final Fantasy VII Remake/Rebirth slot")?;
+    let (stride, n) = layout(d).ok_or(problem!(OtherFile, "not a Final Fantasy VII Remake/Rebirth slot"))?;
     let rebirth = stride == 0x100;
     let mut b = Builder::new(d);
     let game = if rebirth { "Final Fantasy VII Rebirth" } else { "Final Fantasy VII Remake" };

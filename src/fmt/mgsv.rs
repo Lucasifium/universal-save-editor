@@ -364,7 +364,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
     if !md5_ok(p) {
-        return Err("not a Metal Gear Solid V save".into());
+        return Err(problem!(OtherFile, "not a Metal Gear Solid V save").into());
     }
     let bad = || "the save's variable tables couldn't be read".to_string();
     let named: HashMap<u32, (&str, &str)> = PLAYER.iter().map(|&(n, l)| (strcode32(n), (n, l))).collect();
@@ -728,11 +728,11 @@ impl Backend for MgsvBackend {
         for (id, v) in changes {
             let l = &self.leaves[*id];
             self.check(*id, v)?;
-            let n = if l.list > 0 { 0.0 } else { v.as_f64().or_else(|| v.as_bool().map(|b| b as u8 as f64)).ok_or("expected a number")? };
+            let n = if l.list > 0 { 0.0 } else { v.as_f64().or_else(|| v.as_bool().map(|b| b as u8 as f64)).ok_or(problem!(Number))? };
             if l.bits > 0 || l.list > 0 {
                 let new = if l.list > 0 {
-                    let name = v.as_str().ok_or("expected a name")?;
-                    list_index(l.list, name).ok_or("not a known value")?
+                    let name = v.as_str().ok_or(problem!(Layout, "expected a name"))?;
+                    list_index(l.list, name).ok_or(problem!(NotInGame, "not a known value"))?
                 } else {
                     n as u64
                 };
@@ -816,20 +816,20 @@ impl Backend for MgsvBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let l = &self.leaves[leaf];
         if l.list > 0 {
-            let name = v.as_str().ok_or("pick a value from the list")?;
+            let name = v.as_str().ok_or(problem!(PickOne))?;
             return match list_index(l.list, name) {
                 Some(i) if i < 1u64 << l.bits => Ok(()),
-                _ => Err("not a known value".into()),
+                _ => Err(problem!(NotInGame, "not a known value").into()),
             };
         }
         let ty = l.ty;
-        let n = v.as_f64().or_else(|| v.as_bool().map(|b| b as u8 as f64)).ok_or("expected a number")?;
+        let n = v.as_f64().or_else(|| v.as_bool().map(|b| b as u8 as f64)).ok_or(problem!(Number))?;
         let (lo, hi) = if l.bits > 0 { (0.0, ((1u64 << l.bits) - 1) as f64) } else { ty.range() };
         if n < lo || n > hi {
-            return Err(format!("must be between {lo} and {hi}"));
+            return Err(format!("this must be a number from {lo} to {hi}"));
         }
         if ty != Ty::F32 && ty != Ty::Bool && n.fract() != 0.0 {
-            return Err("expected a whole number".into());
+            return Err(problem!(Whole).into());
         }
         Ok(())
     }

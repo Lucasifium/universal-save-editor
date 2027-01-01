@@ -97,7 +97,7 @@ fn unpack(b: &[u8]) -> Option<(Vec<u8>, bool)> {
 impl Table {
     fn pack(&self, lua: &[u8]) -> Result<Vec<u8>, String> {
         let body = if self.packed {
-            let len = u16::try_from(lua.len()).map_err(|_| "the bag no longer fits in the save")?;
+            let len = u16::try_from(lua.len()).map_err(|_| problem!(WontFit, "the bag no longer fits in the save"))?;
             [&[0xFF, 0][..], &len.to_be_bytes(), &lz4_flex::block::compress(lua)].concat()
         } else {
             lua.to_vec()
@@ -156,12 +156,12 @@ impl Backend for Afterimage {
         for (i, v) in changes {
             match &self.leaves[*i] {
                 Leaf::Number(at, _) => {
-                    let f = v.as_f64().ok_or("expected a number")? as f32;
+                    let f = v.as_f64().ok_or(problem!(Number))? as f32;
                     at.iter().for_each(|at| patches.add(*at, at + 4, f.to_le_bytes().to_vec()));
                 }
                 Leaf::Stack(table, at) => {
                     let lua = luas.entry(*table).or_insert_with(|| self.tables[*table].lua.clone());
-                    let n = v.as_u64().and_then(|n| u16::try_from(n).ok()).ok_or("expected a whole number")?;
+                    let n = v.as_u64().and_then(|n| u16::try_from(n).ok()).ok_or(problem!(Whole))?;
                     match &mut lua[at.start + 1..at.end] {
                         [one] => *one = u8::try_from(n).map_err(|e| e.to_string())?,
                         two => two.copy_from_slice(&n.to_le_bytes()),
@@ -185,8 +185,8 @@ impl Backend for Afterimage {
         };
         match v.as_f64() {
             Some(n) if (0.0..=most as f64).contains(&n) && (!whole || v.is_u64()) => Ok(()),
-            _ if whole => Err(format!("must be a whole number between 0 and {most}")),
-            _ => Err(format!("must be between 0 and {most}")),
+            _ if whole => Err(format!("this must be a whole number from 0 to {most}")),
+            _ => Err(format!("this must be a number from 0 to {most}")),
         }
     }
 

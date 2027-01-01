@@ -73,6 +73,11 @@ pub(super) fn prepare(path: &Path, decoded: formats::Decoded) -> Prepared {
         // the save itself comes before it.
         let around = decoded.layers.iter().any(formats::Layer::holds_console_save);
         note = if around { format!("{note} {}", crate::i18n::tr_any(h)) } else { format!(" {h}") };
+    } else if matches!(&decoded.content, Content::Binary(b) if !b.is_empty()) && decoded.layers.is_empty() {
+        // A game's save that only opened as bytes, though the editor knows that game.
+        if let Some(g) = crate::game_match::by_path(path).filter(|g| g.has_screen()) {
+            note = trf("This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.", &[&g.name]);
+        }
     }
     let screens = match &decoded.content {
         Content::Tree(t) => crate::game_ui::fitting(&t.kind_name, &t.view, path),
@@ -269,6 +274,7 @@ impl App {
             screens,
             stamp,
             handle: None,
+            needs: decoded.needs,
         });
         self.loads += 1;
         self.disk_changed = false;
@@ -520,7 +526,7 @@ mod tests {
             let mut b = crate::fmt::fields::Builder::new(&[0; 4]);
             b.info(&["Info", "Title"], "x");
             let doc = b.finish("Test save", crate::fmt::fields::Checksum::None).with_note(save);
-            let decoded = formats::Decoded { layers, content: Content::Tree(Box::new(doc)), zip_entries: vec![], hint: Some(file.into()) };
+            let decoded = formats::Decoded { layers, content: Content::Tree(Box::new(doc)), zip_entries: vec![], hint: Some(file.into()), needs: None };
             prepare(Path::new("test.sav"), decoded).note.trim().to_string()
         };
         assert_eq!(note(vec![formats::Layer::Vms { off: 0 }]), "About the save. About the file.");

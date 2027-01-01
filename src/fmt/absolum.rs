@@ -139,11 +139,11 @@ fn put(d: &mut Vec<u8>, place: &Place, v: u64) {
 
 fn write(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, value) in changes {
-        let (slot, label) = tag.split_once(' ').ok_or("unknown value")?;
-        let slot = slot.parse().map_err(|_| "unknown slot")?;
-        let (_, name, _) = VALUES.iter().find(|v| v.0 == label).ok_or("unknown value")?;
-        let n: u64 = value.parse().map_err(|_| "expected a whole number")?;
-        let place = find(d, slot, name).ok_or("the value was not found")?;
+        let (slot, label) = tag.split_once(' ').ok_or(problem!(NotInGame))?;
+        let slot = slot.parse().map_err(|_| problem!(NotInGame))?;
+        let (_, name, _) = VALUES.iter().find(|v| v.0 == label).ok_or(problem!(NotInGame))?;
+        let n: u64 = value.parse().map_err(|_| problem!(Whole))?;
+        let place = find(d, slot, name).ok_or(problem!(Lost, "the value was not found"))?;
         put(d, &place, if label == LEVEL { n * PARTS } else { n });
     }
     Ok(())
@@ -155,7 +155,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not an Absolum save".into());
+        return Err(problem!(OtherFile, "Not an Absolum save").into());
     }
     let mut b = Builder::new(d);
     for slot in 0..slots(d).unwrap_or_default().len().min(MOST_SLOTS) {
@@ -173,7 +173,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This Absolum save holds nothing to edit yet".into());
+        return Err(problem!(Nothing, "This Absolum save holds nothing to edit yet").into());
     }
     Ok(b.finish_with(KIND, Checksum::None, Some(write)))
 }

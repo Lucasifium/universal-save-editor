@@ -43,7 +43,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = avatar(d).ok_or("This is not an Ultima VIII save.")?;
+    let at = avatar(d).ok_or(problem!(OtherFile, "This is not an Ultima VIII save"))?;
     let mut b = Builder::new(d);
     // Hit points and mana go up to twice the strength and the intelligence.
     let most = |from: usize| 2 * i64::from(d[at + from]).max(TRAINED_MOST);

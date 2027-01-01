@@ -249,12 +249,12 @@ const DISCIPLINES: [(&str, &str); 13] = [
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Vampire: Bloodlines save".into());
+        return Err(problem!(OtherFile, "not a Vampire: Bloodlines save").into());
     }
-    let e = map_entry(d).ok_or("the save's map file was not found")?;
-    let inner = inflate(d, &e).ok_or("the save's map file could not be unpacked")?;
+    let e = map_entry(d).ok_or(problem!(Missing, "the save's map file was not found"))?;
+    let inner = inflate(d, &e).ok_or(problem!(Unpack, "the save's map file could not be unpacked"))?;
     let v = Valv::new(&inner).ok_or("the map file is not a Source state file")?;
-    let run = v.player().ok_or("the player's character sheet was not found in this save")?;
+    let run = v.player().ok_or(problem!(NoPlayer, "the player's character sheet was not found in this save"))?;
     let at = |name: &str| -> Option<usize> {
         let t = v.token(name)?;
         run.iter().find(|(tok, _)| *tok == t).map(|(_, off)| *off)
@@ -288,7 +288,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         both(&mut b, ["Disciplines", label], &format!("m_iVDisciplinesBase[ v_discipline_{key} ]"), &format!("m_iVDisciplinesCurrent[ v_discipline_{key} ]"), -1, 5);
     }
     if b.is_empty() {
-        return Err("no Bloodlines values found".into());
+        return Err(problem!(Missing, "no Bloodlines values found").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

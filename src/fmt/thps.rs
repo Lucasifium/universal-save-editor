@@ -23,7 +23,7 @@ const COURSES: [&str; 9] = ["Warehouse", "School", "Mall", "Skate Park", "Downto
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Tony Hawk's Skateboarding save".into());
+        return Err(problem!(OtherFile, "not a Tony Hawk's Skateboarding save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

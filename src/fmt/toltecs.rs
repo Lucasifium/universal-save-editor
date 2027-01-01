@@ -39,7 +39,7 @@ fn bag(d: &[u8]) -> Option<Vec<u16>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let bag = bag(d).filter(|_| looks(d)).ok_or("the inventory was not found in this save")?;
+    let bag = bag(d).filter(|_| looks(d)).ok_or(problem!(Missing, "the inventory was not found in this save"))?;
     let mut b = Builder::new(d);
     for (id, name) in ITEMS {
         carried::offer(&mut b, name, bag.contains(id), id.to_string());
@@ -48,11 +48,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn carry(d: &mut Vec<u8>, picks: &[(Arc<str>, String)]) -> Result<(), String> {
-    let mut bag = bag(d).ok_or("the inventory is missing")?;
+    let mut bag = bag(d).ok_or(problem!(Lost, "the inventory is missing"))?;
     let old = bag.len();
     carried::apply(&mut bag, picks, |tag| tag.parse().ok())?;
     if bag.len() > MOST {
-        return Err("the inventory is full".into());
+        return Err(problem!(NoRoom).into());
     }
     let mut put = |at: usize, v: u16| super::bytes::put16(d, at, v);
     put(BAG, bag.len() as u16);

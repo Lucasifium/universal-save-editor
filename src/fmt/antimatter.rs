@@ -40,7 +40,7 @@ pub fn open(data: &[u8]) -> Option<(u8, String, Vec<u8>)> {
 pub fn close(kind: u8, version: &str, plain: &[u8]) -> Result<Vec<u8>, String> {
     let raw = if kind == 0 { zlib(plain, 6) } else { gzip(plain, 6) };
     let b64 = STANDARD.encode(raw).trim_end_matches('=').replace('0', "0a").replace('+', "0b").replace('/', "0c");
-    let prefix = PREFIXES.get(kind as usize).ok_or("unknown Antimatter Dimensions platform")?;
+    let prefix = PREFIXES.get(kind as usize).ok_or(problem!(Layout, "unknown Antimatter Dimensions platform"))?;
     let end = if kind != 0 || version == "AAB" { END } else { "" };
     Ok(format!("{prefix}{version}{b64}{end}").into_bytes())
 }

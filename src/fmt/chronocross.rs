@@ -316,7 +316,7 @@ fn name(o: &[u8], c: usize) -> String {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Chrono Cross save".into());
+        return Err(problem!(OtherFile, "not a Chrono Cross save").into());
     }
     let mut buf = d.to_vec();
     buf.resize(0x2000, 0);

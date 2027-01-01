@@ -66,7 +66,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Phantasmagoria save".into());
+        return Err(problem!(OtherFile, "not a Phantasmagoria save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Game", "Chapter"], u16_at(d, CHAPTER).unwrap_or(0));
@@ -79,7 +79,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, on) in changes {
-        let i: usize = tag.parse().ok().filter(|i| *i < ITEMS.len()).ok_or("an unknown item")?;
+        let i: usize = tag.parse().ok().filter(|i| *i < ITEMS.len()).ok_or(problem!(NotInGame))?;
         let give = on == "true";
         if (place(d, i) == CARRIED) != give {
             put16(d, THINGS + 2 * i, if give { CARRIED } else { NOWHERE } as u16);

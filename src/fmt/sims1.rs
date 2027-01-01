@@ -127,7 +127,7 @@ fn sims(d: &[u8], c: &Chunk) -> Option<Vec<Sim>> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Sims neighbourhood file".into());
+        return Err(problem!(OtherFile, "not a Sims neighbourhood file").into());
     }
     let cs = chunks(d);
     let names: HashMap<u16, String> = cs.iter().filter(|c| &c.kind == b"FAMs").filter_map(|c| Some((c.id, family_name(d, c)?))).collect();

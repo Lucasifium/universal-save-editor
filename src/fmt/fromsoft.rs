@@ -233,7 +233,7 @@ pub fn ptde_pad(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
 }
 
 pub fn ptde_unpad(d: &[u8], tail: &[u8]) -> Result<Vec<u8>, String> {
-    let body = d.get(8..d.len().checked_sub(4).ok_or("slot too short")?).ok_or("slot too short")?;
+    let body = d.get(8..d.len().checked_sub(4).ok_or(problem!(CutOff, "slot too short"))?).ok_or(problem!(CutOff, "slot too short"))?;
     Ok([body, tail].concat())
 }
 
@@ -349,7 +349,7 @@ impl Backend for SlotBackend {
             if self.inv(*leaf).is_some() {
                 continue;
             }
-            let f = self.fields.get(*leaf).ok_or("unknown value")?;
+            let f = self.fields.get(*leaf).ok_or(problem!(NotInGame))?;
             if f.text {
                 let units = text_units(v, f.max as usize)?;
                 for &o in &f.offs {
@@ -382,7 +382,7 @@ impl Backend for SlotBackend {
         if let Some(inv) = self.inv(leaf) {
             return inv.check(leaf, v);
         }
-        let f = self.fields.get(leaf).ok_or("unknown value")?;
+        let f = self.fields.get(leaf).ok_or(problem!(NotInGame))?;
         if f.text {
             return text_units(v, f.max as usize).map(|_| ());
         }
@@ -455,17 +455,17 @@ impl Backend for SlotBackend {
 
 /// A character name as UTF-16 units: one to `max` characters, no control characters.
 fn text_units(v: &Value, max: usize) -> Result<Vec<u16>, String> {
-    let s = v.as_str().ok_or("type a name")?;
+    let s = v.as_str().ok_or(problem!(Empty))?;
     let s = s.trim();
     if s.is_empty() {
-        return Err("a name can't be empty".into());
+        return Err(problem!(Empty).into());
     }
     if s.chars().any(|c| c.is_control()) {
-        return Err("a name can't contain control characters".into());
+        return Err(problem!(Letters, "a name can't contain control characters").into());
     }
     let units: Vec<u16> = s.encode_utf16().collect();
     if units.len() > max {
-        return Err(format!("a name can have at most {max} characters"));
+        return Err(format!("a name can have {max} letters at most"));
     }
     Ok(units)
 }
@@ -548,7 +548,7 @@ const ATTR: (i128, i128) = (1, 99);
 const CURRENCY: (i128, i128) = (0, 999_999_999);
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    match detect(d).ok_or("no FromSoftware character in this slot")? {
+    match detect(d).ok_or(problem!(Missing, "no FromSoftware character in this slot"))? {
         Game::EldenRing => parse_er(d),
         Game::DarkSouls3 => parse_ds3(d),
         Game::DarkSouls2 => parse_ds2(d),
@@ -566,7 +566,7 @@ fn pools(b: &mut Builder, pools: &[(&str, usize)]) {
 }
 
 fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
-    let base = find_er(d).ok_or("no Elden Ring character in this slot")?;
+    let base = find_er(d).ok_or(problem!(Missing, "no Elden Ring character in this slot"))?;
     let mut b = Builder::new(d);
     b.text("Character", "Name", &[base + 0x60], 0x22, 16);
     let class = d.get(base + 0x60 + 0x23).copied().unwrap_or(255) as usize;
@@ -608,7 +608,7 @@ fn souls_note(items: Option<&'static str>, worked_out: &'static str) -> String {
 }
 
 fn parse_ds3(d: &[u8]) -> Result<TreeDoc, String> {
-    let base = find_ds3(d).ok_or("no Dark Souls III character in this slot")?;
+    let base = find_ds3(d).ok_or(problem!(Missing, "no Dark Souls III character in this slot"))?;
     let mut b = Builder::new(d);
     b.text("Character", "Name", &[base + 0x44], 0x20, 16);
     if let Some(class) = DS3_CLASSES.get(b.read(base + 0x6A, 1) as usize) {
@@ -631,7 +631,7 @@ fn parse_ds3(d: &[u8]) -> Result<TreeDoc, String> {
 fn parse_ds2(d: &[u8]) -> Result<TreeDoc, String> {
     use crate::i18n::tx;
     if !is_ds2(d) {
-        return Err("no Dark Souls II character in this slot".into());
+        return Err(problem!(Missing, "no Dark Souls II character in this slot").into());
     }
     let mut b = Builder::new(d);
     b.text("Character", "Name", &[0x3C4], 64, 14);
@@ -661,7 +661,7 @@ const DS1_OFFERINGS: usize = 0x13D;
 
 fn parse_ds1(d: &[u8]) -> Result<TreeDoc, String> {
     use crate::i18n::tx;
-    let class = ds1_class(d).ok_or("no Dark Souls character in this slot")?;
+    let class = ds1_class(d).ok_or(problem!(Missing, "no Dark Souls character in this slot"))?;
     let mut b = Builder::new(d);
     // Remastered keeps the name twice; what follows it is left as it is.
     let twice = name_at(d, 0xF8) == name_at(d, 0x17C);
@@ -684,7 +684,7 @@ fn parse_ds1(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn parse_sekiro(d: &[u8]) -> Result<TreeDoc, String> {
-    let o = find_sekiro(d).ok_or("no Sekiro character in this slot")?;
+    let o = find_sekiro(d).ok_or(problem!(Missing, "no Sekiro character in this slot"))?;
     let mut b = Builder::new(d);
     b.num("Character", "Sen", &[o + 0x64], 4, CURRENCY, "Sen");
     // One byte 0x538 before the health values (alfizari's Sekiro-Save-Editor).

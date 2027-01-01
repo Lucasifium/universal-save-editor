@@ -64,7 +64,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (m, vars) = open(d).ok_or("not a Quest for Glory I save")?;
+    let (m, vars) = open(d).ok_or(problem!(OtherFile, "not a Quest for Glory I save"))?;
     let at = |n: usize| vars + 2 * n;
     let mut b = Builder::new(&m);
     b.inside(d, put);

@@ -34,7 +34,7 @@ fn text(d: &[u8], at: usize, len: usize) -> String {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Master of Orion II save".into());
+        return Err(problem!(OtherFile, "not a Master of Orion II save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Game", "Save name"], text(d, 4, 37));

@@ -42,7 +42,7 @@ pub fn pack(w: &Wrap, json: &[u8]) -> Result<Vec<u8>, String> {
     if unpack(&w.original).is_some_and(|(_, same)| same == json) {
         return Ok(w.original.to_vec());
     }
-    let size = u32::try_from(json.len()).map_err(|_| "This save is too large")?;
+    let size = u32::try_from(json.len()).map_err(|_| problem!(WontFit))?;
     // The game's own streams name system 10 in their head.
     let mut z = GzBuilder::new().operating_system(10).write(w.original[..HEAD].to_vec(), Compression::default());
     let data = [&w.name[..], &size.to_le_bytes(), json].concat();

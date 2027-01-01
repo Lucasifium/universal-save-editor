@@ -206,7 +206,7 @@ impl Info {
             crate::tree::int_in(v, lo as i128, hi as i128, "This number")?;
         }
         if let Some(was) = self.names.get(&leaf) {
-            let s = v.as_str().ok_or("must be text")?;
+            let s = v.as_str().ok_or(problem!(Text))?;
             if s != was && (s.is_empty() || s.chars().count() > super::essentials::MAX_NICKNAME.1 || s.chars().any(char::is_control)) {
                 return Err("A nickname has 1 to 10 letters".into());
             }

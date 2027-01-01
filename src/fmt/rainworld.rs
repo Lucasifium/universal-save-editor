@@ -166,22 +166,22 @@ struct RwBackend {
 impl RwBackend {
     /// The replacement for one changed value (tokens are done per list).
     fn patch(&self, leaf: usize, v: &Value) -> Result<Option<(usize, usize, String)>, String> {
-        Ok(match self.slots.get(leaf).ok_or("unknown value")? {
+        Ok(match self.slots.get(leaf).ok_or(problem!(NotInGame))? {
             Slot::Int { start, end, min, max } => Some((*start, *end, int_in(v, *min, *max, "this number")?.to_string())),
             Slot::Float { start, end } => {
-                let n = v.as_f64().filter(|n| (-1.0..=1.0).contains(n)).ok_or("this must be between -1 and 1")?;
+                let n = v.as_f64().filter(|n| (-1.0..=1.0).contains(n)).ok_or("this must be a number from -1 to 1")?;
                 Some((*start, *end, (n as f32).to_string()))
             }
             Slot::Pick { start, end, texts } => {
-                let t = v.as_str().and_then(|v| texts.iter().find(|t| t.0 == v)).ok_or("pick one of the choices")?;
+                let t = v.as_str().and_then(|v| texts.iter().find(|t| t.0 == v)).ok_or(problem!(PickOne))?;
                 Some((*start, *end, t.1.clone()))
             }
             Slot::Flag { start, end, text } => {
-                let on = v.as_bool().ok_or("this must be true or false")?;
+                let on = v.as_bool().ok_or(problem!(OnOff))?;
                 Some((*start, *end, if on { text.clone() } else { String::new() }))
             }
             Slot::Token { .. } => {
-                v.as_bool().ok_or("this must be true or false")?;
+                v.as_bool().ok_or(problem!(OnOff))?;
                 None
             }
         })
@@ -633,13 +633,13 @@ fn unlocks(r: &mut Reader, lists: &mut Vec<Tokens>, text: &str, (s, e): (usize, 
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Rain World save".into());
+        return Err(problem!(OtherFile, "not a Rain World save").into());
     }
-    let text = std::str::from_utf8(d).map_err(|_| "not UTF-8 text")?;
-    let (vs, ve) = pairs(text).into_iter().find(|(k, _)| k == "save").map(|p| p.1).ok_or("no progression in this file")?;
+    let text = std::str::from_utf8(d).map_err(|_| problem!(Encoding, "not UTF-8 text"))?;
+    let (vs, ve) = pairs(text).into_iter().find(|(k, _)| k == "save").map(|p| p.1).ok_or(problem!(Missing, "no progression in this file"))?;
     let value = &text[vs..ve];
     if value.len() < 32 || !value.as_bytes()[..32].iter().all(|b| b.is_ascii_hexdigit()) {
-        return Err("no checksum in front of the progression".into());
+        return Err(problem!(Missing, "no checksum in front of the progression").into());
     }
     let payload = &value[32..];
     let base = vs + 32;
@@ -694,7 +694,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         campaigns.push(Value::Object(obj));
     }
     if campaigns.is_empty() {
-        return Err("no campaign in this save".into());
+        return Err(problem!(Missing, "no campaign in this save").into());
     }
     let mut root = Map::new();
     if let Some(c) = current {

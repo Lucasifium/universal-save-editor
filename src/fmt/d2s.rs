@@ -297,7 +297,7 @@ struct D2Backend {
 }
 
 fn as_int(v: &Value) -> Result<i64, String> {
-    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| "expected a whole number".to_string())
+    v.as_i64().or_else(|| v.as_f64().filter(|f| f.fract() == 0.0).map(|f| f as i64)).ok_or_else(|| problem!(Whole).to_string())
 }
 
 impl D2Backend {
@@ -319,9 +319,9 @@ impl Backend for D2Backend {
         if changes.is_empty() {
             return Ok(d.clone());
         }
-        let lay = layout(d).ok_or("unknown file version")?;
+        let lay = layout(d).ok_or(problem!(Version, "unknown file version"))?;
         let start = lay.stats + 2;
-        let (mut stats, end) = read_stats(d, start).ok_or("the attributes couldn't be read")?;
+        let (mut stats, end) = read_stats(d, start).ok_or(problem!(Damaged, "the attributes couldn't be read"))?;
         let mut skills: Vec<(usize, u8)> = vec![];
         let mut bits: Vec<(usize, u8, bool)> = vec![];
         let mut header: Vec<(usize, u8)> = vec![];
@@ -331,7 +331,7 @@ impl Backend for D2Backend {
             let n = as_int(v)?;
             let (lo, hi) = self.range(t);
             if n < lo || n > hi {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
             match t {
                 Target::Stat(id) => {
@@ -369,7 +369,7 @@ impl Backend for D2Backend {
         // Skills: "if" right after the attributes, then one byte per skill.
         let skills_at = (end as isize + shift) as usize;
         if out.get(skills_at..skills_at + 2) != Some(&b"if"[..]) {
-            return Err("the skills section wasn't where it should be".into());
+            return Err(problem!(Layout, "the skills section wasn't where it should be").into());
         }
         for (i, n) in skills {
             out[skills_at + 2 + i] = n;
@@ -398,7 +398,7 @@ impl Backend for D2Backend {
         let n = as_int(v)?;
         let (lo, hi) = self.range(&self.targets[leaf]);
         if n < lo || n > hi {
-            return Err(format!("must be between {lo} and {hi}"));
+            return Err(format!("this must be a number from {lo} to {hi}"));
         }
         Ok(())
     }
@@ -410,12 +410,12 @@ impl Backend for D2Backend {
 
 /// Applies item edits through the d2s crate (which fixes the size and checksum again).
 fn write_items(d: &[u8], edits: &[(ItemAt, ItemField, i64)]) -> Result<Vec<u8>, String> {
-    let mut s = ::d2s::D2Save::from_bytes_with(d, &Data).map_err(|e| format!("the items couldn't be read: {e}"))?;
+    let mut s = ::d2s::D2Save::from_bytes_with(d, &Data).map_err(|e| problem!(Damaged, fmt "the items couldn't be read: {e}"))?;
     for &(at, field, n) in edits {
-        let it = item_mut(&mut s, at).ok_or("an edited item wasn't found")?;
+        let it = item_mut(&mut s, at).ok_or(problem!(Lost, "an edited item wasn't found"))?;
         set_item_field(it, field, n);
     }
-    s.to_bytes_with(&Data).map_err(|e| format!("the items couldn't be written: {e}"))
+    s.to_bytes_with(&Data).map_err(|e| problem!(Repack, fmt "the items couldn't be written: {e}"))
 }
 
 pub(crate) fn set_item_field(it: &mut ::d2s::Item, field: ItemField, n: i64) {
@@ -429,18 +429,18 @@ pub(crate) fn set_item_field(it: &mut ::d2s::Item, field: ItemField, n: i64) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Diablo II character".into());
+        return Err(problem!(OtherFile, "not a Diablo II character").into());
     }
     if u32_at(d, 12) != Some(checksum(d)) {
-        return Err("the character's checksum doesn't match".into());
+        return Err(problem!(Checksum, "the character's checksum doesn't match").into());
     }
     let lay = layout(d).unwrap();
     if d.get(lay.stats..lay.stats + 2) != Some(&b"gf"[..]) {
-        return Err("no attributes section".into());
+        return Err(problem!(Missing, "no attributes section").into());
     }
-    let (stats, end) = read_stats(d, lay.stats + 2).ok_or("the attributes couldn't be read")?;
+    let (stats, end) = read_stats(d, lay.stats + 2).ok_or(problem!(Damaged, "the attributes couldn't be read"))?;
     if d.get(end..end + 2) != Some(&b"if"[..]) || d.len() < end + 32 {
-        return Err("no skills section".into());
+        return Err(problem!(Missing, "no skills section").into());
     }
     let mut view = Map::new();
     let mut editable = HashMap::new();

@@ -67,7 +67,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an ASTLIBRA Revision save".into());
+        return Err(problem!(OtherFile, "not an ASTLIBRA Revision save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Hero", "Level"], RECORD_AT + LEVEL, Kind::I32, 1, OPEN);
@@ -120,7 +120,7 @@ pub fn looks_older(d: &[u8]) -> bool {
 
 pub fn parse_older(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_older(d) {
-        return Err("not an older ASTLIBRA Revision SAVE_SYSTEM file".into());
+        return Err(problem!(OtherFile, "not an older ASTLIBRA Revision SAVE_SYSTEM file").into());
     }
     let mut b = Builder::new(d);
     for (k, r) in d.chunks(TAIL).enumerate() {

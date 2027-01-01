@@ -57,7 +57,7 @@ pub fn open(d: &[u8], path: &str) -> Option<(String, bool, Vec<u8>)> {
 }
 
 pub fn pack(salt: &str, data: &[u8]) -> Result<Vec<u8>, String> {
-    let v: serde_json::Value = serde_json::from_slice(data).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
+    let v: serde_json::Value = serde_json::from_slice(data).map_err(|e| problem!(Json, fmt "The save is no longer valid JSON: {e}"))?;
     let json = serde_json::to_vec(&v).map_err(|e| e.to_string())?;
     let mut text = json.clone();
     text.extend_from_slice(md5_hex(&json, salt).as_bytes());

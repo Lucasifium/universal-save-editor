@@ -344,7 +344,7 @@ fn set_picks(d: &[u8], (_, at, end, props): &(i32, usize, usize, Vec<Prop>), pic
 /// item tiers: tags `T<id>[:<id of the left hand>]` with the tier's word.
 fn post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
     let lost = || "this soldier or item could not be found in the save again".to_string();
-    let number = |x: &str| x.parse::<i32>().map_err(|_| "bad request".to_string());
+    let number = |x: &str| x.parse::<i32>().map_err(|_| problem!(Lost).to_string());
     let objs: HashMap<i32, _> = scan(out).into_iter().map(|o| (o.0, o)).collect();
     let mut edits: Vec<Edit> = vec![];
     let mut soldiers: Vec<(i32, Vec<(i32, i32)>)> = vec![];
@@ -365,7 +365,7 @@ fn post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(
             continue;
         }
         let ids = tag[1..].split(':').map(number).collect::<Result<Vec<i32>, _>>()?;
-        let &[id, rank, branch] = ids.as_slice() else { return Err("bad request".into()) };
+        let &[id, rank, branch] = ids.as_slice() else { return Err(problem!(Lost).into()) };
         let i = match soldiers.iter().position(|x| x.0 == id) {
             Some(i) => i,
             None => {
@@ -421,7 +421,7 @@ fn stat_label(s: &str) -> String {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let objs = objects(d);
     if objs.is_empty() {
-        return Err("no XCOM 2 state objects found".into());
+        return Err(problem!(Missing, "no XCOM 2 state objects found").into());
     }
     let by_id: HashMap<i32, &Vec<Prop>> = objs.iter().map(|(id, p)| (*id, p)).collect();
     let template = |p: &[Prop]| get(p, "m_TemplateName").and_then(|t| t.name_value(d));
@@ -630,7 +630,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         n += 1;
     }
     if n == 0 && hq.is_none() {
-        return Err("no XCOM 2 HQ or soldiers found".into());
+        return Err(problem!(Missing, "no XCOM 2 HQ or soldiers found").into());
     }
     if chimera {
         return Ok(b.finish("XCOM 2 game data", Checksum::None).with_note(

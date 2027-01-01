@@ -53,7 +53,7 @@ pub fn looks2(d: &[u8]) -> bool {
 }
 
 pub fn parse2(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = newest(d, true).filter(|_| looks2(d)).ok_or("not an Advance Wars 2 save")?;
+    let at = newest(d, true).filter(|_| looks2(d)).ok_or(problem!(OtherFile, "not an Advance Wars 2 save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Save", "Coins"], at + 0x442, Kind::U32, 0, 50_000);
     b.ranged(&["Save", "Points"], at + 0x446, Kind::U32, 0, 9999);
@@ -61,7 +61,7 @@ pub fn parse2(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = newest(d, false).filter(|_| looks(d)).ok_or("not an Advance Wars save")?;
+    let at = newest(d, false).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not an Advance Wars save"))?;
     let mut b = Builder::new(d);
     // Japanese saves keep the name in Shift-JIS: it is shown only when it is plain ASCII.
     let raw: Vec<u8> = d[at + 0x372..at + 0x37a].iter().copied().take_while(|&c| c != 0).collect();

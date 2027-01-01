@@ -164,7 +164,7 @@ impl Reader<'_> {
     fn take(&mut self, n: usize) -> Result<usize, String> {
         let at = self.pos;
         if at.saturating_add(n) > self.d.len() {
-            return Err("unexpected end of player file".into());
+            return Err(problem!(CutOff, "unexpected end of player file").into());
         }
         self.pos += n;
         Ok(at)
@@ -192,11 +192,11 @@ impl Reader<'_> {
             }
             shift += 7;
             if shift > 28 {
-                return Err("bad string".into());
+                return Err(problem!(Damaged, "bad string").into());
             }
         }
         let o = self.take(len)?;
-        let s = std::str::from_utf8(&self.d[o..o + len]).map_err(|_| "bad string")?.to_string();
+        let s = std::str::from_utf8(&self.d[o..o + len]).map_err(|_| problem!(Damaged, "bad string"))?.to_string();
         Ok((start, self.pos, s))
     }
 }
@@ -251,14 +251,14 @@ impl Builder {
         // Sanity checks: a misread layout shows up as nonsense ids/stacks right away.
         // (1.3.5 files are read exactly to their end instead, so any stack a cheat made is fine.)
         if !(0..20_000).contains(&id) {
-            return Err("unexpected player layout".into());
+            return Err(problem!(Layout, "unexpected player layout").into());
         }
         self.add(&mut m, &ptr, "Item", Value::from(item_name(id)), Field::Item { at });
         if stack {
             let s = r.take(4)?;
             let n = i32::from_le_bytes(r.d[s..s + 4].try_into().unwrap());
             if n < 0 || (n > 1_000_000 && !before_1_4(self.version)) {
-                return Err("unexpected player layout".into());
+                return Err(problem!(Layout, "unexpected player layout").into());
             }
             self.add(&mut m, &ptr, "Stack", Value::from(n), Field::Stack { at: s, max: stack_cap(self.version, n.into()) });
         }
@@ -270,7 +270,7 @@ impl Builder {
         if fav {
             let f = r.take(1)?;
             if r.d[f] > 1 {
-                return Err("unexpected player layout".into());
+                return Err(problem!(Layout, "unexpected player layout").into());
             }
             self.add(&mut m, &ptr, "Favorite", Value::Bool(r.d[f] != 0), Field::Bool { at: f });
         }
@@ -304,19 +304,19 @@ impl Backend for PlrBackend {
         for (leaf, v) in changes {
             let (at, bytes) = match &self.fields[*leaf] {
                 Field::Name { start, end } => {
-                    let s = v.as_str().ok_or("expected text")?;
+                    let s = v.as_str().ok_or(problem!(Text))?;
                     p.add(*start, *end, net_string(s));
                     continue;
                 }
                 Field::Difficulty { at } => {
-                    let i = difficulties(self.version).iter().position(|d| Some(*d) == v.as_str()).ok_or("unknown difficulty")?;
+                    let i = difficulties(self.version).iter().position(|d| Some(*d) == v.as_str()).ok_or(problem!(NotInGame))?;
                     (*at, vec![i as u8])
                 }
                 Field::Int { at, min, max } => (*at, (int_in(v, *min as i128, *max as i128, "This value")? as i32).to_le_bytes().to_vec()),
-                Field::Bool { at } => (*at, vec![u8::from(v.as_bool().ok_or("expected on/off")?)]),
-                Field::Item { at } => (*at, known_item(self.version, v.as_str().ok_or("expected text")?).ok_or("unknown item")?.to_le_bytes().to_vec()),
+                Field::Bool { at } => (*at, vec![u8::from(v.as_bool().ok_or(problem!(OnOff))?)]),
+                Field::Item { at } => (*at, known_item(self.version, v.as_str().ok_or(problem!(Text))?).ok_or(problem!(NotInGame))?.to_le_bytes().to_vec()),
                 Field::Stack { at, max } => (*at, (int_in(v, 0, (*max).into(), "Stack")? as i32).to_le_bytes().to_vec()),
-                Field::Prefix { at } => (*at, vec![known_prefix(self.version, v.as_str().ok_or("expected text")?).ok_or("unknown prefix")?]),
+                Field::Prefix { at } => (*at, vec![known_prefix(self.version, v.as_str().ok_or(problem!(Text))?).ok_or(problem!(NotInGame))?]),
             };
             p.add(at, at + bytes.len(), bytes);
         }
@@ -324,19 +324,19 @@ impl Backend for PlrBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let s = || v.as_str().ok_or_else(|| "expected text".to_string());
+        let s = || v.as_str().ok_or_else(|| problem!(Text).to_string());
         match &self.fields[leaf] {
             Field::Name { .. } => match s()?.chars().count() {
-                0 => Err("the name can't be empty".into()),
+                0 => Err(problem!(Empty).into()),
                 n if n > 20 => Err("Terraria names can be at most 20 characters".into()),
                 _ => Ok(()),
             },
-            Field::Difficulty { .. } => difficulties(self.version).contains(&s()?).then_some(()).ok_or_else(|| "unknown difficulty".into()),
+            Field::Difficulty { .. } => difficulties(self.version).contains(&s()?).then_some(()).ok_or_else(|| problem!(NotInGame).into()),
             Field::Int { min, max, .. } => int_in(v, *min as i128, *max as i128, "This value").map(|_| ()),
             Field::Bool { .. } => Ok(()),
-            Field::Item { .. } => known_item(self.version, s()?).map(|_| ()).ok_or_else(|| format!("there's no item called \u{201C}{}\u{201D}", s().unwrap_or_default())),
+            Field::Item { .. } => known_item(self.version, s()?).map(|_| ()).ok_or_else(|| problem!(NotInGame, fmt "there's no item called \u{201C}{}\u{201D}", s().unwrap_or_default())),
             Field::Stack { max, .. } => int_in(v, 0, (*max).into(), "Stack").map(|_| ()),
-            Field::Prefix { .. } => known_prefix(self.version, s()?).map(|_| ()).ok_or_else(|| "unknown prefix".into()),
+            Field::Prefix { .. } => known_prefix(self.version, s()?).map(|_| ()).ok_or_else(|| problem!(NotInGame).into()),
         }
     }
 
@@ -394,11 +394,11 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Terraria player".into());
+        return Err(problem!(OtherFile, "not a Terraria player").into());
     }
     let v = i32::from_le_bytes(d[0..4].try_into().unwrap());
     if v < MIN_VERSION && !before_1_4(v) {
-        return Err(format!("player file version {v} is older than Terraria 1.4"));
+        return Err(problem!(Version, fmt "player file version {v} is older than Terraria 1.4"));
     }
     // File versions above 318 (Terraria 1.4.5) come in two layouts seen in real files: with the
     // extra bytes the code below reads, or laid out like 1.4.4. A wrong guess shows up as
@@ -408,7 +408,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if v > 318 {
         return match (parse_layout(d, true), parse_layout(d, false)) {
             (Ok(doc), Err(_)) | (Err(_), Ok(doc)) => Ok(doc),
-            (Ok(_), Ok(_)) => Err("can't tell which player layout this file uses (every slot is empty)".into()),
+            (Ok(_), Ok(_)) => Err(problem!(Layout, "can't tell which player layout this file uses (every slot is empty)").into()),
             (Err(e), Err(_)) => Err(e),
         };
     }
@@ -577,7 +577,7 @@ fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
     }
     let counts = if before_1_4(v) {
         // The last thing in the file: anything left over, or short, is another layout.
-        let angler = tail(&mut r, v).filter(|_| r.pos == d.len()).ok_or("unexpected player layout")?.0;
+        let angler = tail(&mut r, v).filter(|_| r.pos == d.len()).ok_or(problem!(Layout, "unexpected player layout"))?.0;
         vec![("Angler quests completed", angler)]
     } else {
         b.container(&mut r, &mut root, "Void Vault", 40, true, v >= 255)?;

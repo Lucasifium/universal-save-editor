@@ -85,12 +85,12 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
         let lost = || "This item isn't in the save".to_string();
         let (slot, id) = tag.split_once(':').ok_or_else(lost)?;
         let (slot, id): (usize, u16) = (slot.parse().map_err(|_| lost())?, id.parse().map_err(|_| lost())?);
-        let n: u16 = n.parse().map_err(|_| "This value is out of range")?;
+        let n: u16 = n.parse().map_err(|_| problem!(OutOfRange))?;
         if n == 0 {
             continue;
         }
         let bag = SLOTS.get(slot).ok_or_else(lost)?.1 + BAG;
-        let at = (0..BAG_LEN).map(|i| bag + i * 4).find(|&at| le16(d, at) == FREE).ok_or("The bag is full")?;
+        let at = (0..BAG_LEN).map(|i| bag + i * 4).find(|&at| le16(d, at) == FREE).ok_or(problem!(NoRoom))?;
         d[at..at + 2].copy_from_slice(&id.to_le_bytes());
         d[at + 2..at + 4].copy_from_slice(&n.to_le_bytes());
     }
@@ -99,7 +99,7 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Final Fantasy III (3D Remake) save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy III (3D Remake) save").into());
     }
     let mut b = Builder::new(d);
     b.inside(d, check);

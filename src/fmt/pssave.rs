@@ -256,8 +256,8 @@ fn xps_sum(body: &[u8]) -> u32 {
 
 /// Writes `data` as the file `name` of the save `original`, keeping everything else.
 pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<u8>, String> {
-    let (_, files) = open(original, if kind == Kind::Psx { "psx" } else { "" }).ok_or("the original save no longer reads")?;
-    let idx = files.iter().position(|f| f.name == name).ok_or_else(|| format!("{name} isn't in this save"))?;
+    let (_, files) = open(original, if kind == Kind::Psx { "psx" } else { "" }).ok_or(problem!(Reread, "the original save no longer reads"))?;
+    let idx = files.iter().position(|f| f.name == name).ok_or_else(|| problem!(Lost, fmt "{name} isn't in this save"))?;
     let same = files[idx].data.len() == data.len();
     // Unchanged data keeps the file exactly as it was (repacking needn't give the same bytes).
     if files[idx].data == data && !matches!(kind, Kind::Psv1 | Kind::Psv2) {
@@ -337,7 +337,7 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
         }
         Kind::Max => {
             let n = u32_at(original, 0x54).unwrap_or_default() as usize;
-            let raw = super::lzari::decompress(&original[MAX_HEADER - 4..]).ok_or("the save's packed data no longer reads")?;
+            let raw = super::lzari::decompress(&original[MAX_HEADER - 4..]).ok_or(problem!(Reread, "the save's packed data no longer reads"))?;
             let mut packed = vec![];
             let mut at = 0;
             for f in files.iter().take(n) {
@@ -388,13 +388,13 @@ pub fn save(kind: Kind, original: &[u8], name: &str, data: &[u8]) -> Result<Vec<
             out
         }
         Kind::Xps => {
-            let body = xps_body(original).ok_or("the save's header no longer reads")?;
-            let (_, end) = xps_files(original).ok_or("the save's files no longer read")?;
-            let first = xps_entry(original, body).ok_or("the save's files no longer read")?.len();
+            let body = xps_body(original).ok_or(problem!(Reread, "the save's header no longer reads"))?;
+            let (_, end) = xps_files(original).ok_or(problem!(Reread, "the save's files no longer read"))?;
+            let first = xps_entry(original, body).ok_or(problem!(Reread, "the save's files no longer read"))?.len();
             let mut out = original[..body + first].to_vec();
             let mut at = body + first;
             for f in &files {
-                let mut e = xps_entry(original, at).ok_or("the save's files no longer read")?.to_vec();
+                let mut e = xps_entry(original, at).ok_or(problem!(Reread, "the save's files no longer read"))?.to_vec();
                 let (n, len) = (e.len(), u32_at(&e, 66).unwrap_or_default() as usize);
                 put32(&mut e, 66, f.data.len() as u32);
                 out.extend(e);

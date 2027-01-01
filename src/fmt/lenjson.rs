@@ -54,10 +54,10 @@ pub fn open_first(data: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack_first(old: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let (_, rest) = first(old).ok_or("the save is cut off")?;
+    let (_, rest) = first(old).ok_or(problem!(CutOff))?;
     let mut out = [pack(json), rest.to_vec()].concat();
     if out.len() > old.len() {
-        return Err("the save has no room for this".into());
+        return Err(problem!(NoRoom, "the save has no room for this").into());
     }
     out.resize(old.len(), 0);
     Ok(out)

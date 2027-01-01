@@ -265,7 +265,7 @@ pub fn offer(doc: &mut TreeDoc, people: &[(&'static str, usize, String)]) {
 /// Puts `xml` at the end of what `node` holds.
 fn append(d: &[u8], p: &mut Patches, node: &Node, tag: &str, xml: String) -> Result<(), String> {
     if d[..node.cs].ends_with(b"/>") {
-        let start = d[..node.cs].iter().rposition(|&b| b == b'<').ok_or("a list the save should have is missing")?;
+        let start = d[..node.cs].iter().rposition(|&b| b == b'<').ok_or(problem!(Missing, "a list the save should have is missing"))?;
         p.add(start, node.cs, format!("<{tag}>{xml}</{tag}>").into_bytes());
     } else {
         p.add(node.ce, node.ce, xml.into_bytes());
@@ -299,11 +299,11 @@ impl Additions for Adds {
     fn check(&self, n: usize, v: &Value) -> Result<(), String> {
         let top = match &self.0[n] {
             What::Perk(..) if v.is_boolean() => return Ok(()),
-            What::Perk(..) => return Err("must be on or off".into()),
+            What::Perk(..) => return Err(problem!(OnOff).into()),
             What::Skill(..) => TOP_SKILL,
             What::Item(_, most) => *most,
         };
-        if v.as_i64().is_some_and(|n| (0..=top).contains(&n)) { Ok(()) } else { Err(format!("Must be between 0 and {top}")) }
+        if v.as_i64().is_some_and(|n| (0..=top).contains(&n)) { Ok(()) } else { Err(format!("this must be a number from 0 to {top}")) }
     }
 
     fn write(&self, d: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {

@@ -39,7 +39,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Star Fox 64 save".into());
+        return Err(problem!(OtherFile, "not a Star Fox 64 save").into());
     }
     let mut b = Builder::new(d);
     let list = |names: &[&str]| names.iter().enumerate().map(|(i, n)| (n.to_string(), i as u64)).collect::<Vec<_>>();

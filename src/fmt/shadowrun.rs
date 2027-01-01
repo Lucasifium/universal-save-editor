@@ -167,7 +167,7 @@ impl Backend for Back {
         let mut points: Vec<Vec<u8>> = all.iter().filter(|f| f.number == POINT && f.wire == 2).map(|f| self.data[f.body..f.end].to_vec()).collect();
         for (id, v) in changes {
             let leaf = self.leaves[*id];
-            let v = v.as_u64().ok_or("this value must be a whole number")?;
+            let v = v.as_u64().ok_or(problem!(Whole))?;
             let point = points.get_mut(leaf.point).ok_or_else(bad)?;
             *point = match leaf.attribute {
                 None => with_number(point, NUYEN, v),

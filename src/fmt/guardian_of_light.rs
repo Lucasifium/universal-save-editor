@@ -99,7 +99,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let raw = unpack(file).ok_or("not a Guardian of Light save")?;
+    let raw = unpack(file).ok_or(problem!(OtherFile, "not a Guardian of Light save"))?;
     let mut b = Builder::new(&raw);
     b.inside(file, pack);
     let yes = [("No".to_string(), 0), ("Yes".to_string(), 1)];

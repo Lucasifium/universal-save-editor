@@ -78,7 +78,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not a Tales of Symphonia save")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not a Tales of Symphonia save"))?;
     let mut b = Builder::new(d);
     b.big_endian = l.big_endian;
     let g = "Party";

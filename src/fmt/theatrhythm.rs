@@ -120,7 +120,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (at, n) in changes {
-        let n: u8 = n.parse().map_err(|_| "this must be a whole number".to_string())?;
+        let n: u8 = n.parse().map_err(|_| problem!(Whole).to_string())?;
         if let Some(b) = at.parse::<usize>().ok().and_then(|at| d.get_mut(at)) {
             *b = FOUND | n;
         }

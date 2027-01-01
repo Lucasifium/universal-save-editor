@@ -60,7 +60,7 @@ impl Backend for Party {
         let mut out = (*self.save).clone();
         let mut todo = vec![];
         for (leaf, v) in changes {
-            let n = v.as_i64().ok_or("expected a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             todo.extend(self.places[*leaf].iter().map(|p| (p.at.clone(), n)));
         }
         // From the back, so the places in front stay where they are.
@@ -69,7 +69,7 @@ impl Backend for Party {
             out.splice(at, n.to_string().bytes().flat_map(|b| [b, 0]));
         }
         let size = self.size + out.len() - self.save.len();
-        put32(&mut out, self.record + 4, u32::try_from(size).map_err(|_| "The save is too big")?);
+        put32(&mut out, self.record + 4, u32::try_from(size).map_err(|_| problem!(WontFit))?);
         Ok(out)
     }
 
@@ -77,7 +77,7 @@ impl Backend for Party {
         let Place { least, most, .. } = self.places[leaf][0];
         match v.as_i64() {
             Some(n) if (least..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between {least} and {most}")),
+            _ => Err(format!("this must be a whole number from {least} to {most}")),
         }
     }
 
@@ -178,11 +178,11 @@ impl Shown {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (record, size) = party(d).filter(|_| looks(d)).ok_or("Not a Fantasy Sango 5 save.")?;
+    let (record, size) = party(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "Not a Fantasy Sango 5 save"))?;
     let start = record + 8;
     let letters: Vec<u8> = d[start..start + size].chunks_exact(2).map(|c| if c[1] == 0 && c[0] < 0x80 { c[0] } else { b'?' }).collect();
     let text = Text { letters, start };
-    let all = text.block(0).ok_or("The party can't be read.")?;
+    let all = text.block(0).ok_or(problem!(Damaged, "The party can't be read"))?;
     let part = |name: &str| text.find(&all, format!("\"{name}\":").as_bytes()).and_then(|at| text.block(at));
     let mut s = Shown::default();
     if let Some(stash) = part("__stash") {

@@ -312,14 +312,14 @@ impl Backend for WukongBackend {
         if changes.is_empty() {
             return Ok(self.raw.clone());
         }
-        let (header, enc) = split(&self.raw).ok_or("not a Black Myth: Wukong save")?;
+        let (header, enc) = split(&self.raw).ok_or(problem!(OtherFile, "not a Black Myth: Wukong save"))?;
         let mut body = enc;
         xor(&mut body);
         for (id, v) in changes {
             body = match &self.leaves[*id] {
                 Leaf::Value { path, last, float } => {
                     let (wire, payload) = if *float {
-                        (5u8, (v.as_f64().ok_or("a number is needed")? as f32).to_le_bytes().to_vec())
+                        (5u8, (v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes().to_vec())
                     } else {
                         let n = v.as_u64().or_else(|| v.as_f64().filter(|f| *f >= 0.0).map(|f| f as u64)).ok_or("a whole number of 0 or more is needed")?;
                         let mut p = vec![];
@@ -335,13 +335,13 @@ impl Backend for WukongBackend {
                     add_owned(&body, *list, *id, *serial, *counter)
                 }
             }
-            .ok_or("the save's layout is not what this editor expects")?;
+            .ok_or(problem!(Layout, "the save's layout is not what this editor expects"))?;
         }
         xor(&mut body);
         let sum = md5hex(&body);
         // The checksum is field 1 of the header (32 characters, same length either way).
-        let hf = fields(&header).ok_or("bad header")?;
-        let c = hf.iter().find(|f| f.num == 1 && f.wire == 2).ok_or("the header has no checksum")?;
+        let hf = fields(&header).ok_or(problem!(Damaged, "bad header"))?;
+        let c = hf.iter().find(|f| f.num == 1 && f.wire == 2).ok_or(problem!(Lost, "the header has no checksum"))?;
         let mut h = header.clone();
         h[c.pay.0..c.pay.1].copy_from_slice(sum.as_bytes());
         Ok(join(&h, &body))
@@ -349,14 +349,14 @@ impl Backend for WukongBackend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if let Leaf::Add { .. } = self.leaves[leaf] {
-            return if v.as_bool().is_some() { Ok(()) } else { Err("Tick or untick it".into()) };
+            return if v.as_bool().is_some() { Ok(()) } else { Err(problem!(OnOff).into()) };
         }
         if v.as_f64().is_some_and(|f| f < 0.0) {
             return Err("This value can't be negative".into());
         }
         // The game keeps counts as 32-bit numbers.
         if v.as_f64().is_some_and(|f| f > i32::MAX as f64) {
-            return Err(format!("At most {}", i32::MAX));
+            return Err(format!("this can be {} at most", i32::MAX));
         }
         Ok(())
     }
@@ -379,17 +379,17 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, enc) = split(d).ok_or("not a Black Myth: Wukong save")?;
+    let (_, enc) = split(d).ok_or(problem!(OtherFile, "not a Black Myth: Wukong save"))?;
     let mut body = enc;
     xor(&mut body);
     let role = [st(1, 0), st(1, 0)];
     let at = |extra: &[Step]| -> Vec<Step> { role.iter().chain(extra).copied().collect() };
     // Role base (1), bag (2), actor (3) inside the role data.
     let base = at(&[st(1, 0)]);
-    let level = get_varint(&body, &base, 4).filter(|_| nth_field(&body, st(1, 0)).is_some()).ok_or("this file holds no character")?;
+    let level = get_varint(&body, &base, 4).filter(|_| nth_field(&body, st(1, 0)).is_some()).ok_or(problem!(NoPlayer, "this file holds no character"))?;
     let bag = BAG.to_vec();
-    let bagf = msg_at(&body, &bag).ok_or("no inventory in this file")?.to_vec();
-    let bag_fields = fields(&bagf).ok_or("bad inventory")?;
+    let bagf = msg_at(&body, &bag).ok_or(problem!(Missing, "no inventory in this file"))?.to_vec();
+    let bag_fields = fields(&bagf).ok_or(problem!(Damaged, "bad inventory"))?;
     // The money entry of type 1 (the game's only currency).
     let money_idx = bag_fields
         .iter()
@@ -398,7 +398,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let inner = &bagf[f.pay.0..f.pay.1];
             fields(inner).is_some_and(|ff| ff.iter().any(|x| x.num == 1 && x.wire == 0 && inner[x.pay.0] == 1))
         })
-        .ok_or("no Will entry")?;
+        .ok_or(problem!(Missing, "no Will entry"))?;
     let mut will_path = bag.clone();
     will_path.push(st(1, money_idx));
     let prog = at(&[st(3, 0), st(2, 0)]);

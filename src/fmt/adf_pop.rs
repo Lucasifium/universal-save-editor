@@ -40,7 +40,7 @@ impl Backend for Animals {
         for (leaf, v) in changes {
             match &self.leaves[*leaf] {
                 Leaf::Number { at, .. } => {
-                    let n = v.as_f64().ok_or("not a number")? as f32;
+                    let n = v.as_f64().ok_or(problem!(Number))? as f32;
                     out[*at..at + 4].copy_from_slice(&n.to_le_bytes());
                 }
                 Leaf::GreatOne(at) => out[*at] = out[*at] & !1 | u8::from(v == &Value::Bool(true)),
@@ -59,10 +59,10 @@ impl Backend for Animals {
         match &self.leaves[leaf] {
             Leaf::Number { lo, hi, .. } => match v.as_f64() {
                 Some(n) if (*lo..=*hi).contains(&(n as f32)) => Ok(()),
-                _ => Err(format!("Must be between {lo} and {hi}")),
+                _ => Err(format!("this must be a number from {lo} to {hi}")),
             },
             Leaf::GreatOne(_) if v.is_boolean() => Ok(()),
-            Leaf::GreatOne(_) => Err("Must be yes or no".into()),
+            Leaf::GreatOne(_) => Err(problem!(OnOff).into()),
             Leaf::Pressure(..) if v.as_u64() == Some(0) => Ok(()),
             Leaf::Pressure(..) => Err("It can only be cleared (0)".into()),
         }
@@ -140,7 +140,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    build(d).ok_or_else(|| "not a theHunter animal population".to_string())
+    build(d).ok_or_else(|| problem!(OtherFile, "not a theHunter animal population").to_string())
 }
 
 fn build(d: &[u8]) -> Option<TreeDoc> {

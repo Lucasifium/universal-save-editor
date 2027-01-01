@@ -39,7 +39,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = hero(d).ok_or("the hero was not found in this save")?;
+    let at = hero(d).ok_or(problem!(NoPlayer, "the hero was not found in this save"))?;
     let mut b = Builder::new(d);
     b.info(&["Hero", "Level"], int(d, at + LEVEL));
     b.ranged(&["Hero", "Experience"], at + EXPERIENCE, Kind::I32, 0, OPEN);
