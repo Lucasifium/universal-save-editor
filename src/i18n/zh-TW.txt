@@ -46946,9 +46946,6 @@ Toughness
 = 韌性
 
 # Legend of Mana
-The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= 存檔的檢查碼會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
-
 data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for this game first.
 = 位於 Documents\Legend of Mana\Steam\<Steam ID> 的 data_000_NNNN.bin（2021 年重製版）。盧克，以及主角、同伴和寵物的等級、經驗、HP和能力值。存檔的檢查碼會自動重新寫入。請先關閉此遊戲的 Steam 雲端。
 
@@ -47229,9 +47226,6 @@ Samurai
 = 武士
 
 # Bayonetta
-The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= 存檔的檢查字會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
-
 Game screen: halos and the count of each item (up to 99). The save's check word is written again
 = 遊戲畫面：光環（Halo）和每種物品的數量（最多 99）。存檔的檢查字會重新寫入
 
@@ -47296,9 +47290,6 @@ Career stage
 = 生涯階段
 
 # Mafia III: Definitive Edition
-The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= 存檔的 CRC 會自動重新寫入。請為該遊戲關閉 Steam 雲端，否則雲端副本可能會取代已編輯的存檔。
-
 Game screen: the money in your wallet and in your stash. The save's CRC is written again
 = 遊戲畫面：錢包與藏匿處中的錢。存檔的 CRC 會重新寫入
 
@@ -47344,9 +47335,6 @@ Stalker
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened.
 = Documents\My Games\Beyond the Sword\Saves（single、auto、pbem 等）中的 <name>.CivBeyondSwordSave。第一位玩家的金幣（單人遊戲中就是你的）。遊戲資料會重新壓縮，存檔校驗和也會為你重新寫入。用模組或帶有自己遊戲資料的劇本製作的存檔不會開啟。
 
-The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
-= 遊戲資料會重新壓縮，存檔校驗和也會為你重新寫入。只讀取第一位玩家的金幣。
-
 Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
 = Documents\My Games\Beyond the Sword\Saves\single（還有 auto、pbem、hotseat）
 
@@ -47360,9 +47348,6 @@ Gold per turn
 
 <name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
 = %APPDATA%\Factorio\saves 中的 <name>.zip（Factorio 2.x）。唯讀：製作存檔時的遊戲版本、劇本和模組。存檔不會有任何改動。
-
-Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
-= 唯讀：存檔的標頭（遊戲版本、劇本和模組）。存檔不會有任何改動。
 
 Base mod
 = 基礎模組
@@ -61627,9 +61612,6 @@ Glitch
 
 Gadget ammo
 = 裝置彈藥
-
-Newest autosave
-= 最新自動存檔
 
 Autosaves
 = 自動存檔

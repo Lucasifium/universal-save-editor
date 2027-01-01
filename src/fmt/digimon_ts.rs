@@ -7,7 +7,6 @@
 
 use super::bytes::le32;
 use super::fields::{unique, Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use aes::Aes128;
@@ -112,7 +111,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.ranged(&["Items", &unique(&mut seen, item)], at + 8, Kind::U32, 1, 999);
         }
     }
-    Some(b.finish(KIND, Checksum::Repack(encrypt)).with_note(tx("Turn Steam Cloud off for this game first. The save's encryption is handled.")))
+    Some(b.finish(KIND, Checksum::Repack(encrypt)))
 }
 
 #[cfg(test)]

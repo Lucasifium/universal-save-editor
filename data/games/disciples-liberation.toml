@@ -11,8 +11,6 @@ tiles = [
 [[sections]]
 title = "Avyanna"
 rows = [
-    ["Level", "/Player/Units/0/Stats/Level"],
-    ["Experience", "/Player/Units/0/Stats/Experience"],
     ["Unspent skill points", "/Player/UnspentSkillPoints"],
     ["Gold", "/Player/Resources/items/2"],
 ]

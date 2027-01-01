@@ -46946,9 +46946,6 @@ Toughness
 = Robustezza
 
 # Legend of Mana
-The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= Il checksum del salvataggio viene riscritta per te. Disattiva Steam Cloud per il gioco, altrimenti la copia nel cloud può sostituire un salvataggio modificato.
-
 data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for this game first.
 = data_000_NNNN.bin da Documents\Legend of Mana\Steam\<id Steam> (il remaster del 2021). Lucre e livello, esperienza, HP e statistiche dell'eroe, del compagno e dell'animale. Il checksum del salvataggio viene riscritta per te. Disattiva prima Steam Cloud per questo gioco.
 
@@ -47229,9 +47226,6 @@ Samurai
 = Samurai
 
 # Bayonetta
-The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= La parola di controllo del salvataggio viene riscritta per te. Disattiva Steam Cloud per il gioco, altrimenti la copia nel cloud può sostituire un salvataggio modificato.
-
 Game screen: halos and the count of each item (up to 99). The save's check word is written again
 = Schermata di gioco: aloni e la quantità di ogni oggetto (fino a 99). La parola di controllo del salvataggio viene riscritta
 
@@ -47296,9 +47290,6 @@ Career stage
 = Fase della carriera
 
 # Mafia III: Definitive Edition
-The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= Il CRC del salvataggio viene riscritto per te. Disattiva Steam Cloud per il gioco, altrimenti la copia nel cloud può sostituire un salvataggio modificato.
-
 Game screen: the money in your wallet and in your stash. The save's CRC is written again
 = Schermata di gioco: il denaro nel portafoglio e nella scorta. Il CRC del salvataggio viene riscritto
 
@@ -47344,9 +47335,6 @@ Stalker
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened.
 = <name>.CivBeyondSwordSave da Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). L'oro del primo giocatore (in una partita in singolo, il tuo). I dati della partita vengono ricompressi e il checksum del salvataggio viene riscritto per te. I salvataggi fatti con una mod o con uno scenario con dati di gioco propri non vengono aperti.
 
-The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
-= I dati della partita vengono ricompressi e il checksum del salvataggio viene riscritto per te. Viene letto solo l'oro del primo giocatore.
-
 Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
 = Documents\My Games\Beyond the Sword\Saves\single (anche auto, pbem, hotseat)
 
@@ -47360,9 +47348,6 @@ Gold per turn
 
 <name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
 = <name>.zip da %APPDATA%\Factorio\saves (Factorio 2.x). Sola lettura: la versione del gioco, lo scenario e le mod con cui è stato fatto il salvataggio. Nel salvataggio non cambia nulla.
-
-Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
-= Sola lettura: l'intestazione del salvataggio (versione del gioco, scenario e mod). Nel salvataggio non cambia nulla.
 
 Base mod
 = Mod di base
@@ -61661,9 +61646,6 @@ Glitch
 
 Gadget ammo
 = Munizioni per gadget
-
-Newest autosave
-= Salvataggio automatico più recente
 
 Autosaves
 = Salvataggi automatici
