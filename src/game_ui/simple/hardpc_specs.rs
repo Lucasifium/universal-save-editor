@@ -474,7 +474,7 @@ pub const ARKHAM_CITY: Spec = Spec {
     accent: (200, 190, 60),
     kind: Some(crate::fmt::arkhamcity::KIND),
     markers: &["/Progress/Experience", "/Options/Difficulty"],
-    subtitle: tx("A .sgd save of the PC game (Game of the Year or original). Difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened."),
+    subtitle: tx("A .sgd save of the PC game (Game of the Year or original). Difficulty, experience, player level and the upgrades bought for Batman and Catwoman. Saves of a brand-new game have no experience yet and are not opened."),
     tiles: &[(tx("Player level"), "/Progress/Player level"), (tx("Experience"), "/Progress/Experience")],
     sections: &[
     Section { title: tx("Progress"), rows: &[
@@ -593,7 +593,7 @@ pub const NFSU2: Spec = Spec {
     accent: (60, 140, 230),
     kind: Some(crate::fmt::nfsu2::KIND),
     markers: &["/Profile/Money"],
-    subtitle: tx("A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it)."),
+    subtitle: tx("A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci). The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it)."),
     tiles: &[(tx("Money"), "/Profile/Money"), (tx("Career stage"), "/Profile/Career stage")],
     sections: &[
     Section { title: tx("Driver"), rows: &[(tx("Driver name"), "/Profile/Driver name"), (tx("Money"), "/Profile/Money"), (tx("Career stage"), "/Profile/Career stage")] },

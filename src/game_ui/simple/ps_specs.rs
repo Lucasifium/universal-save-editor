@@ -384,7 +384,7 @@ pub const CRASH: Spec = Spec {
     accent: (220, 120, 20),
     kind: Some(crate::fmt::crash::KIND),
     markers: &["/General/Level reached (1 = just started)"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the 1996 game. The level you have reached, every gem, both keys and the volumes. The gem and key counts, the completion rate and the checksum are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the 1996 game. The level you have reached, every gem, both keys and the volumes."),
     tiles: &[(tx("Level reached"), "/General/Level reached (1 = just started)")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -588,7 +588,7 @@ pub const RAYMAN: Spec = Spec {
     accent: (60, 130, 200),
     kind: Some(crate::fmt::rayman::KIND),
     markers: &["/General/Lives"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Continues, lives, health, the powers, and every level's unlock and Electoon cages. The level totals and the completion rate in the save's title are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Continues, lives, health, the powers, and every level's unlock and Electoon cages."),
     tiles: &[(tx("Lives"), "/General/Lives"), (tx("Continues"), "/General/Continues")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -1006,7 +1006,7 @@ pub const THPS: Spec = Spec {
     accent: (230, 200, 30),
     kind: Some(crate::fmt::thps::KIND),
     markers: &["/High scores/Warehouse"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels. The tape counts and the checksum are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels."),
     tiles: &[],
     sections: &[
         Section { title: tx("High scores"), rows: &[
@@ -1779,7 +1779,7 @@ pub const TEKKEN2: Spec = Spec {
     accent: (200, 40, 40),
     kind: Some(crate::fmt::tekken::KIND2),
     markers: &["/Unlocked characters/Kazuya"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, the characters the arcade mode was completed with, the game options and each character's arcade and versus statistics. The scrambling and checksum of the save are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, the characters the arcade mode was completed with, the game options and each character's arcade and versus statistics."),
     tiles: &[],
     sections: &[
         Section { title: "Unlocked characters", rows: &[
@@ -1865,7 +1865,7 @@ pub const TEKKEN3: Spec = Spec {
     accent: (200, 40, 40),
     kind: Some(crate::fmt::tekken::KIND3),
     markers: &["/Unlocked characters/Paul"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, costumes, modes and movies, the characters the arcade mode was completed with, the Tekken Force key and high score, the game options and each character's arcade and versus statistics. The scrambling and checksum of the save are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, costumes, modes and movies, the characters the arcade mode was completed with, the Tekken Force key and high score, the game options and each character's arcade and versus statistics."),
     tiles: &[],
     sections: &[
         Section { title: "Unlocked characters", rows: &[
@@ -2130,7 +2130,7 @@ pub const KAGERO: Spec = Spec {
     accent: (150, 30, 60),
     kind: Some(crate::fmt::kagero::KIND),
     markers: &["/General/Ark"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options. The save's check bytes are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options."),
     tiles: &[("Ark", "/General/Ark"), ("Total Ark", "/General/Total Ark")],
     sections: &[
         Section { title: "General", rows: &[
@@ -2354,7 +2354,7 @@ pub const CHRONO_CROSS: Spec = Spec {
     accent: (40, 120, 170),
     kind: Some(crate::fmt::chronocross::KIND),
     markers: &["/General/Gold"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold."),
     tiles: &[("Gold", "/General/Gold")],
     sections: &[
         Section { title: "General", rows: &[
@@ -2492,7 +2492,7 @@ pub const DOT_HACK: Spec = Spec {
     accent: (60, 90, 160),
     kind: Some(crate::fmt::dothack::KIND),
     markers: &["/General/Playtime (seconds)"],
-    subtitle: tx("A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. The slot's checksum and preview in the save's system file are written again."),
+    subtitle: tx("A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven."),
     tiles: &[],
     sections: &[
         Section { title: "General", rows: &[

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [170, 60, 30]
 kind = "Unreal Engine save (MHFactSystemSecuredSave)"
 markers = ["/IntFacts/=?Tag~1TagName=FactSystem.Local.Persistent.Currency.Gold/Value", "/SaveHash"]
-subtitle = '''PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.'''
+subtitle = '''PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. Close the game first.'''
 tiles = [
     ["Gold", "/IntFacts/=?Tag~1TagName=FactSystem.Local.Persistent.Currency.Gold/Value"],
     ["Ancient Souls", "/IntFacts/=?Tag~1TagName=FactSystem.Local.Persistent.Currency.AncientSouls/Value"],

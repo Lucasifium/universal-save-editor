@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [90, 150, 220]
 kind = "ASTLIBRA Revision save"
 markers = ["/Hero/Gold", "/Force/Fire"]
-subtitle = '''SAVE_<n>.DAT from AppData\Local\ASTLIBRA\SAVE (or Steam\userdata\<account>\1718570\remote). Gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy). Both of the save's checksums are written again.'''
+subtitle = '''SAVE_<n>.DAT from AppData\Local\ASTLIBRA\SAVE (or Steam\userdata\<account>\1718570\remote). Gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy).'''
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Level", "/Hero/Level"],

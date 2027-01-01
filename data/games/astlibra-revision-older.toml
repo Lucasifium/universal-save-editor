@@ -3,7 +3,7 @@ tab = "Slots"
 accent = [90, 150, 220]
 kind = "ASTLIBRA Revision SAVE_SYSTEM file (older version)"
 markers = ["/Slots"]
-subtitle = '''SAVE_SYSTEM_<n>.DAT from AppData\Local\ASTLIBRA\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.'''
+subtitle = '''SAVE_SYSTEM_<n>.DAT from AppData\Local\ASTLIBRA\SAVE, written by older versions of the game. The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02.'''
 
 [[sections]]
 title = "Slot 1"

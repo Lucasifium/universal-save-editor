@@ -3,7 +3,7 @@ tab = "Slots"
 accent = [170, 50, 40]
 kind = "RE Engine save"
 markers = ["/#3cefe78b", "/Slots"]
-subtitle = '''data001Slot.bin in Steam\userdata\<account>\3046600\remote\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.'''
+subtitle = '''data001Slot.bin in Steam\userdata\<account>\3046600\remote\win64_save, which holds all save slots. The save stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.'''
 
 [[sections]]
 title = "Slot 1"

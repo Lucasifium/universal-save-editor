@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Quick action buttons use the same words from screen to screen (Unlock all, Max all, Fill all), and counts in headings are written the same way.
+- Game descriptions say what you can change and leave out how the save is stored.
 
 ## 1.2.2
 
