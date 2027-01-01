@@ -9,7 +9,6 @@ impl App {
         if (self.tab == Tab::Raw && !is_json) || (self.tab == Tab::Game && game.is_none()) {
             self.tab = Tab::Values;
         }
-        let hi = self.has_icons;
 
         // View bar: tabs, search, options. On a phone the search box goes under the tabs when
         // they leave it too little room.
@@ -79,9 +78,7 @@ impl App {
                 return;
             }
             if matches!(self.tab, Tab::Values | Tab::Tree) {
-                if hi {
-                    ui.label(RichText::new(icon::SEARCH).family(theme::icons_family()).weak());
-                }
+                ui.label(RichText::new(icon::SEARCH).family(theme::icons_family()).weak());
                 let id = egui::Id::new("search_box");
                 if narrow(ui) && ui.available_size_before_wrap().x < 250.0 {
                     ui.end_row();
@@ -378,7 +375,6 @@ impl App {
     }
 
     pub(super) fn structured_body(&mut self, ui: &mut egui::Ui, now: f64) {
-        let hi = self.has_icons;
         let mut edits: Vec<(String, Value)> = Vec::new();
         let (mut copy, mut paste_at) = (None, None);
         let mut pin_click: Option<(String, usize)> = None;
@@ -535,7 +531,6 @@ impl App {
                     },
                     baseline: b,
                     show_raw_keys: self.settings.show_raw_keys,
-                    has_icons: hi,
                     edits: vec![],
                     toggle_section: None,
                     scroll_to: self.scroll_to_row.take(),

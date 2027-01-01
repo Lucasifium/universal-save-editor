@@ -611,14 +611,14 @@ pub fn hex_grid(ui: &mut Ui, data: &[u8], baseline: &[u8], st: &mut HexState) {
                         .filter(|(&s, l)| off < s + l.ty.size().max(1));
                     let mut text = RichText::new(format!("{:02X}", data[off])).monospace();
                     if off == st.selected {
-                        text = text.background_color(crate::theme::HEX_SELECTED).color(Color32::WHITE);
+                        text = text.background_color(crate::theme::hex_fill(ui, crate::theme::HEX_SELECTED)).color(Color32::WHITE);
                     } else if baseline.get(off) != Some(&data[off]) {
                         // Underlined as well as coloured, so a changed byte does not rely on colour alone.
                         text = text.color(crate::theme::fg(ui, crate::theme::MODIFIED)).underline();
                     } else if label.is_some() {
-                        text = text.background_color(crate::theme::HEX_LABELED).color(Color32::WHITE);
+                        text = text.background_color(crate::theme::hex_fill(ui, crate::theme::HEX_LABELED)).color(Color32::WHITE);
                     } else if in_hit {
-                        text = text.background_color(crate::theme::HEX_FOUND).color(Color32::WHITE);
+                        text = text.background_color(crate::theme::hex_fill(ui, crate::theme::HEX_FOUND)).color(Color32::WHITE);
                     } else if data[off] == 0 {
                         text = text.color(ui.visuals().weak_text_color());
                     }

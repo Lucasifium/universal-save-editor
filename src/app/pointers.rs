@@ -50,7 +50,7 @@ impl App {
         if !self.pointers_shown() {
             return;
         }
-        let c = theme::focus_color(ui.visuals().dark_mode);
+        let c = theme::focus_color(theme::Look::of(ui.visuals()));
         let p = ui.painter().with_clip_rect(ui.ctx().screen_rect());
         // Kept inside the window: the menu bar's items sit at its very top.
         let screen = ui.ctx().screen_rect();
@@ -69,7 +69,7 @@ fn badge(ui: &egui::Ui, at: egui::Pos2, n: u32) {
 
 /// A filled circle with a number, the same on the card and on the marked button.
 fn badge_with(p: &egui::Painter, ui: &egui::Ui, at: egui::Pos2, n: u32) {
-    p.circle_filled(at, BADGE, theme::focus_color(ui.visuals().dark_mode));
+    p.circle_filled(at, BADGE, theme::focus_color(theme::Look::of(ui.visuals())));
     let text = if ui.visuals().dark_mode { egui::Color32::from_rgb(16, 17, 21) } else { egui::Color32::WHITE };
     p.text(at, egui::Align2::CENTER_CENTER, n.to_string(), theme::font(theme::size::CAPTION), text);
 }
@@ -82,7 +82,7 @@ mod tests {
         let ctx = egui::Context::default();
         theme::install_fonts(&ctx);
         theme::apply(&ctx, true);
-        let mut app = App::with(&ctx, Settings::default(), false);
+        let mut app = App::with(&ctx, Settings::default());
         app.saves_found = Some(std::sync::Arc::new(std::sync::Mutex::new(vec![None; crate::games::GAMES.len()])));
         (ctx, app)
     }

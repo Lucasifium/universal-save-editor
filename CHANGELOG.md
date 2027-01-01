@@ -4,6 +4,12 @@
 
 - Quick action buttons use the same words from screen to screen (Unlock all, Max all, Fill all), and counts in headings are written the same way.
 - Game descriptions say what you can change and leave out how the save is stored.
+- The buttons have the same icons on Windows, Linux, macOS, Android and in the browser. Before, only Windows had them.
+- The toolbar stays on one line in a small window: Save manager and Close save move into a menu, and a long file name is shortened in the middle.
+- New High contrast theme, in Preferences and the View menu.
+- "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
+- The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
+- Fixed: the Tab key could not get past the Save button while there was nothing to save.
 
 ## 1.2.2
 

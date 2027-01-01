@@ -66,6 +66,7 @@ pub(super) enum Cmd {
     ReviewBeforeSave,
     ThemeDark,
     ThemeLight,
+    ThemeContrast,
     ThemeSystem,
     DecodedAsHex,
     LocateData,
@@ -85,6 +86,7 @@ pub(super) enum Cmd {
     SupportedGames,
     Website,
     Report,
+    ReportEditor,
     RequestGame,
     Questions,
     CheckUpdate,
@@ -120,6 +122,7 @@ const COMMANDS: &[Cmd] = &[
     Cmd::ReviewBeforeSave,
     Cmd::ThemeDark,
     Cmd::ThemeLight,
+    Cmd::ThemeContrast,
     Cmd::ThemeSystem,
     Cmd::DecodedAsHex,
     Cmd::LocateData,
@@ -139,6 +142,7 @@ const COMMANDS: &[Cmd] = &[
     Cmd::SupportedGames,
     Cmd::Website,
     Cmd::Report,
+    Cmd::ReportEditor,
     Cmd::RequestGame,
     Cmd::Questions,
     Cmd::CheckUpdate,
@@ -180,6 +184,7 @@ impl Cmd {
             Cmd::ReviewBeforeSave => tx("Review changes before saving"),
             Cmd::ThemeDark => tx("Dark"),
             Cmd::ThemeLight => tx("Light"),
+            Cmd::ThemeContrast => tx("High contrast"),
             Cmd::ThemeSystem => tx("Same as the system"),
             Cmd::DecodedAsHex => tx("Show decoded data as hex"),
             Cmd::LocateData => tx("Locate game data folder (RPG Maker names)\u{2026}"),
@@ -213,6 +218,7 @@ impl Cmd {
             }
             Cmd::Website => tx("Website"),
             Cmd::Report => tx("Report a problem\u{2026}"),
+            Cmd::ReportEditor => help::EDITOR_WRONG,
             Cmd::RequestGame => tx("Request a game\u{2026}"),
             Cmd::Questions => tx("Questions and ideas\u{2026}"),
             Cmd::CheckUpdate => tx("Check for a new version"),
@@ -224,7 +230,7 @@ impl Cmd {
     /// The text shown, as the menu shows it (the theme choices say which menu setting they are).
     fn label(self) -> String {
         match self {
-            Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeSystem => format!("{} {}", tr("Theme:"), tr_any(self.english())),
+            Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem => format!("{} {}", tr("Theme:"), tr_any(self.english())),
             Cmd::Reveal => reveal_text(false).unwrap_or(tr_any(self.english())).to_string(),
             Cmd::About => trf("About {0}", &[&platform::DISPLAY_NAME]),
             _ => tr_any(self.english()).to_string(),
@@ -235,7 +241,7 @@ impl Cmd {
     /// command can be found by either.
     fn search_text(self) -> String {
         let en = match self {
-            Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeSystem => format!("Theme: {}", self.english()),
+            Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem => format!("Theme: {}", self.english()),
             Cmd::About => format!("About {}", platform::DISPLAY_NAME),
             _ => self.english().to_string(),
         };
@@ -264,7 +270,7 @@ impl Cmd {
         let desktop = !WEB;
         Some(match self {
             Cmd::Open | Cmd::Preferences | Cmd::PresetOpen | Cmd::Shortcuts | Cmd::SupportedGames | Cmd::Website | Cmd::Report | Cmd::RequestGame | Cmd::Questions | Cmd::Licences | Cmd::About => true,
-            Cmd::ShowAdvanced | Cmd::ShowRawKeys | Cmd::ChangesPanel | Cmd::ReviewBeforeSave | Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeSystem => true,
+            Cmd::ShowAdvanced | Cmd::ShowRawKeys | Cmd::ChangesPanel | Cmd::ReviewBeforeSave | Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem => true,
             Cmd::OpenInPlace => {
                 #[cfg(target_arch = "wasm32")]
                 {
@@ -291,6 +297,7 @@ impl Cmd {
             Cmd::CopySlot => return app.file_slots(ctx).is_some().then_some(true),
             Cmd::XboxSteam => return app.xbox_steam_source().is_some().then_some(true),
             Cmd::Reveal => return (has && reveal_text(false).is_some()).then_some(true),
+            Cmd::ReportEditor => return app.doc.as_ref().is_some_and(|d| d.game.is_some()).then_some(true),
             Cmd::CheckUpdate => return crate::update::AVAILABLE.then_some(app.update_rx.is_none()),
         })
     }
@@ -303,9 +310,10 @@ impl Cmd {
             Cmd::ShowRawKeys => s.show_raw_keys,
             Cmd::ChangesPanel => app.show_changes,
             Cmd::ReviewBeforeSave => s.confirm_save,
-            Cmd::ThemeDark => !s.follow_system && s.dark,
-            Cmd::ThemeLight => !s.follow_system && !s.dark,
-            Cmd::ThemeSystem => s.follow_system,
+            Cmd::ThemeDark => s.theme() == theme::Choice::Dark,
+            Cmd::ThemeLight => s.theme() == theme::Choice::Light,
+            Cmd::ThemeContrast => s.theme() == theme::Choice::Contrast,
+            Cmd::ThemeSystem => s.theme() == theme::Choice::System,
             _ => return None,
         })
     }
@@ -791,17 +799,15 @@ impl App {
                 self.settings.confirm_save = !self.settings.confirm_save;
                 self.settings.save();
             }
-            Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeSystem => {
-                let s = &mut self.settings;
+            Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem => {
                 let pick = match c {
-                    Cmd::ThemeDark => (false, true),
-                    Cmd::ThemeLight => (false, false),
-                    _ => (true, s.dark),
+                    Cmd::ThemeDark => theme::Choice::Dark,
+                    Cmd::ThemeLight => theme::Choice::Light,
+                    Cmd::ThemeContrast => theme::Choice::Contrast,
+                    _ => theme::Choice::System,
                 };
-                if pick != (s.follow_system, s.dark) {
-                    (s.follow_system, s.dark) = pick;
-                    theme::apply_choice(ctx, s.dark, s.follow_system);
-                    s.save();
+                if self.settings.set_theme(ctx, pick) {
+                    self.settings.save();
                 }
             }
             Cmd::DecodedAsHex => self.view_as_hex(),
@@ -841,6 +847,7 @@ impl App {
                 }
             }
             Cmd::Website => help::open_url(ctx, help::SITE),
+            Cmd::ReportEditor => self.report_editor(ctx),
             Cmd::Report => {
                 let kind = self.doc.as_ref().map(|d| friendly_kind(&d.layers, &d.content));
                 help::open_url(ctx, &help::report_url(kind.as_deref()));
@@ -907,7 +914,7 @@ mod tests {
     }
 
     fn app(ctx: &egui::Context) -> App {
-        let mut app = App::with(ctx, Settings::default(), false);
+        let mut app = App::with(ctx, Settings::default());
         // No search of this computer's drives from a test.
         app.saves_found = Some(std::sync::Arc::new(std::sync::Mutex::new(vec![Some(vec![]); crate::games::GAMES.len()])));
         app
@@ -1019,7 +1026,7 @@ mod tests {
         search(&mut a, &ctx, "theme");
         let hits = a.palette_hits(&ctx);
         let acts: Vec<&Act> = hits.iter().map(|h| &h.act).collect();
-        assert_eq!(acts[..3], [&Act::Cmd(Cmd::ThemeDark), &Act::Cmd(Cmd::ThemeLight), &Act::Cmd(Cmd::ThemeSystem)]);
+        assert_eq!(acts[..4], [&Act::Cmd(Cmd::ThemeDark), &Act::Cmd(Cmd::ThemeLight), &Act::Cmd(Cmd::ThemeContrast), &Act::Cmd(Cmd::ThemeSystem)]);
         a.settings.follow_system = false;
         a.settings.dark = true;
         frame(&mut a, &ctx, vec![key(Key::ArrowDown, Modifiers::NONE)]);

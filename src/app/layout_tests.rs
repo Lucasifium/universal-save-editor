@@ -134,7 +134,7 @@ fn start_page_game_rows_stay_even_with_other_saves_button() {
         crate::i18n::set(Some(lang));
         for (w, h) in [(1280.0, 800.0), (820.0, 600.0), (380.0, 760.0)] {
             let ctx = window();
-            let mut app = App::with(&ctx, Settings::default(), false);
+            let mut app = App::with(&ctx, Settings::default());
             app.saves_found = Some(found.clone());
             let mut out = None;
             for _ in 0..4 {
@@ -187,7 +187,7 @@ fn phone_layout_has_one_toolbar_line_and_section_tabs_in_every_language() {
         crate::i18n::set(Some(lang));
         for (w, h) in [(360.0, 740.0), (412.0, 900.0), (600.0, 900.0)] {
             let ctx = window();
-            let mut app = App::with(&ctx, Settings::default(), false);
+            let mut app = App::with(&ctx, Settings::default());
             app.load(&path);
             assert_eq!(app.doc.as_ref().and_then(|d| d.game), Some(crate::game_ui::Game::HollowKnight), "{}", app.status);
             // An edit, so Save shows its count and a section gets the edited mark.
@@ -219,6 +219,84 @@ fn phone_layout_has_one_toolbar_line_and_section_tabs_in_every_language() {
     assert!(problems.is_empty(), "{} problems:\n{}", problems.len(), problems.iter().take(40).cloned().collect::<Vec<_>>().join("\n"));
 }
 
+/// The toolbar is one line at every window width, with nothing past its edge, however long the
+/// file's name is.
+#[test]
+fn the_toolbar_is_one_line_in_every_language_and_width() {
+    let short = knight_save("bar");
+    let long = short.with_file_name("a_hero_with_a_very_long_name_and_an_even_longer_title_2026-12-31_slot_0012.json");
+    std::fs::copy(&short, &long).unwrap();
+    let mut problems = vec![];
+    for lang in crate::i18n::LANGS.iter().map(|l| l.code) {
+        crate::i18n::set(Some(lang));
+        for open in [None, Some(&short), Some(&long)] {
+            let ctx = window();
+            let mut app = App::with(&ctx, Settings::default());
+            if let Some(p) = open {
+                app.load(p);
+                app.apply_edit("/playerData/geo".into(), json!(5000), 0.0);
+            }
+            for w in [640.0, 700.0, 820.0, 900.0, 1000.0, 1150.0, 1600.0] {
+                let out = run_frames(&mut app, &ctx, w, 700.0, 3);
+                let who = format!("{lang} at {w}, file {:?}", open.map(|p| file_name(p).len()));
+                let bar = panel_rect(&ctx, "toolbar").unwrap();
+                if bar.height() > 44.0 || bar.right() > w + 0.5 {
+                    problems.push(format!("{who}: the toolbar is {bar:?}"));
+                }
+                for (t, [l, top, r, bottom]) in text_layout(&out) {
+                    if (top as f32) >= bar.top() && (bottom as f32) <= bar.bottom() && (r as f32 > w || l < 0) {
+                        problems.push(format!("{who}: {t:?} spans {l}..{r}"));
+                    }
+                }
+                // Enough of the name is left to tell one save from another.
+                if open == Some(&long) {
+                    let name = text_layout(&out).into_iter().find(|(t, at)| t.contains('\u{2026}') && (at[3] as f32) <= bar.bottom() && t.ends_with("json")).map(|(t, _)| t);
+                    if name.as_ref().is_some_and(|n| n.chars().count() < 12) {
+                        problems.push(format!("{who}: the name is down to {name:?}"));
+                    }
+                }
+            }
+        }
+    }
+    crate::i18n::set(Some("en"));
+    assert!(problems.is_empty(), "{} problems:\n{}", problems.len(), problems.iter().take(40).cloned().collect::<Vec<_>>().join("\n"));
+}
+
+/// Save manager and Close save stay within reach of the keyboard when they are folded away: Tab
+/// gets to the "More buttons" menu, and Enter opens it.
+#[test]
+fn the_folded_toolbar_buttons_work_from_the_keyboard() {
+    crate::i18n::set(Some("en"));
+    let path = knight_save("barkeys");
+    let ctx = window();
+    let mut app = App::with(&ctx, Settings { update_question_answered: true, ..Settings::default() });
+    app.load(&path);
+    let (w, h) = (700.0, 600.0);
+    run_frames(&mut app, &ctx, w, h, 4);
+    let press = |app: &mut App, key: egui::Key| {
+        let mut all = vec![];
+        for pressed in [true, false] {
+            let mut raw = input(w, h);
+            raw.time = Some(ctx.input(|i| i.time) + 0.5);
+            raw.events = vec![egui::Event::Key { key, physical_key: Some(key), pressed, repeat: false, modifiers: Default::default() }];
+            let out = ctx.run(raw, |ctx| app.frame(ctx));
+            all.extend(out.platform_output.events.into_iter().map(|e| e.widget_info().label.clone().unwrap_or_default()));
+        }
+        all
+    };
+    let mut passed = vec![];
+    while passed.len() < 200 && !passed.iter().any(|l| l == "More buttons") {
+        passed.extend(press(&mut app, egui::Key::Tab));
+        passed.push(String::new());
+    }
+    assert!(passed.iter().any(|l| l == "More buttons"), "Tab never reached the menu, only {passed:?}");
+    press(&mut app, egui::Key::Enter);
+    let shown: Vec<String> = text_layout(&run_frames(&mut app, &ctx, w, h, 2)).into_iter().map(|(t, _)| t).collect();
+    for want in ["Save manager", "Close save"] {
+        assert!(shown.iter().any(|t| t == want), "{want} is not in the menu");
+    }
+}
+
 /// Each panel of a game screen is a tab: only the open one is drawn, the others sit
 /// out of sight, and Advanced (Values and Tree) comes last.
 #[test]
@@ -226,7 +304,7 @@ fn a_game_screen_shows_one_section_tab_at_a_time() {
     crate::i18n::set(Some("en"));
     let path = knight_save("tabs");
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.load(&path);
     let (w, h) = (1100.0, 900.0);
     let shown = |out: &egui::FullOutput| -> String {
@@ -265,7 +343,7 @@ fn hidden_tabs_keep_their_marks_without_being_laid_out_again() {
     crate::i18n::set(Some("en"));
     let path = knight_save("tabcache");
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.load(&path);
     let (w, h) = (1100.0, 900.0);
     run_frames(&mut app, &ctx, w, h, 4);
@@ -299,7 +377,7 @@ fn desktop_keeps_its_menu_bar_and_save_shows_the_count() {
     crate::i18n::set(Some("en"));
     let path = knight_save("desk");
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.load(&path);
     app.apply_edit("/playerData/geo".into(), json!(5000), 0.0);
     let out = run_frames(&mut app, &ctx, 1280.0, 800.0, 4);
@@ -312,7 +390,7 @@ fn desktop_keeps_its_menu_bar_and_save_shows_the_count() {
 #[test]
 fn a_dismissed_file_note_stays_hidden_and_comes_back_from_the_view_menu() {
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.doc_note = "Level, experience and gold.".into();
     assert!(!app.note_hidden());
     app.settings.hidden_notes.push(Settings::note_key(&app.doc_note));
@@ -353,11 +431,11 @@ fn growing_the_window_back_restores_the_layout() {
     let mut problems = vec![];
     for (big, small) in [((1280.0, 800.0), (380.0, 760.0)), ((1280.0, 800.0), (700.0, 600.0)), ((900.0, 700.0), (500.0, 700.0))] {
         let fresh_ctx = window();
-        let mut fresh = App::with(&fresh_ctx, Settings::default(), false);
+        let mut fresh = App::with(&fresh_ctx, Settings::default());
         fresh.load(&path);
         let want = text_layout(&run_frames(&mut fresh, &fresh_ctx, big.0, big.1, 8));
         let ctx = window();
-        let mut app = App::with(&ctx, Settings::default(), false);
+        let mut app = App::with(&ctx, Settings::default());
         app.load(&path);
         run_frames(&mut app, &ctx, big.0, big.1, 8);
         run_frames(&mut app, &ctx, small.0, small.1, 8);
@@ -378,7 +456,7 @@ fn ctrl_page_keys_step_through_the_section_tabs() {
     crate::i18n::set(Some("en"));
     let path = knight_save("pagekeys");
     let ctx = window();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.load(&path);
     let (w, h) = (1100.0, 900.0);
     run_frames(&mut app, &ctx, w, h, 4);
@@ -403,7 +481,7 @@ fn ctrl_page_keys_step_through_the_section_tabs() {
 }
 
 /// The window around the game screens (start page, toolbar, dialogs) keeps its text readable in
-/// the dark and the light theme.
+/// every theme, with 7:1 in the high contrast one.
 #[test]
 fn the_window_and_its_dialogs_have_enough_contrast() {
     use super::palette::Cmd;
@@ -411,14 +489,14 @@ fn the_window_and_its_dialogs_have_enough_contrast() {
     let path = knight_save("contrast");
     let (w, h) = (1200.0, 900.0);
     let mut bad = vec![];
-    for dark in [true, false] {
+    for (look, least) in [(theme::Look::Dark, 4.5), (theme::Look::Light, 4.5), (theme::Look::Contrast, 7.0)] {
         let cmds = [None, Some(Cmd::Preferences), Some(Cmd::SaveManager), Some(Cmd::BackupSpace), Some(Cmd::Shortcuts), Some(Cmd::SupportedGames), Some(Cmd::About), Some(Cmd::Licences), Some(Cmd::Compare), Some(Cmd::FindSaves), Some(Cmd::Report), Some(Cmd::RequestGame), Some(Cmd::Questions), Some(Cmd::ChangesPanel)];
         for open in [false, true] {
             for cmd in cmds {
                 let ctx = egui::Context::default();
                 theme::install_fonts(&ctx);
-                theme::apply(&ctx, dark);
-                let mut app = App::with(&ctx, Settings { dark, ..Settings::default() }, false);
+                theme::apply(&ctx, look);
+                let mut app = App::with(&ctx, Settings { dark: look != theme::Look::Light, high_contrast: look == theme::Look::Contrast, ..Settings::default() });
                 if open {
                     app.load(&path);
                 }
@@ -427,8 +505,8 @@ fn the_window_and_its_dialogs_have_enough_contrast() {
                     app.run_cmd(c, &ctx);
                 }
                 let out = run_frames(&mut app, &ctx, w, h, 4);
-                for p in crate::layout_check::faint_text(&out, &theme::visuals(dark)) {
-                    bad.push(format!("{} save open={open} {cmd:?}: {p}", if dark { "dark" } else { "light" }));
+                for p in crate::layout_check::faint_text(&out, &theme::visuals(look), least) {
+                    bad.push(format!("{look:?} save open={open} {cmd:?}: {p}"));
                 }
             }
         }

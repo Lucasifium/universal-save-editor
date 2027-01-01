@@ -2,6 +2,7 @@
 //! %APPDATA%\UniversalSaveEditor\settings.json): theme, zoom, recent files and view toggles.
 
 use serde_json::{json, Value};
+use crate::theme::Choice;
 use std::path::PathBuf;
 
 pub const MAX_RECENT: usize = 12;
@@ -14,6 +15,8 @@ pub struct Settings {
     pub dark: bool,
     /// Follow the system's dark or light theme (`dark` is kept for when the system says nothing).
     pub follow_system: bool,
+    /// The high contrast theme, whatever `dark` and `follow_system` say.
+    pub high_contrast: bool,
     pub zoom: f32,
     pub show_raw_keys: bool,
     pub show_advanced: bool,
@@ -56,7 +59,7 @@ pub struct Settings {
 
 impl Default for Settings {
     fn default() -> Self {
-        Self { recent: vec![], dark: true, follow_system: false, zoom: 1.0, show_raw_keys: false, show_advanced: false, confirm_save: true, backup_dir: None, earlier_backup_dirs: vec![], hex_guide: true, backup_keep: crate::backups::KEEP, backup_cap_gb: 0, language: None, check_updates: false, open_with: false, update_question_answered: false, pointers_seen: false, search_removable: false, dismissed_update: None, hidden_notes: vec![], favourites: vec![], recent_games: vec![], window_size: None }
+        Self { recent: vec![], dark: true, follow_system: false, high_contrast: false, zoom: 1.0, show_raw_keys: false, show_advanced: false, confirm_save: true, backup_dir: None, earlier_backup_dirs: vec![], hex_guide: true, backup_keep: crate::backups::KEEP, backup_cap_gb: 0, language: None, check_updates: false, open_with: false, update_question_answered: false, pointers_seen: false, search_removable: false, dismissed_update: None, hidden_notes: vec![], favourites: vec![], recent_games: vec![], window_size: None }
     }
 }
 
@@ -75,6 +78,7 @@ impl Settings {
         }
         s.dark = v["dark"].as_bool().unwrap_or(s.dark);
         s.follow_system = v["follow_system"].as_bool().unwrap_or(false);
+        s.high_contrast = v["high_contrast"].as_bool().unwrap_or(false);
         s.zoom = v["zoom"].as_f64().map(|z| z as f32).filter(|z| (0.5..=3.0).contains(z)).unwrap_or(1.0);
         s.show_raw_keys = v["show_raw_keys"].as_bool().unwrap_or(false);
         s.show_advanced = v["show_advanced"].as_bool().unwrap_or(false);
@@ -110,12 +114,40 @@ impl Settings {
         s
     }
 
+    /// The theme picked.
+    pub fn theme(&self) -> Choice {
+        match self {
+            s if s.high_contrast => Choice::Contrast,
+            s if s.follow_system => Choice::System,
+            s if s.dark => Choice::Dark,
+            _ => Choice::Light,
+        }
+    }
+
+    /// Picks a theme and applies it. Returns whether that changed anything.
+    pub fn set_theme(&mut self, ctx: &eframe::egui::Context, choice: Choice) -> bool {
+        if choice == self.theme() {
+            return false;
+        }
+        self.high_contrast = choice == Choice::Contrast;
+        self.follow_system = choice == Choice::System;
+        match choice {
+            Choice::Dark => self.dark = true,
+            Choice::Light => self.dark = false,
+            // The last of dark and light picked is kept.
+            Choice::Contrast | Choice::System => {}
+        }
+        crate::theme::apply_choice(ctx, choice, self.dark);
+        true
+    }
+
     /// The settings as written to settings.json.
     pub fn to_json(&self) -> Value {
         json!({
             "recent": self.recent.iter().map(|p| p.to_string_lossy()).collect::<Vec<_>>(),
             "dark": self.dark,
             "follow_system": self.follow_system,
+            "high_contrast": self.high_contrast,
             "zoom": self.zoom,
             "show_raw_keys": self.show_raw_keys,
             "show_advanced": self.show_advanced,

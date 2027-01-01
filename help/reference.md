@@ -31,7 +31,7 @@ binary and stays an ironman save. It isn't converted to a normal one.
 
 *Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every PC game the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
 
-The start page lists **Your games**, newest first, each one click away from its newest save. Games found on this computer come first (*Only games found here* hides the rest), then a short *Popular* list of well-known games, then every game under its first letter; a genre drop-down (RPG, Soulslike, Shooter, Strategy and so on) narrows the list, and typing a name opens the letters that hold it. Until a game is picked, the right-hand side says how the window works. Each game has a badge for how far the editor goes with it: *Screen* (a screen of its own), *Values* (every value by name) or *Hex* (hex view and value search). Found folders are remembered and checked first; the whole computer (every fixed drive; USB and network drives only if turned on in Settings) is searched on the first start, about once a week, and whenever you press *Search again*.
+The start page lists **Your games**, newest first, each one click away from its newest save. Games found on this computer come first (*Only games found here* hides the rest), then a short *Popular* list of well-known games, then every game under its first letter; a genre drop-down (RPG, Soulslike, Shooter, Strategy and so on) narrows the list, and typing a name opens the letters that hold it. Until a game is picked, the right-hand side says how the window works. A badge marks a game without a dedicated editor: *Values* (every value by name) or *Hex* (hex view and value search). Found folders are remembered and checked first; the whole computer (every fixed drive; USB and network drives only if turned on in Settings) is searched on the first start, about once a week, and whenever you press *Search again*.
 
 Each found save shows who is in it where the file says so cheaply: the characters and levels in
 Elden Ring, Dark Souls (Remastered), Dark Souls II and III and Sekiro `.sl2` files, a Diablo II
@@ -462,6 +462,9 @@ compression, encryption and checksums.
 - **Save shows the count**: the Save button says how many changes it will write (*Save (3)*), with
   the Changes button next to it. The note about the opened file takes one line (*More* shows all of
   it); once dismissed it stays hidden until *View › Show the note about this file*.
+- **One-line toolbar**: in a smaller window *Save manager* and *Close save* move into the **⋯** menu,
+  then *Undo* and *Redo* show only their icons. A long file name is cut in the middle; point at it
+  for the whole path.
 - **Phone-size windows** (the Android app, a narrow browser window): the menus fold into one ☰
   button so the toolbar is a single line, dedicated editor tabs wrap onto extra lines (a tab is marked when it
   holds a change), and header tiles sit two to a row with
@@ -498,10 +501,12 @@ compression, encryption and checksums.
 
 ## Preferences
 
-*Edit › Preferences* has the theme (dark, light, or the same as the system), zoom, *Review changes before saving*, how many
+*Edit › Preferences* has the theme (dark, light, high contrast, or the same as the system), zoom, *Review changes before saving*, how many
 automatic backups to keep per save and where backups go. *Help* has the keyboard shortcuts, the
 supported games, the website, *Report a problem* and *Request a game* (open a form on GitHub with the
-version and system filled in; your save is never sent), licences and *About* with the version.
+version and system filled in; your save is never sent), *Something wrong with this editor?* while a
+game's dedicated editor is open (the same form with the game's name and the version, also in the
+status bar), licences and *About* with the version.
 
 On the first start, once the update question is answered, the start page points out three things
 with a numbered mark: *Find my game's saves*, the backup taken before every save, and *Backups ›
