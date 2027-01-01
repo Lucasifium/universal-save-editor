@@ -66,7 +66,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     garage(&mut b, d);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The licence tests and race results show the medal or place you got. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The licence tests and race results show the medal or place you got. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.")))
 }
 
 static CARS: std::sync::LazyLock<&str> = std::sync::LazyLock::new(|| crate::packed_text!("fmt/data/gt1_cars.tsv"));

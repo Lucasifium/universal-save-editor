@@ -2,7 +2,7 @@ name = "Cris Tales"
 tab = "Party"
 accent = [220, 110, 150]
 markers = ["/saveDataSlots/0/inventory/mGold", "/saveDataSlots/0/crisbell"]
-subtitle = '''CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party. Close the game first.'''
+subtitle = '''CristalesSaveData.csd from AppData\LocalLow\Dreams Uncorpored LLC\Cristales. The gold of every save slot, and the level, experience, HP and MP of everyone in the party.'''
 tiles = [["Gold, first slot", "/saveDataSlots/0/inventory/mGold"]]
 
 [[tables]]

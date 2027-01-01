@@ -215,7 +215,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.inside(d, put);
-    Ok(b.finish("SpellForce save", Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish("SpellForce save", Checksum::None))
 }
 
 #[cfg(test)]

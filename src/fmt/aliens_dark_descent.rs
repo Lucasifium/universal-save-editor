@@ -150,7 +150,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         return Err("this part of the save has no marines or supplies: open the one for the Otago or for a mission".into());
     }
     b.inside(file, pack);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

@@ -388,7 +388,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Garage cars", &name, "Secondary colour"], at + 0x33, Kind::U8, 0, 126);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix_sum)).with_note(crate::i18n::tr("Close the game first. The save's checksum is rewritten, and the values the save keeps twice are written to both places. Health 569 is full health at the standard maximum.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix_sum)).with_note(crate::i18n::tr("The save's checksum is rewritten, and the values the save keeps twice are written to both places. Health 569 is full health at the standard maximum.")))
 }
 
 #[cfg(test)]

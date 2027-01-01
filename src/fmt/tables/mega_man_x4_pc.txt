@@ -1,6 +1,5 @@
 !kind|Mega Man X4 PC save
 !size|2000
-!game
 !slots|2a|3|200
 !le|0|u8|1
 !any|1|2

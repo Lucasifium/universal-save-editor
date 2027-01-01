@@ -3,7 +3,7 @@ tab = "Supplies"
 accent = [190, 120, 50]
 kind = "RAGE save"
 markers = []
-subtitle = '''inventory.rage in the folder of a save. Close the game first.'''
+subtitle = '''inventory.rage in the folder of a save.'''
 tiles = [
     ["Dollars", "/Money/Dollars"],
     ["Race certificates", "/Money/Race certificates"],

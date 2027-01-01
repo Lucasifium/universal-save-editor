@@ -13,7 +13,6 @@ use super::p4g::{persona_exp, persona_name, settle_at, u16_at, LINK_NAMES, PARTY
 use super::p4g_forms::FORMS;
 use super::p4g_tables::{ITEMS, SKILLS};
 use super::persona::{self, Form, Kinds, MAX_EXP};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashSet;
 use std::sync::OnceLock;
@@ -166,7 +165,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let label = if seen.insert((*cat, *name)) { name.to_string() } else { format!("{name} (#{id})") };
         b.ranged(&["Items", cat, &label], at, Kind::U8, 0, 99);
     }
-    let mut doc = b.finish(KIND, Checksum::Touched(settle)).with_note(tx("Close the emulator first."));
+    let mut doc = b.finish(KIND, Checksum::Touched(settle));
     let mut levels: Vec<(String, persona::Curve)> = vec![("/Protagonist".into(), party_exp)];
     levels.extend(PARTY.iter().map(|n| (format!("/Party/{n}"), party_exp as persona::Curve)));
     persona::link(

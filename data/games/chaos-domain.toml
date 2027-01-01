@@ -3,7 +3,6 @@ tab = "Profile"
 accent = [200, 110, 50]
 kind = "Unreal Engine 3 save"
 markers = ["/ArsenalUpgrades", "/Credits", "/KilledDronesCount"]
-subtitle = '''Close the game first.'''
 tiles = [["Credits", "/Credits"]]
 
 [[sections]]

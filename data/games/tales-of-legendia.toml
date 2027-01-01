@@ -3,7 +3,6 @@ tab = "Party"
 accent = [60, 140, 190]
 kind = "Tales of Legendia save"
 markers = ["/Party/Gald"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Party"

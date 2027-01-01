@@ -9,6 +9,7 @@ use super::long_rows::{self, LongRows};
 use super::{columns, hero, panel, GameCtx};
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
+use std::collections::HashSet;
 
 pub mod choices;
 mod classic_specs;
@@ -38,6 +39,7 @@ mod new_game_tests;
 pub mod new_specs;
 mod owned;
 pub mod picks;
+mod plain;
 pub(crate) mod sts2_ids;
 mod hardpc_specs;
 mod ps_specs;
@@ -226,13 +228,13 @@ pub fn game_name(i: u16) -> &'static str {
     all()[i as usize].name
 }
 
-/// The English line under the game's name.
-pub fn subtitle(i: u16) -> &'static str {
-    all()[i as usize].subtitle
-}
-
 pub fn tab_label(i: u16) -> &'static str {
     all()[i as usize].tab
+}
+
+/// The places of the save's years and seeds, which are shown without digit groups.
+pub fn plain_numbers(i: u16, root: &Value) -> Vec<String> {
+    plain::of(all()[i as usize].name, root)
 }
 
 /// The keys an RE Engine manager keeps its hash under (newer games `_Hash`, older ones `Hash`).
@@ -984,7 +986,7 @@ pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
 }
 
 /// Lists this short are read at a glance; a filter box above them is clutter.
-const FILTER_FROM: usize = 9;
+pub(super) const FILTER_FROM: usize = 15;
 
 pub(super) fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     let sid = egui::Id::new(("simple_filter", id));
@@ -1543,6 +1545,7 @@ impl TableGrid<'_> {
 }
 
 pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
+    crate::widgets::set_plain(plain_numbers(i, cx.root));
     picks::with(all()[i as usize].name, || show_spec(i, ui, cx));
 }
 
@@ -1563,6 +1566,8 @@ struct TableData {
     name_width: f32,
     /// The widest text in each column among the values that are only shown.
     texts: Vec<f32>,
+    /// Values of it that are also among the header's tiles.
+    in_header: Vec<String>,
     /// A value of it was changed since the save was opened.
     edited: bool,
 }
@@ -1624,6 +1629,13 @@ fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
         }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
     // A row none of the columns has a value for (a truck's chassis among its guns) is left out.
     let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| t.cols.iter().any(|(_, k)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k))).is_some())).collect();
+    // A row whose every value is in the header card already is left out.
+    let header = header_values(cx, s);
+    let in_header = |key: &str| {
+        let mut shown = t.cols.iter().map(|(_, k)| resolve(cx.root, &cell_path(t_path, key, k))).filter(|p| cx.get(p).is_some()).peekable();
+        shown.peek().is_some() && shown.all(|p| header.contains(&p))
+    };
+    let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| header.is_empty() || !in_header(key)).collect();
     // Where each column's values are, row by row.
     let cells: Vec<Vec<String>> = t.cols.iter().map(|(_, k)| rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect()).collect();
     // A column no row has a value in (a Balatro stake no deck has won at) is left out
@@ -1632,14 +1644,14 @@ fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
     if rows.is_empty() || used.is_empty() && !t.cols.is_empty() {
         return None;
     }
-    // Small numbers get −/+ and big ones don't. A column with both gets none, so its
+    // Small numbers get −/+ and big ones don't. A column with both, or with room for both, gets none, so its
     // boxes line up, and neither do its sisters with the same limit (six skills up to 20,000).
     let kinds: Vec<(bool, Option<String>)> = cells
         .iter()
         .map(|paths| {
             let nums: Vec<bool> = paths.iter().filter_map(|p| cx.get(p)).filter(|v| v.is_number() && !not_set(v)).map(crate::widgets::steps).collect();
             let cap = paths.first().and_then(|p| crate::widgets::cap_shown(cx.tree, p, cx.most(p))).map(|(_, text)| text);
-            (nums.iter().any(|&b| b) && nums.iter().any(|&b| !b), cap)
+            (nums.iter().any(|&b| b) && (nums.iter().any(|&b| !b) || !cx.step_together(paths.iter().map(String::as_str))), cap)
         })
         .collect();
     let mixed: Vec<bool> = kinds.iter().map(|(m, cap)| *m || (cap.is_some() && kinds.iter().any(|(m, c)| *m && c == cap))).collect();
@@ -1697,7 +1709,8 @@ fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
     let texts = cells.iter().map(|paths| cx.text_width(ui, paths.iter().map(String::as_str))).collect();
     let inside = cells.iter().flatten().all(|p| p.starts_with(t_path));
     let edited = (!inside || cx.modified(t_path)) && cells.iter().flatten().any(|p| cx.modified(p));
-    Some(TableData { path, rows, shown, used, mixed, yes_no, widths, longest, name_width, texts, edited })
+    let in_header = cells.into_iter().flatten().filter(|p| header.contains(p)).collect();
+    Some(TableData { path, rows, shown, used, mixed, yes_no, widths, longest, name_width, texts, in_header, edited })
 }
 
 /// A row of a list of names and counts: where its value is and the name shown.
@@ -1713,12 +1726,20 @@ struct ListData {
     shown: Vec<ListRow>,
     /// The width of the widest name.
     name_width: f32,
+    /// Every count is small enough for −/+.
+    steps: bool,
     /// A value of it was changed since the save was opened.
     edited: bool,
 }
 
+/// The places of the values the header card shows, which the rest of the screen leaves out.
+fn header_values(cx: &GameCtx, s: &Spec) -> HashSet<String> {
+    s.tiles.iter().map(|(_, p)| resolve(cx.root, p)).filter(|p| cx.get(p).is_some()).collect()
+}
+
 fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
-    let list = entries(cx, l);
+    let header = header_values(cx, s);
+    let list: Vec<(String, String)> = entries(cx, l).into_iter().filter(|(_, p)| !header.contains(p)).collect();
     // The Pixel Remasters share one screen, but an item's id means something else in each game.
     let ffpr = (s.name == "Final Fantasy Pixel Remaster (I-VI)").then(|| crate::fmt::ffpr_names::which_game(cx.root)).flatten();
     let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));
@@ -1744,13 +1765,22 @@ fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
     let font = egui::TextStyle::Body.resolve(ui.style());
     let name_width = shown.iter().map(|r| ui.fonts(|f| f.layout_no_wrap(r.label.clone(), font.clone(), Color32::WHITE).size().x)).fold(0.0, f32::max);
     let edited = shown.iter().any(|r| cx.modified(&r.path));
-    ListData { shown, name_width, edited }
+    let steps = cx.step_together(shown.iter().map(|r| r.path.as_str()));
+    ListData { shown, name_width, steps, edited }
 }
 
 fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
     let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
-    let tiles: Vec<(&str, String)> = s.tiles.iter().map(|(c, p)| (*c, resolve(cx.root, p))).collect();
+    let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
+    let named: Vec<&choices::Pick> = choices::PICKS.iter().filter(|c| c.spec == s.name && cx.get(c.ptr).is_some()).collect();
+    let tables: Vec<_> = s.tables.iter().enumerate().map(|(ti, t)| long_rows::kept(ui, egui::Id::new(("simple_table_data", i, ti)), || table_data(ui, cx, s, t))).collect();
+    // Each value is shown once. The header card has it where it can; a difficulty is easier to
+    // pick by name below, and a table keeps its rows whole.
+    let mut once: HashSet<String> = picks.iter().map(|c| resolve(cx.root, c.ptr)).chain(named.iter().map(|c| c.ptr.to_string())).collect();
+    once.extend(tables.iter().filter_map(|t| t.as_ref().as_ref()).flat_map(|t| t.in_header.iter().cloned()));
+    let mut tiles: Vec<(&str, String)> = s.tiles.iter().map(|(c, p)| (*c, resolve(cx.root, p))).filter(|(_, p)| cx.get(p).is_some()).collect();
+    tiles.retain(|(_, p)| once.insert(p.clone()));
     // A screen shared by several games shows the game the save names.
     let title = match cx.get(&resolve(cx.root, "/Game")) {
         Some(Value::String(g)) if s.name == "Older LEGO games" && !g.is_empty() => g.clone(),
@@ -1758,12 +1788,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     };
     hero(ui, accent, &title, &tr_text(s.subtitle), |ui| {
         for (cap, p) in &tiles {
-            if cx.get(p).is_some() {
-                cx.tile(ui, &label_text(cap), p, accent);
-            }
+            cx.tile(ui, &label_text(cap), p, accent);
         }
     });
-    let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
             for c in &picks {
@@ -1772,7 +1799,6 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-    let named: Vec<&choices::Pick> = choices::PICKS.iter().filter(|c| c.spec == s.name && cx.get(c.ptr).is_some()).collect();
     if !named.is_empty() {
         panel(ui, &tr("Character"), |ui| {
             super::row_columns(ui, 380.0, named.len(), |ui, range, col| {
@@ -1784,16 +1810,15 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
     }
-    let rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (*l, resolve(cx.root, p))).collect() };
     // A list or a group (upgrades nobody bought yet) is no single value to show.
-    let single = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array());
-    let visible: Vec<(&Section, Vec<(&str, String)>)> =
-        s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| rows.iter().any(|(_, p)| single(cx, p))).collect();
+    let single = |p: &str| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array());
+    let mut rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (*l, resolve(cx.root, p))).filter(|(_, p)| single(p) && once.insert(p.clone())).collect() };
+    let visible: Vec<(&Section, Vec<(&str, String)>)> = s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| !rows.is_empty()).collect();
     columns(ui, 360.0, visible.len(), |ui, k| {
-        let (sec, rows) = &visible[k];
+        let (sec, shown) = &visible[k];
         panel(ui, &label_text(sec.title), |ui| {
-            let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| single(cx, p)).collect();
             let own_names = mostly_own_names(sec);
+            let steps = cx.step_together(shown.iter().map(|(_, p)| p.as_str()));
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
@@ -1807,7 +1832,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 let typed = cx.box_width(ui, shown[range.clone()].iter().filter(|(_, p)| !is_pick(cx, p)).map(|(_, p)| p.as_str())).max(110.0);
                 let boxes = if any_pick { f32::max(170.0, typed + steppers) } else { typed + steppers };
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - boxes - 14.0).max(90.0));
-                grid.show(ui, |ui| {
+                grid.show(ui, |ui| crate::widgets::steps_if(steps, || {
                     for (label, p) in &shown[range] {
                         let width = if is_pick(cx, p) { 170.0 } else { typed };
                         if own_names && !label.contains(' ') {
@@ -1818,7 +1843,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         }
                         cx.grid_row(ui, &label_text(label), p, width);
                     }
-                });
+                }));
             });
         });
     });
@@ -1826,8 +1851,8 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let lists_first = s.kind == Some(crate::fmt::aot::KIND2);
     for second in [false, true] {
         if second == lists_first {
-            for (ti, t) in s.tables.iter().enumerate() {
-                let Some(data) = &*long_rows::kept(ui, egui::Id::new(("simple_table_data", i, ti)), || table_data(ui, cx, s, t)) else { continue };
+            for ((ti, t), data) in s.tables.iter().enumerate().zip(&tables) {
+                let Some(data) = &**data else { continue };
                 let TableData { rows, .. } = data;
                 let (t_path, n) = (data.path.as_str(), rows.len());
                 panel(ui, &format!("{} ({n})", tr_text(t.title)), |ui| {
@@ -1950,7 +1975,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 cx.label_as_is(ui, label, path);
                                 long.cell(ui);
                                 let n = cx.edits.len();
-                                ui.horizontal(|ui| cx.editor(ui, path, 110.0));
+                                ui.horizontal(|ui| crate::widgets::steps_if(data.steps, || cx.editor(ui, path, 110.0)));
                                 long.cell(ui);
                                 if cx.edits.len() > n {
                                     if let Some((_, v)) = cx.edits.last().cloned() {
@@ -2224,6 +2249,53 @@ const HEADING_W: f32 = 120.0;
 pub(crate) mod tests {
     use super::*;
     use serde_json::json;
+
+    #[test]
+    fn no_header_says_to_close_the_game() {
+        const STOCK: [&str; 5] = ["Close the game first", "Close the emulator first", "Close the browser first", "Close the game before", "Everything else in this save is in the Advanced tab"];
+        for s in all() {
+            assert!(!STOCK.iter().any(|t| s.subtitle.contains(t)), "{}: {}", s.name, s.subtitle);
+        }
+    }
+
+    #[test]
+    fn a_filter_box_comes_with_the_fifteenth_row() {
+        crate::i18n::set(Some("en"));
+        let ctx = egui::Context::default();
+        crate::theme::install_fonts(&ctx);
+        let height = |rows: usize| {
+            let mut h = 0.0;
+            let _ = ctx.run(Default::default(), |ctx| {
+                egui::CentralPanel::default().show(ctx, |ui| {
+                    let top = ui.cursor().top();
+                    filter(ui, "test", rows);
+                    h = ui.cursor().top() - top;
+                });
+            });
+            h
+        };
+        assert_eq!(height(14), 0.0);
+        assert!(height(15) > 10.0);
+    }
+
+    #[test]
+    fn the_numbers_of_a_list_all_have_step_buttons_or_none() {
+        let root = serde_json::json!({"a": 5, "b": 120, "gold": 5001, "year": 1942, "name": "x", "part": 2.5, "on": true});
+        let cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
+        assert!(cx.step_together(["/a", "/b", "/year", "/name", "/part", "/on", "/gone"]));
+        assert!(!cx.step_together(["/a", "/b", "/gold"]));
+    }
+
+    #[test]
+    fn a_year_is_shown_without_groups() {
+        crate::i18n::set(Some("en"));
+        let root = serde_json::json!({"City": {"Year": 1942, "Treasury": 1942}});
+        let i = all().iter().position(|s| s.name == "Caesar III").unwrap();
+        crate::widgets::set_plain(plain_numbers(i as u16, &root));
+        assert_eq!(crate::widgets::shown_at("/City/Year", &root["City"]["Year"]), "1942");
+        assert_eq!(crate::widgets::shown_at("/City/Treasury", &root["City"]["Treasury"]), "1,942");
+        crate::widgets::set_plain(vec![]);
+    }
 
     #[test]
     fn tables_fill_the_width_they_have() {

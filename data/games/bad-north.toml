@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [90, 120, 130]
 kind = ".NET BinaryFormatter (CampaignSave)"
 markers = ["/heroes", "/levelStates", "/turnCount"]
-subtitle = '''campaign - 0 (one file per slot) from AppData\LocalLow\Plausible Concept\Bad North\Saves. Coins, the turn, and the upgrades of each commander. Close the game first.'''
+subtitle = '''campaign - 0 (one file per slot) from AppData\LocalLow\Plausible Concept\Bad North\Saves. Coins, the turn, and the upgrades of each commander.'''
 tiles = [
     ["Coins", "/coinBank"],
     ["Turn", "/turnCount"],

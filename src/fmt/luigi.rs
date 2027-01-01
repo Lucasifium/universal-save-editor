@@ -21,7 +21,7 @@ pub static GAME: Gc = Gc {
     label: "Slot {0}",
     fields: lm::SLOT,
     global: lm::GLOBAL,
-    note: "Close the emulator first. Rooms and boos are flags: a room you tick as visited is not drawn on the map by itself. Each edited section's sum is made again.",
+    note: "Rooms and boos are flags: a room you tick as visited is not drawn on the map by itself. Each edited section's sum is made again.",
     after: |_| {},
 };
 

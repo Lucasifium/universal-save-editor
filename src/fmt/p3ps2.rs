@@ -5,7 +5,6 @@
 
 use super::bytes::{le16, le32};
 use super::fields::{Builder, Checksum, Choices, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
@@ -289,7 +288,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish_with(KIND, Checksum::Custom(seal), Some(post)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish_with(KIND, Checksum::Custom(seal), Some(post)))
 }
 
 /// A level and the experience it goes with, which move together.

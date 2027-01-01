@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [190, 90, 70]
 kind = "Unreal Engine save (CharlieSaveGame)"
 markers = ["/Player/AttributeState/LymbicEnergy", "/Player/Inventory/Items"]
-subtitle = '''HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards. Close the game first.'''
+subtitle = '''HellIsUsSlot1Save1.sav and the other slot files from %LOCALAPPDATA%\HellIsUs\Saved\SaveGames. Lymbic energy, consumables and shards.'''
 tiles = [["Lymbic energy", "/Player/AttributeState/LymbicEnergy"]]
 
 [[sections]]

@@ -32,7 +32,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Health"], 0x118, Kind::U16, 1, 32_767);
     b.ranged(&["Maximum health"], 0x11A, Kind::U16, 1, 32_767);
     b.ranged(&["Mana"], 0x120, Kind::U16, 0, 32_767);
-    Ok(b.finish(KIND, Checksum::Custom(seal)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::Custom(seal)))
 }
 
 #[cfg(test)]

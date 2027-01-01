@@ -3,7 +3,7 @@ tab = "Player"
 accent = [70, 105, 90]
 kind = "Penumbra: Black Plague save"
 markers = ["/Philip/Health"]
-subtitle = '''A .sav from the save folder. Health, flashlight battery and how many of each supply you carry. Close the game first.'''
+subtitle = '''A .sav from the save folder. Health, flashlight battery and how many of each supply you carry.'''
 tiles = [
     ["Health", "/Philip/Health"],
     ["Flashlight battery", "/Philip/Flashlight battery"],

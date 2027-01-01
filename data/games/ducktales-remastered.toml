@@ -3,7 +3,7 @@ tab = "Scrooge"
 accent = [230, 180, 50]
 kind = "DuckTales: Remastered save"
 markers = ["/Scrooge/Money"]
-subtitle = '''save0.sav from %APPDATA%\Wayforward Technologies\DuckTales, one file per slot. Money. Close the game first.'''
+subtitle = '''save0.sav from %APPDATA%\Wayforward Technologies\DuckTales, one file per slot. Money.'''
 tiles = [
     ["Money", "/Scrooge/Money"],
     ["Play time", "/Scrooge/Time played"],

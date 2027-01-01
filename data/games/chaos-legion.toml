@@ -3,7 +3,7 @@ tab = "Legions"
 accent = [120, 50, 140]
 kind = "Chaos Legion save"
 markers = ["/Legions/Thanatos"]
-subtitle = "CL_UD0<N>.DAT. The stage, and the legions you own and use. Close the game first."
+subtitle = "CL_UD0<N>.DAT. The stage, and the legions you own and use."
 
 [[sections]]
 title = "Progress"

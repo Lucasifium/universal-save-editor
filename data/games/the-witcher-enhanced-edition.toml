@@ -3,7 +3,7 @@ tab = "Geralt"
 accent = [170, 60, 50]
 kind = "The Witcher save"
 markers = ["/Geralt/Orens", "/Geralt/Experience"]
-subtitle = '''<save name>.TheWitcherSave from Documents\The Witcher\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only. Close the game first.'''
+subtitle = '''<save name>.TheWitcherSave from Documents\The Witcher\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only.'''
 tiles = [
     ["Orens", "/Geralt/Orens"],
     ["Level", "/Geralt/Level"],

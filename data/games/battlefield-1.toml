@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [170, 120, 60]
 kind = "Battlefield 1 profile"
 markers = ["/War stories"]
-subtitle = '''PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found. Close the game first.'''
+subtitle = '''PROFSAVE from Documents\Battlefield 1\settings. The finished chapters of each war story and the field manuals found.'''
 tiles = [
 ]
 

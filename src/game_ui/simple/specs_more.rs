@@ -16,7 +16,7 @@ const STRANDED_DEEP: Spec = Spec {
     accent: (60, 170, 200),
     kind: None,
     markers: &["/Persistent/PlayerRegistry/0/Statistics/player_health", "/Persistent/PlayerRegistry/0/Skills"],
-    subtitle: tx("The <SteamID>.json in a save's folder under AppData\\LocalLow\\Beam Team Games\\Stranded Deep\\Data. Health, food, water and sleep, the five skills and the day count. Close the game before editing."),
+    subtitle: tx("The <SteamID>.json in a save's folder under AppData\\LocalLow\\Beam Team Games\\Stranded Deep\\Data. Health, food, water and sleep, the five skills and the day count."),
     tiles: &[(tx("Health"), "/Persistent/PlayerRegistry/0/Statistics/player_health")],
     sections: &[
         Section {
@@ -147,7 +147,7 @@ const HORIZON_CHASE: Spec = Spec {
     accent: (240, 90, 160),
     kind: None,
     markers: &["/CurrentCampaignData/NumberOfTokens", "/CampaignSlots/0/NumberOfTokens"],
-    subtitle: tx("The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them. Close the game before editing."),
+    subtitle: tx("The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them."),
     tiles: &[(tx("Tokens"), "/CurrentCampaignData/NumberOfTokens"), (tx("Races"), "/CurrentCampaignData/TotalRaceCount")],
     sections: &[Section {
         title: tx("Campaign"),
@@ -367,7 +367,7 @@ const FOOD_TRUCK: Spec = Spec {
     accent: (230, 110, 60),
     kind: Some("Unreal Engine save (FTRSaveGame)"),
     markers: &["/SavedMoney", "/SavedPrestige"],
-    subtitle: tx("A .sav from %LOCALAPPDATA%\\FTR3\\Saved\\SaveGames. Money, prestige and the fuel in the truck. Close the game before editing."),
+    subtitle: tx("A .sav from %LOCALAPPDATA%\\FTR3\\Saved\\SaveGames. Money, prestige and the fuel in the truck."),
     tiles: &[(tx("Money"), "/SavedMoney"), (tx("Prestige"), "/SavedPrestige")],
     sections: &[Section { title: tx("Truck"), rows: &[(tx("Money"), "/SavedMoney"), (tx("Prestige"), "/SavedPrestige"), (tx("Fuel"), "/SavedFuel"), (tx("Gas in the bottle"), "/SavedGasBottle/GasAmountCurrent")] }],
     lists: &[],
@@ -397,7 +397,7 @@ const GLADIATOR_GUILD: Spec = Spec {
     accent: (190, 90, 60),
     kind: Some(".NET BinaryFormatter (PLayerData)"),
     markers: &["/gold", "/manaCristals"],
-    subtitle: tx("Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manager (not the _Quests or Options files). The guild's gold, building materials, mana crystals and loan. Gladiators and buildings are in the Tree, packed in text. Close the game before editing."),
+    subtitle: tx("Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manager (not the _Quests or Options files). The guild's gold, building materials, mana crystals and loan. Gladiators and buildings are in the Tree, packed in text."),
     tiles: &[(tx("Gold"), "/gold")],
     sections: &[Section {
         title: tx("Guild"),
@@ -418,7 +418,7 @@ const CAT_GOES_FISHING: Spec = Spec {
     accent: (90, 170, 220),
     kind: Some("INI / config"),
     markers: &["/Main/dollars", "/Main/experience"],
-    subtitle: tx("sdata<N>.ini from AppData\\Local\\Cat_Goes_Fishing. Your money, level and experience, the chosen rod and gear and the game's counters. The unlocks are in the Tree. Close the game before editing."),
+    subtitle: tx("sdata<N>.ini from AppData\\Local\\Cat_Goes_Fishing. Your money, level and experience, the chosen rod and gear and the game's counters. The unlocks are in the Tree."),
     tiles: &[(tx("Money"), "/Main/dollars")],
     sections: &[Section {
         title: tx("Angler"),
@@ -439,7 +439,7 @@ const THYMESIA: Spec = Spec {
     accent: (120, 60, 140),
     kind: Some("Unreal Engine save (PlayerGameSave_C)"),
     markers: &["/CurrentExp", "/NumPotions"],
-    subtitle: tx("PlayerSave<N>.sav from %LOCALAPPDATA%\\Thymesia\\Saved\\SaveGames. The experience, the number of healing potions, the play time and a table of the carried items with their quantities. Close the game before editing."),
+    subtitle: tx("PlayerSave<N>.sav from %LOCALAPPDATA%\\Thymesia\\Saved\\SaveGames. The experience, the number of healing potions, the play time and a table of the carried items with their quantities."),
     tiles: &[(tx("Experience"), "/CurrentExp")],
     sections: &[Section {
         title: tx("Character"),
@@ -466,7 +466,7 @@ const VOTV: Spec = Spec {
     accent: (110, 170, 120),
     kind: Some("Unreal Engine save (saveSlot_C)"),
     markers: &["/Points", "/food", "/sleep", "/Version"],
-    subtitle: tx("s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder. Close the game first."),
+    subtitle: tx("s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder."),
     tiles: &[(tx("Points"), "/Points"), (tx("Food"), "/food"), (tx("Sleep"), "/sleep"), (tx("Suit battery"), "/battery")],
     sections: &[
         Section {
@@ -508,7 +508,7 @@ const VOTV_STATS: Spec = Spec {
     accent: (110, 170, 120),
     kind: Some("Unreal Engine save (save_main_C)"),
     markers: &["/Stats/total_points_42_5882D7C84CDB852804872490B83B3C93", "/Stats/days_total_4_B21A445D449FFAFF37B54F9F5FB9FFE5"],
-    subtitle: tx("data.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames: the lifetime statistics shared by every save. Points, food and upgrades are in the s_<name>.sav of each save. Close the game first."),
+    subtitle: tx("data.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames: the lifetime statistics shared by every save. Points, food and upgrades are in the s_<name>.sav of each save."),
     tiles: &[
         (tx("Total points"), "/Stats/total_points_42_5882D7C84CDB852804872490B83B3C93"),
         (tx("Days"), "/Stats/days_total_4_B21A445D449FFAFF37B54F9F5FB9FFE5"),
@@ -557,7 +557,7 @@ const SPACE_ENGINEERS: Spec = Spec {
         "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier",
         "/MyObjectBuilder_Checkpoint/SessionComponents/MyObjectBuilder_SessionComponent/=MyObjectBuilder_BankingSystem/Accounts/MyObjectBuilder_AccountEntry",
     ],
-    subtitle: tx("Sandbox.sbc from a world folder of %APPDATA%\\SpaceEngineers\\Saves\\<id>. The world's rules (inventory, assembler, refinery, welder and grinder multipliers) and the credits of each identity; ships, blocks and inventories are in the Tree and in SANDBOX_0_0_0_.sbs. The world keeps its rules a second time in Sandbox_config.sbc, in the same folder: change them there too, or the game keeps the old ones. Close the game first."),
+    subtitle: tx("Sandbox.sbc from a world folder of %APPDATA%\\SpaceEngineers\\Saves\\<id>. The world's rules (inventory, assembler, refinery, welder and grinder multipliers) and the credits of each identity; ships, blocks and inventories are in the Tree and in SANDBOX_0_0_0_.sbs. The world keeps its rules a second time in Sandbox_config.sbc, in the same folder: change them there too, or the game keeps the old ones."),
     tiles: &[
         (tx("Inventory size multiplier"), "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier"),
         (tx("Assembler speed multiplier"), "/MyObjectBuilder_Checkpoint/Settings/AssemblerSpeedMultiplier"),

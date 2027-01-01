@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [80, 120, 150]
 kind = "Beneath a Steel Sky save"
 markers = ["/Inventory/Crowbar"]
-subtitle = 'SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries. Close the game first.'
+subtitle = 'SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries.'
 
 [[tables]]
 title = "Items"

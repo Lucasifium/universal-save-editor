@@ -3,7 +3,7 @@ tab = "Wizard"
 accent = [150, 90, 190]
 kind = "Master of Magic save"
 markers = ["/Wizard/Gold", "/Retorts/Alchemy"]
-subtitle = '''A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities. Close the game first.'''
+subtitle = '''A SAVE1.GAM to SAVE9.GAM file from the game's folder. Your wizard's gold, mana, fame, retorts and spells, and the people of your cities.'''
 tiles = [
     ["Gold", "/Wizard/Gold"],
     ["Mana", "/Wizard/Mana"],

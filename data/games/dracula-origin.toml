@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [140, 60, 60]
 kind = "Dracula: Origin save"
 markers = ["/Inventory/Crucifix"]
-subtitle = 'save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it. Close the game first.'
+subtitle = 'save_<number>.jpg. The items Van Helsing carries. The picture holds the save, so keep the file as it is when you copy it.'
 
 [[tables]]
 title = "Items"

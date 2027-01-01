@@ -190,7 +190,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() == BLOCK {
         return Ok(b.finish("Breath of Fire IV (PlayStation) save", Checksum::Custom(fix)));
     }
-    Ok(b.finish("Breath of Fire IV save", Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish("Breath of Fire IV save", Checksum::Custom(fix)))
 }
 
 #[cfg(test)]

@@ -3,7 +3,6 @@ tab = "Party"
 accent = [190, 90, 60]
 kind = "Ys Seven save"
 markers = ["/Party/Gold", "/Skills"]
-subtitle = "Close the game first."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["SP", "/Party/SP"],

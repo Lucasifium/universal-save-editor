@@ -119,7 +119,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Items", name], l.base + l.items + i, Kind::U8, 0, 20);
     }
     let checksum = if l.big_endian { Checksum::Custom(fix_sums) } else { Checksum::None };
-    Ok(b.finish(KIND, checksum).with_note(crate::i18n::tx("Close the game first. Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.")))
+    Ok(b.finish(KIND, checksum).with_note(crate::i18n::tx("Item counts go up to 20; key items are single items. Techs, titles, recipes and the Collector's Book are not shown.")))
 }
 
 const ITEM_NAMES: [&str; 530] = [

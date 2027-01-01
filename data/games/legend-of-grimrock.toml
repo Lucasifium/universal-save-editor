@@ -3,7 +3,7 @@ tab = "Party"
 accent = [150, 120, 80]
 kind = "Legend of Grimrock save"
 markers = ["/Party/0/Strength"]
-subtitle = '''savegameNN.sav from Documents\Almost Human\Legend of Grimrock (a GRIM header and zlib data, unpacked and packed again for you). Each party member's health and energy, the four stats, unused skill points and skill levels. Items, traits and the dungeon are in the Tree. Close the game first.'''
+subtitle = '''savegameNN.sav from Documents\Almost Human\Legend of Grimrock (a GRIM header and zlib data, unpacked and packed again for you). Each party member's health and energy, the four stats, unused skill points and skill levels. Items, traits and the dungeon are in the Tree.'''
 
 [[tables]]
 title = "Party"

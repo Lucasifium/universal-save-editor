@@ -191,7 +191,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     gear(&mut b, d, &mut seen, at(l.gear));
     stacks(&mut b, d, &mut seen, at(l.items), ITEM_SLOTS, "Carried");
     stacks(&mut b, d, &mut seen, at(l.storage), STORAGE_SLOTS, "Storehouse");
-    Ok(b.finish(KIND, Checksum::Custom(fix_sum)).with_note(crate::i18n::tx("Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix_sum)).with_note(crate::i18n::tx("Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.")))
 }
 
 #[cfg(test)]

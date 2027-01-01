@@ -3,7 +3,7 @@ tab = "Career"
 accent = [190, 70, 40]
 kind = "Road Rash save"
 markers = ["/Career/Bike", "/Career/Cash"]
-subtitle = "<name>.RRS. Cash, level, rider and bike. Close the game first."
+subtitle = "<name>.RRS. Cash, level, rider and bike."
 tiles = [
     ["Cash", "/Career/Cash"],
 ]

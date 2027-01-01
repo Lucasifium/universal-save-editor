@@ -3,7 +3,7 @@ tab = "Samus"
 accent = [90, 150, 110]
 kind = "Metroid: Samus Returns save"
 markers = ["/Samus/Maximum energy"]
-subtitle = "common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first."
+subtitle = "common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities."
 tiles = [
     ["Energy", "/Samus/Energy"],
     ["Missiles", "/Samus/Missiles"],

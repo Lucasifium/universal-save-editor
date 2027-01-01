@@ -2,7 +2,7 @@ name = "Super Mario RPG (Switch)"
 tab = "Party"
 accent = [210, 70, 60]
 markers = ["/_frog_coin", "/_current_flower_point", "/_player_work"]
-subtitle = "A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first."
+subtitle = "A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party."
 tiles = [
     ["Coins", "/_coin"],
     ["Frog Coins", "/_frog_coin"],

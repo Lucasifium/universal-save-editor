@@ -874,6 +874,8 @@ const SEC_SHOWN: &str = "game_sections_shown";
 const SEC_ACTIVE: &str = "game_section_active";
 const SEC_EDITS: &str = "game_section_edits";
 const SEC_DEPTH: &str = "game_section_depth";
+/// The title of the tab being laid out.
+const SEC_TITLE: &str = "game_section_title";
 const SEC_PAGES_NOW: &str = "game_section_pages_now";
 const SEC_PAGES_SHOWN: &str = "game_section_pages_shown";
 
@@ -1095,6 +1097,7 @@ fn tab_body(ui: &mut Ui, title: &str, body: impl FnOnce(&mut Ui)) {
     }
     let actions_before = ctx.data(|d| d.get_temp::<Vec<QuickAction>>(egui::Id::new(QA_NOW)).map_or(0, |l| l.len()));
     set_section_depth(&ctx, 1);
+    ctx.data_mut(|d| d.insert_temp(egui::Id::new(SEC_TITLE), title.to_string()));
     if hidden {
         let away = egui::vec2(-100_000.0, 0.0);
         let rect = ui.available_rect_before_wrap().translate(away);
@@ -1380,6 +1383,24 @@ impl GameCtx<'_> {
         (longest + 20.0).ceil().min(200.0)
     }
 
+    /// Whether the numbers at `paths`, which stand in one list or row, get −/+ buttons: all of them
+    /// or none. One that is big, or may be, leaves them off the others too.
+    pub fn step_together<'p>(&self, paths: impl IntoIterator<Item = &'p str>) -> bool {
+        !paths.into_iter().any(|p| self.past_steps(p))
+    }
+
+    /// Whether the number at `p` is typed rather than stepped, or may grow to where it is.
+    fn past_steps(&self, p: &str) -> bool {
+        let Some(v) = self.get(p).filter(|_| self.can_edit(p)) else { return false };
+        match v {
+            Value::Number(n) if n.is_f64() => false,
+            Value::Number(_) if simple::picks::at(p, v, self.root).is_some() => false,
+            Value::Number(_) => !widgets::steps(v) || !widgets::cap_steps(self.tree, p, self.most(p)),
+            Value::String(s) => self.exponent(p, s).is_some(),
+            _ => false,
+        }
+    }
+
     /// The most the game allows at `p`, for a save whose format sets no limit of its own.
     pub fn most(&self, p: &str) -> Option<i64> {
         limits::at(p, self.root)
@@ -1596,21 +1617,27 @@ impl GameCtx<'_> {
         let need = digits * 11.0 + 18.0;
         // Small whole numbers get −/+ beside the box (kept on a phone too: a tile has the room);
         // big ones (experience, gold) are typed and use the whole width.
-        let steps = self.get(p).is_some_and(widgets::steps) && self.can_edit(p);
+        // All the tiles of a header have them, or none.
+        let past = self.past_steps(p);
+        let apart = ui.ctx().data_mut(|d| {
+            let (before, now) = d.get_temp::<(bool, bool)>(egui::Id::new(HERO_BIG))?;
+            d.insert_temp(egui::Id::new(HERO_BIG), (before, now || past));
+            Some(before)
+        });
+        let steps = !apart.unwrap_or(past) && self.get(p).is_some_and(widgets::steps) && self.can_edit(p);
+        // The limit after the box ("/ 99") needs room as well.
+        let cap = self.get(p).filter(|v| v.is_number() && self.can_edit(p) && ui.ctx().screen_rect().width() >= 520.0).and_then(|v| widgets::cap_shown(self.tree, p, self.most(p)).filter(|(hi, _)| v.as_f64() <= hi.as_f64()));
+        let cap_w = cap.map_or(0.0, |(_, text)| ui.fonts(|f| f.layout_no_wrap(format!("/ {text}"), crate::theme::font(crate::theme::size::PANEL), Color32::WHITE).size().x) + 16.0);
         let whole = self.get(p).is_some_and(|v| v.as_i64().is_some() || v.as_u64().is_some());
-        tile_frame_min(ui, accent, modified, need + if steps { 76.0 } else { 8.0 }, |ui| {
+        let after = cap_w + if steps { 76.0 } else { 8.0 };
+        tile_frame_min(ui, accent, modified, need + after, |ui| {
             let r = ui.add(egui::Label::new(RichText::new(caption).size(crate::theme::size::CAPTION).color(caption_color(ui))).truncate());
             find_mark(ui, r.rect, caption);
             ui.horizontal(|ui| {
                 ui.style_mut().override_font_id = Some(crate::theme::font(crate::theme::size::PANEL));
-                let w = if steps {
-                    (ui.available_width() - 76.0).clamp(50.0, 104.0f32.max(need))
-                } else if whole {
-                    (ui.available_width() - 8.0).clamp(50.0, 104.0f32.max(need))
-                } else {
-                    (ui.available_width() - 8.0).clamp(60.0, 160.0f32.max(need))
-                };
-                widgets::with_steppers(|| self.editor_as(ui, p, w, caption, false, false));
+                let room = ui.available_width() - after;
+                let w = if steps || whole { room.clamp(50.0, 104.0f32.max(need)) } else { room.clamp(60.0, 160.0f32.max(need)) };
+                widgets::steps_if(steps, || widgets::with_steppers(|| self.editor_as(ui, p, w, caption, true, false)));
             });
         });
     }
@@ -1633,14 +1660,17 @@ impl GameCtx<'_> {
     pub fn value_grid<L: AsRef<str>, P: AsRef<str>>(&mut self, ui: &mut Ui, id: impl std::hash::Hash + Copy, rows: &[(L, P, f32)]) {
         let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p, w)| (l.as_ref(), p.as_ref(), *w)).filter(|(_, p, _)| self.get(p).is_some()).collect();
         let widest = rows.iter().map(|r| r.2).fold(0.0, f32::max);
+        let steps = self.step_together(rows.iter().map(|r| r.1));
         row_columns(ui, (widest + 12.0 + 84.0 + 110.0).max(360.0), rows.len(), |ui, range, col| {
             // A long label is held to the room left of its box (and −/+) and wraps: on a phone it went
             // past the edge, on a desktop it left the panel one half-empty column.
             let grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]).max_col_width((ui.available_width() - widest - 12.0 - 84.0).max(90.0));
             grid.show(ui, |ui| {
-                for (label, p, w) in &rows[range] {
-                    self.grid_row(ui, label, p, *w);
-                }
+                widgets::steps_if(steps, || {
+                    for (label, p, w) in &rows[range] {
+                        self.grid_row(ui, label, p, *w);
+                    }
+                });
             });
         });
     }
@@ -1649,10 +1679,13 @@ impl GameCtx<'_> {
     /// on a phone), so a panel of stats isn't mostly empty. Rows the save doesn't have are left out.
     pub fn open_attributes<L: AsRef<str>, P: AsRef<str>>(&mut self, ui: &mut Ui, rows: &[(L, P)]) {
         let rows: Vec<(&str, &str)> = rows.iter().map(|(l, p)| (l.as_ref(), p.as_ref())).filter(|(_, p)| self.num(p).is_some()).collect();
+        let steps = self.step_together(rows.iter().map(|r| r.1));
         row_columns(ui, 300.0, rows.len(), |ui, range, _| {
-            for (name, p) in &rows[range] {
-                self.attribute_open(ui, name, p);
-            }
+            widgets::steps_if(steps, || {
+                for (name, p) in &rows[range] {
+                    self.attribute_open(ui, name, p);
+                }
+            });
         });
     }
 
@@ -1904,6 +1937,8 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         ui.ctx().data_mut(|d| {
             d.insert_temp(egui::Id::new(HERO_TILES), (before, 0usize));
             d.insert_temp(egui::Id::new(HERO_TIME_NOW), false);
+            let big = d.get_temp::<bool>(key.with("big")).unwrap_or(false);
+            d.insert_temp(egui::Id::new(HERO_BIG), (big, false));
         });
         // A header with no tiles doesn't keep an empty line for them.
         let bare = key.with("bare");
@@ -1922,6 +1957,10 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         let now = ui.ctx().data_mut(|d| d.remove_temp::<bool>(egui::Id::new(HERO_TIME_NOW))).unwrap_or(false);
         if now != tiles_have_time {
             ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new(HERO_TIME), now));
+            ui.ctx().request_repaint();
+        }
+        if let Some((_, big)) = ui.ctx().data_mut(|d| d.remove_temp::<(bool, bool)>(egui::Id::new(HERO_BIG))).filter(|(was, big)| was != big) {
+            ui.ctx().data_mut(|d| d.insert_temp(key.with("big"), big));
             ui.ctx().request_repaint();
         }
         let drawn = ui.ctx().data_mut(|d| d.remove_temp::<(usize, usize)>(egui::Id::new(HERO_TILES))).map_or(0, |(_, n)| n);
@@ -1947,15 +1986,58 @@ fn without_hours_played(subtitle: &str) -> String {
     subtitle.split("  \u{00B7}  ").filter(|p| !hours(p)).collect::<Vec<_>>().join("  \u{00B7}  ")
 }
 
+/// How many bytes at the start of every tab's title are the same words before a colon
+/// ("Harmony of Dissonance: Slot 1", "Harmony of Dissonance: Inventory").
+pub fn shared_start<'a>(mut titles: impl Iterator<Item = &'a str> + Clone) -> usize {
+    let first = titles.clone().next().unwrap_or_default();
+    let end = first.rmatch_indices(": ").map(|(i, _)| i + 2).find(|&n| titles.clone().all(|t| t.starts_with(&first[..n]) && t.len() > n));
+    end.filter(|_| titles.nth(1).is_some()).unwrap_or(0)
+}
+
+/// The title as its tab shows it. What is left after the shared words starts a label of its own
+/// ("Slot 1: characters" becomes "Characters").
+pub fn tab_name<'a>(title: &'a str, shared: usize, lang: &str) -> std::borrow::Cow<'a, str> {
+    let rest = &title[shared..];
+    let mut chars = rest.chars();
+    match chars.next() {
+        Some(c) if shared > 0 && c.is_lowercase() => {
+            let first = if c == 'i' && lang == "tr" { "İ".to_string() } else { c.to_uppercase().collect() };
+            (first + chars.as_str()).into()
+        }
+        _ => rest.into(),
+    }
+}
+
+/// Whether `title` only says again what the open tab or page is called, so it need not stand
+/// above its content too.
+fn repeats_tab(ui: &Ui, title: &str) -> bool {
+    let ctx = ui.ctx();
+    if ctx.data(|d| d.get_temp::<usize>(egui::Id::new(SEC_EDITS))).is_none() {
+        return false;
+    }
+    let same = |tab: &str| tab.to_lowercase() == title.to_lowercase();
+    if let Some((id, names)) = page_tabs(ctx) {
+        let at = selection(ui, &id).unwrap_or(0).min(names.len().saturating_sub(1));
+        return names.get(at).is_some_and(|n| same(tr_any(n)));
+    }
+    let tab = if section_depth(ctx) == 0 { Some(title.to_string()) } else { ctx.data(|d| d.get_temp::<String>(egui::Id::new(SEC_TITLE))) };
+    let shown = sections(ctx);
+    let shared = shared_start(shown.iter().map(|s| s.title.as_str()));
+    tab.is_some_and(|t| same(&tab_name(&t, if t.is_char_boundary(shared) && shared < t.len() { shared } else { 0 }, crate::i18n::current().code)))
+}
+
 /// A titled card. At the top of a game screen each one is a tab (see [`tab_body`]).
 pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     let title = tr_any(title);
+    let headed = !repeats_tab(ui, title);
     tab_body(ui, title, |ui| {
         theme::card(ui, |ui| {
-            let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
-            theme::diamond(ui, egui::pos2(r.rect.left() - 7.0, r.rect.center().y));
-            find_mark(ui, r.rect, title);
-            ui.add_space(4.0);
+            if headed {
+                let r = ui.add(egui::Label::new(theme::heading(ui, title)).truncate());
+                theme::diamond(ui, egui::pos2(r.rect.left() - 7.0, r.rect.center().y));
+                find_mark(ui, r.rect, title);
+                ui.add_space(4.0);
+            }
             held_to_width(ui, title, add);
             #[cfg(test)]
             crate::layout_check::note_panel(ui, title);
@@ -2004,6 +2086,8 @@ const HERO_TILES: &str = "game_hero_tiles";
 /// Whether a tile of the header card shows the play time (this frame so far, and last frame).
 const HERO_TIME_NOW: &str = "game_hero_time_now";
 const HERO_TIME: &str = "game_hero_time";
+/// Whether any tile of the header card is too big for −/+ (last frame, and this frame so far).
+const HERO_BIG: &str = "game_hero_big";
 
 /// Notes that a header tile captioned `caption` (in English) was drawn.
 fn note_tile(ui: &Ui, caption: &str) {
@@ -2404,6 +2488,10 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
     #[cfg(test)]
     crate::layout_check::note_tabs(id, names.len());
     let mut cur = selection(ui, id).unwrap_or(0).min(names.len().saturating_sub(1));
+    // One tab named as the tab it is in leaves nothing to pick.
+    if names.len() == 1 && repeats_tab(ui, show(&names[0])) {
+        return 0;
+    }
     // Dozens of names (a Sims 4 save's households) would wrap into a wall of tabs that pushes
     // the page out of sight: they become one drop-down with a search box instead.
     if names.len() > MANY_TABS {

@@ -168,7 +168,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let (Some(group), Some(off), Some(bit), Some(name)) = (p.next(), p.next().and_then(|x| x.parse().ok()), p.next().and_then(|x| x.parse().ok()), p.next()) else { continue };
         b.tick(&[group, name, if group == "Bestiary" { "Seen" } else if group == "Tools" { "Owned" } else { "Opened" }], at(off), Kind::U8, bit);
     }
-    Some(b.finish_with(KIND, Checksum::None, Some(post)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Some(b.finish_with(KIND, Checksum::None, Some(post)))
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {

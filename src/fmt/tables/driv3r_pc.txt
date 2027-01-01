@@ -1,6 +1,5 @@
 !kind|Driv3r save
 !size|c90
-!game
 !is|c|0100c0de
 !is|48|a115c0dea115c0de
 !le|196|u16|1|2|8

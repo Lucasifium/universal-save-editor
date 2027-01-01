@@ -135,7 +135,7 @@ impl Layout {
             return Err("no slot of this save is in use".into());
         }
         let doc = b.finish(self.kind, self.checksum.clone());
-        Ok(if self.note.is_empty() { doc.with_note(crate::i18n::tx("Close the emulator first.")) } else { doc.with_note(self.note) })
+        Ok(if self.note.is_empty() { doc } else { doc.with_note(self.note) })
     }
 }
 

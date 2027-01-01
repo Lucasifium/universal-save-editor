@@ -2,7 +2,7 @@ name = "Army of Ruin"
 tab = "Campaign"
 accent = [170, 60, 50]
 markers = ["/slots/0/unlocks/missions", "/slots/0/money/Value", "/slots/0/stats/skillActivations"]
-subtitle = '''campaign.mlk. The money of every save slot. Close the game first.'''
+subtitle = '''campaign.mlk. The money of every save slot.'''
 
 [[tables]]
 title = "Save slots"

@@ -3,7 +3,7 @@ tab = "Pikmin"
 accent = [90, 150, 70]
 kind = "Pikmin 2 save"
 markers = []
-subtitle = "A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first."
+subtitle = "A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use."
 
 [[tables]]
 title = "Status"

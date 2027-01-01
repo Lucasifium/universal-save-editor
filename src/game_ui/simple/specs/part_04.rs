@@ -372,7 +372,7 @@ pub(super) const RCT2: Spec = Spec {
     accent: (214, 120, 50),
     kind: Some(crate::fmt::sv6::KIND),
     markers: &["/Park/Cash"],
-    subtitle: "A saved park (.SV6) from the game's Saved Games folder. Close the game first.",
+    subtitle: "A saved park (.SV6) from the game's Saved Games folder.",
     tiles: &[("Cash", "/Park/Cash"), ("Bank loan", "/Park/Bank loan")],
     sections: &[Section {
         title: "Finances",

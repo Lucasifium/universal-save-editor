@@ -2,7 +2,7 @@ name = "The Long Return"
 tab = "Progress"
 accent = [90, 170, 160]
 markers = ["/currency", "/amountOfCrystalsCollectedTotal", "/zoneObjects"]
-subtitle = "game_data.txt. Close the game first."
+subtitle = "game_data.txt."
 tiles = [
     ["Crystals to spend", "/currency"],
     ["Crystals found", "/amountOfCrystalsCollectedTotal"],

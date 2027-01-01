@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [170, 110, 50]
 kind = "Gauntlet Legends save"
 markers = []
-subtitle = "A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first."
+subtitle = "A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold."
 tiles = [
     ["Gold", "/Status/Gold"],
     ["Health", "/Status/Health"],

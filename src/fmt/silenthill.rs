@@ -84,7 +84,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The checksums of the options, the slots and the save previews are written again on save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The checksums of the options, the slots and the save previews are written again on save.")))
 }
 
 fn fix(d: &mut Vec<u8>) {

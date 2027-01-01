@@ -3,7 +3,7 @@ tab = "Saves"
 accent = [50, 90, 150]
 kind = "Omikron: The Nomad Soul save"
 markers = ["/Omikron/Saved games"]
-subtitle = '''The GAMES file from the IAM folder. Seteks, magic rings and character attributes. Close the game first.'''
+subtitle = '''The GAMES file from the IAM folder. Seteks, magic rings and character attributes.'''
 tiles = [
     ["Saved games", "/Omikron/Saved games"],
     ["Newest save", "/Omikron/Newest save"],

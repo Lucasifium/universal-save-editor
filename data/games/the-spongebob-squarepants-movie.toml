@@ -3,7 +3,7 @@ tab = "Story"
 accent = [210, 180, 50]
 kind = "The SpongeBob SquarePants Movie save"
 markers = ["/Entries"]
-subtitle = '''The state of the story under the names the game itself uses. Close the game first.'''
+subtitle = '''The state of the story under the names the game itself uses.'''
 tiles = [
     ["Entries", "/Entries"],
 ]

@@ -11,7 +11,6 @@
 use super::bytes::u32_at;
 use super::crc32;
 use super::dq11_items::ITEMS;
-use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
 use aes::cipher::{generic_array::GenericArray, BlockEncrypt, KeyInit};
 use serde_json::{Map, Value};
@@ -400,7 +399,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Party".into(), Value::Object(party));
     root.insert("Characters".into(), Value::Object(chars));
     let back = Save { data: Arc::new(d.to_vec()), bags: Arc::new(kept), leaves: Arc::new(b.leaves) };
-    Ok(TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Close the game first.")))
+    Ok(TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)))
 }
 
 fn memmem(d: &[u8], what: &[u8]) -> Vec<usize> {

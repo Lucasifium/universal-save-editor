@@ -143,7 +143,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.field(&[title, &format!("{one} {}", i + 1)], at + 4 * i, Kind::B32);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 /// A made up save: a few lives and nothing found.

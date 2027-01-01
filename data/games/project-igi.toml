@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [70, 110, 90]
 kind = "Project I.G.I. progress"
 markers = ["/Campaign"]
-subtitle = '''config.qvm from pc. The mission reached. Close the game first.'''
+subtitle = '''config.qvm from pc. The mission reached.'''
 tiles = [
     ["Active mission", "/Campaign/Active mission"],
 ]

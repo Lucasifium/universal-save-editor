@@ -3,7 +3,7 @@ tab = "Record"
 accent = [170, 70, 60]
 kind = "INI / config"
 markers = ["/CN/hs"]
-subtitle = '''cn from %APPDATA%\MMFApplications. High score and best time. Close the game first.'''
+subtitle = '''cn from %APPDATA%\MMFApplications. High score and best time.'''
 tiles = [
     ["High score", "/CN/hs"],
 ]

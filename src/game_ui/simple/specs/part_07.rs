@@ -1446,7 +1446,7 @@ pub(super) const WIZARD_OF_LEGEND: Spec = Spec {
     accent: (110, 90, 200),
     kind: Some(".NET BinaryFormatter (GameData)"),
     markers: &["/platinumWallet/balance", "/outfitDataDictionary"],
-    subtitle: "GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics. Close the game first.",
+    subtitle: "GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics.",
     tiles: &[("Chaos gems", "/platinumWallet/balance"), ("Chaos gem limit", "/platinumWallet/maxBalance"), ("Play time", "/gameStats/totalPlayTime")],
     sections: &[
         Section { title: "Wallet", rows: &[("Chaos gems", "/platinumWallet/balance"), ("Chaos gem limit", "/platinumWallet/maxBalance")] },
@@ -1485,7 +1485,7 @@ pub(super) const RAFT: Spec = Spec {
     accent: (50, 150, 190),
     kind: Some(".NET BinaryFormatter (RGD_Game)"),
     markers: &["/World/DayCounter", "/TimePlayedSeconds"],
-    subtitle: "A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn. Close the game first.",
+    subtitle: "A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn.",
     tiles: &[("Day", "/World/DayCounter"), ("Play time", "/TimePlayedSeconds"), ("Time of day", "/World/TimeOfDay")],
     sections: &[
         Section {
@@ -1509,7 +1509,7 @@ pub(super) const RAFT_PLAYER: Spec = Spec {
     accent: (50, 150, 190),
     kind: Some(".NET BinaryFormatter (RGD_Users)"),
     markers: &["/Users"],
-    subtitle: "RGD_Users.rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\Player (.NET BinaryFormatter, read and written in place). Health, hunger and thirst, and the hotbar and inventory of the player in every world, by item name, with a Max crafting materials button. Close the game first.",
+    subtitle: "RGD_Users.rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\Player (.NET BinaryFormatter, read and written in place). Health, hunger and thirst, and the hotbar and inventory of the player in every world, by item name, with a Max crafting materials button.",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -1523,7 +1523,7 @@ pub(super) const MAGICRAFT: Spec = Spec {
     accent: (150, 90, 210),
     kind: None,
     markers: &["/magicCrystalCount", "/ancientBloodCount"],
-    subtitle: "WorldData0.Json (1, 2) from AppData\\LocalLow\\<company>\\Magicraft (the game's XOR key is removed and put back). Magic crystals, ancient blood, chaos cores and the permanent upgrade levels. Close the game first.",
+    subtitle: "WorldData0.Json (1, 2) from AppData\\LocalLow\\<company>\\Magicraft (the game's XOR key is removed and put back). Magic crystals, ancient blood, chaos cores and the permanent upgrade levels.",
     tiles: &[("Magic crystals", "/magicCrystalCount"), ("Ancient blood", "/ancientBloodCount"), ("Chaos cores", "/chaosCoreCount")],
     sections: &[
         Section { title: "Currencies", rows: &[("Magic crystals", "/magicCrystalCount"), ("Ancient blood", "/ancientBloodCount"), ("Chaos cores", "/chaosCoreCount")] },
@@ -1999,7 +1999,7 @@ pub(super) const WAS: Spec = Spec {
     accent: (210, 120, 60),
     kind: Some(crate::fmt::stars::KIND),
     markers: &[],
-    subtitle: "SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use. Close the game first.",
+    subtitle: "SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use.",
     tiles: &[],
     sections: &[Section {
         title: "Gold",

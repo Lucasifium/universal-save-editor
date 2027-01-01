@@ -3,7 +3,6 @@ tab = "Units"
 accent = [130, 110, 70]
 kind = "Fantasy General save"
 markers = ["/Units"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Units"

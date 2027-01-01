@@ -149,7 +149,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         character(&mut b, u, i, CHARS + i * CHAR_SIZE, 0x248);
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The packed save is opened and packed again for you.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The packed save is opened and packed again for you.")))
 }
 
 /// Disgaea 1 Complete on the Switch: the same characters in a plain file, their names 8 bytes
@@ -182,7 +182,7 @@ pub mod complete {
         for i in 0..count(d) {
             character(&mut b, d, i, CHARS + i * CHAR_SIZE, NAME);
         }
-        Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+        Ok(b.finish(KIND, Checksum::None))
     }
 
     #[cfg(test)]

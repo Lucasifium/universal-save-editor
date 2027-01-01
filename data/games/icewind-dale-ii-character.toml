@@ -3,7 +3,6 @@ tab = "Party"
 accent = [120, 150, 190]
 kind = "Icewind Dale II character"
 markers = ["/Characters"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Characters"

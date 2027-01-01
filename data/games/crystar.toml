@@ -3,7 +3,6 @@ tab = "Fighters"
 accent = [90, 150, 200]
 kind = "CRYSTAR save"
 markers = ["/Fighters/Rei/Level", "/Bag/Essence"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Bag"

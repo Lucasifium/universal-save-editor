@@ -2,7 +2,7 @@ name = "Ferocious"
 tab = "Player"
 accent = [90, 150, 90]
 markers = ["/version", "/scene", "/objects/=?typeID=InventorySystem.Inventory/equipmentSlots"]
-subtitle = '''*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons. Close the game first.'''
+subtitle = '''*.savegame from %USERPROFILE%\AppData\LocalLow\Omeletteandyogurt\Ferocious. Cash, health, armor, crafting materials, and the ammo in your bag and in your weapons.'''
 tiles = [
     ["Cash", "/objects/=?typeID=InventorySystem.Inventory/items/=?id=Cash/amount"],
 ]

@@ -3,7 +3,6 @@ tab = "Songs"
 accent = [200, 120, 40]
 kind = "Guitar Hero III (PlayStation 2) save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Bonus songs"

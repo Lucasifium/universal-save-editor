@@ -21,7 +21,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         c => *c,
     };
     let text = String::from_utf8(d.iter().map(plain).collect()).map_err(|e| e.to_string())?;
-    Ok(xml::parse_with(&text, d, LISTS)?.with_note(crate::i18n::tx("Close the game first.")))
+    Ok(xml::parse_with(&text, d, LISTS)?)
 }
 
 #[cfg(test)]

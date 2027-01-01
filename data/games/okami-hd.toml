@@ -3,7 +3,7 @@ tab = "Amaterasu"
 accent = [200, 60, 50]
 kind = "Okami HD save"
 markers = ["/General"]
-subtitle = '''The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.'''
+subtitle = '''The OKAMI file from Steam's userdata folder, with all 30 slots.'''
 tiles = [
 ]
 

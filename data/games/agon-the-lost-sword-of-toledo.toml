@@ -3,7 +3,7 @@ tab = "Story"
 accent = [150, 110, 60]
 kind = "AGON save"
 markers = ["/Entries"]
-subtitle = '''The state of the story under the names the game itself uses. Close the game first.'''
+subtitle = '''The state of the story under the names the game itself uses.'''
 
 [[tables]]
 title = "Story"

@@ -3,7 +3,7 @@ tab = "Slots"
 accent = [50, 110, 200]
 kind = "Mega Man X8 save"
 markers = ["/Slots"]
-subtitle = '''gamedata.wss. The metals and the chips of each save slot. Close the game first.'''
+subtitle = '''gamedata.wss. The metals and the chips of each save slot.'''
 tiles = []
 
 [[tables]]

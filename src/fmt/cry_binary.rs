@@ -515,7 +515,7 @@ impl Screen {
 
     fn finish(self, view: Value, kind: &str) -> TreeDoc {
         let editable: HashMap<String, usize> = self.editable.into_iter().collect();
-        TreeDoc::new(view, editable, kind, Box::new(Editor { doc: self.doc, leaves: self.leaves })).with_note(crate::i18n::tx("Close the game first."))
+        TreeDoc::new(view, editable, kind, Box::new(Editor { doc: self.doc, leaves: self.leaves }))
     }
 }
 

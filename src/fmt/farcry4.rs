@@ -163,7 +163,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if progress.is_finite() {
         b.info(&["Ajay", "Completion (%)"], (progress as f64 * 100.0).round() / 100.0);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game and turn off Ubisoft Connect cloud saves first. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.")))
 }
 
 #[cfg(test)]

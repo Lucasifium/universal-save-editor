@@ -38,7 +38,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Nations", &row, name], store + 4 * i, Kind::I32, 0, MOST);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

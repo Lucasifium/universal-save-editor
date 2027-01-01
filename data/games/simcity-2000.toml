@@ -3,7 +3,8 @@ tab = "City"
 accent = [70, 130, 90]
 kind = "SimCity 2000 city"
 markers = ["/City/Money", "/Ordinances/1% Sales Tax"]
-subtitle = '''A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances. Close the game first.'''
+subtitle = '''A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances.'''
+plain = ["/City/Year"]
 tiles = [
     ["Money", "/City/Money"],
     ["Population", "/City/Population"],

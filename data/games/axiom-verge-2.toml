@@ -3,7 +3,7 @@ tab = "Indra"
 accent = [60, 150, 170]
 kind = "XML"
 markers = ["/THSaveData/mNumApocalypsePoints", "/THSaveData/mRedGooDestroyed"]
-subtitle = 'Save0.sav (one file per slot) from Documents\SavedGames\AxiomVerge2\Saves\Player1. Skill points and totals. Close the game first.'
+subtitle = 'Save0.sav (one file per slot) from Documents\SavedGames\AxiomVerge2\Saves\Player1. Skill points and totals.'
 tiles = [
     ["Skill points", "/THSaveData/mNumApocalypsePoints"],
     ["Deaths", "/THSaveData/mNumDeaths"],

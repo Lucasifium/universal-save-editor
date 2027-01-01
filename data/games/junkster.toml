@@ -3,7 +3,6 @@ tab = "Levels"
 accent = [80, 170, 160]
 kind = "Unreal Engine save (JunksterGlobalSave)"
 markers = ["/StatGlobalSave/LevelSummaryData"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Progress"

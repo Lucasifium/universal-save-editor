@@ -3,7 +3,7 @@ tab = "Workshop"
 accent = [200, 130, 40]
 kind = "Unreal Engine save (BF_SaveGame)"
 markers = ["/PlayerMoney", "/OwnedBuses"]
-subtitle = '''SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames. Money, level and experience. Close the game first.'''
+subtitle = '''SaveGame<N>.sav (one file per slot) from %LOCALAPPDATA%\BusFlipperGame\Saved\SaveGames. Money, level and experience.'''
 tiles = [
     ["Money", "/PlayerMoney"],
     ["Level", "/LevelSystemData/ExperienceData/CurrentLevel"],

@@ -3,7 +3,7 @@ tab = "Yo-kai"
 accent = [90, 80, 170]
 kind = "Yo-kai Watch 2 save"
 markers = []
-subtitle = "game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first."
+subtitle = "game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have."
 tiles = [
     ["Money", "/Game/Money"],
 ]

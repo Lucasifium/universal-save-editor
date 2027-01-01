@@ -3,7 +3,7 @@ tab = "Career"
 accent = [50, 110, 180]
 kind = "XML"
 markers = ["/ProfileDatabaseV2/Profiles"]
-subtitle = '''profiles.bin from Steam\userdata\<account>\348510\remote. Experience, level and kilometres driven. Close the game first.'''
+subtitle = '''profiles.bin from Steam\userdata\<account>\348510\remote. Experience, level and kilometres driven.'''
 tiles = []
 
 [[tables]]

@@ -2,7 +2,7 @@ name = "Chocobo's Mystery Dungeon Every Buddy! (Switch)"
 tab = "Chocobo"
 accent = [240, 200, 60]
 markers = ["/PLY/mParam/0/mGil", "/PLY/mJobLv"]
-subtitle = '''000000 from the game's save data. Gil, level, experience, health and every job. Close the game first.'''
+subtitle = '''000000 from the game's save data. Gil, level, experience, health and every job.'''
 tiles = [
     ["Gil", "/PLY/mParam/0/mGil"],
     ["Level", "/PLY/mParam/0/mLv"],

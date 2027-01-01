@@ -2,7 +2,7 @@ name = "Knights of Braveland"
 tab = "Camp"
 accent = [80, 130, 210]
 markers = ["/fame", "/crystal", "/startingBonus", "/heroes"]
-subtitle = 'game_data.json from AppData\LocalLow\Tortuga Team\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses. Close the game first.'
+subtitle = 'game_data.json from AppData\LocalLow\Tortuga Team\Knights. Fame, crystals, the gear levels of every hero and the starting bonuses.'
 tiles = [
     ["Fame", "/fame"],
     ["Crystals", "/crystal"],

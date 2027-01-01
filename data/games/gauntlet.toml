@@ -3,7 +3,7 @@ tab = "Heroes"
 accent = [170, 60, 40]
 kind = "Arrowhead save"
 markers = ["/console_profile_data/hero"]
-subtitle = '''gauntlet_steam_<account>.sav from %APPDATA%\Arrowhead\Gauntlet\saves. The gold of all five heroes. Close the game first.'''
+subtitle = '''gauntlet_steam_<account>.sav from %APPDATA%\Arrowhead\Gauntlet\saves. The gold of all five heroes.'''
 tiles = [
 ]
 

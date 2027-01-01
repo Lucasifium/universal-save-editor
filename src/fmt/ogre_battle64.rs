@@ -156,7 +156,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Used slots"], used_slots);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 /// A made up game with two people and three kinds of spare equipment.

@@ -109,7 +109,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for &(label, off, float, max) in g.fields {
         b.ranged(&["Statistics", label], stats + off, if float { Kind::F32Int } else { Kind::I32 }, 0, max);
     }
-    Ok(b.finish(g.kind, Checksum::Custom(super::gta3::fix_sum)).with_note(tx("Close the emulator first. Money is kept in two places and both should match.")))
+    Ok(b.finish(g.kind, Checksum::Custom(super::gta3::fix_sum)).with_note(tx("Money is kept in two places and both should match.")))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Travis"
 accent = [230, 50, 90]
 kind = "Unreal Engine save (JCTSaveGame)"
 markers = ["/GameDataArray/0/WESN", "/GameDataArray/0/SkillWESNHealth"]
-subtitle = '''JCTSaveSlot from the game's save data. Money, WESN, skill levels, sushi and story unlocks. Close the game first.'''
+subtitle = '''JCTSaveSlot from the game's save data. Money, WESN, skill levels, sushi and story unlocks.'''
 tiles = [
     ["Money", "/GameDataArray/0/Money"],
     ["WESN", "/GameDataArray/0/WESN"],

@@ -9,7 +9,6 @@
 
 use super::bytes::{le16, le32, put32};
 use super::fields::{Builder, Checksum, Choices, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Pokémon Conquest save";
@@ -121,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)))
 }
 
 #[cfg(test)]

@@ -2,7 +2,7 @@ name = "Frontline Zed"
 tab = "Army"
 accent = [110, 130, 90]
 markers = ["/survivorIDs", "/unlockedWeaponIDs", "/grenadeCount"]
-subtitle = "SaveData.sav. Close the game first."
+subtitle = "SaveData.sav."
 tiles = [
     ["Grenades", "/grenadeCount"],
     ["Area", "/currentArea"],

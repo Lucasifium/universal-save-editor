@@ -7,7 +7,6 @@
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
 use super::{chronotrigger, ff6snes};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND_CT: &str = "Chrono Trigger (PlayStation) save";
@@ -79,7 +78,7 @@ pub fn parse_ct(d: &[u8]) -> Result<TreeDoc, String> {
         let v = ct_sum(d);
         d[CT_SUM..CT_SUM + 4].copy_from_slice(&v);
     }))
-    .with_note(tx("Close the emulator first.")))
+    )
 }
 
 pub fn parse_ff6(d: &[u8]) -> Result<TreeDoc, String> {
@@ -91,7 +90,7 @@ pub fn parse_ff6(d: &[u8]) -> Result<TreeDoc, String> {
     ff6snes::slot_fields(&mut b, d, SLOT, &[], ff6_text);
     b.mirror(&["Game", "Money"], SHOWN_MONEY);
     b.mirror(&["Game", "Steps"], SHOWN_STEPS);
-    Ok(b.finish(KIND_FF6, Checksum::Custom(ff6_fix)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND_FF6, Checksum::Custom(ff6_fix)))
 }
 
 #[cfg(test)]

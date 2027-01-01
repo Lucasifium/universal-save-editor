@@ -3,7 +3,6 @@ tab = "Adventure"
 accent = [180, 120, 60]
 kind = "Alundra save"
 markers = ["/General/Gilder"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

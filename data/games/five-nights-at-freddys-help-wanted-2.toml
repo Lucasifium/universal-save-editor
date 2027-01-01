@@ -3,7 +3,7 @@ tab = "Player"
 accent = [120, 60, 160]
 kind = "Unreal Engine save (ThumperSaveGame)"
 markers = ["/TaggedCounters", "/LevelSaveDataList", "/SavedTags"]
-subtitle = '''Slot0.sav from the game's SaveGames folder. Close the game first.'''
+subtitle = '''Slot0.sav from the game's SaveGames folder.'''
 tiles = [
     ["Coins", "/TaggedCounters/CoinCounter"],
 ]

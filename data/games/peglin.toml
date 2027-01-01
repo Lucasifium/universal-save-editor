@@ -3,7 +3,7 @@ tab = "Classes"
 accent = [120, 170, 70]
 kind = "Peglin save"
 markers = ["/items/PersistentPlayerSaveData/Value/_cruciballLevels"]
-subtitle = 'Save_0.data from AppData\LocalLow\Red Nexus Games Inc\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked. Close the game first.'
+subtitle = 'Save_0.data from AppData\LocalLow\Red Nexus Games Inc\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked.'
 tiles = [
     ["Runs played", "/items/PermanentStats/Value/totalRuns"],
     ["Wins", "/items/PermanentStats/Value/totalWins"],

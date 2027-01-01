@@ -3,7 +3,7 @@ tab = "Casino"
 accent = [40, 130, 80]
 kind = "Hoyle Casino save"
 markers = []
-subtitle = "A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first."
+subtitle = "A .vms or .dci file from a Dreamcast memory card. The player's bankroll."
 tiles = [
     ["Bankroll", "/Player/Bankroll"],
 ]

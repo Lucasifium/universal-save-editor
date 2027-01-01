@@ -3,7 +3,7 @@ tab = "Character"
 accent = [150, 110, 80]
 kind = "Unreal Engine save (INDUSTRIA_SaveGame_C)"
 markers = ["/PlayerData/HealthVials_80_C7BEE60F4C1C965AEACAE3AFDD390466", "/PlayerInventoryData/PistolAmmo_8_D987BD0345A671F42387E0B484A0277A"]
-subtitle = '''Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition. Close the game first.'''
+subtitle = '''Save_Slot01.sav from %LOCALAPPDATA%\Industria\Saved\SaveGames. Health, stamina, health vials and ammunition.'''
 
 [[sections]]
 title = "Condition"

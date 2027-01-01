@@ -343,7 +343,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Save", "Game"], if name == RYZA { "Atelier Ryza" } else { "Atelier Ryza 2" });
     b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, OPEN);
     b.inside(d, put);
-    Ok(b.finish(name, Checksum::None).with_note(crate::i18n::tx("Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.")))
+    Ok(b.finish(name, Checksum::None).with_note(crate::i18n::tx("The packed save is opened and packed again for you; item qualities and recipes are not touched.")))
 }
 
 #[cfg(test)]

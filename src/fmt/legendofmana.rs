@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             character(&mut b, who, at);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
 }
 
 #[cfg(test)]

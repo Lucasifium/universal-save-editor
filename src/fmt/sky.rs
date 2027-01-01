@@ -152,7 +152,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // One copy of each book is all there is to own.
     Records::Pairs.offer(&mut b, &d[g.bag.clone()], g.items, |_, kind| if kind == b'K' { 1 } else { 99 });
-    Ok(b.finish_with(g.kind, Checksum::None, Some(put)).with_note(crate::i18n::tx("Close the game first. The save has no checksum.")))
+    Ok(b.finish_with(g.kind, Checksum::None, Some(put)).with_note(crate::i18n::tx("The save has no checksum.")))
 }
 
 #[cfg(test)]

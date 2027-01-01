@@ -3,7 +3,7 @@ tab = "Missions"
 accent = [90, 110, 70]
 kind = "Marine Sharpshooter 3 profile"
 markers = ["/Last open mission"]
-subtitle = '''*.uvx from <install folder>\SAVES. The last open mission. Close the game first.'''
+subtitle = '''*.uvx from <install folder>\SAVES. The last open mission.'''
 tiles = [
     ["Last open mission", "/Last open mission"],
 ]

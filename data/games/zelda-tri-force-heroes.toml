@@ -3,7 +3,7 @@ tab = "Link"
 accent = [90, 150, 80]
 kind = "Tri Force Heroes save"
 markers = []
-subtitle = "SaveData.bin. Rupees and every material for new outfits. Close the emulator first."
+subtitle = "SaveData.bin. Rupees and every material for new outfits."
 tiles = [
     ["Rupees", "/Status/Rupees"],
 ]

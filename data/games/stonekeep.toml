@@ -3,7 +3,6 @@ tab = "Drake"
 accent = [130, 130, 140]
 kind = "Stonekeep save"
 markers = ["/Drake"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Drake"

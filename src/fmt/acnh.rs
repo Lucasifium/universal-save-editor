@@ -402,7 +402,7 @@ fn parse_resident(d: &[u8], l: &Layout) -> TreeDoc {
             }
         }
     }
-    b.finish_with(RESIDENT, Checksum::Custom(rehash), Some(apply)).with_note(tx("Close the game first. Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour."))
+    b.finish_with(RESIDENT, Checksum::Custom(rehash), Some(apply)).with_note(tx("Keep the header file (personalHeader.dat) beside this one: the save can't be read without it. Wrapped items are shown but not changed, and a changed item starts in its standard colour."))
 }
 
 fn parse_island(d: &[u8], l: &Layout) -> TreeDoc {
@@ -459,7 +459,7 @@ fn parse_island(d: &[u8], l: &Layout) -> TreeDoc {
         b.info(&["Houses", &house, "Level"], level);
         money_field(&mut b, d, &["Houses", &house, "Loan left to pay"], at + 0x10, MAX_LOAN);
     }
-    b.finish_with(ISLAND, Checksum::Custom(rehash), Some(apply)).with_note(tx("Close the game first. Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders."))
+    b.finish_with(ISLAND, Checksum::Custom(rehash), Some(apply)).with_note(tx("Keep the header file (mainHeader.dat) beside this one: the save can't be read without it. Money, pockets, storage and recipes are in each resident's personal.dat, in the Villager0 to Villager7 folders."))
 }
 
 /// Changes that take more than writing a number in place: a tag says what goes where.

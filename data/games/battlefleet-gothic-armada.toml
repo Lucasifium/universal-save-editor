@@ -3,7 +3,6 @@ tab = "Admiral"
 accent = [80, 110, 170]
 kind = "Unreal Engine save (ProfileSaveGame)"
 markers = ["/Profile/AdmiralSave/CPMax", "/Profile/RenownedPoints", "/Profile/SubFactionIndex"]
-subtitle = "Close the game first."
 tiles = [
     ["Renown", "/Profile/RenownedPoints"],
     ["Level", "/Profile/AdmiralSave/Level"],

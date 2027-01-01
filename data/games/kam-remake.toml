@@ -3,7 +3,7 @@ tab = "Campaigns"
 accent = [140, 110, 60]
 kind = "KaM Remake campaigns"
 markers = []
-subtitle = '''Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.'''
+subtitle = '''Campaigns.dat from <install folder>\Saves. The open missions of both campaigns.'''
 
 [[sections]]
 title = "Campaigns"

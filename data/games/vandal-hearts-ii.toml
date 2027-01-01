@@ -3,7 +3,6 @@ tab = "Party"
 accent = [170, 60, 60]
 kind = "Vandal Hearts II save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Party"

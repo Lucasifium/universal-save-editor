@@ -3,7 +3,7 @@ tab = "Player"
 accent = [120, 60, 130]
 kind = "Forgive Me Father save"
 markers = ["/Player/Skill points"]
-subtitle = '''The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo. Close the game first.'''
+subtitle = '''The file of a slot that ends in _Player.sav. Skill points, health, armor and ammo.'''
 tiles = [
     ["Level", "/Player/Level"],
     ["Skill points", "/Player/Skill points"],

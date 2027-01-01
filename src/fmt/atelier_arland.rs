@@ -121,7 +121,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.ranged(&["Characters", who, "Friendship"], at + on, Kind::F32, 0, 100);
         }
     }
-    Some(b.finish(game.kind, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Some(b.finish(game.kind, Checksum::None))
 }
 
 #[cfg(test)]

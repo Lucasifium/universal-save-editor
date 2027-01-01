@@ -9,7 +9,6 @@
 
 use super::bytes::{le32, put32};
 use super::fields::{unique, Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Pro Evolution Soccer 6 option file";
@@ -156,7 +155,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("the option file holds no players".into());
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

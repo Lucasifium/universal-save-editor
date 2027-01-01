@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [230, 40, 120]
 kind = "Just Shapes & Beats save"
 markers = []
-subtitle = "The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first."
+subtitle = "The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode."
 tiles = [
     ["Beat Points", "/Progress/Beat Points"],
 ]

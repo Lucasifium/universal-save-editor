@@ -278,6 +278,25 @@ pub fn display_shown(v: &Value) -> String {
     }
 }
 
+thread_local! {
+    static PLAIN_AT: std::cell::RefCell<Vec<String>> = const { std::cell::RefCell::new(vec![]) };
+}
+
+/// The values of the open save that are years or other plain numbers, by pointer (a `*` step
+/// stands for any key): shown without digit groups wherever they come up.
+pub fn set_plain(pointers: Vec<String>) {
+    PLAIN_AT.with(|p| *p.borrow_mut() = pointers);
+}
+
+fn is_plain(ptr: &str) -> bool {
+    PLAIN_AT.with(|p| p.borrow().iter().any(|a| crate::game_ui::simple::picks::fits(a, ptr, &Value::Null)))
+}
+
+/// [`display_shown`] for the value at `ptr`.
+pub fn shown_at(ptr: &str, v: &Value) -> String {
+    crate::number_input::plain(is_plain(ptr), || display_shown(v))
+}
+
 pub fn type_name(v: &Value) -> &'static str {
     match v {
         Value::String(_) => "text",
@@ -402,10 +421,21 @@ const STEP_MAX: u64 = 5000;
 /// Runs `f` with number boxes drawn without their −/+ buttons, but with the most they take
 /// (for a table column where only some values are small enough for them).
 pub fn without_steps<R>(f: impl FnOnce() -> R) -> R {
-    NO_STEPS.with(|c| c.set(true));
+    let before = NO_STEPS.replace(true);
     let r = f();
-    NO_STEPS.with(|c| c.set(false));
+    NO_STEPS.set(before);
     r
+}
+
+/// Runs `f` with the −/+ buttons of its number boxes, or without any where `on` is false (a list
+/// with one big number in it; see `GameCtx::step_together`).
+pub fn steps_if<R>(on: bool, f: impl FnOnce() -> R) -> R {
+    if on { f() } else { without_steps(f) }
+}
+
+/// Whether the most a field takes is small enough for −/+ buttons.
+pub fn cap_steps(tree: Option<&crate::tree::TreeDoc>, ptr: &str, most: Option<i64>) -> bool {
+    cap(tree, ptr, most).map_or(true, |hi| hi.as_f64() <= Some(STEP_MAX as f64))
 }
 
 /// Runs `f` with number boxes drawn without −/+ buttons or limits (for tight tables).
@@ -597,17 +627,7 @@ pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
 /// range, an on/off field kept as 0 or 1, or a limit so high that it only keeps the number
 /// inside its field ("999,999,999"). Screens that lay out columns of fields measure it.
 pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str, most: Option<i64>) -> Option<(Value, String)> {
-    let own = tree.filter(|t| !t.no_known_limit(ptr)).and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi));
-    let (lo, hi) = match (own, most) {
-        (Some((lo, hi)), Some(most)) if hi.as_f64() > Some(most as f64) => (lo, Value::from(most)),
-        (Some(own), _) => own,
-        (None, most) => (Value::from(0), Value::from(most?)),
-    };
-    // A hundred million and up only keeps a number inside its type; the game has no such limit.
-    let game_limit = hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8 && h != f64::from(i16::MAX));
-    if !game_limit || (most.is_none() && crate::number_input::is_bit_width(&lo, &hi)) {
-        return None;
-    }
+    let hi = cap(tree, ptr, most)?;
     let text = match &hi {
         // A whole-number limit of a decimal field reads like any other ("/ 9,999,999").
         Value::Number(h) if h.as_f64().is_some_and(|f| f.fract() == 0.0 && f.abs() < 1e15) && !(h.is_i64() || h.is_u64()) => {
@@ -619,7 +639,20 @@ pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str, most: Option<i6
     Some((hi, text))
 }
 
-/// How a number reads in a box that is not being typed in: whole numbers from 10,000 up with
+/// The limit [`cap_shown`] shows.
+fn cap(tree: Option<&crate::tree::TreeDoc>, ptr: &str, most: Option<i64>) -> Option<Value> {
+    let own = tree.filter(|t| !t.no_known_limit(ptr)).and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi));
+    let (lo, hi) = match (own, most) {
+        (Some((lo, hi)), Some(most)) if hi.as_f64() > Some(most as f64) => (lo, Value::from(most)),
+        (Some(own), _) => own,
+        (None, most) => (Value::from(0), Value::from(most?)),
+    };
+    // A hundred million and up only keeps a number inside its type; the game has no such limit.
+    let game_limit = hi.as_f64().is_some_and(|h| h > 1.0 && h < 1e8 && h != f64::from(i16::MAX));
+    (game_limit && (most.is_some() || !crate::number_input::is_bit_width(&lo, &hi))).then_some(hi)
+}
+
+/// How a number reads in a box that is not being typed in: whole numbers from 1,000 up with
 /// their digits grouped by the interface language's separator, decimals rounded. Display only.
 pub fn number_shown(n: &serde_json::Number) -> String {
     let plain = number_text(n);
@@ -679,6 +712,10 @@ fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
 
 /// `value_editor` with the right-click menu and range hint (`id_src` is the value's pointer).
 pub fn value_editor_ex(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> EditOut {
+    crate::number_input::plain(is_plain(id_src), || value_editor_in(ui, id_src, v, editable, width, opts))
+}
+
+fn value_editor_in(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> EditOut {
     let mut out = EditOut::default();
     let (edit, resp) = editor_body(ui, id_src, v, editable, width, opts);
     out.edit = edit;

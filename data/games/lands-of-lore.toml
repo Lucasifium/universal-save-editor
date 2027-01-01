@@ -3,7 +3,6 @@ tab = "Party"
 accent = [80, 120, 90]
 kind = "Lands of Lore save"
 markers = ["/Characters", "/Skills"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Characters"

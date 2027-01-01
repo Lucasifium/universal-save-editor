@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..PART_NAMES.len() - 1 {
         b.pick_from(&["Buster parts", &format!("Item slot {}", i + 1), "Part"], PARTS + i, Kind::U8, &parts);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

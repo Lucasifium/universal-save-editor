@@ -988,7 +988,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let others: i64 = pool.iter().filter(|o| o.1 == ring && o.0 != instance).map(|o| i64::from(d[o.2])).sum();
         b.ranged(&["Bond rings", &row, "Copies"], at, Kind::U8, 1, (99 - others).max(d[at].into()));
     }
-    Ok(b.finish_with(KIND, Checksum::Custom(reseal), Some(apply)).with_note(tx("Close the game or emulator first. A new class starts at its first level, as in the game, unless you set the level too. Names show in English.")))
+    Ok(b.finish_with(KIND, Checksum::Custom(reseal), Some(apply)).with_note(tx("A new class starts at its first level, as in the game, unless you set the level too. Names show in English.")))
 }
 
 #[cfg(test)]

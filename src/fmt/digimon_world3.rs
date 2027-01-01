@@ -69,7 +69,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Resistances", who, name], at + 0x3C + k * 2, Kind::U16, 0, 999);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

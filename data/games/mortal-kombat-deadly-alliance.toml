@@ -3,7 +3,6 @@ tab = "Koins"
 accent = [170, 30, 30]
 kind = "Mortal Kombat: Deadly Alliance save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Slot 1: Profile"

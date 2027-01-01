@@ -3,7 +3,7 @@ tab = "Brandon"
 accent = [80, 140, 80]
 kind = "Kyrandia save"
 markers = ["/Inventory"]
-subtitle = '''kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers. Close the game first.'''
+subtitle = '''kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers.'''
 
 [[sections]]
 title = "Brandon"

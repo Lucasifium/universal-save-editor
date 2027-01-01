@@ -298,7 +298,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let view = serde_json::json!({ "Party": rows });
     let backend = Grim2 { data: Arc::new(d.to_vec()), leaves: party.leaves };
     Ok(TreeDoc::new(view, party.editable, KIND, Box::new(backend)).with_note(crate::i18n::tx(
-        "Close the game first. The base maxima leave out what vitality and willpower add (5 health or energy a point).",
+        "The base maxima leave out what vitality and willpower add (5 health or energy a point).",
     )))
 }
 

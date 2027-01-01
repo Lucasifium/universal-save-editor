@@ -813,9 +813,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(if locked {
         doc.with_note(tx("This is the game's autosave, which is shown only. Save in the game and open that save to change it."))
     } else if is_ps2(d) {
-        doc.with_note(tx("Close the emulator first. Max HP and Max MP are saved without boosts: Bubble doubles HP, and quickenings let MP reach two or three times its maximum."))
+        doc.with_note(tx("Max HP and Max MP are saved without boosts: Bubble doubles HP, and quickenings let MP reach two or three times its maximum."))
     } else {
-        doc.with_note(tx("Close the game first (and turn off Steam cloud saves). Max HP is saved without boosts, so HP can be higher than it."))
+        doc.with_note(tx("Turn Steam Cloud off for this game first. Max HP is saved without boosts, so HP can be higher than it."))
     })
 }
 

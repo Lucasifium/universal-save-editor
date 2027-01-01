@@ -99,7 +99,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Against(seal)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Against(seal)))
 }
 
 #[cfg(test)]

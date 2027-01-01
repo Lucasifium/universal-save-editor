@@ -123,7 +123,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.")))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {

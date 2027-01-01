@@ -78,7 +78,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.pick_from(&[list, &format!("Item slot {}", i + 1), "Item"], at + i * 2, Kind::U16, &options);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

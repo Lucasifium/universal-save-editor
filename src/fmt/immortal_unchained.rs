@@ -113,7 +113,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(bad.into());
     }
     b.inside(d, put);
-    Ok(b.finish("Immortal: Unchained save", Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish("Immortal: Unchained save", Checksum::None))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Party"
 accent = [70, 110, 190]
 kind = "Sudeki save"
 markers = ["/Party/Money"]
-subtitle = '''sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.'''
+subtitle = '''sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP.'''
 tiles = [
     ["Money", "/Party/Money"],
 ]

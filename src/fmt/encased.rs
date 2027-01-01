@@ -244,7 +244,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err(bad.into());
     }
-    Ok(b.finish_with(KIND, Checksum::None, Some(put)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(put)))
 }
 
 #[cfg(test)]

@@ -3,5 +3,5 @@ tab = "Credits"
 accent = [220, 60, 160]
 kind = "Cloudpunk save"
 markers = ["/Credits"]
-subtitle = '''Slot0.sav or one of its backups from %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Your credits. Close the game first.'''
+subtitle = '''Slot0.sav or one of its backups from %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Your credits.'''
 tiles = [["Credits", "/Credits"]]

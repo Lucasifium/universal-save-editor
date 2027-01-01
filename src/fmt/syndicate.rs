@@ -110,7 +110,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             s.root.insert(name.into(), group.into());
         }
     }
-    Ok(s.finish(KIND, d, d.to_vec(), put_text, |d| d).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(s.finish(KIND, d, d.to_vec(), put_text, |d| d))
 }
 
 #[cfg(test)]

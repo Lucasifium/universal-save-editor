@@ -113,7 +113,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish_with(KIND, Checksum::Custom(fix), Some(set_items)).with_note(crate::i18n::tx("Close the game first. The save's SHA-1 check value is written again for you.")))
+    Ok(b.finish_with(KIND, Checksum::Custom(fix), Some(set_items)).with_note(crate::i18n::tx("The save's SHA-1 check value is written again for you.")))
 }
 
 #[cfg(test)]

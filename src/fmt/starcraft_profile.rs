@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.inside(d, put);
     let kind = if remastered { KIND_REMASTERED } else { KIND };
-    Ok(b.finish(kind, Checksum::None).with_note(tx("Close the game first.")))
+    Ok(b.finish(kind, Checksum::None))
 }
 
 #[cfg(test)]

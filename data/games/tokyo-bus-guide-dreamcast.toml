@@ -3,7 +3,6 @@ tab = "Player"
 accent = [60, 130, 170]
 kind = "Tokyo Bus Guide save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Player"

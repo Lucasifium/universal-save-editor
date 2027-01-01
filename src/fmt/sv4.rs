@@ -121,7 +121,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Park", "Bank loan"], LOAN, Kind::TenthsI32, 0, MONEY_MAX);
     b.ranged(&["Park", "Maximum loan"], MAX_LOAN, Kind::TenthsI32, 0, MONEY_MAX);
     b.ranged(&["Park", "Entrance fee (tenths of a unit)"], FEE, Kind::I16, 0, 3_000);
-    let note = crate::i18n::tx("Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.");
+    let note = crate::i18n::tx("Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.");
     Ok(b.finish(KIND, Checksum::None).with_note(note))
 }
 

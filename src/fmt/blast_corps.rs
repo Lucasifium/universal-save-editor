@@ -287,7 +287,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)))
 }
 
 /// A made up cartridge with the first level cleared.

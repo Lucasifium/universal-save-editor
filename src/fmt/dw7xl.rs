@@ -108,7 +108,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         twin(&["Officers", &n, "Skill points"], at + 26, Kind::U16, 0, 9999, OFFICERS_COPY);
     }
     let repack: fn(&mut Vec<u8>) = if steps == 1 { pack_2012 } else { pack };
-    Ok(b.finish(KIND, Checksum::Repack(repack)).with_note(crate::i18n::tx("Close the game first. The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.")))
+    Ok(b.finish(KIND, Checksum::Repack(repack)).with_note(crate::i18n::tx("The stream cipher and the word checksum are written again. Officers are shown by their number in the save, not by name.")))
 }
 
 #[cfg(test)]

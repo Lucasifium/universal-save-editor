@@ -3,7 +3,7 @@ tab = "Claire"
 accent = [90, 170, 110]
 kind = ".NET BinaryFormatter (GlobalData+GameData)"
 markers = ["/tags/ints/ITEM_GoldenFeather", "/tags/floats/SpeedRunTime"]
-subtitle = '''GameSaveNew.mountain from %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike. Coins, golden feathers, sticks and shells. Close the game first.'''
+subtitle = '''GameSaveNew.mountain from %USERPROFILE%\AppData\LocalLow\adamgryu\A Short Hike. Coins, golden feathers, sticks and shells.'''
 tiles = [
     ["Coins", "/tags/ints/ITEM_Coin"],
     ["Golden feathers", "/tags/ints/ITEM_GoldenFeather"],

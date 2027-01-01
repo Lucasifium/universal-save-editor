@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Dedicated editors are easier to scan: a value at the top of the page is no longer repeated in the lists below, and a list no longer repeats the name of its tab.
+- The reminder to close the game now appears once, when you save, instead of at the top of every game.
+- Numbers from 1,000 up have their digits grouped everywhere. Years stay as they are.
+- In a list, either every number has − and + buttons or none has, and the filter box appears only on lists of 15 rows or more.
+
 ## 1.2.2
 
 > Highest values on about 200 game screens, and fixes for saves that opened without their screen

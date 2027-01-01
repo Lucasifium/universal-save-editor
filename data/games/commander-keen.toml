@@ -3,7 +3,6 @@ tab = "Keen"
 accent = [70, 150, 90]
 kind = "Commander Keen save"
 markers = ["/Keen"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Keen"

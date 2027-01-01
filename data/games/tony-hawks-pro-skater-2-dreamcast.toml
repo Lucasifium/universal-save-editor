@@ -3,7 +3,6 @@ tab = "Skaters"
 accent = [170, 60, 50]
 kind = "Tony Hawk's Pro Skater 2 (Dreamcast) career"
 markers = []
-subtitle = "Close the emulator first."
 
 [[tables]]
 title = "Skaters"

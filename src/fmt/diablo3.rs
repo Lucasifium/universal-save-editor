@@ -7,7 +7,6 @@
 //! The mixing is a port from apollo-lib (GPL-3.0-or-later; see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::ops::Range;
 
@@ -200,7 +199,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

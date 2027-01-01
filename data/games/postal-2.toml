@@ -3,7 +3,7 @@ tab = "Player"
 accent = [160, 60, 50]
 kind = "Postal 2 save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Health, armor, money, items and ammo. Close the game first.'''
+subtitle = '''A .usa file from the Save folder. Health, armor, money, items and ammo.'''
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

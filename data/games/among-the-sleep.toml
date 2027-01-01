@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [120, 90, 160]
 kind = "JSON (relaxed)"
 markers = ["/gameProgress/currentCheckpoint", "/gameProgress/reachedCheckpoints"]
-subtitle = '''profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from. Close the game first.'''
+subtitle = '''profile.json from %USERPROFILE%\AppData\LocalLow\Krillbite Studio\Among The Sleep. The level and checkpoint you continue from.'''
 
 [[sections]]
 title = "Continue from"

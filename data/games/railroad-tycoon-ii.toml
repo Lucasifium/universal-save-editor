@@ -3,7 +3,7 @@ tab = "Companies"
 accent = [150, 110, 50]
 kind = "Railroad Tycoon II save"
 markers = ["/Company cash"]
-subtitle = '''A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.'''
+subtitle = '''A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company.'''
 
 [[lists]]
 title = "Company cash"

@@ -123,7 +123,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Survival mode", &label, "KOs"], at + 2, Kind::U8, 0, 50);
         }
     }
-    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.")))
 }
 
 const STAT_COST: [[u32; 7]; 3] = [[200, 300, 400, 500, 700, 1000, 1500], [160, 240, 320, 400, 560, 800, 1200], [220, 330, 440, 550, 770, 1100, 1650]];

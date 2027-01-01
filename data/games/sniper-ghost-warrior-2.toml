@@ -3,7 +3,7 @@ tab = "Sniper"
 accent = [120, 140, 70]
 kind = "Sniper Ghost Warrior 2 save"
 markers = ["/Ammo", "/Player"]
-subtitle = '''default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry. Close the game first.'''
+subtitle = '''default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry.'''
 tiles = [["Health", "/Player/Health"]]
 
 [[sections]]

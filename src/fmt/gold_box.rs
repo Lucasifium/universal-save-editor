@@ -13,7 +13,6 @@
 
 use super::bytes::{be16_or_0 as be16, be32};
 use super::fields::{open_to, Builder, Checksum, Kind, OPEN};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 #[derive(Clone, Copy)]
@@ -251,7 +250,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, coin) in g.money.1.iter().enumerate() {
         b.ranged(&["Money", coin], g.money.0 + 2 * i, Kind::U16, 0, OPEN);
     }
-    Ok(b.finish(g.kind, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(g.kind, Checksum::None))
 }
 
 #[cfg(test)]

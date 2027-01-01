@@ -3,7 +3,7 @@ tab = "Party"
 accent = [170, 120, 50]
 kind = "Heroes of Jin Yong: Jinshu Hongyan Lu save"
 markers = ["/Party"]
-subtitle = '''R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.'''
+subtitle = '''R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party.'''
 tiles = [
     ["Silver", "/Bag/Silver"],
 ]

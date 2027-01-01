@@ -45,17 +45,30 @@ pub fn group_separator() -> char {
     locale().group
 }
 
-/// Whole numbers from this size up are shown grouped; smaller ones (a year, a level) stay plain.
-const GROUP_FROM: u64 = 10_000;
+/// Whole numbers from this size up are shown grouped. A year or a world's seed has no groups at
+/// any size: see [`plain`].
+const GROUP_FROM: u64 = 1_000;
+
+thread_local! {
+    static PLAIN: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+}
+
+/// Runs `f` with numbers shown without groups where `on` says so (a year, a seed).
+pub fn plain<R>(on: bool, f: impl FnOnce() -> R) -> R {
+    let before = PLAIN.replace(on || PLAIN.get());
+    let r = f();
+    PLAIN.set(before);
+    r
+}
 
 /// `plain` (the text of a whole number, such as "-3520485254") with its digits in groups of
-/// three. Anything that isn't a plain whole number, or is under 10,000, comes back as it is.
+/// three. Anything that isn't a plain whole number, or is under 1,000, comes back as it is.
 pub fn group_digits(plain: &str, sep: char) -> String {
     let (sign, digits) = match plain.strip_prefix('-') {
         Some(d) => ("-", d),
         None => ("", plain),
     };
-    if digits.is_empty() || !digits.bytes().all(|b| b.is_ascii_digit()) || digits.parse::<u64>().is_ok_and(|n| n < GROUP_FROM) {
+    if PLAIN.get() || digits.is_empty() || !digits.bytes().all(|b| b.is_ascii_digit()) || digits.parse::<u64>().is_ok_and(|n| n < GROUP_FROM) {
         return plain.to_string();
     }
     let mut out = String::with_capacity(plain.len() + digits.len() / 3 * 2);
@@ -587,9 +600,12 @@ mod tests {
         assert_eq!(group_digits("3520485254", ','), "3,520,485,254");
         assert_eq!(group_digits("-1234567", '.'), "-1.234.567");
         assert_eq!(group_digits("100000", '\u{00A0}'), "100\u{00A0}000");
-        assert_eq!(group_digits("2024", ','), "2024", "small numbers stay plain");
-        assert_eq!(group_digits("-9999", ','), "-9999");
-        assert_eq!(group_digits("10000", ','), "10,000");
+        assert_eq!(group_digits("999", ','), "999", "small numbers stay plain");
+        assert_eq!(group_digits("-1000", ','), "-1,000");
+        assert_eq!(group_digits("2024", ','), "2,024");
+        assert_eq!(plain(true, || group_digits("2024", ',')), "2024", "a year has no groups");
+        assert_eq!(plain(true, || plain(false, || group_digits("1234567", ','))), "1234567");
+        assert_eq!(group_digits("10000", ','), "10,000", "plain numbers end with what was drawn so");
         assert_eq!(group_digits("1.5", ','), "1.5");
         assert_eq!(group_digits("18446744073709551615", ','), "18,446,744,073,709,551,615");
         // Grouped text reads back as the same number in its own language.

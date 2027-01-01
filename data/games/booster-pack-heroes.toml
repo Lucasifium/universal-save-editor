@@ -2,7 +2,7 @@ name = "Booster Pack Heroes"
 tab = "Hoard"
 accent = [170, 110, 230]
 markers = ["/coins", "/zenith", "/foilium", "/cosmicCoins"]
-subtitle = 'blackbox_save_v1.json from AppData\LocalLow\zup games\Booster Pack Heroes. Coins, every other currency and the day. Close the game first.'
+subtitle = 'blackbox_save_v1.json from AppData\LocalLow\zup games\Booster Pack Heroes. Coins, every other currency and the day.'
 tiles = [
     ["Coins", "/coins"],
     ["Mastery", "/mastery"],

@@ -71,7 +71,7 @@ pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         // A handful of rows needs no filter.
-        let q = if rows.len() > 8 { filter_box(ui, "phasmo_filter", tr("Type to filter…")) } else { String::new() };
+        let q = if rows.len() >= super::simple::FILTER_FROM { filter_box(ui, "phasmo_filter", tr("Type to filter…")) } else { String::new() };
         let rows = filtered(rows, &q);
         ui.add_space(4.0);
         match t {
@@ -99,7 +99,7 @@ pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    ui.weak(tr("Close the game before saving here, and turn Steam Cloud off for one start, or the game may bring the old save back."));
+    ui.weak(tr("Turn Steam Cloud off for this game first, or the old save may come back."));
 }
 
 // ------------------------------------------------------------------ Lethal Company

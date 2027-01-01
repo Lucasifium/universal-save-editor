@@ -44,7 +44,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.ranged(&["Options", "Sound effects level"], 0xab0, Kind::U8, 0, 12);
     b.ranged(&["Options", "Music level"], 0xab4, Kind::U8, 0, 12);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The tape count of each skater and the save's checksum are written again.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The tape count of each skater and the save's checksum are written again.")))
 }
 
 fn fix(d: &mut Vec<u8>) {

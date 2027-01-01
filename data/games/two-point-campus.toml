@@ -3,7 +3,7 @@ tab = "Campus"
 accent = [230, 120, 60]
 kind = "Two Point Campus save"
 markers = ["/Balance", "/UniversityLevel/Level"]
-subtitle = '''<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus. Close the game first.'''
+subtitle = '''<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Campus\Cloud. Money, loans, salaries, and the energy and happiness of everyone on campus.'''
 tiles = [["Money", "/Balance"]]
 
 [[sections]]

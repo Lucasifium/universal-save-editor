@@ -67,7 +67,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if swapped {
         b.inside(d, put);
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.")))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {

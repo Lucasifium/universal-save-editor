@@ -3,7 +3,7 @@ tab = "Player"
 accent = [140, 140, 128]
 kind = "Manhunt save"
 markers = ["/Player/Health", "/Player/Scene"]
-subtitle = '''MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo. Close the game first.'''
+subtitle = '''MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo.'''
 tiles = [
     ["Health", "/Player/Health"],
 ]

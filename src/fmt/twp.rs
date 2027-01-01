@@ -479,8 +479,7 @@ fn tree(game: Game, p: Vec<u8>, kind: &str) -> Result<TreeDoc, String> {
         return Err("the save holds no dictionary".into());
     }
     let (leaves, editable) = (r.leaves, r.editable);
-    Ok(TreeDoc::new(root, editable, kind, Box::new(Back { game, plain: p, leaves }))
-        .with_note(crate::i18n::tr("Close the game first.")))
+    Ok(TreeDoc::new(root, editable, kind, Box::new(Back { game, plain: p, leaves })))
 }
 
 #[cfg(test)]

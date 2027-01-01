@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [90, 140, 190]
 kind = "Risen 3 save"
 markers = ["/Hero/Glory"]
-subtitle = '''SaveData_<number>.save in %USERPROFILE%\Saved Games\Risen3\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears. Close the game first.'''
+subtitle = '''SaveData_<number>.save in %USERPROFILE%\Saved Games\Risen3\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears.'''
 tiles = [["Gold", "/Hero/Gold"], ["Glory", "/Hero/Glory"]]
 
 [[sections]]

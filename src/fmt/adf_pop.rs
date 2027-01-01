@@ -214,7 +214,7 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
     add(PRESSURE.to_string(), Leaf::Pressure(at, len));
     let view = json!({"Reserve": {"Animals": total, "Species": all.len(), "Spots under hunting pressure": spots}, "Animals": all});
     let backend = Animals { data: Arc::new(d.to_vec()), leaves: Arc::new(leaves) };
-    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first. The number in the file's name is the reserve, starting with 0 for Hirschfelden.")))
+    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("The number in the file's name is the reserve, starting with 0 for Hirschfelden.")))
 }
 
 #[cfg(test)]

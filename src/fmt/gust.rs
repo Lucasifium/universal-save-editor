@@ -87,7 +87,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(cole) = escha(d) {
         let mut b = Builder::new(d);
         b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, 999_999);
-        return Ok(b.finish(ESCHA, Checksum::None).with_note(crate::i18n::tx("Close the game first.")));
+        return Ok(b.finish(ESCHA, Checksum::None));
     }
     let (name, cole, tickets) = locate(d).ok_or("not an Atelier Sophie or Firis save")?;
     let mut b = Builder::new(d);
@@ -97,7 +97,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(t) = tickets {
         b.ranged(&["Resources", "Tess exchange tickets"], t, Kind::U32, 0, 9_999);
     }
-    Ok(b.finish(name, Checksum::None).with_note(crate::i18n::tx("Close the game first. The saves have no checksum; item qualities and recipes are not touched.")))
+    Ok(b.finish(name, Checksum::None).with_note(crate::i18n::tx("The saves have no checksum; item qualities and recipes are not touched.")))
 }
 
 #[cfg(test)]

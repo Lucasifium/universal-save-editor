@@ -3,7 +3,7 @@ tab = "Party"
 accent = [60, 90, 190]
 kind = "Dragon Quest VI save"
 markers = []
-subtitle = '''A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.'''
+subtitle = '''A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot.'''
 
 [[sections]]
 title = "Save slot 1"

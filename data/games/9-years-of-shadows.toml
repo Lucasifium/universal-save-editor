@@ -3,7 +3,7 @@ tab = "Europa"
 accent = [160, 120, 220]
 kind = "9 Years of Shadows save"
 markers = ["/Numbers/Money", "/Numbers/ArmorPieces"]
-subtitle = '''NineYearsSaveLog1.sf (one file per slot) from AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData. Money, health and magic upgrades, notes, armor and moves. Close the game first.'''
+subtitle = '''NineYearsSaveLog1.sf (one file per slot) from AppData\LocalLow\Halberd Studios\9 Years of Shadows\SaveData. Money, health and magic upgrades, notes, armor and moves.'''
 tiles = [
     ["Money", "/Numbers/Money"],
     ["Health upgrades", "/Numbers/HealthUpgrades"],

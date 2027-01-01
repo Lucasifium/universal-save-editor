@@ -3,7 +3,7 @@ tab = "Career"
 accent = [190, 140, 40]
 kind = "Tony Hawk's American Wasteland save"
 markers = ["/Career/Cash"]
-subtitle = '''A save from the Save folder. Cash. Close the game first.'''
+subtitle = '''A save from the Save folder. Cash.'''
 tiles = [
     ["Cash", "/Career/Cash"],
     ["Days passed", "/Career/Days passed"],

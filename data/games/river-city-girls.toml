@@ -3,7 +3,7 @@ tab = "Fighters"
 accent = [240, 90, 140]
 kind = ".NET BinaryFormatter (Hashtable)"
 markers = ["/^Keys=saveKeyGlobalSubtitleLanguage/Values", "/Keys", "/Values"]
-subtitle = 'savefile.sav from AppData\LocalLow\WayForward Technologies\River City Girls\_savedata. Money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot. Close the game first.'
+subtitle = 'savefile.sav from AppData\LocalLow\WayForward Technologies\River City Girls\_savedata. Money, level, experience and stat points of Misako, Kyoko, Kunio and Riki for each save slot.'
 
 [[sections]]
 title = "Save slot 1"

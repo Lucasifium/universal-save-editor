@@ -3,7 +3,7 @@ tab = "Trucker"
 accent = [60, 130, 190]
 kind = "Unreal Engine save (ATSSaveGame)"
 markers = ["/SavedProgressionSubsystem/Data/CurrencyAmount", "/SavedProgressionSubsystem/Data/TruckerSkillPoints"]
-subtitle = '''Save<number>.sav from the profile folder in %LOCALAPPDATA%\ATS\Saved\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry. Close the game first.'''
+subtitle = '''Save<number>.sav from the profile folder in %LOCALAPPDATA%\ATS\Saved\SaveGames. Money, loan, reputation, levels, skill points, needs, the trucks and what you carry.'''
 tiles = [["Money", "/SavedProgressionSubsystem/Data/CurrencyAmount"], ["Reputation", "/SavedProgressionSubsystem/Data/CurrentReputation"]]
 
 [[sections]]

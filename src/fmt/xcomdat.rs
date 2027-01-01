@@ -214,10 +214,10 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
     });
     let note = match file {
         File::Funds => crate::i18n::tx(
-            "Close the game (and DOSBox) first. The game's money is a signed 32-bit number: keep it well under 2,000,000,000, \
+            "The game's money is a signed 32-bit number: keep it well under 2,000,000,000, \
              because monthly income is added to it and a total past the limit wraps around.",
         ),
-        _ => crate::i18n::tx("Close the game (and DOSBox) first."),
+        _ => "",
     };
     Ok(b.finish_with(KIND, Checksum::None, Some(post)).with_note(note))
 }

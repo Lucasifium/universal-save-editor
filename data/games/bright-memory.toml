@@ -3,7 +3,7 @@ tab = "Player"
 accent = [200, 80, 60]
 kind = "Unreal Engine save (VRSave_C)"
 markers = ["/ID1_NowAmmo", "/OpenSkillLitNumber", "/BM_Chapter"]
-subtitle = "VRSave.sav. Close the game first."
+subtitle = "VRSave.sav."
 tiles = [
     ["Ammo", "/ID1_NowAmmo"],
 ]

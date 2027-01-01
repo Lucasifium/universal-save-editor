@@ -336,7 +336,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let view = json!({ "Player": player, "Money": money, "Inventory": inventory });
     let backend = Forager { data: Arc::new(d.to_vec()), parts: Arc::new(parts.into_iter().map(|p| p.1).collect()), leaves };
-    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

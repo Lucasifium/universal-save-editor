@@ -102,7 +102,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::Against(totals)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::Against(totals)))
 }
 
 #[cfg(test)]

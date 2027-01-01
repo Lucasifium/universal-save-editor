@@ -3,7 +3,7 @@ tab = "Artifacts"
 accent = [200, 140, 60]
 kind = "SteamWorld Dig 2 save"
 markers = []
-subtitle = '''savegame_00<number>.dat. Close the game first.'''
+subtitle = '''savegame_00<number>.dat.'''
 tiles = [
     ["Money", "/Progress/Money"],
 ]

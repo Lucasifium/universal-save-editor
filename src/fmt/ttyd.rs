@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Slots in use"], found);
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.")))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {

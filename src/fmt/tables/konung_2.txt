@@ -1,6 +1,5 @@
 !kind|Konung 2 save
 !size|cc72f
-!game
 !le|26060|u8|16
 !not|26060|u8
 !not|4b3bf|u8

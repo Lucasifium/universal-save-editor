@@ -7,7 +7,6 @@ use super::bytes::{be16_or_0, be32_or_0};
 use super::consoles::{choices, tables};
 use super::crc32_msb;
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::sync::Arc;
 
@@ -117,7 +116,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    Some(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(tx("Close the emulator first.")))
+    Some(b.finish_with(KIND, Checksum::None, Some(apply)))
 }
 
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {

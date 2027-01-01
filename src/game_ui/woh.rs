@@ -139,7 +139,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
     }
-    ui.weak(tr("The save has no checksum. Close the game before editing; it writes the file when you save and exit."));
+    ui.weak(tr("The save has no checksum."));
 }
 
 #[cfg(test)]

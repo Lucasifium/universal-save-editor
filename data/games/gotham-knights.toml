@@ -3,7 +3,7 @@ tab = "Heroes"
 accent = [70, 130, 210]
 kind = "Unreal Engine save (MHeroSaveClient)"
 markers = ["/PlayerProfiles/0/HeroProfiles/0/AbilityPoints", "/PlayerProfiles/0/SalvageTotal"]
-subtitle = '''GothamKnights.sav from %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames. Ability points and experience of all four heroes, and salvage. Close the game first.'''
+subtitle = '''GothamKnights.sav from %LOCALAPPDATA%\WB Games\Gotham Knights\Steam\Saved\SaveGames. Ability points and experience of all four heroes, and salvage.'''
 
 [[tables]]
 title = "Heroes"

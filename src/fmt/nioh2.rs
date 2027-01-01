@@ -223,7 +223,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut seen = Seen::new();
     slots(&mut b, d, &mut seen, ITEMS_AT, ITEM_SIZE, ITEM_SLOTS);
     gear(&mut b, d);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.")))
 }
 
 #[cfg(test)]

@@ -323,7 +323,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Villagers", &row, "Personality"], PERSONALITIES.get(usize::from(d[at + 2])).copied().unwrap_or("None"));
         b.info(&["Villagers", &row, "Catchphrase"], text(d, at + l.catchphrase, 11));
     }
-    let mut doc = b.finish_with(KIND, Checksum::Custom(rehash), Some(apply)).with_note(tx("Close the game first. Wrapped presents and event items are shown but not changed."));
+    let mut doc = b.finish_with(KIND, Checksum::Custom(rehash), Some(apply)).with_note(tx("Wrapped presents and event items are shown but not changed."));
     doc.rule(Arc::new(Packs(l.items)));
     Ok(doc)
 }

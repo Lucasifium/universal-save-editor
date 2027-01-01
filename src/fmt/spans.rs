@@ -179,5 +179,5 @@ pub fn finish_padded(d: &[u8], view: Value, spans: Vec<(String, Span)>, kind: &'
 fn document(d: &[u8], view: Value, spans: Vec<(String, Span)>, kind: &'static str, padded: bool) -> TreeDoc {
     let editable: HashMap<String, usize> = spans.iter().enumerate().map(|(i, (p, _))| (p.clone(), i)).collect();
     let backend = Spans { data: Arc::new(d.to_vec()), spans: spans.into_iter().map(|s| s.1).collect(), padded };
-    TreeDoc::new(view, editable, kind, Box::new(backend)).with_note(crate::i18n::tx("Close the game first."))
+    TreeDoc::new(view, editable, kind, Box::new(backend))
 }

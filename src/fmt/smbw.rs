@@ -6,7 +6,6 @@
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Super Mario Bros. Wonder save";
@@ -53,7 +52,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..4 {
         b.ranged(&["Lives", &format!("Player {}", i + 1)], lives + i * 4, Kind::I32, 1, 99);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game or emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

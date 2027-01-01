@@ -3,7 +3,7 @@ tab = "Lilac"
 accent = [130, 90, 170]
 kind = "Unreal Engine save (SaveGameZion)"
 markers = ["/Player/Stats/Level", "/Player/Inventory/CurrencyInventory"]
-subtitle = '''GameSlot_0.sav from %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames. Level and currencies. Close the game first.'''
+subtitle = '''GameSlot_0.sav from %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames. Level and currencies.'''
 tiles = [
     ["Level", "/Player/Stats/Level"],
 ]

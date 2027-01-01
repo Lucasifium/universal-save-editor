@@ -330,7 +330,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut root = Map::new();
     root.insert("Party".into(), Value::Array(party));
     let backend = GrimBackend { data: Arc::new(d.to_vec()), leaves };
-    let note = crate::i18n::tx("Close the game first. A stat is changed in the base value and in the current value together, so what items add stays. Level and experience are shown for reference; the game raises a level when the experience is earned.");
+    let note = crate::i18n::tx("A stat is changed in the base value and in the current value together, so what items add stays. Level and experience are shown for reference; the game raises a level when the experience is earned.");
     Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend)).with_note(note))
 }
 

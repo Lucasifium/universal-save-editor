@@ -3,7 +3,6 @@ tab = "Characters"
 accent = [190, 90, 130]
 kind = "Tricolore Crises save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Party"

@@ -3,7 +3,6 @@ tab = "Player"
 accent = [190, 120, 50]
 kind = "Wing Commander: Privateer save"
 markers = ["/Reputation"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Player"

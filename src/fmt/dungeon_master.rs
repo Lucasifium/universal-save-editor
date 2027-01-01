@@ -146,7 +146,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.ranged(&[&who, "Experience", what], at, Kind::I32, 0, ARCHMASTER.max(i64::from(be32_or_0(&p, at) as i32)));
         }
     }
-    Some(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

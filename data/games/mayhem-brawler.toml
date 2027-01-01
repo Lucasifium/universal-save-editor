@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [230, 80, 60]
 kind = "Mayhem Brawler save"
 markers = ["/Unlocked/Arcade mode"]
-subtitle = '''userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.'''
+subtitle = '''userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level.'''
 
 [[sections]]
 title = "Unlocked"

@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [150, 90, 60]
 kind = "Lua objects"
 markers = ["/GlobalGameState/io/freeXpAmount", "/money/counts"]
-subtitle = '''globalgamestate.lua from Documents\My Games\Beltion\Saves. Gold, experience, health and stamina. Close the game first.'''
+subtitle = '''globalgamestate.lua from Documents\My Games\Beltion\Saves. Gold, experience, health and stamina.'''
 tiles = [
     ["Gold", "/money/counts"],
     ["Unspent experience", "/GlobalGameState/io/freeXpAmount"],

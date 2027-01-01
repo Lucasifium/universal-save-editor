@@ -3,7 +3,6 @@ tab = "Party"
 accent = [60, 130, 90]
 kind = "Ultima VII: Serpent Isle save"
 markers = ["/Party"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Party"

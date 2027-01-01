@@ -142,7 +142,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(no_checks)).with_note(crate::i18n::tx("Close the game first. The save is decrypted and encrypted again for you.")))
+    Ok(b.finish(KIND, Checksum::Custom(no_checks)).with_note(crate::i18n::tx("The save is decrypted and encrypted again for you.")))
 }
 
 #[cfg(test)]

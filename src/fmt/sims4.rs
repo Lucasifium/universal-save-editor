@@ -1156,7 +1156,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut doc = b.finish(KIND, Checksum::None);
     doc.rule(Arc::new(TraitsApart));
-    Ok(doc.with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.")))
+    Ok(doc.with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.")))
 }
 
 /// Skill level of `max` for the skill `name` (an English name from `SKILLS`).

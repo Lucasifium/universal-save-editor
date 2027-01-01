@@ -93,7 +93,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(l.kind, Checksum::None).with_note(crate::i18n::tx("Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.")))
+    Ok(b.finish(l.kind, Checksum::None).with_note(crate::i18n::tx("The MD5 kept in the .savslot file beside the save is written again for you.")))
 }
 
 /// After `dataNNNN.sav` is written: its MD5 in the `dataNNNN.savslot` beside it (0x18-0x27).

@@ -341,7 +341,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Some(vec!["Weapons".into(), CHARACTERS[who].2.into(), g.name.into()]).filter(|_| party.contains(&who))
     });
     gear(&mut b, d, ACCESSORY_LIST, "accessory", ACCESSORIES, |g| Some(vec!["Accessories".into(), g.name.into()]));
-    Ok(b.finish_with(KIND, Checksum::Custom(fix_sum), Some(change)).with_note(crate::i18n::tx("Close the game first (and turn off Steam cloud saves).")))
+    Ok(b.finish_with(KIND, Checksum::Custom(fix_sum), Some(change)).with_note(crate::i18n::tx("Turn Steam Cloud off for this game first.")))
 }
 
 #[cfg(test)]

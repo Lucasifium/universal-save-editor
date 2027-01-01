@@ -3,7 +3,7 @@ tab = "Player"
 accent = [140, 50, 50]
 kind = "Harry Potter and the Philosopher's Stone save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Beans and house points. Close the game first.'''
+subtitle = '''A .usa file from the Save folder. Beans and house points.'''
 tiles = [
     ["Map", "/Save/Level"],
     ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],

@@ -5,7 +5,6 @@
 
 use super::bytes::{size16_at, size_at};
 use super::fields::{Builder, Checksum, Choices, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::sync::OnceLock;
 
@@ -90,7 +89,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Demons", &name, "Level"], d[at + 0x48]);
         fighter(&mut b, &["Demons", &name], &Fighter { base: at + 4, stats: at + 0x12, now: at + 0x2A, skills: at + 0x34 });
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

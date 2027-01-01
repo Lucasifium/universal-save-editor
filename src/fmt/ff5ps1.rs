@@ -140,7 +140,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick_from(&["Inventory", &key, "Item"], ITEMS + i, Kind::U8, &items);
         b.ranged(&["Inventory", &key, "Quantity"], COUNTS + i, Kind::U8, 0, 99);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The game works Max HP and Max MP out again at each level up, from the level, Vitality, Magic power and the HP and MP abilities set. Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The game works Max HP and Max MP out again at each level up, from the level, Vitality, Magic power and the HP and MP abilities set.")))
 }
 
 #[cfg(test)]

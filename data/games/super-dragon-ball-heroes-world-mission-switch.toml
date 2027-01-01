@@ -3,7 +3,6 @@ tab = "Player"
 accent = [210, 120, 30]
 kind = "Super Dragon Ball Heroes World Mission save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Player"

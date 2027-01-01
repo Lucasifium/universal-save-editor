@@ -3,7 +3,7 @@ tab = "Team"
 accent = [180, 120, 60]
 kind = "Jagged Alliance: Crossfire save"
 markers = ["/Campaign/Money", "/Everyone else"]
-subtitle = '''savegame<NNNN>.dat (one file per save) from C:\Users\Public\Documents\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary. Close the game first.'''
+subtitle = '''savegame<NNNN>.dat (one file per save) from C:\Users\Public\Documents\Jagged Alliance - Crossfire. Money, and the level, experience, attributes and skills of your team and of every other mercenary.'''
 tiles = [
     ["Money", "/Campaign/Money"],
 ]

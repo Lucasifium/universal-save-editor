@@ -2,7 +2,7 @@ name = "The Henry Stickmin Collection (bios)"
 tab = "Bios"
 accent = [200, 60, 60]
 markers = ["/StickminBios"]
-subtitle = '''bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.'''
+subtitle = '''bios.sav in the game's Local Store folder. The bios you have, as ticks.'''
 
 [[lists]]
 title = "Bios"

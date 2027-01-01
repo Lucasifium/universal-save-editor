@@ -3,7 +3,6 @@ tab = "Characters"
 accent = [80, 150, 60]
 kind = "TMNT: Shredder's Revenge save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[tables]]
 title = "Characters"

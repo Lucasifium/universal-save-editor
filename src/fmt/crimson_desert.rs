@@ -383,7 +383,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     b.inside(d, put);
-    let mut doc = b.finish(KIND, Checksum::None).with_note(tx("Close the game and turn off Steam cloud saves first. The save's encryption is handled."));
+    let mut doc = b.finish(KIND, Checksum::None).with_note(tx("Turn Steam Cloud off for this game first. The save's encryption is handled."));
     doc.rule(Arc::new(Room(bags)));
     Some(doc)
 }

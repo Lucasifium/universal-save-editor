@@ -8,7 +8,6 @@
 
 use super::bytes::{le16, le32, put16, put32};
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::sync::LazyLock;
 
@@ -243,7 +242,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         3 => |d, old| GAMES[1].finish(d, old),
         _ => |d, old| GAMES[2].finish(d, old),
     };
-    Ok(b.finish(g.kind, Checksum::Against(finish)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(g.kind, Checksum::Against(finish)))
 }
 
 #[cfg(test)]

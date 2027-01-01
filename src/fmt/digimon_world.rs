@@ -110,7 +110,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // A save that does not keep the sum this way is left without it.
     let after = if summed(d, SAVE) && summed(d, SAVE + COPY) { Checksum::Custom(fix) } else { Checksum::None };
-    Ok(b.finish(KIND, after).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, after))
 }
 
 #[cfg(test)]

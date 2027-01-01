@@ -3,7 +3,7 @@ tab = "Career"
 accent = [190, 50, 40]
 kind = "Carmageddon save"
 markers = ["/Career/Credits"]
-subtitle = '''SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades. Close the game first.'''
+subtitle = '''SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades.'''
 tiles = [
     ["Credits", "/Career/Credits"],
     ["Rank", "/Career/Rank"],

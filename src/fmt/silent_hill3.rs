@@ -157,7 +157,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.open(&["Record", &slot, name], at + HEAD + off, Kind::F32);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 /// A made up save with one slot in use.

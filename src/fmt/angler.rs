@@ -303,7 +303,7 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
     if w.left.get() == 0 {
         return None;
     }
-    Some(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. If there are several copies of the save, change the newest one.")))
+    Some(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("If there are several copies of the save, change the newest one.")))
 }
 
 #[cfg(test)]

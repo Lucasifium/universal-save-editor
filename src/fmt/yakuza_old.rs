@@ -83,7 +83,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Kiryu", "Total experience"], Y3_EXP, Kind::U32, 0, OPEN);
             b.ranged(&["Kiryu", "Experience in hand"], Y3_EXP + 4, Kind::U32, 0, OPEN);
             Ok(b.finish(KIND_Y3, Checksum::None).with_note(
-                crate::i18n::tx("Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first."),
+                crate::i18n::tx("Kiryu's money, the hostess club's money and his experience."),
             ))
         }
         Which::Y4 => {
@@ -95,7 +95,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&[name, "Eco points"], money + Y4_ECO_AFTER_MONEY, Kind::U32, 0, OPEN);
             }
             Ok(b.finish(KIND_Y4, Checksum::None).with_note(
-                crate::i18n::tx("Each of the four playable characters' money, experience, skill orbs and eco points (each is kept apart). The save has no checksum; close the game first."),
+                crate::i18n::tx("Each of the four playable characters' money, experience, skill orbs and eco points (each is kept apart)."),
             ))
         }
         Which::Y5 => {
@@ -107,7 +107,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&[name, "Skill orbs"], exp + 8, Kind::U8, 0, OPEN);
             }
             Ok(b.finish(KIND_Y5, Checksum::None).with_note(
-                crate::i18n::tx("Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first."),
+                crate::i18n::tx("Money, experience and skill orbs for each of the five playable characters."),
             ))
         }
     }

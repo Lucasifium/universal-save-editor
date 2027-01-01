@@ -71,7 +71,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let sum = crc(d);
         d[CRC..CRC + 4].copy_from_slice(&sum);
     }))
-    .with_note(crate::i18n::tx("Close the emulator first. Every 1,000 experience is one level, up to level 99.")))
+    .with_note(crate::i18n::tx("Every 1,000 experience is one level, up to level 99.")))
 }
 
 /// In the order of the save; the two places without a name are characters we can't tell.

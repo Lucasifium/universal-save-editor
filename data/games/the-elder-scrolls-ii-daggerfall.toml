@@ -3,7 +3,7 @@ tab = "Character"
 accent = [150, 70, 40]
 kind = "The Elder Scrolls II: Daggerfall save"
 markers = ["/Character/Gold carried", "/Reputation/Underworld"]
-subtitle = '''SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items. Close the game first.'''
+subtitle = '''SAVETREE.DAT from a SAVE0 to SAVE5 folder of the original DOS game. Gold, level, health, attributes, skills, reputation, the bank in each region, and the condition of items.'''
 tiles = [
     ["Gold carried", "/Character/Gold carried"],
     ["Level", "/Character/Level"],

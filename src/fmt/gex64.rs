@@ -141,7 +141,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Saves on the pak"], saves as i64);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. Each save is the game's password; a changed save gets a new password on save.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Each save is the game's password; a changed save gets a new password on save.")))
 }
 
 #[cfg(test)]

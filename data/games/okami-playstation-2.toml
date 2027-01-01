@@ -3,7 +3,6 @@ tab = "Amaterasu"
 accent = [200, 60, 60]
 kind = "Okami (PlayStation 2) save"
 markers = ["/General/Yen"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

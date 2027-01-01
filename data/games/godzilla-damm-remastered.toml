@@ -3,7 +3,7 @@ tab = "Monsters"
 accent = [90, 170, 90]
 kind = "Unreal Engine save (GZProSaveGame)"
 markers = ["/CharacterStatsByIdentifier", "/AchievementStatValues", "/Rumors"]
-subtitle = '''GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.'''
+subtitle = '''GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score.'''
 
 [[tables]]
 title = "Monsters"

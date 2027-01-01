@@ -3,7 +3,7 @@ tab = "Player"
 accent = [190, 110, 30]
 kind = "FlatOut 2 save"
 markers = ["/Player/Money"]
-subtitle = '''A player001.sav file from the Savegame folder. Money. Close the game first.'''
+subtitle = '''A player001.sav file from the Savegame folder. Money.'''
 tiles = [
     ["Name", "/Player/Name"],
     ["Money", "/Player/Money"],

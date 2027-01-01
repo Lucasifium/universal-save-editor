@@ -2,7 +2,7 @@ name = "Between the Stars"
 tab = "Credits"
 accent = [86, 132, 196]
 markers = ["/0UltimoIndice/value", "/00Credits/value", "/00bpData/value"]
-subtitle = '''SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.'''
+subtitle = '''SaveFile.es3. The credits held in each of the game's stored saves.'''
 
 [[sections]]
 title = "Credits"

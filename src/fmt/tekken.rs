@@ -179,7 +179,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Characters", n, "Versus draws"], at + 6, Kind::U16, 0, 9999);
         }
     }
-    let note = crate::i18n::tx("Close the emulator first. Tekken 2 and 3 keep their data scrambled and guarded by a checksum; both are written again on save.");
+    let note = crate::i18n::tx("Tekken 2 and 3 keep their data scrambled and guarded by a checksum; both are written again on save.");
     let kind = match g {
         Game::One => KIND,
         Game::Two => KIND2,

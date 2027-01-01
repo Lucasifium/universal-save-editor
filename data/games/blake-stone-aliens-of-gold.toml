@@ -3,7 +3,6 @@ tab = "Player"
 accent = [60, 110, 170]
 kind = "Blake Stone: Aliens of Gold save"
 markers = ["/Player/Health", "/Weapons"]
-subtitle = "Close the game first."
 tiles = [
     ["Health", "/Player/Health"],
     ["Ammo", "/Player/Ammo"],

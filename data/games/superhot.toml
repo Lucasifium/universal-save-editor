@@ -2,7 +2,7 @@ name = "SUPERHOT"
 tab = "Unlocks"
 accent = [220, 50, 50]
 markers = ["/booleanDictionary/storyFinished", "/booleanDictionary/unlockEverything", "/stringDictionary/achievementStats"]
-subtitle = '''The .hot save files. Close the game first.'''
+subtitle = '''The .hot save files.'''
 tiles = [
 ]
 

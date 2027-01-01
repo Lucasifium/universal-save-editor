@@ -172,7 +172,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         }
-        let q = if rows.len() > 12 { filter_box(ui, "cult_items_q", tr("e.g. bone")) } else { String::new() };
+        let q = if rows.len() >= super::simple::FILTER_FROM { filter_box(ui, "cult_items_q", tr("e.g. bone")) } else { String::new() };
         let shown: Vec<&(usize, i64, String, i64)> = rows.iter().filter(|r| q.is_empty() || r.2.to_lowercase().contains(&q)).collect();
         egui::ScrollArea::vertical().show_list(ui, "cult_items", 420.0, |ui| {
             row_columns(ui, 380.0, shown.len(), |ui, range, col| {

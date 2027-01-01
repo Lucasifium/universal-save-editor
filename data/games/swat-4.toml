@@ -3,7 +3,7 @@ tab = "Career"
 accent = [70, 90, 130]
 kind = "INI / config"
 markers = ["/SwatGame.Campaigns/CurCampaignName", "/SwatGame.Campaigns/Campaign"]
-subtitle = '''Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.'''
+subtitle = '''Campaign.ini in the game's System folder. The missions your career has opened.'''
 [[tables]]
 title = "Career"
 path = "/*"

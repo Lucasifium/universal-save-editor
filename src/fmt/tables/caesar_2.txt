@@ -1,5 +1,4 @@
 !kind|Caesar II save
 !size|371d1
-!game
 !is|0|00000000000000002800000050000000
 General>Money|329ec|i32|0..*|35fcc

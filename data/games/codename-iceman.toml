@@ -3,7 +3,6 @@ tab = "Player"
 accent = [70, 110, 170]
 kind = "Codename: Iceman save"
 markers = ["/Game/Score"]
-subtitle = '''Close the game first.'''
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

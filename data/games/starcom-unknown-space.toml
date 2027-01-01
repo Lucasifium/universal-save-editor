@@ -2,7 +2,6 @@ name = "Starcom: Unknown Space"
 tab = "Ship"
 accent = [90, 120, 210]
 markers = ["/playerData/playerResources", "/crewData/unspentPoints", "/encounterSaveData", "/gameVarData"]
-subtitle = "Close the game first."
 tiles = [
     ["Skill points", "/crewData/unspentPoints"],
     ["Experience", "/crewData/totalXP"],

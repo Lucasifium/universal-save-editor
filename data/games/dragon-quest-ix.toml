@@ -3,7 +3,7 @@ tab = "Party"
 accent = [80, 110, 200]
 kind = "Dragon Quest IX save"
 markers = []
-subtitle = "The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first."
+subtitle = "The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag."
 
 [[tables]]
 title = "Status"

@@ -3,7 +3,7 @@ tab = "Shelia"
 accent = [70, 140, 210]
 kind = "Unreal Engine save (BMI_Save_C)"
 markers = ["/Skill_YuXi_Number", "/ID1_MaxAmmo"]
-subtitle = '''BMI_Save.sav from %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames. Reliquaries for upgrades, and spare rounds for every gun. Close the game first.'''
+subtitle = '''BMI_Save.sav from %LOCALAPPDATA%\BrightMemoryInfinite\Saved\SaveGames. Reliquaries for upgrades, and spare rounds for every gun.'''
 tiles = [["Reliquaries", "/Skill_YuXi_Number"]]
 
 [[sections]]

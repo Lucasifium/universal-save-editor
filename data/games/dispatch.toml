@@ -3,7 +3,7 @@ tab = "Heroes"
 accent = [230, 120, 50]
 kind = "Unreal Engine save (AdHocSaveGameV2)"
 markers = ["/SceneSnapshots", "/GlobalDataSection"]
-subtitle = '''SaveSlot<number>.sav from %LOCALAPPDATA%\Dispatch\Saved\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them. Close the game first.'''
+subtitle = '''SaveSlot<number>.sav from %LOCALAPPDATA%\Dispatch\Saved\SaveGames. The level, experience, skill points and stats of every hero, your dispatcher rank and hacking lives, as they are in the newest scene that has them.'''
 tiles = [["Dispatcher rank", "/SceneSnapshots/$?KeyDataPairs~1SGP_ONc3mn5Eq-h0HPGfX-KGMg/KeyDataPairs/SGP_ONc3mn5Eq-h0HPGfX-KGMg/Data/CurrentCareerRank"]]
 
 [[sections]]

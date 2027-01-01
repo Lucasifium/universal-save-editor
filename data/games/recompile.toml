@@ -3,7 +3,7 @@ tab = "Player"
 accent = [90, 200, 220]
 kind = "Recompile save"
 markers = ["/Player/Bits"]
-subtitle = '''Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air. Close the game first.'''
+subtitle = '''Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air.'''
 tiles = [["Bits", "/Player/Bits"]]
 
 [[sections]]

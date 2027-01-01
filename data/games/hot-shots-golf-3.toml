@@ -3,7 +3,6 @@ tab = "Clubhouse"
 accent = [70, 160, 90]
 kind = "Hot Shots Golf 3 save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Shop"

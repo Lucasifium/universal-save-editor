@@ -3,7 +3,7 @@ tab = "Survivor"
 accent = [120, 140, 70]
 kind = "Easy Multi Save player"
 markers = ["/PassiveSkillsComponent/CurrentFitnessLevel", "/TechTreeComponent/SkillPoints"]
-subtitle = '''Player.sav from %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Level, skill points, passive skills and needs. Close the game first.'''
+subtitle = '''Player.sav from %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Level, skill points, passive skills and needs.'''
 tiles = [
     ["Level", "/LevellingComponent/CurrentLevel"],
     ["Skill points", "/TechTreeComponent/SkillPoints"],

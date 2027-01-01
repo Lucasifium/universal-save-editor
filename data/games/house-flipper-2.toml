@@ -2,7 +2,7 @@ name = "House Flipper 2"
 tab = "Flipper"
 accent = [220, 150, 60]
 markers = ["/money", "/learntPerks/learntPerksIDs", "/atParcelName"]
-subtitle = '''profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.'''
+subtitle = '''profile.json from the save folder of House Flipper 2. Money and statistics.'''
 tiles = [
     ["Money", "/money"],
 ]

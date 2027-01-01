@@ -77,7 +77,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         second(&mut b);
         (KIND_2, Checksum::None)
     };
-    Ok(b.finish(kind, sum).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(kind, sum))
 }
 
 fn first(b: &mut Builder) {

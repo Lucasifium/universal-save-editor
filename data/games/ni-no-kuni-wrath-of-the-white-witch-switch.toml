@@ -3,7 +3,7 @@ tab = "Party"
 accent = [70, 130, 190]
 kind = "Ni no Kuni (Switch) save"
 markers = ["/Save/Play time"]
-subtitle = "ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first."
+subtitle = "ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats."
 tiles = [
     ["Play time", "/Save/Play time"],
     ["Location", "/Save/Location"],

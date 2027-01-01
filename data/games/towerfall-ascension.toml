@@ -3,7 +3,7 @@ tab = "Unlocks"
 accent = [220, 170, 60]
 kind = "XML"
 markers = ["/SaveData/Unlocks/TowerForge", "/SaveData/Quest/Towers", "/SaveData/Stats"]
-subtitle = "tf_saveData from the game's install folder. The towers and archers you unlocked, the Quest and Dark World records and your totals. Close the game first."
+subtitle = "tf_saveData from the game's install folder. The towers and archers you unlocked, the Quest and Dark World records and your totals."
 
 [[sections]]
 title = "Unlocked"

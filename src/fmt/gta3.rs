@@ -250,7 +250,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if weapons.is_some_and(|(_, size)| size == 20) {
         doc.rule(std::sync::Arc::new(Armed));
     }
-    Ok(doc.with_note(crate::i18n::tx("Close the game first. Money is kept in two places and both should match; the on-screen figure is what counts up and down.")))
+    Ok(doc.with_note(crate::i18n::tx("Money is kept in two places and both should match; the on-screen figure is what counts up and down.")))
 }
 
 /// The player of a PlayStation 2 save of GTA III is found by the weapons carried, so one has to stay.

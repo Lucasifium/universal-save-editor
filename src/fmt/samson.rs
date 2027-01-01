@@ -176,7 +176,7 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
             b.info(&["Collectibles", name], n);
         }
     }
-    (!b.is_empty()).then(|| b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first. The load menu keeps showing the old amounts until the game saves again.")))
+    (!b.is_empty()).then(|| b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("The load menu keeps showing the old amounts until the game saves again.")))
 }
 
 #[cfg(test)]

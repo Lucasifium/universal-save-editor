@@ -299,7 +299,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             return Ok(doc);
         }
     }
-    let note = crate::i18n::tx("Close the game first. Each island's money is the amount the career keeps for it; the game may still show the island's own balance when you open it.");
+    let note = crate::i18n::tx("Each island's money is the amount the career keeps for it; the game may still show the island's own balance when you open it.");
     Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(Jwe { raw: d.to_vec(), offsets })).with_note(note))
 }
 

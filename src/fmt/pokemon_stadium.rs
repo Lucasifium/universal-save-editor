@@ -158,7 +158,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.big_endian = false;
     let fix = if g.second { |d: &mut Vec<u8>, was: &[u8]| seal(&SECOND, d, was) } else { |d: &mut Vec<u8>, was: &[u8]| seal(&FIRST, d, was) };
-    Ok(b.finish(g.kind, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(g.kind, Checksum::Against(fix)))
 }
 
 #[cfg(test)]

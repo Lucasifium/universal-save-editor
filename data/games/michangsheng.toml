@@ -2,7 +2,7 @@ name = "MiChangSheng"
 tab = "Cultivator"
 accent = [70, 130, 140]
 markers = ["/*.ZiZhi", "/*.shouYuan", "/*.BanBenHao"]
-subtitle = '''The Avatar files from the game's save folder. Close the game first.'''
+subtitle = '''The Avatar files from the game's save folder.'''
 tiles = [
     ["Spirit stones", "/*.money"],
     ["Experience", "/*.exp"],

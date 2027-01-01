@@ -8,7 +8,6 @@ use std::collections::HashMap;
 use super::borderlands::pb::varint;
 use super::bytes::{size_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Demon's Souls (PS5) save";
@@ -106,7 +105,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.ranged(&["Health", label], at, Kind::U32, 0, max.into());
         }
     }
-    Some(b.finish(KIND, Checksum::Against(fix)).with_note(tx("Close the game first.")))
+    Some(b.finish(KIND, Checksum::Against(fix)))
 }
 
 #[cfg(test)]

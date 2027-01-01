@@ -3,7 +3,7 @@ tab = "Player"
 accent = [110, 170, 120]
 kind = "Ghost Master save"
 markers = ["/Player/Gold plasm"]
-subtitle = '''The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings. Close the game first.'''
+subtitle = '''The .sav file of the slot you play, from SaveGames. Gold plasm and hauntings.'''
 tiles = [
     ["Gold plasm", "/Player/Gold plasm"],
     ["Hauntings finished", "/Player/Hauntings finished"],

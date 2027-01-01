@@ -3,7 +3,7 @@ tab = "Party"
 accent = [90, 170, 210]
 kind = "Ni no Kuni save"
 markers = ["/Save/Play time", "/Characters"]
-subtitle = '''savedata00 and its slots from Steam\userdata\<account>\798460\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.'''
+subtitle = '''savedata00 and its slots from Steam\userdata\<account>\798460\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for this game first.'''
 
 [[sections]]
 title = "Saved game"

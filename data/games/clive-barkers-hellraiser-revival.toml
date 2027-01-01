@@ -3,7 +3,6 @@ tab = "Player"
 accent = [150, 40, 50]
 kind = "Unreal Engine save (CoreSaveGame)"
 markers = ["/PlayerStats/PlayerOwnedItems", "/PlayerStats/HealthOnCheckpoint", "/MapInfoStates"]
-subtitle = "Close the game first."
 tiles = [
     ["Health", "/PlayerStats/Health"],
     ["Max health", "/PlayerStats/MaxHealth"],

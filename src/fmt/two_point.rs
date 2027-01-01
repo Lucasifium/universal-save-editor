@@ -297,7 +297,7 @@ fn campus(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a level or a career of the campus".into());
     }
     t.kind_name = CAMPUS.into();
-    Ok(t.with_note(crate::i18n::tx("Close the game first.")))
+    Ok(t)
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

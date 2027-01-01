@@ -3,7 +3,7 @@ tab = "Jesse"
 accent = [90, 150, 70]
 kind = "Minecraft: Story Mode Season Two save"
 markers = ["/Story/Values listed"]
-subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no. Close the game first.'''
+subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no.'''
 
 [[tables]]
 title = "Season One"

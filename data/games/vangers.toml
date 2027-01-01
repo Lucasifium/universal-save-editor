@@ -3,7 +3,7 @@ tab = "Vanger"
 accent = [170, 90, 60]
 kind = "Vangers save"
 markers = []
-subtitle = '''saveNN.dat in the game's savegame folder. Close the game first.'''
+subtitle = '''saveNN.dat in the game's savegame folder.'''
 tiles = [
     ["Beebs", "/Beebs"],
 ]

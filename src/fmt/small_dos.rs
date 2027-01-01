@@ -2,7 +2,6 @@
 //! `layouts/`, and the checks here tell each table from any other small file.
 
 use super::bytes::{le16, le32};
-use super::classic_pc::CLOSE;
 use super::fields::Checksum;
 use super::layouts::{always, plain, Layout, Open};
 
@@ -13,7 +12,7 @@ const PRINCE: &str = "Prince of Persia save";
 const SIM_TOWER: &str = "SimTower tower";
 
 const fn table(kind: &'static str, text: &'static str, open: fn(&[u8]) -> Option<Open>) -> Layout {
-    Layout { kind, text, open, put: None, used: always, checksum: Checksum::None, note: CLOSE }
+    Layout { kind, text, open, put: None, used: always, checksum: Checksum::None, note: "" }
 }
 
 pub const LAYOUTS: &[Layout] = &[

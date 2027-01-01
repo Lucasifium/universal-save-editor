@@ -3,7 +3,7 @@ tab = "Heroes"
 accent = [120, 80, 170]
 kind = "Dungeon Defenders heroes"
 markers = ["/Heroes"]
-subtitle = '''DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.'''
+subtitle = '''DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points.'''
 
 [[tables]]
 title = "Heroes"

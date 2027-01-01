@@ -270,7 +270,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let view = json!({ "Survivors": survivors, "Storage": items });
     let backend = Twom { data: Arc::new(d.to_vec()), leaves, list: list.map(|(at, _, end)| (at, end)) };
-    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

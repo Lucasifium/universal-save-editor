@@ -460,7 +460,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Player", "Gold per turn"], p.per_turn);
     b.info(&["Player", "Population"], p.population);
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.")))
 }
 
 #[cfg(test)]

@@ -2,7 +2,7 @@ name = "Warhammer Survivors"
 tab = "Coins"
 accent = [180, 40, 40]
 markers = ["/SilosSaveData/WH_40K/Coins", "/CollectedPaintPots"]
-subtitle = '''SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.'''
+subtitle = '''SaveData from the save folder of Warhammer Survivors. Coins.'''
 tiles = [
     ["Coins", "/SilosSaveData/WH_40K/Coins"],
 ]

@@ -3,7 +3,7 @@ tab = "Character"
 accent = [150, 90, 40]
 kind = "Mount & Blade (2008) save"
 markers = ["/Player/Gold", "/Player/Skills", "/Companions"]
-subtitle = '''sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops. Close the game first.'''
+subtitle = '''sg00.sav and the others from the Native folder. Saves of the first game open here; Warband and With Fire & Sword have screens of their own. Gold, experience, attributes, skills, companions and troops.'''
 tiles = [
     ["Gold", "/Player/Gold"],
     ["Level", "/Player/Level"],

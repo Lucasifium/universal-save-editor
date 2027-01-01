@@ -65,7 +65,7 @@ pub fn parse_tmnt(d: &[u8]) -> Result<TreeDoc, String> {
     for (at, (_, name)) in all.into_iter().zip(TURTLES) {
         b.ranged(&["Characters", name, tx("Power level")], at + 8, Kind::U32, 0, 10);
     }
-    Ok(b.finish(TMNT, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(TMNT, Checksum::None))
 }
 
 const RECORD: usize = 0x44;
@@ -84,7 +84,7 @@ pub fn parse_voez(d: &[u8]) -> Result<TreeDoc, String> {
     let at = voez_keys(d).ok_or("not a VOEZ save")?;
     let mut b = Builder::new(d);
     b.ranged(&["Player", tx("Keys")], at, Kind::U32, 0, OPEN);
-    Ok(b.finish(VOEZ, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(VOEZ, Checksum::None))
 }
 
 const PROFILE: &str = "__USER_PROFILE_";
@@ -138,7 +138,7 @@ pub fn parse_wulverblade(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(WULVERBLADE, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(WULVERBLADE, Checksum::None))
 }
 
 const HERO: &[u8] = b"</GameVersion><hero><displayname>";

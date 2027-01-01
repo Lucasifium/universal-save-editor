@@ -3,7 +3,7 @@ tab = "Weapons"
 accent = [120, 130, 70]
 kind = "Metal Gear Solid 3 (Master Collection) save"
 markers = []
-subtitle = '''The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.'''
+subtitle = '''The file starting with _ in one of the STE folders the game keeps, a folder for each save.'''
 
 [[lists]]
 title = "Weapons"

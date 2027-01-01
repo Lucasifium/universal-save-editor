@@ -522,13 +522,6 @@ mod tests {
             ("it", &["«", "»", "somma di controllo", "Schermata del gioco:"]),
             ("pt-BR", &["«", "»", "soma de verificação", "somas de verificação", "Tela de jogo:"]),
         ];
-        const CLOSE_FIRST: &[(&str, &str)] = &[
-            ("de", "Schließe zuerst das Spiel."),
-            ("fr", "Fermez d'abord le jeu."),
-            ("es", "Cierra primero el juego."),
-            ("it", "Chiudi prima il gioco."),
-            ("pt-BR", "Feche o jogo primeiro."),
-        ];
         const SCREEN: &[(&str, &[&str])] = &[
             ("de", &["Spielansicht: "]),
             ("fr", &["Écran de jeu\u{a0}: "]),
@@ -548,7 +541,6 @@ mod tests {
         for l in &LANGS[1..] {
             let (words, pieces) = (of(l.code, WORDS), of(l.code, PIECES));
             let screen = of(l.code, SCREEN);
-            let close = CLOSE_FIRST.iter().find(|c| c.0 == l.code);
             for (k, v) in parse(l.catalog) {
                 if let Some(w) = v.split(|c: char| !c.is_alphanumeric()).find(|w| words.contains(w)) {
                     bad.push(format!("{}: {w:?} in {v:?}", l.code));
@@ -561,9 +553,6 @@ mod tests {
                 }
                 if k.starts_with("Game screen: ") && !screen.iter().any(|s| v.starts_with(s)) {
                     bad.push(format!("{}: a game screen text starts otherwise: {v:?}", l.code));
-                }
-                if close.is_some_and(|c| k.contains("Close the game first.") && !v.contains(c.1)) {
-                    bad.push(format!("{}: {:?} missing from {v:?}", l.code, close.unwrap().1));
                 }
             }
         }

@@ -270,7 +270,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let sum = if sums { Checksum::Custom(write_level) } else { Checksum::None };
-    Ok(b.finish(KIND, sum).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, sum))
 }
 
 #[cfg(test)]

@@ -70,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, a) in ITEMS {
         b.ranged(&["Items", n], a - earlier, Kind::U16, 0, 99);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
 }
 
 #[cfg(test)]

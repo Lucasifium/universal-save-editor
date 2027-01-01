@@ -37,7 +37,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = credits(d).ok_or("the credits weren't found in this save")?;
     let mut b = Builder::new(d);
     b.ranged(&["Credits"], at, Kind::U32, 0, open_to(999_999_999));
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Rider"
 accent = [60, 120, 220]
 kind = "Unreal Engine save (SavePlayerProfile_BP_C)"
 markers = ["/PlayerProfile/PlayerProgress/SavedRewardData/PlayerCredits", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerExp"]
-subtitle = 'PlayerProfile.sav from AppData\Local\ride4\Saved\SaveGames. Credits, experience and manufacturer affinity. Close the game first.'
+subtitle = 'PlayerProfile.sav from AppData\Local\ride4\Saved\SaveGames. Credits, experience and manufacturer affinity.'
 tiles = [
     ["Credits", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerCredits"],
     ["Experience", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerExp"],

@@ -3,7 +3,7 @@ tab = "Attributes"
 accent = [150, 60, 110]
 kind = "Darksiders III save"
 markers = ["/Overview/Level"]
-subtitle = '''save_N.sav from %LOCALAPPDATA%\Darksiders3\Saved\SaveGames. Raising an attribute uses the points left first. Close the game first.'''
+subtitle = '''save_N.sav from %LOCALAPPDATA%\Darksiders3\Saved\SaveGames. Raising an attribute uses the points left first.'''
 tiles = [
     ["Level", "/Overview/Level"],
     ["Experience", "/Overview/Experience"],

@@ -3,7 +3,6 @@ tab = "Statistics"
 accent = [210, 50, 50]
 kind = "Mario Party 4 save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Statistics"

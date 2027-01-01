@@ -17,7 +17,6 @@ use std::ops::Range;
 use std::sync::Arc;
 
 const MOST: i64 = i32::MAX as i64;
-const NOTE: &str = "Close the game first.";
 
 /// One side: its name, and where its credits and what it has in storage are.
 struct Side<'a> {
@@ -452,7 +451,7 @@ fn sides(d: &[u8], inner: &[u8], l: SideLayout) -> Option<TreeDoc> {
     }
     let view = Map::from_iter([("Your side".to_string(), Value::Object(yours?)), ("Other sides".to_string(), Value::Object(others))]);
     let backend = Yuri { file: Arc::new(d.to_vec()), at };
-    Some(TreeDoc::new(Value::Object(view), editable, l.kind, Box::new(backend)).with_note(crate::i18n::tx(NOTE)))
+    Some(TreeDoc::new(Value::Object(view), editable, l.kind, Box::new(backend)))
 }
 
 pub const GENERALS: &str = "Generals Zero Hour save";
@@ -528,7 +527,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if d.starts_with(&[0xD0, 0xCF]) {
         return yuri(d);
     }
-    dawn(d).or_else(|| alert(d)).or_else(|| generals(d)).map(|t| t.with_note(crate::i18n::tx(NOTE)))
+    dawn(d).or_else(|| alert(d)).or_else(|| generals(d))
 }
 
 #[cfg(test)]

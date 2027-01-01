@@ -51,7 +51,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let row = if own { "You".to_owned() } else { format!("Side {}", i + 1) };
         b.ranged(&["Sides", &row, "Credits"], at, Kind::U32, 0, MOST);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

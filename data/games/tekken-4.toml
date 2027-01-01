@@ -3,7 +3,6 @@ tab = "Unlocks"
 accent = [60, 90, 160]
 kind = "Tekken 4 save"
 markers = ["/Extras/Theater"]
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Characters"

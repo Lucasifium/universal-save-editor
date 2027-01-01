@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [80, 140, 210]
 kind = "Unreal Engine save (TRSaveGameData)"
 markers = ["/SaveData/LastFinishedLevel", "/SaveData/GarageData/AvailableShips"]
-subtitle = "CloudCutter.sav. Close the game first."
+subtitle = "CloudCutter.sav."
 tiles = [
     ["Last finished level", "/SaveData/LastFinishedLevel"],
 ]

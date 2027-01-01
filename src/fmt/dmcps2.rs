@@ -24,7 +24,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     fields(&mut b, &[], 0);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Each file of the save folder is one slot (Tools › Open another file in this archive lists them).")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Each file of the save folder is one slot (Tools › Open another file in this archive lists them).")))
 }
 
 /// The values of the slot that starts at `at`, under `slot` in the view. The HD Collection keeps

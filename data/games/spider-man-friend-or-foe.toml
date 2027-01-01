@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [210, 50, 50]
 kind = "Spider-Man: Friend or Foe save"
 markers = ["/Progress/Tech tokens"]
-subtitle = '''SavedGame files from Documents\Activision\Spider-Man FoF\Saved Games. Tech tokens and sidekick upgrades. Close the game first.'''
+subtitle = '''SavedGame files from Documents\Activision\Spider-Man FoF\Saved Games. Tech tokens and sidekick upgrades.'''
 tiles = [
     ["Tech tokens", "/Progress/Tech tokens"],
 ]

@@ -300,7 +300,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Files in use"], files.len());
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 /// A made up note with one agent and one player, and a file that was deleted before them.

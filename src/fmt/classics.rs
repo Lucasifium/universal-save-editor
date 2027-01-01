@@ -643,7 +643,7 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
     if matches!(key, "sa2c") {
         doc.rule(Arc::new(more::discs::Coats));
     }
-    Some(doc.with_note(crate::i18n::tx("Close the emulator first.")))
+    Some(doc)
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {

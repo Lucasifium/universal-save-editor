@@ -200,16 +200,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let mut b = Builder::new(&values);
         b.inside(d, put_second);
         sons_of_liberty(&mut b, &values, if first == 0x1590 { 0 } else { 8 });
-        return Ok(b.finish(KIND_2, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")));
+        return Ok(b.finish(KIND_2, Checksum::None));
     }
     let values = third(d).ok_or("not a Metal Gear Solid 2 or 3 save")?;
     let mut b = Builder::new(&values);
     b.inside(d, put_third);
     snake_eater(&mut b, &values);
     if d.len() == PC {
-        return Ok(b.finish(KIND_3_PC, Checksum::None).with_note(crate::i18n::tx("Close the game first.")));
+        return Ok(b.finish(KIND_3_PC, Checksum::None));
     }
-    Ok(b.finish(KIND_3, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND_3, Checksum::None))
 }
 
 /// Statistics count up only. They can be lowered, for a better rank at the end.

@@ -132,7 +132,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&[group, name], *at, Kind::U16, 0, 99);
         }
     }
-    Ok(b.finish("Shining Resonance Refrain save", Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish("Shining Resonance Refrain save", Checksum::None))
 }
 
 #[cfg(test)]

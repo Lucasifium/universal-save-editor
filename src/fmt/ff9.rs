@@ -256,7 +256,7 @@ pub fn parse_ps(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&[sl, "Abilities", &who, name], at, Kind::U8, 0, i64::from(d[at].max(*cost)));
         }
     }
-    Ok(b.finish_with("Final Fantasy IX save", Checksum::Custom(ps_seal), Some(add_ps_items)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish_with("Final Fantasy IX save", Checksum::Custom(ps_seal), Some(add_ps_items)))
 }
 
 fn add_ps_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {

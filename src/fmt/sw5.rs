@@ -114,7 +114,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Building materials", "Lumber"], 0x2A48, Kind::U16, 0, 9_999);
     b.ranged(&["Building materials", "Mineral"], 0x2A4A, Kind::U16, 0, 9_999);
     b.ranged(&["Building materials", "Fabric"], 0x2A4C, Kind::U16, 0, 9_999);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The save is decrypted with your Steam account number and encrypted again on save. Only saves made in My Castle (not in a battle) are opened.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The save is decrypted with your Steam account number and encrypted again on save. Only saves made in My Castle (not in a battle) are opened.")))
 }
 
 #[cfg(test)]

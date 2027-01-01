@@ -93,7 +93,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err("no campaign slot in use".into());
     }
-    Ok(b.finish(KIND, Checksum::Repack(pack)).with_note(crate::i18n::tx("Close the game first. All ten encrypted blocks are written again with their own seeds. Only slots in use are listed; materials are shown by their number in the save and only the ones you own.")))
+    Ok(b.finish(KIND, Checksum::Repack(pack)).with_note(crate::i18n::tx("All ten encrypted blocks are written again with their own seeds. Only slots in use are listed; materials are shown by their number in the save and only the ones you own.")))
 }
 
 #[cfg(test)]

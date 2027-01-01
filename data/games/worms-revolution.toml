@@ -3,7 +3,7 @@ tab = "Team"
 accent = [200, 110, 60]
 kind = "Worms Revolution save"
 markers = ["/Team/Credits earned"]
-subtitle = '''MainData.dat, from Steam\userdata\<account>\200170\remote. The credits left for the shop are the ones earned less the ones spent. Close the game first, and turn off Steam Cloud for it before you copy an edited save back.'''
+subtitle = '''MainData.dat, from Steam\userdata\<account>\200170\remote. The credits left for the shop are the ones earned less the ones spent. Turn Steam Cloud off for this game first, or the old save may come back.'''
 tiles = [
     ["Credits earned", "/Team/Credits earned"],
     ["Credits spent", "/Team/Credits spent"],

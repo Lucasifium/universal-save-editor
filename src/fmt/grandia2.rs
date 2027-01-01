@@ -51,7 +51,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Items", cat, n], 0x894 + id, Kind::U8, 0, 99);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The stock of an item is capped at 99, the most the game keeps.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The stock of an item is capped at 99, the most the game keeps.")))
 }
 
 const RECOVERY: &[(usize, &str)] = &[

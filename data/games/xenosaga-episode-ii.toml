@@ -3,7 +3,6 @@ tab = "Party"
 accent = [100, 90, 180]
 kind = "Xenosaga Episode II save"
 markers = ["/Party/Gold"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Party"

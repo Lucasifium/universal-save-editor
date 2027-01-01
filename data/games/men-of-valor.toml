@@ -3,7 +3,7 @@ tab = "Dean"
 accent = [120, 140, 70]
 kind = "Men of Valor save"
 markers = ["/Dean/Health"]
-subtitle = '''A .usa file from the Save folder. Health, ammo and mission stats. Close the game first.'''
+subtitle = '''A .usa file from the Save folder. Health, ammo and mission stats.'''
 tiles = [
     ["Health", "/Dean/Health"],
     ["Map", "/Dean/Map"],

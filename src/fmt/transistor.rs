@@ -82,7 +82,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         };
         b.ranged(&[group, name], *at, Kind::U32, least, most);
     }
-    Ok(b.finish(KIND, Checksum::Custom(seal)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::Custom(seal)))
 }
 
 #[cfg(test)]

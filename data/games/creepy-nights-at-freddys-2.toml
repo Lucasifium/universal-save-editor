@@ -3,7 +3,7 @@ tab = "Nights"
 accent = [150, 70, 170]
 kind = "Unreal Engine save (Saves_C)"
 markers = ["/Night", "/DoubleTroubleCompleted", "/ToyFreddyKills"]
-subtitle = '''Saves.sav from %LOCALAPPDATA%\CNAF 2\Saved\SaveGames. The night you are on, custom night levels, unlocks and finished challenges. Close the game first.'''
+subtitle = '''Saves.sav from %LOCALAPPDATA%\CNAF 2\Saved\SaveGames. The night you are on, custom night levels, unlocks and finished challenges.'''
 tiles = [
     ["Night", "/Night"],
     ["Kills", "/TotalKills"],

@@ -66,7 +66,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         all.insert(campaign, row.into());
     }
     s.root.insert("Campaigns".into(), all.into());
-    Ok(s.finish(kind, d, d.to_vec(), put_text, |d| d).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(s.finish(kind, d, d.to_vec(), put_text, |d| d))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [191, 41, 41]
 kind = "Deadpool save"
 markers = ["/Player/Deadpool points"]
-subtitle = '''The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades. Close the game first.'''
+subtitle = '''The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades.'''
 tiles = [
     ["Deadpool points", "/Player/Deadpool points"],
 ]

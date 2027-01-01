@@ -3,7 +3,6 @@ tab = "General"
 accent = [230, 130, 40]
 kind = "Naruto Shippuden: Ultimate Ninja 5 save"
 markers = ["/General/Money"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

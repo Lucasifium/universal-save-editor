@@ -511,7 +511,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Inventory", name], *n);
     }
     b.inside(d, put);
-    Ok(b.finish_with(KIND, Checksum::None, Some(post)).with_note(crate::i18n::tx("Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(post)).with_note(crate::i18n::tx("New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.")))
 }
 
 #[cfg(test)]

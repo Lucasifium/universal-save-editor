@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [150, 110, 70]
 kind = "Gabriel Knight save"
 markers = ["/Inventory/Tweezers"]
-subtitle = 'GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it. Close the game first.'
+subtitle = 'GKSG.<number> from the game folder. The score, and for every item whether Gabriel is carrying it.'
 tiles = [["Score", "/Score"], ["Day", "/Day"]]
 
 [[sections]]

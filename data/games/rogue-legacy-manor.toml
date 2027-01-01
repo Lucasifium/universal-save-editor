@@ -3,7 +3,7 @@ tab = "Manor"
 accent = [120, 150, 200]
 kind = "Rogue Legacy manor"
 markers = ["/Manor/Health Up", "/Blueprints"]
-subtitle = '''RogueLegacyBP.rcdat of a profile (also the AutoSave_ copy). The level of every manor skill, up to what the manor allows. The blueprint and rune states of each equipment piece are in the Tree. Close the game first.'''
+subtitle = '''RogueLegacyBP.rcdat of a profile (also the AutoSave_ copy). The level of every manor skill, up to what the manor allows. The blueprint and rune states of each equipment piece are in the Tree.'''
 tiles = [
     ["Health Up", "/Manor/Health Up"],
     ["Attack Up", "/Manor/Attack Up"],

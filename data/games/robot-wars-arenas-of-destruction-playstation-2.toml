@@ -3,7 +3,7 @@ tab = "Team"
 accent = [200, 120, 30]
 kind = "Robot Wars: Arenas of Destruction (PS2) save"
 markers = []
-subtitle = '''player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.'''
+subtitle = '''player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash.'''
 tiles = []
 
 [[sections]]

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [200, 60, 30]
 kind = "Prodeus save"
 markers = ["/Player/Health"]
-subtitle = '''SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.'''
+subtitle = '''SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells.'''
 tiles = [["Ore", "/Player/Ore"], ["Health", "/Player/Health"], ["Armor", "/Player/Armor"]]
 
 [[sections]]

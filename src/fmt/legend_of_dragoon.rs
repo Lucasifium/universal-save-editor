@@ -131,7 +131,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.pick_from(&[table, &format!("Item slot {}", i + 1), "Item"], at + i, Kind::U8, options);
         }
     }
-    let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first."));
+    let mut doc = b.finish(KIND, Checksum::None);
     doc.rule(Arc::new(AdditionUses));
     Ok(doc)
 }

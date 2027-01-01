@@ -108,7 +108,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Times are in milliseconds; 3599999 (59:59.999) means the course has no record.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Times are in milliseconds; 3599999 (59:59.999) means the course has no record.")))
 }
 
 fn fix(d: &mut Vec<u8>) {

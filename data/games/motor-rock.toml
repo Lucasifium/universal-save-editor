@@ -3,7 +3,7 @@ tab = "Driver"
 accent = [210, 100, 40]
 kind = "XML"
 markers = ["/profile/humans/human0/money", "/profile/planet0/pass"]
-subtitle = '''profile1.xml from <game folder>\Profile. Money and points. Close the game first.'''
+subtitle = '''profile1.xml from <game folder>\Profile. Money and points.'''
 tiles = [
     ["Money", "/profile/humans/human0/money"],
     ["Points", "/profile/humans/human0/points"],

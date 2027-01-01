@@ -99,7 +99,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick(&["Creed standing", name], l.after_creeds - 4 * 60 + 4 * i, Kind::U32, &standings);
         b.ranged(&["Creed devotion", name], l.after_creeds - 4 * 10 + 4 * i, Kind::I32, -1, 7);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Salt and gold are what you carry.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Salt and gold are what you carry.")))
 }
 
 #[cfg(test)]

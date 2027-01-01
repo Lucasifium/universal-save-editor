@@ -118,7 +118,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Items", group, name], ITEMS + 2 * usize::from(*id), Kind::U16, 0, most);
         }
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Close the game first. The level, experience, strength and defense are saved apart, so change them together.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("The level, experience, strength and defense are saved apart, so change them together.")))
 }
 
 #[cfg(test)]

@@ -569,7 +569,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Chips".into(), Value::Object(chips));
 
     let back = Slot { data: Arc::new(d.to_vec()), leaves: Arc::new(b.leaves) };
-    let mut doc = TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Close the game first (and turn off Steam cloud saves)."));
+    let mut doc = TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Turn Steam Cloud off for this game first."));
     doc.follow("/Player/Experience", "/Player/Level", |xp| level_for(xp) as i64);
     Ok(doc)
 }

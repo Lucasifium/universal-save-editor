@@ -148,7 +148,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(t.finish(KIND).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(t.finish(KIND))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [150, 60, 200]
 kind = "Valve KeyValues"
 markers = ["/SingleCampaignProgress/CampaignRewards", "/SingleCampaignProgress/MissionsProgress"]
-subtitle = '''main_story from Documents\X-Morph Defense\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have. Close the game first.'''
+subtitle = '''main_story from Documents\X-Morph Defense\playerinfo. Upgrade points, skill points, finished missions, and the weapons and towers you have.'''
 tiles = [
     ["Upgrade points", "/SingleCampaignProgress/CampaignRewards/reward_points"],
     ["Skill points", "/SingleCampaignProgress/CampaignRewards/skill_reward_points"],

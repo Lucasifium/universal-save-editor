@@ -3,7 +3,7 @@ tab = "Generals"
 accent = [150, 70, 40]
 kind = "Heroes of the Three Kingdoms 3 save"
 markers = ["/Generals"]
-subtitle = '''A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.'''
+subtitle = '''A saved game from the game's save folder. The health, magic, strength and intelligence of every general.'''
 
 [[tables]]
 title = "Generals"

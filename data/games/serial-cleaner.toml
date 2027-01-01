@@ -2,7 +2,7 @@ name = "Serial Cleaner"
 tab = "Progress"
 accent = [210, 70, 70]
 markers = ["/completedNightLevels", "/gameLevels", "/droppedBodies"]
-subtitle = "data.sav. Close the game first."
+subtitle = "data.sav."
 tiles = [
     ["Day levels finished", "/completedDayLevels"],
     ["Night levels finished", "/completedNightLevels"],

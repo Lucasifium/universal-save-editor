@@ -3,7 +3,7 @@ tab = "Agent"
 accent = [70, 110, 170]
 kind = "The Journeyman Project save"
 markers = ["/Agent/Energy"]
-subtitle = '''A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.'''
+subtitle = '''A .JSG file from the game's own folder. The energy left, up to 1,000,000.'''
 tiles = [
     ["Energy", "/Agent/Energy"],
 ]

@@ -147,7 +147,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let view = Map::from_iter([("Saves".to_string(), Value::Array(saves))]);
     let backend = Saves { data: Arc::new(d.to_vec()), places };
-    Some(TreeDoc::new(view.into(), editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Some(TreeDoc::new(view.into(), editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

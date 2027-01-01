@@ -3,7 +3,7 @@ tab = "Party"
 accent = [220, 90, 60]
 kind = "Super Mario Party save"
 markers = []
-subtitle = "buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first."
+subtitle = "buffer_save.dat from the game's save folder. The Party Points you spend in the shop."
 tiles = [
     ["Party Points", "/Status/Party Points"],
 ]

@@ -3,7 +3,7 @@ tab = "Ninja"
 accent = [190, 30, 50]
 kind = "Ninja Gaiden 4 save"
 markers = ["/Player/NinjaCoin"]
-subtitle = '''SlotData_<slot>.dat from %LOCALAPPDATA%\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.'''
+subtitle = '''SlotData_<slot>.dat from %LOCALAPPDATA%\NINJAGAIDEN4. NinjaCoin, weapon EXP and items.'''
 tiles = [
     ["NinjaCoin", "/Player/NinjaCoin"],
     ["Weapon EXP", "/Player/Weapon EXP"],

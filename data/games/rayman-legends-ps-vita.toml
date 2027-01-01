@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [70, 150, 70]
 kind = "Rayman Legends (PS Vita) save"
 markers = ["/Rayman/Lums"]
-subtitle = "RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first."
+subtitle = "RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown."
 tiles = [
     ["Lums", "/Rayman/Lums"],
     ["Teensies freed", "/Rayman/Teensies freed"],

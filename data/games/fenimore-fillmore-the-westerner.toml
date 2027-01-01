@@ -3,7 +3,7 @@ tab = "Story"
 accent = [160, 100, 60]
 kind = "The Westerner save"
 markers = ["/Money"]
-subtitle = 'Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish. Close the game first.'
+subtitle = 'Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish.'
 tiles = [["Money", "/Money"]]
 
 [[sections]]

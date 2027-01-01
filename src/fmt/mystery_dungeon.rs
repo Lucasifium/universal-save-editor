@@ -388,7 +388,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         b.info(&[group, name, "Amount"], n);
     }
     b.agree_by(agrees);
-    Some(b.finish_with(l.kind, Checksum::None, Some(post)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Some(b.finish_with(l.kind, Checksum::None, Some(post)))
 }
 
 /// What can lie in the bag.

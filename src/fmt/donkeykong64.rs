@@ -52,7 +52,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     add(&mut b, &[], 0, dk::GLOBAL);
     b.info(&["Info", "Slots in use"], used);
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Close the emulator first. Times are in seconds. Each Kong's Golden Banana count follows the Golden Bananas ticked. The high scores and sound options are left out: the Japanese release keeps them one bit further on. Every edited slot's CRC and the Mystery menu's CRC are made again.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Times are in seconds. Each Kong's Golden Banana count follows the Golden Bananas ticked. The high scores and sound options are left out: the Japanese release keeps them one bit further on. Every edited slot's CRC and the Mystery menu's CRC are made again.")))
 }
 
 fn fix(s: &mut Vec<u8>, touched: &[usize]) {

@@ -35,6 +35,8 @@ thread_local! {
     static READS: RefCell<Option<BTreeSet<String>>> = const { RefCell::new(None) };
     /// Values the screen drew a box, switch or drop-down for, while that is asked for.
     static EDITORS: RefCell<Option<BTreeSet<String>>> = const { RefCell::new(None) };
+    /// The same, each as often as it was drawn.
+    static DRAWN: RefCell<Option<Vec<String>>> = const { RefCell::new(None) };
     /// Rows of tabs inside the screen, with how many each has, noted along with those.
     static TABS: RefCell<Vec<(String, usize)>> = const { RefCell::new(vec![]) };
     /// Panels drawn, while a frame is being checked.
@@ -69,6 +71,11 @@ pub(crate) fn note_editor(p: &str) {
     EDITORS.with(|e| {
         if let Some(s) = e.borrow_mut().as_mut() {
             s.insert(p.to_string());
+        }
+    });
+    DRAWN.with(|d| {
+        if let Some(v) = d.borrow_mut().as_mut() {
+            v.push(p.to_string());
         }
     });
 }
@@ -811,6 +818,27 @@ fn every_control_on_every_screen_has_a_name() {
     }
     println!("{} screens checked for nameless controls", all.len());
     assert!(report.is_empty(), "{} nameless controls:\n{}", report.len(), report.iter().take(200).cloned().collect::<Vec<_>>().join("\n"));
+}
+
+/// A value that is in the header card, or on one panel, isn't on another as well.
+#[test]
+fn no_table_driven_screen_shows_a_value_twice() {
+    crate::i18n::set(Some("en"));
+    let ctx = new_ctx();
+    let mut report = vec![];
+    for f in fixtures(&ctx).iter().filter(|f| f.source == "spec") {
+        ctx.memory_mut(|m| m.data = Default::default());
+        DRAWN.with(|d| *d.borrow_mut() = Some(vec![]));
+        let drawn = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| draw(&ctx, f, WIDE, None)));
+        let seen = DRAWN.with(|d| d.borrow_mut().take()).unwrap_or_default();
+        assert!(drawn.is_ok(), "{} panicked", f.name);
+        let mut once = BTreeSet::new();
+        let twice: BTreeSet<&String> = seen.iter().filter(|p| !once.insert(*p)).collect();
+        if !twice.is_empty() {
+            report.push(format!("{}: {twice:?}", f.name));
+        }
+    }
+    assert!(report.is_empty(), "{} screens show a value twice:\n{}", report.len(), report.join("\n"));
 }
 
 /// Every game screen, at a desktop and a phone width. `LAYOUT_ONLY=<part of a screen's name>`

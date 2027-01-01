@@ -3,7 +3,6 @@ tab = "Progress"
 accent = [80, 180, 190]
 kind = "Futurama save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Progress"

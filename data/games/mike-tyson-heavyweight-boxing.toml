@@ -3,7 +3,6 @@ tab = "Boxers"
 accent = [190, 150, 60]
 kind = "Mike Tyson Heavyweight Boxing save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Boxers"

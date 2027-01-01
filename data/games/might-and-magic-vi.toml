@@ -3,7 +3,7 @@ tab = "Party"
 accent = [150, 100, 50]
 kind = "Might and Magic VI save"
 markers = ["/Party/Gold", "/Characters"]
-subtitle = '''<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned. Close the game first.'''
+subtitle = '''<save name>.mm6 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned.'''
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Food", "/Party/Food"],

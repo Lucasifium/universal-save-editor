@@ -3,7 +3,7 @@ tab = "Company"
 accent = [240, 180, 40]
 kind = "Unreal Engine properties"
 markers = ["/BalanceCent", "/BussesIdCounter"]
-subtitle = '<id>.company.sav (one file per slot) from AppData\Local\BusSimulator18\Saved\SaveGames. Money, realistic driving and the trips of each bus. Close the game first.'
+subtitle = '<id>.company.sav (one file per slot) from AppData\Local\BusSimulator18\Saved\SaveGames. Money, realistic driving and the trips of each bus.'
 tiles = [
     ["Balance in cents", "/BalanceCent"],
 ]

@@ -3,7 +3,7 @@ tab = "Driver"
 accent = [210, 100, 60]
 kind = "XML"
 markers = ["/player/unspentRepPoints"]
-subtitle = '''Player<n>.xml (one file per profile) from <game folder>\Players. Points to spend, career level and best scores. Close the game first.'''
+subtitle = '''Player<n>.xml (one file per profile) from <game folder>\Players. Points to spend, career level and best scores.'''
 tiles = [
     ["Points to spend", "/player/unspentRepPoints"],
     ["Career level", "/player/careerLevel"],

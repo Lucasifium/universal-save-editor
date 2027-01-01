@@ -124,8 +124,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
         }
         outfits.insert(format!("Outfit {}", outfit + 1), rows.into());
     }
-    let mut doc = TreeDoc::new(outfits.into(), editable, KIND, Box::new(Names { save: save.to_vec(), names }));
-    doc.note = Some(crate::i18n::tx("Close the emulator first.").into());
+    let doc = TreeDoc::new(outfits.into(), editable, KIND, Box::new(Names { save: save.to_vec(), names }));
     Ok(doc)
 }
 

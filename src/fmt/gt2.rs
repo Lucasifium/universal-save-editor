@@ -40,7 +40,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.pick(&["Licenses", &format!("Test {}", test + 1), class], TESTS + ((CLASSES.len() - 1 - i) * 10 + test) * TEST + 1, Kind::U8, &medals);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

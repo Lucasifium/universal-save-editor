@@ -3,7 +3,7 @@ tab = "Desmond"
 accent = [170, 90, 60]
 kind = "In Sound Mind save"
 markers = ["/Desmond"]
-subtitle = '''AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon. Close the game first.'''
+subtitle = '''AutoSave*.ism from %USERPROFILE%\AppData\LocalLow\We Create Stuff\In Sound Mind. Health, the pills taken, and ammo for every weapon.'''
 tiles = [["Health", "/Desmond/Health"], ["Pistol rounds", "/Gear/Pistol rounds"], ["Flares", "/Gear/Flares"]]
 
 [[sections]]

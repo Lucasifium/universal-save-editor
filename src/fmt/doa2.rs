@@ -49,7 +49,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, n) in COLLECTION.iter().enumerate() {
         b.ranged(&["Collection", n], 0x182a + i * 2, Kind::U16, 0, 9999);
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. A fighter's story is counted as completed once it has been finished at least once; the game's own list of obtained collection items and the save's checksum are written again.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("A fighter's story is counted as completed once it has been finished at least once; the game's own list of obtained collection items and the save's checksum are written again.")))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {

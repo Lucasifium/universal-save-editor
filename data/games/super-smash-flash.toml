@@ -2,7 +2,6 @@ name = "Super Smash Flash"
 tab = "Fighters"
 accent = [230, 90, 50]
 markers = ["/records/misc", "/records/captainfalcon", "/records/gameandwatch"]
-subtitle = '''Close the browser first.'''
 
 [[tables]]
 title = "Fighters"

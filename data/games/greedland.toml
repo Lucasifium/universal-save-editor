@@ -3,7 +3,7 @@ tab = "Items"
 accent = [90, 160, 80]
 kind = "Unreal Engine save (GLSaveGame)"
 markers = ["/Items/Money", "/Items/CrystalG", "/MapSave/AreaList"]
-subtitle = "The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first."
+subtitle = "The GL-0.sav file from the SaveGames folder. Money and crystals."
 tiles = [
     ["Money", "/Items/Money"],
     ["Crystals", "/Items/CrystalG"],

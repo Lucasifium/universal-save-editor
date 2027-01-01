@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [210, 150, 90]
 kind = ".NET BinaryFormatter (SaveData)"
 markers = ["/Levels", "/LastOpenLevel", "/HintCatLearnt"]
-subtitle = '''savegame<number>.dat. Which levels are open and finished. Close the game first.'''
+subtitle = '''savegame<number>.dat. Which levels are open and finished.'''
 tiles = [
     ["Last open level", "/LastOpenLevel"],
 ]

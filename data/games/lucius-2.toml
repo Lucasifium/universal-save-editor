@@ -3,7 +3,7 @@ tab = "Lucius"
 accent = [170, 40, 40]
 kind = ".NET BinaryFormatter (List)"
 markers = ["/**/LifeLines", "/**/skillpoints"]
-subtitle = '''<name>.sav (one file per slot) from AppData\LocalLow\Shiver Games\Lucius II. Skill points, lifelines, experience, health and mana. Close the game first.'''
+subtitle = '''<name>.sav (one file per slot) from AppData\LocalLow\Shiver Games\Lucius II. Skill points, lifelines, experience, health and mana.'''
 tiles = [
     ["Skill points", "/**/skillpoints"],
     ["Lifelines", "/**/LifeLines"],

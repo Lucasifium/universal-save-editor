@@ -132,7 +132,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.choose(&["Abilities", name], format!("ability {i}"));
         }
     }
-    Ok(b.finish_with(KIND, Checksum::Custom(fix), Some(post)).with_note(crate::i18n::tr("Close the game first. Strength, magic and defense follow the level.")))
+    Ok(b.finish_with(KIND, Checksum::Custom(fix), Some(post)).with_note(crate::i18n::tr("Strength, magic and defense follow the level.")))
 }
 
 /// How often an ability has been learned: bits 6 to 8 of its word.

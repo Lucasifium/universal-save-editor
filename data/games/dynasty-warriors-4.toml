@@ -3,7 +3,6 @@ tab = "Officers"
 accent = [170, 60, 50]
 kind = "Dynasty Warriors 4 save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Officers"

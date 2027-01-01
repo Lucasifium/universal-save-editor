@@ -3,7 +3,7 @@ tab = "Belial"
 accent = [170, 60, 40]
 kind = "Painkiller: Overdose save"
 markers = ["/Belial/Gold"]
-subtitle = '''A .OverdoseSave file from the Saves folder. Gold. Close the game first.'''
+subtitle = '''A .OverdoseSave file from the Saves folder. Gold.'''
 tiles = [
     ["Gold", "/Belial/Gold"],
     ["Chapter", "/Belial/Chapter"],

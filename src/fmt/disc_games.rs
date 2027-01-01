@@ -110,7 +110,7 @@ pub const LAYOUTS: &[Layout] = &[
     layout!(SUPER_MARIO_ADVANCE_4, "super_mario_advance_4", mario_open, mario_used, Checksum::Against(mario_fix)),
     layout!(MORTAL_KOMBAT_DA, "mortal_kombat_da", kombat_open, kombat_used, Checksum::None),
     layout!(SUPER_PAPER_MARIO, "super_paper_mario", paper_open, always, Checksum::Custom(paper_fix)),
-    Layout { kind: SILENT_HILL_2_PC, text: include_str!("layouts/silent_hill_2_pc.txt"), open: hill_pc_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: crate::i18n::tx("Close the game first.") },
+    Layout { kind: SILENT_HILL_2_PC, text: include_str!("layouts/silent_hill_2_pc.txt"), open: hill_pc_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: "" },
     Layout { kind: SILENT_HILL_2, text: include_str!("layouts/silent_hill_2.txt"), open: hill_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: "" },
 ];
 

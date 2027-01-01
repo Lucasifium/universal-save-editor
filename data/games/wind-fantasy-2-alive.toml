@@ -3,7 +3,7 @@ tab = "Party"
 accent = [110, 150, 90]
 kind = "Wind Fantasy 2 save file"
 markers = ["/Characters"]
-subtitle = '''saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.'''
+subtitle = '''saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic.'''
 tiles = [
     ["Money", "/Money"],
 ]

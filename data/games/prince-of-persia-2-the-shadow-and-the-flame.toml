@@ -3,7 +3,7 @@ tab = "Saves"
 accent = [200, 140, 70]
 kind = "Prince of Persia 2 save"
 markers = ["/Saves"]
-subtitle = '''PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.'''
+subtitle = '''PRINCE.SAV from <install folder>. The minutes left in every save.'''
 
 [[tables]]
 title = "Saves"

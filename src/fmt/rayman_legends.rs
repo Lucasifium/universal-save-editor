@@ -180,7 +180,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.big_endian = false;
-    Ok(b.finish(if ed == Edition::Switch { KIND_SWITCH } else { KIND_VITA }, Checksum::Custom(seal)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(if ed == Edition::Switch { KIND_SWITCH } else { KIND_VITA }, Checksum::Custom(seal)))
 }
 
 #[cfg(test)]

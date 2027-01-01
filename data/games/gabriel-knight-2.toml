@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [150, 110, 70]
 kind = "Gabriel Knight 2 save"
 markers = ["/Inventory/Talisman"]
-subtitle = 'GK2SG.<number> from the game folder. The score, and who is carrying each item. Close the game first.'
+subtitle = 'GK2SG.<number> from the game folder. The score, and who is carrying each item.'
 tiles = [["Score", "/Score"], ["Chapter", "/Chapter"]]
 
 [[sections]]

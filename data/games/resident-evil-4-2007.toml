@@ -3,7 +3,7 @@ tab = "Slots"
 accent = [153, 115, 51]
 kind = "Resident Evil 4 save"
 markers = ["/Slots"]
-subtitle = '''savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned. Close the game first.'''
+subtitle = '''savedata.dat from the game folder. The remake and the Ultimate HD Edition save in other formats. Pesetas, health, ammo, treasures and how far each weapon is tuned.'''
 
 [[tables]]
 title = "Slots"

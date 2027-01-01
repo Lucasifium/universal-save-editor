@@ -79,7 +79,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if spans.is_empty() {
         return Err("no player in this save".into());
     }
-    Ok(finish(d, serde_json::json!({ "Player": player }), spans, KIND).with_note(tx("Close the game first.")))
+    Ok(finish(d, serde_json::json!({ "Player": player }), spans, KIND))
 }
 
 #[cfg(test)]

@@ -203,7 +203,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.inside(d, nx_put);
         facts(&mut b, text);
         everything(&mut b, NX_FIRST, &NX);
-        return Ok(b.finish(KIND_NX, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")));
+        return Ok(b.finish(KIND_NX, Checksum::None));
     }
     let mut b = Builder::new(d);
     if let Some(head) = d.get(0x20..0x20 + 0x666) {
@@ -214,7 +214,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     everything(&mut b, d.len() - TO_END, &PC);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.")))
 }
 
 #[cfg(test)]

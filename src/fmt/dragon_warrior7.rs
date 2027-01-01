@@ -78,7 +78,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.bits(&[table, who, name], at(0x2C + word * 4), Kind::U32, n * 10, 10, 0, 0, 999);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

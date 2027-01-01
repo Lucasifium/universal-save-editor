@@ -3,7 +3,7 @@ tab = "Adrienne"
 accent = [140, 60, 90]
 kind = "Phantasmagoria save"
 markers = ["/Items/Library key"]
-subtitle = '''PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries. Close the game first.'''
+subtitle = '''PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries.'''
 tiles = [["Chapter", "/Game/Chapter"]]
 
 [[sections]]

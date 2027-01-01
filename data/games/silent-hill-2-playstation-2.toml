@@ -3,7 +3,6 @@ tab = "Items"
 accent = [120, 120, 110]
 kind = "Silent Hill 2 (PlayStation 2) save"
 markers = ["/Items/Health drinks"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

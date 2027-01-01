@@ -3,7 +3,6 @@ tab = "Pokémon"
 accent = [200, 60, 50]
 kind = "Pokémon Conquest save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Pokémon"

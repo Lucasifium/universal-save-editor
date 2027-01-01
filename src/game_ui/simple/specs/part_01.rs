@@ -1071,7 +1071,7 @@ pub(super) const DRGS: Spec = Spec {
     accent: (232, 150, 24),
     kind: None,
     markers: &["/Credits", "/ClassRanks", "/MetaStatUpgrades"],
-    subtitle: "The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one. Close the game first.",
+    subtitle: "The game keeps four rolling files per slot (drg_save_slot<n>_0 to _3): edit the newest one.",
     tiles: &[("Credits", "/Credits"), ("Player rank", "/PlayerRank")],
     sections: &[
         Section {
@@ -1341,7 +1341,7 @@ pub(super) const MCD: Spec = Spec {
     accent: (90, 170, 70),
     kind: None,
     markers: &["/currency", "/playerId", "/xp"],
-    subtitle: "A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add. Close the game first.",
+    subtitle: "A hero's save (Players\\Active\\*.dat). Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add.",
     tiles: &[("Experience", "/xp")],
     sections: &[],
     lists: &[List { title: "Currency", path: "/currency", shape: Shape::Array { id_key: "type", qty_keys: &["count"], empty: &[] }, names: &[("Emerald", "Emeralds"), ("Gold", "Gold"), ("EyeOfEnder", "Eyes of Ender")], max: None }],

@@ -3,7 +3,6 @@ tab = "Party"
 accent = [140, 60, 120]
 kind = "Onimusha: Dawn of Dreams save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Slot 1: party"

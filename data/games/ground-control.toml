@@ -3,7 +3,7 @@ tab = "Squads"
 accent = [90, 130, 150]
 kind = "Ground Control save"
 markers = ["/Squads"]
-subtitle = '''<mission>.sav from <install folder>\data\games\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission. Close the game first.'''
+subtitle = '''<mission>.sav from <install folder>\data\games\game<number>\<campaign>. The experience each squad got in its last mission. Every file is the campaign as it was before that mission.'''
 tiles = []
 
 [[tables]]

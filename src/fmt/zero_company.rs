@@ -160,7 +160,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err("no campaign values were found in this save".into());
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first. Gear an operator is wearing is left out of the lists.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Gear an operator is wearing is left out of the lists.")))
 }
 
 /// Credits and the like, and the gear nobody is wearing. Each piece of gear is a record of its

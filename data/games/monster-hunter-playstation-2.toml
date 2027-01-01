@@ -3,7 +3,6 @@ tab = "Hunter"
 accent = [170, 90, 50]
 kind = "Monster Hunter save"
 markers = ["/Hunter/Zenny"]
-subtitle = "Close the emulator first."
 tiles = [
     ["Zenny", "/Hunter/Zenny"],
 ]

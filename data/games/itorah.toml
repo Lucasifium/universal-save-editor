@@ -3,7 +3,7 @@ tab = "Player"
 accent = [220, 90, 110]
 kind = "Itorah save"
 markers = ["/Player/Life"]
-subtitle = '''slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals. Close the game first.'''
+subtitle = '''slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals.'''
 tiles = [["Money", "/Player/Money"], ["Life", "/Player/Life"]]
 
 [[sections]]

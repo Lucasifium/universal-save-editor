@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [60, 150, 190]
 kind = "Chibi-Robo! Zip Lash save"
 markers = ["/General/House watts"]
-subtitle = "C3_SAVEDATA_<N>. Money, House watts and the open levels. Close the emulator first."
+subtitle = "C3_SAVEDATA_<N>. Money, House watts and the open levels."
 tiles = [
     ["Money", "/General/Money"],
 ]

@@ -3,7 +3,7 @@ tab = "Leonard"
 accent = [150, 100, 40]
 kind = "Redneck Rampage save"
 markers = ["/Player/Health"]
-subtitle = '''A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.'''
+subtitle = '''A GAME file from the game folder. Health, ammo, weapons and items.'''
 tiles = [
     ["Name", "/Save/Name"],
     ["Episode", "/Save/Episode"],

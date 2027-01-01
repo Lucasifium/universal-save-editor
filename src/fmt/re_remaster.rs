@@ -336,7 +336,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let mut doc = b.finish(kind, if switch { Checksum::None } else { Checksum::Repack(close) });
     doc.rule(Arc::new(Slots(if kind == KIND_RE0 { RE0_ITEMS } else { RE1_ITEMS })));
-    let note = if switch { tx("Close the game first.") } else { tx("Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.") };
+    let note = if switch { "" } else { tx("Turn Steam Cloud off for this game first. The save's encryption and checksum are handled.") };
     Some(doc.with_note(note))
 }
 

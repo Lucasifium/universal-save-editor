@@ -3,7 +3,7 @@ tab = "Lara"
 accent = [170, 110, 50]
 kind = "Tomb Raider II save"
 markers = ["/Lara/Small medipacks"]
-subtitle = '''A savegame file from the game folder. Medipacks, flares, weapons and ammo. Close the game first.'''
+subtitle = '''A savegame file from the game folder. Medipacks, flares, weapons and ammo.'''
 tiles = [
     ["Level name", "/Lara/Level name"],
     ["Save number", "/Lara/Save number"],

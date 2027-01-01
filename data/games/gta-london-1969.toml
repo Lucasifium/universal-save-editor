@@ -3,7 +3,7 @@ tab = "Players"
 accent = [200, 40, 50]
 kind = "Grand Theft Auto: London 1969 players"
 markers = ["/Players", "/Save/Player"]
-subtitle = '''player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.'''
+subtitle = '''player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed.'''
 tiles = [
     ["Player", "/Save/Player"],
 ]

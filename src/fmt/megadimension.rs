@@ -69,7 +69,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Characters", &name, "HP"], stats, Kind::U32, 0, OPEN);
         b.ranged(&["Characters", &name, "SP"], stats + 0x10, Kind::U32, 0, OPEN);
     }
-    Ok(b.finish(l.kind, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(l.kind, Checksum::None))
 }
 
 #[cfg(test)]

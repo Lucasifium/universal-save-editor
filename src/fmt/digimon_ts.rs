@@ -112,7 +112,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.ranged(&["Items", &unique(&mut seen, item)], at + 8, Kind::U32, 1, 999);
         }
     }
-    Some(b.finish(KIND, Checksum::Repack(encrypt)).with_note(tx("Close the game and turn off Steam cloud saves first. The save's encryption is handled.")))
+    Some(b.finish(KIND, Checksum::Repack(encrypt)).with_note(tx("Turn Steam Cloud off for this game first. The save's encryption is handled.")))
 }
 
 #[cfg(test)]

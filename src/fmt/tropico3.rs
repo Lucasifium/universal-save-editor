@@ -126,7 +126,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     let backend = Tropico { file: Arc::new(d.to_vec()), data: Arc::new(data), at };
-    Some(TreeDoc::new(Value::Object(view), editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Some(TreeDoc::new(Value::Object(view), editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

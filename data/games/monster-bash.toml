@@ -3,7 +3,6 @@ tab = "Game"
 accent = [120, 170, 60]
 kind = "Monster Bash save"
 markers = ["/Game/Lives"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Game"

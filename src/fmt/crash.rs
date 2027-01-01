@@ -71,7 +71,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     flag(&mut b, &["Keys", "Fumbling in the Dark key"], s + 0x121, 2);
     b.ranged(&["Options", "Effects volume"], s + 0x114, Kind::U32, 0, 255);
     b.ranged(&["Options", "Music volume"], s + 0x118, Kind::U32, 0, 255);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The level reached is the number of the level you can play next (the game counts finished levels from it). The gem and key counts, the completion rate in the save's title and the checksum are written again.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The level reached is the number of the level you can play next (the game counts finished levels from it). The gem and key counts, the completion rate in the save's title and the checksum are written again.")))
 }
 
 fn fix(d: &mut Vec<u8>) {

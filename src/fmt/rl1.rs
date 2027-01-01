@@ -319,7 +319,7 @@ pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick(&["Archmage spells", name], spells + i, Kind::U8, &opts);
     }
     debug_assert_eq!(spells + 3, p.len_front);
-    let note = crate::i18n::tx("Close the game first. If the profile folder holds AutoSave_ copies of these files the game loads those: edit them too, or remove them. Gold shows in the castle (the toll takes it when a run begins). Health and mana count only when a run goes on inside the castle: the manor fills both up, and neither goes above the heir's maximum.");
+    let note = crate::i18n::tx("If the profile folder holds AutoSave_ copies of these files the game loads those: edit them too, or remove them. Gold shows in the castle (the toll takes it when a run begins). Health and mana count only when a run goes on inside the castle: the manor fills both up, and neither goes above the heir's maximum.");
     Ok(b.finish(PLAYER_KIND, Checksum::None).with_note(note))
 }
 
@@ -342,7 +342,7 @@ pub fn parse_manor(d: &[u8]) -> Result<TreeDoc, String> {
             b.pick(&["Runes", &format!("{part}: {rune}")], 75 + c * 11 + r, Kind::U8, &states);
         }
     }
-    let note = crate::i18n::tx("Close the game first. A skill's level can't go above what the manor allows. If the profile folder holds an AutoSave_RogueLegacyBP.rcdat the game loads that copy: edit it too, or remove it.");
+    let note = crate::i18n::tx("A skill's level can't go above what the manor allows. If the profile folder holds an AutoSave_RogueLegacyBP.rcdat the game loads that copy: edit it too, or remove it.");
     Ok(b.finish(MANOR_KIND, Checksum::None).with_note(note))
 }
 

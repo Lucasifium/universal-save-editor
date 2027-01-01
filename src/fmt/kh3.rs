@@ -267,7 +267,7 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
         b.ranged(&[group, &key], at, Kind::U8, lo, hi.max(have));
     }
     Ok(b.finish(KIND, Checksum::Touched(keep_ledger)).with_note(
-        crate::i18n::tx("Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu."),
+        crate::i18n::tx("Weapons, gear and abilities added here still have to be equipped in the game's menu."),
     ))
 }
 

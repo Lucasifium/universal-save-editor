@@ -147,7 +147,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let kind = if game == Game::First { KIND_1 } else { KIND_2 };
-    Ok(b.finish(kind, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(kind, Checksum::None))
 }
 
 #[cfg(test)]

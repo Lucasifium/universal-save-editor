@@ -3,7 +3,7 @@ tab = "Party"
 accent = [130, 60, 50]
 kind = ".NET BinaryFormatter stream"
 markers = ["/1/_party/_money/_amount", "/1/_territoryGame"]
-subtitle = '''<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save. The money of the party. Close the game first.'''
+subtitle = '''<name>.sav (one file per save, named after it) from %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards 2\<number>\Save. The money of the party.'''
 tiles = [
     ["Money", "/1/_party/_money/_amount"],
 ]

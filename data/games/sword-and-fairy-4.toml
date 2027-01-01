@@ -3,7 +3,7 @@ tab = "Party"
 accent = [70, 130, 190]
 kind = "Sword and Fairy 4 save"
 markers = ["/Heroes/Yun Tianhe"]
-subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''
 tiles = [
     ["Money", "/Party/Money"],
 ]

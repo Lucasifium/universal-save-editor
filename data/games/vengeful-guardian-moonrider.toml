@@ -2,7 +2,7 @@ name = "Vengeful Guardian: Moonrider"
 tab = "Moonrider"
 accent = [210, 60, 130]
 markers = ["/data/saveChips_0/data", "/data/clearedLvlNUM_0"]
-subtitle = '''SAVEDATA_1909160031.PIK from steamapps\common\Vengeful Guardian Moonrider. Best scores and armor colors of the first save slot. Close the game first.'''
+subtitle = '''SAVEDATA_1909160031.PIK from steamapps\common\Vengeful Guardian Moonrider. Best scores and armor colors of the first save slot.'''
 
 [[sections]]
 title = "Best scores"

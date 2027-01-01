@@ -3,7 +3,7 @@ tab = "Syndicate"
 accent = [60, 200, 220]
 kind = "XML"
 markers = ["/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"]
-subtitle = '''srbSave<N>.xml or srbAutoSave.xml from AppData\Local\SatelliteReign\<profile>. Your funds, the progress counters and each agent's level and skill points. Close the game first.'''
+subtitle = '''srbSave<N>.xml or srbAutoSave.xml from AppData\Local\SatelliteReign\<profile>. Your funds, the progress counters and each agent's level and skill points.'''
 tiles = [
     ["Funds", "/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"],
 ]

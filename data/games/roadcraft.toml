@@ -3,7 +3,7 @@ tab = "Company"
 accent = [230, 150, 50]
 kind = "JSON"
 markers = ["/SslValue/recoveryCoins", "/SslValue/roadPlanBuiltRoads"]
-subtitle = '''CompleteSave from %LOCALAPPDATA%\Saber\RoadCraftGame\storage\steam\user\<account>\Main\save\SLOT_<number>. Company name, money, company experience, recovery coins of every map and statistics. Close the game first.'''
+subtitle = '''CompleteSave from %LOCALAPPDATA%\Saber\RoadCraftGame\storage\steam\user\<account>\Main\save\SLOT_<number>. Company name, money, company experience, recovery coins of every map and statistics.'''
 tiles = [
     ["Money", "/SslValue/money"],
     ["Company experience", "/SslValue/xp"],

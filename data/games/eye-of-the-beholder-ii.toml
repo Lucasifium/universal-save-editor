@@ -3,7 +3,6 @@ tab = "Party"
 accent = [100, 90, 130]
 kind = "Eye of the Beholder II save"
 markers = ["/Characters", "/Party/Dungeon level"]
-subtitle = '''Close the game first.'''
 tiles = [
     ["Dungeon level", "/Party/Dungeon level"],
     ["Characters", "/Party/Characters"],

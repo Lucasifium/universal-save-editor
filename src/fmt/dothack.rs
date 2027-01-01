@@ -89,7 +89,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick(&["Elf's Haven", &slot, "Item"], 0xb70 + i * 4, Kind::U24, &items);
         b.ranged(&["Elf's Haven", &slot, "Quantity"], 0xb73 + i * 4, Kind::U8, 0, 99);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The checksum and preview kept for this slot in the save's system file are written again when you save.")))
 }
 
 fn slot_number(name: &str) -> Option<usize> {

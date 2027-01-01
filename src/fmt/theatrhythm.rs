@@ -115,7 +115,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    Some(b.finish_with(KIND, Checksum::None, Some(post)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Some(b.finish_with(KIND, Checksum::None, Some(post)))
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {

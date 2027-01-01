@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [70, 110, 140]
 kind = "Battlefield 3 profile"
 markers = ["/Missions"]
-subtitle = '''PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score. Close the game first.'''
+subtitle = '''PROF_SAVE_body from Documents\Battlefield 3\settings. Campaign difficulty, how often each mission was finished on each difficulty, kills and score.'''
 tiles = [
     ["Kills", "/Statistics/Kills"],
 ]

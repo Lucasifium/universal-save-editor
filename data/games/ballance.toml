@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [120, 140, 170]
 kind = "Ballance progress"
 markers = ["/Open levels"]
-subtitle = '''Database.tdb from <install folder>. Open levels. Close the game first.'''
+subtitle = '''Database.tdb from <install folder>. Open levels.'''
 
 [[sections]]
 title = "Open levels"

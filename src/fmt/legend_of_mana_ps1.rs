@@ -33,7 +33,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, who) in WHO.iter().enumerate() {
         character(&mut b, who, CHARACTERS + i * STRIDE);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 pub(super) const WHO: [&str; 3] = ["Hero", "Companion", "Pet"];

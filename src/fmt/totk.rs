@@ -253,7 +253,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         gear(&mut b, d, &map, g);
     }
     armour(&mut b, d, &map);
-    Ok(b.finish_with(KIND, Checksum::None, Some(upgrade)).with_note(crate::i18n::tx("Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(upgrade)).with_note(crate::i18n::tx("Food, key items and the map are not edited. Item names show in English.")))
 }
 
 #[cfg(test)]

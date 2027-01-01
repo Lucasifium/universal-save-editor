@@ -158,7 +158,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut doc = b.finish(KIND, Checksum::Touched(fix));
     super::zelda64::MagicMeter::link(&mut doc);
     doc.rule(std::sync::Arc::new(Holders));
-    Ok(doc.with_note(crate::i18n::tr("Close the emulator first. Health is in sixteenths of a heart. When a slot has an owl-statue save, that is the save the game loads, so it is the one shown and edited. Each edited save's sum is made again and its backup copy is updated.")))
+    Ok(doc.with_note(crate::i18n::tr("Health is in sixteenths of a heart. When a slot has an owl-statue save, that is the save the game loads, so it is the one shown and edited. Each edited save's sum is made again and its backup copy is updated.")))
 }
 
 fn fix_west(d: &mut Vec<u8>, touched: &[usize]) {

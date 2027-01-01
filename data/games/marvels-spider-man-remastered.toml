@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [214, 48, 49]
 kind = "Marvel's Spider-Man Remastered save"
 markers = ["/Progress/Experience", "/Progress/Skill points"]
-subtitle = "Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first."
+subtitle = "Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens."
 tiles = [
     ["Experience", "/Progress/Experience"],
     ["Skill points", "/Progress/Skill points"],

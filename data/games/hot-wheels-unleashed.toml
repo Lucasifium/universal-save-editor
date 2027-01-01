@@ -3,7 +3,7 @@ tab = "Garage"
 accent = [240, 110, 30]
 kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
 markers = ["/PlayerProfile/CurrenciesData/Coins", "/PlayerProfile/CurrenciesData/Gears"]
-subtitle = 'PlayerProfile.sav from AppData\Local\hotwheels\Saved\SaveGames. Coins, gears, blind boxes and which tracks are open. Close the game first.'
+subtitle = 'PlayerProfile.sav from AppData\Local\hotwheels\Saved\SaveGames. Coins, gears, blind boxes and which tracks are open.'
 tiles = [
     ["Coins", "/PlayerProfile/CurrenciesData/Coins"],
     ["Gears", "/PlayerProfile/CurrenciesData/Gears"],

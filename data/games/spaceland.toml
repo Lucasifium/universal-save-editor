@@ -2,7 +2,7 @@ name = "Spaceland"
 tab = "Company"
 accent = [90, 130, 200]
 markers = ["/moneyRare", "/isCampaignStarted"]
-subtitle = '''*.json from %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland. Money, rare money, reputation, and the level and experience of your heroes. Close the game first.'''
+subtitle = '''*.json from %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland. Money, rare money, reputation, and the level and experience of your heroes.'''
 tiles = [
     ["Money", "/money"],
     ["Rare money", "/moneyRare"],

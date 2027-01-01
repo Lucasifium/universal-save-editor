@@ -3,7 +3,7 @@ tab = "Player"
 accent = [110, 160, 80]
 kind = "INI / config"
 markers = ["/money/amber", "/money/leaflets", "/story/storyprog"]
-subtitle = "The switchini.txt file of the game. Amber and leaflets. Close the game first."
+subtitle = "The switchini.txt file of the game. Amber and leaflets."
 
 [[sections]]
 title = "Currencies"

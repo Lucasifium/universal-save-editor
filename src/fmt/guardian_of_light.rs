@@ -135,7 +135,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     for (name, bit) in RELICS.iter().zip(88..) {
         find(&["Relics", name, "Owned"], bit);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

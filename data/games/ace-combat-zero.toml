@@ -3,7 +3,6 @@ tab = "Pilot"
 accent = [70, 110, 150]
 kind = "Ace Combat Zero save"
 markers = ["/Pilot/Credits"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Pilot"

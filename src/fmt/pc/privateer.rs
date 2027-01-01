@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Reputation", name], scores + 2 * i, Kind::I16, *REPUTATION.start(), *REPUTATION.end());
         b.info(&["Kills", name], le16(d, kills + 2 * i));
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

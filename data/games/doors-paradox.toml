@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [160, 100, 200]
 kind = ".NET BinaryFormatter (GameData)"
 markers = ["/lastCompleteLevel", "/redGems", "/blueGems"]
-subtitle = "doorsparadoxlive.dat. Close the game first."
+subtitle = "doorsparadoxlive.dat."
 tiles = [
     ["Last finished level", "/lastCompleteLevel"],
 ]
