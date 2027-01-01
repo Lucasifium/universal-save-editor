@@ -66,8 +66,8 @@ How to edit a save file
 In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself.
 = En la aplicación descargada, elige <em>Buscar las partidas de mi juego</em> y selecciona tu juego. En el navegador, abre tú mismo el archivo de la partida.
 
-Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.
-= Cambia lo que quieras. {0} juegos se abren en una pantalla hecha para ellos, con cada valor con nombre; las demás partidas se abren como una lista de valores o con la búsqueda de valores.
+Change what you want. {0} games have a dedicated editor, with every value named; other saves open as a list of values, or through value search.
+= Cambia lo que quieras. {0} juegos tienen un editor dedicado, con cada valor con nombre; las demás partidas se abren como una lista de valores o con la búsqueda de valores.
 
 Questions about save editing
 = Preguntas sobre la edición de partidas
@@ -75,11 +75,11 @@ Questions about save editing
 Popular games
 = Juegos populares
 
-{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
-= {0} juegos se abren en una pantalla hecha para ellos; el resto se puede editar valor por valor. Estos son algunos de los más populares. Las páginas de los juegos están en inglés, salvo las que están traducidas.
+{0} games have a dedicated editor; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
+= {0} juegos tienen un editor dedicado; el resto se puede editar valor por valor. Estos son algunos de los más populares. Las páginas de los juegos están en inglés, salvo las que están traducidas.
 
-Game screen
-= Pantalla de juego
+Dedicated editor
+= Editor dedicado
 
 See all {0}+ PC games and {1}+ console games (English)
 = Ver los {0}+ juegos de PC y {1}+ juegos de consola (en inglés)
@@ -240,14 +240,14 @@ It lists the games whose saves are on your computer, newest first. It also looks
 If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
 = Si el juego o una sincronización en la nube cambia una partida después de abrirla, el editor pregunta antes de sobrescribirla.
 
-For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
-= En los juegos sin pantalla propia, la búsqueda de valores encuentra un número que conoces, como tu oro, o uno que no conoces, como una barra de vida: guarda, juega, vuelve a guardar y quédate con lo que subió o bajó. Una partida anterior también sirve para acotar los resultados.
+For games without a dedicated editor, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
+= En los juegos sin editor dedicado, la búsqueda de valores encuentra un número que conoces, como tu oro, o uno que no conoces, como una barra de vida: guarda, juega, vuelve a guardar y quédate con lo que subió o bajó. Una partida anterior también sirve para acotar los resultados.
 
 You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
 = Puedes poner nombre a los valores que encuentres y usar esos nombres en cada partida de ese juego, o compartirlos como un pequeño archivo de plantilla.
 
-Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.
-= Las partidas de la aplicación Xbox y de PC Game Pass se abren con las mismas pantallas que las de Steam, y se pueden copiar a donde las busca la versión de Steam del juego.
+Saves from the Xbox app and PC Game Pass open in the same dedicated editors as Steam saves, and can be copied to where the Steam version of the game looks for them.
+= Las partidas de la aplicación Xbox y de PC Game Pass se abren en los mismos editores dedicados que las de Steam, y se pueden copiar a donde las busca la versión de Steam del juego.
 
 You can open several saves in tabs and copy a value, or a whole inventory, from one to another.
 = Puedes abrir varias partidas en pestañas y copiar un valor, o un inventario entero, de una a otra.
@@ -357,8 +357,8 @@ Can I use an edited {0} save online?
 Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account.
 = Úsala solo en un jugador. Los modos en línea o multijugador pueden tratar una partida editada como trampa y marcar tu cuenta.
 
-Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
-= Universal Save Editor tiene una pantalla hecha para {0}, con nombres para sus objetos y valores. Abre tu partida, cambia lo que quieras y cárgala en el juego.
+Universal Save Editor has a dedicated editor for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
+= Universal Save Editor tiene un editor dedicado para {0}, con nombres para sus objetos y valores. Abre tu partida, cambia lo que quieras y cárgala en el juego.
 
 In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.
 = En el editor descargado, <em>Buscar las partidas de mi juego</em> te las muestra. En la versión para navegador, abre tú el archivo desde esta carpeta.

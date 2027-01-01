@@ -2424,7 +2424,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if data.starts_with(b"CIV7") {
         if let Some((info, un)) = fmt::civ7::open(data) {
-            ctx.hint = Some(tx("Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are on the game screen; any other number can be found with Value search.").into());
+            ctx.hint = Some(tx("Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are in the dedicated editor; any other number can be found with Value search.").into());
             return Some((Layer::Civ7 { info }, un));
         }
     }

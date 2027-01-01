@@ -465,7 +465,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         ui.add_space(4.0);
                         ui.label(tr("Click a save to open it. Nothing is written until you save, and the file on disk is backed up first."));
                         ui.add_space(4.0);
-                        ui.label(tr("The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it)."));
+                        ui.label(tr("The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it)."));
                         ui.add_space(4.0);
                         ui.weak(tr("Type part of a name, or a short name such as bg3 or ff7. The closest match comes first."));
                         return;
