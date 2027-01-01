@@ -17,7 +17,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let mut sub = vec![game];
     for k in ["Place", "Play time"] {
         if let Some(v) = text(k).filter(|v| !v.is_empty()) {
-            sub.push(if k == "Place" { v } else { trf("{0} played", &[&v]) });
+            sub.push(if k == "Place" { v } else { trf("{0} played", &[&crate::play_time::rewrite(&v)]) });
         }
     }
     let name = text("Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Character".into());

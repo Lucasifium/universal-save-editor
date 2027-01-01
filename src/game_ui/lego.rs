@@ -12,7 +12,7 @@ const MAX_STUDS: i64 = 9_999_999;
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let secs = metadata(cx.root, "TotalPlaytime").and_then(|p| cx.int(&p)).map(|t| t / 10_000_000);
-    let sub = secs.map_or_else(String::new, |s| trf("{0}:{1} played", &[&(s / 3600), &format!("{:02}", s / 60 % 60)]));
+    let sub = secs.map_or_else(String::new, |s| crate::play_time::played(s as f64));
     hero(ui, ACCENT, "LEGO Batman: Legacy of the Dark Knight", &sub, |ui| {
         cx.tile(ui, "Studs", STUDS, ACCENT);
         cx.tile(ui, "WayneTech Chips", CHIPS, ACCENT);

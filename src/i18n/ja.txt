@@ -21201,8 +21201,8 @@ Play time (frames, 60 a second)
 Play time (ticks)
 = プレイ時間（ティック）
 
-Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
-= プレイ時間はフレーム単位（毎秒30）です。ストーリーフラグは「その他の行（上級）」にあります。
+The story flags are under Other lines (Advanced).
+= ストーリーフラグは「その他の行（上級）」にあります。
 
 Played
 = プレイ済み
@@ -23405,6 +23405,9 @@ Time Trials: times (hundredths of a second, 600000 = no record)
 
 Time alive (seconds)
 = 生存時間(秒)
+
+Time alive
+= 生存時間
 
 Time in runs (seconds)
 = ランでの時間(秒)
@@ -28904,20 +28907,11 @@ saved {0}
 {0} difficulty
 = 難易度 {0}
 
-{0} h played
-= プレイ時間 {0} 時間
-
 {0} hearts
 = ハート {0}
 
 {0} hours
 = {0} 時間
-
-{0} hours in game
-= ゲーム内 {0} 時間
-
-{0} hours played
-= プレイ時間 {0} 時間
 
 {0} in the party
 = パーティー {0} 人
@@ -28948,9 +28942,6 @@ saved {0}
 
 {0}% complete
 = {0}% 達成
-
-{0}h {1}m played
-= プレイ時間 {0}時間{1}分
 
 (empty)
 = (空)
@@ -51737,9 +51728,6 @@ Mastery points: {0}
 {0}: level
 = {0}: レベル
 
-{0}:{1} played
-= プレイ時間 {0}:{1}
-
 1 item
 = 1 個のアイテム
 
@@ -69122,12 +69110,6 @@ Max crafting materials ({0} stack)
 
 {0} heart
 = ハート {0}
-
-{0} hour played
-= プレイ時間 {0} 時間
-
-{0} hour in game
-= ゲーム内 {0} 時間
 
 {0} night
 = {0} 夜

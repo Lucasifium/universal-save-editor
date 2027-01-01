@@ -76,7 +76,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             fact(ui, "Game version", &v, ACCENT);
         }
         if let Some(h) = cx.get("/Session/Play time (hours)").and_then(Value::as_f64) {
-            fact(ui, "Play time", &trf("{0} h", &[&h]), ACCENT);
+            fact(ui, "Play time", &crate::play_time::text(h * 3600.0), ACCENT);
         }
         if let Some(p) = cx.int("/Session/Space Elevator phase") {
             fact(ui, "Space Elevator phase", &p.to_string(), ACCENT);

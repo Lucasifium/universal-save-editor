@@ -79,7 +79,7 @@ pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
                         fact(ui, "Devotion points unlocked", &fmt_num(n as f64), accent);
                     }
                     if let Some(n) = cx.int("/Statistics/Play time (seconds)") {
-                        fact(ui, "Played", &crate::i18n::trf("{0} hours", &[&format!("{:.1}", n as f64 / 3600.0)]), accent);
+                        fact(ui, "Play time", &crate::play_time::text(n as f64), accent);
                     }
                     if let Some(n) = cx.int("/Statistics/Kills") {
                         fact(ui, "Kills", &fmt_num(n as f64), accent);
@@ -173,7 +173,7 @@ pub fn titan_quest(ui: &mut Ui, cx: &mut GameCtx) {
                     cx.open_attributes(ui, &[("Kills", "/Statistics/Kills"), ("Deaths", "/Statistics/Deaths")]);
                     if let Some(n) = cx.int("/Statistics/Play time (seconds)") {
                         ui.add_space(4.0);
-                        fact(ui, "Played", &crate::i18n::trf("{0} hours", &[&format!("{:.1}", n as f64 / 3600.0)]), accent);
+                        fact(ui, "Play time", &crate::play_time::text(n as f64), accent);
                     }
                 });
             }
@@ -202,7 +202,7 @@ pub fn torchlight(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(format!("NG+{n}"));
     }
     if let Some(s) = cx.num("/Hero/Play time (seconds)") {
-        sub.push(crate::i18n::trf("{0} hours", &[&format!("{:.1}", s / 3600.0)]));
+        sub.push(crate::play_time::played(s));
     }
     hero(ui, accent, &name, &subtitle(sub), |ui| {
         for (label, p) in [("Level", "/Progress/Level"), ("Experience", "/Progress/Experience"), ("Gold", "/Progress/Gold")] {

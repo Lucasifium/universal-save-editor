@@ -21213,8 +21213,8 @@ Play time (frames, 60 a second)
 Play time (ticks)
 = Время игры (тики)
 
-Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
-= Время игры считается в кадрах (30 в секунду). Флаги сюжета находятся в разделе «Прочие строки» (Дополнительно).
+The story flags are under Other lines (Advanced).
+= Флаги сюжета находятся в разделе «Прочие строки» (Дополнительно).
 
 Played
 = Сыграно
@@ -23402,6 +23402,9 @@ Time Trials: times (hundredths of a second, 600000 = no record)
 
 Time alive (seconds)
 = Время жизни (секунды)
+
+Time alive
+= Время жизни
 
 Time in runs (seconds)
 = Время в забегах (секунды)
@@ -28898,20 +28901,11 @@ saved {0}
 {0} difficulty
 = Сложность: {0}
 
-{0} h played
-= {0} ч игры
-
 {0} hearts
 = Сердец: {0}
 
 {0} hours
 = Часов: {0}
-
-{0} hours in game
-= Часов в игре: {0}
-
-{0} hours played
-= Часов игры: {0}
 
 {0} in the party
 = В отряде: {0}
@@ -28942,9 +28936,6 @@ saved {0}
 
 {0}% complete
 = Завершено: {0}%
-
-{0}h {1}m played
-= Сыграно: {0} ч {1} мин
 
 (empty)
 = (пусто)
@@ -51735,9 +51726,6 @@ Mastery points: {0}
 {0}: level
 = {0}: уровень
 
-{0}:{1} played
-= Время игры {0}:{1}
-
 1 item
 = 1 предмет
 
@@ -69117,12 +69105,6 @@ Max crafting materials ({0} stack)
 
 {0} heart
 = Сердец: {0}
-
-{0} hour played
-= Часов игры: {0}
-
-{0} hour in game
-= Часов в игре: {0}
 
 {0} night
 = Ночей: {0}

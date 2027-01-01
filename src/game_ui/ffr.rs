@@ -79,7 +79,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(90, 130, 210);
     let units = count(cx, "/unitParameterList");
     let visions = count(cx, "/visionList");
-    let hours = cx.num("/Player/PlayTime").map(|s| trf("{0} h played", &[&format!("{:.1}", s / 3600.0)]));
+    let hours = cx.num("/Player/PlayTime").map(crate::play_time::played);
     hero(ui, accent, "Final Fantasy Resonance", &hours.unwrap_or_default(), |ui| {
         cx.tile(ui, "Gil", "/Player/currentMoney", accent);
         fact(ui, "Characters", &units.to_string(), accent);

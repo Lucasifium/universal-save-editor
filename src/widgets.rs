@@ -440,9 +440,9 @@ pub fn cap_steps(tree: Option<&crate::tree::TreeDoc>, ptr: &str, most: Option<i6
 
 /// Runs `f` with number boxes drawn without −/+ buttons or limits (for tight tables).
 pub fn compact<R>(f: impl FnOnce() -> R) -> R {
-    COMPACT.with(|c| c.set(true));
+    let before = COMPACT.replace(true);
     let r = f();
-    COMPACT.with(|c| c.set(false));
+    COMPACT.set(before);
     r
 }
 
@@ -728,6 +728,52 @@ fn value_editor_in(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: 
     out
 }
 
+/// A play time as hours and minutes, for a value that counts units of `per` seconds. What the
+/// save keeps beyond the minute stays as it is.
+pub fn time_editor(ui: &mut Ui, id_src: &str, v: &Value, per: f64, opts: &EditOpts) -> EditOut {
+    let mut out = EditOut::default();
+    let (hours, mins) = crate::play_time::split(v.as_f64().unwrap_or(0.0), per);
+    let range = range_of(opts, id_src, v);
+    let most = range.as_ref().and_then(|(_, hi)| hi.as_f64()).map_or(1e9, |hi| (hi * per).min(1e9));
+    let parts = [(hours, 60, 44.0, (most / 3600.0) as i64, "h"), (mins, 1, 32.0, 59, "m")];
+    let parts = if crate::play_time::hours_only(v, per) { &parts[..1] } else { &parts[..] };
+    time_boxes(ui, |ui, i| {
+        let Some(&(n, weight, width, most, id)) = parts.get(i) else { return false };
+        let part = EditOpts { most: Some(most), name: opts.name, spoken: opts.spoken, ..Default::default() };
+        let (edit, resp) = compact(|| editor_body(ui, &format!("{id_src}#{id}"), &Value::from(n), true, width, &part));
+        if let Some(new) = edit.and_then(|e| e.as_i64()) {
+            out.edit = Some(clamp_to(range.clone(), crate::play_time::plus(v, per, (new - n) * weight)));
+        }
+        if let Some(r) = resp {
+            value_menu(&r, id_src, v, true, opts, &mut out);
+        }
+        true
+    });
+    if out.edit.is_none() {
+        out.edit = reset_button(ui, id_src, v, true, opts);
+    }
+    out
+}
+
+/// Draws the box of the hours (0) and of the minutes (1) with this language's words around them.
+/// `add` says whether there is such a box.
+pub fn time_boxes(ui: &mut Ui, mut add: impl FnMut(&mut Ui, usize) -> bool) {
+    let gap = std::mem::replace(&mut ui.spacing_mut().item_spacing.x, 4.0);
+    let [before, between, after] = crate::play_time::words();
+    let word = |ui: &mut Ui, w: &str| {
+        if !w.is_empty() {
+            ui.label(w);
+        }
+    };
+    word(ui, &before);
+    add(ui, 0);
+    word(ui, &between);
+    if add(ui, 1) {
+        word(ui, &after);
+    }
+    ui.spacing_mut().item_spacing.x = gap;
+}
+
 /// A value's typing box, named after the value for screen readers (its name is a separate label).
 fn name_box(resp: Response, opts: &EditOpts) -> Response {
     match opts.name.or(opts.spoken) {
@@ -751,6 +797,52 @@ fn asset_name(text: &str) -> Option<String> {
     let name = name.strip_suffix("_C").unwrap_or(name);
     let name = name.strip_prefix("BP_").unwrap_or(name).replace('_', " ");
     (!name.trim().is_empty() && name.chars().all(|c| c.is_alphanumeric() || c == ' ')).then_some(name)
+}
+
+/// The width of the lock before a value that can't be changed, with the space after it.
+pub const LOCK_W: f32 = 14.0;
+
+/// A value that can't be changed: a small lock and muted text. Pointing at it says why; on a
+/// touch screen, so does a tap.
+pub fn read_only(ui: &mut Ui, text: &str, why: &str) -> Response {
+    // A long line goes on below instead of running out of the window; a narrow cell scrolls.
+    let room = ui.available_width() - LOCK_W;
+    let font = ui.style().override_font_id.clone().unwrap_or_else(|| egui::TextStyle::Body.resolve(ui.style()));
+    let long = room >= 130.0 && ui.fonts(|f| f.layout_no_wrap(text.to_string(), font, Color32::WHITE).size().x) > room;
+    let color = theme::dim(ui);
+    let r = ui
+        .horizontal(|ui| {
+            ui.spacing_mut().item_spacing.x = 4.0;
+            let (lock, _) = ui.allocate_exact_size(egui::vec2(LOCK_W - 4.0, 12.0), egui::Sense::hover());
+            paint_lock(ui.painter(), lock, color);
+            let label = egui::Label::new(RichText::new(text).color(color)).sense(egui::Sense::click());
+            ui.add(if long { label.wrap() } else { label })
+        })
+        .inner
+        .on_hover_text(why);
+    let popup = r.id.with("why");
+    if r.clicked() && ui.input(|i| i.has_touch_screen()) {
+        ui.memory_mut(|m| m.toggle_popup(popup));
+    }
+    egui::popup_below_widget(ui, popup, &r, egui::PopupCloseBehavior::CloseOnClick, |ui| {
+        ui.set_min_width(220.0);
+        ui.label(why);
+    });
+    r
+}
+
+/// A padlock drawn in lines, so it looks the same with every font.
+fn paint_lock(painter: &egui::Painter, at: egui::Rect, color: Color32) {
+    let c = at.center();
+    painter.rect_filled(egui::Rect::from_min_max(egui::pos2(c.x - 4.0, c.y - 0.5), egui::pos2(c.x + 4.0, c.y + 5.5)), 1.0, color);
+    let bow: Vec<egui::Pos2> = std::iter::once(egui::pos2(c.x - 2.5, c.y))
+        .chain((0..=8).map(|i| {
+            let a = std::f32::consts::PI * (1.0 - i as f32 / 8.0);
+            egui::pos2(c.x + 2.5 * a.cos(), c.y - 2.5 - 2.5 * a.sin())
+        }))
+        .chain(std::iter::once(egui::pos2(c.x + 2.5, c.y)))
+        .collect();
+    painter.add(egui::Shape::line(bow, egui::Stroke::new(1.3, color)));
 }
 
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
@@ -778,13 +870,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                 (text, why)
             }
         };
-        // A long line goes on below instead of running out of the window; a narrow cell scrolls.
-        let room = ui.available_width();
-        let font = ui.style().override_font_id.clone().unwrap_or_else(|| egui::TextStyle::Body.resolve(ui.style()));
-        let long = room >= 130.0 && ui.fonts(|f| f.layout_no_wrap(text.clone(), font, Color32::WHITE).size().x) > room;
-        let label = egui::Label::new(RichText::new(text).color(theme::dim(ui)).italics());
-        let r = ui.add(if long { label.wrap() } else { label }).on_hover_text(why);
-        return (None, Some(r));
+        return (None, Some(read_only(ui, &text, &why)));
     }
     match v {
         Value::Bool(b) => {
@@ -934,8 +1020,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             (out, Some(resp))
         }
         Value::Null => {
-            let r = ui.label(RichText::new(tr("empty")).color(theme::dim(ui)).italics());
-            (None, Some(r))
+            (None, Some(read_only(ui, tr("empty"), tr("Read-only: this value can't be edited safely"))))
         }
         _ => (None, None),
     }

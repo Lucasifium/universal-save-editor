@@ -1447,10 +1447,10 @@ pub(super) const WIZARD_OF_LEGEND: Spec = Spec {
     kind: Some(".NET BinaryFormatter (GameData)"),
     markers: &["/platinumWallet/balance", "/outfitDataDictionary"],
     subtitle: "GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics.",
-    tiles: &[("Chaos gems", "/platinumWallet/balance"), ("Chaos gem limit", "/platinumWallet/maxBalance"), ("Play time", "/gameStats/totalPlayTime")],
+    tiles: &[("Chaos gems", "/platinumWallet/balance"), ("Chaos gem limit", "/platinumWallet/maxBalance"), ("Play time (seconds)", "/gameStats/totalPlayTime")],
     sections: &[
         Section { title: "Wallet", rows: &[("Chaos gems", "/platinumWallet/balance"), ("Chaos gem limit", "/platinumWallet/maxBalance")] },
-        Section { title: "Progress", rows: &[("Tutorial cleared", "/tutorialCleared"), ("Chaos spells available", "/chaosSpellsAvailable"), ("Play time", "/gameStats/totalPlayTime")] },
+        Section { title: "Progress", rows: &[("Tutorial cleared", "/tutorialCleared"), ("Chaos spells available", "/chaosSpellsAvailable"), ("Play time (seconds)", "/gameStats/totalPlayTime")] },
         Section {
             title: "Outfits unlocked",
             rows: &[
@@ -1486,14 +1486,14 @@ pub(super) const RAFT: Spec = Spec {
     kind: Some(".NET BinaryFormatter (RGD_Game)"),
     markers: &["/World/DayCounter", "/TimePlayedSeconds"],
     subtitle: "A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn.",
-    tiles: &[("Day", "/World/DayCounter"), ("Play time", "/TimePlayedSeconds"), ("Time of day", "/World/TimeOfDay")],
+    tiles: &[("Day", "/World/DayCounter"), ("Play time (seconds)", "/TimePlayedSeconds"), ("Time of day", "/World/TimeOfDay")],
     sections: &[
         Section {
             title: "World",
             rows: &[
                 ("World name", "/WorldName"),
                 ("Day", "/World/DayCounter"),
-                ("Play time", "/TimePlayedSeconds"),
+                ("Play time (seconds)", "/TimePlayedSeconds"),
                 ("Time of day", "/World/TimeOfDay"),
                 ("Weather", "/World/WeatherTypeIndex"),
                 ("Radio tower reached", "/World/RadioTowerReached"),

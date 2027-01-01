@@ -1,7 +1,7 @@
 //! What the header card of a game screen says about the open file, beside its title: when the
 //! file was last saved, and the play time where the save names it with its unit.
 
-use crate::i18n::{tr, trf};
+use crate::i18n::tr;
 use serde_json::Value;
 use std::time::SystemTime;
 
@@ -34,11 +34,7 @@ fn play_time(root: &Value) -> Option<String> {
     };
     let obj = root.as_object()?;
     let secs = at(obj).or_else(|| obj.values().filter_map(Value::as_object).find_map(at))?;
-    if !(0.0..1e10).contains(&secs) || secs < 1.0 {
-        return None;
-    }
-    let mins = (secs / 60.0).round() as u64;
-    Some(if mins < 60 { trf("{0} min", &[&mins]) } else { trf("{0} h {1} min", &[&(mins / 60), &format!("{:02}", mins % 60)]) })
+    (1.0..1e10).contains(&secs).then(|| crate::play_time::text(secs))
 }
 
 #[cfg(test)]
@@ -49,11 +45,11 @@ mod tests {
     #[test]
     fn play_time_is_read_only_where_the_key_names_its_unit() {
         crate::i18n::set(Some("en"));
-        assert_eq!(play_time(&json!({"Run": {"Play time (seconds)": 7380}})), Some("2 h 03 min".into()));
+        assert_eq!(play_time(&json!({"Run": {"Play time (seconds)": 7380}})), Some("2 h 3 min".into()));
         assert_eq!(play_time(&json!({"Character": {"Play time (hours)": 0.5}})), Some("30 min".into()));
         assert_eq!(play_time(&json!({"Play time (minutes)": 90})), Some("1 h 30 min".into()));
-        assert_eq!(play_time(&json!({"Trainer": {"Play time (hours)": 7, "Play time (minutes)": 48, "Play time (seconds)": 35}})), Some("7 h 49 min".into()));
-        assert_eq!(play_time(&json!({"Play time (hours)": 2.05, "Play time (seconds)": 7380})), Some("2 h 03 min".into()));
+        assert_eq!(play_time(&json!({"Trainer": {"Play time (hours)": 7, "Play time (minutes)": 48, "Play time (seconds)": 35}})), Some("7 h 48 min".into()));
+        assert_eq!(play_time(&json!({"Play time (hours)": 2.05, "Play time (seconds)": 7380})), Some("2 h 3 min".into()));
         // A bare "playTime" could be seconds, frames or ticks: not shown.
         assert_eq!(play_time(&json!({"playTime": 7200})), None);
         assert_eq!(play_time(&json!({"a": {"b": {"Play time (seconds)": 50}}})), None, "only the top two levels");

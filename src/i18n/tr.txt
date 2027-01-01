@@ -21213,8 +21213,8 @@ Play time (frames, 60 a second)
 Play time (ticks)
 = Oynama süresi (tik)
 
-Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
-= Oynama süresi kareleri sayar (saniyede 30). Hikâye bayrakları Diğer satırlar (Gelişmiş) altında bulunur.
+The story flags are under Other lines (Advanced).
+= Hikâye bayrakları Diğer satırlar (Gelişmiş) altında bulunur.
 
 Played
 = Oynandı
@@ -23402,6 +23402,9 @@ Time Trials: times (hundredths of a second, 600000 = no record)
 
 Time alive (seconds)
 = Hayatta kalma süresi (saniye)
+
+Time alive
+= Hayatta kalma süresi
 
 Time in runs (seconds)
 = Turlardaki süre (saniye)
@@ -28898,20 +28901,11 @@ saved {0}
 {0} difficulty
 = {0} zorluk
 
-{0} h played
-= {0} sa oynandı
-
 {0} hearts
 = {0} kalp
 
 {0} hours
 = {0} saat
-
-{0} hours in game
-= oyunda {0} saat
-
-{0} hours played
-= {0} saat oynandı
 
 {0} in the party
 = takımda {0}
@@ -28942,9 +28936,6 @@ saved {0}
 
 {0}% complete
 = %{0} tamamlandı
-
-{0}h {1}m played
-= {0}sa {1}dk oynandı
 
 (empty)
 = (boş)
@@ -51735,9 +51726,6 @@ Mastery points: {0}
 {0}: level
 = {0}: seviye
 
-{0}:{1} played
-= {0}:{1} oynandı
-
 1 item
 = 1 eşya
 
@@ -69118,12 +69106,6 @@ Max crafting materials ({0} stack)
 
 {0} heart
 = {0} kalp
-
-{0} hour played
-= {0} saat oynandı
-
-{0} hour in game
-= oyunda {0} saat
 
 {0} night
 = {0} gece

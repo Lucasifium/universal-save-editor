@@ -39,7 +39,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     if let Some(p) = cx.text(&sub("Play time")) {
-        line.push(trf("{0} played", &[&p]));
+        line.push(trf("{0} played", &[&crate::play_time::rewrite(&p)]));
     }
     if let Some(n) = cx.int(&sub("Save count")) {
         line.push(trf("saved {0} times", &[&n]));

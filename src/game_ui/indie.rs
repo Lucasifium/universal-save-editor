@@ -80,7 +80,7 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(crate::i18n::trf("{0}% complete", &[&c]));
     }
     if let Some(t) = cx.num(&k("playTime")) {
-        sub.push(crate::i18n::trf("{0} played", &[&hours(t, 1.0)]));
+        sub.push(crate::play_time::played(t));
     }
     if cx.int(&k("permadeathMode")).is_some_and(|m| m > 0) {
         sub.push("Steel Soul".into()); // i18n-ok: a game mode name
@@ -284,8 +284,8 @@ pub fn undertale(ui: &mut Ui, cx: &mut GameCtx) {
             });
         } else {
             panel(ui, "Progress", |ui| {
-                rows(ui, cx, "ut_progress", &[("Room", "/Progress/Room".into()), ("Play time (frames)", "/Progress/Play time (frames)".into())], 120.0);
-                ui.weak(tr("Play time counts frames (30 a second). The story flags are under Other lines (Advanced)."));
+                rows(ui, cx, "ut_progress", &[("Room", "/Progress/Room".into()), ("Play time (frames, 30 a second)", "/Progress/Play time (frames)".into())], 120.0);
+                ui.weak(tr("The story flags are under Other lines (Advanced)."));
             });
         }
     });
@@ -315,7 +315,7 @@ pub fn deltarune(ui: &mut Ui, cx: &mut GameCtx) {
     let name = cx.text("/Player/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Vessel".into());
     let mut sub = vec![if ch1 { crate::i18n::tr("Chapter 1").to_string() } else { crate::i18n::tr("Chapter 2 or later").to_string() }];
     if let Some(t) = cx.num("/Progress/Play time (frames)") {
-        sub.push(crate::i18n::trf("{0} played", &[&hours(t, 30.0)]));
+        sub.push(crate::play_time::played(t / 30.0));
     }
     hero(ui, accent, &name, &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Dark Dollars", "/Player/Dark Dollars", accent);
@@ -390,7 +390,7 @@ pub fn deltarune(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     panel(ui, "Progress", |ui| {
-        rows(ui, cx, "dr_progress", &[("Plot", "/Progress/Plot".into()), ("Room", "/Progress/Room".into()), ("Play time (frames)", "/Progress/Play time (frames)".into())], 120.0);
+        rows(ui, cx, "dr_progress", &[("Plot", "/Progress/Plot".into()), ("Room", "/Progress/Room".into()), ("Play time (frames, 30 a second)", "/Progress/Play time (frames)".into())], 120.0);
     });
     if members.iter().any(|m| super::panel_on_view(ui, m)) {
         ui.weak(tr("Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one."));

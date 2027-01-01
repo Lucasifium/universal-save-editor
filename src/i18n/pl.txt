@@ -21210,8 +21210,8 @@ Play time (frames, 60 a second)
 Play time (ticks)
 = Czas gry (tyknięcia)
 
-Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
-= Czas gry liczy klatki (30 na sekundę). Flagi fabuły znajdują się w sekcji Pozostałe wiersze (Zaawansowane).
+The story flags are under Other lines (Advanced).
+= Flagi fabuły znajdują się w sekcji Pozostałe wiersze (Zaawansowane).
 
 Played
 = Zagrano
@@ -23399,6 +23399,9 @@ Time Trials: times (hundredths of a second, 600000 = no record)
 
 Time alive (seconds)
 = Czas przeżycia (sekundy)
+
+Time alive
+= Czas przeżycia
 
 Time in runs (seconds)
 = Czas w rozgrywkach (sekundy)
@@ -28895,20 +28898,11 @@ saved {0}
 {0} difficulty
 = Poziom trudności: {0}
 
-{0} h played
-= {0} godz. gry
-
 {0} hearts
 = {0} serc
 
 {0} hours
 = {0} godz.
-
-{0} hours in game
-= {0} godz. w grze
-
-{0} hours played
-= {0} godz. gry
 
 {0} in the party
 = {0} w drużynie
@@ -28939,9 +28933,6 @@ saved {0}
 
 {0}% complete
 = {0}% ukończono
-
-{0}h {1}m played
-= {0}h {1}m gry
 
 (empty)
 = (puste)
@@ -51735,9 +51726,6 @@ Mastery points: {0}
 {0}: level
 = {0}: poziom
 
-{0}:{1} played
-= {0}:{1} gry
-
 1 item
 = 1 przedmiot
 
@@ -69118,12 +69106,6 @@ Max crafting materials ({0} stack)
 
 {0} heart
 = {0} serce
-
-{0} hour played
-= {0} godz. gry
-
-{0} hour in game
-= {0} godz. w grze
 
 {0} night
 = {0} noc

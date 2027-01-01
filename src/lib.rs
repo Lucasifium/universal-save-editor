@@ -59,6 +59,7 @@ mod hexnames;
 mod packed_text;
 mod par;
 mod platform;
+mod play_time;
 mod pointers;
 mod openwith;
 mod presets;

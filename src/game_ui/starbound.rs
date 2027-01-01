@@ -79,8 +79,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(trf("{0} mode", &[&words(&m)]));
     }
     if let Some(t) = cx.num("/log/playTime") {
-        let mins = (t / 60.0) as i64;
-        sub.push(trf("{0}h {1}m played", &[&(mins / 60), &format!("{:02}", mins % 60)]));
+        sub.push(crate::play_time::played(t));
     }
     let money = ["/inventory/currencies/money", "/inventory/money"].into_iter().find(|p| cx.get(p).is_some());
     hero(ui, accent, &name, &sub.join("  \u{00B7}  "), |ui| {

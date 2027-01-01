@@ -19,8 +19,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     };
     let (bag, pouch, belt) = (carried(cx, "Backpack"), carried(cx, "Chalk pouch"), carried(cx, "Piton belt"));
     hero(ui, ACCENT, "Cairn", &sub, |ui| {
-        if let Some(s) = cx.int("/Run/Play time (seconds)") {
-            super::fact(ui, "Play time", &format!("{}:{:02}:{:02}", s / 3600, s / 60 % 60, s % 60), ACCENT);
+        if let Some(s) = cx.num("/Run/Play time (seconds)") {
+            super::fact(ui, "Play time", &crate::play_time::text(s), ACCENT);
         }
         cx.tile(ui, "Climber", "/Run/Climber", ACCENT);
         cx.tile(ui, "Falls", "/Run/Falls", ACCENT);

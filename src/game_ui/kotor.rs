@@ -54,7 +54,7 @@ fn party_table(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(p);
     }
     if let Some(h) = cx.num("/Save/Hours played") {
-        sub.push(trf("{0} hours", &[&format!("{:.1}", h)]));
+        sub.push(crate::play_time::played(h * 3600.0));
     }
     sub.push(tr("Party table").into());
     hero(ui, GOLD, &short_game(cx), &sub.join("  \u{00B7}  "), |ui| {

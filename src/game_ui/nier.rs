@@ -30,7 +30,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(trf("chapter {0}", &[&c]));
     }
     if let Some(t) = cx.text("/Save/Play time") {
-        sub.push(trf("{0} played", &[&t]));
+        sub.push(trf("{0} played", &[&crate::play_time::rewrite(&t)]));
     }
     hero(ui, accent, &name, &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Money (G)", "/Player/Money", accent);

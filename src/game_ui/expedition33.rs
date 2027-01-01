@@ -163,7 +163,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     }
     if let Some(Value::Number(t)) = cx.get("/TimePlayed") {
         if let Some(s) = t.as_f64() {
-            sub.push(trf("{0} h played", &[&format!("{:.0}", s / 3600.0)]));
+            sub.push(crate::play_time::played(s));
         }
     }
     hero(ui, accent, "Expedition 33", &sub.join("  \u{00B7}  "), |ui| {

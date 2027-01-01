@@ -12,7 +12,7 @@ tiles = [
 [[sections]]
 title = "Progress"
 rows = [
-    ["Play time", "/#05114cb5/PlayTime"],
+    ["Play time (seconds)", "/#05114cb5/PlayTime"],
     ["Rank points", "/#05114cb5/RankPoint"],
     ["Restarts", "/#05114cb5/RestartCount"],
     ["Health", "/#05114cb5/PlayerSaveDataDicList/Table/=0/Value/Health"],

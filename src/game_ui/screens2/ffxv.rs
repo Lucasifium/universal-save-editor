@@ -12,7 +12,7 @@ pub fn ffxv(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(trf("Level {0}", &[&l]));
     }
     if let Some(t) = cx.text("/Save/Play time") {
-        sub.push(trf("{0} played", &[&t]));
+        sub.push(trf("{0} played", &[&crate::play_time::rewrite(&t)]));
     }
     hero(ui, accent, "Final Fantasy XV", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Gil", "/Party/Gil", accent);

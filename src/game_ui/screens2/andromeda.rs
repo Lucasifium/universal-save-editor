@@ -12,7 +12,7 @@ pub fn andromeda(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(trf("{0}% complete", &[&c]));
     }
     if let Some(h) = cx.num("/Save/Play time (hours)") {
-        sub.push(trf("{0} hours played", &[&format!("{:.1}", h)]));
+        sub.push(crate::play_time::played(h * 3600.0));
     }
     hero(ui, accent, "Mass Effect: Andromeda", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Credits", "/Ryder/Credits", accent);

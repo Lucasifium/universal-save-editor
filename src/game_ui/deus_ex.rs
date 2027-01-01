@@ -42,10 +42,11 @@ fn rows(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str) {
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(file) = cx.text("/Save/Open to edit JC") {
         hero(ui, GOLD, &cx.text("/Save/Description").unwrap_or_else(|| "Deus Ex save".into()), &subtitle(cx), |ui| {
-            for (label, p) in [("Save count", "/Save/Save count"), ("Play time (seconds)", "/Save/Play time (seconds)")] {
-                if let Some(v) = cx.text(p) {
-                    super::fact(ui, label, &v, GOLD);
-                }
+            if let Some(v) = cx.text("/Save/Save count") {
+                super::fact(ui, "Save count", &v, GOLD);
+            }
+            if let Some(secs) = cx.num("/Save/Play time (seconds)") {
+                super::fact(ui, "Play time", &crate::play_time::text(secs), GOLD);
             }
         });
         notice(ui, &trf("This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.", &[&file]));

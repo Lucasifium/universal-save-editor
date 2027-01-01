@@ -227,7 +227,7 @@ pub fn repo(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(d);
     }
     if let Some(t) = cx.num("/timePlayed/value") {
-        sub.push(crate::i18n::trf("{0} hours", &[&format!("{:.1}", t / 3600.0)]));
+        sub.push(crate::play_time::played(t));
     }
     hero(ui, accent, &team, &sub.join("  \u{00B7}  "), |ui| {
         // The game shows one more: the level the team is on.

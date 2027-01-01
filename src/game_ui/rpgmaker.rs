@@ -41,7 +41,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(trf("{0} steps", &[&fmt_num(s as f64)]));
     }
     if let Some(f) = l.frames.as_ref().and_then(|(p, fps)| Some(cx.num(p)? / fps)) {
-        sub.push(trf("{0} hours played", &[&format!("{:.1}", f / 3600.0)]));
+        sub.push(crate::play_time::played(f));
     }
     let names: Vec<String> = l.actors.iter().map(|a| actor_name(cx, &l, db, a.id)).collect();
     let leader = names.first().filter(|_| party > 0).cloned().unwrap_or_else(|| tr("The party").to_string());
@@ -423,7 +423,8 @@ fn the_party(ui: &mut Ui, cx: &mut GameCtx, l: &Layout, db: Option<&Db>) {
             egui::Grid::new("rm_counts").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
                 cx.grid_row(ui, "Steps", &l.steps, 110.0);
                 if let Some((p, fps)) = &l.frames {
-                    play_time(ui, cx, p, *fps);
+                    crate::play_time::note_count(cx.root, p, 1.0 / fps);
+                    cx.grid_row(ui, "Play time", p, 110.0);
                 }
                 for (label, p) in &l.counters {
                     cx.grid_row(ui, label, p, 110.0);
@@ -471,23 +472,6 @@ fn the_party(ui: &mut Ui, cx: &mut GameCtx, l: &Layout, db: Option<&Db>) {
             cx.set(at, Value::from(v));
         }
     });
-}
-
-/// Play time in hours, over a counter of frames.
-fn play_time(ui: &mut Ui, cx: &mut GameCtx, p: &str, fps: f64) {
-    let Some(f) = cx.num(p) else { return };
-    let hours = |f: f64| Value::from((f / fps / 36.0).round() / 100.0);
-    cx.label(ui, "Play time (hours)", p);
-    if cx.modified(p) {
-        note_edited(ui);
-    }
-    let name = tr("Play time (hours)");
-    let opts = widgets::EditOpts { tree: None, baseline: None, name: Some(name), spoken: Some(name), kind: None, show_in_tree: false, reset_button: false, most: None };
-    let new = ui.horizontal(|ui| widgets::value_editor_ex(ui, p, &hours(f), cx.can_edit(p), 110.0, &opts)).inner.edit;
-    if let Some(h) = new.and_then(|v| v.as_f64()).filter(|h| (0.0..=2000.0).contains(h)) {
-        cx.set(p, Value::from((h * 3600.0 * fps).round() as i64));
-    }
-    ui.end_row();
 }
 
 /// The game's variables or switches: the player's window into the story's own counters.

@@ -1146,7 +1146,7 @@ pub(super) const SUPRALAND: Spec = Spec {
         },
         Section {
             title: "Statistics",
-            rows: &[("Deaths", "/PlayerDeathCount"), ("Enemies killed", "/PlayerKilledGrunts"), ("Jumps", "/PlayerJumpCount"), ("Play time", "/PlayerGametime"), ("Completion (%)", "/Percent")],
+            rows: &[("Deaths", "/PlayerDeathCount"), ("Enemies killed", "/PlayerKilledGrunts"), ("Jumps", "/PlayerJumpCount"), ("Play time (seconds)", "/PlayerGametime"), ("Completion (%)", "/Percent")],
         },
     ],
     lists: &[],

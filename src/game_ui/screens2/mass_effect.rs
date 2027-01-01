@@ -18,7 +18,7 @@ pub fn mass_effect(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(r) = cx.text("/Shepard/Reputation") {
         sub.push(r);
     }
-    sub.push(trf("{0} hours", &[&format!("{:.1}", played / 3600.0)]));
+    sub.push(crate::play_time::played(played));
     sub.push(game);
     hero(ui, accent, &format!("{first} Shepard"), &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Level", "/Shepard/Level", accent);

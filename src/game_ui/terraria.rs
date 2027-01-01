@@ -16,7 +16,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(crate::i18n::trf("{0} character", &[&d]));
     }
     if let Some(h) = cx.num("/Character/Play time (hours)") {
-        sub.push(crate::i18n::trf("{0} hours played", &[&format!("{h:.1}")]));
+        sub.push(crate::play_time::played(h * 3600.0));
     }
     hero(ui, ACCENT, &name, &sub.join("  \u{00B7}  "), |ui| {
         for (cap, p) in [("Max life", "/Character/Max life"), ("Max mana", "/Character/Max mana"), ("Life", "/Character/Life"), ("Mana", "/Character/Mana")] {

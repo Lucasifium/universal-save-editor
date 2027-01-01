@@ -7,6 +7,7 @@
 use crate::i18n::{tr, tr_any};
 use super::long_rows::{self, LongRows};
 use super::{columns, hero, panel, GameCtx};
+use crate::play_time;
 use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 use std::collections::HashSet;
@@ -1394,6 +1395,14 @@ struct TableGrid<'a> {
     q: &'a str,
 }
 
+/// A column's heading; a play time's leaves out the unit the save counts in.
+fn heading_of(label: &str) -> &str {
+    if play_time::unit(label).is_some() { play_time::caption(label) } else { label }
+}
+
+/// The width of the two boxes of a play time and the words beside them.
+const TIME_W: f32 = 170.0;
+
 impl TableGrid<'_> {
     fn show(&self, ui: &mut Ui, cx: &mut GameCtx, rows: &[&TableRow], all: bool) {
         let avail = ui.available_width();
@@ -1498,7 +1507,7 @@ impl TableGrid<'_> {
     /// its column, so a table that fits in English still fits in German or Russian. It breaks
     /// between words only, so the column is never narrower than one word.
     fn heading_text(&self, ui: &Ui, ci: usize, width: f32) -> (String, f32) {
-        let text = tr_text(self.cols[ci].0);
+        let text = tr_text(heading_of(self.cols[ci].0));
         let font = egui::TextStyle::Body.resolve(ui.style());
         let word = ui.fonts(|f| text.split_whitespace().map(|w| f.layout_no_wrap(w.into(), font.clone(), egui::Color32::WHITE).size().x.ceil()).fold(0.0, f32::max));
         (text, width.max(word))
@@ -1522,6 +1531,7 @@ impl TableGrid<'_> {
     fn value(&self, ui: &mut Ui, cx: &mut GameCtx, row: &TableRow, ci: usize, width: f32, tight: bool) {
         let (heading, k) = self.cols[ci];
         let p = resolve(cx.root, &cell_path(self.path, &row.key, k));
+        let heading = cx.time_label(heading, &p);
         if cx.get(&p).is_none() {
             ui.label("");
             return;
@@ -1638,6 +1648,11 @@ fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
     let rows: Vec<(usize, String, String)> = rows.into_iter().filter(|(_, key, _)| header.is_empty() || !in_header(key)).collect();
     // Where each column's values are, row by row.
     let cells: Vec<Vec<String>> = t.cols.iter().map(|(_, k)| rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect()).collect();
+    for ((label, _), paths) in t.cols.iter().zip(&cells) {
+        for p in paths {
+            cx.time_label(label, p);
+        }
+    }
     // A column no row has a value in (a Balatro stake no deck has won at) is left out
     // rather than shown as an empty heading that widens the table.
     let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| cells[ci].iter().any(|p| cx.get(p).is_some())).collect();
@@ -1671,7 +1686,8 @@ fn table_data(ui: &Ui, cx: &GameCtx, s: &Spec, t: &Table) -> Option<TableData> {
         .iter()
         .map(|paths| {
             let paths = || paths.iter().map(String::as_str).filter(|p| !cx.get(p).is_some_and(not_set));
-            cx.choice_width(ui, paths()).unwrap_or_else(|| cx.box_width(ui, paths())).max(64.0)
+            let least = if paths().any(|p| cx.can_edit(p) && play_time::noted(p).is_some()) { TIME_W } else { 64.0 };
+            cx.choice_width(ui, paths()).unwrap_or_else(|| cx.box_width(ui, paths())).max(least)
         })
         .collect();
     let codes = named_by_codes(rows.iter().map(|(_, key, key_name)| row_name(cx, key, key_name)).collect::<Vec<_>>().iter().map(String::as_str));
@@ -1734,7 +1750,23 @@ struct ListData {
 
 /// The places of the values the header card shows, which the rest of the screen leaves out.
 fn header_values(cx: &GameCtx, s: &Spec) -> HashSet<String> {
-    s.tiles.iter().map(|(_, p)| resolve(cx.root, p)).filter(|p| cx.get(p).is_some()).collect()
+    tiles_of(cx.root, s).into_iter().map(|(_, p)| p).collect()
+}
+
+/// The captions and places of the values in the header card that this save has. The play time of
+/// the save belongs there too, unless the save keeps one for each of several slots.
+pub(crate) fn tiles_of(root: &Value, s: &Spec) -> Vec<(&'static str, String)> {
+    let found = |(label, p): &(&'static str, &'static str)| Some((*label, resolve(root, p))).filter(|(_, p)| root.pointer(p).is_some());
+    let mut tiles: Vec<_> = s.tiles.iter().filter_map(found).collect();
+    let is_time = |(label, p): &(&str, String)| play_time::at(root, label, p).is_some() && play_time::caption(label) == "Play time";
+    let mut times: Vec<_> = s.sections.iter().flat_map(|sec| sec.rows).filter_map(found).filter(is_time).collect();
+    let parts: Vec<String> = times.iter().flat_map(|(label, p)| play_time::parts(root, label, p)).collect();
+    times.retain(|(_, p)| !parts.contains(p));
+    times.dedup_by(|a, b| a.1 == b.1);
+    if times.len() == 1 && !tiles.iter().any(is_time) {
+        tiles.append(&mut times);
+    }
+    tiles
 }
 
 fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
@@ -1779,7 +1811,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     // pick by name below, and a table keeps its rows whole.
     let mut once: HashSet<String> = picks.iter().map(|c| resolve(cx.root, c.ptr)).chain(named.iter().map(|c| c.ptr.to_string())).collect();
     once.extend(tables.iter().filter_map(|t| t.as_ref().as_ref()).flat_map(|t| t.in_header.iter().cloned()));
-    let mut tiles: Vec<(&str, String)> = s.tiles.iter().map(|(c, p)| (*c, resolve(cx.root, p))).filter(|(_, p)| cx.get(p).is_some()).collect();
+    let mut tiles = tiles_of(cx.root, s);
+    // The minutes that go with a number of hours are shown beside them.
+    once.extend(s.tiles.iter().chain(s.sections.iter().flat_map(|sec| sec.rows)).flat_map(|(l, p)| play_time::parts(cx.root, l, &resolve(cx.root, p))));
     tiles.retain(|(_, p)| once.insert(p.clone()));
     // A screen shared by several games shows the game the save names.
     let title = match cx.get(&resolve(cx.root, "/Game")) {
@@ -1788,7 +1822,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     };
     hero(ui, accent, &title, &tr_text(s.subtitle), |ui| {
         for (cap, p) in &tiles {
-            cx.tile(ui, &label_text(cap), p, accent);
+            cx.tile(ui, &label_text(cx.time_label(cap, p)), p, accent);
         }
     });
     if !picks.is_empty() {
@@ -1812,7 +1846,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     // A list or a group (upgrades nobody bought yet) is no single value to show.
     let single = |p: &str| cx.get(p).is_some_and(|v| !v.is_object() && !v.is_array());
-    let mut rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (*l, resolve(cx.root, p))).filter(|(_, p)| single(p) && once.insert(p.clone())).collect() };
+    let mut rows_of = |sec: &Section| -> Vec<(&'static str, String)> { sec.rows.iter().map(|(l, p)| (*l, resolve(cx.root, p))).filter(|(_, p)| single(p) && once.insert(p.clone())).map(|(l, p)| (cx.time_label(l, &p), p)).collect() };
     let visible: Vec<(&Section, Vec<(&str, String)>)> = s.sections.iter().map(|sec| (sec, rows_of(sec))).filter(|(_, rows)| !rows.is_empty()).collect();
     columns(ui, 360.0, visible.len(), |ui, k| {
         let (sec, shown) = &visible[k];
@@ -2284,6 +2318,27 @@ pub(crate) mod tests {
         let cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
         assert!(cx.step_together(["/a", "/b", "/year", "/name", "/part", "/on", "/gone"]));
         assert!(!cx.step_together(["/a", "/b", "/gold"]));
+    }
+
+    #[test]
+    fn every_play_time_has_a_unit_the_editor_knows() {
+        for s in all() {
+            let rows = s.tiles.iter().chain(s.sections.iter().flat_map(|sec| sec.rows)).chain(s.tables.iter().flat_map(|t| t.cols));
+            for (label, _) in rows {
+                let named = ["Play time (", "Playing time", "Time played (", "Hours played", "Minutes played", "Seconds played"].iter().any(|n| label.starts_with(n));
+                assert!(!named || play_time::unit(label).is_some(), "{}: {label}", s.name);
+            }
+        }
+    }
+
+    #[test]
+    fn the_play_time_stands_in_the_header() {
+        let s = all().iter().find(|s| s.name == "Supraland").expect("there is a Supraland editor");
+        let root = serde_json::json!({"PlayerCoins": 5, "PlayerGametime": 62314.75});
+        let tiles = tiles_of(&root, s);
+        assert_eq!(tiles.last(), Some(&("Play time (seconds)", "/PlayerGametime".to_string())));
+        let time = play_time::at(&root, tiles[1].0, &tiles[1].1).expect("it is a play time");
+        assert_eq!(play_time::shown(&time, &root, &root["PlayerGametime"]).as_deref(), Some("17 h 18 min"));
     }
 
     #[test]

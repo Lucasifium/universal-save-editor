@@ -21210,8 +21210,8 @@ Play time (frames, 60 a second)
 Play time (ticks)
 = 플레이 시간 (틱)
 
-Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
-= 플레이 시간은 프레임(초당 30)으로 계산됩니다. 스토리 플래그는 기타 줄(고급)에 있습니다.
+The story flags are under Other lines (Advanced).
+= 스토리 플래그는 기타 줄(고급)에 있습니다.
 
 Played
 = 플레이함
@@ -23399,6 +23399,9 @@ Time Trials: times (hundredths of a second, 600000 = no record)
 
 Time alive (seconds)
 = 생존 시간 (초)
+
+Time alive
+= 생존 시간
 
 Time in runs (seconds)
 = 플레이 중 시간 (초)
@@ -28895,20 +28898,11 @@ saved {0}
 {0} difficulty
 = {0} 난이도
 
-{0} h played
-= {0}시간 플레이
-
 {0} hearts
 = 하트 {0}개
 
 {0} hours
 = {0}시간
-
-{0} hours in game
-= 게임 내 {0}시간
-
-{0} hours played
-= {0}시간 플레이
 
 {0} in the party
 = 파티원 {0}명
@@ -28939,9 +28933,6 @@ saved {0}
 
 {0}% complete
 = {0}% 완료
-
-{0}h {1}m played
-= {0}시간 {1}분 플레이
 
 (empty)
 = (비어 있음)
@@ -51735,9 +51726,6 @@ Mastery points: {0}
 {0}: level
 = {0}: 레벨
 
-{0}:{1} played
-= 플레이 시간 {0}:{1}
-
 1 item
 = 아이템 1개
 
@@ -69084,12 +69072,6 @@ Max crafting materials ({0} stack)
 
 {0} heart
 = 하트 {0}개
-
-{0} hour played
-= {0}시간 플레이
-
-{0} hour in game
-= 게임 내 {0}시간
 
 {0} night
 = {0}일 밤

@@ -25,7 +25,7 @@ pub fn green_hell(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(format!("{day}/{month}/{year}{}", hour.map(|h| format!(", {h}:00")).unwrap_or_default())); // i18n-ok
     }
     if played > 0.0 {
-        sub.push(trf("{0} hours played", &[&format!("{:.1}", played / 3600.0)]));
+        sub.push(crate::play_time::played(played));
     }
     hero(ui, accent, "Green Hell", &sub.join("  \u{00B7}  "), |ui| {
         if let Some(d) = cx.int(&format!("{world}/StatDaysSurvived")) {

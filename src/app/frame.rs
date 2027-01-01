@@ -43,6 +43,7 @@ impl App {
         theme::fit_window_margin(ctx);
         window_size::remember(ctx, &mut self.settings);
         self.refresh_changes();
+        crate::play_time::clear();
         crate::widgets::set_plain(match &self.doc {
             Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), content, .. }) => root(content).map_or_else(Vec::new, |r| crate::game_ui::simple::plain_numbers(*i, r)),
             _ => vec![],

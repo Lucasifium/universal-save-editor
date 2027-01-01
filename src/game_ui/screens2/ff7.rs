@@ -20,9 +20,8 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
         .collect();
     let t = tabs(ui, "ff7_slot", &names);
     let base = join("", &slots[t]);
-    let secs = cx.int(&format!("{base}/Play time (seconds)")).unwrap_or(0);
     let loc = cx.text(&format!("{base}/Location")).unwrap_or_default();
-    hero(ui, accent, "Final Fantasy VII", &format!("{loc}  \u{00B7}  {}", trf("{0} played", &[&format!("{}:{:02}", secs / 3600, secs / 60 % 60)])), |ui| {
+    hero(ui, accent, "Final Fantasy VII", &loc, |ui| {
         cx.tile(ui, "Gil", &format!("{base}/Gil"), accent);
         cx.tile(ui, "GP", &format!("{base}/GP"), accent);
         cx.tile(ui, "Play time (seconds)", &format!("{base}/Play time (seconds)"), accent);

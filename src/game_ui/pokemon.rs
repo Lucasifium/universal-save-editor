@@ -30,7 +30,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let time: Vec<i64> = ["hours", "minutes"].iter().filter_map(|u| cx.int(&format!("/Trainer/Play time ({u})"))).collect();
     if let [h, m] = time[..] {
-        sub.push(crate::i18n::trf("{0} played", &[&format!("{h}:{m:02}")]));
+        sub.push(crate::play_time::played((h * 3600 + m * 60) as f64));
     }
     if let Some(k) = cx.tree.map(|t| t.kind_name.clone()) {
         sub.push(k);

@@ -185,7 +185,7 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         }
         // Stored like "0d.2h.13m.0 days.2 hours.13 minutes".
         if let Some(t) = cx.text("/Save/Play time") {
-            fact(ui, "Play time", &t.split_whitespace().next().unwrap_or("").split('.').take(3).collect::<Vec<_>>().join(" "), accent);
+            fact(ui, "Play time", &crate::play_time::rewrite(&t.split_whitespace().next().unwrap_or("").split('.').take(3).collect::<Vec<_>>().join(" ")), accent);
         }
         if cx.get("/Gold").is_some() {
             cx.tile(ui, "Gold", "/Gold", accent);
@@ -308,7 +308,7 @@ pub fn hades(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     let facts: Vec<(&str, String)> = [
-        ("Play time", cx.num("/GameState/GameplayTime").map(|s| trf("{0} hours", &[&format!("{:.1}", s / 3600.0)]))),
+        ("Play time", cx.num("/GameState/GameplayTime").map(crate::play_time::text)),
         ("Deepest run", cx.int("/GameState/HighestRunDepthCache").map(|n| trf("{0} rooms", &[&n]))),
         ("Last killed by", cx.text("/GameState/CauseOfDeathDisplay").or_else(|| cx.text("/GameState/CauseOfDeath"))),
         ("Weapon", cx.text("/GameState/PrimaryWeaponName").map(|w| words(w.trim_start_matches("Weapon")))),
@@ -768,7 +768,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(trf("{0}% complete", &[&c]));
     }
     if let Some(t) = cx.num(&join(p, "playTime")) {
-        sub.push(trf("{0} hours", &[&format!("{:.1}", t / 3600.0)]));
+        sub.push(crate::play_time::played(t));
     }
     if cx.int(&join(p, "permadeathMode")).is_some_and(|m| m > 0) {
         sub.push(tr("Steel Soul").into());
@@ -1167,7 +1167,7 @@ pub fn onimusha(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(p);
     }
     if let Some(time) = parts.get(1) {
-        sub.push(trf("{0} played", &[&time.trim_start_matches('0').trim_start_matches(':')]));
+        sub.push(trf("{0} played", &[&crate::play_time::rewrite(time)]));
     }
     if let Some(diff) = parts.get(2).filter(|x| !x.is_empty()) {
         sub.push(trf("{0} difficulty", &[&diff]));
@@ -1563,7 +1563,7 @@ pub fn subnautica(ui: &mut Ui, cx: &mut GameCtx) {
     let secs = cx.num("/gameTime").unwrap_or(0.0);
     let title = if cx.get("/userName").is_some() { "Subnautica: Below Zero" } else { "Subnautica" };
     let name = MODES.get(mode as usize).copied().unwrap_or("Custom");
-    hero(ui, accent, title, &format!("{}  \u{00B7}  {}", trf("{0} mode", &[&crate::i18n::tr_any(name)]), trf("{0} hours in game", &[&format!("{:.1}", secs / 3600.0)])), |ui| {
+    hero(ui, accent, title, &format!("{}  \u{00B7}  {}", trf("{0} mode", &[&crate::i18n::tr_any(name)]), crate::play_time::played(secs)), |ui| {
         fact(ui, "Game mode", name, accent);
     });
     panel(ui, "Game mode", |ui| {

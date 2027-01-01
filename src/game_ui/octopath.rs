@@ -18,7 +18,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let root = cx.root;
     let money = ot::ptr(root, "", "PlayerBackpack").and_then(|b| ot::ptr(root, &b, "Money"));
     let secs = ot::ptr(root, "", "GamePlaySecond").and_then(|p| cx.int(&p));
-    let sub = secs.map_or_else(String::new, |s| trf("{0} played", &[&format!("{}:{:02}", s / 3600, s / 60 % 60)]));
+    let sub = secs.map_or_else(String::new, |s| crate::play_time::played(s as f64));
     // Octopath Traveler II's first traveller is a fact of the save, so it sits in the header card
     // with the money (it was drawn under the panels, so it showed on every tab).
     let started = ot::ptr(root, "", "FirstSelectCharacterID").and_then(|p| cx.int(&p)).filter(|_| !first).and_then(|n| ot::character(&kind, n));

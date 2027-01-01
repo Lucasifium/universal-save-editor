@@ -21201,8 +21201,8 @@ Play time (frames, 60 a second)
 Play time (ticks)
 = 遊戲時間（刻）
 
-Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
-= 遊戲時間以幀計（每秒 30 幀）。劇情標記在「其他行（高階）」下。
+The story flags are under Other lines (Advanced).
+= 劇情標記在「其他行（高階）」下。
 
 Played
 = 已遊玩
@@ -23402,6 +23402,9 @@ Time Trials: times (hundredths of a second, 600000 = no record)
 
 Time alive (seconds)
 = 存活時間（秒）
+
+Time alive
+= 存活時間
 
 Time in runs (seconds)
 = 對局時間（秒）
@@ -28898,20 +28901,11 @@ saved {0}
 {0} difficulty
 = 難度 {0}
 
-{0} h played
-= 已遊玩 {0} 小時
-
 {0} hearts
 = {0} 顆心
 
 {0} hours
 = {0} 小時
-
-{0} hours in game
-= 遊戲內 {0} 小時
-
-{0} hours played
-= 已遊玩 {0} 小時
 
 {0} in the party
 = 隊伍中 {0} 人
@@ -28942,9 +28936,6 @@ saved {0}
 
 {0}% complete
 = 完成度 {0}%
-
-{0}h {1}m played
-= 已遊玩 {0} 小時 {1} 分
 
 (empty)
 = （空）
@@ -51735,9 +51726,6 @@ Mastery points: {0}
 {0}: level
 = {0}：等級
 
-{0}:{1} played
-= 已玩 {0}:{1}
-
 1 item
 = 1 件物品
 
@@ -69118,12 +69106,6 @@ Max crafting materials ({0} stack)
 
 {0} heart
 = {0} 顆心
-
-{0} hour played
-= 已遊玩 {0} 小時
-
-{0} hour in game
-= 遊戲內 {0} 小時
 
 {0} night
 = {0} 夜

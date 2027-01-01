@@ -244,6 +244,7 @@ mod yakuza7;
 mod zomboid;
 
 use crate::i18n::{tr, tr_any, trf};
+use crate::play_time;
 pub(crate) use crate::tree::child as join;
 use crate::theme;
 use crate::tree::TreeDoc;
@@ -1391,7 +1392,7 @@ impl GameCtx<'_> {
 
     /// Whether the number at `p` is typed rather than stepped, or may grow to where it is.
     fn past_steps(&self, p: &str) -> bool {
-        let Some(v) = self.get(p).filter(|_| self.can_edit(p)) else { return false };
+        let Some(v) = self.get(p).filter(|_| self.can_edit(p) && play_time::noted(p).is_none()) else { return false };
         match v {
             Value::Number(n) if n.is_f64() => false,
             Value::Number(_) if simple::picks::at(p, v, self.root).is_some() => false,
@@ -1413,12 +1414,13 @@ impl GameCtx<'_> {
             .into_iter()
             .filter(|p| !self.can_edit(p))
             .filter_map(|p| match self.get(p)? {
+                v if play_time::noted(p).is_some() => play_time::shown(&play_time::noted(p)?, self.root, v),
                 Value::Number(n) => Some(widgets::number_shown(n)),
                 Value::Object(_) | Value::Array(_) => None,
                 v => Some(widgets::display(v)),
             })
             .collect();
-        texts.into_iter().map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x)).fold(0.0, f32::max).min(400.0)
+        texts.into_iter().map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x + widgets::LOCK_W)).fold(0.0, f32::max).min(400.0)
     }
 
     /// The number `text` at `p` stands for, when the save wrote it with an exponent. Once edited
@@ -1436,6 +1438,51 @@ impl GameCtx<'_> {
     }
 
     fn editor_as(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool, yes_no: bool) {
+        match play_time::noted(p) {
+            Some(time) => self.time_editor(ui, p, width, name, copyable, &time),
+            None => self.own_editor(ui, p, width, name, copyable, yes_no),
+        }
+    }
+
+    /// The editor of a play time: its hours and its minutes, whatever the save counts in.
+    fn time_editor(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool, time: &play_time::Time) {
+        let Some(v) = self.get(p).cloned() else { return };
+        let name_opt = Some(name).filter(|n| copyable && !n.is_empty());
+        let mut opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: name_opt, spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true, most: self.most(p) };
+        let out = match time {
+            play_time::Time::Clock(m) if self.can_edit(p) => {
+                let places = [p, m.as_str()];
+                ui.horizontal(|ui| {
+                    widgets::time_boxes(ui, |ui, i| {
+                        widgets::compact(|| self.own_editor(ui, places[i], [44.0, 32.0][i], name, copyable, false));
+                        true
+                    });
+                });
+                return;
+            }
+            play_time::Time::Count(per) if self.can_edit(p) => {
+                if self.modified(p) {
+                    note_edited(ui);
+                }
+                #[cfg(test)]
+                crate::layout_check::note_editor(p);
+                ui.push_id(("play_time", p), |ui| ui.horizontal(|ui| widgets::time_editor(ui, p, &v, *per, &opts)).inner).inner
+            }
+            _ => {
+                let Some(shown) = play_time::shown(time, self.root, &v) else { return };
+                opts.reset_button = false;
+                widgets::value_editor_ex(ui, p, &Value::String(shown), false, width, &opts)
+            }
+        };
+        if out.go_to_tree {
+            ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new(SHOW_IN_TREE), p.to_string()));
+        }
+        if let Some(v) = out.edit {
+            self.set(p, v);
+        }
+    }
+
+    fn own_editor(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool, yes_no: bool) {
         let Some(v) = self.get(p).cloned() else { return };
         if self.modified(p) {
             note_edited(ui);
@@ -1547,6 +1594,7 @@ impl GameCtx<'_> {
         if self.get(p).is_none() {
             return;
         }
+        let label = self.time_label(label, p);
         self.label(ui, label, p);
         ui.horizontal(|ui| self.editor_named(ui, p, width, tr_any(label)));
         ui.end_row();
@@ -1554,7 +1602,13 @@ impl GameCtx<'_> {
 
     /// "Label [editor]" with the label cut to `label_w`, so columns of them line up.
     pub fn row_fixed(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
-        self.row_fixed_as_is(ui, tr_any(label), p, label_w, width);
+        self.row_fixed_as_is(ui, tr_any(self.time_label(label, p)), p, label_w, width);
+    }
+
+    /// The caption of the value at `p`: a play time is captioned without the unit the save counts
+    /// in, as it is shown in hours and minutes.
+    pub fn time_label<'l>(&self, label: &'l str, p: &str) -> &'l str {
+        play_time::note(self.root, label, p).unwrap_or(label)
     }
 
     /// `row_fixed` for a name that is never translated.
@@ -1587,7 +1641,7 @@ impl GameCtx<'_> {
 
     /// A field's label, orange when it was changed.
     pub fn label(&self, ui: &mut Ui, label: &str, p: &str) {
-        self.label_as_is(ui, tr_any(label), p);
+        self.label_as_is(ui, tr_any(self.time_label(label, p)), p);
     }
 
     /// `label` for a name that is never translated (an item's name from the game).
@@ -1609,7 +1663,11 @@ impl GameCtx<'_> {
         if self.get(p).is_none() {
             return;
         }
-        note_tile(ui, caption);
+        let caption = self.time_label(caption, p);
+        let time = play_time::noted(p).filter(|_| self.can_edit(p));
+        if caption == "Play time" || play_time::noted(p).is_some() {
+            note_time(ui);
+        }
         let caption = tr_any(caption);
         let modified = self.modified(p);
         // Long numbers (money in the trillions) get a wider tile instead of being cut off.
@@ -1624,12 +1682,13 @@ impl GameCtx<'_> {
             d.insert_temp(egui::Id::new(HERO_BIG), (before, now || past));
             Some(before)
         });
-        let steps = !apart.unwrap_or(past) && self.get(p).is_some_and(widgets::steps) && self.can_edit(p);
+        let steps = time.is_none() && !apart.unwrap_or(past) && self.get(p).is_some_and(widgets::steps) && self.can_edit(p);
         // The limit after the box ("/ 99") needs room as well.
-        let cap = self.get(p).filter(|v| v.is_number() && self.can_edit(p) && ui.ctx().screen_rect().width() >= 520.0).and_then(|v| widgets::cap_shown(self.tree, p, self.most(p)).filter(|(hi, _)| v.as_f64() <= hi.as_f64()));
+        let cap = self.get(p).filter(|v| time.is_none() && v.is_number() && self.can_edit(p) && ui.ctx().screen_rect().width() >= 520.0).and_then(|v| widgets::cap_shown(self.tree, p, self.most(p)).filter(|(hi, _)| v.as_f64() <= hi.as_f64()));
         let cap_w = cap.map_or(0.0, |(_, text)| ui.fonts(|f| f.layout_no_wrap(format!("/ {text}"), crate::theme::font(crate::theme::size::PANEL), Color32::WHITE).size().x) + 16.0);
         let whole = self.get(p).is_some_and(|v| v.as_i64().is_some() || v.as_u64().is_some());
         let after = cap_w + if steps { 76.0 } else { 8.0 };
+        let need = if time.is_some() { need.max(150.0) } else { need };
         tile_frame_min(ui, accent, modified, need + after, |ui| {
             let r = ui.add(egui::Label::new(RichText::new(caption).size(crate::theme::size::CAPTION).color(caption_color(ui))).truncate());
             find_mark(ui, r.rect, caption);
@@ -1660,6 +1719,8 @@ impl GameCtx<'_> {
     pub fn value_grid<L: AsRef<str>, P: AsRef<str>>(&mut self, ui: &mut Ui, id: impl std::hash::Hash + Copy, rows: &[(L, P, f32)]) {
         let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p, w)| (l.as_ref(), p.as_ref(), *w)).filter(|(_, p, _)| self.get(p).is_some()).collect();
         let widest = rows.iter().map(|r| r.2).fold(0.0, f32::max);
+        let parts: HashSet<String> = rows.iter().flat_map(|(l, p, _)| play_time::parts(self.root, l, p)).collect();
+        let rows: Vec<(&str, &str, f32)> = rows.into_iter().filter(|r| !parts.contains(r.1)).map(|(l, p, w)| (self.time_label(l, p), p, w)).collect();
         let steps = self.step_together(rows.iter().map(|r| r.1));
         row_columns(ui, (widest + 12.0 + 84.0 + 110.0).max(360.0), rows.len(), |ui, range, col| {
             // A long label is held to the room left of its box (and −/+) and wraps: on a phone it went
@@ -1862,10 +1923,10 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     // A screen whose tiles already show the play time doesn't get it twice (known from the
     // frame before, as the tiles are drawn after the title).
     let tiles_have_time = ui.ctx().data(|d| d.get_temp::<bool>(egui::Id::new(HERO_TIME))).unwrap_or(false);
-    let play_time = tr("Play time");
-    let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == play_time)).collect();
-    // The play time shown at the right isn't repeated in the subtitle ("5.9 hours played").
-    let subtitle = if facts.iter().any(|(c, _, _)| *c == play_time) { without_hours_played(subtitle) } else { subtitle.to_string() };
+    let time_caption = tr("Play time");
+    let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == time_caption)).collect();
+    // The play time shown at the right isn't repeated in the subtitle ("15 h 17 min played").
+    let subtitle = if facts.iter().any(|(c, _, _)| *c == time_caption) { play_time::left_out(&subtitle) } else { subtitle.to_string() };
     // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one or a
     // full sentence describes the screen, easier to read in the normal text colour.
     let long_subtitle = subtitle.chars().count() > 120 || subtitle.trim_end().ends_with(['.', '\u{3002}']);
@@ -1975,17 +2036,6 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     ui.add_space(10.0);
 }
 
-/// `subtitle` without its "N hours played" part (parts are joined with a middle dot).
-fn without_hours_played(subtitle: &str) -> String {
-    let pattern = tr("{0} hours played");
-    let Some((before, after)) = pattern.split_once("{0}") else { return subtitle.to_string() };
-    let hours = |p: &str| {
-        let p = p.trim();
-        p.strip_prefix(before).and_then(|r| r.strip_suffix(after)).is_some_and(|n| !n.is_empty() && n.chars().all(|c| c.is_ascii_digit() || matches!(c, '.' | ',')))
-    };
-    subtitle.split("  \u{00B7}  ").filter(|p| !hours(p)).collect::<Vec<_>>().join("  \u{00B7}  ")
-}
-
 /// How many bytes at the start of every tab's title are the same words before a colon
 /// ("Harmony of Dissonance: Slot 1", "Harmony of Dissonance: Inventory").
 pub fn shared_start<'a>(mut titles: impl Iterator<Item = &'a str> + Clone) -> usize {
@@ -2089,15 +2139,13 @@ const HERO_TIME: &str = "game_hero_time";
 /// Whether any tile of the header card is too big for −/+ (last frame, and this frame so far).
 const HERO_BIG: &str = "game_hero_big";
 
-/// Notes that a header tile captioned `caption` (in English) was drawn.
-fn note_tile(ui: &Ui, caption: &str) {
-    if caption.starts_with("Play time") || caption.contains("played") {
-        ui.ctx().data_mut(|d| {
-            if d.get_temp::<bool>(egui::Id::new(HERO_TIME_NOW)).is_some() {
-                d.insert_temp(egui::Id::new(HERO_TIME_NOW), true);
-            }
-        });
-    }
+/// Notes that a header tile with the play time was drawn.
+fn note_time(ui: &Ui) {
+    ui.ctx().data_mut(|d| {
+        if d.get_temp::<bool>(egui::Id::new(HERO_TIME_NOW)).is_some() {
+            d.insert_temp(egui::Id::new(HERO_TIME_NOW), true);
+        }
+    });
 }
 
 pub fn tile_frame(ui: &mut Ui, accent: Color32, modified: bool, add: impl FnOnce(&mut Ui)) {
@@ -2148,7 +2196,9 @@ pub(crate) fn keys(cx: &GameCtx, base: &str) -> Vec<String> {
 
 /// A read-only figure in the same style as `tile`.
 pub fn fact(ui: &mut Ui, caption: &str, value: &str, accent: Color32) {
-    note_tile(ui, caption);
+    if caption == "Play time" {
+        note_time(ui);
+    }
     let caption = tr_any(caption);
     tile_frame(ui, accent, false, |ui| {
         let r = ui.add(egui::Label::new(RichText::new(caption).size(crate::theme::size::CAPTION).color(caption_color(ui))).truncate());
@@ -2964,15 +3014,6 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
 
 #[cfg(test)]
 mod hero_subtitle_tests {
-    #[test]
-    fn hours_played_leaves_when_a_tile_shows_play_time() {
-        crate::i18n::set(Some("en"));
-        let dot = "  \u{00B7}  ";
-        assert_eq!(super::without_hours_played(&format!("Classic character{dot}5.9 hours played")), "Classic character");
-        assert_eq!(super::without_hours_played(&format!("Day 3{dot}12 hours played{dot}Hard")), format!("Day 3{dot}Hard"));
-        // Only a number of hours goes; other text that merely ends the same way stays.
-        assert_eq!(super::without_hours_played("Many hours played"), "Many hours played");
-    }
 }
 
 #[cfg(test)]

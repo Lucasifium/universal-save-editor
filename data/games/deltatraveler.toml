@@ -15,7 +15,7 @@ rows = [
     ["Name", "/name"],
     ["Gold", "/gold"],
     ["EXP", "/exp"],
-    ["Play time", "/playTime"],
+    ["Play time (seconds)", "/playTime"],
     ["Zone", "/zone"],
     ["Deaths", "/deaths"],
     ["Susie in party", "/susieActive"],

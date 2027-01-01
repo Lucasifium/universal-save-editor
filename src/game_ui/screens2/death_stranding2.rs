@@ -9,7 +9,7 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
         sub.push(format!("{}{}", trf("Day {0}", &[&d]), cx.text("/Save/Time of day").map(|t| format!(", {}", crate::i18n::tr_any(&t))).unwrap_or_default()));
     }
     if let Some(t) = cx.text("/Save/Play time") {
-        sub.push(trf("{0} played", &[&t]));
+        sub.push(trf("{0} played", &[&crate::play_time::rewrite(&t)]));
     }
     hero(ui, accent, "Death Stranding 2", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Likes from NPCs", "/Likes/From NPCs", accent);

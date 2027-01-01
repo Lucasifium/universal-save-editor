@@ -21210,8 +21210,8 @@ Play time (frames, 60 a second)
 Play time (ticks)
 = Tempo di gioco (tick)
 
-Play time counts frames (30 a second). The story flags are under Other lines (Advanced).
-= Il tempo di gioco conta i fotogrammi (30 al secondo). I flag della storia si trovano in Altre righe (Avanzate).
+The story flags are under Other lines (Advanced).
+= I flag della storia si trovano in Altre righe (Avanzate).
 
 Played
 = Giocato
@@ -23399,6 +23399,9 @@ Time Trials: times (hundredths of a second, 600000 = no record)
 
 Time alive (seconds)
 = Tempo in vita (secondi)
+
+Time alive
+= Tempo in vita
 
 Time in runs (seconds)
 = Tempo nelle partite (secondi)
@@ -28895,20 +28898,11 @@ saved {0}
 {0} difficulty
 = Difficoltà {0}
 
-{0} h played
-= {0} h di gioco
-
 {0} hearts
 = {0} cuori
 
 {0} hours
 = {0} ore
-
-{0} hours in game
-= {0} ore di gioco
-
-{0} hours played
-= {0} ore giocate
 
 {0} in the party
 = {0} nel gruppo
@@ -28939,9 +28933,6 @@ saved {0}
 
 {0}% complete
 = {0}% completato
-
-{0}h {1}m played
-= {0}h {1}m di gioco
 
 (empty)
 = (vuoto)
@@ -51735,9 +51726,6 @@ Mastery points: {0}
 {0}: level
 = {0}: livello
 
-{0}:{1} played
-= {0}:{1} di gioco
-
 1 item
 = 1 oggetto
 
@@ -69120,12 +69108,6 @@ Max crafting materials ({0} stack)
 
 {0} heart
 = {0} cuore
-
-{0} hour played
-= {0} ora giocata
-
-{0} hour in game
-= {0} ora di gioco
 
 {0} night
 = {0} notte
