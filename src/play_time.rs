@@ -49,7 +49,7 @@ pub fn unit(label: &str) -> Option<f64> {
 /// A time named after something else, such as a level, keeps its name.
 pub fn caption(label: &str) -> &str {
     if label.starts_with("Time alive") {
-        "Time alive"
+        crate::i18n::tx("Time alive")
     } else if unit(label).is_some() || NAMES.contains(&label) {
         "Play time"
     } else {

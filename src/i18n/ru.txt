@@ -21210,6 +21210,9 @@ Platform
 Play time (frames, 60 a second)
 = Время игры (кадры, 60 в секунду)
 
+Play time (frames, 30 a second)
+= Время игры (кадры, 30 в секунду)
+
 Play time (ticks)
 = Время игры (тики)
 
@@ -28903,9 +28906,6 @@ saved {0}
 
 {0} hearts
 = Сердец: {0}
-
-{0} hours
-= Часов: {0}
 
 {0} in the party
 = В отряде: {0}

@@ -21207,6 +21207,9 @@ Platform
 Play time (frames, 60 a second)
 = Czas gry (klatki, 60 na sekundę)
 
+Play time (frames, 30 a second)
+= Czas gry (klatki, 30 na sekundę)
+
 Play time (ticks)
 = Czas gry (tyknięcia)
 
@@ -28900,9 +28903,6 @@ saved {0}
 
 {0} hearts
 = {0} serc
-
-{0} hours
-= {0} godz.
 
 {0} in the party
 = {0} w drużynie

@@ -1455,7 +1455,7 @@ impl GameCtx<'_> {
                 ui.horizontal(|ui| {
                     widgets::time_boxes(ui, |ui, i| {
                         let before = self.edits.len();
-                        widgets::compact(|| self.own_editor(ui, places[i], [44.0, 32.0][i], name, copyable, false));
+                        widgets::compact(|| self.own_editor(ui, places[i], widgets::TIME_BOXES[i], name, copyable, false));
                         // The hours are in the other box.
                         for (_, v) in self.edits[before..].iter_mut().filter(|(at, v)| at == m && v.as_f64() > Some(59.0)) {
                             *v = Value::from(59);
@@ -1694,8 +1694,8 @@ impl GameCtx<'_> {
         let cap_w = cap.map_or(0.0, |(_, text)| ui.fonts(|f| f.layout_no_wrap(format!("/ {text}"), crate::theme::font(crate::theme::size::PANEL), Color32::WHITE).size().x) + 16.0);
         let whole = self.get(p).is_some_and(|v| v.as_i64().is_some() || v.as_u64().is_some());
         let after = cap_w + if steps { 76.0 } else { 8.0 };
-        let need = if time.is_some() { need.max(150.0) } else { need };
-        tile_frame_min(ui, accent, modified, need + after, |ui| {
+        let need = if time.is_some() { widgets::time_width(ui) + if modified { 30.0 } else { 0.0 } } else { need };
+        tile_frame_in(ui, accent, modified, need + after, time.is_some(), |ui| {
             let r = ui.add(egui::Label::new(RichText::new(caption).size(crate::theme::size::CAPTION).color(caption_color(ui))).truncate());
             find_mark(ui, r.rect, caption);
             ui.horizontal(|ui| {
@@ -2160,24 +2160,32 @@ pub fn tile_frame(ui: &mut Ui, accent: Color32, modified: bool, add: impl FnOnce
 
 /// A tile at least `min` wide inside (when the row has room).
 pub fn tile_frame_min(ui: &mut Ui, accent: Color32, modified: bool, min: f32, add: impl FnOnce(&mut Ui)) {
+    tile_frame_in(ui, accent, modified, min, false, add)
+}
+
+/// `tile_frame_min`, with a tile whose parts can't be made narrower (`firm`) on a phone row of its
+/// own when half of one is too little.
+fn tile_frame_in(ui: &mut Ui, accent: Color32, modified: bool, min: f32, firm: bool, add: impl FnOnce(&mut Ui)) {
     let accent = accent_of(ui, accent);
     // At least two tiles per row, even on a phone.
     let row = ui.max_rect().width();
     let half = (row / 2.0 - 30.0).max(110.0);
     // On a phone a tile that would want more than half the row still takes half: its box is
     // narrower and scrolls, rather than every tile below it getting a row of its own.
-    let min = if ui.ctx().screen_rect().width() < 640.0 { min.min(half) } else { min };
+    let phone = ui.ctx().screen_rect().width() < 640.0;
+    let own_row = firm && phone && min > half;
+    let min = if phone { min.min(half) } else { min };
     let mut tile_w = TILE_W.max(min).min(half.max(min.min(row - 40.0)));
     // On a phone tiles sit two to a row; the last of an odd number would leave half a row
     // blank, so it takes the width of both.
-    let phone = ui.ctx().screen_rect().width() < 640.0;
     let id = egui::Id::new(HERO_TILES);
     let place = ui.ctx().data_mut(|d| {
         let at = d.get_temp::<(usize, usize)>(id)?;
-        d.insert_temp(id, (at.0, at.1 + 1));
+        // A tile with a row of its own stands for two, and ends the row before it.
+        d.insert_temp(id, (at.0, if own_row { at.1.next_multiple_of(2) + 2 } else { at.1 + 1 }));
         Some(at)
     });
-    if phone && place.is_some_and(|(total, i)| total % 2 == 1 && i + 1 == total) && tile_w <= half {
+    if phone && (own_row || place.is_some_and(|(total, i)| total % 2 == 1 && i + 1 == total)) && tile_w <= half {
         tile_w = tile_w * 2.0 + 20.0 + ui.spacing().item_spacing.x;
     }
     // Tiles flow in rows; start a new row when this one is full (frames can't wrap by themselves).

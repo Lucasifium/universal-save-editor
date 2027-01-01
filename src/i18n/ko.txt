@@ -21207,6 +21207,9 @@ Platform
 Play time (frames, 60 a second)
 = 플레이 시간 (프레임, 초당 60)
 
+Play time (frames, 30 a second)
+= 플레이 시간 (프레임, 초당 30)
+
 Play time (ticks)
 = 플레이 시간 (틱)
 
@@ -28900,9 +28903,6 @@ saved {0}
 
 {0} hearts
 = 하트 {0}개
-
-{0} hours
-= {0}시간
 
 {0} in the party
 = 파티원 {0}명

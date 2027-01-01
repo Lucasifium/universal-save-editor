@@ -28,8 +28,6 @@ pub(super) const ONE: &[(&str, usize, &str)] = &[
     (tx("{0} cinematics seen"), 0, tx("{0} cinematic seen")),
     (tx("{0} colonists"), 0, tx("{0} colonist")),
     (tx("{0} hearts"), 0, tx("{0} heart")),
-    (tx("{0} hours played"), 0, tx("{0} hour played")),
-    (tx("{0} hours in game"), 0, tx("{0} hour in game")),
     (tx("{0} nights"), 0, tx("{0} night")),
     (tx("{0} objects scanned"), 0, tx("{0} object scanned")),
     (tx("{0} radio messages heard"), 0, tx("{0} radio message heard")),

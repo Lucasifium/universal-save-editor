@@ -21198,6 +21198,9 @@ Platform
 Play time (frames, 60 a second)
 = プレイ時間（フレーム、毎秒60）
 
+Play time (frames, 30 a second)
+= プレイ時間（フレーム、毎秒30）
+
 Play time (ticks)
 = プレイ時間（ティック）
 
@@ -28909,9 +28912,6 @@ saved {0}
 
 {0} hearts
 = ハート {0}
-
-{0} hours
-= {0} 時間
 
 {0} in the party
 = パーティー {0} 人

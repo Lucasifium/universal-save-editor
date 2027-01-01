@@ -21198,6 +21198,9 @@ Platform
 Play time (frames, 60 a second)
 = 游戏时间（帧，每秒 60 帧）
 
+Play time (frames, 30 a second)
+= 游戏时间（帧，每秒 30 帧）
+
 Play time (ticks)
 = 游戏时间（刻）
 
@@ -28909,9 +28912,6 @@ saved {0}
 
 {0} hearts
 = {0} 颗心
-
-{0} hours
-= {0} 小时
 
 {0} in the party
 = 队伍中 {0} 人

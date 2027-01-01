@@ -21198,6 +21198,9 @@ Platform
 Play time (frames, 60 a second)
 = 遊戲時間（幀，每秒 60 幀）
 
+Play time (frames, 30 a second)
+= 遊戲時間（幀，每秒 30 幀）
+
 Play time (ticks)
 = 遊戲時間（刻）
 
@@ -28903,9 +28906,6 @@ saved {0}
 
 {0} hearts
 = {0} 顆心
-
-{0} hours
-= {0} 小時
 
 {0} in the party
 = 隊伍中 {0} 人

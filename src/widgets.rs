@@ -728,7 +728,7 @@ pub fn time_editor(ui: &mut Ui, id_src: &str, v: &Value, per: f64, opts: &EditOp
     let (hours, mins) = crate::play_time::split(v.as_f64().unwrap_or(0.0), per);
     let range = range_of(opts, id_src, v);
     let most = range.as_ref().and_then(|(_, hi)| hi.as_f64()).map_or(1e9, |hi| (hi * per).min(1e9));
-    let parts = [(hours, 60, 44.0, (most / 3600.0) as i64, "h"), (mins, 1, 32.0, 59, "m")];
+    let parts = [(hours, 60, TIME_BOXES[0], (most / 3600.0) as i64, "h"), (mins, 1, TIME_BOXES[1], 59, "m")];
     let parts = if crate::play_time::hours_only(v, per) { &parts[..1] } else { &parts[..] };
     time_boxes(ui, |ui, i| {
         let Some(&(n, weight, width, most, id)) = parts.get(i) else { return false };
@@ -746,6 +746,17 @@ pub fn time_editor(ui: &mut Ui, id_src: &str, v: &Value, per: f64, opts: &EditOp
         out.edit = reset_button(ui, id_src, v, true, opts);
     }
     out
+}
+
+/// How wide the boxes of the hours and of the minutes are.
+pub const TIME_BOXES: [f32; 2] = [44.0, 32.0];
+
+/// The width `time_boxes` takes with boxes of `TIME_BOXES`.
+pub fn time_width(ui: &Ui) -> f32 {
+    let font = ui.style().override_font_id.clone().unwrap_or_else(|| theme::font(theme::size::PANEL));
+    let words: f32 = crate::play_time::words().into_iter().filter(|w| !w.is_empty()).map(|w| ui.fonts(|f| f.layout_no_wrap(w, font.clone(), Color32::WHITE).size().x) + 4.0).sum();
+    // Each box has a margin inside its edge on both sides.
+    words + TIME_BOXES[0] + TIME_BOXES[1] + 4.0 + 20.0
 }
 
 /// Draws the box of the hours (0) and of the minutes (1) with this language's words around them.

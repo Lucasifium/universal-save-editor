@@ -21210,6 +21210,9 @@ Platform
 Play time (frames, 60 a second)
 = Oynama süresi (kare, saniyede 60)
 
+Play time (frames, 30 a second)
+= Oynama süresi (kare, saniyede 30)
+
 Play time (ticks)
 = Oynama süresi (tik)
 
@@ -28903,9 +28906,6 @@ saved {0}
 
 {0} hearts
 = {0} kalp
-
-{0} hours
-= {0} saat
 
 {0} in the party
 = takımda {0}

@@ -21225,6 +21225,9 @@ Platform
 Play time (frames, 60 a second)
 = Tempo de jogo (quadros, 60 por segundo)
 
+Play time (frames, 30 a second)
+= Tempo de jogo (quadros, 30 por segundo)
+
 Play time (ticks)
 = Tempo de jogo (ticks)
 
@@ -28906,9 +28909,6 @@ saved {0}
 
 {0} hearts
 = {0} corações
-
-{0} hours
-= {0} horas
 
 {0} in the party
 = {0} no grupo

@@ -1070,7 +1070,7 @@ pub(super) const DMC1: Spec = Spec {
             path: "",
             name: &[],
             only: DMC1_SLOTS,
-            cols: &[("Red orbs", "/Orbs/Red orbs"), ("Yellow orbs", "/Orbs/Yellow orbs"), ("Purchased blue orbs", "/Orbs/Purchased blue orbs"), ("Blue orb fragments", "/Orbs/Blue orb fragments"), ("Purchased purple orbs", "/Orbs/Purchased purple orbs"), ("Play time (frames, 60 per second)", "/Play time (frames, 60 per second)")],
+            cols: &[("Red orbs", "/Orbs/Red orbs"), ("Yellow orbs", "/Orbs/Yellow orbs"), ("Purchased blue orbs", "/Orbs/Purchased blue orbs"), ("Blue orb fragments", "/Orbs/Blue orb fragments"), ("Purchased purple orbs", "/Orbs/Purchased purple orbs"), ("Play time (frames, 60 a second)", "/Play time (frames, 60 per second)")],
             names: &[],
         },
         Table {
