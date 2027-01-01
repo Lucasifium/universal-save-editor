@@ -67,6 +67,10 @@ cols = [["Level", "/Level"]]        # editable columns: [heading, pointer inside
 #                                   #   ["#", "Level {0}"] all rows with only a number
 ```
 
+A play time is shown in hours and minutes when its label says what the save counts: "Play time (seconds)", also
+minutes, hours, milliseconds, microseconds, ticks (100 nanoseconds) or "frames, 60 a second". The unit isn't shown.
+One play time in the rows moves to the top of the screen by itself.
+
 ### Values with names
 
 ```toml

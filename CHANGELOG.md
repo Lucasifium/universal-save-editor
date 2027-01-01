@@ -6,6 +6,8 @@
 - The reminder to close the game now appears once, when you save, instead of at the top of every game.
 - Numbers from 1,000 up have their digits grouped everywhere. Years stay as they are.
 - In a list, either every number has − and + buttons or none has, and the filter box appears only on lists of 15 rows or more.
+- Play time reads the same in every game, such as 15 h 17 min, and is changed in hours and minutes instead of seconds or frames.
+- Values that can't be changed have a small lock next to them. Point at the lock, or tap it, to see why.
 
 ## 1.2.2
 

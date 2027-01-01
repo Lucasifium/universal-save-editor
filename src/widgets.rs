@@ -813,10 +813,11 @@ pub fn read_only(ui: &mut Ui, text: &str, why: &str) -> Response {
     let r = ui
         .horizontal(|ui| {
             ui.spacing_mut().item_spacing.x = 4.0;
-            let (lock, _) = ui.allocate_exact_size(egui::vec2(LOCK_W - 4.0, 12.0), egui::Sense::hover());
+            let (lock, mark) = ui.allocate_exact_size(egui::vec2(LOCK_W - 4.0, 12.0), egui::Sense::hover());
             paint_lock(ui.painter(), lock, color);
-            let label = egui::Label::new(RichText::new(text).color(color)).sense(egui::Sense::click());
-            ui.add(if long { label.wrap() } else { label })
+            // Tapped, but not stopped at with the Tab key.
+            let label = egui::Label::new(RichText::new(text).color(color)).sense(egui::Sense { focusable: false, ..egui::Sense::click() });
+            ui.add(if long { label.wrap() } else { label }) | mark
         })
         .inner
         .on_hover_text(why);
@@ -842,7 +843,7 @@ fn paint_lock(painter: &egui::Painter, at: egui::Rect, color: Color32) {
         }))
         .chain(std::iter::once(egui::pos2(c.x + 2.5, c.y)))
         .collect();
-    painter.add(egui::Shape::line(bow, egui::Stroke::new(1.3, color)));
+    painter.add(egui::Shape::line(bow, egui::Stroke::new(1.3_f32, color)));
 }
 
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
