@@ -2355,6 +2355,8 @@ fn translated_pages_have_every_text_translated() {
     let _ = lang::take_used();
     let pages = lang::pages(&[], &rows);
     assert_eq!(lang::take_missing(), Vec::<String>::new(), "texts without a translation");
+    // Their descriptions say the browser version opens the game.
+    assert!(lang::TOP.iter().all(|n| !NEEDS_APP.contains(n)));
     // The home page, the FAQ page and the top games' pages.
     assert_eq!(pages.len(), lang::LANGS.len() * (2 + lang::TOP.len()));
     let used: std::collections::HashSet<String> = lang::take_used().into_iter().collect();

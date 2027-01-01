@@ -144,9 +144,6 @@ Download for Windows
 Version {0}:
 = Version {0}:
 
-Free, offline {0} save editor for PC. Change your values, with a backup before every save. Nothing is uploaded, no limits.
-= Kostenloser Offline-Spielstand-Editor für {0} auf dem PC. Ändere deine Werte, vor jedem Speichern wird eine Sicherung angelegt. Nichts wird hochgeladen, keine Einschränkungen.
-
 {0} save editor: free and offline | Universal Save Editor
 = {0} Spielstand-Editor: kostenlos und offline | Universal Save Editor
 

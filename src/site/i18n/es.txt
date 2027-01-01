@@ -144,9 +144,6 @@ Download for Windows
 Version {0}:
 = Versión {0}:
 
-Free, offline {0} save editor for PC. Change your values, with a backup before every save. Nothing is uploaded, no limits.
-= Editor de partidas de {0} gratuito y sin conexión para PC. Cambia tus valores, con una copia de seguridad antes de cada guardado. No se sube nada y no hay límites.
-
 {0} save editor: free and offline | Universal Save Editor
 = Editor de partidas de {0}: gratis y sin conexión | Universal Save Editor
 

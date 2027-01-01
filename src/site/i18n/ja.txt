@@ -144,9 +144,6 @@ Download for Windows
 Version {0}:
 = バージョン {0}：
 
-Free, offline {0} save editor for PC. Change your values, with a backup before every save. Nothing is uploaded, no limits.
-= {0}用の無料のオフラインセーブデータエディター（PC版）。保存のたびにバックアップを作成して値を変更できます。アップロードなし、制限なし。
-
 {0} save editor: free and offline | Universal Save Editor
 = {0} セーブデータエディター：無料・オフライン | Universal Save Editor
 

@@ -144,9 +144,6 @@ Download for Windows
 Version {0}:
 = Version {0} :
 
-Free, offline {0} save editor for PC. Change your values, with a backup before every save. Nothing is uploaded, no limits.
-= Éditeur de sauvegardes de {0} gratuit et hors ligne pour PC. Modifiez vos valeurs, avec une copie avant chaque enregistrement. Rien n'est envoyé en ligne, sans limites.
-
 {0} save editor: free and offline | Universal Save Editor
 = Éditeur de sauvegardes de {0} : gratuit et hors ligne | Universal Save Editor
 
