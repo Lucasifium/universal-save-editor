@@ -50,7 +50,7 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx, heroes: &[String], at: &str) {
     panel(ui, tr("Spells in the book"), |ui| {
         choose(ui, "heroes3_spells", heroes);
         let off: Vec<&String> = paths.iter().filter(|p| !cx.flag(p)).collect();
-        let label = format!("{} ({})", tr("Learn every spell"), chosen(ui, heroes));
+        let label = format!("{} ({})", tr("Unlock all spells"), chosen(ui, heroes));
         if quick_action(ui, &label, tr("Writes every spell into this hero's spell book."), !off.is_empty(), tr("There is nothing left to change.")) {
             for p in off {
                 cx.set(p, Value::Bool(true));

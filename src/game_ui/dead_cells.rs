@@ -258,7 +258,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         fixed: "",
         note: tr("Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available."),
     };
-    ticks(ui, cx, &t, &[true, false], Some((tr("Get every rune"), tr("All the runes and the Training Room key. Boss Stem Cells are left as they are."))));
+    ticks(ui, cx, &t, &[true, false], Some((tr("Unlock all runes"), tr("All the runes and the Training Room key. Boss Stem Cells are left as they are."))));
     blueprints(ui, cx);
     forge(ui, cx);
     boss_rush(ui, cx);

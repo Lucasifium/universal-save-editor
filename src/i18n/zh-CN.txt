@@ -111,13 +111,13 @@ Customers so far
 Guests in the park
 = 园内游客
 
-Make every guest happy
+Make all guests happy
 = 让所有游客开心
 
 Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
 = 园内所有人都开心、吃饱、不渴、不恶心，也不需要上厕所。
 
-Make every ride reliable
+Make all rides reliable
 = 恢复所有设施的可靠度
 
 Sets the reliability of every ride and stall to 100.
@@ -300,7 +300,7 @@ Every car already has the best parts.
 Spells in the book
 = 魔法书中的魔法
 
-Learn every spell
+Unlock all spells
 = 学会所有魔法
 
 Writes every spell into this hero's spell book.
@@ -333,16 +333,16 @@ Sets all five skills of everyone who works for you to 15, which is five stars in
 Everyone already has five stars in every skill.
 = 所有人的每项技能都已是五星。
 
-Learn every Super Attack
+Unlock all Super Attacks
 = 学会所有必杀技
 
-Learn every Ultimate Attack
+Unlock all Ultimate Attacks
 = 学会所有究极技
 
-Learn every Evasive Skill
+Unlock all Evasive Skills
 = 学会所有回避技
 
-Learn every Awoken Skill
+Unlock all Awoken Skills
 = 学会所有觉醒技
 
 & Knuckles mode
@@ -462,7 +462,7 @@ True Jedi
 Ultimate Attacks
 = 究极技
 
-Unlock every extra
+Unlock all extras
 = 解锁所有额外内容
 
 Unlocks every character and vehicle for Free Play.
@@ -5945,12 +5945,6 @@ The story hands these out one by one. Getting one early can let you reach places
 Unlock all cosmetics
 = 解锁全部外观
 
-Unlock every perk
-= 解锁所有特长
-
-Unlock every skill
-= 解锁所有技能
-
 # src/game_ui/survival.rs
 
 Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
@@ -5991,7 +5985,7 @@ How many of each item is in the stack. The game may cut a stack back to what the
 Feats meant for another class or for droids can be ticked too, but may do nothing.
 = 也可以勾选其他职业或机器人专用的专长，但可能没有效果。
 
-Learn every Force power
+Unlock all Force powers
 = 学会全部原力技能
 
 Lightsaber forms and powers that belong to certain characters stay as they are.
@@ -7837,9 +7831,6 @@ e.g. beth
 Every stack is full already.
 = 所有堆叠都已满。
 
-Fill every stack
-= 填满所有堆叠
-
 Raises every stack you already have to the most that fits one slot.
 = 将已有的每个堆叠提升到一格能放下的上限。
 
@@ -7973,7 +7964,7 @@ Gathering tools
 Give and max all of these
 = 全部给予并升满
 
-Give every weapon and max every aspect
+Unlock all weapons and max all aspects
 = 给予所有武器并将所有形态升满
 
 House Contractor
@@ -8564,7 +8555,7 @@ Overjoyed response
 Radiation dose
 = 辐射剂量
 
-Raise every attribute to {0}
+Raise all attributes to {0}
 = 将所有属性提升到 {0}
 
 Ranching
@@ -9174,13 +9165,13 @@ In the game a perk only works as far as its attribute allows, so raise the attri
 Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
 = 可以添加材料、食物、药品和弹药，但不能添加装备、改装件、图纸和建筑方块。
 
-Max every crafting skill
+Max all crafting skills
 = 所有制作技能满级
 
 Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
 = 把你携带的铁、木头、石头、布料、零件等制作材料各补满一组。食物、药品、弹药、代币和装备保持不变。
 
-Read every book
+Read all books
 = 读完所有书籍
 
 Sets every crafting skill to its highest level, as if you had read all its magazines.
@@ -11260,7 +11251,7 @@ Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
 Give all of these
 = 给予全部
 
-Give every map and pin
+Unlock all maps and pins
 = 给予所有地图和图钉
 
 Gives every creature the kills its notes need. Higher counts stay.
@@ -11320,7 +11311,7 @@ Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and t
 Needed
 = 所需
 
-Open every station
+Unlock all stations
 = 开启所有车站
 
 Pins
@@ -11353,7 +11344,7 @@ Unbreakable Heart
 Unbreakable Strength
 = Unbreakable Strength
 
-Unlock every statue
+Unlock all statues
 = 解锁所有雕像
 
 Vendors
@@ -11751,7 +11742,7 @@ Boss Stem Cells
 Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
 = 符文会打开生态群系之间的新路线。每个 Boss 干细胞会多开放一个难度。
 
-Get every rune
+Unlock all runes
 = 获得所有符文
 
 All the runes and the Training Room key. Boss Stem Cells are left as they are.
@@ -11844,20 +11835,14 @@ Covers the base game and every expansion this save already has something from.
 A ticked character can be picked for a run.
 = 勾选的角色可在开局时选择。
 
-Unlock every character
-= 解锁所有角色
-
 A ticked item can turn up in the shop and in crates.
 = 勾选的物品会出现在商店和箱子中。
 
-Unlock every item
+Unlock all items
 = 解锁所有物品
 
 A ticked weapon can turn up in the shop.
 = 勾选的武器会出现在商店中。
-
-Unlock every weapon
-= 解锁所有武器
 
 Enemies killed from afar
 = 远距离击杀的敌人
@@ -11892,13 +11877,13 @@ Stages
 Stages from an expansion need that expansion installed.
 = 扩展中的关卡需要安装该扩展。
 
-Unlock every stage
+Unlock all stages
 = 解锁所有关卡
 
 Hyper mode can be turned on for a ticked stage.
 = 勾选的关卡可以开启超级模式。
 
-Unlock every Hyper mode
+Unlock all Hyper modes
 = 解锁所有超级模式
 
 Weapons and passive items
@@ -11910,7 +11895,7 @@ A ticked one can be offered when you level up. Evolutions need no unlocking, so 
 Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
 = 秘法卡还需要遗物 Randomazzo，Darkana 还需要 Darkasso。
 
-Unlock every Arcana
+Unlock all Arcanas
 = 解锁所有秘法卡
 
 Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
@@ -12643,7 +12628,7 @@ Game screen: Eden tokens, win streaks, deaths and the other counters, every achi
 Basement
 = 地下室
 
-Complete every challenge
+Complete all challenges
 = 完成所有挑战
 
 Completion marks
@@ -12661,7 +12646,7 @@ Gives every character every mark on hard, and Greedier for Greed mode. What the 
 Greedier
 = Greedier
 
-Mark every collectible as seen
+Mark all collectibles as seen
 = 将所有收藏品标记为已见
 
 Not done
@@ -12679,7 +12664,7 @@ Ticks every achievement in the save, so every character, item and floor they unl
 Ticks every challenge as done.
 = 将所有挑战勾选为已完成。
 
-Unlock every achievement
+Unlock all achievements
 = 解锁所有成就
 
 Mom's Heart kills
@@ -36626,7 +36611,7 @@ Exercise
 Fairy Magic
 = 仙子魔法
 
-Fill every need
+Fill all needs
 = 填满所有需求
 
 Foosball
@@ -46512,7 +46497,7 @@ New Game+ cycle
 Add item:
 = 添加物品：
 
-Unlock every slot
+Unlock all slots
 = 解锁所有栏位
 
 Unlocks the slots still missing from this inventory's grid.
@@ -51945,7 +51930,7 @@ The save keeps them apart from the character, so save or revert your changes fir
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = 勾选的手势已解锁，可以在手势菜单中选择。
 
-Unlock every gesture
+Unlock all gestures
 = 解锁全部手势
 
 Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
@@ -56492,9 +56477,6 @@ Time pieces and tasks
 
 Decorations
 = 装饰
-
-Learn every blueprint
-= 学会全部蓝图
 
 Ticks every gadget. The ones you know already stay as they are.
 = 勾选所有装置。已经学会的保持不变。
@@ -85848,7 +85830,7 @@ dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and th
 Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
 = 游戏界面：每个自定义角色的等级、经验、属性点和六项属性，以及与每位师父的羁绊
 
-Get every combo card
+Unlock all combo cards
 = 获得所有组合卡
 
 Character bios

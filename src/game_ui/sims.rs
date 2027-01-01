@@ -101,7 +101,7 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let needs = group(cx, "Needs");
     let low = needs.iter().any(|(_, p)| cx.get(p).and_then(Value::as_f64).is_some_and(|v| v < 100.0));
-    if super::quick_action(ui, "Fill every need", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
+    if super::quick_action(ui, "Fill all needs", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
         for (_, p) in &needs {
             cx.set(p, Value::from(100));
         }
@@ -246,7 +246,7 @@ pub fn show3(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let needs = group(cx, "Needs");
     let low = needs.iter().any(|(_, p)| cx.int(p).is_some_and(|v| v < 100));
-    if super::quick_action(ui, "Fill every need", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
+    if super::quick_action(ui, "Fill all needs", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
         for (_, p) in &needs {
             cx.set(p, Value::from(100));
         }

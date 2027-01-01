@@ -123,12 +123,12 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         note: tr("A ticked character can be played. Characters from an expansion need that expansion installed."),
         ..plain
     };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every character"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all characters"), all_tip)));
     golden_eggs(ui, cx);
     let t = Ticks { title: "Stages", key: "UnlockedStages", things: &stages, fixed: STAGES[0].0, note: tr("Stages from an expansion need that expansion installed."), ..plain };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every stage"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all stages"), all_tip)));
     let t = Ticks { title: "Hyper modes", key: "UnlockedHypers", things: &stages, note: tr("Hyper mode can be turned on for a ticked stage."), ..plain };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every Hyper mode"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all Hyper modes"), all_tip)));
     let t = Ticks {
         title: "Weapons and passive items",
         key: "UnlockedWeapons",
@@ -136,9 +136,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         note: tr("A ticked one can be offered when you level up. Evolutions need no unlocking, so they aren't listed."),
         ..plain
     };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every weapon"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all weapons"), all_tip)));
     let t = Ticks { title: "Arcanas", key: "UnlockedArcanas", things: &arcanas, note: tr("Arcanas also need the Randomazzo relic, and Darkanas the Darkasso."), ..plain };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every Arcana"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all Arcanas"), all_tip)));
     let t = Ticks {
         title: "Relics",
         key: "CollectedItems",

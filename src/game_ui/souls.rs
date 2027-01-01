@@ -134,7 +134,7 @@ fn lists(g: Game) -> Vec<List> {
                 buttons: vec![(tr("Unlock base game bonfires"), "", base), (tr("Unlock DLC bonfires"), tr("Only useful if you own the DLC"), dlc)],
             },
             bosses(),
-            List { key: "Gestures", note: tr("A ticked gesture is unlocked, so you can pick it in the gesture menu."), buttons: vec![(tr("Unlock every gesture"), "", |_| true)] },
+            List { key: "Gestures", note: tr("A ticked gesture is unlocked, so you can pick it in the gesture menu."), buttons: vec![(tr("Unlock all gestures"), "", |_| true)] },
         ],
         Game::DarkSouls2 => vec![List {
             key: "Bonfires",

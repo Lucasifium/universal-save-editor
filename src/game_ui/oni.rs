@@ -291,7 +291,7 @@ fn attributes(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
         });
     });
     let low: Vec<String> = rows.iter().map(|(p, _)| format!("{p}/level")).filter(|p| cx.can_edit(p) && cx.int(p).is_some_and(|v| v < TOP_LEVEL)).collect();
-    if ui.add_enabled(!low.is_empty(), egui::Button::new(trf("Raise every attribute to {0}", &[&TOP_LEVEL]))).clicked() {
+    if ui.add_enabled(!low.is_empty(), egui::Button::new(trf("Raise all attributes to {0}", &[&TOP_LEVEL]))).clicked() {
         for p in low {
             cx.set(&p, TOP_LEVEL.into());
         }

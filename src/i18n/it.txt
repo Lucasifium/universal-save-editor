@@ -111,13 +111,13 @@ Customers so far
 Guests in the park
 = Visitatori nel parco
 
-Make every guest happy
+Make all guests happy
 = Rendi felici tutti i visitatori
 
 Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet.
 = Tutti nel parco sono felici, sazi, senza sete, senza nausea e senza bisogno del bagno.
 
-Make every ride reliable
+Make all rides reliable
 = Rendi affidabili tutte le attrazioni
 
 Sets the reliability of every ride and stall to 100.
@@ -300,7 +300,7 @@ Every car already has the best parts.
 Spells in the book
 = Incantesimi nel libro
 
-Learn every spell
+Unlock all spells
 = Impara tutti gli incantesimi
 
 Writes every spell into this hero's spell book.
@@ -333,16 +333,16 @@ Sets all five skills of everyone who works for you to 15, which is five stars in
 Everyone already has five stars in every skill.
 = Tutti hanno già cinque stelle in ogni abilità.
 
-Learn every Super Attack
+Unlock all Super Attacks
 = Impara tutti i super attacchi
 
-Learn every Ultimate Attack
+Unlock all Ultimate Attacks
 = Impara tutti gli attacchi finali
 
-Learn every Evasive Skill
+Unlock all Evasive Skills
 = Impara tutte le abilità evasive
 
-Learn every Awoken Skill
+Unlock all Awoken Skills
 = Impara tutte le abilità del risveglio
 
 & Knuckles mode
@@ -462,7 +462,7 @@ True Jedi
 Ultimate Attacks
 = Attacchi finali
 
-Unlock every extra
+Unlock all extras
 = Sblocca ogni extra
 
 Unlocks every character and vehicle for Free Play.
@@ -5945,12 +5945,6 @@ The story hands these out one by one. Getting one early can let you reach places
 Unlock all cosmetics
 = Sblocca tutti i cosmetici
 
-Unlock every perk
-= Sblocca tutti i vantaggi
-
-Unlock every skill
-= Sblocca tutte le abilità
-
 # src/game_ui/survival.rs
 
 Changing money, levels or XP updates the save only; the save list's summary updates the next time the game saves.
@@ -5991,7 +5985,7 @@ How many of each item is in the stack. The game may cut a stack back to what the
 Feats meant for another class or for droids can be ticked too, but may do nothing.
 = Si possono spuntare anche i talenti pensati per un'altra classe o per i droidi, ma potrebbero non avere effetto.
 
-Learn every Force power
+Unlock all Force powers
 = Impara tutti i poteri della Forza
 
 Lightsaber forms and powers that belong to certain characters stay as they are.
@@ -7837,9 +7831,6 @@ e.g. beth
 Every stack is full already.
 = Tutte le pile sono già piene.
 
-Fill every stack
-= Riempi tutte le pile
-
 Raises every stack you already have to the most that fits one slot.
 = Porta ogni pila che hai già al massimo di uno spazio.
 
@@ -7973,7 +7964,7 @@ Gathering tools
 Give and max all of these
 = Dai e porta tutto al massimo
 
-Give every weapon and max every aspect
+Unlock all weapons and max all aspects
 = Dai tutte le armi e porta al massimo tutti gli aspetti
 
 House Contractor
@@ -8564,7 +8555,7 @@ Overjoyed response
 Radiation dose
 = Dose di radiazioni
 
-Raise every attribute to {0}
+Raise all attributes to {0}
 = Porta tutti gli attributi a {0}
 
 Ranching
@@ -9174,13 +9165,13 @@ In the game a perk only works as far as its attribute allows, so raise the attri
 Materials, food, medicine and ammo can be added. Gear, mods, schematics and building blocks can't.
 = Si possono aggiungere materiali, cibo, medicine e munizioni, ma non equipaggiamento, mod, schemi o blocchi da costruzione.
 
-Max every crafting skill
+Max all crafting skills
 = Massimizza ogni abilità di fabbricazione
 
 Raises the iron, wood, stone, cloth, parts and other crafting materials you carry to a full stack each. Food, medicine, ammo, coins and gear are left alone.
 = Porta ferro, legno, pietra, stoffa, parti e altri materiali di fabbricazione che hai con te a una pila completa ciascuno. Cibo, medicine, munizioni, monete ed equipaggiamento restano invariati.
 
-Read every book
+Read all books
 = Leggi tutti i libri
 
 Sets every crafting skill to its highest level, as if you had read all its magazines.
@@ -11260,7 +11251,7 @@ Every boss can be fought in the Hall of Gods. Your wins there stay as they are.
 Give all of these
 = Dai tutti questi
 
-Give every map and pin
+Unlock all maps and pins
 = Dai tutte le mappe e i segnaposto
 
 Gives every creature the kills its notes need. Higher counts stay.
@@ -11320,7 +11311,7 @@ Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and t
 Needed
 = Necessarie
 
-Open every station
+Unlock all stations
 = Apri tutte le stazioni
 
 Pins
@@ -11353,7 +11344,7 @@ Unbreakable Heart
 Unbreakable Strength
 = Unbreakable Strength
 
-Unlock every statue
+Unlock all statues
 = Sblocca tutte le statue
 
 Vendors
@@ -11751,7 +11742,7 @@ Boss Stem Cells
 Runes open new paths between biomes. Each Boss Stem Cell makes one more difficulty available.
 = Le rune aprono nuove strade tra i biomi. Ogni cellula staminale dei boss rende disponibile una difficoltà in più.
 
-Get every rune
+Unlock all runes
 = Ottieni tutte le rune
 
 All the runes and the Training Room key. Boss Stem Cells are left as they are.
@@ -11844,20 +11835,14 @@ Covers the base game and every expansion this save already has something from.
 A ticked character can be picked for a run.
 = Un personaggio spuntato può essere scelto per una partita.
 
-Unlock every character
-= Sblocca tutti i personaggi
-
 A ticked item can turn up in the shop and in crates.
 = Un oggetto spuntato può comparire nel negozio e nelle casse.
 
-Unlock every item
+Unlock all items
 = Sblocca tutti gli oggetti
 
 A ticked weapon can turn up in the shop.
 = Un'arma spuntata può comparire nel negozio.
-
-Unlock every weapon
-= Sblocca tutte le armi
 
 Enemies killed from afar
 = Nemici uccisi da lontano
@@ -11892,13 +11877,13 @@ Stages
 Stages from an expansion need that expansion installed.
 = I livelli di un'espansione richiedono che sia installata.
 
-Unlock every stage
+Unlock all stages
 = Sblocca tutti i livelli
 
 Hyper mode can be turned on for a ticked stage.
 = Su un livello spuntato si può attivare la modalità Hyper.
 
-Unlock every Hyper mode
+Unlock all Hyper modes
 = Sblocca tutte le modalità Hyper
 
 Weapons and passive items
@@ -11910,7 +11895,7 @@ A ticked one can be offered when you level up. Evolutions need no unlocking, so 
 Arcanas also need the Randomazzo relic, and Darkanas the Darkasso.
 = Gli arcani richiedono anche la reliquia Randomazzo, i Darkana la Darkasso.
 
-Unlock every Arcana
+Unlock all Arcanas
 = Sblocca tutti gli arcani
 
 Relics open up parts of the game such as Arcanas, Limit Break and new stages, so tick only what you want to skip ahead to.
@@ -12643,7 +12628,7 @@ Game screen: Eden tokens, win streaks, deaths and the other counters, every achi
 Basement
 = Seminterrato
 
-Complete every challenge
+Complete all challenges
 = Completa tutte le sfide
 
 Completion marks
@@ -12661,7 +12646,7 @@ Gives every character every mark on hard, and Greedier for Greed mode. What the 
 Greedier
 = Greedier
 
-Mark every collectible as seen
+Mark all collectibles as seen
 = Segna tutti gli oggetti come visti
 
 Not done
@@ -12679,7 +12664,7 @@ Ticks every achievement in the save, so every character, item and floor they unl
 Ticks every challenge as done.
 = Spunta tutte le sfide come completate.
 
-Unlock every achievement
+Unlock all achievements
 = Sblocca tutti gli obiettivi
 
 Mom's Heart kills
@@ -36617,7 +36602,7 @@ Exercise
 Fairy Magic
 = Magia fatata
 
-Fill every need
+Fill all needs
 = Riempi tutti i bisogni
 
 Foosball
@@ -46513,7 +46498,7 @@ New Game+ cycle
 Add item:
 = Aggiungi oggetto:
 
-Unlock every slot
+Unlock all slots
 = Sblocca tutti gli spazi
 
 Unlocks the slots still missing from this inventory's grid.
@@ -51946,7 +51931,7 @@ The save keeps them apart from the character, so save or revert your changes fir
 A ticked gesture is unlocked, so you can pick it in the gesture menu.
 = Un gesto spuntato è sbloccato e puoi sceglierlo nel menu dei gesti.
 
-Unlock every gesture
+Unlock all gestures
 = Sblocca tutti i gesti
 
 Items, Key items, Storage, Weapons, Armor and Rings list what you have: change an item or its quantity, a weapon's level and infusion, or pick something for one of the empty slots at the end to add it.
@@ -56530,9 +56515,6 @@ Time pieces and tasks
 
 Decorations
 = Decorazioni
-
-Learn every blueprint
-= Impara tutti i progetti
 
 Ticks every gadget. The ones you know already stay as they are.
 = Spunta ogni gadget. Quelli che conosci già restano come sono.
@@ -85851,7 +85833,7 @@ dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and th
 Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
 = Schermata di gioco: livello, esperienza, punti attributo e i sei attributi di ogni personaggio personalizzato, e il legame con ogni maestro
 
-Get every combo card
+Unlock all combo cards
 = Ottieni tutte le carte combo
 
 Character bios

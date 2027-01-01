@@ -426,7 +426,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, items: bool) {
             }
         }
         if let Some(cells) = all_cells(&inv) {
-            if ui.button(tr("Unlock every slot")).on_hover_text(tr("Unlocks the slots still missing from this inventory's grid.")).clicked() {
+            if ui.button(tr("Unlock all slots")).on_hover_text(tr("Unlocks the slots still missing from this inventory's grid.")).clicked() {
                 cx.set(&format!("{p}/ValidSlotIndices"), cells);
             }
         }

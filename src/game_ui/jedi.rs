@@ -28,8 +28,8 @@ static KINDS: [&str; 17] = [
 ];
 
 pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx) {
-    list(ui, cx, "/Skills", "Skills", tr("Unlock every skill"));
-    list(ui, cx, "/Perks", "Perks", tr("Unlock every perk"));
+    list(ui, cx, "/Skills", "Skills", tr("Unlock all skills"));
+    list(ui, cx, "/Perks", "Perks", tr("Unlock all perks"));
     list(ui, cx, "/Abilities", "Story abilities", "");
     cosmetics(ui, cx);
 }

@@ -64,7 +64,7 @@ const HK_AWARDS: [&str; 4] = ["HunterMark", "VoidIdol_1", "VoidIdol_2", "VoidIdo
 pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     if HK_MAPS.iter().any(|m| cx.get(&at(m.0)).is_some()) {
         panel(ui, tr("Maps and pins"), |ui| {
-            if ui.button(tr("Give every map and pin")).clicked() {
+            if ui.button(tr("Unlock all maps and pins")).clicked() {
                 tick_all(cx, HK_MAPS.iter().chain(&HK_PINS).map(|m| m.0).chain(["hasMap", "hasQuill", "hasPin", "hasMarker"]));
             }
             ui.add_space(4.0);
@@ -112,7 +112,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
         return;
     }
     panel(ui, tr("Hall of Gods"), |ui| {
-        if ui.button(tr("Unlock every statue")).on_hover_text(tr("Every boss can be fought in the Hall of Gods. Your wins there stay as they are.")).clicked() {
+        if ui.button(tr("Unlock all statues")).on_hover_text(tr("Every boss can be fought in the Hall of Gods. Your wins there stay as they are.")).clicked() {
             for (p, _) in &statues {
                 for f in ["isUnlocked", "hasBeenSeen"] {
                     let p = format!("{p}/{f}");
@@ -281,10 +281,10 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     if SS_BELLWAYS.iter().chain(SS_MAPS).any(|m| cx.get(&at(m.0)).is_some()) {
         panel(ui, tr("Maps and travel"), |ui| {
             ui.horizontal_wrapped(|ui| {
-                if ui.button(tr("Give every map and pin")).clicked() {
+                if ui.button(tr("Unlock all maps and pins")).clicked() {
                     tick_all(cx, SS_MAPS.iter().chain(&SS_PINS).chain(SS_FLEA_PINS).chain(&SS_MARKERS).map(|m| m.0).chain(["hasQuill", "hasPin", "hasMarker"]));
                 }
-                if ui.button(tr("Open every station")).clicked() {
+                if ui.button(tr("Unlock all stations")).clicked() {
                     tick_all(cx, SS_BELLWAYS.iter().chain(SS_VENTRICAS).map(|m| m.0));
                 }
             });

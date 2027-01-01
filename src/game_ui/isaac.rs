@@ -152,9 +152,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     });
     marks(ui, cx);
-    ticks(ui, cx, "Achievements", "/Achievements", achievement, (tr("Unlock every achievement"), tr("Ticks every achievement in the save, so every character, item and floor they unlock is available.")));
-    ticks(ui, cx, "Collectibles seen", "/Items seen", item, (tr("Mark every collectible as seen"), tr("Fills the Collection page of the stats menu.")));
-    ticks(ui, cx, "Challenges", "/Challenges", challenge, (tr("Complete every challenge"), tr("Ticks every challenge as done.")));
+    ticks(ui, cx, "Achievements", "/Achievements", achievement, (tr("Unlock all achievements"), tr("Ticks every achievement in the save, so every character, item and floor they unlock is available.")));
+    ticks(ui, cx, "Collectibles seen", "/Items seen", item, (tr("Mark all collectibles as seen"), tr("Fills the Collection page of the stats menu.")));
+    ticks(ui, cx, "Challenges", "/Challenges", challenge, (tr("Complete all challenges"), tr("Ticks every challenge as done.")));
 }
 
 #[cfg(test)]

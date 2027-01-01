@@ -72,7 +72,7 @@ pub fn dead_rising2(ui: &mut Ui, cx: &mut GameCtx) {
         let cards: Vec<String> = (1..=DR2_CARDS).map(|i| p(&format!("Combo card flags/{i}"))).collect();
         if cx.can_edit(&cards[0]) {
             let missing: Vec<&String> = cards.iter().filter(|c| cx.int(c) == Some(0)).collect();
-            if ui.add_enabled(!missing.is_empty(), eframe::egui::Button::new(tr("Get every combo card"))).clicked() {
+            if ui.add_enabled(!missing.is_empty(), eframe::egui::Button::new(tr("Unlock all combo cards"))).clicked() {
                 for c in missing {
                     cx.set(c, Value::from(1));
                 }

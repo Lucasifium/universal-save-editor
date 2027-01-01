@@ -194,11 +194,11 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let sets = [SETS[0], SETS[1], tr("Newer additions")];
     let plain = Ticks { title: "", key: "", also: None, things: &[], sets: &sets, fixed: "", note: "" };
     let t = Ticks { title: "Characters", key: "characters_unlocked", things: &characters, note: tr("A ticked character can be picked for a run."), ..plain };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every character"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all characters"), all_tip)));
     let t = Ticks { title: "Items", key: "items_unlocked", things: &items, note: tr("A ticked item can turn up in the shop and in crates."), ..plain };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every item"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all items"), all_tip)));
     let t = Ticks { title: "Weapons", key: "weapons_unlocked", things: &weapons, note: tr("A ticked weapon can turn up in the shop."), ..plain };
-    ticks(ui, cx, &t, &used, Some((tr("Unlock every weapon"), all_tip)));
+    ticks(ui, cx, &t, &used, Some((tr("Unlock all weapons"), all_tip)));
     danger(ui, cx);
     let mut rows: Vec<(&str, String)> = [
         ("Enemies killed", "enemies_killed"),
