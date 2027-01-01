@@ -342,7 +342,7 @@ pub(super) const GUIDES: &[Guide] = &[
         slug: "unreal-engine-save-editor",
         title: "Unreal Engine Save Editor | Universal Save Editor",
         desc: "Free, offline save editor for Unreal Engine 4 and 5 games: open the .sav files of games that use SaveGame, change numbers and text, and back up first.",
-        lead: "Many games made with Unreal Engine 4 and 5 write their saves as <code>.sav</code> files in the same layout (GVAS). Universal Save Editor opens them, shows every property by name, and writes your changes back. It works offline, backs up every save first, and some of these games have a screen of their own.",
+        lead: "Many games made with Unreal Engine 4 and 5 write their saves as <code>.sav</code> files in the same layout (GVAS). Universal Save Editor opens them, shows every property by name, and writes your changes back. It works offline, backs up every save first, and some of these games have a dedicated editor.",
         blurb: "Unreal Engine 4 and 5: the SaveGames folder, GVAS saves and what the editor can change.",
         where_rows: &[
             ("Windows", r"%LOCALAPPDATA%\<project>\Saved\SaveGames"),
@@ -358,7 +358,7 @@ pub(super) const GUIDES: &[Guide] = &[
 <li><strong>Numbers and text.</strong> Whole numbers, decimals and names are changed in place. The editor also fixes the size fields the format keeps for each property, so the file stays consistent when text gets longer or shorter.</li>
 <li><strong>True/false flags.</strong> They open as ticks.</li>
 <li><strong>Lists and maps.</strong> The entries are shown one by one, in old and new saves, and the values inside them can be edited. Entries can't be added or taken out.</li>
-<li><strong>Item names and choices.</strong> In a game without a screen of its own, item and row names can be changed too. A choice from a fixed list, such as a difficulty, can become any other one the save already uses.</li>
+<li><strong>Item names and choices.</strong> In a game without a dedicated editor, item and row names can be changed too. A choice from a fixed list, such as a difficulty, can become any other one the save already uses.</li>
 <li><strong>Whatever the editor doesn't understand</strong> is shown read-only, and left exactly as it was.</li>
 </ul>
 <h2>How to find the value you want</h2>
@@ -376,7 +376,7 @@ pub(super) const GUIDES: &[Guide] = &[
 <li>Don't edit saves of online or multiplayer modes.</li>
 </ul>"#,
         faq: &[
-            ("Which Unreal Engine games does it work with?", "Any game that saves with the engine's SaveGame system opens as a list of named values. Games with a screen of their own are marked in the game list; the others open in the values editor with a filter and value search."),
+            ("Which Unreal Engine games does it work with?", "Any game that saves with the engine's SaveGame system opens as a list of named values. Games with a dedicated editor are marked in the game list; the others open in the values editor with a filter and value search."),
             ("How do I know a save is an Unreal Engine save?", "The first four letters of the file are <code>GVAS</code>, and the file ends in <code>.sav</code> inside a <code>Saved\\SaveGames</code> folder. The editor recognizes it by itself when you open it."),
             ("Why doesn't my edit show up in the game?", "Some games keep a second copy of the value, or read it from the cloud save. Close the game, check that the file you edited is the one the game loads, and try a similarly named value."),
         ],
@@ -407,7 +407,7 @@ pub(super) const GUIDES: &[Guide] = &[
 <li><strong>Compressed files</strong> (<code>open_compressed</code> and compressed <code>.res</code> files) are unpacked on opening and packed the same way on saving.</li>
 </ul>
 <h2>What can be changed</h2>
-<p>Numbers, text and true/false values in whatever the file holds: coins, health, experience, unlocked levels, settings. A game with a screen of its own in the editor (for example <em>Luck be a Landlord</em>) shows its values under familiar names.</p>
+<p>Numbers, text and true/false values in whatever the file holds: coins, health, experience, unlocked levels, settings. A game with a dedicated editor (for example <em>Luck be a Landlord</em>) shows its values under familiar names.</p>
 <h2>Things to know</h2>
 <ul>
 <li>Close the game before you edit, and keep the backup the editor makes.</li>

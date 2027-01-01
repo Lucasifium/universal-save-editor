@@ -252,7 +252,7 @@ fn game_href(l: &SiteLang, skip: &[String], g: &GameInfo, from_game_page: bool) 
 }
 
 fn game_cards(l: &SiteLang, skip: &[String], games: &[&GameInfo], from_game_page: bool) -> String {
-    let screen = tl(l, "Game screen");
+    let screen = tl(l, "Dedicated editor");
     games
         .iter()
         .map(|g| format!(r#"<li><a href="{}"><span>{}</span><span class="tag screen">{screen}</span></a></li>"#, game_href(l, skip, g, from_game_page), esc(&search_name(g.name))))
@@ -327,7 +327,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         how_h = t("How to edit a save file"),
         how1 = tf("<a href=\"{0}\">Download the editor</a>, or open <a href=\"{1}\">the browser version</a>.", &[DOWNLOAD, app]),
         how2 = t("In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself."),
-        how3 = tf("Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.", &[&full]),
+        how3 = tf("Change what you want. {0} games have a dedicated editor, with every value named; other saves open as a list of values, or through value search.", &[&full]),
         how4 = t(HOW_SAVE),
         features_h = t("What else it does"),
         features = features_html(&features),
@@ -336,7 +336,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         q_h = t("Questions about save editing"),
         more_q = tf(MORE_QUESTIONS, &["faq/"]),
         games_h = t("Popular games"),
-        games_p = tf("{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.", &[&full]),
+        games_p = tf("{0} games have a dedicated editor; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.", &[&full]),
         cards = game_cards(l, skip, &top, false),
         all_games = tf("See all {0}+ PC games and {1}+ console games (English)", &[&pc, &console]),
         unlisted = tf("No game on the list? The editor can still open saves of games that aren't listed: try it, or <a href=\"{0}\">ask for the game</a>.", &[&format!("{REPO}/issues")]),
@@ -391,7 +391,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
         lead = format!("{}{}{}", tf(game_lead(g), &[&n]), gap(l), t(FREE_LINE)),
         free = t("Free"),
         offline = t("Offline"),
-        screen = t("Game screen"),
+        screen = t("Dedicated editor"),
         confirmed_badge = if confirmed { format!(r#"<span class="badge ok">{}</span>"#, t("Confirmed in game")) } else { String::new() },
         download = t("Download for free"),
         web_button = if needs_app(g) { String::new() } else { format!(r#"<a class="btn alt" href="../../app/">{}</a>"#, t("Use it in your browser")) },

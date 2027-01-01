@@ -1,5 +1,5 @@
 //! Builds the project website in `docs/` (served by GitHub Pages): a home page and one page per
-//! game in the catalog, from the catalog itself and the README's "Game screens" table, plus a
+//! game in the catalog, from the catalog itself and the README's "Dedicated editors" table, plus a
 //! sitemap. Run after adding games:
 //!
 //!     cargo test --release --lib build_site -- --ignored
@@ -106,7 +106,7 @@ fn search_name(name: &str) -> String {
 /// Game-screen rows from the README: (names in the first cell, description).
 fn readme_rows() -> Vec<(String, String)> {
     let readme = include_str!("../GAMES.md");
-    let table = readme.split("## Game screens").nth(1).unwrap_or("").split("\n## ").next().unwrap_or("");
+    let table = readme.split("## Dedicated editors").nth(1).unwrap_or("").split("\n## ").next().unwrap_or("");
     table
         .lines()
         .filter(|l| l.starts_with("| ") && !l.starts_with("| Game |"))
@@ -121,9 +121,9 @@ fn norm(s: &str) -> String {
     s.to_lowercase().replace('ö', "o").chars().filter(|c| c.is_alphanumeric() || *c == ' ').collect::<String>().split_whitespace().collect::<Vec<_>>().join(" ")
 }
 
-/// Games that open on a screen of their own ("Game screen", or "Game screen: what it shows").
+/// Games that open on a screen of their own ("Dedicated editor", or "Dedicated editor: what it shows").
 fn has_screen(g: &GameInfo) -> bool {
-    g.support.starts_with("Game screen")
+    g.support.starts_with("Dedicated editor")
 }
 
 /// What the page says can be edited: the README row for this game, or else (for games whose
@@ -131,7 +131,7 @@ fn has_screen(g: &GameInfo) -> bool {
 fn description(g: &GameInfo, rows: &[(String, String)]) -> Option<String> {
     // The README points to its own sections ("see below"); a game page has none.
     let row = readme_row(g, rows).map(|(s, d)| (s, d.replace(", see below", "")));
-    if g.support == "Game screen" {
+    if g.support == "Dedicated editor" {
         return row.map(|r| r.1);
     }
     // Catalog text that describes the screen is more exact than a loosely matched row.
@@ -139,7 +139,7 @@ fn description(g: &GameInfo, rows: &[(String, String)]) -> Option<String> {
         return Some(r);
     }
     has_screen(g).then(|| {
-        let t = g.support.trim_start_matches("Game screen").trim_start_matches([':', ' ']);
+        let t = g.support.trim_start_matches("Dedicated editor").trim_start_matches([':', ' ']);
         let t = t.split_once(". Checked on ").map_or(t, |(t, _)| t);
         let mut c = t.chars();
         c.next().map(|f| f.to_uppercase().chain(c).collect::<String>() + ".").unwrap_or_default()
@@ -393,14 +393,14 @@ fn only_options(consoles: &[usize]) -> String {
 
 fn level(g: &GameInfo) -> (&'static str, &'static str) {
     if has_screen(g) {
-        ("Game screen", "A screen laid out for this game, with names for its items and values.")
+        ("Dedicated editor", "A dedicated editor laid out for this game, with names for its items and values.")
     } else if g.support.starts_with("Binary saves") {
         // Paradox games: the catalog text says what is and isn't named.
         ("Values editor", g.support)
     } else if g.support.starts_with("Hex") || g.support.starts_with("Unpacked") {
-        ("Value search", "Find a number you know (money, ammo, experience), or one you don't by how it changes between saves, and change it. The save is shown as raw data: there is no screen for this game yet.")
+        ("Value search", "Find a number you know (money, ammo, experience), or one you don't by how it changes between saves, and change it. The save is shown as raw data: there is no dedicated editor for this game yet.")
     } else {
-        ("Values editor", "Every value in the save, by name, with a filter. There is no screen laid out for this game yet.")
+        ("Values editor", "Every value in the save, by name, with a filter. There is no dedicated editor for this game yet.")
     }
 }
 
@@ -752,9 +752,9 @@ fn website_schema(app: &str, crumb: Option<(&str, &str)>) -> String {
 pub(super) const FEATURES: &[&str] = &[
     "It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.",
     "If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.",
-    "For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.",
+    "For games without a dedicated editor, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.",
     "You can name the values you found and use those names for every save of that game, or share them with others as a small template file.",
-    "Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.",
+    "Saves from the Xbox app and PC Game Pass open in the same dedicated editors as Steam saves, and can be copied to where the Steam version of the game looks for them.",
     "You can open several saves in tabs and copy a value, or a whole inventory, from one to another.",
     "It can set, add to or multiply many values at once, and keep a set of changes as a preset for your next save.",
     "Menus and messages come in 13 languages and follow your system language.",
@@ -823,7 +823,7 @@ fn save_manager_body() -> String {
     )
 }
 
-const WHATS_NEW_DESC: &str = "What changed in each version of Universal Save Editor, the free, offline save editor: new game screens, features and fixes, newest first.";
+const WHATS_NEW_DESC: &str = "What changed in each version of Universal Save Editor, the free, offline save editor: new dedicated editors, features and fixes, newest first.";
 
 /// The "What's new" page, from CHANGELOG.md: one section per version, headed by its one-line
 /// summary (the `> ` line) where it has one, with its list of changes.
@@ -946,7 +946,7 @@ fn guide_page_body(g: &guides::Guide, skip: &[String]) -> String {
     )
 }
 
-const POKEMON_ITEM: &str = r#"<li data-k="pkmn|ポケモン,宝可梦,покемон|pokemon|1" data-t="rpg"><a href="pokemon-save-editor/"><span>Pokémon (Gen 1-9)</span><small>Every mainline game, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes</small><span class="tag screen">Game screen</span></a></li>"#;
+const POKEMON_ITEM: &str = r#"<li data-k="pkmn|ポケモン,宝可梦,покемон|pokemon|1" data-t="rpg"><a href="pokemon-save-editor/"><span>Pokémon (Gen 1-9)</span><small>Every mainline game, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes</small><span class="tag screen">Dedicated editor</span></a></li>"#;
 
 const POKEMON_DESC: &str = "Free, offline Pokémon save editor for every generation, Red and Blue to Scarlet and Violet: trainer, money, badges, bag, party and PC boxes, IVs, EVs and moves.";
 
@@ -956,7 +956,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
     format!(
         r#"<section class="hero game"><div><h1>Pokémon save editor</h1>
 <p class="lead">Edit the mainline Pokémon games of every generation, from Red and Blue to Scarlet and Violet, with Universal Save Editor. Change your trainer, money and badges, fill your bag, and edit any Pokémon in your party or PC boxes. {FREE_LINE}</p>
-<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Game screen</span></div>
+<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Dedicated editor</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2>Generations I to III</h2>
 <p>Red, Blue and Yellow; Gold, Silver and Crystal; Ruby, Sapphire, Emerald, FireRed and LeafGreen.</p>
@@ -1184,12 +1184,12 @@ fn row_consoles(name: &str) -> Vec<&'static str> {
         .unwrap_or_default()
 }
 
-/// The README's "Game screens" section as one collapsible table per first letter (digits and
+/// The README's "Dedicated editors" section as one collapsible table per first letter (digits and
 /// symbols under #) for PC games, then one per console for console games, rows sorted by name.
 /// Rows added anywhere in the section, in any order, are folded into their group and listed once; `build_site`
 /// rewrites the README with this.
 fn group_readme_screens(text: &str) -> String {
-    let Some(at) = text.find("## Game screens") else { return text.to_string() };
+    let Some(at) = text.find("## Dedicated editors") else { return text.to_string() };
     let end = text[at..].find("\n## ").map_or(text.len(), |e| at + e);
     let section = &text[at..end];
     let intro: Vec<&str> = section.lines().take_while(|l| !l.starts_with("<details") && !l.starts_with('|')).collect();
@@ -1218,7 +1218,7 @@ fn group_readme_screens(text: &str) -> String {
     while i < rows.len() {
         let c = rows[i].0;
         let n = rows[i..].iter().take_while(|r| r.0 == c).count();
-        let _ = write!(out, "<details>\n<summary><strong>{c}</strong> ({n})</summary>\n\n| Game | Screen |\n|---|---|\n");
+        let _ = write!(out, "<details>\n<summary><strong>{c}</strong> ({n})</summary>\n\n| Game | Dedicated editor |\n|---|---|\n");
         for r in &rows[i..i + n] {
             out.push_str(r.2);
             out.push('\n');
@@ -1234,7 +1234,7 @@ fn group_readme_screens(text: &str) -> String {
         let c = console_rows[i].0;
         let n = console_rows[i..].iter().take_while(|r| r.0 == c).count();
         let title = crate::games::CONSOLES.get(c).map_or("Other", |c| c.0);
-        let _ = write!(out, "<details>\n<summary><strong>{title}</strong> ({n})</summary>\n\n| Game | Screen |\n|---|---|\n");
+        let _ = write!(out, "<details>\n<summary><strong>{title}</strong> ({n})</summary>\n\n| Game | Dedicated editor |\n|---|---|\n");
         for r in &console_rows[i..i + n] {
             out.push_str(r.2);
             out.push('\n');
@@ -1337,7 +1337,7 @@ pub(super) fn game_questions(g: &GameInfo) -> Vec<(&'static str, &'static str)> 
 /// The first line of a game page: what the editor offers for the game, with `{0}` for its name.
 pub(super) fn game_lead(g: &GameInfo) -> &'static str {
     match level(g).0 {
-        "Game screen" => "Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.",
+        "Dedicated editor" => "Universal Save Editor has a dedicated editor for {0}, with names for its items and values. Open your save, change what you want and load it in the game.",
         "Value search" => "Change the numbers in your {0} save, like money or ammo, with the value search in Universal Save Editor.",
         _ => "Universal Save Editor opens your {0} save as a list of every value by name, so you can find the one you want and change it.",
     }
@@ -1838,7 +1838,7 @@ fn build_site() {
         let search = search_name(g.name);
         let (lvl, lvl_note) = level(g);
         let what = description(g, &rows);
-        if what.is_none() && g.support == "Game screen" {
+        if what.is_none() && g.support == "Dedicated editor" {
             unmatched.push(g.name);
         }
         // A game whose page isn't out yet is in the list all the same, without a link.
@@ -2011,7 +2011,7 @@ fn build_site() {
 <ol>
 <li><a href="{DOWNLOAD}">Download the editor</a>, or open <a href="{WEB_APP}">the save editor online</a>.</li>
 <li>In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself.</li>
-<li>Change what you want. {full} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.</li>
+<li>Change what you want. {full} games have a dedicated editor, with every value named; other saves open as a list of values, or through value search.</li>
 <li>{how4}</li>
 </ol>
 <h2>What else it does</h2>
@@ -2021,7 +2021,7 @@ fn build_site() {
 {newest}{engine_guides}<h2>Browse by genre</h2>
 <ul class="grid genres">{genre_links}</ul>
 {series_links}<h2 id="games">Games</h2>
-<p>{full} games open on a screen made for them; the rest can be edited value by value. Type to find yours, or open the full list:</p>
+<p>{full} games have a dedicated editor; the rest can be edited value by value. Type to find yours, or open the full list:</p>
 <div class="find"><input id="q" type="search" placeholder="Find a game" aria-label="Find a game"><select id="only" aria-label="Genre or console">{only}</select></div>
 <p id="note" role="status"></p>
 <ul class="grid" id="found"></ul>
