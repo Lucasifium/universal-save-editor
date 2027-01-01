@@ -30,6 +30,9 @@ pub struct Options {
     pub ext: String,
     /// Where the file is: RE Engine saves are keyed to the Steam account in their path.
     pub path: Option<std::path::PathBuf>,
+    /// A file the save can't be opened without, picked by the player because it wasn't beside
+    /// the save (`Needs::File`).
+    pub key_file: Option<std::path::PathBuf>,
     /// A checksum the player chose to keep fixed (Tools › Find checksum).
     pub sum: Option<fmt::sumfind::Sum>,
     /// How the player chose to open the file (File › Open as), when not as detected.
@@ -837,6 +840,17 @@ impl Content {
     }
 }
 
+/// What a save can't be opened without, when the editor didn't find it.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Needs {
+    /// The compression library that some games install (see `oodle.rs`).
+    Library,
+    /// A file of this name that the game writes beside the save.
+    File(&'static str),
+    /// A file of this name in the folder of the save's own game.
+    Game(&'static str),
+}
+
 pub struct Decoded {
     pub layers: Vec<Layer>,
     pub content: Content,
@@ -844,6 +858,8 @@ pub struct Decoded {
     pub zip_entries: Vec<String>,
     /// Advice when the data couldn't be decoded (e.g. "looks encrypted").
     pub hint: Option<String>,
+    /// What the save can't be opened without, when that isn't on this computer.
+    pub needs: Option<Needs>,
 }
 
 pub fn describe(layers: &[Layer], content: &Content) -> String {
@@ -947,7 +963,7 @@ fn decode_deep(raw: &[u8], opts: &Options, depth: usize) -> Decoded {
         let rest = decode_deep(&inner, &Options { zip_entry, ..opts.clone() }, depth + 1);
         d.layers.push(layer);
         d.layers.extend(rest.layers);
-        return Decoded { layers: d.layers, content: rest.content, zip_entries: if entries.is_empty() { rest.zip_entries } else { entries }, hint: hint.or(rest.hint) };
+        return Decoded { layers: d.layers, content: rest.content, zip_entries: if entries.is_empty() { rest.zip_entries } else { entries }, hint: hint.or(rest.hint), needs: rest.needs };
     }
     if let (Content::Binary(_), ReadAs::Detected | ReadAs::NoScreen) = (&d.content, opts.read_as) {
         keep_sums(&mut d);
@@ -1066,7 +1082,7 @@ fn peel_base64_text(text: &str) -> Option<(Layer, Vec<u8>)> {
 }
 
 fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
-    let plain = |content| Decoded { layers: vec![], content, zip_entries: vec![], hint: None };
+    let plain = |content| Decoded { layers: vec![], content, zip_entries: vec![], hint: None, needs: None };
     match opts.read_as {
         ReadAs::Bytes => return plain(Content::Binary(raw.to_vec())),
         ReadAs::Text => {
@@ -1077,7 +1093,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         }
         _ => {}
     }
-    let mut ctx = Ctx { opts, zip_entries: vec![], hint: None };
+    let mut ctx = Ctx { opts, zip_entries: vec![], hint: None, needs: None };
     let mut layers = Vec::new();
     let mut data = raw.to_vec();
     // Console saves (PS3, PS4, PSP, Vita…) whose folder names the game: the patch
@@ -1124,7 +1140,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
         }
     }
     if opts.read_as == ReadAs::Unpacked {
-        return Decoded { layers, content: Content::Binary(data), zip_entries: ctx.zip_entries, hint: None };
+        return Decoded { layers, content: Content::Binary(data), zip_entries: ctx.zip_entries, hint: None, needs: None };
     }
     // Satisfactory: the world is read in place, taking the unpacked data rather than copying
     // it (a world can be over 100 MB); when it can't be read, it is shown as bytes.
@@ -1238,7 +1254,7 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     if cfg!(target_arch = "wasm32") && ctx.hint.is_none() {
         ctx.hint = download_only(&content).map(|t| crate::i18n::tr_any(t).into());
     }
-    Decoded { layers, content, zip_entries: ctx.zip_entries, hint: ctx.hint }
+    Decoded { layers, content, zip_entries: ctx.zip_entries, hint: ctx.hint, needs: ctx.needs }
 }
 
 /// Why the browser version shows a save it has no reader for as bytes, when the downloaded app
@@ -1298,6 +1314,24 @@ struct Ctx<'a> {
     opts: &'a Options,
     zip_entries: Vec<String>,
     hint: Option<String>,
+    needs: Option<Needs>,
+}
+
+impl Ctx<'_> {
+    /// The data is a save of `game` that couldn't be read, because of `why`.
+    fn unread(&mut self, game: &str, why: &str) {
+        let library = crate::problem::is(why, crate::problem::Problem::Library);
+        if library && crate::oodle::location().is_none() {
+            return self.lacks_library();
+        }
+        // With a library at hand, it was the data that didn't unpack.
+        self.hint = Some(crate::problem::note(game, if library { problem!(Unpack) } else { why }));
+    }
+
+    fn lacks_library(&mut self) {
+        self.needs = Some(Needs::Library);
+        self.hint = Some(crate::i18n::tr_any(crate::oodle::MISSING).into());
+    }
 }
 
 fn renpy_unzip(data: &[u8]) -> Option<(Layer, Vec<u8>)> {
@@ -1470,7 +1504,7 @@ fn rezip(archive: &[u8], name: &str, data: &[u8], renpy: bool) -> Result<Vec<u8>
 /// twice, at the start of the game state and on its own (after the header line, or as the
 /// archive's `meta` entry), so the separate copy follows an edit to it.
 fn pdx_sav_wrap(original: &[u8], zip_at: usize, data: &[u8]) -> Result<Vec<u8>, String> {
-    let h = fmt::pdxbin::SavHeader::read(original).ok_or("the save's header can't be read")?;
+    let h = fmt::pdxbin::SavHeader::read(original).ok_or(problem!(Damaged, "the save's header can't be read"))?;
     let mut prefix = original[..zip_at].to_vec();
     let inline = &original[h.len.min(zip_at)..zip_at];
     if h.binary() && !inline.is_empty() && !data.starts_with(inline) {
@@ -1585,15 +1619,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::CodePage(name) => {
             let text = std::str::from_utf8(&data).map_err(|e| e.to_string())?;
-            let page = encoding_rs::Encoding::for_label(name.as_bytes()).ok_or("unknown code page")?;
+            let page = encoding_rs::Encoding::for_label(name.as_bytes()).ok_or(problem!(Layout, "unknown code page"))?;
             let (out, _, bad) = page.encode(text);
             if bad {
-                return Err(format!("This game keeps its text in {name}, which doesn't have all of these letters"));
+                return Err(problem!(Letters, fmt "This game keeps its text in {name}, which doesn't have all of these letters"));
             }
             out.into_owned()
         }
         Layer::Utf16 { big_endian, bom } => {
-            let s = String::from_utf8(data).map_err(|_| "UTF-16 layer needs text".to_string())?;
+            let s = String::from_utf8(data).map_err(|_| problem!(Encoding, "UTF-16 layer needs text").to_string())?;
             let mut out = match (bom, big_endian) {
                 (false, _) => vec![],
                 (true, true) => vec![0xFE, 0xFF],
@@ -1609,7 +1643,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::PaddedGzip(size) => {
             let mut out = compress(GzEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?;
             if out.len() > *size {
-                return Err("The save no longer fits in the file's fixed size".into());
+                return Err(problem!(WontFit, "The save no longer fits in the file's fixed size").into());
             }
             out.resize(*size, 0);
             out
@@ -1682,7 +1716,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             b64.as_bytes().chunks(*width).map(|c| std::str::from_utf8(c).unwrap()).collect::<Vec<_>>().join(nl).into_bytes()
         }
         Layer::LzString => {
-            let s = String::from_utf8(data).map_err(|_| "LZString layer needs UTF-8 text".to_string())?;
+            let s = String::from_utf8(data).map_err(|_| problem!(Encoding, "LZString layer needs UTF-8 text").to_string())?;
             lz_str::compress_to_base64(s.as_str()).into_bytes()
         }
         Layer::RpgMzZlib => {
@@ -1764,7 +1798,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::HogwartsDb { head, size_at, count_at, tail, block: 0 } => {
             // An uncompressed database is the whole array.
             let mut out = head.as_ref().clone();
-            out[*count_at..count_at + 4].copy_from_slice(&u32::try_from(data.len()).map_err(|_| "database too large")?.to_le_bytes());
+            out[*count_at..count_at + 4].copy_from_slice(&u32::try_from(data.len()).map_err(|_| problem!(WontFit))?.to_le_bytes());
             out[*size_at..size_at + 8].copy_from_slice(&((data.len() + 4) as u64).to_le_bytes());
             out.extend_from_slice(&data);
             out.extend_from_slice(tail);
@@ -1779,7 +1813,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             let packed = crate::par::map(&parts, |p| crate::oodle::compress(p));
             let mut arr = Vec::with_capacity(inner.len() / 3);
             for (c, p) in packed.into_iter().zip(&parts) {
-                let c = c.ok_or("Couldn't pack the database again (no compression library found)")?;
+                let c = c.ok_or(problem!(RepackLibrary))?;
                 for v in [0x9E2A_83C1u64, *block, c.len() as u64, p.len() as u64, c.len() as u64, p.len() as u64] {
                     arr.extend(v.to_le_bytes());
                 }
@@ -1814,7 +1848,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ds1(w) => fmt::ds1::pack(w, &data)?,
         Layer::P5r { head } => fmt::p5r::pack(head, &data),
         Layer::BedrockLog(log) => fmt::bedrock_db::write_log(log, &data),
-        Layer::P5rConsole(was) => fmt::p5r_console::pack(was, &data).ok_or("the Persona 5 Royal data changed size")?,
+        Layer::P5rConsole(was) => fmt::p5r_console::pack(was, &data).ok_or(problem!(SameSize, "the Persona 5 Royal data changed size"))?,
         Layer::Ff12 { turn } => fmt::ff12::pack(*turn, &data)?,
         Layer::Ff13 { head } => fmt::ff13::pack(head, &data),
         Layer::Ffr { head } => fmt::ffr::pack(head, &data),
@@ -1843,7 +1877,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
         Layer::Gta5 => fmt::gta5::pack(&data)?,
         Layer::PalworldOodle => {
-            let packed = crate::oodle::compress(&data).ok_or("Couldn't pack the save again (no compression library found)")?;
+            let packed = crate::oodle::compress(&data).ok_or(problem!(RepackLibrary))?;
             let mut out = (data.len() as u32).to_le_bytes().to_vec();
             out.extend((packed.len() as u32).to_le_bytes());
             out.extend(b"PlM1");
@@ -1943,7 +1977,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             d
         }
         Layer::Ps2Card { image, file } => {
-            let card = fmt::memcard::Ps2Card::open(image).ok_or("the memory card image no longer reads")?;
+            let card = fmt::memcard::Ps2Card::open(image).ok_or(problem!(Reread, "the memory card image no longer reads"))?;
             let mut out = card.write_file(image, file, &data)?;
             // .hack keeps each slot's checksum and preview in the folder's system file.
             if fmt::dothack::is_slot_file(&file.name) {
@@ -1990,7 +2024,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
                 let full = if sizes.len() == 1 { sizes[0].max(0x10_0000) } else { sizes[0] } as usize;
                 let room = (prefix.len() - fzlc - 12) / 12;
                 if *tagged || *stored || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
-                    return Err("this save's data can't change size".into());
+                    return Err(problem!(SameSize, "this save's data can't change size").into());
                 }
                 sizes = data.chunks(full).map(|c| c.len() as u32).collect();
                 out[fzlc + 4..fzlc + 8].copy_from_slice(&(sizes.len() as u32).to_le_bytes());
@@ -2095,7 +2129,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             // XCOM 2 reads its chunks one after the other whatever their sizes, so a save that grew or
             // shrank is cut into chunks of the block size; the older game's saves keep their sizes.
             if !same && (!*xcom2 || *block == 0) {
-                return Err("this save's data can't change size".into());
+                return Err(problem!(SameSize, "this save's data can't change size").into());
             }
             let sizes: Vec<u32> = if same {
                 sizes.clone()
@@ -2139,7 +2173,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             // Written the way the game does: everything, then a sync flush and no final block,
             // cut into 64 KiB chunks.
             // The header is edited with the game data and may have changed.
-            let (start, data) = fmt::civ5::split(&data).ok_or("the start of the unpacked data was changed, so it can't be packed again")?;
+            let (start, data) = fmt::civ5::split(&data).ok_or(problem!(Repack, "the start of the unpacked data was changed, so it can't be packed again"))?;
             let mut out = start.to_vec();
             let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::new(6));
             e.write_all(data).map_err(|e| e.to_string())?;
@@ -2282,7 +2316,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::OblivionRemastered(Arc::new(l)), p));
             }
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
+                ctx.unread("Oblivion Remastered", &e);
                 return None;
             }
         }
@@ -2755,12 +2789,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::BedrockLog(log), player));
         }
     }
-    match fmt::acnh::open(data, ctx.opts.path.as_deref()) {
+    match fmt::acnh::open(data, ctx.opts.path.as_deref(), ctx.opts.key_file.as_deref()) {
         Some(fmt::acnh::Found::Open { header, plain }) => {
             ctx.hint = Some(tx("Animal Crossing: New Horizons save: decrypted with the header file beside it and encrypted again on save. Keep the two files together.").into());
             return Some((Layer::Acnh { header }, plain));
         }
-        Some(fmt::acnh::Found::NoHeader) => {
+        Some(fmt::acnh::Found::NoHeader(name)) => {
+            ctx.needs = Some(Needs::File(name));
             ctx.hint = Some(tx("This looks like an Animal Crossing: New Horizons save, but the header file that opens it is missing or belongs to another save. Open main.dat with mainHeader.dat beside it, or personal.dat with personalHeader.dat beside it.").into());
         }
         Some(fmt::acnh::Found::Newer) => {
@@ -3043,7 +3078,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Ds1(Arc::new(w)), p));
         }
         if fmt::ds1::needs_oodle(data) {
-            ctx.hint = Some(crate::i18n::tr_any(crate::oodle::MISSING).into());
+            ctx.lacks_library();
             return None;
         }
     }
@@ -3109,7 +3144,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         match fmt::pbz::unpack(data) {
             Ok((l, p)) => return Some((Layer::Pbz(Arc::new(l)), p)),
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
+                ctx.unread("Phantom Blade Zero", &e);
                 return None;
             }
         }
@@ -3120,7 +3155,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::Deathloop(Arc::new(l)), p));
             }
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
+                ctx.unread("Deathloop", &e);
                 return None;
             }
         }
@@ -3131,7 +3166,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::AtomicHeart(Arc::new(l)), p));
             }
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
+                ctx.unread("Atomic Heart", &e);
                 return None;
             }
         }
@@ -3142,7 +3177,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::Sn2(Arc::new(l)), p));
             }
             Err(e) => {
-                ctx.hint = Some(e);
+                ctx.unread("Subnautica 2", &e);
                 return None;
             }
         }
@@ -3155,7 +3190,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::PalworldOodle, p));
             }
         }
-        ctx.hint = Some(crate::i18n::tr_any(crate::oodle::MISSING).into());
+        ctx.unread("Palworld", problem!(Library));
         return None;
     }
     if std::str::from_utf8(data).is_err() {
@@ -3305,7 +3340,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::KhPng { png: Arc::new(data.to_vec()), entry, name }, plain));
             }
             Err(e) => {
-                ctx.hint = Some(e);
+                ctx.unread("Kingdom Hearts", &e);
                 return None;
             }
         }
@@ -3320,7 +3355,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::Ff16 { png: Arc::new(data.to_vec()), entry, name }, plain));
             }
             Err(e) => {
-                ctx.hint = Some(e);
+                if e == fmt::ff16::MISSING {
+                    ctx.needs = Some(Needs::Game(fmt::ff16::EXE));
+                    ctx.hint = Some(crate::i18n::tr_any(&e).into());
+                } else {
+                    ctx.unread("Final Fantasy XVI", &e);
+                }
                 return None;
             }
         }
@@ -3474,7 +3514,7 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         match b {
             Some(b) => inner.extend(b),
             None => {
-                ctx.hint = Some(format!("{} {}", crate::i18n::tr("Hogwarts Legacy keeps gold, experience and the inventory in a compressed database."), crate::i18n::tr_any(crate::oodle::MISSING)));
+                ctx.unread("Hogwarts Legacy", problem!(Library));
                 return None;
             }
         }
@@ -3565,7 +3605,7 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
 #[cfg(test)]
 pub fn cdpr_plain(data: &[u8]) -> Option<(usize, Vec<u8>, Vec<u8>)> {
     let opts = Options::default();
-    let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
+    let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None, needs: None };
     match peel_cdpr(data, &mut ctx)? {
         (Layer::Cdpr { prefix, footer, .. }, plain) => Some((prefix.len(), plain, footer.to_vec())),
         _ => None,
@@ -3900,7 +3940,7 @@ fn png_replace(png: &[u8], kind: &[u8; 4], data: &[u8]) -> Result<Vec<u8>, Strin
         let len = u32::from_be_bytes(png[i..i + 4].try_into().unwrap()) as usize;
         let end = i + 12 + len;
         if end > png.len() {
-            return Err("damaged PNG".into());
+            return Err(problem!(Damaged, "damaged PNG").into());
         }
         if &png[i + 4..i + 8] == kind && !done {
             let mut crc = flate2::Crc::new();
@@ -3917,7 +3957,7 @@ fn png_replace(png: &[u8], kind: &[u8; 4], data: &[u8]) -> Result<Vec<u8>, Strin
         i = end;
     }
     out.extend_from_slice(&png[i..]);
-    done.then_some(out).ok_or_else(|| "chunk not found".into())
+    done.then_some(out).ok_or_else(|| problem!(Missing, "chunk not found").into())
 }
 
 /// How much a file name looks like the main save data (higher = more likely).
@@ -3982,8 +4022,8 @@ pub fn copeck_newest(layers: &[Layer]) -> Option<String> {
 
 /// Puts a file back: in its place if it fits, else after the last file.
 fn copeck_put(pack: &[u8], entry: usize, data: &[u8]) -> Result<Vec<u8>, String> {
-    let files = copeck_entries(pack).ok_or("the Cairn save pack can't be read")?;
-    let (_, _, at, size, _) = files.iter().find(|f| f.0 == entry).cloned().ok_or("the file is missing from the pack")?;
+    let files = copeck_entries(pack).ok_or(problem!(Damaged, "the Cairn save pack can't be read"))?;
+    let (_, _, at, size, _) = files.iter().find(|f| f.0 == entry).cloned().ok_or(problem!(Missing, "the file is missing from the pack"))?;
     let mut out = pack.to_vec();
     let new_at = if data.len() <= size {
         out[at..at + size].fill(0);
@@ -3992,7 +4032,7 @@ fn copeck_put(pack: &[u8], entry: usize, data: &[u8]) -> Result<Vec<u8>, String>
         let end = files.iter().map(|f| f.2 + f.3).max().unwrap_or(0);
         let a = (end + 15) & !15;
         if a + data.len() > out.len() {
-            return Err("the Cairn save pack is full".into());
+            return Err(problem!(NoRoom, "the Cairn save pack is full").into());
         }
         out[at..at + size].fill(0);
         a
@@ -4177,12 +4217,12 @@ fn json_by_path_open(data: &[u8]) -> Option<(Layer, Vec<u8>)> {
 }
 
 fn json_by_path_close(json: &[u8], ends_with_newline: bool) -> Result<Vec<u8>, String> {
-    let Value::Object(top) = serde_json::from_slice::<Value>(json).map_err(|e| format!("not JSON: {e}"))? else {
+    let Value::Object(top) = serde_json::from_slice::<Value>(json).map_err(|e| problem!(OtherFile, fmt "not JSON: {e}"))? else {
         return Err("a JSON-lines save is an object of nodes".into());
     };
     let mut lines = vec![];
     for (path, node) in top {
-        let Value::Object(mut o) = node else { return Err(format!("{path} must stay an object")) };
+        let Value::Object(mut o) = node else { return Err(problem!(Kind, fmt "{path} must stay an object")) };
         o.insert("path".to_string(), Value::String(path));
         let mut entries: Vec<(String, Value)> = o.into_iter().collect();
         entries.sort_by(|a, b| a.0.cmp(&b.0));
@@ -4226,7 +4266,7 @@ fn base64_values_open(text: &str) -> Option<(Layer, Vec<u8>)> {
 }
 
 fn base64_values_close(json: &[u8], crlf: bool) -> Result<Vec<u8>, String> {
-    let Value::Array(a) = serde_json::from_slice::<Value>(json).map_err(|e| format!("not JSON: {e}"))? else {
+    let Value::Array(a) = serde_json::from_slice::<Value>(json).map_err(|e| problem!(OtherFile, fmt "not JSON: {e}"))? else {
         return Err("a base64-values save is a list".into());
     };
     let nl = if crlf { "\r\n" } else { "\n" };
@@ -4617,7 +4657,7 @@ mod civ5_tests {
         assert!(file.starts_with(&header));
         assert!(file.len() > header.len() + 2 * CIV5_CHUNK, "needs several chunks");
         let opts = Options::default();
-        let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
+        let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None, needs: None };
         let (back, data) = peel_civ5(&file, &mut ctx).unwrap();
         assert_eq!(data, both);
         let Layer::Civ5 { chunked, trailer } = &back else { panic!() };

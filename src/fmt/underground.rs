@@ -190,8 +190,8 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let third = pro_skater(d);
     let checked = third.is_none();
-    let game = third.or_else(|| game(d)).filter(|g| !another_game(d, g)).ok_or("not one of these games")?;
-    let r = tree(d, game.start).ok_or("a value of this save can't be read")?;
+    let game = third.or_else(|| game(d)).filter(|g| !another_game(d, g)).ok_or(problem!(OtherFile, "not one of these games"))?;
+    let r = tree(d, game.start).ok_or(problem!(Damaged, "a value of this save can't be read"))?;
     // The Pro Skater games have points to spend, the Underground ones don't.
     let pros = game.other.1 == "Points to spend";
     let mut b = Builder::new(d);
@@ -225,7 +225,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         number(stat, at, u8::from(!pros), most);
     }
     if b.is_empty() {
-        return Err("no skaters in this save".into());
+        return Err(problem!(Missing, "no skaters in this save").into());
     }
     Ok(b.finish(game.kind, if checked { Checksum::Custom(seal) } else { Checksum::None }))
 }

@@ -221,8 +221,8 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let u = if looks(d) { unpack(d, LARGEST) } else { None };
-    let u = u.filter(|u| u.len() < LARGEST).ok_or("This is not an El Matador save, or a part of it is damaged.")?;
-    let player = player(&u).ok_or("The player is missing from this save.")?;
+    let u = u.filter(|u| u.len() < LARGEST).ok_or(problem!(OtherFile, "This is not an El Matador save, or a part of it is damaged"))?;
+    let player = player(&u).ok_or(problem!(NoPlayer, "The player is missing from this save"))?;
     let mut b = Builder::new(&u);
     b.info(&["Save", "Level"], level(&u).unwrap_or(""));
     for (name, at, most) in player.ammo {

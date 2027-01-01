@@ -135,7 +135,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (open, players) = work(d, true).ok_or(bad)?;
     let him = match &players[..] {
         [one] => one.clone(),
-        [] => return Err("This save is from the start of a mission and holds no health or ammo yet. Open one from later in the mission.".into()),
+        [] => return Err(problem!(Missing, "This save is from the start of a mission and holds no health or ammo yet. Open one from later in the mission").into()),
         _ => return Err(bad.into()),
     };
     let float = |at| u32_at(&open, him.start + at).map(f32::from_bits).filter(|v| (1.0..=9999.0).contains(v));

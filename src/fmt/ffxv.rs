@@ -123,7 +123,7 @@ pub fn encrypt(plain: &[u8], foot: &[u8]) -> Result<Vec<u8>, String> {
 
 pub fn encrypt_with(key: &[u8; 24], plain: &[u8], foot: &[u8]) -> Result<Vec<u8>, String> {
     if plain.len() % 16 != 0 || foot.len() != FOOTER {
-        return Err("Final Fantasy XV saves must stay a whole number of 16-byte blocks".into());
+        return Err(problem!(SameSize, "Final Fantasy XV saves must stay a whole number of 16-byte blocks").into());
     }
     let iv: [u8; 16] = foot[..16].try_into().unwrap();
     let tweak = &foot[16..32];
@@ -311,7 +311,7 @@ fn item_name(id: u32) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let s = schema(d).ok_or("not a Final Fantasy XV gameplay save")?;
+    let s = schema(d).ok_or(problem!(OtherFile, "not a Final Fantasy XV gameplay save"))?;
     let mut b = Builder::new(d);
     let le32 = |at: usize| u32::from_le_bytes(d[at..at + 4].try_into().unwrap());
 
@@ -347,8 +347,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     // Party money and points.
-    let (_, pid, pm) = s.get("Black.Save.Party.SavePartyDataStruct").ok_or("no party data")?;
-    let pat = find_first(d, pid, 24, s.end).ok_or("no party data")? + 8;
+    let (_, pid, pm) = s.get("Black.Save.Party.SavePartyDataStruct").ok_or(problem!(Missing, "no party data"))?;
+    let pat = find_first(d, pid, 24, s.end).ok_or(problem!(Missing, "no party data"))? + 8;
     let pl = layout(pm);
     for (label, member, hi) in PARTY {
         if let Some((_, off, kind)) = pl.iter().find(|x| x.0 == member) {
@@ -357,9 +357,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     // Characters: SavePlayerStruct holds the name, then SaveStatusStruct, then SavePlayerStatusStruct.
-    let (_, plid, _) = s.get("Black.Save.Player.SavePlayerStruct").ok_or("no characters")?;
-    let (_, stid, stm) = s.get("Black.Save.Player.SaveStatusStruct").ok_or("no characters")?;
-    let (_, psid, psm) = s.get("Black.Save.Player.SavePlayerStatusStruct").ok_or("no characters")?;
+    let (_, plid, _) = s.get("Black.Save.Player.SavePlayerStruct").ok_or(problem!(NoPlayer, "no characters"))?;
+    let (_, stid, stm) = s.get("Black.Save.Player.SaveStatusStruct").ok_or(problem!(NoPlayer, "no characters"))?;
+    let (_, psid, psm) = s.get("Black.Save.Player.SavePlayerStatusStruct").ok_or(problem!(NoPlayer, "no characters"))?;
     let (sl, psl) = (layout(stm), layout(psm));
     for at in find_all(d, plid, s.end) {
         // object, character and default character entry ids, then the name (u32 length + bytes).

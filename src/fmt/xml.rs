@@ -174,7 +174,7 @@ impl<'a> P<'a> {
     }
     fn skip_until(&mut self, t: &str) -> Result<(), String> {
         let rest = &self.s[self.pos..];
-        let i = rest.find(t).ok_or_else(|| format!("unterminated {t}"))?;
+        let i = rest.find(t).ok_or_else(|| problem!(Damaged, fmt "unterminated {t}"))?;
         self.pos += i + t.len();
         Ok(())
     }
@@ -189,7 +189,7 @@ impl<'a> P<'a> {
             self.pos += 1;
         }
         if start == self.pos {
-            return Err(format!("expected a name at byte {start}"));
+            return Err(problem!(Layout, fmt "expected a name at byte {start}"));
         }
         Ok(&self.s[start..self.pos])
     }
@@ -229,11 +229,11 @@ impl<'a> P<'a> {
         let name = self.name()?;
         self.ws();
         if !self.starts("=") {
-            return Err(format!("expected '=' after attribute {name}"));
+            return Err(problem!(Layout, fmt "expected '=' after attribute {name}"));
         }
         self.pos += 1;
         self.ws();
-        let quote = *self.b.get(self.pos).ok_or("unexpected end")?;
+        let quote = *self.b.get(self.pos).ok_or(problem!(CutOff))?;
         if quote != b'"' && quote != b'\'' {
             return Err("attribute value must be quoted".into());
         }
@@ -243,7 +243,7 @@ impl<'a> P<'a> {
             self.pos += 1;
         }
         if self.pos >= self.b.len() {
-            return Err("unterminated attribute".into());
+            return Err(problem!(Damaged, "unterminated attribute").into());
         }
         let end = self.pos;
         self.pos += 1;
@@ -252,7 +252,7 @@ impl<'a> P<'a> {
     /// What comes next inside an element, stepping past it unless it is a tag.
     fn content(&mut self) -> Result<Content<'a>, String> {
         if self.pos >= self.b.len() {
-            return Err("unclosed element".into());
+            return Err(problem!(Damaged, "unclosed element").into());
         }
         if self.starts("</") {
             return Ok(Content::End);
@@ -283,11 +283,11 @@ impl<'a> P<'a> {
         let mut open: Vec<(u32, &str)> = vec![];
         loop {
             if open.len() > 512 {
-                return Err("nested too deep".into());
+                return Err(problem!(Layout, "nested too deep").into());
             }
             let tag_start = self.pos as u32;
             if !self.starts("<") {
-                return Err(format!("expected '<' at byte {}", self.pos));
+                return Err(problem!(Layout, fmt "expected '<' at byte {}", self.pos));
             }
             self.pos += 1;
             let name = self.name()?;
@@ -309,11 +309,11 @@ impl<'a> P<'a> {
                         self.pos += 2;
                         let end_name = self.name()?;
                         if end_name != name {
-                            return Err(format!("</{end_name}> doesn't match <{name}>"));
+                            return Err(problem!(Damaged, fmt "</{end_name}> doesn't match <{name}>"));
                         }
                         self.ws();
                         if !self.starts(">") {
-                            return Err("expected '>'".into());
+                            return Err(problem!(Layout, "expected '>'").into());
                         }
                         self.pos += 1;
                         let next = spans.len() as u32;
@@ -396,7 +396,7 @@ fn parse_root(s: &str) -> Result<Elems<'_>, String> {
     p.misc()?;
     p.ws();
     if p.pos != p.b.len() {
-        return Err("extra content after the root element".into());
+        return Err(problem!(Damaged, "extra content after the root element").into());
     }
     Ok(Elems { s, spans })
 }
@@ -680,11 +680,11 @@ impl Backend for XmlBackend {
         if let Leaf::Text { start, end, .. } = self.leaves[leaf] {
             let kept = &self.raw[start as usize..end as usize];
             if std::str::from_utf8(kept).is_err() || kept.iter().any(|c| c.is_ascii_control() && !c.is_ascii_whitespace()) {
-                return Err("this text holds characters the editor can't write".into());
+                return Err(problem!(Letters, "this text holds characters the editor can't write").into());
             }
         }
         if matches!(self.leaves[leaf], Leaf::Member(_)) && !v.is_boolean() {
-            return Err("this is on or off".into());
+            return Err(problem!(OnOff).into());
         }
         if let (Leaf::Slot(f), Some(b)) = (&self.leaves[leaf], &self.backpack) {
             return b.check(*f, v);
@@ -693,7 +693,7 @@ impl Backend for XmlBackend {
             // Only a whole number as such: 5.0 would be written as "5.0".
             match v.as_i64().or_else(|| v.as_u64().and_then(|u| i64::try_from(u).ok())) {
                 Some(n) if (lo..=hi).contains(&n) => {}
-                _ => return Err(format!("Must be a whole number between {lo} and {hi}")),
+                _ => return Err(format!("this must be a whole number from {lo} to {hi}")),
             }
         }
         if let (Leaf::Text { cdata: true, .. }, Some(s)) = (&self.leaves[leaf], v.as_str()) {

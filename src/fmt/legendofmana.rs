@@ -43,7 +43,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Legend of Mana save".into());
+        return Err(problem!(OtherFile, "not a Legend of Mana save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Lucre"], LUCRE, Kind::U32, 0, 99_999_999);

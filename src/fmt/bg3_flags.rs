@@ -215,8 +215,8 @@ pub fn sync_story(old: &[u8], new: &[u8], story_bytes: &[u8]) -> Result<Option<V
     if set.is_empty() && cleared.is_empty() {
         return Ok(None);
     }
-    let story = osiris::read(story_bytes).ok_or("the story file doesn't read")?;
-    let db = story.db("DB_GlobalFlag").ok_or("the story has no global flag list")?;
+    let story = osiris::read(story_bytes).ok_or(problem!(Damaged, "the story file doesn't read"))?;
+    let db = story.db("DB_GlobalFlag").ok_or(problem!(Missing, "the story has no global flag list"))?;
     let names = names(&story);
     let have: HashSet<String> = db.facts.iter().filter_map(|f| match f.values.first() {
         Some(Val::Str(s)) => osiris::guid_of(s).map(str::to_ascii_lowercase),
@@ -230,7 +230,7 @@ pub fn sync_story(old: &[u8], new: &[u8], story_bytes: &[u8]) -> Result<Option<V
         let head = b.len().checked_sub(s.len() + 1)?;
         let ok = f.values.len() == 1 && s.is_ascii() && b[0] == 1 && head >= 2 && b[head - 1] == 1 && b[..head].contains(&b'0') && b[b.len() - 1] == 0xAD;
         ok.then(|| b[..head].to_vec())
-    }).ok_or("no flag in the story's list to copy the layout from")?;
+    }).ok_or(problem!(Layout, "no flag in the story's list to copy the layout from"))?;
     let mut drop: Vec<(usize, usize)> = db.facts.iter().filter(|f| match f.values.first() {
         Some(Val::Str(s)) => osiris::guid_of(s).is_some_and(|g| cleared.contains(&g.to_ascii_lowercase())),
         _ => false,
@@ -240,7 +240,7 @@ pub fn sync_story(old: &[u8], new: &[u8], story_bytes: &[u8]) -> Result<Option<V
         if have.contains(g) {
             continue;
         }
-        let full = names.get(g).ok_or_else(|| format!("flag {g} has no name in the story"))?;
+        let full = names.get(g).ok_or_else(|| problem!(Missing, fmt "flag {g} has no name in the story"))?;
         add.extend(&template);
         add.extend(full.bytes().map(|c| c ^ 0xAD));
         add.push(0xAD);
@@ -255,7 +255,7 @@ pub fn sync_story(old: &[u8], new: &[u8], story_bytes: &[u8]) -> Result<Option<V
         out.extend(&story_bytes[p..*s]);
         p = *e;
         if p > insert_at {
-            return Err("unexpected story layout".into());
+            return Err(problem!(Layout, "unexpected story layout").into());
         }
     }
     out.extend(&story_bytes[p..insert_at]);
@@ -264,10 +264,10 @@ pub fn sync_story(old: &[u8], new: &[u8], story_bytes: &[u8]) -> Result<Option<V
     // The count sits before every fact, so nothing before it moved.
     out[db.count_at..db.count_at + 4].copy_from_slice(&(count as u32).to_le_bytes());
     // Read back: the list must hold exactly the expected flags.
-    let check = osiris::read(&out).ok_or("the edited story doesn't read back")?;
+    let check = osiris::read(&out).ok_or(problem!(Reread, "the edited story doesn't read back"))?;
     let got = check.db("DB_GlobalFlag").map_or(0, |d| d.facts.len());
     if got != count || check.databases.len() != story.databases.len() {
-        return Err("the edited story doesn't read back as expected".into());
+        return Err(problem!(Reread, "the edited story doesn't read back as expected").into());
     }
     Ok(Some(out))
 }

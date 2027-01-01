@@ -72,8 +72,8 @@ impl Backend for SqliteBackend {
                     Value::Bool(b) => (*b as i64).into(),
                     Value::String(s) => s.clone().into(),
                     Value::Number(n) if c.is_int => int_in(v, i64::MIN as i128, i64::MAX as i128, "This number").map(|x| x as i64)?.into(),
-                    Value::Number(n) => n.as_f64().ok_or("bad number")?.into(),
-                    _ => return Err("unsupported value".into()),
+                    Value::Number(n) => n.as_f64().ok_or(problem!(Damaged, "bad number"))?.into(),
+                    _ => return Err(problem!(Kind, "unsupported value").into()),
                 };
                 conn.execute(&sql, rusqlite::params![param, c.rowid]).map_err(err)?;
             }

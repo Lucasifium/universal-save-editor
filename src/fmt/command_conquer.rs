@@ -352,13 +352,13 @@ impl Backend for Yuri {
         if changes.is_empty() {
             return Ok((*self.file).clone());
         }
-        self.put(changes).ok_or_else(|| "the changed save does not fit in the file".to_string())
+        self.put(changes).ok_or_else(|| problem!(WontFit, "the changed save does not fit in the file").to_string())
     }
 
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
             Some(n) if (0..=MOST).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {MOST}")),
+            _ => Err(format!("this must be a whole number from 0 to {MOST}")),
         }
     }
 

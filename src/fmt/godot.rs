@@ -71,7 +71,7 @@ struct R<'a> {
 
 impl R<'_> {
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -82,13 +82,13 @@ impl R<'_> {
     fn count(&mut self) -> Result<usize, String> {
         let n = (self.u32()? & 0x7FFF_FFFF) as usize;
         if n > self.d.len() {
-            return Err("bad count".into());
+            return Err(problem!(Damaged, "bad count").into());
         }
         Ok(n)
     }
     fn string(&mut self) -> Result<String, String> {
         let n = self.count()?;
-        let s = String::from_utf8(self.take(n)?.to_vec()).map_err(|_| "invalid text")?;
+        let s = String::from_utf8(self.take(n)?.to_vec()).map_err(|_| problem!(Damaged, "invalid text"))?;
         self.take((4 - n % 4) % 4)?;
         Ok(s)
     }
@@ -113,11 +113,11 @@ impl R<'_> {
     }
     fn value(&mut self, depth: usize) -> Result<V, String> {
         if depth > 256 {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         let header = self.u32()?;
         let ty = header & 0xFFFF;
-        let ty = if self.old { *OLD_TYPES.get(ty as usize).ok_or("unsupported Variant type")? } else { ty };
+        let ty = if self.old { *OLD_TYPES.get(ty as usize).ok_or(problem!(Layout, "unsupported Variant type"))? } else { ty };
         let flags = header & !0xFFFF;
         let wide = flags & FLAG_64 != 0;
         let known = match ty {
@@ -126,7 +126,7 @@ impl R<'_> {
             _ => FLAG_64,
         };
         if flags & !known != 0 {
-            return Err("unsupported Variant flags".into());
+            return Err(problem!(Layout, "unsupported Variant flags").into());
         }
         Ok(match ty {
             0 => V::Nil,
@@ -140,7 +140,7 @@ impl R<'_> {
                 let start = self.pos;
                 let names = self.u32()?;
                 if names & 0x8000_0000 == 0 {
-                    return Err("unsupported node path".into());
+                    return Err(problem!(Layout, "unsupported node path").into());
                 }
                 let (names, subs, flags) = (names & 0x7FFF_FFFF, self.u32()?, self.u32()?);
                 let mut all = vec![];
@@ -221,7 +221,7 @@ impl R<'_> {
                 } else if let Some(&(_, n)) = INT_TYPES.iter().find(|(id, _)| *id == t) {
                     V::Ints(t, (0..n).map(|_| self.u32().map(|x| x as i32)).collect::<Result<_, _>>()?)
                 } else {
-                    return Err(format!("unsupported Variant type {t}"));
+                    return Err(problem!(Layout, fmt "unsupported Variant type {t}"));
                 }
             }
         })
@@ -391,8 +391,8 @@ struct GodotBackend {
 fn number(v: &Value, max: f64) -> Result<f64, String> {
     match v.as_f64() {
         Some(f) if f.abs() <= max => Ok(f),
-        Some(_) => Err("this number is too large".into()),
-        None => Err("must be a number".into()),
+        Some(_) => Err(problem!(OutOfRange).into()),
+        None => Err(problem!(Number).into()),
     }
 }
 
@@ -408,31 +408,31 @@ fn at<'a>(v: &'a V, path: &[usize]) -> Option<&'a V> {
 
 /// A whole list of texts.
 fn texts(new: &Value) -> Result<Vec<String>, String> {
-    let list = new.as_array().ok_or("must be a list")?;
-    list.iter().map(|e| Ok(e.as_str().ok_or("must be text")?.to_string())).collect()
+    let list = new.as_array().ok_or(problem!(Kind, "must be a list"))?;
+    list.iter().map(|e| Ok(e.as_str().ok_or(problem!(Text))?.to_string())).collect()
 }
 
 fn apply(v: &mut V, path: &[usize], new: &Value) -> Result<(), String> {
     match (v, path) {
-        (V::Bool(b), []) => *b = new.as_bool().ok_or("must be on/off")?,
+        (V::Bool(b), []) => *b = new.as_bool().ok_or(problem!(OnOff))?,
         (V::Int(i), []) => *i = int_in(new, i64::MIN as i128, i64::MAX as i128, "This number")? as i64,
         (V::Float(f), []) => *f = number(new, f64::MAX)?,
-        (V::Str(s), []) => *s = new.as_str().ok_or("must be text")?.to_string(),
+        (V::Str(s), []) => *s = new.as_str().ok_or(problem!(Text))?.to_string(),
         (V::Array(_, items), []) => *items = texts(new)?.into_iter().map(V::Str).collect(),
         (V::PackedStr(_, a), []) => *a = texts(new)?,
-        (V::Floats(_, wide, c), [i]) => *c.get_mut(*i).ok_or("bad index")? = number(new, if *wide { f64::MAX } else { f32::MAX.into() })?,
-        (V::Ints(_, c), [i]) => *c.get_mut(*i).ok_or("bad index")? = int_in(new, i32::MIN as i128, i32::MAX as i128, "This number")? as i32,
-        (V::PackedBytes(a), [i]) => *a.get_mut(*i).ok_or("bad index")? = int_in(new, 0, 255, "A byte")? as u8,
-        (V::PackedI32(a), [i]) => *a.get_mut(*i).ok_or("bad index")? = int_in(new, i32::MIN as i128, i32::MAX as i128, "This number")? as i32,
-        (V::PackedI64(a), [i]) => *a.get_mut(*i).ok_or("bad index")? = int_in(new, i64::MIN as i128, i64::MAX as i128, "This number")? as i64,
-        (V::PackedF32(a), [i]) => *a.get_mut(*i).ok_or("bad index")? = number(new, f32::MAX.into())? as f32,
-        (V::PackedF64(a), [i]) => *a.get_mut(*i).ok_or("bad index")? = number(new, f64::MAX)?,
-        (V::PackedStr(_, a), [i]) => *a.get_mut(*i).ok_or("bad index")? = new.as_str().ok_or("must be text")?.to_string(),
-        (V::PackedVec(_, _, a), [i]) => *a.get_mut(*i).ok_or("bad index")? = number(new, f32::MAX.into())? as f32,
-        (V::Dict(_, pairs), [i, rest @ ..]) => apply(&mut pairs.get_mut(*i).ok_or("bad index")?.1, rest, new)?,
-        (V::Array(_, items), [i, rest @ ..]) => apply(items.get_mut(*i).ok_or("bad index")?, rest, new)?,
-        (V::Object(_, props), [i, rest @ ..]) => apply(&mut props.get_mut(*i).ok_or("bad index")?.1, rest, new)?,
-        _ => return Err("this value can't be edited".into()),
+        (V::Floats(_, wide, c), [i]) => *c.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = number(new, if *wide { f64::MAX } else { f32::MAX.into() })?,
+        (V::Ints(_, c), [i]) => *c.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = int_in(new, i32::MIN as i128, i32::MAX as i128, "This number")? as i32,
+        (V::PackedBytes(a), [i]) => *a.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = int_in(new, 0, 255, "A byte")? as u8,
+        (V::PackedI32(a), [i]) => *a.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = int_in(new, i32::MIN as i128, i32::MAX as i128, "This number")? as i32,
+        (V::PackedI64(a), [i]) => *a.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = int_in(new, i64::MIN as i128, i64::MAX as i128, "This number")? as i64,
+        (V::PackedF32(a), [i]) => *a.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = number(new, f32::MAX.into())? as f32,
+        (V::PackedF64(a), [i]) => *a.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = number(new, f64::MAX)?,
+        (V::PackedStr(_, a), [i]) => *a.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = new.as_str().ok_or(problem!(Text))?.to_string(),
+        (V::PackedVec(_, _, a), [i]) => *a.get_mut(*i).ok_or(problem!(Lost, "bad index"))? = number(new, f32::MAX.into())? as f32,
+        (V::Dict(_, pairs), [i, rest @ ..]) => apply(&mut pairs.get_mut(*i).ok_or(problem!(Lost, "bad index"))?.1, rest, new)?,
+        (V::Array(_, items), [i, rest @ ..]) => apply(items.get_mut(*i).ok_or(problem!(Lost, "bad index"))?, rest, new)?,
+        (V::Object(_, props), [i, rest @ ..]) => apply(&mut props.get_mut(*i).ok_or(problem!(Lost, "bad index"))?.1, rest, new)?,
+        _ => return Err(problem!(Fixed).into()),
     }
     Ok(())
 }
@@ -579,7 +579,7 @@ fn read_as(d: &[u8], old: bool, records: bool) -> Result<GodotDoc, String> {
         let end = if records { r.u32()? as usize + r.pos } else { d.len() };
         values.push(r.value(0)?);
         if r.pos != end {
-            return Err("record length mismatch".into());
+            return Err(problem!(Damaged, "record length mismatch").into());
         }
     }
     let doc = GodotDoc { records, old, values };
@@ -591,16 +591,16 @@ fn read_as(d: &[u8], old: bool, records: bool) -> Result<GodotDoc, String> {
         _ => false,
     });
     if !structured || serialize(&doc) != d {
-        return Err("not a Godot Variant file".into());
+        return Err(problem!(OtherFile, "not a Godot Variant file").into());
     }
     Ok(doc)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() < 8 {
-        return Err("too short".into());
+        return Err(problem!(CutOff, "too short").into());
     }
-    let doc = [(false, true), (false, false), (true, true), (true, false)].into_iter().find_map(|(old, records)| read_as(d, old, records).ok()).ok_or("not a Godot Variant file")?;
+    let doc = [(false, true), (false, false), (true, true), (true, false)].into_iter().find_map(|(old, records)| read_as(d, old, records).ok()).ok_or(problem!(OtherFile, "not a Godot Variant file"))?;
     let mut b = B { paths: vec![], editable: HashMap::new() };
     let view = if doc.values.len() == 1 {
         b.view(&doc.values[0], "", &mut vec![0])

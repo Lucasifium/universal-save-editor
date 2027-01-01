@@ -78,7 +78,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Layout { title, difficulty, places, base } = layout(d).ok_or("not a Sid Meier's Pirates! save")?;
+    let Layout { title, difficulty, places, base } = layout(d).ok_or(problem!(OtherFile, "not a Sid Meier's Pirates! save"))?;
     let mut b = Builder::new(d);
     let personal = |i: usize| base + 4 * i;
 

@@ -45,7 +45,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (player, vars) = player(d).filter(|_| looks(d)).ok_or("This is not an Ittle Dew 2 save, or the game has not begun yet.")?;
+    let (player, vars) = player(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "This is not an Ittle Dew 2 save, or the game has not begun yet"))?;
     let number = |at: Option<Range<usize>>| at.and_then(|r| std::str::from_utf8(&d[r]).ok()?.parse::<i64>().ok());
     let mut t = TextValues::new(d);
     let name = d.split(|b| *b == b'\n').nth(2).unwrap_or_default();

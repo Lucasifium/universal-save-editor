@@ -73,10 +73,10 @@ impl Records {
 
     /// Writes the changed counts: an item set to 0 leaves the bag and a new one goes to its end.
     pub fn refill<'a>(self, area: &mut [u8], chosen: impl IntoIterator<Item = &'a (Arc<str>, String)>) -> Result<(), String> {
-        let mut held: Vec<Vec<u8>> = self.held(area).ok_or("This value is out of range")?.into_iter().map(<[u8]>::to_vec).collect();
+        let mut held: Vec<Vec<u8>> = self.held(area).ok_or(problem!(OutOfRange))?.into_iter().map(<[u8]>::to_vec).collect();
         let was = held.len();
         for (id, n) in chosen {
-            let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u32>()) else { return Err("This value is out of range".into()) };
+            let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u32>()) else { return Err(problem!(OutOfRange).into()) };
             match held.iter().position(|r| number(r) == id) {
                 Some(i) if n == 0 => {
                     held.remove(i);
@@ -92,7 +92,7 @@ impl Records {
             }
         }
         if held.len() >= area.len() / self.size() {
-            return Err("There is no room left in the bag".into());
+            return Err(problem!(NoRoom, "There is no room left in the bag").into());
         }
         let mut empty = vec![0; self.size()];
         empty[..2].copy_from_slice(&self.end().to_le_bytes());

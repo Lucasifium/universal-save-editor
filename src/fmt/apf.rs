@@ -52,7 +52,7 @@ impl Backend for Points {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut out = (*self.save).clone();
         if let Some((_, v)) = changes.last() {
-            let n = v.as_i64().ok_or("expected a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             out.splice(self.at.clone(), n.to_string().into_bytes());
         }
         Ok(out)
@@ -61,7 +61,7 @@ impl Backend for Points {
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
             Some(n) if (0..=self.most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {}", self.most)),
+            _ => Err(format!("this must be a whole number from 0 to {}", self.most)),
         }
     }
 

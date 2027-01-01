@@ -49468,9 +49468,6 @@ This is a Torchlight II character from an older version of the game (format 0x40
 Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
 = Hogwarts Legacy: oyunun veritabanı burada açık (altın, deneyim, yetenek puanları, envanter); bulunduğu gibi, sıkıştırılmadan geri yazılır.
 
-Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
-= Hogwarts Legacy altını, deneyimi ve envanteri sıkıştırılmış bir veritabanında tutar.
-
 Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
 = Hogwarts Legacy: oyunun veritabanı burada açıldı (altın, deneyim, yetenek puanları, envanter); kaydederken Oodle ile yeniden paketlenir.
 
@@ -86826,3 +86823,204 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = Diğer düğmeler
+
+this must be a number
+= bu bir sayı olmalı
+
+this must be a whole number
+= bu bir tam sayı olmalı
+
+this must be a number from {0} to {1}
+= bu, {0} ile {1} arasında bir sayı olmalı
+
+this must be a whole number from {0} to {1}
+= bu, {0} ile {1} arasında bir tam sayı olmalı
+
+this can be {0} at most
+= bu en fazla {0} olabilir
+
+this must be {0} or more
+= bu en az {0} olmalı
+
+this number is outside what the save can hold
+= bu sayı kaydın tutabileceği aralığın dışında
+
+this must be text
+= bu bir metin olmalı
+
+this text is too long for the save
+= bu metin kayıt için çok uzun
+
+a name can have {0} letters at most
+= bir ad en fazla {0} harf olabilir
+
+this text has letters or signs the save can't hold
+= bu metinde kaydın tutamayacağı harfler veya işaretler var
+
+this can't be left empty
+= bu boş bırakılamaz
+
+this can only be on or off
+= bu yalnızca açık veya kapalı olabilir
+
+pick one from the list
+= listeden birini seçin
+
+the editor knows nothing by that name in this game. Pick one from the list
+= düzenleyici bu oyunda o adda bir şey bilmiyor. Listeden birini seçin
+
+this value can't be changed here
+= bu değer burada değiştirilemez
+
+this value has to stay the same kind of value
+= bu değer aynı türde kalmalı
+
+this is in use. Take it off or put it away in the game first
+= bu kullanımda. Önce oyunda çıkarın veya yerine koyun
+
+this is already there. Change that one instead
+= bu zaten var. Onun yerine var olanı değiştirin
+
+this can't be added to this save
+= bu, bu kayda eklenemez
+
+this can't be removed here
+= bu burada kaldırılamaz
+
+this doesn't go in that place
+= bu oraya konamaz
+
+there is no room for this. Make some room in the game first
+= bunun için yer yok. Önce oyunda yer açın
+
+this part of the save can't grow or shrink
+= kaydın bu bölümü büyüyemez veya küçülemez
+
+the editor can't find where this value goes in the save. Open the file again and try once more
+= düzenleyici bu değerin kayıttaki yerini bulamıyor. Dosyayı yeniden açıp bir kez daha deneyin
+
+the changed save no longer fits in its file. Try a smaller change
+= değiştirilen kayıt artık dosyasına sığmıyor. Daha küçük bir değişiklik deneyin
+
+the changed save didn't read back properly, so it wasn't used. Undo the last change and try again
+= değiştirilen kayıt doğru biçimde geri okunamadı, bu yüzden kullanılmadı. Son değişikliği geri alıp yeniden deneyin
+
+the changed save couldn't be packed again
+= değiştirilen kayıt yeniden paketlenemedi
+
+the save can't be packed again without the compression library from one of your games
+= kayıt, oyunlarınızdan birindeki sıkıştırma kitaplığı olmadan yeniden paketlenemez
+
+the text isn't valid JSON
+= metin geçerli bir JSON değil
+
+the save changed while it was open. Open it again
+= kayıt açıkken değişti. Yeniden açın
+
+this save is cut short or damaged. A backup or another slot may still open
+= bu kayıt kesik veya bozuk. Bir yedek veya başka bir yuva hâlâ açılabilir
+
+part of this save can't be read. A backup or another slot may still open
+= bu kaydın bir bölümü okunamıyor. Bir yedek veya başka bir yuva hâlâ açılabilir
+
+this save's checksum is wrong, so it may be damaged. A backup or another slot may still open
+= bu kaydın sağlama toplamı yanlış, yani bozuk olabilir. Bir yedek veya başka bir yuva hâlâ açılabilir
+
+this isn't the kind of save it looked like. Check that you picked the right file
+= bu, göründüğü türden bir kayıt değil. Doğru dosyayı seçtiğinizi kontrol edin
+
+this save is from a version of the game the editor doesn't know
+= bu kayıt, düzenleyicinin bilmediği bir oyun sürümünden
+
+this save is laid out in a way the editor doesn't know
+= bu kayıt, düzenleyicinin bilmediği bir düzende
+
+this save needs the compression library from one of your games
+= bu kayıt, oyunlarınızdan birindeki sıkıştırma kitaplığına ihtiyaç duyuyor
+
+the packed data in this save can't be unpacked. A backup or another slot may still open
+= bu kayıttaki paketlenmiş veriler açılamıyor. Bir yedek veya başka bir yuva hâlâ açılabilir
+
+this save couldn't be decrypted. Open it from its own folder, under the name the game gave it
+= bu kaydın şifresi çözülemedi. Onu kendi klasöründen, oyunun verdiği adla açın
+
+some of the text in this save can't be read
+= bu kayıttaki metnin bir bölümü okunamıyor
+
+no player was found in this save. Play a little further, save and open it again
+= bu kayıtta oyuncu bulunamadı. Biraz daha oynayıp kaydedin ve yeniden açın
+
+something the editor looks for isn't in this save. A save from later in the game may have it
+= düzenleyicinin aradığı bir şey bu kayıtta yok. Oyunun ilerisindeki bir kayıtta olabilir
+
+there is nothing to change in this save yet. A save from later in the game may have more
+= bu kayıtta henüz değiştirilecek bir şey yok. Oyunun ilerisindeki bir kayıtta daha fazlası olabilir
+
+this save is too big to open here
+= bu kayıt burada açılamayacak kadar büyük
+
+Details: {0}
+= Ayrıntılar: {0}
+
+This file couldn't be read as a {0} save.
+= Bu dosya bir {0} kaydı olarak okunamadı.
+
+This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.
+= Bu dosya bir {0} kaydı olarak okunamadı. Bozuk olabilir, oyunun orada tuttuğu başka bir şey olabilir veya düzenleyicinin bilmediği bir oyun sürümünden gelebilir. Değer arama, bildiğiniz bir sayıyı yine de bulabilir.
+
+This save needs a file from one of your games
+= Bu kayıt, oyunlarınızdan birindeki bir dosyaya ihtiyaç duyuyor
+
+The save is packed with a compression library that this program doesn't include, and no copy was found on this computer.
+= Kayıt, bu programın içermediği bir sıkıştırma kitaplığıyla paketlenmiş ve bu bilgisayarda bir kopyası bulunamadı.
+
+Many games install it in their own folder or in one below it. The file is called {0}, and the number in the name can be different. Choose the copy from a game you have installed.
+= Birçok oyun onu kendi klasörüne veya bir alt klasöre kurar. Dosyanın adı {0}, addaki sayı farklı olabilir. Yüklü bir oyununuzdaki kopyayı seçin.
+
+The save hasn't been changed.
+= Kayıt değiştirilmedi.
+
+Choose the file
+= Dosyayı seç
+
+Choose the file…
+= Dosyayı seç…
+
+Open in the value editor anyway
+= Yine de değer düzenleyicide aç
+
+Shows the file's bytes as they are. What is packed inside can't be read there.
+= Dosyanın baytlarını olduğu gibi gösterir. İçinde paketli olanlar orada okunamaz.
+
+This save needs {0}
+= Bu kayıt için {0} gerekiyor
+
+The game writes {0} together with this save and can't open one without the other. It isn't beside the save, or it belongs to another one.
+= Oyun {0} dosyasını bu kayıtla birlikte yazar ve biri olmadan diğerini açamaz. Dosya kaydın yanında değil veya başka bir kayda ait.
+
+You find {0} in the folder this save came from. Copy it from there as well, then choose it here.
+= {0} dosyasını bu kaydın geldiği klasörde bulursunuz. Onu da oradan kopyalayın, sonra burada seçin.
+
+That isn't the compression library. Its name has to start like the one shown.
+= Bu, sıkıştırma kitaplığı değil. Adı, gösterilen gibi başlamalı.
+
+That library can't be used on this computer. Pick the copy from another game.
+= Bu kitaplık bu bilgisayarda kullanılamıyor. Başka bir oyundaki kopyayı seçin.
+
+{0} doesn't open this save. Pick the {1} that was in the same folder as the save.
+= {0} bu kaydı açmıyor. Kayıtla aynı klasörde olan {1} dosyasını seçin.
+
+That library can't unpack this save. Pick the copy from another game.
+= Bu kitaplık bu kaydın paketini açamıyor. Başka bir oyundaki kopyayı seçin.
+
+This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.
+= Bu kayıt, oyunun parçası olan verilerle paketlenmiş ve oyun bu bilgisayarda bulunamadı. Kaydı oyunun yüklü olduğu bilgisayarda açın.
+
+The save is packed with data that is part of the game, and the game wasn't found on this computer.
+= Kayıt, oyunun parçası olan verilerle paketlenmiş ve oyun bu bilgisayarda bulunamadı.
+
+If the game is installed, choose {0} in its folder. The file is only read, never changed.
+= Oyun yüklüyse klasöründeki {0} dosyasını seçin. Dosya yalnızca okunur, hiç değiştirilmez.
+
+{0} doesn't open this save. Pick {1} from the folder of the game that wrote it.
+= {0} bu kaydı açmıyor. Kaydı oluşturan oyunun klasöründeki {1} dosyasını seçin.

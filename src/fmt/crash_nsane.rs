@@ -369,9 +369,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = walk(d).ok_or("Not a complete Crash Bandicoot N. Sane Trilogy save.")?;
+    let save = walk(d).ok_or(problem!(OtherFile, "Not a complete Crash Bandicoot N. Sane Trilogy save"))?;
     let mut b = Builder::new(d);
-    let lives = *save.menu.get("life_count").ok_or("This save has no lives in it.")?;
+    let lives = *save.menu.get("life_count").ok_or(problem!(Missing, "This save has no lives in it"))?;
     b.ranged(&["Player", "Lives"], lives, Kind::I32, 0, MOST_LIVES);
     for (name, key) in [(tx("Gems"), "gem_count"), (tx("Crystals"), "crystal_count"), (tx("Sapphire relics"), "sapphire_count"), (tx("Gold relics"), "gold_count"), (tx("Platinum relics"), "platinum_count")] {
         if let Some(&at) = save.menu.get(key) {

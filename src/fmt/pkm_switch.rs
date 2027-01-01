@@ -231,14 +231,14 @@ const LONG: usize = 0x22;
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Sword / Shield, Legends: Arceus or Scarlet / Violet save".into());
+        return Err(problem!(OtherFile, "not a Sword / Shield, Legends: Arceus or Scarlet / Violet save").into());
     }
     let (raw, idx) = unpack(d)?;
     let edition = match (idx.contains_key(&SV_PARTY), idx.contains_key(&SWSH_PARTY), idx.contains_key(&PLA_BOX)) {
         (true, false, _) => Edition::ScarletViolet,
         (false, true, false) => Edition::SwordShield,
         (false, true, true) => Edition::LegendsArceus,
-        _ => return Err("unrecognised Pokémon save".into()),
+        _ => return Err(problem!(OtherFile, "unrecognised Pokémon save").into()),
     };
     let sv = edition == Edition::ScarletViolet;
     let pla = edition == Edition::LegendsArceus;
@@ -250,7 +250,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let blk = |k: u32, min: usize| -> Result<usize, String> {
         match idx.get(&k) {
             Some(b) if b.len >= min => Ok(b.off),
-            _ => Err("unrecognised Pokémon save".into()),
+            _ => Err(problem!(OtherFile, "unrecognised Pokémon save").into()),
         }
     };
     // Legends: Arceus has a block for each pocket instead of one for the whole bag.

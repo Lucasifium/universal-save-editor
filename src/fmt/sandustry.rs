@@ -38,7 +38,7 @@ pub fn pack(old: &[u8], d: &[u8]) -> Result<Vec<u8>, String> {
         return Ok(old.to_vec());
     }
     let read = |d: &[u8]| serde_json::from_slice::<Value>(d).map_err(|e| e.to_string());
-    let (line, _) = split(old).ok_or("the save is cut off")?;
+    let (line, _) = split(old).ok_or(problem!(CutOff))?;
     let (mut menu, world) = (read(line)?, read(d)?);
     for (to, from) in SAME {
         if let (Some(to), Some(from)) = (menu.pointer_mut(to), world.pointer(from)) {

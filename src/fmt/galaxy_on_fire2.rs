@@ -51,7 +51,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = numbers(d).ok_or("This is not a Galaxy on Fire 2 save.")?;
+    let at = numbers(d).ok_or(problem!(OtherFile, "This is not a Galaxy on Fire 2 save"))?;
     let mut b = Builder::new(d);
     let ending = ending(d);
     if matches!(ending, Ending::Unknown) {

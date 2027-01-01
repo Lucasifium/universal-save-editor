@@ -63,7 +63,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a TIE Fighter pilot.".into());
+        return Err(problem!(OtherFile, "This is not a TIE Fighter pilot").into());
     }
     let mut b = Builder::new(d);
     b.named(&["Pilot", "Status"], 1, Kind::U8, &STATUS);

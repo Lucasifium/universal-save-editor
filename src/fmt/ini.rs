@@ -60,7 +60,7 @@ impl Backend for IniBackend {
             return self.dumps[*n].clone().set(path, v);
         }
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) {
-            return Err("INI values can't contain line breaks".into());
+            return Err(problem!(Letters, "INI values can't contain line breaks").into());
         }
         Ok(())
     }
@@ -156,7 +156,7 @@ pub fn parse(text: &str, ext: &str) -> Result<TreeDoc, String> {
     let by_ext = INI_EXTS.contains(&ext);
     let looks_ini = kv >= 2 && (sections >= 1 || kv >= 3) && kv * 10 >= (kv + other) * 7;
     if kv == 0 || !(by_ext || looks_ini) {
-        return Err("not an INI file".into());
+        return Err(problem!(OtherFile, "not an INI file").into());
     }
     let pizza_tower = ["Highscore", "Ranks", "Secret", "Treasure"].iter().all(|s| root.get(*s).is_some_and(Value::is_object)) && root.get("Game").is_some_and(|g| g.get("percent").is_some());
     if pizza_tower {

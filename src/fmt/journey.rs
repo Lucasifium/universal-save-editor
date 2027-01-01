@@ -43,7 +43,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Journey save".into());
+        return Err(problem!(OtherFile, "not a Journey save").into());
     }
     let mut b = Builder::new(d);
     b.named(&["Traveller", "Robe"], ROBE, Kind::U32, &ROBES);

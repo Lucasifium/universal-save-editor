@@ -54,7 +54,7 @@ fn things<'a>(d: &'a [u8], part: &Range<usize>, start: &'a [u8], deep: usize) ->
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let text = unpack(d).ok_or("not a Return to Krondor save")?;
+    let text = unpack(d).ok_or(problem!(OtherFile, "not a Return to Krondor save"))?;
     let mut t = TextValues::new(&text);
     let mut seen: HashSet<String> = HashSet::new();
     for (id, part) in things(&text, &(0..text.len()), PERSON, 12) {
@@ -83,7 +83,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if seen.is_empty() {
-        return Err("no party in this save".into());
+        return Err(problem!(Missing, "no party in this save").into());
     }
     t.inside(d, put);
     Ok(t.finish("Return to Krondor save"))

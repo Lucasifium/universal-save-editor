@@ -96,7 +96,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let d = used(file);
-    let files = files(d).ok_or("not a Hotline Miami 2 save")?;
+    let files = files(d).ok_or(problem!(OtherFile, "not a Hotline Miami 2 save"))?;
     let mut rows: Vec<Value> = SCENES.iter().map(|s| json!({ "Scene": s })).collect();
     let mut spans = vec![];
     for (name, label, kind) in COLUMNS {
@@ -112,7 +112,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if spans.is_empty() {
-        return Err("no scenes in this save".into());
+        return Err(problem!(Missing, "no scenes in this save").into());
     }
     let done = if d.len() == file.len() { finish } else { finish_padded };
     Ok(done(file, json!({ "Scenes": rows }), spans, KIND))

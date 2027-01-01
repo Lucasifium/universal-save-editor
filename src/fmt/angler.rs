@@ -222,7 +222,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    build(d).ok_or_else(|| "not a save of The Angler".to_string())
+    build(d).ok_or_else(|| problem!(OtherFile, "not a save of The Angler").to_string())
 }
 
 fn build(d: &[u8]) -> Option<TreeDoc> {

@@ -20,7 +20,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Devil May Cry slot".into());
+        return Err(problem!(OtherFile, "not a Devil May Cry slot").into());
     }
     let mut b = Builder::new(d);
     fields(&mut b, &[], 0);

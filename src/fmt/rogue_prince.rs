@@ -70,16 +70,16 @@ fn members(s: &str) -> Option<Vec<(String, &str)>> {
 }
 
 pub fn pack(old: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let was = text(old).ok_or("the save can't be read")?;
-    let json = std::str::from_utf8(json).map_err(|_| "this save isn't UTF-8 text")?;
-    let (parts, new) = (parts(was).ok_or("the save can't be read")?, members(json).ok_or("the save isn't valid JSON")?);
+    let was = text(old).ok_or(problem!(Damaged, "the save can't be read"))?;
+    let json = std::str::from_utf8(json).map_err(|_| problem!(Encoding, "this save isn't UTF-8 text"))?;
+    let (parts, new) = (parts(was).ok_or(problem!(Damaged, "the save can't be read"))?, members(json).ok_or(problem!(Json, "the save isn't valid JSON"))?);
     if parts.len() != new.len() {
-        return Err("parts of the save can't be added or removed".into());
+        return Err(problem!(CantAdd, "parts of the save can't be added or removed").into());
     }
     let (mut text, mut from) = (String::new(), 0);
     for (name, at) in parts {
         text += &was[from..at.start];
-        text += new.iter().find(|m| m.0 == name).ok_or("a part of the save is missing")?.1;
+        text += new.iter().find(|m| m.0 == name).ok_or(problem!(Missing, "a part of the save is missing"))?.1;
         from = at.end;
     }
     text += &was[from..];
@@ -87,7 +87,7 @@ pub fn pack(old: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     write_seven_bit(text.len(), &mut out);
     out.extend_from_slice(text.as_bytes());
     if out.len() > old.len() {
-        return Err("The save no longer fits in its file.".into());
+        return Err(problem!(WontFit, "The save no longer fits in its file").into());
     }
     out.resize(old.len(), 0);
     Ok(out)

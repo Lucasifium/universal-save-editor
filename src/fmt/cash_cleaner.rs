@@ -46,7 +46,7 @@ fn unpack(d: &[u8]) -> Option<(Vec<u8>, usize)> {
 
 fn pack(d: &[u8]) -> Result<Vec<u8>, String> {
     let z = zlib(d, 6);
-    let size = |n: usize| u32::try_from(n).map(u32::to_le_bytes).map_err(|_| "the save is too large".to_string());
+    let size = |n: usize| u32::try_from(n).map(u32::to_le_bytes).map_err(|_| problem!(WontFit).to_string());
     Ok([&1u32.to_le_bytes(), &size(d.len())?, &size(z.len())?, &z[..]].concat())
 }
 
@@ -76,7 +76,7 @@ pub fn close(p: &Packed, body: &[u8]) -> Result<Vec<u8>, String> {
     if body.len() == p.len && crc32(body) == p.was {
         return Ok((*p.file).clone());
     }
-    let end = body.len().checked_sub(p.tail).filter(|&e| e >= p.at).ok_or("the save changed while it was open")?;
+    let end = body.len().checked_sub(p.tail).filter(|&e| e >= p.at).ok_or(problem!(Moved))?;
     let inner = pack(&body[p.at..end])?;
     let n = inner.len() as u32;
     let list = p.at - LIST;
@@ -99,12 +99,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(bad());
     }
     let objects = find(d, GROUPS).ok_or_else(bad)?;
-    let player = objects + find(&d[objects..], PLAYER).ok_or("the player's part is missing")?;
+    let player = objects + find(&d[objects..], PLAYER).ok_or(problem!(Missing, "the player's part is missing"))?;
     // The player's own numbers come first in their part, which is a few kilobytes long.
     let part = (player + 4096).min(d.len());
     let mut b = Builder::new(d);
     for (label, name) in [("Crypto", "CryptoCurrency"), ("Reputation level", "ReputationLevel"), ("Reputation points", "ReputationPoints")] {
-        let at = number(d, name, player, part).ok_or("the player's part is missing")?;
+        let at = number(d, name, player, part).ok_or(problem!(Missing, "the player's part is missing"))?;
         b.ranged(&["Player", label], at, Kind::I32, 0, i32::MAX.into());
         // The load screen shows a copy.
         if let Some(copy) = number(d, name, 0, objects) {

@@ -52,7 +52,7 @@ fn choices(names: &[&str], ids: impl Iterator<Item = usize>) -> Choices {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a Breath of Fire III save".into());
+        return Err(problem!(OtherFile, "not a Breath of Fire III save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

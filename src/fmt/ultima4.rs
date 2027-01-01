@@ -63,7 +63,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let [items, stones, runes] = Some(d).filter(|d| people(d)).and_then(quest).ok_or("This is not an Ultima IV save.")?;
+    let [items, stones, runes] = Some(d).filter(|d| people(d)).and_then(quest).ok_or(problem!(OtherFile, "This is not an Ultima IV save"))?;
     let mut b = Builder::new(d);
     let sexes = [("Male".to_string(), 0x0B), ("Female".to_string(), 0x0C)];
     let states = [("Good", b'G'), ("Poisoned", b'P'), ("Sleeping", b'S'), ("Dead", b'D')].map(|(n, l)| (n.to_string(), u64::from(l)));

@@ -39,7 +39,7 @@ impl Backend for Penumbra {
         for (id, v) in changes {
             let leaf = &self.leaves[*id];
             let text = match leaf.decimal {
-                Some(_) => format!("{:.6}", v.as_f64().ok_or("must be a number")?),
+                Some(_) => format!("{:.6}", v.as_f64().ok_or(problem!(Number))?),
                 None => int_in(v, 1, MOST_ITEMS, "Count")?.to_string(),
             };
             p.add(leaf.start, leaf.end, text.into_bytes());
@@ -56,7 +56,7 @@ impl Backend for Penumbra {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.leaves[leaf].decimal {
             Some(most) if v.as_f64().is_some_and(|n| (0.0..=most).contains(&n)) => Ok(()),
-            Some(most) => Err(format!("must be between 0 and {most}")),
+            Some(most) => Err(format!("this must be a number from 0 to {most}")),
             None => int_in(v, 1, MOST_ITEMS, "Count").map(|_| ()),
         }
     }
@@ -86,9 +86,9 @@ fn letters(codes: &str) -> String {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a Penumbra save".into());
+        return Err(problem!(OtherFile, "not a Penumbra save").into());
     }
-    let player = part(text, 0, "type=\"cPlayer_GlobalSave\"", "</class>").ok_or("no player in the save")?;
+    let player = part(text, 0, "type=\"cPlayer_GlobalSave\"", "</class>").ok_or(problem!(NoPlayer, "no player in the save"))?;
     let (mut leaves, mut editable) = (vec![], HashMap::new());
     let mut edit = |ptr: String, (value, start): (&str, usize), decimal| {
         editable.insert(ptr, leaves.len());

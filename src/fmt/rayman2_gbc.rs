@@ -44,7 +44,7 @@ fn seal(d: &mut Vec<u8>, was: &[u8]) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Rayman 2 Forever save".into());
+        return Err(problem!(OtherFile, "not a Rayman 2 Forever save").into());
     }
     let mut b = Builder::new(d);
     for i in used(d) {

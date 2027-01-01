@@ -31,9 +31,9 @@ fn written(limit: Limit, v: &Value) -> Result<[u8; 4], String> {
         Limit::Most(m) => int_in(v, 0, m as i128, "this number")?,
         Limit::AtLeast(m) => match v.as_i64() {
             Some(n) if n < m as i64 => return Err(format!("Must be at least {m}: that many items are in it")),
-            Some(n) if n > 9999 => return Err("That is too large".into()),
+            Some(n) if n > 9999 => return Err(problem!(OutOfRange).into()),
             Some(n) => n as i128,
-            None => return Err("Must be a whole number".into()),
+            None => return Err(problem!(Whole).into()),
         },
     };
     Ok((n as u32).to_le_bytes())
@@ -46,7 +46,7 @@ impl Backend for Heist {
         }
         let mut patches = Patches::default();
         for (leaf, v) in changes {
-            let (at, limit) = *self.spots.get(*leaf).ok_or("couldn't locate an edited value")?;
+            let (at, limit) = *self.spots.get(*leaf).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             patches.add(at, at + 4, written(limit, v)?.to_vec());
         }
         let mut out = patches.apply(&self.raw)?;
@@ -56,7 +56,7 @@ impl Backend for Heist {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        written(self.spots.get(leaf).ok_or("missing value")?.1, v).map(|_| ())
+        written(self.spots.get(leaf).ok_or(problem!(Lost, "missing value"))?.1, v).map(|_| ())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {

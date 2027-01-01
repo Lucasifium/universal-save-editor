@@ -49,7 +49,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let party = party(d).ok_or("not an Icewind Dale II save")?;
+    let party = party(d).ok_or(problem!(OtherFile, "not an Icewind Dale II save"))?;
     let saved = d.starts_with(b"GAME");
     let mut b = Builder::new(d);
     if saved {

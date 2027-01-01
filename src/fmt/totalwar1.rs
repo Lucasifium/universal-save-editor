@@ -137,7 +137,7 @@ fn bytes(v: &Value, kind: Kind) -> Result<Vec<u8>, String> {
     Ok(match kind {
         Kind::Int(most) => (int_in(v, 0, most as i128, "This number")? as i32).to_le_bytes().to_vec(),
         Kind::Experience => vec![int_in(v, 0, 9, "Experience")? as u8],
-        Kind::Points => (v.as_f64().filter(|n| (0.0..=100_000.0).contains(n)).ok_or("Enter a number from 0 to 100000")? as f32).to_le_bytes().to_vec(),
+        Kind::Points => (v.as_f64().filter(|n| (0.0..=100_000.0).contains(n)).ok_or("this must be a number from 0 to 100000")? as f32).to_le_bytes().to_vec(),
     })
 }
 

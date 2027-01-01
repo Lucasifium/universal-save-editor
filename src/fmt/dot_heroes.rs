@@ -172,7 +172,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let h = head(d).ok_or("The save changed while it was open.")?;
+    let h = head(d).ok_or(problem!(Moved))?;
     let base = h.base;
     let (hearts, magic) = extra(d, &h);
     for (tag, value) in changes {
@@ -180,24 +180,24 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
         match what {
             // The hero has every shield up to the one in use.
             "shield" => {
-                let now = SHIELDS.iter().position(|s| s == value).ok_or("There is no such shield.")?;
+                let now = SHIELDS.iter().position(|s| s == value).ok_or(problem!(NotInGame, "There is no such shield"))?;
                 d[base + n] = now as u8;
                 for i in 0..SHIELDS.len() {
                     d[base + 0xBB + i] = u8::from(i <= now);
                 }
             }
             "byte" => {
-                let v: i64 = value.parse().map_err(|_| "this must be a whole number")?;
+                let v: i64 = value.parse().map_err(|_| problem!(Whole))?;
                 let raw = match n {
                     HEARTS => (v - hearts) * 2 + i64::from(d[base + n] & 1),
                     TOP_MAGIC => v - magic,
                     _ => v,
                 };
-                d[base + n] = u8::try_from(raw).map_err(|_| "this must be a whole number")?;
+                d[base + n] = u8::try_from(raw).map_err(|_| problem!(Whole))?;
             }
             "bag" => {
                 let sizes = BAGS.iter().find(|b| b.3 == n).map(|b| b.4).unwrap_or_default();
-                d[base + n] = sizes.iter().position(|s| s.to_string() == *value).ok_or("There is no such bag.")? as u8;
+                d[base + n] = sizes.iter().position(|s| s.to_string() == *value).ok_or(problem!(NotInGame, "There is no such bag"))? as u8;
             }
             _ => {
                 let r = base + SWORD + n * SWORD_SIZE;

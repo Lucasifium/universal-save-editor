@@ -150,7 +150,7 @@ fn currencies_signed(v: &mut serde_json::Value) -> Result<(), String> {
             if let Some(n) = v.pointer_mut(&format!("{st}/{c}")) {
                 let Some(i) = n.as_i64() else { continue };
                 if !(0..=u32::MAX as i64).contains(&i) {
-                    return Err(format!("{c} must be between 0 and 4,294,967,295"));
+                    return Err(format!("{c}: this must be a number from 0 to 4,294,967,295"));
                 }
                 if i > i32::MAX as i64 {
                     *n = serde_json::Value::from(i - (1i64 << 32));

@@ -230,11 +230,11 @@ pub fn pack(w: &Wrap, data: &[u8]) -> Result<Vec<u8>, String> {
         return Ok(w.original.as_ref().clone());
     }
     if data.len() != w.plain.len() {
-        return Err("the game data changed size".into());
+        return Err(problem!(SameSize, "the game data changed size").into());
     }
     let mut p = data.to_vec();
     fix_md5(&mut p);
-    let stream = crate::oodle::compress(&p).ok_or("Couldn't pack the save again (no compression library found)")?;
+    let stream = crate::oodle::compress(&p).ok_or(problem!(RepackLibrary))?;
     Ok(join(&w.meta, &w.png, w.seed, &w.account, &stream))
 }
 
@@ -287,7 +287,7 @@ pub fn facility_name(k: usize, code: u32) -> String {
 }
 
 pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
-    let table = facility_table(p).ok_or("not Death Stranding game data")?;
+    let table = facility_table(p).ok_or(problem!(OtherFile, "not Death Stranding game data"))?;
     let mut b = Builder::new(p);
     let mut connected = 0;
     for k in 0..64 {

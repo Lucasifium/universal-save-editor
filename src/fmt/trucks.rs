@@ -162,8 +162,8 @@ impl Company {
     }
 
     fn rewrite(&self, raw: &[u8], changes: &[(&Edit, &Value)]) -> Result<Vec<u8>, String> {
-        let places = (self.form.places)(raw).ok_or("the save can't be read back")?;
-        let find = |unit: &str, field: &str| places.iter().find(|p| p.unit == unit && p.field == field).ok_or("a field is missing");
+        let places = (self.form.places)(raw).ok_or(problem!(Reread, "the save can't be read back"))?;
+        let find = |unit: &str, field: &str| places.iter().find(|p| p.unit == unit && p.field == field).ok_or(problem!(Missing, "a field is missing"));
         let mut patches = Patches::default();
         let mut extend = |p: &Place, new: usize, what: &mut dyn FnMut(usize) -> Option<Vec<u8>>| -> Result<(), String> {
             let had = p.items.len();
@@ -174,7 +174,7 @@ impl Company {
             } else {
                 let mut out = vec![];
                 for i in had..new {
-                    out.extend(what(i).ok_or("this list can't take another entry")?);
+                    out.extend(what(i).ok_or(problem!(CantAdd, "this list can't take another entry"))?);
                 }
                 let at = p.items.last().map_or(p.first, |i| i.1);
                 patches.add(at, at, out);
@@ -186,7 +186,7 @@ impl Company {
         for (edit, v) in changes {
             match edit {
                 Edit::Garage(unit) => {
-                    let s = v.as_str().and_then(size).ok_or("unknown garage size")?;
+                    let s = v.as_str().and_then(size).ok_or(problem!(Layout, "unknown garage size"))?;
                     for field in ["vehicles", "drivers"] {
                         let p = find(unit, field)?;
                         extend(p, s.2, &mut |i| (self.form.entry)(p, i, Entry::Free, raw))?;
@@ -199,7 +199,7 @@ impl Company {
         }
         if !cities.is_empty() {
             for field in ["visited_cities", "visited_cities_count"] {
-                let p = places.iter().find(|p| p.field == field).ok_or("a field is missing")?;
+                let p = places.iter().find(|p| p.field == field).ok_or(problem!(Missing, "a field is missing"))?;
                 let had = p.items.len();
                 extend(p, had + cities.len(), &mut |i| {
                     let e = if field == "visited_cities" { Entry::City(cities[i - had]) } else { Entry::Visits(1) };
@@ -292,7 +292,7 @@ impl Backend for Company {
             Some(Edit::City(_)) => v.is_boolean(),
             None => false,
         };
-        if ok { Ok(()) } else { Err("must be one of the listed choices".into()) }
+        if ok { Ok(()) } else { Err(problem!(PickOne).into()) }
     }
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
         self.check(leaf, v)?;

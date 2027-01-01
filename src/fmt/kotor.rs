@@ -308,7 +308,7 @@ fn name_of(c: &At) -> String {
 }
 
 pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
-    match which(d).ok_or("not a KOTOR save file")? {
+    match which(d).ok_or(problem!(OtherFile, "not a KOTOR save file"))? {
         File::Save => parse_save(d, path),
         File::Party => parse_party(d),
         File::Player => parse_player(d),
@@ -317,7 +317,7 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
 }
 
 fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
-    let top = erf_entries(d, 0, d.len()).ok_or("broken archive")?;
+    let top = erf_entries(d, 0, d.len()).ok_or(problem!(Damaged, "broken archive"))?;
     // Every copy of the player: one per visited module, and the old top-level PC.
     let mut modules: Vec<(String, At)> = vec![];
     for e in top.iter().filter(|e| e.ty == T_SAV) {
@@ -401,7 +401,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
     b.agree_by(agrees);
     let doc = b.finish_with(if k2 { "Star Wars: KOTOR II save" } else { "Star Wars: KOTOR save" }, Checksum::None, Some(learn));
     if live.is_none() && old_pc.is_none() && !pifo {
-        return Err("no player found in this save".into());
+        return Err(problem!(NoPlayer, "no player found in this save").into());
     }
     Ok(doc.with_note(
         crate::i18n::tx("SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \
@@ -410,7 +410,7 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
 }
 
 fn parse_party(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = Gff::open(d, 0, d.len()).ok_or("broken party table")?;
+    let g = Gff::open(d, 0, d.len()).ok_or(problem!(Damaged, "broken party table"))?;
     let r = At::root(g);
     let k2 = r.has("PT_ITEM_COMPONEN") || r.has("PT_INFLUENCE");
     let names: &[&str] = if k2 { &NPCS2 } else { &NPCS1 };
@@ -443,7 +443,7 @@ fn parse_party(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if r.int("PT_GOLD").is_none() {
-        return Err("no credits in this party table".into());
+        return Err(problem!(Missing, "no credits in this party table").into());
     }
     Ok(b.finish(if k2 { "Star Wars: KOTOR II party table" } else { "Star Wars: KOTOR party table" }, Checksum::None).with_note(
         crate::i18n::tx("PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \
@@ -455,7 +455,7 @@ fn parse_party(d: &[u8]) -> Result<TreeDoc, String> {
 /// `CatBoolean` / `CatNumber` (one `Name` each, in order); the values are in the byte blobs
 /// `ValBoolean` (one bit per flag, highest bit first) and `ValNumber` (one byte per number).
 fn parse_globals(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = Gff::open(d, 0, d.len()).ok_or("broken globals file")?;
+    let g = Gff::open(d, 0, d.len()).ok_or(problem!(Damaged, "broken globals file"))?;
     let r = At::root(g);
     let mut b = Builder::new(d);
     b.info(&["Save", "File"], "GLOBALVARS.res");
@@ -481,7 +481,7 @@ fn parse_globals(d: &[u8]) -> Result<TreeDoc, String> {
         count += b.ranged(&["Story numbers", "Global numbers", &key], at + i, Kind::U8, 0, 255).is_some() as usize;
     }
     if count == 0 {
-        return Err("no global variables in this file".into());
+        return Err(problem!(Missing, "no global variables in this file").into());
     }
     Ok(b.finish("Star Wars: KOTOR globals", Checksum::None).with_note(
         crate::i18n::tx("GLOBALVARS.res: the story's global flags and numbers (who you saved, light and dark side choices, quest steps), by the game's own names. \
@@ -490,8 +490,8 @@ fn parse_globals(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = Gff::open(d, 0, d.len()).ok_or("broken player file")?;
-    let pc = player_of(g).ok_or("no player in this file")?;
+    let g = Gff::open(d, 0, d.len()).ok_or(problem!(Damaged, "broken player file"))?;
+    let pc = player_of(g).ok_or(problem!(NoPlayer, "no player in this file"))?;
     let mut b = Builder::new(d);
     let k2 = is_k2(&pc);
     b.info(&["Save", "Game"], if k2 { "Star Wars: Knights of the Old Republic II" } else { "Star Wars: Knights of the Old Republic" });

@@ -50,7 +50,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (start, count) = items(d).filter(|_| looks(d)).ok_or("not a Redguard save")?;
+    let (start, count) = items(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Redguard save"))?;
     let mut b = Builder::new(d);
     for (id, name) in ITEMS.into_iter().filter(|(id, _)| *id < count) {
         let at = start + id * ITEM + 2;

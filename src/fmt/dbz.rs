@@ -55,7 +55,7 @@ fn is_character(i: &Item) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Budokai Tenkaichi 2 save".into());
+        return Err(problem!(OtherFile, "not a Budokai Tenkaichi 2 save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Zeni"], 0x283c, Kind::U32, 0, 9_999_999);

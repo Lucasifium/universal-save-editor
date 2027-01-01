@@ -171,7 +171,7 @@ pub fn pack(w: &Wrap, data: &[u8]) -> Result<Vec<u8>, String> {
         let z = lz4_flex::block::compress(piece);
         let raw = if z.len() >= PIECE || z.len() >= piece.len() {
             if piece.len() != PIECE {
-                return Err("the last piece of the game data can't be stored unpacked".into());
+                return Err(problem!(Unpack, "the last piece of the game data can't be stored unpacked").into());
             }
             piece.to_vec()
         } else {
@@ -315,7 +315,7 @@ pub fn looks_data(p: &[u8]) -> bool {
 }
 
 pub fn parse(p: &[u8]) -> Result<TreeDoc, String> {
-    let secs = sections(p).ok_or("not Death Stranding 2 game data")?;
+    let secs = sections(p).ok_or(problem!(OtherFile, "not Death Stranding 2 game data"))?;
     let sec = |id: u32| secs.iter().find(|s| s.0 == id).map(|s| (s.1, s.2));
     let u32_at = |at: usize| u32::from_le_bytes(p[at..at + 4].try_into().unwrap());
     let mut b = Builder::new(p);

@@ -238,14 +238,14 @@ pub fn decrypt(d: &[u8], curve_index: usize, steam: u64) -> Option<Vec<u8>> {
 /// and each block's keys are kept.
 pub fn encrypt(plain: &[u8], like: &[u8], curve_index: usize, steam: u64) -> Result<Vec<u8>, String> {
     if !looks(like) {
-        return Err("not a Citrus save".into());
+        return Err(problem!(OtherFile, "not a Citrus save").into());
     }
     let (pk, c) = (private(steam), curve(curve_index));
     let old: Vec<&[u8]> = blocks(like).collect();
     let count = plain.len().div_ceil(DATA).max(1);
     let plan: Vec<(usize, &[u8])> = (0..count).map(|i| (i, old[i.min(old.len() - 1)])).collect();
     let built = crate::par::map(&plan, |(i, model)| -> Result<Vec<u8>, String> {
-        let (k, v, wrapped) = block_keys(model, &pk, &c).ok_or("the save's keys don't open with this account")?;
+        let (k, v, wrapped) = block_keys(model, &pk, &c).ok_or(problem!(Decrypt, "the save's keys don't open with this account"))?;
         let mut data = vec![0u8; DATA];
         let from = i * DATA;
         let to = (from + DATA).min(plain.len());

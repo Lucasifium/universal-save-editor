@@ -32,7 +32,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Persona 3 Portable save".into());
+        return Err(problem!(OtherFile, "not a Persona 3 Portable save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Protagonist", "Yen"], YEN, Kind::U32, 0, 9_999_999);

@@ -49467,9 +49467,6 @@ This is a Torchlight II character from an older version of the game (format 0x40
 Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
 = Hogwarts Legacy: la base de datos del juego se abre aquí (oro, experiencia, puntos de talento, inventario); se escribe tal como se encontró, sin comprimir.
 
-Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
-= Hogwarts Legacy guarda el oro, la experiencia y el inventario en una base de datos comprimida.
-
 Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
 = Hogwarts Legacy: la base de datos del juego se desempaqueta aquí (oro, experiencia, puntos de talento, inventario); se empaqueta de nuevo con Oodle al guardar.
 
@@ -86827,3 +86824,204 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = Más botones
+
+this must be a number
+= esto debe ser un número
+
+this must be a whole number
+= esto debe ser un número entero
+
+this must be a number from {0} to {1}
+= esto debe ser un número de {0} a {1}
+
+this must be a whole number from {0} to {1}
+= esto debe ser un número entero de {0} a {1}
+
+this can be {0} at most
+= esto puede ser {0} como máximo
+
+this must be {0} or more
+= esto debe ser {0} o más
+
+this number is outside what the save can hold
+= este número está fuera de lo que la partida puede guardar
+
+this must be text
+= esto debe ser texto
+
+this text is too long for the save
+= este texto es demasiado largo para la partida
+
+a name can have {0} letters at most
+= un nombre puede tener {0} letras como máximo
+
+this text has letters or signs the save can't hold
+= este texto tiene letras o signos que la partida no puede guardar
+
+this can't be left empty
+= esto no puede quedar vacío
+
+this can only be on or off
+= esto solo puede estar activado o desactivado
+
+pick one from the list
+= elige uno de la lista
+
+the editor knows nothing by that name in this game. Pick one from the list
+= el editor no conoce nada con ese nombre en este juego. Elige uno de la lista
+
+this value can't be changed here
+= este valor no se puede cambiar aquí
+
+this value has to stay the same kind of value
+= este valor tiene que seguir siendo del mismo tipo
+
+this is in use. Take it off or put it away in the game first
+= esto se está usando. Quítatelo o guárdalo antes en el juego
+
+this is already there. Change that one instead
+= esto ya está. Cambia el que ya existe
+
+this can't be added to this save
+= esto no se puede añadir a esta partida
+
+this can't be removed here
+= esto no se puede quitar aquí
+
+this doesn't go in that place
+= esto no va en ese lugar
+
+there is no room for this. Make some room in the game first
+= no hay sitio para esto. Haz sitio antes en el juego
+
+this part of the save can't grow or shrink
+= esta parte de la partida no puede crecer ni encoger
+
+the editor can't find where this value goes in the save. Open the file again and try once more
+= el editor no encuentra dónde va este valor en la partida. Abre el archivo de nuevo e inténtalo otra vez
+
+the changed save no longer fits in its file. Try a smaller change
+= la partida cambiada ya no cabe en su archivo. Prueba con un cambio más pequeño
+
+the changed save didn't read back properly, so it wasn't used. Undo the last change and try again
+= la partida cambiada no se volvió a leer bien, así que no se usó. Deshaz el último cambio e inténtalo de nuevo
+
+the changed save couldn't be packed again
+= la partida cambiada no se pudo volver a empaquetar
+
+the save can't be packed again without the compression library from one of your games
+= la partida no se puede volver a empaquetar sin la biblioteca de compresión de uno de tus juegos
+
+the text isn't valid JSON
+= el texto no es JSON válido
+
+the save changed while it was open. Open it again
+= la partida cambió mientras estaba abierta. Ábrela de nuevo
+
+this save is cut short or damaged. A backup or another slot may still open
+= esta partida está cortada o dañada. Puede que una copia de seguridad u otra ranura aún se abra
+
+part of this save can't be read. A backup or another slot may still open
+= una parte de esta partida no se puede leer. Puede que una copia de seguridad u otra ranura aún se abra
+
+this save's checksum is wrong, so it may be damaged. A backup or another slot may still open
+= la suma de comprobación de esta partida es incorrecta, así que puede estar dañada. Puede que una copia de seguridad u otra ranura aún se abra
+
+this isn't the kind of save it looked like. Check that you picked the right file
+= no es el tipo de partida que parecía. Comprueba que elegiste el archivo correcto
+
+this save is from a version of the game the editor doesn't know
+= esta partida es de una versión del juego que el editor no conoce
+
+this save is laid out in a way the editor doesn't know
+= esta partida está organizada de una forma que el editor no conoce
+
+this save needs the compression library from one of your games
+= esta partida necesita la biblioteca de compresión de uno de tus juegos
+
+the packed data in this save can't be unpacked. A backup or another slot may still open
+= los datos empaquetados de esta partida no se pueden desempaquetar. Puede que una copia de seguridad u otra ranura aún se abra
+
+this save couldn't be decrypted. Open it from its own folder, under the name the game gave it
+= esta partida no se pudo descifrar. Ábrela desde su propia carpeta, con el nombre que le dio el juego
+
+some of the text in this save can't be read
+= parte del texto de esta partida no se puede leer
+
+no player was found in this save. Play a little further, save and open it again
+= no se encontró ningún jugador en esta partida. Juega un poco más, guarda y ábrela de nuevo
+
+something the editor looks for isn't in this save. A save from later in the game may have it
+= algo que el editor busca no está en esta partida. Puede que una partida más avanzada lo tenga
+
+there is nothing to change in this save yet. A save from later in the game may have more
+= todavía no hay nada que cambiar en esta partida. Puede que una partida más avanzada tenga más
+
+this save is too big to open here
+= esta partida es demasiado grande para abrirla aquí
+
+Details: {0}
+= Detalles: {0}
+
+This file couldn't be read as a {0} save.
+= Este archivo no se pudo leer como una partida de {0}.
+
+This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.
+= Este archivo no se pudo leer como una partida de {0}. Puede estar dañado, ser otra cosa que el juego guarda ahí o venir de una versión del juego que el editor no conoce. La búsqueda de valores aún puede encontrar un número que conozcas.
+
+This save needs a file from one of your games
+= Esta partida necesita un archivo de uno de tus juegos
+
+The save is packed with a compression library that this program doesn't include, and no copy was found on this computer.
+= La partida está empaquetada con una biblioteca de compresión que este programa no incluye, y no se encontró ninguna copia en este equipo.
+
+Many games install it in their own folder or in one below it. The file is called {0}, and the number in the name can be different. Choose the copy from a game you have installed.
+= Muchos juegos la instalan en su propia carpeta o en una de dentro. El archivo se llama {0}, y el número del nombre puede ser otro. Elige la copia de un juego que tengas instalado.
+
+The save hasn't been changed.
+= La partida no ha cambiado.
+
+Choose the file
+= Elegir el archivo
+
+Choose the file…
+= Elegir el archivo…
+
+Open in the value editor anyway
+= Abrir en el editor de valores de todos modos
+
+Shows the file's bytes as they are. What is packed inside can't be read there.
+= Muestra los bytes del archivo tal como están. Lo que va empaquetado dentro no se puede leer ahí.
+
+This save needs {0}
+= Esta partida necesita {0}
+
+The game writes {0} together with this save and can't open one without the other. It isn't beside the save, or it belongs to another one.
+= El juego escribe {0} junto con esta partida y no puede abrir una cosa sin la otra. No está junto a la partida o pertenece a otra.
+
+You find {0} in the folder this save came from. Copy it from there as well, then choose it here.
+= Encontrarás {0} en la carpeta de la que salió esta partida. Cópialo también de allí y luego elígelo aquí.
+
+That isn't the compression library. Its name has to start like the one shown.
+= Esa no es la biblioteca de compresión. Su nombre tiene que empezar como el que se muestra.
+
+That library can't be used on this computer. Pick the copy from another game.
+= Esa biblioteca no se puede usar en este equipo. Elige la copia de otro juego.
+
+{0} doesn't open this save. Pick the {1} that was in the same folder as the save.
+= {0} no abre esta partida. Elige el {1} que estaba en la misma carpeta que la partida.
+
+That library can't unpack this save. Pick the copy from another game.
+= Esa biblioteca no puede descomprimir esta partida. Elige la copia de otro juego.
+
+This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.
+= Esta partida está comprimida con datos que forman parte del juego, y no se encontró el juego en este equipo. Abre la partida en el equipo donde esté instalado el juego.
+
+The save is packed with data that is part of the game, and the game wasn't found on this computer.
+= La partida está comprimida con datos que forman parte del juego, y no se encontró el juego en este equipo.
+
+If the game is installed, choose {0} in its folder. The file is only read, never changed.
+= Si el juego está instalado, elige {0} en su carpeta. El archivo solo se lee, nunca se modifica.
+
+{0} doesn't open this save. Pick {1} from the folder of the game that wrote it.
+= {0} no abre esta partida. Elige {1} en la carpeta del juego que la creó.

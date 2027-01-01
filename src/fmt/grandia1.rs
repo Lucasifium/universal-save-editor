@@ -41,7 +41,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Grandia save".into());
+        return Err(problem!(OtherFile, "not a Grandia save").into());
     }
     let s = shift(d).unwrap_or(0);
     let mut names: HashMap<&str, Vec<(String, u64)>> = HashMap::new();

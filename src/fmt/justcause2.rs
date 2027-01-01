@@ -36,7 +36,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let t = match table(d).filter(|_| looks(d)) {
         Some(t) => t,
-        None => return Err("not a Just Cause 2 save".into()),
+        None => return Err(problem!(OtherFile, "not a Just Cause 2 save").into()),
     };
     let mut b = Builder::new(d);
     b.field(&["Money"], t[3], Kind::U32);

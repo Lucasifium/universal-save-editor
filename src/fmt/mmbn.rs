@@ -211,7 +211,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let (g, x) = Game::of(file).ok_or("not a Mega Man Battle Network save")?;
+    let (g, x) = Game::of(file).ok_or(problem!(OtherFile, "not a Mega Man Battle Network save"))?;
     let shift = g.shift(&x);
     let mut b = Builder::new(&x);
     for (name, (at, copy)) in [("HP", g.hp), ("Max HP", g.max_hp)] {

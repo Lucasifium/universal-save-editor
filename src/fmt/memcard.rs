@@ -117,7 +117,7 @@ pub fn ps1_read(card: &[u8], s: &Ps1Save) -> Vec<u8> {
 /// The image with the save's blocks replaced by `data`, which must keep its size.
 pub fn ps1_write(image: &[u8], offset: usize, s: &Ps1Save, data: &[u8]) -> Result<Vec<u8>, String> {
     if data.len() != s.blocks.len() * BLOCK {
-        return Err(format!("a save on a memory card keeps its size ({} bytes)", s.blocks.len() * BLOCK));
+        return Err(problem!(SameSize, fmt "a save on a memory card keeps its size ({} bytes)", s.blocks.len() * BLOCK));
     }
     let mut out = image.to_vec();
     for (i, &b) in s.blocks.iter().enumerate() {
@@ -280,7 +280,7 @@ impl Ps2Card {
     /// changed page written again.
     pub fn write_file(&self, d: &[u8], f: &Ps2File, data: &[u8]) -> Result<Vec<u8>, String> {
         if data.len() != f.len {
-            return Err(format!("a file on a PS2 memory card keeps its size ({} bytes)", f.len));
+            return Err(problem!(SameSize, fmt "a file on a PS2 memory card keeps its size ({} bytes)", f.len));
         }
         let cb = self.cluster_bytes();
         let chain = self.chain(d, f.cluster, f.len.div_ceil(cb).max(1)).ok_or("the file's clusters can't be followed")?;

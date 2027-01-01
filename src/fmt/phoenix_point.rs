@@ -155,10 +155,10 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let s = Save::new(d).ok_or("this save could not be read")?;
-    let level = s.objects.values().copied().find_map(|v| s.get(v, "FactionsInstanceData").map(|_| v)).ok_or("this save holds no world map; pick one made on the Geoscape")?;
+    let s = Save::new(d).ok_or(problem!(Damaged))?;
+    let level = s.objects.values().copied().find_map(|v| s.get(v, "FactionsInstanceData").map(|_| v)).ok_or(problem!(Missing, "this save holds no world map; pick one made on the Geoscape"))?;
     let mut b = Builder::new(d);
-    read(&s, level, &mut b).ok_or("this save could not be read")?;
+    read(&s, level, &mut b).ok_or(problem!(Damaged))?;
     Ok(b.finish(KIND, Checksum::None))
 }
 

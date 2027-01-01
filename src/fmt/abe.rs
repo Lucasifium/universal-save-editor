@@ -71,7 +71,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         })));
     }
     if !is_exoddus(d) {
-        return Err("This is not a save of either Abe game.".into());
+        return Err(problem!(OtherFile, "This is not a save of either Abe game").into());
     }
     let (now, again) = (EXODDUS_NOW, EXODDUS_RESTART);
     mudokons(&mut b, d, &EXODDUS_AREAS, now + LEVEL, now + SAVED, now + KILLED, EXODDUS_ALL);

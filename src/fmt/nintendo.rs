@@ -53,7 +53,7 @@ pub fn skc_looks(d: &[u8]) -> bool {
 
 pub fn parse_smash(d: &[u8]) -> Result<TreeDoc, String> {
     if !smash_looks(d) {
-        return Err("not a Super Smash Bros. Ultimate system_data.bin".into());
+        return Err(problem!(OtherFile, "not a Super Smash Bros. Ultimate system_data.bin").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Main", "Tickets"], 0x5506cc, Kind::U8, 0, open_to(99));
@@ -79,7 +79,7 @@ pub fn parse_smash(d: &[u8]) -> Result<TreeDoc, String> {
 
 pub fn parse_mk7(d: &[u8]) -> Result<TreeDoc, String> {
     if !mk7_looks(d) {
-        return Err("not a Mario Kart 7 system0.dat".into());
+        return Err(problem!(OtherFile, "not a Mario Kart 7 system0.dat").into());
     }
     let mut b = Builder::new(d);
     let name: String = d[0x22..0x36].chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).filter_map(|u| char::from_u32(u.into())).collect();
@@ -101,7 +101,7 @@ fn fix_mk7(d: &mut Vec<u8>) {
 
 pub fn parse_skc(d: &[u8]) -> Result<TreeDoc, String> {
     if !skc_looks(d) {
-        return Err("not a Super Kirby Clash savedata.dat".into());
+        return Err(problem!(OtherFile, "not a Super Kirby Clash savedata.dat").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Resources", "Apple gems"], 0x3ef0, Kind::U32, 0, open_to(99_999));
@@ -170,7 +170,7 @@ pub fn ki_looks(d: &[u8]) -> bool {
 
 pub fn parse_ki(d: &[u8]) -> Result<TreeDoc, String> {
     if !ki_looks(d) {
-        return Err("not a Kid Icarus: Uprising save".into());
+        return Err(problem!(OtherFile, "not a Kid Icarus: Uprising save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Hearts", "Hearts"], 0x1e8, Kind::U32, 0, 9_999_999);
@@ -205,7 +205,7 @@ pub fn tkc_looks(d: &[u8]) -> bool {
 
 pub fn parse_tkc(d: &[u8]) -> Result<TreeDoc, String> {
     if !tkc_looks(d) {
-        return Err("not a Team Kirby Clash Deluxe save".into());
+        return Err(problem!(OtherFile, "not a Team Kirby Clash Deluxe save").into());
     }
     let mut b = Builder::new(d);
     let name: String = d[0x1bb4..0x1bd4].chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).filter_map(|u| char::from_u32(u.into())).collect();

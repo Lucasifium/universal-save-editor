@@ -159,8 +159,8 @@ impl NewSystem {
         for e in s.split(';').map(str::trim).filter(|e| !e.is_empty()) {
             let f: Vec<&str> = e.splitn(5, ':').collect();
             let [x, y, star, lanes, name] = f.as_slice() else { return Err(format!("{e} is not a new system")) };
-            let x: f64 = x.parse().map_err(|_| format!("{e} has no place"))?;
-            let y: f64 = y.parse().map_err(|_| format!("{e} has no place"))?;
+            let x: f64 = x.parse().map_err(|_| problem!(Damaged, fmt "{e} has no place"))?;
+            let y: f64 = y.parse().map_err(|_| problem!(Damaged, fmt "{e} has no place"))?;
             let lanes = lanes.split_whitespace().map(|w| w.parse::<u32>().map_err(|_| format!("{w} is not a system id"))).collect::<Result<Vec<_>, _>>()?;
             out.push(NewSystem { x, y, star: star.to_string(), lanes, name: name.trim().to_string() });
         }
@@ -648,7 +648,7 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
 impl Bodies {
     /// The deposit kinds of a `new_deposits` value, checked: `d_…` ids, at most 20.
     pub(super) fn deposit_kinds(&self, v: &Value) -> Result<Vec<String>, String> {
-        let s = v.as_str().ok_or("expected deposit kinds separated by spaces")?;
+        let s = v.as_str().ok_or(problem!(Layout, "expected deposit kinds separated by spaces"))?;
         let kinds: Vec<String> = s.split_whitespace().map(str::to_string).collect();
         if kinds.len() > 20 {
             return Err("at most 20 new deposits at a time".into());
@@ -667,14 +667,14 @@ impl Bodies {
     pub(super) fn deposit_patches(&self, changed: &[(u32, Vec<String>)], gone: &[(usize, usize)]) -> Result<Vec<(usize, usize, Vec<u8>)>, String> {
         let mut out = vec![];
         let Some((end, mut next, indent)) = self.deposit_end.clone() else {
-            return if changed.iter().all(|c| c.1.is_empty()) { Ok(out) } else { Err("this save's deposits can't be added to".into()) };
+            return if changed.iter().all(|c| c.1.is_empty()) { Ok(out) } else { Err(problem!(CantAdd, "this save's deposits can't be added to").into()) };
         };
         let ind = String::from_utf8_lossy(&indent).into_owned();
         let mut table = String::new();
         let mut order: Vec<&(u32, Vec<String>)> = changed.iter().filter(|c| !c.1.is_empty()).collect();
         order.sort_by_key(|c| c.0);
         for (pid, kinds) in order {
-            let b = self.planets.get(pid).ok_or("a planet that can't be read")?;
+            let b = self.planets.get(pid).ok_or(problem!(Damaged, "a planet that can't be read"))?;
             if gone.iter().any(|&(a, z)| a <= b.entry.0 && b.entry.1 <= z) {
                 continue;
             }
@@ -704,7 +704,7 @@ impl Bodies {
     /// body of a plain class, about the star or one of the system's planets.
     pub(super) fn items(&self, sys: usize, v: &Value) -> Result<Vec<Item>, String> {
         let s = &self.systems[sys];
-        let text = v.as_str().ok_or("expected body ids separated by spaces")?;
+        let text = v.as_str().ok_or(problem!(Layout, "expected body ids separated by spaces"))?;
         let items: Vec<Item> = text.split_whitespace().map(Item::parse).collect::<Result<_, _>>()?;
         let mut kept = HashSet::new();
         for it in &items {
@@ -721,7 +721,7 @@ impl Bodies {
             match s.kept.get(id) {
                 None => {}
                 Some(&"moons") if self.planets[id].moons.iter().all(|m| !kept.contains(m)) => {}
-                Some(why) => return Err(format!("body {id} can't be taken out ({})", why.replace('_', " "))),
+                Some(why) => return Err(problem!(CantRemove, fmt "body {id} can't be taken out ({})", why.replace('_', " "))),
             }
         }
         for it in &items {
@@ -751,8 +751,8 @@ impl Bodies {
     /// New systems, checked: a star they can have, a place clear of other systems, lanes to
     /// systems that exist (none twice) and a name the save can hold.
     pub(super) fn new_systems(&self, v: &Value, utf8: bool) -> Result<Vec<NewSystem>, String> {
-        let g = self.galaxy.as_ref().ok_or("this save's galaxy can't take new systems")?;
-        let list = NewSystem::parse_all(v.as_str().ok_or("expected new systems")?)?;
+        let g = self.galaxy.as_ref().ok_or(problem!(CantAdd, "this save's galaxy can't take new systems"))?;
+        let list = NewSystem::parse_all(v.as_str().ok_or(problem!(Layout, "expected new systems"))?)?;
         if list.len() > 50 {
             return Err("at most 50 new systems at a time".into());
         }
@@ -777,7 +777,7 @@ impl Bodies {
                 }
             }
             if n.name.contains(';') {
-                return Err("a name can't have a semicolon".into());
+                return Err(problem!(Letters, "a name can't have a semicolon").into());
             }
             literal_name(b"", utf8, 0, &n.name)?;
         }
@@ -812,7 +812,7 @@ impl Bodies {
                 if kept.contains(id) {
                     continue;
                 }
-                let b = self.planets.get(id).ok_or("a body of this system can't be read")?;
+                let b = self.planets.get(id).ok_or(problem!(Damaged, "a body of this system can't be read"))?;
                 out.push((b.entry.0, b.entry.1, format!("{id}=none").into_bytes()));
                 gone.push(b.entry);
                 // Its deposits, survey lists and fleets in orbit are left as the game's own
@@ -850,7 +850,7 @@ impl Bodies {
             for it in items {
                 let Item::New { class, size, orbit, angle, parent } = it else { continue };
                 if self.end.is_none() {
-                    return Err("this save's list of planets can't be added to".into());
+                    return Err(problem!(CantAdd, "this save's list of planets can't be added to").into());
                 }
                 let (id, tomb) = match dead.next() {
                     Some(&(old, span)) => ((old & SLOT_MASK) | (((old >> GENERATION_SHIFT) + 1) << GENERATION_SHIFT), Some(span)),
@@ -946,9 +946,9 @@ impl Bodies {
         }
         // New systems, each with its star as its one body.
         if !new_sys.is_empty() {
-            let g = self.galaxy.as_ref().ok_or("this save's galaxy can't take new systems")?;
+            let g = self.galaxy.as_ref().ok_or(problem!(CantAdd, "this save's galaxy can't take new systems"))?;
             if self.end.is_none() {
-                return Err("this save's list of planets can't be added to".into());
+                return Err(problem!(CantAdd, "this save's list of planets can't be added to").into());
             }
             let gi = String::from_utf8_lossy(&g.indent).into_owned();
             let gk = format!("{gi}\t");
@@ -1081,13 +1081,13 @@ pub(super) fn name_leaves(b: &mut Builder, view: &mut Value) {
 pub(super) fn literal_name(d: &[u8], utf8: bool, open: usize, name: &str) -> Result<String, String> {
     let name = name.trim();
     if name.is_empty() {
-        return Err("a name can't be empty".into());
+        return Err(problem!(Empty).into());
     }
     if name.chars().any(char::is_control) || !utf8 && name.chars().any(|c| crate::fmt::bethesda_cp1252_encode(c).is_none()) {
-        return Err("this save can't hold some of these letters".into());
+        return Err(problem!(Letters, "this save can't hold some of these letters").into());
     }
     if name.contains(['"', '\n', '\r', '\\']) || name.chars().count() > 64 {
-        return Err("a name can't have quotes or line breaks, and is at most 64 letters".into());
+        return Err(problem!(Letters, "a name can't have quotes or line breaks, and is at most 64 letters").into());
     }
     let ind = String::from_utf8_lossy(&d[line_start(d, open)..open]).into_owned();
     Ok(format!("{{\n{ind}\tkey=\"{name}\"\n{ind}\tliteral=yes\n{ind}}}"))

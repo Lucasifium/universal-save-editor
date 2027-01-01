@@ -111,14 +111,14 @@ fn experience(level: u32) -> u32 {
 
 /// Items carry their number as a tag, levels "level" and the character's place.
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let g = GAMES.iter().find(|g| g.sized(d.len())).ok_or("This value is out of range")?;
+    let g = GAMES.iter().find(|g| g.sized(d.len())).ok_or(problem!(OutOfRange))?;
     let mut items = vec![];
     for c in chosen {
         let Some(who) = c.0.strip_prefix("level") else {
             items.push(c);
             continue;
         };
-        let (Ok(who), Ok(level)) = (who.parse::<usize>(), c.1.parse::<u16>()) else { return Err("This value is out of range".into()) };
+        let (Ok(who), Ok(level)) = (who.parse::<usize>(), c.1.parse::<u16>()) else { return Err(problem!(OutOfRange).into()) };
         let at = g.characters + who * g.stride;
         d[at..at + 2].copy_from_slice(&level.to_le_bytes());
         d[at + 20..at + 24].copy_from_slice(&experience(level.into()).to_le_bytes());
@@ -127,7 +127,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = game(d).ok_or("not a Trails in the Sky save")?;
+    let g = game(d).ok_or(problem!(OtherFile, "not a Trails in the Sky save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Mira"], g.mira, Kind::U32, 0, i64::from(le32(d, g.mira)).max(MIRA_CAP));
     for (i, name) in ["Earth", "Water", "Fire", "Wind", "Time", "Space", "Mirage"].iter().enumerate() {

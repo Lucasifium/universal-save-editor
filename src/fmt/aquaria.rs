@@ -33,7 +33,7 @@ fn words(d: &[u8], range: Range<usize>) -> Vec<Range<usize>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let tag = start(d).ok_or("This Aquaria save has no player in it.")?;
+    let tag = start(d).ok_or(problem!(NoPlayer, "This Aquaria save has no player in it"))?;
     let word = |r: Range<usize>| String::from_utf8_lossy(&d[r]).into_owned();
     let number = |r: Range<usize>| word(r).parse::<i64>().ok();
     let get = |name: &str| quoted(d, &tag, name);

@@ -36,7 +36,7 @@ fn table(d: &[u8]) -> Option<Vec<(&str, usize)>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let table = table(d).filter(|_| looks(d)).ok_or("the story was not found in this save")?;
+    let table = table(d).filter(|_| looks(d)).ok_or(problem!(Missing, "the story was not found in this save"))?;
     let mut b = Builder::new(d);
     for (name, at) in table {
         let now = i64::from(i32_at(d, at).unwrap_or(0));

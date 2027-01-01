@@ -146,7 +146,7 @@ impl App {
         }
         egui::TopBottomPanel::top("toolbar").show(ctx, |ui| self.toolbar(ui));
         self.tab_strip(ctx);
-        if self.doc.is_some() && !self.doc_note.is_empty() && !self.note_hidden() && !self.note_repeats_header(ctx) {
+        if self.doc.as_ref().is_some_and(|d| d.needs.is_none()) && !self.doc_note.is_empty() && !self.note_hidden() && !self.note_repeats_header(ctx) {
             // Room above and below its buttons, so they don't touch the lines around the strip.
             let frame = egui::Frame::side_top_panel(&ctx.style()).inner_margin(egui::Margin::symmetric(8.0, 4.0));
             egui::TopBottomPanel::top("doc_note").frame(frame).show(ctx, |ui| self.note_bar(ui));
@@ -167,11 +167,13 @@ impl App {
         });
 
         let kind = self.doc.as_ref().map(|d| match d.content {
+            // It asks for a missing file where the bytes would be.
+            _ if d.needs.is_some() => 'n',
             Content::Binary(_) => 'b',
             Content::Text(_) => 't',
             _ => 's',
         });
-        if self.show_changes && self.doc.is_some() && kind != Some('t') {
+        if self.show_changes && self.doc.is_some() && !matches!(kind, Some('t' | 'n')) {
             self.changes_panel(ctx, now);
         }
         if kind == Some('b') {
@@ -182,6 +184,7 @@ impl App {
             None => self.welcome(ui),
             Some('s') => self.structured_panel(ui, now),
             Some('t') => self.text_panel(ui),
+            Some('n') => self.needs_panel(ui),
             _ => {
                 let Some(Doc { content: Content::Binary(data), baseline: Content::Binary(base), .. }) = &self.doc else { return };
                 if data.is_empty() {

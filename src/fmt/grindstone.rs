@@ -109,7 +109,7 @@ pub fn pack(old: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     if old.starts_with(&FRONT) {
         return Ok(new);
     }
-    let at = inside(old).ok_or("the save is cut off")?;
+    let at = inside(old).ok_or(problem!(CutOff))?;
     let (size, data) = (new.len().to_string(), STANDARD.encode(&new));
     Ok([&old[..at.size.start], size.as_bytes(), &old[at.size.end..at.data.start], data.as_bytes(), &old[at.data.end..]].concat())
 }

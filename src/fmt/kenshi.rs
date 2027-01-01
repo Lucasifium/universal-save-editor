@@ -26,9 +26,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Kenshi save".into());
+        return Err(problem!(OtherFile, "not a Kenshi save").into());
     }
-    let at = find(d, MONEY).ok_or("no player money in this save")? + MONEY.len();
+    let at = find(d, MONEY).ok_or(problem!(NoPlayer, "no player money in this save"))? + MONEY.len();
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Money (cats)"], at, Kind::I32, 0, i32::MAX as i64);
     let post = world::show(&mut b, d);
@@ -269,7 +269,7 @@ pub fn looks_platoon(d: &[u8]) -> bool {
 }
 
 pub fn parse_platoon(d: &[u8]) -> Result<TreeDoc, String> {
-    let recs = platoon(d).ok_or("not a Kenshi squad file")?;
+    let recs = platoon(d).ok_or(problem!(OtherFile, "not a Kenshi squad file"))?;
     let ids = by_id(&recs);
     let mut b = Builder::new(d);
     let mut names = serde_json::Map::new();
@@ -335,7 +335,7 @@ pub fn parse_platoon(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if names.is_empty() {
-        return Err("no characters in this squad file".into());
+        return Err(problem!(NoPlayer, "no characters in this squad file").into());
     }
     let faction = recs.iter().filter(|r| r.kind == CHARACTER).find_map(|r| r.string("owner faction ID")).unwrap_or_default();
     b.info(&["Squad", "Members"], names.len() as i64);

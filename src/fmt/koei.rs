@@ -326,7 +326,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() == P5S_SIZE {
         return super::p5s::parse(d);
     }
-    Err("not a Koei Tecmo save".into())
+    Err(problem!(OtherFile, "not a Koei Tecmo save").into())
 }
 
 #[cfg(test)]

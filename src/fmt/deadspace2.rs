@@ -113,7 +113,7 @@ fn fix_sums(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) || chunks(d).is_none() {
-        return Err("not a Dead Space 2 save".into());
+        return Err(problem!(OtherFile, "not a Dead Space 2 save").into());
     }
     let mut b = Builder::new(d);
     let after = |t: [u8; 4]| find(d, &tag(t)).map(|p| p + 24);
@@ -137,7 +137,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no Dead Space 2 values found".into());
+        return Err(problem!(Missing, "no Dead Space 2 values found").into());
     }
     Ok(b.finish(KIND, Checksum::Custom(fix_sums)))
 }

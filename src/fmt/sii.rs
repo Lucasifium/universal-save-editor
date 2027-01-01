@@ -33,7 +33,7 @@ pub fn looks_encrypted(d: &[u8]) -> bool {
 /// Decrypts an "ScsC" file to its text (or whatever the game packed inside).
 pub fn decrypt(d: &[u8]) -> Result<Vec<u8>, String> {
     if !looks_encrypted(d) {
-        return Err("not an ScsC file".into());
+        return Err(problem!(OtherFile, "not an ScsC file").into());
     }
     let iv: [u8; 16] = d[36..52].try_into().unwrap();
     let size = u32::from_le_bytes(d[52..56].try_into().unwrap()) as usize;
@@ -41,19 +41,19 @@ pub fn decrypt(d: &[u8]) -> Result<Vec<u8>, String> {
     body.truncate(body.len() / 16 * 16);
     let plain = cbc::Decryptor::<aes::Aes256>::new(&KEY.into(), &iv.into())
         .decrypt_padded_mut::<aes::cipher::block_padding::NoPadding>(&mut body)
-        .map_err(|_| "the save couldn't be decrypted".to_string())?
+        .map_err(|_| problem!(Decrypt, "the save couldn't be decrypted").to_string())?
         .to_vec();
     if size > 512 << 20 {
-        return Err("the decrypted save is too large".into());
+        return Err(problem!(Decrypt, "the decrypted save is too large").into());
     }
     let mut out = Vec::new();
     {
         use std::io::Read;
         let mut z = flate2::read::ZlibDecoder::new(&plain[..]).take(size as u64 + 1);
-        z.read_to_end(&mut out).map_err(|e| format!("the decrypted save isn't zlib data: {e}"))?;
+        z.read_to_end(&mut out).map_err(|e| problem!(Decrypt, fmt "the decrypted save isn't zlib data: {e}"))?;
     }
     if out.len() != size {
-        return Err("the decrypted save has the wrong size".into());
+        return Err(problem!(Decrypt, "the decrypted save has the wrong size").into());
     }
     Ok(out)
 }
@@ -104,13 +104,13 @@ impl SiiBackend {
     fn check_plain(&self, l: &Leaf, v: &Value) -> Result<(), String> {
         let was = text_to_value(&l.orig);
         if was.is_number() {
-            let Some(n) = v.as_f64() else { return Err("expected a number".into()) };
+            let Some(n) = v.as_f64() else { return Err(problem!(Number).into()) };
             // Only money is kept in 64 bits.
             let line = self.raw[..l.start].iter().rposition(|&b| b == b'\n').map_or(0, |i| i + 1);
             let money = crate::fmt::find_bytes(&self.raw[line..l.start], b"money").is_some();
             let most = f64::from(u32::MAX);
             if !money && n.abs() > most && was.as_f64().is_none_or(|w| w.abs() <= most) {
-                return Err("this number is too large".into());
+                return Err(problem!(OutOfRange).into());
             }
             return Ok(());
         }
@@ -129,7 +129,7 @@ impl Backend for SiiBackend {
             let l = &self.leaves[*id];
             let t = match l.style {
                 Style::HexFloat => {
-                    let f = v.as_f64().ok_or("expected a number")? as f32;
+                    let f = v.as_f64().ok_or(problem!(Number))? as f32;
                     format!("&{:08x}", f.to_bits())
                 }
                 Style::Quoted => value_to_text(&l.orig, v).replace('"', "\\\""),
@@ -150,10 +150,10 @@ impl Backend for SiiBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let l = &self.leaves[leaf];
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) {
-            return Err("values can't contain line breaks".into());
+            return Err(problem!(Letters, "values can't contain line breaks").into());
         }
         if l.style == Style::HexFloat && !v.as_f64().is_some_and(|f| (f as f32).is_finite()) {
-            return Err("expected a number".into());
+            return Err(problem!(Number).into());
         }
         if l.style == Style::Plain {
             return self.check_plain(l, v);
@@ -193,7 +193,7 @@ fn unit_header(t: &str) -> Option<(String, String)> {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not an SII file".into());
+        return Err(problem!(OtherFile, "not an SII file").into());
     }
     // First pass: how many units of each type (a type seen once is named by its type alone).
     let mut counts: HashMap<String, usize> = HashMap::new();
@@ -335,7 +335,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     }
     finish(&mut unit, &mut root, &mut editable);
     if root.is_empty() {
-        return Err("no units in this SII file".into());
+        return Err(problem!(Missing, "no units in this SII file").into());
     }
     let n = leaves.len();
     let backend = Box::new(SiiBackend { raw: text.as_bytes().to_vec(), leaves });

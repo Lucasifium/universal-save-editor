@@ -52,9 +52,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 /// Puts the ticked things in the list, those already there first, and their values with them.
 fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let mut list = carried(d).ok_or("the list of what is carried is damaged")?;
+    let mut list = carried(d).ok_or(problem!(Damaged, "the list of what is carried is damaged"))?;
     for (tag, on) in changes {
-        let value: u32 = tag.parse().map_err(|_| "an unknown item")?;
+        let value: u32 = tag.parse().map_err(|_| problem!(NotInGame))?;
         list.retain(|v| *v != value);
         if on == "true" {
             list.push(value);
@@ -69,7 +69,7 @@ fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> 
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let list = carried(d).filter(|_| looks(d)).ok_or("not a Myst III save")?;
+    let list = carried(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Myst III save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Game", "Play time (seconds)"], SECONDS, Kind::U32, 0, 35_999_999);
     b.field(&["Game", "Zip mode"], VALUES + ZIP_MODE * 4, Kind::B32);

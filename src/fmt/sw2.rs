@@ -32,7 +32,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Samurai Warriors 2 save".into());
+        return Err(problem!(OtherFile, "not a Samurai Warriors 2 save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Army", "Money"], 0x2150, Kind::U32, 0, OPEN);

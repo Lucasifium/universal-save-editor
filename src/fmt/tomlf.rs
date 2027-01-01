@@ -22,8 +22,8 @@ fn to_toml(v: &Value) -> Result<toml_edit::Value, String> {
         Value::Bool(b) => (*b).into(),
         Value::String(s) => s.as_str().into(),
         Value::Number(n) if n.as_i64().is_some() => n.as_i64().unwrap().into(),
-        Value::Number(n) => n.as_f64().ok_or("bad number")?.into(),
-        _ => return Err("unsupported value".into()),
+        Value::Number(n) => n.as_f64().ok_or(problem!(Damaged, "bad number"))?.into(),
+        _ => return Err(problem!(Layout, "unsupported value").into()),
     })
 }
 
@@ -72,7 +72,7 @@ impl Backend for TomlBackend {
         for (id, v) in changes {
             let new = to_toml(v)?;
             if !set_in_item(doc.as_item_mut(), &self.paths[*id], &new) {
-                return Err("couldn't locate an edited value".into());
+                return Err(problem!(Lost, "couldn't locate an edited value").into());
             }
         }
         Ok(doc.to_string().into_bytes())

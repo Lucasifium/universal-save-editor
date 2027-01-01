@@ -95,7 +95,7 @@ fn newest_by(s: &[u8], ok: fn(&[u8], usize) -> bool) -> Vec<(usize, usize)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, s) = find(d).ok_or("not a Paper Mario save")?;
+    let (_, s) = find(d).ok_or(problem!(OtherFile, "not a Paper Mario save"))?;
     let mut b = Builder::new(&s);
     b.inside(d, put);
     let list = newest(&s);
@@ -109,7 +109,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Files in use"], list.len());
     if list.is_empty() {
-        return Err("no Paper Mario file has been started".into());
+        return Err(problem!(Nothing, "no Paper Mario file has been started").into());
     }
     let mut doc = b.finish(KIND, Checksum::Touched(fix));
     doc.rule(std::sync::Arc::new(crate::tree::Within(

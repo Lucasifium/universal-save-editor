@@ -131,7 +131,7 @@ fn put(old: &[u8], new: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let h = hero(d).ok_or("This save has no character in it.")?;
+    let h = hero(d).ok_or(problem!(NoPlayer, "This save has no character in it"))?;
     let mut b = Builder::new(d);
     let hero = tx("Character");
     let stat = |k: usize| h.stats + 4 * k;

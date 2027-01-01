@@ -269,11 +269,11 @@ fn post_2018(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
         if choice != "Add" {
             continue;
         }
-        let (slot, id) = tag.split_once('|').ok_or("bad request")?;
-        by_slot.entry(slot.parse().map_err(|_| "bad request")?).or_default().push(id.to_string());
+        let (slot, id) = tag.split_once('|').ok_or(problem!(Lost))?;
+        by_slot.entry(slot.parse().map_err(|_| problem!(Lost))?).or_default().push(id.to_string());
     }
     for (index, ids) in by_slot {
-        let s = slot_2018(out, index).ok_or("this save slot can't be read")?;
+        let s = slot_2018(out, index).ok_or(problem!(Damaged, "this save slot can't be read"))?;
         let (stats, table_end, end) = active_2018(out, &s)?;
         let have: HashSet<&str> = s.rows.iter().map(|(id, _)| id.as_str()).collect();
         let ids: Vec<String> = ids.into_iter().filter(|id| !have.contains(id.as_str())).collect();
@@ -286,7 +286,7 @@ fn post_2018(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
         let base = HEADER + index * SLOT;
         let grow = ids.len() * 16;
         if end + grow + MARGIN > base + ACTIVE_END {
-            return Err("this save has no room left for more equipment".into());
+            return Err(problem!(NoRoom, "this save has no room left for more equipment").into());
         }
         let tail = out[table_end..end].to_vec();
         out[table_end + grow..end + grow].copy_from_slice(&tail);
@@ -297,7 +297,7 @@ fn post_2018(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
             out[at + 12..at + 16].copy_from_slice(&((s.rows.len() + k) as u32).to_le_bytes());
         }
         let bump = |out: &mut Vec<u8>, at: usize, by: usize| -> Result<(), String> {
-            let v = size_at(out, at).ok_or("bad size")? + by;
+            let v = size_at(out, at).ok_or(problem!(Damaged, "bad size"))? + by;
             out[at..at + 4].copy_from_slice(&(v as u32).to_le_bytes());
             Ok(())
         };
@@ -305,11 +305,11 @@ fn post_2018(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
         bump(out, stats + 12, ids.len())?;
         bump(out, base + 0x124, grow)?;
         // Read it back: every piece is there once and the section still lines up.
-        let again = slot_2018(out, index).ok_or("the slot doesn't read back after adding")?;
+        let again = slot_2018(out, index).ok_or(problem!(Reread, "the slot doesn't read back after adding"))?;
         active_2018(out, &again)?;
         for id in &ids {
             if again.rows.iter().filter(|(r, _)| r == id).count() != 1 {
-                return Err("an added piece didn't read back".into());
+                return Err(problem!(Reread, "an added piece didn't read back").into());
             }
         }
     }
@@ -318,11 +318,11 @@ fn post_2018(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Res
 
 pub fn parse_2018(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_2018(d) {
-        return Err("not a God of War (2018) save".into());
+        return Err(problem!(OtherFile, "not a God of War (2018) save").into());
     }
     let mut slots: Vec<Slot2018> = (0..SLOTS).filter_map(|i| slot_2018(d, i)).collect();
     if slots.is_empty() {
-        return Err("no saved games in this file".into());
+        return Err(problem!(Missing, "no saved games in this file").into());
     }
     // Newest first, as the game lists them.
     slots.sort_by(|a, b| b.time.cmp(&a.time));
@@ -505,13 +505,13 @@ fn post_ragnarok(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) ->
         if choice == "Don't add" {
             continue;
         }
-        let fi: usize = tag.strip_prefix('R').and_then(|n| n.parse().ok()).ok_or("bad request")?;
-        let f = fams.get(fi).ok_or("bad request")?;
-        let id = f.variants.iter().find(|(_, lv)| lv == choice).map(|(id, _)| id.clone()).ok_or("pick one of the listed levels")?;
+        let fi: usize = tag.strip_prefix('R').and_then(|n| n.parse().ok()).ok_or(problem!(Lost))?;
+        let f = fams.get(fi).ok_or(problem!(Lost))?;
+        let id = f.variants.iter().find(|(_, lv)| lv == choice).map(|(id, _)| id.clone()).ok_or(problem!(PickOne))?;
         if f.variants.iter().any(|(v, _)| owned_ids.contains(v.as_str())) {
             continue; // already owned (e.g. added in the same save)
         }
-        let kind = kind_ragnarok(f).ok_or("this piece can't be added")?;
+        let kind = kind_ragnarok(f).ok_or(problem!(CantAdd, "this piece can't be added"))?;
         let &(_, template) = st.templates.iter().find(|(k, _)| *k == kind).ok_or_else(|| format!("to add {}, you first need any piece of that type in the game", f.name))?;
         plan.push((id, template));
     }
@@ -552,11 +552,11 @@ fn post_ragnarok(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) ->
     let again = layout_ragnarok(out)?;
     let st2 = add_ragnarok(out, &again)?;
     if again.rows.len() != l.rows.len() + n || st2.active_end != st.active_end + items + refs || out[st2.active_end..] != original[st2.active_end..] {
-        return Err("the added equipment didn't read back; nothing was saved".into());
+        return Err(problem!(Reread, "the added equipment didn't read back; nothing was saved").into());
     }
     for (k, (id, _)) in plan.iter().enumerate() {
         if !again.rows.iter().any(|r| r.id == *id && r.instance == st.max_uid + 1 + k) {
-            return Err("an added piece didn't read back; nothing was saved".into());
+            return Err(problem!(Reread, "an added piece didn't read back; nothing was saved").into());
         }
     }
     Ok(())
@@ -633,7 +633,7 @@ struct InvRow {
 
 pub fn parse_ragnarok(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_ragnarok(d) {
-        return Err("not a God of War Ragnarök save".into());
+        return Err(problem!(OtherFile, "not a God of War Ragnarök save").into());
     }
     let l = layout_ragnarok(d)?;
     let (title, valhalla, rows, inv_count, attr_count) = (l.title.clone(), l.valhalla, &l.rows, l.rows.len(), l.attr_count);

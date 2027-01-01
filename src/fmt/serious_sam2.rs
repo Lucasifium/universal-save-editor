@@ -243,9 +243,9 @@ impl<'a> Reader<'a> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Serious Sam 2 profile".into());
+        return Err(problem!(OtherFile, "not a Serious Sam 2 profile").into());
     }
-    let objects = Reader { d, at: 0, left: 1 << 20 }.objects().ok_or("the profile's objects can't be read")?;
+    let objects = Reader { d, at: 0, left: 1 << 20 }.objects().ok_or(problem!(Damaged, "the profile's objects can't be read"))?;
     let mut b = Builder::new(d);
     for status in objects.values() {
         for (name, member) in [("First chapter", "sls_scsFirstChapter"), ("Current chapter", "sls_scsCurrentChapter")] {
@@ -273,7 +273,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("the profile has no campaign in progress".into());
+        return Err(problem!(Nothing, "the profile has no campaign in progress").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

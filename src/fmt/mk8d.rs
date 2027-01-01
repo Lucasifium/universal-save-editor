@@ -28,7 +28,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Mario Kart 8 Deluxe save".into());
+        return Err(problem!(OtherFile, "not a Mario Kart 8 Deluxe save").into());
     }
     let mut b = Builder::new(d);
     for (name, at) in COUNTS {

@@ -187,7 +187,7 @@ pub fn open(d: &[u8], mut r: Record) -> Option<(Record, Vec<u8>)> {
 /// Writes one record back into the file.
 pub fn close(d: &[u8], r: &Record, shown: &[u8]) -> Result<Vec<u8>, String> {
     let plain = if r.merged {
-        let v: Value = serde_json::from_slice(shown).map_err(|e| format!("the save's data isn't JSON any more: {e}"))?;
+        let v: Value = serde_json::from_slice(shown).map_err(|e| problem!(Json, fmt "the save's data isn't JSON any more: {e}"))?;
         let obj = v.as_object().ok_or("the save's data must stay one JSON object")?;
         let mut keys = vec![];
         let mut values = vec![];
@@ -196,7 +196,7 @@ pub fn close(d: &[u8], r: &Record, shown: &[u8]) -> Result<Vec<u8>, String> {
             values.push(match v {
                 Value::String(s) => s.clone(),
                 Value::Object(_) | Value::Array(_) => v.to_string(),
-                _ => return Err(format!("{k} must stay text (a JSON string)")),
+                _ => return Err(problem!(Kind, fmt "{k} must stay text (a JSON string)")),
             });
         }
         py_dump(&keys, &values).into_bytes()

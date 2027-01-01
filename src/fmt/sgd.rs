@@ -195,7 +195,7 @@ fn list_items(b: &mut Builder, d: &[u8], stash: bool, items: &[&Fields], owned: 
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Techland SGD save".into());
+        return Err(problem!(OtherFile, "not a Techland SGD save").into());
     }
     let mut b = Builder::new(d);
     let mut classes: HashMap<usize, (String, Vec<(String, u16)>)> = HashMap::new();
@@ -332,7 +332,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         list_items(&mut b, d, group == "Storage", &items, &owned);
     }
     if objects == 0 {
-        return Err("no objects could be read".into());
+        return Err(problem!(Missing, "no objects could be read").into());
     }
     Ok(b.finish("Dying Light save", Checksum::None).with_note(
         crate::i18n::tx("Every saved object's numbers, by class (money is in Group \u{203A} Main \u{203A} Cash). Text and links between \

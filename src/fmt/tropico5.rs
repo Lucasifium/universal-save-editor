@@ -62,10 +62,10 @@ impl Backend for Dynasty {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut out = (*self.data).clone();
         let Some((_, v)) = changes.last() else { return Ok(out) };
-        let text = v.as_i64().ok_or("expected a whole number")?.to_string();
+        let text = v.as_i64().ok_or(problem!(Whole))?.to_string();
         let grown = text.len() as i64 - self.at.len() as i64;
         let moved = |n: usize| u32::try_from(n as i64 + grown).map(u32::to_le_bytes).map_err(|e| e.to_string());
-        for (i, (row, bytes)) in files(&self.data).ok_or("the archive can't be read")?.into_iter().enumerate() {
+        for (i, (row, bytes)) in files(&self.data).ok_or(problem!(Damaged, "the archive can't be read"))?.into_iter().enumerate() {
             if i == self.file {
                 out[row + 4..row + 8].copy_from_slice(&moved(bytes.len())?);
             } else if bytes.start >= self.at.end {
@@ -80,7 +80,7 @@ impl Backend for Dynasty {
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
             Some(n) if (0..=MOST).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {MOST}")),
+            _ => Err(format!("this must be a whole number from 0 to {MOST}")),
         }
     }
 

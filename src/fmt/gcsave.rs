@@ -67,7 +67,7 @@ pub fn looks(g: &Gc, d: &[u8]) -> bool {
 
 pub fn parse(g: &'static Gc, d: &[u8], fix: fn(&mut Vec<u8>, &[usize])) -> Result<TreeDoc, String> {
     if !looks(g, d) {
-        return Err(format!("not a {} save", g.kind));
+        return Err(problem!(OtherFile, fmt "not a {} save", g.kind));
     }
     let mut b = Builder::new(d);
     let mut shown = 0;
@@ -91,7 +91,7 @@ pub fn parse(g: &'static Gc, d: &[u8], fix: fn(&mut Vec<u8>, &[usize])) -> Resul
         }
     }
     if shown == 0 {
-        return Err(format!("this {} save has no slot in use", g.kind));
+        return Err(problem!(Missing, fmt "this {} save has no slot in use", g.kind));
     }
     Ok(b.finish(g.kind, Checksum::Touched(fix)).with_note(g.note))
 }

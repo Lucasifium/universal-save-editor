@@ -110,11 +110,11 @@ fn total(d: &mut Vec<u8>) {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let at = stream(file).ok_or("Not a Cronos save")?;
+    let at = stream(file).ok_or(problem!(OtherFile, "Not a Cronos save"))?;
     let mut d = vec![];
     ZlibDecoder::new(&file[at..]).take(MOST as u64 + 1).read_to_end(&mut d).map_err(|e| e.to_string())?;
     if d.len() > MOST {
-        return Err("This save is too large".into());
+        return Err(problem!(TooBig).into());
     }
     let all = inventory(&d);
     let have = map(&d, &all, "CollectedItems");
@@ -145,7 +145,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("The Traveler's inventory was not found in this save".into());
+        return Err(problem!(Missing, "The Traveler's inventory was not found in this save").into());
     }
     b.inside(file, pack);
     Ok(b.finish(KIND, Checksum::Custom(total)).with_note(crate::i18n::tx("Close the game first.")))

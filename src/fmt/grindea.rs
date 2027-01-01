@@ -126,9 +126,9 @@ fn item_name(id: u32) -> Option<&'static str> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a Secrets of Grindea save".into());
+        return Err(problem!(OtherFile, "not a Secrets of Grindea save").into());
     }
-    let p = walk(d).ok_or("not a Secrets of Grindea save")?;
+    let p = walk(d).ok_or(problem!(OtherFile, "not a Secrets of Grindea save"))?;
     let mut b = Builder::new(d);
     b.info(&["General", "Name"], p.name.clone());
     b.ranged(&["General", "Money"], p.money, Kind::I32, 0, OPEN);

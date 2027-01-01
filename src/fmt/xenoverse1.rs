@@ -22,7 +22,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dragon Ball Xenoverse save".into());
+        return Err(problem!(OtherFile, "not a Dragon Ball Xenoverse save").into());
     }
     let mut b = Builder::new(d);
     for i in 0..8 {
@@ -47,7 +47,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no custom character".into());
+        return Err(problem!(Missing, "no custom character").into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Each custom character's level, experience, attribute points and the six attributes (up to 100). The save has no checksum we know of.")))
 }

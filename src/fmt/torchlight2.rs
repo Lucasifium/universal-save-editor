@@ -80,7 +80,7 @@ pub(super) struct Rd<'a> {
 
 impl<'a> Rd<'a> {
     pub fn take(&mut self, n: usize) -> R<&'a [u8]> {
-        let s = self.d.get(self.pos..self.pos + n).ok_or("the save ends early")?;
+        let s = self.d.get(self.pos..self.pos + n).ok_or(problem!(CutOff))?;
         self.pos += n;
         Ok(s)
     }
@@ -96,7 +96,7 @@ impl<'a> Rd<'a> {
     pub fn count(&mut self, max: i32) -> R<usize> {
         let n = self.i32()?;
         if !(0..=max).contains(&n) {
-            return Err(format!("bad count {n} at {}", self.pos - 4));
+            return Err(problem!(Damaged, fmt "bad count {n} at {}", self.pos - 4));
         }
         Ok(n as usize)
     }
@@ -104,7 +104,7 @@ impl<'a> Rd<'a> {
     pub fn text(&mut self) -> R<String> {
         let n = self.i16()?;
         if !(0..=1024).contains(&n) {
-            return Err(format!("bad text length at {}", self.pos - 2));
+            return Err(problem!(Damaged, fmt "bad text length at {}", self.pos - 2));
         }
         let b = self.take(2 * n as usize)?;
         Ok(String::from_utf16_lossy(&b.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect::<Vec<_>>()))
@@ -113,7 +113,7 @@ impl<'a> Rd<'a> {
         if self.take(n)?.iter().all(|&b| b == 0xFF) {
             Ok(())
         } else {
-            Err(format!("marker missing at {}", self.pos - n))
+            Err(problem!(Missing, fmt "marker missing at {}", self.pos - n))
         }
     }
 }
@@ -123,7 +123,7 @@ impl<'a> Rd<'a> {
 fn header(r: &mut Rd) -> R<(String, i32, usize, u8, i32)> {
     let class = r.text()?;
     if class.is_empty() || !class.chars().all(|c| c.is_ascii_alphanumeric() || c == '_') {
-        return Err("not a Torchlight II character".into());
+        return Err(problem!(OtherFile, "not a Torchlight II character").into());
     }
     let diff_at = r.pos;
     let diff = r.i32()?;
@@ -139,7 +139,7 @@ fn header(r: &mut Rd) -> R<(String, i32, usize, u8, i32)> {
     let hero = r.pos;
     let len = r.count(i32::MAX)?;
     if hero.saturating_add(len) > r.d.len() {
-        return Err("hero block runs past the end".into());
+        return Err(problem!(CutOff, "hero block runs past the end").into());
     }
     r.take(11)?;
     r.ff(8)?;
@@ -177,7 +177,7 @@ fn modifier(r: &mut Rd) -> R<()> {
     r.take(4 * n)?;
     let n = r.i16()?;
     if n < 0 {
-        return Err("bad modifier".into());
+        return Err(problem!(Damaged, "bad modifier").into());
     }
     r.take(12 * n as usize)?;
     r.take(32)?;
@@ -207,7 +207,7 @@ fn item(r: &mut Rd) -> R<(String, usize)> {
     r.take(4 + 12 + 12)?;
     let n = r.i16()?;
     if n < 0 {
-        return Err("bad item".into());
+        return Err(problem!(Damaged, "bad item").into());
     }
     r.take(12 * n as usize)?;
     for _ in 0..3 {

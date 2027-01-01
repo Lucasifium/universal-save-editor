@@ -34,12 +34,12 @@ fn token(kind: Kind, v: &Value) -> Result<String, String> {
     Ok(match kind {
         Kind::Int => int_in(v, i64::MIN as i128, i64::MAX as i128, "This number")?.to_string(),
         Kind::Float => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?;
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             let s = f.to_string();
             if s.contains('.') { s } else { format!("{s}.0") }
         }
-        Kind::Bool => v.as_bool().ok_or("must be on/off")?.to_string(),
-        Kind::Text => v.as_str().ok_or("must be text")?.replace('\\', "\\\\").replace('"', "\\\""),
+        Kind::Bool => v.as_bool().ok_or(problem!(OnOff))?.to_string(),
+        Kind::Text => v.as_str().ok_or(problem!(Text))?.replace('\\', "\\\\").replace('"', "\\\""),
     })
 }
 
@@ -103,7 +103,7 @@ impl P<'_> {
         hit
     }
     fn need(&mut self, c: char) -> Res<()> {
-        if self.eat(c) { Ok(()) } else { Err(format!("expected {c}")) }
+        if self.eat(c) { Ok(()) } else { Err(problem!(Layout, fmt "expected {c}")) }
     }
     fn word(&mut self) -> &str {
         let rest = &self.s[self.pos..];
@@ -130,7 +130,7 @@ impl P<'_> {
                     return Ok((out, start, start + i));
                 }
                 '\\' => {
-                    match it.next().map(|(_, c)| c).ok_or("text isn't closed")? {
+                    match it.next().map(|(_, c)| c).ok_or(problem!(Damaged, "text isn't closed"))? {
                         'n' => out.push('\n'),
                         't' => out.push('\t'),
                         'r' => out.push('\r'),
@@ -138,7 +138,7 @@ impl P<'_> {
                         'f' => out.push('\u{c}'),
                         u @ ('u' | 'U') => {
                             let h: String = it.by_ref().take(if u == 'u' { 4 } else { 6 }).map(|(_, c)| c).collect();
-                            out.push(u32::from_str_radix(&h, 16).ok().and_then(char::from_u32).ok_or("bad letter code")?);
+                            out.push(u32::from_str_radix(&h, 16).ok().and_then(char::from_u32).ok_or(problem!(Damaged, "bad letter code"))?);
                         }
                         c => out.push(c),
                     }
@@ -146,16 +146,16 @@ impl P<'_> {
                 c => out.push(c),
             }
         }
-        Err("text isn't closed".into())
+        Err(problem!(Damaged, "text isn't closed").into())
     }
 
     fn value(&mut self, ptr: Option<&str>, depth: usize) -> Res<Value> {
         if depth > 200 {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         self.space();
         let at = |k: &str| ptr.map(|p| child(p, k));
-        match self.peek().ok_or("a value is missing")? {
+        match self.peek().ok_or(problem!(Damaged, "a value is missing"))? {
             '"' => {
                 let (s, a, b) = self.text()?;
                 self.leaf(ptr, a, b, Kind::Text);
@@ -212,7 +212,7 @@ impl P<'_> {
                         self.leaf(ptr, start, end, Kind::Int);
                         return Ok(Value::from(n));
                     }
-                    let f = w.parse::<f64>().ok().filter(|f| f.is_finite()).ok_or("not a number")?;
+                    let f = w.parse::<f64>().ok().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
                     self.leaf(ptr, start, end, Kind::Float);
                     return Ok(num(f));
                 }
@@ -326,7 +326,7 @@ impl P<'_> {
             } else if kind.is_empty() && !w.is_empty() {
                 kind = w;
             } else {
-                return Err("bad section".into());
+                return Err(problem!(Damaged, "bad section").into());
             }
         }
         Ok((kind, tags))
@@ -352,7 +352,7 @@ impl P<'_> {
             }
             self.pairs(None, 0)?;
         }
-        self.pos = main.ok_or("no resource in the file")?;
+        self.pos = main.ok_or(problem!(Missing, "no resource in the file"))?;
         let mut root = self.pairs(Some(""), 0)?;
         for id in order {
             if self.shown.insert(id.clone()) {
@@ -370,7 +370,7 @@ impl P<'_> {
         while self.pos < self.s.len() {
             // A section's name is everything between the brackets.
             let line = self.s[self.pos..].split('\n').next().unwrap_or("");
-            let name = line.trim().strip_prefix('[').and_then(|n| n.split_once(']')).filter(|(_, r)| r.trim().is_empty() || r.trim_start().starts_with(';')).ok_or("bad section")?.0;
+            let name = line.trim().strip_prefix('[').and_then(|n| n.split_once(']')).filter(|(_, r)| r.trim().is_empty() || r.trim_start().starts_with(';')).ok_or(problem!(Damaged, "bad section"))?.0;
             self.pos += line.len();
             let key = unique_key(&root, name.trim());
             let v = self.pairs(Some(&child("", &key)), 0)?;

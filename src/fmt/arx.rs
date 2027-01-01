@@ -310,7 +310,7 @@ const RUNES: [&str; 20] = [
 ];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let hero = Save::new(d).and_then(|s| load(&s)).ok_or("this save could not be read")?;
+    let hero = Save::new(d).and_then(|s| load(&s)).ok_or(problem!(Damaged))?;
     let buf = joined(&hero);
     let mut b = Builder::new(&buf);
     let int = |at: usize| i64::from(i32_at(&buf, at).unwrap_or(0));

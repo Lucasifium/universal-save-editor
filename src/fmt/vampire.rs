@@ -363,16 +363,16 @@ fn any_dotnet_float(v: &Value) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let text = std::str::from_utf8(d).map_err(|e| e.to_string())?;
     let file: Value = serde_json::from_str(text).map_err(|e| e.to_string())?;
-    let obj: &Map<String, Value> = file.as_object().ok_or("not an object")?;
-    let at = obj.keys().position(|k| k == "checksum").ok_or("no checksum")?;
+    let obj: &Map<String, Value> = file.as_object().ok_or(problem!(OtherFile, "not an object"))?;
+    let at = obj.keys().position(|k| k == "checksum").ok_or(problem!(Missing, "no checksum"))?;
     if !obj["checksum"].is_string() || !obj.contains_key("Coins") {
-        return Err("not a Vampire Survivors save".into());
+        return Err(problem!(OtherFile, "not a Vampire Survivors save").into());
     }
     let view = Value::Object(obj.iter().filter(|(k, _)| *k != "checksum").map(|(k, v)| (k.clone(), v.clone())).collect());
     // Only a save this writer reproduces exactly (checksum included) is opened this way:
     // then an edit gets a checksum the game accepts.
     if file_text(&view, at).as_bytes() != d {
-        return Err("the checksum doesn't match this data".into());
+        return Err(problem!(Checksum, "the checksum doesn't match this data").into());
     }
     let version = obj.get("Version").and_then(Value::as_f64).unwrap_or(0.0);
     let dotnet = any_dotnet_float(&view) || version >= 15000.0;

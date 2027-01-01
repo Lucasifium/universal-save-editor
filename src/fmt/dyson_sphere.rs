@@ -185,10 +185,10 @@ fn show(b: &mut Builder, base: &[&str], at: usize) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dyson Sphere Program save".into());
+        return Err(problem!(OtherFile, "not a Dyson Sphere Program save").into());
     }
-    let version = version(d).ok_or("this save is from an early version of the game: open it in the game and save it again")?;
-    let p = player(d).ok_or("the player wasn't found in this save")?;
+    let version = version(d).ok_or(problem!(Version, "this save is from an early version of the game: open it in the game and save it again"))?;
+    let p = player(d).ok_or(problem!(Missing, "the player wasn't found in this save"))?;
     let mut b = Builder::new(d);
     b.info(&["Version"], version.map(|n| n.to_string()).join("."));
     if let Some(at) = p.soil {
@@ -230,9 +230,9 @@ fn named(name: &str) -> Option<&'static Item> {
 /// Puts a full stack of each chosen item in its slot.
 fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (at, name) in chosen.iter().filter(|(_, n)| n != EMPTY) {
-        let i = named(name).ok_or("Pick an item from the list.")?;
-        let at: usize = at.parse().map_err(|_| "The save changed while saving.")?;
-        let slot = out.get_mut(at..at + SLOT).ok_or("The save changed while saving.")?;
+        let i = named(name).ok_or(problem!(PickOne))?;
+        let at: usize = at.parse().map_err(|_| problem!(Moved))?;
+        let slot = out.get_mut(at..at + SLOT).ok_or(problem!(Moved))?;
         for (k, n) in [i.id, 0, i.stack, i.stack, 0].into_iter().enumerate() {
             slot[4 * k..4 * k + 4].copy_from_slice(&n.to_le_bytes());
         }

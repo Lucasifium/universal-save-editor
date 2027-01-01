@@ -78,8 +78,8 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 
 pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
     let z = zlib(text, 6);
-    let size = u32::try_from(text.len()).ok().filter(|n| *n <= MAX_TEXT).ok_or("The save is too big")?;
-    let mut out = old.get(..HEAD).ok_or("the save is cut off")?.to_vec();
+    let size = u32::try_from(text.len()).ok().filter(|n| *n <= MAX_TEXT).ok_or(problem!(WontFit))?;
+    let mut out = old.get(..HEAD).ok_or(problem!(CutOff))?.to_vec();
     out.extend(b"CMP1");
     for n in [size, z.len() as u32, hash(text), hash(&z)] {
         out.extend(n.to_le_bytes());
@@ -135,7 +135,7 @@ impl Rules for Sparks {
         let Some(removed) = view.pointer(REMOVED).and_then(Value::as_f64).filter(|_| ptr == SPARKS && view.pointer(ADDED).is_some()) else { return Ok(()) };
         let most = most_sparks(removed);
         if v.as_f64().is_some_and(|n| n < 0.0 || n > most) {
-            return Err(format!("must be between 0 and {most}"));
+            return Err(format!("this must be a number from 0 to {most}"));
         }
         Ok(())
     }

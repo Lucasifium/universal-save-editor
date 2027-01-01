@@ -530,7 +530,7 @@ fn set_number(n: &mut Node, j: &Json, path: &str) -> Result<(), String> {
 }
 
 fn apply_pairs(v: &mut [(Node, Node)], j: &Json, path: &str) -> Result<(), String> {
-    let m = j.as_object().ok_or_else(|| format!("{path} must stay an object"))?;
+    let m = j.as_object().ok_or_else(|| problem!(Kind, fmt "{path} must stay an object"))?;
     for (k, x) in v {
         let name = key_text(k);
         if let Some(n) = m.get(&name) {
@@ -541,7 +541,7 @@ fn apply_pairs(v: &mut [(Node, Node)], j: &Json, path: &str) -> Result<(), Strin
 }
 
 fn list<'a>(j: &'a Json, path: &str) -> Result<&'a Vec<Json>, String> {
-    j.as_array().ok_or_else(|| format!("{path} must stay a list"))
+    j.as_array().ok_or_else(|| problem!(Kind, fmt "{path} must stay a list"))
 }
 
 fn apply_list(v: &mut [Node], j: &Json, path: &str) -> Result<(), String> {
@@ -560,7 +560,7 @@ fn apply(n: &mut Node, j: &Json, path: &str) -> Result<(), String> {
         Node::Object { fields, .. } => apply_pairs(fields, j, path)?,
         Node::StrMap(v) => apply_pairs(v, j, path)?,
         Node::IntMap(v) => {
-            let m = j.as_object().ok_or_else(|| format!("{path} must stay an object"))?;
+            let m = j.as_object().ok_or_else(|| problem!(Kind, fmt "{path} must stay an object"))?;
             for (k, x) in v {
                 if let Some(n) = m.get(&k.to_string()) {
                     apply(x, n, &format!("{path}/{k}"))?;
@@ -607,7 +607,7 @@ fn apply(n: &mut Node, j: &Json, path: &str) -> Result<(), String> {
         }
         other => {
             if j.as_str() != Some(&placeholder(other)) {
-                return Err(format!("{path} can't be edited"));
+                return Err(problem!(Fixed, fmt "{path} can't be edited"));
             }
         }
     }
@@ -628,7 +628,7 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 
 /// `original` with the edited values from `json`.
 pub fn save(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let mut n = parse(original).ok_or("the original save no longer parses")?;
+    let mut n = parse(original).ok_or(problem!(Reread, "the original save no longer parses"))?;
     let j: Json = serde_json::from_slice(json).map_err(|e| e.to_string())?;
     apply(&mut n, &j, "")?;
     Ok(write(&n).into_bytes())

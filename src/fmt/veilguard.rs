@@ -67,12 +67,12 @@ impl Kind {
 
     fn bytes(self, v: &Value) -> Result<Vec<u8>, String> {
         Ok(match self {
-            Kind::Bool => vec![u8::from(v.as_bool().ok_or("must be on/off")?)],
+            Kind::Bool => vec![u8::from(v.as_bool().ok_or(problem!(OnOff))?)],
             Kind::U32 => (int_in(v, 0, u32::MAX as i128, "this number")? as u32).to_le_bytes().to_vec(),
             Kind::I32 => (int_in(v, i32::MIN as i128, i32::MAX as i128, "this number")? as i32).to_le_bytes().to_vec(),
             Kind::U64 => (int_in(v, 0, u64::MAX as i128, "this number")? as u64).to_le_bytes().to_vec(),
-            Kind::F32 => (v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")? as f32).to_le_bytes().to_vec(),
-            Kind::F64 => v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?.to_le_bytes().to_vec(),
+            Kind::F32 => (v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))? as f32).to_le_bytes().to_vec(),
+            Kind::F64 => v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?.to_le_bytes().to_vec(),
         })
     }
 }
@@ -108,7 +108,7 @@ impl Backend for VgBackend {
         let mut patches = [Patches::default(), Patches::default()];
         let mut touched = [false; 2];
         for (id, v) in changes {
-            let l = self.leaves.get(*id).ok_or("couldn't locate an edited value")?;
+            let l = self.leaves.get(*id).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             patches[l.part].add(l.at, l.at + l.kind.width(), l.kind.bytes(v)?);
             touched[l.part] = true;
         }
@@ -130,7 +130,7 @@ impl Backend for VgBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let l = self.leaves.get(leaf).ok_or("missing value")?;
+        let l = self.leaves.get(leaf).ok_or(problem!(Lost, "missing value"))?;
         if l.level {
             int_in(v, 1, MAX_LEVEL, "the level")?;
         }
@@ -165,7 +165,7 @@ struct Reader<'a> {
 
 impl Reader<'_> {
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or("the save ends early")?;
+        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or(problem!(CutOff))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -188,8 +188,8 @@ impl Reader<'_> {
         let h = self.take(1)?[0];
         let name = if h & 0x80 == 0 {
             let rest = &self.d[self.pos..];
-            let n = rest.iter().position(|&b| b == 0).ok_or("a name isn't ended")?;
-            let s = String::from_utf8(rest[..n].to_vec()).map_err(|_| "a name isn't UTF-8")?;
+            let n = rest.iter().position(|&b| b == 0).ok_or(problem!(Damaged, "a name isn't ended"))?;
+            let s = String::from_utf8(rest[..n].to_vec()).map_err(|_| problem!(Encoding, "a name isn't UTF-8"))?;
             self.pos += n + 1;
             Some(s)
         } else {
@@ -202,19 +202,19 @@ impl Reader<'_> {
             1 | 2 => {
                 self.depth += 1;
                 if self.depth > 64 {
-                    return Err("nested too deeply".into());
+                    return Err(problem!(Layout, "nested too deeply").into());
                 }
                 let len = self.varint()? as usize;
-                let end = self.pos.checked_add(len).filter(|e| *e <= self.d.len() && len > 0).ok_or("the save ends early")?;
+                let end = self.pos.checked_add(len).filter(|e| *e <= self.d.len() && len > 0).ok_or(problem!(CutOff))?;
                 if self.d[end - 1] != 0 {
-                    return Err("a document isn't ended".into());
+                    return Err(problem!(Damaged, "a document isn't ended").into());
                 }
                 let mut items = vec![];
                 while self.pos < end - 1 {
                     items.push(self.element()?);
                 }
                 if self.pos != end - 1 {
-                    return Err("a document's size is wrong".into());
+                    return Err(problem!(Damaged, "a document's size is wrong").into());
                 }
                 self.pos = end;
                 self.depth -= 1;
@@ -285,7 +285,7 @@ fn decode(d: &[u8]) -> Result<Db, String> {
     let mut r = Reader { d, pos: 0, depth: 0 };
     let (_, v) = r.element()?;
     if r.pos != d.len() {
-        return Err("data after the document".into());
+        return Err(problem!(Damaged, "data after the document").into());
     }
     Ok(v)
 }
@@ -423,22 +423,22 @@ fn gunzip(d: &[u8], len: usize) -> Result<Vec<u8>, String> {
     }
     // Room is made only as far as saves pack in practice; more grows as it goes.
     let mut out = Vec::with_capacity(len.min(d.len().saturating_mul(32).saturating_add(1 << 20)));
-    flate2::read::GzDecoder::new(d).take(len as u64 + 1).read_to_end(&mut out).map_err(|e| format!("the save's data doesn't unpack ({e})"))?;
+    flate2::read::GzDecoder::new(d).take(len as u64 + 1).read_to_end(&mut out).map_err(|e| problem!(Unpack, fmt "the save's data doesn't unpack ({e})"))?;
     if out.len() != len {
-        return Err("the save's data has the wrong size".into());
+        return Err(problem!(Damaged, "the save's data has the wrong size").into());
     }
     Ok(out)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dragon Age: The Veilguard save".into());
+        return Err(problem!(OtherFile, "not a Dragon Age: The Veilguard save").into());
     }
     let (dlen, dc, mlen, mc) = (le64(d, 16), le64(d, 24), le64(d, 32), le64(d, 40));
     let packed_meta = &d[HEADER..HEADER + mc];
     let packed_data = &d[HEADER + mc..HEADER + mc + dc];
     if crc(packed_meta) != le32(d, 48) || crc(packed_data) != le32(d, 12) {
-        return Err("the save doesn't match its checksum".into());
+        return Err(problem!(Damaged, "the save doesn't match its checksum").into());
     }
     let meta = gunzip(packed_meta, mlen)?;
     let data = gunzip(packed_data, dlen)?;
@@ -458,12 +458,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.editable = fixed;
             for (k, v) in m {
                 if k == "Summary" {
-                    return Err("unexpected game state".into());
+                    return Err(problem!(Layout, "unexpected game state").into());
                 }
                 root.insert(k, v);
             }
         }
-        _ => return Err("unexpected game state".into()),
+        _ => return Err(problem!(Layout, "unexpected game state").into()),
     }
     let backend = VgBackend { raw: d.to_vec(), parts: [meta, data], leaves: b.leaves };
     Ok(TreeDoc::new(Value::Object(root), b.editable, "Dragon Age: The Veilguard save", Box::new(backend)))

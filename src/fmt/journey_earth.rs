@@ -116,7 +116,7 @@ fn plain(id: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let bag = find(d).ok_or("the picture has no save behind it")?;
+    let bag = find(d).ok_or(problem!(Missing, "the picture has no save behind it"))?;
     let mut b = Builder::new(d);
     for (name, _) in &bag.found {
         b.choose_at(&["Items", &plain(name), "Carried"], bag.carried.contains(name), name.to_string());
@@ -132,12 +132,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// Marks the ticked things and writes the list of what is carried again.
 fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let bag = find(d).ok_or("the list of what is carried is damaged")?;
+    let bag = find(d).ok_or(problem!(Damaged, "the list of what is carried is damaged"))?;
     let mut list: Vec<String> = bag.carried.iter().map(|s| s.to_string()).collect();
     let (from, to) = (bag.from, bag.to);
     let mut marks = vec![];
     for (name, on) in changes {
-        let at = bag.found.iter().find(|f| f.0 == &**name).ok_or("an unknown item")?.1;
+        let at = bag.found.iter().find(|f| f.0 == &**name).ok_or(problem!(NotInGame))?.1;
         let give = on == "true";
         if list.iter().any(|n| **n == **name) != give {
             marks.push((at, if give { CARRIED } else { GONE }));

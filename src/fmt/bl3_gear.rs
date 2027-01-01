@@ -106,11 +106,11 @@ pub fn item(s: &[u8]) -> Option<Item> {
 
 /// The serial with a new level, same seed.
 pub fn with_level(s: &[u8], level: i64) -> Result<Vec<u8>, String> {
-    let it = item(s).ok_or("this item can't be read")?;
+    let it = item(s).ok_or(problem!(Damaged, "this item can't be read"))?;
     if !(1..=MAX_LEVEL).contains(&level) {
-        return Err(format!("must be between 1 and {MAX_LEVEL}"));
+        return Err(format!("this must be a number from 1 to {MAX_LEVEL}"));
     }
-    let mut plain = bl_serial::decrypt(s).ok_or("this item can't be read")?;
+    let mut plain = bl_serial::decrypt(s).ok_or(problem!(Damaged, "this item can't be read"))?;
     bl_serial::set_bits(&mut plain, it.level_at, 7, level as u64);
     bl_serial::seal(&mut plain, false);
     Ok(bl_serial::encrypt(&plain))

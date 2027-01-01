@@ -35,7 +35,7 @@ fn record(d: &[u8], slot: usize) -> Option<usize> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Banjo-Kazooie save".into());
+        return Err(problem!(OtherFile, "not a Banjo-Kazooie save").into());
     }
     let mut b = Builder::new(d);
     let mut used = 0;
@@ -50,7 +50,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     add(&mut b, &[], 0, bk::SWOP);
     b.info(&["Info", "Slots in use"], used);
     if used == 0 {
-        return Err("no Banjo-Kazooie slot has been started".into());
+        return Err(problem!(Nothing, "no Banjo-Kazooie slot has been started").into());
     }
     Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Times are in seconds. The game keeps its own totals of jiggies and notes in the flags, so change the flags and the counts together.")))
 }

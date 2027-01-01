@@ -50,7 +50,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = player(d).ok_or("not the map being played in a Daikatana save")?;
+    let at = player(d).ok_or(problem!(OtherFile, "not the map being played in a Daikatana save"))?;
     let mut b = Builder::new(d);
     b.info(&["Map"], String::from_utf8_lossy(&d[0x4c..0x51]).to_uppercase());
     b.info(&["Level"], le32_or_0(d, at + 4));

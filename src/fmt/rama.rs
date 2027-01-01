@@ -124,10 +124,10 @@ fn four(list: &[Value], name: &str) -> Option<usize> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Rama Save System save".into());
+        return Err(problem!(OtherFile, "not a Rama Save System save").into());
     }
-    let save = read(d).ok_or("the save's actors could not be read")?;
-    dealer(d, &save).or_else(|| ranch(d, &save)).or_else(|| daymare(d, &save)).ok_or_else(|| "not a game the editor knows".into())
+    let save = read(d).ok_or(problem!(Damaged, "the save's actors could not be read"))?;
+    dealer(d, &save).or_else(|| ranch(d, &save)).or_else(|| daymare(d, &save)).ok_or_else(|| problem!(OtherFile, "not a game the editor knows").into())
 }
 
 /// Drug Dealer Simulator: the actor each value belongs to, its name in the save, the group and

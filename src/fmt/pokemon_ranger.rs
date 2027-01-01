@@ -94,7 +94,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, save) = player(d).ok_or("not a Pokémon Ranger save with a player in it")?;
+    let (_, save) = player(d).ok_or(problem!(OtherFile, "not a Pokémon Ranger save with a player in it"))?;
     let inner: Vec<u8> = RECORDS.iter().flat_map(|(_, at)| le32_or_0(&save, *at).to_le_bytes()).collect();
     let mut b = Builder::new(&inner);
     b.inside(d, put);

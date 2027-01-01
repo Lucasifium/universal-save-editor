@@ -39,7 +39,7 @@ fn record(p: &[u8], slot: u8) -> Option<usize> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Donkey Kong 64 save".into());
+        return Err(problem!(OtherFile, "not a Donkey Kong 64 save").into());
     }
     let s = swap32(&d[..EEP]);
     let mut b = Builder::new(&s);

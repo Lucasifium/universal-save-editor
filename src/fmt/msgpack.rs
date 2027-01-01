@@ -72,15 +72,15 @@ pub(super) fn spans(d: &[u8], at: usize, name: bool, out: &mut Vec<(usize, usize
 
 fn convert(orig: &M, v: &Value) -> Result<M, String> {
     Ok(match orig {
-        M::Boolean(_) => M::Boolean(v.as_bool().ok_or("must be on/off")?),
-        M::String(_) => M::from(v.as_str().ok_or("must be text")?),
-        M::F32(_) => M::F32(v.as_f64().ok_or("must be a number")? as f32),
-        M::F64(_) => M::F64(v.as_f64().ok_or("must be a number")?),
+        M::Boolean(_) => M::Boolean(v.as_bool().ok_or(problem!(OnOff))?),
+        M::String(_) => M::from(v.as_str().ok_or(problem!(Text))?),
+        M::F32(_) => M::F32(v.as_f64().ok_or(problem!(Number))? as f32),
+        M::F64(_) => M::F64(v.as_f64().ok_or(problem!(Number))?),
         M::Integer(_) => {
             let n = int_in(v, i64::MIN as i128, u64::MAX as i128, "this number")?;
             if n < 0 { M::from(n as i64) } else { M::from(n as u64) }
         }
-        _ => return Err("this value can't be edited".into()),
+        _ => return Err(problem!(Fixed).into()),
     })
 }
 
@@ -115,7 +115,7 @@ impl Backend for MsgpackBackend {
         // A file of a fixed size, filled up with zeros, keeps its size.
         if self.end < self.raw.len() {
             if out.len() + FILL > self.raw.len() {
-                return Err("the edited data no longer fits in this save".into());
+                return Err(problem!(WontFit, "the edited data no longer fits in this save").into());
             }
             out.resize(self.raw.len(), 0);
         }
@@ -210,13 +210,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let filled = rd.is_empty() || (rd.len() >= FILL && rd.iter().all(|&b| b == 0));
     let strict = filled && matches!(&tree, M::Map(m) if m.len() >= 2 && m.iter().all(|(k, _)| k.is_str()));
     if !strict {
-        return Err("not a MessagePack document".into());
+        return Err(problem!(OtherFile, "not a MessagePack document").into());
     }
     let mut at = vec![];
-    spans(d, 0, false, &mut at).filter(|&e| e == end).ok_or("not a MessagePack document")?;
+    spans(d, 0, false, &mut at).filter(|&e| e == end).ok_or(problem!(OtherFile, "not a MessagePack document"))?;
     let mut b = B { leaves: vec![], plain: 0, editable: HashMap::new() };
     let view = b.view(&tree, "");
-    let leaves = b.leaves.into_iter().map(|(v, n)| at.get(n).map(|&(s, e)| (v, s, e))).collect::<Option<_>>().ok_or("not a MessagePack document")?;
+    let leaves = b.leaves.into_iter().map(|(v, n)| at.get(n).map(|&(s, e)| (v, s, e))).collect::<Option<_>>().ok_or(problem!(OtherFile, "not a MessagePack document"))?;
     let backend = MsgpackBackend { raw: d.to_vec(), end, leaves };
     Ok(TreeDoc::new(view, b.editable, "MessagePack", Box::new(backend)))
 }

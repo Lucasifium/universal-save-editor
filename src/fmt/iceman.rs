@@ -20,7 +20,7 @@ fn item_class(m: &[u8]) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let class = memory(d).and_then(|(m, _)| item_class(&m)).ok_or("not a Codename: Iceman save")?;
+    let class = memory(d).and_then(|(m, _)| item_class(&m)).ok_or(problem!(OtherFile, "not a Codename: Iceman save"))?;
     story(d, &GAME, KIND, |m, item| size16_at(m, item + CLASS) == Some(class))
 }
 

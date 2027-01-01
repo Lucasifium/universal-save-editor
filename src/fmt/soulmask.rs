@@ -62,7 +62,7 @@ fn write(outer: &[u8], inner: &[u8]) -> Result<Vec<u8>, String> {
         let all = conn.transaction().map_err(err)?;
         let mut at = 0;
         for row in old {
-            let new = inner.get(at..at + row.plain.len()).ok_or("the size changed")?;
+            let new = inner.get(at..at + row.plain.len()).ok_or(problem!(SameSize, "the size changed"))?;
             at += new.len();
             if new != row.plain {
                 all.execute("UPDATE actor_table SET actor_data = ?1 WHERE actor_serial = ?2", rusqlite::params![pack(new), row.serial]).map_err(err)?;
@@ -153,7 +153,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (tmp, conn) = open(d)?;
     if !is_ours(&conn) {
-        return Err("Not a Soulmask world".into());
+        return Err(problem!(OtherFile, "Not a Soulmask world").into());
     }
     let rows = rows(&conn)?;
     drop(conn);
@@ -196,7 +196,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("No player has joined this Soulmask world yet".into());
+        return Err(problem!(NoPlayer, "No player has joined this Soulmask world yet").into());
     }
     b.inside(d, put_back);
     Ok(b.finish(KIND, Checksum::None))

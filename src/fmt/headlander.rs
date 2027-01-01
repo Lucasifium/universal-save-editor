@@ -21,10 +21,10 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let t = text(d).ok_or("not a Headlander save")?;
+    let t = text(d).ok_or(problem!(OtherFile, "not a Headlander save"))?;
     // Two of these would leave open which one the game reads.
     let mut players = find_iter(&d[t.clone()], PLAYER);
-    let (Some(at), None) = (players.next(), players.next()) else { return Err("no single player in this save".into()) };
+    let (Some(at), None) = (players.next(), players.next()) else { return Err(problem!(Missing, "no single player in this save").into()) };
     let start = t.start + at + PLAYER.len();
     // The values come before the first list and the texts, which may hold any character.
     let plain = start..start + d[start..t.end].iter().position(|c| matches!(c, b'[' | b'"' | b'{')).unwrap_or(t.end - start);
@@ -42,7 +42,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         from += part.len() + 1;
     }
     if spans.is_empty() {
-        return Err("no progress in this save yet".into());
+        return Err(problem!(Missing, "no progress in this save yet").into());
     }
     Ok(finish(d, view.into(), spans, KIND))
 }

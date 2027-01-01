@@ -167,13 +167,13 @@ fn badges(b: &mut Builder, root: &mut Map<String, Value>, d: &[u8], sets: &[(usi
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     if !looks(file) {
-        return Err("not a Generation IV/V Pokémon save".into());
+        return Err(problem!(OtherFile, "not a Generation IV/V Pokémon save").into());
     }
     let d = &file[..SIZE];
     if let Some(game) = detect4(d) {
         parse4(file, game)
     } else {
-        parse5(file, detect5(d).ok_or("unrecognised Pokémon save")?)
+        parse5(file, detect5(d).ok_or(problem!(OtherFile, "unrecognised Pokémon save"))?)
     }
 }
 

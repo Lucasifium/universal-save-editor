@@ -58,7 +58,7 @@ pub fn looks_like(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a Harvest Moon: Back to Nature save".into());
+        return Err(problem!(OtherFile, "not a Harvest Moon: Back to Nature save").into());
     }
     let inner = body(d);
     let mut b = Builder::new(&inner);

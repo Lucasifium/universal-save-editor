@@ -70,7 +70,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let powers = Some(d).filter(|d| looks(d)).and_then(powers).ok_or("This is not an Imperialism II save.")?;
+    let powers = Some(d).filter(|d| looks(d)).and_then(powers).ok_or(problem!(OtherFile, "This is not an Imperialism II save"))?;
     let mut b = Builder::new(d);
     for p in &powers {
         let money = i64::from(i32::from_le_bytes(d[p.money..p.money + 4].try_into().expect("four bytes")));

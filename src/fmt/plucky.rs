@@ -94,7 +94,7 @@ pub fn follow(old: &[u8], mut new: Vec<u8>) -> Result<Vec<u8>, String> {
             break places.into_iter().flatten().collect::<Vec<_>>();
         }
         if p >= end {
-            return Err("the save's game state lacks a value of its header".into());
+            return Err(problem!(Missing, "the save's game state lacks a value of its header").into());
         }
         let word = |i: usize| u64_at(&new, p + 8 * i).and_then(|v| usize::try_from(v).ok());
         let (Some(packed), Some(size)) = (word(2), word(3)) else { return Err(BAD.into()) };

@@ -38,7 +38,7 @@ impl Rules for Levels {
         // Past the top level it may still grow.
         match v.as_f64() {
             Some(n) if n >= 0.0 => Ok(()),
-            _ => Err("Must be 0 or more".into()),
+            _ => Err("this must be 0 or more".into()),
         }
     }
 }

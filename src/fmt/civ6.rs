@@ -279,7 +279,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     let mut w = W { d, pos: 0 };
     // The entries we can follow start at the game speed.
     let speed = GAME_SPEED.to_le_bytes();
-    w.pos = w.find(0, &speed).ok_or("no game settings found")?;
+    w.pos = w.find(0, &speed).ok_or(problem!(Missing, "no game settings found"))?;
     let mut game: Vec<Entry> = vec![];
     let mut actors: Vec<Actor> = vec![];
     let mut cur: Option<usize> = None;
@@ -336,7 +336,7 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Civilization VI save".into());
+        return Err(problem!(OtherFile, "not a Civilization VI save").into());
     }
     let Walk { game, actors, mods, end } = walk(d)?;
     // The packed game state, unpacked after the file's own bytes so that settings and gold
@@ -419,7 +419,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if civs == 0 {
-        return Err("no civilisations found in this Civilization VI save".into());
+        return Err(problem!(Missing, "no civilisations found in this Civilization VI save").into());
     }
     if state.is_some() {
         b.inside(d, put);

@@ -158,7 +158,7 @@ pub fn open(text: &str) -> Option<(Meta, Vec<u8>)> {
 /// The `.reg` text for edited values (CRLF lines, as regedit writes them).
 pub fn save(meta: &Meta, json: &[u8]) -> Result<Vec<u8>, String> {
     let v: Value = serde_json::from_slice(json).map_err(|e| e.to_string())?;
-    let obj = v.as_object().ok_or("the preferences must stay an object")?;
+    let obj = v.as_object().ok_or(problem!(Kind, "the preferences must stay an object"))?;
     let mut out = vec![];
     for l in &meta.lines {
         out.push(match l {
@@ -167,7 +167,7 @@ pub fn save(meta: &Meta, json: &[u8]) -> Result<Vec<u8>, String> {
                 let val = obj.get(key).ok_or_else(|| format!("{key} was removed"))?;
                 match kind {
                     Kind::Int => {
-                        let n = val.as_i64().filter(|n| *n >= i32::MIN as i64 && *n <= u32::MAX as i64).ok_or_else(|| format!("{key} must be a whole number"))?;
+                        let n = val.as_i64().filter(|n| *n >= i32::MIN as i64 && *n <= u32::MAX as i64).ok_or_else(|| format!("{key}: this must be a whole number"))?;
                         format!("{}=dword:{:08x}", quote(name), n as u32)
                     }
                     Kind::Float => {

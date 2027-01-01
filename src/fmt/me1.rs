@@ -170,7 +170,7 @@ fn squad_name(tag: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let pkg = Pkg::open(d).ok_or("not a Mass Effect player package")?;
+    let pkg = Pkg::open(d).ok_or(problem!(OtherFile, "not a Mass Effect player package"))?;
     let mut b = Builder::new(d);
     b.info(&["Save", "Game"], "Mass Effect (2008)");
     let int = |b: &mut Builder, path: &[&str], p: Option<&Prop>, hi: i64| {
@@ -268,7 +268,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if shepards.is_empty() {
-        return Err("no player data found".into());
+        return Err(problem!(NoPlayer, "no player data found").into());
     }
     Ok(b.finish("Mass Effect (2008) save", Checksum::None).with_note(
         crate::i18n::tx("Shepard, resources and the squad from player.sav. Paragon and Renegade live in state.sav \

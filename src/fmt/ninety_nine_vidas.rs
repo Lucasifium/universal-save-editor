@@ -23,7 +23,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 
 /// The save with this JSON in it. The spacing of what wasn't edited stays.
 pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let was = open(original).ok_or("this is not a 99Vidas save")?;
+    let was = open(original).ok_or(problem!(OtherFile, "this is not a 99Vidas save"))?;
     let read = |b: &[u8]| serde_json::from_slice::<serde_json::Value>(b).ok();
     let new = read(json).ok_or("this is not JSON")?;
     if read(&was).as_ref() == Some(&new) {
@@ -32,7 +32,7 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     let kept = std::str::from_utf8(&was).ok().and_then(|t| crate::json_text::rewrite(t, &new));
     let text = STANDARD.encode(kept.map_or_else(|| json.to_vec(), String::into_bytes));
     let mut out = original.to_vec();
-    let room = out.get_mut(8..8 + text.len()).ok_or("The save has no room for this much.")?;
+    let room = out.get_mut(8..8 + text.len()).ok_or(problem!(NoRoom, "The save has no room for this much"))?;
     room.iter_mut().zip(text.bytes()).for_each(|(o, b)| *o = b.wrapping_sub(SHIFT));
     out[4..8].copy_from_slice(&(text.len() as u32).to_le_bytes());
     Ok(out)

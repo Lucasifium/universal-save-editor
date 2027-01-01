@@ -65,13 +65,13 @@ fn groups(d: &[u8], at: usize) -> Option<Vec<(&str, &str, usize)>> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Transistor save".into());
+        return Err(problem!(OtherFile, "not a Transistor save").into());
     }
     // GENERAL is the first group, right after the number of groups. The name is also used elsewhere.
     let all = memchr::memmem::find_iter(d, b"\x07GENERAL")
         .filter_map(|g| groups(d, g.checked_sub(4)?))
         .find(|all| all.iter().any(|(g, n, _)| (*g, *n) == ("GENERAL", "EXPERIENCE_LEVEL")))
-        .ok_or("the counters could not be read")?;
+        .ok_or(problem!(Damaged, "the counters could not be read"))?;
     let mut b = Builder::new(d);
     for (group, name, at) in &all {
         let (least, most) = match *name {

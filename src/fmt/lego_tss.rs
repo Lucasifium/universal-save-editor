@@ -52,10 +52,10 @@ fn total(d: &[u8], table: &str, entry: &str) -> Option<(usize, usize)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Skywalker Saga COLLECTABLES.BLOB".into());
+        return Err(problem!(OtherFile, "not a Skywalker Saga COLLECTABLES.BLOB").into());
     }
     let (value, permanent) =
-        total(d, "StudCollectables", "MainTotal").ok_or("the stud total isn't in this save")?;
+        total(d, "StudCollectables", "MainTotal").ok_or(problem!(Missing, "the stud total isn't in this save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Studs"], value, Kind::U64, 0, OPEN);
     b.mirror(&["Studs"], permanent);

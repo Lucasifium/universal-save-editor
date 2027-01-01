@@ -62,7 +62,7 @@ pub fn looks_gods(d: &[u8]) -> bool {
 }
 
 pub fn parse_gods(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = gods(d).ok_or("not a Fight of Gods save")?;
+    let raw = gods(d).ok_or(problem!(OtherFile, "not a Fight of Gods save"))?;
     let mut t = TextValues::new(raw);
     t.inside(d, |file, text| {
         let mut out = count(text);
@@ -109,7 +109,7 @@ pub fn looks_shapes(d: &[u8]) -> bool {
 }
 
 pub fn parse_shapes(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = shapes(d).ok_or("not a Just Shapes & Beats save")?;
+    let raw = shapes(d).ok_or(problem!(OtherFile, "not a Just Shapes & Beats save"))?;
     let mut t = TextValues::new(raw);
     t.inside(d, |file, text| match counted(file) {
         Some(old) => [&count(text)[..], &file[old.end..]].concat(),
@@ -143,7 +143,7 @@ pub fn looks_kantai(d: &[u8]) -> bool {
 }
 
 pub fn parse_kantai(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = kantai(d).ok_or("not a Kantai Collection Kai save")?;
+    let raw = kantai(d).ok_or(problem!(OtherFile, "not a Kantai Collection Kai save"))?;
     let mut t = TextValues::new(raw);
     t.inside(d, |file, text| {
         let mut out = file.to_vec();
@@ -203,7 +203,7 @@ fn puzzle(id: &str) -> Option<String> {
 }
 
 pub fn parse_picto(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = picto(d).ok_or("not a PictoQuest save")?.0;
+    let raw = picto(d).ok_or(problem!(OtherFile, "not a PictoQuest save"))?.0;
     let mut t = TextValues::new(raw);
     t.inside(d, |file, text| {
         let Some((was, counted)) = picto(file) else { return vec![] };

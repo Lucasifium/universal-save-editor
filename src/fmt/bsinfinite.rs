@@ -87,7 +87,7 @@ fn find(d: &[u8]) -> Option<Player> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = find(d).ok_or("not a BioShock Infinite save")?;
+    let p = find(d).ok_or(problem!(OtherFile, "not a BioShock Infinite save"))?;
     let mut b = Builder::new(d);
     if let Some(c) = p.currency {
         b.ranged(&["Booker", "Silver Eagles"], c, Kind::I32, 0, EAGLES_MAX);

@@ -121,7 +121,7 @@ fn hats(d: &[u8], map: &Tag<'_>) -> Option<Vec<(String, usize)>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = first(d).ok_or("this isn't a Kena save")?;
+    let at = first(d).ok_or(problem!(OtherFile, "this isn't a Kena save"))?;
     let bad = "what Kena has was not found";
     let from = at.checked_add(u32_at(d, at - 4).ok_or(bad)? as usize).ok_or(bad)?;
     let end = from.checked_add(4).zip(u32_at(d, from)).and_then(|(at, size)| at.checked_add(size as usize)).filter(|end| *end <= d.len()).ok_or(bad)?;

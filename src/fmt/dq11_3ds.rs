@@ -33,7 +33,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dragon Quest XI (3DS) save".to_string());
+        return Err(problem!(OtherFile, "not a Dragon Quest XI (3DS) save").to_string());
     }
     let mut b = Builder::new(d);
     for (name, at) in GENERAL {

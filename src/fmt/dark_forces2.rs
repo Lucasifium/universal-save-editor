@@ -137,8 +137,8 @@ fn settle(d: &mut Vec<u8>, written: &[usize]) {
 /// Weapons are either there or not: one of them or none.
 fn arm(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, now) in changes {
-        let at: usize = tag.parse().map_err(|_| "This weapon has no place in the save")?;
-        let which = d.get(at - 2..at).map(|b| u16::from_le_bytes([b[0], b[1]]) as usize).ok_or("This weapon has no place in the save")?;
+        let at: usize = tag.parse().map_err(|_| problem!(Lost, "This weapon has no place in the save"))?;
+        let which = d.get(at - 2..at).map(|b| u16::from_le_bytes([b[0], b[1]]) as usize).ok_or(problem!(Lost, "This weapon has no place in the save"))?;
         let count = if now == "true" { 1.0f32 } else { 0.0 };
         d[at..at + 4].copy_from_slice(&count.to_le_bytes());
         d[AMOUNTS + which * 4..AMOUNTS + which * 4 + 4].copy_from_slice(&count.to_le_bytes());
@@ -148,7 +148,7 @@ fn arm(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "This save has a layout that is not known yet.".into())
+    read(d).ok_or_else(|| problem!(Layout, "This save has a layout that is not known yet").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

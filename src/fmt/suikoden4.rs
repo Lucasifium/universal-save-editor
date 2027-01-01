@@ -34,7 +34,7 @@ pub fn looks_like(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a Suikoden IV save".into());
+        return Err(problem!(OtherFile, "not a Suikoden IV save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Potch"], POTCH, Kind::U32, 0, 99_999_999);

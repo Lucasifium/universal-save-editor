@@ -64,13 +64,13 @@ fn put(_: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = inflate_up_to(d, MOST_UNPACKED).ok_or("the save is damaged")?;
+    let inner = inflate_up_to(d, MOST_UNPACKED).ok_or(problem!(Damaged))?;
     if !inner.starts_with(VERSION) {
-        return Err("not an Age of Empires save".into());
+        return Err(problem!(OtherFile, "not an Age of Empires save").into());
     }
     let players = players(&inner);
     if players.len() < 2 {
-        return Err("no players".into());
+        return Err(problem!(NoPlayer, "no players").into());
     }
     let mut b = Builder::new(&inner);
     let mut seen = vec![];

@@ -111,8 +111,8 @@ fn counts<'a>(d: &'a [u8], data: &Range<usize>) -> Option<Vec<(&'a str, usize)>>
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let d = &unpack(file).ok_or("this isn't an Aliens: Dark Descent save, or it is damaged")?;
-    let all = objects(d).ok_or("this part of the save has no marines or supplies: open the one for the Otago or for a mission")?;
+    let d = &unpack(file).ok_or(problem!(OtherFile, "this isn't an Aliens: Dark Descent save, or it is damaged"))?;
+    let all = objects(d).ok_or(problem!(Missing, "this part of the save has no marines or supplies: open the one for the Otago or for a mission"))?;
     let mut b = Builder::new(d);
     let mut names = std::collections::HashMap::new();
     for object in &all {
@@ -147,7 +147,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("this part of the save has no marines or supplies: open the one for the Otago or for a mission".into());
+        return Err(problem!(Missing, "this part of the save has no marines or supplies: open the one for the Otago or for a mission").into());
     }
     b.inside(file, pack);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))

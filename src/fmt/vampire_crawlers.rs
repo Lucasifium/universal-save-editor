@@ -56,7 +56,7 @@ fn indented(data: &str) -> String {
 }
 
 pub fn pack(data: &[u8], around: &Around) -> Result<Vec<u8>, String> {
-    let data = std::str::from_utf8(data).map_err(|_| "this save isn't UTF-8 text")?;
+    let data = std::str::from_utf8(data).map_err(|_| problem!(Encoding, "this save isn't UTF-8 text"))?;
     Ok([&around.head, &sum(data), &around.middle, &indented(data), &around.tail].map(|s| s.as_str()).concat().into_bytes())
 }
 
@@ -264,7 +264,7 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
 /// Sets `id` in a list of `Key` and `Value`, adding it when it isn't there.
 fn put(file: &mut Value, list: &str, id: &str, v: Value) -> Result<(), String> {
     let at = place(file, list, id);
-    let entries = file.pointer_mut(PROGRESS).and_then(|p| p.get_mut(list)).and_then(Value::as_array_mut).ok_or("This value isn't in the save any more")?;
+    let entries = file.pointer_mut(PROGRESS).and_then(|p| p.get_mut(list)).and_then(Value::as_array_mut).ok_or(problem!(Lost, "This value isn't in the save any more"))?;
     match at {
         Some(i) => entries[i]["Value"] = v,
         None => entries.push(json!({ "Key": id, "Value": v })),

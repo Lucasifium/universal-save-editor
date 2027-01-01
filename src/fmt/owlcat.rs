@@ -51,11 +51,11 @@ fn digest_text(b: &[u8]) -> Vec<u8> {
 /// Writes the combined JSON back into the archive.
 pub fn save(archive: &[u8], combined: &[u8]) -> Result<Vec<u8>, String> {
     let err = |e: zip::result::ZipError| e.to_string();
-    let doc: Value = serde_json::from_slice(combined).map_err(|e| format!("the save's JSON doesn't read back: {e}"))?;
+    let doc: Value = serde_json::from_slice(combined).map_err(|e| problem!(Reread, fmt "the save's JSON doesn't read back: {e}"))?;
     let mut src = zip::ZipArchive::new(Cursor::new(archive)).map_err(err)?;
     let mut new: HashMap<&str, Vec<u8>> = HashMap::new();
     for (key, file) in PARTS {
-        let part = doc.get(key).ok_or(format!("{key} is missing"))?;
+        let part = doc.get(key).ok_or(problem!(Missing, fmt "{key} is missing"))?;
         let mut old = Vec::new();
         src.by_name(file).map_err(err)?.read_to_end(&mut old).map_err(|e| e.to_string())?;
         let old_value: Value = serde_json::from_slice(strip_bom(&old)).map_err(|e| e.to_string())?;

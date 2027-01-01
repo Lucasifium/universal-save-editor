@@ -62,7 +62,7 @@ macro_rules! rd {
 
 impl R<'_> {
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -70,17 +70,17 @@ impl R<'_> {
     fn len(&mut self) -> Result<usize, String> {
         let n = rd!(self, i32);
         if n < 0 || n as usize > self.d.len() {
-            return Err("bad length".into());
+            return Err(problem!(Damaged, "bad length").into());
         }
         Ok(n as usize)
     }
     fn string(&mut self) -> Result<String, String> {
         let n = rd!(self, u16) as usize;
-        String::from_utf8(self.take(n)?.to_vec()).map_err(|_| "invalid text".to_string())
+        String::from_utf8(self.take(n)?.to_vec()).map_err(|_| problem!(Damaged, "invalid text").to_string())
     }
     fn payload(&mut self, id: u8, depth: usize) -> Result<Tag, String> {
         if depth > 512 {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         Ok(match id {
             1 => Tag::Byte(rd!(self, i8)),
@@ -126,7 +126,7 @@ impl R<'_> {
                 let n = self.len()?;
                 Tag::LongArray((0..n).map(|_| Ok(rd!(self, i64))).collect::<Result<_, String>>()?)
             }
-            _ => return Err(format!("unknown tag {id}")),
+            _ => return Err(problem!(Layout, fmt "unknown tag {id}")),
         })
     }
 }
@@ -205,11 +205,11 @@ struct Nbt {
 fn read(d: &[u8], le: bool, header: bool) -> Result<Nbt, String> {
     let (version, body) = if header {
         if d.len() < 9 {
-            return Err("too short".into());
+            return Err(problem!(CutOff, "too short").into());
         }
         let len = i32::from_le_bytes(d[4..8].try_into().unwrap()) as usize;
         if len != d.len() - 8 {
-            return Err("header length mismatch".into());
+            return Err(problem!(Damaged, "header length mismatch").into());
         }
         (Some(i32::from_le_bytes(d[0..4].try_into().unwrap())), &d[8..])
     } else {
@@ -217,12 +217,12 @@ fn read(d: &[u8], le: bool, header: bool) -> Result<Nbt, String> {
     };
     let mut r = R { d: body, pos: 0, le };
     if rd!(r, u8) != 10 {
-        return Err("not NBT".into());
+        return Err(problem!(OtherFile, "not NBT").into());
     }
     let root_name = r.string()?;
     let root = r.payload(10, 0)?;
     if r.pos != body.len() {
-        return Err("extra data after NBT".into());
+        return Err(problem!(Damaged, "extra data after NBT").into());
     }
     Ok(Nbt { le, header: version, root_name, root })
 }
@@ -316,19 +316,19 @@ fn set(tag: &mut Tag, idx: Option<usize>, v: &Value) -> Result<(), String> {
         (Tag::Short(x), None) => *x = int(i16::MIN as i128, i16::MAX as i128, "A short value")? as i16,
         (Tag::Int(x), None) => *x = int(i32::MIN as i128, i32::MAX as i128, "An int value")? as i32,
         (Tag::Long(x), None) => *x = int(i64::MIN as i128, i64::MAX as i128, "A long value")? as i64,
-        (Tag::Float(x), None) => *x = v.as_f64().ok_or("must be a number")? as f32,
-        (Tag::Double(x), None) => *x = v.as_f64().ok_or("must be a number")?,
+        (Tag::Float(x), None) => *x = v.as_f64().ok_or(problem!(Number))? as f32,
+        (Tag::Double(x), None) => *x = v.as_f64().ok_or(problem!(Number))?,
         (Tag::String(x), None) => {
-            let s = v.as_str().ok_or("must be text")?;
+            let s = v.as_str().ok_or(problem!(Text))?;
             if s.len() > u16::MAX as usize {
-                return Err("text is too long for NBT".into());
+                return Err(problem!(TextTooLong, "text is too long for NBT").into());
             }
             *x = s.to_string();
         }
-        (Tag::ByteArray(a), Some(i)) => *a.get_mut(i).ok_or("bad index")? = int(-128, 127, "A byte value")? as i8,
-        (Tag::IntArray(a), Some(i)) => *a.get_mut(i).ok_or("bad index")? = int(i32::MIN as i128, i32::MAX as i128, "An int value")? as i32,
-        (Tag::LongArray(a), Some(i)) => *a.get_mut(i).ok_or("bad index")? = int(i64::MIN as i128, i64::MAX as i128, "A long value")? as i64,
-        _ => return Err("this value can't be edited".into()),
+        (Tag::ByteArray(a), Some(i)) => *a.get_mut(i).ok_or(problem!(Lost, "bad index"))? = int(-128, 127, "A byte value")? as i8,
+        (Tag::IntArray(a), Some(i)) => *a.get_mut(i).ok_or(problem!(Lost, "bad index"))? = int(i32::MIN as i128, i32::MAX as i128, "An int value")? as i32,
+        (Tag::LongArray(a), Some(i)) => *a.get_mut(i).ok_or(problem!(Lost, "bad index"))? = int(i64::MIN as i128, i64::MAX as i128, "A long value")? as i64,
+        _ => return Err(problem!(Fixed).into()),
     }
     Ok(())
 }
@@ -377,7 +377,7 @@ impl NbtBackend {
             match &self.leaves[*id] {
                 Leaf::Tag(path) | Leaf::Nested(path, _) | Leaf::Level(path, _) | Leaf::Place(path) | Leaf::Between(path, ..) | Leaf::Rule(path, _) => {
                     let (path, idx) = split(path, &nbt.root);
-                    set(get_mut(&mut nbt.root, &path).ok_or("couldn't locate an edited value")?, idx, v)?;
+                    set(get_mut(&mut nbt.root, &path).ok_or(problem!(Lost, "couldn't locate an edited value"))?, idx, v)?;
                 }
                 Leaf::Item(i) | Leaf::Count(i, _) | Leaf::Damage(i, _) | Leaf::Enchantments(i) | Leaf::Potion(i, _) => {
                     if !touched.contains(i) {
@@ -411,7 +411,7 @@ impl NbtBackend {
         let Some(slots) = &self.slots else { return Ok(()) };
         match &self.leaves[leaf] {
             _ if self.as_read(leaf, v) => Ok(()),
-            Leaf::Item(i) => slots.check_item(*i, v.as_str().ok_or("must be text")?),
+            Leaf::Item(i) => slots.check_item(*i, v.as_str().ok_or(problem!(Text))?),
             Leaf::Count(i, _) => {
                 let id = item(*i);
                 if id.is_empty() {
@@ -423,8 +423,8 @@ impl NbtBackend {
                 let id = item(*i);
                 let kinds = || slots.edition.legacy().filter(|it| id.strip_prefix("minecraft:") == Some(it.id));
                 if slots::item(&id).is_none_or(|it| it.durability == 0) && kinds().next().is_some() {
-                    let n = v.as_i64().ok_or("must be a whole number")?;
-                    return if kinds().any(|it| it.damage == n) { Ok(()) } else { Err("this version of the game has no such kind of the item".into()) };
+                    let n = v.as_i64().ok_or(problem!(Whole))?;
+                    return if kinds().any(|it| it.damage == n) { Ok(()) } else { Err(problem!(NotInGame, "this version of the game has no such kind of the item").into()) };
                 }
                 let most = match slots::item(&id) {
                     Some(it) => (it.durability - 1).max(0),
@@ -434,13 +434,13 @@ impl NbtBackend {
                 int_in(v, 0, i128::from(most), "The damage").map(|_| ())
             }
             Leaf::Enchantments(i) => {
-                let list = slots::from_text(v.as_str().ok_or("must be text")?)?;
+                let list = slots::from_text(v.as_str().ok_or(problem!(Text))?)?;
                 if item(*i).is_empty() && !list.is_empty() {
                     return Err(EMPTY.into());
                 }
                 slots.check_enchantments(*i, &list)
             }
-            Leaf::Potion(i, _) => slots.check_potion(&item(*i), v.as_str().ok_or("must be text")?),
+            Leaf::Potion(i, _) => slots.check_potion(&item(*i), v.as_str().ok_or(problem!(Text))?),
             _ => Ok(()),
         }
     }
@@ -466,14 +466,14 @@ impl Backend for NbtBackend {
         match &self.leaves[leaf] {
             Leaf::Tag(path) | Leaf::Level(path, _) | Leaf::Place(path) | Leaf::Nested(path, _) | Leaf::Between(path, ..) | Leaf::Rule(path, _) => {
                 let (at, idx) = split(path, &self.nbt.root);
-                let tag = get(&self.nbt.root, &at).ok_or("missing value")?;
+                let tag = get(&self.nbt.root, &at).ok_or(problem!(Lost, "missing value"))?;
                 if let Leaf::Nested(_, most) = &self.leaves[leaf] {
                     int_in(v, 1, i128::from(*most), "The count")?;
                 }
                 match &self.leaves[leaf] {
-                    Leaf::Between(_, lo, hi) if !v.as_f64().is_some_and(|x| (*lo..=*hi).contains(&x)) => return Err(format!("must be between {lo} and {hi}")),
-                    Leaf::Rule(_, true) if v.as_str().is_none_or(|s| s.parse::<i32>().is_err()) => return Err("must be a whole number".into()),
-                    Leaf::Rule(_, false) if !matches!(v.as_str(), Some("true" | "false")) => return Err("must be true or false".into()),
+                    Leaf::Between(_, lo, hi) if !v.as_f64().is_some_and(|x| (*lo..=*hi).contains(&x)) => return Err(format!("this must be a number from {lo} to {hi}")),
+                    Leaf::Rule(_, true) if v.as_str().is_none_or(|s| s.parse::<i32>().is_err()) => return Err(problem!(Whole).into()),
+                    Leaf::Rule(_, false) if !matches!(v.as_str(), Some("true" | "false")) => return Err(problem!(OnOff).into()),
                     _ => {}
                 }
                 if let (Leaf::Level(..), Tag::Int(_)) = (&self.leaves[leaf], tag) {
@@ -484,7 +484,7 @@ impl Backend for NbtBackend {
                     (Some(i), Tag::ByteArray(a)) if i < a.len() => set(&mut Tag::ByteArray(vec![0]), Some(0), v),
                     (Some(i), Tag::IntArray(a)) if i < a.len() => set(&mut Tag::IntArray(vec![0]), Some(0), v),
                     (Some(i), Tag::LongArray(a)) if i < a.len() => set(&mut Tag::LongArray(vec![0]), Some(0), v),
-                    (None, Tag::Compound(_) | Tag::List(..)) | (Some(_), _) => Err("this value can't be edited".into()),
+                    (None, Tag::Compound(_) | Tag::List(..)) | (Some(_), _) => Err(problem!(Fixed).into()),
                     _ => set(&mut tag.clone(), None, v),
                 }
             }
@@ -873,7 +873,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let advanced = if backend.slots.is_some() { vec![SECTION.to_string()] } else { vec![] };
         return Ok(TreeDoc::new(view, editable, name, Box::new(backend)).with_advanced(advanced));
     }
-    Err("not NBT".into())
+    Err(problem!(OtherFile, "not NBT").into())
 }
 
 #[cfg(test)]

@@ -33,7 +33,7 @@ fn text(d: &[u8]) -> String {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a profile of Need for Speed: Underground, or its checksum doesn't match.".into());
+        return Err(problem!(Checksum, "This is not a profile of Need for Speed: Underground, or its checksum doesn't match").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Save", "Name"], text(&d[4..12]));

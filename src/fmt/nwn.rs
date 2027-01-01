@@ -138,7 +138,7 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
     }
     b.info(&["Save", "Game"], "Neverwinter Nights");
     if is_erf(d, 0) {
-        let pc = save_player(d).ok_or("no player in this save")?;
+        let pc = save_player(d).ok_or(problem!(NoPlayer, "no player in this save"))?;
         if let Some(area) = super::kotor::sibling(path, "savenfo.txt").and_then(|p| std::fs::read(p).ok()) {
             let area: String = area.iter().map(|&c| super::bethesda_cp1252(c)).collect();
             b.info(&["Save", "Area"], area.trim());
@@ -151,7 +151,7 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
             crate::i18n::tx("The player as the game loads it (Module.ifo in the save). When you save, player.bic in the same folder gets the same values."),
         ))
     } else {
-        let pc = bic(d).ok_or("not a character file")?;
+        let pc = bic(d).ok_or(problem!(OtherFile, "not a character file"))?;
         character(&mut b, pc);
         Ok(b.finish("Neverwinter Nights character", Checksum::None).with_note(
             crate::i18n::tx("A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it)."),

@@ -95,11 +95,11 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn open(d: &[u8]) -> Result<Vec<u8>, String> {
     if !looks(d) {
-        return Err("not a Pro Evolution Soccer 6 option file".into());
+        return Err(problem!(OtherFile, "not a Pro Evolution Soccer 6 option file").into());
     }
     let mut d = shift(d);
     if BLOCKS.iter().any(|b| le32(&d, b.0 - 8) != sum(&d, *b)) {
-        return Err("the option file's checks do not add up".into());
+        return Err(problem!(Damaged, "the option file's checks do not add up").into());
     }
     each_word(&mut d, |c, k| c.wrapping_sub(k).wrapping_add(TURN) ^ TURN);
     Ok(d)
@@ -153,7 +153,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("the option file holds no players".into());
+        return Err(problem!(NoPlayer, "the option file holds no players").into());
     }
     b.inside(d, put);
     Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))

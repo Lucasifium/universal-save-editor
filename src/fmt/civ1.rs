@@ -91,7 +91,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let big = order(d).ok_or("not a Civilization save")?;
+    let big = order(d).ok_or(problem!(OtherFile, "not a Civilization save"))?;
     let w = |at| word(d, at, big);
     let player = usize::from(w(2));
     let mut b = Builder::new(d);

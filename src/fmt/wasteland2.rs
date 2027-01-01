@@ -14,7 +14,7 @@ pub fn looks(text: &str) -> bool {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not a Wasteland 2 save".into());
+        return Err(problem!(OtherFile, "not a Wasteland 2 save").into());
     }
     let fixed = text.replace("<@>", "[@]");
     let mut doc = xml::parse_with(&fixed, text.as_bytes(), &["pc"])?;

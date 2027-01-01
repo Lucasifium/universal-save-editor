@@ -34,8 +34,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let secs = sections(d).ok_or("not a Tales of Vesperia save")?;
-    let party = secs.iter().find(|s| s.0 == "PARTY_DATA").ok_or("no party data")?.1;
+    let secs = sections(d).ok_or(problem!(OtherFile, "not a Tales of Vesperia save"))?;
+    let party = secs.iter().find(|s| s.0 == "PARTY_DATA").ok_or(problem!(Missing, "no party data"))?.1;
     let mut b = Builder::new(d);
     let g = "Party";
     b.ranged(&[g, "Gald"], party + 0x30, Kind::U32, 0, 999_999_999);

@@ -52,7 +52,7 @@ pub fn looks_like(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a Dark Cloud save".into());
+        return Err(problem!(OtherFile, "not a Dark Cloud save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Gilda"], GILDA, Kind::U16, 0, 65535);

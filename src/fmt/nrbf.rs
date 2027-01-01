@@ -119,7 +119,7 @@ impl P<'_> {
         P { d, pos: 0, leaves: vec![], objects: HashMap::new(), metas: HashMap::new(), root: 0, top_id: 0, depth: 0, entries: 0, backs: vec![], own: HashMap::new(), spans: None, starts: vec![], arrays: HashMap::new(), heads: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -137,7 +137,7 @@ impl P<'_> {
     }
     fn count(&mut self) -> Result<usize, String> {
         let n = self.i32()?;
-        usize::try_from(n).ok().filter(|&n| n <= self.most()).ok_or_else(|| "bad count".into())
+        usize::try_from(n).ok().filter(|&n| n <= self.most()).ok_or_else(|| problem!(Damaged, "bad count").into())
     }
     /// More entries than this can't come from a file of this size.
     fn most(&self) -> usize {
@@ -152,7 +152,7 @@ impl P<'_> {
                 return Ok(n);
             }
         }
-        Err("bad string length".into())
+        Err(problem!(Damaged, "bad string length").into())
     }
     fn lps(&mut self) -> Result<String, String> {
         let n = self.lps_len()?;
@@ -220,7 +220,7 @@ impl P<'_> {
                 let id = self.leaf(start, Prim::Str);
                 Val::Prim(Value::String(s), Some(id))
             }
-            _ => return Err(format!("unknown primitive type {pt}")),
+            _ => return Err(problem!(Layout, fmt "unknown primitive type {pt}")),
         })
     }
     fn class_info(&mut self) -> Result<(i32, String, Vec<String>), String> {
@@ -246,7 +246,7 @@ impl P<'_> {
                     0
                 }
                 1 | 2 | 5 | 6 => 0,
-                _ => return Err(format!("unknown member type {bt}")),
+                _ => return Err(problem!(Layout, fmt "unknown member type {bt}")),
             };
             out.push((bt, extra));
         }
@@ -261,7 +261,7 @@ impl P<'_> {
                 Some(t) if t[i].0 == 0 => self.prim(t[i].1)?,
                 _ => match self.past_libraries()? {
                     Rec::Val(v) => v,
-                    _ => return Err("unexpected record in member".into()),
+                    _ => return Err(problem!(Layout, "unexpected record in member").into()),
                 },
             };
             out.push((name.clone(), v));
@@ -278,7 +278,7 @@ impl P<'_> {
     fn room(&mut self, n: usize) -> Result<(), String> {
         self.entries = self.entries.saturating_add(n);
         if self.entries > self.most().saturating_mul(8).max(1 << 22) {
-            return Err("bad count".into());
+            return Err(problem!(Damaged, "bad count").into());
         }
         Ok(())
     }
@@ -311,16 +311,16 @@ impl P<'_> {
                 Rec::Val(v) => out.push(v),
                 Rec::Nulls(k) => {
                     if k > n - out.len() {
-                        return Err("array length mismatch".into());
+                        return Err(problem!(Damaged, "array length mismatch").into());
                     }
                     self.room(k)?;
                     out.extend(std::iter::repeat_n(Val::Null, k));
                 }
-                _ => return Err("unexpected record in array".into()),
+                _ => return Err(problem!(Layout, "unexpected record in array").into()),
             }
         }
         if out.len() != n {
-            return Err("array length mismatch".into());
+            return Err(problem!(Damaged, "array length mismatch").into());
         }
         Ok(out)
     }
@@ -335,7 +335,7 @@ impl P<'_> {
     }
     fn record(&mut self) -> Result<Rec, String> {
         if self.depth >= MAX_DEPTH {
-            return Err("nested too deeply".into());
+            return Err(problem!(Layout, "nested too deeply").into());
         }
         self.depth += 1;
         let r = self.one_record();
@@ -348,7 +348,7 @@ impl P<'_> {
         if t == 1 {
             let id = self.id()?;
             let meta_id = self.i32()?;
-            return Ok((id, self.metas.get(&meta_id).cloned().ok_or("unknown class reference")?));
+            return Ok((id, self.metas.get(&meta_id).cloned().ok_or(problem!(Layout, "unknown class reference"))?));
         }
         let (id, name, names) = self.class_info()?;
         let types = if t >= 4 { Some(self.member_types(names.len())?) } else { None };
@@ -395,7 +395,7 @@ impl P<'_> {
                 }
                 let bt = self.u8()?;
                 let extra = self.member_types_one(bt)?;
-                let n = lens.iter().try_fold(1usize, |a, &b| a.checked_mul(b)).filter(|&n| n <= self.most()).ok_or("bad count")?;
+                let n = lens.iter().try_fold(1usize, |a, &b| a.checked_mul(b)).filter(|&n| n <= self.most()).ok_or(problem!(Damaged, "bad count"))?;
                 if bt == 0 {
                     self.room(n)?;
                 }
@@ -442,7 +442,7 @@ impl P<'_> {
                 self.objects.insert(id, Obj::Array(items));
                 Rec::Val(Val::Ref(id))
             }
-            _ => return Err(format!("unsupported record type {t}")),
+            _ => return Err(problem!(Layout, fmt "unsupported record type {t}")),
         })
     }
     fn member_types_one(&mut self, bt: u8) -> Result<u8, String> {
@@ -625,7 +625,7 @@ impl NrbfBackend {
                 p.add(l.start, l.end, encode(l.prim, v)?);
                 continue;
             };
-            let text = v.as_str().ok_or("must be text")?;
+            let text = v.as_str().ok_or(problem!(Text))?;
             let heir = if own { self.others(l, id).find(|at| !changed.contains(at)) } else { None };
             if own && heir.is_none() {
                 p.add(l.start, l.end, string_record(id, text));
@@ -633,7 +633,7 @@ impl NrbfBackend {
             }
             // The changed place gets a string object of its own. If it held the text for
             // others, the first of those now writes it out.
-            top = top.checked_add(1).ok_or("the file has no object numbers left")?;
+            top = top.checked_add(1).ok_or(problem!(Missing, "the file has no object numbers left"))?;
             p.add(l.start, l.end, string_record(top, text));
             if let Some(at) = heir {
                 p.add(at, at + 5, self.raw[l.start..l.end].to_vec());
@@ -682,7 +682,7 @@ fn encode(p: Prim, v: &Value) -> Result<Vec<u8>, String> {
         };
     }
     Ok(match p {
-        Prim::Bool => vec![v.as_bool().ok_or("must be on/off")? as u8],
+        Prim::Bool => vec![v.as_bool().ok_or(problem!(OnOff))? as u8],
         Prim::U8 => int!(u8),
         Prim::I8 => int!(i8),
         Prim::I16 => int!(i16),
@@ -691,9 +691,9 @@ fn encode(p: Prim, v: &Value) -> Result<Vec<u8>, String> {
         Prim::U32 => int!(u32),
         Prim::I64 => int!(i64),
         Prim::U64 => int!(u64),
-        Prim::F32 => (v.as_f64().ok_or("must be a number")? as f32).to_le_bytes().to_vec(),
-        Prim::F64 => v.as_f64().ok_or("must be a number")?.to_le_bytes().to_vec(),
-        Prim::Str | Prim::StrObj { .. } => lps_bytes(v.as_str().ok_or("must be text")?),
+        Prim::F32 => (v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes().to_vec(),
+        Prim::F64 => v.as_f64().ok_or(problem!(Number))?.to_le_bytes().to_vec(),
+        Prim::Str | Prim::StrObj { .. } => lps_bytes(v.as_str().ok_or(problem!(Text))?),
     })
 }
 
@@ -859,7 +859,7 @@ pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
         };
         let mut bytes = vec![];
         for n in new {
-            top = top.checked_add(1).ok_or("the file has no object numbers left")?;
+            top = top.checked_add(1).ok_or(problem!(Missing, "the file has no object numbers left"))?;
             match (n, p.objects.get(&first)) {
                 (New::Text(t), Some(Obj::Str(_))) => bytes.extend(string_record(top, t)),
                 (New::Pair(t, n), Some(Obj::Class { .. })) => {
@@ -868,7 +868,7 @@ pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
                     if meta.types.as_deref().is_none_or(|t| t.len() != 2 || t[0].0 != 1 || t[1] != (0, 8)) {
                         return Err(ODD.into());
                     }
-                    low = low.checked_sub(1).ok_or("the file has no object numbers left")?;
+                    low = low.checked_sub(1).ok_or(problem!(Missing, "the file has no object numbers left"))?;
                     bytes.push(1);
                     bytes.extend(low.to_le_bytes());
                     bytes.extend(meta.from.to_le_bytes());
@@ -881,7 +881,7 @@ pub fn append(d: &[u8], lists: &[(&str, Vec<New>)]) -> Result<Vec<u8>, String> {
                     if meta.library == 0 || meta.types.as_deref().is_none_or(|t| t.len() != 3 || t[0].0 != 4 || t[1..] != [(0, 8), (0, 8)]) {
                         return Err(ODD.into());
                     }
-                    let thing = top.checked_add(1).ok_or("the file has no object numbers left")?;
+                    let thing = top.checked_add(1).ok_or(problem!(Missing, "the file has no object numbers left"))?;
                     bytes.push(9);
                     bytes.extend(top.to_le_bytes());
                     let names: Vec<&str> = meta.names.iter().map(String::as_str).collect();

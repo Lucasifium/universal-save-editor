@@ -112,7 +112,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = walk(d).ok_or("Not a complete Lost Planet 3 checkpoint.")?;
+    let save = walk(d).ok_or(problem!(OtherFile, "Not a complete Lost Planet 3 checkpoint"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Player", "T-Energy"], save.energy, Kind::F32, 0, MOST_ENERGY);
     b.ranged(&["Player", "Scrap"], save.energy + 4, Kind::F32, 0, MOST_SCRAP);

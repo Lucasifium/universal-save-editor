@@ -53,10 +53,10 @@ impl Backend for JsonBackend {
                 }
                 Target::At(p) => {
                     let v = match (field, v) {
-                        (Field::Pick(names, values), Value::String(s)) => names.iter().position(|n| n == s).map(|i| Value::from(values[i])).ok_or("pick one from the list")?,
+                        (Field::Pick(names, values), Value::String(s)) => names.iter().position(|n| n == s).map(|i| Value::from(values[i])).ok_or(problem!(PickOne))?,
                         _ => v.clone(),
                     };
-                    *file.pointer_mut(p).ok_or("This value isn't in the save any more")? = v;
+                    *file.pointer_mut(p).ok_or(problem!(Lost, "This value isn't in the save any more"))? = v;
                 }
             }
         }
@@ -71,18 +71,18 @@ impl Backend for JsonBackend {
         match (field, v) {
             (Field::Int(lo, hi), _) => int_in(v, (*lo).into(), most_as_text(*hi).into(), "This value").map(|_| ()),
             (Field::Pick(names, _), Value::String(s)) if names.contains(s) => Ok(()),
-            (Field::Pick(..), _) => Err("pick one from the list".into()),
+            (Field::Pick(..), _) => Err(problem!(PickOne).into()),
             (Field::Text(max), Value::String(s)) if !s.is_empty() && s.chars().count() <= *max => Ok(()),
             (Field::Text(max), _) => Err(format!("must be 1 to {max} letters")),
             (Field::Flag, Value::Bool(_)) => Ok(()),
-            (Field::Flag, _) => Err("must be on/off".into()),
+            (Field::Flag, _) => Err(problem!(OnOff).into()),
             (Field::Same, _) => {
                 let Target::At(p) = target else { return Ok(()) };
                 let same = |a: &Value, b: &Value| match (a, b) {
                     (Value::Number(a), Value::Number(b)) => !(a.is_i64() || a.is_u64()) || b.is_i64() || b.is_u64(),
                     _ => std::mem::discriminant(a) == std::mem::discriminant(b),
                 };
-                self.file.pointer(p).is_some_and(|old| same(old, v)).then_some(()).ok_or_else(|| "must stay the same kind of value".into())
+                self.file.pointer(p).is_some_and(|old| same(old, v)).then_some(()).ok_or_else(|| problem!(Kind, "must stay the same kind of value").into())
             }
         }
     }

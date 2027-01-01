@@ -265,7 +265,7 @@ fn limits(l: &Leaf) -> Option<(i64, i64)> {
 
 fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
     if l.tag.is_some() && l.kind == Kind::B8 {
-        return v.as_bool().map(|_| vec![]).ok_or_else(|| "tick or untick it".into());
+        return v.as_bool().map(|_| vec![]).ok_or_else(|| problem!(OnOff).into());
     }
     if l.tag.is_some() && l.kind == Kind::F32 {
         return encode(&Leaf { tag: None, ..l.clone() }, v).map(|_| vec![]);
@@ -275,36 +275,36 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         return int_in(v, lo.into(), hi.into(), "This value").map(|_| vec![]);
     }
     if l.tag.is_some() {
-        let s = v.as_str().ok_or("pick one from the list")?;
+        let s = v.as_str().ok_or(problem!(PickOne))?;
         return match &l.names {
             Some(n) if n.iter().any(|x| x == s) => Ok(vec![]),
-            _ => Err("pick one from the list".into()),
+            _ => Err(problem!(PickOne).into()),
         };
     }
     let n: u64 = match l.kind {
         // A single bit shown as a tick (see `Builder::tick`).
-        _ if l.range.is_none() && l.names.is_none() && matches!(l.bits, Some((_, 1, 0))) => u64::from(v.as_bool().ok_or("tick or untick it")?),
+        _ if l.range.is_none() && l.names.is_none() && matches!(l.bits, Some((_, 1, 0))) => u64::from(v.as_bool().ok_or(problem!(OnOff))?),
         Kind::F32 => {
-            let f = v.as_f64().ok_or("expected a number")?;
+            let f = v.as_f64().ok_or(problem!(Number))?;
             // The limit first: the screens learn it from this message by trying a huge number.
             // As the 32 bits hold it: the limit itself can be shown as a rounder, higher number.
             if let Some((lo, hi)) = limits(l) {
                 let held = f64::from(f as f32);
                 if held < lo as f64 || held > hi as f64 {
-                    return Err(format!("must be between {lo} and {hi}"));
+                    return Err(format!("this must be a number from {lo} to {hi}"));
                 }
             }
             if !(f as f32).is_finite() {
-                return Err("expected a number".into());
+                return Err(problem!(Number).into());
             }
             u64::from((f as f32).to_bits())
         }
-        Kind::B32 | Kind::B8 => u64::from(v.as_bool().ok_or("tick or untick it")?),
+        Kind::B32 | Kind::B8 => u64::from(v.as_bool().ok_or(problem!(OnOff))?),
         Kind::TenthsI32 | Kind::TenthsU16 => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             let (lo, hi) = limits(l).unwrap_or((0, if l.kind == Kind::TenthsU16 { 6553 } else { 9_999_999 }));
             if f < lo as f64 || f > hi as f64 {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
             let tenths = (f * 10.0).round();
             if (tenths / 10.0 - f).abs() > 1e-6 {
@@ -318,10 +318,10 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             ((n * 256 + 50) / 100).min(255)
         }
         Kind::PercentF32 | Kind::PercentU8 => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             let (lo, hi) = limits(l).unwrap_or((0, 100));
             if f < lo as f64 || f > hi as f64 {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
             if ((f * 10.0).round() / 10.0 - f).abs() > 1e-6 {
                 return Err("at most one decimal place".into());
@@ -333,10 +333,10 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             }
         }
         Kind::CentsF32 | Kind::CentsI32 => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             let (lo, hi) = limits(l).unwrap_or((0, 9_999_999));
             if f < lo as f64 || f > hi as f64 {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
             let cents = (f * 100.0).round();
             if (cents / 100.0 - f).abs() > 1e-6 {
@@ -354,11 +354,11 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
                 Kind::PartsU16(one) => (i64::from(u16::MAX), u32::from(one)),
                 _ => unreachable!(),
             };
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected an amount")?;
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             let most = top / i64::from(one);
             let (lo, hi) = limits(l).map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
             if f < lo as f64 || f > hi as f64 {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
             if ((f * 100.0).round() / 100.0 - f).abs() > 1e-6 {
                 return Err("at most two decimal places".into());
@@ -388,13 +388,13 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             (int_in(v, lo.into(), hi.into(), "This value")? as f64).to_bits()
         }
         _ if l.values.is_some() => {
-            let (names, values) = (l.names.as_ref().ok_or("pick one from the list")?, l.values.as_ref().unwrap());
-            let s = v.as_str().ok_or("pick one from the list")?;
-            values[names.iter().position(|n| n == s).ok_or("pick one from the list")?]
+            let (names, values) = (l.names.as_ref().ok_or(problem!(PickOne))?, l.values.as_ref().unwrap());
+            let s = v.as_str().ok_or(problem!(PickOne))?;
+            values[names.iter().position(|n| n == s).ok_or(problem!(PickOne))?]
         }
         k => {
             let v = match (&l.names, v) {
-                (Some(names), Value::String(s)) => Value::from(names.iter().position(|n| n == s).ok_or("pick one from the list")?),
+                (Some(names), Value::String(s)) => Value::from(names.iter().position(|n| n == s).ok_or(problem!(PickOne))?),
                 _ => v.clone(),
             };
             let (tmin, tmax): (i128, i128) = match k {
@@ -477,15 +477,15 @@ fn writes(l: &Leaf, v: &Value) -> Result<Vec<(usize, Vec<u8>)>, String> {
         // An amount in parts keeps its bonus in the same parts.
         if let (Kind::PartsI32(_), &[a, b, c, d]) = (l.kind, bytes.as_slice()) {
             let read = if l.big_endian { i32::from_be_bytes } else { i32::from_le_bytes };
-            let n = i64::from(read([a, b, c, d])).checked_sub(less).and_then(|n| i32::try_from(n).ok()).ok_or("This value is out of range")?;
+            let n = i64::from(read([a, b, c, d])).checked_sub(less).and_then(|n| i32::try_from(n).ok()).ok_or(problem!(OutOfRange))?;
             out.push((at, if l.big_endian { n.to_be_bytes() } else { n.to_le_bytes() }.to_vec()));
             continue;
         }
         let copy = Leaf { at, range: None, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
         let n = if l.kind == Kind::F32 {
-            Value::from(v.as_f64().ok_or("This value must be a number")? - less as f64)
+            Value::from(v.as_f64().ok_or(problem!(Number))? - less as f64)
         } else {
-            Value::from((v.as_i64().ok_or("This value must be a whole number")? / parts).checked_sub(less).ok_or("This value is out of range")?)
+            Value::from((v.as_i64().ok_or(problem!(Whole))? / parts).checked_sub(less).ok_or(problem!(OutOfRange))?)
         };
         out.push((at, encode(&copy, &n)?));
     }
@@ -638,7 +638,7 @@ impl Backend for FieldsBackend {
         if let Some((outer, put)) = &self.wrap {
             out = put(outer, &out);
             if out.is_empty() {
-                return Err("The edited save could not be put back into its file".into());
+                return Err(problem!(Repack, "The edited save could not be put back into its file").into());
             }
         }
         Ok(out)

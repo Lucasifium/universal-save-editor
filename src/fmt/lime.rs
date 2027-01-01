@@ -81,7 +81,7 @@ pub fn decrypt(d: &[u8], user: u64) -> Option<Vec<u8>> {
 /// segments' key banks and its footer's random bytes are kept.
 pub fn encrypt(plain: &[u8], like: &[u8], user: u64) -> Result<Vec<u8>, String> {
     if !looks(like) {
-        return Err("not a Lime save".into());
+        return Err(problem!(OtherFile, "not a Lime save").into());
     }
     let old: Vec<&[u8]> = segments(like).collect();
     let count = plain.len().div_ceil(DATA).max(1);

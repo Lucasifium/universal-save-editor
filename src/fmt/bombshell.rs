@@ -60,7 +60,7 @@ fn shown(t: &mut TextValues, d: &[u8], label: &str, at: Option<Range<usize>>) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let text = &d[player(d).ok_or("This is not a Bombshell save.")?];
+    let text = &d[player(d).ok_or(problem!(OtherFile, "This is not a Bombshell save"))?];
     let all = 0..text.len();
     let mut t = TextValues::new(text);
     t.inside(d, put);

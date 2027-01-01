@@ -154,7 +154,7 @@ impl Backend for Pak {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut todo: HashMap<usize, Patches> = HashMap::new();
         for (leaf, v) in changes {
-            let n = v.as_i64().ok_or("expected a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             let place = &self.places[*leaf];
             todo.entry(place.file).or_default().add(place.at.start, place.at.end, n.to_string().into_bytes());
         }
@@ -162,14 +162,14 @@ impl Backend for Pak {
         for (file, p) in todo {
             files.insert(file, p.apply(&self.texts[&file])?);
         }
-        rebuilt(&self.raw, &files).ok_or_else(|| "the save changed while it was open".into())
+        rebuilt(&self.raw, &files).ok_or_else(|| problem!(Moved).into())
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let Place { least, most, .. } = self.places[leaf];
         match v.as_i64() {
             Some(n) if (least..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between {least} and {most}")),
+            _ => Err(format!("this must be a whole number from {least} to {most}")),
         }
     }
 

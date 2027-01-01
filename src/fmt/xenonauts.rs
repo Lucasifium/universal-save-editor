@@ -91,7 +91,7 @@ impl Backend for XenoBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (id, v) in changes {
-            let leaf = self.leaves.get(*id).ok_or("couldn't locate an edited value")?;
+            let leaf = self.leaves.get(*id).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
             let n = int_in(v, 0, leaf.max, leaf.what)? as i32;
             for &at in &leaf.at {
                 p.add(at, at + 4, n.to_le_bytes().to_vec());
@@ -101,7 +101,7 @@ impl Backend for XenoBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let leaf = self.leaves.get(leaf).ok_or("missing value")?;
+        let leaf = self.leaves.get(leaf).ok_or(problem!(Lost, "missing value"))?;
         int_in(v, 0, leaf.max, leaf.what).map(|_| ())
     }
 
@@ -170,8 +170,8 @@ fn soldiers(d: &[u8]) -> Vec<Soldier> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let ([name, date, saved], funds_at) = header(d).ok_or("not a Xenonauts save")?;
-    let funds = i32_at(d, funds_at).ok_or("the save ends early")?;
+    let ([name, date, saved], funds_at) = header(d).ok_or(problem!(OtherFile, "not a Xenonauts save"))?;
+    let funds = i32_at(d, funds_at).ok_or(problem!(CutOff))?;
     let mut view = Map::new();
     let mut editable = HashMap::new();
     let mut leaves = vec![];

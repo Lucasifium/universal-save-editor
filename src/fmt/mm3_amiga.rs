@@ -42,7 +42,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (people, party) = layout(d).ok_or("This is not a Might and Magic III save.")?;
+    let (people, party) = layout(d).ok_or(problem!(OtherFile, "This is not a Might and Magic III save"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     b.info(&["Party", "Year"], be16(d, party + YEAR));

@@ -101,7 +101,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Save { header, people } = read(d).ok_or("This is not an Albion save.")?;
+    let Save { header, people } = read(d).ok_or(problem!(OtherFile, "This is not an Albion save"))?;
     let num = |at: usize| size16_at(d, at).unwrap_or(0) as i64;
     let mut b = Builder::new(d);
     b.info(&["Game", "Save name"], d[4..header - 8].iter().map(|c| char::from(*c)).collect::<String>());

@@ -248,7 +248,7 @@ fn second(mut b: Builder) -> Option<TreeDoc> {
 
 /// Puts the changed bag places back, each from its item and count on the screen.
 fn write_places(file: &mut Value, view: &Value, changed: &HashSet<&str>) -> Result<(), String> {
-    let mut set = |p: String, v: Value| file.pointer_mut(&p).map(|x| *x = v).ok_or("This value isn't in the save any more".to_string());
+    let mut set = |p: String, v: Value| file.pointer_mut(&p).map(|x| *x = v).ok_or(problem!(Lost, "This value isn't in the save any more").to_string());
     for &at in changed {
         if at == "name" {
             // The hero's name is kept twice.
@@ -258,16 +258,16 @@ fn write_places(file: &mut Value, view: &Value, changed: &HashSet<&str>) -> Resu
             continue;
         }
         let place: Vec<&str> = at.split('/').collect();
-        let n: usize = place.last().and_then(|n| n.parse().ok()).ok_or("bad place")?;
+        let n: usize = place.last().and_then(|n| n.parse().ok()).ok_or(problem!(Lost, "bad place"))?;
         let (item_at, count_at) = match BAGS.iter().find(|b| at.starts_with(b.1)) {
             Some((group, _, _)) => (format!("/{group}/{:02}/Item", n + 1), format!("/{group}/{:02}/Count", n + 1)),
             None => {
-                let id: usize = place.get(3).and_then(|n| n.parse().ok()).ok_or("bad place")?;
-                let who = CHARACTERS_2.iter().find(|c| c.0 == id).ok_or("bad place")?.1;
+                let id: usize = place.get(3).and_then(|n| n.parse().ok()).ok_or(problem!(Lost, "bad place"))?;
+                let who = CHARACTERS_2.iter().find(|c| c.0 == id).ok_or(problem!(Lost, "bad place"))?.1;
                 (format!("/{CARRIED}/{who}/Item {}", n + 1), format!("/{CARRIED}/{who}/Count {}", n + 1))
             }
         };
-        let name = view.pointer(&item_at).and_then(Value::as_str).ok_or("bad place")?;
+        let name = view.pointer(&item_at).and_then(Value::as_str).ok_or(problem!(Lost, "bad place"))?;
         let (id, use_cnt) = match item_named(name) {
             None => (0, 0),
             Some(i) => {
@@ -315,13 +315,13 @@ impl Rules for Links {
         if let Some(name) = beside(ptr, "Count", "Item").and_then(|p| view.pointer(&p)?.as_str()) {
             let (lo, hi) = (most(name).min(1), most(name));
             if !(lo..=hi).contains(&n) {
-                return Err(format!("must be between {lo} and {hi}"));
+                return Err(format!("this must be a number from {lo} to {hi}"));
             }
         }
         if let Some(row) = ptr.strip_suffix("/HP") {
             if let Some(max) = view.pointer(&format!("{row}/Max HP")).and_then(Value::as_i64) {
                 if n > max && view.pointer(ptr).and_then(Value::as_i64) != Some(n) {
-                    return Err(format!("must be between 0 and {max}"));
+                    return Err(format!("this must be a number from 0 to {max}"));
                 }
             }
         }

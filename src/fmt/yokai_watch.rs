@@ -150,8 +150,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let plain = open(d).ok_or("not a Yo-kai Watch save")?;
-    read(&plain, d).ok_or_else(|| "the save's parts do not add up".into())
+    let plain = open(d).ok_or(problem!(OtherFile, "not a Yo-kai Watch save"))?;
+    read(&plain, d).ok_or_else(|| problem!(Damaged, "the save's parts do not add up").into())
 }
 
 fn read(d: &[u8], outer: &[u8]) -> Option<TreeDoc> {

@@ -415,7 +415,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         first_game(&mut b, d, VITA_SHIFT);
         return Ok(b.finish(KIND_VITA, Checksum::None).with_note(crate::i18n::tx("A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.")));
     }
-    let (p, first) = unpack(d).ok_or("not an Attack on Titan save")?;
+    let (p, first) = unpack(d).ok_or(problem!(OtherFile, "not an Attack on Titan save"))?;
     let mut b = Builder::new(&p);
     if first {
         first_game(&mut b, &p, 0);

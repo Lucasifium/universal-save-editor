@@ -96,7 +96,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut at = 0;
-    let tree = node(d, &mut at, 0).filter(|_| at == d.len()).ok_or("the save's values could not be read")?;
+    let tree = node(d, &mut at, 0).filter(|_| at == d.len()).ok_or(problem!(Damaged, "the save's values could not be read"))?;
     let Node::Group(top) = &tree else { return Err("the save is not a list of slots".into()) };
     let mut b = Builder::new(d);
     let mut bags = Map::new();
@@ -129,7 +129,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         bags.insert(slot.to_string(), names.into());
     }
     if !played {
-        return Err("no game has been started in this save".into());
+        return Err(problem!(Missing, "no game has been started in this save").into());
     }
     let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first."));
     for (slot, names) in bags {

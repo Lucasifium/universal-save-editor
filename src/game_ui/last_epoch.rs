@@ -87,7 +87,7 @@ fn sections(a: &Alloc, class: &str, root: &Value) -> Vec<(u8, String)> {
 /// The nodes of one tree (one part of it when `section` is given), each with its points.
 fn tree_editor(ui: &mut Ui, cx: &mut GameCtx, a: &Alloc, section: Option<u8>, id: &str) {
     if let Some(why) = a.locked {
-        ui.weak(tr_any(why));
+        ui.weak(crate::problem::shown(tr_any(why)));
     }
     let ids = format!("{}/nodeIDs", a.at);
     let pts = format!("{}/nodePoints", a.at);

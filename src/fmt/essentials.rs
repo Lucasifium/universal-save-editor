@@ -457,7 +457,7 @@ impl Info {
                 let r = self.rates(mon, view);
                 let ok = if field == "@level" { exp_for_level(&r, n).is_some() } else { level_of(&r, n).is_some() };
                 if !ok {
-                    return Err("The save doesn't say how fast this Pokémon levels up, and the growth rates it could have don't agree on this; change it in the game".into());
+                    return Err(problem!(Fixed, "The save doesn't say how fast this Pokémon levels up, and the growth rates it could have don't agree on this; change it in the game").into());
                 }
             }
             "@ability" | "@ability_index" => {
@@ -483,17 +483,17 @@ impl Info {
         let rows = |v: &Value| -> Option<Vec<(String, i64)>> {
             v.as_array()?.iter().map(|e| e.as_array().filter(|e| e.len() == 2).and_then(|e| Some((e[0].as_str()?.to_string(), e[1].as_i64()?)))).collect()
         };
-        let (Some(fusion), Some(now)) = (self.fusion, rows(v)) else { return Err("This pocket can't be changed".into()) };
+        let (Some(fusion), Some(now)) = (self.fusion, rows(v)) else { return Err(problem!(Fixed).into()) };
         let was = rows(was).unwrap_or_default();
         let times = |l: &[(String, i64)], s: &str| l.iter().filter(|(x, _)| x == s).count();
         for (s, n) in &now {
             if !(1..=MAX_PER_SLOT).contains(n) && !was.contains(&(s.clone(), *n)) {
-                return Err(format!("Must be between 1 and {MAX_PER_SLOT}"));
+                return Err(format!("this must be a number from 1 to {MAX_PER_SLOT}"));
             }
             let known = fusion.items(pocket).any(|i| Some(i.sym) == s.strip_prefix(':'));
             let before = times(&was, s);
             if times(&now, s) > before.max(known as usize) {
-                return Err("That item can't be added to this pocket".into());
+                return Err(problem!(CantAdd, "That item can't be added to this pocket").into());
             }
         }
         for (s, _) in &was {
@@ -690,15 +690,15 @@ fn check_moves(was: &Value, v: &Value) -> Result<(), String> {
     }
     for (m, id) in list.iter().zip(&now) {
         if now.iter().filter(|x| *x == id).count() > was.iter().filter(|x| *x == id).count().max(1) {
-            return Err("This Pokémon already knows that move".into());
+            return Err(problem!(AlreadyThere, "This Pokémon already knows that move").into());
         }
         let known = pif::move_of(id).filter(|_| id.starts_with(':'));
         if !was.contains(id) && !known.is_some_and(|k| k.pick) {
             return Err("The game doesn't have that move".into());
         }
-        let (Some(pp), Some(ups)) = (int(m, "/@pp"), int(m, "/@ppup")) else { return Err("This move is missing its PP".into()) };
+        let (Some(pp), Some(ups)) = (int(m, "/@pp"), int(m, "/@ppup")) else { return Err(problem!(Lost, "This move is missing its PP").into()) };
         if m.get("__class__").and_then(Value::as_str) != Some(MOVE_CLASS) || !(0..=3).contains(&ups) || pp < 0 {
-            return Err("This move's PP can't be read".into());
+            return Err(problem!(Damaged, "This move's PP can't be read").into());
         }
     }
     Ok(())

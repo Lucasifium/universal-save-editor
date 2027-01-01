@@ -93,7 +93,7 @@ fn health(d: &[u8], me: usize) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let me = player(d).filter(|me| me + PLAYER <= d.len()).ok_or("The player isn't in this Blood save.")?;
+    let me = player(d).filter(|me| me + PLAYER <= d.len()).ok_or(problem!(NoPlayer, "The player isn't in this Blood save"))?;
     let mut b = Builder::new(d);
     b.info(&["Player", "Map"], map(d).unwrap_or_default());
     if let Some(at) = health(d, me) {

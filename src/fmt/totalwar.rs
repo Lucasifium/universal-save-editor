@@ -242,26 +242,26 @@ fn rec_chain(r: &Rec) -> (usize, usize) {
 }
 
 fn treasuries(d: &[u8]) -> Result<(Vec<Treasury>, Option<String>), String> {
-    let e = open(d).ok_or("not a Total War save")?;
-    let root = rec_at(d, HEADER).ok_or("no root record")?;
-    let top = children(d, root.body, root.end).ok_or("the save's tree couldn't be read")?;
-    let env = child_rec(&e, &top, "CAMPAIGN_ENV").ok_or("no campaign in this save")?;
+    let e = open(d).ok_or(problem!(OtherFile, "not a Total War save"))?;
+    let root = rec_at(d, HEADER).ok_or(problem!(Missing, "no root record"))?;
+    let top = children(d, root.body, root.end).ok_or(problem!(Damaged, "the save's tree couldn't be read"))?;
+    let env = child_rec(&e, &top, "CAMPAIGN_ENV").ok_or(problem!(Missing, "no campaign in this save"))?;
     let mut chain = vec![rec_chain(&root), rec_chain(&env)];
-    let kids = children(d, env.body, env.end).ok_or("bad campaign")?;
-    let model = child_rec(&e, &kids, "CAMPAIGN_MODEL").ok_or("no campaign model")?;
+    let kids = children(d, env.body, env.end).ok_or(problem!(Damaged, "bad campaign"))?;
+    let model = child_rec(&e, &kids, "CAMPAIGN_MODEL").ok_or(problem!(Missing, "no campaign model"))?;
     chain.push(rec_chain(&model));
-    let kids = children(d, model.body, model.end).ok_or("bad campaign model")?;
-    let world = child_rec(&e, &kids, "WORLD").ok_or("no world")?;
+    let kids = children(d, model.body, model.end).ok_or(problem!(Damaged, "bad campaign model"))?;
+    let world = child_rec(&e, &kids, "WORLD").ok_or(problem!(Missing, "no world"))?;
     chain.push(rec_chain(&world));
-    let kids = children(d, world.body, world.end).ok_or("bad world")?;
-    let fa = child_rec(&e, &kids, "FACTION_ARRAY").ok_or("no factions")?;
+    let kids = children(d, world.body, world.end).ok_or(problem!(Damaged, "bad world"))?;
+    let fa = child_rec(&e, &kids, "FACTION_ARRAY").ok_or(problem!(Missing, "no factions"))?;
     chain.push(rec_chain(&fa));
-    let items = block_items(d, &fa).ok_or("bad faction list")?;
+    let items = block_items(d, &fa).ok_or(problem!(Damaged, "bad faction list"))?;
     let mut out = vec![];
     for (sa, sl, body, end) in items {
-        let ks = children(d, body, end).ok_or("bad faction")?;
+        let ks = children(d, body, end).ok_or(problem!(Damaged, "bad faction"))?;
         let Some(f) = child_rec(&e, &ks, "FACTION") else { continue };
-        let fk = children(d, f.body, f.end).ok_or("bad faction")?;
+        let fk = children(d, f.body, f.end).ok_or(problem!(Damaged, "bad faction"))?;
         // Three Kingdoms keeps the economics inside a FACTION_ECONOMICS_MANAGER record.
         let mut manager = None;
         let eco = match child_rec(&e, &fk, "FACTION_ECONOMICS") {
@@ -281,7 +281,7 @@ fn treasuries(d: &[u8]) -> Result<(Vec<Treasury>, Option<String>), String> {
                 _ => None,
             })
             .unwrap_or_default();
-        let ek = children(d, eco.body, eco.end).ok_or("bad economics")?;
+        let ek = children(d, eco.body, eco.end).ok_or(problem!(Damaged, "bad economics"))?;
         let mut after_block = false;
         let mut found = None;
         for n in &ek {
@@ -305,7 +305,7 @@ fn treasuries(d: &[u8]) -> Result<(Vec<Treasury>, Option<String>), String> {
         out.push(Treasury { name, val, chain: c });
     }
     if out.is_empty() {
-        return Err("no faction treasuries found".into());
+        return Err(problem!(Missing, "no faction treasuries found").into());
     }
     // The player's faction: the text value of the save header that names a faction (Three Kingdoms
     // starts its header with the game version, which is not one).
@@ -325,7 +325,7 @@ fn treasuries(d: &[u8]) -> Result<(Vec<Treasury>, Option<String>), String> {
 /// Sets the value of treasury `i`, resizing every record above it.
 fn set_treasury(d: &[u8], i: usize, v: i32) -> Result<Vec<u8>, String> {
     let (ts, _) = treasuries(d)?;
-    let t = ts.get(i).ok_or("faction not found")?;
+    let t = ts.get(i).ok_or(problem!(Lost, "faction not found"))?;
     let mut new = vec![0x04];
     new.extend(v.to_le_bytes());
     let delta = new.len() as i64 - (t.val.1 - t.val.0) as i64;
@@ -333,14 +333,14 @@ fn set_treasury(d: &[u8], i: usize, v: i32) -> Result<Vec<u8>, String> {
     p.add(t.val.0, t.val.1, new);
     let mut acc = delta;
     for &(at, len) in t.chain.iter().rev() {
-        let (old, _) = varint(d, at).ok_or("bad size")?;
+        let (old, _) = varint(d, at).ok_or(problem!(Damaged, "bad size"))?;
         let ns = (old as i64 + acc) as usize;
         let enc = put_varint(ns);
         acc += enc.len() as i64 - len as i64;
         p.add(at, at + len, enc);
     }
     let mut out = p.apply(d)?;
-    let off = size_at(&out, 12).ok_or("bad header")? as i64 + acc;
+    let off = size_at(&out, 12).ok_or(problem!(Damaged, "bad header"))? as i64 + acc;
     out[12..16].copy_from_slice(&(off as u32).to_le_bytes());
     Ok(out)
 }
@@ -353,39 +353,39 @@ struct Wrapped {
 
 /// The campaign ESF inside the outer file's LZMA block.
 fn unwrap(d: &[u8]) -> Result<Wrapped, String> {
-    let e = open(d).ok_or("not a Total War save")?;
-    let root = rec_at(d, HEADER).ok_or("no root record")?;
-    let top = children(d, root.body, root.end).ok_or("bad save")?;
-    let cd = child_rec(&e, &top, "COMPRESSED_DATA").ok_or("this save has no compressed campaign")?;
-    let kids = children(d, cd.body, cd.end).ok_or("bad compressed block")?;
+    let e = open(d).ok_or(problem!(OtherFile, "not a Total War save"))?;
+    let root = rec_at(d, HEADER).ok_or(problem!(Missing, "no root record"))?;
+    let top = children(d, root.body, root.end).ok_or(problem!(Damaged, "bad save"))?;
+    let cd = child_rec(&e, &top, "COMPRESSED_DATA").ok_or(problem!(Missing, "this save has no compressed campaign"))?;
+    let kids = children(d, cd.body, cd.end).ok_or(problem!(Unpack, "bad compressed block"))?;
     let (Some(Node::Val { start: a0, end: a1, .. }), Some(info)) = (kids.first().copied(), child_rec(&e, &kids, "COMPRESSED_DATA_INFO")) else {
-        return Err("bad compressed block".into());
+        return Err(problem!(Unpack, "bad compressed block").into());
     };
-    let (n, l) = varint(d, a0 + 1).ok_or("bad data")?;
-    let data = d.get(a0 + 1 + l..a0 + 1 + l + n).ok_or("bad data")?;
+    let (n, l) = varint(d, a0 + 1).ok_or(problem!(Damaged, "bad data"))?;
+    let data = d.get(a0 + 1 + l..a0 + 1 + l + n).ok_or(problem!(Damaged, "bad data"))?;
     let _ = a1;
-    let ik = children(d, info.body, info.end).ok_or("bad info")?;
+    let ik = children(d, info.body, info.end).ok_or(problem!(Damaged, "bad info"))?;
     let size = match ik.first() {
         Some(Node::Val { start, t, .. }) => match t {
-            0x08 => size_at(d, start + 1).ok_or("bad size")?,
+            0x08 => size_at(d, start + 1).ok_or(problem!(Damaged, "bad size"))?,
             0x14 => 0,
             0x15 => 1,
             0x16 => d[start + 1] as usize,
-            0x17 => size16_at(d, start + 1).ok_or("bad size")?,
+            0x17 => size16_at(d, start + 1).ok_or(problem!(Damaged, "bad size"))?,
             0x18 => ((d[start + 1] as usize) << 16) | ((d[start + 2] as usize) << 8) | d[start + 3] as usize,
-            _ => return Err("unknown size encoding".into()),
+            _ => return Err(problem!(Layout, "unknown size encoding").into()),
         },
-        _ => return Err("no size".into()),
+        _ => return Err(problem!(Missing, "no size").into()),
     };
     let props = match ik.get(1) {
         Some(Node::Val { start, .. }) => {
-            let (n, l) = varint(d, start + 1).ok_or("bad props")?;
-            d.get(start + 1 + l..start + 1 + l + n).ok_or("bad props")?
+            let (n, l) = varint(d, start + 1).ok_or(problem!(Damaged, "bad props"))?;
+            d.get(start + 1 + l..start + 1 + l + n).ok_or(problem!(Damaged, "bad props"))?
         }
-        _ => return Err("no properties".into()),
+        _ => return Err(problem!(Missing, "no properties").into()),
     };
     if props.len() != 5 {
-        return Err("unexpected compression properties".into());
+        return Err(problem!(Layout, "unexpected compression properties").into());
     }
     let mut stream = props.to_vec();
     stream.extend((size as u64).to_le_bytes());
@@ -393,30 +393,30 @@ fn unwrap(d: &[u8]) -> Result<Wrapped, String> {
     let mut inner = Vec::with_capacity(size.min(64 << 20));
     {
         use std::io::Read;
-        let mut r = lzma_rust2::LzmaReader::new_mem_limit(&stream[..], u32::MAX, None).map_err(|e| format!("the campaign couldn't be decompressed: {e}"))?;
-        r.read_to_end(&mut inner).map_err(|e| format!("the campaign couldn't be decompressed: {e}"))?;
+        let mut r = lzma_rust2::LzmaReader::new_mem_limit(&stream[..], u32::MAX, None).map_err(|e| problem!(Unpack, fmt "the campaign couldn't be decompressed: {e}"))?;
+        r.read_to_end(&mut inner).map_err(|e| problem!(Unpack, fmt "the campaign couldn't be decompressed: {e}"))?;
     }
     if inner.len() != size {
-        return Err("the campaign has the wrong size".into());
+        return Err(problem!(Damaged, "the campaign has the wrong size").into());
     }
     Ok(Wrapped { inner })
 }
 
 /// The outer file with its compressed block replaced by `inner`, compressed again.
 fn rewrap(d: &[u8], inner: &[u8]) -> Result<Vec<u8>, String> {
-    let e = open(d).ok_or("not a Total War save")?;
-    let root = rec_at(d, HEADER).ok_or("no root record")?;
-    let top = children(d, root.body, root.end).ok_or("bad save")?;
-    let cd = child_rec(&e, &top, "COMPRESSED_DATA").ok_or("no compressed block")?;
-    let kids = children(d, cd.body, cd.end).ok_or("bad compressed block")?;
-    let info = child_rec(&e, &kids, "COMPRESSED_DATA_INFO").ok_or("no info")?;
-    let ik = children(d, info.body, info.end).ok_or("bad info")?;
+    let e = open(d).ok_or(problem!(OtherFile, "not a Total War save"))?;
+    let root = rec_at(d, HEADER).ok_or(problem!(Missing, "no root record"))?;
+    let top = children(d, root.body, root.end).ok_or(problem!(Damaged, "bad save"))?;
+    let cd = child_rec(&e, &top, "COMPRESSED_DATA").ok_or(problem!(Unpack, "no compressed block"))?;
+    let kids = children(d, cd.body, cd.end).ok_or(problem!(Unpack, "bad compressed block"))?;
+    let info = child_rec(&e, &kids, "COMPRESSED_DATA_INFO").ok_or(problem!(Missing, "no info"))?;
+    let ik = children(d, info.body, info.end).ok_or(problem!(Damaged, "bad info"))?;
     let (Some(Node::Val { start: a0, .. }), Some(Node::Val { start: s0, end: s1, .. }), Some(Node::Val { start: p0, end: p1, .. })) = (kids.first().copied(), ik.first().copied(), ik.get(1).copied()) else {
-        return Err("bad compressed block".into());
+        return Err(problem!(Unpack, "bad compressed block").into());
     };
     let mut packed = Vec::new();
     lzma_rs::lzma_compress_with_options(&mut &inner[..], &mut packed, &lzma_rs::compress::Options { unpacked_size: lzma_rs::compress::UnpackedSize::WriteToHeader(Some(inner.len() as u64)) })
-        .map_err(|e| format!("the campaign couldn't be compressed: {e}"))?;
+        .map_err(|e| problem!(Repack, fmt "the campaign couldn't be compressed: {e}"))?;
     let (props, data) = (&packed[..5], &packed[13..]);
     // New COMPRESSED_DATA_INFO body: size, then the properties array as it was.
     let _ = (p1, s1);
@@ -440,12 +440,12 @@ fn rewrap(d: &[u8], inner: &[u8]) -> Result<Vec<u8>, String> {
     let delta = cd_rec.len() as i64 - (cd.end - cd.start) as i64;
     let mut p = Patches::default();
     p.add(cd.start, cd.end, cd_rec);
-    let (old, _) = varint(d, root.size_at).ok_or("bad size")?;
+    let (old, _) = varint(d, root.size_at).ok_or(problem!(Damaged, "bad size"))?;
     let enc = put_varint((old as i64 + delta) as usize);
     let acc = delta + enc.len() as i64 - root.size_len as i64;
     p.add(root.size_at, root.size_at + root.size_len, enc);
     let mut out = p.apply(d)?;
-    let off = size_at(&out, 12).ok_or("bad header")? as i64 + acc;
+    let off = size_at(&out, 12).ok_or(problem!(Damaged, "bad header"))? as i64 + acc;
     out[12..16].copy_from_slice(&(off as u32).to_le_bytes());
     Ok(out)
 }
@@ -467,9 +467,9 @@ impl Backend for TwBackend {
         }
         let mut inner = self.inner.to_vec();
         for (leaf, v) in changes {
-            let n = v.as_i64().ok_or("expected a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             if !(0..=i64::from(i32::MAX)).contains(&n) {
-                return Err("must be between 0 and 2147483647".into());
+                return Err("this must be a number from 0 to 2147483647".into());
             }
             inner = set_treasury(&inner, self.leaves[*leaf], n as i32)?;
         }
@@ -477,9 +477,9 @@ impl Backend for TwBackend {
     }
 
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
-        let n = v.as_i64().ok_or("expected a whole number")?;
+        let n = v.as_i64().ok_or(problem!(Whole))?;
         if !(0..=i64::from(i32::MAX)).contains(&n) {
-            return Err("must be between 0 and 2147483647".into());
+            return Err("this must be a number from 0 to 2147483647".into());
         }
         Ok(())
     }
@@ -496,7 +496,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let w = unwrap(d)?;
     let (ts, player) = treasuries(&w.inner)?;
-    let e = open(&w.inner).ok_or("bad campaign")?;
+    let e = open(&w.inner).ok_or(problem!(Damaged, "bad campaign"))?;
     let mut view = Map::new();
     let mut save = Map::new();
     if let Some(root) = rec_at(&w.inner, HEADER) {

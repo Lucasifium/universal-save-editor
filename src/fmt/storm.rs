@@ -340,7 +340,7 @@ impl Backend for Storm {
                 let point = self.vars[at.clone()].contains(&b'.');
                 let new = match v.as_i64() {
                     Some(n) if !point => n.to_string(),
-                    _ => format!("{:.7}", v.as_f64().ok_or("expected a number")?),
+                    _ => format!("{:.7}", v.as_f64().ok_or(problem!(Number))?),
                 };
                 todo.push((at.clone(), new));
             }
@@ -356,11 +356,11 @@ impl Backend for Storm {
         }
         let too_big = |_| "The save is too big";
         if !packed(&self.file) {
-            let picture = size_at(&self.file, 0).ok_or("the save is cut off")?;
+            let picture = size_at(&self.file, 0).ok_or(problem!(CutOff))?;
             let at = u32::try_from(8 + vars.len()).map_err(too_big)?;
             return Ok([&at.to_le_bytes(), &self.file[4..8], &vars, &self.file[picture..]].concat());
         }
-        let picture = size_at(&self.file, 32).ok_or("the save is cut off")?;
+        let picture = size_at(&self.file, 32).ok_or(problem!(CutOff))?;
         let small = zlib(&vars, 9);
         let at = u32::try_from(HEAD + small.len()).map_err(too_big)?;
         let sizes = [u32::try_from(vars.len()).map_err(too_big)?.to_le_bytes(), (at - HEAD as u32).to_le_bytes()].concat();
@@ -374,7 +374,7 @@ impl Backend for Storm {
         }
         match v.as_f64() {
             Some(n) if (k.least..=k.most).contains(&n) && (!k.whole || v.as_i64().is_some()) => Ok(()),
-            _ => Err(format!("must be a number between {} and {}", k.least, k.most)),
+            _ => Err(format!("this must be a number from {} to {}", k.least, k.most)),
         }
     }
 
@@ -448,10 +448,10 @@ fn unpack(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let vars = unpack(d).ok_or("the save can't be unpacked")?;
+    let vars = unpack(d).ok_or(problem!(Unpack, "the save can't be unpacked"))?;
     let older = player(&vars, THING);
     let legend = older.is_none();
-    let you = older.or_else(|| player(&vars, THING_LATER)).ok_or("the variables of the save can't be read")?;
+    let you = older.or_else(|| player(&vars, THING_LATER)).ok_or(problem!(Damaged, "the variables of the save can't be read"))?;
     let kind = match () {
         () if legend => LEGEND,
         () if !packed(d) => PIRATES,
@@ -508,7 +508,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if shown.places.is_empty() {
-        return Err("nothing in this save can be changed".into());
+        return Err(problem!(Nothing, "nothing in this save can be changed").into());
     }
     let torn = shown.editable.get("/Ship/Sails").and_then(|&leaf| {
         let holes = holes(&vars, &you);

@@ -59,7 +59,7 @@ fn lines(text: &str, name: &str) -> usize {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, raw) = inventory(d).ok_or("This is not a Dark Sector save.")?;
+    let (_, raw) = inventory(d).ok_or(problem!(OtherFile, "This is not a Dark Sector save"))?;
     let mut t = TextValues::new(raw);
     t.inside(d, put);
     let money: &[&str] = &["Hayden", "Rubles"];

@@ -150,9 +150,9 @@ fn pack(outer: &[u8], raw: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = Some(d).filter(|d| looks(d)).and_then(unpack).ok_or("Not a Heroes VII save.")?;
+    let raw = Some(d).filter(|d| looks(d)).and_then(unpack).ok_or(problem!(OtherFile, "Not a Heroes VII save"))?;
     let mut b = Builder::new(&raw);
-    read(&raw, &mut b).ok_or("This Heroes VII save is laid out in a way that isn't known yet.")?;
+    read(&raw, &mut b).ok_or(problem!(Layout, "This Heroes VII save is laid out in a way that isn't known yet"))?;
     b.inside(d, pack);
     Ok(b.finish(KIND, Checksum::None))
 }

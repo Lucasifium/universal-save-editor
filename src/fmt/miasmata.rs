@@ -154,7 +154,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if !any {
-        return Err("There is no saved game in this file.".into());
+        return Err(problem!(Nothing, "There is no saved game in this file").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

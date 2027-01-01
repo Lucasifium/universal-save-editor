@@ -252,9 +252,9 @@ fn number(kind: u8, v: i32) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let plain = open(d).ok_or("not a Gunfire Reborn save")?;
+    let plain = open(d).ok_or(problem!(OtherFile, "not a Gunfire Reborn save"))?;
     let mut r = Reader { d: &plain, p: 0, refs: vec![], pointers: vec![], ints: HashMap::new(), text: 0 };
-    let view = r.value("", 0).flatten().filter(Value::is_object).ok_or("the save's contents can't be read")?;
+    let view = r.value("", 0).flatten().filter(Value::is_object).ok_or(problem!(Damaged, "the save's contents can't be read"))?;
     if r.p != plain.len() {
         return Err("the save has more in it than expected".into());
     }

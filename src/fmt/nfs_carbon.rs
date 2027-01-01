@@ -219,7 +219,7 @@ fn put(file: &[u8], text: &[u8], end: usize) -> Result<Vec<u8>, String> {
         out.extend(packed);
     }
     if out.len() > SIZE {
-        return Err("the career does not fit in the save any more".into());
+        return Err(problem!(WontFit, "the career does not fit in the save any more").into());
     }
     out.resize(out.len().max(end), 0);
     out.extend_from_slice(&file[out.len()..]);
@@ -245,12 +245,12 @@ struct Carbon {
 impl Backend for Carbon {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let Some((_, v)) = changes.last() else { return Ok((*self.file).clone()) };
-        let (mut text, end) = text(&self.file).ok_or("the career can't be read")?;
-        let at = money(&text).ok_or("the money was not found")?;
-        text.splice(at, v.as_i64().ok_or("expected a whole number")?.to_string().into_bytes());
+        let (mut text, end) = text(&self.file).ok_or(problem!(Damaged, "the career can't be read"))?;
+        let at = money(&text).ok_or(problem!(Lost, "the money was not found"))?;
+        text.splice(at, v.as_i64().ok_or(problem!(Whole))?.to_string().into_bytes());
         // Zeros fill the text up to its fixed length.
         if text.len() > TEXT && text[TEXT..].iter().any(|b| *b != 0) {
-            return Err("this number is too long for the save".into());
+            return Err(problem!(OutOfRange).into());
         }
         text.resize(TEXT, 0);
         let mut out = put(&self.file, &text, end)?;
@@ -261,7 +261,7 @@ impl Backend for Carbon {
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
             Some(n) if (0..=MOST).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {MOST}")),
+            _ => Err(format!("this must be a whole number from 0 to {MOST}")),
         }
     }
 
@@ -272,14 +272,14 @@ impl Backend for Carbon {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Need for Speed: Carbon save".into());
+        return Err(problem!(OtherFile, "not a Need for Speed: Carbon save").into());
     }
     if game_sum(d) != d[GAME - 16..GAME] {
-        return Err("the checksum does not match".into());
+        return Err(problem!(Checksum, "the checksum does not match").into());
     }
-    let (text, _) = text(d).ok_or("the career can't be read")?;
-    let at = money(&text).ok_or("the money was not found")?;
-    let now: i64 = std::str::from_utf8(&text[at]).ok().and_then(|t| t.parse().ok()).ok_or("the money can't be read")?;
+    let (text, _) = text(d).ok_or(problem!(Damaged, "the career can't be read"))?;
+    let at = money(&text).ok_or(problem!(Missing, "the money was not found"))?;
+    let now: i64 = std::str::from_utf8(&text[at]).ok().and_then(|t| t.parse().ok()).ok_or(problem!(Damaged, "the money can't be read"))?;
     let editable = std::collections::HashMap::from([("/Career/Cash".to_string(), 0)]);
     let backend = Carbon { file: Arc::new(d.to_vec()) };
     Ok(TreeDoc::new(json!({"Career": {"Cash": now}}), editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))

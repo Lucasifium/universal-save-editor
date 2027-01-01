@@ -220,7 +220,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let objs = objects(d);
     if objs.len() < 3 {
-        return Err("no XCOM objects found".into());
+        return Err(problem!(Missing, "no XCOM objects found").into());
     }
     let mut b = Builder::new(d);
     let mut read = 0;
@@ -234,7 +234,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if read == 0 {
-        return Err("no XCOM objects could be read".into());
+        return Err(problem!(Missing, "no XCOM objects could be read").into());
     }
     Ok(b.finish("XCOM: Enemy Unknown game data", Checksum::None).with_note(
         crate::i18n::tx("Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are."),

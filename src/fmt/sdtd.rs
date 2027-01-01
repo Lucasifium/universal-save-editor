@@ -378,11 +378,11 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
 
 fn parse_with(d: &[u8], numbers: Option<HashMap<u32, String>>) -> Result<TreeDoc, String> {
     if !d.starts_with(b"ttp\0") {
-        return Err("not a 7 Days to Die player file".into());
+        return Err(problem!(OtherFile, "not a 7 Days to Die player file").into());
     }
     let mut found = find(d);
     if found.len() != 1 {
-        return Err("the player file's progression block wasn't found".into());
+        return Err(problem!(Missing, "the player file's progression block wasn't found").into());
     }
     let p = found.remove(0);
     let mut b = Builder::new(d);
@@ -502,9 +502,9 @@ fn finish(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String
     for (tag, name) in chosen.iter().filter(|(t, n)| !t.starts_with(BOOK) && n != EMPTY) {
         let (at, ids) = tag.split_once(' ').ok_or(MOVED)?;
         let at: usize = at.parse().map_err(|_| MOVED)?;
-        let i = items().iter().find(|i| i.name == name && matches!(i.sort, b'm' | b'a')).ok_or("Pick an item from the list.")?;
+        let i = items().iter().find(|i| i.name == name && matches!(i.sort, b'm' | b'a')).ok_or(problem!(PickOne))?;
         // The tag lists the world's number for every item that can be added.
-        let id: u16 = ids.split(' ').filter_map(|t| t.split_once(':')).find(|t| t.1 == i.key).and_then(|t| t.0.parse().ok()).ok_or("Pick an item from the list.")?;
+        let id: u16 = ids.split(' ').filter_map(|t| t.split_once(':')).find(|t| t.1 == i.key).and_then(|t| t.0.parse().ok()).ok_or(problem!(PickOne))?;
         let version = if out[4] >= 57 { 9 } else { 8 };
         let mut slot = i.stack.to_le_bytes().to_vec();
         slot.extend([version, 1]);

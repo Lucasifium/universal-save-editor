@@ -141,13 +141,13 @@ const KALOS: [&str; 8] = ["Bug", "Cliff", "Rumble", "Plant", "Voltage", "Fairy",
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Generation VI/VII Pokémon save".into());
+        return Err(problem!(OtherFile, "not a Generation VI/VII Pokémon save").into());
     }
     let game = Game::from_len(d.len()).unwrap();
     let g = game.gen();
     let bl = blocks(game);
     if bl.is_empty() {
-        return Err("unrecognised Pokémon save".into());
+        return Err(problem!(OtherFile, "unrecognised Pokémon save").into());
     }
     let at = |i: usize| bl[i].0;
     let (status, played, misc, party, boxlayout, items, boxes, box_count): (usize, usize, usize, usize, usize, usize, usize, usize) = match game {

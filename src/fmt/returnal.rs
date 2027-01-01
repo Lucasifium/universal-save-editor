@@ -109,7 +109,7 @@ fn suspended(d: &[u8], at: usize, b: &mut Builder<'_>) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (at, cycle) = start(d).ok_or("this isn't a Returnal save")?;
+    let (at, cycle) = start(d).ok_or(problem!(OtherFile, "this isn't a Returnal save"))?;
     let mut b = Builder::new(d);
     if cycle {
         suspended(d, at, &mut b);
@@ -117,7 +117,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         profile(d, at, &mut b);
     }
     if b.is_empty() {
-        return Err("the values were not found".into());
+        return Err(problem!(Missing, "the values were not found").into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
 }

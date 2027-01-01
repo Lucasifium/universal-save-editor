@@ -202,7 +202,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         sons_of_liberty(&mut b, &values, if first == 0x1590 { 0 } else { 8 });
         return Ok(b.finish(KIND_2, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")));
     }
-    let values = third(d).ok_or("not a Metal Gear Solid 2 or 3 save")?;
+    let values = third(d).ok_or(problem!(OtherFile, "not a Metal Gear Solid 2 or 3 save"))?;
     let mut b = Builder::new(&values);
     b.inside(d, put_third);
     snake_eater(&mut b, &values);

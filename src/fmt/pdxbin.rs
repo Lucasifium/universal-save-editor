@@ -959,11 +959,11 @@ struct BinBackend {
 impl BinBackend {
     fn encode(&self, leaf: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         use crate::tree::int_in;
-        let float = || v.as_f64().filter(|f| f.is_finite()).ok_or_else(|| "expected a number".to_string());
+        let float = || v.as_f64().filter(|f| f.is_finite()).ok_or_else(|| problem!(Number).to_string());
         let scaled = |div: f64, min: f64, max: f64| -> Result<f64, String> {
             let raw = (float()? * div).round();
             if raw < min || raw > max {
-                return Err("that number is too large for this value".into());
+                return Err(problem!(OutOfRange).into());
             }
             Ok(raw)
         };
@@ -977,26 +977,26 @@ impl BinBackend {
             Kind::Ieee => {
                 let f = float()? as f32;
                 if !f.is_finite() {
-                    return Err("that number is too large for this value".into());
+                    return Err(problem!(OutOfRange).into());
                 }
                 f.to_le_bytes().to_vec()
             }
             Kind::Fixed { div } => (scaled(div, -9.0e18, 9.0e18)? as i64).to_le_bytes().to_vec(),
             Kind::Fixed5 => fixed5_encode(scaled(100_000.0, -9.0e18, 9.0e18)? as i64),
-            Kind::Bool => vec![u8::from(v.as_bool().ok_or("tick or untick it")?)],
+            Kind::Bool => vec![u8::from(v.as_bool().ok_or(problem!(OnOff))?)],
             Kind::Date { hours } => {
                 let wanted = if hours { "a date like 1936.1.1.12 (year.month.day.hour)" } else { "a date like 1444.11.11 (year.month.day)" };
-                v.as_str().and_then(|s| date_value(s, hours)).ok_or_else(|| format!("expected {wanted}"))?.to_le_bytes().to_vec()
+                v.as_str().and_then(|s| date_value(s, hours)).ok_or_else(|| problem!(Layout, fmt "expected {wanted}"))?.to_le_bytes().to_vec()
             }
             Kind::Str => {
-                let s = v.as_str().ok_or("expected text")?;
+                let s = v.as_str().ok_or(problem!(Text))?;
                 let bytes: Vec<u8> = if self.utf8 {
                     s.as_bytes().to_vec()
                 } else {
-                    s.chars().map(|c| super::bethesda_cp1252_encode(c).ok_or_else(|| format!("this save can't hold the character {c:?}"))).collect::<Result<_, _>>()?
+                    s.chars().map(|c| super::bethesda_cp1252_encode(c).ok_or_else(|| problem!(Letters, fmt "this save can't hold the character {c:?}"))).collect::<Result<_, _>>()?
                 };
                 if bytes.len() > u16::MAX as usize {
-                    return Err("that text is too long".into());
+                    return Err(problem!(TextTooLong, "that text is too long").into());
                 }
                 let mut out = (bytes.len() as u16).to_le_bytes().to_vec();
                 out.extend(bytes);
@@ -1025,8 +1025,8 @@ impl Backend for BinBackend {
         }
         out.extend_from_slice(&self.data[at..]);
         if let (Some((field, _)), true) = (self.meta, meta_delta != 0) {
-            let old = std::str::from_utf8(&out[field..field + 8]).ok().and_then(|h| i64::from_str_radix(h, 16).ok()).ok_or("the save's header can't be read")?;
-            let len = u32::try_from(old + meta_delta).map_err(|_| "the save's header can't be read")?;
+            let old = std::str::from_utf8(&out[field..field + 8]).ok().and_then(|h| i64::from_str_radix(h, 16).ok()).ok_or(problem!(Damaged, "the save's header can't be read"))?;
+            let len = u32::try_from(old + meta_delta).map_err(|_| problem!(Damaged, "the save's header can't be read"))?;
             out[field..field + 8].copy_from_slice(format!("{len:08x}").as_bytes());
         }
         Ok(out)
@@ -1248,7 +1248,7 @@ fn parse_full(d: &[u8], game: Game, lookup: &[String], side: &[u8]) -> Result<Tr
     let mut b = Builder { d, pos: start, fl, names: &names, lookup, leaves: vec![], leaf_ptrs: vec![], editable: PtrMap::new(), focus, near: vec![], budget: SECTION_BUDGET, depth: 0, unnamed: 0, named: 0, bad: false };
     let mut view = b.block("", true);
     if b.bad || view.as_object().is_none_or(|m| m.len() < 2) {
-        return Err("not a Paradox binary save".into());
+        return Err(problem!(OtherFile, "not a Paradox binary save").into());
     }
     let traits = super::pdx::Traits::add(found, &nav, &mut view, &mut b.editable, |editable, ptr, (start, end), i| {
         super::pdx::add_leaf(editable, &mut b.leaf_ptrs, ptr, b.leaves.len());

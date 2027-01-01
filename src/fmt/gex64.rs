@@ -110,7 +110,7 @@ fn count(s: &[u8], bits: impl Iterator<Item = (usize, u32)>) -> i64 {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = decoded(d).ok_or("not a Gex 64 save")?;
+    let inner = decoded(d).ok_or(problem!(OtherFile, "not a Gex 64 save"))?;
     let mut b = Builder::new(&inner);
     b.inside(d, put);
     b.big_endian = true;

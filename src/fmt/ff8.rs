@@ -28,7 +28,7 @@ fn ids(list: &[(u8, &str)]) -> Vec<(String, u64)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Final Fantasy VIII save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy VIII save").into());
     }
     let mut b = Builder::new(d);
     let items = ids(ITEMS);

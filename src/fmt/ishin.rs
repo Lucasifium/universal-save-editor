@@ -281,7 +281,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Like a Dragon: Ishin! save".into());
+        return Err(problem!(OtherFile, "not a Like a Dragon: Ishin! save").into());
     }
     let mut b = Builder::new(d);
     for (name, at) in EXPERIENCE {

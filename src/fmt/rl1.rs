@@ -256,7 +256,7 @@ fn spell_options() -> Vec<(String, u64)> {
 }
 
 pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = player(d).ok_or("not a Rogue Legacy character")?;
+    let p = player(d).ok_or(problem!(OtherFile, "not a Rogue Legacy character"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Character", "Gold"], p.gold, Kind::I32, 0, 2_000_000_000);
     b.ranged(&["Character", "Health"], p.health, Kind::I32, 0, 1_000_000);
@@ -325,7 +325,7 @@ pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
 
 pub fn parse_manor(d: &[u8]) -> Result<TreeDoc, String> {
     if !manor_ok(d) {
-        return Err("not a Rogue Legacy manor file".into());
+        return Err(problem!(OtherFile, "not a Rogue Legacy manor file").into());
     }
     let mut b = Builder::new(d);
     for (i, (name, max)) in SKILLS.iter().enumerate() {

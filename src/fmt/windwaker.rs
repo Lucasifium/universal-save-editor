@@ -64,7 +64,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Wind Waker save".into());
+        return Err(problem!(OtherFile, "not a Wind Waker save").into());
     }
     let mut b = Builder::new(d);
     for k in (0..3).filter(|&k| used(d, k) && good(d, k)) {

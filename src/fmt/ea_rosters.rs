@@ -251,10 +251,10 @@ fn fix(d: &mut Vec<u8>) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (game, _, db) = open(d).ok_or("not one of these saves")?;
+    let (game, _, db) = open(d).ok_or(problem!(OtherFile, "not one of these saves"))?;
     let mut b = Builder::new(d);
     b.big_endian = db.big;
-    let table = |n: &[u8; 4]| db.table(n).ok_or("a table is missing");
+    let table = |n: &[u8; 4]| db.table(n).ok_or(problem!(Missing, "a table is missing"));
     let who = |t: &Table, i: usize| [t.text(d, i, "PFNA"), t.text(d, i, "PLNA")].join(" ").trim().to_string();
     let mut seen = vec![];
     if game != Game::Ncaa {
@@ -265,14 +265,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let money = table(b"CHIN")?;
         if money.count > 0 {
             // The highest amount the game's own counter has been set to by cheat codes.
-            money.number(&mut b, &["Team"], 0, ("Development points", "CIDP", 0, 0, 99_999_999)).ok_or("no points")?;
+            money.number(&mut b, &["Team"], 0, ("Development points", "CIDP", 0, 0, 99_999_999)).ok_or(problem!(Missing, "no points"))?;
         }
         let second = game == Game::Street2;
         if second {
             let story = table(b"SDAT")?;
             if story.count > 0 {
                 // The "Max DEV Points" of the published cheat codes.
-                story.number(&mut b, &["Team"], 0, ("Story development points", "DEVP", 0, 0, 99_999_999)).ok_or("no story points")?;
+                story.number(&mut b, &["Team"], 0, ("Story development points", "DEVP", 0, 0, 99_999_999)).ok_or(problem!(Missing, "no story points"))?;
             }
         }
         let teams: &[(&str, &[u8; 4])] = if second { &[("Players", b"CRPY"), ("Story players", b"STPY")] } else { &[("Players", b"CRPY")] };
@@ -282,7 +282,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             for i in 0..players.count {
                 let name = unique(&mut seen, &who(players, i));
                 for c in &STREET[..if second { 10 } else { 11 }] {
-                    players.number(&mut b, &[title, &name], i, *c).ok_or("an unknown player layout")?;
+                    players.number(&mut b, &[title, &name], i, *c).ok_or(problem!(Layout, "an unknown player layout"))?;
                 }
             }
         }
@@ -291,7 +291,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let players = table(b"PLAY")?;
     let position = players.field("PPOS").and_then(|f| Some((players.place(0, f, db.big)?, f.width)))
         .filter(|((_, shift), width)| *shift < 32 && (1..32).contains(width))
-        .ok_or("no positions")?;
+        .ok_or(problem!(Missing, "no positions"))?;
     let code = |i: usize| {
         let ((at, shift), width) = position;
         super::bytes::le32(d, at + i * players.length) >> shift & ((1 << width) - 1)
@@ -308,7 +308,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for i in rows {
             let name = unique(&mut seen, &who(players, i));
             for c in columns.iter().chain(&COMMON) {
-                players.number(&mut b, &[title, &name], i, *c).ok_or("an unknown player layout")?;
+                players.number(&mut b, &[title, &name], i, *c).ok_or(problem!(Layout, "an unknown player layout"))?;
             }
         }
     }

@@ -158,7 +158,7 @@ pub fn compress(data: &[u8], flags: u8, frame: bool) -> Result<Vec<u8>, String> 
         }
         2 => lz4_flex::block::compress(data),
         3 => zstd::encode_all(data, if level == 0x40 { 9 } else { 3 }).map_err(io)?,
-        m => return Err(format!("unknown compression method {m}")),
+        m => return Err(problem!(Layout, fmt "unknown compression method {m}")),
     })
 }
 
@@ -212,7 +212,7 @@ impl Package {
             let new = replace.iter().find(|(k, _)| k.eq_ignore_ascii_case(&e.name)).map(|(_, v)| v);
             let plain = match new {
                 Some(v) => v.clone(),
-                None => self.file(d, e).ok_or(format!("{} doesn't unpack", e.name))?,
+                None => self.file(d, e).ok_or(problem!(Unpack, fmt "{} doesn't unpack", e.name))?,
             };
             let disk = match new {
                 Some(v) if v.is_empty() => vec![],
@@ -258,7 +258,7 @@ impl Package {
                     raw[288..292].copy_from_slice(&crc().to_le_bytes());
                 }
                 _ => {
-                    let at = u32::try_from(at).map_err(|_| "the package is too big for its format")?;
+                    let at = u32::try_from(at).map_err(|_| problem!(WontFit))?;
                     raw[256..260].copy_from_slice(&at.to_le_bytes());
                     raw[260..264].copy_from_slice(&(n as u32).to_le_bytes());
                     raw[264..268].copy_from_slice(&(size as u32).to_le_bytes());

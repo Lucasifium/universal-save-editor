@@ -33,7 +33,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Sword and Fairy 4 save.".into());
+        return Err(problem!(OtherFile, "Not a Sword and Fairy 4 save").into());
     }
     let mut b = Builder::new(d);
     if let Some(at) = find_bytes(d, b"\x05\0\0\0money").map(|at| at + 9) {
@@ -66,7 +66,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("No heroes in this save.".into());
+        return Err(problem!(NoPlayer, "No heroes in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

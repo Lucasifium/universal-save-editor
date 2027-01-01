@@ -274,7 +274,7 @@ impl Rules for Slots {
         let Some((slot, n)) = ptr.strip_suffix("/Count").zip(v.as_i64()) else { return Ok(()) };
         match self.range(slot, view) {
             Some((_, 0)) if n > 0 => Err(tx("Choose an item for this slot before its count").into()),
-            Some((lo, hi)) if n < lo || n > hi => Err(format!("must be between {lo} and {hi}")),
+            Some((lo, hi)) if n < lo || n > hi => Err(format!("this must be a number from {lo} to {hi}")),
             _ => Ok(()),
         }
     }

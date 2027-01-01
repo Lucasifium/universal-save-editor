@@ -425,7 +425,7 @@ pub fn close(kind: Kind, plain: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
         Kind::WoLong | Kind::FatalFrame2 => {
             let room = &mut p[kind.json_at()..];
             if data.len() > room.len() {
-                return Err(format!("the edited data is {} bytes longer than this save has room for", data.len() - room.len()));
+                return Err(problem!(WontFit, fmt "the edited data is {} bytes longer than this save has room for", data.len() - room.len()));
             }
             room.fill(0);
             room[..data.len()].copy_from_slice(data);
@@ -434,14 +434,14 @@ pub fn close(kind: Kind, plain: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
         }
         Kind::Nioh | Kind::Nioh3 => {
             if data.len() != p.len() - kind.header() {
-                return Err("this save's data can't change size".into());
+                return Err(problem!(SameSize, "this save's data can't change size").into());
             }
             p[kind.header()..].copy_from_slice(data);
             nioh_encrypt(kind, &mut p);
         }
         Kind::StrangerOfParadise => {
             if data.len() != p.len() - 0x100 {
-                return Err("this save's data can't change size".into());
+                return Err(problem!(SameSize, "this save's data can't change size").into());
             }
             p[0x100..].copy_from_slice(data);
             let (k, iv) = sop_key();

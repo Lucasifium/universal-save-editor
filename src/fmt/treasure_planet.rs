@@ -24,14 +24,14 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn write(d: &mut Vec<u8>, changed: &[(Arc<str>, String)]) -> Result<(), String> {
     for (_, n) in changed {
-        let (at, _) = points(d).ok_or("the save has no victory points")?;
+        let (at, _) = points(d).ok_or(problem!(Lost, "the save has no victory points"))?;
         d.splice(at, n.bytes());
     }
     Ok(())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, n) = points(d).ok_or("not a Treasure Planet save")?;
+    let (_, n) = points(d).ok_or(problem!(OtherFile, "not a Treasure Planet save"))?;
     let mut b = Builder::new(d);
     b.count(&["Victory points"], n.into(), 0, OPEN, "points".into());
     Ok(b.finish_with(KIND, Checksum::None, Some(write)))

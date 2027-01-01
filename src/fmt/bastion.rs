@@ -96,11 +96,11 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Bastion save".into());
+        return Err(problem!(OtherFile, "not a Bastion save").into());
     }
-    let all = counters(d).ok_or("the save's counters could not be read")?;
+    let all = counters(d).ok_or(problem!(Damaged, "the save's counters could not be read"))?;
     let find = |group: &str, name: &str| all.iter().find(|c| c.group == group && c.name == name);
-    let money = find("GENERAL", "MONEY").ok_or("this save has no fragments in it yet")?;
+    let money = find("GENERAL", "MONEY").ok_or(problem!(Missing, "this save has no fragments in it yet"))?;
 
     let mut b = Builder::new(d);
     b.ranged(&["The Kid", "Fragments"], money.at, Kind::I32, 0, MOST_FRAGMENTS);

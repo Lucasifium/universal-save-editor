@@ -217,11 +217,11 @@ impl RwBackend {
                 match v.as_str() {
                     Some("None") => String::new(),
                     Some(p) if self.passions.iter().any(|x| x == p) => format!("<passion>{p}</passion>"),
-                    _ => return Err("pick a passion from the list".into()),
+                    _ => return Err(problem!(PickOne).into()),
                 },
             ),
             Leaf::Float { start, end, min, max } => {
-                let n = v.as_f64().filter(|n| n.is_finite() && n >= min && n <= max).ok_or_else(|| format!("Enter a number from {min} to {max}."))?;
+                let n = v.as_f64().filter(|n| n.is_finite() && n >= min && n <= max).ok_or_else(|| format!("this must be a number from {min} to {max}"))?;
                 ((*start, *end), format!("{}", n as f32))
             }
             Leaf::Remove { rem } => match v.as_str() {
@@ -242,7 +242,7 @@ impl RwBackend {
                     }
                     (*def, t)
                 }
-                _ => return Err("pick a trait from the list".into()),
+                _ => return Err(problem!(PickOne).into()),
             },
         })
     }
@@ -381,7 +381,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         leaves.push(l);
     };
 
-    let (fid, fname) = player_faction(d).ok_or("no player faction found")?;
+    let (fid, fname) = player_faction(d).ok_or(problem!(NoPlayer, "no player faction found"))?;
     let mut colony = Map::new();
     colony.insert("Faction".into(), Value::from(fname.clone()));
     if let Some((v, _, _)) = child(d, "gameVersion", 0, d.len().min(4096)) {

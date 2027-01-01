@@ -245,7 +245,7 @@ fn fix(d: &mut Vec<u8>, old: &[u8]) {
 }
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
-    let d = open(save).ok_or("not a Blast Corps save")?;
+    let d = open(save).ok_or(problem!(OtherFile, "not a Blast Corps save"))?;
     let mut b = Builder::new(&d);
     b.inside(save, put_back);
     b.big_endian = true;

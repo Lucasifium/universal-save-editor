@@ -178,7 +178,7 @@ impl Backend for Bitser {
         for (i, v) in changes {
             let bytes = match v {
                 Value::Bool(b) => vec![248 + u8::from(*b)],
-                v => write_number(v).ok_or("expected a number")?,
+                v => write_number(v).ok_or(problem!(Number))?,
             };
             patches.add(self.places[*i].start, self.places[*i].end, bytes);
         }
@@ -190,8 +190,8 @@ impl Backend for Bitser {
         match v {
             Value::Bool(_) if tick => Ok(()),
             Value::Number(_) if !tick => Ok(()),
-            _ if tick => Err("must be true or false".into()),
-            _ => Err("must be a number".into()),
+            _ if tick => Err(problem!(OnOff).into()),
+            _ => Err(problem!(Number).into()),
         }
     }
 

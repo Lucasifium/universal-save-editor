@@ -22,7 +22,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a KKnD save".into());
+        return Err(problem!(OtherFile, "not a KKnD save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Oil credits", "Survivors"], 8, Kind::U32, 0, open_to(OIL_MOST));

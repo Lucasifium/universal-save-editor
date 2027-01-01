@@ -330,9 +330,9 @@ fn show(b: &mut Builder, group: &str, n: usize, e: &Entry, place: Option<&str>) 
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (raw, version) = player(d).ok_or("not an Enshrouded character")?;
-    let inner = body(raw).ok_or("the character can't be unpacked")?;
-    let c = character(&inner).filter(|_| matches!(version, 5 | 6)).ok_or("this version of the character isn't known")?;
+    let (raw, version) = player(d).ok_or(problem!(OtherFile, "not an Enshrouded character"))?;
+    let inner = body(raw).ok_or(problem!(Unpack, "the character can't be unpacked"))?;
+    let c = character(&inner).filter(|_| matches!(version, 5 | 6)).ok_or(problem!(Version, "this version of the character isn't known"))?;
     let mut b = Builder::new(&inner);
     b.info(&["Character", "Name"], name_of(d).unwrap_or_default());
     let level = i64::from(u32_at(&inner, LEVEL_AT).unwrap_or(0));
@@ -369,7 +369,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     const GONE: &str = "The character changed while saving.";
     for (slot, name) in chosen.iter().filter(|(_, n)| n != EMPTY) {
         let slot: u8 = slot.parse().map_err(|_| GONE)?;
-        let i = items().iter().find(|i| i.sort != b'x' && i.name == name).ok_or("Pick an item from the list.")?;
+        let i = items().iter().find(|i| i.sort != b'x' && i.name == name).ok_or(problem!(PickOne))?;
         let bags = character(out).and_then(|c| c.bags).ok_or(GONE)?;
         // The game leaves an entry with a count of 0 behind in some empty slots.
         let old = bags.main.iter().find(|e| e.slot == slot);

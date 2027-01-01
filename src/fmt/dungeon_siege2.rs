@@ -126,7 +126,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let members = load(d).ok_or("this save could not be read")?;
+    let members = load(d).ok_or(problem!(Damaged))?;
     let buf = ranks(&members);
     let mut b = Builder::new(&buf);
     for (i, m) in members.iter().enumerate() {

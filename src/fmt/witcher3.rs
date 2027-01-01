@@ -155,14 +155,14 @@ pub fn story_section(name: &str) -> Option<String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not Witcher 3 game data".into());
+        return Err(problem!(OtherFile, "not Witcher 3 game data").into());
     }
-    let nt = names(d).ok_or("the name table wasn't found")?;
+    let nt = names(d).ok_or(problem!(Missing, "the name table wasn't found"))?;
     let ix = |n: &str| nt.index(n).ok_or_else(|| format!("no \u{201C}{n}\u{201D} in this save"));
     let int32 = ix("Int32")?;
     let pair = |a: u16, b: u16| [a.to_le_bytes(), b.to_le_bytes()].concat();
-    let lm = find(&d[..nt.at], &pair(ix("levelManager")?, ix("handle:W3LevelManager")?)).ok_or("the player's level data wasn't found")?;
-    let lm_size = u32_at(d, lm + 4).ok_or("bad level data")?;
+    let lm = find(&d[..nt.at], &pair(ix("levelManager")?, ix("handle:W3LevelManager")?)).ok_or(problem!(Missing, "the player's level data wasn't found"))?;
+    let lm_size = u32_at(d, lm + 4).ok_or(problem!(Damaged, "bad level data"))?;
     let lm_end = (lm + 4).saturating_add(lm_size).min(nt.at);
     let block = &d[lm..lm_end];
     let mut b = Builder::new(d);
@@ -702,8 +702,8 @@ fn grow(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> 
     let mut new_cards: Vec<u32> = vec![];
     for (tag, v) in chosen {
         if let Some(name) = tag.strip_prefix("item:") {
-            let k = item_kinds().get(name).ok_or("unknown item")?;
-            let n: u16 = v.parse().map_err(|_| "bad item count")?;
+            let k = item_kinds().get(name).ok_or(problem!(NotInGame))?;
+            let n: u16 = v.parse().map_err(|_| problem!(Damaged, "bad item count"))?;
             if n > k.stack {
                 return Err(format!("a stack of {} holds {}", k.shown, k.stack));
             }
@@ -712,7 +712,7 @@ fn grow(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> 
             }
         } else if let Some(c) = tag.strip_prefix("card:") {
             if v == "Add" {
-                new_cards.push(c.parse().map_err(|_| "bad card")?);
+                new_cards.push(c.parse().map_err(|_| problem!(Damaged, "bad card"))?);
             }
         }
     }

@@ -72,7 +72,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = walk(d).ok_or("Not a complete Ghost Master save.")?;
+    let save = walk(d).ok_or(problem!(OtherFile, "Not a complete Ghost Master save"))?;
     let whole = |at: usize| u32_at(d, at).unwrap_or(0);
     let mut b = Builder::new(d);
     b.ranged(&["Player", tx("Gold plasm")], PLASM, Kind::F32, 0, MOST_PLASM as i64);

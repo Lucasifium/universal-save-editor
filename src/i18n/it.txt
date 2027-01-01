@@ -49468,9 +49468,6 @@ This is a Torchlight II character from an older version of the game (format 0x40
 Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
 = Hogwarts Legacy: il database del gioco è aperto qui (oro, esperienza, punti talento, inventario); viene riscritto com'era, non compresso.
 
-Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
-= Hogwarts Legacy tiene oro, esperienza e inventario in un database compresso.
-
 Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
 = Hogwarts Legacy: il database del gioco è estratto qui (oro, esperienza, punti talento, inventario); viene ricompresso con Oodle quando salvi.
 
@@ -86828,3 +86825,204 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = Altri pulsanti
+
+this must be a number
+= deve essere un numero
+
+this must be a whole number
+= deve essere un numero intero
+
+this must be a number from {0} to {1}
+= deve essere un numero da {0} a {1}
+
+this must be a whole number from {0} to {1}
+= deve essere un numero intero da {0} a {1}
+
+this can be {0} at most
+= il massimo è {0}
+
+this must be {0} or more
+= deve essere {0} o più
+
+this number is outside what the save can hold
+= questo numero è fuori da ciò che il salvataggio può contenere
+
+this must be text
+= deve essere testo
+
+this text is too long for the save
+= questo testo è troppo lungo per il salvataggio
+
+a name can have {0} letters at most
+= un nome può avere al massimo {0} lettere
+
+this text has letters or signs the save can't hold
+= questo testo contiene lettere o segni che il salvataggio non può contenere
+
+this can't be left empty
+= non può restare vuoto
+
+this can only be on or off
+= può essere solo attivo o disattivo
+
+pick one from the list
+= scegline uno dall'elenco
+
+the editor knows nothing by that name in this game. Pick one from the list
+= l'editor non conosce nulla con quel nome in questo gioco. Scegline uno dall'elenco
+
+this value can't be changed here
+= questo valore non può essere cambiato qui
+
+this value has to stay the same kind of value
+= questo valore deve restare dello stesso tipo
+
+this is in use. Take it off or put it away in the game first
+= è in uso. Prima toglilo o riponilo nel gioco
+
+this is already there. Change that one instead
+= c'è già. Modifica invece quello esistente
+
+this can't be added to this save
+= non può essere aggiunto a questo salvataggio
+
+this can't be removed here
+= non può essere rimosso qui
+
+this doesn't go in that place
+= non va in quel posto
+
+there is no room for this. Make some room in the game first
+= non c'è posto. Prima fai spazio nel gioco
+
+this part of the save can't grow or shrink
+= questa parte del salvataggio non può crescere né ridursi
+
+the editor can't find where this value goes in the save. Open the file again and try once more
+= l'editor non trova il posto di questo valore nel salvataggio. Riapri il file e riprova
+
+the changed save no longer fits in its file. Try a smaller change
+= il salvataggio modificato non entra più nel suo file. Prova una modifica più piccola
+
+the changed save didn't read back properly, so it wasn't used. Undo the last change and try again
+= il salvataggio modificato non è stato riletto correttamente, quindi non è stato usato. Annulla l'ultima modifica e riprova
+
+the changed save couldn't be packed again
+= non è stato possibile ricomprimere il salvataggio modificato
+
+the save can't be packed again without the compression library from one of your games
+= il salvataggio non può essere ricompresso senza la libreria di compressione di uno dei tuoi giochi
+
+the text isn't valid JSON
+= il testo non è JSON valido
+
+the save changed while it was open. Open it again
+= il salvataggio è cambiato mentre era aperto. Riaprilo
+
+this save is cut short or damaged. A backup or another slot may still open
+= questo salvataggio è troncato o danneggiato. Un backup o un altro slot potrebbe ancora aprirsi
+
+part of this save can't be read. A backup or another slot may still open
+= una parte di questo salvataggio non è leggibile. Un backup o un altro slot potrebbe ancora aprirsi
+
+this save's checksum is wrong, so it may be damaged. A backup or another slot may still open
+= il checksum di questo salvataggio è sbagliato, quindi potrebbe essere danneggiato. Un backup o un altro slot potrebbe ancora aprirsi
+
+this isn't the kind of save it looked like. Check that you picked the right file
+= non è il tipo di salvataggio che sembrava. Controlla di aver scelto il file giusto
+
+this save is from a version of the game the editor doesn't know
+= questo salvataggio viene da una versione del gioco che l'editor non conosce
+
+this save is laid out in a way the editor doesn't know
+= questo salvataggio è organizzato in un modo che l'editor non conosce
+
+this save needs the compression library from one of your games
+= questo salvataggio ha bisogno della libreria di compressione di uno dei tuoi giochi
+
+the packed data in this save can't be unpacked. A backup or another slot may still open
+= i dati compressi di questo salvataggio non si possono decomprimere. Un backup o un altro slot potrebbe ancora aprirsi
+
+this save couldn't be decrypted. Open it from its own folder, under the name the game gave it
+= non è stato possibile decifrare questo salvataggio. Aprilo dalla sua cartella, con il nome che gli ha dato il gioco
+
+some of the text in this save can't be read
+= parte del testo di questo salvataggio non è leggibile
+
+no player was found in this save. Play a little further, save and open it again
+= in questo salvataggio non è stato trovato nessun giocatore. Gioca ancora un po', salva e riaprilo
+
+something the editor looks for isn't in this save. A save from later in the game may have it
+= qualcosa che l'editor cerca non è in questo salvataggio. Un salvataggio più avanti nel gioco potrebbe averlo
+
+there is nothing to change in this save yet. A save from later in the game may have more
+= in questo salvataggio non c'è ancora nulla da cambiare. Un salvataggio più avanti nel gioco potrebbe avere di più
+
+this save is too big to open here
+= questo salvataggio è troppo grande per essere aperto qui
+
+Details: {0}
+= Dettagli: {0}
+
+This file couldn't be read as a {0} save.
+= Non è stato possibile leggere questo file come salvataggio di {0}.
+
+This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.
+= Non è stato possibile leggere questo file come salvataggio di {0}. Potrebbe essere danneggiato, essere altro che il gioco tiene lì o venire da una versione del gioco che l'editor non conosce. Ricerca valori può comunque trovare un numero che conosci.
+
+This save needs a file from one of your games
+= Questo salvataggio ha bisogno di un file di uno dei tuoi giochi
+
+The save is packed with a compression library that this program doesn't include, and no copy was found on this computer.
+= Il salvataggio è compresso con una libreria che questo programma non include, e su questo computer non ne è stata trovata nessuna copia.
+
+Many games install it in their own folder or in one below it. The file is called {0}, and the number in the name can be different. Choose the copy from a game you have installed.
+= Molti giochi la installano nella propria cartella o in una sottocartella. Il file si chiama {0}, e il numero nel nome può essere diverso. Scegli la copia di un gioco che hai installato.
+
+The save hasn't been changed.
+= Il salvataggio non è stato modificato.
+
+Choose the file
+= Scegli il file
+
+Choose the file…
+= Scegli il file…
+
+Open in the value editor anyway
+= Apri comunque nell'editor dei valori
+
+Shows the file's bytes as they are. What is packed inside can't be read there.
+= Mostra i byte del file così come sono. Ciò che è compresso all'interno lì non si può leggere.
+
+This save needs {0}
+= Questo salvataggio ha bisogno di {0}
+
+The game writes {0} together with this save and can't open one without the other. It isn't beside the save, or it belongs to another one.
+= Il gioco scrive {0} insieme a questo salvataggio e non può aprire l'uno senza l'altro. Il file non è accanto al salvataggio oppure appartiene a un altro.
+
+You find {0} in the folder this save came from. Copy it from there as well, then choose it here.
+= Trovi {0} nella cartella da cui viene questo salvataggio. Copialo anche da lì, poi sceglilo qui.
+
+That isn't the compression library. Its name has to start like the one shown.
+= Quella non è la libreria di compressione. Il nome deve iniziare come quello mostrato.
+
+That library can't be used on this computer. Pick the copy from another game.
+= Quella libreria non si può usare su questo computer. Scegli la copia di un altro gioco.
+
+{0} doesn't open this save. Pick the {1} that was in the same folder as the save.
+= {0} non apre questo salvataggio. Scegli il {1} che era nella stessa cartella del salvataggio.
+
+That library can't unpack this save. Pick the copy from another game.
+= Questa libreria non riesce a decomprimere il salvataggio. Scegli la copia di un altro gioco.
+
+This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.
+= Questo salvataggio è compresso con dati che fanno parte del gioco, e il gioco non è stato trovato su questo computer. Apri il salvataggio sul computer in cui è installato il gioco.
+
+The save is packed with data that is part of the game, and the game wasn't found on this computer.
+= Il salvataggio è compresso con dati che fanno parte del gioco, e il gioco non è stato trovato su questo computer.
+
+If the game is installed, choose {0} in its folder. The file is only read, never changed.
+= Se il gioco è installato, scegli {0} nella sua cartella. Il file viene solo letto, mai modificato.
+
+{0} doesn't open this save. Pick {1} from the folder of the game that wrote it.
+= {0} non apre questo salvataggio. Scegli {1} nella cartella del gioco che lo ha scritto.

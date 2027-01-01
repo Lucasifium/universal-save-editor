@@ -91,7 +91,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let plain = open(d).ok_or("not a Pokémon Quest save")?;
+    let plain = open(d).ok_or(problem!(OtherFile, "not a Pokémon Quest save"))?;
     let mut b = Builder::new(&plain);
     b.inside(d, put);
     let root = |n: usize| field(&plain, HEAD, n);

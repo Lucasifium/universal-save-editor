@@ -61,7 +61,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let block = player(d).ok_or("This level save has no player in it.")?;
+    let block = player(d).ok_or(problem!(NoPlayer, "This level save has no player in it"))?;
     let get = |name: &str| value(d, &block, name);
     let number = |name: &str| get(name).and_then(|r| std::str::from_utf8(&d[r]).ok()?.parse::<f64>().ok());
     let line_end = if d[..block.end].ends_with(b"\r\n") { "\r\n" } else { "\n" };

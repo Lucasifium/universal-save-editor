@@ -145,7 +145,7 @@ fn items(p: &mut P, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, Str
         let at = child(ptr, &i.to_string());
         let class = p.fstring()?;
         if !class.starts_with('/') {
-            return Err("not an item".into());
+            return Err(problem!(NotInGame).into());
         }
         let mut m = Map::new();
         m.insert("Class".into(), class.into());
@@ -162,7 +162,7 @@ fn items(p: &mut P, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, Str
         out.push(Value::Object(m));
     }
     if p.pos != end {
-        return Err("more after the items".into());
+        return Err(problem!(Damaged, "more after the items").into());
     }
     Ok(Value::Array(out))
 }
@@ -245,10 +245,10 @@ impl Rules for Steps {
     }
     fn check(&self, ptr: &str, v: &Value, _: &Value) -> Result<(), String> {
         if ptr.starts_with("/ObjectsRecord/") && ptr.ends_with("/Class") {
-            return Err("can't be changed".into());
+            return Err(problem!(Fixed).into());
         }
         match ptr.starts_with("/Modules/") && v.as_f64().is_some_and(|n| n.fract() != 0.0) {
-            true => Err("must be a whole number".into()),
+            true => Err(problem!(Whole).into()),
             false => Ok(()),
         }
     }

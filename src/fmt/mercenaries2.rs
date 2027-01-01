@@ -41,7 +41,7 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
     let z = zlib(text, 9);
     let mut out = old.to_vec();
-    out.get_mut(PACKED..PACKED + z.len()).ok_or("The save is too big")?.copy_from_slice(&z);
+    out.get_mut(PACKED..PACKED + z.len()).ok_or(problem!(WontFit))?.copy_from_slice(&z);
     out[SIZES..SIZES + 4].copy_from_slice(&(z.len() as u32).to_be_bytes());
     out[SIZES + 4..PACKED].copy_from_slice(&(text.len() as u32).to_be_bytes());
     if let (Some(was), Some(now)) = (open(old).and_then(|t| parse(&t)), parse(text)) {

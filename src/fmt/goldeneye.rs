@@ -41,7 +41,7 @@ fn record(d: &[u8], slot: usize) -> Option<usize> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a GoldenEye 007 save".into());
+        return Err(problem!(OtherFile, "not a GoldenEye 007 save").into());
     }
     let mut b = Builder::new(d);
     b.big_endian = true;
@@ -81,7 +81,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Slots in use"], used);
     if used == 0 {
-        return Err("no GoldenEye 007 slot has a mission time yet".into());
+        return Err(problem!(Missing, "no GoldenEye 007 slot has a mission time yet").into());
     }
     Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Times are in seconds; 0 means the mission is not done and 1023 means it was skipped.")))
 }

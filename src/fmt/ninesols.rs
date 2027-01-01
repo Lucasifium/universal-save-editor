@@ -85,7 +85,7 @@ fn str_bytes(t: &str, at_least: u8) -> Vec<u8> {
 }
 
 fn int_bytes(fmt: u8, n: i128) -> Result<Vec<u8>, String> {
-    let range = |lo: i128, hi: i128| if n < lo || n > hi { Err(format!("this number must be between {lo} and {hi}")) } else { Ok(()) };
+    let range = |lo: i128, hi: i128| if n < lo || n > hi { Err(format!("this must be a number from {lo} to {hi}")) } else { Ok(()) };
     Ok(match fmt {
         0x00..=0x7f | 0xe0..=0xff => {
             // A fixint holds only -32..=127; widen the way the game does for larger values.
@@ -135,28 +135,28 @@ fn int_bytes(fmt: u8, n: i128) -> Result<Vec<u8>, String> {
 
 fn pack_bytes(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
     Ok(match kind {
-        Kind::Bool => vec![if v.as_bool().ok_or("must be on/off")? { 0xc3 } else { 0xc2 }],
+        Kind::Bool => vec![if v.as_bool().ok_or(problem!(OnOff))? { 0xc3 } else { 0xc2 }],
         Kind::Int(f) => int_bytes(f, int_in(v, i64::MIN as i128, u64::MAX as i128, "this number")?)?,
-        Kind::F32 => [&[0xca][..], &(v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")? as f32).to_be_bytes()].concat(),
-        Kind::F64 => [&[0xcb][..], &v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?.to_be_bytes()].concat(),
-        Kind::Str => str_bytes(v.as_str().ok_or("must be text")?, 0xd9),
+        Kind::F32 => [&[0xca][..], &(v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))? as f32).to_be_bytes()].concat(),
+        Kind::F64 => [&[0xcb][..], &v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?.to_be_bytes()].concat(),
+        Kind::Str => str_bytes(v.as_str().ok_or(problem!(Text))?, 0xd9),
     })
 }
 
 fn convert_head(orig: &Value, v: &Value) -> Result<Value, String> {
     Ok(match orig {
-        Value::Bool(_) => Value::Bool(v.as_bool().ok_or("must be on/off")?),
-        Value::String(_) => Value::String(v.as_str().ok_or("must be text")?.to_string()),
+        Value::Bool(_) => Value::Bool(v.as_bool().ok_or(problem!(OnOff))?),
+        Value::String(_) => Value::String(v.as_str().ok_or(problem!(Text))?.to_string()),
         Value::Number(n) => {
             if n.is_f64() || n.to_string().contains(['.', 'e', 'E']) {
-                let f = v.as_f64().filter(|f| f.is_finite()).ok_or("must be a number")?;
+                let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
                 num(f)
             } else {
                 let i = int_in(v, i32::MIN as i128, i32::MAX as i128, "this number")?;
                 Value::from(i as i64)
             }
         }
-        _ => return Err("this value can't be edited".into()),
+        _ => return Err(problem!(Fixed).into()),
     })
 }
 
@@ -169,10 +169,10 @@ impl Backend for NineSolsBackend {
         let mut head_changed = false;
         let mut p = Patches::default();
         for (id, v) in changes {
-            match self.targets.get(*id).ok_or("couldn't locate an edited value")? {
+            match self.targets.get(*id).ok_or(problem!(Lost, "couldn't locate an edited value"))? {
                 Target::Pack { start, end, kind } => p.add(*start, *end, pack_bytes(*kind, v)?),
                 Target::Head(path) => {
-                    let slot = head_mut(&mut head, path).ok_or("couldn't locate an edited value")?;
+                    let slot = head_mut(&mut head, path).ok_or(problem!(Lost, "couldn't locate an edited value"))?;
                     *slot = convert_head(slot, v)?;
                     head_changed = true;
                 }
@@ -187,11 +187,11 @@ impl Backend for NineSolsBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        match self.targets.get(leaf).ok_or("missing value")? {
+        match self.targets.get(leaf).ok_or(problem!(Lost, "missing value"))? {
             Target::Pack { kind, .. } => pack_bytes(*kind, v).map(|_| ()),
             Target::Head(p) => {
                 let mut h = self.head.clone();
-                convert_head(head_mut(&mut h, p).ok_or("missing value")?, v).map(|_| ())
+                convert_head(head_mut(&mut h, p).ok_or(problem!(Lost, "missing value"))?, v).map(|_| ())
             }
         }
     }
@@ -227,7 +227,7 @@ struct Walk<'a> {
 
 impl Walk<'_> {
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or("the save ends early")?;
+        let end = self.pos.checked_add(n).filter(|e| *e <= self.d.len()).ok_or(problem!(CutOff))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -243,13 +243,13 @@ impl Walk<'_> {
     }
 
     fn text(&mut self, len: usize) -> Result<String, String> {
-        String::from_utf8(self.take(len)?.to_vec()).map_err(|_| "text isn't UTF-8".to_string())
+        String::from_utf8(self.take(len)?.to_vec()).map_err(|_| problem!(Encoding, "text isn't UTF-8").to_string())
     }
 
     fn value(&mut self, ptr: &str) -> Result<Value, String> {
         self.depth += 1;
         if self.depth > 64 {
-            return Err("nested too deeply".into());
+            return Err(problem!(Layout, "nested too deeply").into());
         }
         let start = self.pos;
         let f = self.take(1)?[0];
@@ -325,7 +325,7 @@ impl Walk<'_> {
                 } as usize;
                 let mut out = Map::new();
                 for _ in 0..n {
-                    let kf = *self.d.get(self.pos).ok_or("the save ends early")?;
+                    let kf = *self.d.get(self.pos).ok_or(problem!(CutOff))?;
                     if !matches!(kf, 0xa0..=0xbf | 0xd9..=0xdb) {
                         return Err("a key isn't text".into());
                     }
@@ -403,7 +403,7 @@ const MIRRORED: [(&str, &str); 5] = [
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Nine Sols save".into());
+        return Err(problem!(OtherFile, "not a Nine Sols save").into());
     }
     let mut w = Walk { d, pos: 1, targets: vec![], editable: HashMap::new(), depth: 0 };
     let ver = w.value("/version")?;
@@ -421,13 +421,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let head_end = w.pos;
     let head: Value = serde_json::from_str(&text).map_err(|e| e.to_string())?;
     if !head.is_object() || serde_json::to_string(&head).map_err(|e| e.to_string())? != text {
-        return Err("the slot summary doesn't read back as the same text".into());
+        return Err(problem!(Reread, "the slot summary doesn't read back as the same text").into());
     }
     // The game picks how to read the file by it.
     w.editable.remove("/version");
     let flags = w.value("/flags")?;
     if w.pos != d.len() || !flags.is_object() {
-        return Err("not a Nine Sols save".into());
+        return Err(problem!(OtherFile, "not a Nine Sols save").into());
     }
     // Leaves found so far belong to the version and the flags; the summary's come after them.
     let mut hw = HeadWalk { targets: std::mem::take(&mut w.targets), editable: std::mem::take(&mut w.editable) };
