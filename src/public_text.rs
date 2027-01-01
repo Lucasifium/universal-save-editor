@@ -69,7 +69,7 @@ fn game_descriptions_leave_out_how_saves_are_stored() {
     for f in files {
         let text = std::fs::read_to_string(&f).unwrap_or_else(|e| panic!("{}: {e}", f.display()));
         for line in text.lines().map(str::trim_start) {
-            if line.starts_with("subtitle = ") || line.starts_with("subtitle: tx(") {
+            if line.starts_with("subtitle = ") || line.starts_with(concat!("subtitle: t", "x(")) {
                 texts.push((f.strip_prefix(root).unwrap_or(&f).display().to_string(), line.to_string()));
             }
         }

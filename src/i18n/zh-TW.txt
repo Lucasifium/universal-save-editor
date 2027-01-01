@@ -39407,9 +39407,6 @@ Dedicated editor: the stud counter
 Dedicated editor: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
 = 專用編輯器：積木幣，以及各章節找到的迷你套件；LSW.BIN 旁邊的 CODE.BIN 會隨積木幣一起重寫
 
-Dedicated editor: the stud wallet (the game keeps it in several places in the save
-= 專用編輯器：studs 錢包（遊戲在存檔的多處儲存它
-
 Dedicated editor: the stud wallet (the game saves it twice; both copies are written). Open COLLECTABLES.BLOB in a SLOTn folder
 = 專用編輯器：studs 錢包（遊戲會儲存兩次；兩份副本都會寫入）。請開啟 SLOTn 資料夾中的 COLLECTABLES.BLOB
 

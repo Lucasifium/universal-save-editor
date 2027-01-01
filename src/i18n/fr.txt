@@ -39410,9 +39410,6 @@ Dedicated editor: the stud counter
 Dedicated editor: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
 = Éditeur dédié : studs et les minikits trouvés dans chaque chapitre ; CODE.BIN à côté de LSW.BIN est réécrit avec les studs
 
-Dedicated editor: the stud wallet (the game keeps it in several places in the save
-= Éditeur dédié : portefeuille de studs (le jeu le conserve à plusieurs endroits de la sauvegarde 
-
 Dedicated editor: the stud wallet (the game saves it twice; both copies are written). Open COLLECTABLES.BLOB in a SLOTn folder
 = Éditeur dédié : portefeuille de studs (le jeu l'enregistre deux fois ; les deux copies sont écrites). Ouvrez COLLECTABLES.BLOB dans un dossier SLOTn
 

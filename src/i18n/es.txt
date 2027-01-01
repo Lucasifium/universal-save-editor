@@ -39413,9 +39413,6 @@ Dedicated editor: the stud counter
 Dedicated editor: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
 = Editor dedicado: studs y los minikits encontrados en cada capítulo; CODE.BIN, junto a LSW.BIN, se reescribe con los studs
 
-Dedicated editor: the stud wallet (the game keeps it in several places in the save
-= Editor dedicado: la cartera de studs (el juego la guarda en varios sitios de la partida
-
 Dedicated editor: the stud wallet (the game saves it twice; both copies are written). Open COLLECTABLES.BLOB in a SLOTn folder
 = Editor dedicado: la cartera de studs (el juego la guarda dos veces; se escriben ambas copias). Abre COLLECTABLES.BLOB en una carpeta SLOTn
 
@@ -72155,7 +72152,7 @@ Chitose
 = Chitose
 
 CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A few of these files can only be viewed. Close the game first.
-= CommanderSlot000.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Los agentes de tu comisaría: rasgo, misiones, años de servicio y estrés. El estrés va de 0 a 1 y solo está en el archivo para los agentes que lo tienen. Algunos de estos archivos solo se pueden ver. Un archivo con la suma de comprobación del juego solo se puede ver. Cierra primero el juego.
+= CommanderSlot000.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Los agentes de tu comisaría: rasgo, misiones, años de servicio y estrés. El estrés va de 0 a 1 y solo está en el archivo para los agentes que lo tienen. Algunos de estos archivos solo se pueden ver. Cierra primero el juego.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, recorrido {0}

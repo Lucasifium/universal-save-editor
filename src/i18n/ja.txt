@@ -38829,10 +38829,10 @@ Dedicated editor: Ezio's florins, smoke bombs, throwing knives, poison and bulle
 = 専用エディター: Ezio の florins、煙幕弾、投げナイフ、毒、弾丸。
 
 Dedicated editor: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50)
-= 専用エディター: Frank のレベル、PP、最大体力、スキル (すべてのスキルを習得するボタンとレベル 50 にするボタン付き)
+= 専用エディター: Frank のレベル、PP、最大体力、スキル (すべてのスキルを習得するボタンとレベル 50 にするボタン付き)ロード画面側のコピーも連動して更新されます
 
 Dedicated editor: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step
-= 専用エディター: Frank のレベル、PP、所持金、攻撃、スピード、体力、アイテムスロット、投擲の強化 (すべて最大にするボタン付き)。
+= 専用エディター: Frank のレベル、PP、所持金、攻撃、スピード、体力、アイテムスロット、投擲の強化 (すべて最大にするボタン付き)。ロード画面側のコピーも連動して更新されます
 
 Dedicated editor: Gil and play time. Each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats. Each Vision's awakening and mastery points. Item quantities with a Max consumables button (99 each, key items left alone). The artifacts you hold, switched on or off.
 = 専用エディター: Gil とプレイ時間、各キャラクターのレベル (経験値から算出して表示)、経験値、HP、MP、撃破した敵の数、ボーナスステータス、各 Vision の覚醒ポイントと熟練ポイント、アイテム数量 (消耗品を最大にするボタン付き。各 99、キーアイテムは変更しません)、所持しているアーティファクトのオン/オフ。
@@ -39273,13 +39273,13 @@ Dedicated editor: money. Every other value is in the Tree
 = 専用エディター: 所持金。その他の値はすべてツリーにあります
 
 Dedicated editor: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, for each save slot in KHIIFM_WW.png (the slots are the PlayStation 2 Final Mix saves)
-= 専用エディター: KHIIFM_WW.png 内の各セーブスロットのマニー、難易度、魔法レベル、各パーティメンバーのレベル、経験値、HP、MP、ボーナス、すべてのアイテムのストック (スロットは PlayStation 2 Final Mix のセーブで。)
+= 専用エディター: KHIIFM_WW.png 内の各セーブスロットのマニー、難易度、魔法レベル、各パーティメンバーのレベル、経験値、HP、MP、ボーナス、すべてのアイテムのストック (スロットは PlayStation 2 Final Mix のセーブ)
 
 Dedicated editor: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials. USA, Europe, Japanese and Final Mix saves
 = 専用エディター: マニー、難易度、魔法レベル、各パーティメンバーのレベル、経験値、HP、MP、ボーナス、すべてのアイテム、武器、防具、アクセサリー、キーアイテム、合成素材のストック。合成素材向けの「クラフト素材を最大に」ボタン付き。米国版、欧州版、日本版、Final Mix のセーブに対応
 
 Dedicated editor: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in KHFM_WW.png (the slots are the PlayStation 2 game's own saves)
-= 専用エディター: KHFM_WW.png 内の各セーブスロットのマニー、難易度、魔法レベル、10 人のパーティメンバーのレベル、経験値、HP、MP、AP、力、防御、武器、すべてのアイテムのストック (スロットは PlayStation 2 版ゲーム自身のセーブで。)
+= 専用エディター: KHFM_WW.png 内の各セーブスロットのマニー、難易度、魔法レベル、10 人のパーティメンバーのレベル、経験値、HP、MP、AP、力、防御、武器、すべてのアイテムのストック (スロットは PlayStation 2 版ゲーム自身のセーブ)
 
 Dedicated editor: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials (original and Final Mix saves)
 = 専用エディター: マニー、難易度、魔法レベル、10 人のパーティメンバーのレベル、経験値、HP、MP、AP、力、防御、武器、すべてのアイテム、武器、アクセサリー、キーアイテム、合成素材のストック。合成素材向けの「クラフト素材を最大に」ボタン付き (オリジナル版と Final Mix のセーブ)
@@ -39412,9 +39412,6 @@ Dedicated editor: the stud counter
 
 Dedicated editor: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
 = 専用エディター:スタッドと、各チャプターで見つけたミニキット。LSW.BIN の隣にある CODE.BIN もスタッドに合わせて書き直されます
-
-Dedicated editor: the stud wallet (the game keeps it in several places in the save
-= 専用エディター: スタッドウォレット (ゲームはセーブ内の複数の場所に保持しており、すべてに書き込みます。
 
 Dedicated editor: the stud wallet (the game saves it twice; both copies are written). Open COLLECTABLES.BLOB in a SLOTn folder
 = 専用エディター: スタッドウォレット (ゲームは 2 回保存するため、両方のコピーに書き込みます)。SLOTn フォルダー内の COLLECTABLES.BLOB を開いてください

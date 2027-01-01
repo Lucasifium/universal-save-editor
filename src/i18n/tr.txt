@@ -39264,13 +39264,13 @@ Dedicated editor: money. Every other value is in the Tree
 = Özel düzenleyici: para. Diğer tüm değerler Ağaç'ta
 
 Dedicated editor: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, for each save slot in KHIIFM_WW.png (the slots are the PlayStation 2 Final Mix saves)
-= KHIIFM_WW.png içindeki her kayıt yuvası için (yuvalar PlayStation 2 Final Mix kayıtlarıdır)
+= Özel düzenleyici: munny, zorluk, büyü seviyeleri, her ekip üyesinin seviyesi, deneyimi, HP'si, MP'si ve bonusları ile her eşyanın stoku; KHIIFM_WW.png içindeki her kayıt yuvası için (yuvalar PlayStation 2 Final Mix kayıtlarıdır)
 
 Dedicated editor: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials. USA, Europe, Japanese and Final Mix saves
 = Özel düzenleyici: munny, zorluk, büyü seviyeleri, her ekip üyesinin seviyesi, deneyimi, HP'si, MP'si ve bonusları ile her eşya, silah, zırh, aksesuar, anahtar eşya ve sentez malzemesinin stoku; sentez malzemeleri için Üretim malzemelerini en üste çıkar düğmesiyle. ABD, Avrupa, Japonya ve Final Mix kayıtları
 
 Dedicated editor: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in KHFM_WW.png (the slots are the PlayStation 2 game's own saves)
-= KHFM_WW.png içindeki her kayıt yuvası için (yuvalar PlayStation 2 oyununun kendi kayıtlarıdır)
+= Özel düzenleyici: munny, zorluk, büyü seviyeleri, on ekip üyesinin seviyesi, deneyimi, HP'si, MP'si, AP'si, gücü, savunması ve silahı ile her eşyanın stoku; KHFM_WW.png içindeki her kayıt yuvası için (yuvalar PlayStation 2 oyununun kendi kayıtlarıdır)
 
 Dedicated editor: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material, with a Max crafting materials button for the synthesis materials (original and Final Mix saves)
 = Özel düzenleyici: munny, zorluk, büyü seviyeleri, on ekip üyesinin seviyesi, deneyimi, HP'si, MP'si, AP'si, gücü, savunması ve silahı ile her eşya, silah, aksesuar, anahtar eşya ve sentez malzemesinin stoku; sentez malzemeleri için Üretim malzemelerini en üste çıkar düğmesiyle (orijinal ve Final Mix kayıtları)
@@ -39403,9 +39403,6 @@ Dedicated editor: the stud counter
 
 Dedicated editor: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
 = Özel düzenleyici: studs ve her bölümde bulunan mini kitler; LSW.BIN yanındaki CODE.BIN, studs ile birlikte yeniden yazılır
-
-Dedicated editor: the stud wallet (the game keeps it in several places in the save
-= Özel düzenleyici: stud cüzdanı (oyun bunu kayıtta birkaç yerde tutar
 
 Dedicated editor: the stud wallet (the game saves it twice; both copies are written). Open COLLECTABLES.BLOB in a SLOTn folder
 = Özel düzenleyici: stud cüzdanı (oyun bunu iki kez kaydeder; her iki kopya da yazılır). Bir SLOTn klasöründeki COLLECTABLES.BLOB dosyasını açın

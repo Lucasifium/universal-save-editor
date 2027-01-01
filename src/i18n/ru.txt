@@ -39404,9 +39404,6 @@ Dedicated editor: the stud counter
 Dedicated editor: studs, and the minikits found in each chapter; CODE.BIN beside LSW.BIN is rewritten with the studs
 = Отдельный редактор: studs и мини-наборы, найденные в каждой главе; CODE.BIN рядом с LSW.BIN перезаписывается вместе со studs
 
-Dedicated editor: the stud wallet (the game keeps it in several places in the save
-= Отдельный редактор: кошелёк шипов (игра хранит его в нескольких местах сохранения
-
 Dedicated editor: the stud wallet (the game saves it twice; both copies are written). Open COLLECTABLES.BLOB in a SLOTn folder
 = Отдельный редактор: кошелёк шипов (игра сохраняет его дважды; записываются обе копии). Откройте COLLECTABLES.BLOB в папке SLOTn
 
