@@ -417,7 +417,7 @@ pub(super) mod tests {
         }
 
         pub fn app(&self) -> App {
-            let mut app = App::with(&self.ctx, Settings::default(), false);
+            let mut app = App::with(&self.ctx, Settings::default());
             app.load(&self.path);
             assert!(app.doc.is_some(), "{}", app.status);
             app
@@ -563,7 +563,7 @@ pub(super) mod tests {
     #[test]
     fn unticked_bytes_are_put_back_too() {
         let f = Fixture::new("review-bytes", &[0u8, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]);
-        let mut app = App::with(&f.ctx, Settings::default(), false);
+        let mut app = App::with(&f.ctx, Settings::default());
         let bin = f.dir.join("save.bin");
         std::fs::rename(&f.path, &bin).unwrap();
         app.load(&bin);

@@ -43192,8 +43192,8 @@ Strategy
 Survival and crafting
 = Выживание и крафт
 
-The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= Значок рядом с каждой игрой показывает, насколько глубоко можно редактировать: Экран (отдельный экран), Значения (все значения по именам) или Hex (найдите известное число, затем измените его).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= Значком отмечены игры без отдельного редактора: Значения (все значения по именам) или Hex (найдите известное число, затем измените его).
 
 The most this field takes. Click to set it to {0}.
 = Максимум, который принимает это поле. Нажмите, чтобы установить {0}.
@@ -86735,3 +86735,18 @@ Legion 1
 
 Legion 2
 = Легион 2
+
+Something wrong with this editor?
+= Что-то не так с этим редактором?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= Открывает форму на GitHub, где уже указаны название игры и версия программы. Никакие данные о вашем сохранении или компьютере не отправляются.
+
+High contrast
+= Высокая контрастность
+
+White text on black, with brighter edges around buttons and boxes.
+= Белый текст на чёрном фоне, с более яркими границами кнопок и полей.
+
+More buttons
+= Другие кнопки

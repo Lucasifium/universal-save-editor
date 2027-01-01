@@ -43197,8 +43197,8 @@ How this works
 Click a save to open it. Nothing is written until you save, and the file on disk is backed up first.
 = Haz clic en una partida para abrirla. No se escribe nada hasta que guardes, y antes se hace una copia de seguridad del archivo en disco.
 
-The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= La etiqueta junto a cada juego indica hasta dónde llega la edición: Pantalla (una pantalla propia), Valores (cada valor por nombre) o Hex (busca un número que conozcas y cámbialo).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= Una etiqueta señala los juegos sin editor propio: Valores (cada valor por nombre) o Hex (busca un número que conozcas y cámbialo).
 
 Look through all the usual places on this computer again, for games added since.
 = Volver a buscar en todos los sitios habituales de este equipo, por si hay juegos nuevos.
@@ -86737,3 +86737,18 @@ Legion 1
 
 Legion 2
 = Legión 2
+
+Something wrong with this editor?
+= ¿Algo va mal en este editor?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= Abre un formulario en GitHub con el nombre del juego y la versión del programa ya rellenados. No se envía nada sobre tu partida ni tu equipo.
+
+High contrast
+= Alto contraste
+
+White text on black, with brighter edges around buttons and boxes.
+= Texto blanco sobre negro, con bordes más claros en botones y cuadros.
+
+More buttons
+= Más botones

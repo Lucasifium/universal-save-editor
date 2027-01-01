@@ -11,6 +11,9 @@ pub const SITE: &str = "https://universalsaveeditor.com/";
 pub(super) const DISCUSSIONS: &str = "https://github.com/Lucasifium/universal-save-editor/discussions";
 pub const REPO: &str = "https://github.com/Lucasifium/universal-save-editor";
 
+pub(super) const EDITOR_WRONG: &str = tx("Something wrong with this editor?");
+pub(super) const EDITOR_WRONG_HINT: &str = tx("Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.");
+
 #[derive(Clone, Copy, PartialEq, Eq)]
 pub enum Window {
     Shortcuts,
@@ -69,6 +72,12 @@ pub fn report_url(kind: Option<&str>) -> String {
     u
 }
 
+/// The same form for something wrong in a game's own editor: only the game and the version are
+/// filled in.
+pub fn editor_report_url(game: &str) -> String {
+    format!("{REPO}/issues/new?template=save-problem.yml&version={}&game={}", enc(env!("CARGO_PKG_VERSION")), enc(game))
+}
+
 pub fn request_url() -> String {
     format!("{REPO}/issues/new?template=request-a-game.yml")
 }
@@ -78,27 +87,48 @@ pub(super) fn open_url(ctx: &egui::Context, url: &str) {
 }
 
 impl App {
-    /// Dark / Light / Same as the system, in Preferences and the View menu. Returns whether
-    /// the choice changed (the theme is applied at once).
+    /// The themes, in Preferences and the View menu. Returns whether the choice changed (the
+    /// theme is applied at once).
     pub(super) fn theme_choice(&mut self, ui: &mut egui::Ui) -> bool {
-        let s = &mut self.settings;
-        let now = (s.follow_system, s.dark);
+        use theme::Choice;
+        let now = self.settings.theme();
         let mut pick = now;
-        if ui.radio(!s.follow_system && s.dark, tr("Dark")).clicked() {
-            pick = (false, true);
+        for (choice, name, hint) in [
+            (Choice::Dark, tr("Dark"), None),
+            (Choice::Light, tr("Light"), None),
+            (Choice::Contrast, tr("High contrast"), Some(tr("White text on black, with brighter edges around buttons and boxes."))),
+            (Choice::System, tr("Same as the system"), Some(tr("Dark or light as your system is set, changing with it."))),
+        ] {
+            let mut r = ui.radio(now == choice, name);
+            if let Some(h) = hint {
+                r = r.on_hover_text(h);
+            }
+            if r.clicked() {
+                pick = choice;
+            }
         }
-        if ui.radio(!s.follow_system && !s.dark, tr("Light")).clicked() {
-            pick = (false, false);
+        let ctx = ui.ctx().clone();
+        self.settings.set_theme(&ctx, pick)
+    }
+
+    /// The name of the game whose dedicated editor is open. Where the format belongs to one game,
+    /// that is the format's name ("Elden Ring save").
+    pub(super) fn editor_name(&self) -> Option<String> {
+        let d = self.doc.as_ref()?;
+        Some(match d.game?.name() {
+            Some(n) => n.to_string(),
+            None => {
+                let kind = friendly_kind(&d.layers, &d.content);
+                kind.strip_suffix(" save").unwrap_or(&kind).to_string()
+            }
+        })
+    }
+
+    /// Opens the report form for the editor on view.
+    pub(super) fn report_editor(&self, ctx: &egui::Context) {
+        if let Some(game) = self.editor_name() {
+            open_url(ctx, &editor_report_url(&game));
         }
-        if ui.radio(s.follow_system, tr("Same as the system")).on_hover_text(tr("Dark or light as your system is set, changing with it.")).clicked() {
-            pick = (true, s.dark);
-        }
-        if pick == now {
-            return false;
-        }
-        (s.follow_system, s.dark) = pick;
-        theme::apply_choice(ui.ctx(), s.dark, s.follow_system);
-        true
     }
 
     /// The Help menu.
@@ -128,6 +158,10 @@ impl App {
                 ui.close_menu();
                 let kind = self.doc.as_ref().map(|d| friendly_kind(&d.layers, &d.content));
                 open_url(ui.ctx(), &report_url(kind.as_deref()));
+            }
+            if self.doc.as_ref().is_some_and(|d| d.game.is_some()) && ui.button(tr(EDITOR_WRONG)).on_hover_text(tr(EDITOR_WRONG_HINT)).clicked() {
+                ui.close_menu();
+                self.report_editor(ui.ctx());
             }
             if ui.button(tr("Request a game\u{2026}")).on_hover_text(tr("Opens a form on GitHub")).clicked() {
                 ui.close_menu();
@@ -408,6 +442,13 @@ mod tests {
     }
 
     #[test]
+    fn the_editor_report_names_only_the_game_and_the_version() {
+        let u = super::editor_report_url("Baldur's Gate 3");
+        let query = u.split_once('?').unwrap().1;
+        assert_eq!(query, format!("template=save-problem.yml&version={}&game=Baldur%27s%20Gate%203", env!("CARGO_PKG_VERSION")));
+    }
+
+    #[test]
     fn issue_templates_exist() {
         let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join(".github/ISSUE_TEMPLATE");
         for f in ["save-problem.yml", "request-a-game.yml"] {
@@ -416,7 +457,7 @@ mod tests {
         }
         // The fields the app fills in must exist in the form.
         let t = std::fs::read_to_string(root.join("save-problem.yml")).unwrap();
-        for id in ["id: version", "id: platform", "id: detected"] {
+        for id in ["id: version", "id: platform", "id: detected", "id: game"] {
             assert!(t.contains(id), "{id}");
         }
     }

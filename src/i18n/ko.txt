@@ -43192,8 +43192,8 @@ Strategy
 Survival and crafting
 = 생존 및 제작
 
-The badge beside each game says how far editing goes: Screen (a screen of its own), Values (every value by name) or Hex (find a number you know, then change it).
-= 각 게임 옆의 배지는 편집 범위를 나타냅니다: 화면(전용 화면), 값(모든 값을 이름으로), Hex(아는 숫자를 찾아 변경).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= 배지는 전용 편집기가 없는 게임에 표시됩니다: 값(모든 값을 이름으로), 16진수(아는 숫자를 찾아 변경).
 
 The most this field takes. Click to set it to {0}.
 = 이 필드에 입력할 수 있는 최댓값입니다. 클릭하면 {0}(으)로 설정됩니다.
@@ -86702,3 +86702,18 @@ Legion 1
 
 Legion 2
 = 군단 2
+
+Something wrong with this editor?
+= 이 편집기에 문제가 있나요?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= 게임 이름과 프로그램 버전이 입력된 GitHub 양식을 엽니다. 세이브나 컴퓨터에 관한 정보는 전송되지 않습니다.
+
+High contrast
+= 고대비
+
+White text on black, with brighter edges around buttons and boxes.
+= 검은 바탕에 흰 글자로 표시하고 버튼과 입력란의 테두리를 더 밝게 합니다.
+
+More buttons
+= 버튼 더 보기
