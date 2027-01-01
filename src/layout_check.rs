@@ -153,6 +153,8 @@ fn listed(g: Game) -> bool {
 
 /// Problems that are not problems, each with why: (screen, text in the problem, reason).
 const ALLOW: &[(&str, &str, &str)] = &[
+    // The made-up save has one value, between a row of buttons and a one-line note.
+    ("Mgsv", "panel \"Player\"", "one row and a note"),
     // The sample has one coin stack: one row and a one-line note, which is all the panel holds.
     ("Dos2", "panel \"Gold\"", "one row and a note"),
     // The made-up save has one character: one table row and a one-line note.
