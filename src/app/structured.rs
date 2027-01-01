@@ -199,7 +199,7 @@ impl App {
             }
         } else if list.is_empty() {
             let label = crate::i18n::tr_any(game.tab_label());
-            if tab(ui, label, on_game, false, tr("This game's own screen: its stats, inventory and more, laid out like the game")) {
+            if tab(ui, label, on_game, false, tr("This game's dedicated editor: its stats, inventory and more, laid out like the game")) {
                 pick = Some(Some(String::new()));
             }
         }

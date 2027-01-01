@@ -1,17 +1,17 @@
 # Supported games
 
-Every game with a screen of its own, and what it can edit. The same list, with one page per game, is on the [website](https://universalsaveeditor.com/#games).
+Every game with a dedicated editor, and what it can edit. The same list, with one page per game, is on the [website](https://universalsaveeditor.com/#games).
 
-## Game screens
+## Dedicated editors
 
-The games below open on a screen of their own (the first tab: *Character*, *Trainer*, *Player*,
+The games below open in a dedicated editor (the first tab: *Character*, *Trainer*, *Player*,
 *House* or *Run*), laid out like the game shows things. Edits there go through the same checks,
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
 <summary><strong>#</strong> (10)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | 007 First Light | *Bond*: instinct, the two supplies gadgets use up, and the difficulty at the last checkpoint. |
 | 10 Million Pixels | *Ball*: damage, speed, recall and the other stats of each ball, from a slot's `ballStats` files. |
@@ -29,7 +29,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>A</strong> (128)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | A Dance of Fire and Ice | *Player*: your tries on the first worlds, from `data.sav`. |
 | A Game About Digging A Hole | *Garden*: money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory. |
@@ -90,7 +90,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | American Conquest: Fight Back | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
 | American Fugitive | *Fugitive*: cash, upgrade points, health, ammunition for every kind of gun, and the level of each upgrade. |
 | American McGee's Alice | *Player*: health and willpower |
-| American Truck Simulator | The same screen as Euro Truck Simulator 2: money, loan limit, experience, skills, the fuel, odometer and wear of the trucks you own, garages and visited cities. |
+| American Truck Simulator | The same editor as Euro Truck Simulator 2: money, loan limit, experience, skills, the fuel, odometer and wear of the trucks you own, garages and visited cities. |
 | AMID EVIL | *Champion*: health, souls and the four kinds of mana, each up to what the game holds |
 | Amnesia: A Machine for Pigs | *Health*: Mandus's health. |
 | Amnesia: Rebirth | *Items*: the amount of everything Tasi carries, such as matchbooks, oil and laudanum. |
@@ -165,7 +165,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>B</strong> (114)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Backrooms Break | *Player*: health, stamina, ammunition, grenades, skill levels and unlocked weapons. |
 | Bad Cheese | *Progress*: the level you are on and the phones found, from `slot1.sav`. |
@@ -287,7 +287,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>C</strong> (146)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Caesar II | *City*: money. |
 | Caesar III | *City*: the treasury, taxes, wages, city health, the prosperity, peace and favor ratings, the mood of the gods and the governor's savings. City mood and the culture rating are shown. |
@@ -441,7 +441,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>D</strong> (173)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Daemon X Machina | *Outer*: money, ice cream tokens, mercenary rank, and how many of each attachment you own. |
 | Daemon X Machina: Titanic Scion | *Mercenary*: money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items. |
@@ -622,7 +622,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>E</strong> (50)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Earth Defense Force 5 | *Armor*: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of `MAIN.GST`. |
 | Earthlock | *Party*: money and the level of everyone in the party. |
@@ -680,7 +680,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>F</strong> (78)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | F.E.A.R. | *Player*: health, armor, slow motion and medkits. *Ammo*: ammo for every weapon, grenades, mines and turrets, up to what you can carry. Also Extraction Point and Perseus Mandate |
 | F.E.A.R. 3 | *Player*: rank and points, from `User.profile`. |
@@ -766,7 +766,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>G</strong> (77)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Gabriel Knight 3: Blood of the Sacred, Blood of the Damned | *Inventory*: score, who has each item, Gabriel or Grace, and which events have given their points, from `<name>.gk3`. |
 | Gabriel Knight: Sins of the Fathers | *Inventory*: score, and which items Gabriel carries, from `GKSG.<number>`. |
@@ -787,7 +787,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gemini: Heroes Reborn | *Player*: health, act and chapter. |
 | Generation Zero | *Characters*: skill points, experience, level, inventory amounts, the crafting resource store and safehouse storage, from `savegame`. |
 | Geometry Dash | *Profile*: stars, moons, secret and user coins, levels completed, orbs, diamonds, demon and gold keys, the eleven kinds of shards, play counts (jumps, attempts) and the icons you have unlocked, from `CCGameManager.dat`. Edit offline only: the online account keeps its own numbers and can overwrite yours on a sync. |
-| German Truck Simulator | The same screen as Euro Truck Simulator 2: money, reputation points, the truck's odometer and fuel, garages and visited cities. |
+| German Truck Simulator | The same editor as Euro Truck Simulator 2: money, reputation points, the truck's odometer and fuel, garages and visited cities. |
 | Gestalt: Steam & Cinder | Both heroes' levels, experience, health, energy and core stats, plus playtime, deaths and kills. |
 | Ghost Exile | *Exorcist*: money, level and experience. |
 | Ghost Master | *Player*: gold plasm. *Hauntings*: which ones are open, and the score of those you finished, with the haunters of your team shown |
@@ -851,7 +851,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>H</strong> (76)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Hades | *Zagreus*: Darkness, Gemstones, Chthonic Keys, Nectar, Titan Blood, Diamonds and Ambrosia, the rank of every weapon aspect (hidden ones included), the House Contractor's work that changes your runs, keepsakes, relationships, fish and God Mode. |
 | Hades II | *Melinoë*: every resource by name, with ones you haven't found yet to add, weapons, aspects and gathering tools, familiars and their bonds, incantations, Arcana cards, keepsakes, vows, God Mode and the Grasp limit. Values stop at the limits the game checks. |
@@ -935,7 +935,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>I</strong> (30)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | I Have No Mouth, and I Must Scream | *Survivors*: the spiritual barometer of each of the five, and how Gorrister's story ended, from ScummVM's `ihnm.s<NN>`. |
 | I.G.I.-2: Covert Strike | *Campaign*: the mission reached on each difficulty, from `config.qvm`. |
@@ -973,7 +973,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>J</strong> (22)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Jacksmith | *Shop*: money, score, rank and day, from the `.papa` save file the game exports. |
 | Jade Empire: Special Edition | *Attributes*: Body, Mind, Spirit, the conversation skills and alignment, with silver, level, experience and unspent points on top. *Health, chi and focus*. *Character*: name and appearance. *Companions*: each follower's level. Fighting styles, gems and carried items are shown by name. |
@@ -1003,7 +1003,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>K</strong> (39)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | KaM Remake | *Campaigns*: the open missions of both campaigns. |
 | Kao the Kangaroo | *Progress*: diamonds. |
@@ -1050,7 +1050,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>L</strong> (66)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Land of the Dead: Road to Fiddler's Green | *Player*: ammo for every gun |
 | Lands of Lore: The Throne of Chaos | *Party*: hit points, magic, and the fighter, rogue and mage levels and experience of every character. |
@@ -1124,7 +1124,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>M</strong> (129)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Mad Max | *Road warrior*: scrap, from `GameSave01.sav` to `GameSave10.sav`. Switch Steam Cloud off for the game. |
 | Mad Riders | *Rider*: experience, and how many achievements are done |
@@ -1261,7 +1261,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>N</strong> (79)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | N.E.R.O.: Nothing Ever Remains Obscure | *Chapters*: the current chapter and how many chapters are open. |
 | Nancy Drew: Alibi in Ashes | *Puzzles*: which puzzles are solved, from `<name>.HiAshSave`. |
@@ -1348,7 +1348,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>O</strong> (42)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Obscure | *Save*: difficulty, play time and times saved. |
 | Octopath Traveler, Octopath Traveler II | Money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and each traveller's equipment by name (only gear for that slot, and pieces the story holds in place stay locked). The four equipped support skills (from the learned ones), the learned job and support skills of all twelve jobs, and the count of every item you carry by name (up to 99). You can add items, gear and concocting ingredients you don't have yet. |
@@ -1357,8 +1357,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Of Ash and Steel | *Hero*: level, experience, and how fast you get hungry, thirsty and tired. |
 | Of Orcs and Men | *Heroes*: favor points, and for Arkail and Styx the experience, extra attribute points and skill points. |
 | Okami HD | Money, praise, health, food, ink, items and treasures of every save slot |
-| Older LEGO games (TT Games: Harry Potter Collection, Marvel's Avengers, Worlds) | The saves are found for you (Find my game's saves) and open in the Hex view for Value search. No dedicated screen yet. |
-| Older LEGO games (TT Games: Harry Potter Collection, Worlds) | The saves are found for you (Find my game's saves) and open in the Hex view for Value search. No dedicated screen yet. |
+| Older LEGO games (TT Games: Harry Potter Collection, Marvel's Avengers, Worlds) | The saves are found for you (Find my game's saves) and open in the Hex view for Value search. No dedicated editor yet. |
+| Older LEGO games (TT Games: Harry Potter Collection, Worlds) | The saves are found for you (Find my game's saves) and open in the Hex view for Value search. No dedicated editor yet. |
 | Omega Quintet | *Party*: money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry. |
 | Omikron: The Nomad Soul | *Saves*: seteks, magic rings, energy, mana and the fighting attributes in each saved game |
 | Omno | *Journey*: powers, energy, open chapters and the creatures you have found. |
@@ -1398,7 +1398,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>P</strong> (84)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Pacific Drive | *Driver*: stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. |
 | Painkiller | *Daniel*: gold, health, armor and ammo, with the weapons and tarot cards he has. Also reads saves of the Black Edition |
@@ -1490,7 +1490,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Q</strong> (10)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Q.U.B.E: Director's Cut | *Sectors*: which extra sectors are open, best times, and the counts of moves and pickups. |
 | Quake | *Player*: health, armor, ammo and weapons |
@@ -1508,7 +1508,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>R</strong> (106)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | R.E.P.O. | Levels completed, money, lives, the charging station and total haul, each player's health and upgrades, and the items in the truck and bought in total (`<save>.es3`). |
 | R.I.P. - Reincarnation Insurance Program | *Profile*: gold coins, crystals and hero levels, from `BTDataSaveGame.sav`. |
@@ -1622,7 +1622,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>S</strong> (234)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat, Lost Alpha) | *Stalker*: your money, rank and reputation, how many medkits, food, grenades and ammo boxes you carry, the rounds in each box, and how worn your weapons and suits are. Name, health and other items are shown only. The save may change size. |
 | Sable | *Belongings*: Cuts, and everything you carry with how many. |
@@ -1864,7 +1864,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>T</strong> (236)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Table Top Racing: World Tour | *Garage*: coins, experience, level, and the stars and wins of every event. |
 | Tactics Ogre: Reborn | *Army*: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. |
@@ -2108,12 +2108,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>U</strong> (29)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | UFO: Aftermath | *Soldiers*: stats and experience of every soldier, and the items in storage. |
 | UFO: Aftershock | *Base*: resources, the items in storage and the experience of every soldier. |
 | UFO: Extraterrestrials | *Campaign*: money, staff, soldiers' attributes and the stores of each base. |
-| UK Truck Simulator | The same screen as Euro Truck Simulator 2: money, reputation points, the truck's odometer and fuel, garages and visited cities. |
+| UK Truck Simulator | The same editor as Euro Truck Simulator 2: money, reputation points, the truck's odometer and fuel, garages and visited cities. |
 | Ultima I: The First Age of Darkness | *Character*: race, class, hit points, coin, experience, food, attributes, gems, and every weapon, armor and spell by name |
 | Ultima II: The Revenge of the Enchantress | *Character*: race, class, hit points, gold, experience, food, attributes, torches, keys and tools, and every weapon, armor, spell and item by name |
 | Ultima III: Exodus | *Characters*: class, race, status, hit points, experience, attributes, gold, food, torches, gems, keys and powders, and every weapon and armor by name |
@@ -2145,7 +2145,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>V</strong> (26)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | V.I.P. | *Score*: score, from `vip<number>.sav`. |
 | Valheim (characters, profile versions 33 to 47, current game builds included) | Health, stamina, every skill, the Forsaken power, hair, beard and body. Click an inventory slot to add, swap or remove an item by name and to set its stack, quality and durability, up to what the game allows (gold is Coins). **Repair all items** and **Upgrade all gear** do the whole inventory. An **Unlocks** panel adds every recipe, material and biome the game has, all trophies or single ones, to the character's lists, with names from the game's own data. A **Max crafting materials** button fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, and leaves boss drops, summoning items and key fragments alone. A character whose layout isn't recognised opens read-only. |
@@ -2179,7 +2179,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>W</strong> (77)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Wall World | *Robospider*: dust and keys. |
 | Wandering Sword | *Jianghu*: money, with the map, mount, play time and difficulty shown. |
@@ -2264,7 +2264,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>X</strong> (23)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | X Rebirth | *Pilot*: your credits and name. Large saves take a few seconds to open. |
 | X-Blades | *Ayumi*: souls, and the 21 skills that both paths of the story share |
@@ -2295,7 +2295,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Y</strong> (24)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Yaga | *Ivan*: kopeks, body parts, bad luck, experience, body, mind and fate bonus, reputation, and the count of every ore, enhancement and magic item. |
 | Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. Add items, weapons, gear, fishing rods, darts and pocket circuit parts for either of them, fill up the workshop's crafting materials, and raise your hostesses' experience. |
@@ -2327,7 +2327,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Z</strong> (9)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Z: The Game Remastered | *Progress*: open levels and won levels. |
 | Zaero | *Player*: armor, ammo up to what you can carry, and weapons in the add-on for Quake II |
@@ -2346,7 +2346,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>PlayStation</strong> (93)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Ace Combat 2 | *Hangar*: money and the aircraft owned in every slot. |
 | Alundra (PlayStation) | *Adventure*: money, life and magic, gear. |
@@ -2447,7 +2447,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>PlayStation 2</strong> (203)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | .hack (PlayStation 2) | *Party*: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. Works with .hack//Infection, Mutation, Outbreak and Quarantine, where each `dhdata` file is one slot. Saves can be `.psu`, `.psv` or memory card files. |
 | .hack//G.U. (PlayStation 2) | *Party*: level, experience, GP, HP, SP, attack, defense and elements for Haseo and everyone who joins the party. Works with Rebirth, Reminisce and Redemption, where each `data` file is one slot. |
@@ -2658,7 +2658,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>PlayStation 3</strong> (6)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | 3D Dot Game Heroes | Gold, hearts and magic, the shield, bomb bag and quiver, bombs, arrows, potions and other items, your tools, every sword with its length, width, strength and other traits, the inns and villages to warp to, and the bestiary. |
 | Army of Two | *Weapons*: ammo of every weapon carried, with the checkpoint shown |
@@ -2672,7 +2672,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>PlayStation 4</strong> (10)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Atelier Meruru | *Cole*: Cole, and each character's experience, stats and friendship. |
 | Atelier Rorona | *Cole*: Cole, and each character's experience and stats. |
@@ -2690,7 +2690,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>PlayStation 5</strong> (1)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Demon's Souls | *Character* (a decrypted `USR-DATA`): souls, class, the eight attributes, HP, MP and stamina. The soul level goes along with the attributes. |
 
@@ -2699,7 +2699,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>PS Vita</strong> (16)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | A.O.T.: Wings of Freedom | *Resources*: funds and the quantity of every item you own. |
 | Atelier Ayesha Plus | *Cole*: Cole, and each character's experience, stats and friendship. |
@@ -2723,7 +2723,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>NES</strong> (11)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Doraemon: The Revenge of Giga Zombie | *Party*: gold and every character's level and HP. |
 | Dragon Quest IV | *Party*: gold, and each character's level, experience, HP and MP. |
@@ -2742,7 +2742,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>SNES</strong> (31)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | ActRaiser | Level, lives, HP, the angel's HP and SP, magic and scrolls, the items carried, the best score of every act, and Professional Mode. |
 | Brain Lord | *Save*: gold in each save slot. |
@@ -2781,7 +2781,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>N64</strong> (40)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | 1080° Snowboarding | *Progress*: match race progress, courses, tricks, and the best times, scores and contest results. |
 | Aidyn Chronicles: The First Mage | *Party*: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend. |
@@ -2829,7 +2829,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>GameCube</strong> (54)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Animal Crossing | *Town*: each player's Bells, savings, loan and pockets, and how much every villager likes them. |
 | Baten Kaitos Origins | *Party*: the party's TP and the experience of every character. |
@@ -2891,7 +2891,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Wii</strong> (10)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Disney Epic Mickey | *Mickey* (`save<n>.dat`): e-tickets, health, paint, thinner and sketches, each up to what Mickey can hold. |
 | Mario Kart Wii | *Licenses* (`rksys.dat`): for each license the VR and BR ratings, races and battles won and lost, distance, the cups, and the characters and vehicles that are unlocked. |
@@ -2909,7 +2909,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Wii U</strong> (9)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Bayonetta 2 | *Bayonetta* (`save0000.sav` and up): halos, lollipops, and the weapons, accessories and costume in use. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
@@ -2926,7 +2926,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Switch</strong> (119)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | 30-in-1 Game Collection: Vol. 2 | *Minigames*: the stars and the favorite mark of every minigame. |
 | 99Vidas | *Progress*: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress. |
@@ -3053,7 +3053,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Switch 2</strong> (1)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Mario Kart World | *Racers* (`account.sav`): the characters and costumes you own, and the Special Cup. |
 
@@ -3062,7 +3062,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Game Boy</strong> (21)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Donkey Kong Land | *Levels*: the open levels, the level you are on, the boulders cleared and the play time of every slot. |
 | Final Fantasy Legend II | *Party*: GP, and each character's HP and stats. |
@@ -3091,7 +3091,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>GBA</strong> (68)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Advance Wars | *Save* (an emulator's `.sav` file): coins, points, unlocked COs and maps, the Advance Campaign, campaign ranks for each CO and War Room records of the newest save. |
 | Advance Wars 2: Black Hole Rising | *Save*: coins and points. |
@@ -3167,7 +3167,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Nintendo DS</strong> (76)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Animal Crossing: Wild World | *Town* (`.sav`): the wallet, savings, Nook Points and pockets of every resident, the home loan, donations and how much each neighbor likes you. American and European saves. |
 | Bakugan Battle Brawlers | *General*: money. |
@@ -3251,7 +3251,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>3DS</strong> (34)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Animal Crossing: New Leaf | *Town* (`garden.dat`, or `garden_plus.dat` after the Welcome amiibo update): each resident's Bells, medals, MEOW Coupons and every item in their pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers. From a decrypted 3DS save. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
@@ -3293,7 +3293,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Xbox 360</strong> (1)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Sonic the Hedgehog (2006) | *Stories*: the lives and rings of each story, every upgrade, and the stories and extras unlocked. Marathon Recompiled keeps the same save. |
 
@@ -3302,7 +3302,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Dreamcast</strong> (29)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | AirForce Delta | *Pilot*: money. |
 | Blue Stinger | *Player*: money. |
@@ -3339,7 +3339,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Master System</strong> (3)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Golden Axe Warrior | For all three slots: horns, keys, life and magic, the sword, axe, armor and shield, the four magic scrolls, every item and the nine crystals. |
 | Miracle Warriors | *Party*: guilders and herbs, with the number of each item. |
@@ -3350,7 +3350,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Sega Genesis</strong> (3)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Shining Force | Gold, who has joined and who is in the squad, every character's level, HP, MP and stats, and the four items and four spells each one carries, for all three slots. |
 | Soleil | Also known as Crusader of Centy. For all four slots: health, Malins, the five abilities, the animals that joined, and the items. |
@@ -3361,7 +3361,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Sega CD</strong> (1)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Sonic CD (Sega CD) | *Progress* (`.brm`): the round, the rounds open in Time Attack, the next Special Stage, Time Stones and Good Futures. |
 
@@ -3370,7 +3370,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Sega Saturn</strong> (3)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Albert Odyssey: Legend of Eldean | *Party*: the HP, MP and experience of the party. |
 | Shining Force III | All three scenarios: gold, battle difficulty, every hero's level, HP, MP, stats, kills, items and spells, and how many of each weapon, accessory and item the headquarters holds. |
@@ -3381,7 +3381,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>Amiga</strong> (10)</summary>
 
-| Game | Screen |
+| Game | Dedicated editor |
 |---|---|
 | Champions of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
 | Curse of the Azure Bonds | *Character*: experience, Hit Points, abilities and money of a character. |

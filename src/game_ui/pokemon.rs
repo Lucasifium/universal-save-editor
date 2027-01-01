@@ -254,12 +254,12 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
                     }
                     cx.editor_named(ui, &mv, 140.0, &trf("Move {0}", &[&i]));
                     ui.horizontal(|ui| {
-                        ui.weak(crate::i18n::tr("PP"));
+                        ui.label(RichText::new(tr("PP")).color(super::caption_color(ui)));
                         cx.editor_named(ui, &sub2("Moves", &format!("PP {i}")), 36.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("PP")));
                     });
                     ui.horizontal(|ui| {
                         if cx.get(&sub2("Moves", &format!("PP Ups {i}"))).is_some() {
-                            ui.weak(tr("Ups"));
+                            ui.label(RichText::new(tr("Ups")).color(super::caption_color(ui)));
                             cx.editor_named(ui, &sub2("Moves", &format!("PP Ups {i}")), 30.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("Ups")));
                         }
                     });

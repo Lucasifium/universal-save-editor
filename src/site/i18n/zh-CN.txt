@@ -66,8 +66,8 @@ How to edit a save file
 In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself.
 = 在下载版应用中，选择<em>查找我的游戏存档</em>并选中你的游戏。在浏览器中，请自己打开存档文件。
 
-Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.
-= 修改你想改的内容。{0} 款游戏会打开专为其设计的界面，每个数值都有名称；其他存档则显示为数值列表，或通过数值搜索来查找。
+Change what you want. {0} games have a dedicated editor, with every value named; other saves open as a list of values, or through value search.
+= 修改你想改的内容。{0} 款游戏有专用编辑器，每个数值都有名称；其他存档则显示为数值列表，或通过数值搜索来查找。
 
 Questions about save editing
 = 关于编辑存档的常见问题
@@ -75,11 +75,11 @@ Questions about save editing
 Popular games
 = 热门游戏
 
-{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
-= {0} 款游戏会打开专属界面，其余游戏可以逐个数值地编辑。这里列出的是其中最受欢迎的一些。游戏页面除已翻译的以外均为英文。
+{0} games have a dedicated editor; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
+= {0} 款游戏有专用编辑器，其余游戏可以逐个数值地编辑。这里列出的是其中最受欢迎的一些。游戏页面除已翻译的以外均为英文。
 
-Game screen
-= 游戏专属界面
+Dedicated editor
+= 专用编辑器
 
 See all {0}+ PC games and {1}+ console games (English)
 = 查看全部 {0}+ 款 PC 游戏和 {1}+ 款主机游戏（英文）
@@ -240,14 +240,14 @@ It lists the games whose saves are on your computer, newest first. It also looks
 If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
 = 如果在你打开存档后游戏或云同步改动了它，编辑器会在覆盖前先询问你。
 
-For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
-= 对于没有专用界面的游戏，数值搜索可以找到你知道的数字，比如金币，也能找到你不知道的，比如血条：存档、游玩、再存档，留下变大或变小的数值。也可以用较早的存档来缩小结果范围。
+For games without a dedicated editor, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
+= 对于没有专用编辑器的游戏，数值搜索可以找到你知道的数字，比如金币，也能找到你不知道的，比如血条：存档、游玩、再存档，留下变大或变小的数值。也可以用较早的存档来缩小结果范围。
 
 You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
 = 你可以给找到的数值命名，在这个游戏的每个存档里使用这些名字，或者把它们作为小模板文件分享给别人。
 
-Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.
-= Xbox 应用和 PC Game Pass 的存档与 Steam 存档用同样的界面打开，还可以复制到该游戏 Steam 版查找存档的位置。
+Saves from the Xbox app and PC Game Pass open in the same dedicated editors as Steam saves, and can be copied to where the Steam version of the game looks for them.
+= Xbox 应用和 PC Game Pass 的存档与 Steam 存档用同样的专用编辑器打开，还可以复制到该游戏 Steam 版查找存档的位置。
 
 You can open several saves in tabs and copy a value, or a whole inventory, from one to another.
 = 你可以在标签页中打开多个存档，把一个数值或整个背包从一个存档复制到另一个。
@@ -357,8 +357,8 @@ Can I use an edited {0} save online?
 Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account.
 = 只在单人模式中使用。在线或多人模式可能把编辑过的存档当作作弊并标记你的账号。
 
-Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
-= Universal Save Editor 有专为 {0} 制作的界面，物品和数值都有名称。打开你的存档，改你想改的，然后在游戏中读取。
+Universal Save Editor has a dedicated editor for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
+= Universal Save Editor 有专为 {0} 制作的专用编辑器，物品和数值都有名称。打开你的存档，改你想改的，然后在游戏中读取。
 
 In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.
 = 在下载版中，<em>查找我的游戏存档</em>会为你列出它们。在浏览器版中，请自己从这个文件夹打开文件。

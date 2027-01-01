@@ -76,7 +76,7 @@ fn transfer(console: &str) -> &'static str {
 
 /// The catalog's own account of the screen, or else what any game page would say.
 fn what(g: &GameInfo, rows: &[(String, String)]) -> Option<String> {
-    match g.support.strip_prefix("Game screen:") {
+    match g.support.strip_prefix("Dedicated editor:") {
         Some(t) => {
             let t = t.trim().split_once(". Checked on ").map_or(t.trim(), |(t, _)| t);
             let mut c = t.chars();
@@ -96,7 +96,7 @@ pub(super) fn write_page(out: &std::path::Path, g: &GameInfo, rows: &[(String, S
     let what = what(g, rows);
     let (lvl, lvl_note) = level(g);
     let lead = match lvl {
-        "Game screen" => format!("A screen made for {} saves from the {on}, with names for items and values. Open a save from an emulator or one copied off your console, change what you want and load it in the game.", base(g.name)),
+        "Dedicated editor" => format!("A dedicated editor for {} saves from the {on}, with names for items and values. Open a save from an emulator or one copied off your console, change what you want and load it in the game.", base(g.name)),
         _ => format!("Open a {} save from the {on}, change its values and load it in the game.", base(g.name)),
     };
     let transfers: String = consoles

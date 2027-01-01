@@ -66,8 +66,8 @@ How to edit a save file
 In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself.
 = Wähle in der heruntergeladenen App <em>Spielstände meines Spiels finden</em> und dein Spiel. Im Browser öffnest du die Spielstand-Datei selbst.
 
-Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.
-= Ändere, was du möchtest. {0} Spiele öffnen sich auf einer eigens gestalteten Oberfläche, in der jeder Wert einen Namen hat; andere Spielstände öffnen sich als Werteliste oder über die Wertsuche.
+Change what you want. {0} games have a dedicated editor, with every value named; other saves open as a list of values, or through value search.
+= Ändere, was du möchtest. {0} Spiele haben einen eigenen Editor, in dem jeder Wert einen Namen hat; andere Spielstände öffnen sich als Werteliste oder über die Wertsuche.
 
 Questions about save editing
 = Fragen zum Bearbeiten von Spielständen
@@ -75,11 +75,11 @@ Questions about save editing
 Popular games
 = Beliebte Spiele
 
-{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
-= {0} Spiele öffnen sich auf einer eigens gestalteten Oberfläche; der Rest lässt sich Wert für Wert bearbeiten. Hier sind einige der beliebtesten. Die Spielseiten sind auf Englisch, außer den übersetzten.
+{0} games have a dedicated editor; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
+= {0} Spiele haben einen eigenen Editor; der Rest lässt sich Wert für Wert bearbeiten. Hier sind einige der beliebtesten. Die Spielseiten sind auf Englisch, außer den übersetzten.
 
-Game screen
-= Spieloberfläche
+Dedicated editor
+= Eigener Editor
 
 See all {0}+ PC games and {1}+ console games (English)
 = Alle {0}+ PC-Spiele und {1}+ Konsolenspiele ansehen (Englisch)
@@ -240,14 +240,14 @@ It lists the games whose saves are on your computer, newest first. It also looks
 If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
 = Ändert das Spiel oder eine Cloud-Synchronisierung einen Spielstand, nachdem du ihn geöffnet hast, fragt der Editor, bevor er ihn überschreibt.
 
-For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
-= Für Spiele ohne eigene Oberfläche findet die Wertsuche eine Zahl, die du kennst, etwa dein Gold, oder eine, die du nicht kennst, etwa eine Lebensleiste: speichern, spielen, wieder speichern und behalten, was gestiegen oder gesunken ist. Auch ein älterer Spielstand kann die Treffer eingrenzen.
+For games without a dedicated editor, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
+= Für Spiele ohne eigenen Editor findet die Wertsuche eine Zahl, die du kennst, etwa dein Gold, oder eine, die du nicht kennst, etwa eine Lebensleiste: speichern, spielen, wieder speichern und behalten, was gestiegen oder gesunken ist. Auch ein älterer Spielstand kann die Treffer eingrenzen.
 
 You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
 = Du kannst gefundenen Werten Namen geben und diese für jeden Spielstand des Spiels verwenden oder sie als kleine Vorlagendatei mit anderen teilen.
 
-Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.
-= Spielstände aus der Xbox-App und dem PC Game Pass öffnen sich mit denselben Oberflächen wie Steam-Spielstände und lassen sich dorthin kopieren, wo die Steam-Version des Spiels sie sucht.
+Saves from the Xbox app and PC Game Pass open in the same dedicated editors as Steam saves, and can be copied to where the Steam version of the game looks for them.
+= Spielstände aus der Xbox-App und dem PC Game Pass öffnen sich in denselben eigenen Editoren wie Steam-Spielstände und lassen sich dorthin kopieren, wo die Steam-Version des Spiels sie sucht.
 
 You can open several saves in tabs and copy a value, or a whole inventory, from one to another.
 = Du kannst mehrere Spielstände in Tabs öffnen und einen Wert oder ein ganzes Inventar von einem in den anderen kopieren.
@@ -357,8 +357,8 @@ Can I use an edited {0} save online?
 Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account.
 = Nutze ihn nur im Einzelspielermodus. Online- oder Mehrspielermodi können einen bearbeiteten Spielstand als Schummeln werten und dein Konto markieren.
 
-Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
-= Universal Save Editor hat eine eigene Oberfläche für {0}, mit Namen für Gegenstände und Werte. Öffne deinen Spielstand, ändere, was du willst, und lade ihn im Spiel.
+Universal Save Editor has a dedicated editor for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
+= Universal Save Editor hat einen eigenen Editor für {0}, mit Namen für Gegenstände und Werte. Öffne deinen Spielstand, ändere, was du willst, und lade ihn im Spiel.
 
 In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.
 = In der heruntergeladenen Version listet <em>Spielstände meines Spiels finden</em> sie für dich auf. In der Browser-Version öffnest du die Datei selbst aus diesem Ordner.

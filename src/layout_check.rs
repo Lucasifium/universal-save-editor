@@ -226,6 +226,8 @@ fn draw_high(ctx: &egui::Context, f: &Fixture, w: f32, h: f32, active: Option<&s
     let (mut clip, mut right) = (egui::Rect::NOTHING, 0.0);
     let out = ctx.run(input, |ctx| {
         egui::CentralPanel::default().show(ctx, |ui| {
+            // A frame laid out twice counts once.
+            DRAWN.with(|d| d.borrow_mut().iter_mut().for_each(Vec::clear));
             let sb = ui.spacing().scroll.bar_width + ui.spacing().scroll.bar_inner_margin + ui.spacing().scroll.bar_outer_margin;
             let cw = (ui.available_width() - sb).max(100.0);
             game_ui::set_active_section(ui.ctx(), active);
