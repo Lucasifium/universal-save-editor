@@ -267,8 +267,8 @@ Free
 Save editor online
 = Spielstand-Editor online
 
-Don't want to install anything? <a href="{0}">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
-= Du willst nichts installieren? <a href="{0}">Die Browser-Version</a> ist derselbe Editor und läuft in der Seite auf deinem eigenen Computer. Sie kann deine Ordner nicht durchsuchen und keine Sicherungen anlegen, also öffne den Spielstand selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen, und Chrome und Edge können sie auch direkt zurückschreiben.
+Don't want to install anything? <a href="{0}">The online save editor</a> is the same program, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
+= Du willst nichts installieren? <a href="{0}">Der Online-Spielstand-Editor</a> ist dasselbe Programm und läuft in der Seite auf deinem eigenen Computer. Er kann deine Ordner nicht durchsuchen und keine Sicherungen anlegen, also öffne den Spielstand selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen, und Chrome und Edge können sie auch direkt zurückschreiben.
 
 Save, then load the save in your game. In the browser version, keep a copy of the original yourself.
 = Speichern und den Spielstand im Spiel laden. In der Browser-Version behältst du selbst eine Kopie des Originals.
@@ -383,3 +383,24 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = Die Offline-Version zum Herunterladen und die Browser-Version sind beide kostenlos, ohne Werbung und ohne Tracking.
+
+Is there an online save editor for {0}?
+= Gibt es einen Online-Spielstand-Editor für {0}?
+
+Yes. The browser version opens {0} saves on your own computer, with nothing to install or upload. The download can also look for the save and backs it up first.
+= Ja. Die Browser-Version öffnet Spielstände von {0} auf deinem eigenen Computer, ohne Installation und ohne Hochladen. Die Download-Version kann den Spielstand auch suchen und sichert ihn zuerst.
+
+Is there an online version of the save editor?
+= Gibt es eine Online-Version des Spielstand-Editors?
+
+Yes. <a href="{0}">The online save editor</a> is the same program running in your browser. Nothing is installed and nothing is uploaded.
+= Ja. <a href="{0}">Der Online-Spielstand-Editor</a> ist dasselbe Programm und läuft in deinem Browser. Nichts wird installiert und nichts wird hochgeladen.
+
+Does the save editor work offline?
+= Funktioniert der Spielstand-Editor offline?
+
+Yes. The download edits saves without a connection and only goes online for the optional update check. The browser version needs a connection for the first visit; after that it opens without one.
+= Ja. Die Download-Version bearbeitet Spielstände ohne Verbindung und geht nur für die optionale Update-Prüfung online. Die Browser-Version braucht beim ersten Besuch eine Verbindung, danach öffnet sie sich auch ohne.
+
+Free {0} save editor for PC, offline or online in your browser. Change your values and save them back. Nothing is uploaded, no limits.
+= Kostenloser Spielstand-Editor für {0} auf dem PC, offline oder online im Browser. Ändere deine Werte und speichere sie zurück. Nichts wird hochgeladen, keine Einschränkungen.

@@ -267,8 +267,8 @@ Free
 Save editor online
 = Editor de partidas online
 
-Don't want to install anything? <a href="{0}">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
-= ¿No quieres instalar nada? <a href="{0}">La versión para navegador</a> es el mismo editor, funcionando dentro de la página en tu propio ordenador. No puede revisar tus carpetas ni guardar copias, así que abre la partida tú mismo y guarda una copia. Al guardar se descarga el archivo editado, y Chrome y Edge también pueden escribirlo en el mismo sitio.
+Don't want to install anything? <a href="{0}">The online save editor</a> is the same program, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
+= ¿No quieres instalar nada? <a href="{0}">El editor de partidas online</a> es el mismo programa, funcionando dentro de la página en tu propio ordenador. No puede revisar tus carpetas ni guardar copias, así que abre la partida tú mismo y guarda una copia. Al guardar se descarga el archivo editado, y Chrome y Edge también pueden escribirlo en el mismo sitio.
 
 Save, then load the save in your game. In the browser version, keep a copy of the original yourself.
 = Guarda y carga la partida en tu juego. En la versión para navegador, guarda tú una copia del original.
@@ -383,3 +383,24 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = La descarga sin conexión y la versión para navegador son gratis, sin anuncios ni rastreo.
+
+Is there an online save editor for {0}?
+= ¿Hay un editor de partidas online para {0}?
+
+Yes. The browser version opens {0} saves on your own computer, with nothing to install or upload. The download can also look for the save and backs it up first.
+= Sí. La versión para navegador abre las partidas de {0} en tu propio ordenador, sin instalar ni subir nada. La descarga también puede buscar la partida y antes hace una copia de seguridad.
+
+Is there an online version of the save editor?
+= ¿Hay una versión online del editor de partidas?
+
+Yes. <a href="{0}">The online save editor</a> is the same program running in your browser. Nothing is installed and nothing is uploaded.
+= Sí. <a href="{0}">El editor de partidas online</a> es el mismo programa, funcionando en tu navegador. No se instala nada y no se sube nada.
+
+Does the save editor work offline?
+= ¿El editor de partidas funciona sin conexión?
+
+Yes. The download edits saves without a connection and only goes online for the optional update check. The browser version needs a connection for the first visit; after that it opens without one.
+= Sí. La descarga edita partidas sin conexión y solo se conecta para la búsqueda opcional de actualizaciones. La versión para navegador necesita conexión en la primera visita; después se abre sin ella.
+
+Free {0} save editor for PC, offline or online in your browser. Change your values and save them back. Nothing is uploaded, no limits.
+= Editor de partidas de {0} gratuito para PC, sin conexión u online en tu navegador. Cambia tus valores y guárdalos. No se sube nada y no hay límites.

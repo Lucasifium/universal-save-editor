@@ -267,8 +267,8 @@ Free
 Save editor online
 = Éditeur de sauvegardes en ligne
 
-Don't want to install anything? <a href="{0}">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
-= Vous ne voulez rien installer ? <a href="{0}">La version navigateur</a> est le même éditeur, qui fonctionne dans la page sur votre propre ordinateur. Elle ne peut pas parcourir vos dossiers ni garder de copies, alors ouvrez la sauvegarde vous-même et gardez-en une copie. L'enregistrement télécharge le fichier modifié, et Chrome et Edge peuvent aussi l'écrire à sa place d'origine.
+Don't want to install anything? <a href="{0}">The online save editor</a> is the same program, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
+= Vous ne voulez rien installer ? <a href="{0}">L'éditeur de sauvegardes en ligne</a> est le même programme, qui fonctionne dans la page sur votre propre ordinateur. Il ne peut pas parcourir vos dossiers ni garder de copies, alors ouvrez la sauvegarde vous-même et gardez-en une copie. L'enregistrement télécharge le fichier modifié, et Chrome et Edge peuvent aussi l'écrire à sa place d'origine.
 
 Save, then load the save in your game. In the browser version, keep a copy of the original yourself.
 = Enregistrez, puis chargez la sauvegarde dans votre jeu. Dans la version navigateur, gardez vous-même une copie de l'original.
@@ -383,3 +383,24 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = La version hors ligne à télécharger et la version navigateur sont toutes deux gratuites, sans publicité ni pistage.
+
+Is there an online save editor for {0}?
+= Existe-t-il un éditeur de sauvegardes en ligne pour {0} ?
+
+Yes. The browser version opens {0} saves on your own computer, with nothing to install or upload. The download can also look for the save and backs it up first.
+= Oui. La version navigateur ouvre les sauvegardes de {0} sur votre propre ordinateur, sans rien installer ni envoyer. La version téléchargée peut aussi chercher la sauvegarde et en fait d'abord une copie.
+
+Is there an online version of the save editor?
+= Existe-t-il une version en ligne de l'éditeur de sauvegardes ?
+
+Yes. <a href="{0}">The online save editor</a> is the same program running in your browser. Nothing is installed and nothing is uploaded.
+= Oui. <a href="{0}">L'éditeur de sauvegardes en ligne</a> est le même programme, qui fonctionne dans votre navigateur. Rien n'est installé et rien n'est envoyé.
+
+Does the save editor work offline?
+= L'éditeur de sauvegardes fonctionne-t-il hors ligne ?
+
+Yes. The download edits saves without a connection and only goes online for the optional update check. The browser version needs a connection for the first visit; after that it opens without one.
+= Oui. La version téléchargée modifie les sauvegardes sans connexion et ne va en ligne que pour la recherche facultative de mises à jour. La version navigateur a besoin d'une connexion à la première visite ; ensuite, elle s'ouvre sans.
+
+Free {0} save editor for PC, offline or online in your browser. Change your values and save them back. Nothing is uploaded, no limits.
+= Éditeur de sauvegardes de {0} gratuit pour PC, hors ligne ou en ligne dans votre navigateur. Modifiez vos valeurs et enregistrez-les. Rien n'est envoyé, sans limites.

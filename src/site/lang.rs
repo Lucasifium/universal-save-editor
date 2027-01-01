@@ -469,7 +469,11 @@ pub(super) fn pages(skip: &[String], rows: &[(String, String)]) -> Vec<(String, 
         for g in top_games().into_iter().filter(|g| !skip.contains(&queue_name(l, Some(g)))) {
             let search = search_name(g.name);
             let path = format!("{}/{}-save-editor/", l.dir, slug(&search));
-            let desc = tlf(l, "Free, offline {0} save editor for PC. Change your values, with a backup before every save. Nothing is uploaded, no limits.", &[&search]);
+            let desc = if needs_app(g) {
+                tlf(l, "Free, offline {0} save editor for PC. Change your values, with a backup before every save. Nothing is uploaded, no limits.", &[&search])
+            } else {
+                tlf(l, "Free {0} save editor for PC, offline or online in your browser. Change your values and save them back. Nothing is uploaded, no limits.", &[&search])
+            };
             let title = tlf(l, "{0} save editor: free and offline | Universal Save Editor", &[&search]);
             let body = game_body(l, skip, g, rows);
             let alts = alternates(skip, Some(g));

@@ -149,7 +149,7 @@ pub(super) fn write_page(out: &std::path::Path, g: &GameInfo, rows: &[(String, S
         shot = shot_html(&s, g.name, what.as_deref()),
         folder = esc(g.folder),
         files = esc(g.files),
-        or_web = if web { format!(r#", or <a href="../{WEB_APP}">open it in your browser</a>"#) } else { String::new() },
+        or_web = if web { format!(r#", or use the <a href="../{WEB_APP}">online save editor</a> in your browser"#) } else { String::new() },
         guide = guides::guide_for(g.name).map(guide_block).unwrap_or_default(),
         in_game = in_game_html(g.name),
         total = crate::games::count_label(),

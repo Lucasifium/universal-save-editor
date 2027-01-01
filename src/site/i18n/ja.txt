@@ -267,8 +267,8 @@ Free
 Save editor online
 = オンラインのセーブデータエディター
 
-Don't want to install anything? <a href="{0}">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
-= 何もインストールしたくない場合は、<a href="{0}">ブラウザー版</a>をどうぞ。同じエディターがページの中で、お使いのパソコン上で動きます。フォルダーを探したりバックアップを取ったりはできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは元の場所に書き戻すこともできます。
+Don't want to install anything? <a href="{0}">The online save editor</a> is the same program, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
+= 何もインストールしたくない場合は、<a href="{0}">オンラインのセーブデータエディター</a>をどうぞ。同じプログラムがページの中で、お使いのパソコン上で動きます。フォルダーを探したりバックアップを取ったりはできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは元の場所に書き戻すこともできます。
 
 Save, then load the save in your game. In the browser version, keep a copy of the original yourself.
 = 保存して、ゲームでセーブデータを読み込みます。ブラウザー版では、元のファイルのコピーを自分で取っておいてください。
@@ -383,3 +383,24 @@ Players have confirmed {0} games so far.
 
 The offline download and the browser version are both free, with no ads or tracking.
 = オフラインのダウンロード版もブラウザー版も無料で、広告もトラッキングもありません。
+
+Is there an online save editor for {0}?
+= {0}のオンラインセーブデータエディターはありますか？
+
+Yes. The browser version opens {0} saves on your own computer, with nothing to install or upload. The download can also look for the save and backs it up first.
+= はい。ブラウザー版なら、インストールもアップロードもせずに、お使いのパソコン上で{0}のセーブデータを開けます。ダウンロード版では、セーブデータを探すこともでき、先にバックアップも取ります。
+
+Is there an online version of the save editor?
+= セーブデータエディターのオンライン版はありますか？
+
+Yes. <a href="{0}">The online save editor</a> is the same program running in your browser. Nothing is installed and nothing is uploaded.
+= はい。<a href="{0}">オンラインのセーブデータエディター</a>は、同じプログラムがブラウザーで動くものです。インストールもアップロードもありません。
+
+Does the save editor work offline?
+= セーブデータエディターはオフラインで使えますか？
+
+Yes. The download edits saves without a connection and only goes online for the optional update check. The browser version needs a connection for the first visit; after that it opens without one.
+= はい。ダウンロード版は接続なしでセーブデータを編集でき、インターネットに接続するのは任意の更新確認のときだけです。ブラウザー版は初回だけ接続が必要で、その後は接続なしで開けます。
+
+Free {0} save editor for PC, offline or online in your browser. Change your values and save them back. Nothing is uploaded, no limits.
+= {0}用の無料セーブデータエディター（PC版）。オフラインでも、ブラウザーでオンラインでも使えます。値を変更して保存するだけ。アップロードなし、制限なし。

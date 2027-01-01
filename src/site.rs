@@ -1022,7 +1022,7 @@ pub(super) const HOME_LEAD: &str = "Universal Save Editor opens the save files o
 pub(super) const FREE_LINE: &str = "The offline download and the browser version are both free, with no ads or tracking.";
 
 /// The home page's text about the browser version, with `{0}` for its address.
-pub(super) const BROWSER_TEXT: &str = "Don't want to install anything? <a href=\"{0}\">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.";
+pub(super) const BROWSER_TEXT: &str = "Don't want to install anything? <a href=\"{0}\">The online save editor</a> is the same program, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.";
 
 /// The last step of "How to edit a save file".
 pub(super) const HOW_SAVE: &str = "Save, then load the save in your game. In the browser version, keep a copy of the original yourself.";
@@ -1074,6 +1074,8 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
     ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
     ("Is there an Android app?", "Yes, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install when Android asks. The app then asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed, so saves that a phone game keeps there can't be opened."),
+    ("Is there an online version of the save editor?", "Yes. <a href=\"{0}\">The online save editor</a> is the same program running in your browser. Nothing is installed and nothing is uploaded."),
+    ("Does the save editor work offline?", "Yes. The download edits saves without a connection and only goes online for the optional update check. The browser version needs a connection for the first visit; after that it opens without one."),
     ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download."),
     ("Can I use edited saves online?", "Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged."),
     ("My game isn't listed. Can I still edit it?", "Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href=\"{1}\">ask for the game</a>."),
@@ -1310,12 +1312,14 @@ fn hero_shots_html() -> String {
     )
 }
 
-/// The questions about one game that only some games raise: (question, answer), with `{0}` for
+/// The questions about one game, as far as they apply to it: (question, answer), with `{0}` for
 /// the game's name. Questions every game shares are on the FAQ page.
 pub(super) fn game_questions(g: &GameInfo) -> Vec<(&'static str, &'static str)> {
     let mut v = vec![];
     if needs_app(g) {
         v.push(("Can I edit my {0} save in the browser?", "No. The browser version can't open {0} saves. Use the download for Windows, macOS or Linux."));
+    } else {
+        v.push(("Is there an online save editor for {0}?", "Yes. The browser version opens {0} saves on your own computer, with nothing to install or upload. The download can also look for the save and backs it up first."));
     }
     if g.folder.contains(r"Steam\userdata") && g.folder.contains(r"\remote") {
         v.push(("Will Steam Cloud undo my {0} edits?", "It can. {0} keeps its saves in Steam's cloud folder. Close the game and wait for Steam to finish syncing before you edit. If Steam reports a cloud conflict the next time you play, keep the files on this computer."));
@@ -1854,10 +1858,11 @@ fn build_site() {
             };
             w.replace("; ", ", ")
         });
+        let intro = if needs_app(g) { format!("Free, offline {search} save editor for PC.") } else { format!("Free {search} save editor for PC, offline or online.") };
         let build_desc = |limit: usize, tail: bool| -> String {
             let tail = if tail { " Nothing is uploaded, no limits." } else { "" };
             let Some(w) = clean_what.as_deref() else {
-                return format!("Free, offline {search} save editor for PC. {lvl_note}{tail}");
+                return format!("{intro} {lvl_note}{tail}");
             };
             let short = if w.chars().count() <= limit {
                 w.trim_end_matches('.').to_string()
@@ -1879,7 +1884,7 @@ fn build_site() {
             };
             let first = short.chars().next().map_or(String::new(), |c| c.to_lowercase().collect());
             let dot = if short.ends_with('\u{2026}') { "" } else { "." };
-            format!("Free, offline {search} save editor for PC. Edit {first}{}{dot}{tail}", short.chars().skip(1).collect::<String>())
+            format!("{intro} Edit {first}{}{dot}{tail}", short.chars().skip(1).collect::<String>())
         };
         // Descriptions stay under 160 characters: keep the game name and what
         // can be edited, and drop the boilerplate first.
