@@ -14372,6 +14372,9 @@ Show in grid — 0x{0} as {1}
 Slot
 = 슬롯
 
+This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below.
+= 이 프로그램은 무료입니다. 누군가 비용을 청구했다면 무료인 것에 돈을 낸 것입니다. 공식 다운로드는 아래의 웹사이트와 GitHub 페이지에 있습니다.
+
 Source code and releases
 = 소스 코드 및 릴리스
 

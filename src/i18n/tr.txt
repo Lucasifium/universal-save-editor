@@ -14372,6 +14372,9 @@ Show in grid — 0x{0} as {1}
 Slot
 = Slot
 
+This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below.
+= Bu program ücretsizdir. Biri sizden bunun için para aldıysa, hiçbir bedeli olmayan bir şey için ödeme yapmışsınız demektir. Resmî indirmeler aşağıdaki web sitesinde ve GitHub sayfasında bulunur.
+
 Source code and releases
 = Kaynak kod ve sürümler
 

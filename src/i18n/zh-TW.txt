@@ -14372,6 +14372,9 @@ Show in grid — 0x{0} as {1}
 Slot
 = 欄位
 
+This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below.
+= 本程式免費。如果有人向你收費，你就是為一個不用錢的東西付了錢。官方下載請見下方的網站和 GitHub 頁面。
+
 Source code and releases
 = 原始碼和發行版
 
