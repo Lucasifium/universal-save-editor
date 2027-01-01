@@ -28,7 +28,7 @@ const SHORTCUTS: &[(&str, &str)] = &[
     ("Ctrl+K", tx("Search everything: commands, games, recent files and values")),
     ("Ctrl+T", tx("Open another save in a new tab")),
     ("Ctrl+Tab / Ctrl+Shift+Tab", tx("Next / previous tab")),
-    ("Ctrl+PageDown / Ctrl+PageUp", tx("Next / previous section of a game's screen")),
+    ("Ctrl+PageDown / Ctrl+PageUp", tx("Next / previous section of a dedicated editor")),
     ("Ctrl+Plus / Ctrl+Minus", tx("Zoom in / out")),
     ("Ctrl+0", tx("Reset the zoom")),
     ("Enter", tx("Confirm a typed value")),
@@ -272,7 +272,7 @@ impl App {
                         }
                     })
                     .response
-                    .on_hover_text(tr("Menus, buttons and messages. Game screens and value names stay as the game has them."));
+                    .on_hover_text(tr("Menus, buttons and messages. Value names stay as the game has them."));
                     ui.horizontal_wrapped(|ui| {
                         ui.label(tr("Theme:"));
                         changed |= self.theme_choice(ui);

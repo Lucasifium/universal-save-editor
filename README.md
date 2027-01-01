@@ -29,7 +29,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 
 ## What it does
 
-- Opens a save and shows its values by name, grouped the way the game does. Games without a screen of their own open in a value editor.
+- Opens a save and shows its values by name, grouped the way the game does. Games without a dedicated editor open in the value editor.
 - Finds your saves for you. *Find my game's saves* looks through Steam, Epic, GOG, Game Pass and the usual Documents and AppData folders. Type a name, or a short one such as bg3 or gta 5, to find a game in the list.
 - Backs up the file before every save, and keeps named backups you can restore from the Save manager.
 - Lists every change in words before it writes, so you can untick anything you don't want.

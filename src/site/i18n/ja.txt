@@ -66,8 +66,8 @@ How to edit a save file
 In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself.
 = ダウンロード版のアプリでは<em>自分のゲームのセーブデータを探す</em>を選び、ゲームを選びます。ブラウザ版では、セーブデータのファイルを自分で開きます。
 
-Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.
-= 好きなところを変更します。{0}本のゲームは専用に作られた画面で開き、すべての値に名前が付いています。それ以外のセーブデータは、値の一覧として、またはデータ検索で開きます。
+Change what you want. {0} games have a dedicated editor, with every value named; other saves open as a list of values, or through value search.
+= 好きなところを変更します。{0}本のゲームには専用エディターがあり、すべての値に名前が付いています。それ以外のセーブデータは、値の一覧として、またはデータ検索で開きます。
 
 Questions about save editing
 = セーブデータの編集についてのよくある質問
@@ -75,11 +75,11 @@ Questions about save editing
 Popular games
 = 人気のゲーム
 
-{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
-= {0}本のゲームは専用画面で開き、それ以外は値を1つずつ編集できます。ここでは特に人気のあるものを挙げています。ゲームのページは、翻訳済みのもの以外は英語です。
+{0} games have a dedicated editor; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.
+= {0}本のゲームには専用エディターがあり、それ以外は値を1つずつ編集できます。ここでは特に人気のあるものを挙げています。ゲームのページは、翻訳済みのもの以外は英語です。
 
-Game screen
-= ゲーム専用画面
+Dedicated editor
+= 専用エディター
 
 See all {0}+ PC games and {1}+ console games (English)
 = 対応しているPCゲーム{0}本以上と家庭用ゲーム{1}本以上をすべて見る（英語）
@@ -240,14 +240,14 @@ It lists the games whose saves are on your computer, newest first. It also looks
 If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
 = 開いた後でゲームやクラウド同期がセーブデータを変更した場合、エディターは上書きする前に確認します。
 
-For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
-= 専用画面のないゲームでは、値の検索で、所持金のように分かっている数値や、体力ゲージのように分からない数値を見つけられます。セーブして遊び、もう一度セーブして、増えた値や減った値を残していきます。以前のセーブデータを使って絞り込むこともできます。
+For games without a dedicated editor, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down. An older save can narrow the results too.
+= 専用エディターのないゲームでは、値の検索で、所持金のように分かっている数値や、体力ゲージのように分からない数値を見つけられます。セーブして遊び、もう一度セーブして、増えた値や減った値を残していきます。以前のセーブデータを使って絞り込むこともできます。
 
 You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
 = 見つけた値に名前を付けて、そのゲームのすべてのセーブデータで使ったり、小さなテンプレートファイルとしてほかの人と共有したりできます。
 
-Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.
-= XboxアプリやPC Game Passのセーブデータも、Steam版と同じ画面で開けます。Steam版のゲームが探す場所へコピーすることもできます。
+Saves from the Xbox app and PC Game Pass open in the same dedicated editors as Steam saves, and can be copied to where the Steam version of the game looks for them.
+= XboxアプリやPC Game Passのセーブデータも、Steam版と同じ専用エディターで開けます。Steam版のゲームが探す場所へコピーすることもできます。
 
 You can open several saves in tabs and copy a value, or a whole inventory, from one to another.
 = 複数のセーブデータをタブで開き、値や持ち物一式を別のセーブデータへコピーできます。
@@ -357,8 +357,8 @@ Can I use an edited {0} save online?
 Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account.
 = シングルプレイだけで使ってください。オンラインやマルチプレイのモードでは、編集したセーブデータが不正と見なされ、アカウントに印が付くことがあります。
 
-Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
-= Universal Save Editor には{0}専用の画面があり、アイテムや値に名前が付いています。セーブデータを開いて好きなように変更し、ゲームで読み込んでください。
+Universal Save Editor has a dedicated editor for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
+= Universal Save Editor には{0}専用のエディターがあり、アイテムや値に名前が付いています。セーブデータを開いて好きなように変更し、ゲームで読み込んでください。
 
 In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.
 = ダウンロード版では、<em>自分のゲームのセーブデータを探す</em>が一覧にしてくれます。ブラウザー版では、このフォルダーからファイルを自分で開いてください。

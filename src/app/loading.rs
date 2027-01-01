@@ -244,7 +244,7 @@ impl App {
         }
         // Saving, reloading and reverting read the file back from the entry shown now.
         let opts = opts.pinned(&decoded.layers);
-        // Opened without the game screen (File \u{203A} Open as).
+        // Opened without the dedicated editor (File \u{203A} Open as).
         if opts.read_as == formats::ReadAs::NoScreen {
             screens.clear();
         }
