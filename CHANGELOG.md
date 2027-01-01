@@ -3,7 +3,13 @@
 ## Unreleased
 
 - Error messages are now in your language. They say what you can do next, and what the editor found wrong in the file follows under "Details".
-- A save packed with a game's own compression library, such as one from Atomic Heart or Palworld, no longer opens as raw bytes when that library isn't found. The editor says which file is missing and where your games keep it, and lets you choose it. Animal Crossing: New Horizons saves without their header file work the same way.
+- A save packed with a game's own compression library, such as one from Atomic Heart or Palworld, no longer opens as raw bytes when that library isn't found. The editor says which file is missing and where your games keep it, and lets you choose it. Final Fantasy XVI saves without the game, and Animal Crossing: New Horizons saves without their header file, work the same way.
+- The buttons have the same icons on Windows, Linux, macOS, Android and in the browser. Before, only Windows had them.
+- The toolbar stays on one line in a small window: Save manager and Close save move into a menu, and a long file name is shortened in the middle.
+- New High contrast theme, in Preferences and the View menu.
+- "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
+- The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
+- Fixed: the Tab key could not get past the Save button while there was nothing to save.
 
 ## 1.2.2
 

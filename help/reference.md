@@ -14,7 +14,7 @@ binary and stays an ironman save. It isn't converted to a normal one.
   earning achievements for that campaign. The editor doesn't try to get around that.
 - **Field names.** A binary save stores each field name as a number, and Paradox has asked that the
   tables of those numbers not be shared, so the editor doesn't include them. It knows only the few
-  fields its *Empire* screens show for Europa Universalis IV, Hearts of Iron IV and Crusader Kings II;
+  fields its *Empire* tabs show for Europa Universalis IV, Hearts of Iron IV and Crusader Kings II;
   other fields appear as their number (`0x2d82`). Country tags, names and other text are stored as
   text, so the *Values* tab stays readable: find your country by its tag and its numbers are listed
   under it.
@@ -31,7 +31,7 @@ binary and stays an ironman save. It isn't converted to a normal one.
 
 *Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every PC game the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
 
-The start page lists **Your games**, newest first, each one click away from its newest save. Games found on this computer come first (*Only games found here* hides the rest), then a short *Popular* list of well-known games, then every game under its first letter; a genre drop-down (RPG, Soulslike, Shooter, Strategy and so on) narrows the list, and typing a name opens the letters that hold it. Until a game is picked, the right-hand side says how the window works. Each game has a badge for how far the editor goes with it: *Screen* (a screen of its own), *Values* (every value by name) or *Hex* (hex view and value search). Found folders are remembered and checked first; the whole computer (every fixed drive; USB and network drives only if turned on in Settings) is searched on the first start, about once a week, and whenever you press *Search again*.
+The start page lists **Your games**, newest first, each one click away from its newest save. Games found on this computer come first (*Only games found here* hides the rest), then a short *Popular* list of well-known games, then every game under its first letter; a genre drop-down (RPG, Soulslike, Shooter, Strategy and so on) narrows the list, and typing a name opens the letters that hold it. Until a game is picked, the right-hand side says how the window works. A badge marks a game without a dedicated editor: *Values* (every value by name) or *Hex* (hex view and value search). Found folders are remembered and checked first; the whole computer (every fixed drive; USB and network drives only if turned on in Settings) is searched on the first start, about once a week, and whenever you press *Search again*.
 
 Each found save shows who is in it where the file says so cheaply: the characters and levels in
 Elden Ring, Dark Souls (Remastered), Dark Souls II and III and Sekiro `.sl2` files, a Diablo II
@@ -98,7 +98,7 @@ under `~/.config/unity3d` and on macOS the `unity.*.plist` files are listed too.
 editor reads the container's index and lists the files under the names the game gave them, both in
 the *Xbox app / PC Game Pass saves (any game)* entry and under the game's own entry (Control,
 Hades, Palworld, Persona 5 Royal, Final Fantasy XV, Yakuza 0, Clair Obscur: Expedition 33 and
-others). The files inside are the same as the Steam ones, so each opens with the game's own screen,
+others). The files inside are the same as the Steam ones, so each opens in the game's dedicated editor,
 and saving writes the file back in place. To move a save to the Steam version of the same game,
 open it and use *Tools › Copy to the Steam version…*: it puts a copy in a folder where the Steam
 version keeps its saves, under a file name that version uses, and backs up a Steam save it replaces.
@@ -140,7 +140,7 @@ by name. Avatar: Frontiers of Pandora and Okami HD are listed with their save
 folders and open in the Hex view for Value search.
 
 **S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat)**: the `.sav`/`.scop` LZO container is unpacked
-and packed again; the player's money, rank and reputation are on their own screen, with name, health and the
+and packed again; the player's money, rank and reputation are in the dedicated editor, with name, health and the
 carried items; the rounds in each ammo box can be changed and boxes added or taken out, other items
 are shown read only.
 
@@ -212,7 +212,7 @@ Big files open on a worker thread, and unpacking and decryption use every core. 
 
 Wrappers are peeled off automatically and re-applied in the same order when you save. Wherever
 possible only the values you edit are rewritten, and everything else stays byte-for-byte identical.
-The games with a screen of their own are listed in [GAMES.md](../GAMES.md).
+The games with a dedicated editor are listed in [GAMES.md](../GAMES.md).
 
 **Game engines**
 
@@ -304,7 +304,7 @@ of the file. If the header holds a value the editor can't recalculate, the save 
 **Text saves**: JSON, XML, INI, JSON lines, JSON with loose syntax (comments, trailing commas, unquoted
 names), Valve KeyValues, and settings files with one value per line.
 
-**Emulator save states** (mGBA `.ss0`–`.ss9`) open as emulator memory in the hex view with value search; GB and GBA `.sav`/`.srm` files of games without a screen open the same way.
+**Emulator save states** (mGBA `.ss0`–`.ss9`) open as emulator memory in the hex view with value search; GB and GBA `.sav`/`.srm` files of games without a dedicated editor open the same way.
 
 **Anything else** opens in the hex editor with value search and named offsets.
 
@@ -325,7 +325,7 @@ In the *Values* tab, the search box also takes numbers: `=250` lists every value
 
 Menus, buttons and messages are in English, German, Spanish, French, Italian, Polish, Turkish,
 Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese. The app
-follows the system language; *Edit › Preferences › Language* changes it. Game screens and value
+follows the system language; *Edit › Preferences › Language* changes it. Value
 names stay as the game has them. Japanese, Korean and Chinese need a system font with those
 characters (Windows, macOS and most Linux desktops have one), so the browser version offers the
 other languages only.
@@ -363,8 +363,8 @@ right-click any value › *Paste here* for a single value. A paste is one Undo s
   - Read-only values say why, where the format knows.
 - **Tree**: the full nested structure, with a filter box (Ctrl+F) that keeps the matching branches.
   **Raw JSON**: edit JSON text directly.
-- **Game screens**: each section of a screen (Character, Inventory, Materials…) is its own tab above
-  the screen, marked with a dot when it holds a change; the *Advanced* tab at the end has the
+- **Dedicated editors**: each section of a dedicated editor (Character, Inventory, Materials…) is its own tab above
+  the editor, marked with a dot when it holds a change; the *Advanced* tab at the end has the
   Values, Tree and Raw views (Ctrl+PageDown / Ctrl+PageUp step through the tabs). Save-wide actions (Max crafting materials, Max upgrade materials, fill, unlock)
   sit in one *Quick actions* strip at the top; Ctrl+F finds and highlights a label on the screen.
   Things a save keeps as a list of ids (Blasphemous's rosary beads, for one) show as an A to Z list
@@ -381,7 +381,7 @@ right-click any value › *Paste here* for a single value. A paste is one Undo s
 - **Undo / Redo** (Ctrl+Z / Ctrl+Y), and a **Changes** panel listing old › new for each edit; the
   save dialog lists the changes the same way, and *Edit › Copy changes as text* writes them as
   `old -> new`.
-- A save that opens without a game screen (an Unreal or JSON save) still names its game on the
+- A save that opens without a dedicated editor (an Unreal or JSON save) still names its game on the
   toolbar and in the status bar when its folder and file name match a game in the list.
 
 ## Command line
@@ -439,11 +439,11 @@ compression, encryption and checksums.
   value, add to them or multiply them. Set only changes values of the kind typed (a number sets
   numbers, never a name). One *Undo* puts them all back.
 - **Pinned values and Common edits** (Values tab): the pin beside any value keeps it in a
-  *Pinned* group at the top of the list for every save of that game. Saves without a game screen
+  *Pinned* group at the top of the list for every save of that game. Saves without a dedicated editor
   also get a *Common edits* group above the sections, listing the values whose names look like
   money, levels, experience, health, points or item counts.
 - **Open as** (*File › Open as*, or click the format chip): when the editor guessed wrong, open the
-  file again *without the game screen* (the same data as a list of values), as the *unpacked data*
+  file again *without the dedicated editor* (the same data as a list of values), as the *unpacked data*
   in the hex view (packed again the same way on save), as *text*, or as *the file's own bytes*.
 - **Presets** (*Tools › Presets*, or *Save as preset…* in the Changes panel): keep a set of changes
   and make them again on another save or slot of the game; preset files can be shared (*Open a preset
@@ -462,8 +462,11 @@ compression, encryption and checksums.
 - **Save shows the count**: the Save button says how many changes it will write (*Save (3)*), with
   the Changes button next to it. The note about the opened file takes one line (*More* shows all of
   it); once dismissed it stays hidden until *View › Show the note about this file*.
+- **One-line toolbar**: in a smaller window *Save manager* and *Close save* move into the **⋯** menu,
+  then *Undo* and *Redo* show only their icons. A long file name is cut in the middle; point at it
+  for the whole path.
 - **Phone-size windows** (the Android app, a narrow browser window): the menus fold into one ☰
-  button so the toolbar is a single line, game screen tabs wrap onto extra lines (a tab is marked when it
+  button so the toolbar is a single line, dedicated editor tabs wrap onto extra lines (a tab is marked when it
   holds a change), and header tiles sit two to a row with
   their − and + buttons.
 
@@ -498,10 +501,12 @@ compression, encryption and checksums.
 
 ## Preferences
 
-*Edit › Preferences* has the theme (dark, light, or the same as the system), zoom, *Review changes before saving*, how many
+*Edit › Preferences* has the theme (dark, light, high contrast, or the same as the system), zoom, *Review changes before saving*, how many
 automatic backups to keep per save and where backups go. *Help* has the keyboard shortcuts, the
 supported games, the website, *Report a problem* and *Request a game* (open a form on GitHub with the
-version and system filled in; your save is never sent), licences and *About* with the version.
+version and system filled in; your save is never sent), *Something wrong with this editor?* while a
+game's dedicated editor is open (the same form with the game's name and the version, also in the
+status bar), licences and *About* with the version.
 
 On the first start, once the update question is answered, the start page points out three things
 with a numbered mark: *Find my game's saves*, the backup taken before every save, and *Backups ›

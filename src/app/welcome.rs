@@ -30,7 +30,7 @@ impl App {
                 if self.saves_found.is_some() {
                     // Finding the saves for you comes first; picking the file yourself is the other way in.
                     let find = egui::Button::new(RichText::new(tr("Find my game's saves")).color(theme::ON_ACCENT)).fill(theme::ACCENT).min_size(egui::vec2(220.0, 40.0));
-                    let file = egui::Button::new(widgets::icon_text(ui, self.has_icons, icon::OPEN, tr("Open a file\u{2026}"))).min_size(egui::vec2(160.0, 40.0));
+                    let file = egui::Button::new(widgets::icon_text(ui, theme::ICONS, icon::OPEN, tr("Open a file\u{2026}"))).min_size(egui::vec2(160.0, 40.0));
                     let w = 220.0 + 160.0 + ui.spacing().item_spacing.x;
                     let side_by_side = ui.available_width() >= w + 16.0;
                     let mut clicks = (false, false);
@@ -55,7 +55,7 @@ impl App {
                         browse = Some(None);
                     }
                 } else {
-                    let btn = egui::Button::new(widgets::icon_text_colored(ui, self.has_icons, icon::OPEN, tr("Open a save file"), theme::ON_ACCENT))
+                    let btn = egui::Button::new(widgets::icon_text_colored(ui, theme::ICONS, icon::OPEN, tr("Open a save file"), theme::ON_ACCENT))
                         .fill(theme::ACCENT)
                         .min_size(egui::vec2(220.0, 40.0));
                     if ui.add(btn).clicked() {
@@ -149,7 +149,7 @@ impl App {
                             }
                         } else { theme::card(ui, |ui| {
                             ui.label(crate::theme::panel_title(tr("What it can open")));
-                            let games = trf("Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more \u{00B7} Pok\u{00E9}mon Gen I\u{2013}III (emulator saves) \u{00B7} {3}",
+                            let games = trf("Supports {0}+ PC games and {1}+ console games, {2} of them with a dedicated editor: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more \u{00B7} Pok\u{00E9}mon Gen I\u{2013}III (emulator saves) \u{00B7} {3}",
                                 &[
                                     &crate::games::shown_counts().0,
                                     &crate::games::shown_counts().1,

@@ -275,7 +275,6 @@ struct SaveReview {
 pub struct App {
     doc: Option<Doc>,
     settings: Settings,
-    has_icons: bool,
     status: String,
     status_kind: StatusKind,
     pending_open: Option<PathBuf>,
@@ -441,11 +440,11 @@ impl App {
             let recent = settings.recent.clone();
             std::thread::spawn(move || crate::backups::space::remember_existing(&recent));
         }
-        let has_icons = theme::install_fonts(&cc.egui_ctx);
-        theme::apply_choice(&cc.egui_ctx, settings.dark, settings.follow_system);
+        theme::install_fonts(&cc.egui_ctx);
+        theme::apply_choice(&cc.egui_ctx, settings.theme(), settings.dark);
         cc.egui_ctx.set_zoom_factor(settings.zoom);
         crate::drives::set_include_removable(settings.search_removable);
-        let mut app = Self::with(&cc.egui_ctx, settings, has_icons);
+        let mut app = Self::with(&cc.egui_ctx, settings);
         app.update_question = crate::update::AVAILABLE && !app.settings.update_question_answered;
         // Phones and the browser can't look through folders.
         if !cfg!(target_os = "android") && !WEB && std::env::var_os("SAVE_EDITOR_NO_SEARCH").is_none() {
@@ -474,13 +473,12 @@ impl App {
     }
 
     /// The app with nothing open, before `new` starts anything (and as tests build it).
-    fn with(ctx: &egui::Context, settings: Settings, has_icons: bool) -> Self {
+    fn with(ctx: &egui::Context, settings: Settings) -> Self {
         #[cfg(not(target_arch = "wasm32"))]
         let _ = ctx;
         Self {
             doc: None,
             settings,
-            has_icons,
             status: tr("Ready. Open a save file to get started.").into(),
             status_kind: StatusKind::Info,
             pending_open: None,
@@ -839,9 +837,6 @@ fn fit(ctx: &egui::Context, want: f32) -> f32 {
     let m = ctx.style().spacing.window_margin.sum().x;
     want.min(ctx.screen_rect().width() - 12.0 - m).max(200.0)
 }
-
-/// The phone toolbar's menu button (U+2630, "trigram for heaven").
-const PHONE_MENU: &str = "\u{2630}";
 
 /// Below this window width the layout is the phone one.
 const PHONE_W: f32 = 640.0;

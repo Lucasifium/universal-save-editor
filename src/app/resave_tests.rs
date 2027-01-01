@@ -332,7 +332,7 @@ fn sweep(path: &Path, scratch: &Path, secs: u64, lines: &mut String) {
     theme::install_fonts(&ctx);
     theme::apply(&ctx, true);
     ctx.enable_accesskit();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     let t0 = Instant::now();
     app.load(path);
     let opened = t0.elapsed().as_secs_f32();
@@ -653,7 +653,7 @@ fn sweep(path: &Path, scratch: &Path, secs: u64, lines: &mut String) {
             disk = "fails";
         } else {
             let ctx = egui::Context::default();
-            let mut back = App::with(&ctx, Settings::default(), false);
+            let mut back = App::with(&ctx, Settings::default());
             back.load(&to);
             let same_opts = back.doc.as_ref().is_some_and(|d| verified(&d.content, &content));
             if same_opts {
