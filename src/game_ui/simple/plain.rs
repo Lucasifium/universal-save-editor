@@ -8,7 +8,7 @@ use std::sync::{Mutex, OnceLock};
 /// The plain numbers of the screens described in Rust.
 const TABLES: &[(&str, &[&str])] = &[
     ("Schedule I: game", &["/Seed"]),
-    ("The Long Drive", &["/seed"]),
+    ("The Long Drive", &["/seed", "/properties/seed"]),
     ("Travellers Rest", &["/currentTime/year"]),
 ];
 

@@ -675,7 +675,7 @@ impl App {
             .filter(|&i| i < self.model.rows.len())
             .map(|i| {
                 let r = &self.model.rows[i];
-                let shown = self.model.value(top, i).map(widgets::display_shown).unwrap_or_default();
+                let shown = self.model.value(top, i).map(|v| widgets::shown_at(&self.model.ptr(i), v)).unwrap_or_default();
                 let shown: String = shown.lines().next().unwrap_or("").chars().take(60).collect();
                 Hit { group: Group::Values, act: Act::Value(i), label: super::review::value_name(on_game, r.name()), sub: self.model.context(i), right: shown, enabled: true, tip: None }
             })
