@@ -1385,7 +1385,7 @@ impl GameCtx<'_> {
     }
 
     /// Whether the numbers at `paths`, which stand in one list or row, get −/+ buttons: all of them
-    /// or none. One that is big, or may be, leaves them off the others too.
+    /// or none. One that is big or may be, or has decimals, leaves them off the others too.
     pub fn step_together<'p>(&self, paths: impl IntoIterator<Item = &'p str>) -> bool {
         !paths.into_iter().any(|p| self.past_steps(p))
     }
@@ -1394,10 +1394,10 @@ impl GameCtx<'_> {
     fn past_steps(&self, p: &str) -> bool {
         let Some(v) = self.get(p).filter(|_| self.can_edit(p) && play_time::noted(p).is_none()) else { return false };
         match v {
-            Value::Number(n) if n.is_f64() => false,
             Value::Number(_) if simple::picks::at(p, v, self.root).is_some() => false,
-            Value::Number(_) => !widgets::steps(v) || !widgets::cap_steps(self.tree, p, self.most(p)),
-            Value::String(s) => self.exponent(p, s).is_some(),
+            // A decimal never has the buttons.
+            Value::Number(n) => n.is_f64() || !widgets::steps(v) || !widgets::cap_steps(self.tree, p, self.most(p)),
+            Value::String(s) => gamemaker_number(s).is_some() || self.exponent(p, s).is_some(),
             _ => false,
         }
     }
@@ -2596,6 +2596,38 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
 mod tests {
     use super::*;
     use serde_json::json;
+
+    /// A panel's title stands on its tab, so the panel doesn't say it again. A panel inside it
+    /// does, unless it has the same name.
+    #[test]
+    fn a_panel_named_like_its_tab_has_no_title_of_its_own() {
+        fn texts(shape: &egui::Shape, out: &mut Vec<String>) {
+            match shape {
+                egui::Shape::Vec(v) => v.iter().for_each(|s| texts(s, out)),
+                egui::Shape::Text(t) => out.push(t.galley.text().to_string()),
+                _ => {}
+            }
+        }
+        let ctx = egui::Context::default();
+        crate::theme::install_fonts(&ctx);
+        let mut seen = vec![];
+        // The tabs are known from the second frame on.
+        for _ in 0..2 {
+            let out = ctx.run(Default::default(), |ctx| {
+                egui::CentralPanel::default().show(ctx, |ui| {
+                    begin_sections(ui.ctx());
+                    panel(ui, "Aaa", |ui| {
+                        panel(ui, "AAA", |_| {});
+                        panel(ui, "Bbb", |_| {});
+                    });
+                    end_sections(ui.ctx());
+                });
+            });
+            seen.clear();
+            out.shapes.iter().for_each(|s| texts(&s.shape, &mut seen));
+        }
+        assert_eq!(seen, ["Bbb"]);
+    }
 
     #[test]
     fn a_save_two_games_fit_offers_both_and_the_folder_decides() {

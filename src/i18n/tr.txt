@@ -46937,9 +46937,6 @@ Toughness
 = Dayanıklılık
 
 # Legend of Mana
-The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= Kaydın sağlama toplamı sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
-
 data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for this game first.
 = Documents\Legend of Mana\Steam\<Steam kimliği> içindeki data_000_NNNN.bin (2021 yeniden yapımı). Lucre ile kahramanın, yoldaşın ve evcil hayvanın seviyesi, deneyimi, HP ve özellikleri. Kaydın sağlama toplamı sizin için yeniden yazılır. Önce bu oyun için Steam Cloud'u kapatın.
 
@@ -47220,9 +47217,6 @@ Samurai
 = Samuray
 
 # Bayonetta
-The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= Kaydın denetim sözcüğü sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
-
 Game screen: halos and the count of each item (up to 99). The save's check word is written again
 = Oyun ekranı: halolar ve her eşyanın sayısı (99'a kadar). Kaydın denetim sözcüğü yeniden yazılır
 
@@ -47287,9 +47281,6 @@ Career stage
 = Kariyer aşaması
 
 # Mafia III: Definitive Edition
-The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= Kaydın CRC değeri sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa buluttaki kopya düzenlenmiş kaydın yerine geçebilir.
-
 Game screen: the money in your wallet and in your stash. The save's CRC is written again
 = Oyun ekranı: cüzdanınızdaki ve zulanızdaki para. Kaydın CRC değeri yeniden yazılır
 
@@ -47335,9 +47326,6 @@ Stalker
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened.
 = Documents\My Games\Beyond the Sword\Saves içindeki <name>.CivBeyondSwordSave (single, auto, pbem ...). İlk oyuncunun altını (tek oyunculu oyunda seninki). Oyun verisi yeniden sıkıştırılır ve kaydın sağlama toplamı senin için yeniden yazılır. Bir modla ya da kendi oyun verisi olan bir senaryoyla yapılmış kayıtlar açılmaz.
 
-The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
-= Oyun verisi yeniden sıkıştırılır ve kaydın sağlama toplamı senin için yeniden yazılır. Yalnızca ilk oyuncunun altını okunur.
-
 Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
 = Documents\My Games\Beyond the Sword\Saves\single (ayrıca auto, pbem, hotseat)
 
@@ -47351,9 +47339,6 @@ Gold per turn
 
 <name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
 = %APPDATA%\Factorio\saves içindeki <name>.zip (Factorio 2.x). Salt okunur: kaydın yapıldığı oyun sürümü, senaryo ve modlar. Kayıtta hiçbir şey değişmez.
-
-Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
-= Salt okunur: kaydın başlığı (oyun sürümü, senaryo ve modlar). Kayıtta hiçbir şey değişmez.
 
 Base mod
 = Temel mod
@@ -61650,9 +61635,6 @@ Glitch
 
 Gadget ammo
 = Cihaz cephanesi
-
-Newest autosave
-= En yeni otomatik kayıt
 
 Autosaves
 = Otomatik kayıtlar

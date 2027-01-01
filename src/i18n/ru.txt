@@ -46937,9 +46937,6 @@ Toughness
 = Стойкость
 
 # Legend of Mana
-The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= Контрольная сумма сохранения записывается заново автоматически. Отключите Steam Cloud для игры, иначе копия из облака может заменить изменённое сохранение.
-
 data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. The save's sum is written again for you. Turn Steam Cloud off for this game first.
 = data_000_NNNN.bin из Documents\Legend of Mana\Steam\<Steam ID> (ремастер 2021 года). Лукры, а также уровень, опыт, HP и характеристики героя, спутника и питомца. Контрольная сумма сохранения записывается заново автоматически. Сначала отключите Steam Cloud для этой игры.
 
@@ -47220,9 +47217,6 @@ Samurai
 = Самурай
 
 # Bayonetta
-The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= Проверочное слово сохранения записывается заново автоматически. Отключите Steam Cloud для игры, иначе копия из облака может заменить изменённое сохранение.
-
 Game screen: halos and the count of each item (up to 99). The save's check word is written again
 = Экран игры: гало (Halos) и количество каждого предмета (до 99). Проверочное слово сохранения записывается заново
 
@@ -47287,9 +47281,6 @@ Career stage
 = Этап карьеры
 
 # Mafia III: Definitive Edition
-The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
-= CRC сохранения записывается заново автоматически. Отключите Steam Cloud для игры, иначе облачная копия может заменить изменённое сохранение.
-
 Game screen: the money in your wallet and in your stash. The save's CRC is written again
 = Экран игры: деньги в кошельке и в тайнике. CRC сохранения записывается заново
 
@@ -47335,9 +47326,6 @@ Stalker
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened.
 = <name>.CivBeyondSwordSave из Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). Золото первого игрока (в одиночной игре — ваше). Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Сохранения, сделанные с модом или в сценарии со своими игровыми данными, не открываются.
 
-The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
-= Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Читается только золото первого игрока.
-
 Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
 = Documents\My Games\Beyond the Sword\Saves\single (а также auto, pbem, hotseat)
 
@@ -47351,9 +47339,6 @@ Gold per turn
 
 <name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
 = <name>.zip из %APPDATA%\Factorio\saves (Factorio 2.x). Только чтение: версия игры, сценарий и моды, с которыми сделано сохранение. В сохранении ничего не меняется.
-
-Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
-= Только чтение: заголовок сохранения (версия игры, сценарий и моды). В сохранении ничего не меняется.
 
 Base mod
 = Базовый мод
@@ -61614,9 +61599,6 @@ Glitch
 
 Gadget ammo
 = Заряды устройств
-
-Newest autosave
-= Последнее автосохранение
 
 Autosaves
 = Автосохранения
