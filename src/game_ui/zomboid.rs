@@ -62,7 +62,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         set_all(cx, heal);
     }
     let learn = to_top(cx, who);
-    if super::quick_action(ui, tr("Every skill to level 10"), tr("Raises every skill to its highest level, with the experience that level needs."), !learn.is_empty(), tr("Already done.")) {
+    if super::quick_action(ui, tr("Max all skills"), tr("Raises every skill to its highest level, with the experience that level needs."), !learn.is_empty(), tr("Already done.")) {
         set_all(cx, learn);
     }
     needs(ui, cx, who);

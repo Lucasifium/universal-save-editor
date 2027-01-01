@@ -230,7 +230,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         worn.iter().for_each(|(n, full)| cx.set(&format!("/inventory/{n}/amount"), (*full).into()));
     }
     let low = (0..SKILLS.len()).any(|s| skill_at(cx, s).is_none_or(|(_, xp)| xp < SKILLS[s].1));
-    if super::quick_action(ui, tr("Every skill to level 100"), tr("Raises all skills to the top level. Each one then has 25 talent points."), low, tr("Every skill is at level 100.")) {
+    if super::quick_action(ui, tr("Max all skills"), tr("Raises all skills to the top level. Each one then has 25 talent points."), low, tr("Every skill is at level 100.")) {
         cx.set("/skills", every_skill_done(cx.get("/skills")));
     }
     panel(ui, "Inventory", |ui| inventory(ui, cx));

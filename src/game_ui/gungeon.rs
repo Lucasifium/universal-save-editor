@@ -85,7 +85,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     all.sort_unstable();
     let mut new = have.clone();
     let shop: Vec<&str> = KNOWN.iter().copied().filter(|f| group(f) == 1 && !new.iter().any(|h| h == f)).collect();
-    if !shop.is_empty() && quick_button(ui, tr("Unlock every shop item"), tr("Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.")) {
+    if !shop.is_empty() && quick_button(ui, tr("Unlock all shop items"), tr("Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.")) {
         new.extend(shop.iter().map(|f| f.to_string()));
     }
     let came = cx.baseline.pointer(FLAGS).and_then(Value::as_array).map(|a| a.iter().filter_map(|v| v.as_str().map(str::to_string)).collect::<Vec<_>>());
@@ -104,7 +104,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         let needle = q.to_lowercase();
         let shown: Vec<&str> = flags.iter().copied().filter(|f| needle.is_empty() || f.to_lowercase().contains(&needle) || nice(f).to_lowercase().contains(&needle)).collect();
         let on = flags.iter().filter(|f| new.iter().any(|h| h == **f)).count();
-        panel(ui, &trf("{0} ({1} of {2})", &[&group_title(g), &on, &flags.len()]), |ui| {
+        panel(ui, &trf("{0} ({1}/{2})", &[&group_title(g), &on, &flags.len()]), |ui| {
             if edited(&flags) {
                 note_edited(ui);
             }
@@ -182,7 +182,7 @@ fn ammonomicon(ui: &mut Ui, cx: &mut GameCtx) {
     let met = |id: &str| found.get(id).is_some_and(|e| e["encounterCount"].as_i64().unwrap_or(0) > 0);
     let have = ITEMS.iter().filter(|i| met(i.0)).count();
     let mut next = None;
-    if have < ITEMS.len() && quick_button(ui, tr("Fill the Ammonomicon"), tr("Marks every gun and item as found, so its page can be read.")) {
+    if have < ITEMS.len() && quick_button(ui, tr("Complete the Ammonomicon"), tr("Marks every gun and item as found, so its page can be read.")) {
         let mut all = found.clone();
         for i in ITEMS.iter().filter(|i| !met(i.0)) {
             meet(&mut all, i.0);

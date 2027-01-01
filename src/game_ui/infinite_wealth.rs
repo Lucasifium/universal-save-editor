@@ -80,7 +80,7 @@ fn party(ui: &mut Ui, cx: &mut GameCtx) {
     const COLS: [(&str, &str, f32); 6] =
         [(tx("Level"), "exp/m_level", 56.0), (tx("Experience"), "exp/m_exp", 90.0), (tx("HP"), "hp/m_now", 56.0), (tx("Max HP"), "hp/m_max", 56.0), (tx("MP"), "heat/m_now", 56.0), (tx("Max MP"), "heat/m_max", 56.0)];
     let bonds: Vec<String> = (1..PARTY.len()).map(|i| format!("/player/m_chara/{i}/kizuna/m_now")).filter(|p| cx.int(p).is_some_and(|n| n < most_bond(cx, p))).collect();
-    if quick_action(ui, tr("Max every bond"), tr("Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen."), !bonds.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Max all bonds"), tr("Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen."), !bonds.is_empty(), tr("There is nothing left to change.")) {
         for p in bonds {
             cx.set(&p, most_bond(cx, &p).into());
         }
@@ -163,7 +163,7 @@ fn sujimon(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let mut raise = vec![];
     let low = all.iter().any(|s| s.2 < TOP.0);
-    if quick_action(ui, tr("Raise every Sujimon to level 50"), tr("Sets the level of every Sujimon you have caught to 50, with the experience that goes with it."), low, tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Max all Sujimon levels"), tr("Sets the level of every Sujimon you have caught to 50, with the experience that goes with it."), low, tr("There is nothing left to change.")) {
         raise.extend(all.iter().filter(|s| s.2 < TOP.0).map(|s| s.0));
     }
     panel(ui, "Sujimon", |ui| {

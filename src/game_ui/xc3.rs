@@ -305,7 +305,7 @@ pub fn yakuza0(ui: &mut Ui, cx: &mut GameCtx) {
         group(ui, cx, "y0_items", &format!("/Items/{who}"), about);
     });
     for (key, title, all) in [
-        ("Weapons", tr("Weapons"), tr("Get all weapons")),
+        ("Weapons", tr("Weapons"), tr("Unlock all weapons")),
         ("Gear", tr("Gear"), tr("Get all gear")),
         ("Fishing rods and darts", tr("Fishing rods and darts"), tr("Get all rods and darts")),
     ] {

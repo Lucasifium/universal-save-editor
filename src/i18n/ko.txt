@@ -723,7 +723,7 @@ Tune the engine
 Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
 = 밸브, 카뷰레터, 점화 시기, 벨트, 얼라인먼트를 알맞은 값으로 맞춥니다. 감속비는 그대로입니다.
 
-Tighten every bolt
+Tighten all bolts
 = 모든 볼트 조이기
 
 Tightens the bolts of every part that is on the car.
@@ -831,8 +831,8 @@ Game screen: pesos and Warp Crystals. The other items and the story flags are in
 A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
 = 체크하면 항목의 내용이 모두 밝혀집니다. 이름 뒤의 두 숫자는 알려진 정도를 나타냅니다.
 
-Buy every upgrade
-= 모든 업그레이드 구매
+Unlock all upgrades
+= 모든 업그레이드 잠금 해제
 
 CPU cores
 = CPU 코어
@@ -846,8 +846,8 @@ Cores collected
 Creature cores
 = 크리처 코어
 
-Fill the whole ship log
-= 항해 일지 모두 채우기
+Complete the ship log
+= 함선 기록 완성
 
 Gives every hero the experience of level 10 and every rank of its skills.
 = 모든 영웅에게 레벨 10의 경험치와 모든 스킬 등급을 줍니다.
@@ -864,14 +864,14 @@ Home computer
 Iron challenge
 = 강철 도전
 
-Learn every signal
-= 모든 신호 익히기
+Unlock all signals
+= 모든 신호 잠금 해제
 
 Marks every entry of the ship log as found and read.
 = 항해 일지의 모든 항목을 찾아서 읽은 것으로 표시합니다.
 
-Master every hero
-= 모든 영웅 마스터
+Max all heroes
+= 모든 영웅 최대로
 
 RAM (GB)
 = RAM (GB)
@@ -5942,7 +5942,7 @@ Story abilities
 The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
 = 스토리에서 하나씩 얻게 됩니다. 일찍 얻으면 게임이 예상하기 전에 다른 장소에 갈 수도 있습니다.
 
-Unlock every cosmetic
+Unlock all cosmetics
 = 모든 치장품 잠금 해제
 
 Unlock every perk
@@ -5965,8 +5965,8 @@ Every skill is at 10 already.
 Gives the ranger shown every perk listed here.
 = 표시된 Ranger에게 여기 있는 모든 퍽을 줍니다.
 
-Learn every perk
-= 모든 퍽 배우기
+Unlock all perks
+= 모든 특전 잠금 해제
 
 Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
 = Ranger가 이미 가진 퍽은 체크된 채로 남습니다. 기술에 묶인 퍽은 그 기술이 충분히 높을 때 가장 쓸모 있습니다.
@@ -6044,10 +6044,10 @@ New York
 Tokyo
 = 도쿄
 
-Max every class
+Max all classes
 = 모든 클래스 최대로
 
-Max every weapon
+Max all weapons
 = 모든 무기 최대로
 
 Pump-action shotgun
@@ -6068,8 +6068,8 @@ AR-10 sniper rifle
 Tier (0 to 4)
 = 등급(0~4)
 
-Unlock every outfit and reward
-= 모든 의상과 보상 해금
+Unlock all outfits and rewards
+= 모든 의상과 보상 잠금 해제
 
 Unlocks everything in the Unlocks list.
 = 해금 목록에 있는 것을 전부 해금합니다.
@@ -6343,10 +6343,10 @@ Unlimited stamina
 Unlimited water
 = 무제한 물
 
-Unlock every recipe
-= 모든 제작법 잠금 해제
+Unlock all recipes
+= 모든 레시피 잠금 해제
 
-Unlock every reward
+Unlock all rewards
 = 모든 보상 잠금 해제
 
 Vents
@@ -6582,8 +6582,8 @@ Type B
 Type C
 = C형
 
-Unlock every ship
-= 모든 함선 해제
+Unlock all ships
+= 모든 함선 잠금 해제
 
 Unlocks every ship with all its layouts.
 = 모든 함선을 모든 배치와 함께 해제합니다.
@@ -6674,7 +6674,7 @@ Puts back up everything that was knocked down at the Space Center.
 Raises every building to its third and last level.
 = 모든 건물을 마지막 단계인 3레벨로 올립니다.
 
-Repair every building
+Repair all buildings
 = 모든 건물 수리
 
 Runway
@@ -6698,13 +6698,10 @@ Times crafted
 Tracking station
 = 추적소
 
-Train the whole crew
-= 승무원 모두 훈련
-
 Unlocks every level of every skill without spending skill points.
 = 기술 포인트를 쓰지 않고 모든 기술의 모든 단계를 해제합니다.
 
-Upgrade every building
+Upgrade all buildings
 = 모든 건물 업그레이드
 
 Vehicle assembly building
@@ -6811,9 +6808,6 @@ Closed
 Collect
 = 수집
 
-Collect every upgrade
-= 모든 업그레이드 수집
-
 Compression tester
 = 압축 테스터
 
@@ -6871,8 +6865,8 @@ Faster part removal
 Faster walking
 = 빠른 걸음
 
-Fill every barrel and crate
-= 모든 술통과 상자 채우기
+Fill all barrels and crates
+= 모든 통과 상자 채우기
 
 Fills each barrel and crate you own to what it holds.
 = 가진 술통과 상자를 각각의 용량까지 채웁니다.
@@ -6925,7 +6919,7 @@ Marks every upgrade hidden on the maps as collected.
 Marks every watchtower as found, which uncovers the map around it.
 = 모든 감시탑을 발견한 것으로 표시해 주변 지도를 밝힙니다.
 
-Max every perk
+Max all perks
 = 모든 특전 최대로
 
 Mileage
@@ -6952,8 +6946,8 @@ Online orders done
 Online orders failed
 = 실패한 온라인 주문
 
-Open every garage
-= 모든 차고 열기
+Unlock all garages
+= 모든 차고 잠금 해제
 
 Opens the garage of every map that has one.
 = 차고가 있는 모든 지도의 차고를 엽니다.
@@ -6988,7 +6982,7 @@ Rent
 Reveal
 = 공개
 
-Reveal every watchtower
+Reveal all watchtowers
 = 모든 감시탑 공개
 
 SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
@@ -8097,8 +8091,8 @@ Every engram is learned.
 Imprint (%)
 = 각인 (%)
 
-Learn every engram
-= 모든 엔그램 배우기
+Unlock all engrams
+= 모든 엔그램 잠금 해제
 
 Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
 = 포인트로 배우는 모든 맵의 엔그램을 전부 배웁니다. 테크 엔그램은 여전히 보스에게서 얻습니다.
@@ -8164,9 +8158,6 @@ Core Keeper
 
 Every skill is at level 100.
 = 모든 스킬이 레벨 100입니다.
-
-Every skill to level 100
-= 모든 스킬을 레벨 100으로
 
 Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
 = 각 스킬의 경험치입니다. 레벨 100에서 멈춥니다. 아직 쓰지 않은 스킬은 세이브에 없습니다.
@@ -8333,9 +8324,6 @@ Driver and trucks
 Garages
 = 차고
 
-Own every garage
-= 모든 차고 소유
-
 Buys every garage on the map and makes each one large, for free.
 = 지도에 있는 모든 차고를 무료로 사서 대형으로 만듭니다.
 
@@ -8345,8 +8333,8 @@ A tiny garage has room for one truck and driver, a small one for three and a lar
 No city matches.
 = 일치하는 도시가 없습니다.
 
-Visit every city
-= 모든 도시 방문
+Unlock all cities
+= 모든 도시 잠금 해제
 
 Marks every city with a company or garage as visited, as if you had driven there.
 = 회사나 차고가 있는 모든 도시를 직접 다녀온 것처럼 방문한 것으로 표시합니다.
@@ -8362,8 +8350,8 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 Learn all in this list
 = 이 목록 모두 배우기
 
-Learn all techs
-= 모든 테크 배우기
+Unlock all techs
+= 모든 기술 잠금 해제
 
 Tick a tech to learn it, then choose which one to use.
 = 테크를 체크해 배운 다음 사용할 것을 고르세요.
@@ -8421,8 +8409,8 @@ Game screen: cats, faction relations and research (quick.save), and each squad m
 How each faction feels about yours, from −100 (at war) to 100 (allies).
 = 각 세력이 당신의 세력을 어떻게 생각하는지 나타냅니다. −100(전쟁)부터 100(동맹)까지입니다.
 
-Learn all research
-= 모든 연구 배우기
+Unlock all research
+= 모든 연구 잠금 해제
 
 Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
 = 연구대에서 배울 수 있는 것을 모두 배웁니다. 무기와 방어구 설계도는 여전히 사거나 찾아야 합니다.
@@ -8555,8 +8543,8 @@ Immunity
 Interests
 = 관심사
 
-Learn every skill
-= 모든 스킬 배우기
+Unlock all skills
+= 모든 스킬 잠금 해제
 
 Look after everyone
 = 모두 돌보기
@@ -8703,9 +8691,6 @@ Health, hunger, sanity and temperature, the inventory, worn backpack and every c
 
 # src/game_ui/raft.rs
 
-Learn every recipe
-= 모든 제작법 배우기
-
 Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
 = 연구대에서 배울 수 있는 제작법을 모두 배웁니다. 설계도로 얻는 제작법은 직접 찾아야 합니다.
 
@@ -8803,9 +8788,6 @@ Project Zomboid
 
 Other skills
 = 기타 스킬
-
-Every skill to level 10
-= 모든 스킬 10레벨로
 
 Changing a level also sets the experience that level starts with.
 = 레벨을 바꾸면 경험치도 그 레벨의 시작 값으로 맞춰집니다.
@@ -9163,8 +9145,8 @@ Holds
 Part-used resources and packs, and every big canister that holds something.
 = 쓰다 남은 자원과 묶음, 그리고 내용물이 있는 모든 대형 캐니스터입니다.
 
-Refill tethers and packs
-= 테더와 묶음 채우기
+Fill all tethers and packs
+= 모든 테더와 팩 채우기
 
 Research bytes
 = 연구 바이트
@@ -11308,10 +11290,7 @@ Hall of Gods
 Hot springs
 = 온천
 
-Hunter's Journal ({0} of {1} complete)
-= 사냥꾼의 일지 ({0}/{1} 완성)
-
-Hunter's Journal ({0} of {1})
+Hunter's Journal ({0}/{1})
 = 사냥꾼의 일지 ({0}/{1})
 
 Kills left
@@ -11359,7 +11338,7 @@ Stag stations
 Statue
 = 동상
 
-Tools ({0} of {1})
+Tools ({0}/{1})
 = 도구 ({0}/{1})
 
 Trams
@@ -11436,8 +11415,8 @@ Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, pl
 
 # src/game_ui/gungeon.rs
 
-Unlock every shop item
-= 상점 아이템 모두 해제
+Unlock all shop items
+= 모든 상점 아이템 잠금 해제
 
 Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
 = 브리치 상점에서 헤게모니 크레딧으로 파는 총과 아이템을 크레딧을 쓰지 않고 모두 구매합니다.
@@ -11448,8 +11427,8 @@ Hidden Gungeoneers
 A ticked Gungeoneer can be picked in the Breach.
 = 체크한 건저니어는 브리치에서 선택할 수 있습니다.
 
-Fill the Ammonomicon
-= 아모노미콘 채우기
+Complete the Ammonomicon
+= 아모노미콘 완성
 
 Marks every gun and item as found, so its page can be read.
 = 모든 총과 아이템을 발견한 것으로 표시해 해당 페이지를 읽을 수 있게 합니다.
@@ -11599,8 +11578,8 @@ Fills the battery in every tool you carry.
 Filter blueprints…
 = 설계도 필터…
 
-Learn all blueprints
-= 모든 설계도 배우기
+Unlock all blueprints
+= 모든 설계도 잠금 해제
 
 Learns every blueprint in the list.
 = 목록의 모든 설계도를 배웁니다.
@@ -11694,14 +11673,11 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 
 # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
-Unlock every blueprint found
-= 찾은 설계도 모두 해금
+Unlock all blueprints found
+= 찾은 모든 설계도 잠금 해제
 
 Pays off the blueprints already handed to the Collector, and adds no others.
 = 수집가에게 이미 넘긴 설계도의 비용을 모두 지불합니다. 다른 설계도는 추가하지 않습니다.
-
-Unlock every blueprint
-= 모든 설계도 해금
 
 Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
 = 모든 무기, 스킬, 변이, 특성, 의상, 머리, 업그레이드. 확장팩 항목은 해당 확장팩이 설치되어 있어야 합니다.
@@ -11853,8 +11829,8 @@ These are the stats before the bonuses a weapon class or an item works out durin
 Danger levels
 = 위험 단계
 
-Unlock Danger 5 for every character
-= 모든 캐릭터의 위험 5 해금
+Unlock Danger 5 for all characters
+= 모든 캐릭터의 위험 5 잠금 해제
 
 Every character in the save can be played on any Danger level, on every map listed for them.
 = 세이브의 모든 캐릭터를 목록에 있는 모든 맵에서 어떤 위험 단계로든 플레이할 수 있습니다.
@@ -12053,8 +12029,8 @@ Cards
 Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
 = 게임 화면: 1, 2, 3막과 Kaycee's Mod의 덱(카드를 이름으로 선택), 카드에 추가한 공격력과 체력과 인장, 아이템, 화폐, 목숨, 2막 카드 수집품
 
-Get every act 2 card
-= 2막 카드 모두 얻기
+Unlock all act 2 cards
+= 2막 카드 모두 잠금 해제
 
 Pelts
 = 모피
@@ -12676,8 +12652,8 @@ Completion marks
 Fills the Collection page of the stats menu.
 = 통계 메뉴의 수집품 페이지를 채웁니다.
 
-Get every completion mark
-= 모든 완료 표식 얻기
+Unlock all completion marks
+= 모든 완료 표시 잠금 해제
 
 Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
 = 모든 캐릭터에게 어려움 난이도의 표식을 전부 주고, Greed 모드는 Greedier로 설정합니다. 표식으로 해금되는 것은 업적 탭에 있습니다.
@@ -13216,14 +13192,14 @@ Money, social stats, Confidant ranks, items, Joker's Personas and the compendium
 Compendium
 = 페르소나 전서
 
-Compendium ({0} of {1})
+Compendium ({0}/{1})
 = 페르소나 전서 ({0}/{1})
 
 e.g. Jack Frost
 = 예: Jack Frost
 
-Register every Persona
-= 모든 페르소나 등록
+Unlock all Personas
+= 모든 페르소나 잠금 해제
 
 Every Persona is already registered.
 = 모든 페르소나가 이미 등록되어 있습니다.
@@ -18846,8 +18822,8 @@ Files in use
 Fill all ammo
 = 모든 탄약 채우기
 
-Fill every tank
-= 모든 탱크 채우기
+Fill all tanks
+= 모든 연료 탱크 채우기
 
 Filler
 = 필러
@@ -18879,8 +18855,8 @@ Finances
 Finesse
 = 기교
 
-Finish every platform (grade 4)
-= 모든 플랫폼 완료 (등급 4)
+Complete all platforms (grade 4)
+= 모든 플랫폼 완료(4등급)
 
 Finished tutorial
 = 튜토리얼 완료
@@ -20253,8 +20229,8 @@ Marines
 Mario
 = Mario
 
-Mark every boss defeated
-= 쓰러뜨린 모든 보스 표시
+Complete all bosses
+= 모든 보스 완료
 
 Marksman
 = 사수
@@ -21003,11 +20979,11 @@ Only the host's save counts in a multiplayer game.
 Only useful if you own the DLC
 = DLC가 있을 때만 유용합니다
 
-Open every Mother Base section
-= 모든 Mother Base 구역 열기
+Unlock all Mother Base sections
+= 마더 베이스의 모든 부서 잠금 해제
 
-Open every waypoint
-= 모든 웨이포인트 열기
+Unlock all waypoints
+= 모든 웨이포인트 잠금 해제
 
 Open on the map
 = 지도에서 열기
@@ -21468,8 +21444,8 @@ Radiation
 Rage
 = 분노
 
-Raise every scrap item to 200
-= 모든 고철 아이템을 200으로 올리기
+Max all scrap items
+= 모든 고철 아이템 최대로
 
 Raise everyone to 8 hearts
 = 모두 하트 8개로 올리기
@@ -21654,8 +21630,8 @@ Renegade
 Renown level
 = 명성 레벨
 
-Repair every vehicle
-= 모든 탈것 수리
+Repair all vehicles
+= 모든 차량 수리
 
 Repairs
 = 수리
@@ -22068,8 +22044,8 @@ Sessions played
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = 각 탄약 종류를 해당 SDU 레벨이 수용하는 양으로 설정합니다(유물 및 클래스 모드 보너스 제외).
 
-Set every stack to 99
-= 모든 스택을 99로 설정
+Max all stacks
+= 모든 묶음 최대로
 
 Set your treasury to 9,999,999
 = 국고를 9,999,999로 설정
@@ -26235,9 +26211,6 @@ Max Health
 Max bioelectric energy
 = 최대 생체전기 에너지
 
-Max crafting materials (1 stack)
-= 제작 재료 최대로 (1스택)
-
 Max heat
 = 최대 열
 
@@ -28775,8 +28748,8 @@ Ascension {0}
 Attribute {0}
 = 속성 {0}
 
-Backpack ({0} kinds)
-= 배낭({0}종)
+Backpack ({0})
+= 배낭 ({0})
 
 Change perk ranks
 = 퍽 랭크 변경
@@ -28790,8 +28763,8 @@ Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 Floor {0}
 = {0}층
 
-Inventory ({0} stacks)
-= 인벤토리({0}스택)
+Inventory ({0})
+= 인벤토리 ({0})
 
 Item names come from a short list the game's own code refers to; other items show their prototype number (the names are in the game's data files). › marks items inside a container above.
 = 아이템 이름은 게임 자체 코드가 참조하는 짧은 목록에서 가져오며, 다른 아이템은 프로토타입 번호로 표시됩니다(이름은 게임 데이터 파일에 있음). ›는 위의 컨테이너 안에 있는 아이템을 나타냅니다.
@@ -28805,8 +28778,8 @@ Java {0}
 Levels 0–10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices.
 = 레벨 0–10. XP를 올리는 것이 자연스러운 방법입니다. 게임이 밤사이 스킬 레벨을 올려 주며 5와 10에서 직업을 고를 수 있습니다. 레벨을 직접 설정하면 이 선택을 건너뜁니다.
 
-Max consumables ({0} each)
-= 소모품 최대로(각 {0}개)
+Max consumables
+= 소모품 최대로
 
 Objective: {0}
 = 목표: {0}
@@ -29000,8 +28973,8 @@ ID No. {0}
 IV (0–31)
 = IV (0–31)
 
-Inventory ({0} of {1} slots)
-= 인벤토리 ({0} / {1} 슬롯)
+Inventory ({0}/{1})
+= 인벤토리 ({0}/{1})
 
 List ({0})
 = 목록 ({0})
@@ -29015,8 +28988,8 @@ Map {0}
 Max HP 16 + 4 × LV and AT 10 + 2 × (LV − 1), as the game sets them when you level up (LV 1 to 19).
 = 최대 HP 16 + 4 × LV, AT 10 + 2 × (LV − 1)로, 레벨 업 시 게임이 설정하는 값입니다(LV 1~19).
 
-Max crafting materials ({0} stacks)
-= 제작 재료 최대로 ({0}스택)
+Max crafting materials ({0})
+= 제작 재료 최대로 ({0})
 
 Max crafting materials needs a character saved by Terraria 1.4.4 or later (older versions stack materials lower).
 = 제작 재료 최대로는 Terraria 1.4.4 이상에서 저장한 캐릭터가 필요합니다(이전 버전은 재료 스택이 더 작습니다).
@@ -29237,8 +29210,8 @@ Loot ({0})
 Materials you have picked up at least once. Most hold 99; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings hold 999, and Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash and Rhema hold 9999.
 = 한 번 이상 획득한 재료입니다. 대부분 99개까지 보유하며, Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine, Iron Filings는 999개, Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash, Rhema는 9999개까지 보유합니다.
 
-Max ammo SDUs ({0})
-= 탄약 SDU 최대로 ({0})
+Max ammo SDUs
+= 탄약 SDU 최대로
 
 No skill points to spend right now: add a Skill Point in Items below to give some. Skill experience fills toward the next point; the game hands it out once it's full.
 = 지금은 사용할 스킬 포인트가 없습니다. 아래 아이템에서 Skill Point를 추가해 주세요. 스킬 경험치는 다음 포인트를 향해 차오르며, 가득 차면 게임이 지급합니다.
@@ -29435,11 +29408,8 @@ playing as {0}
 saved with game version {0}
 = 게임 버전 {0}에서 저장됨
 
-{0}  ({1} of {2} on)
-= {0}  ({2}개 중 {1}개 켜짐)
-
-{0}  ({1} of {2})
-= {0}  ({2}개 중 {1}개)
+{0}  ({1}/{2})
+= {0}  ({1}/{2})
 
 {0} (KIA)
 = {0} (KIA)
@@ -36473,9 +36443,6 @@ Lifetime reward points
 
 Martial Arts
 = 무술
-
-Max every skill
-= 모든 스킬 최대로
 
 Mixology
 = 믹솔로지
@@ -46505,8 +46472,8 @@ Unlock base game cookbooks
 Unlock Shadow of the Erdtree cookbooks
 = Shadow of the Erdtree 요리책 해금
 
-Unlock every whetblade
-= 모든 숫돌 해금
+Unlock all whetblades
+= 모든 숫돌칼 잠금 해제
 
 Reveal base game map
 = 본편 지도 공개
@@ -47591,8 +47558,8 @@ Artifacts found
 {0}: {1} of {2}
 = {0}: {1} / {2}
 
-Mark every collection complete
-= 모든 컬렉션 완성
+Complete all collections
+= 모든 수집품 완료
 
 Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
 = 아직 잡거나 찾지 않은 물고기, 광물, 유물을 모두 한 번씩 추가합니다. 저장 파일에 이미 있는 항목의 수와 크기는 그대로입니다.
@@ -47626,9 +47593,6 @@ Crafting recipes: {0} of {1} known
 
 Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
 = 모든 방을 완료합니다: 모든 번들, 방의 복구 표시와 우편 플래그. 연출과 루이스의 편지는 재생되지 않습니다.
-
-Learn all recipes
-= 모든 레시피 배우기
 
 Mail flags
 = 우편 플래그
@@ -49113,8 +49077,8 @@ Unlock base game summoning pools
 Unlock Land of Shadow summoning pools
 = 그림자 땅의 소환 샘 해금
 
-Unlock every colosseum
-= 모든 콜로세움 해금
+Unlock all colosseums
+= 모든 투기장 잠금 해제
 
 A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
 = 체크한 소환 샘은 활성화되어 그곳에서 협력자를 소환할 수 있습니다. 샘은 지역 이름으로 표시되며, 게임에는 따로 이름이 없습니다.
@@ -49641,8 +49605,8 @@ Civil abilities
 Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
 = 각 능력에 쓴 포인트(아이템과 재능 제외): 전투 능력은 10까지, 시민 능력은 5까지입니다. 아직 쓰지 않은 능력 포인트는 캐릭터 아래에 있습니다.
 
-Talents ({0} of {1})
-= 재능 ({1}개 중 {0}개)
+Talents ({0}/{1})
+= 재능 ({0}/{1})
 
 Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
 = 재능에 체크하면 주고, 체크를 풀면 없앱니다. 재능 포인트는 바뀌지 않습니다. 종족, 퀘스트, Gift Bag 재능은 나오지 않으며 그대로 남습니다.
@@ -50185,7 +50149,7 @@ Weapons, supers and charms, player {0}
 e.g. blueprint, boss
 = 예: blueprint, boss
 
-{0} ({1} of {2})
+{0} ({1}/{2})
 = {0} ({1}/{2})
 
 Utility
@@ -50859,14 +50823,14 @@ bfsgame00.sav (title id 0100FF500E34A000)
 Pictos
 = 픽토스
 
-Get all pictos
-= 모든 픽토스 획득
+Unlock all pictos
+= 모든 픽토 잠금 해제
 
 Adds every picto you don't have, at level 1.
 = 없는 픽토스를 모두 1레벨로 추가합니다.
 
-Learn all pictos you have
-= 보유한 픽토스 모두 습득
+Unlock all pictos you have
+= 보유한 모든 픽토 잠금 해제
 
 Marks the Lumina of each picto you have as learned.
 = 보유한 각 픽토스의 루미나를 습득한 것으로 표시합니다.
@@ -50907,8 +50871,8 @@ Experience of the hostesses at Majima's cabaret club. The platinum hostesses rea
 Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
 = 무기 공방의 모든 재료를 마지마가 가질 수 있는 최대치인 999개로 올리고, 없는 재료도 추가합니다.
 
-Get all weapons
-= 모든 무기 획득
+Unlock all weapons
+= 모든 무기 잠금 해제
 
 Get all gear
 = 모든 장비 획득
@@ -69040,9 +69004,6 @@ Hardened
 {0} party member in this slot
 = 이 슬롯의 파티 멤버 {0}명
 
-Backpack ({0} kind)
-= 배낭({0}종)
-
 {0} free slot
 = 빈 칸 {0}개
 
@@ -69087,12 +69048,6 @@ Goes off in {0} day
 
 Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
 = {0}주기  ·  듀플리컨트 {1}명  ·  Oxygen Not Included
-
-Inventory ({0} stack)
-= 인벤토리({0}스택)
-
-Max crafting materials ({0} stack)
-= 제작 재료 최대로 ({0}스택)
 
 {0} cinematic seen
 = 시청한 시네마틱 {0}개
@@ -72263,7 +72218,7 @@ MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your 
 Mad Batting, course {0}
 = 매드 배팅, 코스 {0}
 
-Max every bond
+Max all bonds
 = 모든 유대 최대로
 
 Mutators
@@ -72278,8 +72233,8 @@ Parks
 Profit
 = 수익
 
-Raise every Sujimon to level 50
-= 모든 스지몬을 레벨 50으로
+Max all Sujimon levels
+= 모든 스지몬 레벨 최대로
 
 Raise to 50
 = 50으로 올리기

@@ -355,7 +355,7 @@ fn quirks(ui: &mut Ui, cx: &mut GameCtx, b: &str) {
                 continue;
             };
             ui.horizontal(|ui| {
-                ui.strong(trf("{0} ({1} of {2})", &[&name, &of.len(), &most(kind)]));
+                ui.strong(trf("{0} ({1}/{2})", &[&name, &of.len(), &most(kind)]));
                 if change && of.len() < most(kind) {
                     let offer: Vec<_> = QUIRKS.iter().filter(|q| q.2 == kind && !q.3 && !all.contains_key(q.0)).map(|q| (q.0, q.1)).collect();
                     if let Some(id) = adder(ui, add, add, &offer) {
@@ -588,7 +588,7 @@ fn dd2_run(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     rule(ui, TORCH);
-    panel(ui, &crate::i18n::trf("Inventory ({0} of {1} slots)", &[&items.len(), &cx.get("/inventory/m_items").and_then(Value::as_array).map_or(0, Vec::len)]), |ui| {
+    panel(ui, &crate::i18n::trf("Inventory ({0}/{1})", &[&items.len(), &cx.get("/inventory/m_items").and_then(Value::as_array).map_or(0, Vec::len)]), |ui| {
         if items.is_empty() {
             ui.weak(tr("Empty."));
         }

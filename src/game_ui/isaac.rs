@@ -93,7 +93,7 @@ fn marks(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let path = |c: &str, m: &str| format!("/Marks/{}/{}", esc(c), esc(m));
     panel(ui, "Completion marks", |ui| {
-        if quick_button(ui, tr("Get every completion mark"), tr("Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.")) {
+        if quick_button(ui, tr("Unlock all completion marks"), tr("Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.")) {
             for c in &who {
                 for m in MARKS {
                     if cx.get(&path(c, m)).is_some() {

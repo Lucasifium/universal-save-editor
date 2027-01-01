@@ -161,7 +161,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
     ui.add_space(8.0);
 
     let items = keys(cx, "/Inventory");
-    panel(ui, &trf("Inventory ({0} stacks)", &[&items.len()]), |ui| {
+    panel(ui, &trf("Inventory ({0})", &[&items.len()]), |ui| {
         if items.is_empty() {
             ui.label(tr("Nothing carried."));
             return;

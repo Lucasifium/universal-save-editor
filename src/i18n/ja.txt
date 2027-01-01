@@ -723,7 +723,7 @@ Tune the engine
 Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
 = バルブ、キャブレター、点火時期、ベルト、アライメントを適正値にします。減速比はそのままです。
 
-Tighten every bolt
+Tighten all bolts
 = すべてのボルトを締める
 
 Tightens the bolts of every part that is on the car.
@@ -831,8 +831,8 @@ Game screen: pesos and Warp Crystals. The other items and the story flags are in
 A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
 = チェックを入れると、その項目の内容がすべて明らかになります。名前の後の 2 つの数字は、判明している数を示します。
 
-Buy every upgrade
-= すべてのアップグレードを購入
+Unlock all upgrades
+= すべてのアップグレードをアンロック
 
 CPU cores
 = CPU コア数
@@ -846,8 +846,8 @@ Cores collected
 Creature cores
 = クリーチャーコア
 
-Fill the whole ship log
-= 航行記録をすべて埋める
+Complete the ship log
+= 船のログを完成させる
 
 Gives every hero the experience of level 10 and every rank of its skills.
 = すべてのヒーローにレベル 10 の経験値と、スキルの全ランクを与えます。
@@ -864,14 +864,14 @@ Home computer
 Iron challenge
 = アイアンチャレンジ
 
-Learn every signal
-= すべての信号を覚える
+Unlock all signals
+= すべての信号をアンロック
 
 Marks every entry of the ship log as found and read.
 = 航行記録のすべての項目を発見済みかつ既読にします。
 
-Master every hero
-= 全ヒーローを極める
+Max all heroes
+= すべてのヒーローを最大にする
 
 RAM (GB)
 = RAM (GB)
@@ -5942,8 +5942,8 @@ Story abilities
 The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
 = ストーリーで一つずつ手に入ります。早く手に入れると、ゲームの想定より先の場所に行けてしまうことがあります。
 
-Unlock every cosmetic
-= すべてのコスメティックを解除
+Unlock all cosmetics
+= すべてのコスメをアンロック
 
 Unlock every perk
 = すべてのパークを解除
@@ -5965,8 +5965,8 @@ Every skill is at 10 already.
 Gives the ranger shown every perk listed here.
 = 表示中のレンジャーに、ここにあるすべてのパークを覚えさせます。
 
-Learn every perk
-= すべてのパークを習得
+Unlock all perks
+= すべてのパークをアンロック
 
 Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
 = 習得済みのパークはチェックされたままです。スキルに結び付いたパークは、そのスキルが十分に高いと効果的です。
@@ -6044,11 +6044,11 @@ New York
 Tokyo
 = 東京
 
-Max every class
-= 全クラスを最大にする
+Max all classes
+= すべてのクラスを最大にする
 
-Max every weapon
-= 全武器を最大にする
+Max all weapons
+= すべての武器を最大にする
 
 Pump-action shotgun
 = ポンプアクション式ショットガン
@@ -6068,8 +6068,8 @@ AR-10 sniper rifle
 Tier (0 to 4)
 = ティア（0～4）
 
-Unlock every outfit and reward
-= 衣装と報酬をすべて解除
+Unlock all outfits and rewards
+= すべての衣装と報酬をアンロック
 
 Unlocks everything in the Unlocks list.
 = 解除リストにあるものをすべて解除します。
@@ -6343,11 +6343,11 @@ Unlimited stamina
 Unlimited water
 = 水無制限
 
-Unlock every recipe
-= すべてのレシピを開放
+Unlock all recipes
+= すべてのレシピをアンロック
 
-Unlock every reward
-= すべての報酬を開放
+Unlock all rewards
+= すべての報酬をアンロック
 
 Vents
 = 換気設備
@@ -6582,8 +6582,8 @@ Type B
 Type C
 = タイプC
 
-Unlock every ship
-= 全艦を解放
+Unlock all ships
+= すべての船をアンロック
 
 Unlocks every ship with all its layouts.
 = すべての艦を、全レイアウトとともに解放します。
@@ -6674,8 +6674,8 @@ Puts back up everything that was knocked down at the Space Center.
 Raises every building to its third and last level.
 = すべての建物を最終段階のレベル3にします。
 
-Repair every building
-= 全建物を修理
+Repair all buildings
+= すべての建物を修理
 
 Runway
 = 滑走路
@@ -6698,14 +6698,11 @@ Times crafted
 Tracking station
 = 追跡ステーション
 
-Train the whole crew
-= クルー全員を訓練
-
 Unlocks every level of every skill without spending skill points.
 = スキルポイントを使わずに、全スキルの全レベルを解除します。
 
-Upgrade every building
-= 全建物をアップグレード
+Upgrade all buildings
+= すべての建物をアップグレード
 
 Vehicle assembly building
 = ロケット組立棟
@@ -6811,9 +6808,6 @@ Closed
 Collect
 = 回収
 
-Collect every upgrade
-= 全アップグレードを回収
-
 Compression tester
 = コンプレッションテスター
 
@@ -6871,8 +6865,8 @@ Faster part removal
 Faster walking
 = 移動速度アップ
 
-Fill every barrel and crate
-= 樽と木箱をすべて満タンに
+Fill all barrels and crates
+= すべての樽と箱を満たす
 
 Fills each barrel and crate you own to what it holds.
 = 持っている樽と木箱をそれぞれの容量まで満たします。
@@ -6925,8 +6919,8 @@ Marks every upgrade hidden on the maps as collected.
 Marks every watchtower as found, which uncovers the map around it.
 = すべての監視塔を発見済みにし、その周辺の地図を表示します。
 
-Max every perk
-= 全パークを最大に
+Max all perks
+= すべてのパークを最大にする
 
 Mileage
 = 走行距離
@@ -6952,8 +6946,8 @@ Online orders done
 Online orders failed
 = 失敗したオンライン注文
 
-Open every garage
-= 全ガレージを開放
+Unlock all garages
+= すべてのガレージをアンロック
 
 Opens the garage of every map that has one.
 = ガレージのあるすべてのマップで開放します。
@@ -6988,8 +6982,8 @@ Rent
 Reveal
 = 表示
 
-Reveal every watchtower
-= 全監視塔を発見済みに
+Reveal all watchtowers
+= すべての監視塔を表示
 
 SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
 = AppData\LocalLow\Nokta Games\Supermarket Simulator の SaveFile.es3（ほかの .es3 はバックアップ）。所持金、店のレベルとポイント、店の拡張と設備、未払いの請求、日数。先にゲームを終了してください。
@@ -8097,8 +8091,8 @@ Every engram is learned.
 Imprint (%)
 = 刷り込み (%)
 
-Learn every engram
-= すべてのエングラムを習得
+Unlock all engrams
+= すべてのエングラムをアンロック
 
 Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
 = ポイントで習得するエングラムを全マップ分すべて習得します。Tekエングラムはこれまでどおりボスから入手します。
@@ -8164,9 +8158,6 @@ Core Keeper
 
 Every skill is at level 100.
 = すべてのスキルがレベル100です。
-
-Every skill to level 100
-= 全スキルをレベル100に
 
 Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
 = 各スキルの経験値です。レベル100で止まります。まだ使っていないスキルはセーブにありません。
@@ -8333,9 +8324,6 @@ Driver and trucks
 Garages
 = 車庫
 
-Own every garage
-= すべての車庫を所有
-
 Buys every garage on the map and makes each one large, for free.
 = マップ上のすべての車庫を無料で購入し、大型にします。
 
@@ -8345,8 +8333,8 @@ A tiny garage has room for one truck and driver, a small one for three and a lar
 No city matches.
 = 一致する都市がありません。
 
-Visit every city
-= すべての都市を訪問
+Unlock all cities
+= すべての都市をアンロック
 
 Marks every city with a company or garage as visited, as if you had driven there.
 = 会社か車庫のあるすべての都市を、実際に走って行ったときと同じように訪問済みにします。
@@ -8362,8 +8350,8 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 Learn all in this list
 = この一覧をすべて習得
 
-Learn all techs
-= すべてのテックを習得
+Unlock all techs
+= すべての技術をアンロック
 
 Tick a tech to learn it, then choose which one to use.
 = テックにチェックを入れると習得します。そのあと、使うものを選んでください。
@@ -8421,8 +8409,8 @@ Game screen: cats, faction relations and research (quick.save), and each squad m
 How each faction feels about yours, from −100 (at war) to 100 (allies).
 = 各勢力があなたの勢力をどう思っているか。−100（戦争状態）から100（同盟）まで。
 
-Learn all research
-= すべての研究を習得
+Unlock all research
+= すべての研究をアンロック
 
 Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
 = 研究台で学べることをすべて習得します。武器と防具の設計図は、これまでどおり購入するか見つける必要があります。
@@ -8555,8 +8543,8 @@ Immunity
 Interests
 = 興味
 
-Learn every skill
-= すべてのスキルを習得
+Unlock all skills
+= すべてのスキルをアンロック
 
 Look after everyone
 = 全員の世話をする
@@ -8703,9 +8691,6 @@ Health, hunger, sanity and temperature, the inventory, worn backpack and every c
 
 # src/game_ui/raft.rs
 
-Learn every recipe
-= すべてのレシピを習得
-
 Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
 = 研究テーブルで習得できるレシピをすべて習得します。設計図のレシピは自分で見つける必要があります。
 
@@ -8803,9 +8788,6 @@ Project Zomboid
 
 Other skills
 = その他のスキル
-
-Every skill to level 10
-= 全スキルをレベル10に
 
 Changing a level also sets the experience that level starts with.
 = レベルを変えると、経験値もそのレベルの開始値になります。
@@ -9163,8 +9145,8 @@ Holds
 Part-used resources and packs, and every big canister that holds something.
 = 使いかけの資源と束、そして中身のある大型キャニスターです。
 
-Refill tethers and packs
-= テザーと束を補充
+Fill all tethers and packs
+= すべてのテザーとパックを補充
 
 Research bytes
 = 研究バイト
@@ -11308,10 +11290,7 @@ Hall of Gods
 Hot springs
 = 温泉
 
-Hunter's Journal ({0} of {1} complete)
-= 狩猟者の日誌 ({0}/{1} 完成)
-
-Hunter's Journal ({0} of {1})
+Hunter's Journal ({0}/{1})
 = 狩猟者の日誌 ({0}/{1})
 
 Kills left
@@ -11359,7 +11338,7 @@ Stag stations
 Statue
 = 像
 
-Tools ({0} of {1})
+Tools ({0}/{1})
 = 道具 ({0}/{1})
 
 Trams
@@ -11436,8 +11415,8 @@ Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, pl
 
 # src/game_ui/gungeon.rs
 
-Unlock every shop item
-= ショップの品をすべて解除
+Unlock all shop items
+= すべてのショップアイテムをアンロック
 
 Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
 = ブリーチの店がヘゲモニークレジットで売る銃とアイテムを、クレジットを使わずにすべて購入します。
@@ -11448,8 +11427,8 @@ Hidden Gungeoneers
 A ticked Gungeoneer can be picked in the Breach.
 = チェックを入れたガンジョニアはブリーチで選べます。
 
-Fill the Ammonomicon
-= アモノミコンを埋める
+Complete the Ammonomicon
+= 弾薬図鑑を完成させる
 
 Marks every gun and item as found, so its page can be read.
 = すべての銃とアイテムを発見済みにして、ページを読めるようにします。
@@ -11599,8 +11578,8 @@ Fills the battery in every tool you carry.
 Filter blueprints…
 = 設計図を絞り込む…
 
-Learn all blueprints
-= すべての設計図を習得
+Unlock all blueprints
+= すべての設計図をアンロック
 
 Learns every blueprint in the list.
 = 一覧の設計図をすべて習得します。
@@ -11694,14 +11673,11 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 
 # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
-Unlock every blueprint found
-= 見つけた設計図をすべて解放
+Unlock all blueprints found
+= 入手した設計図をすべてアンロック
 
 Pays off the blueprints already handed to the Collector, and adds no others.
 = コレクターに渡し済みの設計図の支払いを終えます。ほかの設計図は追加しません。
-
-Unlock every blueprint
-= すべての設計図を解放
 
 Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
 = すべての武器、スキル、変異、アスペクト、衣装、頭部、アップグレード。拡張のものは、その拡張のインストールが必要です。
@@ -11853,8 +11829,8 @@ These are the stats before the bonuses a weapon class or an item works out durin
 Danger levels
 = 危険度
 
-Unlock Danger 5 for every character
-= 全キャラクターの危険度5を解放
+Unlock Danger 5 for all characters
+= 全キャラクターの危険度 5 をアンロック
 
 Every character in the save can be played on any Danger level, on every map listed for them.
 = セーブ内の全キャラクターが、表示されている全マップでどの危険度でも遊べるようになります。
@@ -12053,8 +12029,8 @@ Cards
 Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
 = ゲーム画面：第1～3幕とKaycee's Modのデッキ（カードは名前で選択）、カードに追加した攻撃力・体力・印、アイテム、通貨、ライフ、第2幕のカードコレクション
 
-Get every act 2 card
-= 第2幕のカードをすべて入手
+Unlock all act 2 cards
+= 第 2 幕のカードをすべてアンロック
 
 Pelts
 = 毛皮
@@ -12676,8 +12652,8 @@ Completion marks
 Fills the Collection page of the stats menu.
 = 統計メニューのコレクションページを埋めます。
 
-Get every completion mark
-= すべての達成マークを付ける
+Unlock all completion marks
+= すべてのクリアマークをアンロック
 
 Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
 = 全キャラクターにハードの達成マークをすべて付け、Greed モードは Greedier にします。マークで解除されるものは実績タブにあります。
@@ -13216,14 +13192,14 @@ Money, social stats, Confidant ranks, items, Joker's Personas and the compendium
 Compendium
 = ペルソナ全書
 
-Compendium ({0} of {1})
-= ペルソナ全書（{0}/{1}）
+Compendium ({0}/{1})
+= ペルソナ全書 ({0}/{1})
 
 e.g. Jack Frost
 = 例: Jack Frost
 
-Register every Persona
-= すべてのペルソナを登録
+Unlock all Personas
+= すべてのペルソナをアンロック
 
 Every Persona is already registered.
 = すべてのペルソナが登録済みです。
@@ -18817,8 +18793,8 @@ Files in use
 Fill all ammo
 = 全弾薬を補充
 
-Fill every tank
-= 全タンクを満タンにする
+Fill all tanks
+= すべてのタンクを満タンにする
 
 Filler
 = フィラー
@@ -18850,8 +18826,8 @@ Finances
 Finesse
 = 技巧
 
-Finish every platform (grade 4)
-= 全プラットフォームをクリア(グレード4)
+Complete all platforms (grade 4)
+= すべてのプラットフォームを完成（グレード 4）
 
 Finished tutorial
 = チュートリアル完了
@@ -20244,8 +20220,8 @@ Marines
 Mario
 = マリオ
 
-Mark every boss defeated
-= 全ボスを撃破済みにする
+Complete all bosses
+= すべてのボスを撃破済みにする
 
 Marksman
 = 射撃手
@@ -20994,11 +20970,11 @@ Only the host's save counts in a multiplayer game.
 Only useful if you own the DLC
 = DLCを所有している場合のみ有効
 
-Open every Mother Base section
-= マザーベースの全セクションを開放
+Unlock all Mother Base sections
+= マザーベースの全部門をアンロック
 
-Open every waypoint
-= すべてのウェイポイントを開放
+Unlock all waypoints
+= すべてのウェイポイントをアンロック
 
 Open on the map
 = マップで開く
@@ -21459,8 +21435,8 @@ Radiation
 Rage
 = 怒り
 
-Raise every scrap item to 200
-= すべてのスクラップアイテムを200にする
+Max all scrap items
+= すべてのスクラップアイテムを最大にする
 
 Raise everyone to 8 hearts
 = 全員を8ハートにする
@@ -21645,8 +21621,8 @@ Renegade
 Renown level
 = 名声レベル
 
-Repair every vehicle
-= すべての乗り物を修理
+Repair all vehicles
+= すべての車両を修理
 
 Repairs
 = 修理
@@ -22059,8 +22035,8 @@ Sessions played
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = 各弾薬をSDUレベルの値に設定します(レリックやクラスMODのボーナスは含みません)。
 
-Set every stack to 99
-= すべてのスタックを99に設定
+Max all stacks
+= すべてのスタックを最大にする
 
 Set your treasury to 9,999,999
 = 国庫を9,999,999に設定
@@ -26247,9 +26223,6 @@ Max Health
 Max bioelectric energy
 = 最大生体電気エネルギー
 
-Max crafting materials (1 stack)
-= 最大クラフト素材（1スタック）
-
 Max heat
 = 最大熱
 
@@ -28784,8 +28757,8 @@ Ascension {0}
 Attribute {0}
 = 属性 {0}
 
-Backpack ({0} kinds)
-= バックパック（{0} 種類）
+Backpack ({0})
+= バックパック ({0})
 
 Change perk ranks
 = 特典ランクを変更
@@ -28799,8 +28772,8 @@ Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 Floor {0}
 = {0} 階
 
-Inventory ({0} stacks)
-= インベントリ（{0} スタック）
+Inventory ({0})
+= インベントリ ({0})
 
 Item names come from a short list the game's own code refers to; other items show their prototype number (the names are in the game's data files). › marks items inside a container above.
 = アイテム名はゲームのコードが参照する短いリストに基づきます。それ以外のアイテムはプロトタイプ番号で表示されます（名前はゲームのデータファイルにあります）。› は上のコンテナ内のアイテムを示します。
@@ -28814,8 +28787,8 @@ Java {0}
 Levels 0–10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices.
 = レベルは 0～10。XP を上げるのが自然な方法で、ゲームが一晩でスキルを上げ、5 と 10 で職業を選べます。レベルを直接設定すると、その選択は飛ばされます。
 
-Max consumables ({0} each)
-= 消耗品を最大に（各 {0}）
+Max consumables
+= 消耗品を最大に
 
 Objective: {0}
 = 目的：{0}
@@ -29009,8 +28982,8 @@ ID No. {0}
 IV (0–31)
 = 個体値 (0–31)
 
-Inventory ({0} of {1} slots)
-= 所持品 ({0} / {1} スロット)
+Inventory ({0}/{1})
+= 所持品 ({0}/{1})
 
 List ({0})
 = 一覧 ({0})
@@ -29024,8 +28997,8 @@ Map {0}
 Max HP 16 + 4 × LV and AT 10 + 2 × (LV − 1), as the game sets them when you level up (LV 1 to 19).
 = 最大HPは 16 + 4 × LV、ATは 10 + 2 × (LV − 1)。レベルアップ時にゲームが設定する値です（LV 1～19）。
 
-Max crafting materials ({0} stacks)
-= クラフト素材を最大に ({0} スタック)
+Max crafting materials ({0})
+= クラフト素材を最大に ({0})
 
 Max crafting materials needs a character saved by Terraria 1.4.4 or later (older versions stack materials lower).
 = クラフト素材を最大にするには、Terraria 1.4.4 以降で保存されたキャラクターが必要です（古いバージョンは素材のスタック上限が低くなります）。
@@ -29246,8 +29219,8 @@ Loot ({0})
 Materials you have picked up at least once. Most hold 99; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings hold 999, and Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash and Rhema hold 9999.
 = 一度でも拾ったことのある素材です。ほとんどは99個まで持てます。Desert Rose、Valley Madder、Briar Clam Shell、Clutchmine、Iron Filingsは999個、Wyrrite、Sharp Fang、Steelsilk、Bloody Hide、Magicked Ash、Rhemaは9999個まで持てます。
 
-Max ammo SDUs ({0})
-= 弾薬SDUを最大に（{0}）
+Max ammo SDUs
+= 弾薬SDUを最大に
 
 No skill points to spend right now: add a Skill Point in Items below to give some. Skill experience fills toward the next point; the game hands it out once it's full.
 = 今使えるスキルポイントはありません。下の「アイテム」にSkill Pointを追加すると増やせます。スキル経験値が次のポイントまで溜まると、ゲームがポイントを付与します。
@@ -29444,11 +29417,8 @@ playing as {0}
 saved with game version {0}
 = ゲームバージョン {0} で保存
 
-{0}  ({1} of {2} on)
-= {0}  ({2} 件中 {1} 件オン)
-
-{0}  ({1} of {2})
-= {0}  ({2} 件中 {1} 件)
+{0}  ({1}/{2})
+= {0}  ({1}/{2})
 
 {0} (KIA)
 = {0} (KIA)
@@ -36482,9 +36452,6 @@ Lifetime reward points
 
 Martial Arts
 = 武術
-
-Max every skill
-= 全スキルを最大にする
 
 Mixology
 = ミクソロジー
@@ -46504,8 +46471,8 @@ Unlock base game cookbooks
 Unlock Shadow of the Erdtree cookbooks
 = Shadow of the Erdtree の料理書を解放
 
-Unlock every whetblade
-= すべての砥石を解放
+Unlock all whetblades
+= すべての刃研ぎをアンロック
 
 Reveal base game map
 = 本編のマップを開示
@@ -47443,8 +47410,8 @@ Artifacts found
 {0}: {1} of {2}
 = {0}：{1} / {2}
 
-Mark every collection complete
-= すべてのコレクションを完成
+Complete all collections
+= すべてのコレクションを完了
 
 Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
 = まだ釣っていない・見つけていない魚、鉱物、遺物をすべて1回ずつ追加します。セーブにある項目の数とサイズは変わりません。
@@ -47478,9 +47445,6 @@ Crafting recipes: {0} of {1} known
 
 Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
 = すべての部屋を完了します。全バンドル、部屋の修復マーク、メールフラグが対象です。演出とルイスの手紙は再生されません。
-
-Learn all recipes
-= すべてのレシピを覚える
 
 Mail flags
 = メールフラグ
@@ -49115,8 +49079,8 @@ Unlock base game summoning pools
 Unlock Land of Shadow summoning pools
 = 影の地の召喚の泉を解放
 
-Unlock every colosseum
-= すべての闘技場を解放
+Unlock all colosseums
+= すべての闘技場をアンロック
 
 A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
 = チェックした召喚の泉は有効になり、そこで協力者を呼べます。泉はエリア名で表示されます(ゲーム内に名前はありません)。
@@ -49643,8 +49607,8 @@ Civil abilities
 Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
 = 各アビリティに割り振ったポイント（アイテムやタレントを除く）：戦闘アビリティは 10 まで、市民アビリティは 5 まで。未使用のアビリティポイントは「キャラクター」にあります。
 
-Talents ({0} of {1})
-= タレント（{1} 中 {0}）
+Talents ({0}/{1})
+= タレント ({0}/{1})
 
 Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
 = チェックでタレントを付与、外すと取り除きます。タレントポイントは変わりません。種族、クエスト、Gift Bag のタレントは表示されず、そのまま残ります。
@@ -50187,8 +50151,8 @@ Weapons, supers and charms, player {0}
 e.g. blueprint, boss
 = 例: blueprint, boss
 
-{0} ({1} of {2})
-= {0}（{1}/{2}）
+{0} ({1}/{2})
+= {0} ({1}/{2})
 
 Utility
 = ユーティリティ
@@ -50861,14 +50825,14 @@ bfsgame00.sav (title id 0100FF500E34A000)
 Pictos
 = ピクトス
 
-Get all pictos
-= すべてのピクトスを入手
+Unlock all pictos
+= すべてのピクトスをアンロック
 
 Adds every picto you don't have, at level 1.
 = 持っていないピクトスをすべてレベル1で追加します。
 
-Learn all pictos you have
-= 所持ピクトスをすべて習得
+Unlock all pictos you have
+= 所持しているピクトスをすべてアンロック
 
 Marks the Lumina of each picto you have as learned.
 = 所持している各ピクトスのルミナを習得済みにします。
@@ -50909,8 +50873,8 @@ Experience of the hostesses at Majima's cabaret club. The platinum hostesses rea
 Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
 = 武器工房の素材をすべて、真島が持てる最大の999個にし、持っていないものも追加します。
 
-Get all weapons
-= すべての武器を入手
+Unlock all weapons
+= すべての武器をアンロック
 
 Get all gear
 = すべての装備を入手
@@ -69078,9 +69042,6 @@ Hardened
 {0} party member in this slot
 = このスロットのパーティメンバー: {0} 人
 
-Backpack ({0} kind)
-= バックパック（{0} 種類）
-
 {0} free slot
 = 空きスロット：{0}
 
@@ -69125,12 +69086,6 @@ Goes off in {0} day
 
 Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
 = サイクル {0}  ·  デュプリカント {1} 人  ·  Oxygen Not Included
-
-Inventory ({0} stack)
-= インベントリ（{0} スタック）
-
-Max crafting materials ({0} stack)
-= クラフト素材を最大に ({0} スタック)
 
 {0} cinematic seen
 = 視聴済みシネマティック {0} 件
@@ -72301,8 +72256,8 @@ MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your 
 Mad Batting, course {0}
 = マッドバッティング、コース {0}
 
-Max every bond
-= すべての絆を最大に
+Max all bonds
+= すべての絆を最大にする
 
 Mutators
 = ミューテーター
@@ -72316,8 +72271,8 @@ Parks
 Profit
 = 利益
 
-Raise every Sujimon to level 50
-= すべてのスジモンをレベル 50 に
+Max all Sujimon levels
+= すべてのスジモンのレベルを最大にする
 
 Raise to 50
 = 50 にする

@@ -723,7 +723,7 @@ Tune the engine
 Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
 = Supapları, karbüratörleri, ateşlemeyi, kayışı ve rot ayarını iyi değerlere getirir. Dişli oranı değişmez.
 
-Tighten every bolt
+Tighten all bolts
 = Tüm cıvataları sık
 
 Tightens the bolts of every part that is on the car.
@@ -831,8 +831,8 @@ Game screen: pesos and Warp Crystals. The other items and the story flags are in
 A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
 = Bir işaret, kaydın anlattığı her şeyi açar. Addan sonraki iki sayı ne kadarının bilindiğini gösterir.
 
-Buy every upgrade
-= Tüm yükseltmeleri satın al
+Unlock all upgrades
+= Tüm yükseltmeleri aç
 
 CPU cores
 = CPU çekirdekleri
@@ -846,8 +846,8 @@ Cores collected
 Creature cores
 = Yaratık çekirdekleri
 
-Fill the whole ship log
-= Gemi günlüğünün tamamını doldur
+Complete the ship log
+= Gemi günlüğünü tamamla
 
 Gives every hero the experience of level 10 and every rank of its skills.
 = Her kahramana 10. seviyenin deneyimini ve yeteneklerinin tüm kademelerini verir.
@@ -864,14 +864,14 @@ Home computer
 Iron challenge
 = Demir mücadelesi
 
-Learn every signal
-= Tüm sinyalleri öğren
+Unlock all signals
+= Tüm sinyalleri aç
 
 Marks every entry of the ship log as found and read.
 = Gemi günlüğündeki her kaydı bulunmuş ve okunmuş olarak işaretler.
 
-Master every hero
-= Tüm kahramanlarda ustalaş
+Max all heroes
+= Tüm kahramanları azamiye çıkar
 
 RAM (GB)
 = RAM (GB)
@@ -5942,8 +5942,8 @@ Story abilities
 The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
 = Hikâye bunları birer birer verir. Birini erken almak, oyun seni beklemeden bazı yerlere ulaşmanı sağlayabilir.
 
-Unlock every cosmetic
-= Tüm kozmetiklerin kilidini aç
+Unlock all cosmetics
+= Tüm kozmetikleri aç
 
 Unlock every perk
 = Tüm avantajların kilidini aç
@@ -5965,8 +5965,8 @@ Every skill is at 10 already.
 Gives the ranger shown every perk listed here.
 = Gösterilen Rangera buradaki tüm avantajları verir.
 
-Learn every perk
-= Tüm avantajları öğren
+Unlock all perks
+= Tüm yetenek avantajlarını aç
 
 Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
 = Rangerın zaten sahip olduğu avantajlar işaretli kalır. Bir yeteneğe bağlı avantaj, o yetenek yeterince yüksek olduğunda en iyi sonucu verir.
@@ -6044,11 +6044,11 @@ New York
 Tokyo
 = Tokyo
 
-Max every class
-= Her sınıfı en üst düzeye çıkar
+Max all classes
+= Tüm sınıfları azamiye çıkar
 
-Max every weapon
-= Her silahı en üst düzeye çıkar
+Max all weapons
+= Tüm silahları azamiye çıkar
 
 Pump-action shotgun
 = Pompalı av tüfeği
@@ -6068,8 +6068,8 @@ AR-10 sniper rifle
 Tier (0 to 4)
 = Kademe (0-4)
 
-Unlock every outfit and reward
-= Tüm kıyafetlerin ve ödüllerin kilidini aç
+Unlock all outfits and rewards
+= Tüm kıyafet ve ödülleri aç
 
 Unlocks everything in the Unlocks list.
 = Kilitler listesindeki her şeyin kilidini açar.
@@ -6343,10 +6343,10 @@ Unlimited stamina
 Unlimited water
 = Sınırsız su
 
-Unlock every recipe
+Unlock all recipes
 = Tüm tarifleri aç
 
-Unlock every reward
+Unlock all rewards
 = Tüm ödülleri aç
 
 Vents
@@ -6582,7 +6582,7 @@ Type B
 Type C
 = C Tipi
 
-Unlock every ship
+Unlock all ships
 = Tüm gemileri aç
 
 Unlocks every ship with all its layouts.
@@ -6674,7 +6674,7 @@ Puts back up everything that was knocked down at the Space Center.
 Raises every building to its third and last level.
 = Her binayı üçüncü ve son seviyeye çıkarır.
 
-Repair every building
+Repair all buildings
 = Tüm binaları onar
 
 Runway
@@ -6698,13 +6698,10 @@ Times crafted
 Tracking station
 = Takip istasyonu
 
-Train the whole crew
-= Tüm mürettebatı eğit
-
 Unlocks every level of every skill without spending skill points.
 = Yetenek puanı harcamadan her becerinin tüm seviyelerini açar.
 
-Upgrade every building
+Upgrade all buildings
 = Tüm binaları yükselt
 
 Vehicle assembly building
@@ -6811,9 +6808,6 @@ Closed
 Collect
 = Topla
 
-Collect every upgrade
-= Tüm yükseltmeleri topla
-
 Compression tester
 = Kompresyon test cihazı
 
@@ -6871,8 +6865,8 @@ Faster part removal
 Faster walking
 = Daha hızlı yürüme
 
-Fill every barrel and crate
-= Tüm fıçı ve kasaları doldur
+Fill all barrels and crates
+= Tüm varil ve sandıkları doldur
 
 Fills each barrel and crate you own to what it holds.
 = Sahip olduğun her fıçı ve kasayı kapasitesine kadar doldurur.
@@ -6925,8 +6919,8 @@ Marks every upgrade hidden on the maps as collected.
 Marks every watchtower as found, which uncovers the map around it.
 = Tüm gözetleme kulelerini bulunmuş olarak işaretler ve çevrelerindeki haritayı açar.
 
-Max every perk
-= Tüm avantajları en üste çıkar
+Max all perks
+= Tüm yetenek avantajlarını azamiye çıkar
 
 Mileage
 = Kilometre
@@ -6952,7 +6946,7 @@ Online orders done
 Online orders failed
 = Başarısız çevrimiçi siparişler
 
-Open every garage
+Unlock all garages
 = Tüm garajları aç
 
 Opens the garage of every map that has one.
@@ -6988,7 +6982,7 @@ Rent
 Reveal
 = Göster
 
-Reveal every watchtower
+Reveal all watchtowers
 = Tüm gözetleme kulelerini göster
 
 SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
@@ -8097,8 +8091,8 @@ Every engram is learned.
 Imprint (%)
 = Bağlanma (%)
 
-Learn every engram
-= Bütün engramları öğren
+Unlock all engrams
+= Tüm engramları aç
 
 Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
 = Puanla alınan bütün engramları, tüm haritalar için öğrenir. Tek engramları yine boss'lardan gelir.
@@ -8164,9 +8158,6 @@ Core Keeper
 
 Every skill is at level 100.
 = Tüm beceriler 100. seviyede.
-
-Every skill to level 100
-= Tüm becerileri 100. seviye yap
 
 Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
 = Her becerinin deneyimi. 100. seviyede durur. Henüz kullanmadığın bir beceri kayıtta yoktur.
@@ -8333,9 +8324,6 @@ Driver and trucks
 Garages
 = Garajlar
 
-Own every garage
-= Tüm garajlara sahip ol
-
 Buys every garage on the map and makes each one large, for free.
 = Haritadaki her garajı ücretsiz satın alır ve büyük boya çıkarır.
 
@@ -8345,8 +8333,8 @@ A tiny garage has room for one truck and driver, a small one for three and a lar
 No city matches.
 = Eşleşen şehir yok.
 
-Visit every city
-= Tüm şehirleri ziyaret et
+Unlock all cities
+= Tüm şehirleri aç
 
 Marks every city with a company or garage as visited, as if you had driven there.
 = Şirketi veya garajı olan her şehri, oraya sürmüşsünüz gibi ziyaret edilmiş sayar.
@@ -8362,8 +8350,8 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 Learn all in this list
 = Bu listedekilerin hepsini öğren
 
-Learn all techs
-= Tüm teknikleri öğren
+Unlock all techs
+= Tüm teknolojileri aç
 
 Tick a tech to learn it, then choose which one to use.
 = Öğrenmek için bir tekniği işaretleyin, sonra hangisinin kullanılacağını seçin.
@@ -8421,8 +8409,8 @@ Game screen: cats, faction relations and research (quick.save), and each squad m
 How each faction feels about yours, from −100 (at war) to 100 (allies).
 = Her grubun sizinkine bakışı, −100 (savaşta) ile 100 (müttefik) arası.
 
-Learn all research
-= Tüm araştırmaları öğren
+Unlock all research
+= Tüm araştırmaları aç
 
 Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
 = Araştırma tezgâhının öğretebileceği her şeyi öğretir. Silah ve zırh planları yine satın alınır ya da bulunur.
@@ -8555,8 +8543,8 @@ Immunity
 Interests
 = İlgi alanları
 
-Learn every skill
-= Tüm yetenekleri öğren
+Unlock all skills
+= Tüm becerileri aç
 
 Look after everyone
 = Herkesle ilgilen
@@ -8703,9 +8691,6 @@ Health, hunger, sanity and temperature, the inventory, worn backpack and every c
 
 # src/game_ui/raft.rs
 
-Learn every recipe
-= Tüm tarifleri öğren
-
 Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
 = Araştırma masasının öğretebildiği tüm tarifleri öğretir. Planlardan gelen tarifleri yine bulman gerekir.
 
@@ -8803,9 +8788,6 @@ Project Zomboid
 
 Other skills
 = Diğer beceriler
-
-Every skill to level 10
-= Tüm beceriler 10. seviyeye
 
 Changing a level also sets the experience that level starts with.
 = Bir seviyeyi değiştirmek, tecrübeyi de o seviyenin başlangıcına ayarlar.
@@ -9163,8 +9145,8 @@ Holds
 Part-used resources and packs, and every big canister that holds something.
 = Yarım kalmış kaynaklar ve paketler ile içinde bir şey olan her büyük bidon.
 
-Refill tethers and packs
-= Bağlantıları ve paketleri doldur
+Fill all tethers and packs
+= Tüm bağlantı halatlarını ve paketleri doldur
 
 Research bytes
 = Araştırma baytları
@@ -11308,10 +11290,7 @@ Hall of Gods
 Hot springs
 = Kaplıcalar
 
-Hunter's Journal ({0} of {1} complete)
-= Avcının Günlüğü ({0}/{1} tamamlandı)
-
-Hunter's Journal ({0} of {1})
+Hunter's Journal ({0}/{1})
 = Avcının Günlüğü ({0}/{1})
 
 Kills left
@@ -11359,7 +11338,7 @@ Stag stations
 Statue
 = Heykel
 
-Tools ({0} of {1})
+Tools ({0}/{1})
 = Araçlar ({0}/{1})
 
 Trams
@@ -11436,8 +11415,8 @@ Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, pl
 
 # src/game_ui/gungeon.rs
 
-Unlock every shop item
-= Tüm dükkân eşyalarının kilidini aç
+Unlock all shop items
+= Tüm dükkân eşyalarını aç
 
 Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
 = Gedik'teki dükkânların Hegemony kredisiyle sattığı tüm silah ve eşyaları hiç kredi harcamadan satın alır.
@@ -11448,8 +11427,8 @@ Hidden Gungeoneers
 A ticked Gungeoneer can be picked in the Breach.
 = İşaretli bir Gungeoneer Gedik'te seçilebilir.
 
-Fill the Ammonomicon
-= Ammonomicon'u doldur
+Complete the Ammonomicon
+= Ammonomicon'u tamamla
 
 Marks every gun and item as found, so its page can be read.
 = Her silahı ve eşyayı bulunmuş olarak işaretler, böylece sayfası okunabilir.
@@ -11599,8 +11578,8 @@ Fills the battery in every tool you carry.
 Filter blueprints…
 = Planları filtrele…
 
-Learn all blueprints
-= Tüm planları öğren
+Unlock all blueprints
+= Tüm planları aç
 
 Learns every blueprint in the list.
 = Listedeki tüm planları öğrenir.
@@ -11694,14 +11673,11 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 
 # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
-Unlock every blueprint found
-= Bulunan tüm planların kilidini aç
+Unlock all blueprints found
+= Bulunan tüm planları aç
 
 Pays off the blueprints already handed to the Collector, and adds no others.
 = Koleksiyoncu'ya verilmiş planların bedelini öder, başka plan eklemez.
-
-Unlock every blueprint
-= Tüm planların kilidini aç
 
 Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
 = Tüm silahlar, beceriler, mutasyonlar, özellikler, kıyafetler, başlar ve geliştirmeler. Genişleme paketinden olanlar için o paketin kurulu olması gerekir.
@@ -11853,7 +11829,7 @@ These are the stats before the bonuses a weapon class or an item works out durin
 Danger levels
 = Tehlike seviyeleri
 
-Unlock Danger 5 for every character
+Unlock Danger 5 for all characters
 = Tüm karakterler için Tehlike 5'i aç
 
 Every character in the save can be played on any Danger level, on every map listed for them.
@@ -12053,8 +12029,8 @@ Cards
 Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
 = Oyun ekranı: 1., 2. ve 3. perdelerin ve Kaycee's Mod'un desteleri, her kart adıyla seçilir; bir karta eklenen güç, can ve mühürler; eşyalar, para ve canlar; 2. perdenin kart koleksiyonu
 
-Get every act 2 card
-= Tüm 2. Perde kartlarını al
+Unlock all act 2 cards
+= 2. perdenin tüm kartlarını aç
 
 Pelts
 = Postlar
@@ -12676,8 +12652,8 @@ Completion marks
 Fills the Collection page of the stats menu.
 = İstatistik menüsündeki koleksiyon sayfasını doldurur.
 
-Get every completion mark
-= Tüm işaretleri al
+Unlock all completion marks
+= Tüm tamamlama işaretlerini aç
 
 Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
 = Her karaktere zor seviyedeki tüm işaretleri, Greed modu için de Greedier verir. İşaretlerin açtıkları başarımlar sekmesindedir.
@@ -13216,14 +13192,14 @@ Money, social stats, Confidant ranks, items, Joker's Personas and the compendium
 Compendium
 = Rehber
 
-Compendium ({0} of {1})
+Compendium ({0}/{1})
 = Rehber ({0}/{1})
 
 e.g. Jack Frost
 = örn. Jack Frost
 
-Register every Persona
-= Tüm Persona'ları kaydet
+Unlock all Personas
+= Tüm Personaları aç
 
 Every Persona is already registered.
 = Tüm Persona'lar zaten kayıtlı.
@@ -18849,8 +18825,8 @@ Files in use
 Fill all ammo
 = Tüm cephaneyi doldur
 
-Fill every tank
-= Her tankı doldur
+Fill all tanks
+= Tüm depoları doldur
 
 Filler
 = Dolgu
@@ -18882,8 +18858,8 @@ Finances
 Finesse
 = İncelik
 
-Finish every platform (grade 4)
-= Her platformu bitir (derece 4)
+Complete all platforms (grade 4)
+= Tüm platformları tamamla (4. derece)
 
 Finished tutorial
 = Öğretici bitti
@@ -20256,8 +20232,8 @@ Marines
 Mario
 = Mario
 
-Mark every boss defeated
-= Yenilen her patronu işaretle
+Complete all bosses
+= Tüm patronları tamamla
 
 Marksman
 = Nişancı
@@ -21006,11 +20982,11 @@ Only the host's save counts in a multiplayer game.
 Only useful if you own the DLC
 = Yalnızca DLC'ye sahipseniz işe yarar
 
-Open every Mother Base section
-= Her Ana Üs bölümünü aç
+Unlock all Mother Base sections
+= Mother Base'in tüm bölümlerini aç
 
-Open every waypoint
-= Her yol noktasını aç
+Unlock all waypoints
+= Tüm ara noktaları aç
 
 Open on the map
 = Haritada aç
@@ -21471,8 +21447,8 @@ Radiation
 Rage
 = Öfke
 
-Raise every scrap item to 200
-= Her hurda eşyayı 200'e çıkar
+Max all scrap items
+= Tüm hurda eşyalarını azamiye çıkar
 
 Raise everyone to 8 hearts
 = Herkesi 8 kalbe çıkar
@@ -21657,7 +21633,7 @@ Renegade
 Renown level
 = Şöhret seviyesi
 
-Repair every vehicle
+Repair all vehicles
 = Tüm araçları onar
 
 Repairs
@@ -22071,8 +22047,8 @@ Sessions played
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = Her cephane türünü SDU seviyesinin taşıdığı miktara ayarla (kalıntı veya sınıf modu bonusları olmadan).
 
-Set every stack to 99
-= Her yığını 99 yap
+Max all stacks
+= Tüm yığınları azamiye çıkar
 
 Set your treasury to 9,999,999
 = Hazineyi 9.999.999 yap
@@ -26238,9 +26214,6 @@ Max Health
 Max bioelectric energy
 = Maks. biyoelektrik enerji
 
-Max crafting materials (1 stack)
-= Üretim malzemelerini en üste çıkar (1 yığın)
-
 Max heat
 = Maks. ısı
 
@@ -28778,8 +28751,8 @@ Ascension {0}
 Attribute {0}
 = Öznitelik {0}
 
-Backpack ({0} kinds)
-= Sırt çantası ({0} tür)
+Backpack ({0})
+= Sırt çantası ({0})
 
 Change perk ranks
 = Avantaj kademelerini değiştir
@@ -28793,8 +28766,8 @@ Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 Floor {0}
 = Kat {0}
 
-Inventory ({0} stacks)
-= Envanter ({0} yığın)
+Inventory ({0})
+= Envanter ({0})
 
 Item names come from a short list the game's own code refers to; other items show their prototype number (the names are in the game's data files). › marks items inside a container above.
 = Eşya adları, oyunun kendi kodunun başvurduğu kısa bir listeden gelir; diğer eşyalar prototip numarasını gösterir (adlar oyunun veri dosyalarındadır). › işareti, yukarıdaki bir kabın içindeki eşyaları belirtir.
@@ -28808,8 +28781,8 @@ Java {0}
 Levels 0–10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices.
 = Seviyeler 0–10. XP'yi artırmak doğal yoldur: oyun beceriyi gece boyunca seviye atlatır ve 5. ve 10. seviyede meslek seçmenize izin verir. Seviyeyi doğrudan ayarlamak bu seçimleri atlar.
 
-Max consumables ({0} each)
-= Maks. sarf malzemeleri (her biri {0})
+Max consumables
+= Maks. sarf malzemeleri
 
 Objective: {0}
 = Hedef: {0}
@@ -29003,8 +28976,8 @@ ID No. {0}
 IV (0–31)
 = IV (0–31)
 
-Inventory ({0} of {1} slots)
-= Envanter ({0} / {1} slot)
+Inventory ({0}/{1})
+= Envanter ({0}/{1})
 
 List ({0})
 = Liste ({0})
@@ -29018,8 +28991,8 @@ Map {0}
 Max HP 16 + 4 × LV and AT 10 + 2 × (LV − 1), as the game sets them when you level up (LV 1 to 19).
 = Maks. HP 16 + 4 × LV ve AT 10 + 2 × (LV − 1), oyunun seviye atlarken belirlediği gibi (LV 1 ile 19 arası).
 
-Max crafting materials ({0} stacks)
-= Üretim malzemelerini en üste çıkar ({0} yığın)
+Max crafting materials ({0})
+= Üretim malzemelerini en üste çıkar ({0})
 
 Max crafting materials needs a character saved by Terraria 1.4.4 or later (older versions stack materials lower).
 = Üretim malzemelerini en üste çıkarmak için Terraria 1.4.4 veya daha yenisiyle kaydedilmiş bir karakter gerekir (eski sürümler malzemeleri daha düşük yığınlar).
@@ -29240,8 +29213,8 @@ Loot ({0})
 Materials you have picked up at least once. Most hold 99; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings hold 999, and Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash and Rhema hold 9999.
 = En az bir kez aldığınız malzemeler. Çoğu 99 tutar; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine ve Iron Filings 999, Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash ve Rhema ise 9999 tutar.
 
-Max ammo SDUs ({0})
-= Maks. cephane SDU'ları ({0})
+Max ammo SDUs
+= Maks. cephane SDU'ları
 
 No skill points to spend right now: add a Skill Point in Items below to give some. Skill experience fills toward the next point; the game hands it out once it's full.
 = Şu anda harcanacak yetenek puanı yok: vermek için aşağıdaki Eşyalar'dan bir Skill Point ekleyin. Yetenek deneyimi bir sonraki puana doğru dolar; oyun dolduğunda verir.
@@ -29438,11 +29411,8 @@ playing as {0}
 saved with game version {0}
 = {0} oyun sürümüyle kaydedildi
 
-{0}  ({1} of {2} on)
-= {0}  ({2} içinde {1} açık)
-
-{0}  ({1} of {2})
-= {0}  ({2} içinde {1})
+{0}  ({1}/{2})
+= {0}  ({1}/{2})
 
 {0} (KIA)
 = {0} (KIA)
@@ -36476,9 +36446,6 @@ Lifetime reward points
 
 Martial Arts
 = Dövüş Sanatları
-
-Max every skill
-= Tüm yetenekleri en üste çıkar
 
 Mixology
 = Karışım Bilimi
@@ -46505,8 +46472,8 @@ Unlock base game cookbooks
 Unlock Shadow of the Erdtree cookbooks
 = Shadow of the Erdtree yemek kitaplarının kilidini aç
 
-Unlock every whetblade
-= Tüm bileme taşlarının kilidini aç
+Unlock all whetblades
+= Tüm bileme bıçaklarını aç
 
 Reveal base game map
 = Ana oyun haritasını göster
@@ -47591,7 +47558,7 @@ Artifacts found
 {0}: {1} of {2}
 = {0}: {1} / {2}
 
-Mark every collection complete
+Complete all collections
 = Tüm koleksiyonları tamamla
 
 Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
@@ -47626,9 +47593,6 @@ Crafting recipes: {0} of {1} known
 
 Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
 = Tüm odaları tamamlar: tüm paketler, odaların onarım işaretleri ve posta bayrakları. Ara sahneler ve Lewis'in mektupları oynatılmaz.
-
-Learn all recipes
-= Tüm tarifleri öğren
 
 Mail flags
 = Posta bayrakları
@@ -49113,8 +49077,8 @@ Unlock base game summoning pools
 Unlock Land of Shadow summoning pools
 = Gölge Diyarı çağırma havuzlarının kilidini aç
 
-Unlock every colosseum
-= Tüm kolezyumların kilidini aç
+Unlock all colosseums
+= Tüm kolezyumları aç
 
 A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
 = İşaretli bir çağırma havuzu etkinleşir ve orada yardımcı çağırabilirsiniz. Havuzlar bölgelerinin adıyla anılır; oyun onlara ad vermez.
@@ -49641,8 +49605,8 @@ Civil abilities
 Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
 = Her yeteneğe harcanan puanlar, eşyalar ve kabiliyetler hariç: savaş yetenekleri 10'a, sivil yetenekler 5'e kadar çıkar. Henüz harcanmamış yetenek puanları Karakter altındadır.
 
-Talents ({0} of {1})
-= Kabiliyetler ({1} içinden {0})
+Talents ({0}/{1})
+= Kabiliyetler ({0}/{1})
 
 Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
 = Bir kabiliyeti vermek için işaretle, almak için işareti kaldır; kabiliyet puanları değişmez. Irk, görev ve Gift Bag kabiliyetleri listelenmez ve olduğu gibi kalır.
@@ -50185,7 +50149,7 @@ Weapons, supers and charms, player {0}
 e.g. blueprint, boss
 = örn. blueprint, boss
 
-{0} ({1} of {2})
+{0} ({1}/{2})
 = {0} ({1}/{2})
 
 Utility
@@ -50859,14 +50823,14 @@ bfsgame00.sav (title id 0100FF500E34A000)
 Pictos
 = Piktolar
 
-Get all pictos
-= Tüm piktoları al
+Unlock all pictos
+= Tüm piktoları aç
 
 Adds every picto you don't have, at level 1.
 = Sahip olmadığın tüm piktoları 1. seviyede ekler.
 
-Learn all pictos you have
-= Sahip olduğun tüm piktoları öğren
+Unlock all pictos you have
+= Sahip olduğunuz tüm piktoları aç
 
 Marks the Lumina of each picto you have as learned.
 = Sahip olduğun her piktonun Lumina'sını öğrenilmiş olarak işaretler.
@@ -50907,8 +50871,8 @@ Experience of the hostesses at Majima's cabaret club. The platinum hostesses rea
 Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
 = Silah atölyesinin her malzemesini Majima'nın tutabildiği en fazla sayı olan 999'a çıkarır ve onda olmayanları ekler.
 
-Get all weapons
-= Tüm silahları al
+Unlock all weapons
+= Tüm silahları aç
 
 Get all gear
 = Tüm ekipmanı al
@@ -69074,9 +69038,6 @@ Hardened
 {0} party member in this slot
 = Bu slottaki {0} grup üyesi
 
-Backpack ({0} kind)
-= Sırt çantası ({0} tür)
-
 {0} free slot
 = {0} boş yuva
 
@@ -69121,12 +69082,6 @@ Goes off in {0} day
 
 Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
 = Döngü {0}  ·  {1} duplicant  ·  Oxygen Not Included
-
-Inventory ({0} stack)
-= Envanter ({0} yığın)
-
-Max crafting materials ({0} stack)
-= Üretim malzemelerini en üste çıkar ({0} yığın)
 
 {0} cinematic seen
 = {0} ara sahne izlendi
@@ -72297,8 +72252,8 @@ MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your 
 Mad Batting, course {0}
 = Mad Batting, parkur {0}
 
-Max every bond
-= Tüm bağları en üste çıkar
+Max all bonds
+= Tüm bağları azamiye çıkar
 
 Mutators
 = Mutatörler
@@ -72312,8 +72267,8 @@ Parks
 Profit
 = Kâr
 
-Raise every Sujimon to level 50
-= Tüm Sujimon'ları 50. seviyeye çıkar
+Max all Sujimon levels
+= Tüm Sujimon seviyelerini azamiye çıkar
 
 Raise to 50
 = 50'ye çıkar

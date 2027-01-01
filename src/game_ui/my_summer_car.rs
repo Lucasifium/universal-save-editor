@@ -215,7 +215,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         cx.open_attributes(ui, &rows);
     });
     let parts = loose(root);
-    if quick_action(ui, tr("Tighten every bolt"), tr("Tightens the bolts of every part that is on the car."), !parts.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Tighten all bolts"), tr("Tightens the bolts of every part that is on the car."), !parts.is_empty(), tr("There is nothing left to change.")) {
         tighten(cx, &parts);
     }
     if !parts.is_empty() {

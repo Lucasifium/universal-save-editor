@@ -62,8 +62,8 @@ pub fn diablo2(ui: &mut Ui, cx: &mut GameCtx) {
             for base in &ways {
                 let keys = keys(cx, base);
                 let on = keys.iter().filter(|k| cx.flag(&join(base, k))).count();
-                egui::CollapsingHeader::new(trf("{0}  ({1} of {2})", &[&crate::i18n::tr_any(base.trim_start_matches("/Waypoints: ")), &on, &keys.len()])).id_salt(("d2_wp", base)).show(ui, |ui| {
-                    if crate::game_ui::quick_button(ui, tr("Open every waypoint"), "") {
+                egui::CollapsingHeader::new(trf("{0}  ({1}/{2})", &[&crate::i18n::tr_any(base.trim_start_matches("/Waypoints: ")), &on, &keys.len()])).id_salt(("d2_wp", base)).show(ui, |ui| {
+                    if crate::game_ui::quick_button(ui, tr("Unlock all waypoints"), "") {
                         for k in &keys {
                             cx.set(&join(base, k), Value::from(1));
                         }
@@ -89,7 +89,7 @@ pub fn diablo2(ui: &mut Ui, cx: &mut GameCtx) {
                     continue;
                 }
                 let on = keys.iter().filter(|k| cx.flag(&join(&base, k))).count();
-                egui::CollapsingHeader::new(trf("{0}  ({1} of {2})", &[&d2_label(diff), &on, &keys.len()])).id_salt(("d2_q", diff)).show(ui, |ui| {
+                egui::CollapsingHeader::new(trf("{0}  ({1}/{2})", &[&d2_label(diff), &on, &keys.len()])).id_salt(("d2_q", diff)).show(ui, |ui| {
                     ui.horizontal_wrapped(|ui| {
                         for k in &keys {
                             cx.chip(ui, k, &join(&base, k), accent);

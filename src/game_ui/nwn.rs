@@ -75,7 +75,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         _ => vec![],
     };
     if !items.is_empty() {
-        egui::CollapsingHeader::new(RichText::new(trf("Backpack ({0} kinds)", &[&items.len()])).strong()).id_salt("nwn_inv").show(ui, |ui| {
+        egui::CollapsingHeader::new(RichText::new(trf("Backpack ({0})", &[&items.len()])).strong()).id_salt("nwn_inv").show(ui, |ui| {
         let stacks: Vec<String> = match cx.get("/Items") {
             Some(Value::Object(m)) => m.keys().cloned().collect(),
             _ => vec![],

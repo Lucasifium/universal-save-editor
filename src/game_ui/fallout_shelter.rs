@@ -241,7 +241,7 @@ fn recipes(ui: &mut Ui, cx: &mut GameCtx) {
     static KNOWN: std::sync::OnceLock<Vec<Thing>> = std::sync::OnceLock::new();
     let things = KNOWN.get_or_init(|| items().iter().filter(|i| i.recipe).map(|i| (Value::from(i.id), i.name.to_string(), usize::from(i.kind == "Outfit"))).collect());
     let t = Ticks { title: tr("Recipes"), key: "survivalW/recipes", also: None, things, sets: &[tx("Weapons"), tx("Outfits")], fixed: "", note: tr("Crafting still needs the junk and the right workshop level.") };
-    ticks(ui, cx, &t, &[true, true], Some((tr("Learn every recipe"), tr("Adds every weapon and outfit recipe you don't have yet."))));
+    ticks(ui, cx, &t, &[true, true], Some((tr("Unlock all recipes"), tr("Adds every weapon and outfit recipe you don't have yet."))));
 }
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {

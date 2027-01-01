@@ -119,7 +119,7 @@ fn bosses() -> List {
     List {
         key: "Bosses defeated",
         note: tr("A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again."),
-        buttons: vec![(tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given."), |_| true)],
+        buttons: vec![(tr("Complete all bosses"), tr("Bosses marked defeated stay gone; their rewards aren't given."), |_| true)],
     }
 }
 

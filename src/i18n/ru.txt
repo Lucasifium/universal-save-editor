@@ -723,7 +723,7 @@ Tune the engine
 Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
 = Выставляет клапаны, карбюраторы, зажигание, ремень и сход-развал на хорошие значения. Главная передача не меняется.
 
-Tighten every bolt
+Tighten all bolts
 = Затянуть все болты
 
 Tightens the bolts of every part that is on the car.
@@ -831,8 +831,8 @@ Game screen: pesos and Warp Crystals. The other items and the story flags are in
 A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
 = Галочка открывает всё содержимое записи. Два числа после названия показывают, сколько из неё уже известно.
 
-Buy every upgrade
-= Купить все улучшения
+Unlock all upgrades
+= Открыть все улучшения
 
 CPU cores
 = Ядра процессора
@@ -846,8 +846,8 @@ Cores collected
 Creature cores
 = Ядра существ
 
-Fill the whole ship log
-= Заполнить весь судовой журнал
+Complete the ship log
+= Заполнить бортовой журнал
 
 Gives every hero the experience of level 10 and every rank of its skills.
 = Даёт каждому герою опыт 10-го уровня и все ранги его навыков.
@@ -864,14 +864,14 @@ Home computer
 Iron challenge
 = Железное испытание
 
-Learn every signal
-= Изучить все сигналы
+Unlock all signals
+= Открыть все сигналы
 
 Marks every entry of the ship log as found and read.
 = Отмечает все записи судового журнала как найденные и прочитанные.
 
-Master every hero
-= Прокачать всех героев
+Max all heroes
+= Всех героев на максимум
 
 RAM (GB)
 = ОЗУ (ГБ)
@@ -5942,7 +5942,7 @@ Story abilities
 The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
 = Их по одной выдаёт сюжет. Полученная раньше времени способность может открыть места, где игра вас ещё не ждёт.
 
-Unlock every cosmetic
+Unlock all cosmetics
 = Открыть всю косметику
 
 Unlock every perk
@@ -5965,8 +5965,8 @@ Every skill is at 10 already.
 Gives the ranger shown every perk listed here.
 = Даёт показанному рейнджеру все перки из этого списка.
 
-Learn every perk
-= Изучить все перки
+Unlock all perks
+= Открыть все перки
 
 Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
 = Перки, которые у рейнджера уже есть, остаются отмеченными. Перк, привязанный к навыку, полезнее всего, когда этот навык достаточно высок.
@@ -6044,11 +6044,11 @@ New York
 Tokyo
 = Токио
 
-Max every class
-= Максимум для всех классов
+Max all classes
+= Все классы на максимум
 
-Max every weapon
-= Максимум для всего оружия
+Max all weapons
+= Всё оружие на максимум
 
 Pump-action shotgun
 = Помповый дробовик
@@ -6068,7 +6068,7 @@ AR-10 sniper rifle
 Tier (0 to 4)
 = Ранг (0–4)
 
-Unlock every outfit and reward
+Unlock all outfits and rewards
 = Открыть все костюмы и награды
 
 Unlocks everything in the Unlocks list.
@@ -6343,10 +6343,10 @@ Unlimited stamina
 Unlimited water
 = Бесконечная вода
 
-Unlock every recipe
+Unlock all recipes
 = Открыть все рецепты
 
-Unlock every reward
+Unlock all rewards
 = Открыть все награды
 
 Vents
@@ -6582,7 +6582,7 @@ Type B
 Type C
 = Тип C
 
-Unlock every ship
+Unlock all ships
 = Открыть все корабли
 
 Unlocks every ship with all its layouts.
@@ -6674,7 +6674,7 @@ Puts back up everything that was knocked down at the Space Center.
 Raises every building to its third and last level.
 = Поднимает каждое здание до третьего, последнего уровня.
 
-Repair every building
+Repair all buildings
 = Починить все здания
 
 Runway
@@ -6698,13 +6698,10 @@ Times crafted
 Tracking station
 = Станция слежения
 
-Train the whole crew
-= Обучить весь экипаж
-
 Unlocks every level of every skill without spending skill points.
 = Открывает все уровни всех навыков без траты очков.
 
-Upgrade every building
+Upgrade all buildings
 = Улучшить все здания
 
 Vehicle assembly building
@@ -6811,9 +6808,6 @@ Closed
 Collect
 = Собрать
 
-Collect every upgrade
-= Собрать все улучшения
-
 Compression tester
 = Компрессометр
 
@@ -6871,8 +6865,8 @@ Faster part removal
 Faster walking
 = Быстрее ходьба
 
-Fill every barrel and crate
-= Наполнить все бочки и ящики
+Fill all barrels and crates
+= Заполнить все бочки и ящики
 
 Fills each barrel and crate you own to what it holds.
 = Заполняет каждую вашу бочку и ящик доверху.
@@ -6925,7 +6919,7 @@ Marks every upgrade hidden on the maps as collected.
 Marks every watchtower as found, which uncovers the map around it.
 = Отмечает все вышки найденными и открывает карту вокруг них.
 
-Max every perk
+Max all perks
 = Все перки на максимум
 
 Mileage
@@ -6952,7 +6946,7 @@ Online orders done
 Online orders failed
 = Онлайн-заказов сорвано
 
-Open every garage
+Unlock all garages
 = Открыть все гаражи
 
 Opens the garage of every map that has one.
@@ -6988,8 +6982,8 @@ Rent
 Reveal
 = Открыть
 
-Reveal every watchtower
-= Открыть все вышки
+Reveal all watchtowers
+= Открыть все смотровые вышки на карте
 
 SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
 = SaveFile.es3 из AppData\LocalLow\Nokta Games\Supermarket Simulator (остальные .es3 там резервные). Деньги, уровень и очки магазина, улучшения и помощь, неоплаченные счета и день. Сначала закройте игру.
@@ -8097,8 +8091,8 @@ Every engram is learned.
 Imprint (%)
 = Импринтинг (%)
 
-Learn every engram
-= Изучить все энграммы
+Unlock all engrams
+= Открыть все энграммы
 
 Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
 = Изучает все энграммы, которые покупаются за очки, для всех карт. Тек-энграммы по-прежнему дают боссы.
@@ -8164,9 +8158,6 @@ Core Keeper
 
 Every skill is at level 100.
 = Все навыки уже 100 уровня.
-
-Every skill to level 100
-= Все навыки до 100 уровня
 
 Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
 = Опыт каждого навыка. Он останавливается на 100 уровне. Навыка, которым вы ещё не пользовались, в сохранении нет.
@@ -8333,9 +8324,6 @@ Driver and trucks
 Garages
 = Гаражи
 
-Own every garage
-= Получить все гаражи
-
 Buys every garage on the map and makes each one large, for free.
 = Бесплатно покупает все гаражи на карте и делает каждый большим.
 
@@ -8345,8 +8333,8 @@ A tiny garage has room for one truck and driver, a small one for three and a lar
 No city matches.
 = Нет подходящих городов.
 
-Visit every city
-= Посетить все города
+Unlock all cities
+= Открыть все города
 
 Marks every city with a company or garage as visited, as if you had driven there.
 = Отмечает каждый город с компанией или гаражом как посещённый, будто вы туда доехали.
@@ -8362,8 +8350,8 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 Learn all in this list
 = Изучить всё из этого списка
 
-Learn all techs
-= Изучить все технологии
+Unlock all techs
+= Открыть все технологии
 
 Tick a tech to learn it, then choose which one to use.
 = Отметьте технологию, чтобы изучить её, затем выберите, какую использовать.
@@ -8421,8 +8409,8 @@ Game screen: cats, faction relations and research (quick.save), and each squad m
 How each faction feels about yours, from −100 (at war) to 100 (allies).
 = Как каждая фракция относится к вашей: от −100 (война) до 100 (союз).
 
-Learn all research
-= Изучить все исследования
+Unlock all research
+= Открыть все исследования
 
 Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
 = Изучает всё, чему учит исследовательский стол. Чертежи оружия и брони по-прежнему нужно покупать или находить.
@@ -8555,8 +8543,8 @@ Immunity
 Interests
 = Интересы
 
-Learn every skill
-= Изучить все навыки
+Unlock all skills
+= Открыть все навыки
 
 Look after everyone
 = Позаботиться обо всех
@@ -8703,9 +8691,6 @@ Health, hunger, sanity and temperature, the inventory, worn backpack and every c
 
 # src/game_ui/raft.rs
 
-Learn every recipe
-= Выучить все рецепты
-
 Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
 = Открывает все рецепты, которые даёт стол исследований. Рецепты из чертежей всё равно нужно найти.
 
@@ -8803,9 +8788,6 @@ Project Zomboid
 
 Other skills
 = Прочие навыки
-
-Every skill to level 10
-= Все навыки до 10 уровня
 
 Changing a level also sets the experience that level starts with.
 = При смене уровня опыт тоже ставится на начало этого уровня.
@@ -9163,8 +9145,8 @@ Holds
 Part-used resources and packs, and every big canister that holds something.
 = Начатые ресурсы и упаковки, а также каждая большая канистра с содержимым.
 
-Refill tethers and packs
-= Пополнить тросы и упаковки
+Fill all tethers and packs
+= Пополнить все тросы и блоки
 
 Research bytes
 = Байты исследований
@@ -11308,11 +11290,8 @@ Hall of Gods
 Hot springs
 = Горячие источники
 
-Hunter's Journal ({0} of {1} complete)
-= Дневник Охотника (заполнено {0} из {1})
-
-Hunter's Journal ({0} of {1})
-= Дневник Охотника ({0} из {1})
+Hunter's Journal ({0}/{1})
+= Дневник Охотника ({0}/{1})
 
 Kills left
 = Осталось победить
@@ -11359,8 +11338,8 @@ Stag stations
 Statue
 = Статуя
 
-Tools ({0} of {1})
-= Инструменты ({0} из {1})
+Tools ({0}/{1})
+= Инструменты ({0}/{1})
 
 Trams
 = Трамваи
@@ -11436,8 +11415,8 @@ Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, pl
 
 # src/game_ui/gungeon.rs
 
-Unlock every shop item
-= Открыть все товары магазинов
+Unlock all shop items
+= Открыть все товары магазина
 
 Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
 = Покупает всё оружие и предметы, которые магазины Бреши продают за кредиты Гегемонии, не тратя их.
@@ -11448,7 +11427,7 @@ Hidden Gungeoneers
 A ticked Gungeoneer can be picked in the Breach.
 = Отмеченного ганджонера можно выбрать в Бреши.
 
-Fill the Ammonomicon
+Complete the Ammonomicon
 = Заполнить Аммономикон
 
 Marks every gun and item as found, so its page can be read.
@@ -11599,8 +11578,8 @@ Fills the battery in every tool you carry.
 Filter blueprints…
 = Фильтр чертежей…
 
-Learn all blueprints
-= Изучить все чертежи
+Unlock all blueprints
+= Открыть все чертежи
 
 Learns every blueprint in the list.
 = Изучает все чертежи из списка.
@@ -11694,14 +11673,11 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 
 # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
-Unlock every blueprint found
+Unlock all blueprints found
 = Открыть все найденные чертежи
 
 Pays off the blueprints already handed to the Collector, and adds no others.
 = Оплачивает чертежи, уже отданные Коллекционеру, и не добавляет новых.
-
-Unlock every blueprint
-= Открыть все чертежи
 
 Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
 = Всё оружие, навыки, мутации, аспекты, костюмы, головы и улучшения. Для содержимого дополнения оно должно быть установлено.
@@ -11853,8 +11829,8 @@ These are the stats before the bonuses a weapon class or an item works out durin
 Danger levels
 = Уровни опасности
 
-Unlock Danger 5 for every character
-= Открыть опасность 5 всем персонажам
+Unlock Danger 5 for all characters
+= Открыть «Опасность 5» для всех персонажей
 
 Every character in the save can be played on any Danger level, on every map listed for them.
 = Каждым персонажем из сохранения можно играть на любом уровне опасности на всех указанных для него картах.
@@ -12053,8 +12029,8 @@ Cards
 Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
 = Экран игры: колоды актов 1, 2 и 3 и Kaycee's Mod, где каждая карта выбирается по названию; сила, здоровье и печати, добавленные карте; предметы, валюта и жизни; коллекция карт акта 2
 
-Get every act 2 card
-= Получить все карты акта 2
+Unlock all act 2 cards
+= Открыть все карты 2-го акта
 
 Pelts
 = Шкуры
@@ -12676,8 +12652,8 @@ Completion marks
 Fills the Collection page of the stats menu.
 = Заполняет страницу коллекции в меню статистики.
 
-Get every completion mark
-= Получить все отметки
+Unlock all completion marks
+= Открыть все отметки прохождения
 
 Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
 = Даёт каждому персонажу все отметки на высокой сложности, а для режима Greed — Greedier. То, что они открывают, находится на вкладке достижений.
@@ -13216,14 +13192,14 @@ Money, social stats, Confidant ranks, items, Joker's Personas and the compendium
 Compendium
 = Компендиум
 
-Compendium ({0} of {1})
-= Компендиум ({0} из {1})
+Compendium ({0}/{1})
+= Компендиум ({0}/{1})
 
 e.g. Jack Frost
 = напр. Jack Frost
 
-Register every Persona
-= Записать всех Персон
+Unlock all Personas
+= Открыть все персоны
 
 Every Persona is already registered.
 = Все Персоны уже записаны.
@@ -18849,7 +18825,7 @@ Files in use
 Fill all ammo
 = Пополнить все боеприпасы
 
-Fill every tank
+Fill all tanks
 = Заполнить все баки
 
 Filler
@@ -18882,8 +18858,8 @@ Finances
 Finesse
 = Ловкость
 
-Finish every platform (grade 4)
-= Пройти все платформы (оценка 4)
+Complete all platforms (grade 4)
+= Достроить все платформы (класс 4)
 
 Finished tutorial
 = Обучение пройдено
@@ -20256,8 +20232,8 @@ Marines
 Mario
 = Mario
 
-Mark every boss defeated
-= Отметить всех побеждённых боссов
+Complete all bosses
+= Отметить всех боссов побеждёнными
 
 Marksman
 = Стрелок
@@ -21006,11 +20982,11 @@ Only the host's save counts in a multiplayer game.
 Only useful if you own the DLC
 = Полезно только при наличии DLC
 
-Open every Mother Base section
-= Открыть все секции Mother Base
+Unlock all Mother Base sections
+= Открыть все отделы Мазер Бейс
 
-Open every waypoint
-= Открыть все путевые точки
+Unlock all waypoints
+= Открыть все точки перемещения
 
 Open on the map
 = Открыть на карте
@@ -21471,8 +21447,8 @@ Radiation
 Rage
 = Ярость
 
-Raise every scrap item to 200
-= Поднять все предметы лома до 200
+Max all scrap items
+= Все предметы из лома на максимум
 
 Raise everyone to 8 hearts
 = Поднять всем сердца до 8
@@ -21657,7 +21633,7 @@ Renegade
 Renown level
 = Уровень известности
 
-Repair every vehicle
+Repair all vehicles
 = Починить весь транспорт
 
 Repairs
@@ -22071,8 +22047,8 @@ Sessions played
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = Установить каждый тип боеприпасов на значение, которое вмещает его уровень SDU (без бонусов реликвий и модов классов).
 
-Set every stack to 99
-= Установить каждую стопку на 99
+Max all stacks
+= Все стопки на максимум
 
 Set your treasury to 9,999,999
 = Установить казну на 9 999 999
@@ -26238,9 +26214,6 @@ Max Health
 Max bioelectric energy
 = Макс. биоэлектрическая энергия
 
-Max crafting materials (1 stack)
-= Максимум материалов для крафта (1 стопка)
-
 Max heat
 = Макс. нагрев
 
@@ -28778,8 +28751,8 @@ Ascension {0}
 Attribute {0}
 = Атрибут {0}
 
-Backpack ({0} kinds)
-= Рюкзак (видов: {0})
+Backpack ({0})
+= Рюкзак ({0})
 
 Change perk ranks
 = Изменить ранги перков
@@ -28793,8 +28766,8 @@ Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 Floor {0}
 = Этаж {0}
 
-Inventory ({0} stacks)
-= Инвентарь (стопок: {0})
+Inventory ({0})
+= Инвентарь ({0})
 
 Item names come from a short list the game's own code refers to; other items show their prototype number (the names are in the game's data files). › marks items inside a container above.
 = Названия предметов берутся из короткого списка, на который ссылается код самой игры; остальные предметы показаны с номером прототипа (названия находятся в файлах данных игры). › отмечает предметы внутри контейнера выше.
@@ -28808,8 +28781,8 @@ Java {0}
 Levels 0–10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices.
 = Уровни 0–10. Естественный способ — повышать опыт: игра повысит уровень навыка за ночь и позволит выбрать профессии на 5 и 10 уровнях. Если задать уровень напрямую, этот выбор пропускается.
 
-Max consumables ({0} each)
-= Максимум расходуемых предметов (по {0})
+Max consumables
+= Максимум расходуемых предметов
 
 Objective: {0}
 = Цель: {0}
@@ -29003,8 +28976,8 @@ ID No. {0}
 IV (0–31)
 = IV (0–31)
 
-Inventory ({0} of {1} slots)
-= Инвентарь ({0} из {1} слотов)
+Inventory ({0}/{1})
+= Инвентарь ({0}/{1})
 
 List ({0})
 = Список ({0})
@@ -29018,8 +28991,8 @@ Map {0}
 Max HP 16 + 4 × LV and AT 10 + 2 × (LV − 1), as the game sets them when you level up (LV 1 to 19).
 = Макс. HP 16 + 4 × LV и AT 10 + 2 × (LV − 1), как их задаёт игра при повышении уровня (LV от 1 до 19).
 
-Max crafting materials ({0} stacks)
-= Максимум материалов для крафта (стопок: {0})
+Max crafting materials ({0})
+= Максимум материалов для крафта ({0})
 
 Max crafting materials needs a character saved by Terraria 1.4.4 or later (older versions stack materials lower).
 = Максимум материалов для крафта требует персонажа, сохранённого в Terraria 1.4.4 или новее (в старых версиях материалы складываются в меньшие стопки).
@@ -29240,8 +29213,8 @@ Loot ({0})
 Materials you have picked up at least once. Most hold 99; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings hold 999, and Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash and Rhema hold 9999.
 = Материалы, которые вы подобрали хотя бы раз. Большинство вмещается по 99; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine и Iron Filings — по 999, а Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash и Rhema — по 9999.
 
-Max ammo SDUs ({0})
-= Макс. SDU боеприпасов ({0})
+Max ammo SDUs
+= Макс. SDU боеприпасов
 
 No skill points to spend right now: add a Skill Point in Items below to give some. Skill experience fills toward the next point; the game hands it out once it's full.
 = Сейчас нет очков навыков для распределения: добавьте Skill Point в разделе «Предметы» ниже. Опыт навыков копится до следующего очка; игра выдаёт его, когда шкала заполнена.
@@ -29438,11 +29411,8 @@ playing as {0}
 saved with game version {0}
 = сохранено в версии игры {0}
 
-{0}  ({1} of {2} on)
-= {0}  ({1} из {2} вкл.)
-
-{0}  ({1} of {2})
-= {0}  ({1} из {2})
+{0}  ({1}/{2})
+= {0}  ({1}/{2})
 
 {0} (KIA)
 = {0} (погиб)
@@ -36476,9 +36446,6 @@ Lifetime reward points
 
 Martial Arts
 = Боевые искусства
-
-Max every skill
-= Максимум для каждого навыка
 
 Mixology
 = Миксология
@@ -46505,8 +46472,8 @@ Unlock base game cookbooks
 Unlock Shadow of the Erdtree cookbooks
 = Открыть кулинарные книги Shadow of the Erdtree
 
-Unlock every whetblade
-= Открыть все точильные камни
+Unlock all whetblades
+= Открыть все точильные клинки
 
 Reveal base game map
 = Открыть карту основной игры
@@ -47591,7 +47558,7 @@ Artifacts found
 {0}: {1} of {2}
 = {0}: {1} из {2}
 
-Mark every collection complete
+Complete all collections
 = Завершить все коллекции
 
 Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
@@ -47626,9 +47593,6 @@ Crafting recipes: {0} of {1} known
 
 Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
 = Завершает все комнаты: все пакеты, отметки восстановления комнат и их почтовые флаги. Сцены и письма Льюиса не проигрываются.
-
-Learn all recipes
-= Выучить все рецепты
 
 Mail flags
 = Почтовые флаги
@@ -49113,7 +49077,7 @@ Unlock base game summoning pools
 Unlock Land of Shadow summoning pools
 = Открыть места призыва Земли Теней
 
-Unlock every colosseum
+Unlock all colosseums
 = Открыть все колизеи
 
 A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
@@ -49641,8 +49605,8 @@ Civil abilities
 Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
 = Очки, вложенные в каждый навык, без предметов и талантов: боевые навыки до 10, мирные до 5. Ещё не вложенные очки навыков — в разделе «Персонаж».
 
-Talents ({0} of {1})
-= Таланты ({0} из {1})
+Talents ({0}/{1})
+= Таланты ({0}/{1})
 
 Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
 = Отметьте талант, чтобы дать его, снимите отметку, чтобы убрать; очки талантов не меняются. Расовые, квестовые таланты и таланты Gift Bag не показаны и остаются как есть.
@@ -50185,8 +50149,8 @@ Weapons, supers and charms, player {0}
 e.g. blueprint, boss
 = напр. blueprint, boss
 
-{0} ({1} of {2})
-= {0} ({1} из {2})
+{0} ({1}/{2})
+= {0} ({1}/{2})
 
 Utility
 = Снаряжение
@@ -50859,14 +50823,14 @@ bfsgame00.sav (title id 0100FF500E34A000)
 Pictos
 = Пиктос
 
-Get all pictos
-= Получить все пиктос
+Unlock all pictos
+= Открыть все пиктосы
 
 Adds every picto you don't have, at level 1.
 = Добавляет на уровне 1 все пиктос, которых у вас нет.
 
-Learn all pictos you have
-= Изучить все свои пиктос
+Unlock all pictos you have
+= Открыть все имеющиеся пиктосы
 
 Marks the Lumina of each picto you have as learned.
 = Отмечает люмину каждого вашего пиктос как изученную.
@@ -50907,8 +50871,8 @@ Experience of the hostesses at Majima's cabaret club. The platinum hostesses rea
 Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
 = Поднимает каждый материал для оружейной мастерской до 999, максимума для Мадзимы, и добавляет недостающие.
 
-Get all weapons
-= Получить всё оружие
+Unlock all weapons
+= Открыть всё оружие
 
 Get all gear
 = Получить всё снаряжение
@@ -69073,9 +69037,6 @@ Hardened
 {0} party member in this slot
 = Участников отряда в этом слоте: {0}
 
-Backpack ({0} kind)
-= Рюкзак (видов: {0})
-
 {0} free slot
 = Свободных ячеек: {0}
 
@@ -69120,12 +69081,6 @@ Goes off in {0} day
 
 Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
 = Цикл {0}  ·  дубликантов: {1}  ·  Oxygen Not Included
-
-Inventory ({0} stack)
-= Инвентарь (стопок: {0})
-
-Max crafting materials ({0} stack)
-= Максимум материалов для крафта (стопок: {0})
 
 {0} cinematic seen
 = Просмотрено роликов: {0}
@@ -72296,7 +72251,7 @@ MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your 
 Mad Batting, course {0}
 = Mad Batting, трасса {0}
 
-Max every bond
+Max all bonds
 = Все связи на максимум
 
 Mutators
@@ -72311,8 +72266,8 @@ Parks
 Profit
 = Прибыль
 
-Raise every Sujimon to level 50
-= Поднять всех Sujimon до 50 уровня
+Max all Sujimon levels
+= Уровень всех Сюдзимонов на максимум
 
 Raise to 50
 = Поднять до 50

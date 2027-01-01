@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Quick action buttons use the same words from screen to screen (Unlock all, Max all, Fill all), and counts in headings are written the same way.
+
 ## 1.2.2
 
 > Highest values on about 200 game screens, and fixes for saves that opened without their screen

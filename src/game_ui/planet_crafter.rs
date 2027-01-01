@@ -120,7 +120,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
             });
-            if super::quick_action(ui, tr("Unlock every blueprint"), tr("Unlocks the blueprints on this list, as if you had found a microchip for each."), !missing.is_empty(), tr("There is nothing left to change.")) {
+            if super::quick_action(ui, tr("Unlock all blueprints"), tr("Unlocks the blueprints on this list, as if you had found a microchip for each."), !missing.is_empty(), tr("There is nothing left to change.")) {
                 for n in missing {
                     cx.set(&format!("/Blueprints/{n}"), true.into());
                 }

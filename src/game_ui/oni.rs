@@ -451,7 +451,7 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
         new = Some(all);
     }
     let every = list.iter().all(|s| known.get(s.id) == Some(&Value::Bool(true)));
-    if ui.add_enabled(!every, egui::Button::new(tr("Learn every skill"))).clicked() {
+    if ui.add_enabled(!every, egui::Button::new(tr("Unlock all skills"))).clicked() {
         let mut all = known;
         list.iter().for_each(|s| {
             all.insert(s.id.into(), true.into());

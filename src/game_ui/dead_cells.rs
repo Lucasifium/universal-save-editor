@@ -75,10 +75,10 @@ fn blueprints(ui: &mut Ui, cx: &mut GameCtx) {
     let held = progress(cx).to_vec();
     let before = cx.baseline.pointer(PROGRESS).and_then(Value::as_array).cloned().unwrap_or_default();
     let found: Vec<String> = held.iter().filter(|e| !unlocked(Some(e))).filter_map(|e| e["itemId"].as_str().map(str::to_string)).collect();
-    if !found.is_empty() && quick_button(ui, tr("Unlock every blueprint found"), tr("Pays off the blueprints already handed to the Collector, and adds no others.")) {
+    if !found.is_empty() && quick_button(ui, tr("Unlock all blueprints found"), tr("Pays off the blueprints already handed to the Collector, and adds no others.")) {
         set_blueprints(cx, &found, true);
     }
-    if quick_button(ui, tr("Unlock every blueprint"), tr("Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.")) {
+    if quick_button(ui, tr("Unlock all blueprints"), tr("Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.")) {
         set_blueprints(cx, &BLUEPRINTS.map(|b| b.0.to_string()), true);
     }
     panel(ui, "Blueprints", |ui| {

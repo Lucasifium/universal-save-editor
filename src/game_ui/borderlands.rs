@@ -147,7 +147,7 @@ fn ammo_panel(ui: &mut Ui, cx: &mut GameCtx, capacity: bool, note: &str) {
                         }
                     }
                 }
-                if super::quick_button(ui, trf("Max ammo SDUs ({0})", &[&MAX_AMMO_SDU]), tr("Every ammo SDU to the highest black market level.")) {
+                if super::quick_button(ui, tr("Max ammo SDUs").to_string(), tr("Every ammo SDU to the highest black market level.")) {
                     for n in &sdus {
                         let sp = join("/SDU upgrades", n);
                         if cx.can_edit(&sp) && cx.int(&sp) != Some(MAX_AMMO_SDU) {

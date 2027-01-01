@@ -140,7 +140,7 @@ fn danger(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Danger levels", |ui| {
-        if quick_button(ui, tr("Unlock Danger 5 for every character"), tr("Every character in the save can be played on any Danger level, on every map listed for them.")) {
+        if quick_button(ui, tr("Unlock Danger 5 for all characters"), tr("Every character in the save can be played on any Danger level, on every map listed for them.")) {
             for p in rows.iter().flat_map(|r| r.1.iter().flatten()) {
                 if cx.int(p).is_some_and(|v| v < TOP_DANGER) {
                     cx.set(p, Value::from(TOP_DANGER));

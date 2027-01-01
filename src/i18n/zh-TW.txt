@@ -723,8 +723,8 @@ Tune the engine
 Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
 = 將氣門、化油器、點火、皮帶和車輪定位調到合適的數值。主減速比不變。
 
-Tighten every bolt
-= 擰緊所有螺栓
+Tighten all bolts
+= 鎖緊全部螺栓
 
 Tightens the bolts of every part that is on the car.
 = 擰緊車上所有零件的螺栓。
@@ -831,8 +831,8 @@ Game screen: pesos and Warp Crystals. The other items and the story flags are in
 A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
 = 勾選後會揭示該條目的全部內容。名稱後的兩個數字表示已知多少。
 
-Buy every upgrade
-= 購買全部升級
+Unlock all upgrades
+= 解鎖全部升級
 
 CPU cores
 = CPU 核心數
@@ -846,8 +846,8 @@ Cores collected
 Creature cores
 = 生物核心
 
-Fill the whole ship log
-= 填滿整個飛船日誌
+Complete the ship log
+= 完成飛船日誌
 
 Gives every hero the experience of level 10 and every rank of its skills.
 = 給每位英雄 10 級所需的經驗和全部技能等級。
@@ -864,14 +864,14 @@ Home computer
 Iron challenge
 = 鋼鐵挑戰
 
-Learn every signal
-= 學會全部訊號
+Unlock all signals
+= 解鎖全部訊號
 
 Marks every entry of the ship log as found and read.
 = 將飛船日誌的所有條目標記為已發現且已讀。
 
-Master every hero
-= 精通所有英雄
+Max all heroes
+= 全部英雄升滿
 
 RAM (GB)
 = 記憶體 (GB)
@@ -5942,8 +5942,8 @@ Story abilities
 The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
 = 這些會隨劇情逐一獲得。提前獲得可能讓你先於遊戲安排到達某些地點。
 
-Unlock every cosmetic
-= 解鎖所有外觀
+Unlock all cosmetics
+= 解鎖全部外觀
 
 Unlock every perk
 = 解鎖所有特長
@@ -5965,8 +5965,8 @@ Every skill is at 10 already.
 Gives the ranger shown every perk listed here.
 = 為當前顯示的遊俠新增此處列出的所有特長。
 
-Learn every perk
-= 習得所有特長
+Unlock all perks
+= 解鎖全部專長
 
 Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
 = 遊俠已有的特長保持勾選。與技能掛鉤的特長在該技能足夠高時效果最好。
@@ -6044,11 +6044,11 @@ New York
 Tokyo
 = 東京
 
-Max every class
-= 所有職業升滿
+Max all classes
+= 全部職業升滿
 
-Max every weapon
-= 所有武器升滿
+Max all weapons
+= 全部武器升滿
 
 Pump-action shotgun
 = 泵動式霰彈槍
@@ -6068,7 +6068,7 @@ AR-10 sniper rifle
 Tier (0 to 4)
 = 階級（0到4）
 
-Unlock every outfit and reward
+Unlock all outfits and rewards
 = 解鎖全部服裝和獎勵
 
 Unlocks everything in the Unlocks list.
@@ -6343,11 +6343,11 @@ Unlimited stamina
 Unlimited water
 = 無限水
 
-Unlock every recipe
-= 解鎖所有配方
+Unlock all recipes
+= 解鎖全部配方
 
-Unlock every reward
-= 解鎖所有獎勵
+Unlock all rewards
+= 解鎖全部獎勵
 
 Vents
 = 通風設施
@@ -6582,8 +6582,8 @@ Type B
 Type C
 = C 型
 
-Unlock every ship
-= 解鎖所有飛船
+Unlock all ships
+= 解鎖全部飛船
 
 Unlocks every ship with all its layouts.
 = 解鎖所有飛船及其全部佈局。
@@ -6674,8 +6674,8 @@ Puts back up everything that was knocked down at the Space Center.
 Raises every building to its third and last level.
 = 將每座建築升到第三級，也就是最高階。
 
-Repair every building
-= 修復所有建築
+Repair all buildings
+= 修復全部建築
 
 Runway
 = 跑道
@@ -6698,14 +6698,11 @@ Times crafted
 Tracking station
 = 追蹤站
 
-Train the whole crew
-= 訓練全體船員
-
 Unlocks every level of every skill without spending skill points.
 = 無需消耗技能點，解鎖每項技能的所有等級。
 
-Upgrade every building
-= 升級所有建築
+Upgrade all buildings
+= 升級全部建築
 
 Vehicle assembly building
 = 載具裝配大樓
@@ -6811,9 +6808,6 @@ Closed
 Collect
 = 收集
 
-Collect every upgrade
-= 收集全部升級件
-
 Compression tester
 = 氣缸壓力錶
 
@@ -6871,8 +6865,8 @@ Faster part removal
 Faster walking
 = 更快行走
 
-Fill every barrel and crate
-= 裝滿所有酒桶和食材箱
+Fill all barrels and crates
+= 裝滿全部木桶和貨箱
 
 Fills each barrel and crate you own to what it holds.
 = 將你擁有的每個酒桶和食材箱裝滿。
@@ -6925,8 +6919,8 @@ Marks every upgrade hidden on the maps as collected.
 Marks every watchtower as found, which uncovers the map around it.
 = 將所有瞭望塔標記為已發現，並揭開周圍的地圖。
 
-Max every perk
-= 所有特長升滿
+Max all perks
+= 全部專長升滿
 
 Mileage
 = 里程
@@ -6952,8 +6946,8 @@ Online orders done
 Online orders failed
 = 失敗的網上訂單
 
-Open every garage
-= 開放所有車庫
+Unlock all garages
+= 解鎖全部車庫
 
 Opens the garage of every map that has one.
 = 開放每張地圖上的車庫（如果有）。
@@ -6988,8 +6982,8 @@ Rent
 Reveal
 = 揭開
 
-Reveal every watchtower
-= 揭開所有瞭望塔
+Reveal all watchtowers
+= 揭示全部瞭望塔
 
 SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
 = AppData\LocalLow\Nokta Games\Supermarket Simulator 中的 SaveFile.es3（其他 .es3 檔案是備份）。金錢、商店等級和點數、商店升級和輔助裝置、未付賬單和天數。請先關閉遊戲。
@@ -8097,8 +8091,8 @@ Every engram is learned.
 Imprint (%)
 = 印記 (%)
 
-Learn every engram
-= 學會所有印痕
+Unlock all engrams
+= 解鎖全部印痕
 
 Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
 = 學會所有地圖中用點數購買的印痕。泰克印痕仍需從首領處獲得。
@@ -8164,9 +8158,6 @@ Core Keeper
 
 Every skill is at level 100.
 = 所有技能都已達到 100 級。
-
-Every skill to level 100
-= 所有技能升到 100 級
 
 Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
 = 每項技能的經驗，到 100 級為止。還沒用過的技能不在存檔裡。
@@ -8333,9 +8324,6 @@ Driver and trucks
 Garages
 = 車庫
 
-Own every garage
-= 擁有全部車庫
-
 Buys every garage on the map and makes each one large, for free.
 = 免費買下地圖上的每個車庫，並升級為大型。
 
@@ -8345,8 +8333,8 @@ A tiny garage has room for one truck and driver, a small one for three and a lar
 No city matches.
 = 沒有符合的城市。
 
-Visit every city
-= 造訪全部城市
+Unlock all cities
+= 解鎖全部城市
 
 Marks every city with a company or garage as visited, as if you had driven there.
 = 將每個有公司或車庫的城市標記為已造訪，如同你親自開車去過。
@@ -8362,8 +8350,8 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 Learn all in this list
 = 學會此列表中的全部
 
-Learn all techs
-= 學會全部科技
+Unlock all techs
+= 解鎖全部科技
 
 Tick a tech to learn it, then choose which one to use.
 = 勾選科技即可學會，然後選擇要使用的科技。
@@ -8421,8 +8409,8 @@ Game screen: cats, faction relations and research (quick.save), and each squad m
 How each faction feels about yours, from −100 (at war) to 100 (allies).
 = 各派系對你的派系的態度，從 −100（交戰）到 100（同盟）。
 
-Learn all research
-= 學會全部研究
+Unlock all research
+= 解鎖全部研究
 
 Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
 = 學會研究臺能教的一切。武器和護甲藍圖仍需購買或尋找。
@@ -8555,8 +8543,8 @@ Immunity
 Interests
 = 興趣
 
-Learn every skill
-= 學會所有技能
+Unlock all skills
+= 解鎖全部技能
 
 Look after everyone
 = 照顧所有人
@@ -8703,9 +8691,6 @@ Health, hunger, sanity and temperature, the inventory, worn backpack and every c
 
 # src/game_ui/raft.rs
 
-Learn every recipe
-= 學會所有配方
-
 Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
 = 學會研究台能教的所有配方。來自藍圖的配方仍需自己尋找。
 
@@ -8803,9 +8788,6 @@ Project Zomboid
 
 Other skills
 = 其他技能
-
-Every skill to level 10
-= 所有技能升到10級
 
 Changing a level also sets the experience that level starts with.
 = 更改等級時，經驗值也會設為該等級的起始值。
@@ -9163,8 +9145,8 @@ Holds
 Part-used resources and packs, and every big canister that holds something.
 = 用過一部分的資源和補給包，以及所有裝有東西的大型罐子。
 
-Refill tethers and packs
-= 補滿繫繩和補給包
+Fill all tethers and packs
+= 補滿全部繫繩和背包
 
 Research bytes
 = 研究位元組
@@ -11308,11 +11290,8 @@ Hall of Gods
 Hot springs
 = 溫泉
 
-Hunter's Journal ({0} of {1} complete)
-= 獵人日誌（{0}/{1} 已完成）
-
-Hunter's Journal ({0} of {1})
-= 獵人日誌（{0}/{1}）
+Hunter's Journal ({0}/{1})
+= 獵人日誌 ({0}/{1})
 
 Kills left
 = 剩餘擊殺
@@ -11359,8 +11338,8 @@ Stag stations
 Statue
 = 雕像
 
-Tools ({0} of {1})
-= 工具（{0}/{1}）
+Tools ({0}/{1})
+= 工具 ({0}/{1})
 
 Trams
 = 電車
@@ -11436,8 +11415,8 @@ Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, pl
 
 # src/game_ui/gungeon.rs
 
-Unlock every shop item
-= 解鎖所有商店物品
+Unlock all shop items
+= 解鎖全部商店物品
 
 Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
 = 購買裂隙商店以霸權信用點販售的所有槍械和物品，不花費任何霸權信用點。
@@ -11448,8 +11427,8 @@ Hidden Gungeoneers
 A ticked Gungeoneer can be picked in the Breach.
 = 勾選的槍牢人可以在裂隙中選擇。
 
-Fill the Ammonomicon
-= 填滿槍械圖鑑
+Complete the Ammonomicon
+= 完成彈藥圖鑑
 
 Marks every gun and item as found, so its page can be read.
 = 將所有槍械和物品標記為已發現，其頁面即可閱讀。
@@ -11599,8 +11578,8 @@ Fills the battery in every tool you carry.
 Filter blueprints…
 = 篩選藍圖…
 
-Learn all blueprints
-= 學會所有藍圖
+Unlock all blueprints
+= 解鎖全部藍圖
 
 Learns every blueprint in the list.
 = 學會清單中的所有藍圖。
@@ -11694,14 +11673,11 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 
 # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
-Unlock every blueprint found
-= 解鎖所有已找到的藍圖
+Unlock all blueprints found
+= 解鎖全部已找到的藍圖
 
 Pays off the blueprints already handed to the Collector, and adds no others.
 = 付清已交給收藏家的藍圖，不會加入其他藍圖。
-
-Unlock every blueprint
-= 解鎖所有藍圖
 
 Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
 = 所有武器、技能、突變、面相、服裝、頭部和升級。來自擴充內容的項目需要安裝該擴充內容。
@@ -11853,8 +11829,8 @@ These are the stats before the bonuses a weapon class or an item works out durin
 Danger levels
 = 危險等級
 
-Unlock Danger 5 for every character
-= 為所有角色解鎖危險 5
+Unlock Danger 5 for all characters
+= 為全部角色解鎖危險 5
 
 Every character in the save can be played on any Danger level, on every map listed for them.
 = 存檔中的每個角色都能在其列出的所有地圖上以任意危險等級遊玩。
@@ -12053,8 +12029,8 @@ Cards
 Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
 = 遊戲畫面：第一、二、三幕和 Kaycee's Mod 的牌組，每張卡牌都可按名稱選擇；卡牌增加的力量、生命和印記；物品、貨幣和生命數；以及第二幕的卡牌收藏
 
-Get every act 2 card
-= 取得第二幕所有卡牌
+Unlock all act 2 cards
+= 解鎖第二幕全部卡牌
 
 Pelts
 = 毛皮
@@ -12676,8 +12652,8 @@ Completion marks
 Fills the Collection page of the stats menu.
 = 填滿統計選單中的收藏頁面。
 
-Get every completion mark
-= 獲得所有完成標記
+Unlock all completion marks
+= 解鎖全部通關標記
 
 Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
 = 為每個角色加上困難難度的所有標記，Greed 模式設為 Greedier。標記解鎖的內容在成就分頁中。
@@ -13216,14 +13192,14 @@ Money, social stats, Confidant ranks, items, Joker's Personas and the compendium
 Compendium
 = 人格面具全書
 
-Compendium ({0} of {1})
-= 人格面具全書（{0}/{1}）
+Compendium ({0}/{1})
+= 人格面具全書 ({0}/{1})
 
 e.g. Jack Frost
 = 例如 Jack Frost
 
-Register every Persona
-= 登錄全部人格面具
+Unlock all Personas
+= 解鎖全部人格面具
 
 Every Persona is already registered.
 = 所有人格面具都已登錄。
@@ -18817,8 +18793,8 @@ Files in use
 Fill all ammo
 = 補滿所有彈藥
 
-Fill every tank
-= 補滿所有儲罐
+Fill all tanks
+= 加滿全部油箱
 
 Filler
 = 填充物
@@ -18850,8 +18826,8 @@ Finances
 Finesse
 = 技巧
 
-Finish every platform (grade 4)
-= 完成所有平臺(評級 4)
+Complete all platforms (grade 4)
+= 完成全部平台（4 級）
 
 Finished tutorial
 = 已完成教程
@@ -20244,8 +20220,8 @@ Marines
 Mario
 = 馬力歐
 
-Mark every boss defeated
-= 標記所有 Boss 已擊敗
+Complete all bosses
+= 完成全部首領
 
 Marksman
 = 神射手
@@ -20994,11 +20970,11 @@ Only the host's save counts in a multiplayer game.
 Only useful if you own the DLC
 = 僅在擁有 DLC 時有用
 
-Open every Mother Base section
-= 開放所有母基地區域
+Unlock all Mother Base sections
+= 解鎖母基地全部部門
 
-Open every waypoint
-= 開放所有傳送點
+Unlock all waypoints
+= 解鎖全部傳送點
 
 Open on the map
 = 在地圖上開啟
@@ -21459,8 +21435,8 @@ Radiation
 Rage
 = 狂怒
 
-Raise every scrap item to 200
-= 將所有廢料物品提升到 200
+Max all scrap items
+= 全部廢料物品數量拉滿
 
 Raise everyone to 8 hearts
 = 將所有人提升到 8 顆心
@@ -21645,8 +21621,8 @@ Renegade
 Renown level
 = 聲望等級
 
-Repair every vehicle
-= 修理所有載具
+Repair all vehicles
+= 修理全部車輛
 
 Repairs
 = 修理
@@ -22059,8 +22035,8 @@ Sessions played
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = 將每種彈藥設為其 SDU 等級對應的數量(不含遺物或職業模組加成)。
 
-Set every stack to 99
-= 將每個堆疊設為 99
+Max all stacks
+= 全部堆疊拉滿
 
 Set your treasury to 9,999,999
 = 將國庫設為 9,999,999
@@ -26241,9 +26217,6 @@ Max Health
 Max bioelectric energy
 = 最大生物電能量
 
-Max crafting materials (1 stack)
-= 最大製作材料（1組）
-
 Max heat
 = 最大熱量
 
@@ -28778,8 +28751,8 @@ Ascension {0}
 Attribute {0}
 = 屬性 {0}
 
-Backpack ({0} kinds)
-= 背包（{0} 種）
+Backpack ({0})
+= 背包 ({0})
 
 Change perk ranks
 = 修改特技等級
@@ -28793,8 +28766,8 @@ Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 Floor {0}
 = 第 {0} 層
 
-Inventory ({0} stacks)
-= 物品欄（{0} 組）
+Inventory ({0})
+= 物品欄 ({0})
 
 Item names come from a short list the game's own code refers to; other items show their prototype number (the names are in the game's data files). › marks items inside a container above.
 = 物品名稱來自遊戲程式碼引用的一份簡短清單；其他物品顯示其原型編號（名稱在遊戲的資料檔案中）。› 表示上方容器內的物品。
@@ -28808,8 +28781,8 @@ Java {0}
 Levels 0–10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices.
 = 等級 0–10。提高 XP 是自然的方式：遊戲會在一夜之間提升技能，並讓你在 5 級和 10 級選擇職業。直接設定等級會跳過這些選擇。
 
-Max consumables ({0} each)
-= 消耗品拉滿（每種 {0}）
+Max consumables
+= 消耗品拉滿
 
 Objective: {0}
 = 目標：{0}
@@ -29003,8 +28976,8 @@ ID No. {0}
 IV (0–31)
 = 個體值 (0–31)
 
-Inventory ({0} of {1} slots)
-= 物品欄 ({0} / {1} 格)
+Inventory ({0}/{1})
+= 物品欄 ({0}/{1})
 
 List ({0})
 = 清單 ({0})
@@ -29018,8 +28991,8 @@ Map {0}
 Max HP 16 + 4 × LV and AT 10 + 2 × (LV − 1), as the game sets them when you level up (LV 1 to 19).
 = 最大 HP 16 + 4 × LV，AT 10 + 2 × (LV − 1)，與遊戲升級時設定的值一致（LV 1 至 19）。
 
-Max crafting materials ({0} stacks)
-= 製作材料拉滿（{0} 組）
+Max crafting materials ({0})
+= 製作材料拉滿 ({0})
 
 Max crafting materials needs a character saved by Terraria 1.4.4 or later (older versions stack materials lower).
 = 製作材料拉滿需要由 Terraria 1.4.4 或更高版本儲存的角色（舊版本的材料堆疊上限更低）。
@@ -29240,8 +29213,8 @@ Loot ({0})
 Materials you have picked up at least once. Most hold 99; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings hold 999, and Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash and Rhema hold 9999.
 = 至少拾取過一次的材料。大多數上限為 99；Desert Rose、Valley Madder、Briar Clam Shell、Clutchmine 和 Iron Filings 上限為 999，Wyrrite、Sharp Fang、Steelsilk、Bloody Hide、Magicked Ash 和 Rhema 上限為 9999。
 
-Max ammo SDUs ({0})
-= 彈藥 SDU 拉滿（{0}）
+Max ammo SDUs
+= 彈藥 SDU 拉滿
 
 No skill points to spend right now: add a Skill Point in Items below to give some. Skill experience fills toward the next point; the game hands it out once it's full.
 = 目前沒有可用的技能點：在下方的「物品」中新增 Skill Point 即可獲得。技能經驗會累積到下一點，滿了之後由遊戲發放。
@@ -29438,11 +29411,8 @@ playing as {0}
 saved with game version {0}
 = 使用遊戲版本 {0} 儲存
 
-{0}  ({1} of {2} on)
-= {0}  ({2} 項中 {1} 項開啟)
-
-{0}  ({1} of {2})
-= {0}  ({2} 項中 {1} 項)
+{0}  ({1}/{2})
+= {0}  ({1}/{2})
 
 {0} (KIA)
 = {0}（陣亡）
@@ -36476,9 +36446,6 @@ Lifetime reward points
 
 Martial Arts
 = 武術
-
-Max every skill
-= 所有技能滿級
 
 Mixology
 = 調酒
@@ -46505,8 +46472,8 @@ Unlock base game cookbooks
 Unlock Shadow of the Erdtree cookbooks
 = 解鎖 Shadow of the Erdtree 食譜書
 
-Unlock every whetblade
-= 解鎖所有磨刀石
+Unlock all whetblades
+= 解鎖全部砥石刀
 
 Reveal base game map
 = 顯示本體地圖
@@ -47591,8 +47558,8 @@ Artifacts found
 {0}: {1} of {2}
 = {0}：{1} / {2}
 
-Mark every collection complete
-= 完成所有收藏
+Complete all collections
+= 完成全部收集
 
 Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
 = 新增角色尚未釣到或發現的每種魚、礦物和文物，各計一次。存檔中已有的項目保留其數量和大小。
@@ -47626,9 +47593,6 @@ Crafting recipes: {0} of {1} known
 
 Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
 = 完成所有房間：全部包裹、房間的修復標記及其郵件標記。過場動畫和路易斯的信件不會播放。
-
-Learn all recipes
-= 學會所有食譜
 
 Mail flags
 = 郵件標記
@@ -49113,8 +49077,8 @@ Unlock base game summoning pools
 Unlock Land of Shadow summoning pools
 = 解鎖影之地的召喚池
 
-Unlock every colosseum
-= 解鎖所有鬥技場
+Unlock all colosseums
+= 解鎖全部鬥技場
 
 A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
 = 勾選的召喚池會被啟用，可在此召喚幫手。召喚池依所在區域命名，遊戲本身沒有為它們命名。
@@ -49641,8 +49605,8 @@ Civil abilities
 Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
 = 在每項技能上投入的點數（不含物品和天賦）：戰鬥技能最高 10，民事技能最高 5。尚未分配的技能點在「角色」中。
 
-Talents ({0} of {1})
-= 天賦（{0}/{1}）
+Talents ({0}/{1})
+= 天賦 ({0}/{1})
 
 Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
 = 勾選天賦即可獲得，取消勾選即移除；天賦點不會改變。種族、任務和 Gift Bag 天賦不會列出，並保持原樣。
@@ -50185,8 +50149,8 @@ Weapons, supers and charms, player {0}
 e.g. blueprint, boss
 = 例如 blueprint、boss
 
-{0} ({1} of {2})
-= {0}（{1}/{2}）
+{0} ({1}/{2})
+= {0} ({1}/{2})
 
 Utility
 = 道具
@@ -50859,14 +50823,14 @@ bfsgame00.sav (title id 0100FF500E34A000)
 Pictos
 = 符文
 
-Get all pictos
-= 取得全部符文
+Unlock all pictos
+= 解鎖全部 Pictos
 
 Adds every picto you don't have, at level 1.
 = 以1級新增你沒有的所有符文。
 
-Learn all pictos you have
-= 習得已有的全部符文
+Unlock all pictos you have
+= 解鎖已擁有的全部 Pictos
 
 Marks the Lumina of each picto you have as learned.
 = 將你擁有的每個符文的流明標記為已習得。
@@ -50907,8 +50871,8 @@ Experience of the hostesses at Majima's cabaret club. The platinum hostesses rea
 Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
 = 將武器工坊的每種材料提升到999（真島每種最多持有的數量），並新增他沒有的材料。
 
-Get all weapons
-= 取得全部武器
+Unlock all weapons
+= 解鎖全部武器
 
 Get all gear
 = 取得全部裝備
@@ -69074,9 +69038,6 @@ Hardened
 {0} party member in this slot
 = 此存檔位中有 {0} 名隊伍成員
 
-Backpack ({0} kind)
-= 背包（{0} 種）
-
 {0} free slot
 = {0} 個空位
 
@@ -69121,12 +69082,6 @@ Goes off in {0} day
 
 Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
 = 第 {0} 週期  ·  {1} 名複製人  ·  Oxygen Not Included
-
-Inventory ({0} stack)
-= 物品欄（{0} 組）
-
-Max crafting materials ({0} stack)
-= 製作材料拉滿（{0} 組）
 
 {0} cinematic seen
 = 已觀看過場動畫 {0} 個
@@ -72297,8 +72252,8 @@ MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your 
 Mad Batting, course {0}
 = Mad Batting，路線 {0}
 
-Max every bond
-= 所有羈絆拉滿
+Max all bonds
+= 全部羈絆升滿
 
 Mutators
 = 突變因子
@@ -72312,8 +72267,8 @@ Parks
 Profit
 = 利潤
 
-Raise every Sujimon to level 50
-= 所有 Sujimon 升到 50 級
+Max all Sujimon levels
+= 全部 Sujimon 等級升滿
 
 Raise to 50
 = 升到 50

@@ -723,7 +723,7 @@ Tune the engine
 Sets the valves, carburetors, timing, belt and wheel alignment to good values. The gear ratio stays.
 = Règle les soupapes, les carburateurs, l'allumage, la courroie et le parallélisme sur de bonnes valeurs. Le rapport de pont ne change pas.
 
-Tighten every bolt
+Tighten all bolts
 = Serrer tous les boulons
 
 Tightens the bolts of every part that is on the car.
@@ -831,8 +831,8 @@ Game screen: pesos and Warp Crystals. The other items and the story flags are in
 A tick reveals everything an entry has to say. Two numbers after a name show how much of it is known.
 = Une coche révèle tout ce que dit une entrée. Les deux nombres après un nom indiquent ce qui en est connu.
 
-Buy every upgrade
-= Acheter toutes les améliorations
+Unlock all upgrades
+= Débloquer toutes les améliorations
 
 CPU cores
 = Cœurs de processeur
@@ -846,8 +846,8 @@ Cores collected
 Creature cores
 = Noyaux de créatures
 
-Fill the whole ship log
-= Remplir tout le journal de bord
+Complete the ship log
+= Compléter le journal de bord
 
 Gives every hero the experience of level 10 and every rank of its skills.
 = Donne à chaque héros l'expérience du niveau 10 et tous les rangs de ses compétences.
@@ -864,14 +864,14 @@ Home computer
 Iron challenge
 = Défi de fer
 
-Learn every signal
-= Apprendre tous les signaux
+Unlock all signals
+= Débloquer tous les signaux
 
 Marks every entry of the ship log as found and read.
 = Marque toutes les entrées du journal de bord comme trouvées et lues.
 
-Master every hero
-= Maîtriser tous les héros
+Max all heroes
+= Maximiser tous les héros
 
 RAM (GB)
 = RAM (Go)
@@ -5942,7 +5942,7 @@ Story abilities
 The story hands these out one by one. Getting one early can let you reach places before the game expects you there.
 = L'histoire les donne une par une. En avoir une trop tôt peut vous mener dans des lieux avant que le jeu ne vous y attende.
 
-Unlock every cosmetic
+Unlock all cosmetics
 = Débloquer tous les cosmétiques
 
 Unlock every perk
@@ -5965,8 +5965,8 @@ Every skill is at 10 already.
 Gives the ranger shown every perk listed here.
 = Donne au ranger affiché tous les avantages de cette liste.
 
-Learn every perk
-= Apprendre tous les avantages
+Unlock all perks
+= Débloquer tous les atouts
 
 Perks the ranger already has stay ticked. A perk the game ties to a skill works best once that skill is high enough.
 = Les avantages que le ranger possède déjà restent cochés. Un avantage lié à une compétence est plus utile quand cette compétence est assez élevée.
@@ -6044,11 +6044,11 @@ New York
 Tokyo
 = Tokyo
 
-Max every class
-= Tout maximiser pour les classes
+Max all classes
+= Maximiser toutes les classes
 
-Max every weapon
-= Tout maximiser pour les armes
+Max all weapons
+= Maximiser toutes les armes
 
 Pump-action shotgun
 = Fusil à pompe
@@ -6068,7 +6068,7 @@ AR-10 sniper rifle
 Tier (0 to 4)
 = Rang (0 à 4)
 
-Unlock every outfit and reward
+Unlock all outfits and rewards
 = Débloquer toutes les tenues et récompenses
 
 Unlocks everything in the Unlocks list.
@@ -6343,10 +6343,10 @@ Unlimited stamina
 Unlimited water
 = Eau illimitée
 
-Unlock every recipe
+Unlock all recipes
 = Débloquer toutes les recettes
 
-Unlock every reward
+Unlock all rewards
 = Débloquer toutes les récompenses
 
 Vents
@@ -6582,7 +6582,7 @@ Type B
 Type C
 = Type C
 
-Unlock every ship
+Unlock all ships
 = Débloquer tous les vaisseaux
 
 Unlocks every ship with all its layouts.
@@ -6674,7 +6674,7 @@ Puts back up everything that was knocked down at the Space Center.
 Raises every building to its third and last level.
 = Monte chaque bâtiment à son troisième et dernier niveau.
 
-Repair every building
+Repair all buildings
 = Réparer tous les bâtiments
 
 Runway
@@ -6698,13 +6698,10 @@ Times crafted
 Tracking station
 = Station de suivi
 
-Train the whole crew
-= Entraîner tout l'équipage
-
 Unlocks every level of every skill without spending skill points.
 = Débloque tous les niveaux de toutes les compétences sans dépenser de points.
 
-Upgrade every building
+Upgrade all buildings
 = Améliorer tous les bâtiments
 
 Vehicle assembly building
@@ -6811,9 +6808,6 @@ Closed
 Collect
 = Récupérer
 
-Collect every upgrade
-= Récupérer toutes les améliorations
-
 Compression tester
 = Compressiomètre
 
@@ -6871,7 +6865,7 @@ Faster part removal
 Faster walking
 = Marche plus rapide
 
-Fill every barrel and crate
+Fill all barrels and crates
 = Remplir tous les tonneaux et caisses
 
 Fills each barrel and crate you own to what it holds.
@@ -6925,8 +6919,8 @@ Marks every upgrade hidden on the maps as collected.
 Marks every watchtower as found, which uncovers the map around it.
 = Marque toutes les tours de guet comme trouvées, ce qui révèle la carte autour d'elles.
 
-Max every perk
-= Tous les atouts au maximum
+Max all perks
+= Maximiser tous les atouts
 
 Mileage
 = Kilométrage
@@ -6952,8 +6946,8 @@ Online orders done
 Online orders failed
 = Commandes en ligne ratées
 
-Open every garage
-= Ouvrir tous les garages
+Unlock all garages
+= Débloquer tous les garages
 
 Opens the garage of every map that has one.
 = Ouvre le garage de chaque carte qui en a un.
@@ -6988,7 +6982,7 @@ Rent
 Reveal
 = Révéler
 
-Reveal every watchtower
+Reveal all watchtowers
 = Révéler toutes les tours de guet
 
 SaveFile.es3 from AppData\\LocalLow\\Nokta Games\\Supermarket Simulator (the other .es3 files there are backups). Your money, the store level and points, store upgrades and helpers, unpaid bills and the day. Close the game first.
@@ -8097,8 +8091,8 @@ Every engram is learned.
 Imprint (%)
 = Imprégnation (%)
 
-Learn every engram
-= Apprendre tous les engrammes
+Unlock all engrams
+= Débloquer tous les engrammes
 
 Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses.
 = Apprend tous les engrammes qui s'achètent avec des points, pour toutes les cartes. Les engrammes Tek viennent toujours des boss.
@@ -8164,9 +8158,6 @@ Core Keeper
 
 Every skill is at level 100.
 = Toutes les compétences sont au niveau 100.
-
-Every skill to level 100
-= Toutes les compétences au niveau 100
 
 Experience in each skill. It stops at level 100. A skill you haven't used yet isn't in the save.
 = Expérience de chaque compétence. Elle s'arrête au niveau 100. Une compétence jamais utilisée n'est pas dans la sauvegarde.
@@ -8333,9 +8324,6 @@ Driver and trucks
 Garages
 = Garages
 
-Own every garage
-= Posséder tous les garages
-
 Buys every garage on the map and makes each one large, for free.
 = Achète gratuitement tous les garages de la carte et les agrandit au maximum.
 
@@ -8345,8 +8333,8 @@ A tiny garage has room for one truck and driver, a small one for three and a lar
 No city matches.
 = Aucune ville ne correspond.
 
-Visit every city
-= Visiter toutes les villes
+Unlock all cities
+= Débloquer toutes les villes
 
 Marks every city with a company or garage as visited, as if you had driven there.
 = Marque comme visitée chaque ville ayant une entreprise ou un garage, comme si vous y étiez allé.
@@ -8362,8 +8350,8 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 Learn all in this list
 = Apprendre toute cette liste
 
-Learn all techs
-= Apprendre toutes les techs
+Unlock all techs
+= Débloquer toutes les technologies
 
 Tick a tech to learn it, then choose which one to use.
 = Cochez une tech pour l'apprendre, puis choisissez celle à utiliser.
@@ -8421,8 +8409,8 @@ Game screen: cats, faction relations and research (quick.save), and each squad m
 How each faction feels about yours, from −100 (at war) to 100 (allies).
 = Ce que chaque faction pense de la vôtre, de −100 (en guerre) à 100 (alliés).
 
-Learn all research
-= Apprendre toutes les recherches
+Unlock all research
+= Débloquer toutes les recherches
 
 Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found.
 = Apprend tout ce que l'établi de recherche peut enseigner. Les plans d'armes et d'armures restent à acheter ou à trouver.
@@ -8555,8 +8543,8 @@ Immunity
 Interests
 = Centres d'intérêt
 
-Learn every skill
-= Apprendre toutes les compétences
+Unlock all skills
+= Débloquer toutes les compétences
 
 Look after everyone
 = S'occuper de tout le monde
@@ -8703,9 +8691,6 @@ Health, hunger, sanity and temperature, the inventory, worn backpack and every c
 
 # src/game_ui/raft.rs
 
-Learn every recipe
-= Apprendre toutes les recettes
-
 Learns every recipe the research table can teach. Recipes from blueprints still have to be found.
 = Apprend toutes les recettes de la table de recherche. Celles des plans restent à trouver.
 
@@ -8803,9 +8788,6 @@ Project Zomboid
 
 Other skills
 = Autres compétences
-
-Every skill to level 10
-= Toutes les compétences au niveau 10
 
 Changing a level also sets the experience that level starts with.
 = Changer un niveau règle aussi l'expérience au début de ce niveau.
@@ -9163,8 +9145,8 @@ Holds
 Part-used resources and packs, and every big canister that holds something.
 = Ressources et paquets entamés, et tous les grands réservoirs qui contiennent quelque chose.
 
-Refill tethers and packs
-= Remplir attaches et paquets
+Fill all tethers and packs
+= Remplir tous les câbles et packs
 
 Research bytes
 = Octets de recherche
@@ -11308,11 +11290,8 @@ Hall of Gods
 Hot springs
 = Sources chaudes
 
-Hunter's Journal ({0} of {1} complete)
-= Journal du Chasseur ({0} sur {1} complets)
-
-Hunter's Journal ({0} of {1})
-= Journal du Chasseur ({0} sur {1})
+Hunter's Journal ({0}/{1})
+= Journal du Chasseur ({0}/{1})
 
 Kills left
 = Victoires restantes
@@ -11359,8 +11338,8 @@ Stag stations
 Statue
 = Statue
 
-Tools ({0} of {1})
-= Outils ({0} sur {1})
+Tools ({0}/{1})
+= Outils ({0}/{1})
 
 Trams
 = Trams
@@ -11436,8 +11415,8 @@ Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, pl
 
 # src/game_ui/gungeon.rs
 
-Unlock every shop item
-= Débloquer tous les objets des boutiques
+Unlock all shop items
+= Débloquer tous les objets de la boutique
 
 Buys every gun and item the Breach shops sell for Hegemony credits, without spending any.
 = Achète toutes les armes et tous les objets que les boutiques de la Brèche vendent contre des crédits de l'Hégémonie, sans en dépenser.
@@ -11448,8 +11427,8 @@ Hidden Gungeoneers
 A ticked Gungeoneer can be picked in the Breach.
 = Un Gungeoneer coché peut être choisi dans la Brèche.
 
-Fill the Ammonomicon
-= Remplir l'Ammonomicon
+Complete the Ammonomicon
+= Compléter l'Ammonomicon
 
 Marks every gun and item as found, so its page can be read.
 = Marque toutes les armes et tous les objets comme trouvés, pour que leur page soit lisible.
@@ -11599,8 +11578,8 @@ Fills the battery in every tool you carry.
 Filter blueprints…
 = Filtrer les plans…
 
-Learn all blueprints
-= Apprendre tous les plans
+Unlock all blueprints
+= Débloquer tous les plans
 
 Learns every blueprint in the list.
 = Apprend tous les plans de la liste.
@@ -11694,14 +11673,11 @@ Trinkets worn by heroes are kept with the heroes, in the roster file. Some can o
 
 # src/game_ui/dead_cells.rs, src/game_ui/brotato.rs, src/game_ui/vampire.rs
 
-Unlock every blueprint found
+Unlock all blueprints found
 = Débloquer tous les plans trouvés
 
 Pays off the blueprints already handed to the Collector, and adds no others.
 = Paie les plans déjà remis au Collectionneur, sans en ajouter d'autres.
-
-Unlock every blueprint
-= Débloquer tous les plans
 
 Every weapon, skill, mutation, aspect, outfit, head and upgrade. Those from an expansion need that expansion installed.
 = Toutes les armes, compétences, mutations, aspects, tenues, têtes et améliorations. Ceux d'une extension demandent qu'elle soit installée.
@@ -11853,7 +11829,7 @@ These are the stats before the bonuses a weapon class or an item works out durin
 Danger levels
 = Niveaux de danger
 
-Unlock Danger 5 for every character
+Unlock Danger 5 for all characters
 = Débloquer Danger 5 pour tous les personnages
 
 Every character in the save can be played on any Danger level, on every map listed for them.
@@ -12053,8 +12029,8 @@ Cards
 Game screen: the decks of acts 1, 2 and 3 and of Kaycee's Mod, with every card picked by name; power, health and sigils added to a card; items, currency and lives; and the act 2 card collection
 = Écran de jeu : les decks des actes 1, 2 et 3 et de Kaycee's Mod, chaque carte choisie par nom ; la puissance, la santé et les sceaux ajoutés à une carte ; les objets, la monnaie et les vies ; et la collection de cartes de l'acte 2
 
-Get every act 2 card
-= Obtenir toutes les cartes de l'acte 2
+Unlock all act 2 cards
+= Débloquer toutes les cartes de l'acte 2
 
 Pelts
 = Peaux
@@ -12676,8 +12652,8 @@ Completion marks
 Fills the Collection page of the stats menu.
 = Remplit la page Collection du menu des statistiques.
 
-Get every completion mark
-= Obtenir toutes les marques
+Unlock all completion marks
+= Débloquer toutes les marques d'achèvement
 
 Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.
 = Donne à chaque personnage toutes les marques en difficile, et Greedier pour le mode Greed. Ce que les marques débloquent est dans l'onglet des succès.
@@ -13216,14 +13192,14 @@ Money, social stats, Confidant ranks, items, Joker's Personas and the compendium
 Compendium
 = Compendium
 
-Compendium ({0} of {1})
-= Compendium ({0} sur {1})
+Compendium ({0}/{1})
+= Compendium ({0}/{1})
 
 e.g. Jack Frost
 = p. ex. Jack Frost
 
-Register every Persona
-= Enregistrer toutes les Personas
+Unlock all Personas
+= Débloquer tous les Personas
 
 Every Persona is already registered.
 = Toutes les Personas sont déjà enregistrées.
@@ -18817,7 +18793,7 @@ Files in use
 Fill all ammo
 = Remplir toutes les munitions
 
-Fill every tank
+Fill all tanks
 = Remplir tous les réservoirs
 
 Filler
@@ -18850,8 +18826,8 @@ Finances
 Finesse
 = Finesse
 
-Finish every platform (grade 4)
-= Terminer toutes les plateformes (note 4)
+Complete all platforms (grade 4)
+= Terminer toutes les plateformes (rang 4)
 
 Finished tutorial
 = Tutoriel terminé
@@ -20244,8 +20220,8 @@ Marines
 Mario
 = Mario
 
-Mark every boss defeated
-= Marquer tous les boss comme vaincus
+Complete all bosses
+= Terminer tous les boss
 
 Marksman
 = Tireur d'élite
@@ -20994,11 +20970,11 @@ Only the host's save counts in a multiplayer game.
 Only useful if you own the DLC
 = Utile uniquement si vous possédez le DLC
 
-Open every Mother Base section
-= Ouvrir toutes les sections de Mother Base
+Unlock all Mother Base sections
+= Débloquer toutes les sections de la Mother Base
 
-Open every waypoint
-= Ouvrir tous les points de passage
+Unlock all waypoints
+= Débloquer tous les points de passage
 
 Open on the map
 = Ouvrir sur la carte
@@ -21459,8 +21435,8 @@ Radiation
 Rage
 = Rage
 
-Raise every scrap item to 200
-= Porter tous les objets de ferraille à 200
+Max all scrap items
+= Maximiser tous les objets de ferraille
 
 Raise everyone to 8 hearts
 = Porter tout le monde à 8 cœurs
@@ -21645,7 +21621,7 @@ Renegade
 Renown level
 = Niveau de renommée
 
-Repair every vehicle
+Repair all vehicles
 = Réparer tous les véhicules
 
 Repairs
@@ -22059,8 +22035,8 @@ Sessions played
 Set each ammo type to what its SDU level holds (without relic or class mod bonuses).
 = Régler chaque type de munitions sur la valeur de son niveau SDU (sans bonus de relique ni de mod de classe).
 
-Set every stack to 99
-= Mettre chaque pile à 99
+Max all stacks
+= Maximiser toutes les piles
 
 Set your treasury to 9,999,999
 = Mettre votre trésor à 9 999 999
@@ -26247,9 +26223,6 @@ Max Health
 Max bioelectric energy
 = Énergie bioélectrique max.
 
-Max crafting materials (1 stack)
-= Matériaux d'artisanat max. (1 pile)
-
 Max heat
 = Chaleur max.
 
@@ -28784,8 +28757,8 @@ Ascension {0}
 Attribute {0}
 = Attribut {0}
 
-Backpack ({0} kinds)
-= Sac à dos ({0} types)
+Backpack ({0})
+= Sac à dos ({0})
 
 Change perk ranks
 = Modifier les rangs d'atouts
@@ -28799,8 +28772,8 @@ Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included
 Floor {0}
 = Étage {0}
 
-Inventory ({0} stacks)
-= Inventaire ({0} piles)
+Inventory ({0})
+= Inventaire ({0})
 
 Item names come from a short list the game's own code refers to; other items show their prototype number (the names are in the game's data files). › marks items inside a container above.
 = Les noms d'objets viennent d'une courte liste à laquelle le code du jeu fait référence ; les autres objets affichent leur numéro de prototype (les noms sont dans les fichiers de données du jeu). › indique les objets contenus dans un conteneur ci-dessus.
@@ -28814,8 +28787,8 @@ Java {0}
 Levels 0–10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices.
 = Niveaux 0–10. Augmenter l'XP est la voie naturelle : le jeu fait monter la compétence pendant la nuit et vous laisse choisir des métiers aux niveaux 5 et 10. Définir le niveau directement saute ces choix.
 
-Max consumables ({0} each)
-= Consommables au max. ({0} chacun)
+Max consumables
+= Consommables au max.
 
 Objective: {0}
 = Objectif : {0}
@@ -29009,8 +28982,8 @@ ID No. {0}
 IV (0–31)
 = IV (0–31)
 
-Inventory ({0} of {1} slots)
-= Inventaire ({0} sur {1} emplacements)
+Inventory ({0}/{1})
+= Inventaire ({0}/{1})
 
 List ({0})
 = Liste ({0})
@@ -29024,8 +28997,8 @@ Map {0}
 Max HP 16 + 4 × LV and AT 10 + 2 × (LV − 1), as the game sets them when you level up (LV 1 to 19).
 = PV max 16 + 4 × LV et AT 10 + 2 × (LV − 1), comme le jeu les fixe à chaque niveau (LV 1 à 19).
 
-Max crafting materials ({0} stacks)
-= Matériaux d'artisanat au max ({0} piles)
+Max crafting materials ({0})
+= Matériaux d'artisanat au max ({0})
 
 Max crafting materials needs a character saved by Terraria 1.4.4 or later (older versions stack materials lower).
 = Matériaux d'artisanat au max nécessite un personnage sauvegardé avec Terraria 1.4.4 ou plus récent (les versions plus anciennes empilent moins de matériaux).
@@ -29246,8 +29219,8 @@ Loot ({0})
 Materials you have picked up at least once. Most hold 99; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings hold 999, and Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash and Rhema hold 9999.
 = Matériaux que vous avez ramassés au moins une fois. La plupart en contiennent 99 ; Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine et Iron Filings en contiennent 999, et Wyrrite, Sharp Fang, Steelsilk, Bloody Hide, Magicked Ash et Rhema en contiennent 9999.
 
-Max ammo SDUs ({0})
-= SDU de munitions au max. ({0})
+Max ammo SDUs
+= SDU de munitions au max.
 
 No skill points to spend right now: add a Skill Point in Items below to give some. Skill experience fills toward the next point; the game hands it out once it's full.
 = Aucun point de compétence à dépenser pour le moment : ajoutez un Skill Point dans Objets ci-dessous pour en avoir. L'expérience de compétence se remplit jusqu'au point suivant ; le jeu le donne une fois pleine.
@@ -29444,11 +29417,8 @@ playing as {0}
 saved with game version {0}
 = enregistré avec la version du jeu {0}
 
-{0}  ({1} of {2} on)
-= {0}  ({1} sur {2} actifs)
-
-{0}  ({1} of {2})
-= {0}  ({1} sur {2})
+{0}  ({1}/{2})
+= {0}  ({1}/{2})
 
 {0} (KIA)
 = {0} (KIA)
@@ -36482,9 +36452,6 @@ Lifetime reward points
 
 Martial Arts
 = Arts martiaux
-
-Max every skill
-= Maximiser toutes les compétences
 
 Mixology
 = Mixologie
@@ -46504,8 +46471,8 @@ Unlock base game cookbooks
 Unlock Shadow of the Erdtree cookbooks
 = Débloquer les livres de cuisine de Shadow of the Erdtree
 
-Unlock every whetblade
-= Débloquer toutes les pierres à aiguiser
+Unlock all whetblades
+= Débloquer toutes les lames d'aiguisage
 
 Reveal base game map
 = Révéler la carte du jeu de base
@@ -47590,7 +47557,7 @@ Artifacts found
 {0}: {1} of {2}
 = {0} : {1} sur {2}
 
-Mark every collection complete
+Complete all collections
 = Compléter toutes les collections
 
 Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
@@ -47625,9 +47592,6 @@ Crafting recipes: {0} of {1} known
 
 Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
 = Termine toutes les salles : tous les paquets, les marques de restauration et leurs indicateurs de courrier. Les cinématiques et les lettres de Lewis ne sont pas jouées.
-
-Learn all recipes
-= Apprendre toutes les recettes
 
 Mail flags
 = Indicateurs de courrier
@@ -49112,7 +49076,7 @@ Unlock base game summoning pools
 Unlock Land of Shadow summoning pools
 = Débloquer les bassins d'invocation de la Terre des Ombres
 
-Unlock every colosseum
+Unlock all colosseums
 = Débloquer tous les colisées
 
 A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
@@ -49640,8 +49604,8 @@ Civil abilities
 Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
 = Points dépensés dans chaque compétence, avant objets et talents : les compétences de combat vont jusqu'à 10, les civiles jusqu'à 5. Les points de compétence pas encore dépensés sont sous Personnage.
 
-Talents ({0} of {1})
-= Talents ({0} sur {1})
+Talents ({0}/{1})
+= Talents ({0}/{1})
 
 Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
 = Coche un talent pour le donner, décoche-le pour le retirer ; les points de talent ne changent pas. Les talents raciaux, de quête et du Gift Bag ne sont pas listés et restent tels quels.
@@ -50184,8 +50148,8 @@ Weapons, supers and charms, player {0}
 e.g. blueprint, boss
 = p. ex. blueprint, boss
 
-{0} ({1} of {2})
-= {0} ({1} sur {2})
+{0} ({1}/{2})
+= {0} ({1}/{2})
 
 Utility
 = Accessoire
@@ -50858,14 +50822,14 @@ bfsgame00.sav (title id 0100FF500E34A000)
 Pictos
 = Pictos
 
-Get all pictos
-= Obtenir tous les pictos
+Unlock all pictos
+= Débloquer tous les pictos
 
 Adds every picto you don't have, at level 1.
 = Ajoute au niveau 1 tous les pictos qu'il vous manque.
 
-Learn all pictos you have
-= Apprendre tous vos pictos
+Unlock all pictos you have
+= Débloquer tous les pictos que vous avez
 
 Marks the Lumina of each picto you have as learned.
 = Marque comme apprise la Lumina de chaque picto que vous avez.
@@ -50906,8 +50870,8 @@ Experience of the hostesses at Majima's cabaret club. The platinum hostesses rea
 Raises every material for the weapon workshop to 999, the most Majima keeps of each, and adds the ones he doesn't have.
 = Porte chaque matériau de l'atelier d'armes à 999, le maximum que Majima conserve, et ajoute ceux qu'il n'a pas.
 
-Get all weapons
-= Obtenir toutes les armes
+Unlock all weapons
+= Débloquer toutes les armes
 
 Get all gear
 = Obtenir tout l'équipement
@@ -69074,9 +69038,6 @@ Hardened
 {0} party member in this slot
 = {0} membre du groupe dans cet emplacement
 
-Backpack ({0} kind)
-= Sac à dos ({0} type)
-
 {0} free slot
 = {0} emplacement libre
 
@@ -69121,12 +69082,6 @@ Goes off in {0} day
 
 Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included
 = Cycle {0}  ·  {1} Duplicant  ·  Oxygen Not Included
-
-Inventory ({0} stack)
-= Inventaire ({0} pile)
-
-Max crafting materials ({0} stack)
-= Matériaux d'artisanat au max ({0} pile)
 
 {0} cinematic seen
 = {0} cinématique vue
@@ -72297,8 +72252,8 @@ MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your 
 Mad Batting, course {0}
 = Mad Batting, parcours {0}
 
-Max every bond
-= Tous les liens au maximum
+Max all bonds
+= Maximiser tous les liens
 
 Mutators
 = Mutateurs
@@ -72312,8 +72267,8 @@ Parks
 Profit
 = Bénéfice
 
-Raise every Sujimon to level 50
-= Tous les Sujimon au niveau 50
+Max all Sujimon levels
+= Maximiser le niveau de tous les Sujimon
 
 Raise to 50
 = Passer à 50

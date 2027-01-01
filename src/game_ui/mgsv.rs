@@ -61,7 +61,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let flags: Vec<String> = names(cx, "Mother Base").into_iter().filter(|n| n.starts_with("mbmIsOpened") && n.ends_with("Section")).collect();
     if !flags.is_empty() || cx.get("/Mother Base").is_some() {
         panel(ui, "Mother Base", |ui| {
-            if super::quick_button(ui, tr("Open every Mother Base section"), "") {
+            if super::quick_button(ui, tr("Unlock all Mother Base sections"), "") {
                 for n in &flags {
                     let p = format!("/Mother Base/{}", esc(n));
                     let on = if cx.get(&p).map_or(false, Value::is_boolean) { json!(true) } else { json!(1) };
@@ -384,7 +384,7 @@ fn bases(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     panel(ui, "Mother Base and FOB platforms", |ui| {
-        if super::quick_button(ui, tr("Finish every platform (grade 4)"), "") {
+        if super::quick_button(ui, tr("Complete all platforms (grade 4)"), "") {
             for b in &bs {
                 for pl in names(cx, &format!("Bases/{}", esc(b))) {
                     let p = format!("/Bases/{}/{}", esc(b), esc(&pl));
