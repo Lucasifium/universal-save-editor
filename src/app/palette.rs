@@ -1090,7 +1090,7 @@ mod tests {
         let gold = hits.iter().position(|h| h.group == Group::Values && h.label.eq_ignore_ascii_case("gold")).expect("gold is found");
         // Only the value matches: it is the first row and Enter shows it.
         assert_eq!(gold, 0, "{hits:?}");
-        assert_eq!(hits[gold].right, "4321");
+        assert_eq!(hits[gold].right, "4,321");
         frame(&mut a, &ctx, vec![key(Key::Enter, Modifiers::NONE)]);
         assert!(a.palette.is_none());
         assert!(a.tab == Tab::Values && a.search.is_empty());

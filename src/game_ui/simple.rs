@@ -2282,7 +2282,8 @@ pub(crate) mod tests {
     fn the_numbers_of_a_list_all_have_step_buttons_or_none() {
         let root = serde_json::json!({"a": 5, "b": 120, "gold": 5001, "year": 1942, "name": "x", "part": 2.5, "on": true});
         let cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
-        assert!(cx.step_together(["/a", "/b", "/year", "/name", "/part", "/on", "/gone"]));
+        assert!(cx.step_together(["/a", "/b", "/year", "/name", "/on", "/gone"]));
+        assert!(!cx.step_together(["/a", "/part"]), "a decimal is typed");
         assert!(!cx.step_together(["/a", "/b", "/gold"]));
     }
 
