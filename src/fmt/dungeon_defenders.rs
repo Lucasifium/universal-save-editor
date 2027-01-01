@@ -62,7 +62,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = Some(d).filter(|d| looks(d)).and_then(unpack).ok_or("Not a Dungeon Defenders save.")?.0;
+    let raw = Some(d).filter(|d| looks(d)).and_then(unpack).ok_or(problem!(OtherFile, "Not a Dungeon Defenders save"))?.0;
     let mut b = Builder::new(&raw);
     let mut names = vec![];
     for (name, class, at) in heroes(&raw) {
@@ -80,7 +80,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, pack);
     let doc = b.finish(KIND, Checksum::None);
     if doc.view.get("Heroes").is_none() {
-        return Err("No heroes were found in this save.".into());
+        return Err(problem!(NoPlayer, "No heroes were found in this save").into());
     }
     Ok(doc)
 }

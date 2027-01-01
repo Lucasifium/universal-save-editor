@@ -181,11 +181,11 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     let v = read(json)?;
     let was = read(&open(original).ok_or("The Dead Island save this was opened from is not valid")?)?;
     let mut out = original.to_vec();
-    let n = v.get("Money").and_then(Value::as_u64).filter(|n| *n <= u32::MAX as u64).ok_or("Money must be a whole number")?;
+    let n = v.get("Money").and_then(Value::as_u64).filter(|n| *n <= u32::MAX as u64).ok_or("Money: this must be a whole number")?;
     out[money..money + 4].copy_from_slice(&(n as u32).to_le_bytes());
     for list in [WEAPONS, GUNS, PARTS, SUPPLIES] {
         let held: Vec<Item> = items(original, money).into_iter().filter(|i| i.list() == Some(list)).collect();
-        let now = v.get(list).and_then(Value::as_array).filter(|a| a.len() == held.len()).ok_or("Items can't be added or removed here")?;
+        let now = v.get(list).and_then(Value::as_array).filter(|a| a.len() == held.len()).ok_or(problem!(CantAdd, "Items can't be added or removed here"))?;
         for (i, (item, one)) in held.iter().zip(now).enumerate() {
             let old = &was[list][i];
             if one.as_object().map(|o| o.keys().collect::<Vec<_>>()) != old.as_object().map(|o| o.keys().collect()) || one["Name"] != old["Name"] {
@@ -197,11 +197,11 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
                 }
                 let held = old[key].as_u64().unwrap_or(0);
                 let most = if key == "Amount" && held > most { held.max(BIG) } else { most };
-                let n = one[key].as_u64().filter(|n| *n <= most).ok_or(format!("{key} must be between 0 and {most}"))?;
+                let n = one[key].as_u64().filter(|n| *n <= most).ok_or(format!("{key}: this must be a number from 0 to {most}"))?;
                 out[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
             }
             if one["Condition"] != old["Condition"] {
-                let c = one["Condition"].as_f64().filter(|c| (0.0..=1000.0).contains(c)).ok_or("Condition must be between 0 and 1000")?;
+                let c = one["Condition"].as_f64().filter(|c| (0.0..=1000.0).contains(c)).ok_or("Condition: this must be a number from 0 to 1000")?;
                 out[item.condition()..item.condition() + 4].copy_from_slice(&(c as f32).to_le_bytes());
             }
         }

@@ -23,14 +23,14 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let from = find(d, BLOCK).ok_or("no treasury in this save")? + BLOCK.len();
-    let end = from + find(&d[from..], b"\n    }").ok_or("the treasury has no end")?;
+    let from = find(d, BLOCK).ok_or(problem!(Missing, "no treasury in this save"))? + BLOCK.len();
+    let end = from + find(&d[from..], b"\n    }").ok_or(problem!(Missing, "the treasury has no end"))?;
     let (mut gold, mut spans, mut tile) = (Map::new(), vec![], None);
     let mut at = from;
     for line in d[from..end].split(|b| *b == b'\n') {
         let start = at;
         at += line.len() + 1;
-        let text = std::str::from_utf8(line).map_err(|_| "this save isn't UTF-8 text")?;
+        let text = std::str::from_utf8(line).map_err(|_| problem!(Encoding, "this save isn't UTF-8 text"))?;
         let Some((name, value)) = text.split_once(" = ") else { continue };
         match name.trim() {
             "Key" => tile = Some(value.replace(' ', ", ")),
@@ -51,7 +51,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if spans.is_empty() || spans.len() != gold.len() {
-        return Err("no gold in this save".into());
+        return Err(problem!(Missing, "no gold in this save").into());
     }
     let mut view = Map::new();
     for (key, label) in [("LocaTitle", "Mission"), ("SaveName", "Name"), ("Campaign", "Campaign")] {
@@ -75,7 +75,7 @@ pub fn parse_4(d: &[u8]) -> Result<TreeDoc, String> {
     let (mut stores, mut spans) = (Map::new(), vec![]);
     for (label, block) in STORES {
         let Some(from) = find(d, block).map(|p| p + block.len()) else { continue };
-        let end = from + find(&d[from..], b"\n  }").ok_or("a store has no end")?;
+        let end = from + find(&d[from..], b"\n  }").ok_or(problem!(Missing, "a store has no end"))?;
         let place = |name: &str| {
             let at = from + find(&d[from..end], format!("    {name} = ").as_bytes())? + name.len() + 7;
             Some(at..at + d[at..=end].iter().position(|b| *b == b'\n')?)
@@ -88,7 +88,7 @@ pub fn parse_4(d: &[u8]) -> Result<TreeDoc, String> {
         stores.insert(label.into(), v.into());
     }
     if spans.is_empty() {
-        return Err("no stores in this save".into());
+        return Err(problem!(Missing, "no stores in this save").into());
     }
     Ok(finish(d, serde_json::json!({ "Stores": stores }), spans, KIND_4))
 }

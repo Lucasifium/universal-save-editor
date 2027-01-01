@@ -100,7 +100,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Nioh save".into());
+        return Err(problem!(OtherFile, "not a Nioh save").into());
     }
     let mut b = Builder::new(d);
     for (name, at, most) in [("Gold", GOLD, MAX_GOLD), ("Amrita", AMRITA, MAX_AMRITA)] {

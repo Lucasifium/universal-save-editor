@@ -85,12 +85,12 @@ fn shift(d: &[u8]) -> Option<usize> {
 /// Puts items (by number) into free slots of the bag.
 fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (id, n) in chosen {
-        let id: u16 = id.parse().map_err(|_| "This item isn't in the save")?;
-        let n: u16 = n.parse().map_err(|_| "This value is out of range")?;
+        let id: u16 = id.parse().map_err(|_| problem!(Lost, "This item isn't in the save"))?;
+        let n: u16 = n.parse().map_err(|_| problem!(OutOfRange))?;
         if n == 0 {
             continue;
         }
-        let at = (0..BAG_LEN).map(|i| BAG + i * 4).find(|&at| le16(d, at) == 0).ok_or("The bag is full")?;
+        let at = (0..BAG_LEN).map(|i| BAG + i * 4).find(|&at| le16(d, at) == 0).ok_or(problem!(NoRoom))?;
         d[at..at + 2].copy_from_slice(&id.to_le_bytes());
         d[at + 2..at + 4].copy_from_slice(&n.to_le_bytes());
     }
@@ -99,7 +99,7 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not Dragon Quest Builders 2 common data".into());
+        return Err(problem!(OtherFile, "not Dragon Quest Builders 2 common data").into());
     }
     let items: HashMap<u16, (&str, u8)> = ITEMS.iter().map(|&(id, name, kind)| (id, (name, kind))).collect();
     let name = |id: u16| items.get(&id).map_or_else(|| format!("Item {id}"), |x| x.0.to_string());

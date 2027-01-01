@@ -54,7 +54,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not an Agents of Mayhem save.".into());
+        return Err(problem!(OtherFile, "Not an Agents of Mayhem save").into());
     }
     let mut b = Builder::new(d);
     // Saints Row has the same layout and its cash too, but none of the rest.
@@ -66,7 +66,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if !found {
-        return Err("This Agents of Mayhem save has no inventory.".into());
+        return Err(problem!(Missing, "This Agents of Mayhem save has no inventory").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

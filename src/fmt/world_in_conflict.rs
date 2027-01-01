@@ -44,7 +44,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("this save was made before the battle began".into());
     };
     let mut b = Builder::new(d);
-    b.ranged(&["Player", "Reinforcement points"], own, Kind::I32, 0, MOST_POINTS).ok_or("the save ends early")?;
+    b.ranged(&["Player", "Reinforcement points"], own, Kind::I32, 0, MOST_POINTS).ok_or(problem!(CutOff))?;
     b.ranged(&["Player", "Most reinforcement points"], most, Kind::I32, 0, MOST_POINTS);
     b.ranged(&["Player", "Tactical aid points"], aid, Kind::F32, 0, MOST_AID);
     b.ranged(&["Player", "Most tactical aid points"], most_aid, Kind::F32, 1, MOST_AID);

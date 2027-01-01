@@ -32,13 +32,13 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(json: &[u8]) -> Result<Vec<u8>, String> {
-    let mut root: Value = serde_json::from_slice(json).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
+    let mut root: Value = serde_json::from_slice(json).map_err(|e| problem!(Json, fmt "The save is no longer valid JSON: {e}"))?;
     for entry in root.as_object_mut().ok_or("The save is no longer a JSON object")?.values_mut() {
         if let Some(slot) = entry.get_mut(INNER).filter(|s| !s.is_string()) {
-            *slot = Value::String(text(slot).ok_or("The save could not be written as JSON")?);
+            *slot = Value::String(text(slot).ok_or(problem!(Repack, "The save could not be written as JSON"))?);
         }
     }
-    text(&root).map(String::into_bytes).ok_or_else(|| "The save could not be written as JSON".into())
+    text(&root).map(String::into_bytes).ok_or_else(|| problem!(Repack, "The save could not be written as JSON").into())
 }
 
 #[cfg(test)]

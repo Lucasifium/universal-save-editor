@@ -48,7 +48,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no coins in this profile".into());
+        return Err(problem!(Missing, "no coins in this profile").into());
     }
     let checksum = if sum(d).is_some_and(|(at, sum)| d[at..] == sum) { Checksum::Custom(put_sum) } else { Checksum::None };
     Ok(b.finish("Depth Hunter 2 profile", checksum))

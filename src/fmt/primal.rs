@@ -77,7 +77,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (p, at) = unpack(d).and_then(|p| jen(&p).map(|at| (p, at))).ok_or("This is not a Primal save the editor knows.")?;
+    let (p, at) = unpack(d).and_then(|p| jen(&p).map(|at| (p, at))).ok_or(problem!(OtherFile, "This is not a Primal save the editor knows"))?;
     let mut b = Builder::new(&p);
     b.inside(d, put);
     for (i, name) in FORMS.into_iter().enumerate() {

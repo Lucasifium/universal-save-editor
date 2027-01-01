@@ -27,7 +27,7 @@ pub fn open(data: &[u8]) -> Option<(Vec<u8>, u32, Vec<u8>)> {
 
 pub fn pack(json: &[u8], key: u32, tail: &[u8]) -> Result<Vec<u8>, String> {
     let text = std::str::from_utf8(json).map_err(|e| e.to_string())?;
-    let mut out = xor(text, key).map(String::into_bytes).ok_or_else(|| "a character can't be written back".to_string())?;
+    let mut out = xor(text, key).map(String::into_bytes).ok_or_else(|| problem!(Repack, "a character can't be written back").to_string())?;
     out.extend_from_slice(tail);
     Ok(out)
 }

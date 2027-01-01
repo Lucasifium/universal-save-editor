@@ -28,7 +28,7 @@ const COLLECTION: [&str; 50] = ["Ice Lolly", "Soft Ice Cream", "Ice Cream (Doubl
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dead or Alive 2 save".into());
+        return Err(problem!(OtherFile, "not a Dead or Alive 2 save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Points"], 0x1816, Kind::U8, 0, 255);

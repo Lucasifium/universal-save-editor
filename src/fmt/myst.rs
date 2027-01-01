@@ -47,7 +47,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Myst save".into());
+        return Err(problem!(OtherFile, "not a Myst save").into());
     }
     let mut b = Builder::new(d);
     let (switch, kind) = if d.len() == MASTERPIECE { (4, Kind::U32) } else { (1, Kind::U8) };

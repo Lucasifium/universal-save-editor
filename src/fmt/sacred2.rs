@@ -69,8 +69,8 @@ fn hero(d: &[u8]) -> Option<(usize, usize)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = unpack(d).filter(|_| looks(d)).ok_or("This is not a Sacred 2 save.")?;
-    let (at, skills) = hero(&inner).ok_or("The hero in this Sacred 2 save can't be read.")?;
+    let inner = unpack(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "This is not a Sacred 2 save"))?;
+    let (at, skills) = hero(&inner).ok_or(problem!(Damaged, "The hero in this Sacred 2 save can't be read"))?;
     let mut b = Builder::new(&inner);
     b.inside(d, pack);
     let class = u32_at(&inner, at + 16).and_then(|n| CLASSES.iter().find(|c| c.0 == n));

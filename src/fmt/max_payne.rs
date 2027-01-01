@@ -263,8 +263,8 @@ fn put_back(d: &[u8], new: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (kind, weapons) = weapons(d).ok_or("This is not a Max Payne save.")?;
-    let save = read(d, weapons).ok_or("Max's weapons could not be found in this save.")?;
+    let (kind, weapons) = weapons(d).ok_or(problem!(OtherFile, "This is not a Max Payne save"))?;
+    let save = read(d, weapons).ok_or(problem!(Missing, "Max's weapons could not be found in this save"))?;
     let flat = flat(d, &save);
     let mut b = Builder::new(&flat);
     b.inside(d, put_back);

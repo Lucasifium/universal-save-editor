@@ -118,7 +118,7 @@ pub(super) fn inventory(p: &mut P, end: usize, ptr: &str) -> Result<Value, Strin
     entries(p)?;
     p.take(1)?;
     if p.pos != end {
-        return Err("more after the inventory".into());
+        return Err(problem!(Damaged, "more after the inventory").into());
     }
     let mut out = Map::new();
     for (group, set) in SETS.iter().zip(&sets) {
@@ -149,12 +149,12 @@ pub(super) fn shards(p: &mut P, end: usize, ptr: &str) -> Result<Value, String> 
         let (first, names) = (p.editable.len(), p.names.len());
         let mut list = p.props("", &[], Some(end))?;
         if p.i32()? != 0 {
-            return Err("unknown data behind the shards".into());
+            return Err(problem!(Layout, "unknown data behind the shards").into());
         }
         let read = p.editable.split_off(first);
         p.names.truncate(names);
         if part == 0 && !list.is_empty() {
-            return Err("unknown data before the shards".into());
+            return Err(problem!(Layout, "unknown data before the shards").into());
         }
         let Some(Value::Object(have)) = list.remove("m_Possession") else { continue };
         for (id, shard) in have {
@@ -172,7 +172,7 @@ pub(super) fn shards(p: &mut P, end: usize, ptr: &str) -> Result<Value, String> 
     // Leaves are looked up by their number from the end when a read is undone.
     p.editable.sort_by_key(|e| e.1);
     if p.pos != end {
-        return Err("more after the shards".into());
+        return Err(problem!(Damaged, "more after the shards").into());
     }
     Ok(Value::Object(out))
 }
@@ -244,7 +244,7 @@ impl Additions for New {
                 more.extend(super::fstring_bytes(item.id));
                 more.extend(count.to_le_bytes());
                 more.extend(place.to_le_bytes());
-                more.extend(item.new.ok_or("this item can't be added")?);
+                more.extend(item.new.ok_or(problem!(CantAdd))?);
                 place += 1;
             }
             grown += more.len() as i32;

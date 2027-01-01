@@ -229,7 +229,7 @@ fn upgrade(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let map = table(d).ok_or("not a Tears of the Kingdom save")?;
+    let map = table(d).ok_or(problem!(OtherFile, "not a Tears of the Kingdom save"))?;
     let mut b = Builder::new(d);
     let at = |h: u32| map.get(&h).copied();
     if let Some(p) = at(RUPEES) {

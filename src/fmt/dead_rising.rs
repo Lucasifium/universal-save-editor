@@ -67,7 +67,7 @@ pub const DR1_ALL_SKILLS: i64 = 0x1F_FFFF;
 
 pub fn parse_dr1(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_dr1(d) {
-        return Err("not a Dead Rising save".into());
+        return Err(problem!(OtherFile, "not a Dead Rising save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Frank", "Level"], raw(0x1C), Kind::U32, 1, 50);
@@ -218,13 +218,13 @@ fn stats(b: &mut Builder, who: &str, at: usize) {
 pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
     let locked = dr2_locked(d);
     let Some(l) = locked.or_else(|| layout_of(d, DR2_LAYOUTS)) else {
-        return Err("not a Dead Rising 2 save".into());
+        return Err(problem!(OtherFile, "not a Dead Rising 2 save").into());
     };
     let mut b = Builder::new(d);
     // A slot nothing was saved in has no level.
     let used: Vec<usize> = (0..3).filter(|s| d[l.stats + s * DR2_SLOT..][..4] != [0; 4]).collect();
     if used.is_empty() {
-        return Err("no saved game in this Dead Rising 2 save".into());
+        return Err(problem!(Nothing, "no saved game in this Dead Rising 2 save").into());
     }
     for s in used {
         let (who, at) = (format!("Slot {}", s + 1), l.stats + s * DR2_SLOT);
@@ -248,7 +248,7 @@ pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
 
 pub fn parse_otr(d: &[u8]) -> Result<TreeDoc, String> {
     let Some(l) = layout_of(d, OTR_LAYOUTS) else {
-        return Err("not a Dead Rising 2: Off the Record save".into());
+        return Err(problem!(OtherFile, "not a Dead Rising 2: Off the Record save").into());
     };
     let mut b = Builder::new(d);
     stats(&mut b, "Frank", l.stats);

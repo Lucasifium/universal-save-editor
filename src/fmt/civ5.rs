@@ -279,8 +279,8 @@ fn pretty(id: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (h, state) = split(d).ok_or("not a Civilization V save")?;
-    let Header { turn, mode, words } = header(h).ok_or("this Civilization V save's settings could not be read")?;
+    let (h, state) = split(d).ok_or(problem!(OtherFile, "not a Civilization V save"))?;
+    let Header { turn, mode, words } = header(h).ok_or(problem!(Damaged, "this Civilization V save's settings could not be read"))?;
     let mut b = Builder::new(d);
     b.info(&["Game", "Turn"], turn);
     for (k, i) in [("Civilization", 0), ("Difficulty", 1), ("Current era", 3), ("Speed", 4), ("Map size", 5)] {
@@ -337,7 +337,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("nothing to edit was found in this Civilization V save".into());
+        return Err(problem!(Nothing, "nothing to edit was found in this Civilization V save").into());
     }
     Ok(b.finish_with(KIND, Checksum::None, Some(add_options)))
 }
@@ -345,8 +345,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 /// Adds the options that were turned on and weren't in the save's list.
 fn add_options(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (id, _) in chosen.iter().filter(|c| c.1 == "On") {
-        let (h, _) = split(d).ok_or("the save's settings could not be found again")?;
-        let (start, list, end) = options(h).ok_or("the save's game options could not be found again")?;
+        let (h, _) = split(d).ok_or(problem!(Lost, "the save's settings could not be found again"))?;
+        let (start, list, end) = options(h).ok_or(problem!(Lost, "the save's game options could not be found again"))?;
         let header_len = h.len() as u32;
         if list.iter().any(|o| o.id == **id) {
             continue;

@@ -232,14 +232,14 @@ fn skills(b: &mut Builder, d: &[u8]) {
 /// Puts new items in the first free places of their kind and notes them as owned.
 fn add_items(d: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
     for (tag, count) in chosen {
-        let (kind, id) = tag.split_once('|').ok_or("not an item")?;
-        let (kind, id): (usize, u32) = (kind.parse().map_err(|_| "not an item")?, id.parse().map_err(|_| "not an item")?);
+        let (kind, id) = tag.split_once('|').ok_or(problem!(NotInGame))?;
+        let (kind, id): (usize, u32) = (kind.parse().map_err(|_| problem!(NotInGame))?, id.parse().map_err(|_| problem!(NotInGame))?);
         let count: u8 = count.parse().map_err(|_| "not a count")?;
         if count == 0 {
             continue;
         }
         let first = BAG[kind].2;
-        let at = (0..PLACES).map(|i| first + 8 * i).find(|&at| item_id(d, at).is_none()).ok_or("The bag has no free place for this kind of item.")?;
+        let at = (0..PLACES).map(|i| first + 8 * i).find(|&at| item_id(d, at).is_none()).ok_or(problem!(NoRoom, "The bag has no free place for this kind of item"))?;
         d[at..at + 4].copy_from_slice(&id.to_le_bytes());
         d[at + 4..at + 8].copy_from_slice(&[kind as u8, count, 0, 0]);
         d[OWNED + 64 * kind + id as usize / 8] |= 1 << (id % 8);
@@ -252,7 +252,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let ps4 = console.is_some();
     let data = match console {
         Some(data) => data,
-        None => open(d).ok_or("not a Dragon Ball Xenoverse 2 save")?.data,
+        None => open(d).ok_or(problem!(OtherFile, "not a Dragon Ball Xenoverse 2 save"))?.data,
     };
     let mut b = Builder::new(&data);
     b.ranged(&["Account", "Zeni"], 44, Kind::U32, 0, OPEN);

@@ -179,8 +179,8 @@ fn number(d: &[u8], at: Option<Range<usize>>) -> Option<f64> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = world(d).and_then(|e| unpack(d, &e)).ok_or("This is not a Dark Envoy save.")?;
-    let parts = shown(&inner).ok_or("The party in this Dark Envoy save could not be read.")?;
+    let inner = world(d).and_then(|e| unpack(d, &e)).ok_or(problem!(OtherFile, "This is not a Dark Envoy save"))?;
+    let parts = shown(&inner).ok_or(problem!(Damaged, "The party in this Dark Envoy save could not be read"))?;
     let text = parts.iter().map(|t| &inner[t.at.clone()]).collect::<Vec<_>>().join(&MARK);
     let mut t = TextValues::new(&text);
     t.inside(d, put);
@@ -189,7 +189,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = from..from + part.at.len();
         from = at.end + 1;
         if n == 0 {
-            let loot = section(&text, &at, "Loot").ok_or("This Dark Envoy save has no loot in it.")?;
+            let loot = section(&text, &at, "Loot").ok_or(problem!(Missing, "This Dark Envoy save has no loot in it"))?;
             match value(&text, &loot, "  Gold") {
                 Some(at) => t.whole(&["Loot", "Gold"], Some(at), 0, MOST_GOLD),
                 // The game leaves the line out while there is no gold.

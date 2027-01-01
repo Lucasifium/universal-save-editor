@@ -201,8 +201,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner: Vec<u8> = shared(d).ok_or("Not a complete Thief save.")?.into_iter().flat_map(|p| p.plain).collect();
-    let (end, caps) = caps(&inner).ok_or("This file has no items: open a checkpoint of the slot instead.")?;
+    let inner: Vec<u8> = shared(d).ok_or(problem!(OtherFile, "Not a complete Thief save"))?.into_iter().flat_map(|p| p.plain).collect();
+    let (end, caps) = caps(&inner).ok_or(problem!(Missing, "This file has no items: open a checkpoint of the slot instead"))?;
     let mut b = Builder::new(&inner);
     for it in items(&inner, end) {
         match it.name {
@@ -220,7 +220,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This file has no items: open a checkpoint of the slot instead.".into());
+        return Err(problem!(Missing, "This file has no items: open a checkpoint of the slot instead").into());
     }
     b.inside(d, pack);
     Ok(b.finish(KIND, Checksum::None))

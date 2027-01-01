@@ -122,7 +122,7 @@ fn apply(v: &mut Value, j: &Json, path: &str) -> Result<(), String> {
     match v {
         Value::Number(f) => set_f64(f, as_f64(j, path)?),
         Value::Integer(i) => {
-            let n = j.as_i64().ok_or_else(|| format!("{path} must be a whole number"))?;
+            let n = j.as_i64().ok_or_else(|| format!("{path}: this must be a whole number"))?;
             // AMF3 integers hold 29 bits; a bigger number is stored as a Number instead.
             if (-(1 << 28)..(1 << 28)).contains(&n) {
                 *i = n as i32;
@@ -133,9 +133,9 @@ fn apply(v: &mut Value, j: &Json, path: &str) -> Result<(), String> {
         Value::Bool(b) => *b = j.as_bool().ok_or_else(|| format!("{path} must be true or false"))?,
         Value::String(s) => *s = j.as_str().ok_or_else(|| format!("{path} must be text"))?.to_string(),
         Value::AMF3(inner) => apply(inner, j, path)?,
-        Value::Object { data, .. } => set_elements(&mut data.elements, j.as_object().ok_or_else(|| format!("{path} must stay an object"))?, path)?,
+        Value::Object { data, .. } => set_elements(&mut data.elements, j.as_object().ok_or_else(|| problem!(Kind, fmt "{path} must stay an object"))?, path)?,
         Value::ECMAArray { data, .. } => {
-            let m = j.as_object().ok_or_else(|| format!("{path} must stay an object"))?;
+            let m = j.as_object().ok_or_else(|| problem!(Kind, fmt "{path} must stay an object"))?;
             for (i, d) in data.dense.iter_mut().enumerate() {
                 if let Some(n) = m.get(&i.to_string()) {
                     apply(d, n, &format!("{path}/{i}"))?;
@@ -161,7 +161,7 @@ fn apply(v: &mut Value, j: &Json, path: &str) -> Result<(), String> {
             }
         }
         Value::Custom(c) => {
-            let m = j.as_object().ok_or_else(|| format!("{path} must stay an object"))?;
+            let m = j.as_object().ok_or_else(|| problem!(Kind, fmt "{path} must stay an object"))?;
             set_elements(&mut c.elements, m, path)?;
             set_elements(&mut c.dynamic_elements, m, path)?;
         }
@@ -179,7 +179,7 @@ fn apply(v: &mut Value, j: &Json, path: &str) -> Result<(), String> {
         }
         other => {
             if j.as_str() != Some(&placeholder(other)) {
-                return Err(format!("{path} can't be edited"));
+                return Err(problem!(Fixed, fmt "{path} can't be edited"));
             }
         }
     }
@@ -194,7 +194,7 @@ fn set_f64(x: &mut f64, n: f64) {
 }
 
 fn list<'a>(j: &'a Json, path: &str) -> Result<&'a Vec<Json>, String> {
-    j.as_array().ok_or_else(|| format!("{path} must stay a list"))
+    j.as_array().ok_or_else(|| problem!(Kind, fmt "{path} must stay a list"))
 }
 
 fn apply_list(values: &mut [Value], j: &Json, path: &str) -> Result<(), String> {
@@ -219,10 +219,10 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 
 /// `original` with the edited values from `json`.
 pub fn save(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let mut lso = parse(original).ok_or("the original .sol file no longer parses")?;
+    let mut lso = parse(original).ok_or(problem!(Reread, "the original .sol file no longer parses"))?;
     let j: Json = serde_json::from_slice(json).map_err(|e| e.to_string())?;
-    set_elements(&mut lso.body, j.as_object().ok_or("the values must stay an object")?, "")?;
-    write(&lso).ok_or_else(|| "the edited .sol file couldn't be written".to_string())
+    set_elements(&mut lso.body, j.as_object().ok_or(problem!(Kind, "the values must stay an object"))?, "")?;
+    write(&lso).ok_or_else(|| problem!(Repack, "the edited .sol file couldn't be written").to_string())
 }
 
 #[cfg(test)]

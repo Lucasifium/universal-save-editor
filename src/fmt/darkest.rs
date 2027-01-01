@@ -131,7 +131,7 @@ enum Data {
 fn u32s(v: &[usize]) -> Result<Vec<u8>, String> {
     let mut out = Vec::with_capacity(v.len() * 4);
     for n in v {
-        out.extend(u32::try_from(*n).map_err(|_| "the save is too big")?.to_le_bytes());
+        out.extend(u32::try_from(*n).map_err(|_| problem!(WontFit))?.to_le_bytes());
     }
     Ok(out)
 }
@@ -192,7 +192,7 @@ impl Tables {
 impl Dson {
     fn read(d: &[u8], depth: usize) -> Result<Self, String> {
         if !looks(d) {
-            return Err("not a Darkest Dungeon file".into());
+            return Err(problem!(OtherFile, "not a Darkest Dungeon file").into());
         }
         let at = |o: usize| u32_at(d, o).unwrap_or(0) as usize;
         let (n1, m1, n2, m2, dlen, doff) = (at(0x14), at(0x18), at(0x2C), at(0x30), at(0x38), at(0x3C));
@@ -203,7 +203,7 @@ impl Dson {
         let data = &d[doff..doff + dlen];
         let entries: Vec<(u32, usize, u32)> = (0..n2).map(|i| (at(m2 + 12 * i) as u32, at(m2 + 12 * i + 4), at(m2 + 12 * i + 8) as u32)).collect();
         if entries.windows(2).any(|w| w[0].1 >= w[1].1) {
-            return Err("the fields are not in order".into());
+            return Err(problem!(Damaged, "the fields are not in order").into());
         }
         // The objects being filled: each with how many fields it still lacks.
         let mut open: Vec<(Field, usize)> = vec![];
@@ -212,30 +212,30 @@ impl Dson {
             let len = ((info >> 2) & 0x1FF) as usize;
             let start = off.saturating_add(len);
             if len == 0 || start > dlen || data[start - 1] != 0 {
-                return Err(format!("bad field name at {off:#x}"));
+                return Err(problem!(Damaged, fmt "bad field name at {off:#x}"));
             }
             let name = data[off..start - 1].to_vec();
             if name_hash(&name) != sum {
-                return Err(format!("field name {:?} doesn't match its hash", String::from_utf8_lossy(&name)));
+                return Err(problem!(Damaged, fmt "field name {:?} doesn't match its hash", String::from_utf8_lossy(&name)));
             }
             let mut f = Field { name, bits: info & !0x7FD, gap: [0; 3], value: Data::Object(vec![]) };
             if info & 1 == 1 {
                 f.bits &= !(0xF_FFFF << 11);
                 let i = ((info >> 11) & 0xF_FFFF) as usize;
                 if i >= n1 {
-                    return Err("bad object index".into());
+                    return Err(problem!(Damaged, "bad object index").into());
                 }
                 let kids = at(m1 + 16 * i + 8);
                 if kids > 0 {
                     if open.len() >= NESTED {
-                        return Err("objects inside objects go too deep".into());
+                        return Err(problem!(Layout, "objects inside objects go too deep").into());
                     }
                     open.push((f, kids));
                     continue;
                 }
             } else {
                 let end = entries.get(n + 1).map_or(dlen, |e| e.1);
-                let raw = data.get(start..end).ok_or("bad field size")?;
+                let raw = data.get(start..end).ok_or(problem!(Damaged, "bad field size"))?;
                 for (g, b) in f.gap.iter_mut().zip(raw.iter().take(start.next_multiple_of(4) - start)) {
                     *g = *b;
                 }
@@ -258,7 +258,7 @@ impl Dson {
             }
         }
         if !open.is_empty() {
-            return Err("the file ends inside an object".into());
+            return Err(problem!(CutOff, "the file ends inside an object").into());
         }
         Ok(Dson { header: d[..0x40].to_vec(), fields })
     }
@@ -270,7 +270,7 @@ impl Dson {
         }
         let (n1, n2) = (t.objects.len(), t.fields.len());
         if n1 > 0xF_FFFF {
-            return Err("the save is too big".into());
+            return Err(problem!(WontFit).into());
         }
         let m2 = 0x40 + 16 * n1;
         let doff = m2 + 12 * n2;
@@ -516,10 +516,10 @@ impl Backend for Profile {
         if changes.is_empty() {
             return Ok(self.raw.to_vec());
         }
-        let root = view_now.as_object().ok_or("not a save any more")?;
+        let root = view_now.as_object().ok_or(problem!(OtherFile, "not a save any more"))?;
         let out = Dson { header: self.file.header.clone(), fields: with(root, &self.file.fields, &[])? }.write()?;
         if Dson::read(&out, 0).map_or(true, |f| view(&f.fields, &[]) != *view_now) {
-            return Err("the save no longer reads the same after this change".into());
+            return Err(problem!(Reread, "the save no longer reads the same after this change").into());
         }
         Ok(out)
     }
@@ -534,7 +534,7 @@ impl Backend for Profile {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let Some(l) = self.leaves.get(leaf) else { return Ok(()) };
         if std::mem::discriminant(v) != std::mem::discriminant(&l.like) {
-            return Err(format!("{v} doesn't fit here"));
+            return Err(problem!(WrongPlace, fmt "{v} doesn't fit here"));
         }
         let chain = l.chain();
         if let (Some((lo, hi)), Some(n)) = (range_for(&chain), v.as_f64()) {

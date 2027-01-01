@@ -212,14 +212,14 @@ pub fn check_item(off: usize, name: &str) -> Result<(), String> {
     if id == 0 {
         return Err("set the quantity to 0 instead of emptying the slot".into());
     }
-    p.items.iter().any(|r| r.contains(&id)).then_some(()).ok_or_else(|| format!("\u{201C}{name}\u{201D} doesn't go in this pocket"))
+    p.items.iter().any(|r| r.contains(&id)).then_some(()).ok_or_else(|| problem!(WrongPlace, fmt "\u{201C}{name}\u{201D} doesn't go in this pocket"))
 }
 
 pub fn check_item_with(off: usize, name: &str, view: &Value) -> Result<(), String> {
     let id = index_of(&names().items, name).unwrap_or(0);
     let (p, slot) = pouch_at(off).ok_or("not a bag slot")?;
     if (0..p.slots).any(|s| s != slot && item_in(view, p, s) == id) {
-        return Err(format!("\u{201C}{name}\u{201D} is already in this pocket"));
+        return Err(problem!(AlreadyThere, fmt "\u{201C}{name}\u{201D} is already in this pocket"));
     }
     if slot > 0 && item_in(view, p, slot - 1) == 0 {
         return Err("fill the free slot before this one first".into());
@@ -230,7 +230,7 @@ pub fn check_item_with(off: usize, name: &str, view: &Value) -> Result<(), Strin
 pub fn check_quantity(off: usize, n: i64, view: &Value) -> Result<(), String> {
     let id = pouch_at(off).map_or(0, |(p, s)| item_in(view, p, s));
     let most = if id == 0 { 0 } else { most_of(id) as i64 };
-    if (0..=most).contains(&n) { Ok(()) } else { Err(format!("This number must be between 0 and {most}")) }
+    if (0..=most).contains(&n) { Ok(()) } else { Err(format!("this must be a number from 0 to {most}")) }
 }
 
 /// The games keep a pocket's items together. Undoing one of several new items can leave a gap.
@@ -289,7 +289,7 @@ fn finish(out: &mut Vec<u8>, _: &[usize]) -> Result<Vec<u8>, String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Pokémon: Let's Go save".into());
+        return Err(problem!(OtherFile, "not a Pokémon: Let's Go save").into());
     }
     let g = Gen::G7b;
     let kind = if d[STATUS + 4] == 42 { "Pokémon: Let's Go, Pikachu!" } else { "Pokémon: Let's Go, Eevee!" };

@@ -31,8 +31,8 @@ pub struct Layout {
 }
 
 fn put_i32(d: &mut [u8], at: usize, v: i64) -> Result<(), String> {
-    let v = i32::try_from(v).map_err(|_| "the save would grow past what it can hold")?;
-    d.get_mut(at..at + 4).ok_or("bad save layout")?.copy_from_slice(&v.to_le_bytes());
+    let v = i32::try_from(v).map_err(|_| problem!(WontFit, "the save would grow past what it can hold"))?;
+    d.get_mut(at..at + 4).ok_or(problem!(Layout, "bad save layout"))?.copy_from_slice(&v.to_le_bytes());
     Ok(())
 }
 
@@ -312,10 +312,10 @@ pub struct Found {
 
 pub fn scan(d: &[u8]) -> Result<Found, String> {
     if d.len() < 16 || i32_at(d, 0) != Some(d.len() as i32 - 4) || d[4] != 0 {
-        return Err("not a Subnautica 2 save stream".into());
+        return Err(problem!(OtherFile, "not a Subnautica 2 save stream").into());
     }
     let mut w = Walk { d, items: vec![], attrs: vec![], container: "Storage".into(), steps: 0 };
-    w.props(5, d.len(), 0, Ctx::Plain).ok_or("couldn't read the save's properties")?;
+    w.props(5, d.len(), 0, Ctx::Plain).ok_or(problem!(Damaged, "couldn't read the save's properties"))?;
     Ok(Found { items: w.items, attrs: w.attrs })
 }
 
@@ -356,35 +356,35 @@ fn decode(d: &[u8], start: usize, end: usize) -> Result<Vec<u8>, String> {
     // (data, plain size, packed?) of every chunk, in order.
     let mut jobs: Vec<(&[u8], usize, bool)> = vec![];
     let mut p = start;
-    let rd = |at: usize| -> Result<i64, String> { Ok(i64::from_le_bytes(d.get(at..at + 8).ok_or("the save is cut off")?.try_into().unwrap())) };
+    let rd = |at: usize| -> Result<i64, String> { Ok(i64::from_le_bytes(d.get(at..at + 8).ok_or(problem!(CutOff))?.try_into().unwrap())) };
     while p < end {
         if d.get(p..p + 8) != Some(&TAG[..]) {
-            return Err("unexpected data between the save's blocks".into());
+            return Err(problem!(Layout, "unexpected data between the save's blocks").into());
         }
         let chunk = rd(p + 8)?;
-        let comp = *d.get(p + 16).ok_or("the save is cut off")?;
+        let comp = *d.get(p + 16).ok_or(problem!(CutOff))?;
         let usum = rd(p + 25)?;
         p += 33;
         if chunk <= 0 || usum < 0 {
-            return Err("bad block header".into());
+            return Err(problem!(Damaged, "bad block header").into());
         }
         let n = (usum / chunk + i64::from(usum % chunk != 0)) as usize;
         let mut sizes = vec![];
-        let size = |v: i64| usize::try_from(v).map_err(|_| "bad block header".to_string());
+        let size = |v: i64| usize::try_from(v).map_err(|_| problem!(Damaged, "bad block header").to_string());
         for _ in 0..n {
             sizes.push((size(rd(p)?)?, size(rd(p + 8)?)?));
             p += 16;
         }
         for (c, u) in sizes {
-            let end = p.checked_add(c).ok_or("the save is cut off")?;
-            jobs.push((d.get(p..end).ok_or("the save is cut off")?, u, comp == 2));
+            let end = p.checked_add(c).ok_or(problem!(CutOff))?;
+            jobs.push((d.get(p..end).ok_or(problem!(CutOff))?, u, comp == 2));
             p = end;
         }
     }
     let out = crate::par::map(&jobs, |(src, u, packed)| if *packed { crate::oodle::decompress(src, *u) } else { Some(src.to_vec()) });
     // The plain sizes in the headers are the file's word only: the blocks themselves say how
     // much there is.
-    Ok(out.into_iter().collect::<Option<Vec<Vec<u8>>>>().ok_or(crate::oodle::MISSING)?.concat())
+    Ok(out.into_iter().collect::<Option<Vec<Vec<u8>>>>().ok_or(problem!(Library))?.concat())
 }
 
 fn encode(stream: &[u8]) -> Result<Vec<u8>, String> {
@@ -396,7 +396,7 @@ fn encode(stream: &[u8]) -> Result<Vec<u8>, String> {
     });
     let mut out = vec![];
     for (p, c) in pieces.iter().zip(packed) {
-        let c = c.ok_or("Couldn't pack the save again (no compression library found)")?;
+        let c = c.ok_or(problem!(RepackLibrary))?;
         out.extend(TAG);
         out.extend((CHUNK as i64).to_le_bytes());
         out.push(2);
@@ -412,16 +412,16 @@ fn encode(stream: &[u8]) -> Result<Vec<u8>, String> {
 /// Splits the file into the layout around, and the unpacked stream of, the current save.
 pub fn unpack(data: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     if !data.starts_with(b"GSWU") {
-        return Err("not a Subnautica 2 save".into());
+        return Err(problem!(OtherFile, "not a Subnautica 2 save").into());
     }
     let marker: &[u8] = b"\x0e\x00\x00\x00ContainerInfo\x00";
-    let top = crate::fmt::find_bytes(data, marker).ok_or("not a Subnautica 2 save")?;
+    let top = crate::fmt::find_bytes(data, marker).ok_or(problem!(OtherFile, "not a Subnautica 2 save"))?;
     let end = data.len();
     // Top level: skip tag by tag to SerializedSaveGames.
     let mut p = top;
     let ss = loop {
-        match next_tag(data, p, end).ok_or("couldn't read the save's layout")? {
-            Next::End(_) => return Err("no saved games in this file".into()),
+        match next_tag(data, p, end).ok_or(problem!(Layout, "couldn't read the save's layout"))? {
+            Next::End(_) => return Err(problem!(Missing, "no saved games in this file").into()),
             Next::Tag(t) if t.name == "SerializedSaveGames" => break t,
             Next::Tag(t) => p = t.payload + t.size,
         }
@@ -430,7 +430,7 @@ pub fn unpack(data: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     let mut q = ss.payload + 4;
     let mut gd = None;
     loop {
-        match next_tag(data, q, ss.payload + ss.size).ok_or("couldn't read the save's layout")? {
+        match next_tag(data, q, ss.payload + ss.size).ok_or(problem!(Layout, "couldn't read the save's layout"))? {
             Next::End(_) => break,
             Next::Tag(t) => {
                 q = t.payload + t.size;
@@ -441,23 +441,23 @@ pub fn unpack(data: &[u8]) -> Result<(Layout, Vec<u8>), String> {
             }
         }
     }
-    let gd = gd.ok_or("no game data in this save")?;
+    let gd = gd.ok_or(problem!(Missing, "no game data in this save"))?;
     let mut r = gd.payload;
     let dt = loop {
-        match next_tag(data, r, gd.payload + gd.size).ok_or("couldn't read the save's layout")? {
-            Next::End(_) => return Err("no data in this save".into()),
+        match next_tag(data, r, gd.payload + gd.size).ok_or(problem!(Layout, "couldn't read the save's layout"))? {
+            Next::End(_) => return Err(problem!(Missing, "no data in this save").into()),
             Next::Tag(t) if t.name == "Data" => break t,
             Next::Tag(t) => r = t.payload + t.size,
         }
     };
     if [ss.flags, gd.flags, dt.flags].iter().any(|f| *f != 0) {
-        return Err("unexpected property flags".into());
+        return Err(problem!(Layout, "unexpected property flags").into());
     }
-    let count = i32_at(data, dt.payload).filter(|c| *c >= 0).ok_or("bad data size")? as usize;
+    let count = i32_at(data, dt.payload).filter(|c| *c >= 0).ok_or(problem!(Damaged, "bad data size"))? as usize;
     let s = dt.payload + 4;
     let e = s + count;
     if e > data.len() {
-        return Err("cut off".into());
+        return Err(problem!(CutOff).into());
     }
     let stream = decode(data, s, e)?;
     let layout = Layout {
@@ -475,7 +475,7 @@ pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
     let delta = blocks.len() as i64 - l.old_len as i64;
     let mut head = l.head.clone();
     for at in l.size_at {
-        let old = i32_at(&head, at).ok_or("bad save layout")?;
+        let old = i32_at(&head, at).ok_or(problem!(Layout, "bad save layout"))?;
         put_i32(&mut head, at, i64::from(old) + delta)?;
     }
     put_i32(&mut head, l.count_at, blocks.len() as i64)?;

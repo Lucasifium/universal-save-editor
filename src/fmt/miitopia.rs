@@ -38,7 +38,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Miitopia save".to_string());
+        return Err(problem!(OtherFile, "not a Miitopia save").to_string());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Gold"], 0x34, Kind::U32, 0, 999_999);

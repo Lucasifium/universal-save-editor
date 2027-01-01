@@ -234,7 +234,7 @@ fn item_name(aigis: bool, id: u16) -> Option<&'static str> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Persona 3 Reload save".into());
+        return Err(problem!(OtherFile, "not a Persona 3 Reload save").into());
     }
     const ODD: &str = "this Persona 3 Reload save layout is not recognised";
     let (_, records) = area(d).ok_or(ODD)?;

@@ -141,9 +141,9 @@ fn items(b: &mut Builder, a: &Adf, d: &[u8], path: &[&str], at: usize) -> Option
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let a = read_adf(d).ok_or("not a Generation Zero save")?;
+    let a = read_adf(d).ok_or(problem!(OtherFile, "not a Generation Zero save"))?;
     if !looks(d) {
-        return Err("not a Generation Zero save".into());
+        return Err(problem!(OtherFile, "not a Generation Zero save").into());
     }
     let bad = || "unexpected Generation Zero save layout".to_string();
     let follow = |at: usize| -> Option<usize> { Some(a.base + u32_at(d, a.base + at)? as usize) };

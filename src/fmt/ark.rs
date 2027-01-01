@@ -423,7 +423,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if is_character(d) {
         return character_view(d);
     }
-    let w = world(d).ok_or("This ARK world has a layout this version doesn't know.")?;
+    let w = world(d).ok_or(problem!(Version, "This ARK world has a layout this version doesn't know"))?;
     let mut b = Builder::new(d);
     b.info(&["World", "Map"], words(w.map.strip_suffix("_P").unwrap_or(&w.map)));
     // Who has which inventory, and what is in each.
@@ -525,7 +525,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("nobody has played in this world yet".into());
+        return Err(problem!(NoPlayer, "nobody has played in this world yet").into());
     }
     b.agree_by(agrees);
     Ok(b.finish_with(KIND, Checksum::None, Some(add)))
@@ -572,7 +572,7 @@ fn learned<'a>(d: &'a [u8], c: &Character<'a>) -> HashSet<&'a str> {
 }
 
 fn character_view(d: &[u8]) -> Result<TreeDoc, String> {
-    let c = character(d).ok_or("This ARK character has a layout this version doesn't know.")?;
+    let c = character(d).ok_or(problem!(Version, "This ARK character has a layout this version doesn't know"))?;
     let mut b = Builder::new(d);
     let config = find(&c.mine, "MyPlayerCharacterConfig").and_then(|p| properties(Reader { d: d.get(..p.at + p.size)?, at: p.at, names: None }));
     let name = config.and_then(|(all, _)| text_at(d, find(&all, "PlayerCharacterName")?.at));
@@ -624,7 +624,7 @@ impl Moved {
 }
 
 fn set(out: &mut [u8], at: usize, n: usize) -> Result<(), String> {
-    let n = i32::try_from(n).map_err(|_| "This would make the save too big.")?;
+    let n = i32::try_from(n).map_err(|_| problem!(WontFit, "This would make the save too big"))?;
     out.get_mut(at..at + 4).ok_or(GONE)?.copy_from_slice(&n.to_le_bytes());
     Ok(())
 }
@@ -719,7 +719,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         let p = find(&all, "InventoryItems").filter(|p| p.inner == "ObjectProperty").ok_or(GONE)?;
         let held = i32_at(&d, p.at).and_then(|n| usize::try_from(n).ok()).ok_or(GONE)?;
         for name in list {
-            let (class, sort) = items().iter().find(|(_, s)| can_add(s) && s.name == *name).ok_or("Pick an item from the list.")?;
+            let (class, sort) = items().iter().find(|(_, s)| can_add(s) && s.name == *name).ok_or(problem!(PickOne))?;
             let full = format!("{class}_C");
             let n = last.entry(full.clone()).or_default();
             *n = n.checked_add(1).ok_or(GONE)?;

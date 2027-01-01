@@ -125,9 +125,9 @@ impl<'a> Genome<'a> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = unpack(d).ok_or("not a Gothic 3 save")?;
+    let raw = unpack(d).ok_or(problem!(OtherFile, "not a Gothic 3 save"))?;
     let mut b = Builder::new(&raw);
-    fill(&mut b, &raw).ok_or("no hero in this Gothic 3 save")?;
+    fill(&mut b, &raw).ok_or(problem!(NoPlayer, "no hero in this Gothic 3 save"))?;
     b.inside(d, put);
     Ok(b.finish("Gothic 3 save", Checksum::None))
 }

@@ -45,9 +45,9 @@ fn ledger(d: &[u8]) -> Option<(HashSet<String>, usize)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Jagged Alliance: Back in Action save".into());
+        return Err(problem!(OtherFile, "not a Jagged Alliance: Back in Action save").into());
     }
-    let (hired, balance) = ledger(d).ok_or("the list of payments is cut short")?;
+    let (hired, balance) = ledger(d).ok_or(problem!(CutOff, "the list of payments is cut short"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Campaign", "Money"], MONEY, Kind::I32, 0, OPEN);
     if balance != MONEY && u32_at(d, balance) == u32_at(d, MONEY) {
@@ -76,7 +76,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if seen.is_empty() {
-        return Err("no mercenaries in this save".into());
+        return Err(problem!(Missing, "no mercenaries in this save").into());
     }
     let crossfire = memchr::memmem::find(d, CROSSFIRE).is_some();
     Ok(b.finish(if crossfire { "Jagged Alliance: Crossfire save" } else { "Jagged Alliance: Back in Action save" }, Checksum::None))

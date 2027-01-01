@@ -86,9 +86,9 @@ fn is_story(name: &str) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let numbers = numbers(d).filter(|_| looks(d)).ok_or("the variables were not found in this save")?;
+    let numbers = numbers(d).filter(|_| looks(d)).ok_or(problem!(Missing, "the variables were not found in this save"))?;
     let find = |name: &str| numbers.iter().find(|n| n.0 == name).map(|n| n.1);
-    let game = GAMES.iter().find(|g| find(g.sign).is_some()).ok_or("this game is not known")?;
+    let game = GAMES.iter().find(|g| find(g.sign).is_some()).ok_or(problem!(Layout, "this game is not known"))?;
     let mut b = Builder::new(d);
     for &(shown, name, most) in game.top {
         let Some(at) = find(name) else { continue };

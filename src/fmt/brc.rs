@@ -133,9 +133,9 @@ pub fn looks_like(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a Bomb Rush Cyberfunk save".into());
+        return Err(problem!(OtherFile, "not a Bomb Rush Cyberfunk save").into());
     }
-    let p = walk(d).ok_or("not a Bomb Rush Cyberfunk save")?;
+    let p = walk(d).ok_or(problem!(OtherFile, "not a Bomb Rush Cyberfunk save"))?;
     let mut b = Builder::new(d);
     let mut seen = Vec::new();
     for (stage, at) in &p.stages {

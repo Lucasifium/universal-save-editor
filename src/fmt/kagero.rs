@@ -50,7 +50,7 @@ fn split(a: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Kagero save".into());
+        return Err(problem!(OtherFile, "not a Kagero save").into());
     }
     let data = join(d);
     let mut b = Builder::new(&data);

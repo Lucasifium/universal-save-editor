@@ -135,8 +135,8 @@ fn put_back(d: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = unpack(d).ok_or("This Civilization III save is damaged.")?;
-    let game = game(&save).ok_or("This Civilization III save is laid out in a way this program doesn't know.")?;
+    let save = unpack(d).ok_or(problem!(Damaged, "This Civilization III save is damaged"))?;
+    let game = game(&save).ok_or(problem!(Layout, "This Civilization III save is laid out in a way this program doesn't know"))?;
     let mut inner: Vec<u8> = game.leads.iter().flat_map(|l| i32_at(&save, l + LEAD.gold).wrapping_add(i32_at(&save, l + LEAD.gold + 4)).to_le_bytes()).collect();
     inner.extend(&save);
     let from = PLAYERS * 4;

@@ -122,8 +122,8 @@ fn path(s: &str) -> Vec<String> {
 
 /// Reads one template; the error says what's wrong with it.
 pub fn from_json(text: &str) -> Result<Template, String> {
-    let v: Value = serde_json::from_str(text).map_err(|e| format!("not valid JSON: {e}"))?;
-    let game = v["game"].as_str().filter(|s| !s.trim().is_empty()).ok_or("\"game\" (the game's name) is missing")?.trim().to_string();
+    let v: Value = serde_json::from_str(text).map_err(|e| problem!(Json, fmt "not valid JSON: {e}"))?;
+    let game = v["game"].as_str().filter(|s| !s.trim().is_empty()).ok_or(problem!(Missing, "\"game\" (the game's name) is missing"))?.trim().to_string();
     let m = &v["match"];
     let mut size = (0, usize::MAX);
     if let Some(n) = m.get("size") {
@@ -152,7 +152,7 @@ pub fn from_json(text: &str) -> Result<Template, String> {
         None | Some(Value::Null) => None,
         Some(c) => {
             let name = c["algorithm"].as_str().ok_or("the checksum needs an \"algorithm\"")?;
-            let algo = ALGOS.iter().copied().find(|a| a.name().eq_ignore_ascii_case(name)).ok_or_else(|| format!("unknown checksum algorithm \"{name}\""))?;
+            let algo = ALGOS.iter().copied().find(|a| a.name().eq_ignore_ascii_case(name)).ok_or_else(|| problem!(Layout, fmt "unknown checksum algorithm \"{name}\""))?;
             let at = offset(&c["at"]).ok_or("the checksum needs an \"at\" offset")?;
             let span = match c["over"].as_str().unwrap_or("after") {
                 "after" => Span::After,
@@ -164,9 +164,9 @@ pub fn from_json(text: &str) -> Result<Template, String> {
         }
     };
     let mut fields = Vec::new();
-    for (i, f) in v["fields"].as_array().ok_or("\"fields\" (the list of values) is missing")?.iter().enumerate() {
+    for (i, f) in v["fields"].as_array().ok_or(problem!(Missing, "\"fields\" (the list of values) is missing"))?.iter().enumerate() {
         let n = i + 1;
-        let p = path(f["path"].as_str().ok_or_else(|| format!("field {n} has no \"path\""))?);
+        let p = path(f["path"].as_str().ok_or_else(|| problem!(Missing, fmt "field {n} has no \"path\""))?);
         if p.is_empty() {
             return Err(format!("field {n} has an empty \"path\""));
         }
@@ -308,7 +308,7 @@ pub fn from_names(game: &str, names: &[Named], big_endian: bool, by: &MatchBy, s
 /// (`{"labels": [{"offset", "name", "type"}]}`) or a template (its fields). Returns
 /// (offset, name, type name) for each.
 pub fn names_from_json(text: &str) -> Result<Vec<(usize, String, String)>, String> {
-    let v: Value = serde_json::from_str(text).map_err(|e| format!("not valid JSON: {e}"))?;
+    let v: Value = serde_json::from_str(text).map_err(|e| problem!(Json, fmt "not valid JSON: {e}"))?;
     let mut out = Vec::new();
     if let Some(list) = v["labels"].as_array() {
         for l in list {
@@ -329,10 +329,10 @@ pub fn names_from_json(text: &str) -> Result<Vec<(usize, String, String)>, Strin
             out.push((at, name.to_string(), ty));
         }
     } else {
-        return Err("it has no \"labels\" or \"fields\" list".into());
+        return Err(problem!(Missing, "it has no \"labels\" or \"fields\" list").into());
     }
     if out.is_empty() {
-        return Err("it has no names in it".into());
+        return Err(problem!(Missing, "it has no names in it").into());
     }
     Ok(out)
 }
@@ -366,7 +366,7 @@ pub fn dir() -> Option<std::path::PathBuf> {
 /// The folder, created with a short guide in it the first time.
 #[cfg(not(target_arch = "wasm32"))]
 pub fn ensure_dir() -> Result<std::path::PathBuf, String> {
-    let d = dir().ok_or("no settings folder")?;
+    let d = dir().ok_or(problem!(Missing, "no settings folder"))?;
     std::fs::create_dir_all(&d).map_err(|e| e.to_string())?;
     let guide = d.join("README.txt");
     if !guide.exists() {

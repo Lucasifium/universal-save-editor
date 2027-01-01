@@ -74,7 +74,7 @@ const MOVES: [(&str, &str); 29] = [
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Strider save".into());
+        return Err(problem!(OtherFile, "not a Strider save").into());
     }
     let raw = texts(d);
     let mut t = TextValues::new(&raw);

@@ -161,9 +161,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = read(d).ok_or("This Ruined King save is laid out in a way this editor does not know.")?;
+    let save = read(d).ok_or(problem!(Layout, "This Ruined King save is laid out in a way this editor does not know"))?;
     if d.last().copied() != Some(sum(&d[..d.len() - 1])) {
-        return Err("This Ruined King save is damaged: its checksum does not match.".into());
+        return Err(problem!(Checksum, "This Ruined King save is damaged: its checksum does not match").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Gold"], save.gold, Kind::I32, 0, OPEN);

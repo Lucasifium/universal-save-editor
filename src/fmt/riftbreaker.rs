@@ -96,7 +96,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = unpack(d).ok_or("Not a Riftbreaker save, or not all of it")?;
+    let inner = unpack(d).ok_or(problem!(OtherFile, "Not a Riftbreaker save, or not all of it"))?;
     let mut b = Builder::new(&inner);
     b.big_endian = true;
     for (at, id) in stock(&inner) {
@@ -110,7 +110,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This Riftbreaker save holds no stock".into());
+        return Err(problem!(Missing, "This Riftbreaker save holds no stock").into());
     }
     b.inside(d, put_back);
     Ok(b.finish(KIND, Checksum::None))

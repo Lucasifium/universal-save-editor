@@ -48,8 +48,8 @@ fn table_fits(d: &[u8]) -> bool {
 /// Writes the chosen counts; an item found for the first time is marked and put after the others of its kind.
 fn set_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (row, n) in chosen {
-        let row: usize = row.parse().map_err(|_| "This item isn't in the save")?;
-        let n: u8 = n.parse().map_err(|_| "This value is out of range")?;
+        let row: usize = row.parse().map_err(|_| problem!(Lost, "This item isn't in the save"))?;
+        let n: u8 = n.parse().map_err(|_| problem!(OutOfRange))?;
         let at = TABLE + row * RECORD;
         if n > 0 && (d[at + 5] == 0 || le16(d, at + 6) == u16::MAX) {
             let kind = kind_of(row);
@@ -88,7 +88,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Last Remnant save".into());
+        return Err(problem!(OtherFile, "not a Last Remnant save").into());
     }
     let mut b = Builder::new(d);
     let g = "Player";

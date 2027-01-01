@@ -37,7 +37,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Theme Hospital save.".into());
+        return Err(problem!(OtherFile, "This is not a Theme Hospital save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Hospital", "Loan"], le(d, LOAN));

@@ -67,7 +67,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not a Hyperdimension Neptunia save")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not a Hyperdimension Neptunia save"))?;
     let mut b = Builder::new(d);
     if let Some((at, most)) = l.credits {
         b.ranged(&["Party", "Credits"], at, Kind::U32, 0, most);

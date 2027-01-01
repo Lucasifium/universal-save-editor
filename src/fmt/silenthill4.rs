@@ -98,7 +98,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() != SIZE {
-        return Err("This Silent Hill 4 save is laid out in a way this editor does not know.".into());
+        return Err(problem!(Layout, "This Silent Hill 4 save is laid out in a way this editor does not know").into());
     }
     let clear = put(d, d);
     let mut b = Builder::new(&clear);
@@ -133,7 +133,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("There is no saved game in this file yet.".into());
+        return Err(problem!(Nothing, "There is no saved game in this file yet").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

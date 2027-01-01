@@ -77,10 +77,10 @@ fn seal(d: &mut Vec<u8>, old: &[u8]) {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let (d, _) = plain(file).ok_or("This is not a Mario & Luigi: Superstar Saga save.")?;
+    let (d, _) = plain(file).ok_or(problem!(OtherFile, "This is not a Mario & Luigi: Superstar Saga save"))?;
     let used = slots(&d);
     if used.is_empty() {
-        return Err("There is no saved game in this file.".into());
+        return Err(problem!(Nothing, "There is no saved game in this file").into());
     }
     let mut b = Builder::new(&d);
     b.inside(file, put_back);

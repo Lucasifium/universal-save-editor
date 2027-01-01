@@ -164,7 +164,7 @@ pub fn find_dictionary(exe: &[u8], id: u32) -> Option<Vec<u8>> {
 
 /// Where `ffxvi.exe` may be, best guess first.
 fn exe_candidates() -> Vec<PathBuf> {
-    let mut out = vec![];
+    let mut out: Vec<PathBuf> = CHOSEN.lock().ok().and_then(|c| c.clone()).into_iter().collect();
     if let Some(p) = std::env::var_os("SAVE_EDITOR_FF16_EXE") {
         out.push(PathBuf::from(p));
     }
@@ -202,10 +202,21 @@ fn memo_file() -> Option<PathBuf> {
 
 static FOUND: Mutex<Vec<(u32, Vec<u8>)>> = Mutex::new(Vec::new());
 
+/// The player's own copy of the game's program, picked by hand.
+static CHOSEN: Mutex<Option<PathBuf>> = Mutex::new(None);
+
+/// Looks in `exe` first from now on.
+pub fn choose(exe: &std::path::Path) {
+    if let Ok(mut c) = CHOSEN.lock() {
+        *c = Some(exe.to_path_buf());
+    }
+}
+
+/// The game's program, which holds the dictionary.
+pub const EXE: &str = "ffxvi.exe";
+
 /// Why a save can't be opened when the game isn't found.
-pub const MISSING: &str = "Final Fantasy XVI saves are packed with a dictionary that is part of the game, so the \
-editor reads it from your own copy of ffxvi.exe. The game wasn't found in your Steam or Epic folders; set \
-SAVE_EDITOR_FF16_EXE to the path of ffxvi.exe, or open the save on the computer the game is installed on.";
+pub const MISSING: &str = crate::i18n::tx("This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.");
 
 /// The game's dictionary with Adler-32 `id`, read from the player's installed game.
 pub fn dictionary(id: u32) -> Result<Vec<u8>, String> {
@@ -250,7 +261,7 @@ pub fn unpack_with(stored: &[u8], dict: &[u8]) -> Result<Vec<u8>, String> {
     let mut d = stored.to_vec();
     xor(&mut d);
     if d.len() < 8 {
-        return Err("the save is too short".into());
+        return Err(problem!(CutOff, "the save is too short").into());
     }
     let id = u32::from_be_bytes(d[0..4].try_into().unwrap());
     if adler32(dict) != id {
@@ -271,14 +282,14 @@ pub fn unpack_with(stored: &[u8], dict: &[u8]) -> Result<Vec<u8>, String> {
     let mut out = Vec::new();
     flate2::read::DeflateDecoder::new(&s[..])
         .read_to_end(&mut out)
-        .map_err(|e| format!("the save couldn't be unpacked: {e}"))?;
+        .map_err(|e| problem!(Unpack, fmt "the save couldn't be unpacked: {e}"))?;
     if out.len() < dict.len() {
-        return Err("the save couldn't be unpacked".into());
+        return Err(problem!(Unpack, "the save couldn't be unpacked").into());
     }
     let out = out.split_off(dict.len());
     let sum = u32::from_be_bytes(d[d.len() - 4..].try_into().unwrap());
     if adler32(&out) != sum {
-        return Err("the save's checksum doesn't match".into());
+        return Err(problem!(Checksum, "the save's checksum doesn't match").into());
     }
     Ok(out)
 }
@@ -324,16 +335,16 @@ pub fn looks(png: &[u8]) -> bool {
 
 /// Unpacks entry `pick` (by name) or the first one: (entry index, every entry name, data).
 pub fn unpack(png: &[u8], pick: Option<&str>) -> Result<(usize, Vec<String>, Vec<u8>), String> {
-    let c = chunk(png).ok_or("no Final Fantasy XVI save data in this picture")?;
+    let c = chunk(png).ok_or(problem!(Missing, "no Final Fantasy XVI save data in this picture"))?;
     let all = entries(c)?;
     let i = pick
         .and_then(|n| all.iter().position(|e| e.name == n))
         .unwrap_or(0);
-    let id = dictionary_id(&all[i].data).ok_or("the save is too short")?;
+    let id = dictionary_id(&all[i].data).ok_or(problem!(CutOff, "the save is too short"))?;
     let dict = dictionary(id)?;
     let data = unpack_with(&all[i].data, &dict)?;
     if data.len() as u64 != all[i].unpacked {
-        return Err("the save unpacked to an unexpected size".into());
+        return Err(problem!(Unpack, "the save unpacked to an unexpected size").into());
     }
     Ok((i, all.iter().map(|e| e.name.clone()).collect(), data))
 }
@@ -362,8 +373,8 @@ pub fn repack_chunk(c: &[u8], index: usize, data: &[u8]) -> Result<Vec<u8>, Stri
     let mut all = entries(c)?;
     let e = all
         .get_mut(index)
-        .ok_or("the save is missing from its archive")?;
-    let id = dictionary_id(&e.data).ok_or("the save is too short")?;
+        .ok_or(problem!(Missing, "the save is missing from its archive"))?;
+    let id = dictionary_id(&e.data).ok_or(problem!(CutOff, "the save is too short"))?;
     let data = with_crc(data);
     e.data = pack_with_id(&data, id)?;
     e.unpacked = data.len() as u64;
@@ -425,7 +436,7 @@ pub fn looks_save(d: &[u8]) -> bool {
 pub fn parse_save(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     use super::fields::{Builder, Checksum, Kind};
     if !looks_save(d) {
-        return Err("not a Final Fantasy XVI game save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy XVI game save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Clive", "Level"], le32(d, LEVEL) as i64);

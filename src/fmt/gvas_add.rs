@@ -223,7 +223,7 @@ impl Adder {
     pub fn amount(&self, i: usize, v: &Value) -> Result<i64, String> {
         match (self.items[i].1, v) {
             (1, Value::Bool(b)) => Ok(*b as i64),
-            (1, _) => Err("must be on/off".into()),
+            (1, _) => Err(problem!(OnOff).into()),
             (most, _) => crate::tree::int_in(v, 0, most as i128, "This number").map(|n| n as i64),
         }
     }

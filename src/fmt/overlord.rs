@@ -92,7 +92,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let inner = unpack(d);
     let first = inner.is_some();
     let data = inner.as_deref().unwrap_or(d);
-    let gold = number(data, 0x1D).ok_or("no gold in this save yet")?;
+    let gold = number(data, 0x1D).ok_or(problem!(Missing, "no gold in this save yet"))?;
     let mut b = Builder::new(data);
     if first {
         b.inside(d, pack);

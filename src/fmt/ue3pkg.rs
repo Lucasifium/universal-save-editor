@@ -103,7 +103,7 @@ pub(super) fn pack_chunk(data: &[u8], bs: usize, out: &mut Vec<u8>) {
 pub fn pack(l: &Layout, view: &[u8]) -> Result<Vec<u8>, String> {
     let total: usize = l.sections.iter().flatten().map(|c| c.0).sum();
     if total != view.len() {
-        return Err("this save's data can't change size".into());
+        return Err(problem!(SameSize, "this save's data can't change size").into());
     }
     let mut out = l.head.clone();
     let mut p = 0;

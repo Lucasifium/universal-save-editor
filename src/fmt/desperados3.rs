@@ -257,8 +257,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = unpack(d, "data").ok_or("Not a Desperados III save, or not all of it")?;
-    let (boml, root) = Boml::open(&inner).ok_or("This Desperados III save has an unknown layout")?;
+    let inner = unpack(d, "data").ok_or(problem!(OtherFile, "Not a Desperados III save, or not all of it"))?;
+    let (boml, root) = Boml::open(&inner).ok_or(problem!(Layout, "This Desperados III save has an unknown layout"))?;
     let mut objects = HashMap::new();
     let mut inventories = vec![];
     for o in boml.field(&root, "lLoadDataStructure").map_or(&[][..], V::list) {
@@ -290,7 +290,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("No hero in this Desperados III save carries ammunition".into());
+        return Err(problem!(NoPlayer, "No hero in this Desperados III save carries ammunition").into());
     }
     b.inside(d, put_back);
     Ok(b.finish(KIND, Checksum::None))

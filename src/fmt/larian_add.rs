@@ -291,7 +291,7 @@ pub fn add(plain: &[u8], who: usize, adds: &[(String, u32)]) -> Result<Vec<u8>, 
             return Err(format!("{stats} doesn't stack, so only one can be added"));
         }
         if stats.starts_with('_') || stats.starts_with("OC_") {
-            return Err(format!("{stats} can't be added"));
+            return Err(problem!(CantAdd, fmt "{stats} can't be added"));
         }
         let existing =
             stack
@@ -306,7 +306,7 @@ pub fn add(plain: &[u8], who: usize, adds: &[(String, u32)]) -> Result<Vec<u8>, 
             let cur = l.int(&a).unwrap_or(0);
             let new = cur + i64::from(*n);
             if new > i64::from(i32::MAX) {
-                return Err(format!("{stats}: the stack would get too big"));
+                return Err(problem!(WontFit, fmt "{stats}: the stack would get too big"));
             }
             out[a.at..a.at + 4].copy_from_slice(&(new as i32).to_le_bytes());
         } else {
@@ -386,7 +386,7 @@ pub fn add(plain: &[u8], who: usize, adds: &[(String, u32)]) -> Result<Vec<u8>, 
                 l.int_of(w.items[j], "Parent")
                     .is_some_and(|p| players.contains(&p))
             })
-            .ok_or_else(|| format!("{stats} can't be added to this save"))?;
+            .ok_or_else(|| problem!(CantAdd, fmt "{stats} can't be added to this save"))?;
         let src = w.items[si];
         let multi = l.attr(src, "Amount").is_some();
         let handle = (hi << 32) | next_index;
@@ -468,10 +468,10 @@ pub fn add(plain: &[u8], who: usize, adds: &[(String, u32)]) -> Result<Vec<u8>, 
     }
     let result = wr.finish();
     // The result must read, with the new items where they belong.
-    let r = Lsf::read(&result).ok_or("the edited save no longer reads, so nothing was added")?;
+    let r = Lsf::read(&result).ok_or(problem!(Reread, "the edited save no longer reads, so nothing was added"))?;
     let w2 = world(&r).ok_or("the edited save's item tables don't read, so nothing was added")?;
     if !layout_ok(&w2) {
-        return Err("the edited save's records don't agree, so nothing was added".into());
+        return Err(problem!(Damaged, "the edited save's records don't agree, so nothing was added").into());
     }
     Ok(result)
 }
@@ -498,7 +498,7 @@ pub fn can_teach(l: &Lsf, party: &[usize]) -> bool {
 /// Teaches the character at node `who` the skills `ids`: each gets the record of a skill learned
 /// from a book and not memorised yet, plus the time it was learned. Returns the new unpacked file.
 pub fn teach(plain: &[u8], party: &[usize], who: usize, ids: &[&str]) -> Result<Vec<u8>, String> {
-    let l = Lsf::read(plain).ok_or("the game data no longer reads")?;
+    let l = Lsf::read(plain).ok_or(problem!(Reread, "the game data no longer reads"))?;
     let bad = || "This save's skill records aren't laid out the way learning skills needs, so nothing was changed.".to_string();
     let (skill, time) = skill_model(&l, party).ok_or_else(bad)?;
     let manager = l.child(who, "SkillManager").ok_or_else(bad)?;
@@ -525,7 +525,7 @@ pub fn teach(plain: &[u8], party: &[usize], who: usize, ids: &[&str]) -> Result<
         })?;
     }
     let result = wr.finish();
-    let r = Lsf::read(&result).ok_or("the edited save no longer reads, so nothing was changed")?;
+    let r = Lsf::read(&result).ok_or(problem!(Reread, "the edited save no longer reads, so nothing was changed"))?;
     let now: Vec<String> = r.child(who, "SkillManager").into_iter().flat_map(|m| r.children_named(m, "Skills")).filter_map(|s| r.string_of(s, "MapKey")).collect();
     if new.iter().any(|id| now.iter().filter(|n| n == id).count() != 1) {
         return Err(bad());

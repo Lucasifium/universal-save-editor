@@ -42,7 +42,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let ages = game(d).ok_or("not an Oracle of Ages / Seasons save")?;
+    let ages = game(d).ok_or(problem!(OtherFile, "not an Oracle of Ages / Seasons save"))?;
     let magic = if ages { AGES } else { SEASONS };
     let mut b = Builder::new(d);
     let mut found = 0;

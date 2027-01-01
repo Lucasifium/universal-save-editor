@@ -122,7 +122,7 @@ fn set_markers(d: &mut [u8], kind: u32, count: usize) -> Result<(), String> {
     let change = have.abs_diff(count);
     let mut places: Vec<usize> = markers(d).filter(|m| m.1 == from).map(|m| m.0).collect();
     if places.len() < change {
-        return Err("The profile has no room for more reward markers.".into());
+        return Err(problem!(NoRoom, "The profile has no room for more reward markers").into());
     }
     if count < have {
         places.reverse();
@@ -135,7 +135,7 @@ fn set_markers(d: &mut [u8], kind: u32, count: usize) -> Result<(), String> {
 }
 
 fn whole(v: &Value, max: u64) -> Result<(), String> {
-    v.as_u64().filter(|n| *n <= max).map(|_| ()).ok_or_else(|| format!("Must be a whole number between 0 and {max}"))
+    v.as_u64().filter(|n| *n <= max).map(|_| ()).ok_or_else(|| format!("this must be a whole number from 0 to {max}"))
 }
 
 impl Backend for B {
@@ -147,7 +147,7 @@ impl Backend for B {
             match self.leaves[*id].0 {
                 Leaf::Money => put(&mut out, MONEY, &(n as u32).to_le_bytes()),
                 Leaf::Bounty(at) => put(&mut out, at, &(n as u32).to_le_bytes()),
-                Leaf::Heat(at) => put(&mut out, at, &(v.as_f64().ok_or("Must be a number")? as f32).to_le_bytes()),
+                Leaf::Heat(at) => put(&mut out, at, &(v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes()),
                 Leaf::Count(at) => put(&mut out, at, &(n as u16).to_le_bytes()),
                 Leaf::Level(at, _) => put(&mut out, at, &(n as u32).to_le_bytes()),
                 Leaf::Junkman(at, bit) => {
@@ -185,10 +185,10 @@ impl Backend for B {
         match self.leaves[leaf].0 {
             Leaf::Money => whole(v, u32::MAX.into()),
             Leaf::Bounty(_) => whole(v, MAX_BOUNTY),
-            Leaf::Heat(_) => v.as_f64().filter(|n| (0.0..=MAX_HEAT).contains(n)).map(|_| ()).ok_or_else(|| format!("Must be between 0 and {MAX_HEAT}")),
+            Leaf::Heat(_) => v.as_f64().filter(|n| (0.0..=MAX_HEAT).contains(n)).map(|_| ()).ok_or_else(|| format!("this must be a number from 0 to {MAX_HEAT}")),
             Leaf::Count(_) => whole(v, u16::MAX.into()),
             Leaf::Level(_, max) => whole(v, max.into()),
-            Leaf::Junkman(..) => v.as_bool().map(|_| ()).ok_or_else(|| "Must be yes or no".into()),
+            Leaf::Junkman(..) => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
             Leaf::Marker(_) => whole(v, MAX_MARKERS),
         }
     }
@@ -199,7 +199,7 @@ impl Backend for B {
         let old = view.pointer(&self.leaves[leaf].1).and_then(Value::as_u64).unwrap_or_default();
         match self.leaves[leaf].0 {
             Leaf::Bounty(_) if new > old && all_bounties(view) - old + new > MAX_BOUNTY => Err("The bounties of all cars together can be 2,147,483,647 at most.".into()),
-            Leaf::Marker(_) if new > old && all_markers(view) - old + new > marker_room(&self.data) => Err("The profile has no room for more reward markers.".into()),
+            Leaf::Marker(_) if new > old && all_markers(view) - old + new > marker_room(&self.data) => Err(problem!(NoRoom, "The profile has no room for more reward markers").into()),
             _ => Ok(()),
         }
     }

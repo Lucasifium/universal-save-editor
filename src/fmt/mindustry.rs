@@ -156,9 +156,9 @@ fn read(d: &[u8]) -> Option<(BTreeMap<&str, &str>, Vec<&str>, Vec<Core>)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Mindustry save".into());
+        return Err(problem!(OtherFile, "not a Mindustry save").into());
     }
-    let (about, names, mut cores) = read(d).ok_or("This Mindustry save is from a version whose map this editor cannot read.")?;
+    let (about, names, mut cores) = read(d).ok_or(problem!(Version, "This Mindustry save is from a version whose map this editor cannot read"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     for (key, label) in [("mapname", "Map"), ("wave", "Wave"), ("build", "Game build")] {
@@ -178,7 +178,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if groups.is_empty() {
-        return Err("Your team's core holds no items in this Mindustry save, so there is nothing to change.".into());
+        return Err(problem!(Nothing, "Your team's core holds no items in this Mindustry save, so there is nothing to change").into());
     }
     let mut seen = vec![];
     for group in groups {

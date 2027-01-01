@@ -178,7 +178,7 @@ fn stacks(b: &mut Builder, d: &[u8], seen: &mut Seen, at: usize, count: usize, g
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not a Nioh 3 save")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not a Nioh 3 save"))?;
     let at = |o: usize| o - HEADER;
     let mut b = Builder::new(d);
     b.ranged(&["Character", "Amrita"], at(l.amrita), Kind::U64, 0, open_to(1_000_000_000_000));

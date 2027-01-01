@@ -202,7 +202,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (g, places) = read(d).ok_or("not a Guitar Hero save")?;
+    let (g, places) = read(d).ok_or(problem!(OtherFile, "not a Guitar Hero save"))?;
     let mut b = Builder::new(d);
     b.info(&["General", "Band"], places.band);
     if let [one] = places.cash[..] {

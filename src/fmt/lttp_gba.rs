@@ -67,7 +67,7 @@ fn put(_outer: &[u8], inner: &[u8]) -> Vec<u8> {
 const YN: &[&str] = &["No", "Yes"];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (p, swapped) = plain(d).ok_or("not an A Link to the Past & Four Swords save")?;
+    let (p, swapped) = plain(d).ok_or(problem!(OtherFile, "not an A Link to the Past & Four Swords save"))?;
     let mut b = Builder::new(&p);
     let s = "Slot 1";
     let at = |off: usize| BASE + off;

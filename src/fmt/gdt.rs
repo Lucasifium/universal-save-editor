@@ -121,8 +121,8 @@ impl Backend for Gdt {
         }
         match v.as_f64() {
             Some(f) if f.is_finite() && f >= l.lo as f64 && f <= l.hi as f64 => Ok(()),
-            Some(_) => Err(format!("This number must be between {} and {}", l.lo, l.hi)),
-            None => Err("This number must be a number".into()),
+            Some(_) => Err(format!("this must be a number from {} to {}", l.lo, l.hi)),
+            None => Err(problem!(Number).into()),
         }
     }
 
@@ -157,7 +157,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let found = slots(d).filter(|s| !s.is_empty()).ok_or("not a Game Dev Tycoon save")?;
+    let found = slots(d).filter(|s| !s.is_empty()).ok_or(problem!(OtherFile, "not a Game Dev Tycoon save"))?;
     let mut rows = Vec::new();
     let mut leaves = Vec::new();
     let mut editable = HashMap::new();

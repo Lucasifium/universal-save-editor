@@ -116,7 +116,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    parse_inner(d).ok_or_else(|| "not an FTL saved game (format 9 or 11)".to_string())
+    parse_inner(d).ok_or_else(|| problem!(OtherFile, "not an FTL saved game (format 9 or 11)").to_string())
 }
 
 fn parse_inner(d: &[u8]) -> Option<TreeDoc> {

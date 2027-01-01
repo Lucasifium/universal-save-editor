@@ -183,7 +183,7 @@ fn number(all: &[Entry], name: &str) -> Option<i64> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, lists) = head(d).ok_or("not a Battlefield profile")?;
+    let (_, lists) = head(d).ok_or(problem!(OtherFile, "not a Battlefield profile"))?;
     let all = &entries(d, lists)[..];
     let mut b = Builder::new(d);
     let has = |name| find(all, name).is_some();
@@ -218,10 +218,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         stories(&mut b, all, &BFV_STORIES);
         BATTLEFIELD_V
     } else {
-        return Err("This profile has no campaign in it.".into());
+        return Err(problem!(Missing, "This profile has no campaign in it").into());
     };
     if b.is_empty() {
-        return Err("This profile has no campaign in it.".into());
+        return Err(problem!(Missing, "This profile has no campaign in it").into());
     }
     Ok(b.finish_with(kind, Checksum::None, Some(write as Post)))
 }
@@ -347,7 +347,7 @@ fn write(d: &mut Vec<u8>, edits: &[(Arc<str>, String)]) -> Result<(), String> {
         return Ok(());
     };
     if d.len() > size && d[size..].iter().any(|b| *b != 0) {
-        return Err("There is no room left in this profile.".into());
+        return Err(problem!(NoRoom, "There is no room left in this profile").into());
     }
     d.resize(size, 0);
     let crc = crc(&d[lists..]);

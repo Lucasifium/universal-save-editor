@@ -778,7 +778,7 @@ type Res<T> = Result<T, String>;
 
 impl R<'_> {
     fn take(&mut self, n: usize) -> Res<&[u8]> {
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or_else(|| format!("the data ends early at {}", self.pos))?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or_else(|| problem!(CutOff, fmt "the data ends early at {}", self.pos))?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -817,12 +817,12 @@ impl R<'_> {
                 return Ok(n);
             }
         }
-        Err("a bad length".into())
+        Err(problem!(Damaged, "a bad length").into())
     }
 
     fn text(&mut self) -> Res<String> {
         let n = self.len7()?;
-        String::from_utf8(self.take(n)?.to_vec()).map_err(|_| "text that isn't UTF-8".to_string())
+        String::from_utf8(self.take(n)?.to_vec()).map_err(|_| problem!(Encoding, "text that isn't UTF-8").to_string())
     }
 
     fn table(&mut self) -> Res<Vec<Option<Arc<str>>>> {
@@ -844,17 +844,17 @@ impl R<'_> {
 
     fn name(&mut self) -> Res<Option<Arc<str>>> {
         let i = self.num()?;
-        self.names.get(i).cloned().ok_or_else(|| format!("name {i} is not in the table"))
+        self.names.get(i).cloned().ok_or_else(|| problem!(Layout, fmt "name {i} is not in the table"))
     }
 
     fn ty(&mut self) -> Res<Option<Arc<str>>> {
         let i = self.num()?;
-        self.types.get(i).cloned().ok_or_else(|| format!("type {i} is not in the table"))
+        self.types.get(i).cloned().ok_or_else(|| problem!(Layout, fmt "type {i} is not in the table"))
     }
 
     fn node(&mut self, eid: u8, expected: Ty, owner: Option<&str>) -> Res<Node> {
         if self.depth >= MAX_DEPTH {
-            return Err(format!("values nested too deep at {}", self.pos));
+            return Err(problem!(Layout, fmt "values nested too deep at {}", self.pos));
         }
         self.depth += 1;
         let n = self.node_in(eid, expected, owner);
@@ -1144,13 +1144,13 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         S::I64 => int!(i64),
         S::U64 => int!(u64),
         S::F32 => {
-            let f = v.as_f64().ok_or("This value must be a number")?;
+            let f = v.as_f64().ok_or(problem!(Number))?;
             if !f.is_finite() || f.abs() > f32::MAX as f64 {
-                return Err("This number is too big".into());
+                return Err(problem!(OutOfRange).into());
             }
             (f as f32).to_le_bytes().to_vec()
         }
-        S::F64 => v.as_f64().filter(|f| f.is_finite()).ok_or("This value must be a number")?.to_le_bytes().to_vec(),
+        S::F64 => v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?.to_le_bytes().to_vec(),
         S::Char => {
             let s = v.as_str().ok_or("This value must be one letter")?;
             let mut it = s.encode_utf16();
@@ -1160,7 +1160,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             }
         }
         S::Str => {
-            let s = v.as_str().ok_or("This value must be text")?;
+            let s = v.as_str().ok_or(problem!(Text))?;
             let mut out = Vec::new();
             let mut n = s.len();
             loop {
@@ -1175,7 +1175,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             out.extend_from_slice(s.as_bytes());
             out
         }
-        S::Dec | S::Guid | S::Bytes => return Err("this value can't be changed".into()),
+        S::Dec | S::Guid | S::Bytes => return Err(problem!(Fixed).into()),
     })
 }
 
@@ -1228,16 +1228,16 @@ pub fn looks(d: &[u8]) -> bool {
 /// Every object of the save, parsed.
 fn read(d: &[u8]) -> Res<(Vec<Node>, Vec<Leaf>)> {
     if !looks(d) {
-        return Err("not a Pillars of Eternity object list".into());
+        return Err(problem!(OtherFile, "not a Pillars of Eternity object list").into());
     }
     let mut r = R { d, pos: 0, leaves: vec![], names: vec![], types: vec![], depth: 0 };
     let root = r.stream()?;
     let count = match root.body {
-        Body::Simple(Some((Value::Number(n), _))) => n.as_u64().ok_or("a bad object count")? as usize,
-        _ => return Err("no object count".into()),
+        Body::Simple(Some((Value::Number(n), _))) => n.as_u64().ok_or(problem!(Damaged, "a bad object count"))? as usize,
+        _ => return Err(problem!(Missing, "no object count").into()),
     };
     if count > d.len() {
-        return Err("a bad object count".into());
+        return Err(problem!(Damaged, "a bad object count").into());
     }
     r.leaves.clear();
     let mut objects = Vec::with_capacity(count.min(4096));

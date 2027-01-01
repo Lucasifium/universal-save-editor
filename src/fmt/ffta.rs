@@ -156,7 +156,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, v) in chosen {
         let mut parts = tag.split(':');
         let kind = parts.next();
-        let mut number = || parts.next().and_then(|p| p.parse::<usize>().ok()).ok_or("this place is unknown");
+        let mut number = || parts.next().and_then(|p| p.parse::<usize>().ok()).ok_or(problem!(Lost, "this place is unknown"));
         let (first, second) = (number()?, number()?);
         if kind == Some("learn") {
             // The high bit is "learned"; the rest is progress the game keeps for itself.
@@ -165,13 +165,13 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
             }
             continue;
         }
-        let n: u8 = v.parse().map_err(|_| "this must be a whole number")?;
+        let n: u8 = v.parse().map_err(|_| problem!(Whole))?;
         let id = second as u16;
         let place = |id: u16| (0..BAG_ROOM).map(|i| first + i * 4).find(|&at| le16_or_0(d, at) == id);
         if let Some(at) = place(id) {
             d[at + 2] = n;
         } else if n > 0 {
-            let at = place(0).ok_or("the bag has no room for this")?;
+            let at = place(0).ok_or(problem!(NoRoom, "the bag has no room for this"))?;
             put16(d, at, id);
             d[at + 2] = n;
             d[at + 3] = 0;

@@ -67,12 +67,12 @@ impl Backend for Spans {
                 (Kind::Letter, Value::Bool(b)) => if *b { "t" } else { "f" }.to_string(),
                 (Kind::Unlocked, Value::Bool(b)) => if *b { "2.000000" } else { "0.000000" }.to_string(),
                 (_, Value::String(s)) => s.clone(),
-                (Kind::Dotted(..), v) => format!("{}.", v.as_i64().ok_or("expected a whole number")?),
-                (Kind::Whole(..), v) => format!("{}.000000", v.as_i64().ok_or("expected a whole number")?),
-                (Kind::Real(..), v) => Value::from(v.as_f64().ok_or("expected a number")?).to_string(),
-                (Kind::Six(..), v) => format!("{:.6}", v.as_f64().ok_or("expected a number")?),
-                (Kind::Point(..), v) => format!("{:?}", v.as_f64().ok_or("expected a number")?),
-                (_, v) => v.as_i64().ok_or("expected a whole number")?.to_string(),
+                (Kind::Dotted(..), v) => format!("{}.", v.as_i64().ok_or(problem!(Whole))?),
+                (Kind::Whole(..), v) => format!("{}.000000", v.as_i64().ok_or(problem!(Whole))?),
+                (Kind::Real(..), v) => Value::from(v.as_f64().ok_or(problem!(Number))?).to_string(),
+                (Kind::Six(..), v) => format!("{:.6}", v.as_f64().ok_or(problem!(Number))?),
+                (Kind::Point(..), v) => format!("{:?}", v.as_f64().ok_or(problem!(Number))?),
+                (_, v) => v.as_i64().ok_or(problem!(Whole))?.to_string(),
             };
             todo.extend(span.at.iter().map(|r| (r.clone(), text.clone(), &span.lengths)));
         }
@@ -82,14 +82,14 @@ impl Backend for Spans {
             let grown = text.len() as i64 - r.len() as i64;
             out.splice(r, text.into_bytes());
             for at in lengths {
-                let old = u32_at(&out, *at).ok_or("the save is cut off")?;
+                let old = u32_at(&out, *at).ok_or(problem!(CutOff))?;
                 let len = u32::try_from(i64::from(old) + grown).map_err(|e| e.to_string())?;
                 out[*at..*at + 4].copy_from_slice(&len.to_le_bytes());
             }
         }
         if self.padded {
             if out.iter().skip(self.data.len()).any(|b| *b != 0) {
-                return Err("the save has no room left for this".into());
+                return Err(problem!(NoRoom, "the save has no room left for this").into());
             }
             out.resize(self.data.len(), 0);
         }
@@ -107,16 +107,16 @@ impl Backend for Spans {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.spans[leaf].kind {
             Kind::Tick | Kind::Truth | Kind::Capital | Kind::Letter | Kind::Unlocked if v.is_boolean() => Ok(()),
-            Kind::Tick | Kind::Truth | Kind::Capital | Kind::Letter | Kind::Unlocked => Err("must be true or false".into()),
+            Kind::Tick | Kind::Truth | Kind::Capital | Kind::Letter | Kind::Unlocked => Err(problem!(OnOff).into()),
             Kind::Number(least, most) | Kind::Dotted(least, most) | Kind::Whole(least, most) => match v.as_i64() {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
-                _ => Err(format!("must be a whole number between {least} and {most}")),
+                _ => Err(format!("this must be a whole number from {least} to {most}")),
             },
             Kind::Real(least, most) | Kind::Six(least, most) | Kind::Point(least, most) => match v.as_f64() {
                 // Written out, a number this small would need an exponent.
                 Some(n) if n != 0.0 && n.abs() < 1e-5 => Err("too close to zero".into()),
                 Some(n) if (least..=most).contains(&n) => Ok(()),
-                _ => Err(format!("must be a number between {least} and {most}")),
+                _ => Err(format!("this must be a number from {least} to {most}")),
             },
             Kind::Word(all) => match v.as_str() {
                 Some(s) if all.contains(&s) => Ok(()),

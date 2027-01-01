@@ -70,7 +70,7 @@ struct Reader<'a> {
 
 impl Reader<'_> {
     fn byte(&mut self) -> Result<u8, String> {
-        let b = *self.d.get(self.pos).ok_or("unexpected end of data")?;
+        let b = *self.d.get(self.pos).ok_or(problem!(CutOff, "unexpected end of data"))?;
         self.pos += 1;
         Ok(b)
     }
@@ -82,11 +82,11 @@ impl Reader<'_> {
     }
 
     fn count(&mut self) -> Result<usize, String> {
-        usize::try_from(self.long()?).ok().filter(|&n| n <= self.d.len()).ok_or_else(|| "bad length".into())
+        usize::try_from(self.long()?).ok().filter(|&n| n <= self.d.len()).ok_or_else(|| problem!(Damaged, "bad length").into())
     }
 
     fn take(&mut self, n: usize) -> Result<Vec<u8>, String> {
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff, "unexpected end of data"))?;
         let out = self.d[self.pos..end].to_vec();
         self.pos = end;
         Ok(out)
@@ -99,7 +99,7 @@ impl Reader<'_> {
 
     fn symbol(&mut self, depth: usize) -> Result<usize, String> {
         if depth > DEEPEST {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         match self.byte()? {
             b':' => {
@@ -110,18 +110,18 @@ impl Reader<'_> {
             }
             b';' => {
                 let i = self.count()?;
-                self.sym_no.get(i).copied().ok_or_else(|| "bad symbol link".into())
+                self.sym_no.get(i).copied().ok_or_else(|| problem!(Damaged, "bad symbol link").into())
             }
             b'I' => {
                 if self.d.get(self.pos) != Some(&b':') {
-                    return Err("expected a symbol".into());
+                    return Err(problem!(Layout, "expected a symbol").into());
                 }
                 let s = self.symbol(depth + 1)?;
                 let ivars = self.fields(depth + 1)?;
                 self.g.syms[s].ivars = Some(ivars);
                 Ok(s)
             }
-            t => Err(format!("expected a symbol, found 0x{t:02X}")),
+            t => Err(problem!(Layout, fmt "expected a symbol, found 0x{t:02X}")),
         }
     }
 
@@ -141,7 +141,7 @@ impl Reader<'_> {
 
     fn value(&mut self, depth: usize) -> Result<Val, String> {
         if depth > DEEPEST {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         let at = self.pos;
         let mut has_ivars = false;
@@ -170,7 +170,7 @@ impl Reader<'_> {
             }
             b'@' if plain => {
                 let i = self.count()?;
-                let &o = self.obj_no.get(i).ok_or("bad object link")?;
+                let &o = self.obj_no.get(i).ok_or(problem!(Damaged, "bad object link"))?;
                 self.g.shared.insert(o);
                 return Ok(Val::Ref(o));
             }
@@ -246,7 +246,7 @@ impl Reader<'_> {
                 self.g.objs[o].marks = marks;
                 return Ok(Val::Ref(o));
             }
-            t => return Err(format!("unknown Marshal type 0x{t:02X} at byte {at}")),
+            t => return Err(problem!(Layout, fmt "unknown Marshal type 0x{t:02X} at byte {at}")),
         };
         if has_ivars {
             self.g.objs[obj].ivars = Some(self.fields(depth + 1)?);
@@ -310,7 +310,7 @@ impl<'a> Writer<'a> {
 
     fn value(&mut self, v: Val, depth: usize) -> Result<(), String> {
         if depth > DEEPEST {
-            return Err("nested too deep".into());
+            return Err(problem!(Layout, "nested too deep").into());
         }
         let o = match v {
             Val::Nil => {
@@ -426,7 +426,7 @@ impl Graph {
         let mut r = Reader { d, pos: 0, g: Graph::default(), sym_no: vec![], obj_no: vec![] };
         while r.pos < d.len() {
             if r.take(2)? != [4, 8] {
-                return Err("not Ruby Marshal 4.8".into());
+                return Err(problem!(OtherFile, "not Ruby Marshal 4.8").into());
             }
             r.sym_no.clear();
             r.obj_no.clear();
@@ -450,7 +450,7 @@ impl Graph {
     /// Changes the value at `ptr` (a pointer of the view `marshal::parse` builds) from `old`,
     /// what that view showed there, to `new`. Parts that are the same in both are left alone.
     pub fn set(&mut self, ptr: &str, old: &Value, new: &Value) -> Result<(), String> {
-        let slot = self.find(ptr).ok_or_else(|| format!("{ptr} isn't in this save"))?;
+        let slot = self.find(ptr).ok_or_else(|| problem!(Lost, fmt "{ptr} isn't in this save"))?;
         self.assign(slot, old, new)
     }
 
@@ -678,7 +678,7 @@ impl Graph {
                     let h = m.iter().map(|(k, v)| Ok((Val::Sym(self.sym(k)), self.build(v)?))).collect::<Result<_, String>>()?;
                     return Ok(self.add(Body::Hash(h, None), None));
                 }
-                let class = m.get("__class__").and_then(Value::as_str).ok_or("can't add this to the save")?;
+                let class = m.get("__class__").and_then(Value::as_str).ok_or(problem!(CantAdd, "can't add this to the save"))?;
                 let class = self.sym(class);
                 let mut f = vec![];
                 for (k, v) in m.iter().filter(|(k, _)| *k != "__class__") {
@@ -716,7 +716,7 @@ impl Graph {
 }
 
 fn float(f: Option<f64>) -> Result<Vec<u8>, String> {
-    let f = f.filter(|f| f.is_finite()).ok_or("must be a finite number")?;
+    let f = f.filter(|f| f.is_finite()).ok_or(problem!(Number))?;
     Ok(format!("{f}").into_bytes())
 }
 

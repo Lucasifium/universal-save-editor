@@ -74,7 +74,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let found = cartridges(d);
     if found.iter().all(|c| c.3.is_empty()) {
-        return Err("not a Mega Man Zero/ZX Legacy Collection save".into());
+        return Err(problem!(OtherFile, "not a Mega Man Zero/ZX Legacy Collection save").into());
     }
     let mut b = Builder::new(d);
     for (game, _, _, missions) in found {

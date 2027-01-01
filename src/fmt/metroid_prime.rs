@@ -153,7 +153,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, slots) = slots(d).filter(|s| !s.1.is_empty()).ok_or("no slot of Metroid Prime in use")?;
+    let (_, slots) = slots(d).filter(|s| !s.1.is_empty()).ok_or(problem!(Missing, "no slot of Metroid Prime in use"))?;
     let mut wide = d.to_vec();
     for (_, s) in &slots {
         wide.extend(numbers(d, s).iter().flat_map(|n| n.to_le_bytes()));

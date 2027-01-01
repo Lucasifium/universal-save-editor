@@ -8,7 +8,7 @@
 //! path if it isn't found automatically.
 
 use std::path::{Path, PathBuf};
-use std::sync::OnceLock;
+use std::sync::Mutex;
 
 type Decompress = unsafe extern "C" fn(
     *const u8, i64, *mut u8, i64, i32, i32, i32, *mut u8, i64, *const u8, *const u8, *mut u8, i64, i32,
@@ -30,7 +30,7 @@ const NORMAL: i32 = 4;
 
 fn names(n: &str) -> bool {
     let n = n.to_lowercase();
-    (n.starts_with("oo2core_") && n.ends_with("_win64.dll")) || n.starts_with("liboo2corelinux64.so")
+    (n.starts_with("oo2core_") && n.ends_with("_win64.dll")) || n.starts_with("liboo2corelinux64.so") || (n.starts_with("liboo2coremac64") && n.ends_with(".dylib"))
 }
 
 /// The library file with the highest version number among `dir`'s games (two levels deep).
@@ -39,16 +39,27 @@ fn search() -> Option<PathBuf> {
         return Some(p);
     }
     // Where it was found last time (searching every game folder takes a few seconds).
-    let memo = crate::platform::config_dir().map(|d| d.join("oodle_library.txt"));
+    let memo = memo();
     if let Some(p) = memo.as_ref().and_then(|m| std::fs::read_to_string(m).ok()).map(|s| PathBuf::from(s.trim())).filter(|p| p.is_file()) {
         return Some(p);
     }
     let found = search_games();
-    if let (Some(m), Some(f)) = (&memo, &found) {
-        let _ = std::fs::create_dir_all(m.parent().unwrap_or(m));
-        let _ = std::fs::write(m, f.to_string_lossy().as_bytes());
+    if let Some(f) = &found {
+        remember(f);
     }
     found
+}
+
+/// The file that keeps where the library was found.
+fn memo() -> Option<PathBuf> {
+    crate::platform::config_dir().map(|d| d.join("oodle_library.txt"))
+}
+
+fn remember(library: &Path) {
+    if let Some(m) = memo() {
+        let _ = std::fs::create_dir_all(m.parent().unwrap_or(&m));
+        let _ = std::fs::write(m, library.to_string_lossy().as_bytes());
+    }
 }
 
 fn search_games() -> Option<PathBuf> {
@@ -87,9 +98,43 @@ fn search_games() -> Option<PathBuf> {
     found.into_iter().next()
 }
 
+/// The library in use; `Some(None)` once it was looked for and not found. A loaded library stays
+/// loaded, so it is never given back.
+static LIB: Mutex<Option<Option<&'static Lib>>> = Mutex::new(None);
+
 fn lib() -> Option<&'static Lib> {
-    static L: OnceLock<Option<Lib>> = OnceLock::new();
-    L.get_or_init(load).as_ref()
+    *LIB.lock().unwrap_or_else(|e| e.into_inner()).get_or_insert_with(|| load().map(|l| &*Box::leak(Box::new(l))))
+}
+
+/// The name of the library's file, for a player who looks for it.
+pub const FILE_NAME: &str = if cfg!(target_os = "linux") {
+    "liboo2corelinux64.so.9"
+} else if cfg!(target_os = "macos") {
+    "liboo2coremac64.2.9.dylib"
+} else {
+    "oo2core_9_win64.dll"
+};
+
+/// Whether a library of the player's can be loaded on this kind of device.
+pub const CAN_LOAD: bool = !cfg!(any(target_arch = "wasm32", target_os = "android"));
+
+/// Uses the library the player picked from one of their games. Once it has opened a save, `keep`
+/// makes it the one for later launches too; `drop_choice` goes back to having none.
+pub fn choose(path: &Path) -> Result<(), &'static str> {
+    if !path.file_name().is_some_and(|n| names(&n.to_string_lossy())) {
+        return Err(crate::i18n::tr("That isn't the compression library. Its name has to start like the one shown."));
+    }
+    let Some(l) = open(path) else { return Err(crate::i18n::tr("That library can't be used on this computer. Pick the copy from another game.")) };
+    *LIB.lock().unwrap_or_else(|e| e.into_inner()) = Some(Some(Box::leak(Box::new(l))));
+    Ok(())
+}
+
+pub fn keep(path: &Path) {
+    remember(path);
+}
+
+pub fn drop_choice() {
+    *LIB.lock().unwrap_or_else(|e| e.into_inner()) = Some(None);
 }
 
 /// The browser version can't load a library from the user's games.
@@ -98,16 +143,25 @@ fn load() -> Option<Lib> {
     None
 }
 
+#[cfg(target_arch = "wasm32")]
+fn open(_: &Path) -> Option<Lib> {
+    None
+}
+
 #[cfg(not(target_arch = "wasm32"))]
 fn load() -> Option<Lib> {
-    let path = search()?;
+    open(&search()?)
+}
+
+#[cfg(not(target_arch = "wasm32"))]
+fn open(path: &Path) -> Option<Lib> {
     // SAFETY: loading the game's own Oodle library and looking up its two documented
     // entry points; their signatures are the published Oodle 2.x ones.
     unsafe {
-        let lib = libloading::Library::new(&path).ok()?;
+        let lib = libloading::Library::new(path).ok()?;
         let decompress = *lib.get::<Decompress>(b"OodleLZ_Decompress\0").ok()?;
         let compress = lib.get::<Compress>(b"OodleLZ_Compress\0").ok().map(|s| *s);
-        Some(Lib { _lib: lib, decompress, compress, path })
+        Some(Lib { _lib: lib, decompress, compress, path: path.to_path_buf() })
     }
 }
 

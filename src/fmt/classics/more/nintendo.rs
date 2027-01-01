@@ -167,7 +167,7 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, value: &str) -> Option<Result
     if kind != "network" {
         return None;
     }
-    let (Ok(v), Some(n)) = (value.parse::<u32>(), network(d)) else { return Some(Err("this must be a whole number".to_string())) };
+    let (Ok(v), Some(n)) = (value.parse::<u32>(), network(d)) else { return Some(Err(problem!(Whole).to_string())) };
     let at = at - NETWORK;
     // The game keeps the number again, mixed with one of its own that stays the same.
     let second = n.second + 2 * (at - n.money);

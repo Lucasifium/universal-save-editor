@@ -120,7 +120,7 @@ impl Backend for Back {
             What::Whole(most) => int_in(v, 0, i128::from(most), "This value").map(|_| ()),
             What::Standing => match v.as_f64() {
                 Some(f) if (-MOST..=MOST).contains(&f) => Ok(()),
-                _ => Err(format!("This value must be between -{MOST} and {MOST}")),
+                _ => Err(format!("this must be a number from -{MOST} to {MOST}")),
             },
         }
     }

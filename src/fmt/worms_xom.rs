@@ -144,16 +144,16 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn put(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (at, on) in changes {
-        let at: usize = at.parse().map_err(|_| "This value has no place in the save")?;
+        let at: usize = at.parse().map_err(|_| problem!(Lost, "This value has no place in the save"))?;
         let state = if on == "true" { UNLOCKED } else { LOCKED } as u32;
-        d.get_mut(at..at + 4).ok_or("This value has no place in the save")?.copy_from_slice(&state.to_le_bytes());
+        d.get_mut(at..at + 4).ok_or(problem!(Lost, "This value has no place in the save"))?.copy_from_slice(&state.to_le_bytes());
     }
     Ok(())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let file = File::new(d).ok_or("This is not a Worms save.")?;
-    let coins = file.number("WXFE.Shop.Balance").ok_or("This Worms save has no coins in it.")?;
+    let file = File::new(d).ok_or(problem!(OtherFile, "This is not a Worms save"))?;
+    let coins = file.number("WXFE.Shop.Balance").ok_or(problem!(Missing, "This Worms save has no coins in it"))?;
     let most = file.number("WXFE.Shop.MaxBalance").and_then(|at| u32_at(d, at));
     let mut b = Builder::new(d);
     b.ranged(&["Shop", "Coins"], coins, Kind::U32, 0, most.map_or(MOST_COINS, |n| n as i64));

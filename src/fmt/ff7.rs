@@ -127,12 +127,12 @@ fn change_lists(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), St
             d[at] = kind.1 as u8;
             continue;
         }
-        let (slot, id) = tag.split_once(':').and_then(|(s, i)| Some((s.parse::<usize>().ok()?, i.parse::<u16>().ok()?))).ok_or("not an item")?;
-        let count: u16 = count.parse().map_err(|_| "this must be a whole number")?;
+        let (slot, id) = tag.split_once(':').and_then(|(s, i)| Some((s.parse::<usize>().ok()?, i.parse::<u16>().ok()?))).ok_or(problem!(NotInGame))?;
+        let count: u16 = count.parse().map_err(|_| problem!(Whole))?;
         if count == 0 {
             continue;
         }
-        let free = (0..320).map(|k| slot + INVENTORY + 2 * k).find(|&at| d[at] == 0xFF && d[at + 1] == 0xFF).ok_or("The bag is full.")?;
+        let free = (0..320).map(|k| slot + INVENTORY + 2 * k).find(|&at| d[at] == 0xFF && d[at + 1] == 0xFF).ok_or(problem!(NoRoom))?;
         d[free..free + 2].copy_from_slice(&(id | count.min(99) << 9).to_le_bytes());
     }
     fix_checksums(d);
@@ -142,7 +142,7 @@ fn change_lists(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), St
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let card = looks_ps(d);
     if !card && !looks(d) {
-        return Err("not a Final Fantasy VII save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy VII save").into());
     }
     let mut b = Builder::new(d);
     for s in slots(d) {

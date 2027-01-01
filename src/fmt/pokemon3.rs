@@ -190,10 +190,10 @@ pub fn encode_text(s: &str, len: usize, orig: &[u8]) -> Result<Vec<u8>, String> 
         out.push(b as u8);
     }
     if out.len() > len {
-        return Err(format!("names can be at most {len} characters"));
+        return Err(format!("a name can have {len} letters at most"));
     }
     if out.is_empty() {
-        return Err("a name can't be empty".into());
+        return Err(problem!(Empty).into());
     }
     // Terminator, then the same filler the game used (0xFF or 0x00).
     let fill = if orig.iter().skip_while(|&&b| b != 0xFF).skip(1).all(|&b| b == 0xFF) { 0xFF } else { 0x00 };
@@ -596,7 +596,7 @@ fn default_name(species: &str) -> String {
 }
 
 fn as_str(v: &Value) -> Result<&str, String> {
-    v.as_str().ok_or_else(|| "expected text".into())
+    v.as_str().ok_or_else(|| problem!(Text).into())
 }
 
 fn num_at(view: &Value, ptr: &str) -> u32 {
@@ -652,12 +652,12 @@ impl Backend for Gen3Backend {
                 }
                 Field::Gender { addr } => l.write(&mut out, *addr, &[u8::from(as_str(v)? == "Girl")]),
                 Field::Bit { addr, bit } => {
-                    let on = v.as_bool().ok_or("expected true or false")?;
+                    let on = v.as_bool().ok_or(problem!(OnOff))?;
                     let cur = l.read(&out, *addr, 1)[0];
                     l.write(&mut out, *addr, &[if on { cur | 1 << bit } else { cur & !(1 << bit) }]);
                 }
                 Field::Dex { species } => {
-                    let state = STATES.iter().position(|s| v == s).ok_or("unknown state")?;
+                    let state = STATES.iter().position(|s| v == s).ok_or(problem!(NotInGame))?;
                     for list in 0..4 {
                         let (addr, bit) = (l.dex_byte(list, *species), (species - 1) % 8);
                         let cur = l.read(&out, addr, 1)[0];
@@ -666,7 +666,7 @@ impl Backend for Gen3Backend {
                     }
                 }
                 Field::Item { addr } => {
-                    let id = index_of(&t.items, as_str(v)?).ok_or("unknown item")? as u16;
+                    let id = index_of(&t.items, as_str(v)?).ok_or(problem!(NotInGame))? as u16;
                     l.write(&mut out, *addr, &id.to_le_bytes());
                 }
                 Field::Mon { mon, part } => {
@@ -675,7 +675,7 @@ impl Backend for Gen3Backend {
                     let int = |max: i128| int_in(v, 0, max, "This value").map(|n| n as u32);
                     match *part {
                         MonPart::Species => {
-                            let sp = index_of(&t.species, as_str(v)?).ok_or("unknown Pokémon")?;
+                            let sp = index_of(&t.species, as_str(v)?).ok_or(problem!(NotInGame))?;
                             md.set(G, 0, 2, sp as u32);
                             // The ability shown is re-read under the new species, so store its slot.
                             let shown = view.pointer(&self.mon_ptr(*mon, "Ability")).and_then(Value::as_str).unwrap_or("");
@@ -687,10 +687,10 @@ impl Backend for Gen3Backend {
                             let enc = encode_text(as_str(v)?, 10, &md.head[8..18])?;
                             md.head[8..18].copy_from_slice(&enc);
                         }
-                        MonPart::HeldItem => md.set(G, 2, 2, index_of(&t.items, as_str(v)?).ok_or("unknown item")? as u32),
+                        MonPart::HeldItem => md.set(G, 2, 2, index_of(&t.items, as_str(v)?).ok_or(problem!(NotInGame))? as u32),
                         MonPart::Experience => md.set(G, 4, 4, int(u32::MAX as i128)?),
                         MonPart::Friendship => md.set(G, 9, 1, int(255)?),
-                        MonPart::Move(i) => md.set(A, i * 2, 2, index_of(&t.moves, as_str(v)?).ok_or("unknown move")? as u32),
+                        MonPart::Move(i) => md.set(A, i * 2, 2, index_of(&t.moves, as_str(v)?).ok_or(problem!(NotInGame))? as u32),
                         MonPart::Pp(i) => md.set(A, 8 + i, 1, int(255)?),
                         MonPart::PpUps(i) => {
                             let w = md.get(G, 8, 1) & !(3 << (2 * i));
@@ -712,7 +712,7 @@ impl Backend for Gen3Backend {
                         }
                         MonPart::Ball => {
                             let want = as_str(v)?;
-                            let ball = BALLS.iter().position(|b| !b.is_empty() && *b == want).ok_or("unknown ball")? as u32;
+                            let ball = BALLS.iter().position(|b| !b.is_empty() && *b == want).ok_or(problem!(NotInGame))? as u32;
                             let w = md.get(M, 2, 2) & !(0xF << 11);
                             md.set(M, 2, 2, w | (ball << 11));
                         }
@@ -754,26 +754,26 @@ impl Backend for Gen3Backend {
         let t = tables();
         let known = |table: &[String], what: &str| -> Result<(), String> {
             let s = as_str(v)?;
-            index_of(table, s).map(|_| ()).ok_or_else(|| format!("there's no {what} called \u{201C}{s}\u{201D}"))
+            index_of(table, s).map(|_| ()).ok_or_else(|| problem!(NotInGame, fmt "there's no {what} called \u{201C}{s}\u{201D}"))
         };
         match &self.fields[leaf] {
             Field::Int { max, .. } => int_in(v, 0, *max as i128, "This value").map(|_| ()),
             Field::Text { len, .. } => encode_text(as_str(v)?, *len, &[]).map(|_| ()),
             Field::Gender { .. } => matches!(as_str(v)?, "Boy" | "Girl").then_some(()).ok_or_else(|| "choose Boy or Girl".into()),
-            Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".into()),
+            Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
             Field::Item { .. } => known(&t.items, "item"),
-            Field::Dex { .. } => STATES.iter().any(|s| v == s).then_some(()).ok_or_else(|| "unknown state".into()),
+            Field::Dex { .. } => STATES.iter().any(|s| v == s).then_some(()).ok_or_else(|| problem!(NotInGame).into()),
             Field::Mon { part, .. } => match part {
                 MonPart::Species => match index_of(&t.species, as_str(v)?) {
-                    Some(0) | None => Err(format!("there's no Pokémon called \u{201C}{}\u{201D}", as_str(v)?)),
+                    Some(0) | None => Err(problem!(NotInGame, fmt "there's no Pokémon called \u{201C}{}\u{201D}", as_str(v)?)),
                     Some(_) => Ok(()),
                 },
                 MonPart::Nickname => encode_text(as_str(v)?, 10, &[]).map(|_| ()),
                 MonPart::HeldItem => known(&t.items, "item"),
                 MonPart::Move(_) => known(&t.moves, "move"),
                 MonPart::Ability | MonPart::Ball => Ok(()),
-                MonPart::Nature => NATURES.contains(&as_str(v)?).then_some(()).ok_or_else(|| "unknown nature".into()),
-                MonPart::Shiny => v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".into()),
+                MonPart::Nature => NATURES.contains(&as_str(v)?).then_some(()).ok_or_else(|| problem!(NotInGame).into()),
+                MonPart::Shiny => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
                 MonPart::PpUps(_) => int_in(v, 0, 3, "PP Ups").map(|_| ()),
                 MonPart::Iv(_) => int_in(v, 0, 31, "IVs").map(|_| ()),
                 MonPart::Level => int_in(v, 1, 100, "Level").map(|_| ()),
@@ -944,9 +944,9 @@ fn mon_view(b: &mut Builder, l: &Layout, d: &[u8], addr: usize, party: bool, ptr
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Generation III Pokémon save".into());
+        return Err(problem!(OtherFile, "not a Generation III Pokémon save").into());
     }
-    let l = layout(d).ok_or("unrecognised Pokémon save")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "unrecognised Pokémon save"))?;
     let t = tables();
     let mut b = Builder::default();
     let mut root = Map::new();

@@ -61,17 +61,17 @@ impl Backend for Tropico {
         }
         let mut data = (*self.data).clone();
         for (i, v) in changes {
-            let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("expected a whole number")?;
+            let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or(problem!(Whole))?;
             data[self.at[*i]..self.at[*i] + 4].copy_from_slice(&n.to_le_bytes());
         }
-        let f = files(&self.file).ok_or("not a Tropico 3 save")?;
+        let f = files(&self.file).ok_or(problem!(OtherFile, "not a Tropico 3 save"))?;
         let packed = repack(&self.file[f.state.clone()], &self.data, &data)?;
         let mut out = [&self.file[..f.state.start], &packed, &self.file[f.state.end..]].concat();
         let moved = |n: usize| u32::try_from(n - f.state.end + f.state.start + packed.len()).map_err(|e| e.to_string());
         out[LIST..LIST + 4].copy_from_slice(&moved(f.list.start)?.to_le_bytes());
         for old in f.list.clone().step_by(8) {
             let here = old - f.state.end + f.state.start + packed.len();
-            let start = u32_at(&self.file, old).ok_or("the list of files is cut off")? as usize;
+            let start = u32_at(&self.file, old).ok_or(problem!(CutOff, "the list of files is cut off"))? as usize;
             if start == HEAD {
                 out[here + 4..here + 8].copy_from_slice(&(packed.len() as u32).to_le_bytes());
             } else if start >= f.state.end {
@@ -85,7 +85,7 @@ impl Backend for Tropico {
         let least = if leaf == 0 { -MOST } else { 0 };
         match v.as_i64() {
             Some(n) if (least..=MOST).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between {least} and {MOST}")),
+            _ => Err(format!("this must be a whole number from {least} to {MOST}")),
         }
     }
 

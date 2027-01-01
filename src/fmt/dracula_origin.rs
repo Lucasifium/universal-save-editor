@@ -119,8 +119,8 @@ fn shown(name: &str, given: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = unpack(d).ok_or("the save is cut short or damaged")?;
-    let bag = bag(&inner).ok_or("the inventory was not found in this save")?;
+    let inner = unpack(d).ok_or(problem!(CutOff))?;
+    let bag = bag(&inner).ok_or(problem!(Missing, "the inventory was not found in this save"))?;
     let mut b = Builder::new(&inner);
     for (name, given) in ITEMS {
         carried::offer(&mut b, &shown(name, given), bag.iter().any(|s| s.1 == *name), name.to_string());

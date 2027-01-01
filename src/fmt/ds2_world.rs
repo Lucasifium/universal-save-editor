@@ -112,7 +112,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let runs = runs(d);
-    let first = *runs.first().ok_or("no bonfires in this slot")?;
+    let first = *runs.first().ok_or(problem!(Missing, "no bonfires in this slot"))?;
     let rested = le32_or_0(d, first + RESTED + 4);
     let mut b = Builder::new(d);
     for (i, (id, name)) in BONFIRES.iter().enumerate() {

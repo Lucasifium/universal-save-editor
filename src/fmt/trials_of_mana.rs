@@ -84,7 +84,7 @@ impl Rules for Bag {
         }
         let most = if code.ends_with("NOSTRUM") { MOST_SERUM } else { MOST };
         if !(0..=most).contains(&n) {
-            return Err(format!("must be between 0 and {most}"));
+            return Err(format!("this must be a number from 0 to {most}"));
         }
         if n == 0 && in_ring(view, code).next().is_some() {
             return Err("This item is in the ring menu, so at least one has to stay".into());

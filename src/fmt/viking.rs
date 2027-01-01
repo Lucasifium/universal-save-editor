@@ -18,7 +18,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !matches!((u32_at(d, GOLD), u32_at(d, FOUND)), (Some(gold), Some(found)) if gold <= 0x7FFF_FFFF && found <= 0x7FFF_FFFF) {
-        return Err("no gold where it should be".into());
+        return Err(problem!(Layout, "no gold where it should be").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Gold"], GOLD, Kind::U32, 0, MOST);

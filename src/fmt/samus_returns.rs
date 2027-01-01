@@ -106,7 +106,7 @@ impl Items {
 }
 
 fn put(d: &mut Vec<u8>, key: u32, n: f32) -> Result<(), String> {
-    let items = items(d).ok_or("the save can't be read back")?;
+    let items = items(d).ok_or(problem!(Reread, "the save can't be read back"))?;
     if let Some((_, at)) = items.values.iter().find(|v| v.0 == key) {
         put32(d, *at, n.to_bits());
     } else {
@@ -124,14 +124,14 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         let n = match v.as_str() {
             "true" => 1,
             "false" => 0,
-            v => v.parse::<u16>().map_err(|_| "this must be a whole number")?,
+            v => v.parse::<u16>().map_err(|_| problem!(Whole))?,
         };
-        let key = tag.parse().map_err(|_| "this place is unknown")?;
+        let key = tag.parse().map_err(|_| problem!(Lost, "this place is unknown"))?;
         put(d, key, n.into())?;
         keys.push(key);
     }
     // Nobody carries more than the most they can.
-    let new = items(d).ok_or("the save can't be read back")?;
+    let new = items(d).ok_or(problem!(Reread, "the save can't be read back"))?;
     for (now, most, ..) in SUPPLIES.into_iter().filter(|s| keys.contains(&s.0) || keys.contains(&s.1)) {
         let most = new.number(d, most).unwrap_or(0);
         if new.number(d, now).unwrap_or(0) > most {

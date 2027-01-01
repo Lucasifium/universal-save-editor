@@ -553,7 +553,7 @@ impl Traits {
 
     /// The trait numbers to write for a new `trait_names` value.
     pub(super) fn numbers(&self, i: usize, v: &Value) -> Result<Vec<usize>, String> {
-        let want: Vec<&str> = v.as_str().ok_or("expected trait names separated by spaces")?.split_whitespace().collect();
+        let want: Vec<&str> = v.as_str().ok_or(problem!(Layout, "expected trait names separated by spaces"))?.split_whitespace().collect();
         if want.is_empty() {
             return Err("a character needs at least one trait".into());
         }
@@ -678,7 +678,7 @@ impl Lanes {
     /// The system ids of a `hyperlane_targets` value, checked: known systems, not the system
     /// itself, none twice.
     fn targets(&self, sys: usize, v: &Value) -> Result<Vec<u32>, String> {
-        let s = v.as_str().ok_or("expected system ids separated by spaces")?;
+        let s = v.as_str().ok_or(problem!(Layout, "expected system ids separated by spaces"))?;
         let mut out: Vec<u32> = vec![];
         for w in s.split_whitespace() {
             let id: u32 = w.parse().map_err(|_| format!("{w} is not a system id"))?;
@@ -773,12 +773,12 @@ impl PdxBackend {
         let text = match leaf.kind {
             Kind::Int => crate::tree::int_in(v, i64::MIN as i128, i64::MAX as i128, "This value")?.to_string(),
             Kind::Float { decimals } => {
-                let f = v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?;
+                let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
                 format!("{f:.prec$}", prec = decimals.max(1))
             }
-            Kind::Bool => (if v.as_bool().ok_or("tick or untick it")? { "yes" } else { "no" }).to_string(),
+            Kind::Bool => (if v.as_bool().ok_or(problem!(OnOff))? { "yes" } else { "no" }).to_string(),
             Kind::Quoted => {
-                let text = format!("\"{}\"", v.as_str().ok_or("expected text")?.replace('"', "\\\""));
+                let text = format!("\"{}\"", v.as_str().ok_or(problem!(Text))?.replace('"', "\\\""));
                 // A backslash takes the character after it along: the closing quote must not be it.
                 let mut at = 1;
                 let bytes = text.as_bytes();
@@ -807,15 +807,15 @@ impl PdxBackend {
                 return Ok(vec![]);
             }
             Kind::Traits(i) => self.traits.numbers(i, v)?.iter().map(usize::to_string).collect::<Vec<_>>().join(" "),
-            Kind::Name => bodies::literal_name(&self.data, self.utf8, leaf.start, v.as_str().ok_or("expected a name")?)?,
+            Kind::Name => bodies::literal_name(&self.data, self.utf8, leaf.start, v.as_str().ok_or(problem!(Layout, "expected a name"))?)?,
             Kind::Word => {
                 let s = match v {
                     Value::String(s) => s.clone(),
                     Value::Number(n) => n.to_string(),
-                    _ => return Err("expected a word".into()),
+                    _ => return Err(problem!(Layout, "expected a word").into()),
                 };
                 if s.is_empty() || s.bytes().any(|c| c.is_ascii_whitespace() || b"{}=\"#;<>".contains(&c)) {
-                    return Err("this value can't contain spaces, quotes or braces".into());
+                    return Err(problem!(Letters, "this value can't contain spaces, quotes or braces").into());
                 }
                 s
             }
@@ -880,8 +880,8 @@ impl Backend for PdxBackend {
         }
         out.extend_from_slice(&self.data[at..]);
         if let (Some((field, _)), true) = (self.meta, meta_delta != 0) {
-            let old = std::str::from_utf8(&out[field..field + 8]).ok().and_then(|h| i64::from_str_radix(h, 16).ok()).ok_or("the save's header can't be read")?;
-            let len = u32::try_from(old + meta_delta).map_err(|_| "the save's header can't be read")?;
+            let old = std::str::from_utf8(&out[field..field + 8]).ok().and_then(|h| i64::from_str_radix(h, 16).ok()).ok_or(problem!(Damaged, "the save's header can't be read"))?;
+            let len = u32::try_from(old + meta_delta).map_err(|_| problem!(Damaged, "the save's header can't be read"))?;
             out[field..field + 8].copy_from_slice(format!("{len:08x}").as_bytes());
         }
         Ok(out)
@@ -1036,7 +1036,7 @@ pub fn parse_with_meta(d: &[u8], side: &[u8]) -> Result<TreeDoc, String> {
         b.leaves.push(Leaf { start, end, kind: Kind::Traits(i) });
     });
     if view.as_object().is_none_or(|m| m.len() < 2) {
-        return Err("not a Paradox save".into());
+        return Err(problem!(OtherFile, "not a Paradox save").into());
     }
     if same_game {
         if let (Ok(beside), Value::Object(top)) = (parse(side), &mut view) {

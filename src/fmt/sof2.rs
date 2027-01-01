@@ -108,7 +108,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, text) = open(d).ok_or("What the player carries was not found in this Soldier of Fortune II save.")?;
+    let (_, text) = open(d).ok_or(problem!(NoPlayer, "What the player carries was not found in this Soldier of Fortune II save"))?;
     if number(&text, "mi_health") < 1 {
         return Err("This save was made before the player has anything. Open one from a later level.".into());
     }

@@ -203,7 +203,7 @@ pub fn pack(text: &[u8], label: &Label) -> Result<Vec<u8>, String> {
         return Ok(label.png.to_vec());
     }
     if text.len() > MOST_BYTES {
-        return Err("the save no longer fits in the picture".into());
+        return Err(problem!(WontFit, "the save no longer fits in the picture").into());
     }
     let broken = || "the picture can't be read again".to_string();
     let mut rows = pixels(&label.png).ok_or_else(broken)?;

@@ -86,16 +86,16 @@ fn encode(ty: Ty, v: &Value) -> Result<Vec<u8>, String> {
     let mut out = Vec::new();
     match ty {
         Ty::Float => {
-            let f = v.as_f64().ok_or("must be a number")?;
+            let f = v.as_f64().ok_or(problem!(Number))?;
             if !f.is_finite() {
-                return Err("must be a number".into());
+                return Err(problem!(Number).into());
             }
             out.push(2);
             out.extend_from_slice(&f.to_be_bytes());
         }
         Ty::Bool => {
             out.push(3);
-            out.push(u8::from(v.as_bool().ok_or("must be on/off")?));
+            out.push(u8::from(v.as_bool().ok_or(problem!(OnOff))?));
         }
         Ty::Int => {
             let n = int_in(v, i64::MIN as i128, i64::MAX as i128, "this number")? as i64;
@@ -103,7 +103,7 @@ fn encode(ty: Ty, v: &Value) -> Result<Vec<u8>, String> {
             put_varint(&mut out, zigzag(n));
         }
         Ty::Text => {
-            let s = v.as_str().ok_or("must be text")?;
+            let s = v.as_str().ok_or(problem!(Text))?;
             out.push(5);
             put_varint(&mut out, s.len() as u64);
             out.extend_from_slice(s.as_bytes());
@@ -172,7 +172,7 @@ struct Rd<'a> {
 
 impl Rd<'_> {
     fn byte(&mut self) -> Result<u8, String> {
-        let b = *self.d.get(self.p).ok_or("file ends early")?;
+        let b = *self.d.get(self.p).ok_or(problem!(CutOff))?;
         self.p += 1;
         Ok(b)
     }
@@ -182,20 +182,20 @@ impl Rd<'_> {
         for _ in 0..10 {
             let b = self.byte()?;
             if v >> 57 != 0 {
-                return Err("number too large".into());
+                return Err(problem!(OutOfRange).into());
             }
             v = (v << 7) | u64::from(b & 0x7f);
             if b & 0x80 == 0 {
                 return Ok(v);
             }
         }
-        Err("number too long".into())
+        Err(problem!(OutOfRange).into())
     }
 
     fn text(&mut self) -> Result<String, String> {
         let n = self.varint()? as usize;
-        let end = self.p.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("text runs past the end")?;
-        let s = std::str::from_utf8(&self.d[self.p..end]).map_err(|_| "text isn't UTF-8")?.to_string();
+        let end = self.p.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff, "text runs past the end"))?;
+        let s = std::str::from_utf8(&self.d[self.p..end]).map_err(|_| problem!(Encoding, "text isn't UTF-8"))?.to_string();
         self.p = end;
         Ok(s)
     }
@@ -208,7 +208,7 @@ impl Rd<'_> {
 
     fn value(&mut self, ptr: &str, depth: usize) -> Result<Value, String> {
         if depth > 256 {
-            return Err("nested too deeply".into());
+            return Err(problem!(Layout, "nested too deeply").into());
         }
         let start = self.p;
         Ok(match self.byte()? {
@@ -219,7 +219,7 @@ impl Rd<'_> {
                 Value::Null
             }
             2 => {
-                let b: [u8; 8] = self.d.get(self.p..self.p + 8).ok_or("file ends early")?.try_into().unwrap();
+                let b: [u8; 8] = self.d.get(self.p..self.p + 8).ok_or(problem!(CutOff))?.try_into().unwrap();
                 self.p += 8;
                 let f = f64::from_be_bytes(b);
                 if f.is_finite() {
@@ -244,7 +244,7 @@ impl Rd<'_> {
             6 => {
                 let n = self.varint()?;
                 if n as usize > self.d.len() - self.p {
-                    return Err("list longer than the file".into());
+                    return Err(problem!(CutOff, "list longer than the file").into());
                 }
                 let first = self.p;
                 let mut out = Vec::new();
@@ -259,7 +259,7 @@ impl Rd<'_> {
             7 => {
                 let n = self.varint()?;
                 if n as usize > self.d.len() - self.p {
-                    return Err("map longer than the file".into());
+                    return Err(problem!(CutOff, "map longer than the file").into());
                 }
                 let first = self.p;
                 let mut out = Map::new();
@@ -274,19 +274,19 @@ impl Rd<'_> {
                 }
                 Value::Object(out)
             }
-            t => return Err(format!("unknown value type {t} at byte {start}")),
+            t => return Err(problem!(Layout, fmt "unknown value type {t} at byte {start}")),
         })
     }
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Starbound file".into());
+        return Err(problem!(OtherFile, "not a Starbound file").into());
     }
     let mut r = Rd { d, p: MAGIC.len(), leaves: vec![], editable: HashMap::new(), empty: HashMap::new(), lists: HashMap::new() };
     let name = r.text()?;
     let version = if r.byte()? != 0 {
-        let b: [u8; 4] = d.get(r.p..r.p + 4).ok_or("file ends early")?.try_into().unwrap();
+        let b: [u8; 4] = d.get(r.p..r.p + 4).ok_or(problem!(CutOff))?.try_into().unwrap();
         r.p += 4;
         Some(i32::from_be_bytes(b))
     } else {
@@ -294,7 +294,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     let mut view = r.value("", 0)?;
     if r.p != d.len() {
-        return Err("data after the end of the value".into());
+        return Err(problem!(Damaged, "data after the end of the value").into());
     }
     let kind = match name.as_str() {
         "PlayerEntity" => KIND_PLAYER.to_string(),

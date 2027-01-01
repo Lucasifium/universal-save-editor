@@ -71,9 +71,9 @@ fn money(d: &[u8]) -> Option<(usize, Kind)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (at, kind) = money(d).ok_or("the player's camp was not found")?;
+    let (at, kind) = money(d).ok_or(problem!(Missing, "the player's camp was not found"))?;
     let mut b = Builder::new(d);
-    b.ranged(&["Money"], at, kind, 0, MOST).ok_or("the save ends early")?;
+    b.ranged(&["Money"], at, kind, 0, MOST).ok_or(problem!(CutOff))?;
     Ok(b.finish(KIND, Checksum::None))
 }
 

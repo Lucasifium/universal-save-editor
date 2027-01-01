@@ -58,7 +58,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (p, swapped) = plain(d).ok_or("not a Minish Cap save")?;
+    let (p, swapped) = plain(d).ok_or(problem!(OtherFile, "not a Minish Cap save"))?;
     let mut b = Builder::new(&p);
     b.info(&["Info", "Slots in use"], (0..3).filter(|&k| used(&p, k)).count());
     for k in (0..3).filter(|&k| used(&p, k)) {

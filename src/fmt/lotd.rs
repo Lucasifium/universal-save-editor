@@ -194,7 +194,7 @@ fn fill(d: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(),
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (misc, packs) = layout(d).ok_or("not a Legacy of the Duelist save")?;
+    let (misc, packs) = layout(d).ok_or(problem!(OtherFile, "not a Legacy of the Duelist save"))?;
     let p = Parts::of(d);
     let mut b = Builder::new(d);
     b.ranged(&["Duelist", "Duel points"], misc + 16, Kind::U64, 0, OPEN);

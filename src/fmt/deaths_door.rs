@@ -201,14 +201,14 @@ impl Adds {
 
 impl Additions for Adds {
     fn check(&self, _n: usize, v: &Value) -> Result<(), String> {
-        v.as_bool().map(|_| ()).ok_or_else(|| "must be on/off".into())
+        v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into())
     }
 
     fn write(&self, file: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut t = nrbf::parse(&file)?;
         let (set, numbers, counts) = self.plan(changes, &t.view);
         for (count, n) in counts {
-            let (i, now) = number(&t.view, count).ok_or("missing count")?;
+            let (i, now) = number(&t.view, count).ok_or(problem!(Lost, "missing count"))?;
             let sum = now.as_i64().unwrap_or(0) + n;
             t.set(&format!("/intKeys/{i}/value"), Value::from(sum))?;
         }

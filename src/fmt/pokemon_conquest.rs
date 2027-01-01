@@ -96,7 +96,7 @@ fn fix(d: &mut Vec<u8>, before: &[u8]) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (start, len) = newest(d).and_then(|at| block(d, at)).ok_or("no whole copy of this save")?;
+    let (start, len) = newest(d).and_then(|at| block(d, at)).ok_or(problem!(Missing, "no whole copy of this save"))?;
     let species = Choices::new(&SPECIES.split(' ').zip(0..).map(|(n, i)| (n.to_string(), i)).collect::<Vec<_>>());
     let names: Vec<&str> = NAMES.split(' ').collect();
     let first = start + WARRIORS * WARRIOR;

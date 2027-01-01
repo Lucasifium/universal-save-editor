@@ -114,8 +114,8 @@ fn missions<'a>(d: &[u8], all: &'a [Call]) -> impl Iterator<Item = (usize, &'a C
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let c = codes(d).ok_or("not an I.G.I. config.qvm")?;
-    let all = calls(d, c).ok_or("the script in this file can't be read")?;
+    let c = codes(d).ok_or(problem!(OtherFile, "not an I.G.I. config.qvm"))?;
+    let all = calls(d, c).ok_or(problem!(Damaged, "the script in this file can't be read"))?;
     let mut b = Builder::new(d);
     let first = std::ptr::eq(c, &OLD);
     for (i, call) in missions(d, &all) {

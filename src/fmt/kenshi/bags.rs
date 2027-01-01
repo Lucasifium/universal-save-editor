@@ -349,7 +349,7 @@ pub(super) fn finish(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result
                 graded.push(sid);
                 let r = by_sid(sid)?;
                 let base = r.string("base data sid").unwrap_or_default();
-                let g = weapon_grades(base).iter().find(|g| g.0 == pick).ok_or("Pick a grade from the list.")?;
+                let g = weapon_grades(base).iter().find(|g| g.0 == pick).ok_or(problem!(PickOne))?;
                 let level = r.int("level").ok_or(MOVED)?;
                 parts.push((level, level + 4, g.1.to_le_bytes().to_vec()));
                 for (name, new) in [("material sid", g.2), ("company sid", g.3)] {
@@ -360,7 +360,7 @@ pub(super) fn finish(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result
                 }
             }
             "new" if pick != NOTHING => {
-                let k = addable(pick).ok_or("Pick an item from the list.")?;
+                let k = addable(pick).ok_or(problem!(PickOne))?;
                 match add.iter_mut().find(|a| a.0 == sid) {
                     Some(a) => a.1.push(k),
                     None => add.push((sid, vec![k])),
@@ -394,7 +394,7 @@ pub(super) fn finish(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result
             let sizes: Vec<_> = picked.iter().map(|k| k.size).collect();
             let suffix = sid.split_once('-').map_or("", |s| s.1);
             for (k, spot) in picked.iter().zip(place((w, h), &taken, &sizes)) {
-                let spot = spot.ok_or_else(|| format!("There is no room left for {} in the backpack.", k.name))?;
+                let spot = spot.ok_or_else(|| problem!(NoRoom, fmt "There is no room left for {} in the backpack", k.name))?;
                 last = last.checked_add(1).ok_or(MOVED)?;
                 let id = format!("{last}-{suffix}");
                 if ids.contains_key(id.as_str()) {

@@ -49,7 +49,7 @@ impl Backend for Lax {
                 }
                 (Tok::Int | Tok::Float, Value::Number(n)) => n.to_string(),
                 (Tok::Bool, Value::Bool(b)) => b.to_string(),
-                _ => return Err("value of the wrong type".into()),
+                _ => return Err(problem!(Kind, "value of the wrong type").into()),
             };
             p.add(l.start, l.end, text.into_bytes());
         }
@@ -68,10 +68,10 @@ impl Backend for Lax {
         match (self.leaves[leaf].tok, v) {
             (Tok::Text(_), Value::String(_)) | (Tok::Bool, Value::Bool(_)) | (Tok::Float, Value::Number(_)) => Ok(()),
             (Tok::Int, Value::Number(n)) if n.is_i64() || n.is_u64() => Ok(()),
-            (Tok::Int, _) => Err("a whole number is needed here".into()),
-            (Tok::Float, _) => Err("a number is needed here".into()),
+            (Tok::Int, _) => Err(problem!(Whole).into()),
+            (Tok::Float, _) => Err(problem!(Number).into()),
             (Tok::Text(_), _) => Err("text is needed here".into()),
-            (Tok::Bool, _) => Err("true or false is needed here".into()),
+            (Tok::Bool, _) => Err(problem!(OnOff).into()),
         }
     }
 

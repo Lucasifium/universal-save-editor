@@ -338,9 +338,9 @@ fn within(b: &mut Builder, path: &[&str], at: usize, kind: Kind, most: i64) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Test Drive Unlimited 2 profile".into());
+        return Err(problem!(OtherFile, "Not a Test Drive Unlimited 2 profile").into());
     }
-    let (_, inner) = unpack(d).ok_or("This Test Drive Unlimited 2 profile is damaged")?;
+    let (_, inner) = unpack(d).ok_or(problem!(Damaged, "This Test Drive Unlimited 2 profile is damaged"))?;
     let bad = "This Test Drive Unlimited 2 profile has a layout that is not known";
     let (t, root) = Table::new(&inner).ok_or(bad)?;
     let mut b = Builder::new(&inner);

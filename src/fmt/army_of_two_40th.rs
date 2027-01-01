@@ -88,7 +88,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let inner = Some(d).filter(|d| looks(d)).and_then(settings);
-    let (p, at) = inner.and_then(|p| money(&p).map(|at| (p, at))).ok_or("This is not an Army of Two: The 40th Day save the editor knows.")?;
+    let (p, at) = inner.and_then(|p| money(&p).map(|at| (p, at))).ok_or(problem!(OtherFile, "This is not an Army of Two: The 40th Day save the editor knows"))?;
     let mut b = Builder::new(&p);
     b.big_endian = true;
     b.inside(d, put);

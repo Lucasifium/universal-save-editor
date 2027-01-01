@@ -52,7 +52,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (raw, layout) = open(d).ok_or("Not a Xuan-Yuan Sword 5 save.")?;
+    let (raw, layout) = open(d).ok_or(problem!(OtherFile, "Not a Xuan-Yuan Sword 5 save"))?;
     let mut b = Builder::new(&raw);
     b.inside(d, close);
     let seconds = le32_or_0(&raw, 0x10);

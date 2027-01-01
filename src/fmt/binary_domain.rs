@@ -45,7 +45,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Binary Domain save, or it is damaged.".into());
+        return Err(problem!(OtherFile, "This is not a Binary Domain save, or it is damaged").into());
     }
     let mut b = Builder::new(d);
     let act = std::str::from_utf8(&d[ACT..ACT + 5]).ok().and_then(|a| a.strip_prefix("act")?.parse::<u8>().ok());

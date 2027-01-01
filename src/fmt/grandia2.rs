@@ -17,7 +17,7 @@ const PARTY: [&str; 7] = ["Ryudo", "Elena", "Millenia", "Roan", "Tio", "Mareg", 
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Grandia II save".into());
+        return Err(problem!(OtherFile, "not a Grandia II save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Gold"], 0xa0, Kind::U32, 0, 9_999_999);

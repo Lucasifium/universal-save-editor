@@ -88,7 +88,7 @@ impl Backend for Parts {
         };
         if let (Some(most), Some(n)) = (most, v.as_f64()) {
             if !(0.0..=most).contains(&n) {
-                return Err(format!("Enter a number from 0 to {most}"));
+                return Err(format!("this must be a number from 0 to {most}"));
             }
         }
         doc.check(at, v)

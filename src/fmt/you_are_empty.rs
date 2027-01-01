@@ -65,9 +65,9 @@ fn weapons(d: &[u8]) -> Vec<(&'static str, usize, i64)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a You Are Empty save".into());
+        return Err(problem!(OtherFile, "not a You Are Empty save").into());
     }
-    let (health, armor) = player(d).ok_or("the player is missing from this save")?;
+    let (health, armor) = player(d).ok_or(problem!(NoPlayer, "the player is missing from this save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Health"], health, Kind::F32, 1, MOST_HEALTH);
     b.ranged(&["Player", "Armor"], armor, Kind::F32, 0, MOST_ARMOR);

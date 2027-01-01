@@ -157,7 +157,7 @@ pub(super) fn numbers(d: &[u8], key: &str, from: usize, to: usize) -> Vec<usize>
 
 /// `file` with `data` in place of `before`: only the blocks that differ are packed again.
 pub(super) fn repack(file: &[u8], before: &[u8], data: &[u8]) -> Result<Vec<u8>, String> {
-    let at = blocks(file).ok_or("not a packed save")?;
+    let at = blocks(file).ok_or(problem!(OtherFile, "not a packed save"))?;
     let mut out = file[..at[0]].to_vec();
     for (i, w) in at.windows(2).enumerate() {
         let here = i * BLOCK..((i + 1) * BLOCK).min(data.len());
@@ -189,11 +189,11 @@ impl Backend for Tropico {
         }
         let mut data = (*self.data).clone();
         for (i, v) in changes {
-            let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or("expected a whole number")?;
+            let n = v.as_i64().and_then(|n| i32::try_from(n).ok()).ok_or(problem!(Whole))?;
             data[self.at[*i]..self.at[*i] + 4].copy_from_slice(&n.to_le_bytes());
             if *i == 0 {
-                let (a, b, _) = menu(&self.data).ok_or("the load menu text is missing")?;
-                let text = new_menu(&self.data[a..b], n.into()).ok_or("this number is too long for the load menu text")?;
+                let (a, b, _) = menu(&self.data).ok_or(problem!(Lost, "the load menu text is missing"))?;
+                let text = new_menu(&self.data[a..b], n.into()).ok_or(problem!(OutOfRange))?;
                 data[a..b].copy_from_slice(&text);
             }
         }
@@ -203,7 +203,7 @@ impl Backend for Tropico {
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
             Some(n) if (0..=MOST).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {MOST}")),
+            _ => Err(format!("this must be a whole number from 0 to {MOST}")),
         }
     }
 
@@ -213,11 +213,11 @@ impl Backend for Tropico {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let data = unpack_all(d).ok_or("not a Tropico 4 save")?;
-    let (_, _, treasury) = menu(&data).ok_or("the load menu text is missing")?;
+    let data = unpack_all(d).ok_or(problem!(OtherFile, "not a Tropico 4 save"))?;
+    let (_, _, treasury) = menu(&data).ok_or(problem!(Missing, "the load menu text is missing"))?;
     let read = |at: usize| u32_at(&data, at).map(|n| i64::from(n as i32));
     let here: Vec<usize> = numbers(&data, "money", 0, data.len()).into_iter().filter(|at| read(*at) == Some(treasury)).collect();
-    let [money] = here[..] else { return Err("the treasury was not found".into()) };
+    let [money] = here[..] else { return Err(problem!(Missing, "the treasury was not found").into()) };
     let mut at = vec![money];
     let mut view = Map::new();
     let mut editable = HashMap::new();

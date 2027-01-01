@@ -78,9 +78,9 @@ const CASTLES: [(&str, usize, usize); 5] = [
 
 pub fn parse1(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks1(d) {
-        return Err("not a Mystical Ninja Starring Goemon save".into());
+        return Err(problem!(OtherFile, "not a Mystical Ninja Starring Goemon save").into());
     }
-    let (_, n) = mpk::take(d, is_goemon1, false).ok_or("no Goemon note")?;
+    let (_, n) = mpk::take(d, is_goemon1, false).ok_or(problem!(Missing, "no Goemon note"))?;
     let mut b = Builder::new(&n);
     b.inside(d, put1);
     b.big_endian = true;
@@ -197,7 +197,7 @@ pub fn looks2(d: &[u8]) -> bool {
 }
 
 pub fn parse2(d: &[u8]) -> Result<TreeDoc, String> {
-    let (code, n) = data2(d).ok_or("not a Goemon's Great Adventure save")?;
+    let (code, n) = data2(d).ok_or(problem!(OtherFile, "not a Goemon's Great Adventure save"))?;
     let mut b = Builder::new(&n);
     b.inside(d, put2);
     b.big_endian = true;

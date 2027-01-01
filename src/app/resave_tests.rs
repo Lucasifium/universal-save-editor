@@ -504,7 +504,7 @@ fn sweep(path: &Path, scratch: &Path, secs: u64, lines: &mut String) {
                 if which > 0 {
                     // A reason in words (worn, no room) is an answer; a range the screen offers and
                     // then refuses isn't.
-                    s.problem(if why.contains("between") { "LIMIT REFUSED" } else { "note: LIMIT REFUSED" }, format!("{what}: {why}"));
+                    s.problem(if why.contains("between") || crate::problem::range(why).is_some() { "LIMIT REFUSED" } else { "note: LIMIT REFUSED" }, format!("{what}: {why}"));
                 }
                 continue;
             }

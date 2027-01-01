@@ -408,7 +408,7 @@ impl Backend for CairnBackend {
         // The climber comes before the lists, so its place doesn't move.
         for (leaf, v) in changes {
             if let Field::Climber { at } = self.fields[*leaf] {
-                let i = CLIMBERS.iter().position(|c| Some(*c) == v.as_str()).ok_or("unknown climber")?;
+                let i = CLIMBERS.iter().position(|c| Some(*c) == v.as_str()).ok_or(problem!(NotInGame))?;
                 out[at..at + 4].copy_from_slice(&(i as u32 + 1).to_le_bytes());
             }
         }
@@ -418,14 +418,14 @@ impl Backend for CairnBackend {
             let mut next_uid = lists.lists.iter().flatten().map(|x| x.uid).max().unwrap_or(0);
             let mut added = 0;
             for (li, name) in LISTS.iter().enumerate() {
-                let rows = view.pointer(&format!("/{}", esc(name))).and_then(Value::as_object).ok_or("missing list")?;
+                let rows = view.pointer(&format!("/{}", esc(name))).and_then(Value::as_object).ok_or(problem!(Lost, "missing list"))?;
                 let mut new = Vec::new();
                 for (ri, row) in rows.values().enumerate() {
-                    let item = item_id(row.get("Item").and_then(Value::as_str).unwrap_or(NONE)).ok_or("unknown item")?;
+                    let item = item_id(row.get("Item").and_then(Value::as_str).unwrap_or(NONE)).ok_or(problem!(NotInGame))?;
                     if item == 0 {
                         continue;
                     }
-                    let content = item_id(row.get("Contents").and_then(Value::as_str).unwrap_or(NONE)).ok_or("unknown contents")?;
+                    let content = item_id(row.get("Contents").and_then(Value::as_str).unwrap_or(NONE)).ok_or(problem!(Lost, "unknown contents"))?;
                     let count = row.get("Count").and_then(Value::as_u64).unwrap_or(1).min(i32::MAX as u64) as u32;
                     let mut x = match self.lists.lists[li].get(ri) {
                         Some(old) => old.clone(),
@@ -459,7 +459,7 @@ impl Backend for CairnBackend {
             })
             .collect();
         if !touched.is_empty() {
-            let (Some(old), Some(now)) = (&self.boosts, find_boosts(&out, lists_end)) else { return Err("the buffs can't be found in this save".into()) };
+            let (Some(old), Some(now)) = (&self.boosts, find_boosts(&out, lists_end)) else { return Err(problem!(Lost, "the buffs can't be found in this save").into()) };
             let mut slots = now.slots.clone();
             for &i in &touched {
                 let base = format!("/Buffs/{}", esc(BUFFS[i]));
@@ -468,12 +468,12 @@ impl Backend for CairnBackend {
                     slots[i].clear();
                     continue;
                 }
-                let from = item_id(view.pointer(&format!("{base}/From")).and_then(Value::as_str).unwrap_or(NONE)).ok_or("unknown item")?;
+                let from = item_id(view.pointer(&format!("{base}/From")).and_then(Value::as_str).unwrap_or(NONE)).ok_or(problem!(NotInGame))?;
                 let amount = view.pointer(&format!("{base}/Strength")).and_then(Value::as_f64).unwrap_or(0.0) as f32;
                 let (item, level) = match (old.slots[i].first(), BUFF_DEFAULTS[i]) {
                     (Some(x), _) => (if from != 0 { from } else { x.item }, x.level),
                     (None, Some((it, _, lv))) => (if from != 0 { from } else { it }, lv),
-                    (None, None) => return Err(format!("{} can't be added: no item in the game gives it", BUFFS[i])),
+                    (None, None) => return Err(problem!(CantAdd, fmt "{} can't be added: no item in the game gives it", BUFFS[i])),
                 };
                 slots[i] = vec![Boost { flag: 1, item, amount, level, time: secs as f32, last: u8::from(level >= 2) }];
             }
@@ -496,28 +496,28 @@ impl Backend for CairnBackend {
             Field::Stat { .. } => int_in(v, 0, i32::MAX.into(), "This value").map(|_| ()),
             Field::Climber { .. } => CLIMBERS.contains(&v.as_str().unwrap_or("")).then_some(()).ok_or_else(|| "pick Aava or Marco".into()),
             Field::Item | Field::Content => {
-                let s = v.as_str().ok_or("expected text")?;
-                item_id(s).map(|_| ()).ok_or_else(|| format!("there's no item called \u{201C}{s}\u{201D}"))
+                let s = v.as_str().ok_or(problem!(Text))?;
+                item_id(s).map(|_| ()).ok_or_else(|| problem!(NotInGame, fmt "there's no item called \u{201C}{s}\u{201D}"))
             }
             Field::Count => int_in(v, 0, i32::MAX.into(), "Count").map(|_| ()),
             Field::BuffTime(i) => {
-                let t = v.as_f64().ok_or("expected a number")?;
+                let t = v.as_f64().ok_or(problem!(Number))?;
                 if !(0.0..=16_777_216.0).contains(&t) {
-                    return Err("Seconds left must be between 0 and 16777216".into());
+                    return Err("Seconds left: this must be a number from 0 to 16777216".into());
                 }
                 let empty = self.boosts.as_ref().is_none_or(|b| b.slots[i].is_empty());
                 if t > 0.0 && empty && BUFF_DEFAULTS[i].is_none() {
-                    return Err(format!("{} can't be added: no item in the game gives it", BUFFS[i]));
+                    return Err(problem!(CantAdd, fmt "{} can't be added: no item in the game gives it", BUFFS[i]));
                 }
                 Ok(())
             }
             Field::BuffFrom(_) => {
-                let s = v.as_str().ok_or("expected text")?;
-                item_id(s).map(|_| ()).ok_or_else(|| format!("there's no item called \u{201C}{s}\u{201D}"))
+                let s = v.as_str().ok_or(problem!(Text))?;
+                item_id(s).map(|_| ()).ok_or_else(|| problem!(NotInGame, fmt "there's no item called \u{201C}{s}\u{201D}"))
             }
             Field::BuffStrength(_) => {
-                let x = v.as_f64().ok_or("expected a number")?;
-                (0.0..=100.0).contains(&x).then_some(()).ok_or_else(|| "Strength must be between 0 and 100".into())
+                let x = v.as_f64().ok_or(problem!(Number))?;
+                (0.0..=100.0).contains(&x).then_some(()).ok_or_else(|| "Strength: this must be a number from 0 to 100".into())
             }
         }
     }
@@ -571,7 +571,7 @@ impl Backend for CairnBackend {
 
 /// A Cairn save as values: the run statistics, backpack, chalk pouch and piton belt.
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let lists = find_lists(d).ok_or("no backpack found in this save")?;
+    let lists = find_lists(d).ok_or(problem!(Missing, "no backpack found in this save"))?;
     let mut fields = Vec::new();
     let mut editable = HashMap::new();
     let mut rows = HashMap::new();

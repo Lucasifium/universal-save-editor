@@ -104,7 +104,7 @@ fn age(v: u16) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let es = flat_entries(d).ok_or("not a Sims 2 neighbourhood")?;
+    let es = flat_entries(d).ok_or(problem!(OtherFile, "not a Sims 2 neighbourhood"))?;
     let names: HashMap<u32, String> = es.iter().filter(|f| f.key[0] == STRS).filter_map(|f| Some((f.key[2], family_name(f.body)?))).collect();
     let mut b = Builder::new(d);
     let mut sims: HashMap<u32, Vec<&dbpf::Flat>> = HashMap::new();

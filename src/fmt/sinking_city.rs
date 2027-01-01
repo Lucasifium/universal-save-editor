@@ -39,9 +39,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a save of The Sinking City".into());
+        return Err(problem!(OtherFile, "not a save of The Sinking City").into());
     }
-    read(d).ok_or_else(|| "The Sinking City's bag could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "The Sinking City's bag could not be read").into())
 }
 
 /// The properties one of the game's managers packed into the save, and where what follows them starts and ends.

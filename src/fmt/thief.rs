@@ -130,7 +130,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         classes.entry(object).or_default().extend(names.get(&class));
     }
     let mut us = classes.iter().filter(|(object, of)| **object > 0 && of.contains(&&b"Garrett"[..])).map(|(object, _)| *object);
-    let (Some(garrett), None) = (us.next(), us.next()) else { return Err("Garrett isn't in this save.".into()) };
+    let (Some(garrett), None) = (us.next(), us.next()) else { return Err(problem!(Missing, "Garrett isn't in this save").into()) };
     let second = names.values().any(|n| *n == b"VineArrow");
 
     let mut b = Builder::new(d);

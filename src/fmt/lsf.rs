@@ -434,7 +434,7 @@ impl Writer {
         let e = a.idx * asz;
         let tl = u32::from_le_bytes(self.secs[2][e + 4..e + 8].try_into().unwrap());
         if (tl >> 6) as usize != a.len {
-            return Err("the attribute table doesn't match the value".into());
+            return Err(problem!(Damaged, "the attribute table doesn't match the value").into());
         }
         self.secs[2][e + 4..e + 8].copy_from_slice(&((tl & 0x3F) | (bytes.len() as u32) << 6).to_le_bytes());
         if self.v3 {

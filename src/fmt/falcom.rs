@@ -46,7 +46,7 @@ impl Rules for LevelExperience {
 
 pub fn parse_cs1(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_cs1(d) {
-        return Err("not a Trails of Cold Steel save".into());
+        return Err(problem!(OtherFile, "not a Trails of Cold Steel save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Mira"], 0x65814, Kind::U32, 0, open_to(99_999_999));

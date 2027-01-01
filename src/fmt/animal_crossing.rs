@@ -85,7 +85,7 @@ fn items() -> Choices {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an Animal Crossing save".to_string());
+        return Err(problem!(OtherFile, "not an Animal Crossing save").to_string());
     }
     let names: Vec<&str> = NAMES.lines().collect();
     let mut b = Builder::new(d);

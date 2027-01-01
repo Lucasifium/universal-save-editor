@@ -49470,9 +49470,6 @@ This is a Torchlight II character from an older version of the game (format 0x40
 Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
 = 霍格沃茨之遗：游戏数据库已在此打开（金币、经验、天赋点、物品栏）；按原样以未压缩方式写回。
 
-Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
-= 霍格沃茨之遗把金币、经验和物品栏保存在压缩数据库中。
-
 Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
 = 霍格沃茨之遗：游戏数据库已在此解包（金币、经验、天赋点、物品栏）；保存时用 Oodle 重新打包。
 
@@ -86699,3 +86696,204 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = 更多按钮
+
+this must be a number
+= 必须是数字
+
+this must be a whole number
+= 必须是整数
+
+this must be a number from {0} to {1}
+= 必须是 {0} 到 {1} 之间的数字
+
+this must be a whole number from {0} to {1}
+= 必须是 {0} 到 {1} 之间的整数
+
+this can be {0} at most
+= 最多为 {0}
+
+this must be {0} or more
+= 必须不小于 {0}
+
+this number is outside what the save can hold
+= 这个数字超出了存档能保存的范围
+
+this must be text
+= 必须是文本
+
+this text is too long for the save
+= 这段文本对存档来说太长
+
+a name can have {0} letters at most
+= 名称最多 {0} 个字符
+
+this text has letters or signs the save can't hold
+= 这段文本含有存档无法保存的字母或符号
+
+this can't be left empty
+= 此处不能留空
+
+this can only be on or off
+= 只能是开或关
+
+pick one from the list
+= 请从列表中选择一项
+
+the editor knows nothing by that name in this game. Pick one from the list
+= 编辑器在这款游戏中找不到这个名称。请从列表中选择一项
+
+this value can't be changed here
+= 此数值不能在这里更改
+
+this value has to stay the same kind of value
+= 此数值必须保持原来的类型
+
+this is in use. Take it off or put it away in the game first
+= 正在使用中。请先在游戏中卸下或收起
+
+this is already there. Change that one instead
+= 这里已经有了。请改动已有的那个
+
+this can't be added to this save
+= 无法添加到此存档
+
+this can't be removed here
+= 不能在这里移除
+
+this doesn't go in that place
+= 不能放在那个位置
+
+there is no room for this. Make some room in the game first
+= 没有空位了。请先在游戏中腾出位置
+
+this part of the save can't grow or shrink
+= 存档的这一部分大小不能改变
+
+the editor can't find where this value goes in the save. Open the file again and try once more
+= 编辑器找不到此数值在存档中的位置。请重新打开文件再试一次
+
+the changed save no longer fits in its file. Try a smaller change
+= 更改后的存档已放不进原文件。请尝试较小的改动
+
+the changed save didn't read back properly, so it wasn't used. Undo the last change and try again
+= 更改后的存档无法正确读回，因此没有采用。请撤销最后一次更改后再试
+
+the changed save couldn't be packed again
+= 更改后的存档无法重新打包
+
+the save can't be packed again without the compression library from one of your games
+= 没有你某款游戏中的压缩库，就无法重新打包存档
+
+the text isn't valid JSON
+= 文本不是有效的 JSON
+
+the save changed while it was open. Open it again
+= 存档在打开期间发生了变化。请重新打开
+
+this save is cut short or damaged. A backup or another slot may still open
+= 此存档被截断或已损坏。备份或其他存档位也许还能打开
+
+part of this save can't be read. A backup or another slot may still open
+= 此存档有一部分无法读取。备份或其他存档位也许还能打开
+
+this save's checksum is wrong, so it may be damaged. A backup or another slot may still open
+= 此存档的校验和不对，可能已损坏。备份或其他存档位也许还能打开
+
+this isn't the kind of save it looked like. Check that you picked the right file
+= 这不是它看起来的那种存档。请检查是否选对了文件
+
+this save is from a version of the game the editor doesn't know
+= 此存档来自编辑器不认识的游戏版本
+
+this save is laid out in a way the editor doesn't know
+= 此存档的结构是编辑器不认识的
+
+this save needs the compression library from one of your games
+= 此存档需要你某款游戏中的压缩库
+
+the packed data in this save can't be unpacked. A backup or another slot may still open
+= 此存档中打包的数据无法解包。备份或其他存档位也许还能打开
+
+this save couldn't be decrypted. Open it from its own folder, under the name the game gave it
+= 此存档无法解密。请从它原来的文件夹中打开，并保留游戏给它的文件名
+
+some of the text in this save can't be read
+= 此存档中有些文本无法读取
+
+no player was found in this save. Play a little further, save and open it again
+= 在此存档中没有找到玩家。请再玩一会儿，保存后重新打开
+
+something the editor looks for isn't in this save. A save from later in the game may have it
+= 此存档中没有编辑器要找的内容。游戏进度更靠后的存档里也许有
+
+there is nothing to change in this save yet. A save from later in the game may have more
+= 此存档中还没有可以更改的内容。游戏进度更靠后的存档里也许会更多
+
+this save is too big to open here
+= 此存档太大，无法在这里打开
+
+Details: {0}
+= 详细信息：{0}
+
+This file couldn't be read as a {0} save.
+= 此文件无法作为 {0} 的存档读取。
+
+This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.
+= 此文件无法作为 {0} 的存档读取。它可能已损坏，可能是游戏放在那里的其他文件，也可能来自编辑器不认识的游戏版本。数值搜索仍可找到你知道的数字。
+
+This save needs a file from one of your games
+= 此存档需要你某款游戏中的一个文件
+
+The save is packed with a compression library that this program doesn't include, and no copy was found on this computer.
+= 此存档用本程序不包含的压缩库打包，这台电脑上也没有找到。
+
+Many games install it in their own folder or in one below it. The file is called {0}, and the number in the name can be different. Choose the copy from a game you have installed.
+= 许多游戏会把它装在自己的文件夹或其子文件夹里。文件名为 {0}，其中的数字可能不同。请选择你已安装的游戏中的那一份。
+
+The save hasn't been changed.
+= 存档没有被更改。
+
+Choose the file
+= 选择文件
+
+Choose the file…
+= 选择文件…
+
+Open in the value editor anyway
+= 仍在数值编辑器中打开
+
+Shows the file's bytes as they are. What is packed inside can't be read there.
+= 按原样显示文件的字节。其中打包的内容在那里无法读取。
+
+This save needs {0}
+= 此存档需要 {0}
+
+The game writes {0} together with this save and can't open one without the other. It isn't beside the save, or it belongs to another one.
+= 游戏会把 {0} 和此存档一起写入，缺一个就打不开另一个。它不在存档旁边，或者属于另一个存档。
+
+You find {0} in the folder this save came from. Copy it from there as well, then choose it here.
+= {0} 就在此存档原来所在的文件夹里。请把它也复制出来，然后在这里选择。
+
+That isn't the compression library. Its name has to start like the one shown.
+= 这不是压缩库。它的文件名开头必须与显示的相同。
+
+That library can't be used on this computer. Pick the copy from another game.
+= 该库无法在这台电脑上使用。请选择另一款游戏中的那一份。
+
+{0} doesn't open this save. Pick the {1} that was in the same folder as the save.
+= {0} 打不开此存档。请选择与存档在同一文件夹中的 {1}。
+
+That library can't unpack this save. Pick the copy from another game.
+= 该库无法解压此存档。请选择另一款游戏中的副本。
+
+This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.
+= 此存档使用游戏自带的数据压缩，但在这台电脑上没有找到该游戏。请在安装了该游戏的电脑上打开存档。
+
+The save is packed with data that is part of the game, and the game wasn't found on this computer.
+= 存档使用游戏自带的数据压缩，但在这台电脑上没有找到该游戏。
+
+If the game is installed, choose {0} in its folder. The file is only read, never changed.
+= 如果已安装该游戏，请在其文件夹中选择 {0}。该文件只会被读取，不会被修改。
+
+{0} doesn't open this save. Pick {1} from the folder of the game that wrote it.
+= {0} 无法打开此存档。请从写入该存档的游戏的文件夹中选择 {1}。

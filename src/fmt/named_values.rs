@@ -100,7 +100,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (b, kind) = if starts_midnight(d) { (midnight(d), MIDNIGHT) } else { (dragon(d), DRAGON) };
-    let b = b.ok_or("the list of values could not be read")?;
+    let b = b.ok_or(problem!(Damaged, "the list of values could not be read"))?;
     Ok(b.finish(kind, Checksum::None))
 }
 

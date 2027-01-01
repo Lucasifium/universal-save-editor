@@ -66,7 +66,7 @@ fn records(d: &[u8]) -> Vec<(usize, &str)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Freedom Force save".into());
+        return Err(problem!(OtherFile, "not a Freedom Force save").into());
     }
     let all = records(d);
     let mut b = Builder::new(d);
@@ -100,7 +100,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if heroes == 0 {
-        return Err("no heroes in this save".into());
+        return Err(problem!(NoPlayer, "no heroes in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

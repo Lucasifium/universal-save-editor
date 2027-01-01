@@ -116,7 +116,7 @@ impl Backend for Lines {
         let mut text = (*self.text).clone();
         let mut todo = vec![];
         for (leaf, v) in changes {
-            let n = v.as_i64().ok_or("expected a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             let place = &self.places[*leaf];
             match (place.fresh, n) {
                 (true, 1) => {}
@@ -138,7 +138,7 @@ impl Backend for Lines {
         let Place { least, most, .. } = self.places[leaf];
         match v.as_i64() {
             Some(n) if (least..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between {least} and {most}")),
+            _ => Err(format!("this must be a whole number from {least} to {most}")),
         }
     }
 
@@ -174,7 +174,7 @@ impl Shown {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Wind Fantasy 3 save file.".into());
+        return Err(problem!(OtherFile, "Not a Wind Fantasy 3 save file").into());
     }
     let text = clear(&d[HEAD..]);
     let mut s = Shown::default();

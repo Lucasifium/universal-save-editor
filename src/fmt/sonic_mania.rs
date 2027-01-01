@@ -53,7 +53,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Sonic Mania save".into());
+        return Err(problem!(OtherFile, "not a Sonic Mania save").into());
     }
     let mut b = Builder::new(d);
     for (name, o) in SLOTS {

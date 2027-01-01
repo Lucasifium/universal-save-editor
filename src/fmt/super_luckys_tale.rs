@@ -27,7 +27,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no coins in this save yet".into());
+        return Err(problem!(Missing, "no coins in this save yet").into());
     }
     // Only the second game has outfits in two pieces.
     let new = memchr::memmem::find(d, b"\x0EAdventure_Head").is_some();

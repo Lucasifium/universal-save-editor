@@ -24,7 +24,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = gold(d).ok_or("not a Pirates! save")?;
+    let at = gold(d).ok_or(problem!(OtherFile, "not a Pirates! save"))?;
     let mut b = Builder::new(d);
     let title: String = d[TITLE..at - GOLD - 1].iter().map(|c| if c.is_ascii() { *c as char } else { '?' }).collect();
     let (who, rank) = title.split_once('\r').unwrap_or((&title, ""));
@@ -35,10 +35,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
-    let at = gold(d).ok_or("not a Pirates! save")?;
+    let at = gold(d).ok_or(problem!(OtherFile, "not a Pirates! save"))?;
     for (_, v) in changes {
-        let n: i64 = v.parse().map_err(|_| "this must be a whole number")?;
-        let tens = u16::try_from(n / UNIT).map_err(|_| "this must be a whole number")?;
+        let n: i64 = v.parse().map_err(|_| problem!(Whole))?;
+        let tens = u16::try_from(n / UNIT).map_err(|_| problem!(Whole))?;
         d[at..at + 2].copy_from_slice(&tens.to_be_bytes());
     }
     Ok(())

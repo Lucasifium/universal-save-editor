@@ -121,7 +121,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
         d[at..at + 2].copy_from_slice(&id.to_be_bytes());
     }
     for (at, n) in of("u:") {
-        d[at + 2] = n.parse().map_err(|_| "this must be a whole number")?;
+        d[at + 2] = n.parse().map_err(|_| problem!(Whole))?;
     }
     for (at, _) in of("i:").chain(of("u:")) {
         if u16_at(d, at) == 0 {
@@ -132,7 +132,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     // There is no experience to gain at the last level.
     for (at, level) in of("l:") {
-        d[at] = level.parse().map_err(|_| "this must be a whole number")?;
+        d[at] = level.parse().map_err(|_| problem!(Whole))?;
         if d[at] == LAST_LEVEL {
             d[at + 1] = 255;
         } else if d[at + 1] == 255 {
@@ -147,7 +147,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Path of Radiance save".into());
+        return Err(problem!(OtherFile, "not a Path of Radiance save").into());
     }
     let t = tables();
     let mut b = Builder::new(d);

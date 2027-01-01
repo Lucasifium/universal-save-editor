@@ -45,27 +45,27 @@ struct Cur<'a> {
 
 impl Cur<'_> {
     fn u8(&mut self) -> Result<u8, String> {
-        let v = *self.d.get(self.i).ok_or("truncated save")?;
+        let v = *self.d.get(self.i).ok_or(problem!(CutOff))?;
         self.i += 1;
         Ok(v)
     }
     fn u16(&mut self) -> Result<u16, String> {
-        let b = self.d.get(self.i..self.i + 2).ok_or("truncated save")?;
+        let b = self.d.get(self.i..self.i + 2).ok_or(problem!(CutOff))?;
         self.i += 2;
         Ok(u16::from_le_bytes([b[0], b[1]]))
     }
     fn u32(&mut self) -> Result<u32, String> {
-        let b = self.d.get(self.i..self.i + 4).ok_or("truncated save")?;
+        let b = self.d.get(self.i..self.i + 4).ok_or(problem!(CutOff))?;
         self.i += 4;
         Ok(u32::from_le_bytes([b[0], b[1], b[2], b[3]]))
     }
     fn skip(&mut self, n: usize) -> Result<(), String> {
-        self.i = self.i.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("truncated save")?;
+        self.i = self.i.checked_add(n).filter(|&e| e <= self.d.len()).ok_or(problem!(CutOff))?;
         Ok(())
     }
     fn text(&mut self) -> Result<String, String> {
         let n = self.u8()? as usize;
-        let b = self.d.get(self.i..self.i + n).ok_or("truncated save")?;
+        let b = self.d.get(self.i..self.i + n).ok_or(problem!(CutOff))?;
         self.i += n;
         let b = &b[..b.iter().position(|&c| c == 0).unwrap_or(b.len())];
         Ok(super::bethesda_legacy_text(b))
@@ -99,12 +99,12 @@ struct Layout {
 
 fn layout(d: &[u8]) -> Result<Layout, String> {
     if !looks(d) {
-        return Err("not an Oblivion save".into());
+        return Err(problem!(OtherFile, "not an Oblivion save").into());
     }
     let mut c = Cur { d, i: 30 };
     let _header_version = c.u32()?;
     let header_size = c.u32()? as usize;
-    let header_end = 38usize.checked_add(header_size).ok_or("bad header")?;
+    let header_end = 38usize.checked_add(header_size).ok_or(problem!(Damaged, "bad header"))?;
     c.u32()?; // save number
     let name = c.text()?;
     let level_at = c.i;
@@ -115,7 +115,7 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
     let mut plugin_names = Vec::with_capacity(plugins);
     for _ in 0..plugins {
         let n = c.u8()? as usize;
-        let b = d.get(c.i..c.i + n).ok_or("truncated save")?;
+        let b = d.get(c.i..c.i + n).ok_or(problem!(CutOff))?;
         plugin_names.push(String::from_utf8_lossy(b).into_owned());
         c.skip(n)?;
     }
@@ -132,9 +132,9 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
     for _ in 0..created {
         c.skip(4)?;
         let size = c.u32()? as usize;
-        let form = d.get(c.i + 4..c.i + 8).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]])).ok_or("truncated save")?;
+        let form = d.get(c.i + 4..c.i + 8).map(|b| u32::from_le_bytes([b[0], b[1], b[2], b[3]])).ok_or(problem!(CutOff))?;
         let start = c.i + 12;
-        let body = start.checked_add(size).and_then(|end| d.get(start..end)).ok_or("truncated save")?;
+        let body = start.checked_add(size).and_then(|end| d.get(start..end)).ok_or(problem!(CutOff))?;
         if let Some(name) = full_name(body) {
             made.insert(form, name);
         }
@@ -169,7 +169,7 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
             _ => {}
         }
     }
-    let npc = npc.ok_or("the save has no player record")?;
+    let npc = npc.ok_or(problem!(NoPlayer, "the save has no player record"))?;
     let tmp = c.u32()? as usize;
     c.skip(tmp)?;
     let ids_at = c.i;
@@ -208,12 +208,12 @@ fn npc_parts(d: &[u8], npc: &Change) -> Result<Npc, String> {
         a
     });
     if f & 1 << 6 != 0 {
-        let n = d.get(p..p + 2).map(|b| u16::from_le_bytes([b[0], b[1]])).ok_or("truncated record")? as usize;
+        let n = d.get(p..p + 2).map(|b| u16::from_le_bytes([b[0], b[1]])).ok_or(problem!(CutOff, "truncated record"))? as usize;
         p += 2 + 5 * n;
     }
     if f & 1 << 5 != 0 {
         spells = Some(p);
-        let n = d.get(p..p + 2).map(|b| u16::from_le_bytes([b[0], b[1]])).ok_or("truncated record")? as usize;
+        let n = d.get(p..p + 2).map(|b| u16::from_le_bytes([b[0], b[1]])).ok_or(problem!(CutOff, "truncated record"))? as usize;
         p += 2 + 4 * n;
     }
     if f & 1 << 8 != 0 {
@@ -225,11 +225,11 @@ fn npc_parts(d: &[u8], npc: &Change) -> Result<Npc, String> {
         a
     });
     if f & 1 << 28 != 0 {
-        let n = d.get(p..p + 2).map(|b| u16::from_le_bytes([b[0], b[1]])).ok_or("truncated record")? as usize;
+        let n = d.get(p..p + 2).map(|b| u16::from_le_bytes([b[0], b[1]])).ok_or(problem!(CutOff, "truncated record"))? as usize;
         p += 2 + 5 * n;
     }
     if f & 1 << 7 != 0 {
-        p += 1 + *d.get(p).ok_or("truncated record")? as usize;
+        p += 1 + *d.get(p).ok_or(problem!(CutOff, "truncated record"))? as usize;
     }
     let skills = (f & 1 << 9 != 0).then_some(p);
     if let Some(s) = skills {
@@ -240,7 +240,7 @@ fn npc_parts(d: &[u8], npc: &Change) -> Result<Npc, String> {
         p += 4;
     }
     if p != npc.at + npc.len {
-        return Err("the player record has an unexpected layout".into());
+        return Err(problem!(Layout, "the player record has an unexpected layout").into());
     }
     Ok(Npc { attrs, acbs, spells, health, skills })
 }
@@ -317,7 +317,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         list_spells(&mut b, &spell_forms(d, at, ids), made, add);
     }
     if b.is_empty() {
-        return Err("nothing to edit in this save".into());
+        return Err(problem!(Nothing, "nothing to edit in this save").into());
     }
     if remastered {
         let note = crate::i18n::tx("Level, gold, attributes, skills, the health gained by levelling and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.");
@@ -606,7 +606,7 @@ fn add_chosen(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), St
     let (mut items, mut spells, mut new_ids) = (vec![], vec![], vec![]);
     for (tag, v) in chosen {
         let id = tag.get(1..).and_then(|t| u32::from_str_radix(t, 16).ok()).ok_or("not a form id")?;
-        let count = if tag.starts_with('I') { v.parse::<i32>().map_err(|_| "expected a whole number")? } else { i32::from(v == "true") };
+        let count = if tag.starts_with('I') { v.parse::<i32>().map_err(|_| problem!(Whole))? } else { i32::from(v == "true") };
         if count <= 0 {
             continue;
         }
@@ -632,18 +632,18 @@ fn add_chosen(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), St
         Ok(())
     };
     if !items.is_empty() {
-        let pl = l.player.as_ref().ok_or("the save has no player record")?;
-        let bag = inventory(out, pl).ok_or("the inventory no longer reads")?;
+        let pl = l.player.as_ref().ok_or(problem!(NoPlayer, "the save has no player record"))?;
+        let bag = inventory(out, pl).ok_or(problem!(Reread, "the inventory no longer reads"))?;
         let bytes = items.iter().flatten().flat_map(|v| v.to_le_bytes()).collect();
         grow(out, pl, bag.count_at, items.len(), bag.end, bytes)?;
     }
     if !spells.is_empty() {
-        let at = npc_parts(out, &l.npc)?.spells.ok_or("the save has no spell list")?;
-        let end = at + 2 + 4 * u16_at(out, at).ok_or("truncated record")? as usize;
+        let at = npc_parts(out, &l.npc)?.spells.ok_or(problem!(Lost, "the save has no spell list"))?;
+        let end = at + 2 + 4 * u16_at(out, at).ok_or(problem!(CutOff, "truncated record"))? as usize;
         grow(out, &l.npc, at, spells.len(), end, spells.iter().flat_map(|v| v.to_le_bytes()).collect())?;
     }
     let moved: usize = parts.iter().map(|p| p.1.len()).sum();
-    let ids_at = u32::try_from(l.ids_at + moved).map_err(|_| "the save is too big")?;
+    let ids_at = u32::try_from(l.ids_at + moved).map_err(|_| problem!(WontFit))?;
     out[l.ids_offset_at..l.ids_offset_at + 4].copy_from_slice(&ids_at.to_le_bytes());
     if !new_ids.is_empty() {
         let count = (l.ids.len() + new_ids.len()) as u32;

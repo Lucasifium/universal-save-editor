@@ -49,7 +49,7 @@ fn variables(d: &[u8]) -> HashMap<String, usize> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an Alpha Protocol save".into());
+        return Err(problem!(OtherFile, "not an Alpha Protocol save").into());
     }
     let vars = variables(d);
     let mut b = Builder::new(d);

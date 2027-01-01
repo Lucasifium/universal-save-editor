@@ -34,7 +34,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Shadowgrounds: Survivor save.".into());
+        return Err(problem!(OtherFile, "This is not a Shadowgrounds: Survivor save").into());
     }
     let mut t = TextValues::new(d);
     for (name, id, weapons) in SURVIVORS {

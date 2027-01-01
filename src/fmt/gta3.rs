@@ -222,7 +222,7 @@ fn weapons_fit(d: &[u8], at: usize, size: usize, l: &Layout) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Places { l, player: p, stats: s, weapons, health } = places(d).ok_or("not a GTA III or Vice City save")?;
+    let Places { l, player: p, stats: s, weapons, health } = places(d).ok_or(problem!(OtherFile, "not a GTA III or Vice City save"))?;
     let mut b = Builder::new(d);
     let g = "Player";
     b.ranged(&[g, "Money"], p, Kind::I32, -99_999_999, 99_999_999);

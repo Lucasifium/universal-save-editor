@@ -28,7 +28,7 @@ pub fn looks_touryst(d: &[u8]) -> bool {
 
 pub fn parse_touryst(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_touryst(d) {
-        return Err("not a save of The Touryst".into());
+        return Err(problem!(OtherFile, "not a save of The Touryst").into());
     }
     let mut t = TextValues::new(d);
     t.whole(&["Player", tx("Coins")], between(d, 0, "\"numCoins\":", b','), 0, OPEN);
@@ -60,7 +60,7 @@ pub fn looks_tmnt(d: &[u8]) -> bool {
 }
 
 pub fn parse_tmnt(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = turtles(d).ok_or("not a TMNT: Shredder's Revenge save")?;
+    let all = turtles(d).ok_or(problem!(OtherFile, "not a TMNT: Shredder's Revenge save"))?;
     let mut b = Builder::new(d);
     for (at, (_, name)) in all.into_iter().zip(TURTLES) {
         b.ranged(&["Characters", name, tx("Power level")], at + 8, Kind::U32, 0, 10);
@@ -81,7 +81,7 @@ pub fn looks_voez(d: &[u8]) -> bool {
 }
 
 pub fn parse_voez(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = voez_keys(d).ok_or("not a VOEZ save")?;
+    let at = voez_keys(d).ok_or(problem!(OtherFile, "not a VOEZ save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Player", tx("Keys")], at, Kind::U32, 0, OPEN);
     Ok(b.finish(VOEZ, Checksum::None))
@@ -119,7 +119,7 @@ pub fn looks_wulverblade(d: &[u8]) -> bool {
 }
 
 pub fn parse_wulverblade(d: &[u8]) -> Result<TreeDoc, String> {
-    let mut all = wulverblade(d).filter(|v| !v.is_empty()).ok_or("not a Wulverblade save")?;
+    let mut all = wulverblade(d).filter(|v| !v.is_empty()).ok_or(problem!(OtherFile, "not a Wulverblade save"))?;
     all.sort_unstable();
     let title = |s: &str| {
         let words = s.split('_').filter(|w| !w.is_empty()).map(|w| format!("{}{}", w[..1].to_uppercase(), &w[1..]));
@@ -158,7 +158,7 @@ pub fn looks_tangledeep(d: &[u8]) -> bool {
 }
 
 pub fn parse_tangledeep(d: &[u8]) -> Result<TreeDoc, String> {
-    let raw = tangledeep(d).ok_or("not a Tangledeep save")?;
+    let raw = tangledeep(d).ok_or(problem!(OtherFile, "not a Tangledeep save"))?;
     let mut t = TextValues::new(raw);
     t.inside(d, |file, text| {
         let Some(end) = memchr::memmem::rfind(text, b"</DOCUMENT>").map(|i| i + 11) else { return vec![] };

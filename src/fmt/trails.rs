@@ -189,7 +189,7 @@ fn fix(d: &mut Vec<u8>) {
 
 /// Items the bag has never held, which also get the mark for a known item, and the alignment points.
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let g = GAMES.iter().find(|g| g.size == d.len()).ok_or("This value is out of range")?;
+    let g = GAMES.iter().find(|g| g.size == d.len()).ok_or(problem!(OutOfRange))?;
     let daybreak = g.kind == DAYBREAK;
     let mut give = |id: usize, n: u16| {
         let at = g.items + id * 4;
@@ -202,10 +202,10 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     };
     let mut points = vec![];
     for (tag, n) in chosen {
-        let n: u16 = n.parse().map_err(|_| "This value is out of range")?;
+        let n: u16 = n.parse().map_err(|_| problem!(OutOfRange))?;
         match tag.strip_prefix('L') {
-            Some(i) => points.push((i.parse::<usize>().map_err(|_| "This value is out of range")?, n)),
-            None if n > 0 => give(tag.parse().map_err(|_| "This item isn't in the save")?, n),
+            Some(i) => points.push((i.parse::<usize>().map_err(|_| problem!(OutOfRange))?, n)),
+            None if n > 0 => give(tag.parse().map_err(|_| problem!(Lost, "This item isn't in the save"))?, n),
             None => {}
         }
     }
@@ -225,7 +225,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let inner = unpack_2nd(file);
     let d = inner.as_deref().unwrap_or(file);
-    let g = game(d).ok_or("not a save of a Trails game of this engine")?;
+    let g = game(d).ok_or(problem!(OtherFile, "not a save of a Trails game of this engine"))?;
     let daybreak = g.kind == DAYBREAK;
     let mut b = Builder::new(d);
     if inner.is_some() {

@@ -67,7 +67,7 @@ fn item_name(id: &str) -> Option<String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let hero = hero(d).ok_or("not a The Last Hero of Nostalgaia save")?;
+    let hero = hero(d).ok_or(problem!(OtherFile, "not a The Last Hero of Nostalgaia save"))?;
     let mut t = TextValues::new(d);
     if let Some(at) = number(d, &hero, "name", 1) {
         t.show(&["Hero", "Name"], String::from_utf8_lossy(&d[at]).trim_matches('"'));

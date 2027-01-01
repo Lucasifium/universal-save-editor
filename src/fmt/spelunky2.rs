@@ -94,7 +94,7 @@ fn checksum(d: &[u8]) -> u32 {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Spelunky 2 save".into());
+        return Err(problem!(OtherFile, "not a Spelunky 2 save").into());
     }
     let mut b = Builder::new(d);
     for (n, name) in PEOPLE.iter().take(PLAYABLE).enumerate() {

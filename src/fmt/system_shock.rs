@@ -140,7 +140,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let old = find(d).and_then(|p| record(d, &p)).ok_or("this save could not be read")?;
+    let old = find(d).and_then(|p| record(d, &p)).ok_or(problem!(Damaged))?;
     let less = earlier(&old);
     let mut b = Builder::new(&old);
     let name: String = old[..20].iter().take_while(|&&c| c != 0).map(|&c| c as char).collect();

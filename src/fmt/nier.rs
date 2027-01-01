@@ -240,9 +240,9 @@ impl Slot {
     }
 
     fn check_chip(&self, view: &Value, n: usize, c: Chip) -> Result<(), String> {
-        let Some(kind) = chip_kind(c.kind) else { return Err("pick one from the list".into()) };
+        let Some(kind) = chip_kind(c.kind) else { return Err(problem!(PickOne).into()) };
         if !kind.4 {
-            return if c.level == 0 && c.cost == chip(&self.data, n).cost { Ok(()) } else { Err("This chip has no levels.".into()) };
+            return if c.level == 0 && c.cost == chip(&self.data, n).cost { Ok(()) } else { Err(problem!(Lost, "This chip has no levels").into()) };
         }
         let low = LOWEST_COST[c.level.clamp(0, 8) as usize];
         if c.cost < low {
@@ -252,14 +252,14 @@ impl Slot {
             let was = Self::used((0..CHIP_SLOTS).map(|i| chip(&self.data, i)));
             let now = Self::used((0..CHIP_SLOTS).map(|i| if i == n { c } else { self.shown(view, i) }));
             if (0..3).any(|s| now[s] > was[s]) {
-                return Err("This chip is installed and there is no room for it to grow. Take it out in the game first.".into());
+                return Err(problem!(InUse, "This chip is installed and there is no room for it to grow. Take it out in the game first").into());
             }
         }
         Ok(())
     }
 
     fn add_item(d: &mut [u8], id: u32, count: i64) -> Result<(), String> {
-        let slot = (0..256).find(|s| le32(d, ITEMS + s * 12) == u32::MAX).ok_or("The bag has no free slot.")?;
+        let slot = (0..256).find(|s| le32(d, ITEMS + s * 12) == u32::MAX).ok_or(problem!(NoRoom, "The bag has no free slot"))?;
         let at = ITEMS + slot * 12;
         put(d, at, id.into());
         put(d, at + 4, USED.into());
@@ -352,7 +352,7 @@ impl Backend for Slot {
             Leaf::Item(_, spend) => (i64::from(!spend), 99),
             Leaf::NewItem(_) => (0, 99),
             Leaf::NewWeapon(_) => (0, 4),
-            Leaf::ChipKind(_) => return v.as_str().filter(|s| *s == NO_CHIP || chip_named(s).is_some()).map(|_| ()).ok_or_else(|| "pick one from the list".into()),
+            Leaf::ChipKind(_) => return v.as_str().filter(|s| *s == NO_CHIP || chip_named(s).is_some()).map(|_| ()).ok_or_else(|| problem!(PickOne).into()),
             Leaf::ChipLevel(_) => (0, 8),
             Leaf::ChipCost(n) => (LOWEST_COST[0].min(chip(&self.data, n).cost.max(0)), chip(&self.data, n).cost.max(LOWEST_COST[8])),
         };
@@ -366,9 +366,9 @@ impl Backend for Slot {
                 if self.choices(leaf, view).is_some_and(|c| c.iter().any(|x| v == x.as_str())) {
                     Ok(())
                 } else if chip(&self.data, n).place != [-1; 3] {
-                    Err("This chip is installed. Take it out in the game first.".into())
+                    Err(problem!(InUse, "This chip is installed. Take it out in the game first").into())
                 } else {
-                    Err("pick one from the list".into())
+                    Err(problem!(PickOne).into())
                 }
             }
             Leaf::ChipLevel(n) => {
@@ -490,7 +490,7 @@ impl Build {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a NieR:Automata slot save".into());
+        return Err(problem!(OtherFile, "not a NieR:Automata slot save").into());
     }
     let mut b = Build::default();
     let mut root = Map::new();

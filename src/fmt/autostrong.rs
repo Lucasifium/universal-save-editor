@@ -157,9 +157,9 @@ pub fn decrypt(d: &[u8], game: usize) -> Option<Vec<u8>> {
 
 /// The file for decrypted data `plain` (as `decrypt` gives it), with its checksum.
 pub fn encrypt(plain: &[u8], game: usize) -> Result<Vec<u8>, String> {
-    let c = Cipher::new(GAMES.get(game).ok_or("unknown game")?).ok_or("bad key")?;
+    let c = Cipher::new(GAMES.get(game).ok_or(problem!(Layout, "unknown game"))?).ok_or(problem!(Damaged, "bad key"))?;
     if !is_plain(plain) {
-        return Err("not a decrypted Capcom save".into());
+        return Err(problem!(Decrypt, "not a decrypted Capcom save").into());
     }
     let mut out = plain.to_vec();
     for at in [HEADER, HEADER + 8] {

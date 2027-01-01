@@ -109,7 +109,7 @@ fn fix(out: &mut [u8], l: &Layout) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not a Final Fantasy X-2 save")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not a Final Fantasy X-2 save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Gullwings", "Gil"], GIL, Kind::I32, 0, 9_999_999);
     b.mirror(&["Gullwings", "Gil"], 0x14);
@@ -292,7 +292,7 @@ fn ffx_gear(b: &mut Builder, d: &[u8]) {
 /// Adds the plain weapons and armor asked for, with four free slots and worn by nobody.
 fn add_ffx_gear(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
     for (tag, _) in chosen.iter().filter(|c| c.1 == "Add") {
-        let (who, armor) = tag.split_once(' ').and_then(|(w, a)| Some((w.parse::<usize>().ok()?, a.parse::<usize>().ok()?))).ok_or("bad request")?;
+        let (who, armor) = tag.split_once(' ').and_then(|(w, a)| Some((w.parse::<usize>().ok()?, a.parse::<usize>().ok()?))).ok_or(problem!(Lost))?;
         let at = (0..ffx::GEAR_SLOTS).map(|i| ffx::GEAR + ffx::GEAR_LEN * i).find(|at| out[at + 2] & 1 == 0).ok_or("All 200 places for weapons and armor are taken. Sell something in the game first.")?;
         let name = [0x46, 0x9D][armor];
         let r = [name, 0x50, 1, 0, who as u8, armor as u8, 0xFF, 0, 1, 16, 3, 4, ffx::LOOKS[who][armor], 0x40, 0xFF, 0, 0xFF, 0, 0xFF, 0, 0xFF, 0];
@@ -303,7 +303,7 @@ fn add_ffx_gear(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> 
 
 pub fn parse_ffx(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_ffx(d) {
-        return Err("not a Final Fantasy X save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy X save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Gil"], ffx::GIL, Kind::I32, 0, 999_999_999);

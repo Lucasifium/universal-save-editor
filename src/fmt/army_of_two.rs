@@ -48,7 +48,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (checkpoint, all) = weapons(d).filter(|_| looks(d)).ok_or("This is not an Army of Two save the editor knows.")?;
+    let (checkpoint, all) = weapons(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "This is not an Army of Two save the editor knows"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     for (i, w) in all.into_iter().enumerate() {

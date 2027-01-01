@@ -55,7 +55,7 @@ fn name(d: &[u8]) -> String {
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
     if !looks(save) {
-        return Err("not a Sega Superstars Tennis save".into());
+        return Err(problem!(OtherFile, "not a Sega Superstars Tennis save").into());
     }
     let d = bytes(save);
     let mut b = Builder::new(&d);

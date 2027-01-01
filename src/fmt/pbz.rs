@@ -131,7 +131,7 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     let bad = || "the save's directory is damaged".to_string();
     let count = size16_at(d, 6).ok_or_else(bad)?;
     let dir_len = size_at(d, 8).ok_or_else(bad)?;
-    let dir = unseal(d.get(12..12 + dir_len).ok_or_else(bad)?).ok_or("the save's directory doesn't decrypt (damaged, or not a Phantom Blade Zero save)")?;
+    let dir = unseal(d.get(12..12 + dir_len).ok_or_else(bad)?).ok_or(problem!(Decrypt, "the save's directory doesn't decrypt (damaged, or not a Phantom Blade Zero save)"))?;
     if dir.get(..12) != Some(&d[..12]) {
         return Err(bad());
     }
@@ -153,7 +153,7 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
         let (off, size) = (size_at(rec, 6).ok_or_else(bad)?, size_at(rec, 10).ok_or_else(bad)?);
         pos += 14;
         let sealed = d.get(base + off..base + off + size).ok_or_else(bad)?.to_vec();
-        let plain = unseal(&sealed).ok_or_else(|| format!("the slot {name} doesn't decrypt"))?;
+        let plain = unseal(&sealed).ok_or_else(|| problem!(Decrypt, fmt "the slot {name} doesn't decrypt"))?;
         let mut prefixed = false;
         let text = match codec {
             0 => {
@@ -162,17 +162,17 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
             }
             1 => {
                 let mut out = Vec::with_capacity(raw);
-                flate2::read::ZlibDecoder::new(&plain[..]).take(raw as u64 + 1).read_to_end(&mut out).map_err(|_| format!("the slot {name} doesn't unpack"))?;
+                flate2::read::ZlibDecoder::new(&plain[..]).take(raw as u64 + 1).read_to_end(&mut out).map_err(|_| problem!(Unpack, fmt "the slot {name} doesn't unpack"))?;
                 if out.len() != raw {
-                    return Err(format!("the slot {name} unpacks to the wrong size"));
+                    return Err(problem!(Unpack, fmt "the slot {name} unpacks to the wrong size"));
                 }
                 out
             }
             // Only a missing Oodle library gets the wording that brings up the install hint; a
             // slot that Oodle can't unpack is damaged.
-            2 if crate::oodle::location().is_none() => return Err("this save is packed with a compression library".into()),
-            2 => crate::oodle::decompress(&plain, raw).ok_or_else(|| format!("the slot {name} doesn't unpack (damaged)"))?,
-            c => return Err(format!("the slot {name} uses a packing this editor doesn't know ({c})")),
+            2 if crate::oodle::location().is_none() => return Err(problem!(Library).into()),
+            2 => crate::oodle::decompress(&plain, raw).ok_or_else(|| problem!(Unpack, fmt "the slot {name} doesn't unpack (damaged)"))?,
+            c => return Err(problem!(Layout, fmt "the slot {name} uses a packing this editor doesn't know ({c})")),
         };
         let value: Value = serde_json::from_slice(&text).map_err(|_| format!("the slot {name} isn't JSON"))?;
         let is_game = value.get("Player").is_some_and(Value::is_object) && value.get("Slot").is_none();
@@ -199,9 +199,9 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
 
 /// Writes the save back from the JSON document `unpack` gave.
 pub fn pack(l: &Layout, json: &[u8]) -> Result<Vec<u8>, String> {
-    let doc: Value = serde_json::from_slice(json).map_err(|_| "the edited save isn't JSON any more")?;
-    let shown = doc.get("Slots").and_then(Value::as_array).ok_or("the slot list is missing")?;
-    let other = doc.get("Other").and_then(Value::as_object).ok_or("the slot list is missing")?;
+    let doc: Value = serde_json::from_slice(json).map_err(|_| problem!(Json, "the edited save isn't JSON any more"))?;
+    let shown = doc.get("Slots").and_then(Value::as_array).ok_or(problem!(Missing, "the slot list is missing"))?;
+    let other = doc.get("Other").and_then(Value::as_object).ok_or(problem!(Missing, "the slot list is missing"))?;
     let mut blocks = vec![];
     let mut raws = vec![];
     let mut changed = false;
@@ -211,12 +211,12 @@ pub fn pack(l: &Layout, json: &[u8]) -> Result<Vec<u8>, String> {
                 .iter()
                 .filter_map(Value::as_object)
                 .find(|m| m.get("Slot").and_then(Value::as_str) == Some(s.name.as_str()))
-                .ok_or_else(|| format!("the slot {} is missing", s.name))?
+                .ok_or_else(|| problem!(Missing, fmt "the slot {} is missing", s.name))?
                 .clone();
             m.shift_remove("Slot");
             Value::Object(m)
         } else {
-            other.get(&s.name).cloned().ok_or_else(|| format!("the slot {} is missing", s.name))?
+            other.get(&s.name).cloned().ok_or_else(|| problem!(Missing, fmt "the slot {} is missing", s.name))?
         };
         if value == s.value {
             // Unchanged: its sealed bytes stay as they were.
@@ -238,7 +238,7 @@ pub fn pack(l: &Layout, json: &[u8]) -> Result<Vec<u8>, String> {
             1 => {
                 zlib(&text, 6)
             }
-            _ => crate::oodle::compress(&text).ok_or("Couldn't pack the slot again (no compression library found)")?,
+            _ => crate::oodle::compress(&text).ok_or(problem!(RepackLibrary))?,
         };
         blocks.push(seal(&packed));
     }

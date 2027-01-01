@@ -65,9 +65,9 @@ fn stats(d: &[u8]) -> Option<[Vec<Range<usize>>; 2]> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Blasphemous 2 save".into());
+        return Err(problem!(OtherFile, "Not a Blasphemous 2 save").into());
     }
-    let [ranges, values] = stats(d).ok_or("This Blasphemous 2 save has no Penitent One yet")?;
+    let [ranges, values] = stats(d).ok_or(problem!(Missing, "This Blasphemous 2 save has no Penitent One yet"))?;
     let mut b = Builder::new(d);
     let find = |all: &[Range<usize>], id: u32| all.iter().find(|s| s.len() >= 8 && le32_or_0(d, s.start) == id).map(|s| s.start + 4);
     for (id, name, most) in VALUES {
@@ -84,7 +84,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This Blasphemous 2 save has no Penitent One yet".into());
+        return Err(problem!(Missing, "This Blasphemous 2 save has no Penitent One yet").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

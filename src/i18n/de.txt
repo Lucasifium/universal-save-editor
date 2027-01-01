@@ -49470,9 +49470,6 @@ This is a Torchlight II character from an older version of the game (format 0x40
 Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
 = Hogwarts Legacy: Die Datenbank des Spiels ist hier geöffnet (Gold, Erfahrung, Talentpunkte, Inventar); sie wird so zurückgeschrieben, wie sie vorgefunden wurde, unkomprimiert.
 
-Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
-= Hogwarts Legacy legt Gold, Erfahrung und Inventar in einer komprimierten Datenbank ab.
-
 Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
 = Hogwarts Legacy: Die Datenbank des Spiels ist hier entpackt (Gold, Erfahrung, Talentpunkte, Inventar); sie wird beim Speichern wieder mit Oodle gepackt.
 
@@ -86700,3 +86697,204 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = Weitere Schaltflächen
+
+this must be a number
+= das muss eine Zahl sein
+
+this must be a whole number
+= das muss eine ganze Zahl sein
+
+this must be a number from {0} to {1}
+= das muss eine Zahl von {0} bis {1} sein
+
+this must be a whole number from {0} to {1}
+= das muss eine ganze Zahl von {0} bis {1} sein
+
+this can be {0} at most
+= das darf höchstens {0} sein
+
+this must be {0} or more
+= das muss mindestens {0} sein
+
+this number is outside what the save can hold
+= diese Zahl liegt außerhalb dessen, was der Spielstand speichern kann
+
+this must be text
+= das muss Text sein
+
+this text is too long for the save
+= dieser Text ist zu lang für den Spielstand
+
+a name can have {0} letters at most
+= ein Name darf höchstens {0} Zeichen haben
+
+this text has letters or signs the save can't hold
+= dieser Text enthält Buchstaben oder Zeichen, die der Spielstand nicht speichern kann
+
+this can't be left empty
+= das darf nicht leer bleiben
+
+this can only be on or off
+= das kann nur an oder aus sein
+
+pick one from the list
+= wähle einen Eintrag aus der Liste
+
+the editor knows nothing by that name in this game. Pick one from the list
+= der Editor kennt in diesem Spiel nichts mit diesem Namen. Wähle einen Eintrag aus der Liste
+
+this value can't be changed here
+= dieser Wert kann hier nicht geändert werden
+
+this value has to stay the same kind of value
+= dieser Wert muss von derselben Art bleiben
+
+this is in use. Take it off or put it away in the game first
+= das wird gerade benutzt. Lege es zuerst im Spiel ab
+
+this is already there. Change that one instead
+= das ist schon vorhanden. Ändere stattdessen den vorhandenen Eintrag
+
+this can't be added to this save
+= das kann diesem Spielstand nicht hinzugefügt werden
+
+this can't be removed here
+= das kann hier nicht entfernt werden
+
+this doesn't go in that place
+= das gehört nicht an diese Stelle
+
+there is no room for this. Make some room in the game first
+= dafür ist kein Platz. Schaffe zuerst im Spiel Platz
+
+this part of the save can't grow or shrink
+= dieser Teil des Spielstands kann nicht größer oder kleiner werden
+
+the editor can't find where this value goes in the save. Open the file again and try once more
+= der Editor findet nicht, wohin dieser Wert im Spielstand gehört. Öffne die Datei erneut und versuche es noch einmal
+
+the changed save no longer fits in its file. Try a smaller change
+= der geänderte Spielstand passt nicht mehr in seine Datei. Versuche eine kleinere Änderung
+
+the changed save didn't read back properly, so it wasn't used. Undo the last change and try again
+= der geänderte Spielstand ließ sich nicht richtig zurücklesen und wurde deshalb nicht verwendet. Mach die letzte Änderung rückgängig und versuche es noch einmal
+
+the changed save couldn't be packed again
+= der geänderte Spielstand konnte nicht wieder gepackt werden
+
+the save can't be packed again without the compression library from one of your games
+= der Spielstand kann ohne die Komprimierungsbibliothek aus einem deiner Spiele nicht wieder gepackt werden
+
+the text isn't valid JSON
+= der Text ist kein gültiges JSON
+
+the save changed while it was open. Open it again
+= der Spielstand hat sich geändert, während er geöffnet war. Öffne ihn erneut
+
+this save is cut short or damaged. A backup or another slot may still open
+= dieser Spielstand ist abgeschnitten oder beschädigt. Eine Sicherung oder ein anderer Slot lässt sich vielleicht noch öffnen
+
+part of this save can't be read. A backup or another slot may still open
+= ein Teil dieses Spielstands kann nicht gelesen werden. Eine Sicherung oder ein anderer Slot lässt sich vielleicht noch öffnen
+
+this save's checksum is wrong, so it may be damaged. A backup or another slot may still open
+= die Prüfsumme dieses Spielstands stimmt nicht, er ist also vielleicht beschädigt. Eine Sicherung oder ein anderer Slot lässt sich vielleicht noch öffnen
+
+this isn't the kind of save it looked like. Check that you picked the right file
+= das ist nicht die Art von Spielstand, nach der es aussah. Prüfe, ob du die richtige Datei gewählt hast
+
+this save is from a version of the game the editor doesn't know
+= dieser Spielstand stammt aus einer Version des Spiels, die der Editor nicht kennt
+
+this save is laid out in a way the editor doesn't know
+= dieser Spielstand ist auf eine Weise aufgebaut, die der Editor nicht kennt
+
+this save needs the compression library from one of your games
+= dieser Spielstand braucht die Komprimierungsbibliothek aus einem deiner Spiele
+
+the packed data in this save can't be unpacked. A backup or another slot may still open
+= die gepackten Daten in diesem Spielstand lassen sich nicht entpacken. Eine Sicherung oder ein anderer Slot lässt sich vielleicht noch öffnen
+
+this save couldn't be decrypted. Open it from its own folder, under the name the game gave it
+= dieser Spielstand ließ sich nicht entschlüsseln. Öffne ihn aus seinem eigenen Ordner und unter dem Namen, den ihm das Spiel gegeben hat
+
+some of the text in this save can't be read
+= ein Teil des Textes in diesem Spielstand kann nicht gelesen werden
+
+no player was found in this save. Play a little further, save and open it again
+= in diesem Spielstand wurde kein Spieler gefunden. Spiele etwas weiter, speichere und öffne ihn erneut
+
+something the editor looks for isn't in this save. A save from later in the game may have it
+= etwas, das der Editor sucht, ist nicht in diesem Spielstand. Ein späterer Spielstand enthält es vielleicht
+
+there is nothing to change in this save yet. A save from later in the game may have more
+= in diesem Spielstand gibt es noch nichts zu ändern. Ein späterer Spielstand enthält vielleicht mehr
+
+this save is too big to open here
+= dieser Spielstand ist zu groß, um ihn hier zu öffnen
+
+Details: {0}
+= Details: {0}
+
+This file couldn't be read as a {0} save.
+= Diese Datei konnte nicht als Spielstand von {0} gelesen werden.
+
+This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.
+= Diese Datei konnte nicht als Spielstand von {0} gelesen werden. Sie ist vielleicht beschädigt, etwas anderes, das das Spiel dort ablegt, oder aus einer Version des Spiels, die der Editor nicht kennt. Die Wertsuche kann eine Zahl, die du kennst, trotzdem finden.
+
+This save needs a file from one of your games
+= Dieser Spielstand braucht eine Datei aus einem deiner Spiele
+
+The save is packed with a compression library that this program doesn't include, and no copy was found on this computer.
+= Der Spielstand ist mit einer Komprimierungsbibliothek gepackt, die dieses Programm nicht mitbringt, und auf diesem Computer wurde keine Kopie gefunden.
+
+Many games install it in their own folder or in one below it. The file is called {0}, and the number in the name can be different. Choose the copy from a game you have installed.
+= Viele Spiele legen sie in ihrem eigenen Ordner oder in einem Unterordner ab. Die Datei heißt {0}, die Zahl im Namen kann anders sein. Wähle die Kopie aus einem Spiel, das du installiert hast.
+
+The save hasn't been changed.
+= Der Spielstand wurde nicht geändert.
+
+Choose the file
+= Datei auswählen
+
+Choose the file…
+= Datei auswählen…
+
+Open in the value editor anyway
+= Trotzdem im Werte-Editor öffnen
+
+Shows the file's bytes as they are. What is packed inside can't be read there.
+= Zeigt die Bytes der Datei, wie sie sind. Was darin gepackt ist, kann dort nicht gelesen werden.
+
+This save needs {0}
+= Dieser Spielstand braucht {0}
+
+The game writes {0} together with this save and can't open one without the other. It isn't beside the save, or it belongs to another one.
+= Das Spiel schreibt {0} zusammen mit diesem Spielstand und kann das eine nicht ohne das andere öffnen. Die Datei liegt nicht neben dem Spielstand oder gehört zu einem anderen.
+
+You find {0} in the folder this save came from. Copy it from there as well, then choose it here.
+= Du findest {0} in dem Ordner, aus dem dieser Spielstand stammt. Kopiere die Datei ebenfalls von dort und wähle sie dann hier aus.
+
+That isn't the compression library. Its name has to start like the one shown.
+= Das ist nicht die Komprimierungsbibliothek. Ihr Name muss so beginnen wie der angezeigte.
+
+That library can't be used on this computer. Pick the copy from another game.
+= Diese Bibliothek lässt sich auf diesem Computer nicht verwenden. Wähle die Kopie aus einem anderen Spiel.
+
+{0} doesn't open this save. Pick the {1} that was in the same folder as the save.
+= {0} öffnet diesen Spielstand nicht. Wähle die Datei {1}, die im selben Ordner wie der Spielstand lag.
+
+That library can't unpack this save. Pick the copy from another game.
+= Diese Bibliothek kann den Spielstand nicht entpacken. Wähle die Kopie aus einem anderen Spiel.
+
+This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.
+= Dieser Spielstand ist mit Daten gepackt, die zum Spiel gehören, und das Spiel wurde auf diesem Computer nicht gefunden. Öffne den Spielstand auf dem Computer, auf dem das Spiel installiert ist.
+
+The save is packed with data that is part of the game, and the game wasn't found on this computer.
+= Der Spielstand ist mit Daten gepackt, die zum Spiel gehören, und das Spiel wurde auf diesem Computer nicht gefunden.
+
+If the game is installed, choose {0} in its folder. The file is only read, never changed.
+= Wenn das Spiel installiert ist, wähle {0} in seinem Ordner. Die Datei wird nur gelesen, nie geändert.
+
+{0} doesn't open this save. Pick {1} from the folder of the game that wrote it.
+= {0} öffnet diesen Spielstand nicht. Wähle {1} aus dem Ordner des Spiels, das ihn geschrieben hat.

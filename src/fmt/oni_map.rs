@@ -642,12 +642,12 @@ pub const MAX_TEMP: f32 = 9_999.0;
 
 /// Is this a stroke the save can take?
 pub fn op_ok(op: &Op, map: &OniMap) -> Result<(), String> {
-    let w = map.world(op.world as i32).ok_or("map edit for a world that isn't in this save")?;
+    let w = map.world(op.world as i32).ok_or(problem!(Lost, "map edit for a world that isn't in this save"))?;
     match op.base() {
         PAINT => {
-            let e = element(op.element).ok_or("unknown element")?;
+            let e = element(op.element).ok_or(problem!(NotInGame, "unknown element"))?;
             if !e.core && !map.present.contains(&e.id) {
-                return Err(format!("{} isn't in this save, so it can't be painted", e.name));
+                return Err(problem!(CantAdd, fmt "{} isn't in this save, so it can't be painted", e.name));
             }
             if e.state != State::Vacuum {
                 if !(op.mass > 0.0 && op.mass <= MAX_MASS) {
@@ -670,7 +670,7 @@ pub fn op_ok(op: &Op, map: &OniMap) -> Result<(), String> {
         }
         VACUUM_OUT | CLEAN => {}
         REVEAL => return Ok(()),
-        _ => return Err("unknown map edit".into()),
+        _ => return Err(problem!(Lost, "unknown map edit").into()),
     }
     if op.size == 0 || op.size > 64 || op.points.is_empty() {
         return Err("map edit without a brush".into());

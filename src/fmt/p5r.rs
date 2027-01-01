@@ -308,7 +308,7 @@ fn settle(d: &mut Vec<u8>, touched: &[usize]) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not Persona 5 Royal game data".into());
+        return Err(problem!(OtherFile, "not Persona 5 Royal game data").into());
     }
     let mut b = Builder::new(d);
     for (c, who) in NAMES.into_iter().enumerate() {

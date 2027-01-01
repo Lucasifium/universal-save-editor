@@ -53,7 +53,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Way of the Samurai 4 save".into());
+        return Err(problem!(OtherFile, "not a Way of the Samurai 4 save").into());
     }
     let mut b = Builder::new(d);
     if let Some(name) = text(d, NAME.0, NAME.1) {

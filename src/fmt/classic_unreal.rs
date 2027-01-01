@@ -412,7 +412,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     if !looks(file) {
         return Err(refused.into());
     }
-    let unpacked = if file[HEADER..].starts_with(&BLOCK) { Some(unpack(file).ok_or("A packed part of this save is damaged.")?) } else { None };
+    let unpacked = if file[HEADER..].starts_with(&BLOCK) { Some(unpack(file).ok_or(problem!(Damaged, "A packed part of this save is damaged"))?) } else { None };
     let d = unpacked.as_deref().unwrap_or(file);
     let pkg = Pkg::open(d).ok_or(refused)?;
     let class = |i: usize| pkg.class(&pkg.exports[i]);
@@ -421,11 +421,11 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         .iter()
         .filter(|g| g.versions.contains(&pkg.version))
         .find_map(|g| all.clone().find(|i| g.player.contains(&class(*i)) && pkg.exports[*i].size > 0).map(|i| (g, i)))
-        .ok_or("The player is missing from this save.")?;
+        .ok_or(problem!(NoPlayer, "The player is missing from this save"))?;
     let mut b = Builder::new(d);
     let title = all.clone().find(|i| class(*i) == "LevelInfo").and_then(|i| pkg.props(i)).and_then(|p| pkg.string(get(&p, "Title")?));
     b.info(&["Save", "Level"], title.filter(|t| !t.is_empty()).map_or_else(|| "-".into(), |t| if t.contains(' ') { t } else { crate::fmt::uprops::spaced(&t) }));
-    let own = pkg.props(player).ok_or("The player in this save can't be read.")?;
+    let own = pkg.props(player).ok_or(problem!(Damaged, "The player in this save can't be read"))?;
     // The Philosopher's Stone sets Gryffindor's points to Harry's at every award, so while the
     // two agree they are one value.
     let points = |name| number(&own, name).and_then(|(p, kind)| Some((p.at, super::fields::read(d, p.at, kind, false)?)));

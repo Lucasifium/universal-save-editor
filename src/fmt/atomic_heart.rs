@@ -61,11 +61,11 @@ fn split_blocks(d: &[u8], first: usize, end: usize) -> Result<Vec<(&[u8], usize)
     let mut p = first;
     while p < end {
         let (tag, size, sc, su, cc, cu) = (i64_at(d, p), i64_at(d, p + 8), i64_at(d, p + 16), i64_at(d, p + 24), i64_at(d, p + 32), i64_at(d, p + 40));
-        let (Some(tag), Some(size), Some(sc), Some(su), Some(cc), Some(cu)) = (tag, size, sc, su, cc, cu) else { return Err("cut off".into()) };
+        let (Some(tag), Some(size), Some(sc), Some(su), Some(cc), Some(cu)) = (tag, size, sc, su, cc, cu) else { return Err(problem!(CutOff).into()) };
         if tag != TAG || size != CHUNK as i64 || sc != cc || su != cu || cc < 0 || !(0..=CHUNK as i64).contains(&cu) {
-            return Err("unexpected block header".into());
+            return Err(problem!(Layout, "unexpected block header").into());
         }
-        let body = d.get(p + 48..p + 48 + cc as usize).filter(|_| p + 48 + cc as usize <= end).ok_or("cut off")?;
+        let body = d.get(p + 48..p + 48 + cc as usize).filter(|_| p + 48 + cc as usize <= end).ok_or(problem!(CutOff))?;
         blocks.push((body, cu as usize));
         p += 48 + cc as usize;
     }
@@ -85,27 +85,27 @@ fn zlib_pack(b: &[u8]) -> Option<Vec<u8>> {
 /// Splits the file into the part before the blocks and the unpacked stream.
 pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     if !looks(d) {
-        return Err("not an Atomic Heart save".into());
+        return Err(problem!(OtherFile, "not an Atomic Heart save").into());
     }
     if let Some(at) = start_zlib(d) {
         let blocks = split_blocks(d, at + 4, d.len())?;
         let mut out = Vec::with_capacity(blocks.len() * CHUNK);
         for b in crate::par::map(&blocks, |&(b, n)| zlib_unpack(b, n)) {
-            out.extend(b.ok_or("a block of the save's data is damaged")?);
+            out.extend(b.ok_or(problem!(Damaged, "a block of the save's data is damaged"))?);
         }
         return Ok((Layout { head: d[..at].to_vec(), zlib: true }, out));
     }
-    let at = start(d).ok_or("this slot file's data isn't packed in the expected way")?;
-    let total = u32::from_le_bytes(d.get(at..at + 4).ok_or("cut off")?.try_into().unwrap()) as usize;
+    let at = start(d).ok_or(problem!(Layout, "this slot file's data isn't packed in the expected way"))?;
+    let total = u32::from_le_bytes(d.get(at..at + 4).ok_or(problem!(CutOff))?.try_into().unwrap()) as usize;
     let first = at + 4;
-    let end = first.checked_add(total).filter(|&e| e + 20 == d.len()).ok_or("the save's block length doesn't match its size")?;
+    let end = first.checked_add(total).filter(|&e| e + 20 == d.len()).ok_or(problem!(Damaged, "the save's block length doesn't match its size"))?;
     if Sha1::digest(&d[..end]).as_slice() != &d[end..] {
-        return Err("the save's SHA-1 doesn't match".into());
+        return Err(problem!(Checksum, "the save's SHA-1 doesn't match").into());
     }
     let blocks = split_blocks(d, first, end)?;
     let mut out = Vec::with_capacity(blocks.len() * CHUNK);
     for b in crate::par::map(&blocks, |&(b, n)| crate::oodle::decompress(b, n)) {
-        out.extend(b.ok_or("Couldn't unpack the save's data (no compression library found)")?);
+        out.extend(b.ok_or(problem!(Library))?);
     }
     Ok((Layout { head: d[..at].to_vec(), zlib: false }, out))
 }
@@ -115,11 +115,11 @@ pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
     let mut blocks = vec![];
     if l.zlib {
         for p in crate::par::map(&parts, |p| zlib_pack(p)) {
-            blocks.push(p.ok_or("Couldn't pack the save's data again")?);
+            blocks.push(p.ok_or(problem!(Repack, "Couldn't pack the save's data again"))?);
         }
     } else {
         for p in crate::par::map(&parts, |p| crate::oodle::compress(p)) {
-            blocks.push(p.ok_or("Couldn't pack the save again (no compression library found)")?);
+            blocks.push(p.ok_or(problem!(RepackLibrary))?);
         }
     }
     let mut body = vec![];
@@ -219,11 +219,11 @@ pub fn scan(d: &[u8]) -> Vec<Stack> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !stream_looks(d) {
-        return Err("not an Atomic Heart save stream".into());
+        return Err(problem!(OtherFile, "not an Atomic Heart save stream").into());
     }
     let stacks = scan(d);
     if stacks.is_empty() {
-        return Err("no inventory found in this save".into());
+        return Err(problem!(Missing, "no inventory found in this save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Save", "Stacks found"], stacks.len());

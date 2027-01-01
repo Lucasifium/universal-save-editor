@@ -33,13 +33,13 @@ struct R<'a, 'b> {
 
 impl R<'_, '_> {
     fn i32(&mut self) -> Result<i32, String> {
-        let v = self.b.d.get(self.pos..self.pos + 4).ok_or("the save ends early")?;
+        let v = self.b.d.get(self.pos..self.pos + 4).ok_or(problem!(CutOff))?;
         self.pos += 4;
         Ok(i32::from_le_bytes(v.try_into().unwrap()))
     }
     fn skip(&mut self, n: usize) -> Result<(), String> {
         if self.pos.saturating_add(n) > self.b.d.len() {
-            return Err("the save ends early".into());
+            return Err(problem!(CutOff).into());
         }
         self.pos += n;
         Ok(())
@@ -47,7 +47,7 @@ impl R<'_, '_> {
     fn count(&mut self) -> Result<usize, String> {
         let n = self.i32()?;
         if !(0..0x7F_FFFF).contains(&n) {
-            return Err(format!("bad list length {n} at {}", self.pos - 4));
+            return Err(problem!(Damaged, fmt "bad list length {n} at {}", self.pos - 4));
         }
         Ok(n as usize)
     }
@@ -57,16 +57,16 @@ impl R<'_, '_> {
             return Ok(String::new());
         }
         if n.unsigned_abs() > 1 << 20 {
-            return Err(format!("bad string length at {}", self.pos - 4));
+            return Err(problem!(Damaged, fmt "bad string length at {}", self.pos - 4));
         }
         let d = self.b.d;
         if n > 0 {
-            let s = d.get(self.pos..self.pos + n as usize).ok_or("the save ends early")?;
+            let s = d.get(self.pos..self.pos + n as usize).ok_or(problem!(CutOff))?;
             self.pos += n as usize;
             Ok(s.iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect())
         } else {
             let len = (n.unsigned_abs() as usize).saturating_mul(2);
-            let s = d.get(self.pos..self.pos + len).ok_or("the save ends early")?;
+            let s = d.get(self.pos..self.pos + len).ok_or(problem!(CutOff))?;
             self.pos += len;
             let units: Vec<u16> = s.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
             Ok(String::from_utf16_lossy(&units))
@@ -163,7 +163,7 @@ impl R<'_, '_> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Mass Effect 2/3 save".into());
+        return Err(problem!(OtherFile, "not a Mass Effect 2/3 save").into());
     }
     let version = u32::from_le_bytes(d[..4].try_into().unwrap());
     let mut b = Builder::new(d);

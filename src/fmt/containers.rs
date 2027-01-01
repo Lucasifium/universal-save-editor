@@ -87,21 +87,21 @@ pub fn bnd4_open(d: &[u8], e: &Bnd4Entry) -> Option<(Vec<u8>, Option<[u8; 16]>, 
 /// Put edited entry data back: re-encrypt, new MD5, same place and size.
 pub fn bnd4_replace(d: &[u8], name: &str, data: &[u8], key: Option<[u8; 16]>, iv: &[u8]) -> Result<Vec<u8>, String> {
     let entries = bnd4_entries(d).ok_or("the save archive changed")?;
-    let e = entries.iter().find(|e| e.name == name).ok_or("entry not found")?;
+    let e = entries.iter().find(|e| e.name == name).ok_or(problem!(Missing, "entry not found"))?;
     let rest = match key {
         None => data.to_vec(),
         Some(key) => {
-            let iv16: [u8; 16] = iv.try_into().map_err(|_| "bad IV")?;
+            let iv16: [u8; 16] = iv.try_into().map_err(|_| problem!(Decrypt, "bad IV"))?;
             let mut buf = data.to_vec();
             let n = buf.len();
             cbc::Encryptor::<aes::Aes128>::new(&key.into(), &iv16.into())
                 .encrypt_padded_mut::<NoPadding>(&mut buf, n)
-                .map_err(|_| "data must stay a multiple of 16 bytes")?;
+                .map_err(|_| problem!(SameSize, "data must stay a multiple of 16 bytes"))?;
             [iv, &buf].concat()
         }
     };
     if rest.len() + 16 != e.size {
-        return Err("the save slot can't change size".into());
+        return Err(problem!(SameSize, "the save slot can't change size").into());
     }
     let mut out = d.to_vec();
     out[e.offset..e.offset + 16].copy_from_slice(&Md5::digest(&rest));

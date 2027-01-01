@@ -69,10 +69,10 @@ fn put_back(original: &[u8], data: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a save of RoboCop: Rogue City".into());
+        return Err(problem!(OtherFile, "not a save of RoboCop: Rogue City").into());
     }
-    let data = unpack(d).ok_or("the save is damaged or cut short")?;
-    read(d, &data).ok_or_else(|| "RoboCop's progress could not be read".into())
+    let data = unpack(d).ok_or(problem!(CutOff))?;
+    read(d, &data).ok_or_else(|| problem!(Damaged, "RoboCop's progress could not be read").into())
 }
 
 fn old(d: &[u8]) -> bool {

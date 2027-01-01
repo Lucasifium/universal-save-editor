@@ -228,7 +228,7 @@ pub fn pack(plain: &[u8], tail: &[u8]) -> Result<Vec<u8>, String> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let found = slots(d);
     if found.len() < 3 {
-        return Err("no inventory found".into());
+        return Err(problem!(Missing, "no inventory found").into());
     }
     let mut b = Builder::new(d);
     let mut seen: HashMap<String, usize> = HashMap::new();

@@ -50,7 +50,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (kind, campaigns) = campaigns(d).ok_or("no campaigns")?;
+    let (kind, campaigns) = campaigns(d).ok_or(problem!(Missing, "no campaigns"))?;
     let mut s = Screen::default();
     let mut all = Map::new();
     for (i, missions) in campaigns.into_iter().enumerate() {

@@ -68,7 +68,7 @@ impl Part {
     fn set(&mut self, ptr: &str, v: Value) -> Result<(), String> {
         match self {
             Part::Json(root) => {
-                let at = root.pointer_mut(ptr).ok_or("missing value")?;
+                let at = root.pointer_mut(ptr).ok_or(problem!(Lost, "missing value"))?;
                 let same = match at {
                     Value::Number(n) if n.is_f64() => v.is_number(),
                     Value::Number(_) => v.is_i64() || v.is_u64(),
@@ -77,7 +77,7 @@ impl Part {
                     _ => false,
                 };
                 if !same {
-                    return Err("this value can't become another kind of value".into());
+                    return Err(problem!(Kind, "this value can't become another kind of value").into());
                 }
                 *at = v;
                 Ok(())
@@ -87,7 +87,7 @@ impl Part {
     }
     fn write(&self, text: &str) -> Result<String, String> {
         match self {
-            Part::Json(v) => crate::json_text::rewrite(text, v).ok_or_else(|| "this JSON can't be written back".into()),
+            Part::Json(v) => crate::json_text::rewrite(text, v).ok_or_else(|| problem!(Repack, "this JSON can't be written back").into()),
             Part::Xml(d) => String::from_utf8(d.to_bytes()?).map_err(|e| e.to_string()),
             Part::Binary(d) => Ok(STANDARD.encode(d.to_bytes()?)),
         }
@@ -111,7 +111,7 @@ impl Doc {
             };
             let was = self.parts[l.part].2.view().pointer(&l.ptr).and_then(Value::as_str).unwrap_or_default();
             let vars = texts.entry((l.part, &l.ptr)).or_insert_with(|| variables(was).unwrap_or_default().into_iter().map(|(a, b)| (a.into(), b.into())).collect());
-            let at = &mut vars.get_mut(n).ok_or("missing variable")?.1;
+            let at = &mut vars.get_mut(n).ok_or(problem!(Lost, "missing variable"))?.1;
             let new = value_to_text(at, v);
             if new.contains('|') || new.contains(['\n', '\r']) || text_to_value(at).is_number() != text_to_value(&new).is_number() {
                 return Err("this variable can't hold that".into());

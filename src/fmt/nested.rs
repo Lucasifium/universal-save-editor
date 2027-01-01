@@ -159,7 +159,7 @@ impl Was {
 /// Turns the opened values back into strings. Whatever wasn't edited keeps the bytes it has in
 /// `was`, the file as it was opened.
 pub fn close(data: &[u8], paths: &[String], was: &[u8]) -> Result<Vec<u8>, String> {
-    let mut v: Value = serde_json::from_slice(data).map_err(|e| format!("not JSON: {e}"))?;
+    let mut v: Value = serde_json::from_slice(data).map_err(|e| problem!(OtherFile, fmt "not JSON: {e}"))?;
     let file = std::str::from_utf8(was).map_err(|e| e.to_string())?;
     let mut old: Value = serde_json::from_str(file.trim_start()).map_err(|e| e.to_string())?;
     let mut was = Was { texts: HashMap::new(), text: HashMap::new() };

@@ -45,7 +45,7 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 pub fn pack(xml: &[u8]) -> Result<Vec<u8>, String> {
     let packed = zlib(xml, 6);
     if packed.len() > FILE_SIZE - HEAD {
-        return Err("The edited save no longer fits the game's fixed 512 KB save file".into());
+        return Err(problem!(WontFit, "The edited save no longer fits the game's fixed 512 KB save file").into());
     }
     let mut out = vec![0u8; FILE_SIZE];
     out[0..4].copy_from_slice(&21u32.to_le_bytes());

@@ -96,7 +96,7 @@ fn put_back(d: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    view(d).ok_or_else(|| "This is not a Zeus save.".into())
+    view(d).ok_or_else(|| problem!(OtherFile, "This is not a Zeus save").into())
 }
 
 fn view(d: &[u8]) -> Option<TreeDoc> {

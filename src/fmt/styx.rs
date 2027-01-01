@@ -24,7 +24,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         })
         .collect();
     if players.is_empty() {
-        return Err("no player in this save".into());
+        return Err(problem!(NoPlayer, "no player in this save").into());
     }
     let sheets = players.iter().map(|(_, text)| serde_json::from_slice(text)).collect::<Result<Vec<Value>, _>>().map_err(|e| e.to_string())?;
     // An item can have another number in another copy, so its key is looked up in each.
@@ -55,7 +55,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if spans.is_empty() {
-        return Err("nothing in this save can be changed".into());
+        return Err(problem!(Nothing, "nothing in this save can be changed").into());
     }
     Ok(super::spans::finish(d, view.into(), spans, KIND))
 }

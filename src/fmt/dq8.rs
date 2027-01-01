@@ -26,7 +26,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dragon Quest VIII save".into());
+        return Err(problem!(OtherFile, "not a Dragon Quest VIII save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["General", "Save count"], 0x18, Kind::U32, 0, 999_999);

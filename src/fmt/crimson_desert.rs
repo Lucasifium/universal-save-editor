@@ -301,7 +301,7 @@ impl Rules for Room {
         // One that is over already may go down.
         let most = (bag.slots.saturating_sub(others).max(1) * stack).max(amount(ptr));
         match v.as_u64() {
-            Some(n) if n > most => Err(format!("must be between 1 and {most}")),
+            Some(n) if n > most => Err(format!("this must be a number from 1 to {most}")),
             _ => Ok(()),
         }
     }

@@ -297,20 +297,20 @@ impl More {
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        match &self.leaf(leaf).ok_or("unknown value")?.1 {
-            What::Flag(_) => v.as_bool().map(|_| ()).ok_or_else(|| "tick or untick it".to_string()),
+        match &self.leaf(leaf).ok_or(problem!(NotInGame))?.1 {
+            What::Flag(_) => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).to_string()),
             What::Cycle { max, .. } => int_in(v, 0, *max, "New Game+ cycle").map(|_| ()),
             What::Kindled { was, .. } => int_in(v, *was as i128, 3, "Kindling").map(|_| ()),
             What::FlaskLevel => int_in(v, 0, MAX_FLASK, "Flask level").map(|_| ()),
             What::Spell(_) => {
-                let name = v.as_str().ok_or("pick a spell from the list")?;
+                let name = v.as_str().ok_or(problem!(PickOne))?;
                 match spells().iter().find(|s| s.0 == name) {
                     Some(s) if TWO_SLOTS.contains(&s.1) => Err(format!("{name} fills two slots, so it can only be attuned in the game")),
-                    None if name != EMPTY => Err(format!("\u{201C}{name}\u{201D} isn't a Dark Souls spell")),
+                    None if name != EMPTY => Err(problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls spell")),
                     _ => Ok(()),
                 }
             }
-            What::Covenant => v.as_str().filter(|s| COVENANTS.contains(s)).map(|_| ()).ok_or_else(|| "pick a covenant from the list".to_string()),
+            What::Covenant => v.as_str().filter(|s| COVENANTS.contains(s)).map(|_| ()).ok_or_else(|| problem!(PickOne).to_string()),
         }
     }
 
@@ -356,7 +356,7 @@ impl More {
         let mut had: Vec<(u32, u32)> = (0..SPELL_SLOTS).map(|i| (le32_or_0(out, ATTUNED + i * 8), le32_or_0(out, ATTUNED + i * 8 + 4))).collect();
         for i in 0..SPELL_SLOTS {
             let id = match names.get(i) {
-                Some(n) => spells().iter().find(|s| s.0 == *n).ok_or("pick a spell from the list")?.1,
+                Some(n) => spells().iter().find(|s| s.0 == *n).ok_or(problem!(PickOne))?.1,
                 None => u32::MAX,
             };
             let uses = had.iter().position(|h| h.0 == id).map_or(0, |at| had.remove(at).1);
@@ -398,7 +398,7 @@ impl More {
                         *size = level;
                     }
                 }
-                What::Covenant => out[COVENANT] = COVENANTS.iter().position(|c| Some(*c) == v.as_str()).ok_or("pick a covenant from the list")? as u8,
+                What::Covenant => out[COVENANT] = COVENANTS.iter().position(|c| Some(*c) == v.as_str()).ok_or(problem!(PickOne))? as u8,
                 What::FlaskLevel => {
                     let level = int_in(v, 0, MAX_FLASK, "Flask level")? as u32;
                     let Some(f) = &self.flask else { continue };

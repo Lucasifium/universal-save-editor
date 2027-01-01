@@ -125,7 +125,7 @@ impl<'a> Reader<'a> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    tree(d).ok_or_else(|| "not a whole SuperTux save".into())
+    tree(d).ok_or_else(|| problem!(OtherFile, "not a whole SuperTux save").into())
 }
 
 fn tree(d: &[u8]) -> Option<TreeDoc> {

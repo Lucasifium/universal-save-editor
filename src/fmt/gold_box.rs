@@ -219,7 +219,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = GAMES.iter().find(|g| g.fits(d)).ok_or("not a Gold Box character")?;
+    let g = GAMES.iter().find(|g| g.fits(d)).ok_or(problem!(OtherFile, "not a Gold Box character"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     let name = &d[g.name..g.name + 16];

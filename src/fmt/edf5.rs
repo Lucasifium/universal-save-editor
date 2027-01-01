@@ -65,7 +65,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let plain = ctr(d);
     if !looks(d) {
-        return Err("not an Earth Defense Force 5 save".into());
+        return Err(problem!(OtherFile, "not an Earth Defense Force 5 save").into());
     }
     let mut b = Builder::new(&plain);
     b.inside(d, put);

@@ -59,7 +59,7 @@ const NOT_OWNED: &str = "Not owned";
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Kingdom Hearts Birth by Sleep save".into());
+        return Err(problem!(OtherFile, "not a Kingdom Hearts Birth by Sleep save").into());
     }
     let mut b = Builder::new(d);
     let who = match d[WHO] {
@@ -142,21 +142,21 @@ fn times(word: u32) -> u32 {
 
 fn post(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, value) in chosen {
-        let (what, n) = tag.split_once(' ').ok_or("unknown change")?;
-        let n: usize = n.parse().map_err(|_| "unknown change")?;
+        let (what, n) = tag.split_once(' ').ok_or(problem!(Lost, "unknown change"))?;
+        let n: usize = n.parse().map_err(|_| problem!(Lost, "unknown change"))?;
         let step: u16 = value.trim_start_matches("Level ").parse().unwrap_or(0);
         match what {
             "ability" if value == "true" => d[PASSIVE + 4 * n..][..4].copy_from_slice(&ABILITIES[n].1.to_le_bytes()),
             "level" => {
-                let c = command(le16(d, n)).ok_or("unknown command")?;
+                let c = command(le16(d, n)).ok_or(problem!(Lost, "unknown command"))?;
                 if step == c.top {
                     d[n + 2..n + 4].copy_from_slice(&step.to_le_bytes());
                     d[n + 4..n + 6].copy_from_slice(&c.points.to_le_bytes());
                 }
             }
             "add" | "item" if step > 0 => {
-                let c = command(n as u16).ok_or("unknown command")?;
-                let at = unused(d).ok_or("This save has no room for another command")?;
+                let c = command(n as u16).ok_or(problem!(Lost, "unknown command"))?;
+                let at = unused(d).ok_or(problem!(NoRoom, "This save has no room for another command"))?;
                 let points = if what == "add" && step == c.top { c.points } else { 0 };
                 for (k, v) in [c.id, step, points].into_iter().enumerate() {
                     d[at + 2 * k..at + 2 * k + 2].copy_from_slice(&v.to_le_bytes());

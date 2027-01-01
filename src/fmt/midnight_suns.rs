@@ -45,11 +45,11 @@ fn fnv1a(b: &[u8]) -> u32 {
 }
 
 fn i32_at(d: &[u8], p: usize) -> Result<i32, String> {
-    Ok(i32::from_le_bytes(d.get(p..p + 4).ok_or("the save ends early")?.try_into().unwrap()))
+    Ok(i32::from_le_bytes(d.get(p..p + 4).ok_or(problem!(CutOff))?.try_into().unwrap()))
 }
 
 fn i64_at(d: &[u8], p: usize) -> Result<i64, String> {
-    Ok(i64::from_le_bytes(d.get(p..p + 8).ok_or("the save ends early")?.try_into().unwrap()))
+    Ok(i64::from_le_bytes(d.get(p..p + 8).ok_or(problem!(CutOff))?.try_into().unwrap()))
 }
 
 fn usize_at(d: &[u8], p: usize) -> Result<usize, String> {
@@ -65,11 +65,11 @@ fn fstring(d: &[u8], p: usize) -> Result<(String, usize), String> {
         if n == 0 {
             return Ok((String::new(), p));
         }
-        let s = d.get(p..p + n).ok_or("a text runs past the end of the save")?;
+        let s = d.get(p..p + n).ok_or(problem!(CutOff, "a text runs past the end of the save"))?;
         Ok((String::from_utf8_lossy(&s[..n - 1]).into_owned(), p + n))
     } else {
         let n = (n as i64).unsigned_abs().saturating_mul(2).min(usize::MAX as u64) as usize;
-        let s = d.get(p..p + n).ok_or("a text runs past the end of the save")?;
+        let s = d.get(p..p + n).ok_or(problem!(CutOff, "a text runs past the end of the save"))?;
         let units: Vec<u16> = s.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
         Ok((String::from_utf16_lossy(&units).trim_end_matches('\0').to_string(), p + n))
     }
@@ -89,12 +89,12 @@ fn inflate(d: &[u8], mut p: usize) -> Result<(Vec<u8>, usize), String> {
         let packed = usize_at(d, p + 16)?;
         let total = usize_at(d, p + 24)?;
         if chunk == 0 || chunk > MAX_INFLATED || total > MAX_INFLATED || out.len() + total > MAX_INFLATED {
-            return Err("a compressed block of the save has impossible sizes".into());
+            return Err(problem!(Unpack, "a compressed block of the save has impossible sizes").into());
         }
         p += 32;
         let n = total.div_ceil(chunk);
         if n.saturating_mul(16) > d.len().saturating_sub(p) {
-            return Err("a compressed block of the save has impossible sizes".into());
+            return Err(problem!(Unpack, "a compressed block of the save has impossible sizes").into());
         }
         let mut sizes = Vec::with_capacity(n);
         for _ in 0..n {
@@ -103,14 +103,14 @@ fn inflate(d: &[u8], mut p: usize) -> Result<(Vec<u8>, usize), String> {
         }
         let sum = |f: fn(&(usize, usize)) -> usize| sizes.iter().try_fold(0usize, |a, s| a.checked_add(f(s)));
         if sizes.iter().any(|&(c, u)| u > chunk || c > d.len()) || sum(|s| s.0) != Some(packed) || sum(|s| s.1) != Some(total) {
-            return Err("a compressed block of the save does not add up".into());
+            return Err(problem!(Unpack, "a compressed block of the save does not add up").into());
         }
         for (c, u) in sizes {
-            let src = d.get(p..p + c).ok_or("a compressed block runs past the end of the save")?;
+            let src = d.get(p..p + c).ok_or(problem!(Unpack, "a compressed block runs past the end of the save"))?;
             let mut buf = Vec::with_capacity(u);
-            flate2::read::ZlibDecoder::new(src).take(u as u64 + 1).read_to_end(&mut buf).map_err(|e| format!("a compressed block of the save is damaged: {e}"))?;
+            flate2::read::ZlibDecoder::new(src).take(u as u64 + 1).read_to_end(&mut buf).map_err(|e| problem!(Unpack, fmt "a compressed block of the save is damaged: {e}"))?;
             if buf.len() != u {
-                return Err("a compressed block of the save has the wrong size".into());
+                return Err(problem!(Unpack, "a compressed block of the save has the wrong size").into());
             }
             out.extend(buf);
             p += c;
@@ -159,14 +159,14 @@ struct Layout {
 
 fn layout(d: &[u8]) -> Result<Layout, String> {
     if !looks(d) {
-        return Err("not a Midnight Suns save".into());
+        return Err(problem!(OtherFile, "not a Midnight Suns save").into());
     }
-    let body_at = 32 + usize::try_from(i32_at(d, 4)?).map_err(|_| "bad header length")?;
+    let body_at = 32 + usize::try_from(i32_at(d, 4)?).map_err(|_| problem!(Damaged, "bad header length"))?;
     if body_at < 52 || body_at > d.len() {
-        return Err("the save's header runs past its end".into());
+        return Err(problem!(CutOff, "the save's header runs past its end").into());
     }
     if fnv1a(&d[32..body_at]) != u32::from_le_bytes(d[8..12].try_into().unwrap()) || fnv1a(&d[body_at..]) != u32::from_le_bytes(d[12..16].try_into().unwrap()) {
-        return Err("the save's checksums do not match (damaged or a different version)".into());
+        return Err(problem!(Checksum, "the save's checksums do not match (damaged or a different version)").into());
     }
     let (body, end) = inflate(d, body_at)?;
     if end != d.len() || body.is_empty() {
@@ -178,7 +178,7 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
     let mut head = Vec::new();
     put_fstring(&mut head, "SerializedHistory");
     put_fstring(&mut head, "ArrayProperty");
-    let at = crate::fmt::find_bytes(&body, &head).ok_or("the save holds no game history")?;
+    let at = crate::fmt::find_bytes(&body, &head).ok_or(problem!(Nothing, "the save holds no game history"))?;
     if crate::fmt::find_bytes(&body[at + 1..], &head).is_some() {
         return Err("the save holds two game histories".into());
     }
@@ -191,11 +191,11 @@ fn layout(d: &[u8]) -> Result<Layout, String> {
     let count_at = p + 1;
     let count = i32_at(&body, count_at)?;
     if count < 0 || size as i64 != count as i64 + 4 {
-        return Err("the game history's sizes disagree".into());
+        return Err(problem!(Damaged, "the game history's sizes disagree").into());
     }
     let hist_end = count_at + 4 + count as usize;
     if hist_end > body.len() {
-        return Err("the game history runs past the body".into());
+        return Err(problem!(CutOff, "the game history runs past the body").into());
     }
     let (hist, end) = inflate(&body[..hist_end], count_at + 4)?;
     if end != hist_end || hist.is_empty() {
@@ -215,7 +215,7 @@ struct Obj {
 fn objects(h: &[u8]) -> Result<Vec<Obj>, String> {
     let n = i32_at(h, 8)?;
     if n < 0 || n as usize > h.len() / 20 {
-        return Err("the game history has an impossible object count".into());
+        return Err(problem!(Damaged, "the game history has an impossible object count").into());
     }
     let mut p = 12;
     let mut objs = Vec::with_capacity(n as usize);
@@ -228,11 +228,11 @@ fn objects(h: &[u8]) -> Result<Vec<Obj>, String> {
     for o in &mut objs {
         let len = usize_at(h, p)?;
         o.at = p + 8;
-        o.end = o.at.checked_add(len).filter(|&e| e <= h.len()).ok_or("an object runs past the game history")?;
+        o.end = o.at.checked_add(len).filter(|&e| e <= h.len()).ok_or(problem!(CutOff, "an object runs past the game history"))?;
         p = o.end;
     }
     if p != h.len() {
-        return Err("the game history has data after its objects".into());
+        return Err(problem!(Damaged, "the game history has data after its objects").into());
     }
     Ok(objs)
 }
@@ -269,10 +269,10 @@ fn property(h: &[u8], mut p: usize, end: usize, name: &str) -> Result<Option<(Ve
             "BoolProperty" => q += 1,
             _ => {}
         }
-        let guid = *h.get(q).ok_or("the save ends early")?;
+        let guid = *h.get(q).ok_or(problem!(CutOff))?;
         q += 1 + if guid != 0 { 16 } else { 0 };
         if q.saturating_add(size) > end {
-            return Err("a property runs past its object".into());
+            return Err(problem!(CutOff, "a property runs past its object").into());
         }
         if n == name {
             return Ok(Some((inner, q, size)));
@@ -288,7 +288,7 @@ fn map_key(h: &[u8], p: usize) -> Result<((String, [u8; 8]), usize), String> {
         return Err("an inventory entry is stored in an unknown way".into());
     }
     let (path, q) = fstring(h, p + 4)?;
-    let extra: [u8; 8] = h.get(q..q + 8).ok_or("the save ends early")?.try_into().unwrap();
+    let extra: [u8; 8] = h.get(q..q + 8).ok_or(problem!(CutOff))?.try_into().unwrap();
     Ok(((path, extra), q + 8))
 }
 
@@ -311,7 +311,7 @@ fn inventory(h: &[u8]) -> Result<HashMap<Key, (i32, usize)>, String> {
             if prev >= i {
                 return Err("an inventory version comes before the one it changes".into());
             }
-            *root.get(&prev).ok_or("an inventory version changes an unknown one")?
+            *root.get(&prev).ok_or(problem!(Version, "an inventory version changes an unknown one"))?
         };
         root.insert(i, r);
         let state = chains.entry(r).or_default();
@@ -334,11 +334,11 @@ fn inventory(h: &[u8]) -> Result<HashMap<Key, (i32, usize)>, String> {
             p = q + 4;
         }
         if p != at + size {
-            return Err("the inventory's size does not match its entries".into());
+            return Err(problem!(Damaged, "the inventory's size does not match its entries").into());
         }
     }
     let mut with_gloss = chains.into_values().filter(|s| s.keys().any(|k| template(&k.0) == "Currency_Gloss"));
-    let inv = with_gloss.next().ok_or("the save has no inventory with resources")?;
+    let inv = with_gloss.next().ok_or(problem!(Missing, "the save has no inventory with resources"))?;
     if with_gloss.next().is_some() {
         return Err("the save has two inventories with resources".into());
     }
@@ -394,7 +394,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         leaves.push(Leaf { at, max: REAGENT_MAX });
     }
     if resources.is_empty() {
-        return Err("no resources found".into());
+        return Err(problem!(Missing, "no resources found").into());
     }
     let mut root = Map::new();
     root.insert("Resources".into(), Value::Object(resources));
@@ -410,7 +410,7 @@ impl Backend for Backing {
         let l = layout(&self.raw)?;
         let mut hist = l.hist;
         for (id, v) in changes {
-            let leaf = self.leaves.get(*id).ok_or("unknown value")?;
+            let leaf = self.leaves.get(*id).ok_or(problem!(NotInGame))?;
             hist[leaf.at..leaf.at + 4].copy_from_slice(&encode(leaf, v)?);
         }
         let before = layout(&self.raw)?.hist;
@@ -426,7 +426,7 @@ impl Backend for Backing {
         body.extend(packed);
         body.extend(&l.body[l.hist_end..]);
         let mut out = self.raw[..l.body_at].to_vec();
-        out[48..52].copy_from_slice(&i32::try_from(body.len()).map_err(|_| "the save is too big")?.to_le_bytes());
+        out[48..52].copy_from_slice(&i32::try_from(body.len()).map_err(|_| problem!(WontFit))?.to_le_bytes());
         let header_sum = fnv1a(&out[32..l.body_at]);
         out.extend(deflate(&body)?);
         let body_sum = fnv1a(&out[l.body_at..]);
@@ -438,14 +438,14 @@ impl Backend for Backing {
         for (id, v) in changes {
             let want = i32::from_le_bytes(encode(&self.leaves[*id], v)?.try_into().unwrap());
             if at_of.get(&self.leaves[*id].at) != Some(&want) {
-                return Err("the written save did not read back as edited".into());
+                return Err(problem!(Reread, "the written save did not read back as edited").into());
             }
         }
         Ok(out)
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        encode(self.leaves.get(leaf).ok_or("unknown value")?, v).map(|_| ())
+        encode(self.leaves.get(leaf).ok_or(problem!(NotInGame))?, v).map(|_| ())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -454,12 +454,12 @@ impl Backend for Backing {
 }
 
 fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
-    let n = v.as_f64().ok_or("must be a number")?;
+    let n = v.as_f64().ok_or(problem!(Number))?;
     if !n.is_finite() || n < 0.0 || n > l.max {
-        return Err(format!("must be between 0 and {}", l.max));
+        return Err(format!("this must be a number from 0 to {}", l.max));
     }
     if n.fract() != 0.0 {
-        return Err("must be a whole number".into());
+        return Err(problem!(Whole).into());
     }
     Ok((n as i32).to_le_bytes().to_vec())
 }

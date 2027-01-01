@@ -67,7 +67,7 @@ impl Backend for World {
                 let l = &self.leaves[*leaf];
                 let n = int_in(v, 1, l.most.into(), "This number")? as u16;
                 let mut data: Vec<u8> = conn.query_row("SELECT data FROM Container WHERE id = ?1", [l.container], |r| r.get(0)).map_err(err)?;
-                data.get_mut(l.at..l.at + 2).ok_or("a container could not be read back")?.copy_from_slice(&n.to_be_bytes());
+                data.get_mut(l.at..l.at + 2).ok_or(problem!(Reread, "a container could not be read back"))?.copy_from_slice(&n.to_be_bytes());
                 conn.execute("UPDATE Container SET data = ?1 WHERE id = ?2", rusqlite::params![data, l.container]).map_err(err)?;
             }
             conn.execute_batch("COMMIT").map_err(err)?;

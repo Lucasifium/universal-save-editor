@@ -43,7 +43,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (Some(coins), Some(flower), Some(lives), true) = (find(d, COINS, NUMBER), find(d, FLOWER_COINS, NUMBER), lives(d), looks(d)) else {
-        return Err("not a Super Mario Bros. Wonder save".into());
+        return Err(problem!(OtherFile, "not a Super Mario Bros. Wonder save").into());
     };
     let mut b = Builder::new(d);
     // The hundredth coin turns into a life.

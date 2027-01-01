@@ -312,7 +312,7 @@ impl Backend for World {
         let mut todo: BTreeMap<&str, BTreeMap<i64, Change>> = BTreeMap::new();
         for (i, v) in changes {
             let leaf = &self.leaves[*i];
-            let v = v.as_f64().ok_or("expected a number")?;
+            let v = v.as_f64().ok_or(problem!(Number))?;
             let own = match leaf.way {
                 Way::Value => (v, None),
                 Way::Both | Way::Health => (v, Some(v)),
@@ -326,16 +326,16 @@ impl Backend for World {
         }
         let mut cuts: Vec<(Range<usize>, Vec<u8>)> = vec![];
         for (name, all) in todo {
-            let table = self.tables.get(name).ok_or("a list of this save is missing")?;
+            let table = self.tables.get(name).ok_or(problem!(Lost, "a list of this save is missing"))?;
             let mut owners = table.owners.clone();
             let mut values: Vec<Vec<u8>> = table.values.iter().map(|r| self.data[r.clone()].to_vec()).collect();
             for (who, (v, most)) in all {
-                let at = table.of(who).ok_or("a value of this save is missing")?;
+                let at = table.of(who).ok_or(problem!(Lost, "a value of this save is missing"))?;
                 let mut entry = self.data[table.values[at].clone()].to_vec();
                 let whole = 0..entry.len();
-                put(&mut entry, number_at(&self.data[table.values[at].clone()], &whole, "_val").ok_or("a value of this save is missing")?, v);
+                put(&mut entry, number_at(&self.data[table.values[at].clone()], &whole, "_val").ok_or(problem!(Lost, "a value of this save is missing"))?, v);
                 if let Some(most) = most {
-                    let to = number_at(&entry, &whole, "_max").ok_or("a value of this save is missing")?;
+                    let to = number_at(&entry, &whole, "_max").ok_or(problem!(Lost, "a value of this save is missing"))?;
                     put(&mut entry, to, most);
                 }
                 if owners[at].len() == 1 {
@@ -368,7 +368,7 @@ impl Backend for World {
         let leaf = &self.leaves[leaf];
         match v.as_f64() {
             Some(n) if n.fract() == 0.0 && (leaf.least..=leaf.most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between {} and {}", leaf.least, leaf.most)),
+            _ => Err(format!("this must be a whole number from {} to {}", leaf.least, leaf.most)),
         }
     }
 
@@ -415,7 +415,7 @@ fn tables(d: &[u8]) -> Option<HashMap<&'static str, Table>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let tables = tables(d).ok_or("this save has a list the editor doesn't know")?;
+    let tables = tables(d).ok_or(problem!(Layout, "this save has a list the editor doesn't know"))?;
     let mut world = World { data: Arc::new(d.to_vec()), tables: Arc::new(tables), leaves: vec![] };
     let word = |table: &str, who: i64| -> Option<String> {
         let t = world.tables.get(table)?;
@@ -472,7 +472,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         soldiers.insert(name, Value::Object(one));
     }
     if view.is_empty() || soldiers.is_empty() {
-        return Err("no soldiers in this save".into());
+        return Err(problem!(Missing, "no soldiers in this save").into());
     }
     view.insert(SOLDIERS.into(), Value::Object(soldiers));
     let editable: HashMap<String, usize> = leaves.iter().enumerate().map(|(i, (p, _))| (p.clone(), i)).collect();

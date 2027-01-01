@@ -54,7 +54,7 @@ fn bag(d: &[u8]) -> Option<(Vec<Vec<u8>>, Vec<Vec<u8>>)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (list, _) = bag(d).filter(|_| looks(d)).ok_or("the inventory was not found in this save")?;
+    let (list, _) = bag(d).filter(|_| looks(d)).ok_or(problem!(Missing, "the inventory was not found in this save"))?;
     let mut b = Builder::new(d);
     for (name, shown) in ITEMS {
         carried::offer(&mut b, shown, list.iter().any(|n| n == name.as_bytes()), name.to_string());
@@ -63,7 +63,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn carry(d: &mut Vec<u8>, picks: &[(Arc<str>, String)]) -> Result<(), String> {
-    let (mut list, mut places) = bag(d).ok_or("the inventory is missing")?;
+    let (mut list, mut places) = bag(d).ok_or(problem!(Lost, "the inventory is missing"))?;
     carried::apply(&mut list, picks, |tag| Some(tag.as_bytes().to_vec()))?;
     for place in &mut places {
         if !list.contains(place) {
@@ -72,11 +72,11 @@ fn carry(d: &mut Vec<u8>, picks: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     for name in &list {
         if !places.contains(name) {
-            *places.iter_mut().find(|p| p.is_empty()).ok_or("the inventory is full")? = name.clone();
+            *places.iter_mut().find(|p| p.is_empty()).ok_or(problem!(NoRoom))? = name.clone();
         }
     }
     for (tag, keep, names) in [(LIST, 1, &list), (PLACES, 2, &places)] {
-        let (start, end) = chunk(d, tag).ok_or("the inventory is missing")?;
+        let (start, end) = chunk(d, tag).ok_or(problem!(Lost, "the inventory is missing"))?;
         let mut new = d[start..start + keep].to_vec();
         new[0] = list.len() as u8;
         for name in names {

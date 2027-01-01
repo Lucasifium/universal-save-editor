@@ -50,13 +50,13 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 
 /// Writes the save back around `body`. `old` is the whole file as it was read.
 pub fn pack(old: &[u8], body: &[u8]) -> Result<Vec<u8>, String> {
-    let p = parts(old).ok_or("the head of the save can't be read")?;
+    let p = parts(old).ok_or(problem!(Damaged, "the head of the save can't be read"))?;
     if open(old).as_deref() == Some(body) {
         return Ok(old.to_vec());
     }
     let head = new_head(&old[p.head.clone()], old[2], old[3], body)?;
     let packed = lz4_flex::block::compress(body);
-    let size = |n: usize| u32::try_from(n).map(u32::to_le_bytes).map_err(|_| "The save is too big");
+    let size = |n: usize| u32::try_from(n).map(u32::to_le_bytes).map_err(|_| problem!(WontFit));
     let mut out = old[..8].to_vec();
     out.extend((head.len() as u64).to_le_bytes());
     out.extend(size(packed.len())?);
@@ -88,7 +88,7 @@ fn new_head(head: &[u8], game: u8, file: u8, body: &[u8]) -> Result<Vec<u8>, Str
     } else {
         number_after(body, name)
     };
-    let now = now.ok_or("the save's money can't be read")?;
+    let now = now.ok_or(problem!(Damaged, "the save's money can't be read"))?;
     let mut v = super::msgpack::read(&mut &*head).map_err(|e| e.to_string())?;
     let slot = match &mut v {
         M::Array(a) if !campus => a.get_mut(place),
@@ -98,7 +98,7 @@ fn new_head(head: &[u8], game: u8, file: u8, body: &[u8]) -> Result<Vec<u8>, Str
         Some(s) if s.as_i64() == Some(now) => return Ok(head.to_vec()),
         Some(_) if !(-MOST_MONEY..=MOST_MONEY).contains(&now) => return Err(format!("the money must be at most {MOST_MONEY}")),
         Some(s) => *s = now.into(),
-        None => return Err("the head of the save has no money to change".into()),
+        None => return Err(problem!(Missing, "the head of the save has no money to change").into()),
     }
     let mut out = vec![];
     rmpv::encode::write_value(&mut out, &v).map_err(|e| e.to_string())?;
@@ -270,7 +270,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if campus_looks(d) {
         campus(d)
     } else {
-        read(d).ok_or_else(|| "the hospital could not be read".into())
+        read(d).ok_or_else(|| problem!(Damaged, "the hospital could not be read").into())
     }
 }
 
@@ -294,7 +294,7 @@ fn campus(d: &[u8]) -> Result<TreeDoc, String> {
             t.limit(&one(&format!("/LoansSaveData/Loans/2/{i}/OutstandingBalance")), 0, amount);
         }
     } else {
-        return Err("not a level or a career of the campus".into());
+        return Err(problem!(OtherFile, "not a level or a career of the campus").into());
     }
     t.kind_name = CAMPUS.into();
     Ok(t)

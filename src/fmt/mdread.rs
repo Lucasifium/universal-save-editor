@@ -179,7 +179,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         let n = match v.as_str() {
             "true" => 1.0,
             "false" => 0.0,
-            v => v.parse::<u16>().map_err(|_| "this must be a whole number")?.into(),
+            v => v.parse::<u16>().map_err(|_| problem!(Whole))?.into(),
         };
         put(d, tag, n)?;
     }
@@ -191,7 +191,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         }
     }
     if let Some((_, v)) = chosen.iter().find(|(tag, _)| **tag == *PLAY_TIME) {
-        let n = v.parse::<i64>().map_err(|_| "this must be a whole number")?;
+        let n = v.parse::<i64>().map_err(|_| problem!(Whole))?;
         let s = section(d, "GAME").ok_or_else(bad)?;
         let old = s.number(PLAY_TIME);
         for name in [PLAY_TIME, "TotalCummulativePlayTime"] {
@@ -210,9 +210,9 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Metroid Dread save".into());
+        return Err(problem!(OtherFile, "not a Metroid Dread save").into());
     }
-    let items = section(d, ITEMS).ok_or("not a layout of the game that is known")?;
+    let items = section(d, ITEMS).ok_or(problem!(OtherFile, "not a layout of the game that is known"))?;
     let mut b = Builder::new(d);
     if let Some(s) = section(d, "PLAYER") {
         if let Some(Held::Text(id)) = s.get("ScenarioID").map(|v| &v.held) {

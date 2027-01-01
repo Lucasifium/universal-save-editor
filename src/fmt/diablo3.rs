@@ -177,12 +177,12 @@ fn put(outer: &[u8], amounts: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Diablo III account file".into());
+        return Err(problem!(OtherFile, "not a Diablo III account file").into());
     }
-    let purses = purses(&mix(d, true)[START..]).ok_or("this account file could not be read")?;
+    let purses = purses(&mix(d, true)[START..]).ok_or(problem!(Damaged, "this account file could not be read"))?;
     let amounts: Vec<u8> = purses.iter().flat_map(|p| &p.held).flat_map(|(_, n)| n.to_le_bytes()).collect();
     if amounts.is_empty() {
-        return Err("no hero has been made in this account file yet".into());
+        return Err(problem!(NoPlayer, "no hero has been made in this account file yet").into());
     }
     let mut b = Builder::new(&amounts);
     let mut at = 0;

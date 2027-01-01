@@ -113,16 +113,16 @@ fn player(d: &[u8]) -> Option<Range<usize>> {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let d = unpack(file).ok_or("This is not a Crysis save.")?;
+    let d = unpack(file).ok_or(problem!(OtherFile, "This is not a Crysis save"))?;
     let all = 0..d.len();
     let mut t = TextValues::new(&d);
-    let about = tag(&d, &all, "<Metadata ").ok_or("This Crysis save has no description of its level.")?;
+    let about = tag(&d, &all, "<Metadata ").ok_or(problem!(Missing, "This Crysis save has no description of its level"))?;
     for (label, name) in [("Level", "level"), ("Saved", "saveTime")] {
         if let Some(v) = text(&d, quoted(&d, &about, name)) {
             t.show(&["Save", label], v);
         }
     }
-    let player = player(&d).ok_or("The player is missing from this Crysis save.")?;
+    let player = player(&d).ok_or(problem!(NoPlayer, "The player is missing from this Crysis save"))?;
     if let Some(actor) = tag(&d, &player, "<CActor ") {
         let most = text(&d, quoted(&d, &actor, "maxHealth")).and_then(|v| v.parse::<i64>().ok());
         if let Some(most) = most.filter(|m| (1..=10_000).contains(m)) {

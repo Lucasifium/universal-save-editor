@@ -81,7 +81,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (game, people) = people(d).ok_or("This is not an Eye of the Beholder save.")?;
+    let (game, people) = people(d).ok_or(problem!(OtherFile, "This is not an Eye of the Beholder save"))?;
     let mut b = Builder::new(d);
     b.info(&["Party", "Dungeon level"], d[game.level()]);
     b.info(&["Party", "Characters"], people.len());

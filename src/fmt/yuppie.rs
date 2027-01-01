@@ -57,10 +57,10 @@ struct Yuppie {
 impl Backend for Yuppie {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut patches = Patches::default();
-        let mut len = i64::from(u32::from_le_bytes(self.data[self.length..self.length + 4].try_into().map_err(|_| "the save is cut off")?));
+        let mut len = i64::from(u32::from_le_bytes(self.data[self.length..self.length + 4].try_into().map_err(|_| problem!(CutOff))?));
         for (i, v) in changes {
             let at = self.counts[*i].0.clone();
-            let text = v.as_i64().ok_or("expected a whole number")?.to_string();
+            let text = v.as_i64().ok_or(problem!(Whole))?.to_string();
             len += text.len() as i64 + 1 - at.len() as i64;
             patches.add(at.start, at.end, [&[text.len() as u8][..], text.as_bytes()].concat());
         }
@@ -73,7 +73,7 @@ impl Backend for Yuppie {
         let most = self.counts[leaf].1;
         match v.as_i64() {
             Some(n) if (0..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {most}")),
+            _ => Err(format!("this must be a whole number from 0 to {most}")),
         }
     }
 

@@ -28,7 +28,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This isn't a career of the PC version of Tony Hawk's Pro Skater 2.".into());
+        return Err(problem!(OtherFile, "This isn't a career of the PC version of Tony Hawk's Pro Skater 2").into());
     }
     let mut b = Builder::new(d);
     for (n, name) in SKATERS.into_iter().enumerate() {

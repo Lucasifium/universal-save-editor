@@ -28,15 +28,15 @@ struct Reader<'a, 'b> {
 }
 
 fn u32_at(d: &[u8], at: usize) -> Result<u32, String> {
-    super::bytes::u32_at(d, at).ok_or_else(|| "the save ends early".to_string())
+    super::bytes::u32_at(d, at).ok_or_else(|| problem!(CutOff).to_string())
 }
 
 /// A length-prefixed text with its closing zero; returns it and the offset after it.
 fn text(d: &[u8], at: usize) -> Result<(&str, usize), String> {
     let n = u32_at(d, at)? as usize;
-    let end = at.checked_add(4 + n).ok_or("the save ends early")?;
+    let end = at.checked_add(4 + n).ok_or(problem!(CutOff))?;
     match d.get(at + 4..end) {
-        Some([s @ .., 0]) if n > 0 && n < 4096 => std::str::from_utf8(s).map(|s| (s, end)).map_err(|_| "unreadable name".to_string()),
+        Some([s @ .., 0]) if n > 0 && n < 4096 => std::str::from_utf8(s).map(|s| (s, end)).map_err(|_| problem!(Damaged, "unreadable name").to_string()),
         _ => Err(format!("no name at {at:#x}")),
     }
 }
@@ -61,7 +61,7 @@ impl<'a, 'b> Reader<'a, 'b> {
         let (_, p) = text(self.d, at)?;
         let (none, p) = text(self.d, p)?;
         if none != "None" || p + 8 > self.d.len() {
-            return Err(format!("unexpected data at {at:#x}"));
+            return Err(problem!(Layout, fmt "unexpected data at {at:#x}"));
         }
         Ok(p + 8)
     }
@@ -78,17 +78,17 @@ impl<'a, 'b> Reader<'a, 'b> {
     /// their index or key.
     fn property(&mut self, at: usize, path: &mut Vec<String>, depth: usize, named: bool) -> Result<usize, String> {
         if depth > DEEPEST {
-            return Err("the save nests too deep".into());
+            return Err(problem!(Layout, "the save nests too deep").into());
         }
         let d = self.d;
         let (name, p) = text(d, at)?;
         let (ty, p) = text(d, p)?;
         let (_, p) = text(d, p + 4)?;
-        let flag = *d.get(p).ok_or("the save ends early")?;
+        let flag = *d.get(p).ok_or(problem!(CutOff))?;
         let p = p + 1;
         if named {
             if path.iter().map(String::len).sum::<usize>() + name.len() > LONGEST {
-                return Err("the save nests too deep".into());
+                return Err(problem!(Layout, "the save nests too deep").into());
             }
             path.push(name.to_string());
         }
@@ -96,9 +96,9 @@ impl<'a, 'b> Reader<'a, 'b> {
             1 => {
                 let size = u32_at(d, p)? as usize;
                 let v = p + 4;
-                let end = v.checked_add(size).filter(|&e| e < d.len().saturating_sub(3)).ok_or("the save ends early")?;
+                let end = v.checked_add(size).filter(|&e| e < d.len().saturating_sub(3)).ok_or(problem!(CutOff))?;
                 if u32_at(d, end)? != 0 {
-                    return Err(format!("unexpected data at {end:#x}"));
+                    return Err(problem!(Layout, fmt "unexpected data at {end:#x}"));
                 }
                 self.leaf(path, ty, v, size);
                 end + 4
@@ -106,7 +106,7 @@ impl<'a, 'b> Reader<'a, 'b> {
             3 | 4 => {
                 let n = u32_at(d, p + 4)? as usize;
                 if u32_at(d, p)? != 0 || n > d.len() / 8 {
-                    return Err(format!("unexpected data at {p:#x}"));
+                    return Err(problem!(Layout, fmt "unexpected data at {p:#x}"));
                 }
                 let mut q = p + 8;
                 if flag == 4 {
@@ -135,7 +135,7 @@ impl<'a, 'b> Reader<'a, 'b> {
                 }
                 q
             }
-            _ => return Err(format!("unknown property kind {flag} at {p:#x}")),
+            _ => return Err(problem!(Layout, fmt "unknown property kind {flag} at {p:#x}")),
         };
         if named {
             path.pop();
@@ -184,10 +184,10 @@ impl<'a, 'b> Reader<'a, 'b> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let start = class_end(d).ok_or("not a Gears of War: E-Day save")?;
+    let start = class_end(d).ok_or(problem!(OtherFile, "not a Gears of War: E-Day save"))?;
     let (none, mut p) = text(d, start + 1)?;
     if none != "None" {
-        return Err("not a Gears of War: E-Day save".into());
+        return Err(problem!(OtherFile, "not a Gears of War: E-Day save").into());
     }
     for _ in 0..4 {
         if u32_at(d, p)? != 0 {
@@ -208,10 +208,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let (_, q) = text(d, q)?;
         let (_, q) = text(d, q + 4)?;
-        let flag = *d.get(q).ok_or("the save ends early")?;
+        let flag = *d.get(q).ok_or(problem!(CutOff))?;
         let n = u32_at(d, q + 5)? as usize;
         if flag != 3 || u32_at(d, q + 1)? != 0 || n > d.len() / 8 {
-            return Err(format!("unexpected data at {q:#x}"));
+            return Err(problem!(Layout, fmt "unexpected data at {q:#x}"));
         }
         // Objects are named like "TCSaveHeaderBase_2147402818"; the number changes every save.
         let short = name.rsplit_once('_').filter(|(_, n)| n.bytes().all(|c| c.is_ascii_digit())).map_or(name, |(s, _)| s);

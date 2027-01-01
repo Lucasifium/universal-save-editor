@@ -69,7 +69,7 @@ fn number(d: &[u8], all: &[Tag], name: &str) -> Option<(usize, i32)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let player = record(d, PLAYER).ok_or("This save holds no game in progress")?;
+    let player = record(d, PLAYER).ok_or(problem!(Nothing, "This save holds no game in progress"))?;
     let mut b = Builder::new(d);
     if let Some((at, _)) = number(d, &player, "FaithValue") {
         b.ranged(&["Hinako", "Faith"], at, Kind::I32, 0, i32::MAX.into());

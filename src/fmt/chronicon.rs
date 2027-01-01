@@ -95,7 +95,7 @@ pub fn pack(w: &Wrap, plain: &[u8]) -> Result<Vec<u8>, String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Chronicon character".into());
+        return Err(problem!(OtherFile, "not a Chronicon character").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Character", "Level"], 24, Kind::F64Int, 1, 300);

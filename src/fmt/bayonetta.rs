@@ -62,7 +62,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Bayonetta save".into());
+        return Err(problem!(OtherFile, "not a Bayonetta save").into());
     }
     let mut b = Builder::new(d);
     let earlier = earlier(d);

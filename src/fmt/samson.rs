@@ -105,9 +105,9 @@ fn table(d: &[u8], places: &Prop, items: &[(String, usize)]) -> Option<Vec<(Stri
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Samson save".into());
+        return Err(problem!(OtherFile, "not a Samson save").into());
     }
-    read(d).ok_or_else(|| "Samson's items could not be read".into())
+    read(d).ok_or_else(|| problem!(Damaged, "Samson's items could not be read").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

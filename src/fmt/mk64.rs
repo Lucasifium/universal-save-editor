@@ -44,7 +44,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Mario Kart 64 save".into());
+        return Err(problem!(OtherFile, "not a Mario Kart 64 save").into());
     }
     let chars: Vec<(String, u64)> = CHARS.iter().enumerate().map(|(i, n)| (n.to_string(), i as u64)).collect();
     let mut b = Builder::new(d);

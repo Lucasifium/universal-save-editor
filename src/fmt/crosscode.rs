@@ -90,7 +90,7 @@ fn close_value(orig: &Value, new: &Value) -> Result<Value, String> {
         // A slot that couldn't be opened stays the same string: keep it as it was.
         (Value::String(s), Value::String(n)) if s.starts_with(PREFIX) && s == n => orig.clone(),
         (Value::String(s), _) if s.starts_with(PREFIX) => {
-            let (salt, plain) = decrypt(s).ok_or("a save slot could not be read again")?;
+            let (salt, plain) = decrypt(s).ok_or(problem!(Damaged, "a save slot could not be read again"))?;
             let before: Value = serde_json::from_slice(&plain).map_err(|e| e.to_string())?;
             if &before == new {
                 orig.clone()

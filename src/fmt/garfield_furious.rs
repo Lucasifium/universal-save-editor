@@ -37,7 +37,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = pairs(d).ok_or("not a Garfield Kart save")?;
+    let all = pairs(d).ok_or(problem!(OtherFile, "not a Garfield Kart save"))?;
     let mut view = Map::new();
     if let Some(n) = value(&all, "coins").and_then(|r| read(&d[r.clone()], Kind::Number(0, 0))) {
         view.insert("Garage".into(), serde_json::json!({ "Coins": n }));
@@ -56,7 +56,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         tracks.insert(name, Value::Object(row));
     }
     if spans.is_empty() {
-        return Err("no tracks in this save".into());
+        return Err(problem!(Missing, "no tracks in this save").into());
     }
     view.insert("Tracks".into(), tracks.into());
     Ok(finish_padded(d, view.into(), spans, KIND))

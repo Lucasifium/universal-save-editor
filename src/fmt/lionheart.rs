@@ -81,7 +81,7 @@ fn words(name: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let text = unpack(d).ok_or("This is not a Lionheart character.")?;
+    let text = unpack(d).ok_or(problem!(OtherFile, "This is not a Lionheart character"))?;
     let line = |name: &str| between(&text, 0, &format!("\t{name}="), b'\n');
     let mut t = TextValues::new(&text);
     t.inside(d, pack);

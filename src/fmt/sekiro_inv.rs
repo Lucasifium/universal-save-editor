@@ -225,19 +225,19 @@ impl Inventory {
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let (row, is_qty) = self.row(leaf).ok_or("unknown value")?;
+        let (row, is_qty) = self.row(leaf).ok_or(problem!(NotInGame))?;
         if is_qty {
             return int_in(v, 0, 9_999, "Quantity").map(|_| ());
         }
-        let name = v.as_str().ok_or("pick an item from the list")?;
+        let name = v.as_str().ok_or(problem!(PickOne))?;
         if name != row.orig_name && name != EMPTY && !names().by_name.contains_key(name) {
-            return Err(format!("\u{201C}{name}\u{201D} isn't a Sekiro item"));
+            return Err(problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Sekiro item"));
         }
         if row.quick && name != row.orig_name {
-            return Err("this item is set in a quick-item slot \u{2014} take it off there in the game first".into());
+            return Err(problem!(InUse, "this item is set in a quick-item slot \u{2014} take it off there in the game first").into());
         }
         if !row.listed && name == EMPTY {
-            return Err("items this far down the list can't be removed here \u{2014} set the quantity instead".into());
+            return Err(problem!(CantRemove, "items this far down the list can't be removed here \u{2014} set the quantity instead").into());
         }
         Ok(())
     }
@@ -300,7 +300,7 @@ impl Inventory {
             } else if name == row.orig_name {
                 row.orig
             } else {
-                Some(*names().by_name.get(name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't a Sekiro item"))?)
+                Some(*names().by_name.get(name).ok_or_else(|| problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Sekiro item"))?)
             };
             let o = row.off;
             match (row.orig, new) {
@@ -337,7 +337,7 @@ impl Inventory {
             for &(_, id) in added.iter().filter(|(li, _)| *li == i) {
                 let n = (0..t.cap).map(|k| entry(out, t.start + k * ENTRY)).filter(|e| is_good(*e) && e[0] & 0x0FFF_FFFF == id).count();
                 if n > 1 {
-                    return Err(format!("{} already has {} \u{2014} change its quantity instead", t.section, good_name(id)));
+                    return Err(problem!(AlreadyThere, fmt "{} already has {} \u{2014} change its quantity instead", t.section, good_name(id)));
                 }
             }
             let n = le32_or_0(out, t.count_at) as i64 + delta[i];

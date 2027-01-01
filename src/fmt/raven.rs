@@ -355,9 +355,9 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let game = game(d).ok_or("This is not a save of Jedi Knight II, Jedi Academy or Elite Force.")?;
+    let game = game(d).ok_or(problem!(OtherFile, "This is not a save of Jedi Knight II, Jedi Academy or Elite Force"))?;
     let odd = "What the player carries was not found in this save.";
-    let all = chunks(d, game).ok_or("This save is damaged or cut short.")?;
+    let all = chunks(d, game).ok_or(problem!(CutOff))?;
     let (places, body) = places(game, &all).ok_or(odd)?;
     let inner = gather(&all, &places);
     let row = words(&inner);

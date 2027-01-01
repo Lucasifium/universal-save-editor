@@ -46,7 +46,7 @@ pub fn reseal(plain: &mut [u8]) -> Result<(), String> {
     }
     let fs = size(plain);
     if fs == 0 || fs + 0x10 > plain.len() {
-        return Err("the save's size field no longer fits it".into());
+        return Err(problem!(WontFit, "the save's size field no longer fits it").into());
     }
     let crc = crc32(&plain[0x10..0x10 + fs]);
     plain[0x0C..0x10].copy_from_slice(&crc.to_le_bytes());
@@ -118,7 +118,7 @@ pub fn open(blob: &[u8], accounts: &[String]) -> Option<(String, Vec<u8>)> {
 /// Encrypts a plain save again, with a fresh CRC and MD5.
 pub fn close(account: &str, plain: &[u8]) -> Result<Vec<u8>, String> {
     if plain.len() % 16 != 0 {
-        return Err("the save's length must stay a multiple of 16".into());
+        return Err(problem!(SameSize, "the save's length must stay a multiple of 16").into());
     }
     let mut out = plain.to_vec();
     reseal(&mut out)?;
@@ -191,7 +191,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     use super::fields::{Builder, Checksum, Kind};
     if !looks(d) {
-        return Err("not a Kingdom Hearts III save".into());
+        return Err(problem!(OtherFile, "not a Kingdom Hearts III save").into());
     }
     let mut b = Builder::new(d);
     let old = size(d) == OLD_SIZE;

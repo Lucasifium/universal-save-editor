@@ -125,10 +125,10 @@ pub fn name(id: i32) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = split(d).ok_or("not a The Forest save")?;
+    let l = split(d).ok_or(problem!(OtherFile, "not a The Forest save"))?;
     let recs = records(&l.inner);
     if recs.is_empty() {
-        return Err("no inventory found".into());
+        return Err(problem!(Missing, "no inventory found").into());
     }
     let mut b = Builder::new(&l.inner);
     if let Some(stats) = player_stats(&l.inner) {
@@ -146,7 +146,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             key = format!("{} ({k})", name(id));
             k += 1;
         }
-        b.ranged(&["Inventory", &key, "Amount"], off, Kind::I32, 0, i64::from(i32::MAX)).ok_or("the inventory is cut short")?;
+        b.ranged(&["Inventory", &key, "Amount"], off, Kind::I32, 0, i64::from(i32::MAX)).ok_or(problem!(CutOff, "the inventory is cut short"))?;
         // Bags and pouches found later add to the item's own limit (field 04).
         let bonus = i32_at(&l.inner, off + 16).unwrap_or(0);
         b.info(&["Inventory", &key, "Max amount"], if max == i32::MAX { -1 } else { i64::from(max) + i64::from(bonus) });
@@ -329,7 +329,7 @@ fn add_items(inner: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), S
     if new.is_empty() {
         return Ok(());
     }
-    let b = bag(inner).ok_or("The inventory changed while saving.")?;
+    let b = bag(inner).ok_or(problem!(Moved))?;
     let held = b.held + new.len() / RECORD;
     let room = u32at(inner, b.room).unwrap_or(0);
     let mut writes = b.counts.map(|at| (at, held)).to_vec();

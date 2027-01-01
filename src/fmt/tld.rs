@@ -147,7 +147,7 @@ pub(crate) fn restring(root: &mut Value, list: &[(String, As)]) -> Result<(), St
 
 /// Packs every level again.
 pub fn pack(w: &Wrapped, data: &[u8]) -> Result<Vec<u8>, String> {
-    let mut root: Value = serde_json::from_slice(data).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
+    let mut root: Value = serde_json::from_slice(data).map_err(|e| problem!(Json, fmt "The save is no longer valid JSON: {e}"))?;
     restring(&mut root, &w.0)?;
     let text = serde_json::to_string(&root).map_err(|e| e.to_string())?;
     Ok(lzf_compress(text.as_bytes()))

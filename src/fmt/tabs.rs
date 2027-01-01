@@ -111,7 +111,7 @@ impl Locked {
 
 impl Additions for Locked {
     fn check(&self, _: usize, v: &Value) -> Result<(), String> {
-        v.as_bool().map(|_| ()).ok_or_else(|| "must be on/off".into())
+        v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into())
     }
 
     fn write(&self, file: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {

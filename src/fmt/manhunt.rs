@@ -54,8 +54,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let me = player(d).ok_or("The player isn't in this Manhunt save.")?;
-    let reached = i32_at(d, REACHED).and_then(|n| usize::try_from(n).ok()).filter(|n| *n < SCENES).ok_or("The scene isn't in this Manhunt save.")?;
+    let me = player(d).ok_or(problem!(NoPlayer, "The player isn't in this Manhunt save"))?;
+    let reached = i32_at(d, REACHED).and_then(|n| usize::try_from(n).ok()).filter(|n| *n < SCENES).ok_or(problem!(Missing, "The scene isn't in this Manhunt save"))?;
     let mut b = Builder::new(d);
     b.info(&["Player", tx("Scene")], reached as u64 + 1);
     b.ranged(&["Player", "Health"], me + TO_HEALTH, Kind::I32, 1, 100);

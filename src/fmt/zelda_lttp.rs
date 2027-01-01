@@ -36,7 +36,7 @@ const BOTTLES: &[&str] = &["Empty slot", "Mushroom (unused)", "Bottle", "Life me
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an A Link to the Past save".into());
+        return Err(problem!(OtherFile, "not an A Link to the Past save").into());
     }
     let mut b = Builder::new(d);
     let mut found = 0;
@@ -87,7 +87,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Slots in use"], found);
     if found == 0 {
-        return Err("no slot in this save has been started".into());
+        return Err(problem!(Nothing, "no slot in this save has been started").into());
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Health counts eighths of a heart (8 = one heart); rupees follow the on-screen counter. The slot's sum is kept right; the game's spare copy is left alone and is only used when the first fails its check.")))
 }

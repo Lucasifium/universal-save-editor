@@ -134,7 +134,7 @@ fn item(b: &mut Builder, d: &[u8], item: &Thing, heroes: &[(u32, &str)], seen: &
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Grom save".into());
+        return Err(problem!(OtherFile, "not a Grom save").into());
     }
     let things = things(d);
     let mut b = Builder::new(d);
@@ -154,7 +154,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         item(&mut b, d, t, &heroes, &mut seen);
     }
     if b.is_empty() {
-        return Err("no hero in this save".into());
+        return Err(problem!(NoPlayer, "no hero in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

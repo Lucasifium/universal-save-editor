@@ -48,14 +48,14 @@ fn sums(d: &mut Vec<u8>) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (books, size) = block(d, BOOKS).filter(|b| b.1 >= 16 && looks(d)).ok_or("This is not a save of The Godfather: The Game.")?;
+    let (books, size) = block(d, BOOKS).filter(|b| b.1 >= 16 && looks(d)).ok_or(problem!(OtherFile, "This is not a save of The Godfather: The Game"))?;
     if u64::from(u32_at(d, books + 4).unwrap_or(0)) * 12 + 28 != size as u64 {
-        return Err("The money records of this save are laid out in a way this editor doesn't know.".into());
+        return Err(problem!(Layout, "The money records of this save are laid out in a way this editor doesn't know").into());
     }
     let mut whole = d.to_vec();
     sums(&mut whole);
     if whole != d {
-        return Err("The checksums of this save don't match, so it may be damaged.".into());
+        return Err(problem!(Checksum, "The checksums of this save don't match, so it may be damaged").into());
     }
     let mut b = Builder::new(d);
     let name: Vec<u8> = d[NAME..NAME + 0x3F].iter().copied().take_while(|c| *c != 0).collect();

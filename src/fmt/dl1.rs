@@ -203,7 +203,7 @@ fn belongings(b: &mut Builder, bags: &[Bag]) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Dying Light save".into());
+        return Err(problem!(OtherFile, "not a Dying Light save").into());
     }
     let mut b = Builder::new(d);
     let bags = bags(d);
@@ -245,7 +245,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     belongings(&mut b, &bags);
     if !any {
-        return Err("no skill trees found".into());
+        return Err(problem!(Missing, "no skill trees found").into());
     }
     Ok(b.finish("Dying Light save (2015)", Checksum::None).with_note(
         crate::i18n::tx("Skill tree levels (every copy the save keeps is changed together). The game may work a level out again from the experience in that tree."),

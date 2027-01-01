@@ -289,7 +289,7 @@ pub fn from_text(s: &str) -> Result<Vec<(String, i64)>, String> {
         let (name, level) = part.rsplit_once(' ').ok_or("write each enchantment as its name and level, like sharpness 5")?;
         let name = name.trim();
         let name = name.strip_prefix("minecraft:").unwrap_or(name).to_string();
-        let level = level.parse().map_err(|_| "the level must be a whole number".to_string())?;
+        let level = level.parse().map_err(|_| "the level: this must be a whole number".to_string())?;
         if out.iter().any(|(n, _)| *n == name) {
             return Err(format!("{name} is there twice"));
         }
@@ -529,7 +529,7 @@ impl Edition {
                 Some(n) => n.parse().ok(),
                 None => POTIONS.iter().find(|p| want.potion.strip_prefix("minecraft:") == Some(p.0)).and_then(|p| p.2).and_then(|n| i16::try_from(n).ok()),
             };
-            return put(it, "Damage", Tag::Short(n.ok_or("this version of the game doesn't have that potion")?));
+            return put(it, "Damage", Tag::Short(n.ok_or(problem!(Version, "this version of the game doesn't have that potion"))?));
         }
         let new = Tag::String(want.potion.clone());
         match self.potion_at(it).and_then(|p| get_mut(it, &p)) {
@@ -577,7 +577,7 @@ impl Edition {
             put(it, self.id_key(), Tag::String(want.item.clone()))?;
         }
         if want.count != value(it, self.count_key()).and_then(int).unwrap_or(1) {
-            put(it, self.count_key(), if self.components() { Tag::Int(want.count as i32) } else { Tag::Byte(i8::try_from(want.count).map_err(|_| "The count must be between 1 and 127")?) })?;
+            put(it, self.count_key(), if self.components() { Tag::Int(want.count as i32) } else { Tag::Byte(i8::try_from(want.count).map_err(|_| "The count: this must be a number from 1 to 127")?) })?;
         }
         let has = self.damage_at(it).and_then(|p| int(get(it, &p)?)).unwrap_or(0);
         if want.damage != has {
@@ -815,7 +815,7 @@ impl Slots {
                 _ => return Err(MISSING.into()),
             }
         }
-        let after = find(root, little_endian).ok_or("the player can't be read after the change")?;
+        let after = find(root, little_endian).ok_or(problem!(Damaged, "the player can't be read after the change"))?;
         for (i, want) in wanted {
             let sorted = |s: &Stack| {
                 let mut s = s.clone();
@@ -824,7 +824,7 @@ impl Slots {
             };
             let now = after.slots.iter().find(|s| s.row == self.slots[*i].row).map(|s| sorted(&s.was));
             if now != Some(sorted(want)) {
-                return Err(format!("slot {} can't hold that item; nothing was written", self.slots[*i].row));
+                return Err(problem!(WrongPlace, fmt "slot {} can't hold that item; nothing was written", self.slots[*i].row));
             }
         }
         if after.doubled > self.doubled {
@@ -863,10 +863,10 @@ impl Slots {
         }
         if !self.edition.flat() {
             let known = space != "minecraft" || self.edition.legacy().any(|it| it.id == name);
-            return if known { Ok(()) } else { Err(format!("this version of the game has no item called {name} that can be added here")) };
+            return if known { Ok(()) } else { Err(problem!(NotInGame, fmt "this version of the game has no item called {name} that can be added here")) };
         }
         if space == "minecraft" && !item(name).is_some_and(|it| self.edition.knows(it)) {
-            return Err(format!("this version of the game has no item called {name} that can be added here"));
+            return Err(problem!(NotInGame, fmt "this version of the game has no item called {name} that can be added here"));
         }
         Ok(())
     }
@@ -879,7 +879,7 @@ impl Slots {
         if self.edition.potions().any(|p| p == potion) {
             return Ok(());
         }
-        Err(format!("this version of the game has no potion called {potion}"))
+        Err(problem!(NotInGame, fmt "this version of the game has no potion called {potion}"))
     }
 
     /// Checks an enchantment list for slot `i` holding `item_id`.
@@ -891,12 +891,12 @@ impl Slots {
                 continue;
             }
             if !(1..=MAX_LEVEL).contains(level) {
-                return Err(format!("the level must be between 1 and {MAX_LEVEL}"));
+                return Err(format!("the level: this must be a number from 1 to {MAX_LEVEL}"));
             }
             let known = enchantments().iter().any(|e| e.id == name && self.edition.has(e));
             let modded = !self.edition.numbered() && name.contains(':') && !name.contains(char::is_whitespace);
             if before.is_none() && !known && !modded {
-                return Err(format!("this version of the game has no enchantment called {name}"));
+                return Err(problem!(NotInGame, fmt "this version of the game has no enchantment called {name}"));
             }
         }
         Ok(())

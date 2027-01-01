@@ -33,10 +33,10 @@ struct Text {
 
 fn written(v: &Value, whole: bool) -> Result<String, String> {
     if whole {
-        return v.as_i64().filter(|n| (1..=99).contains(n)).map(|n| n.to_string()).ok_or_else(|| "Enter a whole number from 1 to 99".into());
+        return v.as_i64().filter(|n| (1..=99).contains(n)).map(|n| n.to_string()).ok_or_else(|| "this must be a whole number from 1 to 99".into());
     }
     // The game keeps six digits.
-    v.as_f64().filter(|n| (0.0..=1e8).contains(n)).map(|n| (n as f32).to_string()).ok_or_else(|| "Enter a number from 0 to 100000000".into())
+    v.as_f64().filter(|n| (0.0..=1e8).contains(n)).map(|n| (n as f32).to_string()).ok_or_else(|| "this must be a number from 0 to 100000000".into())
 }
 
 impl Backend for Text {

@@ -2,6 +2,9 @@
 //! browser version (`web.rs`). `run_desktop` starts the window; the readers in
 //! `fmt/` decide what each save is.
 
+// First, as its `problem!` is used all over.
+#[macro_use]
+mod problem;
 #[cfg(test)]
 mod alloc_count;
 #[cfg(test)]

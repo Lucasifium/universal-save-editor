@@ -17,8 +17,8 @@ struct Lines {
 
 fn written(v: &Value, decimals: Option<usize>) -> Result<String, String> {
     match decimals {
-        None => v.as_i64().and_then(|n| i32::try_from(n).ok()).map(|n| n.to_string()).ok_or_else(|| "Enter a whole number".into()),
-        Some(n) => v.as_f64().filter(|f| f.abs() < 1e9).map(|f| format!("{f:.n$}")).ok_or_else(|| "Enter a number".into()),
+        None => v.as_i64().and_then(|n| i32::try_from(n).ok()).map(|n| n.to_string()).ok_or_else(|| problem!(Whole).into()),
+        Some(n) => v.as_f64().filter(|f| f.abs() < 1e9).map(|f| format!("{f:.n$}")).ok_or_else(|| problem!(Number).into()),
     }
 }
 

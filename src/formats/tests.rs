@@ -661,7 +661,7 @@ fn evas_envelope_round_trip() {
     let raw = wrap(&Layer::Evas, body.clone()).unwrap();
     assert_eq!(&raw[..8], b"EVAS\x01\x00\x00\x00");
     let opts = Options::default();
-    let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
+    let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None, needs: None };
     let (layer, inner) = peel(&raw, &mut ctx, &JsonOnce::new(&raw)).unwrap();
     assert_eq!(layer, Layer::Evas);
     assert_eq!(inner, body);
@@ -838,7 +838,7 @@ fn the_fall_opens_the_area_the_party_is_in() {
         w.write_all(&vec![b'x'; len]).unwrap();
     }
     let zip = w.finish().unwrap().into_inner();
-    assert_eq!(generic_unzip(&zip, &mut Ctx { opts: &Options::default(), zip_entries: vec![], hint: None }).unwrap().1.len(), 50);
+    assert_eq!(generic_unzip(&zip, &mut Ctx { opts: &Options::default(), zip_entries: vec![], hint: None, needs: None }).unwrap().1.len(), 50);
 }
 
 #[test]

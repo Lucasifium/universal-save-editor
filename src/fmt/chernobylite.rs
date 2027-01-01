@@ -107,7 +107,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let boxes = [("Backpack", "InventoryItems"), ("Storage", "StorageItems")];
     for (label, name) in boxes {
-        let found = stacks(d, name).ok_or("the items can't be read")?;
+        let found = stacks(d, name).ok_or(problem!(Damaged, "the items can't be read"))?;
         let mut i = 0;
         for (item, at) in found {
             let Some((_, most)) = STACKS.iter().find(|s| s.0 == item) else { continue };
@@ -118,7 +118,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no items in this save yet".into());
+        return Err(problem!(Missing, "no items in this save yet").into());
     }
     let mut doc = b.finish(KIND, Checksum::None);
     for (label, _) in boxes {

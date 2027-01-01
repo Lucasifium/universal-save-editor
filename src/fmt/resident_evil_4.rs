@@ -109,7 +109,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         if sums(d, at).iter().any(|(at, sum)| u32_at(d, *at) != Some(*sum)) {
-            return Err(format!("The checksum of slot {} doesn't match, so the save may be damaged.", n + 1));
+            return Err(problem!(Checksum, fmt "The checksum of slot {} doesn't match, so the save may be damaged", n + 1));
         }
         let seconds = u32_at(d, at + SECONDS).unwrap_or(0);
         b.info(&["Slots", slot, tx("Play time")], format!("{}:{:02}:{:02}", seconds / 3600, seconds / 60 % 60, seconds % 60));

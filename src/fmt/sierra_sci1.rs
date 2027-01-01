@@ -126,8 +126,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let m = memory(d).ok_or("The game's memory in this save could not be unpacked.")?.bytes;
-    let Found { game, globals, objects } = find(&m).ok_or("The game's objects were not found in this save.")?;
+    let m = memory(d).ok_or(problem!(Unpack, "The game's memory in this save could not be unpacked"))?.bytes;
+    let Found { game, globals, objects } = find(&m).ok_or(problem!(Missing, "The game's objects were not found in this save"))?;
     let var = |i: usize| u16_at(&m, globals + 2 * i).unwrap_or(0);
     let mut b = Builder::new(&m);
     b.inside(d, put);

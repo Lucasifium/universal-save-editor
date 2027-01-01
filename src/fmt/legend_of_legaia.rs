@@ -49,7 +49,7 @@ fn bag_choices() -> Choices {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not a Legend of Legaia save".into());
+        return Err(problem!(OtherFile, "not a Legend of Legaia save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

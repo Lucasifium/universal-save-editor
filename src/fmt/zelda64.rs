@@ -98,7 +98,7 @@ pub(crate) fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, sram) = find(d).ok_or("not an Ocarina of Time save")?;
+    let (_, sram) = find(d).ok_or(problem!(OtherFile, "not an Ocarina of Time save"))?;
     let mut b = Builder::new(&sram);
     b.inside(d, put);
     let mut used = 0;
@@ -111,7 +111,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Files in use"], used);
     if used == 0 {
-        return Err("no Ocarina of Time file has been started".into());
+        return Err(problem!(Nothing, "no Ocarina of Time file has been started").into());
     }
     let mut doc = b.finish(KIND, Checksum::Touched(fix));
     MagicMeter::link(&mut doc);
@@ -157,7 +157,7 @@ impl crate::tree::Rules for MagicMeter {
     }
     fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
         match Self::most(ptr, view).filter(|_| ptr.ends_with("/General/Magic")) {
-            Some(most) if v.as_i64() > Some(most) => Err(format!("must be between 0 and {most}")),
+            Some(most) if v.as_i64() > Some(most) => Err(format!("this must be a number from 0 to {most}")),
             _ => Ok(()),
         }
     }

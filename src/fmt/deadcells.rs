@@ -100,7 +100,7 @@ impl Backend for Progress {
         let progress = self.block.with(view)?.write();
         // Read back before anything is saved: an object can be mentioned from more than one place.
         if Block::parse(&progress, "User").is_none_or(|b| b.view() != *view) {
-            return Err("the progress no longer reads the same after this change".into());
+            return Err(problem!(Reread, "the progress no longer reads the same after this change").into());
         }
         let mut out = (progress.len() as u32).to_le_bytes().to_vec();
         out.extend(progress);

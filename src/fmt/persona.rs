@@ -145,7 +145,7 @@ impl Rules for Links {
         }
         // A Persona that wasn't in the file has no old level or stats to go back to.
         if slot && (key == "Level" || STATS.contains(&key)) && v.as_i64().is_none_or(|n| n < 1) && !self.as_read(&format!("{base}/Persona"), view) {
-            return Err("Must be between 1 and 99".into());
+            return Err("this must be a number from 1 to 99".into());
         }
         Ok(())
     }

@@ -299,7 +299,7 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, value: &str) -> Option<Result
     if kind != "dlw" {
         return super::nintendo::change(d, kind, at, value);
     }
-    let Ok(level) = value.parse::<u16>() else { return Some(Err("this must be a whole number".to_string())) };
+    let Ok(level) = value.parse::<u16>() else { return Some(Err(problem!(Whole).to_string())) };
     let had = le16_or_0(d, at) != u16::MAX;
     put(d, at, &level.wrapping_sub(1).to_le_bytes());
     if !had && level > 0 {

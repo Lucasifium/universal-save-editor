@@ -146,7 +146,7 @@ fn choices(list: &[&str], none: u64, ids: impl Iterator<Item = usize>) -> Choice
 
 pub fn parse_1(d: &[u8]) -> Result<TreeDoc, String> {
     if !is_1(d) {
-        return Err("not a Final Fantasy (PlayStation) save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy (PlayStation) save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
@@ -200,7 +200,7 @@ fn shown_2(d: &[u8]) -> Option<usize> {
 
 pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     if !is_2(d) {
-        return Err("not a Final Fantasy II (PlayStation) save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy II (PlayStation) save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

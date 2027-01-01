@@ -188,7 +188,7 @@ pub fn looks(d: &[u8], path: Option<&Path>) -> bool {
 
 pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
-    let file = file(d, path).ok_or("Not an X-COM save file")?;
+    let file = file(d, path).ok_or(problem!(OtherFile, "Not an X-COM save file"))?;
     match file {
         File::Funds => {
             b.ranged(&["Funds", "Money"], 0, Kind::I32, 0, 2_146_000_000);
@@ -197,7 +197,7 @@ pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
         File::Bases => bases(&mut b, if d.len() == BASES * UFO_BASE.size { &UFO_BASE } else { &DEEP_BASE }),
     }
     if b.is_empty() {
-        return Err("Nothing to edit in this X-COM file".into());
+        return Err(problem!(Nothing, "Nothing to edit in this X-COM file").into());
     }
     let game = match d.len() {
         n if n == SOLDIERS * UFO_SOLDIER.size || n == BASES * UFO_BASE.size => "X-COM: UFO Defense",
@@ -312,7 +312,7 @@ fn bases(b: &mut Builder, l: &Base) {
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, _) in changes.iter().filter(|(_, v)| v == "true") {
         let n: Vec<usize> = tag.split(':').filter_map(|p| p.parse().ok()).collect();
-        let [at, facilities, days] = n[..] else { return Err("Unknown base".into()) };
+        let [at, facilities, days] = n[..] else { return Err(problem!(Lost, "Unknown base").into()) };
         for i in 0..FACILITIES {
             if d[at + facilities + i] != EMPTY && d[at + days + i] != EMPTY && d[at + days + i] > 1 {
                 d[at + days + i] = 1;

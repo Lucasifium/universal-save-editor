@@ -114,7 +114,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let items = walk(d).ok_or("Not a The Evil Within 2 global.tsb, or it is damaged.")?;
+    let items = walk(d).ok_or(problem!(OtherFile, "Not a The Evil Within 2 global.tsb, or it is damaged"))?;
     let mut b = Builder::new(d);
     for &(key, group, label) in NAMES {
         if let Some(item) = items.iter().find(|i| i.name == key) {

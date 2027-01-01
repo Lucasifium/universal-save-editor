@@ -49,7 +49,7 @@ fn parts(d: &[u8], at: usize) -> i64 {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Ground Zeroes save".into());
+        return Err(problem!(OtherFile, "not a Ground Zeroes save").into());
     }
     let get = |at: usize| u32_at(d, at).map_or(0, i64::from);
     let mut b = Builder::new(d);
@@ -76,7 +76,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&[group, name, "Cleared"], get(at + CLEARED));
     }
     if b.is_empty() {
-        return Err("no mission was cleared in this save".into());
+        return Err(problem!(Missing, "no mission was cleared in this save").into());
     }
     Ok(b.finish(KIND, Checksum::Touched(keep_parts)))
 }

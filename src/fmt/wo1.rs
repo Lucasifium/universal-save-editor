@@ -27,7 +27,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Warriors Orochi save".into());
+        return Err(problem!(OtherFile, "not a Warriors Orochi save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Army", "Growth Points"], 0x40C8, Kind::U32, 0, 99_999);

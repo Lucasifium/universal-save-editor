@@ -20,7 +20,7 @@ fn list(l: &[(u8, &str)], extra: &[(&str, u64)], plus: u64) -> Vec<(String, u64)
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Final Fantasy Tactics save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy Tactics save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

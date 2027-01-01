@@ -186,7 +186,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (bag, money) = player(d).ok_or("This My Time at Sandrock save is laid out in a way this editor does not know.")?;
+    let (bag, money) = player(d).ok_or(problem!(Layout, "This My Time at Sandrock save is laid out in a way this editor does not know"))?;
     let names: HashMap<u32, (&str, &str)> = ITEMS
         .lines()
         .filter_map(|l| {

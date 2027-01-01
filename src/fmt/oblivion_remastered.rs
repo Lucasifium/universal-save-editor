@@ -120,7 +120,7 @@ fn decode(d: &[u8]) -> Result<Vec<u8>, String> {
         }
         let (sc, su) = (i64_at(d, p + 17).ok_or_else(cut)?, i64_at(d, p + 25).ok_or_else(cut)?);
         if !(1..=0x100_0000).contains(&chunk) || su < 0 || sc < 0 || su as usize > MAX_RAW - total {
-            return Err("the save's compressed data has impossible sizes".into());
+            return Err(problem!(Damaged, "the save's compressed data has impossible sizes").into());
         }
         let n = (su as usize).div_ceil(chunk as usize);
         p += 33;
@@ -131,13 +131,13 @@ fn decode(d: &[u8]) -> Result<Vec<u8>, String> {
         for i in 0..n {
             let (c, u) = (i64_at(d, p + 16 * i).ok_or_else(cut)?, i64_at(d, p + 16 * i + 8).ok_or_else(cut)?);
             if !(0..=d.len() as i64).contains(&c) || !(0..=chunk).contains(&u) {
-                return Err("the save's compressed data has impossible sizes".into());
+                return Err(problem!(Damaged, "the save's compressed data has impossible sizes").into());
             }
             sizes.push((c as usize, u as usize));
         }
         p += 16 * n;
         if sizes.iter().map(|s| s.0).sum::<usize>() != sc as usize || sizes.iter().map(|s| s.1).sum::<usize>() != su as usize {
-            return Err("the save's compressed block sizes don't add up".into());
+            return Err(problem!(Unpack, "the save's compressed block sizes don't add up").into());
         }
         for (c, u) in sizes {
             chunks.push((d.get(p..p + c).ok_or_else(cut)?, u));
@@ -149,9 +149,9 @@ fn decode(d: &[u8]) -> Result<Vec<u8>, String> {
     for b in crate::par::map(&chunks, |&(b, n)| unpack_chunk(b, n)) {
         let Some(b) = b else {
             return Err(if crate::oodle::location().is_none() {
-                "Couldn't unpack the save's data (no compression library found)".into()
+                problem!(Library).into()
             } else {
-                "the save's compressed data is damaged".into()
+                problem!(Unpack, "the save's compressed data is damaged").into()
             });
         };
         out.extend(b);
@@ -183,17 +183,17 @@ fn encode(payload: &[u8]) -> Vec<u8> {
 /// The `.ess` inside the save, and what is needed to put it back.
 pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
     if !looks(d) {
-        return Err("not an Oblivion Remastered save".into());
+        return Err(problem!(OtherFile, "not an Oblivion Remastered save").into());
     }
-    let outer = byte_array(d, "AltarSaveData").ok_or("the save's data array wasn't found")?;
+    let outer = byte_array(d, "AltarSaveData").ok_or(problem!(Missing, "the save's data array wasn't found"))?;
     let payload = decode(&d[outer.data_at..outer.data_at + outer.len])?;
     if u32_at(&payload, 0).map(|n| n as usize) != Some(payload.len().wrapping_sub(4)) || !payload[4..].starts_with(b"GVAS") {
-        return Err("the save's unpacked data has an unexpected layout".into());
+        return Err(problem!(Unpack, "the save's unpacked data has an unexpected layout").into());
     }
-    let ess = byte_array(&payload, "OblivionData").ok_or("the save has no Oblivion data")?;
+    let ess = byte_array(&payload, "OblivionData").ok_or(problem!(Missing, "the save has no Oblivion data"))?;
     let body = &payload[ess.data_at..ess.data_at + ess.len];
     if !body.starts_with(b"TES4SAVEGAME") {
-        return Err("the save's Oblivion data has an unexpected layout".into());
+        return Err(problem!(Layout, "the save's Oblivion data has an unexpected layout").into());
     }
     let layout = Layout {
         outer_head: d[..outer.data_at].to_vec(),
@@ -209,7 +209,7 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
 
 pub fn pack(l: &Layout, ess: &[u8]) -> Result<Vec<u8>, String> {
     if ess.len() != l.ess_len {
-        return Err("the Oblivion data changed size, which this save can't hold".into());
+        return Err(problem!(SameSize, "the Oblivion data changed size, which this save can't hold").into());
     }
     let mut payload = Vec::with_capacity(l.inner_head.len() + ess.len() + l.inner_tail.len());
     payload.extend(&l.inner_head);

@@ -393,10 +393,10 @@ pub fn opens(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = level(d).ok_or("This is not a BioShock save.")?;
-    let inner = unpack(d, &l).ok_or("The level in this save can't be unpacked.")?;
-    let p = Package::read(&d[l.at..l.at + HEAD], &inner).ok_or("The level in this save can't be read.")?;
-    let player = p.only("ShockPlayer").ok_or("The player isn't in this save.")?;
+    let l = level(d).ok_or(problem!(OtherFile, "This is not a BioShock save"))?;
+    let inner = unpack(d, &l).ok_or(problem!(Unpack, "The level in this save can't be unpacked"))?;
+    let p = Package::read(&d[l.at..l.at + HEAD], &inner).ok_or(problem!(Damaged, "The level in this save can't be read"))?;
+    let player = p.only("ShockPlayer").ok_or(problem!(NoPlayer, "The player isn't in this save"))?;
     let whole = |at: usize| u32_at(&inner, at).map_or(0, |v| i64::from(v as i32));
     let real = |at: usize| u32_at(&inner, at).map_or(0.0, f32::from_bits);
     let mut b = Builder::new(&inner);

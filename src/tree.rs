@@ -132,7 +132,7 @@ impl Backend for Limited {
             None => v.as_f64().is_some_and(|n| (self.lo as f64..=self.hi as f64).contains(&n)),
         };
         if self.leaves.contains(&leaf) && !within {
-            return Err(format!("Must be between {} and {}", self.lo, self.hi));
+            return Err(format!("this must be a number from {} to {}", self.lo, self.hi));
         }
         self.inner.check(leaf, v)
     }
@@ -286,7 +286,7 @@ impl Rules for Within {
     fn check(&self, ptr: &str, v: &Value, view: &Value) -> Result<(), String> {
         for most in self.0.iter().filter(|(p, _)| p == ptr).filter_map(|(_, most)| view.pointer(most).and_then(Value::as_i64)) {
             if v.as_i64().is_some_and(|n| n > most) {
-                return Err(format!("must be between 0 and {most}"));
+                return Err(format!("this must be a whole number from 0 to {most}"));
             }
         }
         Ok(())
@@ -776,7 +776,7 @@ impl TreeDoc {
     }
 
     /// The smallest and largest value this number field accepts, found by asking the format
-    /// to check values far outside any range (formats report "must be between A and B").
+    /// to check values far outside any range (formats report "this must be a number from A to B").
     /// `None` when the field is unbounded, not a number, or the format gives no range.
     pub fn range(&self, ptr: &str) -> Option<(Value, Value)> {
         if let Some(hit) = self.ranges.0.lock().ok().and_then(|c| c.get(ptr).cloned()) {
@@ -1125,8 +1125,22 @@ pub fn value_to_text(orig: &str, v: &Value) -> String {
     }
 }
 
-/// "must be between 0 and 255" (also "Must be a whole number between 0 and 8,388,608") → (0, 255).
+/// "this must be a number from 0 to 255" (also "must be between 0 and 255") → (0, 255).
 pub fn parse_between(msg: &str, whole: bool) -> Option<(Value, Value)> {
+    let conv = |t: &str| -> Option<Value> {
+        if whole {
+            t.parse::<i64>().ok().map(Value::from).or_else(|| t.parse::<u64>().ok().map(Value::from))
+        } else {
+            t.parse::<f64>().ok().map(num)
+        }
+    };
+    let ends = |lo: &str, hi: &str| {
+        let (lo, hi) = (conv(lo)?, conv(hi)?);
+        (lo.as_f64()? <= hi.as_f64()?).then_some((lo, hi))
+    };
+    if let Some((lo, hi)) = crate::problem::range(msg) {
+        return ends(&lo.replace(',', ""), &hi.replace(',', ""));
+    }
     let lower = msg.to_lowercase();
     let rest: Vec<char> = lower[lower.find("between")? + "between".len()..].chars().collect();
     // Numeric tokens with the text before each.
@@ -1152,15 +1166,7 @@ pub fn parse_between(msg: &str, whole: bool) -> Option<(Value, Value)> {
     if toks.len() != 2 || !matches!(toks[1].0.as_str(), "and" | "to" | "-" | "\u{2013}") {
         return None;
     }
-    let conv = |t: &str| -> Option<Value> {
-        if whole {
-            t.parse::<i64>().ok().map(Value::from).or_else(|| t.parse::<u64>().ok().map(Value::from))
-        } else {
-            t.parse::<f64>().ok().map(num)
-        }
-    };
-    let (lo, hi) = (conv(&toks[0].1)?, conv(&toks[1].1)?);
-    (lo.as_f64()? <= hi.as_f64()?).then_some((lo, hi))
+    ends(&toks[0].1, &toks[1].1)
 }
 
 /// A best-effort explanation for a value the editor won't change, from its name.
@@ -1187,14 +1193,16 @@ fn read_only_reason_for_key(ptr: &str, kind: &str) -> String {
 
 /// Integer value of a JSON value if it's a whole number that fits in `min..=max`.
 pub fn int_in(v: &Value, min: i128, max: i128, what: &str) -> Result<i128, String> {
+    // "This number" adds nothing to what is said of it; "Level" does.
+    let said = |why: String| if what.get(..4).is_some_and(|w| w.eq_ignore_ascii_case("this")) { why } else { format!("{what}: {why}") };
     let n = match v {
         Value::Number(n) => n.as_i64().map(i128::from).or_else(|| n.as_u64().map(i128::from)),
         Value::Bool(b) => Some(i128::from(*b)),
         _ => None,
     }
-    .ok_or_else(|| format!("{what} must be a whole number"))?;
+    .ok_or_else(|| said(problem!(Whole).into()))?;
     if n < min || n > max {
-        return Err(format!("{what} must be between {min} and {max}"));
+        return Err(said(format!("this must be a whole number from {min} to {max}")));
     }
     Ok(n)
 }
@@ -1236,7 +1244,7 @@ impl Patches {
         let mut pos = 0;
         for (s, e, b) in self.0 {
             if s < pos || e < s || e > raw.len() {
-                return Err("overlapping edits".into());
+                return Err(problem!(Repack, "overlapping edits").into());
             }
             out.extend_from_slice(&raw[pos..s]);
             out.extend_from_slice(&b);
@@ -1403,6 +1411,8 @@ mod tests {
 
     #[test]
     fn ranges_parse_from_messages() {
+        assert_eq!(parse_between("this must be a number from 0 to 255", true), Some((Value::from(0), Value::from(255))));
+        assert_eq!(parse_between("Level: this must be a whole number from -1 to 8,388,608.", true), Some((Value::from(-1), Value::from(8388608))));
         assert_eq!(parse_between("must be between 0 and 255", true), Some((Value::from(0), Value::from(255))));
         assert_eq!(parse_between("Must be a whole number between 0 and 8,388,608", true), Some((Value::from(0), Value::from(8388608))));
         assert_eq!(parse_between("HP must be between -5 and 5", true), Some((Value::from(-5), Value::from(5))));

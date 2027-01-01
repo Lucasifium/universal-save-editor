@@ -126,11 +126,11 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let from = start(d).ok_or("Not an In Sound Mind save")?;
+    let from = start(d).ok_or(problem!(OtherFile, "Not an In Sound Mind save"))?;
     let whole = Json { text: d[from..].to_vec(), at: (from..d.len()).collect() };
     let parts = whole.table();
     let part = |name| parts.iter().find(|p| p.0 == name).map(|p| whole.inner(p.1.clone()));
-    let (Some(flags), Some(strings), Some(items)) = (part("_Flags"), part("_Strings"), part("_Inventory")) else { return Err("This save is cut short".into()) };
+    let (Some(flags), Some(strings), Some(items)) = (part("_Flags"), part("_Strings"), part("_Inventory")) else { return Err(problem!(CutOff).into()) };
     let mut t = TextValues::new(d);
     if let Some((_, at)) = strings.table().into_iter().find(|v| v.0 == "PlayerHealth") {
         t.whole(&["Desmond", "Health"], strings.place(at), 1, MOST);

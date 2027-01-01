@@ -34,7 +34,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an Inherit the Earth save".into());
+        return Err(problem!(OtherFile, "not an Inherit the Earth save").into());
     }
     let mut b = Builder::new(d);
     for save in 0..SAVES {

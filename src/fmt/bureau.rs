@@ -175,9 +175,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !header(d) || u32_at(d, SUM) != Some(sum(d)) {
-        return Err("Not a complete The Bureau: XCOM Declassified save.".into());
+        return Err(problem!(OtherFile, "Not a complete The Bureau: XCOM Declassified save").into());
     }
-    let squad = squad(d).ok_or("The agents of this save can't be read.")?;
+    let squad = squad(d).ok_or(problem!(Damaged, "The agents of this save can't be read"))?;
     let mut b = Builder::new(d);
     for (i, (agent, then)) in squad.iter().enumerate() {
         let (typed, class) = (agent.who.1.as_str(), agent.class);

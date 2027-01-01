@@ -179,7 +179,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !d.starts_with(START) {
-        return Err("not a Kirby save".into());
+        return Err(problem!(OtherFile, "not a Kirby save").into());
     }
     if let Some(root) = forgotten_land(d) {
         return Ok(land(d, &root));
@@ -189,7 +189,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let files = star_allies(d);
     if files.is_empty() {
-        return Err("not a Kirby save".into());
+        return Err(problem!(OtherFile, "not a Kirby save").into());
     }
     Ok(allies(d, &files))
 }
@@ -367,7 +367,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         match tag.as_bytes()[0] {
             kind @ (b'w' | b'm') => {
                 let st = rows("S").nth(n).and_then(|r| stage(&root, r)).ok_or_else(bad)?;
-                let want: usize = value.parse().map_err(|_| "this must be a whole number")?;
+                let want: usize = value.parse().map_err(|_| problem!(Whole))?;
                 let waddle = kind == b'w';
                 let (list, now) = if waddle { (st.found, st.found()) } else { (st.missions, st.done()) };
                 let on = |i: &Item| matches!(i.held, Held::Bool(true)) || i.text() == Some(DONE);

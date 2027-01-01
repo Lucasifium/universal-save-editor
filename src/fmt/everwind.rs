@@ -191,18 +191,18 @@ fn slots(b: &mut Builder, group: &str, component: &Node) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not an Everwind player save".into());
+        return Err(problem!(OtherFile, "Not an Everwind player save").into());
     }
     let mut r = Reader { d, at: 1 };
-    let list = r.list(0).filter(|_| r.at + 4 == d.len()).ok_or("This Everwind save is cut short or damaged")?;
+    let list = r.list(0).filter(|_| r.at + 4 == d.len()).ok_or(problem!(CutOff, "This Everwind save is cut short or damaged"))?;
     let mut b = Builder::new(d);
     let component = |name: &str| {
         let all = list.get("Components")?.items();
         let own = all.iter().find(|c| c.get("ComponentName").and_then(|n| text_at(d, n)).as_deref() == Some(name))?;
         own.get("Data")?.get("Data")
     };
-    let xp = component("PlayerXpComponent").ok_or("This Everwind save has no character level")?;
-    let level = xp.get("CurrentLevel").and_then(|v| v.at("IntProperty")).ok_or("This Everwind save has no character level")?;
+    let xp = component("PlayerXpComponent").ok_or(problem!(NoPlayer, "This Everwind save has no character level"))?;
+    let level = xp.get("CurrentLevel").and_then(|v| v.at("IntProperty")).ok_or(problem!(NoPlayer, "This Everwind save has no character level"))?;
     let now = i64::from(i32_at(d, level).unwrap_or(0));
     if (1..=TOP_LEVEL).contains(&now) {
         b.ranged(&["Character", "Level"], level, Kind::I32, 1, TOP_LEVEL);

@@ -203,7 +203,7 @@ fn pretty(s: &str) -> String {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let Some(lay) = layout(d) else {
-        return Err("not a supported GAM save (V1.1, V2.0 or V2.1)".into());
+        return Err(problem!(OtherFile, "not a supported GAM save (V1.1, V2.0 or V2.1)").into());
     };
     let pst = is_pst(d);
     let sh = lay.shift;
@@ -332,7 +332,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         members += 1;
     }
     if members == 0 {
-        return Err("no party member found".into());
+        return Err(problem!(Missing, "no party member found").into());
     }
     b.agree_by(same_charges);
     Ok(b.finish(if pst { KIND_PST } else { lay.kind }, Checksum::None))

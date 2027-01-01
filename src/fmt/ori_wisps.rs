@@ -113,7 +113,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (o, difficulty) = find(d).ok_or("Not an Ori and the Will of the Wisps save")?;
+    let (o, difficulty) = find(d).ok_or(problem!(OtherFile, "Not an Ori and the Will of the Wisps save"))?;
     let mut b = Builder::new(d);
     for (i, label) in ["Spirit Light", "Gorlek Ore", "Keystones"].into_iter().enumerate() {
         b.ranged(&["Ori", label], o.purse + i * 4, Kind::I32, 0, i32::MAX.into());

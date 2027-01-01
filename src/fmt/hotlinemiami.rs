@@ -120,12 +120,12 @@ fn set_int(tok: &mut String, v: Option<&Value>) {
 }
 
 pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
-    let (size_at, at, n) = locate(original).ok_or("not a Hotline Miami save")?;
+    let (size_at, at, n) = locate(original).ok_or(problem!(OtherFile, "not a Hotline Miami save"))?;
     let v: Value = serde_json::from_slice(json).map_err(|e| e.to_string())?;
     let text = std::str::from_utf8(&original[at..at + n]).map_err(|e| e.to_string())?;
     let mut lines: Vec<String> = text.split('\n').map(str::to_string).collect();
     if lines.len() < 50 {
-        return Err("saves.dat is too short".into());
+        return Err(problem!(CutOff, "saves.dat is too short").into());
     }
     set_flags(&mut lines[0], &MASKS, v.get("Masks"));
     set_flags(&mut lines[1], &LEVELS, v.get("Levels"));
@@ -160,7 +160,7 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     // Later files, the end mark and the padding after it (which may hold leftover bytes) are kept;
     // the file keeps its size unless the new text no longer fits before it.
     out.extend_from_slice(&original[at + n..]);
-    let keep = locate_end(&out).ok_or("no end mark")?.max(original.len());
+    let keep = locate_end(&out).ok_or(problem!(Missing, "no end mark"))?.max(original.len());
     out.truncate(keep);
     out.resize(keep, 0);
     Ok(out)

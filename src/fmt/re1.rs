@@ -24,7 +24,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Resident Evil save".into());
+        return Err(problem!(OtherFile, "not a Resident Evil save").into());
     }
     let mut b = Builder::new(d);
     let items: Vec<(String, u64)> = ITEMS.iter().map(|(i, n)| (n.to_string(), *i as u64)).collect();

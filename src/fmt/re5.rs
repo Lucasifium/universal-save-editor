@@ -144,9 +144,9 @@ impl Backend for B {
             let (at, bit) = leaf(*id);
             let at = at + shift;
             let n = match bit {
-                None => v.as_u64().filter(|n| *n <= u32::MAX as u64).ok_or("Must be a whole number")? as u32,
+                None => v.as_u64().filter(|n| *n <= u32::MAX as u64).ok_or(problem!(Whole))? as u32,
                 Some(b) => {
-                    let on = v.as_bool().ok_or("Must be on or off")?;
+                    let on = v.as_bool().ok_or(problem!(OnOff))?;
                     let cur = le32(&plain, at);
                     if on { cur | b } else { cur & !b }
                 }
@@ -164,11 +164,11 @@ impl Backend for B {
     }
     fn check(&self, id: usize, v: &Value) -> Result<(), String> {
         if leaf(id).1.is_some() {
-            return v.as_bool().map(|_| ()).ok_or_else(|| "Must be on or off".into());
+            return v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into());
         }
         match v.as_u64() {
             Some(n) if n <= 99_999_999 => Ok(()),
-            _ => Err("Must be a whole number from 0 to 99,999,999".into()),
+            _ => Err("this must be a whole number from 0 to 99,999,999".into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

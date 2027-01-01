@@ -50,8 +50,8 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
-    let at = sizes_at(old).ok_or("the save is cut off")?;
-    let size = u32::try_from(text.len()).map_err(|_| "The save is too big")?;
+    let at = sizes_at(old).ok_or(problem!(CutOff))?;
+    let size = u32::try_from(text.len()).map_err(|_| problem!(WontFit))?;
     let z = zlib(text, 6);
     Ok([&old[..at], &(z.len() as u32).to_le_bytes(), &size.to_le_bytes(), &z].concat())
 }

@@ -150,17 +150,17 @@ impl Additions for Adds {
     fn check(&self, n: usize, v: &Value) -> Result<(), String> {
         let top = match self.0[n].0 {
             What::Learn | What::Style if v.is_boolean() => return Ok(()),
-            What::Learn | What::Style => return Err("must be on or off".into()),
+            What::Learn | What::Style => return Err(problem!(OnOff).into()),
             What::Gear => TOP_LEVEL,
             What::Item => STACK,
         };
-        if v.as_i64().is_some_and(|n| (0..=top).contains(&n)) { Ok(()) } else { Err(format!("Must be between 0 and {top}")) }
+        if v.as_i64().is_some_and(|n| (0..=top).contains(&n)) { Ok(()) } else { Err(format!("this must be a number from 0 to {top}")) }
     }
 
     fn write(&self, mut d: Vec<u8>, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         for (n, v) in changes {
             let (what, id) = self.0[*n];
-            let count = i32::try_from(v.as_i64().unwrap_or(i64::from(v == true))).map_err(|_| "number too large")?;
+            let count = i32::try_from(v.as_i64().unwrap_or(i64::from(v == true))).map_err(|_| problem!(OutOfRange))?;
             if count == 0 {
                 continue;
             }
@@ -313,7 +313,7 @@ fn append(d: &mut Vec<u8>, list: &str, entry: impl FnOnce(&[u8]) -> Option<Vec<u
     let new = entry(&d[count_at + 4..list_at.end]).ok_or_else(lost)?;
     for (at, more) in [(count_at, 1), (list_at.size_at, new.len() as i32)] {
         let old = i32::from_le_bytes(d[at..at + 4].try_into().unwrap());
-        d[at..at + 4].copy_from_slice(&old.checked_add(more).ok_or("the save is too large")?.to_le_bytes());
+        d[at..at + 4].copy_from_slice(&old.checked_add(more).ok_or(problem!(WontFit))?.to_le_bytes());
     }
     d.splice(list_at.end..list_at.end, new);
     Ok(())

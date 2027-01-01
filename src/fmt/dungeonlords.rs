@@ -52,7 +52,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (at, shift) = hero(d).ok_or("not a Dungeon Lords save")?;
+    let (at, shift) = hero(d).ok_or(problem!(OtherFile, "not a Dungeon Lords save"))?;
     let mut b = Builder::new(d);
     let name: Vec<u8> = d[at..at + 20].iter().copied().take_while(|&c| c != 0).collect();
     if name.is_ascii() {

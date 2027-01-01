@@ -85,7 +85,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
         return Ok((*p.file).clone());
     }
     if data.len() < 8 {
-        return Err("the saved game is cut off".into());
+        return Err(problem!(CutOff, "the saved game is cut off").into());
     }
     let mut out = p.tag.to_vec();
     out.extend_from_slice(&data[4..8]);
@@ -344,10 +344,10 @@ impl Backend for OttdBackend {
         let mut out = (*self.data).clone();
         for (leaf, v) in changes {
             let int = self.ints[*leaf];
-            let n = v.as_i64().ok_or("expected a whole number")?;
+            let n = v.as_i64().ok_or(problem!(Whole))?;
             let bytes = (n as i128).to_be_bytes();
             let size = usize::from(int.size);
-            let dst = out.get_mut(int.at..int.at + size).ok_or("the save is cut off")?;
+            let dst = out.get_mut(int.at..int.at + size).ok_or(problem!(CutOff))?;
             dst.copy_from_slice(&bytes[16 - size..]);
         }
         Ok(out)
@@ -355,13 +355,13 @@ impl Backend for OttdBackend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let int = self.ints[leaf];
-        let n = v.as_i64().ok_or("expected a whole number")?;
+        let n = v.as_i64().ok_or(problem!(Whole))?;
         let bits = 8 * u32::from(int.size);
         let (lo, hi): (i128, i128) = if int.signed { (-(1i128 << (bits - 1)), (1i128 << (bits - 1)) - 1) } else { (0, (1i128 << bits) - 1) };
         // Money stays far below what the game's own sums could overflow.
         let (lo, hi) = (lo.max(-10_000_000_000_000), hi.min(10_000_000_000_000));
         if (n as i128) < lo || (n as i128) > hi {
-            return Err(format!("must be between {lo} and {hi}"));
+            return Err(format!("this must be a number from {lo} to {hi}"));
         }
         Ok(())
     }
@@ -402,9 +402,9 @@ fn legacy_company(d: &[u8], at: usize, len: usize, ver: u32, ints: &mut Vec<(Str
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let ver = version(d).ok_or("not an OpenTTD save")?;
-    let cs = chunks(d).ok_or("not an OpenTTD save")?;
-    let plyr = cs.iter().find(|c| &c.tag == b"PLYR").ok_or("no companies in this save")?;
+    let ver = version(d).ok_or(problem!(OtherFile, "not an OpenTTD save"))?;
+    let cs = chunks(d).ok_or(problem!(OtherFile, "not an OpenTTD save"))?;
+    let plyr = cs.iter().find(|c| &c.tag == b"PLYR").ok_or(problem!(Missing, "no companies in this save"))?;
     let mut companies = Vec::new();
     let mut ints: Vec<(String, Int)> = Vec::new();
     let table = matches!(plyr.kind, 3 | 4);
@@ -424,7 +424,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let (mut idx, mut start) = (n, at);
         if sparse {
             let mut i = at;
-            idx = gamma(d, &mut i).ok_or("bad company index")? as usize;
+            idx = gamma(d, &mut i).ok_or(problem!(Damaged, "bad company index"))? as usize;
             start = i;
         }
         let end = at + len;
@@ -460,7 +460,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if companies.is_empty() {
-        return Err("no readable company".into());
+        return Err(problem!(Missing, "no readable company").into());
     }
     let mut editable = HashMap::new();
     let mut leaves = Vec::new();

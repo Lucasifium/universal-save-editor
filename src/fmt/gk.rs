@@ -101,7 +101,7 @@ fn dec(b: u8) -> u8 {
 
 impl<'a> Reader<'a> {
     fn take(&mut self, n: usize) -> Result<&'a [u8], String> {
-        let s = self.d.get(self.pos..self.pos + n).ok_or("The save ends early")?;
+        let s = self.d.get(self.pos..self.pos + n).ok_or(problem!(CutOff))?;
         self.pos += n;
         Ok(s)
     }
@@ -117,7 +117,7 @@ impl<'a> Reader<'a> {
             return Ok(None);
         }
         if n < 0 || n as usize > self.d.len() {
-            return Err("Bad text length".into());
+            return Err(problem!(Damaged, "Bad text length").into());
         }
         let mut bytes = Vec::with_capacity(n as usize);
         for _ in 0..n {
@@ -149,14 +149,14 @@ impl<'a> Reader<'a> {
     }
     fn object(&mut self, depth: usize) -> Result<Option<Vec<(i32, Node)>>, String> {
         if depth > 200 {
-            return Err("Too deep".into());
+            return Err(problem!(Layout, "Too deep").into());
         }
         let n = self.i32()?;
         if n == -1 {
             return Ok(None);
         }
         if n < 0 || n as usize > self.d.len() {
-            return Err("Bad count".into());
+            return Err(problem!(Damaged, "Bad count").into());
         }
         let mut out = Vec::with_capacity(n as usize);
         for _ in 0..n {
@@ -229,10 +229,10 @@ impl<'a> Reader<'a> {
             100 | 101 => {
                 let n = self.i32()?;
                 if n < 0 || n as usize > self.d.len() {
-                    return Err("Bad list length".into());
+                    return Err(problem!(Damaged, "Bad list length").into());
                 }
                 if depth > 200 {
-                    return Err("Nested too deep".into());
+                    return Err(problem!(Layout, "Nested too deep").into());
                 }
                 let mut v = Vec::with_capacity((n as usize).min(1024));
                 for _ in 0..n {
@@ -243,11 +243,11 @@ impl<'a> Reader<'a> {
             102 => {
                 let n = self.i32()?;
                 if n < 0 {
-                    return Err("Bad byte array".into());
+                    return Err(problem!(Damaged, "Bad byte array").into());
                 }
                 Node::Bytes(self.take(n as usize)?.to_vec())
             }
-            _ => return Err(format!("Unknown value type {ty}")),
+            _ => return Err(problem!(Layout, fmt "Unknown value type {ty}")),
         })
     }
 }
@@ -269,20 +269,20 @@ struct Parsed {
 
 fn read_all(d: &[u8]) -> Result<Parsed, String> {
     if !looks(d) {
-        return Err("not a Graveyard Keeper save".into());
+        return Err(problem!(OtherFile, "not a Graveyard Keeper save").into());
     }
     let tpos = i64::from_le_bytes(d[..8].try_into().unwrap()) as usize;
     let mut r = Reader { d, pos: tpos, table: vec![], leaves: vec![], types: vec![] };
     let n = r.i32()?;
     if n < 0 || n as usize > d.len() {
-        return Err("bad string table".into());
+        return Err(problem!(Damaged, "bad string table").into());
     }
     let mut table = Vec::with_capacity(n as usize);
     for _ in 0..n {
         table.push(r.string(true)?);
     }
     if r.pos != d.len() {
-        return Err("data after the string table".into());
+        return Err(problem!(Damaged, "data after the string table").into());
     }
     r.table = table;
     r.pos = HEADER;
@@ -536,18 +536,18 @@ impl Writer<'_> {
 }
 
 fn apply(old: &Val, v: &Value) -> Result<Val, String> {
-    let whole = |what: &str| v.as_i64().ok_or_else(|| format!("{what} must be a whole number"));
+    let whole = |what: &str| v.as_i64().ok_or_else(|| format!("{what}: this must be a whole number"));
     Ok(match old {
-        Val::Bool(_) => Val::Bool(v.as_bool().ok_or("Must be true or false")?),
-        Val::I32(_) => Val::I32(i32::try_from(whole("This value")?).map_err(|_| "Out of range for a 32-bit number")?),
+        Val::Bool(_) => Val::Bool(v.as_bool().ok_or(problem!(OnOff))?),
+        Val::I32(_) => Val::I32(i32::try_from(whole("This value")?).map_err(|_| problem!(OutOfRange))?),
         Val::I64(_) => Val::I64(whole("This value")?),
-        Val::F32(_) => Val::F32(v.as_f64().ok_or("Must be a number")? as f32),
-        Val::F64(_) => Val::F64(v.as_f64().ok_or("Must be a number")?),
+        Val::F32(_) => Val::F32(v.as_f64().ok_or(problem!(Number))? as f32),
+        Val::F64(_) => Val::F64(v.as_f64().ok_or(problem!(Number))?),
         Val::U8(_) => Val::U8(u8::try_from(whole("This value")?).map_err(|_| "Must be 0 to 255")?),
         Val::Char(_) => Val::Char(u8::try_from(whole("This value")?).map_err(|_| "Must be 0 to 255")?),
-        Val::Str(_) => Val::Str(Some(Str::from_text(v.as_str().ok_or("Must be text")?))),
-        Val::Idx(i, _) => Val::Idx(*i, Some(Str::from_text(v.as_str().ok_or("Must be text")?))),
-        Val::Null => return Err("This value can't be changed".into()),
+        Val::Str(_) => Val::Str(Some(Str::from_text(v.as_str().ok_or(problem!(Text))?))),
+        Val::Idx(i, _) => Val::Idx(*i, Some(Str::from_text(v.as_str().ok_or(problem!(Text))?))),
+        Val::Null => return Err(problem!(Fixed).into()),
     })
 }
 

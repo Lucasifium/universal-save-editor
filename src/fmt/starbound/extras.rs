@@ -243,7 +243,7 @@ impl Added {
     }
 
     fn get(&self, leaf: usize) -> Result<&Add, String> {
-        self.leaves.get(leaf).ok_or_else(|| "unknown field".into())
+        self.leaves.get(leaf).ok_or_else(|| problem!(Layout, "unknown field").into())
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
@@ -252,7 +252,7 @@ impl Added {
             Add::Tech(_) | Add::Recipe(_) => v.is_boolean(),
             Add::Wear { place, was } => v.as_str().is_some_and(|s| s == NONE || s == was || TECH_LIST.iter().any(|t| t.1 == *place && t.2 == s)),
         };
-        if ok { Ok(()) } else { Err("must be one of the listed choices".into()) }
+        if ok { Ok(()) } else { Err(problem!(PickOne).into()) }
     }
 
     /// Only a tech the character has can be in use.
@@ -318,7 +318,7 @@ impl Added {
             if more.is_empty() {
                 continue;
             }
-            let s = self.lists.get(list).ok_or("list not found")?;
+            let s = self.lists.get(list).ok_or(problem!(Lost, "list not found"))?;
             p.add(s.count, s.first, varint(s.n + more.len() as u64));
             let mut out = vec![];
             for v in &more {
@@ -327,7 +327,7 @@ impl Added {
             p.add(s.end, s.end, out);
         }
         if rewear {
-            let s = self.lists.get(WORN).ok_or("list not found")?;
+            let s = self.lists.get(WORN).ok_or(problem!(Lost, "list not found"))?;
             let mut out = varint(worn.len() as u64);
             for (k, v) in &worn {
                 put_text(&mut out, k);

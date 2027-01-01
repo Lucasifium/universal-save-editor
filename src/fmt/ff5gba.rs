@@ -59,7 +59,7 @@ fn fix(d: &mut Vec<u8>, old: &[u8]) {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let used = slots(d);
     if used.is_empty() {
-        return Err("not a Final Fantasy V Advance save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy V Advance save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Slots in use"], used.len());
