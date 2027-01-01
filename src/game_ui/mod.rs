@@ -1677,7 +1677,7 @@ impl GameCtx<'_> {
         // big ones (experience, gold) are typed and use the whole width.
         // All the tiles of a header have them, or none. Half a phone has no room for them beside
         // a grouped number ("3,745").
-        let past = self.past_steps(p) || (digits >= 4.0 && ui.ctx().screen_rect().width() < 640.0 && self.get(p).is_some_and(Value::is_number) && self.can_edit(p));
+        let past = self.past_steps(p) || (time.is_none() && digits >= 4.0 && ui.ctx().screen_rect().width() < 640.0 && self.get(p).is_some_and(Value::is_number) && self.can_edit(p));
         let apart = ui.ctx().data_mut(|d| {
             let (before, now) = d.get_temp::<(bool, bool)>(egui::Id::new(HERO_BIG))?;
             d.insert_temp(egui::Id::new(HERO_BIG), (before, now || past));
