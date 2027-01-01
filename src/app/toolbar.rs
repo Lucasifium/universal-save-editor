@@ -5,8 +5,7 @@ use super::*;
 impl App {
     pub(super) fn chip(ui: &mut egui::Ui, text: &str, color: Color32) -> egui::Response {
         // A frame doesn't wrap on its own: start a new line when the chip won't fit.
-        let w = ui.fonts(|f| f.layout_no_wrap(text.to_string(), crate::theme::font(crate::theme::size::CAPTION), color).size().x) + 16.0;
-        if ui.layout().main_wrap && w > ui.available_size_before_wrap().x {
+        if ui.layout().main_wrap && Self::chip_width(ui, text) > ui.available_size_before_wrap().x {
             ui.end_row();
         }
         egui::Frame::none()
@@ -14,6 +13,11 @@ impl App {
             .inner_margin(egui::Margin::symmetric(8.0, 2.0))
             .show(ui, |ui| ui.add(egui::Label::new(RichText::new(text).color(theme::fg(ui, color)).size(crate::theme::size::CAPTION)).extend()))
             .response
+    }
+
+    /// How wide `chip` comes out.
+    pub(super) fn chip_width(ui: &egui::Ui, text: &str) -> f32 {
+        ui.fonts(|f| f.layout_no_wrap(text.to_string(), crate::theme::font(crate::theme::size::CAPTION), Color32::WHITE).size().x) + 16.0
     }
 
     pub(super) fn note_hidden(&self) -> bool {
@@ -79,15 +83,14 @@ impl App {
     }
 
     pub(super) fn save_button(&mut self, ui: &mut egui::Ui) {
-        let hi = self.has_icons;
         let label = self.save_label();
         let save_btn = if self.dirty {
-            egui::Button::new(widgets::icon_text_colored(ui, hi, icon::SAVE, &label, theme::ON_ACCENT)).fill(theme::ACCENT)
+            egui::Button::new(widgets::icon_text_colored(ui, icon::SAVE, &label, theme::ON_ACCENT)).fill(theme::ACCENT)
         } else {
-            egui::Button::new(widgets::icon_text(ui, hi, icon::SAVE, &label))
+            egui::Button::new(widgets::icon_text(ui, icon::SAVE, &label))
         };
         // As wide as "Save (999)", so the buttons after it don't move as the count changes.
-        let b = ui.add_enabled(self.dirty, save_btn.min_size(egui::vec2(count_width(ui, hi, tr("Save")), 0.0)));
+        let b = add_if(ui, self.dirty, save_btn.min_size(egui::vec2(count_width(ui, tr("Save")), 0.0)));
         if widgets::named(b, egui::WidgetType::Button, &label).on_hover_text(crate::platform::keys(tr("Save changes to the file (Ctrl+S)"))).clicked() {
             self.save_clicked();
         }
@@ -98,118 +101,190 @@ impl App {
         self.manager = self.doc.as_ref().map(|d| (d.path.clone(), String::new(), None));
     }
 
-    pub(super) fn changes_toggle(&mut self, ui: &mut egui::Ui) {
-        let hi = self.has_icons;
+    /// "Changes (3)"; `short` leaves the word to the tooltip and shows the icon and the number.
+    fn changes_toggle(&mut self, ui: &mut egui::Ui, short: bool) {
         // The selected colours: white on the light theme's pale selection could not be read.
         let color = if self.show_changes { ui.visuals().selection.stroke.color } else { ui.visuals().text_color() };
         let n = self.change_count();
-        let label = if self.dirty && n > 0 { trf("Changes ({0})", &[&n]) } else { tr("Changes").to_string() };
+        let some = self.dirty && n > 0;
+        let label = if some { trf("Changes ({0})", &[&n]) } else { tr("Changes").to_string() };
+        let (shown, width) = match (short, some) {
+            (false, _) => (label.clone(), count_width(ui, tr("Changes"))),
+            (true, true) => (n.to_string(), button_width(ui, icon::HISTORY, "999")),
+            (true, false) => (String::new(), button_width(ui, icon::HISTORY, "999")),
+        };
         // A framed button like its neighbours, so it reads as something to press.
-        let text = widgets::icon_text_colored(ui, hi, icon::HISTORY, &label, color);
+        let text = widgets::icon_text_colored(ui, icon::HISTORY, &shown, color);
         // A selected button is drawn square unless told otherwise: keep its neighbours' corners.
         let rounding = ui.visuals().widgets.inactive.rounding;
-        let r = ui.add(egui::Button::new(text).selected(self.show_changes).rounding(rounding).min_size(egui::vec2(count_width(ui, hi, tr("Changes")), 0.0)));
+        let r = ui.add(egui::Button::new(text).selected(self.show_changes).rounding(rounding).min_size(egui::vec2(width, 0.0)));
         if r.clicked() {
             self.show_changes = !self.show_changes;
         }
         // Its text starts with an icon glyph: the screen reader gets the words and the on/off state.
         let (on, enabled) = (self.show_changes, r.enabled());
         r.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::SelectableLabel, enabled, on, &label));
-        r.on_hover_text(tr("List everything you've changed since the last save"));
+        let hint = tr("List everything you've changed since the last save");
+        r.on_hover_text(if short { format!("{}\n{hint}", tr("Changes")) } else { hint.to_string() });
     }
 
+    fn undo_button(&mut self, ui: &mut egui::Ui, undo: bool, words: bool) {
+        let (glyph, name, keys) = if undo { (icon::UNDO, tr("Undo"), tr("Ctrl+Z")) } else { (icon::REDO, tr("Redo"), tr("Ctrl+Y")) };
+        let can = if undo { !self.undo.is_empty() } else { !self.redo.is_empty() };
+        let b = add_if(ui, can, egui::Button::new(widgets::icon_text(ui, glyph, if words { name } else { "" })));
+        let keys = crate::platform::keys(keys);
+        if widgets::named(b, egui::WidgetType::Button, name).on_hover_text(if words { keys.to_string() } else { format!("{name} ({keys})") }).clicked() {
+            self.undo_redo(undo);
+        }
+    }
+
+    /// The toolbar: one line at every width. What doesn't fit gives way in steps (see
+    /// [`Fold`]), and a long file name is cut in the middle.
     pub(super) fn toolbar(&mut self, ui: &mut egui::Ui) {
         if narrow(ui) {
             return self.phone_toolbar(ui);
         }
-        let hi = self.has_icons;
         ui.add_space(4.0);
-        // The toolbar wraps well before the rest of the layout turns phone-sized: the file
-        // name and its chips need the room.
-        // Also when the one-line toolbar didn't fit last time (long translations, a long file
-        // name or game name).
-        let need_id = egui::Id::new(("toolbar_need", self.doc.as_ref().map(|d| d.path.clone()), crate::i18n::current().code));
-        let need = ui.ctx().data(|d| d.get_temp::<f32>(need_id)).unwrap_or(0.0);
-        let wrap = ui.available_width() < 900.0 || ui.available_width() < need;
-        let full_w = ui.available_width();
-        let row = |ui: &mut egui::Ui, add: &mut dyn FnMut(&mut egui::Ui)| {
-            if wrap {
-                ui.horizontal_wrapped(|ui| add(ui));
-            } else {
-                ui.horizontal(|ui| add(ui));
+        let chips = self.chips(ui.ctx());
+        let (format, warnings): (Vec<Chip>, Vec<Chip>) = chips.into_iter().partition(|c| c.does == ChipDoes::OpenAs);
+        let gap = ui.spacing().item_spacing.x;
+        let full = ui.available_width();
+        let width = |ui: &egui::Ui, l: &[Chip]| l.iter().map(|c| Self::chip_width(ui, &c.text) + gap).sum::<f32>();
+        let (format_w, warnings_w) = (width(ui, &format), width(ui, &warnings));
+        let name = self.doc.as_ref().map(|d| file_name(&d.path));
+        let name_w = name.as_ref().map_or(0.0, |n| name_width(ui, n).min(NAME_MIN) + gap);
+
+        let first = if full < FOLD_W { Fold::Save } else { Fold::None };
+        // Warnings that don't fit beside the name get a line of their own.
+        let own_line = self.buttons_width(ui, first) + name_w + format_w + warnings_w > full;
+        let rest = name_w + format_w + if own_line { 0.0 } else { warnings_w };
+        let fold = Fold::ALL.into_iter().filter(|f| *f >= first).find(|f| self.buttons_width(ui, *f) + rest <= full).unwrap_or(Fold::Words);
+        let buttons = self.buttons_width(ui, fold);
+        // The narrowest windows in the longest languages: the format is under File › Open as too.
+        let format = if buttons + rest <= full { format } else { vec![] };
+        let beside = width(ui, &format) + if own_line { 0.0 } else { warnings_w };
+
+        ui.horizontal(|ui| {
+            self.toolbar_buttons(ui, fold);
+            if let Some(d) = &self.doc {
+                let room = full - buttons - beside - gap;
+                name_label(ui, &d.path, room);
             }
-        };
-        row(ui, &mut |ui| {
-            // These buttons start with an icon glyph: `named` keeps it out of what a screen reader says.
-            let b = ui.button(widgets::icon_text(ui, hi, icon::OPEN, tr("Open")));
-            if widgets::named(b, egui::WidgetType::Button, tr("Open")).on_hover_text(crate::platform::keys(tr("Open a save file (Ctrl+O)"))).clicked() {
-                self.ask(Ask::Open, None, None);
-            }
-            if !cfg!(target_os = "android")
-                && !WEB
-                && ui.button(tr("Find saves")).on_hover_text(tr("Pick a game from the list to see the saves it has on this computer")).clicked()
-            {
-                self.game_picker = Some(self.picker());
-            }
-            self.save_button(ui);
-            // The list of what Save will write sits next to it.
-            if self.doc.is_some() {
-                self.changes_toggle(ui);
-            }
-            if !wrap {
-                ui.separator();
-            }
-            let b = ui.add_enabled(!self.undo.is_empty(), egui::Button::new(widgets::icon_text(ui, hi, icon::UNDO, tr("Undo"))));
-            if widgets::named(b, egui::WidgetType::Button, tr("Undo")).on_hover_text(crate::platform::keys(tr("Ctrl+Z"))).clicked() {
-                self.undo_redo(true);
-            }
-            let b = ui.add_enabled(!self.redo.is_empty(), egui::Button::new(widgets::icon_text(ui, hi, icon::REDO, tr("Redo"))));
-            if widgets::named(b, egui::WidgetType::Button, tr("Redo")).on_hover_text(crate::platform::keys(tr("Ctrl+Y"))).clicked() {
-                self.undo_redo(false);
-            }
-            if self.doc.is_some() {
-                if !wrap {
-                    ui.separator();
-                }
-                let b = ui.button(tr("Close save"));
-                if b.on_hover_text(crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
-                    self.close_clicked();
-                }
-                if !WEB && ui.button(tr("Save manager")).on_hover_text(tr("All backups of this save in one window: restore, compare, delete, name. Restoring backs up the current save first.")).clicked() {
-                    self.open_save_manager();
-                }
-            }
-            let Some(doc) = &self.doc else { return };
-            if !wrap {
-                ui.separator();
-            }
-            // A long file name is shortened (the whole path is in its tooltip) rather than
-            // pushing the toolbar onto a second line.
-            let name_w = if wrap { ui.available_width() } else { (ui.available_width() - 220.0).clamp(160.0, 520.0) };
-            ui.allocate_ui(egui::vec2(name_w, ui.available_height()), |ui| {
-                ui.add(egui::Label::new(crate::theme::panel_title(file_name(&doc.path))).truncate())
-                    .on_hover_text(doc.path.display().to_string());
-            });
-            self.file_chips(ui, true);
-            if !wrap {
-                let used = ui.min_rect().width() + ui.spacing().item_spacing.x;
-                if used > full_w {
-                    ui.ctx().data_mut(|d| d.insert_temp(need_id, used));
-                    ui.ctx().request_repaint();
-                }
+            self.draw_chips(ui, &format);
+            if !own_line {
+                self.draw_chips(ui, &warnings);
             }
         });
+        if own_line && !warnings.is_empty() {
+            ui.horizontal_wrapped(|ui| self.draw_chips(ui, &warnings));
+        }
         ui.add_space(2.0);
+    }
+
+    /// Whether the toolbar has a "Find saves" button (there are no folders to search on a phone
+    /// or in the browser).
+    const FINDS: bool = !cfg!(target_os = "android") && !WEB;
+
+    fn toolbar_buttons(&mut self, ui: &mut egui::Ui, fold: Fold) {
+        // These buttons start with an icon glyph: `named` keeps it out of what a screen reader says.
+        let b = ui.button(widgets::icon_text(ui, icon::OPEN, if fold < Fold::Words { tr("Open") } else { "" }));
+        if widgets::named(b, egui::WidgetType::Button, tr("Open")).on_hover_text(crate::platform::keys(tr("Open a save file (Ctrl+O)"))).clicked() {
+            self.ask(Ask::Open, None, None);
+        }
+        let find_hint = tr("Pick a game from the list to see the saves it has on this computer");
+        if Self::FINDS && fold < Fold::Find && ui.button(tr("Find saves")).on_hover_text(find_hint).clicked() {
+            self.game_picker = Some(self.picker());
+        }
+        self.save_button(ui);
+        // The list of what Save will write sits next to it.
+        if self.doc.is_some() {
+            self.changes_toggle(ui, fold == Fold::Words);
+        }
+        if fold == Fold::None {
+            ui.separator();
+        }
+        self.undo_button(ui, true, fold < Fold::Undo);
+        self.undo_button(ui, false, fold < Fold::Undo);
+        let close_hint = crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"));
+        let manager_hint = tr("All backups of this save in one window: restore, compare, delete, name. Restoring backs up the current save first.");
+        if fold == Fold::None {
+            if self.doc.is_some() {
+                ui.separator();
+                if ui.button(tr("Close save")).on_hover_text(close_hint).clicked() {
+                    self.close_clicked();
+                }
+                if !WEB && ui.button(tr("Save manager")).on_hover_text(manager_hint).clicked() {
+                    self.open_save_manager();
+                }
+                ui.separator();
+            }
+            return;
+        }
+        if !self.has_more_menu(fold) {
+            return;
+        }
+        let m = ui
+            .menu_button(widgets::icon_text(ui, icon::MORE, ""), |ui| {
+                if Self::FINDS && fold >= Fold::Find && ui.button(tr("Find saves")).on_hover_text(find_hint).clicked() {
+                    ui.close_menu();
+                    self.game_picker = Some(self.picker());
+                }
+                if self.doc.is_some() {
+                    if !WEB && ui.button(tr("Save manager")).on_hover_text(manager_hint).clicked() {
+                        ui.close_menu();
+                        self.open_save_manager();
+                    }
+                    if ui.add(egui::Button::new(tr("Close save")).shortcut_text(crate::platform::keys("Ctrl+W"))).on_hover_text(close_hint).clicked() {
+                        ui.close_menu();
+                        self.close_clicked();
+                    }
+                }
+            })
+            .response;
+        widgets::named(m, egui::WidgetType::Button, tr("More buttons")).on_hover_text(tr("More buttons"));
+    }
+
+    fn has_more_menu(&self, fold: Fold) -> bool {
+        fold > Fold::None && (self.doc.is_some() || (Self::FINDS && fold >= Fold::Find))
+    }
+
+    /// The room `toolbar_buttons` takes, with the gap after it.
+    fn buttons_width(&self, ui: &egui::Ui, fold: Fold) -> f32 {
+        let gap = ui.spacing().item_spacing.x;
+        let open = self.doc.is_some();
+        let words = |t: &'static str, shown: bool| if shown { t } else { "" };
+        let mut all = vec![button_width(ui, icon::OPEN, words(tr("Open"), fold < Fold::Words)), count_width(ui, tr("Save"))];
+        if Self::FINDS && fold < Fold::Find {
+            all.push(button_width(ui, "", tr("Find saves")));
+        }
+        if open {
+            all.push(if fold == Fold::Words { button_width(ui, icon::HISTORY, "999") } else { count_width(ui, tr("Changes")) });
+        }
+        all.push(button_width(ui, icon::UNDO, words(tr("Undo"), fold < Fold::Undo)));
+        all.push(button_width(ui, icon::REDO, words(tr("Redo"), fold < Fold::Undo)));
+        // The lines between groups (a separator is 6 wide).
+        if fold == Fold::None {
+            all.push(6.0);
+            if open {
+                all.extend([6.0, 6.0, button_width(ui, "", tr("Close save"))]);
+                if !WEB {
+                    all.push(button_width(ui, "", tr("Save manager")));
+                }
+            }
+        }
+        if self.has_more_menu(fold) {
+            all.push(button_width(ui, icon::MORE, ""));
+        }
+        all.iter().map(|w| w + gap).sum()
     }
 
     /// The phone's toolbar: one line with the menus, the file name, Undo and Save.
     pub(super) fn phone_toolbar(&mut self, ui: &mut egui::Ui) {
-        let hi = self.has_icons;
         ui.add_space(4.0);
         ui.horizontal(|ui| {
             // Finger-sized buttons.
             ui.spacing_mut().button_padding = egui::vec2(12.0, 7.0);
-            let m = ui.menu_button(RichText::new(PHONE_MENU).size(20.0), |ui| {
+            let m = ui.menu_button(RichText::new(icon::MENU).family(theme::icons_family()).size(20.0), |ui| {
                 ui.spacing_mut().button_padding = egui::vec2(10.0, 8.0);
                 self.menus(ui);
             })
@@ -221,114 +296,92 @@ impl App {
                 if self.doc.is_some() && widgets::symbol_button(ui, "\u{00D7}", tr("Close save"), &crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
                     self.close_clicked();
                 }
-                let b = ui.add_enabled(!self.undo.is_empty(), egui::Button::new(widgets::icon(hi, icon::UNDO, "\u{21A9}").size(17.0)));
+                let b = add_if(ui, !self.undo.is_empty(), egui::Button::new(RichText::new(icon::UNDO).family(theme::icons_family()).size(17.0)));
                 if widgets::named(b, egui::WidgetType::Button, tr("Undo")).on_hover_text(tr("Undo")).clicked() {
                     self.undo_redo(true);
                 }
-                ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
-                    let name = self.doc.as_ref().map(|d| (file_name(&d.path), d.path.display().to_string()));
-                    match name {
-                        Some((n, full)) => {
-                            ui.add(egui::Label::new(RichText::new(n).family(theme::semibold_family()).size(crate::theme::size::BODY)).truncate()).on_hover_text(full);
-                        }
-                        None => {
-                            ui.add(egui::Label::new(RichText::new(platform::DISPLAY_NAME).family(theme::semibold_family()).size(crate::theme::size::BODY)).truncate());
-                        }
+                ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| match &self.doc {
+                    Some(d) => name_label(ui, &d.path, ui.available_width()),
+                    None => {
+                        ui.add(egui::Label::new(RichText::new(platform::DISPLAY_NAME).family(theme::semibold_family()).size(crate::theme::size::BODY)).truncate());
                     }
                 });
             });
         });
         // Warnings about the file (game running, signed save, names not found) on their own line.
-        if self.doc.as_ref().is_some_and(|d| self.has_warning_chips(d)) {
-            ui.horizontal_wrapped(|ui| self.file_chips(ui, false));
+        let warnings: Vec<Chip> = self.chips(ui.ctx()).into_iter().filter(|c| c.does != ChipDoes::OpenAs).collect();
+        if !warnings.is_empty() {
+            ui.horizontal_wrapped(|ui| self.draw_chips(ui, &warnings));
         }
         ui.add_space(2.0);
     }
 
-    pub(super) fn has_warning_chips(&self, doc: &Doc) -> bool {
-        self.running.is_some()
-            || crate::cloud::service_for(&doc.path).is_some()
-            || doc.layers.iter().any(|l| matches!(l, Layer::RenpyZip { signed: true, .. } | Layer::RenpyPersistent { signed: true }))
-            || names::rpgmaker_root(&doc.content).is_some()
-    }
-
-    /// The chips after the file name: its format (when `with_format`) and any warnings.
-    pub(super) fn file_chips(&mut self, ui: &mut egui::Ui, with_format: bool) {
-        let mut open_as_pick = None;
-        self.file_chips_inner(ui, with_format, &mut open_as_pick);
-        if let Some(w) = open_as_pick {
-            self.open_as(w);
+    fn draw_chips(&mut self, ui: &mut egui::Ui, chips: &[Chip]) {
+        for c in chips {
+            let r = Self::chip(ui, &c.text, c.color);
+            if c.does == ChipDoes::Nothing {
+                r.on_hover_text(&c.hover);
+                continue;
+            }
+            let r = widgets::named(r.interact(egui::Sense::click()), egui::WidgetType::Button, &c.text).on_hover_text(&c.hover);
+            if c.does == ChipDoes::OpenAs {
+                if let Some(w) = self.open_as_popup(ui, &r) {
+                    self.open_as(w);
+                }
+            } else if r.clicked() {
+                self.locate_data_dir();
+            }
         }
     }
 
-    pub(super) fn file_chips_inner(&mut self, ui: &mut egui::Ui, with_format: bool, open_as_pick: &mut Option<formats::ReadAs>) {
-        let Some(doc) = &self.doc else { return };
-        if with_format {
-            let kind = friendly_kind(&doc.layers, &doc.content);
-            let described = formats::describe(&doc.layers, &doc.content);
-            // A game screen was found for a generic format (JSON, XML...): name the game on the chip.
-            // Formats shared by several games name the one in this save (Half-Life: Source,
-            // Black Mesa, Metro, the older LEGO games, Like a Dragon).
-            let in_save = match &doc.content {
-                Content::Tree(t) => ["/Save/Game", "/Game", "/base/m_title"].iter().find_map(|p| t.view.pointer(p).and_then(|v| v.as_str()).filter(|g| !g.is_empty()).map(str::to_string)),
-                _ => None,
-            };
-            // No game screen: the catalog game whose save folder and file name this is.
-            let by_path = || if doc.game.is_none() { crate::game_match::name_for(ui.ctx(), &doc.path).map(str::to_string) } else { None };
-            let named = in_save.or_else(|| doc.game.and_then(|g| g.name()).map(str::to_string)).or_else(by_path).filter(|n| !kind.contains(n.as_str()) && n != "Source engine game");
-            let chip_text = match &named {
-                Some(n) => trf("{0} save", &[&n]),
-                None => kind_label(&kind),
-            };
-            let hover = if named.is_some() { trf("Detected format: {0} ({1})", &[&kind, &described]) } else { trf("Detected format: {0}", &[&described]) };
-            let (chip_text, color) = match open_as::chosen_label(doc.opts.read_as) {
-                Some(l) => (l.to_string(), theme::WARN),
-                None => (chip_text, theme::ACCENT),
-            };
-            let chip = Self::chip(ui, &chip_text, color).interact(egui::Sense::click());
-            let chip = widgets::named(chip, egui::WidgetType::Button, &chip_text).on_hover_text(format!("{hover}\n{}", tr("Click to open it another way (Open as).")));
-            *open_as_pick = self.open_as_popup(ui, &chip);
-        }
+    /// The chips after the file name: its format first, then any warnings.
+    fn chips(&self, ctx: &egui::Context) -> Vec<Chip> {
+        let Some(doc) = &self.doc else { return vec![] };
+        let mut out = vec![];
+        let mut add = |text: String, color: Color32, hover: String, does: ChipDoes| out.push(Chip { text, color, hover, does });
+        let kind = friendly_kind(&doc.layers, &doc.content);
+        let described = formats::describe(&doc.layers, &doc.content);
+        // A game screen was found for a generic format (JSON, XML...): name the game on the chip.
+        // Formats shared by several games name the one in this save (Half-Life: Source,
+        // Black Mesa, Metro, the older LEGO games, Like a Dragon).
+        let in_save = match &doc.content {
+            Content::Tree(t) => ["/Save/Game", "/Game", "/base/m_title"].iter().find_map(|p| t.view.pointer(p).and_then(|v| v.as_str()).filter(|g| !g.is_empty()).map(str::to_string)),
+            _ => None,
+        };
+        // No game screen: the catalog game whose save folder and file name this is.
+        let by_path = || if doc.game.is_none() { crate::game_match::name_for(ctx, &doc.path).map(str::to_string) } else { None };
+        let named = in_save.or_else(|| doc.game.and_then(|g| g.name()).map(str::to_string)).or_else(by_path).filter(|n| !kind.contains(n.as_str()) && n != "Source engine game");
+        let chip_text = match &named {
+            Some(n) => trf("{0} save", &[&n]),
+            None => kind_label(&kind),
+        };
+        let hover = if named.is_some() { trf("Detected format: {0} ({1})", &[&kind, &described]) } else { trf("Detected format: {0}", &[&described]) };
+        let (chip_text, color) = match open_as::chosen_label(doc.opts.read_as) {
+            Some(l) => (l.to_string(), theme::WARN),
+            None => (chip_text, theme::ACCENT),
+        };
+        add(chip_text, color, format!("{hover}\n{}", tr("Click to open it another way (Open as).")), ChipDoes::OpenAs);
         if doc.layers.iter().any(|l| matches!(l, Layer::RenpyZip { signed: true, .. } | Layer::RenpyPersistent { signed: true })) {
             if crate::renpy_sign::can_sign() {
-                Self::chip(ui, tr("Signed, will be re-signed"), theme::OK).on_hover_text(
-                    tr("Ren'Py 8.1+ signs its saves. Your Ren'Py key was found on this PC, so edited saves are re-signed and load normally."),
-                );
+                add(tr("Signed, will be re-signed").into(), theme::OK, tr("Ren'Py 8.1+ signs its saves. Your Ren'Py key was found on this PC, so edited saves are re-signed and load normally.").into(), ChipDoes::Nothing);
             } else {
-                Self::chip(ui, tr("Signed save"), theme::WARN).on_hover_text(tr("Ren'Py 8.1+ signs its saves, but your Ren'Py key (%APPDATA%\\RenPy\\tokens) wasn't found. The old signature will be removed, and the game will ask once whether to load the save: choose Yes."));
+                add(tr("Signed save").into(), theme::WARN, tr("Ren'Py 8.1+ signs its saves, but your Ren'Py key (%APPDATA%\\RenPy\\tokens) wasn't found. The old signature will be removed, and the game will ask once whether to load the save: choose Yes.").into(), ChipDoes::Nothing);
             }
         }
         if let Some(game) = &self.running {
-            Self::chip(ui, &trf("{0} is running", &[game]), theme::WARN).on_hover_text(
-                tr("The game was running when this file was opened. Quit it before saving, or it may overwrite your changes."),
-            );
+            add(trf("{0} is running", &[game]), theme::WARN, tr("The game was running when this file was opened. Quit it before saving, or it may overwrite your changes.").into(), ChipDoes::Nothing);
         }
         if let Some(c) = crate::cloud::service_for(&doc.path) {
             let hover = trf("This save is in a folder that {0} syncs. Quit the game before saving, and if {0} asks which copy to keep afterwards, choose the local one.", &[&c]);
-            Self::chip(ui, &trf("Cloud sync: {0}", &[&c]), theme::ACCENT).on_hover_text(hover);
+            add(trf("Cloud sync: {0}", &[&c]), theme::ACCENT, hover, ChipDoes::Nothing);
         }
-        let rpg = names::rpgmaker_root(&doc.content).is_some();
-        let mut locate = false;
-        if rpg {
+        if names::rpgmaker_root(&doc.content).is_some() {
             match &doc.names.source {
-                Some(dir) => {
-                    Self::chip(ui, tr("Names from game data"), theme::OK).on_hover_text(dir.display().to_string());
-                }
-                None => {
-                    let text = tr("Game data not found. Click to locate it.");
-                    let chip = Self::chip(ui, text, theme::WARN).interact(egui::Sense::click());
-                    if widgets::named(chip, egui::WidgetType::Button, text)
-                        .on_hover_text(tr("Point to the game's data folder to see variable, switch and item names"))
-                        .clicked()
-                    {
-                        locate = true;
-                    }
-                }
+                Some(dir) => add(tr("Names from game data").into(), theme::OK, dir.display().to_string(), ChipDoes::Nothing),
+                None => add(tr("Game data not found. Click to locate it.").into(), theme::WARN, tr("Point to the game's data folder to see variable, switch and item names").into(), ChipDoes::Locate),
             }
         }
-        if locate {
-            self.locate_data_dir();
-        }
+        out
     }
 
     pub(super) fn change_count(&self) -> usize {
@@ -365,15 +418,23 @@ impl App {
                 }
                 ui.add_space(12.0);
             }
+            // A narrower window has this only in the Help menu.
+            if self.tab == Tab::Game && self.doc.as_ref().is_some_and(|d| d.game.is_some()) && ui.ctx().screen_rect().width() >= FOLD_W {
+                let text = theme::caption(tr(help::EDITOR_WRONG)).weak();
+                if widgets::named(ui.add(widgets::small(text).frame(false)), egui::WidgetType::Link, tr(help::EDITOR_WRONG)).on_hover_text(tr(help::EDITOR_WRONG_HINT)).clicked() {
+                    self.report_editor(ui.ctx());
+                }
+                ui.add_space(12.0);
+            }
             ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
-                // Done and failed differ by a mark as well as by colour (✔ and ⚠ without the icon font).
-                let (color, glyph, fallback) = match self.status_kind {
-                    StatusKind::Info => (ui.visuals().weak_text_color(), "", ""),
-                    StatusKind::Ok => (theme::fg(ui, theme::OK), icon::CHECK, "\u{2714}"),
-                    StatusKind::Err => (theme::fg(ui, theme::ERR), icon::WARNING, "\u{26A0}"),
+                // Done and failed differ by a mark as well as by colour .
+                let (color, glyph) = match self.status_kind {
+                    StatusKind::Info => (ui.visuals().weak_text_color(), ""),
+                    StatusKind::Ok => (theme::fg(ui, theme::OK), icon::CHECK),
+                    StatusKind::Err => (theme::fg(ui, theme::ERR), icon::WARNING),
                 };
                 if !glyph.is_empty() {
-                    ui.label(widgets::icon(self.has_icons, glyph, fallback).color(color).size(12.0));
+                    ui.label(widgets::icon(glyph).color(color).size(12.0));
                 }
                 if self.status_kind == StatusKind::Err && self.banner.as_deref() == Some(self.status.as_str()) {
                     // The whole message is in the banner at the top.
@@ -386,11 +447,114 @@ impl App {
     }
 }
 
-/// The width of a toolbar button labelled `word` with a three-figure count, "Save (999)":
-/// a button whose count changes keeps this width, so the buttons beside it stay put.
-fn count_width(ui: &egui::Ui, icons: bool, word: &str) -> f32 {
-    let label = format!("{word} (999)");
-    let text = widgets::icon_text(ui, icons, icon::SAVE, &label);
+/// Below this toolbar width Save manager and Close save are always in the "More buttons" menu.
+pub(super) const FOLD_W: f32 = 900.0;
+/// The file name keeps at least this much room before buttons give way to it.
+const NAME_MIN: f32 = 160.0;
+
+/// What has given way on a toolbar without room for everything; each step includes the ones before.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+enum Fold {
+    None,
+    /// Save manager and Close save are in the "More buttons" menu.
+    Save,
+    /// Undo and Redo show only their icons.
+    Undo,
+    /// Find saves is in the menu too.
+    Find,
+    /// Open shows only its icon, and Changes its icon and number.
+    Words,
+}
+
+impl Fold {
+    const ALL: [Fold; 5] = [Fold::None, Fold::Save, Fold::Undo, Fold::Find, Fold::Words];
+}
+
+/// A chip after the file name.
+struct Chip {
+    text: String,
+    color: Color32,
+    hover: String,
+    does: ChipDoes,
+}
+
+/// What a click on a chip does.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum ChipDoes {
+    Nothing,
+    OpenAs,
+    Locate,
+}
+
+/// The open file's name, cut in the middle where it is wider than `room`: saves in one folder
+/// often differ only at the end. The whole path is in the tooltip.
+fn name_label(ui: &mut egui::Ui, path: &Path, room: f32) {
+    let name = file_name(path);
+    let shown = cut_middle(&name, room, |t| name_width(ui, t));
+    let r = ui.add(egui::Label::new(name_text(&shown)).extend());
+    widgets::named(r, egui::WidgetType::Label, &name).on_hover_text(path.display().to_string());
+}
+
+fn name_text(t: &str) -> RichText {
+    RichText::new(t).family(theme::semibold_family()).size(crate::theme::size::BODY)
+}
+
+fn name_width(ui: &egui::Ui, t: &str) -> f32 {
+    ui.fonts(|f| f.layout_no_wrap(t.to_string(), egui::FontId::new(crate::theme::size::BODY, theme::semibold_family()), Color32::WHITE).size().x).ceil()
+}
+
+/// `text` with as much left out of its middle as it takes to be at most `room` wide.
+fn cut_middle(text: &str, room: f32, width: impl Fn(&str) -> f32) -> String {
+    if width(text) <= room {
+        return text.to_string();
+    }
+    let chars: Vec<char> = text.chars().collect();
+    let cut = |keep: usize| -> String {
+        let tail = keep / 2;
+        chars[..keep - tail].iter().chain(&['\u{2026}']).chain(&chars[chars.len() - tail..]).collect()
+    };
+    // The most characters that fit.
+    let (mut fits, mut over) = (0, chars.len());
+    while over - fits > 1 {
+        let mid = (fits + over) / 2;
+        if width(&cut(mid)) <= room {
+            fits = mid;
+        } else {
+            over = mid;
+        }
+    }
+    cut(fits)
+}
+
+/// `ui.add_enabled` for a button Tab has to get past: egui drops the focus on a disabled control
+/// that could take it, and Tab then starts over at the first menu.
+fn add_if(ui: &mut egui::Ui, enabled: bool, button: egui::Button) -> egui::Response {
+    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()) })
+}
+
+/// The width of a button showing `glyph` and `text` (either can be empty).
+fn button_width(ui: &egui::Ui, glyph: &str, text: &str) -> f32 {
+    let text = if glyph.is_empty() { text.into() } else { widgets::icon_text(ui, glyph, text) };
     let galley = text.into_galley(ui, Some(egui::TextWrapMode::Extend), f32::INFINITY, egui::TextStyle::Button);
     galley.size().x + 2.0 * ui.spacing().button_padding.x
+}
+
+/// The width of a toolbar button labelled `word` with a three-figure count, "Save (999)":
+/// a button whose count changes keeps this width, so the buttons beside it stay put.
+fn count_width(ui: &egui::Ui, word: &str) -> f32 {
+    button_width(ui, icon::SAVE, &format!("{word} (999)"))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::cut_middle;
+
+    #[test]
+    fn a_long_name_loses_its_middle() {
+        let width = |t: &str| t.chars().count() as f32;
+        assert_eq!(cut_middle("user1.dat", 9.0, width), "user1.dat");
+        assert_eq!(cut_middle("a_long_name_slot_12.sav", 11.0, width), "a_lon\u{2026}2.sav");
+        assert_eq!(cut_middle("\u{30BB}\u{30FC}\u{30D6}\u{30C7}\u{30FC}\u{30BF}", 4.0, width), "\u{30BB}\u{30FC}\u{2026}\u{30BF}");
+        assert_eq!(cut_middle("name.sav", 0.0, width), "\u{2026}");
+    }
 }

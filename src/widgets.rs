@@ -168,7 +168,7 @@ pub fn toggle_named(ui: &mut Ui, on: &mut bool, name: &str) -> Response {
         let fill = Color32::from_rgb(mix(off_fill.r(), on_fill.r()), mix(off_fill.g(), on_fill.g()), mix(off_fill.b(), on_fill.b()));
         ui.painter().rect_filled(rect, radius, fill);
         // Off, the track gets an edge and a grey knob so the switch stands out from the panel.
-        let edge = theme::edge_color(ui.visuals().dark_mode);
+        let edge = theme::edge_color(theme::Look::of(ui.visuals()));
         if t < 1.0 {
             ui.painter().rect_stroke(rect, radius, egui::Stroke::new(1.0_f32, edge.gamma_multiply(1.0 - t)));
         }
@@ -195,15 +195,12 @@ pub fn labeled_toggle(ui: &mut Ui, on: &mut bool, text: &str, tip: &str) -> bool
     .inner
 }
 
-/// Icon (if the icon font is present) followed by text.
-pub fn icon_text(ui: &Ui, has_icons: bool, icon: &str, text: &str) -> WidgetText {
-    icon_text_colored(ui, has_icons, icon, text, ui.visuals().text_color())
+/// An icon followed by text.
+pub fn icon_text(ui: &Ui, icon: &str, text: &str) -> WidgetText {
+    icon_text_colored(ui, icon, text, ui.visuals().text_color())
 }
 
-pub fn icon_text_colored(ui: &Ui, has_icons: bool, icon: &str, text: &str, color: Color32) -> WidgetText {
-    if !has_icons {
-        return RichText::new(text).color(color).into();
-    }
+pub fn icon_text_colored(ui: &Ui, icon: &str, text: &str, color: Color32) -> WidgetText {
     let font = egui::TextStyle::Button.resolve(ui.style());
     let mut job = egui::text::LayoutJob::default();
     // The two fonts have different line heights: centre each in the line, or the icon sits
@@ -232,12 +229,8 @@ pub fn label_text(ui: &mut Ui, label: &str, text: &str, weak: bool) -> Response 
     ui.add(egui::Label::new(galley))
 }
 
-pub fn icon(has_icons: bool, glyph: &str, fallback: &str) -> RichText {
-    if has_icons {
-        RichText::new(glyph).family(theme::icons_family())
-    } else {
-        RichText::new(fallback)
-    }
+pub fn icon(glyph: &str) -> RichText {
+    RichText::new(glyph).family(theme::icons_family())
 }
 
 fn escape_breaks(s: &str) -> String {

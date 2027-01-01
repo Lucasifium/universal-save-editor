@@ -527,7 +527,6 @@ pub struct ViewCtx<'a> {
     pub tree: Option<&'a crate::tree::TreeDoc>,
     pub baseline: &'a Value,
     pub show_raw_keys: bool,
-    pub has_icons: bool,
     pub edits: Vec<(String, Value)>,
     pub toggle_section: Option<usize>,
     pub scroll_to: Option<usize>,
@@ -648,7 +647,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
                     if s.advanced {
                         right = format!("{}  \u{00B7}  {right}", tr("rarely needed"));
                     }
-                    let resp = header_row(ui, full_w, &s.title, &right, !collapsed.contains(&sec), ctx.has_icons);
+                    let resp = header_row(ui, full_w, &s.title, &right, !collapsed.contains(&sec));
                     if resp.clicked() {
                         ctx.toggle_section = Some(sec);
                     }
@@ -667,7 +666,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
                     });
                 }
                 Disp::Group(g, count) => {
-                    let resp = header_row(ui, full_w, g.title(), &format!("{count}"), !collapsed.contains(&g.id()), ctx.has_icons).on_hover_text(g.hint());
+                    let resp = header_row(ui, full_w, g.title(), &format!("{count}"), !collapsed.contains(&g.id())).on_hover_text(g.hint());
                     if resp.clicked() {
                         ctx.toggle_section = Some(g.id());
                     }
@@ -683,7 +682,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
 }
 
 /// A section heading row that opens and closes.
-fn header_row(ui: &mut Ui, full_w: f32, title: &str, right: &str, open: bool, has_icons: bool) -> egui::Response {
+fn header_row(ui: &mut Ui, full_w: f32, title: &str, right: &str, open: bool) -> egui::Response {
     let (row_rect, resp) = ui.allocate_exact_size(egui::vec2(full_w, ROW_H), Sense::click());
     // A painted row: tell screen readers it's a heading that opens and closes (Enter or Space work as a click).
     resp.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::CollapsingHeader, true, open, title));
@@ -691,19 +690,8 @@ fn header_row(ui: &mut Ui, full_w: f32, title: &str, right: &str, open: bool, ha
     let fill = if resp.hovered() { ui.visuals().widgets.hovered.weak_bg_fill } else { ui.visuals().faint_bg_color };
     painter.rect_filled(row_rect.shrink2(egui::vec2(0.0, 2.0)), 6.0, fill);
     let c = ui.visuals().strong_text_color();
-    if has_icons {
-        let chevron = if open { theme::icon::DOWN } else { theme::icon::RIGHT };
-        painter.text(row_rect.left_center() + egui::vec2(12.0, 0.0), egui::Align2::LEFT_CENTER, chevron, FontId::new(11.0, theme::icons_family()), c);
-    } else {
-        // No icon font (Linux, macOS, the browser): a drawn triangle, like the tree's, not a letter "v".
-        let m = row_rect.left_center() + egui::vec2(17.0, 0.0);
-        let pts = if open {
-            vec![m + egui::vec2(-4.5, -2.5), m + egui::vec2(4.5, -2.5), m + egui::vec2(0.0, 3.0)]
-        } else {
-            vec![m + egui::vec2(-2.5, -4.5), m + egui::vec2(3.0, 0.0), m + egui::vec2(-2.5, 4.5)]
-        };
-        painter.add(egui::Shape::convex_polygon(pts, c, egui::Stroke::NONE));
-    }
+    let chevron = if open { theme::icon::DOWN } else { theme::icon::RIGHT };
+    painter.text(row_rect.left_center() + egui::vec2(10.0, 0.0), egui::Align2::LEFT_CENTER, chevron, FontId::new(14.0, theme::icons_family()), c);
     painter.text(row_rect.left_center() + egui::vec2(32.0, 0.0), egui::Align2::LEFT_CENTER, title, FontId::new(crate::theme::size::PANEL, theme::semibold_family()), c);
     painter.text(row_rect.right_center() - egui::vec2(12.0, 0.0), egui::Align2::RIGHT_CENTER, right, FontId::new(crate::theme::size::CAPTION, egui::FontFamily::Proportional), ui.visuals().weak_text_color());
     resp
@@ -848,7 +836,7 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
         if modified {
             let old = ctx.baseline.pointer(&ptr).map(widgets::display).unwrap_or_default();
             let tip = trf("Revert to original: {0}", &[&old]);
-            let btn = widgets::icon_button(ui, widgets::icon(ctx.has_icons, theme::icon::REVERT, tr("Revert")).size(12.0), &tip, &tip);
+            let btn = widgets::icon_button(ui, widgets::icon(theme::icon::REVERT).size(12.0), &tip, &tip);
             if btn.clicked() {
                 if let Some(orig) = ctx.baseline.pointer(&ptr) {
                     ctx.edits.push((ptr.clone(), orig.clone()));

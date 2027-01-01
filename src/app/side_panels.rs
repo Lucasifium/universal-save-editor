@@ -387,7 +387,7 @@ impl App {
                                 }
                             }
                             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                                let trash = widgets::icon(self.has_icons, "\u{E74D}", "\u{00D7}").size(13.0).weak();
+                                let trash = widgets::icon(icon::DELETE).size(13.0).weak();
                                 let tip = tr("Forget this name (the value is not changed)");
                                 if widgets::icon_button(ui, trash, tip, tip).clicked() {
                                     remove = Some(off);

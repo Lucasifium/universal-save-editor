@@ -45,19 +45,23 @@ pub fn font(size: f32) -> FontId {
     FontId::proportional(size)
 }
 
-/// Segoe Fluent Icons / MDL2 code points (only used when the font was found).
+/// The bundled icon font (assets/fonts/Icons.ttf, a few glyphs of Material Symbols Sharp), the
+/// same on every system. A new icon has to be added to that file first.
 pub mod icon {
-    pub const OPEN: &str = "\u{E8E5}";
-    pub const SAVE: &str = "\u{E74E}";
-    pub const UNDO: &str = "\u{E7A7}";
-    pub const REDO: &str = "\u{E7A6}";
-    pub const SEARCH: &str = "\u{E721}";
-    pub const HISTORY: &str = "\u{E81C}";
-    pub const DOWN: &str = "\u{E70D}";
-    pub const RIGHT: &str = "\u{E76C}";
-    pub const REVERT: &str = "\u{E7A7}";
-    pub const WARNING: &str = "\u{E7BA}";
-    pub const CHECK: &str = "\u{E73E}";
+    pub const OPEN: &str = "\u{E2C8}";
+    pub const SAVE: &str = "\u{E161}";
+    pub const UNDO: &str = "\u{E166}";
+    pub const REDO: &str = "\u{E15A}";
+    pub const SEARCH: &str = "\u{E8B6}";
+    pub const HISTORY: &str = "\u{E28E}";
+    pub const DOWN: &str = "\u{E313}";
+    pub const RIGHT: &str = "\u{E409}";
+    pub const REVERT: &str = "\u{E166}";
+    pub const WARNING: &str = "\u{E002}";
+    pub const CHECK: &str = "\u{E5CA}";
+    pub const DELETE: &str = "\u{E872}";
+    pub const MENU: &str = "\u{E5D2}";
+    pub const MORE: &str = "\u{E5D3}";
 }
 
 pub fn icons_family() -> FontFamily {
@@ -104,11 +108,9 @@ fn baseline_tweak([ascent, descent, gap]: [f32; 3], [f_ascent, f_descent, f_gap]
     -below / (f_ascent - f_descent)
 }
 
-/// Install fonts. Returns true if an icon font is available.
-pub fn install_fonts(ctx: &egui::Context) -> bool {
-    let (fonts, has_icons) = definitions(false);
-    ctx.set_fonts(fonts);
-    has_icons
+/// Install fonts.
+pub fn install_fonts(ctx: &egui::Context) {
+    ctx.set_fonts(definitions(false));
 }
 
 /// The language (index in `i18n::LANGS`, plus one) the CJK fonts were last installed for; 0 = not yet.
@@ -155,8 +157,7 @@ pub fn enable_cjk(ctx: &egui::Context) -> bool {
         return false;
     }
     set_cjk_on(want);
-    let (fonts, _) = definitions(true);
-    ctx.set_fonts(fonts);
+    ctx.set_fonts(definitions(true));
     true
 }
 
@@ -242,7 +243,7 @@ fn cjk_fonts() -> Vec<String> {
     found
 }
 
-fn definitions(cjk: bool) -> (FontDefinitions, bool) {
+fn definitions(cjk: bool) -> FontDefinitions {
     let mut fonts = FontDefinitions::default();
     let win = std::env::var("WINDIR").unwrap_or_else(|_| "C:\\Windows".into());
     let f = |name: &str| format!("{win}\\Fonts\\{name}");
@@ -306,43 +307,97 @@ fn definitions(cjk: bool) -> (FontDefinitions, bool) {
     semibold.extend(fonts.families[&FontFamily::Proportional].iter().cloned());
     fonts.families.insert(semibold_family(), semibold);
 
-    let icon_font = load(&f("SegoeIcons.ttf")).or_else(|| load(&f("segmdl2.ttf")));
-    let has_icons = icon_font.is_some();
-    let mut icon_fam = Vec::new();
-    if let Some(d) = icon_font {
-        fonts.font_data.insert("icons".into(), d);
-        icon_fam.push("icons".to_string());
-    }
+    fonts.font_data.insert("icons".into(), FontData::from_static(include_bytes!("../assets/fonts/Icons.ttf")));
+    let mut icon_fam = vec!["icons".to_string()];
     icon_fam.extend(fonts.families[&FontFamily::Proportional].iter().cloned());
     fonts.families.insert(icons_family(), icon_fam);
 
-    (fonts, has_icons)
+    fonts
 }
 
+/// The colours the window is drawn in. Made from a plain `dark` flag where only the dark and the
+/// light ones matter.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Look {
+    Light,
+    Dark,
+    /// White on black with bright edges. egui knows it as a dark theme.
+    Contrast,
+}
 
-pub fn apply(ctx: &egui::Context, dark: bool) {
-    set_style(ctx, dark);
+impl Look {
+    pub const ALL: [Look; 3] = [Look::Light, Look::Dark, Look::Contrast];
+
+    /// The look these visuals belong to.
+    pub fn of(v: &egui::Visuals) -> Look {
+        match v.dark_mode {
+            false => Look::Light,
+            true if v.panel_fill == Color32::BLACK => Look::Contrast,
+            true => Look::Dark,
+        }
+    }
+
+    pub fn is_dark(self) -> bool {
+        self != Look::Light
+    }
+
+    /// The least contrast text has against what is behind it.
+    fn text_contrast(self) -> f32 {
+        if self == Look::Contrast {
+            7.0
+        } else {
+            4.5
+        }
+    }
+}
+
+impl From<bool> for Look {
+    fn from(dark: bool) -> Look {
+        if dark {
+            Look::Dark
+        } else {
+            Look::Light
+        }
+    }
+}
+
+/// The theme picked in Preferences or the View menu.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Choice {
+    Dark,
+    Light,
+    Contrast,
+    /// Whichever of dark and light the system uses.
+    System,
+}
+
+pub fn apply(ctx: &egui::Context, look: impl Into<Look>) {
+    let look = look.into();
+    set_style(ctx, look);
     // Pin the theme: otherwise egui follows the system (or browser) theme and, where that
     // differs from this setting, draws its own default style instead of this one.
-    ctx.set_theme(if dark { egui::Theme::Dark } else { egui::Theme::Light });
+    ctx.set_theme(if look.is_dark() { egui::Theme::Dark } else { egui::Theme::Light });
 }
 
-/// The theme the player picked: dark, light, or (`follow_system`) whichever the system uses,
-/// changing with it while the program runs. Where the system says nothing, the last of dark and
-/// light chosen is used.
-pub fn apply_choice(ctx: &egui::Context, dark: bool, follow_system: bool) {
-    if !follow_system {
-        return apply(ctx, dark);
+/// The theme the player picked. `Choice::System` changes with the system while the program runs,
+/// and uses `dark`, the last of dark and light chosen, where the system says nothing.
+pub fn apply_choice(ctx: &egui::Context, choice: Choice, dark: bool) {
+    match choice {
+        Choice::Dark => return apply(ctx, Look::Dark),
+        Choice::Light => return apply(ctx, Look::Light),
+        Choice::Contrast => return apply(ctx, Look::Contrast),
+        Choice::System => {}
     }
-    set_style(ctx, true);
-    set_style(ctx, false);
+    set_style(ctx, Look::Dark);
+    set_style(ctx, Look::Light);
     ctx.options_mut(|o| o.fallback_theme = if dark { egui::Theme::Dark } else { egui::Theme::Light });
     ctx.set_theme(egui::ThemePreference::System);
 }
 
-/// Sets this program's style for the dark or the light theme.
-fn set_style(ctx: &egui::Context, dark: bool) {
-    let mut style = (*ctx.style_of(if dark { egui::Theme::Dark } else { egui::Theme::Light })).clone();
+/// Sets this program's style for one look (the high contrast one takes the dark theme's place).
+fn set_style(ctx: &egui::Context, look: Look) {
+    let theme = if look.is_dark() { egui::Theme::Dark } else { egui::Theme::Light };
+    let mut style = (*ctx.style_of(theme)).clone();
     style.text_styles = [
         (TextStyle::Small, FontId::new(size::CAPTION, FontFamily::Proportional)),
         (TextStyle::Body, FontId::new(size::BODY, FontFamily::Proportional)),
@@ -358,15 +413,16 @@ fn set_style(ctx: &egui::Context, dark: bool) {
     style.spacing.button_padding = egui::vec2(10.0, 3.0);
     style.spacing.interact_size.y = 28.0;
 
-    style.visuals = visuals(dark);
-    let theme = if dark { egui::Theme::Dark } else { egui::Theme::Light };
+    style.visuals = visuals(look);
     ctx.set_style_of(theme, style);
 }
 
-/// The colours of the light or dark theme. Text keeps at least 4.5:1 against every background it
-/// is drawn on, and the edges of controls and the focus ring 3:1 (the tests below check).
-pub fn visuals(dark: bool) -> egui::Visuals {
-    let mut v = if dark { egui::Visuals::dark() } else { egui::Visuals::light() };
+/// The colours of a look. Text keeps at least 4.5:1 (7:1 in the high contrast one) against every
+/// background it is drawn on, and the edges of controls and the focus ring 3:1 (the tests below
+/// check).
+pub fn visuals(look: impl Into<Look>) -> egui::Visuals {
+    let look = look.into();
+    let mut v = if look.is_dark() { egui::Visuals::dark() } else { egui::Visuals::light() };
     // Square corners everywhere: windows, menus and controls.
     let rounding = Rounding::ZERO;
     v.window_rounding = rounding;
@@ -374,15 +430,37 @@ pub fn visuals(dark: bool) -> egui::Visuals {
     for w in [&mut v.widgets.noninteractive, &mut v.widgets.inactive, &mut v.widgets.hovered, &mut v.widgets.active, &mut v.widgets.open] {
         w.rounding = rounding;
     }
-    v.hyperlink_color = focus_color(dark);
+    v.hyperlink_color = focus_color(look);
     // The edge of text boxes, check boxes, drop-downs and buttons: without it a text box is
     // hard to tell from the panel around it.
-    v.widgets.inactive.bg_stroke = Stroke::new(1.0_f32, edge_color(dark));
-    v.widgets.hovered.bg_stroke = Stroke::new(1.0_f32, focus_color(dark));
-    v.widgets.active.bg_stroke = Stroke::new(1.5_f32, focus_color(dark));
-    v.widgets.open.bg_stroke = Stroke::new(1.0_f32, focus_color(dark));
-    v.window_stroke = Stroke::new(1.0_f32, edge_color(dark));
-    if dark {
+    v.widgets.inactive.bg_stroke = Stroke::new(1.0_f32, edge_color(look));
+    v.widgets.hovered.bg_stroke = Stroke::new(1.0_f32, focus_color(look));
+    v.widgets.active.bg_stroke = Stroke::new(1.5_f32, focus_color(look));
+    v.widgets.open.bg_stroke = Stroke::new(1.0_f32, focus_color(look));
+    v.window_stroke = Stroke::new(1.0_f32, edge_color(look));
+    match look {
+    Look::Contrast => {
+        v.panel_fill = Color32::BLACK;
+        v.window_fill = Color32::BLACK;
+        v.extreme_bg_color = Color32::BLACK;
+        v.faint_bg_color = Color32::from_gray(22);
+        v.selection.bg_fill = Color32::from_rgb(0, 60, 140);
+        v.selection.stroke = Stroke::new(1.0_f32, Color32::WHITE);
+        for w in [&mut v.widgets.inactive, &mut v.widgets.open] {
+            w.weak_bg_fill = Color32::from_gray(40);
+            w.bg_fill = Color32::from_gray(40);
+        }
+        v.widgets.hovered.weak_bg_fill = Color32::from_gray(62);
+        v.widgets.hovered.bg_fill = Color32::from_gray(62);
+        v.widgets.active.weak_bg_fill = Color32::from_gray(82);
+        v.widgets.active.bg_fill = Color32::from_gray(82);
+        for w in [&mut v.widgets.noninteractive, &mut v.widgets.inactive, &mut v.widgets.hovered, &mut v.widgets.active, &mut v.widgets.open] {
+            w.fg_stroke.color = Color32::WHITE;
+        }
+        v.widgets.noninteractive.bg_stroke.color = Color32::from_gray(150);
+        v.widgets.noninteractive.weak_bg_fill = Color32::from_gray(74);
+    }
+    Look::Dark => {
         v.panel_fill = Color32::from_rgb(11, 18, 32);
         v.window_fill = Color32::from_rgb(18, 27, 48);
         v.extreme_bg_color = Color32::from_rgb(7, 12, 23);
@@ -406,7 +484,8 @@ pub fn visuals(dark: bool) -> egui::Visuals {
         // Also what disabled controls fade towards: no lighter than a button, or a disabled
         // button would look lit.
         v.widgets.noninteractive.weak_bg_fill = Color32::from_rgb(46, 60, 94);
-    } else {
+    }
+    Look::Light => {
         v.panel_fill = Color32::from_rgb(230, 235, 244);
         v.window_fill = Color32::from_rgb(246, 248, 252);
         v.extreme_bg_color = Color32::WHITE;
@@ -428,9 +507,10 @@ pub fn visuals(dark: bool) -> egui::Visuals {
         v.widgets.active.fg_stroke.color = Color32::from_rgb(12, 20, 40);
         v.widgets.noninteractive.weak_bg_fill = Color32::from_rgb(150, 160, 184);
     }
+    }
     // egui's own error and warning text (pure red and orange are too faint on these backgrounds).
-    v.error_fg_color = readable_on(ERR, dark, &v);
-    v.warn_fg_color = readable_on(WARN, dark, &v);
+    v.error_fg_color = readable_on(ERR, look, &v);
+    v.warn_fg_color = readable_on(WARN, look, &v);
     v
 }
 
@@ -452,20 +532,20 @@ pub fn dim(ui: &egui::Ui) -> Color32 {
 }
 
 /// Links and the keyboard focus ring.
-pub fn focus_color(dark: bool) -> Color32 {
-    if dark {
-        ACCENT
-    } else {
-        Color32::from_rgb(40, 60, 140)
+pub fn focus_color(look: impl Into<Look>) -> Color32 {
+    match look.into() {
+        Look::Contrast => Color32::from_rgb(255, 214, 92),
+        Look::Dark => ACCENT,
+        Look::Light => Color32::from_rgb(40, 60, 140),
     }
 }
 
 /// The edge of a control (a text box, a switch that is off).
-pub fn edge_color(dark: bool) -> Color32 {
-    if dark {
-        Color32::from_rgb(91, 111, 166)
-    } else {
-        Color32::from_rgb(90, 106, 150)
+pub fn edge_color(look: impl Into<Look>) -> Color32 {
+    match look.into() {
+        Look::Contrast => Color32::from_gray(210),
+        Look::Dark => Color32::from_rgb(91, 111, 166),
+        Look::Light => Color32::from_rgb(90, 106, 150),
     }
 }
 
@@ -503,22 +583,24 @@ fn over(c: Color32, alpha: f32, bg: Color32) -> Color32 {
     Color32::from_rgb(m(c.r(), bg.r()), m(c.g(), bg.g()), m(c.b(), bg.b()))
 }
 
-/// The theme's colours, made once.
-fn theme_visuals(dark: bool) -> &'static egui::Visuals {
-    static THEMES: std::sync::OnceLock<[egui::Visuals; 2]> = std::sync::OnceLock::new();
-    &THEMES.get_or_init(|| [visuals(false), visuals(true)])[dark as usize]
+/// The colours of a look, made once.
+fn theme_visuals(look: Look) -> &'static egui::Visuals {
+    static THEMES: std::sync::OnceLock<[egui::Visuals; 3]> = std::sync::OnceLock::new();
+    &THEMES.get_or_init(|| Look::ALL.map(visuals))[look as usize]
 }
 
 /// A version of a status colour (`OK`, `WARN`, `ERR`, `MODIFIED`, `ACCENT`…) that reads as text
-/// (4.5:1) on every background of the theme: the colour itself where it already does, otherwise
-/// moved toward white (dark theme) or black (light theme) until it does.
-pub fn readable(c: Color32, dark: bool) -> Color32 {
-    readable_on(c, dark, theme_visuals(dark))
+/// (4.5:1, or 7:1 in high contrast) on every background of the theme: the colour itself where it
+/// already does, otherwise moved toward white (dark themes) or black (light theme) until it does.
+pub fn readable(c: Color32, look: impl Into<Look>) -> Color32 {
+    let look = look.into();
+    readable_on(c, look, theme_visuals(look))
 }
 
 /// `readable` against the backgrounds of `v`: panels, dialogs, cards, text boxes, and chips and
 /// strips tinted with the colour itself.
-fn readable_on(c: Color32, dark: bool, v: &egui::Visuals) -> Color32 {
+fn readable_on(c: Color32, look: Look, v: &egui::Visuals) -> Color32 {
+    let dark = look.is_dark();
     let mut bgs = vec![v.panel_fill, v.window_fill, v.faint_bg_color, v.extreme_bg_color];
     for bg in [v.panel_fill, v.window_fill, v.faint_bg_color] {
         bgs.push(over(c, 0.18, bg));
@@ -531,7 +613,7 @@ fn readable_on(c: Color32, dark: bool, v: &egui::Visuals) -> Color32 {
     };
     let target = if dark { 255.0 } else { 0.0 };
     for _ in 0..20 {
-        if bgs.iter().all(|&bg| contrast(out, bg) >= 4.6) {
+        if bgs.iter().all(|&bg| contrast(out, bg) >= look.text_contrast() + 0.1) {
             break;
         }
         let m = |v: u8| (v as f32 + (target - v as f32) * 0.1).round() as u8;
@@ -551,7 +633,7 @@ pub fn mark_selected(ui: &egui::Ui, r: &egui::Response, selected: bool) {
 
 /// Text version of a status colour that stays readable on the current background.
 pub fn fg(ui: &egui::Ui, c: Color32) -> Color32 {
-    readable(c, ui.visuals().dark_mode)
+    readable(c, Look::of(ui.visuals()))
 }
 
 /// Draws a ring around the control that has keyboard focus while the keyboard is being used to
@@ -578,7 +660,7 @@ pub fn focus_ring(ctx: &egui::Context) {
     if !r.sense.click || id == r.layer_id.id.with("move") || !r.interact_rect.is_positive() {
         return;
     }
-    let color = focus_color(ctx.style().visuals.dark_mode);
+    let color = focus_color(Look::of(&ctx.style().visuals));
     ctx.layer_painter(r.layer_id).rect_stroke(r.interact_rect.expand(2.0), Rounding::ZERO, Stroke::new(2.0_f32, color));
 }
 
@@ -592,7 +674,7 @@ pub fn card<R>(ui: &mut egui::Ui, add: impl FnOnce(&mut egui::Ui) -> R) -> R {
         // spreads its wrapped lines across the width.
         ui.with_layout(egui::Layout::top_down(egui::Align::Min), add).inner
     });
-    double_edge(ui, out.response.rect, edge_color(ui.visuals().dark_mode));
+    double_edge(ui, out.response.rect, edge_color(Look::of(ui.visuals())));
     out.inner
 }
 
@@ -623,6 +705,20 @@ pub const HEX_SELECTED: Color32 = Color32::from_rgb(56, 76, 150);
 pub const HEX_LABELED: Color32 = Color32::from_rgb(30, 110, 60);
 pub const HEX_FOUND: Color32 = Color32::from_rgb(120, 90, 20);
 
+/// One of the `HEX_` colours for this window: darker in high contrast, where the white text on it
+/// has to stand out more.
+pub fn hex_fill(ui: &egui::Ui, c: Color32) -> Color32 {
+    hex_fill_in(Look::of(ui.visuals()), c)
+}
+
+fn hex_fill_in(look: Look, c: Color32) -> Color32 {
+    if look == Look::Contrast {
+        over(c, 0.8, Color32::BLACK)
+    } else {
+        c
+    }
+}
+
 #[cfg(test)]
 mod tests {
     #[test]
@@ -637,7 +733,6 @@ mod tests {
 
     use super::*;
 
-    const TEXT: f32 = 4.5;
     const EDGE: f32 = 3.0;
 
     fn check(what: &str, fg: Color32, bgs: &[(&str, Color32)], min: f32, fails: &mut Vec<String>) {
@@ -657,7 +752,7 @@ mod tests {
     fn same_as_the_system_follows_a_change_of_the_system_theme() {
         let ctx = egui::Context::default();
         install_fonts(&ctx);
-        apply_choice(&ctx, true, true);
+        apply_choice(&ctx, Choice::System, true);
         let dark_with = |sys: Option<egui::Theme>| {
             let mut dark = None;
             let _ = ctx.run(egui::RawInput { system_theme: sys, ..Default::default() }, |ctx| dark = Some(ctx.style().visuals.dark_mode));
@@ -667,14 +762,21 @@ mod tests {
         assert!(dark_with(Some(egui::Theme::Dark)));
         assert!(!dark_with(Some(egui::Theme::Light)), "and back again");
         assert!(dark_with(None), "the system says nothing: the last choice (dark)");
-        apply_choice(&ctx, false, true);
+        apply_choice(&ctx, Choice::System, false);
         assert!(!dark_with(None), "the last choice (light)");
         // Both styles are this program's own, not egui's plain ones.
         assert_eq!(ctx.style_of(egui::Theme::Light).visuals, visuals(false));
         assert_eq!(ctx.style_of(egui::Theme::Dark).visuals, visuals(true));
         // Picking dark or light stops following the system.
-        apply_choice(&ctx, false, false);
+        apply_choice(&ctx, Choice::Light, false);
         assert!(!dark_with(Some(egui::Theme::Dark)));
+        // So does high contrast, and the plain dark colours come back after it.
+        apply_choice(&ctx, Choice::Contrast, false);
+        assert!(dark_with(Some(egui::Theme::Light)));
+        assert_eq!(Look::of(&ctx.style().visuals), Look::Contrast);
+        apply_choice(&ctx, Choice::System, false);
+        assert!(dark_with(Some(egui::Theme::Dark)));
+        assert_eq!(Look::of(&ctx.style().visuals), Look::Dark);
     }
 
     /// Every font size comes from the type scale (`size`): no size written as a number elsewhere,
@@ -721,49 +823,52 @@ mod tests {
         assert!((contrast(Color32::from_gray(118), Color32::WHITE) - 4.54).abs() < 0.02);
     }
 
-    /// Every text and control colour against the backgrounds it is drawn on, in both themes.
+    /// Every text and control colour against the backgrounds it is drawn on, in every theme.
     #[test]
-    fn both_themes_meet_contrast_minimums() {
+    fn every_theme_meets_contrast_minimums() {
         let mut fails = vec![];
-        for dark in [false, true] {
-            let t = if dark { "dark" } else { "light" };
-            let v = visuals(dark);
+        for look in Look::ALL {
+            let t = format!("{look:?}");
+            let text = look.text_contrast();
+            let v = visuals(look);
             let surfaces = [("panel", v.panel_fill), ("window", v.window_fill), ("card", v.faint_bg_color), ("text box", v.extreme_bg_color)];
             for (what, c) in [("text", v.text_color()), ("faint text", v.weak_text_color()), ("strong text", v.strong_text_color()), ("link", v.hyperlink_color), ("error text", v.error_fg_color), ("warning text", v.warn_fg_color)] {
-                check(&format!("{t} {what}"), c, &surfaces, TEXT, &mut fails);
+                check(&format!("{t} {what}"), c, &surfaces, text, &mut fails);
             }
             // Button text on the button, at rest, under the pointer and pressed or focused.
             for (what, w) in [("button", v.widgets.inactive), ("hovered button", v.widgets.hovered), ("active button", v.widgets.active), ("open menu", v.widgets.open)] {
-                check(&format!("{t} {what} text"), w.fg_stroke.color, &[(what, w.weak_bg_fill)], TEXT, &mut fails);
+                check(&format!("{t} {what} text"), w.fg_stroke.color, &[(what, w.weak_bg_fill)], text, &mut fails);
             }
             // Selected tabs and list rows, and text selected in a text box.
-            check(&format!("{t} selected label"), v.selection.stroke.color, &[("selection", v.selection.bg_fill)], TEXT, &mut fails);
+            check(&format!("{t} selected label"), v.selection.stroke.color, &[("selection", v.selection.bg_fill)], text, &mut fails);
             // A text box draws its text in the inactive widget colour (egui's TextEdit), selected or not.
             let typed = v.widgets.inactive.text_color();
-            check(&format!("{t} typed text"), typed, &[("text box", v.extreme_bg_color)], TEXT, &mut fails);
-            check(&format!("{t} selected typed text"), typed, &[("selection", v.selection.bg_fill)], TEXT, &mut fails);
-            check(&format!("{t} selected label text"), v.text_color(), &[("selection", v.selection.bg_fill)], TEXT, &mut fails);
+            check(&format!("{t} typed text"), typed, &[("text box", v.extreme_bg_color)], text, &mut fails);
+            check(&format!("{t} selected typed text"), typed, &[("selection", v.selection.bg_fill)], text, &mut fails);
+            check(&format!("{t} selected label text"), v.text_color(), &[("selection", v.selection.bg_fill)], text, &mut fails);
             // Edges that identify a control, and the focus indicators.
             check(&format!("{t} control edge"), v.widgets.inactive.bg_stroke.color, &surfaces, EDGE, &mut fails);
             check(&format!("{t} hovered edge"), v.widgets.hovered.bg_stroke.color, &surfaces, EDGE, &mut fails);
             check(&format!("{t} focused edge"), v.widgets.active.bg_stroke.color, &surfaces, EDGE, &mut fails);
             check(&format!("{t} text box focus"), v.selection.stroke.color, &[("text box", v.extreme_bg_color), ("panel", v.panel_fill), ("window", v.window_fill)], EDGE, &mut fails);
-            check(&format!("{t} focus ring"), focus_color(dark), &surfaces, EDGE, &mut fails);
-            check(&format!("{t} switch on"), readable(ACCENT, dark), &surfaces[..3], EDGE, &mut fails);
+            check(&format!("{t} focus ring"), focus_color(look), &surfaces, EDGE, &mut fails);
+            check(&format!("{t} switch on"), readable(ACCENT, look), &surfaces[..3], EDGE, &mut fails);
             // Status colours as text, on plain backgrounds and on chips and strips tinted with them.
             for (what, c) in [("ACCENT", ACCENT), ("MODIFIED", MODIFIED), ("OK", OK), ("WARN", WARN), ("ERR", ERR), ("raw key", RAW_KEY)] {
-                let fg = readable(c, dark);
+                let fg = readable(c, look);
                 let mut bgs: Vec<(&str, Color32)> = surfaces.to_vec();
                 for (name, bg) in [("chip on panel", v.panel_fill), ("chip on window", v.window_fill), ("chip on card", v.faint_bg_color)] {
                     bgs.push((name, over(c, 0.18, bg)));
                 }
-                check(&format!("{t} {what}"), fg, &bgs, TEXT, &mut fails);
+                check(&format!("{t} {what}"), fg, &bgs, text, &mut fails);
             }
         }
-        // White text on filled buttons and highlighted hex bytes (the same in both themes).
-        check("main button text", ON_ACCENT, &[("main button", ACCENT)], TEXT, &mut fails);
-        for (what, bg) in [("selected byte", HEX_SELECTED), ("labelled byte", HEX_LABELED), ("found byte", HEX_FOUND)] {
-            check("white text", Color32::WHITE, &[(what, bg)], TEXT, &mut fails);
+        // Filled buttons look the same in every theme.
+        check("main button text", ON_ACCENT, &[("main button", ACCENT)], 7.0, &mut fails);
+        for look in Look::ALL {
+            for (what, bg) in [("selected byte", HEX_SELECTED), ("labelled byte", HEX_LABELED), ("found byte", HEX_FOUND)] {
+                check("white text", Color32::WHITE, &[(what, hex_fill_in(look, bg))], look.text_contrast(), &mut fails);
+            }
         }
         assert!(fails.is_empty(), "contrast below the minimum:\n{}", fails.join("\n"));
     }
@@ -773,5 +878,16 @@ mod tests {
     fn readable_keeps_colours_that_already_pass() {
         assert_eq!(readable(OK, true), OK);
         assert_eq!(readable(ERR, false), Color32::from_rgb(132, 60, 60));
+    }
+
+    /// Every icon is in the bundled font: a missing one would show as a box.
+    #[test]
+    fn every_icon_is_in_the_icon_font() {
+        use ab_glyph::Font as _;
+        let font = ab_glyph::FontRef::try_from_slice(include_bytes!("../assets/fonts/Icons.ttf")).unwrap();
+        let all = [icon::OPEN, icon::SAVE, icon::UNDO, icon::REDO, icon::SEARCH, icon::HISTORY, icon::DOWN, icon::RIGHT, icon::REVERT, icon::WARNING, icon::CHECK, icon::DELETE, icon::MENU, icon::MORE];
+        for c in all.iter().flat_map(|i| i.chars()) {
+            assert_ne!(font.glyph_id(c).0, 0, "U+{:X}", c as u32);
+        }
     }
 }

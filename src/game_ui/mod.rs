@@ -2038,7 +2038,7 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     });
     let r = resp.response.rect;
     // The screen's colour edges the card.
-    theme::double_edge(ui, r, blend(theme::edge_color(ui.visuals().dark_mode), accent, 0.6));
+    theme::double_edge(ui, r, blend(theme::edge_color(theme::Look::of(ui.visuals())), accent, 0.6));
     ui.add_space(10.0);
 }
 

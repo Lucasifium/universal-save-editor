@@ -1771,7 +1771,9 @@ pub(crate) fn tiles_of(root: &Value, s: &Spec) -> Vec<(&'static str, String)> {
 
 fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
     let header = header_values(cx, s);
-    let list: Vec<(String, String)> = entries(cx, l).into_iter().filter(|(_, p)| !header.contains(p)).collect();
+    // Lists that divide one box of items between them each show the items they name.
+    let divided = s.lists.iter().filter(|o| o.path == l.path).count() > 1;
+    let list: Vec<(String, String)> = entries(cx, l).into_iter().filter(|(id, p)| !header.contains(p) && (!divided || l.names.iter().any(|(i, _)| i == id))).collect();
     // The Pixel Remasters share one screen, but an item's id means something else in each game.
     let ffpr = (s.name == "Final Fantasy Pixel Remaster (I-VI)").then(|| crate::fmt::ffpr_names::which_game(cx.root)).flatten();
     let named = |id: &str| ffpr.zip(id.parse().ok()).and_then(|(game, id)| crate::fmt::ffpr_names::item_name(game, id));

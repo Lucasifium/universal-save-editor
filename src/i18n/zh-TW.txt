@@ -43183,8 +43183,8 @@ Strategy
 Survival and crafting
 = 生存與建造
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= 每個遊戲旁的標記表示可編輯的程度：專用編輯器（依遊戲量身打造）、數值（按名稱列出所有數值）或十六進位制（找到你知道的數字後修改）。
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= 沒有專用編輯器的遊戲旁會有標記：數值（按名稱列出所有數值）或十六進位（找到你知道的數字後修改）。
 
 The most this field takes. Click to set it to {0}.
 = 此項的上限。點選設為 {0}。
@@ -86685,3 +86685,18 @@ Legion 1
 
 Legion 2
 = 軍團 2
+
+Something wrong with this editor?
+= 這個編輯器有問題嗎？
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= 在 GitHub 上開啟表單，遊戲名稱和程式版本已自動填寫。不會傳送有關你的存檔或電腦的任何資訊。
+
+High contrast
+= 高對比
+
+White text on black, with brighter edges around buttons and boxes.
+= 黑底白字，按鈕和輸入框的邊緣更亮。
+
+More buttons
+= 更多按鈕

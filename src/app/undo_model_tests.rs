@@ -80,7 +80,7 @@ fn other(app: &App, ptr: &str, v: &Value, rng: &mut Rng) -> Value {
 /// One random run on `path`; `None` when the file has nothing to edit, else what went wrong.
 fn run_model(ctx: &egui::Context, path: &Path, seed: u64, steps: usize) -> Option<Result<usize, String>> {
     let original = std::fs::read(path).ok()?;
-    let mut app = App::with(ctx, Settings::default(), false);
+    let mut app = App::with(ctx, Settings::default());
     app.load(path);
     let ptrs = editable(&app);
     if ptrs.is_empty() || !matches!(app.doc.as_ref().map(|d| &d.content), Some(Content::Json { .. } | Content::Tree(_))) {
@@ -269,7 +269,7 @@ fn an_edit_typed_back_does_not_merge_into_the_step_before() {
     let path = dir.join("save.json");
     std::fs::write(&path, br#"{"gold": 1, "gems": 5}"#).unwrap();
     let ctx = egui::Context::default();
-    let mut app = App::with(&ctx, Settings::default(), false);
+    let mut app = App::with(&ctx, Settings::default());
     app.load(&path);
     let gold = |app: &App| now_root(app)["gold"].clone();
     app.apply_edit("/gold".into(), json!(2), 0.0);

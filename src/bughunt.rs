@@ -1341,7 +1341,6 @@ fn frame_timing() {
                     tree,
                     baseline: view,
                     show_raw_keys: false,
-                    has_icons: false,
                     edits: vec![],
                     toggle_section: None,
                     scroll_to: None,

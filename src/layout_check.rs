@@ -153,6 +153,8 @@ fn listed(g: Game) -> bool {
 
 /// Problems that are not problems, each with why: (screen, text in the problem, reason).
 const ALLOW: &[(&str, &str, &str)] = &[
+    // The made-up save has one value, between a row of buttons and a one-line note.
+    ("Mgsv", "panel \"Player\"", "one row and a note"),
     // The sample has one coin stack: one row and a one-line note, which is all the panel holds.
     ("Dos2", "panel \"Gold\"", "one row and a note"),
     // The made-up save has one character: one table row and a one-line note.
@@ -898,7 +900,7 @@ fn allowed_edit_problem(line: &str) -> bool {
 
 /// Text that is hard to read against what is painted behind it (under 4.5:1, or 3:1 for large
 /// text). The background is every filled box painted earlier that lies under the text's middle.
-pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals) -> Vec<String> {
+pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) -> Vec<String> {
     use egui::{epaint::Shape, Color32};
     fn over(top: Color32, under: Color32) -> Color32 {
         // Colours are premultiplied by their alpha.
@@ -960,7 +962,7 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals) -> Vec<Strin
                         let large = s.format.font_id.size >= 24.0;
                         let ratio = crate::theme::contrast(shown, bg);
                         let part: String = t.galley.job.text[s.byte_range.clone()].chars().take(30).collect();
-                        if part.trim().is_empty() || ratio >= if large { 3.0 } else { 4.5 } {
+                        if part.trim().is_empty() || ratio >= if large { 3.0 } else { least } {
                             continue;
                         }
                         bad.push(format!("{ratio:.1} {shown:?} on {bg:?}: {part:?}"));
@@ -973,7 +975,7 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals) -> Vec<Strin
     bad
 }
 
-/// Text on every game screen stands out from what is behind it, in the dark and the light theme.
+/// Text on every game screen stands out from what is behind it, in every theme.
 #[test]
 fn text_on_every_screen_has_enough_contrast() {
     crate::i18n::set(Some("en"));
@@ -983,20 +985,20 @@ fn text_on_every_screen_has_enough_contrast() {
         all.retain(|f| f.name.contains(&o));
     }
     let mut report = vec![];
-    for dark in [true, false] {
-        crate::theme::apply(&ctx, dark);
+    for look in crate::theme::Look::ALL {
+        crate::theme::apply(&ctx, look);
         for f in &all {
             ctx.memory_mut(|m| m.data = Default::default());
             let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
                 draw(&ctx, f, WIDE, Some(""));
                 draw(&ctx, f, WIDE, None);
-                faint_text(&draw(&ctx, f, WIDE, None).out, &crate::theme::visuals(dark))
+                faint_text(&draw(&ctx, f, WIDE, None).out, &crate::theme::visuals(look), 4.5)
             }));
             let mut bad = r.unwrap_or_default();
             bad.sort();
             bad.dedup();
             for b in bad {
-                report.push(format!("{} {}: {b}", if dark { "dark" } else { "light" }, f.name));
+                report.push(format!("{look:?} {}: {b}", f.name));
             }
         }
     }

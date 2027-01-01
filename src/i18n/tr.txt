@@ -43183,8 +43183,8 @@ Strategy
 Survival and crafting
 = Hayatta kalma ve üretim
 
-The badge beside each game says how far editing goes: Dedicated editor (laid out for the game), Values (every value by name) or Hex (find a number you know, then change it).
-= Her oyunun yanındaki rozet, düzenlemenin ne kadar ileri gittiğini gösterir: Özel düzenleyici (oyuna göre hazırlanmış), Değerler (her değer adıyla) veya Hex (bildiğiniz bir sayıyı bulun, sonra değiştirin).
+A badge marks a game without a dedicated editor: Values (every value by name) or Hex (find a number you know, then change it).
+= Rozet, özel düzenleyicisi olmayan oyunları gösterir: Değerler (her değer adıyla) veya Hex (bildiğiniz bir sayıyı bulun, sonra değiştirin).
 
 The most this field takes. Click to set it to {0}.
 = Bu alanın kabul ettiği en yüksek değer. {0} yapmak için tıklayın.
@@ -86685,3 +86685,18 @@ Legion 1
 
 Legion 2
 = Lejyon 2
+
+Something wrong with this editor?
+= Bu düzenleyicide bir sorun mu var?
+
+Opens a form on GitHub with the game's name and the program's version filled in. Nothing about your save or your computer is sent.
+= Oyunun adı ve program sürümü doldurulmuş olarak GitHub'da bir form açar. Kaydınız veya bilgisayarınız hakkında hiçbir şey gönderilmez.
+
+High contrast
+= Yüksek karşıtlık
+
+White text on black, with brighter edges around buttons and boxes.
+= Siyah üzerine beyaz yazı; düğmelerin ve kutuların kenarları daha parlak.
+
+More buttons
+= Diğer düğmeler
