@@ -2174,7 +2174,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         super::xc3::birth_by_sleep(ui, cx);
     }
     if [crate::fmt::kh3::KIND, crate::fmt::khbbs::KIND].map(Some).contains(&s.kind) && cx.get("/Abilities").is_some() {
-        super::panel(ui, tr("Abilities"), |ui| super::ff12::ticks(ui, cx, "/Abilities", tr("Learn all abilities")));
+        super::panel(ui, tr("Abilities"), |ui| super::ff12::ticks(ui, cx, "/Abilities", tr("Unlock all abilities")));
     }
     if s.kind == Some(crate::fmt::xc3::KIND) {
         super::xc3::class_ranks(ui, cx);

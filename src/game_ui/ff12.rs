@@ -16,7 +16,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let names: Vec<String> = PARTY.iter().map(|n| n.to_string()).collect();
     panel(ui, &tr("Licenses"), |ui| {
         let who = PARTY[tabs(ui, "ff12_license_who", &names).min(PARTY.len() - 1)];
-        ticks(ui, cx, &format!("/Characters/{who}/Licenses"), &crate::i18n::labelled(tr("Learn all licenses"), who));
+        ticks(ui, cx, &format!("/Characters/{who}/Licenses"), &crate::i18n::labelled(tr("Unlock all licenses"), who));
         if cx.get("/Characters/Vaan/Second job").is_some() {
             ui.weak(tr("Quickenings, Espers and the second license board are shown only. Pick a second job under Jobs and gear to open the second board."));
         } else {
@@ -28,7 +28,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         setup(ui, cx, &format!("/Characters/{who}/Gambits"));
         ui.weak(tr("The party gets any gambit, magick or technick you pick here. The character still needs the license to use it."));
     });
-    for (title, all) in [("Magicks", tr("Learn all magicks")), ("Technicks", tr("Learn all technicks")), ("Gambits", tr("Get all gambits"))] {
+    for (title, all) in [("Magicks", tr("Unlock all magicks")), ("Technicks", tr("Unlock all technicks")), ("Gambits", tr("Unlock all gambits"))] {
         panel(ui, crate::i18n::tr_any(title), |ui| {
             ticks(ui, cx, &format!("/{title}"), all);
         });

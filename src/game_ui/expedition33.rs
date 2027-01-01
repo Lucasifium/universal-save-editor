@@ -82,7 +82,7 @@ fn pictos(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     let lessons: Vec<&Gear> = rows.iter().filter(|g| has(cx, g) && g.learnt.as_ref().is_some_and(|p| !cx.flag(p) && cx.can_edit(p))).collect();
-    if !lessons.is_empty() && quick_button(ui, tr("Unlock all pictos you have"), tr("Marks the Lumina of each picto you have as learned.")) {
+    if !lessons.is_empty() && quick_button(ui, tr("Unlock all Luminas"), tr("Marks the Lumina of each picto you have as learned.")) {
         for g in lessons {
             learn(cx, g, true);
         }
@@ -215,8 +215,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     match names[t].as_str() {
         "Pictos" => panel(ui, "Pictos", |ui| pictos(ui, cx)),
         "Weapons" => panel(ui, "Weapons", |ui| weapons(ui, cx)),
-        "Outfits" => panel(ui, "Outfits", |ui| wear(ui, cx, "/Add outfits", tr("Get all outfits"))),
-        "Hairstyles" => panel(ui, "Hairstyles", |ui| wear(ui, cx, "/Add hairstyles", tr("Get all hairstyles"))),
+        "Outfits" => panel(ui, "Outfits", |ui| wear(ui, cx, "/Add outfits", tr("Unlock all outfits"))),
+        "Hairstyles" => panel(ui, "Hairstyles", |ui| wear(ui, cx, "/Add hairstyles", tr("Unlock all hairstyles"))),
         _ => panel(ui, "Items", |ui| {
             let mut rows: Vec<(String, String)> =
                 keys(cx, "/InventoryItems").into_iter().filter(|k| !elsewhere(k)).map(|k| (name_of(&k).map_or_else(|| words(&k), String::from), join("/InventoryItems", &k))).collect();

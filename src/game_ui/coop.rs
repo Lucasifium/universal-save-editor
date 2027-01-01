@@ -173,7 +173,7 @@ pub fn lethal_company(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(Value::Array(vals)) = cx.get(&val("shipScrapValues")).cloned() {
         if !vals.is_empty() {
             panel(ui, "Scrap on the ship (sell value)", |ui| {
-                if super::quick_button(ui, tr("Max all scrap items"), tr("Sets each piece of scrap to a sell value of 200 if it is worth less.")) {
+                if super::quick_button(ui, tr("Fill all scrap items to 200"), tr("Sets each piece of scrap to a sell value of 200 if it is worth less.")) {
                     for (n, v) in vals.iter().enumerate() {
                         if v.as_i64().is_some_and(|x| x < 200) {
                             cx.set(&format!("{}/{n}", val("shipScrapValues")), Value::from(200));

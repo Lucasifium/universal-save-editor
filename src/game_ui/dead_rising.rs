@@ -29,7 +29,7 @@ pub fn dead_rising(ui: &mut Ui, cx: &mut GameCtx) {
             } else {
                 let skills = cx.int("/Frank/Skills").unwrap_or(0);
                 ui.label(trf("Skills learned: {0} of 21", &[&(skills.count_ones())]));
-                if ui.add_enabled(skills != DR1_ALL_SKILLS && cx.can_edit("/Frank/Skills"), eframe::egui::Button::new(tr("Learn all skills"))).clicked() {
+                if ui.add_enabled(skills != DR1_ALL_SKILLS && cx.can_edit("/Frank/Skills"), eframe::egui::Button::new(tr("Unlock all skills"))).clicked() {
                     cx.set("/Frank/Skills", Value::from(DR1_ALL_SKILLS));
                 }
             }

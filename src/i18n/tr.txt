@@ -8338,9 +8338,6 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 
 # src/game_ui/starbound.rs
 
-Learn all in this list
-= Bu listedekilerin hepsini öğren
-
 Unlock all techs
 = Tüm teknolojileri aç
 
@@ -13333,8 +13330,8 @@ Dedicated editor: Tears of Atonement, health and fervour, bile flasks, every per
 Dedicated editor: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
 = Özel düzenleyici: seviye, deneyim, para, harcanmamış puanlar, beş nitelik, yetenek seviyeleri, öldürmeler ve ölümler (depo dosyaları okunmaz).
 
-Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
-= Özel düzenleyici: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), memnuniyet puanları, diğer Sim'lerle arkadaşlık ve romantizm, özellikler ve meslek seviyeleri. Dosya kaydedilince büyür. Oyun sürümleri 1.112-1.124
+Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max all skills, Fill all needs), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= Özel düzenleyici: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm yetenekleri en üste çıkar, Tüm ihtiyaçları doldur), memnuniyet puanları, diğer Sim'lerle arkadaşlık ve romantizm, özellikler ve meslek seviyeleri. Dosya kaydedilince büyür. Oyun sürümleri 1.112-1.124
 
 Dedicated editor: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
 = Özel düzenleyici: rupi, maksimum kalp, dayanıklılık ve pil, midilli puanı, malzeme (oyunun sınırlarına kadar «Maks. üretim malzemesi» düğmesiyle) ve ok miktarları adlarıyla, ayrıca silah, yay ve kalkanların dayanıklılığı ve bonusu ile zırhların boya rengi ve yükseltmesi. Her oyun sürümünden şifresi çözülmüş Switch kayıtları. Yemek ve anahtar eşyalara dokunulmaz.
@@ -19938,12 +19935,6 @@ League
 Leap Stone
 = Sıçrama Taşı
 
-Learn all skills
-= Tüm yetenekleri öğren
-
-Learn every {0}
-= Her {0} öğesini öğren
-
 Lemoyne ($)
 = Lemoyne ($)
 
@@ -21431,9 +21422,6 @@ Radiation
 
 Rage
 = Öfke
-
-Max all scrap items
-= Tüm hurda eşyalarını azamiye çıkar
 
 Raise everyone to 8 hearts
 = Herkesi 8 kalbe çıkar
@@ -38975,8 +38963,8 @@ Dedicated editor: each hero's gold, level, XP, health and focus, and the party's
 Dedicated editor: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, eight attributes and every talent, with the party slot to tell your party from the cutscene copies. The SQLite save is edited in place; items and money are in the Tree
 = Özel düzenleyici: her kahramanın seviyesi, macera puanları (kazanılan ve harcanacak), canı, dayanıklılığı, astral enerjisi, sekiz niteliği ve her yeteneği, partinizi ara sahne kopyalarından ayırmak için parti slotuyla. SQLite kaydı yerinde düzenlenir; eşyalar ve para Ağaç'ta
 
-Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill every need and Max every skill buttons). The supernatural type is shown read-only. The file grows when saved
-= Özel düzenleyici: her hanenin parası ile her Sim'in ömür boyu ödül puanları, ömür boyu mutluluğu, ünü, iş ve okul performansı, ihtiyaçları ve her yaş grubunun yetenekleri (Her ihtiyacı doldur ve Her yeteneği azamiye çıkar düğmeleriyle). Doğaüstü tür salt okunur gösterilir. Kaydederken dosya büyür
+Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill all needs and Max all skills buttons). The supernatural type is shown read-only. The file grows when saved
+= Özel düzenleyici: her hanenin parası ile her Sim'in ömür boyu ödül puanları, ömür boyu mutluluğu, ünü, iş ve okul performansı, ihtiyaçları ve her yaş grubunun yetenekleri (Tüm ihtiyaçları doldur, Tüm yetenekleri en üste çıkar). Doğaüstü tür salt okunur gösterilir. Kaydederken dosya büyür
 
 Dedicated editor: each of the four playable characters' money, experience, skill orbs and eco points.
 = Özel düzenleyici: dört oynanabilir karakterin her birinin parası, deneyimi, yetenek küreleri ve eko puanları.
@@ -50337,9 +50325,6 @@ Relic {0}
 Magic and abilities
 = Büyü ve yetenekler
 
-Learn all magic
-= Tüm büyüleri öğren
-
 Transmuter chips
 = Dönüştürücü çipleri
 
@@ -50772,9 +50757,6 @@ A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
 Sets every material you carry to 99, the most the game holds.
 = Taşıdığın her malzemeyi oyunun üst sınırı olan 99'a ayarlar.
 
-Learn all arts
-= Tüm sanatları öğren
-
 Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
 = Grubundaki karakterlerin tüm sanatlarını öğretir ve en üst seviyeye çıkarır. Henüz sahip olmadığın Monado sanatları hikâyeyle gelir.
 
@@ -50802,9 +50784,6 @@ Unlock all pictos
 Adds every picto you don't have, at level 1.
 = Sahip olmadığın tüm piktoları 1. seviyede ekler.
 
-Unlock all pictos you have
-= Sahip olduğunuz tüm piktoları aç
-
 Marks the Lumina of each picto you have as learned.
 = Sahip olduğun her piktonun Lumina'sını öğrenilmiş olarak işaretler.
 
@@ -50819,12 +50798,6 @@ Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
 
 Only the ones you don't have yet are listed.
 = Yalnızca henüz sahip olmadıkların listelenir.
-
-Get all outfits
-= Tüm kıyafetleri al
-
-Get all hairstyles
-= Tüm saç stillerini al
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Kiryu ile Majima'nın parası, CP'si, eşyaları, silahları ve ekipmanı, Pocket Circuit parçaları, üretim malzemeleri, hostesler, işletme gelirleri ve zorluk.
@@ -50846,15 +50819,6 @@ Raises every material for the weapon workshop to 999, the most Majima keeps of e
 
 Unlock all weapons
 = Tüm silahları aç
-
-Get all gear
-= Tüm ekipmanı al
-
-Get all rods and darts
-= Tüm oltaları ve dartları al
-
-Get all parts
-= Tüm parçaları al
 
 Fishing rods and darts
 = Oltalar ve dartlar
@@ -51060,9 +51024,6 @@ The points left to spend on arts. Only the weapons a driver has used are listed.
 Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
 = Yardımcı çekirdekleri işlemekte kullanılan her şeyi oyunun üst sınırı olan 99 yapar. Görev eşyalarına dokunulmaz.
 
-Learn all abilities
-= Tüm yetenekleri öğren
-
 Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
 = Önce oyunu kapatın. Burada eklenen silah, ekipman ve yetenekleri oyunun menüsünden kuşanmanız gerekir.
 
@@ -51159,20 +51120,8 @@ Gambits
 Dedicated editor: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The autosave (slot 000) is shown only
 = Özel düzenleyici: gil ve klan puanı, her karakterin seviyesi, deneyimi, lisans puanı, nitelikleri, meslekleri, ekipmanı, lisansları ve gambitleri, adıyla listelenen tüm eşya, silah, zırh, aksesuar ve ganimetler ile üretim malzemelerini en üste çıkaran düğme, sahip olduğunuz büyüler, teknikler ve gambitler. Otomatik kayıt (yuva 000) yalnızca gösterilir
 
-Get all gambits
-= Tüm gambitleri al
-
 Jobs and gear
 = Meslekler ve ekipman
-
-Learn all licenses
-= Tüm lisansları öğren
-
-Learn all magicks
-= Tüm büyüleri öğren
-
-Learn all technicks
-= Tüm teknikleri öğren
 
 License points
 = Lisans puanı
@@ -86676,3 +86625,51 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = Diğer düğmeler
+
+Unlock all licenses
+= Tüm lisansları aç
+
+Unlock all magicks
+= Tüm büyüleri aç
+
+Unlock all technicks
+= Tüm teknikleri aç
+
+Unlock all gambits
+= Tüm gambitleri aç
+
+Unlock all magic
+= Tüm büyüleri aç
+
+Unlock all abilities
+= Tüm yetenekleri aç
+
+Unlock all arts
+= Tüm sanatları aç
+
+Unlock all gear
+= Tüm ekipmanı aç
+
+Unlock all rods and darts
+= Tüm oltaları ve dartları aç
+
+Unlock all parts
+= Tüm parçaları aç
+
+Unlock all outfits
+= Tüm kıyafetleri aç
+
+Unlock all hairstyles
+= Tüm saç stillerini aç
+
+Unlock all in this list
+= Bu listedekilerin hepsini aç
+
+Unlock all Luminas
+= Tüm Luminaları aç
+
+Fill all scrap items to 200
+= Tüm hurda eşyalarını 200'e doldur
+
+Unlock all {0}
+= Her {0} öğesini aç

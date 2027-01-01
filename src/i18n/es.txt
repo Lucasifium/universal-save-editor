@@ -8338,9 +8338,6 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 
 # src/game_ui/starbound.rs
 
-Learn all in this list
-= Aprender todo lo de esta lista
-
 Unlock all techs
 = Desbloquear todas las tecnologías
 
@@ -13333,7 +13330,7 @@ Dedicated editor: Tears of Atonement, health and fervour, bile flasks, every per
 Dedicated editor: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
 = Editor dedicado: nivel, experiencia, dinero, puntos sin gastar, los cinco atributos, los niveles de habilidad, las bajas y las muertes (los archivos del alijo no se leen).
 
-Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max all skills, Fill all needs), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
 = Editor dedicado: una pestaña por hogar con sus fondos y, para cada Sim, necesidades y niveles de habilidad (Maximizar todas las habilidades, Llenar todas las necesidades), puntos de satisfacción, amistad y romance con otros Sims, rasgos y niveles de trabajo. El archivo crece al guardar. Versiones 1.112 a 1.124 del juego
 
 Dedicated editor: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
@@ -19926,12 +19923,6 @@ League
 Leap Stone
 = Leap Stone
 
-Learn all skills
-= Aprender todas las habilidades
-
-Learn every {0}
-= Aprender todo {0}
-
 Lemoyne ($)
 = Lemoyne ($)
 
@@ -21419,9 +21410,6 @@ Radiation
 
 Rage
 = Furia
-
-Max all scrap items
-= Maximizar todos los objetos de chatarra
 
 Raise everyone to 8 hearts
 = Subir a todos a 8 corazones
@@ -38984,8 +38972,8 @@ Dedicated editor: each hero's gold, level, XP, health and focus, and the party's
 Dedicated editor: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, eight attributes and every talent, with the party slot to tell your party from the cutscene copies. The SQLite save is edited in place; items and money are in the Tree
 = Editor dedicado: el nivel, los puntos de aventura (ganados y por gastar), vida, resistencia, energía astral, ocho atributos y cada talento de cada héroe, con la ranura de grupo para distinguir tu grupo de las copias de las escenas. La partida SQLite se edita en el sitio; los objetos y el dinero están en el Árbol
 
-Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill every need and Max every skill buttons). The supernatural type is shown read-only. The file grows when saved
-= Editor dedicado: los fondos de cada hogar y los puntos de recompensa acumulados, la felicidad acumulada, la fama, el rendimiento laboral y escolar, las necesidades y las habilidades de cada grupo de edad de cada Sim (con botones Llenar todas las necesidades y Todas las habilidades al máximo). El tipo sobrenatural se muestra en solo lectura. El archivo crece al guardar
+Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill all needs and Max all skills buttons). The supernatural type is shown read-only. The file grows when saved
+= Editor dedicado: los fondos de cada hogar y los puntos de recompensa acumulados, la felicidad acumulada, la fama, el rendimiento laboral y escolar, las necesidades y las habilidades de cada grupo de edad de cada Sim (Llenar todas las necesidades, Maximizar todas las habilidades). El tipo sobrenatural se muestra en solo lectura. El archivo crece al guardar
 
 Dedicated editor: each of the four playable characters' money, experience, skill orbs and eco points.
 = Editor dedicado: el dinero, la experiencia, los orbes de habilidad y los puntos eco de cada uno de los cuatro personajes jugables.
@@ -50336,9 +50324,6 @@ Relic {0}
 Magic and abilities
 = Magia y habilidades
 
-Learn all magic
-= Aprender toda la magia
-
 Transmuter chips
 = Chips de transmutación
 
@@ -50771,9 +50756,6 @@ A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
 Sets every material you carry to 99, the most the game holds.
 = Pone a 99, el máximo del juego, todos los materiales que llevas.
 
-Learn all arts
-= Aprender todas las artes
-
 Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
 = Enseña todas las artes a los personajes de tu grupo y las sube al nivel máximo. Las artes de Monado que aún no tienes llegan con la historia.
 
@@ -50801,9 +50783,6 @@ Unlock all pictos
 Adds every picto you don't have, at level 1.
 = Añade a nivel 1 todos los pictos que no tienes.
 
-Unlock all pictos you have
-= Desbloquear todos los pictos que tienes
-
 Marks the Lumina of each picto you have as learned.
 = Marca como aprendida la Lumina de cada picto que tienes.
 
@@ -50818,12 +50797,6 @@ Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
 
 Only the ones you don't have yet are listed.
 = Solo aparecen los que aún no tienes.
-
-Get all outfits
-= Obtener todos los atuendos
-
-Get all hairstyles
-= Obtener todos los peinados
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = Dinero, CP, objetos, armas y equipo de Kiryu y Majima, piezas de Pocket Circuit, materiales de fabricación, azafatas, ingresos de los negocios y la dificultad.
@@ -50845,15 +50818,6 @@ Raises every material for the weapon workshop to 999, the most Majima keeps of e
 
 Unlock all weapons
 = Desbloquear todas las armas
-
-Get all gear
-= Obtener todo el equipo
-
-Get all rods and darts
-= Obtener todas las cañas y dardos
-
-Get all parts
-= Obtener todas las piezas
 
 Fishing rods and darts
 = Cañas de pescar y dardos
@@ -51059,9 +51023,6 @@ The points left to spend on arts. Only the weapons a driver has used are listed.
 Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
 = Pone en 99, el máximo del juego, todo lo que se usa para refinar núcleos auxiliares. Los objetos de misión no se tocan.
 
-Learn all abilities
-= Aprender todas las habilidades
-
 Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
 = Cierra primero el juego. Las armas, el equipo y las habilidades que añadas aquí se equipan después en el menú del juego.
 
@@ -51158,20 +51119,8 @@ Gambits
 Dedicated editor: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The autosave (slot 000) is shown only
 = Editor dedicado: guiles y puntos de clan, nivel, experiencia, puntos de licencia, atributos, oficios, equipo, licencias y gambits de cada personaje, todos los objetos, armas, armaduras, accesorios y botines por nombre con un botón para maximizar los materiales de fabricación, y tus magias, técnicas y gambits. El autoguardado (ranura 000) solo se muestra
 
-Get all gambits
-= Obtener todos los gambits
-
 Jobs and gear
 = Oficios y equipo
-
-Learn all licenses
-= Aprender todas las licencias
-
-Learn all magicks
-= Aprender todas las magias
-
-Learn all technicks
-= Aprender todas las técnicas
 
 License points
 = Puntos de licencia
@@ -86677,3 +86626,51 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = Más botones
+
+Unlock all licenses
+= Desbloquear todas las licencias
+
+Unlock all magicks
+= Desbloquear todas las magias
+
+Unlock all technicks
+= Desbloquear todas las técnicas
+
+Unlock all gambits
+= Desbloquear todos los gambits
+
+Unlock all magic
+= Desbloquear toda la magia
+
+Unlock all abilities
+= Desbloquear todas las habilidades
+
+Unlock all arts
+= Desbloquear todas las artes
+
+Unlock all gear
+= Desbloquear todo el equipo
+
+Unlock all rods and darts
+= Desbloquear todas las cañas y dardos
+
+Unlock all parts
+= Desbloquear todas las piezas
+
+Unlock all outfits
+= Desbloquear todos los atuendos
+
+Unlock all hairstyles
+= Desbloquear todos los peinados
+
+Unlock all in this list
+= Desbloquear todo lo de esta lista
+
+Unlock all Luminas
+= Desbloquear todos los Lumina
+
+Fill all scrap items to 200
+= Llenar todos los objetos de chatarra hasta 200
+
+Unlock all {0}
+= Desbloquear todo {0}

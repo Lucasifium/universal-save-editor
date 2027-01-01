@@ -210,7 +210,7 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx, kind: &str, member: &str, accent: Color
         return;
     }
     let missing = all.iter().filter(|q| !cx.flag(q) && cx.can_edit(q)).count();
-    if ui.add_enabled(missing > 0, egui::Button::new(tr("Learn all skills"))).clicked() {
+    if ui.add_enabled(missing > 0, egui::Button::new(tr("Unlock all skills"))).clicked() {
         for q in &all {
             if !cx.flag(q) && cx.can_edit(q) {
                 cx.set(q, Value::Bool(true));

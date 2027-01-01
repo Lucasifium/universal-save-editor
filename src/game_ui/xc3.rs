@@ -93,8 +93,8 @@ pub fn last_remnant(ui: &mut Ui, cx: &mut GameCtx) {
 pub fn xenoblade1(ui: &mut Ui, cx: &mut GameCtx) {
     for (group, held, most, label, tip) in [
         ("/Materials", true, crate::fmt::xc1::STACK, tr("Max crafting materials"), tr("Sets every material you carry to 99, the most the game holds.")),
-        ("/Arts", false, 12, tr("Learn all arts"), tr("Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.")),
-        ("/Skills", false, 5, tr("Learn all skills"), tr("Learns every skill in the branches your characters have opened.")),
+        ("/Arts", false, 12, tr("Unlock all arts"), tr("Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.")),
+        ("/Skills", false, 5, tr("Unlock all skills"), tr("Learns every skill in the branches your characters have opened.")),
     ] {
         let rows = below(cx, group, held, most);
         if !rows.is_empty() && super::quick_button(ui, label, tip) {
@@ -286,7 +286,7 @@ pub fn ff13(ui: &mut Ui, cx: &mut GameCtx) {
     if !learners.is_empty() {
         panel(ui, tr("Abilities"), |ui| {
             let who = &learners[name_tabs(ui, "ff13_abilities", &learners).min(learners.len() - 1)];
-            super::ff12::ticks(ui, cx, &format!("/Abilities/{who}"), tr("Learn all abilities"));
+            super::ff12::ticks(ui, cx, &format!("/Abilities/{who}"), tr("Unlock all abilities"));
             ui.weak(tr("Abilities of roles this character doesn't have yet are left out."));
         });
     }
@@ -306,8 +306,8 @@ pub fn yakuza0(ui: &mut Ui, cx: &mut GameCtx) {
     });
     for (key, title, all) in [
         ("Weapons", tr("Weapons"), tr("Unlock all weapons")),
-        ("Gear", tr("Gear"), tr("Get all gear")),
-        ("Fishing rods and darts", tr("Fishing rods and darts"), tr("Get all rods and darts")),
+        ("Gear", tr("Gear"), tr("Unlock all gear")),
+        ("Fishing rods and darts", tr("Fishing rods and darts"), tr("Unlock all rods and darts")),
     ] {
         panel(ui, title, |ui| {
             let who = MEN[name_tabs(ui, &format!("y0_{key}"), &men).min(1)];
@@ -317,7 +317,7 @@ pub fn yakuza0(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-    panel(ui, tr("Pocket circuit"), |ui| super::ff12::ticks(ui, cx, "/Pocket circuit", tr("Get all parts")));
+    panel(ui, tr("Pocket circuit"), |ui| super::ff12::ticks(ui, cx, "/Pocket circuit", tr("Unlock all parts")));
     if cx.get("/Crafting materials").is_some() {
         panel(ui, tr("Crafting materials"), |ui| {
             super::crafting::offer(super::Game::Yakuza0, ui, cx);

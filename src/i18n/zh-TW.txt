@@ -8338,9 +8338,6 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 
 # src/game_ui/starbound.rs
 
-Learn all in this list
-= 學會此列表中的全部
-
 Unlock all techs
 = 解鎖全部科技
 
@@ -13333,8 +13330,8 @@ Dedicated editor: Tears of Atonement, health and fervour, bile flasks, every per
 Dedicated editor: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
 = 專用編輯器：等級、經驗、金錢、未分配點數、五項屬性、技能等級、擊殺數和死亡次數（不讀取倉庫檔案）。
 
-Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
-= 專用編輯器：每個家庭一個分頁，顯示資金，以及每個模擬市民的需求和技能等級（所有技能最大化、補滿所有需求）、滿足點數、與其他模擬市民的友誼和浪漫、特徵和工作等級。儲存後檔案會變大。遊戲版本 1.112 至 1.124
+Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max all skills, Fill all needs), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= 專用編輯器：每個家庭一個分頁，顯示資金，以及每個模擬市民的需求和技能等級（所有技能升至最大、填滿所有需求）、滿足點數、與其他模擬市民的友誼和浪漫、特徵和工作等級。儲存後檔案會變大。遊戲版本 1.112 至 1.124
 
 Dedicated editor: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
 = 專用編輯器:盧比、最大心數、體力和電池、小馬點數,以及材料數量(帶有按遊戲上限設定的「最大製作材料」按鈕)和按名稱顯示的箭的數量,另有武器、弓和盾的耐久度與加成,以及防具的染色與強化。支援任何遊戲版本的已解密 Switch 存檔。食物和關鍵道具保持不變。
@@ -19926,12 +19923,6 @@ League
 Leap Stone
 = Leap Stone
 
-Learn all skills
-= 學會所有技能
-
-Learn every {0}
-= 學會每個{0}
-
 Lemoyne ($)
 = Lemoyne ($)
 
@@ -21419,9 +21410,6 @@ Radiation
 
 Rage
 = 狂怒
-
-Max all scrap items
-= 全部廢料物品數量拉滿
 
 Raise everyone to 8 hearts
 = 將所有人提升到 8 顆心
@@ -38978,8 +38966,8 @@ Dedicated editor: each hero's gold, level, XP, health and focus, and the party's
 Dedicated editor: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, eight attributes and every talent, with the party slot to tell your party from the cutscene copies. The SQLite save is edited in place; items and money are in the Tree
 = 專用編輯器：每位英雄的等級、冒險點數（已獲得的和可用的）、生命、耐力、星界能量、八項屬性和每項天賦，並帶有隊伍位置以便區分你的隊伍與過場動畫中的副本。SQLite 存檔會就地編輯；物品和金錢在樹狀檢視中
 
-Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill every need and Max every skill buttons). The supernatural type is shown read-only. The file grows when saved
-= 專用編輯器：每個家庭的資金，以及每個 Sim 的終身獎勵點數、終身快樂值、名人度、工作和學業表現、各年齡段的需求和技能（帶有「滿足所有需求」和「所有技能拉滿」按鈕）。超自然型別以只讀方式顯示。儲存後檔案會變大
+Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill all needs and Max all skills buttons). The supernatural type is shown read-only. The file grows when saved
+= 專用編輯器：每個家庭的資金，以及每個 Sim 的終身獎勵點數、終身快樂值、名人度、工作和學業表現、各年齡段的需求和技能（填滿所有需求、所有技能升至最大）。超自然型別以只讀方式顯示。儲存後檔案會變大
 
 Dedicated editor: each of the four playable characters' money, experience, skill orbs and eco points.
 = 專用編輯器：四位可玩角色各自的金錢、經驗、技能寶珠和生態點數。
@@ -50337,9 +50325,6 @@ Relic {0}
 Magic and abilities
 = 魔法與能力
 
-Learn all magic
-= 學會全部魔法
-
 Transmuter chips
 = 煉成晶片
 
@@ -50772,9 +50757,6 @@ A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
 Sets every material you carry to 99, the most the game holds.
 = 將攜帶的每種材料設為遊戲上限99。
 
-Learn all arts
-= 習得全部招式
-
 Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
 = 讓隊伍中的角色學會全部招式並升到最高級。尚未擁有的神劍招式隨劇情獲得。
 
@@ -50802,9 +50784,6 @@ Unlock all pictos
 Adds every picto you don't have, at level 1.
 = 以1級新增你沒有的所有符文。
 
-Unlock all pictos you have
-= 解鎖已擁有的全部 Pictos
-
 Marks the Lumina of each picto you have as learned.
 = 將你擁有的每個符文的流明標記為已習得。
 
@@ -50819,12 +50798,6 @@ Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
 
 Only the ones you don't have yet are listed.
 = 只列出你還沒有的。
-
-Get all outfits
-= 取得全部服裝
-
-Get all hairstyles
-= 取得全部髮型
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = 桐生和真島的金錢、CP、物品、武器和裝備、四驅車零件、製作材料、陪酒小姐、生意收入和難度。
@@ -50846,15 +50819,6 @@ Raises every material for the weapon workshop to 999, the most Majima keeps of e
 
 Unlock all weapons
 = 解鎖全部武器
-
-Get all gear
-= 取得全部裝備
-
-Get all rods and darts
-= 取得全部釣竿和飛鏢
-
-Get all parts
-= 取得全部零件
 
 Fishing rods and darts
 = 釣竿和飛鏢
@@ -51060,9 +51024,6 @@ The points left to spend on arts. Only the weapons a driver has used are listed.
 Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
 = 將精製輔助核心所用的一切設為 99，即遊戲上限。任務物品不變。
 
-Learn all abilities
-= 學會全部能力
-
 Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
 = 請先關閉遊戲。在這裡新增的武器、裝備和能力還需要在遊戲選單中裝備。
 
@@ -51159,20 +51120,8 @@ Gambits
 Dedicated editor: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The autosave (slot 000) is shown only
 = 專用編輯器：吉爾和獵人公會點數，每名角色的等級、經驗、執照點數、屬性、職業、裝備、執照和戰術，按名稱列出的全部道具、武器、防具、飾品和戰利品（附製作材料全滿按鈕），以及已有的魔法、技能和戰術。自動存檔（000 號）僅供檢視
 
-Get all gambits
-= 獲得全部戰術
-
 Jobs and gear
 = 職業與裝備
-
-Learn all licenses
-= 學會全部執照
-
-Learn all magicks
-= 學會全部魔法
-
-Learn all technicks
-= 學會全部技能
 
 License points
 = 執照點數
@@ -86676,3 +86625,51 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = 更多按鈕
+
+Unlock all licenses
+= 解鎖全部執照
+
+Unlock all magicks
+= 解鎖全部魔法
+
+Unlock all technicks
+= 解鎖全部技能
+
+Unlock all gambits
+= 解鎖全部戰術
+
+Unlock all magic
+= 解鎖全部魔法
+
+Unlock all abilities
+= 解鎖全部能力
+
+Unlock all arts
+= 解鎖全部招式
+
+Unlock all gear
+= 解鎖全部裝備
+
+Unlock all rods and darts
+= 解鎖全部釣竿和飛鏢
+
+Unlock all parts
+= 解鎖全部零件
+
+Unlock all outfits
+= 解鎖全部服裝
+
+Unlock all hairstyles
+= 解鎖全部髮型
+
+Unlock all in this list
+= 解鎖此列表中的全部
+
+Unlock all Luminas
+= 解鎖全部 Lumina
+
+Fill all scrap items to 200
+= 全部廢料物品補到 200
+
+Unlock all {0}
+= 解鎖全部{0}

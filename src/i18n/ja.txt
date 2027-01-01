@@ -8338,9 +8338,6 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 
 # src/game_ui/starbound.rs
 
-Learn all in this list
-= この一覧をすべて習得
-
 Unlock all techs
 = すべての技術をアンロック
 
@@ -13333,8 +13330,8 @@ Dedicated editor: Tears of Atonement, health and fervour, bile flasks, every per
 Dedicated editor: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
 = 専用エディター: レベル、経験値、所持金、未使用のポイント、5 つの能力値、スキルレベル、撃破数、死亡回数 (ストッシュファイルは読み込みません)。
 
-Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
-= 専用エディター: 世帯ごとのタブに資金と、各シムの欲求とスキルレベル(全スキルを最大に、全欲求を満たす)、満足ポイント、ほかのシムとの友情と恋愛、特質、仕事のレベル。保存するとファイルが大きくなります。ゲームバージョン1.112～1.124
+Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max all skills, Fill all needs), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= 専用エディター: 世帯ごとのタブに資金と、各シムの欲求とスキルレベル(全スキルを最大にする、全欲求を満たす)、満足ポイント、ほかのシムとの友情と恋愛、特質、仕事のレベル。保存するとファイルが大きくなります。ゲームバージョン1.112～1.124
 
 Dedicated editor: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
 = 専用エディター:ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「素材を最大に」ボタン付き)と矢の数(名前付き)、そして武器・弓・盾の耐久度とボーナス、防具の染色と強化。どのバージョンの復号済みSwitchセーブにも対応。料理と大事なものには触れません。
@@ -19926,12 +19923,6 @@ League
 Leap Stone
 = Leap Stone
 
-Learn all skills
-= 全スキルを習得
-
-Learn every {0}
-= すべての{0}を習得
-
 Lemoyne ($)
 = レモイン($)
 
@@ -21419,9 +21410,6 @@ Radiation
 
 Rage
 = 怒り
-
-Max all scrap items
-= すべてのスクラップアイテムを最大にする
 
 Raise everyone to 8 hearts
 = 全員を8ハートにする
@@ -38984,8 +38972,8 @@ Dedicated editor: each hero's gold, level, XP, health and focus, and the party's
 Dedicated editor: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, eight attributes and every talent, with the party slot to tell your party from the cutscene copies. The SQLite save is edited in place; items and money are in the Tree
 = 専用エディター: 各ヒーローのレベル、アドベンチャーポイント (獲得分と使用可能分)、生命力、持久力、アストラルエネルギー、8 つの能力値、すべてのタレント。パーティスロットで、実際のパーティとカットシーン用のコピーを区別できます。SQLite のセーブはその場で編集します。アイテムと所持金はツリーにあります
 
-Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill every need and Max every skill buttons). The supernatural type is shown read-only. The file grows when saved
-= 専用エディター: 各世帯の資金と、すべての Sim の生涯報酬ポイント、生涯の幸福度、有名度、仕事と学校の成績、全年齢層のニーズとスキル (「すべてのニーズを満たす」ボタンと「すべてのスキルを最大に」ボタン付き)。超常的なタイプは読み取り専用で表示されます。保存するとファイルが大きくなります
+Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill all needs and Max all skills buttons). The supernatural type is shown read-only. The file grows when saved
+= 専用エディター: 各世帯の資金と、すべての Sim の生涯報酬ポイント、生涯の幸福度、有名度、仕事と学校の成績、全年齢層のニーズとスキル (全欲求を満たす、全スキルを最大にする)。超常的なタイプは読み取り専用で表示されます。保存するとファイルが大きくなります
 
 Dedicated editor: each of the four playable characters' money, experience, skill orbs and eco points.
 = 専用エディター: 4 人の操作キャラクターそれぞれの所持金、経験値、スキルオーブ、エコポイント。
@@ -50339,9 +50327,6 @@ Relic {0}
 Magic and abilities
 = 魔法とアビリティ
 
-Learn all magic
-= 魔法をすべて習得
-
 Transmuter chips
 = チップ
 
@@ -50774,9 +50759,6 @@ A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
 Sets every material you carry to 99, the most the game holds.
 = 持っている素材をすべて、ゲームの上限の99個にします。
 
-Learn all arts
-= すべてのアーツを習得
-
 Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
 = パーティーのキャラクターのアーツをすべて習得し、最大レベルにします。まだ持っていないモナドアーツは物語で手に入ります。
 
@@ -50804,9 +50786,6 @@ Unlock all pictos
 Adds every picto you don't have, at level 1.
 = 持っていないピクトスをすべてレベル1で追加します。
 
-Unlock all pictos you have
-= 所持しているピクトスをすべてアンロック
-
 Marks the Lumina of each picto you have as learned.
 = 所持している各ピクトスのルミナを習得済みにします。
 
@@ -50821,12 +50800,6 @@ Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
 
 Only the ones you don't have yet are listed.
 = まだ持っていないものだけを表示しています。
-
-Get all outfits
-= すべての衣装を入手
-
-Get all hairstyles
-= すべての髪型を入手
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = 桐生と真島の所持金、CP、アイテム、武器、防具、ポケサーのパーツ、素材、キャスト、事業の売上、難易度。
@@ -50848,15 +50821,6 @@ Raises every material for the weapon workshop to 999, the most Majima keeps of e
 
 Unlock all weapons
 = すべての武器をアンロック
-
-Get all gear
-= すべての装備を入手
-
-Get all rods and darts
-= 釣り竿とダーツをすべて入手
-
-Get all parts
-= すべてのパーツを入手
 
 Fishing rods and darts
 = 釣り竿とダーツ
@@ -51062,9 +51026,6 @@ The points left to spend on arts. Only the weapons a driver has used are listed.
 Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
 = アシストコアの精製に使うものをすべて、ゲームの上限の99にします。クエストアイテムは変更しません。
 
-Learn all abilities
-= アビリティをすべて習得
-
 Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
 = 先にゲームを終了してください。ここで追加した武器、装備、アビリティは、ゲームのメニューで装備する必要があります。
 
@@ -51161,20 +51122,8 @@ Gambits
 Dedicated editor: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The autosave (slot 000) is shown only
 = 専用エディター：ギルとクランポイント、各キャラクターのレベル、経験値、ライセンスポイント、能力値、ジョブ、装備、ライセンス、ガンビット、名前つきのアイテム・武器・防具・アクセサリ・お宝（クラフト素材を最大にするボタンつき）、習得した魔法・技・ガンビット。オートセーブ（スロット000）は表示のみです
 
-Get all gambits
-= すべてのガンビットを入手
-
 Jobs and gear
 = ジョブと装備
-
-Learn all licenses
-= すべてのライセンスを習得
-
-Learn all magicks
-= すべての魔法を習得
-
-Learn all technicks
-= すべての技を習得
 
 License points
 = ライセンスポイント
@@ -86680,3 +86629,51 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = その他のボタン
+
+Unlock all licenses
+= すべてのライセンスをアンロック
+
+Unlock all magicks
+= すべての魔法をアンロック
+
+Unlock all technicks
+= すべての技をアンロック
+
+Unlock all gambits
+= すべてのガンビットをアンロック
+
+Unlock all magic
+= 魔法をすべてアンロック
+
+Unlock all abilities
+= アビリティをすべてアンロック
+
+Unlock all arts
+= すべてのアーツをアンロック
+
+Unlock all gear
+= すべての装備をアンロック
+
+Unlock all rods and darts
+= 釣り竿とダーツをすべてアンロック
+
+Unlock all parts
+= すべてのパーツをアンロック
+
+Unlock all outfits
+= すべての衣装をアンロック
+
+Unlock all hairstyles
+= すべての髪型をアンロック
+
+Unlock all in this list
+= この一覧をすべてアンロック
+
+Unlock all Luminas
+= すべてのルミナをアンロック
+
+Fill all scrap items to 200
+= すべてのスクラップアイテムを200まで満たす
+
+Unlock all {0}
+= すべての{0}をアンロック

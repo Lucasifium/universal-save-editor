@@ -238,7 +238,7 @@ fn recipes(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, group, |ui| {
         ui.weak(tr("Tick the ones to learn. No materials are used up."));
         ui.horizontal_wrapped(|ui| {
-            if ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Learn all in this list"))).clicked() {
+            if ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Unlock all in this list"))).clicked() {
                 left.iter().for_each(|p| cx.set(p, true.into()));
             }
         });

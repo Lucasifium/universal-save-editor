@@ -8338,9 +8338,6 @@ Euro Truck Simulator 2 / American Truck Simulator save. Money is in `bank`, expe
 
 # src/game_ui/starbound.rs
 
-Learn all in this list
-= 이 목록 모두 배우기
-
 Unlock all techs
 = 모든 기술 잠금 해제
 
@@ -13333,8 +13330,8 @@ Dedicated editor: Tears of Atonement, health and fervour, bile flasks, every per
 Dedicated editor: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
 = 전용 편집기: 레벨, 경험치, 돈, 미사용 포인트, 다섯 가지 속성, 스킬 레벨, 처치 수, 사망 횟수(보관함 파일은 읽지 않음).
 
-Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
-= 전용 편집기: 가구마다 탭 하나에 자금과 각 심의 욕구와 기술 레벨(모든 기술 최대, 모든 욕구 채우기), 만족 포인트, 다른 심과의 우정과 로맨스, 특성, 직업 레벨을 표시합니다. 저장하면 파일이 커집니다. 게임 버전 1.112~1.124
+Dedicated editor: one tab per household with its funds and, for every Sim, needs and skill levels (Max all skills, Fill all needs), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= 전용 편집기: 가구마다 탭 하나에 자금과 각 심의 욕구와 기술 레벨(모든 스킬 최대로, 모든 욕구 채우기), 만족 포인트, 다른 심과의 우정과 로맨스, 특성, 직업 레벨을 표시합니다. 저장하면 파일이 커집니다. 게임 버전 1.112~1.124
 
 Dedicated editor: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
 = 전용 편집기: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 재료(게임 한도까지 올리는 '제작 재료 최대' 버튼 포함)와 화살 수량(이름 표시), 그리고 무기·활·방패의 내구도와 보너스, 방어구 염색과 강화. 모든 게임 버전의 복호화된 Switch 저장 파일을 지원합니다. 음식과 핵심 아이템은 건드리지 않습니다.
@@ -19935,12 +19932,6 @@ League
 Leap Stone
 = Leap Stone
 
-Learn all skills
-= 모든 스킬 습득
-
-Learn every {0}
-= 모든 {0} 습득
-
 Lemoyne ($)
 = 르모인 ($)
 
@@ -21428,9 +21419,6 @@ Radiation
 
 Rage
 = 분노
-
-Max all scrap items
-= 모든 고철 아이템 최대로
 
 Raise everyone to 8 hearts
 = 모두 하트 8개로 올리기
@@ -38972,8 +38960,8 @@ Dedicated editor: each hero's gold, level, XP, health and focus, and the party's
 Dedicated editor: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, eight attributes and every talent, with the party slot to tell your party from the cutscene copies. The SQLite save is edited in place; items and money are in the Tree
 = 전용 편집기: 각 영웅의 레벨, 모험 포인트(획득 및 사용 가능), 생명력, 지구력, 아스트랄 에너지, 여덟 가지 속성, 모든 재능, 그리고 컷신 사본과 내 파티를 구분하는 파티 슬롯. SQLite 세이브는 그 자리에서 편집하며 아이템과 돈은 트리에 있습니다
 
-Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill every need and Max every skill buttons). The supernatural type is shown read-only. The file grows when saved
-= 전용 편집기: 각 가구의 자금과 모든 Sim의 평생 보상 포인트, 평생 행복도, 유명도, 직장 및 학교 성과, 모든 연령대의 욕구와 스킬(모든 욕구 채우기 및 모든 스킬 최대로 버튼 포함). 초자연 유형은 읽기 전용으로 표시됩니다. 저장하면 파일이 커집니다
+Dedicated editor: each household's funds and every Sim's lifetime reward points, lifetime happiness, celebrity, job and school performance, needs and skills of every age group (with Fill all needs and Max all skills buttons). The supernatural type is shown read-only. The file grows when saved
+= 전용 편집기: 각 가구의 자금과 모든 Sim의 평생 보상 포인트, 평생 행복도, 유명도, 직장 및 학교 성과, 모든 연령대의 욕구와 스킬(모든 욕구 채우기, 모든 스킬 최대로). 초자연 유형은 읽기 전용으로 표시됩니다. 저장하면 파일이 커집니다
 
 Dedicated editor: each of the four playable characters' money, experience, skill orbs and eco points.
 = 전용 편집기: 플레이 가능한 네 캐릭터 각각의 돈, 경험치, 스킬 오브, 에코 포인트.
@@ -50337,9 +50325,6 @@ Relic {0}
 Magic and abilities
 = 마법과 어빌리티
 
-Learn all magic
-= 모든 마법 습득
-
 Transmuter chips
 = 변환 칩
 
@@ -50772,9 +50757,6 @@ A Switch save of the main story from an emulator or a dump (bfsgame00.sav).
 Sets every material you carry to 99, the most the game holds.
 = 가진 재료를 모두 게임 최대치인 99개로 맞춥니다.
 
-Learn all arts
-= 모든 아츠 습득
-
 Learns every art of the characters in your party and raises it to its top level. Monado arts you don't have yet stay with the story.
 = 파티에 있는 캐릭터의 아츠를 모두 습득하고 최고 레벨로 올립니다. 아직 없는 모나드 아츠는 이야기에서 얻습니다.
 
@@ -50802,9 +50784,6 @@ Unlock all pictos
 Adds every picto you don't have, at level 1.
 = 없는 픽토스를 모두 1레벨로 추가합니다.
 
-Unlock all pictos you have
-= 보유한 모든 픽토 잠금 해제
-
 Marks the Lumina of each picto you have as learned.
 = 보유한 각 픽토스의 루미나를 습득한 것으로 표시합니다.
 
@@ -50819,12 +50798,6 @@ Pick a level for a weapon you don't have to add it. Weapons go up to level {0}.
 
 Only the ones you don't have yet are listed.
 = 아직 없는 것만 표시됩니다.
-
-Get all outfits
-= 모든 의상 획득
-
-Get all hairstyles
-= 모든 헤어스타일 획득
 
 Kiryu's and Majima's money, CP, items, weapons and gear, pocket circuit parts, crafting materials, hostesses, business takings and the difficulty.
 = 키류와 마지마의 돈, CP, 아이템, 무기, 장비, 포켓 서킷 부품, 제작 재료, 호스티스, 사업 수입, 난이도입니다.
@@ -50846,15 +50819,6 @@ Raises every material for the weapon workshop to 999, the most Majima keeps of e
 
 Unlock all weapons
 = 모든 무기 잠금 해제
-
-Get all gear
-= 모든 장비 획득
-
-Get all rods and darts
-= 모든 낚싯대와 다트 획득
-
-Get all parts
-= 모든 부품 획득
 
 Fishing rods and darts
 = 낚싯대와 다트
@@ -51060,9 +51024,6 @@ The points left to spend on arts. Only the weapons a driver has used are listed.
 Sets everything used to refine aux cores to 99, the most the game holds. Quest items are left alone.
 = 보조 코어 정제에 쓰이는 모든 것을 게임 최대치인 99로 설정합니다. 퀘스트 아이템은 그대로 둡니다.
 
-Learn all abilities
-= 모든 어빌리티 습득
-
 Close the game first. Weapons, gear and abilities added here still have to be equipped in the game's menu.
 = 먼저 게임을 종료하세요. 여기서 추가한 무기, 장비, 어빌리티는 게임 메뉴에서 장착해야 합니다.
 
@@ -51159,20 +51120,8 @@ Gambits
 Dedicated editor: gil and clan points, each character's level, experience, license points, stats, jobs, gear, licenses and gambits, every item, weapon, armor, accessory and piece of loot by name with a Max crafting materials button, and the magicks, technicks and gambits you own. The autosave (slot 000) is shown only
 = 전용 편집기: 길과 클랜 포인트, 각 캐릭터의 레벨, 경험치, 라이선스 포인트, 능력치, 잡, 장비, 라이선스, 갬빗, 이름으로 표시되는 아이템·무기·방어구·액세서리·전리품(제작 재료 최대 버튼 포함), 보유한 마법·기술·갬빗. 자동 저장(슬롯 000)은 보기만 할 수 있습니다
 
-Get all gambits
-= 모든 갬빗 얻기
-
 Jobs and gear
 = 잡과 장비
-
-Learn all licenses
-= 모든 라이선스 습득
-
-Learn all magicks
-= 모든 마법 습득
-
-Learn all technicks
-= 모든 기술 습득
 
 License points
 = 라이선스 포인트
@@ -86642,3 +86591,51 @@ White text on black, with brighter edges around buttons and boxes.
 
 More buttons
 = 버튼 더 보기
+
+Unlock all licenses
+= 모든 라이선스 잠금 해제
+
+Unlock all magicks
+= 모든 마법 잠금 해제
+
+Unlock all technicks
+= 모든 기술 잠금 해제
+
+Unlock all gambits
+= 모든 갬빗 잠금 해제
+
+Unlock all magic
+= 모든 마법 잠금 해제
+
+Unlock all abilities
+= 모든 어빌리티 잠금 해제
+
+Unlock all arts
+= 모든 아츠 잠금 해제
+
+Unlock all gear
+= 모든 장비 잠금 해제
+
+Unlock all rods and darts
+= 모든 낚싯대와 다트 잠금 해제
+
+Unlock all parts
+= 모든 부품 잠금 해제
+
+Unlock all outfits
+= 모든 의상 잠금 해제
+
+Unlock all hairstyles
+= 모든 헤어스타일 잠금 해제
+
+Unlock all in this list
+= 이 목록 모두 잠금 해제
+
+Unlock all Luminas
+= 모든 루미나 잠금 해제
+
+Fill all scrap items to 200
+= 모든 고철 아이템 200까지 채우기
+
+Unlock all {0}
+= 모든 {0} 잠금 해제
