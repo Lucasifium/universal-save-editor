@@ -115,7 +115,7 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
 
 fn post(file: &mut Value, view: &Value, tags: &HashSet<&str>) -> Result<(), String> {
     for (id, name) in RESOURCES.iter().filter(|r| tags.contains(r.0)) {
-        let n = view["Resources"][name].as_i64().ok_or("expected a whole number")?;
+        let n = view["Resources"][name].as_i64().ok_or(problem!(Whole))?;
         file["resources"][id] = (n * PART).into();
     }
     for (id, name) in RULES.iter().filter(|r| tags.contains(r.0)) {

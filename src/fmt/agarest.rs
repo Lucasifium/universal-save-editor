@@ -41,7 +41,7 @@ fn name(d: &[u8], at: usize) -> Option<&str> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an Agarest save".into());
+        return Err(problem!(OtherFile, "not an Agarest save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Gold"], GOLD, Kind::U32, 0, OPEN);
@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if seen.is_empty() {
-        return Err("no characters in this save".into());
+        return Err(problem!(NoPlayer, "no characters in this save").into());
     }
     Ok(b.finish("Agarest: Generations of War save", Checksum::Custom(|d| {
         let n = sum(d);

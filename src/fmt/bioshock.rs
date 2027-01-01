@@ -70,7 +70,7 @@ pub fn pack(chunks: &Chunks, view: &[u8]) -> Result<Vec<u8>, String> {
     let mut p = 0;
     for &(at, raw, bs) in chunks {
         if at + raw > view.len() || at < p {
-            return Err("this save's data can't change size".into());
+            return Err(problem!(SameSize, "this save's data can't change size").into());
         }
         out.extend(&view[p..at]);
         let data = &view[at..at + raw];

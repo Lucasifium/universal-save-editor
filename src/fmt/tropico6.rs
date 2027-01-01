@@ -101,8 +101,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = unpack(d).ok_or("Not a Tropico 6 save, or not all of it")?;
-    let names = names(&inner).ok_or("This Tropico 6 save has an unknown layout")?;
+    let inner = unpack(d).ok_or(problem!(OtherFile, "Not a Tropico 6 save, or not all of it"))?;
+    let names = names(&inner).ok_or(problem!(Layout, "This Tropico 6 save has an unknown layout"))?;
     let mut b = Builder::new(&inner);
     for (label, name, holder) in VALUES {
         let Some(at) = names.value(&inner, name, holder) else { continue };
@@ -114,7 +114,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("This Tropico 6 save holds no island".into());
+        return Err(problem!(Missing, "This Tropico 6 save holds no island").into());
     }
     b.inside(d, put_back);
     Ok(b.finish(KIND, Checksum::None))

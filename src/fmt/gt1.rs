@@ -40,7 +40,7 @@ const LICENSES: [(&str, [&str; 8]); 3] = [
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Gran Turismo save".into());
+        return Err(problem!(OtherFile, "not a Gran Turismo save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));

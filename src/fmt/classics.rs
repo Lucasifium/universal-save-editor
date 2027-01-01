@@ -659,7 +659,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
         match kind {
             "bag" | "bagl" => {
                 let (Some(places), Some(id)) = (number(), number()) else { continue };
-                let n: u8 = value.parse().map_err(|_| "this must be a whole number")?;
+                let n: u8 = value.parse().map_err(|_| problem!(Whole))?;
                 let id = bag_id(id as u16, kind == "bagl");
                 match (in_bag(d, at, places, id), n) {
                     (None, 0) => {}
@@ -671,14 +671,14 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
                     }
                     (Some(p), n) => d[p + 2] = n,
                     (None, n) => {
-                        let p = in_bag(d, at, places, [0xFF; 2]).ok_or("There is no room left in this bag.")?;
+                        let p = in_bag(d, at, places, [0xFF; 2]).ok_or(problem!(NoRoom, "There is no room left in this bag"))?;
                         put(d, p, &[id[0], id[1], n, 0xFF]);
                     }
                 }
             }
-            "c" => put(d, at, &(value.parse::<u32>().map_err(|_| "this must be a whole number")? * 10).to_be_bytes()),
+            "c" => put(d, at, &(value.parse::<u32>().map_err(|_| problem!(Whole))? * 10).to_be_bytes()),
             "t" => {
-                let n: u32 = value.parse().map_err(|_| "this must be a whole number")?;
+                let n: u32 = value.parse().map_err(|_| problem!(Whole))?;
                 if n % 10 != 0 {
                     return Err(crate::i18n::tr("This amount has to be a multiple of 10.").into());
                 }

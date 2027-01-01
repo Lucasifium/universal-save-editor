@@ -94,7 +94,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let start = keeper(d).ok_or("not a Dungeon Keeper save")?;
+    let start = keeper(d).ok_or(problem!(OtherFile, "not a Dungeon Keeper save"))?;
     let mut b = Builder::new(d);
     b.info(&["Game", "Title"], if d.len() == SIZE { "Dungeon Keeper" } else { "Deeper Dungeons" });
     let gold = u32_at(d, start + 0xAF9).unwrap_or(0);

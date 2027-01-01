@@ -51,7 +51,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Sonic Adventure DX save.".into());
+        return Err(problem!(OtherFile, "This is not a Sonic Adventure DX save").into());
     }
     Ok(read(Builder::new(d), d).finish(KIND, Checksum::Custom(|d| {
         let sum = sum(d);
@@ -68,7 +68,7 @@ pub fn looks_gamecube(d: &[u8]) -> bool {
 
 pub fn parse_gamecube(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_gamecube(d) {
-        return Err("This is not a Sonic Adventure DX save.".into());
+        return Err(problem!(OtherFile, "This is not a Sonic Adventure DX save").into());
     }
     let table = &d[GAMECUBE..GAMECUBE + SIZE];
     let mut b = Builder::new(table);

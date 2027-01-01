@@ -153,9 +153,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let lists = Lists::read(d).ok_or("no list of items")?;
+    let lists = Lists::read(d).ok_or(problem!(Missing, "no list of items"))?;
     let (all, carried) = (lists.members(d, lists.all), lists.members(d, lists.carried));
-    let (all, carried) = all.zip(carried).ok_or("no list of items")?;
+    let (all, carried) = all.zip(carried).ok_or(problem!(Missing, "no list of items"))?;
     let mut b = Builder::new(d);
     for (i, item) in all.iter().enumerate() {
         if !ITEMS[i].is_empty() {
@@ -167,7 +167,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 fn carry(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, now) in changes {
-        let i: usize = tag.parse().map_err(|_| "unknown item")?;
+        let i: usize = tag.parse().map_err(|_| problem!(NotInGame))?;
         change(d, i, now == "true").ok_or("the list of items does not fit together")?;
     }
     Ok(())

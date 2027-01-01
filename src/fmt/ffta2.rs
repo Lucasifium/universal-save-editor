@@ -131,14 +131,14 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, v) in chosen {
-        let (bag, id) = tag.split_once(':').ok_or("this place is unknown")?;
-        let number = |x: &str| x.parse::<usize>().map_err(|_| "this must be a whole number");
+        let (bag, id) = tag.split_once(':').ok_or(problem!(Lost, "this place is unknown"))?;
+        let number = |x: &str| x.parse::<usize>().map_err(|_| problem!(Whole));
         let (bag, id, n) = (number(bag)?, number(id)? as u16, number(v)? as u8);
         let place = |is: &dyn Fn(&[u8]) -> bool| (0..BAG_ROOM).map(|i| bag + i * 4).find(|&at| is(&d[at..at + 4]));
         if let Some(at) = place(&|e| le16_or_0(e, 0) == id) {
             d[at + 3] = n;
         } else if n > 0 {
-            let at = place(&|e| e == [0; 4]).ok_or("the bag has no room for this")?;
+            let at = place(&|e| e == [0; 4]).ok_or(problem!(NoRoom, "the bag has no room for this"))?;
             put16(d, at, id);
             d[at + 3] = n;
         }

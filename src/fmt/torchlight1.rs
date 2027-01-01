@@ -23,11 +23,11 @@ type R<T> = Result<T, String>;
 /// The class, and where the difficulty is.
 fn header(r: &mut Rd) -> R<(String, usize)> {
     if r.i32()? != VERSION {
-        return Err("not a Torchlight character".into());
+        return Err(problem!(OtherFile, "not a Torchlight character").into());
     }
     let class = r.text()?;
     if class.is_empty() || !class.chars().all(|c| c.is_ascii_alphanumeric() || c == '_') {
-        return Err("not a Torchlight character".into());
+        return Err(problem!(OtherFile, "not a Torchlight character").into());
     }
     let at = r.pos;
     r.take(4)?;
@@ -56,7 +56,7 @@ struct Item {
 
 fn item(r: &mut Rd, depth: usize) -> R<Item> {
     if depth > 4 {
-        return Err("bad item".into());
+        return Err(problem!(Damaged, "bad item").into());
     }
     r.take(8)?; // the kind of item
     let name = r.text()?;
@@ -71,7 +71,7 @@ fn item(r: &mut Rd, depth: usize) -> R<Item> {
     r.take(24)?;
     let n = r.i16()?;
     if n < 0 {
-        return Err("bad item".into());
+        return Err(problem!(Damaged, "bad item").into());
     }
     r.take(8 * n as usize)?;
     let mut stacks = false;
@@ -87,7 +87,7 @@ fn item(r: &mut Rd, depth: usize) -> R<Item> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Torchlight character".into());
+        return Err(problem!(OtherFile, "not a Torchlight character").into());
     }
     let mut b = Builder::new(d);
     let mut r = Rd { d, pos: 0 };
@@ -119,7 +119,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     r.take(20)?;
     let play = f32::from_le_bytes(r.take(4)?.try_into().unwrap());
     if !play.is_finite() || play < 0.0 {
-        return Err("bad play time".into());
+        return Err(problem!(Damaged, "bad play time").into());
     }
     b.info(&["Hero", "Play time (seconds)"], play.round() as i64);
     r.take(4)?;

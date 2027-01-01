@@ -357,7 +357,7 @@ fn set_count(raw: &mut Vec<u8>, name: &str, want: usize) -> Result<(), String> {
         let mut new = vec![];
         let ids: Vec<u16> = free.take(want - have).collect();
         if ids.len() < want - have {
-            return Err("the save has no free object number left".into());
+            return Err(problem!(NoRoom, "the save has no free object number left").into());
         }
         for id in ids {
             let rec = clone_record(raw, t, id, actor).ok_or_else(bad)?;
@@ -370,7 +370,7 @@ fn set_count(raw: &mut Vec<u8>, name: &str, want: usize) -> Result<(), String> {
         let mut out: Vec<&Object> = objs.iter().filter(|o| o.parent == actor && o.name == name && !in_a_slot(raw, o) && !objs.iter().any(|x| x.parent == o.id)).collect();
         out.sort_by_key(|o| std::cmp::Reverse(o.rec));
         if out.len() < have - want {
-            return Err("some of these are in use and can't be taken out".into());
+            return Err(problem!(CantRemove, "some of these are in use and can't be taken out").into());
         }
         for o in &out[..have - want] {
             count = count.checked_sub(1).ok_or_else(bad)?;
@@ -386,7 +386,7 @@ fn set_count(raw: &mut Vec<u8>, name: &str, want: usize) -> Result<(), String> {
 /// The new counts: the tag is the object's name.
 fn post(raw: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
     for (name, n) in chosen {
-        set_count(raw, name, n.parse().map_err(|_| "bad request")?)?;
+        set_count(raw, name, n.parse().map_err(|_| problem!(Lost))?)?;
     }
     Ok(())
 }
@@ -429,7 +429,7 @@ fn condition(raw: &[u8], o: &Object) -> Option<Condition> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let bad = || "not a S.T.A.L.K.E.R. save this editor knows".to_string();
     let (cv, _) = header(d).ok_or_else(bad)?;
-    let raw = unpack(d).ok_or("the save's packed data could not be unpacked")?;
+    let raw = unpack(d).ok_or(problem!(Unpack, "the save's packed data could not be unpacked"))?;
     let ch = chunks(&raw).ok_or_else(bad)?;
     let (aat, an) = only(&ch, 0).ok_or_else(bad)?;
     if an != 4 {

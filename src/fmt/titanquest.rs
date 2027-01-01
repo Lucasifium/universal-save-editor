@@ -49,7 +49,7 @@ fn tokens(d: &[u8]) -> Result<Vec<Tok<'_>>, String> {
     let mut p = 0;
     while p < d.len() {
         if !is_key(d, p) {
-            return Err(format!("expected a key at {p}"));
+            return Err(problem!(Layout, fmt "expected a key at {p}"));
         }
         let n = u32_at(d, p).unwrap() as usize;
         let key = std::str::from_utf8(&d[p + 4..p + 4 + n]).map_err(|e| e.to_string())?;
@@ -70,7 +70,7 @@ fn tokens(d: &[u8]) -> Result<Vec<Tok<'_>>, String> {
             (q - p, Ty::Blob)
         };
         if p.saturating_add(len) > d.len() {
-            return Err("the save ends early".into());
+            return Err(problem!(CutOff).into());
         }
         out.push(Tok { key, at: p, len, ty });
         p += len;
@@ -84,7 +84,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Titan Quest character".into());
+        return Err(problem!(OtherFile, "not a Titan Quest character").into());
     }
     let toks = tokens(d)?;
     let mut b = Builder::new(d);

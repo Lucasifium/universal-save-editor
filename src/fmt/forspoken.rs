@@ -38,7 +38,7 @@ pub fn encrypt(plain: &[u8], foot: &[u8]) -> Result<Vec<u8>, String> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Forspoken save".into());
+        return Err(problem!(OtherFile, "not a Forspoken save").into());
     }
     let u32_at = |o: usize| d.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()) as usize);
     let mut b = Builder::new(d);

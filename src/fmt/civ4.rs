@@ -444,12 +444,12 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not a Beyond the Sword save this editor knows (saves made with a mod are not read)")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not a Beyond the Sword save this editor knows (saves made with a mod are not read)"))?;
     let z = packed(d, &l);
     if rollup(d, &l, &z).as_deref().map(str::as_bytes) != Some(&d[d.len() - 32..]) {
-        return Err("the save's checksum does not match its contents".into());
+        return Err(problem!(Checksum, "the save's checksum does not match its contents").into());
     }
-    let raw = inflate(&z).ok_or("the save's game data could not be unpacked")?;
+    let raw = inflate(&z).ok_or(problem!(Unpack, "the save's game data could not be unpacked"))?;
     let p = first_player(&raw).ok_or("this save's game data does not line up with the unmodded game (a scenario or mod with other lists); it is not opened")?;
     let mut b = Builder::new(&raw);
     b.info(&["Player", "Leader"], l.leader.clone());

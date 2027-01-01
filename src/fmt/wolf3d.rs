@@ -57,7 +57,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Wolfenstein 3D save.".into());
+        return Err(problem!(OtherFile, "This is not a Wolfenstein 3D save").into());
     }
     let mut b = Builder::new(d);
     let text = d[..NAME].split(|c| *c == 0).next().unwrap_or_default();

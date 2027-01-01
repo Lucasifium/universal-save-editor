@@ -200,11 +200,11 @@ impl Backend for Profile {
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if leaf < COUNTERS {
-            return v.is_boolean().then_some(()).ok_or_else(|| "Must be yes or no".into());
+            return v.is_boolean().then_some(()).ok_or_else(|| problem!(OnOff).into());
         }
         match v.as_i64() {
             Some(0..=999_999_999) => Ok(()),
-            _ => Err("Must be a whole number from 0 to 999,999,999".into()),
+            _ => Err("this must be a whole number from 0 to 999,999,999".into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

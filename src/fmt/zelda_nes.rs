@@ -77,7 +77,7 @@ fn fix(d: &mut Vec<u8>, old: &[u8]) {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let files = used(d);
     if files.is_empty() {
-        return Err("not a Legend of Zelda save".into());
+        return Err(problem!(OtherFile, "not a Legend of Zelda save").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Slots in use"], files.len());

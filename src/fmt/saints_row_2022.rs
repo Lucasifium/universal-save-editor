@@ -80,7 +80,7 @@ fn perk(code: &str) -> Option<String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = section(d, INVENTORY).ok_or("the player's things were not found")?;
+    let all = section(d, INVENTORY).ok_or(problem!(Missing, "the player's things were not found"))?;
     let mut b = Builder::new(d);
     let (mut perks, mut skins) = (vec![], vec![]);
     // PS4 saves can have an empty word in front of the first record.
@@ -120,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("there is nothing to change in this file".into());
+        return Err(problem!(Nothing, "there is nothing to change in this file").into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
 }

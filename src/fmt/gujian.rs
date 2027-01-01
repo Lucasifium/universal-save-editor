@@ -36,11 +36,11 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a GuJian save.".into());
+        return Err(problem!(OtherFile, "Not a GuJian save").into());
     }
     let mut b = Builder::new(d);
-    let bag = find(d, 0, BAG).ok_or("This save has no bag.")?;
-    let money = tagged(d, bag, d.len(), MONEY).ok_or("This save has no money.")?;
+    let bag = find(d, 0, BAG).ok_or(problem!(Missing, "This save has no bag"))?;
+    let money = tagged(d, bag, d.len(), MONEY).ok_or(problem!(Missing, "This save has no money"))?;
     b.ranged(&["Party", "Money"], money, Kind::U32, 0, 9_999_999);
     if let Some(shown) = tagged(d, 0, bag, MONEY_SHOWN).filter(|&at| u32_at(d, at) == u32_at(d, money)) {
         b.mirror(&["Party", "Money"], shown);

@@ -123,20 +123,20 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let mut wanted = vec![];
     for (tag, v) in chosen {
-        let (at, id) = tag.split_once(':').ok_or("this place is unknown")?;
-        let number = |x: &str| x.parse::<usize>().map_err(|_| "this must be a whole number");
+        let (at, id) = tag.split_once(':').ok_or(problem!(Lost, "this place is unknown"))?;
+        let number = |x: &str| x.parse::<usize>().map_err(|_| problem!(Whole));
         wanted.push((number(at)?, number(id)? as u16, number(v)?));
     }
     // What is thrown away makes room first.
     for add in [false, true] {
         for &(at, id, want) in &wanted {
-            let p = d.get_mut(at..at + PERSON).ok_or("this place is unknown")?;
+            let p = d.get_mut(at..at + PERSON).ok_or(problem!(Lost, "this place is unknown"))?;
             let mut now = bag(p);
             let worn: Vec<u16> = (0..4).map(|i| be16_or_0(p, WORN + 2 * i)).collect();
             let have = now.iter().filter(|x| **x == id).count();
             if add {
                 for _ in have..want {
-                    *now.iter_mut().find(|x| **x == u16::MAX).ok_or("the bag has no room for this")? = id;
+                    *now.iter_mut().find(|x| **x == u16::MAX).ok_or(problem!(NoRoom, "the bag has no room for this"))? = id;
                 }
             } else {
                 let loose = now.iter_mut().enumerate().rev().filter(|(i, x)| **x == id && !worn.contains(&(*i as u16)));

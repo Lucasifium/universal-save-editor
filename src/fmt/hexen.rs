@@ -90,7 +90,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (by, late) = earlier(d).filter(|_| looks(d)).ok_or("This Hexen save is laid out in a way this editor does not know.")?;
+    let (by, late) = earlier(d).filter(|_| looks(d)).ok_or(problem!(Layout, "This Hexen save is laid out in a way this editor does not know"))?;
     let (class, weapons) = CLASSES[le(d, CLASS - by) as usize];
     let mut b = Builder::new(d);
     b.info(&["Hero", "Class"], class);

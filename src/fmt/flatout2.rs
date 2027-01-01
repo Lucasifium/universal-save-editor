@@ -25,7 +25,7 @@ fn name(d: &[u8], at: usize) -> Vec<u16> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a FlatOut 2 driver profile.".into());
+        return Err(problem!(OtherFile, "This is not a FlatOut 2 driver profile").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Player", "Name"], String::from_utf16_lossy(&name(d, NAME)));

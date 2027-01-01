@@ -78,10 +78,10 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = unpack(d).ok_or("not a Warriors Orochi 4 save")?;
+    let p = unpack(d).ok_or(problem!(OtherFile, "not a Warriors Orochi 4 save"))?;
     let rev = le32(&p, 0);
     if !matches!(rev, 20_180_720 | 20_191_201 | 20_200_101) {
-        return Err("a Warriors Orochi 4 save revision this editor doesn't know".into());
+        return Err(problem!(Layout, "a Warriors Orochi 4 save revision this editor doesn't know").into());
     }
     let ultimate = rev != 20_180_720;
     let mut b = Builder::new(&p);

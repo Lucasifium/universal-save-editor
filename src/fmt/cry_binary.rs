@@ -439,7 +439,7 @@ impl Backend for Editor {
         let mut todo: BTreeMap<u32, Vec<(u16, f64)>> = BTreeMap::new();
         for (i, v) in changes {
             let leaf = &self.leaves[*i];
-            let v = v.as_bool().map(|b| f64::from(u8::from(b))).or(v.as_f64()).ok_or("expected a number")?;
+            let v = v.as_bool().map(|b| f64::from(u8::from(b))).or(v.as_f64()).ok_or(problem!(Number))?;
             let v = if leaf.unit > 1.0 { (v * leaf.unit).round() } else { v };
             todo.entry(leaf.node).or_default().push((leaf.name, v));
         }
@@ -457,11 +457,11 @@ impl Backend for Editor {
         let Leaf { kind, least, most, .. } = self.leaves[leaf];
         match kind {
             Kind::Tick if v.is_boolean() => Ok(()),
-            Kind::Tick => Err("must be true or false".into()),
+            Kind::Tick => Err(problem!(OnOff).into()),
             Kind::Whole if v.as_i64().is_some_and(|n| (least as i64..=most as i64).contains(&n)) => Ok(()),
-            Kind::Whole => Err(format!("must be a whole number between {least} and {most}")),
+            Kind::Whole => Err(format!("this must be a whole number from {least} to {most}")),
             Kind::Real if v.as_f64().is_some_and(|n| (least..=most).contains(&n)) => Ok(()),
-            _ => Err(format!("must be a number between {least} and {most}")),
+            _ => Err(format!("this must be a number from {least} to {most}")),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -524,7 +524,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let doc = Doc::read(d).ok_or("the save could not be read")?;
+    let doc = Doc::read(d).ok_or(problem!(Damaged, "the save could not be read"))?;
     let screen = Screen::new(doc);
     let root = screen.doc.root();
     let find = |path| screen.doc.path(root, path);

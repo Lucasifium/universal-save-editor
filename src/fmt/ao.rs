@@ -162,7 +162,7 @@ pub fn cle_pack(plain: &[u8], original: &[u8]) -> Result<Vec<u8>, String> {
     let payload = match (plain.len(), original.len()) {
         (SIZE, CLE_SIZE) => nisa_to_cle(plain, original),
         (ZERO_KAI, ZERO_KAI) => plain.to_vec(),
-        _ => return Err("a save of Trails from Zero or to Azure keeps its size".into()),
+        _ => return Err(problem!(SameSize, "a save of Trails from Zero or to Azure keeps its size").into()),
     };
     let mut buf = (payload.len() as u32).to_le_bytes().to_vec();
     buf.extend_from_slice(&payload);
@@ -202,7 +202,7 @@ fn put_points(d: &mut [u8], n: &str) -> Result<(), String> {
         ZERO_SWITCH => (ZERO_POINTS + ZERO_LATER + SWITCH_FRONT, &ZERO_RANKS),
         _ => (ZERO_POINTS, &ZERO_RANKS),
     };
-    let n: u32 = n.parse().map_err(|_| "This value is out of range")?;
+    let n: u32 = n.parse().map_err(|_| problem!(OutOfRange))?;
     let word = |d: &[u8], at: usize| u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]]);
     if word(d, at + 8) == rank(ranks, word(d, at)) {
         d[at + 8..at + 12].copy_from_slice(&rank(ranks, n).to_le_bytes());
@@ -223,7 +223,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let mut held = bag(d);
     let was = held.len();
     for (id, n) in chosen.iter().map(|c| (&c.0, &c.1)) {
-        let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u16>()) else { return Err("This value is out of range".into()) };
+        let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u16>()) else { return Err(problem!(OutOfRange).into()) };
         match held.iter_mut().find(|e| e.0 == id) {
             Some(e) => e.1 = n,
             None => held.push((id, n)),
@@ -231,7 +231,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     held.retain(|e| e.1 > 0 || !chosen.iter().any(|c| c.0.parse() == Ok(e.0)));
     if held.len() > BAG.len() / 4 {
-        return Err("There is no room left in the bag".into());
+        return Err(problem!(NoRoom, "There is no room left in the bag").into());
     }
     // A 0 after the last item ends the list.
     held.resize((held.len() + 1).max(was).min(BAG.len() / 4), (0, 0));
@@ -305,7 +305,7 @@ fn parse_zero(d: &[u8]) -> TreeDoc {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a save of Trails from Zero or to Azure".into());
+        return Err(problem!(OtherFile, "not a save of Trails from Zero or to Azure").into());
     }
     if d.len() != SIZE {
         return Ok(parse_zero(d));

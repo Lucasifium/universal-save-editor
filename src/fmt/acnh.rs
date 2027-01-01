@@ -213,13 +213,16 @@ pub fn crypt(data: &[u8], header: &[u8]) -> Result<Vec<u8>, String> {
 pub enum Found {
     Open { header: Vec<u8>, plain: Vec<u8> },
     /// Named and sized like the game's, but its header isn't there or doesn't fit.
-    NoHeader,
+    /// Holds the name of the file to look for.
+    NoHeader(&'static str),
     /// The header names a version newer than the ones known here.
     Newer,
 }
 
 /// Is this one of the game's two edited files? It needs the header beside it.
-pub fn open(data: &[u8], path: Option<&Path>) -> Option<Found> {
+///
+/// `key`: the header file the player picked, for a save without its own beside it.
+pub fn open(data: &[u8], path: Option<&Path>, key: Option<&Path>) -> Option<Found> {
     let name = path?.file_name()?.to_string_lossy().to_lowercase();
     let island = match name.as_str() {
         "main.dat" => true,
@@ -227,17 +230,20 @@ pub fn open(data: &[u8], path: Option<&Path>) -> Option<Found> {
         _ => return None,
     };
     let known = layouts().iter().any(|l| data.len() == if island { l.main_size } else { l.personal_size });
-    let header = super::kotor::sibling(path, if island { "mainHeader.dat" } else { "personalHeader.dat" })
-        .filter(|p| p.metadata().is_ok_and(|m| m.len() == HEADER_SIZE as u64))
-        .and_then(|p| std::fs::read(p).ok());
-    let Some(header) = header else { return (known && !intact(data)).then_some(Found::NoHeader) };
+    let header_name = if island { "mainHeader.dat" } else { "personalHeader.dat" };
+    let header = key
+        .map(Path::to_path_buf)
+        .or_else(|| super::kotor::sibling(path, header_name))
+        .filter(|p| crate::vfs::len(p) == Some(HEADER_SIZE as u64))
+        .and_then(|p| crate::vfs::read(p).ok());
+    let Some(header) = header else { return (known && !intact(data)).then_some(Found::NoHeader(header_name)) };
     if known {
         // Already decrypted: this is asked again about the opened data.
         if intact(data) {
             return None;
         }
         let plain = crypt(data, &header).ok()?;
-        return Some(if intact(&plain) { Found::Open { header, plain } } else { Found::NoHeader });
+        return Some(if intact(&plain) { Found::Open { header, plain } } else { Found::NoHeader(header_name) });
     }
     let word = |at: usize| u32::from_le_bytes(header[at..at + 4].try_into().unwrap_or_default());
     // Every version so far has small whole numbers here; anything else is another program's file.
@@ -468,8 +474,8 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     // Items first, so a count is checked against the item that is there in the end.
     for (tag, name) in chosen.iter().filter(|(t, _)| t.starts_with('i')) {
         let at = part(tag, 0);
-        let slot = d.get_mut(at..at + 8).ok_or("this slot is outside the save")?;
-        let id = if name == EMPTY_NAME { EMPTY } else { *item_ids().get(name.as_str()).ok_or("pick an item from the list")? };
+        let slot = d.get_mut(at..at + 8).ok_or(problem!(CutOff, "this slot is outside the save"))?;
+        let id = if name == EMPTY_NAME { EMPTY } else { *item_ids().get(name.as_str()).ok_or(problem!(PickOne))? };
         // The number shown stays as it was, down to what the new item allows.
         let stack = |id: u16| items().get(&id).map_or(1, |i| i.stack);
         let old = u16_at(slot, 0);
@@ -481,14 +487,14 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     for (tag, value) in chosen {
         match tag.as_bytes().first() {
-            Some(b'm') => set_money(d, part(tag, 0), value.parse().map_err(|_| "this amount must be a whole number")?),
+            Some(b'm') => set_money(d, part(tag, 0), value.parse().map_err(|_| problem!(Whole))?),
             Some(kind @ (b'n' | b'c')) => {
                 let at = part(tag, 0);
                 // A material's own row counts only while the material is still in that slot.
                 if *kind == b'c' && usize::from(u16_at(d, at)) != part(tag, 1) {
                     continue;
                 }
-                let n: i64 = value.parse().map_err(|_| "a count must be a whole number")?;
+                let n: i64 = value.parse().map_err(|_| problem!(Whole))?;
                 let id = u16_at(d, at);
                 let Some(item) = items().get(&id) else {
                     if n > 0 {
@@ -505,9 +511,9 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
             }
             Some(b'r') if value == "true" => {
                 let (at, room, id) = (part(tag, 0), part(tag, 1), part(tag, 2) as u8);
-                let list = d.get_mut(at..at + room).ok_or("the reactions are outside the save")?;
+                let list = d.get_mut(at..at + room).ok_or(problem!(CutOff, "the reactions are outside the save"))?;
                 if !list.contains(&id) {
-                    *list.iter_mut().find(|r| **r == 0).ok_or("there is no room for another reaction")? = id;
+                    *list.iter_mut().find(|r| **r == 0).ok_or(problem!(NoRoom, "there is no room for another reaction"))? = id;
                 }
             }
             _ => {}
@@ -522,9 +528,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not an Animal Crossing: New Horizons save".into());
+        return Err(problem!(OtherFile, "not an Animal Crossing: New Horizons save").into());
     }
-    let (l, island) = layout(d).ok_or("not a known version of the game")?;
+    let (l, island) = layout(d).ok_or(problem!(Version, "not a known version of the game"))?;
     Ok(if island { parse_island(d, l) } else { parse_resident(d, l) })
 }
 
@@ -649,7 +655,7 @@ mod tests {
             for name in ["main.dat", "Villager0/personal.dat"] {
                 let path = Path::new(dir).join(name);
                 let raw = std::fs::read(&path).unwrap();
-                let Some(Found::Open { header, plain }) = open(&raw, Some(&path)) else { panic!("{path:?} does not open") };
+                let Some(Found::Open { header, plain }) = open(&raw, Some(&path), None) else { panic!("{path:?} does not open") };
                 assert_eq!(crypt(&plain, &header).unwrap(), raw);
                 let doc = parse(&plain).unwrap();
                 assert_eq!(doc.to_bytes().unwrap(), plain);

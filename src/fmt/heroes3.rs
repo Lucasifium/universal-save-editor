@@ -347,13 +347,13 @@ fn whole(view: &Value) -> Value {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Heroes III save".into());
+        return Err(problem!(OtherFile, "not a Heroes III save").into());
     }
-    let lay = layout(d).ok_or("this Heroes III version isn't supported (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer are)")?;
+    let lay = layout(d).ok_or(problem!(Version, "this Heroes III version isn't supported (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8 or newer are)"))?;
     let hota = is_hota(d);
     let heroes = find_heroes(d, &lay);
     if heroes.is_empty() {
-        return Err("no heroes found in this save".into());
+        return Err(problem!(NoPlayer, "no heroes found in this save").into());
     }
     let first_hero = heroes[0];
     let b = lay.faction_len;

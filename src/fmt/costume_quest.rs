@@ -50,7 +50,7 @@ fn words(s: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (own, second) = part(d).ok_or("not a Costume Quest save")?;
+    let (own, second) = part(d).ok_or(problem!(OtherFile, "not a Costume Quest save"))?;
     let lengths = if second { vec![8] } else { vec![] };
     let (mut view, mut spans) = (Map::new(), vec![]);
     for (label, key, most) in [("Candy", &b";CandyAmount="[..], 999_999), ("Experience", b";ExperiencePoints=", 99_999_999)] {
@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if spans.is_empty() {
-        return Err("no candy or experience in this save yet".into());
+        return Err(problem!(Missing, "no candy or experience in this save yet").into());
     }
     const ITEM: &[u8] = b"=InventoryItem{";
     let mut groups: Vec<Map<String, Value>> = vec![Map::new(); THINGS.len()];

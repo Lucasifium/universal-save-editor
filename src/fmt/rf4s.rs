@@ -27,7 +27,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Rune Factory 4 Special save".into());
+        return Err(problem!(OtherFile, "not a Rune Factory 4 Special save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Money"], 0x4C, Kind::I32, 0, OPEN);

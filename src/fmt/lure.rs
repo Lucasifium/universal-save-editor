@@ -96,9 +96,9 @@ fn places(d: &[u8]) -> Option<Places> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = Some(d).filter(|d| looks(d)).and_then(places).ok_or("not a Lure of the Temptress save")?;
+    let p = Some(d).filter(|d| looks(d)).and_then(places).ok_or(problem!(OtherFile, "not a Lure of the Temptress save"))?;
     let mut b = Builder::new(d);
-    b.ranged(&["Diermot", "Groats"], p.money, Kind::U16, 0, OPEN).ok_or("the save ends before the money")?;
+    b.ranged(&["Diermot", "Groats"], p.money, Kind::U16, 0, OPEN).ok_or(problem!(CutOff, "the save ends before the money"))?;
     for (id, name) in ITEMS {
         let Some(&(_, at)) = p.things.iter().find(|t| t.0 == id) else { continue };
         let room = u64::from(u16_at(d, at + ROOM).unwrap_or(0));

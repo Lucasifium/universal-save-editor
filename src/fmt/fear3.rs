@@ -18,7 +18,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a F.E.A.R. 3 profile".into());
+        return Err(problem!(OtherFile, "not a F.E.A.R. 3 profile").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Rank"], RANK, Kind::U8, 0, RANKS);

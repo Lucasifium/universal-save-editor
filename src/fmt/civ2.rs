@@ -75,7 +75,7 @@ fn text(d: &[u8], at: usize, size: usize) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    view(d).ok_or_else(|| "This Civilization II save is damaged or from a release this program doesn't know.".into())
+    view(d).ok_or_else(|| problem!(Layout, "This Civilization II save is damaged or from a release this program doesn't know").into())
 }
 
 fn view(d: &[u8]) -> Option<TreeDoc> {

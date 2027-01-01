@@ -75,7 +75,7 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     if spots.is_empty() {
         return Err("The Mad Max save this was opened from is not valid".into());
     }
-    let delta = u32_at(original, 0).ok_or("short file")? ^ crc(&original[4..]);
+    let delta = u32_at(original, 0).ok_or(problem!(CutOff, "short file"))? ^ crc(&original[4..]);
     let mut out = original.to_vec();
     for at in spots {
         out[at..at + 4].copy_from_slice(&scrap.to_le_bytes());

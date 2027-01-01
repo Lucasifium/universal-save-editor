@@ -49422,9 +49422,6 @@ This is a Torchlight II character from an older version of the game (format 0x40
 Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
 = ホグワーツ・レガシー：ゲームのデータベースをここで開いています（ゴールド、経験値、タレントポイント、インベントリ）。見つかったときのまま、非圧縮で書き戻されます。
 
-Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
-= ホグワーツ・レガシーはゴールド、経験値、インベントリを圧縮データベースに保存しています。
-
 Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
 = ホグワーツ・レガシー：ゲームのデータベースをここで展開しています（ゴールド、経験値、タレントポイント、インベントリ）。保存時に Oodle で再パックされます。
 
@@ -86677,3 +86674,204 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = すべての{0}をアンロック
+
+this must be a number
+= 数値を入力してください
+
+this must be a whole number
+= 整数を入力してください
+
+this must be a number from {0} to {1}
+= {0} から {1} までの数値を入力してください
+
+this must be a whole number from {0} to {1}
+= {0} から {1} までの整数を入力してください
+
+this can be {0} at most
+= 上限は {0} です
+
+this must be {0} or more
+= {0} 以上にしてください
+
+this number is outside what the save can hold
+= この数値はセーブに保存できる範囲を超えています
+
+this must be text
+= 文字を入力してください
+
+this text is too long for the save
+= この文字列はセーブには長すぎます
+
+a name can have {0} letters at most
+= 名前は {0} 文字までです
+
+this text has letters or signs the save can't hold
+= この文字列には、セーブに保存できない文字や記号が含まれています
+
+this can't be left empty
+= 空のままにはできません
+
+this can only be on or off
+= オンかオフのどちらかにしてください
+
+pick one from the list
+= リストから選んでください
+
+the editor knows nothing by that name in this game. Pick one from the list
+= このゲームにその名前のものは見つかりません。リストから選んでください
+
+this value can't be changed here
+= この値はここでは変更できません
+
+this value has to stay the same kind of value
+= この値は同じ種類のままにしてください
+
+this is in use. Take it off or put it away in the game first
+= 使用中です。先にゲーム内で外すかしまってください
+
+this is already there. Change that one instead
+= すでにあります。そちらを変更してください
+
+this can't be added to this save
+= このセーブには追加できません
+
+this can't be removed here
+= ここでは取り除けません
+
+this doesn't go in that place
+= その場所には入れられません
+
+there is no room for this. Make some room in the game first
+= 空きがありません。先にゲーム内で空きを作ってください
+
+this part of the save can't grow or shrink
+= セーブのこの部分は大きさを変えられません
+
+the editor can't find where this value goes in the save. Open the file again and try once more
+= この値がセーブのどこに入るのか見つかりません。ファイルを開き直して、もう一度試してください
+
+the changed save no longer fits in its file. Try a smaller change
+= 変更後のセーブがファイルに収まりません。もっと小さな変更を試してください
+
+the changed save didn't read back properly, so it wasn't used. Undo the last change and try again
+= 変更後のセーブを正しく読み直せなかったため、使用しませんでした。最後の変更を元に戻して、もう一度試してください
+
+the changed save couldn't be packed again
+= 変更後のセーブをパックし直せませんでした
+
+the save can't be packed again without the compression library from one of your games
+= お持ちのゲームに含まれる圧縮ライブラリがないと、セーブをパックし直せません
+
+the text isn't valid JSON
+= テキストが正しい JSON ではありません
+
+the save changed while it was open. Open it again
+= 開いている間にセーブが変わりました。開き直してください
+
+this save is cut short or damaged. A backup or another slot may still open
+= このセーブは途中で切れているか壊れています。バックアップや別のスロットなら開けるかもしれません
+
+part of this save can't be read. A backup or another slot may still open
+= このセーブの一部を読み取れません。バックアップや別のスロットなら開けるかもしれません
+
+this save's checksum is wrong, so it may be damaged. A backup or another slot may still open
+= このセーブのチェックサムが合わないため、壊れている可能性があります。バックアップや別のスロットなら開けるかもしれません
+
+this isn't the kind of save it looked like. Check that you picked the right file
+= 思っていた種類のセーブではありませんでした。正しいファイルを選んだか確かめてください
+
+this save is from a version of the game the editor doesn't know
+= このセーブは、エディターが対応していないバージョンのゲームのものです
+
+this save is laid out in a way the editor doesn't know
+= このセーブは、エディターが知らない構成になっています
+
+this save needs the compression library from one of your games
+= このセーブには、お持ちのゲームに含まれる圧縮ライブラリが必要です
+
+the packed data in this save can't be unpacked. A backup or another slot may still open
+= このセーブのパックされたデータを展開できません。バックアップや別のスロットなら開けるかもしれません
+
+this save couldn't be decrypted. Open it from its own folder, under the name the game gave it
+= このセーブを復号できませんでした。元のフォルダーから、ゲームが付けた名前のまま開いてください
+
+some of the text in this save can't be read
+= このセーブの文字の一部を読み取れません
+
+no player was found in this save. Play a little further, save and open it again
+= このセーブにはプレイヤーが見つかりませんでした。少し進めてからセーブし、開き直してください
+
+something the editor looks for isn't in this save. A save from later in the game may have it
+= エディターが探しているものが、このセーブにはありません。もっと進んだセーブにはあるかもしれません
+
+there is nothing to change in this save yet. A save from later in the game may have more
+= このセーブにはまだ変更できるものがありません。もっと進んだセーブにはあるかもしれません
+
+this save is too big to open here
+= このセーブは大きすぎて、ここでは開けません
+
+Details: {0}
+= 詳細：{0}
+
+This file couldn't be read as a {0} save.
+= このファイルを {0} のセーブとして読み取れませんでした。
+
+This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.
+= このファイルを {0} のセーブとして読み取れませんでした。壊れているか、ゲームがそこに置いている別のファイルか、エディターが知らないバージョンのものかもしれません。値検索を使えば、分かっている数値を探せます。
+
+This save needs a file from one of your games
+= このセーブには、お持ちのゲームのファイルが必要です
+
+The save is packed with a compression library that this program doesn't include, and no copy was found on this computer.
+= このセーブは、このプログラムに含まれていない圧縮ライブラリでパックされており、このコンピューターにも見つかりませんでした。
+
+Many games install it in their own folder or in one below it. The file is called {0}, and the number in the name can be different. Choose the copy from a game you have installed.
+= 多くのゲームは、自分のフォルダーやその中のフォルダーにこのライブラリを入れています。ファイル名は {0} で、数字の部分は違うことがあります。インストール済みのゲームにあるものを選んでください。
+
+The save hasn't been changed.
+= セーブは変更されていません。
+
+Choose the file
+= ファイルを選択
+
+Choose the file…
+= ファイルを選択…
+
+Open in the value editor anyway
+= それでも値エディターで開く
+
+Shows the file's bytes as they are. What is packed inside can't be read there.
+= ファイルのバイトをそのまま表示します。中にパックされている内容は読めません。
+
+This save needs {0}
+= このセーブには {0} が必要です
+
+The game writes {0} together with this save and can't open one without the other. It isn't beside the save, or it belongs to another one.
+= ゲームは {0} をこのセーブと一緒に書き込み、片方だけでは開けません。セーブと同じ場所にないか、別のセーブのものです。
+
+You find {0} in the folder this save came from. Copy it from there as well, then choose it here.
+= {0} は、このセーブがあった元のフォルダーにあります。それも一緒にコピーして、ここで選んでください。
+
+That isn't the compression library. Its name has to start like the one shown.
+= それは圧縮ライブラリではありません。表示されている名前と同じ始まり方のファイルを選んでください。
+
+That library can't be used on this computer. Pick the copy from another game.
+= このライブラリはこのコンピューターでは使えません。別のゲームにあるものを選んでください。
+
+{0} doesn't open this save. Pick the {1} that was in the same folder as the save.
+= {0} ではこのセーブを開けません。セーブと同じフォルダーにあった {1} を選んでください。
+
+That library can't unpack this save. Pick the copy from another game.
+= そのライブラリではこのセーブを展開できません。別のゲームにあるものを選んでください。
+
+This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.
+= このセーブはゲーム本体のデータを使って圧縮されていますが、このコンピューターにゲームが見つかりませんでした。ゲームがインストールされているコンピューターでセーブを開いてください。
+
+The save is packed with data that is part of the game, and the game wasn't found on this computer.
+= このセーブはゲーム本体のデータを使って圧縮されていますが、このコンピューターにゲームが見つかりませんでした。
+
+If the game is installed, choose {0} in its folder. The file is only read, never changed.
+= ゲームがインストール済みなら、そのフォルダーにある {0} を選んでください。ファイルは読み込むだけで、変更しません。
+
+{0} doesn't open this save. Pick {1} from the folder of the game that wrote it.
+= {0} ではこのセーブを開けません。セーブを作ったゲームのフォルダーにある {1} を選んでください。

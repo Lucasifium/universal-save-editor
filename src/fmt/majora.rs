@@ -139,8 +139,8 @@ fn pick(s: &[u8], save_ok: impl Fn(usize) -> bool, at: usize) -> Vec<(usize, usi
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, s) = find(d).ok_or("not a Majora's Mask save")?;
-    let at = region(&s).ok_or("not a Majora's Mask save")?;
+    let (_, s) = find(d).ok_or(problem!(OtherFile, "not a Majora's Mask save"))?;
+    let at = region(&s).ok_or(problem!(OtherFile, "not a Majora's Mask save"))?;
     let mut b = Builder::new(&s);
     b.inside(d, put);
     let list = saves(&s, at);
@@ -152,7 +152,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Slots in use"], list.len());
     if list.is_empty() {
-        return Err("no Majora's Mask slot has been started".into());
+        return Err(problem!(Nothing, "no Majora's Mask slot has been started").into());
     }
     let fix = if at == SUM_JAPAN { fix_japan } else { fix_west };
     let mut doc = b.finish(KIND, Checksum::Touched(fix));

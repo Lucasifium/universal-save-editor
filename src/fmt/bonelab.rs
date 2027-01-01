@@ -52,11 +52,11 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 /// Encrypts the parts again and writes them into `was`, the file as it was opened. Whatever
 /// wasn't edited keeps its bytes.
 pub fn close(data: &[u8], was: &[u8]) -> Result<Vec<u8>, String> {
-    let mut v: Value = serde_json::from_slice(data).map_err(|e| format!("not JSON: {e}"))?;
-    let (file, old) = read(was).ok_or("the original save can't be read")?;
+    let mut v: Value = serde_json::from_slice(data).map_err(|e| problem!(OtherFile, fmt "not JSON: {e}"))?;
+    let (file, old) = read(was).ok_or(problem!(Damaged, "the original save can't be read"))?;
     for name in PARTS {
         let Some((text, _)) = part(&old, name) else { continue };
-        let inner = v.get_mut(name).filter(|p| p.is_object()).ok_or_else(|| format!("\"{name}\" is missing"))?;
+        let inner = v.get_mut(name).filter(|p| p.is_object()).ok_or_else(|| problem!(Missing, fmt "\"{name}\" is missing"))?;
         *inner = Value::String(encrypt(&super::nested::text_like(Some(&text), inner)?));
     }
     super::nested::text_like(Some(file), &v).map(String::into_bytes)

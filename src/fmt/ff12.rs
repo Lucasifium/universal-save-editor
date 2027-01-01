@@ -208,10 +208,10 @@ fn listed(d: &[u8], l: &Kept) -> Vec<u16> {
 
 /// Puts an id at the end of its list, as the game does, or takes it out.
 fn set_listed(d: &mut [u8], id: u16, on: bool) -> Result<(), String> {
-    let l = list_of(id).ok_or("not something the bag holds")?;
+    let l = list_of(id).ok_or(problem!(WrongPlace, "not something the bag holds"))?;
     let mut ids = listed(d, l);
     match (ids.iter().position(|&x| x == id), on) {
-        (None, true) if ids.len() >= l.room => return Err("The bag has no room for more kinds of this.".into()),
+        (None, true) if ids.len() >= l.room => return Err(problem!(NoRoom, "The bag has no room for more kinds of this").into()),
         (None, true) => ids.push(id),
         (Some(i), false) => {
             ids.remove(i);
@@ -231,7 +231,7 @@ fn set_listed(d: &mut [u8], id: u16, on: bool) -> Result<(), String> {
 fn set_quantity(d: &mut [u8], id: u16, n: u16) -> Result<(), String> {
     let o = qty_at(d, id).ok_or("not something with a count")?;
     if n < worn(d, id) {
-        return Err("Someone is wearing this. Take it off first.".into());
+        return Err(problem!(InUse, "Someone is wearing this. Take it off first").into());
     }
     let marks = le16(d, o) & !0x3FF;
     put16(d, o, marks | n);
@@ -464,13 +464,13 @@ impl Party {
     }
 
     fn put(&self, d: &mut [u8], leaf: Leaf, v: &Value) -> Result<(), String> {
-        let text = || v.as_str().ok_or_else(|| "pick one from the list".to_string());
-        let pick = |o: Option<u16>| o.ok_or_else(|| "pick one from the list".to_string());
-        let on = || v.as_bool().ok_or_else(|| "tick or untick it".to_string());
+        let text = || v.as_str().ok_or_else(|| problem!(PickOne).to_string());
+        let pick = |o: Option<u16>| o.ok_or_else(|| problem!(PickOne).to_string());
+        let on = || v.as_bool().ok_or_else(|| problem!(OnOff).to_string());
         let whole = |lo: i64, hi: i64| int_in(v, lo.into(), hi.into(), "This value");
         match leaf {
             Leaf::Num { at, kind: Kind::F32, lo, hi } => {
-                let f = v.as_f64().filter(|f| *f >= lo as f64 && *f <= hi as f64).ok_or_else(|| format!("must be between {lo} and {hi}"))?;
+                let f = v.as_f64().filter(|f| *f >= lo as f64 && *f <= hi as f64).ok_or_else(|| format!("this must be a number from {lo} to {hi}"))?;
                 d[at..at + 4].copy_from_slice(&(f as f32).to_le_bytes());
             }
             Leaf::Num { at, kind, lo, hi } => {
@@ -494,7 +494,7 @@ impl Party {
                 }
             }
             Leaf::Job(c, n) => {
-                let j = Self::job(text()?).ok_or("pick one from the list")?;
+                let j = Self::job(text()?).ok_or(problem!(PickOne))?;
                 let at = record(d, c) + JOB;
                 if n == 0 && d[at + 2] == d[at] {
                     d[at + 2] = j;
@@ -575,7 +575,7 @@ impl Backend for Party {
         let l = self.leaves[leaf];
         match l {
             Leaf::Quantity(_) => int_in(v, 0, STACK.into(), "This value").map(|_| ()),
-            Leaf::Gear(..) => v.as_str().and_then(|n| self.gear_id(n)).map(|_| ()).ok_or_else(|| "pick one from the list".into()),
+            Leaf::Gear(..) => v.as_str().and_then(|n| self.gear_id(n)).map(|_| ()).ok_or_else(|| problem!(PickOne).into()),
             _ => self.put(&mut self.data.as_ref().clone(), l, v),
         }
     }
@@ -583,7 +583,7 @@ impl Backend for Party {
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
         self.check(leaf, v)?;
         match self.leaves[leaf] {
-            Leaf::Quantity(id) if v.as_i64().unwrap_or(0) < self.worn_now(view, id) => Err("Someone is wearing this. Take it off first.".into()),
+            Leaf::Quantity(id) if v.as_i64().unwrap_or(0) < self.worn_now(view, id) => Err(problem!(InUse, "Someone is wearing this. Take it off first").into()),
             Leaf::Gear(c, slot) if !self.fits(view, c, slot, v.as_str().and_then(|n| self.gear_id(n)).unwrap_or(NONE)) => Err("This can't be worn with what is in the other hand.".into()),
             Leaf::Job(c, n) => {
                 let other = view.pointer(&format!("/Characters/{}/{}", PARTY[c], JOB_KEYS[1 - n]));
@@ -693,7 +693,7 @@ impl Build<'_> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Final Fantasy XII save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy XII save").into());
     }
     // The autosave's checksum isn't made from the data as it is written, so it is shown only.
     let locked = checksum(d) != le32(d, 0);

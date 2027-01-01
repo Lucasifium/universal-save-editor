@@ -69,12 +69,12 @@ fn put_back(d: &[u8], new: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, save) = unpack(d).ok_or("This Emperor save is damaged.")?;
-    let place = |from_end: usize| save.len().checked_sub(from_end).ok_or("This Emperor save is too short.");
+    let (_, save) = unpack(d).ok_or(problem!(Damaged, "This Emperor save is damaged"))?;
+    let place = |from_end: usize| save.len().checked_sub(from_end).ok_or(problem!(CutOff, "This Emperor save is too short"));
     let (treasury, balance) = (place(TREASURY)?, place(BALANCE)?);
     let (health, people) = (i32_at(&save, place(HEALTH)?), i32_at(&save, place(POPULATION)?));
     if i32_at(&save, treasury) != i32_at(&save, balance) || !(0..=100).contains(&health) || !(0..1_000_000).contains(&people) {
-        return Err("This Emperor save is laid out in a way this program doesn't know.".into());
+        return Err(problem!(Layout, "This Emperor save is laid out in a way this program doesn't know").into());
     }
     let mut b = Builder::new(&save);
     b.inside(d, put_back);

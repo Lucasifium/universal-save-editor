@@ -268,8 +268,8 @@ impl Backend for B {
         let mut state = s.state.clone();
         for (leaf, v) in changes {
             self.check(*leaf, v)?;
-            let at = s.spot(*leaf).ok_or("Not editable")?;
-            let n = v.as_i64().ok_or("Must be a whole number")? as u32;
+            let at = s.spot(*leaf).ok_or(problem!(Fixed))?;
+            let n = v.as_i64().ok_or(problem!(Whole))? as u32;
             state[at..at + 4].copy_from_slice(&n.to_le_bytes());
         }
         let packed = zlib(&state, 6);
@@ -280,7 +280,7 @@ impl Backend for B {
         let e = 12 + 24 * s.slot;
         out[e + 16..e + 24].copy_from_slice(&(packed.len() as u64).to_le_bytes());
         let end = s.off + packed.len();
-        let total = u32::try_from(end - 12).map_err(|_| "Save too large")?;
+        let total = u32::try_from(end - 12).map_err(|_| problem!(WontFit))?;
         out[8..12].copy_from_slice(&total.to_le_bytes());
         Ok(out)
     }
@@ -289,7 +289,7 @@ impl Backend for B {
         let min = if leaf == PARTS_LEAF { self.0.spots.parts_min.min(max) } else { 0 };
         match v.as_i64() {
             Some(n) if (min..=max).contains(&n) => Ok(()),
-            _ => Err(format!("Must be a whole number from {min} to {max}")),
+            _ => Err(format!("this must be a whole number from {min} to {max}")),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

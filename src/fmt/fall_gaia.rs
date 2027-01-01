@@ -90,7 +90,7 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let party = party(d);
     if party.is_empty() {
-        return Err("not a The Fall: Last Days of Gaia save".into());
+        return Err(problem!(OtherFile, "not a The Fall: Last Days of Gaia save").into());
     }
     // A full pack holds as many rounds as the fullest one of its kind.
     let mut packs: HashMap<String, i64> = HashMap::new();

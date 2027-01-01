@@ -146,7 +146,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (at, size, progress, copies) = money(d).ok_or("not a Far Cry 4 save")?;
+    let (at, size, progress, copies) = money(d).ok_or(problem!(OtherFile, "not a Far Cry 4 save"))?;
     let mut b = Builder::new(d);
     // The game stores each number in as few bytes as it needs, so a value can only grow up to
     // what its current width holds.

@@ -57,7 +57,7 @@ impl Game {
     fn put_index(self, p: &mut [u8], at: usize, index: usize) -> Result<(), String> {
         let n = self.width();
         if index >> (8 * n) != 0 {
-            return Err("the save has no room for more numbers".into());
+            return Err(problem!(NoRoom, "the save has no room for more numbers").into());
         }
         p[at..at + n].copy_from_slice(&index.to_le_bytes()[..n]);
         Ok(())
@@ -184,25 +184,25 @@ struct Table {
 }
 
 fn table(p: &[u8], body: usize) -> Result<Table, String> {
-    let start = u32_at(p, 8).ok_or("no string table")? as usize;
+    let start = u32_at(p, 8).ok_or(problem!(Missing, "no string table"))? as usize;
     if p.get(start) != Some(&7) {
-        return Err("the string table is missing".into());
+        return Err(problem!(Missing, "the string table is missing").into());
     }
     let mut offsets = Vec::new();
     let mut i = start + 1;
     loop {
-        let o = u32_at(p, i).ok_or("the string table runs past the end")?;
+        let o = u32_at(p, i).ok_or(problem!(CutOff, "the string table runs past the end"))?;
         i += 4;
         if o == u32::MAX {
             break;
         }
         if o as usize >= body {
-            return Err("a string lies past the end".into());
+            return Err(problem!(CutOff, "a string lies past the end").into());
         }
         offsets.push(o as usize);
     }
     if p.get(i) != Some(&8) {
-        return Err("the string table is damaged".into());
+        return Err(problem!(Damaged, "the string table is damaged").into());
     }
     if offsets.iter().any(|&o| o <= i) {
         return Err("a string lies before the string table".into());
@@ -213,7 +213,7 @@ fn table(p: &[u8], body: usize) -> Result<Table, String> {
 /// Where the string at `o` ends (its NUL byte). Strings in these saves are short names
 /// and numbers, so a very long one means the file is damaged.
 fn string_end(p: &[u8], o: usize) -> Result<usize, String> {
-    let n = p[o..p.len().min(o + MAX_STRING)].iter().position(|&c| c == 0).ok_or("a string has no end")?;
+    let n = p[o..p.len().min(o + MAX_STRING)].iter().position(|&c| c == 0).ok_or(problem!(Missing, "a string has no end"))?;
     Ok(o + n)
 }
 
@@ -250,16 +250,16 @@ struct Back {
 fn number_text(v: &Value, num: Num) -> Result<String, String> {
     match num {
         Num::Whole => {
-            let i = v.as_i64().ok_or("a whole number is needed")?;
-            i32::try_from(i).map_err(|_| "the number is too large".to_string())?;
+            let i = v.as_i64().ok_or(problem!(Whole))?;
+            i32::try_from(i).map_err(|_| problem!(OutOfRange).to_string())?;
             Ok(i.to_string())
         }
         Num::Decimal => {
-            let f = v.as_f64().filter(|f| f.is_finite()).ok_or("a number is needed")?;
+            let f = v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?;
             // The game reads these as 32-bit floats.
             let f = f as f32;
             if !f.is_finite() {
-                return Err("the number is too large".into());
+                return Err(problem!(OutOfRange).into());
             }
             Ok(f.to_string())
         }
@@ -281,11 +281,11 @@ impl Back {
         }
         let mut added: Vec<String> = Vec::new();
         for (id, v) in changes {
-            let l = self.leaves.get(*id).ok_or("unknown value")?;
+            let l = self.leaves.get(*id).ok_or(problem!(NotInGame))?;
             let s = number_text(v, l.num)?;
             // A value put back to what the file had keeps its own string, even when the
             // table holds the same text twice.
-            let was = game.index_at(&self.plain, l.at).ok_or("unknown value")?;
+            let was = game.index_at(&self.plain, l.at).ok_or(problem!(NotInGame))?;
             if t.offsets.get(was).is_some_and(|&o| text_at(&self.plain, o).is_ok_and(|w| w == s)) {
                 game.put_index(&mut p, l.at, was)?;
                 continue;
@@ -327,7 +327,7 @@ impl Back {
             out.extend_from_slice(&u32::MAX.to_le_bytes());
             out.extend_from_slice(&tail);
             if out.len() > body {
-                return Err("the save has no room for more numbers".into());
+                return Err(problem!(NoRoom, "the save has no room for more numbers").into());
             }
             out.resize(body, 0);
             out.extend_from_slice(&p[body..]);
@@ -376,19 +376,19 @@ struct Reader<'a> {
 
 impl Reader<'_> {
     fn byte(&mut self) -> Result<u8, String> {
-        let b = *self.p.get(self.pos).ok_or("unexpected end")?;
+        let b = *self.p.get(self.pos).ok_or(problem!(CutOff))?;
         self.pos += 1;
         Ok(b)
     }
 
     fn count(&mut self) -> Result<u32, String> {
-        let v = u32_at(self.p, self.pos).ok_or("unexpected end")?;
+        let v = u32_at(self.p, self.pos).ok_or(problem!(CutOff))?;
         self.pos += 4;
         Ok(v)
     }
 
     fn string(&mut self) -> Result<String, String> {
-        let i = self.game.index_at(self.p, self.pos).ok_or("unexpected end")?;
+        let i = self.game.index_at(self.p, self.pos).ok_or(problem!(CutOff))?;
         self.pos += self.game.width();
         let o = *self.t.offsets.get(i).ok_or("a string index is out of range")?;
         let s = text_at(self.p, o)?;
@@ -402,7 +402,7 @@ impl Reader<'_> {
     fn value(&mut self, ptr: &str) -> Result<Value, String> {
         self.depth += 1;
         if self.depth > 100 {
-            return Err("nested too deeply".into());
+            return Err(problem!(Layout, "nested too deeply").into());
         }
         if self.pos >= self.t.start {
             return Err("the values run into the string table".into());
@@ -419,7 +419,7 @@ impl Reader<'_> {
                     m.insert(key, v);
                 }
                 if self.byte()? != 2 {
-                    return Err("a dictionary has no end".into());
+                    return Err(problem!(CutOff, "a dictionary has no end").into());
                 }
                 Value::Object(m)
             }
@@ -430,7 +430,7 @@ impl Reader<'_> {
                     a.push(self.value(&child(ptr, &i.to_string()))?);
                 }
                 if self.byte()? != 3 {
-                    return Err("a list has no end".into());
+                    return Err(problem!(CutOff, "a list has no end").into());
                 }
                 Value::Array(a)
             }
@@ -455,7 +455,7 @@ impl Reader<'_> {
                     None => Value::String(s),
                 }
             }
-            t => return Err(format!("unknown value type {t}")),
+            t => return Err(problem!(Layout, fmt "unknown value type {t}")),
         };
         self.depth -= 1;
         Ok(v)
@@ -463,11 +463,11 @@ impl Reader<'_> {
 }
 
 pub fn parse(raw: &[u8]) -> Result<TreeDoc, String> {
-    tree(Game::Thimbleweed, unpack(raw).ok_or("not a Thimbleweed Park save")?, KIND)
+    tree(Game::Thimbleweed, unpack(raw).ok_or(problem!(OtherFile, "not a Thimbleweed Park save"))?, KIND)
 }
 
 pub fn parse_monkey(raw: &[u8]) -> Result<TreeDoc, String> {
-    let (start, plain) = unpack_monkey(raw).ok_or("not a Return to Monkey Island save")?;
+    let (start, plain) = unpack_monkey(raw).ok_or(problem!(OtherFile, "not a Return to Monkey Island save"))?;
     tree(Game::Monkey { start }, plain, MONKEY)
 }
 
@@ -476,7 +476,7 @@ fn tree(game: Game, p: Vec<u8>, kind: &str) -> Result<TreeDoc, String> {
     let mut r = Reader { game, p: &p, t, pos: 12, depth: 0, copied: 0, leaves: vec![], editable: HashMap::new() };
     let root = r.value("")?;
     if !root.is_object() {
-        return Err("the save holds no dictionary".into());
+        return Err(problem!(Missing, "the save holds no dictionary").into());
     }
     let (leaves, editable) = (r.leaves, r.editable);
     Ok(TreeDoc::new(root, editable, kind, Box::new(Back { game, plain: p, leaves }))

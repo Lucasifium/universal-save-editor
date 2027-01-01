@@ -73,7 +73,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let inner = state(d).ok_or("This is not a Little Big Adventure 2 save.")?;
+    let inner = state(d).ok_or(problem!(OtherFile, "This is not a Little Big Adventure 2 save"))?;
     let u16_at = |at: usize| u16::from_le_bytes([inner[at], inner[at + 1]]);
     let mut b = Builder::new(&inner);
     b.inside(d, |outer, inner| {

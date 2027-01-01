@@ -69,9 +69,9 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !crc_ok(d) {
-        return Err("not a Mafia III save".into());
+        return Err(problem!(OtherFile, "not a Mafia III save").into());
     }
-    let (wallet, stash) = money_at(d).ok_or("not a Mafia III save")?;
+    let (wallet, stash) = money_at(d).ok_or(problem!(OtherFile, "not a Mafia III save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Money", "Wallet"], wallet, Kind::U32, 0, OPEN);
     b.ranged(&["Money", "Stash"], stash, Kind::U32, 0, OPEN);

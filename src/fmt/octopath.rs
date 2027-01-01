@@ -28,9 +28,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut doc = super::gvas::parse(d)?;
-    let root = doc.view.as_object().ok_or("not an Octopath save")?;
+    let root = doc.view.as_object().ok_or(problem!(OtherFile, "not an Octopath save"))?;
     if key(root, "PlayerMember").is_none() || key(root, "PlayerBackpack").is_none() {
-        return Err("not an Octopath save".into());
+        return Err(problem!(OtherFile, "not an Octopath save").into());
     }
     // Only the first game's names (inside the top-level structs) carry a suffix.
     let first = ptr(&doc.view, "", "PlayerBackpack").and_then(|p| doc.view.pointer(&p)?.as_object().map(|m| m.keys().any(|k| bare(k) != k))).unwrap_or(false);

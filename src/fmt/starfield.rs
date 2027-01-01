@@ -443,8 +443,8 @@ fn names() -> &'static HashMap<u32, Named> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let body = unpack(d).ok_or("the save's chunks don't unpack")?;
-    let f = frame(&body).ok_or("the player's record wasn't found")?;
+    let body = unpack(d).ok_or(problem!(Unpack, "the save's chunks don't unpack"))?;
+    let f = frame(&body).ok_or(problem!(Missing, "the player's record wasn't found"))?;
     let mut b = Builder::new(&body);
     b.info(&["Character", "Name"], f.name.as_str());
     b.info(&["Character", "Level"], f.level);
@@ -508,7 +508,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let mut new = vec![];
     for (tag, v) in chosen {
         let form = u32::from_str_radix(tag, 16).ok().filter(|f| *f < 0x40_0000).ok_or("not a form id")?;
-        let count: i32 = v.parse().map_err(|_| "expected a whole number")?;
+        let count: i32 = v.parse().map_err(|_| problem!(Whole))?;
         if count > 0 {
             new.push((form, count));
         }
@@ -519,7 +519,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let f = frame(out).ok_or(LOST)?;
     let p = &f.player;
     let l = find_items(out, p).ok_or(LOST)?;
-    let ends = end_tables(out, f.table).ok_or("the tables at the end of the save weren't found")?;
+    let ends = end_tables(out, f.table).ok_or(problem!(Lost, "the tables at the end of the save weren't found"))?;
 
     let mut refs = vec![];
     let mut stacks = vec![];
@@ -544,7 +544,7 @@ fn add(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for at in moved {
         let v = u32_at(out, at).ok_or(LOST)?;
         if v as usize > p.refs_count_at {
-            let v = u32::try_from(i64::from(v) + grow).map_err(|_| "the save is too large")?;
+            let v = u32::try_from(i64::from(v) + grow).map_err(|_| problem!(WontFit))?;
             out[at..at + 4].copy_from_slice(&v.to_le_bytes());
         }
     }

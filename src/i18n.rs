@@ -269,6 +269,7 @@ mod tests {
         let mut keys = keys_in(&src);
         keys.extend(helper_literals(&src));
         keys.extend(label_literals());
+        keys.extend(crate::problem::texts().map(str::to_string));
         keys.extend(crate::game_ui::spec_texts().into_iter().map(str::to_string));
         keys.extend(crate::games::translatable_texts().into_iter().map(str::to_string));
         keys.extend(data_file_words());

@@ -41,7 +41,7 @@ impl Backend for Back {
                     s
                 }
                 Value::String(s) if l.name => s.clone(),
-                _ => return Err("this value can't be written".into()),
+                _ => return Err(problem!(Repack).into()),
             };
             p.add(l.start, l.end, text.into_bytes());
         }
@@ -51,7 +51,7 @@ impl Backend for Back {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match v {
             Value::String(s) if self.leaves[leaf].name && !s.contains(['"', '\n', '\r']) => Ok(()),
-            Value::String(_) => Err("a name can't contain quotes or line breaks".into()),
+            Value::String(_) => Err(problem!(Letters, "a name can't contain quotes or line breaks").into()),
             _ => Ok(()),
         }
     }
@@ -99,7 +99,7 @@ impl P<'_> {
             self.pos += 1;
             Ok(())
         } else {
-            Err(format!("expected '{}' at byte {}", c as char, self.pos))
+            Err(problem!(Layout, fmt "expected '{}' at byte {}", c as char, self.pos))
         }
     }
 
@@ -114,7 +114,7 @@ impl P<'_> {
             self.pos += 1;
         }
         if self.pos >= self.d.len() {
-            return Err("unterminated text".into());
+            return Err(problem!(Damaged, "unterminated text").into());
         }
         let end = self.pos;
         self.pos += 1;
@@ -157,7 +157,7 @@ impl P<'_> {
                     self.pos += 1;
                 }
                 if s == self.pos {
-                    return Err(format!("expected a key at byte {}", self.pos));
+                    return Err(problem!(Layout, fmt "expected a key at byte {}", self.pos));
                 }
                 Ok(String::from_utf8_lossy(&self.d[s..self.pos]).into_owned())
             }
@@ -168,9 +168,9 @@ impl P<'_> {
         self.ws();
         self.depth += 1;
         if self.depth > 200 {
-            return Err("nested too deeply".into());
+            return Err(problem!(Layout, "nested too deeply").into());
         }
-        let v = match self.peek().ok_or("unexpected end")? {
+        let v = match self.peek().ok_or(problem!(CutOff))? {
             b'{' => {
                 self.pos += 1;
                 let mut m = Map::new();
@@ -267,7 +267,7 @@ impl P<'_> {
                                 Err(_) => crate::tree::num(f),
                             }
                         }
-                        _ => return Err(format!("unknown value '{t}' at byte {s}")),
+                        _ => return Err(problem!(Layout, fmt "unknown value '{t}' at byte {s}")),
                     },
                 }
             }
@@ -290,12 +290,12 @@ pub fn meta_with_level(meta: &[u8], old: &[u8], new: &[u8]) -> Option<Vec<u8>> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a RoadHog save".into());
+        return Err(problem!(OtherFile, "not a RoadHog save").into());
     }
     let mut p = P { d, pos: 0, leaves: vec![], editable: HashMap::new(), depth: 0 };
     p.ws();
     if !p.d[p.pos..].starts_with(b"return") {
-        return Err("no return statement".into());
+        return Err(problem!(Missing, "no return statement").into());
     }
     p.pos += 6;
     p.expect(b'(')?;

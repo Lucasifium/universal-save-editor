@@ -79,7 +79,7 @@ fn rebuild(d: &[u8], files: &[(String, Range<usize>)], mut swap: HashMap<usize, 
         }
         let entry = out.len();
         out.extend(&d[at.end..at.end + ENTRY + BLOCK]);
-        let end = u32::try_from(out.len()).map_err(|_| "The save is too big")?;
+        let end = u32::try_from(out.len()).map_err(|_| problem!(WontFit))?;
         let size = (entry - start) as u32;
         let mut put = |at: usize, n: u32| out[at..at + 4].copy_from_slice(&n.to_le_bytes());
         put(entry + 520, start as u32);
@@ -397,12 +397,12 @@ impl Backend for Anno {
         if changes.is_empty() {
             return Ok((*self.save).clone());
         }
-        let main = self.files.iter().position(|(name, _)| name == "save.sww").ok_or("the save has no game in it")?;
-        let tree = unpack(&self.save[self.files[main].1.clone()]).ok_or("the save can't be unpacked")?;
+        let main = self.files.iter().position(|(name, _)| name == "save.sww").ok_or(problem!(Nothing, "the save has no game in it"))?;
+        let tree = unpack(&self.save[self.files[main].1.clone()]).ok_or(problem!(Unpack, "the save can't be unpacked"))?;
         let mut todo = Patches::default();
         let mut swap = HashMap::new();
         for (i, v) in changes {
-            let (place, n) = (&self.places[*i], v.as_i64().ok_or("expected a whole number")?);
+            let (place, n) = (&self.places[*i], v.as_i64().ok_or(problem!(Whole))?);
             if place.gold {
                 let old = self.files.iter().position(|(name, _)| name == "stats.xml");
                 swap.extend(old.and_then(|i| Some((i, stats(&self.save[self.files[i].1.clone()], n)?))));
@@ -417,7 +417,7 @@ impl Backend for Anno {
         let most = self.places[leaf].most;
         match v.as_i64() {
             Some(n) if (0..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {most}")),
+            _ => Err(format!("this must be a whole number from 0 to {most}")),
         }
     }
 
@@ -453,12 +453,12 @@ impl Shown {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let files = files(d).ok_or("the list of files can't be read")?;
-    let main = files.iter().find(|(name, _)| name == "save.sww").ok_or("the save has no game in it")?;
-    let bytes = unpack(&d[main.1.clone()]).ok_or("the save can't be unpacked")?;
-    let tree = Tree::new(&bytes).ok_or("the save can't be read")?;
+    let files = files(d).ok_or(problem!(Damaged, "the list of files can't be read"))?;
+    let main = files.iter().find(|(name, _)| name == "save.sww").ok_or(problem!(Nothing, "the save has no game in it"))?;
+    let bytes = unpack(&d[main.1.clone()]).ok_or(problem!(Unpack, "the save can't be unpacked"))?;
+    let tree = Tree::new(&bytes).ok_or(problem!(Damaged, "the save can't be read"))?;
     let mut world = World::default();
-    world.read(&tree, &mut 4, 0).ok_or("the save can't be read")?;
+    world.read(&tree, &mut 4, 0).ok_or(problem!(Damaged, "the save can't be read"))?;
     let mut s = Shown::default();
     let mut view = Map::new();
 
@@ -499,7 +499,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     view.insert("Goods".into(), goods.into());
     if s.places.is_empty() {
-        return Err("nothing in this save can be changed".into());
+        return Err(problem!(Nothing, "nothing in this save can be changed").into());
     }
     let backend = Anno { save: Arc::new(d.to_vec()), files, places: s.places };
     Ok(TreeDoc::new(view.into(), s.editable, if new { KIND_2070 } else { KIND_1404 }, Box::new(backend)))

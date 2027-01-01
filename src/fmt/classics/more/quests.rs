@@ -217,7 +217,7 @@ fn big(d: &[u8], at: usize) -> u32 {
 
 /// Writes what isn't a plain number (see `value`).
 pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &str) -> Option<Result<(), String>> {
-    let number = || value.parse::<usize>().map_err(|_| "this must be a whole number".to_string());
+    let number = || value.parse::<usize>().map_err(|_| problem!(Whole).to_string());
     if let Some((_, mask, none)) = bag(kind) {
         let key = KEYS[id.unwrap_or(0).min(KEYS.len() - 1)];
         let list = match kind.trim_end_matches(|c: char| c.is_ascii_digit()) {

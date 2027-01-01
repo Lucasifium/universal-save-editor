@@ -122,7 +122,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let Some(first) = start(d) else {
-        return Err("not an A Hat in Time save".into());
+        return Err(problem!(OtherFile, "not an A Hat in Time save").into());
     };
     let mut b = Builder::new(d);
     let int = |at: usize| Reader { d, at }.int().map_or(0, i64::from);

@@ -259,7 +259,7 @@ fn free(list: &[Object]) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not a Subnautica player file")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not a Subnautica player file"))?;
     // Only the first game's items and blueprints are listed: Below Zero has its own.
     let first_game = l.parts.iter().any(|p| p.name == "InfectedMixin");
     // The richest meal of each game, eaten at 99.
@@ -326,7 +326,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no player values found".into());
+        return Err(problem!(NoPlayer, "no player values found").into());
     }
     b.agree_by(agrees);
     Ok(b.finish_with(KIND, Checksum::None, Some(rebuild)))
@@ -414,7 +414,7 @@ fn rebuild(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
         let (kind, rest) = tag.split_at(1);
         match kind {
             "M" => {
-                let class = class_of(name).ok_or("Pick an item from the list.")?;
+                let class = class_of(name).ok_or(problem!(PickOne))?;
                 let at = {
                     let l = layout(out).ok_or(GONE)?;
                     let (_, list) = l.bag(out).ok_or(GONE)?;
@@ -423,7 +423,7 @@ fn rebuild(out: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), Strin
                 };
                 out[at..at + class.len()].copy_from_slice(class.as_bytes());
             }
-            "N" if name != EMPTY => add.push(class_of(name).ok_or("Pick an item from the list.")?),
+            "N" if name != EMPTY => add.push(class_of(name).ok_or(problem!(PickOne))?),
             "B" if name == LEARNED => learn.push(rest.parse::<u64>().map_err(|_| GONE)?),
             _ => {}
         }

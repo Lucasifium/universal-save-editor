@@ -105,9 +105,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This is not a Shadow Warrior save.".into());
+        return Err(problem!(OtherFile, "This is not a Shadow Warrior save").into());
     }
-    let s = read(d).ok_or("The player was not found in this save.")?;
+    let s = read(d).ok_or(problem!(NoPlayer, "The player was not found in this save"))?;
     let inner = inner(&s);
     let open = |i: usize| s.blocks.get(i).and_then(|&(at, len)| unpack(&d[at..at + len])).unwrap_or_default();
     let short = |at: usize| i64::from(i16::from_le_bytes([inner[at], inner[at + 1]]));

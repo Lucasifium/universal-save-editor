@@ -127,7 +127,7 @@ fn find(d: &[u8]) -> Result<Player, String> {
         let has = |n: &str| l.iter().any(|(name, _)| name == n);
         (has("MedKit") && has("HealthMax")).then_some((i + 1 + 2 * l.len(), l))
     });
-    let (at, gear) = gears.next().ok_or("This save has no player in it.")?;
+    let (at, gear) = gears.next().ok_or(problem!(NoPlayer, "This save has no player in it"))?;
     if gears.next().is_some() {
         return Err("This save has more than one player in it.".into());
     }

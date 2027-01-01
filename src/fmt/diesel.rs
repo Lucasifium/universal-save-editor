@@ -164,7 +164,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "This save has a layout that is not known yet.".into())
+    read(d).ok_or_else(|| problem!(Layout, "This save has a layout that is not known yet").into())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

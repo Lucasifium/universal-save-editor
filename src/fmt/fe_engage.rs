@@ -624,7 +624,7 @@ fn first_weapons(c: &Class) -> u32 {
 /// keeps the levels gained so far, takes the class's weapons and gives up the old class's skill.
 fn change_class(d: &mut [u8], u: &Unit, new: u32, difficulty: u8) -> Result<(), String> {
     let t = tables();
-    let c = t.classes.get(&new).ok_or("not a class of the game")?;
+    let c = t.classes.get(&new).ok_or(problem!(OtherFile, "not a class of the game"))?;
     let old = t.classes.get(&u.class);
     let level = d[u.level];
     let start = if c.max >= 40 && old.is_some_and(|o| o.advanced || (o.max >= 40 && level >= 21)) { 21 } else { 1 };
@@ -653,7 +653,7 @@ fn item_record(d: &[u8], old: &Carried, name: &str, uses: Option<u32>, forge: Op
         out.push(0);
         return Ok(out);
     }
-    let id = item_named(name).ok_or("pick an item from the list")?;
+    let id = item_named(name).ok_or(problem!(PickOne))?;
     let item = &tables().items[&id];
     out.push(1);
     out.extend(SOME.to_le_bytes());
@@ -678,7 +678,7 @@ fn equip(pool: &mut Vec<Learnt>, slots: &mut [Option<Learnt>], slot: usize, name
         return Ok(());
     }
     let t = tables();
-    let id = skill_named(name).ok_or("pick a skill from the list")?;
+    let id = skill_named(name).ok_or(problem!(PickOne))?;
     let new = &t.skills[&id];
     let same = |s: &Learnt| s.id == id || t.skills.get(&s.id).is_some_and(|o| new.family != 0 && o.family == new.family);
     if pool.iter().any(|s| same(s) && t.skills[&s.id].tier > new.tier) {
@@ -701,15 +701,15 @@ fn equip(pool: &mut Vec<Learnt>, slots: &mut [Option<Learnt>], slot: usize, name
 /// `t` a convoy slot, `u` and `f` before one of those the uses and forge level of the item there,
 /// `q` a count the save has no variable for yet, `r` a support rank and `b` a bond level.
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let save = read(d).ok_or("the save can't be read back")?;
+    let save = read(d).ok_or(problem!(Reread, "the save can't be read back"))?;
     let part = |t: &str, i: usize| -> usize { t[1..].split(':').nth(i).and_then(|n| n.parse().ok()).unwrap_or(usize::MAX) };
     let of = |c: u8| chosen.iter().filter(move |(t, _)| t.as_bytes().first() == Some(&c));
-    let unit = |t: &str| save.units.get(part(t, 0)).ok_or("there is no such unit");
-    let whole = |v: &str| v.parse::<u32>().map_err(|_| "this must be a whole number");
+    let unit = |t: &str| save.units.get(part(t, 0)).ok_or(problem!(NotInGame, "there is no such unit"));
+    let whole = |v: &str| v.parse::<u32>().map_err(|_| problem!(Whole));
     let mut pieces: Vec<(Range<usize>, Vec<u8>)> = vec![];
     for (tag, name) in of(b'c') {
         let u = unit(tag)?;
-        let (new, _) = classes_for(u).into_iter().find(|(_, c)| c.name == name).ok_or("pick a class from the list")?;
+        let (new, _) = classes_for(u).into_iter().find(|(_, c)| c.name == name).ok_or(problem!(PickOne))?;
         let difficulty = d[save.player.settings + 6];
         change_class(d, u, new, difficulty)?;
         pieces.push((u.class_skill.clone(), vec![0]));
@@ -728,7 +728,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     }
     for (tag, n) in of(b'v') {
         let (u, i) = (unit(tag)?, part(tag, 1).min(STATS.len() - 1));
-        let (c, p) = (tables().classes.get(&le32_or_0(d, u.class_at)).ok_or("not a class of the game")?, &tables().persons[&u.person]);
+        let (c, p) = (tables().classes.get(&le32_or_0(d, u.class_at)).ok_or(problem!(OtherFile, "not a class of the game"))?, &tables().persons[&u.person]);
         d[u.stats + i] = (i64::from(whole(n)?).min(stat_limit(c, p, i, 0)) - c.base[i]).max(0) as u8;
     }
     let slot = |t: &str| -> Result<&Carried, String> {
@@ -762,7 +762,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let mut added = vec![];
     let mut new = 0;
     for (tag, n) in of(b'q') {
-        let (id, ..) = tables().counted.get(part(tag, 0)).ok_or("there is no such item")?;
+        let (id, ..) = tables().counted.get(part(tag, 0)).ok_or(problem!(NotInGame, "there is no such item"))?;
         let key: Vec<u8> = variable(id).encode_utf16().flat_map(u16::to_le_bytes).collect();
         added.extend((key.len() as u32).to_le_bytes());
         added.extend(key);
@@ -781,7 +781,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
         set_bond(d, part(tag, 0), part(tag, 1), whole(level)?);
     }
     for (tag, name) in of(b'r') {
-        let rank = RANKS.iter().position(|r| r == name).ok_or("pick a rank from the list")?;
+        let rank = RANKS.iter().position(|r| r == name).ok_or(problem!(PickOne))?;
         let at = part(tag, 0);
         d[at] = rank as u8;
         d[at + 1] = if rank == 0 { 0 } else { part(tag, rank) as u8 };
@@ -853,9 +853,9 @@ fn item_row(b: &mut Builder, d: &[u8], row: &[&str; 2], c: &Carried, choices: &C
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Fire Emblem Engage save".into());
+        return Err(problem!(OtherFile, "not a Fire Emblem Engage save").into());
     }
-    let save = read(d).ok_or("not a layout of the game that is known")?;
+    let save = read(d).ok_or(problem!(OtherFile, "not a layout of the game that is known"))?;
     let t = tables();
     let p = &save.player;
     let person = |h: u32| t.persons.get(&h).map_or_else(|| format!("{h:08X}"), |p| p.name.to_string());

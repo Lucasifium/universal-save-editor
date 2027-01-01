@@ -74,7 +74,7 @@ const RANKS: [&str; 8] = ["G", "F", "E", "D", "C", "B", "A", "S"];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a The Bouncer save".into());
+        return Err(problem!(OtherFile, "not a The Bouncer save").into());
     }
     let mut b = Builder::new(d);
     let fighters = opts(&FIGHTERS.iter().enumerate().map(|(i, n)| (*n, i as u64)).collect::<Vec<_>>());

@@ -47,7 +47,7 @@ impl Backend for C2arBackend {
 
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) {
-            return Err("values can't contain line breaks".into());
+            return Err(problem!(Letters, "values can't contain line breaks").into());
         }
         Ok(())
     }
@@ -63,13 +63,13 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a C2AR container".into());
+        return Err(problem!(OtherFile, "not a C2AR container").into());
     }
     let mut pos = HEAD;
     let mut entries = Vec::new();
     while pos < d.len() {
-        let n = u32::from_le_bytes(d.get(pos..pos + 4).ok_or("cut off")?.try_into().unwrap()) as usize;
-        entries.push(d.get(pos + 4..pos + 4 + n).ok_or("entry runs past the file")?.to_vec());
+        let n = u32::from_le_bytes(d.get(pos..pos + 4).ok_or(problem!(CutOff))?.try_into().unwrap()) as usize;
+        entries.push(d.get(pos + 4..pos + 4 + n).ok_or(problem!(CutOff, "entry runs past the file"))?.to_vec());
         pos += 4 + n;
     }
     let mut root = Map::new();
@@ -144,7 +144,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if leaves.is_empty() {
-        return Err("no values".into());
+        return Err(problem!(Missing, "no values").into());
     }
     let backend = C2arBackend { head: d[..HEAD].to_vec(), entries, leaves };
     Ok(TreeDoc::new(Value::Object(root), editable, "King Arthur save (C2AR)", Box::new(backend)))

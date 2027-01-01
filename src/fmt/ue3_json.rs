@@ -51,7 +51,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (kind, at) = find(d).ok_or("not a save of this game")?;
+    let (kind, at) = find(d).ok_or(problem!(OtherFile, "not a save of this game"))?;
     let raw = &d[at];
     let mut t = TextValues::new(raw);
     t.inside(d, put);

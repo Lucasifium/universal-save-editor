@@ -257,7 +257,7 @@ fn color(bit: u8) -> Option<&'static str> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    view(d).ok_or_else(|| "This is not a Heroes of Might and Magic II (fheroes2) save.".into())
+    view(d).ok_or_else(|| problem!(OtherFile, "This is not a Heroes of Might and Magic II (fheroes2) save").into())
 }
 
 fn view(d: &[u8]) -> Option<TreeDoc> {

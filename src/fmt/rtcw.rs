@@ -162,7 +162,7 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = open(d).ok_or("The player was not found in this Return to Castle Wolfenstein save.")?;
+    let save = open(d).ok_or(problem!(NoPlayer, "The player was not found in this Return to Castle Wolfenstein save"))?;
     let inner = &save.client.1;
     let now = |at: usize| size_at(inner, at).unwrap_or_default() as i64;
     let mut b = Builder::new(inner);

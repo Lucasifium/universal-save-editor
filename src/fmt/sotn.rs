@@ -28,7 +28,7 @@ fn names(list: &[(u8, u8, &str)], kind: u8, extra: &[(&str, u64)]) -> Vec<(Strin
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Symphony of the Night save".into());
+        return Err(problem!(OtherFile, "not a Symphony of the Night save").into());
     }
     let s = extra_frames(d) * 0x80;
     let mut b = Builder::new(d);

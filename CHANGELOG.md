@@ -4,6 +4,8 @@
 
 - Quick action buttons use the same words from screen to screen (Unlock all, Max all, Fill all), and counts in headings are written the same way.
 - Game descriptions say what you can change and leave out how the save is stored.
+- Error messages are now in your language. They say what you can do next, and what the editor found wrong in the file follows under "Details".
+- A save packed with a game's own compression library, such as one from Atomic Heart or Palworld, no longer opens as raw bytes when that library isn't found. The editor says which file is missing and where your games keep it, and lets you choose it. Final Fantasy XVI saves without the game, and Animal Crossing: New Horizons saves without their header file, work the same way.
 - The buttons have the same icons on Windows, Linux, macOS, Android and in the browser. Before, only Windows had them.
 - The toolbar stays on one line in a small window: Save manager and Close save move into a menu, and a long file name is shortened in the middle.
 - New High contrast theme, in Preferences and the View menu.

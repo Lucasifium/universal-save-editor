@@ -112,7 +112,7 @@ fn unpack_dezp_at(d: &[u8], table: usize) -> Option<(Dezp, Vec<u8>)> {
 pub fn pack_dezp(z: &Dezp, data: &[u8]) -> Result<Vec<u8>, String> {
     let total: usize = z.sections.iter().flat_map(|(_, b)| b).sum();
     if total != data.len() {
-        return Err("this save's data can't change size".into());
+        return Err(problem!(SameSize, "this save's data can't change size").into());
     }
     let mut table = b"DEZP".to_vec();
     table.extend(&z.prefix);
@@ -194,7 +194,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not Metro player data".into());
+        return Err(problem!(OtherFile, "not Metro player data").into());
     }
     let mut b = Builder::new(d);
     let mut any = false;
@@ -231,7 +231,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         p = k + 19;
     }
     if !any {
-        return Err("no inventory found".into());
+        return Err(problem!(Missing, "no inventory found").into());
     }
     // Which game: the level path at the start of the file names it.
     let game = match d.get(4..9) {

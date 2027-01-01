@@ -66,7 +66,7 @@ impl Layout {
     }
 
     pub fn parse(&self, file: &[u8]) -> Result<TreeDoc, String> {
-        let Open { data, base, big_endian, without } = (self.open)(file).ok_or("not a save of this game")?;
+        let Open { data, base, big_endian, without } = (self.open)(file).ok_or(problem!(OtherFile, "not a save of this game"))?;
         let d = &data[..];
         let mut b = Builder::new(d);
         if let Some(put) = self.put {
@@ -103,7 +103,7 @@ impl Layout {
                 let f: Vec<&str> = line.split('|').collect();
                 let place = f.get(1).copied().unwrap_or("");
                 let (Some(&path), Some(at), Some(ty)) = (f.first(), hex(Some(place.trim_start_matches('='))), f.get(2)) else {
-                    return Err(format!("bad layout line: {line}"));
+                    return Err(problem!(Layout, fmt "bad layout line: {line}"));
                 };
                 if without.contains(&path) {
                     continue;
@@ -132,7 +132,7 @@ impl Layout {
             }
         }
         if any_group && in_use.is_empty() {
-            return Err("no slot of this save is in use".into());
+            return Err(problem!(Missing, "no slot of this save is in use").into());
         }
         let doc = b.finish(self.kind, self.checksum.clone());
         Ok(if self.note.is_empty() { doc.with_note(crate::i18n::tx("Close the emulator first.")) } else { doc.with_note(self.note) })
@@ -178,7 +178,7 @@ impl<'a> Run<'a> {
 }
 
 fn spot(base: isize, at: usize) -> Result<usize, String> {
-    base.checked_add_unsigned(at).and_then(|x| usize::try_from(x).ok()).ok_or_else(|| "bad layout offset".to_string())
+    base.checked_add_unsigned(at).and_then(|x| usize::try_from(x).ok()).ok_or_else(|| problem!(Layout, "bad layout offset").to_string())
 }
 
 pub(super) fn hex(s: Option<&str>) -> Option<usize> {

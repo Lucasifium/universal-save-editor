@@ -15,7 +15,7 @@ pub fn offer(b: &mut Builder, item: &str, have: bool, tag: String) {
 /// entry an item has in the list from the tag it was offered with.
 pub fn apply<T: PartialEq>(bag: &mut Vec<T>, picks: &[(std::sync::Arc<str>, String)], id: impl Fn(&str) -> Option<T>) -> Result<(), String> {
     for (tag, place) in picks {
-        let item = id(tag).ok_or("this item is not known")?;
+        let item = id(tag).ok_or(problem!(Layout, "this item is not known"))?;
         bag.retain(|have| *have != item);
         if place == CARRIED {
             bag.push(item);

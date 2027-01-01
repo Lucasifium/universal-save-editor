@@ -123,7 +123,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (g, plain, _) = open(d).ok_or("not a Pokémon Stadium save")?;
+    let (g, plain, _) = open(d).ok_or(problem!(OtherFile, "not a Pokémon Stadium save"))?;
     let mut b = Builder::new(&plain);
     b.inside(d, put);
     b.big_endian = true;

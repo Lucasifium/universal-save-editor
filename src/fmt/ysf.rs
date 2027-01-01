@@ -34,15 +34,15 @@ pub fn looks(d: &[u8]) -> bool {
 /// The plain save, or why it can't be read.
 fn unpack(d: &[u8]) -> Result<Vec<u8>, String> {
     if !looks(d) {
-        return Err("not a Ys: The Oath in Felghana save".into());
+        return Err(problem!(OtherFile, "not a Ys: The Oath in Felghana save").into());
     }
     if crc32(&d[B1..B1 + 0x30]) != le32(d, 0xC) {
-        return Err("the first block's checksum is wrong".into());
+        return Err(problem!(Checksum, "the first block's checksum is wrong").into());
     }
     let mut p = d.to_vec();
     nacci(&mut p[B1..B1 + B1_LEN], le32(d, 0x10), false);
     if crc32(&d[B2..]) != le32(&p, 0xB0) {
-        return Err("the second block's checksum is wrong".into());
+        return Err(problem!(Checksum, "the second block's checksum is wrong").into());
     }
     let seed2 = le32(&p, 0xAC);
     nacci(&mut p[B2..], seed2, false);
@@ -110,7 +110,7 @@ fn current_level(p: &[u8]) -> Option<usize> {
 fn post(p: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, name) in chosen {
         if &**tag == "difficulty" {
-            let l = LEVELS.iter().position(|n| n == name).ok_or("pick a difficulty from the list")?;
+            let l = LEVELS.iter().position(|n| n == name).ok_or(problem!(PickOne))?;
             set_level(p, l);
         }
     }

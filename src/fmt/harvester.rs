@@ -102,7 +102,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.tick(&["Items", &unique(&mut seen, &label(name)), "Carried"], flag, Kind::U8, 0);
     }
     if b.is_empty() {
-        return Err("no carried items in this save".into());
+        return Err(problem!(Missing, "no carried items in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

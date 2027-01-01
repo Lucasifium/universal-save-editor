@@ -58,8 +58,8 @@ fn supplies(d: &[u8]) -> Option<Vec<(&str, usize)>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let hero = Tank::new(d, MAGIC).and_then(|t| t.get(HERO)).filter(|h| h.len() < 1 << 20).ok_or("This Space Siege save can't be unpacked.")?;
-    let found = supplies(&hero).ok_or("The supplies in this Space Siege save can't be read.")?;
+    let hero = Tank::new(d, MAGIC).and_then(|t| t.get(HERO)).filter(|h| h.len() < 1 << 20).ok_or(problem!(Unpack, "This Space Siege save can't be unpacked"))?;
+    let found = supplies(&hero).ok_or(problem!(Damaged, "The supplies in this Space Siege save can't be read"))?;
     let mut b = Builder::new(&hero);
     b.inside(d, pack);
     for (name, label) in SUPPLIES {

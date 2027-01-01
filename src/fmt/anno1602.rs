@@ -71,11 +71,11 @@ fn text(d: &[u8]) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = blocks(d).ok_or("This Anno 1602 save is damaged.")?;
+    let all = blocks(d).ok_or(problem!(Damaged, "This Anno 1602 save is damaged"))?;
     let find = |name: &str| all.iter().find(|b| b.0 == name.as_bytes()).map(|b| b.1.clone()).unwrap_or(0..0);
     let (players, cities, stores, total) = (find("PLAYER4"), find("STADT4"), find("KONTOR2"), find("WIFF"));
     if players.len() < PLAYERS * PLAYER || total.len() != 4 || d[players.start + 4] != HUMAN {
-        return Err("This Anno 1602 save has no player.".into());
+        return Err(problem!(NoPlayer, "This Anno 1602 save has no player").into());
     }
     let player = |n: usize| players.start + n * PLAYER;
     let mut b = Builder::new(d);
@@ -88,7 +88,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let store = stores.start + n * STORE;
         // The store names the island and the city it belongs to.
         if store + STORE > stores.end || d[store] != city[0] || d[store + 3] & 15 != city[1] {
-            return Err("This Anno 1602 save is laid out in a way this program doesn't know.".into());
+            return Err(problem!(Layout, "This Anno 1602 save is laid out in a way this program doesn't know").into());
         }
         let name = unique(&mut seen, &text(&city[0x87..]));
         let living: u32 = (0..5).filter_map(|i| u32_at(city, 0x5C + 4 * i)).fold(0, u32::saturating_add);

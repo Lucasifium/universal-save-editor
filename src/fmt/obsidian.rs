@@ -27,10 +27,10 @@ impl Backend for Back {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (id, v) in changes {
-            let Value::Number(n) = v else { return Err("this value can't be written".into()) };
+            let Value::Number(n) = v else { return Err(problem!(Repack).into()) };
             let text = match n.as_i64() {
                 Some(i) => i.to_string(),
-                None => return Err("this value must be a whole number".into()),
+                None => return Err(problem!(Whole).into()),
             };
             for &(s, e) in &self.leaves[*id].spans {
                 p.add(s, e, text.clone().into_bytes());
@@ -67,7 +67,7 @@ fn num_text(s: &str) -> Option<i64> {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !looks(text) {
-        return Err("not an Obsidian save".into());
+        return Err(problem!(OtherFile, "not an Obsidian save").into());
     }
     let mut leaves: Vec<Leaf> = vec![];
     let mut editable: HashMap<String, usize> = HashMap::new();
@@ -146,7 +146,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         }
     }
     if party.is_empty() {
-        return Err("no party data found".into());
+        return Err(problem!(Missing, "no party data found").into());
     }
     let list: Vec<Value> = chars
         .into_iter()

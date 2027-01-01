@@ -73,7 +73,7 @@ pub fn es3_decrypt_any(data: &[u8], password: Option<&str>, accept: fn(&[u8]) ->
 
 pub fn es3_encrypt(plain: &[u8], password: &str, iv: &[u8]) -> Result<Vec<u8>, String> {
     let key = es3_key(password, iv);
-    let iv16: [u8; 16] = iv.try_into().map_err(|_| "bad IV")?;
+    let iv16: [u8; 16] = iv.try_into().map_err(|_| problem!(Decrypt, "bad IV"))?;
     let body = cbc::Encryptor::<aes::Aes128>::new(&key.into(), &iv16.into()).encrypt_padded_vec_mut::<Pkcs7>(plain);
     Ok([iv, &body].concat())
 }
@@ -141,7 +141,7 @@ pub fn godot_encrypt(plain: &[u8], info: &GodotEnc) -> Result<Vec<u8>, String> {
     match &info.iv {
         Some(iv) => {
             out.extend_from_slice(iv);
-            let iv16: [u8; 16] = iv.as_slice().try_into().map_err(|_| "bad IV")?;
+            let iv16: [u8; 16] = iv.as_slice().try_into().map_err(|_| problem!(Decrypt, "bad IV"))?;
             cfb_mode::Encryptor::<aes::Aes256>::new(&key.into(), &iv16.into()).encrypt(&mut buf);
         }
         None => {

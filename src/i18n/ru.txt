@@ -49420,9 +49420,6 @@ This is a Torchlight II character from an older version of the game (format 0x40
 Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
 = Hogwarts Legacy: база данных игры открыта здесь (золото, опыт, очки талантов, инвентарь); она записывается обратно в том виде, в каком была, без сжатия.
 
-Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
-= Hogwarts Legacy хранит золото, опыт и инвентарь в сжатой базе данных.
-
 Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
 = Hogwarts Legacy: база данных игры распакована здесь (золото, опыт, очки талантов, инвентарь); при сохранении она запаковывается обратно через Oodle.
 
@@ -86672,3 +86669,204 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Открыть все: {0}
+
+this must be a number
+= здесь должно быть число
+
+this must be a whole number
+= здесь должно быть целое число
+
+this must be a number from {0} to {1}
+= здесь должно быть число от {0} до {1}
+
+this must be a whole number from {0} to {1}
+= здесь должно быть целое число от {0} до {1}
+
+this can be {0} at most
+= здесь может быть не больше {0}
+
+this must be {0} or more
+= здесь должно быть не меньше {0}
+
+this number is outside what the save can hold
+= это число выходит за пределы того, что может хранить сохранение
+
+this must be text
+= здесь должен быть текст
+
+this text is too long for the save
+= этот текст слишком длинный для сохранения
+
+a name can have {0} letters at most
+= в имени может быть не больше {0} букв
+
+this text has letters or signs the save can't hold
+= в этом тексте есть буквы или знаки, которые сохранение не может хранить
+
+this can't be left empty
+= это нельзя оставить пустым
+
+this can only be on or off
+= здесь может быть только «вкл.» или «выкл.»
+
+pick one from the list
+= выберите что-то из списка
+
+the editor knows nothing by that name in this game. Pick one from the list
+= редактор не знает в этой игре ничего с таким названием. Выберите что-то из списка
+
+this value can't be changed here
+= это значение здесь нельзя изменить
+
+this value has to stay the same kind of value
+= это значение должно остаться того же вида
+
+this is in use. Take it off or put it away in the game first
+= это используется. Сначала снимите или уберите это в игре
+
+this is already there. Change that one instead
+= это уже есть. Измените то, что есть
+
+this can't be added to this save
+= это нельзя добавить в это сохранение
+
+this can't be removed here
+= это нельзя убрать здесь
+
+this doesn't go in that place
+= это туда не подходит
+
+there is no room for this. Make some room in the game first
+= для этого нет места. Сначала освободите место в игре
+
+this part of the save can't grow or shrink
+= эта часть сохранения не может стать больше или меньше
+
+the editor can't find where this value goes in the save. Open the file again and try once more
+= редактор не находит, где это значение в сохранении. Откройте файл снова и попробуйте ещё раз
+
+the changed save no longer fits in its file. Try a smaller change
+= изменённое сохранение больше не помещается в свой файл. Попробуйте изменить меньше
+
+the changed save didn't read back properly, so it wasn't used. Undo the last change and try again
+= изменённое сохранение не прочиталось обратно как надо, поэтому оно не использовано. Отмените последнее изменение и попробуйте снова
+
+the changed save couldn't be packed again
+= изменённое сохранение не удалось упаковать снова
+
+the save can't be packed again without the compression library from one of your games
+= сохранение нельзя упаковать снова без библиотеки сжатия из одной из ваших игр
+
+the text isn't valid JSON
+= текст не является правильным JSON
+
+the save changed while it was open. Open it again
+= сохранение изменилось, пока было открыто. Откройте его снова
+
+this save is cut short or damaged. A backup or another slot may still open
+= это сохранение обрезано или повреждено. Резервная копия или другой слот ещё могут открыться
+
+part of this save can't be read. A backup or another slot may still open
+= часть этого сохранения не читается. Резервная копия или другой слот ещё могут открыться
+
+this save's checksum is wrong, so it may be damaged. A backup or another slot may still open
+= контрольная сумма этого сохранения неверна, возможно, оно повреждено. Резервная копия или другой слот ещё могут открыться
+
+this isn't the kind of save it looked like. Check that you picked the right file
+= это не тот вид сохранения, на который оно похоже. Проверьте, тот ли файл вы выбрали
+
+this save is from a version of the game the editor doesn't know
+= это сохранение из версии игры, которую редактор не знает
+
+this save is laid out in a way the editor doesn't know
+= это сохранение устроено так, как редактор не знает
+
+this save needs the compression library from one of your games
+= этому сохранению нужна библиотека сжатия из одной из ваших игр
+
+the packed data in this save can't be unpacked. A backup or another slot may still open
+= упакованные данные этого сохранения не распаковываются. Резервная копия или другой слот ещё могут открыться
+
+this save couldn't be decrypted. Open it from its own folder, under the name the game gave it
+= это сохранение не удалось расшифровать. Откройте его из его собственной папки, под именем, которое дала ему игра
+
+some of the text in this save can't be read
+= часть текста в этом сохранении не читается
+
+no player was found in this save. Play a little further, save and open it again
+= в этом сохранении не найден игрок. Поиграйте ещё немного, сохранитесь и откройте его снова
+
+something the editor looks for isn't in this save. A save from later in the game may have it
+= в этом сохранении нет чего-то, что ищет редактор. Возможно, оно есть в более позднем сохранении
+
+there is nothing to change in this save yet. A save from later in the game may have more
+= в этом сохранении пока нечего менять. В более позднем сохранении может быть больше
+
+this save is too big to open here
+= это сохранение слишком велико, чтобы открыть его здесь
+
+Details: {0}
+= Подробности: {0}
+
+This file couldn't be read as a {0} save.
+= Этот файл не удалось прочитать как сохранение {0}.
+
+This file couldn't be read as a {0} save. It may be damaged, be something else the game keeps there, or come from a version of the game the editor doesn't know. Value search can still find a number you know.
+= Этот файл не удалось прочитать как сохранение {0}. Возможно, он повреждён, это что-то другое, что игра там хранит, или он из версии игры, которую редактор не знает. Поиск значений всё равно может найти известное вам число.
+
+This save needs a file from one of your games
+= Этому сохранению нужен файл из одной из ваших игр
+
+The save is packed with a compression library that this program doesn't include, and no copy was found on this computer.
+= Сохранение упаковано библиотекой сжатия, которой нет в этой программе, и на этом компьютере её копия не найдена.
+
+Many games install it in their own folder or in one below it. The file is called {0}, and the number in the name can be different. Choose the copy from a game you have installed.
+= Многие игры ставят её в свою папку или в одну из вложенных. Файл называется {0}, число в имени может быть другим. Выберите копию из установленной у вас игры.
+
+The save hasn't been changed.
+= Сохранение не изменено.
+
+Choose the file
+= Выбрать файл
+
+Choose the file…
+= Выбрать файл…
+
+Open in the value editor anyway
+= Всё равно открыть в редакторе значений
+
+Shows the file's bytes as they are. What is packed inside can't be read there.
+= Показывает байты файла как есть. То, что упаковано внутри, там не прочитать.
+
+This save needs {0}
+= Этому сохранению нужен {0}
+
+The game writes {0} together with this save and can't open one without the other. It isn't beside the save, or it belongs to another one.
+= Игра пишет {0} вместе с этим сохранением и не может открыть одно без другого. Файла нет рядом с сохранением, или он от другого сохранения.
+
+You find {0} in the folder this save came from. Copy it from there as well, then choose it here.
+= {0} лежит в папке, откуда взято это сохранение. Скопируйте и его оттуда, а затем выберите здесь.
+
+That isn't the compression library. Its name has to start like the one shown.
+= Это не библиотека сжатия. Её имя должно начинаться так же, как показанное.
+
+That library can't be used on this computer. Pick the copy from another game.
+= Эту библиотеку нельзя использовать на этом компьютере. Выберите копию из другой игры.
+
+{0} doesn't open this save. Pick the {1} that was in the same folder as the save.
+= {0} не открывает это сохранение. Выберите {1} из той же папки, где было сохранение.
+
+That library can't unpack this save. Pick the copy from another game.
+= Эта библиотека не может распаковать это сохранение. Выберите копию из другой игры.
+
+This save is packed with data that is part of the game, and the game wasn't found on this computer. Open the save on the computer the game is installed on.
+= Это сохранение упаковано с помощью данных, которые входят в игру, а игра на этом компьютере не найдена. Откройте сохранение на компьютере, где установлена игра.
+
+The save is packed with data that is part of the game, and the game wasn't found on this computer.
+= Сохранение упаковано с помощью данных, которые входят в игру, а игра на этом компьютере не найдена.
+
+If the game is installed, choose {0} in its folder. The file is only read, never changed.
+= Если игра установлена, выберите {0} в её папке. Файл только читается и никогда не изменяется.
+
+{0} doesn't open this save. Pick {1} from the folder of the game that wrote it.
+= {0} не открывает это сохранение. Выберите {1} в папке игры, которая его записала.

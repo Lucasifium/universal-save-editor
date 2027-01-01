@@ -1,0 +1,481 @@
+0 to 5
+A Pokémon knows one to four moves
+A Pokémon needs at least one move
+A blueprint is known once
+A chip of this level takes at least {low}.
+A gear level didn't reach its item code
+A material count is a whole number from 0 to 100000
+A nickname has 1 to 10 letters
+A second job needs a first one.
+A text index is out of range
+A value can't contain a space or a line break
+All 200 places for weapons and armor are taken. Sell something in the game first.
+An item can't be turned into another one here
+Ashes of War can't be changed on this save
+At this level the materia holds up to {room} AP
+B.J. carries no ammunition in this save.
+B.J. carries nothing in this save.
+CDATA text can't contain \"]]>\"
+Enter a number that isn't negative
+Fill the first empty slot
+Fill the skill slot before this one first
+Gold and influence are whole numbers
+Hyper Training needs level {level}
+In the pocket \u{201C}{}\u{201D}, slot {s} is empty but the one after it isn't. Pick an item for it first.
+Inventory slot {slot}: that stack or quality doesn't fit the item picked for it.
+It can only be cleared (0)
+LZF back-reference before the start of the data
+LZO: {e:?}
+Mad Max scrap must be a number
+Must be 0 to 255
+Must be at least {m}: that many items are in it
+Neither money nor heroes in this save.
+Neither the company nor a mercenary was found.
+No unit of this campaign has fought yet. Open a save from after a mission.
+Not a Borderlands 4 item code (@Ug…)
+Not an item the vacpack can hold
+Only the last Persona can be removed. Swap this one for another instead
+Only the last skill can be removed
+Perk points can't be below 0
+Perk points: at most {} (the perk decks take {max} in all)
+Perk points: too large
+Pick a Persona for this slot first
+Pick a chip first.
+Potion Craft save: {e}
+Terraria names can be at most 20 characters
+The Dead Island save this was opened from is not valid
+The Mad Max save this was opened from is not valid
+The PAYDAY 2 save this was opened from is not valid
+The backpack has {room} free slots
+The bounties of all cars together can be 2,147,483,647 at most.
+The game doesn't have that move
+The game may still need this item, so it has to stay in the bag
+The game never gives this relic that effect alongside the others it has
+The inventory doesn't have room for that many items.
+The item type goes with its place: change the count instead
+The save is no longer a JSON object
+The save must stay one JSON object
+The two jobs must differ.
+There is room for {most}
+This Forgive Me Father file does not hold the player. Open the one that ends in _Player.sav.
+This Ninja Gaiden save doesn't fit its own menu line.
+This Persona is already in another slot
+This Pokémon can't have that Ability
+This Resident Evil 4 save doesn't have the size it should.
+This can't be worn with what is in the other hand.
+This item is in the ring menu, so at least one has to stay
+This relic doesn't come in that colour, or a vessel slot it is in doesn't take it
+This save doesn't say how much ego Duke has.
+This save has more than one player in it.
+This save holds a counter twice, so changes are not safe.
+This save keeps its items in another order
+This save was made before the player has anything. Open one from a later level.
+This value can't be negative
+This value is a number
+This value must be one letter
+Two values share a place in the file
+\"fields\" is empty
+\"match\" needs a size, magic bytes or extensions, so the template doesn't claim every file
+\"max_size\" must be a number
+\"min_size\" must be a number
+\"size\" must be a number
+\"{s}\" has a character this save can't hold (only Latin letters and signs)
+\u{201C}{name}\u{201D} can't be put in {}
+\u{201C}{name}\u{201D} is already memorised \u{2014} pick another spell
+\u{201C}{name}\u{201D} is in both tear slots \u{2014} pick another
+\u{201C}{name}\u{201D} is in two equipment slots
+\u{201C}{name}\u{201D} isn't among the items
+\u{201C}{s}\u{201D} isn't one of the choices
+a Lua table can't hold this value
+a MessagePack type this save doesn't use
+a Planet Crafter save has at least nine sections
+a PlayStation save is made of whole 8 KB blocks
+a Pokémon's EVs can add up to {MOST_EVS} at most
+a Pokémon's moves have no gaps between them
+a Split Fiction save holds only text, numbers and true/false values
+a Split Fiction save is one JSON object
+a backslash can't stand at the end or before a quote
+a block was read past its end
+a body's size is 1 to 50
+a character has at most {MOST_PERSONALITY} personality traits here
+a character needs at least one trait
+a count that doesn't fit at {}
+a field before any table
+a gear code doesn't have the right length
+a gear code isn't a Borderlands 3 item this editor can read (check that it's complete)
+a gear code isn't from this game
+a key isn't text
+a key was expected
+a line without a name
+a line without a value
+a list in the character is too long
+a list in the character's record could not be changed
+a negative number at {}
+a new body can't be of class {class}
+a new game without anything to change yet
+a new system can't sit on top of another
+a new system has to be in the galaxy
+a number array has a bad size
+a number array is too long
+a number was expected
+a property has a negative size
+a relic effect isn't one the game has
+a relic was given effects the game never puts together, so the save wasn't written
+a relic's new colour doesn't fit a vessel slot it is in, so the save wasn't written
+a resource for another kind of processor
+a shard without its rank or grade
+a size in the save is negative
+a size is too long
+a stack holds a whole number from 1
+a stack of {n} troops can't have {w} wounded
+a stack of {} holds {}
+a string index is out of range
+a string is not text
+a string lies before the string table
+a system can't have a hyperlane to itself
+a table function is used before it is defined
+a table moved
+a table without a header
+a text has a negative length
+a text has an unknown encoding
+a type refers to one not yet named
+a value is used as a table
+a value moved
+a value of unknown type at {}
+a value outside any node
+a value type this save doesn't use ({t})
+a value was expected
+a value without its name
+a vessel slot holds a relic this character doesn't have
+a vessel was given a relic that doesn't fit its slot, so the save wasn't written
+a whole number of 0 or more is needed
+a whole number was expected
+a { with no node name
+a } with no node
+add at most {MAX_ADD} pieces at a time
+add at most {} pieces at a time
+an array doesn't end where it should
+an array has a bad length
+an edit would change more than its own value
+an id is too long
+an inventory entry is stored in an unknown way
+an inventory version comes before the one it changes
+an item can't be copied
+an item id looks like minecraft:diamond
+an item is gone
+an item isn't stored as expected
+an object without a name
+an orbit is more than 0 and at most 1000
+another base has this name
+array too long
+array without element type
+at most 20 new deposits at a time
+at most 50 new systems at a time
+at most one decimal place
+at most two decimal places
+at most {MAX_ADDED} codes at once
+attribute value must be quoted
+backpack slot {}: that stack or quality doesn't fit the item picked for it
+block {id}: read to {}, expected {end}
+body {id} is listed twice
+body {id} isn't in this system
+body {p} can't take a moon
+can only be set to 0
+can't be patched in place
+chest names can be at most 20 characters
+choose Boy or Girl
+choose Male or Female
+choose a weapon for this slot first
+couldn't remove {drop} of the {gid} items
+couldn't write the CBOR document
+dict
+each \"magic\" needs \"hex\" bytes, like \"53 41 56 45\"
+each \"magic\" needs an \"at\" offset
+element {eid} at {} is not read
+empty
+empty BSON document
+entry is not text
+expected [
+expected ]
+expected ] =
+field outside its struct
+field type {ty} at {:#x}
+field {n} has an empty \"path\"
+field {n} needs a \"type\"
+field {n} needs an \"at\" offset
+field {n}: unknown type \"{ty}\"
+fill the free slot before this one first
+give the game a name
+gold on no tile
+has more trucks or drivers than that size has room for; move them in the game first
+has trailers in it; move them in the game first
+incomplete trespass package
+is your headquarters and can't be sold
+items can only be added to saves from Java 1.8 or later
+level {level}
+line break in string
+list of End tags
+lower this silo's counts to 100 first
+map edit outside its world
+map edit outside the world
+map edit without a brush
+map edits are applied separately
+map edits aren't in the expected form
+mass must be above 0 and at most {MAX_MASS} kg
+must be 1 to {max} letters
+must be Locked or UNLOCKED
+must be a list of at most 256 entries
+must be a tech the character has learned
+must be an item's name
+must be one of {}
+must stay learned while it is equipped
+no \u{201C}{n}\u{201D} in this save
+no \u{201C}{}\u{201D} is free
+no bag was found in this System Shock (2023) save
+no money (Balance) in this save
+no name at {at:#x}
+no template {name}
+no-edit write differs
+none of the named values can go in a template (it holds whole numbers and f32, not text, i8, i64 or f64)
+not a Godot value
+not a Lua table
+not a bag slot
+not a count
+not a form id
+not a list
+not a record
+not a relic colour
+not a value that fits here
+not materia
+not something the party learns
+not something with a count
+not text
+nothing here has a screen
+nothing in the file
+nothing to add
+nothing to show
+odd float size
+odd map at {p:#x}
+one flask needs at least one charge
+pair
+party table out of range
+pick Aava or Marco
+pick Empty slot as the item to empty this slot
+pick Keep or Remove
+pick an item for this slot first
+pick at least one way to recognise the game's saves
+record not closed
+savedata replaced
+set the quantity to 0 instead of emptying the slot
+something follows the value
+struct as a number
+system {id} is listed twice
+system {l} is listed twice
+system {t}'s hyperlanes can't be changed
+temperature must be between absolute zero and 9,999 K
+text is needed here
+that level can't be stored
+that much damage can't be stored
+the Forspoken save lost its payload
+the Pokédex doesn't forget a Pokémon
+the agent's values aren't in this file
+the bag's record is an unexpected size
+the changed data doesn't fit its place in the save
+the character has more in it than expected
+the character's record moved
+the checksum doesn't fit
+the checksum needs an \"algorithm\"
+the checksum needs an \"at\" offset
+the checksum's \"over\" is \"{o}\"; use after, before or whole
+the company table header is not readable
+the edited save lost its header
+the edited save's item tables don't read, so nothing was added
+the editor sets at most {MAX_STACK} troops in one stack
+the entity table isn't where it's expected
+the file's checksums can't be worked out together
+the file's clusters can't be followed
+the file's tables don't fit in it
+the form id list isn't where the save says
+the game can't read the letter {c} in this kind of save
+the game can't show \u{201C}{ch}\u{201D}
+the game can't show \u{201C}{c}\u{201D}
+the game history does not fill its array
+the game history is not a byte array
+the game history is too big
+the header file is too short
+the header of the save can't be changed
+the hero carries no gold in this save
+the init function does not end
+the inventory has room for {} more items, not {}
+the inventory is stored in an unknown way
+the inventory isn't where it was
+the item list is longer than its data
+the item's enchantments aren't stored as expected
+the item's enchantments can't be stored
+the item's {key} isn't stored as expected
+the items couldn't be added to this save
+the level and experience could be in more than one place
+the list is too long
+the list of items does not fit together
+the map file is not a Source state file
+the money must be at most {MOST_MONEY}
+the name is outside this slot
+the node list isn't in the order expected
+the package changed
+the packed data is too large for this file
+the parent node doesn't exist
+the parts of this save are not where the game puts them
+the player data has more in it than expected
+the sails have holes, so this can only be set to 100, which mends them
+the save archive changed
+the save can't hold {n} exactly, the closest it can hold is {shown}
+the save doesn't end where expected
+the save doesn't hold this value
+the save got too big
+the save has more in it than expected
+the save has two inventories with resources
+the save holds two game histories
+the save holds {} twice
+the save is no longer text
+the save is not a list of slots
+the save names no map
+the save no longer starts with S@vE
+the save repeats too much text
+the save says its data is larger than any save
+the save text moved
+the save uses an unknown compressor
+the save was packed with a different dictionary
+the save's body does not fill the file
+the save's compressed data has an unexpected block header
+the save's data must stay one JSON object
+the save's header gives another body size
+the save's inventory entries differ from what was expected
+the slot is empty
+the slot {name} isn't JSON
+the slot {name} says it is larger than any save ({raw} bytes)
+the text lost its byte-order mark
+the tree does not end where the string table starts
+the two flasks share {MAX_CHARGES} charges: lower the other one first
+the two flasks share {MAX_ESTUS} uses; the other one has {other}
+the value can't be replaced
+the value isn't in this file
+the values run into the string table
+there is already a template called {}
+there is no such save
+there is no such slot
+there is no system {id}
+there is no system {l}
+there is no system {to}
+there is no system {t}
+there is no trait {t}
+this Birth by Sleep save belongs to no known character
+this Pokémon can't Gigantamax
+this Pokémon can't be shiny with that nature
+this Pokémon can't have the ability \u{201C}{s}\u{201D}
+this Pokémon doesn't have that form
+this Pokémon has one gender only
+this Pokémon's Tera Type goes with its form
+this ammunition is both carried and stored \u{2014} pick the new kind in an empty slot instead
+this change doesn't fit in the save's space for it; try a smaller change
+this character's data is too big for a PlayStation Vita save
+this chunk is too big for a region file
+this collectible could not be changed
+this file doesn't say which mission was reached
+this game doesn't have that Pokémon
+this game doesn't have that ball
+this game doesn't have that move
+this has a count
+this is not JSON
+this isn't an Estus Flask
+this item is not in the save
+this item isn't a potion
+this item's level can't be changed
+this name can be at most 12 characters long
+this name can only hold a-z, 0-9 and _
+this name isn't in the game
+this part of the save isn't a table
+this save doesn't hold what the player carries
+this save must stay {} bytes; it lives in fixed blocks of the memory image
+this save was made before the battle began
+this save's game data does not line up with the unmodded game (a scenario or mod with other lists); it is not opened
+this save's table of blocks isn't the one these games write
+this slot can't be emptied here: pick something else for it
+this spell is attuned already
+this talisman can't have so many slots
+this text can't hold ||
+this value can't be empty or hold spaces or quotes
+this value can't be empty, start or end with a space, or contain quotes, braces, # or ;
+this value can't be split from the others that share it
+this value can't contain a double quote or end in a backslash
+this value would read as something else in this file
+this variable can't hold that
+this weapon can't have that affinity
+this weapon could not be added
+this would make your level {level}; it must stay between {} and {}
+this {what} isn't in the item table
+tile #{t} can't be painted
+tile column overruns the world
+to add {}, you first need any piece of that type in the game
+too big for the tree view
+too close to zero
+too many entries
+too many extra-data entries
+too many extra-data lists
+too many fields
+too many messages
+too many references
+too much game data for one save
+two edits overlap in the file
+two items would share a slot; nothing was written
+two resources in this package have the same key
+type {t} at {} is not read
+unbalanced braces
+wall #{w} can't be painted
+world names can be at most {MAX_NAME} characters
+write each enchantment as its name and level, like sharpness 5
+you can only attune a spell you carry
+you don't carry \u{201C}{name}\u{201D} \u{2014} only spells you have can be memorised
+you don't carry \u{201C}{name}\u{201D}, or it's already in use
+you have {c} for {max} of these
+you need more {c} to carry this
+your Attunement is too low for this slot
+your level follows your attributes \u{2014} change those instead
+{e} is not a new system
+{gone} is attuned, so it has to stay among your items
+{k:?} can't be a name here
+{key} must be a number
+{key} must be text
+{key} was removed
+{k} is not a deposit kind
+{lo} to {hi}
+{name} fills two slots, so it can only be attuned in the game
+{name} is there twice
+{name} isn't an enchantment of this version
+{n} is too large
+{n} unknown bytes at {}
+{path} is empty in the save and can't be given a value
+{path} must be a number
+{path} must be text
+{path} must be true or false
+{path} must stay as it is
+{path}: an empty entry can't be given a value
+{path}: whole numbers from 0 only
+{path}: whole numbers only
+{prefix}({body}) isn't a valid code
+{p} is not a body id
+{stats} doesn't stack, so only one can be added
+{s} is not a number
+{s} is not one of the choices
+{w} and {o} can't be held together
+{w} is listed twice
+{w} is not a body id
+{w} is not a system id
+{w}: a new body reads +class:size:orbit:angle, with :planet for a moon
+{} and {} can't be combined
+{} bytes left after the last object
+{} can't be swapped for something else
+{} has an unexpected size
+{} has to stay: the game counts on it
+{} is not a size
+{} is not a star a new system can have
+{} {}: {why}

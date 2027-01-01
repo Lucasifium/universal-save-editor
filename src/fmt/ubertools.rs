@@ -171,7 +171,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.starts_with(PACKED) {
         return medal(d);
     }
-    let game = game(d).ok_or("This is not a save of a game this editor knows.")?;
+    let game = game(d).ok_or(problem!(OtherFile, "This is not a save of a game this editor knows"))?;
     // Elite Force II also has an empty object of that class.
     let mut players = objects(d, 0..d.len(), "Player", &[]).into_iter().filter_map(|me| Some((bar(d, &me, b"\x06\0\0\0player\0\0\0\0", 4)?, me)));
     let (Some((at, me)), None) = (players.next(), players.next()) else { return Err(NO_PLAYER.into()) };

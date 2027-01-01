@@ -293,18 +293,18 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if is_pack(d) && sum(d) != d[PACK_SUM..PACK_SUM + 4] {
-        return Err("this save is damaged: its checksum is wrong".into());
+        return Err(problem!(Checksum, "this save is damaged: its checksum is wrong").into());
     }
     let all = slots(d);
     if all.is_empty() {
-        return Err("this file holds no save that could be read".into());
+        return Err(problem!(Nothing, "this file holds no save that could be read").into());
     }
     let buf = joined(&all);
     let mut b = Builder::new(&buf);
     let mut start = 0;
     for s in &all {
         let one = Reader { d: &s.player, at: 0, names: vec![] }.object(32).and_then(|root| show(s, &root, start, &mut b));
-        one.ok_or("this save could not be read")?;
+        one.ok_or(problem!(Damaged))?;
         start += MENU + s.player.len();
     }
     b.inside(d, put);

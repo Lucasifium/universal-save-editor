@@ -789,11 +789,11 @@ impl Backend for B {
         let mut add: Vec<(usize, Vec<u8>)> = vec![];
         let mut grow: HashMap<usize, usize> = HashMap::new();
         let mut put = |at: usize, n: i32| -> Result<(), String> {
-            out.get_mut(at..at + 4).ok_or("The value is outside the save")?.copy_from_slice(&n.to_le_bytes());
+            out.get_mut(at..at + 4).ok_or(problem!(CutOff, "The value is outside the save"))?.copy_from_slice(&n.to_le_bytes());
             Ok(())
         };
         for (leaf, v) in changes {
-            match *self.leaves.get(*leaf).ok_or("Unknown value")? {
+            match *self.leaves.get(*leaf).ok_or(problem!(NotInGame))? {
                 Leaf::Count(at, cap) => put(at, int_in(v, 1, cap as i128, "A stack")? as i32)?,
                 Leaf::NewCount(_) => {}
                 Leaf::NewItem(i) => {
@@ -812,7 +812,7 @@ impl Backend for B {
             }
         }
         for (at, by) in grow {
-            let size = int_at(&self.body, at).and_then(|n| i32::try_from(n + by as i64).ok()).ok_or("The save would be too large.")?;
+            let size = int_at(&self.body, at).and_then(|n| i32::try_from(n + by as i64).ok()).ok_or(problem!(WontFit, "The save would be too large"))?;
             put(at, size)?;
         }
         add.sort_by_key(|a| std::cmp::Reverse(a.0));

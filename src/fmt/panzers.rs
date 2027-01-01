@@ -154,7 +154,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let save = walk(d).ok_or("Not a complete Codename: Panzers campaign save.")?;
+    let save = walk(d).ok_or(problem!(OtherFile, "Not a complete Codename: Panzers campaign save"))?;
     let mut b = Builder::new(d);
     b.info(&["Player", "Mission"], shown(save.title));
     b.ranged(&["Player", "Prestige"], save.prestige, Kind::U32, 0, MOST_PRESTIGE);

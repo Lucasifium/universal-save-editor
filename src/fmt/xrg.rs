@@ -286,8 +286,8 @@ fn enclave(raw: &[u8], plain: Vec<u8>) -> Option<TreeDoc> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let plain = body(d).filter(|_| looks(d)).map(flip).ok_or("not an Enclave or Knights of the Temple save")?;
-    if plain.starts_with(ENCLAVE) { enclave(d, plain) } else { temple(d, plain) }.ok_or_else(|| "This save doesn't follow the usual layout".into())
+    let plain = body(d).filter(|_| looks(d)).map(flip).ok_or(problem!(OtherFile, "not an Enclave or Knights of the Temple save"))?;
+    if plain.starts_with(ENCLAVE) { enclave(d, plain) } else { temple(d, plain) }.ok_or_else(|| problem!(Layout, "This save doesn't follow the usual layout").into())
 }
 
 #[cfg(test)]

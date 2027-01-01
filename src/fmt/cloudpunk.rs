@@ -32,9 +32,9 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Cloudpunk save".into());
+        return Err(problem!(OtherFile, "not a Cloudpunk save").into());
     }
-    let at = credits(d).ok_or("the credits weren't found in this save")?;
+    let at = credits(d).ok_or(problem!(Missing, "the credits weren't found in this save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Credits"], at, Kind::U32, 0, open_to(999_999_999));
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))

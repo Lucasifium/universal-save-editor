@@ -110,10 +110,10 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() < FIRST + BLOCK || !matches!(&d[..6], b"GALE01" | b"GALP01" | b"GALJ01") {
-        return Err("not a Melee save".into());
+        return Err(problem!(OtherFile, "not a Melee save").into());
     }
     let p = decode(d);
-    let at = *saves(&p).last().ok_or("no Melee save block")?;
+    let at = *saves(&p).last().ok_or(problem!(Missing, "no Melee save block"))?;
     let mut b = Builder::new(&p);
     add(&mut b, &[], at, melee::SAVE);
     // The same value goes to every other save block.

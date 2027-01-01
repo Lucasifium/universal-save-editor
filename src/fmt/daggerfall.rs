@@ -135,8 +135,8 @@ fn item_name(d: &[u8], group: u16, index: u16) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let all = records(d).ok_or("This is not a Daggerfall save.")?;
-    let (at, player) = character(d, &all).ok_or("This Daggerfall save has no character.")?;
+    let all = records(d).ok_or(problem!(OtherFile, "This is not a Daggerfall save"))?;
+    let (at, player) = character(d, &all).ok_or(problem!(NoPlayer, "This Daggerfall save has no character"))?;
     let mut b = Builder::new(d);
     let hero = &d[at..];
 

@@ -27,7 +27,7 @@ fn number(d: &[u8], name: &str) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let wallet = number(d, WALLET).ok_or("The wallet was not found in this save")?;
+    let wallet = number(d, WALLET).ok_or(problem!(Missing, "The wallet was not found in this save"))?;
     let mut b = Builder::new(d);
     b.field(&["Player", "Money"], wallet, Kind::F32);
     if let Some(at) = number(d, "LS_Gracz Kalorie") {

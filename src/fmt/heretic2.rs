@@ -56,7 +56,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("This Heretic II save is laid out in a way this editor does not know.".into());
+        return Err(problem!(Layout, "This Heretic II save is laid out in a way this editor does not know").into());
     }
     let mut b = Builder::new(d);
     for (name, i, most) in SUPPLIES {

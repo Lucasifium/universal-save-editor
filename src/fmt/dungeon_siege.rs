@@ -227,7 +227,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let party = load(d).ok_or("this save could not be read")?;
+    let party = load(d).ok_or(problem!(Damaged))?;
     let info = Tank::new(d, MAGIC).and_then(|t| t.get("info.gas")).unwrap_or_default();
     let info: String = info.iter().map(|&b| b as char).collect();
     let buf = numbers(&party);

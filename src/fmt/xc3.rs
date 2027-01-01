@@ -104,7 +104,7 @@ impl Save {
 /// Puts an item in the first empty slot of its pocket.
 fn add_item(d: &mut [u8], pocket: Pocket, id: u16, amount: i64) -> Result<(), String> {
     let (first, n, kind) = pocket;
-    let slot = (0..n).find(|i| d[INV_SLOTS + (first + i) * SLOT..][..SLOT].iter().all(|&b| b == 0)).ok_or("The bag has no free slot.")?;
+    let slot = (0..n).find(|i| d[INV_SLOTS + (first + i) * SLOT..][..SLOT].iter().all(|&b| b == 0)).ok_or(problem!(NoRoom, "The bag has no free slot"))?;
     let newest = i64::from(le32(d, NEWEST)) + 1;
     put32(d, NEWEST, newest);
     let at = INV_SLOTS + (first + slot) * SLOT;
@@ -243,7 +243,7 @@ impl Build {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Xenoblade Chronicles 3 save".into());
+        return Err(problem!(OtherFile, "not a Xenoblade Chronicles 3 save").into());
     }
     let mut b = Build::default();
     let mut root = Map::new();

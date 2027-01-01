@@ -419,7 +419,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (g, _, save) = newest(d).ok_or("not a Pokémon Colosseum or Pokémon XD save")?;
+    let (g, _, save) = newest(d).ok_or(problem!(OtherFile, "not a Pokémon Colosseum or Pokémon XD save"))?;
     let p = places(g, &save).ok_or("the parts of this save are not where the game puts them")?;
     let mut b = Builder::new(&save);
     b.big_endian = true;
@@ -452,7 +452,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// Changes that take more than writing a number in place: a tag says what goes where.
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let g = GAMES.iter().find(|g| g.slot == d.len()).ok_or("not a save of this game")?;
+    let g = GAMES.iter().find(|g| g.slot == d.len()).ok_or(problem!(OtherFile, "not a save of this game"))?;
     let p = places(g, d).ok_or("the parts of this save are not where the game puts them")?;
     let m = &g.mon;
     let part = |t: &str, i: usize| -> usize { t[1..].split(':').nth(i).and_then(|n| n.parse().ok()).unwrap_or(0) };
@@ -462,7 +462,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     let mut chosen: Vec<_> = chosen.iter().collect();
     chosen.sort_by_key(|(tag, value)| tag.starts_with('b') && value != "0");
     for (tag, value) in chosen {
-        let number = || value.parse::<u16>().map_err(|_| "this must be a whole number".to_string());
+        let number = || value.parse::<u16>().map_err(|_| problem!(Whole).to_string());
         let (at, i) = (part(tag, 0), part(tag, 1));
         match tag.as_bytes().first() {
             Some(b'l') => {
@@ -486,7 +486,7 @@ fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
                 trained.insert(at);
             }
             Some(b'v') => {
-                let id = lists().more_moves.value(value).ok_or("pick a move from the list")?;
+                let id = lists().more_moves.value(value).ok_or(problem!(PickOne))?;
                 let pp = PP.split(' ').nth(id as usize).and_then(|n| n.parse().ok()).unwrap_or(0);
                 put16(d, at, id as u16);
                 d[at + 2..at + 4].copy_from_slice(&[pp, 0]);

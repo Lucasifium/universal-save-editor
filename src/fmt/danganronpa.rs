@@ -75,7 +75,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let slots = slots(d).ok_or("Not a Danganronpa save, or a damaged one.")?;
+    let slots = slots(d).ok_or(problem!(OtherFile, "Not a Danganronpa save, or a damaged one"))?;
     let mut b = Builder::new(d);
     for (number, at) in slots {
         let slot = &format!("Slot {number}");
@@ -132,7 +132,7 @@ fn experience(level: i32) -> i32 {
 
 pub fn parse_v3(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_v3(d) {
-        return Err("Not a Danganronpa V3 save.".into());
+        return Err(problem!(OtherFile, "Not a Danganronpa V3 save").into());
     }
     let mut b = Builder::new(d);
     let label = d[0x80..0x100].split(|x| *x == 0).next().unwrap_or_default();

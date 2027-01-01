@@ -103,7 +103,7 @@ fn p(path: &[&str]) -> Vec<String> {
 
 impl<'a> Cur<'a> {
     fn need(&self, n: usize) -> R<&'a [u8]> {
-        self.d.get(self.pos..self.pos + n).ok_or_else(|| format!("the save ends early (at {})", self.pos))
+        self.d.get(self.pos..self.pos + n).ok_or_else(|| problem!(CutOff, fmt "the save ends early (at {})", self.pos))
     }
     /// Where the next value is in the plain data.
     fn at(&self) -> usize {
@@ -156,7 +156,7 @@ impl<'a> Cur<'a> {
     fn count(&mut self, each: usize) -> R<usize> {
         let n = self.u32()? as usize;
         if n.saturating_mul(each) > self.left() {
-            return Err(format!("bad count {n} at {}", self.pos - 4));
+            return Err(problem!(Damaged, fmt "bad count {n} at {}", self.pos - 4));
         }
         Ok(n)
     }
@@ -181,7 +181,7 @@ impl<'a> Cur<'a> {
         self.pos += 4;
         if let Some((_, k)) = &self.crypt {
             if u32::from_le_bytes(raw.try_into().unwrap()) != *k {
-                return Err(format!("checksum mismatch at {}", self.pos - 4));
+                return Err(problem!(Checksum, fmt "checksum mismatch at {}", self.pos - 4));
             }
             self.plain.extend(raw);
             self.plan.push(Seg::Sum);
@@ -192,7 +192,7 @@ impl<'a> Cur<'a> {
     fn begin(&mut self) -> R<(u32, usize)> {
         let id = self.u32()?;
         let len = self.word(false, Seg::Len)? as usize;
-        let end = self.pos.checked_add(len).filter(|&e| e + 4 <= self.d.len()).ok_or_else(|| format!("block {id} runs past the end"))?;
+        let end = self.pos.checked_add(len).filter(|&e| e + 4 <= self.d.len()).ok_or_else(|| problem!(CutOff, fmt "block {id} runs past the end"))?;
         Ok((id, end))
     }
     fn end(&mut self, id: u32, end: usize) -> R<()> {
@@ -586,7 +586,7 @@ fn hotslot(c: &mut Cur) -> R<()> {
 
 fn walk(c: &mut Cur) -> R<()> {
     if c.u32()? != MAGIC {
-        return Err("not a Grim Dawn character".into());
+        return Err(problem!(OtherFile, "not a Grim Dawn character").into());
     }
     let pre = c.u32()?;
     let name = c.wstr()?;
@@ -678,7 +678,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Grim Dawn character".into());
+        return Err(problem!(OtherFile, "not a Grim Dawn character").into());
     }
     let mut c = Cur { d, pos: 0, base: 0, crypt: None, plain: vec![], plan: vec![], recs: vec![] };
     walk(&mut c)?;

@@ -46,7 +46,7 @@ fn fields(d: &[u8]) -> Option<(usize, usize)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (money, free) = fields(d).ok_or("the company of the player was not found in this Rise of Industry save")?;
+    let (money, free) = fields(d).ok_or(problem!(NoPlayer, "the company of the player was not found in this Rise of Industry save"))?;
     let mut b = Builder::new(d);
     b.field(&["Company", "Money"], money, Kind::F64Int);
     b.field(&["Company", "Unlimited money"], free, Kind::B8);

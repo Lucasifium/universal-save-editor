@@ -242,12 +242,12 @@ pub fn looks(d: &[u8]) -> bool {
 /// The package again with `flat`'s resource stored uncompressed (the original when unchanged).
 pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let (_, es, ioff, per) = index(original).ok_or("the package changed")?;
-    let old = flatten(original).ok_or("the save data can't be read")?;
+    let old = flatten(original).ok_or(problem!(Damaged, "the save data can't be read"))?;
     if old == flat {
         return Ok(original.to_vec());
     }
     if old.len() != flat.len() || !looks(flat) {
-        return Err("the save data is damaged".into());
+        return Err(problem!(Damaged, "the save data is damaged").into());
     }
     let new = &flat[4..];
     let first = es.first().map_or(ioff, |e| e.at);
@@ -270,7 +270,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     let at = out.len();
     out.extend(idx);
     if out.len() > u32::MAX as usize {
-        return Err("the save is too big".into());
+        return Err(problem!(WontFit).into());
     }
     out[64..68].copy_from_slice(&(at as u32).to_le_bytes());
     Ok(out)
@@ -680,7 +680,7 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("no households found".into());
+        return Err(problem!(Missing, "no households found").into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("The game data is saved back uncompressed, so the file grows. Close the game first.")))
 }

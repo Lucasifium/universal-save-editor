@@ -87,7 +87,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
 
 pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     if data.len() != SIZE {
-        return Err("the park data has the wrong size".into());
+        return Err(problem!(Damaged, "the park data has the wrong size").into());
     }
     if data == p.original.as_slice() {
         return Ok((*p.file).clone());
@@ -113,7 +113,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !plausible(d) {
-        return Err("not a RollerCoaster Tycoon save".into());
+        return Err(problem!(OtherFile, "not a RollerCoaster Tycoon save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Park", "Cash"], CASH, Kind::TenthsI32, -100_000, MONEY_MAX);

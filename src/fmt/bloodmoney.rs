@@ -42,13 +42,13 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Hitman: Blood Money profile".into());
+        return Err(problem!(OtherFile, "not a Hitman: Blood Money profile").into());
     }
     let mut b = Builder::new(d);
     b.info(&["Profile", "Name"], name(d).unwrap_or_default());
     for s in 0..SLOTS {
         let at = NAME + s * HEADER + MONEY;
-        b.ranged(&["Slots", &format!("Slot {}", s + 1), "Money"], at, Kind::I32, 0, OPEN).ok_or("not a Hitman: Blood Money profile")?;
+        b.ranged(&["Slots", &format!("Slot {}", s + 1), "Money"], at, Kind::I32, 0, OPEN).ok_or(problem!(OtherFile, "not a Hitman: Blood Money profile"))?;
     }
     Ok(b.finish(KIND, Checksum::None))
 }

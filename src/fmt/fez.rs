@@ -39,7 +39,7 @@ fn text(d: &[u8], at: usize, switch: bool) -> Option<(Option<&str>, usize)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    read(d).ok_or_else(|| "not a FEZ save".to_string())
+    read(d).ok_or_else(|| problem!(OtherFile, "not a FEZ save").to_string())
 }
 
 fn read(d: &[u8]) -> Option<TreeDoc> {

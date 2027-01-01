@@ -296,9 +296,9 @@ impl More {
 
     /// `carried`: whether the named spell is among the carried items.
     pub fn check(&self, leaf: usize, v: &Value, view: Option<(&Value, &dyn Fn(&str) -> bool)>) -> Result<(), String> {
-        let l = self.leaf(leaf).ok_or("unknown value")?;
+        let l = self.leaf(leaf).ok_or(problem!(NotInGame))?;
         match &l.what {
-            What::Flag { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "tick or untick it".to_string()),
+            What::Flag { .. } => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).to_string()),
             What::Cycle { .. } => int_in(v, 0, 7, "New Game+ cycle").map(|_| ()),
             What::FlaskLevel => int_in(v, 0, MAX_FLASK, "Flask level").map(|_| ()),
             What::Uses { other, .. } => {
@@ -312,10 +312,10 @@ impl More {
                 Ok(())
             }
             What::Spell { slot } => {
-                let name = v.as_str().ok_or("pick a spell from the list")?;
+                let name = v.as_str().ok_or(problem!(PickOne))?;
                 let Some((w, carried)) = view.filter(|_| name != EMPTY) else { return Ok(()) };
                 if !self.known.iter().any(|k| k.0 == name) {
-                    return Err(format!("\u{201C}{name}\u{201D} isn't a Dark Souls III spell"));
+                    return Err(problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls III spell"));
                 }
                 if w.pointer(&l.ptr) == Some(v) {
                     return Ok(());

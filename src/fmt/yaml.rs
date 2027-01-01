@@ -177,7 +177,7 @@ pub(super) fn register(v: &Value, ptr: &str, editable: &mut HashMap<String, usiz
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let view: Value = serde_yaml::from_str(text).map_err(|e| e.to_string())?;
     if !(view.is_object() || view.is_array()) {
-        return Err("not a YAML document".into());
+        return Err(problem!(OtherFile, "not a YAML document").into());
     }
     let mut editable = HashMap::new();
     register(&view, "", &mut editable);

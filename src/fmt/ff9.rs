@@ -72,7 +72,7 @@ pub fn decrypt(d: &[u8]) -> Option<Vec<u8>> {
 
 pub fn encrypt(plain: &[u8]) -> Result<Vec<u8>, String> {
     if plain.len() != PLAIN_LEN {
-        return Err("this save's data can't change size".into());
+        return Err(problem!(SameSize, "this save's data can't change size").into());
     }
     let (k, iv) = key_iv();
     let mut out = vec![0u8; FILE_LEN];
@@ -107,7 +107,7 @@ const RECORDS: [(usize, &str); 6] =
 
 pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
     if !looks(plain) {
-        return Err("not Final Fantasy IX data".into());
+        return Err(problem!(OtherFile, "not Final Fantasy IX data").into());
     }
     let mut b = Builder::new(plain);
     let slots_at = META.0 + 150 * PREVIEW.0;
@@ -177,7 +177,7 @@ pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if used == 0 {
-        return Err("no saved games in this file".into());
+        return Err(problem!(Missing, "no saved games in this file").into());
     }
     Ok(b.finish_with("Final Fantasy IX save", Checksum::None, Some(add_items)).with_note(
         crate::i18n::tx("Gil, items, party records and each character's level, experience, HP/MP, base stats and abilities, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game."),
@@ -219,7 +219,7 @@ fn ps_name(b: &[u8]) -> Option<String> {
 
 pub fn parse_ps(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_ps(d) {
-        return Err("not a Final Fantasy IX save".into());
+        return Err(problem!(OtherFile, "not a Final Fantasy IX save").into());
     }
     let mut b = Builder::new(d);
     let sl = "Slot 1";
@@ -261,10 +261,10 @@ pub fn parse_ps(d: &[u8]) -> Result<TreeDoc, String> {
 
 fn add_ps_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (id, value) in chosen {
-        let id: u8 = id.parse().map_err(|_| "unknown item")?;
-        let n: u8 = value.parse().map_err(|_| "not a number")?;
+        let id: u8 = id.parse().map_err(|_| problem!(NotInGame))?;
+        let n: u8 = value.parse().map_err(|_| problem!(Number))?;
         if n > 0 {
-            let at = (0..256).map(|k| PS_ITEMS + 2 * k).find(|at| d[at + 1] == 0).ok_or("The inventory is full.")?;
+            let at = (0..256).map(|k| PS_ITEMS + 2 * k).find(|at| d[at + 1] == 0).ok_or(problem!(NoRoom))?;
             d[at..at + 2].copy_from_slice(&[id, n]);
         }
     }
@@ -275,10 +275,10 @@ fn add_ps_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), St
 /// Puts each new item in the first empty place of its saved game's inventory.
 fn add_items(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, value) in chosen {
-        let (s, id) = tag.split_once('|').and_then(|(s, id)| Some((s.parse::<usize>().ok()?, id.parse::<u8>().ok()?))).ok_or("unknown item")?;
-        let n: u8 = value.parse().map_err(|_| "not a number")?;
+        let (s, id) = tag.split_once('|').and_then(|(s, id)| Some((s.parse::<usize>().ok()?, id.parse::<u8>().ok()?))).ok_or(problem!(NotInGame))?;
+        let n: u8 = value.parse().map_err(|_| problem!(Number))?;
         if n > 0 {
-            let at = (0..256).map(|k| s + INVENTORY + 2 * k).find(|at| d[*at] == 0).ok_or("The inventory is full.")?;
+            let at = (0..256).map(|k| s + INVENTORY + 2 * k).find(|at| d[*at] == 0).ok_or(problem!(NoRoom))?;
             d[at..at + 2].copy_from_slice(&[n, id]);
         }
     }

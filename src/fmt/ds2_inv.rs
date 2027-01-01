@@ -292,26 +292,26 @@ impl Inventory {
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let (row, f) = self.row(leaf).ok_or("unknown value")?;
+        let (row, f) = self.row(leaf).ok_or(problem!(NotInGame))?;
         match f {
             1 => return int_in(v, 0, 999.max(row.qty) as i128, "Quantity").map(|_| ()),
             2 => return int_in(v, 0, 10.max(row.level) as i128, "Level").map(|_| ()),
             3 => {
                 let known = v.as_str().is_some_and(|s| s == NO_AFFINITY || INFUSIONS.contains(&s));
-                return if known { Ok(()) } else { Err("pick an infusion from the list".into()) };
+                return if known { Ok(()) } else { Err(problem!(PickOne).into()) };
             }
             _ => {}
         }
-        let name = v.as_str().ok_or("pick an item from the list")?;
+        let name = v.as_str().ok_or(problem!(PickOne))?;
         let what = row.kind.word().to_lowercase();
         if name != row.orig_name && !offers(row.kind).iter().any(|n| n == name) {
-            return Err(format!("\u{201C}{name}\u{201D} isn't a Dark Souls II {what}"));
+            return Err(problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls II {what}"));
         }
         if row.equipped && name != row.orig_name {
-            return Err(format!("this {what} is equipped \u{2014} take it off in the game first"));
+            return Err(problem!(InUse, fmt "this {what} is equipped \u{2014} take it off in the game first"));
         }
         if name == EMPTY && row.id.is_some() && !row.offered {
-            return Err(format!("this {what} can't be removed here \u{2014} drop or sell it in the game"));
+            return Err(problem!(CantRemove, fmt "this {what} can't be removed here \u{2014} drop or sell it in the game"));
         }
         Ok(())
     }
@@ -407,7 +407,7 @@ impl Inventory {
             let qty = Self::get(row, view, 1).and_then(Value::as_u64).unwrap_or(1) as u32;
             let level = Self::get(row, view, 2).and_then(Value::as_u64).unwrap_or(0) as u32;
             let what = row.kind.word().to_lowercase();
-            let id = if name == EMPTY { None } else { Some(Self::id_in(row, name).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't a Dark Souls II {what}"))?) };
+            let id = if name == EMPTY { None } else { Some(Self::id_in(row, name).ok_or_else(|| problem!(NotInGame, fmt "\u{201C}{name}\u{201D} isn't a Dark Souls II {what}"))?) };
             let shown = Self::get(row, view, 3).and_then(Value::as_str).unwrap_or(NO_AFFINITY);
             let o = row.off;
             match (row.id, id) {

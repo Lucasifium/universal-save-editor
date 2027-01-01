@@ -122,7 +122,7 @@ impl Reader<'_> {
         }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let b = self.d.get(self.pos..self.pos + n).ok_or("unexpected end of save")?;
+        let b = self.d.get(self.pos..self.pos + n).ok_or(problem!(CutOff, "unexpected end of save"))?;
         self.pos += n;
         Ok(b)
     }
@@ -136,7 +136,7 @@ impl Reader<'_> {
     /// A number of `size` bytes at the cursor, as a view value, made editable at `ptr`.
     fn number(&mut self, ty: i32, size: usize, ptr: &str) -> Result<Value, String> {
         if !matches!(size, 1 | 2 | 4 | 8) {
-            return Err(format!("unexpected value size {size}"));
+            return Err(problem!(Layout, fmt "unexpected value size {size}"));
         }
         self.align_value(size);
         let at = self.pos;
@@ -196,7 +196,7 @@ impl Reader<'_> {
             ARRAY => self.array(ptr),
             CLASS => self.class(ptr),
             STRING => self.string(),
-            0 => Err(format!("unknown field type at {:#x}", self.pos)),
+            0 => Err(problem!(Layout, fmt "unknown field type at {:#x}", self.pos)),
             1..=0x10 => {
                 self.align(4);
                 let size = self.u32()? as usize;
@@ -208,7 +208,7 @@ impl Reader<'_> {
 
     fn array(&mut self, ptr: &str) -> Result<Value, String> {
         self.depth += 1;
-        let v = if self.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_array(ptr) };
+        let v = if self.depth > MAX_DEPTH { Err(problem!(Layout, "nested too deeply").into()) } else { self.one_array(ptr) };
         self.depth -= 1;
         v
     }
@@ -249,7 +249,7 @@ impl Reader<'_> {
 
     fn class(&mut self, ptr: &str) -> Result<Value, String> {
         self.depth += 1;
-        let v = if self.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_class(ptr) };
+        let v = if self.depth > MAX_DEPTH { Err(problem!(Layout, "nested too deeply").into()) } else { self.one_class(ptr) };
         self.depth -= 1;
         v
     }
@@ -297,7 +297,7 @@ fn read_from(d: &[u8], start: usize, base: usize, hidden: bool) -> Result<Parsed
         root.insert(key, v);
     }
     if r.pos != d.len() || root.is_empty() {
-        return Err("not an RE Engine save".into());
+        return Err(problem!(OtherFile, "not an RE Engine save").into());
     }
     Ok((Value::Object(root), r.leaves, r.editable, r.seen))
 }
@@ -320,7 +320,7 @@ struct ReeBackend {
 impl ReeBackend {
     fn encode(leaf: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         let bytes: Vec<u8> = match leaf.ty {
-            BOOL => vec![u8::from(v.as_bool().ok_or("tick or untick it")?)],
+            BOOL => vec![u8::from(v.as_bool().ok_or(problem!(OnOff))?)],
             HIDDEN => {
                 let max = u64::MAX / u64::from(leaf.key);
                 let n = int_in(v, 0, max.into(), "This value")? as u64;
@@ -329,8 +329,8 @@ impl ReeBackend {
                 b.extend([0u8; 4]);
                 b
             }
-            F32 => (v.as_f64().ok_or("expected a number")? as f32).to_le_bytes().to_vec(),
-            F64 => v.as_f64().ok_or("expected a number")?.to_le_bytes().to_vec(),
+            F32 => (v.as_f64().ok_or(problem!(Number))? as f32).to_le_bytes().to_vec(),
+            F64 => v.as_f64().ok_or(problem!(Number))?.to_le_bytes().to_vec(),
             _ => {
                 let bits = 8 * leaf.size as u32;
                 let (min, max) = if leaf.signed() {
@@ -343,7 +343,7 @@ impl ReeBackend {
             }
         };
         if bytes.len() != leaf.size {
-            return Err("this value can't change size".into());
+            return Err(problem!(SameSize, "this value can't change size").into());
         }
         Ok(bytes)
     }
@@ -370,7 +370,7 @@ impl Backend for ReeBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let l = &self.leaves[leaf];
         if matches!(l.ty, F32 | F64) && !v.as_f64().is_some_and(f64::is_finite) {
-            return Err("expected a number".into());
+            return Err(problem!(Number).into());
         }
         Self::encode(l, v).map(|_| ())
     }
@@ -416,7 +416,7 @@ pub fn plain_dsss_sealed(d: &[u8]) -> bool {
 /// The file for plain DSSS data: the checksum put back on the end.
 pub fn seal_plain(d: &[u8]) -> Result<Vec<u8>, String> {
     if !is_plain_dsss(d) {
-        return Err("not a plain Capcom save".into());
+        return Err(problem!(OtherFile, "not a plain Capcom save").into());
     }
     let mut out = d.to_vec();
     out.extend(murmur3(d, 0xFFFF_FFFF).to_le_bytes());
@@ -427,7 +427,7 @@ pub fn seal_plain(d: &[u8]) -> Result<Vec<u8>, String> {
 /// the bytes before it are the file's header, kept as they are).
 pub fn parse_at(d: &[u8], start: usize) -> Result<TreeDoc, String> {
     if d.len() < start + 8 {
-        return Err("not an RE Engine save".into());
+        return Err(problem!(OtherFile, "not an RE Engine save").into());
     }
     doc(d, read_from(d, start, 0, false)?)
 }

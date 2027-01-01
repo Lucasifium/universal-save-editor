@@ -132,7 +132,7 @@ fn words(name: &str) -> String {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let d = &unpack(file).ok_or("this isn't a System Shock (2023) save, or it is damaged")?;
+    let d = &unpack(file).ok_or(problem!(OtherFile, "this isn't a System Shock (2023) save, or it is damaged"))?;
     let mut b = Builder::new(d);
     for (label, at, top) in attributes(d) {
         b.ranged(&["Hacker", label], at, Kind::I32, 0, i64::from(top));

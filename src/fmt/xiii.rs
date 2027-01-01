@@ -120,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("this profile holds no saves".into());
+        return Err(problem!(Nothing, "this profile holds no saves").into());
     }
     Ok(b.finish_with(KIND, Checksum::None, Some(store)))
 }

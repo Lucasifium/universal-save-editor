@@ -34,10 +34,10 @@ fn seal(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Chasm save".into());
+        return Err(problem!(OtherFile, "not a Chasm save").into());
     }
     if d[16..20] != crc(d).to_le_bytes() {
-        return Err("the checksum of this save is wrong; it may be damaged".into());
+        return Err(problem!(Checksum, "the checksum of this save is wrong; it may be damaged").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Health"], HEALTH, Kind::I32, 1, MOST_HEALTH);

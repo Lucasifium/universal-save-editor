@@ -94,8 +94,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let body = unpack(d).ok_or("the save could not be unpacked")?;
-    let h = hero(&body).ok_or("the hero was not found in this save")?;
+    let body = unpack(d).ok_or(problem!(Unpack, "the save could not be unpacked"))?;
+    let h = hero(&body).ok_or(problem!(NoPlayer, "the hero was not found in this save"))?;
     let row = 16 + h.more;
     let mut b = Builder::new(&body);
     b.inside(d, pack);

@@ -40,9 +40,9 @@ fn put_back(file: &[u8], new: &[u8]) -> Vec<u8> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let s = text(d).ok_or("This Worms Revolution save is damaged.")?;
+    let s = text(d).ok_or(problem!(Damaged, "This Worms Revolution save is damaged"))?;
     let get = |own: &[u8], from: usize, name: &str| between(own, from, &format!(" {name} = "), b';');
-    let earned = get(s, 0, "CreditsEarned").ok_or("This Worms Revolution save has no team in it.")?;
+    let earned = get(s, 0, "CreditsEarned").ok_or(problem!(Missing, "This Worms Revolution save has no team in it"))?;
     let spent = get(s, earned.end, "CreditsSpent");
 
     let mut t = TextValues::new(s);

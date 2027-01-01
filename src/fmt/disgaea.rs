@@ -141,7 +141,7 @@ fn character(b: &mut Builder, u: &[u8], i: usize, at: usize, name_at: usize) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let o = open(d).ok_or("not a Disgaea PC save")?;
+    let o = open(d).ok_or(problem!(OtherFile, "not a Disgaea PC save"))?;
     let u = &o.unpacked;
     let count = u16::from_le_bytes([u[COUNT_AT], u[COUNT_AT + 1]]) as usize;
     let mut b = Builder::new(u);
@@ -176,7 +176,7 @@ pub mod complete {
 
     pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if !looks(d) {
-            return Err("not a Disgaea 1 Complete save".into());
+            return Err(problem!(OtherFile, "not a Disgaea 1 Complete save").into());
         }
         let mut b = Builder::new(d);
         for i in 0..count(d) {

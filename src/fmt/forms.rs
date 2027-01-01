@@ -46,11 +46,11 @@ pub fn open(d: &[u8]) -> Option<(&'static Form, Vec<u8>)> {
 }
 
 pub fn pack(form: &Form, json: &[u8]) -> Result<Vec<u8>, String> {
-    let v = serde_json::from_slice(json).map_err(|e| format!("The save is no longer valid JSON: {e}"))?;
-    let out = (form.write)(&v).ok_or("A value no longer fits the save's layout")?;
+    let v = serde_json::from_slice(json).map_err(|e| problem!(Json, fmt "The save is no longer valid JSON: {e}"))?;
+    let out = (form.write)(&v).ok_or(problem!(WontFit, "A value no longer fits the save's layout"))?;
     // What was written has to read as the same save.
     if (form.read)(&out).is_none() {
-        return Err("A value no longer fits the save's layout".into());
+        return Err(problem!(WontFit, "A value no longer fits the save's layout").into());
     }
     Ok(out)
 }

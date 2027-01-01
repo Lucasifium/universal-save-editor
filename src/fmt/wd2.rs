@@ -110,9 +110,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let values = tree(d).ok_or("not a Watch Dogs 2 save")?;
+    let values = tree(d).ok_or(problem!(OtherFile, "not a Watch Dogs 2 save"))?;
     if values.is_empty() {
-        return Err("this Watch Dogs 2 file has no player progress (it may be the options file)".into());
+        return Err(problem!(NoPlayer, "this Watch Dogs 2 file has no player progress (it may be the options file)").into());
     }
     let wd1 = is_wd1(&values);
     let mut b = Builder::new(d);

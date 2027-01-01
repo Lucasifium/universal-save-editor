@@ -45,7 +45,7 @@ fn fix(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let Some(&Version { game, player, .. }) = version(d).filter(|_| looks(d)) else {
-        return Err("not a Saints Row: The Third save".into());
+        return Err(problem!(OtherFile, "not a Saints Row: The Third save").into());
     };
     let mut b = Builder::new(d);
     // The game keeps cash as hundredths of a dollar and caps it at 2,000,000,000.

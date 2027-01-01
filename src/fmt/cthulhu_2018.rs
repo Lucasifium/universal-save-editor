@@ -54,10 +54,10 @@ fn skills(d: &[u8], from: usize) -> Option<[usize; 7]> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Call of Cthulhu save".into());
+        return Err(problem!(OtherFile, "not a Call of Cthulhu save").into());
     }
     let all: Vec<[usize; 7]> = memmem::find_iter(d, PLAYER).filter_map(|at| skills(d, at + PLAYER.len())).collect();
-    let first = *all.first().ok_or("the save has no skills")?;
+    let first = *all.first().ok_or(problem!(Missing, "the save has no skills"))?;
     let values = |at: &[usize; 7]| at.map(|at| i32_at(d, at));
     let now = values(&first);
     let mut b = Builder::new(d);

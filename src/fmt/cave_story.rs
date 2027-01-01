@@ -56,7 +56,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Cave Story save".into());
+        return Err(problem!(OtherFile, "not a Cave Story save").into());
     }
     let plus = d.len() == PLUS;
     let difficulties = [("Normal".to_string(), 0u64), ("Easy".to_string(), 2), ("Hard".to_string(), 4)];

@@ -33,7 +33,7 @@ fn header_ok(d: &[u8], s: usize) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Banjo-Tooie save".into());
+        return Err(problem!(OtherFile, "not a Banjo-Tooie save").into());
     }
     let mut b = Builder::new(d);
     let mut used = 0;
@@ -44,7 +44,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Info", "Slots in use"], used);
     if used == 0 {
-        return Err("no Banjo-Tooie slot has been started".into());
+        return Err(problem!(Nothing, "no Banjo-Tooie slot has been started").into());
     }
     Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Close the emulator first. Times are in seconds. The jiggies, notes and other world flags are left out: the American release keeps them in other places than the European, Australian and Japanese ones, and the save does not say which one wrote it. Each edited slot's Rare sum is made again.")))
 }

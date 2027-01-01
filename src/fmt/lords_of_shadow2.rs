@@ -49,7 +49,7 @@ impl Backend for Saves {
         let mut out = (*self.data).clone();
         let mut todo = vec![];
         for (i, v) in changes {
-            todo.push((&self.places[*i], format!("{}.000000", v.as_i64().ok_or("expected a whole number")?)));
+            todo.push((&self.places[*i], format!("{}.000000", v.as_i64().ok_or(problem!(Whole))?)));
         }
         // From the back, so the places in front stay where they are.
         todo.sort_by_key(|(p, _)| std::cmp::Reverse(p.text.start));
@@ -59,7 +59,7 @@ impl Backend for Saves {
             let total = grown.entry(p.block).or_default();
             *total += more;
             if p.used as i64 + *total > p.block as i64 {
-                return Err("there is no room left in this save".into());
+                return Err(problem!(NoRoom, "there is no room left in this save").into());
             }
             let len = u32::try_from(text.len()).map_err(|e| e.to_string())?;
             out[p.text.start - 4..p.text.start].copy_from_slice(&len.to_le_bytes());
@@ -79,7 +79,7 @@ impl Backend for Saves {
         let most = self.places[leaf].most;
         match v.as_i64() {
             Some(n) if (0..=most).contains(&n) => Ok(()),
-            _ => Err(format!("must be a whole number between 0 and {most}")),
+            _ => Err(format!("this must be a whole number from 0 to {most}")),
         }
     }
 

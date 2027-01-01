@@ -70,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Company cash", &unique(&mut names, name)], at, Kind::F64Int, 0, open_to(99_999_999_999));
     }
     if b.is_empty() {
-        return Err("the save has no railroad company".into());
+        return Err(problem!(Missing, "the save has no railroad company").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

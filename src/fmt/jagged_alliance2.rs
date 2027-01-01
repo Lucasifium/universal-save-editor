@@ -71,7 +71,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let at = balance(d).filter(|_| looks(d)).ok_or("This is not a Jagged Alliance 2 save this program knows.")?;
+    let at = balance(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "This is not a Jagged Alliance 2 save this program knows"))?;
     let name: Vec<u16> = d[NAME..NAME + 2 * NAME_CHARACTERS].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|c| *c != 0).collect();
     let mut b = Builder::new(d);
     // Localised versions keep the bytes of their Windows code page, one to a character.

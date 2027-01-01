@@ -102,8 +102,8 @@ pub fn looks(d: &[u8]) -> bool {
 
 fn put(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (at, open) in changes {
-        let at: usize = at.parse().map_err(|_| "This value has no place in the save")?;
-        *d.get_mut(at).ok_or("This value has no place in the save")? = u8::from(open != "true");
+        let at: usize = at.parse().map_err(|_| problem!(Lost, "This value has no place in the save"))?;
+        *d.get_mut(at).ok_or(problem!(Lost, "This value has no place in the save"))? = u8::from(open != "true");
     }
     Ok(())
 }
@@ -127,7 +127,7 @@ pub fn looks_gamecube(d: &[u8]) -> bool {
 }
 
 pub fn parse_gamecube(d: &[u8]) -> Result<TreeDoc, String> {
-    let r = gamecube(d).ok_or("This is not a Worms save.")?;
+    let r = gamecube(d).ok_or(problem!(OtherFile, "This is not a Worms save"))?;
     read(&d[r], Some(d))
 }
 
@@ -147,8 +147,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 fn read(d: &[u8], card: Option<&[u8]>) -> Result<TreeDoc, String> {
-    let file = File::read(d, card.is_some()).ok_or("This is not a Worms save.")?;
-    let (early, locks) = locks(&file, d).ok_or("This Worms save has nothing to unlock.")?;
+    let file = File::read(d, card.is_some()).ok_or(problem!(OtherFile, "This is not a Worms save"))?;
+    let (early, locks) = locks(&file, d).ok_or(problem!(Nothing, "This Worms save has nothing to unlock"))?;
     let groups: &[(usize, &str)] = if early { &GROUPS_3D } else { &GROUPS_FORTS };
     let mut b = Builder::new(d);
     let mut seen = HashSet::new();

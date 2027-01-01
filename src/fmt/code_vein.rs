@@ -49,7 +49,7 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn pack(old: &[u8], d: &[u8]) -> Result<Vec<u8>, String> {
-    let at = buffer(old).filter(|at| at.len() == d.len()).ok_or("The save no longer fits in its file.")?;
+    let at = buffer(old).filter(|at| at.len() == d.len()).ok_or(problem!(WontFit, "The save no longer fits in its file"))?;
     let mut out = old.to_vec();
     out[at].copy_from_slice(&xor(d));
     Ok(out)
@@ -182,7 +182,7 @@ fn items(b: &mut Builder, d: &[u8], at: Range<usize>) -> Option<()> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Code Vein save".into());
+        return Err(problem!(OtherFile, "not a Code Vein save").into());
     }
     let (mut haze, mut level, mut shown, mut bag) = (None, None, None, None);
     let mut r = Reader { d, at: 0, depth: 0 };
@@ -196,10 +196,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             (b"PlayerLevel", 0) => shown = Some(at.start),
             _ => {}
         });
-        read.ok_or_else(|| format!("the object at {start} can't be read"))?;
+        read.ok_or_else(|| problem!(Damaged, fmt "the object at {start} can't be read"))?;
     }
     let (Some(haze), Some(level)) = (haze, level) else {
-        return Err("the save has no character".into());
+        return Err(problem!(NoPlayer, "the save has no character").into());
     };
     let mut b = Builder::new(d);
     b.ranged(&["Player", "Haze"], haze, Kind::I32, 0, MOST_HAZE);
@@ -208,7 +208,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.mirror(&["Player", "Level"], at);
     }
     if let Some(at) = bag {
-        items(&mut b, d, at).ok_or("the items can't be read")?;
+        items(&mut b, d, at).ok_or(problem!(Damaged, "the items can't be read"))?;
     }
     Ok(b.finish(KIND, Checksum::None))
 }

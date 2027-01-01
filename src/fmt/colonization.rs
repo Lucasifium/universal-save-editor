@@ -57,7 +57,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (player, colonies, nation) = layout(d).ok_or("This is not a Colonization save.")?;
+    let (player, colonies, nation) = layout(d).ok_or(problem!(OtherFile, "This is not a Colonization save"))?;
     let int = |at: usize| i64::from(i32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes")));
     let mut b = Builder::new(d);
     let who = PLAYERS + PLAYER * player;

@@ -266,7 +266,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
-    let d = &open(save).ok_or("not a Perfect Dark save with an agent")?;
+    let d = &open(save).ok_or(problem!(OtherFile, "not a Perfect Dark save with an agent"))?;
     let files = files(d);
     let inner = numbers(d, &files);
     let mut b = Builder::new(&inner);

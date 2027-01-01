@@ -103,8 +103,8 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let from = start(d).ok_or("Not a Collapse save.")?;
-    let (kind, level) = level(d, from).ok_or("Not a Collapse save.")?;
+    let from = start(d).ok_or(problem!(OtherFile, "Not a Collapse save"))?;
+    let (kind, level) = level(d, from).ok_or(problem!(OtherFile, "Not a Collapse save"))?;
     let mut b = Builder::new(d);
     b.info(&["Save", "Level"], level);
     // The start of a level is kept without a player.

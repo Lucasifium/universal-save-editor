@@ -69,17 +69,17 @@ fn fix_sums(d: &mut Vec<u8>) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Kingdoms of Amalur save".into());
+        return Err(problem!(OtherFile, "not a Kingdoms of Amalur save").into());
     }
     if remaster(d) {
         if u32_at(d, 0) != Some(crc32(&d[8..]) as usize) {
-            return Err("this save's checksum is wrong".into());
+            return Err(problem!(Checksum, "this save's checksum is wrong").into());
         }
         if u32_at(d, HEADER + 4) == Some(ZLIB) {
-            return unpack(d).and_then(|(whole, _)| read(&whole, Some(d))).ok_or_else(|| "this Kingdoms of Amalur save could not be unpacked".into());
+            return unpack(d).and_then(|(whole, _)| read(&whole, Some(d))).ok_or_else(|| problem!(Unpack, "this Kingdoms of Amalur save could not be unpacked").into());
         }
     }
-    read(d, None).ok_or_else(|| "this Kingdoms of Amalur save could not be read".into())
+    read(d, None).ok_or_else(|| problem!(Damaged, "this Kingdoms of Amalur save could not be read").into())
 }
 
 /// A packed save as it would be unpacked (header, then body), and the size of the body's first part.

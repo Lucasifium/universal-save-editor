@@ -80,7 +80,7 @@ fn things(d: &[u8]) -> Vec<(usize, &str, usize)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let kind = kind(d).filter(|_| looks(d)).ok_or("not a Wolfenstein save")?;
+    let kind = kind(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Wolfenstein save"))?;
     let things = things(d);
     let mut lists: Vec<&[(usize, &str, usize)]> = things.chunk_by(|a, b| b.0 - a.0 < APART).collect();
     lists.retain(|l| l.iter().any(|t| t.1.starts_with("weapon/")));

@@ -200,7 +200,7 @@ fn persona(b: &mut Builder, t: &'static Tables, table: &str, row: &str, at: usiz
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = Layout::of(d).filter(|_| looks(d)).ok_or("not a Persona 3 save")?;
+    let l = Layout::of(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Persona 3 save"))?;
     let t = tables(l.fes);
     // The Answer begins with Aigis at level 25, and its days count on from The Journey's.
     let answer = l.fes && le16(d, 4) >= 0x168;

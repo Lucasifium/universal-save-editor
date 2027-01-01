@@ -59,9 +59,9 @@ fn player(d: &[u8]) -> Option<(usize, usize)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Red Faction save".into());
+        return Err(problem!(OtherFile, "not a Red Faction save").into());
     }
-    let (level, at) = player(d).ok_or("the player is missing from this save")?;
+    let (level, at) = player(d).ok_or(problem!(NoPlayer, "the player is missing from this save"))?;
     let mut b = Builder::new(d);
     b.info(&["Save", "Title"], text(d, TITLE, 0x30));
     b.info(&["Save", "Level"], text(d, LEVEL_NAMES + level * 0x20, 0x20));

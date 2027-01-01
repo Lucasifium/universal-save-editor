@@ -89,7 +89,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, 999_999);
         return Ok(b.finish(ESCHA, Checksum::None).with_note(crate::i18n::tx("Close the game first.")));
     }
-    let (name, cole, tickets) = locate(d).ok_or("not an Atelier Sophie or Firis save")?;
+    let (name, cole, tickets) = locate(d).ok_or(problem!(OtherFile, "not an Atelier Sophie or Firis save"))?;
     let mut b = Builder::new(d);
     b.big_endian = true;
     b.info(&["Save", "Game"], if tickets.is_some() { "Atelier Sophie" } else { "Atelier Firis" });

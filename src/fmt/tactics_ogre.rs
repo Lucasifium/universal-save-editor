@@ -153,11 +153,11 @@ fn stock(b: &mut Builder, list: &str, name: &str, at: usize, least: i64) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("Not a Tactics Ogre: Reborn save".into());
+        return Err(problem!(OtherFile, "Not a Tactics Ogre: Reborn save").into());
     }
-    let main = unpack(d).ok_or("This Tactics Ogre: Reborn save is damaged (its checksum is wrong)")?;
+    let main = unpack(d).ok_or(problem!(Checksum, "This Tactics Ogre: Reborn save is damaged (its checksum is wrong)"))?;
     if !is_normal(&main) {
-        return Err("This Tactics Ogre: Reborn save has a layout that is not known".into());
+        return Err(problem!(Layout, "This Tactics Ogre: Reborn save has a layout that is not known").into());
     }
     let m = &main[..];
     let mut b = Builder::new(m);

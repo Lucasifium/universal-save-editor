@@ -247,7 +247,7 @@ fn why_off(none: bool, scope: &str) -> String {
 fn button_for(game: Game, list: Result<Vec<Stack>, &'static str>, scope: &str, ui: &mut Ui, cx: &mut GameCtx) {
     match list {
         Err(why) => {
-            ui.weak(crate::i18n::tr_any(why));
+            ui.weak(crate::problem::shown(crate::i18n::tr_any(why)));
         }
         Ok(list) => {
             let low = list.iter().filter(|s| s.have < s.cap).count();

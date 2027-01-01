@@ -472,13 +472,13 @@ fn dark_messiah(d: &[u8], map: &str, pf: &[(String, Rec)]) -> TreeDoc {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let c = container(d).ok_or("not a Half-Life save container")?;
-    let engine = c.engine().ok_or("unknown save version")?;
+    let c = container(d).ok_or(problem!(OtherFile, "not a Half-Life save container"))?;
+    let engine = c.engine().ok_or(problem!(Version, "unknown save version"))?;
     let map = c.map(d).ok_or("the save names no map")?;
     let want = format!("{map}.hl1");
-    let &(_, start, len) = c.files.iter().find(|f| f.0.eq_ignore_ascii_case(&want)).ok_or("the current map isn't in the save")?;
-    let lv = level(d, engine, start, len).ok_or("couldn't read the map's entity state")?;
-    let pi = lv.ents.iter().position(|e| e.class == "player" && e.end > e.start).ok_or("no player in the current map")?;
+    let &(_, start, len) = c.files.iter().find(|f| f.0.eq_ignore_ascii_case(&want)).ok_or(problem!(Missing, "the current map isn't in the save"))?;
+    let lv = level(d, engine, start, len).ok_or(problem!(Damaged, "couldn't read the map's entity state"))?;
+    let pi = lv.ents.iter().position(|e| e.class == "player" && e.end > e.start).ok_or(problem!(NoPlayer, "no player in the current map"))?;
     let pf = lv.fields(d, &lv.ents[pi]);
     if engine == Engine::Source2 {
         return parse_alyx(d, &c, &map, &lv, &pf);
@@ -1092,7 +1092,7 @@ pub(crate) mod tests {
                     return Err("no-edit write differs".into());
                 }
                 let before = doc.view.clone();
-                let h = before.pointer("/Player/Health").and_then(|x| x.as_f64()).ok_or("no health")?;
+                let h = before.pointer("/Player/Health").and_then(|x| x.as_f64()).ok_or(problem!(Missing, "no health"))?;
                 let nh = if h >= 999.0 { h - 1.0 } else { h + 1.0 };
                 doc.set("/Player/Health", if nh.fract() == 0.0 { serde_json::json!(nh as i64) } else { serde_json::json!(nh) })?;
                 let ammo = before.pointer("/Ammo").and_then(|a| a.as_object()).and_then(|a| a.iter().next().map(|(k, v)| (k.clone(), v.as_i64().unwrap_or(0))));
@@ -1101,22 +1101,22 @@ pub(crate) mod tests {
                 }
                 let out = doc.to_bytes()?;
                 if out.len() != d.len() {
-                    return Err("size changed".into());
+                    return Err(problem!(SameSize, "size changed").into());
                 }
                 let mut after = parse(&out)?.view;
                 if after.pointer("/Player/Health").and_then(|x| x.as_f64()) != Some(nh) {
-                    return Err("health didn't read back".into());
+                    return Err(problem!(Reread, "health didn't read back").into());
                 }
                 *after.pointer_mut("/Player/Health").unwrap() = before.pointer("/Player/Health").unwrap().clone();
                 if let Some((k, v)) = &ammo {
                     let p = format!("/Ammo/{}", crate::json_view::pointer_escape(k));
                     if after.pointer(&p).and_then(|x| x.as_i64()) != Some(v + 7) {
-                        return Err("ammo didn't read back".into());
+                        return Err(problem!(Reread, "ammo didn't read back").into());
                     }
                     *after.pointer_mut(&p).unwrap() = (*v).into();
                 }
                 if after != before {
-                    return Err("other values changed".into());
+                    return Err(problem!(Reread, "other values changed").into());
                 }
                 let differ = d.iter().zip(&out).filter(|(a, b)| a != b).count();
                 Ok(format!("{} bytes differ; {}", differ, serde_json::to_string(&before).unwrap()))

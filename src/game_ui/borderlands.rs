@@ -296,7 +296,7 @@ fn add_gear_panel(ui: &mut Ui, cx: &mut GameCtx, title: &str, hint: &str, check:
         });
         match &parsed {
             Err(e) if !text.trim().is_empty() => {
-                ui.colored_label(theme::fg(ui, theme::ERR), crate::i18n::tr_any(e));
+                ui.colored_label(theme::fg(ui, theme::ERR), crate::problem::shown(crate::i18n::tr_any(e)));
             }
             Ok(v) if !v.is_empty() => {
                 ui.weak(trf("{0} code(s) ready to add.", &[&v.len()]));

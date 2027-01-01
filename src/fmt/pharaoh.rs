@@ -183,7 +183,7 @@ const GOODS: [(&str, u64); 20] = [
 const CLEOPATRA: [(&str, u64); 5] = [("Oil", 31), ("Henna", 32), ("Paint", 33), ("Lamps", 34), ("White marble", 35)];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    view(d).ok_or_else(|| "This is not a Pharaoh save.".into())
+    view(d).ok_or_else(|| problem!(OtherFile, "This is not a Pharaoh save").into())
 }
 
 fn view(d: &[u8]) -> Option<TreeDoc> {

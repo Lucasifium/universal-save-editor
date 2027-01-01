@@ -43,7 +43,7 @@ const MAX_DEPTH: usize = 200;
 
 impl R<'_> {
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
-        let b = self.d.get(self.pos..self.pos + n).ok_or("unexpected end of save")?;
+        let b = self.d.get(self.pos..self.pos + n).ok_or(problem!(CutOff, "unexpected end of save"))?;
         self.pos += n;
         Ok(b)
     }
@@ -64,13 +64,13 @@ impl R<'_> {
         Ok(Some(String::from_utf8_lossy(self.take(n as usize)?).into_owned()))
     }
     fn name(&mut self) -> Result<String, String> {
-        self.string()?.ok_or_else(|| "missing name".to_string())
+        self.string()?.ok_or_else(|| problem!(Missing, "missing name").to_string())
     }
 }
 
 fn type_info(r: &mut R) -> Result<TypeInfo, String> {
     r.depth += 1;
-    let t = if r.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { one_type_info(r) };
+    let t = if r.depth > MAX_DEPTH { Err(problem!(Layout, "nested too deeply").into()) } else { one_type_info(r) };
     r.depth -= 1;
     t
 }
@@ -93,7 +93,7 @@ fn one_type_info(r: &mut R) -> Result<TypeInfo, String> {
 fn templates(r: &mut R) -> Result<HashMap<String, Template>, String> {
     let n = r.i32()?;
     if !(0..100_000).contains(&n) {
-        return Err("bad template count".into());
+        return Err(problem!(Damaged, "bad template count").into());
     }
     let mut out = HashMap::new();
     for _ in 0..n {
@@ -184,7 +184,7 @@ impl<'a> Reader<'a> {
 
     fn template(&mut self, name: &str, ptr: &str) -> Result<Value, String> {
         self.r.depth += 1;
-        let v = if self.r.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.members(name, ptr) };
+        let v = if self.r.depth > MAX_DEPTH { Err(problem!(Layout, "nested too deeply").into()) } else { self.members(name, ptr) };
         self.r.depth -= 1;
         v
     }
@@ -202,7 +202,7 @@ impl<'a> Reader<'a> {
 
     fn value(&mut self, ty: &TypeInfo, ptr: &str) -> Result<Value, String> {
         self.r.depth += 1;
-        let v = if self.r.depth > MAX_DEPTH { Err("nested too deeply".into()) } else { self.one_value(ty, ptr) };
+        let v = if self.r.depth > MAX_DEPTH { Err(problem!(Layout, "nested too deeply").into()) } else { self.one_value(ty, ptr) };
         self.r.depth -= 1;
         v
     }
@@ -211,7 +211,7 @@ impl<'a> Reader<'a> {
     /// what a file of this size could have.
     fn count(&mut self) -> Result<Option<usize>, String> {
         match usize::try_from(self.r.i32()?) {
-            Ok(n) if n > self.r.d.len() => Err("a list longer than the file".into()),
+            Ok(n) if n > self.r.d.len() => Err(problem!(CutOff, "a list longer than the file").into()),
             n => Ok(n.ok()),
         }
     }
@@ -245,7 +245,7 @@ impl<'a> Reader<'a> {
                 let start = self.r.pos;
                 let v = self.template(&name, ptr)?;
                 if self.r.pos != start + len as usize {
-                    return Err(format!("{name}: length mismatch"));
+                    return Err(problem!(Damaged, fmt "{name}: length mismatch"));
                 }
                 Ok(v)
             }
@@ -317,7 +317,7 @@ impl<'a> Reader<'a> {
                 self.editable.retain(|p, _| !p.starts_with(&prefix));
                 Ok(Value::Object(m))
             }
-            c => Err(format!("unknown type {c}")),
+            c => Err(problem!(Layout, fmt "unknown type {c}")),
         }
     }
 }
@@ -396,21 +396,21 @@ impl OniBackend {
         Ok(match leaf.code {
             1 => vec![int_in(v, i8::MIN as i128, i8::MAX as i128, "This value")? as i8 as u8],
             2 => vec![int_in(v, 0, 255, "This value")? as u8],
-            3 => vec![u8::from(v.as_bool().ok_or("tick or untick it")?)],
+            3 => vec![u8::from(v.as_bool().ok_or(problem!(OnOff))?)],
             4 => (int_in(v, i16::MIN as i128, i16::MAX as i128, "This value")? as i16).to_le_bytes().to_vec(),
             5 => (int_in(v, 0, u16::MAX as i128, "This value")? as u16).to_le_bytes().to_vec(),
             6 | 13 => (int_in(v, i32::MIN as i128, i32::MAX as i128, "This value")? as i32).to_le_bytes().to_vec(),
             7 => (int_in(v, 0, u32::MAX as i128, "This value")? as u32).to_le_bytes().to_vec(),
             8 => (int_in(v, i64::MIN as i128, i64::MAX as i128, "This value")? as i64).to_le_bytes().to_vec(),
             9 => (int_in(v, 0, u64::MAX as i128, "This value")? as u64).to_le_bytes().to_vec(),
-            10 => (v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")? as f32).to_le_bytes().to_vec(),
+            10 => (v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))? as f32).to_le_bytes().to_vec(),
             TEXT => {
-                let s = v.as_str().ok_or("expected text")?.trim();
+                let s = v.as_str().ok_or(problem!(Text))?.trim();
                 if s.is_empty() {
-                    return Err("the name can't be empty".into());
+                    return Err(problem!(Empty).into());
                 }
                 if s.chars().count() > 60 {
-                    return Err("names can be at most 60 characters".into());
+                    return Err("a name can have 60 letters at most".into());
                 }
                 let mut b = (s.len() as i32).to_le_bytes().to_vec();
                 b.extend_from_slice(s.as_bytes());
@@ -418,7 +418,7 @@ impl OniBackend {
             }
             MAP_EDITS => return Err("map edits are applied separately".into()),
             TRAITS | SKILLS | INTERESTS => list_bytes(leaf.code, v)?,
-            _ => v.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")?.to_le_bytes().to_vec(),
+            _ => v.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))?.to_le_bytes().to_vec(),
         })
     }
 }
@@ -432,17 +432,17 @@ fn list_bytes(code: u8, v: &Value) -> Result<Vec<u8>, String> {
     };
     let mut out = vec![];
     let n = if code == TRAITS {
-        let list = v.as_array().ok_or("expected a list")?;
+        let list = v.as_array().ok_or(problem!(Layout, "expected a list"))?;
         for t in list {
-            text(&mut out, t.as_str().ok_or("expected text")?);
+            text(&mut out, t.as_str().ok_or(problem!(Text))?);
         }
         list.len()
     } else {
-        let m = v.as_object().ok_or("expected a list")?;
+        let m = v.as_object().ok_or(problem!(Layout, "expected a list"))?;
         for x in m.values() {
             match code {
-                SKILLS => out.push(u8::from(x.as_bool().ok_or("tick or untick it")?)),
-                _ => out.extend_from_slice(&(x.as_f64().filter(|f| f.is_finite()).ok_or("expected a number")? as f32).to_le_bytes()),
+                SKILLS => out.push(u8::from(x.as_bool().ok_or(problem!(OnOff))?)),
+                _ => out.extend_from_slice(&(x.as_f64().filter(|f| f.is_finite()).ok_or(problem!(Number))? as f32).to_le_bytes()),
             }
         }
         for k in m.keys() {
@@ -450,7 +450,7 @@ fn list_bytes(code: u8, v: &Value) -> Result<Vec<u8>, String> {
                 text(&mut out, k);
             } else {
                 out.extend_from_slice(&4i32.to_le_bytes());
-                out.extend_from_slice(&k.parse::<i32>().map_err(|_| "expected a number")?.to_le_bytes());
+                out.extend_from_slice(&k.parse::<i32>().map_err(|_| problem!(Number))?.to_le_bytes());
             }
         }
         m.len()
@@ -472,7 +472,7 @@ impl Backend for OniBackend {
             let leaf = &self.leaves[*l];
             match leaf.code {
                 MAP_EDITS => {
-                    let ops = oni_map::parse_ops(v.as_str().ok_or("expected text")?)?;
+                    let ops = oni_map::parse_ops(v.as_str().ok_or(problem!(Text))?)?;
                     if let Some(map) = &self.map {
                         map.apply_to_body(&mut body, &ops)?;
                     }
@@ -521,8 +521,8 @@ impl Backend for OniBackend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if self.leaves[leaf].code == MAP_EDITS {
-            let map = self.map.as_ref().ok_or("this save's map couldn't be read")?;
-            return oni_map::parse_ops(v.as_str().ok_or("expected text")?)?.iter().try_for_each(|op| oni_map::op_ok(op, map));
+            let map = self.map.as_ref().ok_or(problem!(Damaged, "this save's map couldn't be read"))?;
+            return oni_map::parse_ops(v.as_str().ok_or(problem!(Text))?)?.iter().try_for_each(|op| oni_map::op_ok(op, map));
         }
         Self::encode(&self.leaves[leaf], v).map(|_| ())
     }
@@ -580,7 +580,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut b = R { d: &body, pos: 0, depth: 0 };
     if b.name()? != "world" {
-        return Err("no world in this save".into());
+        return Err(problem!(Missing, "no world in this save").into());
     }
     let root_type = b.name()?;
     // The world root: its size and the map's discovered cells.
@@ -593,7 +593,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let sim_at = b.pos;
     b.take(sim.max(0) as usize)?;
     if b.take(4)? != b"KSAV" {
-        return Err("KSAV marker missing".into());
+        return Err(problem!(Missing, "KSAV marker missing").into());
     }
     b.take(8)?;
 
@@ -784,7 +784,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             rd.r.pos = end;
         }
         if rd.r.pos != start + len {
-            return Err("game object data didn't add up".into());
+            return Err(problem!(Damaged, "game object data didn't add up").into());
         }
     }
     let mut colony = Map::new();

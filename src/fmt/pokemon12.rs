@@ -230,10 +230,10 @@ fn encode_text(s: &str, len: usize, fill: usize, max: usize, orig: &[u8], g2: bo
         i += 1;
     }
     if out.is_empty() {
-        return Err("a name can't be empty".into());
+        return Err(problem!(Empty).into());
     }
     if out.len() > max {
-        return Err(format!("names can be at most {max} characters"));
+        return Err(format!("a name can have {max} letters at most"));
     }
     out.resize(fill.max(out.len() + 1).min(len), TERM);
     out.extend_from_slice(&orig[out.len().min(orig.len())..len.min(orig.len())]);
@@ -468,7 +468,7 @@ struct GbBackend {
 }
 
 fn as_str(v: &Value) -> Result<&str, String> {
-    v.as_str().ok_or_else(|| "expected text".into())
+    v.as_str().ok_or_else(|| problem!(Text).into())
 }
 
 fn num_at(view: &Value, ptr: &str) -> u32 {
@@ -588,11 +588,11 @@ impl Backend for GbBackend {
                     out[*at..*at + *size].copy_from_slice(&to_bcd(n, *size));
                 }
                 Field::Bit { at, bit } => {
-                    let on = v.as_bool().ok_or("expected on/off")?;
+                    let on = v.as_bool().ok_or(problem!(OnOff))?;
                     out[*at] = if on { out[*at] | 1 << bit } else { out[*at] & !(1 << bit) };
                 }
                 Field::Dex { species } => {
-                    let state = STATES.iter().position(|s| v == s).ok_or("unknown state")?;
+                    let state = STATES.iter().position(|s| v == s).ok_or(problem!(NotInGame))?;
                     let (caught, seen) = offsets(self.game).dex;
                     let (byte, bit) = ((species - 1) / 8, (species - 1) % 8);
                     for (at, on) in [(caught + byte, state == 2), (seen + byte, state > 0)] {
@@ -620,7 +620,7 @@ impl Backend for GbBackend {
                     let put = |out: &mut [u8], off: usize, size: usize, n: u32| out[r + off..r + off + size].copy_from_slice(&n.to_be_bytes()[4 - size..]);
                     match *part {
                         Part::Species => {
-                            let sp = index_of(self.species_names(), as_str(v)?).ok_or("unknown Pokémon")?;
+                            let sp = index_of(self.species_names(), as_str(v)?).ok_or(problem!(NotInGame))?;
                             out[r] = sp as u8;
                             if out[m.list.species_at(m.slot)] != 0xFD {
                                 out[m.list.species_at(m.slot)] = sp as u8;
@@ -651,11 +651,11 @@ impl Backend for GbBackend {
                             }
                         }
                         Part::Experience => put(&mut out, if g2 { 8 } else { 0x0E }, 3, int(0xFF_FFFF)?),
-                        Part::HeldItem => out[r + 1] = index_of(self.items(), as_str(v)?).ok_or("unknown item")? as u8,
+                        Part::HeldItem => out[r + 1] = index_of(self.items(), as_str(v)?).ok_or(problem!(NotInGame))? as u8,
                         // The IVs that go with it are changed along with it.
                         Part::Shiny => {}
                         Part::Friendship => out[r + 0x1B] = int(255)? as u8,
-                        Part::Move(i) => out[r + if g2 { 2 } else { 8 } + i] = index_of(self.moves(), as_str(v)?).ok_or("unknown move")? as u8,
+                        Part::Move(i) => out[r + if g2 { 2 } else { 8 } + i] = index_of(self.moves(), as_str(v)?).ok_or(problem!(NotInGame))? as u8,
                         Part::Pp(i) => {
                             let at = r + if g2 { 0x17 } else { 0x1D } + i;
                             out[at] = (out[at] & 0xC0) | int(63)? as u8;
@@ -683,7 +683,7 @@ impl Backend for GbBackend {
             let Some(slots) = self.lists.get(&list) else { continue };
             let mut entries: Vec<(u8, u8)> = Vec::new();
             for (item_ptr, qty_ptr) in slots {
-                let id = view.pointer(item_ptr).and_then(Value::as_str).and_then(|s| index_of(self.items(), s)).ok_or("unknown item")?;
+                let id = view.pointer(item_ptr).and_then(Value::as_str).and_then(|s| index_of(self.items(), s)).ok_or(problem!(NotInGame))?;
                 if id == 0 {
                     continue;
                 }
@@ -756,24 +756,24 @@ impl Backend for GbBackend {
         let g2 = self.g2();
         let known = |table: &[String], what: &str| -> Result<(), String> {
             let s = as_str(v)?;
-            index_of(table, s).map(|_| ()).ok_or_else(|| format!("there's no {what} called \u{201C}{s}\u{201D}"))
+            index_of(table, s).map(|_| ()).ok_or_else(|| problem!(NotInGame, fmt "there's no {what} called \u{201C}{s}\u{201D}"))
         };
         match &self.fields[leaf] {
             Field::Text { len, fill, max, .. } => encode_text(as_str(v)?, *len, *fill, *max, &vec![TERM; *len], g2).map(|_| ()),
             Field::Int { max, .. } | Field::Bcd { max, .. } => int_in(v, 0, *max as i128, "This value").map(|_| ()),
-            Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "expected on/off".into()),
+            Field::Bit { .. } => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
             Field::Gender { .. } => matches!(as_str(v)?, "Boy" | "Girl").then_some(()).ok_or_else(|| "choose Boy or Girl".into()),
             Field::ListItem { .. } => known(self.items(), "item"),
-            Field::Dex { .. } => STATES.iter().any(|s| v == s).then_some(()).ok_or_else(|| "unknown state".into()),
+            Field::Dex { .. } => STATES.iter().any(|s| v == s).then_some(()).ok_or_else(|| problem!(NotInGame).into()),
             Field::ListQty { .. } => int_in(v, 0, 99, "Quantity").map(|_| ()),
             Field::Mon { part, .. } => match part {
                 Part::Species => match index_of(self.species_names(), as_str(v)?) {
                     Some(i) if i > 0 && self.base(i).is_some() => Ok(()),
-                    _ => Err(format!("there's no Pokémon called \u{201C}{}\u{201D}", as_str(v)?)),
+                    _ => Err(problem!(NotInGame, fmt "there's no Pokémon called \u{201C}{}\u{201D}", as_str(v)?)),
                 },
                 Part::Nickname => encode_text(as_str(v)?, 11, 11, 10, &[TERM; 11], g2).map(|_| ()),
                 Part::HeldItem => known(self.items(), "item"),
-                Part::Shiny => v.as_bool().map(|_| ()).ok_or_else(|| "expected on/off".into()),
+                Part::Shiny => v.as_bool().map(|_| ()).ok_or_else(|| problem!(OnOff).into()),
                 Part::Move(_) => known(self.moves(), "move"),
                 Part::Level => int_in(v, 2, 100, "Level").map(|_| ()),
                 Part::Experience => int_in(v, 0, 1_640_000, "Experience").map(|_| ()),
@@ -1035,7 +1035,7 @@ impl Builder<'_> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let game = detect(d).ok_or("not a Generation I/II Pokémon save")?;
+    let game = detect(d).ok_or(problem!(OtherFile, "not a Generation I/II Pokémon save"))?;
     let g2 = game.g2();
     let o = offsets(game);
     let (stored, full) = game.sizes();

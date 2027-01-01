@@ -71,7 +71,7 @@ fn fighter(b: &mut Builder, path: &[&str], f: &Fighter) {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Shin Megami Tensei IV save".into());
+        return Err(problem!(OtherFile, "not a Shin Megami Tensei IV save").into());
     }
     let mut b = Builder::new(d);
     b.ranged(&["Game", "Macca"], 0x10C, Kind::U32, 0, 999_999);

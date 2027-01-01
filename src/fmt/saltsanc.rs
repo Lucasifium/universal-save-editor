@@ -75,7 +75,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let l = layout(d).ok_or("not a Salt and Sanctuary save")?;
+    let l = layout(d).ok_or(problem!(OtherFile, "not a Salt and Sanctuary save"))?;
     let mut b = Builder::new(d);
     b.info(&["Character", "Name"], l.name.clone());
     let at = |n: usize| l.hardcore + 1 + 4 * n;

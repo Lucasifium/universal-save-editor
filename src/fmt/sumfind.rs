@@ -195,7 +195,7 @@ impl Sum {
 
     /// `d` with the checksum written again.
     pub fn fix(&self, d: &mut [u8]) -> Result<(), String> {
-        let v = self.compute(d).ok_or("the file is too short for its checksum")?;
+        let v = self.compute(d).ok_or(problem!(CutOff, "the file is too short for its checksum"))?;
         d[self.at..self.at + v.len()].copy_from_slice(&v);
         Ok(())
     }
@@ -516,7 +516,7 @@ pub fn remembered(path: &std::path::Path) -> Option<Sum> {
 /// Remembers (or with `None`, forgets) the fix-up for this file.
 #[cfg(not(target_arch = "wasm32"))]
 pub fn remember(path: &std::path::Path, sum: Option<Sum>) -> Result<(), String> {
-    let file = store().ok_or("no settings folder")?;
+    let file = store().ok_or(problem!(Missing, "no settings folder"))?;
     let k = key(path);
     let old = std::fs::read_to_string(&file).unwrap_or_default();
     let mut lines: Vec<String> = old.lines().filter(|l| !l.starts_with(&format!("{k}\t"))).map(String::from).collect();

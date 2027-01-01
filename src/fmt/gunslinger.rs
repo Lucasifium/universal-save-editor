@@ -64,8 +64,8 @@ fn level(d: &[u8]) -> Option<Level> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let ammo = ammo(d).filter(|_| looks(d)).ok_or("This is not a Call of Juarez: Gunslinger save.")?;
-    let level = level(d).ok_or("The level in this Call of Juarez: Gunslinger save can't be read.")?;
+    let ammo = ammo(d).filter(|_| looks(d)).ok_or(problem!(OtherFile, "This is not a Call of Juarez: Gunslinger save"))?;
+    let level = level(d).ok_or(problem!(Damaged, "The level in this Call of Juarez: Gunslinger save can't be read"))?;
     let mut b = Builder::new(d);
     b.info(&["Silas", "Level"], level.level);
     b.info(&["Silas", "Next level at"], level.next);

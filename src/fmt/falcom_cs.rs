@@ -140,14 +140,14 @@ pub(super) fn experience(kind: &str, who: usize, level: u32) -> u32 {
 
 /// Items carry their number as a tag, levels "level" and the character's place.
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let g = GAMES.iter().find(|g| d.len() == g.size).ok_or("This value is out of range")?;
+    let g = GAMES.iter().find(|g| d.len() == g.size).ok_or(problem!(OutOfRange))?;
     let mut items = vec![];
     for c in chosen {
         let Some(who) = c.0.strip_prefix("level") else {
             items.push(c);
             continue;
         };
-        let (Ok(who), Ok(level)) = (who.parse::<usize>(), c.1.parse::<u16>()) else { return Err("This value is out of range".into()) };
+        let (Ok(who), Ok(level)) = (who.parse::<usize>(), c.1.parse::<u16>()) else { return Err(problem!(OutOfRange).into()) };
         let at = g.characters + who * g.stride;
         d[at + g.level..at + g.level + 2].copy_from_slice(&level.to_le_bytes());
         d[at + g.experience..at + g.experience + 4].copy_from_slice(&experience(g.kind, who, level.into()).to_le_bytes());
@@ -156,7 +156,7 @@ fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = game(d).ok_or("not a Trails of Cold Steel II, III or IV save")?;
+    let g = game(d).ok_or(problem!(OtherFile, "not a Trails of Cold Steel II, III or IV save"))?;
     let mut b = Builder::new(d);
     let mira = i64::from(le32(d, g.mira));
     b.ranged(&["Party", "Mira"], g.mira, Kind::U32, 0, mira.max(9_999_999));

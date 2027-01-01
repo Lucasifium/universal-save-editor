@@ -61,7 +61,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
         let mut entry = vec![0x0A, name.len() as u8];
         entry.extend(name.as_bytes());
         entry.push(0x10);
-        entry.extend(varint(now.parse().map_err(|_| "Not a whole number")?));
+        entry.extend(varint(now.parse().map_err(|_| problem!(Whole))?));
         d.splice(at.start - 1..at.end, [vec![entry.len() as u8], entry].concat());
     }
     Ok(())

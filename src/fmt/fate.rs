@@ -64,7 +64,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = places(d).ok_or("not a FATE save")?;
+    let p = places(d).ok_or(problem!(OtherFile, "not a FATE save"))?;
     let mut b = Builder::new(d);
     b.info(&["Hero", "Name"], d[p.name.0..p.name.1].iter().map(|b| super::bethesda::cp1252(*b)).collect::<String>());
     b.ranged(&["Hero", "Level"], p.level + LEVEL, Kind::I32, 1, open_to(9_999));

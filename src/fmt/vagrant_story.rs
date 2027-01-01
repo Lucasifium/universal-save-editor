@@ -156,7 +156,7 @@ fn armor(b: &mut Builder, label: &str, at: usize) {
 }
 
 pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
-    let d = &plain(file).ok_or("not a Vagrant Story save")?[..];
+    let d = &plain(file).ok_or(problem!(OtherFile, "not a Vagrant Story save"))?[..];
     let mut b = Builder::new(d);
     b.inside(file, |_, inner| {
         let mut out = inner.to_vec();

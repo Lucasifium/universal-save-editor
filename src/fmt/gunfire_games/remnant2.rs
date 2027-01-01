@@ -33,9 +33,9 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (class, at) = class(d).ok_or("not a Remnant II save")?;
+    let (class, at) = class(d).ok_or(problem!(OtherFile, "not a Remnant II save"))?;
     let made = if class == PROFILE_CLASS { profile(d, at) } else { world(d, at) };
-    made.ok_or_else(|| "this save could not be read".into())
+    made.ok_or_else(|| problem!(Damaged).into())
 }
 
 fn whole<T>(d: &[u8], at: usize, then: impl FnOnce(&Archive, &[Object]) -> Option<T>) -> Option<T> {
@@ -125,7 +125,7 @@ impl Rules for Points {
         for (points, traits) in &self.0 {
             let spent = Self::spent(traits, view, None);
             if points == ptr && v < spent {
-                return Err(format!("must be between {spent} and {}", spent.max(MOST_POINTS)));
+                return Err(format!("this must be a number from {spent} to {}", spent.max(MOST_POINTS)));
             }
             let now = view.pointer(ptr).and_then(Value::as_i64).unwrap_or(0);
             if traits.iter().any(|t| t == ptr) && v > now && spent - now + v > MOST_POINTS {

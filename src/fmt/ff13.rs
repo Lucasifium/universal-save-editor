@@ -143,17 +143,17 @@ fn put_id(d: &mut [u8], at: usize, id: &str) {
 
 /// Puts `id` in the first empty place of a bag.
 fn put_in(d: &mut [u8], bag: (usize, usize), id: &str, n: u32) -> Result<(), String> {
-    let e = (0..bag.1).map(|s| bag.0 + s * ENTRY).find(|e| text(d, *e).is_empty()).ok_or("The bag has no room for more kinds of this.")?;
+    let e = (0..bag.1).map(|s| bag.0 + s * ENTRY).find(|e| text(d, *e).is_empty()).ok_or(problem!(NoRoom, "The bag has no room for more kinds of this"))?;
     put_id(d, e, id);
     d[e + 16..e + 20].copy_from_slice(&n.to_be_bytes());
     Ok(())
 }
 
 fn set_level(d: &mut [u8], r: usize, g: &Gear, to: &str) -> Result<(), String> {
-    let (n, bonus) = [(g.top, g.last), (1, g.first)].into_iter().find(|(n, _)| level(*n) == to).ok_or("unknown level")?;
+    let (n, bonus) = [(g.top, g.last), (1, g.first)].into_iter().find(|(n, _)| level(*n) == to).ok_or(problem!(Lost, "unknown level"))?;
     d[r + LEVEL] = n;
     d[r + 18..r + 24].fill(0);
-    d[r + 24..r + 28].copy_from_slice(&bonus.ok_or("unknown bonus")?.to_be_bytes());
+    d[r + 24..r + 28].copy_from_slice(&bonus.ok_or(problem!(NotInGame))?.to_be_bytes());
     Ok(())
 }
 
@@ -164,24 +164,24 @@ fn change(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> 
         match what {
             _ if value == NOT_OWNED || value == "0" || value == "false" => {}
             "Items" | "Components" => {
-                let n = value.parse().map_err(|_| "not a number")?;
+                let n = value.parse().map_err(|_| problem!(Number))?;
                 put_in(d, if what == "Items" { ITEM_LIST } else { COMPONENT_LIST }, id, n)?;
             }
             "raise" => {
                 let r: usize = id.parse().map_err(|_| "not a record")?;
                 let is = text(d, r).to_string();
-                let g = WEAPONS.iter().chain(ACCESSORIES).find(|g| g.id == is).ok_or("unknown gear")?;
+                let g = WEAPONS.iter().chain(ACCESSORIES).find(|g| g.id == is).ok_or(problem!(Lost, "unknown gear"))?;
                 if *value != level(d[r + LEVEL]) {
                     set_level(d, r, g, value)?;
                 }
             }
             "weapon" | "accessory" => {
                 let (table, bag) = if what == "weapon" { (WEAPONS, WEAPON_LIST) } else { (ACCESSORIES, ACCESSORY_LIST) };
-                let g = table.iter().find(|g| g.id == id).ok_or("unknown gear")?;
+                let g = table.iter().find(|g| g.id == id).ok_or(problem!(Lost, "unknown gear"))?;
                 let used: HashSet<usize> = [WEAPON_LIST, ACCESSORY_LIST, RECENT_LIST].iter().flat_map(|l| (0..l.1).map(|s| l.0 + s * ENTRY)).filter_map(|e| record(d, e)).collect();
                 let i = (0..EQUIPMENT.1)
                     .find(|i| !used.contains(i) && text(d, EQUIPMENT.0 + i * RECORD).is_empty())
-                    .ok_or("The bag has no room for more kinds of this.")?;
+                    .ok_or(problem!(NoRoom, "The bag has no room for more kinds of this"))?;
                 let r = EQUIPMENT.0 + i * RECORD;
                 d[r..r + RECORD].fill(0);
                 put_id(d, r, id);
@@ -190,15 +190,15 @@ fn change(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> 
             }
             "ability" => {
                 let (who, id) = id.split_once('|').unwrap_or_default();
-                let at = CHARACTERS[who.parse::<usize>().map_err(|_| "not a character")?].0;
+                let at = CHARACTERS[who.parse::<usize>().map_err(|_| problem!(OtherFile, "not a character"))?].0;
                 let n = known(d, at).len();
                 if n >= ABILITY_LIST.1 {
-                    return Err("This character has no room for another ability.".into());
+                    return Err(problem!(NoRoom, "This character has no room for another ability").into());
                 }
                 put_id(d, at + ABILITY_LIST.0 + 16 * n, id);
                 d[at + ABILITY_COUNT..][..2].copy_from_slice(&(n as u16 + 1).to_be_bytes());
             }
-            _ => return Err("unknown change".into()),
+            _ => return Err(problem!(Lost, "unknown change").into()),
         }
     }
     Ok(())
@@ -318,7 +318,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not Final Fantasy XIII save data".into());
+        return Err(problem!(OtherFile, "not Final Fantasy XIII save data").into());
     }
     let mut b = Builder::new(d);
     b.big_endian = true;

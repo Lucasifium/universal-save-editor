@@ -196,7 +196,7 @@ fn packed(v: &Value) -> Result<Vec<u8>, String> {
     }
     let whole = v.as_i64().filter(|n| (0..1 << 28).contains(n));
     let Some(n) = whole.map(|n| n as u32) else {
-        let n = v.as_f64().ok_or("expected a number")?;
+        let n = v.as_f64().ok_or(problem!(Number))?;
         return Ok([&[5], &n.to_be_bytes()[..]].concat());
     };
     let more = |shift: u32| (n >> shift) as u8 & 0x7F | 0x80;
@@ -221,11 +221,11 @@ impl Backend for Amf {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         if self.data[self.spans[leaf].start] < 4 {
-            return if v.is_boolean() { Ok(()) } else { Err("must be true or false".into()) };
+            return if v.is_boolean() { Ok(()) } else { Err(problem!(OnOff).into()) };
         }
         match v.as_f64() {
             Some(n) if n.abs() <= MOST => Ok(()),
-            _ => Err(format!("must be a number between -{MOST} and {MOST}")),
+            _ => Err(format!("this must be a number from -{MOST} to {MOST}")),
         }
     }
 

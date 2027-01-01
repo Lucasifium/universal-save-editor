@@ -96,9 +96,9 @@ impl P<'_> {
         while let Some(&c) = self.s.get(self.i) {
             self.i += 1;
             match c {
-                _ if c == q => return String::from_utf8(out).map_err(|_| "bad text".into()),
+                _ if c == q => return String::from_utf8(out).map_err(|_| problem!(Damaged, "bad text").into()),
                 b'\\' => {
-                    let e = *self.s.get(self.i).ok_or("bad escape")?;
+                    let e = *self.s.get(self.i).ok_or(problem!(Damaged, "bad escape"))?;
                     self.i += 1;
                     match e {
                         b'n' => out.push(b'\n'),
@@ -120,16 +120,16 @@ impl P<'_> {
                                     _ => break,
                                 }
                             }
-                            out.push(u8::try_from(n).map_err(|_| "bad escape")?);
+                            out.push(u8::try_from(n).map_err(|_| problem!(Damaged, "bad escape"))?);
                         }
-                        _ => return Err("unsupported escape".into()),
+                        _ => return Err(problem!(Layout, "unsupported escape").into()),
                     }
                 }
                 b'\n' => return Err("line break in string".into()),
                 _ => out.push(c),
             }
         }
-        Err("unterminated string".into())
+        Err(problem!(Damaged, "unterminated string").into())
     }
 
     fn number(&mut self) -> Result<Value, String> {
@@ -147,7 +147,7 @@ impl P<'_> {
         }
         match t.parse::<f64>() {
             Ok(f) if f.is_finite() && !t.contains(['x', 'X']) => Ok(num(f)),
-            _ => Err(format!("unsupported number {t}")),
+            _ => Err(problem!(Layout, fmt "unsupported number {t}")),
         }
     }
 
@@ -162,7 +162,7 @@ impl P<'_> {
     fn value(&mut self, ptr: &str) -> Result<Value, String> {
         self.ws();
         let start = self.i;
-        let c = *self.s.get(self.i).ok_or("unexpected end")?;
+        let c = *self.s.get(self.i).ok_or(problem!(CutOff))?;
         let (v, kind) = match c {
             b'{' => return self.table(ptr),
             b'"' | b'\'' => (Value::String(self.string()?), Some(Kind::Str)),
@@ -177,7 +177,7 @@ impl P<'_> {
                     (Value::Null, None)
                 }
                 Some(name) if self.calls && self.s.get(self.i) == Some(&b'(') => return self.call(ptr, name),
-                _ => return Err("unsupported value".into()),
+                _ => return Err(problem!(Layout, "unsupported value").into()),
             },
         };
         if let Some(kind) = kind {
@@ -190,46 +190,46 @@ impl P<'_> {
     /// `loadstring("…")`: a packed function, which stays as it is.
     fn code(&mut self) -> Result<(), String> {
         if !self.eat(b'(') {
-            return Err("unsupported value".into());
+            return Err(problem!(Layout, "unsupported value").into());
         }
         self.ws();
         if self.s.get(self.i) != Some(&b'"') {
-            return Err("unsupported value".into());
+            return Err(problem!(Layout, "unsupported value").into());
         }
         self.i += 1;
         while let Some(&c) = self.s.get(self.i) {
             self.i += if c == b'\\' { 2 } else { 1 };
             if c == b'"' {
-                return if self.eat(b')') { Ok(()) } else { Err("unsupported value".into()) };
+                return if self.eat(b')') { Ok(()) } else { Err(problem!(Layout, "unsupported value").into()) };
             }
         }
-        Err("unterminated string".into())
+        Err(problem!(Damaged, "unterminated string").into())
     }
 
     /// `to_big({[1] = 4000, [2] = 0, },1)`: a number when only its first part counts, else the
     /// parts of a number too large for that, to look at.
     fn big(&mut self, ptr: &str) -> Result<Value, String> {
         if !self.eat(b'(') {
-            return Err("unsupported value".into());
+            return Err(problem!(Layout, "unsupported value").into());
         }
         self.ws();
         if self.s.get(self.i) != Some(&b'{') {
-            return Err("unsupported value".into());
+            return Err(problem!(Layout, "unsupported value").into());
         }
         let parts = self.table(ptr)?;
         if !self.eat(b',') {
-            return Err("unsupported value".into());
+            return Err(problem!(Layout, "unsupported value").into());
         }
         self.ws();
         let sign = self.number()?;
         if !self.eat(b')') {
-            return Err("unsupported value".into());
+            return Err(problem!(Layout, "unsupported value").into());
         }
         let mut amount = None;
         let mut plain = true;
         for (k, v) in parts.as_object().into_iter().flatten() {
             if v.is_object() {
-                return Err("unsupported value".into());
+                return Err(problem!(Layout, "unsupported value").into());
             }
             let leaf = self.editable.remove(&child(ptr, k));
             if k == "1" {
@@ -278,9 +278,9 @@ impl P<'_> {
             if start == self.s.len() {
                 return Ok(Value::Object(root));
             }
-            let name = self.ident().ok_or("expected a name")?;
+            let name = self.ident().ok_or(problem!(Layout, "expected a name"))?;
             if !self.eat(b'=') || !self.eat(b'{') || root.contains_key(&name) {
-                return Err("expected a table".into());
+                return Err(problem!(Layout, "expected a table").into());
             }
             self.i -= 1;
             let from = self.i;
@@ -297,7 +297,7 @@ impl P<'_> {
     fn entries(&mut self, ptr: &str, close: u8) -> Result<Value, String> {
         self.depth += 1;
         if self.depth > 200 {
-            return Err("tables nested too deeply".into());
+            return Err(problem!(Layout, "tables nested too deeply").into());
         }
         self.i += 1; // { or (
         let mut map = Map::new();
@@ -355,7 +355,7 @@ impl P<'_> {
             if !more {
                 self.ws();
                 if !self.eat(close) {
-                    return Err("expected , or }".into());
+                    return Err(problem!(Layout, "expected , or }").into());
                 }
                 break;
             }
@@ -529,7 +529,7 @@ impl Backend for LuaBackend {
                 (Kind::Str, Value::String(t)) => lua_string(t),
                 (Kind::Num | Kind::Big, Value::Number(n)) => n.to_string(),
                 (Kind::Bool, Value::Bool(b)) => b.to_string(),
-                _ => return Err("this value has to keep its type".into()),
+                _ => return Err(problem!(Kind, "this value has to keep its type").into()),
             };
             p.add(s.start, s.end, text.into_bytes());
         }
@@ -544,7 +544,7 @@ impl Backend for LuaBackend {
             (Kind::Big, Value::Number(_)) => Err("This value can't be negative".into()),
             (Kind::Table, Value::Object(_)) if storable(v) => Ok(()),
             (Kind::Table, Value::Object(_)) => Err("a Lua table can't hold this value".into()),
-            _ => Err("this value has to keep its type".into()),
+            _ => Err(problem!(Kind, "this value has to keep its type").into()),
         }
     }
 
@@ -648,7 +648,7 @@ pub fn looks(text: &str) -> bool {
 
 pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let Some((start, name)) = head(text) else {
-        return Err("not a Lua table".into());
+        return Err(problem!(OtherFile, "not a Lua table").into());
     };
     let s = text.as_bytes();
     let mut p = P::new(s, start);
@@ -664,16 +664,16 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if let Some(name) = name {
         // `return <name>` closes the `local` form.
         let rest = &text[p.i..];
-        let tail = rest.strip_prefix("return").map(str::trim).ok_or("unexpected text after the table")?;
+        let tail = rest.strip_prefix("return").map(str::trim).ok_or(problem!(Layout, "unexpected text after the table"))?;
         if tail != name {
-            return Err("unexpected text after the table".into());
+            return Err(problem!(Layout, "unexpected text after the table").into());
         }
         p.i = s.len();
     }
     // A Don't Starve Together world ends with a NUL byte.
     let world = root.pointer("/world_network/persistdata").is_some() && root.get("ents").is_some();
     if p.i != s.len() && !(world && s[p.i..].iter().all(|&b| b == 0)) {
-        return Err("unexpected text after the table".into());
+        return Err(problem!(Layout, "unexpected text after the table").into());
     }
     if world {
         return Ok(dst_world(text, root, p, Form::One));
@@ -734,11 +734,11 @@ impl P<'_> {
             self.i += 1;
             self.ws();
             if !matches!(self.s.get(self.i), Some(b'"' | b'\'')) {
-                return Err("expected a quoted key".into());
+                return Err(problem!(Layout, "expected a quoted key").into());
             }
             keys.push(self.string()?);
             if keys.len() > 200 {
-                return Err("tables nested too deeply".into());
+                return Err(problem!(Layout, "tables nested too deeply").into());
             }
             if !self.eat(b']') {
                 return Err("expected ]".into());
@@ -757,43 +757,43 @@ impl P<'_> {
         loop {
             self.ws();
             if self.i >= s.len() {
-                return Err("the file ends before `return savedata`".into());
+                return Err(problem!(CutOff, "the file ends before `return savedata`").into());
             }
             if self.keyword("local") {
                 self.ws();
-                let name = self.ident().ok_or("expected a name")?;
+                let name = self.ident().ok_or(problem!(Layout, "expected a name"))?;
                 if !self.eat(b'=') || !self.eat(b'{') || !self.eat(b'}') {
-                    return Err(format!("unexpected value for {name}"));
+                    return Err(problem!(Layout, fmt "unexpected value for {name}"));
                 }
                 continue;
             }
             if self.keyword("return") {
                 self.ws();
                 if self.ident().as_deref() != Some("savedata") {
-                    return Err("unexpected return".into());
+                    return Err(problem!(Layout, "unexpected return").into());
                 }
                 while self.i < s.len() && (s[self.i].is_ascii_whitespace() || s[self.i] == 0) {
                     self.i += 1;
                 }
                 if self.i != s.len() {
-                    return Err("unexpected text after `return savedata`".into());
+                    return Err(problem!(Layout, "unexpected text after `return savedata`").into());
                 }
                 break;
             }
-            let name = self.ident().ok_or("expected a statement")?;
+            let name = self.ident().ok_or(problem!(Layout, "expected a statement"))?;
             let keys = self.index_chain()?;
             if !self.eat(b'=') {
-                return Err("expected =".into());
+                return Err(problem!(Layout, "expected =").into());
             }
             match name.as_str() {
                 "tablefunctions" => {
-                    let [key] = &keys[..] else { return Err("unexpected function name".into()) };
+                    let [key] = &keys[..] else { return Err(problem!(Layout, "unexpected function name").into()) };
                     if !self.keyword("function") || !self.eat(b'(') || !self.eat(b')') || !self.keyword("return") {
-                        return Err("expected function() return".into());
+                        return Err(problem!(Layout, "expected function() return").into());
                     }
                     self.ws();
                     if s.get(self.i) != Some(&b'{') {
-                        return Err("expected a table".into());
+                        return Err(problem!(Layout, "expected a table").into());
                     }
                     let outer = std::mem::take(&mut self.editable);
                     let places = self.places.as_mut().map(std::mem::take);
@@ -801,7 +801,7 @@ impl P<'_> {
                     let leaves = std::mem::replace(&mut self.editable, outer);
                     let inner = self.places.as_mut().zip(places).map(|(now, before)| std::mem::replace(now, before)).unwrap_or_default();
                     if !self.keyword("end") {
-                        return Err("expected end".into());
+                        return Err(problem!(Layout, "expected end").into());
                     }
                     pending.insert(key.clone(), (v, leaves, inner));
                 }
@@ -815,12 +815,12 @@ impl P<'_> {
                         self.table(&ptr)?
                     } else {
                         if self.ident().as_deref() != Some("tablefunctions") {
-                            return Err("expected a table function".into());
+                            return Err(problem!(Layout, "expected a table function").into());
                         }
                         let fk = self.index_chain()?;
-                        let [fk] = &fk[..] else { return Err("unexpected function name".into()) };
+                        let [fk] = &fk[..] else { return Err(problem!(Layout, "unexpected function name").into()) };
                         if !self.eat(b'(') || !self.eat(b')') {
-                            return Err("expected ()".into());
+                            return Err(problem!(Layout, "expected ()").into());
                         }
                         let (v, leaves, inner) = pending.remove(fk).ok_or("a table function is used before it is defined")?;
                         for (k, id) in leaves {
@@ -838,7 +838,7 @@ impl P<'_> {
                     }
                     at.insert(keys[keys.len() - 1].clone(), v);
                 }
-                _ => return Err(format!("unexpected statement {name}")),
+                _ => return Err(problem!(Layout, fmt "unexpected statement {name}")),
             }
         }
         Ok(root)
@@ -847,7 +847,7 @@ impl P<'_> {
 
 pub fn parse_dst_session(text: &str) -> Result<TreeDoc, String> {
     if !looks_dst_session(text) {
-        return Err("not a Don't Starve Together session".into());
+        return Err(problem!(OtherFile, "not a Don't Starve Together session").into());
     }
     let mut p = P::new(text.as_bytes(), 0);
     let root = Value::Object(p.world()?);
@@ -901,7 +901,7 @@ impl Backend for DstPlayerBackend {
         let text = self.lua.write(view, changes)?;
         let n = text.len();
         if n >= 0x8000 {
-            return Err("the player's text would be too long for the file's length field".into());
+            return Err(problem!(TextTooLong, "the player's text would be too long for the file's length field").into());
         }
         let mut out = vec![3, ((n >> 1) & 0x7f) as u8, (((n & 1) << 7) | (n >> 8)) as u8];
         out.extend(text);
@@ -937,7 +937,7 @@ impl Backend for DstPlayerBackend {
 
 /// Reads a player file: its Lua table as it is.
 pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
-    let (text, tail) = dst_player_text(d).ok_or("not a Don't Starve Together player file")?;
+    let (text, tail) = dst_player_text(d).ok_or(problem!(OtherFile, "not a Don't Starve Together player file"))?;
     let mut doc_parts = {
         let s = text.as_bytes();
         let mut p = P::new(s, 6);
@@ -945,7 +945,7 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
         let root = p.table("")?;
         p.ws();
         if p.i != s.len() {
-            return Err("unexpected text after the table".into());
+            return Err(problem!(Layout, "unexpected text after the table").into());
         }
         (root, p.editable, p.spans)
     };
@@ -972,24 +972,24 @@ pub fn parse_objects(raw: &str) -> Result<TreeDoc, String> {
             break;
         }
         if !raw.as_bytes()[p.i..].starts_with(OBJECT.as_bytes()) {
-            return Err("not an object of the game".into());
+            return Err(problem!(OtherFile, "not an object of the game").into());
         }
         p.i += OBJECT.len();
         let mut names = vec![];
         while p.i < raw.len() && matches!(raw.as_bytes()[p.i], b'"') {
             names.push(p.string()?);
             if !p.eat(b',') {
-                return Err("expected a comma".into());
+                return Err(problem!(Layout, "expected a comma").into());
             }
             p.ws();
         }
         let name = names.into_iter().next().ok_or("an object without a name")?;
         if root.contains_key(&name) || raw.as_bytes().get(p.i) != Some(&b'{') {
-            return Err("expected a table".into());
+            return Err(problem!(Layout, "expected a table").into());
         }
         let v = p.table(&child("", &name))?;
         if !(p.eat(b')') && p.eat(b';')) {
-            return Err("expected the end of the object".into());
+            return Err(problem!(Layout, "expected the end of the object").into());
         }
         root.insert(name, v);
     }

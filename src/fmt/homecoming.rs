@@ -117,7 +117,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if d.len() != SIZE || seal(d).to_le_bytes() != d[..4] {
-        return Err("This Silent Hill: Homecoming save is damaged: its checksum does not match.".into());
+        return Err(problem!(Checksum, "This Silent Hill: Homecoming save is damaged: its checksum does not match").into());
     }
     let mut open = d.to_vec();
     for i in 0..SLOTS {
@@ -145,7 +145,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if b.is_empty() {
-        return Err("There is no saved game in this file yet.".into());
+        return Err(problem!(Nothing, "There is no saved game in this file yet").into());
     }
     Ok(b.finish(KIND, Checksum::None))
 }

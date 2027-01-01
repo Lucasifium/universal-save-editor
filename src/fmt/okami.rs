@@ -39,7 +39,7 @@ pub fn looks_like(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_like(d) {
-        return Err("not an Okami HD save".into());
+        return Err(problem!(OtherFile, "not an Okami HD save").into());
     }
     let mut b = Builder::new(d);
     let many = d.chunks_exact(SLOT).filter(|s| used(s)).count() > 1;

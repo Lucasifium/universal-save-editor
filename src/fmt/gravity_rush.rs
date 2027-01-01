@@ -42,7 +42,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let gems = number(d, GEMS, CARRIED).filter(|_| looks(d)).ok_or("not a Gravity Rush save")?;
+    let gems = number(d, GEMS, CARRIED).filter(|_| looks(d)).ok_or(problem!(OtherFile, "not a Gravity Rush save"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Status", "Precious Gems", "Value"], gems, Kind::F32Int, 0, OPEN);
     for (name, key) in [("Music volume", hash("VolumeBGM")), ("Sound volume", hash("VolumeSE"))] {

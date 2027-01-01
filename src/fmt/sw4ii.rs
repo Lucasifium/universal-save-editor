@@ -78,7 +78,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let p = unpack(d).ok_or("not a Samurai Warriors 4-II save")?;
+    let p = unpack(d).ok_or(problem!(OtherFile, "not a Samurai Warriors 4-II save"))?;
     let mut b = Builder::new(&p);
     b.ranged(&["Army", "Gold"], P + 0xCB82, Kind::U32, 0, 999_999);
     for (i, c) in ["Red", "Green", "Blue", "Yellow", "Purple"].iter().enumerate() {

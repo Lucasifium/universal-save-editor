@@ -25,7 +25,7 @@ impl Key {
         }
         let text = std::str::from_utf8(d).map_err(|e| e.to_string())?;
         let units: Vec<u16> = text.encode_utf16().zip(key).map(|(u, k)| u ^ u16::from(*k)).collect();
-        String::from_utf16(&units).map(String::into_bytes).map_err(|_| "a character can't be written with this file's key".into())
+        String::from_utf16(&units).map(String::into_bytes).map_err(|_| problem!(Repack, "a character can't be written with this file's key").into())
     }
 
     pub fn describe(&self) -> String {

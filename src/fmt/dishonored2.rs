@@ -414,14 +414,14 @@ impl Backend for B {
         }
         let mut p = self.0.plain.clone();
         for (leaf, v) in changes {
-            let n = v.as_i64().filter(|n| (0..=self.max(*leaf)).contains(n)).ok_or("Value out of range")?;
+            let n = v.as_i64().filter(|n| (0..=self.max(*leaf)).contains(n)).ok_or(problem!(OutOfRange))?;
             match *leaf {
                 WHALEBONE => {
                     let at = self.0.whalebone;
                     p[at..at + 4].copy_from_slice(&(n as f32).to_le_bytes());
                 }
                 l => {
-                    let at = self.0.items.get(l - 1).ok_or("Not editable")?.0;
+                    let at = self.0.items.get(l - 1).ok_or(problem!(Fixed))?.0;
                     p[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
                     if n > 0 && p[at + HAD] == 0 {
                         p[at + HAD] = 1;
@@ -433,14 +433,14 @@ impl Backend for B {
         // Never hand back a file that doesn't read back to exactly what was meant.
         match decode(&out) {
             Some(back) if back == p => Ok(out),
-            _ => Err("The save could not be packed again safely".into()),
+            _ => Err(problem!(Repack, "The save could not be packed again safely").into()),
         }
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let max = self.max(leaf);
         match v.as_i64() {
             Some(n) if (0..=max).contains(&n) => Ok(()),
-            _ => Err(format!("Must be a whole number from 0 to {max}")),
+            _ => Err(format!("this must be a whole number from 0 to {max}")),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {

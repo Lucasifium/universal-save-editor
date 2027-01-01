@@ -53,6 +53,13 @@ pub struct GameInfo {
     pub depth: usize,
 }
 
+impl GameInfo {
+    /// Whether its saves open on a screen of their own.
+    pub fn has_screen(&self) -> bool {
+        self.support.starts_with("Dedicated editor")
+    }
+}
+
 /// Whether a `folder` or `files` text has prose to translate, as opposed to being only a path or
 /// a file pattern: it does when two ordinary lowercase words follow each other, separated by a
 /// space ("next to the ROM", "inside the save folder"). A path segment (`Saved Games\\Foo bar`,

@@ -141,9 +141,9 @@ fn campaign(d: &[u8]) -> Option<(Props, Props)> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Star Wars: Zero Company save".into());
+        return Err(problem!(OtherFile, "not a Star Wars: Zero Company save").into());
     }
-    let (game, strategy) = campaign(d).ok_or("the campaign could not be found in this save")?;
+    let (game, strategy) = campaign(d).ok_or(problem!(Missing, "the campaign could not be found in this save"))?;
     let mut b = Builder::new(d);
     if let Some(turn) = int(d, &strategy, "StrategyTurn") {
         b.info(&["Campaign", "Cycle"], turn);
@@ -158,7 +158,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     bonds(d, &strategy, &names, &mut b);
     zones(d, &strategy, &mut b);
     if b.is_empty() {
-        return Err("no campaign values were found in this save".into());
+        return Err(problem!(Missing, "no campaign values were found in this save").into());
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first. Gear an operator is wearing is left out of the lists.")))
 }
