@@ -2,7 +2,7 @@ name = "Pathway"
 tab = "Expedition"
 accent = [210, 160, 70]
 markers = ["/exploration/player/resources/cash", "/exploration/time/day"]
-subtitle = '''save0.bin (a gzip file with JSON inside, opened and packed again) from AppData\LocalLow\Robotality\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day, and the party's health and levels.'''
+subtitle = '''save0.bin from AppData\LocalLow\Robotality\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day, and the party's health and levels.'''
 tiles = [
     ["Cash", "/exploration/player/resources/cash"],
 ]

@@ -29,7 +29,7 @@ pub fn dead_rising(ui: &mut Ui, cx: &mut GameCtx) {
             } else {
                 let skills = cx.int("/Frank/Skills").unwrap_or(0);
                 ui.label(trf("Skills learned: {0} of 21", &[&(skills.count_ones())]));
-                if ui.add_enabled(skills != DR1_ALL_SKILLS && cx.can_edit("/Frank/Skills"), eframe::egui::Button::new(tr("Learn all skills"))).clicked() {
+                if ui.add_enabled(skills != DR1_ALL_SKILLS && cx.can_edit("/Frank/Skills"), eframe::egui::Button::new(tr("Unlock all skills"))).clicked() {
                     cx.set("/Frank/Skills", Value::from(DR1_ALL_SKILLS));
                 }
             }
@@ -72,7 +72,7 @@ pub fn dead_rising2(ui: &mut Ui, cx: &mut GameCtx) {
         let cards: Vec<String> = (1..=DR2_CARDS).map(|i| p(&format!("Combo card flags/{i}"))).collect();
         if cx.can_edit(&cards[0]) {
             let missing: Vec<&String> = cards.iter().filter(|c| cx.int(c) == Some(0)).collect();
-            if ui.add_enabled(!missing.is_empty(), eframe::egui::Button::new(tr("Get every combo card"))).clicked() {
+            if ui.add_enabled(!missing.is_empty(), eframe::egui::Button::new(tr("Unlock all combo cards"))).clicked() {
                 for c in missing {
                     cx.set(c, Value::from(1));
                 }

@@ -89,19 +89,19 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
     // Level 0: a skill the Sim doesn't have yet.
     let (skills, new): (Vec<_>, Vec<_>) = group(cx, "Skills").into_iter().partition(|(_, p)| cx.int(p) != Some(0));
     let can = skills.iter().any(|(k, p)| cx.int(p).is_some_and(|v| v < crate::fmt::sims4::skill_max(k) as i64));
-    if super::quick_action(ui, "Max every skill", "Sets every listed skill of this household's Sims to its highest level.", can, "Every listed skill is already at its highest level.") {
+    if super::quick_action(ui, "Max all skills", "Sets every listed skill of this household's Sims to its highest level.", can, "Every listed skill is already at its highest level.") {
         for (k, p) in &skills {
             cx.set(p, Value::from(crate::fmt::sims4::skill_max(k)));
         }
     }
-    if super::quick_action(ui, tr("Learn every skill"), tr("Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed."), !new.is_empty(), tr("Every listed skill is already learned.")) {
+    if super::quick_action(ui, tr("Unlock all skills"), tr("Teaches this household's teens and grown-ups every listed skill they don't have, at its highest level. The packs a skill belongs to must be installed."), !new.is_empty(), tr("Every listed skill is already learned.")) {
         for (k, p) in &new {
             cx.set(p, Value::from(crate::fmt::sims4::skill_max(k)));
         }
     }
     let needs = group(cx, "Needs");
     let low = needs.iter().any(|(_, p)| cx.get(p).and_then(Value::as_f64).is_some_and(|v| v < 100.0));
-    if super::quick_action(ui, "Fill every need", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
+    if super::quick_action(ui, "Fill all needs", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
         for (_, p) in &needs {
             cx.set(p, Value::from(100));
         }
@@ -239,14 +239,14 @@ pub fn show3(ui: &mut Ui, cx: &mut GameCtx) {
     };
     let skills = group(cx, "Skills");
     let can = skills.iter().any(|(k, p)| cx.int(p).is_some_and(|v| v < crate::fmt::sims3::skill_max(k)));
-    if super::quick_action(ui, "Max every skill", "Sets every listed skill of this household's Sims to its highest level.", can, "Every listed skill is already at its highest level.") {
+    if super::quick_action(ui, "Max all skills", "Sets every listed skill of this household's Sims to its highest level.", can, "Every listed skill is already at its highest level.") {
         for (k, p) in &skills {
             cx.set(p, Value::from(crate::fmt::sims3::skill_max(k)));
         }
     }
     let needs = group(cx, "Needs");
     let low = needs.iter().any(|(_, p)| cx.int(p).is_some_and(|v| v < 100));
-    if super::quick_action(ui, "Fill every need", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
+    if super::quick_action(ui, "Fill all needs", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
         for (_, p) in &needs {
             cx.set(p, Value::from(100));
         }

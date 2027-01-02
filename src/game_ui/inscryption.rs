@@ -235,7 +235,7 @@ fn collection(ui: &mut Ui, cx: &mut GameCtx) {
     let missing: Vec<Value> = cards.iter().filter(|c| !held.contains(&c.0)).map(|c| c.0.clone()).collect();
     let mut add = vec![];
     let mut take = None;
-    if !missing.is_empty() && quick_button(ui, tr("Get every act 2 card"), tr("Adds one of each card you don't have yet to the act 2 collection.")) {
+    if !missing.is_empty() && quick_button(ui, tr("Unlock all act 2 cards"), tr("Adds one of each card you don't have yet to the act 2 collection.")) {
         add = missing.clone();
     }
     panel(ui, "Act 2 collection", |ui| {

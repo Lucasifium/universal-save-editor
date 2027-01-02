@@ -14,7 +14,7 @@ pub(super) fn ap_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, all: &str) {
         })
         .collect();
     let left: Vec<&(String, String, i64)> = costs.iter().filter(|(_, p, cost)| cx.int(p).is_some_and(|v| v < *cost)).collect();
-    if !left.is_empty() && crate::game_ui::quick_button(ui, tr("Learn all abilities"), "") {
+    if !left.is_empty() && crate::game_ui::quick_button(ui, tr("Unlock all abilities"), "") {
         for (_, p, cost) in left {
             cx.set(p, Value::from(*cost));
         }

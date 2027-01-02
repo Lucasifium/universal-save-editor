@@ -3,7 +3,7 @@ tab = "Adol"
 accent = [50, 110, 190]
 kind = "Ys VI save"
 markers = ["/Adol/Gold", "/Adol/Max HP"]
-subtitle = '''A ys6_NN.nacci save (the cipher and both checksums are handled). Gold and HP.'''
+subtitle = '''A ys6_NN.nacci save. Gold and HP.'''
 tiles = [["Gold", "/Adol/Gold"], ["Level", "/Adol/Level"], ["Experience", "/Adol/Experience"]]
 
 [[sections]]

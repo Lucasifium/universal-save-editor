@@ -98,7 +98,7 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
     });
     let things = keys(cx, &at("Inventory"));
     if !things.is_empty() {
-        panel(ui, &trf("Inventory ({0} stacks)", &[&things.len()]), |ui| {
+        panel(ui, &trf("Inventory ({0})", &[&things.len()]), |ui| {
             let rows: Vec<(String, String)> = things.iter().map(|k| (item_label(k), format!("{base}/Inventory/{}", esc(k)))).collect();
             egui::ScrollArea::vertical().show_list(ui, ("dos2_inv", t), 320.0, |ui| {
                 item_rows(ui, cx, ("dos2_inv_rows", t), &rows, 60.0, 84.0);
@@ -134,7 +134,7 @@ fn abilities_and_talents(ui: &mut Ui, cx: &mut GameCtx, base: &str, t: usize) {
     let talents: Vec<&str> = TALENTS.iter().map(|(_, n)| *n).filter(|n| cx.get(&format!("{}/{}", group("Talents"), esc(n))).is_some()).collect();
     if !talents.is_empty() {
         let on = talents.iter().filter(|n| cx.flag(&format!("{}/{}", group("Talents"), esc(n)))).count();
-        panel(ui, &trf("Talents ({0} of {1})", &[&on, &talents.len()]), |ui| {
+        panel(ui, &trf("Talents ({0}/{1})", &[&on, &talents.len()]), |ui| {
             let rows: Vec<(String, String)> = talents.iter().map(|n| (n.to_string(), format!("{}/{}", group("Talents"), esc(n)))).collect();
             ticks(ui, cx, &rows, |v| Value::from(i64::from(v)));
             ui.weak(tr("Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are."));
@@ -508,7 +508,7 @@ fn bg3_story(ui: &mut Ui, cx: &mut GameCtx, _accent: Color32) {
                 }
                 any = true;
                 let n_on = ks.iter().filter(|k| cx.flag(&path(sec, k))).count();
-                let title = trf("{0}  ({1} of {2} on)", &[&label, &n_on, &ks.len()]);
+                let title = trf("{0}  ({1}/{2})", &[&label, &n_on, &ks.len()]);
                 let open = if q.is_empty() && show == 0 { None } else { Some(true) };
                 egui::CollapsingHeader::new(title).id_salt(("bg3_story", sec.as_str())).open(open).show(ui, |ui| {
                     for k in shown {

@@ -151,7 +151,7 @@ fn w3_skills(ui: &mut Ui, cx: &mut GameCtx, base: &str, accent: Color32) {
         });
     });
     let low: Vec<&String> = rows.iter().map(|r| &r.1).filter(|p| cx.int(p).is_some_and(|v| v < 10)).collect();
-    if super::quick_action(ui, tr("Max every skill"), tr("Sets every skill of the ranger shown to 10."), !low.is_empty(), tr("Every skill is at 10 already.")) {
+    if super::quick_action(ui, tr("Max all skills"), tr("Sets every skill of the ranger shown to 10."), !low.is_empty(), tr("Every skill is at 10 already.")) {
         low.into_iter().for_each(|p| cx.set(p, Value::from(10)));
     }
 }
@@ -211,7 +211,7 @@ fn w3_perks(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
         cx.set(&p, Value::Bool(on));
     }
     let off: Vec<&String> = rows.iter().filter_map(|r| r.2.as_ref()).filter(|p| cx.get(p) == Some(&Value::Bool(false))).collect();
-    if super::quick_action(ui, tr("Learn every perk"), tr("Gives the ranger shown every perk listed here."), !off.is_empty(), tr("Every perk is learned already.")) {
+    if super::quick_action(ui, tr("Unlock all perks"), tr("Gives the ranger shown every perk listed here."), !off.is_empty(), tr("Every perk is learned already.")) {
         off.into_iter().for_each(|p| cx.set(p, Value::Bool(true)));
     }
 }
@@ -620,7 +620,7 @@ fn subnautica_blueprints(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("The Neptune rocket and other story blueprints aren't listed."));
     });
-    if super::quick_action(ui, tr("Learn all blueprints"), tr("Learns every blueprint in the list."), !left.is_empty(), tr("Every blueprint is learned.")) {
+    if super::quick_action(ui, tr("Unlock all blueprints"), tr("Learns every blueprint in the list."), !left.is_empty(), tr("Every blueprint is learned.")) {
         left.iter().for_each(|n| cx.set(&join("/Blueprints", n), LEARNED.into()));
     }
 }

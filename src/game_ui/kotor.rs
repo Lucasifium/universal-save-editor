@@ -238,7 +238,7 @@ fn abilities(ui: &mut Ui, cx: &mut GameCtx, base: &str, title: &'static str, eve
         ui.horizontal(|ui| {
             ui.label(trf("{0} of {1}", &[&all.iter().filter(|a| a.1).count(), &all.len()]));
             let left: Vec<&String> = all.iter().filter(|a| !a.1 && for_any_jedi(&a.0)).map(|a| &a.0).collect();
-            if every && ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Learn every Force power"))).on_hover_text(tr("Lightsaber forms and powers that belong to certain characters stay as they are.")).clicked() {
+            if every && ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Unlock all Force powers"))).on_hover_text(tr("Lightsaber forms and powers that belong to certain characters stay as they are.")).clicked() {
                 for n in left {
                     cx.set(&join(base, n), true.into());
                 }

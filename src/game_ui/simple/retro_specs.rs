@@ -1120,7 +1120,7 @@ pub const GEX64: Spec = Spec {
     accent: (90, 170, 70),
     kind: Some(crate::fmt::gex64::KIND),
     markers: &["/Info/Saves on the pak"],
-    subtitle: tx("An emulator's Controller Pak (.mpk or .srm). Per save: lives and every red, silver and gold remote; the game's password is made again for each changed save."),
+    subtitle: tx("An emulator's Controller Pak (.mpk or .srm). Per save: lives and every red, silver and gold remote; each changed save gets a new game password."),
     tiles: &[(tx("Saves on the pak"), "/Info/Saves on the pak")],
     sections: &[],
     lists: &[],

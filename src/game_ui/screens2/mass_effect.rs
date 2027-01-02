@@ -124,7 +124,7 @@ pub(crate) fn story(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
                 continue;
             }
             let on = f.iter().filter(|k| cx.flag(&join(&fb, k))).count();
-            let title = if f.is_empty() { sec.clone() } else { trf("{0}  ({1} of {2} on)", &[&sec, &on, &f.len()]) };
+            let title = if f.is_empty() { sec.clone() } else { trf("{0}  ({1}/{2})", &[&sec, &on, &f.len()]) };
             egui::CollapsingHeader::new(title).id_salt(("me_story", sec)).open(if q.is_empty() { None } else { Some(true) }).show(ui, |ui| {
                 ui.horizontal_wrapped(|ui| {
                     for k in &f {

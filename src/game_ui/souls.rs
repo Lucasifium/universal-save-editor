@@ -119,7 +119,7 @@ fn bosses() -> List {
     List {
         key: "Bosses defeated",
         note: tr("A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again."),
-        buttons: vec![(tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given."), |_| true)],
+        buttons: vec![(tr("Complete all bosses"), tr("Bosses marked defeated stay gone; their rewards aren't given."), |_| true)],
     }
 }
 
@@ -134,7 +134,7 @@ fn lists(g: Game) -> Vec<List> {
                 buttons: vec![(tr("Unlock base game bonfires"), "", base), (tr("Unlock DLC bonfires"), tr("Only useful if you own the DLC"), dlc)],
             },
             bosses(),
-            List { key: "Gestures", note: tr("A ticked gesture is unlocked, so you can pick it in the gesture menu."), buttons: vec![(tr("Unlock every gesture"), "", |_| true)] },
+            List { key: "Gestures", note: tr("A ticked gesture is unlocked, so you can pick it in the gesture menu."), buttons: vec![(tr("Unlock all gestures"), "", |_| true)] },
         ],
         Game::DarkSouls2 => vec![List {
             key: "Bonfires",

@@ -272,7 +272,7 @@ pub fn house_flipper(ui: &mut Ui, cx: &mut GameCtx) {
             ui.add_space(8.0);
         });
         let low: Vec<String> = skills.iter().flat_map(|(_, k, perks)| perks.iter().map(move |(_, p)| format!("/skills/{k}/{p}"))).filter(|p| cx.int(p).is_some_and(|n| n < 3)).collect();
-        if super::quick_action(ui, tr("Max every perk"), tr("Raises every perk to its third and last step."), !low.is_empty(), tr("There is nothing left to change.")) {
+        if super::quick_action(ui, tr("Max all perks"), tr("Raises every perk to its third and last step."), !low.is_empty(), tr("There is nothing left to change.")) {
             for p in low {
                 cx.set(&p, 3.into());
             }
@@ -313,7 +313,7 @@ pub fn tavern_master(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     }
-    if super::quick_action(ui, tr("Fill every barrel and crate"), tr("Fills each barrel and crate you own to what it holds."), !stores.is_empty(), tr("There is nothing left to change.")) {
+    if super::quick_action(ui, tr("Fill all barrels and crates"), tr("Fills each barrel and crate you own to what it holds."), !stores.is_empty(), tr("There is nothing left to change.")) {
         for (p, m) in stores {
             cx.set(&p, m.into());
         }
@@ -338,7 +338,7 @@ pub fn thief_simulator(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     let left: Vec<String> = skills.iter().flat_map(|s| &s.1).filter(|p| !cx.flag(p)).cloned().collect();
-    if super::quick_action(ui, tr("Learn every skill"), tr("Unlocks every level of every skill without spending skill points."), !left.is_empty(), tr("There is nothing left to change.")) {
+    if super::quick_action(ui, tr("Unlock all skills"), tr("Unlocks every level of every skill without spending skill points."), !left.is_empty(), tr("There is nothing left to change.")) {
         for p in left {
             cx.set(&p, true.into());
         }

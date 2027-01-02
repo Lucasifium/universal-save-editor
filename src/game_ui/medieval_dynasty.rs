@@ -238,7 +238,7 @@ fn recipes(ui: &mut Ui, cx: &mut GameCtx) {
     let Some((at, list)) = field(cx.root, "", &["TechnologyPoints", SCHEMES]) else { return };
     let n = list.as_array().map_or(0, Vec::len);
     let locked: Vec<String> = (0..n).filter_map(|i| field(list.get(i)?, &format!("{at}/{i}"), &["Locked"])).filter(|(_, v)| *v == &Value::Bool(true)).map(|(p, _)| p).collect();
-    if quick_action(ui, tr("Unlock every recipe"), tr("Opens every building and crafting recipe, whatever technology you have."), !locked.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Unlock all recipes"), tr("Opens every building and crafting recipe, whatever technology you have."), !locked.is_empty(), tr("There is nothing left to change.")) {
         for p in locked {
             cx.set(&p, false.into());
         }

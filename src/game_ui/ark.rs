@@ -200,7 +200,7 @@ fn character(ui: &mut Ui, cx: &mut GameCtx) {
         .filter(|(_, p)| cx.get(p).is_some())
         .collect();
     let left: Vec<String> = open.iter().filter(|(_, p)| !cx.flag(p)).map(|(_, p)| p.clone()).collect();
-    if super::quick_action(ui, tr("Learn every engram"), tr("Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses."), !left.is_empty(), tr("Every engram is learned.")) {
+    if super::quick_action(ui, tr("Unlock all engrams"), tr("Learns every engram that is bought with points, for all maps. Tek engrams still come from bosses."), !left.is_empty(), tr("Every engram is learned.")) {
         left.into_iter().for_each(|p| cx.set(&p, true.into()));
     }
     panel(ui, "Engrams", |ui| {

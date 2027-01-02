@@ -77,7 +77,7 @@ fn log(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, tr("Ship log"), |ui| {
         let open = groups.iter().any(|g| g.ticks.iter().any(|t| !t.on));
-        if quick_action(ui, tr("Fill the whole ship log"), tr("Marks every entry of the ship log as found and read."), open, tr("There is nothing left to change.")) {
+        if quick_action(ui, tr("Complete the ship log"), tr("Marks every entry of the ship log as found and read."), open, tr("There is nothing left to change.")) {
             let all: Vec<String> = ids.iter().flatten().flatten().cloned().collect();
             reveal(cx, &all, true);
         }
@@ -130,7 +130,7 @@ fn signals(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, tr("Signals"), |ui| {
         let open = groups.iter().any(|g| g.ticks.iter().any(|t| !t.on));
-        if quick_action(ui, tr("Learn every signal"), tr("The signalscope then knows every signal and frequency listed here."), open, tr("There is nothing left to change.")) {
+        if quick_action(ui, tr("Unlock all signals"), tr("The signalscope then knows every signal and frequency listed here."), open, tr("There is nothing left to change.")) {
             for &(id, frequency) in at.iter().flatten() {
                 learn(cx, id, frequency, true);
             }

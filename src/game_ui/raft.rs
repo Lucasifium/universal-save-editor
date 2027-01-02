@@ -200,7 +200,7 @@ fn recipes_to_learn(ui: &mut Ui, cx: &mut GameCtx) {
     open.sort_by_key(|n| tr_any(n).to_lowercase());
     let path = |n: &str| format!("/Recipes to learn/{}", pointer_escape(n));
     let left: Vec<&str> = open.iter().copied().filter(|n| !cx.flag(&path(n))).collect();
-    if super::quick_action(ui, tr("Learn every recipe"), tr("Learns every recipe the research table can teach. Recipes from blueprints still have to be found."), !left.is_empty(), tr("Already done.")) {
+    if super::quick_action(ui, tr("Unlock all recipes"), tr("Learns every recipe the research table can teach. Recipes from blueprints still have to be found."), !left.is_empty(), tr("Already done.")) {
         left.iter().for_each(|n| cx.set(&path(n), true.into()));
     }
     panel(ui, "Recipes to learn", |ui| {

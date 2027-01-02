@@ -14,7 +14,7 @@ fn below(cx: &GameCtx, at: &str, keep: impl Fn(&str, &Value) -> bool) -> Vec<Str
 
 pub fn profile(ui: &mut Ui, cx: &mut GameCtx) {
     let locked = below(cx, "/Ships", |_, v| *v == Value::Bool(false));
-    if quick_action(ui, tr("Unlock every ship"), tr("Unlocks every ship with all its layouts."), !locked.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Unlock all ships"), tr("Unlocks every ship with all its layouts."), !locked.is_empty(), tr("There is nothing left to change.")) {
         for p in locked {
             cx.set(&p, true.into());
         }
@@ -34,7 +34,7 @@ fn left(cx: &GameCtx, p: &str) -> Option<i64> {
 
 pub fn run(ui: &mut Ui, cx: &mut GameCtx) {
     let skills: Vec<(String, i64)> = below(cx, "/Crew", |k, _| FULL.iter().any(|f| f.0 == k)).into_iter().filter_map(|p| left(cx, &p).map(|n| (p, n))).collect();
-    if quick_action(ui, tr("Train the whole crew"), tr("Gives every crew member both masteries of all six skills."), !skills.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Max crew skills"), tr("Gives every crew member both masteries of all six skills."), !skills.is_empty(), tr("There is nothing left to change.")) {
         for (p, n) in skills {
             cx.set(&p, n.into());
         }

@@ -535,7 +535,7 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
                 "Bosses defeated" => {
-                    if super::quick_button(ui, tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given.")) {
+                    if super::quick_button(ui, tr("Complete all bosses"), tr("Bosses marked defeated stay gone; their rewards aren't given.")) {
                         tick(cx, &|_| true);
                     }
                 }
@@ -548,7 +548,7 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
                 "Whetblades" => {
-                    if super::quick_button(ui, tr("Unlock every whetblade"), "") {
+                    if super::quick_button(ui, tr("Unlock all whetblades"), "") {
                         tick(cx, &|_| true);
                     }
                 }
@@ -569,7 +569,7 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
                 "Colosseums" => {
-                    if super::quick_button(ui, tr("Unlock every colosseum"), "") {
+                    if super::quick_button(ui, tr("Unlock all colosseums"), "") {
                         tick(cx, &|_| true);
                     }
                 }

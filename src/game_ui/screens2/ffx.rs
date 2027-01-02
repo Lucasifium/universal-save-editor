@@ -58,7 +58,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
         3 => {
             panel(ui, "Items", |ui| {
                 let slots = keys(cx, "/Items");
-                if crate::game_ui::quick_button(ui, tr("Set every stack to 99"), tr("Raises the count of each item you already hold to 99.")) {
+                if crate::game_ui::quick_button(ui, tr("Max all stacks"), tr("Raises the count of each item you already hold to 99.")) {
                     for s in &slots {
                         let p = join("/Items", s);
                         if cx.text(&join(&p, "Item")).is_some_and(|t| t != "(empty)") {
@@ -192,8 +192,8 @@ fn ffx_flags(ui: &mut Ui, cx: &mut GameCtx, base: &str, what: &str, accent: Colo
                 if nested { keys(cx, &wb).into_iter().map(|g| (g.clone(), join(&wb, &g))).collect() } else { vec![(String::new(), wb.clone())] };
             let all: Vec<String> = groups.iter().flat_map(|(_, gb)| keys(cx, gb).into_iter().map(|k| join(gb, &k)).collect::<Vec<_>>()).collect();
             let on = all.iter().filter(|p| cx.flag(p)).count();
-            egui::CollapsingHeader::new(trf("{0}  ({1} of {2})", &[w, &on, &all.len()])).id_salt((base, w)).show(ui, |ui| {
-                if ui.button(trf("Learn every {0}", &[&what])).clicked() {
+            egui::CollapsingHeader::new(trf("{0}  ({1}/{2})", &[w, &on, &all.len()])).id_salt((base, w)).show(ui, |ui| {
+                if ui.button(trf("Unlock all {0}", &[&what])).clicked() {
                     for p in &all {
                         cx.set(p, Value::from(1));
                     }

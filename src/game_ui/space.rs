@@ -206,7 +206,7 @@ pub fn kerbal(ui: &mut Ui, cx: &mut GameCtx) {
     if !found.is_empty() {
         panel(ui, tr("Space Center"), |ui| {
             let low = found.iter().any(|f| f.2 < 2);
-            if super::quick_action(ui, tr("Upgrade every building"), tr("Raises every building to its third and last level."), low, tr("There is nothing left to change.")) {
+            if super::quick_action(ui, tr("Upgrade all buildings"), tr("Raises every building to its third and last level."), low, tr("There is nothing left to change.")) {
                 for (_, p, _) in found.iter().filter(|f| f.2 < 2) {
                     set(cx, p, 2);
                 }
@@ -216,7 +216,7 @@ pub fn kerbal(ui: &mut Ui, cx: &mut GameCtx) {
                 .and_then(Value::as_object)
                 .map(|m| m.iter().filter(|(_, v)| v["intact"] == Value::Bool(false)).map(|(k, _)| format!("/GAME/SCENARIO: ScenarioDestructibles/{}/intact", k.replace('~', "~0").replace('/', "~1"))).collect())
                 .unwrap_or_default();
-            if super::quick_action(ui, tr("Repair every building"), tr("Puts back up everything that was knocked down at the Space Center."), !broken.is_empty(), tr("There is nothing left to change.")) {
+            if super::quick_action(ui, tr("Repair all buildings"), tr("Puts back up everything that was knocked down at the Space Center."), !broken.is_empty(), tr("There is nothing left to change.")) {
                 for p in &broken {
                     cx.set(p, true.into());
                 }
@@ -245,7 +245,7 @@ pub fn kerbal(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, tr("Crew"), |ui| {
         let rookies: Vec<String> = crew.iter().map(|(p, _)| format!("{p}/extraXP")).filter(|p| cx.can_edit(p) && cx.num(p).is_some_and(|n| n < STARS[4] as f64)).collect();
-        if super::quick_action(ui, tr("Train the whole crew"), tr("Gives every kerbal enough experience for five stars."), !rookies.is_empty(), tr("There is nothing left to change.")) {
+        if super::quick_action(ui, tr("Max crew skills"), tr("Gives every kerbal enough experience for five stars."), !rookies.is_empty(), tr("There is nothing left to change.")) {
             for p in &rookies {
                 cx.set(p, STARS[4].into());
             }

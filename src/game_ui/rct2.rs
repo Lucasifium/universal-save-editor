@@ -23,9 +23,9 @@ pub fn buttons(ui: &Ui, cx: &mut GameCtx, table: &str, keys: &[String]) {
     match table {
         "/Guests" => {
             let wanted = [("Happiness", 100), ("Fullness", 100), ("Thirst quenched", 100), ("Nausea", 0), ("Need for a toilet", 0)];
-            fill(ui, cx, &rows, &wanted, tr("Make every guest happy"), tr("Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet."));
+            fill(ui, cx, &rows, &wanted, tr("Make all guests happy"), tr("Everyone in the park is happy, fed, not thirsty, not sick and needs no toilet."));
         }
-        "/Rides" => fill(ui, cx, &rows, &[("Reliability", 100)], tr("Make every ride reliable"), tr("Sets the reliability of every ride and stall to 100.")),
+        "/Rides" => fill(ui, cx, &rows, &[("Reliability", 100)], tr("Make all rides reliable"), tr("Sets the reliability of every ride and stall to 100.")),
         _ => {}
     }
 }

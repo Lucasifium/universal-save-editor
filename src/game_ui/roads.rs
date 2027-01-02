@@ -84,17 +84,17 @@ pub fn snowrunner(ui: &mut Ui, cx: &mut GameCtx) {
     let garage = |level: &str| format!("{SR}/levelGarageStatuses/{level}");
     panel(ui, tr("Maps"), |ui| {
         let shut: Vec<&Map> = maps.iter().filter(|m| cx.int(&garage(&m.level)) == Some(1)).collect();
-        if super::quick_action(ui, tr("Open every garage"), tr("Opens the garage of every map that has one."), !shut.is_empty(), tr("There is nothing left to change.")) {
+        if super::quick_action(ui, tr("Unlock all garages"), tr("Opens the garage of every map that has one."), !shut.is_empty(), tr("There is nothing left to change.")) {
             for m in shut {
                 cx.set(&garage(&m.level), 2.into());
             }
         }
-        if super::quick_action(ui, tr("Reveal every watchtower"), tr("Marks every watchtower as found, which uncovers the map around it."), maps.iter().any(|m| !m.dark.is_empty()), tr("There is nothing left to change.")) {
+        if super::quick_action(ui, tr("Reveal all watchtowers"), tr("Marks every watchtower as found, which uncovers the map around it."), maps.iter().any(|m| !m.dark.is_empty()), tr("There is nothing left to change.")) {
             for m in &maps {
                 reveal(cx, m);
             }
         }
-        if super::quick_action(ui, tr("Collect every upgrade"), tr("Marks every upgrade hidden on the maps as collected."), maps.iter().any(|m| !m.left.is_empty()), tr("There is nothing left to change.")) {
+        if super::quick_action(ui, tr("Unlock all upgrades"), tr("Marks every upgrade hidden on the maps as collected."), maps.iter().any(|m| !m.left.is_empty()), tr("There is nothing left to change.")) {
             for m in &maps {
                 collect(cx, m);
             }

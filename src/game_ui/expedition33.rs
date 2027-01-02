@@ -76,13 +76,13 @@ fn pictos(ui: &mut Ui, cx: &mut GameCtx) {
     let mut rows = gear(cx, PICTOS.iter().copied(), "/Add pictos");
     let has = |cx: &GameCtx, g: &Gear| g.owned || cx.int(&g.level).unwrap_or(0) > 0;
     let missing: Vec<&Gear> = rows.iter().filter(|g| !has(cx, g)).collect();
-    if !missing.is_empty() && quick_button(ui, tr("Get all pictos"), tr("Adds every picto you don't have, at level 1.")) {
+    if !missing.is_empty() && quick_button(ui, tr("Unlock all pictos"), tr("Adds every picto you don't have, at level 1.")) {
         for g in missing {
             cx.set(&g.level, 1.into());
         }
     }
     let lessons: Vec<&Gear> = rows.iter().filter(|g| has(cx, g) && g.learnt.as_ref().is_some_and(|p| !cx.flag(p) && cx.can_edit(p))).collect();
-    if !lessons.is_empty() && quick_button(ui, tr("Learn all pictos you have"), tr("Marks the Lumina of each picto you have as learned.")) {
+    if !lessons.is_empty() && quick_button(ui, tr("Unlock all Luminas"), tr("Marks the Lumina of each picto you have as learned.")) {
         for g in lessons {
             learn(cx, g, true);
         }
@@ -121,7 +121,7 @@ fn weapons(ui: &mut Ui, cx: &mut GameCtx) {
     let who = &who[name_tabs(ui, "e33_weapons", &who).min(who.len() - 1)];
     let rows = gear(cx, WEAPONS.iter().filter(|e| e.0 == who).map(|e| (e.1, e.2)), &join("/Add weapons", who));
     let missing: Vec<&Gear> = rows.iter().filter(|g| !g.owned && cx.int(&g.level) == Some(0)).collect();
-    if !missing.is_empty() && quick_button(ui, tr("Get all weapons"), tr("Adds every weapon in the open tab that you don't have, at level 1.")) {
+    if !missing.is_empty() && quick_button(ui, tr("Unlock all weapons"), tr("Adds every weapon in the open tab that you don't have, at level 1.")) {
         for g in missing {
             cx.set(&g.level, 1.into());
         }
@@ -215,8 +215,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     match names[t].as_str() {
         "Pictos" => panel(ui, "Pictos", |ui| pictos(ui, cx)),
         "Weapons" => panel(ui, "Weapons", |ui| weapons(ui, cx)),
-        "Outfits" => panel(ui, "Outfits", |ui| wear(ui, cx, "/Add outfits", tr("Get all outfits"))),
-        "Hairstyles" => panel(ui, "Hairstyles", |ui| wear(ui, cx, "/Add hairstyles", tr("Get all hairstyles"))),
+        "Outfits" => panel(ui, "Outfits", |ui| wear(ui, cx, "/Add outfits", tr("Unlock all outfits"))),
+        "Hairstyles" => panel(ui, "Hairstyles", |ui| wear(ui, cx, "/Add hairstyles", tr("Unlock all hairstyles"))),
         _ => panel(ui, "Items", |ui| {
             let mut rows: Vec<(String, String)> =
                 keys(cx, "/InventoryItems").into_iter().filter(|k| !elsewhere(k)).map(|k| (name_of(&k).map_or_else(|| words(&k), String::from), join("/InventoryItems", &k))).collect();

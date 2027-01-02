@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [170, 50, 45]
 kind = "Crimson Desert save"
 markers = ["/Inventory"]
-subtitle = '''The resources, the items in the inventory and the storage, and the refinement of the gear you have. Turn Steam Cloud off for this game first. The save's encryption is handled.'''
+subtitle = '''The resources, the items in the inventory and the storage, and the refinement of the gear you have. Turn Steam Cloud off for this game first.'''
 tiles = [
 ]
 

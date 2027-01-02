@@ -15,7 +15,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         .flatten()
         .flat_map(|(g, m)| m.as_object().into_iter().flatten().filter(|(_, v)| **v == Value::Bool(false)).map(move |(k, _)| format!("{ADD}/{g}/{}", k.replace('~', "~0").replace('/', "~1"))))
         .collect();
-    if quick_action(ui, tr("Unlock every reward"), tr("Counts every mission as completed with the best grade, which opens the gear and clothing it gives."), !missing.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Unlock all rewards"), tr("Counts every mission as completed with the best grade, which opens the gear and clothing it gives."), !missing.is_empty(), tr("There is nothing left to change.")) {
         for p in missing {
             cx.set(&p, true.into());
         }

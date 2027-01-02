@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [170, 60, 50]
 kind = "RE Engine save"
 markers = ["/**/PTAS", "/**/SpinelCount", "/**/InventorySaveDatas"]
-subtitle = '''data000.bin (autosave) or data0NNSlot.bin from Steam\userdata\<account>\2050650\remote\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Turn Steam Cloud off for this game first.'''
+subtitle = '''data000.bin (autosave) or data0NNSlot.bin from Steam\userdata\<account>\2050650\remote\win64_save. Keep the save in its Steam account's folder. Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Turn Steam Cloud off for this game first.'''
 tiles = [
     ["Pesetas", "/**/PTAS"],
     ["Spinels", "/**/SpinelCount"],

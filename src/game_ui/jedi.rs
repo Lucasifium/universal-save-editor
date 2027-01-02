@@ -28,8 +28,8 @@ static KINDS: [&str; 17] = [
 ];
 
 pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx) {
-    list(ui, cx, "/Skills", "Skills", tr("Unlock every skill"));
-    list(ui, cx, "/Perks", "Perks", tr("Unlock every perk"));
+    list(ui, cx, "/Skills", "Skills", tr("Unlock all skills"));
+    list(ui, cx, "/Perks", "Perks", tr("Unlock all perks"));
     list(ui, cx, "/Abilities", "Story abilities", "");
     cosmetics(ui, cx);
 }
@@ -67,7 +67,7 @@ fn cosmetics(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     let left = kinds.iter().any(|k| k.1.iter().any(|r| !r.1));
-    if quick_action(ui, tr("Unlock every cosmetic"), tr("Adds every outfit, paint and part to choose from. What Cal is wearing stays the same."), left, tr("Everything is unlocked already.")) {
+    if quick_action(ui, tr("Unlock all cosmetics"), tr("Adds every outfit, paint and part to choose from. What Cal is wearing stays the same."), left, tr("Everything is unlocked already.")) {
         for (kind, rows) in &kinds {
             unlock(cx, &join(AT, kind), rows);
         }

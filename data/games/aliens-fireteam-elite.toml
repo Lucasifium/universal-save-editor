@@ -2,7 +2,7 @@ name = "Aliens: Fireteam Elite"
 tab = "Marine"
 accent = [210, 120, 40]
 markers = ["/DocLevel/LevelInstance/Level", "/CharacterInventory/CharacterKits", "/PromotionRank"]
-subtitle = 'char.sav from %LOCALAPPDATA%\Endeavor\Saved\SaveGames (the game writes every byte one lower; that is undone and redone). Account level and experience, rank, difficulty, money, and the level and experience of every class and weapon.'
+subtitle = 'char.sav from %LOCALAPPDATA%\Endeavor\Saved\SaveGames. Account level and experience, rank, difficulty, money, and the level and experience of every class and weapon.'
 tiles = [
     ["Level", "/DocLevel/LevelInstance/Level"],
     ["Experience", "/DocLevel/LevelInstance/ExperiencePoints"],

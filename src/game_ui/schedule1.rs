@@ -198,7 +198,7 @@ fn fill_buttons(ui: &Ui, cx: &mut GameCtx, groups: &[Slots]) {
     };
     let (label, tip) = (tr("Max crafting materials"), tr("Raises the ingredients, supplies and packaging you already have to a full stack."));
     fill(low(groups, is_material), label, tip);
-    let (label, tip) = (tr("Fill every stack"), tr("Raises every stack you already have to the most that fits one slot."));
+    let (label, tip) = (tr("Max all stacks"), tr("Raises every stack you already have to the most that fits one slot."));
     fill(low(groups, |_| true), label, tip);
 }
 

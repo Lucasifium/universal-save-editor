@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Quick action buttons use the same words from screen to screen (Unlock all, Max all, Fill all), and counts in headings are written the same way.
+- Game descriptions say what you can change and leave out how the save is stored.
 - Dedicated editors are easier to scan: a value at the top of the page is no longer repeated in the lists below, and a list no longer repeats the name of its tab.
 - The reminder to close the game now appears once, when you save, instead of at the top of every game.
 - Numbers from 1,000 up have their digits grouped everywhere. Years stay as they are.

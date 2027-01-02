@@ -3,7 +3,7 @@ tab = "Expedition"
 accent = [230, 160, 40]
 kind = "Pokémon Quest save"
 markers = ["/Player/PM Tickets"]
-subtitle = "The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save."
+subtitle = "The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown."
 tiles = [
     ["PM Tickets", "/Player/PM Tickets"],
     ["Battery", "/Player/Battery"],

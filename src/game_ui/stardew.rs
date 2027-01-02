@@ -222,7 +222,7 @@ pub fn recipes(ui: &mut Ui, cx: &mut GameCtx) {
     if lists.iter().all(|l| cx.get(&format!("/Unlocks/{}", l.0)).is_none()) {
         return;
     }
-    if super::quick_button(ui, tr("Learn all recipes"), tr("Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.")) {
+    if super::quick_button(ui, tr("Unlock all recipes"), tr("Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.")) {
         for (list, names) in &lists {
             for n in names.iter() {
                 let p = format!("/Unlocks/{list}/{}", pointer_escape(n));
@@ -260,7 +260,7 @@ pub fn collections(ui: &mut Ui, cx: &mut GameCtx) {
     if lists.iter().all(|l| cx.get(&format!("/Unlocks/{}", l.0)).is_none()) {
         return;
     }
-    if super::quick_button(ui, tr("Mark every collection complete"), tr("Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.")) {
+    if super::quick_button(ui, tr("Complete all collections"), tr("Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.")) {
         for (list, _) in lists {
             let Some(Value::Object(m)) = cx.get(&format!("/Unlocks/{list}")) else { continue };
             let off: Vec<String> = m.iter().filter(|(_, v)| **v == Value::Bool(false)).map(|(k, _)| k.clone()).collect();
