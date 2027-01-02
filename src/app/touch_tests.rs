@@ -134,6 +134,35 @@ fn the_window_and_its_dialogs_fit_a_finger_in_every_language() {
     assert!(bad.is_empty(), "{} problems:\n{}", bad.len(), bad.iter().take(400).cloned().collect::<Vec<_>>().join("\n"));
 }
 
+/// The list of backups has as many as a player may have, and is over the size limit.
+#[test]
+fn the_backup_space_window_fits_a_phone() {
+    use crate::backups::space::{Kind, Survey, Use};
+    use crate::backups::Version;
+    // The space the backups may take is one setting for the whole program.
+    let _backups = crate::backups::tests::LOCK.lock().unwrap_or_else(|e| e.into_inner());
+    let _touch = Touching::start();
+    let version = |i: u64| Version { path: format!("{i}.sebak").into(), name: (i < 12).then(|| "before the boss".into()), when: 1_700_000_000 + i, size: 30 << 20 };
+    let mut bad = vec![];
+    for lang in crate::i18n::LANGS.iter().map(|l| l.code) {
+        crate::i18n::set(Some(lang));
+        for (w, h) in PHONES {
+            let ctx = window();
+            ctx.enable_accesskit();
+            let mut app = App::with(&ctx, Settings { update_question_answered: true, backup_cap_gb: 1, ..Settings::default() });
+            app.run_cmd(Cmd::BackupSpace, &ctx);
+            let one = |name: &str, kind| Use { dir: "backups".into(), name: name.into(), beside: None, kind, versions: (0..160).map(version).collect(), bytes: 4800 << 20 };
+            app.backup_tools.survey = Some(Survey { saves: vec![one("user1.json", Kind::File), one("My long profile name (2)", Kind::Folder)], bytes: 9600 << 20, files: 320 });
+            let out = run_frames(&mut app, &ctx, w, h, 5);
+            assert!(texts(&out).iter().any(|t| t.contains("148")), "{lang}: the backups are listed");
+            bad.extend(problems(&ctx, &out).into_iter().map(|p| format!("{lang} at {w}: {p}")));
+        }
+    }
+    crate::i18n::set(Some("en"));
+    crate::backups::space::set_cap(0);
+    assert!(bad.is_empty(), "{} problems:\n{}", bad.len(), bad.join("\n"));
+}
+
 /// The file window of the Android app, and a window title that stays clear of the line under it.
 #[test]
 fn the_file_window_fits_a_finger() {

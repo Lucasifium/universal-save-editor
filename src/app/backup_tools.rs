@@ -44,7 +44,7 @@ pub(super) struct Tools {
     check: Option<Check>,
     verdicts: HashMap<PathBuf, Verdict>,
     pub space_open: bool,
-    survey: Option<space::Survey>,
+    pub(super) survey: Option<space::Survey>,
     clean_days: u64,
     clean_confirm: Option<Clean>,
 }
@@ -431,7 +431,9 @@ impl App {
             if s.saves.is_empty() {
                 ui.label(RichText::new(tr("No backups yet. One is made automatically each time you save.")).strong());
             } else {
+                let name_width = if ctx.screen_rect().width() < 600.0 { 140.0 } else { 300.0 };
                 ScrollArea::vertical().show_list_fit(ui, "backup_space_list", 300.0, |ui| {
+                    let counts_width = (ui.available_width() - name_width - 16.0).max(100.0);
                     egui::Grid::new("backup_space_grid").num_columns(2).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
                         ui.strong(tr("Save"));
                         ui.strong(tr("Backups"));
@@ -445,7 +447,7 @@ impl App {
                             let r = ui
                                 .scope(|ui| {
                                     ui.set_min_width(120.0);
-                                    ui.set_max_width(if ui.ctx().screen_rect().width() < 600.0 { 140.0 } else { 300.0 });
+                                    ui.set_max_width(name_width);
                                     ui.add(egui::Label::new(name).wrap().sense(egui::Sense::click()))
                                 })
                                 .inner
@@ -453,7 +455,11 @@ impl App {
                             if r.clicked() {
                                 reveal = Some(u.dir.clone());
                             }
-                            ui.label(format!("{} \u{00B7} {}", trf("{0} automatic, {1} named", &[&u.automatic(), &u.named()]), size(u.bytes)));
+                            let counts = format!("{} \u{00B7} {}", trf("{0} automatic, {1} named", &[&u.automatic(), &u.named()]), size(u.bytes));
+                            ui.scope(|ui| {
+                                ui.set_max_width(counts_width);
+                                ui.add(egui::Label::new(counts).wrap());
+                            });
                             ui.end_row();
                         }
                     });
