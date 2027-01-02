@@ -119,7 +119,30 @@ pub fn run_desktop(initial: Option<std::path::PathBuf>) -> eframe::Result {
             .with_icon(icon),
         ..Default::default()
     };
-    eframe::run_native(APP_NAME, options, Box::new(|cc| Ok(Box::new(app::App::new(cc, initial)))))
+    let result = eframe::run_native(APP_NAME, options, Box::new(|cc| Ok(Box::new(app::App::new(cc, initial)))));
+    if let Err(e) = &result {
+        report_start_failure(e);
+    }
+    result
+}
+
+/// The window could not open (mostly a PC without OpenGL 2.0: a virtual machine, a remote
+/// desktop session or a missing graphics driver). The release build has no console, so without
+/// this the program would just vanish.
+#[cfg(not(target_arch = "wasm32"))]
+fn report_start_failure(e: &eframe::Error) {
+    eprintln!("{e}");
+    if !matches!(e, eframe::Error::OpenGL(_) | eframe::Error::Glutin(_) | eframe::Error::NoGlutinConfigs(..)) {
+        return;
+    }
+    i18n::set(settings::Settings::load().language.as_deref());
+    let _ = rfd::MessageDialog::new()
+        .set_level(rfd::MessageLevel::Error)
+        .set_title(platform::DISPLAY_NAME)
+        .set_description(i18n::tr(
+            "The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.",
+        ))
+        .show();
 }
 
 #[cfg(target_os = "android")]
