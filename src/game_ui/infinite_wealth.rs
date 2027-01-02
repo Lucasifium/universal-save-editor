@@ -134,7 +134,7 @@ fn bond(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str) {
         super::note_edited(ui);
     }
     let mut v = now as f64 / 100.0;
-    let drag = egui::DragValue::new(&mut v).range(0.0..=(most as f64 / 100.0)).clamp_existing_to_range(false).speed(0.5).max_decimals(0);
+    let drag = crate::number_input::drag_value(&mut v).range(0.0..=(most as f64 / 100.0)).clamp_existing_to_range(false).speed(0.5).max_decimals(0);
     let r = ui.push_id(p, |ui| crate::widgets::drag_sized(ui, egui::vec2(56.0, ui.spacing().interact_size.y), drag)).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{name}, {}", tr("Bond"))));
     let new = (v * 100.0).round() as i64;

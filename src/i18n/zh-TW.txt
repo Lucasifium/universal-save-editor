@@ -23118,6 +23118,9 @@ Time alive
 Time in runs (seconds)
 = 對局時間（秒）
 
+Time in runs
+= 對局時間
+
 Time in the game (seconds)
 = 遊戲內時間（秒）
 

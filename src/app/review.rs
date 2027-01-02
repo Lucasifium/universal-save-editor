@@ -65,10 +65,34 @@ pub(super) fn value_name(on_game: bool, name: &str) -> String {
     if on_game { crate::i18n::tr_any(name).to_string() } else { name.to_string() }
 }
 
+/// How the lists of changes name a value.
+#[derive(Clone, Default)]
+pub(super) struct ChangeName {
+    pub name: String,
+    pub context: String,
+    /// The name is the label the game's own screen put beside the value.
+    pub labelled: bool,
+}
+
+/// The play time at `p` before (`old`) and now (`new`), the way the game's own screen for `file`
+/// shows it. None for any other value, and for a change too small to show in minutes.
+fn change_times(file: &Path, p: &str, old: &Value, new: &Value) -> Option<(String, String)> {
+    let times = (crate::game_ui::shown_time(file, p, old)?, crate::game_ui::shown_time(file, p, new)?);
+    (times.0 != times.1).then_some(times)
+}
+
+/// The old and the new value at `p` as the lists of changes show them. A play time reads as on the
+/// screen for `file` where `name` is the screen's label; a raw name goes with the raw number.
+pub(super) fn change_values(file: &Path, name: Option<&ChangeName>, p: &str, old: &Value, new: &Value) -> (String, String) {
+    let raw = |root: &Value| root.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
+    let times = name.filter(|n| n.labelled).and_then(|_| change_times(file, p, old, new));
+    times.unwrap_or_else(|| (raw(old), raw(new)))
+}
+
 impl App {
     /// The name and context of each changed value at `ptrs`, as the lists of changes show it: on
     /// a game's own screen, the label the screen put beside it.
-    pub(super) fn change_names<'a>(&self, ptrs: impl Iterator<Item = &'a String>) -> HashMap<String, (String, String)> {
+    pub(super) fn change_names<'a>(&self, ptrs: impl Iterator<Item = &'a String>) -> HashMap<String, ChangeName> {
         let on_game = self.tab == Tab::Game;
         let file = self.doc.as_ref().filter(|_| on_game).map(|d| d.path.as_path());
         let found: Vec<(&String, usize, Option<String>, String)> = ptrs
@@ -89,7 +113,7 @@ impl App {
             .map(|(p, i, label, context)| {
                 let label = label.as_ref().filter(|l| uses.get(&(l.as_str(), context.as_str())) == Some(&1));
                 let name = label.cloned().unwrap_or_else(|| value_name(on_game, self.model.rows[*i].name()));
-                ((*p).clone(), (name, context.clone()))
+                ((*p).clone(), ChangeName { name, context: context.clone(), labelled: label.is_some() })
             })
             .collect()
     }
@@ -115,7 +139,8 @@ impl App {
             let plain = |c: &Content| root(c).and_then(|r| r.pointer(p)).filter(|v| v.is_number() || v.is_boolean()).cloned();
             s.name = at.clone();
             s.plain = widgets::is_plain(p);
-            s.values = plain(&d.baseline).zip(plain(&d.content));
+            let times = root(&d.baseline).zip(root(&d.content)).filter(|_| self.tab == Tab::Game).and_then(|(old, new)| change_times(&d.path, p, old, new));
+            s.values = times.map(|(old, new)| (old.into(), new.into())).or_else(|| plain(&d.baseline).zip(plain(&d.content)));
         }
         (s.count > 0).then_some(s)
     }
@@ -157,18 +182,17 @@ impl App {
                         if p.is_empty() {
                             return line(tr("Whole document (Raw JSON edit)").into(), Undo::Whole);
                         }
-                        let (name, context, group) = match self.model.by_ptr.get(p.as_str()) {
+                        let (named_as, group) = match self.model.by_ptr.get(p.as_str()) {
                             Some(&i) => {
                                 let r = &self.model.rows[i];
-                                let (name, context) = names.remove(p.as_str()).unwrap_or_default();
-                                (name, context, self.model.sections[r.section()].title.clone())
+                                (names.remove(p.as_str()).unwrap_or_default(), self.model.sections[r.section()].title.clone())
                             }
-                            None => (p.clone(), String::new(), String::new()),
+                            None => (ChangeName { name: p.clone(), ..Default::default() }, String::new()),
                         };
                         let named = if kind == "Stellaris save" { crate::game_ui::stellaris::change_line(cv, bv, p) } else { None };
                         let (at, old, new) = named.unwrap_or_else(|| {
-                            let old = bv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
-                            let new = cv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
+                            let (old, new) = change_values(&d.path, Some(&named_as), p, bv, cv);
+                            let ChangeName { name, context, .. } = named_as;
                             (if context.is_empty() { name } else { format!("{context} \u{203A} {name}") }, old, new)
                         });
                         Line {
@@ -504,6 +528,30 @@ pub(super) mod tests {
         let lines = &app.save_review.as_ref().expect("the dialog opens").lines;
         assert_eq!(lines[0].text, "Gil: 1,234 -> 99,999");
         assert!(lines[0].note.is_none(), "an ordinary amount gets no warning");
+        crate::game_ui::labels_for(Path::new("another file"));
+    }
+
+    #[test]
+    fn a_changed_play_time_reads_as_on_the_screen() {
+        let f = Fixture::new("review-time", br#"{"played": 55037, "hours": 2, "minutes": 5}"#);
+        let mut app = f.app();
+        app.tab = Tab::Game;
+        crate::game_ui::labels_for(&f.path);
+        let count = crate::play_time::Time::Count(1.0);
+        crate::game_ui::note_shown("/played", "Play time");
+        crate::game_ui::note_time_shown("/played", &count);
+        app.apply_edit("/played".into(), json!(58637), 0.0);
+        assert_eq!(app.review_lines()[0].text, "Play time: 15 h 17 min -> 16 h 17 min");
+        assert_eq!(app.change_summary().unwrap().text(), "Play time 15 h 17 min to 16 h 17 min");
+        // Seconds alone don't show in minutes, so the number does.
+        app.apply_edit("/played".into(), json!(55038), 10.0);
+        assert_eq!(app.review_lines()[0].text, "Play time: 55,037 -> 55,038");
+        app.apply_edit("/played".into(), json!(55037), 20.0);
+        // The minutes kept apart read as the whole time.
+        crate::game_ui::note_shown("/minutes", "Play time");
+        crate::game_ui::note_time_shown("/hours", &crate::play_time::Time::Clock("/minutes".into()));
+        app.apply_edit("/minutes".into(), json!(30), 30.0);
+        assert_eq!(app.review_lines()[0].text, "Play time: 2 h 5 min -> 2 h 30 min");
         crate::game_ui::labels_for(Path::new("another file"));
     }
 

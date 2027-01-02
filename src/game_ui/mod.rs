@@ -118,6 +118,9 @@ thread_local! {
     /// The labels the game screen has drawn beside its values, for the file they were drawn for,
     /// so the lists of changes name a value the way the screen does.
     static SHOWN: std::cell::RefCell<(std::path::PathBuf, HashMap<String, String>)> = Default::default();
+    /// The values of that file it drew as a play time: where the time stands (its hours, for a
+    /// value that holds the minutes) and what it counts in.
+    static SHOWN_TIMES: std::cell::RefCell<HashMap<String, (String, play_time::Time)>> = Default::default();
 }
 
 /// Called before the screen is drawn for `file`: another file's labels are dropped.
@@ -126,6 +129,7 @@ pub fn labels_for(file: &std::path::Path) {
         if of != file {
             *of = file.to_path_buf();
             labels.clear();
+            SHOWN_TIMES.with_borrow_mut(HashMap::clear);
         }
     });
 }
@@ -134,6 +138,29 @@ pub fn labels_for(file: &std::path::Path) {
 /// is no longer there.
 pub fn forget_labels() {
     SHOWN.with_borrow_mut(|(_, labels)| labels.clear());
+    SHOWN_TIMES.with_borrow_mut(HashMap::clear);
+}
+
+/// The play time the value at `p` of `file` is part of, written out from `root`, if the game
+/// screen drew it as one.
+pub fn shown_time(file: &std::path::Path, p: &str, root: &Value) -> Option<String> {
+    if !SHOWN.with_borrow(|(of, _)| of == file) {
+        return None;
+    }
+    let (at, time) = SHOWN_TIMES.with_borrow(|times| times.get(p).cloned())?;
+    play_time::shown(&time, root, root.pointer(&at)?)
+}
+
+pub(crate) fn note_time_shown(p: &str, time: &play_time::Time) {
+    SHOWN_TIMES.with_borrow_mut(|times| {
+        if times.get(p).is_some_and(|(at, t)| at == p && t == time) {
+            return;
+        }
+        if let play_time::Time::Clock(m) = time {
+            times.insert(m.clone(), (p.to_string(), time.clone()));
+        }
+        times.insert(p.to_string(), (p.to_string(), time.clone()));
+    });
 }
 
 /// The label the game screen gave the value at `p` of `file`.
@@ -1484,6 +1511,10 @@ impl GameCtx<'_> {
     /// The editor of a play time: its hours and its minutes, whatever the save counts in.
     fn time_editor(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool, time: &play_time::Time) {
         let Some(v) = self.get(p).cloned() else { return };
+        if self.can_edit(p) {
+            note_time_shown(p, time);
+            note_shown(p, name);
+        }
         let name_opt = Some(name).filter(|n| copyable && !n.is_empty());
         let mut opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: name_opt, spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true, most: self.most(p) };
         let out = match time {

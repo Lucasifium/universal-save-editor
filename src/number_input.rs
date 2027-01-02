@@ -93,6 +93,22 @@ pub fn edit_text(n: &Number, loc: NumLocale) -> String {
     }
 }
 
+/// A number to drag or type, written like the other number boxes: digits in groups of three and
+/// the language's decimal mark.
+pub fn drag_value<N: eframe::egui::emath::Numeric>(v: &mut N) -> eframe::egui::DragValue<'_> {
+    let loc = locale();
+    eframe::egui::DragValue::new(v)
+        .custom_formatter(move |n, decimals| drag_text(&eframe::egui::emath::format_with_decimals_in_range(n, decimals), loc))
+        .custom_parser(move |t| parse_in(t, false, loc)?.as_f64())
+}
+
+fn drag_text(plain: &str, loc: NumLocale) -> String {
+    match plain.split_once('.') {
+        Some((whole, rest)) => format!("{}{}{rest}", group_digits(whole, loc.group), loc.decimal),
+        None => group_digits(plain, loc.group),
+    }
+}
+
 /// Spaces that may sit between digit groups in any language.
 fn is_space_group(c: char) -> bool {
     matches!(c, ' ' | '\u{00A0}' | '\u{202F}' | '_')
@@ -352,6 +368,19 @@ mod tests {
     /// The number style of each language the tables below are written for.
     fn loc(lang: &str) -> NumLocale {
         locale_for(lang)
+    }
+
+    #[test]
+    fn a_dragged_number_reads_back_as_it_was() {
+        for code in ["en", "de", "fr", "pl", "ja"] {
+            let loc = locale_for(code);
+            for (n, decimals) in [(0.0, 0..=0), (999.0, 0..=0), (1234.0, 0..=0), (-1_234_567.0, 0..=0), (i64::from(u32::MAX) as f64, 0..=0), (1234.5, 0..=2), (0.25, 0..=2), (100.0, 1..=1)] {
+                let text = drag_text(&eframe::egui::emath::format_with_decimals_in_range(n, decimals), loc);
+                assert_eq!(parse_in(&text, false, loc).and_then(|v| v.as_f64()), Some(n), "{code}: {text}");
+            }
+        }
+        assert_eq!(drag_text("12345.5", locale_for("en")), "12,345.5");
+        assert_eq!(drag_text("12345.5", locale_for("de")), "12.345,5");
     }
 
     #[test]
