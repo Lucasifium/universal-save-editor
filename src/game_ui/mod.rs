@@ -1697,9 +1697,12 @@ impl GameCtx<'_> {
         if crate::touch::phone(ui) {
             // A long name takes more lines, so that the box and the button beside it stay in sight.
             let room = right - ui.cursor().left() - 12.0 - beside - 64.0;
-            let words = ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
+            let font = egui::TextStyle::Body.resolve(ui.style());
+            let words = ui.fonts(|f| f.layout(label.to_string(), font, Color32::WHITE, room.max(90.0)).size());
             ui.vertical(|ui| {
-                ui.set_max_width(words.ceil().min(room.max(90.0)) + 1.0);
+                ui.set_max_width(words.x.ceil() + 1.0);
+                // Level with the middle of the box.
+                ui.add_space(((ui.spacing().interact_size.y - words.y) / 2.0).max(0.0));
                 self.label_as_is(ui, label, p);
             });
         } else {
