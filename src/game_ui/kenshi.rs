@@ -282,7 +282,7 @@ fn add(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     for k in &used {
         let p = join(&rows, k);
         ui.horizontal(|ui| {
-            if ui.small_button("\u{00D7}").on_hover_text(tr("Remove")).clicked() {
+            if crate::widgets::symbol_button(ui, "\u{00D7}", tr("Remove"), tr("Remove")).clicked() {
                 cx.set(&p, "Empty".into());
             }
             ui.label(tr_any(&cx.text(&p).unwrap_or_default()));

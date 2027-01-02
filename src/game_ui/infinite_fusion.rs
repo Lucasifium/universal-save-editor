@@ -477,7 +477,7 @@ pub(super) fn nickname_row(ui: &mut Ui, cx: &mut GameCtx, m: &str, max: usize, e
     // What is being typed can differ from what is set: a space at the end, or nothing yet.
     let key = egui::Id::new(("pif_nick", m));
     let mut text = ui.data(|d| d.get_temp::<String>(key)).unwrap_or(cur);
-    let edit = egui::TextEdit::singleline(&mut text).char_limit(max).hint_text(tr("(none)")).desired_width(row_width(ui, 8.0)).margin(egui::Margin::symmetric(4.0, 4.0));
+    let edit = crate::widgets::line_edit(&mut text).char_limit(max).hint_text(tr("(none)")).desired_width(row_width(ui, 8.0)).margin(egui::Margin::symmetric(4.0, if crate::touch::on() { 2.0 } else { 4.0 }));
     let r = widgets::named(ui.add_enabled(cx.can_edit(&p), edit), egui::WidgetType::TextEdit, &tr("Nickname"));
     if r.changed() {
         let new = text.trim();

@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = 또는 값을 마우스 오른쪽 버튼으로 클릭 › 여기에 붙여넣기
 
+or hold a value's name › Paste here
+= 또는 값의 이름을 길게 누르기 › 여기에 붙여넣기
+
 Forget the copied values
 = 복사한 값 잊기
 
@@ -38123,8 +38126,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = 세이브 파일은 {0}에서 {1}까지 허용합니다(게임은 더 작은 값을 기대할 수 있음). 최댓값은 마우스 오른쪽 버튼으로 클릭하세요.
 
+The save file accepts {0} to {1} (the game may expect less).
+= 세이브 파일은 {0}에서 {1}까지 허용합니다(게임은 더 작은 값을 기대할 수 있음).
+
 The most the game allows is {0}. Right-click for Max.
 = 게임이 허용하는 최댓값은 {0}입니다. 최댓값은 마우스 오른쪽 버튼으로 클릭하세요.
+
+The most the game allows is {0}.
+= 게임이 허용하는 최댓값은 {0}입니다.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = 게임 자체의 한도는 알려져 있지 않습니다. 너무 큰 숫자는 게임에서 문제를 일으킬 수 있습니다.
@@ -85426,6 +85435,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = 검은 바탕에 흰 글자로 표시하고 버튼과 입력란의 테두리를 더 밝게 합니다.
 
+More tabs ({0})
+= 탭 더 보기 ({0})
+
 More buttons
 = 버튼 더 보기
 
@@ -86886,3 +86898,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 모든 {0} 잠금 해제
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= 이 컴퓨터에서 OpenGL 2.0 그래픽이 작동하지 않아 편집기를 시작할 수 없습니다. 가상 머신, 원격 데스크톱 세션, 그래픽 드라이버가 없는 PC에서 이런 일이 생깁니다. 그래픽 카드 제조사의 드라이버를 설치하거나 universalsaveeditor.com/app 의 브라우저 버전을 대신 사용하세요.

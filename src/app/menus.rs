@@ -175,7 +175,12 @@ impl App {
     }
 
     pub(super) fn menu_bar(&mut self, ui: &mut egui::Ui) {
-        egui::menu::bar(ui, |ui| self.menus(ui));
+        egui::menu::bar(ui, |ui| {
+            if crate::touch::on() {
+                ui.spacing_mut().button_padding.x = 16.0;
+            }
+            self.menus(ui);
+        });
     }
 
     /// The menus, in the menu bar or (on a phone) under the toolbar's menu button.

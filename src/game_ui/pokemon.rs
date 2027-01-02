@@ -246,6 +246,10 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
         if cx.get(&sub("Moves")).is_some() {
             ui.add_space(4.0);
             ui.label(RichText::new(tr("Moves")).strong());
+            // PP Ups beside the PP leave no room for −/+ in a small window.
+            let ups = cx.get(&sub2("Moves", "PP Ups 1")).is_some();
+            let tight = ups && !crate::touch::on() && ui.available_width() < 490.0;
+            let small = |ui: &mut Ui, cx: &mut GameCtx, p: &str, w: f32, name: &str| if tight { crate::widgets::compact(|| cx.editor_named(ui, p, w, name)) } else { cx.editor_named(ui, p, w, name) };
             egui::Grid::new((id, "moves")).num_columns(3).spacing([8.0, 4.0]).show(ui, |ui| {
                 for i in 1..=4 {
                     let mv = sub2("Moves", &format!("Move {i}"));
@@ -255,12 +259,12 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
                     cx.editor_named(ui, &mv, 140.0, &trf("Move {0}", &[&i]));
                     ui.horizontal(|ui| {
                         ui.label(RichText::new(tr("PP")).color(super::caption_color(ui)));
-                        cx.editor_named(ui, &sub2("Moves", &format!("PP {i}")), 36.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("PP")));
+                        small(ui, cx, &sub2("Moves", &format!("PP {i}")), 36.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("PP")));
                     });
                     ui.horizontal(|ui| {
                         if cx.get(&sub2("Moves", &format!("PP Ups {i}"))).is_some() {
                             ui.label(RichText::new(tr("Ups")).color(super::caption_color(ui)));
-                            cx.editor_named(ui, &sub2("Moves", &format!("PP Ups {i}")), 30.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("Ups")));
+                            small(ui, cx, &sub2("Moves", &format!("PP Ups {i}")), 30.0, &format!("{}, {}", trf("Move {0}", &[&i]), tr("Ups")));
                         }
                     });
                     ui.end_row();

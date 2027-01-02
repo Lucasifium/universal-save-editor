@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = oder Rechtsklick auf einen Wert › Hier einfügen
 
+or hold a value's name › Paste here
+= oder den Namen eines Wertes gedrückt halten › Hier einfügen
+
 Forget the copied values
 = Kopierte Werte verwerfen
 
@@ -38129,8 +38132,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = Die Spielstanddatei akzeptiert {0} bis {1} (das Spiel erwartet eventuell weniger). Rechtsklick für Max.
 
+The save file accepts {0} to {1} (the game may expect less).
+= Die Spielstanddatei akzeptiert {0} bis {1} (das Spiel erwartet eventuell weniger).
+
 The most the game allows is {0}. Right-click for Max.
 = Mehr als {0} lässt das Spiel nicht zu. Rechtsklick für Max.
+
+The most the game allows is {0}.
+= Mehr als {0} lässt das Spiel nicht zu.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = Die Obergrenze des Spiels ist nicht bekannt. Sehr hohe Zahlen können im Spiel Probleme machen.
@@ -85460,6 +85469,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Weiße Schrift auf Schwarz, mit helleren Rändern um Schaltflächen und Felder.
 
+More tabs ({0})
+= Weitere Tabs ({0})
+
 More buttons
 = Weitere Schaltflächen
 
@@ -86920,3 +86932,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Alle {0} freischalten
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= Der Editor konnte nicht gestartet werden, weil dieser Computer keine funktionierende OpenGL-2.0-Grafik hat. Das passiert in virtuellen Maschinen, in Remotedesktop-Sitzungen und auf PCs ohne Grafiktreiber. Installiere den Treiber des Grafikkartenherstellers oder nutze stattdessen die Browserversion unter universalsaveeditor.com/app.

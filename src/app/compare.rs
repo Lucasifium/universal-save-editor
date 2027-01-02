@@ -242,7 +242,7 @@ impl App {
         let mut copy = false;
         let mut new_moved = moved;
         let mut take_bytes: Option<(usize, NumType, Value)> = None;
-        egui::Window::new(trf("Compare with {0}", &[&other_name]))
+        let shown = egui::Window::new(super::modal::fitted_title(ctx, &trf("Compare with {0}", &[&other_name])))
             .open(&mut open)
             .default_size([fit(ctx, 620.0), 460.0])
             .max_width(fit(ctx, 1400.0))
@@ -257,7 +257,7 @@ impl App {
                             ui.selectable_value(&mut new_moved, m, m.name());
                         }
                     });
-                    ui.add(TextEdit::singleline(&mut new_filter).hint_text(tr("Filter by name or value")).desired_width(220.0));
+                    ui.add(crate::widgets::line_edit(&mut new_filter).hint_text(tr("Filter by name or value")).desired_width(220.0));
                     ui.label(if rows.len() == total {
                         trf("{0} differences", &[&total])
                     } else {
@@ -331,6 +331,7 @@ impl App {
             c.filter = new_filter;
             c.moved = new_moved;
         }
+        super::modal::close_corner(ctx, &shown, &mut open);
         if !open {
             self.compare = None;
         }

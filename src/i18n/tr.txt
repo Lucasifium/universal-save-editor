@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = veya bir değere sağ tıklayın › Buraya yapıştır
 
+or hold a value's name › Paste here
+= veya bir değerin adını basılı tutun › Buraya yapıştır
+
 Forget the copied values
 = Kopyalanan değerleri unut
 
@@ -38126,8 +38129,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = Kayıt dosyası {0} ile {1} arasını kabul eder (oyun daha azını bekliyor olabilir). Maksimum için sağ tıklayın.
 
+The save file accepts {0} to {1} (the game may expect less).
+= Kayıt dosyası {0} ile {1} arasını kabul eder (oyun daha azını bekliyor olabilir).
+
 The most the game allows is {0}. Right-click for Max.
 = Oyunun izin verdiği en yüksek değer {0}. Maksimum için sağ tıklayın.
+
+The most the game allows is {0}.
+= Oyunun izin verdiği en yüksek değer {0}.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = Oyunun kendi sınırı bilinmiyor. Çok yüksek sayılar oyunda sorun çıkarabilir.
@@ -85460,6 +85469,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Siyah üzerine beyaz yazı; düğmelerin ve kutuların kenarları daha parlak.
 
+More tabs ({0})
+= Diğer sekmeler ({0})
+
 More buttons
 = Diğer düğmeler
 
@@ -86920,3 +86932,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Her {0} öğesini aç
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= Bu bilgisayarda çalışan bir OpenGL 2.0 grafiği olmadığı için düzenleyici başlatılamadı. Bu durum sanal makinelerde, uzak masaüstü oturumlarında ve grafik sürücüsü olmayan bilgisayarlarda görülür. Ekran kartının üreticisinin sürücüsünü yükle ya da bunun yerine universalsaveeditor.com/app adresindeki tarayıcı sürümünü kullan.

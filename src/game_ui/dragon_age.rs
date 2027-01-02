@@ -49,9 +49,14 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
             let ap = join(&base, "Approval");
             if let Some(a) = cx.num(&ap) {
-                ui.horizontal(|ui| {
+                // The bar gets a line of its own on a phone worked with a finger.
+                let layout = |ui: &mut Ui, add: &mut dyn FnMut(&mut Ui)| if crate::touch::phone(ui) { ui.horizontal_wrapped(|ui| add(ui)) } else { ui.horizontal(|ui| add(ui)) };
+                layout(ui, &mut |ui| {
                     cx.label(ui, "Approval", &ap);
                     cx.editor(ui, &ap, 60.0);
+                    if crate::touch::phone(ui) {
+                        ui.end_row();
+                    }
                     let w = (ui.available_width() - 8.0).max(40.0);
                     // cap: approval runs -100 to 100
                     super::bar(ui, w, ((a + 100.0) / 200.0) as f32, accent, Some(&format!("{a}")));
@@ -84,7 +89,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
             ui.horizontal(|ui| {
                 ui.label(tr("Filter:"));
-                ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
+                ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
             });
             ui.data_mut(|d| d.insert_temp(sid, q.clone()));
             let q = q.to_lowercase();

@@ -3,6 +3,7 @@
 
 use crate::i18n::{tr, trf};
 use crate::theme;
+use crate::touch::{self, target};
 use eframe::egui::{self, Color32, Response, RichText, Sense, TextEdit, Ui, WidgetText};
 use serde_json::{Number, Value};
 
@@ -70,6 +71,12 @@ pub fn map_keys(ui: &mut Ui, resp: &Response, name: &str) -> (egui::Vec2, f32) {
     (pan, zoom)
 }
 
+/// A one-line text box, as tall as a finger needs on a touch screen.
+pub fn line_edit(text: &mut dyn egui::TextBuffer) -> TextEdit<'_> {
+    let edit = TextEdit::singleline(text);
+    if touch::on() { edit.min_size(egui::vec2(0.0, target())).vertical_align(egui::Align::Center) } else { edit }
+}
+
 /// A tick box with a label (see [`square`]).
 pub fn checkbox(ui: &mut Ui, on: &mut bool, text: impl Into<WidgetText>) -> Response {
     square(ui, |ui| ui.checkbox(on, text))
@@ -111,6 +118,21 @@ impl ComboNamed for egui::ComboBox {
     }
 }
 
+/// What a drop-down takes beside its text.
+pub fn combo_extra(ui: &Ui) -> f32 {
+    if touch::on() { 2.0 * ui.spacing().button_padding.x + ui.spacing().icon_width + ui.spacing().icon_spacing + 2.0 } else { 40.0 }
+}
+
+/// A drop-down doesn't go to the next line of a wrapped row by itself: does it where one that
+/// shows `text` has no room left.
+pub fn wrap_combo(ui: &mut Ui, text: &str) {
+    let font = egui::TextStyle::Button.resolve(ui.style());
+    let need = ui.fonts(|f| f.layout_no_wrap(text.to_string(), font, Color32::WHITE).size().x) + combo_extra(ui);
+    if ui.available_size_before_wrap().x < need {
+        ui.end_row();
+    }
+}
+
 /// The drop-down arrow. egui turns it upwards when the list would open above the box, which made
 /// the arrows in one column differ with their place on the screen.
 pub fn down_arrow(ui: &Ui, rect: egui::Rect, visuals: &egui::style::WidgetVisuals, _open: bool, _side: egui::AboveOrBelow) {
@@ -121,37 +143,37 @@ pub fn down_arrow(ui: &Ui, rect: egui::Rect, visuals: &egui::style::WidgetVisual
 /// A small frameless button that shows only an icon (or `fallback` text without the icon font):
 /// `name` is what a screen reader says for it, and `tip` shows on hover.
 pub fn icon_button(ui: &mut Ui, glyph: RichText, name: &str, tip: &str) -> Response {
-    let btn = egui::Button::new(glyph).frame(false).min_size(egui::vec2(MIN_TARGET, MIN_TARGET));
+    let btn = egui::Button::new(glyph).frame(false).min_size(egui::vec2(target(), target()));
     named(ui.add(btn), egui::WidgetType::Button, name).on_hover_text(tip)
 }
 
 /// Buttons come in two sizes. The normal one (`ui.button`, `interact_size` tall) is for an
 /// action that stands on its own. This small one is for an action that belongs to a row or a
 /// header beside it (Revert on a change, Close and Copy as text over the Changes list, Dismiss
-/// on the note strip): body text, [`MIN_TARGET`] tall, narrower padding.
+/// on the note strip): body text, [`target`] tall, narrower padding.
 pub fn small_button(ui: &mut Ui, text: impl Into<WidgetText>) -> Response {
     ui.add(small(text))
 }
 
 /// The small button of [`small_button`], to add with `add_enabled` and the like.
 pub fn small(text: impl Into<WidgetText>) -> egui::Button<'static> {
-    egui::Button::new(text).small().min_size(egui::vec2(0.0, MIN_TARGET))
+    egui::Button::new(text).small().min_size(egui::vec2(if touch::on() { target() } else { 0.0 }, target()))
 }
 
-/// The smallest a pointer target should be (WCAG 2.5.8).
-pub const MIN_TARGET: f32 = 24.0;
-
-/// A small button showing a symbol (× + −): at least [`MIN_TARGET`] square, named for screen
+/// A small button showing a symbol (× + −): at least [`target`] square, named for screen
 /// readers (the symbol alone reads as "multiplication sign" and the like), with `tip` on hover.
 pub fn symbol_button(ui: &mut Ui, symbol: &str, name: &str, tip: &str) -> Response {
-    let btn = egui::Button::new(symbol).small().min_size(egui::vec2(MIN_TARGET, MIN_TARGET));
+    let btn = egui::Button::new(symbol).small().min_size(egui::vec2(target(), target()));
     named(ui.add(btn), egui::WidgetType::Button, name).on_hover_text(tip)
 }
 
 /// iOS-style on/off switch, with the name a screen reader says for it.
 pub fn toggle_named(ui: &mut Ui, on: &mut bool, name: &str) -> Response {
-    let size = egui::vec2(2.0, 1.0) * (ui.spacing().interact_size.y - 2.0).max(MIN_TARGET);
-    let (rect, mut resp) = ui.allocate_exact_size(size, Sense::click());
+    // For a finger there is room to tap around the switch, which keeps its usual size.
+    let high = if touch::on() { 28.0 } else { (ui.spacing().interact_size.y - 2.0).max(target()) };
+    let size = egui::vec2(2.0, 1.0) * high;
+    let (rect, mut resp) = ui.allocate_exact_size(size.max(egui::Vec2::splat(target())), Sense::click());
+    let rect = egui::Rect::from_center_size(rect.center(), size);
     if resp.clicked() {
         *on = !*on;
         resp.mark_changed();
@@ -186,7 +208,8 @@ pub fn labeled_toggle(ui: &mut Ui, on: &mut bool, text: &str, tip: &str) -> bool
     ui.horizontal(|ui| {
         ui.spacing_mut().item_spacing.x = 6.0;
         let mut changed = toggle_named(ui, on, text).on_hover_text(tip).changed();
-        if ui.add(egui::Label::new(text).sense(Sense::click())).on_hover_text(tip).clicked() {
+        let label = if touch::on() { ui.add(egui::Button::new(text).frame(false).wrap().min_size(egui::Vec2::splat(target()))) } else { ui.add(egui::Label::new(text).sense(Sense::click())) };
+        if label.on_hover_text(tip).clicked() {
             *on = !*on;
             changed = true;
         }
@@ -330,10 +353,25 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
     let id = ui.make_persistent_id(("choice", id_src));
     let fid = id.with("filter");
     let in_words = choices_in_words(list);
-    let combo = egui::ComboBox::from_id_salt(id).selected_text(choice_text(current, in_words)).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
+    let shown = choice_text(current, in_words);
+    let (mut text, mut width) = (WidgetText::from(shown), width.min(260.0));
+    if touch::on() {
+        // A long choice goes to a line of its own, and is cut short where even that is too narrow.
+        if ui.layout().main_wrap() {
+            wrap_combo(ui, &shown);
+        }
+        // (A table's cell doesn't know how wide it will be: there the width asked for is the most.)
+        let room = ui.available_size_before_wrap().x;
+        let most = if room >= 120.0 { room } else { width.max(120.0) };
+        width = width.min(most);
+        let mut job = egui::text::LayoutJob::simple_singleline(shown.to_string(), egui::TextStyle::Button.resolve(ui.style()), Color32::PLACEHOLDER);
+        job.wrap = egui::text::TextWrapping::truncate_at_width(most - combo_extra(ui));
+        text = ui.fonts(|f| f.layout_job(job)).into();
+    }
+    let combo = egui::ComboBox::from_id_salt(id).selected_text(text).width(width).height(CHOICE_POPUP_HEIGHT).icon(crate::widgets::down_arrow).show_ui(ui, |ui| {
         let before = ui.data(|d| d.get_temp::<String>(fid)).unwrap_or_default();
         let mut filter = before.clone();
-        let r = ui.add(TextEdit::singleline(&mut filter).hint_text(tr("Type to filter…")).desired_width(f32::INFINITY));
+        let r = ui.add(line_edit(&mut filter).hint_text(tr("Type to filter…")).desired_width(f32::INFINITY));
         if ui.memory(|m| m.focused().is_none()) {
             r.request_focus();
         }
@@ -378,6 +416,40 @@ thread_local! {
 
 thread_local! {
     static STEPPERS: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+    static NO_MAX: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+}
+
+/// The window width from which a number box has its −/+ and its limit beside it.
+const WIDE: f32 = 520.0;
+
+/// Whether the window is too narrow for −/+ and limits beside number boxes.
+pub fn narrow(ui: &Ui) -> bool {
+    ui.ctx().screen_rect().width() < WIDE
+}
+
+/// The room to keep free beside a number box for its −/+, and on a touch screen for Max and for
+/// the button that takes a change back.
+pub fn beside_box(ui: &Ui) -> f32 {
+    // A limit of up to five figures; the word is the wider line in most languages.
+    beside_box_up_to(ui, "99999")
+}
+
+/// `beside_box` with the room for a Max button that names `limit`.
+pub fn beside_box_up_to(ui: &Ui, limit: &str) -> f32 {
+    // A phone has one of them (see `editor_body`), a touch screen with more room has them all.
+    if !touch::on() {
+        return 84.0;
+    }
+    let max = max_width(ui, limit) + 24.0;
+    if narrow(ui) { max.max(84.0) } else { max + 132.0 }
+}
+
+/// Runs `f` with boxes that offer no Max of their own (the minutes of a play time).
+pub fn without_max<R>(f: impl FnOnce() -> R) -> R {
+    let before = NO_MAX.replace(true);
+    let r = f();
+    NO_MAX.set(before);
+    r
 }
 
 thread_local! {
@@ -603,7 +675,7 @@ pub fn reset_button(ui: &mut Ui, ptr: &str, v: &Value, editable: bool, opts: &Ed
     }
     let orig = opts.baseline.and_then(|b| b.pointer(ptr)).filter(|o| *o != v)?;
     let r = ui
-        .add(egui::Button::new(RichText::new("\u{21A9}").color(crate::theme::fg(ui, crate::theme::MODIFIED))).frame(false).small())
+        .add(egui::Button::new(RichText::new("\u{21A9}").color(crate::theme::fg(ui, crate::theme::MODIFIED))).frame(false).small().min_size(if touch::on() { egui::Vec2::splat(target()) } else { egui::Vec2::ZERO }))
         .on_hover_text(trf("Reset to the original value ({0})", &[&display(orig)]));
     r.clicked().then(|| orig.clone())
 }
@@ -677,7 +749,7 @@ fn rounds(n: &serde_json::Number) -> bool {
 }
 
 /// Hover text for a value: the range the save file accepts (numbers) and a risk note.
-fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
+pub fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
     let mut lines: Vec<String> = vec![];
     if let Value::Number(n) = v {
         // A rounded decimal in full.
@@ -687,9 +759,15 @@ fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
         // Only a real limit: a storage type's range is noise ("-2147483648 to 2147483647").
         let own = real_cap(opts, ptr);
         if let Some(most) = opts.most.filter(|&m| !own.as_ref().is_some_and(|(_, hi)| hi.as_f64() < Some(m as f64))) {
-            lines.push(trf("The most the game allows is {0}. Right-click for Max.", &[&display(&Value::from(most))]));
+            let most = display(&Value::from(most));
+            lines.push(if touch::on() { trf("The most the game allows is {0}.", &[&most]) } else { trf("The most the game allows is {0}. Right-click for Max.", &[&most]) });
         } else if let Some((lo, hi)) = own {
-            lines.push(trf("The save file accepts {0} to {1} (the game may expect less). Right-click for Max.", &[&display(&lo), &display(&hi)]));
+            let (lo, hi) = (display(&lo), display(&hi));
+            lines.push(if touch::on() {
+                trf("The save file accepts {0} to {1} (the game may expect less).", &[&lo, &hi])
+            } else {
+                trf("The save file accepts {0} to {1} (the game may expect less). Right-click for Max.", &[&lo, &hi])
+            });
         } else if opts.tree.is_some_and(|t| t.no_known_limit(ptr) || t.range(ptr).is_some_and(|(_, hi)| hi == i32::MAX)) {
             lines.push(tr("The game's own limit isn't known. Very high numbers may cause trouble in the game.").into());
         }
@@ -697,7 +775,7 @@ fn hover_extra(opts: &EditOpts, ptr: &str, v: &Value) -> Option<String> {
     if let Some(orig) = opts.baseline.and_then(|b| b.pointer(ptr)).filter(|o| *o != v) {
         lines.push(trf("Original value: {0}", &[&display(orig)]));
     }
-    if let Some(note) = opts.kind.and_then(|k| crate::risks::note(k, ptr)) {
+    if let Some(note) = opts.kind.and_then(|k| crate::risks::note_for(k, opts.tree, opts.most, ptr, v)) {
         lines.push(trf("Note: {0}", &[&crate::i18n::tr_any(note)]));
     }
     (!lines.is_empty()).then(|| lines.join("\n"))
@@ -728,12 +806,12 @@ pub fn time_editor(ui: &mut Ui, id_src: &str, v: &Value, per: f64, opts: &EditOp
     let (hours, mins) = crate::play_time::split(v.as_f64().unwrap_or(0.0), per);
     let range = range_of(opts, id_src, v);
     let most = range.as_ref().and_then(|(_, hi)| hi.as_f64()).map_or(1e9, |hi| (hi * per).min(1e9));
-    let parts = [(hours, 60, TIME_BOXES[0], (most / 3600.0) as i64, "h"), (mins, 1, TIME_BOXES[1], 59, "m")];
+    let parts = [(hours, 60, time_box(0), (most / 3600.0) as i64, "h"), (mins, 1, time_box(1), 59, "m")];
     let parts = if crate::play_time::hours_only(v, per) { &parts[..1] } else { &parts[..] };
     time_boxes(ui, |ui, i| {
         let Some(&(n, weight, width, most, id)) = parts.get(i) else { return false };
         let part = EditOpts { most: Some(most), name: opts.name, spoken: opts.spoken, ..Default::default() };
-        let (edit, resp) = compact(|| editor_body(ui, &format!("{id_src}#{id}"), &Value::from(n), true, width, &part));
+        let (edit, resp) = without_max(|| compact(|| editor_body(ui, &format!("{id_src}#{id}"), &Value::from(n), true, width, &part)));
         if let Some(new) = edit.and_then(|e| e.as_i64()) {
             out.edit = Some(clamp_to(range.clone(), crate::play_time::plus(v, per, (new - n) * weight)));
         }
@@ -748,15 +826,19 @@ pub fn time_editor(ui: &mut Ui, id_src: &str, v: &Value, per: f64, opts: &EditOp
     out
 }
 
-/// How wide the boxes of the hours and of the minutes are.
-pub const TIME_BOXES: [f32; 2] = [44.0, 32.0];
+/// How wide the box of the hours (0) and of the minutes (1) is.
+pub fn time_box(i: usize) -> f32 {
+    let w = [44.0, 32.0][i];
+    // With the margin inside its edge as wide as a finger needs.
+    if touch::on() { f32::max(w, 40.0) } else { w }
+}
 
-/// The width `time_boxes` takes with boxes of `TIME_BOXES`.
+/// The width `time_boxes` takes with boxes of `time_box`.
 pub fn time_width(ui: &Ui) -> f32 {
     let font = ui.style().override_font_id.clone().unwrap_or_else(|| theme::font(theme::size::PANEL));
     let words: f32 = crate::play_time::words().into_iter().filter(|w| !w.is_empty()).map(|w| ui.fonts(|f| f.layout_no_wrap(w, font.clone(), Color32::WHITE).size().x) + 4.0).sum();
     // Each box has a margin inside its edge on both sides.
-    words + TIME_BOXES[0] + TIME_BOXES[1] + 4.0 + 20.0
+    words + time_box(0) + time_box(1) + 4.0 + 20.0
 }
 
 /// Draws the box of the hours (0) and of the minutes (1) with this language's words around them.
@@ -826,7 +908,8 @@ pub fn read_only(ui: &mut Ui, text: &str, why: &str) -> Response {
         .inner
         .on_hover_text(why);
     let popup = r.id.with("why");
-    if r.clicked() && ui.input(|i| i.has_touch_screen()) {
+    // In touch mode a tap shows what pointing shows.
+    if r.clicked() && !touch::on() && ui.input(|i| i.has_touch_screen()) {
         ui.memory_mut(|m| m.toggle_popup(popup));
     }
     egui::popup_below_widget(ui, popup, &r, egui::PopupCloseBehavior::CloseOnClick, |ui| {
@@ -850,7 +933,68 @@ fn paint_lock(painter: &egui::Painter, at: egui::Rect, color: Color32) {
     painter.add(egui::Shape::line(bow, egui::Stroke::new(1.3_f32, color)));
 }
 
+/// The limit of a field, faintly after its box ("/ 99"). True when it was clicked, which sets the
+/// value to it.
+fn limit_text(ui: &mut Ui, text: &str) -> bool {
+    let text_shown = RichText::new(format!("/ {text}")).color(theme::dim(ui));
+    ui.add(egui::Button::new(text_shown).frame(false).min_size(egui::vec2(target(), 0.0))).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text])).clicked()
+}
+
+fn max_lines(ui: &Ui, text: &str) -> (std::sync::Arc<egui::Galley>, std::sync::Arc<egui::Galley>) {
+    let lay = |t: &str, size| ui.painter().layout_no_wrap(t.to_string(), theme::font(size), Color32::PLACEHOLDER);
+    (lay(tr("Max"), theme::size::BODY), lay(text, theme::size::CAPTION))
+}
+
+/// The width of the button with Max and the limit `text` on a touch screen.
+pub fn max_width(ui: &Ui, text: &str) -> f32 {
+    let (word, number) = max_lines(ui, text);
+    (word.size().x.max(number.size().x) + 16.0).max(target())
+}
+
+/// The limit of a field as a button for a finger: "Max" over the number. True when it was tapped.
+fn max_button(ui: &mut Ui, text: &str, enabled: bool, sense: egui::Sense) -> bool {
+    let (word, number) = max_lines(ui, text);
+    let r = ui.add_enabled(enabled, egui::Button::new("").sense(sense).min_size(egui::vec2(max_width(ui, text), target())));
+    let r = named(r, egui::WidgetType::Button, &trf("Set to maximum ({0})", &[&text]));
+    if ui.is_rect_visible(r.rect) {
+        let color = if enabled { ui.style().interact(&r).text_color() } else { ui.visuals().weak_text_color() };
+        let top = r.rect.center() - egui::vec2(0.0, (word.size().y + number.size().y) / 2.0);
+        let below = top + egui::vec2(0.0, word.size().y);
+        for (at, line) in [(top, word), (below, number)] {
+            ui.painter().galley(at - egui::vec2(line.size().x / 2.0, 0.0), line, color);
+        }
+    }
+    r.on_hover_text(tr("The largest value this field accepts")).clicked()
+}
+
+/// [`max_button`] for the box of a tight table, which has no room beside it: in the
+/// bottom corner of the window, clear of the boxes around it, for as long as the box is being
+/// typed in.
+fn max_in_corner(ui: &Ui, id: egui::Id, resp: &Response, text: &str, enabled: bool) -> bool {
+    let key = egui::Id::new("touch_max_of");
+    let open = ui.data(|d| d.get_temp::<egui::Id>(key)) == Some(id);
+    // Tapping the button takes the cursor out of the box; it stays until the finger is up.
+    let held = open && ui.input(|i| i.pointer.any_down() || i.pointer.any_released());
+    if !(resp.has_focus() || held) || !ui.is_rect_visible(resp.rect) {
+        if open {
+            ui.data_mut(|d| d.remove::<egui::Id>(key));
+        }
+        return false;
+    }
+    ui.data_mut(|d| d.insert_temp(key, id));
+    // Tab goes from the box to the next one, not to a button that leaves with the cursor.
+    let sense = egui::Sense { focusable: false, ..egui::Sense::click() };
+    egui::Area::new(id.with("touch_max"))
+        .order(egui::Order::Foreground)
+        .pivot(egui::Align2::RIGHT_BOTTOM)
+        .fixed_pos(touch::corner(ui.ctx()))
+        .show(ui.ctx(), |ui| egui::Frame::popup(ui.style()).inner_margin(2.0).show(ui, |ui| max_button(ui, text, enabled, sense)).inner)
+        .inner
+}
+
 fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32, opts: &EditOpts) -> (Option<Value>, Option<Response>) {
+    // With the margin inside its edge as wide as a finger needs.
+    let width = if touch::on() { width.max(40.0) } else { width };
     if !editable {
         let why = opts.tree.map(|t| t.read_only_reason(id_src)).filter(|w| !w.is_empty()).unwrap_or_else(|| tr("Read-only: this value can't be edited safely").into());
         let (text, why) = match v {
@@ -893,7 +1037,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             // mangle multi-line text (e.g. dialogue); they're restored on edit.
             let mut text = escape_breaks(s);
             let id = ui.make_persistent_id(("str", id_src));
-            let resp = ui.add_sized([width + 8.0, ui.spacing().interact_size.y], TextEdit::singleline(&mut text).id(id).vertical_align(egui::Align::Center));
+            let resp = ui.add_sized([width + 8.0, ui.spacing().interact_size.y], line_edit(&mut text).id(id).vertical_align(egui::Align::Center));
             let resp = name_box(resp, opts);
             let resp = if s.contains(['\n', '\r']) { resp.on_hover_text(tr("\u{21A9} marks a line break (\u{00B6} a carriage return)")) } else { resp };
             let resp = match resp.hovered().then(|| hover_extra(opts, id_src, v)).flatten() {
@@ -951,12 +1095,32 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             // Wide enough for what it holds: a fixed box cut "3270" down to "327".
             let text_w = ui.fonts(|f| f.layout_no_wrap(buf.clone(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
             let w = width.min(160.0).max((text_w + 20.0).min(260.0));
-            let mut edit = TextEdit::singleline(&mut buf).id(id).desired_width(w).vertical_align(egui::Align::Center);
+            let mut edit = line_edit(&mut buf).id(id).desired_width(w).vertical_align(egui::Align::Center);
             if !valid {
                 edit = edit.text_color(theme::fg(ui, theme::ERR));
             }
             // add_sized: a bare desired_width is cut down to what the cell has left (in a grid, a few pixels).
-            let mut resp = name_box(ui.add_sized([w + 8.0, ui.spacing().interact_size.y], edit), opts);
+            let size = egui::vec2(w + 8.0, ui.spacing().interact_size.y);
+            // The most the field takes, where that is a real limit. Not for on/off fields kept as 0
+            // or 1, and a value already past it ("102 / 99") shows that the game's own is higher.
+            let limit = (!NO_MAX.get()).then(|| cap_shown(opts.tree, id_src, opts.most)).flatten().filter(|(hi, _)| v.as_f64() <= hi.as_f64());
+            let limit = limit.map(|(hi, text)| (same_kind(v, hi), text));
+            let mut to_max = false;
+            let tight = COMPACT.get();
+            let resp = match &limit {
+                // In a narrow window it goes on a line of its own, under the box.
+                Some((_, text)) if narrow(ui) && !touch::on() && !tight => {
+                    ui.vertical(|ui| {
+                        ui.spacing_mut().item_spacing.y = 2.0;
+                        let r = ui.add_sized(size, edit);
+                        to_max = limit_text(ui, text);
+                        r
+                    })
+                    .inner
+                }
+                _ => ui.add_sized(size, edit),
+            };
+            let mut resp = name_box(resp, opts);
             let mut out = keyed.filter(|nv| nv != v);
             // Only text typed into a box that already had the focus counts: the grouped text
             // shown before ("1.234.567" in German) is never read as a number.
@@ -988,12 +1152,12 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                 }
             }
             // On a phone-width screen the −/+ would be pushed off its edge: type the number instead.
-            if integer && !COMPACT.with(|c| c.get()) && !NO_STEPS.with(|c| c.get()) && (ui.ctx().screen_rect().width() >= 520.0 || STEPPERS.with(|c| c.get())) {
+            if integer && !tight && !NO_STEPS.get() && (!narrow(ui) || (STEPPERS.get() && !touch::on())) {
                 // Big values (experience, gold) are typed, not stepped.
                 if let Some(i) = n.as_i64().filter(|i| i.unsigned_abs() <= STEP_MAX) {
                     let step = ui.input(|inp| if inp.modifiers.ctrl || inp.modifiers.command { 100 } else if inp.modifiers.shift { 10 } else { 1 });
                     // As tall as the number box beside them: small buttons were hard to hit.
-                    let side = ui.spacing().interact_size.y.max(MIN_TARGET);
+                    let side = ui.spacing().interact_size.y.max(target());
                     // No vertical padding: with it the buttons grew taller than the box, and in a
                     // centred row the second one ("+") sat lower than the first.
                     let pad = ui.spacing().button_padding.y;
@@ -1009,17 +1173,17 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                     ui.spacing_mut().button_padding.y = pad;
                 }
             }
-            // A real limit of the field, shown faintly after the box ("/ 99"); clicking it sets
-            // the value to it. Not in tight tables or on a phone-width screen, and not for on/off
-            // fields kept as 0 or 1.
-            if !COMPACT.with(|c| c.get()) && ui.ctx().screen_rect().width() >= 520.0 {
-                // A value already past the limit ("102 / 99") shows that the game's own is higher.
-                if let Some((hi, text)) = cap_shown(opts.tree, id_src, opts.most).filter(|(hi, _)| v.as_f64() <= hi.as_f64()) {
-                    let r = ui.add(egui::Button::new(RichText::new(format!("/ {text}")).color(theme::dim(ui))).frame(false).min_size(egui::vec2(MIN_TARGET, 0.0))).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text]));
-                    let hi = same_kind(v, hi);
-                    if r.clicked() && hi != *v {
-                        out = Some(hi);
-                    }
+            if let Some((hi, text)) = &limit {
+                to_max |= match (touch::on(), tight) {
+                    (true, true) => max_in_corner(ui, id, &resp, text, hi != v),
+                    // On a phone the button that takes a change back stands in its place.
+                    (true, false) if narrow(ui) && opts.baseline.and_then(|b| b.pointer(id_src)).is_some_and(|o| o != v) => false,
+                    (true, false) => max_button(ui, text, hi != v, egui::Sense::click()),
+                    (false, false) if !narrow(ui) => limit_text(ui, text),
+                    (false, _) => false,
+                };
+                if to_max && hi != v {
+                    out = Some(hi.clone());
                 }
             }
             (out, Some(resp))
@@ -1041,6 +1205,71 @@ mod tests {
         assert_eq!(asset_name("/Game/Maps/Dock_02.Dock_02").as_deref(), Some("Dock 02"));
         assert_eq!(asset_name("/Game/Maps/Dock"), None);
         assert_eq!(asset_name("Pistol"), None);
+    }
+
+    /// Draws one box on a phone and taps the middle of the button with the limit in it, if there is one.
+    fn tap_max(ctx: &egui::Context, v: &mut Value, tight: bool, typing: bool) -> bool {
+        ctx.enable_accesskit();
+        let size = egui::vec2(390.0, 800.0);
+        let opts = EditOpts { most: Some(9999), ..Default::default() };
+        let mut frame = |events: Vec<egui::Event>, step: f64| {
+            let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, size)), time: Some(ctx.input(|i| i.time) + step), events, ..Default::default() };
+            let out = ctx.run(input, |ctx| {
+                touch::fit_spacing(ctx);
+                egui::CentralPanel::default().show(ctx, |ui| {
+                    ui.horizontal(|ui| {
+                        let mut draw = || value_editor_ex(ui, "/gold", v, true, 90.0, &opts);
+                        if let Some(nv) = (if tight { compact(draw) } else { draw() }).edit {
+                            *v = nv;
+                        }
+                    });
+                });
+            });
+            let nodes = out.platform_output.accesskit_update.map(|t| t.nodes).unwrap_or_default();
+            let at = |role, name: &str| nodes.iter().find(|(_, n)| n.role() == role && n.name().unwrap_or_default().contains(name)).and_then(|(_, n)| n.bounds()).map(|b| egui::pos2((b.x0 + b.x1) as f32 / 2.0, (b.y0 + b.y1) as f32 / 2.0));
+            (at(egui::accesskit::Role::TextInput, ""), at(egui::accesskit::Role::Button, "9,999"))
+        };
+        let press = |pos, pressed| vec![egui::Event::PointerMoved(pos), egui::Event::PointerButton { pos, button: egui::PointerButton::Primary, pressed, modifiers: Default::default() }];
+        let (edit, _) = frame(vec![], 0.1);
+        if typing {
+            let at = edit.expect("a box");
+            frame(press(at, true), 0.1);
+            frame(press(at, false), 0.05);
+        }
+        frame(vec![], 0.5);
+        let (_, Some(max)) = frame(vec![], 0.1) else { return false };
+        frame(press(max, true), 0.1);
+        frame(press(max, false), 0.05);
+        frame(vec![], 0.1);
+        true
+    }
+
+    #[test]
+    fn max_is_a_button_on_a_touch_screen() {
+        crate::i18n::set(Some("en"));
+        touch::set(true);
+        for (tight, typing) in [(false, false), (false, true), (true, true)] {
+            let mut v = Value::from(12);
+            assert!(tap_max(&egui::Context::default(), &mut v, tight, typing), "no Max button, tight={tight}");
+            assert_eq!(v, Value::from(9999), "tight={tight} typing={typing}");
+        }
+        // A tight table has no room for one beside every box: it comes with the cursor.
+        assert!(!tap_max(&egui::Context::default(), &mut Value::from(12), true, false));
+        touch::set(false);
+    }
+
+    #[test]
+    fn hints_for_a_finger_do_not_speak_of_a_right_click() {
+        let opts = EditOpts { most: Some(99), ..Default::default() };
+        for lang in crate::i18n::LANGS.iter().map(|l| l.code) {
+            crate::i18n::set(Some(lang));
+            let mouse = hover_extra(&opts, "/gold", &Value::from(1)).unwrap();
+            touch::set(true);
+            let finger = hover_extra(&opts, "/gold", &Value::from(1)).unwrap();
+            touch::set(false);
+            assert!(finger.contains("99") && mouse.starts_with(&finger) && finger.len() < mouse.len(), "{lang}: {finger:?} and {mouse:?}");
+        }
+        crate::i18n::set(Some("en"));
     }
 
     #[test]
@@ -1141,7 +1370,7 @@ mod tests {
         assert!(on, "Space on the focused switch turns it on");
         assert!(ctx.memory(|m| m.has_focus(ids.0)));
         for r in [ids.1, ids.2] {
-            assert!(r.width() >= MIN_TARGET && r.height() >= MIN_TARGET, "target {r:?} is under 24 by 24");
+            assert!(r.width() >= target() && r.height() >= target(), "target {r:?} is under 24 by 24");
         }
     }
 
