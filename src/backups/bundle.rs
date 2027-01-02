@@ -1,7 +1,7 @@
 //! All backups of one save in a single zip file, to move them to another computer or keep a
 //! copy somewhere else, and back again. The zip holds the single-file backups under `files/`,
-//! the whole-folder backups of the save's folder under `folders/`, and a small note naming the
-//! save. Importing only ever adds backups: it never replaces one, and never touches the save.
+//! the whole-folder backups of the save's folder under `folders/`, what each save changed under
+//! `changes/`, and a small note naming the save. Importing only ever adds backups: it never replaces one, and never touches the save.
 
 use super::folders::{self, write_zip, Source};
 use crate::i18n::{tr, trf};
@@ -66,12 +66,16 @@ pub fn export(save: &Path, dest: &Path) -> Result<Exported, String> {
     .to_string();
     let mut entries: Vec<(String, Source)> = vec![(NOTE.to_string(), Source::Bytes(note.as_bytes()))];
     let mut out = Exported::default();
+    let changes: Vec<_> = files.iter().map(|v| super::summary_path(&v.path)).collect();
     for (prefix, list) in [("files", &files), ("folders", &dirs)] {
-        for v in list.iter() {
+        for (i, v) in list.iter().enumerate() {
             let base = v.path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
             // The same name can come from two backups folders: keep both.
             let name = free_name(&base, |n| entries.iter().any(|(e, _)| *e == format!("{prefix}/{n}")));
             entries.push((format!("{prefix}/{name}"), Source::File(&v.path)));
+            if prefix == "files" && changes[i].is_file() {
+                entries.push((format!("changes/{name}"), Source::File(&changes[i])));
+            }
             out.bytes += v.size;
             if prefix == "files" { out.files += 1 } else { out.folders += 1 }
         }
@@ -130,18 +134,36 @@ pub fn import(save: &Path, zip_path: &Path) -> Result<Imported, String> {
         }
         let mut bytes = Vec::with_capacity(e.size().min(64 << 20) as usize);
         e.by_ref().take(MAX_ENTRY + 1).read_to_end(&mut bytes).map_err(|err| fail(trf("the backups file is damaged: {0}", &[&format!("{name}: {err}")])))?;
+        drop(e);
         std::fs::create_dir_all(dir).map_err(|err| fail(format!("{}: {err}", dir.display())))?;
         let here = |n: &str| dir.join(n);
         if std::fs::read(here(base)).is_ok_and(|b| b == bytes) {
             done.already += 1;
+            add_summary(&mut zip, base, &here(base));
             continue;
         }
         let target = here(&free_name(base, |n| here(n).exists()));
         super::write_verified(&target, &bytes, false).map_err(fail)?;
         super::space::remember(dir);
+        add_summary(&mut zip, base, &target);
         done.added += 1;
     }
     Ok(done)
+}
+
+/// Keeps what the zip says about the backup `base` beside its copy at `target`, unless the copy
+/// already has that. It only describes the backup, so a missing or unreadable one is skipped.
+fn add_summary(zip: &mut zip::ZipArchive<std::fs::File>, base: &str, target: &Path) {
+    if folders::is_folder_copy(Path::new(base)) || super::summary(target).is_some() {
+        return;
+    }
+    let Ok(entry) = zip.by_name(&format!("changes/{base}")) else { return };
+    let mut bytes = Vec::new();
+    if entry.take(64 << 10).read_to_end(&mut bytes).is_ok() {
+        if let Some(s) = super::parse_summary(&bytes) {
+            super::set_summary(target, &s);
+        }
+    }
 }
 
 #[cfg(test)]
@@ -183,7 +205,9 @@ mod tests {
             std::fs::write(&save, v).unwrap();
             take(&save).unwrap();
         }
-        take_named(&save, "before boss").unwrap();
+        let boss = take_named(&save, "before boss").unwrap();
+        let changed = super::super::Summary { count: 3, ..Default::default() };
+        super::super::set_summary(&boss, &changed);
         std::fs::write(save.parent().unwrap().join("other.dat"), b"x").unwrap();
         folders::take_named(save.parent().unwrap(), "whole").unwrap();
         let zip = s.0.join("slot backups.zip");
@@ -200,11 +224,17 @@ mod tests {
         let want = sorted(&save);
         set_root(Some(s.0.join("new own")));
         assert_eq!(sorted(&moved), want);
+        let named = list(&moved).into_iter().find(|v| v.name.is_some()).unwrap();
+        assert_eq!(super::super::summary(&named.path), Some(changed.clone()));
+        assert_eq!(list(&moved).iter().filter(|v| super::super::summary(&v.path).is_some()).count(), 1);
+        // A backup already here without its summary gets it from the zip.
+        std::fs::remove_file(super::super::summary_path(&named.path)).unwrap();
         assert_eq!(folders::list(moved.parent().unwrap()).len(), 1);
         assert_eq!(std::fs::read(&moved).unwrap(), b"live", "the save itself is never touched");
         // Importing again adds nothing.
         let again = import(&moved, &zip).unwrap();
         assert_eq!((again.added, again.already), (0, 5));
+        assert_eq!(super::super::summary(&named.path), Some(changed));
         assert_eq!(list(&moved).len(), 4);
     }
 
