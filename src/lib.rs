@@ -51,6 +51,7 @@ mod json_view;
 mod localtime;
 mod memory;
 mod names;
+mod namefile;
 mod game_match;
 mod game_search;
 mod number_input;

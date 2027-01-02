@@ -13835,9 +13835,6 @@ Export…
 Save these names to a file to share or keep
 = Zapisz te nazwy do pliku, aby je udostępnić lub zachować
 
-Import…
-= Importuj…
-
 Add names from a file someone shared (exported names or a template)
 = Dodaj nazwy z pliku udostępnionego przez kogoś (wyeksportowane nazwy lub szablon)
 
@@ -38168,9 +38165,6 @@ none found
 {0} of {1}
 = {0} z {1}
 
-{0} point past the end of this file and were left out.
-= {0} wskazują poza koniec tego pliku i zostały pominięte.
-
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} nie zmieniono, zapis nie może tego pomieścić: {2}
 
@@ -41567,21 +41561,6 @@ Titan Research Room
 = Pokój badań nad Tytanami
 
 # src/app/safety.rs (first-launch update question)
-
-Check for new versions?
-= Sprawdzać nowe wersje?
-
-Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent.
-= Powiadomić Cię, gdy pojawi się nowa wersja? Po uruchomieniu program pyta GitHub o najnowsze wydanie. Nic więcej nie jest wysyłane.
-
-You can change this any time in Preferences.
-= Możesz to zmienić w dowolnej chwili w Preferencjach.
-
-Yes, tell me
-= Tak, powiadamiaj
-
-No thanks
-= Nie, dziękuję
 
 # presets, command line, portable mode, open with
 Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again.
@@ -86908,3 +86887,60 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Odblokuj każdy: {0}
+
+Check for new versions when the program starts?
+= Sprawdzać nowe wersje przy uruchamianiu programu?
+
+It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.
+= Program pyta GitHub o najnowsze wydanie. Nic więcej nie jest wysyłane. Możesz to w każdej chwili zmienić w Preferencjach.
+
+Note (optional)
+= Notatka (opcjonalnie)
+
+Export names
+= Eksport nazw
+
+Import names
+= Import nazw
+
+The file holds the game’s name and each name with its place, type and note. Nothing from your save goes into it.
+= Plik zawiera nazwę gry oraz każdą nazwę z jej położeniem, typem i notatką. Nie trafia do niego nic z twojego zapisu.
+
+These names from {0} will be added. The save itself is not changed.
+= Te nazwy z pliku {0} zostaną dodane. Sam zapis nie zostanie zmieniony.
+
+Made for: {0}
+= Przygotowane dla: {0}
+
+replaces “{0}”
+= zastępuje „{0}”
+
+Left out, past the end of this file: {0}
+= Pominięte, bo wychodzą poza koniec pliku: {0}
+
+Left out, couldn’t be read: {0}
+= Pominięte, bo nie dało się ich odczytać: {0}
+
+Add names
+= Dodaj nazwy
+
+None of the names in {0} fit inside this file.
+= Żadna z nazw w {0} nie mieści się w tym pliku.
+
+the file is larger than 1 MB
+= plik jest większy niż 1 MB
+
+it isn't a names file
+= to nie jest plik z nazwami
+
+it has no names in it
+= nie ma w nim żadnych nazw
+
+Export names…
+= Eksportuj nazwy…
+
+Import names…
+= Importuj nazwy…
+
+That is the save that is open. Export the names under another name.
+= To jest otwarty zapis. Wyeksportuj nazwy pod inną nazwą pliku.

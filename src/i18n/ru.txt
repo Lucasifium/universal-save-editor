@@ -13835,9 +13835,6 @@ Export…
 Save these names to a file to share or keep
 = Сохранить эти названия в файл, чтобы поделиться или сохранить
 
-Import…
-= Импорт…
-
 Add names from a file someone shared (exported names or a template)
 = Добавить названия из файла, которым с вами поделились (экспортированные названия или шаблон)
 
@@ -38171,9 +38168,6 @@ none found
 {0} of {1}
 = {0} из {1}
 
-{0} point past the end of this file and were left out.
-= {0} указывают за пределы конца этого файла и были пропущены.
-
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} не изменено, сохранение не может это вместить: {2}
 
@@ -41567,21 +41561,6 @@ Titan Research Room
 = Titan Research Room
 
 # src/app/safety.rs (first-launch update question)
-
-Check for new versions?
-= Проверять наличие новых версий?
-
-Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent.
-= Сообщить вам, когда выйдет новая версия? При запуске программа запрашивает у GitHub самый новый релиз. Больше ничего не отправляется.
-
-You can change this any time in Preferences.
-= Это можно изменить в любой момент в разделе «Параметры».
-
-Yes, tell me
-= Да, сообщать
-
-No thanks
-= Нет, спасибо
 
 # presets, command line, portable mode, open with
 Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again.
@@ -86907,3 +86886,60 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Открыть все: {0}
+
+Check for new versions when the program starts?
+= Проверять наличие новых версий при запуске программы?
+
+It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.
+= Программа запрашивает у GitHub последний выпуск. Больше ничего не отправляется. Это можно в любой момент изменить в параметрах.
+
+Note (optional)
+= Заметка (необязательно)
+
+Export names
+= Экспорт названий
+
+Import names
+= Импорт названий
+
+The file holds the game’s name and each name with its place, type and note. Nothing from your save goes into it.
+= В файле записаны название игры и каждое название с его позицией, типом и заметкой. Из вашего сохранения туда ничего не попадает.
+
+These names from {0} will be added. The save itself is not changed.
+= Будут добавлены эти названия из {0}. Само сохранение не изменяется.
+
+Made for: {0}
+= Сделано для: {0}
+
+replaces “{0}”
+= заменяет «{0}»
+
+Left out, past the end of this file: {0}
+= Пропущено, так как выходит за конец файла: {0}
+
+Left out, couldn’t be read: {0}
+= Пропущено, так как не читается: {0}
+
+Add names
+= Добавить названия
+
+None of the names in {0} fit inside this file.
+= Ни одно название из {0} не помещается в этом файле.
+
+the file is larger than 1 MB
+= файл больше 1 МБ
+
+it isn't a names file
+= это не файл с названиями
+
+it has no names in it
+= в нём нет названий
+
+Export names…
+= Экспорт названий…
+
+Import names…
+= Импорт названий…
+
+That is the save that is open. Export the names under another name.
+= Это открытое сохранение. Экспортируйте названия под другим именем файла.

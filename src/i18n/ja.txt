@@ -13835,9 +13835,6 @@ Export…
 Save these names to a file to share or keep
 = これらの名前をファイルに保存して、共有または保管します
 
-Import…
-= インポート…
-
 Add names from a file someone shared (exported names or a template)
 = 他の人が共有したファイル（エクスポートした名前またはテンプレート）から名前を追加します
 
@@ -38180,9 +38177,6 @@ none found
 {0} of {1}
 = {0} / {1}
 
-{0} point past the end of this file and were left out.
-= {0} 件はこのファイルの末尾より先を指しているため除外しました。
-
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} 件は変更されませんでした（セーブデータに入らない値です）：{2}
 
@@ -41573,21 +41567,6 @@ Titan Research Room
 = 巨人研究室
 
 # src/app/safety.rs (first-launch update question)
-
-Check for new versions?
-= 新しいバージョンを確認しますか？
-
-Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent.
-= 新しいバージョンが出たらお知らせしますか？起動時に、GitHubへ最新バージョンを問い合わせます。それ以外は何も送信されません。
-
-You can change this any time in Preferences.
-= この設定はいつでも環境設定で変更できます。
-
-Yes, tell me
-= はい、知らせてください
-
-No thanks
-= いいえ
 
 # presets, command line, portable mode, open with
 Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again.
@@ -86912,3 +86891,60 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = すべての{0}をアンロック
+
+Check for new versions when the program starts?
+= 起動時に新しいバージョンを確認しますか？
+
+It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.
+= GitHub に最新のリリースを問い合わせます。ほかには何も送信しません。環境設定でいつでも変更できます。
+
+Note (optional)
+= メモ（任意）
+
+Export names
+= 名前をエクスポート
+
+Import names
+= 名前をインポート
+
+The file holds the game’s name and each name with its place, type and note. Nothing from your save goes into it.
+= ファイルには、ゲーム名と、各名前の位置・型・メモが入ります。セーブデータの内容は含まれません。
+
+These names from {0} will be added. The save itself is not changed.
+= {0} の次の名前を追加します。セーブデータ自体は変更されません。
+
+Made for: {0}
+= 対象：{0}
+
+replaces “{0}”
+= 「{0}」を置き換え
+
+Left out, past the end of this file: {0}
+= このファイルの末尾を超えるため除外：{0}
+
+Left out, couldn’t be read: {0}
+= 読み取れないため除外：{0}
+
+Add names
+= 名前を追加
+
+None of the names in {0} fit inside this file.
+= {0} の名前はどれもこのファイルに収まりません。
+
+the file is larger than 1 MB
+= ファイルが 1 MB を超えています
+
+it isn't a names file
+= 名前ファイルではありません
+
+it has no names in it
+= 名前が入っていません
+
+Export names…
+= 名前をエクスポート…
+
+Import names…
+= 名前をインポート…
+
+That is the save that is open. Export the names under another name.
+= それは開いているセーブです。別の名前で名前をエクスポートしてください。

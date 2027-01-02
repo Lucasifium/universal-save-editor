@@ -13835,9 +13835,6 @@ Export…
 Save these names to a file to share or keep
 = Bu adları paylaşmak veya saklamak için bir dosyaya kaydet
 
-Import…
-= İçe aktar…
-
 Add names from a file someone shared (exported names or a template)
 = Birinin paylaştığı dosyadan adlar ekle (dışa aktarılmış adlar veya bir şablon)
 
@@ -38171,9 +38168,6 @@ none found
 {0} of {1}
 = {0} / {1}
 
-{0} point past the end of this file and were left out.
-= {0} bu dosyanın sonunun ötesini gösteriyor ve dışarıda bırakıldı.
-
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} değiştirilmedi, kayıt bunu tutamaz: {2}
 
@@ -41567,21 +41561,6 @@ Titan Research Room
 = Titan Araştırma Odası
 
 # src/app/safety.rs (first-launch update question)
-
-Check for new versions?
-= Yeni sürümler denetlensin mi?
-
-Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent.
-= Yeni sürüm çıktığında size haber verilsin mi? Program başlarken GitHub'dan en yeni sürümü sorar. Başka hiçbir şey gönderilmez.
-
-You can change this any time in Preferences.
-= Bunu istediğiniz zaman Tercihler'den değiştirebilirsiniz.
-
-Yes, tell me
-= Evet, haber ver
-
-No thanks
-= Hayır, teşekkürler
 
 # presets, command line, portable mode, open with
 Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again.
@@ -86908,3 +86887,60 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Her {0} öğesini aç
+
+Check for new versions when the program starts?
+= Program açılırken yeni sürümler denetlensin mi?
+
+It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.
+= En son sürüm GitHub’a sorulur. Başka hiçbir şey gönderilmez. Bunu istediğiniz zaman Tercihler’den değiştirebilirsiniz.
+
+Note (optional)
+= Not (isteğe bağlı)
+
+Export names
+= Adları dışa aktar
+
+Import names
+= Adları içe aktar
+
+The file holds the game’s name and each name with its place, type and note. Nothing from your save goes into it.
+= Dosyada oyunun adı ile her adın konumu, türü ve notu bulunur. Kaydınızdan hiçbir şey dosyaya girmez.
+
+These names from {0} will be added. The save itself is not changed.
+= {0} dosyasındaki şu adlar eklenecek. Kaydın kendisi değişmez.
+
+Made for: {0}
+= Hazırlandığı oyun: {0}
+
+replaces “{0}”
+= “{0}” adının yerine geçer
+
+Left out, past the end of this file: {0}
+= Dosyanın sonunu aştığı için atlanan: {0}
+
+Left out, couldn’t be read: {0}
+= Okunamadığı için atlanan: {0}
+
+Add names
+= Adları ekle
+
+None of the names in {0} fit inside this file.
+= {0} dosyasındaki adların hiçbiri bu dosyaya sığmıyor.
+
+the file is larger than 1 MB
+= dosya 1 MB’tan büyük
+
+it isn't a names file
+= bu bir ad dosyası değil
+
+it has no names in it
+= içinde ad yok
+
+Export names…
+= Adları dışa aktar…
+
+Import names…
+= Adları içe aktar…
+
+That is the save that is open. Export the names under another name.
+= Bu, açık olan kayıt. Adları başka bir dosya adıyla dışa aktarın.

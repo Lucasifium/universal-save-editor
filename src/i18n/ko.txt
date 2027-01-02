@@ -13835,9 +13835,6 @@ Export…
 Save these names to a file to share or keep
 = 이 이름들을 파일로 저장해 공유하거나 보관합니다
 
-Import…
-= 가져오기…
-
 Add names from a file someone shared (exported names or a template)
 = 다른 사람이 공유한 파일(내보낸 이름 또는 템플릿)에서 이름을 추가합니다
 
@@ -38168,9 +38165,6 @@ none found
 {0} of {1}
 = {1}개 중 {0}개
 
-{0} point past the end of this file and were left out.
-= {0}개가 이 파일의 끝을 벗어나 제외했습니다.
-
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1}은(는) 세이브에 담을 수 없어 변경하지 않았습니다: {2}
 
@@ -41567,21 +41561,6 @@ Titan Research Room
 = Titan Research Room
 
 # src/app/safety.rs (first-launch update question)
-
-Check for new versions?
-= 새 버전을 확인할까요?
-
-Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent.
-= 새 버전이 나오면 알려 드릴까요? 프로그램을 시작할 때 GitHub에 최신 릴리스를 문의합니다. 그 외에는 아무것도 전송하지 않습니다.
-
-You can change this any time in Preferences.
-= 환경설정에서 언제든지 변경할 수 있습니다.
-
-Yes, tell me
-= 예, 알려 주세요
-
-No thanks
-= 아니요
 
 # presets, command line, portable mode, open with
 Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again.
@@ -86874,3 +86853,60 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 모든 {0} 잠금 해제
+
+Check for new versions when the program starts?
+= 프로그램을 시작할 때 새 버전을 확인할까요?
+
+It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.
+= GitHub에 최신 릴리스를 확인합니다. 그 밖의 정보는 보내지 않습니다. 환경설정에서 언제든 바꿀 수 있습니다.
+
+Note (optional)
+= 메모(선택 사항)
+
+Export names
+= 이름 내보내기
+
+Import names
+= 이름 가져오기
+
+The file holds the game’s name and each name with its place, type and note. Nothing from your save goes into it.
+= 파일에는 게임 이름과 각 이름의 위치, 형식, 메모가 담깁니다. 세이브의 내용은 들어가지 않습니다.
+
+These names from {0} will be added. The save itself is not changed.
+= {0}의 다음 이름을 추가합니다. 세이브 자체는 바뀌지 않습니다.
+
+Made for: {0}
+= 대상 게임: {0}
+
+replaces “{0}”
+= “{0}” 대체
+
+Left out, past the end of this file: {0}
+= 파일 끝을 벗어나 제외함: {0}
+
+Left out, couldn’t be read: {0}
+= 읽을 수 없어 제외함: {0}
+
+Add names
+= 이름 추가
+
+None of the names in {0} fit inside this file.
+= {0}의 이름 중 이 파일에 들어맞는 것이 없습니다.
+
+the file is larger than 1 MB
+= 파일이 1 MB보다 큽니다
+
+it isn't a names file
+= 이름 파일이 아닙니다
+
+it has no names in it
+= 이름이 들어 있지 않습니다
+
+Export names…
+= 이름 내보내기…
+
+Import names…
+= 이름 가져오기…
+
+That is the save that is open. Export the names under another name.
+= 열려 있는 세이브입니다. 다른 파일 이름으로 이름을 내보내세요.

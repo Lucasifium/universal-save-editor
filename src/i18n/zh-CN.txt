@@ -13835,9 +13835,6 @@ Export…
 Save these names to a file to share or keep
 = 将这些名称保存到文件，以便分享或留存
 
-Import…
-= 导入…
-
 Add names from a file someone shared (exported names or a template)
 = 从他人分享的文件（导出的名称或模板）中添加名称
 
@@ -38180,9 +38177,6 @@ none found
 {0} of {1}
 = {0} / {1}
 
-{0} point past the end of this file and were left out.
-= {0} 个指向此文件末尾之后，已略过。
-
 {0} {1} not changed, the save can't hold that: {2}
 = {0} 有 {1} 个未更改，存档无法容纳该值：{2}
 
@@ -41573,21 +41567,6 @@ Titan Research Room
 = 巨人研究室
 
 # src/app/safety.rs (first-launch update question)
-
-Check for new versions?
-= 检查新版本？
-
-Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent.
-= 新版本发布时通知你？程序启动时会向 GitHub 查询最新版本，不会发送其他任何内容。
-
-You can change this any time in Preferences.
-= 你可以随时在“偏好设置”中更改。
-
-Yes, tell me
-= 是，通知我
-
-No thanks
-= 不用了
 
 # presets, command line, portable mode, open with
 Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again.
@@ -86907,3 +86886,60 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 解锁全部{0}
+
+Check for new versions when the program starts?
+= 启动程序时检查新版本吗？
+
+It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.
+= 程序会向 GitHub 查询最新版本，不发送其他任何内容。可随时在偏好设置中更改。
+
+Note (optional)
+= 备注（可选）
+
+Export names
+= 导出名称
+
+Import names
+= 导入名称
+
+The file holds the game’s name and each name with its place, type and note. Nothing from your save goes into it.
+= 文件中包含游戏名，以及每个名称的位置、类型和备注。不包含存档里的任何内容。
+
+These names from {0} will be added. The save itself is not changed.
+= 将添加 {0} 中的以下名称。存档本身不会改变。
+
+Made for: {0}
+= 适用游戏：{0}
+
+replaces “{0}”
+= 替换“{0}”
+
+Left out, past the end of this file: {0}
+= 超出本文件末尾，已忽略：{0}
+
+Left out, couldn’t be read: {0}
+= 无法读取，已忽略：{0}
+
+Add names
+= 添加名称
+
+None of the names in {0} fit inside this file.
+= {0} 中的名称都超出了本文件的范围。
+
+the file is larger than 1 MB
+= 文件大于 1 MB
+
+it isn't a names file
+= 它不是名称文件
+
+it has no names in it
+= 其中没有名称
+
+Export names…
+= 导出名称…
+
+Import names…
+= 导入名称…
+
+That is the save that is open. Export the names under another name.
+= 这是当前打开的存档。请用其他文件名导出名称。

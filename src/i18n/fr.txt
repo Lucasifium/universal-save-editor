@@ -13835,9 +13835,6 @@ Export…
 Save these names to a file to share or keep
 = Enregistre ces noms dans un fichier à partager ou conserver
 
-Import…
-= Importer…
-
 Add names from a file someone shared (exported names or a template)
 = Ajoute des noms depuis un fichier partagé (noms exportés ou modèle)
 
@@ -38177,9 +38174,6 @@ none found
 {0} of {1}
 = {0} sur {1}
 
-{0} point past the end of this file and were left out.
-= {0} pointent au-delà de la fin de ce fichier et ont été laissés de côté.
-
 {0} {1} not changed, the save can't hold that: {2}
 = {0} {1} non modifiés, la sauvegarde ne peut pas contenir cela : {2}
 
@@ -41573,21 +41567,6 @@ Titan Research Room
 = Salle de recherche sur les titans
 
 # src/app/safety.rs (first-launch update question)
-
-Check for new versions?
-= Rechercher les nouvelles versions ?
-
-Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent.
-= Vous prévenir quand une nouvelle version sort ? Au démarrage, le programme demande à GitHub quelle est la dernière version. Rien d'autre n'est envoyé.
-
-You can change this any time in Preferences.
-= Vous pouvez le modifier à tout moment dans les Préférences.
-
-Yes, tell me
-= Oui, me prévenir
-
-No thanks
-= Non merci
 
 # presets, command line, portable mode, open with
 Adds the program to Explorer's Open with list for file types that belong to one game family (.sl2, .rpgsave, .rmmzsave, .rxdata, .lsv, .ess, .fos, .d2s, .es3, .sii), for your account only. It never becomes the default program, and turning this off removes it again.
@@ -86908,3 +86887,60 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Débloquer chaque {0}
+
+Check for new versions when the program starts?
+= Rechercher les nouvelles versions au démarrage du programme ?
+
+It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.
+= Le programme demande à GitHub quelle est la dernière version. Rien d'autre n'est envoyé. Vous pouvez changer ce réglage à tout moment dans les Préférences.
+
+Note (optional)
+= Note (facultative)
+
+Export names
+= Exporter les noms
+
+Import names
+= Importer des noms
+
+The file holds the game’s name and each name with its place, type and note. Nothing from your save goes into it.
+= Le fichier contient le nom du jeu et chaque nom avec sa position, son type et sa note. Rien de votre sauvegarde n’y figure.
+
+These names from {0} will be added. The save itself is not changed.
+= Ces noms de {0} seront ajoutés. La sauvegarde elle-même n'est pas modifiée.
+
+Made for: {0}
+= Créé pour : {0}
+
+replaces “{0}”
+= remplace « {0} »
+
+Left out, past the end of this file: {0}
+= Ignorés, au-delà de la fin de ce fichier : {0}
+
+Left out, couldn’t be read: {0}
+= Ignorés, illisibles : {0}
+
+Add names
+= Ajouter les noms
+
+None of the names in {0} fit inside this file.
+= Aucun des noms de {0} ne tient dans ce fichier.
+
+the file is larger than 1 MB
+= le fichier dépasse 1 Mo
+
+it isn't a names file
+= ce n'est pas un fichier de noms
+
+it has no names in it
+= il ne contient aucun nom
+
+Export names…
+= Exporter les noms…
+
+Import names…
+= Importer des noms…
+
+That is the save that is open. Export the names under another name.
+= C'est la sauvegarde ouverte. Exportez les noms sous un autre nom de fichier.

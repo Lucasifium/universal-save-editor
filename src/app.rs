@@ -23,7 +23,7 @@ mod safety;
 
 use safety::Stamp;
 mod tools;
-use tools::{Bulk, NamesAction, PresetApply, PresetSave, ShareNames};
+use tools::{Bulk, NamesAction, NamesPreview, PresetApply, PresetSave, ShareNames};
 mod tabs;
 mod compare;
 #[cfg(target_arch = "wasm32")]
@@ -365,6 +365,11 @@ pub struct App {
     /// name it, while the "Restore this backup?" dialog waits for an answer.
     quick_restore: Option<(PathBuf, PathBuf, String)>,
     share_names: Option<ShareNames>,
+    /// "Export names": the game's name being typed, then the one the file will carry.
+    names_export: Option<String>,
+    names_game: String,
+    /// The names of an import waiting to be accepted.
+    names_preview: Option<NamesPreview>,
     loading: Option<Loading>,
     saving: Option<Saving>,
     /// The window was asked to close while a save was being written: close once it's done.
@@ -404,7 +409,6 @@ pub struct App {
     update_manual: bool,
     update_started: bool,
     /// The one-time "check for updates?" dialog is showing (real launches only).
-    update_question: bool,
     help: Option<help::Window>,
     /// Load the Japanese, Chinese and Korean fonts on the next frame.
     need_cjk: bool,
@@ -445,7 +449,6 @@ impl App {
         cc.egui_ctx.set_zoom_factor(settings.zoom);
         crate::drives::set_include_removable(settings.search_removable);
         let mut app = Self::with(&cc.egui_ctx, settings);
-        app.update_question = crate::update::AVAILABLE && !app.settings.update_question_answered;
         // Phones and the browser can't look through folders.
         if !cfg!(target_os = "android") && !WEB && std::env::var_os("SAVE_EDITOR_NO_SEARCH").is_none() {
             app.saves_found = Some(search_saves());
@@ -540,6 +543,9 @@ impl App {
             preset_apply: None,
             quick_restore: None,
             share_names: None,
+            names_export: None,
+            names_game: String::new(),
+            names_preview: None,
             loading: None,
             saving: None,
             close_after_save: false,
@@ -561,7 +567,6 @@ impl App {
             update_note: None,
             update_manual: false,
             update_started: false,
-            update_question: false,
             help: None,
             // Japanese and Chinese menus need those fonts from the start.
             need_cjk: crate::i18n::current().cjk,
@@ -715,9 +720,6 @@ impl App {
     fn close_top_dialog(&mut self) {
         if self.loading.is_some() {
             self.cancel_loading();
-        } else if self.update_question {
-            // Not answered: asked again on the next launch.
-            self.update_question = false;
         } else if self.quick_restore.is_some() {
             self.quick_restore = None;
         } else if self.preset_apply.as_ref().is_some_and(|pa| pa.confirm_delete.is_some()) {
@@ -728,6 +730,10 @@ impl App {
             self.browser = None;
         } else if self.share_names.is_some() {
             self.share_names = None;
+        } else if self.names_export.is_some() {
+            self.names_export = None;
+        } else if self.names_preview.is_some() {
+            self.names_preview = None;
         } else if self.preset_save.is_some() {
             self.preset_save = None;
         } else if self.preset_apply.is_some() {

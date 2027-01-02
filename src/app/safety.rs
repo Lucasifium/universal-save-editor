@@ -249,39 +249,57 @@ impl App {
         self.update_rx = Some(crate::update::start());
     }
 
-    /// The question asked once, on the first launch: turn on the check for a new version?
-    /// Yes is the focused default. The answer is saved, so it is never asked again.
-    pub(super) fn update_question_dialog(&mut self, ctx: &egui::Context) {
-        if !self.update_question {
+    /// Whether the start page still asks about the new-version check. Nothing is asked of
+    /// GitHub until the player says yes.
+    pub(super) fn update_line_shown(&self) -> bool {
+        crate::update::AVAILABLE && !self.settings.update_question_answered
+    }
+
+    /// One quiet line on the start page: turn on the check for a new version? The answer is
+    /// saved, so it is not asked again.
+    pub(super) fn update_line(&mut self, ui: &mut egui::Ui) {
+        if !self.update_line_shown() {
             return;
         }
         let mut answer: Option<bool> = None;
-        modal(ctx, tr("Check for new versions?"), |ui| {
-            ui.set_max_width(fit(ctx, 440.0));
-            ui.label(tr("Tell you when a new version is out? When the program starts it asks GitHub for the newest release. Nothing else is sent."));
-            ui.add_space(4.0);
-            ui.weak(tr("You can change this any time in Preferences."));
-            ui.add_space(8.0);
-            ui.horizontal_wrapped(|ui| {
-                let yes = safe_choice(ui.add(egui::Button::new(RichText::new(tr("Yes, tell me")).color(theme::ON_ACCENT)).fill(theme::ACCENT)));
-                if yes.clicked() {
-                    answer = Some(true);
-                }
-                let no = ui.button(tr("No thanks"));
-                if no.clicked() {
-                    answer = Some(false);
-                }
-                tab_ring(&yes, &no);
-            });
-        });
-        if let Some(on) = answer {
-            self.update_question = false;
-            self.settings.check_updates = on;
-            self.settings.update_question_answered = true;
-            self.settings.save();
-            if on {
-                self.start_update_check(false);
+        let question = tr("Check for new versions when the program starts?");
+        let (yes, no) = (tr("Yes"), tr("No"));
+        let width = |text: &str, style: egui::TextStyle| ui.fonts(|f| f.layout_no_wrap(text.to_string(), style.resolve(ui.style()), egui::Color32::PLACEHOLDER).size().x);
+        let pad = 2.0 * ui.spacing().button_padding.x + ui.spacing().item_spacing.x;
+        let only = width(yes, egui::TextStyle::Button) + width(no, egui::TextStyle::Button) + 2.0 * pad;
+        let w = width(question, egui::TextStyle::Body) + only;
+        let tip = tr("It asks GitHub for the newest release. Nothing else is sent. You can change this any time in Preferences.");
+        let mut buttons = |ui: &mut egui::Ui| {
+            if ui.button(yes).on_hover_text(tip).clicked() {
+                answer = Some(true);
             }
+            if ui.button(no).clicked() {
+                answer = Some(false);
+            }
+        };
+        // On one line, centred; on a narrow window the answers go under the question.
+        let row = egui::Layout::left_to_right(egui::Align::Center);
+        let height = ui.spacing().interact_size.y;
+        if w <= ui.available_width() {
+            ui.allocate_ui_with_layout(egui::vec2(w, height), row, |ui| {
+                ui.weak(question).on_hover_text(tip);
+                buttons(ui);
+            });
+        } else {
+            ui.add(egui::Label::new(egui::RichText::new(question).weak()).wrap()).on_hover_text(tip);
+            ui.allocate_ui_with_layout(egui::vec2(only, height), row, |ui| buttons(ui));
+        }
+        if let Some(on) = answer {
+            self.answer_update_question(on);
+        }
+    }
+
+    pub(super) fn answer_update_question(&mut self, on: bool) {
+        self.settings.check_updates = on;
+        self.settings.update_question_answered = true;
+        self.settings.save();
+        if on {
+            self.start_update_check(false);
         }
     }
 

@@ -403,6 +403,8 @@ The same program runs commands without opening the window, for scripts and batch
     UniversalSaveEditor restore <save> <n>              put copy <n> back (the save as it is now is backed up first)
     UniversalSaveEditor presets [--json]                the presets you can apply: your own and the ready-made ones
     UniversalSaveEditor apply   <save> <preset> [--dry-run] [-o <out>]   make a preset's changes; <preset> is a name or a .json file
+    UniversalSaveEditor export-names <save> <file> [--game <name>]       write the names given to places in a save to a file
+    UniversalSaveEditor import-names <save> <file> [--dry-run]           add the names from such a file
 
 `--password <p>` opens encrypted saves, like *Tools › Decrypt with password*; `--entry <name>`
 picks one save inside an archive or memory card (`info` lists them). Writing is as careful
@@ -433,8 +435,12 @@ compression, encryption and checksums.
   *Named values*. Names are stored in `<save>.labels.json` and come back next time. Another save of
   the same game gets them as well if it has the same size; if not, the editor asks first. *Use for every
   save…* turns your names into a template, so every save of that game opens with those values
-  listed by name; *Export…* and *Import…* share names with other players (a template's fields
-  import too).
+  listed by name.
+- **Sharing names**: *Export names…* writes a small text file with the game's name, the editor's
+  version and, for each named value, its name, position, type and note. Nothing from your save goes
+  into it, and you choose who gets the file. *Import names…* reads such a file (or a template), shows
+  what it would add and leaves out anything that doesn't fit the open save. The save itself is not
+  changed. From the command line it is `export-names` and `import-names`.
 - **Bulk edit** (Values tab): tick values, or search and *Tick all shown*, then set them all to one
   value, add to them or multiply them. Set only changes values of the kind typed (a number sets
   numbers, never a name). One *Undo* puts them all back.
@@ -508,7 +514,10 @@ version and system filled in; your save is never sent), *Something wrong with th
 game's dedicated editor is open (the same form with the game's name and the version, also in the
 status bar), licences and *About* with the version.
 
-On the first start, once the update question is answered, the start page points out three things
+Until you answer it, the start page asks whether to check for new versions when the program starts.
+Nothing is checked unless you say yes, and *Edit › Preferences* changes the answer later.
+
+On the first start the start page also points out three things
 with a numbered mark: *Find my game's saves*, the backup taken before every save, and *Backups ›
 Save manager*. *Got it* hides the pointers for good; they never show again after that.
 

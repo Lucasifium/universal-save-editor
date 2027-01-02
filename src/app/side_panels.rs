@@ -395,6 +395,9 @@ impl App {
                                 }
                             });
                         });
+                        if !l.note.is_empty() {
+                            ui.add(egui::Label::new(RichText::new(&l.note).weak().size(crate::theme::size::CAPTION)).truncate()).on_hover_text(&l.note);
+                        }
                     }
                     if byte_edit.is_some() {
                         if let Some((o, _)) = &byte_edit {
@@ -410,11 +413,15 @@ impl App {
                         ui.add(TextEdit::singleline(&mut h.label_name).hint_text(trf("Name for 0x{0}", &[&format!("{:X}", h.selected)])).desired_width(130.0));
                         type_combo(ui, "label_type", &mut h.edit_type);
                         if ui.add_enabled(!h.label_name.trim().is_empty(), egui::Button::new(tr("Add"))).clicked() {
-                            h.labels.insert(h.selected, OffsetLabel { name: h.label_name.trim().to_string(), ty: h.edit_type });
+                            let name = crate::namefile::clean(&h.label_name, crate::namefile::MAX_NAME);
+                            let note = crate::namefile::clean(&h.label_note, crate::namefile::MAX_NOTE);
+                            h.labels.insert(h.selected, OffsetLabel { name, ty: h.edit_type, note });
                             h.label_name.clear();
+                            h.label_note.clear();
                             labels_changed = true;
                         }
                     });
+                    ui.add(TextEdit::singleline(&mut h.label_note).hint_text(tr("Note (optional)")).desired_width(f32::INFINITY));
                     names_action = Self::names_buttons(ui, !h.labels.is_empty());
                 });
 
@@ -591,10 +598,7 @@ impl App {
         }
         match names_action {
             Some(NamesAction::Share) => self.start_share_names(),
-            Some(NamesAction::Export) => {
-                let name = self.doc.as_ref().map(|d| format!("{}.names.json", file_name(&d.path))); // i18n-ok: file name
-                self.ask(Ask::ExportNames, None, name);
-            }
+            Some(NamesAction::Export) => self.start_export_names(),
             Some(NamesAction::Import) => self.ask(Ask::ImportNames, None, None),
             None => {}
         }

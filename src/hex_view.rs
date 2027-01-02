@@ -395,6 +395,8 @@ pub fn changed_number(a: &[u8], b: &[u8], s: usize, e: usize, be: bool) -> Optio
 pub struct OffsetLabel {
     pub name: String,
     pub ty: NumType,
+    /// A word about it from whoever named it; usually empty.
+    pub note: String,
 }
 
 /// Where the names shown come from.
@@ -413,6 +415,8 @@ pub struct HexState {
     pub labels: BTreeMap<usize, OffsetLabel>,
     pub names_from: NamesFrom,
     pub label_name: String,
+    /// The note typed for the next name.
+    pub label_note: String,
     pub label_edits: BTreeMap<usize, String>,
     pub selected: usize,
     pub big_endian: bool,
@@ -458,6 +462,7 @@ impl Default for HexState {
             labels: BTreeMap::new(),
             names_from: NamesFrom::Here,
             label_name: String::new(),
+            label_note: String::new(),
             label_edits: BTreeMap::new(),
             selected: 0,
             big_endian: false,
@@ -662,7 +667,7 @@ mod tests {
         assert_eq!(h.guide_step(), 2);
         h.set_results(hits(&[4, 8]));
         assert_eq!(h.guide_step(), 3);
-        h.labels.insert(8, OffsetLabel { name: "Gold".into(), ty: NumType::U32 });
+        h.labels.insert(8, OffsetLabel { name: "Gold".into(), ty: NumType::U32, note: String::new() });
         assert_eq!(h.guide_step(), 4);
         h.set_results(vec![]);
         assert_eq!(h.guide_step(), 1);

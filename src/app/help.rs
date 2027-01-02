@@ -333,9 +333,14 @@ impl App {
                     if crate::update::AVAILABLE {
                         ui.separator();
                         ui.label(RichText::new(tr("Updates")).strong());
-                        changed |= crate::widgets::checkbox(ui, &mut self.settings.check_updates, tr("Tell me when a new version is out"))
+                        if crate::widgets::checkbox(ui, &mut self.settings.check_updates, tr("Tell me when a new version is out"))
                             .on_hover_text(tr("When the program starts, asks GitHub for the newest release. Nothing else is sent. Turn it off and the program stays fully offline."))
-                            .changed();
+                            .changed()
+                        {
+                            // Choosing here answers the question on the start page too.
+                            self.settings.update_question_answered = true;
+                            changed = true;
+                        }
                     }
                     if !WEB && !cfg!(target_os = "android") {
                         ui.separator();

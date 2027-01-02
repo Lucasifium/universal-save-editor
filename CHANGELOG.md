@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The question about checking for new versions is now a line on the start page instead of a window on first launch. Nothing is checked unless you say yes.
+- Named values can carry a note, and the names file you export holds the game's name and no part of your save. Importing shows what will be added before anything changes.
+- New command line commands `export-names` and `import-names`.
 - Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one.
 - The Save manager lists the original save (the .bak file) along with the other backups.
 - Times are shown in your computer's time zone.

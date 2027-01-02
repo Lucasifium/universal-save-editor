@@ -160,7 +160,6 @@ impl App {
         if !saving {
             self.check_disk(ctx);
         }
-        self.update_question_dialog(ctx);
         self.poll_update(ctx);
         self.banners(ctx);
         if std::mem::take(&mut self.need_cjk) {
@@ -277,6 +276,8 @@ impl App {
         self.preset_save_dialog(ctx);
         self.preset_apply_dialog(ctx, now);
         self.share_names_dialog(ctx);
+        self.export_names_dialog(ctx);
+        self.import_names_dialog(ctx);
         if self.saving.is_none() {
             self.poll_auto_refine(ctx, now);
         }
