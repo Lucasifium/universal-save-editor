@@ -762,7 +762,7 @@ pub const BANJO_TOOIE: Spec = Spec {
             (tx("Trash can Germs"), "/Slot 1/High Scores/Miscellaneous/Trash can Germs"),
             (tx("Zubbas' Hive"), "/Slot 1/High Scores/Miscellaneous/Zubbas' Hive"),
         ] },
-        Section { title: tx("Slot 1: playtime (seconds)"), rows: &[
+        Section { title: tx("Slot 1: play time"), rows: &[
             (tx("Spiral Mountain"), "/Slot 1/Levels/Spiral Mountain/General/Playtime (seconds)"),
             (tx("Isle O' Hags"), "/Slot 1/Levels/Isle O' Hags/General/Playtime (seconds)"),
             (tx("Mayahem Temple"), "/Slot 1/Levels/Mayahem Temple/General/Playtime (seconds)"),
@@ -880,7 +880,7 @@ pub const BANJO_TOOIE: Spec = Spec {
             (tx("Trash can Germs"), "/Slot 2/High Scores/Miscellaneous/Trash can Germs"),
             (tx("Zubbas' Hive"), "/Slot 2/High Scores/Miscellaneous/Zubbas' Hive"),
         ] },
-        Section { title: tx("Slot 2: playtime (seconds)"), rows: &[
+        Section { title: tx("Slot 2: play time"), rows: &[
             (tx("Spiral Mountain"), "/Slot 2/Levels/Spiral Mountain/General/Playtime (seconds)"),
             (tx("Isle O' Hags"), "/Slot 2/Levels/Isle O' Hags/General/Playtime (seconds)"),
             (tx("Mayahem Temple"), "/Slot 2/Levels/Mayahem Temple/General/Playtime (seconds)"),
@@ -998,7 +998,7 @@ pub const BANJO_TOOIE: Spec = Spec {
             (tx("Trash can Germs"), "/Slot 3/High Scores/Miscellaneous/Trash can Germs"),
             (tx("Zubbas' Hive"), "/Slot 3/High Scores/Miscellaneous/Zubbas' Hive"),
         ] },
-        Section { title: tx("Slot 3: playtime (seconds)"), rows: &[
+        Section { title: tx("Slot 3: play time"), rows: &[
             (tx("Spiral Mountain"), "/Slot 3/Levels/Spiral Mountain/General/Playtime (seconds)"),
             (tx("Isle O' Hags"), "/Slot 3/Levels/Isle O' Hags/General/Playtime (seconds)"),
             (tx("Mayahem Temple"), "/Slot 3/Levels/Mayahem Temple/General/Playtime (seconds)"),

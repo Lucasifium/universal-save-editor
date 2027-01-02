@@ -1867,6 +1867,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // A long decimal gets a wider box, so none of it is cut off.
                 let typed = cx.box_width(ui, shown[range.clone()].iter().filter(|(_, p)| !is_pick(cx, p)).map(|(_, p)| p.as_str())).max(110.0);
                 let boxes = if any_pick { f32::max(170.0, typed + steppers) } else { typed + steppers };
+                let boxes = shown[range.clone()].iter().map(|(_, p)| cx.time_room(ui, p)).fold(boxes, f32::max);
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - boxes - 14.0).max(90.0));
                 grid.show(ui, |ui| crate::widgets::steps_if(steps, || {
                     for (label, p) in &shown[range] {

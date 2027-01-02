@@ -1616,6 +1616,14 @@ impl GameCtx<'_> {
         play_time::note(self.root, label, p).unwrap_or(label)
     }
 
+    /// The room the two boxes of the play time at `p` take, 0 for any other value.
+    fn time_room(&self, ui: &Ui, p: &str) -> f32 {
+        if play_time::noted(p).is_none() || !self.can_edit(p) {
+            return 0.0;
+        }
+        widgets::time_width(ui) + if self.modified(p) { TIME_RESET_W } else { 0.0 }
+    }
+
     /// `row_fixed` for a name that is never translated.
     pub fn row_fixed_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, label_w: f32, width: f32) {
         if self.get(p).is_none() {
@@ -1624,7 +1632,7 @@ impl GameCtx<'_> {
         // Never wider than the editor and its −/+ leave room for, so a narrow column doesn't push them out.
         // A name wider than its column takes the room that is left (up to what the editor and its −/+
         // leave free) instead of being cut short; only when even that is too little does it shorten.
-        let room = (ui.available_width() - width - 84.0).max(56.0);
+        let room = (ui.available_width() - (width + 84.0).max(self.time_room(ui, p))).max(56.0);
         let text_w = ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
         let label_w = label_w.max(text_w.ceil() + 2.0).min(room);
         ui.horizontal(|ui| {
@@ -1694,7 +1702,7 @@ impl GameCtx<'_> {
         let cap_w = cap.map_or(0.0, |(_, text)| ui.fonts(|f| f.layout_no_wrap(format!("/ {text}"), crate::theme::font(crate::theme::size::PANEL), Color32::WHITE).size().x) + 16.0);
         let whole = self.get(p).is_some_and(|v| v.as_i64().is_some() || v.as_u64().is_some());
         let after = cap_w + if steps { 76.0 } else { 8.0 };
-        let need = if time.is_some() { widgets::time_width(ui) + if modified { 30.0 } else { 0.0 } } else { need };
+        let need = if time.is_some() { self.time_room(ui, p) } else { need };
         tile_frame_in(ui, accent, modified, need + after, time.is_some(), |ui| {
             let r = ui.add(egui::Label::new(RichText::new(caption).size(crate::theme::size::CAPTION).color(caption_color(ui))).truncate());
             find_mark(ui, r.rect, caption);
@@ -1724,9 +1732,9 @@ impl GameCtx<'_> {
     /// columns where the panel is wide (one on a phone). Rows the save doesn't have are left out.
     pub fn value_grid<L: AsRef<str>, P: AsRef<str>>(&mut self, ui: &mut Ui, id: impl std::hash::Hash + Copy, rows: &[(L, P, f32)]) {
         let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p, w)| (l.as_ref(), p.as_ref(), *w)).filter(|(_, p, _)| self.get(p).is_some()).collect();
-        let widest = rows.iter().map(|r| r.2).fold(0.0, f32::max);
         let parts: HashSet<String> = rows.iter().flat_map(|(l, p, _)| play_time::parts(self.root, l, p)).collect();
         let rows: Vec<(&str, &str, f32)> = rows.into_iter().filter(|r| !parts.contains(r.1)).map(|(l, p, w)| (self.time_label(l, p), p, w)).collect();
+        let widest = rows.iter().map(|(_, p, w)| w.max(self.time_room(ui, p) - 84.0)).fold(0.0, f32::max);
         let steps = self.step_together(rows.iter().map(|r| r.1));
         row_columns(ui, (widest + 12.0 + 84.0 + 110.0).max(360.0), rows.len(), |ui, range, col| {
             // A long label is held to the room left of its box (and −/+) and wraps: on a phone it went
@@ -2136,6 +2144,8 @@ pub fn caption_color(ui: &Ui) -> Color32 {
 }
 
 const TILE_W: f32 = 196.0;
+/// The button that takes back a changed play time.
+const TIME_RESET_W: f32 = 30.0;
 
 /// While a header card lays out its tiles: (how many it had last frame, how many so far).
 const HERO_TILES: &str = "game_hero_tiles";

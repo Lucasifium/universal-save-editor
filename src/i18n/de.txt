@@ -37665,20 +37665,20 @@ Shack Pack
 Slot 1: high scores
 = Speicherplatz 1: Rekorde
 
-Slot 1: playtime (seconds)
-= Speicherplatz 1: Spielzeit (Sekunden)
+Slot 1: play time
+= Speicherplatz 1: Spielzeit
 
 Slot 2: high scores
 = Speicherplatz 2: Rekorde
 
-Slot 2: playtime (seconds)
-= Speicherplatz 2: Spielzeit (Sekunden)
+Slot 2: play time
+= Speicherplatz 2: Spielzeit
 
 Slot 3: high scores
 = Speicherplatz 3: Rekorde
 
-Slot 3: playtime (seconds)
-= Speicherplatz 3: Spielzeit (Sekunden)
+Slot 3: play time
+= Speicherplatz 3: Spielzeit
 
 Snooze Pack
 = Schlummerpack

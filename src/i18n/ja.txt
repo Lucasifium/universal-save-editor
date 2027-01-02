@@ -37671,20 +37671,20 @@ Shack Pack
 Slot 1: high scores
 = スロット 1: ハイスコア
 
-Slot 1: playtime (seconds)
-= スロット 1: プレイ時間（秒）
+Slot 1: play time
+= スロット 1: プレイ時間
 
 Slot 2: high scores
 = スロット 2: ハイスコア
 
-Slot 2: playtime (seconds)
-= スロット 2: プレイ時間（秒）
+Slot 2: play time
+= スロット 2: プレイ時間
 
 Slot 3: high scores
 = スロット 3: ハイスコア
 
-Slot 3: playtime (seconds)
-= スロット 3: プレイ時間（秒）
+Slot 3: play time
+= スロット 3: プレイ時間
 
 Snooze Pack
 = おやすみリュック

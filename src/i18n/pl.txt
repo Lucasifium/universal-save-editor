@@ -37659,20 +37659,20 @@ Shack Pack
 Slot 1: high scores
 = Slot 1: najlepsze wyniki
 
-Slot 1: playtime (seconds)
-= Slot 1: czas gry (sekundy)
+Slot 1: play time
+= Slot 1: czas gry
 
 Slot 2: high scores
 = Slot 2: najlepsze wyniki
 
-Slot 2: playtime (seconds)
-= Slot 2: czas gry (sekundy)
+Slot 2: play time
+= Slot 2: czas gry
 
 Slot 3: high scores
 = Slot 3: najlepsze wyniki
 
-Slot 3: playtime (seconds)
-= Slot 3: czas gry (sekundy)
+Slot 3: play time
+= Slot 3: czas gry
 
 Snooze Pack
 = Snooze Pack
