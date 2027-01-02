@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one.
+- Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one. Exported backups keep this.
 - The Save manager lists the original save (the .bak file) along with the other backups.
 - Times are shown in your computer's time zone.
 - The "Save changes?" list uses the same value names as the dedicated editor, and warns about very large amounts only when you enter one.
