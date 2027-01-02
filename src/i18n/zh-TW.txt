@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = 通關一個戰役後，選單中會開放後續戰役。
 
-Unlock everything in this list
-= 解鎖此列表中的全部內容
-
 As if you had found the token of each.
 = 相當於你已找到每一項的代幣。
 
@@ -48816,7 +48813,7 @@ Next / previous section of a dedicated editor
 = 專用編輯器的下一個 / 上一個部分
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= 可以修改瓶蓋、S.P.E.C.I.A.L.和每種普通攜帶物品的數量；帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶只顯示。物品數量和 S.P.E.C.I.A.L.
+= 可以修改瓶蓋、S.P.E.C.I.A.L.和每種普通攜帶物品的數量；帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶只顯示。
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = 可以修改瓶蓋和 S.P.E.C.I.A.L.。物品無法在此修改。
