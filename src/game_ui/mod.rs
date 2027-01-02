@@ -760,6 +760,7 @@ struct QuickAction {
 const QA_NOW: &str = "quick_actions_now";
 const QA_SHOWN: &str = "quick_actions_shown";
 const QA_CLICK: &str = "quick_actions_click";
+const QA_AFTER_HERO: &str = "quick_actions_after_header";
 
 /// A save-wide action such as "Max crafting materials". It doesn't draw where it is called:
 /// every screen lists these in one "Quick actions" strip at its top, so the player learns
@@ -889,10 +890,19 @@ pub fn show(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    quick_strip(ui);
+    // On a phone the header card goes first, so that the values in it are in sight at once.
+    let after_hero = egui::Id::new(QA_AFTER_HERO);
+    if crate::touch::phone(ui) {
+        ui.ctx().data_mut(|d| d.insert_temp(after_hero, true));
+    } else {
+        quick_strip(ui);
+    }
     begin_sections(ui.ctx());
     limits::with(&screen_key(game), || show_screen(game, ui, cx));
     end_sections(ui.ctx());
+    if ui.ctx().data_mut(|d| d.remove_temp::<bool>(after_hero)).is_some() {
+        quick_strip(ui);
+    }
 }
 
 // ------------------------------------------------------------------ sections (tabs)
@@ -1492,7 +1502,7 @@ impl GameCtx<'_> {
                 ui.horizontal(|ui| {
                     widgets::time_boxes(ui, |ui, i| {
                         let before = self.edits.len();
-                        widgets::compact(|| self.own_editor(ui, places[i], widgets::TIME_BOXES[i], name, copyable, false));
+                        widgets::compact(|| self.own_editor(ui, places[i], widgets::time_box(i), name, copyable, false));
                         // The hours are in the other box.
                         for (_, v) in self.edits[before..].iter_mut().filter(|(at, v)| at == m && v.as_f64() > Some(59.0)) {
                             *v = Value::from(59);
@@ -1633,12 +1643,43 @@ impl GameCtx<'_> {
 
     /// "Label   [editor]" for use inside a two-column `egui::Grid`.
     pub fn grid_row(&mut self, ui: &mut Ui, label: &str, p: &str, width: f32) {
+        self.grid_row_as_is(ui, tr_any(self.time_label(label, p)), p, width);
+    }
+
+    /// `grid_row` for a name that is never translated.
+    pub fn grid_row_as_is(&mut self, ui: &mut Ui, label: &str, p: &str, width: f32) {
+        // A grid doesn't say how wide its panel is: the edge of a panel's content on a phone.
+        let right = ui.clip_rect().right() - 33.0;
+        self.grid_row_to(ui, label, p, width, right);
+    }
+
+    /// `grid_row_as_is` in a grid that ends at `right`.
+    fn grid_row_to(&mut self, ui: &mut Ui, label: &str, p: &str, width: f32, right: f32) {
         if self.get(p).is_none() {
             return;
         }
-        let label = self.time_label(label, p);
-        self.label(ui, label, p);
-        ui.horizontal(|ui| self.editor_named(ui, p, width, tr_any(label)));
+        // Lists like this mix small limits with amounts of money.
+        let beside = widgets::beside_box_up_to(ui, "9,999,999");
+        if crate::touch::phone(ui) {
+            // A long name takes more lines, so that the box and the button beside it stay in sight.
+            let room = right - ui.cursor().left() - 12.0 - beside - 64.0;
+            let words = ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
+            ui.vertical(|ui| {
+                ui.set_max_width(words.ceil().min(room.max(90.0)) + 1.0);
+                self.label_as_is(ui, label, p);
+            });
+        } else {
+            self.label_as_is(ui, label, p);
+        }
+        ui.horizontal(|ui| {
+            if crate::touch::phone(ui) {
+                // The grid offers the width of a column here; the row goes on to the edge.
+                ui.set_max_width((right - ui.cursor().left()).max(120.0));
+            }
+            // The box gives way to the bigger buttons beside it.
+            let width = if crate::touch::on() { width.min((ui.available_width() - beside).max(64.0)) } else { width };
+            self.editor_named(ui, p, width, label)
+        });
         ui.end_row();
     }
 
@@ -1658,7 +1699,7 @@ impl GameCtx<'_> {
         if play_time::noted(p).is_none() || !self.can_edit(p) {
             return 0.0;
         }
-        widgets::time_width(ui) + if self.modified(p) { TIME_RESET_W } else { 0.0 }
+        widgets::time_width(ui) + if !self.modified(p) { 0.0 } else if crate::touch::on() { 56.0 } else { TIME_RESET_W }
     }
 
     /// `row_fixed` for a name that is never translated.
@@ -1669,7 +1710,7 @@ impl GameCtx<'_> {
         // Never wider than the editor and its −/+ leave room for, so a narrow column doesn't push them out.
         // A name wider than its column takes the room that is left (up to what the editor and its −/+
         // leave free) instead of being cut short; only when even that is too little does it shorten.
-        let room = (ui.available_width() - (width + 84.0).max(self.time_room(ui, p))).max(56.0);
+        let room = (ui.available_width() - (width + widgets::beside_box(ui)).max(self.time_room(ui, p))).max(56.0);
         let text_w = ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
         let label_w = label_w.max(text_w.ceil() + 2.0).min(room);
         ui.horizontal(|ui| {
@@ -1680,6 +1721,7 @@ impl GameCtx<'_> {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(label).color(c)).truncate());
                 find_mark(ui, r.rect, label);
+                let r = self.hint(r, p);
                 // A name cut short shows in full on hover.
                 if r.hovered() && ui.fonts(|f| f.layout_no_wrap(label.to_string(), egui::TextStyle::Body.resolve(ui.style()), c).size().x) > label_w {
                     r.on_hover_text(label);
@@ -1699,7 +1741,21 @@ impl GameCtx<'_> {
         let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().text_color() };
         let r = ui.label(RichText::new(label).color(c));
         find_mark(ui, r.rect, label);
+        self.hint(r, p);
         self.name_value(ui, p, label);
+    }
+
+    /// On a touch screen a tap on the name of a value shows what pointing at its box shows with a
+    /// mouse: a tap on the box starts typing.
+    fn hint(&self, name: egui::Response, p: &str) -> egui::Response {
+        if !crate::touch::on() || !name.hovered() {
+            return name;
+        }
+        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline), kind: self.tree.map(|t| t.kind_name.as_str()), most: self.most(p), ..Default::default() };
+        match self.get(p).filter(|_| self.can_edit(p)).and_then(|v| widgets::hover_extra(&opts, p, v)) {
+            Some(text) => name.on_hover_text(text),
+            None => name,
+        }
     }
 
     /// What a screen reader calls the editor of `p` drawn later this frame.
@@ -1733,16 +1789,27 @@ impl GameCtx<'_> {
             d.insert_temp(egui::Id::new(HERO_BIG), (before, now || past));
             Some(before)
         });
-        let steps = time.is_none() && !apart.unwrap_or(past) && self.get(p).is_some_and(widgets::steps) && self.can_edit(p);
+        let phone = crate::touch::phone(ui);
+        let steps = time.is_none() && !phone && !apart.unwrap_or(past) && self.get(p).is_some_and(widgets::steps) && self.can_edit(p);
         // The limit after the box ("/ 99") needs room as well.
-        let cap = self.get(p).filter(|v| time.is_none() && v.is_number() && self.can_edit(p) && ui.ctx().screen_rect().width() >= 520.0).and_then(|v| widgets::cap_shown(self.tree, p, self.most(p)).filter(|(hi, _)| v.as_f64() <= hi.as_f64()));
-        let cap_w = cap.map_or(0.0, |(_, text)| ui.fonts(|f| f.layout_no_wrap(format!("/ {text}"), crate::theme::font(crate::theme::size::PANEL), Color32::WHITE).size().x) + 16.0);
+        let cap = self.get(p).filter(|v| time.is_none() && v.is_number() && self.can_edit(p) && (phone || ui.ctx().screen_rect().width() >= 520.0)).and_then(|v| widgets::cap_shown(self.tree, p, self.most(p)).filter(|(hi, _)| v.as_f64() <= hi.as_f64()));
+        // On a phone it stands in a row of its own if half a row has no room for its Max button.
+        let firm = time.is_some() || (phone && cap.is_some());
+        let cap_w = match &cap {
+            Some((_, text)) if crate::touch::on() => widgets::max_width(ui, text) + 8.0,
+            Some((_, text)) => ui.fonts(|f| f.layout_no_wrap(format!("/ {text}"), crate::theme::font(crate::theme::size::PANEL), Color32::WHITE).size().x) + 16.0,
+            // The button that takes the change back.
+            None if phone && modified => 56.0,
+            None => 0.0,
+        };
         let whole = self.get(p).is_some_and(|v| v.as_i64().is_some() || v.as_u64().is_some());
-        let after = cap_w + if steps { 76.0 } else { 8.0 };
-        let need = if time.is_some() { self.time_room(ui, p) } else { need };
-        tile_frame_in(ui, accent, modified, need + after, time.is_some(), |ui| {
+        let after = cap_w + if !steps { 8.0 } else if crate::touch::on() { 116.0 } else { 76.0 };
+        // The box never gets narrower than 50 (see below).
+        let need = if time.is_some() { self.time_room(ui, p) } else if phone { need.max(60.0) } else { need };
+        tile_frame_in(ui, accent, modified, need + after, firm, |ui| {
             let r = ui.add(egui::Label::new(RichText::new(caption).size(crate::theme::size::CAPTION).color(caption_color(ui))).truncate());
             find_mark(ui, r.rect, caption);
+            self.hint(r, p);
             ui.horizontal(|ui| {
                 ui.style_mut().override_font_id = Some(crate::theme::font(crate::theme::size::PANEL));
                 let room = ui.available_width() - after;
@@ -1772,16 +1839,21 @@ impl GameCtx<'_> {
         let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p, w)| (l.as_ref(), p.as_ref(), *w)).filter(|(_, p, _)| self.get(p).is_some()).collect();
         let parts: HashSet<String> = rows.iter().flat_map(|(l, p, _)| play_time::parts(self.root, l, p)).collect();
         let rows: Vec<(&str, &str, f32)> = rows.into_iter().filter(|r| !parts.contains(r.1)).map(|(l, p, w)| (self.time_label(l, p), p, w)).collect();
-        let widest = rows.iter().map(|(_, p, w)| w.max(self.time_room(ui, p) - 84.0)).fold(0.0, f32::max);
+        let beside = widgets::beside_box(ui);
+        // With a finger's bigger buttons the boxes give way, not the names: those keep 90 (see below).
+        let most = if crate::touch::on() { (ui.available_width() - 90.0 - 12.0 - beside).max(64.0) } else { f32::INFINITY };
+        let rows: Vec<(&str, &str, f32)> = rows.into_iter().map(|(l, p, w)| (l, p, w.min(most))).collect();
+        let widest = rows.iter().map(|(_, p, w)| w.max(self.time_room(ui, p) - beside)).fold(0.0, f32::max);
         let steps = self.step_together(rows.iter().map(|r| r.1));
-        row_columns(ui, (widest + 12.0 + 84.0 + 110.0).max(360.0), rows.len(), |ui, range, col| {
+        row_columns(ui, (widest + 12.0 + beside + 110.0).max(360.0), rows.len(), |ui, range, col| {
             // A long label is held to the room left of its box (and −/+) and wraps: on a phone it went
             // past the edge, on a desktop it left the panel one half-empty column.
-            let grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]).max_col_width((ui.available_width() - widest - 12.0 - 84.0).max(90.0));
+            let grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]).max_col_width((ui.available_width() - widest - 12.0 - beside).max(90.0));
+            let right = ui.max_rect().right();
             grid.show(ui, |ui| {
                 widgets::steps_if(steps, || {
                     for (label, p, w) in &rows[range] {
-                        self.grid_row(ui, label, p, *w);
+                        self.grid_row_to(ui, tr_any(label), p, *w, right);
                     }
                 });
             });
@@ -1829,6 +1901,7 @@ impl GameCtx<'_> {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(name).color(c)).truncate());
                 find_mark(ui, r.rect, name);
+                self.hint(r, p);
             });
             // Decimals need a wider box than whole numbers. The line has room for −/+ on a phone.
             // A value that is only shown keeps that width too, so the bars start in line.
@@ -1986,7 +2059,7 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     // full sentence describes the screen, easier to read in the normal text colour.
     let long_subtitle = subtitle.chars().count() > 120 || subtitle.trim_end().ends_with(['.', '\u{3002}']);
     let fill = blend(ui.visuals().window_fill, accent, 0.08);
-    let resp = egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
+    let resp = egui::Frame::none().fill(fill).inner_margin(if crate::touch::phone(ui) { egui::Margin::symmetric(12.0, 8.0) } else { egui::Margin::symmetric(18.0, 14.0) }).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // On a wide window the facts about the file (when it was saved, play time) sit at the
         // right of the title; on a phone they follow the subtitle as one line.
@@ -1997,6 +2070,14 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         let side = !phone && !facts.is_empty() && facts_w < ui.available_width() * 0.45;
         let left_w = if side { ui.available_width() - facts_w } else { ui.available_width() };
         let top_right = ui.max_rect().right_top().max(ui.cursor().left_top());
+        // On a touch phone a short subtitle and the facts share a line: the values are near.
+        let one_line = crate::touch::phone(ui) && !long_subtitle && !facts.is_empty();
+        let subtitle = if one_line {
+            let all = (!subtitle.is_empty()).then(|| subtitle.clone()).into_iter().chain(facts.iter().map(|(c, v, _)| crate::i18n::labelled(c, v)));
+            all.collect::<Vec<_>>().join("  \u{00B7}  ")
+        } else {
+            subtitle
+        };
         ui.vertical(|ui| {
             ui.set_max_width(left_w);
             let r = ui.label(crate::theme::title(title).color(ui.visuals().strong_text_color()));
@@ -2023,7 +2104,7 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
                     }
                 }
             }
-            if !side && !facts.is_empty() {
+            if !side && !facts.is_empty() && !one_line {
                 let line: Vec<String> = facts.iter().map(|(c, v, _)| crate::i18n::labelled(c, v)).collect();
                 ui.label(crate::theme::caption(line.join("  \u{00B7}  ")).color(caption_color(ui)));
             }
@@ -2089,6 +2170,9 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     // The screen's colour edges the card.
     theme::double_edge(ui, r, blend(theme::edge_color(theme::Look::of(ui.visuals())), accent, 0.6));
     ui.add_space(10.0);
+    if ui.ctx().data_mut(|d| d.remove_temp::<bool>(egui::Id::new(QA_AFTER_HERO))).is_some() {
+        quick_strip(ui);
+    }
 }
 
 /// How many bytes at the start of every tab's title are the same words before a colon
@@ -2373,7 +2457,7 @@ pub fn fit_grid(ui: &Ui, id: impl std::hash::Hash, cols: usize, spacing: [f32; 2
 /// to the room left of the editor and its −/+, so a long translated label wraps instead of pushing
 /// them past a phone's edge.
 pub fn row_grid(ui: &Ui, id: impl std::hash::Hash, spacing: [f32; 2], widest: f32) -> egui::Grid {
-    egui::Grid::new(id).num_columns(2).spacing(spacing).max_col_width((ui.available_width() - widest - spacing[0] - 84.0).max(90.0))
+    egui::Grid::new(id).num_columns(2).spacing(spacing).max_col_width((ui.available_width() - widest - spacing[0] - widgets::beside_box(ui)).max(90.0))
 }
 
 /// A heading for a `fit_grid` column: one line, shortened with "…" when the column is narrower than
@@ -2625,7 +2709,7 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
             egui::popup_below_widget(ui, pop, &head, egui::PopupCloseBehavior::CloseOnClickOutside, |ui| {
                 ui.set_min_width(280.0);
                 let mut q: String = ui.data(|d| d.get_temp(q_id)).unwrap_or_default();
-                let find = ui.add(egui::TextEdit::singleline(&mut q).id(q_id).hint_text(tr("Find\u{2026}")).desired_width(260.0));
+                let find = ui.add(crate::widgets::line_edit(&mut q).id(q_id).hint_text(tr("Find\u{2026}")).desired_width(260.0));
                 // Typing can start at once: the box takes focus as the list opens.
                 if ui.data_mut(|d| d.remove_temp::<bool>(pop)).unwrap_or(false) {
                     find.request_focus();
@@ -3028,7 +3112,7 @@ fn attribute_label_width(ui: &Ui, group: egui::Id, name: &str, box_w: f32) -> f3
     ui.ctx().data_mut(|d| d.insert_temp(key, (last, now, frame)));
     // On a phone a name that needs more than the room left is shortened (in full on hover) rather
     // than pushing the box and its −/+ past the edge.
-    let room = (ui.available_width() - box_w - 84.0 - 2.0 * ui.spacing().item_spacing.x).max(60.0);
+    let room = (ui.available_width() - box_w - widgets::beside_box(ui) - 2.0 * ui.spacing().item_spacing.x).max(60.0);
     BASE.max(last).max(text_w).min(room)
 }
 
@@ -3086,9 +3170,11 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
     let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(l.to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
     let gap = ui.spacing().item_spacing.x;
     let label_w = widest.ceil() + 4.0;
+    let extra = extra - 84.0 + widgets::beside_box(ui);
     // The faint limit after a box ("/ 99") takes room too, or it runs into the next column's names.
     let cap_w = rows
         .iter()
+        .filter(|_| !crate::touch::on())
         .filter_map(|(_, p)| widgets::cap_shown(cx.tree, p, cx.most(p)))
         .map(|(_, t)| ui.fonts(|f| f.layout_no_wrap(format!("/ {t}"), font.clone(), color).size().x) + gap + 8.0)
         .fold(0.0_f32, f32::max);

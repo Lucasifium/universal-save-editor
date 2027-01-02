@@ -394,6 +394,12 @@ pub fn apply_choice(ctx: &egui::Context, choice: Choice, dark: bool) {
     ctx.set_theme(egui::ThemePreference::System);
 }
 
+/// The gaps between controls.
+pub const ITEM_SPACING: egui::Vec2 = egui::vec2(8.0, 6.0);
+/// Buttons, drop-downs and text boxes all come out one height (the typeface's lines are tall, so
+/// more padding than this made buttons and drop-downs taller than the boxes).
+pub const BUTTON_PADDING: egui::Vec2 = egui::vec2(10.0, 3.0);
+
 /// Sets this program's style for one look (the high contrast one takes the dark theme's place).
 fn set_style(ctx: &egui::Context, look: Look) {
     let theme = if look.is_dark() { egui::Theme::Dark } else { egui::Theme::Light };
@@ -407,10 +413,8 @@ fn set_style(ctx: &egui::Context, look: Look) {
         (TextStyle::Monospace, FontId::new(14.0, FontFamily::Monospace)),
     ]
     .into();
-    style.spacing.item_spacing = egui::vec2(8.0, 6.0);
-    // Buttons, drop-downs and text boxes all come out one height (the typeface's lines are
-    // tall, so more padding than this made buttons and drop-downs taller than the boxes).
-    style.spacing.button_padding = egui::vec2(10.0, 3.0);
+    style.spacing.item_spacing = ITEM_SPACING;
+    style.spacing.button_padding = BUTTON_PADDING;
     style.spacing.interact_size.y = 28.0;
 
     style.visuals = visuals(look);

@@ -9,6 +9,7 @@ impl eframe::App for App {
             let _ = platform::android::CTX.set(ctx.clone());
             platform::android::take_typed(raw);
         }
+        self.fingers.read(ctx, raw);
         wrap_dialog_tab(ctx, raw);
         if self.saving.is_some() {
             hold_input(raw);
@@ -17,6 +18,7 @@ impl eframe::App for App {
 
     fn update(&mut self, ctx: &egui::Context, _frame: &mut eframe::Frame) {
         self.frame(ctx);
+        self.fingers.end_frame(ctx);
     }
 }
 
@@ -41,6 +43,7 @@ impl App {
         #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
         self.shot_command(ctx);
         theme::fit_window_margin(ctx);
+        crate::touch::fit_spacing(ctx);
         window_size::remember(ctx, &mut self.settings);
         self.refresh_changes();
         crate::play_time::clear();

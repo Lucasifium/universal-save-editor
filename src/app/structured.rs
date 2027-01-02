@@ -24,13 +24,17 @@ impl App {
         self.screen_choice(ui);
         let game = self.doc.as_ref().and_then(|d| d.game).or(game);
         if let Some(g) = game {
-            // Many tabs wrap onto more lines rather than running past the window's edge.
-            ui.horizontal_wrapped(|ui| {
-                self.section_tabs(ui, g);
-                if self.tab == Tab::Game {
-                    self.game_find_box(ui);
-                }
-            });
+            if phone && crate::touch::on() {
+                self.phone_tabs(ui, g);
+            } else {
+                // Many tabs wrap onto more lines rather than running past the window's edge.
+                ui.horizontal_wrapped(|ui| {
+                    self.section_tabs(ui, g);
+                    if self.tab == Tab::Game {
+                        self.game_find_box(ui);
+                    }
+                });
+            }
         }
         let on_game_tab = self.tab == Tab::Game;
         let views_bar = |ui: &mut egui::Ui, add: &mut dyn FnMut(&mut egui::Ui)| {
@@ -85,7 +89,7 @@ impl App {
                 }
                 let w = if narrow(ui) { (ui.available_size_before_wrap().x - 150.0).max(80.0) } else { (ui.available_width() - 400.0).clamp(120.0, 320.0) };
                 let hint = if self.tab == Tab::Tree { crate::platform::keys(tr("Filter the tree by name or value  (Ctrl+F)")) } else { crate::platform::keys(tr("Search names or values  (Ctrl+F)")) };
-                let r = ui.add(TextEdit::singleline(&mut self.search).id(id).hint_text(&hint).desired_width(w));
+                let r = ui.add(crate::widgets::line_edit(&mut self.search).id(id).hint_text(&hint).desired_width(w));
                 let r = widgets::named(r, egui::WidgetType::TextEdit, &hint);
                 let r = if self.tab == Tab::Values { r.on_hover_text(tr("Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100")) } else { r };
                 if r.changed() {
@@ -123,6 +127,33 @@ impl App {
         }
         ui.add_space(4.0);
         self.structured_body(ui, now);
+    }
+
+    /// The tabs of a game's screen on a phone: one line that slides sideways, and the find box
+    /// behind a button at its end, so that the values start near the top.
+    fn phone_tabs(&mut self, ui: &mut egui::Ui, game: crate::game_ui::Game) {
+        let finding = self.game_find_open || self.focus_game_find || !self.game_find.is_empty();
+        let on_game = self.tab == Tab::Game;
+        ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), ui.spacing().interact_size.y), egui::Layout::right_to_left(egui::Align::Center), |ui| {
+            if on_game {
+                let glass = egui::Button::new(widgets::icon(icon::SEARCH).size(20.0)).selected(finding).min_size(egui::Vec2::splat(crate::touch::target()));
+                let hint = tr("Find\u{2026}");
+                if widgets::named(ui.add(glass), egui::WidgetType::Button, hint).on_hover_text(hint).clicked() {
+                    self.game_find_open = !finding;
+                    self.focus_game_find = !finding;
+                    self.game_find.clear();
+                }
+            }
+            ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
+                ScrollArea::horizontal().id_salt("phone_tabs").auto_shrink([false, true]).scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysHidden).show(ui, |ui| {
+                    ui.horizontal(|ui| self.section_tabs(ui, game));
+                });
+            });
+        });
+        if on_game && self.tab == Tab::Game && (self.game_find_open || self.focus_game_find || !self.game_find.is_empty()) {
+            self.game_find_open = true;
+            ui.horizontal_wrapped(|ui| self.game_find_box(ui));
+        }
     }
 
     /// For a save that fits the screens of more than one game: which game it is.
@@ -184,6 +215,12 @@ impl App {
                 r = r.on_hover_text(tip);
             }
             theme::mark_selected(ui, &r, selected);
+            // On a phone the line of tabs slides: the open one is brought into view once.
+            let shown = egui::Id::new("tab_in_view");
+            if selected && crate::touch::on() && ui.data(|d| d.get_temp::<String>(shown)).as_deref() != Some(title) {
+                ui.data_mut(|d| d.insert_temp(shown, title.to_string()));
+                r.scroll_to_me(Some(egui::Align::Center));
+            }
             r.clicked()
         };
         if let Some((id, names)) = crate::game_ui::page_tabs(ui.ctx()) {
@@ -291,7 +328,7 @@ impl App {
         let room = ui.available_size_before_wrap().x;
         let hint = if room < want + pad { tr("Find\u{2026}").to_string() } else { hint };
         let w = want.min(room - pad);
-        let r = ui.add(TextEdit::singleline(&mut self.game_find).id(id).hint_text(&hint).desired_width(w));
+        let r = ui.add(crate::widgets::line_edit(&mut self.game_find).id(id).hint_text(&hint).desired_width(w));
         let r = widgets::named(r, egui::WidgetType::TextEdit, &hint);
         if self.focus_game_find {
             r.request_focus();

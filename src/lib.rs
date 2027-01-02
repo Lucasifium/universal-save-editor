@@ -82,6 +82,7 @@ mod settings;
 mod i18n;
 mod steamid;
 mod theme;
+mod touch;
 mod update;
 mod values_view;
 mod vfs;
@@ -113,7 +114,7 @@ pub fn run_desktop(initial: Option<std::path::PathBuf>) -> eframe::Result {
             .with_app_id(APP_NAME)
             // The size it had last time (a picture taken at a set height uses the standard size).
             .with_inner_size(app::window_size::initial(&settings::Settings::load()))
-            .with_min_inner_size([700.0, 400.0])
+            .with_min_inner_size(if std::env::var_os("SAVE_EDITOR_SHOT_WIDTH").is_some() { [320.0, 400.0] } else { [700.0, 400.0] })
             .with_drag_and_drop(true)
             .with_icon(icon),
         ..Default::default()

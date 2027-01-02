@@ -190,7 +190,7 @@ impl FileBrowser {
                     if self.mode == Mode::SaveFile {
                         ui.horizontal(|ui| {
                             ui.label(tr("File name:"));
-                            ui.add(egui::TextEdit::singleline(&mut self.name).desired_width(f32::INFINITY));
+                            ui.add(crate::widgets::line_edit(&mut self.name).desired_width(f32::INFINITY));
                         });
                     }
                     ui.horizontal(|ui| {

@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = lub kliknij wartość prawym przyciskiem › Wklej tutaj
 
+or hold a value's name › Paste here
+= lub przytrzymaj nazwę wartości › Wklej tutaj
+
 Forget the copied values
 = Zapomnij skopiowane wartości
 
@@ -38108,8 +38111,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = Plik zapisu przyjmuje wartości od {0} do {1} (gra może oczekiwać mniej). Kliknij prawym przyciskiem, aby ustawić maksimum.
 
+The save file accepts {0} to {1} (the game may expect less).
+= Plik zapisu przyjmuje wartości od {0} do {1} (gra może oczekiwać mniej).
+
 The most the game allows is {0}. Right-click for Max.
 = Gra pozwala najwyżej na {0}. Kliknij prawym przyciskiem, aby ustawić maksimum.
+
+The most the game allows is {0}.
+= Gra pozwala najwyżej na {0}.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = Limit samej gry nie jest znany. Bardzo duże liczby mogą powodować problemy w grze.

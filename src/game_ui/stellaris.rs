@@ -83,7 +83,7 @@ pub fn name_field(ui: &mut Ui, cx: &mut GameCtx, base: &str, width: f32) {
         }
         let id = egui::Id::new(("st_name", &p));
         let mut buf: String = ui.data(|d| d.get_temp(id)).unwrap_or_else(|| now.clone());
-        let r = ui.add(egui::TextEdit::singleline(&mut buf).desired_width(width).char_limit(64)).on_hover_text(tr("Type a new name; it is kept when you leave the field."));
+        let r = ui.add(crate::widgets::line_edit(&mut buf).desired_width(width).char_limit(64)).on_hover_text(tr("Type a new name; it is kept when you leave the field."));
         if r.changed() {
             ui.data_mut(|d| d.insert_temp(id, buf.clone()));
         }
@@ -624,7 +624,7 @@ fn new_systems_panel(ui: &mut Ui, cx: &mut GameCtx, ids: &[String], placing: &mu
                 }
             }
             ui.label(tr("Name:"));
-            ui.add(egui::TextEdit::singleline(&mut dr.name).desired_width(160.0).char_limit(64));
+            ui.add(crate::widgets::line_edit(&mut dr.name).desired_width(160.0).char_limit(64));
         });
         ui.horizontal_wrapped(|ui| {
             ui.label(tr("Hyperlanes to:"));
@@ -767,7 +767,7 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
                                 Some(w) => Some(kept_reason(w)),
                             }
                             .or_else(|| items.iter().any(|it| matches!(it, Item::New { parent: Some(q), .. } if q == pid)).then(|| kept_reason("moons")));
-                            let resp = ui.add_enabled(blocked.is_none(), egui::Button::new(tr("Remove")).small());
+                            let resp = ui.add_enabled(blocked.is_none(), crate::widgets::small(tr("Remove")));
                             match blocked {
                                 Some(b) => {
                                     resp.on_disabled_hover_text(b);
@@ -1029,15 +1029,15 @@ fn hyperlanes(ui: &mut Ui, cx: &mut GameCtx, id: &str, sel: &mut Option<String>)
         }
         for (to, live) in &rows {
             if *live {
-                if ui.link(name(cx, to)).on_hover_text(tr("Open this system")).clicked() {
+                if crate::touch::link(ui, name(cx, to)).on_hover_text(tr("Open this system")).clicked() {
                     *sel = Some((*to).clone());
                 }
-                if ui.add(egui::Button::new(tr("Cut")).small().min_size(egui::vec2(bw, 0.0))).on_hover_text(tr("Cut this hyperlane")).clicked() {
+                if ui.add(egui::Button::new(tr("Cut")).small().min_size(egui::vec2(bw, if crate::touch::on() { crate::touch::target() } else { 0.0 }))).on_hover_text(tr("Cut this hyperlane")).clicked() {
                     cut = Some((*to).clone());
                 }
             } else {
                 ui.label(egui::RichText::new(name(cx, to)).strikethrough().weak()).on_hover_text(tr("Cut when you save"));
-                if ui.add(egui::Button::new(tr("Undo")).small().min_size(egui::vec2(bw, 0.0))).on_hover_text(tr("Keep this hyperlane")).clicked() {
+                if ui.add(egui::Button::new(tr("Undo")).small().min_size(egui::vec2(bw, if crate::touch::on() { crate::touch::target() } else { 0.0 }))).on_hover_text(tr("Keep this hyperlane")).clicked() {
                     keep = Some((*to).clone());
                 }
             }

@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = veya bir değere sağ tıklayın › Buraya yapıştır
 
+or hold a value's name › Paste here
+= veya bir değerin adını basılı tutun › Buraya yapıştır
+
 Forget the copied values
 = Kopyalanan değerleri unut
 
@@ -38111,8 +38114,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = Kayıt dosyası {0} ile {1} arasını kabul eder (oyun daha azını bekliyor olabilir). Maksimum için sağ tıklayın.
 
+The save file accepts {0} to {1} (the game may expect less).
+= Kayıt dosyası {0} ile {1} arasını kabul eder (oyun daha azını bekliyor olabilir).
+
 The most the game allows is {0}. Right-click for Max.
 = Oyunun izin verdiği en yüksek değer {0}. Maksimum için sağ tıklayın.
+
+The most the game allows is {0}.
+= Oyunun izin verdiği en yüksek değer {0}.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = Oyunun kendi sınırı bilinmiyor. Çok yüksek sayılar oyunda sorun çıkarabilir.

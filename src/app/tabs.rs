@@ -237,7 +237,9 @@ impl App {
 
     /// The row of tabs above the file. Only the welcome page goes without it.
     pub(super) fn tab_strip(&mut self, ctx: &egui::Context) {
-        if self.tab_count() == 1 && self.doc.is_none() {
+        // A phone's toolbar has the name of the one open save, and its menu opens another.
+        let phone = crate::touch::on() && ctx.screen_rect().width() < PHONE_W;
+        if self.tab_count() == 1 && (phone || self.doc.is_none()) {
             return;
         }
         let mut pick = None;
@@ -267,7 +269,7 @@ impl App {
                         });
                     }
                     let tip = &crate::platform::keys(tr("Open another save in a new tab (Ctrl+T)"));
-                    if widgets::named(ui.button("+"), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
+                    if widgets::named(ui.add(egui::Button::new("+").min_size(egui::vec2(crate::touch::target(), 0.0))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         pick = Some(usize::MAX);
                     }
                 });
@@ -426,7 +428,7 @@ impl App {
                 paste = true;
             }
             if n == 1 {
-                ui.weak(tr("or right-click a value \u{203A} Paste here"));
+                ui.weak(if crate::touch::on() { tr("or hold a value's name \u{203A} Paste here") } else { tr("or right-click a value \u{203A} Paste here") });
             }
             let tip = tr("Forget the copied values");
             if widgets::symbol_button(ui, "\u{00D7}", tip, tip).clicked() {

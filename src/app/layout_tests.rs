@@ -27,7 +27,7 @@ pub(crate) fn cut_off_text(out: &egui::FullOutput) -> Vec<String> {
     bad
 }
 
-fn input(w: f32, h: f32) -> egui::RawInput {
+pub(super) fn input(w: f32, h: f32) -> egui::RawInput {
     egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h))), ..Default::default() }
 }
 
@@ -83,7 +83,7 @@ fn find_my_games_saves_fits_every_size() {
     assert!(problems.is_empty(), "{} layout problems:\n{}", problems.len(), problems.iter().take(40).cloned().collect::<Vec<_>>().join("\n"));
 }
 
-fn window() -> egui::Context {
+pub(super) fn window() -> egui::Context {
     let ctx = egui::Context::default();
     theme::install_fonts(&ctx);
     theme::apply(&ctx, true);
@@ -91,7 +91,7 @@ fn window() -> egui::Context {
 }
 
 /// A Hollow Knight save as plain JSON: a header card with tiles and several panels.
-fn knight_save(tag: &str) -> PathBuf {
+pub(super) fn knight_save(tag: &str) -> PathBuf {
     let dir = std::env::temp_dir().join(format!("use-phone-{tag}-{}", std::process::id()));
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
@@ -101,11 +101,11 @@ fn knight_save(tag: &str) -> PathBuf {
     path
 }
 
-fn panel_rect(ctx: &egui::Context, id: &str) -> Option<egui::Rect> {
+pub(super) fn panel_rect(ctx: &egui::Context, id: &str) -> Option<egui::Rect> {
     egui::containers::panel::PanelState::load(ctx, egui::Id::new(id)).map(|p| p.rect)
 }
 
-fn run_frames(app: &mut App, ctx: &egui::Context, w: f32, h: f32, n: usize) -> egui::FullOutput {
+pub(super) fn run_frames(app: &mut App, ctx: &egui::Context, w: f32, h: f32, n: usize) -> egui::FullOutput {
     let mut last = None;
     for _ in 0..n {
         let mut raw = input(w, h);
@@ -403,7 +403,7 @@ fn a_dismissed_file_note_stays_hidden_and_comes_back_from_the_view_menu() {
 }
 
 /// Every piece of text a frame painted, with where it sits, in reading order.
-fn text_layout(out: &egui::FullOutput) -> Vec<(String, [i32; 4])> {
+pub(super) fn text_layout(out: &egui::FullOutput) -> Vec<(String, [i32; 4])> {
     let mut v = vec![];
     for cs in &out.shapes {
         let mut stack = vec![&cs.shape];

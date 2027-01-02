@@ -469,6 +469,12 @@ compression, encryption and checksums.
   button so the toolbar is a single line, dedicated editor tabs wrap onto extra lines (a tab is marked when it
   holds a change), and header tiles sit two to a row with
   their − and + buttons.
+- **Touch screens** (always in the Android app, elsewhere after the first tap until the mouse moves
+  again): buttons, boxes and switches are big enough for a finger. A number with a known highest value has
+  a **Max** button beside it, and on a phone that place holds the button that takes your change back once
+  you have changed the value. Tap the name of a value to see its limit and other notes, hold a button to
+  see what it does, and hold a value for the menu a right click opens. On a phone the tabs of a dedicated
+  editor are one line that slides sideways, with the find box behind the magnifying glass.
 
 ## Safety
 

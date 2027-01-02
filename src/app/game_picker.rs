@@ -180,7 +180,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
         let size = egui::vec2((screen.width() - 40.0).min(900.0), (screen.height() - 90.0).min(620.0));
         // The title bar's x, like every other window (the Close button stays too).
         let mut shown = true;
-        egui::Window::new(tr("Find my game's saves"))
+        let window = egui::Window::new(super::modal::fitted_title(ctx, tr("Find my game's saves")))
             .open(&mut shown)
             .collapsible(false)
             .resizable(false)
@@ -194,7 +194,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                 let mut enter = false;
                 ui.horizontal_wrapped(|ui| {
                     ui.label(tr("Search:"));
-                    let search = ui.add(TextEdit::singleline(&mut gp.query).hint_text(tr("game name")).desired_width(200.0));
+                    let search = ui.add(crate::widgets::line_edit(&mut gp.query).hint_text(tr("game name")).desired_width(200.0));
                     // Ready to type a name as soon as the window opens.
                     if std::mem::take(&mut gp.focus_search) {
                         search.request_focus();
@@ -211,7 +211,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                     // The box doesn't wrap by itself: start a new row when its (translated) text needs one.
                     let level_text = gp.level.map_or(tr("Any support"), |l| l.label());
                     let font = egui::TextStyle::Button.resolve(ui.style());
-                    let need = ui.fonts(|f| f.layout_no_wrap(level_text.to_string(), font, Color32::WHITE).size().x) + 40.0;
+                    let need = ui.fonts(|f| f.layout_no_wrap(level_text.to_string(), font, Color32::WHITE).size().x) + widgets::combo_extra(ui);
                     if ui.available_size_before_wrap().x < need {
                         ui.end_row();
                     }
@@ -228,7 +228,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                     // The genres the website groups games by.
                     let genre_text = gp.genre.map_or(tr("Any genre"), picker_extra::genre_label);
                     let font = egui::TextStyle::Button.resolve(ui.style());
-                    let need = ui.fonts(|f| f.layout_no_wrap(genre_text.to_string(), font, Color32::WHITE).size().x) + 40.0;
+                    let need = ui.fonts(|f| f.layout_no_wrap(genre_text.to_string(), font, Color32::WHITE).size().x) + widgets::combo_extra(ui);
                     if ui.available_size_before_wrap().x < need {
                         ui.end_row();
                     }
@@ -246,7 +246,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         .on_hover_text(tr("Only games of this kind. Games without a genre in the list are shown under Any genre."));
                     let by_text = gp.grouped.label();
                     let font = egui::TextStyle::Button.resolve(ui.style());
-                    let need = ui.fonts(|f| f.layout_no_wrap(by_text.to_string(), font, Color32::WHITE).size().x) + 40.0;
+                    let need = ui.fonts(|f| f.layout_no_wrap(by_text.to_string(), font, Color32::WHITE).size().x) + widgets::combo_extra(ui);
                     if ui.available_size_before_wrap().x < need {
                         ui.end_row();
                     }
@@ -358,7 +358,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 // The star: starred games are listed first, and on the start page.
                                 let fav = is_fav(i);
                                 let star = ui
-                                    .add(egui::Button::new(RichText::new("\u{2605}").color(if fav { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().weak_text_color() })).frame(false).min_size(egui::vec2(22.0, ui.spacing().interact_size.y)))
+                                    .add(egui::Button::new(RichText::new("\u{2605}").color(if fav { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().weak_text_color() })).frame(false).min_size(egui::vec2(if crate::touch::on() { 48.0 } else { 22.0 }, ui.spacing().interact_size.y)))
                                     .on_hover_text(if fav { tr("Remove from favourites") } else { tr("Add to favourites") });
                                 if star.clicked() {
                                     star_clicked.set(Some(i));
@@ -440,7 +440,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         }
                         if hidden > 0 {
                             ui.add_space(6.0);
-                            if ui.link(trf("Show the other {0} games", &[&hidden])).clicked() {
+                            if crate::touch::link(ui, trf("Show the other {0} games", &[&hidden])).clicked() {
                                 *show_all = true;
                             }
                         }
@@ -450,7 +450,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 ui.weak(tr("Missing a game?"));
                                 // The request's title names what was typed, so asking takes one click.
                                 let typed: String = q.to_lowercase().bytes().map(|b| if b.is_ascii_alphanumeric() { (b as char).to_string() } else { format!("%{b:02X}") }).collect();
-                                ui.hyperlink_to(tr("ask for this game"), format!("{}{typed}", super::tools::REQUEST_GAME));
+                                crate::touch::hyperlink_to(ui, tr("ask for this game"), format!("{}{typed}", super::tools::REQUEST_GAME));
                             });
                         }
                     });
@@ -495,7 +495,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                     let shown = if all { saves.len() } else { saves.len().min(CARDS_SHOWN) };
                                     for s in &saves[..shown] {
                                         theme::card(ui, |ui| {
-                                            if ui.link(RichText::new(s.label.clone().unwrap_or_else(|| file_name(&s.path))).strong()).clicked() {
+                                            if crate::touch::link(ui, RichText::new(s.label.clone().unwrap_or_else(|| file_name(&s.path))).strong()).clicked() {
                                                 *open = Some(s.path.clone());
                                             }
                                             // Who is in the save (characters, slots), read in the background.
@@ -519,7 +519,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                             ui.add(egui::Label::new(RichText::new(s.path.parent().map(|p| p.display().to_string()).unwrap_or_default()).weak().size(crate::theme::size::CAPTION)).truncate());
                                         });
                                     }
-                                    if shown < saves.len() && ui.link(trf("Show all {0}", &[&saves.len()])).clicked() {
+                                    if shown < saves.len() && crate::touch::link(ui, trf("Show all {0}", &[&saves.len()])).clicked() {
                                         ui.data_mut(|d| d.insert_temp(all_id, true));
                                     }
                                 }
@@ -565,7 +565,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                         .map(|d| crate::backups::describe(d.as_secs()))
                                         .unwrap_or_default();
                                     theme::card(ui, |ui| {
-                                        if ui.link(RichText::new(name).strong()).clicked() {
+                                        if crate::touch::link(ui, RichText::new(name).strong()).clicked() {
                                             *group = Some(name.clone());
                                         }
                                         ui.weak(if saves.len() == 1 { trf("{0} save  \u{00B7}  last saved {1}", &[&saves.len(), &when]) } else { trf("{0} saves  \u{00B7}  last saved {1}", &[&saves.len(), &when]) });
@@ -612,6 +612,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                     gp.only_found = Some(false);
                 }
             });
+        super::modal::close_corner(ctx, &window, &mut shown);
         close |= !shown;
 
     (open, close)

@@ -998,7 +998,7 @@ pub(super) fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
         // As wide as the other screens' filter boxes, with the hint the drop-downs' filters use.
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
+        ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
     });
     ui.data_mut(|d| d.insert_temp(sid, q.clone()));
     q.to_lowercase()
@@ -1860,7 +1860,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
                 // box off the right edge on a phone, and on a desktop made the panel drop to one half-empty
                 // column; the label column is held to the room left of the box (and its −/+) and wraps.
-                let steppers = if ui.ctx().screen_rect().width() < 640.0 { 24.0 } else { 84.0 };
+                let steppers = if ui.ctx().screen_rect().width() < 640.0 && !crate::touch::on() { 24.0 } else { crate::widgets::beside_box(ui) };
                 // A drop-down of names needs more room than a number, but has no −/+.
                 let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v, cx.root).is_some());
                 let any_pick = shown[range.clone()].iter().any(|(_, p)| is_pick(cx, p));
@@ -1873,9 +1873,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     for (label, p) in &shown[range] {
                         let width = if is_pick(cx, p) { 170.0 } else { typed };
                         if own_names && !label.contains(' ') {
-                            cx.label_as_is(ui, label, p);
-                            ui.horizontal(|ui| cx.editor_named(ui, p, width, label));
-                            ui.end_row();
+                            cx.grid_row_as_is(ui, label, p, width);
                             continue;
                         }
                         cx.grid_row(ui, &label_text(label), p, width);
@@ -2001,7 +1999,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         // where it otherwise left the panel one half-empty column).
                         const GAP: [f32; 2] = [14.0, 4.0];
                         let id = egui::Id::new(("simple_list", i, li, col));
-                        let room = (ui.available_width() - 110.0 - GAP[0] - 84.0).max(90.0);
+                        let room = (ui.available_width() - 110.0 - GAP[0] - crate::widgets::beside_box(ui)).max(90.0);
                         egui::Grid::new(id).num_columns(2).spacing(GAP).max_col_width(room).show(ui, |ui| {
                             let rows = &shown[range];
                             let mut long = LongRows::new(ui, id, (rows.len(), 2), GAP, &[data.name_width.min(room)], (&q, room.round() as i32, crate::i18n::current().code));
