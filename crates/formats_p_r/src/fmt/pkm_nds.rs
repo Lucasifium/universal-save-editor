@@ -384,7 +384,7 @@ mod tests {
     }
 
     /// Real saves: every one must parse, write back identically unchanged, and survive an edit.
-    /// `PKM_SAMPLES=<dir> cargo test --release --lib pkm_nds::tests::real_saves -- --ignored --nocapture`
+    /// `PKM_SAMPLES=<dir> cargo test --profile tests --lib pkm_nds::tests::real_saves -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_saves() {

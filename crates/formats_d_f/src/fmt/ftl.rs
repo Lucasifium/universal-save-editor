@@ -356,7 +356,7 @@ pub mod tests {
         t.set(&format!("{ann}/Combat"), serde_json::json!(14)).unwrap();
     }
 
-    /// A real save: `FTL_SAVE=path cargo test --release --lib ftl_real -- --ignored --nocapture`.
+    /// A real save: `FTL_SAVE=path cargo test --profile tests --lib ftl_real -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn ftl_real_save() {

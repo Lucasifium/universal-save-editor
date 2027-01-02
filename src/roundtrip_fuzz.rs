@@ -1,6 +1,6 @@
 //! Round-trip agreement over real sample saves and changed copies of them (ignored by default):
 //!
-//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --release roundtrip_fuzz -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --profile tests roundtrip_fuzz -- --ignored --nocapture
 //!
 //! `mutation_fuzz` asks whether a save survives one unchanged re-save. This asks whether the
 //! reader and the writer agree with each other over several steps, for the file itself and for

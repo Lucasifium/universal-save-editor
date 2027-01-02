@@ -914,7 +914,7 @@ pub mod tests {
         }
     }
 
-    /// A real players.db: `ZOMBOID_DB=path cargo test --release --lib zomboid_real -- --ignored --nocapture`.
+    /// A real players.db: `ZOMBOID_DB=path cargo test --profile tests --lib zomboid_real -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn zomboid_real() {

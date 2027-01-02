@@ -192,7 +192,7 @@ mod tests {
 
 #[cfg(test)]
 mod samples {
-    /// `HACK_SAMPLES=<dir of .psu/.psv> cargo test --release --lib dothack::samples -- --ignored --nocapture`
+    /// `HACK_SAMPLES=<dir of .psu/.psv> cargo test --profile tests --lib dothack::samples -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_saves() {

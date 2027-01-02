@@ -4,7 +4,7 @@
 //! everything must give back the last edited state.
 //!
 //! The regular run uses the made-up saves of every table-driven screen (`synthetic.rs`); more
-//! files can be given with `SAVE_EDITOR_SCAN=list.txt cargo test --release undo_redo_model_on_files -- --ignored --nocapture`.
+//! files can be given with `SAVE_EDITOR_SCAN=list.txt cargo test --profile tests undo_redo_model_on_files -- --ignored --nocapture`.
 
 use super::*;
 use crate::formats::{decode_with, encode};

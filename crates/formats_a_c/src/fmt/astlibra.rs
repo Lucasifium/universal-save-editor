@@ -173,7 +173,7 @@ mod tests {
         assert_ne!(out, d);
     }
 
-    /// `ASTLIBRA_SAVE=<SAVE_n.DAT> cargo test --release --lib astlibra -- --ignored --nocapture`
+    /// `ASTLIBRA_SAVE=<SAVE_n.DAT> cargo test --profile tests --lib astlibra -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_save_is_recognised() {

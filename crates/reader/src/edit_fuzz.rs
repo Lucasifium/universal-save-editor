@@ -1,6 +1,6 @@
 //! Random runs of edits over real sample saves (run from the program, which knows the editors; ignored by default):
 //!
-//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --release -p universal_save_editor edit_fuzz -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --profile tests -p universal_save_editor edit_fuzz -- --ignored --nocapture
 //!
 //! `corpus_sweep` and `roundtrip_fuzz` change one value at a time and leave out edits that add or
 //! remove entries. This makes runs of one to six edits, those included, saves, opens the result

@@ -5,7 +5,7 @@
 //! beyond the input is reported.
 //!
 //!     SAVE_EDITOR_SCAN=list.txt STRESS_ITERS=2000 \
-//!       cargo test --release stress_sizes -- --ignored --nocapture --test-threads=1
+//!       cargo test --profile tests stress_sizes -- --ignored --nocapture --test-threads=1
 //!
 //! Settings (environment): STRESS_ITERS copies per file (default 300), STRESS_MEM_MB hard
 //! limit above the input for one copy (default 2048; the process reports the copy and exits

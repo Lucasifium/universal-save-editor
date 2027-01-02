@@ -1,6 +1,6 @@
 //! Checks over a folder of sample saves, one subfolder per game (ignored by default):
 //!
-//!     SAVE_EDITOR_CORPUS=/path/to/saves cargo test --release corpus_sweep -- --ignored --nocapture
+//!     SAVE_EDITOR_CORPUS=/path/to/saves cargo test --profile tests corpus_sweep -- --ignored --nocapture
 //!
 //! Every file is opened as the app opens it, then put through four checks. The problems are
 //! written, grouped by kind, to `SAVE_EDITOR_CORPUS_OUT` (Markdown; standard output without it).

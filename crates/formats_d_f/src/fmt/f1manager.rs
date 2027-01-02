@@ -203,7 +203,7 @@ mod tests {
         assert!(parse(b"GVAS\0\0\0\0").is_err());
     }
 
-    /// A real save: `F1_SAVE=path cargo test --release --lib f1manager_real -- --ignored --nocapture`.
+    /// A real save: `F1_SAVE=path cargo test --profile tests --lib f1manager_real -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn f1manager_real() {

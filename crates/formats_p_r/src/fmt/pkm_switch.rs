@@ -414,7 +414,7 @@ mod tests {
         assert_eq!(seal(&enc[..enc.len() - 32]), enc[enc.len() - 32..]);
     }
 
-    /// Real saves: `PKM_SAMPLES=<dir> cargo test --release --lib pkm_switch::tests::real_saves -- --ignored --nocapture`
+    /// Real saves: `PKM_SAMPLES=<dir> cargo test --profile tests --lib pkm_switch::tests::real_saves -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_saves() {

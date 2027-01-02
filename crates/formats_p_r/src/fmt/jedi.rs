@@ -687,7 +687,7 @@ mod tests {
 mod real {
     use super::*;
 
-    /// Local check against a real save: `JFO_SAMPLE=<path> cargo test --release real_save -- --ignored --nocapture`.
+    /// Local check against a real save: `JFO_SAMPLE=<path> cargo test --profile tests real_save -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn real_save() {

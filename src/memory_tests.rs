@@ -84,7 +84,7 @@ fn an_xml_save_too_big_for_the_free_memory_is_shown_as_hex_and_says_why() {
     assert!(d.hint.is_some_and(|h| h.contains("too big")));
 }
 
-/// Calibrates `BYTES_PER_LEAF`: `cargo test --release --lib gvas_memory_cost -- --ignored --nocapture`.
+/// Calibrates `BYTES_PER_LEAF`: `cargo test --profile tests --lib gvas_memory_cost -- --ignored --nocapture`.
 #[test]
 #[ignore]
 fn gvas_memory_cost() {

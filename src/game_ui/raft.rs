@@ -303,7 +303,7 @@ mod tests {
         assert_eq!(cx.edits, vec![("/Behaviours/1/Slots/0/ItemAmount".to_string(), json!(20))]);
     }
 
-    /// `SAVE_EDITOR_RAFT=<world.rgd> cargo test --release --lib raft_real -- --ignored --nocapture`
+    /// `SAVE_EDITOR_RAFT=<world.rgd> cargo test --profile tests --lib raft_real -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn raft_real() {
@@ -353,7 +353,7 @@ mod tests {
         assert!(cx.edits.iter().all(|(_, v)| *v == json!(20)));
     }
 
-    /// `SAVE_EDITOR_RAFT_USERS=<RGD_Users.rgd> cargo test --release --lib raft_players_real -- --ignored --nocapture`
+    /// `SAVE_EDITOR_RAFT_USERS=<RGD_Users.rgd> cargo test --profile tests --lib raft_players_real -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn raft_players_real() {

@@ -9,7 +9,7 @@
 //! The saves themselves are never kept in the repository. To check them on your machine, put
 //! one `screen<TAB>path` line per save into a file and run
 //!
-//!     SAVE_EDITOR_SAMPLES=samples.tsv cargo test --release screens_open_their_samples -- --nocapture
+//!     SAVE_EDITOR_SAMPLES=samples.tsv cargo test --profile tests screens_open_their_samples -- --nocapture
 //!
 //! (without the variable the test does nothing). Each save is opened with the full decode chain
 //! and has to land on its screen, hold editable values, and write back unchanged.
@@ -17,7 +17,7 @@
 //!
 //! To find which screen each file in a list opens on (to build such a list):
 //!
-//!     SAVE_EDITOR_SCAN=files.txt cargo test --release which_screen -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=files.txt cargo test --profile tests which_screen -- --ignored --nocapture
 
 use crate::formats::{decode_with, describe, encode, same_data, same_layers, Content, Decoded, Options};
 use crate::game_ui::{detect, simple, Game};
@@ -318,7 +318,7 @@ fn dump_view() {
 /// layers and format, how it writes back, and the first and last bytes of anything left as
 /// bytes. For finding containers the editor could unpack:
 ///
-///     SAVE_EDITOR_SCAN=files.txt cargo test --release opens_without_a_screen -- --ignored --nocapture
+///     SAVE_EDITOR_SCAN=files.txt cargo test --profile tests opens_without_a_screen -- --ignored --nocapture
 #[test]
 #[ignore]
 fn opens_without_a_screen() {

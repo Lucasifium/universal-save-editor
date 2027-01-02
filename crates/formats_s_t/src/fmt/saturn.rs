@@ -530,7 +530,7 @@ mod tests {
         assert_eq!(read(&d, &saves[0]), data);
     }
 
-    /// `SATURN_SAMPLES=<dir> cargo test --release --lib saturn::tests::real_saves -- --ignored --nocapture`
+    /// `SATURN_SAMPLES=<dir> cargo test --profile tests --lib saturn::tests::real_saves -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_saves() {

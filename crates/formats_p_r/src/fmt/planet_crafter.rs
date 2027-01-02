@@ -660,7 +660,7 @@ mod tests {
         }
     }
 
-    /// `SAVE_EDITOR_PC=<file> cargo test --release --lib planet_crafter_real -- --ignored --nocapture`
+    /// `SAVE_EDITOR_PC=<file> cargo test --profile tests --lib planet_crafter_real -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn planet_crafter_real() {

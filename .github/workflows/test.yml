@@ -13,4 +13,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run the tests (includes the window layout checks)
-        run: cargo test --release
+        run: cargo test --profile tests

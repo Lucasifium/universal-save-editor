@@ -233,7 +233,7 @@ mod tests {
         assert!(!looks(b"not sqlite"));
     }
 
-    /// `GDT_SAVE=<file__0.localstorage> cargo test --release --lib gdt -- --ignored --nocapture`
+    /// `GDT_SAVE=<file__0.localstorage> cargo test --profile tests --lib gdt -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_save_is_recognised() {

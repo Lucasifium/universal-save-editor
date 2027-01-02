@@ -1,6 +1,6 @@
 //! Mutation fuzzing over real sample saves (ignored by default):
 //!
-//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --release mutation_fuzz -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --profile tests mutation_fuzz -- --ignored --nocapture
 //!
 //! Each file in the list is changed in small, structured ways (flipped bits, bytes set to 0 or
 //! 0xFF, 16 and 32-bit lengths and counts set to edge values, bytes cut out or added, chunks

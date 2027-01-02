@@ -692,7 +692,7 @@ mod tests {
         assert!(parse(&e).unwrap_err().contains("after the packed data"));
     }
 
-    /// `MADDEN_SAVE=<CAREER-file> cargo test --release --lib madden -- --ignored --nocapture`
+    /// `MADDEN_SAVE=<CAREER-file> cargo test --profile tests --lib madden -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_file_round_trips() {

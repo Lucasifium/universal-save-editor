@@ -547,7 +547,7 @@ mod tests {
         }
     }
 
-    /// Needs a real save: TWSAVE=<file> cargo test --release --lib totalwar -- --ignored
+    /// Needs a real save: TWSAVE=<file> cargo test --profile tests --lib totalwar -- --ignored
     #[test]
     #[ignore]
     fn real_save() {

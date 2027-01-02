@@ -489,7 +489,7 @@ fn renpy_persistent_with_signature() {
 }
 
 /// Manual check against a sample Ren'Py save and the signing key Ren'Py keeps (read-only):
-///   set SAVE_EDITOR_REAL_SAVE=<path>; cargo test --release real_renpy_save -- --ignored
+///   set SAVE_EDITOR_REAL_SAVE=<path>; cargo test --profile tests real_renpy_save -- --ignored
 /// Writes the edited copy to target/test-out/real_edit.save; the original is never touched.
 #[test]
 #[ignore]
@@ -515,7 +515,7 @@ fn real_renpy_save() {
 
 /// Manual harness for checking formats against external tools:
 ///   SAVE_EDITOR_TEST_IN=<file> SAVE_EDITOR_TEST_EDITS="<ptr>=<json>;…" SAVE_EDITOR_TEST_OUT=<file>
-///   [SAVE_EDITOR_TEST_PASSWORD=…] cargo test --release cli_edit -- --ignored --nocapture
+///   [SAVE_EDITOR_TEST_PASSWORD=…] cargo test --profile tests cli_edit -- --ignored --nocapture
 #[test]
 #[ignore]
 fn cli_edit() {

@@ -6,7 +6,7 @@ The version is fixed because Rust 1.99 to 1.100.1 produce wrong code for some sa
 
     cargo run --release -- path/to/savefile    # run (path is optional)
     cargo build --release                      # build
-    cargo test --release                       # tests
+    cargo test --profile tests                 # tests, optimised like the release
 
 ## How the code is laid out
 
@@ -29,7 +29,7 @@ build the save formats again. Each crate only uses the ones above it:
     cargo test -p formats_g_l                  # one crate
     cargo test -p formats_g_l kenshi           # one format
     cargo test -p universal_save_editor        # the window and the editors
-    cargo test --release -p site build_site -- --ignored   # the website
+    cargo test --profile tests -p site build_site -- --ignored   # the website
 
 A test that opens a made-up save of one crate in another reaches it through that crate's `testing` feature.
 
@@ -66,4 +66,4 @@ After a release is published, run `python3 -I packaging/manifests.py` to refresh
 
 Every game screen has a line in `tests/screen-samples.tsv`: `sample` when a public save of the game was opened on it and checked, `none` when no public save has been found. `cargo test` fails when a screen is added without a line, so a new screen has to be opened on a real save (or marked `none` with the reason).
 
-Saves are never committed. To check yours, list them as `<screen>	<path>` lines and run `scripts/check-samples.sh list.tsv`: each save must open on its own screen, hold editable values and write back unchanged (or read back the same where the container is rebuilt, such as a zip or a compressed save). `which_screen` (`SAVE_EDITOR_SCAN=files.txt cargo test --release which_screen -- --ignored --nocapture`) prints which screen each file in a list opens on.
+Saves are never committed. To check yours, list them as `<screen>	<path>` lines and run `scripts/check-samples.sh list.tsv`: each save must open on its own screen, hold editable values and write back unchanged (or read back the same where the container is rebuilt, such as a zip or a compressed save). `which_screen` (`SAVE_EDITOR_SCAN=files.txt cargo test --profile tests which_screen -- --ignored --nocapture`) prints which screen each file in a list opens on.

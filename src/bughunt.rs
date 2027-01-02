@@ -1,6 +1,6 @@
 //! Stress test over sample saves (ignored by default):
 //!
-//!     SAVE_EDITOR_SCAN=list.txt cargo test --release bug_hunt -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=list.txt cargo test --profile tests bug_hunt -- --ignored --nocapture
 //!
 //! For every file: decode, re-encode unchanged, edit a spread of values of every kind
 //! (numbers, text, switches, drop-down choices), save, re-open and compare, then
@@ -1275,7 +1275,7 @@ fn every_screen_survives_odd_data() {
 /// SAVE_EDITOR_DRAW (`|`-separated, or `@list.txt`): decoding, building the Values list, a
 /// search, and the time per frame of its game screen and of the Values and Tree tabs.
 ///
-///     SAVE_EDITOR_DRAW=@list.txt cargo test --release frame_timing -- --ignored --nocapture
+///     SAVE_EDITOR_DRAW=@list.txt cargo test --profile tests frame_timing -- --ignored --nocapture
 #[test]
 #[ignore]
 fn frame_timing() {

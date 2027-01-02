@@ -52,7 +52,7 @@ pub fn opts(list: &[(&str, u64)]) -> Vec<(String, u64)> {
 
 #[cfg(test)]
 mod samples {
-    /// `SAVE_SAMPLES=<dir> cargo test --release --lib ps1::samples -- --ignored --nocapture`:
+    /// `SAVE_SAMPLES=<dir> cargo test --profile tests --lib ps1::samples -- --ignored --nocapture`:
     /// every save of every memory card in the folder that one of the PS1 readers recognises must
     /// open and write back byte for byte.
     #[test]
@@ -101,7 +101,7 @@ mod samples {
 
 #[cfg(test)]
 mod ps2samples {
-    /// `PS2_SAMPLES=<dir> cargo test --release --lib ps1::ps2samples -- --ignored --nocapture`: lists
+    /// `PS2_SAMPLES=<dir> cargo test --profile tests --lib ps1::ps2samples -- --ignored --nocapture`: lists
     /// the files of every PS2 single save and the game save each one opens as.
     #[test]
     #[ignore]
@@ -129,7 +129,7 @@ mod ps2samples {
 
 #[cfg(test)]
 mod ps2files {
-    /// `PS2_FILES=<dir> cargo test --release --lib ps1::ps2files -- --ignored --nocapture`: every
+    /// `PS2_FILES=<dir> cargo test --profile tests --lib ps1::ps2files -- --ignored --nocapture`: every
     /// raw game file of a PS2 save folder in the directory that a reader here recognises must
     /// open and write back byte for byte unchanged.
     #[test]

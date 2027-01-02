@@ -1,7 +1,7 @@
 //! Every game screen has to edit a save and write it back. This goes through a list of real saves
 //! the way a player would, with the window's own code (ignored by default):
 //!
-//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_RESAVE_OUT=out.tsv cargo test --release resave_sweep -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_RESAVE_OUT=out.tsv cargo test --profile tests resave_sweep -- --ignored --nocapture
 //!
 //! For each save that opens on a game screen:
 //! - every tab is drawn, noting each value it has a control for,

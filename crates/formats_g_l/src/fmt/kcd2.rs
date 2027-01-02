@@ -426,7 +426,7 @@ mod tests {
         }
     }
 
-    /// Public saves: `KCD2_SAMPLES=dir cargo test --release --lib kcd2_real -- --ignored --nocapture`.
+    /// Public saves: `KCD2_SAMPLES=dir cargo test --profile tests --lib kcd2_real -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn kcd2_real() {

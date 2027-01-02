@@ -297,7 +297,7 @@ mod tests {
         }
     }
 
-    /// Real saves: `PKM_SAMPLES=<dir> cargo test --release --lib pkm_3ds::tests::real_saves -- --ignored --nocapture`
+    /// Real saves: `PKM_SAMPLES=<dir> cargo test --profile tests --lib pkm_3ds::tests::real_saves -- --ignored --nocapture`
     #[test]
     #[ignore]
     fn real_saves() {

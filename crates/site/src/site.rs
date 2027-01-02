@@ -2,7 +2,7 @@
 //! game in the catalog, from the catalog itself and the README's "Dedicated editors" table, plus a
 //! sitemap. Run after adding games:
 //!
-//!     cargo test --release -p site build_site -- --ignored
+//!     cargo test --profile tests -p site build_site -- --ignored
 
 mod guides;
 mod console;
@@ -2209,7 +2209,7 @@ fn readme_game_count_matches_registry() {
     let root = std::path::Path::new(ROOT);
     for f in ["README.md", "GAMES.md", "Cargo.toml"] {
         let text = std::fs::read_to_string(root.join(f)).unwrap();
-        assert!(with_game_count(&text) == text, "{f} has a stale game count: run `cargo test --release -p site build_site -- --ignored`");
+        assert!(with_game_count(&text) == text, "{f} has a stale game count: run `cargo test --profile tests -p site build_site -- --ignored`");
     }
 }
 
@@ -2218,7 +2218,7 @@ fn readme_game_count_matches_registry() {
 #[test]
 fn readme_screens_are_grouped() {
     let text = std::fs::read_to_string(std::path::Path::new(ROOT).join("GAMES.md")).unwrap();
-    assert!(group_readme_screens(&text) == text, "GAMES.md's game screens are not grouped by letter: run `cargo test --release -p site build_site -- --ignored`");
+    assert!(group_readme_screens(&text) == text, "GAMES.md's game screens are not grouped by letter: run `cargo test --profile tests -p site build_site -- --ignored`");
 }
 
 /// The game pictures stay small: 40 / 90 / 140 KB at most per size, and 36 MB in all; every one has
@@ -2487,7 +2487,7 @@ fn readme_games_and_cargo_state_the_same_game_count() {
         let text = std::fs::read_to_string(root.join(f)).unwrap();
         assert!(bracketed_counts(&text).is_empty(), "{f} states an exact game count next to the rounded one");
         if f != "GAMES.md" {
-            assert!(text.contains(&count), "{f} does not say \"{count}\": run `cargo test --release -p site build_site -- --ignored`");
+            assert!(text.contains(&count), "{f} does not say \"{count}\": run `cargo test --profile tests -p site build_site -- --ignored`");
         }
     }
 }
@@ -2618,9 +2618,9 @@ fn every_published_game_count_matches_the_catalog() {
         }
         let Ok(text) = std::fs::read_to_string(&f) else { continue };
         let exact = format!("{} supported games", GAMES.len());
-        assert!(!text.contains(&exact), "{}: exact game count in a link: run `cargo test --release -p site build_site -- --ignored`", f.display());
+        assert!(!text.contains(&exact), "{}: exact game count in a link: run `cargo test --profile tests -p site build_site -- --ignored`", f.display());
         for (at, n) in counts(&text) {
-            panic!("{}: exact game count {n} at byte {at}: run `cargo test --release -p site build_site -- --ignored`", f.display());
+            panic!("{}: exact game count {n} at byte {at}: run `cargo test --profile tests -p site build_site -- --ignored`", f.display());
         }
     }
 }

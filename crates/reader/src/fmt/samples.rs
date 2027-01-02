@@ -3,7 +3,7 @@
 use super::*;
 
 const KINDS: &[&str] = &[donkeykong64::KIND, banjotooie::KIND, majora::KIND, papermario::KIND, mk64::KIND, goldeneye::KIND, banjokazooie::KIND, zelda64::KIND, sunshine::KIND, luigi::KIND, windwaker::KIND];
-/// `SAVE_SAMPLES=<dir> cargo test --release -p reader --lib fmt::samples -- --ignored --nocapture`:
+/// `SAVE_SAMPLES=<dir> cargo test --profile tests -p reader --lib fmt::samples -- --ignored --nocapture`:
 /// every console save in the folder that one of the readers here recognises must open and
 /// write back byte for byte.
 #[test]

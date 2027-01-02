@@ -64,7 +64,7 @@ mod tests {
         assert!(open(&[0u8; 80]).is_none());
     }
 
-    /// `UNDERRAIL_SAVE=<global.dat> cargo test --release --lib underrail -- --ignored --nocapture`:
+    /// `UNDERRAIL_SAVE=<global.dat> cargo test --profile tests --lib underrail -- --ignored --nocapture`:
     /// the save opens through the full chain, reads back unchanged and its view is printed.
     #[test]
     #[ignore]

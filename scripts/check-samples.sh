@@ -9,4 +9,4 @@
 # there has no listed save that opened.
 set -e
 [ -f "$1" ] || { echo "usage: $0 samples.tsv" >&2; exit 2; }
-SAVE_EDITOR_SAMPLES="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")" exec cargo test --release -p universal_save_editor --lib screens_open_their_samples -- --nocapture
+SAVE_EDITOR_SAMPLES="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")" exec cargo test --profile tests -p universal_save_editor --lib screens_open_their_samples -- --nocapture

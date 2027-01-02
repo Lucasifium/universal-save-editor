@@ -243,6 +243,14 @@ strip = true
 
 [profile.release.package]
 lzma-rust2 = { opt-level = 3 }
+
+# The tests at the same optimisation level as the program (`cargo test --profile tests`). Each crate
+# has its own test program, and whole-program optimisation would be done again for every one.
+[profile.tests]
+inherits = "release"
+lto = "off"
+codegen-units = 16
+
 # The browser version (web/build.sh, build_all.ps1 -Only web): a smaller download.
 [profile.web]
 inherits = "release"

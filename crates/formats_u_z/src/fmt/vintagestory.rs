@@ -525,7 +525,7 @@ mod tests {
         assert!(parse(&[]).is_err());
     }
 
-    /// A real world: `VS_WORLD=path cargo test --release --lib vintagestory_real -- --ignored --nocapture`.
+    /// A real world: `VS_WORLD=path cargo test --profile tests --lib vintagestory_real -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn vintagestory_real() {

@@ -1621,7 +1621,7 @@ mod tests {
         assert!(saveinfo_with_difficulty(xml, "Normal").is_none());
     }
 
-    /// `POE_SAVE=<file.savegame or MobileObjects.save> cargo test --release --lib pillars -- --ignored --nocapture`:
+    /// `POE_SAVE=<file.savegame or MobileObjects.save> cargo test --profile tests --lib pillars -- --ignored --nocapture`:
     /// the save opens through the full chain on its own screen and reads back unchanged.
     #[test]
     #[ignore]

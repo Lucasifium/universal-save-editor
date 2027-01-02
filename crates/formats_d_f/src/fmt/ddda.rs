@@ -87,7 +87,7 @@ mod tests {
         assert!(pack(&noise).is_err());
     }
 
-    /// A real save: `DDDA_SAVE=path cargo test --release --lib ddda_real -- --ignored --nocapture`.
+    /// A real save: `DDDA_SAVE=path cargo test --profile tests --lib ddda_real -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn ddda_real() {

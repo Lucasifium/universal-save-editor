@@ -114,7 +114,7 @@ mod tests {
         assert_eq!(parse(&d).unwrap().to_bytes().unwrap(), d);
     }
 
-    /// A real profile: `BM_PROFILE=path cargo test --release --lib bloodmoney_real -- --ignored --nocapture`.
+    /// A real profile: `BM_PROFILE=path cargo test --profile tests --lib bloodmoney_real -- --ignored --nocapture`.
     #[test]
     #[ignore]
     fn bloodmoney_real() {
