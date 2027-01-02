@@ -33,6 +33,7 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
     let hp: Vec<String> = players.iter().chain(&others).take(12.max(players.len())).cloned().collect();
     if !hp.is_empty() {
         panel(ui, "Health", |ui| {
+            let room = ui.available_width();
             // In columns where the window is wide, each with its own heading.
             crate::game_ui::row_columns(ui, 420.0, hp.len(), |ui, range, col| {
                 egui::Grid::new(("re_hp", col)).num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
@@ -66,10 +67,14 @@ pub fn re_slot(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 });
             });
-            ui.weak(if players.is_empty() {
-                tr("Enemies kept in the save show here too; the player is usually first.")
-            } else {
-                tr("Playable characters, the ones with several health levels, come first; enemies kept in the save follow.")
+            ui.scope(|ui| {
+                // The rows above may be wider than the panel and slide sideways: the note stays in sight.
+                ui.set_max_width(room);
+                ui.weak(if players.is_empty() {
+                    tr("Enemies kept in the save show here too; the player is usually first.")
+                } else {
+                    tr("Playable characters, the ones with several health levels, come first; enemies kept in the save follow.")
+                });
             });
         });
     }

@@ -248,11 +248,11 @@ fn draw_high(ctx: &egui::Context, f: &Fixture, w: f32, h: f32, active: Option<&s
     Drawn { out, clip, right }
 }
 
-/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 140 px of its
+/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 140 px (170 with the wider boxes of touch mode) of its
 /// area: a column of a table that scrolls sideways, mostly out of view.
 fn scrolled_out(t: &str) -> bool {
     let nums: Vec<f32> = t.rsplit("spans ").next().unwrap_or("").split(|c: char| !(c.is_ascii_digit() || c == '-')).filter_map(|x| x.parse().ok()).collect();
-    nums.len() >= 4 && nums[0] > nums[3] - 140.0
+    nums.len() >= 4 && nums[0] > nums[3] - if crate::touch::on() { 170.0 } else { 140.0 }
 }
 
 fn same_rect(a: egui::Rect, b: egui::Rect) -> bool {

@@ -67,7 +67,8 @@ pub fn fit_spacing(ctx: &egui::Context) {
         let s = &mut s.spacing;
         if on() {
             s.interact_size = egui::vec2(48.0, 48.0);
-            s.button_padding = egui::vec2(16.0, 6.0);
+            // A button with a single Chinese or Japanese character is as wide as a finger too.
+            s.button_padding = egui::vec2(17.5, 6.0);
             s.item_spacing = egui::vec2(8.0, 8.0);
             s.icon_width = 24.0;
             s.icon_width_inner = 14.0;
