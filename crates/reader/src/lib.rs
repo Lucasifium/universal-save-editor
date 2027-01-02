@@ -7,7 +7,7 @@
 #[macro_use]
 extern crate base;
 
-use base::{apollo, i18n, json_text, memory, oodle, par, problem, progress, tree, xgp};
+use base::{apollo, i18n, json_text, memory, oodle, par, problem, progress, tree};
 
 pub mod fmt;
 pub mod formats;

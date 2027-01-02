@@ -820,7 +820,7 @@ fn write(path: &Path, out: Option<&Path>, bytes: &[u8], no_backup: bool) -> Resu
         })?;
     }
     eprintln!("wrote {} ({} bytes)", target.display(), bytes.len());
-    if let Some(m) = crate::playerprefs::after_save(target)? {
+    if let Some(m) = ::games::playerprefs::after_save(target)? {
         eprintln!("{m}");
     }
     Ok(())

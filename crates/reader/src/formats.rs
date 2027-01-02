@@ -71,7 +71,7 @@ impl Options {
         // A Game Pass blob is named by a GUID: take the extension from the name the game gave it.
         #[cfg(not(target_arch = "wasm32"))]
         if ext.is_empty() {
-            if let Some(n) = crate::xgp::logical_name(path) {
+            if let Some(n) = base::xgp::logical_name(path) {
                 ext = n.rsplit_once('.').map(|(_, e)| e.to_lowercase()).filter(|e| !e.contains('/')).unwrap_or_default();
             }
         }

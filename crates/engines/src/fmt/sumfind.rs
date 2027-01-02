@@ -478,7 +478,7 @@ pub fn fix_all(sums: &[Sum], d: &mut [u8]) -> Result<(), String> {
 /// Fix-ups chosen for files, kept in the settings folder so they apply whenever the file opens.
 #[cfg(not(target_arch = "wasm32"))]
 fn store() -> Option<std::path::PathBuf> {
-    crate::platform::config_dir().map(|d| d.join("checksums.txt"))
+    base::platform::config_dir().map(|d| d.join("checksums.txt"))
 }
 
 #[cfg(not(target_arch = "wasm32"))]

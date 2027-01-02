@@ -327,7 +327,7 @@ pub fn keep(game: &str, text: &str, replace: bool) -> Result<std::path::PathBuf,
 /// The folder templates are read from.
 #[cfg(not(target_arch = "wasm32"))]
 pub fn dir() -> Option<std::path::PathBuf> {
-    crate::platform::config_dir().map(|d| d.join("templates"))
+    base::platform::config_dir().map(|d| d.join("templates"))
 }
 
 /// The folder, created with a short guide in it the first time.

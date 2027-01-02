@@ -197,7 +197,7 @@ fn exe_candidates() -> Vec<PathBuf> {
 
 #[cfg(not(target_arch = "wasm32"))]
 fn memo_file() -> Option<PathBuf> {
-    crate::platform::config_dir().map(|d| d.join("ff16_game.txt"))
+    base::platform::config_dir().map(|d| d.join("ff16_game.txt"))
 }
 
 static FOUND: Mutex<Vec<(u32, Vec<u8>)>> = Mutex::new(Vec::new());

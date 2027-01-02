@@ -6,7 +6,7 @@
 #[macro_use]
 extern crate base;
 
-use base::{i18n, json_text, memory, platform, pointers, progress, tree};
+use base::{i18n, json_text, memory, pointers, progress, tree};
 #[cfg(test)]
 use reader::{edit_fuzz, formats};
 

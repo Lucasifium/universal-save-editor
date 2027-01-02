@@ -10,7 +10,7 @@ use base::{alloc_count, memory};
 use base::{apollo, drives, oodle, pointers, problem, progress, tree, vfs, xgp};
 #[cfg(test)]
 use ::games::genres;
-use ::games::{game_search, games, playerprefs, preview, series};
+use ::games::{game_search, games, preview, series};
 use reader::{fmt, renpy_sign, rpgmaker};
 
 #[cfg(test)]

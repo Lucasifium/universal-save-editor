@@ -7,7 +7,7 @@
 #[macro_use]
 extern crate base;
 
-use base::{i18n, oodle, platform, tree};
+use base::{i18n, oodle, tree};
 #[cfg(test)]
 use reader::{edit_fuzz, formats};
 

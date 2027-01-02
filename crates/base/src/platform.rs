@@ -1,6 +1,6 @@
 //! Where things are on Windows, macOS, Linux, Android and in the browser.
 
-use std::path::{Path, PathBuf};
+use std::path::PathBuf;
 
 /// The time now, in nanoseconds since 1970. The browser has no clock the standard library can
 /// read (asking it ends the program), so there it comes from the page.
@@ -39,7 +39,7 @@ pub const PORTABLE_DATA: &str = "data";
 /// created if needed. `None` when the marker is missing or the folder can't be made (a
 /// read-only drive), so the program then keeps using the normal settings folder.
 #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
-pub fn portable_dir_in(exe_dir: &Path) -> Option<PathBuf> {
+pub fn portable_dir_in(exe_dir: &std::path::Path) -> Option<PathBuf> {
     if !exe_dir.join(PORTABLE_MARKER).is_file() {
         return None;
     }
@@ -83,7 +83,7 @@ pub fn config_dir() -> Option<PathBuf> {
 
 /// %APPDATA%\UniversalSaveEditor.
 #[cfg(not(target_os = "android"))]
-fn windows_dir(appdata: &Path) -> PathBuf {
+fn windows_dir(appdata: &std::path::Path) -> PathBuf {
     appdata.join(APP_NAME)
 }
 

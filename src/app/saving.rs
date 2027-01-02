@@ -150,7 +150,7 @@ pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts:
             crate::backups::set_summary(copy, summary);
         }
         #[cfg(not(target_arch = "wasm32"))]
-        match crate::playerprefs::after_save(path) {
+        match ::games::playerprefs::after_save(path) {
             Ok(Some(m)) => {
                 note = Some(match note {
                     Some(n) => format!("{n} {m}"),
