@@ -94441,3 +94441,6 @@ Where is this file?
 
 This save
 = Este save
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= O editor não conseguiu iniciar porque este computador não tem gráficos OpenGL 2.0 funcionando. Isso acontece em máquinas virtuais, em sessões de área de trabalho remota e em PCs sem driver de vídeo. Instale o driver do fabricante da sua placa de vídeo ou use a versão para navegador em universalsaveeditor.com/app.

@@ -94442,3 +94442,6 @@ Where is this file?
 
 This save
 = Dieser Spielstand
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= Der Editor konnte nicht gestartet werden, weil dieser Computer keine funktionierende OpenGL-2.0-Grafik hat. Das passiert in virtuellen Maschinen, in Remotedesktop-Sitzungen und auf PCs ohne Grafiktreiber. Installiere den Treiber des Grafikkartenherstellers oder nutze stattdessen die Browserversion unter universalsaveeditor.com/app.
