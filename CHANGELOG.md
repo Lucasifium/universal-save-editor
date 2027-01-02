@@ -25,11 +25,11 @@
 - "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
 - The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
 - On a Mac, the menus are in the menu bar at the top of the screen, and Cmd+, opens Preferences.
-- Fixed: Cmd+Q on a Mac quit without asking about unsaved changes.
 - On a touch screen, and so in the Android app, buttons, boxes and switches are big enough to tap. Numbers with a known limit have a Max button, a tap on a value's name shows its notes, and holding a value opens its menu.
 - On a phone the tabs of a dedicated editor are one line that slides sideways and the find box opens from a button, so the values start near the top.
 - The tabs of a dedicated editor stay on one line. Those that don't fit are under "More tabs", with a dot when one of them has changes.
 - In a narrow window the limit of a number is shown under its box. It used to be left out.
+- Fixed: Cmd+Q on a Mac quit without asking about unsaved changes.
 - Fixed: the Tab key could not get past the Save button while there was nothing to save.
 - Fixed: in a small window some tables and long lists were cut off at the right edge, with a scroll bar over their last row. They now fit.
 - The dimmed Save, Undo and Redo buttons and the small line at the bottom are easier to read.
