@@ -86908,3 +86908,66 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 解鎖全部{0}
+
+Select
+= 選擇
+
+Scroll
+= 捲動
+
+Find
+= 尋找
+
+Type a value
+= 輸入數值
+
+Less or more
+= 減少或增加
+
+Move the map
+= 移動地圖
+
+Steam + X brings up the keyboard
+= Steam + X 開啟鍵盤
+
+Replace it
+= 取代
+
+{0} is already in this folder.
+= 此資料夾中已有 {0}。
+
+Game controller
+= 遊戲控制器
+
+D-pad or left stick
+= 方向鍵或左搖桿
+
+Move from control to control
+= 在各個控制項之間移動
+
+Press the marked control, or start typing in a box
+= 按下標出的控制項，或開始在方塊中輸入
+
+D-pad left or right
+= 方向鍵左或右
+
+Change the number in a box (hold it to go faster)
+= 變更方塊中的數字（按住可加快）
+
+Close the menu or dialog on top, then the save
+= 關閉最上層的選單或對話方塊，然後關閉存檔
+
+L2 / R2 or right stick
+= L2 / R2 或右搖桿
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle.
+= 在 PlayStation 控制器上，A 是叉鍵，B 是圓圈鍵，X 是方塊鍵，Y 是三角鍵。
+
+On a Steam Deck, add the program to Steam, start it in Gaming Mode and choose the Gamepad controller layout. Steam + X opens the on-screen keyboard.
+= 在 Steam Deck 上，將本程式加入 Steam，在遊戲模式中啟動，並選擇 Gamepad 控制器配置。Steam + X 可開啟螢幕鍵盤。
+
+Enter text
+= 輸入文字
+
+Switch tabs
+= 切換標籤頁

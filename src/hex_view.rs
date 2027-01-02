@@ -590,7 +590,7 @@ pub fn hex_grid(ui: &mut Ui, data: &[u8], baseline: &[u8], st: &mut HexState) {
         area = area.vertical_scroll_offset(((row as f32) - 5.0).max(0.0) * (row_h + spacing));
     }
 
-    area.show_rows(ui, row_h, rows, |ui, range| {
+    let out_area = area.show_rows(ui, row_h, rows, |ui, range| {
         for row in range {
             let start = row * BYTES_PER_ROW;
             let end = (start + BYTES_PER_ROW).min(data.len());
@@ -639,6 +639,7 @@ pub fn hex_grid(ui: &mut Ui, data: &[u8], baseline: &[u8], st: &mut HexState) {
             });
         }
     });
+    crate::gamepad::mark_area(ui, &out_area);
 }
 
 #[cfg(test)]

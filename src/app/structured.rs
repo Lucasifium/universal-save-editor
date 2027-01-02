@@ -49,6 +49,12 @@ impl App {
                 let r = ui.selectable_value(&mut self.tab, Tab::Raw, tr("Raw JSON")).on_hover_text(tr("Edit the JSON text directly"));
                 theme::mark_selected(ui, &r, old == Tab::Raw);
             }
+            let step = self.pad.take_view_step();
+            if step != 0 {
+                let views = if is_json { &[Tab::Values, Tab::Tree, Tab::Raw][..] } else { &[Tab::Values, Tab::Tree] };
+                let at = views.iter().position(|t| *t == self.tab).unwrap_or(0) as isize;
+                self.tab = views[(at + step).rem_euclid(views.len() as isize) as usize];
+            }
             if matches!(self.tab, Tab::Values | Tab::Tree) {
                 self.advanced_tab = self.tab;
             }

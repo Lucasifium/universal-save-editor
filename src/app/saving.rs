@@ -483,6 +483,12 @@ impl App {
 
     /// Save from the button / Ctrl+S: first show what changed and warn if the game is open.
     pub(super) fn save_clicked(&mut self) {
+        self.review_and_save(false);
+    }
+
+    /// [`Self::save_clicked`]; with `always` the list of changes comes up even where Preferences
+    /// turns it off.
+    pub(super) fn review_and_save(&mut self, always: bool) {
         // Not while a save is being written, nor while the file is being read again.
         if self.saving.is_some() || self.loading.is_some() {
             return;
@@ -492,7 +498,7 @@ impl App {
             return self.fail(tr("Not saved: the Raw JSON text has an error. Fix it on the Raw JSON tab, then save."));
         }
         let running = crate::running::game_for(&path);
-        if running.is_none() && !self.settings.confirm_save {
+        if running.is_none() && !self.settings.confirm_save && !always {
             return self.save_to(&path);
         }
         self.running = running.clone();

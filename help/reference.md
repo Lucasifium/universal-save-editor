@@ -503,6 +503,7 @@ compression, encryption and checksums.
 
 *Edit › Preferences* has the theme (dark, light, high contrast, or the same as the system), zoom, *Review changes before saving*, how many
 automatic backups to keep per save and where backups go. *Help* has the keyboard shortcuts, the
+buttons of a game controller, the
 supported games, the website, *Report a problem* and *Request a game* (open a form on GitHub with the
 version and system filled in; your save is never sent), *Something wrong with this editor?* while a
 game's dedicated editor is open (the same form with the game's name and the version, also in the
@@ -511,6 +512,35 @@ status bar), licences and *About* with the version.
 On the first start, once the update question is answered, the start page points out three things
 with a numbered mark: *Find my game's saves*, the backup taken before every save, and *Backups ›
 Save manager*. *Got it* hides the pointers for good; they never show again after that.
+
+## Game controller
+
+Plug in a controller and press a button. A ring shows where you are, and a bar along the bottom
+shows what each button does. It goes away when you use the mouse or the keyboard.
+
+| Button | What it does |
+|---|---|
+| D-pad or left stick | Move from control to control |
+| A | Press the marked control, or start typing in a box |
+| D-pad left or right | Change the number in a box; hold it to go faster (the left stick moves on instead) |
+| B | Close the menu or dialog on top, then the save. It asks first when there are unsaved changes |
+| X | Find on the open tab |
+| Y | Search everything: commands, games, recent files and values |
+| L1 and R1 | Previous and next section of a dedicated editor, or Values, Tree and Raw JSON |
+| L2, R2 or right stick | Scroll |
+| Start | Save. The list of changes always comes up first |
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle. On a Nintendo
+controller, A and B are where their letters are.
+
+On a Steam Deck, add the program to Steam (*Games › Add a Non-Steam Game*), start it in Gaming Mode and
+choose the *Gamepad* controller layout. To type in a box, press A and then Steam + X for the on-screen
+keyboard. While you use a controller, files are picked in the program's own file list, because the
+system's file window can't be worked with one.
+
+Controllers work in the downloads for Windows, Linux and macOS, not in the browser or Android versions.
+
+## More about the window
 
 Tried an edit and loaded the save in the game? [Tell us whether it worked](https://github.com/Lucasifium/universal-save-editor/issues/new?template=worked-in-game.yml)
 (no save is sent). Every game page on the website has the same link, and games reported to work in the

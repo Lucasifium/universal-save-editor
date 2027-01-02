@@ -86907,3 +86907,66 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Открыть все: {0}
+
+Select
+= Выбрать
+
+Scroll
+= Прокрутка
+
+Find
+= Найти
+
+Type a value
+= Ввести значение
+
+Less or more
+= Меньше или больше
+
+Move the map
+= Двигать карту
+
+Steam + X brings up the keyboard
+= Steam + X открывает клавиатуру
+
+Replace it
+= Заменить
+
+{0} is already in this folder.
+= {0} уже есть в этой папке.
+
+Game controller
+= Геймпад
+
+D-pad or left stick
+= Крестовина или левый стик
+
+Move from control to control
+= Переход между элементами
+
+Press the marked control, or start typing in a box
+= Нажать выделенный элемент или начать ввод в поле
+
+D-pad left or right
+= Крестовина влево или вправо
+
+Change the number in a box (hold it to go faster)
+= Изменить число в поле (удерживайте, чтобы ускорить)
+
+Close the menu or dialog on top, then the save
+= Закрыть верхнее меню или окно, затем сохранение
+
+L2 / R2 or right stick
+= L2 / R2 или правый стик
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle.
+= На контроллере PlayStation A — это крестик, B — круг, X — квадрат, Y — треугольник.
+
+On a Steam Deck, add the program to Steam, start it in Gaming Mode and choose the Gamepad controller layout. Steam + X opens the on-screen keyboard.
+= На Steam Deck добавьте программу в Steam, запустите её в игровом режиме и выберите раскладку контроллера Gamepad. Steam + X открывает экранную клавиатуру.
+
+Enter text
+= Ввести текст
+
+Switch tabs
+= Вкладки

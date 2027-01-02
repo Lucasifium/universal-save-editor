@@ -86910,3 +86910,66 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Sblocca ogni {0}
+
+Select
+= Seleziona
+
+Scroll
+= Scorri
+
+Find
+= Trova
+
+Type a value
+= Scrivi un valore
+
+Less or more
+= Meno o più
+
+Move the map
+= Sposta la mappa
+
+Steam + X brings up the keyboard
+= Steam + X apre la tastiera
+
+Replace it
+= Sostituiscilo
+
+{0} is already in this folder.
+= {0} è già in questa cartella.
+
+Game controller
+= Controller
+
+D-pad or left stick
+= Croce direzionale o levetta sinistra
+
+Move from control to control
+= Passa da un elemento all'altro
+
+Press the marked control, or start typing in a box
+= Premi l'elemento evidenziato o inizia a scrivere in una casella
+
+D-pad left or right
+= Croce direzionale a sinistra o destra
+
+Change the number in a box (hold it to go faster)
+= Cambia il numero di una casella (tieni premuto per andare più veloce)
+
+Close the menu or dialog on top, then the save
+= Chiudi il menu o la finestra in primo piano, poi il salvataggio
+
+L2 / R2 or right stick
+= L2 / R2 o levetta destra
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle.
+= Su un controller PlayStation, A è croce, B è cerchio, X è quadrato e Y è triangolo.
+
+On a Steam Deck, add the program to Steam, start it in Gaming Mode and choose the Gamepad controller layout. Steam + X opens the on-screen keyboard.
+= Su Steam Deck, aggiungi il programma a Steam, avvialo in modalità Gioco e scegli la configurazione del controller Gamepad. Steam + X apre la tastiera su schermo.
+
+Enter text
+= Scrivi del testo
+
+Switch tabs
+= Cambia scheda

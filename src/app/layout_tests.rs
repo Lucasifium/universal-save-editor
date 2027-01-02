@@ -27,7 +27,7 @@ pub(crate) fn cut_off_text(out: &egui::FullOutput) -> Vec<String> {
     bad
 }
 
-fn input(w: f32, h: f32) -> egui::RawInput {
+pub(super) fn input(w: f32, h: f32) -> egui::RawInput {
     egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h))), ..Default::default() }
 }
 
@@ -83,7 +83,7 @@ fn find_my_games_saves_fits_every_size() {
     assert!(problems.is_empty(), "{} layout problems:\n{}", problems.len(), problems.iter().take(40).cloned().collect::<Vec<_>>().join("\n"));
 }
 
-fn window() -> egui::Context {
+pub(super) fn window() -> egui::Context {
     let ctx = egui::Context::default();
     theme::install_fonts(&ctx);
     theme::apply(&ctx, true);
@@ -91,7 +91,7 @@ fn window() -> egui::Context {
 }
 
 /// A Hollow Knight save as plain JSON: a header card with tiles and several panels.
-fn knight_save(tag: &str) -> PathBuf {
+pub(super) fn knight_save(tag: &str) -> PathBuf {
     let dir = std::env::temp_dir().join(format!("use-phone-{tag}-{}", std::process::id()));
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
@@ -490,7 +490,7 @@ fn the_window_and_its_dialogs_have_enough_contrast() {
     let (w, h) = (1200.0, 900.0);
     let mut bad = vec![];
     for (look, least) in [(theme::Look::Dark, 4.5), (theme::Look::Light, 4.5), (theme::Look::Contrast, 7.0)] {
-        let cmds = [None, Some(Cmd::Preferences), Some(Cmd::SaveManager), Some(Cmd::BackupSpace), Some(Cmd::Shortcuts), Some(Cmd::SupportedGames), Some(Cmd::About), Some(Cmd::Licences), Some(Cmd::Compare), Some(Cmd::FindSaves), Some(Cmd::Report), Some(Cmd::RequestGame), Some(Cmd::Questions), Some(Cmd::ChangesPanel)];
+        let cmds = [None, Some(Cmd::Preferences), Some(Cmd::SaveManager), Some(Cmd::BackupSpace), Some(Cmd::Shortcuts), Some(Cmd::Controller), Some(Cmd::SupportedGames), Some(Cmd::About), Some(Cmd::Licences), Some(Cmd::Compare), Some(Cmd::FindSaves), Some(Cmd::Report), Some(Cmd::RequestGame), Some(Cmd::Questions), Some(Cmd::ChangesPanel)];
         for open in [false, true] {
             for cmd in cmds {
                 let ctx = egui::Context::default();

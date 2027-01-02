@@ -765,6 +765,7 @@ pub(super) const FEATURES: &[&str] = &[
     "It can move a save to another Steam account by changing the Steam IDs inside it.",
     "The <em>Save changes?</em> list lets you untick a change to leave it out of this save.",
     "Ctrl+K (Cmd+K on a Mac) searches menu commands, games, recent files and the values of the open save.",
+    "You can use the whole program with a game controller, on a Steam Deck or from the couch.",
     "There's a command line with the same checks and backups, and a portable mode for a USB stick.",
     "Saves from many game engines open with their values by name, among them RPG Maker, Ren'Py, Unity, Unreal Engine, Godot, GameMaker, KiriKiri, Twine, TyranoScript and Naninovel.",
 ];
@@ -1076,7 +1077,7 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("Does it cost anything?", "No. There's no price, no ads, no account and no paid version. The code is open source under the GPL-3.0."),
     ("Do I have to upload my save?", "No. The download is a program that runs on your own computer, offline. <a href=\"{0}\">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere."),
     ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
-    ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
+    ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games. The downloads also work with a game controller, and the window fits the Deck's screen."),
     ("Is there an Android app?", "Yes, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install when Android asks. The app then asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed, so saves that a phone game keeps there can't be opened."),
     ("Is there an online version of the save editor?", "Yes. <a href=\"{0}\">The online save editor</a> is the same program running in your browser. Nothing is installed and nothing is uploaded."),
     ("Does the save editor work offline?", "Yes. The download edits saves without a connection and only goes online for the optional update check. The browser version needs a connection for the first visit; after that it opens without one."),

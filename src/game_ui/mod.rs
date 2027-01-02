@@ -2665,7 +2665,7 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
                     find.request_focus();
                 }
                 let ql = q.to_lowercase();
-                egui::ScrollArea::vertical().max_height(360.0).auto_shrink([true, true]).show(ui, |ui| {
+                let out_area = egui::ScrollArea::vertical().max_height(360.0).auto_shrink([true, true]).show(ui, |ui| {
                     for (i, n) in names.iter().enumerate().filter(|(_, n)| ql.is_empty() || show(n).to_lowercase().contains(&ql)) {
                         if ui.selectable_label(cur == i, show(n)).clicked() {
                             cur = i;
@@ -2673,6 +2673,7 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
                         }
                     }
                 });
+                crate::gamepad::mark_area(ui, &out_area);
                 ui.data_mut(|d| d.insert_temp(q_id, q));
             });
             ui.label(RichText::new(trf("{0} of {1}", &[&(cur + 1), &names.len()])).color(theme::dim(ui)));

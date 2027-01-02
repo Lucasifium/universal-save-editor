@@ -86874,3 +86874,66 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 모든 {0} 잠금 해제
+
+Select
+= 선택
+
+Scroll
+= 스크롤
+
+Find
+= 찾기
+
+Type a value
+= 값 입력
+
+Less or more
+= 줄이기/늘리기
+
+Move the map
+= 지도 이동
+
+Steam + X brings up the keyboard
+= Steam + X로 키보드 열기
+
+Replace it
+= 바꾸기
+
+{0} is already in this folder.
+= 이 폴더에 {0} 파일이 이미 있습니다.
+
+Game controller
+= 게임 컨트롤러
+
+D-pad or left stick
+= 방향 패드 또는 왼쪽 스틱
+
+Move from control to control
+= 항목 사이를 이동
+
+Press the marked control, or start typing in a box
+= 표시된 항목을 누르거나 입력란에 입력 시작
+
+D-pad left or right
+= 방향 패드 왼쪽 또는 오른쪽
+
+Change the number in a box (hold it to go faster)
+= 입력란의 숫자 변경(길게 누르면 빨라짐)
+
+Close the menu or dialog on top, then the save
+= 맨 위의 메뉴나 대화 상자를 닫고, 그다음 세이브를 닫기
+
+L2 / R2 or right stick
+= L2 / R2 또는 오른쪽 스틱
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle.
+= PlayStation 컨트롤러에서는 A가 엑스, B가 동그라미, X가 네모, Y가 세모입니다.
+
+On a Steam Deck, add the program to Steam, start it in Gaming Mode and choose the Gamepad controller layout. Steam + X opens the on-screen keyboard.
+= Steam Deck에서는 프로그램을 Steam에 추가하고 게임 모드에서 실행한 다음 Gamepad 컨트롤러 레이아웃을 선택하세요. Steam + X를 누르면 화면 키보드가 열립니다.
+
+Enter text
+= 텍스트 입력
+
+Switch tabs
+= 탭 전환

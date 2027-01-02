@@ -86912,3 +86912,66 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = すべての{0}をアンロック
+
+Select
+= 決定
+
+Scroll
+= スクロール
+
+Find
+= 検索
+
+Type a value
+= 値を入力
+
+Less or more
+= 減らす・増やす
+
+Move the map
+= マップを動かす
+
+Steam + X brings up the keyboard
+= Steam + X でキーボードを表示
+
+Replace it
+= 置き換える
+
+{0} is already in this folder.
+= {0} はこのフォルダーにすでにあります。
+
+Game controller
+= ゲームコントローラー
+
+D-pad or left stick
+= 十字ボタンまたは左スティック
+
+Move from control to control
+= 項目から項目へ移動
+
+Press the marked control, or start typing in a box
+= 選択中の項目を押す、または入力欄で入力を始める
+
+D-pad left or right
+= 十字ボタンの左右
+
+Change the number in a box (hold it to go faster)
+= 入力欄の数値を変える（押し続けると速くなる）
+
+Close the menu or dialog on top, then the save
+= 手前のメニューやダイアログを閉じ、次にセーブを閉じる
+
+L2 / R2 or right stick
+= L2 / R2 または右スティック
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle.
+= PlayStation のコントローラーでは、A は×、B は○、X は□、Y は△ です。
+
+On a Steam Deck, add the program to Steam, start it in Gaming Mode and choose the Gamepad controller layout. Steam + X opens the on-screen keyboard.
+= Steam Deck では、プログラムを Steam に追加してゲームモードで起動し、コントローラーレイアウトに Gamepad を選んでください。Steam + X で画面キーボードが開きます。
+
+Enter text
+= 文字を入力
+
+Switch tabs
+= タブを切り替え

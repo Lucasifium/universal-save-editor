@@ -635,7 +635,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
             area = area.vertical_scroll_offset(((pos as f32) - 3.0).max(0.0) * (ROW_H + spacing));
         }
     }
-    area.show_rows(ui, ROW_H, disp.len(), |ui, range| {
+    let out_area = area.show_rows(ui, ROW_H, disp.len(), |ui, range| {
         let full_w = ui.available_width();
         let name_w = (full_w * 0.4).clamp(110.0, 460.0);
         let name_w = if ctx.ticked.is_some() { (name_w - 28.0).max(80.0) } else { name_w };
@@ -679,6 +679,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
             }
         }
     });
+    crate::gamepad::mark_area(ui, &out_area);
 }
 
 /// A section heading row that opens and closes.

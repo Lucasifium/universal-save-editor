@@ -9,6 +9,7 @@ impl eframe::App for App {
             let _ = platform::android::CTX.set(ctx.clone());
             platform::android::take_typed(raw);
         }
+        self.pad_input(ctx, raw);
         wrap_dialog_tab(ctx, raw);
         if self.saving.is_some() {
             hold_input(raw);
@@ -33,6 +34,7 @@ impl App {
     /// One frame of the window.
     pub(super) fn frame(&mut self, ctx: &egui::Context) {
         begin_dialogs(ctx);
+        self.pad_step(ctx);
         let now = ctx.input(|i| i.time);
         let saving = self.saving.is_some();
         crate::widgets::set_busy(saving || self.loading.is_some() || self.save_review.is_some());
@@ -166,6 +168,7 @@ impl App {
         if std::mem::take(&mut self.need_cjk) {
             theme::enable_cjk(ctx);
         }
+        self.pad_legend(ctx);
         egui::TopBottomPanel::bottom("status").show(ctx, |ui| {
             ui.add_space(2.0);
             self.status_bar(ui);
@@ -214,7 +217,7 @@ impl App {
         });
 
         // Escape closes the topmost dialog.
-        if ctx.input(|i| i.key_pressed(egui::Key::Escape)) {
+        if ctx.input(|i| i.key_pressed(egui::Key::Escape)) && !self.pad.take_menu_escape() {
             self.close_top_dialog();
         }
 
@@ -328,7 +331,7 @@ impl App {
         if std::mem::take(&mut self.close_now) {
             ctx.send_viewport_cmd(egui::ViewportCommand::Close);
         }
-        theme::focus_ring(ctx);
+        theme::focus_ring(ctx, self.pad.in_use());
         self.text_field_active = ctx.output(|o| o.ime.is_some());
         // A save started late in this frame (from a dialog): its box and outcome need frames.
         if self.saving.is_some() {

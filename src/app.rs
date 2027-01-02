@@ -53,6 +53,8 @@ mod structured;
 mod side_panels;
 mod welcome;
 mod frame;
+#[cfg_attr(any(target_os = "android", target_arch = "wasm32"), path = "app/pad_none.rs")]
+mod pad;
 mod text_view;
 mod modal;
 mod game_picker;
@@ -67,11 +69,13 @@ use modal::*;
 use game_picker::*;
 #[cfg(not(target_os = "android"))]
 use self_shot::*;
-pub(crate) use modal::{modal_shown, safe_choice, tab_ring};
+pub(crate) use modal::{mark_dialog, modal_shown, safe_choice, tab_ring};
 
 /// The browser version: no folders to look through, files arrive from the page's picker and
 /// leave as downloads.
 const WEB: bool = cfg!(target_arch = "wasm32");
+/// Game controllers work (see `pad`).
+const HAS_PAD: bool = !WEB && !cfg!(target_os = "android");
 
 #[derive(PartialEq, Eq, Clone, Copy)]
 enum Tab {
@@ -416,6 +420,8 @@ pub struct App {
     keyboard_shown: bool,
     /// A text field took part in the last frame (focus on a button or a dialog alone does not count).
     text_field_active: bool,
+    /// Game controllers and what they are doing.
+    pad: pad::Pad,
     /// Browser version: what the file being picked is for, and the context to wake when it's in.
     #[cfg(target_arch = "wasm32")]
     web_asked: Option<Ask>,
@@ -445,6 +451,7 @@ impl App {
         cc.egui_ctx.set_zoom_factor(settings.zoom);
         crate::drives::set_include_removable(settings.search_removable);
         let mut app = Self::with(&cc.egui_ctx, settings);
+        app.pad = pad::Pad::listen(&cc.egui_ctx);
         app.update_question = crate::update::AVAILABLE && !app.settings.update_question_answered;
         // Phones and the browser can't look through folders.
         if !cfg!(target_os = "android") && !WEB && std::env::var_os("SAVE_EDITOR_NO_SEARCH").is_none() {
@@ -570,6 +577,7 @@ impl App {
             #[cfg(target_os = "android")]
             keyboard_shown: false,
             text_field_active: false,
+            pad: pad::Pad::new(),
             #[cfg(target_arch = "wasm32")]
             web_asked: None,
             #[cfg(target_arch = "wasm32")]
@@ -627,8 +635,11 @@ impl App {
                 file_browser::Mode::Folder => self.fail(tr("The browser version can't open folders. Use the desktop app for this.")),
             }
         }
+        // The system's own file window can't be worked with a controller.
         #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
-        {
+        if self.pad.in_use() {
+            self.browser = Some((what, FileBrowser::new(mode, title, dir, name)));
+        } else {
             let mut dlg = rfd::FileDialog::new().set_title(title);
             if let Some(d) = dir {
                 dlg = dlg.set_directory(d);
@@ -679,7 +690,7 @@ impl App {
     fn browser_window(&mut self, ctx: &egui::Context) {
         let Some((what, b)) = &mut self.browser else { return };
         let what = *what;
-        match b.show(ctx) {
+        match b.show(ctx, self.pad.legend_height()) {
             Some(file_browser::Outcome::Picked(p)) => {
                 self.browser = None;
                 self.answered(what, p);
@@ -711,8 +722,8 @@ impl App {
         }
     }
 
-    /// Escape: closes the dialog on top (the one drawn last), or does nothing when none is open.
-    fn close_top_dialog(&mut self) {
+    /// Escape: closes the dialog on top (the one drawn last), or returns false when none is open.
+    fn close_top_dialog(&mut self) -> bool {
         if self.loading.is_some() {
             self.cancel_loading();
         } else if self.update_question {
@@ -768,7 +779,10 @@ impl App {
             self.compare = None;
         } else if self.manager.is_some() {
             self.manager = None;
+        } else {
+            return false;
         }
+        true
     }
 }
 
@@ -880,6 +894,9 @@ pub(crate) fn human_size(n: usize) -> String {
 
 #[cfg(test)]
 mod dialog_focus_tests;
+
+#[cfg(test)]
+mod pad_tests;
 
 #[cfg(test)]
 mod save_tests;

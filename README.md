@@ -37,6 +37,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 - Compares a save with another one, which helps when you are looking for a value.
 - Searches saves it doesn't know for a number of any type, and narrows the results with a second save.
 - Opens several saves in tabs, and copies values from one to another.
+- Works with a game controller, and fits the screen of a Steam Deck.
 - Runs from the command line for scripts and batch edits.
 - Reads saves from common game engines, among them RPG Maker, Ren'Py, Unity, Unreal Engine, Godot, GameMaker, KiriKiri, Twine, TyranoScript and Naninovel.
 - Comes in 13 languages: English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean and Chinese (simplified and traditional).

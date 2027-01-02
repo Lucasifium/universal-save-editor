@@ -86907,3 +86907,66 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 解锁全部{0}
+
+Select
+= 选择
+
+Scroll
+= 滚动
+
+Find
+= 查找
+
+Type a value
+= 输入数值
+
+Less or more
+= 减少或增加
+
+Move the map
+= 移动地图
+
+Steam + X brings up the keyboard
+= Steam + X 打开键盘
+
+Replace it
+= 替换
+
+{0} is already in this folder.
+= 此文件夹中已有 {0}。
+
+Game controller
+= 游戏手柄
+
+D-pad or left stick
+= 方向键或左摇杆
+
+Move from control to control
+= 在各个控件之间移动
+
+Press the marked control, or start typing in a box
+= 按下标出的控件，或开始在框中输入
+
+D-pad left or right
+= 方向键左或右
+
+Change the number in a box (hold it to go faster)
+= 更改框中的数字（按住可加快）
+
+Close the menu or dialog on top, then the save
+= 关闭最上层的菜单或对话框，然后关闭存档
+
+L2 / R2 or right stick
+= L2 / R2 或右摇杆
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle.
+= 在 PlayStation 手柄上，A 是叉键，B 是圆圈键，X 是方块键，Y 是三角键。
+
+On a Steam Deck, add the program to Steam, start it in Gaming Mode and choose the Gamepad controller layout. Steam + X opens the on-screen keyboard.
+= 在 Steam Deck 上，将本程序添加到 Steam，在游戏模式中启动，并选择 Gamepad 控制器布局。Steam + X 可打开屏幕键盘。
+
+Enter text
+= 输入文字
+
+Switch tabs
+= 切换标签页

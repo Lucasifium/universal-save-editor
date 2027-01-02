@@ -17,6 +17,7 @@ pub(super) const EDITOR_WRONG_HINT: &str = tx("Opens a form on GitHub with the g
 #[derive(Clone, Copy, PartialEq, Eq)]
 pub enum Window {
     Shortcuts,
+    Controller,
     Licences,
     About,
 }
@@ -36,6 +37,19 @@ const SHORTCUTS: &[(&str, &str)] = &[
     ("Ctrl+0", tx("Reset the zoom")),
     ("Enter", tx("Confirm a typed value")),
     ("Esc", tx("Close the dialog on top")),
+];
+
+/// What the buttons of a game controller do (see `pad.rs`).
+const CONTROLLER: &[(&str, &str)] = &[
+    (tx("D-pad or left stick"), tx("Move from control to control")),
+    ("A", tx("Press the marked control, or start typing in a box")),
+    (tx("D-pad left or right"), tx("Change the number in a box (hold it to go faster)")),
+    ("B", tx("Close the menu or dialog on top, then the save")),
+    ("X", tx("Find on the open tab")),
+    ("Y", tx("Search everything: commands, games, recent files and values")),
+    ("R1 / L1", tx("Next / previous section of a dedicated editor")),
+    (tx("L2 / R2 or right stick"), tx("Scroll")),
+    ("Start", tx("Save (shows what changed first)")),
 ];
 
 fn os() -> &'static str {
@@ -138,6 +152,10 @@ impl App {
                 ui.close_menu();
                 self.help = Some(Window::Shortcuts);
             }
+            if super::HAS_PAD && ui.button(tr("Game controller")).clicked() {
+                ui.close_menu();
+                self.help = Some(Window::Controller);
+            }
             if WEB || cfg!(target_os = "android") {
                 if ui.button(tr("Supported games (website)")).clicked() {
                     ui.close_menu();
@@ -195,6 +213,7 @@ impl App {
         let mut open = true;
         let title = match which {
             Window::Shortcuts => tr("Keyboard shortcuts").to_string(),
+            Window::Controller => tr("Game controller").to_string(),
             Window::Licences => tr("Licences and credits").to_string(),
             Window::About => trf("About {0}", &[&platform::DISPLAY_NAME]),
         };
@@ -217,6 +236,19 @@ impl App {
                         ui.add_space(4.0);
                         ui.weak(tr("On a Mac, use Cmd instead of Ctrl."));
                     }
+                }
+                Window::Controller => {
+                    egui::Grid::new("controller").num_columns(2).spacing([24.0, 6.0]).striped(true).show(ui, |ui| {
+                        for (buttons, what) in CONTROLLER {
+                            ui.label(RichText::new(tr_any(buttons)).strong());
+                            ui.label(tr_any(what));
+                            ui.end_row();
+                        }
+                    });
+                    ui.add_space(6.0);
+                    ui.label(tr("On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle."));
+                    ui.add_space(4.0);
+                    ui.label(tr("On a Steam Deck, add the program to Steam, start it in Gaming Mode and choose the Gamepad controller layout. Steam + X opens the on-screen keyboard."));
                 }
                 Window::Licences => {
                     ui.label(trf("{0} is free software under the GNU General Public License, version 3.", &[&platform::DISPLAY_NAME]));
@@ -273,8 +305,8 @@ impl App {
                 // The window takes the height of its settings. In a short program window they
                 // scroll, so the title bar and close button stay on screen. A scroll area of
                 // the window's own would stretch to the full height even when empty.
-                let room = (ui.ctx().screen_rect().height() - 110.0).max(200.0);
-                egui::ScrollArea::vertical().auto_shrink([true, true]).max_height(room).min_scrolled_height(room).show(ui, |ui| {
+                let room = (ui.ctx().screen_rect().height() - 110.0 - 2.0 * self.pad.legend_height()).max(200.0);
+                let out_area = egui::ScrollArea::vertical().auto_shrink([true, true]).max_height(room).min_scrolled_height(room).show(ui, |ui| {
                     ui.label(RichText::new(tr("Look")).strong());
                     ui.horizontal(|ui| {
                         ui.label(tr("Language:"));
@@ -315,6 +347,7 @@ impl App {
                         ui.label(tr("Zoom:"));
                         let mut z = ui.ctx().zoom_factor();
                         let slider = ui.add(egui::Slider::new(&mut z, 0.5..=3.0).step_by(0.05).custom_formatter(|v, _| format!("{:.0}%", v * 100.0)));
+                        crate::gamepad::mark(slider.id, crate::gamepad::Kind::Slider);
                         if crate::widgets::named(slider, egui::WidgetType::Slider, tr("Zoom:").trim_end_matches([':', '：'])).changed() {
                             ui.ctx().set_zoom_factor(z);
                         }
@@ -412,6 +445,7 @@ impl App {
                         }
                     }
                 });
+                crate::gamepad::mark_area(ui, &out_area);
             });
         if changed {
             self.settings.save();

@@ -22,6 +22,7 @@ pub(super) fn modal(ctx: &egui::Context, title: &str, add: impl FnOnce(&mut egui
     // round its focusable controls in the order they were drawn.
     if let Some(shown) = shown {
         let layer = shown.response.layer_id;
+        mark_dialog(ctx, layer);
         let ends = ctx.viewport(|v| {
             let mut ids = v.this_pass.widgets.get_layer(layer).filter(|w| w.sense.focusable).map(|w| w.id);
             let first = ids.next()?;
@@ -40,6 +41,16 @@ pub(super) fn modal(ctx: &egui::Context, title: &str, add: impl FnOnce(&mut egui
             });
         }
     }
+}
+
+/// Notes that `layer` is a dialog, where a menu or a drop-down list would be in front of one.
+pub(crate) fn mark_dialog(ctx: &egui::Context, layer: egui::LayerId) {
+    let pass = ctx.cumulative_pass_nr();
+    ctx.data_mut(|d| d.insert_temp(dialog_key(layer), pass));
+}
+
+pub(super) fn dialog_key(layer: egui::LayerId) -> egui::Id {
+    layer.id.with("dialog_shown")
 }
 
 pub(super) fn modal_key() -> egui::Id {

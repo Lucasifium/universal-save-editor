@@ -40,6 +40,7 @@ mod cli;
 mod file_browser;
 mod fmt;
 mod formats;
+mod gamepad;
 mod games;
 mod genres;
 mod game_ui;
