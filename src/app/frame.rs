@@ -288,6 +288,7 @@ impl App {
         self.stale_dialog(ctx);
         self.quick_restore_dialog(ctx);
         self.prefs_window(ctx);
+        self.colors_window(ctx);
         self.help_window(ctx);
         self.browser_window(ctx);
         #[cfg(target_arch = "wasm32")]
@@ -333,6 +334,7 @@ impl App {
             ctx.send_viewport_cmd(egui::ViewportCommand::Close);
         }
         theme::focus_ring(ctx);
+        crate::own_colors::paint_corners(ctx);
         self.text_field_active = ctx.output(|o| o.ime.is_some());
         // A save started late in this frame (from a dialog): its box and outcome need frames.
         if self.saving.is_some() {

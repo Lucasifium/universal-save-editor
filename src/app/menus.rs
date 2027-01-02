@@ -237,6 +237,10 @@ impl App {
                 ui.separator();
                 ui.label(tr("Theme:"));
                 changed |= self.theme_choice(ui);
+                if ui.button(tr("Colours\u{2026}")).clicked() {
+                    ui.close_menu();
+                    self.colors_open = true;
+                }
                 ui.separator();
                 ui.weak(crate::platform::keys(tr("Zoom: Ctrl + / Ctrl \u{2212} / Ctrl 0")));
                 ui.separator();

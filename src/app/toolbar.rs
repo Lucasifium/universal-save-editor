@@ -85,7 +85,7 @@ impl App {
     pub(super) fn save_button(&mut self, ui: &mut egui::Ui) {
         let label = self.save_label();
         let save_btn = if self.dirty {
-            egui::Button::new(widgets::icon_text_colored(ui, icon::SAVE, &label, theme::ON_ACCENT)).fill(theme::ACCENT)
+            egui::Button::new(widgets::icon_text_colored(ui, icon::SAVE, &label, theme::on_accent())).fill(theme::accent())
         } else {
             egui::Button::new(widgets::icon_text(ui, icon::SAVE, &label))
         };
@@ -367,7 +367,7 @@ impl App {
         let hover = if named.is_some() { trf("Detected format: {0} ({1})", &[&kind, &described]) } else { trf("Detected format: {0}", &[&described]) };
         let (chip_text, color) = match open_as::chosen_label(doc.opts.read_as) {
             Some(l) => (l.to_string(), theme::WARN),
-            None => (chip_text, theme::ACCENT),
+            None => (chip_text, theme::accent()),
         };
         add(chip_text, color, format!("{hover}\n{}", tr("Click to open it another way (Open as).")), ChipDoes::OpenAs);
         if doc.layers.iter().any(|l| matches!(l, Layer::RenpyZip { signed: true, .. } | Layer::RenpyPersistent { signed: true })) {
@@ -382,7 +382,7 @@ impl App {
         }
         if let Some(c) = crate::cloud::service_for(&doc.path) {
             let hover = trf("This save is in a folder that {0} syncs. Quit the game before saving, and if {0} asks which copy to keep afterwards, choose the local one.", &[&c]);
-            add(trf("Cloud sync: {0}", &[&c]), theme::ACCENT, hover, ChipDoes::Nothing);
+            add(trf("Cloud sync: {0}", &[&c]), theme::accent(), hover, ChipDoes::Nothing);
         }
         if names::rpgmaker_root(&doc.content).is_some() {
             match &doc.names.source {

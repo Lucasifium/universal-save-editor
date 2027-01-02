@@ -86923,3 +86923,89 @@ Unlock all {0}
 
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = Der Editor konnte nicht gestartet werden, weil dieser Computer keine funktionierende OpenGL-2.0-Grafik hat. Das passiert in virtuellen Maschinen, in Remotedesktop-Sitzungen und auf PCs ohne Grafiktreiber. Installiere den Treiber des Grafikkartenherstellers oder nutze stattdessen die Browserversion unter universalsaveeditor.com/app.
+
+# src/app/colors.rs
+
+Slate
+= Schiefer
+
+Warm grey
+= Warmes Grau
+
+Navy and gold
+= Marineblau und Gold
+
+Classic blue
+= Klassisches Blau
+
+Ocean
+= Ozean
+
+Burgundy
+= Burgunder
+
+Plum
+= Pflaume
+
+Top left
+= Oben links
+
+Top right
+= Oben rechts
+
+Bottom left
+= Unten links
+
+Bottom right
+= Unten rechts
+
+Pick the colours you like best:
+= Wähle die Farben, die dir am besten gefallen:
+
+Make your own…
+= Eigene Farben…
+
+Set the colours of windows, buttons and titles yourself
+= Lege die Farben von Fenstern, Schaltflächen und Titeln selbst fest
+
+Colours
+= Farben
+
+Colours…
+= Farben…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= Hoher Kontrast hat eigene Fensterfarben. Wähle ein anderes Design, um deine festzulegen.
+
+Window colour
+= Fensterfarbe
+
+Pick a corner, then move the sliders
+= Wähle eine Ecke und bewege dann die Regler
+
+Highlight
+= Akzent
+
+Main buttons, headings and the selected tab
+= Wichtige Schaltflächen, Überschriften und der gewählte Tab
+
+Titles
+= Titel
+
+The name and the line at the top of a game's editor
+= Der Name und die Linie oben im Editor eines Spiels
+
+Use in all corners
+= Für alle Ecken verwenden
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= Fenster bleiben dunkel genug für hellen oder hell genug für dunklen Text, damit alles lesbar ist.
+
+Title colour
+= Titelfarbe
+
+Each game has its own
+= Jedes Spiel hat seine eigene
+
+The same for every game
+= Für jedes Spiel dieselbe

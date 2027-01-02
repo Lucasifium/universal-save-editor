@@ -39,6 +39,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 - Opens several saves in tabs, and copies values from one to another.
 - Runs from the command line for scripts and batch edits.
 - Reads saves from common game engines, among them RPG Maker, Ren'Py, Unity, Unreal Engine, Godot, GameMaker, KiriKiri, Twine, TyranoScript and Naninovel.
+- Lets you choose its colours, from ready-made looks to your own windows, buttons and titles.
 - Comes in 13 languages: English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean and Chinese (simplified and traditional).
 
 More detail is in the [reference](help/reference.md).

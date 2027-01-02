@@ -260,7 +260,7 @@ impl App {
             ui.add_space(6.0);
             ui.horizontal(|ui| {
                 let ok = !ps.preset.name.trim().is_empty();
-                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Save preset")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
+                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Save preset")).color(theme::on_accent())).fill(theme::accent())).clicked() {
                     choice = Some(true);
                 }
                 if ui.button(tr("Cancel")).clicked() {
@@ -403,7 +403,7 @@ impl App {
             ui.add_space(6.0);
             ui.horizontal(|ui| {
                 let ok = chosen.is_some() && !nothing && self.doc.is_some();
-                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Apply")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
+                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Apply")).color(theme::on_accent())).fill(theme::accent())).clicked() {
                     apply = chosen.cloned();
                 }
                 if ui.button(tr("Open a preset file\u{2026}")).clicked() {
@@ -629,7 +629,7 @@ impl App {
             crate::widgets::checkbox(ui, &mut sn.replace, tr("Replace a template with the same name"));
             ui.add_space(6.0);
             ui.horizontal(|ui| {
-                if ui.add(egui::Button::new(RichText::new(tr("Make template")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
+                if ui.add(egui::Button::new(RichText::new(tr("Make template")).color(theme::on_accent())).fill(theme::accent())).clicked() {
                     choice = Some(true);
                 }
                 if ui.button(tr("Cancel")).clicked() {
@@ -734,7 +734,7 @@ impl App {
                 let current = n == step;
                 ui.horizontal_top(|ui| {
                     let badge = RichText::new(format!(" {n} ")).monospace();
-                    let badge = if current { badge.color(theme::ON_ACCENT).background_color(theme::ACCENT) } else { badge.weak() };
+                    let badge = if current { badge.color(theme::on_accent()).background_color(theme::accent()) } else { badge.weak() };
                     ui.label(badge);
                     ui.vertical(|ui| {
                         if current {

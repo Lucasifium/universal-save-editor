@@ -86923,3 +86923,89 @@ Unlock all {0}
 
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = Edytor nie mógł się uruchomić, ponieważ ten komputer nie ma działającej grafiki OpenGL 2.0. Tak bywa w maszynach wirtualnych, w sesjach pulpitu zdalnego i na komputerach bez sterownika karty graficznej. Zainstaluj sterownik od producenta karty graficznej albo użyj wersji przeglądarkowej na universalsaveeditor.com/app.
+
+# src/app/colors.rs
+
+Slate
+= Łupek
+
+Warm grey
+= Ciepła szarość
+
+Navy and gold
+= Granat i złoto
+
+Classic blue
+= Klasyczny niebieski
+
+Ocean
+= Ocean
+
+Burgundy
+= Burgund
+
+Plum
+= Śliwka
+
+Top left
+= Lewy górny róg
+
+Top right
+= Prawy górny róg
+
+Bottom left
+= Lewy dolny róg
+
+Bottom right
+= Prawy dolny róg
+
+Pick the colours you like best:
+= Wybierz kolory, które lubisz najbardziej:
+
+Make your own…
+= Ustaw własne…
+
+Set the colours of windows, buttons and titles yourself
+= Ustaw samodzielnie kolory okien, przycisków i tytułów
+
+Colours
+= Kolory
+
+Colours…
+= Kolory…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= Wysoki kontrast ma własne kolory okien. Wybierz inny motyw, aby ustawić swoje.
+
+Window colour
+= Kolor okien
+
+Pick a corner, then move the sliders
+= Wybierz róg, a potem przesuń suwaki
+
+Highlight
+= Wyróżnienie
+
+Main buttons, headings and the selected tab
+= Główne przyciski, nagłówki i wybrana karta
+
+Titles
+= Tytuły
+
+The name and the line at the top of a game's editor
+= Nazwa i linia u góry edytora gry
+
+Use in all corners
+= Użyj we wszystkich rogach
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= Okna pozostają dość ciemne dla jasnego tekstu albo dość jasne dla ciemnego, więc wszystko da się przeczytać.
+
+Title colour
+= Kolor tytułów
+
+Each game has its own
+= Każda gra ma własny
+
+The same for every game
+= Taki sam dla każdej gry

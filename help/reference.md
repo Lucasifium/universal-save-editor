@@ -508,12 +508,20 @@ compression, encryption and checksums.
 
 ## Preferences
 
-*Edit › Preferences* has the theme (dark, light, high contrast, or the same as the system), zoom, *Review changes before saving*, how many
+*Edit › Preferences* has the theme (dark, light, high contrast, or the same as the system), the colours, zoom, *Review changes before saving*, how many
 automatic backups to keep per save and where backups go. *Help* has the keyboard shortcuts, the
 supported games, the website, *Report a problem* and *Request a game* (open a form on GitHub with the
 version and system filled in; your save is never sent), *Something wrong with this editor?* while a
 game's dedicated editor is open (the same form with the game's name and the version, also in the
 status bar), licences and *About* with the version.
+
+**Colours:** the start page shows eight ready-made looks, and *Make your own…* (also *View ›
+Colours…*) opens the Colours window. Pick a corner of the small window in it and move the red, green
+and blue sliders: every window and card blends between its four corners. The highlight (main buttons,
+headings, the selected tab) has a colour too, and titles are either in each game's own colour or in
+one colour for every game. Windows stay dark enough for light text, or light enough for dark text in
+the light theme, so a colour may be drawn a little darker or lighter than you set it. High contrast
+keeps its own colours. *Back to the default* returns to navy and gold.
 
 On the first start, once the update question is answered, the start page points out three things
 with a numbered mark: *Find my game's saves*, the backup taken before every save, and *Backups ›
@@ -523,7 +531,7 @@ Tried an edit and loaded the save in the game? [Tell us whether it worked](https
 (no save is sent). Every game page on the website has the same link, and games reported to work in the
 game itself are marked *Confirmed in game*.
 
-Both themes meet contrast guidelines for text and control outlines, everything can be reached with
+The themes meet contrast guidelines for text and control outlines, everything can be reached with
 the keyboard (a focus ring shows where Tab is), and buttons and boxes have names for screen readers.
 
 **New-version alert (optional):** *Edit › Preferences › Tell me when a new version is out* makes the program ask GitHub for the newest release when it starts and show a dismissible banner with a download link when there is one. The first time you start the program it asks once whether to turn this on (Yes is the default); the answer is remembered across versions, and you can change it in Preferences, so the program can stay fully offline. The only thing sent is the request for the project's public "latest release" page (no save, game or personal data); with no connection it does nothing. *Help › Check for a new version* does the same once, on demand. Not in the browser or Android versions.

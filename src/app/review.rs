@@ -393,7 +393,7 @@ impl App {
                 } else {
                     tr("Save")
                 };
-                let first = ui.add(egui::Button::new(RichText::new(label).color(theme::ON_ACCENT)).fill(theme::ACCENT));
+                let first = ui.add(egui::Button::new(RichText::new(label).color(theme::on_accent())).fill(theme::accent()));
                 if first.clicked() {
                     choice = Some(0);
                 }

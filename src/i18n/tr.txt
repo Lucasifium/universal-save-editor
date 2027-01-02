@@ -86923,3 +86923,89 @@ Unlock all {0}
 
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = Bu bilgisayarda çalışan bir OpenGL 2.0 grafiği olmadığı için düzenleyici başlatılamadı. Bu durum sanal makinelerde, uzak masaüstü oturumlarında ve grafik sürücüsü olmayan bilgisayarlarda görülür. Ekran kartının üreticisinin sürücüsünü yükle ya da bunun yerine universalsaveeditor.com/app adresindeki tarayıcı sürümünü kullan.
+
+# src/app/colors.rs
+
+Slate
+= Arduvaz
+
+Warm grey
+= Sıcak gri
+
+Navy and gold
+= Lacivert ve altın
+
+Classic blue
+= Klasik mavi
+
+Ocean
+= Okyanus
+
+Burgundy
+= Bordo
+
+Plum
+= Mürdüm
+
+Top left
+= Sol üst
+
+Top right
+= Sağ üst
+
+Bottom left
+= Sol alt
+
+Bottom right
+= Sağ alt
+
+Pick the colours you like best:
+= En sevdiğin renkleri seç:
+
+Make your own…
+= Kendin ayarla…
+
+Set the colours of windows, buttons and titles yourself
+= Pencere, düğme ve başlık renklerini kendin belirle
+
+Colours
+= Renkler
+
+Colours…
+= Renkler…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= Yüksek karşıtlığın kendi pencere renkleri var. Kendi renklerini seçmek için başka bir tema seç.
+
+Window colour
+= Pencere rengi
+
+Pick a corner, then move the sliders
+= Bir köşe seç, sonra kaydırıcıları oynat
+
+Highlight
+= Vurgu
+
+Main buttons, headings and the selected tab
+= Ana düğmeler, başlıklar ve seçili sekme
+
+Titles
+= Başlıklar
+
+The name and the line at the top of a game's editor
+= Bir oyunun düzenleyicisinin üstündeki ad ve çizgi
+
+Use in all corners
+= Tüm köşelerde kullan
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= Her şey okunabilsin diye pencereler açık renkli yazı için yeterince koyu, koyu renkli yazı için yeterince açık kalır.
+
+Title colour
+= Başlık rengi
+
+Each game has its own
+= Her oyunun kendi rengi var
+
+The same for every game
+= Her oyun için aynı

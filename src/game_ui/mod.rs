@@ -222,7 +222,7 @@ pub fn find_mark(ui: &Ui, rect: egui::Rect, text: &str) {
         (d.get_temp::<usize>(egui::Id::new(FIND_TARGET)).unwrap_or(0), seen)
     });
     let current = index == target;
-    let color = if current { theme::fg(ui, theme::MODIFIED) } else { theme::fg(ui, theme::ACCENT) };
+    let color = if current { theme::fg(ui, theme::MODIFIED) } else { theme::fg(ui, theme::accent()) };
     ui.painter().rect_stroke(rect.expand(2.0), 0.0, egui::Stroke::new(if current { 2.0_f32 } else { 1.0 }, color));
     if current {
         // Scroll once per search / Next press, not on every frame.

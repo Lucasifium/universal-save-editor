@@ -94,7 +94,7 @@ impl App {
             ui.add_space(8.0);
             ui.horizontal(|ui| {
                 let ok = !x.folders.is_empty() && name_ok.is_ok() && (!exists || x.replace);
-                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Copy")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
+                if ui.add_enabled(ok, egui::Button::new(RichText::new(tr("Copy")).color(theme::on_accent())).fill(theme::accent())).clicked() {
                     choice = Some(true);
                 }
                 if safe_choice(ui.button(tr("Cancel"))).clicked() {

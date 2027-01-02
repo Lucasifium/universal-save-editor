@@ -498,7 +498,7 @@ fn the_window_and_its_dialogs_have_enough_contrast() {
     let (w, h) = (1200.0, 900.0);
     let mut bad = vec![];
     for (look, least) in [(theme::Look::Dark, 4.5), (theme::Look::Light, 4.5), (theme::Look::Contrast, 7.0)] {
-        let cmds = [None, Some(Cmd::Preferences), Some(Cmd::SaveManager), Some(Cmd::BackupSpace), Some(Cmd::Shortcuts), Some(Cmd::SupportedGames), Some(Cmd::About), Some(Cmd::Licences), Some(Cmd::Compare), Some(Cmd::FindSaves), Some(Cmd::Report), Some(Cmd::RequestGame), Some(Cmd::Questions), Some(Cmd::ChangesPanel)];
+        let cmds = [None, Some(Cmd::Preferences), Some(Cmd::Colors), Some(Cmd::SaveManager), Some(Cmd::BackupSpace), Some(Cmd::Shortcuts), Some(Cmd::SupportedGames), Some(Cmd::About), Some(Cmd::Licences), Some(Cmd::Compare), Some(Cmd::FindSaves), Some(Cmd::Report), Some(Cmd::RequestGame), Some(Cmd::Questions), Some(Cmd::ChangesPanel)];
         for open in [false, true] {
             for cmd in cmds {
                 let ctx = egui::Context::default();

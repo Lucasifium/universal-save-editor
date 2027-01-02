@@ -86922,3 +86922,89 @@ Unlock all {0}
 
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = 编辑器无法启动，因为这台电脑没有可用的 OpenGL 2.0 图形支持。虚拟机、远程桌面会话以及没有安装显卡驱动的电脑上会出现这种情况。请安装显卡厂商提供的驱动，或改用 universalsaveeditor.com/app 的浏览器版本。
+
+# src/app/colors.rs
+
+Slate
+= 石板灰
+
+Warm grey
+= 暖灰
+
+Navy and gold
+= 藏青与金
+
+Classic blue
+= 经典蓝
+
+Ocean
+= 海洋
+
+Burgundy
+= 酒红
+
+Plum
+= 梅紫
+
+Top left
+= 左上
+
+Top right
+= 右上
+
+Bottom left
+= 左下
+
+Bottom right
+= 右下
+
+Pick the colours you like best:
+= 选择你喜欢的配色：
+
+Make your own…
+= 自定义…
+
+Set the colours of windows, buttons and titles yourself
+= 自己设置窗口、按钮和标题的颜色
+
+Colours
+= 配色
+
+Colours…
+= 配色…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= 高对比度使用自己的窗口颜色。要选择你的颜色，请换一个主题。
+
+Window colour
+= 窗口颜色
+
+Pick a corner, then move the sliders
+= 选择一个角，然后拖动滑块
+
+Highlight
+= 强调色
+
+Main buttons, headings and the selected tab
+= 主要按钮、小标题和选中的标签页
+
+Titles
+= 标题
+
+The name and the line at the top of a game's editor
+= 游戏编辑器顶部的名称和线条
+
+Use in all corners
+= 用于所有角
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= 窗口会保持足够暗以衬托浅色文字，或足够亮以衬托深色文字，让所有内容都能看清。
+
+Title colour
+= 标题颜色
+
+Each game has its own
+= 每个游戏各有颜色
+
+The same for every game
+= 所有游戏相同

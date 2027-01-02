@@ -23,6 +23,8 @@
 - The toolbar stays on one line in a small window: Save manager and Close save move into a menu, and a long file name is shortened in the middle.
 - The top of a game's editor now uses one of 12 clear colours, as a thin line and the title. Before, there were over a thousand, and the browns and olives looked muddy.
 - New High contrast theme, in Preferences and the View menu.
+- Choose the colours of the editor. Eight ready-made looks are on the start page, some of them quieter than the navy one, and "Make your own" sets a colour for each corner of the windows, the buttons and the titles. Text stays readable whatever you pick.
+- Titles can have one colour for every game instead of a different one for each. The switch is in the Colours window, in the View menu.
 - "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
 - The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
 - On a touch screen, and so in the Android app, buttons, boxes and switches are big enough to tap. Numbers with a known limit have a Max button, a tap on a value's name shows its notes, and holding a value opens its menu.

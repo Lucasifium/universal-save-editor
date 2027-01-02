@@ -274,6 +274,7 @@ impl App {
         let mut changed = false;
         let mut pick_dir = false;
         let mut open_space = false;
+        let mut open_colors = false;
         let opened = crate::widgets::just_opened(ctx, "preferences");
         let shown = egui::Window::new(super::modal::fitted_title(ctx, tr("Preferences")))
             .open(&mut open)
@@ -323,6 +324,9 @@ impl App {
                         ui.label(tr("Theme:"));
                         changed |= self.theme_choice(ui);
                     });
+                    if ui.button(tr("Colours\u{2026}")).clicked() {
+                        open_colors = true;
+                    }
                     ui.horizontal_wrapped(|ui| {
                         ui.label(tr("Zoom:"));
                         let mut z = ui.ctx().zoom_factor();
@@ -435,6 +439,10 @@ impl App {
         }
         if pick_dir {
             self.ask(Ask::BackupDir, self.settings.backup_dir.clone(), None);
+        }
+        if open_colors {
+            self.prefs_open = false;
+            self.colors_open = true;
         }
         if open_space {
             self.open_backup_space();

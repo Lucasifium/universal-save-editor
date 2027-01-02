@@ -379,7 +379,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                     *picked = Some(i);
                                 }
                                 if let Some(l) = level {
-                                    let color = if l == crate::games::Level::Hex { theme::WARN } else { theme::ACCENT };
+                                    let color = if l == crate::games::Level::Hex { theme::WARN } else { theme::accent() };
                                     App::chip(ui, l.label(), color).on_hover_text(l.hint());
                                 }
                             });

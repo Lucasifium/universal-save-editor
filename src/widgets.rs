@@ -186,7 +186,7 @@ pub fn toggle_named(ui: &mut Ui, on: &mut bool, name: &str) -> Response {
         // Off: the button grey, with the edge and grey knob below so it shows in both themes.
         let off_fill = ui.visuals().widgets.inactive.bg_fill;
         let mix = |a: u8, b: u8| (a as f32 + (b as f32 - a as f32) * t).round() as u8;
-        let on_fill = theme::fg(ui, theme::ACCENT);
+        let on_fill = theme::fg(ui, theme::accent());
         let fill = Color32::from_rgb(mix(off_fill.r(), on_fill.r()), mix(off_fill.g(), on_fill.g()), mix(off_fill.b(), on_fill.b()));
         ui.painter().rect_filled(rect, radius, fill);
         // Off, the track gets an edge and a grey knob so the switch stands out from the panel.
@@ -1163,11 +1163,11 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                     let pad = ui.spacing().button_padding.y;
                     ui.spacing_mut().button_padding.y = 0.0;
                     let tip = &crate::platform::keys(tr("Decrease by 1 (Shift: 10, Ctrl: 100)"));
-                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("\u{2212}").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
+                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("\u{2212}").color(theme::fg(ui, theme::accent())))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_sub(step))));
                     }
                     let tip = &crate::platform::keys(tr("Increase by 1 (Shift: 10, Ctrl: 100)"));
-                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("+").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
+                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("+").color(theme::fg(ui, theme::accent())))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_add(step))));
                     }
                     ui.spacing_mut().button_padding.y = pad;
@@ -1597,6 +1597,8 @@ pub fn sticky_headers(ui: &mut Ui, key: &str, area: egui::Rect) {
     let edge = ui.visuals().clip_rect_margin;
     let band = egui::Rect::from_min_max(area.left_top() - egui::vec2(edge, edge), egui::pos2(area.right() + edge, area.top() + tall + 6.0));
     let painter = ui.painter_at(band);
+    // Opaque under the stripe, which windows with a blend of colours show through.
+    painter.add(crate::own_colors::corner_mesh(band, &[ui.visuals().window_fill; 4]));
     painter.rect_filled(band, 0.0, ui.visuals().faint_bg_color);
     painter.line_segment([band.left_bottom(), band.right_bottom()], egui::Stroke::new(1.0_f32, ui.visuals().widgets.noninteractive.bg_stroke.color));
     let color = ui.visuals().strong_text_color();
