@@ -23121,6 +23121,9 @@ Time alive
 Time in runs (seconds)
 = Turlardaki süre (saniye)
 
+Time in runs
+= Turlardaki süre
+
 Time in the game (seconds)
 = Oyundaki süre (saniye)
 

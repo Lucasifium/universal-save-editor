@@ -23121,6 +23121,9 @@ Time alive
 Time in runs (seconds)
 = Zeit in Durchläufen (Sekunden)
 
+Time in runs
+= Zeit in Durchläufen
+
 Time in the game (seconds)
 = Zeit im Spiel (Sekunden)
 

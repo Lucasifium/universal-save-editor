@@ -945,9 +945,9 @@ fn add_body(ui: &mut Ui, cx: &GameCtx, sys: &str, items: &[Item]) -> Option<Item
             }
         }
         ui.label(tr("Size"));
-        crate::widgets::drag(ui, egui::DragValue::new(&mut f.size).range(1..=50));
+        crate::number_input::drag(ui, crate::number_input::drag_value(&mut f.size).range(1..=50));
         ui.label(tr("Orbit"));
-        crate::widgets::drag(ui, egui::DragValue::new(&mut f.orbit).range(1.0..=1000.0).speed(1.0)).on_hover_text(tr("How far from the star, or from the planet for a moon"));
+        crate::number_input::drag(ui, crate::number_input::drag_value(&mut f.orbit).range(1.0..=1000.0).speed(1.0)).on_hover_text(tr("How far from the star, or from the planet for a moon"));
         ui.label(tr("Around"));
         let names: Vec<String> = around.iter().map(|a| a.1.clone()).collect();
         let cur = around.iter().position(|a| a.0 == f.parent).unwrap_or(0);

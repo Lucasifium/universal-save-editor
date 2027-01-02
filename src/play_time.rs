@@ -6,10 +6,11 @@ use std::cell::RefCell;
 use std::collections::HashMap;
 
 /// The captions a play time goes by when its unit follows in brackets ("Play time (seconds)").
-const NAMES: [&str; 7] = ["Play time", "Playtime", "Playing time", "Time played", "Game time", "Time in game", "Time alive"];
+const NAMES: [&str; 11] =
+    ["Play time", "Playtime", "Playing time", "Time played", "Game time", "Time in game", "Time in the game", "Time logged in", "Time in runs", "Run time", "Time alive"];
 
 /// Captions that name their unit in words.
-const WORDED: [(&str, f64); 10] = [
+const WORDED: [(&str, f64); 12] = [
     ("Play time hours", 3600.0),
     ("Play time minutes", 60.0),
     ("Play time seconds", 1.0),
@@ -17,6 +18,8 @@ const WORDED: [(&str, f64); 10] = [
     ("Hours used", 3600.0),
     ("Minutes played", 60.0),
     ("Seconds played", 1.0),
+    ("Seconds alive", 1.0),
+    ("Seconds survived", 1.0),
     ("Playing time: hours", 3600.0),
     ("Playing time: minutes", 60.0),
     ("Playing time: seconds", 1.0),
@@ -48,8 +51,10 @@ pub fn unit(label: &str) -> Option<f64> {
 /// The caption a play time is shown under, without the unit the save counts in.
 /// A time named after something else, such as a level, keeps its name.
 pub fn caption(label: &str) -> &str {
-    if label.starts_with("Time alive") {
+    if ["Time alive", "Seconds alive", "Seconds survived"].iter().any(|n| label.starts_with(n)) {
         crate::i18n::tx("Time alive")
+    } else if label.starts_with("Time in runs") || label.starts_with("Run time") {
+        crate::i18n::tx("Time in runs")
     } else if unit(label).is_some() || NAMES.contains(&label) {
         "Play time"
     } else {

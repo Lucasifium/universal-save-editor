@@ -72,8 +72,8 @@ fn table(ui: &mut Ui, cx: &mut GameCtx, id: &str, hint: &str, first: &str, rows:
                         };
                         let whole = cx.get(&p).is_some_and(|v| !v.is_f64());
                         let mut v = have;
-                        let drag = egui::DragValue::new(&mut v).range(0.0..=*most as f64).clamp_existing_to_range(false).max_decimals(0).speed(0.3);
-                        let r = crate::widgets::drag_sized(ui, [64.0, ui.spacing().interact_size.y], drag);
+                        let drag = crate::number_input::drag_value(&mut v).range(0.0..=*most as f64).clamp_existing_to_range(false).max_decimals(0).speed(0.3);
+                        let r = crate::number_input::drag_sized(ui, [64.0, ui.spacing().interact_size.y], drag);
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{name}, {what}")));
                         if v != have && !super::only_left(&r, have, v, *most as f64, 0) {
                             cx.set(&p, if whole { json!(v.round() as i64) } else { json!(v.round()) });

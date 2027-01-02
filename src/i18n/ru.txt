@@ -23121,6 +23121,9 @@ Time alive
 Time in runs (seconds)
 = Время в забегах (секунды)
 
+Time in runs
+= Время в забегах
+
 Time in the game (seconds)
 = Время в игре (секунды)
 

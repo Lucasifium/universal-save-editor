@@ -303,15 +303,15 @@ pub fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
         let gas_or_vac = om::element(v.element).map(|e| e.state);
         if (v.tool == Tool::Paint && gas_or_vac != Some(State::Vacuum)) || v.tool == Tool::Mass {
             ui.label(tr("Mass:"));
-            crate::widgets::drag(ui, egui::DragValue::new(&mut v.mass).range(0.001..=om::MAX_MASS).speed(1.0).suffix(" kg"));
+            crate::number_input::drag(ui, crate::number_input::drag_value(&mut v.mass).range(0.001..=om::MAX_MASS).speed(1.0).suffix(" kg"));
         }
         if (v.tool == Tool::Paint && gas_or_vac != Some(State::Vacuum)) || v.tool == Tool::Heat {
             ui.label(tr("Temperature:"));
-            crate::widgets::drag(ui, egui::DragValue::new(&mut v.temp_c).range(-273.0..=om::MAX_TEMP - KELVIN).speed(0.5).suffix(" \u{00B0}C"));
+            crate::number_input::drag(ui, crate::number_input::drag_value(&mut v.temp_c).range(-273.0..=om::MAX_TEMP - KELVIN).speed(0.5).suffix(" \u{00B0}C"));
         }
         if painting {
             ui.label(tr("Brush:"));
-            crate::widgets::drag(ui, egui::DragValue::new(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("cells"))));
+            crate::number_input::drag(ui, crate::number_input::drag_value(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("cells"))));
             crate::widgets::checkbox(ui, &mut v.neutronium, crate::i18n::tr("Also change Neutronium"));
         }
     });

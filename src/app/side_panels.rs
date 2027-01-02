@@ -159,9 +159,9 @@ impl App {
                                 egui::CollapsingHeader::new(tr("Show values")).id_salt(("change_group", gid)).show(ui, |ui| {
                                     for p in list.iter().take(CHANGES_SHOWN) {
                                         let (name, old, new) = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, p)).flatten().unwrap_or_else(|| {
-                                            let name = names.get(p.as_str()).map(|n| n.0.clone()).or_else(|| self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(self.tab == Tab::Game, self.model.rows[i].name()))).unwrap_or_else(|| (*p).clone());
-                                            let old = bv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
-                                            let new = cv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
+                                            let named = names.get(p.as_str());
+                                            let name = named.map(|n| n.name.clone()).or_else(|| self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(self.tab == Tab::Game, self.model.rows[i].name()))).unwrap_or_else(|| (*p).clone());
+                                            let (old, new) = review::change_values(&d.path, named, p, bv, cv);
                                             (name, old, new)
                                         });
                                         ui.horizontal_wrapped(|ui| {
@@ -188,7 +188,7 @@ impl App {
                                 let named = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, ptr)).flatten();
                                 let (name, context) = match (&named, self.model.by_ptr.get(ptr.as_str())) {
                                     (Some((at, _, _)), _) => (at.clone(), String::new()),
-                                    (None, Some(&i)) => names.get(ptr.as_str()).cloned().unwrap_or_else(|| (review::value_name(self.tab == Tab::Game, self.model.rows[i].name()), self.model.context(i))),
+                                    (None, Some(&i)) => names.get(ptr.as_str()).map(|n| (n.name.clone(), n.context.clone())).unwrap_or_else(|| (review::value_name(self.tab == Tab::Game, self.model.rows[i].name()), self.model.context(i))),
                                     (None, None) => (ptr.clone(), String::new()),
                                 };
                                 if crate::touch::link(ui, RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {
@@ -199,7 +199,7 @@ impl App {
                                 }
                                 let (old, new) = match named {
                                     Some((_, o, n)) => (o, n),
-                                    None => (bv.pointer(ptr).map(|v| widgets::shown_at(ptr, v)).unwrap_or_else(|| tr("(none)").into()), cv.pointer(ptr).map(|v| widgets::shown_at(ptr, v)).unwrap_or_else(|| tr("(none)").into())),
+                                    None => review::change_values(&d.path, names.get(ptr.as_str()), ptr, bv, cv),
                                 };
                                 ui.horizontal_wrapped(|ui| {
                                     ui.label(RichText::new(old).weak().strikethrough());
@@ -306,7 +306,7 @@ impl App {
                                     let Some(b) = data.get(o..o + 4) else { continue };
                                     let mut v = u32::from_le_bytes(b.try_into().unwrap());
                                     ui.label(label);
-                                    if crate::widgets::drag(ui, egui::DragValue::new(&mut v).range(0..=99_999_999)).changed() {
+                                    if crate::number_input::drag(ui, crate::number_input::drag_value(&mut v).range(0..=99_999_999)).changed() {
                                         byte_edit = Some((o, v.to_le_bytes().to_vec()));
                                         status = Some(Ok(trf("Set {0} to {1}", &[&label, &v])));
                                     }

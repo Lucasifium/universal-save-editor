@@ -448,7 +448,7 @@ fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
         }
         if painting {
             ui.label(tr("Brush:"));
-            crate::widgets::drag(ui, egui::DragValue::new(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("tiles"))));
+            crate::number_input::drag(ui, crate::number_input::drag_value(&mut v.size).range(1..=32).suffix(format!(" {}", crate::i18n::tr("tiles"))));
         }
         if ui.button(tr("Fit")).clicked() {
             v.zoom = 0.0;

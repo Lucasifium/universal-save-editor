@@ -141,7 +141,7 @@ fn bag(ui: &mut Ui, cx: &mut GameCtx) {
                             cx.label_as_is(ui, k.2, &p);
                             let was = cx.int(&p).unwrap_or(0);
                             let mut now = was;
-                            let r = ui.push_id(n, |ui| crate::widgets::drag_sized(ui, size, egui::DragValue::new(&mut now).range(1..=MOST).clamp_existing_to_range(false).speed(0.2))).inner;
+                            let r = ui.push_id(n, |ui| crate::number_input::drag_sized(ui, size, crate::number_input::drag_value(&mut now).range(1..=MOST).clamp_existing_to_range(false).speed(0.2))).inner;
                             r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {counted}", k.2)));
                             if now != was && !super::only_left(&r, was as f64, now as f64, MOST as f64, 0) {
                                 cx.set(&p, json!(now));

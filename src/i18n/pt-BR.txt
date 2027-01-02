@@ -23163,6 +23163,9 @@ Time alive
 Time in runs (seconds)
 = Tempo em runs (segundos)
 
+Time in runs
+= Tempo em runs
+
 Time in the game (seconds)
 = Tempo no jogo (segundos)
 

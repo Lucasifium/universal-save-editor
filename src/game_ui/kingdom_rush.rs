@@ -70,7 +70,7 @@ fn heroes(cx: &GameCtx) -> Vec<Hero> {
 fn number(ui: &mut Ui, cx: &mut GameCtx, at: &str, name: &str, most: i64) {
     let Some(have) = cx.int(at) else { return };
     let mut n = have;
-    let drag = egui::DragValue::new(&mut n).range(0..=most).clamp_existing_to_range(false).speed(0.05);
+    let drag = crate::number_input::drag_value(&mut n).range(0..=most).clamp_existing_to_range(false).speed(0.05);
     let r = ui.add_enabled_ui(cx.can_edit(at), |ui| drag_sized(ui, [44.0, ui.spacing().interact_size.y], drag)).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if n != have && !super::only_left(&r, have as f64, n as f64, most as f64, 0) {

@@ -23124,6 +23124,9 @@ Time alive
 Time in runs (seconds)
 = ランでの時間(秒)
 
+Time in runs
+= ランでの時間
+
 Time in the game (seconds)
 = ゲーム内時間(秒)
 

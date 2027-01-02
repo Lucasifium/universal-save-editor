@@ -23118,6 +23118,9 @@ Time alive
 Time in runs (seconds)
 = 플레이 중 시간 (초)
 
+Time in runs
+= 플레이 중 시간
+
 Time in the game (seconds)
 = 게임 내 시간 (초)
 

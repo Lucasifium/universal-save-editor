@@ -117,7 +117,7 @@ fn with_count(now: &Value, n: i64) -> Value {
 /// A number box of one width, so the columns line up.
 fn drag_box(ui: &mut Ui, on: bool, p: &str, drag: egui::DragValue) -> egui::Response {
     let size = egui::vec2(78.0, ui.spacing().interact_size.y);
-    ui.push_id(p, |ui| ui.add_enabled_ui(on, |ui| crate::widgets::drag_sized(ui, size, drag)).inner).inner
+    ui.push_id(p, |ui| ui.add_enabled_ui(on, |ui| crate::number_input::drag_sized(ui, size, drag)).inner).inner
 }
 
 fn number(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str, range: std::ops::RangeInclusive<f64>) {
@@ -132,7 +132,7 @@ fn number(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str, range: std::ops::R
         note_edited(ui);
     }
     let mut v = was;
-    let drag = egui::DragValue::new(&mut v).range(range).clamp_existing_to_range(false).speed(if whole { 0.1 } else { 0.05 }).max_decimals(if whole { 0 } else { 2 });
+    let drag = crate::number_input::drag_value(&mut v).range(range).clamp_existing_to_range(false).speed(if whole { 0.1 } else { 0.05 }).max_decimals(if whole { 0 } else { 2 });
     let r = drag_box(ui, cx.can_edit(p), p, drag);
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, name));
     if r.changed() && v != was {
@@ -157,7 +157,7 @@ fn goods(ui: &mut Ui, cx: &mut GameCtx, title: &str, id: &str, list: Vec<Stack>)
                     for s in &rows[range] {
                         cx.label_as_is(ui, &s.name, &s.ptr);
                         let mut n = s.count;
-                        let r = drag_box(ui, cx.can_edit(&s.ptr), &s.ptr, egui::DragValue::new(&mut n).range(1..=MOST).clamp_existing_to_range(false).speed(0.5));
+                        let r = drag_box(ui, cx.can_edit(&s.ptr), &s.ptr, crate::number_input::drag_value(&mut n).range(1..=MOST).clamp_existing_to_range(false).speed(0.5));
                         r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{}, {}", s.name, tr("Count"))));
                         if n != s.count {
                             if let Some(v) = cx.get(&s.ptr).map(|v| with_count(v, n)) {
@@ -371,7 +371,7 @@ fn world(ui: &mut Ui, cx: &mut GameCtx) {
                     let name = TECHNOLOGY[i];
                     cx.label(ui, tr(name), &p);
                     let mut n = now[i];
-                    let r = drag_box(ui, cx.can_edit(&p), &format!("{p}/{i}"), egui::DragValue::new(&mut n).range(0..=MOST).clamp_existing_to_range(false).speed(10.0));
+                    let r = drag_box(ui, cx.can_edit(&p), &format!("{p}/{i}"), crate::number_input::drag_value(&mut n).range(0..=MOST).clamp_existing_to_range(false).speed(10.0));
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
                     if n != now[i] {
                         let mut all = now.clone();

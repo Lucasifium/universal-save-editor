@@ -524,7 +524,7 @@ fn add_item(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, inv: &Value, room:
             k = names.iter().position(|x| *x == n).unwrap_or(k);
             count = list[k].3;
         }
-        crate::widgets::drag(ui, egui::DragValue::new(&mut count).range(1..=list[k].3));
+        crate::number_input::drag(ui, crate::number_input::drag_value(&mut count).range(1..=list[k].3));
         add = ui
             .add_enabled(room, egui::Button::new(tr("Add")))
             .on_hover_text(tr("Puts a new stack in the first empty slot of this inventory."))
