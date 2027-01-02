@@ -4783,6 +4783,8 @@ dependencies = [
  "md-5",
  "muda",
  "num-bigint",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
  "pack",
  "reader",
  "rfd",

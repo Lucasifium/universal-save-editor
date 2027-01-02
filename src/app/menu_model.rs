@@ -151,7 +151,7 @@ impl App {
                 Item::Cmd(c) if IN_APP_MENU.contains(c) => {}
                 Item::Cmd(c) => out.extend(self.command_node(*c, ctx, blocked)),
                 Item::Line => line(&mut out),
-                Item::Sub(title, items) => out.push(Node::Sub { label: tr_any(title).into(), enabled: true, nodes: self.menu_nodes(items, ctx, blocked) }),
+                Item::Sub(title, items) => out.push(Node::Sub { label: tr_any(title).into(), enabled: !blocked, nodes: self.menu_nodes(items, ctx, blocked) }),
                 Item::Recent => {
                     let recent = &self.settings.recent;
                     let nodes = if recent.is_empty() {

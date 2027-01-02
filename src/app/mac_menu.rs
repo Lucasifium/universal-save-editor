@@ -35,6 +35,11 @@ pub(super) struct MacMenu {
 
 impl MacMenu {
     pub(super) fn new(ctx: &egui::Context) -> Self {
+        // Saves have tabs of their own. The system's would add "Show Tab Bar" to View and, when
+        // picked, an empty strip at the top of the window.
+        if let Some(main) = objc2::MainThreadMarker::new() {
+            objc2_app_kit::NSWindow::setAllowsAutomaticWindowTabbing(false, main);
+        }
         let (tx, picked) = mpsc::channel();
         let ctx = ctx.clone();
         MenuEvent::set_event_handler(Some(Arc::new(move |e: MenuEvent| {
