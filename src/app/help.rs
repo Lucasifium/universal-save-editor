@@ -131,65 +131,6 @@ impl App {
         }
     }
 
-    /// The Help menu.
-    pub(super) fn help_menu(&mut self, ui: &mut egui::Ui) {
-        ui.menu_button(tr("Help"), |ui| {
-            if ui.button(tr("Keyboard shortcuts")).clicked() {
-                ui.close_menu();
-                self.help = Some(Window::Shortcuts);
-            }
-            if WEB || cfg!(target_os = "android") {
-                if ui.button(tr("Supported games (website)")).clicked() {
-                    ui.close_menu();
-                    open_url(ui.ctx(), SITE);
-                }
-            } else if ui.button(tr("Supported games\u{2026}")).on_hover_text(tr("Every game in the list, with what can be edited and where its saves are")).clicked() {
-                ui.close_menu();
-                let mut gp = self.picker();
-                gp.only_found = Some(false);
-                self.game_picker = Some(gp);
-            }
-            if ui.button(tr("Website")).on_hover_text(SITE).clicked() {
-                ui.close_menu();
-                open_url(ui.ctx(), SITE);
-            }
-            ui.separator();
-            if ui.button(tr("Report a problem\u{2026}")).on_hover_text(tr("Opens a form on GitHub. The version and system are filled in; your save is not sent.")).clicked() {
-                ui.close_menu();
-                let kind = self.doc.as_ref().map(|d| friendly_kind(&d.layers, &d.content));
-                open_url(ui.ctx(), &report_url(kind.as_deref()));
-            }
-            if self.doc.as_ref().is_some_and(|d| d.game.is_some()) && ui.button(tr(EDITOR_WRONG)).on_hover_text(tr(EDITOR_WRONG_HINT)).clicked() {
-                ui.close_menu();
-                self.report_editor(ui.ctx());
-            }
-            if ui.button(tr("Request a game\u{2026}")).on_hover_text(tr("Opens a form on GitHub")).clicked() {
-                ui.close_menu();
-                open_url(ui.ctx(), &request_url());
-            }
-            if ui.button(tr("Questions and ideas\u{2026}")).on_hover_text(tr("Opens the discussions on GitHub, to ask a question or suggest an idea")).clicked() {
-                ui.close_menu();
-                open_url(ui.ctx(), DISCUSSIONS);
-            }
-            if crate::update::AVAILABLE {
-                ui.separator();
-                if ui.add_enabled(self.update_rx.is_none(), egui::Button::new(tr("Check for a new version"))).on_hover_text(tr("Asks GitHub once for the newest release. Nothing else is sent.")).clicked() {
-                    ui.close_menu();
-                    self.start_update_check(true);
-                }
-            }
-            ui.separator();
-            if ui.button(tr("Licences and credits")).clicked() {
-                ui.close_menu();
-                self.help = Some(Window::Licences);
-            }
-            if ui.button(trf("About {0}", &[&platform::DISPLAY_NAME])).clicked() {
-                ui.close_menu();
-                self.help = Some(Window::About);
-            }
-        });
-    }
-
     pub(super) fn help_window(&mut self, ctx: &egui::Context) {
         let Some(which) = self.help else { return };
         let mut open = true;

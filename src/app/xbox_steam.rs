@@ -18,23 +18,6 @@ pub struct XboxSteam {
 }
 
 impl App {
-    /// The Tools menu entry, shown for a Game Pass save of a game that also has a Steam version.
-    pub(super) fn xbox_steam_button(&mut self, ui: &mut egui::Ui) {
-        if cfg!(target_arch = "wasm32") {
-            return;
-        }
-        let Some(path) = self.doc.as_ref().map(|d| d.path.clone()) else { return };
-        let Some(src) = xbox_steam::source(&path) else { return };
-        if ui
-            .button(tr("Copy to the Steam version\u{2026}"))
-            .on_hover_text(tr("Put a copy of this Xbox app save where the game's Steam version looks for its saves. The Xbox app's save is left as it is."))
-            .clicked()
-        {
-            ui.close_menu();
-            self.start_xbox_steam(src);
-        }
-    }
-
     /// The Game Pass save open now, when it can be copied to the game's Steam version.
     pub(super) fn xbox_steam_source(&self) -> Option<Source> {
         if cfg!(target_arch = "wasm32") {

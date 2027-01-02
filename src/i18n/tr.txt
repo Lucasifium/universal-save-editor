@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = Tümünü göster
 
+Hide {0}
+= {0} uygulamasını gizle
+
+Quit {0}
+= {0} uygulamasından çık
+
+Hide others
+= Diğerlerini gizle
+
+Services
+= Servisler
+
 Show in grid — 0x{0} as {1}
 = Izgarada göster — 0x{0}, {1} olarak
 

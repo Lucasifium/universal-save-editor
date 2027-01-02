@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = Alle anzeigen
 
+Hide {0}
+= {0} ausblenden
+
+Quit {0}
+= {0} beenden
+
+Hide others
+= Andere ausblenden
+
+Services
+= Dienste
+
 Show in grid — 0x{0} as {1}
 = Im Raster zeigen — 0x{0} als {1}
 

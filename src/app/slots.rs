@@ -44,19 +44,6 @@ impl App {
         found
     }
 
-    /// The Tools menu entry (shown only for multi-slot saves).
-    pub(super) fn copy_slot_button(&mut self, ui: &mut egui::Ui) {
-        let Some((game, slots)) = self.file_slots(ui.ctx()) else { return };
-        if ui
-            .button(tr("Copy a slot to another slot\u{2026}"))
-            .on_hover_text(trf("Duplicate a {0} save slot, e.g. to try something out on the copy", &[&game]))
-            .clicked()
-        {
-            ui.close_menu();
-            self.start_copy_slot(game, slots);
-        }
-    }
-
     /// Opens the "copy a slot" dialog for the open file's slots (refused with unsaved changes).
     pub(super) fn start_copy_slot(&mut self, game: &'static str, slots: Vec<Slot>) {
         if self.dirty {

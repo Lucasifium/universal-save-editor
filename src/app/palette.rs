@@ -57,6 +57,8 @@ pub(super) enum Cmd {
     Undo,
     Redo,
     Find,
+    /// Search everything itself: in the menu and under Ctrl+K, not in its own list.
+    SearchAll,
     CopyChanges,
     Preferences,
     ShowAdvanced,
@@ -95,7 +97,7 @@ pub(super) enum Cmd {
 }
 
 /// Every command, in menu order (File, Backups, Edit, View, Tools, Help).
-const COMMANDS: &[Cmd] = &[
+pub(super) const COMMANDS: &[Cmd] = &[
     Cmd::Open,
     Cmd::OpenInPlace,
     Cmd::FindSaves,
@@ -156,7 +158,7 @@ const HAS_GAMES: bool = !WEB && !cfg!(target_os = "android");
 
 impl Cmd {
     /// The English text of a command named by one menu item.
-    fn english(self) -> &'static str {
+    pub(super) fn english(self) -> &'static str {
         match self {
             Cmd::Open => tx("Open\u{2026}"),
             Cmd::OpenInPlace => tx("Open to save in place\u{2026}"),
@@ -175,6 +177,7 @@ impl Cmd {
             Cmd::Undo => tx("Undo"),
             Cmd::Redo => tx("Redo"),
             Cmd::Find => tx("Find\u{2026}"),
+            Cmd::SearchAll => tx("Search everything\u{2026}"),
             Cmd::CopyChanges => tx("Copy changes as text"),
             Cmd::Preferences => tx("Preferences\u{2026}"),
             Cmd::ShowAdvanced => tx("Show rarely needed values"),
@@ -228,7 +231,7 @@ impl Cmd {
     }
 
     /// The text shown, as the menu shows it (the theme choices say which menu setting they are).
-    fn label(self) -> String {
+    pub(super) fn label(self) -> String {
         match self {
             Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem => format!("{} {}", tr("Theme:"), tr_any(self.english())),
             Cmd::Reveal => reveal_text(false).unwrap_or(tr_any(self.english())).to_string(),
@@ -248,7 +251,7 @@ impl Cmd {
         format!("{}\n{en}", self.label())
     }
 
-    fn shortcut(self) -> Option<&'static str> {
+    pub(super) fn shortcut(self) -> Option<&'static str> {
         Some(match self {
             Cmd::Open => "Ctrl+O",
             Cmd::Save => "Ctrl+S",
@@ -256,12 +259,60 @@ impl Cmd {
             Cmd::Undo => "Ctrl+Z",
             Cmd::Redo => "Ctrl+Y",
             Cmd::Find => "Ctrl+F",
+            Cmd::SearchAll => "Ctrl+K",
+            _ => return None,
+        })
+    }
+
+    /// What pointing at the menu item says.
+    pub(super) fn hint(self, app: &App, ctx: &egui::Context) -> Option<String> {
+        let s = match self {
+            Cmd::FindSaves => tr("Pick a game to see the saves it has on this computer"),
+            Cmd::Reload => tr("Reads the file again, for when the game or another program changed it. Unsaved changes are dropped (you are asked first)."),
+            Cmd::OpenInPlace => tr("Save then writes back to the file you pick, once you allow it in the browser, instead of downloading it. The file as it was is kept in this browser first. The browser refuses some system folders this way; use Open\u{2026} for those."),
+            Cmd::Import => tr("Bring back data you exported and edited in another program; it is packed the way this save is packed when you save."),
+            Cmd::BackUpNow => tr("Keeps a named backup of the save file as it is on disk now, until you delete it. The save itself is not changed."),
+            Cmd::BackUpNewGame => tr("Keeps a named backup, then removes the save file so the game starts a new game. Restore the backup any time to go back."),
+            Cmd::SaveManager => tr("All backups of this save in one window: restore, compare, delete, name. Restoring backs up the current save first."),
+            Cmd::BackupSpace => tr("How much room all backups take, and ways to free some"),
+            Cmd::SearchAll => tr("Search everything: commands, games, recent files and values"),
+            Cmd::CopyChanges => tr("The list of changes, to paste when asking for help or sharing what you did"),
+            Cmd::ReviewBeforeSave => tr("Lists what changed and checks whether the game is running each time you save."),
+            Cmd::Decrypt => tr("For encrypted saves (Easy Save 3, Godot). Easy Save's default password is tried automatically."),
+            Cmd::ChangeSteam => tr("Finds the Steam IDs stored in the save and changes them to another account's, so a save copied from a friend or another account loads."),
+            Cmd::CheatPatches => tr("Ready-made cheats for console saves (PlayStation 1\u{2013}4, PSP, Vita, Dreamcast) from the Apollo patch collection."),
+            Cmd::FindChecksum => tr("Looks for a checksum in a save the editor doesn't know (CRC, Adler, sums, MD5, SHA) and keeps it right whenever you save."),
+            Cmd::TemplatesFolder => tr("Your own templates for games the editor doesn't know: a JSON file per game that says where each value is. The folder has a guide with an example."),
+            Cmd::PresetSave => tr("Keep the changes you made, to make them again on another save or slot"),
+            Cmd::PresetApply => tr("Make a saved set of changes on this save"),
+            Cmd::PresetOpen => tr("Choose a preset file someone shared with you, to look at it and apply it"),
+            Cmd::Compare => tr("List every value that differs from another save. Handy for finding which value is your gold or HP."),
+            Cmd::CopySlot => return app.file_slots(ctx).map(|(game, _)| trf("Duplicate a {0} save slot, e.g. to try something out on the copy", &[&game])),
+            Cmd::XboxSteam => tr("Put a copy of this Xbox app save where the game's Steam version looks for its saves. The Xbox app's save is left as it is."),
+            Cmd::SupportedGames if !WEB && !cfg!(target_os = "android") => tr("Every game in the list, with what can be edited and where its saves are"),
+            Cmd::Website => help::SITE,
+            Cmd::Report => tr("Opens a form on GitHub. The version and system are filled in; your save is not sent."),
+            Cmd::ReportEditor => tr(help::EDITOR_WRONG_HINT),
+            Cmd::RequestGame => tr("Opens a form on GitHub"),
+            Cmd::Questions => tr("Opens the discussions on GitHub, to ask a question or suggest an idea"),
+            Cmd::CheckUpdate => tr("Asks GitHub once for the newest release. Nothing else is sent."),
+            _ => return None,
+        };
+        Some(s.to_string())
+    }
+
+    /// What pointing at the menu item says while it is greyed out.
+    pub(super) fn disabled_hint(self) -> Option<&'static str> {
+        Some(match self {
+            Cmd::LocateData => tr("Only for RPG Maker saves."),
+            Cmd::Decrypt | Cmd::ChangeSteam | Cmd::Compare => tr("Open a save first."),
+            Cmd::CheatPatches | Cmd::FindChecksum => tr("Only for saves opened in the hex view, which means a format the editor doesn't understand yet."),
             _ => return None,
         })
     }
 
     /// `None`: the menu doesn't offer it here; `Some(false)`: offered but greyed out.
-    fn state(self, app: &App, ctx: &egui::Context) -> Option<bool> {
+    pub(super) fn state(self, app: &App, ctx: &egui::Context) -> Option<bool> {
         let doc = app.doc.as_ref();
         let has = doc.is_some();
         let content = doc.map(|d| &d.content);
@@ -269,7 +320,7 @@ impl Cmd {
         let on_disk = !WEB && doc.is_some_and(|d| d.path.is_file());
         let desktop = !WEB;
         Some(match self {
-            Cmd::Open | Cmd::Preferences | Cmd::PresetOpen | Cmd::Shortcuts | Cmd::SupportedGames | Cmd::Website | Cmd::Report | Cmd::RequestGame | Cmd::Questions | Cmd::Licences | Cmd::About => true,
+            Cmd::Open | Cmd::SearchAll | Cmd::Preferences | Cmd::PresetOpen | Cmd::Shortcuts | Cmd::SupportedGames | Cmd::Website | Cmd::Report | Cmd::RequestGame | Cmd::Questions | Cmd::Licences | Cmd::About => true,
             Cmd::ShowAdvanced | Cmd::ShowRawKeys | Cmd::ChangesPanel | Cmd::ReviewBeforeSave | Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem => true,
             Cmd::OpenInPlace => {
                 #[cfg(target_arch = "wasm32")]
@@ -303,7 +354,7 @@ impl Cmd {
     }
 
     /// For a setting the View menu ticks: whether it is on.
-    fn ticked(self, app: &App) -> Option<bool> {
+    pub(super) fn ticked(self, app: &App) -> Option<bool> {
         let s = &app.settings;
         Some(match self {
             Cmd::ShowAdvanced => s.show_advanced,
@@ -749,6 +800,16 @@ impl App {
         }
     }
 
+    /// Puts the keyboard in the search box of the open tab, or of the Values list when the tab
+    /// has none.
+    pub(super) fn find(&mut self) {
+        self.focus_search = true;
+        self.focus_game_find = self.tab == Tab::Game;
+        if self.doc.as_ref().is_some_and(|d| root(&d.content).is_some()) && !matches!(self.tab, Tab::Raw | Tab::Tree | Tab::Game) {
+            self.tab = Tab::Values;
+        }
+    }
+
     /// What the command's menu item does when clicked.
     pub(super) fn run_cmd(&mut self, c: Cmd, ctx: &egui::Context) {
         match c {
@@ -775,10 +836,8 @@ impl App {
             Cmd::BackupSpace => self.open_backup_space(),
             Cmd::Undo => self.undo_redo(true),
             Cmd::Redo => self.undo_redo(false),
-            Cmd::Find => {
-                self.focus_search = true;
-                self.focus_game_find = self.tab == Tab::Game;
-            }
+            Cmd::Find => self.find(),
+            Cmd::SearchAll => self.open_palette(),
             Cmd::CopyChanges => self.copy_changes(ctx),
             Cmd::Preferences => self.prefs_open = true,
             Cmd::ShowAdvanced => {

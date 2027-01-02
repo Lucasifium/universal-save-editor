@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = Pokaż wszystko
 
+Hide {0}
+= Ukryj {0}
+
+Quit {0}
+= Zakończ {0}
+
+Hide others
+= Ukryj pozostałe
+
+Services
+= Usługi
+
 Show in grid — 0x{0} as {1}
 = Pokaż w siatce — 0x{0} jako {1}
 

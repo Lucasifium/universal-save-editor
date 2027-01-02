@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = 모두 표시
 
+Hide {0}
+= {0} 가리기
+
+Quit {0}
+= {0} 종료
+
+Hide others
+= 기타 가리기
+
+Services
+= 서비스
+
 Show in grid — 0x{0} as {1}
 = 그리드에서 보기 — 0x{0}을(를) {1}(으)로
 

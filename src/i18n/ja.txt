@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = すべて表示
 
+Hide {0}
+= {0}を非表示
+
+Quit {0}
+= {0}を終了
+
+Hide others
+= ほかを非表示
+
+Services
+= サービス
+
 Show in grid — 0x{0} as {1}
 = グリッドで表示 — 0x{0}（{1}）
 

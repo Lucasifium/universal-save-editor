@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = 全部显示
 
+Hide {0}
+= 隐藏 {0}
+
+Quit {0}
+= 退出 {0}
+
+Hide others
+= 隐藏其他
+
+Services
+= 服务
+
 Show in grid — 0x{0} as {1}
 = 在网格中显示 — 0x{0}（{1}）
 

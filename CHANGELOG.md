@@ -24,6 +24,8 @@
 - New High contrast theme, in Preferences and the View menu.
 - "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
 - The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
+- On a Mac, the menus are in the menu bar at the top of the screen, and Cmd+, opens Preferences.
+- Fixed: Cmd+Q on a Mac quit without asking about unsaved changes.
 - Fixed: the Tab key could not get past the Save button while there was nothing to save.
 
 ## 1.2.2

@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = 全部顯示
 
+Hide {0}
+= 隱藏 {0}
+
+Quit {0}
+= 結束 {0}
+
+Hide others
+= 隱藏其他
+
+Services
+= 服務
+
 Show in grid — 0x{0} as {1}
 = 在網格中顯示 — 0x{0}（{1}）
 

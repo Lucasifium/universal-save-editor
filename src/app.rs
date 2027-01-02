@@ -46,6 +46,10 @@ mod saving;
 mod loading;
 mod editing;
 mod menus;
+#[cfg(any(target_os = "macos", test))]
+mod menu_model;
+#[cfg(target_os = "macos")]
+mod mac_menu;
 mod dialogs;
 mod patches;
 mod toolbar;
@@ -408,6 +412,9 @@ pub struct App {
     help: Option<help::Window>,
     /// Load the Japanese, Chinese and Korean fonts on the next frame.
     need_cjk: bool,
+    /// The menu bar at the top of the screen (not in tests, which have the menu row instead).
+    #[cfg(target_os = "macos")]
+    mac_menu: Option<mac_menu::MacMenu>,
     /// Other open files (see `tabs`) and copied values.
     tabs: tabs::Tabs,
     /// Files read and shown so far (counts each `finish_load`), to tell whether one just opened.
@@ -445,6 +452,10 @@ impl App {
         cc.egui_ctx.set_zoom_factor(settings.zoom);
         crate::drives::set_include_removable(settings.search_removable);
         let mut app = Self::with(&cc.egui_ctx, settings);
+        #[cfg(target_os = "macos")]
+        {
+            app.mac_menu = Some(mac_menu::MacMenu::new(&cc.egui_ctx));
+        }
         app.update_question = crate::update::AVAILABLE && !app.settings.update_question_answered;
         // Phones and the browser can't look through folders.
         if !cfg!(target_os = "android") && !WEB && std::env::var_os("SAVE_EDITOR_NO_SEARCH").is_none() {
@@ -563,6 +574,8 @@ impl App {
             update_started: false,
             update_question: false,
             help: None,
+            #[cfg(target_os = "macos")]
+            mac_menu: None,
             // Japanese and Chinese menus need those fonts from the start.
             need_cjk: crate::i18n::current().cjk,
             tabs: tabs::Tabs::new(),

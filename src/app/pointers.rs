@@ -29,7 +29,10 @@ impl App {
             ] {
                 ui.horizontal_top(|ui| {
                     let (r, _) = ui.allocate_exact_size(egui::vec2(20.0, 20.0), egui::Sense::hover());
-                    badge(ui, r.center(), n);
+                    // On a Mac the Backups menu is outside the window, with no mark to match.
+                    if n != 3 || !self.system_menu_bar() {
+                        badge(ui, r.center(), n);
+                    }
                     ui.add(egui::Label::new(text).wrap());
                 });
             }

@@ -81,6 +81,8 @@ impl App {
                 self.fail(trf("Couldn't open the file: {0}", &[&e]));
             }
         }
+        #[cfg(target_os = "macos")]
+        self.mac_menu_picks(ctx);
         // Shortcuts.
         let no_text_focus = ctx.memory(|m| m.focused().is_none());
         if !saving && ctx.input_mut(|i| i.consume_key(egui::Modifiers::COMMAND, egui::Key::O)) {
@@ -91,9 +93,7 @@ impl App {
         }
         let structured = self.doc.as_ref().is_some_and(|d| root(&d.content).is_some());
         if structured && ctx.input_mut(|i| i.consume_key(egui::Modifiers::COMMAND, egui::Key::F)) {
-            self.focus_search = true;
-            self.focus_game_find = self.tab == Tab::Game;
-            self.tab = if matches!(self.tab, Tab::Raw | Tab::Tree | Tab::Game) { self.tab } else { Tab::Values };
+            self.find();
         }
         if no_text_focus && !saving {
             if ctx.input_mut(|i| i.consume_key(egui::Modifiers::COMMAND | egui::Modifiers::SHIFT, egui::Key::Z))
@@ -145,8 +145,9 @@ impl App {
                     .show(ctx, |_| {});
             }
         }
-        // On a phone the menus fold into the toolbar's menu button.
-        if ctx.screen_rect().width() >= PHONE_W {
+        // On a phone the menus fold into the toolbar's menu button, and on a Mac they are at the
+        // top of the screen.
+        if ctx.screen_rect().width() >= PHONE_W && !self.system_menu_bar() {
             egui::TopBottomPanel::top("menu").show(ctx, |ui| self.menu_bar(ui));
         }
         egui::TopBottomPanel::top("toolbar").show(ctx, |ui| self.toolbar(ui));
@@ -334,5 +335,7 @@ impl App {
         if self.saving.is_some() {
             ctx.request_repaint_after(std::time::Duration::from_millis(30));
         }
+        #[cfg(target_os = "macos")]
+        self.mac_menu_update(ctx);
     }
 }

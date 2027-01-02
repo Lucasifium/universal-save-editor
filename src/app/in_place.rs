@@ -23,20 +23,6 @@ const KEEP_MB: usize = 200;
 
 impl App {
     /// File menu: open a file so that saving writes back to it.
-    pub(super) fn open_in_place_item(&mut self, ui: &mut egui::Ui) {
-        if !crate::web::can_save_in_place() {
-            return;
-        }
-        if ui
-            .button(tr("Open to save in place\u{2026}"))
-            .on_hover_text(tr("Save then writes back to the file you pick, once you allow it in the browser, instead of downloading it. The file as it was is kept in this browser first. The browser refuses some system folders this way; use Open\u{2026} for those."))
-            .clicked()
-        {
-            ui.close_menu();
-            self.open_in_place();
-        }
-    }
-
     pub(super) fn open_in_place(&mut self) {
         if self.saving.is_some() {
             return;

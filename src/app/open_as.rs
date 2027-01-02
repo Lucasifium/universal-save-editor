@@ -15,25 +15,48 @@ fn choices() -> [(ReadAs, &'static str, &'static str); 5] {
     ]
 }
 
+/// One way to open the file, as Open as offers it.
+pub(super) struct Way {
+    pub(super) way: ReadAs,
+    pub(super) label: &'static str,
+    tip: &'static str,
+    /// The way the file is open now.
+    pub(super) on: bool,
+    pub(super) enabled: bool,
+}
+
 impl App {
+    /// The ways the open file can be read.
+    pub(super) fn open_as_ways(&self) -> Vec<Way> {
+        let Some(d) = &self.doc else { return vec![] };
+        choices()
+            .into_iter()
+            .map(|(way, label, tip)| {
+                let fits = match way {
+                    ReadAs::NoScreen => d.game.is_some(),
+                    ReadAs::Unpacked => !d.layers.is_empty(),
+                    _ => true,
+                };
+                let on = way == d.opts.read_as;
+                Way { way, label, tip, on, enabled: fits || on }
+            })
+            .collect()
+    }
+
     /// The Open as entries, for the File menu and the format chip's pop-up. Returns the way
     /// picked, if any.
     pub(super) fn open_as_items(&self, ui: &mut egui::Ui) -> Option<ReadAs> {
-        let Some(d) = &self.doc else { return None };
-        let current = d.opts.read_as;
+        let ways = self.open_as_ways();
+        if ways.is_empty() {
+            return None;
+        }
         let mut picked = None;
         ui.weak(tr("Read this file another way, for when the editor guessed wrong."));
         ui.separator();
-        for (way, label, tip) in choices() {
-            let fits = match way {
-                ReadAs::NoScreen => d.game.is_some(),
-                ReadAs::Unpacked => !d.layers.is_empty(),
-                _ => true,
-            };
-            let on = way == current;
-            if ui.add_enabled(fits || on, egui::SelectableLabel::new(on, label)).on_hover_text(tip).clicked() {
-                if !on {
-                    picked = Some(way);
+        for w in ways {
+            if ui.add_enabled(w.enabled, egui::SelectableLabel::new(w.on, w.label)).on_hover_text(w.tip).clicked() {
+                if !w.on {
+                    picked = Some(w.way);
                 }
                 ui.close_menu();
             }

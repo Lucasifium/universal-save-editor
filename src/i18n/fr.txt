@@ -14108,6 +14108,18 @@ Set to minimum ({0})
 Show all
 = Tout afficher
 
+Hide {0}
+= Masquer {0}
+
+Quit {0}
+= Quitter {0}
+
+Hide others
+= Masquer les autres
+
+Services
+= Services
+
 Show in grid — 0x{0} as {1}
 = Afficher dans la grille — 0x{0} en {1}
 
