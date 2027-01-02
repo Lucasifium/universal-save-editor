@@ -450,7 +450,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         view.insert(row, fields.into());
     }
     let backend = Roster { save: Arc::new(d.to_vec()), packed, places };
-    Ok(TreeDoc::new(json!({"Players": view}), editable, kind, Box::new(backend)).with_note(tx("Close the game first.")))
+    Ok(TreeDoc::new(json!({"Players": view}), editable, kind, Box::new(backend)))
 }
 
 #[cfg(test)]

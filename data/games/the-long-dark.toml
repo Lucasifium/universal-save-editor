@@ -3,7 +3,7 @@ tab = "Survivor"
 accent = [110, 170, 200]
 kind = "JSON"
 markers = ["/m_Dict/global/m_Condition_Serialized", "/m_Dict/global/m_Hunger_Serialized", "/m_Dict/global/m_Inventory_Serialized/m_SerializedItems"]
-subtitle = '''sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\Hinterland\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack. Close the game first.'''
+subtitle = '''sandbox1 (one file per survival run; story runs are story1 and so on) from %LOCALAPPDATA%\Hinterland\TheLongDark. Condition, hunger, thirst, fatigue and cold, skill points, and the amounts of materials, ammo and medicine in the backpack.'''
 tiles = [
     ["Condition", "/m_Dict/global/m_Condition_Serialized/m_CurrentHPProxy"],
     ["Calories", "/m_Dict/global/m_Hunger_Serialized/m_CurrentReserveCaloriesProxy"],

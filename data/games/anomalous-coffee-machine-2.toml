@@ -3,7 +3,6 @@ tab = "Player"
 accent = [150, 100, 70]
 kind = "Godot binary save (store_var)"
 markers = ["/main/game_info/drinks", "/main/active_cups", "/main/bookmarked_forms"]
-subtitle = "Close the game first."
 tiles = [
     ["Coins", "/main/game_info/coins"],
     ["Health", "/main/game_info/health"],

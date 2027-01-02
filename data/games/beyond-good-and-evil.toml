@@ -3,7 +3,7 @@ tab = "Player"
 accent = [96, 170, 120]
 kind = "Beyond Good & Evil save"
 markers = ["/Player/Units"]
-subtitle = '''slot0.sav to slot4.sav, in the game folder, or a PlayStation 2 save. Units, what Jade carries and the parts of the hovercraft. Close the game first.'''
+subtitle = '''slot0.sav to slot4.sav, in the game folder, or a PlayStation 2 save. Units, what Jade carries and the parts of the hovercraft.'''
 tiles = [
     ["Units", "/Player/Units"],
 ]

@@ -595,7 +595,7 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     if b.inv.is_some() {
         note.push(tx("Items, Key items and Storage list your goods; weapons, armor, talismans and Ashes of War have lists of their own. Change an item or its quantity, or pick an item for one of the empty slots at the end to add it. A quantity stops at the most the game lets you carry or store."));
     }
-    note.push(tx("Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot."));
+    note.push(tx("Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Use Tools \u{203A} Open another file in this archive to pick another character slot."));
     let note = note.into_iter().map(tr_any).collect::<Vec<_>>().join(" ");
     Ok(b.finish(Game::EldenRing, Some(("Character", "Level", 79)), attrs, &note))
 }
@@ -603,7 +603,7 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
 /// The Dark Souls screens' note, each part in the player's language.
 fn souls_note(items: Option<&'static str>, worked_out: &'static str) -> String {
     use crate::i18n::{tr_any, tx};
-    let end = tx("The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot.");
+    let end = tx("The load screen keeps showing the old level until you save in-game. Use Tools \u{203A} Open another file in this archive to pick another character slot.");
     items.into_iter().chain([worked_out, end]).map(tr_any).collect::<Vec<_>>().join(" ")
 }
 
@@ -714,7 +714,7 @@ fn parse_sekiro(d: &[u8]) -> Result<TreeDoc, String> {
     };
     let note = format!(
         "{items}Vitality and Posture are the bars' sizes (Prayer Beads and Gourd Seeds raise them in the game). \
-         Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another save slot."
+         Use Tools \u{203A} Open another file in this archive to pick another save slot."
     );
     Ok(b.finish(Game::Sekiro, None, vec![], &note))
 }

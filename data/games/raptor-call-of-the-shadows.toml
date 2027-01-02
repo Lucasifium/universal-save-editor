@@ -3,7 +3,6 @@ tab = "Pilot"
 accent = [170, 60, 50]
 kind = "Raptor: Call of the Shadows save"
 markers = ["/Pilot/Money", "/Pilot/Call sign"]
-subtitle = "Close the game first."
 tiles = [
     ["Money", "/Pilot/Money"],
 ]

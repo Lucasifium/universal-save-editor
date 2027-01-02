@@ -3,7 +3,7 @@ tab = "Rider"
 accent = [230, 120, 40]
 kind = "Mad Riders profile"
 markers = ["/Rider/Experience"]
-subtitle = '''pc.pro from MadRiders\out\profiles. Experience. Close the game first.'''
+subtitle = '''pc.pro from MadRiders\out\profiles. Experience.'''
 tiles = [
     ["Experience", "/Rider/Experience"],
     ["Achievements", "/Rider/Achievements"],

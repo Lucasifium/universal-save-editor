@@ -3,7 +3,6 @@ tab = "Ryo"
 accent = [180, 60, 50]
 kind = "Shenmue II save"
 markers = ["/Ryo/Money"]
-subtitle = '''Close the game first.'''
 tiles = [["Money", "/Ryo/Money"], ["Tokens", "/Ryo/Tokens"]]
 
 [[sections]]

@@ -66,7 +66,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Ranking", &row, "Planets"], stops);
         b.info(&["Ranking", &row, "Lives"], d[0x40 + i]);
     }
-    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)))
 }
 
 fn fix(d: &mut Vec<u8>, old: &[u8]) {

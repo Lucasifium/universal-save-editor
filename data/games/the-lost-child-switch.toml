@@ -3,7 +3,6 @@ tab = "Party"
 accent = [110, 80, 150]
 kind = "The Lost Child save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Party"

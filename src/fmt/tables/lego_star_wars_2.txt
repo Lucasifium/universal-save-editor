@@ -1,5 +1,4 @@
 !kind|LEGO Star Wars II save
-!game
 !size|3f0
 !any|17c|29c
 !sum|u32|u32|0|3ec|3ec

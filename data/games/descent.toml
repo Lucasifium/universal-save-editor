@@ -3,7 +3,6 @@ tab = "Ship"
 accent = [190, 90, 40]
 kind = "Descent save"
 markers = ["/Ship"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Ship"

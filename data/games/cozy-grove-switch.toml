@@ -2,7 +2,6 @@ name = "Cozy Grove (Switch)"
 tab = "Camp"
 accent = [220, 150, 90]
 markers = ["/Player/Wallet/Currencies/cash", "/Player/Inventory/SlotDisplayOrder"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

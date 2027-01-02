@@ -3,7 +3,6 @@ tab = "Army"
 accent = [180, 70, 60]
 kind = "Fire Emblem: The Binding Blade save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Save slots"

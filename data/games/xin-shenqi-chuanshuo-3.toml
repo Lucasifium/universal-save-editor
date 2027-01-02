@@ -3,7 +3,7 @@ tab = "Party"
 accent = [90, 120, 170]
 kind = "Xin Shenqi Chuanshuo 3 save"
 markers = ["/Story/Money", "/Party"]
-subtitle = '''fs<slot>.sav. Money, experience and items. Close the game first.'''
+subtitle = '''fs<slot>.sav. Money, experience and items.'''
 tiles = [
     ["Money", "/Story/Money"],
     ["Chapter", "/Story/Chapter"],

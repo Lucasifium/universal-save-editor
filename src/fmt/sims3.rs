@@ -682,7 +682,7 @@ pub fn parse(f: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err(problem!(Missing, "no households found").into());
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("The game data is saved back uncompressed, so the file grows. Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("The game data is saved back uncompressed, so the file grows.")))
 }
 
 #[cfg(test)]

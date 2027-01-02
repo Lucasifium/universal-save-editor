@@ -3,7 +3,6 @@ tab = "Hero"
 accent = [80, 140, 70]
 kind = "Quest for Glory I save"
 markers = ["/Hero/Magic points"]
-subtitle = '''Close the game first.'''
 tiles = [["Class", "/Hero/Class"], ["Day", "/Hero/Day"], ["Score", "/Hero/Score"]]
 
 [[sections]]

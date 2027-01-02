@@ -3,7 +3,7 @@ tab = "Driver"
 accent = [60, 130, 200]
 kind = "SCS truck simulator save"
 markers = ["/game_actor/money", "/game_actor/points", "/game_actor/convoy_distance"]
-subtitle = '''save1.sii (one file per slot) from Documents\18 WoS Convoy\save. Money, points and totals. Close the game first.'''
+subtitle = '''save1.sii (one file per slot) from Documents\18 WoS Convoy\save. Money, points and totals.'''
 tiles = [
     ["Money", "/game_actor/money"],
     ["Points", "/game_actor/points"],

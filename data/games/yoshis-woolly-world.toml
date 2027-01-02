@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [100, 170, 90]
 kind = "Yoshi's Woolly World save"
 markers = []
-subtitle = "savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first."
+subtitle = "savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level."
 tiles = [
     ["Beads", "/Status/Beads"],
 ]

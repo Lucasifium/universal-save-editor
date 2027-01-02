@@ -3,7 +3,6 @@ tab = "Avatar"
 accent = [150, 60, 50]
 kind = "Ultima Underworld save"
 markers = ["/Avatar"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Avatar"

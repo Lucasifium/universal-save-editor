@@ -32,7 +32,7 @@ pub(super) const MWC: Spec = Spec {
     accent: (120, 170, 210),
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerMoneyBank", "/HomeElecUnpaidBills"],
-    subtitle: r"Open savefile.txt in %USERPROFILE%\AppData\LocalLow\Amistech\My Winter Car. Money is in marks. For the needs, lower is better. Close the game first.",
+    subtitle: r"Open savefile.txt in %USERPROFILE%\AppData\LocalLow\Amistech\My Winter Car. Money is in marks. For the needs, lower is better.",
     tiles: &[("Money (mk)", "/PlayerMoney"), ("Bank (mk)", "/PlayerMoneyBank"), ("Hunger", "/PlayerHunger"), ("Fatigue", "/PlayerFatigue")],
     sections: &[
         Section {
@@ -387,7 +387,7 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
     accent: (170, 130, 70),
     kind: Some("Unreal Engine save (SAVE_Game_C)"),
     markers: &["/DynastyReputation", "/PlayerData"],
-    subtitle: "A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.",
+    subtitle: "A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%.",
     tiles: &[("Reputation", "/DynastyReputation"), ("Tax", "/CurrentTax")],
     sections: &[
         Section {
@@ -701,7 +701,7 @@ pub(super) const WASTELAND2: Spec = Spec {
     accent: (196, 120, 48),
     kind: Some(crate::fmt::wasteland2::KIND),
     markers: &["/save/pcs/pc/0/xp"],
-    subtitle: "<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry. Close the game first.",
+    subtitle: "<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry.",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -977,7 +977,7 @@ pub(super) const COTW: Spec = Spec {
     accent: (200, 150, 60),
     kind: Some(crate::fmt::adf::KIND),
     markers: &["/Hunter/Cash"],
-    subtitle: "thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.",
+    subtitle: "thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Skill points already spent are stored per skill tree and are not shown.",
     tiles: &[("Cash", "/Hunter/Cash"), ("Level", "/Hunter/Level"), ("XP", "/Hunter/XP")],
     sections: &[Section { title: "Points", rows: &[("Skill points", "/Hunter/Skill points"), ("Perk points", "/Hunter/Perk points")] }],
     lists: &[],
@@ -991,7 +991,7 @@ pub(super) const COTW_ANIMALS: Spec = Spec {
     accent: (200, 150, 60),
     kind: Some(crate::fmt::adf_pop::KIND),
     markers: &["/Reserve/Animals"],
-    subtitle: "animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map. Close the game first.",
+    subtitle: "animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map.",
     tiles: &[("Animals", "/Reserve/Animals"), ("Species", "/Reserve/Species"), ("Spots under hunting pressure", "/Reserve/Spots under hunting pressure")],
     sections: &[],
     lists: &[],
@@ -1064,7 +1064,7 @@ pub(super) const YAKUZA3: Spec = Spec {
     accent: (200, 150, 40),
     kind: Some(crate::fmt::yakuza_old::KIND_Y3),
     markers: &["/Kiryu/Money"],
-    subtitle: "savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.",
+    subtitle: "savegameN.sav in the Steam remote folder.",
     tiles: &[("Money", "/Kiryu/Money"), ("Club money", "/Kiryu/Club money"), ("Experience in hand", "/Kiryu/Experience in hand")],
     sections: &[Section {
         title: "Kiryu",
@@ -1080,7 +1080,7 @@ pub(super) const YAKUZA4: Spec = Spec {
     accent: (200, 150, 40),
     kind: Some(crate::fmt::yakuza_old::KIND_Y4),
     markers: &["/Kiryu/Money"],
-    subtitle: "savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience, skill orbs and eco points. The save has no checksum; close the game first.",
+    subtitle: "savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience, skill orbs and eco points.",
     tiles: &[("Akiyama's money", "/Akiyama/Money"), ("Saejima's money", "/Saejima/Money"), ("Tanimura's money", "/Tanimura/Money"), ("Kiryu's money", "/Kiryu/Money")],
     sections: &[
         Section {
@@ -1110,7 +1110,7 @@ pub(super) const YAKUZA5: Spec = Spec {
     accent: (200, 150, 40),
     kind: Some(crate::fmt::yakuza_old::KIND_Y5),
     markers: &["/Haruka/Money"],
-    subtitle: "SAVEGAMEN.sav in the Steam remote folder. Each of the five playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.",
+    subtitle: "SAVEGAMEN.sav in the Steam remote folder. Each of the five playable characters keeps their own money, experience and skill orbs.",
     tiles: &[
         ("Kiryu's money", "/Kiryu/Money"),
         ("Saejima's money", "/Saejima/Money"),
@@ -1449,7 +1449,7 @@ pub(super) const WANDERING_SWORD: Spec = Spec {
     accent: (176, 64, 48),
     kind: Some("Unreal Engine save (JHSaveGame)"),
     markers: &["/Money", "/MapName"],
-    subtitle: "<n>.sav, one file per save. Your money and play time. Close the game first.",
+    subtitle: "<n>.sav, one file per save. Your money and play time.",
     tiles: &[("Money", "/Money")],
     sections: &[Section {
         title: "Saved game",
@@ -1884,7 +1884,7 @@ pub(super) const DXMD: Spec = Spec {
     accent: (214, 160, 50),
     kind: Some(crate::fmt::dxmd::KIND),
     markers: &["/Adam/Credits"],
-    subtitle: "DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game state is unpacked and packed again on save. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Experience is shown but not changed. Ammo stacks are listed in the order the save keeps them.",
+    subtitle: "DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game state is unpacked and packed again on save. Turn Steam Cloud off for this game first, or the old save may come back. Experience is shown but not changed. Ammo stacks are listed in the order the save keeps them.",
     tiles: &[("Credits", "/Adam/Credits"), ("Praxis kits", "/Adam/Praxis kits"), ("Crafting parts", "/Crafting/Crafting parts")],
     sections: &[Section {
         title: "Adam Jensen",

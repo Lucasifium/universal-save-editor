@@ -74,7 +74,7 @@ pub fn parse_smash(d: &[u8]) -> Result<TreeDoc, String> {
     for &(i, name) in FIGHTERS {
         b.tick(&["Fighters", name, "Unlocked"], 0x53_ff40 + 8 * i, Kind::U8, 0);
     }
-    Ok(b.finish(SMASH_KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted system_data.bin.")))
+    Ok(b.finish(SMASH_KIND, Checksum::None).with_note(crate::i18n::tx("The save is the decrypted system_data.bin.")))
 }
 
 pub fn parse_mk7(d: &[u8]) -> Result<TreeDoc, String> {
@@ -89,7 +89,7 @@ pub fn parse_mk7(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Player", "Online wins"], 0x4e34, Kind::U16, 0, OPEN);
     b.ranged(&["Player", "Online losses"], 0x4e38, Kind::U16, 0, OPEN);
     b.ranged(&["Player", "VR points"], 0x4e3c, Kind::U16, 0, OPEN);
-    Ok(b.finish(MK7_KIND, Checksum::Custom(fix_mk7)).with_note(crate::i18n::tx("Close the emulator first. The save is a decrypted system file (system0.dat or another number). Where the folder holds several, make the same change in each.")))
+    Ok(b.finish(MK7_KIND, Checksum::Custom(fix_mk7)).with_note(crate::i18n::tx("The save is a decrypted system file (system0.dat or another number). Where the folder holds several, make the same change in each.")))
 }
 
 fn fix_mk7(d: &mut Vec<u8>) {
@@ -110,7 +110,7 @@ pub fn parse_skc(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Resources", "Blue shards"], 0x3f24, Kind::U16, 0, 9999);
     b.ranged(&["Resources", "Yellow shards"], 0x3f28, Kind::U16, 0, 9999);
     b.ranged(&["Resources", "Rare shards"], 0x3f2c, Kind::U16, 0, 9999);
-    Ok(b.finish(SKC_KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted savedata.dat.")))
+    Ok(b.finish(SKC_KIND, Checksum::None).with_note(crate::i18n::tx("The save is the decrypted savedata.dat.")))
 }
 
 const KI_STATS: [(usize, &str, bool); 20] = [
@@ -188,7 +188,7 @@ pub fn parse_ki(d: &[u8]) -> Result<TreeDoc, String> {
     // The solo time is part of the total.
     let time = |i: usize| format!("/Statistics/{}", KI_STATS[i].1);
     doc.rule(std::sync::Arc::new(crate::tree::Within(vec![(time(2), time(1))])));
-    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted 0x.sav. Weapons are not edited yet.")))
+    Ok(doc.with_note(crate::i18n::tx("The save is the decrypted 0x.sav. Weapons are not edited yet.")))
 }
 
 pub fn tkc_looks(d: &[u8]) -> bool {
@@ -220,7 +220,7 @@ pub fn parse_tkc(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Resources", "Blue shards"], 0x19c0, Kind::U16, 0, 999);
     b.ranged(&["Resources", "Yellow shards"], 0x19c4, Kind::U16, 0, 999);
     b.ranged(&["Resources", "Rare shards"], 0x19c8, Kind::U16, 0, 999);
-    Ok(b.finish(TKC_KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The save is the decrypted savedata.dat.")))
+    Ok(b.finish(TKC_KIND, Checksum::None).with_note(crate::i18n::tx("The save is the decrypted savedata.dat.")))
 }
 
 #[cfg(test)]

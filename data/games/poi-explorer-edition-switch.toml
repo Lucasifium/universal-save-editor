@@ -3,7 +3,7 @@ tab = "Explorer"
 accent = [80, 180, 150]
 kind = ".NET BinaryFormatter (SwitchSaveData)"
 markers = ["/PlayerData/0/Flags", "/GenericData/NewGamePlusUnlocked"]
-subtitle = '''poi_save from the game's save data. Coins, tools and totals of all three save slots. Close the game first.'''
+subtitle = '''poi_save from the game's save data. Coins, tools and totals of all three save slots.'''
 
 [[sections]]
 title = "New game plus"

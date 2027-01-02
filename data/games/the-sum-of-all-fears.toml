@@ -3,7 +3,7 @@ tab = "Soldiers"
 accent = [100, 100, 110]
 kind = "The Sum of All Fears campaign"
 markers = ["/Campaign/Soldiers"]
-subtitle = '''A campaign file from the game folder. The skills of every soldier. Close the game first.'''
+subtitle = '''A campaign file from the game folder. The skills of every soldier.'''
 tiles = [
     ["Missions begun", "/Campaign/Missions begun"],
     ["Soldiers", "/Campaign/Soldiers"],

@@ -202,9 +202,9 @@ impl App {
         }
         let paged = crate::game_ui::page_tabs(ui.ctx()).is_some();
         // "Harmony of Dissonance: " on every tab says nothing and pushes them onto a second row.
-        let shared = shared_start(list.iter().map(|s| s.title.as_str()));
+        let shared = crate::game_ui::shared_start(list.iter().map(|s| s.title.as_str()));
         for s in list.iter().filter(|_| !paged) {
-            if tab(ui, &tab_name(&s.title, shared, crate::i18n::current().code), on_game && s.title == open, s.edited, "") {
+            if tab(ui, &crate::game_ui::tab_name(&s.title, shared, crate::i18n::current().code), on_game && s.title == open, s.edited, "") {
                 pick = Some(Some(s.title.clone()));
             }
         }
@@ -576,31 +576,9 @@ impl App {
     }
 }
 
-/// How many bytes at the start of every tab's title are the same words before a colon
-/// ("Harmony of Dissonance: Slot 1", "Harmony of Dissonance: Inventory").
-fn shared_start<'a>(mut titles: impl Iterator<Item = &'a str> + Clone) -> usize {
-    let first = titles.clone().next().unwrap_or_default();
-    let end = first.rmatch_indices(": ").map(|(i, _)| i + 2).find(|&n| titles.clone().all(|t| t.starts_with(&first[..n]) && t.len() > n));
-    end.filter(|_| titles.nth(1).is_some()).unwrap_or(0)
-}
-
-/// The title as its tab shows it. What is left after the shared words starts a label of its own
-/// ("Slot 1: characters" becomes "Characters").
-fn tab_name<'a>(title: &'a str, shared: usize, lang: &str) -> std::borrow::Cow<'a, str> {
-    let rest = &title[shared..];
-    let mut chars = rest.chars();
-    match chars.next() {
-        Some(c) if shared > 0 && c.is_lowercase() => {
-            let first = if c == 'i' && lang == "tr" { "İ".to_string() } else { c.to_uppercase().collect() };
-            (first + chars.as_str()).into()
-        }
-        _ => rest.into(),
-    }
-}
-
 #[cfg(test)]
 mod tests {
-    use super::{shared_start, tab_name};
+    use crate::game_ui::{shared_start, tab_name};
 
     #[test]
     fn a_shortened_tab_starts_with_a_capital() {

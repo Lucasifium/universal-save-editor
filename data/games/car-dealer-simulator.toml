@@ -3,7 +3,7 @@ tab = "Dealership"
 accent = [60, 140, 220]
 kind = "SQLite database"
 markers = ["/Economy/playerMoney", "/VehicleSystem/VehicleInfo"]
-subtitle = '''*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car. Close the game first.'''
+subtitle = '''*_SaveSlot.hrs from %LOCALAPPDATA%\CarDealerSimulator\Saved. Money, reputation, bills, and the mileage and condition of every car.'''
 tiles = [["Money", "/Economy/playerMoney"], ["Day", "/Economy/dayCounter"], ["Reputation", "/Economy/reputationExperience"]]
 
 [[sections]]

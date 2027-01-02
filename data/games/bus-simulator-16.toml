@@ -3,7 +3,7 @@ tab = "Company"
 accent = [200, 150, 40]
 kind = "Bus Simulator 16 save"
 markers = ["/Company/Money", "/Company/Buses"]
-subtitle = '''<company>.save from the Saves\Games folder of the game. The company's money. Close the game first.'''
+subtitle = '''<company>.save from the Saves\Games folder of the game. The company's money.'''
 tiles = [
     ["Money", "/Company/Money"],
 ]

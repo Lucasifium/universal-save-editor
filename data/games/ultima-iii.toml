@@ -3,7 +3,7 @@ tab = "Characters"
 accent = [150, 70, 80]
 kind = "Ultima III characters"
 markers = ["/Characters", "/Supplies"]
-subtitle = '''ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor. Close the game first.'''
+subtitle = '''ROSTER.ULT or PARTY.ULT from the game's folder. While a party is on its journey its characters are in PARTY.ULT. Gold, food, attributes, weapons and armor.'''
 tiles = [
 ]
 

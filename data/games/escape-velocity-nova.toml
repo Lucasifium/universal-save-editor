@@ -3,7 +3,7 @@ tab = "Pilot"
 accent = [60, 100, 160]
 kind = "EV Nova pilot"
 markers = ["/Pilot/Credits", "/Licenses/Heavy Weapons License"]
-subtitle = '''A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names. Close the game first.'''
+subtitle = '''A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names.'''
 tiles = [
     ["Credits", "/Pilot/Credits"],
     ["Combat rating", "/Pilot/Combat rating"],

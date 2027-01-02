@@ -3,7 +3,7 @@ tab = "Warrior"
 accent = [120, 110, 150]
 kind = "Unreal Engine save (lorn_save_C)"
 markers = ["/Lives", "/max_energy", "/collectables"]
-subtitle = '''lornsavegame.sav from %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames. Lives, health, energy, arrows and bolts. Close the game first.'''
+subtitle = '''lornsavegame.sav from %LOCALAPPDATA%\KINGSOFLORN\Saved\SaveGames. Lives, health, energy, arrows and bolts.'''
 tiles = [
     ["Lives", "/Lives"],
     ["Health", "/health"],

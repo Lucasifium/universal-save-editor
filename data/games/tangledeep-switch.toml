@@ -3,7 +3,6 @@ tab = "Hero"
 accent = [130, 90, 60]
 kind = "Tangledeep (Switch) save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Hero"

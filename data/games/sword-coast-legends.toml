@@ -2,7 +2,7 @@ name = "Sword Coast Legends"
 tab = "Hero"
 accent = [170, 60, 60]
 markers = ["/PlayerData/Inventory/GoldAmount", "/PlayerData/MainPlayer/XP"]
-subtitle = '''slot0_<number> in Steam\userdata\<account>\325600\remote. Close the game first.'''
+subtitle = '''slot0_<number> in Steam\userdata\<account>\325600\remote.'''
 tiles = [
     ["Gold", "/PlayerData/Inventory/GoldAmount"],
 ]

@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [90, 180, 80]
 kind = ".NET BinaryFormatter (settingsData)"
 markers = ["/levelsCompleted2", "/levelCrocPosition"]
-subtitle = '''crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.'''
+subtitle = '''crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them.'''
 
 [[sections]]
 title = "Progress"

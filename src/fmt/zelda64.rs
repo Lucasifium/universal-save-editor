@@ -115,7 +115,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut doc = b.finish(KIND, Checksum::Touched(fix));
     MagicMeter::link(&mut doc);
-    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. Health is in sixteenths of a heart. Each edited file's sum is made again and its backup copy is updated.")))
+    Ok(doc.with_note(crate::i18n::tx("Health is in sixteenths of a heart. Each edited file's sum is made again and its backup copy is updated.")))
 }
 
 /// The magic meter holds nothing, 48 or 96 depending on its level, and the level comes with the

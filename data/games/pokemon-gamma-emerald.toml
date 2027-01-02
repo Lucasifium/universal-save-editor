@@ -3,7 +3,7 @@ tab = "Trainer"
 accent = [60, 160, 110]
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/pokeDollars", "/PartyPokemonInfo", "/BirchNoteFound"]
-subtitle = '''Slot1.sav from the game's save folder. Your money. Close the game first.'''
+subtitle = '''Slot1.sav from the game's save folder. Your money.'''
 tiles = [
     ["Money", "/pokeDollars"],
 ]

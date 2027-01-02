@@ -7,7 +7,6 @@
 
 use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -237,7 +236,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     } else {
         b.info(&["Lara", "Money"], u32_at(&plain, MONEY)?);
     }
-    Some(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 /// The medicine and ammunition of both.

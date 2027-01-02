@@ -3,7 +3,7 @@ tab = "City"
 accent = [200, 160, 70]
 kind = "Theos: Cities of Myth save"
 markers = ["/City/Drachmas"]
-subtitle = '''Save - <date>.bytes. The drachmas in the treasury. Close the game first.'''
+subtitle = '''Save - <date>.bytes. The drachmas in the treasury.'''
 tiles = [
     ["Drachmas", "/City/Drachmas"],
 ]

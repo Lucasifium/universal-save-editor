@@ -272,7 +272,7 @@ fn parse4(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     Ok(b.finish(g, raw, root, kind, fin, NOTE))
 }
 
-const NOTE: &str = "Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, and don't load a save state afterwards (that would overwrite the edit).";
+const NOTE: &str = "Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. Changing a Pokémon's level also sets its experience and stats. Don't load a save state in your emulator afterwards: it would bring the old save back.";
 
 fn parse5(file: &[u8], game: Game) -> Result<TreeDoc, String> {
     let d = &file[..SIZE];

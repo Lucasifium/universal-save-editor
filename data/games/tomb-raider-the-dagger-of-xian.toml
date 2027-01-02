@@ -3,7 +3,7 @@ tab = "Lara"
 accent = [190, 120, 70]
 kind = "Unreal Engine save (SaveGameGreatWall_C)"
 markers = ["/LaraStructure/Flares_20_B779EA0B4F9D619B03941A91EA0983DA", "/Level"]
-subtitle = 'Savegame00.sav and up from %LOCALAPPDATA%\TombRaiderDOX\Saved\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.'
+subtitle = 'Savegame00.sav and up from %LOCALAPPDATA%\TombRaiderDOX\Saved\SaveGames. Health, medipacks, flares and shotgun shells.'
 
 [[sections]]
 title = "Lara"

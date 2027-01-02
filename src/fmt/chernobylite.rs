@@ -120,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err(problem!(Missing, "no items in this save yet").into());
     }
-    let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first."));
+    let mut doc = b.finish(KIND, Checksum::None);
     for (label, _) in boxes {
         // The stacks are numbered from 0, so a list is reached by the same names.
         if let Some(Value::Object(m)) = doc.view.get_mut(label).map(Value::take) {

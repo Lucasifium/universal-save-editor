@@ -51,7 +51,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(problem!(Missing, "no coins in this profile").into());
     }
     let checksum = if sum(d).is_some_and(|(at, sum)| d[at..] == sum) { Checksum::Custom(put_sum) } else { Checksum::None };
-    Ok(b.finish("Depth Hunter 2 profile", checksum).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish("Depth Hunter 2 profile", checksum))
 }
 
 #[cfg(test)]

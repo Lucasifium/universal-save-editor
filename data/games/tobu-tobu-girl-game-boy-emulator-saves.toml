@@ -3,7 +3,6 @@ tab = "Scores"
 accent = [220, 110, 150]
 kind = "Tobu Tobu Girl save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Level 1"

@@ -388,7 +388,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let backend = VsBackend { raw: Arc::new(d.to_vec()), at, dotnet, float, eggs };
     let note = crate::i18n::trf(
         "Vampire Survivors save ({0} build): the checksum is worked out again when you save. The game reads the copy in \
-         Steam\\userdata\\<account>\\1794680\\remote; close the game (and let Steam Cloud finish) before editing.",
+         Steam\\userdata\\<account>\\1794680\\remote. Let Steam Cloud finish syncing first, or it may put its own copy back.",
         &[&if dotnet { "Unity" } else { "JavaScript" }],
     );
     Ok(TreeDoc::new(view, editable, KIND, Box::new(backend)).with_note(note))

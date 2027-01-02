@@ -55,7 +55,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Saves", &row, "Lums"], set(LUMS) + 10 * set(BIG_LUMS));
         b.info(&["Saves", &row, "Cages"], set(CAGES));
     }
-    Ok(b.finish(KIND, Checksum::Against(seal)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Against(seal)))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Resources"
 accent = [150, 60, 40]
 kind = "Warcraft II DOS save"
 markers = ["/Resources/Lumber"]
-subtitle = '''A .SAV file from the game folder of the DOS version. Gold, lumber and oil. Close the game first.'''
+subtitle = '''A .SAV file from the game folder of the DOS version. Gold, lumber and oil.'''
 tiles = [
     ["Name", "/Save/Name"],
     ["Race", "/Save/Race"],

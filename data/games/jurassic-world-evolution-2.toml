@@ -3,7 +3,7 @@ tab = "Parks"
 accent = [90, 140, 90]
 kind = "Jurassic World Evolution 2 career"
 markers = ["/Parks"]
-subtitle = '''Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found. Close the game first.'''
+subtitle = '''Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found.'''
 
 [[tables]]
 title = "Parks"

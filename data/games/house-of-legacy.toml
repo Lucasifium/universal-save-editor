@@ -2,7 +2,7 @@ name = "House of Legacy"
 tab = "Family"
 accent = [140, 60, 60]
 markers = ["/CGNum/value/0", "/Prop_have/value", "/FamilyData"]
-subtitle = '''GameData.es3 from the game's save folder. Close the game first.'''
+subtitle = '''GameData.es3 from the game's save folder.'''
 tiles = [
     ["Money", "/CGNum/value/0"],
     ["Yuanbao", "/CGNum/value/1"],

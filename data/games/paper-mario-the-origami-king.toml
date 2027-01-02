@@ -2,7 +2,7 @@ name = "Paper Mario: The Origami King (Switch)"
 tab = "Mario"
 accent = [200, 60, 50]
 markers = ["/Pouch/confetti_paper", "/Pouch/kinopio_point"]
-subtitle = "data00.bin. Coins, HP, confetti, rescued Toads and items. Close the emulator first."
+subtitle = "data00.bin. Coins, HP, confetti, rescued Toads and items."
 tiles = [
     ["Coins", "/Pouch/coin"],
     ["HP", "/Pouch/hp"],

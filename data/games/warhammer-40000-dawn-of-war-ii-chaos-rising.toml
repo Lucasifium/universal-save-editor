@@ -3,7 +3,7 @@ tab = "Squads"
 accent = [170, 60, 50]
 kind = "Chaos Rising save"
 markers = ["/Squads"]
-subtitle = '''The .sav files from Documents\My Games\Dawn of War 2\Saved Games. The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption. Close the game first.'''
+subtitle = '''The .sav files from Documents\My Games\Dawn of War 2\Saved Games. The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad, and their corruption.'''
 
 [[tables]]
 title = "Squads"

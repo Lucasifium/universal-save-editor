@@ -3,7 +3,7 @@ tab = "Warriors"
 accent = [60, 130, 80]
 kind = "Hyrule Warriors save"
 markers = []
-subtitle = "APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first."
+subtitle = "APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps."
 tiles = [
     ["Rupees", "/Player/Rupees"],
 ]

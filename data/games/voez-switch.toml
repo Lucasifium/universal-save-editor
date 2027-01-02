@@ -3,7 +3,6 @@ tab = "Player"
 accent = [120, 170, 200]
 kind = "VOEZ save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Player"

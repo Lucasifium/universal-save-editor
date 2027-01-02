@@ -3,7 +3,6 @@ tab = "Status"
 accent = [60, 120, 220]
 kind = "Mega Man Battle Network 4 save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Status"

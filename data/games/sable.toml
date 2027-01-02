@@ -2,7 +2,7 @@ name = "Sable"
 tab = "Belongings"
 accent = [230, 170, 110]
 markers = ["/PlayerInventory/value/moneyHeld", "/PlayerBike"]
-subtitle = '''sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many. Close the game first.'''
+subtitle = '''sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many.'''
 tiles = [["Cuts", "/PlayerInventory/value/moneyHeld"]]
 
 [[sections]]

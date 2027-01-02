@@ -2412,18 +2412,18 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(b"DBPF") {
         if fmt::sims4::looks_package(data) {
             if let Some(flat) = fmt::sims4::flatten(data) {
-                ctx.hint = Some(tx("The Sims 4 save: the file grows when you save. Close the game first.").into());
+                ctx.hint = Some(tx("The Sims 4 save: the file grows when you save.").into());
                 return Some((Layer::Dbpf4 { original: Arc::new(data.to_vec()) }, flat));
             }
         }
         if fmt::sims3::looks_package(data) {
             if let Some(flat) = fmt::sims3::flatten(data) {
-                ctx.hint = Some(tx("The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.").into());
+                ctx.hint = Some(tx("The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows).").into());
                 return Some((Layer::Dbpf3 { original: Arc::new(data.to_vec()) }, flat));
             }
         }
         if let Some(flat) = fmt::sims2::flatten(data) {
-            ctx.hint = Some(tx("The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.").into());
+            ctx.hint = Some(tx("The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save.").into());
             return Some((Layer::Dbpf { original: Arc::new(data.to_vec()) }, flat));
         }
     }
@@ -2499,7 +2499,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         }
     }
     if let Some((json, scrambled)) = fmt::nms::open(data) {
-        ctx.hint = Some(tx("No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.").into());
+        ctx.hint = Some(tx("No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it.").into());
         return Some((Layer::Nms { scrambled }, json));
     }
     if let Some(json) = fmt::mcd::open(data) {
@@ -2573,7 +2573,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Duc { header: Arc::new(data[..at].to_vec()) }, data[at..].to_vec()));
     }
     if let Some(json) = fmt::aot3::open(data) {
-        ctx.hint = Some(tx("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.").into());
+        ctx.hint = Some(tx("Attack on Titan 3 save: decrypted for you and encrypted again on save.").into());
         return Some((Layer::Aot3 { original: Arc::new(data.to_vec()) }, json));
     }
     if let Some(plain) = fmt::ttgames::open(data) {
@@ -2769,7 +2769,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(name) = ctx.opts.path.as_ref().and_then(|p| p.file_name()).map(|n| n.to_string_lossy().to_string()).filter(|n| fmt::doometernal::maybe(data, n)) {
         if let Some((steam, nonce, plain)) = fmt::doometernal::find(data, &name, &ree_accounts(ctx)) {
-            ctx.hint = Some(tx("DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.").into());
+            ctx.hint = Some(tx("DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Turn Steam Cloud off for this game first.").into());
             return Some((Layer::DoomEternal { steam, nonce, name }, plain));
         }
         // (the decrypted data passes through here again under the same name; keep the first hint)
@@ -2778,7 +2778,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::sow::maybe(data) {
         let users = fmt::sow::users(ctx.opts.path.as_deref(), ctx.opts.password.as_deref());
         if let Some((user, plain)) = fmt::sow::find(data, &users) {
-            ctx.hint = Some(tx("Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.").into());
+            ctx.hint = Some(tx("Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Turn Steam Cloud off for this game first.").into());
             return Some((Layer::Sow { user }, plain));
         }
         ctx.hint = Some(tx("This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools \u{203A} Decrypt with password (0 opens a GOG save).").into());
@@ -3333,9 +3333,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 ctx.hint = Some(if fmt::khpng::is_console(data) {
                     tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.").into()
                 } else if fmt::khbbs::looks(&plain) {
-                    tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.").into()
+                    tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Pick another slot from the archive's list.").into()
                 } else {
-                    tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.").into()
+                    tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.").into()
                 });
                 return Some((Layer::KhPng { png: Arc::new(data.to_vec()), entry, name }, plain));
             }

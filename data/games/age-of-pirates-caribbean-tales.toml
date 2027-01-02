@@ -3,7 +3,7 @@ tab = "Ship's captain"
 accent = [70, 130, 190]
 kind = "Age of Pirates: Caribbean Tales save"
 markers = ["/Captain/Money"]
-subtitle = '''<save> (one file per save, named after it) from <game folder>\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo. Close the game first.'''
+subtitle = '''<save> (one file per save, named after it) from <game folder>\SAVE. Money, level, skill points, all eleven skills, the ship and its cargo.'''
 tiles = [
     ["Money", "/Captain/Money"],
     ["Level", "/Captain/Level"],

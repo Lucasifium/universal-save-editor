@@ -102,7 +102,7 @@ pub mod switch {
         if !any {
             return Err(problem!(Missing, "no slot of this save is in use").into());
         }
-        Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+        Ok(b.finish(KIND, Checksum::None))
     }
 
     #[cfg(test)]

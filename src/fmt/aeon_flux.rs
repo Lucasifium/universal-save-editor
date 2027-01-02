@@ -111,7 +111,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         at += 4 + s.capsules.len();
     }
     b.inside(d, put);
-    (at > 0).then(|| b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    (at > 0).then(|| b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

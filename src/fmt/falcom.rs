@@ -74,7 +74,7 @@ pub fn parse_cs1(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     BAG.offer(&mut b, &d[CS1_BAG], CS1, |_, _| 99);
-    let mut doc = b.finish_with(KIND_CS1, Checksum::None, Some(put_cs1)).with_note(crate::i18n::tx("Close the game first. The save has no checksum."));
+    let mut doc = b.finish_with(KIND_CS1, Checksum::None, Some(put_cs1)).with_note(crate::i18n::tx("The save has no checksum."));
     doc.rule(Arc::new(LevelExperience(characters)));
     Ok(doc)
 }

@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [60, 150, 170]
 kind = "XML"
 markers = ["/Gamesession/MultiPlayerCampaign/Wallet/@balance", "/Gamesession/@submarine"]
-subtitle = '''<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own dedicated editor. Close the game first.'''
+subtitle = '''<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well. It is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own dedicated editor.'''
 tiles = [
     ["Money", "/Gamesession/MultiPlayerCampaign/Wallet/@balance"],
     ["Levels passed", "/Gamesession/MultiPlayerCampaign/stats/@totalpassedlevels"],

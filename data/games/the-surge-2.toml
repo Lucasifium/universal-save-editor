@@ -3,7 +3,7 @@ tab = "Player"
 accent = [60, 170, 190]
 kind = "The Surge 2 save"
 markers = ["/Player/Tech scrap banked"]
-subtitle = '''autosave0.sav and its neighbours from Steam\userdata\<account>\644830\remote. Your tech scrap. Close the game first.'''
+subtitle = '''autosave0.sav and its neighbours from Steam\userdata\<account>\644830\remote. Your tech scrap.'''
 tiles = [
     ["Core level", "/Player/Core level"],
     ["Tech scrap carried", "/Player/Tech scrap carried"],

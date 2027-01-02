@@ -2,7 +2,7 @@ name = "Good Job! (Switch)"
 tab = "Office"
 accent = [90, 160, 220]
 markers = ["/keyToData/Paladin.Worker.Progression.CheatSaveData"]
-subtitle = '''SaveFile from the game's save data. Switches that open every floor, level and costume. Close the game first.'''
+subtitle = '''SaveFile from the game's save data. Switches that open every floor, level and costume.'''
 
 [[sections]]
 title = "Unlock everything"

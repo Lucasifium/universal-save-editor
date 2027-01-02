@@ -2,7 +2,7 @@ name = "Mario + Rabbids Kingdom Battle (Switch)"
 tab = "Team"
 accent = [230, 120, 50]
 markers = ["/myElements/=?myNamespace=GPM/myData/myCurrencies", "/myElements/=?myNamespace=FighterPresetRuntimeRepository"]
-subtitle = "RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first."
+subtitle = "RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs."
 tiles = [
     ["Coins", "/myElements/=?myNamespace=GPM/myData/myCurrencies/=?0=F7B4C52555817C840000000D81628A1E/1"],
     ["Power Orbs", "/myElements/=?myNamespace=GPM/myData/myCurrencies/=?0=C3C064835891BB9200000009D42C4CA9/1"],

@@ -3,7 +3,7 @@ tab = "Community"
 accent = [190, 90, 50]
 kind = "State of Decay 2 save"
 markers = ["/Overview/Survivors"]
-subtitle = '''SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames. Fatigue, sickness, trauma and injury can only go down. Close the game first.'''
+subtitle = '''SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames. Fatigue, sickness, trauma and injury can only go down.'''
 tiles = [
     ["Map", "/Overview/Map"],
     ["Survivors", "/Overview/Survivors"],

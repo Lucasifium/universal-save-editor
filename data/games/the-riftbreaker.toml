@@ -3,7 +3,7 @@ tab = "Stock"
 accent = [220, 120, 60]
 kind = "The Riftbreaker save"
 markers = ["/Materials/Carbonium"]
-subtitle = '''<save>.cs from Documents\The Riftbreaker\campaignV2. The stock of every building material and the ammunition, with specimens shown. Close the game first.'''
+subtitle = '''<save>.cs from Documents\The Riftbreaker\campaignV2. The stock of every building material and the ammunition, with specimens shown.'''
 tiles = [
     ["Carbonium", "/Materials/Carbonium"],
     ["Ironium", "/Materials/Ironium"],

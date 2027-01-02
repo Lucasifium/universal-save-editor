@@ -8,7 +8,6 @@ use super::bytes::{be32_or_0, u32_be_at};
 use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
 use crate::apollo::crypt::{blowfish_ecb, Mode};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::sync::Arc;
 
@@ -87,7 +86,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.info(&["Weapons", "In hand"], "None");
         }
     }
-    Some(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(tx("Close the emulator first.")))
+    Some(b.finish_with(KIND, Checksum::None, Some(apply)))
 }
 
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {

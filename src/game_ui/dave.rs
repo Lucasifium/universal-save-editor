@@ -51,7 +51,7 @@ fn added(bag: &Value, item: u32) -> Option<Value> {
 #[allow(clippy::too_many_arguments)]
 fn table(ui: &mut Ui, cx: &mut GameCtx, id: &str, hint: &str, first: &str, rows: &[(String, String)], cols: &[(&str, &str, i64)]) {
     // Short lists need no filter.
-    let q = if rows.len() > 12 { super::screens2::filter_box(ui, id, hint) } else { String::new() };
+    let q = if rows.len() >= super::simple::FILTER_FROM { super::screens2::filter_box(ui, id, hint) } else { String::new() };
     let shown: Vec<&(String, String)> = rows.iter().filter(|r| q.is_empty() || r.0.to_lowercase().contains(&q)).collect();
     let cols: Vec<_> = cols.iter().filter(|c| rows.iter().any(|r| cx.get(&format!("{}/{}", r.1, c.1)).is_some())).collect();
     egui::ScrollArea::both().show_list(ui, id, 480.0, |ui| {

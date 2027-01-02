@@ -3,7 +3,6 @@ tab = "Unlocks"
 accent = [60, 100, 190]
 kind = "Mobile Suit Gundam: Journey to Jaburo save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Progress"

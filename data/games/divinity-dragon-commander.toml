@@ -3,7 +3,7 @@ tab = "Commanders"
 accent = [170, 80, 50]
 kind = "Dragon Commander save"
 markers = ["/Commanders"]
-subtitle = '''<save name>.lsb (one file per save, named after it) from Documents\Larian Studios\Dragon Commander\Savegames. Gold and research points of every commander. Close the game first.'''
+subtitle = '''<save name>.lsb (one file per save, named after it) from Documents\Larian Studios\Dragon Commander\Savegames. Gold and research points of every commander.'''
 tiles = [
 ]
 

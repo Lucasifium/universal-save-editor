@@ -3,7 +3,7 @@ tab = "Ammunition"
 accent = [200, 120, 60]
 kind = "Desperados III save"
 markers = ["/Ammunition"]
-subtitle = '''<level><number>.save from %LOCALAPPDATA%\Desperados III\<user>\gameState_00\quickSave. The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. Close the game first.'''
+subtitle = '''<level><number>.save from %LOCALAPPDATA%\Desperados III\<user>\gameState_00\quickSave. The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level.'''
 
 [[lists]]
 title = "Ammunition"

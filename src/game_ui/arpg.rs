@@ -22,7 +22,7 @@ fn rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)]) {
 /// A filterable list of the values under `base` (skills, a bag's stacks).
 fn list(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, hint: &str) {
     let all = keys(cx, base);
-    let q = if all.len() > 12 { filter_box(ui, id, hint) } else { String::new() };
+    let q = if all.len() >= super::simple::FILTER_FROM { filter_box(ui, id, hint) } else { String::new() };
     let shown: Vec<(String, String)> = all.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(base, k))).collect();
     egui::ScrollArea::vertical().show_list(ui, (id, "scroll"), 420.0, |ui| rows(ui, cx, id, &shown));
 }

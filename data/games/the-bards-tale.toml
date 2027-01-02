@@ -3,7 +3,7 @@ tab = "Bard"
 accent = [90, 140, 80]
 kind = "The Bard's Tale save"
 markers = ["/Silver"]
-subtitle = '''RU0000 (one file per slot) from %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games. Silver, experience, health and mana. Close the game first.'''
+subtitle = '''RU0000 (one file per slot) from %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games. Silver, experience, health and mana.'''
 tiles = [
     ["Silver", "/Silver"],
     ["Experience", "/Experience"],

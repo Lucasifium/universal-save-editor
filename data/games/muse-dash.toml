@@ -3,7 +3,7 @@ tab = "Player"
 accent = [230, 90, 160]
 kind = "Muse Dash save"
 markers = ["/Player/Experience"]
-subtitle = '''*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin. Close the game first.'''
+subtitle = '''*MuseDashSaves.sav from %LOCALAPPDATA%\Steam\MuseDash. Experience and the pieces won for every character and elfin.'''
 tiles = [["Experience", "/Player/Experience"]]
 
 [[sections]]

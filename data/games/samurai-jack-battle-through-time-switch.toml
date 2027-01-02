@@ -3,7 +3,7 @@ tab = "Jack"
 accent = [70, 70, 80]
 kind = "Unreal Engine save (SJ_SaveGameReal)"
 markers = ["/SaveData/GameDataArray/0/PlayerData/BushidoPoint"]
-subtitle = '''SaveData from the game's save data. Money, skill points, health and energy of the first save slot. Close the game first.'''
+subtitle = '''SaveData from the game's save data. Money, skill points, health and energy of the first save slot.'''
 tiles = [
     ["Money", "/SaveData/GameDataArray/0/PlayerData/Money"],
     ["Skill points", "/SaveData/GameDataArray/0/PlayerData/SoulPoint"],

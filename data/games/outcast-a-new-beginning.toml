@@ -3,7 +3,7 @@ tab = "Cutter"
 accent = [200, 120, 50]
 kind = "Unreal Engine save (SaveSlot)"
 markers = ["/Supplies", "/Skills", "/ObjectsRecord"]
-subtitle = '''The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.'''
+subtitle = '''The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown.'''
 tiles = [["Zorkins", "/Supplies/Zorkins"], ["Blue helidium", "/Supplies/Blue helidium"]]
 
 [[sections]]

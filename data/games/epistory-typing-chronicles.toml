@@ -3,7 +3,7 @@ tab = "Skills"
 accent = [210, 150, 90]
 kind = "Easy Save 2 file"
 markers = ["/UnassignedSkillPointCount", "/SkillLevelArray"]
-subtitle = '''skill_manager.bin from the Epistory folder. Skill points. Close the game first.'''
+subtitle = '''skill_manager.bin from the Epistory folder. Skill points.'''
 tiles = [
     ["Skill points", "/UnassignedSkillPointCount"],
 ]

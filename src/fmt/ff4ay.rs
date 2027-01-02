@@ -179,7 +179,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Saves in the file"], slots);
-    Ok(b.finish_with(KIND, Checksum::None, Some(add_items)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(add_items)))
 }
 
 #[cfg(test)]

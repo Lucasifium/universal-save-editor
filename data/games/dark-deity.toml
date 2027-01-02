@@ -3,7 +3,7 @@ tab = "Party"
 accent = [110, 70, 150]
 kind = "INI / config"
 markers = ["/Characters/0/1", "/Storage", "/Game Data/0/1"]
-subtitle = '''Save<N>.ini (one file per slot) from %LOCALAPPDATA%\Dark_Deity. Gold, and the level, experience and health of every character. Close the game first.'''
+subtitle = '''Save<N>.ini (one file per slot) from %LOCALAPPDATA%\Dark_Deity. Gold, and the level, experience and health of every character.'''
 tiles = [
     ["Gold", "/Game Data/0/1"],
 ]

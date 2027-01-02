@@ -61,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = if same == 0 { name.to_string() } else { format!("{name} #{}", same + 1) };
         b.ranged(&[side, &name], start + i * UNIT + STRENGTH, Kind::U8, 1, FULL_STRENGTH.into());
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

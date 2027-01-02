@@ -3,7 +3,7 @@ tab = "Character"
 accent = [150, 70, 60]
 kind = "Battlespire character"
 markers = ["/Attributes"]
-subtitle = '''SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.'''
+subtitle = '''SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes.'''
 
 [[sections]]
 title = "Character"

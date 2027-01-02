@@ -209,7 +209,7 @@ impl App {
         let kinds = cmp.kinds.clone();
         let big_endian = cmp.big_endian;
         let place = |p: &str| p.strip_prefix("0x").and_then(|h| usize::from_str_radix(h, 16).ok());
-        let show = |v: &Option<Value>| v.as_ref().map(widgets::display_shown).unwrap_or_else(|| tr("(missing)").into());
+        let show = |p: &str, v: &Option<Value>| v.as_ref().map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(missing)").into());
         // This save's *current* value, so rows update after edits.
         let mine_of = |p: &str, original: &Option<Value>| -> Option<Value> {
             if let Some(b) = bytes {
@@ -229,7 +229,7 @@ impl App {
                 .iter()
                 .enumerate()
                 .filter(|(_, (_, original, theirs))| moved.keeps(original, theirs))
-                .filter(|(_, (p, original, theirs))| matches(&filter, &self.compare_name(p), &show(&mine_of(p, original)), &show(theirs)))
+                .filter(|(_, (p, original, theirs))| matches(&filter, &self.compare_name(p), &show(p, &mine_of(p, original)), &show(p, theirs)))
                 .map(|(i, _)| i)
                 .collect()
         };
@@ -289,12 +289,12 @@ impl App {
                                 }
                             });
                             if mine == theirs {
-                                ui.label(RichText::new(trf("{0}  (now the same)", &[&show(mine)])).weak());
+                                ui.label(RichText::new(trf("{0}  (now the same)", &[&show(p, mine)])).weak());
                                 return;
                             }
-                            ui.label(RichText::new(show(mine)).color(theme::fg(ui, theme::MODIFIED)));
+                            ui.label(RichText::new(show(p, mine)).color(theme::fg(ui, theme::MODIFIED)));
                             ui.label("\u{203A}");
-                            ui.label(show(theirs));
+                            ui.label(show(p, theirs));
                             if let Some(d) = delta(mine, theirs) {
                                 ui.label(RichText::new(d).weak());
                             }
@@ -319,7 +319,7 @@ impl App {
                 .iter()
                 .filter_map(|&i| {
                     let (p, original, theirs) = &self.compare.as_ref()?.diffs[i];
-                    Some(format!("{}: {} \u{203A} {}", self.compare_name(p), show(&mine_of(p, original)), show(theirs)))
+                    Some(format!("{}: {} \u{203A} {}", self.compare_name(p), show(p, &mine_of(p, original)), show(p, theirs)))
                 })
                 .collect();
             ctx.copy_text(text.join("\n"));

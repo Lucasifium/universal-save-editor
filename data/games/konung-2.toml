@@ -3,7 +3,7 @@ tab = "Party"
 accent = [150, 110, 60]
 kind = "Konung 2 save"
 markers = ["/General/Gold", "/Heroes"]
-subtitle = "KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party. Close the game first."
+subtitle = "KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party."
 tiles = [
     ["Gold", "/General/Gold"],
 ]

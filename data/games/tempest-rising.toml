@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [210, 60, 40]
 kind = "Unreal Engine save (TedSavedGameProfileInfo)"
 markers = ["/LatestProgressSnapshot/Campaigns/0/Maps"]
-subtitle = '''<profile>.profile in %LOCALAPPDATA%\Tempest\Saved\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used. Close the game first.'''
+subtitle = '''<profile>.profile in %LOCALAPPDATA%\Tempest\Saved\SaveGames. Which missions of the campaign played last are open and finished, and how many resets of doctrines and equipment each has used.'''
 tiles = []
 
 [[tables]]

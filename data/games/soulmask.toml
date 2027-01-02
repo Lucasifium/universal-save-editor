@@ -3,7 +3,7 @@ tab = "Players"
 accent = [120, 170, 110]
 kind = "Soulmask world"
 markers = ["/Players"]
-subtitle = '''world.db from %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown. Close the game first.'''
+subtitle = '''world.db from %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown.'''
 
 [[tables]]
 title = "Players"

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [230, 90, 160]
 kind = "Headlander save"
 markers = ["/Upgrade points"]
-subtitle = '''progress.sav from %APPDATA%\Doublefine\Headlander. Upgrade points and experience. Close the game first.'''
+subtitle = '''progress.sav from %APPDATA%\Doublefine\Headlander. Upgrade points and experience.'''
 tiles = [
     ["Upgrade points", "/Upgrade points"],
     ["Experience", "/Experience"],

@@ -286,7 +286,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
         }
-        return Ok(b.finish(if second { KIND_STREET_2 } else { KIND_STREET }, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")));
+        return Ok(b.finish(if second { KIND_STREET_2 } else { KIND_STREET }, Checksum::Custom(fix)));
     }
     let players = table(b"PLAY")?;
     let position = players.field("PPOS").and_then(|f| Some((players.place(0, f, db.big)?, f.width)))
@@ -312,7 +312,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND_NCAA, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND_NCAA, Checksum::Custom(fix)))
 }
 
 /// A made up table file: (name, record count, fields as (name, width; 0 bits wide is text)).

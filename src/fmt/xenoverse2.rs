@@ -275,7 +275,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     bag(&mut b, &data);
     skills(&mut b, &data);
     b.inside(d, if ps4 { put_playstation } else { put });
-    let note = if ps4 { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.") };
+    let note = if ps4 { "" } else { crate::i18n::tx("Edit offline only: the online modes check your account. The encryption and the header sums are redone for you.") };
     Ok(b.finish_with(KIND, Checksum::None, Some(add_items)).with_note(note))
 }
 

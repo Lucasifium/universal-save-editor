@@ -3,7 +3,7 @@ tab = "Bunk Bed Junction"
 accent = [240, 60, 170]
 kind = "Unreal Engine save (BP_00_GP_SaveGame_C)"
 markers = ["/TotalFanAmount", "/UsedFanAmount", "/MiniQwasaCount"]
-subtitle = 'SaveGame1_EE.sav (one file per slot) from AppData\Local\NoStraightRoads\Saved\SaveGames. Fans, Mini-Qwasas, stickers and high scores. Close the game first.'
+subtitle = 'SaveGame1_EE.sav (one file per slot) from AppData\Local\NoStraightRoads\Saved\SaveGames. Fans, Mini-Qwasas, stickers and high scores.'
 tiles = [
     ["Fans", "/TotalFanAmount"],
     ["Mini-Qwasas", "/MiniQwasaCount"],

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [200, 120, 60]
 kind = "My Friendly Neighborhood save"
 markers = []
-subtitle = '''intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData). Close the game first.'''
+subtitle = '''intData.txt, stringData.txt or permData.txt from %USERPROFILE%\AppData\LocalLow\John Szymanski\My Friendly Neighborhood. Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData).'''
 tiles = [["Health", "/Player/Health"], ["Loaded ammo", "/Player/Loaded ammo"], ["Cheat tapes", "/Unlocks/Cheat tapes"]]
 
 [[sections]]

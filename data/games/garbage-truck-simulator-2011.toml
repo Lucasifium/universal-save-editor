@@ -3,7 +3,7 @@ tab = "Company"
 accent = [90, 140, 80]
 kind = "XML"
 markers = ["/ArrayOfProfile/Profile/0/HangarVehicleList"]
-subtitle = '''profiles.xml from Documents\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks. Close the game first.'''
+subtitle = '''profiles.xml from Documents\Garbage Truck Simulator 2011. Money of every profile, and the fuel and damage of your trucks.'''
 tiles = [
     ["Money", "/ArrayOfProfile/Profile/0/money"],
 ]

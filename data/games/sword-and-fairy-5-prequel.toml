@@ -3,7 +3,7 @@ tab = "Party"
 accent = [90, 140, 120]
 kind = "Sword and Fairy 5 Prequel save"
 markers = ["/Heroes/Xiahou Jinxuan"]
-subtitle = '''A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.'''
+subtitle = '''A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag.'''
 
 [[lists]]
 title = "Items"

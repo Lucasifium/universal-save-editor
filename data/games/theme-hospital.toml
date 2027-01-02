@@ -3,7 +3,7 @@ tab = "Hospital"
 accent = [60, 110, 140]
 kind = "Theme Hospital save"
 markers = ["/Hospital/Loan limit"]
-subtitle = '''A .h1 to .h8 file from the SAVE folder. The money of your hospital. Close the game first.'''
+subtitle = '''A .h1 to .h8 file from the SAVE folder. The money of your hospital.'''
 tiles = [
     ["Money", "/Hospital/Money"],
     ["Loan", "/Hospital/Loan"],

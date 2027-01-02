@@ -96,7 +96,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    (!seen.is_empty()).then(|| b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    (!seen.is_empty()).then(|| b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

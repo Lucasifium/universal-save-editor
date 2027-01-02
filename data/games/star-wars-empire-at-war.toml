@@ -3,7 +3,7 @@ tab = "Factions"
 accent = [200, 170, 60]
 kind = "Star Wars: Empire at War save"
 markers = ["/Factions"]
-subtitle = '''*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.'''
+subtitle = '''*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction.'''
 
 [[tables]]
 title = "Factions"

@@ -3,7 +3,6 @@ tab = "Items"
 accent = [190, 120, 50]
 kind = "Donkey Kong Country Returns 3D save"
 markers = ["/Items/Banana Coins"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Items"

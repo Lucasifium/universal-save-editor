@@ -3,7 +3,7 @@ tab = "Team"
 accent = [88, 140, 214]
 kind = "Pyre save"
 markers = ["/Exiles"]
-subtitle = '''ProfileN.sav from Documents\Saved Games\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite. Close the game first.'''
+subtitle = '''ProfileN.sav from Documents\Saved Games\Pyre. Enlightenment stops one short of the next level, which the exile then gains in a rite.'''
 tiles = [
     ["Wins", "/Nightwings/Wins"],
     ["Losses", "/Nightwings/Losses"],

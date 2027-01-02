@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [150, 120, 80]
 kind = "INI / config"
 markers = ["/money:i", "/select_hero:t", "/total_coins_on_location:i"]
-subtitle = '''system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.'''
+subtitle = '''system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game.'''
 tiles = [["Money", "/money:i"], ["Crystals", "/crystals:i"]]
 
 [[sections]]

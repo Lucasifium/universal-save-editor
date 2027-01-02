@@ -3,7 +3,7 @@ tab = "Survivors"
 accent = [150, 70, 50]
 kind = "I Have No Mouth, and I Must Scream save"
 markers = ["/Barometer/Gorrister"]
-subtitle = 'ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor. Close the game first.'
+subtitle = 'ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor.'
 tiles = [["Chapter", "/Chapter"]]
 
 [[sections]]

@@ -67,7 +67,7 @@ pub(super) const TORCHLIGHT3: Spec = Spec {
     accent: (214, 120, 40),
     kind: None,
     markers: &["/playerClassRowName", "/traits", "/itemInventory/entries"],
-    subtitle: tx("<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames. Close the game first."),
+    subtitle: tx("<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames."),
     tiles: &[],
     sections: &[Section {
         title: tx("Character"),
@@ -231,7 +231,7 @@ pub(super) const WUKONG: Spec = Spec {
     accent: (210, 160, 80),
     kind: Some("Black Myth: Wukong save"),
     markers: &["/Will", "/Sparks", "/Experience (total)"],
-    subtitle: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
+    subtitle: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet. Keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
     tiles: &[("Will", "/Will"), ("Sparks", "/Sparks"), ("Level", "/Level")],
     sections: &[
         Section {
@@ -759,7 +759,7 @@ pub(super) const PAYDAY2: Spec = Spec {
     accent: (200, 40, 40),
     kind: None,
     markers: &["/MoneyManager/offshore", "/ExperienceManager/level"],
-    subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and unspent perk points (the perk point total moves with them, as the game checks it). Skill points are not here: the game counts them again from the level and the skills bought. Close the game first.",
+    subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and unspent perk points (the perk point total moves with them, as the game checks it). Skill points are not here: the game counts them again from the level and the skills bought.",
     tiles: &[("Spending cash", "/MoneyManager/total"), ("Offshore account", "/MoneyManager/offshore"), ("Level", "/ExperienceManager/level")],
     sections: &[
         Section {
@@ -790,7 +790,7 @@ pub(super) const FS_FARM: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/farms/farm/@money", "/farms/farm/@loan"],
-    subtitle: "farms.xml from a savegame folder (savegame1 …) of Documents\\My Games\\FarmingSimulator2019, 2022 or 2025. The farm's money and loan. Close the game first.",
+    subtitle: "farms.xml from a savegame folder (savegame1 …) of Documents\\My Games\\FarmingSimulator2019, 2022 or 2025. The farm's money and loan.",
     tiles: &[("Money", "/farms/farm/@money"), ("Loan", "/farms/farm/@loan")],
     sections: &[Section { title: "Farm", rows: &[("Money", "/farms/farm/@money"), ("Loan", "/farms/farm/@loan")] }],
     lists: &[],
@@ -803,7 +803,7 @@ pub(super) const FS_CAREER: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/careerSavegame/settings/mapId", "/careerSavegame/statistics/playTime"],
-    subtitle: "careerSavegame.xml from a savegame folder: difficulty, game rules and play time. The farm's money is in farms.xml. Close the game first.",
+    subtitle: "careerSavegame.xml from a savegame folder: difficulty, game rules and play time. The farm's money is in farms.xml.",
     tiles: &[("Play time (minutes)", "/careerSavegame/statistics/playTime")],
     sections: &[
         Section {
@@ -827,7 +827,7 @@ pub(super) const FS17: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/careerSavegame/statistics/money", "/careerSavegame/statistics/loan"],
-    subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2017\\savegame1 …: money, loan, difficulty and game rules. Close the game first.",
+    subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2017\\savegame1 …: money, loan, difficulty and game rules.",
     tiles: &[("Money", "/careerSavegame/statistics/money"), ("Loan", "/careerSavegame/statistics/loan"), ("Play time (minutes)", "/careerSavegame/statistics/playTime")],
     sections: &[
         Section {
@@ -853,7 +853,7 @@ pub(super) const FS15: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/careerSavegame/@money", "/careerSavegame/@loan", "/careerSavegame/@isPlantWitheringEnabled"],
-    subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2015\\savegame1 …: money, loan, difficulty and the farm's totals. Close the game first.",
+    subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2015\\savegame1 …: money, loan, difficulty and the farm's totals.",
     tiles: &[("Money", "/careerSavegame/@money"), ("Loan", "/careerSavegame/@loan"), ("Play time (minutes)", "/careerSavegame/@playTime")],
     sections: &[
         Section {
@@ -921,7 +921,7 @@ pub(super) const GAS_STATION_SIM: Spec = Spec {
     accent: (230, 160, 40),
     kind: Some("Unreal Engine save (GSSSaveGame)"),
     markers: &["/PlayerSave/TotalMoney", "/GameStateSave/PopularityLevel"],
-    subtitle: "GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level. Close the game first.",
+    subtitle: "GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level.",
     tiles: &[("Player's money", "/PlayerSave/TotalMoney"), ("Station's money", "/GameStateSave/CashMoney"), ("Popularity level", "/GameStateSave/PopularityLevel")],
     sections: &[
         Section {
@@ -954,7 +954,7 @@ pub(super) const THIEF_SIM: Spec = Spec {
     accent: (90, 150, 200),
     kind: None,
     markers: &["/cash", "/skillPoints", "/experience"],
-    subtitle: "playerdata_… from Noble Muffins\\Thief Simulator\\Profile_N in AppData\\LocalLow. Cash, level, experience and skill points. Close the game first.",
+    subtitle: "playerdata_… from Noble Muffins\\Thief Simulator\\Profile_N in AppData\\LocalLow. Cash, level, experience and skill points.",
     tiles: &[("Cash", "/cash"), ("Level", "/level"), ("Skill points", "/skillPoints")],
     sections: &[Section {
         title: "Thief",
@@ -981,7 +981,7 @@ pub(super) const HOUSE_FLIPPER: Spec = Spec {
     accent: (240, 140, 50),
     kind: None,
     markers: &["/moneyProgress/Money", "/skills"],
-    subtitle: "PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics. Close the game first.",
+    subtitle: "PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics.",
     tiles: &[("Money", "/moneyProgress/Money")],
     sections: &[Section {
         title: "Statistics",
@@ -1006,7 +1006,7 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
     accent: (210, 140, 60),
     kind: None,
     markers: &["/TavernModelBase/money", "/StaffModelBase"],
-    subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. The winter and beach taverns keep their own name, gold, staff and guards. Close the game first.",
+    subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. The winter and beach taverns keep their own name, gold, staff and guards.",
     tiles: &[("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints")],
     sections: &[Section { title: "Tavern", rows: &[("Name", "/TavernModelBase/TavernName"), ("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Staff hired so far", "/StaffModelBase/PeopleHiredEver")] },
         Section { title: "Winter tavern", rows: &[("Name", "/TavernModelWinter/TavernName"), ("Money", "/TavernModelWinter/money"), ("Staff hired so far", "/StaffModelWinter/PeopleHiredEver")] },
@@ -1059,7 +1059,7 @@ pub(super) const DREDGE: Spec = Spec {
     accent: (200, 120, 60),
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/decimalVariables/funds", "/intVariables/hull-tier"],
-    subtitle: "dredge-save0.bin (and 1, 2) from AppData\\LocalLow\\Black Salt Games\\DREDGE (.NET BinaryFormatter, read and written in place). Funds, hull tier, sanity and catch counts. Close the game first.",
+    subtitle: "dredge-save0.bin (and 1, 2) from AppData\\LocalLow\\Black Salt Games\\DREDGE (.NET BinaryFormatter, read and written in place). Funds, hull tier, sanity and catch counts.",
     tiles: &[("Funds", "/decimalVariables/funds"), ("Hull tier", "/intVariables/hull-tier"), ("Sanity", "/floatVariables/sanity")],
     sections: &[
         Section { title: "Boat", rows: &[("Funds", "/decimalVariables/funds"), ("Hull tier", "/intVariables/hull-tier"), ("Sanity", "/floatVariables/sanity")] },
@@ -1086,7 +1086,7 @@ pub(super) const PC_BUILDING_SIM: Spec = Spec {
     accent: (60, 150, 220),
     kind: Some(".NET BinaryFormatter stream"),
     markers: &["/0/m_cash", "/0/m_kudos"],
-    subtitle: "A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts. Close the game first.",
+    subtitle: "A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts.",
     tiles: &[("Cash", "/2/m_cash"), ("Kudos", "/2/m_kudos")],
     sections: &[Section { title: "Career", rows: &[("Cash", "/2/m_cash"), ("Kudos", "/2/m_kudos"), ("Hard mode", "/0/m_hardMode"), ("Rent", "/2/m_rent"), ("Utility bill", "/2/m_utilityCost")] }],
     lists: &[],
@@ -1101,7 +1101,7 @@ pub(super) const OUTWARD: Spec = Spec {
     accent: (150, 130, 90),
     kind: Some("XML"),
     markers: &["/Character/PSave/Money", "/Character/PSave/Stamina"],
-    subtitle: "CharN.charc from AppData\\LocalLow\\Nine Dots Studio\\Outward\\Saves\\<id>\\<save> (gzip-compressed XML, unpacked and packed again). Silver, vitals and needs. Close the game first.",
+    subtitle: "CharN.charc from AppData\\LocalLow\\Nine Dots Studio\\Outward\\Saves\\<id>\\<save> (gzip-compressed XML, unpacked and packed again). Silver, vitals and needs.",
     tiles: &[("Silver", "/Character/PSave/Money"), ("Health", "/Character/PSave/Health"), ("Stamina", "/Character/PSave/Stamina")],
     sections: &[
         Section {
@@ -1137,7 +1137,7 @@ pub(super) const SUPRALAND: Spec = Spec {
     accent: (230, 150, 60),
     kind: Some("Unreal Engine save (Saving_C)"),
     markers: &["/PlayerCoins", "/PlayerMaxCoins"],
-    subtitle: "A save .sav from %LOCALAPPDATA%\\Supraland\\Saved\\SaveGames (Unreal GVAS). Coins, the coin limit, sword damage and counters. Close the game first.",
+    subtitle: "A save .sav from %LOCALAPPDATA%\\Supraland\\Saved\\SaveGames (Unreal GVAS). Coins, the coin limit, sword damage and counters.",
     tiles: &[("Coins", "/PlayerCoins"), ("Coin limit", "/PlayerMaxCoins"), ("Sword damage", "/SwordDamage")],
     sections: &[
         Section {
@@ -1161,7 +1161,7 @@ pub(super) const ROGUE_LEGACY_2: Spec = Spec {
     accent: (200, 90, 110),
     kind: Some(".NET BinaryFormatter (PlayerSaveData)"),
     markers: &["/GoldCollected", "/RuneOreCollected"],
-    subtitle: "Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules. Close the game first.",
+    subtitle: "Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules.",
     tiles: &[("Gold", "/GoldCollected"), ("Ore", "/EquipmentOreCollected"), ("Aether", "/RuneOreCollected"), ("New Game Plus", "/NewGamePlusLevel")],
     sections: &[
         Section {
@@ -1205,7 +1205,7 @@ pub(super) const WARM_SNOW: Spec = Spec {
     accent: (200, 60, 70),
     kind: Some(".NET BinaryFormatter (PlayerSave)"),
     markers: &["/MementoSouls", "/LifeLevel"],
-    subtitle: "save_0 (1, 2) from AppData\\LocalLow\\Gamesyo\\Warm Snow\\save (.NET BinaryFormatter, read and written in place). Souls, upgrade levels, health and difficulty. Close the game first.",
+    subtitle: "save_0 (1, 2) from AppData\\LocalLow\\Gamesyo\\Warm Snow\\save (.NET BinaryFormatter, read and written in place). Souls, upgrade levels, health and difficulty.",
     tiles: &[("Memento souls", "/MementoSouls"), ("Red souls", "/redsouls"), ("Souls", "/souls")],
     sections: &[
         Section { title: "Souls", rows: &[("Memento souls", "/MementoSouls"), ("Red souls", "/redsouls"), ("Souls", "/souls"), ("Soul jars", "/soulJarCount")] },
@@ -1235,7 +1235,7 @@ pub(super) const READY_OR_NOT: Spec = Spec {
     accent: (70, 110, 160),
     kind: Some("Unreal Engine save (ReadyOrNotMultiplayerProfile)"),
     markers: &["/LevelStats"],
-    subtitle: "LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode. Close the game first.",
+    subtitle: "LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode.",
     tiles: &[],
     sections: &[],
     lists: &[],

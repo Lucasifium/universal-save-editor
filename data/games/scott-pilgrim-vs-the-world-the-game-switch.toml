@@ -3,7 +3,7 @@ tab = "Fighters"
 accent = [220, 70, 60]
 kind = "Scott Pilgrim vs. The World: The Game (Nintendo Switch) save"
 markers = []
-subtitle = '''savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.'''
+subtitle = '''savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number.'''
 tiles = []
 
 [[sections]]

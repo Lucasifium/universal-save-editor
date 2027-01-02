@@ -103,7 +103,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Most minions"], at, Kind::I32, 1, OPEN);
         }
     }
-    Ok(b.finish(if first { KIND } else { KIND2 }, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(if first { KIND } else { KIND2 }, Checksum::None))
 }
 
 #[cfg(test)]

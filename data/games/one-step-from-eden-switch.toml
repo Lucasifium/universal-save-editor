@@ -3,7 +3,7 @@ tab = "Heroes"
 accent = [120, 110, 220]
 kind = ".NET BinaryFormatter (Hashtable)"
 markers = ["/^Keys=HellPassNum/Values", "/^Keys=UnlockLevel/Values"]
-subtitle = '''SaveData from the game's save data. Unlock level, hell passes and the heroes and kits you can pick. Close the game first.'''
+subtitle = '''SaveData from the game's save data. Unlock level, hell passes and the heroes and kits you can pick.'''
 tiles = [
     ["Unlock level", "/^Keys=UnlockLevel/Values"],
     ["Unlock experience", "/^Keys=UnlockExp/Values"],

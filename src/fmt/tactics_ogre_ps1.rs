@@ -5,7 +5,6 @@
 use super::bytes::le16;
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1;
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Tactics Ogre (PlayStation) save";
@@ -79,7 +78,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let end = d.len() - 1;
         d[end] = xor(&d[..end]);
     });
-    Ok(b.finish(KIND, fix).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND, fix))
 }
 
 #[cfg(test)]

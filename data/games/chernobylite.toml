@@ -3,7 +3,7 @@ tab = "Backpack"
 accent = [90, 190, 110]
 kind = "Chernobylite save"
 markers = ["/Backpack", "/Storage"]
-subtitle = '''SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage. Close the game first.'''
+subtitle = '''SaveGameFile.sav (the last day; earlier days are Day1.sav and so on) from %LOCALAPPDATA%\ChernobylGame\Saved\SaveGames. Skill points, and the crafting materials, ammo and medicine in your backpack and base storage.'''
 tiles = [
     ["Skill points", "/Skill points"],
 ]

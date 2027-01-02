@@ -75,7 +75,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(problem!(NoPlayer, "no players").into());
     }
     b.inside(d, put);
-    Ok(b.finish(kind, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(kind, Checksum::None))
 }
 
 #[cfg(test)]

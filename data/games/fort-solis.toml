@@ -3,7 +3,7 @@ tab = "Collectibles"
 accent = [200, 110, 40]
 kind = "Unreal Engine save (SycamorePlayerProfile)"
 markers = ["/PlayerCollectibleInventory/Items"]
-subtitle = '''PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing. Close the game first.'''
+subtitle = '''PlayerProfile.sav from %LOCALAPPDATA%\Sycamore\Saved\SaveGames. The emails, logs, posters and other collectibles in the extras menu, and the ones still missing.'''
 
 [[tables]]
 title = "Collected"

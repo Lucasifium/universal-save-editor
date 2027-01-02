@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [70, 110, 170]
 kind = "Wintermute Engine save"
 markers = ["/Story/dumrad_credit/Value"]
-subtitle = "save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first."
+subtitle = "save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses."
 
 [[tables]]
 title = "Items"

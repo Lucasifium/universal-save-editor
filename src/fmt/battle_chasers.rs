@@ -43,7 +43,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let at = locate(d)?;
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Gold"], at, Kind::U32, 0, 99_999_999);
-    Some(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

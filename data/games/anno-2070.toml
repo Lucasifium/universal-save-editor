@@ -3,7 +3,7 @@ tab = "Company"
 accent = [60, 150, 170]
 kind = "Anno 2070 save"
 markers = ["/Money/Credits"]
-subtitle = '''*.sww (one file per save, named after it) from Documents\ANNO 2070\Accounts\<id>\Savegames. Credits, licences and the goods on each of your islands. Close the game first.'''
+subtitle = '''*.sww (one file per save, named after it) from Documents\ANNO 2070\Accounts\<id>\Savegames. Credits, licences and the goods on each of your islands.'''
 tiles = [
     ["Credits", "/Money/Credits"],
     ["Licences", "/Money/Licences"],

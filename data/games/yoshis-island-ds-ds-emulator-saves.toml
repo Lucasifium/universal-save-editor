@@ -3,7 +3,6 @@ tab = "Yoshi"
 accent = [80, 170, 70]
 kind = "Yoshi's Island DS save"
 markers = ["/Player/Lives"]
-subtitle = "Close the emulator first."
 tiles = [
     ["Lives", "/Player/Lives"],
 ]

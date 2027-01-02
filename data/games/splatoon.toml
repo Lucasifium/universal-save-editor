@@ -3,7 +3,7 @@ tab = "Inkling"
 accent = [235, 110, 40]
 kind = "Splatoon save"
 markers = []
-subtitle = "save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first."
+subtitle = "save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear."
 tiles = [
     ["Money", "/Status/Money"],
     ["Level", "/Status/Level"],

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [90, 120, 80]
 kind = "Prey (2006) save"
 markers = ["/Ammo/Spirit power"]
-subtitle = '''A .save file from the savegames folder. Ammo and spirit power. Close the game first.'''
+subtitle = '''A .save file from the savegames folder. Ammo and spirit power.'''
 tiles = [
     ["Map", "/Save/Map"],
 ]

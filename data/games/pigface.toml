@@ -2,7 +2,7 @@ name = "PIGFACE"
 tab = "Exit"
 accent = [200, 60, 90]
 markers = ["/_totalMoney", "/_adhesiveAmount", "/_hospitalAmount"]
-subtitle = 'pfSaveData from AppData\LocalLow\titolovesyou\PIGFACE. Money, parts, kills and deaths. Close the game first.'
+subtitle = 'pfSaveData from AppData\LocalLow\titolovesyou\PIGFACE. Money, parts, kills and deaths.'
 tiles = [
     ["Money", "/_totalMoney"],
 ]

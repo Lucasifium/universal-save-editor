@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [140, 80, 50]
 kind = "Risen save"
 markers = ["/Hero/Learning points", "/Skills/Prospecting"]
-subtitle = '''A .save from the SaveGames folder. Gold, learning points, attributes, skills and the counts of what is in your bag. Close the game first.'''
+subtitle = '''A .save from the SaveGames folder. Gold, learning points, attributes, skills and the counts of what is in your bag.'''
 tiles = [
     ["Level", "/Hero/Level"],
     ["Experience", "/Hero/Experience"],

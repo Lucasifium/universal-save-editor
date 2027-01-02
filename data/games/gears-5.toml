@@ -3,7 +3,7 @@ tab = "Unlocks"
 accent = [190, 40, 40]
 kind = "Unreal Engine save (GearGameSaveGame)"
 markers = ["/bInconceivableCampaignUnlocked", "/bOriginalCampaignCompleted"]
-subtitle = '''geargamesavegame, the game's settings save (the Xbox app keeps it under a long code instead). The Inconceivable difficulty for the campaign and for Horde, and whether the campaign is finished. Close the game first.'''
+subtitle = '''geargamesavegame, the game's settings save (the Xbox app keeps it under a long code instead). The Inconceivable difficulty for the campaign and for Horde, and whether the campaign is finished.'''
 
 [[sections]]
 title = "Unlocks"

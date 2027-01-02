@@ -3,7 +3,7 @@ tab = "Player"
 accent = [70, 100, 160]
 kind = "Unreal save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Health, ammo and items. Close the game first.'''
+subtitle = '''A .usa file from the Save folder. Health, ammo and items.'''
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

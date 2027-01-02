@@ -3,7 +3,7 @@ tab = "Team"
 accent = [210, 110, 160]
 kind = "Godot binary save (store_var)"
 markers = ["/inventory/cookies", "/players/cat1_health"]
-subtitle = "yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first."
+subtitle = "yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health."
 tiles = [
     ["Cookies", "/inventory/cookies"],
 ]

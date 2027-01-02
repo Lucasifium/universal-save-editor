@@ -216,7 +216,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             add_gear(&mut b, &gear);
         }
     }
-    let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first."));
+    let mut doc = b.finish(KIND, Checksum::None);
     doc.rule(std::sync::Arc::new(Levels));
     Ok(doc)
 }

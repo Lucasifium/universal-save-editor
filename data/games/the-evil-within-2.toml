@@ -3,7 +3,7 @@ tab = "Player"
 accent = [150, 60, 60]
 kind = "The Evil Within 2 save"
 markers = ["/Sebastian/Green gel"]
-subtitle = '''global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo. Close the game first.'''
+subtitle = '''global.tsb from the GAME-SLOT folder you play. The other files next to it stay as they are. Green gel, weapon parts, crafting materials and ammo.'''
 tiles = [
     ["Green gel", "/Sebastian/Green gel"],
     ["Weapon parts", "/Sebastian/Weapon parts"],

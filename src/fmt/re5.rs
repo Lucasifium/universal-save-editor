@@ -201,7 +201,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         root.insert(group.into(), Value::Object(g));
     }
     let mut doc = TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B { plain: p, ps4: console }));
-    let note = if console { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Resident Evil 5 save: decrypted for you, with its checksum made again when you save.") };
+    let note = if console { "" } else { crate::i18n::tx("Resident Evil 5 save: decrypted for you, with its checksum made again when you save.") };
     doc.note = Some(note.into());
     Some(doc)
 }

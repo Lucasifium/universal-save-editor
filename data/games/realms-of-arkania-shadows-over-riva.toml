@@ -3,7 +3,6 @@ tab = "Party"
 accent = [90, 140, 90]
 kind = "Realms of Arkania: Shadows over Riva save"
 markers = ["/Characters"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Characters"

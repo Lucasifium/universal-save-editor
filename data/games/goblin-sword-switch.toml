@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [120, 180, 70]
 kind = "INI / config"
 markers = ["/gs_section/gem_bank"]
-subtitle = '''gs_data from the game's save data. Gems, crowns and the treasures found. Close the game first.'''
+subtitle = '''gs_data from the game's save data. Gems, crowns and the treasures found.'''
 tiles = [
     ["Gems", "/gs_section/gem_bank"],
     ["Potions drunk", "/gs_section/potions_drunk"],

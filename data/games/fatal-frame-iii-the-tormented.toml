@@ -3,7 +3,6 @@ tab = "Items"
 accent = [110, 90, 130]
 kind = "Fatal Frame III save"
 markers = ["/General/Points"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

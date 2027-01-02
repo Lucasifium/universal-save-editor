@@ -63,7 +63,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut doc = b.finish(KIND, Checksum::Against(fix));
     doc.rule(std::sync::Arc::new(Relics));
-    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. Giving a Gold or Platinum relic also gives the lower relics, as the game expects.")))
+    Ok(doc.with_note(crate::i18n::tx("Giving a Gold or Platinum relic also gives the lower relics, as the game expects.")))
 }
 
 /// A better relic comes with the ones below it, and taking one away takes the better ones.

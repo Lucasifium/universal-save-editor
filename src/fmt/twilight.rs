@@ -47,7 +47,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for k in live {
         add(&mut b, &[&format!("Slot {}", k + 1)], k * SLOT, tp::SLOT);
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.")))
 }
 
 /// The "owned" bit that goes with each equipped item: (equipped byte, its id, byte, bit).

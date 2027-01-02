@@ -3,7 +3,7 @@ tab = "Sniper"
 accent = [70, 140, 190]
 kind = "Sniper Ghost Warrior Contracts mission"
 markers = ["/Ammo"]
-subtitle = '''default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission. Close the game first.'''
+subtitle = '''default_main_<mission>.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. The ammo, grenades and gadgets you carry in this mission.'''
 
 [[tables]]
 title = "Ammo"

@@ -3,7 +3,7 @@ tab = "Hospital"
 accent = [60, 170, 200]
 kind = "Two Point Hospital level"
 markers = ["/Balance", "/Staff"]
-subtitle = '''<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness. Close the game first.'''
+subtitle = '''<number>.sav from %USERPROFILE%\AppData\LocalLow\Two Point Studios\Two Point Hospital\Cloud. Money, loans, and every staff member's rank, experience, salary, energy and happiness.'''
 tiles = [["Money", "/Balance"]]
 
 [[sections]]

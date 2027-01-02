@@ -3,7 +3,6 @@ tab = "Pilot"
 accent = [220, 60, 50]
 kind = "Star Wars: X-Wing pilot"
 markers = ["/Pilot/Rank"]
-subtitle = '''Close the game first.'''
 tiles = [["Rank", "/Pilot/Rank"]]
 
 [[sections]]

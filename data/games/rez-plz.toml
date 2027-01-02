@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [150, 90, 180]
 kind = ".NET BinaryFormatter (ReferenceData)"
 markers = ["/levelsCompleted", "/secretsFound", "/numberOfDeaths"]
-subtitle = "saveFileOneRef.dat. Close the game first."
+subtitle = "saveFileOneRef.dat."
 tiles = [
     ["Finished levels", "/levelsCompleted"],
     ["Secrets", "/secretsFound"],

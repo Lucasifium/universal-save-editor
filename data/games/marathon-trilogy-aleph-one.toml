@@ -3,7 +3,7 @@ tab = "Player"
 accent = [70, 160, 90]
 kind = "Marathon save (Aleph One)"
 markers = ["/Health", "/Oxygen"]
-subtitle = '''*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.'''
+subtitle = '''*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it.'''
 tiles = [
     ["Health", "/Health"],
     ["Oxygen", "/Oxygen"],

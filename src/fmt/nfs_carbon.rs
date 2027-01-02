@@ -282,7 +282,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let now: i64 = std::str::from_utf8(&text[at]).ok().and_then(|t| t.parse().ok()).ok_or(problem!(Damaged, "the money can't be read"))?;
     let editable = std::collections::HashMap::from([("/Career/Cash".to_string(), 0)]);
     let backend = Carbon { file: Arc::new(d.to_vec()) };
-    Ok(TreeDoc::new(json!({"Career": {"Cash": now}}), editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(TreeDoc::new(json!({"Career": {"Cash": now}}), editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Pilots"
 accent = [190, 140, 60]
 kind = "Star Wars Episode I: Racer (Dreamcast) save"
 markers = []
-subtitle = '''A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.'''
+subtitle = '''A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots.'''
 tiles = []
 
 [[sections]]

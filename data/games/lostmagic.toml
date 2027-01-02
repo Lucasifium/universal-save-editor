@@ -3,7 +3,6 @@ tab = "Monsters"
 accent = [90, 110, 200]
 kind = "LostMagic save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Slot 1: Monsters"

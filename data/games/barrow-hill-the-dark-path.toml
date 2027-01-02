@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [110, 130, 90]
 kind = "Wintermute Engine save"
 markers = ["/Story/bhrstage/Value"]
-subtitle = 'save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses. Close the game first.'
+subtitle = 'save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses.'
 
 [[tables]]
 title = "Items"

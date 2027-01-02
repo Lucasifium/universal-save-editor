@@ -3,7 +3,7 @@ tab = "Traveler"
 accent = [200, 110, 50]
 kind = "Cronos: The New Dawn save"
 markers = ["/Traveler"]
-subtitle = '''SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage. Close the game first.'''
+subtitle = '''SaveGameData_*.sav from %LOCALAPPDATA%\Cronos\Saved\SaveGames\<number>. Energy, crafting resources, loaded ammo, and every stack in your inventory and storage.'''
 tiles = [["Energy", "/Traveler/Energy"]]
 
 [[sections]]

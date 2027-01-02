@@ -63,7 +63,7 @@ fn parse_gamecube(d: &[u8], slots: &[(usize, usize)]) -> Result<TreeDoc, String>
             b.info(&[&slot, tx("Hours played")], (f64::from(seconds) / 360.0).round() / 10.0);
         }
     }
-    Ok(b.finish(KIND_GC, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND_GC, Checksum::None))
 }
 
 pub fn looks(d: &[u8]) -> bool {

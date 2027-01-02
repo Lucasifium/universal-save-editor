@@ -105,7 +105,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err("a new game without anything to change yet".into());
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

@@ -2,7 +2,7 @@ name = "Crossy Road"
 tab = "Player"
 accent = [120, 180, 70]
 markers = ["/cs", "/cc", "/tce", "/tcs"]
-subtitle = '''latest-save.dat from the game's save folder. Close the game first.'''
+subtitle = '''latest-save.dat from the game's save folder.'''
 tiles = [
     ["Coins", "/cc"],
     ["High score", "/hs"],

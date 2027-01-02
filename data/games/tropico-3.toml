@@ -3,7 +3,7 @@ tab = "Island"
 accent = [60, 150, 140]
 kind = "Tropico 3 save"
 markers = ["/Treasury"]
-subtitle = '''<save name>.sav (one file per save, named after it) from %APPDATA%\Tropico 3\Saves. The treasury, and the Swiss bank account once it holds money. Close the game first.'''
+subtitle = '''<save name>.sav (one file per save, named after it) from %APPDATA%\Tropico 3\Saves. The treasury, and the Swiss bank account once it holds money.'''
 tiles = [
     ["Treasury", "/Treasury"],
 ]

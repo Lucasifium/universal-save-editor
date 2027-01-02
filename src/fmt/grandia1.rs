@@ -98,9 +98,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     if is_hd(d) {
-        return Ok(b.finish(KIND_HD, Checksum::None).with_note(crate::i18n::tx("Close the game first. The save keeps no checksum. A skill is learned by each character whose box says Yes; items in a character's pack can be anything the game knows (equipment, key items and consumables share one list).")));
+        return Ok(b.finish(KIND_HD, Checksum::None).with_note(crate::i18n::tx("The save keeps no checksum. A skill is learned by each character whose box says Yes; items in a character's pack can be anything the game knows (equipment, key items and consumables share one list).")));
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The game keeps no checksum. A skill is learned by each character whose box says Yes; items in a character's pack can be anything the game knows (equipment, key items and consumables share one list).")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The game keeps no checksum. A skill is learned by each character whose box says Yes; items in a character's pack can be anything the game knows (equipment, key items and consumables share one list).")))
 }
 
 #[cfg(test)]

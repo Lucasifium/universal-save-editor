@@ -3,7 +3,6 @@ tab = "Sides"
 accent = [90, 150, 60]
 kind = "Tiberian Sun save"
 markers = ["/Your side/Credits"]
-subtitle = '''Close the game first.'''
 tiles = [
     ["Side", "/Your side/Name"],
     ["Credits", "/Your side/Credits"],

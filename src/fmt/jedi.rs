@@ -482,7 +482,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     int(&mut b, &[g, "Deaths"], &player, "NumDeaths", 999_999);
     int(&mut b, &[g, "Revives used"], &player, "TotalRevives", 999_999);
     offer(&mut b, d);
-    Ok(b.finish_with(KIND, Checksum::None, Some(unlock)).with_note(crate::i18n::tx("Close the game first. Skill points are what the skill tree spends.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(unlock)).with_note(crate::i18n::tx("Skill points are what the skill tree spends.")))
 }
 
 #[cfg(test)]

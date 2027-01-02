@@ -8,7 +8,6 @@
 //! MIT-licensed save editors in RyudoSynbios/game-tools-collection (see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Choices, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 use std::io::{Read, Write};
@@ -369,7 +368,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     fill(&mut b, g, 0, None, None);
     let checksum = if matches!(g.key, "hod" | "aos") { Checksum::None } else { Checksum::Custom(seal) };
-    Ok(b.finish_with(g.kind, checksum, Some(post)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish_with(g.kind, checksum, Some(post)))
 }
 
 pub fn looks_collection(d: &[u8]) -> bool {
@@ -392,7 +391,7 @@ pub fn parse_collection(d: &[u8]) -> Result<TreeDoc, String> {
         from += image.len();
     }
     b.inside(d, repack);
-    Ok(b.finish_with(kind, Checksum::None, Some(post)).with_note(tx("Close the game first.")))
+    Ok(b.finish_with(kind, Checksum::None, Some(post)))
 }
 
 #[cfg(test)]

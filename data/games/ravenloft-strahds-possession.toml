@@ -3,7 +3,6 @@ tab = "Party"
 accent = [120, 50, 70]
 kind = "Ravenloft: Strahd's Possession save"
 markers = ["/Characters", "/Attributes"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Characters"

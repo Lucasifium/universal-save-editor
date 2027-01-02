@@ -206,7 +206,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let mut b = r.b;
     b.inside(d, |_, inner| turn(inner));
-    Some(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

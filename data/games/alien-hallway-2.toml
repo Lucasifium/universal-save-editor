@@ -3,7 +3,7 @@ tab = "Profile"
 accent = [90, 150, 60]
 kind = "INI / config"
 markers = ["/global/Money", "/armoury/UpgradeArmoryUnit"]
-subtitle = "The save.ini file of the game. Your money. Close the game first."
+subtitle = "The save.ini file of the game. Your money."
 tiles = [
     ["Money", "/global/Money"],
 ]

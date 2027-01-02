@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["General", &format!("{who}: maximum health")], p.health + 4 * i + 2, Kind::U16, most / 2, i64::from(full).max(most));
     }
     carried(&mut b, d, p, 0, |name| name.to_string(), true);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. A weapon can be tuned as far as the merchant offers in this save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("A weapon can be tuned as far as the merchant offers in this save.")))
 }
 
 /// What the hero carries, in a save whose tables start `base` bytes in; `named` words the row of an

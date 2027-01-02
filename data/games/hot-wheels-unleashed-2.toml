@@ -3,7 +3,7 @@ tab = "Garage"
 accent = [240, 110, 30]
 kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
 markers = ["/PlayerProfile/CurrenciesData/Coins", "/PlayerProfile/CurrenciesData/UpgradeKits"]
-subtitle = '''PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals. Close the game first.'''
+subtitle = '''PlayerProfile.sav from %LOCALAPPDATA%\hotwheels2\Saved\SaveGames. Coins, upgrade kits, skill points, spin tokens and totals.'''
 tiles = [["Coins", "/PlayerProfile/CurrenciesData/Coins"], ["Upgrade kits", "/PlayerProfile/CurrenciesData/UpgradeKits"], ["Skill points", "/PlayerProfile/CurrenciesData/SkillPoints"], ["Spin tokens", "/PlayerProfile/CurrenciesData/SpinTokens"]]
 
 [[sections]]

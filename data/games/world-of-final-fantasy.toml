@@ -3,7 +3,6 @@ tab = "Mirages"
 accent = [80, 110, 180]
 kind = "World of Final Fantasy save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Player"

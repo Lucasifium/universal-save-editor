@@ -3,7 +3,7 @@ tab = "Stash"
 accent = [120, 170, 90]
 kind = "Unreal Engine save (SG_GarbageCurrency_C)"
 markers = ["/GarbageCurrency"]
-subtitle = "GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first."
+subtitle = "GarbageCurrency_i.sav from the game's saves folder. The garbage money you have."
 tiles = [["Money", "/GarbageCurrency"]]
 
 [[sections]]

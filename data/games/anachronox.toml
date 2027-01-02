@@ -3,7 +3,7 @@ tab = "Party"
 accent = [70, 80, 150]
 kind = "Anachronox save"
 markers = ["/Party/Money"]
-subtitle = '''An anoxsave file from the save folder. Money and healing supplies. Close the game first.'''
+subtitle = '''An anoxsave file from the save folder. Money and healing supplies.'''
 tiles = [
     ["Money", "/Party/Money"],
 ]

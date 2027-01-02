@@ -3,7 +3,7 @@ tab = "Player"
 accent = [110, 70, 130]
 kind = "Clive Barker's Undying save"
 markers = ["/Save/Level"]
-subtitle = '''The Current.sav file from the folder of a save. Health, mana, ammo and items. Close the game first.'''
+subtitle = '''The Current.sav file from the folder of a save. Health, mana, ammo and items.'''
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

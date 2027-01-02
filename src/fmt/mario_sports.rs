@@ -80,7 +80,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&[&slot, &row, "Experience"], at + game.experience, Kind::U32, 0, MOST);
         }
     }
-    Ok(b.finish(game.kind, Checksum::Against(seal)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(game.kind, Checksum::Against(seal)))
 }
 
 #[cfg(test)]

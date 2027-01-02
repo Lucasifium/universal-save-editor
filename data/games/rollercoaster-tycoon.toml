@@ -3,7 +3,7 @@ tab = "Park"
 accent = [230, 90, 70]
 kind = "RollerCoaster Tycoon save"
 markers = ["/Park/Cash", "/Park/Bank loan"]
-subtitle = "A saved park (.SV4) from the game's Saved Games folder: Added Attractions and Loopy Landscapes parks too. The park's cash, bank loan, maximum loan and entrance fee. Close the game first."
+subtitle = "A saved park (.SV4) from the game's Saved Games folder: Added Attractions and Loopy Landscapes parks too. The park's cash, bank loan, maximum loan and entrance fee."
 tiles = [
     ["Cash", "/Park/Cash"],
     ["Bank loan", "/Park/Bank loan"],

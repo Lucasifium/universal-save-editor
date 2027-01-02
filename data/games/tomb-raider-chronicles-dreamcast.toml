@@ -3,7 +3,6 @@ tab = "Lara"
 accent = [150, 110, 60]
 kind = "Tomb Raider Chronicles (Dreamcast) save"
 markers = []
-subtitle = "Close the emulator first."
 tiles = [
     ["Level", "/Info/Level"],
 ]

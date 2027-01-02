@@ -123,7 +123,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     view.insert("Tabs".into(), Value::Array(tabs));
     let backend = StashBackend { data: Arc::new(d.to_vec()), targets };
     let note = if exact {
-        crate::i18n::tx("The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.")
+        crate::i18n::tx("The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets.")
     } else {
         crate::i18n::tx("Items are shown but can't be changed in this file: it isn't written back exactly as it was read.")
     };

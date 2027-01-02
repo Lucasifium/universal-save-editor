@@ -3,7 +3,6 @@ tab = "Supplies"
 accent = [140, 110, 190]
 kind = "Scooby-Doo! Night of 100 Frights save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Supplies"

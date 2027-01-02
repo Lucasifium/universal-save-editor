@@ -3,7 +3,7 @@ tab = "Pilot"
 accent = [90, 110, 140]
 kind = "TIE Fighter pilot"
 markers = ["/Pilot/Rank", "/Pilot/Secret Order"]
-subtitle = '''A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills. Close the game first.'''
+subtitle = '''A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills.'''
 tiles = [
     ["Rank", "/Pilot/Rank"],
     ["Score", "/Pilot/Score"],

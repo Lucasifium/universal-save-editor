@@ -1167,12 +1167,12 @@ fn parse_profile(d: &[u8], lay: &Layout) -> Result<TreeDoc, String> {
     let (kind, note) = if wl {
         (
             KIND_WL_PROFILE,
-            crate::i18n::tx("Skeleton keys, Myth Rank, bank and lost loot SDU levels can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Bank gear is counted, not shown. Close the game first, and turn off cloud saves for it, or the old profile may come back."),
+            crate::i18n::tx("Skeleton keys, Myth Rank, bank and lost loot SDU levels can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Bank gear is counted, not shown. Turn cloud saves off for this game first, or the old save may come back."),
         )
     } else {
         (
             KIND_PROFILE,
-            crate::i18n::tx("Keys, Guardian Rank tokens, bank and lost loot SDU levels and bank gear can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Close the game first, and turn off cloud saves for it, or the old profile may come back."),
+            crate::i18n::tx("Keys, Guardian Rank tokens, bank and lost loot SDU levels and bank gear can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Turn cloud saves off for this game first, or the old save may come back."),
         )
     };
     Ok(TreeDoc::new(Value::Object(view), editable, kind, Box::new(backend)).with_note(note))

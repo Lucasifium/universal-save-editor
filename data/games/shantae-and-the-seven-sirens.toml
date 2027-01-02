@@ -3,7 +3,7 @@ tab = "Shantae"
 accent = [150, 60, 170]
 kind = "Shantae and the Seven Sirens save"
 markers = []
-subtitle = '''save<n>.sav from %APPDATA%\Wayforward\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.'''
+subtitle = '''save<n>.sav from %APPDATA%\Wayforward\ShantaeSiren. The gems of each file. A save from the Switch opens too.'''
 tiles = []
 
 [[sections]]

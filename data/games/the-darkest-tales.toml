@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [128, 82, 160]
 kind = "XML"
 markers = ["/GameState/SkillTree/iLightSkillTree", "/GameState/Vars/currentExp"]
-subtitle = '''GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.'''
+subtitle = '''GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked.'''
 tiles = [
     ["Level", "/GameState/Vars/currentLevel"],
     ["Skill points", "/GameState/Vars/availableSkillPts"],

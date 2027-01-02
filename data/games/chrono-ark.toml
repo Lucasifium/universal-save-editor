@@ -3,7 +3,7 @@ tab = "Ark"
 accent = [90, 110, 200]
 kind = "XML"
 markers = ["/NewSaveData/TimeMoney", "/NewSaveData/SaveMoney"]
-subtitle = '''Save1.sav from %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk. Time money and the gold kept between runs. Close the game first.'''
+subtitle = '''Save1.sav from %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk. Time money and the gold kept between runs.'''
 tiles = [
     ["Time money", "/NewSaveData/TimeMoney"],
     ["Saved money", "/NewSaveData/SaveMoney"],

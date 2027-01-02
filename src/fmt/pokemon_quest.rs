@@ -139,7 +139,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let sum = sign(d);
         d[HMAC].copy_from_slice(&sum);
     };
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 #[cfg(test)]

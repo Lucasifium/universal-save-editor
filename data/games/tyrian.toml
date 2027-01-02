@@ -3,7 +3,6 @@ tab = "Saves"
 accent = [230, 120, 40]
 kind = "Tyrian saves"
 markers = ["/Saves"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Saves"

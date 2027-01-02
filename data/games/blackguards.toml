@@ -3,7 +3,7 @@ tab = "Party"
 accent = [170, 60, 50]
 kind = "Blackguards save"
 markers = ["/1/_party/_players/0/name", "/1/_party/_money/_ducats"]
-subtitle = '''<name>.sav from %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards\<number>\save. Money, and each hero's adventure points, weapon skills, talents and spells. Close the game first.'''
+subtitle = '''<name>.sav from %LOCALAPPDATA%\Daedalic Entertainment GmbH\Blackguards\<number>\save. Money, and each hero's adventure points, weapon skills, talents and spells.'''
 tiles = [
     ["Ducats", "/1/_party/_money/_ducats"],
     ["Silver", "/1/_party/_money/_silver"],

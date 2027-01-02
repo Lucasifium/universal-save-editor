@@ -3,7 +3,7 @@ tab = "Player"
 accent = [90, 140, 110]
 kind = "MDK save"
 markers = ["/Player"]
-subtitle = '''*.SAV from Saves. Health and the next level. Close the game first.'''
+subtitle = '''*.SAV from Saves. Health and the next level.'''
 tiles = [
     ["Health", "/Player/Health"],
     ["Next level", "/Player/Next level"],

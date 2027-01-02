@@ -2,7 +2,7 @@ name = "Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale!! (Switch)"
 tab = "Duelist"
 accent = [230, 60, 50]
 markers = ["/user_data/game_money", "/card_data/card_params"]
-subtitle = '''GeneralSaveData.json from the game's save data. Money, wins and duel points. Close the game first.'''
+subtitle = '''GeneralSaveData.json from the game's save data. Money, wins and duel points.'''
 tiles = [
     ["Money", "/user_data/game_money"],
     ["Duel points", "/user_data/player_data/online_duel_point"],

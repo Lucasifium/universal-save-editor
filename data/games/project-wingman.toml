@@ -3,7 +3,7 @@ tab = "Conquest"
 accent = [80, 130, 200]
 kind = "Unreal Engine save (ConquestSaveGame_C)"
 markers = ["/CQ_AircraftUnlock", "/PersistentCash", "/ThermalEngines"]
-subtitle = 'Conquest.sav from AppData\Local\ProjectWingman\Saved\SaveGames. Credits, alert level and unlocked aircraft of a Conquest run. Close the game first.'
+subtitle = 'Conquest.sav from AppData\Local\ProjectWingman\Saved\SaveGames. Credits, alert level and unlocked aircraft of a Conquest run.'
 tiles = [
     ["Credits", "/Cash"],
     ["Kept credits", "/PersistentCash"],

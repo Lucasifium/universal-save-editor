@@ -3,7 +3,7 @@ tab = "Guard"
 accent = [200, 120, 40]
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/prisonMoney", "/playerMoney", "/PrisonName"]
-subtitle = '''<letters and numbers>.dat (one file per save) from %USERPROFILE%\AppData\LocalLow\Baked Games\Prison Simulator\Data. Money, skill points and what you carry. Close the game first.'''
+subtitle = '''<letters and numbers>.dat (one file per save) from %USERPROFILE%\AppData\LocalLow\Baked Games\Prison Simulator\Data. Money, skill points and what you carry.'''
 tiles = [
     ["Money", "/playerMoney"],
     ["Prison funds", "/prisonMoney"],

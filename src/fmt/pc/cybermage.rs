@@ -6,7 +6,6 @@
 use super::super::bytes::{le16, le32};
 use super::super::fields::{open_to, Builder, Checksum, Kind};
 use super::ODD;
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "CyberMage save";
@@ -74,7 +73,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err(ODD.into());
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

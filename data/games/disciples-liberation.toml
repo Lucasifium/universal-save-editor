@@ -3,7 +3,7 @@ tab = "Party"
 accent = [150, 60, 60]
 kind = "Disciples: Liberation save"
 markers = ["/Player/Units", "/Player/UnspentSkillPoints"]
-subtitle = '''ManualSave__slotData_<number>.d4s from %APPDATA%\Kalypso Media\Disciples Liberation\Saves\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own. Close the game first.'''
+subtitle = '''ManualSave__slotData_<number>.d4s from %APPDATA%\Kalypso Media\Disciples Liberation\Saves\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own.'''
 tiles = [
     ["Gold", "/Player/Resources/items/2"],
 ]
@@ -11,8 +11,6 @@ tiles = [
 [[sections]]
 title = "Avyanna"
 rows = [
-    ["Level", "/Player/Units/0/Stats/Level"],
-    ["Experience", "/Player/Units/0/Stats/Experience"],
     ["Unspent skill points", "/Player/UnspentSkillPoints"],
     ["Gold", "/Player/Resources/items/2"],
 ]

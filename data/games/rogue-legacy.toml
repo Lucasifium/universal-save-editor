@@ -3,7 +3,7 @@ tab = "Heir"
 accent = [200, 160, 70]
 kind = "Rogue Legacy character"
 markers = ["/Character/Gold", "/Progress/Hours played"]
-subtitle = '''RogueLegacyPlayer.rcdat of a profile (also the AutoSave_ copy, which the game loads first). The heir's gold, health, mana, class, traits, spells and special item, the permanent stat bonuses, progress and the hours played. The manor's skills are in RogueLegacyBP.rcdat. Close the game first.'''
+subtitle = '''RogueLegacyPlayer.rcdat of a profile (also the AutoSave_ copy, which the game loads first). The heir's gold, health, mana, class, traits, spells and special item, the permanent stat bonuses, progress and the hours played. The manor's skills are in RogueLegacyBP.rcdat.'''
 tiles = [
     ["Gold", "/Character/Gold"],
     ["Hours played", "/Progress/Hours played"],

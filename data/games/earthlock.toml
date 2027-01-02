@@ -3,7 +3,7 @@ tab = "Party"
 accent = [90, 150, 130]
 kind = "Earthlock save"
 markers = ["/m_partySave", "/m_questSave"]
-subtitle = '''Earthlock_Save_<time>.efom from AppData\LocalLow\Snowcastle Games\Earthlock. Money and the level of everyone in the party. Close the game first.'''
+subtitle = '''Earthlock_Save_<time>.efom from AppData\LocalLow\Snowcastle Games\Earthlock. Money and the level of everyone in the party.'''
 tiles = [
     ["Money", "/m_partySave/m_currentEra/m_inventory/m_money"],
 ]

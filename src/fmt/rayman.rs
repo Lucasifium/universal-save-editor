@@ -35,7 +35,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             flag(&mut b, &["Levels", name, &format!("Electoon cage {}", i + 1)], *at, *bit);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The level totals and the completion rate in the save's title are written again from the unlock and cage flags.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The level totals and the completion rate in the save's title are written again from the unlock and cage flags.")))
 }
 
 fn fix(d: &mut Vec<u8>) {

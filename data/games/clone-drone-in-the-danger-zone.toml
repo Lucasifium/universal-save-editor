@@ -2,7 +2,7 @@ name = "Clone Drone in the Danger Zone"
 tab = "Challenges"
 accent = [90, 170, 230]
 markers = ["/BowOnlyChallenge/HasBeatenChallenge"]
-subtitle = '''ChallengeData.json from %USERPROFILE%\AppData\LocalLow\Doborog\Clone Drone in the Danger Zone. Which challenges are beaten. Close the game first.'''
+subtitle = '''ChallengeData.json from %USERPROFILE%\AppData\LocalLow\Doborog\Clone Drone in the Danger Zone. Which challenges are beaten.'''
 
 [[tables]]
 title = "Challenges"

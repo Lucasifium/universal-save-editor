@@ -272,7 +272,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish_with(KIND, Checksum::None, Some(upgrade)).with_note(crate::i18n::tx("Close the game or emulator first. Key items and the map are not edited. Item names show in English.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(upgrade)).with_note(crate::i18n::tx("Key items and the map are not edited. Item names show in English.")))
 }
 
 #[cfg(test)]

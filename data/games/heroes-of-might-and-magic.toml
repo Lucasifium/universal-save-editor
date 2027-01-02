@@ -3,7 +3,6 @@ tab = "Players"
 accent = [150, 110, 50]
 kind = "Heroes of Might and Magic save"
 markers = ["/Players", "/Heroes"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Players"

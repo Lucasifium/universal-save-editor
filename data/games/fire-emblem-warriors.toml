@@ -3,7 +3,7 @@ tab = "Party"
 accent = [60, 100, 190]
 kind = "Fire Emblem Warriors save"
 markers = ["/General/Gold", "/Materials"]
-subtitle = "scenario<N>. Gold, materials, and the level and experience of every hero. Close the emulator first."
+subtitle = "scenario<N>. Gold, materials, and the level and experience of every hero."
 tiles = [
     ["Gold", "/General/Gold"],
 ]

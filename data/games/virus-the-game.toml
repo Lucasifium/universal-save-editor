@@ -3,7 +3,7 @@ tab = "Game"
 accent = [60, 140, 90]
 kind = "Virus: The Game save"
 markers = ["/Game/Level"]
-subtitle = '''A game<number>.sav file from the game folder. The level you play. Close the game first.'''
+subtitle = '''A game<number>.sav file from the game folder. The level you play.'''
 
 [[sections]]
 title = "Game"

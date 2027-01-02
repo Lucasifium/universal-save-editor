@@ -3,7 +3,7 @@ tab = "Rad"
 accent = [110, 80, 210]
 kind = "Unreal Engine save (RadSaveGame)"
 markers = ["/Progress/TotalGems", "/Progress/DustySlam"]
-subtitle = 'DustysMemories.sav from AppData\Local\Rad\Saved\SaveGames. Ammo, extra lives, gems and level progress. Close the game first.'
+subtitle = 'DustysMemories.sav from AppData\Local\Rad\Saved\SaveGames. Ammo, extra lives, gems and level progress.'
 tiles = [
     ["Ammo", "/Progress/Ammo"],
     ["Gems", "/Progress/TotalGems"],

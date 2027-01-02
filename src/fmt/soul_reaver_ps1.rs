@@ -59,7 +59,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.tick(&[group, name], at + 4, Kind::U32, bit);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

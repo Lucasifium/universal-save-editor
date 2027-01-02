@@ -340,7 +340,7 @@ pub fn parse(outer: &[u8]) -> Option<TreeDoc> {
     let view = json!({"Game": {"Hours played": (f64::from(played) / 360.0).round() / 10.0}, "Riddler": lists});
     let editable: HashMap<String, usize> = areas.iter().enumerate().map(|(i, a)| (format!("/Riddler/{a}"), i)).collect();
     let doc = TreeDoc::new(view, editable, KIND, Box::new(Riddler { outer: outer.to_vec(), have, areas }));
-    Some(doc.with_note(tx("Close the game and turn off Steam cloud saves first.")))
+    Some(doc.with_note(tx("Turn Steam Cloud off for this game first.")))
 }
 
 /// The names of an area's collectibles that are found, in the order of `NAMES`.

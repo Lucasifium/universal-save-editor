@@ -3,7 +3,7 @@ tab = "City"
 accent = [60, 150, 110]
 kind = "SimCity 4 city"
 markers = ["/City/Funds"]
-subtitle = '''City - <name>.sc4 from Documents\SimCity 4\Regions\<region>. The city's funds, with its mayor and population shown. Close the game first.'''
+subtitle = '''City - <name>.sc4 from Documents\SimCity 4\Regions\<region>. The city's funds, with its mayor and population shown.'''
 tiles = [
     ["Funds", "/City/Funds"],
     ["Residents", "/City/Residents"],

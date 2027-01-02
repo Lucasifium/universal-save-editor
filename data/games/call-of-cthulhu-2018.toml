@@ -3,7 +3,7 @@ tab = "Investigator"
 accent = [70, 120, 90]
 kind = "Call of Cthulhu save (2018)"
 markers = ["/Skills/Investigation", "/Skills/Occultism"]
-subtitle = '''SaveSlot_00.sav from %LOCALAPPDATA%\CallOfCthulhu\Saved\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.'''
+subtitle = '''SaveSlot_00.sav from %LOCALAPPDATA%\CallOfCthulhu\Saved\SaveGames. Edward Pierce's seven skills, in percent.'''
 
 [[sections]]
 title = "Skills"

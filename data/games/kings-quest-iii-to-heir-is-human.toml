@@ -3,7 +3,7 @@ tab = "Gwydion"
 accent = [120, 100, 180]
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=KQ3"]
-subtitle = '''KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.'''
+subtitle = '''KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries.'''
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

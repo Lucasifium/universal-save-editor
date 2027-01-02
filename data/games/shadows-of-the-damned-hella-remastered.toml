@@ -3,7 +3,7 @@ tab = "Garcia"
 accent = [180, 50, 60]
 kind = "Shadows of the Damned save"
 markers = ["/White gems"]
-subtitle = '''AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.'''
+subtitle = '''AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition.'''
 tiles = [
     ["White gems", "/White gems"],
     ["Red gems", "/Red gems"],

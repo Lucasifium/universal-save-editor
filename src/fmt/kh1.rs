@@ -75,7 +75,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Stock", cat, &key], 0x499 + *i as usize, Kind::U8, 0, if ty == 4 { 1 } else { 99 });
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. A stock number is how many you own (99 at most; key items 0 or 1). The Final Mix only items (synthesis materials) are listed for every release but only matter in Final Mix.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("A stock number is how many you own (99 at most; key items 0 or 1). The Final Mix only items (synthesis materials) are listed for every release but only matter in Final Mix.")))
 }
 
 const ITEMS: &[(u8, u8, bool, &str)] = &[

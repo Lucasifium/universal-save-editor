@@ -77,7 +77,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Force", name], RECORD_AT + FORCE_AT + 4 * i, Kind::I32, 0, MAX_FORCE);
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx(
-        "Close the game first. Level only changes the number the game shows; the stat points a level gives are not added.",
+        "Level only changes the number the game shows; the stat points a level gives are not added.",
     )))
 }
 
@@ -136,7 +136,7 @@ pub fn parse_older(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Slots", &slot, name], at + FORCE_AT + 4 * i, Kind::I32, 0, MAX_FORCE);
         }
     }
-    let note = crate::i18n::tx("Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.");
+    let note = crate::i18n::tx("This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.");
     Ok(b.finish(KIND_OLDER, Checksum::None).with_note(note))
 }
 

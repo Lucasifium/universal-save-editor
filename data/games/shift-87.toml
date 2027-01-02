@@ -2,7 +2,7 @@ name = "Shift 87"
 tab = "Anomalies"
 accent = [90, 160, 110]
 markers = ["/data/value/seenAnomalieNames", "/data/value/hasCompletedGame"]
-subtitle = '''Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished. Close the game first.'''
+subtitle = '''Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves. The anomalies you have seen and whether the game is finished.'''
 
 [[sections]]
 title = "Progress"

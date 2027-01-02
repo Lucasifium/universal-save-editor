@@ -131,7 +131,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !played {
         return Err(problem!(Missing, "no game has been started in this save").into());
     }
-    let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first."));
+    let mut doc = b.finish(KIND, Checksum::None);
     for (slot, names) in bags {
         let bag: Vec<Value> = names.as_array().into_iter().flatten().enumerate().map(|(i, name)| {
             let amount = doc.view[&slot]["Backpack"][i.to_string()]["Amount"].clone();

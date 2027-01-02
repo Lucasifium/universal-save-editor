@@ -3,7 +3,7 @@ tab = "Player"
 accent = [130, 60, 50]
 kind = "Rune save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Health and rune power. Close the game first.'''
+subtitle = '''A .usa file from the Save folder. Health and rune power.'''
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

@@ -3,7 +3,7 @@ tab = "Pilot"
 accent = [60, 150, 170]
 kind = "X3: Albion Prelude save"
 markers = ["/Player/Ship", "/Player/Money"]
-subtitle = '''X<number>.sav from Documents\Egosoft\X3AP\save. The credits on your account. Close the game first.'''
+subtitle = '''X<number>.sav from Documents\Egosoft\X3AP\save. The credits on your account.'''
 tiles = [
     ["Credits", "/Player/Money"],
 ]

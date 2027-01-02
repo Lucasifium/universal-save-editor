@@ -3,7 +3,7 @@ tab = "Missions"
 accent = [90, 120, 70]
 kind = "Unreal Engine save (CGStatTrackingGlobalSave)"
 markers = ["/StatTrackingMapSave"]
-subtitle = '''StatTrackingGlobal.sav in %LOCALAPPDATA%\Commandos\Saved\SaveGames. The best time and the feats of every mission you have finished. Close the game first.'''
+subtitle = '''StatTrackingGlobal.sav in %LOCALAPPDATA%\Commandos\Saved\SaveGames. The best time and the feats of every mission you have finished.'''
 tiles = []
 
 [[tables]]

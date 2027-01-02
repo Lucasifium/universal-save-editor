@@ -3,7 +3,6 @@ tab = "Character"
 accent = [120, 100, 80]
 kind = "Moria save"
 markers = ["/Character/Gold", "/Stats/Wisdom"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Character"

@@ -3,7 +3,6 @@ tab = "Stories"
 accent = [40, 100, 210]
 kind = "Sonic the Hedgehog 2006 save"
 markers = ["/Stories/Sonic's story/Lives"]
-subtitle = "Close the game first."
 tiles = [
     ["Gold rings", "/Stories/Sonic's story/Rings"],
     ["Lives", "/Stories/Sonic's story/Lives"],

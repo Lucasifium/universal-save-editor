@@ -67,7 +67,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         b.info(&["Can hold", label], top);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

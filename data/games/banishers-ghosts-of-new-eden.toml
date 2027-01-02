@@ -3,7 +3,7 @@ tab = "Red and Antea"
 accent = [120, 170, 200]
 kind = "Unreal Engine save (NWDGameSaveData)"
 markers = ["/Equipment/Inventory/Currency_Gold", "/MetaDataArchive/AsBin"]
-subtitle = '''BNS<date>.sav in %LOCALAPPDATA%\Banishers Ghosts of New Eden\Saved\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown. Close the game first.'''
+subtitle = '''BNS<date>.sav in %LOCALAPPDATA%\Banishers Ghosts of New Eden\Saved\SaveGames. Gold, witch coins, experience, skill points and materials. A value you have none of yet is not in the save, so it is not shown.'''
 tiles = [["Gold", "/Equipment/Inventory/Currency_Gold"], ["Experience", "/Equipment/Inventory/Currency_Experience"], ["Witch coins", "/Equipment/Inventory/Currency_WitchCoin"]]
 
 [[sections]]

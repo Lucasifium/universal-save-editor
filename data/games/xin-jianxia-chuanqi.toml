@@ -3,7 +3,6 @@ tab = "Party"
 accent = [70, 130, 150]
 kind = ".NET BinaryFormatter (GameArchive)"
 markers = ["/itemInfo/nMoney", "/actors/actorList", "/sceneInfo/sceneData"]
-subtitle = "Close the game first."
 tiles = [
     ["Money", "/itemInfo/nMoney"],
 ]

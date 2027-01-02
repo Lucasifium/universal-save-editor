@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [70, 120, 60]
 kind = "Robin Hood: The Legend of Sherwood save"
 markers = ["/Campaign/Money", "/Merry men"]
-subtitle = '''A Savegame file, QuickSave or Sherwood from Savegame\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man. Close the game first.'''
+subtitle = '''A Savegame file, QuickSave or Sherwood from Savegame\Profile_001 in the game's folder (not the ones ending in _t, those are pictures). Money for the ransom, clovers, and the health, skills and supplies of every man.'''
 tiles = [
     ["Money", "/Campaign/Money"],
     ["Clovers", "/Campaign/Clovers"],

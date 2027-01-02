@@ -3,7 +3,7 @@ tab = "Racer"
 accent = [230, 150, 30]
 kind = "Unreal Engine save (AfrPersistentUser)"
 markers = ["/ShopData/AvailableCoins", "/PlayerStats/ChampionshipWon", "/PlayerStats/QuickRaceWon"]
-subtitle = 'GameProgression.sav from AppData\Local\3DClouds\FF\Saved\SaveGames. Coins and race totals. Close the game first.'
+subtitle = 'GameProgression.sav from AppData\Local\3DClouds\FF\Saved\SaveGames. Coins and race totals.'
 tiles = [
     ["Coins", "/ShopData/AvailableCoins"],
 ]

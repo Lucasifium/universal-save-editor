@@ -3,7 +3,7 @@ tab = "Player"
 accent = [150, 60, 50]
 kind = "Lords of the Fallen (2023) save"
 markers = ["/Player/Radiance"]
-subtitle = '''Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage. Close the game first.'''
+subtitle = '''Save<number>.sav from %LOCALAPPDATA%\LOTF2\Saved\SaveGames. Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage.'''
 tiles = [["Level", "/Player/Level"], ["Vigor", "/Player/Vigor"]]
 
 [[sections]]

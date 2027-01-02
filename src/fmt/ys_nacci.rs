@@ -78,7 +78,7 @@ fn settle_base(p: &mut [u8]) {
 }
 
 fn note() -> String {
-    tx("Close the game and turn off Steam cloud saves first. The game's two checksums are rewritten.").to_string()
+    tx("Turn Steam Cloud off for this game first. The game's two checksums are rewritten.").to_string()
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {

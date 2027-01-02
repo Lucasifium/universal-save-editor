@@ -1,7 +1,6 @@
 //! Mario Kart 8 Deluxe (Switch): `userdata.dat`, with a CRC-32 of its body in the header.
 
 use super::fields::{Builder, Checksum, Kind, OPEN};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Mario Kart 8 Deluxe save";
@@ -38,7 +37,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let c = crc(d);
         d[CRC..CRC + 4].copy_from_slice(&c);
     });
-    Ok(b.finish(KIND, checksum).with_note(tx("Close the game or emulator first.")))
+    Ok(b.finish(KIND, checksum))
 }
 
 #[cfg(test)]

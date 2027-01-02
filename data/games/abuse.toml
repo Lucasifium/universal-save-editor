@@ -3,7 +3,6 @@ tab = "Player"
 accent = [90, 100, 130]
 kind = "Abuse save"
 markers = ["/Player/Health", "/Ammo"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Player"

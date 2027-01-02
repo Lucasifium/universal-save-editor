@@ -62,7 +62,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (name, at) in GEAR {
         b.pick(&["Gear", name], at, Kind::U16, &[("No".to_string(), 0xFFFF), ("Yes".to_string(), 1)]);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. A quantity of -1 means that Snake doesn't have the item.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("A quantity of -1 means that Snake doesn't have the item.")))
 }
 
 fn fix(d: &mut Vec<u8>) {

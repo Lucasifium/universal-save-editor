@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [170, 80, 200]
 kind = "INI / config"
 markers = ["/save/drop_dragoncoin", "/save/story_cap"]
-subtitle = '''savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.'''
+subtitle = '''savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions.'''
 tiles = [
     ["Dragon coins", "/save/drop_dragoncoin"],
 ]

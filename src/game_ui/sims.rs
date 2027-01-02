@@ -163,7 +163,7 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
             relationships(ui, cx, &s, &format!("sims4_{t}_{n}_rel"));
         });
     }
-    ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 9,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first."));
+    ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 9,999,999. The game data is stored uncompressed when you save, so the file grows."));
 }
 
 /// Picks a skill the Sim doesn't have; it joins the list above at level 1.

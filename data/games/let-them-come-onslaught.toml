@@ -3,7 +3,7 @@ tab = "Profile"
 accent = [190, 70, 70]
 kind = "Unreal Engine save (LTCPlayerProfile)"
 markers = ["/ArmoryCtr/Credits", "/EquipmentLevels"]
-subtitle = "The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first."
+subtitle = "The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory."
 tiles = [
     ["Credits", "/ArmoryCtr/Credits"],
 ]

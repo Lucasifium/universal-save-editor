@@ -151,7 +151,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if d.len() == VITA_SIZE && le32(d, 0) == 0x0B {
         let mut b = Builder::new(d);
         story(&mut b, d, &VITA, 0);
-        return (!b.is_empty()).then(|| b.finish(KIND_VITA, Checksum::None).with_note(tx("Close the emulator first.")));
+        return (!b.is_empty()).then(|| b.finish(KIND_VITA, Checksum::None));
     }
     let pc = match d.len() {
         PC_SIZE => true,
@@ -173,7 +173,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     let after = if pc { Checksum::Repack(|p| encrypt(p)) } else { Checksum::None };
-    Some(b.finish(KIND, after).with_note(tx("Close the game and turn off Steam cloud saves first. The save's encryption is handled.")))
+    Some(b.finish(KIND, after).with_note(tx("Turn Steam Cloud off for this game first. The save's encryption is handled.")))
 }
 
 #[cfg(test)]

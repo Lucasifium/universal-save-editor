@@ -3,7 +3,7 @@ tab = "Shop"
 accent = [200, 60, 80]
 kind = "Power Stone 2 save"
 markers = []
-subtitle = "A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first."
+subtitle = "A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop."
 tiles = [
     ["Money", "/Status/Money"],
 ]

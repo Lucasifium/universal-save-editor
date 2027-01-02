@@ -111,8 +111,8 @@ impl App {
                         };
                         let named = if kind == "Stellaris save" { crate::game_ui::stellaris::change_line(cv, bv, p) } else { None };
                         let (at, old, new) = named.unwrap_or_else(|| {
-                            let old = bv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
-                            let new = cv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                            let old = bv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
+                            let new = cv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
                             (if context.is_empty() { name } else { format!("{context} \u{203A} {name}") }, old, new)
                         });
                         Line {
@@ -227,6 +227,8 @@ impl App {
                     ui.label(tr("Games keep the save in memory and write it back when they autosave or quit, which would undo these changes. Quit the game completely (not just to the title screen), then save."));
                 });
                 ui.add_space(6.0);
+            } else {
+                ui.weak(tr("Close the game, or the emulator it runs in, before you save."));
             }
             ui.label(if r.lines.len() == 1 { trf("{0} change to {1}:", &[&r.lines.len(), &file_name(&r.path)]) } else { trf("{0} changes to {1}:", &[&r.lines.len(), &file_name(&r.path)]) });
             let droppable = r.lines.iter().any(|l| l.undo != Undo::Whole);

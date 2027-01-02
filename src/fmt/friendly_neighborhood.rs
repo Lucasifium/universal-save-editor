@@ -59,7 +59,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             case(&mut t, d, at);
         }
     }
-    Ok(t.finish(KIND).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(t.finish(KIND))
 }
 
 /// `item|amount|turned|column|row|...!` for everything in the case.

@@ -71,7 +71,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.pick(&["Options", "Sound mode"], o + 0x63, Kind::U8, &opts(&[("Stereo", 0), ("Monaural", 1)]));
     b.pick(&["Options", "Vibration"], o + 0x66, Kind::U8, &opts(&[("Off", 0), ("On", 1)]));
     b.pick(&["Options", "Replay trap scene"], o + 0x67, Kind::U8, &opts(&[("Off", 0), ("On", 1)]));
-    Ok(b.finish(KIND, Checksum::Repack(split)).with_note(crate::i18n::tx("Close the emulator first. The data is cut up into its 128-byte pieces again, each with a new check byte, when the save is written.")))
+    Ok(b.finish(KIND, Checksum::Repack(split)).with_note(crate::i18n::tx("The data is cut up into its 128-byte pieces again, each with a new check byte, when the save is written.")))
 }
 
 const TRAPS: &[(usize, usize, &str)] = &[

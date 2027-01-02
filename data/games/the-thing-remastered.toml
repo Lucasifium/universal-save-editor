@@ -3,7 +3,7 @@ tab = "Ammunition"
 accent = [80, 130, 170]
 kind = "The Thing: Remastered save"
 markers = ["/Ammunition"]
-subtitle = '''Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry. Close the game first.'''
+subtitle = '''Slot<n>.sav and Autosave.sav. The ammunition carried for each weapon you have found, up to what the game lets you carry.'''
 tiles = [
 ]
 

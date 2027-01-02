@@ -3,7 +3,6 @@ tab = "Hiryu"
 accent = [150, 60, 190]
 kind = "Strider save"
 markers = ["/Hiryu"]
-subtitle = '''Close the game first.'''
 tiles = [["Health", "/Hiryu/Health"]]
 
 [[sections]]

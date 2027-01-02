@@ -3,7 +3,6 @@ tab = "Ranch"
 accent = [120, 170, 80]
 kind = "Monster Rancher 4 save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Ranch"

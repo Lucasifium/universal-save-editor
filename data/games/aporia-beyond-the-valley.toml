@@ -3,7 +3,6 @@ tab = "Player"
 accent = [90, 130, 120]
 kind = "Aporia save"
 markers = ["/Player/Energy"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Player"

@@ -3,7 +3,7 @@ tab = "Weapons"
 accent = [150, 130, 60]
 kind = "Conspiracy: Weapons of Mass Destruction save"
 markers = ["/Weapons/1/Ammo"]
-subtitle = '''CWMD.sav. The ammo of the weapons carried. Close the game first.'''
+subtitle = '''CWMD.sav. The ammo of the weapons carried.'''
 tiles = [
     ["Missions finished", "/Save/Missions finished"],
 ]

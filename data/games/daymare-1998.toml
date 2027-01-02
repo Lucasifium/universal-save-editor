@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [150, 60, 50]
 kind = "Daymare: 1998 inventory"
 markers = []
-subtitle = 'Slot0InventoryObjects.sav (one file per slot) from AppData\Local\Daymare_MASTER\Saved. The rounds in every ammo box and magazine. Close the game first.'
+subtitle = 'Slot0InventoryObjects.sav (one file per slot) from AppData\Local\Daymare_MASTER\Saved. The rounds in every ammo box and magazine.'
 
 [[tables]]
 title = "Liev"

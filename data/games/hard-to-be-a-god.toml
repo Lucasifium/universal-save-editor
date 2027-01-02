@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [110, 100, 70]
 kind = "XML"
 markers = ["/Root/hero/rpg/params/@money", "/Root/hero/rpg/params/@lt_wpn"]
-subtitle = '''<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\QuickSave. Money, experience, skill points, health, energy and skills. Close the game first.'''
+subtitle = '''<map>.mpak (one file per map; use the one you are on) from Hard to Be a God\QuickSave. Money, experience, skill points, health, energy and skills.'''
 tiles = [
     ["Money", "/Root/hero/rpg/params/@money"],
     ["Experience", "/Root/hero/rpg/params/@xp"],

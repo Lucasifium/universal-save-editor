@@ -8,7 +8,6 @@
 use super::bytes::{size16_at, size_at, ReadBytes};
 use super::fields::{Builder, Checksum, Kind, unique, OPEN};
 use super::zlib::zlib;
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::{HashMap, HashSet};
 use std::io::Read;
@@ -265,7 +264,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     b.inside(d, put);
-    Some(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

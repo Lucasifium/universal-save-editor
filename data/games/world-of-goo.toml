@@ -2,7 +2,7 @@ name = "World of Goo"
 tab = "Levels"
 accent = [120, 170, 60]
 markers = ["/Values/profile_0/Levels", "/Values/mrpp"]
-subtitle = '''pers3.dat from %LOCALAPPDATA%\2DBoy\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished. Close the game first.'''
+subtitle = '''pers3.dat from %LOCALAPPDATA%\2DBoy\WorldOfGoo. The most goo balls, fewest moves and best time of every level you have finished.'''
 tiles = [
     ["Player", "/Values/profile_0/Name"],
     ["Seconds played", "/Values/profile_0/Seconds played"],

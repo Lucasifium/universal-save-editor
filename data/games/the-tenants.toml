@@ -2,7 +2,7 @@ name = "The Tenants"
 tab = "Landlord"
 accent = [230, 170, 70]
 markers = ["/GameState/Finances/Money", "/GameState/Progression/PlayerUnlocks"]
-subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels. Close the game first.'
+subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files. Money, level, experience, skill points and the leases, helpers, gifts and sabotage you unlocked, with how each tenant feels.'
 tiles = [
     ["Money", "/GameState/Finances/Money"],
     ["Level", "/GameState/Progression/Level"],

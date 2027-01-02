@@ -5,7 +5,6 @@
 //! map and stays as it is.
 
 use super::fields::{Builder, Checksum, Kind, OPEN};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Soviet Republic save";
@@ -34,7 +33,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.info(&["Republic", "Day"], day);
     b.ranged(&["Republic", "Rubles"], RUBLES, Kind::F32, 0, OPEN);
     b.ranged(&["Republic", "Dollars"], DOLLARS, Kind::F32, 0, OPEN);
-    Some(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

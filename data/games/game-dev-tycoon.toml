@@ -3,7 +3,7 @@ tab = "Studio"
 accent = [70, 160, 230]
 kind = "Game Dev Tycoon save"
 markers = ["/Saves/0/Cash"]
-subtitle = '''file__0.localstorage from AppData\Local\Game Dev Tycoon\Local Storage (the game keeps its saves like a web page does). Each saved company's cash, fans, research points, staff limit and level; the load menu's own copy of cash and fans is kept equal. Close the game first.'''
+subtitle = '''file__0.localstorage from AppData\Local\Game Dev Tycoon\Local Storage (the game keeps its saves like a web page does). Each saved company's cash, fans, research points, staff limit and level; the load menu's own copy of cash and fans is kept equal.'''
 
 [[tables]]
 title = "Saved companies"

@@ -3,7 +3,7 @@ tab = "Monkey"
 accent = [200, 110, 50]
 kind = "Enslaved: Odyssey to the West save"
 markers = ["/Monkey/Tech orbs"]
-subtitle = '''The MAINSAVE file. Tech orbs and ammo. Close the game first.'''
+subtitle = '''The MAINSAVE file. Tech orbs and ammo.'''
 tiles = [
     ["Tech orbs", "/Monkey/Tech orbs"],
     ["Chapter", "/Monkey/Chapter"],

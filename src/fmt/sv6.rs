@@ -293,7 +293,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     rides(&mut b, d, t);
     guests(&mut b, d, t);
     Ok(b.finish(KIND, Checksum::None).with_note(
-        tx("Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths)."),
+        tx("Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths)."),
     ))
 }
 

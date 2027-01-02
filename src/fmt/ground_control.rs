@@ -173,7 +173,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(problem!(Missing, "no squad has fought yet").into());
     }
     b.inside(d, put);
-    Ok(b.finish(if conspiracy { KIND_DC } else { KIND }, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(if conspiracy { KIND_DC } else { KIND }, Checksum::None))
 }
 
 #[cfg(test)]

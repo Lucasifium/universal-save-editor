@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(problem!(Missing, "the values were not found").into());
     }
     let kind = if recompile { RECOMPILE } else { ITORAH };
-    Ok(b.finish(kind, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(kind, Checksum::None))
 }
 
 fn read_recompile(d: &[u8]) -> Builder<'_> {

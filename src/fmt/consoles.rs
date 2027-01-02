@@ -182,7 +182,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     (game.more)(&mut b, d);
     let doc = b.finish_with(game.kind, game.seal.clone(), Some(post));
     // Animal Well is the one PC game here.
-    Some(if game.key == "aw" { doc } else { doc.with_note(tx("Close the emulator first.")) })
+    Some(if game.key == "aw" { doc } else { doc })
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {

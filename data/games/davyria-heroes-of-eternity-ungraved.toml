@@ -3,7 +3,7 @@ tab = "Gold"
 accent = [190, 160, 60]
 kind = "Unreal Engine save (MySaveGame_C)"
 markers = ["/invit_gold", "/invit_type_id"]
-subtitle = "Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first."
+subtitle = "Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold."
 tiles = [
     ["Gold", "/invit_gold"],
 ]

@@ -130,7 +130,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
         }
         b.info(&["Contest", place, "Total"], be32(&d, at + 0x1c));
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 /// A made up save with one record in each table.

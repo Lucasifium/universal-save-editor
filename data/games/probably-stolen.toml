@@ -3,7 +3,6 @@ tab = "Shop"
 accent = [180, 80, 160]
 kind = "Easy Save 3 data"
 markers = ["/playerStore/value/playerCash", "/playerStore/value/wildFavor"]
-subtitle = "Close the game first."
 tiles = [
     ["Money", "/playerStore/value/playerCash"],
     ["Favor", "/playerStore/value/wildFavor"],

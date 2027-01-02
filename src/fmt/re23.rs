@@ -193,7 +193,7 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     b.becomes(move |view| settled(view, &were));
     let mut doc = b.finish(RE2, Checksum::Touched(fix_2));
     doc.rule(slots());
-    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
+    Ok(doc.with_note(crate::i18n::tx("A quantity of 255 never runs out.")))
 }
 
 fn fix_2(d: &mut Vec<u8>, touched: &[usize]) {
@@ -288,7 +288,7 @@ pub fn parse_3(d: &[u8]) -> Result<TreeDoc, String> {
     b.becomes(move |view| settled(view, &were));
     let mut doc = b.finish(RE3, Checksum::Touched(if block.is_some() { fix_3::<3> } else { fix_3::<2> }));
     doc.rule(slots());
-    Ok(doc.with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
+    Ok(doc.with_note(crate::i18n::tx("A quantity of 255 never runs out.")))
 }
 
 /// `COLOUR` is where an item keeps how its number is drawn: the GameCube has those two bytes the

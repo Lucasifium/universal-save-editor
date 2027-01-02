@@ -51,7 +51,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
             grid(ui, cx, "Player", "mgsv_player");
-            ui.weak(tr("GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing."));
+            ui.weak(tr("GMP is capped at 99,999,999 in the game. Turn Steam Cloud off for this game first."));
         });
     }
     bases(ui, cx);
@@ -253,7 +253,7 @@ fn research(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
         });
-        ui.weak(tr("Developed items appear in the iDroid as ready to use; develop an earlier grade before a later one. Items still being developed keep their timer. Close the game and turn Steam Cloud off before editing."));
+        ui.weak(tr("Developed items appear in the iDroid as ready to use; develop an earlier grade before a later one. Items still being developed keep their timer. Turn Steam Cloud off for this game first."));
     });
 }
 

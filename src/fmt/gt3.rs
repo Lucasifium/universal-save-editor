@@ -9,7 +9,6 @@
 use super::bytes::{le32, le64, put32};
 use super::fields::{Builder, Checksum, Kind, OPEN};
 use super::sums::crc32;
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 use std::sync::LazyLock;
@@ -87,7 +86,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Garage", &row, "Car"], CARS.get(&le64(&x, at)).copied().unwrap_or("Unknown"));
         b.field(&["Garage", &row, "Dirt"], at + DIRT, Kind::F32);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

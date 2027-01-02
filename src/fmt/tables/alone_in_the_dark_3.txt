@@ -1,7 +1,6 @@
 !kind|Alone in the Dark 3 save
 !size|d480
 !mask|35
-!game
 !is|0|0000001400000fb4000012b4000012d40000ad460000b0f4
 General>Health|ad64|u16|0..*
 General>Health after coming back from the dead|ad7a|u16|0..*

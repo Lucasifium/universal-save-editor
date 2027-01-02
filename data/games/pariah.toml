@@ -3,7 +3,7 @@ tab = "Player"
 accent = [130, 140, 90]
 kind = "Pariah save"
 markers = []
-subtitle = '''SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter. Close the game first.'''
+subtitle = '''SP_LEVEL from SavedGame. Health, weapon energy cores, ammo and the last unlocked chapter.'''
 tiles = [
     ["Health", "/Player/Health"],
     ["Weapon energy cores", "/Player/Weapon energy cores"],

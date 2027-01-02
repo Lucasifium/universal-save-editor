@@ -1,6 +1,5 @@
 !kind|The Force Unleashed save
 !size|415d0
-!game
 !is|0|0000000000000000
 !le|1c|u32|8
 !has|.actor.xml

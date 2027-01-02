@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (at, kind) = money(d).ok_or(problem!(Missing, "the player's camp was not found"))?;
     let mut b = Builder::new(d);
     b.ranged(&["Money"], at, kind, 0, MOST).ok_or(problem!(CutOff))?;
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

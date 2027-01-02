@@ -3,7 +3,7 @@ tab = "Convoy"
 accent = [180, 150, 90]
 kind = ".NET BinaryFormatter (ReGameData)"
 markers = ["/PlayerData/supply", "/PlayerData/oil", "/PlayerData/heros", "/PlayerData/money"]
-subtitle = 'ReSave.dat from <install folder>\HomeBehind2_Data\Save. Money, supplies, oil, building materials, reputation and every hero. Close the game first.'
+subtitle = 'ReSave.dat from <install folder>\HomeBehind2_Data\Save. Money, supplies, oil, building materials, reputation and every hero.'
 tiles = [
     ["Money", "/PlayerData/money"],
     ["Supplies", "/PlayerData/supply"],

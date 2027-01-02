@@ -2,7 +2,6 @@
 //! everything after it at the start.
 
 use super::fields::{Builder, Checksum, Kind, OPEN};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Donkey Kong Country: Tropical Freeze save";
@@ -47,7 +46,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let c = crc(d);
         d[..4].copy_from_slice(&c);
     });
-    Ok(b.finish(KIND, checksum).with_note(tx("Close the game or emulator first.")))
+    Ok(b.finish(KIND, checksum))
 }
 
 #[cfg(test)]

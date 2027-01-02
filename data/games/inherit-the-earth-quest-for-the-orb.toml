@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [90, 130, 80]
 kind = "Inherit the Earth save"
 markers = ["/Inventory/Berries"]
-subtitle = 'ITE.SAV. The items Rif carries, for all seven saves in the file. Close the game first.'
+subtitle = 'ITE.SAV. The items Rif carries, for all seven saves in the file.'
 
 [[tables]]
 title = "Items"

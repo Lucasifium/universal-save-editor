@@ -3,7 +3,7 @@ tab = "Player"
 accent = [200, 60, 50]
 kind = "Grand Theft Auto 2 (Dreamcast) save"
 markers = []
-subtitle = "A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first."
+subtitle = "A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game."
 tiles = []
 
 [[sections]]

@@ -123,7 +123,7 @@ fn build(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    Some(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

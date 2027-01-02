@@ -3,7 +3,7 @@ tab = "Units"
 accent = [70, 80, 150]
 kind = "Fire Emblem: Three Houses save"
 markers = []
-subtitle = "slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first."
+subtitle = "slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit."
 tiles = [
     ["Gold", "/Status/Gold"],
 ]

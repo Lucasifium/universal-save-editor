@@ -2,7 +2,7 @@ name = "Twisted Tower"
 tab = "Player"
 accent = [120, 80, 170]
 markers = ["/files/PlayerStats/coins", "/files/PlayerStats/gunStatistics", "/files/PlayerStats/grenadesRemaining"]
-subtitle = "The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first."
+subtitle = "The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo."
 tiles = [
     ["Coins", "/files/PlayerStats/coins"],
 ]

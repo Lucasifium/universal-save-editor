@@ -3,7 +3,7 @@ tab = "Player"
 accent = [130, 50, 50]
 kind = "Dark Messiah save"
 markers = ["/Sareth/Skill points"]
-subtitle = '''A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows. Close the game first.'''
+subtitle = '''A .sav file from the mm\SAVE folder. Skill points, health, stamina and arrows.'''
 tiles = [
     ["Map", "/Save/Map"],
     ["Max health", "/Sareth/Maximum health"],

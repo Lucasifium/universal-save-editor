@@ -3,7 +3,7 @@ tab = "Caroline"
 accent = [150, 40, 50]
 kind = "Unreal Engine save (SaveSystemTempData)"
 markers = ["/CarolineDataSlot/TempInventory", "/SlotInfo/MedkitsUsed"]
-subtitle = '''Slot<number>.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Health, item counts, loaded ammo and statistics. Close the game first.'''
+subtitle = '''Slot<number>.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Health, item counts, loaded ammo and statistics.'''
 tiles = [
     ["Health", "/selectedCharacter/Health"],
     ["Saves made", "/SlotInfo/SaveCount"],

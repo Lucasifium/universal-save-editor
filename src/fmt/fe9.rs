@@ -191,7 +191,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let note = if SUSPENDED.iter().any(|&at| block(d, at).is_some() && d[at + 0x20] == 3) {
         tx("This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.")
     } else {
-        tx("Close the emulator first.")
+        ""
     };
     let mut doc = b.finish_with(KIND, Checksum::Touched(seal), Some(post)).with_note(note);
     doc.rule(Arc::new(ItemFirst { item: |p| p.strip_suffix(" uses").map(str::to_string).or_else(|| Some(format!("{}Item", p.strip_suffix("Uses")?))), empty: EMPTY }));

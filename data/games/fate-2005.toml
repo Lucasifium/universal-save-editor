@@ -3,7 +3,6 @@ tab = "Hero"
 accent = [190, 130, 60]
 kind = "FATE save"
 markers = ["/Hero/Gold"]
-subtitle = '''Close the game first.'''
 tiles = [["Gold", "/Hero/Gold"], ["Level", "/Hero/Level"]]
 
 [[sections]]

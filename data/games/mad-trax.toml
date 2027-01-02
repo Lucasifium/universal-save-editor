@@ -3,7 +3,7 @@ tab = "League"
 accent = [60, 150, 130]
 kind = "Mad Trax league"
 markers = ["/Drivers"]
-subtitle = '''<name>.lea from the League folder. The points of each driver. Close the game first.'''
+subtitle = '''<name>.lea from the League folder. The points of each driver.'''
 tiles = [
 ]
 

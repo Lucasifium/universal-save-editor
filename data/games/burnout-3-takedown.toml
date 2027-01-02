@@ -3,7 +3,6 @@ tab = "Driver"
 accent = [220, 110, 30]
 kind = "Burnout 3: Takedown save"
 markers = ["/Driver/Burnout points"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Driver"

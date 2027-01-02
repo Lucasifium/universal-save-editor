@@ -3,7 +3,7 @@ tab = "Slots"
 accent = [220, 60, 130]
 kind = "Danganronpa: Trigger Happy Havoc save"
 markers = ["/Slots"]
-subtitle = '''savedata.vfs from Documents\My Games\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.'''
+subtitle = '''savedata.vfs from Documents\My Games\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game.'''
 
 [[tables]]
 title = "Slots"

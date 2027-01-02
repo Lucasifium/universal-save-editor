@@ -128,7 +128,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.mirror(&path, r + LIT + i);
         }
     }
-    let note = crate::i18n::tx("The bonfires of one character. Close the game before saving.");
+    let note = crate::i18n::tx("The bonfires of one character.");
     Ok(b.finish(KIND, Checksum::None).with_note(note))
 }
 

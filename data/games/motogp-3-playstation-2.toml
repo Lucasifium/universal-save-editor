@@ -3,7 +3,6 @@ tab = "Challenges"
 accent = [200, 60, 40]
 kind = "MotoGP 3 save"
 markers = ["/Challenges/1"]
-subtitle = "Close the emulator first."
 tiles = [
     ["Name", "/Rider/Name"],
     ["Nationality", "/Rider/Nationality"],

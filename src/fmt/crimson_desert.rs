@@ -11,7 +11,6 @@
 
 use super::bytes::{size16_at, size_at};
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::{esc, insert_unique, Rules, TreeDoc};
 use hmac::{Hmac, Mac};
 use serde_json::{Map, Value};
@@ -383,7 +382,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     b.inside(d, put);
-    let mut doc = b.finish(KIND, Checksum::None).with_note(tx("Close the game and turn off Steam cloud saves first. The save's encryption is handled."));
+    let mut doc = b.finish(KIND, Checksum::None);
     doc.rule(Arc::new(Room(bags)));
     Some(doc)
 }

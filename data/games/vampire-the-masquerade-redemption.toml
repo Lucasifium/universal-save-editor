@@ -3,7 +3,7 @@ tab = "Party"
 accent = [170, 40, 50]
 kind = "Vampire: The Masquerade - Redemption save"
 markers = ["/Party/Money"]
-subtitle = '''The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina. Close the game first.'''
+subtitle = '''The file !main.nsg in the folder of a save, such as SaveGames\SP0 in the game folder. Money, experience, health, blood, humanity, strength, dexterity and stamina.'''
 tiles = [
     ["Money", "/Party/Money"],
 ]

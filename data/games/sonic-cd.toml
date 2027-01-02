@@ -3,7 +3,7 @@ tab = "Games"
 accent = [40, 90, 200]
 kind = "Sonic CD save"
 markers = ["/Options/Spin dash"]
-subtitle = "sdata.bin. The four saved games, Time Stones, options and Time Attack times. Close the game first."
+subtitle = "sdata.bin. The four saved games, Time Stones, options and Time Attack times."
 
 [[tables]]
 title = "Games"

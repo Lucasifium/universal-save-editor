@@ -3,7 +3,6 @@ tab = "Link"
 accent = [70, 130, 190]
 kind = "Skyward Sword save"
 markers = ["/Info/Slots in use"]
-subtitle = "Close the emulator first."
 tiles = [
     ["Slots in use", "/Info/Slots in use"],
 ]

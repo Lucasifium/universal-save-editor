@@ -1,5 +1,4 @@
 !kind|Baten Kaitos HD save
-!game
 !size|bfd8
 !big
 !not|f76|u16

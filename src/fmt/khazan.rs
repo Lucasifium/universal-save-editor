@@ -121,7 +121,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         return Err(bad.into());
     }
     b.inside(file, pack);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

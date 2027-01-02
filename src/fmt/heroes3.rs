@@ -446,7 +446,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     bl.becomes(whole);
     let mut doc = bl.finish(KIND, Checksum::Against(follow));
     doc.rule(std::sync::Arc::new(Whole));
-    Ok(doc.with_note(tx("Close the game first. Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.")))
+    Ok(doc.with_note(tx("Level and experience are separate numbers in the save: change them together. Heroes 'not hired' are the unused pool.")))
 }
 
 /// A hero has room for eight skills, and a creature always has a count.

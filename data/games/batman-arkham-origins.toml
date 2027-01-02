@@ -3,7 +3,7 @@ tab = "Batman"
 accent = [70, 100, 140]
 kind = "Batman: Arkham Origins save"
 markers = ["/Progress/Experience"]
-subtitle = '''SpSave_v2_<n>.sgd from Steam\userdata\<id>\209000\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.'''
+subtitle = '''SpSave_v2_<n>.sgd from Steam\userdata\<id>\209000\remote. Experience, level and difficulty. Let Steam Cloud finish syncing first, or it may put its own copy back.'''
 tiles = [
     ["Level", "/Progress/Level"],
     ["Experience", "/Progress/Experience"],

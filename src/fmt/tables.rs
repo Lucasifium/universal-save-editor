@@ -21,7 +21,6 @@
 //! - `!newest|14|u32|2|2b40`: the save (or each slot) is kept two (decimal) times, 0x2b40 bytes apart, and
 //!   the games write them in turn. The one to go by is the good one with the highest number at 0x14, and only
 //!   that one is changed. Everything else counts from its start.
-//! - `!game`: played without an emulator, so the note says to close the game.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
 //!   in the file, values by what they stand for.
 //! - `!minus|bf`: the same for a save whose bytes are kept as 0xbf minus what they stand for.
@@ -1185,7 +1184,7 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
         }
     }
     // A masked or scrambled file, or one on a pak, gets its checksums once it is that again.
-    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() && main.pak.is_empty() { Checksum::Against(fix) } else { Checksum::None }).with_note(if main.text.lines().any(|l| l == "!game") { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the emulator first.") }))
+    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() && main.pak.is_empty() { Checksum::Against(fix) } else { Checksum::None }))
 }
 
 /// New checksums for the slots that had a good one before.

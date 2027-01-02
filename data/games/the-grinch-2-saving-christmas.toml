@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [80, 160, 70]
 kind = "The Grinch 2 save"
 markers = []
-subtitle = '''The SaveData file in the game's save folder. Close the game first.'''
+subtitle = '''The SaveData file in the game's save folder.'''
 
 [[tables]]
 title = "Slots"

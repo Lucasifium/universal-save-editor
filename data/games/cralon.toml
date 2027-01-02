@@ -3,7 +3,7 @@ tab = "Character"
 accent = [150, 120, 90]
 kind = "Unreal Engine save (BP_Save_C)"
 markers = ["/SavedGold", "/SavedPlayerXPs", "/SavedCourage"]
-subtitle = "Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first."
+subtitle = "Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience."
 tiles = [
     ["Gold", "/SavedGold"],
     ["Level", "/SavedPlayerLevel"],

@@ -12,7 +12,6 @@ use super::bytes::{put32, u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::half_life::container;
 use super::zlib::{unzlib, zlib_small};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Half-Life save (PlayStation 2)";
@@ -143,7 +142,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.ranged(&["Ammo", name], at + 4 * (i + 1), Kind::I32, 0, most);
         }
     }
-    Some(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [80, 160, 70]
 kind = "The Grinch: Christmas Adventures save"
 markers = []
-subtitle = '''The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.'''
+subtitle = '''The SaveData file in the game's save folder. The puzzles you have solved in each game.'''
 tiles = []
 
 [[tables]]

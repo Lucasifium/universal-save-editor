@@ -3,7 +3,7 @@ tab = "Roger"
 accent = [60, 90, 150]
 kind = "Space Quest IV save"
 markers = ["/Game/Room"]
-subtitle = '''SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.'''
+subtitle = '''SQ4SG.000 and up in the game's folder. Score and items carried.'''
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

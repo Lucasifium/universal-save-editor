@@ -3,7 +3,7 @@ tab = "Retirement"
 accent = [200, 120, 60]
 kind = "JSON"
 markers = ["/JDPlayerResourceSystem/properties"]
-subtitle = '''DMSaveGameData_0.sav from %LOCALAPPDATA%\JDGame\Saved\SaveGames. The tickets you hold. Close the game first.'''
+subtitle = '''DMSaveGameData_0.sav from %LOCALAPPDATA%\JDGame\Saved\SaveGames. The tickets you hold.'''
 tiles = [
     ["Tickets", "/JDPlayerResourceSystem/properties/CurrentPlayerTickets"],
 ]

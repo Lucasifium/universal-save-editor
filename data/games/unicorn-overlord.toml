@@ -3,7 +3,7 @@ tab = "Army"
 accent = [70, 110, 170]
 kind = "Unicorn Overlord save"
 markers = []
-subtitle = "UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first."
+subtitle = "UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry."
 tiles = [
     ["Gold", "/Status/Gold"],
     ["Renown", "/Status/Renown"],

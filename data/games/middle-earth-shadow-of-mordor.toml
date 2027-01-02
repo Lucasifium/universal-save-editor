@@ -3,7 +3,7 @@ tab = "Talion"
 accent = [150, 60, 40]
 kind = "Middle-earth: Shadow of Mordor save"
 markers = ["/File"]
-subtitle = '''gamedata.sav from Steam\userdata\<id>\241930\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.'''
+subtitle = '''gamedata.sav from Steam\userdata\<id>\241930\remote. Level, experience, ability points and Mirian for both games in the file. Let Steam Cloud finish syncing first, or it may put its own copy back.'''
 tiles = [
     ["Level", "/Game 1/Level"],
     ["Mirian", "/Game 1/Mirian"],

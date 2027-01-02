@@ -3,7 +3,7 @@ tab = "Zanthia"
 accent = [190, 100, 60]
 kind = "Hand of Fate save"
 markers = ["/Zanthia"]
-subtitle = '''kyra2-cd.000 and up from ScummVM's folder for saved games. Inventory, spellbook pages and the item in hand. Close the game first.'''
+subtitle = '''kyra2-cd.000 and up from ScummVM's folder for saved games. Inventory, spellbook pages and the item in hand.'''
 
 [[sections]]
 title = "Zanthia"

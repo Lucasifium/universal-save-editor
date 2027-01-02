@@ -107,7 +107,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick_from(&["Items", &slot, "Item"], at, Kind::U8, &all);
         b.ranged(&["Items", &slot, "Quantity"], at + 1, Kind::U8, 1, 99);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

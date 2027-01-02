@@ -1,6 +1,5 @@
 !kind|Super Meat Boy save
 !size|1ca8
-!game
 !is|c|58020000000000000000000000000000
 !le|1c|u8|20|c|7
 !le|1d|u8|20|c|7

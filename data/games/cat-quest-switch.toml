@@ -2,7 +2,7 @@ name = "Cat Quest (Switch)"
 tab = "Hero"
 accent = [230, 160, 60]
 markers = ["/mainQuestIndex", "/equipmentObtained", "/skillsObtained", "/gold"]
-subtitle = '''save.dat from the game's save data. Gold, level, experience, health, mana, spells and gear levels. Close the game first.'''
+subtitle = '''save.dat from the game's save data. Gold, level, experience, health, mana, spells and gear levels.'''
 tiles = [
     ["Gold", "/gold"],
     ["Level", "/level"],

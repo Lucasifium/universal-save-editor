@@ -3,7 +3,6 @@ tab = "Maximo"
 accent = [200, 160, 50]
 kind = "Maximo: Ghosts to Glory save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Maximo"

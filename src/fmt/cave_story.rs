@@ -102,7 +102,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         THREE_D => THREE_D_KIND,
         _ => KIND,
     }, Checksum::None).with_note(
-        crate::i18n::tx("Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add one, pick its type in the first empty slot and set Level to 1."),
+        crate::i18n::tx("Weapons fill the slots from Weapon 1 with no gaps: to add one, pick its type in the first empty slot and set Level to 1."),
     ))
 }
 

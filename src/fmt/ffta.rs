@@ -9,7 +9,6 @@ use super::bytes::{le16_or_0, le32_or_0, put16, put32};
 use super::consoles::{choices, tables};
 use super::crc32;
 use super::fields::{Builder, Checksum, Kind};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::sync::{Arc, OnceLock};
 
@@ -150,7 +149,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.count(&[tab(*id), name, &slot], n, worn.min(n), n.max(99), format!("item:{}:{id}", start + BAG));
         }
     }
-    Some(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(tx("Close the emulator first.")))
+    Some(b.finish_with(KIND, Checksum::None, Some(apply)))
 }
 
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {

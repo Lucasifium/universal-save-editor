@@ -15,7 +15,6 @@
 
 use super::bytes::{le16, le32, put32};
 use super::xc2_tables::{Item, ACCESSORIES, AUX_CORES, BOOSTERS, COLLECTIBLES, CORE_CHIPS, CRYSTALS, CYLINDERS, POUCH_ITEMS, TREASURE, UNREFINED};
-use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{BTreeMap, HashMap};
@@ -293,7 +292,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     let back = Save { data: Arc::new(d.to_vec()), leaves: Arc::new(b.leaves) };
-    Ok(TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Close the game first.")))
+    Ok(TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)))
 }
 
 #[cfg(test)]

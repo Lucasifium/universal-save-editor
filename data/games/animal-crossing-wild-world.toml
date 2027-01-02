@@ -3,7 +3,7 @@ tab = "Town"
 accent = [110, 170, 90]
 kind = "Animal Crossing: Wild World save"
 markers = []
-subtitle = "The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first."
+subtitle = "The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you."
 
 [[sections]]
 title = "Town"

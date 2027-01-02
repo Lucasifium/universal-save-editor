@@ -3,7 +3,7 @@ tab = "Joe"
 accent = [210, 50, 60]
 kind = "Viewtiful Joe save"
 markers = []
-subtitle = "A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first."
+subtitle = "A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use."
 
 [[tables]]
 title = "Slots"

@@ -3,7 +3,6 @@ tab = "Army"
 accent = [120, 90, 160]
 kind = "Tactics Ogre (PlayStation) save"
 markers = ["/Party/Goth"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Party"

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [170, 80, 50]
 kind = "Red Faction save"
 markers = ["/Player/Health"]
-subtitle = '''*.svl from savegame. Health, armor and ammunition. Close the game first.'''
+subtitle = '''*.svl from savegame. Health, armor and ammunition.'''
 tiles = [
     ["Health", "/Player/Health"],
     ["Armor", "/Player/Armor"],

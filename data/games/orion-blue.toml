@@ -2,7 +2,6 @@ name = "Orion Blue"
 tab = "Player"
 accent = [50, 120, 200]
 markers = ["/money", "/equipmentRodID", "/equipmentBaitID", "/fishTankCount"]
-subtitle = "Close the game first."
 tiles = [
     ["Money", "/money"],
     ["Bait", "/equipmentBaitCount"],

@@ -3,7 +3,7 @@ tab = "Streamer"
 accent = [150, 90, 200]
 kind = "XML"
 markers = ["/KarakterS/Para", "/KarakterS/BitCoin", "/KarakterS/YetenekPuani"]
-subtitle = '''Karakter.xml from Documents\Streamer Daily\Saves\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1. Close the game first.'''
+subtitle = '''Karakter.xml from Documents\Streamer Daily\Saves\<save>. Money, Bitcoin, followers, level, skill points, needs and the loan. Needs run from 0 to 1.'''
 tiles = [
     ["Money", "/KarakterS/Para"],
     ["Bitcoin", "/KarakterS/BitCoin"],

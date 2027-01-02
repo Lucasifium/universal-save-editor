@@ -120,7 +120,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Slots in use"], found);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. A level comes when Experience to next level runs out, not from the experience total; each slot's sum is rewritten on save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("A level comes when Experience to next level runs out, not from the experience total; each slot's sum is rewritten on save.")))
 }
 
 fn fix(d: &mut Vec<u8>) {
