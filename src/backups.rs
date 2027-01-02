@@ -642,7 +642,11 @@ pub fn set_summary(copy: &Path, s: &Summary) {
 }
 
 pub fn summary(copy: &Path) -> Option<Summary> {
-    let v: Value = serde_json::from_slice(&std::fs::read(summary_path(copy)).ok()?).ok()?;
+    parse_summary(&std::fs::read(summary_path(copy)).ok()?)
+}
+
+fn parse_summary(bytes: &[u8]) -> Option<Summary> {
+    let v: Value = serde_json::from_slice(bytes).ok()?;
     let value = |k: &str| v.get(k).filter(|x| !x.is_null()).cloned();
     Some(Summary { count: usize::try_from(v.get("count")?.as_u64()?).ok()?, name: v.get("name")?.as_str()?.to_string(), plain: v.get("plain").and_then(Value::as_bool).unwrap_or(false), values: value("from").zip(value("to")) })
 }
