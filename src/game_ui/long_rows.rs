@@ -188,7 +188,7 @@ mod tests {
                                 long.cell(ui);
                                 second = ui.cursor().left();
                                 let mut text = String::from("12");
-                                let edit = ui.add(egui::TextEdit::singleline(&mut text).id(egui::Id::new(("edit", r))).desired_width(width));
+                                let edit = ui.add(crate::widgets::line_edit(&mut text).id(egui::Id::new(("edit", r))).desired_width(width));
                                 if focus == Some(r) {
                                     edit.request_focus();
                                 }

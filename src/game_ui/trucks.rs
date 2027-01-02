@@ -5,7 +5,7 @@ use crate::i18n::{tr, trf};
 use crate::tree::esc;
 use super::{columns, hero, panel, GameCtx};
 use crate::fmt::trucks::{CITIES, GARAGES};
-use eframe::egui::{Checkbox, Color32, TextEdit, Ui};
+use eframe::egui::{Checkbox, Color32, Ui};
 use serde_json::{json, Value};
 
 const ACCENT: Color32 = Color32::from_rgb(232, 142, 36);
@@ -205,7 +205,7 @@ fn listed(ui: &mut Ui, cx: &GameCtx, section: &str) -> (Vec<(String, String)>, S
     let mut q = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_default();
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
-        ui.add(TextEdit::singleline(&mut q).hint_text(tr("Type to filter\u{2026}")).desired_width(220.0));
+        ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("Type to filter\u{2026}")).desired_width(220.0));
     });
     ui.data_mut(|d| d.insert_temp(id, q.clone()));
     (all, q.to_lowercase())

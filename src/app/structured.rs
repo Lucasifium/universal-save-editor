@@ -5,6 +5,28 @@ use super::*;
 /// The narrowest window whose short screens have the Changes list under the values.
 const DOCK_W: f32 = 900.0;
 
+/// The narrowest the find box of a game's screen gets before it takes a line of its own.
+const FIND_SHORT: f32 = 110.0;
+
+/// Which tabs of these `widths` show on a line `room` wide: all of them, or else those from the
+/// start that fit together with the `open` one and the menu (`more` wide) that holds the others.
+fn tabs_that_fit(widths: &[f32], open: Option<usize>, room: f32, more: f32) -> Vec<bool> {
+    if widths.iter().sum::<f32>() <= room {
+        return vec![true; widths.len()];
+    }
+    let mut left = room - more - open.map_or(0.0, |i| widths[i]);
+    let mut full = false;
+    let fits = |(i, w): (usize, &f32)| {
+        if open == Some(i) {
+            return true;
+        }
+        full |= *w > left;
+        left -= w;
+        !full
+    };
+    widths.iter().enumerate().map(fits).collect()
+}
+
 impl App {
     pub(super) fn structured_panel(&mut self, ui: &mut egui::Ui, now: f64) {
         let is_json = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Json { .. }));
@@ -27,13 +49,18 @@ impl App {
         self.screen_choice(ui);
         let game = self.doc.as_ref().and_then(|d| d.game).or(game);
         if let Some(g) = game {
-            // Many tabs wrap onto more lines rather than running past the window's edge.
-            ui.horizontal_wrapped(|ui| {
-                self.section_tabs(ui, g);
-                if self.tab == Tab::Game {
-                    self.game_find_box(ui);
-                }
-            });
+            if phone && crate::touch::on() {
+                self.phone_tabs(ui, g);
+            } else {
+                // Tabs that don't fit on the line are under "More tabs"; in a small window they all
+                // wrap onto more lines.
+                ui.horizontal_wrapped(|ui| {
+                    self.section_tabs(ui, g, !phone);
+                    if self.tab == Tab::Game {
+                        self.game_find_box(ui);
+                    }
+                });
+            }
         }
         let on_game_tab = self.tab == Tab::Game;
         let views_bar = |ui: &mut egui::Ui, add: &mut dyn FnMut(&mut egui::Ui)| {
@@ -88,7 +115,7 @@ impl App {
                 }
                 let w = if narrow(ui) { (ui.available_size_before_wrap().x - 150.0).max(80.0) } else { (ui.available_width() - 400.0).clamp(120.0, 320.0) };
                 let hint = if self.tab == Tab::Tree { crate::platform::keys(tr("Filter the tree by name or value  (Ctrl+F)")) } else { crate::platform::keys(tr("Search names or values  (Ctrl+F)")) };
-                let r = ui.add(TextEdit::singleline(&mut self.search).id(id).hint_text(&hint).desired_width(w));
+                let r = ui.add(crate::widgets::line_edit(&mut self.search).id(id).hint_text(&hint).desired_width(w));
                 let r = widgets::named(r, egui::WidgetType::TextEdit, &hint);
                 let r = if self.tab == Tab::Values { r.on_hover_text(tr("Part of a name or a value. For numbers: =250 finds exactly 250, >100 and <5 more or less, 10..20 a range. Put a name in front to look only there: gold >100")) } else { r };
                 if r.changed() {
@@ -128,6 +155,33 @@ impl App {
         self.structured_body(ui, now);
     }
 
+    /// The tabs of a game's screen on a phone: one line that slides sideways, and the find box
+    /// behind a button at its end, so that the values start near the top.
+    fn phone_tabs(&mut self, ui: &mut egui::Ui, game: crate::game_ui::Game) {
+        let finding = self.game_find_open || self.focus_game_find || !self.game_find.is_empty();
+        let on_game = self.tab == Tab::Game;
+        ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), ui.spacing().interact_size.y), egui::Layout::right_to_left(egui::Align::Center), |ui| {
+            if on_game {
+                let glass = egui::Button::new(widgets::icon(icon::SEARCH).size(20.0)).selected(finding).min_size(egui::Vec2::splat(crate::touch::target()));
+                let hint = tr("Find\u{2026}");
+                if widgets::named(ui.add(glass), egui::WidgetType::Button, hint).on_hover_text(hint).clicked() {
+                    self.game_find_open = !finding;
+                    self.focus_game_find = !finding;
+                    self.game_find.clear();
+                }
+            }
+            ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
+                ScrollArea::horizontal().id_salt("phone_tabs").auto_shrink([false, true]).scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysHidden).show(ui, |ui| {
+                    ui.horizontal(|ui| self.section_tabs(ui, game, false));
+                });
+            });
+        });
+        if on_game && self.tab == Tab::Game && (self.game_find_open || self.focus_game_find || !self.game_find.is_empty()) {
+            self.game_find_open = true;
+            ui.horizontal_wrapped(|ui| self.game_find_box(ui));
+        }
+    }
+
     /// For a save that fits the screens of more than one game: which game it is.
     fn screen_choice(&mut self, ui: &mut egui::Ui) {
         let Some(d) = self.doc.as_ref().filter(|d| d.screens.len() > 1) else { return };
@@ -165,8 +219,9 @@ impl App {
     }
 
     /// The tabs of a game's screen: one per section of the screen, then Advanced (the Values and
-    /// Tree views) at the end.
-    pub(super) fn section_tabs(&mut self, ui: &mut egui::Ui, game: crate::game_ui::Game) {
+    /// Tree views) at the end. With `one_line`, those that don't fit beside each other and the
+    /// find box go into a menu before Advanced; the open one always shows.
+    pub(super) fn section_tabs(&mut self, ui: &mut egui::Ui, game: crate::game_ui::Game, one_line: bool) {
         let list = crate::game_ui::sections(ui.ctx());
         let on_game = self.tab == Tab::Game;
         // A tab whose count changed ("Loot (2)" to "Loot (1)") stays the open one.
@@ -181,34 +236,93 @@ impl App {
         let tab = |ui: &mut egui::Ui, title: &str, selected: bool, edited: bool, tip: &str| -> bool {
             let mut r = ui.selectable_label(selected, title);
             if edited {
-                ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::MODIFIED);
+                ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::fg(ui, theme::MODIFIED));
                 r = r.on_hover_text(tr("Has changes"));
             } else if !tip.is_empty() {
                 r = r.on_hover_text(tip);
             }
             theme::mark_selected(ui, &r, selected);
+            // On a phone the line of tabs slides: the open one is brought into view once.
+            let shown = egui::Id::new("tab_in_view");
+            if selected && crate::touch::on() && narrow(ui) {
+                let before = ui.data_mut(|d| std::mem::replace(d.get_temp_mut_or_default::<String>(shown), title.to_string()));
+                if !crate::game_ui::same_tab(title, &before) {
+                    r.scroll_to_me(Some(egui::Align::Center));
+                }
+            }
             r.clicked()
         };
+        struct Item {
+            title: String,
+            selected: bool,
+            edited: bool,
+            tip: &'static str,
+            /// The page of a screen with pages of its own.
+            page: Option<(String, usize)>,
+            section: String,
+        }
+        let mut items: Vec<Item> = vec![];
         if let Some((id, names)) = crate::game_ui::page_tabs(ui.ctx()) {
             let cur = ui.ctx().data(|d| d.get_temp::<usize>(egui::Id::new(("game_sel", id.as_str())))).unwrap_or(0).min(names.len().saturating_sub(1));
             for (i, n) in names.iter().enumerate() {
-                if tab(ui, crate::i18n::tr_any(n), on_game && i == cur, false, "") {
-                    crate::game_ui::open_page(ui.ctx(), &id, i);
-                    pick = Some(Some(open.clone()));
-                }
+                items.push(Item { title: crate::i18n::tr_any(n).to_string(), selected: on_game && i == cur, edited: false, tip: "", page: Some((id.clone(), i)), section: open.clone() });
             }
         } else if list.is_empty() {
-            let label = crate::i18n::tr_any(game.tab_label());
-            if tab(ui, label, on_game, false, tr("This game's dedicated editor: its stats, inventory and more, laid out like the game")) {
-                pick = Some(Some(String::new()));
+            let tip = tr("This game's dedicated editor: its stats, inventory and more, laid out like the game");
+            items.push(Item { title: crate::i18n::tr_any(game.tab_label()).to_string(), selected: on_game, edited: false, tip, page: None, section: String::new() });
+        } else {
+            // "Harmony of Dissonance: " on every tab says nothing and takes room from the others.
+            let shared = crate::game_ui::shared_start(list.iter().map(|s| s.title.as_str()));
+            for s in &list {
+                let title = crate::game_ui::tab_name(&s.title, shared, crate::i18n::current().code).into_owned();
+                items.push(Item { title, selected: on_game && s.title == open, edited: s.edited, tip: "", page: None, section: s.title.clone() });
             }
         }
-        let paged = crate::game_ui::page_tabs(ui.ctx()).is_some();
-        // "Harmony of Dissonance: " on every tab says nothing and pushes them onto a second row.
-        let shared = crate::game_ui::shared_start(list.iter().map(|s| s.title.as_str()));
-        for s in list.iter().filter(|_| !paged) {
-            if tab(ui, &crate::game_ui::tab_name(&s.title, shared, crate::i18n::current().code), on_game && s.title == open, s.edited, "") {
-                pick = Some(Some(s.title.clone()));
+        let shown = if one_line {
+            let font = egui::TextStyle::Button.resolve(ui.style());
+            let around = 2.0 * ui.spacing().button_padding.x + ui.spacing().item_spacing.x;
+            let width = |t: &str| ui.fonts(|f| f.layout_no_wrap(t.to_string(), font.clone(), Color32::WHITE).size().x) + around;
+            let find = if on_game { FIND_SHORT + 2.0 * ui.spacing().item_spacing.x + 12.0 } else { 0.0 };
+            let room = ui.available_width() - width(tr("Advanced")) - find;
+            let widths: Vec<f32> = items.iter().map(|t| width(&t.title)).collect();
+            tabs_that_fit(&widths, items.iter().position(|t| t.selected), room, width(&trf("More tabs ({0})", &[&items.len()])))
+        } else {
+            vec![true; items.len()]
+        };
+        let mut go = |ui: &egui::Ui, t: &Item| {
+            if let Some((id, i)) = &t.page {
+                crate::game_ui::open_page(ui.ctx(), id, *i);
+            }
+            pick = Some(Some(t.section.clone()));
+        };
+        for (t, _) in items.iter().zip(&shown).filter(|(_, shown)| **shown) {
+            if tab(ui, &t.title, t.selected, t.edited, t.tip) {
+                go(ui, t);
+            }
+        }
+        let hidden: Vec<&Item> = items.iter().zip(&shown).filter(|(_, shown)| !**shown).map(|(t, _)| t).collect();
+        if !hidden.is_empty() {
+            let dot = |ui: &egui::Ui, r: &egui::Response| {
+                ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::fg(ui, theme::MODIFIED));
+            };
+            let m = ui.menu_button(trf("More tabs ({0})", &[&hidden.len()]), |ui| {
+                ScrollArea::vertical().show_list_fit(ui, "more_tabs", 480.0, |ui| {
+                    for t in &hidden {
+                        let mut r = ui.button(&t.title);
+                        if t.edited {
+                            dot(ui, &r);
+                            r = r.on_hover_text(tr("Has changes"));
+                        }
+                        if r.clicked() {
+                            go(ui, t);
+                            ui.close_menu();
+                        }
+                    }
+                });
+            });
+            if hidden.iter().any(|t| t.edited) {
+                dot(ui, &m.response);
+                m.response.on_hover_text(tr("Has changes"));
             }
         }
         if tab(ui, tr("Advanced"), !on_game, false, tr("Every value and the full structure of the save, for anything this screen doesn't show")) {
@@ -286,15 +400,14 @@ impl App {
         let pad = 2.0 * ui.spacing().item_spacing.x + 12.0;
         // With many tabs the box shrinks and takes the short hint; it only goes on a line of its
         // own when not even that fits.
-        const SHORT: f32 = 110.0;
         let left = ui.available_size_before_wrap().x;
-        if left < SHORT + pad && left < ui.max_rect().width() - 1.0 {
+        if left < FIND_SHORT + pad && left < ui.max_rect().width() - 1.0 {
             ui.end_row();
         }
         let room = ui.available_size_before_wrap().x;
         let hint = if room < want + pad { tr("Find\u{2026}").to_string() } else { hint };
         let w = want.min(room - pad);
-        let r = ui.add(TextEdit::singleline(&mut self.game_find).id(id).hint_text(&hint).desired_width(w));
+        let r = ui.add(crate::widgets::line_edit(&mut self.game_find).id(id).hint_text(&hint).desired_width(w));
         let r = widgets::named(r, egui::WidgetType::TextEdit, &hint);
         if self.focus_game_find {
             r.request_focus();
@@ -606,6 +719,7 @@ impl App {
 
 #[cfg(test)]
 mod tests {
+    use super::tabs_that_fit;
     use crate::game_ui::{shared_start, tab_name};
 
     #[test]
@@ -624,5 +738,16 @@ mod tests {
         assert_eq!(cut(&["Game: Slot 1"]), 0);
         assert_eq!(cut(&["Slots", "Items"]), 0);
         assert_eq!(cut(&[]), 0);
+    }
+
+    #[test]
+    fn tabs_that_do_not_fit_leave_room_for_the_open_one_and_the_menu() {
+        let w = [50.0; 6];
+        assert_eq!(tabs_that_fit(&w, Some(0), 300.0, 40.0), [true; 6]);
+        assert_eq!(tabs_that_fit(&w, Some(0), 299.0, 40.0), [true, true, true, true, true, false]);
+        assert_eq!(tabs_that_fit(&w, Some(5), 250.0, 40.0), [true, true, true, false, false, true]);
+        assert_eq!(tabs_that_fit(&w, None, 250.0, 40.0), [true, true, true, true, false, false]);
+        // A narrow tab after one that did not fit stays behind it.
+        assert_eq!(tabs_that_fit(&[50.0, 90.0, 10.0, 90.0], Some(0), 140.0, 40.0), [true, false, false, false]);
     }
 }

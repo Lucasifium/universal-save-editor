@@ -15030,6 +15030,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = 或右鍵點選數值 › 在此貼上
 
+or hold a value's name › Paste here
+= 或長按數值的名稱 › 在此貼上
+
 Forget the copied values
 = 清除複製的數值
 
@@ -40070,8 +40073,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = 存檔檔案可接受 {0} 到 {1}（遊戲可能期望更小的值）。右鍵可設為最大。
 
+The save file accepts {0} to {1} (the game may expect less).
+= 存檔檔案可接受 {0} 到 {1}（遊戲可能期望更小的值）。
+
 The most the game allows is {0}. Right-click for Max.
 = 遊戲允許的最大值為 {0}。右鍵可設為最大。
+
+The most the game allows is {0}.
+= 遊戲允許的最大值為 {0}。
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = 遊戲本身的上限未知。數值過高可能會在遊戲中引發問題。
@@ -91740,6 +91749,9 @@ High contrast
 
 White text on black, with brighter edges around buttons and boxes.
 = 黑底白字，按鈕和輸入框的邊緣更亮。
+
+More tabs ({0})
+= 更多標籤頁 ({0})
 
 More buttons
 = 更多按鈕

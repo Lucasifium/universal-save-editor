@@ -57,7 +57,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
     let words = super::header::words(ui, &name, &sub.join("  \u{00B7}  "));
     ui.label(RichText::new(words.title.to_uppercase()).monospace().size(crate::theme::size::TITLE).strong());
     ui.label(RichText::new(&words.line).monospace());
-    super::header::place_line(ui, &words.title);
+    super::header::place_line(ui, &words.title, "");
     if let Some((caption, value)) = words.fact(false) {
         ui.label(RichText::new(crate::i18n::labelled(&caption, &value)).monospace().size(crate::theme::size::CAPTION));
     }
@@ -230,7 +230,7 @@ fn filter(ui: &mut Ui) -> String {
     let mut q = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_default();
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(200.0));
+        ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("Type to filter…")).desired_width(200.0));
     });
     ui.data_mut(|d| d.insert_temp(id, q.clone()));
     q.to_lowercase()

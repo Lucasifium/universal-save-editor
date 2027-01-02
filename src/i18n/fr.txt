@@ -15030,6 +15030,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = ou clic droit sur une valeur › Coller ici
 
+or hold a value's name › Paste here
+= ou appui long sur le nom d'une valeur › Coller ici
+
 Forget the copied values
 = Oublier les valeurs copiées
 
@@ -40070,8 +40073,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = Le fichier de sauvegarde accepte de {0} à {1} (le jeu attend peut-être moins). Clic droit pour Max.
 
+The save file accepts {0} to {1} (the game may expect less).
+= Le fichier de sauvegarde accepte de {0} à {1} (le jeu attend peut-être moins).
+
 The most the game allows is {0}. Right-click for Max.
 = Le jeu n'accepte pas plus de {0}. Clic droit pour Max.
+
+The most the game allows is {0}.
+= Le jeu n'accepte pas plus de {0}.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = La limite du jeu lui-même n'est pas connue. Des nombres très élevés peuvent poser problème dans le jeu.
@@ -91740,6 +91749,9 @@ High contrast
 
 White text on black, with brighter edges around buttons and boxes.
 = Texte blanc sur fond noir, avec des bords plus clairs autour des boutons et des champs.
+
+More tabs ({0})
+= Autres onglets ({0})
 
 More buttons
 = Autres boutons

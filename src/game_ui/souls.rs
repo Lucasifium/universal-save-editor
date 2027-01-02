@@ -35,7 +35,7 @@ pub(super) fn other_entry(ui: &mut Ui, cx: &mut GameCtx, label: &str, ahead: i32
 
 /// Labels and values, one per row; a long label wraps instead of pushing the value off a phone.
 pub(super) fn grid(ui: &mut Ui, cx: &mut GameCtx, id: &str, value_w: f32, rows: &[(String, String)]) {
-    let label_w = (ui.available_width() - value_w - 84.0 - 16.0).max(90.0);
+    let label_w = (ui.available_width() - value_w - crate::widgets::beside_box(ui) - 16.0).max(90.0);
     egui::Grid::new(("souls_grid", id)).num_columns(2).spacing([16.0, 8.0]).max_col_width(label_w.max(value_w)).show(ui, |ui| {
         for (label, p) in rows {
             cx.grid_row(ui, label, p, value_w);

@@ -31,7 +31,8 @@ impl App {
                     // Finding the saves for you comes first; picking the file yourself is the other way in.
                     let find = egui::Button::new(RichText::new(tr("Find my game's saves")).color(theme::ON_ACCENT)).fill(theme::ACCENT).min_size(egui::vec2(220.0, 40.0));
                     let file = egui::Button::new(widgets::icon_text(ui, icon::OPEN, tr("Open a file\u{2026}"))).min_size(egui::vec2(160.0, 40.0));
-                    let w = 220.0 + 160.0 + ui.spacing().item_spacing.x;
+                    let text = |t: &str| ui.fonts(|f| f.layout_no_wrap(t.to_string(), egui::TextStyle::Button.resolve(ui.style()), Color32::WHITE).size().x) + 2.0 * ui.spacing().button_padding.x;
+                    let w = text(tr("Find my game's saves")).max(220.0) + (text(tr("Open a file\u{2026}")) + 22.0).max(160.0) + ui.spacing().item_spacing.x;
                     let side_by_side = ui.available_width() >= w + 16.0;
                     let mut clicks = (false, false);
                     if side_by_side {
@@ -100,7 +101,7 @@ impl App {
                             for p in self.settings.recent.iter().take(8) {
                                 let exists = crate::vfs::exists(p);
                                 ui.horizontal(|ui| {
-                                    let r = ui.add_enabled(exists, egui::Link::new(file_name(p)));
+                                    let r = crate::touch::link_if(ui, exists, file_name(p));
                                     if r.clicked() {
                                         open = Some(p.clone());
                                     }
@@ -131,7 +132,7 @@ impl App {
                             }
                             for (label, path) in locations {
                                 ui.horizontal(|ui| {
-                                    if ui.link(&label).clicked() {
+                                    if crate::touch::link(ui, &label).clicked() {
                                         browse = Some(Some(path.clone()));
                                     }
                                     ui.add(egui::Label::new(RichText::new(path.display().to_string()).weak().size(crate::theme::size::CAPTION)).truncate());
@@ -144,7 +145,7 @@ impl App {
                         let what_id = egui::Id::new("start_what_it_opens");
                         let expanded = self.settings.recent.is_empty() || ui.data(|d| d.get_temp::<bool>(what_id).unwrap_or(false));
                         if !expanded {
-                            if ui.link(tr("What can it open?")).clicked() {
+                            if crate::touch::link(ui, tr("What can it open?")).clicked() {
                                 ui.data_mut(|d| d.insert_temp(what_id, true));
                             }
                         } else { theme::card(ui, |ui| {

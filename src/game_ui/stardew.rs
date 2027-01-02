@@ -458,7 +458,7 @@ pub fn mail(ui: &mut Ui, cx: &mut GameCtx) {
         let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
         ui.horizontal(|ui| {
             ui.label(tr("Filter:"));
-            ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("e.g. cc, Introduction")).desired_width(220.0));
+            ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("e.g. cc, Introduction")).desired_width(220.0));
         });
         ui.data_mut(|d| d.insert_temp(sid, q.clone()));
         let q = q.to_lowercase();

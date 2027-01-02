@@ -143,7 +143,7 @@ impl App {
                     }
                     theme::card(ui, |ui| {
                         let name = self.hex.labels.get(&start).map(|l| l.name.clone()).unwrap_or(format!("Offset 0x{start:X}"));
-                        if ui.link(RichText::new(name).strong()).clicked() {
+                        if crate::touch::link(ui, RichText::new(name).strong()).clicked() {
                             self.hex.jump(start);
                         }
                         let hex = |b: &[u8]| b.iter().take(16).map(|x| format!("{x:02X}")).collect::<Vec<_>>().join(" ");
@@ -223,7 +223,7 @@ impl App {
                                 (None, Some(&i)) => names.get(ptr.as_str()).map(|n| (n.name.clone(), n.context.clone())).unwrap_or_else(|| (review::value_name(self.tab == Tab::Game, self.model.rows[i].name()), self.model.context(i))),
                                 (None, None) => (ptr.clone(), String::new()),
                             };
-                            if ui.link(RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {
+                            if crate::touch::link(ui, RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {
                                 jump = self.model.by_ptr.get(ptr.as_str()).copied();
                             }
                             if !context.is_empty() {
@@ -400,15 +400,14 @@ impl App {
                         ui.horizontal(|ui| {
                             ui.allocate_ui_with_layout(egui::vec2(96.0, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                                 ui.set_width(96.0);
-                                let link = egui::Link::new(RichText::new(&l.name).strong());
-                                if ui.add(link).on_hover_text(trf("Show in grid \u{2014} 0x{0} as {1}", &[&format!("{off:X}"), &l.ty.name()])).clicked() {
+                                if crate::touch::link(ui, RichText::new(&l.name).strong()).on_hover_text(trf("Show in grid \u{2014} 0x{0} as {1}", &[&format!("{off:X}"), &l.ty.name()])).clicked() {
                                     h.selected = off;
                                     h.scroll_to = Some(off);
                                 }
                             });
                             let current = hex_view::read_value(l.ty, data, off, h.big_endian).unwrap_or_else(|| "\u{2014}".into());
                             let mut text = h.label_edits.get(&off).cloned().unwrap_or(current);
-                            let r = ui.add(TextEdit::singleline(&mut text).desired_width(120.0));
+                            let r = ui.add(crate::widgets::line_edit(&mut text).desired_width(120.0));
                             if r.changed() {
                                 h.label_edits.insert(off, text.clone());
                             }
@@ -442,7 +441,7 @@ impl App {
                         labels_changed = true;
                     }
                     ui.horizontal(|ui| {
-                        ui.add(TextEdit::singleline(&mut h.label_name).hint_text(trf("Name for 0x{0}", &[&format!("{:X}", h.selected)])).desired_width(130.0));
+                        ui.add(crate::widgets::line_edit(&mut h.label_name).hint_text(trf("Name for 0x{0}", &[&format!("{:X}", h.selected)])).desired_width(130.0));
                         type_combo(ui, "label_type", &mut h.edit_type);
                         if ui.add_enabled(!h.label_name.trim().is_empty(), egui::Button::new(tr("Add"))).clicked() {
                             h.labels.insert(h.selected, OffsetLabel { name: h.label_name.trim().to_string(), ty: h.edit_type });
@@ -459,7 +458,7 @@ impl App {
                         ui.weak(tr("Don't know the number (a health bar, a hidden counter)? Start with \u{201C}Unknown starting value\u{201D}, then refine with Increased, Decreased or Changed after each in-game save."));
                     } else {
                         ui.weak(tr("Know the value? Search for it, change it in-game, save, and refine with the new value. Don't know it (a health bar, a hidden counter)? Start with \u{201C}Unknown starting value\u{201D}, then refine with Increased, Decreased or Changed after each in-game save."));
-                        if ui.link(tr("Show the step-by-step guide")).clicked() {
+                        if crate::touch::link(ui, tr("Show the step-by-step guide")).clicked() {
                             show_guide = true;
                         }
                     }
@@ -480,10 +479,10 @@ impl App {
                     if inputs > 0 {
                         ui.horizontal(|ui| {
                             let hint = if inputs == 2 { tr("from") } else { tr("value") };
-                            let r = ui.add(TextEdit::singleline(&mut h.search_text).hint_text(hint).desired_width(110.0));
+                            let r = ui.add(crate::widgets::line_edit(&mut h.search_text).hint_text(hint).desired_width(110.0));
                             let mut enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
                             if inputs == 2 {
-                                let r2 = ui.add(TextEdit::singleline(&mut h.search_text2).hint_text(tr("to")).desired_width(110.0));
+                                let r2 = ui.add(crate::widgets::line_edit(&mut h.search_text2).hint_text(tr("to")).desired_width(110.0));
                                 enter |= r2.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
                             }
                             if enter {
@@ -563,7 +562,7 @@ impl App {
                     });
                     ui.horizontal(|ui| {
                         ui.label(tr("Go to"));
-                        let r = ui.add(TextEdit::singleline(&mut h.goto_text).hint_text(tr("hex offset")).desired_width(100.0));
+                        let r = ui.add(crate::widgets::line_edit(&mut h.goto_text).hint_text(tr("hex offset")).desired_width(100.0));
                         if (r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter))) || crate::widgets::small_button(ui, tr("Go")).clicked() {
                             match usize::from_str_radix(h.goto_text.trim().trim_start_matches("0x"), 16) {
                                 Ok(o) if o < data.len() => h.jump(o),
@@ -588,7 +587,7 @@ impl App {
                     });
                     ui.horizontal(|ui| {
                         type_combo(ui, "edit_type", &mut h.edit_type);
-                        ui.add(TextEdit::singleline(&mut h.edit_text).hint_text(tr("new value")).desired_width(110.0));
+                        ui.add(crate::widgets::line_edit(&mut h.edit_text).hint_text(tr("new value")).desired_width(110.0));
                         if ui.button(tr("Write")).clicked() {
                             match hex_view::encode_value(h.edit_type, &h.edit_text, h.big_endian) {
                                 Ok(b) if h.selected + b.len() <= data.len() => {

@@ -15030,6 +15030,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = или щёлкните значение правой кнопкой › Вставить сюда
 
+or hold a value's name › Paste here
+= или удерживайте название значения › Вставить сюда
+
 Forget the copied values
 = Забыть скопированные значения
 
@@ -40064,8 +40067,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = Файл сохранения принимает значения от {0} до {1} (игра может ожидать меньше). Щёлкните правой кнопкой для максимума.
 
+The save file accepts {0} to {1} (the game may expect less).
+= Файл сохранения принимает значения от {0} до {1} (игра может ожидать меньше).
+
 The most the game allows is {0}. Right-click for Max.
 = Игра допускает не больше {0}. Щёлкните правой кнопкой для максимума.
+
+The most the game allows is {0}.
+= Игра допускает не больше {0}.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = Предел самой игры неизвестен. Очень большие числа могут вызвать проблемы в игре.
@@ -91739,6 +91748,9 @@ High contrast
 
 White text on black, with brighter edges around buttons and boxes.
 = Белый текст на чёрном фоне, с более яркими границами кнопок и полей.
+
+More tabs ({0})
+= Другие вкладки ({0})
 
 More buttons
 = Другие кнопки

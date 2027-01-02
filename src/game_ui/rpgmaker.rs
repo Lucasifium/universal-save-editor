@@ -298,10 +298,10 @@ fn add_by_id(ui: &mut Ui, id: &str, count: Option<i64>) -> Option<(i64, i64)> {
     let mut out = None;
     ui.horizontal(|ui| {
         ui.label(tr("Add id"));
-        ui.add(egui::TextEdit::singleline(&mut no).desired_width(60.0));
+        ui.add(crate::widgets::line_edit(&mut no).desired_width(60.0));
         if count.is_some() {
             ui.label(tr("count"));
-            ui.add(egui::TextEdit::singleline(&mut n).desired_width(40.0));
+            ui.add(crate::widgets::line_edit(&mut n).desired_width(40.0));
         }
         if ui.button(tr("Add")).clicked() {
             if let (Ok(i @ 1..=99_999), Ok(c)) = (no.trim().parse::<i64>(), n.trim().parse::<i64>()) {

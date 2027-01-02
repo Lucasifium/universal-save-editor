@@ -347,7 +347,7 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
         let mut query: String = ui.data(|d| d.get_temp(sid)).unwrap_or_default();
         ui.horizontal(|ui| {
             ui.label(tr("Search every list:"));
-            let r = ui.add(egui::TextEdit::singleline(&mut query).hint_text(tr("e.g. Smithing")).desired_width(200.0));
+            let r = ui.add(crate::widgets::line_edit(&mut query).hint_text(tr("e.g. Smithing")).desired_width(200.0));
             if !query.is_empty() && crate::widgets::small_button(ui, tr("Clear")).clicked() {
                 query.clear();
             }
@@ -689,7 +689,7 @@ fn flasks(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn egui_grid(ui: &mut Ui, cx: &mut GameCtx, rows: &[(&str, &str)]) {
     // A long (translated) label wraps instead of pushing the box and its −/+ past a phone's edge.
-    let label_w = (ui.available_width() - 120.0 - 84.0 - 16.0).max(90.0);
+    let label_w = (ui.available_width() - 120.0 - crate::widgets::beside_box(ui) - 16.0).max(90.0);
     eframe::egui::Grid::new(("fs_grid", rows.first().map(|r| r.1), rows.len())).num_columns(2).spacing([16.0, 8.0]).max_col_width(label_w).show(ui, |ui| {
         for (label, p) in rows {
             cx.grid_row(ui, label, p, 120.0);
