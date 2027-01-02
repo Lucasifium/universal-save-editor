@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = Пройденная кампания открывает в меню следующие.
 
-Unlock everything in this list
-= Открыть всё в этом списке
-
 As if you had found the token of each.
 = Как если бы вы нашли жетон каждого.
 
@@ -48798,7 +48795,7 @@ Next / previous section of a dedicated editor
 = Следующий / предыдущий раздел отдельного редактора
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= Можно изменить крышки, S.P.E.C.I.A.L. и количество каждого обычного предмета в инвентаре; предметы с модификациями, состоянием или собственным именем, ключи и голозаписи только показываются. Количество предметов и S.P.E.C.I.A.L.
+= Можно изменить крышки, S.P.E.C.I.A.L. и количество каждого обычного предмета в инвентаре; предметы с модификациями, состоянием или собственным именем, ключи и голозаписи только показываются.
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = Можно изменить крышки и S.P.E.C.I.A.L.. Предметы здесь изменить нельзя.

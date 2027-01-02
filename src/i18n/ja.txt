@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = キャンペーンをクリアすると、メニューで次のものが選べるようになります。
 
-Unlock everything in this list
-= この一覧をすべて解放
-
 As if you had found the token of each.
 = それぞれのトークンを見つけたのと同じ状態になります。
 
@@ -48800,7 +48797,7 @@ Next / previous section of a dedicated editor
 = 専用エディターの次 / 前のセクション
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= キャップ、S.P.E.C.I.A.L.、通常の所持アイテムそれぞれの数を変更できます。改造・状態・固有の名前があるアイテム、鍵、ホロテープは表示のみです。アイテム数と S.P.E.C.I.A.L.
+= キャップ、S.P.E.C.I.A.L.、通常の所持アイテムそれぞれの数を変更できます。改造・状態・固有の名前があるアイテム、鍵、ホロテープは表示のみです。
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = キャップと S.P.E.C.I.A.L. を変更できます。アイテムはここでは変更できません。

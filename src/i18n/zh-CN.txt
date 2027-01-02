@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = 通关一个战役后，菜单中会开放后续战役。
 
-Unlock everything in this list
-= 解锁此列表中的全部内容
-
 As if you had found the token of each.
 = 相当于你已找到每一项的代币。
 
@@ -48797,7 +48794,7 @@ Next / previous section of a dedicated editor
 = 专用编辑器的下一个 / 上一个部分
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= 可以修改瓶盖、S.P.E.C.I.A.L.和每种普通携带物品的数量；带改装、耐久或自定名称的物品、钥匙和全息磁带只显示。物品数量和 S.P.E.C.I.A.L.
+= 可以修改瓶盖、S.P.E.C.I.A.L.和每种普通携带物品的数量；带改装、耐久或自定名称的物品、钥匙和全息磁带只显示。
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = 可以修改瓶盖和 S.P.E.C.I.A.L.。物品无法在此修改。
