@@ -1,9 +1,10 @@
 name = "Hyrule Warriors Legends (3DS, decrypted saves)"
 tab = "Warriors"
-accent = [60, 130, 80]
+color = "jade"
 kind = "Hyrule Warriors Legends save"
 markers = []
-subtitle = "The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials."
+subtitle = "Rupees, characters and materials."
+place = "The decrypted zmha.bin of version 1.6 of the game."
 tiles = [
     ["Rupees", "/Player/Rupees"],
 ]

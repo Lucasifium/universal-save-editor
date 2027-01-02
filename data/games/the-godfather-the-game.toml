@@ -1,9 +1,10 @@
 name = "The Godfather: The Game"
 tab = "Player"
-accent = [140, 90, 40]
+color = "copper"
 kind = "The Godfather save"
 markers = ["/Player/Money"]
-subtitle = '''A save file from the folder of the same name. Its name is the date and time. Money.'''
+subtitle = "Money."
+place = "A save file from the folder of the same name."
 plain = ["/Player/Year"]
 tiles = [
     ["Name", "/Player/Name"],

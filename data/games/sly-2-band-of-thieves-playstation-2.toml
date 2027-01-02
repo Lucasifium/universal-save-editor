@@ -1,9 +1,10 @@
 name = "Sly 2: Band of Thieves (PlayStation 2)"
 tab = "Coins"
-accent = [50, 90, 150]
+color = "blue"
 kind = "Sly 2: Band of Thieves save"
 markers = ["/Coins/Coins", "/Gadget power/Murray"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power."
+subtitle = "You can change coins, health and gadget power."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Coins", "/Coins/Coins"],
 ]

@@ -1,9 +1,10 @@
 name = "Road Rash (1996)"
 tab = "Career"
-accent = [190, 70, 40]
+color = "coral"
 kind = "Road Rash save"
 markers = ["/Career/Bike", "/Career/Cash"]
-subtitle = "<name>.RRS. Cash, level, rider and bike."
+subtitle = "Cash, level, rider and bike."
+place = "<name>.RRS."
 tiles = [
     ["Cash", "/Career/Cash"],
 ]

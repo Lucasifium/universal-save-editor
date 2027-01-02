@@ -248,7 +248,7 @@ fn keep_tally(cx: &mut GameCtx, from: usize) {
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let quick = inventory(cx.root, "inventory_quick");
     let bag = inventory(cx.root, "inventory_full");
-    hero(ui, ACCENT, "Noita", "player.xml from the save00 folder.", |ui| {
+    hero(ui, ACCENT, "Noita", "", |ui| {
         cx.tile(ui, "Gold", MONEY, ACCENT);
         cx.tile(ui, "Health (stored)", HP, ACCENT);
         cx.tile(ui, "Max health (stored)", MAX_HP, ACCENT);

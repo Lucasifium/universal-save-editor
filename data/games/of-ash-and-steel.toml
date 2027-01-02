@@ -1,9 +1,10 @@
 name = "Of Ash and Steel"
 tab = "Hero"
-accent = [150, 90, 60]
+color = "copper"
 kind = "Easy Multi Save player"
 markers = ["/AC_Leveling/Current Level", "/Skills/LearnedRecipies"]
-subtitle = '''Player.sav from %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N>. Level, experience, and how fast you get hungry, thirsty and tired.'''
+subtitle = "Level, experience, and how fast you get hungry, thirsty and tired."
+place = 'Player.sav from %LOCALAPPDATA%\ofAshAndSteel\Saved\SaveGames\Slot_<N>.'
 tiles = [
     ["Level", "/AC_Leveling/Current Level"],
     ["Experience", "/AC_Leveling/Current Experience"],

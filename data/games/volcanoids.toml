@@ -1,8 +1,9 @@
 name = "Volcanoids"
 tab = "World"
-accent = [200, 90, 50]
+color = "coral"
 markers = ["/OreDeposits", "/SceneObjects", "/Settings/Settings/EruptionFrequency"]
-subtitle = '''A .sav file from AppData\LocalLow\Volcanoid\Volcanoids\Saves. The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship.'''
+subtitle = "The world's difficulty settings, the health and inventory of the first player, and what is stored in your drillship."
+place = 'A .sav file from AppData\LocalLow\Volcanoid\Volcanoids\Saves.'
 tiles = [
     ["Health", "/Players/0/**/HealthLevel"],
 ]

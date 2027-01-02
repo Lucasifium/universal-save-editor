@@ -1,9 +1,10 @@
 name = "Burnout Revenge"
 tab = "Status"
-accent = [220, 90, 30]
+color = "coral"
 kind = "Burnout Revenge save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "The rank and how much of the game is finished."
+place = "The PlayStation 2 save."
 tiles = [
     ["Rank", "/Status/Rank/Value"],
     ["Completion", "/Status/Completion/Value"],

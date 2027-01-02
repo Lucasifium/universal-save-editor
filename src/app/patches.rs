@@ -123,7 +123,7 @@ impl App {
         let Some(mut p) = self.patches.take() else { return };
         let mut choice = None;
         let mut open_file = false;
-        let shown = egui::Window::new(tr("Cheat patches"))
+        let shown = egui::Window::new(super::modal::fitted_title(ctx, tr("Cheat patches")))
             .collapsible(false)
             .resizable(true)
             .default_size([fit(ctx, 560.0), 520.0])
@@ -133,7 +133,7 @@ impl App {
             .show(ctx, |ui| {
                 ui.horizontal(|ui| {
                     ui.label(tr("Game:"));
-                    let r = ui.add(TextEdit::singleline(&mut p.query).hint_text(tr("name or title ID (SLUS-20312, BLES00371\u{2026})")).desired_width(300.0));
+                    let r = ui.add(crate::widgets::line_edit(&mut p.query).hint_text(tr("name or title ID (SLUS-20312, BLES00371\u{2026})")).desired_width(300.0));
                     if r.changed() && p.query.trim().len() >= 2 {
                         p.found = crate::apollo::db::search(&p.query, 40);
                     }

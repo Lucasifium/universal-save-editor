@@ -10,6 +10,7 @@ impl eframe::App for App {
             platform::android::take_typed(raw);
         }
         self.pad_input(ctx, raw);
+        self.fingers.read(ctx, raw);
         wrap_dialog_tab(ctx, raw);
         if self.saving.is_some() {
             hold_input(raw);
@@ -18,6 +19,7 @@ impl eframe::App for App {
 
     fn update(&mut self, ctx: &egui::Context, _frame: &mut eframe::Frame) {
         self.frame(ctx);
+        self.fingers.end_frame(ctx);
     }
 }
 
@@ -43,6 +45,7 @@ impl App {
         #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
         self.shot_command(ctx);
         theme::fit_window_margin(ctx);
+        crate::touch::fit_spacing(ctx);
         window_size::remember(ctx, &mut self.settings);
         self.refresh_changes();
         crate::play_time::clear();
@@ -123,6 +126,10 @@ impl App {
                 ctx.send_viewport_cmd(egui::ViewportCommand::CancelClose);
                 self.show_first_dirty();
                 self.confirm_close = true;
+                // Quit also works with the window in the Dock, where the question can't be seen.
+                if cfg!(target_os = "macos") {
+                    ctx.send_viewport_cmd(egui::ViewportCommand::Minimized(false));
+                }
             }
         }
 
@@ -139,6 +146,7 @@ impl App {
         #[cfg(target_os = "android")]
         {
             let px = platform::android::bottom_inset_px();
+            crate::touch::set_covered(px.max(0.0) / ctx.pixels_per_point());
             if px > 0.0 {
                 egui::TopBottomPanel::bottom("system_bars")
                     .exact_height(px / ctx.pixels_per_point())
@@ -162,7 +170,6 @@ impl App {
         if !saving {
             self.check_disk(ctx);
         }
-        self.update_question_dialog(ctx);
         self.poll_update(ctx);
         self.banners(ctx);
         if std::mem::take(&mut self.need_cjk) {
@@ -181,8 +188,11 @@ impl App {
             Content::Text(_) => 't',
             _ => 's',
         });
-        if self.show_changes && self.doc.is_some() && !matches!(kind, Some('t' | 'n')) {
-            self.changes_panel(ctx, now);
+        if kind != Some('s') || self.tab != Tab::Game {
+            self.dock = None;
+        }
+        if self.show_changes && self.dock.is_none() && self.doc.is_some() && !matches!(kind, Some('t' | 'n')) {
+            self.changes_panel(ctx);
         }
         if kind == Some('b') {
             self.hex_side_panel(ctx);
@@ -280,6 +290,8 @@ impl App {
         self.preset_save_dialog(ctx);
         self.preset_apply_dialog(ctx, now);
         self.share_names_dialog(ctx);
+        self.export_names_dialog(ctx);
+        self.import_names_dialog(ctx);
         if self.saving.is_none() {
             self.poll_auto_refine(ctx, now);
         }

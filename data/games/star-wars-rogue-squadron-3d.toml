@@ -1,8 +1,9 @@
 name = "Star Wars: Rogue Squadron 3D"
 tab = "Pilot"
-accent = [200, 110, 40]
+color = "copper"
 kind = "Rogue Squadron 3D pilot"
 markers = ["/Pilot"]
+subtitle = "Rank and medals."
 
 [[sections]]
 title = "Pilot"

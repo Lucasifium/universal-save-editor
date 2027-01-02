@@ -1,8 +1,8 @@
 name = "Black"
 tab = "Missions"
-accent = [120, 120, 120]
 kind = "Black save"
 markers = []
+subtitle = "Unlocked missions, kills and headshots."
 
 [[sections]]
 title = "Slot 1: Totals"

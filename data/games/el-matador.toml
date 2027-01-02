@@ -1,9 +1,10 @@
 name = "El Matador"
 tab = "Ammo"
-accent = [170, 60, 50]
+color = "coral"
 kind = "El Matador save"
 markers = ["/Save/Level", "/Ammo"]
-subtitle = '''save_<date>.save from TYPHOON\USERS\<name>\SAVES in the game's folder. The ammo you carry.'''
+subtitle = "The ammo you carry."
+place = "save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder."
 tiles = [
     ["Map", "/Save/Level"],
 ]

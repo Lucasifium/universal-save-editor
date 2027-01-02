@@ -1,9 +1,10 @@
 name = "Terminator: Resistance"
 tab = "Rivers"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Terminator: Resistance save"
 markers = ["/Rivers/Scrip"]
-subtitle = '''A .sav file from the SaveGames folder. Scrip, skill points, ammo, equipment and resources.'''
+subtitle = "Scrip, skill points, ammo, equipment and resources."
+place = "A .sav file from the SaveGames folder."
 tiles = [
     ["Scrip", "/Rivers/Scrip"],
     ["Free skill points", "/Rivers/Free skill points"],

@@ -1,9 +1,10 @@
 name = "Breath of Fire: Dragon Quarter (PlayStation 2)"
 tab = "Party"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Breath of Fire: Dragon Quarter save"
 markers = ["/General/Zenny", "/Characters"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Zenny, party experience, the D-Counter, and the level and stats of every character."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Zenny", "/General/Zenny"],
 ]

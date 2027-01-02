@@ -1,9 +1,10 @@
 name = "Gungrave G.O.R.E"
 tab = "Grave"
-accent = [170, 30, 40]
+color = "coral"
 kind = "Unreal Engine save (PGAccDataMgr)"
 markers = ["/myTotalPoint", "/PurchaseList"]
-subtitle = '''AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames. DNA points, the upgrades, skills and outfits you bought, and your records.'''
+subtitle = "DNA points, the upgrades, skills and outfits you bought, and your records."
+place = 'AccountDataSlot.sav from %LOCALAPPDATA%\GunGraveGore\Saved\SaveGames.'
 tiles = [["DNA points", "/myTotalPoint"], ["Kills", "/TotalKills"]]
 
 [[sections]]

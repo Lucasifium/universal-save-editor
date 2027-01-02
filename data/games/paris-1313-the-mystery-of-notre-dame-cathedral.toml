@@ -1,9 +1,10 @@
 name = "Paris 1313: The Mystery of Notre-Dame Cathedral"
 tab = "Saves"
-accent = [120, 100, 140]
+color = "violet"
 kind = "Paris 1313 saves"
 markers = ["/Saves"]
-subtitle = '''rsrc\svg in the game's folder. The chapter each saved game starts from.'''
+subtitle = "The chapter each saved game starts from."
+place = "rsrc\\svg in the game's folder."
 
 [[tables]]
 title = "Saves"

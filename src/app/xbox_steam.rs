@@ -6,7 +6,7 @@ use super::{fit, modal, safe_choice, App};
 use crate::i18n::{tr, trf};
 use crate::theme;
 use crate::xbox_steam::{self, Source};
-use eframe::egui::{self, RichText, TextEdit};
+use eframe::egui::{self, RichText};
 use std::path::PathBuf;
 
 pub struct XboxSteam {
@@ -73,7 +73,7 @@ impl App {
                     });
                     ui.end_row();
                     ui.label(tr("File name"));
-                    ui.add(TextEdit::singleline(&mut x.name).desired_width(380.0));
+                    ui.add(crate::widgets::line_edit(&mut x.name).desired_width(380.0));
                     ui.end_row();
                 });
             }

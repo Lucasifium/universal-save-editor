@@ -1,9 +1,10 @@
 name = "Big Ambitions"
 tab = "Player"
-accent = [90, 170, 120]
+color = "jade"
 kind = "Big Ambitions save"
 markers = ["/Money", "/Day", "/Happiness"]
-subtitle = '''<name>.hsg from AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id>. Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree.'''
+subtitle = "Your cash, needs, happiness and the day."
+place = '<name>.hsg from AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id>.'
 tiles = [
     ["Money", "/Money"],
     ["Day", "/Day"],

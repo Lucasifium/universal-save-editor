@@ -1,9 +1,10 @@
 name = "Unreal"
 tab = "Player"
-accent = [70, 100, 160]
+color = "blue"
 kind = "Unreal save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Health, ammo and items.'''
+subtitle = "Health, ammo and items."
+place = "A .usa file from the Save folder."
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

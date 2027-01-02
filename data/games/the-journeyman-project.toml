@@ -1,9 +1,10 @@
 name = "The Journeyman Project"
 tab = "Agent"
-accent = [70, 110, 170]
+color = "blue"
 kind = "The Journeyman Project save"
 markers = ["/Agent/Energy"]
-subtitle = '''A .JSG file from the game's own folder. The energy left, up to 1,000,000.'''
+subtitle = "The energy left, up to 1,000,000."
+place = "A .JSG file from the game's own folder."
 tiles = [
     ["Energy", "/Agent/Energy"],
 ]

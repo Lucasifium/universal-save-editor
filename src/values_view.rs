@@ -622,22 +622,32 @@ pub fn bulk_value(cur: &Value, op: BulkOp, arg: &str) -> Result<Option<Value>, S
     }
 }
 
-pub const ROW_H: f32 = 34.0;
+/// The height of a row.
+fn row_h() -> f32 {
+    if crate::touch::on() { crate::touch::target() } else { 34.0 }
+}
 
 /// The list is at least this wide when each row has its pin button.
 const PIN_BUTTON_FROM: f32 = 520.0;
+/// The width of a value's box on a phone with a touch screen.
+const PHONE_BOX: f32 = 96.0;
 
 pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize>, ctx: &mut ViewCtx) {
     let mut area = egui::ScrollArea::vertical().auto_shrink([false, false]);
     if let Some(target) = ctx.scroll_to.take() {
         if let Some(pos) = disp.iter().position(|d| matches!(d, Disp::Item(i) if *i == target)) {
             let spacing = ui.spacing().item_spacing.y;
-            area = area.vertical_scroll_offset(((pos as f32) - 3.0).max(0.0) * (ROW_H + spacing));
+            area = area.vertical_scroll_offset(((pos as f32) - 3.0).max(0.0) * (row_h() + spacing));
         }
     }
-    let out_area = area.show_rows(ui, ROW_H, disp.len(), |ui, range| {
+    let out_area = area.show_rows(ui, row_h(), disp.len(), |ui, range| {
         let full_w = ui.available_width();
-        let name_w = (full_w * 0.4).clamp(110.0, 460.0);
+        // For a finger the box, Max and the revert button beside it come first.
+        let name_w = match crate::touch::on() {
+            true if full_w < PIN_BUTTON_FROM => full_w - 14.0 - PHONE_BOX - 8.0 - 2.0 * 8.0 - 76.0,
+            true => (full_w - 460.0).clamp(110.0, 460.0),
+            false => (full_w * 0.4).clamp(110.0, 460.0),
+        };
         let name_w = if ctx.ticked.is_some() { (name_w - 28.0).max(80.0) } else { name_w };
         for idx in range {
             match disp[idx] {
@@ -684,7 +694,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
 
 /// A section heading row that opens and closes.
 fn header_row(ui: &mut Ui, full_w: f32, title: &str, right: &str, open: bool) -> egui::Response {
-    let (row_rect, resp) = ui.allocate_exact_size(egui::vec2(full_w, ROW_H), Sense::click());
+    let (row_rect, resp) = ui.allocate_exact_size(egui::vec2(full_w, row_h()), Sense::click());
     // A painted row: tell screen readers it's a heading that opens and closes (Enter or Space work as a click).
     resp.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::CollapsingHeader, true, open, title));
     let painter = ui.painter();
@@ -700,7 +710,7 @@ fn header_row(ui: &mut Ui, full_w: f32, title: &str, right: &str, open: bool) ->
 
 /// The pin beside a value: drawn (the built-in fonts have no pin symbol), filled when pinned.
 fn pin_button(ui: &mut Ui, pinned: bool, row_hovered: bool) -> egui::Response {
-    let size = egui::vec2(widgets::MIN_TARGET, widgets::MIN_TARGET);
+    let size = egui::vec2(crate::touch::target(), crate::touch::target());
     let (rect, resp) = ui.allocate_exact_size(size, Sense::click());
     let (name, tip) = if pinned {
         (tr("Unpin"), tr("Unpin: stop showing this value at the top for this game's saves"))
@@ -735,7 +745,7 @@ fn pin_button(ui: &mut Ui, pinned: bool, row_hovered: bool) -> egui::Response {
 /// One value: its name, where it is, the field to edit it, and the revert and pin buttons.
 /// `extra`: shown again in a group above the sections, so where it is starts with its section.
 fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, extra: bool, ctx: &mut ViewCtx) {
-    let row_rect = egui::Rect::from_min_size(ui.cursor().min, egui::vec2(full_w, ROW_H));
+    let row_rect = egui::Rect::from_min_size(ui.cursor().min, egui::vec2(full_w, row_h()));
     let r = &model.rows[i];
     let ptr = model.ptr(i);
     let section = &model.sections[r.section()].title;
@@ -747,7 +757,7 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
         (false, _) => where_,
     };
     let Some(v) = ctx.root.pointer(&ptr) else {
-        ui.allocate_exact_size(egui::vec2(full_w, ROW_H), Sense::hover());
+        ui.allocate_exact_size(egui::vec2(full_w, row_h()), Sense::hover());
         return;
     };
     let modified = ctx.baseline.pointer(&ptr) != Some(v);
@@ -756,12 +766,12 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
         ui.painter().rect_filled(row_rect, 0.0, ui.visuals().faint_bg_color);
     }
     if modified {
-        let bar = egui::Rect::from_min_size(row_rect.min + egui::vec2(2.0, 6.0), egui::vec2(3.0, ROW_H - 12.0));
+        let bar = egui::Rect::from_min_size(row_rect.min + egui::vec2(2.0, 6.0), egui::vec2(3.0, row_h() - 12.0));
         ui.painter().rect_filled(bar, 0.0, theme::fg(ui, theme::MODIFIED));
     }
     let pinned = ctx.pins.map(|p| p.contains(&i));
-    ui.allocate_ui_with_layout(egui::vec2(full_w, ROW_H), Layout::left_to_right(Align::Center), |ui| {
-        ui.set_min_size(egui::vec2(full_w, ROW_H));
+    ui.allocate_ui_with_layout(egui::vec2(full_w, row_h()), Layout::left_to_right(Align::Center), |ui| {
+        ui.set_min_size(egui::vec2(full_w, row_h()));
         ui.add_space(14.0);
         if let Some(t) = ctx.ticked {
             let mut on = t.contains(&i);
@@ -771,14 +781,15 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
             }
         }
         // Name column.
-        ui.allocate_ui_with_layout(egui::vec2(name_w, ROW_H), Layout::left_to_right(Align::Center), |ui| {
+        ui.allocate_ui_with_layout(egui::vec2(name_w, row_h()), Layout::left_to_right(Align::Center), |ui| {
             ui.set_width(name_w);
             let font = egui::TextStyle::Body.resolve(ui.style());
             let mut job = LayoutJob::default();
             if !context.is_empty() {
                 // The name is what tells rows apart, so where the column is too narrow for
                 // both it is the "where" text in front that is cut short, from its start.
-                let room = name_w - text_width(ui, r.name(), &font) - 4.0;
+                let lines = if crate::touch::on() { 1.8 } else { 1.0 };
+                let room = name_w * lines - text_width(ui, r.name(), &font) - 4.0;
                 let shown = fit_context(&context, room, |t| text_width(ui, t, &font));
                 job.append(&shown, 0.0, TextFormat::simple(font.clone(), ui.visuals().weak_text_color()));
             }
@@ -788,7 +799,15 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
                 let small = FontId::new(crate::theme::size::CAPTION, font.family.clone());
                 job.append(r.raw_key(), 8.0, TextFormat::simple(small, theme::fg(ui, theme::RAW_KEY)));
             }
-            let label = ui.add(egui::Label::new(job).truncate().sense(Sense::click()));
+            let label = egui::Label::new(job.clone()).sense(Sense::click());
+            let label = if crate::touch::on() {
+                // Tall enough for a name on two lines.
+                job.wrap = egui::text::TextWrapping { max_width: name_w, max_rows: 2, ..Default::default() };
+                egui::Label::new(ui.fonts(|f| f.layout_job(job))).sense(Sense::click())
+            } else {
+                label.truncate()
+            };
+            let label = ui.add(label);
             label.context_menu(|ui| {
                 if ui.button(tr("Copy for another save")).on_hover_text(tr("Then paste it into another open save (or another field)")).clicked() {
                     ctx.copy = Some((r.name().to_string(), vec![(ptr.clone(), v.clone())]));
@@ -812,13 +831,17 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
                 }
                 ui.weak(trf("key: {0}   ({1})", &[&r.raw_key(), &widgets::type_name(v)]));
                 ui.weak(trf("path: {0}", &[&ptr]));
-                if let Some(note) = ctx.tree.and_then(|t| crate::risks::note(&t.kind_name, &ptr)) {
+                if let Some(note) = ctx.tree.and_then(|t| crate::risks::note_for(&t.kind_name, ctx.tree, None, &ptr, v)) {
                     ui.label(trf("Note: {0}", &[&crate::i18n::tr_any(note)]));
                 }
             });
         });
         // Value column, leaving room for the revert and pin buttons.
-        let w = (ui.available_width() - 120.0).clamp(120.0, 420.0);
+        let w = match crate::touch::on() {
+            true if full_w < PIN_BUTTON_FROM => PHONE_BOX,
+            true => (ui.available_width() - 320.0).clamp(120.0, 420.0),
+            false => (ui.available_width() - 120.0).clamp(120.0, 420.0),
+        };
         let choices = if r.editable { ctx.tree.and_then(|t| t.choices(&ptr)) } else { None };
         let opts = widgets::EditOpts { tree: ctx.tree, baseline: Some(ctx.baseline), name: Some(r.name()), spoken: None, kind: ctx.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: false, most: None };
         let edit = match (choices, v) {

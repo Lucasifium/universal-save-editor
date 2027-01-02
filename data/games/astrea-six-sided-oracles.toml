@@ -1,8 +1,9 @@
 name = "Astrea: Six-Sided Oracles"
 tab = "Run"
-accent = [150, 110, 220]
+color = "violet"
 markers = ["/CurrentGoldSave/value", "/StarShardsSpentAmountSave", "/MoonieXPSave"]
-subtitle = '''SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience.'''
+subtitle = "Gold of the run and each oracle's experience."
+place = 'SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea.'
 tiles = [
     ["Gold", "/CurrentGoldSave/value"],
 ]

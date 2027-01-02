@@ -1,8 +1,9 @@
 name = "Super Mario Advance 4: Super Mario Bros. 3"
 tab = "Mario"
-accent = [210, 50, 50]
+color = "coral"
 kind = "Super Mario Advance 4 save"
 markers = []
+subtitle = "Lives, coins and items."
 
 [[sections]]
 title = "Slot 1: general"

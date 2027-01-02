@@ -1,9 +1,10 @@
 name = "Resident Evil 6"
 tab = "Skills"
-accent = [170, 60, 60]
+color = "coral"
 kind = "Resident Evil 6 save"
 markers = ["/Skill points"]
-subtitle = '''savedata.bin from Steam\userdata\<account>\221040\remote. Skill points and skills.'''
+subtitle = "Skill points and skills."
+place = 'savedata.bin from Steam\userdata\<account>\221040\remote.'
 tiles = [
     ["Skill points", "/Skill points"],
     ["Saved", "/Saved"],

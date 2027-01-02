@@ -1,9 +1,10 @@
 name = "Miitopia (Switch)"
 tab = "Party"
-accent = [230, 150, 50]
+color = "copper"
 kind = "Miitopia save"
 markers = ["/General/HP Bananas", "/Miis"]
-subtitle = "The main.sav of a Switch save dump."
+subtitle = "Gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts."
+place = "The main.sav of a Switch save dump."
 tiles = [
     ["Gold", "/General/Gold"],
     ["HP Bananas", "/General/HP Bananas"],

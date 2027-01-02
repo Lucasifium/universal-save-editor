@@ -1,8 +1,9 @@
 name = "Dragon Quest VII (3DS)"
 tab = "Characters"
-accent = [200, 150, 60]
+color = "brass"
 kind = "Dragon Quest VII (3DS) save"
 markers = ["/Money/Gold coins"]
+subtitle = "Gold, bank balance, casino tokens, mini medals, character levels, experience, HP, MP, stats, and battle records."
 
 [[sections]]
 title = "Money"

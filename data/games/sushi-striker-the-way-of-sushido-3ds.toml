@@ -1,8 +1,9 @@
 name = "Sushi Striker: The Way of Sushido (3DS, decrypted saves)"
 tab = "Items"
-accent = [200, 80, 60]
+color = "coral"
 kind = "Sushi Striker (3DS) save"
 markers = []
+subtitle = "Charms, canned food and renewal beans."
 
 [[sections]]
 title = "Items"

@@ -1,8 +1,9 @@
 name = "Slay the Spire character record"
 tab = "Record"
-accent = [200, 90, 60]
+color = "coral"
 markers = ["/TOTAL_FLOORS"]
-subtitle = '''STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder. The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time.'''
+subtitle = "The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time."
+place = "STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder."
 tiles = [
     ["Highest Ascension unlocked", "/ASCENSION_LEVEL"],
     ["Wins", "/WIN_COUNT"],

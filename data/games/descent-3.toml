@@ -1,9 +1,10 @@
 name = "Descent 3"
 tab = "Ship"
-accent = [180, 80, 40]
+color = "coral"
 kind = "Descent 3 save"
 markers = ["/Ship/Shields"]
-subtitle = '''A saveg file from the savegame folder. Shields, energy, weapons and ammo.'''
+subtitle = "Shields, energy, weapons and ammo."
+place = "A saveg file from the savegame folder."
 tiles = [
     ["Map", "/Save/Level"],
     ["Shields", "/Ship/Shields"],

@@ -1,9 +1,10 @@
 name = "Aragami 2"
 tab = "Shadow"
-accent = [120, 60, 190]
+color = "violet"
 kind = ".NET BinaryFormatter (PlatformManager)"
 markers = ["/iCurrencySlot0", "/iExperienceSlot0", "/iMusicVol"]
-subtitle = 'Aragami2.lin from AppData\LocalLow\Lince Works\Aragami 2. Money and experience of every save slot.'
+subtitle = "Money and experience of every save slot."
+place = 'Aragami2.lin from AppData\LocalLow\Lince Works\Aragami 2.'
 
 [[sections]]
 title = "Save slot 1"

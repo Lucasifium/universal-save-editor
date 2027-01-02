@@ -1,8 +1,9 @@
 name = "Tokyo Mirage Sessions #FE Encore (Switch)"
 tab = "Party"
-accent = [200, 70, 130]
+color = "orchid"
 kind = "Tokyo Mirage Sessions save"
 markers = []
+subtitle = "Yen, and each character's level, HP, EP and stats."
 
 [[sections]]
 title = "Party"

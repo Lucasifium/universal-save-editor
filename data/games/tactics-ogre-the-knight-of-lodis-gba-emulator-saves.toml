@@ -1,9 +1,10 @@
 name = "Tactics Ogre: The Knight of Lodis (GBA, emulator saves)"
 tab = "Units"
-accent = [120, 60, 60]
+color = "rose"
 kind = "Tactics Ogre: The Knight of Lodis save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Money and units."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Goth"

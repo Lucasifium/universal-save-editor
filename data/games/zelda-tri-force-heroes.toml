@@ -1,9 +1,10 @@
 name = "The Legend of Zelda: Tri Force Heroes (3DS, decrypted saves)"
 tab = "Link"
-accent = [90, 150, 80]
+color = "leaf"
 kind = "Tri Force Heroes save"
 markers = []
-subtitle = "SaveData.bin. Rupees and every material for new outfits."
+subtitle = "Rupees and every material for new outfits."
+place = "SaveData.bin."
 tiles = [
     ["Rupees", "/Status/Rupees"],
 ]

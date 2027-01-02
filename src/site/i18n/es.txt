@@ -321,8 +321,8 @@ Yes. Run <code>scoop install https://raw.githubusercontent.com/Lucasifium/univer
 Does the program connect to the internet?
 = ¿El programa se conecta a internet?
 
-Only to check for updates, and only if you say yes when it asks on first launch. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>.
-= Solo para buscar actualizaciones, y solo si dices que sí cuando lo pregunta la primera vez que se abre. Entonces pregunta a GitHub al iniciarse si hay una versión más nueva y muestra un enlace si la hay. No se envía nada más. Puedes desactivarlo en <em>Preferencias</em>.
+Only to check for updates, and only if you say yes when the start page asks. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>.
+= Solo para buscar actualizaciones, y solo si dices que sí a la pregunta de la página de inicio. Entonces pregunta a GitHub al iniciarse si hay una versión más nueva y muestra un enlace si la hay. No se envía nada más. Puedes desactivarlo en <em>Preferencias</em>.
 
 How do I get a backup back?
 = ¿Cómo recupero una copia de seguridad?

@@ -1,9 +1,10 @@
 name = "X-Blades"
 tab = "Ayumi"
-accent = [200, 150, 50]
+color = "brass"
 kind = "X-Blades save"
 markers = ["/Ayumi/Souls"]
-subtitle = '''A .blk file from the XBlades folder. Souls and skills.'''
+subtitle = "Souls and skills."
+place = "A .blk file from the XBlades folder."
 tiles = [
     ["Souls", "/Ayumi/Souls"],
     ["Places finished", "/Ayumi/Places finished"],

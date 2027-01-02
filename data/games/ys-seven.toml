@@ -1,8 +1,9 @@
 name = "Ys Seven"
 tab = "Party"
-accent = [190, 90, 60]
+color = "coral"
 kind = "Ys Seven save"
 markers = ["/Party/Gold", "/Skills"]
+subtitle = "Gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["SP", "/Party/SP"],

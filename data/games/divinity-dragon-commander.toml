@@ -1,9 +1,10 @@
 name = "Divinity: Dragon Commander"
 tab = "Commanders"
-accent = [170, 80, 50]
+color = "coral"
 kind = "Dragon Commander save"
 markers = ["/Commanders"]
-subtitle = '''<save name>.lsb (one file per save, named after it) from Documents\Larian Studios\Dragon Commander\Savegames. Gold and research points of every commander.'''
+subtitle = "Gold and research points of every commander."
+place = '<save name>.lsb (one file per save, named after it) from Documents\Larian Studios\Dragon Commander\Savegames.'
 tiles = [
 ]
 

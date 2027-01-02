@@ -1,6 +1,6 @@
 name = "Reunion"
 tab = "Colony"
-accent = [90, 110, 170]
+color = "indigo"
 kind = "Reunion save"
 markers = ["/General/Money"]
 subtitle = "You can change the money."

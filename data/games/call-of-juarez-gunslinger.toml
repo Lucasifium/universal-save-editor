@@ -1,9 +1,10 @@
 name = "Call of Juarez: Gunslinger"
 tab = "Silas"
-accent = [170, 100, 50]
+color = "copper"
 kind = "Call of Juarez: Gunslinger save"
 markers = ["/Silas/Experience"]
-subtitle = '''An autosave.sav or plussave.sav file from the save folder. Experience and ammo.'''
+subtitle = "Experience and ammo."
+place = "An autosave.sav or plussave.sav file from the save folder."
 tiles = [
     ["Level", "/Silas/Level"],
     ["Experience", "/Silas/Experience"],

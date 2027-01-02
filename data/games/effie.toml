@@ -1,9 +1,10 @@
 name = "Effie"
 tab = "Galand"
-accent = [70, 140, 200]
+color = "blue"
 kind = "Unreal Engine save (EffieSavegame_C)"
 markers = ["/NumberOfFinalGems", "/CurrentExperience", "/ObjectBitmasks"]
-subtitle = 'EffieGame.sav from AppData\Local\Effie\Saved\SaveGames. Level, experience and powers.'
+subtitle = "Level, experience and powers."
+place = 'EffieGame.sav from AppData\Local\Effie\Saved\SaveGames.'
 tiles = [
     ["Level", "/PlayerLevel"],
     ["Experience", "/CurrentExperience"],

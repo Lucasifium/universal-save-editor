@@ -1,8 +1,9 @@
 name = "Rudolph The Red Nosed Reindeer"
 tab = "Money"
-accent = [200, 60, 60]
+color = "coral"
 markers = ["/SlotData/value/m_moneyAmount", "/SlotData/value/m_totalmoneyAmmount"]
-subtitle = "Slot1.es3 from the game's save folder. Money."
+subtitle = "Money."
+place = "Slot1.es3 from the game's save folder."
 tiles = [
     ["Money", "/SlotData/value/m_moneyAmount"],
 ]

@@ -1,9 +1,10 @@
 name = "Mario & Luigi: Superstar Saga (GBA, emulator saves)"
 tab = "Party"
-accent = [60, 140, 70]
+color = "leaf"
 kind = "Mario & Luigi: Superstar Saga save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Coins, and the HP, BP and stats of both brothers in each save slot."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

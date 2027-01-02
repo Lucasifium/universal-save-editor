@@ -1,9 +1,10 @@
 name = "Trepang2"
 tab = "Loadout"
-accent = [210, 40, 40]
+color = "coral"
 kind = "Unreal Engine save (UnlocksSaveObject_C)"
 markers = ["/SavedPlayerPersistentInventory/bShouldReplacePlayerInventory", "/UnlockedIntelFiles"]
-subtitle = '''Unlocks.sav from %LOCALAPPDATA%\CPPFPS\Saved\SaveGames. Armor, ammo, grenades and dual wielding.'''
+subtitle = "Armor, ammo, grenades and dual wielding."
+place = 'Unlocks.sav from %LOCALAPPDATA%\CPPFPS\Saved\SaveGames.'
 tiles = [
     ["Armor", "/SavedPlayerPersistentInventory/Armor"],
     ["First weapon", "/SavedPlayerPersistentInventory/Weapon1"],

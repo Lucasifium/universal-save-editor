@@ -1,8 +1,9 @@
 name = "Over the Hill"
 tab = "Over the Hill"
-accent = [110, 140, 80]
+color = "leaf"
 markers = ["/Profile/Inventory/VirtualItems", "/Profile/CompletedTutorialStepIds"]
-subtitle = '''Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number.'''
+subtitle = "How far each vehicle has driven, and the areas, by their number."
+place = 'Player1.json from Documents\My Games\over the hill\Saves.'
 
 [[tables]]
 title = "Vehicles"

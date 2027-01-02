@@ -1,3 +1,4 @@
+use crate::i18n::tx;
 use super::super::{Section, Spec};
 
 // ------------------------------------------------------------------ Luigi's Mansion (gen)
@@ -5,10 +6,12 @@ use super::super::{Section, Spec};
 pub(super) const LUIGI: Spec = Spec {
     name: "Luigi's Mansion",
     tab: "Luigi",
-    accent: (60, 170, 90),
+    color: "leaf",
     kind: Some(crate::fmt::luigi::KIND),
     markers: &[],
-    subtitle: "An emulator's or Dolphin's .gci save. Per slot: health, money, the treasures you hold, the medals and Mario's items, the boos and portrait ghosts, the gallery and every mansion room's flags (visited, cleared, chests and keys). Plus the options.",
+    subtitle: tx("Health, money, treasures, medals, items, boos, portrait ghosts, and rooms."),
+    place: tx("An emulator's or Dolphin's .gci save."),
+    note: "",
     tiles: &[],
     sections: &[
     Section { title: "Slot 1: General: General", rows: &[

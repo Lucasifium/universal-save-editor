@@ -1,9 +1,10 @@
 name = "Genji: Dawn of the Samurai (PlayStation 2)"
 tab = "Status"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Genji: Dawn of the Samurai save"
 markers = ["/Status/Essence of Amahagane"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot."
+subtitle = "You can change money, essence, experience, and the quantity in each item slot."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Money", "/Status/Money"],
     ["Essence of Amahagane", "/Status/Essence of Amahagane"],

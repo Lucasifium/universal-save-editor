@@ -60,25 +60,24 @@ fn frame(app: &mut App, ctx: &egui::Context, mut raw: egui::RawInput) -> Vec<egu
 }
 
 #[test]
-fn first_launch_update_question_defaults_to_yes_on_enter() {
+fn nothing_is_checked_until_the_update_question_is_answered_yes() {
     let _locks = locks();
     let ctx = window();
     let mut app = App::with(&ctx, Settings::default());
-    assert!(!app.settings.update_question_answered && !app.settings.check_updates);
-    app.update_question = true;
     for _ in 0..3 {
         frame(&mut app, &ctx, egui::RawInput::default());
     }
-    assert!(app.update_question, "stays until answered");
+    assert_eq!(app.update_line_shown(), crate::update::AVAILABLE);
+    assert!(!app.settings.check_updates && app.update_rx.is_none(), "no check before a yes");
+    // Enter on the start page answers nothing.
     let key = |pressed| egui::Event::Key { key: egui::Key::Enter, physical_key: None, pressed, repeat: false, modifiers: egui::Modifiers::NONE };
     let mut raw = egui::RawInput::default();
     raw.events = vec![key(true), key(false)];
     frame(&mut app, &ctx, raw);
-    for _ in 0..2 {
-        frame(&mut app, &ctx, egui::RawInput::default());
-    }
-    assert!(!app.update_question);
-    assert!(app.settings.check_updates && app.settings.update_question_answered);
+    assert!(!app.settings.update_question_answered && app.update_rx.is_none());
+    app.answer_update_question(false);
+    assert!(!app.update_line_shown() && !app.settings.check_updates && app.update_rx.is_none());
+    assert!(app.settings.update_question_answered);
 }
 
 /// Runs frames until the save is in; returns every window command sent meanwhile.
@@ -1783,4 +1782,32 @@ fn a_save_from_the_xbox_app_gets_no_file_beside_it() {
     assert_eq!(versions[0].name.as_deref(), Some("original"));
     assert_eq!(std::fs::read(&versions[0].path).unwrap(), br#"{"gold": 1}"#);
     crate::backups::tests::set_app_dir(None);
+}
+
+#[test]
+fn imported_names_are_shown_first_and_the_save_is_left_alone() {
+    let _locks = locks();
+    let ctx = window();
+    let dir = std::env::temp_dir().join(format!("use-names-window-{}", std::process::id()));
+    std::fs::create_dir_all(&dir).unwrap();
+    let (save, file) = (dir.join("slot.sav"), dir.join("shared.json"));
+    let bytes: Vec<u8> = (0..64u32).map(|i| (i * 37 + 11) as u8).collect();
+    std::fs::write(&save, &bytes).unwrap();
+    std::fs::write(&file, r#"{"game":"Some Game","labels":[{"offset":8,"name":"Gold","type":"u32","note":"carried"},{"offset":900,"name":"Far","type":"u8"},{"name":"nowhere"}]}"#).unwrap();
+    let mut app = App::with(&ctx, Settings::default());
+    app.load(&save);
+    assert!(matches!(app.doc.as_ref().map(|d| &d.content), Some(Content::Binary(_))), "{}", app.status);
+    app.import_names(&file);
+    for _ in 0..3 {
+        frame(&mut app, &ctx, egui::RawInput::default());
+    }
+    let p = app.names_preview.as_ref().expect("asks first");
+    assert_eq!((p.add.len(), p.outside, p.bad), (1, 1, 1));
+    assert!(app.hex.labels.is_empty() && !dir.join("slot.sav.labels.json").exists(), "nothing added yet");
+    app.close_top_dialog();
+    assert!(app.names_preview.is_none() && app.hex.labels.is_empty());
+    // Exporting over the open save is refused.
+    app.export_names(&save);
+    assert_eq!(std::fs::read(&save).unwrap(), bytes);
+    let _ = std::fs::remove_dir_all(dir);
 }

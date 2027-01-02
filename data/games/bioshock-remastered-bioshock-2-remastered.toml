@@ -1,9 +1,9 @@
 name = "BioShock Remastered / BioShock 2 Remastered"
 tab = "Rapture"
-accent = [30, 110, 120]
+color = "sky"
 kind = "BioShock Remastered save"
 markers = ["/Save/Game"]
-subtitle = '''Money, ADAM, health, EVE, ammo and supplies in the level you saved in.'''
+subtitle = "Money, ADAM, health, EVE, ammo and supplies in the level you saved in."
 tiles = [
     ["Game", "/Save/Game"],
     ["Money", "/Player/Money"],

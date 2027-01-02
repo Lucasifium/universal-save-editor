@@ -1,9 +1,10 @@
 name = "Front Mission 4 (PlayStation 2)"
 tab = "Pilots"
-accent = [90, 110, 70]
+color = "leaf"
 kind = "Front Mission 4 save"
 markers = ["/Funds/Durandal", "/Pilots/Elsa"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot."
+subtitle = "You can change funds and experience points of every pilot."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Funds"

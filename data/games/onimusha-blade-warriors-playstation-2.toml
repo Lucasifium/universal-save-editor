@@ -1,9 +1,10 @@
 name = "Onimusha Blade Warriors (PlayStation 2)"
 tab = "Characters"
-accent = [140, 50, 40]
+color = "coral"
 kind = "Onimusha Blade Warriors save"
 markers = ["/Info/Slots in use"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The level, strength and soul points of every character, weapons and items."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Slot 1: characters"

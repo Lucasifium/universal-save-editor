@@ -1,9 +1,10 @@
 name = "Battle Mages"
 tab = "Mage"
-accent = [170, 70, 60]
+color = "coral"
 kind = "XML"
 markers = ["/Scene/object/=?@name=Player1/@Magic_Skill", "/Scene/relationship"]
-subtitle = '''dynscene_server.xml from <install folder>\data\profiles. The mage's mana, skills and experience, and the people and stores of the towns.'''
+subtitle = "The mage's mana, skills and experience, and the people and stores of the towns."
+place = 'dynscene_server.xml from <install folder>\data\profiles.'
 tiles = [
     ["Magic skill", "/Scene/object/=?@name=Player1/@Magic_Skill"],
     ["Combat skill", "/Scene/object/=?@name=Player1/@Combat_Skill"],

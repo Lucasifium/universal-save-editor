@@ -1,9 +1,10 @@
 name = "Redeemer"
 tab = "Upgrades"
-accent = [170, 60, 40]
+color = "coral"
 kind = "Unreal Engine save (Upgrades_SaveGame_BP_C)"
 markers = ["/UpgradesDescrption/ManuscriptsAmount", "/UpgradesDescrption/UpgradesDescription/EUpgradeType_Monk"]
-subtitle = '''UpgradesSaveFile.sav from %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number>. Tablets, manuscripts and the level of every weapon and style.'''
+subtitle = "Tablets, manuscripts and the level of every weapon and style."
+place = 'UpgradesSaveFile.sav from %LOCALAPPDATA%\Redeemer\Saved\SaveGames\<number>.'
 tiles = [
     ["Upgrade tablets", "/UpgradesDescrption/TabletsAmount"],
     ["Manuscripts", "/UpgradesDescrption/ManuscriptsAmount"],

@@ -1,5 +1,6 @@
 //! Shining Force (Genesis): the party of every save slot in use, one character per row.
 
+use crate::i18n::tx;
 use super::super::{Section, Spec, Table};
 
 const CHARACTERS: &[(&str, &str)] = &[("Place", "/Place"), ("Class", "/Class"), ("Level", "/Level"), ("Experience", "/Experience"), ("HP", "/HP"), ("Max HP", "/Max HP"), ("MP", "/MP"), ("Max MP", "/Max MP"), ("Base attack", "/Attack"), ("Base defense", "/Defense"), ("Base agility", "/Agility"), ("Base move", "/Move"), ("Critical", "/Critical")];
@@ -8,10 +9,12 @@ const EQUIPMENT: &[(&str, &str)] = &[("Item 1", "/Item 1"), ("Item 2", "/Item 2"
 pub const SHINING_FORCE: Spec = Spec {
     name: "Shining Force",
     tab: "Party",
-    accent: (170, 70, 60),
+    color: "coral",
     kind: Some(crate::fmt::shiningforce::KIND),
     markers: &[],
-    subtitle: "The battery save of the Genesis game. The squad holds up to twelve characters.",
+    subtitle: tx("Gold, the squad, every character's stats, items and spells for all three slots."),
+    place: tx("The battery save of the Genesis game."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1", rows: &[("Chapter", "/Slot 1/Status/Chapter"), ("Gold", "/Slot 1/Status/Gold")] },

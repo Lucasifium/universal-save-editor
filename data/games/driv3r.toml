@@ -1,6 +1,6 @@
 name = "Driv3r"
 tab = "Unlocks"
-accent = [190, 140, 40]
+color = "brass"
 kind = "Driv3r save"
 markers = ["/General/Cheat menu"]
 subtitle = "You can change the cheats and unlocks."

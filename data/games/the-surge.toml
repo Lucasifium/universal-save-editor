@@ -1,9 +1,10 @@
 name = "The Surge"
 tab = "Player"
-accent = [225, 130, 45]
+color = "copper"
 kind = "The Surge save"
 markers = ["/Player/Tech scrap banked"]
-subtitle = '''autosave0.sav and its neighbours from Steam\userdata\<account>\378540\remote. Your tech scrap, and the upgrade materials you hold.'''
+subtitle = "Your tech scrap, and the upgrade materials you hold."
+place = 'autosave0.sav and its neighbours from Steam\userdata\<account>\378540\remote.'
 tiles = [
     ["Core level", "/Player/Core level"],
     ["Tech scrap carried", "/Player/Tech scrap carried"],

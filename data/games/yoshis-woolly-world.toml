@@ -1,9 +1,10 @@
 name = "Yoshi's Woolly World (Wii U, 3DS)"
 tab = "Levels"
-accent = [100, 170, 90]
+color = "leaf"
 kind = "Yoshi's Woolly World save"
 markers = []
-subtitle = "savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level."
+subtitle = "Beads, and the stamp patches, flowers and wool of every level."
+place = "savedata.dat from the game's save folder."
 tiles = [
     ["Beads", "/Status/Beads"],
 ]

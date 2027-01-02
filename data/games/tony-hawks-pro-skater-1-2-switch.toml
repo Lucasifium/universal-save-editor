@@ -1,9 +1,10 @@
 name = "Tony Hawk's Pro Skater 1 + 2 (Switch)"
 tab = "Skaters"
-accent = [220, 60, 60]
+color = "coral"
 kind = "Unreal Engine save (AlcatrazSaveGame)"
 markers = ["/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.SkateBucks"]
-subtitle = '''AlcatrazSaveSlot from the game's save data. Skate shop money, career experience and every skater's stat points.'''
+subtitle = "Skate shop money, career experience and every skater's stat points."
+place = "AlcatrazSaveSlot from the game's save data."
 tiles = [
     ["Money", "/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.SkateBucks"],
     ["Money spent", "/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.SkateBucksSpent"],

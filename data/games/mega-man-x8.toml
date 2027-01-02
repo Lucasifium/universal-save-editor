@@ -1,9 +1,10 @@
 name = "Mega Man X8"
 tab = "Slots"
-accent = [50, 110, 200]
+color = "blue"
 kind = "Mega Man X8 save"
 markers = ["/Slots"]
-subtitle = '''gamedata.wss. The metals and the chips of each save slot.'''
+subtitle = "The metals and the chips of each save slot."
+place = "gamedata.wss."
 tiles = []
 
 [[tables]]

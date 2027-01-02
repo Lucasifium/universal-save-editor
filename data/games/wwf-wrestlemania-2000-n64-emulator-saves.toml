@@ -1,9 +1,10 @@
 name = "WWF WrestleMania 2000 (N64, emulator saves)"
 tab = "Wrestlers"
-accent = [60, 90, 170]
+color = "blue"
 kind = "WWF WrestleMania 2000 save"
 markers = ["/Outfit 1"]
-subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
+subtitle = "Every wrestler's name and ring name, for each of the four outfits."
+place = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
 
 [[tables]]
 title = "Outfit 1"

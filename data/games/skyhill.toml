@@ -1,9 +1,10 @@
 name = "Skyhill"
 tab = "Survivor"
-accent = [90, 110, 150]
+color = "blue"
 kind = "XML"
 markers = ["/root/character_specs/record/@free_skill_points", "/root/character/record/@max_food"]
-subtitle = "Db.xml from the Daedalic Entertainment GmbH\\Skyhill\\Savegames folder. Health, food, level and skill points."
+subtitle = "Health, food, level and skill points."
+place = 'Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder.'
 tiles = [
     ["Health", "/root/character/record/@health"],
     ["Level", "/root/character_specs/record/@level_num"],

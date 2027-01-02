@@ -1,9 +1,10 @@
 name = "Xuan-Yuan Sword V"
 tab = "Party"
-accent = [160, 110, 60]
+color = "copper"
 kind = "Xuan-Yuan Sword 5 save"
 markers = ["/Characters"]
-subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''
+subtitle = "Money and the party's levels, experience and health."
+place = "A saved game from the game's save folder."
 tiles = [
     ["Money", "/Game/Money"],
     ["Play time", "/Game/Play time"],

@@ -11,7 +11,7 @@ pub(super) fn modal(ctx: &egui::Context, title: &str, add: impl FnOnce(&mut egui
         ui.allocate_response(screen.size(), widgets::BLOCK_CLICKS);
         ui.painter().rect_filled(screen, 0.0, Color32::from_black_alpha(140));
     });
-    let shown = egui::Window::new(title)
+    let shown = egui::Window::new(fitted_title(ctx, title))
         .collapsible(false)
         .resizable(false)
         .max_width(fit(ctx, 640.0))
@@ -51,6 +51,33 @@ pub(crate) fn mark_dialog(ctx: &egui::Context, layer: egui::LayerId) {
 
 pub(super) fn dialog_key(layer: egui::LayerId) -> egui::Id {
     layer.id.with("dialog_shown")
+}
+
+/// The title of a window, in smaller letters where it would make the window wider than the screen
+/// (a title doesn't wrap).
+pub(super) fn fitted_title(ctx: &egui::Context, title: &str) -> egui::WidgetText {
+    let style = ctx.style();
+    let font = egui::TextStyle::Heading.resolve(&style);
+    let size = font.size;
+    let wide = ctx.fonts(|f| f.layout_no_wrap(title.to_string(), font, Color32::WHITE).size().x);
+    // The cross takes as much room on the left as on the right, so that the title is in the middle.
+    let (bar, cross) = (style.spacing.interact_size.y.max(size), style.spacing.icon_width);
+    let room = fit(ctx, f32::INFINITY) - (bar + cross + 2.0 * style.spacing.item_spacing.x) - 4.0;
+    let text = RichText::new(title);
+    crate::touch::title(ctx, if wide <= room { text } else { text.size((size * room / wide).floor().max(11.0)) })
+}
+
+/// On a touch screen the whole corner of a window closes it, not only the small cross in it.
+pub(super) fn close_corner<R>(ctx: &egui::Context, window: &Option<egui::InnerResponse<R>>, open: &mut bool) {
+    let Some(window) = window.as_ref().filter(|_| crate::touch::on()) else { return };
+    let (layer, all) = (window.response.layer_id, window.response.rect);
+    let corner = egui::Rect::from_min_max(all.right_top() + egui::vec2(-60.0, 0.0), all.right_top() + egui::vec2(0.0, 54.0));
+    let id = layer.id.with("close_corner");
+    let ui = egui::Ui::new(ctx.clone(), layer, id, egui::UiBuilder::new().max_rect(corner));
+    // The cross itself is what the keyboard and a screen reader reach.
+    if ui.interact(corner, id.with("tap"), egui::Sense { click: true, drag: false, focusable: false }).clicked() {
+        *open = false;
+    }
 }
 
 pub(super) fn modal_key() -> egui::Id {

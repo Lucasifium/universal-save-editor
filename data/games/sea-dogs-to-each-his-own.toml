@@ -1,9 +1,10 @@
 name = "Sea Dogs: To Each His Own"
 tab = "Ship's captain"
-accent = [170, 70, 60]
+color = "coral"
 kind = "Sea Dogs: To Each His Own save"
 markers = ["/Captain/Money"]
-subtitle = '''<save> (one file per save, named after it) from <game folder>\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo.'''
+subtitle = "Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo."
+place = '<save> (one file per save, named after it) from <game folder>\SAVE.'
 tiles = [
     ["Money", "/Captain/Money"],
     ["Level", "/Captain/Level"],

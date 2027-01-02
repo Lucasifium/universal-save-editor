@@ -142,7 +142,7 @@ impl FileBrowser {
         screen.max.y -= below;
         if !cfg!(target_os = "android") {
             // The size below is that of the inside: leave room for the title bar and the edges.
-            screen.max -= egui::vec2(32.0, 72.0);
+            screen.max -= egui::vec2(26.0, if crate::touch::on() { 92.0 } else { 76.0 });
         }
         // Android: stay clear of the gesture bar along the bottom edge.
         if cfg!(target_os = "android") {
@@ -153,13 +153,13 @@ impl FileBrowser {
                 screen.max.y = screen.min.y + screen.height() * 0.5;
             }
         }
-        let shown = egui::Window::new(self.title.clone())
+        let shown = egui::Window::new(crate::touch::title(ctx, RichText::new(self.title.clone()).heading()))
             .collapsible(false)
             .resizable(false)
             .order(egui::Order::Foreground)
             .fixed_rect(screen)
             .show(ctx, |ui| {
-                ui.spacing_mut().interact_size.y = 36.0;
+                ui.spacing_mut().interact_size.y = crate::touch::target().max(36.0);
                 #[cfg(target_os = "android")]
                 {
                     let now = ui.input(|i| i.time);
@@ -219,7 +219,7 @@ impl FileBrowser {
                     if self.mode == Mode::SaveFile {
                         ui.horizontal(|ui| {
                             ui.label(tr("File name:"));
-                            ui.add(egui::TextEdit::singleline(&mut self.name).desired_width(f32::INFINITY));
+                            ui.add(crate::widgets::line_edit(&mut self.name).desired_width(f32::INFINITY));
                         });
                     }
                     // Another name or folder is another question.

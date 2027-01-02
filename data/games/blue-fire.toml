@@ -1,9 +1,10 @@
 name = "Blue Fire"
 tab = "Umbra"
-accent = [70, 140, 220]
+color = "blue"
 kind = "Unreal Engine save (BlueFireSaveGame_C)"
 markers = ["/PlayerStats/Currency_10_C5BEBFCD4803BE8A33ADC7BB805F1659", "/PlayerStats/SpiritSlots_55_CB306EB747E6D8A63CE10DBF4E9B69B5"]
-subtitle = 'SaveGame1.sav (one file per slot) from AppData\Local\Blue Fire\Saved\SaveGames. Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add.'
+subtitle = "Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add."
+place = 'SaveGame1.sav (one file per slot) from AppData\Local\Blue Fire\Saved\SaveGames.'
 tiles = [
     ["Ore", "/PlayerStats/Currency_10_C5BEBFCD4803BE8A33ADC7BB805F1659"],
     ["Health", "/PlayerStats/Health_16_5DB2D7FD41AA549885E1BF84BAE4BA12"],

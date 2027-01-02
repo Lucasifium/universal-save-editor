@@ -1,8 +1,9 @@
 name = "XIII (2020)"
 tab = "Progress"
-accent = [190, 60, 40]
+color = "coral"
 markers = ["/levelProgress/currentLevelIndex", "/collectables/collectedCollectables", "/playthrough/levelData"]
-subtitle = '''XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII. The level you have reached and the difficulty of each save.'''
+subtitle = "The level you have reached and the difficulty of each save."
+place = 'XIII_Save.bin from %USERPROFILE%\AppData\LocalLow\Microids\XIII.'
 tiles = [["Level reached", "/levelProgress/currentLevelIndex"]]
 
 [[sections]]

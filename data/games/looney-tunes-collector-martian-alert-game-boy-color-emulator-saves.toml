@@ -1,9 +1,10 @@
 name = "Looney Tunes Collector: Martian Alert! (Game Boy Color, emulator saves)"
 tab = "Items"
-accent = [200, 90, 50]
+color = "coral"
 kind = "Looney Tunes Collector: Martian Alert! save"
 markers = ["/Gold"]
-subtitle = "A Game Boy Color save from an emulator or a cartridge. You can change gold and items."
+subtitle = "You can change gold and items."
+place = "A Game Boy Color save from an emulator or a cartridge."
 
 [[sections]]
 title = "Items"

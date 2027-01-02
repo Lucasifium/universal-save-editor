@@ -1,9 +1,10 @@
 name = "Blood West"
 tab = "Player"
-accent = [150, 50, 40]
+color = "coral"
 kind = "Blood West save"
 markers = ["/Player/Health"]
-subtitle = '''A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one.'''
+subtitle = "Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one."
+place = 'A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West.'
 tiles = [["Health", "/Player/Health"], ["Stamina", "/Player/Stamina"]]
 
 [[sections]]

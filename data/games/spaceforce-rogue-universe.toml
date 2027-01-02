@@ -1,9 +1,10 @@
 name = "Spaceforce: Rogue Universe"
 tab = "Pilot"
-accent = [80, 90, 160]
+color = "indigo"
 kind = "Spaceforce: Rogue Universe profile"
 markers = ["/Pilot/Money"]
-subtitle = '''A .profile from the Save folder of your pilot. Money.'''
+subtitle = "Money."
+place = "A .profile from the Save folder of your pilot."
 tiles = [
     ["Money", "/Pilot/Money"],
     ["Experience", "/Pilot/Experience"],

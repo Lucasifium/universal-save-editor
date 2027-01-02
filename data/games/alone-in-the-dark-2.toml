@@ -1,6 +1,6 @@
 name = "Alone in the Dark 2"
 tab = "Character"
-accent = [120, 60, 50]
+color = "coral"
 kind = "Alone in the Dark 2 save"
 markers = ["/General/Health"]
 subtitle = "You can change the health."

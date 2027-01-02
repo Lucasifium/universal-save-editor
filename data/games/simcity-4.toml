@@ -1,9 +1,10 @@
 name = "SimCity 4"
 tab = "City"
-accent = [60, 150, 110]
+color = "jade"
 kind = "SimCity 4 city"
 markers = ["/City/Funds"]
-subtitle = '''City - <name>.sc4 from Documents\SimCity 4\Regions\<region>. The city's funds, with its mayor and population shown.'''
+subtitle = "The city's funds, with its mayor and population shown."
+place = 'City - <name>.sc4 from Documents\SimCity 4\Regions\<region>.'
 tiles = [
     ["Funds", "/City/Funds"],
     ["Residents", "/City/Residents"],

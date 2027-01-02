@@ -1,9 +1,9 @@
 name = "Silent Hill: Townfall"
 tab = "Simon"
-accent = [120, 130, 130]
 kind = "Unreal Engine save (SaveData)"
 markers = ["/SavedFloatMap/TFPC_Health", "/SavedFloatMap/TFPC_MaxHealth"]
-subtitle = 'SaveGame.sav from AppData\Local\Townfall\Saved\SaveGames. Health, and the counters behind the results and achievements.'
+subtitle = "Health, and the counters behind the results and achievements."
+place = 'SaveGame.sav from AppData\Local\Townfall\Saved\SaveGames.'
 tiles = [["Health", "/SavedFloatMap/TFPC_Health"]]
 
 [[sections]]

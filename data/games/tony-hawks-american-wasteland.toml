@@ -1,9 +1,10 @@
 name = "Tony Hawk's American Wasteland"
 tab = "Career"
-accent = [190, 140, 40]
+color = "brass"
 kind = "Tony Hawk's American Wasteland save"
 markers = ["/Career/Cash"]
-subtitle = '''A save from the Save folder. Cash.'''
+subtitle = "Cash."
+place = "A save from the Save folder."
 tiles = [
     ["Cash", "/Career/Cash"],
     ["Days passed", "/Career/Days passed"],

@@ -1,9 +1,10 @@
 name = "Garden Story (Switch)"
 tab = "Player"
-accent = [110, 160, 80]
+color = "leaf"
 kind = "INI / config"
 markers = ["/money/amber", "/money/leaflets", "/story/storyprog"]
-subtitle = "The switchini.txt file of the game. Amber and leaflets."
+subtitle = "Amber and leaflets."
+place = "The switchini.txt file of the game."
 
 [[sections]]
 title = "Currencies"

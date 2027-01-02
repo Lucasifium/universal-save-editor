@@ -1,8 +1,9 @@
 name = "Mega Man Battle Network 4"
 tab = "Status"
-accent = [60, 120, 220]
+color = "blue"
 kind = "Mega Man Battle Network 4 save"
 markers = []
+subtitle = "HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have."
 
 [[sections]]
 title = "Status"

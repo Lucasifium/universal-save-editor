@@ -1,9 +1,10 @@
 name = "Kamen Rider Climax Scramble (Switch)"
 tab = "Riders"
-accent = [200, 40, 60]
+color = "rose"
 kind = "XML"
 markers = ["/NchSaveDataStruct/m_Chara/m_Datas/CharaData", "/NchSaveDataStruct/mRankmatchExperience"]
-subtitle = '''SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels.'''
+subtitle = "Each rider’s growth points and levels."
+place = "SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)."
 
 [[sections]]
 title = "Player"

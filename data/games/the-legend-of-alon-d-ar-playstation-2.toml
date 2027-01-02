@@ -1,9 +1,10 @@
 name = "The Legend of Alon D'ar (PlayStation 2)"
 tab = "Heroes"
-accent = [120, 80, 140]
+color = "violet"
 kind = "The Legend of Alon D'ar save"
 markers = ["/Party/Gold"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, power points, and hero stats."
+subtitle = "You can change gold, power points, and hero stats."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Party"

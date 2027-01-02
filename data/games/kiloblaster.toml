@@ -1,8 +1,9 @@
 name = "Kiloblaster"
 tab = "Game"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Kiloblaster save"
 markers = ["/Game/Score"]
+subtitle = "Score."
 
 [[sections]]
 title = "Game"

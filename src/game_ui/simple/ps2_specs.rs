@@ -6,10 +6,12 @@ use super::{List, Max, Section, Shape, Spec, Table};
 pub const BOUNCER: Spec = Spec {
     name: "The Bouncer",
     tab: "Sion Barzahd",
-    accent: (170, 40, 50),
+    color: "rose",
     kind: Some(crate::fmt::bouncer::KIND),
     markers: &["/Progress"],
-    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records."),
+    subtitle: tx("Clear count, Bouncer Points, stats, skills, stages, characters, costumes, and records."),
+    place: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -133,10 +135,12 @@ pub const BOUNCER: Spec = Spec {
 pub const DOA2: Spec = Spec {
     name: "Dead or Alive 2",
     tab: "General",
-    accent: (200, 60, 90),
+    color: "rose",
     kind: Some(crate::fmt::doa2::KIND),
     markers: &["/General/Points"],
-    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card). Points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item."),
+    subtitle: tx("Points, games played, play time, characters, costumes, story completions, and collection items."),
+    place: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card)."),
+    note: "",
     tiles: &[("Points", "/General/Points")],
     sections: &[
         Section { title: "General", rows: &[
@@ -166,10 +170,12 @@ pub const DOA2: Spec = Spec {
 pub const DBZ_BT2: Spec = Spec {
     name: "Dragon Ball Z: Budokai Tenkaichi 2",
     tab: "General",
-    accent: (230, 130, 30),
+    color: "copper",
     kind: Some(crate::fmt::dbz::KIND),
     markers: &["/General/Zeni"],
-    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball."),
+    subtitle: tx("Zeni, characters, and items."),
+    place: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking!"),
+    note: "",
     tiles: &[("Zeni", "/General/Zeni")],
     sections: &[
         Section { title: "General", rows: &[
@@ -320,10 +326,12 @@ pub const DBZ_BT2: Spec = Spec {
 pub const SMT3: Spec = Spec {
     name: "Shin Megami Tensei: Lucifer's Call",
     tab: "Party",
-    accent: (60, 120, 200),
+    color: "blue",
     kind: Some(crate::fmt::smt3::KIND),
     markers: &["/General/Macca"],
-    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items."),
+    subtitle: tx("Macca, demons, level, experience, HP, MP, stats, skills, items, and gems."),
+    place: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release."),
+    note: "",
     tiles: &[("Macca", "/General/Macca")],
     sections: &[
         Section { title: "General", rows: &[
@@ -403,10 +411,12 @@ pub const SMT3: Spec = Spec {
 pub const GRANDIA1: Spec = Spec {
     name: "Grandia",
     tab: "Party",
-    accent: (70, 150, 90),
+    color: "leaf",
     kind: Some(crate::fmt::grandia1::KIND),
     markers: &["/General/Gold pieces"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv), a Western or Japanese Grandia save slot. Gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill."),
+    subtitle: tx("Gold, character levels, experience, HP, SP, attributes, magic levels, weapon levels, equipment, items, and skills."),
+    place: tx("A PlayStation save (memory card, .mcs, .psx or .psv), a Western or Japanese Grandia save slot."),
+    note: "",
     tiles: &[("Gold pieces", "/General/Gold pieces")],
     sections: &[
         Section { title: "General", rows: &[
@@ -540,10 +550,12 @@ pub const GRANDIA1: Spec = Spec {
 pub const GRANDIA_HD: Spec = Spec {
     name: "Grandia HD Remaster",
     tab: "Party",
-    accent: (70, 150, 90),
+    color: "leaf",
     kind: Some(crate::fmt::grandia1::KIND_HD),
     markers: &["/General/Gold pieces"],
-    subtitle: tx("BISLPSP02124GRA-S00 … in %APPDATA%\\GRANDIA1\\Saves\\<slot> (the PC remaster, one file per save). Gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill."),
+    subtitle: tx("Gold, character levels, experience, HP, SP, attributes, magic levels, weapon levels, equipment, items, and skills."),
+    place: tx("BISLPSP02124GRA-S00 … in %APPDATA%\\GRANDIA1\\Saves\\<slot> (the PC remaster, one file per save)."),
+    note: "",
     tiles: &[("Gold pieces", "/General/Gold pieces")],
     sections: &[
         Section { title: "General", rows: &[
@@ -677,10 +689,12 @@ pub const GRANDIA_HD: Spec = Spec {
 pub const FF12_PS2: Spec = Spec {
     name: "Final Fantasy XII (PlayStation 2)",
     tab: "Party",
-    accent: (190, 150, 90),
+    color: "brass",
     kind: Some(crate::fmt::ff12::KIND_PS2),
     markers: &["/Party/Gil"],
-    subtitle: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    subtitle: tx("Gil, clan points, character levels, stats, equipment, licenses, gambits, items, and magic."),
+    place: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    note: "",
     tiles: &[("Gil", "/Party/Gil"), ("Clan points", "/Party/Clan points")],
     sections: &[],
     lists: &[
@@ -737,10 +751,12 @@ pub const FF12_PS2: Spec = Spec {
 pub const GTA_LCS: Spec = Spec {
     name: "Grand Theft Auto: Liberty City Stories",
     tab: "Player",
-    accent: (200, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::gtastories::KIND_LCS),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    subtitle: tx("Money, the clock, hidden packages, mission rewards and the main statistics."),
+    place: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    note: "",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section { title: "Player", rows: &[("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"), ("Hidden packages collected", "/Player/Hidden packages collected")] },
@@ -773,10 +789,12 @@ pub const GTA_LCS: Spec = Spec {
 pub const GTA_VCS: Spec = Spec {
     name: "Grand Theft Auto: Vice City Stories",
     tab: "Player",
-    accent: (230, 110, 60),
+    color: "coral",
     kind: Some(crate::fmt::gtastories::KIND_VCS),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    subtitle: tx("Money, the clock and the main statistics."),
+    place: tx("A PlayStation 2 save (memory card, .psu, .max, .cbs or .psv)."),
+    note: "",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Days passed", "/Statistics/Days passed")],
     sections: &[
         Section { title: "Player", rows: &[("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen")] },
@@ -801,10 +819,12 @@ pub const GTA_VCS: Spec = Spec {
 pub const RESIDENT_EVIL_4_2005: Spec = Spec {
     name: "Resident Evil 4 (2005)",
     tab: "Leon",
-    accent: (150, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::re4::KIND),
     markers: &["/General/Pesetas"],
-    subtitle: tx("A GameCube .gci or PlayStation 2 save. Pesetas, the health of Leon and Ashley, how far each weapon is tuned, and the ammo and treasures you carry."),
+    subtitle: tx("Pesetas, the health of Leon and Ashley, how far each weapon is tuned, and the ammo and treasures you carry."),
+    place: tx("A GameCube .gci or PlayStation 2 save."),
+    note: "",
     tiles: &[(tx("Pesetas"), "/General/Pesetas"), (tx("Leon: health"), "/General/Leon: health")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -833,10 +853,12 @@ pub const RESIDENT_EVIL_4_2005: Spec = Spec {
 pub const DEVIL_MAY_CRY_3: Spec = Spec {
     name: "Devil May Cry 3 (PlayStation 2)",
     tab: "Orbs",
-    accent: (170, 40, 50),
+    color: "rose",
     kind: Some(crate::fmt::dmc3::KIND),
     markers: &["/Slots"],
-    subtitle: tx("A PlayStation 2 save of the first release or the Special Edition. Red orbs, health, items and the level and experience of every style, for each save slot."),
+    subtitle: tx("Red orbs, health, items and the level and experience of every style, for each save slot."),
+    place: tx("A PlayStation 2 save of the first release or the Special Edition."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -872,10 +894,12 @@ pub const DEVIL_MAY_CRY_3: Spec = Spec {
 pub const GOD_OF_WAR_PS2: Spec = Spec {
     name: "God of War (PlayStation 2)",
     tab: "Kratos",
-    accent: (170, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::gow_ps2::GOW1),
     markers: &["/General/Gorgon Eyes"],
-    subtitle: tx("A PlayStation 2 save: each data file of the save folder is one save. Red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
+    subtitle: tx("Red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
+    place: tx("A PlayStation 2 save: each data file of the save folder is one save."),
+    note: "",
     tiles: &[(tx("Red orbs"), "/General/Red orbs"), (tx("Health"), "/General/Health"), (tx("Magic"), "/General/Magic")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -896,10 +920,12 @@ pub const GOD_OF_WAR_PS2: Spec = Spec {
 pub const GOD_OF_WAR_2: Spec = Spec {
     name: "God of War II (PlayStation 2)",
     tab: "Kratos",
-    accent: (170, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::gow_ps2::GOW2),
     markers: &["/General/Gorgon Eyes"],
-    subtitle: tx("A PlayStation 2 save: each data file of the save folder is one save. Red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
+    subtitle: tx("Red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
+    place: tx("A PlayStation 2 save: each data file of the save folder is one save."),
+    note: "",
     tiles: &[(tx("Red orbs"), "/General/Red orbs"), (tx("Health"), "/General/Health"), (tx("Magic"), "/General/Magic")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -919,10 +945,12 @@ pub const GOD_OF_WAR_2: Spec = Spec {
 pub const DARK_CLOUD: Spec = Spec {
     name: "Dark Cloud (PlayStation 2)",
     tab: "Adventure",
-    accent: (60, 130, 180),
+    color: "blue",
     kind: Some(crate::fmt::dark_cloud::KIND),
     markers: &["/General/Gilda"],
-    subtitle: tx("A PlayStation 2 save: each darkcloud file of the save folder is one save. Gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon."),
+    subtitle: tx("Gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon."),
+    place: tx("A PlayStation 2 save: each darkcloud file of the save folder is one save."),
+    note: "",
     tiles: &[(tx("Gilda"), "/General/Gilda"), (tx("Day"), "/General/Day"), (tx("Bag size"), "/General/Bag size")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -942,10 +970,12 @@ pub const DARK_CLOUD: Spec = Spec {
 pub const SUIKODEN_4: Spec = Spec {
     name: "Suikoden IV",
     tab: "Party",
-    accent: (50, 120, 170),
+    color: "blue",
     kind: Some(crate::fmt::suikoden4::KIND),
     markers: &["/General/Potch"],
-    subtitle: tx("A PlayStation 2 save, each in a folder of its own. Potch, experience, weapon level and stats of every character, how many spells of each level they can cast, and the items in the bag."),
+    subtitle: tx("Potch, experience, weapon levels, stats, spells, and items."),
+    place: tx("A PlayStation 2 save, each in a folder of its own."),
+    note: "",
     tiles: &[(tx("Potch"), "/General/Potch")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -964,10 +994,12 @@ pub const SUIKODEN_4: Spec = Spec {
 pub const ROGUE_GALAXY: Spec = Spec {
     name: "Rogue Galaxy",
     tab: "Party",
-    accent: (150, 90, 40),
+    color: "copper",
     kind: Some(crate::fmt::rogue_galaxy::KIND),
     markers: &["/General/Zehn"],
-    subtitle: tx("A PlayStation 2 save, each in a folder of its own. Zehn, hunter points, and the level, HP, AP and stats of all eight party members."),
+    subtitle: tx("Zehn, hunter points, and the level, HP, AP and stats of all eight party members."),
+    place: tx("A PlayStation 2 save, each in a folder of its own."),
+    note: "",
     tiles: &[(tx("Zehn"), "/General/Zehn"), (tx("Hunter points"), "/General/Hunter points")],
     sections: &[
         Section { title: tx("General"), rows: &[

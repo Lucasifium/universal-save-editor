@@ -1,9 +1,10 @@
 name = "Absolum"
 tab = "Slots"
-accent = [120, 90, 200]
+color = "violet"
 kind = "Absolum save"
 markers = ["/Slots"]
-subtitle = '''Save.bin from %LOCALAPPDATA%\Absolum_SaveGame_Steam\<account>. The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot.'''
+subtitle = "The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot."
+place = 'Save.bin from %LOCALAPPDATA%\Absolum_SaveGame_Steam\<account>.'
 
 [[tables]]
 title = "Slots"

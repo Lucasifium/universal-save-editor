@@ -1,9 +1,10 @@
 name = "Deadpool"
 tab = "Player"
-accent = [191, 41, 41]
+color = "coral"
 kind = "Deadpool save"
 markers = ["/Player/Deadpool points"]
-subtitle = '''The .profile file from Documents\My Games\Deadpool\SaveData. Deadpool points, weapons and upgrades.'''
+subtitle = "Deadpool points, weapons and upgrades."
+place = 'The .profile file from Documents\My Games\Deadpool\SaveData.'
 tiles = [
     ["Deadpool points", "/Player/Deadpool points"],
 ]

@@ -1,8 +1,10 @@
 name = "Tale of Immortal"
 tab = "Cultivator"
-accent = [120, 170, 140]
+color = "jade"
 markers = ["/allUnit", "/curUnitIndexNum"]
-subtitle = 'The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them.'
+subtitle = "Spirit stones, health, energy, mood, attack, defense, luck, charm, and reputation."
+place = 'The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData.'
+note = "Open them one at a time: the screen shows on the one that holds the characters."
 tiles = [
     ["Spirit stones", "/allUnit/**/?q/z/allProps/=?w~11=10001/w/2"],
 ]

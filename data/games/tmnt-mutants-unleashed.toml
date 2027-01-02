@@ -1,9 +1,10 @@
 name = "Teenage Mutant Ninja Turtles: Mutants Unleashed"
 tab = "Turtles"
-accent = [90, 180, 60]
+color = "leaf"
 kind = "JSON"
 markers = ["/dataValues/keyValues/=?key=PLAYER_Wisdom/value", "/dataValues/keyValues/=?key=PLAYER_CombatShard_Damage/value"]
-subtitle = '''MutantsSaveData1 from AppData\LocalLow\aheartfulofgames\mutants_unleashed. Wisdom, tokens, combat shards, the day and the level of every ally.'''
+subtitle = "Wisdom, tokens, combat shards, the day and the level of every ally."
+place = 'MutantsSaveData1 from AppData\LocalLow\aheartfulofgames\mutants_unleashed.'
 tiles = [
     ["Wisdom", "/dataValues/keyValues/=?key=PLAYER_Wisdom/value"],
     ["Tokens", "/dataValues/keyValues/=?key=PLAYER_Tokens/value"],

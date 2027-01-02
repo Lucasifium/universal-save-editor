@@ -1,8 +1,9 @@
 name = "SULFUR"
 tab = "Supplies"
-accent = [210, 110, 60]
+color = "coral"
 markers = ["/WORLD_RESOURCES/resourceEntries", "/WORLD_RESOURCES_STASH", "/HARDCORE_DEAD"]
-subtitle = '''Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur. SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags.'''
+subtitle = "SulfCoins and every kind of ammo you carry, plus the hardcore and cheat flags."
+place = 'Sulfur_SaveSlot_1.sss from AppData\LocalLow\Perfect Random\Sulfur.'
 tiles = [
     ["SulfCoins", "/WORLD_RESOURCES/resourceEntries/=?id=9/amount"],
 ]

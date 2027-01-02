@@ -1,9 +1,9 @@
 name = "Delta Force"
 tab = "Missions"
-accent = [120, 120, 80]
+color = "brass"
 kind = "Delta Force save"
 markers = ["/Missions"]
-subtitle = '''The missions each player has finished.'''
+subtitle = "The missions each player has finished."
 tiles = [
 ]
 

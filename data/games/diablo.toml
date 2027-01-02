@@ -1,9 +1,10 @@
 name = "Diablo"
 tab = "Character"
-accent = [176, 40, 32]
+color = "coral"
 kind = "Diablo save"
 markers = ["/Character/Experience", "/Attributes/Maximum mana"]
-subtitle = '''A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\diasurgical\devilution). Gold, experience, attributes, spell levels, and the durability and charges of items.'''
+subtitle = "Gold, experience, attributes, spell levels, and the durability and charges of items."
+place = 'A single_0.sv to single_9.sv file, from the original game or from DevilutionX (%APPDATA%\diasurgical\devilution).'
 tiles = [
     ["Level", "/Character/Level"],
     ["Experience", "/Character/Experience"],

@@ -10,7 +10,7 @@ pub fn metro(ui: &mut Ui, cx: &mut GameCtx) {
         Some(Value::String(g)) => g.clone(),
         _ => crate::i18n::tx("Metro Redux / Metro Exodus").to_string(),
     };
-    hero(ui, accent, &title, "Artyom", |ui| {
+    hero(ui, accent, &title, "", |ui| {
         cx.tile(ui, "Military-grade rounds", MONEY, accent);
     });
     let rows: Vec<(String, String)> = match cx.get("/Inventory") {

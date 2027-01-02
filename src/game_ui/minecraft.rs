@@ -162,7 +162,7 @@ fn show_bedrock_player(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(100, 160, 70);
     let at = |cx: &GameCtx, n: &str| bedrock_attribute(cx, n);
     let (level, health, food) = (at(cx, "minecraft:player.level"), at(cx, "minecraft:health"), at(cx, "minecraft:player.hunger"));
-    hero(ui, accent, tr("Minecraft player"), tr("Bedrock Edition"), |ui| {
+    hero(ui, accent, "", "", |ui| {
         for (caption, p) in [("XP level", &level), ("Health", &health), ("Food", &food)] {
             if !p.is_empty() {
                 cx.tile(ui, caption, p, accent);
@@ -611,7 +611,7 @@ fn world_panel(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(100, 160, 70);
     if is_game_rules(cx.root) {
-        hero(ui, accent, tr("Minecraft world"), tr("Game rules"), |_| {});
+        hero(ui, accent, "", "", |_| {});
         return rules_panel(ui, cx, accent);
     }
     let player = player_base(cx);

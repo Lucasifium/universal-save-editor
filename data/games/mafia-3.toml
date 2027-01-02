@@ -1,9 +1,11 @@
 name = "Mafia III: Definitive Edition"
 tab = "Money"
-accent = [170, 120, 70]
+color = "copper"
 kind = "Mafia III save"
 markers = ["/Money/Wallet", "/Money/Stash"]
-subtitle = '''save0.sav to save2.sav from %LOCALAPPDATA%\2K Games\Mafia III\Data\<Steam id>\gamesaves\default\aslot. The money in your wallet and in your stash. Turn Steam Cloud off for this game first.'''
+subtitle = "The money in your wallet and in your stash."
+place = 'save0.sav to save2.sav from %LOCALAPPDATA%\2K Games\Mafia III\Data\<Steam id>\gamesaves\default\aslot.'
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Wallet", "/Money/Wallet"],
     ["Stash", "/Money/Stash"],

@@ -1,9 +1,10 @@
 name = "The Wild Eight"
 tab = "Survivor"
-accent = [90, 140, 180]
+color = "blue"
 kind = "The Wild Eight player"
 markers = ["/Skills"]
-subtitle = '''Player.byte from Documents\TheWildEight. Skill levels and how many of each item the backpack holds.'''
+subtitle = "Skill levels and how many of each item the backpack holds."
+place = 'Player.byte from Documents\TheWildEight.'
 tiles = []
 
 [[tables]]

@@ -1,8 +1,9 @@
 name = "Minoria"
 tab = "Semilla"
-accent = [150, 60, 90]
+color = "rose"
 markers = ["/current/player_money", "/current/player_maxsp", "/inventory/sword_id"]
-subtitle = 'save0.sav (one file per slot) from AppData\LocalLow\BOMBSERVICE\Minoria\saves. Money, level, experience, maximum health and the attack and defense figures. Items are kept as numbers and stay in the Tree.'
+subtitle = "Money, level, experience, maximum health and the attack and defense figures."
+place = 'save0.sav (one file per slot) from AppData\LocalLow\BOMBSERVICE\Minoria\saves.'
 tiles = [
     ["Money", "/current/player_money"],
     ["Level", "/current/player_level"],

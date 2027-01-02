@@ -1,9 +1,10 @@
 name = "Jagged Alliance: Back in Action"
 tab = "Team"
-accent = [110, 130, 70]
+color = "leaf"
 kind = "Jagged Alliance: Back in Action save"
 markers = ["/Campaign/Money", "/Everyone else"]
-subtitle = '''savegame<NNNN>.dat (one file per save) from C:\Users\Public\Documents\Jagged Alliance - Back in Action. Money, and the level, experience, attributes and skills of your team and of every other mercenary.'''
+subtitle = "Money, and the level, experience, attributes and skills of your team and of every other mercenary."
+place = 'savegame<NNNN>.dat (one file per save) from C:\Users\Public\Documents\Jagged Alliance - Back in Action.'
 tiles = [
     ["Money", "/Campaign/Money"],
 ]

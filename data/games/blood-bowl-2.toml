@@ -1,9 +1,10 @@
 name = "Blood Bowl 2"
 tab = "Teams"
-accent = [170, 40, 40]
+color = "coral"
 kind = "SQLite database"
 markers = ["/bb_team_listing", "/bb_player_listing", "/bb_rules_races"]
-subtitle = 'Management.db from Documents\BloodBowl2. The money, staff and players of your offline teams.'
+subtitle = "The money, staff and players of your offline teams."
+place = 'Management.db from Documents\BloodBowl2.'
 
 [[tables]]
 title = "Your teams"

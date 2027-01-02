@@ -36,6 +36,7 @@ The builds are not code-signed yet, so Windows SmartScreen may warn about a new 
 - Checks that the new file reads back exactly before it touches your save, and tells you if the game changed the file in the meantime.
 - Compares a save with another one, which helps when you are looking for a value.
 - Searches saves it doesn't know for a number of any type, and narrows the results with a second save.
+- Lets you name the values you find and share those names as a small file. It holds the names, places, types and notes, and nothing from your save.
 - Opens several saves in tabs, and copies values from one to another.
 - Works with a game controller, and fits the screen of a Steam Deck.
 - Runs from the command line for scripts and batch edits.

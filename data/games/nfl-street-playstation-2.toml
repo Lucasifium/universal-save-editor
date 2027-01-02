@@ -1,9 +1,10 @@
 name = "NFL Street (PlayStation 2)"
 tab = "Team"
-accent = [170, 60, 40]
+color = "coral"
 kind = "NFL Street save"
 markers = ["/Team/Development points", "/Players"]
-subtitle = "The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too."
+subtitle = "The team's development points and each player's ratings, jersey number, height and weight."
+place = "The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too."
 tiles = [
     ["Development points", "/Team/Development points"],
 ]

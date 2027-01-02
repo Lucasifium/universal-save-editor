@@ -1,8 +1,9 @@
 name = "Suikoden II"
 tab = "Characters"
-accent = [90, 120, 190]
+color = "blue"
 kind = "Suikoden II save"
 markers = ["/General/Potch"]
+subtitle = "Money, every character's level and stats, spells, weapon levels."
 
 [[sections]]
 title = "General"

@@ -5,10 +5,12 @@ use super::super::{sts2_ids, List, Max, Section, Shape, Spec, Table};
 pub(super) const GUNGEON: Spec = Spec {
     name: "Enter the Gungeon",
     tab: "Gungeoneers",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/m_characterStats", "/m_flags"],
-    subtitle: "SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.",
+    subtitle: tx("Each Gungeoneer's statistics, including Hegemony credits."),
+    place: tx("SlotA.save."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -55,10 +57,12 @@ pub(super) const GUNGEON: Spec = Spec {
 pub(super) const DISCO: Spec = Spec {
     name: "Disco Elysium",
     tab: "Detective",
-    accent: (214, 170, 60),
+    color: "brass",
     kind: None,
     markers: &["/playerCharacter/Money", "/characterSheet/psyche/value"],
-    subtitle: "A save from Documents\\ZAUM Studio\\Disco Elysium\\SaveGames (a .ntwtf.zip; its big .2nd.ntwtf.json is edited and the rest of the zip is kept). Money, level, experience, skill points, the four attributes and the skills as the game keeps them. Skills the save lists under different names stay in the Tree.",
+    subtitle: tx("Money, level, experience, skill points, the four attributes and the skills as the game keeps them."),
+    place: tx("A save from Documents\\ZAUM Studio\\Disco Elysium\\SaveGames."),
+    note: "",
     tiles: &[("Money", "/playerCharacter/Money"), ("Level", "/playerCharacter/Level"), ("Skill points", "/playerCharacter/SkillPoints")],
     sections: &[
         Section {
@@ -120,10 +124,12 @@ pub(super) const DISCO: Spec = Spec {
 pub(super) const CLICKER_HEROES: Spec = Spec {
     name: "Clicker Heroes",
     tab: "Clicker",
-    accent: (240, 180, 40),
+    color: "brass",
     kind: None,
     markers: &["/heroSouls", "/heroCollection/heroes", "/rubies"],
-    subtitle: "The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.",
+    subtitle: tx("Gold, rubies, hero souls, ancient souls, zones reached, hero levels, relics, and mercenaries."),
+    place: tx("The exported save text (Settings, Save) or the Steam version's save."),
+    note: "",
     tiles: &[("Hero souls", "/heroSouls"), ("Rubies", "/rubies"), ("Ancient souls", "/ancientSouls")],
     sections: &[
         Section {
@@ -180,10 +186,12 @@ const CLICKER_HEROES_OUTSIDERS: &[(&str, &str)] = &[("1", "Xyliqil"), ("2", "Cho
 pub(super) const ROR2: Spec = Spec {
     name: "Risk of Rain 2",
     tab: "Survivor",
-    accent: (110, 160, 230),
+    color: "blue",
     kind: Some("XML"),
     markers: &["/UserProfile/coins", "/UserProfile/totalRunSeconds"],
-    subtitle: "A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.",
+    subtitle: tx("Lunar coins and the profile's totals."),
+    place: tx("A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles."),
+    note: "",
     tiles: &[("Lunar coins", "/UserProfile/coins"), ("Coins collected", "/UserProfile/totalCollectedCoins")],
     sections: &[
         Section {
@@ -207,10 +215,12 @@ pub(super) const ROR2: Spec = Spec {
 pub(super) const STS2: Spec = Spec {
     name: "Slay the Spire 2",
     tab: "Progress",
-    accent: (200, 150, 70),
+    color: "brass",
     kind: None,
     markers: &["/architect_damage", "/current_score", "/character_stats"],
-    subtitle: "progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).",
+    subtitle: tx("Ascension, wins, losses, win streaks, play time, score, cards, relics, potions, and events."),
+    place: tx("progress.save from the game's profile folder."),
+    note: "",
     tiles: &[("Score", "/current_score"), ("Architect damage", "/architect_damage")],
     sections: &[
         Section {
@@ -252,10 +262,12 @@ pub(super) const STS2: Spec = Spec {
 pub(super) const HEROES3: Spec = Spec {
     name: "Heroes of Might and Magic III",
     tab: "Heroes",
-    accent: (196, 156, 62),
+    color: "brass",
     kind: Some(crate::fmt::heroes3::KIND),
     markers: &["/Heroes"],
-    subtitle: "A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).",
+    subtitle: tx("Gold, resources, level, experience, attributes, army, war machines, skills, spells, and garrisons."),
+    place: tx("A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+)."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -297,10 +309,12 @@ pub(super) const HEROES3: Spec = Spec {
 pub(super) const MOO2: Spec = Spec {
     name: "Master of Orion II",
     tab: "Empires",
-    accent: (90, 140, 220),
+    color: "blue",
     kind: Some(crate::fmt::moo2::KIND),
     markers: &["/Empires"],
-    subtitle: "SAVE1.GAM to SAVE10.GAM from the game's folder (the original game; 208000-byte saves). Each empire's treasury, research points and ship range, and each colony's stored production and ground troops.",
+    subtitle: tx("Each empire's treasury, research points and ship range, and each colony's stored production and ground troops."),
+    place: tx("SAVE1.GAM to SAVE10.GAM from the game's folder (the original game; 208000-byte saves)."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -329,10 +343,12 @@ pub(super) const MOO2: Spec = Spec {
 pub(super) const OPENXCOM: Spec = Spec {
     name: "OpenXcom (X-COM: UFO Defense)",
     tab: "Base",
-    accent: (96, 150, 110),
+    color: "jade",
     kind: Some(crate::fmt::openxcom::KIND),
     markers: &["/funds/Current"],
-    subtitle: "An OpenXcom or OpenXcom Extended save (.sav in Documents\\OpenXcom\\<mod>), which also plays UFO Defense from the Steam and GOG releases. Funds, the date, the difficulty, every soldier's stats and the base stores.",
+    subtitle: tx("Funds, the date, the difficulty, every soldier's stats and the base stores."),
+    place: tx("An OpenXcom or OpenXcom Extended save (.sav in Documents\\OpenXcom\\<mod>), which also plays UFO Defense from the Steam and GOG releases."),
+    note: "",
     tiles: &[("Funds", "/funds/Current"), ("Months passed", "/monthsPassed")],
     sections: &[Section {
         title: "Game",
@@ -369,10 +385,12 @@ pub(super) const OPENXCOM: Spec = Spec {
 pub(super) const RCT2: Spec = Spec {
     name: "RollerCoaster Tycoon 2",
     tab: "Park",
-    accent: (214, 120, 50),
+    color: "copper",
     kind: Some(crate::fmt::sv6::KIND),
     markers: &["/Park/Cash"],
-    subtitle: "A saved park (.SV6) from the game's Saved Games folder.",
+    subtitle: tx("Money, loan, prices, rules, goal, research, guest mood, ride prices, and ride reliability."),
+    place: tx("A saved park (.SV6) from the game's Saved Games folder."),
+    note: "",
     tiles: &[("Cash", "/Park/Cash"), ("Bank loan", "/Park/Bank loan")],
     sections: &[Section {
         title: "Finances",
@@ -434,10 +452,12 @@ pub(super) const RCT2: Spec = Spec {
 pub(super) const YSF: Spec = Spec {
     name: "Ys: The Oath in Felghana",
     tab: "Adol",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::ysf::KIND),
     markers: &["/Adol/Gold", "/Adol/Level"],
-    subtitle: "A ysf_NN.nacci save (the cipher and both checksums are handled). Level, HP, experience, gold and the difficulty.",
+    subtitle: tx("Level, HP, experience, gold and the difficulty."),
+    place: tx("A ysf_NN.nacci save."),
+    note: "",
     tiles: &[("Gold", "/Adol/Gold"), ("Level", "/Adol/Level"), ("Experience", "/Adol/Experience")],
     sections: &[
         Section { title: "Adol", rows: &[("Level", "/Adol/Level"), ("Max HP", "/Adol/Max HP"), ("Experience", "/Adol/Experience"), ("Gold", "/Adol/Gold")] },
@@ -451,10 +471,12 @@ pub(super) const YSF: Spec = Spec {
 pub(super) const BD2: Spec = Spec {
     name: "Bravely Default II",
     tab: "Party",
-    accent: (120, 170, 210),
+    color: "blue",
     kind: Some("Unreal Engine save (SunriseSaveData)"),
     markers: &["/Inventory/money", "/Characters"],
-    subtitle: "SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.",
+    subtitle: tx("Pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts."),
+    place: tx("SaveGameData0.sav."),
+    note: "",
     tiles: &[("pg", "/Inventory/money")],
     sections: &[Section { title: "Game", rows: &[("pg (money)", "/Inventory/money"), ("Difficulty", "/SystemData/ConfigData/DifficultyLevel"), ("Current map", "/MapName")] }],
     lists: &[List {
@@ -483,10 +505,12 @@ pub(super) const BD2: Spec = Spec {
 pub(super) const SKY_FC: Spec = Spec {
     name: "The Legend of Heroes: Trails in the Sky",
     tab: "Party",
-    accent: (90, 150, 210),
+    color: "blue",
     kind: Some(crate::fmt::sky::KIND_SKY),
     markers: &["/Party/Mira"],
-    subtitle: "SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.",
+    subtitle: tx("Mira, sepith, the levels of the characters and the items."),
+    place: tx("SVDATnnn.SAV."),
+    note: "",
     tiles: &[("Mira", "/Party/Mira")],
     sections: &[],
     lists: &[List { title: "Sepith", path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
@@ -496,10 +520,12 @@ pub(super) const SKY_FC: Spec = Spec {
 pub(super) const SUIKODEN_1: Spec = Spec {
     name: "Suikoden I HD Remaster",
     tab: "Party",
-    accent: (70, 120, 160),
+    color: "blue",
     kind: Some(crate::fmt::suikoden::KIND_1),
     markers: &["/Party/Potch"],
-    subtitle: "DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.",
+    subtitle: tx("Potch, every fighter's level, stats and rune, and the warehouse."),
+    place: tx("DataN in the gsd1 folder."),
+    note: "",
     tiles: &[("Potch", "/Party/Potch"), ("Play time", "/Party/Play time")],
     sections: &[Section { title: "Names", rows: &[("Hero", "/Party/Hero"), ("Headquarters", "/Party/Headquarters")] }],
     lists: &[List { title: "Warehouse", path: "/Warehouse", shape: Shape::Map, names: &[], max: None }],
@@ -529,10 +555,12 @@ pub(super) const SUIKODEN_1: Spec = Spec {
 pub(super) const SUIKODEN_2: Spec = Spec {
     name: "Suikoden II HD Remaster",
     tab: "Party",
-    accent: (160, 70, 60),
+    color: "coral",
     kind: Some(crate::fmt::suikoden::KIND_2),
     markers: &["/Party/Potch"],
-    subtitle: "DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.",
+    subtitle: tx("Potch, every fighter's level, stats, gear and runes, the bag and the warehouse."),
+    place: tx("DataN in the gsd2 folder."),
+    note: "",
     tiles: &[("Potch", "/Party/Potch"), ("Play time", "/Party/Play time")],
     sections: &[Section { title: "Names", rows: &[("Hero", "/Party/Hero"), ("Headquarters", "/Party/Headquarters"), ("Army", "/Party/Army")] }],
     lists: &[],
@@ -590,10 +618,12 @@ pub(super) const SUIKODEN_2: Spec = Spec {
 pub(super) const SKY_SC: Spec = Spec {
     name: "The Legend of Heroes: Trails in the Sky SC",
     tab: "Party",
-    accent: (110, 130, 200),
+    color: "indigo",
     kind: Some(crate::fmt::sky::KIND_SC),
     markers: &["/Party/Mira"],
-    subtitle: "SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.",
+    subtitle: tx("Mira, sepith, the levels of the characters and the items."),
+    place: tx("SVDATnnn.SAV."),
+    note: "",
     tiles: &[("Mira", "/Party/Mira")],
     sections: &[],
     lists: &[List { title: "Sepith", path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
@@ -603,10 +633,12 @@ pub(super) const SKY_SC: Spec = Spec {
 pub(super) const SKY3: Spec = Spec {
     name: "The Legend of Heroes: Trails in the Sky the 3rd",
     tab: "Party",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::sky::KIND_THIRD),
     markers: &["/Party/Mira"],
-    subtitle: "SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.",
+    subtitle: tx("Mira, sepith, the levels of the characters and the items."),
+    place: tx("SVDATnnn.SAV or Auto*.sav."),
+    note: "",
     tiles: &[("Mira", "/Party/Mira")],
     sections: &[],
     lists: &[List { title: "Sepith", path: "/Sepith", shape: Shape::Map, names: &[], max: None }],
@@ -616,10 +648,12 @@ pub(super) const SKY3: Spec = Spec {
 pub(super) const CS1: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel",
     tab: "Party",
-    accent: (150, 40, 50),
+    color: "rose",
     kind: Some(crate::fmt::falcom::KIND_CS1),
     markers: &["/Party/Mira"],
-    subtitle: "saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.",
+    subtitle: tx("Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats."),
+    place: tx("saveNNN.dat from Saved Games\\Falcom\\ed8."),
+    note: "",
     tiles: &[("Mira", "/Party/Mira")],
     sections: &[Section {
         title: "Sepith",
@@ -651,10 +685,12 @@ pub(super) const CS1: Spec = Spec {
 pub(super) const WO4: Spec = Spec {
     name: "Warriors Orochi 4",
     tab: "Resources",
-    accent: (150, 60, 90),
+    color: "rose",
     kind: Some(crate::fmt::wo4::KIND),
     markers: &["/Resources/Gems"],
-    subtitle: "SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\WARRIORS OROCHI 4\\Savedata. Gems, Crystals, Growth Points, Skill Orbs (lower only), weapon elements and officers' skill points.",
+    subtitle: tx("Gems, Crystals, Growth Points, Skill Orbs (lower only), weapon elements and officers' skill points."),
+    place: tx("SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\WARRIORS OROCHI 4\\Savedata."),
+    note: "",
     tiles: &[("Gems", "/Resources/Gems"), ("Crystals", "/Resources/Crystals"), ("Growth Points", "/Resources/Growth Points")],
     sections: &[Section { title: "Resources", rows: &[("Gems", "/Resources/Gems"), ("Crystals", "/Resources/Crystals"), ("Growth Points", "/Resources/Growth Points"), ("Skill Orbs (lower only)", "/Resources/Skill Orbs (can only be lowered)")] }],
     lists: &[List {
@@ -740,10 +776,12 @@ pub(super) const WO4: Spec = Spec {
 pub(super) const SW4II: Spec = Spec {
     name: "Samurai Warriors 4-II",
     tab: "Army",
-    accent: (170, 50, 50),
+    color: "coral",
     kind: Some(crate::fmt::sw4ii::KIND),
     markers: &["/Army/Gold"],
-    subtitle: "SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.",
+    subtitle: tx("Gold, strategy tomes and each officer's five stat bonuses."),
+    place: tx("SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata."),
+    note: "",
     tiles: &[("Gold", "/Army/Gold")],
     sections: &[
         Section { title: "Army", rows: &[("Gold", "/Army/Gold")] },
@@ -869,10 +907,12 @@ const REPLICANT_MATERIALS: Max = Max {
 pub(super) const NIER_REPLICANT: Spec = Spec {
     name: "NieR Replicant ver.1.22474487139...",
     tab: "Slots",
-    accent: (190, 170, 130),
+    color: "brass",
     kind: Some(crate::fmt::nier_replicant::KIND),
     markers: &[],
-    subtitle: "GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.",
+    subtitle: tx("Health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot."),
+    place: tx("GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[
@@ -897,10 +937,12 @@ pub(super) const NIER_REPLICANT: Spec = Spec {
 pub(super) const GENZERO: Spec = Spec {
     name: "Generation Zero",
     tab: "Characters",
-    accent: (210, 120, 50),
+    color: "copper",
     kind: Some(crate::fmt::genzero::KIND),
     markers: &[],
-    subtitle: "savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: skill points, experience, level, inventory amounts, the resource store and the safehouse storage.",
+    subtitle: tx("Skill points, experience, level, inventory amounts, the resource store and the safehouse storage."),
+    place: tx("savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[
@@ -925,10 +967,12 @@ pub(super) const GENZERO: Spec = Spec {
 pub(super) const MK64: Spec = Spec {
     name: "Mario Kart 64",
     tab: "Racer",
-    accent: (220, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::mk64::KIND),
     markers: &["/Options/Sound mode"],
-    subtitle: "An emulator's .eep save. Grand Prix cups for each class, the Time Trial records (five places and a best lap, with the character) of all sixteen courses, and the sound mode.",
+    subtitle: tx("Grand Prix, Time Trial, and sound mode."),
+    place: tx("An emulator's .eep save."),
+    note: "",
     tiles: &[],
     sections: &[
     Section { title: "Options", rows: &[
@@ -995,10 +1039,12 @@ pub(super) const MK64: Spec = Spec {
 pub(super) const GOLDENEYE: Spec = Spec {
     name: "GoldenEye 007",
     tab: "Agent",
-    accent: (190, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::goldeneye::KIND),
     markers: &["/Info/Slots in use"],
-    subtitle: "An emulator's .eep save. Per player slot: the best time of all 20 missions on each difficulty, the cheats and the control options.",
+    subtitle: tx("Per player slot: the best time of all 20 missions on each difficulty, the cheats and the control options."),
+    place: tx("An emulator's .eep save."),
+    note: "",
     tiles: &[("Slots in use", "/Info/Slots in use")],
     sections: &[
     Section { title: "Slot 1: cheats", rows: &[
@@ -1186,10 +1232,12 @@ pub(super) const GOLDENEYE: Spec = Spec {
 pub(super) const BANJO_KAZOOIE: Spec = Spec {
     name: "Banjo-Kazooie",
     tab: "Banjo",
-    accent: (230, 170, 50),
+    color: "brass",
     kind: Some(crate::fmt::banjokazooie::KIND),
     markers: &["/Info/Slots in use"],
-    subtitle: "An emulator's .eep save. Per save slot: jiggies, Mumbo tokens, health, eggs and feathers with their maximums, every move, and each world's jiggies. Plus the Stop 'n' Swop items.",
+    subtitle: tx("Jiggies, Mumbo tokens, health, eggs, feathers, and moves."),
+    place: tx("An emulator's .eep save."),
+    note: "",
     tiles: &[("Slots in use", "/Info/Slots in use")],
     sections: &[
     Section { title: "Slot 1: collectibles", rows: &[
@@ -1683,10 +1731,12 @@ pub(super) const BANJO_KAZOOIE: Spec = Spec {
 pub(super) const OOT: Spec = Spec {
     name: "The Legend of Zelda: Ocarina of Time",
     tab: "Link",
-    accent: (60, 160, 90),
+    color: "jade",
     kind: Some(crate::fmt::zelda64::KIND),
     markers: &["/Info/Files in use"],
-    subtitle: "An emulator's .sra, .srm or GameCube .gci save. Per file: health, magic, rupees, equipment, every item and its ammo, the songs, medallions and stones, and the dungeon maps, compasses and keys.",
+    subtitle: tx("Health, magic, rupees, equipment, items, ammo, songs, medallions, and dungeon items."),
+    place: tx("An emulator's .sra, .srm or GameCube .gci save."),
+    note: "",
     tiles: &[("Files in use", "/Info/Files in use")],
     sections: &[
     Section { title: "File 1: general", rows: &[

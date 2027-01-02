@@ -1,6 +1,6 @@
 name = "Desperados: Wanted Dead or Alive"
 tab = "Progress"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Desperados save"
 markers = ["/General/Level reached"]
 subtitle = "You can change the level reached."

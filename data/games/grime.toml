@@ -1,9 +1,10 @@
 name = "GRIME"
 tab = "Vessel"
-accent = [170, 60, 50]
+color = "coral"
 kind = ".NET BinaryFormatter (SyncHandler+GeneralData)"
 markers = ["/playerDataJson/inventory/currencyAmount", "/playerStatus_ardor"]
-subtitle = '''*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files. Mass, Ardor, hunt points and Breath.'''
+subtitle = "Mass, Ardor, hunt points and Breath."
+place = '*.gd from AppData\LocalLow\Clover Bite\GRIME\Save Files.'
 tiles = [["Mass", "/playerDataJson/inventory/currencyAmount"], ["Ardor", "/playerStatus_ardor"], ["Level", "/playerStatus_level"]]
 
 [[sections]]

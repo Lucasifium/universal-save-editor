@@ -1,9 +1,10 @@
 name = "Metroid Fusion (GBA, emulator saves)"
 tab = "Samus"
-accent = [60, 130, 190]
+color = "blue"
 kind = "Metroid Fusion save"
 markers = []
-subtitle = "The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column."
+subtitle = "Energy, missiles, Power Bombs, security level and every ability of all three slots."
+place = "The cartridge save of the American or European game, from an emulator or a cartridge reader."
 
 [[tables]]
 title = "Samus"

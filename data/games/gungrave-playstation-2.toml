@@ -1,9 +1,10 @@
 name = "Gungrave (PlayStation 2)"
 tab = "Extras"
-accent = [120, 30, 40]
+color = "rose"
 kind = "Gungrave save"
 markers = ["/Options/Endless Demolition Shots", "/Extras/Stage select"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras."
+subtitle = "You can change options and extras."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Endless Demolition Shots", "/Options/Endless Demolition Shots"],
     ["Rapid fire", "/Options/Rapid fire"],

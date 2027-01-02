@@ -1,9 +1,10 @@
 name = "Naruto: Path of the Ninja (DS, emulator saves)"
 tab = "Party"
-accent = [220, 120, 40]
+color = "copper"
 kind = "Naruto: Path of the Ninja save"
 markers = ["/Ryo"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Ryo, and the health and chakra of your ninja."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Money"

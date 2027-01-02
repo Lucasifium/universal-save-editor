@@ -1,9 +1,11 @@
 name = "Gateway to the Savage Frontier and Treasures of the Savage Frontier (Amiga)"
 tab = "Character"
-accent = [60, 130, 90]
+color = "jade"
 kind = "Savage Frontier character"
 markers = []
-subtitle = "One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money."
+subtitle = "You can change the experience, Hit Points, abilities and money."
+place = "One character to a file."
+note = "Copy it off the game's save disk or drawer, and put it back afterwards."
 
 [[sections]]
 title = "Character"

@@ -1,8 +1,9 @@
 name = "The Rogue Prince of Persia"
 tab = "Prince"
-accent = [190, 70, 160]
+color = "orchid"
 markers = ["/MetaProgressionManagerSaveSection/persistentSpiritShards", "/PlayerSaveData/currentGold"]
-subtitle = '''run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run.'''
+subtitle = "Spirit shards, skill points and the gold, health and energy of the current run."
+place = 'run.sav from userdata\saves in the game folder.'
 tiles = [["Spirit shards", "/MetaProgressionManagerSaveSection/persistentSpiritShards"], ["Skill points", "/MetaProgressionManagerSaveSection/skillPoints"], ["Gold", "/PlayerSaveData/currentGold"]]
 
 [[sections]]

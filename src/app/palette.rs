@@ -10,7 +10,7 @@ use super::{fit, friendly_kind, help, modal_shown, recent_label, reveal_text, ro
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::widgets::ListBox;
 use crate::{names, platform, theme, values_view, widgets};
-use eframe::egui::{self, text::LayoutJob, Align2, Key, Modifiers, RichText, Sense, TextEdit, TextFormat};
+use eframe::egui::{self, text::LayoutJob, Align2, Key, Modifiers, RichText, Sense, TextFormat};
 use std::collections::HashSet;
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -317,7 +317,7 @@ impl Cmd {
         Some(match self {
             Cmd::ShowAdvanced => s.show_advanced,
             Cmd::ShowRawKeys => s.show_raw_keys,
-            Cmd::ChangesPanel => app.show_changes,
+            Cmd::ChangesPanel => app.changes_shown(),
             Cmd::ReviewBeforeSave => s.confirm_save,
             Cmd::ThemeDark => s.theme() == theme::Choice::Dark,
             Cmd::ThemeLight => s.theme() == theme::Choice::Light,
@@ -544,7 +544,7 @@ impl App {
             .show(ctx, |ui| {
                 ui.set_width(width);
                 let hint = tr("Search");
-                let r = ui.add(TextEdit::singleline(&mut p.query).id(egui::Id::new("palette_box")).hint_text(hint).desired_width(f32::INFINITY));
+                let r = ui.add(crate::widgets::line_edit(&mut p.query).id(egui::Id::new("palette_box")).hint_text(hint).desired_width(f32::INFINITY));
                 let r = widgets::named(r, egui::WidgetType::TextEdit, tr("Search everything"));
                 // Typing always goes to the box; the rows are picked with the arrow keys or a click.
                 if !r.has_focus() {
@@ -798,7 +798,7 @@ impl App {
                 self.settings.show_raw_keys = !self.settings.show_raw_keys;
                 self.settings.save();
             }
-            Cmd::ChangesPanel => self.show_changes = !self.show_changes,
+            Cmd::ChangesPanel => self.set_changes_shown(!self.changes_shown()),
             Cmd::ShowNote => {
                 let key = Settings::note_key(&self.doc_note);
                 self.settings.hidden_notes.retain(|k| *k != key);

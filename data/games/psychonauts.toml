@@ -1,9 +1,10 @@
 name = "Psychonauts"
 tab = "Raz"
-accent = [150, 90, 50]
+color = "copper"
 kind = "Psychonauts save"
 markers = ["/Raz/Arrowheads"]
-subtitle = '''SavedGame0 and up, in the Profiles folder. Mental health, ammo, arrowheads and what Raz carries.'''
+subtitle = "Mental health, ammo, arrowheads and what Raz carries."
+place = "SavedGame0 and up, in the Profiles folder."
 tiles = [
     ["Rank", "/Raz/Rank"],
     ["Arrowheads", "/Raz/Arrowheads"],

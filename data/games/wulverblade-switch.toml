@@ -1,8 +1,9 @@
 name = "Wulverblade (Switch)"
 tab = "Progress"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Wulverblade save"
 markers = []
+subtitle = "The completed levels, and the weapons, history, letters and research you have found."
 
 [[tables]]
 title = "Levels"

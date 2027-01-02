@@ -1,9 +1,10 @@
 name = "Terminator 3: The Redemption (GameCube)"
 tab = "Terabytes"
-accent = [170, 50, 50]
+color = "coral"
 kind = "Terminator 3: The Redemption save"
 markers = ["/Info/Slots in use"]
-subtitle = "A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts."
+subtitle = "You can change the terabytes that pay for upgrades."
+place = "A GameCube save (.gci)."
 
 [[sections]]
 title = "Slot 1"

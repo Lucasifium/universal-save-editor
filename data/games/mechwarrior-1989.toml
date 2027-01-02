@@ -1,6 +1,6 @@
 name = "MechWarrior (1989)"
 tab = "Company"
-accent = [60, 110, 150]
+color = "blue"
 kind = "MechWarrior (1989) save"
 markers = ["/General/Money"]
 subtitle = "You can change the money."

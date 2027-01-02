@@ -1,9 +1,10 @@
 name = "Aidyn Chronicles: The First Mage (N64, emulator saves)"
 tab = "Party"
-accent = [110, 80, 160]
+color = "violet"
 kind = "Aidyn Chronicles save"
 markers = ["/Info/Saved games"]
-subtitle = "A Controller Pak file (.mpk or .n64)."
+subtitle = "Gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend."
+place = "A Controller Pak file (.mpk or .n64)."
 
 [[sections]]
 title = "Gold"

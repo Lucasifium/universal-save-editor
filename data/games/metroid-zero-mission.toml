@@ -1,9 +1,10 @@
 name = "Metroid: Zero Mission (GBA, emulator saves)"
 tab = "Samus"
-accent = [200, 110, 50]
+color = "copper"
 kind = "Metroid: Zero Mission save"
 markers = []
-subtitle = "The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column."
+subtitle = "Energy, missiles, Super Missiles, Power Bombs and every ability of all three slots."
+place = "The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader."
 
 [[tables]]
 title = "Samus"

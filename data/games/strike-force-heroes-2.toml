@@ -1,9 +1,10 @@
 name = "Strike Force Heroes 2"
 tab = "Classes"
-accent = [110, 140, 80]
+color = "leaf"
 kind = "AMF3 object"
 markers = ["/classSaves1/funds", "/classSaves1/gunInv", "/achOb"]
-subtitle = "The player file from the game. Money, experience and level of the first four classes."
+subtitle = "Money, experience and level of the first four classes."
+place = "The player file from the game."
 
 [[sections]]
 title = "Class 1"

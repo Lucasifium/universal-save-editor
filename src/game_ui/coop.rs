@@ -45,7 +45,7 @@ pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(n) = cx.int(&val("ghostsIdentifiedAmount")) {
         sub.push(crate::i18n::trf("{0} ghosts identified", &[&n]));
     }
-    hero(ui, accent, "Ghost hunter", &sub.join("  \u{00B7}  "), |ui| {
+    hero(ui, accent, "Phasmophobia", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Money ($)", &val("PlayersMoney"), accent);
         cx.tile(ui, "Level", &val("NewLevel"), accent);
         cx.tile(ui, "Prestige", &val("Prestige"), accent);
@@ -113,7 +113,7 @@ pub fn lethal_company(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(230, 110, 40);
     if cx.get(&val("GroupCredits")).is_none() {
         // LCGeneralSaveData: the player's own rank, shared by every save file.
-        hero(ui, accent, "Employee record", "Lethal Company  \u{00B7}  LCGeneralSaveData", |ui| {
+        hero(ui, accent, "Lethal Company", "", |ui| {
             cx.tile(ui, "Experience", &val("PlayerXPNum"), accent);
             cx.tile(ui, "Rank", &val("PlayerLevel"), accent);
             cx.tile(ui, "Times landed", &val("TimesLanded"), accent);
@@ -128,7 +128,7 @@ pub fn lethal_company(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(v) = cx.int(&val("FileGameVers")) {
         sub.push(crate::i18n::trf("version {0}", &[&v]));
     }
-    hero(ui, accent, "The crew", &sub.join("  \u{00B7}  "), |ui| {
+    hero(ui, accent, "Lethal Company", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Credits", &val("GroupCredits"), accent);
         cx.tile(ui, "Profit quota", &val("ProfitQuota"), accent);
         cx.tile(ui, "Quota fulfilled", &val("QuotaFulfilled"), accent);

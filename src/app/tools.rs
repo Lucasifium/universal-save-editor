@@ -6,7 +6,7 @@
 
 use crate::widgets::ComboNamed as _;
 use crate::widgets::ListBox;
-use crate::i18n::{tr, trf};
+use crate::i18n::{tr, tr_any, trf};
 use super::*;
 use crate::presets::{ByteChange, Preset, ValueChange};
 use crate::values_view::BulkOp;
@@ -43,6 +43,18 @@ pub(super) struct ShareNames {
     pub by_magic: bool,
     pub by_size: bool,
     pub replace: bool,
+}
+
+/// The names read from a file, shown before any of them is added.
+pub(super) struct NamesPreview {
+    /// The save they were fitted to.
+    pub save: PathBuf,
+    pub file: String,
+    pub game: String,
+    pub add: BTreeMap<usize, OffsetLabel>,
+    /// Left out: past the end of the save, and not readable.
+    pub outside: usize,
+    pub bad: usize,
 }
 
 /// What the buttons under the hex view's named values asked for.
@@ -109,7 +121,7 @@ impl App {
                     BulkOp::Add => "100 or -100",
                     BulkOp::Multiply => "2",
                 };
-                let r = ui.add(TextEdit::singleline(&mut b.arg).hint_text(hint).desired_width(90.0));
+                let r = ui.add(crate::widgets::line_edit(&mut b.arg).hint_text(hint).desired_width(90.0));
                 let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
                 let ready = !b.ticked.is_empty() && !b.arg.trim().is_empty();
                 if ui.add_enabled(ready, egui::Button::new(tr("Apply"))).on_hover_text(tr("Changes every ticked value; one Undo puts them all back")).clicked() || (enter && ready) {
@@ -247,7 +259,7 @@ impl App {
                 }
             });
             ui.add_space(6.0);
-            let r = ui.add(TextEdit::singleline(&mut ps.preset.name).hint_text(tr("for example: max gold and potions")).desired_width(300.0));
+            let r = ui.add(crate::widgets::line_edit(&mut ps.preset.name).hint_text(tr("for example: max gold and potions")).desired_width(300.0));
             r.request_focus();
             if r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 choice = Some(true);
@@ -541,49 +553,155 @@ impl App {
 
     // ------------------------------------------------------------ names shared across saves
 
+    /// Asks for the game's name before exporting. It starts as the listed game the save's
+    /// folder belongs to, if any, and is never taken from the file or folder names themselves.
+    pub(super) fn start_export_names(&mut self) {
+        let game = self.doc.as_ref().and_then(|d| crate::game_match::by_path(&d.path)).map(|g| g.name.to_string()).unwrap_or_default();
+        self.names_export = Some(game);
+    }
+
+    pub(super) fn export_names_dialog(&mut self, ctx: &egui::Context) {
+        let Some(mut game) = self.names_export.take() else { return };
+        let mut choice = None;
+        modal(ctx, tr("Export names"), |ui| {
+            ui.set_max_width(fit(ctx, 440.0));
+            ui.label(tr("The file holds the game\u{2019}s name and each name with its place, type and note. Nothing from your save goes into it."));
+            ui.add_space(6.0);
+            ui.horizontal(|ui| {
+                ui.label(tr("Game"));
+                ui.add(TextEdit::singleline(&mut game).hint_text(tr("the game's name")).desired_width(260.0));
+            });
+            ui.add_space(8.0);
+            ui.horizontal_wrapped(|ui| {
+                let export = ui.add(egui::Button::new(RichText::new(tr("Export\u{2026}")).color(theme::ON_ACCENT)).fill(theme::ACCENT));
+                if export.clicked() {
+                    choice = Some(true);
+                }
+                let cancel = ui.button(tr("Cancel"));
+                if cancel.clicked() {
+                    choice = Some(false);
+                }
+                tab_ring(&export, &cancel);
+            });
+        });
+        match choice {
+            Some(true) => {
+                let game = crate::namefile::clean(&game, crate::namefile::MAX_GAME);
+                let stem = crate::presets::file_name(&game);
+                let name = if game.is_empty() { "names.json".to_string() } else { format!("{} names.json", stem.trim_end_matches(".json")) }; // i18n-ok: file name
+                self.names_game = game;
+                self.ask(Ask::ExportNames, None, Some(name));
+            }
+            Some(false) => {}
+            None => self.names_export = Some(game),
+        }
+    }
+
     pub(super) fn export_names(&mut self, dest: &Path) {
-        let list: Vec<Value> = self.hex.labels.iter().map(|(o, l)| json!({"offset": o, "name": l.name, "type": l.ty.name()})).collect();
-        let text = serde_json::to_string_pretty(&json!({ "game": self.save_kind(), "labels": list })).unwrap_or_default();
+        // A names file in place of the save itself is a file the game can't load.
+        #[cfg(not(target_arch = "wasm32"))]
+        if let Some(doc) = &self.doc {
+            let real = |p: &Path| std::fs::canonicalize(p).unwrap_or_else(|_| p.to_path_buf());
+            if real(dest) == real(&doc.path) {
+                return self.fail(tr("That is the save that is open. Export the names under another name."));
+            }
+        }
+        let text = crate::namefile::write(&self.names_game, &self.hex.labels);
         #[cfg(target_arch = "wasm32")]
         let r = crate::web::download(&file_name(dest), text.as_bytes());
         #[cfg(not(target_arch = "wasm32"))]
-        let r = crate::vfs::write(dest, text).map_err(|e| e.to_string());
+        let r = crate::backups::take(dest)
+            .map_err(|e| trf("{0} is already there and couldn't be backed up first ({1}), so it wasn't replaced.", &[&file_name(dest), &e]))
+            .and_then(|_| super::saving::write_in_place(dest, text.as_bytes()));
+        let n = self.hex.labels.len();
         match r {
-            Ok(()) => self.ok(if list.len() == 1 { trf("Exported 1 name to {0}.", &[&file_name(dest)]) } else { trf("Exported {0} names to {1}.", &[&list.len(), &file_name(dest)]) }),
+            Ok(()) => self.ok(if n == 1 { trf("Exported 1 name to {0}.", &[&file_name(dest)]) } else { trf("Exported {0} names to {1}.", &[&n, &file_name(dest)]) }),
             Err(e) => self.fail(trf("Couldn't export the names: {0}", &[&e])),
         }
     }
 
+    /// Reads a names file and shows what it would add. Nothing changes until that is accepted.
     pub(super) fn import_names(&mut self, src: &Path) {
+        let file = file_name(src);
+        let Some((save, len)) = self.doc.as_ref().and_then(|d| match &d.content {
+            Content::Binary(b) => Some((d.path.clone(), b.len())),
+            _ => None,
+        }) else {
+            return;
+        };
+        if crate::vfs::len(src).is_some_and(|n| n > crate::namefile::MAX_BYTES) {
+            return self.fail(trf("{0} has no names to import: {1}.", &[&file, &tr("the file is larger than 1 MB")]));
+        }
         let text = match crate::vfs::read_to_string(src) {
             Ok(t) => t,
-            Err(e) => return self.fail(trf("Couldn't read {0}: {1}", &[&file_name(src), &e])),
+            Err(e) => return self.fail(trf("Couldn't read {0}: {1}", &[&file, &io_reason(&e)])),
         };
-        let names = match crate::fmt::template::names_from_json(&text) {
-            Ok(n) => n,
-            Err(e) => return self.fail(trf("{0} has no names to import: {1}.", &[&file_name(src), &e])),
+        let mut read = match crate::namefile::read(&text) {
+            Ok(r) => r,
+            Err(e) => return self.fail(trf("{0} has no names to import: {1}.", &[&file, &tr_any(e)])),
         };
-        let len = match self.doc.as_ref().map(|d| &d.content) {
-            Some(Content::Binary(b)) => b.len(),
-            _ => return,
-        };
-        let (mut added, mut outside) = (0, 0);
-        for (at, name, ty) in names {
-            let Some(ty) = NumType::from_name(&ty) else { continue };
-            if at.checked_add(ty.size().max(1)).is_none_or(|e| e > len) {
-                outside += 1;
-                continue;
+        let outside = crate::namefile::keep_inside(&mut read.names, len);
+        if read.names.is_empty() {
+            return self.fail(trf("None of the names in {0} fit inside this file.", &[&file]));
+        }
+        self.names_preview = Some(NamesPreview { save, file, game: read.game, add: read.names, outside, bad: read.bad });
+    }
+
+    pub(super) fn import_names_dialog(&mut self, ctx: &egui::Context) {
+        let Some(p) = self.names_preview.take() else { return };
+        if !self.doc.as_ref().is_some_and(|d| d.path == p.save) {
+            return;
+        }
+        let mut choice = None;
+        modal(ctx, tr("Import names"), |ui| {
+            ui.set_max_width(fit(ctx, 460.0));
+            ui.label(trf("These names from {0} will be added. The save itself is not changed.", &[&p.file]));
+            if !p.game.is_empty() {
+                ui.label(trf("Made for: {0}", &[&p.game]));
             }
-            self.hex.labels.insert(at, OffsetLabel { name, ty });
-            added += 1;
+            ui.add_space(4.0);
+            ScrollArea::vertical().auto_shrink([false, true]).show_list(ui, "names_preview", 240.0, |ui| {
+                for (&at, l) in &p.add {
+                    let mut line = format!("{}  \u{00B7}  0x{at:X}  \u{00B7}  {}", l.name, l.ty.name());
+                    if let Some(old) = self.hex.labels.get(&at).filter(|old| old.name != l.name) {
+                        line.push_str("  \u{00B7}  ");
+                        line.push_str(&trf("replaces \u{201C}{0}\u{201D}", &[&old.name]));
+                    }
+                    ui.add(egui::Label::new(line).wrap());
+                    if !l.note.is_empty() {
+                        ui.add(egui::Label::new(RichText::new(&l.note).weak().size(theme::size::CAPTION)).wrap());
+                    }
+                }
+            });
+            if p.outside > 0 {
+                ui.weak(trf("Left out, past the end of this file: {0}", &[&p.outside]));
+            }
+            if p.bad > 0 {
+                ui.weak(trf("Left out, couldn\u{2019}t be read: {0}", &[&p.bad]));
+            }
+            ui.add_space(8.0);
+            ui.horizontal_wrapped(|ui| {
+                let add = ui.add(egui::Button::new(RichText::new(tr("Add names")).color(theme::ON_ACCENT)).fill(theme::ACCENT));
+                if add.clicked() {
+                    choice = Some(true);
+                }
+                let cancel = safe_choice(ui.button(tr("Cancel")));
+                if cancel.clicked() {
+                    choice = Some(false);
+                }
+                tab_ring(&add, &cancel);
+            });
+        });
+        match choice {
+            Some(true) => {
+                let added = p.add.len();
+                self.hex.labels.extend(p.add);
+                self.ok(if added == 1 { tr("Imported 1 name.").to_string() } else { trf("Imported {0} names.", &[&added]) });
+                self.save_labels();
+            }
+            Some(false) => {}
+            None => self.names_preview = Some(p),
         }
-        self.save_labels();
-        let mut msg = if added == 1 { tr("Imported 1 name.").to_string() } else { trf("Imported {0} names.", &[&added]) };
-        if outside > 0 {
-            msg.push(' ');
-            msg.push_str(&trf("{0} point past the end of this file and were left out.", &[&outside]));
-        }
-        self.ok(msg);
     }
 
     pub(super) fn start_share_names(&mut self) {
@@ -613,7 +731,7 @@ impl App {
             ui.add_space(6.0);
             ui.horizontal(|ui| {
                 ui.label(tr("Game"));
-                ui.add(TextEdit::singleline(&mut sn.game).hint_text(tr("the game's name")).desired_width(260.0));
+                ui.add(crate::widgets::line_edit(&mut sn.game).hint_text(tr("the game's name")).desired_width(260.0));
             });
             ui.add_space(4.0);
             ui.label(tr("Recognise its saves by:"));
@@ -688,10 +806,10 @@ impl App {
             {
                 out = Some(NamesAction::Share);
             }
-            if ui.add_enabled(has_names, egui::Button::new(tr("Export\u{2026}"))).on_hover_text(tr("Save these names to a file to share or keep")).clicked() {
+            if ui.add_enabled(has_names, egui::Button::new(tr("Export names\u{2026}"))).on_hover_text(tr("Save these names to a file to share or keep")).clicked() {
                 out = Some(NamesAction::Export);
             }
-            if ui.button(tr("Import\u{2026}")).on_hover_text(tr("Add names from a file someone shared (exported names or a template)")).clicked() {
+            if ui.button(tr("Import names\u{2026}")).on_hover_text(tr("Add names from a file someone shared (exported names or a template)")).clicked() {
                 out = Some(NamesAction::Import);
             }
         });
@@ -753,7 +871,7 @@ impl App {
             ui.add_space(2.0);
             ui.horizontal_wrapped(|ui| {
                 ui.weak(tr("No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or"));
-                ui.hyperlink_to(tr("ask for this game"), REQUEST_GAME);
+                crate::touch::hyperlink_to(ui, tr("ask for this game"), REQUEST_GAME);
             });
         });
     }

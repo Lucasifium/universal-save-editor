@@ -1,9 +1,10 @@
 name = "Tormented Souls 2"
 tab = "Caroline"
-accent = [150, 40, 50]
+color = "rose"
 kind = "Unreal Engine save (SaveSystemTempData)"
 markers = ["/CarolineDataSlot/TempInventory", "/SlotInfo/MedkitsUsed"]
-subtitle = '''Slot<number>.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Health, item counts, loaded ammo and statistics.'''
+subtitle = "Health, item counts, loaded ammo and statistics."
+place = 'Slot<number>.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames.'
 tiles = [
     ["Health", "/selectedCharacter/Health"],
     ["Saves made", "/SlotInfo/SaveCount"],

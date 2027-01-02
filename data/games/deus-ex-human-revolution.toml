@@ -1,6 +1,6 @@
 name = "Deus Ex: Human Revolution"
 tab = "Player"
-accent = [170, 120, 20]
+color = "brass"
 kind = "Deus Ex: Human Revolution save"
 markers = ["/Player/Praxis points"]
 subtitle = "You can change the Praxis points and experience."

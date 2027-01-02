@@ -1,9 +1,10 @@
 name = "Shadows of the Damned: Hella Remastered"
 tab = "Garcia"
-accent = [180, 50, 60]
+color = "rose"
 kind = "Shadows of the Damned save"
 markers = ["/White gems"]
-subtitle = '''AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition.'''
+subtitle = "Health, white and red gems and ammunition."
+place = 'AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned.'
 tiles = [
     ["White gems", "/White gems"],
     ["Red gems", "/Red gems"],

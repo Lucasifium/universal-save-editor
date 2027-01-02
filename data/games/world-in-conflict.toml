@@ -1,9 +1,11 @@
 name = "World in Conflict"
 tab = "Battle"
-accent = [100, 120, 80]
+color = "leaf"
 kind = "World in Conflict save"
 markers = ["/Player/Reinforcement points"]
-subtitle = '''<save name>.WiCSaveGame from Documents\World in Conflict\Savegames. Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault. Saves made at the very start of a mission have none yet.'''
+subtitle = "Your reinforcement points and tactical aid points, in World in Conflict and Soviet Assault."
+place = '<save name>.WiCSaveGame from Documents\World in Conflict\Savegames.'
+note = "Saves made at the very start of a mission have none yet."
 tiles = [["Reinforcement points", "/Player/Reinforcement points"], ["Tactical aid points", "/Player/Tactical aid points"]]
 
 [[sections]]

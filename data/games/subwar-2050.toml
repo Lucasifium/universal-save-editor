@@ -1,8 +1,9 @@
 name = "Subwar 2050"
 tab = "Pilot"
-accent = [40, 110, 170]
+color = "blue"
 kind = "Subwar 2050 pilot"
 markers = ["/Pilot"]
+subtitle = "A pilot's money."
 
 [[sections]]
 title = "Pilot"

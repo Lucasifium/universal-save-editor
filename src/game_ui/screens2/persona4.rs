@@ -10,7 +10,7 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
     // The PlayStation 2 original has no skill cards.
     let title = if cx.get("/Items/Skill cards").is_some() { "Persona 4 Golden" } else { "Persona 4" };
     let accent = Color32::from_rgb(230, 190, 30);
-    hero(ui, accent, title, "Protagonist", |ui| {
+    hero(ui, accent, title, "", |ui| {
         cx.tile(ui, "Yen", "/Protagonist/Yen", accent);
         cx.tile(ui, "Level", "/Protagonist/Level", accent);
         cx.tile(ui, "Experience", "/Protagonist/Experience", accent);

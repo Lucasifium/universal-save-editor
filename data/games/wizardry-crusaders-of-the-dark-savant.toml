@@ -1,9 +1,10 @@
 name = "Wizardry: Crusaders of the Dark Savant"
 tab = "Party"
-accent = [120, 70, 150]
+color = "violet"
 kind = "Wizardry: Crusaders of the Dark Savant save"
 markers = ["/Party"]
-subtitle = '''SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points.'''
+subtitle = "Gold, experience, attributes and spell points."
+place = "SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold."
 
 [[tables]]
 title = "Party"

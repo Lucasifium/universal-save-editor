@@ -1,9 +1,10 @@
 name = "Ys Origin"
 tab = "Tower"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Ys Origin save"
 markers = ["/Save/SP"]
-subtitle = '''A yso_NN.bin save from the PC or Switch version. The SP you spend on blessings.'''
+subtitle = "The SP you spend on blessings."
+place = "A yso_NN.bin save from the PC or Switch version."
 tiles = [["SP", "/Save/SP"]]
 
 [[sections]]

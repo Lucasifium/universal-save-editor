@@ -1,9 +1,10 @@
 name = "Final Fantasy Crystal Chronicles (GameCube)"
 tab = "Characters"
-accent = [110, 150, 200]
+color = "blue"
 kind = "Final Fantasy Crystal Chronicles save"
 markers = []
-subtitle = "A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs."
+subtitle = "You can change gil, artifacts, materials, food, and designs."
+place = "A GameCube save (.gci)."
 
 [[tables]]
 title = "Characters"

@@ -1,9 +1,10 @@
 name = "Bomb Rush Cyberfunk"
 tab = "Crew"
-accent = [240, 90, 160]
+color = "orchid"
 kind = "Bomb Rush Cyberfunk save"
 markers = ["/Reputation"]
-subtitle = '''GameProgress0.brp, one for each save slot.'''
+subtitle = "Reputation in each area, unlocked characters and locked abilities."
+place = "GameProgress0.brp, one for each save slot."
 tiles = [
 ]
 

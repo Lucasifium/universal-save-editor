@@ -20,7 +20,7 @@ fn filter(ui: &mut Ui, id: &str) -> String {
     let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(200.0));
+        ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("Type to filter…")).desired_width(200.0));
     });
     ui.data_mut(|d| d.insert_temp(sid, q.clone()));
     q.to_lowercase()
@@ -226,6 +226,7 @@ pub fn undertale(ui: &mut Ui, cx: &mut GameCtx) {
     let name = cx.text(&k("Name")).filter(|n| !n.is_empty()).unwrap_or_else(|| "Human".into());
     let lv = cx.int(&k("LV")).unwrap_or(1);
     let max_hp = cx.num(&k("Max HP")).unwrap_or(20.0);
+    hero(ui, UT_YELLOW, "", "", |_| {});
     ut_box(ui, |ui| {
         ui.label(mono(format!("{name}   LV {lv}"), 26.0, Color32::WHITE));
         ui.horizontal(|ui| {
@@ -493,7 +494,7 @@ pub fn vampire_survivors(ui: &mut Ui, cx: &mut GameCtx) {
                     if let Some(m) = max {
                         let w = (ui.available_width() - 8.0).clamp(30.0, 120.0);
                         // cap: each power-up has its own top rank in VS_POWERUPS
-                        bar(ui, w, n as f32 / *m as f32, accent, None);
+                        bar(ui, w, n as f32 / *m as f32, red, None);
                     }
                 });
             });

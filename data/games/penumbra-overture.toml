@@ -1,9 +1,10 @@
 name = "Penumbra: Overture"
 tab = "Player"
-accent = [90, 120, 130]
+color = "sky"
 kind = "Penumbra save"
 markers = ["/Philip/Health"]
-subtitle = '''A .sav from the save folder. Health, flashlight battery and how many of each supply you carry.'''
+subtitle = "Health, flashlight battery and how many of each supply you carry."
+place = "A .sav from the save folder."
 tiles = [
     ["Health", "/Philip/Health"],
     ["Flashlight battery", "/Philip/Flashlight battery"],

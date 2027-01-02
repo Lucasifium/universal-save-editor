@@ -1,9 +1,10 @@
 name = "Freedom Force"
 tab = "Heroes"
-accent = [60, 90, 200]
+color = "indigo"
 kind = "Freedom Force save"
 markers = ["/Heroes"]
-subtitle = '''<name>.dat (one file per slot) from <install folder>\Data\SaveGames. Each hero's experience, character points and power levels.'''
+subtitle = "Each hero's experience, character points and power levels."
+place = '<name>.dat (one file per slot) from <install folder>\Data\SaveGames.'
 
 [[tables]]
 title = "Heroes"

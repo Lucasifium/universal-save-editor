@@ -1,9 +1,10 @@
 name = "Goat Simulator: Remastered"
 tab = "Goat"
-accent = [150, 190, 80]
+color = "leaf"
 kind = "Unreal Engine save (GGFirebaseReplacementPersistentData)"
 markers = ["/mQuestInfo", "/mSecretsFound", "/mHeist/money"]
-subtitle = '''GGFirebaseReplacementPersistentData.sav from steamapps\common\GSR\Goatsim_UE4\Saved\SaveGames. Payday money, the add-ons and every quest with its progress.'''
+subtitle = "Payday money, the add-ons and every quest with its progress."
+place = 'GGFirebaseReplacementPersistentData.sav from steamapps\common\GSR\Goatsim_UE4\Saved\SaveGames.'
 tiles = [
     ["Payday money", "/mHeist/money"],
 ]

@@ -1,9 +1,10 @@
 name = "Dungeon Lords"
 tab = "Hero"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Dungeon Lords save"
 markers = ["/Hero/Gold", "/Hero/Advancement points"]
-subtitle = '''game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition. Gold, experience, advancement points, attributes, protections and all 43 skills.'''
+subtitle = "Gold, experience, advancement points, attributes, protections and all 43 skills."
+place = "game<NN>.sav from the save folder in the game's folder, for the first release, the Collector's Edition and the Steam Edition."
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Advancement points", "/Hero/Advancement points"],

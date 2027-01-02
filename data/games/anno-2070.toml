@@ -1,9 +1,10 @@
 name = "Anno 2070"
 tab = "Company"
-accent = [60, 150, 170]
+color = "sky"
 kind = "Anno 2070 save"
 markers = ["/Money/Credits"]
-subtitle = '''*.sww (one file per save, named after it) from Documents\ANNO 2070\Accounts\<id>\Savegames. Credits, licences and the goods on each of your islands.'''
+subtitle = "Credits, licences and the goods on each of your islands."
+place = '*.sww (one file per save, named after it) from Documents\ANNO 2070\Accounts\<id>\Savegames.'
 tiles = [
     ["Credits", "/Money/Credits"],
     ["Licences", "/Money/Licences"],

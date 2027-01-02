@@ -1,9 +1,10 @@
 name = "Okami HD"
 tab = "Amaterasu"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Okami HD save"
 markers = ["/General"]
-subtitle = '''The OKAMI file from Steam's userdata folder, with all 30 slots.'''
+subtitle = "Money, praise, health, food, ink, items and treasures of every save slot."
+place = "The OKAMI file from Steam's userdata folder, with all 30 slots."
 tiles = [
 ]
 

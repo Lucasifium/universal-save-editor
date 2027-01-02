@@ -1,9 +1,10 @@
 name = "One Piece: Pirate Warriors 4"
 tab = "Pirates"
-accent = [225, 60, 45]
+color = "coral"
 kind = "One Piece: Pirate Warriors 4 save"
 markers = ["/Beli"]
-subtitle = "OP4WINSLOT0000.dat in %LOCALAPPDATA%\\KoeiTecmo\\ONE PIECE PIRATE WARRIORS 4. Beli and every coin you already own."
+subtitle = "Beli and every coin you already own."
+place = 'OP4WINSLOT0000.dat in %LOCALAPPDATA%\KoeiTecmo\ONE PIECE PIRATE WARRIORS 4.'
 tiles = [
     ["Beli", "/Beli"],
 ]

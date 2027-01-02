@@ -1,9 +1,11 @@
 name = "Of Orcs and Men"
 tab = "Heroes"
-accent = [120, 140, 60]
+color = "leaf"
 kind = "Of Orcs and Men save"
 markers = ["/Heroes"]
-subtitle = '''A .fsav file from Documents\Of Orcs and Men. Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health.'''
+subtitle = "Favor points, and for Arkail and Styx the experience, extra attribute points and skill points."
+place = 'A .fsav file from Documents\Of Orcs and Men.'
+note = "Extra points add to the attributes a hero gets by levelling up: each point of endurance is 20 health."
 tiles = [
     ["Favor points", "/Party/Favor points"],
     ["Area", "/Party/Area"],

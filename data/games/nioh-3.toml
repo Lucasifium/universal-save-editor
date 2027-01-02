@@ -1,9 +1,11 @@
 name = "Nioh 3"
 tab = "Samurai"
-accent = [170, 50, 60]
+color = "rose"
 kind = "Nioh 3 save"
 markers = ["/Character/Amrita", "/Attributes/Heart"]
-subtitle = '''SAVEDATA.BIN from Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only.'''
+subtitle = "Amrita, gold, attributes, consumables, and materials."
+place = 'SAVEDATA.BIN from Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00.'
+note = "Edit offline only."
 tiles = [
     ["Amrita", "/Character/Amrita"],
     ["Gold", "/Character/Gold"],

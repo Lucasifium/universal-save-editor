@@ -1,6 +1,6 @@
 name = "Transformers: Devastation"
 tab = "Player"
-accent = [190, 60, 40]
+color = "coral"
 kind = "Transformers: Devastation save"
 markers = ["/General/Money"]
 subtitle = "You can change the money."

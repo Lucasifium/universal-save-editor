@@ -1,8 +1,9 @@
 name = "Infernax"
 tab = "Slots"
-accent = [190, 40, 40]
+color = "coral"
 markers = ["/metaInfernoPower/bestiary", "/metaGameWizardGroup/zelda2"]
-subtitle = 'infernax.666 from AppData\LocalLow\Berzerk Studio\Infernax. For each save slot: money, experience, power, life and magic levels, lives, keys and morality.'
+subtitle = "For each save slot: money, experience, power, life and magic levels, lives, keys and morality."
+place = 'infernax.666 from AppData\LocalLow\Berzerk Studio\Infernax.'
 
 [[sections]]
 title = "Save slot 1"

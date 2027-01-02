@@ -1,9 +1,10 @@
 name = "Fast & Furious Spy Racers: Rise of SH1FT3R"
 tab = "Racer"
-accent = [230, 150, 30]
+color = "copper"
 kind = "Unreal Engine save (AfrPersistentUser)"
 markers = ["/ShopData/AvailableCoins", "/PlayerStats/ChampionshipWon", "/PlayerStats/QuickRaceWon"]
-subtitle = 'GameProgression.sav from AppData\Local\3DClouds\FF\Saved\SaveGames. Coins and race totals.'
+subtitle = "Coins and race totals."
+place = 'GameProgression.sav from AppData\Local\3DClouds\FF\Saved\SaveGames.'
 tiles = [
     ["Coins", "/ShopData/AvailableCoins"],
 ]

@@ -1,8 +1,9 @@
 name = "Nickelodeon Kart Racers 3: Slime Speedway"
 tab = "Racer"
-accent = [90, 190, 70]
+color = "leaf"
 markers = ["/**/Records/Misc/TotalSlimeTokens"]
-subtitle = "NorGame.sav from the game's SaveGames folder. Currency and slime tokens."
+subtitle = "Currency and slime tokens."
+place = "NorGame.sav from the game's SaveGames folder."
 
 [[sections]]
 title = "Wallet"

@@ -1,9 +1,10 @@
 name = "Forager"
 tab = "Forager"
-accent = [230, 160, 60]
+color = "copper"
 kind = "Forager save"
 markers = ["/Money/Coins", "/Player/Health"]
-subtitle = '''Data.cin from AppData\Local\Forager\saveData<n>. Coins, the bank, health, energy, skill points and the items you carry.'''
+subtitle = "Coins, the bank, health, energy, skill points and the items you carry."
+place = 'Data.cin from AppData\Local\Forager\saveData<n>.'
 tiles = [
     ["Coins", "/Money/Coins"],
     ["Coins in the bank", "/Money/Coins in the bank"],

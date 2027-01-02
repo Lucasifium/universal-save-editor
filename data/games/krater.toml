@@ -1,9 +1,10 @@
 name = "Krater"
 tab = "Party"
-accent = [200, 110, 50]
+color = "copper"
 kind = "Krater save"
 markers = ["/Party/Money"]
-subtitle = '''The file dummy_backend. Money and the experience of every character.'''
+subtitle = "Money and the experience of every character."
+place = "The file dummy_backend."
 tiles = [
     ["Money", "/Party/Money"],
 ]

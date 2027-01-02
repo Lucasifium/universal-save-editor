@@ -1,9 +1,10 @@
 name = "The SpongeBob SquarePants Movie (GameCube)"
 tab = "Upgrades"
-accent = [230, 190, 40]
+color = "brass"
 kind = "The SpongeBob SquarePants Movie (GameCube) save"
 markers = ["/General/Manliness points"]
-subtitle = "A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades."
+subtitle = "You can change Manliness points and SpongeBob's and Patrick's upgrades."
+place = "A GameCube save (.gci)."
 tiles = [
     ["Manliness points", "/General/Manliness points"],
 ]

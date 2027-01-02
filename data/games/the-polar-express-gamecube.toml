@@ -1,9 +1,10 @@
 name = "The Polar Express (GameCube)"
 tab = "Coins"
-accent = [60, 110, 180]
+color = "blue"
 kind = "The Polar Express save"
 markers = ["/Info/Slots in use"]
-subtitle = "A GameCube save (.gci). You can change coins and lives."
+subtitle = "You can change coins and lives."
+place = "A GameCube save (.gci)."
 
 [[sections]]
 title = "Slot 1"

@@ -1,9 +1,10 @@
 name = "Headlander"
 tab = "Player"
-accent = [230, 90, 160]
+color = "orchid"
 kind = "Headlander save"
 markers = ["/Upgrade points"]
-subtitle = '''progress.sav from %APPDATA%\Doublefine\Headlander. Upgrade points and experience.'''
+subtitle = "Upgrade points and experience."
+place = 'progress.sav from %APPDATA%\Doublefine\Headlander.'
 tiles = [
     ["Upgrade points", "/Upgrade points"],
     ["Experience", "/Experience"],

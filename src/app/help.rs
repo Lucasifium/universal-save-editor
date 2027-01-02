@@ -1,7 +1,7 @@
 //! Preferences, the Help menu and its windows (keyboard shortcuts, licences, About), and
 //! "Report a problem", which opens a pre-filled GitHub issue form.
 
-use crate::widgets::ComboNamed as _;
+use crate::widgets::{ComboNamed as _, ListBox as _};
 use crate::i18n::{tr, tr_any, trf, tx};
 use super::{fit, friendly_kind, Ask, App, WEB};
 use crate::{platform, theme, widgets};
@@ -217,13 +217,24 @@ impl App {
             Window::Licences => tr("Licences and credits").to_string(),
             Window::About => trf("About {0}", &[&platform::DISPLAY_NAME]),
         };
-        egui::Window::new(title)
+        let shown = egui::Window::new(super::modal::fitted_title(ctx, &title))
             .open(&mut open)
             .collapsible(false)
             .resizable(false)
             .max_width(fit(ctx, 460.0))
             .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
             .show(ctx, |ui| match which {
+                // Two columns don't fit on a phone: what the keys do goes under them.
+                Window::Shortcuts if ctx.screen_rect().width() < 520.0 => {
+                    let room = (ctx.screen_rect().height() - 140.0).max(160.0);
+                    egui::ScrollArea::vertical().show_list_fit(ui, "shortcuts", room, |ui| {
+                        for (keys, what) in SHORTCUTS {
+                            ui.label(RichText::new(crate::platform::keys(keys)).strong());
+                            ui.label(tr_any(what));
+                            ui.add_space(4.0);
+                        }
+                    });
+                }
                 Window::Shortcuts => {
                     egui::Grid::new("shortcuts").num_columns(2).spacing([24.0, 6.0]).striped(true).show(ui, |ui| {
                         for (keys, what) in SHORTCUTS {
@@ -255,8 +266,8 @@ impl App {
                     ui.add_space(4.0);
                     ui.label(tr("It builds on save-format research, tables and code from many other projects, each listed with its author and licence in the third-party notices."));
                     ui.add_space(6.0);
-                    ui.hyperlink_to(tr("GNU General Public License v3"), format!("{REPO}/blob/main/LICENSE"));
-                    ui.hyperlink_to(tr("Third-party notices"), format!("{REPO}/blob/main/THIRD_PARTY_NOTICES.md"));
+                    crate::touch::hyperlink_to(ui, tr("GNU General Public License v3"), format!("{REPO}/blob/main/LICENSE"));
+                    crate::touch::hyperlink_to(ui, tr("Third-party notices"), format!("{REPO}/blob/main/THIRD_PARTY_NOTICES.md"));
                     ui.add_space(6.0);
                     ui.weak(tr("The interface uses egui and eframe (MIT or Apache-2.0)."));
                 }
@@ -268,8 +279,8 @@ impl App {
                     ui.add_space(6.0);
                     ui.label(tr("This program is free. If someone charged you for it, you paid for something that costs nothing. The official downloads are on the website and the GitHub page below."));
                     ui.add_space(6.0);
-                    ui.hyperlink_to(tr("Website"), SITE);
-                    ui.hyperlink_to(tr("Source code and releases"), REPO);
+                    crate::touch::hyperlink_to(ui, tr("Website"), SITE);
+                    crate::touch::hyperlink_to(ui, tr("Source code and releases"), REPO);
                     if let Some(d) = platform::portable_dir() {
                         ui.add_space(6.0);
                         ui.weak(trf("Portable mode: settings, templates and presets are kept in {0}", &[&d.display()]));
@@ -280,6 +291,7 @@ impl App {
                     }
                 }
             });
+        super::modal::close_corner(ctx, &shown, &mut open);
         if !open {
             self.help = None;
         }
@@ -295,7 +307,7 @@ impl App {
         let mut pick_dir = false;
         let mut open_space = false;
         let opened = crate::widgets::just_opened(ctx, "preferences");
-        egui::Window::new(tr("Preferences"))
+        let shown = egui::Window::new(super::modal::fitted_title(ctx, tr("Preferences")))
             .open(&mut open)
             .collapsible(false)
             .resizable(false)
@@ -343,7 +355,7 @@ impl App {
                         ui.label(tr("Theme:"));
                         changed |= self.theme_choice(ui);
                     });
-                    ui.horizontal(|ui| {
+                    ui.horizontal_wrapped(|ui| {
                         ui.label(tr("Zoom:"));
                         let mut z = ui.ctx().zoom_factor();
                         let slider = ui.add(egui::Slider::new(&mut z, 0.5..=3.0).step_by(0.05).custom_formatter(|v, _| format!("{:.0}%", v * 100.0)));
@@ -366,9 +378,14 @@ impl App {
                     if crate::update::AVAILABLE {
                         ui.separator();
                         ui.label(RichText::new(tr("Updates")).strong());
-                        changed |= crate::widgets::checkbox(ui, &mut self.settings.check_updates, tr("Tell me when a new version is out"))
+                        if crate::widgets::checkbox(ui, &mut self.settings.check_updates, tr("Tell me when a new version is out"))
                             .on_hover_text(tr("When the program starts, asks GitHub for the newest release. Nothing else is sent. Turn it off and the program stays fully offline."))
-                            .changed();
+                            .changed()
+                        {
+                            // Choosing here answers the question on the start page too.
+                            self.settings.update_question_answered = true;
+                            changed = true;
+                        }
                     }
                     if !WEB && !cfg!(target_os = "android") {
                         ui.separator();
@@ -400,7 +417,7 @@ impl App {
                     if !WEB {
                         ui.separator();
                         ui.label(RichText::new(tr("Backups")).strong());
-                        ui.horizontal(|ui| {
+                        ui.horizontal_wrapped(|ui| {
                             ui.label(tr("Automatic backups to keep per save:"));
                             let mut n = self.settings.backup_keep;
                             let keep = crate::widgets::drag(ui, egui::DragValue::new(&mut n).range(crate::backups::KEEP_MIN..=crate::backups::KEEP_MAX));
@@ -417,7 +434,7 @@ impl App {
                             None => trf("Next to each save, in a \u{201C}{0}\u{201D} folder", &[&crate::backups::BESIDE]),
                         };
                         widgets::label_text(ui, tr("Backups go:"), &folder, true);
-                        ui.horizontal(|ui| {
+                        ui.horizontal_wrapped(|ui| {
                             if ui.button(tr("Choose a folder\u{2026}")).clicked() {
                                 pick_dir = true;
                             }
@@ -429,6 +446,7 @@ impl App {
                         ui.horizontal_wrapped(|ui| {
                             ui.label(tr("Limit all backups to"));
                             let shown = |gb: u64| if gb == 0 { tr("No limit").to_string() } else { trf("{0} GB", &[&gb]) };
+                            widgets::wrap_combo(ui, &shown(self.settings.backup_cap_gb));
                             egui::ComboBox::from_id_salt("prefs_backup_cap").selected_text(shown(self.settings.backup_cap_gb)).show_named(ui, tr("Limit all backups to"), |ui| {
                                 for gb in crate::backups::space::CAP_CHOICES_GB {
                                     if ui.selectable_label(self.settings.backup_cap_gb == gb, shown(gb)).clicked() {
@@ -450,6 +468,7 @@ impl App {
         if changed {
             self.settings.save();
         }
+        super::modal::close_corner(ctx, &shown, &mut open);
         if !open {
             self.prefs_open = false;
         }

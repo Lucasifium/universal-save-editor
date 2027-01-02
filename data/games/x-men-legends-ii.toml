@@ -1,9 +1,10 @@
 name = "X-Men Legends II: Rise of Apocalypse"
 tab = "Heroes"
-accent = [230, 190, 40]
+color = "brass"
 kind = "X-Men Legends II save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "The level, stats, skill points and stat points of all 18 heroes."
+place = "The PlayStation 2 save."
 
 [[tables]]
 title = "Heroes"

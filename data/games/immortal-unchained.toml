@@ -1,9 +1,11 @@
 name = "Immortal: Unchained"
 tab = "Trooper"
-accent = [170, 70, 60]
+color = "coral"
 kind = "Immortal: Unchained save"
 markers = ["/Trooper/Bits", "/Attributes/Strength"]
-subtitle = '''save_data_<N> from Steam\userdata\<account>\369440\remote. Bits, attributes, and the count of each item you carry. Turn Steam Cloud off for the game first.'''
+subtitle = "Bits, attributes, and the count of each item you carry."
+place = 'save_data_<N> from Steam\userdata\<account>\369440\remote.'
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Bits", "/Trooper/Bits"],
 ]

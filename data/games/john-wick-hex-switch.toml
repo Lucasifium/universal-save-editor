@@ -1,9 +1,10 @@
 name = "John Wick Hex (Switch)"
 tab = "John"
-accent = [150, 80, 200]
+color = "violet"
 kind = ".NET BinaryFormatter (MetagameData)"
 markers = ["/Loadout/CurrentHealth", "/SpentCoins", "/CurrentNodeIndex"]
-subtitle = '''metagame.sav from the game's save data. Coins, health, focus and ammunition.'''
+subtitle = "Coins, health, focus and ammunition."
+place = "metagame.sav from the game's save data."
 tiles = [
     ["Coins", "/Coins"],
     ["Coins spent", "/SpentCoins"],

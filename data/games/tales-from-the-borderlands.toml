@@ -1,9 +1,10 @@
 name = "Tales from the Borderlands"
 tab = "Fiona"
-accent = [210, 140, 50]
+color = "copper"
 kind = "Tales from the Borderlands save"
 markers = ["/Story/Values listed"]
-subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. Fiona's money, the items she carries, and what happened in each episode.'''
+subtitle = "Fiona's money, the items she carries, and what happened in each episode."
+place = '_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>.'
 tiles = [["Money", "/Fiona/Money"]]
 
 [[sections]]

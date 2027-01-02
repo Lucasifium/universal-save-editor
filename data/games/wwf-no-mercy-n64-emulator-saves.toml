@@ -1,9 +1,10 @@
 name = "WWF No Mercy (N64, emulator saves)"
 tab = "Wrestlers"
-accent = [170, 40, 40]
+color = "coral"
 kind = "WWF No Mercy save"
 markers = ["/Outfit 1"]
-subtitle = "Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm)."
+subtitle = "The names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits."
+place = "Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm)."
 
 [[tables]]
 title = "Outfit 1"

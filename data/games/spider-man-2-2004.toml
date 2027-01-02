@@ -1,9 +1,10 @@
 name = "Spider-Man 2 (2004)"
 tab = "Spider-Man"
-accent = [190, 52, 48]
+color = "coral"
 kind = "INI / config"
 markers = ["/HeroPoints0", "/CollectionPoints", "/NumExoticSpiders", "/WebShooter"]
-subtitle = '''The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points.'''
+subtitle = "Health, hero points for each chapter and collection points."
+place = "The game0.ini style save files of the 2004 PC game."
 tiles = [
     ["Health", "/Health"],
     ["Collection points", "/CollectionPoints"],

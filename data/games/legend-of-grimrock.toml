@@ -1,9 +1,10 @@
 name = "Legend of Grimrock"
 tab = "Party"
-accent = [150, 120, 80]
+color = "brass"
 kind = "Legend of Grimrock save"
 markers = ["/Party/0/Strength"]
-subtitle = '''savegameNN.sav from Documents\Almost Human\Legend of Grimrock. Each party member's health and energy, the four stats, unused skill points and skill levels. Items, traits and the dungeon are in the Tree.'''
+subtitle = "Each party member's health and energy, the four stats, unused skill points and skill levels."
+place = 'savegameNN.sav from Documents\Almost Human\Legend of Grimrock.'
 
 [[tables]]
 title = "Party"

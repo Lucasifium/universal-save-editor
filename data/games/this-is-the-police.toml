@@ -1,9 +1,10 @@
 name = "This Is the Police"
 tab = "Last day"
-accent = [180, 60, 50]
+color = "coral"
 kind = "XML"
 markers = ["/GameSave/FinishedDays/GameState/$/Jack/VinylsIds", "/GameSave/FinishedDays/GameState/$/Mafia", "/GameSave/FinishedDays/GameState/$/CityHall"]
-subtitle = 'Save.xml from AppData\LocalLow\Weappy\This Is The Police. The last finished day, which is the one Continue loads: money, salary, staff limit, the standing with City Hall and the mafia, and every officer and detective.'
+subtitle = "Money, salary, staff limit, reputation, and officers."
+place = 'Save.xml from AppData\LocalLow\Weappy\This Is The Police.'
 tiles = [
     ["Money", "/GameSave/FinishedDays/GameState/$/Jack/Money"],
     ["Day", "/GameSave/FinishedDays/GameState/$/Day"],

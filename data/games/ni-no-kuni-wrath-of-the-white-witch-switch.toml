@@ -1,9 +1,10 @@
 name = "Ni no Kuni: Wrath of the White Witch (Switch)"
 tab = "Party"
-accent = [70, 130, 190]
+color = "blue"
 kind = "Ni no Kuni (Switch) save"
 markers = ["/Save/Play time"]
-subtitle = "ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats."
+subtitle = "Each character's level, HP, MP and six stats."
+place = "ninokuni.sav or ninokuni01.sav from the game's save folder."
 tiles = [
     ["Play time", "/Save/Play time"],
     ["Location", "/Save/Location"],

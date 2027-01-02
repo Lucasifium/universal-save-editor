@@ -1,8 +1,9 @@
 name = "The Legend of Zelda: Majora's Mask 3D (3DS, decrypted saves)"
 tab = "Majora"
-accent = [120, 50, 150]
+color = "violet"
 kind = "Majora's Mask 3D save"
 markers = []
+subtitle = "Rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains."
 tiles = [
     ["Rupees", "/General/Rupees"],
 ]
