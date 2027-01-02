@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = Terminar una campaña abre las siguientes en el menú.
 
-Unlock everything in this list
-= Desbloquear todo en esta lista
-
 As if you had found the token of each.
 = Como si hubieras encontrado la ficha de cada uno.
 
@@ -38598,7 +38595,7 @@ Dedicated editor: health, armour, flashlight, ammo by type and each weapon's mag
 = Editor dedicado: salud, armadura, linterna, munición por tipo y el cargador de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer.
 
 Dedicated editor: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Editor dedicado: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer. º aniversario ni las partidas de Lost Coast
+= Editor dedicado: salud, armadura, energía del traje, munición por tipo y los cargadores de cada arma, modificados en el sitio. Los valores que el juego omitió por ser cero (sin armadura, un cargador vacío) no se pueden establecer.
 
 Dedicated editor: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = Editor dedicado: salud, resina, y munición de pistola, escopeta y de ráfaga en la mochila, modificadas en el sitio; se listan las armas que tiene Alyx. El menú Cargar sigue mostrando los números antiguos hasta que el juego vuelva a guardar.
@@ -48824,7 +48821,7 @@ Next / previous section of a dedicated editor
 = Sección siguiente / anterior del editor dedicado
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= Se pueden cambiar las chapas, S.P.E.C.I.A.L. y la cantidad de cada objeto simple que se lleva; los objetos con modificaciones, estado o nombre propio, las llaves y las holocintas solo se muestran. Las cantidades de objetos y S.P.E.C.I.A.L.
+= Se pueden cambiar las chapas, S.P.E.C.I.A.L. y la cantidad de cada objeto simple que se lleva; los objetos con modificaciones, estado o nombre propio, las llaves y las holocintas solo se muestran.
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = Se pueden cambiar las chapas y S.P.E.C.I.A.L.. Los objetos no se pueden cambiar aquí.

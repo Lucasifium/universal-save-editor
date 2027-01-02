@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = Bir senaryoyu bitirmek menüde sonrakileri açar.
 
-Unlock everything in this list
-= Bu listedeki her şeyi aç
-
 As if you had found the token of each.
 = Her birinin jetonunu bulmuşsun gibi.
 
@@ -38589,7 +38586,7 @@ Dedicated editor: health, armour, flashlight, ammo by type and each weapon's mag
 = Özel düzenleyici: sağlık, zırh, el feneri, türe göre cephane ve her silahın şarjörü, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz.
 
 Dedicated editor: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set.
-= Özel düzenleyici: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz. yıl dönümü sürümü ve Lost Coast kayıtları denetlenmedi
+= Özel düzenleyici: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz.
 
 Dedicated editor: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again.
 = Özel düzenleyici: sağlık, reçine ve sırt çantasındaki tabanca, pompalı tüfek ve hızlı atış cephanesi, yerinde değiştirilir; Alyx'in sahip olduğu silahlar listelenir. Yükle menüsü, oyun yeniden kaydedene kadar eski sayıları göstermeye devam eder.
@@ -48825,7 +48822,7 @@ Next / previous section of a dedicated editor
 = Özel düzenleyicinin sonraki / önceki bölümü
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= Kapaklar, S.P.E.C.I.A.L. ve taşınan her sade eşyanın sayısı değiştirilebilir; modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar yalnızca gösterilir. Eşya sayıları ve S.P.E.C.I.A.L.
+= Kapaklar, S.P.E.C.I.A.L. ve taşınan her sade eşyanın sayısı değiştirilebilir; modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar yalnızca gösterilir.
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = Kapaklar ve S.P.E.C.I.A.L. değiştirilebilir. Eşyalar burada değiştirilemez.

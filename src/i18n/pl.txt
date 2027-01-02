@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = Ukończenie kampanii odblokowuje kolejne w menu.
 
-Unlock everything in this list
-= Odblokuj wszystko z tej listy
-
 As if you had found the token of each.
 = Tak, jakby znaleziono żeton każdego z nich.
 
@@ -48656,7 +48653,7 @@ The rank of each perk the character has. A perk with several ranks can be raised
 = Ranga każdego profitu postaci. Profit z kilkoma rangami można podnieść do najwyższej.
 
 Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked.
-= Zwykłe profity, których postać jeszcze nie ma. Wybierz „Add” i zapisz; profit dołączy do postaci z rangą 1. Wymagania poziomu i S.P.E.C.I.A.L.
+= Zwykłe profity, których postać jeszcze nie ma. Wybierz „Add” i zapisz; profit dołączy do postaci z rangą 1. Wymagania poziomu i S.P.E.C.I.A.L. nie są sprawdzane.
 
 Command block output
 = Komunikaty bloków poleceń
@@ -48825,7 +48822,7 @@ Next / previous section of a dedicated editor
 = Następna / poprzednia sekcja dedykowanego edytora
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= Można zmienić kapsle, S.P.E.C.I.A.L. i liczbę każdego zwykłego noszonego przedmiotu; przedmioty z modyfikacjami, stanem lub własną nazwą, klucze i holotaśmy są tylko wyświetlane. Liczby przedmiotów i S.P.E.C.I.A.L.
+= Można zmienić kapsle, S.P.E.C.I.A.L. i liczbę każdego zwykłego noszonego przedmiotu; przedmioty z modyfikacjami, stanem lub własną nazwą, klucze i holotaśmy są tylko wyświetlane.
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = Można zmienić kapsle i S.P.E.C.I.A.L.. Przedmiotów nie można tu zmienić.

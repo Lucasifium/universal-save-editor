@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = Finire una campagna sblocca le successive nel menu.
 
-Unlock everything in this list
-= Sblocca tutto in questo elenco
-
 As if you had found the token of each.
 = Come se avessi trovato il gettone di ognuno.
 
@@ -48825,7 +48822,7 @@ Next / previous section of a dedicated editor
 = Sezione successiva / precedente dell'editor dedicato
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= Si possono modificare i tappi, lo S.P.E.C.I.A.L. e il numero di ogni oggetto semplice trasportato; gli oggetti con modifiche, condizione o un nome proprio, le chiavi e gli olonastri sono solo mostrati. Quantità degli oggetti e S.P.E.C.I.A.L.
+= Si possono modificare i tappi, lo S.P.E.C.I.A.L. e il numero di ogni oggetto semplice trasportato; gli oggetti con modifiche, condizione o un nome proprio, le chiavi e gli olonastri sono solo mostrati.
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = Si possono modificare tappi e S.P.E.C.I.A.L.. Gli oggetti non si possono modificare qui.

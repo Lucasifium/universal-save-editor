@@ -105,7 +105,7 @@ fn unlocks(ui: &mut Ui, cx: &mut GameCtx) {
             .iter()
             .map(|n| (n.clone(), cx.get(&join(&base, n)) == Some(&Value::Bool(true)), cx.modified(&join(&base, n))))
             .collect();
-        if quick_action(ui, tr("Unlock everything in this list"), tr("As if you had found the token of each."), ticks.iter().any(|t| !t.1), tr("Everything is unlocked already.")) {
+        if quick_action(ui, tr("Unlock all in this list"), tr("As if you had found the token of each."), ticks.iter().any(|t| !t.1), tr("Everything is unlocked already.")) {
             for t in ticks.iter().filter(|t| !t.1) {
                 cx.set(&join(&base, &t.0), true.into());
             }

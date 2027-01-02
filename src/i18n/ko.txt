@@ -5722,9 +5722,6 @@ From -1 (they attack on sight) to 1 (friends).
 Finishing a campaign opens the next ones in the menu.
 = 캠페인을 끝내면 메뉴에서 다음 캠페인이 열립니다.
 
-Unlock everything in this list
-= 이 목록 모두 해금
-
 As if you had found the token of each.
 = 각각의 토큰을 찾은 것과 같습니다.
 
@@ -48656,7 +48653,7 @@ The rank of each perk the character has. A perk with several ranks can be raised
 = 캐릭터가 가진 각 퍽의 등급입니다. 등급이 여러 개인 퍽은 최고 등급까지 올릴 수 있습니다.
 
 Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked.
-= 캐릭터가 아직 갖지 않은 일반 퍽입니다. 'Add'를 고르고 저장하면 퍽이 1등급으로 추가됩니다. 레벨과 S.P.E.C.I.A.L.
+= 캐릭터가 아직 갖지 않은 일반 퍽입니다. 'Add'를 고르고 저장하면 퍽이 1등급으로 추가됩니다. 레벨과 S.P.E.C.I.A.L. 조건은 확인하지 않습니다.
 
 Command block output
 = 명령 블록 출력
@@ -48825,7 +48822,7 @@ Next / previous section of a dedicated editor
 = 전용 편집기의 다음 / 이전 섹션
 
 Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.
-= 캡, S.P.E.C.I.A.L., 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다. 아이템 개수와 S.P.E.C.I.A.L.
+= 캡, S.P.E.C.I.A.L., 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다.
 
 Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.
 = 캡과 S.P.E.C.I.A.L.을 바꿀 수 있습니다. 아이템은 여기서 바꿀 수 없습니다.
