@@ -1,6 +1,6 @@
 name = "Shadow Warrior 2"
 tab = "Lo Wang"
-accent = [214, 60, 48]
+color = "coral"
 kind = "RoadHog engine save"
 markers = ["/PlayerTemplate/Stats/Money", "/PlayerTemplate/Stats/Level"]
 subtitle = "Level, money, ammunition and skill levels."

@@ -1,6 +1,6 @@
 name = "FlatOut"
 tab = "Player"
-accent = [170, 90, 50]
+color = "coral"
 kind = "FlatOut save"
 markers = ["/Player/Money"]
 subtitle = "Money."

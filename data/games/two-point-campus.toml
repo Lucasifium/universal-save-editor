@@ -1,6 +1,6 @@
 name = "Two Point Campus"
 tab = "Campus"
-accent = [230, 120, 60]
+color = "copper"
 kind = "Two Point Campus save"
 markers = ["/Balance", "/UniversityLevel/Level"]
 subtitle = "Money, loans, salaries, and the energy and happiness of everyone on campus."

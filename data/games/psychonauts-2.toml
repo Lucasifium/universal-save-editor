@@ -1,6 +1,6 @@
 name = "Psychonauts 2"
 tab = "Raz"
-accent = [150, 90, 200]
+color = "violet"
 kind = "Psychonauts 2 save"
 markers = ["/Raz/Psitanium"]
 subtitle = "Your wallet decides how much Psitanium fits: 100 at first, then 1,000 and 5,000."

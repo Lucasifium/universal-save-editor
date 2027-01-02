@@ -1,6 +1,6 @@
 name = "Heroes of Annihilated Empires"
 tab = "Hero"
-accent = [120, 150, 90]
+color = "leaf"
 kind = "XML"
 markers = ["/cvi_PlayerData/Aka/cvi_SinglePlayerData/Heri/SinglePlayerData_CampaignHeroInfo"]
 subtitle = "The hero's gold, level, experience, health, mana and speed at the start of each campaign mission."

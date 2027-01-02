@@ -1,6 +1,6 @@
 name = "Alwa's Awakening"
 tab = "Zoe"
-accent = [90, 160, 150]
+color = "teal"
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/blueOrbs", "/bubble", "/orbLevelCount"]
 subtitle = "Health, keys, orbs and magic."

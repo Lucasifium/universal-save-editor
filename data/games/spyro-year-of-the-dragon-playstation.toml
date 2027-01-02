@@ -1,6 +1,6 @@
 name = "Spyro: Year of the Dragon (PlayStation)"
 tab = "Levels"
-accent = [170, 90, 170]
+color = "orchid"
 kind = "Spyro: Year of the Dragon save"
 markers = ["/Info/Slots in use"]
 subtitle = "The gems and dragon eggs of every level and open levels in each save slot."

@@ -1,6 +1,6 @@
 name = "Nancy Drew: Shadow at the Water's Edge"
 tab = "Puzzles"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Shadow at the Water's Edge"]
 subtitle = "Which puzzles are solved."

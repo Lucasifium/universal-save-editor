@@ -1,6 +1,6 @@
 name = "Hard Reset Redux"
 tab = "Major O'Neil"
-accent = [190, 70, 40]
+color = "coral"
 kind = "Hard Reset save"
 markers = ["/PlayerTemplate/Stats"]
 subtitle = "Level, experience, skill points, health and shield."

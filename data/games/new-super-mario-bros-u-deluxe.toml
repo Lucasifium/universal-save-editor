@@ -1,6 +1,6 @@
 name = "New Super Mario Bros. U Deluxe"
 tab = "Mario"
-accent = [70, 170, 90]
+color = "leaf"
 kind = "New Super Mario Bros. U Deluxe save"
 markers = []
 subtitle = "Lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included."

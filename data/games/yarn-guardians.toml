@@ -1,6 +1,6 @@
 name = "Yarn Guardians"
 tab = "Team"
-accent = [210, 110, 160]
+color = "orchid"
 kind = "Godot binary save (store_var)"
 markers = ["/inventory/cookies", "/players/cat1_health"]
 subtitle = "Cookies, fish and the cats' health."

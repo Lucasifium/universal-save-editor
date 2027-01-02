@@ -1,6 +1,6 @@
 name = "Civilization IV: Beyond the Sword"
 tab = "Empire"
-accent = [70, 120, 170]
+color = "blue"
 kind = "Civilization IV save"
 markers = ["/Player/Gold", "/Player/Leader"]
 subtitle = "The first player's gold (in a single-player game, yours)."

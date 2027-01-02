@@ -1,6 +1,6 @@
 name = "Muse Dash"
 tab = "Player"
-accent = [230, 90, 160]
+color = "orchid"
 kind = "Muse Dash save"
 markers = ["/Player/Experience"]
 subtitle = "Experience and the pieces won for every character and elfin."

@@ -1,6 +1,6 @@
 name = "Hammerwatch"
 tab = "Players"
-accent = [200, 90, 60]
+color = "coral"
 kind = "Hammerwatch save"
 markers = ["/Players", "/Game/Difficulty"]
 subtitle = "Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers."

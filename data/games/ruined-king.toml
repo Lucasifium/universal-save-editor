@@ -1,6 +1,6 @@
 name = "Ruined King: A League of Legends Story"
 tab = "Party"
-accent = [40, 130, 130]
+color = "teal"
 kind = "Ruined King save"
 markers = ["/Party/Gold"]
 subtitle = "Gold, shadow coins, materials, consumables and fish."

@@ -1,6 +1,6 @@
 name = "Steel Rats"
 tab = "Bikers"
-accent = [200, 80, 40]
+color = "coral"
 kind = "Unreal Engine save (SteelRatsSaveGame)"
 markers = ["/Junk", "/CharacterSaveGameData/bUnlocked"]
 subtitle = "Junk and riders."

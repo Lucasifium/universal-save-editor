@@ -1,6 +1,6 @@
 name = "Collapse: The Rage"
 tab = "Rodan"
-accent = [150, 70, 60]
+color = "coral"
 kind = "Collapse: The Rage save"
 markers = ["/Save/Level", "/Player/Health"]
 subtitle = "Health and ammo."

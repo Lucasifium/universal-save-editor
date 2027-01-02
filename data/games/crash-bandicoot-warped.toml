@@ -1,6 +1,6 @@
 name = "Crash Bandicoot: Warped"
 tab = "Crash"
-accent = [240, 120, 40]
+color = "copper"
 kind = "Crash Bandicoot: Warped save"
 markers = []
 subtitle = "Lives, the super powers and the crystals of each slot."

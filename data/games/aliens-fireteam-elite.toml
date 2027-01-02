@@ -1,6 +1,6 @@
 name = "Aliens: Fireteam Elite"
 tab = "Marine"
-accent = [210, 120, 40]
+color = "copper"
 markers = ["/DocLevel/LevelInstance/Level", "/CharacterInventory/CharacterKits", "/PromotionRank"]
 subtitle = "Account level and experience, rank, difficulty, money, and the level and experience of every class and weapon."
 place = 'char.sav from %LOCALAPPDATA%\Endeavor\Saved\SaveGames.'

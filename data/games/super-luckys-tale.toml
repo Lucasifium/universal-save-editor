@@ -1,6 +1,6 @@
 name = "Super Lucky's Tale"
 tab = "Lucky"
-accent = [240, 140, 50]
+color = "copper"
 kind = "Super Lucky's Tale save"
 markers = ["/Coins", "/Lives"]
 subtitle = "Coins, lives and points."

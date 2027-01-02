@@ -1,6 +1,6 @@
 name = "Tormented Souls"
 tab = "Caroline"
-accent = [140, 70, 70]
+color = "rose"
 markers = ["/grabbedItemsDict", "/saveLocationName", "/medicalKitsFounded"]
 subtitle = "Items carried and run statistics."
 place = "savefileA, savefileB and savefileC from the game's Saves folder."

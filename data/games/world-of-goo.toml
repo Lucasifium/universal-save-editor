@@ -1,6 +1,6 @@
 name = "World of Goo"
 tab = "Levels"
-accent = [120, 170, 60]
+color = "leaf"
 markers = ["/Values/profile_0/Levels", "/Values/mrpp"]
 subtitle = "The most goo balls, fewest moves and best time of every level you have finished."
 place = 'pers3.dat from %LOCALAPPDATA%\2DBoy\WorldOfGoo.'

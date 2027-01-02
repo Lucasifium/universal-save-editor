@@ -1,6 +1,6 @@
 name = "Ground Control: Dark Conspiracy"
 tab = "Squads"
-accent = [120, 90, 150]
+color = "violet"
 kind = "Ground Control: Dark Conspiracy save"
 markers = ["/Squads"]
 subtitle = "The experience each squad got in its last mission."

@@ -1,6 +1,6 @@
 name = "Spider-Man: Friend or Foe"
 tab = "Progress"
-accent = [210, 50, 50]
+color = "coral"
 kind = "Spider-Man: Friend or Foe save"
 markers = ["/Progress/Tech tokens"]
 subtitle = "Tech tokens and sidekick upgrades."

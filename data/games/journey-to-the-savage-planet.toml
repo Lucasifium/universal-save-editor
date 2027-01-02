@@ -1,6 +1,6 @@
 name = "Journey to the Savage Planet"
 tab = "Stash"
-accent = [240, 150, 40]
+color = "copper"
 kind = "Unreal Engine save (TowersPlayerSaveGame)"
 markers = ["/SaveGameData/LootStashInventoryItems"]
 subtitle = "The resources in the stash and the items in the bag."

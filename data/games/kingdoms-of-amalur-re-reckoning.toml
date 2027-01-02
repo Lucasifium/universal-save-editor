@@ -1,6 +1,6 @@
 name = "Kingdoms of Amalur: Re-Reckoning"
 tab = "Hero"
-accent = [70, 130, 200]
+color = "blue"
 kind = "Kingdoms of Amalur: Re-Reckoning save"
 markers = ["/Hero/Backpack slots"]
 subtitle = "Inventory slots, skills, gear levels, durability, potions, repair kits, lockpicks, and materials."

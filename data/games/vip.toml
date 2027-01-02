@@ -1,6 +1,6 @@
 name = "V.I.P."
 tab = "Score"
-accent = [220, 90, 140]
+color = "rose"
 kind = "V.I.P. save"
 markers = ["/Score/Score"]
 subtitle = "The score."

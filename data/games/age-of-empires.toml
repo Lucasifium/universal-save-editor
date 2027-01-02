@@ -1,6 +1,6 @@
 name = "Age of Empires"
 tab = "Players"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Age of Empires save"
 markers = ["/Players"]
 subtitle = "Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome."

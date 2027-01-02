@@ -1,6 +1,6 @@
 name = "Xenonauts 2"
 tab = "Organisation"
-accent = [60, 130, 150]
+color = "sky"
 kind = "Xenonauts 2 save"
 markers = ["/Funds", "/Soldiers"]
 subtitle = "The funds, the operation points, what each region thinks of you and the six stats of every soldier."

@@ -1,6 +1,6 @@
 name = "Stronghold"
 tab = "Players"
-accent = [120, 96, 64]
+color = "brass"
 kind = "Stronghold save"
 markers = ["/Players", "/Stockpile"]
 subtitle = "Gold, popularity, taxes and rations of every castle, and the goods it stores."

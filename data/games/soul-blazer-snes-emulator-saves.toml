@@ -1,6 +1,6 @@
 name = "Soul Blazer (SNES, emulator saves)"
 tab = "Hero"
-accent = [170, 110, 40]
+color = "copper"
 kind = "Soul Blazer save"
 markers = ["/Info/Slots in use"]
 subtitle = "Gems and HP."

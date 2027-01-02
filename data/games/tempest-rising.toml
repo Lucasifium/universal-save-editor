@@ -1,6 +1,6 @@
 name = "Tempest Rising"
 tab = "Campaign"
-accent = [210, 60, 40]
+color = "coral"
 kind = "Unreal Engine save (TedSavedGameProfileInfo)"
 markers = ["/LatestProgressSnapshot/Campaigns/0/Maps"]
 subtitle = "Campaign missions, doctrine resets, and equipment resets."

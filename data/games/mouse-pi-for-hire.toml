@@ -1,6 +1,5 @@
 name = "Mouse: P.I. For Hire"
 tab = "Jack Pepper"
-accent = [120, 120, 120]
 kind = "Mouse: P.I. For Hire save"
 markers = ["/Player/inventory/ownedCash", "/Player/health"]
 subtitle = "Health, armor, cash, weapon upgrades and ammo."

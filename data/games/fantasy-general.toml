@@ -1,6 +1,6 @@
 name = "Fantasy General"
 tab = "Units"
-accent = [130, 110, 70]
+color = "brass"
 kind = "Fantasy General save"
 markers = ["/Units"]
 subtitle = "The experience of every unit."

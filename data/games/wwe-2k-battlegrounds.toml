@@ -1,6 +1,6 @@
 name = "WWE 2K Battlegrounds"
 tab = "Roster"
-accent = [210, 60, 60]
+color = "coral"
 kind = "Unreal Engine save (WWESaveGame)"
 markers = ["/Data/OnlineData/UnlockedCharacters", "/Data/OfflineData/UnlockedOfflineCharacters"]
 subtitle = "Whether the campaign is unlocked for each wrestler the save lists."

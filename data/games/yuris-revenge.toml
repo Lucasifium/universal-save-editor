@@ -1,6 +1,6 @@
 name = "Command & Conquer: Yuri's Revenge"
 tab = "Sides"
-accent = [130, 70, 160]
+color = "violet"
 kind = "Yuri's Revenge save"
 markers = ["/Your side/Credits"]
 subtitle = "Credits of every side."

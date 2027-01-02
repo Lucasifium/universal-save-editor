@@ -1,6 +1,6 @@
 name = "Another Crab's Treasure"
 tab = "Kril"
-accent = [230, 90, 70]
+color = "coral"
 markers = ["/inventoryData/wallet/clips", "/inventoryData/inventory"]
 subtitle = "Currencies, upgrades, stats, items, stowaways, techniques, and costumes."
 place = '*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure.'

@@ -1,6 +1,6 @@
 name = "Treasure Planet: Battle at Procyon"
 tab = "Campaign"
-accent = [60, 130, 160]
+color = "sky"
 kind = "Treasure Planet: Battle at Procyon save"
 markers = ["/Victory points"]
 subtitle = "The campaign's victory points, which pay for your fleet."

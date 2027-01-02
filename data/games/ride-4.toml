@@ -1,6 +1,6 @@
 name = "RIDE 4"
 tab = "Rider"
-accent = [60, 120, 220]
+color = "blue"
 kind = "Unreal Engine save (SavePlayerProfile_BP_C)"
 markers = ["/PlayerProfile/PlayerProgress/SavedRewardData/PlayerCredits", "/PlayerProfile/PlayerProgress/SavedRewardData/PlayerExp"]
 subtitle = "Credits, experience and manufacturer affinity."

@@ -1,6 +1,6 @@
 name = "Rally Mechanic Simulator"
 tab = "Workshop"
-accent = [190, 80, 40]
+color = "coral"
 kind = "Odin Serializer data"
 markers = ["/**/?FamePoints/Money", "/**/?FamePoints/FamePoints"]
 subtitle = "Money, level, experience and fame."

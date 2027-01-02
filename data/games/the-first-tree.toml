@@ -1,6 +1,6 @@
 name = "The First Tree"
 tab = "Fox"
-accent = [220, 120, 60]
+color = "copper"
 kind = "Easy Save 2 file"
 markers = ["/StarCollectibles", "/StoryObjectsAchievement"]
 subtitle = "Stars and jump height."

@@ -1,6 +1,6 @@
 name = "Dungeon Keeper"
 tab = "Dungeon"
-accent = [130, 60, 40]
+color = "coral"
 kind = "Dungeon Keeper save"
 markers = []
 subtitle = "Your gold, and the rooms, spells, traps and doors you can use in this level."

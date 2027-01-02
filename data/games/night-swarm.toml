@@ -1,6 +1,6 @@
 name = "Night Swarm"
 tab = "Castle"
-accent = [140, 50, 80]
+color = "rose"
 kind = ".NET BinaryFormatter (Dictionary)"
 markers = ["/PurpleEssence", "/EchoesOfGrandeur", "/completed_run_count"]
 subtitle = "Currencies and rune levels."

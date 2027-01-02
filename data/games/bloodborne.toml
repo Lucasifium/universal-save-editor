@@ -1,6 +1,6 @@
 name = "Bloodborne (PS4, decrypted saves)"
 tab = "Hunter"
-accent = [140, 40, 50]
+color = "rose"
 kind = "Bloodborne save"
 markers = ["/Hunter/Blood Echoes", "/Attributes/Arcane"]
 subtitle = "Echoes, attributes, weapon levels, items and materials."

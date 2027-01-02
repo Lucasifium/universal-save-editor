@@ -1,6 +1,6 @@
 name = "Dead Space 2"
 tab = "Isaac"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Dead Space 2 save"
 markers = ["/Player/Credits", "/Player/Power nodes"]
 subtitle = "Your credits, power nodes, health, stasis and air, and the quantity of every item in the inventory by slot."

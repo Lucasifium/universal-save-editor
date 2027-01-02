@@ -1,6 +1,6 @@
 name = "F-Zero: Maximum Velocity"
 tab = "Grand Prix"
-accent = [60, 120, 210]
+color = "blue"
 kind = "F-Zero: Maximum Velocity save"
 markers = []
 subtitle = "Machines, classes, cleared circuits and options."

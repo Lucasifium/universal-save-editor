@@ -1,6 +1,6 @@
 name = "Yooka-Laylee"
 tab = "Player"
-accent = [90, 190, 90]
+color = "leaf"
 markers = ["/player/unspentPagies", "/player/paidTrowza"]
 subtitle = "Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals."
 place = 'slot0.dat (1, 2) from AppData\LocalLow\Playtonic Ltd\Yooka-Laylee.'

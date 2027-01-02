@@ -1,6 +1,6 @@
 name = "Bus Simulator 16"
 tab = "Company"
-accent = [200, 150, 40]
+color = "brass"
 kind = "Bus Simulator 16 save"
 markers = ["/Company/Money", "/Company/Buses"]
 subtitle = "The company's money."

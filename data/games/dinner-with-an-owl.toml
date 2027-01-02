@@ -1,6 +1,6 @@
 name = "Dinner With an Owl"
 tab = "Story"
-accent = [130, 90, 60]
+color = "copper"
 kind = "Dinner With an Owl save"
 markers = ["/Story/Day"]
 subtitle = "The day, the restarts and what has happened today."

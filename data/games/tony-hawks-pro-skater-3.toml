@@ -1,6 +1,6 @@
 name = "Tony Hawk's Pro Skater 3"
 tab = "Skaters"
-accent = [60, 110, 200]
+color = "blue"
 kind = "Tony Hawk's Pro Skater 3 save"
 markers = []
 subtitle = "The nine stats and stat points of every skater, hidden ones included."

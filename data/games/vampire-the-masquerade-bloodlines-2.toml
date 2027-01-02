@@ -1,6 +1,6 @@
 name = "Vampire: The Masquerade - Bloodlines 2"
 tab = "Phyre"
-accent = [170, 30, 50]
+color = "rose"
 kind = "Unreal Engine save (WrestlerSaveGameV2)"
 markers = ["/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerAbilityPoints.PI_PlayerAbilityPoints"]
 subtitle = "Ability points, experience, resonance and elixirs."

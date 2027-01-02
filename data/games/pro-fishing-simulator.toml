@@ -1,6 +1,6 @@
 name = "Pro Fishing Simulator"
 tab = "Career"
-accent = [60, 140, 120]
+color = "jade"
 kind = "YAML"
 markers = ["/money", "/star", "/playerEquipment", "/rigPresets"]
 subtitle = "The money for rods, boats and trips, and the stars."

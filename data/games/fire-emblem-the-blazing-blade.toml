@@ -1,6 +1,6 @@
 name = "Fire Emblem: The Blazing Blade"
 tab = "Army"
-accent = [60, 100, 190]
+color = "blue"
 kind = "Fire Emblem: The Blazing Blade save"
 markers = []
 subtitle = "Funds, characters, equipment and Merlinus's stock of each slot in use."

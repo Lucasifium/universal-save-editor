@@ -1,6 +1,6 @@
 name = "Probably Stolen: Cyberpunk Pawnshop Simulator"
 tab = "Shop"
-accent = [180, 80, 160]
+color = "orchid"
 kind = "Easy Save 3 data"
 markers = ["/playerStore/value/playerCash", "/playerStore/value/wildFavor"]
 subtitle = "Money and favor."

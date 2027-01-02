@@ -1,6 +1,6 @@
 name = "Two Torn Towers"
 tab = "Hero"
-accent = [150, 120, 80]
+color = "brass"
 kind = "INI / config"
 markers = ["/money:i", "/select_hero:t", "/total_coins_on_location:i"]
 subtitle = "Gold, crystals and skill levels of the current game."

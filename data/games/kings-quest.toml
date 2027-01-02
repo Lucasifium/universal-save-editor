@@ -1,6 +1,6 @@
 name = "King's Quest"
 tab = "Graham"
-accent = [70, 150, 90]
+color = "leaf"
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=KQ1"]
 subtitle = "Score and everything King Graham carries."

@@ -1,6 +1,6 @@
 name = "Stacklands"
 tab = "Run"
-accent = [90, 170, 90]
+color = "leaf"
 markers = ["/LastPlayedRound/CurrentMonth", "/FoundCardIds"]
 subtitle = "The current run's moon, quests and difficulty options, and the run counters."
 place = 'save_0.sav from AppData\LocalLow\sokpop\Stacklands.'

@@ -1,6 +1,6 @@
 name = "Megabonk: stats"
 tab = "Statistics"
-accent = [120, 190, 70]
+color = "leaf"
 markers = ["/stats/silverEarned/value", "/enemyLogs", "/times"]
 subtitle = "The totals over all runs."
 place = 'stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir.'

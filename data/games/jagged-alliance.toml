@@ -1,6 +1,6 @@
 name = "Jagged Alliance"
 tab = "Mercenaries"
-accent = [150, 130, 70]
+color = "brass"
 kind = "Jagged Alliance save"
 markers = ["/Mercenaries"]
 subtitle = "Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in."

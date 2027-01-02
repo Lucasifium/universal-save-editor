@@ -1,6 +1,6 @@
 name = "Tomodachi Life: Living the Dream (Switch)"
 tab = "Island"
-accent = [240, 160, 60]
+color = "copper"
 kind = "Tomodachi Life: Living the Dream save"
 markers = ["/Info/File"]
 subtitle = "Money, every food and treasure, and each Mii's level progress, bond, fullness and personality."

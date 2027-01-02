@@ -1,6 +1,6 @@
 name = "République"
 tab = "Hope"
-accent = [180, 70, 80]
+color = "rose"
 kind = "République save"
 markers = ["/Currency", "/Hacker level"]
 subtitle = "The money Hope can spend."

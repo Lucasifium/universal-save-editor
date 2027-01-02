@@ -1,6 +1,6 @@
 name = "NBA Street Vol. 2 (PlayStation 2)"
 tab = "Street"
-accent = [190, 90, 40]
+color = "coral"
 kind = "NBA Street Vol. 2 save"
 markers = ["/General/Reward points"]
 subtitle = "Reward points."

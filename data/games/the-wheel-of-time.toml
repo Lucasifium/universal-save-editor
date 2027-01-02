@@ -1,6 +1,6 @@
 name = "The Wheel of Time"
 tab = "Player"
-accent = [150, 120, 50]
+color = "brass"
 kind = "The Wheel of Time save"
 markers = ["/Save/Level"]
 subtitle = "Health and items."

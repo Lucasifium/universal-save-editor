@@ -1,6 +1,6 @@
 name = "9 Kings"
 tab = "Kings"
-accent = [196, 150, 60]
+color = "brass"
 markers = ["/KingSettingsDictionary/SerializedValue/KingOfNothing/TotalXP", "/GameStatistics/SerializedValue/PlayedGames"]
 subtitle = "The experience of every king, which kings and challenges are unlocked, and the extra game modes."
 place = '9KingsSettings.json from AppData\LocalLow\SadSocket\9Kings.'

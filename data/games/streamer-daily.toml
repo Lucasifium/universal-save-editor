@@ -1,6 +1,6 @@
 name = "Streamer Daily"
 tab = "Streamer"
-accent = [150, 90, 200]
+color = "violet"
 kind = "XML"
 markers = ["/KarakterS/Para", "/KarakterS/BitCoin", "/KarakterS/YetenekPuani"]
 subtitle = "Money, Bitcoin, followers, level, skill points, needs and the loan."

@@ -1,6 +1,6 @@
 name = "DYSMANTLE"
 tab = "Survivor"
-accent = [120, 160, 90]
+color = "leaf"
 kind = "XML"
 markers = ["/root/array/=?@id=PLAYER_STATE/node/=?@id=material_storage", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_skills_to_pick/@value"]
 subtitle = "Level, experience, skills to pick and every material in storage."

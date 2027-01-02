@@ -1,6 +1,6 @@
 name = "Albacete Warrior"
 tab = "Player"
-accent = [170, 80, 60]
+color = "coral"
 kind = ".NET BinaryFormatter (GameData)"
 markers = ["/data_playerScore", "/data_playerHealth", "/data_MostAdvancedLevelUnlocked"]
 subtitle = "Health, shields, healing items and score."

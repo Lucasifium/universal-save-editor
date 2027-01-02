@@ -1,6 +1,6 @@
 name = "ICARUS"
 tab = "Characters"
-accent = [230, 130, 50]
+color = "copper"
 markers = ["/Characters.json/0/CharacterName", "/Characters.json/0/XP"]
 subtitle = "Experience, experience debt, dead and abandoned."
 place = 'Characters.json from %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>.'

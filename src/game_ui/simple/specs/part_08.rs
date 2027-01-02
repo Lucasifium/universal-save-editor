@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub(super) const FANTASIAN: Spec = Spec {
     name: "FANTASIAN Neo Dimension",
     tab: "Party",
-    accent: (90, 140, 200),
+    color: "blue",
     kind: None,
     markers: &["/GameSystemInfo/_money", "/PlayerStatus/_items", "/Inventory/itemTable/valueList"],
     subtitle: tx("Money, experience, skill points, HP, MP, and items."),
@@ -45,7 +45,7 @@ pub(super) const FANTASIAN: Spec = Spec {
 pub(super) const DONT_STARVE: Spec = Spec {
     name: "Don't Starve",
     tab: "Survivor",
-    accent: (200, 150, 70),
+    color: "brass",
     kind: Some("Lua table"),
     markers: &["/playerinfo/data/sanity/current", "/map/persistdata/clock/numcycles"],
     subtitle: tx("Health, hunger, sanity, the inventory, backpack and chests, the recipes learned, the season and the day count."),
@@ -74,7 +74,7 @@ pub(super) const DONT_STARVE: Spec = Spec {
 pub(super) const MON_BAZOU: Spec = Spec {
     name: "Mon Bazou",
     tab: "Driver",
-    accent: (200, 90, 50),
+    color: "coral",
     kind: Some(".NET BinaryFormatter (PlayerData)"),
     markers: &["/intCash", "/Poutine"],
     subtitle: tx("Hunger, thirst, fatigue, and anxiety."),
@@ -112,7 +112,7 @@ pub(super) const MON_BAZOU: Spec = Spec {
 pub(super) const MON_BAZOU_VEHICLES: Spec = Spec {
     name: "Mon Bazou: vehicles",
     tab: "Vehicles",
-    accent: (200, 90, 50),
+    color: "coral",
     kind: Some(".NET BinaryFormatter"),
     markers: &["/0/TotalKM", "/0/FuelLevel", "/0/InteriorLightMode"],
     subtitle: tx("Vehicle fuel."),
@@ -138,7 +138,7 @@ pub(super) const MON_BAZOU_VEHICLES: Spec = Spec {
 pub(super) const DEAD_ISLAND: Spec = Spec {
     name: "Dead Island",
     tab: "Survivor",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: None,
     markers: &["/Money", "/Melee weapons", "/Crafting parts"],
     subtitle: tx("Money, and the weapons, crafting parts and supplies you carry or keep in storage."),
@@ -160,7 +160,7 @@ pub(super) const DEAD_ISLAND: Spec = Spec {
 pub(super) const KIDICARUS: Spec = Spec {
     name: "Kid Icarus: Uprising",
     tab: "Icarus",
-    accent: (240, 200, 70),
+    color: "brass",
     kind: Some(crate::fmt::nintendo::KI_KIND),
     markers: &["/Hearts/Hearts"],
     subtitle: tx("Hearts, the hearts offered to Palutena and Viridi, and the play statistics."),
@@ -205,7 +205,7 @@ pub(super) const KIDICARUS: Spec = Spec {
 pub(super) const TKC: Spec = Spec {
     name: "Team Kirby Clash Deluxe",
     tab: "Clash",
-    accent: (240, 110, 170),
+    color: "orchid",
     kind: Some(crate::fmt::nintendo::TKC_KIND),
     markers: &["/Resources/Apple gems"],
     subtitle: tx("Apple gems, the four kinds of shards and the profile's counters."),
@@ -244,7 +244,7 @@ pub(super) const TKC: Spec = Spec {
 pub(super) const POLICE_SIM: Spec = Spec {
     name: "Police Simulator: Patrol Officers",
     tab: "Career",
-    accent: (60, 110, 200),
+    color: "blue",
     kind: Some("Unreal Engine save (PsSaveGame)"),
     markers: &["/CareerData/DistrictsProgress", "/StatisticalData/PlaytimeSeconds"],
     subtitle: tx("Play time, shifts, and each district's experience and duty stars."),
@@ -263,7 +263,7 @@ pub(super) const POLICE_SIM: Spec = Spec {
 pub(super) const MAD_MAX: Spec = Spec {
     name: "Mad Max",
     tab: "Road warrior",
-    accent: (200, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/Mad Max scrap"],
     subtitle: tx("Scrap."),
@@ -280,7 +280,7 @@ pub(super) const MAD_MAX: Spec = Spec {
 pub(super) const MANEATER: Spec = Spec {
     name: "Maneater",
     tab: "Shark",
-    accent: (40, 140, 190),
+    color: "sky",
     kind: Some("Unreal Engine save (ME_SaveGameObject)"),
     markers: &["/PlayerLevel"],
     subtitle: tx("Shark level, play time and story progress."),
@@ -297,7 +297,7 @@ pub(super) const MANEATER: Spec = Spec {
 pub(super) const COOKIE_CLICKER: Spec = Spec {
     name: "Cookie Clicker",
     tab: "Bakery",
-    accent: (200, 140, 70),
+    color: "copper",
     kind: None,
     markers: &["/Cookie Clicker/cookies"],
     subtitle: tx("Cookies in the bank and baked, counters, ascensions and the number of every building."),
@@ -359,7 +359,7 @@ pub(super) const COOKIE_CLICKER: Spec = Spec {
 pub(super) const FF12: Spec = Spec {
     name: "Final Fantasy XII The Zodiac Age",
     tab: "Party",
-    accent: (190, 150, 90),
+    color: "brass",
     kind: Some(crate::fmt::ff12::KIND),
     markers: &["/Party/Gil"],
     subtitle: tx("Gil, clan points, character levels, experience, stats, jobs, licenses, gambits, equipment, items, and magic."),
@@ -423,7 +423,7 @@ pub(super) const FF12: Spec = Spec {
 pub(super) const ACNH_RESIDENT: Spec = Spec {
     name: "Animal Crossing: New Horizons",
     tab: "Resident",
-    accent: (90, 170, 120),
+    color: "jade",
     kind: Some(crate::fmt::acnh::RESIDENT),
     markers: &["/Resident/Name"],
     subtitle: tx("One resident's Bells, Nook Miles, pockets, storage, recipes and reactions."),
@@ -459,7 +459,7 @@ pub(super) const ACNH_RESIDENT: Spec = Spec {
 pub(super) const ACNH_ISLAND: Spec = Spec {
     name: "Animal Crossing: New Horizons",
     tab: "Island",
-    accent: (90, 170, 120),
+    color: "jade",
     kind: Some(crate::fmt::acnh::ISLAND),
     markers: &["/Island/Hemisphere"],
     subtitle: tx("The island, turnip prices, villagers and house loans."),
@@ -494,7 +494,7 @@ pub(super) const ACNH_ISLAND: Spec = Spec {
 pub(super) const ACNL: Spec = Spec {
     name: "Animal Crossing: New Leaf",
     tab: "Town",
-    accent: (90, 170, 120),
+    color: "jade",
     kind: Some(crate::fmt::acnl::KIND),
     markers: &["/Residents"],
     subtitle: tx("Each resident's Bells, medals and items, turnip prices and the villagers."),
@@ -569,7 +569,7 @@ const POKEMON_GC_TABLES: &[Table] = &[
 pub(super) const POKEMON_COLOSSEUM: Spec = Spec {
     name: "Pokémon Colosseum",
     tab: "Trainer",
-    accent: (120, 90, 170),
+    color: "violet",
     kind: Some(crate::fmt::pokemon_gc::COLOSSEUM),
     markers: &["/Trainer/Poké Coupons"],
     subtitle: tx("Money, the bag and every Pokémon in the party and the PC, from the newest save in the file."),
@@ -590,7 +590,7 @@ pub(super) const POKEMON_COLOSSEUM: Spec = Spec {
 pub(super) const POKEMON_XD: Spec = Spec {
     name: "Pokémon XD: Gale of Darkness",
     tab: "Trainer",
-    accent: (120, 90, 170),
+    color: "violet",
     kind: Some(crate::fmt::pokemon_gc::XD),
     markers: &["/Trainer/Poké Coupons"],
     subtitle: tx("Money, the bag, Battle CDs and every Pokémon in the party and the PC, from the newest save in the file."),
@@ -612,7 +612,7 @@ pub(super) const POKEMON_XD: Spec = Spec {
 pub(super) const FE9: Spec = Spec {
     name: "Fire Emblem: Path of Radiance",
     tab: "Army",
-    accent: (70, 110, 90),
+    color: "jade",
     kind: Some(crate::fmt::fe9::KIND),
     markers: &[],
     subtitle: tx("Funds, bonus experience, characters, equipment and the convoy of each slot."),
@@ -634,7 +634,7 @@ pub(super) const FE9: Spec = Spec {
 pub(super) const P3_PS2: Spec = Spec {
     name: "Persona 3 (PlayStation 2)",
     tab: "Protagonist",
-    accent: (40, 90, 170),
+    color: "blue",
     kind: Some(crate::fmt::p3ps2::KIND),
     markers: &[],
     subtitle: tx("Yen, level, Personas, items, and equipment."),
@@ -663,7 +663,7 @@ pub(super) const P3_PS2: Spec = Spec {
 pub(super) const FE_ENGAGE: Spec = Spec {
     name: "Fire Emblem Engage",
     tab: "Army",
-    accent: (60, 110, 200),
+    color: "blue",
     kind: Some(crate::fmt::fe_engage::KIND),
     markers: &["/Army/Bond fragments"],
     subtitle: tx("Money, classes, character levels, stats, equipment, skills, items, bonds, and supports."),
@@ -715,7 +715,7 @@ pub(super) const FE_ENGAGE: Spec = Spec {
 pub(super) const SMO: Spec = Spec {
     name: "Super Mario Odyssey",
     tab: "Mario",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::smo::KIND),
     markers: &["/Mario/Coins"],
     subtitle: tx("Coins, Power Moons by kingdom, outfits, hats, souvenirs and stickers."),
@@ -739,7 +739,7 @@ pub(super) const SMO: Spec = Spec {
 pub(super) const MDREAD: Spec = Spec {
     name: "Metroid Dread",
     tab: "Samus",
-    accent: (70, 120, 190),
+    color: "blue",
     kind: Some(crate::fmt::mdread::KIND),
     markers: &["/Samus/Maximum energy"],
     subtitle: tx("Energy, missiles, Power Bombs, suits, beams and abilities."),
@@ -760,7 +760,7 @@ pub(super) const MDREAD: Spec = Spec {
 pub(super) const SMBW: Spec = Spec {
     name: "Super Mario Bros. Wonder",
     tab: "Mario",
-    accent: (200, 80, 150),
+    color: "orchid",
     kind: Some(crate::fmt::smbw::KIND),
     markers: &["/Mario/Flower Coins"],
     subtitle: tx("Coins, Flower Coins and every player's lives."),
@@ -775,7 +775,7 @@ pub(super) const SMBW: Spec = Spec {
 pub(super) const KIRBY_LAND: Spec = Spec {
     name: "Kirby and the Forgotten Land",
     tab: "Kirby",
-    accent: (225, 110, 150),
+    color: "rose",
     kind: Some(crate::fmt::kirby::FORGOTTEN_LAND),
     markers: &["/Kirby/Star Coins"],
     subtitle: tx("File0, file1 or file2 from the Switch game: Star Coins, Rare Stones, Waddle Dees, Copy Abilities and figures."),
@@ -801,7 +801,7 @@ pub(super) const KIRBY_LAND: Spec = Spec {
 pub(super) const KIRBY_ALLIES: Spec = Spec {
     name: "Kirby Star Allies",
     tab: "Files",
-    accent: (225, 110, 150),
+    color: "rose",
     kind: Some(crate::fmt::kirby::STAR_ALLIES),
     markers: &["/Files"],
     subtitle: tx("Lives, Point Stars, stages and Dream Friends in each of the three files."),
@@ -830,7 +830,7 @@ pub(super) const KIRBY_ALLIES: Spec = Spec {
 pub(super) const MK8D: Spec = Spec {
     name: "Mario Kart 8 Deluxe",
     tab: "Records",
-    accent: (215, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::mk8d::KIND),
     markers: &["/Records/Coins"],
     subtitle: tx("Total coins, drifts and turbos."),
@@ -851,7 +851,7 @@ pub(super) const MK8D: Spec = Spec {
 pub(super) const DKCTF: Spec = Spec {
     name: "Donkey Kong Country: Tropical Freeze",
     tab: "Items",
-    accent: (80, 150, 200),
+    color: "blue",
     kind: Some(crate::fmt::dkctf::KIND),
     markers: &["/Items/Banana Coins"],
     subtitle: tx("Banana Coins, balloons and the items from Funky's shop."),
@@ -874,7 +874,7 @@ pub(super) const DKCTF: Spec = Spec {
 pub(super) const MHGU: Spec = Spec {
     name: "Monster Hunter Generations Ultimate",
     tab: "Hunters",
-    accent: (190, 140, 60),
+    color: "brass",
     kind: Some(crate::fmt::mhgu::KIND),
     markers: &["/Hunters"],
     subtitle: tx("System from the Switch game: zenny, Hunter Rank, points, the item box, talismans and Palicoes of every hunter."),

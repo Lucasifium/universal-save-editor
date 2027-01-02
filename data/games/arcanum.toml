@@ -1,6 +1,6 @@
 name = "Arcanum: Of Steamworks and Magick Obscura"
 tab = "Character"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Arcanum save"
 markers = ["/Character/Fate points"]
 subtitle = "Gold, experience, attributes and skills."

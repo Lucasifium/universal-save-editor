@@ -1,6 +1,6 @@
 name = "Atelier Rorona (PS Vita, PlayStation 4)"
 tab = "Cole"
-accent = [230, 150, 170]
+color = "rose"
 kind = "Atelier Rorona save"
 markers = ["/Resources/Cole"]
 subtitle = "Cole, and each character's experience and stats."

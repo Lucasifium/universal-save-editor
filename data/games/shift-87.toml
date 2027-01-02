@@ -1,6 +1,6 @@
 name = "Shift 87"
 tab = "Anomalies"
-accent = [90, 160, 110]
+color = "jade"
 markers = ["/data/value/seenAnomalieNames", "/data/value/hasCompletedGame"]
 subtitle = "The anomalies you have seen and whether the game is finished."
 place = 'Slot <n>.save from %USERPROFILE%\AppData\LocalLow\Pixelsplit\Shift87\saves.'

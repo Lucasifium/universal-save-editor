@@ -1,6 +1,6 @@
 name = "Rogue Legacy (manor)"
 tab = "Manor"
-accent = [120, 150, 200]
+color = "blue"
 kind = "Rogue Legacy manor"
 markers = ["/Manor/Health Up", "/Blueprints"]
 subtitle = "The level of every manor skill, up to what the manor allows."

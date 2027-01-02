@@ -1,6 +1,6 @@
 name = "Saints Row: Gat Out of Hell"
 tab = "Player"
-accent = [200, 60, 40]
+color = "coral"
 kind = "Saints Row: Gat Out of Hell save"
 markers = ["/Player/Cash (in cents)"]
 subtitle = "Your cash, kept in cents, and data clusters."

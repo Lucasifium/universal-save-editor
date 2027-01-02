@@ -1,6 +1,6 @@
 name = "Kingdom Come: Deliverance II"
 tab = "Henry"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Kingdom Come: Deliverance II save"
 markers = ["/Henry/Items carried"]
 subtitle = "Henry's groschen and everything he carries, by name and in groups."

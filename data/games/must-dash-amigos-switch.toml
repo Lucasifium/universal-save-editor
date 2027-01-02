@@ -1,6 +1,6 @@
 name = "Must Dash Amigos (Switch)"
 tab = "Garage"
-accent = [240, 170, 50]
+color = "brass"
 kind = ".NET BinaryFormatter (PlayerStoredData)"
 markers = ["/playerCurrency", "/pedroSkinsStatus"]
 subtitle = "Money and unlocked outfits."

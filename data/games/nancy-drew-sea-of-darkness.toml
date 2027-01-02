@@ -1,6 +1,6 @@
 name = "Nancy Drew: Sea of Darkness"
 tab = "Progress"
-accent = [110, 90, 160]
+color = "violet"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Sea of Darkness"]
 subtitle = "Your money, what your phone can do and the list of tasks."

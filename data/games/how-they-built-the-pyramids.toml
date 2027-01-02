@@ -1,6 +1,6 @@
 name = "How They Built the Pyramids"
 tab = "World"
-accent = [210, 170, 80]
+color = "brass"
 kind = "JSON"
 markers = ["/teamCoins", "/teamUpgrades", "/pyramidBits"]
 subtitle = "Team coins, and the coins, tools and experience of every player."

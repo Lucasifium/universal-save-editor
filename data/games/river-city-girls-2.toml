@@ -1,6 +1,6 @@
 name = "River City Girls 2"
 tab = "Fighters"
-accent = [240, 90, 140]
+color = "rose"
 kind = "JSON"
 markers = ["/Slots/0/m_allCharacterData/0/Money", "/m_lastActiveSlotindex"]
 subtitle = "Money and experience of all six fighters for each save slot, difficulty and New Game+."

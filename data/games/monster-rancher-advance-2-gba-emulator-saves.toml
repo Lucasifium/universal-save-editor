@@ -1,6 +1,6 @@
 name = "Monster Rancher Advance 2 (GBA, emulator saves)"
 tab = "Ranch"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Monster Rancher Advance 2 save"
 markers = ["/Gold", "/Monster/Fame"]
 subtitle = "Gold and your monster's stats and fame."

@@ -1,6 +1,6 @@
 name = "20 Minutes Till Dawn"
 tab = "Progress"
-accent = [170, 40, 70]
+color = "rose"
 kind = "JSON"
 markers = ["/runeUnlocks/unlocks", "/gunUnlocks/unlocks"]
 subtitle = "Souls and the darkness level unlocked."

@@ -1,6 +1,6 @@
 name = "The World Ends with You: Final Remix (Switch)"
 tab = "Team"
-accent = [230, 90, 40]
+color = "coral"
 kind = "The World Ends with You: Final Remix save"
 markers = ["/General/Yen"]
 subtitle = "Yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have."

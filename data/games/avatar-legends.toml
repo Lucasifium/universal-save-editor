@@ -1,6 +1,6 @@
 name = "Avatar Legends: The Fighting Game"
 tab = "Story"
-accent = [90, 150, 190]
+color = "blue"
 kind = "INI / config"
 markers = ["/SM_Coins", "/SM_Progress_Chapter"]
 subtitle = "Coins and the experience of every fighter in story mode."

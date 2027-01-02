@@ -1,6 +1,6 @@
 name = "Blackguards 2"
 tab = "Party"
-accent = [130, 60, 50]
+color = "coral"
 kind = ".NET BinaryFormatter stream"
 markers = ["/1/_party/_money/_amount", "/1/_territoryGame"]
 subtitle = "The money of the party."

@@ -1,6 +1,6 @@
 name = "Sacred"
 tab = "Hero"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Sacred hero"
 markers = ["/Attributes/Physical regeneration"]
 subtitle = "Health, attributes and skills."

@@ -1,6 +1,6 @@
 name = "Resident Evil 4 (2023)"
 tab = "Inventory"
-accent = [170, 60, 50]
+color = "coral"
 kind = "RE Engine save"
 markers = ["/**/PTAS", "/**/SpinelCount", "/**/InventorySaveDatas"]
 subtitle = "Pesetas, spinels, weapons, ammo, herbs, treasures, key items, and charms."

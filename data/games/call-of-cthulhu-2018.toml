@@ -1,6 +1,6 @@
 name = "Call of Cthulhu (2018)"
 tab = "Investigator"
-accent = [70, 120, 90]
+color = "jade"
 kind = "Call of Cthulhu save (2018)"
 markers = ["/Skills/Investigation", "/Skills/Occultism"]
 subtitle = "Edward Pierce's seven skills, in percent."

@@ -1,6 +1,6 @@
 name = "DuckTales: Remastered"
 tab = "Scrooge"
-accent = [230, 180, 50]
+color = "brass"
 kind = "DuckTales: Remastered save"
 markers = ["/Scrooge/Money"]
 subtitle = "Money."

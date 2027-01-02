@@ -1,6 +1,6 @@
 name = "Tactics Ogre: Reborn"
 tab = "Army"
-accent = [170, 140, 80]
+color = "brass"
 kind = "Tactics Ogre: Reborn save"
 markers = ["/Order/Goth"]
 subtitle = "Goth, union level, faction reputation, unit levels, unit loyalty, consumables, materials, and equipment."

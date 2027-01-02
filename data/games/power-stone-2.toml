@@ -1,6 +1,6 @@
 name = "Power Stone 2 (Dreamcast)"
 tab = "Shop"
-accent = [200, 60, 80]
+color = "rose"
 kind = "Power Stone 2 save"
 markers = []
 subtitle = "The money for the Item Shop."

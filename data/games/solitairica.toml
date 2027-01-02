@@ -1,6 +1,6 @@
 name = "Solitairica"
 tab = "Profile"
-accent = [120, 90, 170]
+color = "violet"
 kind = "Unreal Engine save (Profile)"
 markers = ["/WildstoneCount", "/UniquePosturesBattled"]
 subtitle = "Wildstones, which buy new decks and upgrades."

@@ -1,6 +1,6 @@
 name = "Harry Potter and the Prisoner of Azkaban"
 tab = "Player"
-accent = [60, 80, 130]
+color = "blue"
 kind = "Harry Potter and the Prisoner of Azkaban save"
 markers = ["/Save/Level"]
 subtitle = "Beans and sweets."

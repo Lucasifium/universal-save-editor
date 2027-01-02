@@ -1,6 +1,6 @@
 name = "Battlefield Hardline"
 tab = "Campaign"
-accent = [60, 120, 170]
+color = "blue"
 kind = "Battlefield Hardline profile"
 markers = ["/Missions"]
 subtitle = "How often each mission was finished on each difficulty."

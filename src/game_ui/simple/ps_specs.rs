@@ -6,7 +6,7 @@ use super::{List, Max, Section, Shape, Spec, Table};
 pub const SOTN: Spec = Spec {
     name: "Castlevania: Symphony of the Night",
     tab: "Alucard",
-    accent: (150, 30, 40),
+    color: "rose",
     kind: Some(crate::fmt::sotn::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("Level, experience, HP, MP, hearts, stats, gold, equipment, relics, spells, familiars, and warp rooms."),
@@ -149,7 +149,7 @@ pub const FF8_BAG: List = List {
 pub const FF8: Spec = Spec {
     name: "Final Fantasy VIII",
     tab: "Squall",
-    accent: (70, 110, 170),
+    color: "blue",
     kind: Some(crate::fmt::ff8::KIND),
     markers: &["/General/Gil (Squall)"],
     subtitle: tx("Gil, experience, HP, stat bonuses, magic, Guardian Forces, items, and cards."),
@@ -210,7 +210,7 @@ pub const FF8: Spec = Spec {
 pub const FFT: Spec = Spec {
     name: "Final Fantasy Tactics",
     tab: "Ramza",
-    accent: (150, 110, 50),
+    color: "brass",
     kind: Some(crate::fmt::fft::KIND),
     markers: &["/General/War funds"],
     subtitle: tx("Money, jobs, character levels, experience, Brave, Faith, equipment, and items."),
@@ -257,7 +257,7 @@ pub const FFT: Spec = Spec {
 pub const RE1: Spec = Spec {
     name: "Resident Evil",
     tab: "Survivor",
-    accent: (120, 20, 20),
+    color: "coral",
     kind: Some(crate::fmt::re1::KIND),
     markers: &["/General/Health"],
     subtitle: tx("Health, poison, ink ribbons, inventory, and item box."),
@@ -287,7 +287,7 @@ pub const RE1: Spec = Spec {
 pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
     name: "Resident Evil 2 (PlayStation and GameCube)",
     tab: "Survivor",
-    accent: (150, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::re23::RE2),
     markers: &["/General/Health"],
     subtitle: tx("Health, the inventory and all 64 item box slots with item and quantity."),
@@ -309,7 +309,7 @@ pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
 pub const RESIDENT_EVIL_3_PS1: Spec = Spec {
     name: "Resident Evil 3: Nemesis (PlayStation and GameCube)",
     tab: "Survivors",
-    accent: (150, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::re23::RE3),
     markers: &["/General/Health"],
     subtitle: tx("Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity."),
@@ -333,7 +333,7 @@ pub const RESIDENT_EVIL_3_PS1: Spec = Spec {
 pub const KH2: Spec = Spec {
     name: "Kingdom Hearts II",
     tab: "Sora",
-    accent: (40, 80, 160),
+    color: "blue",
     kind: Some(crate::fmt::kh2::KIND),
     markers: &["/General/Munny"],
     subtitle: tx("Munny, difficulty, magic levels, character levels, experience, HP, MP, items, equipment, and materials."),
@@ -395,7 +395,7 @@ pub const KH2: Spec = Spec {
 pub const CRASH: Spec = Spec {
     name: "Crash Bandicoot",
     tab: "Bandicoot",
-    accent: (220, 120, 20),
+    color: "copper",
     kind: Some(crate::fmt::crash::KIND),
     markers: &["/General/Level reached (1 = just started)"],
     subtitle: tx("The level you have reached, every gem, both keys and the volumes."),
@@ -452,7 +452,7 @@ pub const CRASH: Spec = Spec {
 pub const KH1: Spec = Spec {
     name: "Kingdom Hearts",
     tab: "Sora",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::kh1::KIND),
     markers: &["/General/Munny"],
     subtitle: tx("Munny, difficulty, magic levels, spells, character levels, experience, HP, MP, stats, and items."),
@@ -525,7 +525,7 @@ pub const KH1: Spec = Spec {
 pub const GT1: Spec = Spec {
     name: "Gran Turismo",
     tab: "Driver",
-    accent: (190, 30, 40),
+    color: "coral",
     kind: Some(crate::fmt::gt1::KIND),
     markers: &["/General/Credits"],
     subtitle: tx("Credits, days, licence medals, and race results."),
@@ -605,7 +605,7 @@ pub const GT1: Spec = Spec {
 pub const RAYMAN: Spec = Spec {
     name: "Rayman",
     tab: "Rayman",
-    accent: (60, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::rayman::KIND),
     markers: &["/General/Lives"],
     subtitle: tx("Continues, lives, health, the powers, and every level's unlock and Electoon cages."),
@@ -811,7 +811,7 @@ pub const RAYMAN: Spec = Spec {
 pub const CTR: Spec = Spec {
     name: "Crash Team Racing",
     tab: "Racer",
-    accent: (240, 130, 30),
+    color: "copper",
     kind: Some(crate::fmt::ctr::KIND),
     markers: &["/Unlocked/Unlocked Menus/Scrapbook"],
     subtitle: tx("Characters, tracks, menus, trophies, relics, tokens, keys, and gems."),
@@ -1027,7 +1027,7 @@ pub const CTR: Spec = Spec {
 pub const THPS: Spec = Spec {
     name: "Tony Hawk's Skateboarding",
     tab: "Skater",
-    accent: (230, 200, 30),
+    color: "brass",
     kind: Some(crate::fmt::thps::KIND),
     markers: &["/High scores/Warehouse"],
     subtitle: tx("Every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels."),
@@ -1523,7 +1523,7 @@ pub const THPS: Spec = Spec {
 pub const SILENT_HILL: Spec = Spec {
     name: "Silent Hill",
     tab: "Slots",
-    accent: (120, 130, 140),
+    color: "",
     kind: Some(crate::fmt::silenthill::KIND),
     markers: &[],
     subtitle: tx("Options, endings, difficulty, health, save count, shooting statistics, and inventory."),
@@ -1741,7 +1741,7 @@ pub const SILENT_HILL: Spec = Spec {
 pub const TEKKEN1: Spec = Spec {
     name: "Tekken",
     tab: "Characters",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::tekken::KIND),
     markers: &["/Unlocked characters/Kazuya"],
     subtitle: tx("The unlocked characters, the characters the arcade mode was completed with, and the game options."),
@@ -1806,7 +1806,7 @@ pub const TEKKEN1: Spec = Spec {
 pub const TEKKEN2: Spec = Spec {
     name: "Tekken 2",
     tab: "Characters",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::tekken::KIND2),
     markers: &["/Unlocked characters/Kazuya"],
     subtitle: tx("Characters, options, and statistics."),
@@ -1894,7 +1894,7 @@ pub const TEKKEN2: Spec = Spec {
 pub const TEKKEN3: Spec = Spec {
     name: "Tekken 3",
     tab: "Characters",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::tekken::KIND3),
     markers: &["/Unlocked characters/Paul"],
     subtitle: tx("Characters, costumes, modes, movies, high scores, options, and statistics."),
@@ -2011,7 +2011,7 @@ pub const TEKKEN3: Spec = Spec {
 pub const DMC_PS2: Spec = Spec {
     name: "Devil May Cry (PlayStation 2)",
     tab: "Dante",
-    accent: (190, 30, 40),
+    color: "coral",
     kind: Some(crate::fmt::dmcps2::KIND),
     markers: &["/Orbs/Red orbs"],
     subtitle: tx("Clear count, difficulty, mission, max health, orbs, skills, mission ranks, secret missions, and statistics."),
@@ -2163,7 +2163,7 @@ pub const DMC_PS2: Spec = Spec {
 pub const KAGERO: Spec = Spec {
     name: "Kagero: Deception II",
     tab: "Traps",
-    accent: (150, 30, 60),
+    color: "rose",
     kind: Some(crate::fmt::kagero::KIND),
     markers: &["/General/Ark"],
     subtitle: tx("Ark, clear count, kills, endings, traps, and options."),
@@ -2320,7 +2320,7 @@ pub const KAGERO: Spec = Spec {
 pub const GRANDIA2: Spec = Spec {
     name: "Grandia II",
     tab: "Party",
-    accent: (60, 110, 190),
+    color: "blue",
     kind: Some(crate::fmt::grandia2::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("Gold, coins, character levels, experience, HP, MP, SP, attributes, equipment, and items."),
@@ -2391,7 +2391,7 @@ pub const GRANDIA2: Spec = Spec {
 pub const CHRONO_CROSS: Spec = Spec {
     name: "Chrono Cross",
     tab: "Party",
-    accent: (40, 120, 170),
+    color: "blue",
     kind: Some(crate::fmt::chronocross::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("Gold, HP, stats, equipment, materials, and elements."),
@@ -2436,7 +2436,7 @@ pub const CHRONO_CROSS: Spec = Spec {
 pub const DQ8: Spec = Spec {
     name: "Dragon Quest VIII",
     tab: "Party",
-    accent: (190, 140, 40),
+    color: "brass",
     kind: Some(crate::fmt::dq8::KIND),
     markers: &["/General/Gold coins"],
     subtitle: tx("Gold, bank balance, casino tokens, mini medals, warp places, character levels, stats, items, and battle records."),
@@ -2533,7 +2533,7 @@ pub const DQ8: Spec = Spec {
 pub const DOT_HACK: Spec = Spec {
     name: ".hack",
     tab: "Party",
-    accent: (60, 90, 160),
+    color: "blue",
     kind: Some(crate::fmt::dothack::KIND),
     markers: &["/General/Playtime (seconds)"],
     subtitle: tx("Play time, servers, classes, character levels, experience, money, affection, stats, and items."),
@@ -2587,7 +2587,7 @@ pub const DOT_HACK: Spec = Spec {
 pub const DOT_HACK_GU: Spec = Spec {
     name: ".hack//G.U.",
     tab: "Party",
-    accent: (150, 60, 60),
+    color: "rose",
     kind: Some(crate::fmt::hackgu::KIND),
     markers: &["/General/Game", "/Party/Haseo/GP"],
     subtitle: tx("Level, experience, GP, HP, SP, attack, defense, and elements."),
@@ -2627,7 +2627,7 @@ pub const DOT_HACK_GU: Spec = Spec {
 pub const XENOGEARS: Spec = Spec {
     name: "Xenogears",
     tab: "Party",
-    accent: (90, 120, 190),
+    color: "blue",
     kind: Some(crate::fmt::xenogears::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("Gold, and the level, HP, EP and stats of all eleven party members."),
@@ -2649,7 +2649,7 @@ pub const XENOGEARS: Spec = Spec {
 pub const METAL_GEAR_SOLID: Spec = Spec {
     name: "Metal Gear Solid (PlayStation)",
     tab: "Snake",
-    accent: (70, 110, 120),
+    color: "sky",
     kind: Some(crate::fmt::mgs1::KIND),
     markers: &["/General/Health"],
     subtitle: tx("Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns."),
@@ -2673,7 +2673,7 @@ pub const METAL_GEAR_SOLID: Spec = Spec {
 pub const LEGEND_OF_DRAGOON: Spec = Spec {
     name: "The Legend of Dragoon",
     tab: "Party",
-    accent: (150, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::legend_of_dragoon::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried."),
@@ -2696,7 +2696,7 @@ pub const LEGEND_OF_DRAGOON: Spec = Spec {
 pub const LEGEND_OF_LEGAIA: Spec = Spec {
     name: "Legend of Legaia",
     tab: "Party",
-    accent: (60, 120, 110),
+    color: "teal",
     kind: Some(crate::fmt::legend_of_legaia::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items."),
@@ -2718,7 +2718,7 @@ pub const LEGEND_OF_LEGAIA: Spec = Spec {
 pub const BREATH_OF_FIRE_III: Spec = Spec {
     name: "Breath of Fire III",
     tab: "Party",
-    accent: (170, 90, 50),
+    color: "coral",
     kind: Some(crate::fmt::bof3::KIND),
     markers: &["/General/Zenny"],
     subtitle: tx("Zenny, character levels, HP, AP, stats, equipment, masters, and items."),
@@ -2743,7 +2743,7 @@ pub const BREATH_OF_FIRE_III: Spec = Spec {
 pub const LUNAR_SSS: Spec = Spec {
     name: "Lunar: Silver Star Story Complete",
     tab: "Party",
-    accent: (90, 110, 190),
+    color: "indigo",
     kind: Some(crate::fmt::lunar_sss::KIND),
     markers: &["/General/Silver"],
     subtitle: tx("Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag."),
@@ -2766,7 +2766,7 @@ pub const LUNAR_SSS: Spec = Spec {
 pub const VAGRANT_STORY: Spec = Spec {
     name: "Vagrant Story",
     tab: "Ashley",
-    accent: (150, 110, 70),
+    color: "copper",
     kind: Some(crate::fmt::vagrant_story::KIND),
     markers: &["/Ashley/HP"],
     subtitle: tx("HP, MP, stats, gear stats, items, and kills."),
@@ -2793,7 +2793,7 @@ pub const VAGRANT_STORY: Spec = Spec {
 pub const WILD_ARMS: Spec = Spec {
     name: "Wild Arms",
     tab: "Party",
-    accent: (170, 120, 70),
+    color: "copper",
     kind: Some(crate::fmt::wild_arms::KIND),
     markers: &["/General/Gella"],
     subtitle: tx("Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia."),
@@ -2812,7 +2812,7 @@ pub const WILD_ARMS: Spec = Spec {
 pub const WILD_ARMS_2: Spec = Spec {
     name: "Wild Arms 2",
     tab: "Party",
-    accent: (170, 120, 70),
+    color: "copper",
     kind: Some(crate::fmt::wild_arms::KIND_2),
     markers: &["/General/Gella"],
     subtitle: tx("Gella, the level, experience, HP, stats and equipment of every character, and the items."),
@@ -2833,7 +2833,7 @@ pub const WILD_ARMS_2: Spec = Spec {
 pub const PARASITE_EVE: Spec = Spec {
     name: "Parasite Eve",
     tab: "Aya",
-    accent: (70, 110, 160),
+    color: "blue",
     kind: Some(crate::fmt::parasite_eve::KIND),
     markers: &["/Aya/Level"],
     subtitle: tx("Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage."),
@@ -2855,7 +2855,7 @@ pub const PARASITE_EVE: Spec = Spec {
 pub const SAGA_FRONTIER: Spec = Spec {
     name: "SaGa Frontier",
     tab: "SaGa",
-    accent: (150, 60, 90),
+    color: "rose",
     kind: Some(crate::fmt::saga_frontier::KIND),
     markers: &["/General/Credits"],
     subtitle: tx("Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag."),
@@ -2877,7 +2877,7 @@ pub const SAGA_FRONTIER: Spec = Spec {
 pub const SAGA_FRONTIER_2: Spec = Spec {
     name: "SaGa Frontier 2",
     tab: "SaGa",
-    accent: (70, 130, 90),
+    color: "jade",
     kind: Some(crate::fmt::saga_frontier2::KIND),
     markers: &["/General/Chips"],
     subtitle: tx("Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places."),
@@ -2900,7 +2900,7 @@ pub const SAGA_FRONTIER_2: Spec = Spec {
 pub const LUNAR_2: Spec = Spec {
     name: "Lunar 2: Eternal Blue Complete",
     tab: "Lunar",
-    accent: (60, 90, 170),
+    color: "blue",
     kind: Some(crate::fmt::lunar2::KIND),
     markers: &["/General/Silver"],
     subtitle: tx("Money, character levels, experience, HP, MP, stats, equipment, crests, and items."),
@@ -2926,7 +2926,7 @@ pub const LUNAR_2: Spec = Spec {
 pub const PERSONA_2_EP: Spec = Spec {
     name: "Persona 2: Eternal Punishment",
     tab: "Persona",
-    accent: (120, 40, 90),
+    color: "orchid",
     kind: Some(crate::fmt::persona2_ep::KIND),
     markers: &["/General/Money"],
     subtitle: tx("Money, casino tokens, character levels, HP, SP, stats, equipment, tarot cards, and items."),
@@ -2949,7 +2949,7 @@ pub const PERSONA_2_EP: Spec = Spec {
 pub const MEGA_MAN_LEGENDS_2: Spec = Spec {
     name: "Mega Man Legends 2",
     tab: "Mega Man",
-    accent: (40, 90, 170),
+    color: "blue",
     kind: Some(crate::fmt::mega_man_legends2::KIND),
     markers: &["/General/Zenny"],
     subtitle: tx("Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon."),
@@ -2971,7 +2971,7 @@ pub const MEGA_MAN_LEGENDS_2: Spec = Spec {
 pub const FF6_PS1: Spec = Spec {
     name: "Final Fantasy VI (PlayStation)",
     tab: "Party",
-    accent: (70, 110, 200),
+    color: "blue",
     kind: Some(crate::fmt::square_ps1::KIND_FF6),
     markers: &["/Game/Money"],
     subtitle: tx("Money, steps, play time, character levels, HP, MP, experience, stats, espers, equipment, and items."),
@@ -2992,7 +2992,7 @@ pub const FF6_PS1: Spec = Spec {
 pub const CHRONO_TRIGGER_PS1: Spec = Spec {
     name: "Chrono Trigger (PlayStation)",
     tab: "Party",
-    accent: (60, 130, 110),
+    color: "jade",
     kind: Some(crate::fmt::square_ps1::KIND_CT),
     markers: &["/Game/Gold"],
     subtitle: tx("Gold, silver points, experience, tech points, HP, MP, stats, equipment, and items."),
@@ -3013,7 +3013,7 @@ pub const CHRONO_TRIGGER_PS1: Spec = Spec {
 pub const FF5_PS1: Spec = Spec {
     name: "Final Fantasy V",
     tab: "Party",
-    accent: (60, 100, 190),
+    color: "blue",
     kind: Some(crate::fmt::ff5ps1::KIND),
     markers: &["/General/Gil"],
     subtitle: tx("Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items."),
@@ -3034,7 +3034,7 @@ pub const FF5_PS1: Spec = Spec {
 pub const FF1_PS1: Spec = Spec {
     name: "Final Fantasy (PlayStation)",
     tab: "Characters",
-    accent: (70, 90, 190),
+    color: "indigo",
     kind: Some(crate::fmt::ff_origins::KIND_1),
     markers: &["/General/Gil"],
     subtitle: tx("Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag."),
@@ -3056,7 +3056,7 @@ pub const FF1_PS1: Spec = Spec {
 pub const FF2_PS1: Spec = Spec {
     name: "Final Fantasy II (PlayStation)",
     tab: "Characters",
-    accent: (90, 70, 180),
+    color: "indigo",
     kind: Some(crate::fmt::ff_origins::KIND_2),
     markers: &["/General/Gil"],
     subtitle: tx("Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag."),
@@ -3079,7 +3079,7 @@ pub const FF2_PS1: Spec = Spec {
 pub const DRAGON_WARRIOR_7: Spec = Spec {
     name: "Dragon Warrior VII",
     tab: "Characters",
-    accent: (70, 110, 190),
+    color: "blue",
     kind: Some(crate::fmt::dragon_warrior7::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions."),
@@ -3099,7 +3099,7 @@ pub const DRAGON_WARRIOR_7: Spec = Spec {
 pub const HARVEST_MOON_BTN: Spec = Spec {
     name: "Harvest Moon: Back to Nature",
     tab: "Farm",
-    accent: (90, 150, 70),
+    color: "leaf",
     kind: Some(crate::fmt::harvest_moon_btn::KIND),
     markers: &["/General/Money"],
     subtitle: tx("Money, lumber, fodder, feed, stamina, tool experience, items, and storage."),
@@ -3123,7 +3123,7 @@ pub const HARVEST_MOON_BTN: Spec = Spec {
 pub const DIGIMON_WORLD: Spec = Spec {
     name: "Digimon World",
     tab: "Partner",
-    accent: (230, 130, 40),
+    color: "copper",
     kind: Some(crate::fmt::digimon_world::KIND),
     markers: &["/General/Bits"],
     subtitle: tx("Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage."),
@@ -3144,7 +3144,7 @@ pub const DIGIMON_WORLD: Spec = Spec {
 pub const DIGIMON_WORLD_3: Spec = Spec {
     name: "Digimon World 3",
     tab: "Partners",
-    accent: (60, 120, 210),
+    color: "blue",
     kind: Some(crate::fmt::digimon_world3::KIND),
     markers: &["/General/Bits"],
     subtitle: tx("Bits, and the level, experience, HP, MP, stats and resistances of all eight partners."),
@@ -3165,7 +3165,7 @@ pub const DIGIMON_WORLD_3: Spec = Spec {
 pub const GRAN_TURISMO_2: Spec = Spec {
     name: "Gran Turismo 2",
     tab: "Licenses",
-    accent: (200, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::gt2::KIND),
     markers: &["/General/Credits"],
     subtitle: tx("Credits and the medal of every licence test."),
@@ -3184,7 +3184,7 @@ pub const GRAN_TURISMO_2: Spec = Spec {
 pub const LEGEND_OF_MANA_PS1: Spec = Spec {
     name: "Legend of Mana (PlayStation)",
     tab: "Characters",
-    accent: (110, 160, 90),
+    color: "leaf",
     kind: Some(crate::fmt::legend_of_mana_ps1::KIND),
     markers: &["/General/Lucre"],
     subtitle: tx("Lucre, and the level, experience, HP and stats of the hero, the companion and the pet."),

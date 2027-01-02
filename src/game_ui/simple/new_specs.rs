@@ -8,7 +8,7 @@ use super::{List, Section, Shape, Spec, Table};
 pub const DARKSIDERS_GENESIS: Spec = Spec {
     name: "Darksiders Genesis",
     tab: "Horsemen",
-    accent: (214, 92, 28),
+    color: "coral",
     kind: Some("Unreal Engine save (MayhemSaveGame)"),
     markers: &["/PlayerStateData/PlayerData/Souls", "/PlayerStateData/CharacterData"],
     subtitle: tx("Souls, coins, keys, potions and the shards and wrath of Strife and War."),
@@ -64,7 +64,7 @@ const DARKSIDERS_CORES: &[(&str, &str)] = &[("Angel_Bow", "Angel (bow)"), ("Ange
 pub const SEA_OF_STARS: Spec = Spec {
     name: "Sea of Stars",
     tab: "Party",
-    accent: (96, 170, 230),
+    color: "blue",
     kind: None,
     markers: &["/partyProgressData/totalXP", "/currencySaveData/currencyQuantities"],
     subtitle: tx("The party's level and experience, gold and the number of deaths."),
@@ -87,7 +87,7 @@ pub const SEA_OF_STARS: Spec = Spec {
 pub const THE_MESSENGER: Spec = Spec {
     name: "The Messenger",
     tab: "Ninja",
-    accent: (230, 90, 60),
+    color: "coral",
     kind: None,
     markers: &["/saveSlots/0/secondsPlayed", "/saveSlots/0/totalDeathCount"],
     subtitle: tx("Each save slot's Time Shards, gear, play time, deaths and New Game Plus."),
@@ -117,7 +117,7 @@ pub const KR1_HEROES: &[(&str, &str)] = &[("hero_10yr", "Ten'Shi"), ("hero_aller
 pub const KR1: Spec = Spec {
     name: "Kingdom Rush and Kingdom Rush Frontiers",
     tab: "Kingdom",
-    accent: (200, 150, 50),
+    color: "brass",
     kind: Some("Lua table"),
     markers: &["/upgrades/rain", "/upgrades/engineers"],
     subtitle: tx("Gems, the difficulty, the upgrade ranks and each hero's experience."),
@@ -154,7 +154,7 @@ pub const KRO_HEROES: &[(&str, &str)] = &[("hero_arivan", "Arivan"), ("hero_brav
 pub const KRO: Spec = Spec {
     name: "Kingdom Rush Origins",
     tab: "Forest",
-    accent: (80, 160, 80),
+    color: "leaf",
     kind: Some("Lua table"),
     markers: &["/gems", "/upgrades/thunder", "/upgrades/rocks"],
     subtitle: tx("Gems, the difficulty, the upgrade ranks and each hero's experience."),
@@ -190,7 +190,7 @@ pub const KRA_HEROES: &[(&str, &str)] = &[("hero_bird", "Broden"), ("hero_builde
 pub const KRA: Spec = Spec {
     name: "Kingdom Rush 5: Alliance TD",
     tab: "Alliance",
-    accent: (120, 100, 210),
+    color: "indigo",
     kind: Some("Lua table"),
     markers: &["/gems", "/upgrades/alliance", "/upgrades/towers"],
     subtitle: tx("Gems, the difficulty, the upgrade ranks and each hero's experience."),
@@ -233,7 +233,7 @@ pub const KRA: Spec = Spec {
 pub const KR_VENGEANCE: Spec = Spec {
     name: "Kingdom Rush Vengeance",
     tab: "Dark army",
-    accent: (150, 60, 170),
+    color: "violet",
     kind: Some("Property list (XML)"),
     markers: &["/veznan/gems", "/campaign/levels"],
     subtitle: tx("Gems and the stars earned on each campaign level."),

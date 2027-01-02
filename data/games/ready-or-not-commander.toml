@@ -1,6 +1,6 @@
 name = "Ready or Not commander mode"
 tab = "Officers"
-accent = [90, 120, 150]
+color = "blue"
 kind = "Unreal Engine save (CommanderProfile)"
 markers = ["/RosterSaveData/Characters"]
 subtitle = "The officers of your station: their trait, missions, years of service and stress."

@@ -1,6 +1,6 @@
 name = "Between the Stars"
 tab = "Credits"
-accent = [86, 132, 196]
+color = "blue"
 markers = ["/0UltimoIndice/value", "/00Credits/value", "/00bpData/value"]
 subtitle = "The credits held in each of the game's stored saves."
 place = "SaveFile.es3."

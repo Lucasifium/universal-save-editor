@@ -1,6 +1,6 @@
 name = "Tenchu: Wrath of Heaven (PlayStation 2)"
 tab = "Ninja"
-accent = [110, 40, 40]
+color = "rose"
 kind = "Tenchu Wrath of Heaven save"
 markers = ["/Rikimaru's abilities/Shoulder Thrust", "/Ayame's abilities/Somersault Kick"]
 subtitle = "The items, abilities and missions of Rikimaru, Ayame and Tesshu."

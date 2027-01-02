@@ -1,6 +1,6 @@
 name = "The Sinking City"
 tab = "Reed"
-accent = [90, 140, 130]
+color = "teal"
 kind = "The Sinking City save"
 markers = ["/Resources", "/Reed/Free skill points"]
 subtitle = "Skill points, crafting resources, ammo and first aid."

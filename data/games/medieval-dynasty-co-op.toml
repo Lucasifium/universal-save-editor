@@ -1,6 +1,6 @@
 name = "Medieval Dynasty (co-op versions)"
 tab = "Village"
-accent = [170, 130, 70]
+color = "brass"
 kind = "Unreal Engine save (SAVE_Game_C)"
 markers = ["/Multi_PlayersData/0"]
 subtitle = "Needs, skills, items, village storage, villagers, season, technology points, and world rules."

@@ -1,6 +1,6 @@
 name = "Hyperdimension Neptunia Re;Birth2"
 tab = "Party"
-accent = [120, 130, 230]
+color = "indigo"
 kind = "Hyperdimension Neptunia Re;Birth2 save"
 markers = ["/Party/Credits"]
 subtitle = "Credits, and each character's level, experience, HP and SP."

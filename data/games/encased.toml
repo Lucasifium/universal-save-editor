@@ -1,6 +1,6 @@
 name = "Encased"
 tab = "Backpack"
-accent = [230, 150, 50]
+color = "copper"
 kind = "Encased save"
 markers = []
 subtitle = "Combonds, crafting materials, ammunition, and every other stack your character carries."

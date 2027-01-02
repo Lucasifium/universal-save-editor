@@ -1,6 +1,6 @@
 name = "Clive Barker's Undying"
 tab = "Player"
-accent = [110, 70, 130]
+color = "violet"
 kind = "Clive Barker's Undying save"
 markers = ["/Save/Level"]
 subtitle = "Health, mana, ammo and items."

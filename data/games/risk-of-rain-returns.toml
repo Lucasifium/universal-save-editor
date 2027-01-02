@@ -1,6 +1,6 @@
 name = "Risk of Rain Returns"
 tab = "Survivor"
-accent = [90, 140, 210]
+color = "blue"
 markers = ["/challenge/unlock_engineer", "/stats/total_boss_kills", "/flags"]
 subtitle = "Totals and records across your runs."
 place = 'save.json from Steam\userdata\<account>\1337520\remote.'

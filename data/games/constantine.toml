@@ -1,6 +1,6 @@
 name = "Constantine"
 tab = "Health"
-accent = [190, 120, 50]
+color = "copper"
 kind = "Constantine save"
 markers = ["/Constantine/Health"]
 subtitle = "Health and the ammo of each weapon."

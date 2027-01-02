@@ -1,6 +1,6 @@
 name = "El Matador"
 tab = "Ammo"
-accent = [170, 60, 50]
+color = "coral"
 kind = "El Matador save"
 markers = ["/Save/Level", "/Ammo"]
 subtitle = "The ammo you carry."

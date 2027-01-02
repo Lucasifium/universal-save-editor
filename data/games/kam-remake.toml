@@ -1,6 +1,6 @@
 name = "KaM Remake"
 tab = "Campaigns"
-accent = [140, 110, 60]
+color = "brass"
 kind = "KaM Remake campaigns"
 markers = []
 subtitle = "The open missions of both campaigns."

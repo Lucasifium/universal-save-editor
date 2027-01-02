@@ -1,6 +1,6 @@
 name = "Battlefield 1"
 tab = "Campaign"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Battlefield 1 profile"
 markers = ["/War stories"]
 subtitle = "The finished chapters of each war story and the field manuals found."

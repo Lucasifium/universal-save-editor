@@ -1,6 +1,6 @@
 name = "MediEvil (PlayStation)"
 tab = "Dan"
-accent = [90, 120, 80]
+color = "leaf"
 kind = "MediEvil (PlayStation) save"
 markers = ["/Dan/Gold", "/Weapons/Longbow arrows"]
 subtitle = "You can change gold, health, weapons and shields."

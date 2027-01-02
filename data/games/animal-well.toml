@@ -1,6 +1,6 @@
 name = "Animal Well"
 tab = "Slots"
-accent = [80, 110, 200]
+color = "indigo"
 kind = "Animal Well save"
 markers = []
 subtitle = "Health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines."

@@ -1,6 +1,6 @@
 name = "Dynasty Warriors 4"
 tab = "Officers"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Dynasty Warriors 4 save"
 markers = []
 subtitle = "Every officer's stats and points, weapon experience, items."

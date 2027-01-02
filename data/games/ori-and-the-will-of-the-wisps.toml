@@ -1,6 +1,6 @@
 name = "Ori and the Will of the Wisps"
 tab = "Ori"
-accent = [90, 170, 230]
+color = "blue"
 kind = "Ori and the Will of the Wisps save"
 markers = ["/Ori/Spirit Light"]
 subtitle = "Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards."

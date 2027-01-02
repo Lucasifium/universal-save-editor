@@ -1,6 +1,6 @@
 name = "Grandia III (PlayStation 2)"
 tab = "Party"
-accent = [190, 130, 60]
+color = "copper"
 kind = "Grandia III save"
 markers = ["/Party/Money", "/Characters/Yuki"]
 subtitle = "Money, character levels, experience, stats, items, equipment, magic, skills, and skill books."

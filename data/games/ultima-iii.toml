@@ -1,6 +1,6 @@
 name = "Ultima III: Exodus"
 tab = "Characters"
-accent = [150, 70, 80]
+color = "rose"
 kind = "Ultima III characters"
 markers = ["/Characters", "/Supplies"]
 subtitle = "Gold, food, attributes, weapons and armor."

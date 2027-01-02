@@ -1,6 +1,6 @@
 name = "Shenmue (Dreamcast)"
 tab = "Ryo"
-accent = [180, 60, 50]
+color = "coral"
 kind = "Shenmue save (Dreamcast)"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change money, tokens, moves and capsule toys."

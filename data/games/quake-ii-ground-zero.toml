@@ -1,6 +1,6 @@
 name = "Quake II: Ground Zero"
 tab = "Player"
-accent = [110, 80, 50]
+color = "copper"
 kind = "Quake II: Ground Zero save"
 markers = ["/Player/Maximum health"]
 subtitle = "Armor, ammo and weapons."

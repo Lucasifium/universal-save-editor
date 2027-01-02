@@ -1,6 +1,5 @@
 name = "Gato Roboto"
 tab = "Kiki"
-accent = [240, 240, 240]
 markers = ["/maxhp", "/palette_id", "/vents_cleared"]
 subtitle = "Maximum health and palettes."
 place = 'save0.ini to save2.ini from %LOCALAPPDATA%\GatoRoboto_patch_1_1\default.'

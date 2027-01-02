@@ -1,6 +1,6 @@
 name = "Painkiller (2025)"
 tab = "Player"
-accent = [170, 60, 30]
+color = "coral"
 kind = "Unreal Engine save (MHFactSystemSecuredSave)"
 markers = ["/IntFacts/=?Tag~1TagName=FactSystem.Local.Persistent.Currency.Gold/Value", "/SaveHash"]
 subtitle = "Your gold and Ancient Souls."

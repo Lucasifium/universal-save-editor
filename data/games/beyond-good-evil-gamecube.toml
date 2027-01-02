@@ -1,6 +1,6 @@
 name = "Beyond Good & Evil (GameCube)"
 tab = "Units"
-accent = [70, 150, 90]
+color = "leaf"
 kind = "Beyond Good & Evil (GameCube) save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change units, what Jade carries and the parts of the hovercraft."

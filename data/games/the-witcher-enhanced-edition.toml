@@ -1,6 +1,6 @@
 name = "The Witcher: Enhanced Edition"
 tab = "Geralt"
-accent = [170, 60, 50]
+color = "coral"
 kind = "The Witcher save"
 markers = ["/Geralt/Orens", "/Geralt/Experience"]
 subtitle = "Money, experience, talents, toxicity, ingredients, and food."

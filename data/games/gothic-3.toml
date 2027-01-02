@@ -1,6 +1,6 @@
 name = "Gothic 3"
 tab = "Hero"
-accent = [150, 60, 45]
+color = "coral"
 kind = "Gothic 3 save"
 markers = ["/Hero/Learning points", "/Attributes/Hunting skill"]
 subtitle = "Gold, level, experience, learning points, health, mana, endurance, attributes, and protection."

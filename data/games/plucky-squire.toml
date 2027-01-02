@@ -1,6 +1,6 @@
 name = "The Plucky Squire"
 tab = "Player"
-accent = [230, 80, 90]
+color = "rose"
 kind = "Unreal Engine save (GameSlotSave)"
 markers = ["/ActiveState/Header/SaveHistoryInfo/PlayerBulbs", "/ActiveState/Header/PlayerUpgrades/SwordAttackLevel"]
 subtitle = "Light bulbs, moves and sword upgrades."

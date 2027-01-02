@@ -1,6 +1,6 @@
 name = "Pokémon Pinball: Ruby & Sapphire"
 tab = "Pokédex"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Pokémon Pinball: Ruby & Sapphire save"
 markers = []
 subtitle = "The Pokédex and the high scores of both tables."

@@ -1,6 +1,6 @@
 name = "Deadpool"
 tab = "Player"
-accent = [191, 41, 41]
+color = "coral"
 kind = "Deadpool save"
 markers = ["/Player/Deadpool points"]
 subtitle = "Deadpool points, weapons and upgrades."

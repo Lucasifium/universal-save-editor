@@ -1,6 +1,6 @@
 name = "The Legend of Zelda: Echoes of Wisdom (Switch)"
 tab = "Zelda"
-accent = [200, 150, 70]
+color = "brass"
 kind = "Echoes of Wisdom save"
 markers = []
 subtitle = "Rupees and health."

@@ -1,6 +1,6 @@
 name = "Constance"
 tab = "Constance"
-accent = [220, 80, 150]
+color = "orchid"
 kind = "Constance save"
 markers = ["/Glimmer"]
 subtitle = "Glimmer, lightstones, erasers and health."

@@ -1,6 +1,6 @@
 name = "Heretic II"
 tab = "Player"
-accent = [140, 60, 40]
+color = "coral"
 kind = "Heretic II save"
 markers = ["/Mana and ammo/Offensive mana"]
 subtitle = "Mana, ammo, weapons and spells."

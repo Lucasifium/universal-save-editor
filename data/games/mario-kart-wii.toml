@@ -1,6 +1,6 @@
 name = "Mario Kart Wii"
 tab = "Licenses"
-accent = [60, 130, 210]
+color = "blue"
 kind = "Mario Kart Wii save"
 markers = []
 subtitle = "Ratings, race results, distance, coins, cups, unlocked characters, and unlocked vehicles."

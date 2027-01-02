@@ -1,6 +1,6 @@
 name = "Barn Finders"
 tab = "Workshop"
-accent = [190, 120, 50]
+color = "copper"
 kind = "Unreal Engine save (BF_PlayerSaveGame_C)"
 markers = ["/Money", "/Resources_Metal", "/Resources_Scraps"]
 subtitle = "Money, metal, wood and scraps."

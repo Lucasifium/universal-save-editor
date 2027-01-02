@@ -1,6 +1,6 @@
 name = "Middle-earth: Shadow of War"
 tab = "Statistics"
-accent = [185, 150, 70]
+color = "brass"
 kind = "Shadow of War save"
 markers = ["/Statistics/TotalMirian", "/Statistics/Kills"]
 subtitle = "Lifetime statistics."

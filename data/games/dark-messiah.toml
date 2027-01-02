@@ -1,6 +1,6 @@
 name = "Dark Messiah of Might and Magic"
 tab = "Player"
-accent = [130, 50, 50]
+color = "rose"
 kind = "Dark Messiah save"
 markers = ["/Sareth/Skill points"]
 subtitle = "Skill points, health, stamina and arrows."

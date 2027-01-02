@@ -1,6 +1,6 @@
 name = "Devil May Cry 3"
 tab = "Orbs"
-accent = [170, 40, 50]
+color = "rose"
 kind = "Devil May Cry 3 save"
 markers = ["/Slots"]
 subtitle = "Red orbs, health, items and the level and experience of every style, for each save slot."

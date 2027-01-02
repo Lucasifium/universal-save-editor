@@ -1,6 +1,6 @@
 name = "Tropico 3"
 tab = "Island"
-accent = [60, 150, 140]
+color = "teal"
 kind = "Tropico 3 save"
 markers = ["/Treasury"]
 subtitle = "The treasury, and the Swiss bank account once it holds money."

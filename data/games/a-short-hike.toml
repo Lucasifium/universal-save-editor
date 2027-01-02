@@ -1,6 +1,6 @@
 name = "A Short Hike"
 tab = "Claire"
-accent = [90, 170, 110]
+color = "jade"
 kind = ".NET BinaryFormatter (GlobalData+GameData)"
 markers = ["/tags/ints/ITEM_GoldenFeather", "/tags/floats/SpeedRunTime"]
 subtitle = "Coins, golden feathers, sticks and shells."

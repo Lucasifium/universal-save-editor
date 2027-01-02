@@ -1,6 +1,6 @@
 name = "Ratchet & Clank: Going Commando"
 tab = "Status"
-accent = [230, 150, 30]
+color = "copper"
 kind = "Ratchet & Clank: Going Commando save"
 markers = []
 subtitle = "Bolts, raritanium, weapons, experience, gadgets, ship upgrades, and skill points."

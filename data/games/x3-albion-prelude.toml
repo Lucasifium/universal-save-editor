@@ -1,6 +1,6 @@
 name = "X3: Albion Prelude"
 tab = "Pilot"
-accent = [60, 150, 170]
+color = "sky"
 kind = "X3: Albion Prelude save"
 markers = ["/Player/Ship", "/Player/Money"]
 subtitle = "The credits on your account."

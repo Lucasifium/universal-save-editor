@@ -1,6 +1,6 @@
 name = "Party Hard 2"
 tab = "Progress"
-accent = [200, 60, 130]
+color = "orchid"
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/completedLevels", "/_corruptPoints", "/_mysticPoints"]
 subtitle = "Upgrade points, and which levels are completed."

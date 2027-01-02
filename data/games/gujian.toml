@@ -1,6 +1,6 @@
 name = "GuJian"
 tab = "Party"
-accent = [70, 120, 150]
+color = "sky"
 kind = "GuJian save"
 markers = ["/Party/Money", "/Heroes"]
 subtitle = "Money and the party's levels, experience and health."

@@ -1,6 +1,6 @@
 name = "Super Meat Boy 3D"
 tab = "Levels"
-accent = [200, 50, 50]
+color = "coral"
 kind = "Unreal Engine save (SG_SaveSlotData_C)"
 markers = ["/SaveSlotData/LastFinishedLevelAssetName", "/SaveSlotData/WorldStates"]
 subtitle = "Each level's progress and deaths."

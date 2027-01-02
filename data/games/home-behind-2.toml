@@ -1,6 +1,6 @@
 name = "Home Behind 2"
 tab = "Convoy"
-accent = [180, 150, 90]
+color = "brass"
 kind = ".NET BinaryFormatter (ReGameData)"
 markers = ["/PlayerData/supply", "/PlayerData/oil", "/PlayerData/heros", "/PlayerData/money"]
 subtitle = "Money, supplies, oil, building materials, reputation and every hero."

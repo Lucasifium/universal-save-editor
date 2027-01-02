@@ -1,6 +1,6 @@
 name = "Grand Theft Auto 2"
 tab = "Player"
-accent = [190, 60, 40]
+color = "coral"
 kind = "Grand Theft Auto 2 save"
 markers = ["/Ammo"]
 subtitle = "Cash, lives, multiplier, health and ammo."

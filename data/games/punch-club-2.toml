@@ -1,6 +1,6 @@
 name = "Punch Club 2: Fast Forward"
 tab = "Fighter"
-accent = [230, 70, 120]
+color = "rose"
 kind = "Punch Club 2 save"
 markers = ["/playerData/gameRes/resValues/=?type=_str_lvl/value", "/playerData/gameRes/resValues/=?type=_gpp/value", "/playerData/inventoryList"]
 subtitle = "Money, Good Person Points, stats, condition, reputation and the items you carry."

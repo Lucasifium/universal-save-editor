@@ -1,6 +1,6 @@
 name = "Styx: Master of Shadows"
 tab = "Styx"
-accent = [120, 170, 70]
+color = "leaf"
 kind = "Styx: Master of Shadows save"
 markers = ["/Skill points"]
 subtitle = "Skill points, vials, sand, acid and throwing knives, up to 9 of each."

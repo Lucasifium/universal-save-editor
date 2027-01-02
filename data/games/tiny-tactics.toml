@@ -1,6 +1,6 @@
 name = "Tiny Tactics"
 tab = "Campaign"
-accent = [100, 170, 120]
+color = "jade"
 kind = ".NET BinaryFormatter (PlayerSaveData)"
 markers = ["/_selectedCampaign/CompletedLevels"]
 subtitle = "The points, lives and challenges of every level."

@@ -1,6 +1,6 @@
 name = "Hot Wheels Unleashed 2: Turbocharged"
 tab = "Garage"
-accent = [240, 110, 30]
+color = "coral"
 kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
 markers = ["/PlayerProfile/CurrenciesData/Coins", "/PlayerProfile/CurrenciesData/UpgradeKits"]
 subtitle = "Coins, upgrade kits, skill points, spin tokens and totals."

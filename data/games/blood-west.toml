@@ -1,6 +1,6 @@
 name = "Blood West"
 tab = "Player"
-accent = [150, 50, 40]
+color = "coral"
 kind = "Blood West save"
 markers = ["/Player/Health"]
 subtitle = "Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one."

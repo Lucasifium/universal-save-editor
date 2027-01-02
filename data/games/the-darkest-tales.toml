@@ -1,6 +1,6 @@
 name = "The Darkest Tales"
 tab = "Hero"
-accent = [128, 82, 160]
+color = "violet"
 kind = "XML"
 markers = ["/GameState/SkillTree/iLightSkillTree", "/GameState/Vars/currentExp"]
 subtitle = "Level, experience, skill points, the skill trees, and which weapons and skins are unlocked."

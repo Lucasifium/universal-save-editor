@@ -1,6 +1,5 @@
 name = "Minit"
 tab = "Slots"
-accent = [235, 235, 235]
 kind = "JSON"
 markers = ["/vict_runs_mary", "/gamedataslots/0/slot0/hpups/0"]
 subtitle = "Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode."

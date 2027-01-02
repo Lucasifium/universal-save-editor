@@ -1,6 +1,6 @@
 name = "ELEX"
 tab = "Jax"
-accent = [70, 160, 170]
+color = "sky"
 kind = "ELEX save"
 markers = ["/Hero/Experience"]
 subtitle = "Elexit, experience, points to spend, Cold and the five attributes, without the bonuses of what Jax wears."

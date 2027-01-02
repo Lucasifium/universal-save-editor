@@ -1,6 +1,5 @@
 name = "This War of Mine"
 tab = "Shelter"
-accent = [150, 140, 125]
 kind = "This War of Mine save"
 markers = ["/Survivors", "/Storage"]
 subtitle = "Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds."

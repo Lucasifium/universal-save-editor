@@ -1,6 +1,6 @@
 name = "007 First Light"
 tab = "Bond"
-accent = [60, 120, 160]
+color = "blue"
 kind = "007 First Light checkpoint"
 markers = ["/Bond/Instinct"]
 subtitle = "Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint."

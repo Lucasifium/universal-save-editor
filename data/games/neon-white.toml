@@ -1,6 +1,6 @@
 name = "Neon White"
 tab = "Heaven"
-accent = [230, 90, 160]
+color = "orchid"
 markers = ["/_moneySidequest", "/relationships/values", "/levelRushes"]
 subtitle = "Insight with every character, the gifts you can give them, and the medals and gifts of every level."
 place = 'savedata.dat from AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>.'

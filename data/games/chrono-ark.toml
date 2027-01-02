@@ -1,6 +1,6 @@
 name = "Chrono Ark"
 tab = "Ark"
-accent = [90, 110, 200]
+color = "indigo"
 kind = "XML"
 markers = ["/NewSaveData/TimeMoney", "/NewSaveData/SaveMoney"]
 subtitle = "Time money and the gold kept between runs."

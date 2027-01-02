@@ -1,6 +1,6 @@
 name = "Into the Breach"
 tab = "Profile"
-accent = [120, 190, 220]
+color = "sky"
 kind = "Lua table"
 markers = ["/squads/1", "/stat_tracker/games"]
 subtitle = "The squads and pilots you have, and the totals the game keeps."

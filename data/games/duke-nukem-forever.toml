@@ -1,6 +1,6 @@
 name = "Duke Nukem Forever"
 tab = "Player"
-accent = [200, 60, 30]
+color = "coral"
 kind = "Duke Nukem Forever save"
 markers = ["/Player/Highest ego"]
 subtitle = "Ego and ammo."

@@ -1,6 +1,6 @@
 name = "Vampire: The Masquerade - Bloodlines"
 tab = "Kindred"
-accent = [160, 30, 50]
+color = "rose"
 kind = "Vampire: Bloodlines save"
 markers = ["/Character/Money", "/Attributes/Strength"]
 subtitle = "Your money, experience to spend and humanity, and every attribute, ability and discipline."

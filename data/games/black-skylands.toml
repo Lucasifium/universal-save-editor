@@ -1,6 +1,6 @@
 name = "Black Skylands"
 tab = "Player"
-accent = [90, 170, 220]
+color = "sky"
 kind = "JSON"
 markers = ["/inventory/_consumablesStorage/_consumables/Money", "/inventory/_shipInventories"]
 subtitle = "Money, health, supplies and spare ammo."

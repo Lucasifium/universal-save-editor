@@ -1,6 +1,6 @@
 name = "Fight Night Round 3"
 tab = "Status"
-accent = [200, 150, 60]
+color = "brass"
 kind = "Fight Night Round 3 save"
 markers = []
 subtitle = "The career's cash."

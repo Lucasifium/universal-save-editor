@@ -1,6 +1,6 @@
 name = "Mario + Rabbids Kingdom Battle (Switch)"
 tab = "Team"
-accent = [230, 120, 50]
+color = "copper"
 markers = ["/myElements/=?myNamespace=GPM/myData/myCurrencies", "/myElements/=?myNamespace=FighterPresetRuntimeRepository"]
 subtitle = "Coins and Power Orbs."
 place = "RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure."

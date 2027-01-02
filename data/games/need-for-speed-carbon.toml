@@ -1,6 +1,6 @@
 name = "Need for Speed: Carbon"
 tab = "Career"
-accent = [70, 170, 120]
+color = "jade"
 kind = "Need for Speed: Carbon save"
 markers = ["/Career/Cash"]
 subtitle = "The cash of your career."

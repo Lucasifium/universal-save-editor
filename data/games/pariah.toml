@@ -1,6 +1,6 @@
 name = "Pariah"
 tab = "Player"
-accent = [130, 140, 90]
+color = "leaf"
 kind = "Pariah save"
 markers = []
 subtitle = "Health, weapon energy cores, ammo and the last unlocked chapter."

@@ -1,6 +1,6 @@
 name = "The Long Dark"
 tab = "Survivor"
-accent = [110, 170, 200]
+color = "sky"
 kind = "JSON"
 markers = ["/m_Dict/global/m_Condition_Serialized", "/m_Dict/global/m_Hunger_Serialized", "/m_Dict/global/m_Inventory_Serialized/m_SerializedItems"]
 subtitle = "Condition, hunger, thirst, fatigue, cold, skill points, materials, ammo, and medicine."

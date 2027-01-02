@@ -1,6 +1,6 @@
 name = "Ace Combat 2 (PlayStation)"
 tab = "Hangar"
-accent = [70, 110, 160]
+color = "blue"
 kind = "Ace Combat 2 save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change money and the aircraft owned in every slot."

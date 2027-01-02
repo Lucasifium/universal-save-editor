@@ -1,6 +1,6 @@
 name = "Onimusha 2: Samurai's Destiny (2025)"
 tab = "Slots"
-accent = [170, 50, 40]
+color = "coral"
 kind = "RE Engine save"
 markers = ["/#3cefe78b", "/Slots"]
 subtitle = "Money, souls and the counts of items, ammunition and gifts in every used slot."

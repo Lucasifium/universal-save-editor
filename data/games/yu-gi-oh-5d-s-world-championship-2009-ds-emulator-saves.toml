@@ -1,6 +1,6 @@
 name = "Yu-Gi-Oh! 5D's World Championship 2009 (DS, emulator saves)"
 tab = "General"
-accent = [200, 50, 50]
+color = "coral"
 kind = "Yu-Gi-Oh! 5D's World Championship 2009 save"
 markers = []
 subtitle = "Duel points."

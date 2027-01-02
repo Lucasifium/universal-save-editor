@@ -1,6 +1,6 @@
 name = "Remember Me"
 tab = "Nilin"
-accent = [240, 120, 40]
+color = "copper"
 kind = "Remember Me save"
 markers = ["/Nilin/PMP"]
 subtitle = "PMP, the points that unlock Pressens, and Nilin's health."

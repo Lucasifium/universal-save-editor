@@ -1,6 +1,6 @@
 name = "Jurassic World Evolution 2"
 tab = "Parks"
-accent = [90, 140, 90]
+color = "leaf"
 kind = "Jurassic World Evolution 2 career"
 markers = ["/Parks"]
 subtitle = "Park money and species genomes."

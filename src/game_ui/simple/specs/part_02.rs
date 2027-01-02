@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub(super) const DAVE: Spec = Spec {
     name: "Dave the Diver",
     tab: "Dave",
-    accent: (40, 150, 210),
+    color: "blue",
     kind: None,
     markers: &["/PlayerInfo/m_Gold", "/Ingredients"],
     subtitle: tx("Gold, Bei, research points, ingredients, materials, staff, and skills."),
@@ -31,7 +31,7 @@ pub(super) const DAVE: Spec = Spec {
 pub(super) const MWC: Spec = Spec {
     name: "My Winter Car",
     tab: "Finland",
-    accent: (120, 170, 210),
+    color: "blue",
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerMoneyBank", "/HomeElecUnpaidBills"],
     subtitle: tx("Money, bank account, hunger, thirst, fatigue, bills and fuel."),
@@ -68,7 +68,7 @@ pub(super) const MWC: Spec = Spec {
 pub(super) const MSC: Spec = Spec {
     name: "My Summer Car",
     tab: "Finland",
-    accent: (214, 168, 46),
+    color: "brass",
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerHunger"],
     subtitle: tx("Money, needs and bills, the Satsuma's fluids, wear, tuning and bolts, the fuel of the other vehicles, and the keys."),
@@ -93,7 +93,7 @@ pub(super) const MSC: Spec = Spec {
 pub(super) const ULTRAKILL: Spec = Spec {
     name: "ULTRAKILL",
     tab: "V1",
-    accent: (200, 30, 40),
+    color: "coral",
     kind: Some(".NET BinaryFormatter (GameProgressMoneyAndGear)"),
     markers: &["/money", "/rev0"],
     subtitle: tx("Points and weapons."),
@@ -131,7 +131,7 @@ pub(super) const ULTRAKILL: Spec = Spec {
 pub(super) const RE5: Spec = Spec {
     name: "Resident Evil 5",
     tab: "BSAA",
-    accent: (190, 120, 40),
+    color: "copper",
     kind: Some(crate::fmt::re5::KIND),
     markers: &["/Save/Money"],
     subtitle: tx("Money buys and upgrades weapons; exchange points buy the Bonus Features."),
@@ -208,7 +208,7 @@ pub(super) const RE5: Spec = Spec {
 pub(super) const ANNO1800: Spec = Spec {
     name: "Anno 1800",
     tab: "Company",
-    accent: (176, 140, 70),
+    color: "brass",
     kind: Some(crate::fmt::anno::KIND),
     markers: &["/Player/Coins"],
     subtitle: tx("Your company's coins (the load screen's total is kept equal) and the rest of its storage by GUID."),
@@ -225,7 +225,7 @@ pub(super) const ANNO1800: Spec = Spec {
 pub(super) const FTK: Spec = Spec {
     name: "For The King",
     tab: "Party",
-    accent: (196, 150, 60),
+    color: "brass",
     kind: None,
     markers: &["/m_GameInfo/m_GameDefinition", "/m_PlayerSerialize", "/m_GameStates/m_GameFlowStates/m_LifePool/$content"],
     subtitle: tx("Each hero's gold, level, XP, health and focus, and the party's life pool."),
@@ -257,7 +257,7 @@ pub(super) const FTK: Spec = Spec {
 pub(super) const LEGO_TSS: Spec = Spec {
     name: "LEGO Star Wars: The Skywalker Saga",
     tab: "Studs",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::lego_tss::KIND),
     markers: &["/Studs"],
     subtitle: tx("Studs."),
@@ -274,7 +274,7 @@ pub(super) const LEGO_TSS: Spec = Spec {
 pub(super) const LEGO_CLASSIC: Spec = Spec {
     name: "Older LEGO games",
     tab: "Studs",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::lego_classic::KIND),
     markers: &["/Studs"],
     subtitle: tx("The studs in this save."),
@@ -289,7 +289,7 @@ pub(super) const LEGO_CLASSIC: Spec = Spec {
 pub(super) const LEGO_COMPLETE_SAGA: Spec = Spec {
     name: "LEGO Star Wars: The Complete Saga",
     tab: "Saga",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::lego_classic::KIND_COMPLETE_SAGA),
     markers: &["/Studs", "/Chapters"],
     subtitle: tx("Studs, minikits, red bricks, characters, extras, and bonus levels."),
@@ -313,7 +313,7 @@ pub(super) const LEGO_COMPLETE_SAGA: Spec = Spec {
 pub(super) const XENOVERSE_2: Spec = Spec {
     name: "Dragon Ball Xenoverse 2",
     tab: "Account",
-    accent: (240, 140, 40),
+    color: "copper",
     kind: Some(crate::fmt::xenoverse2::KIND),
     markers: &["/Account/Zeni"],
     subtitle: tx("Zeni, medals, items, capsules, clothes, skills, character levels, experience, and attributes."),
@@ -353,7 +353,7 @@ pub(super) const XENOVERSE_2: Spec = Spec {
 pub(super) const X4: Spec = Spec {
     name: "X4: Foundations",
     tab: "Pilot",
-    accent: (80, 190, 230),
+    color: "sky",
     kind: Some(crate::fmt::x4::KIND),
     markers: &["/Credits"],
     subtitle: tx("Credits, faction standing, the pilot's inventory and the crew."),
@@ -373,7 +373,7 @@ pub(super) const X4: Spec = Spec {
 pub(super) const CMS21: Spec = Spec {
     name: "Car Mechanic Simulator 2021",
     tab: "Mechanic",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/globalDataWrapper/PlayerMoney", "/carsInGarage"],
     subtitle: tx("Money, level, experience, scrap, difficulty, barns, skills, garage upgrades, and car condition."),
@@ -410,7 +410,7 @@ pub(super) const CMS21: Spec = Spec {
 pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
     name: "Medieval Dynasty",
     tab: "Settler",
-    accent: (170, 130, 70),
+    color: "brass",
     kind: Some("Unreal Engine save (SAVE_Game_C)"),
     markers: &["/DynastyReputation", "/PlayerData"],
     subtitle: tx("Needs, skills, items, village storage, villagers, technology points, and world rules."),
@@ -469,7 +469,7 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
 pub(super) const ORI: Spec = Spec {
     name: "Ori and the Blind Forest",
     tab: "Ori",
-    accent: (90, 170, 230),
+    color: "blue",
     kind: Some(crate::fmt::ori::KIND),
     markers: &["/Ori"],
     subtitle: tx("Level, ability points, life and energy cells, keystones, mapstones and every skill and ability-tree upgrade."),
@@ -552,7 +552,7 @@ pub(super) const OMORI_CHARMS: &[(&str, &str)] = &[("2", "\"Gold\" Watch"), ("4"
 pub(super) const OMORI: Spec = Spec {
     name: "OMORI",
     tab: "OMORI",
-    accent: (150, 110, 200),
+    color: "violet",
     kind: None,
     markers: &["/party/_stressEnergyCount", "/party/_blackLetters", "/actors/_data/@a"],
     subtitle: tx("Money, character levels, experience, hearts, juice, snacks, toys, weapons, and charms."),
@@ -606,7 +606,7 @@ pub(super) const OMORI: Spec = Spec {
 pub(super) const ENDER_LILIES: Spec = Spec {
     name: "ENDER LILIES: Quietus of the Knights",
     tab: "Lily",
-    accent: (200, 205, 230),
+    color: "indigo",
     kind: Some("Unreal Engine save (SaveData)"),
     markers: &["/Player/Inventory", "/Player/SpiritEquip", "/GameMode/GameStats"],
     subtitle: tx("Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level."),
@@ -646,7 +646,7 @@ pub(super) const ES2_NAMES: &[(&str, &str)] = &[("crafting_resource_basic", "Cra
 pub(super) const ES2: Spec = Spec {
     name: "Everspace 2",
     tab: "Pilot",
-    accent: (64, 160, 230),
+    color: "blue",
     kind: Some("Unreal Engine save (PlayerData)"),
     markers: &["/credits", "/PlayerLevel", "/CraftingResourcesSaveState/Cargo"],
     subtitle: tx("Credits, level, experience and device upgrade tokens, and the crafting resources by name."),
@@ -674,7 +674,7 @@ pub(super) const ES2: Spec = Spec {
 pub(super) const MOONLIGHTER: Spec = Spec {
     name: "Moonlighter",
     tab: "Will",
-    accent: (226, 160, 56),
+    color: "brass",
     kind: None,
     markers: &["/gameSlot/willGold", "/gameSlot/willInventory"],
     subtitle: tx("Gold, days, invested money, backpack, equipment, and enchantment levels."),
@@ -699,7 +699,7 @@ pub(super) const MOONLIGHTER: Spec = Spec {
 pub(super) const MOONLIGHTER_SWITCH: Spec = Spec {
     name: "Moonlighter",
     tab: "Will",
-    accent: (226, 160, 56),
+    color: "brass",
     kind: None,
     markers: &["/gameSlots", "/globalAchievementStats"],
     subtitle: tx("Gold, days, invested money, backpack, equipment, and enchantment levels."),
@@ -738,7 +738,7 @@ pub(in crate::game_ui::simple) const MOONLIGHTER_BACKPACK: List = List {
 pub(super) const WASTELAND2: Spec = Spec {
     name: "Wasteland 2",
     tab: "Rangers",
-    accent: (196, 120, 48),
+    color: "copper",
     kind: Some(crate::fmt::wasteland2::KIND),
     markers: &["/save/pcs/pc/0/xp"],
     subtitle: tx("Your rangers' levels, points, attributes, skills and the items they carry."),
@@ -769,7 +769,7 @@ pub(super) const WASTELAND2: Spec = Spec {
 pub(super) const ATOM: Spec = Spec {
     name: "ATOM RPG",
     tab: "Party",
-    accent: (150, 130, 80),
+    color: "brass",
     kind: None,
     markers: &["/0/class", "/0/stats/xp", "/0/stats/level"],
     subtitle: tx("Character levels, experience, attributes, skills, and inventory."),
@@ -806,7 +806,7 @@ pub(super) const ATOM: Spec = Spec {
 pub(super) const MORTAL_SHELL: Spec = Spec {
     name: "Mortal Shell",
     tab: "Fallgrim",
-    accent: (150, 140, 120),
+    color: "brass",
     kind: Some("Unreal Engine save (ServerSaveGame_C)"),
     markers: &["/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"],
     subtitle: tx("Tar, shell points, max health, deaths, new game plus, Glimpses, and consumables."),
@@ -913,7 +913,7 @@ pub(super) const MORTAL_SHELL: Spec = Spec {
 pub(super) const MORTAL_SHELL_2: Spec = Spec {
     name: "Mortal Shell II",
     tab: "Harbinger",
-    accent: (176, 120, 96),
+    color: "coral",
     kind: Some("Unreal Engine save (SpartaSaveGame)"),
     markers: &["/SaveObjects/BP_SpartaPlayerSaveObject_C/CumulativeGold", "/SaveObjects/BP_SpartaPlayerSaveObject_C/DropItems"],
     subtitle: tx("Gold, Gloom, Glimpses, and lifetime totals."),
@@ -1022,7 +1022,7 @@ pub(super) const MORTAL_SHELL_2: Spec = Spec {
 pub(super) const COTW: Spec = Spec {
     name: "theHunter: Call of the Wild",
     tab: "Hunter",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::adf::KIND),
     markers: &["/Hunter/Cash"],
     subtitle: tx("Money, level, experience, skill points, and perk points."),
@@ -1038,7 +1038,7 @@ pub(super) const COTW: Spec = Spec {
 pub(super) const COTW_ANIMALS: Spec = Spec {
     name: "theHunter: Call of the Wild",
     tab: "Reserve",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::adf_pop::KIND),
     markers: &["/Reserve/Animals"],
     subtitle: tx("Every animal with its weight, trophy score and medal, and the hunting pressure on the map."),
@@ -1055,7 +1055,7 @@ pub(super) const COTW_ANIMALS: Spec = Spec {
 pub(super) const BEAMNG: Spec = Spec {
     name: "BeamNG.drive",
     tab: "Career",
-    accent: (240, 120, 30),
+    color: "copper",
     kind: None,
     markers: &["/money/value", "/beamXP/value"],
     subtitle: tx("Money, experience, skills, and reputation."),
@@ -1072,7 +1072,7 @@ pub(super) const BEAMNG: Spec = Spec {
 pub(super) const FOREST: Spec = Spec {
     name: "The Forest",
     tab: "Survivor",
-    accent: (90, 140, 70),
+    color: "leaf",
     kind: Some(crate::fmt::forest::KIND),
     markers: &["/Inventory"],
     subtitle: tx("Health, stamina, energy, hunger, thirst, sanity, strength, and items."),
@@ -1117,7 +1117,7 @@ pub(super) const FOREST: Spec = Spec {
 pub(super) const YAKUZA3: Spec = Spec {
     name: "Yakuza 3 Remastered",
     tab: "Kiryu",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::yakuza_old::KIND_Y3),
     markers: &["/Kiryu/Money"],
     subtitle: tx("Kiryu's money, the hostess club's money and his experience."),
@@ -1135,7 +1135,7 @@ pub(super) const YAKUZA3: Spec = Spec {
 pub(super) const YAKUZA4: Spec = Spec {
     name: "Yakuza 4 Remastered",
     tab: "Characters",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::yakuza_old::KIND_Y4),
     markers: &["/Kiryu/Money"],
     subtitle: tx("Each of the four playable characters' money, experience, skill orbs and eco points."),
@@ -1167,7 +1167,7 @@ pub(super) const YAKUZA4: Spec = Spec {
 pub(super) const YAKUZA5: Spec = Spec {
     name: "Yakuza 5 Remastered",
     tab: "Characters",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::yakuza_old::KIND_Y5),
     markers: &["/Haruka/Money"],
     subtitle: tx("Money, experience and skill orbs for each of the five playable characters."),
@@ -1211,7 +1211,7 @@ pub(super) const YAKUZA5: Spec = Spec {
 pub(super) const ISHIN: Spec = Spec {
     name: "Like a Dragon: Ishin!",
     tab: "Items",
-    accent: (190, 40, 50),
+    color: "coral",
     kind: Some(crate::fmt::ishin::KIND),
     markers: &["/Materials", "/Valuables"],
     subtitle: tx("Food, materials, Virtue, ammo, and experience."),
@@ -1261,7 +1261,7 @@ pub(super) const ISHIN: Spec = Spec {
 pub(super) const SALT: Spec = Spec {
     name: "Salt and Sanctuary",
     tab: "Character",
-    accent: (196, 180, 150),
+    color: "brass",
     kind: Some(crate::fmt::saltsanc::KIND),
     markers: &["/Character/Salt", "/Character/Gold"],
     subtitle: tx("Level, salt, gold, kills, deaths, corruption, new game plus, creed, and devotion."),
@@ -1307,7 +1307,7 @@ pub(super) const SALT: Spec = Spec {
 pub(super) const DRAKENSANG: Spec = Spec {
     name: "Drakensang",
     tab: "Heroes",
-    accent: (176, 120, 70),
+    color: "copper",
     kind: Some("SQLite database"),
     markers: &["/_Instance_PC/0/Stufe", "/_Instance_PC/0/UpgradeXP"],
     subtitle: tx("Hero levels, adventure points, life, endurance, astral energy, attributes, and talents."),
@@ -1338,7 +1338,7 @@ pub(super) const DRAKENSANG: Spec = Spec {
 pub(super) const ALPHA: Spec = Spec {
     name: "Alpha Protocol",
     tab: "Agent",
-    accent: (170, 150, 110),
+    color: "brass",
     kind: Some(crate::fmt::alphaprotocol::KIND),
     markers: &["/Agent/Money", "/Agent/PlayerLevel"],
     subtitle: tx("Money, experience, skill points, skill ranks, ammunition and gadgets."),
@@ -1367,7 +1367,7 @@ pub(super) const ALPHA: Spec = Spec {
 pub(super) const TYRANNY: Spec = Spec {
     name: "Tyranny",
     tab: "Party",
-    accent: (190, 90, 60),
+    color: "coral",
     kind: Some(crate::fmt::obsidian::KIND),
     markers: &["/Party/Money", "/Characters"],
     subtitle: tx("Money, camping supplies, and each character's experience, attributes, skill points and skills."),
@@ -1399,7 +1399,7 @@ pub(super) const TYRANNY: Spec = Spec {
 pub(super) const JEDI_FO: Spec = Spec {
     name: "Star Wars Jedi: Fallen Order / Survivor",
     tab: "Cal Kestis",
-    accent: (60, 150, 220),
+    color: "blue",
     kind: Some(crate::fmt::jedi::KIND),
     markers: &["/Skill points/Unspent skill points"],
     subtitle: tx("Skill points, health upgrades, force upgrades, stims, and deaths."),
@@ -1441,7 +1441,7 @@ pub(super) const JEDI_FO: Spec = Spec {
 pub(super) const SR3: Spec = Spec {
     name: "Saints Row: The Third (and Remastered)",
     tab: "Boss",
-    accent: (150, 60, 190),
+    color: "violet",
     kind: Some(crate::fmt::sr3::KIND),
     markers: &["/Player/Cash (in cents)"],
     subtitle: tx("Cash and the crib stash (in cents), respect level and respect, stunt jumps, barnstorms and difficulty."),
@@ -1468,7 +1468,7 @@ pub(super) const SR3: Spec = Spec {
 pub(super) const SR4: Spec = Spec {
     name: "Saints Row IV",
     tab: "President",
-    accent: (120, 70, 200),
+    color: "violet",
     kind: Some(crate::fmt::sr4::KIND),
     markers: &["/Player/Cash (in cents)"],
     subtitle: tx("Cash (in cents), data clusters, respect level and respect."),
@@ -1491,7 +1491,7 @@ pub(super) const SR4: Spec = Spec {
 pub(super) const WD2: Spec = Spec {
     name: "Watch Dogs 2",
     tab: "Marcus",
-    accent: (230, 60, 110),
+    color: "rose",
     kind: Some(crate::fmt::wd2::KIND),
     markers: &[],
     subtitle: tx("Money, followers, research points, and lifetime totals."),
@@ -1511,7 +1511,7 @@ pub(super) const WD2: Spec = Spec {
 pub(super) const FABLE: Spec = Spec {
     name: "Fable: The Lost Chapters",
     tab: "Albion",
-    accent: (170, 130, 60),
+    color: "brass",
     kind: Some(crate::fmt::fable::KIND),
     markers: &["/Hero/Gold"],
     subtitle: tx("Gold, morality, renown, age, and experience."),
@@ -1528,7 +1528,7 @@ pub(super) const FABLE: Spec = Spec {
 pub(super) const WANDERING_SWORD: Spec = Spec {
     name: "Wandering Sword",
     tab: "Jianghu",
-    accent: (176, 64, 48),
+    color: "coral",
     kind: Some("Unreal Engine save (JHSaveGame)"),
     markers: &["/Money", "/MapName"],
     subtitle: tx("Your money and play time."),
@@ -1551,7 +1551,7 @@ pub(super) const WANDERING_SWORD: Spec = Spec {
 pub(super) const STELLAR_BLADE: Spec = Spec {
     name: "Stellar Blade",
     tab: "Eve",
-    accent: (200, 205, 220),
+    color: "",
     kind: Some("Unreal Engine save (SBSaveGame)"),
     markers: &["/DataMap_SBActor/PlayerActor/HP", "/DataMap_SBItem/Item/Inventory"],
     subtitle: tx("Health, shield, level, experience, skill points, play time, difficulty, and items."),
@@ -1646,7 +1646,7 @@ pub(super) const PRAGMATA_PERKS: &[(&str, &str)] = &[
 pub(super) const PRAGMATA: Spec = Spec {
     name: "Pragmata",
     tab: "Hugh & Diana",
-    accent: (120, 190, 230),
+    color: "sky",
     kind: Some("RE Engine save"),
     markers: &["/#7c416083/_GameSaveDataList/@4249498766/_InventoryItems", "/#7c416083/_GameSaveDataList/@3874718496/_PurchaseWeapons"],
     subtitle: tx("Rank points, new game plus, play time, items, currencies, weapon levels, and perks."),
@@ -1692,7 +1692,7 @@ pub(super) const PRAGMATA: Spec = Spec {
 pub(super) const SLIME_RANCHER: Spec = Spec {
     name: "Slime Rancher",
     tab: "Ranch",
-    accent: (230, 120, 170),
+    color: "orchid",
     kind: Some(crate::fmt::slime::KIND),
     markers: &["/Player/Newbucks"],
     subtitle: tx("Newbucks, health, energy, radiation, slime keys, vacpack upgrades, refinery, plort market, and items."),
@@ -1772,7 +1772,7 @@ pub(super) const SLIME_RANCHER: Spec = Spec {
 pub(super) const SLIME_RANCHER_2: Spec = Spec {
     name: "Slime Rancher 2",
     tab: "Ranch",
-    accent: (240, 130, 150),
+    color: "rose",
     kind: Some(crate::fmt::slime2::KIND),
     markers: &["/Player/Newbucks"],
     subtitle: tx("Newbucks, currencies, health, energy, vacpack upgrades, upgrade parts, refinery, items, and ranch upgrades."),
@@ -1869,7 +1869,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
 pub(super) const SUBNAUTICA2: Spec = Spec {
     name: "Subnautica 2",
     tab: "Survival",
-    accent: (46, 196, 214),
+    color: "sky",
     kind: Some("Subnautica 2 save"),
     markers: &["/Save"],
     subtitle: tx("Health, oxygen, food, water, inventory, and storage."),
@@ -1897,7 +1897,7 @@ pub(super) const SUBNAUTICA2: Spec = Spec {
 pub(super) const HZD: Spec = Spec {
     name: "Horizon Zero Dawn",
     tab: "Aloy",
-    accent: (222, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::hzd::KIND),
     markers: &["/Aloy/Metal shards"],
     subtitle: tx("Metal shards, skill points and every named resource, with level and experience shown."),
@@ -1929,7 +1929,7 @@ pub(super) const HZD: Spec = Spec {
 pub(super) const HFW: Spec = Spec {
     name: "Horizon Forbidden West",
     tab: "Aloy",
-    accent: (222, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::hzd::KIND_FW),
     markers: &["/Aloy/Metal shards"],
     subtitle: tx("Metal shards, skill points, and resources."),
@@ -1961,7 +1961,7 @@ pub(super) const HFW: Spec = Spec {
 pub(super) const SLEEPING_DOGS: Spec = Spec {
     name: "Sleeping Dogs",
     tab: "Wei",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: Some(crate::fmt::sleeping_dogs::KIND),
     markers: &["/Wei/Money"],
     subtitle: tx("Money, experience, and skill points."),
@@ -1981,7 +1981,7 @@ pub(super) const SLEEPING_DOGS: Spec = Spec {
 pub(super) const DXMD: Spec = Spec {
     name: "Deus Ex: Mankind Divided",
     tab: "Adam",
-    accent: (214, 160, 50),
+    color: "brass",
     kind: Some(crate::fmt::dxmd::KIND),
     markers: &["/Adam/Credits"],
     subtitle: tx("Credits, Praxis kits, crafting parts and ammo stacks."),
@@ -2013,7 +2013,7 @@ pub(super) const DXMD: Spec = Spec {
 pub(super) const ATOMIC_HEART: Spec = Spec {
     name: "Atomic Heart",
     tab: "P-3",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::atomic_heart::KIND),
     markers: &["/Save/Stacks found"],
     subtitle: tx("Metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells, and microelectronics."),

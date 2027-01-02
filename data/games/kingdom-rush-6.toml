@@ -1,6 +1,6 @@
 name = "Kingdom Rush 6: Genesis TD"
 tab = "Kingdom"
-accent = [200, 150, 50]
+color = "brass"
 kind = "Lua table"
 markers = ["/gems", "/upgrades_trees/hero_gerald", "/powers/selected", "/items/status/hearts"]
 subtitle = "Gems, difficulty, items, level stars and hero experience."

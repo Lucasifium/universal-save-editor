@@ -1,6 +1,6 @@
 name = "Resident Evil Village"
 tab = "Ethan"
-accent = [140, 60, 90]
+color = "rose"
 kind = "RE Engine save"
 markers = ["/#7c416083/SaveList/=74 FD C7 2D BD F7 02 03 15 74 94 9C E9 E5 2C 4A/money", "/#7c416083/SaveList/=74 FD C7 2D BD F7 02 03 15 74 94 9C E9 E5 2C 4A/datas"]
 subtitle = "Lei, rank points, records and the stack sizes in the inventory, with every item by name."

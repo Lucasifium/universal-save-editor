@@ -1,6 +1,6 @@
 name = "Crime Boss: Rockay City"
 tab = "Empire"
-accent = [230, 60, 110]
+color = "rose"
 markers = ["/financeManagerData/balance", "/stashManagerData/army"]
 subtitle = "Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister."
 place = 'CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss.'

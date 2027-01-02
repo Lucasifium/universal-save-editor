@@ -1,6 +1,6 @@
 name = "PIGFACE"
 tab = "Exit"
-accent = [200, 60, 90]
+color = "rose"
 markers = ["/_totalMoney", "/_adhesiveAmount", "/_hospitalAmount"]
 subtitle = "Money, parts, kills and deaths."
 place = 'pfSaveData from AppData\LocalLow\titolovesyou\PIGFACE.'

@@ -1,6 +1,6 @@
 name = "Lucius II"
 tab = "Lucius"
-accent = [170, 40, 40]
+color = "coral"
 kind = ".NET BinaryFormatter (List)"
 markers = ["/**/LifeLines", "/**/skillpoints"]
 subtitle = "Skill points, lifelines, experience, health and mana."

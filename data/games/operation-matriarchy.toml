@@ -1,6 +1,6 @@
 name = "Operation Matriarchy"
 tab = "Player"
-accent = [110, 120, 90]
+color = "leaf"
 kind = "Operation Matriarchy save"
 markers = ["/Player/Health"]
 subtitle = "Health and the ammunition of each weapon."

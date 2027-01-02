@@ -1,6 +1,6 @@
 name = "Subsistence"
 tab = "Survivor"
-accent = [90, 140, 170]
+color = "sky"
 kind = "Unreal Engine 3 save"
 markers = ["/SerializedWorldData/0/DayNum", "/PersistentMapFileName"]
 subtitle = "Day, time of day, health, strength, hunger, hydration, nutrition, and base power."

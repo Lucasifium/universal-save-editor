@@ -1,6 +1,6 @@
 name = "The Callisto Protocol"
 tab = "Inventory"
-accent = [190, 70, 60]
+color = "coral"
 kind = "The Callisto Protocol save"
 markers = ["/Wallet/Credits"]
 subtitle = "Callisto Credits and the ammunition in every inventory slot, up to a full stack."

@@ -1,6 +1,6 @@
 name = "Hexen"
 tab = "Hero"
-accent = [110, 80, 50]
+color = "copper"
 kind = "Hexen save"
 markers = ["/Hero/Blue mana"]
 subtitle = "Mana, weapons and carried items."

@@ -1,6 +1,6 @@
 name = "Plants vs. Zombies: Replanted"
 tab = "Profile"
-accent = [120, 185, 65]
+color = "leaf"
 kind = "Plants vs. Zombies: Replanted profile"
 markers = ["/Adventure", "/Shop"]
 subtitle = "Money, the Adventure level, game modes and Crazy Dave's shop."

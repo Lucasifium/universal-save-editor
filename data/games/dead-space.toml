@@ -1,6 +1,6 @@
 name = "Dead Space (2008)"
 tab = "Isaac"
-accent = [160, 70, 50]
+color = "coral"
 kind = "Dead Space save"
 markers = ["/Isaac/Credits"]
 subtitle = "Credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe."

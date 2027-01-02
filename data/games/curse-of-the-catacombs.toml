@@ -1,6 +1,6 @@
 name = "Curse of the Catacombs"
 tab = "Game"
-accent = [110, 80, 160]
+color = "violet"
 kind = "Curse of the Catacombs save"
 markers = ["/Game/Bolts", "/Keys"]
 subtitle = "Health, bolts, nukes, potions and keys."

@@ -1,6 +1,6 @@
 name = "Anachronox"
 tab = "Party"
-accent = [70, 80, 150]
+color = "indigo"
 kind = "Anachronox save"
 markers = ["/Party/Money"]
 subtitle = "Money and healing supplies."

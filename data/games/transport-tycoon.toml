@@ -1,6 +1,6 @@
 name = "Transport Tycoon"
 tab = "Companies"
-accent = [80, 130, 80]
+color = "leaf"
 kind = "Transport Tycoon save"
 markers = ["/Companies"]
 subtitle = "The money and loan of every company."

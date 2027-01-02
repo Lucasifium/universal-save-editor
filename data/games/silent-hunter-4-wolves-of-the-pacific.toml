@@ -1,6 +1,6 @@
 name = "Silent Hunter 4: Wolves of the Pacific"
 tab = "Career"
-accent = [60, 120, 140]
+color = "sky"
 kind = "INI / config"
 markers = ["/CareerTrack 1.CareerStatusLast/PlayerCurrentRenown", "/CareerTrack 1.CareerStatusLast/PlayerTonnageSunk"]
 subtitle = "The captain's renown, rating, finished patrols and sunk tonnage."

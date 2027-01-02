@@ -1,6 +1,6 @@
 name = "Dragon Quest VI"
 tab = "Party"
-accent = [60, 90, 190]
+color = "indigo"
 kind = "Dragon Quest VI save"
 markers = []
 subtitle = "Gold, the bank, and the experience, HP and MP of each character in every slot."

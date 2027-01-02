@@ -1,6 +1,6 @@
 name = "Lollipop Chainsaw RePOP"
 tab = "Player"
-accent = [240, 80, 150]
+color = "rose"
 kind = "Unreal Engine save (BP_SaveData_C)"
 markers = ["/SaveData/StoryModeData/PlayStage/MedalTotal", "/SaveData/StoryModeData/PlayStage/PlatinumTotal"]
 subtitle = "Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode."

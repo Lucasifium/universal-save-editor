@@ -1,6 +1,6 @@
 name = "GRIS"
 tab = "Mementos"
-accent = [150, 120, 170]
+color = "violet"
 kind = "GRIS progress"
 markers = ["/Mementos"]
 subtitle = "The mementos found, and whether the story is finished."

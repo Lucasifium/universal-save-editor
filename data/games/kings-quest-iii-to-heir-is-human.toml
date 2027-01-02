@@ -1,6 +1,6 @@
 name = "King's Quest III: To Heir Is Human"
 tab = "Gwydion"
-accent = [120, 100, 180]
+color = "violet"
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=KQ3"]
 subtitle = "Score and everything Gwydion carries."

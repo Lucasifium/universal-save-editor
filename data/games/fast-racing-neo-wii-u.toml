@@ -1,6 +1,6 @@
 name = "FAST Racing NEO (Wii U)"
 tab = "Garage"
-accent = [30, 150, 210]
+color = "sky"
 kind = "FAST Racing NEO save"
 markers = ["/Vehicles unlocked"]
 subtitle = "How many vehicles and leagues are open, the jukebox and the online points."

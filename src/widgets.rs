@@ -422,7 +422,8 @@ thread_local! {
 /// The window width from which a number box has its −/+ and its limit beside it.
 const WIDE: f32 = 520.0;
 
-fn narrow(ui: &Ui) -> bool {
+/// Whether the window is too narrow for −/+ and limits beside number boxes.
+pub fn narrow(ui: &Ui) -> bool {
     ui.ctx().screen_rect().width() < WIDE
 }
 

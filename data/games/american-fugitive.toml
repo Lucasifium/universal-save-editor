@@ -1,6 +1,6 @@
 name = "American Fugitive"
 tab = "Fugitive"
-accent = [190, 80, 50]
+color = "coral"
 kind = "BSON"
 markers = ["/MGR_PLAYERPERSISTANTDATA.Cash", "/MGR_PLAYERPERSISTANTDATAUpgradePoints", "/Unlocks"]
 subtitle = "Cash, upgrade points, health, ammunition and upgrade levels."

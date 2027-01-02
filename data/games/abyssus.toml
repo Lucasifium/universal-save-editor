@@ -1,6 +1,6 @@
 name = "Abyssus"
 tab = "Profile"
-accent = [40, 130, 170]
+color = "sky"
 kind = "Unreal Engine save (RSaveGame)"
 markers = ["/SaveGameData/SoulFragments", "/SaveGameData/NumDifficultyPoints"]
 subtitle = "Soul fragments and difficulty points."

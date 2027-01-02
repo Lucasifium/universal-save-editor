@@ -1,6 +1,6 @@
 name = "Earthlock"
 tab = "Party"
-accent = [90, 150, 130]
+color = "jade"
 kind = "Earthlock save"
 markers = ["/m_partySave", "/m_questSave"]
 subtitle = "Money and the level of everyone in the party."

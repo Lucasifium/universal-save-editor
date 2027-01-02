@@ -1,6 +1,6 @@
 name = "Covert Ops: Nuclear Dawn (PlayStation)"
 tab = "Player"
-accent = [70, 90, 120]
+color = "blue"
 kind = "Covert Ops: Nuclear Dawn save"
 markers = ["/Player/Health"]
 subtitle = "You can change health, and the items carried and in the item box."

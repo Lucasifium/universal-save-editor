@@ -1,6 +1,6 @@
 name = "CRYSTAR"
 tab = "Fighters"
-accent = [90, 150, 200]
+color = "blue"
 kind = "CRYSTAR save"
 markers = ["/Fighters/Rei/Level", "/Bag/Essence"]
 subtitle = "Essence, the level, experience and stats of all four fighters, materials and food."

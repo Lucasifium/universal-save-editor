@@ -1,6 +1,6 @@
 name = "East Side Story: A Carol Reed Mystery"
 tab = "Inventory"
-accent = [90, 140, 120]
+color = "jade"
 kind = "Wintermute Engine save"
 markers = ["/Story/oil_blue_latch_down/Value"]
 subtitle = "Items, and the state of the story under the names the game uses."

@@ -1,6 +1,6 @@
 name = "Just Die Already"
 tab = "Retirement"
-accent = [200, 120, 60]
+color = "copper"
 kind = "JSON"
 markers = ["/JDPlayerResourceSystem/properties"]
 subtitle = "The tickets you hold."

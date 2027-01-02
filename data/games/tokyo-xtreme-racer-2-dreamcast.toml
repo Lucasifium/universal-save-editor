@@ -1,6 +1,6 @@
 name = "Tokyo Xtreme Racer 2 (Dreamcast)"
 tab = "Garage"
-accent = [200, 90, 50]
+color = "coral"
 kind = "Tokyo Xtreme Racer 2 save"
 markers = ["/Player/CP"]
 subtitle = "CP, the day, races, wins and losses."

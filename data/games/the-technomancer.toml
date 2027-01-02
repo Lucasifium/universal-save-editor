@@ -1,6 +1,6 @@
 name = "The Technomancer"
 tab = "Hero"
-accent = [80, 130, 190]
+color = "blue"
 kind = "The Technomancer save"
 markers = ["/Party/Serum", "/Player/Experience"]
 subtitle = "Serum, experience of the hero and the companions, potions and crafting parts."

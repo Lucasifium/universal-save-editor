@@ -1,6 +1,6 @@
 name = "Speed Devils (Dreamcast)"
 tab = "Driver"
-accent = [200, 50, 40]
+color = "coral"
 kind = "Speed Devils (Dreamcast) save"
 markers = []
 subtitle = "Your driver's money."

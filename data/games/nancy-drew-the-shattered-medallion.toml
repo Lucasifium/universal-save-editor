@@ -1,6 +1,6 @@
 name = "Nancy Drew: The Shattered Medallion"
 tab = "Progress"
-accent = [150, 80, 70]
+color = "coral"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Shattered Medallion"]
 subtitle = "What your phone can do and the list of tasks."

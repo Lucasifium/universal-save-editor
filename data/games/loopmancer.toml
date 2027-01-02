@@ -1,6 +1,6 @@
 name = "Loopmancer"
 tab = "Xiang Zixu"
-accent = [220, 60, 90]
+color = "rose"
 kind = "Unreal Engine save (BSaveGame)"
 markers = ["/SaveGameData/PlayerData/OwnCash", "/SaveGameData/PlayerData/OwnCore"]
 subtitle = "Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets."

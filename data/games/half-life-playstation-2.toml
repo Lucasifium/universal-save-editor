@@ -1,6 +1,6 @@
 name = "Half-Life (PlayStation 2)"
 tab = "Player"
-accent = [200, 120, 30]
+color = "copper"
 kind = "Half-Life save (PlayStation 2)"
 markers = []
 subtitle = "You can change health, armor, the flashlight and ammo."

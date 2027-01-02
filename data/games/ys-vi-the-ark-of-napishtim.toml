@@ -1,6 +1,6 @@
 name = "Ys VI: The Ark of Napishtim"
 tab = "Adol"
-accent = [50, 110, 190]
+color = "blue"
 kind = "Ys VI save"
 markers = ["/Adol/Gold", "/Adol/Max HP"]
 subtitle = "Gold and HP."

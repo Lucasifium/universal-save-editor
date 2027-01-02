@@ -1,6 +1,6 @@
 name = "Battlestar Galactica (PlayStation 2)"
 tab = "Extras"
-accent = [70, 90, 120]
+color = "blue"
 kind = "Battlestar Galactica save"
 markers = ["/Extras/Series links", "/Unlockables/Unlockable 1"]
 subtitle = "You can change extras, cheats, and unlockables."

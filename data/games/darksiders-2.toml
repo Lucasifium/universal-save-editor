@@ -1,6 +1,6 @@
 name = "Darksiders II"
 tab = "Hero"
-accent = [120, 80, 170]
+color = "violet"
 kind = "Darksiders II save"
 markers = ["/Hero/Gilt"]
 subtitle = "Gilt, skill points, health and wrath potions, and the points in every skill Death has learned."

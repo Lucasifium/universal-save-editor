@@ -1,6 +1,6 @@
 name = "Legend of Mana"
 tab = "Party"
-accent = [110, 170, 90]
+color = "leaf"
 kind = "Legend of Mana save"
 markers = ["/Party/Lucre"]
 subtitle = "Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet."

@@ -1,6 +1,6 @@
 name = "Dark Envoy"
 tab = "Loot"
-accent = [90, 80, 160]
+color = "indigo"
 kind = "Dark Envoy save"
 markers = ["/Loot/Gold"]
 subtitle = "Gold, soul cores, ingots and health."

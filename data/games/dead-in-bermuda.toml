@@ -1,6 +1,6 @@
 name = "Dead in Bermuda"
 tab = "Camp"
-accent = [60, 140, 120]
+color = "jade"
 kind = "Easy Save 2 file"
 markers = ["/WaterSupplies", "/RemainingPlaneUses", "/Inventory"]
 subtitle = "Water, the fire, the day and everything in the inventory."

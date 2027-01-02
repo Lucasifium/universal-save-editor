@@ -1,6 +1,6 @@
 name = "Mario vs. Donkey Kong 2: March of the Minis"
 tab = "High scores"
-accent = [210, 60, 50]
+color = "coral"
 kind = "Mario vs. Donkey Kong 2: March of the Minis save"
 markers = []
 subtitle = "High scores and MINIMARIO cards."

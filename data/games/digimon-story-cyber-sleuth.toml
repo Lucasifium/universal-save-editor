@@ -1,6 +1,6 @@
 name = "Digimon Story Cyber Sleuth: Complete Edition"
 tab = "Sleuth"
-accent = [60, 130, 210]
+color = "blue"
 kind = "Digimon Story Cyber Sleuth save"
 markers = ["/Stories", "/Party"]
 subtitle = "Money, party memory, Digimon stats, supplies, equipment, and farm goods."

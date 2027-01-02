@@ -1,6 +1,6 @@
 name = "Divinity II: Developer's Cut"
 tab = "Hero"
-accent = [170, 70, 50]
+color = "coral"
 kind = "Divinity II save"
 markers = ["/Hero/Gold", "/Hero/Experience debt"]
 subtitle = "Gold, experience, unspent points and attributes (no attributes in a save made in dragon form)."

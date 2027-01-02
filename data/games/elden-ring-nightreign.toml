@@ -1,6 +1,6 @@
 name = "Elden Ring Nightreign"
 tab = "Characters"
-accent = [120, 110, 200]
+color = "indigo"
 kind = "Elden Ring Nightreign save"
 markers = ["/Characters/0/Murks", "/Characters/0/Sigs"]
 subtitle = "Murks, Sigs, relic effects, and curses."

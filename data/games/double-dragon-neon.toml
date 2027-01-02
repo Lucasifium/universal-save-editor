@@ -1,6 +1,6 @@
 name = "Double Dragon Neon"
 tab = "Progress"
-accent = [240, 60, 180]
+color = "orchid"
 kind = "Double Dragon Neon save"
 markers = ["/Money"]
 subtitle = "The money you spend in the shops."

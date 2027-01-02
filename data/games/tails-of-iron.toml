@@ -1,6 +1,6 @@
 name = "Tails of Iron"
 tab = "Redgi"
-accent = [170, 90, 60]
+color = "coral"
 markers = ["/m_ArrowAmmoCount", "/m_CollectedBluePrints", "/MaxHealth"]
 subtitle = "Health, ammunition and the weapon types you can use."
 place = "PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles."

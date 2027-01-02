@@ -1,6 +1,6 @@
 name = "Zone of the Enders (PlayStation 2)"
 tab = "Jehuty"
-accent = [70, 150, 170]
+color = "sky"
 kind = "Zone of the Enders save"
 markers = ["/Jehuty/Enemies defeated", "/Ammo/Javelin"]
 subtitle = "You can change ammo of every sub-weapon and enemies defeated."

@@ -1,6 +1,6 @@
 name = "The Hong Kong Massacre"
 tab = "Progress"
-accent = [200, 40, 60]
+color = "rose"
 kind = ".NET BinaryFormatter (GlobalGameStatistics+PlayerData)"
 markers = ["/WeaponUpgradeStatusPistol", "/PlayerGamePoints"]
 subtitle = "Points, unlocked levels and the upgrades of all four weapons."

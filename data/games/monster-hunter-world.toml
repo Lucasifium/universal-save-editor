@@ -1,6 +1,6 @@
 name = "Monster Hunter: World"
 tab = "Hunters"
-accent = [200, 150, 70]
+color = "brass"
 kind = "Monster Hunter: World save"
 markers = ["/Hunters/0/Slot", "/Format"]
 subtitle = "Zenny, research points, items, ammo, materials, and decorations."

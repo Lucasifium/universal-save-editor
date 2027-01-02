@@ -1,6 +1,6 @@
 name = "Bastion"
 tab = "The Kid"
-accent = [210, 120, 60]
+color = "copper"
 kind = "Bastion save"
 markers = ["/The Kid/Fragments"]
 subtitle = "Fragments and the upgrade items you hold for each weapon."

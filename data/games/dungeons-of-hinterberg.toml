@@ -1,6 +1,6 @@
 name = "Dungeons of Hinterberg"
 tab = "Inventory"
-accent = [70, 140, 110]
+color = "jade"
 markers = ["/Value/data/hinterbucks", "/Value/data/itemDatabase"]
 subtitle = "Your Hinterbucks."
 place = "The Inventory.hb file from the save folder."

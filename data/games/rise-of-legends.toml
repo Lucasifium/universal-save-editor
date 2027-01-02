@@ -1,6 +1,6 @@
 name = "Rise of Nations: Rise of Legends"
 tab = "Campaign"
-accent = [150, 100, 50]
+color = "copper"
 kind = "XML"
 markers = ["/ROOT/GAMESETUPDATA/CTW/CTW_STATE"]
 subtitle = "Wealth, and military, research, magic and hero points of the campaign."

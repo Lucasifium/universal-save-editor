@@ -1,6 +1,6 @@
 name = "Game Dev Tycoon"
 tab = "Studio"
-accent = [70, 160, 230]
+color = "blue"
 kind = "Game Dev Tycoon save"
 markers = ["/Saves/0/Cash"]
 subtitle = "Money, fans, research points, staff limit, and company level."

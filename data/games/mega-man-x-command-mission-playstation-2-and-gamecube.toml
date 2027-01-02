@@ -1,6 +1,6 @@
 name = "Mega Man X: Command Mission (PlayStation 2 and GameCube)"
 tab = "Zenny"
-accent = [50, 100, 200]
+color = "blue"
 kind = "Mega Man X: Command Mission save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change Zenny and Force Metal energy."

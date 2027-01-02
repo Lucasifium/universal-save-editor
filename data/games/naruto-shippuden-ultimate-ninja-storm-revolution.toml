@@ -1,6 +1,6 @@
 name = "Naruto Shippuden: Ultimate Ninja Storm Revolution"
 tab = "Ninja"
-accent = [215, 95, 35]
+color = "coral"
 kind = "Naruto Shippuden: Ultimate Ninja Storm Revolution save"
 markers = ["/Ninja/Ryo", "/Ninja/Medals"]
 subtitle = "Your Ryo, medals and tickets."

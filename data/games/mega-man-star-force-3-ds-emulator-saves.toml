@@ -1,6 +1,6 @@
 name = "Mega Man Star Force 3 (DS, emulator saves)"
 tab = "General"
-accent = [60, 120, 220]
+color = "blue"
 kind = "Mega Man Star Force 3 save"
 markers = []
 subtitle = "Zenny and sub cards."

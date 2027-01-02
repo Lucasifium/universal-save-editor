@@ -1,6 +1,6 @@
 name = "Midnight Fight Express"
 tab = "Player"
-accent = [230, 80, 60]
+color = "coral"
 kind = "Midnight Fight Express save"
 markers = ["/Numbers/0_PlayerStats_Money", "/Numbers/0_PlayerStats_SkillPoints"]
 subtitle = "Money, skill points and level."

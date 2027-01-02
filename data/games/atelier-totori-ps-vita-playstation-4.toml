@@ -1,6 +1,6 @@
 name = "Atelier Totori (PS Vita, PlayStation 4)"
 tab = "Cole"
-accent = [230, 130, 150]
+color = "rose"
 kind = "Atelier Totori save"
 markers = ["/Resources/Cole"]
 subtitle = "Cole, and each character's experience, stats and friendship."

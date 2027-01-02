@@ -1,6 +1,6 @@
 name = "Perfect Dark (N64, emulator saves)"
 tab = "Agents"
-accent = [70, 110, 190]
+color = "blue"
 kind = "Perfect Dark save"
 markers = ["/Info/Files in use"]
 subtitle = "Best times, co-op missions, challenges, weapons, medals, and multiplayer records."

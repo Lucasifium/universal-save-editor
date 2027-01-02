@@ -1,6 +1,6 @@
 name = "MISERY"
 tab = "Bunker"
-accent = [150, 120, 80]
+color = "brass"
 kind = "Unreal Engine save (BP_SGKSaveGame_C)"
 markers = ["/PlayerSaves", "/CustomGameplaySettingsSaveData/Shitting_13_F0FCCB0FDBEB41648F5ED4FC01021F00"]
 subtitle = "Health, hunger, thirst, items, and world rules."

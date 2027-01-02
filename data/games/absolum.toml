@@ -1,6 +1,6 @@
 name = "Absolum"
 tab = "Slots"
-accent = [120, 90, 200]
+color = "violet"
 kind = "Absolum save"
 markers = ["/Slots"]
 subtitle = "The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot."

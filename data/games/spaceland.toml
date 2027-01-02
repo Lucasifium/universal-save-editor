@@ -1,6 +1,6 @@
 name = "Spaceland"
 tab = "Company"
-accent = [90, 130, 200]
+color = "blue"
 markers = ["/moneyRare", "/isCampaignStarted"]
 subtitle = "Money, rare money, reputation, and the level and experience of your heroes."
 place = '*.json from %USERPROFILE%\AppData\LocalLow\Tortuga Team\Spaceland.'

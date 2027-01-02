@@ -1,6 +1,6 @@
 name = "Asterigos: Curse of the Stars"
 tab = "Hilda"
-accent = [120, 110, 210]
+color = "indigo"
 kind = "Unreal Engine save (GenesisSaveGame)"
 markers = ["/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=PlayerCurrency/Value", "/SaveGameDataBase/=?GroupName=Internal_PlayerData/Data/=?Key=BonusTalentPoint/Value"]
 subtitle = "Stardust, level, attributes, points and the number of every item carried or stored."

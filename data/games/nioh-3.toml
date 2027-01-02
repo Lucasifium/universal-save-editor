@@ -1,6 +1,6 @@
 name = "Nioh 3"
 tab = "Samurai"
-accent = [170, 50, 60]
+color = "rose"
 kind = "Nioh 3 save"
 markers = ["/Character/Amrita", "/Attributes/Heart"]
 subtitle = "Amrita, gold, attributes, consumables, and materials."

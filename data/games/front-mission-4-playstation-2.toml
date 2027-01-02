@@ -1,6 +1,6 @@
 name = "Front Mission 4 (PlayStation 2)"
 tab = "Pilots"
-accent = [90, 110, 70]
+color = "leaf"
 kind = "Front Mission 4 save"
 markers = ["/Funds/Durandal", "/Pilots/Elsa"]
 subtitle = "You can change funds and experience points of every pilot."

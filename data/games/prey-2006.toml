@@ -1,6 +1,6 @@
 name = "Prey (2006)"
 tab = "Player"
-accent = [90, 120, 80]
+color = "leaf"
 kind = "Prey (2006) save"
 markers = ["/Ammo/Spirit power"]
 subtitle = "Ammo and spirit power."

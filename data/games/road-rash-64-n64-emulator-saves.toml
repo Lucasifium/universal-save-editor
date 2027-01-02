@@ -1,6 +1,6 @@
 name = "Road Rash 64 (N64, emulator saves)"
 tab = "Rider"
-accent = [200, 110, 40]
+color = "copper"
 kind = "Road Rash 64 save"
 markers = ["/Money"]
 subtitle = "You can change the money of the Big Game."

@@ -1,6 +1,6 @@
 name = "Paper Mario: The Origami King (Switch)"
 tab = "Mario"
-accent = [200, 60, 50]
+color = "coral"
 markers = ["/Pouch/confetti_paper", "/Pouch/kinopio_point"]
 subtitle = "Coins, HP, confetti, rescued Toads and items."
 place = "data00.bin."

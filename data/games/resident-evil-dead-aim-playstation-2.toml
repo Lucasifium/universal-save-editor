@@ -1,6 +1,6 @@
 name = "Resident Evil: Dead Aim (PlayStation 2)"
 tab = "Survivors"
-accent = [130, 40, 40]
+color = "coral"
 kind = "Resident Evil Dead Aim save"
 markers = ["/Info/Slots in use"]
 subtitle = "The herbs, loaded rounds and ammunition of Bruce and Fong Ling."

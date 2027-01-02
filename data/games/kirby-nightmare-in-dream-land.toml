@@ -1,6 +1,6 @@
 name = "Kirby: Nightmare in Dream Land"
 tab = "Kirby"
-accent = [120, 90, 190]
+color = "violet"
 kind = "Kirby: Nightmare in Dream Land save"
 markers = []
 subtitle = "Completion, and the stages and switches of the main game and the Extra Game in each slot."

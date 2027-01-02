@@ -1,6 +1,6 @@
 name = "Jagged Alliance 2"
 tab = "Team"
-accent = [90, 100, 60]
+color = "leaf"
 kind = "Jagged Alliance 2 save"
 markers = ["/Team/Money"]
 subtitle = "The money in your account."

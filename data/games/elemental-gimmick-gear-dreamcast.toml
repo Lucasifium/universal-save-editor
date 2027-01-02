@@ -1,6 +1,6 @@
 name = "Elemental Gimmick Gear (Dreamcast)"
 tab = "Player"
-accent = [80, 130, 150]
+color = "sky"
 kind = "Elemental Gimmick Gear (Dreamcast) save"
 markers = ["/Player/Gabaro"]
 subtitle = "You can change Gabaro, EP, attack and defense."

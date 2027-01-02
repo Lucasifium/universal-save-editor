@@ -1,6 +1,6 @@
 name = "Super Mario RPG: Legend of the Seven Stars"
 tab = "Mario"
-accent = [210, 50, 40]
+color = "coral"
 kind = "Super Mario RPG save"
 markers = ["/Info/Slots in use"]
 subtitle = "Coins, Frog Coins, flower points, Star Pieces, character levels, experience, HP, and stats."

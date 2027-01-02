@@ -1,6 +1,6 @@
 name = "Anno 1602"
 tab = "Colony"
-accent = [70, 130, 170]
+color = "blue"
 kind = "Anno 1602 save"
 markers = ["/Player/Money"]
 subtitle = "Money, the goods in every city's warehouse, and the rivals' money and treaties."

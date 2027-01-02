@@ -1,6 +1,6 @@
 name = "Turok: Dinosaur Hunter (N64, emulator saves)"
 tab = "Turok"
-accent = [110, 150, 60]
+color = "leaf"
 kind = "Turok: Dinosaur Hunter (N64) save"
 markers = ["/Turok/Lives"]
 subtitle = "You can change lives, life force, ammo and weapons."

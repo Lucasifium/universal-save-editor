@@ -1,6 +1,6 @@
 name = "Dakar Desert Rally"
 tab = "Profile"
-accent = [230, 140, 60]
+color = "copper"
 kind = "Unreal Engine save (DKProfileSaveGame)"
 markers = ["/SaveData/DakarPoints", "/SaveData/PlayerLevel", "/SaveData/TotalExperiencePoints"]
 subtitle = "Your Dakar Points, level and experience."

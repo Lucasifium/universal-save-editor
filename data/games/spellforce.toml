@@ -1,6 +1,6 @@
 name = "SpellForce: The Order of Dawn"
 tab = "Hero"
-accent = [120, 90, 180]
+color = "violet"
 kind = "SpellForce save"
 markers = ["/Hero/Free ability points", "/Hero/Free attribute points"]
 subtitle = "Level, experience, free points, money, attributes and schools, also for The Breath of Winter and Shadow of the Phoenix."

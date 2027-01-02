@@ -1,6 +1,6 @@
 name = "Space Quest IV: Roger Wilco and the Time Rippers"
 tab = "Roger"
-accent = [60, 90, 150]
+color = "blue"
 kind = "Space Quest IV save"
 markers = ["/Game/Room"]
 subtitle = "Score and items carried."

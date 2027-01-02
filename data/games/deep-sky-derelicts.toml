@@ -1,6 +1,6 @@
 name = "Deep Sky Derelicts"
 tab = "Crew"
-accent = [80, 130, 150]
+color = "sky"
 kind = "Odin Serializer data"
 markers = ["/State/Credits", "/State/Starmap", "/Characters"]
 subtitle = "Credits, energy, and the experience, health and ability points of the crew."

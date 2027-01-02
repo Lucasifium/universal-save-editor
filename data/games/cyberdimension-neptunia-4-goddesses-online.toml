@@ -1,6 +1,6 @@
 name = "Cyberdimension Neptunia: 4 Goddesses Online"
 tab = "Guild"
-accent = [200, 130, 220]
+color = "violet"
 kind = "Unreal Engine save (SaveEnforce_C)"
 markers = ["/SaveData/Money_40_AE7C6D824CD4904414688DACC3180872"]
 subtitle = "Money, guild rank, totals, and play time."

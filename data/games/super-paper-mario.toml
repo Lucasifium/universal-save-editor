@@ -1,6 +1,6 @@
 name = "Super Paper Mario"
 tab = "Party"
-accent = [90, 170, 210]
+color = "sky"
 kind = "Super Paper Mario save"
 markers = []
 subtitle = "Level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps."

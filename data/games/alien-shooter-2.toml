@@ -1,6 +1,6 @@
 name = "Alien Shooter 2: Conscription and Vengeance"
 tab = "Soldier"
-accent = [90, 170, 70]
+color = "leaf"
 kind = "INI / config"
 markers = ["/Character", "/CheaterSaves", "/SkillsToAdd", "/Intelligence"]
 subtitle = "Money, experience, skill points and every skill, saved at the start of each mission."

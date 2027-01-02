@@ -1,6 +1,6 @@
 name = "Pac-Man World 2 (PlayStation 2)"
 tab = "Pac-Man"
-accent = [230, 190, 40]
+color = "brass"
 kind = "Pac-Man World 2 save"
 markers = ["/General/Tokens"]
 subtitle = "Tokens and lives."

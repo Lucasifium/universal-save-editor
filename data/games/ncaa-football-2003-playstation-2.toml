@@ -1,6 +1,6 @@
 name = "NCAA Football 2003 (PlayStation 2)"
 tab = "Roster"
-accent = [60, 90, 150]
+color = "blue"
 kind = "NCAA Football 2003 roster"
 markers = ["/Info/Players", "/Quarterbacks"]
 subtitle = "Every player's ratings, jersey number, height and weight in a roster file."

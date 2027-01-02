@@ -1,6 +1,6 @@
 name = "Shadow Warrior 3"
 tab = "Lo Wang"
-accent = [230, 60, 60]
+color = "coral"
 kind = "Unreal Engine save (SW3SaveGame)"
 markers = ["/WeaponsSavedData", "/Health", "/MaxHealth", "/PlayerStartTag"]
 subtitle = "Health and the ammunition of every weapon."

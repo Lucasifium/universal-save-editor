@@ -1,6 +1,6 @@
 name = "Luminous Arc (DS, emulator saves)"
 tab = "General"
-accent = [90, 120, 200]
+color = "blue"
 kind = "Luminous Arc save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money."

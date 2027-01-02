@@ -1,6 +1,6 @@
 name = "Imperialism II"
 tab = "Nation"
-accent = [140, 100, 70]
+color = "copper"
 kind = "Imperialism II save"
 markers = ["/Nation/Money", "/Warehouse/Wool"]
 subtitle = "Your treasury and warehouse, and the money of the other great powers."

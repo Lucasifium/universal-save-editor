@@ -1,6 +1,6 @@
 name = "Brothers in Arms: Hell's Highway"
 tab = "Weapons"
-accent = [110, 120, 70]
+color = "leaf"
 kind = "Brothers in Arms: Hell's Highway checkpoint"
 markers = ["/Weapons"]
 subtitle = "The rounds for each weapon you carry."

@@ -1,6 +1,6 @@
 name = "Nancy Drew: The Curse of Blackmoor Manor"
 tab = "Puzzles"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Blackmoor Manor"]
 subtitle = "Which puzzles are solved."

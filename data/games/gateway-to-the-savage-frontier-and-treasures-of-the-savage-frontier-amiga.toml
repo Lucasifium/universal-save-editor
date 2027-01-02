@@ -1,6 +1,6 @@
 name = "Gateway to the Savage Frontier and Treasures of the Savage Frontier (Amiga)"
 tab = "Character"
-accent = [60, 130, 90]
+color = "jade"
 kind = "Savage Frontier character"
 markers = []
 subtitle = "You can change the experience, Hit Points, abilities and money."

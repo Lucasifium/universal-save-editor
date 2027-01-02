@@ -1,6 +1,6 @@
 name = "Farming Simulator 2013"
 tab = "Farm"
-accent = [110, 160, 60]
+color = "leaf"
 kind = "XML"
 markers = ["/careerSavegame/@money", "/careerSavegame/@foundHorseshoeCount"]
 subtitle = "Money, loan, difficulty and the farm's totals."

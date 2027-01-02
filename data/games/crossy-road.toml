@@ -1,6 +1,6 @@
 name = "Crossy Road"
 tab = "Player"
-accent = [120, 180, 70]
+color = "leaf"
 markers = ["/cs", "/cc", "/tce", "/tcs"]
 subtitle = "Coins and your high score."
 place = "latest-save.dat from the game's save folder."

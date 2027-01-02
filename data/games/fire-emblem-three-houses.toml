@@ -1,6 +1,6 @@
 name = "Fire Emblem: Three Houses (Switch)"
 tab = "Units"
-accent = [70, 80, 150]
+color = "indigo"
 kind = "Fire Emblem: Three Houses save"
 markers = []
 subtitle = "Gold, every unit's level, stats and skill levels, and the convoy."

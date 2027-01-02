@@ -1,6 +1,6 @@
 name = "PictoQuest (Switch)"
 tab = "Puzzles"
-accent = [200, 90, 60]
+color = "coral"
 kind = "PictoQuest save"
 markers = ["/Player/Gold"]
 subtitle = "Which puzzles are solved, with your gold, extra hearts and mistakes shown."

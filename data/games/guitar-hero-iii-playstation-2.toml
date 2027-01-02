@@ -1,6 +1,6 @@
 name = "Guitar Hero III: Legends of Rock (PlayStation 2)"
 tab = "Songs"
-accent = [200, 120, 40]
+color = "copper"
 kind = "Guitar Hero III (PlayStation 2) save"
 markers = []
 subtitle = "The bonus songs you own, with the cash of every band shown."

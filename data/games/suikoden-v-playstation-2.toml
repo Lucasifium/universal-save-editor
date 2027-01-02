@@ -1,6 +1,6 @@
 name = "Suikoden V (PlayStation 2)"
 tab = "Party"
-accent = [60, 110, 180]
+color = "blue"
 kind = "Suikoden V save"
 markers = ["/Party/Potch", "/Skill ranks"]
 subtitle = "You can change potch, party SP, level and experience of every character, HP, and skill ranks."

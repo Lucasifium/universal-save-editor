@@ -1,6 +1,6 @@
 name = "Shogo: Mobile Armor Division"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Shogo: Mobile Armor Division save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor and ammo of a saved game."

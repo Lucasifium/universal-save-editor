@@ -1,6 +1,6 @@
 name = "Reigns"
 tab = "Reign"
-accent = [190, 50, 50]
+color = "coral"
 kind = ".NET BinaryFormatter (Game)"
 markers = ["/cards", "/hiddencards", "/variables/0/var/value__"]
 subtitle = "The four powers of your kingdom and the year."

@@ -1,6 +1,6 @@
 name = "Blur"
 tab = "Player"
-accent = [230, 60, 130]
+color = "rose"
 kind = "Blur save"
 markers = ["/Player/Fans", "/Events"]
 subtitle = "You can change the fans and career events."

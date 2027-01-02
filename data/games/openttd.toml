@@ -1,6 +1,6 @@
 name = "OpenTTD"
 tab = "Companies"
-accent = [60, 140, 190]
+color = "blue"
 kind = "OpenTTD save"
 markers = ["/Companies/0/money"]
 subtitle = "Each company's money, loan and maximum loan."

@@ -1,6 +1,6 @@
 name = "Five Nights at Freddy's"
 tab = "Night"
-accent = [150, 100, 60]
+color = "copper"
 kind = "INI / config"
 markers = ["/freddy/level"]
 subtitle = "Night and stars."

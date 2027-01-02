@@ -1,6 +1,6 @@
 name = "Lost Eden"
 tab = "Adam"
-accent = [90, 140, 60]
+color = "leaf"
 kind = "Lost Eden save"
 markers = ["/Game/Day"]
 subtitle = "Everything Adam carries, with the day shown."

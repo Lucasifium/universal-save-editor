@@ -1,6 +1,6 @@
 name = "Naruto Shippuden: Ultimate Ninja 5"
 tab = "General"
-accent = [230, 130, 40]
+color = "copper"
 kind = "Naruto Shippuden: Ultimate Ninja 5 save"
 markers = ["/General/Money"]
 subtitle = "Money, the level, HP and chakra of the Master Mode team."

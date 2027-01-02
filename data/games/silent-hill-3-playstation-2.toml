@@ -1,6 +1,6 @@
 name = "Silent Hill 3 (PlayStation 2)"
 tab = "Items"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Silent Hill 3 (PlayStation 2) save"
 markers = ["/Info/Slots in use"]
 subtitle = "Health, healing items, ammunition and the numbers behind the results, for every slot."

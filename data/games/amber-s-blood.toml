@@ -1,6 +1,6 @@
 name = "Amber's Blood: A Carol Reed Mystery"
 tab = "Inventory"
-accent = [190, 130, 50]
+color = "copper"
 kind = "Wintermute Engine save"
 markers = ["/Story/hs_bigge_tile/Value"]
 subtitle = "Items, and the state of the story under the names the game uses."

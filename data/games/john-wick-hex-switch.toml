@@ -1,6 +1,6 @@
 name = "John Wick Hex (Switch)"
 tab = "John"
-accent = [150, 80, 200]
+color = "violet"
 kind = ".NET BinaryFormatter (MetagameData)"
 markers = ["/Loadout/CurrentHealth", "/SpentCoins", "/CurrentNodeIndex"]
 subtitle = "Coins, health, focus and ammunition."

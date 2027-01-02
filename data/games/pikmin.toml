@@ -1,6 +1,6 @@
 name = "Pikmin (GameCube saves)"
 tab = "Pikmin"
-accent = [90, 150, 70]
+color = "leaf"
 kind = "Pikmin save"
 markers = []
 subtitle = "The day and the Pikmin in the Onions of every slot in use."

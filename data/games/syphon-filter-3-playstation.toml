@@ -1,6 +1,6 @@
 name = "Syphon Filter 3 (PlayStation)"
 tab = "Missions"
-accent = [120, 60, 60]
+color = "rose"
 kind = "Syphon Filter 3 save"
 markers = ["/Health and armor/Level 1/Health", "/Weapons/9mm/Level 1"]
 subtitle = "The health, armor, weapons and ammunition kept for every level."

@@ -1,6 +1,6 @@
 name = "Spaceforce: Rogue Universe"
 tab = "Pilot"
-accent = [80, 90, 160]
+color = "indigo"
 kind = "Spaceforce: Rogue Universe profile"
 markers = ["/Pilot/Money"]
 subtitle = "Money."

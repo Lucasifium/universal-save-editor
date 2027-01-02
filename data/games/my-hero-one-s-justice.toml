@@ -1,6 +1,6 @@
 name = "My Hero One's Justice"
 tab = "Heroes"
-accent = [46, 150, 90]
+color = "jade"
 kind = "Unreal Engine save (SystemSaveGameX170)"
 markers = ["/Cash", "/ItemSaveData"]
 subtitle = "Cash."

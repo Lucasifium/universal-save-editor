@@ -1,6 +1,6 @@
 name = "Luigi's Mansion: Dark Moon (3DS, decrypted saves)"
 tab = "Luigi"
-accent = [70, 150, 70]
+color = "leaf"
 kind = "Luigi's Mansion: Dark Moon save"
 markers = []
 subtitle = "You can change treasure, upgrades, mission grades, Boos, ghosts and gems."

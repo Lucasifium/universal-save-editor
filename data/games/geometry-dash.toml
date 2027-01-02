@@ -1,6 +1,6 @@
 name = "Geometry Dash"
 tab = "Profile"
-accent = [240, 200, 60]
+color = "brass"
 kind = "Geometry Dash save"
 markers = ["/GS_value/6", "/GS_value/14"]
 subtitle = "Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked."

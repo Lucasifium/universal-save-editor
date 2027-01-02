@@ -1,6 +1,6 @@
 name = "Zone of the Enders: The Fist of Mars (GBA, emulator saves)"
 tab = "Save"
-accent = [190, 80, 50]
+color = "coral"
 kind = "Zone of the Enders: The Fist of Mars save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money."

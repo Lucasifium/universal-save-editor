@@ -1,6 +1,6 @@
 name = "Hell Pie"
 tab = "Unlocks"
-accent = [220, 70, 60]
+color = "coral"
 kind = "Unreal Engine save (SG_GameState_C)"
 markers = ["/UnlockedHorns", "/UnlockedHubLevels"]
 subtitle = "The horns, levels, challenges and teleporters you have."

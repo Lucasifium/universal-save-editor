@@ -1,6 +1,6 @@
 name = "Retail Hell"
 tab = "Shop"
-accent = [200, 70, 60]
+color = "coral"
 kind = "Unreal Engine save (SaveRetail)"
 markers = ["/CurrentDay", "/DaysData"]
 subtitle = "The money and the food in stock on every day."

@@ -1,6 +1,6 @@
 name = "SSX Tricky (PlayStation 2 and GameCube)"
 tab = "Riders"
-accent = [200, 90, 40]
+color = "coral"
 kind = "SSX Tricky save"
 markers = ["/Unlocked/Characters", "/Riders"]
 subtitle = "Characters, and the tricks, boards and outfits of every rider."

@@ -1,6 +1,6 @@
 name = "Pillars of Eternity"
 tab = "Party"
-accent = [70, 140, 190]
+color = "blue"
 kind = "Pillars of Eternity save"
 markers = ["/Player/Money", "/Party"]
 subtitle = "Money, camping supplies, difficulty, experience, attributes, skills, and items."

@@ -1,6 +1,6 @@
 name = "Warhammer 40,000: Deathwatch - Enhanced Edition"
 tab = "Kill team"
-accent = [70, 80, 100]
+color = "blue"
 kind = "Warhammer 40,000: Deathwatch campaign"
 markers = ["/Kill team/Requisition"]
 subtitle = "Requisition, unopened packs, and the level and experience of each marine."

@@ -1,6 +1,6 @@
 name = "Rune Classic"
 tab = "Player"
-accent = [130, 60, 50]
+color = "coral"
 kind = "Rune save"
 markers = ["/Save/Level"]
 subtitle = "Health and rune power."

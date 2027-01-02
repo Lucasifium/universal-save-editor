@@ -1,6 +1,6 @@
 name = "Jak II (PlayStation 2)"
 tab = "Jak"
-accent = [110, 90, 170]
+color = "violet"
 kind = "Jak II save"
 markers = []
 subtitle = "Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns."

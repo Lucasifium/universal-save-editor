@@ -1,6 +1,6 @@
 name = "Halo: Combat Evolved"
 tab = "Player"
-accent = [60, 110, 72]
+color = "jade"
 kind = "Halo: Combat Evolved save"
 markers = ["/Player/Shield (%)"]
 subtitle = "Health, shield, ammo and grenades."

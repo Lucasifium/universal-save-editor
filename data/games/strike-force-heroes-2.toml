@@ -1,6 +1,6 @@
 name = "Strike Force Heroes 2"
 tab = "Classes"
-accent = [110, 140, 80]
+color = "leaf"
 kind = "AMF3 object"
 markers = ["/classSaves1/funds", "/classSaves1/gunInv", "/achOb"]
 subtitle = "Money, experience and level of the first four classes."

@@ -1,6 +1,6 @@
 name = "Clue Chronicles: Fatal Illusion"
 tab = "Inventory"
-accent = [130, 60, 90]
+color = "orchid"
 kind = "Clue Chronicles save"
 markers = ["/Inventory/Gloves"]
 subtitle = "The items you carry."

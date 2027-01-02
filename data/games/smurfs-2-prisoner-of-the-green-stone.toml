@@ -1,6 +1,6 @@
 name = "The Smurfs 2: The Prisoner of the Green Stone"
 tab = "Saves"
-accent = [70, 130, 210]
+color = "blue"
 kind = "Unreal Engine save (SM2SaveGameFlow)"
 markers = ["/FlowSaveSlots/0/PlayerSave/SoftCurrency"]
 subtitle = "Essence, green crystals and health in every slot."

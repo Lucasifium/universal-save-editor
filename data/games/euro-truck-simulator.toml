@@ -1,6 +1,6 @@
 name = "Euro Truck Simulator"
 tab = "Driver"
-accent = [232, 142, 36]
+color = "copper"
 kind = "SCS truck simulator save"
 markers = ["/bank/money_account", "/economy/difficulty_level", "/economy/total_distance", "/player/current_career_level"]
 subtitle = "Money, career level, the truck's odometer and fuel, and totals."

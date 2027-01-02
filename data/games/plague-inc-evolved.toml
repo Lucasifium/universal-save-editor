@@ -1,6 +1,6 @@
 name = "Plague Inc: Evolved"
 tab = "Plague"
-accent = [200, 40, 40]
+color = "coral"
 kind = "Plague Inc: Evolved save"
 markers = ["/DNA points", "/Cure progress"]
 subtitle = "DNA points, cure progress and the extra costs of transmissions, symptoms and abilities."

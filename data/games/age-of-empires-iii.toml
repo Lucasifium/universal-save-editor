@@ -1,6 +1,6 @@
 name = "Age of Empires III"
 tab = "Home city"
-accent = [170, 120, 60]
+color = "copper"
 kind = "XML"
 markers = ["/savedhomecity/skillpoints", "/savedhomecity/hctype", "/savedhomecity/civ"]
 subtitle = "The home city's name, level, experience and the points for new shipment cards."

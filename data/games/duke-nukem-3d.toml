@@ -1,6 +1,6 @@
 name = "Duke Nukem 3D"
 tab = "Duke"
-accent = [190, 40, 30]
+color = "coral"
 kind = "Duke Nukem 3D save"
 markers = ["/Player/Armor"]
 subtitle = "Health, armor, ammo, weapons and items."

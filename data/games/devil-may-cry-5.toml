@@ -1,6 +1,6 @@
 name = "Devil May Cry 5"
 tab = "Orbs"
-accent = [180, 30, 40]
+color = "coral"
 kind = "RE Engine save"
 markers = ["/#05114cb5/RedOrbCount", "/#05114cb5/GoldOrbCount"]
 subtitle = "Red and gold orbs."

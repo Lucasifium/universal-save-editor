@@ -1,6 +1,6 @@
 name = "Diablo"
 tab = "Character"
-accent = [176, 40, 32]
+color = "coral"
 kind = "Diablo save"
 markers = ["/Character/Experience", "/Attributes/Maximum mana"]
 subtitle = "Gold, experience, attributes, spell levels, and the durability and charges of items."

@@ -1,6 +1,6 @@
 name = "Rescue Team 4"
 tab = "Levels"
-accent = [226, 120, 44]
+color = "copper"
 markers = ["/achieves", "/levels/000", "/max_level", "/show_train"]
 subtitle = "Your score, and the stars, best score and best time of every level."
 place = 'middle.dat from %APPDATA%\AlawarEntertainment\rionix\RescueTeam4\profile\plr000.'

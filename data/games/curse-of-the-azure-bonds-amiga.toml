@@ -1,6 +1,6 @@
 name = "Curse of the Azure Bonds (Amiga)"
 tab = "Character"
-accent = [70, 110, 190]
+color = "blue"
 kind = "Curse of the Azure Bonds character"
 markers = []
 subtitle = "You can change the experience, Hit Points, abilities and money."

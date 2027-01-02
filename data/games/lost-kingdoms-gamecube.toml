@@ -1,6 +1,6 @@
 name = "Lost Kingdoms (GameCube)"
 tab = "Cards"
-accent = [120, 80, 160]
+color = "violet"
 kind = "Lost Kingdoms (GameCube) save"
 markers = ["/Cards/Skeleton"]
 subtitle = "You can change how many of each card you own."

@@ -1,6 +1,5 @@
 name = "Creepy Tale"
 tab = "Levels"
-accent = [70, 90, 80]
 kind = ".NET BinaryFormatter (SaveBase)"
 markers = ["/intData/level1", "/intData/level8", "/intData/timeOfBreak"]
 subtitle = "Which of the eight levels are unlocked."

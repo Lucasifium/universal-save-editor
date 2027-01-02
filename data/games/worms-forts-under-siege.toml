@@ -1,6 +1,6 @@
 name = "Worms Forts: Under Siege"
 tab = "Unlocks"
-accent = [190, 120, 60]
+color = "copper"
 kind = "Worms Forts: Under Siege save"
 markers = ["/Fortapedia"]
 subtitle = "Weapons, missions, maps, hats and flags."

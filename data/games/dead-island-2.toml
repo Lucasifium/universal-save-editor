@@ -1,6 +1,6 @@
 name = "Dead Island 2"
 tab = "Slayer"
-accent = [220, 60, 50]
+color = "coral"
 kind = "Dead Island 2 save"
 markers = ["/Characters/1/Money"]
 subtitle = "Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon."

@@ -1,6 +1,6 @@
 name = "Shox (PlayStation 2)"
 tab = "Garage"
-accent = [150, 60, 90]
+color = "rose"
 kind = "Shox save"
 markers = ["/General/Money"]
 subtitle = "You can change money, cars, stages, and trophies."

@@ -1,6 +1,6 @@
 name = "Ultima VII Part Two: Serpent Isle"
 tab = "Party"
-accent = [60, 130, 90]
+color = "jade"
 kind = "Ultima VII: Serpent Isle save"
 markers = ["/Party"]
 subtitle = "The attributes of the Avatar and companions."

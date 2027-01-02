@@ -1,6 +1,6 @@
 name = "Diner Dash"
 tab = "Shifts"
-accent = [230, 100, 120]
+color = "rose"
 kind = "Diner Dash profiles"
 markers = ["/Shifts"]
 subtitle = "Which shifts of every restaurant are open and which have their star, for every profile."

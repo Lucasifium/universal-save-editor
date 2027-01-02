@@ -1,6 +1,6 @@
 name = "Bloodhound"
 tab = "Player"
-accent = [170, 40, 40]
+color = "coral"
 kind = "Unreal Engine save (StorySaveGame)"
 markers = ["/DemonEnergy", "/OwnedGunsBP", "/OwnedAmmo"]
 subtitle = "Health, armor, demon energy and ammo."

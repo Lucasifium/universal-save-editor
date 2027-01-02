@@ -1,6 +1,6 @@
 name = "Disciples: Liberation"
 tab = "Party"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Disciples: Liberation save"
 markers = ["/Player/Units", "/Player/UnspentSkillPoints"]
 subtitle = "Avyanna's level and skill points, the gold, and the level of every unit you own."

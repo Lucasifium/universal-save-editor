@@ -1,6 +1,6 @@
 name = "Final Fantasy V Advance (GBA, emulator saves)"
 tab = "Party"
-accent = [60, 100, 190]
+color = "blue"
 kind = "Final Fantasy V Advance save"
 markers = ["/Info/Slots in use"]
 subtitle = "Gil, the party's level, experience, HP and MP, and the items in the bag."

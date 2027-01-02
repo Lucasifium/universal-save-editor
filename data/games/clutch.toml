@@ -1,6 +1,6 @@
 name = "Clutch"
 tab = "Profile"
-accent = [190, 70, 50]
+color = "coral"
 kind = "Lua table"
 markers = ["/money", "/diary", "/currentVeh", "/gadget"]
 subtitle = "Money, the driver's name, and the scores of every event."

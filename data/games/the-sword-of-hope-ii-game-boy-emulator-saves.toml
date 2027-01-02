@@ -1,6 +1,6 @@
 name = "The Sword of Hope II (Game Boy, emulator saves)"
 tab = "Party"
-accent = [80, 130, 90]
+color = "leaf"
 kind = "Sword of Hope II save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change the gold, the items, and each character's HP, MP and stats."

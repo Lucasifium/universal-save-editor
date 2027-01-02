@@ -1,6 +1,5 @@
 name = "Thief II: The Metal Age"
 tab = "Garrett"
-accent = [110, 104, 92]
 kind = "Thief II: The Metal Age save"
 markers = ["/Garrett/Save"]
 subtitle = "Health, arrows, potions and bombs."

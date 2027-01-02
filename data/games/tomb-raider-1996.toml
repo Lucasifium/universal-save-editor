@@ -1,6 +1,6 @@
 name = "Tomb Raider (1996)"
 tab = "Lara"
-accent = [70, 130, 140]
+color = "sky"
 kind = "Tomb Raider save"
 markers = ["/Lara/Small medipacks"]
 subtitle = "Medipacks, weapons and ammo."

@@ -1,6 +1,6 @@
 name = "Terminator: Resistance"
 tab = "Rivers"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Terminator: Resistance save"
 markers = ["/Rivers/Scrip"]
 subtitle = "Scrip, skill points, ammo, equipment and resources."

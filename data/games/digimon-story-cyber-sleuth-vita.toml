@@ -1,6 +1,6 @@
 name = "Digimon Story: Cyber Sleuth (PS Vita)"
 tab = "Sleuth"
-accent = [60, 130, 210]
+color = "blue"
 kind = "Digimon Story Cyber Sleuth (Vita) save"
 markers = ["/Stories", "/Party"]
 subtitle = "Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own."

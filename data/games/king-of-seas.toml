@@ -1,6 +1,6 @@
 name = "King of Seas"
 tab = "Ship"
-accent = [40, 130, 180]
+color = "sky"
 kind = "Unreal Engine save (KOSPersistentUser)"
 markers = ["/CurrentGameStats/AllResources"]
 subtitle = "Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots."

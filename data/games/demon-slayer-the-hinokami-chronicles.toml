@@ -1,6 +1,6 @@
 name = "Demon Slayer: The Hinokami Chronicles"
 tab = "Story"
-accent = [60, 140, 130]
+color = "teal"
 kind = "Unreal Engine save (APKSaveGame)"
 markers = ["/Hierarchy_Parent/Hierarchy_Adventure/Param_Inventory/ExtraItems/EAPKExtraItemType::KimetsuPoint", "/Hierarchy_Parent/Hierarchy_Adventure/Param_Adventure/stageId"]
 subtitle = "Kimetsu Points and item counts, from the PlayStation and Switch versions."

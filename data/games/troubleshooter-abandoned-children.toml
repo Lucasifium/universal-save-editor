@@ -1,6 +1,6 @@
 name = "Troubleshooter: Abandoned Children"
 tab = "Company"
-accent = [60, 130, 190]
+color = "blue"
 kind = "SQLite database"
 markers = ["/company/0/Vill", "/masteryMaster/0/masterName"]
 subtitle = "The company's money."

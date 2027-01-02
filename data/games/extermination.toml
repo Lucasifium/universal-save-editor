@@ -1,6 +1,6 @@
 name = "Extermination"
 tab = "Dennis"
-accent = [120, 150, 170]
+color = "sky"
 kind = "Extermination save"
 markers = ["/Dennis/Infection"]
 subtitle = "Health, ammunition, weapon parts, items and documents."

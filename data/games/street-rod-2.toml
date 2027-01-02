@@ -1,6 +1,6 @@
 name = "Street Rod 2: The Next Generation"
 tab = "Garage"
-accent = [200, 120, 50]
+color = "copper"
 kind = "Street Rod 2 save"
 markers = ["/Player"]
 subtitle = "Cash."

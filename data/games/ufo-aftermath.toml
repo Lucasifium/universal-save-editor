@@ -1,6 +1,6 @@
 name = "UFO: Aftermath"
 tab = "Soldiers"
-accent = [90, 150, 90]
+color = "leaf"
 kind = "UFO: Aftermath save"
 markers = ["/Soldiers"]
 subtitle = "Stats and experience of every soldier, and the items in storage."

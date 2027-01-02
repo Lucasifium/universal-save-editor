@@ -1,6 +1,6 @@
 name = "Heroes of Jin Yong: Jinshu Hongyan Lu"
 tab = "Party"
-accent = [170, 120, 50]
+color = "copper"
 kind = "Heroes of Jin Yong: Jinshu Hongyan Lu save"
 markers = ["/Party"]
 subtitle = "Silver, the bag and the party."

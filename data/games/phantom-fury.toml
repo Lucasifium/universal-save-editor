@@ -1,6 +1,6 @@
 name = "Phantom Fury"
 tab = "Player"
-accent = [200, 100, 40]
+color = "copper"
 markers = ["/Player/CurrencyData/NaniteCore", "/Player/CurrencyData/PhoenixDriver", "/Player/CharacterStats/CurrentHealth"]
 subtitle = "Health, armor, upgrade materials and ammo."
 place = "The <name>.sav file from the save folder."

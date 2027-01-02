@@ -1,6 +1,6 @@
 name = "City of Gangsters"
 tab = "Outfit"
-accent = [200, 160, 80]
+color = "brass"
 kind = "City of Gangsters save"
 markers = ["/Places/1/Place"]
 subtitle = "The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn."

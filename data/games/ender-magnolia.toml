@@ -1,6 +1,6 @@
 name = "ENDER MAGNOLIA: Bloom in the Mist"
 tab = "Lilac"
-accent = [130, 90, 170]
+color = "violet"
 kind = "Unreal Engine save (SaveGameZion)"
 markers = ["/Player/Stats/Level", "/Player/Inventory/CurrencyInventory"]
 subtitle = "Level and currencies."

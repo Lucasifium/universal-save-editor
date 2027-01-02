@@ -1,6 +1,6 @@
 name = "Star Trek: Deep Space Nine: The Fallen"
 tab = "Player"
-accent = [40, 90, 150]
+color = "blue"
 kind = "Deep Space Nine: The Fallen save"
 markers = ["/Save/Level"]
 subtitle = "Health, ammo and items."

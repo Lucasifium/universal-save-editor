@@ -1,6 +1,6 @@
 name = "Ape Escape (PlayStation)"
 tab = "Levels"
-accent = [220, 140, 40]
+color = "copper"
 kind = "Ape Escape save"
 markers = ["/Info/Slots in use"]
 subtitle = "Lives, gold triangles and the state of every level."

@@ -1,6 +1,6 @@
 name = "Metal Garden"
 tab = "Player"
-accent = [120, 160, 120]
+color = "leaf"
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/Latest Unlocked Chapter", "/Autosave Pistol Ammo Count", "/Autosave Medpacks"]
 subtitle = "Ammo, medkits, grenades, weapons and chapters."

@@ -1,6 +1,6 @@
 name = "Scrapnaut"
 tab = "Scrapnaut"
-accent = [160, 140, 110]
+color = "brass"
 markers = ["/playerData/technologyPoints", "/playerData/alchemyPoints", "/playerData/oxygen", "/saveInfo"]
 subtitle = "Health, hunger, oxygen, the day and the points to spend."
 place = 'save1.json (one file per slot) from AppData\LocalLow\SpiffyBit\Scrapnaut\Saves.'

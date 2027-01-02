@@ -1,6 +1,6 @@
 name = "Shinobido 2: Revenge of Zen (PS Vita)"
 tab = "Player"
-accent = [120, 40, 60]
+color = "rose"
 kind = "Shinobido 2 save"
 markers = ["/General/Zankoku"]
 subtitle = "You can change the money, level, stats and ninja tools."

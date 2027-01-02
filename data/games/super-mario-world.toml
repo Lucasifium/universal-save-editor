@@ -1,6 +1,6 @@
 name = "Super Mario World (SNES, emulator saves)"
 tab = "Mario"
-accent = [220, 60, 60]
+color = "coral"
 kind = "Super Mario World save"
 markers = []
 subtitle = "The exits found and switch palaces of every slot in use."

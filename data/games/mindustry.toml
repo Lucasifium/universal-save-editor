@@ -1,6 +1,6 @@
 name = "Mindustry"
 tab = "Core"
-accent = [250, 190, 70]
+color = "brass"
 kind = "Mindustry save"
 markers = ["/Core"]
 subtitle = "The items your team's core holds."

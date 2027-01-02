@@ -1,6 +1,6 @@
 name = "Underrail"
 tab = "Character"
-accent = [200, 150, 60]
+color = "brass"
 kind = ".NET BinaryFormatter (TG)"
 markers = ["/TG:PC/C1:N", "/TG:PC/PC1:E"]
 subtitle = "The character's level, experience, unspent points and attributes."

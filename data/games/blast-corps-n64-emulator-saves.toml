@@ -1,6 +1,6 @@
 name = "Blast Corps (N64, emulator saves)"
 tab = "Progress"
-accent = [190, 110, 40]
+color = "copper"
 kind = "Blast Corps save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money, the medal of every level, vehicles and rescued scientists."

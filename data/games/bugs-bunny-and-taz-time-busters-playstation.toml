@@ -1,6 +1,6 @@
 name = "Bugs Bunny & Taz: Time Busters (PlayStation)"
 tab = "Levels"
-accent = [200, 120, 50]
+color = "copper"
 kind = "Bugs Bunny & Taz: Time Busters save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change carrots, and the gears, Acme boxes, boss tokens and characters of every level."

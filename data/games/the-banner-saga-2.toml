@@ -1,6 +1,6 @@
 name = "The Banner Saga 2"
 tab = "Caravan"
-accent = [190, 130, 70]
+color = "copper"
 markers = ["/=?saga_id=saga2/caravans/0/legend/renown", "/cast_info"]
 subtitle = "Each caravan's renown, supplies, morale and people, and every hero's ranks gained, kills and stat bonuses."
 place = 'resume.save.json or a sav_*.save.json from %APPDATA%\TheBannerSaga2\Local Store\save\saga2.'

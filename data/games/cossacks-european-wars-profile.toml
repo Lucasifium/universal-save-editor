@@ -1,6 +1,6 @@
 name = "Cossacks: European Wars profile"
 tab = "Campaigns"
-accent = [150, 100, 60]
+color = "copper"
 kind = "Cossacks: European Wars profile"
 markers = ["/Campaigns"]
 subtitle = "Which campaign missions are open."

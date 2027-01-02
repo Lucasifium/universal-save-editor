@@ -1,6 +1,6 @@
 name = "Marathon Trilogy (Aleph One)"
 tab = "Player"
-accent = [70, 160, 90]
+color = "leaf"
 kind = "Marathon save (Aleph One)"
 markers = ["/Health", "/Oxygen"]
 subtitle = "Health, oxygen, weapons and ammunition."

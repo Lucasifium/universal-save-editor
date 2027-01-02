@@ -1,6 +1,6 @@
 name = "Nox"
 tab = "Character"
-accent = [140, 60, 90]
+color = "rose"
 kind = "Nox save"
 markers = ["/Character/Name"]
 subtitle = "Gold, health, mana, what your weapons and armor are made of, ammunition and spell levels."

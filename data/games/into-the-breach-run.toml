@@ -1,6 +1,6 @@
 name = "Into the Breach: run"
 tab = "Run"
-accent = [120, 190, 220]
+color = "sky"
 kind = "Lua table"
 markers = ["/GameData/network", "/GameData/current/mechs", "/SquadData/money"]
 subtitle = "The Power Grid, Reputation, Reactor Cores, pilots and stored weapons."

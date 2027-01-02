@@ -1,6 +1,6 @@
 name = "A Game About Digging A Hole"
 tab = "Garden"
-accent = [130, 90, 50]
+color = "copper"
 kind = "Unreal Engine save (VoxelComplexController_SaveExample_C)"
 markers = ["/SF_Money", "/SF_LVL_Drill"]
 subtitle = "Money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory."

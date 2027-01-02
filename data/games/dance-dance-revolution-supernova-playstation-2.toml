@@ -1,6 +1,6 @@
 name = "Dance Dance Revolution SuperNOVA (PlayStation 2)"
 tab = "Shop"
-accent = [230, 60, 140]
+color = "rose"
 kind = "Dance Dance Revolution SuperNOVA save"
 markers = ["/General/Shop points"]
 subtitle = "The shop points."

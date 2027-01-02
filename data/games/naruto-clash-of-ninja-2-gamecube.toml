@@ -1,6 +1,6 @@
 name = "Naruto: Clash of Ninja 2 (GameCube)"
 tab = "Money"
-accent = [220, 120, 40]
+color = "copper"
 kind = "Naruto: Clash of Ninja 2 save"
 markers = ["/General/Money"]
 subtitle = "You can change money."

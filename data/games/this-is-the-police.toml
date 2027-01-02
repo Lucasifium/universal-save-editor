@@ -1,6 +1,6 @@
 name = "This Is the Police"
 tab = "Last day"
-accent = [180, 60, 50]
+color = "coral"
 kind = "XML"
 markers = ["/GameSave/FinishedDays/GameState/$/Jack/VinylsIds", "/GameSave/FinishedDays/GameState/$/Mafia", "/GameSave/FinishedDays/GameState/$/CityHall"]
 subtitle = "Money, salary, staff limit, reputation, and officers."

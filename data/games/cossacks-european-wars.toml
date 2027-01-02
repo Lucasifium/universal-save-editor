@@ -1,6 +1,6 @@
 name = "Cossacks: European Wars"
 tab = "Nations"
-accent = [150, 100, 60]
+color = "copper"
 kind = "Cossacks save"
 markers = ["/Nations"]
 subtitle = "Wood, gold, stone, food, iron and coal of every nation."

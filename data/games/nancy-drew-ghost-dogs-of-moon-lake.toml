@@ -1,6 +1,6 @@
 name = "Nancy Drew: Ghost Dogs of Moon Lake"
 tab = "Puzzles"
-accent = [90, 120, 70]
+color = "leaf"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Moon Lake"]
 subtitle = "Which puzzles are solved, with the play time shown."

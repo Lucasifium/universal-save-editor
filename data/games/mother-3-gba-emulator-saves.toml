@@ -1,6 +1,6 @@
 name = "Mother 3 (GBA, emulator saves)"
 tab = "Party"
-accent = [190, 90, 60]
+color = "coral"
 kind = "Mother 3 save"
 markers = ["/Info/Slots in use"]
 subtitle = "DP, and the stats and goods of each party member."

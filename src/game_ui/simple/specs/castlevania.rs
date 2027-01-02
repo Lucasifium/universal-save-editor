@@ -18,7 +18,7 @@ macro_rules! ooe { ($slot:expr, $top:expr) => { rows!($slot, $top, "Level", "Gol
 pub const COTM: Spec = Spec {
     name: "Castlevania: Circle of the Moon",
     tab: "Nathan",
-    accent: (120, 40, 60),
+    color: "rose",
     kind: Some(crate::fmt::castlevania::COTM),
     markers: &[],
     subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
@@ -46,7 +46,7 @@ pub const COTM: Spec = Spec {
 pub const HOD: Spec = Spec {
     name: "Castlevania: Harmony of Dissonance",
     tab: "Juste",
-    accent: (170, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::castlevania::HOD),
     markers: &[],
     subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
@@ -69,7 +69,7 @@ pub const HOD: Spec = Spec {
 pub const AOS: Spec = Spec {
     name: "Castlevania: Aria of Sorrow",
     tab: "Soma",
-    accent: (90, 70, 150),
+    color: "indigo",
     kind: Some(crate::fmt::castlevania::AOS),
     markers: &[],
     subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
@@ -92,7 +92,7 @@ pub const AOS: Spec = Spec {
 pub const DOS: Spec = Spec {
     name: "Castlevania: Dawn of Sorrow",
     tab: "Soma",
-    accent: (60, 90, 150),
+    color: "blue",
     kind: Some(crate::fmt::castlevania::DOS),
     markers: &[],
     subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
@@ -116,7 +116,7 @@ pub const DOS: Spec = Spec {
 pub const POR: Spec = Spec {
     name: "Castlevania: Portrait of Ruin",
     tab: "Party",
-    accent: (150, 110, 50),
+    color: "brass",
     kind: Some(crate::fmt::castlevania::POR),
     markers: &[],
     subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
@@ -143,7 +143,7 @@ pub const POR: Spec = Spec {
 pub const OOE: Spec = Spec {
     name: "Castlevania: Order of Ecclesia",
     tab: "Shanoa",
-    accent: (70, 60, 120),
+    color: "indigo",
     kind: Some(crate::fmt::castlevania::OOE),
     markers: &[],
     subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
@@ -166,7 +166,7 @@ pub const OOE: Spec = Spec {
 pub const ADVANCE: Spec = Spec {
     name: "Castlevania Advance Collection",
     tab: "Slots",
-    accent: (150, 45, 55),
+    color: "rose",
     kind: Some(crate::fmt::castlevania::ADVANCE),
     markers: &[],
     subtitle: tx("Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played."),
@@ -234,7 +234,7 @@ pub const ADVANCE: Spec = Spec {
 pub const DOMINUS: Spec = Spec {
     name: "Castlevania Dominus Collection",
     tab: "Slots",
-    accent: (80, 75, 140),
+    color: "indigo",
     kind: Some(crate::fmt::castlevania::DOMINUS),
     markers: &[],
     subtitle: tx("Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played."),

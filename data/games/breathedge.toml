@@ -1,6 +1,6 @@
 name = "Breathedge"
 tab = "Survivor"
-accent = [60, 130, 170]
+color = "sky"
 kind = "Unreal Engine save (BP_GameData_C)"
 markers = ["/CharacterStats/HP_Current_2_2C9FE47D415B8617AED8FE83D0E30974", "/CharacterStats/Oxygen_Current_6_BD2F6A564D5217BF0A5864BBF5322DD5"]
 subtitle = "Health, oxygen, hunger, thirst, battery and temperature."

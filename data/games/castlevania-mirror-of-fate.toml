@@ -1,6 +1,6 @@
 name = "Castlevania: Lords of Shadow - Mirror of Fate HD"
 tab = "Belmonts"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Mirror of Fate save"
 markers = ["/PLAYER_INVENTORY/ITEM_PX", "/PLAYER_INVENTORY/ITEM_MAX_LIFE"]
 subtitle = "Experience points, health, magic and ammo."

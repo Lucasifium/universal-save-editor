@@ -1,6 +1,6 @@
 name = "Warhammer 40,000: Dawn of War II - Chaos Rising"
 tab = "Squads"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Chaos Rising save"
 markers = ["/Squads"]
 subtitle = "Experience, stamina, strength, ranged combat, will, and corruption."

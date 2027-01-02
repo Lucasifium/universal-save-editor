@@ -1,6 +1,6 @@
 name = "A Tale of Paper: Refolded"
 tab = "Levels"
-accent = [220, 200, 160]
+color = "brass"
 kind = "Unreal Engine save (MySaveGame_C)"
 markers = ["/Nivel_Tutorial", "/Unlock_LocuraPapeles"]
 subtitle = "Finished and open levels and the collectibles."

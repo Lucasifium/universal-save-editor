@@ -1,6 +1,6 @@
 name = "Vampire: The Masquerade - Redemption"
 tab = "Party"
-accent = [170, 40, 50]
+color = "rose"
 kind = "Vampire: The Masquerade - Redemption save"
 markers = ["/Party/Money"]
 subtitle = "Money, experience, health, blood, humanity, strength, dexterity and stamina."

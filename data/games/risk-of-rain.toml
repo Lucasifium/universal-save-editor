@@ -1,6 +1,6 @@
 name = "Risk of Rain"
 tab = "Records"
-accent = [60, 140, 160]
+color = "sky"
 kind = "INI / config"
 markers = ["/Record/record_bosses", "/Record/item_number_unlocked", "/Achievement"]
 subtitle = "The records kept across runs."

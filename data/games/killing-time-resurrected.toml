@@ -1,6 +1,6 @@
 name = "Killing Time: Resurrected"
 tab = "Player"
-accent = [170, 120, 60]
+color = "copper"
 markers = ["/player/maxammo", "/player/bodyparts", "/thinkers"]
 subtitle = "Health and ammunition."
 place = "The .json.gz files in the ktsav folders of the game's saves folder."

@@ -1,6 +1,6 @@
 name = "Ranch Simulator"
 tab = "Ranch"
-accent = [190, 130, 60]
+color = "copper"
 kind = "Ranch Simulator save"
 markers = ["/Ranch/Money"]
 subtitle = "Money, bullets and tools."

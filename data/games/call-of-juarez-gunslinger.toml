@@ -1,6 +1,6 @@
 name = "Call of Juarez: Gunslinger"
 tab = "Silas"
-accent = [170, 100, 50]
+color = "copper"
 kind = "Call of Juarez: Gunslinger save"
 markers = ["/Silas/Experience"]
 subtitle = "Experience and ammo."

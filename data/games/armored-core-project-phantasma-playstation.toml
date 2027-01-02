@@ -1,6 +1,6 @@
 name = "Armored Core: Project Phantasma (PlayStation)"
 tab = "Pilot"
-accent = [70, 100, 130]
+color = "blue"
 kind = "Armored Core: Project Phantasma save"
 markers = ["/Pilot/Credits"]
 subtitle = "You can change credits."

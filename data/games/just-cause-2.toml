@@ -1,6 +1,6 @@
 name = "Just Cause 2"
 tab = "Rico"
-accent = [220, 150, 40]
+color = "copper"
 kind = "Just Cause 2 save"
 markers = ["/Money", "/Chaos points", "/Parts/Weapon parts"]
 subtitle = "Your money and chaos points, and the weapon, armor and vehicle parts you carry."

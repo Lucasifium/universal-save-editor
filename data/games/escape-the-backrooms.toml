@@ -1,6 +1,6 @@
 name = "Escape the Backrooms"
 tab = "Levels"
-accent = [200, 180, 80]
+color = "brass"
 kind = "Unreal Engine save (BP_New_SaveGame_C)"
 markers = ["/HasUnlockedVendingMachine", "/IsMEGUnlocked", "/PlayerData"]
 subtitle = "Sanity, keys found, unlocks and the levels you have completed."

@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub(super) const SMASH64: Spec = Spec {
     name: "Super Smash Bros. (N64)",
     tab: "Fighters",
-    accent: (230, 80, 60),
+    color: "coral",
     kind: Some(crate::fmt::smash64::KIND),
     markers: &["/Options/Sound"],
     subtitle: tx("The unlocked fighters and stages, the 1P records of every fighter, the 2P records and the options."),
@@ -66,7 +66,7 @@ pub(super) const SMASH64: Spec = Spec {
 pub(super) const TORCHLIGHT3: Spec = Spec {
     name: "Torchlight III",
     tab: "Character",
-    accent: (214, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/playerClassRowName", "/traits", "/itemInventory/entries"],
     subtitle: tx("Level, HP, skill points, difficulty, items, consumables, and pet items."),
@@ -117,7 +117,7 @@ pub(super) const TORCHLIGHT3: Spec = Spec {
 pub(super) const WRECKFEST: Spec = Spec {
     name: "Wreckfest",
     tab: "Driver",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: Some(crate::fmt::wreckfest::KIND),
     markers: &[],
     subtitle: tx("Credits, experience and tournament fame."),
@@ -132,7 +132,7 @@ pub(super) const WRECKFEST: Spec = Spec {
 pub(super) const EVIL_WITHIN: Spec = Spec {
     name: "The Evil Within",
     tab: "Sebastian",
-    accent: (150, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::evil_within::KIND),
     markers: &[],
     subtitle: tx("Green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades."),
@@ -173,7 +173,7 @@ pub(super) const EVIL_WITHIN: Spec = Spec {
 pub(super) const BORDERLANDS1: Spec = Spec {
     name: "Borderlands (2009) and Borderlands Game of the Year Enhanced",
     tab: "Vault Hunter",
-    accent: (230, 180, 40),
+    color: "brass",
     kind: Some(crate::fmt::borderlands1::KIND),
     markers: &[],
     subtitle: tx("Level, experience, skill points, money, skills, ammo, and weapons."),
@@ -196,7 +196,7 @@ pub(super) const BORDERLANDS1: Spec = Spec {
 pub(super) const BL4: Spec = Spec {
     name: "Borderlands 4",
     tab: "Character",
-    accent: (240, 190, 60),
+    color: "brass",
     kind: Some("Borderlands 4 save"),
     markers: &["/state/char_guid", "/state/currencies"],
     subtitle: tx("Money, Eridium, level, ammo, skill points, and equipment."),
@@ -240,7 +240,7 @@ pub(super) const BL4: Spec = Spec {
 pub(super) const WUKONG: Spec = Spec {
     name: "Black Myth: Wukong",
     tab: "Destined One",
-    accent: (210, 160, 80),
+    color: "brass",
     kind: Some("Black Myth: Wukong save"),
     markers: &["/Will", "/Sparks", "/Experience (total)"],
     subtitle: tx("Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet."),
@@ -289,7 +289,7 @@ pub(super) const BOTW_MATERIAL_IDS: &[&str] = &["Item_Fruit_A", "Item_Fruit_B", 
 pub(super) const BOTW: Spec = Spec {
     name: "The Legend of Zelda: Breath of the Wild",
     tab: "Zelda",
-    accent: (214, 178, 70),
+    color: "brass",
     kind: Some(crate::fmt::botw::KIND),
     markers: &["/Player/Rupees"],
     subtitle: tx("Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows."),
@@ -772,7 +772,7 @@ pub(super) const BOTW: Spec = Spec {
 pub(super) const PAYDAY2: Spec = Spec {
     name: "PAYDAY 2",
     tab: "Crew",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: None,
     markers: &["/MoneyManager/offshore", "/ExperienceManager/level"],
     subtitle: tx("Money, offshore account, level, infamy, and perk points."),
@@ -805,7 +805,7 @@ pub(super) const PAYDAY2: Spec = Spec {
 pub(super) const FS_FARM: Spec = Spec {
     name: "Farming Simulator 19, 22 and 25",
     tab: "Farm",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/farms/farm/@money", "/farms/farm/@loan"],
     subtitle: tx("The farm's money and loan."),
@@ -820,7 +820,7 @@ pub(super) const FS_FARM: Spec = Spec {
 pub(super) const FS_CAREER: Spec = Spec {
     name: "Farming Simulator 19, 22 and 25: savegame",
     tab: "Savegame",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/careerSavegame/settings/mapId", "/careerSavegame/statistics/playTime"],
     subtitle: tx("Difficulty, game rules and play time."),
@@ -846,7 +846,7 @@ pub(super) const FS_CAREER: Spec = Spec {
 pub(super) const FS17: Spec = Spec {
     name: "Farming Simulator 17",
     tab: "Farm",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/careerSavegame/statistics/money", "/careerSavegame/statistics/loan"],
     subtitle: tx("Money, loan, difficulty and game rules."),
@@ -874,7 +874,7 @@ pub(super) const FS17: Spec = Spec {
 pub(super) const FS15: Spec = Spec {
     name: "Farming Simulator 15",
     tab: "Farm",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/careerSavegame/@money", "/careerSavegame/@loan", "/careerSavegame/@isPlantWitheringEnabled"],
     subtitle: tx("Money, loan, difficulty and the farm's totals."),
@@ -944,7 +944,7 @@ const GAS_ITEMS: &[(&str, &str)] = &[
 pub(super) const GAS_STATION_SIM: Spec = Spec {
     name: "Gas Station Simulator",
     tab: "Station",
-    accent: (230, 160, 40),
+    color: "brass",
     kind: Some("Unreal Engine save (GSSSaveGame)"),
     markers: &["/PlayerSave/TotalMoney", "/GameStateSave/PopularityLevel"],
     subtitle: tx("Money, popularity, fuel, stock, decorations and the station's level."),
@@ -979,7 +979,7 @@ pub(super) const GAS_STATION_SIM: Spec = Spec {
 pub(super) const THIEF_SIM: Spec = Spec {
     name: "Thief Simulator",
     tab: "Thief",
-    accent: (90, 150, 200),
+    color: "blue",
     kind: None,
     markers: &["/cash", "/skillPoints", "/experience"],
     subtitle: tx("Cash, level, experience and skill points."),
@@ -1008,7 +1008,7 @@ pub(super) const THIEF_SIM: Spec = Spec {
 pub(super) const HOUSE_FLIPPER: Spec = Spec {
     name: "House Flipper",
     tab: "Flipper",
-    accent: (240, 140, 50),
+    color: "copper",
     kind: None,
     markers: &["/moneyProgress/Money", "/skills"],
     subtitle: tx("Money, perks and the statistics."),
@@ -1035,7 +1035,7 @@ pub(super) const HOUSE_FLIPPER: Spec = Spec {
 pub(super) const TAVERN_MASTER: Spec = Spec {
     name: "Tavern Master",
     tab: "Tavern",
-    accent: (210, 140, 60),
+    color: "copper",
     kind: None,
     markers: &["/TavernModelBase/money", "/StaffModelBase"],
     subtitle: tx("Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates."),
@@ -1062,7 +1062,7 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
 pub(super) const SOPHIE: Spec = Spec {
     name: "Atelier Sophie: The Alchemist of the Mysterious Book",
     tab: "Resources",
-    accent: (200, 120, 150),
+    color: "rose",
     kind: Some(crate::fmt::gust::SOPHIE),
     markers: &["/Resources/Cole"],
     subtitle: tx("Cole and Tess exchange tickets."),
@@ -1077,7 +1077,7 @@ pub(super) const SOPHIE: Spec = Spec {
 pub(super) const FIRIS: Spec = Spec {
     name: "Atelier Firis: The Alchemist and the Mysterious Journey",
     tab: "Resources",
-    accent: (90, 150, 200),
+    color: "blue",
     kind: Some(crate::fmt::gust::FIRIS),
     markers: &["/Resources/Cole"],
     subtitle: tx("Cole."),
@@ -1094,7 +1094,7 @@ pub(super) const FIRIS: Spec = Spec {
 pub(super) const DREDGE: Spec = Spec {
     name: "DREDGE",
     tab: "Angler",
-    accent: (200, 120, 60),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/decimalVariables/funds", "/intVariables/hull-tier"],
     subtitle: tx("Funds, hull tier, sanity and catch counts."),
@@ -1123,7 +1123,7 @@ pub(super) const DREDGE: Spec = Spec {
 pub(super) const PC_BUILDING_SIM: Spec = Spec {
     name: "PC Building Simulator",
     tab: "Builder",
-    accent: (60, 150, 220),
+    color: "blue",
     kind: Some(".NET BinaryFormatter stream"),
     markers: &["/0/m_cash", "/0/m_kudos"],
     subtitle: tx("Cash, kudos, rent, the utility bill and the state of your parts."),
@@ -1140,7 +1140,7 @@ pub(super) const PC_BUILDING_SIM: Spec = Spec {
 pub(super) const OUTWARD: Spec = Spec {
     name: "Outward",
     tab: "Adventurer",
-    accent: (150, 130, 90),
+    color: "brass",
     kind: Some("XML"),
     markers: &["/Character/PSave/Money", "/Character/PSave/Stamina"],
     subtitle: tx("Silver, vitals and needs."),
@@ -1178,7 +1178,7 @@ pub(super) const OUTWARD: Spec = Spec {
 pub(super) const SUPRALAND: Spec = Spec {
     name: "Supraland",
     tab: "Hero",
-    accent: (230, 150, 60),
+    color: "copper",
     kind: Some("Unreal Engine save (Saving_C)"),
     markers: &["/PlayerCoins", "/PlayerMaxCoins"],
     subtitle: tx("Coins, the coin limit, sword damage and counters."),
@@ -1204,7 +1204,7 @@ pub(super) const SUPRALAND: Spec = Spec {
 pub(super) const ROGUE_LEGACY_2: Spec = Spec {
     name: "Rogue Legacy 2",
     tab: "Heir",
-    accent: (200, 90, 110),
+    color: "rose",
     kind: Some(".NET BinaryFormatter (PlayerSaveData)"),
     markers: &["/GoldCollected", "/RuneOreCollected"],
     subtitle: tx("Gold, ore and aether, the current heir and the house rules."),
@@ -1250,7 +1250,7 @@ pub(super) const ROGUE_LEGACY_2: Spec = Spec {
 pub(super) const WARM_SNOW: Spec = Spec {
     name: "Warm Snow",
     tab: "Swordsman",
-    accent: (200, 60, 70),
+    color: "rose",
     kind: Some(".NET BinaryFormatter (PlayerSave)"),
     markers: &["/MementoSouls", "/LifeLevel"],
     subtitle: tx("Souls, upgrade levels, health and difficulty."),
@@ -1282,7 +1282,7 @@ pub(super) const WARM_SNOW: Spec = Spec {
 pub(super) const READY_OR_NOT: Spec = Spec {
     name: "Ready or Not",
     tab: "Operations",
-    accent: (70, 110, 160),
+    color: "blue",
     kind: Some("Unreal Engine save (ReadyOrNotMultiplayerProfile)"),
     markers: &["/LevelStats"],
     subtitle: tx("The best rating, best time and number of completions of every mission and mode."),
@@ -1299,7 +1299,7 @@ pub(super) const READY_OR_NOT: Spec = Spec {
 pub(super) const SUNSHINE: Spec = Spec {
     name: "Super Mario Sunshine",
     tab: "Mario",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::sunshine::KIND),
     markers: &["/Mario 1/General/Lives"],
     subtitle: tx("Lives, nozzles, Yoshi, shine sprites, blue coins, events, and scores."),

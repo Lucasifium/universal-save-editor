@@ -1,6 +1,6 @@
 name = "Blue Stinger (Dreamcast)"
 tab = "Player"
-accent = [40, 110, 190]
+color = "blue"
 kind = "Blue Stinger save"
 markers = ["/Player/Money"]
 subtitle = "You can change the money."

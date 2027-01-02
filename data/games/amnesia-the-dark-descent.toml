@@ -1,6 +1,6 @@
 name = "Amnesia: The Dark Descent"
 tab = "Daniel"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Amnesia save"
 markers = ["/SaveGame/class0/mPlayer/mfHealth", "/SaveGame/class0/mPlayer/mfSanity", "/SaveGame/class0/mPlayer/mlTinderboxes"]
 subtitle = "Health, sanity, lamp oil and tinderboxes."

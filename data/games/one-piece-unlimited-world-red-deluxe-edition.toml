@@ -1,6 +1,6 @@
 name = "One Piece: Unlimited World Red - Deluxe Edition"
 tab = "Straw Hats"
-accent = [210, 60, 50]
+color = "coral"
 kind = "One Piece Unlimited World Red save"
 markers = ["/Straw Hats/Berries"]
 subtitle = "Berries."

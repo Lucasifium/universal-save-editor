@@ -1,6 +1,6 @@
 name = "Quake"
 tab = "Player"
-accent = [130, 90, 60]
+color = "copper"
 kind = "Quake save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor, ammo and weapons."

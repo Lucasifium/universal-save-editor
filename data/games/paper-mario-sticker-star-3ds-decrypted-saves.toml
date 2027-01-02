@@ -1,6 +1,6 @@
 name = "Paper Mario: Sticker Star (3DS, decrypted saves)"
 tab = "Album"
-accent = [200, 70, 60]
+color = "coral"
 kind = "Paper Mario: Sticker Star save"
 markers = ["/General/Album pages"]
 subtitle = "Coins, HP, album pages, play time, and every sticker in the album."

@@ -1,6 +1,6 @@
 name = "Red Faction: Guerrilla"
 tab = "Player"
-accent = [190, 80, 40]
+color = "coral"
 kind = "Red Faction: Guerrilla save"
 markers = ["/Player/Salvage"]
 subtitle = "You can change the salvage, difficulty, EDF control of each sector and morale."

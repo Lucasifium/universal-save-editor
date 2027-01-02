@@ -1,6 +1,6 @@
 name = "Sacred 2: Fallen Angel"
 tab = "Hero"
-accent = [200, 160, 70]
+color = "brass"
 kind = "Sacred 2 save"
 markers = ["/Hero/Class", "/Hero/Level"]
 subtitle = "Gold, attributes and skills."

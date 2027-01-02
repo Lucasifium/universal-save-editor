@@ -1,6 +1,6 @@
 name = "NecroVision: Lost Company"
 tab = "Player"
-accent = [130, 50, 60]
+color = "rose"
 kind = "NecroVision: Lost Company save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor and ammo."

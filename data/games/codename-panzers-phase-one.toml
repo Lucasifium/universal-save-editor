@@ -1,6 +1,6 @@
 name = "Codename: Panzers, Phase One"
 tab = "Units"
-accent = [130, 120, 80]
+color = "brass"
 kind = "Codename: Panzers Phase One save"
 markers = ["/Player/Prestige"]
 subtitle = "Prestige, units and experience."

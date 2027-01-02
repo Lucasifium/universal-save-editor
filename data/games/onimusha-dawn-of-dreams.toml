@@ -1,6 +1,6 @@
 name = "Onimusha: Dawn of Dreams"
 tab = "Party"
-accent = [140, 60, 120]
+color = "orchid"
 kind = "Onimusha: Dawn of Dreams save"
 markers = []
 subtitle = "Money, weapons and items."

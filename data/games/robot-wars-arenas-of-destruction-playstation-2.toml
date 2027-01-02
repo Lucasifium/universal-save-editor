@@ -1,6 +1,6 @@
 name = "Robot Wars: Arenas of Destruction (PlayStation 2)"
 tab = "Team"
-accent = [200, 120, 30]
+color = "copper"
 kind = "Robot Wars: Arenas of Destruction (PS2) save"
 markers = []
 subtitle = "Your team's cash."

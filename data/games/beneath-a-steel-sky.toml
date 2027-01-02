@@ -1,6 +1,6 @@
 name = "Beneath a Steel Sky"
 tab = "Inventory"
-accent = [80, 120, 150]
+color = "blue"
 kind = "Beneath a Steel Sky save"
 markers = ["/Inventory/Crowbar"]
 subtitle = "The items Foster carries."

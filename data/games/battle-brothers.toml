@@ -1,6 +1,6 @@
 name = "Battle Brothers"
 tab = "Company"
-accent = [140, 100, 60]
+color = "copper"
 kind = "Battle Brothers save"
 markers = ["/Mercenaries"]
 subtitle = "The company's crowns and supplies, and every mercenary."

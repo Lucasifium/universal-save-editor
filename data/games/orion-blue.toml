@@ -1,6 +1,6 @@
 name = "Orion Blue"
 tab = "Player"
-accent = [50, 120, 200]
+color = "blue"
 markers = ["/money", "/equipmentRodID", "/equipmentBaitID", "/fishTankCount"]
 subtitle = "Money, bait and items."
 tiles = [

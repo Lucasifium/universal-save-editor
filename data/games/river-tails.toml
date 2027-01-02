@@ -1,6 +1,6 @@
 name = "River Tails: Stronger Together"
 tab = "Progress"
-accent = [90, 180, 160]
+color = "teal"
 kind = "JSON"
 markers = ["/_radishValue", "/_unlockedSkinsGUIds"]
 subtitle = "The radishes you spend on outfits."

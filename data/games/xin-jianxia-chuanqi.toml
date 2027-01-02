@@ -1,6 +1,6 @@
 name = "Xin Jianxia Chuanqi"
 tab = "Party"
-accent = [70, 130, 150]
+color = "sky"
 kind = ".NET BinaryFormatter (GameArchive)"
 markers = ["/itemInfo/nMoney", "/actors/actorList", "/sceneInfo/sceneData"]
 subtitle = "Money and items."

@@ -1,6 +1,6 @@
 name = "Sly Cooper and the Thievius Raccoonus (PlayStation 2)"
 tab = "Levels"
-accent = [50, 90, 150]
+color = "blue"
 kind = "Sly Cooper and the Thievius Raccoonus save"
 markers = ["/Sly/Lucky horseshoe", "/Clue bottles"]
 subtitle = "You can change lives, coins, levels, clue bottles, vaults and time trials."

@@ -1,6 +1,6 @@
 name = "Monster Hunter Rise"
 tab = "Hunter"
-accent = [90, 160, 200]
+color = "sky"
 kind = "RE Engine save"
 markers = ["/**/_HandMoney/_Value", "/**/_VillagePointData/_Point", "/**/_ItemBox/_InventoryList"]
 subtitle = "Zenny, Kamura Points, hunter ranks, item box, armor upgrades, decorations, and charms."

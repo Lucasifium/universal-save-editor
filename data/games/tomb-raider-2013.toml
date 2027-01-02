@@ -1,6 +1,6 @@
 name = "Tomb Raider (2013)"
 tab = "Lara"
-accent = [190, 110, 60]
+color = "copper"
 kind = "Tomb Raider 2013 save"
 markers = ["/Lara/Skill points"]
 subtitle = "Experience, skill points, salvage and the ammo Lara carries."

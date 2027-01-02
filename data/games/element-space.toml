@@ -1,6 +1,6 @@
 name = "Element Space"
 tab = "Factions"
-accent = [60, 110, 180]
+color = "blue"
 kind = "XML"
 markers = ["/DOCUMENT_ROOT/ElementSpace.GameProgressData/System.Int32/2/@value"]
 subtitle = "Your standing in the four values."

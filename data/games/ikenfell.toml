@@ -1,6 +1,6 @@
 name = "Ikenfell"
 tab = "Party"
-accent = [120, 140, 230]
+color = "indigo"
 kind = "INI / config"
 markers = ["/Inventory_money", "/Maritte_level", "/Party_members"]
 subtitle = "Money and the party's levels and experience."

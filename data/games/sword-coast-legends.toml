@@ -1,6 +1,6 @@
 name = "Sword Coast Legends"
 tab = "Hero"
-accent = [170, 60, 60]
+color = "coral"
 markers = ["/PlayerData/Inventory/GoldAmount", "/PlayerData/MainPlayer/XP"]
 subtitle = "Gold, and the experience, health and attributes of the hero and every companion."
 place = 'slot0_<number> in Steam\userdata\<account>\325600\remote.'

@@ -1,6 +1,6 @@
 name = "Scrap Mechanic"
 tab = "Items"
-accent = [220, 150, 40]
+color = "copper"
 kind = "Scrap Mechanic world"
 markers = ["/World/Containers"]
 subtitle = "How many of each item you carry and keep in chests."

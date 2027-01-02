@@ -1,6 +1,6 @@
 name = "Shadowrun: Dragonfall - Director's Cut"
 tab = "Runner"
-accent = [180, 90, 40]
+color = "copper"
 kind = "Shadowrun: Dragonfall save"
 markers = ["/Latest/Nuyen", "/Campaign"]
 subtitle = "Nuyen, body, quickness, strength, charisma, intelligence, and willpower."

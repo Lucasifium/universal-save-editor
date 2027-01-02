@@ -1,6 +1,6 @@
 name = "Drive Beyond Horizons"
 tab = "Rules"
-accent = [200, 140, 70]
+color = "copper"
 kind = "Unreal Engine save (DBHSaveGame)"
 markers = ["/SaveGameMetadata/ScenarioClass", "/SaveGameMetadata/DifficultySaveGameStruct/RustRate"]
 subtitle = "The rules of the run: loot, zombies, rust, wear and damage."

@@ -1,6 +1,6 @@
 name = "Fort Zombie"
 tab = "Fort"
-accent = [110, 130, 70]
+color = "leaf"
 kind = "XML"
 markers = ["/GameSaveData/BaseManager", "/GameSaveData/HumanManager", "/GameSaveData/ZombieClock"]
 subtitle = "Survivor stats and health, supplies and generators."

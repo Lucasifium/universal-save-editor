@@ -1,6 +1,6 @@
 name = "The Last Hero of Nostalgaia"
 tab = "Hero"
-accent = [150, 90, 160]
+color = "violet"
 kind = "The Last Hero of Nostalgaia save"
 markers = ["/Hero/Memory", "/Stats/Vitality"]
 subtitle = "Memory, stats, and the count of each item you carry."

@@ -1,6 +1,6 @@
 name = "TimeSplitters: Future Perfect"
 tab = "Medals"
-accent = [200, 120, 40]
+color = "copper"
 kind = "TimeSplitters: Future Perfect save"
 markers = []
 subtitle = "Every profile's medals in the arcade league and the challenges, which unlock characters and modes."

@@ -1,6 +1,6 @@
 name = "John Deere: Drive Green"
 tab = "Driver"
-accent = [80, 150, 70]
+color = "leaf"
 kind = "INI / config"
 markers = ["/Profile/remainCoins", "/Profile/dinoBonesFound"]
 subtitle = "Coins and unlocked vehicles."

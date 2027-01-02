@@ -1,6 +1,6 @@
 name = "AGON: The Mysterious Codex"
 tab = "Story"
-accent = [110, 130, 80]
+color = "leaf"
 kind = "AGON: The Mysterious Codex save"
 markers = ["/Entries"]
 subtitle = "The state of the story under the names the game itself uses."

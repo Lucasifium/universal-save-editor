@@ -1,6 +1,6 @@
 name = "Atelier Meruru (PS Vita, PlayStation 4)"
 tab = "Cole"
-accent = [220, 120, 180]
+color = "orchid"
 kind = "Atelier Meruru save"
 markers = ["/Resources/Cole"]
 subtitle = "Cole, and each character's experience, stats and friendship."

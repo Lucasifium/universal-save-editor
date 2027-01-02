@@ -1,6 +1,6 @@
 name = "Darksiders"
 tab = "Hero"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Darksiders save"
 markers = ["/Saves"]
 subtitle = "Souls, health, wrath and difficulty of every save, and the level of each weapon and Wrath power."

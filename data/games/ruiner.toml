@@ -1,6 +1,6 @@
 name = "RUINER"
 tab = "Run"
-accent = [200, 40, 60]
+color = "rose"
 kind = "Unreal Engine save (SaveGame_C)"
 markers = ["/gameKillCount", "/headhuntDataEntries"]
 subtitle = "Kills, deaths and combos."

@@ -1,6 +1,6 @@
 name = "Madden NFL 25 and 26"
 tab = "Roster"
-accent = [70, 120, 190]
+color = "blue"
 kind = "Madden NFL franchise file"
 markers = ["/Game", "/Players"]
 subtitle = "Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only."

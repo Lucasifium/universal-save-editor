@@ -1,6 +1,6 @@
 name = "Donkey Konga 3 (GameCube)"
 tab = "Coins"
-accent = [200, 140, 40]
+color = "brass"
 kind = "Donkey Konga 3 save"
 markers = ["/Coins"]
 subtitle = "You can change coins."

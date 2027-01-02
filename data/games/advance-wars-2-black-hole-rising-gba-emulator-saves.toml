@@ -1,6 +1,6 @@
 name = "Advance Wars 2: Black Hole Rising (GBA, emulator saves)"
 tab = "Save"
-accent = [70, 110, 60]
+color = "leaf"
 kind = "Advance Wars 2 save"
 markers = ["/Save/Coins"]
 subtitle = "Coins and points."

@@ -1,6 +1,6 @@
 name = "Warcraft II: Beyond the Dark Portal"
 tab = "Resources"
-accent = [90, 60, 130]
+color = "violet"
 kind = "Warcraft II: Beyond the Dark Portal save"
 markers = ["/Resources/Lumber"]
 subtitle = "Gold, lumber and oil."

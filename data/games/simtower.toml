@@ -1,6 +1,6 @@
 name = "SimTower"
 tab = "Tower"
-accent = [90, 140, 170]
+color = "sky"
 kind = "SimTower tower"
 markers = ["/Tower/Stars"]
 subtitle = "Money."

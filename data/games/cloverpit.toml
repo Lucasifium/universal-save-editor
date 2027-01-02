@@ -1,6 +1,6 @@
 name = "CloverPit"
 tab = "Player"
-accent = [90, 170, 70]
+color = "leaf"
 kind = "JSON"
 markers = ["/gameplayData/cloverTickets", "/runsDone", "/deathsDone"]
 subtitle = "Clover tickets, spins and run counts."

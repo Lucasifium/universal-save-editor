@@ -1,6 +1,6 @@
 name = "Wildcat Gun Machine"
 tab = "Run"
-accent = [230, 90, 160]
+color = "orchid"
 kind = "JSON"
 markers = ["/superCount/value", "/livesCount/value", "/maxDash/value"]
 subtitle = "Money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons."

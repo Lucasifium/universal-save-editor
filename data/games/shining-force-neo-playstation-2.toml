@@ -1,6 +1,6 @@
 name = "Shining Force Neo (PlayStation 2)"
 tab = "Coins"
-accent = [70, 110, 170]
+color = "blue"
 kind = "Shining Force Neo save"
 markers = ["/General/Coins", "/General/Energy"]
 subtitle = "You can change coins and energy."

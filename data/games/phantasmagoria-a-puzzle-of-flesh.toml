@@ -1,6 +1,6 @@
 name = "Phantasmagoria: A Puzzle of Flesh"
 tab = "Items"
-accent = [150, 50, 50]
+color = "coral"
 kind = "Phantasmagoria 2 save"
 markers = ["/Items/Wallet"]
 subtitle = "Everything Curtis carries."

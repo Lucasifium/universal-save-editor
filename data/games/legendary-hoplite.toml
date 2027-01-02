@@ -1,6 +1,6 @@
 name = "Legendary Hoplite"
 tab = "Hoplite"
-accent = [200, 150, 70]
+color = "brass"
 kind = ".NET BinaryFormatter (GameInfo)"
 markers = ["/ichor", "/playerInfo/heroAttibute"]
 subtitle = "Coins, ichor, battle spirits, points to spend and attributes."

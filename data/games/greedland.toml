@@ -1,6 +1,6 @@
 name = "Greedland"
 tab = "Items"
-accent = [90, 160, 80]
+color = "leaf"
 kind = "Unreal Engine save (GLSaveGame)"
 markers = ["/Items/Money", "/Items/CrystalG", "/MapSave/AreaList"]
 subtitle = "Money and crystals."

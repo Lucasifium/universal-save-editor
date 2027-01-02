@@ -1,6 +1,6 @@
 name = "Hunting Unlimited 2011"
 tab = "Hunter"
-accent = [110, 130, 60]
+color = "leaf"
 kind = "Hunting Unlimited 2011 save"
 markers = ["/Hunter/Points"]
 subtitle = "Points."

@@ -1,6 +1,6 @@
 name = "Lufia & The Fortress of Doom (SNES, emulator saves)"
 tab = "Party"
-accent = [60, 110, 170]
+color = "blue"
 kind = "Lufia & The Fortress of Doom save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change the gold and how many of each item you carry."

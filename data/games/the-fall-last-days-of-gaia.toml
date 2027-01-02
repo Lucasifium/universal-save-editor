@@ -1,6 +1,6 @@
 name = "The Fall: Last Days of Gaia"
 tab = "Party"
-accent = [180, 120, 60]
+color = "copper"
 kind = "The Fall: Last Days of Gaia save"
 markers = ["/Party", "/Skills"]
 subtitle = "Experience, attributes, skills, ammo, weapon condition, and armor condition."

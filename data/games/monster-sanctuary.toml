@@ -1,6 +1,6 @@
 name = "Monster Sanctuary"
 tab = "Keeper"
-accent = [90, 170, 150]
+color = "teal"
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/ActiveMonster", "/InactiveMonster", "/Gold"]
 subtitle = "Gold, items, food, potions, catalysts, eggs, monster levels, experience, and skill points."

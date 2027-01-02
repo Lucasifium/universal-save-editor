@@ -1,6 +1,6 @@
 name = "Heroes of the Three Kingdoms 3"
 tab = "Generals"
-accent = [150, 70, 40]
+color = "coral"
 kind = "Heroes of the Three Kingdoms 3 save"
 markers = ["/Generals"]
 subtitle = "The health, magic, strength and intelligence of every general."

@@ -1,6 +1,6 @@
 name = "Ghost Exile"
 tab = "Exorcist"
-accent = [110, 90, 160]
+color = "violet"
 kind = ".NET BinaryFormatter (Player+Data)"
 markers = ["/level", "/exp", "/money"]
 subtitle = "Money, level and experience."

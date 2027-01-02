@@ -1,6 +1,6 @@
 name = "Divinity II: Ego Draconis"
 tab = "Hero"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Divinity II: Ego Draconis save"
 markers = ["/Hero/Gold", "/Hero/Experience debt"]
 subtitle = "Gold, experience, unspent points and attributes (no attributes in a save made in dragon form)."

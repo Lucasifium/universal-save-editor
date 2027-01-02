@@ -1,6 +1,6 @@
 name = "Sunless Sea"
 tab = "Captain"
-accent = [40, 110, 110]
+color = "teal"
 kind = "JSON"
 markers = ["/QualitiesPossessedList", "/PercentThroughFuelBarrel", "/CurrentTileName"]
 subtitle = "Echoes, fuel, supplies, crew, hull, terror and the captain's five stats."

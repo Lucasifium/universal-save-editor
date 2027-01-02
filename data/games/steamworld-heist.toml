@@ -1,6 +1,6 @@
 name = "SteamWorld Heist"
 tab = "Ship"
-accent = [190, 120, 60]
+color = "copper"
 kind = "SteamWorld Heist save"
 markers = ["/Ship/Water", "/Crew"]
 subtitle = "Water, room in the inventory and each crew member's experience."

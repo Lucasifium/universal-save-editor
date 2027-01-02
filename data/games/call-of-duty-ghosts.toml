@@ -1,6 +1,6 @@
 name = "Call of Duty: Ghosts"
 tab = "Player"
-accent = [96, 116, 132]
+color = "blue"
 kind = "Call of Duty: Ghosts save"
 markers = ["/Player/Health"]
 subtitle = "Health, difficulty, ammo and grenades."

@@ -1,6 +1,6 @@
 name = "X-COM: UFO Defense and Terror from the Deep (original saves)"
 tab = "Command"
-accent = [96, 150, 110]
+color = "jade"
 kind = "X-COM save"
 markers = ["/File/Holds"]
 subtitle = "Money, soldiers, bases, and stored goods."

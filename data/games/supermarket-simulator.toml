@@ -1,6 +1,6 @@
 name = "Supermarket Simulator"
 tab = "Store"
-accent = [90, 190, 130]
+color = "jade"
 kind = "Easy Save 3 data"
 markers = ["/Progression/value/Money", "/Progression/value/CurrentStoreLevel"]
 subtitle = "Your money, the store level and points, store upgrades and helpers, unpaid bills and the day."

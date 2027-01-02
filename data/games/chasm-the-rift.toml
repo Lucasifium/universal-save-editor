@@ -1,6 +1,6 @@
 name = "Chasm: The Rift"
 tab = "Player"
-accent = [140, 70, 50]
+color = "coral"
 kind = "Chasm save"
 markers = ["/Player/Health"]
 subtitle = "The health you carry on with."

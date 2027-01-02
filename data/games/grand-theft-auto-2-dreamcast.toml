@@ -1,6 +1,6 @@
 name = "Grand Theft Auto 2 (Dreamcast)"
 tab = "Player"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Grand Theft Auto 2 (Dreamcast) save"
 markers = []
 subtitle = "Cash, lives, health and ammo of each saved game."

@@ -1,6 +1,6 @@
 name = "Art of Murder: FBI Confidential"
 tab = "Inventory"
-accent = [120, 60, 60]
+color = "rose"
 kind = "Wintermute Engine save"
 markers = ["/Story/count_kula/Value"]
 subtitle = "Items, and the state of the story under the names the game uses."

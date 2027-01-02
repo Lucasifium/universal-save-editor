@@ -1,6 +1,6 @@
 name = "Hoop Land"
 tab = "Teams"
-accent = [230, 120, 50]
+color = "copper"
 markers = ["/leagueName", "/draftClass", "/threePointContestants"]
 subtitle = "The coins of every team."
 place = "*.json from the game's save folder."

@@ -1,6 +1,6 @@
 name = "Aeon Flux (PlayStation 2)"
 tab = "Slots"
-accent = [120, 90, 170]
+color = "violet"
 kind = "Aeon Flux save"
 markers = ["/Slots", "/Capsules"]
 subtitle = "Each slot's health and which data capsules you have collected."

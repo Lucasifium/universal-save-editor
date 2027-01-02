@@ -1,6 +1,6 @@
 name = "Tangledeep (Switch)"
 tab = "Hero"
-accent = [130, 90, 60]
+color = "copper"
 kind = "Tangledeep (Switch) save"
 markers = []
 subtitle = "Money and the Job Points of every job."

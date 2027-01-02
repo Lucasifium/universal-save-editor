@@ -1,6 +1,6 @@
 name = "Dragon Quest Builders"
 tab = "Builder"
-accent = [110, 160, 70]
+color = "leaf"
 kind = "Dragon Quest Builders save"
 markers = ["/Builder/Max HP"]
 subtitle = "The builder's HP, attack and defence, and how many of each thing the bag and the chest hold."

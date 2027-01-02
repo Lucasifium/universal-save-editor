@@ -1,6 +1,6 @@
 name = "Vampire Crawlers"
 tab = "Crawlers"
-accent = [170, 50, 60]
+color = "rose"
 kind = "Vampire Crawlers save"
 markers = ["/Progress/Coins"]
 subtitle = "Coins, power-ups, characters and the gem slots of every card."

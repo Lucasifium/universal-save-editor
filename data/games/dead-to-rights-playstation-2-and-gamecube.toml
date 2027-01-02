@@ -1,6 +1,6 @@
 name = "Dead to Rights (PlayStation 2 and GameCube)"
 tab = "Movies"
-accent = [130, 60, 40]
+color = "coral"
 kind = "Dead to Rights save"
 markers = ["/Chapters/Slot 1", "/Minigames/Slot 1"]
 subtitle = "You can change chapters, movies, and minigames."

@@ -1,6 +1,6 @@
 name = "Homeworld: Deserts of Kharak"
 tab = "Fleet"
-accent = [210, 150, 80]
+color = "copper"
 markers = ["/**/LinkedToCommanderBank"]
 subtitle = "The resources to build and research with."
 place = 'A .sbsave mission save, or M<number>.sbfleet with the fleet a mission starts with, from Steam\steamapps\common\Deserts of Kharak\Win64\out\cloud.'

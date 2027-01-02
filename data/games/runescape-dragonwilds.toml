@@ -1,6 +1,6 @@
 name = "RuneScape: Dragonwilds"
 tab = "World"
-accent = [170, 110, 50]
+color = "copper"
 kind = "RuneScape: Dragonwilds world"
 markers = ["/World"]
 subtitle = "What lies in chests and the custom difficulty settings."

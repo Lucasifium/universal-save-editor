@@ -1,6 +1,6 @@
 name = "Mana Spark (Switch)"
 tab = "Hunter"
-accent = [90, 170, 130]
+color = "jade"
 kind = ".NET BinaryFormatter (PlayerPrefsSaveData)"
 markers = ["/strings/PlayerMoney", "/strings/PlayerSafeRuneStones"]
 subtitle = "Money, runes, camp level and trap levels."

@@ -1,6 +1,6 @@
 name = "Agarest: Generations of War"
 tab = "Party"
-accent = [150, 60, 90]
+color = "rose"
 kind = "Agarest: Generations of War save"
 markers = ["/Party/EP", "/Stats"]
 subtitle = "Gold, TP, EP, and each character's level, experience, HP and stats."

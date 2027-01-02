@@ -1,6 +1,6 @@
 name = "Gauntlet: Slayer Edition"
 tab = "Heroes"
-accent = [170, 60, 40]
+color = "coral"
 kind = "Arrowhead save"
 markers = ["/console_profile_data/hero"]
 subtitle = "The gold of all five heroes."

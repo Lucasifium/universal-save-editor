@@ -1,6 +1,6 @@
 name = "Sly 2: Band of Thieves (PlayStation 2)"
 tab = "Coins"
-accent = [50, 90, 150]
+color = "blue"
 kind = "Sly 2: Band of Thieves save"
 markers = ["/Coins/Coins", "/Gadget power/Murray"]
 subtitle = "You can change coins, health and gadget power."

@@ -1,6 +1,6 @@
 name = "Hyrule Warriors Legends (3DS, decrypted saves)"
 tab = "Warriors"
-accent = [60, 130, 80]
+color = "jade"
 kind = "Hyrule Warriors Legends save"
 markers = []
 subtitle = "Rupees, characters and materials."

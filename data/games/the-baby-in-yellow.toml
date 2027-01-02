@@ -1,6 +1,6 @@
 name = "The Baby in Yellow"
 tab = "Chapters"
-accent = [230, 190, 40]
+color = "brass"
 kind = "Unreal Engine save (DefaultSaveGame_C)"
 markers = ["/StartedChapters", "/CompetedChapters"]
 subtitle = "The chapters you have started and finished, and the baby's skins."

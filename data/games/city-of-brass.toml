@@ -1,6 +1,6 @@
 name = "City of Brass"
 tab = "Thief"
-accent = [220, 160, 60]
+color = "brass"
 kind = "Unreal Engine save (UGUserProfile)"
 markers = ["/PlayerXP", "/LastRewardedPlayerLevel", "/PlayerRecord"]
 subtitle = "The experience that opens new gear and blessings."

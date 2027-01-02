@@ -1,6 +1,6 @@
 name = "Ghost of a Tale"
 tab = "Tilo"
-accent = [170, 130, 80]
+color = "copper"
 kind = "XML"
 markers = ["/GameTrackableHolder/trackeds/TrackedGameObject", "/GameTrackableHolder/saveSlotPlaytime"]
 subtitle = "Florins, experience, health and stamina."

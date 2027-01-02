@@ -1,6 +1,6 @@
 name = "Delta Force: Land Warrior"
 tab = "Missions"
-accent = [140, 125, 70]
+color = "brass"
 kind = "Delta Force: Land Warrior save"
 markers = ["/Missions"]
 subtitle = "The missions each player has finished."

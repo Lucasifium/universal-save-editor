@@ -1,6 +1,6 @@
 name = "King's Bounty II"
 tab = "Hero"
-accent = [70, 120, 180]
+color = "blue"
 kind = "King's Bounty II save"
 markers = ["/Hero/Gold", "/Hero/Mana"]
 subtitle = "Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown."

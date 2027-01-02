@@ -1,6 +1,6 @@
 name = "Destroy All Humans! (2020)"
 tab = "Crypto"
-accent = [120, 200, 90]
+color = "leaf"
 kind = "Unreal Engine save (BFGSaveGame)"
 markers = ["/m_playerData/m_stateData/m_iDNA"]
 subtitle = "Crypto's DNA, the currency spent on weapon, saucer and ability upgrades."

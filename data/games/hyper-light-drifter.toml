@@ -1,6 +1,6 @@
 name = "Hyper Light Drifter"
 tab = "Drifter"
-accent = [230, 60, 130]
+color = "rose"
 markers = ["/drifterkey", "/cShells", "/compShell"]
 subtitle = "Gearbits, keys, medkits, health, weapons, outfits, companions, skills, and warp points."
 place = 'HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter.'

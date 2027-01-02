@@ -1,6 +1,6 @@
 name = "Disney Epic Mickey"
 tab = "Mickey"
-accent = [60, 110, 170]
+color = "blue"
 kind = "Disney Epic Mickey save"
 markers = ["/Mickey/E-tickets"]
 subtitle = "E-tickets, health, paint, thinner and sketches."

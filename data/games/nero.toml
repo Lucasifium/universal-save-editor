@@ -1,6 +1,6 @@
 name = "N.E.R.O.: Nothing Ever Remains Obscure"
 tab = "Chapters"
-accent = [70, 120, 200]
+color = "blue"
 markers = ["/UnlockedLevel", "/LevelCheckpoints", "/CollectibleStatuses"]
 subtitle = "The chapter you are on and how far the chapter list is open."
 place = "NERO_GameSaveFile.dat."

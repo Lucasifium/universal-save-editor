@@ -1,6 +1,6 @@
 name = "Monster Bash"
 tab = "Game"
-accent = [120, 170, 60]
+color = "leaf"
 kind = "Monster Bash save"
 markers = ["/Game/Lives"]
 subtitle = "Lives and score."

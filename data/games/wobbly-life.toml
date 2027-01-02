@@ -1,6 +1,6 @@
 name = "Wobbly Life"
 tab = "Player"
-accent = [240, 120, 140]
+color = "rose"
 kind = ".NET BinaryFormatter (SavePlayerPersistentData)"
 markers = ["/MiscData/money", "/PetData", "/WardrobeData"]
 subtitle = "The money of that player."

@@ -1,6 +1,6 @@
 name = "Genji: Dawn of the Samurai (PlayStation 2)"
 tab = "Status"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Genji: Dawn of the Samurai save"
 markers = ["/Status/Essence of Amahagane"]
 subtitle = "You can change money, essence, experience, and the quantity in each item slot."

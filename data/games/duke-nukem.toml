@@ -1,6 +1,6 @@
 name = "Duke Nukem (1991)"
 tab = "Duke"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Duke Nukem (1991) save"
 markers = ["/Duke"]
 subtitle = "Health, firepower and items."

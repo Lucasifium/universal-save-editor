@@ -1,6 +1,6 @@
 name = "Onimusha 2: Samurai's Destiny (PlayStation 2)"
 tab = "Items"
-accent = [170, 50, 40]
+color = "coral"
 kind = "Onimusha 2 save"
 markers = ["/General/Gold", "/Gifts"]
 subtitle = "You can change gold, items, ammunition, and gifts."

@@ -1,6 +1,6 @@
 name = "POSTAL Redux"
 tab = "Postal Dude"
-accent = [170, 30, 30]
+color = "coral"
 kind = "Unreal Engine save (BP_POSTALReduxSaveGameInfo_C)"
 markers = ["/AmmoItems", "/DifficultyLevel", "/InventoryItems"]
 subtitle = "Health, armor and the ammo of every weapon."

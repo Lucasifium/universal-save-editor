@@ -1,6 +1,6 @@
 name = "The First Berserker: Khazan"
 tab = "Khazan"
-accent = [180, 40, 50]
+color = "rose"
 kind = "The First Berserker: Khazan save"
 markers = ["/Khazan/Gold"]
 subtitle = "Gold, Lacrima, skill points and attributes."

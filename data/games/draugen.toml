@@ -1,6 +1,6 @@
 name = "Draugen"
 tab = "Journal"
-accent = [60, 110, 120]
+color = "sky"
 kind = "Unreal Engine save (DraugenSaveGame)"
 markers = ["/UnlockedJournalPages", "/UnlockedMapElements"]
 subtitle = "Journal pages and map drawings; missing ones can be added."

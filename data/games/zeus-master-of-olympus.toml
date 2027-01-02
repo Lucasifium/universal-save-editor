@@ -1,6 +1,6 @@
 name = "Zeus: Master of Olympus"
 tab = "City"
-accent = [70, 130, 190]
+color = "blue"
 kind = "Zeus save"
 markers = ["/City/Treasury", "/City/Game"]
 subtitle = "The treasury, and the food and goods in granaries, storehouses, piers and trading posts."

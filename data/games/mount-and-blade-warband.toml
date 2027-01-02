@@ -1,6 +1,6 @@
 name = "Mount & Blade: Warband"
 tab = "Character"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Mount & Blade: Warband save"
 markers = ["/Player/Gold", "/Player/Skills", "/Companions"]
 subtitle = "Gold, experience, attributes, weapon proficiencies, skills, companions, troops, and inventory."

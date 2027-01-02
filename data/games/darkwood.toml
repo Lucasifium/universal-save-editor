@@ -1,6 +1,6 @@
 name = "Darkwood"
 tab = "Survivor"
-accent = [150, 110, 70]
+color = "copper"
 markers = ["/pS/health", "/pS/experience", "/iS/invItems"]
 subtitle = "Level, experience, health, stamina, karma, day, workbench level, and items."
 place = 'sav.dat from AppData\LocalLow\Acid Wizard Studio\Darkwood\prof1 (one prof folder per profile; the _bak copies and the other .dat files are not needed).'

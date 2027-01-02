@@ -1,6 +1,6 @@
 name = "Samurai Western (PlayStation 2)"
 tab = "Collection"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Samurai Western save"
 markers = ["/Weapons/Murasame"]
 subtitle = "You can change weapons and accessories."

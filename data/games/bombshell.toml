@@ -1,6 +1,6 @@
 name = "Bombshell"
 tab = "Shelly"
-accent = [170, 60, 90]
+color = "rose"
 kind = "Bombshell save"
 markers = ["/Shelly/Money"]
 subtitle = "Money, upgrade points and items."

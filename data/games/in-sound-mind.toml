@@ -1,6 +1,6 @@
 name = "In Sound Mind"
 tab = "Desmond"
-accent = [170, 90, 60]
+color = "coral"
 kind = "In Sound Mind save"
 markers = ["/Desmond"]
 subtitle = "Health, the pills taken, and ammo for every weapon."

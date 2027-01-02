@@ -1,6 +1,6 @@
 name = "Soldier of Fortune II: Double Helix"
 tab = "Player"
-accent = [100, 90, 50]
+color = "brass"
 kind = "Soldier of Fortune II save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor, ammo and grenades."

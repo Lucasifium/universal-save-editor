@@ -1,6 +1,6 @@
 name = "Blue Fire"
 tab = "Umbra"
-accent = [70, 140, 220]
+color = "blue"
 kind = "Unreal Engine save (BlueFireSaveGame_C)"
 markers = ["/PlayerStats/Currency_10_C5BEBFCD4803BE8A33ADC7BB805F1659", "/PlayerStats/SpiritSlots_55_CB306EB747E6D8A63CE10DBF4E9B69B5"]
 subtitle = "Ore, health, stamina, spirit slots, what Umbra carries, and the weapons, tunics, spirits and emotes you can add."

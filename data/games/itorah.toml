@@ -1,6 +1,6 @@
 name = "Itorah"
 tab = "Player"
-accent = [220, 90, 110]
+color = "rose"
 kind = "Itorah save"
 markers = ["/Player/Life"]
 subtitle = "Money, life, stamina and heals."

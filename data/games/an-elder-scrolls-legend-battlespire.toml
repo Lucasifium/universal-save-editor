@@ -1,6 +1,6 @@
 name = "An Elder Scrolls Legend: Battlespire"
 tab = "Character"
-accent = [150, 70, 60]
+color = "coral"
 kind = "Battlespire character"
 markers = ["/Attributes"]
 subtitle = "Attributes."

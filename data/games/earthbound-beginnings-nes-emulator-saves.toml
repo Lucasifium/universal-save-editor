@@ -1,6 +1,6 @@
 name = "EarthBound Beginnings (NES, emulator saves)"
 tab = "Party"
-accent = [200, 60, 60]
+color = "coral"
 kind = "EarthBound Beginnings save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change the money and each character's level, experience and HP."

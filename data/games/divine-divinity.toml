@@ -1,6 +1,6 @@
 name = "Divine Divinity"
 tab = "Hero"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Divine Divinity save"
 markers = ["/Hero/Experience", "/Attributes"]
 subtitle = "Experience and attributes."

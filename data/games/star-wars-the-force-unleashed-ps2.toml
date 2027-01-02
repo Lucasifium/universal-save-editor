@@ -1,6 +1,6 @@
 name = "Star Wars: The Force Unleashed (PlayStation 2)"
 tab = "Status"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Star Wars: The Force Unleashed save"
 markers = []
 subtitle = "The Force points earned so far."

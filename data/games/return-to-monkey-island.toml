@@ -1,6 +1,6 @@
 name = "Return to Monkey Island"
 tab = "Story"
-accent = [60, 90, 150]
+color = "blue"
 kind = "Return to Monkey Island save"
 markers = ["/globals/_g_act", "/savegameGameTime"]
 subtitle = "The difficulty."

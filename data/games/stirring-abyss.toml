@@ -1,6 +1,6 @@
 name = "Stirring Abyss"
 tab = "Mission"
-accent = [40, 90, 120]
+color = "sky"
 kind = ".NET BinaryFormatter (SaveData)"
 markers = ["/genData/marrow", "/SavedActiveCharacterData"]
 subtitle = "Marrow, clues and supplies, and the level, health, sanity and attributes of every diver."

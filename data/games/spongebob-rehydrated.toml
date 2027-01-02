@@ -1,6 +1,6 @@
 name = "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated"
 tab = "SpongeBob"
-accent = [250, 210, 60]
+color = "brass"
 kind = "Unreal Engine save (PINE_SaveGame)"
 markers = ["/PlayerStats/Spatulas", "/PlayerStats/MaxHealth", "/PlayerStats/Points"]
 subtitle = "Shiny objects, golden spatulas, socks, health and which worlds are open."

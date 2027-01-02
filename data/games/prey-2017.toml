@@ -1,6 +1,6 @@
 name = "Prey (2017)"
 tab = "Prey"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Prey save"
 markers = ["/Player/Health", "/Items"]
 subtitle = "Health, psi points, oxygen, ammo, neuromods, medkits, materials, and weapon condition."

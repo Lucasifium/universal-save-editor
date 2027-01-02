@@ -1,6 +1,6 @@
 name = "Master of Orion (1993)"
 tab = "Empire"
-accent = [60, 80, 150]
+color = "indigo"
 kind = "Master of Orion save"
 markers = ["/Empire/Treasury", "/Colonies"]
 subtitle = "Treasury, colonies, ships in orbit and the money of your rivals."

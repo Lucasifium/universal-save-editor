@@ -1,6 +1,6 @@
 name = "One Piece: Pirate Warriors 4"
 tab = "Pirates"
-accent = [225, 60, 45]
+color = "coral"
 kind = "One Piece: Pirate Warriors 4 save"
 markers = ["/Beli"]
 subtitle = "Beli and every coin you already own."

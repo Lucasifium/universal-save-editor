@@ -1,6 +1,6 @@
 name = "Phoenix Point"
 tab = "Soldiers"
-accent = [200, 90, 60]
+color = "coral"
 kind = "Phoenix Point save"
 markers = ["/Resources/Food"]
 subtitle = "Food, materials, faction reputation, experience, skill points, attributes, health, and stamina."

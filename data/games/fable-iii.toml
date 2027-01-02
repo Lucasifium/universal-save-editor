@@ -1,6 +1,6 @@
 name = "Fable III"
 tab = "Hero"
-accent = [150, 60, 70]
+color = "rose"
 kind = "Fable III save"
 markers = ["/Hero/Gold", "/Hero/Guild seals"]
 subtitle = "Gold, the royal treasury, guild seals and morality."

@@ -1,6 +1,6 @@
 name = "Armored Core: Master of Arena (PlayStation)"
 tab = "Raven"
-accent = [140, 70, 50]
+color = "coral"
 kind = "Armored Core: Master of Arena save"
 markers = ["/General/Credits"]
 subtitle = "Credits."

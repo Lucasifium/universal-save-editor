@@ -1,6 +1,6 @@
 name = "Monster Rancher 2 (PlayStation)"
 tab = "Ranch"
-accent = [80, 150, 90]
+color = "leaf"
 kind = "Monster Rancher 2 save"
 markers = ["/Money", "/Breeder/Wins"]
 subtitle = "Money, items, and the stats and fame of the monsters on your ranch and in the freezer."

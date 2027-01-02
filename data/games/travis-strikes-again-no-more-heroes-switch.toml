@@ -1,6 +1,6 @@
 name = "Travis Strikes Again: No More Heroes (Switch)"
 tab = "Travis"
-accent = [240, 200, 50]
+color = "brass"
 kind = "Unreal Engine save (TsaSaveGame)"
 markers = ["/mSaveGameStruct/playerAztecaStones"]
 subtitle = "Money, experience, level, Azteca stones and UE tokens."

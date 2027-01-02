@@ -1,6 +1,6 @@
 name = "Titan Quest II"
 tab = "Hero"
-accent = [200, 160, 70]
+color = "brass"
 kind = "Unreal Engine save (GrimSaveGameData)"
 markers = ["/m_SerializedSaveGameData/DataArray/=TQ2CharacterAttributes/m_CharacterLevel"]
 subtitle = "Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried."

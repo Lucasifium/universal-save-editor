@@ -1,6 +1,6 @@
 name = "Star Wars: Bounty Hunter (PlayStation 2)"
 tab = "Bounties"
-accent = [110, 90, 60]
+color = "brass"
 kind = "Star Wars: Bounty Hunter save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change bounties, levels, and secrets."

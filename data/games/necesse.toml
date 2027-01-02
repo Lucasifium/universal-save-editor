@@ -1,6 +1,6 @@
 name = "Necesse"
 tab = "Player"
-accent = [120, 150, 70]
+color = "leaf"
 kind = "Necesse player"
 markers = []
 subtitle = "Health, mana, everything the character carries, and items to add."

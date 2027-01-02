@@ -1,6 +1,6 @@
 name = "Warriors Orochi Z"
 tab = "Officers"
-accent = [90, 70, 160]
+color = "indigo"
 kind = "Warriors Orochi Z save"
 markers = ["/Army/Growth points"]
 subtitle = "Growth points, officers and weapons."

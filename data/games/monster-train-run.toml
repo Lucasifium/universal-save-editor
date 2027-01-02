@@ -1,6 +1,6 @@
 name = "Monster Train: run"
 tab = "Run"
-accent = [200, 80, 60]
+color = "coral"
 markers = ["/gold/_values", "/towerHP/_values", "/hellforgedSaveData"]
 subtitle = "Gold, the Pyre and the deck."
 place = 'save-singlePlayer.json from the saves folder in AppData\LocalLow\Shiny Shoe\MonsterTrain, while a run is going.'

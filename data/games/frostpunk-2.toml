@@ -1,6 +1,6 @@
 name = "Frostpunk 2"
 tab = "City"
-accent = [90, 140, 180]
+color = "blue"
 kind = "Frostpunk 2 save"
 markers = ["/Stockpile"]
 subtitle = "Heatstamps, food, coal, oil, materials, steam cores, and community size."

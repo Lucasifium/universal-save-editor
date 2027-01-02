@@ -1,6 +1,6 @@
 name = "Command & Conquer: Red Alert 2"
 tab = "Sides"
-accent = [170, 50, 40]
+color = "coral"
 kind = "Red Alert 2 save"
 markers = ["/Your side/Credits"]
 subtitle = "Credits of every side."

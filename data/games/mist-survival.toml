@@ -1,6 +1,6 @@
 name = "Mist Survival"
 tab = "Survivor"
-accent = [120, 150, 140]
+color = "jade"
 kind = "Unreal Engine save (MistSaveClass_C)"
 markers = ["/Sav_Player_StatSurvival", "/Sav_Player_Item_Inventory", "/Sav_DateAndTime"]
 subtitle = "Health, stamina, the day, and everything in the backpack and quick slots."

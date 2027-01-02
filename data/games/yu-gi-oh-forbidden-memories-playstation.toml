@@ -1,6 +1,6 @@
 name = "Yu-Gi-Oh! Forbidden Memories (PlayStation)"
 tab = "Cards"
-accent = [150, 110, 40]
+color = "brass"
 kind = "Forbidden Memories save"
 markers = ["/Starchips", "/Deck"]
 subtitle = "Starchips, the deck, every card in the chest, and Free Duel wins and losses."

@@ -1,6 +1,6 @@
 name = "Xenonauts"
 tab = "Organisation"
-accent = [70, 140, 90]
+color = "jade"
 kind = "Xenonauts save"
 markers = ["/Funds", "/Soldiers"]
 subtitle = "The funds and each soldier's six stats, changed in place."

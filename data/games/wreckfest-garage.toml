@@ -1,6 +1,6 @@
 name = "Wreckfest garage"
 tab = "Paint"
-accent = [230, 120, 40]
+color = "copper"
 kind = "Wreckfest garage"
 markers = ["/Cars"]
 subtitle = "Give each car a color, or paint them all at once."

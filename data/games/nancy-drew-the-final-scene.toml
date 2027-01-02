@@ -1,6 +1,6 @@
 name = "Nancy Drew: The Final Scene"
 tab = "Puzzles"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Final"]
 subtitle = "Which puzzles are solved, with the play time shown."

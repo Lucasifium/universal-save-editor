@@ -1,6 +1,6 @@
 name = "Tony Hawk's American Wasteland"
 tab = "Career"
-accent = [190, 140, 40]
+color = "brass"
 kind = "Tony Hawk's American Wasteland save"
 markers = ["/Career/Cash"]
 subtitle = "Cash."

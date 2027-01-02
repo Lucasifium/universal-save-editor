@@ -1,6 +1,6 @@
 name = "Ninja Gaiden Sigma 2"
 tab = "Player"
-accent = [178, 51, 64]
+color = "rose"
 kind = "Ninja Gaiden Sigma 2 save"
 markers = ["/Player/Essence", "/Player/Karma"]
 subtitle = "Essence, health, magic and healing items."

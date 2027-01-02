@@ -1,6 +1,6 @@
 name = "Virtual City"
 tab = "Cities"
-accent = [70, 150, 90]
+color = "leaf"
 kind = "Virtual City profiles"
 markers = ["/Cities"]
 subtitle = "The money of each city."

@@ -1,6 +1,6 @@
 name = "Yoshi's Woolly World (Wii U, 3DS)"
 tab = "Levels"
-accent = [100, 170, 90]
+color = "leaf"
 kind = "Yoshi's Woolly World save"
 markers = []
 subtitle = "Beads, and the stamp patches, flowers and wool of every level."

@@ -1,6 +1,6 @@
 name = "Override: Mech City Brawl"
 tab = "Garage"
-accent = [230, 110, 50]
+color = "coral"
 kind = "Unreal Engine save (SavedPlayerDataV1_C)"
 markers = ["/Coins", "/Mech Customizations"]
 subtitle = "The coins you spend on skins and accessories."

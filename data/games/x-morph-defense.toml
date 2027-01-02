@@ -1,6 +1,6 @@
 name = "X-Morph: Defense"
 tab = "Campaign"
-accent = [150, 60, 200]
+color = "violet"
 kind = "Valve KeyValues"
 markers = ["/SingleCampaignProgress/CampaignRewards", "/SingleCampaignProgress/MissionsProgress"]
 subtitle = "Upgrade points, skill points, finished missions, and the weapons and towers you have."

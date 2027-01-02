@@ -1,6 +1,6 @@
 name = "Godzilla: Destroy All Monsters Melee Remastered"
 tab = "Monsters"
-accent = [90, 170, 90]
+color = "leaf"
 kind = "Unreal Engine save (GZProSaveGame)"
 markers = ["/CharacterStatsByIdentifier", "/AchievementStatValues", "/Rumors"]
 subtitle = "Each monster's level, experience, wins, losses and survival score."

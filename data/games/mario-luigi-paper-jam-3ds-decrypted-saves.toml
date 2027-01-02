@@ -1,6 +1,6 @@
 name = "Mario & Luigi: Paper Jam (3DS, decrypted saves)"
 tab = "Bros."
-accent = [200, 60, 60]
+color = "coral"
 kind = "Mario & Luigi: Paper Jam save"
 markers = ["/Coins", "/Characters"]
 subtitle = "You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario."

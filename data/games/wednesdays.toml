@@ -1,6 +1,6 @@
 name = "Wednesdays"
 tab = "Park"
-accent = [230, 170, 60]
+color = "brass"
 markers = ["/money", "/scenesFinished", "/PoupouName"]
 subtitle = "The money for the park."
 place = 'gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays.'

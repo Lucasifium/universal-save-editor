@@ -1,6 +1,6 @@
 name = "Rhythm Heaven Megamix (3DS)"
 tab = "Items"
-accent = [220, 90, 140]
+color = "rose"
 kind = "Rhythm Heaven Megamix save"
 markers = ["/General/Flow Balls"]
 subtitle = "Coins, Flow Balls and onions."

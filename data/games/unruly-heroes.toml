@@ -1,6 +1,6 @@
 name = "Unruly Heroes"
 tab = "Heroes"
-accent = [220, 120, 60]
+color = "copper"
 kind = "XML"
 markers = ["/AllSavedData/savedGameValues/coinsCount", "/AllSavedData/abilitiesHardSaveValues"]
 subtitle = "Coins, the air dash and your rank on every level."

@@ -1,6 +1,6 @@
 name = "Icewind Dale II"
 tab = "Party"
-accent = [120, 150, 190]
+color = "blue"
 kind = "Icewind Dale II save"
 markers = ["/Characters"]
 subtitle = "Party gold, reputation, and each character's experience, hit points, abilities and skills."

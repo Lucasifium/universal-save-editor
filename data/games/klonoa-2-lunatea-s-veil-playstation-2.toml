@@ -1,6 +1,6 @@
 name = "Klonoa 2: Lunatea's Veil (PlayStation 2)"
 tab = "Klonoa"
-accent = [70, 120, 200]
+color = "blue"
 kind = "Klonoa 2 save"
 markers = ["/Info/Slots in use"]
 subtitle = "The Phantomile stones and dolls of every vision."

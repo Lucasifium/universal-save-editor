@@ -1,6 +1,6 @@
 name = "ASTLIBRA Revision"
 tab = "Hero"
-accent = [90, 150, 220]
+color = "blue"
 kind = "ASTLIBRA Revision save"
 markers = ["/Hero/Gold", "/Force/Fire"]
 subtitle = "Gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy)."

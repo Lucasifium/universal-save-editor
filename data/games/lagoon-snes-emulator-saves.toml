@@ -1,6 +1,6 @@
 name = "Lagoon (SNES, emulator saves)"
 tab = "Hero"
-accent = [40, 120, 130]
+color = "sky"
 kind = "Lagoon save"
 markers = ["/General/Gold"]
 subtitle = "Gold, level, experience, HP, MP, strength and defense."

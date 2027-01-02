@@ -1,6 +1,6 @@
 name = "Ratchet & Clank: Rift Apart"
 tab = "Extras"
-accent = [80, 140, 230]
+color = "blue"
 kind = "Insomniac Games save"
 markers = ["/Section 77f00be8/GoldWeaponsEnabled", "/General/CareerRaritanium"]
 subtitle = "Difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons."

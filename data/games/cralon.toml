@@ -1,6 +1,6 @@
 name = "Cralon"
 tab = "Character"
-accent = [150, 120, 90]
+color = "copper"
 kind = "Unreal Engine save (BP_Save_C)"
 markers = ["/SavedGold", "/SavedPlayerXPs", "/SavedCourage"]
 subtitle = "Gold, health, courage, level and experience."

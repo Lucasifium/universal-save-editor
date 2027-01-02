@@ -1,6 +1,6 @@
 name = "Invisible, Inc."
 tab = "Agency"
-accent = [235, 120, 40]
+color = "copper"
 kind = "MOAI Lua save"
 markers = ["/xp", "/num_games", "/saveSlots"]
 subtitle = "Experience, totals, credits, days, rewinds, difficulty, and agent skills."

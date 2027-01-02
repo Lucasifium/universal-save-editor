@@ -1,6 +1,6 @@
 name = "Alaskan Road Truckers"
 tab = "Trucker"
-accent = [60, 130, 190]
+color = "blue"
 kind = "Unreal Engine save (ATSSaveGame)"
 markers = ["/SavedProgressionSubsystem/Data/CurrencyAmount", "/SavedProgressionSubsystem/Data/TruckerSkillPoints"]
 subtitle = "Money, loan, reputation, levels, skill points, needs, the trucks and what you carry."

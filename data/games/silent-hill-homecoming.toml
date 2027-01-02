@@ -1,6 +1,6 @@
 name = "Silent Hill: Homecoming"
 tab = "Saves"
-accent = [110, 60, 50]
+color = "coral"
 kind = "Silent Hill: Homecoming save"
 markers = ["/Saves"]
 subtitle = "Health, items and ammo."

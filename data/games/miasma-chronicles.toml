@@ -1,6 +1,6 @@
 name = "Miasma Chronicles"
 tab = "Squad"
-accent = [90, 170, 120]
+color = "jade"
 kind = "Unreal Engine save (ZoneSavegame)"
 markers = ["/PlayerUnits", "/Inventory/Scrap", "/ExpeditionLocation", "/MarketData", "/TimePlayedRealtime"]
 subtitle = "Plastic, what each trader can pay, and the level, stat points and hit points of the squad."

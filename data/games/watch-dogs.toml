@@ -1,6 +1,6 @@
 name = "Watch Dogs"
 tab = "Aiden"
-accent = [70, 140, 200]
+color = "blue"
 kind = "Watch Dogs save"
 markers = ["/Aiden/Money"]
 subtitle = "Money, unspent skill points and experience."

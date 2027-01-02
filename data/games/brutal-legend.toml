@@ -1,6 +1,6 @@
 name = "Brütal Legend"
 tab = "Campaign"
-accent = [200, 70, 40]
+color = "coral"
 kind = "Brütal Legend save"
 markers = ["/Fire tributes"]
 subtitle = "The fire tributes to spend at the Motor Forge, and the difficulty."

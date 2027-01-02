@@ -1,6 +1,6 @@
 name = "Painkiller"
 tab = "Daniel"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Painkiller save"
 markers = ["/Daniel/Gold"]
 subtitle = "Gold, health, armor and ammo."

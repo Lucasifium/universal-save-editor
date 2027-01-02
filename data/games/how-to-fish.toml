@@ -1,6 +1,6 @@
 name = "How to Fish"
 tab = "Boat"
-accent = [60, 140, 200]
+color = "blue"
 markers = ["/MaxIsland", "/UnlockedBoatRadar", "/Players"]
 subtitle = "Money, islands, the boat and its radar, and each player's health and hunger."
 place = '<name>.txt from %USERPROFILE%\AppData\LocalLow\Dazed Games\How to Fish\Saves.'

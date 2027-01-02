@@ -1,6 +1,6 @@
 name = "Golden Trails: The New Western Rush"
 tab = "Sheriff"
-accent = [190, 140, 60]
+color = "brass"
 kind = "Lua table"
 markers = ["/1/score", "/1/stars", "/1/clickes_on_field_value", "/1/episode_locations_seen_npc"]
 subtitle = "Score, stars and hints."

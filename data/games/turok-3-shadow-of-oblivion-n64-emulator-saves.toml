@@ -1,6 +1,6 @@
 name = "Turok 3: Shadow of Oblivion (N64, emulator saves)"
 tab = "Turok"
-accent = [70, 120, 80]
+color = "leaf"
 kind = "Turok 3 save"
 markers = ["/General/Health"]
 subtitle = "You can change health, life force, ammo and weapons."

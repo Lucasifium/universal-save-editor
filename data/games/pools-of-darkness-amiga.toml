@@ -1,6 +1,6 @@
 name = "Pools of Darkness (Amiga)"
 tab = "Character"
-accent = [90, 70, 150]
+color = "indigo"
 kind = "Pools of Darkness character"
 markers = []
 subtitle = "You can change the experience, Hit Points, abilities and money."

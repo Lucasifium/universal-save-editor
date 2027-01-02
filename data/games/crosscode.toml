@@ -1,6 +1,6 @@
 name = "CrossCode"
 tab = "Lea"
-accent = [80, 170, 230]
+color = "blue"
 markers = ["/autoSlot/player/credit", "/lastSlot"]
 subtitle = "Credits, level, experience, food, trade items, and equipment."
 place = 'cc.save from %LOCALAPPDATA%\CrossCode.'

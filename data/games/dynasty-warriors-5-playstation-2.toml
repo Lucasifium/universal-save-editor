@@ -1,6 +1,6 @@
 name = "Dynasty Warriors 5 (PlayStation 2)"
 tab = "Officers"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Dynasty Warriors 5 save"
 markers = ["/Officers/Zhao Yun/Life", "/Items/Peacock Amulet"]
 subtitle = "You can change every officer's stats and points, and items."

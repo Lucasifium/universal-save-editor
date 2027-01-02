@@ -1,6 +1,6 @@
 name = "Perimeter"
 tab = "Campaign"
-accent = [80, 140, 90]
+color = "leaf"
 kind = "INI / config"
 markers = ["/General/lastMissionNumber", "/General/difficulty", "/General/name"]
 subtitle = "Campaign progress and difficulty."

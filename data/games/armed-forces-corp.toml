@@ -1,6 +1,6 @@
 name = "Armed Forces Corp."
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Armed Forces Corp. save"
 markers = ["/Player/Health"]
 subtitle = "Health and ammo of a saved game."

@@ -1,6 +1,6 @@
 name = "World War Z weapons"
 tab = "Weapons"
-accent = [200, 80, 60]
+color = "coral"
 markers = ["/UserFirearms/firearmsProgressionRevampJson/firearms"]
 subtitle = "The level and experience of every weapon."
 place = 'user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\Saber\WWZ\client\storage\slots.'

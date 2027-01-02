@@ -1,6 +1,6 @@
 name = "Vampyr"
 tab = "Character"
-accent = [150, 40, 45]
+color = "rose"
 kind = "Vampyr save"
 markers = ["/Player/Shillings"]
 subtitle = "Money, experience, health, blood, deaths, serums, ammo, and materials."

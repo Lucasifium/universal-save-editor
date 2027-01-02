@@ -1,6 +1,6 @@
 name = "Tony Hawk's Pro Skater 4"
 tab = "Skaters"
-accent = [60, 110, 200]
+color = "blue"
 kind = "Tony Hawk's Pro Skater 4 save"
 markers = []
 subtitle = "The money of the career, and every skater's stats and points to spend, hidden skaters included."

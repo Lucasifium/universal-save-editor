@@ -6,7 +6,7 @@ use super::super::{List, Max, Section, Shape, Spec, Table};
 pub(super) const WINDWAKER: Spec = Spec {
     name: "The Legend of Zelda: The Wind Waker",
     tab: "Link",
-    accent: (40, 150, 170),
+    color: "sky",
     kind: Some(crate::fmt::windwaker::KIND),
     markers: &[],
     subtitle: tx("Health, magic, rupees, equipment, items, figurines, dungeon items, and events."),
@@ -1446,7 +1446,7 @@ pub(super) const WINDWAKER: Spec = Spec {
 pub(super) const WIZARD_OF_LEGEND: Spec = Spec {
     name: "Wizard of Legend",
     tab: "Wizard",
-    accent: (110, 90, 200),
+    color: "indigo",
     kind: Some(".NET BinaryFormatter (GameData)"),
     markers: &["/platinumWallet/balance", "/outfitDataDictionary"],
     subtitle: tx("Chaos gems, play time, outfits, arcana and relics."),
@@ -1487,7 +1487,7 @@ pub(super) const WIZARD_OF_LEGEND: Spec = Spec {
 pub(super) const RAFT: Spec = Spec {
     name: "Raft",
     tab: "World",
-    accent: (50, 150, 190),
+    color: "sky",
     kind: Some(".NET BinaryFormatter (RGD_Game)"),
     markers: &["/World/DayCounter", "/TimePlayedSeconds"],
     subtitle: tx("Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn."),
@@ -1513,7 +1513,7 @@ pub(super) const RAFT: Spec = Spec {
 pub(super) const RAFT_PLAYER: Spec = Spec {
     name: "Raft",
     tab: "Player",
-    accent: (50, 150, 190),
+    color: "sky",
     kind: Some(".NET BinaryFormatter (RGD_Users)"),
     markers: &["/Users"],
     subtitle: tx("Health, hunger, thirst, hotbar, inventory, and materials."),
@@ -1529,7 +1529,7 @@ pub(super) const RAFT_PLAYER: Spec = Spec {
 pub(super) const MAGICRAFT: Spec = Spec {
     name: "Magicraft",
     tab: "Wizard",
-    accent: (150, 90, 210),
+    color: "violet",
     kind: None,
     markers: &["/magicCrystalCount", "/ancientBloodCount"],
     subtitle: tx("Magic crystals, ancient blood, chaos cores and the permanent upgrade levels."),
@@ -1562,7 +1562,7 @@ pub(super) const MAGICRAFT: Spec = Spec {
 pub(super) const AOT1: Spec = Spec {
     name: "Attack on Titan (A.O.T.: Wings of Freedom)",
     tab: "Resources",
-    accent: (150, 110, 60),
+    color: "copper",
     kind: Some(crate::fmt::aot::KIND1),
     markers: &["/Resources/Funds"],
     subtitle: tx("Funds and the quantity of every item you own."),
@@ -1577,7 +1577,7 @@ pub(super) const AOT1: Spec = Spec {
 pub(super) const AOT2: Spec = Spec {
     name: "Attack on Titan 2",
     tab: "Resources",
-    accent: (150, 110, 60),
+    color: "copper",
     kind: Some(crate::fmt::aot::KIND2),
     markers: &["/Skills"],
     subtitle: tx("Money, level, experience, friendship points, materials, gifts, equipment, and camaraderie."),
@@ -1948,7 +1948,7 @@ pub(super) const AOT2: Spec = Spec {
 pub(super) const DW7XL: Spec = Spec {
     name: "Dynasty Warriors 7: Xtreme Legends Definitive Edition",
     tab: "Army",
-    accent: (170, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::dw7xl::KIND),
     markers: &["/Army/Gold"],
     subtitle: tx("Gold and each officer's health, attack, defense, power, speed and skill points."),
@@ -1963,7 +1963,7 @@ pub(super) const DW7XL: Spec = Spec {
 pub(super) const WO3U: Spec = Spec {
     name: "Warriors Orochi 3 Ultimate Definitive Edition",
     tab: "Resources",
-    accent: (120, 70, 150),
+    color: "violet",
     kind: Some(crate::fmt::wo3u::KIND),
     markers: &["/Resources/Growth Points"],
     subtitle: tx("Growth Points, gems, health, Musou, attack, defense, speed, and materials."),
@@ -1993,7 +1993,7 @@ pub(super) const WO3U: Spec = Spec {
 pub(super) const SW5: Spec = Spec {
     name: "Samurai Warriors 5",
     tab: "Resources",
-    accent: (190, 50, 60),
+    color: "rose",
     kind: Some(crate::fmt::sw5::KIND),
     markers: &["/Resources/Gold"],
     subtitle: tx("Gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the castle's lumber, mineral and fabric."),
@@ -2017,7 +2017,7 @@ pub(super) const SW5: Spec = Spec {
 pub(super) const WAS: Spec = Spec {
     name: "Warriors All-Stars",
     tab: "Campaigns",
-    accent: (210, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::stars::KIND),
     markers: &[],
     subtitle: tx("The gold and the materials you own in each campaign slot in use."),
@@ -2052,7 +2052,7 @@ pub(super) const WAS: Spec = Spec {
 pub(super) const WO1: Spec = Spec {
     name: "Warriors Orochi",
     tab: "Army",
-    accent: (110, 60, 140),
+    color: "violet",
     kind: Some(crate::fmt::wo1::KIND),
     markers: &["/Army/Growth Points"],
     subtitle: tx("The shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed."),
@@ -2067,7 +2067,7 @@ pub(super) const WO1: Spec = Spec {
 pub(super) const SAMURAI2: Spec = Spec {
     name: "Samurai Warriors 2",
     tab: "Army",
-    accent: (180, 70, 50),
+    color: "coral",
     kind: Some(crate::fmt::sw2::KIND),
     markers: &["/Army/Money"],
     subtitle: tx("Money and the stored stats of each unlocked officer."),
@@ -2082,7 +2082,7 @@ pub(super) const SAMURAI2: Spec = Spec {
 pub(super) const DW4H: Spec = Spec {
     name: "Dynasty Warriors 4 Hyper",
     tab: "Officers",
-    accent: (160, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::dw4h::KIND),
     markers: &["/Difficulty", "/Officers"],
     subtitle: tx("Difficulty, health, Musou, attack, defense, experience, weapon experience, and item levels."),

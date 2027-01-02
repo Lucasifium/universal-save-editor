@@ -1,6 +1,6 @@
 name = "Hotline Miami 2"
 tab = "Scenes"
-accent = [230, 60, 140]
+color = "rose"
 kind = "Hotline Miami 2 save"
 markers = ["/Scenes"]
 subtitle = "The scenes you can play, on normal and on hard, and your high scores."

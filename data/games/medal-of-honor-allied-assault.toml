@@ -1,6 +1,6 @@
 name = "Medal of Honor: Allied Assault"
 tab = "Player"
-accent = [104, 98, 60]
+color = "brass"
 kind = "Medal of Honor: Allied Assault save"
 markers = ["/Player/Health"]
 subtitle = "Health and ammo."

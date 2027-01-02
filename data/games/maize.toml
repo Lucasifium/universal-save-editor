@@ -1,6 +1,6 @@
 name = "Maize"
 tab = "Items"
-accent = [190, 150, 40]
+color = "brass"
 kind = "Maize save"
 markers = ["/Game/Chapter"]
 subtitle = "The chapter and the items you carry."

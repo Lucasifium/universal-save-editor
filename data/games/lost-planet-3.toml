@@ -1,6 +1,6 @@
 name = "Lost Planet 3"
 tab = "Ammo"
-accent = [90, 150, 190]
+color = "blue"
 kind = "Lost Planet 3 save"
 markers = ["/Player/T-Energy"]
 subtitle = "Ammo can be changed for the weapons you carry."

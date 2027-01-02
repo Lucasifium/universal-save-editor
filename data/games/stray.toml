@@ -1,6 +1,6 @@
 name = "Stray"
 tab = "Stray"
-accent = [220, 130, 40]
+color = "copper"
 kind = "Unreal Engine save (HKSaveGame)"
 markers = ["/PersistentData"]
 subtitle = "The cat's badges and B-12's memories."

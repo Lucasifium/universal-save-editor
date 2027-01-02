@@ -1,6 +1,6 @@
 name = "Batman: Arkham Origins"
 tab = "Batman"
-accent = [70, 100, 140]
+color = "blue"
 kind = "Batman: Arkham Origins save"
 markers = ["/Progress/Experience"]
 subtitle = "Experience, level and difficulty."

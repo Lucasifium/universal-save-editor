@@ -1,6 +1,6 @@
 name = "Aragami 2"
 tab = "Shadow"
-accent = [120, 60, 190]
+color = "violet"
 kind = ".NET BinaryFormatter (PlatformManager)"
 markers = ["/iCurrencySlot0", "/iExperienceSlot0", "/iMusicVol"]
 subtitle = "Money and experience of every save slot."

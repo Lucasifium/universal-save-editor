@@ -1,6 +1,6 @@
 name = "Tunche"
 tab = "Camp"
-accent = [230, 120, 60]
+color = "copper"
 kind = ".NET BinaryFormatter (TuncheSaveData)"
 markers = ["/campState/currencyProgress/shardAmount"]
 subtitle = "Shards, charges, food, coins, experience, health, mana, and potions."

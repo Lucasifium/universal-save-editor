@@ -1,6 +1,6 @@
 name = "Ravenous Devils"
 tab = "Shop"
-accent = [150, 40, 50]
+color = "rose"
 kind = "Unreal Engine save (DespicableDuo_SaveGame_C)"
 markers = ["/Money", "/IngredientsLeft", "/TargetReadyToBeKilled"]
 subtitle = "Money, the day and every ingredient."

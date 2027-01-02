@@ -1,6 +1,6 @@
 name = "Dune II: The Building of a Dynasty"
 tab = "Player"
-accent = [190, 130, 60]
+color = "copper"
 kind = "Dune II save"
 markers = ["/Player/Credits"]
 subtitle = "Credits."

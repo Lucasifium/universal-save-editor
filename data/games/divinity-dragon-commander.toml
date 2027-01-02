@@ -1,6 +1,6 @@
 name = "Divinity: Dragon Commander"
 tab = "Commanders"
-accent = [170, 80, 50]
+color = "coral"
 kind = "Dragon Commander save"
 markers = ["/Commanders"]
 subtitle = "Gold and research points of every commander."

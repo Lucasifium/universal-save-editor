@@ -1,6 +1,6 @@
 name = "Dungeon Lords"
 tab = "Hero"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Dungeon Lords save"
 markers = ["/Hero/Gold", "/Hero/Advancement points"]
 subtitle = "Gold, experience, advancement points, attributes, protections and all 43 skills."

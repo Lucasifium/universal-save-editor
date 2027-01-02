@@ -1,6 +1,6 @@
 name = "Max Payne 2: The Fall of Max Payne"
 tab = "Weapons"
-accent = [110, 60, 60]
+color = "rose"
 kind = "Max Payne 2 save"
 markers = ["/Weapons", "/Max/Painkillers"]
 subtitle = "Tick a weapon to carry it, and set its ammo."

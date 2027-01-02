@@ -1,6 +1,6 @@
 name = "Ace Combat 8: Wings of Theve"
 tab = "Pilot"
-accent = [60, 120, 200]
+color = "blue"
 kind = "Unreal Engine save (LiveCampaignSaveGame)"
 markers = ["/Section 1/CurrentMRP", "/Section 2/AccumulatedScore"]
 subtitle = "MRP, score and hangar slots."

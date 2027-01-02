@@ -1,6 +1,6 @@
 name = "Until Dawn (2024)"
 tab = "Clues"
-accent = [70, 110, 150]
+color = "blue"
 kind = "Unreal Engine save (BatesSaveGame)"
 markers = ["/GameSaveData/CharacterRelationshipData/Traits"]
 subtitle = "Clues and collectibles you have found."

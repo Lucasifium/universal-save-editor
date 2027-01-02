@@ -1,6 +1,6 @@
 name = "Marvel's Spider-Man Remastered"
 tab = "Progress"
-accent = [214, 48, 49]
+color = "coral"
 kind = "Marvel's Spider-Man Remastered save"
 markers = ["/Progress/Experience", "/Progress/Skill points"]
 subtitle = "Experience, skill points and tokens."

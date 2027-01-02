@@ -1,6 +1,6 @@
 name = "Fenimore Fillmore: The Westerner"
 tab = "Story"
-accent = [160, 100, 60]
+color = "copper"
 kind = "The Westerner save"
 markers = ["/Money"]
 subtitle = "Money, and the state of the story under the names the game uses, in Spanish."

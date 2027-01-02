@@ -1,6 +1,6 @@
 name = "Pharaoh"
 tab = "City"
-accent = [196, 150, 60]
+color = "brass"
 kind = "Pharaoh save"
 markers = ["/City/Treasury", "/City/Wages paid by the kingdom"]
 subtitle = "Treasury, family savings, taxes, wages, ratings, mood of the gods, and stored goods."

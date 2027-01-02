@@ -1,6 +1,6 @@
 name = "Rayman Legends (PS Vita)"
 tab = "Levels"
-accent = [70, 150, 70]
+color = "leaf"
 kind = "Rayman Legends (PS Vita) save"
 markers = ["/Rayman/Lums"]
 subtitle = "Which levels are done and which Teensies are freed in each, with the lums and cups shown."

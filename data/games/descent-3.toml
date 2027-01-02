@@ -1,6 +1,6 @@
 name = "Descent 3"
 tab = "Ship"
-accent = [180, 80, 40]
+color = "coral"
 kind = "Descent 3 save"
 markers = ["/Ship/Shields"]
 subtitle = "Shields, energy, weapons and ammo."

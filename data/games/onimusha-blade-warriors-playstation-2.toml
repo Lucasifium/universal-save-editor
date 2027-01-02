@@ -1,6 +1,6 @@
 name = "Onimusha Blade Warriors (PlayStation 2)"
 tab = "Characters"
-accent = [140, 50, 40]
+color = "coral"
 kind = "Onimusha Blade Warriors save"
 markers = ["/Info/Slots in use"]
 subtitle = "The level, strength and soul points of every character, weapons and items."

@@ -1,6 +1,6 @@
 name = "Mario & Luigi: Bowser's Inside Story (DS, emulator saves)"
 tab = "Stats"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Mario & Luigi: Bowser's Inside Story save"
 markers = ["/Info/Slots in use"]
 subtitle = "Coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser."

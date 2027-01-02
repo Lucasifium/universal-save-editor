@@ -1,6 +1,6 @@
 name = "Pathologic 2"
 tab = "Haruspex"
-accent = [170, 110, 70]
+color = "copper"
 kind = "Pathologic 2 save"
 markers = []
 subtitle = "Health, immunity, infection, hunger, thirst, fatigue, stamina, reputation, money, and items."

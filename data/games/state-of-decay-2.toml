@@ -1,6 +1,6 @@
 name = "State of Decay 2"
 tab = "Community"
-accent = [190, 90, 50]
+color = "coral"
 kind = "State of Decay 2 save"
 markers = ["/Overview/Survivors"]
 subtitle = "Influence, prestige, base resources, survivor skills, injuries, storage, and vehicle condition."

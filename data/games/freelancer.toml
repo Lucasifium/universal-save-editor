@@ -1,6 +1,6 @@
 name = "Freelancer"
 tab = "Pilot"
-accent = [70, 120, 180]
+color = "blue"
 kind = "Freelancer save"
 markers = ["/Pilot/Credits", "/Standing"]
 subtitle = "Credits, level, and your standing with 47 factions by name."

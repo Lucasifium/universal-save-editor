@@ -1,6 +1,6 @@
 name = "Age of Pirates: Caribbean Tales"
 tab = "Ship's captain"
-accent = [70, 130, 190]
+color = "blue"
 kind = "Age of Pirates: Caribbean Tales save"
 markers = ["/Captain/Money"]
 subtitle = "Money, level, skill points, all eleven skills, the ship and its cargo."

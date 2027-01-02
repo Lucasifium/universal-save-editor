@@ -1,6 +1,6 @@
 name = "Transistor"
 tab = "Limits"
-accent = [60, 190, 180]
+color = "teal"
 kind = "Transistor save"
 markers = ["/GENERAL/SUPPLY", "/GENERAL/MAX_PASSIVE_SIZE"]
 subtitle = "Memory (MEM) and the slots for passive and upgrade Functions."

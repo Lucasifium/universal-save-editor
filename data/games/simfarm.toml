@@ -1,6 +1,6 @@
 name = "SimFarm"
 tab = "Farm"
-accent = [110, 160, 60]
+color = "leaf"
 kind = "SimFarm farm"
 markers = ["/Farm"]
 subtitle = "Money."

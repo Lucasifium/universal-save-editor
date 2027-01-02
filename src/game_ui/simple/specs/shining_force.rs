@@ -9,7 +9,7 @@ const EQUIPMENT: &[(&str, &str)] = &[("Item 1", "/Item 1"), ("Item 2", "/Item 2"
 pub const SHINING_FORCE: Spec = Spec {
     name: "Shining Force",
     tab: "Party",
-    accent: (170, 70, 60),
+    color: "coral",
     kind: Some(crate::fmt::shiningforce::KIND),
     markers: &[],
     subtitle: tx("Gold, the squad, every character's stats, items and spells for all three slots."),

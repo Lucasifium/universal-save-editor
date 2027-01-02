@@ -1,6 +1,6 @@
 name = "Five Nights at Freddy's: Sister Location"
 tab = "Night"
-accent = [150, 90, 150]
+color = "orchid"
 kind = "INI / config"
 markers = ["/sl/current"]
 subtitle = "Night, lives and the keycard."

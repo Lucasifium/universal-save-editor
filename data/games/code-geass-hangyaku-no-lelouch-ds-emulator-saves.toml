@@ -1,6 +1,6 @@
 name = "Code Geass: Hangyaku no Lelouch (DS, emulator saves)"
 tab = "Characters"
-accent = [150, 40, 60]
+color = "rose"
 kind = "Code Geass DS save"
 markers = ["/Info/Slots in use"]
 subtitle = "Each character's HP and experience."

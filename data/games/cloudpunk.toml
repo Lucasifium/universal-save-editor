@@ -1,6 +1,6 @@
 name = "Cloudpunk"
 tab = "Credits"
-accent = [220, 60, 160]
+color = "orchid"
 kind = "Cloudpunk save"
 markers = ["/Credits"]
 subtitle = "Your credits."

@@ -1,6 +1,6 @@
 name = "18 Wheels of Steel: Convoy"
 tab = "Driver"
-accent = [60, 130, 200]
+color = "blue"
 kind = "SCS truck simulator save"
 markers = ["/game_actor/money", "/game_actor/points", "/game_actor/convoy_distance"]
 subtitle = "Money, points and totals."

@@ -1,6 +1,6 @@
 name = "Xuan-Yuan Sword V"
 tab = "Party"
-accent = [160, 110, 60]
+color = "copper"
 kind = "Xuan-Yuan Sword 5 save"
 markers = ["/Characters"]
 subtitle = "Money and the party's levels, experience and health."

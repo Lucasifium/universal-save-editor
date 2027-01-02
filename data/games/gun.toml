@@ -1,6 +1,6 @@
 name = "Gun"
 tab = "Colton"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Gun save"
 markers = ["/Colton/Cash"]
 subtitle = "Cash, skills and ammo."

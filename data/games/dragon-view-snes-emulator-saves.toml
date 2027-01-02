@@ -1,6 +1,6 @@
 name = "Dragon View (SNES, emulator saves)"
 tab = "Items"
-accent = [160, 70, 50]
+color = "coral"
 kind = "Dragon View save"
 markers = ["/Jade", "/Items/Fruit"]
 subtitle = "Jade, fruit, scales and the items you have found."

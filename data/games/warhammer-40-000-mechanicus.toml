@@ -1,6 +1,6 @@
 name = "Warhammer 40,000: Mechanicus"
 tab = "Cadmus"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Warhammer 40,000: Mechanicus save"
 markers = ["/Ark/Blackstone"]
 subtitle = "Blackstone, bonus points, level, experience, skill points, and augment slots."

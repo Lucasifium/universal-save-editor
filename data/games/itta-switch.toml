@@ -1,6 +1,6 @@
 name = "ITTA (Switch)"
 tab = "Itta"
-accent = [180, 150, 90]
+color = "brass"
 kind = "INI / config"
 markers = ["/stats/true_hp", "/stats/spirit", "/boss_spirits"]
 subtitle = "Health and spirit."

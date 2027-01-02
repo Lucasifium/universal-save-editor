@@ -1,6 +1,6 @@
 name = "Silent Hill 2 (2024)"
 tab = "Inventory"
-accent = [150, 130, 110]
+color = "copper"
 kind = "Silent Hill 2 save"
 markers = ["/James/Health"]
 subtitle = "Health, drinks, syringes and ammunition."

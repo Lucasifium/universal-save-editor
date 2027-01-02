@@ -1,6 +1,6 @@
 name = "Tobu Tobu Girl (Game Boy, emulator saves)"
 tab = "Scores"
-accent = [220, 110, 150]
+color = "rose"
 kind = "Tobu Tobu Girl save"
 markers = []
 subtitle = "The best scores and times of every level and of the infinite mode."

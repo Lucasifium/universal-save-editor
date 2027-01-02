@@ -1,6 +1,6 @@
 name = "Shin Megami Tensei: Devil Survivor (DS, emulator saves)"
 tab = "Characters"
-accent = [40, 110, 150]
+color = "sky"
 kind = "Shin Megami Tensei: Devil Survivor save"
 markers = []
 subtitle = "Money, and the level and stats of every character and demon."

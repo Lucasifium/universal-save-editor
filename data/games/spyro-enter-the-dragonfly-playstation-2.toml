@@ -1,6 +1,6 @@
 name = "Spyro: Enter the Dragonfly (PlayStation 2)"
 tab = "Levels"
-accent = [120, 80, 170]
+color = "violet"
 kind = "Spyro: Enter the Dragonfly save"
 markers = ["/General/Lives", "/Dragonflies"]
 subtitle = "Lives, and the gems and dragonflies of every level."

@@ -1,6 +1,6 @@
 name = "Hidden Paws"
 tab = "Levels"
-accent = [210, 150, 90]
+color = "copper"
 kind = ".NET BinaryFormatter (SaveData)"
 markers = ["/Levels", "/LastOpenLevel", "/HintCatLearnt"]
 subtitle = "Which levels are open and finished."

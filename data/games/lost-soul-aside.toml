@@ -1,6 +1,6 @@
 name = "Lost Soul Aside"
 tab = "Progress"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Unreal Engine save (SaveGamelsa)"
 markers = ["/lsaGameData/BagInfoData/SkillPoint", "/lsaGameData/KazerSavedData"]
 subtitle = "Skill points, health and the count of every consumable you carry."

@@ -1,6 +1,6 @@
 name = "Might and Magic II: Gates to Another World"
 tab = "Characters"
-accent = [130, 70, 60]
+color = "coral"
 kind = "Might and Magic II roster"
 markers = ["/Characters", "/Backpack"]
 subtitle = "Level, attributes, gold, gems, food and items of every character who waits at an inn."

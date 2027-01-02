@@ -1,6 +1,6 @@
 name = "WRATH: Aeon of Ruin"
 tab = "Player"
-accent = [190, 60, 40]
+color = "coral"
 kind = "WRATH: Aeon of Ruin save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor and the ammunition of every weapon."

@@ -1,6 +1,6 @@
 name = "Hot Wheels Bash Arena"
 tab = "Tournament"
-accent = [220, 90, 50]
+color = "coral"
 kind = "Hot Wheels Bash Arena tournament"
 markers = ["/Points"]
 subtitle = "Points, and which cars and arenas are open."

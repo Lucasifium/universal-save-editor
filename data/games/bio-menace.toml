@@ -1,6 +1,6 @@
 name = "Bio Menace"
 tab = "Game"
-accent = [120, 150, 60]
+color = "leaf"
 kind = "Bio Menace save"
 markers = ["/Game/Gems"]
 subtitle = "Lives, gems and score."

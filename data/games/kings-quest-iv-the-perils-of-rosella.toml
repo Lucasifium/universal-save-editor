@@ -1,6 +1,6 @@
 name = "King's Quest IV: The Perils of Rosella"
 tab = "Rosella"
-accent = [170, 90, 140]
+color = "orchid"
 kind = "Sierra SCI save"
 markers = ["/Game/Score"]
 subtitle = "Score and everything Rosella carries."

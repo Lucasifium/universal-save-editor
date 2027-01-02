@@ -1,6 +1,6 @@
 name = "Ys Origin"
 tab = "Tower"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Ys Origin save"
 markers = ["/Save/SP"]
 subtitle = "The SP you spend on blessings."

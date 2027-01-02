@@ -1,6 +1,6 @@
 name = "The Simpsons: Road Rage"
 tab = "Records"
-accent = [230, 200, 40]
+color = "brass"
 kind = "The Simpsons: Road Rage save"
 markers = []
 subtitle = "The money earned so far, which unlocks drivers and places, and the ten best scores."

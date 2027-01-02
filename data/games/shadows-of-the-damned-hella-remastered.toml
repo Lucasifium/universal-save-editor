@@ -1,6 +1,6 @@
 name = "Shadows of the Damned: Hella Remastered"
 tab = "Garcia"
-accent = [180, 50, 60]
+color = "rose"
 kind = "Shadows of the Damned save"
 markers = ["/White gems"]
 subtitle = "Health, white and red gems and ammunition."

@@ -1,6 +1,6 @@
 name = "Summon Night: Swordcraft Story (GBA, emulator saves)"
 tab = "Party"
-accent = [190, 110, 50]
+color = "copper"
 kind = "Summon Night: Swordcraft Story save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money, experience and items."

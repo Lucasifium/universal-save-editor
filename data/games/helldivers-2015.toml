@@ -1,6 +1,6 @@
 name = "HELLDIVERS"
 tab = "Helldiver"
-accent = [60, 90, 120]
+color = "blue"
 kind = "Arrowhead save"
 markers = ["/research_samples", "/lifetime_stats"]
 subtitle = "Research samples and the service record."

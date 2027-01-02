@@ -1,6 +1,6 @@
 name = "Wild West Supermarket Simulator"
 tab = "Store"
-accent = [170, 110, 60]
+color = "copper"
 markers = ["/**/m_serializedGeneralStore/m_generalStoreMoney", "/**/m_serializedGeneralStore/m_generalStoreLevel"]
 subtitle = "The money of your store."
 place = "The save_1.dat file from the save folder."

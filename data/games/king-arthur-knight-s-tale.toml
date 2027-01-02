@@ -1,6 +1,6 @@
 name = "King Arthur: Knight's Tale"
 tab = "Camelot"
-accent = [190, 150, 60]
+color = "brass"
 kind = "King Arthur save (C2AR)"
 markers = ["/Adventure.cfg/Gold", "/Adventure.cfg/Heroes"]
 subtitle = "Gold, relic dust, morality, faith, buildings, hero levels, experience, and skill points."

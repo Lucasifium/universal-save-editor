@@ -1,6 +1,6 @@
 name = "Death's Door"
 tab = "Crow"
-accent = [120, 140, 170]
+color = "blue"
 kind = ".NET BinaryFormatter (GameSave+GameSaveData)"
 markers = ["/intKeys/=?id=currency/value", "/boolKeys"]
 subtitle = "Soul energy, the four stats, life seeds and shrine shards."

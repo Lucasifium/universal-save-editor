@@ -1,6 +1,6 @@
 name = "Harry Potter and the Philosopher's Stone"
 tab = "Player"
-accent = [140, 50, 50]
+color = "coral"
 kind = "Harry Potter and the Philosopher's Stone save"
 markers = ["/Save/Level"]
 subtitle = "Beans and house points."

@@ -1,6 +1,6 @@
 name = "Hoyle Casino (Dreamcast)"
 tab = "Casino"
-accent = [40, 130, 80]
+color = "jade"
 kind = "Hoyle Casino save"
 markers = []
 subtitle = "The player's bankroll."

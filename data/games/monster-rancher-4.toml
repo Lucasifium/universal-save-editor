@@ -1,6 +1,6 @@
 name = "Monster Rancher 4"
 tab = "Ranch"
-accent = [120, 170, 80]
+color = "leaf"
 kind = "Monster Rancher 4 save"
 markers = []
 subtitle = "Gold, fame, items and the monsters raised to each rank."

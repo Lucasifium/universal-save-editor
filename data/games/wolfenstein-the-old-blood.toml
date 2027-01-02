@@ -1,6 +1,6 @@
 name = "Wolfenstein: The Old Blood"
 tab = "Player"
-accent = [150, 75, 50]
+color = "coral"
 kind = "Wolfenstein: The Old Blood save"
 markers = []
 subtitle = "Ammunition and armor."

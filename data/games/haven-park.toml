@@ -1,6 +1,6 @@
 name = "Haven Park"
 tab = "Progress"
-accent = [110, 160, 80]
+color = "leaf"
 kind = "JSON"
 markers = ["/skillPoints", "/camps", "/vehicules"]
 subtitle = "Level, experience, skill points, and the energy, fullness and happiness of every visitor."

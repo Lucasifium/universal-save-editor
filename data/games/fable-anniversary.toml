@@ -1,6 +1,6 @@
 name = "Fable Anniversary"
 tab = "Hero"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Fable Anniversary save"
 markers = ["/Hero/Gold"]
 subtitle = "Gold, morality, renown, age, and experience."

@@ -6,7 +6,7 @@ use super::{List, Max, Section, Shape, Spec, Table};
 pub const BOUNCER: Spec = Spec {
     name: "The Bouncer",
     tab: "Sion Barzahd",
-    accent: (170, 40, 50),
+    color: "rose",
     kind: Some(crate::fmt::bouncer::KIND),
     markers: &["/Progress"],
     subtitle: tx("Clear count, Bouncer Points, stats, skills, stages, characters, costumes, and records."),
@@ -135,7 +135,7 @@ pub const BOUNCER: Spec = Spec {
 pub const DOA2: Spec = Spec {
     name: "Dead or Alive 2",
     tab: "General",
-    accent: (200, 60, 90),
+    color: "rose",
     kind: Some(crate::fmt::doa2::KIND),
     markers: &["/General/Points"],
     subtitle: tx("Points, games played, play time, characters, costumes, story completions, and collection items."),
@@ -170,7 +170,7 @@ pub const DOA2: Spec = Spec {
 pub const DBZ_BT2: Spec = Spec {
     name: "Dragon Ball Z: Budokai Tenkaichi 2",
     tab: "General",
-    accent: (230, 130, 30),
+    color: "copper",
     kind: Some(crate::fmt::dbz::KIND),
     markers: &["/General/Zeni"],
     subtitle: tx("Zeni, characters, and items."),
@@ -326,7 +326,7 @@ pub const DBZ_BT2: Spec = Spec {
 pub const SMT3: Spec = Spec {
     name: "Shin Megami Tensei: Lucifer's Call",
     tab: "Party",
-    accent: (60, 120, 200),
+    color: "blue",
     kind: Some(crate::fmt::smt3::KIND),
     markers: &["/General/Macca"],
     subtitle: tx("Macca, demons, level, experience, HP, MP, stats, skills, items, and gems."),
@@ -411,7 +411,7 @@ pub const SMT3: Spec = Spec {
 pub const GRANDIA1: Spec = Spec {
     name: "Grandia",
     tab: "Party",
-    accent: (70, 150, 90),
+    color: "leaf",
     kind: Some(crate::fmt::grandia1::KIND),
     markers: &["/General/Gold pieces"],
     subtitle: tx("Gold, character levels, experience, HP, SP, attributes, magic levels, weapon levels, equipment, items, and skills."),
@@ -550,7 +550,7 @@ pub const GRANDIA1: Spec = Spec {
 pub const GRANDIA_HD: Spec = Spec {
     name: "Grandia HD Remaster",
     tab: "Party",
-    accent: (70, 150, 90),
+    color: "leaf",
     kind: Some(crate::fmt::grandia1::KIND_HD),
     markers: &["/General/Gold pieces"],
     subtitle: tx("Gold, character levels, experience, HP, SP, attributes, magic levels, weapon levels, equipment, items, and skills."),
@@ -689,7 +689,7 @@ pub const GRANDIA_HD: Spec = Spec {
 pub const FF12_PS2: Spec = Spec {
     name: "Final Fantasy XII (PlayStation 2)",
     tab: "Party",
-    accent: (190, 150, 90),
+    color: "brass",
     kind: Some(crate::fmt::ff12::KIND_PS2),
     markers: &["/Party/Gil"],
     subtitle: tx("Gil, clan points, character levels, stats, equipment, licenses, gambits, items, and magic."),
@@ -751,7 +751,7 @@ pub const FF12_PS2: Spec = Spec {
 pub const GTA_LCS: Spec = Spec {
     name: "Grand Theft Auto: Liberty City Stories",
     tab: "Player",
-    accent: (200, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::gtastories::KIND_LCS),
     markers: &["/Player/Money", "/Statistics/Progress made"],
     subtitle: tx("Money, the clock, hidden packages, mission rewards and the main statistics."),
@@ -789,7 +789,7 @@ pub const GTA_LCS: Spec = Spec {
 pub const GTA_VCS: Spec = Spec {
     name: "Grand Theft Auto: Vice City Stories",
     tab: "Player",
-    accent: (230, 110, 60),
+    color: "coral",
     kind: Some(crate::fmt::gtastories::KIND_VCS),
     markers: &["/Player/Money", "/Statistics/Progress made"],
     subtitle: tx("Money, the clock and the main statistics."),
@@ -819,7 +819,7 @@ pub const GTA_VCS: Spec = Spec {
 pub const RESIDENT_EVIL_4_2005: Spec = Spec {
     name: "Resident Evil 4 (2005)",
     tab: "Leon",
-    accent: (150, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::re4::KIND),
     markers: &["/General/Pesetas"],
     subtitle: tx("Pesetas, the health of Leon and Ashley, how far each weapon is tuned, and the ammo and treasures you carry."),
@@ -853,7 +853,7 @@ pub const RESIDENT_EVIL_4_2005: Spec = Spec {
 pub const DEVIL_MAY_CRY_3: Spec = Spec {
     name: "Devil May Cry 3 (PlayStation 2)",
     tab: "Orbs",
-    accent: (170, 40, 50),
+    color: "rose",
     kind: Some(crate::fmt::dmc3::KIND),
     markers: &["/Slots"],
     subtitle: tx("Red orbs, health, items and the level and experience of every style, for each save slot."),
@@ -894,7 +894,7 @@ pub const DEVIL_MAY_CRY_3: Spec = Spec {
 pub const GOD_OF_WAR_PS2: Spec = Spec {
     name: "God of War (PlayStation 2)",
     tab: "Kratos",
-    accent: (170, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::gow_ps2::GOW1),
     markers: &["/General/Gorgon Eyes"],
     subtitle: tx("Red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
@@ -920,7 +920,7 @@ pub const GOD_OF_WAR_PS2: Spec = Spec {
 pub const GOD_OF_WAR_2: Spec = Spec {
     name: "God of War II (PlayStation 2)",
     tab: "Kratos",
-    accent: (170, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::gow_ps2::GOW2),
     markers: &["/General/Gorgon Eyes"],
     subtitle: tx("Red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers."),
@@ -945,7 +945,7 @@ pub const GOD_OF_WAR_2: Spec = Spec {
 pub const DARK_CLOUD: Spec = Spec {
     name: "Dark Cloud (PlayStation 2)",
     tab: "Adventure",
-    accent: (60, 130, 180),
+    color: "blue",
     kind: Some(crate::fmt::dark_cloud::KIND),
     markers: &["/General/Gilda"],
     subtitle: tx("Gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon."),
@@ -970,7 +970,7 @@ pub const DARK_CLOUD: Spec = Spec {
 pub const SUIKODEN_4: Spec = Spec {
     name: "Suikoden IV",
     tab: "Party",
-    accent: (50, 120, 170),
+    color: "blue",
     kind: Some(crate::fmt::suikoden4::KIND),
     markers: &["/General/Potch"],
     subtitle: tx("Potch, experience, weapon levels, stats, spells, and items."),
@@ -994,7 +994,7 @@ pub const SUIKODEN_4: Spec = Spec {
 pub const ROGUE_GALAXY: Spec = Spec {
     name: "Rogue Galaxy",
     tab: "Party",
-    accent: (150, 90, 40),
+    color: "copper",
     kind: Some(crate::fmt::rogue_galaxy::KIND),
     markers: &["/General/Zehn"],
     subtitle: tx("Zehn, hunter points, and the level, HP, AP and stats of all eight party members."),

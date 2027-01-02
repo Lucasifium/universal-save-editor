@@ -1,6 +1,6 @@
 name = "Yu-Gi-Oh! The Duelists of the Roses (PlayStation 2)"
 tab = "Locations"
-accent = [150, 40, 70]
+color = "rose"
 kind = "Duelists of the Roses save"
 markers = ["/Duels/Wins", "/Locations"]
 subtitle = "You can change duel locations, wins and losses."

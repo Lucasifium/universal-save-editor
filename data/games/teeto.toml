@@ -1,6 +1,6 @@
 name = "Teeto"
 tab = "Progress"
-accent = [90, 170, 110]
+color = "jade"
 markers = ["/totalPoints", "/unlockedCostumes", "/levels/0/vionite"]
 subtitle = "Points, acts, costumes and the finds in every level."
 place = 'PlayerSaveFile_1.json (one file per slot) from AppData\LocalLow\Eat Pant Games\Teeto.'

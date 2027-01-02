@@ -1,6 +1,6 @@
 name = "Tale of Immortal"
 tab = "Cultivator"
-accent = [120, 170, 140]
+color = "jade"
 markers = ["/allUnit", "/curUnitIndexNum"]
 subtitle = "Spirit stones, health, energy, mood, attack, defense, luck, charm, and reputation."
 place = 'The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData.'

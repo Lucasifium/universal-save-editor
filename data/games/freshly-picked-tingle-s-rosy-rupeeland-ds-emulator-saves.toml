@@ -1,6 +1,6 @@
 name = "Freshly-Picked: Tingle's Rosy Rupeeland (DS, emulator saves)"
 tab = "General"
-accent = [60, 170, 90]
+color = "leaf"
 kind = "Freshly-Picked: Tingle's Rosy Rupeeland save"
 markers = ["/Info/Slots in use"]
 subtitle = "Rupees."

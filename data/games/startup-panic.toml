@@ -1,6 +1,6 @@
 name = "Startup Panic"
 tab = "Company"
-accent = [90, 120, 230]
+color = "indigo"
 kind = ".NET BinaryFormatter (List)"
 markers = ["/0/_companyProperties/_cash", "/0/_companyProperties/contractpoint", "/0/_companyProperties/traitpoint"]
 subtitle = "Cash, trait points, contract points and the skills of every employee."

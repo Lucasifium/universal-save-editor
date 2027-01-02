@@ -1,6 +1,6 @@
 name = "Momodora: Reverie Under the Moonlight"
 tab = "Kaho"
-accent = [190, 60, 110]
+color = "rose"
 markers = ["/save_x", "/maxhp", "/mapdata", "/inventory_size"]
 subtitle = "Munny, health, and the items Kaho carries and wears."
 place = 'slot1.sav (one file per slot) from AppData\Local\MomodoraRUtM.'

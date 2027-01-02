@@ -1,6 +1,6 @@
 name = "Dungeon Master (Amiga)"
 tab = "Champions"
-accent = [120, 80, 50]
+color = "copper"
 kind = "Dungeon Master save"
 markers = []
 subtitle = "You can change the health, food, statistics, and skills of your champions."

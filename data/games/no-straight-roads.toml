@@ -1,6 +1,6 @@
 name = "No Straight Roads"
 tab = "Bunk Bed Junction"
-accent = [240, 60, 170]
+color = "orchid"
 kind = "Unreal Engine save (BP_00_GP_SaveGame_C)"
 markers = ["/TotalFanAmount", "/UsedFanAmount", "/MiniQwasaCount"]
 subtitle = "Fans, Mini-Qwasas, stickers and high scores."

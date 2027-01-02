@@ -1,6 +1,6 @@
 name = "Frontline Zed"
 tab = "Army"
-accent = [110, 130, 90]
+color = "leaf"
 markers = ["/survivorIDs", "/unlockedWeaponIDs", "/grenadeCount"]
 subtitle = "Grenades and the area reached."
 place = "SaveData.sav."

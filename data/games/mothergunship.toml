@@ -1,6 +1,6 @@
 name = "MOTHERGUNSHIP"
 tab = "Joe"
-accent = [230, 70, 60]
+color = "coral"
 kind = "Unreal Engine save (TOG2PlayerProfile)"
 markers = ["/ProfileInventory/Money", "/ProfileInventory/Experience", "/ProfileStatistics"]
 subtitle = "Coins, experience, stash boxes and enemies killed."

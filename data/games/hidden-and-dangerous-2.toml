@@ -1,6 +1,6 @@
 name = "Hidden & Dangerous 2"
 tab = "Soldiers"
-accent = [110, 120, 70]
+color = "leaf"
 kind = "Hidden & Dangerous 2 save"
 markers = ["/Soldiers/1/Skill 1"]
 subtitle = "The seven skills of each soldier, from 0 to 100, in the order the save keeps them."

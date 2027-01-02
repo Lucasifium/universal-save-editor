@@ -1,6 +1,6 @@
 name = "Tom Clancy's Rainbow Six 3: Raven Shield"
 tab = "Operatives"
-accent = [90, 100, 120]
+color = "blue"
 kind = "Raven Shield campaign"
 markers = ["/Campaign/Mission"]
 subtitle = "The skills of every operative."

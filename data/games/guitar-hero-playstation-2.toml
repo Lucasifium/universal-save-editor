@@ -1,6 +1,6 @@
 name = "Guitar Hero (PlayStation 2)"
 tab = "Career"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Guitar Hero save"
 markers = ["/Cash/Expert", "/Best scores"]
 subtitle = "The cash of each difficulty, and the best score and stars of every song."

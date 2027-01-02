@@ -1,6 +1,6 @@
 name = "Naruto: Path of the Ninja 2 (DS, emulator saves)"
 tab = "Characters"
-accent = [230, 120, 30]
+color = "copper"
 kind = "Naruto: Path of the Ninja 2 save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money and each character's HP, chakra and experience."

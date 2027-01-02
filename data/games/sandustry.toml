@@ -1,6 +1,6 @@
 name = "Sandustry"
 tab = "Factory"
-accent = [205, 160, 70]
+color = "brass"
 markers = ["/store/resources/gold", "/store/resources/fluxite", "/store/worldItems"]
 subtitle = "Gold, fluxite, artifacts, energy and creatures."
 place = 'A .save file from %APPDATA%\sandustry\saves.'

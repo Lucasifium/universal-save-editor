@@ -1,6 +1,6 @@
 name = "Kantai Collection Kai (PS Vita)"
 tab = "Fleet"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Kantai Collection Kai save"
 markers = []
 subtitle = "The supplies of your base."

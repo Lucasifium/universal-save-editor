@@ -1,6 +1,6 @@
 name = "Myst IV: Revelation"
 tab = "Puzzles"
-accent = [80, 120, 110]
+color = "teal"
 kind = "Myst IV save"
 markers = ["/Puzzles"]
 subtitle = "Solved puzzles, open doors and how far the story is."

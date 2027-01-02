@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub const KRAZY_RACERS_SPEC: Spec = Spec {
     name: "Konami Krazy Racers",
     tab: "Racer",
-    accent: (220, 140, 40),
+    color: "copper",
     kind: Some(crate::fmt::layouts::KRAZY_RACERS),
     markers: &["/Info/Slots in use"],
     subtitle: tx("Coins, class, cups, and the characters, courses and tests of each save slot."),
@@ -74,7 +74,7 @@ pub const KRAZY_RACERS_SPEC: Spec = Spec {
 pub const MVC2_SPEC: Spec = Spec {
     name: "Marvel vs. Capcom 2",
     tab: "Shop",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::layouts::MVC2),
     markers: &["/General/Level"],
     subtitle: tx("Level, experience, points, and every character and color bought in the shop."),
@@ -109,7 +109,7 @@ pub const MVC2_SPEC: Spec = Spec {
 pub const TOMB_RAIDER_2_SPEC: Spec = Spec {
     name: "Tomb Raider II (PlayStation)",
     tab: "Lara",
-    accent: (120, 100, 60),
+    color: "brass",
     kind: Some(crate::fmt::layouts::TOMB_RAIDER_2),
     markers: &["/General/Progression"],
     subtitle: tx("The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one."),
@@ -135,7 +135,7 @@ pub const TOMB_RAIDER_2_SPEC: Spec = Spec {
 pub const RAYMAN_2_SPEC: Spec = Spec {
     name: "Rayman 2: The Great Escape",
     tab: "Rayman",
-    accent: (150, 60, 170),
+    color: "violet",
     kind: Some(crate::fmt::layouts::RAYMAN_2),
     markers: &["/Info/Slots in use"],
     subtitle: tx("Current level, power fists, masks, silver lums, cages and story events of each save slot."),
@@ -179,7 +179,7 @@ pub const RAYMAN_2_SPEC: Spec = Spec {
 pub const SOULCALIBUR_2_SPEC: Spec = Spec {
     name: "SoulCalibur II",
     tab: "SoulCalibur",
-    accent: (170, 120, 40),
+    color: "brass",
     kind: Some(crate::fmt::layouts::SOULCALIBUR_2),
     markers: &["/Weapon Master/General/Clear Count"],
     subtitle: tx("The modes, characters, costumes, stages and weapons unlocked, and the gold and experience of Weapon Master mode."),
@@ -226,7 +226,7 @@ pub const SOULCALIBUR_2_SPEC: Spec = Spec {
 pub const AGENT_UNDER_FIRE_SPEC: Spec = Spec {
     name: "James Bond 007: Agent Under Fire",
     tab: "Agent",
-    accent: (60, 90, 120),
+    color: "blue",
     kind: Some(crate::fmt::layouts::AGENT_UNDER_FIRE),
     markers: &["/Info/Slots in use"],
     subtitle: tx("Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot."),

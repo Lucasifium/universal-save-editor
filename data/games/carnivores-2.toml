@@ -1,6 +1,6 @@
 name = "Carnivores 2"
 tab = "Hunter"
-accent = [110, 130, 60]
+color = "leaf"
 kind = "Carnivores 2 save"
 markers = ["/Hunter/Points"]
 subtitle = "Points."

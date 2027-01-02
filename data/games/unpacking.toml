@@ -1,6 +1,6 @@
 name = "Unpacking"
 tab = "Stickers"
-accent = [230, 140, 120]
+color = "coral"
 kind = ".NET BinaryFormatter (saveData+saveDataMain)"
 markers = ["/stickers", "/unlocks"]
 subtitle = "The stickers you have earned."

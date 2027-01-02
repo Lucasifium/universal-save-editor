@@ -1,6 +1,6 @@
 name = "Rambo: The Video Game"
 tab = "Rambo"
-accent = [110, 130, 70]
+color = "leaf"
 kind = "INI / config"
 markers = ["/FREE_SKILL_POINTS", "/CAMPAIGN_PROGRESS", "/EXP"]
 subtitle = "Skill points, rank and experience."

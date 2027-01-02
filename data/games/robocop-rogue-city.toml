@@ -1,6 +1,6 @@
 name = "RoboCop: Rogue City"
 tab = "Murphy"
-accent = [90, 120, 160]
+color = "blue"
 kind = "RoboCop: Rogue City save"
 markers = ["/Murphy/Free skill points", "/Skills"]
 subtitle = "Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business."

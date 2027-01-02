@@ -1,6 +1,6 @@
 name = "Enclave"
 tab = "Campaign"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Enclave save"
 markers = ["/Gold", "/Missions"]
 subtitle = "Gold, the gold found in each mission, and what each character carries."

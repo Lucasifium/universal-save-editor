@@ -1,6 +1,6 @@
 name = "Project Wingman"
 tab = "Conquest"
-accent = [80, 130, 200]
+color = "blue"
 kind = "Unreal Engine save (ConquestSaveGame_C)"
 markers = ["/CQ_AircraftUnlock", "/PersistentCash", "/ThermalEngines"]
 subtitle = "Credits, alert level and unlocked aircraft of a Conquest run."

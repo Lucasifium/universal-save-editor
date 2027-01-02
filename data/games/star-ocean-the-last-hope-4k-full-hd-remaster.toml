@@ -1,6 +1,6 @@
 name = "Star Ocean: The Last Hope - 4K & Full HD Remaster"
 tab = "Party"
-accent = [60, 90, 170]
+color = "blue"
 kind = "Star Ocean: The Last Hope save"
 markers = ["/General/Fol", "/Skills/Edge"]
 subtitle = "You can change the money, difficulty, every character's level, experience, stats and skill levels."

@@ -1,6 +1,6 @@
 name = "Sid Meier's Pirates!"
 tab = "Ship's captain"
-accent = [200, 150, 70]
+color = "brass"
 kind = "Sid Meier's Pirates! save"
 markers = ["/Captain/Gold"]
 subtitle = "Gold, ranks, specialists and the ships of your fleet."

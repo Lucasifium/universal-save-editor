@@ -1,6 +1,6 @@
 name = "Warcraft II: Tides of Darkness"
 tab = "Resources"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Warcraft II DOS save"
 markers = ["/Resources/Lumber"]
 subtitle = "Gold, lumber and oil."

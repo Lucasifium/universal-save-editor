@@ -1,6 +1,6 @@
 name = "Aragami"
 tab = "Shadow"
-accent = [170, 30, 50]
+color = "rose"
 markers = ["/gameStats/levelStats", "/gameSkillTreeData"]
 subtitle = "The result of every level on each difficulty, the skills learned, the scrolls and the statistics."
 place = "saveData.dat."

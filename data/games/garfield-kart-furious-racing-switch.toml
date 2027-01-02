@@ -1,6 +1,6 @@
 name = "Garfield Kart: Furious Racing (Switch)"
 tab = "Tracks"
-accent = [240, 140, 30]
+color = "copper"
 kind = "Garfield Kart: Furious Racing save"
 markers = []
 subtitle = "The puzzle pieces found on every track."

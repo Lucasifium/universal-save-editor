@@ -1,6 +1,6 @@
 name = "RAGE"
 tab = "Supplies"
-accent = [190, 120, 50]
+color = "copper"
 kind = "RAGE save"
 markers = []
 subtitle = "Dollars and the ammunition for every weapon, with ingredients and race certificates shown."

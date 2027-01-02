@@ -1,6 +1,6 @@
 name = "Bubble Bobble 4 Friends"
 tab = "Areas"
-accent = [60, 170, 110]
+color = "jade"
 markers = ["/skillLevels", "/areaStats/0/starNum", "/originalHiScore"]
 subtitle = "Skill levels, and the stars, high score and progress of each area."
 place = 'BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave.'

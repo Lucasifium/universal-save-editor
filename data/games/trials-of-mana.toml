@@ -1,6 +1,6 @@
 name = "Trials of Mana"
 tab = "Party"
-accent = [90, 170, 90]
+color = "leaf"
 kind = "Unreal Engine save (G00SaveDataBase)"
 markers = ["/InventoryListInfo/InventoryList/623/Num", "/CharacterInfo/CharacterParamList"]
 subtitle = "Lucre, items, and each party member's level and total experience."

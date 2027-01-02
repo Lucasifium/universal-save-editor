@@ -1,6 +1,6 @@
 name = "Prodeus"
 tab = "Player"
-accent = [200, 60, 30]
+color = "coral"
 kind = "Prodeus save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor, the ore to spend in the shop, and the moves it sells."

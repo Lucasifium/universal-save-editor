@@ -1,6 +1,6 @@
 name = "Undertale Yellow"
 tab = "Clover"
-accent = [255, 222, 0]
+color = "brass"
 kind = "INI / config"
 markers = ["/Save1/Gold", "/Save1/MAXHP", "/Items"]
 subtitle = "Stats, gold, equipment, the eight item slots, the Dimensional Box and the route."

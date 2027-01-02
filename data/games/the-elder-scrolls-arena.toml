@@ -1,6 +1,6 @@
 name = "The Elder Scrolls: Arena"
 tab = "Character"
-accent = [150, 100, 60]
+color = "copper"
 kind = "The Elder Scrolls: Arena save"
 markers = ["/Character/Gold", "/Attributes/Willpower"]
 subtitle = "Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor."

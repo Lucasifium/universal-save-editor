@@ -1,6 +1,6 @@
 name = "UFO: Aftershock"
 tab = "Base"
-accent = [80, 130, 170]
+color = "blue"
 kind = "UFO: Aftershock save"
 markers = ["/Resources/Human"]
 subtitle = "Resources, the items in storage and the experience of every soldier."

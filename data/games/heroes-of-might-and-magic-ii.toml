@@ -1,6 +1,6 @@
 name = "Heroes of Might and Magic II"
 tab = "Kingdoms"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Heroes of Might and Magic II save (fheroes2)"
 markers = ["/Game/Map", "/Kingdoms/Blue/Mercury"]
 subtitle = "Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles."

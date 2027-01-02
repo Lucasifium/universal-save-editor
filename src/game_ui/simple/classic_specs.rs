@@ -23,7 +23,7 @@ const GUN: &[(&str, &str)] = &[
 const GTA5: Spec = Spec {
     name: "Grand Theft Auto V",
     tab: "Characters",
-    accent: (90, 150, 80),
+    color: "leaf",
     kind: Some(crate::fmt::gta5::KIND),
     markers: &["/Characters/Michael/Cash ($)"],
     subtitle: tx("Money, health, armor, wanted level, skills, weapons, businesses, collectibles, statistics, and time of day."),
@@ -102,7 +102,7 @@ const GTA5: Spec = Spec {
 const GTA3_DE: Spec = Spec {
     name: "Grand Theft Auto III - The Definitive Edition",
     tab: "Player",
-    accent: (70, 110, 150),
+    color: "blue",
     kind: Some(crate::fmt::gtade::KIND_III),
     markers: &["/Player/Money", "/World/Weather"],
     subtitle: tx("Money, hidden packages, stunt jumps, mission rewards, time of day, weather, and statistics."),
@@ -161,7 +161,7 @@ const GTA3_DE: Spec = Spec {
 const GTAVC_DE: Spec = Spec {
     name: "Grand Theft Auto: Vice City - The Definitive Edition",
     tab: "Player",
-    accent: (240, 110, 170),
+    color: "orchid",
     kind: Some(crate::fmt::gtade::KIND_VC),
     markers: &["/Player/Money", "/World/Weather"],
     subtitle: tx("A weapon picked for a slot comes with ammo."),
@@ -245,7 +245,7 @@ const GTAVC_DE: Spec = Spec {
 const GTASA_DE: Spec = Spec {
     name: "Grand Theft Auto: San Andreas - The Definitive Edition",
     tab: "Player",
-    accent: (220, 140, 50),
+    color: "copper",
     kind: Some(crate::fmt::gtade::KIND_SA),
     markers: &["/Player/Money", "/World/Weather"],
     subtitle: tx("The story table says which mission each contact offers next."),
@@ -376,7 +376,7 @@ const fn nnk2_items(title: &'static str, path: &'static str, max: Option<&'stati
 const NINOKUNI2: Spec = Spec {
     name: "Ni no Kuni II: Revenant Kingdom",
     tab: "Kingdom",
-    accent: (60, 130, 170),
+    color: "sky",
     kind: Some(crate::fmt::ninokuni2::KIND),
     markers: &["/Save/Guilders"],
     subtitle: tx("Money, difficulty, experience, HP, MP, items, ingredients, and materials."),
@@ -438,7 +438,7 @@ const NINOKUNI2: Spec = Spec {
 const JADE: Spec = Spec {
     name: "Jade Empire: Special Edition",
     tab: "Character",
-    accent: (70, 150, 120),
+    color: "jade",
     kind: Some(crate::fmt::jade::KIND),
     markers: &["/Character/Body"],
     subtitle: tx("Money, level, experience, attributes, alignment, health, chi, focus, appearance, and follower levels."),

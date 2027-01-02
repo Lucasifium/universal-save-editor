@@ -1,6 +1,6 @@
 name = "1080° Snowboarding (N64, emulator saves)"
 tab = "Progress"
-accent = [70, 130, 190]
+color = "blue"
 kind = "1080° Snowboarding save"
 markers = ["/Contest", "/Tricks"]
 subtitle = "Match race progress, courses, tricks, and the best times, scores and contest results."

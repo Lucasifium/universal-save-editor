@@ -1,6 +1,6 @@
 name = "Little Big Workshop"
 tab = "Factory"
-accent = [230, 150, 60]
+color = "copper"
 kind = "XML"
 markers = ["/saveData/object/=?@id=EconomyManager/data/@money", "/saveData/object/=?@id=TechManager/saveables/currencies_amount"]
 subtitle = "Money and development points."

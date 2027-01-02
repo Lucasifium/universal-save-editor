@@ -1,6 +1,6 @@
 name = "Pirates of the Caribbean"
 tab = "Ship's captain"
-accent = [180, 140, 60]
+color = "brass"
 kind = "Pirates of the Caribbean save"
 markers = ["/Captain/Money"]
 subtitle = "Money, level, reputation, skill points, all ten skills, the ship and its cargo."

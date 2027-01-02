@@ -1,6 +1,6 @@
 name = "WWF WrestleMania 2000 (N64, emulator saves)"
 tab = "Wrestlers"
-accent = [60, 90, 170]
+color = "blue"
 kind = "WWF WrestleMania 2000 save"
 markers = ["/Outfit 1"]
 subtitle = "Every wrestler's name and ring name, for each of the four outfits."

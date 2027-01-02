@@ -1,6 +1,6 @@
 name = "Car Mechanic Simulator 2015"
 tab = "Garage"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Easy Save 2 file"
 markers = ["/money", "/xp", "/bankLoan", "/Stats_Bolts"]
 subtitle = "Money, experience and totals."

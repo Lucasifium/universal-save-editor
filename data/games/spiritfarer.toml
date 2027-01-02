@@ -1,6 +1,6 @@
 name = "Spiritfarer"
 tab = "Boat"
-accent = [236, 170, 90]
+color = "copper"
 kind = "Spiritfarer save"
 markers = ["/_currency", "/_playerName", "/_boatPosition"]
 subtitle = "Your Glims, name, play time and quests done."

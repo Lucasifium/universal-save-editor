@@ -1,6 +1,6 @@
 name = "Resident Evil 0 HD Remaster"
 tab = "Survival"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Resident Evil 0 HD Remaster save"
 markers = ["/Saves", "/Items"]
 subtitle = "For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry."

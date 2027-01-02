@@ -1,6 +1,6 @@
 name = "Diablo III (Switch, PlayStation 4)"
 tab = "Currencies"
-accent = [170, 60, 40]
+color = "coral"
 kind = "Diablo III (console) save"
 markers = ["/Currencies/Gold"]
 subtitle = "Normal, Hardcore and seasonal heroes share their currencies in groups of their own."

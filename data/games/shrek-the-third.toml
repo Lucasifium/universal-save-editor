@@ -1,6 +1,6 @@
 name = "Shrek the Third"
 tab = "Shrek"
-accent = [110, 160, 60]
+color = "leaf"
 kind = "Shrek the Third save"
 markers = ["/Dinars"]
 subtitle = "Dinars, parchment, chalices, costumes and unlocked extras."

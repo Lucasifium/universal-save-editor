@@ -1,6 +1,6 @@
 name = "Dracula 3: The Path of the Dragon"
 tab = "Story"
-accent = [150, 50, 50]
+color = "coral"
 kind = "Dracula 3 save"
 markers = ["/Documents"]
 subtitle = "The state of puzzles and items under the names the game uses, in French."

@@ -1,6 +1,6 @@
 name = "The Grinch: Christmas Adventures"
 tab = "Progress"
-accent = [80, 160, 70]
+color = "leaf"
 kind = "The Grinch: Christmas Adventures save"
 markers = []
 subtitle = "The puzzles you have solved in each game."

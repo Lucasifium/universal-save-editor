@@ -1,6 +1,6 @@
 name = "Star Fox 64"
 tab = "Lylat"
-accent = [60, 100, 175]
+color = "blue"
 kind = "Star Fox 64 save"
 markers = ["/Planets/Corneria/Medal"]
 subtitle = "Medals, sound and ranking."

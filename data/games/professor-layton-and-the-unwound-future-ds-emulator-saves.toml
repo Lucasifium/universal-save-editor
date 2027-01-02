@@ -1,6 +1,6 @@
 name = "Professor Layton and the Unwound Future (DS, emulator saves)"
 tab = "Progress"
-accent = [140, 100, 50]
+color = "copper"
 kind = "Professor Layton and the Unwound Future save"
 markers = ["/General/Puzzles solved"]
 subtitle = "You can change picarats and hint coins."

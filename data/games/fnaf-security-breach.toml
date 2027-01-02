@@ -1,6 +1,6 @@
 name = "Five Nights at Freddy's: Security Breach"
 tab = "Gregory"
-accent = [90, 150, 220]
+color = "blue"
 kind = "Unreal Engine save (FNAFSaveData)"
 markers = ["/InventorySaveData/SecurityLevel", "/FreddyUpgrades"]
 subtitle = "Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores."

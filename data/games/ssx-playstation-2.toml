@@ -1,6 +1,6 @@
 name = "SSX (PlayStation 2)"
 tab = "Riders"
-accent = [60, 130, 190]
+color = "blue"
 kind = "SSX save"
 markers = ["/Unlocked/Characters", "/Riders"]
 subtitle = "Characters, and the boards and outfits of every rider."

@@ -1,6 +1,6 @@
 name = "Heroes of Might and Magic: Quest for the DragonBone Staff (PlayStation 2)"
 tab = "Hero"
-accent = [130, 90, 50]
+color = "copper"
 kind = "Heroes of Might and Magic: Quest for the DragonBone Staff save"
 markers = ["/Hero/Commission"]
 subtitle = "You can change gold, leadership, army, and spells."

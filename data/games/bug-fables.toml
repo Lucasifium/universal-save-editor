@@ -1,6 +1,6 @@
 name = "Bug Fables: The Everlasting Sapling"
 tab = "Team Snakemouth"
-accent = [230, 180, 60]
+color = "brass"
 kind = "Bug Fables save"
 markers = ["/Bug Fables/Berries"]
 subtitle = "Berries, rank, stats, items, medals, discoveries and recipes."

@@ -1,6 +1,6 @@
 name = "The Witcher 2: Assassins of Kings"
 tab = "Geralt"
-accent = [150, 120, 70]
+color = "brass"
 kind = "The Witcher 2 save"
 markers = ["/Geralt/Experience"]
 subtitle = "Geralt's experience, unspent talent points and Orens."

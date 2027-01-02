@@ -1,6 +1,5 @@
 name = "The Sum of All Fears"
 tab = "Soldiers"
-accent = [100, 100, 110]
 kind = "The Sum of All Fears campaign"
 markers = ["/Campaign/Soldiers"]
 subtitle = "The skills of every soldier."

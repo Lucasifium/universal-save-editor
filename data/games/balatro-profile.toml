@@ -1,6 +1,6 @@
 name = "Balatro profile"
 tab = "Profile"
-accent = [230, 70, 90]
+color = "rose"
 kind = "Lua table"
 markers = ["/career_stats", "/high_scores", "/progress"]
 subtitle = "Career totals, best runs, and each deck's runs and wins at every stake."

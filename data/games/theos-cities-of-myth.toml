@@ -1,6 +1,6 @@
 name = "Theos: Cities of Myth"
 tab = "City"
-accent = [200, 160, 70]
+color = "brass"
 kind = "Theos: Cities of Myth save"
 markers = ["/City/Drachmas"]
 subtitle = "The drachmas in the treasury."

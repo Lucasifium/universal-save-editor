@@ -1,6 +1,6 @@
 name = "Chaos Legion"
 tab = "Legions"
-accent = [120, 50, 140]
+color = "violet"
 kind = "Chaos Legion save"
 markers = ["/Legions/Thanatos"]
 subtitle = "The stage, and the legions you own and use."

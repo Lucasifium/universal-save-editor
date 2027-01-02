@@ -1,6 +1,6 @@
 name = "Armored Core (PlayStation)"
 tab = "Raven"
-accent = [120, 100, 60]
+color = "brass"
 kind = "Armored Core save"
 markers = ["/General/Credits"]
 subtitle = "Credits."

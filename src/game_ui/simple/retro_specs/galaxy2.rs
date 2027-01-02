@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub const GALAXY2: Spec = Spec {
     name: "Super Mario Galaxy 2",
     tab: "Slots",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: Some(crate::fmt::galaxy::KIND2),
     markers: &["/Info/Slots in use"],
     subtitle: tx("Lives, Star Bits, coins, deaths, Hungry Lumas, Power Stars, and Comet Medals."),

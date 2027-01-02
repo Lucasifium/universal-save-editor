@@ -1,6 +1,6 @@
 name = "Gothic"
 tab = "Hero"
-accent = [120, 80, 50]
+color = "copper"
 kind = "Gothic hero save"
 markers = ["/Hero/Learning points"]
 subtitle = "Attributes, learning points, critical hits and items."

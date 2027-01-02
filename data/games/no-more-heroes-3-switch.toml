@@ -1,6 +1,6 @@
 name = "No More Heroes 3 (Switch)"
 tab = "Travis"
-accent = [230, 50, 90]
+color = "rose"
 kind = "Unreal Engine save (JCTSaveGame)"
 markers = ["/GameDataArray/0/WESN", "/GameDataArray/0/SkillWESNHealth"]
 subtitle = "Money, WESN, skill levels, sushi and story unlocks."

@@ -1,6 +1,6 @@
 name = "Let Them Come Onslaught"
 tab = "Profile"
-accent = [190, 70, 70]
+color = "coral"
 kind = "Unreal Engine save (LTCPlayerProfile)"
 markers = ["/ArmoryCtr/Credits", "/EquipmentLevels"]
 subtitle = "Credits for the armory."

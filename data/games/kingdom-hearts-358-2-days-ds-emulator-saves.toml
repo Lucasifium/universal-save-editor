@@ -1,6 +1,6 @@
 name = "Kingdom Hearts 358/2 Days (DS, emulator saves)"
 tab = "Status"
-accent = [70, 80, 150]
+color = "indigo"
 kind = "Kingdom Hearts 358/2 Days save"
 markers = ["/General/Munny"]
 subtitle = "Munny, heart points and the crown and Nobody symbols."

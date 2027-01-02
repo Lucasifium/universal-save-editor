@@ -1,6 +1,6 @@
 name = "Car Dealership Simulator 2"
 tab = "Dealership"
-accent = [70, 160, 120]
+color = "jade"
 markers = ["/worldState/runtimeSaveables", "/worldState/worldSaveables", "/playerData/localData"]
 subtitle = "Money, popularity, staff and the condition and price of each car."
 place = 'Data.bin from %USERPROFILE%\AppData\LocalLow\Quadfix_Games\Car Dealership Simulator 2\SavedGame\Save000.'

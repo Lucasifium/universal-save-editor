@@ -1,6 +1,6 @@
 name = "F.I.S.T.: Forged In Shadow Torch"
 tab = "Rayton"
-accent = [90, 140, 160]
+color = "sky"
 kind = "Unreal Engine save (ZingangGameProgress)"
 markers = ["/GameSlotSaveData/PlayerStorageData/Coins"]
 subtitle = "Money, data disks, health and stamina."

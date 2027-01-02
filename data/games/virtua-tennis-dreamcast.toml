@@ -1,6 +1,6 @@
 name = "Virtua Tennis (Dreamcast)"
 tab = "Money"
-accent = [60, 150, 90]
+color = "jade"
 kind = "Virtua Tennis save"
 markers = ["/General/World Circuit money"]
 subtitle = "The money to spend in World Circuit."

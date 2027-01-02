@@ -1,6 +1,6 @@
 name = "FTL: Faster Than Light"
 tab = "Run"
-accent = [60, 150, 200]
+color = "sky"
 kind = "FTL saved game"
 markers = ["/Ship/Scrap", "/Run/Sector"]
 subtitle = "Scrap, fuel, missiles, drone parts, hull, difficulty, ship systems, and crew skills."

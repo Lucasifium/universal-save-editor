@@ -1,6 +1,6 @@
 name = "Monster Energy Supercross - The Official Videogame 2 (career)"
 tab = "Career"
-accent = [90, 190, 70]
+color = "leaf"
 kind = "Unreal Engine save (CareerSaveGame)"
 markers = ["/CareerManager/Reputation", "/CareerManager/Experience"]
 subtitle = "Reputation and experience."

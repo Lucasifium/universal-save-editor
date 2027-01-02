@@ -1,6 +1,6 @@
 name = "Great Greed (Game Boy, emulator saves)"
 tab = "Party"
-accent = [200, 120, 60]
+color = "copper"
 kind = "Great Greed save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change the gold, HP and MP."

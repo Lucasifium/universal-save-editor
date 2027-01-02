@@ -1,6 +1,6 @@
 name = "Mega Man X8 (PlayStation 2)"
 tab = "Chips"
-accent = [50, 110, 190]
+color = "blue"
 kind = "Mega Man X8 PS2 save"
 markers = ["/Info/Slots in use"]
 subtitle = "Metals, retry chips, and the chips of X, Zero and Axl."

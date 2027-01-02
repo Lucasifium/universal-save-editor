@@ -1,6 +1,6 @@
 name = "Clickpocalypse II"
 tab = "Party"
-accent = [220, 180, 60]
+color = "brass"
 markers = ["/party/gold", "/dungeonManagerState", "/shopManager/collectedGold"]
 subtitle = "The party's gold and experience."
 place = "save* from the game's save folder."

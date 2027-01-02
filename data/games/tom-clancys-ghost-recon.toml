@@ -1,6 +1,6 @@
 name = "Tom Clancy's Ghost Recon"
 tab = "Soldiers"
-accent = [90, 110, 70]
+color = "leaf"
 kind = "Ghost Recon campaign"
 markers = ["/Campaign/Soldiers"]
 subtitle = "The skills of every soldier."

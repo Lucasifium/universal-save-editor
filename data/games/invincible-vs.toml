@@ -1,6 +1,6 @@
 name = "Invincible VS"
 tab = "Fighters"
-accent = [240, 200, 40]
+color = "brass"
 kind = "Unreal Engine save (TFSaveGame)"
 markers = ["/GameplayStats/NamedStats/StatMap/PlayerXP", "/GameplayStats/NamedStats/StatMap/PlayerLevel"]
 subtitle = "Account level and the level and experience of each fighter."

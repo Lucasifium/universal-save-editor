@@ -1,6 +1,6 @@
 name = "Mario & Luigi: Partners in Time (DS, emulator saves)"
 tab = "Status"
-accent = [200, 70, 90]
+color = "rose"
 kind = "Mario & Luigi: Partners in Time save"
 markers = ["/Info/Slots in use"]
 subtitle = "Coins, stats, items, Bros. Items, clothing and badges, for each slot."

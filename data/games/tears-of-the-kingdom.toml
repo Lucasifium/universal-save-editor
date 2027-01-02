@@ -1,6 +1,6 @@
 name = "The Legend of Zelda: Tears of the Kingdom"
 tab = "Zelda"
-accent = [214, 178, 70]
+color = "brass"
 kind = "Tears of the Kingdom save"
 markers = ["/Player/Rupees"]
 subtitle = "Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows."

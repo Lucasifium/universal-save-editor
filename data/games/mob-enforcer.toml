@@ -1,6 +1,6 @@
 name = "Mob Enforcer"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Mob Enforcer save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor and ammo of a saved game."

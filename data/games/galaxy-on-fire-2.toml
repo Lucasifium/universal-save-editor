@@ -1,6 +1,6 @@
 name = "Galaxy on Fire 2"
 tab = "Pilot"
-accent = [60, 110, 170]
+color = "blue"
 kind = "Galaxy on Fire 2 save"
 markers = ["/Pilot/Credits"]
 subtitle = "Credits, with your level and kills."

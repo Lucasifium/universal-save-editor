@@ -1,6 +1,6 @@
 name = "Blade Runner"
 tab = "McCoy"
-accent = [214, 120, 60]
+color = "copper"
 kind = "Blade Runner save"
 markers = ["/McCoy/Chinyen"]
 subtitle = "Chinyen, difficulty and special ammo."

@@ -1,6 +1,6 @@
 name = "NFL Street 2 (PlayStation 2)"
 tab = "Team"
-accent = [150, 50, 60]
+color = "rose"
 kind = "NFL Street 2 save"
 markers = ["/Team/Development points"]
 subtitle = "Development points, and the ratings, jersey number and weight of every player on both teams."

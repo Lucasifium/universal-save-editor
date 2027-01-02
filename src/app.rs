@@ -53,6 +53,8 @@ mod structured;
 mod side_panels;
 mod welcome;
 mod frame;
+#[cfg(target_os = "macos")]
+mod mac_quit;
 mod text_view;
 mod modal;
 mod game_picker;
@@ -435,6 +437,8 @@ pub struct App {
 
 impl App {
     pub fn new(cc: &eframe::CreationContext<'_>, initial: Option<PathBuf>) -> Self {
+        #[cfg(target_os = "macos")]
+        mac_quit::ask_first(&cc.egui_ctx);
         let settings = Settings::load();
         crate::i18n::set(settings.language.as_deref());
         if crate::i18n::current().cjk && !theme::cjk_available() {

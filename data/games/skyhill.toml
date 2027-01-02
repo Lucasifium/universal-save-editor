@@ -1,6 +1,6 @@
 name = "Skyhill"
 tab = "Survivor"
-accent = [90, 110, 150]
+color = "blue"
 kind = "XML"
 markers = ["/root/character_specs/record/@free_skill_points", "/root/character/record/@max_food"]
 subtitle = "Health, food, level and skill points."

@@ -1,6 +1,6 @@
 name = "Barotrauma (single player)"
 tab = "Campaign"
-accent = [60, 150, 170]
+color = "sky"
 kind = "XML"
 markers = ["/Gamesession/SinglePlayerCampaign/Wallet/@balance", "/Gamesession/@submarine"]
 subtitle = "Money, faction reputation, crew experience, crew skills, salaries, and talent points."

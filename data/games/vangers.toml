@@ -1,6 +1,6 @@
 name = "Vangers"
 tab = "Vanger"
-accent = [170, 90, 60]
+color = "coral"
 kind = "Vangers save"
 markers = []
 subtitle = "Beebs, luck and dominance."

@@ -1,6 +1,6 @@
 name = "Call of Duty 4: Modern Warfare"
 tab = "Player"
-accent = [72, 120, 80]
+color = "leaf"
 kind = "Call of Duty 4: Modern Warfare save"
 markers = ["/Player/Health"]
 subtitle = "Health, difficulty, ammo and grenades."

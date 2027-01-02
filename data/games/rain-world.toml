@@ -1,6 +1,6 @@
 name = "Rain World"
 tab = "Campaigns"
-accent = [120, 170, 150]
+color = "jade"
 kind = "Rain World save"
 markers = ["/Campaigns/0/Slugcat"]
 subtitle = "Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked."

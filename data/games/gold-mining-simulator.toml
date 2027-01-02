@@ -1,6 +1,6 @@
 name = "Gold Mining Simulator"
 tab = "Claim"
-accent = [220, 180, 60]
+color = "brass"
 kind = "XML"
 markers = ["/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Cash/FloatValue", "/XmlData/GameObjects/GameObject/=?@Name=GameManager/Components/Component/=?@Name=GoldDigger.GameStateManager/Keys/Key/=?@Key=Gold/FloatValue"]
 subtitle = "Your cash and gold."

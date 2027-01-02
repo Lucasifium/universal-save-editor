@@ -1,6 +1,6 @@
 name = "Twisted Tower"
 tab = "Player"
-accent = [120, 80, 170]
+color = "violet"
 markers = ["/files/PlayerStats/coins", "/files/PlayerStats/gunStatistics", "/files/PlayerStats/grenadesRemaining"]
 subtitle = "Coins, snacks, grenades, health and ammo."
 place = "The Slot1.Bundle.save file from the save folder."

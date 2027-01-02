@@ -1,6 +1,6 @@
 name = "The World Ends with You (DS, emulator saves)"
 tab = "Characters"
-accent = [210, 90, 40]
+color = "coral"
 kind = "The World Ends with You save"
 markers = ["/Yen"]
 subtitle = "Yen, drop rate and each character's bonuses."

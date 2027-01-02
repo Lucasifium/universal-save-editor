@@ -1,6 +1,6 @@
 name = "Overlord"
 tab = "Overlord"
-accent = [190, 90, 40]
+color = "coral"
 kind = "Overlord save"
 markers = ["/Gold"]
 subtitle = "Gold, and how many minions you can lead at once."

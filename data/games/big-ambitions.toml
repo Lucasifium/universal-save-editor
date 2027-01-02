@@ -1,6 +1,6 @@
 name = "Big Ambitions"
 tab = "Player"
-accent = [90, 170, 120]
+color = "jade"
 kind = "Big Ambitions save"
 markers = ["/Money", "/Day", "/Happiness"]
 subtitle = "Your cash, needs, happiness and the day."

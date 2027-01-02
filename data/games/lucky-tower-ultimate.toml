@@ -1,6 +1,6 @@
 name = "Lucky Tower Ultimate"
 tab = "Village"
-accent = [230, 180, 60]
+color = "brass"
 kind = "MessagePack"
 markers = ["/CoinsBank", "/CoinsMayor", "/HubertGold"]
 subtitle = "Coins, Hubert's gold and house upgrades."

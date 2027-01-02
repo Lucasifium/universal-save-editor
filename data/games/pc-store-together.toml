@@ -1,6 +1,6 @@
 name = "PC Store Together"
 tab = "Store"
-accent = [70, 150, 190]
+color = "sky"
 markers = ["/payload/storeName", "/payload/cash", "/payload/serviceSkillMask"]
 subtitle = "Cash (kept in cents), the shop's score and the day."
 place = "shop-1.json and up from the game's StoreCareers folder."

@@ -1,6 +1,6 @@
 name = "WUCHANG: Fallen Feathers"
 tab = "Wuchang"
-accent = [150, 40, 50]
+color = "rose"
 markers = ["/playerstatu/player_number_prop/playerintprop.coin_soul", "/beibao_tool"]
 subtitle = "Red Mercury, Red Mercury Essence, and every consumable and material carried or in storage."
 place = 'maingame0.sav from %LOCALAPPDATA%\Project_Plague\Saved\<user ID>\GameSlots.'

@@ -1,6 +1,6 @@
 name = "Disney Epic Mickey: Rebrushed"
 tab = "Mickey"
-accent = [60, 110, 170]
+color = "blue"
 kind = "Disney Epic Mickey: Rebrushed save"
 markers = ["/PersistentData/PlayerData/MaxHealth"]
 subtitle = "E-tickets, health, paint, thinner, guardians and sketches."

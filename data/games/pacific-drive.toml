@@ -1,6 +1,6 @@
 name = "Pacific Drive"
 tab = "Driver"
-accent = [90, 170, 150]
+color = "teal"
 kind = "Pacific Drive save"
 markers = ["/Energy/Stable"]
 subtitle = "Anchor energy, health, fuel, car part condition, and tool durability."

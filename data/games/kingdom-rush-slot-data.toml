@@ -1,6 +1,6 @@
 name = "Kingdom Rush (slot.data)"
 tab = "Campaign"
-accent = [200, 140, 50]
+color = "brass"
 kind = ".NET BinaryFormatter (SaveGame)"
 markers = ["/towerBuilded", "/starsToSpent", "/campaignLevels/_items", "/archersUpLevel"]
 subtitle = "Stars, upgrades and the stars on each level."

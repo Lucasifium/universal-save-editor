@@ -1,6 +1,6 @@
 name = "Super Monkey Ball Banana Blitz HD (Switch)"
 tab = "Bananas"
-accent = [250, 200, 60]
+color = "brass"
 markers = ["/mainGameParam/worldParam", "/miscParam/m_isUnlockedAeon"]
 subtitle = "Bananas, open worlds and medals."
 place = "user_param from the game's save data."

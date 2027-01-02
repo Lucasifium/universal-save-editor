@@ -1,6 +1,6 @@
 name = "Ducati World"
 tab = "Career"
-accent = [200, 40, 40]
+color = "coral"
 kind = "Ducati World save"
 markers = ["/Career/Credits"]
 subtitle = "Credits."

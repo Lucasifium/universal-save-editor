@@ -1,6 +1,6 @@
 name = "Fatal Frame II: Crimson Butterfly (PlayStation 2)"
 tab = "Files"
-accent = [120, 50, 60]
+color = "rose"
 kind = "Fatal Frame II save"
 markers = ["/Notebooks/Bound Diary 1", "/Scraps/Final Letter"]
 subtitle = "The notebooks, old books, photos and maps found."

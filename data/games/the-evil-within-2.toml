@@ -1,6 +1,6 @@
 name = "The Evil Within 2"
 tab = "Player"
-accent = [150, 60, 60]
+color = "rose"
 kind = "The Evil Within 2 save"
 markers = ["/Sebastian/Green gel"]
 subtitle = "Green gel, weapon parts, crafting materials and ammo."

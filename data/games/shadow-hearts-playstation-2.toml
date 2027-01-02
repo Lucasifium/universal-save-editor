@@ -1,6 +1,6 @@
 name = "Shadow Hearts (PlayStation 2)"
 tab = "Items"
-accent = [90, 40, 70]
+color = "orchid"
 kind = "Shadow Hearts save"
 markers = ["/General/Cash", "/Items/Bandanna"]
 subtitle = "Cash, items and the souls Yuri can fuse with."

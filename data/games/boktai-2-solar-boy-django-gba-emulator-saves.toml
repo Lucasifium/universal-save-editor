@@ -1,6 +1,6 @@
 name = "Boktai 2: Solar Boy Django (GBA, emulator saves)"
 tab = "Save"
-accent = [190, 80, 50]
+color = "coral"
 kind = "Boktai 2 save"
 markers = ["/Soll"]
 subtitle = "Soll, stats and experience."

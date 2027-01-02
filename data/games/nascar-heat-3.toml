@@ -1,6 +1,6 @@
 name = "NASCAR Heat 3"
 tab = "Career"
-accent = [220, 60, 50]
+color = "coral"
 kind = "NASCAR Heat 3 save"
 markers = []
 subtitle = "Money, fans, cars and team."

@@ -1,6 +1,6 @@
 name = "Megadimension Neptunia VII"
 tab = "Party"
-accent = [150, 110, 220]
+color = "violet"
 kind = "Megadimension Neptunia VII save"
 markers = ["/Party/Credits"]
 subtitle = "Credits, and each character's level, experience, HP and SP."

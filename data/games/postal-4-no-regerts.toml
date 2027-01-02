@@ -1,6 +1,6 @@
 name = "POSTAL 4: No Regerts"
 tab = "The Dude"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Unreal Engine save (BP_P4SaveGame_C)"
 markers = ["/InventoryData", "/CurrentDay", "/HealthAmount"]
 subtitle = "Health, armor, ammo, money and items."

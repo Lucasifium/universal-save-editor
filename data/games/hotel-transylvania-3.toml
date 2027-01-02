@@ -1,6 +1,6 @@
 name = "Hotel Transylvania 3: Monsters Overboard"
 tab = "Impas"
-accent = [130, 70, 170]
+color = "violet"
 kind = "JSON"
 markers = ["/ImpaPoolTotalCount", "/spawnedImpaDictionary"]
 subtitle = "Impas, nights played, wolf pups, compass pieces and defeated bosses."

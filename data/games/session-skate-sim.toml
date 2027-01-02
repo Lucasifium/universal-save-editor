@@ -1,6 +1,5 @@
 name = "Session: Skate Sim"
 tab = "Skater"
-accent = [60, 60, 70]
 kind = "Unreal Engine save (PlayerInventorySaveGame)"
 markers = ["/PlayerInventory/CurrencyAmount", "/DIYObjectsInventory/DIYObjects"]
 subtitle = "Money, sponsor standing and park objects."

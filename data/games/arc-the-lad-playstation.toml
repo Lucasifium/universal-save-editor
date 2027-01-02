@@ -1,6 +1,6 @@
 name = "Arc the Lad (PlayStation)"
 tab = "Party"
-accent = [190, 60, 50]
+color = "coral"
 kind = "Arc the Lad save"
 markers = ["/Characters/Arc/Level", "/Items/Herb"]
 subtitle = "You can change every character's level, experience, HP, MP and stats, items and artifacts."

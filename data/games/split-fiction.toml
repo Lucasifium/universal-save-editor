@@ -1,6 +1,6 @@
 name = "Split Fiction"
 tab = "Progress"
-accent = [200, 90, 190]
+color = "orchid"
 markers = ["/EULA_Accepted", "/FurthestUnlockedChapter", "/ProfileCounter.TotalJumps"]
 subtitle = "Jumps, trick points, cats found and phone game progress."
 place = 'SaveData.Split from %LOCALAPPDATA%\SplitFiction.'

@@ -1,6 +1,6 @@
 name = "TechnoMage: Return of Eternity"
 tab = "Hero"
-accent = [120, 90, 190]
+color = "violet"
 kind = "TechnoMage save"
 markers = ["/Hero"]
 subtitle = "Attributes, gold, potions, arrows and magic cubes."

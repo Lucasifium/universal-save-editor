@@ -1,6 +1,6 @@
 name = "The Legend of Zelda: Skyward Sword HD (Switch)"
 tab = "Link"
-accent = [70, 130, 190]
+color = "blue"
 kind = "Skyward Sword HD save"
 markers = ["/Info/Slots in use"]
 subtitle = "Rupees, health, and every treasure and bug with a Max crafting materials button, for each slot."

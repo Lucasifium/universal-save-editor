@@ -1,6 +1,6 @@
 name = "Arx Fatalis"
 tab = "Hero"
-accent = [150, 90, 60]
+color = "copper"
 kind = "Arx Fatalis save"
 markers = ["/Hero/Gold", "/Attributes/Mental"]
 subtitle = "Attributes, skills, experience, gold, life, mana, and items."

@@ -1,6 +1,6 @@
 name = "Anno 1404"
 tab = "Company"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Anno 1404 save"
 markers = ["/Money/Gold"]
 subtitle = "Gold, honour and the goods on each of your islands, with or without Venice."

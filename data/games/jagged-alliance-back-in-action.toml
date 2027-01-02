@@ -1,6 +1,6 @@
 name = "Jagged Alliance: Back in Action"
 tab = "Team"
-accent = [110, 130, 70]
+color = "leaf"
 kind = "Jagged Alliance: Back in Action save"
 markers = ["/Campaign/Money", "/Everyone else"]
 subtitle = "Money, and the level, experience, attributes and skills of your team and of every other mercenary."

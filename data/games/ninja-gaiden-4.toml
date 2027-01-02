@@ -1,6 +1,6 @@
 name = "Ninja Gaiden 4"
 tab = "Ninja"
-accent = [190, 30, 50]
+color = "rose"
 kind = "Ninja Gaiden 4 save"
 markers = ["/Player/NinjaCoin"]
 subtitle = "NinjaCoin, weapon EXP and items."

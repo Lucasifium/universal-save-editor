@@ -1,6 +1,6 @@
 name = "Doom 3: BFG Edition"
 tab = "Marine"
-accent = [140, 60, 40]
+color = "coral"
 kind = "Doom 3: BFG Edition save"
 markers = ["/Ammo/BFG cells"]
 subtitle = "Armor, ammo and weapons."

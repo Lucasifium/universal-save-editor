@@ -1,6 +1,6 @@
 name = "Fire Emblem: The Sacred Stones"
 tab = "Army"
-accent = [70, 150, 110]
+color = "jade"
 kind = "Fire Emblem: The Sacred Stones save"
 markers = []
 subtitle = "Money, every unit's level and stats, weapon ranks, equipment, the convoy."

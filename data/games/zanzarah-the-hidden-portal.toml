@@ -1,6 +1,6 @@
 name = "ZanZarah: The Hidden Portal"
 tab = "Bag"
-accent = [90, 160, 80]
+color = "leaf"
 kind = "Zanzarah save"
 markers = ["/Bag/Gold", "/Fairies"]
 subtitle = "Gold, potions and orbs, and each fairy's level and experience."

@@ -1,6 +1,6 @@
 name = "Phantom Blade Zero"
 tab = "Saves"
-accent = [190, 60, 60]
+color = "coral"
 markers = ["/Slots/0/Player/Dust", "/Other"]
 subtitle = "Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves)."
 place = 'PBZSaveGame.sav from <Steam library>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam id>.'

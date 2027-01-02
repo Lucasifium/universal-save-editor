@@ -1,6 +1,6 @@
 name = "Devastation"
 tab = "Ammo"
-accent = [110, 120, 140]
+color = "blue"
 kind = "Devastation save"
 markers = ["/Ammo"]
 subtitle = "The ammo you carry."

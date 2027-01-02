@@ -1,6 +1,6 @@
 name = "Command & Conquer: Renegade"
 tab = "Player"
-accent = [200, 160, 60]
+color = "brass"
 kind = "Command & Conquer: Renegade save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor and ammo."

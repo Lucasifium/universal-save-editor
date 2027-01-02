@@ -1,6 +1,6 @@
 name = "EverSiege: Untold Ages"
 tab = "Legacy"
-accent = [190, 90, 60]
+color = "coral"
 kind = "Unreal Engine save (CampaignSaveGame)"
 markers = ["/LegacySave/EssencePureShard", "/CampaignTerritoriesSave"]
 subtitle = "Glory and shards."

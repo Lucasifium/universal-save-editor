@@ -1,6 +1,6 @@
 name = "The Grinch 2: Saving Christmas"
 tab = "Progress"
-accent = [80, 160, 70]
+color = "leaf"
 kind = "The Grinch 2 save"
 markers = []
 subtitle = "Coins given to Cindy in every slot, and the stars of every level."

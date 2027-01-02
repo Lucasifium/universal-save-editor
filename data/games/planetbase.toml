@@ -1,6 +1,6 @@
 name = "Planetbase"
 tab = "Colony"
-accent = [90, 170, 200]
+color = "sky"
 kind = "XML"
 markers = ["/save-game/colony/extra-prestige", "/save-game/characters"]
 subtitle = "Coins, prestige, landing permissions, colonist needs, and bot condition."

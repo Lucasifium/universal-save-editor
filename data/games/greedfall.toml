@@ -1,6 +1,6 @@
 name = "GreedFall"
 tab = "De Sardet"
-accent = [190, 150, 80]
+color = "brass"
 kind = "GreedFall save"
 markers = ["/Party/Gold", "/Player/Experience"]
 subtitle = "Gold, experience, attributes, skill points, and items."

@@ -1,6 +1,6 @@
 name = "Doom II"
 tab = "Marine"
-accent = [150, 50, 40]
+color = "coral"
 kind = "Doom save"
 markers = ["/Marine/Health"]
 subtitle = "Health, armor, ammo, weapons and keys."

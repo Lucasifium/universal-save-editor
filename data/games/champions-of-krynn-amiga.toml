@@ -1,6 +1,6 @@
 name = "Champions of Krynn (Amiga)"
 tab = "Character"
-accent = [160, 60, 50]
+color = "coral"
 kind = "Champions of Krynn character"
 markers = []
 subtitle = "You can change the experience, Hit Points, abilities and money."

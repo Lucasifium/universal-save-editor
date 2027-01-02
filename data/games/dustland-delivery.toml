@@ -1,6 +1,6 @@
 name = "Dustland Delivery"
 tab = "Truck"
-accent = [200, 150, 70]
+color = "brass"
 markers = ["/0/Key", "/0/Value/0/AllMapDatas", "/0/Value/3/Money"]
 subtitle = "Your money."
 place = "*.json from the game's save folder."

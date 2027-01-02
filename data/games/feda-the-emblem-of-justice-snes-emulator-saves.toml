@@ -1,6 +1,6 @@
 name = "FEDA: The Emblem of Justice (SNES, emulator saves)"
 tab = "Characters"
-accent = [60, 110, 160]
+color = "blue"
 kind = "FEDA save"
 markers = ["/Characters/Brian/Experience"]
 subtitle = "The experience of each character, with their level, HP and MP."

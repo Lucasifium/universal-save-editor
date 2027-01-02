@@ -1,6 +1,6 @@
 name = "Golden Light"
 tab = "Gut"
-accent = [210, 80, 90]
+color = "rose"
 kind = ".NET BinaryFormatter (SavingData)"
 markers = ["/playersGold", "/lobotomizersAmount"]
 subtitle = "Gold, golden keys, heart containers, new game plus, kills, and deaths."

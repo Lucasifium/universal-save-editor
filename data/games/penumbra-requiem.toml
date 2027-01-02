@@ -1,6 +1,6 @@
 name = "Penumbra: Requiem"
 tab = "Player"
-accent = [120, 95, 110]
+color = "orchid"
 kind = "Penumbra: Requiem save"
 markers = ["/Philip/Health"]
 subtitle = "Health, flashlight battery and how many of each supply you carry."

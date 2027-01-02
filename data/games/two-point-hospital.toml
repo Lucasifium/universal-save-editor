@@ -1,6 +1,6 @@
 name = "Two Point Hospital"
 tab = "Hospital"
-accent = [60, 170, 200]
+color = "sky"
 kind = "Two Point Hospital level"
 markers = ["/Balance", "/Staff"]
 subtitle = "Money, loans, and every staff member's rank, experience, salary, energy and happiness."

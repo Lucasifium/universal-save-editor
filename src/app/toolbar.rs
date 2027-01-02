@@ -430,7 +430,8 @@ impl App {
             }
             // A narrower window has this only in the Help menu.
             if self.tab == Tab::Game && self.doc.as_ref().is_some_and(|d| d.game.is_some()) && ui.ctx().screen_rect().width() >= FOLD_W {
-                let text = theme::caption(tr(help::EDITOR_WRONG)).weak();
+                // Small letters need more than the weak text colour to stand out.
+                let text = theme::caption(tr(help::EDITOR_WRONG)).color(theme::dim(ui));
                 if widgets::named(ui.add(widgets::small(text).frame(false)), egui::WidgetType::Link, tr(help::EDITOR_WRONG)).on_hover_text(tr(help::EDITOR_WRONG_HINT)).clicked() {
                     self.report_editor(ui.ctx());
                 }
@@ -539,7 +540,9 @@ fn cut_middle(text: &str, room: f32, width: impl Fn(&str) -> f32) -> String {
 /// `ui.add_enabled` for a button Tab has to get past: egui drops the focus on a disabled control
 /// that could take it, and Tab then starts over at the first menu.
 fn add_if(ui: &mut egui::Ui, enabled: bool, button: egui::Button) -> egui::Response {
-    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()) })
+    // On the usual fill of a disabled button the faded text is too faint in the light theme.
+    let off = ui.visuals().panel_fill;
+    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()).fill(off) })
 }
 
 /// The width of a button showing `glyph` and `text` (either can be empty).

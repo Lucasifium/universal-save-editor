@@ -1,6 +1,6 @@
 name = "Papa's restaurant games"
 tab = "Restaurant"
-accent = [200, 70, 60]
+color = "coral"
 kind = "AMF3 object"
 markers = ["/gameSKU", "/tips", "/rank"]
 subtitle = "Tips, tickets, rank and day in each restaurant."

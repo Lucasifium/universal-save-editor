@@ -1,6 +1,6 @@
 name = "Sword of the Stars: The Pit"
 tab = "Character"
-accent = [110, 150, 190]
+color = "blue"
 kind = "Sword of the Stars: The Pit save"
 markers = ["/Attributes/Might"]
 subtitle = "Attributes, skills, health, psi points, food and points to spend."

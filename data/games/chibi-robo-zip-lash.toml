@@ -1,6 +1,6 @@
 name = "Chibi-Robo! Zip Lash (3DS)"
 tab = "Progress"
-accent = [60, 150, 190]
+color = "sky"
 kind = "Chibi-Robo! Zip Lash save"
 markers = ["/General/House watts"]
 subtitle = "Money, House watts and the open levels."

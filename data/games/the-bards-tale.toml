@@ -1,6 +1,6 @@
 name = "The Bard's Tale"
 tab = "Bard"
-accent = [90, 140, 80]
+color = "leaf"
 kind = "The Bard's Tale save"
 markers = ["/Silver"]
 subtitle = "Silver, experience, health and mana."

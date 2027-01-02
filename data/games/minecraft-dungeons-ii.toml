@@ -1,6 +1,6 @@
 name = "Minecraft Dungeons II"
 tab = "Hero"
-accent = [90, 170, 80]
+color = "leaf"
 markers = ["/SerializeMeta/HardFormat", "/CharacterSaveV1/Inventory/Entries", "/CharacterSaveV1/Ability/Attributes"]
 subtitle = "Emeralds, level, merchants, equipment, rarity, power, and enchantments."
 place = 'A Character .sav file from AppData\Local\Dungeons2\Saved\SaveGames.'

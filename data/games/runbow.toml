@@ -1,6 +1,6 @@
 name = "Runbow"
 tab = "Adventure"
-accent = [240, 80, 120]
+color = "rose"
 kind = ".NET BinaryFormatter (SaveManager+SaveFile)"
 markers = ["/challengeMedals", "/challengeSpaceMedals", "/saturaUnlocked"]
 subtitle = "The medals of the adventure and of the space adventure."

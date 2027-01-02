@@ -1,6 +1,6 @@
 name = "Wonderland Adventures"
 tab = "Player"
-accent = [240, 170, 50]
+color = "brass"
 kind = "Wonderland Adventures save"
 markers = ["/Player/Bag size"]
 subtitle = "Coins, stars, score and the size of the bag."

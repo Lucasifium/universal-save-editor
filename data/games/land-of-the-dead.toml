@@ -1,6 +1,6 @@
 name = "Land of the Dead: Road to Fiddler's Green"
 tab = "Player"
-accent = [90, 100, 80]
+color = "leaf"
 kind = "Land of the Dead: Road to Fiddler's Green save"
 markers = ["/Save/Level"]
 subtitle = "Ammo."

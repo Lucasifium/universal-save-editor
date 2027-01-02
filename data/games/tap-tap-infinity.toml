@@ -1,6 +1,6 @@
 name = "Tap Tap Infinity"
 tab = "Progress"
-accent = [230, 150, 50]
+color = "copper"
 markers = ["/HighestClearedLevel", "/ActiveInfinityTokens", "/Guardians"]
 subtitle = "Gold, tokens, gems, heroes, guardians and spells."
 place = "The save you export in the options, as a text file."

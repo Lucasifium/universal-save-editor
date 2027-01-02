@@ -1,6 +1,6 @@
 name = "Trepang2"
 tab = "Loadout"
-accent = [210, 40, 40]
+color = "coral"
 kind = "Unreal Engine save (UnlocksSaveObject_C)"
 markers = ["/SavedPlayerPersistentInventory/bShouldReplacePlayerInventory", "/UnlockedIntelFiles"]
 subtitle = "Armor, ammo, grenades and dual wielding."

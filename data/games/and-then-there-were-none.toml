@@ -1,6 +1,6 @@
 name = "And Then There Were None"
 tab = "Story"
-accent = [110, 80, 60]
+color = "copper"
 kind = "And Then There Were None save"
 markers = ["/Entries"]
 subtitle = "The state of the story under the names the game itself uses."

@@ -1,6 +1,6 @@
 name = "Knights of Braveland"
 tab = "Camp"
-accent = [80, 130, 210]
+color = "blue"
 markers = ["/fame", "/crystal", "/startingBonus", "/heroes"]
 subtitle = "Fame, crystals, the gear levels of every hero and the starting bonuses."
 place = 'game_data.json from AppData\LocalLow\Tortuga Team\Knights.'

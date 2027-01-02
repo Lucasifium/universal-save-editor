@@ -1,6 +1,6 @@
 name = "Kings of Lorn: The Fall of Ebris"
 tab = "Warrior"
-accent = [120, 110, 150]
+color = "violet"
 kind = "Unreal Engine save (lorn_save_C)"
 markers = ["/Lives", "/max_energy", "/collectables"]
 subtitle = "Lives, health, energy, arrows and bolts."

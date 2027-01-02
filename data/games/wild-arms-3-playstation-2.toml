@@ -1,6 +1,6 @@
 name = "Wild Arms 3 (PlayStation 2)"
 tab = "Party"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Wild Arms 3 save"
 markers = ["/General/Gella", "/Characters"]
 subtitle = "Money, and the HP and experience of every character."

@@ -1,6 +1,6 @@
 name = "Pokémon Gamma Emerald"
 tab = "Trainer"
-accent = [60, 160, 110]
+color = "jade"
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/pokeDollars", "/PartyPokemonInfo", "/BirchNoteFound"]
 subtitle = "Your money."

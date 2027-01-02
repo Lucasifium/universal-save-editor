@@ -1,6 +1,6 @@
 name = "SILENT HILL f"
 tab = "Hinako"
-accent = [170, 50, 50]
+color = "coral"
 kind = "SILENT HILL f save"
 markers = ["/Hinako"]
 subtitle = "Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings."

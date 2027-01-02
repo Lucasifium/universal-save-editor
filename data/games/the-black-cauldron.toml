@@ -1,6 +1,6 @@
 name = "The Black Cauldron"
 tab = "Taran"
-accent = [110, 90, 60]
+color = "brass"
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=BC"]
 subtitle = "Score and everything Taran carries."

@@ -1,6 +1,6 @@
 name = "Prison Simulator"
 tab = "Guard"
-accent = [200, 120, 40]
+color = "copper"
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/prisonMoney", "/playerMoney", "/PrisonName"]
 subtitle = "Money, skill points and what you carry."

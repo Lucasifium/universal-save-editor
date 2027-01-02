@@ -1,6 +1,6 @@
 name = "Rhapsody: A Musical Adventure (DS, emulator saves)"
 tab = "Characters"
-accent = [220, 100, 140]
+color = "rose"
 kind = "Rhapsody: A Musical Adventure DS save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money, and Cornet's level, experience, HP and SP."

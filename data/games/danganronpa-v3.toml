@@ -1,6 +1,6 @@
 name = "Danganronpa V3: Killing Harmony"
 tab = "Student"
-accent = [70, 190, 200]
+color = "teal"
 kind = "Danganronpa V3: Killing Harmony save"
 markers = ["/Monocoins"]
 subtitle = "Monocoins, casino coins and level."

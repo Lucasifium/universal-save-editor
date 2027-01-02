@@ -1,6 +1,6 @@
 name = "Bomb Rush Cyberfunk"
 tab = "Crew"
-accent = [240, 90, 160]
+color = "orchid"
 kind = "Bomb Rush Cyberfunk save"
 markers = ["/Reputation"]
 subtitle = "Reputation in each area, unlocked characters and locked abilities."

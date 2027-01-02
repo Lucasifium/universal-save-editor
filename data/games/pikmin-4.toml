@@ -1,6 +1,6 @@
 name = "Pikmin 4 (Switch)"
 tab = "Pack"
-accent = [90, 170, 70]
+color = "leaf"
 kind = "Unreal Engine save (CarrotSaveGame_Story)"
 markers = ["/Bag", "/PiecesNum/1", "/StorySummary"]
 subtitle = "Raw material, Pup Drive and everything in the pack."

@@ -1,6 +1,6 @@
 name = "Delta Force: Black Hawk Down"
 tab = "Missions"
-accent = [160, 120, 60]
+color = "brass"
 kind = "Delta Force: Black Hawk Down save"
 markers = ["/Missions"]
 subtitle = "The missions each player has finished."

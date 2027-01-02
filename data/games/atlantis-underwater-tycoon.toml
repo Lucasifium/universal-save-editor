@@ -1,6 +1,6 @@
 name = "Atlantis Underwater Tycoon"
 tab = "Character"
-accent = [40, 130, 170]
+color = "sky"
 kind = "Atlantis Underwater Tycoon character"
 markers = ["/Skill points"]
 subtitle = "Skill points."

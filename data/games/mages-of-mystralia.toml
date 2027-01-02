@@ -1,6 +1,6 @@
 name = "Mages of Mystralia"
 tab = "Hero"
-accent = [120, 90, 200]
+color = "violet"
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/healthUpgradeIndex", "/manaUpgradeIndex", "/unlockedBossSouls", "/purpleLoot"]
 subtitle = "Health and loot."

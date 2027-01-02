@@ -1,6 +1,6 @@
 name = "Kingdom Come: Deliverance"
 tab = "Henry"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Kingdom Come: Deliverance save"
 markers = ["/Skills"]
 subtitle = "Skill experience."

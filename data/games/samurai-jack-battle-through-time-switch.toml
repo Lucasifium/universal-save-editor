@@ -1,6 +1,5 @@
 name = "Samurai Jack: Battle Through Time (Switch)"
 tab = "Jack"
-accent = [70, 70, 80]
 kind = "Unreal Engine save (SJ_SaveGameReal)"
 markers = ["/SaveData/GameDataArray/0/PlayerData/BushidoPoint"]
 subtitle = "Money, skill points, health and energy of the first save slot."

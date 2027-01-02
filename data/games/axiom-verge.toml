@@ -1,6 +1,6 @@
 name = "Axiom Verge"
 tab = "Trace"
-accent = [90, 190, 200]
+color = "teal"
 kind = "XML"
 markers = ["/THSaveData/mPlayerName", "/THSaveData/mNumDeaths"]
 subtitle = "Deaths, screens explored, red goo and bricks destroyed."

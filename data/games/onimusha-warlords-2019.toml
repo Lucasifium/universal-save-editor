@@ -1,6 +1,6 @@
 name = "Onimusha: Warlords (2019)"
 tab = "Samanosuke"
-accent = [130, 50, 50]
+color = "rose"
 kind = "Onimusha: Warlords (2019) save"
 markers = ["/Info/Slots in use"]
 subtitle = "Enhancement points and items."

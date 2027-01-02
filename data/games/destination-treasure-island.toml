@@ -1,6 +1,6 @@
 name = "Destination: Treasure Island"
 tab = "Story"
-accent = [60, 140, 150]
+color = "sky"
 kind = "Destination: Treasure Island save"
 markers = ["/Days counted"]
 subtitle = "The state of puzzles and items under the names the game uses, in French."

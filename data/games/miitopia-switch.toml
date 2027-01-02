@@ -1,6 +1,6 @@
 name = "Miitopia (Switch)"
 tab = "Party"
-accent = [230, 150, 50]
+color = "copper"
 kind = "Miitopia save"
 markers = ["/General/HP Bananas", "/Miis"]
 subtitle = "Gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts."

@@ -1,6 +1,6 @@
 name = "Tony Hawk's Underground 2"
 tab = "Skaters"
-accent = [60, 130, 190]
+color = "blue"
 kind = "Tony Hawk's Underground 2 save"
 markers = []
 subtitle = "The ten stats of every skater, hidden and made ones included."

@@ -1,6 +1,6 @@
 name = "Marsupilami 2: Salsa Palombia"
 tab = "Levels"
-accent = [240, 190, 40]
+color = "brass"
 kind = "Unreal Engine save (S_SaveSlot)"
 markers = ["/SaveData/WorldProgressionData/LevelsProgression/WorldFlow.Levels.W1.Tuto/DojoCompletion"]
 subtitle = "Fruit and completed levels."

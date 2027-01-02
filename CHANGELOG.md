@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.3.0
+
+> Same icons on every system, a toolbar that fits small windows, a High contrast theme, touch-friendly sizes for Android, and clearer messages and backups
+
 - Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one. Exported backups keep this.
 - The Save manager lists the original save (the .bak file) along with the other backups.
 - Times are shown in your computer's time zone.
@@ -23,6 +27,7 @@
 - A save packed with a game's own compression library, such as one from Atomic Heart or Palworld, no longer opens as raw bytes when that library isn't found. The editor says which file is missing and where your games keep it, and lets you choose it. Final Fantasy XVI saves without the game, and Animal Crossing: New Horizons saves without their header file, work the same way.
 - The buttons have the same icons on Windows, Linux, macOS, Android and in the browser. Before, only Windows had them.
 - The toolbar stays on one line in a small window: Save manager and Close save move into a menu, and a long file name is shortened in the middle.
+- The top of a game's editor now uses one of 12 clear colours, as a thin line and the title. Before, there were over a thousand, and the browns and olives looked muddy.
 - New High contrast theme, in Preferences and the View menu.
 - "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
 - The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
@@ -30,7 +35,10 @@
 - On a phone the tabs of a dedicated editor are one line that slides sideways and the find box opens from a button, so the values start near the top.
 - The tabs of a dedicated editor stay on one line. Those that don't fit are under "More tabs", with a dot when one of them has changes.
 - In a narrow window the limit of a number is shown under its box. It used to be left out.
+- Fixed: Cmd+Q on a Mac quit without asking about unsaved changes.
 - Fixed: the Tab key could not get past the Save button while there was nothing to save.
+- Fixed: in a small window some tables and long lists were cut off at the right edge, with a scroll bar over their last row. They now fit.
+- The dimmed Save, Undo and Redo buttons and the small line at the bottom are easier to read.
 
 ## 1.2.2
 

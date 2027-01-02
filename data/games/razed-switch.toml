@@ -1,6 +1,6 @@
 name = "Razed (Switch)"
 tab = "Runner"
-accent = [230, 80, 60]
+color = "coral"
 kind = "BSON"
 markers = ["/foundJumpUnlock", "/worldStates"]
 subtitle = "Abilities, totals and finished levels."

@@ -1,6 +1,6 @@
 name = "ReStory: Chill Electronics Repairs"
 tab = "Shop"
-accent = [90, 160, 170]
+color = "sky"
 markers = ["/GameplayState/CommonContainer/Wallet/Restory.Gameplay.Inventory.Wallet/MoneyInWallet"]
 subtitle = "The money in your wallet."
 place = "Story.slot save from the save folder of ReStory."

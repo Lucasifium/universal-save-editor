@@ -1,6 +1,6 @@
 name = "Star Wars Jedi Knight: Dark Forces II"
 tab = "Kyle"
-accent = [70, 120, 190]
+color = "blue"
 kind = "Jedi Knight save"
 markers = ["/Supplies/Shields"]
 subtitle = "Shields, ammo, weapons and Force powers."

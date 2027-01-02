@@ -1,6 +1,6 @@
 name = "ABZÛ"
 tab = "Collectibles"
-accent = [40, 150, 200]
+color = "sky"
 kind = "Unreal Engine save (AbzuSaveGame)"
 markers = ["/DataPermanent/Seashells", "/DataPermanent/MeditationPoints", "/DataPermanent/Craters"]
 subtitle = "The 19 shells, 12 meditation statues and 20 hidden pools (none or all), and whether the game is finished."

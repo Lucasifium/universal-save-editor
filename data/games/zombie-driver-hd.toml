@@ -1,6 +1,6 @@
 name = "Zombie Driver HD"
 tab = "Driver"
-accent = [170, 50, 40]
+color = "coral"
 kind = "XML"
 markers = ["/story/campaign/money/@value", "/story/singleMission/money/@value", "/story/campaign/upgrades"]
 subtitle = "Money, the next mission, and the weapon and car upgrades."

@@ -1,6 +1,6 @@
 name = "The Ascent"
 tab = "Characters"
-accent = [200, 70, 120]
+color = "rose"
 kind = "The Ascent save"
 markers = ["/Characters"]
 subtitle = "Credits, skill points, upgrade components and skills of every character."

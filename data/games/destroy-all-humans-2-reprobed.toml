@@ -1,6 +1,6 @@
 name = "Destroy All Humans! 2 - Reprobed"
 tab = "Crypto"
-accent = [150, 90, 200]
+color = "violet"
 kind = "Unreal Engine save (BFGSaveGame)"
 markers = ["/m_playerData/m_stateData/m_iDNA", "/m_playerData/m_stateData/m_iFuronTechCellsAmount"]
 subtitle = "DNA and FuroTech Cells."

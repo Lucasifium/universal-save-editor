@@ -1,6 +1,6 @@
 name = "Cryptark"
 tab = "Campaign"
-accent = [40, 130, 110]
+color = "teal"
 kind = "XML"
 markers = ["/Campaign/Money", "/Campaign/ResupplyCosts", "/Campaign/MothershipBeat"]
 subtitle = "Money, wave, total revenue, kills and deaths."

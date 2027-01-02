@@ -1,6 +1,6 @@
 name = "Batman: The Telltale Series"
 tab = "Bruce"
-accent = [90, 110, 150]
+color = "blue"
 kind = "Batman: The Telltale Series save"
 markers = ["/Story/Values listed"]
 subtitle = "What happened in each episode, yes or no."

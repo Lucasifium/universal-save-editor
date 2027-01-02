@@ -1,6 +1,6 @@
 name = "City Car Driving 2.0"
 tab = "Economy"
-accent = [60, 140, 90]
+color = "jade"
 kind = "City Car Driving 2.0 save"
 markers = ["/Economy/Money"]
 subtitle = "Money, and unlimited money on or off."

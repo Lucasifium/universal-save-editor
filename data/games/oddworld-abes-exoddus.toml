@@ -1,6 +1,6 @@
 name = "Oddworld: Abe's Exoddus"
 tab = "Mudokons"
-accent = [120, 92, 60]
+color = "copper"
 kind = "Oddworld: Abe's Exoddus save"
 markers = ["/Mudokons/Rescued"]
 subtitle = "Rescued Mudokons."

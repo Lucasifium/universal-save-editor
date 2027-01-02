@@ -1,6 +1,6 @@
 name = "Far Cry 2"
 tab = "Player"
-accent = [170, 110, 40]
+color = "copper"
 kind = "Far Cry 2 save"
 markers = ["/Player/Diamonds"]
 subtitle = "Diamonds, with your kills by weapon."

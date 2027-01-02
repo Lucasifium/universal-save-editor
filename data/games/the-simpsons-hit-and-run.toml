@@ -1,6 +1,6 @@
 name = "The Simpsons: Hit & Run"
 tab = "Springfield"
-accent = [230, 190, 40]
+color = "brass"
 kind = "The Simpsons: Hit & Run save"
 markers = ["/Progress/Coins"]
 subtitle = "Tick collector cards and outfits."

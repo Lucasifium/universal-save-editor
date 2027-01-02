@@ -1,6 +1,6 @@
 name = "The Vagrant"
 tab = "Vivian"
-accent = [180, 60, 70]
+color = "rose"
 kind = "Unreal Engine save (TheVagrantSaveGame_C)"
 markers = ["/Gold", "/Mana", "/PlayerBaseStateValue"]
 subtitle = "Gold, mana, health, magic, base attack and totals."

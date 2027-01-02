@@ -1,6 +1,6 @@
 name = "Jagged Alliance: Crossfire"
 tab = "Team"
-accent = [180, 120, 60]
+color = "copper"
 kind = "Jagged Alliance: Crossfire save"
 markers = ["/Campaign/Money", "/Everyone else"]
 subtitle = "Money, and the level, experience, attributes and skills of your team and of every other mercenary."

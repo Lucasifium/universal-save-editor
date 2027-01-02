@@ -1,6 +1,6 @@
 name = "Spyro the Dragon"
 tab = "Spyro"
-accent = [150, 80, 200]
+color = "violet"
 kind = "Spyro the Dragon save"
 markers = []
 subtitle = "The gems, freed dragons and dragon eggs of every level."

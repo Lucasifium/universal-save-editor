@@ -1,6 +1,6 @@
 name = "Custom Robo Arena (DS, emulator saves)"
 tab = "General"
-accent = [220, 90, 50]
+color = "coral"
 kind = "Custom Robo Arena save"
 markers = []
 subtitle = "Money and stars."

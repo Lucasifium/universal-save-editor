@@ -1,6 +1,5 @@
 name = "Silent Hill 2 (2001)"
 tab = "Items"
-accent = [120, 120, 110]
 kind = "Silent Hill 2 (2001) save"
 markers = ["/Items/Health drinks"]
 subtitle = "Health, items and ammo."

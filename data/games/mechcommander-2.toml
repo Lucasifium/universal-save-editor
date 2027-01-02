@@ -1,6 +1,6 @@
 name = "MechCommander 2"
 tab = "Company"
-accent = [90, 130, 110]
+color = "jade"
 kind = "MechCommander 2 save"
 markers = ["/Company/C-Bills", "/Pilots"]
 subtitle = "C-Bills, and each pilot's rank, gunnery, piloting and kills."

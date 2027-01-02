@@ -1,6 +1,6 @@
 name = "Berkley Bass Tournament Tycoon"
 tab = "Character"
-accent = [80, 140, 90]
+color = "leaf"
 kind = "Berkley Bass Tournament Tycoon character"
 markers = ["/Skill points"]
 subtitle = "Skill points."

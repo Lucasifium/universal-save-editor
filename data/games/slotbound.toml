@@ -1,6 +1,6 @@
 name = "Slotbound"
 tab = "Progress"
-accent = [200, 140, 50]
+color = "brass"
 kind = "Lua table"
 markers = ["/originite", "/upgrades", "/endless"]
 subtitle = "Originite and runs played."

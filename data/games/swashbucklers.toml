@@ -1,6 +1,6 @@
 name = "Swashbucklers: Blue vs. Grey"
 tab = "Ship's captain"
-accent = [80, 110, 180]
+color = "blue"
 kind = "Swashbucklers: Blue vs. Grey save"
 markers = ["/Money"]
 subtitle = "Money, skill points, level-ups and totals."

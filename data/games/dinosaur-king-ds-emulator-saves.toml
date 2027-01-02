@@ -1,6 +1,6 @@
 name = "Dinosaur King (DS, emulator saves)"
 tab = "General"
-accent = [220, 120, 40]
+color = "copper"
 kind = "Dinosaur King save"
 markers = []
 subtitle = "Money."

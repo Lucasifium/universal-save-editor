@@ -1,6 +1,6 @@
 name = "Pride FC: Fighting Championships (PlayStation 2)"
 tab = "Fighter"
-accent = [140, 60, 40]
+color = "coral"
 kind = "Pride FC fighter save"
 markers = ["/Skills/Stand punch"]
 subtitle = "The six skills of a created fighter."

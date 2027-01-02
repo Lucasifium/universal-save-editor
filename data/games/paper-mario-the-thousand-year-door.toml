@@ -1,6 +1,6 @@
 name = "Paper Mario: The Thousand-Year Door"
 tab = "Mario"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Paper Mario: The Thousand-Year Door save"
 markers = ["/Info/Slots in use"]
 subtitle = "Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power."

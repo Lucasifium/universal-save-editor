@@ -1,6 +1,6 @@
 name = "SIGNALIS"
 tab = "SIGNALIS"
-accent = [190, 40, 40]
+color = "coral"
 kind = "SIGNALIS save"
 markers = ["/Elster/Health"]
 subtitle = "Health, supplies and ammunition, and the rounds in each weapon."

@@ -1,6 +1,6 @@
 name = "Armored Core 2: Another Age (PlayStation 2)"
 tab = "Raven"
-accent = [100, 90, 120]
+color = "violet"
 kind = "Armored Core 2: Another Age save"
 markers = ["/General/Credits", "/System info/Sorties"]
 subtitle = "Credits and sorties."

@@ -1,6 +1,6 @@
 name = "Banishers: Ghosts of New Eden"
 tab = "Red and Antea"
-accent = [120, 170, 200]
+color = "sky"
 kind = "Unreal Engine save (NWDGameSaveData)"
 markers = ["/Equipment/Inventory/Currency_Gold", "/MetaDataArchive/AsBin"]
 subtitle = "Gold, witch coins, experience, skill points and materials."

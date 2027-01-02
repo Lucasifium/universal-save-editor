@@ -1,6 +1,6 @@
 name = "A Dance of Fire and Ice"
 tab = "Player"
-accent = [220, 70, 70]
+color = "coral"
 markers = ["/dlcStoryProgress", "/useAsynchronousInput", "/globalVolume"]
 subtitle = "Tries for the first worlds."
 place = "data.sav from the User folder inside the game's install folder."

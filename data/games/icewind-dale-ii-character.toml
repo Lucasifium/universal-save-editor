@@ -1,6 +1,6 @@
 name = "Icewind Dale II (character)"
 tab = "Party"
-accent = [120, 150, 190]
+color = "blue"
 kind = "Icewind Dale II character"
 markers = ["/Characters"]
 subtitle = "Class, experience, HP, skill points, ability scores, and skills."

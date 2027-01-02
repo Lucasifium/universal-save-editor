@@ -1,6 +1,6 @@
 name = "Weird West"
 tab = "Hero"
-accent = [170, 80, 50]
+color = "coral"
 kind = "Weird West save"
 markers = ["/Hero/Money"]
 subtitle = "Money, relics, ammo and supplies."

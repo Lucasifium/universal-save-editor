@@ -1,6 +1,6 @@
 name = "Penumbra: Black Plague"
 tab = "Player"
-accent = [70, 105, 90]
+color = "jade"
 kind = "Penumbra: Black Plague save"
 markers = ["/Philip/Health"]
 subtitle = "Health, flashlight battery and how many of each supply you carry."

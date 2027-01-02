@@ -1,6 +1,6 @@
 name = "Might and Magic III: Isles of Terra (Amiga)"
 tab = "Party"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Might and Magic III (Amiga) save"
 markers = []
 subtitle = "You can change the party's gold, gems and food, and each character's level, experience, points and attributes."

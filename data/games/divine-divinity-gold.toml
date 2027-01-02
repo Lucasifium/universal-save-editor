@@ -1,6 +1,6 @@
 name = "Divine Divinity (gold)"
 tab = "Gold"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Divine Divinity inventory"
 markers = ["/Inventory/Gold"]
 subtitle = "The gold your hero carries, up to 65,535."

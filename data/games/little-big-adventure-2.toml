@@ -1,6 +1,6 @@
 name = "Little Big Adventure 2"
 tab = "Twinsen"
-accent = [70, 130, 190]
+color = "blue"
 kind = "Little Big Adventure 2 save"
 markers = ["/Twinsen/Kashes", "/Twinsen/Clovers"]
 subtitle = "Kashes, zlitos, health, magic and clovers."

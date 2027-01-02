@@ -1,6 +1,6 @@
 name = "MotoGP 20 (career)"
 tab = "Career"
-accent = [200, 40, 60]
+color = "rose"
 kind = "Unreal Engine save (SaveCareer_BP_C)"
 markers = ["/MCareer/EconomicDepartment/CurrentCredits", "/MCareer/PlayerTeam/ResearchDepartment"]
 subtitle = "Credits, reputation and development points."

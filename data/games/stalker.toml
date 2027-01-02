@@ -1,6 +1,6 @@
 name = "S.T.A.L.K.E.R."
 tab = "Stalker"
-accent = [150, 140, 70]
+color = "brass"
 kind = "S.T.A.L.K.E.R. save"
 markers = ["/Actor/Money", "/Actor/Game"]
 subtitle = "Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are."

@@ -1,6 +1,6 @@
 name = "The Walking Dead: Season Two"
 tab = "Clementine"
-accent = [140, 60, 50]
+color = "coral"
 kind = "The Walking Dead: Season Two save"
 markers = ["/Story/Values listed"]
 subtitle = "What happened in each episode, yes or no, and the items carried."

@@ -6,7 +6,7 @@ use super::super::{Section, Spec};
 pub(super) const LUIGI: Spec = Spec {
     name: "Luigi's Mansion",
     tab: "Luigi",
-    accent: (60, 170, 90),
+    color: "leaf",
     kind: Some(crate::fmt::luigi::KIND),
     markers: &[],
     subtitle: tx("Health, money, treasures, medals, items, boos, portrait ghosts, and rooms."),

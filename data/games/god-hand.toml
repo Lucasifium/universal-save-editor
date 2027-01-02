@@ -1,6 +1,6 @@
 name = "God Hand (PlayStation 2)"
 tab = "Gene"
-accent = [200, 120, 50]
+color = "copper"
 kind = "God Hand save"
 markers = []
 subtitle = "Gold, casino chips and health."

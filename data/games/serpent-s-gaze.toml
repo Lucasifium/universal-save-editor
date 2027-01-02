@@ -1,6 +1,6 @@
 name = "Serpent's Gaze"
 tab = "Progress"
-accent = [150, 70, 170]
+color = "violet"
 kind = "Serpent's Gaze save"
 markers = ["/Aspects"]
 subtitle = "Runs, aspects, weapons, seeds, blessings, relics and boss kills."

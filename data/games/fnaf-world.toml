@@ -1,6 +1,6 @@
 name = "FNaF World"
 tab = "Party"
-accent = [200, 140, 40]
+color = "brass"
 kind = "INI / config"
 markers = ["/fnafw/1have", "/fnafw/tokens"]
 subtitle = "Faz Tokens and the level of every character."

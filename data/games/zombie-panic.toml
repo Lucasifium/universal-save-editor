@@ -1,6 +1,6 @@
 name = "Zombie Panic in Wonderland DX"
 tab = "Story run"
-accent = [230, 110, 160]
+color = "orchid"
 kind = ".NET BinaryFormatter (DataToSave)"
 markers = ["/m_matchGameSaveData_/m_lives", "/m_characterSuitsState_"]
 subtitle = "Lives, credits and ammo of the story run in progress."

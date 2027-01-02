@@ -1,6 +1,6 @@
 name = "Shenmue II"
 tab = "Ryo"
-accent = [180, 60, 50]
+color = "coral"
 kind = "Shenmue II save"
 markers = ["/Ryo/Money"]
 subtitle = "Money, tokens, moves and capsule toys."

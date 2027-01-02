@@ -1,6 +1,6 @@
 name = "Omikron: The Nomad Soul"
 tab = "Saves"
-accent = [50, 90, 150]
+color = "blue"
 kind = "Omikron: The Nomad Soul save"
 markers = ["/Omikron/Saved games"]
 subtitle = "Seteks, magic rings and character attributes."

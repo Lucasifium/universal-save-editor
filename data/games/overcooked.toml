@@ -1,6 +1,6 @@
 name = "Overcooked"
 tab = "Levels"
-accent = [240, 150, 50]
+color = "copper"
 kind = "XML"
 markers = ["/GameProgressData/Levels/LevelProgress", "/GameProgressData/LastLevelEntered"]
 subtitle = "The score, stars and state of every level."

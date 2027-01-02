@@ -5,7 +5,7 @@ use crate::i18n::tx;
 pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
     name: "Ghost of Tsushima",
     tab: "Jin Sakai",
-    accent: (190, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::ghost_tsushima::KIND),
     markers: &["/Resources/Bamboo"],
     subtitle: tx("Supplies, flowers, Ghost Flowers, crafting materials and technique points to spend."),
@@ -40,7 +40,7 @@ pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
 pub(super) const DISHONORED2: Spec = Spec {
     name: "Dishonored 2",
     tab: "Bonecharms",
-    accent: (150, 110, 70),
+    color: "copper",
     kind: Some(crate::fmt::dishonored2::KIND),
     markers: &["/Crafting/Raw Whalebone"],
     subtitle: tx("Raw Whalebone, runes and ammo."),
@@ -67,7 +67,7 @@ pub(super) const DISHONORED2: Spec = Spec {
 pub(super) const DEATHLOOP: Spec = Spec {
     name: "Deathloop",
     tab: "Colt",
-    accent: (232, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/save/commonState/TimeEssence/m_currency", "/save/commonState/Progression/m_day"],
     subtitle: tx("Residuum, stress level, day, location, and story progress."),
@@ -111,7 +111,7 @@ pub(super) const DEATHLOOP: Spec = Spec {
 pub(super) const DISHONORED1: Spec = Spec {
     name: "Dishonored",
     tab: "Corvo",
-    accent: (150, 130, 90),
+    color: "brass",
     kind: Some(crate::fmt::dishonored1::KIND),
     markers: &[],
     subtitle: tx("Coins."),
@@ -128,7 +128,7 @@ pub(super) const DISHONORED1: Spec = Spec {
 pub(super) const RDR1: Spec = Spec {
     name: "Red Dead Redemption",
     tab: "John",
-    accent: (178, 34, 34),
+    color: "coral",
     kind: Some(crate::fmt::rdr::KIND_1),
     markers: &["/John"],
     subtitle: tx("Money, honor, fame, Dead Eye, and consumables."),
@@ -151,7 +151,7 @@ pub(super) const RDR1: Spec = Spec {
 pub(super) const RDR2: Spec = Spec {
     name: "Red Dead Redemption 2",
     tab: "Arthur",
-    accent: (160, 30, 30),
+    color: "coral",
     kind: Some(crate::fmt::rdr::KIND_2),
     markers: &["/Arthur"],
     subtitle: tx("Money, honor, health, stamina, Dead Eye, camp funds, satchel items, horses, weapon condition, and statistics."),
@@ -231,7 +231,7 @@ pub(super) const RDR2: Spec = Spec {
 pub(super) const AC_BROTHERHOOD: Spec = Spec {
     name: "Assassin's Creed Brotherhood",
     tab: "Ezio",
-    accent: (180, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::anvil::KIND_BROTHERHOOD),
     markers: &["/Money/Money"],
     subtitle: tx("Ezio's florins, smoke bombs, throwing knives, poison and bullets."),
@@ -249,7 +249,7 @@ pub(super) const AC_BROTHERHOOD: Spec = Spec {
 pub(super) const AC_REVELATIONS: Spec = Spec {
     name: "Assassin's Creed Revelations",
     tab: "Ezio",
-    accent: (170, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::anvil::KIND_REVELATIONS),
     markers: &["/Money/Money"],
     subtitle: tx("Ezio's akçe, smoke bombs, throwing knives, poison and bullets."),
@@ -267,7 +267,7 @@ pub(super) const AC_REVELATIONS: Spec = Spec {
 pub(super) const AC3R: Spec = Spec {
     name: "Assassin's Creed III Remastered",
     tab: "Connor",
-    accent: (60, 110, 160),
+    color: "blue",
     kind: Some(crate::fmt::anvil::KIND_AC3R),
     markers: &["/Money/Money"],
     subtitle: tx("Money, smoke bombs, poison, rope darts, arrows, bullets and snares."),
@@ -285,7 +285,7 @@ pub(super) const AC3R: Spec = Spec {
 pub(super) const AC_LIBERATION: Spec = Spec {
     name: "Assassin's Creed Liberation HD",
     tab: "Aveline",
-    accent: (150, 80, 140),
+    color: "orchid",
     kind: Some(crate::fmt::anvil::KIND_LIBERATION),
     markers: &["/Money/Money"],
     subtitle: tx("Aveline's money, smoke bombs, throwing knives, rope darts and bullets."),
@@ -303,7 +303,7 @@ pub(super) const AC_LIBERATION: Spec = Spec {
 pub(super) const AC_BLACK_FLAG: Spec = Spec {
     name: "Assassin's Creed IV Black Flag",
     tab: "Edward",
-    accent: (40, 90, 150),
+    color: "blue",
     kind: Some(crate::fmt::anvil::KIND_BLACK_FLAG),
     markers: &["/Money/Money"],
     subtitle: tx("Money, wood, metal, cloth, rum, sugar, and ammo."),
@@ -327,7 +327,7 @@ pub(super) const AC_BLACK_FLAG: Spec = Spec {
 pub(super) const AC_ROGUE: Spec = Spec {
     name: "Assassin's Creed Rogue",
     tab: "Shay",
-    accent: (60, 120, 90),
+    color: "jade",
     kind: Some(crate::fmt::anvil::KIND_ROGUE),
     markers: &["/Money/Money"],
     subtitle: tx("Money, wood, metal, cloth, stone, tobacco, and ammo."),
@@ -351,7 +351,7 @@ pub(super) const AC_ROGUE: Spec = Spec {
 pub(super) const AC_UNITY: Spec = Spec {
     name: "Assassin's Creed Unity",
     tab: "Arno",
-    accent: (70, 80, 160),
+    color: "indigo",
     kind: Some(crate::fmt::anvil::KIND_UNITY),
     markers: &["/Money/Money"],
     subtitle: tx("Francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades."),
@@ -369,7 +369,7 @@ pub(super) const AC_UNITY: Spec = Spec {
 pub(super) const AC_SYNDICATE: Spec = Spec {
     name: "Assassin's Creed Syndicate",
     tab: "Frye twins",
-    accent: (140, 40, 60),
+    color: "rose",
     kind: Some(crate::fmt::anvil::KIND_SYNDICATE),
     markers: &["/Money/Money"],
     subtitle: tx("Pounds, crafting materials (leather, metal, chemicals, silk), smoke bombs, darts, medicine, bullets and voltaic bombs."),
@@ -387,7 +387,7 @@ pub(super) const AC_SYNDICATE: Spec = Spec {
 pub(super) const AC_ORIGINS: Spec = Spec {
     name: "Assassin's Creed Origins",
     tab: "Bayek",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::anvil::KIND_ORIGINS),
     markers: &["/Money/Drachmae"],
     subtitle: tx("Drachmae, XP, ability points and hard leather."),
@@ -405,7 +405,7 @@ pub(super) const AC_ORIGINS: Spec = Spec {
 pub(super) const AC_ODYSSEY: Spec = Spec {
     name: "Assassin's Creed Odyssey",
     tab: "Misthios",
-    accent: (60, 140, 170),
+    color: "sky",
     kind: Some(crate::fmt::anvil::KIND_ODYSSEY),
     markers: &["/Money/Drachmae"],
     subtitle: tx("Money, experience, ability points, and materials."),
@@ -426,7 +426,7 @@ pub(super) const AC_ODYSSEY: Spec = Spec {
 pub(super) const WORLDBOX: Spec = Spec {
     name: "WorldBox - God Simulator",
     tab: "World",
-    accent: (92, 168, 96),
+    color: "leaf",
     kind: None,
     markers: &["/mapStats/id_unit", "/actors_data"],
     subtitle: tx("Unit levels, experience, health, hunger, stats, traits, world laws, and village storage."),
@@ -458,7 +458,7 @@ use crate::fmt::holocure_names as hc;
 pub(super) const HOLOCURE: Spec = Spec {
     name: "HoloCure - Save the Fans!",
     tab: "Fans",
-    accent: (110, 190, 235),
+    color: "sky",
     kind: None,
     markers: &["/holoCoins", "/unlockedWeapons", "/ATK"],
     subtitle: tx("HoloCoins, upgrades, character ranks, stages, weapons, items, and outfits."),
@@ -491,7 +491,7 @@ pub(super) const HOLOCURE: Spec = Spec {
 pub(super) const POTION_CRAFT: Spec = Spec {
     name: "Potion Craft: Alchemist Simulator",
     tab: "Alchemist",
-    accent: (150, 110, 200),
+    color: "violet",
     kind: None,
     markers: &["/1/gold", "/1/playerInventory"],
     subtitle: tx("Gold, popularity, reputation, experience and the whole inventory (ingredients, crafted potions)."),
@@ -517,7 +517,7 @@ pub(super) const POTION_CRAFT: Spec = Spec {
 pub(super) const WWZ: Spec = Spec {
     name: "World War Z (and Aftermath)",
     tab: "Survivor",
-    accent: (200, 80, 60),
+    color: "coral",
     kind: None,
     markers: &["/UserProgression/Shared/sharedProgressionJson/currency"],
     subtitle: tx("Currency, classes, weapons, outfits and rewards."),
@@ -538,7 +538,7 @@ pub(super) const WWZ: Spec = Spec {
 pub(super) const ROBOQUEST: Spec = Spec {
     name: "Roboquest",
     tab: "Robot",
-    accent: (240, 170, 40),
+    color: "brass",
     kind: Some("Unreal Engine save (BP_SaveGame_Profile_C)"),
     markers: &["/WrenchAmount", "/PlayerClass"],
     subtitle: tx("Wrenches, difficulty, class and statistics."),
@@ -567,7 +567,7 @@ pub(super) const ROBOQUEST: Spec = Spec {
 pub(super) const CMS18: Spec = Spec {
     name: "Car Mechanic Simulator 2018",
     tab: "Mechanic",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (GlobalDataWrapper)"),
     markers: &["/playerMoney", "/PlayerLevel"],
     subtitle: tx("Money, level and experience."),
@@ -584,7 +584,7 @@ pub(super) const CMS18: Spec = Spec {
 pub(super) const LONGDRIVE: Spec = Spec {
     name: "The Long Drive",
     tab: "Driver",
-    accent: (230, 170, 60),
+    color: "brass",
     kind: Some(".NET BinaryFormatter (savedata)"),
     markers: &["/player/hp", "/player/food", "/time"],
     subtitle: tx("The driver's vitals, the world time, and the distance driven and the world seed."),
@@ -601,7 +601,7 @@ pub(super) const LONGDRIVE: Spec = Spec {
 pub(super) const LONGDRIVE_PROP: Spec = Spec {
     name: "The Long Drive",
     tab: "Trip",
-    accent: (230, 170, 60),
+    color: "brass",
     kind: Some(".NET BinaryFormatter (saveproperties)"),
     markers: &["/driven", "/seed"],
     subtitle: tx("Distance and seed."),
@@ -618,7 +618,7 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
 pub(super) const XC1: Spec = Spec {
     name: "Xenoblade Chronicles: Definitive Edition",
     tab: "Party",
-    accent: (90, 160, 230),
+    color: "blue",
     kind: Some(crate::fmt::xc1::KIND),
     markers: &["/Party/Money"],
     subtitle: tx("Money, Noponstones, character levels, Affinity Coins, arts, skills, affinity, materials, weapons, and armor."),
@@ -659,7 +659,7 @@ const fn xc2_items(title: &'static str, path: &'static str, max: Option<Max>) ->
 pub(super) const XC2: Spec = Spec {
     name: "Xenoblade Chronicles 2",
     tab: "Party",
-    accent: (70, 190, 130),
+    color: "jade",
     kind: Some(crate::fmt::xc2::KIND),
     markers: &["/Party/Gold"],
     subtitle: tx("Gold, bonus experience, SP, ideas, weapon points, and items."),
@@ -713,7 +713,7 @@ pub(super) const XC2: Spec = Spec {
 pub(super) const DQ11: Spec = Spec {
     name: "Dragon Quest XI S",
     tab: "Party",
-    accent: (90, 150, 235),
+    color: "blue",
     kind: Some(crate::fmt::dq11::KIND),
     markers: &["/Characters"],
     subtitle: tx("Gold, mini medals, casino tokens, items, equipment, character levels, experience, and stats."),
@@ -772,7 +772,7 @@ pub(super) const DQ11: Spec = Spec {
 pub(super) const XC3: Spec = Spec {
     name: "Xenoblade Chronicles 3",
     tab: "Party",
-    accent: (64, 160, 220),
+    color: "blue",
     kind: Some(crate::fmt::xc3::KIND),
     markers: &["/Party/Gold"],
     subtitle: tx("Gold, Nopon Coins, ether cylinders, character levels, experience, class ranks, gem levels, and accessories."),
@@ -817,7 +817,7 @@ pub(super) const XC3: Spec = Spec {
 pub(super) const MLDT: Spec = Spec {
     name: "Mario & Luigi: Dream Team",
     tab: "Brothers",
-    accent: (220, 50, 50),
+    color: "coral",
     kind: Some(crate::fmt::mldt::KIND),
     markers: &["/Coins"],
     subtitle: tx("Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans."),
@@ -908,7 +908,7 @@ pub(super) const MLDT: Spec = Spec {
 pub(super) const SMASH: Spec = Spec {
     name: "Super Smash Bros. Ultimate",
     tab: "Smash",
-    accent: (230, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::nintendo::SMASH_KIND),
     markers: &["/Main/Gold"],
     subtitle: tx("Fighters, gold, tickets, hammers, snacks, SP and spirit board items."),
@@ -956,7 +956,7 @@ pub(super) const SMASH: Spec = Spec {
 pub(super) const MK7: Spec = Spec {
     name: "Mario Kart 7",
     tab: "Kart",
-    accent: (230, 120, 30),
+    color: "copper",
     kind: Some(crate::fmt::nintendo::MK7_KIND),
     markers: &["/Player/Coins"],
     subtitle: tx("Coins, StreetPass count, online wins and losses, and VR points."),
@@ -983,7 +983,7 @@ pub(super) const MK7: Spec = Spec {
 pub(super) const SKC: Spec = Spec {
     name: "Super Kirby Clash",
     tab: "Clash",
-    accent: (240, 110, 170),
+    color: "orchid",
     kind: Some(crate::fmt::nintendo::SKC_KIND),
     markers: &["/Resources/Apple gems"],
     subtitle: tx("Apple gems and the four kinds of shards."),
@@ -1012,7 +1012,7 @@ pub(super) const SKC: Spec = Spec {
 pub(super) const DAGGERFALL_UNITY: Spec = Spec {
     name: "The Elder Scrolls II: Daggerfall (Daggerfall Unity)",
     tab: "Character",
-    accent: (170, 60, 50),
+    color: "coral",
     kind: None,
     markers: &["/playerData/playerEntity/goldPieces", "/playerData/playerEntity/stats/Luck", "/playerData/playerEntity/skills/Archery"],
     subtitle: tx("Gold, level, health, attributes, skills, resistances, reputation, and bank balance."),
@@ -1123,7 +1123,7 @@ const DMC1_SLOTS: &[&str] = &["Slot 1", "Slot 2", "Slot 3", "Slot 4", "Slot 5", 
 pub(super) const DMC1: Spec = Spec {
     name: "Devil May Cry HD Collection (Devil May Cry 1)",
     tab: "Slots",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: Some(crate::fmt::dmc1::KIND),
     markers: &[],
     subtitle: tx("The orbs, difficulty, mission, health, skills, ranks and statistics of each used slot."),
@@ -1221,7 +1221,7 @@ pub(super) const DMC1: Spec = Spec {
 pub(super) const MEWGENICS: Spec = Spec {
     name: "Mewgenics",
     tab: "House",
-    accent: (225, 150, 90),
+    color: "copper",
     kind: Some("SQLite database"),
     markers: &["/properties/=house_gold/data", "/cats"],
     subtitle: tx("Gold, food, adventure coins, day, and completion."),
@@ -1246,7 +1246,7 @@ pub(super) const MEWGENICS: Spec = Spec {
 pub(super) const MORROWIND: Spec = Spec {
     name: "The Elder Scrolls III: Morrowind",
     tab: "Character",
-    accent: (170, 140, 90),
+    color: "brass",
     kind: Some(crate::fmt::morrowind::KIND),
     markers: &["/Attributes/Strength"],
     subtitle: tx("Level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells."),
@@ -1319,7 +1319,7 @@ pub(super) const MORROWIND: Spec = Spec {
 pub(super) const OBLIVION: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion",
     tab: "Character",
-    accent: (120, 150, 80),
+    color: "leaf",
     kind: Some(crate::fmt::oblivion::KIND),
     markers: &["/Attributes/Strength"],
     subtitle: tx("Level, gold, the eight attributes, all 21 skills, base health, carried items and spells."),
@@ -1375,7 +1375,7 @@ pub(super) const OBLIVION: Spec = Spec {
 pub(super) const STARFIELD: Spec = Spec {
     name: "Starfield",
     tab: "Character",
-    accent: (90, 130, 190),
+    color: "blue",
     kind: Some(crate::fmt::starfield::KIND),
     markers: &[],
     subtitle: tx("Credits, digipicks and the carried resources, ammo, aid, food and other items."),
@@ -1402,7 +1402,7 @@ pub(super) const STARFIELD: Spec = Spec {
 pub(super) const OBLIVION_REMASTERED: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion Remastered",
     tab: "Character",
-    accent: (150, 130, 70),
+    color: "brass",
     kind: Some(crate::fmt::oblivion::KIND_REMASTERED),
     markers: &["/Attributes/Strength"],
     subtitle: tx("Level, gold, attributes, skills, health, and items."),
@@ -1419,7 +1419,7 @@ pub(super) const OBLIVION_REMASTERED: Spec = Spec {
 pub(super) const WOL: Spec = Spec {
     name: "West of Loathing",
     tab: "Cowpoke",
-    accent: (196, 150, 70),
+    color: "brass",
     kind: None,
     markers: &["/PLAYER/flags/meat", "/PLAYER/skills", "/WAA_ID"],
     subtitle: tx("Money, stats, skills, and perks."),
@@ -1455,7 +1455,7 @@ pub(super) const WOL: Spec = Spec {
 pub(super) const SOD_PROFILE: Spec = Spec {
     name: "Shape of Dreams",
     tab: "Traveler",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: None,
     markers: &["/root/stardust", "/root/spentStardust", "/root/completedReveries"],
     subtitle: tx("Stardust, reveries and preferences."),
@@ -1488,7 +1488,7 @@ pub(super) const SOD_PROFILE: Spec = Spec {
 pub(super) const SOD_STATS: Spec = Spec {
     name: "Shape of Dreams (statistics)",
     tab: "Mastery",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: None,
     markers: &["/root/total/masteryLevel", "/root/heroes"],
     subtitle: tx("Mastery and the record of every traveler."),
@@ -1523,7 +1523,7 @@ pub(super) const SOD_STATS: Spec = Spec {
 pub(super) const TRAVELLERS_REST: Spec = Spec {
     name: "Travellers Rest",
     tab: "Tavern",
-    accent: (214, 150, 60),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/money", "/ingredients", "/itemsInInventory"],
     subtitle: tx("Money, name, tavern name, reputation, skill points, calendar, upgrades, and inventory."),
@@ -1558,7 +1558,7 @@ pub(super) const TRAVELLERS_REST: Spec = Spec {
 pub(super) const YOUTUBERS_LIFE: Spec = Spec {
     name: "Youtubers Life",
     tab: "Youtuber",
-    accent: (230, 60, 60),
+    color: "coral",
     kind: Some("SQLite database"),
     markers: &["/savegame/0/money", "/youtuber/0/gaming_exp", "/channel/0/subscribers"],
     subtitle: tx("Save name, your channel, and youtubers."),
@@ -1606,7 +1606,7 @@ pub(super) const YOUTUBERS_LIFE: Spec = Spec {
 pub(super) const LUCK_LANDLORD: Spec = Spec {
     name: "Luck be a Landlord",
     tab: "Run",
-    accent: (240, 190, 60),
+    color: "brass",
     kind: None,
     markers: &["/~1root~1Main~1Coins/coins", "/~1root~1Main~1Pop-up Sprite~1Pop-up/removal_tokens"],
     subtitle: tx("Coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress."),
@@ -1646,7 +1646,7 @@ pub(super) const LUCK_LANDLORD: Spec = Spec {
 pub(super) const LUNA_NIGHTS: Spec = Spec {
     name: "Touhou Luna Nights",
     tab: "Sakuya",
-    accent: (110, 130, 230),
+    color: "indigo",
     kind: None,
     markers: &["/118", "/117", "/102", "/134"],
     subtitle: tx("Gold, level, experience, HP, MP, knife upgrades, gems, abilities, and keys."),
@@ -1688,7 +1688,7 @@ pub(super) const LUNA_NIGHTS: Spec = Spec {
 pub(super) const EVERSPACE1: Spec = Spec {
     name: "EVERSPACE",
     tab: "Pilot",
-    accent: (70, 170, 230),
+    color: "blue",
     kind: Some("Unreal Engine save (CurrentPlayerData)"),
     markers: &["/DNAFragments", "/NumRuns", "/Perks/0/Level"],
     subtitle: tx("The pilot's permanent progress."),
@@ -1727,7 +1727,7 @@ pub(super) const EVERSPACE1: Spec = Spec {
 pub(super) const STREETS_OF_ROGUE: Spec = Spec {
     name: "Streets of Rogue",
     tab: "Unlocks",
-    accent: (230, 150, 40),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (UnlockSaveData)"),
     markers: &["/nuggets", "/totalWins", "/unlocks/0/unlockName"],
     subtitle: tx("Nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost."),
@@ -1758,7 +1758,7 @@ pub(super) const STREETS_OF_ROGUE: Spec = Spec {
 pub(super) const PIZZA_TOWER: Spec = Spec {
     name: "Pizza Tower",
     tab: "Tower",
-    accent: (214, 92, 54),
+    color: "coral",
     kind: Some("INI / config"),
     markers: &["/Game/percent", "/Highscore", "/Ranks"],
     subtitle: tx("Enemies killed and play time, and every level's score, rank, treasure and secrets, bosses included; completion is shown."),
@@ -1898,7 +1898,7 @@ pub(super) const PIZZA_TOWER: Spec = Spec {
 pub(super) const TEARDOWN: Spec = Spec {
     name: "Teardown",
     tab: "Crew",
-    accent: (235, 160, 40),
+    color: "copper",
     kind: Some("XML"),
     markers: &["/registry/savegame/cash/@value", "/registry/savegame/tool"],
     subtitle: tx("Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found."),
@@ -1982,7 +1982,7 @@ pub(super) const TEARDOWN: Spec = Spec {
 pub(super) const WOLCEN: Spec = Spec {
     name: "Wolcen: Lords of Mayhem",
     tab: "Character",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: None,
     markers: &["/Stats/Gold", "/Stats/Level", "/CharacterId"],
     subtitle: tx("Gold, level, experience, the four attributes and the points to spend."),
@@ -2027,7 +2027,7 @@ pub(super) const WOLCEN: Spec = Spec {
 pub(super) const BLASPHEMOUS: Spec = Spec {
     name: "Blasphemous",
     tab: "Penitent One",
-    accent: (150, 20, 30),
+    color: "coral",
     kind: None,
     markers: &["/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER"],
     subtitle: tx("Tears of Atonement, current health and fervour, the permanent bonus to each stat and the flask count."),
@@ -2296,7 +2296,7 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
 pub(super) const YS8: Spec = Spec {
     name: "Ys VIII: Lacrimosa of DANA",
     tab: "Party",
-    accent: (80, 170, 200),
+    color: "sky",
     kind: Some(crate::fmt::ys8::KIND),
     markers: &["/Party"],
     subtitle: tx("Level, experience, strength, defense, equipment, materials, medicine, and items."),
@@ -2349,7 +2349,7 @@ pub(super) const YS8: Spec = Spec {
 pub(super) const KHBBS: Spec = Spec {
     name: "Kingdom Hearts Birth by Sleep",
     tab: "Character",
-    accent: (90, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::khbbs::KIND),
     markers: &["/Character"],
     subtitle: tx("Difficulty, level, experience, Munny, max health, strength, magic, defense, arena level, and items."),

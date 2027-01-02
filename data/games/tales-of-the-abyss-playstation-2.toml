@@ -1,6 +1,6 @@
 name = "Tales of the Abyss (PlayStation 2)"
 tab = "Party"
-accent = [180, 60, 60]
+color = "coral"
 kind = "Tales of the Abyss save"
 markers = ["/Party/Gald", "/Items/Apple Gel"]
 subtitle = "You can change Gald, level and experience of every character, HP and TP, and items."

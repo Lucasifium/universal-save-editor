@@ -1,6 +1,6 @@
 name = "99Vidas (Switch)"
 tab = "Progress"
-accent = [230, 80, 60]
+color = "coral"
 markers = ["/amountXP", "/characterUpgradesList", "/gameMode99VidasUnlocked"]
 subtitle = "Experience, character unlocks, attack upgrades, unlocked stages, lives, and continues."
 place = "A save from an emulator or a dump of your own console."

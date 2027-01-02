@@ -1,6 +1,6 @@
 name = "Nostradamus: The Last Prophecy"
 tab = "Story"
-accent = [120, 90, 170]
+color = "violet"
 kind = "Nostradamus save"
 markers = ["/Bonus points"]
 subtitle = "The state of puzzles and items under the names the game uses, in French."

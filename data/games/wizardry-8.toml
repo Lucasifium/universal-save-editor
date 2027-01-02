@@ -1,6 +1,6 @@
 name = "Wizardry 8"
 tab = "Party"
-accent = [110, 90, 190]
+color = "indigo"
 kind = "Wizardry 8 save"
 markers = ["/Characters", "/Party/Gold"]
 subtitle = "Gold, and every character's experience, attributes, skills and known spells, with the party's items."

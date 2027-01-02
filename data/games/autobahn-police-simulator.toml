@@ -1,6 +1,6 @@
 name = "Autobahn Police Simulator"
 tab = "Career"
-accent = [50, 110, 180]
+color = "blue"
 kind = "XML"
 markers = ["/ProfileDatabaseV2/Profiles"]
 subtitle = "Experience, level and kilometres driven."

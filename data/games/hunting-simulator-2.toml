@@ -1,6 +1,6 @@
 name = "Hunting Simulator 2"
 tab = "Hunter"
-accent = [150, 170, 90]
+color = "leaf"
 kind = "Unreal Engine save (HunterSaveGame)"
 markers = ["/Credits", "/LicenseSaveData"]
 subtitle = "Your credits, the shots fired, animals spotted and tracks inspected, and the time played."

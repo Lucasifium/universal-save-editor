@@ -1,6 +1,6 @@
 name = "Saints Row 2"
 tab = "Boss"
-accent = [130, 70, 190]
+color = "violet"
 kind = "Saints Row 2 save"
 markers = ["/Player/Cash"]
 subtitle = "Your cash, in dollars."

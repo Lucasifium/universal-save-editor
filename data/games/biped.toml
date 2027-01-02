@@ -1,6 +1,6 @@
 name = "Biped"
 tab = "Coins"
-accent = [240, 170, 70]
+color = "copper"
 markers = ["/collectData/commintCollect", "/UnlockOutfitList"]
 subtitle = "The coins you can spend on outfits."
 place = 'SavedGame_202004100318.json from AppData\LocalLow\NExTStudios\Biped.'

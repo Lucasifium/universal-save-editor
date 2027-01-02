@@ -1,6 +1,6 @@
 name = "Epistory - Typing Chronicles"
 tab = "Skills"
-accent = [210, 150, 90]
+color = "copper"
 kind = "Easy Save 2 file"
 markers = ["/UnassignedSkillPointCount", "/SkillLevelArray"]
 subtitle = "Skill points."

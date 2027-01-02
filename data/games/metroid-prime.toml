@@ -1,6 +1,6 @@
 name = "Metroid Prime"
 tab = "Samus"
-accent = [230, 120, 40]
+color = "copper"
 kind = "Metroid Prime save"
 markers = []
 subtitle = "Health, missiles, power bombs, energy tanks, beams, visors, suits, artifacts, and hard mode."

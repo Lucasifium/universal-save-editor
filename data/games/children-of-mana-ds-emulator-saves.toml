@@ -1,6 +1,6 @@
 name = "Children of Mana (DS, emulator saves)"
 tab = "General"
-accent = [60, 150, 110]
+color = "jade"
 kind = "Children of Mana save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money and recovery items."

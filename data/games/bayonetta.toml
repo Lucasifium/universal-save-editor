@@ -1,6 +1,6 @@
 name = "Bayonetta"
 tab = "Bayonetta"
-accent = [150, 60, 170]
+color = "violet"
 kind = "Bayonetta save"
 markers = ["/Bayonetta/Halos", "/Items"]
 subtitle = "Your halos and how many of each item you carry (up to 99)."

@@ -1,6 +1,6 @@
 name = "Binary Domain"
 tab = "Dan"
-accent = [60, 110, 140]
+color = "sky"
 kind = "Binary Domain save"
 markers = ["/Dan/Credits"]
 subtitle = "Credits and weapon upgrades."

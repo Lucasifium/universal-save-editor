@@ -1,6 +1,6 @@
 name = "Chibi-Robo! (GameCube)"
 tab = "Chibi-Robo"
-accent = [210, 130, 60]
+color = "copper"
 kind = "Chibi-Robo! save"
 markers = ["/Chibi-Robo/Money"]
 subtitle = "You can change money, Happy Points, and battery."

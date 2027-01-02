@@ -1,6 +1,6 @@
 name = "Spore"
 tab = "Ship"
-accent = [70, 150, 90]
+color = "leaf"
 kind = "Spore save"
 markers = ["/Save/Type"]
 subtitle = "Sporebucks, ship tools, and spice."

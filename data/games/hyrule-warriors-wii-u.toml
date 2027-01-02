@@ -1,6 +1,6 @@
 name = "Hyrule Warriors (Wii U)"
 tab = "Warriors"
-accent = [60, 130, 80]
+color = "jade"
 kind = "Hyrule Warriors save"
 markers = []
 subtitle = "Rupees, characters, materials and the item cards of the adventure maps."

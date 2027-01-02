@@ -1,6 +1,6 @@
 name = "Shaman King: Master of Spirits (GBA, emulator saves)"
 tab = "Character"
-accent = [90, 120, 70]
+color = "leaf"
 kind = "Shaman King: Master of Spirits save"
 markers = ["/Yen", "/Leaves"]
 subtitle = "Money, HP, MP, attack, defense and items."

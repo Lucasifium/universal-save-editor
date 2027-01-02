@@ -1,6 +1,6 @@
 name = "Middle-earth: Shadow of Mordor"
 tab = "Talion"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Middle-earth: Shadow of Mordor save"
 markers = ["/File"]
 subtitle = "Level, experience, ability points and Mirian for both games in the file."

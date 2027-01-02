@@ -1,6 +1,6 @@
 name = "Cleopatra: Riddle of the Tomb"
 tab = "Story"
-accent = [180, 140, 60]
+color = "brass"
 kind = "Cleopatra save"
 markers = ["/Papyri"]
 subtitle = "The state of puzzles and items under the names the game uses, in French."

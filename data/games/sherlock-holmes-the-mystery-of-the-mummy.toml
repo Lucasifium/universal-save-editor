@@ -1,6 +1,6 @@
 name = "Sherlock Holmes: The Mystery of the Mummy"
 tab = "Story"
-accent = [170, 140, 90]
+color = "brass"
 kind = "The Mystery of the Mummy save"
 markers = ["/Entries"]
 subtitle = "The state of the story under the names the game itself uses."

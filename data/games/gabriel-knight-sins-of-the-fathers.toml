@@ -1,6 +1,6 @@
 name = "Gabriel Knight: Sins of the Fathers"
 tab = "Inventory"
-accent = [150, 110, 70]
+color = "copper"
 kind = "Gabriel Knight save"
 markers = ["/Inventory/Tweezers"]
 subtitle = "The score, and for every item whether Gabriel is carrying it."

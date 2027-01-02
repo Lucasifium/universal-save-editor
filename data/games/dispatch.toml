@@ -1,6 +1,6 @@
 name = "Dispatch"
 tab = "Heroes"
-accent = [230, 120, 50]
+color = "copper"
 kind = "Unreal Engine save (AdHocSaveGameV2)"
 markers = ["/SceneSnapshots", "/GlobalDataSection"]
 subtitle = "Hero levels, experience, skill points, stats, dispatcher rank, and hacking lives."

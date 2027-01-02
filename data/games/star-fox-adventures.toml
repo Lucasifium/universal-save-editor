@@ -1,6 +1,6 @@
 name = "Star Fox Adventures (GameCube saves)"
 tab = "Fox"
-accent = [60, 120, 190]
+color = "blue"
 kind = "Star Fox Adventures save"
 markers = []
 subtitle = "Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use."

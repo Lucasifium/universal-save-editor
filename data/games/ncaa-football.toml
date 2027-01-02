@@ -1,6 +1,6 @@
 name = "NCAA Football 06 and 07"
 tab = "Roster"
-accent = [190, 90, 50]
+color = "coral"
 kind = "NCAA Football save (PlayStation 2)"
 markers = []
 subtitle = "Every player's ratings, year, jersey number, height and weight in a roster or dynasty."

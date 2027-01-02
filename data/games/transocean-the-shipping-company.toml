@@ -1,6 +1,6 @@
 name = "TransOcean: The Shipping Company"
 tab = "Company"
-accent = [50, 120, 170]
+color = "blue"
 kind = "TransOcean save"
 markers = ["/Finances/credits", "/Company/reputation"]
 subtitle = "The company's money and reputation, and every ship's fuel and condition."

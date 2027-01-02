@@ -1,6 +1,6 @@
 name = "Metal Gear Solid V: Ground Zeroes"
 tab = "Missions"
-accent = [120, 130, 95]
+color = "leaf"
 kind = "Metal Gear Solid V: Ground Zeroes save"
 markers = []
 subtitle = "The best score and best time of every mission you have cleared, on normal and on hard."

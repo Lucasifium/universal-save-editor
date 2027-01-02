@@ -1,6 +1,6 @@
 name = "Thief (2014)"
 tab = "Garrett"
-accent = [70, 100, 130]
+color = "blue"
 kind = "Thief (2014) save"
 markers = ["/Garrett/Gold"]
 subtitle = "Gold, focus points, arrows, food and poppies."

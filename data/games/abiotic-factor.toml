@@ -1,6 +1,6 @@
 name = "Abiotic Factor"
 tab = "Scientist"
-accent = [90, 170, 90]
+color = "leaf"
 kind = "Unreal Engine save (Abiotic_CharacterSave_C)"
 markers = ["/CharacterSaveData/CurrentMoney", "/CharacterSaveData/SurvivalStats/Continence"]
 subtitle = "Money, needs, health, skills and item stacks."

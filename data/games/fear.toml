@@ -1,6 +1,6 @@
 name = "F.E.A.R."
 tab = "Player"
-accent = [190, 30, 30]
+color = "coral"
 kind = "F.E.A.R. save"
 markers = ["/Player/Slow motion"]
 subtitle = "Health, slow motion, medkits and ammo."

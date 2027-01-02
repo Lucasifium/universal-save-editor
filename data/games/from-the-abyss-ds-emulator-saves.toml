@@ -1,6 +1,6 @@
 name = "From the Abyss (DS, emulator saves)"
 tab = "Character"
-accent = [80, 60, 140]
+color = "indigo"
 kind = "From the Abyss save"
 markers = ["/Lufia", "/Status points"]
 subtitle = "Lufia, level, HP, SP, and the items you carry and store."

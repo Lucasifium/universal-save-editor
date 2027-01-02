@@ -1,6 +1,6 @@
 name = "Mega Man Zero 4 (GBA, emulator saves)"
 tab = "Zero"
-accent = [200, 130, 50]
+color = "copper"
 kind = "Mega Man Zero 4 save"
 markers = []
 subtitle = "The Energy Crystals of every slot in use."

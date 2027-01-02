@@ -1,6 +1,6 @@
 name = "Saints Row (2022)"
 tab = "Player"
-accent = [150, 80, 190]
+color = "violet"
 kind = "Saints Row (2022) save"
 markers = ["/Player/Cash"]
 subtitle = "Cash, experience, perks and weapon skins."

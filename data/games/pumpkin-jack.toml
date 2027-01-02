@@ -1,6 +1,6 @@
 name = "Pumpkin Jack"
 tab = "Player"
-accent = [240, 130, 30]
+color = "copper"
 kind = "Unreal Engine save (S_GameSave_C)"
 markers = ["/consumedSkulls", "/weaponsUnlocked", "/pickedSkulls"]
 subtitle = "The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked."

@@ -1,6 +1,6 @@
 name = "Daymare: 1998"
 tab = "Inventory"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Daymare: 1998 inventory"
 markers = []
 subtitle = "The rounds in every ammo box and magazine."

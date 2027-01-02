@@ -1,6 +1,6 @@
 name = "Albion"
 tab = "Companions"
-accent = [60, 130, 140]
+color = "sky"
 kind = "Albion save"
 markers = ["/Companions", "/Backpack"]
 subtitle = "Gold, rations, attributes, skills, spells and backpacks of everyone who can join you."

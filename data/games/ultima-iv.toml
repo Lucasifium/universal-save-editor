@@ -1,6 +1,6 @@
 name = "Ultima IV: Quest of the Avatar"
 tab = "Party"
-accent = [60, 120, 130]
+color = "sky"
 kind = "Ultima IV save"
 markers = ["/Party/Gold", "/Reagents/Nightshade"]
 subtitle = "Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions."

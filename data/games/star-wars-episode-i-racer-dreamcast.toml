@@ -1,6 +1,6 @@
 name = "Star Wars Episode I: Racer (Dreamcast)"
 tab = "Pilots"
-accent = [190, 140, 60]
+color = "brass"
 kind = "Star Wars Episode I: Racer (Dreamcast) save"
 markers = []
 subtitle = "Truguts, pit droids, parts and podracers of up to four pilots."

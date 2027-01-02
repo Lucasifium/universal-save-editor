@@ -1,6 +1,6 @@
 name = "Bujingai: The Forsaken City (PlayStation 2)"
 tab = "Lau Wong"
-accent = [160, 60, 50]
+color = "coral"
 kind = "Bujingai save"
 markers = ["/Lau Wong/Ryuugatou level"]
 subtitle = "The level of Lau Wong's swords, health, spells and defense."

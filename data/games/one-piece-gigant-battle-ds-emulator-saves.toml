@@ -1,6 +1,6 @@
 name = "One Piece: Gigant Battle! (DS, emulator saves)"
 tab = "General"
-accent = [230, 60, 50]
+color = "coral"
 kind = "One Piece: Gigant Battle! save"
 markers = []
 subtitle = "Money."

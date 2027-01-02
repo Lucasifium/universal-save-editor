@@ -1,6 +1,6 @@
 name = "Returnal"
 tab = "Cycle"
-accent = [70, 120, 160]
+color = "blue"
 kind = "Returnal save"
 markers = []
 subtitle = "Ether, weapon traits, obolites, keys, proficiency, and weapon levels."

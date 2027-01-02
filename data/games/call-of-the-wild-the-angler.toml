@@ -1,6 +1,6 @@
 name = "Call of the Wild: The Angler"
 tab = "Angler"
-accent = [60, 150, 170]
+color = "sky"
 kind = "Call of the Wild: The Angler save"
 markers = ["/Angler/XP", "/Reserves"]
 subtitle = "Your level follows from your XP."

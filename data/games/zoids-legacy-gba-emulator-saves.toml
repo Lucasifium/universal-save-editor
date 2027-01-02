@@ -1,6 +1,6 @@
 name = "Zoids Legacy (GBA, emulator saves)"
 tab = "Save"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Zoids Legacy save"
 markers = ["/G"]
 subtitle = "Money."

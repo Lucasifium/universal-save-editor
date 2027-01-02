@@ -1,6 +1,6 @@
 name = "Dead Age 2"
 tab = "Camp"
-accent = [140, 160, 60]
+color = "leaf"
 markers = ["/camp/playerResorces", "/persistentManager/medals"]
 subtitle = "Level, experience, attributes, health, stamina, ammo, crafting parts, consumables, and medals."
 place = 'Save1.json (one file per slot) from AppData\LocalLow\SilentDreams\DeadAge2.'

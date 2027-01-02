@@ -1,6 +1,6 @@
 name = "Hexen II"
 tab = "Hero"
-accent = [120, 70, 90]
+color = "orchid"
 kind = "Hexen II save"
 markers = ["/Hero/Blue mana"]
 subtitle = "Health, mana and artifacts."

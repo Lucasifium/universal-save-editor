@@ -1,6 +1,6 @@
 name = "Until We Die"
 tab = "Metro"
-accent = [170, 60, 50]
+color = "coral"
 markers = ["/Globals_Meta/value/wagon_level", "/Globals_Notes/value/dataset"]
 subtitle = "Wagon level, victories and the notes found."
 place = 'GameGlobals.Sav from %USERPROFILE%\AppData\LocalLow\Pixeye Games\Until We Die.'

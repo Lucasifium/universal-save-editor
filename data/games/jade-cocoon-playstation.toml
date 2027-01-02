@@ -1,6 +1,6 @@
 name = "Jade Cocoon (PlayStation)"
 tab = "Player"
-accent = [60, 130, 100]
+color = "jade"
 kind = "Jade Cocoon save"
 markers = ["/Player/Yan"]
 subtitle = "You can change money, empty cocoons, HP and stats, and every minion's HP and MP."

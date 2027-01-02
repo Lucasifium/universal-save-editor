@@ -1,6 +1,6 @@
 name = "Lords of the Fallen (2023)"
 tab = "Player"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Lords of the Fallen (2023) save"
 markers = ["/Player/Radiance"]
 subtitle = "Vigor, the six attributes (the level follows), items, upgrade materials, weapon levels and what is in storage."

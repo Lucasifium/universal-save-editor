@@ -13,7 +13,8 @@ the screen when a save does not have them.
 ```toml
 name = "Example Game"               # shown as the screen's title; unique
 tab = "Hero"                        # the tab label
-accent = [90, 150, 220]             # colour of the screen, RGB
+color = "blue"                      # one of: rose, coral, copper, brass, leaf, jade,
+                                    # teal, sky, blue, indigo, violet, orchid; leave out to have one picked
 kind = "Easy Save 3 data"           # the kind name the reader gives the save; leave out for plain JSON
 markers = ["/Hero/Gold", "/Force/Fire"]   # pointers that must all exist for the save to be this game's
 subtitle = "Gold, level, skills and the stash."   # one line on what can be edited, up to about 110 characters

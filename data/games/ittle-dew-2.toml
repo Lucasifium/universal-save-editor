@@ -1,6 +1,6 @@
 name = "Ittle Dew 2"
 tab = "Player"
-accent = [70, 140, 110]
+color = "jade"
 kind = "Ittle Dew 2 save"
 markers = ["/Items/Force Wand"]
 subtitle = "Health, and the level of each item from 0 to 3."

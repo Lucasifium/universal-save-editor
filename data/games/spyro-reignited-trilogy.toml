@@ -1,6 +1,6 @@
 name = "Spyro Reignited Trilogy"
 tab = "Lives"
-accent = [150, 80, 200]
+color = "violet"
 kind = "Unreal Engine save (FalconModuleSaveGame)"
 markers = ["/saveDataMapArray"]
 subtitle = "The lives in each of the three games."

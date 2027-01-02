@@ -1,6 +1,6 @@
 name = "My Friendly Neighborhood"
 tab = "Player"
-accent = [200, 120, 60]
+color = "copper"
 kind = "My Friendly Neighborhood save"
 markers = []
 subtitle = "Health, loaded ammo and maps (intData), the items you carry (stringData), cheat tapes and unlocks (permData)."

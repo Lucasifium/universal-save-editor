@@ -1,6 +1,6 @@
 name = "Train Sim World 3"
 tab = "Driver"
-accent = [200, 90, 40]
+color = "coral"
 kind = "Unreal Engine save (PlayerProfile)"
 markers = ["/DriverExperiencePoints/XP", "/RouteExperiencePoints", "/RailVehicleExperiencePoints"]
 subtitle = "Driver, route and train experience."

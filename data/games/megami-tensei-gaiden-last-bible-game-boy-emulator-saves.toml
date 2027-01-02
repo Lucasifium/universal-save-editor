@@ -1,6 +1,6 @@
 name = "Megami Tensei Gaiden: Last Bible (Game Boy, emulator saves)"
 tab = "Party"
-accent = [150, 60, 90]
+color = "rose"
 kind = "Megami Tensei Gaiden: Last Bible save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change the money and each character's level, HP and MP."

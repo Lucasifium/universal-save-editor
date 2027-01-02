@@ -1,6 +1,6 @@
 name = "Resident Evil 7: Biohazard"
 tab = "Ethan"
-accent = [120, 110, 80]
+color = "brass"
 kind = "RE Engine save"
 markers = ["/#05114cb5/RestartCount", "/#05114cb5/InventorySaveDataDicList/Table"]
 subtitle = "Rank points, restarts, health, items, and item box."

@@ -1,6 +1,6 @@
 name = "New Super Mario Bros."
 tab = "Status"
-accent = [210, 50, 40]
+color = "coral"
 kind = "New Super Mario Bros. save"
 markers = []
 subtitle = "For each of the three slots lives, coins, score and the Star Coins left to spend."

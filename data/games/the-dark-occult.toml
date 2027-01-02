@@ -1,6 +1,6 @@
 name = "The Dark Occult"
 tab = "House"
-accent = [100, 90, 120]
+color = "violet"
 kind = "Unreal Engine save (TCHSaveGame_BP_C)"
 markers = ["/Talisman_Count", "/VoodooDoll_Count", "/CrowEye_Count"]
 subtitle = "Talismans, voodoo dolls, crow eyes and the flashlight battery."

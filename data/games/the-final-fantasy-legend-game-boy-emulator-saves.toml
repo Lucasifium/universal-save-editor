@@ -1,6 +1,6 @@
 name = "The Final Fantasy Legend (Game Boy, emulator saves)"
 tab = "Party"
-accent = [80, 130, 90]
+color = "leaf"
 kind = "The Final Fantasy Legend save"
 markers = []
 subtitle = "You can change the money and each character's HP and stats."

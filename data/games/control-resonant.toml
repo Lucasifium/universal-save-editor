@@ -1,6 +1,6 @@
 name = "CONTROL Resonant"
 tab = "Inventory"
-accent = [210, 60, 50]
+color = "coral"
 kind = "CONTROL Resonant save"
 markers = ["/Upgrades/World level"]
 subtitle = "Source, upgrade and talent points, crafting materials, rare materials and charm parts."

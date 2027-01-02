@@ -1,6 +1,6 @@
 name = "Monster Outbreak"
 tab = "Hunter"
-accent = [140, 90, 200]
+color = "violet"
 kind = "Godot binary save (store_var)"
 markers = ["/player_data/coins", "/player_data/progress_data/highest_reached_wave", "/player_data/progress_data/total_structure_build"]
 subtitle = "Coins and totals."

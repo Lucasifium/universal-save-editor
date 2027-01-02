@@ -1,6 +1,6 @@
 name = "StarCraft: Remastered"
 tab = "Campaigns"
-accent = [70, 120, 190]
+color = "blue"
 kind = "StarCraft: Remastered profile"
 markers = ["/Campaigns"]
 subtitle = "How far you are in the campaigns of StarCraft and Brood War."

@@ -1,6 +1,6 @@
 name = "Emergency 5"
 tab = "Mission"
-accent = [210, 110, 40]
+color = "copper"
 markers = ["/score", "/map", "/savetime", "/savedate", "/filename"]
 subtitle = "The score of the saved mission."
 place = 'A .json file from %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, also used by Emergency 2016, 2017 and 20.'

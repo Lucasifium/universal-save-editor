@@ -1,6 +1,6 @@
 name = "Daemon X Machina"
 tab = "Outer"
-accent = [200, 50, 60]
+color = "rose"
 kind = "Unreal Engine save (TTLSaveGameObject)"
 markers = ["/PlayerBasicInfo/Cash", "/OwnedAttachmentList"]
 subtitle = "Money, ice cream tokens, mercenary rank, and how many of each attachment you own."

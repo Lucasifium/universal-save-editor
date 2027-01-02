@@ -1,6 +1,6 @@
 name = "Road 96"
 tab = "Road"
-accent = [235, 130, 70]
+color = "copper"
 markers = ["/_currentMoney", "/_currentEnergy", "/_currentKarma"]
 subtitle = "Your money, energy and karma on the road."
 place = 'context.sav from AppData\LocalLow\DigixArt\Road 96\Saves.'

@@ -1,6 +1,6 @@
 name = "Endless Space"
 tab = "Empire"
-accent = [90, 120, 190]
+color = "blue"
 kind = "XML"
 markers = ["/pRoot/Game/Empires", "/pRoot/GameSaveDescriptor"]
 subtitle = "The Dust in the treasury."

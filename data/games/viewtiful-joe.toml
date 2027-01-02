@@ -1,6 +1,6 @@
 name = "Viewtiful Joe (GameCube and PlayStation 2)"
 tab = "Joe"
-accent = [210, 50, 60]
+color = "rose"
 kind = "Viewtiful Joe save"
 markers = []
 subtitle = "Viewtiful Points, life and VFX Power of every slot in use."

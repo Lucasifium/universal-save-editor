@@ -1,6 +1,6 @@
 name = "TUNIC"
 tab = "Fox"
-accent = [230, 140, 50]
+color = "copper"
 kind = "TUNIC save"
 markers = ["/inventory quantity MoneySmall", "/playtime"]
 subtitle = "Money, flasks, bombs, keys, weapons, tools, cards, upgrades, trophies, and manual pages."

@@ -1,6 +1,6 @@
 name = "Crime Scene Cleaner"
 tab = "Career"
-accent = [190, 50, 50]
+color = "coral"
 kind = "Easy Save 3 data"
 markers = ["/PlayerData/value/perksSaveData/totalMoney"]
 subtitle = "Money, perk points, hazard money and points, and the score, time and pay of every finished mission."

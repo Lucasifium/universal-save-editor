@@ -1,6 +1,6 @@
 name = "Astro Looter: Survivor"
 tab = "Profile"
-accent = [70, 120, 210]
+color = "blue"
 kind = "Unreal Engine save (Sav_GameData_C)"
 markers = ["/Sav_Gold", "/Sav_Exp"]
 subtitle = "Gold and experience."

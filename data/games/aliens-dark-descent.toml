@@ -1,6 +1,6 @@
 name = "Aliens: Dark Descent"
 tab = "Base"
-accent = [70, 130, 110]
+color = "jade"
 kind = "Aliens: Dark Descent save"
 markers = ["/Marines"]
 subtitle = "Materials, medkits, tools, sentry guns, staff, and marines' experience."

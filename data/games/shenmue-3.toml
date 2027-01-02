@@ -1,6 +1,6 @@
 name = "Shenmue III"
 tab = "Ryo"
-accent = [80, 130, 170]
+color = "blue"
 kind = "Unreal Engine save (S3SaveGame)"
 markers = ["/Money", "/BattleStats/KunFuExp"]
 subtitle = "Money and training experience."

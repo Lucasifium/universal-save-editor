@@ -1,6 +1,6 @@
 name = "Railroad Tycoon II"
 tab = "Companies"
-accent = [150, 110, 50]
+color = "brass"
 kind = "Railroad Tycoon II save"
 markers = ["/Company cash"]
 subtitle = "The cash of every railroad company."

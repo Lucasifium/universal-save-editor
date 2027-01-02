@@ -1,6 +1,6 @@
 name = "Blade & Sword 2"
 tab = "Hero"
-accent = [130, 60, 90]
+color = "orchid"
 kind = "Blade & Sword 2 save"
 markers = ["/Hero/Next level"]
 subtitle = "Money and the party's levels, experience and health."

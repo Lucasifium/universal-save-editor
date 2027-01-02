@@ -1,6 +1,6 @@
 name = "Robot Alchemic Drive"
 tab = "Upgrades"
-accent = [70, 110, 160]
+color = "blue"
 kind = "Robot Alchemic Drive save"
 markers = ["/Saves", "/Upgrades"]
 subtitle = "Upgrades of the pilot and the three robots in every slot, and the controls."

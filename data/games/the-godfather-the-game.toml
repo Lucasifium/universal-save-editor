@@ -1,6 +1,6 @@
 name = "The Godfather: The Game"
 tab = "Player"
-accent = [140, 90, 40]
+color = "copper"
 kind = "The Godfather save"
 markers = ["/Player/Money"]
 subtitle = "Money."

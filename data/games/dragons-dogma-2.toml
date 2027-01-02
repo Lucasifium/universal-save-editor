@@ -1,6 +1,6 @@
 name = "Dragon's Dogma 2"
 tab = "Arisen"
-accent = [170, 120, 70]
+color = "copper"
 kind = "RE Engine save"
 markers = ["/**/MoneySave/_Gold", "/**/MoneySave/_Rim"]
 subtitle = "Gold and Rift Crystals."

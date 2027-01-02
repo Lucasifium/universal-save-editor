@@ -1,6 +1,6 @@
 name = "Journey to the Center of the Earth"
 tab = "Ariane"
-accent = [150, 100, 60]
+color = "copper"
 kind = "Journey to the Center of the Earth save"
 markers = ["/Items"]
 subtitle = "Everything Ariane has found and carries, and solved puzzles."

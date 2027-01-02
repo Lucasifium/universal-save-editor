@@ -1,6 +1,6 @@
 name = "Evil Genius"
 tab = "Base"
-accent = [190, 60, 60]
+color = "coral"
 kind = "Evil Genius save"
 markers = ["/Base/Money", "/Agencies"]
 subtitle = "Money, agency heat, agency notoriety, henchmen, and minion stats."

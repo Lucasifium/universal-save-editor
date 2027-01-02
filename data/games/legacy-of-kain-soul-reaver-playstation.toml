@@ -1,6 +1,6 @@
 name = "Legacy of Kain: Soul Reaver (PlayStation)"
 tab = "Raziel"
-accent = [60, 90, 150]
+color = "blue"
 kind = "Soul Reaver (PlayStation) save"
 markers = ["/Raziel/Health level", "/Glyphs"]
 subtitle = "You can change health, glyph power, abilities and glyphs."

@@ -1,6 +1,6 @@
 name = "Remnant 2"
 tab = "Characters"
-accent = [170, 55, 50]
+color = "coral"
 kind = "Remnant II characters"
 markers = ["/Characters"]
 subtitle = "With more than one character, each entry starts with the character's number."

@@ -1,6 +1,6 @@
 name = "Dark Deception"
 tab = "Ring altar"
-accent = [130, 40, 60]
+color = "rose"
 kind = "Unreal Engine save (BP_DD_SaveGame_C)"
 markers = ["/Total Shards", "/Telepathy Upgrades"]
 subtitle = "Level, lives, soul shards and powers."

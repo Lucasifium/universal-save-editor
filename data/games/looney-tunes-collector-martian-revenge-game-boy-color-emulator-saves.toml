@@ -1,6 +1,6 @@
 name = "Looney Tunes Collector: Martian Revenge! (Game Boy Color, emulator saves)"
 tab = "Items"
-accent = [70, 140, 90]
+color = "jade"
 kind = "Looney Tunes Collector: Martian Revenge! save"
 markers = ["/Gold"]
 subtitle = "You can change gold, Martian Ammo and Life Atoms."

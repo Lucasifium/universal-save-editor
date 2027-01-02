@@ -1,6 +1,6 @@
 name = "Nancy Drew: Danger on Deception Island"
 tab = "Puzzles"
-accent = [60, 130, 130]
+color = "teal"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Deception Island"]
 subtitle = "Which puzzles are solved, with the play time shown."

@@ -621,7 +621,7 @@ pub fn worlds_tab(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
         panel(ui, "On the star map", |ui| {
             ui.horizontal_wrapped(|ui| {
                 for (name, n) in &m.starmap {
-                    ui.label(RichText::new(if *n > 1 { format!("{name} \u{00D7}{n}") } else { name.clone() }).color(accent));
+                    ui.label(RichText::new(if *n > 1 { format!("{name} \u{00D7}{n}") } else { name.clone() }).color(crate::theme::fg(ui, super::accent_of(ui, accent))));
                     ui.label("\u{00B7}");
                 }
             });

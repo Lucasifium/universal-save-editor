@@ -1,6 +1,6 @@
 name = "Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale!! (Switch)"
 tab = "Duelist"
-accent = [230, 60, 50]
+color = "coral"
 markers = ["/user_data/game_money", "/card_data/card_params"]
 subtitle = "Money, wins and duel points."
 place = "GeneralSaveData.json from the game's save data."

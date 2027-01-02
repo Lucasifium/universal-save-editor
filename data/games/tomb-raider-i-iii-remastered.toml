@@ -1,6 +1,6 @@
 name = "Tomb Raider I-III Remastered"
 tab = "Lara"
-accent = [170, 130, 70]
+color = "brass"
 kind = "Tomb Raider I-III Remastered save"
 markers = []
 subtitle = "Medipacks, flares, guns and ammo of every save of Tomb Raider I, II and III, with play time and kills."

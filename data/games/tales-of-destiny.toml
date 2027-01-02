@@ -1,6 +1,6 @@
 name = "Tales of Destiny"
 tab = "Party"
-accent = [80, 150, 110]
+color = "jade"
 kind = "Tales of Destiny save"
 markers = ["/Party/Gald"]
 subtitle = "Money, every character's level and stats."

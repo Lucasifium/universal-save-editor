@@ -1,6 +1,6 @@
 name = "VOEZ (Switch)"
 tab = "Player"
-accent = [120, 170, 200]
+color = "sky"
 kind = "VOEZ save"
 markers = []
 subtitle = "The keys that unlock songs."

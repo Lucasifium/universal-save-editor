@@ -1,6 +1,6 @@
 name = "Carmageddon"
 tab = "Career"
-accent = [190, 50, 40]
+color = "coral"
 kind = "Carmageddon save"
 markers = ["/Career/Credits"]
 subtitle = "Credits, rank and upgrades."

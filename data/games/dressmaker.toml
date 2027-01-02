@@ -1,6 +1,6 @@
 name = "Dressmaker"
 tab = "Shop"
-accent = [220, 130, 170]
+color = "orchid"
 markers = ["/gold", "/unlockedPatterns", "/FILE_FORMAT"]
 subtitle = "Your gold."
 place = "*.json from the game's save folder."

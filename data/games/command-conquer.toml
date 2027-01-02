@@ -1,6 +1,6 @@
 name = "Command & Conquer"
 tab = "Sides"
-accent = [190, 140, 40]
+color = "brass"
 kind = "Command & Conquer save"
 markers = ["/Your side/Credits"]
 subtitle = "Credits of every side."

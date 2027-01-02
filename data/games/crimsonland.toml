@@ -1,6 +1,6 @@
 name = "Crimsonland"
 tab = "Statistics"
-accent = [200, 50, 40]
+color = "coral"
 kind = "XML"
 markers = ["/root/array/=?@id=WEAPONS", "/root/array/=?@id=STATS/node/=?@id=NEST_KILLS/@int"]
 subtitle = "Kills, shots, high scores and how often you played each mode."

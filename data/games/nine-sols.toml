@@ -1,6 +1,6 @@
 name = "Nine Sols"
 tab = "Yi"
-accent = [200, 80, 70]
+color = "coral"
 kind = "Nine Sols save"
 markers = ["/slot/gold", "/slot/level", "/slot/exp"]
 subtitle = "Gold, level, experience, skill points, and deaths."

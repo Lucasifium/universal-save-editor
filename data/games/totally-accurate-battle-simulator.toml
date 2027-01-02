@@ -1,6 +1,6 @@
 name = "Totally Accurate Battle Simulator"
 tab = "TABS"
-accent = [90, 160, 210]
+color = "blue"
 kind = ".NET BinaryFormatter (TABSSave)"
 markers = ["/m_UnlockedSecrets"]
 subtitle = "The secret and legacy units you have unlocked."

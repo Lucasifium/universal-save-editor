@@ -1,6 +1,6 @@
 name = "One Piece: Pirate Warriors 3"
 tab = "Pirates"
-accent = [225, 60, 45]
+color = "coral"
 kind = "One Piece: Pirate Warriors 3 save"
 markers = ["/Characters"]
 subtitle = "Each character's health, attack, defence, special bars and skill slots."

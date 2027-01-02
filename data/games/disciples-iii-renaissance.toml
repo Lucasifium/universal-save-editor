@@ -1,6 +1,6 @@
 name = "Disciples III: Renaissance"
 tab = "Army"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Disciples III save"
 markers = ["/Resources", "/Units"]
 subtitle = "Gold, stone and mana, and your units' HP and attributes, skill points, runes and other items."

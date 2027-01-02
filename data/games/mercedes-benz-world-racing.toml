@@ -1,6 +1,6 @@
 name = "Mercedes-Benz World Racing"
 tab = "Career"
-accent = [90, 130, 170]
+color = "blue"
 kind = "World Racing career"
 markers = ["/Player/Score"]
 subtitle = "Score, cars, tracks and missions."

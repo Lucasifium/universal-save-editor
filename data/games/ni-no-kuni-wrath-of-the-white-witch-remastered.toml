@@ -1,6 +1,6 @@
 name = "Ni no Kuni: Wrath of the White Witch Remastered"
 tab = "Party"
-accent = [90, 170, 210]
+color = "sky"
 kind = "Ni no Kuni save"
 markers = ["/Save/Play time", "/Characters"]
 subtitle = "Each character's and familiar's level, HP, MP and six stats."

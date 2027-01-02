@@ -1,6 +1,6 @@
 name = "Resident Evil 2 (2019)"
 tab = "Records"
-accent = [150, 30, 30]
+color = "coral"
 kind = "RE Engine save"
 markers = ["/#7c416083/GameSaveDataList/@3746915109/SaveTimes", "/#7c416083/GameSaveDataList/@3066583330/StartTimeOfRecord054"]
 subtitle = "Records, rank and play time, and the counts in the inventory and the item box."

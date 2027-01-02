@@ -1,6 +1,6 @@
 name = "Mario & Luigi: Superstar Saga + Bowser's Minions"
 tab = "Brothers"
-accent = [200, 70, 60]
+color = "coral"
 kind = "Superstar Saga (3DS) save"
 markers = []
 subtitle = "Coins, the brothers, items, gear and beans."

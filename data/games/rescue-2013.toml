@@ -1,6 +1,6 @@
 name = "Rescue 2013: Everyday Heroes"
 tab = "Crew"
-accent = [220, 50, 40]
+color = "coral"
 kind = ".NET BinaryFormatter (SaveGame)"
 markers = ["/_data/=?type=funds/funds", "/_data/=?type=character/fitnesslevel"]
 subtitle = "Funds, and the fitness, skill, missions and morale of every crew member."

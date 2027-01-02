@@ -1,6 +1,6 @@
 name = "Onimusha 3: Demon Siege"
 tab = "Items"
-accent = [120, 40, 60]
+color = "rose"
 kind = "Onimusha 3 save"
 markers = ["/Info/Slots in use"]
 subtitle = "Souls, and Samanosuke's items and arrows in each slot."

@@ -1,6 +1,6 @@
 name = "The Tenants"
 tab = "Landlord"
-accent = [230, 170, 70]
+color = "brass"
 markers = ["/GameState/Finances/Money", "/GameState/Progression/PlayerUnlocks"]
 subtitle = "Money, level, experience, skill points, unlocks, and tenants' mood."
 place = 'save0.sav (one file per slot) from AppData\LocalLow\Ancient Forge Studio\The Tenants\Save Files.'

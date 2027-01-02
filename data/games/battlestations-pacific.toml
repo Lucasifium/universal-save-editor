@@ -1,6 +1,6 @@
 name = "Battlestations: Pacific"
 tab = "Campaign"
-accent = [70, 110, 160]
+color = "blue"
 kind = "Lua table"
 markers = ["/Difficulty", "/JapanNoseArt", "/Score/missionScores"]
 subtitle = "The player's name, the campaign difficulty, and the best score and number of plays of every mission."

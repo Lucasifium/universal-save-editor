@@ -1,6 +1,6 @@
 name = "The Pathless"
 tab = "Hunter"
-accent = [90, 170, 150]
+color = "teal"
 kind = "Unreal Engine properties"
 markers = ["/ProgressData/CollectibleCountData/ESquidCollectibleType::Crystal", "/CharacterData/HunterSpirit"]
 subtitle = "Crystals, spirit and statistics."

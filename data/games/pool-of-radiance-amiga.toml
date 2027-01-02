@@ -1,6 +1,6 @@
 name = "Pool of Radiance (Amiga)"
 tab = "Character"
-accent = [190, 150, 60]
+color = "brass"
 kind = "Pool of Radiance character"
 markers = []
 subtitle = "You can change the experience, Hit Points, abilities and money."

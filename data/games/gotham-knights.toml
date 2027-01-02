@@ -1,6 +1,6 @@
 name = "Gotham Knights"
 tab = "Heroes"
-accent = [70, 130, 210]
+color = "blue"
 kind = "Unreal Engine save (MHeroSaveClient)"
 markers = ["/PlayerProfiles/0/HeroProfiles/0/AbilityPoints", "/PlayerProfiles/0/SalvageTotal"]
 subtitle = "Ability points and experience of all four heroes, and salvage."

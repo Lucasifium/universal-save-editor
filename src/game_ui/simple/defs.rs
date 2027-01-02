@@ -16,7 +16,12 @@ use crate::packed_text::game_definitions;
 pub struct Def {
     pub name: String,
     pub tab: String,
-    pub accent: [u8; 3],
+    /// One of `theme::GAME_COLORS`; absent, one is picked by the game's name.
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub color: String,
+    /// The colour as older files give it, in RGB: the nearest of `theme::GAME_COLORS` is used.
+    #[serde(default, skip_serializing)]
+    pub accent: Option<[u8; 3]>,
     /// The kind name the reader gives the save; absent for a plain JSON save.
     #[serde(default)]
     pub kind: Option<String>,
@@ -162,6 +167,9 @@ impl Def {
         if self.markers.iter().chain(&self.plain).any(|m| !m.starts_with('/')) {
             return bad("markers and plain must be pointers starting with /");
         }
+        if !self.color.is_empty() && !crate::theme::GAME_COLORS.iter().any(|(n, _)| *n == self.color) {
+            return bad("color must be one of theme::GAME_COLORS");
+        }
         // The dialog before a save says it once, for every game.
         if ["Close the game first.", "Close the emulator first."].iter().any(|s| [&self.subtitle, &self.place, &self.note].iter().any(|t| t.contains(s))) {
             return bad("the header need not say to close the game: the save dialog does");
@@ -207,7 +215,10 @@ impl Def {
         Spec {
             name,
             tab: leak(&self.tab),
-            accent: (self.accent[0], self.accent[1], self.accent[2]),
+            color: match self.accent {
+                Some([r, g, b]) if self.color.is_empty() => crate::theme::nearest_game_color(eframe::egui::Color32::from_rgb(r, g, b)),
+                _ => leak(&self.color),
+            },
             kind: self.kind.as_deref().map(leak),
             markers: leak_strs(&self.markers),
             subtitle: leak(&self.subtitle),
@@ -258,7 +269,8 @@ impl Def {
         Def {
             name: s.name.into(),
             tab: s.tab.into(),
-            accent: [s.accent.0, s.accent.1, s.accent.2],
+            color: s.color.into(),
+            accent: None,
             kind: s.kind.map(str::to_string),
             markers: strs(s.markers),
             subtitle: s.subtitle.into(),
@@ -320,7 +332,10 @@ impl Def {
             o.push_str("]\n");
             o
         };
-        let mut o = format!("name = {}\ntab = {}\naccent = [{}, {}, {}]\n", q(&self.name), q(&self.tab), self.accent[0], self.accent[1], self.accent[2]);
+        let mut o = format!("name = {}\ntab = {}\n", q(&self.name), q(&self.tab));
+        if !self.color.is_empty() {
+            o.push_str(&format!("color = {}\n", q(&self.color)));
+        }
         if let Some(k) = &self.kind {
             o.push_str(&format!("kind = {}\n", q(k)));
         }
@@ -449,8 +464,10 @@ mod tests {
 
     #[test]
     fn mistakes_in_a_definition_are_reported() {
-        let ok = "name = \"G\"\ntab = \"T\"\naccent = [1, 2, 3]\nmarkers = [\"/a\"]\nsubtitle = \"S\"\n";
+        let ok = "name = \"G\"\ntab = \"T\"\ncolor = \"leaf\"\nmarkers = [\"/a\"]\nsubtitle = \"S\"\n";
         assert!(Def::parse(ok).is_ok());
+        assert!(Def::parse(&ok.replace("leaf", "olive")).is_err(), "colours are those of the program");
+        assert!(Def::parse(&ok.replace("color = \"leaf\"", "accent = [1, 2, 3]")).is_ok(), "older files stay valid");
         assert!(Def::parse(&format!("{ok}colour = 3\n")).is_err(), "unknown keys are refused");
         assert!(Def::parse(&ok.replace("\"/a\"", "\"a\"")).is_err(), "pointers start with /");
         assert!(Def::parse(&format!("{ok}[[lists]]\ntitle = \"L\"\npath = \"/x\"\nshape = \"array\"\n")).is_err(), "array lists need keys");

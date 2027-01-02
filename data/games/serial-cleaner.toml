@@ -1,6 +1,6 @@
 name = "Serial Cleaner"
 tab = "Progress"
-accent = [210, 70, 70]
+color = "coral"
 markers = ["/completedNightLevels", "/gameLevels", "/droppedBodies"]
 subtitle = "Finished day and night levels and each level's state."
 place = "data.sav."

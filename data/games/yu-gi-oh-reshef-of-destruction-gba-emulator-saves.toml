@@ -1,6 +1,6 @@
 name = "Yu-Gi-Oh! Reshef of Destruction (GBA, emulator saves)"
 tab = "Save"
-accent = [130, 70, 150]
+color = "violet"
 kind = "Yu-Gi-Oh! Reshef of Destruction save"
 markers = ["/Money"]
 subtitle = "Money."

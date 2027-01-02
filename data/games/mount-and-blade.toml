@@ -1,6 +1,6 @@
 name = "Mount & Blade"
 tab = "Character"
-accent = [150, 90, 40]
+color = "copper"
 kind = "Mount & Blade (2008) save"
 markers = ["/Player/Gold", "/Player/Skills", "/Companions"]
 subtitle = "Gold, experience, attributes, skills, companions and troops."

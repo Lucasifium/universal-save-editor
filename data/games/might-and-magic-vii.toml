@@ -1,6 +1,6 @@
 name = "Might and Magic VII: For Blood and Honor"
 tab = "Party"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Might and Magic VII save"
 markers = ["/Party/Gold", "/Characters"]
 subtitle = "Gold, food, alignment, level, experience, skill points, attributes, resistances, skills, and spells."

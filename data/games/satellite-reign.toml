@@ -1,6 +1,6 @@
 name = "Satellite Reign"
 tab = "Syndicate"
-accent = [60, 200, 220]
+color = "sky"
 kind = "XML"
 markers = ["/SaveGame/m_MoneyManagerSave/m_PlayersCurrentFunds"]
 subtitle = "Your funds, the progress counters and each agent's level and skill points."

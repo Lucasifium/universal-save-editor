@@ -1,6 +1,6 @@
 name = "American Conquest: Fight Back"
 tab = "Campaigns"
-accent = [120, 110, 60]
+color = "brass"
 kind = "American Conquest: Fight Back profile"
 markers = ["/Campaigns"]
 subtitle = "Which campaign missions are open."

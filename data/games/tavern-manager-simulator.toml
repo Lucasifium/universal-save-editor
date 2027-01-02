@@ -1,6 +1,6 @@
 name = "Tavern Manager Simulator"
 tab = "Tavern"
-accent = [150, 100, 50]
+color = "copper"
 kind = "XML"
 markers = ["/Root/jsonObject/ListData/=?@name=FinanceManager/dataObj/goldCount", "/Root/jsonObject/ListData/=?@name=PrestigeManager/dataObj/count"]
 subtitle = "Gold, debt, prestige, stock and staff experience."

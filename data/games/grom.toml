@@ -1,6 +1,6 @@
 name = "Grom"
 tab = "Heroes"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Grom save"
 markers = []
 subtitle = "Health, weapon skills and items of every hero in the party."

@@ -1,6 +1,6 @@
 name = "Might and Magic IX: Writ of Fate"
 tab = "Party"
-accent = [130, 70, 60]
+color = "coral"
 kind = "Might and Magic IX save"
 markers = ["/Party/Gold", "/Skills"]
 subtitle = "Gold, experience, attributes, skills, spells and items of your four characters."

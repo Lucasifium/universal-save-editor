@@ -1,6 +1,6 @@
 name = "Nancy Drew: Message in a Haunted Mansion"
 tab = "Puzzles"
-accent = [130, 80, 60]
+color = "coral"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Haunted Mansion"]
 subtitle = "Which puzzles are solved, with the play time shown."

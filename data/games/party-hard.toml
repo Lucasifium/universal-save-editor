@@ -1,6 +1,6 @@
 name = "Party Hard"
 tab = "Progress"
-accent = [200, 60, 150]
+color = "orchid"
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/levelPool", "/characterPool", "/playedLevelNum"]
 subtitle = "The score, time and completion of every level, and which characters are open."

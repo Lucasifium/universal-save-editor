@@ -1,6 +1,6 @@
 name = "Myst"
 tab = "Pages"
-accent = [70, 110, 150]
+color = "blue"
 kind = "Myst save"
 markers = ["/Island"]
 subtitle = "Red and blue pages, the page in hand and the marker switches."

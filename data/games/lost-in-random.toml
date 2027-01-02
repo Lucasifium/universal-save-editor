@@ -1,6 +1,6 @@
 name = "Lost in Random"
 tab = "Coins"
-accent = [120, 90, 160]
+color = "violet"
 markers = ["/inventory/coins", "/inventory/deckCards"]
 subtitle = "The coins you carry."
 place = 'SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random.'

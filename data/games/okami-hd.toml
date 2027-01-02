@@ -1,6 +1,6 @@
 name = "Okami HD"
 tab = "Amaterasu"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Okami HD save"
 markers = ["/General"]
 subtitle = "Money, praise, health, food, ink, items and treasures of every save slot."

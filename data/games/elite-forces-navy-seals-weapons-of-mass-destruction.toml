@@ -1,6 +1,6 @@
 name = "Elite Forces: Navy SEALs - Weapons of Mass Destruction"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Elite Forces: Navy SEALs 2 save"
 markers = ["/Player/Health"]
 subtitle = "Health and ammo of a saved game."

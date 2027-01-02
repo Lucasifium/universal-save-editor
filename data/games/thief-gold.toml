@@ -1,6 +1,6 @@
 name = "Thief Gold"
 tab = "Garrett"
-accent = [120, 90, 46]
+color = "brass"
 kind = "Thief: The Dark Project save"
 markers = ["/Garrett/Save"]
 subtitle = "Health, arrows, potions and bombs."

@@ -1,6 +1,6 @@
 name = "Postal 2"
 tab = "Player"
-accent = [160, 60, 50]
+color = "coral"
 kind = "Postal 2 save"
 markers = ["/Save/Level"]
 subtitle = "Health, armor, money, items and ammo."

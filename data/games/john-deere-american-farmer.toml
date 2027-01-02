@@ -1,6 +1,6 @@
 name = "John Deere: American Farmer"
 tab = "Farm"
-accent = [90, 150, 60]
+color = "leaf"
 kind = "XML"
 markers = ["/World/money", "/World/leisuresatisfaction"]
 subtitle = "Money and loan."

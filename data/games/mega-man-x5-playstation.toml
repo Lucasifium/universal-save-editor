@@ -1,6 +1,6 @@
 name = "Mega Man X5 (PlayStation)"
 tab = "X"
-accent = [40, 100, 200]
+color = "blue"
 kind = "Mega Man X5 save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change max health and weapon energy of X and Zero, and tanks."

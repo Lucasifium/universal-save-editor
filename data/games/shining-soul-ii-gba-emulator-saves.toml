@@ -1,6 +1,6 @@
 name = "Shining Soul II (GBA, emulator saves)"
 tab = "Characters"
-accent = [80, 110, 170]
+color = "blue"
 kind = "Shining Soul II save"
 markers = ["/Info/Slots in use"]
 subtitle = "Stats, status points and skill points."

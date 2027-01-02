@@ -1,6 +1,6 @@
 name = "Rad Rodgers"
 tab = "Rad"
-accent = [110, 80, 210]
+color = "indigo"
 kind = "Unreal Engine save (RadSaveGame)"
 markers = ["/Progress/TotalGems", "/Progress/DustySlam"]
 subtitle = "Ammo, extra lives, gems and level progress."

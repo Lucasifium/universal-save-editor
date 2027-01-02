@@ -1,6 +1,6 @@
 name = "FTL: Faster Than Light profile"
 tab = "Profile"
-accent = [60, 150, 200]
+color = "sky"
 kind = "FTL profile"
 markers = ["/Ships/Kestrel Cruiser", "/Statistics/Victories"]
 subtitle = "The ships and layouts you have unlocked, your lifetime statistics and the crew records."

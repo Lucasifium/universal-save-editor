@@ -1,6 +1,6 @@
 name = "Final Fantasy Tactics Advance (GBA, emulator saves)"
 tab = "Clan"
-accent = [70, 120, 190]
+color = "blue"
 kind = "Final Fantasy Tactics Advance save"
 markers = []
 subtitle = "Gil, every clan member's level, stats and abilities, and every item."

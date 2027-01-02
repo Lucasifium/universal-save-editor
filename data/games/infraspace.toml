@@ -1,6 +1,6 @@
 name = "InfraSpace"
 tab = "Colony"
-accent = [70, 150, 200]
+color = "blue"
 kind = "InfraSpace save"
 markers = ["/Resources", "/Research"]
 subtitle = "The colony's resources, the research and the rules of the world."

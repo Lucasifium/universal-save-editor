@@ -1,6 +1,6 @@
 name = "Okami (PlayStation 2)"
 tab = "Amaterasu"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Okami (PlayStation 2) save"
 markers = ["/General/Yen"]
 subtitle = "Money, health and items."

@@ -1,6 +1,6 @@
 name = "Activision Anthology (PlayStation 2)"
 tab = "Extras"
-accent = [170, 90, 40]
+color = "copper"
 kind = "Activision Anthology save"
 markers = ["/Modes"]
 subtitle = "You can change game modes, commercials, and patches."

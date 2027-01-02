@@ -1,6 +1,6 @@
 name = "Milki Delivery"
 tab = "Courier"
-accent = [100, 160, 230]
+color = "blue"
 markers = ["/PlayerSaveData/Money", "/PlayerSaveData/CowHappinessValue", "/ProgressSaveData"]
 subtitle = "Money, energy, the day, the cow's happiness and the items you carry."
 place = "RELEASE10_mainsavedata.json from the game's save folder."

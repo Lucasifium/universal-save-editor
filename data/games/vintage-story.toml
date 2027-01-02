@@ -1,6 +1,6 @@
 name = "Vintage Story"
 tab = "Player"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Vintage Story world"
 markers = ["/Health/Health"]
 subtitle = "Health, food, hotbar, and backpack."

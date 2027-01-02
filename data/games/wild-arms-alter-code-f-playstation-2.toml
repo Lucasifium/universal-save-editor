@@ -1,6 +1,6 @@
 name = "Wild Arms Alter Code: F (PlayStation 2)"
 tab = "Party"
-accent = [150, 100, 60]
+color = "copper"
 kind = "Wild Arms Alter Code: F save"
 markers = ["/Party/Gella", "/Characters/Rudy"]
 subtitle = "You can change gella, every character's level, experience, HP and MP, and items."

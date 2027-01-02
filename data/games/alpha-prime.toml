@@ -1,6 +1,6 @@
 name = "Alpha Prime"
 tab = "Player"
-accent = [180, 90, 40]
+color = "copper"
 kind = "Alpha Prime save"
 markers = ["/Player/Health"]
 subtitle = "Health, oxygen and ammo."

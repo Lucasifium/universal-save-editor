@@ -1,6 +1,6 @@
 name = "Carmageddon II: Carpocalypse Now"
 tab = "Saves"
-accent = [170, 50, 40]
+color = "coral"
 kind = "Carmageddon II save"
 markers = ["/Saves"]
 subtitle = "Credits and the upgrades of every saved game."

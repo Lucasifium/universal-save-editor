@@ -16,8 +16,8 @@ pub fn dying_light(ui: &mut Ui, cx: &mut GameCtx) {
         dying_light_items(ui, cx, list);
     }
     panel(ui, "Skill trees", |ui| {
-        crate::game_ui::columns(ui, 420.0, trees.len(), |ui, i| {
-            let side = if ui.available_width() < 400.0 { egui::Layout::top_down(egui::Align::Min) } else { egui::Layout::left_to_right(egui::Align::Center) };
+        crate::game_ui::columns(ui, 560.0, trees.len(), |ui, i| {
+            let side = if ui.available_width() < 560.0 { egui::Layout::top_down(egui::Align::Min) } else { egui::Layout::left_to_right(egui::Align::Center) };
             ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), 0.0), side, |ui| {
                 cx.row_fixed(ui, &trees[i], &join("/Skill trees", &trees[i]), 100.0, 60.0);
                 cx.row_fixed(ui, "Experience", &join("/Experience", &trees[i]), 100.0, 100.0);

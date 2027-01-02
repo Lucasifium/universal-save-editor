@@ -1,6 +1,6 @@
 name = "Airline Tycoon First Class"
 tab = "Airlines"
-accent = [60, 120, 200]
+color = "blue"
 kind = "Airline Tycoon First Class save"
 markers = ["/Airlines/1/Money"]
 subtitle = "The money of all four airlines."

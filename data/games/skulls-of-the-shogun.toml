@@ -1,6 +1,6 @@
 name = "Skulls of the Shogun"
 tab = "Campaign"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Skulls of the Shogun campaign"
 markers = ["/General/Experience"]
 subtitle = "Experience, and the unlocked levels and gold skulls of the campaign."

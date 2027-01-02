@@ -1,6 +1,6 @@
 name = "Nancy Drew: The Captive Curse"
 tab = "Progress"
-accent = [150, 80, 70]
+color = "coral"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Captive Curse"]
 subtitle = "Your money and which puzzles are solved."

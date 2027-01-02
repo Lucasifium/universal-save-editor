@@ -1,6 +1,6 @@
 name = "Star Trek: Elite Force II"
 tab = "Player"
-accent = [52, 96, 150]
+color = "blue"
 kind = "Star Trek: Elite Force II save"
 markers = ["/Player/Health"]
 subtitle = "Health and ammo."

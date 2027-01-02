@@ -1,6 +1,6 @@
 name = "Disgaea 6 Complete"
 tab = "Party"
-accent = [200, 70, 90]
+color = "rose"
 kind = "Disgaea 6 save"
 markers = ["/Characters/1/Level"]
 subtitle = "HL, Juice Bar, character levels, experience, mana, karma, stats, and item stats."

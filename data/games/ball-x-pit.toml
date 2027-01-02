@@ -1,6 +1,6 @@
 name = "BALL x PIT"
 tab = "Homestead"
-accent = [200, 120, 70]
+color = "copper"
 kind = "BALL x PIT save"
 markers = ["/NumResources/0", "/Chars/0/Lvl", "/CurDay"]
 subtitle = "Your homestead's resources, the day, and each character's level and experience."

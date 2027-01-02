@@ -1,6 +1,6 @@
 name = "Dungeon Siege II"
 tab = "Party"
-accent = [150, 80, 50]
+color = "coral"
 kind = "Dungeon Siege II save"
 markers = ["/Party/1/Level"]
 subtitle = "Skill and power ranks for everyone in the party."

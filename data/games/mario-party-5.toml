@@ -1,6 +1,6 @@
 name = "Mario Party 5"
 tab = "Statistics"
-accent = [70, 120, 200]
+color = "blue"
 kind = "Mario Party 5 save"
 markers = []
 subtitle = "Total stars, Super Duel points and the board records of every character in all three files."

@@ -1,6 +1,6 @@
 name = "Emergency 3 and 4"
 tab = "Campaign"
-accent = [200, 60, 50]
+color = "coral"
 kind = "XML"
 markers = ["/progress/missions/mission", "/progress/medals"]
 subtitle = "The score of every finished mission in Emergency 3 and Emergency 4."

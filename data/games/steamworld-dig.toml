@@ -1,6 +1,6 @@
 name = "SteamWorld Dig"
 tab = "Profiles"
-accent = [190, 130, 50]
+color = "copper"
 kind = "XML"
 markers = ["/Session/CurrentProfile", "/Session/Profiles/Profile/0/TotalOrbs"]
 subtitle = "Experience, orbs, depth, deaths and time played of each profile."

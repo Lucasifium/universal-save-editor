@@ -1,6 +1,6 @@
 name = "System Shock (1994)"
 tab = "Hacker"
-accent = [60, 160, 120]
+color = "jade"
 kind = "System Shock save"
 markers = ["/Hacker/Health", "/Ammo clips"]
 subtitle = "Health, energy, cyberspace integrity, difficulty, ammo, patches, and explosives."

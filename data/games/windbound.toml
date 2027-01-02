@@ -1,6 +1,6 @@
 name = "Windbound"
 tab = "Kara"
-accent = [50, 140, 170]
+color = "sky"
 markers = ["/m_UserSlotStates/0/m_UserState/m_PlayerMetaState"]
 subtitle = "Sea shards."
 place = 'Profile.json from AppData\LocalLow\5 Lives Studios\Windbound\Saves.'

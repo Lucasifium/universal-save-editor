@@ -1,6 +1,6 @@
 name = "Test Drive Unlimited 2"
 tab = "Driver"
-accent = [60, 150, 200]
+color = "sky"
 kind = "Test Drive Unlimited 2 save"
 markers = ["/Driver/Money"]
 subtitle = "Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car."

@@ -1,6 +1,6 @@
 name = "Dynasty Warriors 8: Xtreme Legends Complete Edition"
 tab = "Officers"
-accent = [200, 90, 50]
+color = "coral"
 kind = "Dynasty Warriors 8: Xtreme Legends save"
 markers = ["/Resources/Gold"]
 subtitle = "Gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars."

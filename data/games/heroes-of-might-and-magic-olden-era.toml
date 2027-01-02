@@ -1,6 +1,6 @@
 name = "Heroes of Might and Magic: Olden Era"
 tab = "Kingdom"
-accent = [92, 140, 200]
+color = "blue"
 markers = ["/sides/array/0/res/gold/value", "/daysInGameCount", "/heroes/list"]
 subtitle = "Every side's resources, and the movement, mana, experience and army of side 1's heroes."
 place = 'quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer.'

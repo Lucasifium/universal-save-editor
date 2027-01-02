@@ -1,6 +1,6 @@
 name = "Lifeslide (Switch)"
 tab = "Flight"
-accent = [120, 180, 230]
+color = "blue"
 kind = "JSON"
 markers = ["/save__save_0/valueString/matter", "/save__save_0/valueString/collectedPlaneParts"]
 subtitle = "The matter you have to spend."

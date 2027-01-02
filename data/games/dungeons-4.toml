@@ -1,6 +1,6 @@
 name = "Dungeons 4"
 tab = "Dungeon"
-accent = [140, 40, 90]
+color = "orchid"
 kind = "Dungeons 4 save"
 markers = ["/Stores"]
 subtitle = "The gold, evilness and mana in store, up to what there is room for."

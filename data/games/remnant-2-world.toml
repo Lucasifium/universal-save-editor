@@ -1,6 +1,6 @@
 name = "Remnant 2 (worlds)"
 tab = "World"
-accent = [170, 55, 50]
+color = "coral"
 kind = "Remnant II world"
 markers = ["/Overview"]
 subtitle = "Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in."

@@ -1,6 +1,6 @@
 name = "Antonball Deluxe"
 tab = "Coins"
-accent = [240, 170, 40]
+color = "brass"
 markers = ["/currency", "/unlocks1", "/keybinds0"]
 subtitle = "The coins you have to spend."
 place = 'antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe.'

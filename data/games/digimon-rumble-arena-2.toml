@@ -1,6 +1,6 @@
 name = "Digimon Rumble Arena 2"
 tab = "Unlocks"
-accent = [230, 150, 40]
+color = "copper"
 kind = "Digimon Rumble Arena 2 save"
 markers = ["/Unlocks/Duskmon"]
 subtitle = "Characters and arenas."

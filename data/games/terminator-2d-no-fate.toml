@@ -1,6 +1,6 @@
 name = "Terminator 2D: NO FATE"
 tab = "Story"
-accent = [190, 40, 40]
+color = "coral"
 kind = ".NET BinaryFormatter (StatsBlob)"
 markers = ["/storyContinues", "/bossRushModeUnlocked"]
 subtitle = "The modes you have opened, and the score and continues of your story run."

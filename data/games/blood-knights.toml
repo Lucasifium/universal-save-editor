@@ -1,6 +1,6 @@
 name = "Blood Knights"
 tab = "Player"
-accent = [170, 40, 45]
+color = "coral"
 kind = "Blood Knights save"
 markers = ["/Player/Gold"]
 subtitle = "Your gold."

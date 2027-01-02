@@ -1,6 +1,6 @@
 name = "The Beast Within: A Gabriel Knight Mystery"
 tab = "Inventory"
-accent = [150, 110, 70]
+color = "copper"
 kind = "Gabriel Knight 2 save"
 markers = ["/Inventory/Talisman"]
 subtitle = "The score, and who is carrying each item."

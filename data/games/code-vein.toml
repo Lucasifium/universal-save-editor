@@ -1,6 +1,6 @@
 name = "Code Vein"
 tab = "Revenant"
-accent = [170, 40, 50]
+color = "rose"
 kind = "Code Vein save"
 markers = ["/Player/Haze", "/Player/Level"]
 subtitle = "Haze, level and the materials, valuables and supplies you carry, under the game's own item codes."

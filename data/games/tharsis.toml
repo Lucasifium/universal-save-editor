@@ -1,6 +1,6 @@
 name = "Tharsis"
 tab = "Mission"
-accent = [180, 80, 40]
+color = "coral"
 kind = ".NET BinaryFormatter (SaveData)"
 markers = ["/progress/cannibalismSupplies", "/progress/astronaut0"]
 subtitle = "Supplies, hull and research, and the health, dice and stress of the crew."

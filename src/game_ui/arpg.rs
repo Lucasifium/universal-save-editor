@@ -106,7 +106,7 @@ pub fn grim_dawn(ui: &mut Ui, cx: &mut GameCtx) {
             panel(ui, "Equipped", |ui| {
                 ui.horizontal_wrapped(|ui| {
                     for e in eq.iter().filter_map(Value::as_str) {
-                        ui.label(egui::RichText::new(e).color(crate::theme::fg(ui, accent)));
+                        ui.label(egui::RichText::new(e).color(crate::theme::fg(ui, super::accent_of(ui, accent))));
                         ui.add_space(8.0);
                     }
                 });

@@ -1,6 +1,6 @@
 name = "Super Bomberman R (Switch)"
 tab = "Player"
-accent = [60, 120, 200]
+color = "blue"
 kind = "Super Bomberman R save"
 markers = []
 subtitle = "Coins."

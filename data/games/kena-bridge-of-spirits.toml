@@ -1,6 +1,6 @@
 name = "Kena: Bridge of Spirits"
 tab = "Kena"
-accent = [70, 140, 150]
+color = "sky"
 kind = "Kena: Bridge of Spirits save"
 markers = ["/Kena/Crystals"]
 subtitle = "Crystals, Rot, health upgrades, abilities and hats."

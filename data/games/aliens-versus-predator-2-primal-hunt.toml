@@ -1,6 +1,6 @@
 name = "Aliens versus Predator 2: Primal Hunt"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Aliens versus Predator 2: Primal Hunt save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor and ammo of a saved game."

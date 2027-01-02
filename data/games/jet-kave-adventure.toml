@@ -1,6 +1,6 @@
 name = "Jet Kave Adventure"
 tab = "Kave"
-accent = [240, 140, 50]
+color = "copper"
 markers = ["/m_currency", "/m_jetpackLvl", "/m_slidingshotAmmo"]
 subtitle = "Money, slingshot ammo and every upgrade level."
 place = 'SaveData1 (one file per slot) from AppData\LocalLow\7Levels\Jet Kave Adventure\<id>.'

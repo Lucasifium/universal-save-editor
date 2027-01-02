@@ -1,6 +1,6 @@
 name = "Mutant Year Zero: Road to Eden"
 tab = "Squad"
-accent = [150, 170, 70]
+color = "leaf"
 kind = "Unreal Engine save (ZoneSavegame)"
 markers = ["/Inventory/Scrap", "/PlayerUnits", "/Ark/Population"]
 subtitle = "Scrap, weapon parts, squad level, health, sanity, and mutation points."

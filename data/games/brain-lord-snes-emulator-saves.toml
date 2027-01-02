@@ -1,6 +1,6 @@
 name = "Brain Lord (SNES, emulator saves)"
 tab = "Save"
-accent = [70, 90, 170]
+color = "indigo"
 kind = "Brain Lord save"
 markers = ["/Info/Slots in use"]
 subtitle = "Gold in both save slots."

@@ -1,6 +1,6 @@
 name = "Ratchet: Deadlocked"
 tab = "Status"
-accent = [150, 60, 170]
+color = "violet"
 kind = "Ratchet: Deadlocked save"
 markers = []
 subtitle = "Bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points."

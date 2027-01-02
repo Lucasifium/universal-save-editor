@@ -1,6 +1,6 @@
 name = "Road Redemption"
 tab = "Rider"
-accent = [200, 70, 40]
+color = "coral"
 kind = "XML"
 markers = ["/PlayerSave/maxHealthUpRank", "/PlayerSave/MoneyAcquired"]
 subtitle = "Upgrade ranks, unlocks, bikes, armor, kills and the XP carried over."

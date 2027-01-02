@@ -1,6 +1,6 @@
 name = "Virus: The Game"
 tab = "Game"
-accent = [60, 140, 90]
+color = "jade"
 kind = "Virus: The Game save"
 markers = ["/Game/Level"]
 subtitle = "The level you play."

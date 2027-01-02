@@ -1,6 +1,6 @@
 name = "Prince of Persia: The Lost Crown"
 tab = "Sargon"
-accent = [80, 160, 200]
+color = "sky"
 markers = ["/m_list", "/m_worldDataGUID", "/m_levelDataGUID"]
 subtitle = "Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades."
 place = 'PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves.'

@@ -1,6 +1,6 @@
 name = "The Surge"
 tab = "Player"
-accent = [225, 130, 45]
+color = "copper"
 kind = "The Surge save"
 markers = ["/Player/Tech scrap banked"]
 subtitle = "Your tech scrap, and the upgrade materials you hold."

@@ -1,6 +1,6 @@
 name = "Mega Man Battle Network (GBA, emulator saves)"
 tab = "Stats"
-accent = [40, 110, 190]
+color = "blue"
 kind = "Mega Man Battle Network save"
 markers = ["/MegaMan/Zenny", "/MegaMan/Buster attack"]
 subtitle = "You can change Zenny, HP, and buster upgrades."

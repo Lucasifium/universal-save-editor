@@ -1,6 +1,6 @@
 name = "Duke Nukem 64 (N64, emulator saves)"
 tab = "Duke"
-accent = [190, 60, 40]
+color = "coral"
 kind = "Duke Nukem 64 save"
 markers = ["/General/Health"]
 subtitle = "You can change health, armor, ammo, weapons and equipment."

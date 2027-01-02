@@ -1,6 +1,6 @@
 name = "World of Final Fantasy (Switch, PS Vita)"
 tab = "Mirages"
-accent = [80, 110, 180]
+color = "blue"
 kind = "World of Final Fantasy save"
 markers = []
 subtitle = "Gil, each mirage's experience and the items you own."

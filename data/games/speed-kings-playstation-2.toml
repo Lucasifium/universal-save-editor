@@ -1,6 +1,6 @@
 name = "Speed Kings (PlayStation 2)"
 tab = "Challenges"
-accent = [160, 60, 40]
+color = "coral"
 kind = "Speed Kings save"
 markers = ["/Challenges"]
 subtitle = "You can change respect challenges."

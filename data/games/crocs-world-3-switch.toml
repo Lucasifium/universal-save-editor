@@ -1,6 +1,6 @@
 name = "Croc's World 3 (Switch)"
 tab = "Progress"
-accent = [90, 180, 80]
+color = "leaf"
 kind = ".NET BinaryFormatter (settingsData)"
 markers = ["/levelsCompleted2", "/levelCrocPosition"]
 subtitle = "How many levels are finished in each half, which opens the ones after them."

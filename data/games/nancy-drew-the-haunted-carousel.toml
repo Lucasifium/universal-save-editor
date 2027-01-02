@@ -1,6 +1,6 @@
 name = "Nancy Drew: The Haunted Carousel"
 tab = "Puzzles"
-accent = [110, 90, 160]
+color = "violet"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Carousel"]
 subtitle = "Which puzzles are solved, with the play time shown."

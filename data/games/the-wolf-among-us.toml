@@ -1,6 +1,6 @@
 name = "The Wolf Among Us"
 tab = "Bigby"
-accent = [150, 60, 140]
+color = "orchid"
 kind = "The Wolf Among Us save"
 markers = ["/Story/Values listed"]
 subtitle = "What happened in each episode, yes or no."

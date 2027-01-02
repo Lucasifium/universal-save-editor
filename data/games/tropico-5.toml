@@ -1,6 +1,6 @@
 name = "Tropico 5"
 tab = "Dynasty"
-accent = [40, 150, 140]
+color = "teal"
 kind = "Tropico 5 dynasty"
 markers = ["/Swiss bank account"]
 subtitle = "It holds your dynasty and its Swiss bank account."

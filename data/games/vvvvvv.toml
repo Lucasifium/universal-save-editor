@@ -1,6 +1,6 @@
 name = "VVVVVV"
 tab = "Captain"
-accent = [80, 200, 230]
+color = "sky"
 kind = "XML"
 markers = ["/Save/Data/worldmap", "/Save/Data/trinkets", "/Save/Data/deathcounts"]
 subtitle = "Trinkets, deaths, flips and play time of the saved game."

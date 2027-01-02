@@ -1,6 +1,6 @@
 name = "Terminator 3: The Redemption (GameCube)"
 tab = "Terabytes"
-accent = [170, 50, 50]
+color = "coral"
 kind = "Terminator 3: The Redemption save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change the terabytes that pay for upgrades."

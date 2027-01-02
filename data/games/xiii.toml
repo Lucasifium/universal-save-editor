@@ -1,6 +1,6 @@
 name = "XIII"
 tab = "Saves"
-accent = [180, 50, 50]
+color = "coral"
 kind = "XIII profile"
 markers = ["/Saves"]
 subtitle = "Health, armor, medkits and ammunition in each of the profile's saves."

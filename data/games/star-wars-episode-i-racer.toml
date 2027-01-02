@@ -1,6 +1,6 @@
 name = "Star Wars Episode I: Racer"
 tab = "Pilot"
-accent = [200, 140, 70]
+color = "copper"
 kind = "Star Wars Episode I: Racer profile"
 markers = ["/Truguts"]
 subtitle = "Truguts, pit droids, podracer parts and unlocked podracers."

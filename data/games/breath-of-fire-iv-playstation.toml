@@ -1,6 +1,6 @@
 name = "Breath of Fire IV (PlayStation)"
 tab = "Party"
-accent = [200, 120, 50]
+color = "copper"
 kind = "Breath of Fire IV (PlayStation) save"
 markers = ["/Party/Zenny"]
 subtitle = "Zenny, character levels, experience, HP, AP, stats, items, weapons, armor, and accessories."

@@ -1,6 +1,6 @@
 name = "Immortal: Unchained"
 tab = "Trooper"
-accent = [170, 70, 60]
+color = "coral"
 kind = "Immortal: Unchained save"
 markers = ["/Trooper/Bits", "/Attributes/Strength"]
 subtitle = "Bits, attributes, and the count of each item you carry."

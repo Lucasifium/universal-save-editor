@@ -1,6 +1,6 @@
 name = "Call of Duty"
 tab = "Player"
-accent = [104, 96, 60]
+color = "brass"
 kind = "Call of Duty save"
 markers = ["/Player/Health"]
 subtitle = "Health, ammo and grenades."

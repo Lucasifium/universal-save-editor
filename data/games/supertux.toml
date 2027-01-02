@@ -1,6 +1,6 @@
 name = "SuperTux"
 tab = "Tux"
-accent = [70, 130, 210]
+color = "blue"
 kind = "SuperTux save"
 markers = ["/Tux"]
 subtitle = "Lives, coins and the bonus Tux wears, and the levels solved."

@@ -1,6 +1,6 @@
 name = "ASTLIBRA Revision (older version)"
 tab = "Slots"
-accent = [90, 150, 220]
+color = "blue"
 kind = "ASTLIBRA Revision SAVE_SYSTEM file (older version)"
 markers = ["/Slots"]
 subtitle = "Level, gold, experience, and force pools."

@@ -1,6 +1,6 @@
 name = "Rogue Legacy"
 tab = "Heir"
-accent = [200, 160, 70]
+color = "brass"
 kind = "Rogue Legacy character"
 markers = ["/Character/Gold", "/Progress/Hours played"]
 subtitle = "Gold, health, mana, class, traits, spells, stat bonuses, and play time."

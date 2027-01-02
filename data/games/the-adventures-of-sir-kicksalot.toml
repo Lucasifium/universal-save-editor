@@ -1,6 +1,6 @@
 name = "The Adventures of Sir Kicksalot"
 tab = "Skills"
-accent = [120, 140, 200]
+color = "indigo"
 kind = "Godot resource (.tres)"
 markers = ["/character_name", "/skills/high_kick"]
 subtitle = "Skill ranks."

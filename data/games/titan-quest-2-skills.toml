@@ -1,6 +1,6 @@
 name = "Titan Quest II (skills)"
 tab = "Masteries"
-accent = [200, 160, 70]
+color = "brass"
 kind = "Unreal Engine save (GrimSaveGameData)"
 markers = ["/m_SerializedSaveGameData/DataArray/=Mastery/m_Masteries"]
 subtitle = "The skill points still to spend; the points put into each mastery and skill are in the Tree."

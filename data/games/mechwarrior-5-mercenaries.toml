@@ -1,6 +1,6 @@
 name = "MechWarrior 5: Mercenaries"
 tab = "Company"
-accent = [190, 110, 40]
+color = "copper"
 kind = "MechWarrior 5 save"
 markers = ["/Company/C-Bills"]
 subtitle = "C-Bills, pilot experience, weapons, equipment, and faction reputation."

@@ -1,6 +1,6 @@
 name = "Civilization II"
 tab = "Civilizations"
-accent = [70, 120, 170]
+color = "blue"
 kind = "Civilization II save"
 markers = ["/Civilizations", "/Game/Release"]
 subtitle = "Every civilization's gold and research, and your cities and units."

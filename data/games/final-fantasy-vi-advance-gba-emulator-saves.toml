@@ -1,6 +1,6 @@
 name = "Final Fantasy VI Advance (GBA, emulator saves)"
 tab = "Party"
-accent = [70, 80, 170]
+color = "indigo"
 kind = "Final Fantasy VI Advance save"
 markers = ["/Info/Slots in use"]
 subtitle = "Gil and every character's level, experience, HP and MP."

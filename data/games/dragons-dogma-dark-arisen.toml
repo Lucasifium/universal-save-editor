@@ -1,6 +1,6 @@
 name = "Dragon's Dogma: Dark Arisen"
 tab = "Arisen"
-accent = [190, 120, 60]
+color = "copper"
 kind = "Dragon's Dogma: Dark Arisen save"
 markers = [
     "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mPl/mParam/mGold",

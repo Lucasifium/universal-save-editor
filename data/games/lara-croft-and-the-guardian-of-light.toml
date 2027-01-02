@@ -1,6 +1,6 @@
 name = "Lara Croft and the Guardian of Light"
 tab = "Lara"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Lara Croft and the Guardian of Light save"
 markers = ["/Weapons/Handgun/Owned"]
 subtitle = "Levels, weapons, artifacts and relics."

@@ -1,6 +1,6 @@
 name = "Resident Evil 6"
 tab = "Skills"
-accent = [170, 60, 60]
+color = "coral"
 kind = "Resident Evil 6 save"
 markers = ["/Skill points"]
 subtitle = "Skill points and skills."

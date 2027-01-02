@@ -1,6 +1,6 @@
 name = "Bound by Flame"
 tab = "Hero"
-accent = [190, 90, 40]
+color = "coral"
 kind = "Bound by Flame save"
 markers = ["/Party/Gold", "/Player/Experience"]
 subtitle = "Gold, experience, potions, ammunition and crafting parts."

@@ -1,6 +1,6 @@
 name = "Chris Sawyer's Locomotion"
 tab = "Companies"
-accent = [90, 140, 90]
+color = "leaf"
 kind = "Locomotion save"
 markers = ["/Date", "/Companies"]
 subtitle = "Money and loan of every company."

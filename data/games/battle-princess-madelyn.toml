@@ -1,6 +1,6 @@
 name = "Battle Princess Madelyn"
 tab = "Madelyn"
-accent = [210, 90, 160]
+color = "orchid"
 kind = ".NET BinaryFormatter (SaveGame)"
 markers = ["/numerics/Coins", "/numerics/ArmorShards", "/numerics/DogeMP"]
 subtitle = "Coins, health, score, shards, upgrade levels and Fritzy's magic."

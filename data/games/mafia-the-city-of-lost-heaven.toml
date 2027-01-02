@@ -1,6 +1,6 @@
 name = "Mafia: The City of Lost Heaven"
 tab = "Player"
-accent = [96, 78, 52]
+color = "brass"
 kind = "Mafia: The City of Lost Heaven save"
 markers = ["/Player/Health"]
 subtitle = "Health and ammo."

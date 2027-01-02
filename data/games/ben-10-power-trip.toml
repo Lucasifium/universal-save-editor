@@ -1,6 +1,6 @@
 name = "Ben 10: Power Trip"
 tab = "Omnitrix"
-accent = [60, 200, 60]
+color = "leaf"
 markers = ["/myInts/AlienPoints", "/myInts/AlienUnlockFlags"]
 subtitle = "Alien points and alien upgrades."
 place = 'SaveData0.save from AppData\LocalLow\PHL Collective\Ben 10-2.'

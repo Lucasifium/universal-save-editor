@@ -1,6 +1,6 @@
 name = "The Adventures of Chris"
 tab = "Chris"
-accent = [240, 170, 60]
+color = "brass"
 kind = "XML"
 markers = ["/gameData/@maxBalloons", "/gameData/@cookies"]
 subtitle = "Health, balloons, magic and cookies."

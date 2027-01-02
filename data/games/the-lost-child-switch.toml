@@ -1,6 +1,6 @@
 name = "The Lost Child (Switch)"
 tab = "Party"
-accent = [110, 80, 150]
+color = "violet"
 kind = "The Lost Child save"
 markers = []
 subtitle = "Money, karma, and the level, HP and MP of Hayato and Lua."

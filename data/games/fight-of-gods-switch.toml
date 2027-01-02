@@ -1,6 +1,6 @@
 name = "Fight of Gods (Switch)"
 tab = "Skins"
-accent = [200, 150, 60]
+color = "brass"
 kind = "Fight of Gods save"
 markers = []
 subtitle = "The skins of every fighter."

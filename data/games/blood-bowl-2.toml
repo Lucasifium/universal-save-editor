@@ -1,6 +1,6 @@
 name = "Blood Bowl 2"
 tab = "Teams"
-accent = [170, 40, 40]
+color = "coral"
 kind = "SQLite database"
 markers = ["/bb_team_listing", "/bb_player_listing", "/bb_rules_races"]
 subtitle = "The money, staff and players of your offline teams."

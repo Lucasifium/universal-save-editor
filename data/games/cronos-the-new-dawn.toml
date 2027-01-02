@@ -1,6 +1,6 @@
 name = "Cronos: The New Dawn"
 tab = "Traveler"
-accent = [200, 110, 50]
+color = "copper"
 kind = "Cronos: The New Dawn save"
 markers = ["/Traveler"]
 subtitle = "Energy, crafting resources, loaded ammo, and every stack in your inventory and storage."

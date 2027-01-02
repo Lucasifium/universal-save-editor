@@ -1,6 +1,6 @@
 name = "Witchhaven"
 tab = "Hero"
-accent = [130, 40, 110]
+color = "orchid"
 kind = "Witchhaven save"
 markers = ["/Hero"]
 subtitle = "Health, armor, weapons, ammunition, scrolls and potions."

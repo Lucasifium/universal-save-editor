@@ -1,6 +1,6 @@
 name = "Mega Man Xtreme 2 (Game Boy Color, emulator saves)"
 tab = "X"
-accent = [50, 110, 210]
+color = "blue"
 kind = "Mega Man Xtreme 2 save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change the energy of every weapon."

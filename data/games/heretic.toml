@@ -1,6 +1,6 @@
 name = "Heretic"
 tab = "Corvus"
-accent = [120, 60, 140]
+color = "violet"
 kind = "Heretic save"
 markers = ["/Corvus/Health"]
 subtitle = "Health, armor, ammo, weapons, keys and the artifacts carried."

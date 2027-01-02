@@ -1,6 +1,5 @@
 name = "SpyHunter (PlayStation 2)"
 tab = "Agents"
-accent = [70, 80, 90]
 kind = "SpyHunter save"
 markers = ["/Info/Slots in use"]
 subtitle = "Each agent's objective points."

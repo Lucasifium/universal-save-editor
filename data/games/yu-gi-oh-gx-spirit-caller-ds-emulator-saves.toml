@@ -1,6 +1,6 @@
 name = "Yu-Gi-Oh! GX Spirit Caller (DS, emulator saves)"
 tab = "General"
-accent = [210, 60, 50]
+color = "coral"
 kind = "Yu-Gi-Oh! GX Spirit Caller save"
 markers = []
 subtitle = "Duel points."

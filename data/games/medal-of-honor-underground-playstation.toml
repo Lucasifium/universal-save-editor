@@ -1,6 +1,6 @@
 name = "Medal of Honor: Underground (PlayStation)"
 tab = "Levels"
-accent = [90, 100, 60]
+color = "leaf"
 kind = "Medal of Honor: Underground save"
 markers = ["/Levels/Mission 1, level 2", "/Ratings/Mission 1, level 1"]
 subtitle = "You can change levels and mission ratings."

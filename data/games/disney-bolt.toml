@@ -1,6 +1,6 @@
 name = "Disney Bolt"
 tab = "Upgrades"
-accent = [70, 150, 220]
+color = "blue"
 kind = "Disney Bolt save"
 markers = ["/Upgrades"]
 subtitle = "Health upgrades, power upgrades and mini-games."

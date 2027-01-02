@@ -1,6 +1,6 @@
 name = "Ultimate Custom Night"
 tab = "Record"
-accent = [170, 70, 60]
+color = "coral"
 kind = "INI / config"
 markers = ["/CN/hs"]
 subtitle = "High score and best time."

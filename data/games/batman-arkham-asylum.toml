@@ -1,6 +1,6 @@
 name = "Batman: Arkham Asylum"
 tab = "Batman"
-accent = [60, 90, 110]
+color = "sky"
 kind = "Batman: Arkham Asylum save"
 markers = ["/Batman/Experience for the next level"]
 subtitle = "Health and experience; the next upgrade comes when experience reaches the next level."

@@ -1,6 +1,6 @@
 name = "Dungeon Siege"
 tab = "Party"
-accent = [170, 120, 50]
+color = "copper"
 kind = "Dungeon Siege save"
 markers = ["/Overview/Gold"]
 subtitle = "Experience and the character level follow the skills you set."

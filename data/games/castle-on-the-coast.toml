@@ -1,6 +1,6 @@
 name = "Castle on the Coast"
 tab = "Giraffe"
-accent = [110, 190, 120]
+color = "leaf"
 kind = "Unreal Engine save (core_SG_savedGame_C)"
 markers = ["/flowerPointsInInventory", "/starKeys_spiky_inventory", "/keyStonesCollected"]
 subtitle = "Flower points and the star keys in the bag and found so far."

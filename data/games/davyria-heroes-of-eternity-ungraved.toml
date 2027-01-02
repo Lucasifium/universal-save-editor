@@ -1,6 +1,6 @@
 name = "Davyria: Heroes of Eternity (Ungraved)"
 tab = "Gold"
-accent = [190, 160, 60]
+color = "brass"
 kind = "Unreal Engine save (MySaveGame_C)"
 markers = ["/invit_gold", "/invit_type_id"]
 subtitle = "Gold."

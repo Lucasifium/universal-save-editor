@@ -1,6 +1,6 @@
 name = "Afterimage"
 tab = "Renee"
-accent = [120, 170, 200]
+color = "sky"
 kind = "Afterimage save"
 markers = ["/Coins"]
 subtitle = "Coins, health, mana, attack, defence, potions, ingredients, food and trade goods."

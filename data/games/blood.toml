@@ -1,6 +1,6 @@
 name = "Blood"
 tab = "Player"
-accent = [150, 34, 34]
+color = "coral"
 kind = "Blood save"
 markers = ["/Player/Health"]
 subtitle = "Health, armor, ammo, weapons and items."

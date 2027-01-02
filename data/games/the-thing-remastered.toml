@@ -1,6 +1,6 @@
 name = "The Thing: Remastered"
 tab = "Ammunition"
-accent = [80, 130, 170]
+color = "blue"
 kind = "The Thing: Remastered save"
 markers = ["/Ammunition"]
 subtitle = "The ammunition carried for each weapon you have found, up to what the game lets you carry."

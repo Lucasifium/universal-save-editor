@@ -1,6 +1,6 @@
 name = "Company of Heroes"
 tab = "Squads"
-accent = [100, 120, 70]
+color = "leaf"
 kind = "Lua table"
 markers = ["/1/sbp", "/1/squads"]
 subtitle = "The veterancy of the squads you keep between campaign missions."

@@ -1,6 +1,6 @@
 name = "Intravenous"
 tab = "Mission"
-accent = [190, 60, 60]
+color = "coral"
 kind = "bitser data (LÖVE)"
 markers = ["/remainingSaves", "/world/player/health", "/difficulty/damageMult"]
 subtitle = "Health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics."

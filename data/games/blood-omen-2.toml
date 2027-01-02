@@ -1,6 +1,6 @@
 name = "Blood Omen 2"
 tab = "Kain"
-accent = [130, 40, 40]
+color = "coral"
 kind = "Blood Omen 2 save"
 markers = ["/Kain/Weapon"]
 subtitle = "Health and the weapon in hand."

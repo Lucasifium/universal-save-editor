@@ -1,6 +1,6 @@
 name = "Return to Castle Wolfenstein"
 tab = "Player"
-accent = [110, 60, 50]
+color = "coral"
 kind = "Return to Castle Wolfenstein save"
 markers = ["/Ammo/Venom rounds"]
 subtitle = "Health, armor, ammo and weapons."

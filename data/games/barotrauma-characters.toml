@@ -1,6 +1,6 @@
 name = "Barotrauma (multiplayer characters)"
 tab = "Players"
-accent = [60, 150, 170]
+color = "sky"
 kind = "XML"
 markers = ["/CharacterData/CharacterCampaignData"]
 subtitle = "Every player's money, experience, talent points and skills, and what they carry."

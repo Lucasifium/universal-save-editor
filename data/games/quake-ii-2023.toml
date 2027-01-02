@@ -1,6 +1,6 @@
 name = "Quake II (2023)"
 tab = "Marine"
-accent = [170, 110, 60]
+color = "copper"
 markers = ["/clients/0/pers/inventory", "/game/level_entries"]
 subtitle = "Health, ammo and everything carried."
 place = "save<number>.pak.gz of the 2023 release."

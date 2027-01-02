@@ -1,6 +1,6 @@
 name = "Don't Starve Together (player)"
 tab = "Survivor"
-accent = [190, 140, 70]
+color = "brass"
 kind = "Don't Starve Together player"
 markers = ["/prefab", "/data/inventory/items"]
 subtitle = "Health, hunger, sanity, the inventory and backpack, and the recipes learned."

@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub const GTASA: Spec = Spec {
     name: "Grand Theft Auto: San Andreas",
     tab: "Player",
-    accent: (220, 140, 50),
+    color: "copper",
     kind: Some(crate::fmt::gtasa::KIND),
     markers: &["/Player/Money", "/Statistics/Days passed"],
     subtitle: tx("Money (both copies), health and armor, body stats, skills, weapons and ammunition, story line and options."),
@@ -63,7 +63,7 @@ pub const GTASA: Spec = Spec {
 pub const GTA4: Spec = Spec {
     name: "Grand Theft Auto IV",
     tab: "Player",
-    accent: (200, 160, 70),
+    color: "brass",
     kind: Some(crate::fmt::gta4::KIND),
     markers: &["/Player/Money", "/Player/Health"],
     subtitle: tx("Money, health, armor, ammo, and statistics."),
@@ -91,7 +91,7 @@ pub const GTA4: Spec = Spec {
 pub const LAST_REMNANT: Spec = Spec {
     name: "The Last Remnant",
     tab: "Player",
-    accent: (150, 170, 210),
+    color: "blue",
     kind: Some(crate::fmt::lastremnant::KIND),
     markers: &["/Player/Gold", "/Player/Battle Rank"],
     subtitle: tx("Gold, Battle Rank and its experience, and the item bag by name."),
@@ -123,7 +123,7 @@ pub const LAST_REMNANT: Spec = Spec {
 pub const FF3_3D: Spec = Spec {
     name: "Final Fantasy III (3D Remake)",
     tab: "Party",
-    accent: (90, 130, 220),
+    color: "blue",
     kind: Some(crate::fmt::ff3_3d::KIND),
     markers: &["/Info/Saves in the file"],
     subtitle: tx("Gil, characters, jobs, and items."),
@@ -140,7 +140,7 @@ pub const FF3_3D: Spec = Spec {
 pub const FF4AY: Spec = Spec {
     name: "Final Fantasy IV: The After Years",
     tab: "Party",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: Some(crate::fmt::ff4ay::KIND),
     markers: &["/Info/Saves in the file"],
     subtitle: tx("Gil, characters, and items."),
@@ -157,7 +157,7 @@ pub const FF4AY: Spec = Spec {
 pub const SOM2018: Spec = Spec {
     name: "Secret of Mana (2018)",
     tab: "Party",
-    accent: (90, 170, 90),
+    color: "leaf",
     kind: Some(crate::fmt::som2018::KIND),
     markers: &["/Game/Money"],
     subtitle: tx("Money, the party, items, and weapon and magic skills."),
@@ -183,7 +183,7 @@ pub const SOM2018: Spec = Spec {
 pub const SOPFFO: Spec = Spec {
     name: "Stranger of Paradise: Final Fantasy Origin",
     tab: "Materials",
-    accent: (200, 80, 70),
+    color: "coral",
     kind: Some(crate::fmt::sopffo::KIND),
     markers: &["/Jobs"],
     subtitle: tx("Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth."),
@@ -206,7 +206,7 @@ pub const SOPFFO: Spec = Spec {
 pub const DQB2: Spec = Spec {
     name: "Dragon Quest Builders 2",
     tab: "Builder",
-    accent: (90, 150, 235),
+    color: "blue",
     kind: Some(crate::fmt::dqb2::KIND),
     markers: &["/Builder/Level"],
     subtitle: tx("The builder, mini medals, equipment and items."),
@@ -230,7 +230,7 @@ pub const DQB2: Spec = Spec {
 pub const DAYBREAK: Spec = Spec {
     name: "The Legend of Heroes: Trails through Daybreak",
     tab: "Party",
-    accent: (70, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::trails::DAYBREAK),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("Mira, Sepith, difficulty, alignment, and items."),
@@ -248,7 +248,7 @@ pub const DAYBREAK: Spec = Spec {
 pub const DAYBREAK2: Spec = Spec {
     name: "The Legend of Heroes: Trails through Daybreak II",
     tab: "Party",
-    accent: (190, 70, 90),
+    color: "rose",
     kind: Some(crate::fmt::trails::DAYBREAK_2),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("The party, sepith and items."),
@@ -263,7 +263,7 @@ pub const DAYBREAK2: Spec = Spec {
 pub const HORIZON: Spec = Spec {
     name: "The Legend of Heroes: Trails beyond the Horizon",
     tab: "Party",
-    accent: (90, 110, 210),
+    color: "indigo",
     kind: Some(crate::fmt::trails::HORIZON),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("The party, sepith and items."),
@@ -288,7 +288,7 @@ const TRAILS_PARTY: Table = Table {
 pub const SKY1ST: Spec = Spec {
     name: "Trails in the Sky 1st Chapter",
     tab: "Bracers",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::trails::SKY_1ST),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("The party, sepith and items."),
@@ -303,7 +303,7 @@ pub const SKY1ST: Spec = Spec {
 pub const SKY2ND: Spec = Spec {
     name: "Trails in the Sky 2nd Chapter",
     tab: "Bracers",
-    accent: (90, 150, 200),
+    color: "blue",
     kind: Some(crate::fmt::trails::SKY_2ND),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("The party, sepith and items."),
@@ -320,7 +320,7 @@ pub const SKY2ND: Spec = Spec {
 pub const ZERO: Spec = Spec {
     name: "Trails from Zero / Zero no Kiseki KAI",
     tab: "Party",
-    accent: (80, 150, 120),
+    color: "jade",
     kind: Some(crate::fmt::ao::ZERO),
     markers: &["/Party/Mira", "/Bonding"],
     subtitle: tx("The party, bonds and sepith."),
@@ -347,7 +347,7 @@ pub const ZERO: Spec = Spec {
 pub const AZURE: Spec = Spec {
     name: "Trails to Azure / Ao no Kiseki KAI",
     tab: "Party",
-    accent: (60, 120, 190),
+    color: "blue",
     kind: Some(crate::fmt::ao::KIND),
     markers: &["/Party/Mira", "/Bonding"],
     subtitle: tx("The party, bonds, sepith and items."),
@@ -374,7 +374,7 @@ pub const AZURE: Spec = Spec {
 pub const REVERIE: Spec = Spec {
     name: "The Legend of Heroes: Trails into Reverie",
     tab: "Party",
-    accent: (150, 90, 190),
+    color: "violet",
     kind: Some(crate::fmt::reverie::KIND),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("The money, sepith and items of the party you are playing."),
@@ -389,7 +389,7 @@ pub const REVERIE: Spec = Spec {
 pub const CS2: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel II",
     tab: "Party",
-    accent: (170, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::falcom_cs::KIND_CS2),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("Mira, sepith, the levels of the characters and the items of the party you are playing."),
@@ -408,7 +408,7 @@ pub const CS2: Spec = Spec {
 pub const CS3: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel III",
     tab: "Party",
-    accent: (60, 100, 170),
+    color: "blue",
     kind: Some(crate::fmt::falcom_cs::KIND_CS3),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("Mira, sepith, the levels of the characters and the items of the party you are playing."),
@@ -427,7 +427,7 @@ pub const CS3: Spec = Spec {
 pub const CS4: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel IV",
     tab: "Party",
-    accent: (190, 120, 50),
+    color: "copper",
     kind: Some(crate::fmt::falcom_cs::KIND_CS4),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("Mira, sepith, the levels of the characters and the items of the party you are playing."),
@@ -446,7 +446,7 @@ pub const CS4: Spec = Spec {
 pub const XANADU: Spec = Spec {
     name: "Tokyo Xanadu eX+",
     tab: "Party",
-    accent: (215, 60, 95),
+    color: "rose",
     kind: Some(crate::fmt::xanadu::KIND),
     markers: &["/Party/Yen", "/Items"],
     subtitle: tx("The yen and items of the story you are playing."),
@@ -463,7 +463,7 @@ pub const XANADU: Spec = Spec {
 pub const SPT: Spec = Spec {
     name: "Single Player Tarkov (SPT)",
     tab: "Character",
-    accent: (200, 170, 70),
+    color: "brass",
     kind: None,
     markers: &["/characters/pmc/Info/Level", "/characters/pmc/Inventory/items"],
     subtitle: tx("Level, experience, skills, trader standing, health, hideout, and money."),
@@ -513,7 +513,7 @@ mod tests {
 pub const ARKHAM_CITY: Spec = Spec {
     name: "Batman: Arkham City",
     tab: "Progress",
-    accent: (200, 190, 60),
+    color: "brass",
     kind: Some(crate::fmt::arkhamcity::KIND),
     markers: &["/Progress/Experience", "/Options/Difficulty"],
     subtitle: tx("Difficulty, experience, player level and the upgrades bought for Batman and Catwoman."),
@@ -537,7 +537,7 @@ pub const ARKHAM_CITY: Spec = Spec {
 pub const TOV: Spec = Spec {
     name: "Tales of Vesperia: Definitive Edition",
     tab: "Party",
-    accent: (90, 150, 220),
+    color: "blue",
     kind: Some(crate::fmt::tov::KIND),
     markers: &["/Party/Gald", "/Characters/Yuri/Level"],
     subtitle: tx("Gald, level, experience, HP, TP, stats, items, food, and materials."),
@@ -566,7 +566,7 @@ pub const TOV: Spec = Spec {
 pub const OUTER_WILDS: Spec = Spec {
     name: "Outer Wilds",
     tab: "Time loop",
-    accent: (230, 130, 50),
+    color: "copper",
     kind: None,
     markers: &["/loopCount", "/shipLogFactSaves", "/knownSignals"],
     subtitle: tx("Ship log, signals, loop count, marshmallows eaten, and launch codes."),
@@ -591,7 +591,7 @@ pub const OUTER_WILDS: Spec = Spec {
 pub const HOTLINE_MIAMI: Spec = Spec {
     name: "Hotline Miami",
     tab: "Progress",
-    accent: (240, 60, 160),
+    color: "orchid",
     kind: None,
     markers: &["/Hotline Miami/Overall score", "/Masks", "/Level ranks"],
     subtitle: tx("Score, masks, levels, weapons, puzzle letters, level ranks, and high scores."),
@@ -616,7 +616,7 @@ pub const HOTLINE_MIAMI: Spec = Spec {
 pub const PWAAT: Spec = Spec {
     name: "Phoenix Wright: Ace Attorney Trilogy",
     tab: "Episodes",
-    accent: (60, 110, 200),
+    color: "blue",
     kind: Some(crate::fmt::pwaat::KIND),
     markers: &["/Episodes unlocked"],
     subtitle: tx("Unlocked episodes, volume, and window size."),
@@ -642,7 +642,7 @@ pub const PWAAT: Spec = Spec {
 pub const NFSU2: Spec = Spec {
     name: "Need for Speed: Underground 2",
     tab: "Driver",
-    accent: (60, 140, 230),
+    color: "blue",
     kind: Some(crate::fmt::nfsu2::KIND),
     markers: &["/Profile/Money"],
     subtitle: tx("Money and driver name of a career profile file (the PC game)."),
@@ -661,7 +661,7 @@ pub const NFSU2: Spec = Spec {
 pub const TRIANGLE: Spec = Spec {
     name: "Triangle Strategy",
     tab: "Party",
-    accent: (170, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::triangle::KIND),
     markers: &["/Money", "/Convictions"],
     subtitle: tx("Money, convictions, everyone's level, and what you carry."),

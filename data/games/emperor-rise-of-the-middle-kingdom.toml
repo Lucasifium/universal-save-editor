@@ -1,6 +1,6 @@
 name = "Emperor: Rise of the Middle Kingdom"
 tab = "City"
-accent = [196, 60, 48]
+color = "coral"
 kind = "Emperor save"
 markers = ["/City/Treasury", "/City/City health"]
 subtitle = "Set how much money the treasury holds."

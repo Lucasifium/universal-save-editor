@@ -1,6 +1,6 @@
 name = "King's Field (PlayStation)"
 tab = "Player"
-accent = [110, 90, 70]
+color = "copper"
 kind = "King's Field save"
 markers = ["/Player/HP", "/Items/Earth Herb"]
 subtitle = "You can change HP, MP, weapons, armor, accessories and items."

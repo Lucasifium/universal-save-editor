@@ -1,6 +1,6 @@
 name = "Warhammer 40,000: Dawn of War II"
 tab = "Squads"
-accent = [70, 110, 170]
+color = "blue"
 kind = "Dawn of War II save"
 markers = ["/Squads"]
 subtitle = "The experience and the four traits (stamina, strength, ranged and will) of the Force Commander and every squad."

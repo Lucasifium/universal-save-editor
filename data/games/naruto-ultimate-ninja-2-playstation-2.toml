@@ -1,6 +1,6 @@
 name = "Naruto: Ultimate Ninja 2 (PlayStation 2)"
 tab = "Ninja"
-accent = [220, 130, 40]
+color = "copper"
 kind = "Naruto Ultimate Ninja 2 save"
 markers = ["/General/Ryo"]
 subtitle = "Ryo."

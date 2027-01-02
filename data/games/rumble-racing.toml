@@ -1,6 +1,6 @@
 name = "Rumble Racing"
 tab = "Unlocks"
-accent = [220, 120, 30]
+color = "copper"
 kind = "Rumble Racing save"
 markers = []
 subtitle = "Unlocked cars, tracks and cups."

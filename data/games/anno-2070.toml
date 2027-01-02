@@ -1,6 +1,6 @@
 name = "Anno 2070"
 tab = "Company"
-accent = [60, 150, 170]
+color = "sky"
 kind = "Anno 2070 save"
 markers = ["/Money/Credits"]
 subtitle = "Credits, licences and the goods on each of your islands."

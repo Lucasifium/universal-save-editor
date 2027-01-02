@@ -1,6 +1,6 @@
 name = "Detroit: Become Human"
 tab = "Story"
-accent = [60, 140, 200]
+color = "blue"
 kind = "Detroit: Become Human save"
 markers = ["/File"]
 subtitle = "Relationships, story progress, bonus points, extras, and magazines read."

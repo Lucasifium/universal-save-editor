@@ -1,6 +1,6 @@
 name = "Sunblaze"
 tab = "Chapters"
-accent = [240, 120, 90]
+color = "coral"
 kind = "JSON"
 markers = ["/chapters/0/highestLevel", "/bloodSplatters", "/catPettedCounter"]
 subtitle = "Which chapters are open, deaths and finishes."

@@ -1,6 +1,6 @@
 name = "Wasteland 2 (original release)"
 tab = "Rangers"
-accent = [196, 120, 48]
+color = "copper"
 kind = "XML"
 markers = ["/UserData/data/pcs/PcData", "/UserData/data/whichScene", "/UserData/data/trueNorth"]
 subtitle = "Your rangers' levels, points, attributes, skills and the items they carry."

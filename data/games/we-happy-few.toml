@@ -1,6 +1,6 @@
 name = "We Happy Few"
 tab = "Bag"
-accent = [200, 90, 140]
+color = "orchid"
 kind = "We Happy Few save"
 markers = []
 subtitle = "The amount and condition of everything you carry or keep in the stash, and the skills you have learned."

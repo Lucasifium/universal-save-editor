@@ -1,6 +1,6 @@
 name = "Majesty 2"
 tab = "Kingdom"
-accent = [200, 160, 60]
+color = "brass"
 kind = "Majesty 2 save"
 markers = ["/File"]
 subtitle = "The gold of a mission, and the level, experience, health and gold of the campaign's lords."

@@ -1,6 +1,6 @@
 name = "Solasta: Crown of the Magister"
 tab = "Party"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Solasta save"
 markers = ["/Party/Gold", "/Heroes"]
 subtitle = "Money, experience, HP, ability scores, ingredients, and items."

@@ -1,6 +1,6 @@
 name = "Kingpin: Life of Crime"
 tab = "Player"
-accent = [150, 110, 40]
+color = "brass"
 kind = "Kingpin: Life of Crime save"
 markers = ["/Player/Cash"]
 subtitle = "Cash, ammo, armor and weapons."

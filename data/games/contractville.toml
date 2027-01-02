@@ -1,6 +1,6 @@
 name = "ContractVille"
 tab = "Company"
-accent = [230, 150, 50]
+color = "copper"
 kind = "ContractVille save"
 markers = ["/Company/Money"]
 subtitle = "The money and fame of the company, and the level and experience of its players."

@@ -1,6 +1,6 @@
 name = "The Legend of Zelda: Ocarina of Time 3D (3DS, decrypted saves)"
 tab = "Link"
-accent = [60, 130, 60]
+color = "leaf"
 kind = "Ocarina of Time 3D save"
 markers = ["/General/Skulltula Tokens"]
 subtitle = "Hearts, rupees, magic, equipment, ammo, songs, medallions, and dungeon items."

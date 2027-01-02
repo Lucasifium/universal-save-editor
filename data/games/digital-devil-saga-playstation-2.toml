@@ -1,6 +1,6 @@
 name = "Digital Devil Saga (PlayStation 2)"
 tab = "Party"
-accent = [70, 120, 150]
+color = "sky"
 kind = "Digital Devil Saga save"
 markers = ["/Party/Macca", "/Items/Ration"]
 subtitle = "You can change Macca, the party's HP, MP and stats, items, and ammo."

@@ -1,6 +1,6 @@
 name = "Hatred"
 tab = "Survival"
-accent = [150, 40, 40]
+color = "coral"
 kind = "Unreal Engine save (HatredPersistentUser)"
 markers = ["/SurviKillScoreWithNiceCheatProtectionHaha", "/CompletedMaps"]
 subtitle = "The survival score and perks."

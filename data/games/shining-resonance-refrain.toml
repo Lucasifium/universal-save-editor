@@ -1,6 +1,6 @@
 name = "Shining Resonance Refrain"
 tab = "Party"
-accent = [70, 130, 210]
+color = "blue"
 kind = "Shining Resonance Refrain save"
 markers = ["/Party/Money", "/Materials"]
 subtitle = "Money, each character's experience, HP, MP and affection, every item and material, and a Max crafting materials button."

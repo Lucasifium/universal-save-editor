@@ -1,6 +1,6 @@
 name = "Morphies Law (Switch)"
 tab = "Player"
-accent = [240, 150, 40]
+color = "copper"
 kind = "Unreal Engine save (MorphiesLawPersistentUser)"
 markers = ["/SoftCurrency", "/playerlevel"]
 subtitle = "Coins, experience and player level."

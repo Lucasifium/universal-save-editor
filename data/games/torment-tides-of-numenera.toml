@@ -1,6 +1,6 @@
 name = "Torment: Tides of Numenera"
 tab = "Party"
-accent = [70, 130, 170]
+color = "blue"
 kind = "Torment: Tides of Numenera save"
 markers = ["/Party"]
 subtitle = "Money, tier, experience, stat pools, healing items, and supplies."

@@ -1,6 +1,6 @@
 name = "Monster Hunter (PlayStation 2)"
 tab = "Hunter"
-accent = [170, 90, 50]
+color = "coral"
 kind = "Monster Hunter save"
 markers = ["/Hunter/Zenny"]
 subtitle = "Zenny, the pouch and the item box."

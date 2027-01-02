@@ -1,6 +1,6 @@
 name = "Ultima I: The First Age of Darkness"
 tab = "Character"
-accent = [110, 90, 160]
+color = "violet"
 kind = "Ultima I save"
 markers = ["/Character/Coin", "/Gems/Red gem"]
 subtitle = "Hit points, coin, food, attributes, gems, weapons, armor and spells."

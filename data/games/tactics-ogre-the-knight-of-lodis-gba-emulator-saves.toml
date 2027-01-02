@@ -1,6 +1,6 @@
 name = "Tactics Ogre: The Knight of Lodis (GBA, emulator saves)"
 tab = "Units"
-accent = [120, 60, 60]
+color = "rose"
 kind = "Tactics Ogre: The Knight of Lodis save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money and units."

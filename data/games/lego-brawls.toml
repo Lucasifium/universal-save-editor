@@ -1,6 +1,6 @@
 name = "LEGO Brawls"
 tab = "Player"
-accent = [220, 180, 30]
+color = "brass"
 markers = ["/JSONData/Stats/MVPsAwarded", "/JSONData/BrawlerSlots"]
 subtitle = "Player level, games played and MVP awards."
 place = "The SaveData file of the game."

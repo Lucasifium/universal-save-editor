@@ -1,6 +1,6 @@
 name = "Disney Infinity"
 tab = "Collection"
-accent = [70, 90, 200]
+color = "indigo"
 kind = "Disney Infinity save"
 markers = ["/HannahStats/INV_SPARKS"]
 subtitle = "Sparks, and the money of each play set."

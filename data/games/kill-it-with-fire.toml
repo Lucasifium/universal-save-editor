@@ -1,6 +1,6 @@
 name = "Kill It With Fire"
 tab = "Equipment"
-accent = [214, 92, 40]
+color = "coral"
 kind = "Unreal Engine save (Kani_SaveGame)"
 markers = ["/DiscoveredEquipment", "/CollectedBatteries"]
 subtitle = "The equipment, upgrades and batteries found; missing ones can be added."

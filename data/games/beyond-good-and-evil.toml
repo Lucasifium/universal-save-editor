@@ -1,6 +1,6 @@
 name = "Beyond Good & Evil"
 tab = "Player"
-accent = [96, 170, 120]
+color = "jade"
 kind = "Beyond Good & Evil save"
 markers = ["/Player/Units"]
 subtitle = "Units, what Jade carries and the parts of the hovercraft."

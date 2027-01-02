@@ -1,6 +1,6 @@
 name = "Suikoden (PlayStation)"
 tab = "Party"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Suikoden save"
 markers = ["/Party/Potch", "/Characters/Hero/Level"]
 subtitle = "You can change potch, and every character's level, experience, HP, stats and weapon level."

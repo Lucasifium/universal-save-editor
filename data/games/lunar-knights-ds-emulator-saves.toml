@@ -1,6 +1,6 @@
 name = "Lunar Knights (DS, emulator saves)"
 tab = "Characters"
-accent = [60, 90, 160]
+color = "blue"
 kind = "Lunar Knights save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money in the bank, solar station and experience."

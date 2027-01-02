@@ -1,6 +1,6 @@
 name = "Metroid: Zero Mission (GBA, emulator saves)"
 tab = "Samus"
-accent = [200, 110, 50]
+color = "copper"
 kind = "Metroid: Zero Mission save"
 markers = []
 subtitle = "Energy, missiles, Super Missiles, Power Bombs and every ability of all three slots."

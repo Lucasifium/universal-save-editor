@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub(super) const COTL: Spec = Spec {
     name: "Cult of the Lamb",
     tab: "Cult",
-    accent: (178, 34, 52),
+    color: "rose",
     kind: None,
     markers: &["/SaveUniqueID", "/items", "/Followers"],
     subtitle: tx("Level, hearts, fervour, faith, items, followers, tarot cards, relics, weapons, and fleeces."),
@@ -50,7 +50,7 @@ pub(super) const COTL: Spec = Spec {
 pub(super) const FALLOUT_SHELTER: Spec = Spec {
     name: "Fallout Shelter",
     tab: "Vault",
-    accent: (74, 196, 224),
+    color: "sky",
     kind: None,
     markers: &["/vault/storage/resources/Nuka", "/dwellers/dwellers"],
     subtitle: tx("Caps, food, power, water, storage, crafting recipes, and dwellers."),
@@ -96,7 +96,7 @@ pub(super) const DRG_RESOURCES: &[(&str, &str)] = &[
 pub(super) const DRG: Spec = Spec {
     name: "Deep Rock Galactic",
     tab: "Dwarves",
-    accent: (232, 150, 24),
+    color: "copper",
     kind: Some("Unreal Engine save (FSDSaveGame)"),
     markers: &["/CharacterSaves", "/Credits"],
     subtitle: tx("Credits, perk points, forge experience, dwarf experience, retirements, minerals, and brewing ingredients."),
@@ -132,12 +132,11 @@ pub(super) const DRG: Spec = Spec {
 
 // ------------------------------------------------------------------ Schedule I (one screen per save file)
 
-pub(super) const S1_ACCENT: (u8, u8, u8) = (96, 170, 84);
 
 pub(super) const S1_MONEY: Spec = Spec {
     name: "Schedule I: money",
     tab: "Money",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/OnlineBalance", "/Networth", "/LifetimeEarnings"],
     subtitle: tx("Bank balance, lifetime earnings, and weekly deposits."),
@@ -156,7 +155,7 @@ pub(super) const S1_MONEY: Spec = Spec {
 pub(super) const S1_RANK: Spec = Spec {
     name: "Schedule I: rank",
     tab: "Rank",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/Rank", "/Tier", "/TotalXP"],
     subtitle: tx("Rank, tier, and experience."),
@@ -171,7 +170,7 @@ pub(super) const S1_RANK: Spec = Spec {
 pub(super) const S1_TIME: Spec = Spec {
     name: "Schedule I: time",
     tab: "Time",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/ElapsedDays", "/TimeOfDay", "/Playtime"],
     subtitle: tx("Day, time of day, and play time."),
@@ -186,7 +185,7 @@ pub(super) const S1_TIME: Spec = Spec {
 pub(super) const S1_GAME: Spec = Spec {
     name: "Schedule I: game",
     tab: "Game",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/OrganisationName", "/Seed", "/Settings/ConsoleEnabled"],
     subtitle: tx("Organisation name and seed."),
@@ -201,7 +200,7 @@ pub(super) const S1_GAME: Spec = Spec {
 pub(super) const S1_INVENTORY: Spec = Spec {
     name: crate::game_ui::simple::schedule1_ids::INVENTORY,
     tab: "Inventory",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     // Clothes lie in the same kind of file, without the cash slot.
     markers: &["/Items/0/DataType", "/Items/0/Quantity", "/Items/8/CashBalance"],
@@ -217,7 +216,7 @@ pub(super) const S1_INVENTORY: Spec = Spec {
 pub(super) const S1_STORAGE: Spec = Spec {
     name: crate::game_ui::simple::schedule1_ids::STORAGE,
     tab: "Storage",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/Entities/0/Contents/Items"],
     subtitle: tx("Items in storage."),
@@ -232,7 +231,7 @@ pub(super) const S1_STORAGE: Spec = Spec {
 pub(super) const S1_PROPERTY: Spec = Spec {
     name: crate::game_ui::simple::schedule1_ids::PROPERTY,
     tab: "Property",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/PropertyCode", "/IsOwned"],
     subtitle: tx("One property or business, with the storage racks standing in it."),
@@ -247,7 +246,7 @@ pub(super) const S1_PROPERTY: Spec = Spec {
 pub(super) const S1_PEOPLE: Spec = Spec {
     name: crate::game_ui::simple::schedule1_ids::PEOPLE,
     tab: "People",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/NPCs/0/AdditionalDatas"],
     subtitle: tx("Relationships."),
@@ -262,7 +261,7 @@ pub(super) const S1_PEOPLE: Spec = Spec {
 pub(super) const S1_PRODUCTS: Spec = Spec {
     name: crate::game_ui::simple::schedule1_ids::PRODUCTS,
     tab: "Products",
-    accent: S1_ACCENT,
+    color: "leaf",
     kind: None,
     markers: &["/DiscoveredProducts", "/ListedProducts", "/ProductPrices"],
     subtitle: tx("Product prices."),
@@ -619,7 +618,7 @@ pub(super) const SOTF_NAMES: &[(&str, &str)] = &[
 pub(super) const SOTF_STATE: Spec = Spec {
     name: "Sons of the Forest: player",
     tab: "Player",
-    accent: (90, 150, 70),
+    color: "leaf",
     kind: None,
     markers: &["/Data/PlayerState/_entries"],
     subtitle: tx("Health, stamina, hydration, rest, and strength."),
@@ -644,7 +643,7 @@ pub(super) const SOTF_STATE: Spec = Spec {
 pub(super) const SOTF_GAME: Spec = Spec {
     name: "Sons of the Forest: game clock",
     tab: "Game",
-    accent: (90, 150, 70),
+    color: "leaf",
     kind: None,
     markers: &["/Data/GameState/GameDays"],
     subtitle: tx("The in-game clock the save shows in its slot."),
@@ -666,7 +665,7 @@ pub(super) const SOTF_GAME: Spec = Spec {
 pub(super) const SOTF_WORLD: Spec = Spec {
     name: "Sons of the Forest: companions",
     tab: "Companions",
-    accent: (90, 150, 70),
+    color: "leaf",
     kind: None,
     markers: &["/Data/VailWorldSim/Actors"],
     subtitle: tx("How Kelvin and Virginia are doing."),
@@ -681,7 +680,7 @@ pub(super) const SOTF_WORLD: Spec = Spec {
 pub(super) const SOTF_WEATHER: Spec = Spec {
     name: "Sons of the Forest: weather",
     tab: "Weather",
-    accent: (90, 150, 70),
+    color: "leaf",
     kind: None,
     markers: &["/Data/WeatherSystem/_currentSeason"],
     subtitle: tx("Season."),
@@ -696,7 +695,7 @@ pub(super) const SOTF_WEATHER: Spec = Spec {
 pub(super) const SOTF_ITEMS: Spec = Spec {
     name: "Sons of the Forest: inventory",
     tab: "Inventory",
-    accent: (90, 150, 70),
+    color: "leaf",
     kind: None,
     markers: &["/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks"],
     subtitle: tx("Items."),
@@ -741,7 +740,7 @@ pub(super) const SOTF_ITEMS: Spec = Spec {
 pub(super) const DMD: Spec = Spec {
     name: "Death Must Die",
     tab: "Profile",
-    accent: (150, 40, 60),
+    color: "rose",
     kind: None,
     markers: &["/serializedSaveData/values/0/Gold", "/serializedSaveData/values/0/ProgressionJson/_runCount"],
     subtitle: tx("Gold, runs, wins, streaks, play time and the bonuses on worn, carried and stashed gear."),
@@ -773,7 +772,7 @@ pub(super) const DMD: Spec = Spec {
 pub(super) const CUPHEAD: Spec = Spec {
     name: "Cuphead",
     tab: "Inkwell Isle",
-    accent: (214, 168, 48),
+    color: "brass",
     kind: None,
     markers: &["/inventories/playerOne/money", "/coinManager", "/statictics/playerOne"],
     subtitle: tx("Coins, deaths, wishes, unlocks, weapons, supers, charms, and level grades."),
@@ -895,7 +894,7 @@ pub(super) const CUPHEAD: Spec = Spec {
 pub(super) const ANTIMATTER: Spec = Spec {
     name: "Antimatter Dimensions",
     tab: "Dimensions",
-    accent: (40, 150, 200),
+    color: "sky",
     kind: None,
     markers: &["/antimatter", "/dimensions/antimatter", "/infinityPoints", "/eternityPoints"],
     subtitle: tx("Antimatter, infinity points, eternity points, reality machines, galaxies, and perk points."),
@@ -937,7 +936,7 @@ pub(super) const ANTIMATTER: Spec = Spec {
 pub(super) const PVZ: Spec = Spec {
     name: "Plants vs. Zombies",
     tab: "Profile",
-    accent: (110, 180, 60),
+    color: "leaf",
     kind: Some("Plants vs. Zombies profile"),
     markers: &["/Adventure"],
     subtitle: tx("Money, adventure level, shop items, supplies, survival progress, plants, and trophies."),
@@ -1029,7 +1028,7 @@ pub(super) const PVZ: Spec = Spec {
 pub(super) const CELESTE: Spec = Spec {
     name: "Celeste",
     tab: "Saved game",
-    accent: (232, 90, 120),
+    color: "rose",
     kind: Some("XML"),
     markers: &["/SaveData/UnlockedAreas", "/SaveData/Assists/GameSpeed"],
     subtitle: tx("Strawberries, deaths, chapters, assist options, cassettes, and hearts."),
@@ -1112,7 +1111,7 @@ pub(super) const CELESTE: Spec = Spec {
 pub(super) const DRGS: Spec = Spec {
     name: "Deep Rock Galactic: Survivor",
     tab: "Profile",
-    accent: (232, 150, 24),
+    color: "copper",
     kind: None,
     markers: &["/Credits", "/ClassRanks", "/MetaStatUpgrades"],
     subtitle: tx("Credits and the minerals, player and class ranks with their XP, stat upgrade levels."),
@@ -1187,7 +1186,7 @@ pub(super) const DRGS: Spec = Spec {
 pub(super) const KH3: Spec = Spec {
     name: "Kingdom Hearts III",
     tab: "Sora",
-    accent: (70, 120, 220),
+    color: "blue",
     kind: Some(crate::fmt::kh3::KIND),
     markers: &["/Sora/Munny"],
     subtitle: tx("Munny, level, experience, HP, MP, stats, difficulty, and play time."),
@@ -1300,7 +1299,7 @@ pub(super) const KH3: Spec = Spec {
 pub(super) const RF4S: Spec = Spec {
     name: "Rune Factory 4 Special",
     tab: "Farmer",
-    accent: (110, 170, 70),
+    color: "leaf",
     kind: Some(crate::fmt::rf4s::KIND),
     markers: &["/Player/Money"],
     subtitle: tx("Money, HP, RP, stats, and materials."),
@@ -1336,7 +1335,7 @@ pub(super) const RF4S: Spec = Spec {
 pub(super) const KSP: Spec = Spec {
     name: "Kerbal Space Program",
     tab: "Space program",
-    accent: (240, 140, 30),
+    color: "copper",
     kind: Some(crate::fmt::ksp::KIND),
     markers: &["/GAME/SCENARIO: ResearchAndDevelopment/sci"],
     subtitle: tx("Career funds, science and reputation (sandbox saves keep these at their defaults)."),
@@ -1353,7 +1352,7 @@ pub(super) const KSP: Spec = Spec {
 pub(super) const FFPR: Spec = Spec {
     name: "Final Fantasy Pixel Remaster (I-VI)",
     tab: "Party",
-    accent: (60, 110, 200),
+    color: "blue",
     kind: None,
     markers: &["/userData/owendGil", "/userData/ownedCharacterList"],
     subtitle: tx("Gil, level, experience, HP, MP, stats, equipment, magic, and items."),
@@ -1392,7 +1391,7 @@ pub(super) const FFPR: Spec = Spec {
 pub(super) const MCD: Spec = Spec {
     name: "Minecraft Dungeons",
     tab: "Hero",
-    accent: (90, 170, 70),
+    color: "leaf",
     kind: None,
     markers: &["/currency", "/playerId", "/xp"],
     subtitle: tx("Level, emeralds, and everything you wear and carry by name with its rarity, power and enchantments, plus items to add."),
@@ -1409,7 +1408,7 @@ pub(super) const MCD: Spec = Spec {
 pub(super) const STONESHARD: Spec = Spec {
     name: "Stoneshard",
     tab: "Character",
-    accent: (170, 60, 50),
+    color: "coral",
     kind: None,
     markers: &["/characterDataMap/LVL", "/characterDataMap/XP"],
     subtitle: tx("Level, experience, ability points, and attributes."),
@@ -1433,7 +1432,7 @@ pub(super) const STONESHARD: Spec = Spec {
 pub(super) const ROGUE_TRADER: Spec = Spec {
     name: "Warhammer 40,000: Rogue Trader",
     tab: "Dynasty",
-    accent: (196, 152, 64),
+    color: "brass",
     kind: None,
     markers: &["/player/Scrap/m_Value", "/player/ProfitFactor", "/party"],
     subtitle: tx("Scrap, Profit Factor, reputation, colony resources, attributes, skills, medkits, grenades, and difficulty."),
@@ -1479,7 +1478,7 @@ pub(super) const ROGUE_TRADER: Spec = Spec {
 pub(super) const BIOSHOCK_INFINITE: Spec = Spec {
     name: "BioShock Infinite",
     tab: "Booker",
-    accent: (90, 150, 200),
+    color: "blue",
     kind: Some(crate::fmt::bsinfinite::KIND),
     markers: &[],
     subtitle: tx("Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels."),
@@ -1511,7 +1510,7 @@ pub(super) const SH_CREW_COLS: &[(&str, &str)] = &[
 pub(super) const SPACE_HAVEN: Spec = Spec {
     name: "Space Haven",
     tab: "Fleet",
-    accent: (64, 160, 200),
+    color: "sky",
     kind: Some("XML"),
     markers: &["/game/playerBank/@ca", "/game/ships", "/game/clock"],
     subtitle: tx("Credits, day, time of day, difficulty, crew health, crew skills, and storage."),
@@ -1566,7 +1565,7 @@ pub(super) const SPACE_HAVEN: Spec = Spec {
 pub(super) const SNOWRUNNER: Spec = Spec {
     name: "SnowRunner",
     tab: "Garage",
-    accent: (214, 138, 30),
+    color: "copper",
     kind: None,
     markers: &["/CompleteSave/SslValue/persistentProfileData/money", "/CompleteSave/SslValue/persistentProfileData/rank", "/CompleteSave/SslValue/gameTime"],
     subtitle: tx("Money, rank, experience, statistics, difficulty, trucks, garages, and watchtowers."),
@@ -1633,7 +1632,7 @@ const GK_CAPS: &[(&str, i64)] = &[("coal", 100), ("sand_river", 50), ("nugget_si
 pub(super) const GRAVEYARD_KEEPER: Spec = Spec {
     name: "Graveyard Keeper",
     tab: "Keeper",
-    accent: (120, 150, 70),
+    color: "leaf",
     kind: Some(crate::fmt::gk::KIND),
     markers: &["/_inventory/_params/_money"],
     subtitle: tx("Money, red points, green points, blue points, health, energy, and items."),
@@ -1674,7 +1673,7 @@ pub(super) const GRAVEYARD_KEEPER: Spec = Spec {
 pub(super) const NFSMW: Spec = Spec {
     name: "Need for Speed: Most Wanted (2005)",
     tab: "Driver",
-    accent: (210, 160, 30),
+    color: "brass",
     kind: Some(crate::fmt::nfsmw::KIND),
     markers: &["/Profile/Money"],
     subtitle: tx("Money, bounty and offenses (PC and PlayStation 2)."),
@@ -1729,7 +1728,7 @@ const NFSMW_JUNKMAN: &[(&str, &str)] = &[
 pub(super) const TOS: Spec = Spec {
     name: "Tales of Symphonia",
     tab: "Party",
-    accent: (230, 170, 60),
+    color: "brass",
     kind: Some(crate::fmt::tos::KIND),
     markers: &["/Party/Gald", "/Characters/Lloyd/Level"],
     subtitle: tx("Gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item."),
@@ -1771,7 +1770,7 @@ pub(super) const TOS: Spec = Spec {
 pub(super) const GTA3: Spec = Spec {
     name: "Grand Theft Auto III",
     tab: "Player",
-    accent: (210, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::gta3::KIND),
     markers: &["/Player/Money", "/Statistics/Progress made"],
     subtitle: tx("Money, health, armor, weapons, ammo, hidden packages, and statistics."),
@@ -1807,7 +1806,7 @@ pub(super) const GTA3: Spec = Spec {
 pub(super) const GTAVC: Spec = Spec {
     name: "Grand Theft Auto: Vice City",
     tab: "Player",
-    accent: (240, 110, 170),
+    color: "orchid",
     kind: Some(crate::fmt::gta3::KIND_VC),
     markers: &["/Player/Money", "/Statistics/Progress made"],
     subtitle: tx("Money, health, armor, weapons, ammo, hidden packages, and statistics."),
@@ -1844,7 +1843,7 @@ pub(super) const GTAVC: Spec = Spec {
 pub(super) const BITBURNER: Spec = Spec {
     name: "Bitburner",
     tab: "Player",
-    accent: (60, 200, 90),
+    color: "leaf",
     kind: None,
     markers: &["/data/PlayerSave/data/money", "/data/PlayerSave/data/skills/hacking"],
     subtitle: tx("Money, the experience of each skill, BitNode, karma, HP, the home computer, the stock market and the factions."),
@@ -1893,7 +1892,7 @@ pub(super) const BITBURNER: Spec = Spec {
 pub(super) const PRISON: Spec = Spec {
     name: "Prison Architect",
     tab: "Prison",
-    accent: (230, 140, 40),
+    color: "copper",
     kind: Some(crate::fmt::prison::KIND),
     markers: &["/Finance/Balance"],
     subtitle: tx("Bank balance, play time, settings, and research."),
@@ -1927,7 +1926,7 @@ pub(super) const PRISON: Spec = Spec {
 pub(super) const FF13: Spec = Spec {
     name: "Final Fantasy XIII",
     tab: "Party",
-    accent: (110, 170, 230),
+    color: "blue",
     kind: Some(crate::fmt::ff13::KIND),
     markers: &["/Party/Gil"],
     subtitle: tx("Gil, items, components, HP, strength, and magic."),
@@ -1966,7 +1965,7 @@ pub(super) const FF13: Spec = Spec {
 pub(super) const SONIC_MANIA: Spec = Spec {
     name: "Sonic Mania",
     tab: "Slots",
-    accent: (50, 120, 230),
+    color: "blue",
     kind: Some(crate::fmt::sonic_mania::KIND),
     markers: &["/Mania slot 1/Lives", "/Encore slot 1/Lives"],
     subtitle: tx("All Mania Mode and Encore Mode slots with their Chaos Emeralds, the Mania Mode options and the Blue Spheres medallions."),
@@ -2028,7 +2027,7 @@ pub(super) const SONIC_MANIA: Spec = Spec {
 pub(super) const CAVE_STORY_PLUS: Spec = Spec {
     name: "Cave Story+",
     tab: "Player",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::cave_story::PLUS_KIND),
     markers: &[],
     subtitle: tx("Difficulty, health, weapons, ammo, and weapon levels."),
@@ -2076,7 +2075,7 @@ pub(super) const CAVE_STORY_PLUS: Spec = Spec {
 pub(super) const CAVE_STORY: Spec = Spec {
     name: "Cave Story",
     tab: "Player",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::cave_story::KIND),
     markers: &["/Profile/Health"],
     subtitle: tx("Health, stars, weapons, and ammo."),
@@ -2102,7 +2101,7 @@ pub(super) const CAVE_STORY: Spec = Spec {
 pub(super) const LIES_OF_P: Spec = Spec {
     name: "Lies of P",
     tab: "Pinocchio",
-    accent: (196, 160, 92),
+    color: "brass",
     kind: Some("Unreal Engine save (LCharacterSaveGame)"),
     markers: &["/CharacterSaveData/PlayerLevel", "/CharacterSaveData/FirstStatSimpleList"],
     subtitle: tx("Ergo, level, humanity, the six stats, and every item by name with its count."),
@@ -2225,7 +2224,7 @@ pub(super) const LIES_OF_P: Spec = Spec {
 pub(super) const TXR: Spec = Spec {
     name: "Tokyo Xtreme Racer (2025)",
     tab: "Driver",
-    accent: (230, 70, 60),
+    color: "coral",
     kind: Some("Unreal Engine save (BP_SaveData_C)"),
     markers: &["/user_info/Cp", "/user_info/PP"],
     subtitle: tx("CP (money) and its limit, BP, garage size, every car's model, engine, distance and tuning, and the race records."),

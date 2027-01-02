@@ -1,6 +1,6 @@
 name = "Kingdom Hearts: Chain of Memories"
 tab = "Riku / Sora"
-accent = [70, 110, 190]
+color = "blue"
 kind = "Kingdom Hearts: Chain of Memories save"
 markers = ["/Info/Slots in use"]
 subtitle = "Level, experience, HP, CP, Moogle Points, attack points, and dark points."

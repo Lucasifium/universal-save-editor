@@ -1,6 +1,6 @@
 name = "Super Mario 64 DS (DS, emulator saves)"
 tab = "Courses"
-accent = [210, 60, 50]
+color = "coral"
 kind = "Super Mario 64 DS save"
 markers = ["/Info/Slots in use"]
 subtitle = "For each of the three files the characters, every course's stars and coin record, and the open cannons."

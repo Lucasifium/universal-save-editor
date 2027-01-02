@@ -1,6 +1,6 @@
 name = "Legaia 2: Duel Saga (PlayStation 2)"
 tab = "Party"
-accent = [60, 110, 90]
+color = "jade"
 kind = "Legaia 2 save"
 markers = ["/General/Gold", "/Characters"]
 subtitle = "Gold, items, and the level and experience of every character."

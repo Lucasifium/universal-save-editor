@@ -1,6 +1,6 @@
 name = "Desperados III"
 tab = "Ammunition"
-accent = [200, 120, 60]
+color = "copper"
 kind = "Desperados III save"
 markers = ["/Ammunition"]
 subtitle = "The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level."

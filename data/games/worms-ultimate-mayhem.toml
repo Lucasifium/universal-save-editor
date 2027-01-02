@@ -1,6 +1,6 @@
 name = "Worms Ultimate Mayhem"
 tab = "Shop"
-accent = [90, 160, 60]
+color = "leaf"
 kind = "Worms Ultimate Mayhem save"
 markers = ["/Shop/Coins"]
 subtitle = "Coins and shop items."

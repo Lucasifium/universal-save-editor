@@ -1,6 +1,6 @@
 name = "Resident Evil 3 (2020)"
 tab = "Records"
-accent = [60, 110, 170]
+color = "blue"
 kind = "RE Engine save"
 markers = ["/#7c416083/GameSaveDataList/@3746915109/SaveTimes", "/#7c416083/GameSaveDataList/@3066583330/NemesisDownCount"]
 subtitle = "Records, rank and play time, and the counts in the inventory and the item box."

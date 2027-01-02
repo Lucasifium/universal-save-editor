@@ -1,6 +1,6 @@
 name = "My Time at Sandrock"
 tab = "Builder"
-accent = [205, 140, 70]
+color = "copper"
 kind = "My Time at Sandrock save"
 markers = ["/Builder/Gols"]
 subtitle = "Gols, research points, friendships, materials, food, and ammo."

@@ -1,6 +1,6 @@
 name = "Samson: A Tyndalston Story"
 tab = "Samson"
-accent = [186, 92, 60]
+color = "coral"
 kind = "Samson: A Tyndalston Story save"
 markers = ["/Samson/Money"]
 subtitle = "Money, debt, skill points, painkillers, health and adrenaline."

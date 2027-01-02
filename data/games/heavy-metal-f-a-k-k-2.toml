@@ -1,6 +1,6 @@
 name = "Heavy Metal: F.A.K.K. 2"
 tab = "Player"
-accent = [122, 40, 46]
+color = "rose"
 kind = "Heavy Metal: F.A.K.K. 2 save"
 markers = ["/Player/Health"]
 subtitle = "Health and ammo."

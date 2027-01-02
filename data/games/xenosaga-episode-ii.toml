@@ -1,6 +1,6 @@
 name = "Xenosaga Episode II"
 tab = "Party"
-accent = [100, 90, 180]
+color = "indigo"
 kind = "Xenosaga Episode II save"
 markers = ["/Party/Gold"]
 subtitle = "Money, every character's level and stats, skills, items."

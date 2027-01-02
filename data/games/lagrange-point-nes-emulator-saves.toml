@@ -1,6 +1,6 @@
 name = "Lagrange Point (NES, emulator saves)"
 tab = "Party"
-accent = [70, 90, 170]
+color = "indigo"
 kind = "Lagrange Point save"
 markers = ["/Info/Slots in use"]
 subtitle = "You can change each character's HP and BP."

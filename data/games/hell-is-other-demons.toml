@@ -1,6 +1,6 @@
 name = "Hell is Other Demons"
 tab = "Progress"
-accent = [190, 40, 80]
+color = "rose"
 kind = "JSON"
 markers = ["/Gems", "/AccumulatedGems", "/EquippedUltimate"]
 subtitle = "Gems, kills and equipment load."

@@ -1,6 +1,6 @@
 name = "Hoshigami: Ruining Blue Earth Remix (DS, emulator saves)"
 tab = "Characters"
-accent = [60, 120, 190]
+color = "blue"
 kind = "Hoshigami: Ruining Blue Earth Remix save"
 markers = ["/Info/Slots in use"]
 subtitle = "Money and each character's experience and stats."

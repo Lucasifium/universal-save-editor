@@ -1,6 +1,6 @@
 name = "Meow Motors (Switch)"
 tab = "Career"
-accent = [240, 130, 60]
+color = "copper"
 kind = "Unreal Engine save (PlayerSaveGame_C)"
 markers = ["/PlayerCar", "/ChampionshipsProgress", "/Score"]
 subtitle = "Score and the stars of every championship race."

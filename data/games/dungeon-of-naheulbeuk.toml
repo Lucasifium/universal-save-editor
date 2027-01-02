@@ -1,6 +1,6 @@
 name = "The Dungeon of Naheulbeuk: The Amulet of Chaos"
 tab = "Party"
-accent = [200, 140, 60]
+color = "copper"
 kind = "The Dungeon of Naheulbeuk save"
 markers = ["/Party/Gold"]
 subtitle = "Gold, experience, stat points, skill points, health, astral energy, and items."

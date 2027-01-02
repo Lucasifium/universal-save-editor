@@ -1,6 +1,6 @@
 name = "Content Warning"
 tab = "Crew"
-accent = [230, 190, 60]
+color = "brass"
 markers = ["/Parts/0/Data/Money", "/Parts/0/Data/CurrentQuotaDay", "/Parts/0/Data/SurfaceItems"]
 subtitle = "The crew's money, the day and the quota score."
 place = 'Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves.'

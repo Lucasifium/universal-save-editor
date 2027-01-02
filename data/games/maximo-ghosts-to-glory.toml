@@ -1,6 +1,6 @@
 name = "Maximo: Ghosts to Glory"
 tab = "Maximo"
-accent = [200, 160, 50]
+color = "brass"
 kind = "Maximo: Ghosts to Glory save"
 markers = []
 subtitle = "Lives, koins, spirits, keys, armor, shield and sword."

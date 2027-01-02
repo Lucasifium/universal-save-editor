@@ -1,6 +1,6 @@
 name = "Dragon Age: The Veilguard"
 tab = "Rook"
-accent = [70, 150, 140]
+color = "teal"
 kind = "Dragon Age: The Veilguard save"
 markers = ["/server/contributors/RegisteredPersistence/RegisteredData/Persistence", "/Summary/projdata"]
 subtitle = "Level, experience, skill points, companion bonds, faction reputation, currencies, and materials."

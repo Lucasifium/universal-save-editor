@@ -1,6 +1,6 @@
 name = "Snow Plowing Simulator"
 tab = "Player"
-accent = [90, 150, 200]
+color = "blue"
 kind = "Snow Plowing Simulator save"
 markers = ["/Player/Money"]
 subtitle = "Money, calories, body temperature, and the vehicles you can drive."

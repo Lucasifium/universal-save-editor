@@ -1,6 +1,6 @@
 name = "HASTE: Broken Worlds"
 tab = "Runner"
-accent = [240, 200, 60]
+color = "brass"
 markers = ["/RunData/PlayerData/encounterLevelSparks", "/RunData/PlayerData/energyBars"]
 subtitle = "The health, energy and resource of the run in progress."
 place = "save.haste from the save folder of HASTE."
