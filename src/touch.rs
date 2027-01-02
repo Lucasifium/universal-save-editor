@@ -23,10 +23,14 @@ pub fn title(ctx: &egui::Context, text: egui::RichText) -> egui::WidgetText {
     if !on() {
         return text.into();
     }
-    // Laid out here, as the line height of a plain text is left out of the sum.
-    let text = text.line_height(Some(ctx.style().spacing.interact_size.y));
+    // egui asks the row of a text that is laid out already how high the bar is.
     let job = egui::WidgetText::from(text).into_layout_job(&ctx.style(), egui::TextStyle::Heading.into(), egui::Align::Center);
-    ctx.fonts(|f| f.layout_job(job)).into()
+    let mut laid = (*ctx.fonts(|f| f.layout_job(job))).clone();
+    if let Some(row) = laid.rows.first_mut() {
+        let more = ctx.style().spacing.interact_size.y - row.rect.height();
+        row.rect = row.rect.expand2(egui::vec2(0.0, (more / 2.0).max(0.0)));
+    }
+    std::sync::Arc::new(laid).into()
 }
 
 /// The bottom right corner of the part of the window that can be seen and tapped.
