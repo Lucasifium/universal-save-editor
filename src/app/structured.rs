@@ -241,9 +241,11 @@ impl App {
             theme::mark_selected(ui, &r, selected);
             // On a phone the line of tabs slides: the open one is brought into view once.
             let shown = egui::Id::new("tab_in_view");
-            if selected && crate::touch::on() && ui.data(|d| d.get_temp::<String>(shown)).as_deref() != Some(title) {
-                ui.data_mut(|d| d.insert_temp(shown, title.to_string()));
-                r.scroll_to_me(Some(egui::Align::Center));
+            if selected && crate::touch::phone(ui) {
+                let before = ui.data_mut(|d| std::mem::replace(d.get_temp_mut_or_default::<String>(shown), title.to_string()));
+                if !crate::game_ui::same_tab(title, &before) {
+                    r.scroll_to_me(Some(egui::Align::Center));
+                }
             }
             r.clicked()
         };

@@ -8,6 +8,18 @@ use std::cell::Cell;
 
 thread_local! {
     static ON: Cell<bool> = const { Cell::new(cfg!(target_os = "android")) };
+    static COVERED: Cell<f32> = const { Cell::new(0.0) };
+}
+
+/// Notes how much of the window's bottom the keyboard or the navigation buttons cover.
+#[cfg_attr(not(target_os = "android"), allow(dead_code))]
+pub fn set_covered(height: f32) {
+    COVERED.set(height);
+}
+
+/// The bottom right corner of the part of the window that can be seen and tapped.
+pub fn corner(ctx: &egui::Context) -> egui::Pos2 {
+    ctx.screen_rect().right_bottom() - egui::vec2(0.0, COVERED.get())
 }
 
 /// Whether the last input was a touch (always so in the Android app).

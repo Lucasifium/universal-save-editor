@@ -140,6 +140,7 @@ impl App {
         #[cfg(target_os = "android")]
         {
             let px = platform::android::bottom_inset_px();
+            crate::touch::set_covered(px.max(0.0) / ctx.pixels_per_point());
             if px > 0.0 {
                 egui::TopBottomPanel::bottom("system_bars")
                     .exact_height(px / ctx.pixels_per_point())

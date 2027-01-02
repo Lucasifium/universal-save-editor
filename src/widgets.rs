@@ -951,9 +951,9 @@ pub fn max_width(ui: &Ui, text: &str) -> f32 {
 }
 
 /// The limit of a field as a button for a finger: "Max" over the number. True when it was tapped.
-fn max_button(ui: &mut Ui, text: &str, enabled: bool) -> bool {
+fn max_button(ui: &mut Ui, text: &str, enabled: bool, sense: egui::Sense) -> bool {
     let (word, number) = max_lines(ui, text);
-    let r = ui.add_enabled(enabled, egui::Button::new("").min_size(egui::vec2(max_width(ui, text), target())));
+    let r = ui.add_enabled(enabled, egui::Button::new("").sense(sense).min_size(egui::vec2(max_width(ui, text), target())));
     let r = named(r, egui::WidgetType::Button, &trf("Set to maximum ({0})", &[&text]));
     if ui.is_rect_visible(r.rect) {
         let color = if enabled { ui.style().interact(&r).text_color() } else { ui.visuals().weak_text_color() };
@@ -966,9 +966,10 @@ fn max_button(ui: &mut Ui, text: &str, enabled: bool) -> bool {
     r.on_hover_text(tr("The largest value this field accepts")).clicked()
 }
 
-/// [`max_button`] for the box of a tight table, which has no room beside it: under the box, over
-/// what is there, for as long as the box is being typed in.
-fn max_under(ui: &Ui, id: egui::Id, resp: &Response, text: &str, enabled: bool) -> bool {
+/// [`max_button`] for the box of a tight table, which has no room beside it: in the
+/// bottom corner of the window, clear of the boxes around it, for as long as the box is being
+/// typed in.
+fn max_in_corner(ui: &Ui, id: egui::Id, resp: &Response, text: &str, enabled: bool) -> bool {
     let key = egui::Id::new("touch_max_of");
     let open = ui.data(|d| d.get_temp::<egui::Id>(key)) == Some(id);
     // Tapping the button takes the cursor out of the box; it stays until the finger is up.
@@ -980,11 +981,13 @@ fn max_under(ui: &Ui, id: egui::Id, resp: &Response, text: &str, enabled: bool) 
         return false;
     }
     ui.data_mut(|d| d.insert_temp(key, id));
-    let at = resp.rect.left_bottom() + egui::vec2(0.0, 4.0);
+    // Tab goes from the box to the next one, not to a button that leaves with the cursor.
+    let sense = egui::Sense { focusable: false, ..egui::Sense::click() };
     egui::Area::new(id.with("touch_max"))
         .order(egui::Order::Foreground)
-        .fixed_pos(at)
-        .show(ui.ctx(), |ui| egui::Frame::popup(ui.style()).show(ui, |ui| max_button(ui, text, enabled)).inner)
+        .pivot(egui::Align2::RIGHT_BOTTOM)
+        .fixed_pos(touch::corner(ui.ctx()))
+        .show(ui.ctx(), |ui| egui::Frame::popup(ui.style()).inner_margin(2.0).show(ui, |ui| max_button(ui, text, enabled, sense)).inner)
         .inner
 }
 
@@ -1171,10 +1174,10 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             }
             if let Some((hi, text)) = &limit {
                 to_max |= match (touch::on(), tight) {
-                    (true, true) => max_under(ui, id, &resp, text, hi != v),
+                    (true, true) => max_in_corner(ui, id, &resp, text, hi != v),
                     // On a phone the button that takes a change back stands in its place.
                     (true, false) if narrow(ui) && opts.baseline.and_then(|b| b.pointer(id_src)).is_some_and(|o| o != v) => false,
-                    (true, false) => max_button(ui, text, hi != v),
+                    (true, false) => max_button(ui, text, hi != v, egui::Sense::click()),
                     (false, false) if !narrow(ui) => limit_text(ui, text),
                     (false, _) => false,
                 };
