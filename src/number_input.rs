@@ -425,16 +425,24 @@ mod tests {
             frame(vec![], true);
             frame(vec![], false);
             for k in keys {
-                frame(vec![if *k == "End" { Event::Key { key: Key::End, physical_key: None, pressed: true, repeat: false, modifiers: Modifiers::NONE } } else { Event::Text(k.to_string()) }], false);
+                let key = |key, modifiers| Event::Key { key, physical_key: None, pressed: true, repeat: false, modifiers };
+                frame(
+                    vec![match *k {
+                        "End" => key(Key::End, Modifiers::NONE),
+                        "All" => key(Key::A, Modifiers::COMMAND),
+                        k => Event::Text(k.to_string()),
+                    }],
+                    false,
+                );
             }
             v
         };
         for code in ["en", "de", "fr"] {
             assert_eq!(type_in(code, 1500.0, &[]), 1500.0, "{code}: opening the box changes nothing");
             assert_eq!(type_in(code, 1500.0, &["End", "0"]), 15000.0, "{code}: a digit more");
-            assert_eq!(type_in(code, 500.0, &["2", ".", "5"]), 2.5, "{code}: a dot");
+            assert_eq!(type_in(code, 500.0, &["All", "2", ".", "5"]), 2.5, "{code}: a dot");
         }
-        assert_eq!(type_in("de", 500.0, &["2", ",", "5"]), 2.5);
+        assert_eq!(type_in("de", 500.0, &["All", "2", ",", "5"]), 2.5);
         crate::i18n::set(Some("en"));
     }
 

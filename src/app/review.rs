@@ -175,7 +175,7 @@ impl App {
                     _ => "JSON",
                 };
                 let mut noted = HashSet::new();
-                let mut names = self.change_names(self.touched.iter());
+                let mut names = self.change_names(self.touched.iter().filter(|p| cv.pointer(p) != bv.pointer(p)));
                 self.touched
                     .iter()
                     .filter(|p| cv.pointer(p) != bv.pointer(p))
