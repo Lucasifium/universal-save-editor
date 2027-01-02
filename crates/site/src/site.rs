@@ -1587,7 +1587,6 @@ fn added_names(log: &str) -> Vec<String> {
 
 /// The most recently added games that have a page (or sit under a console), newest first.
 fn newest_games(skip: &[String], limit: usize) -> Vec<&'static GameInfo> {
-    
     let Ok(o) = std::process::Command::new("git").args(["-C", ROOT, "log", "-n", "400", "-p", "--no-color", "--format=format:@@commit", "--", "src/games.rs", "crates/games/src/games.rs"]).output() else { return vec![] };
     let log = String::from_utf8_lossy(&o.stdout);
     added_names(&log).iter().filter(|n| !skip.contains(n)).filter_map(|n| GAMES.iter().find(|g| g.name == n.as_str())).take(limit).collect()

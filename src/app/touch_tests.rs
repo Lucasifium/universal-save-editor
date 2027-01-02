@@ -72,6 +72,8 @@ fn problems(ctx: &egui::Context, out: &egui::FullOutput) -> Vec<String> {
 /// everything to tap is big enough, and no text is cut off.
 #[test]
 fn the_window_and_its_dialogs_fit_a_finger_in_every_language() {
+    // The dialogs list the backups there are, so no other test may be making some.
+    let _backups = crate::backups::tests::LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let _touch = Touching::start();
     let path = knight_save("fingers");
     let mut bad = vec![];
