@@ -3,7 +3,8 @@ tab = "Cars"
 color = "copper"
 kind = "Vigilante 8: 2nd Offense save"
 markers = ["/Drivers/Sheila/Speed"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change the acceleration, speed, armor and target avoidance of every driver's car."
+subtitle = "You can change the acceleration, speed, armor and target avoidance of every driver's car."
+place = "A PlayStation save, on a memory card or exported as a single file."
 
 [[tables]]
 title = "Cars"

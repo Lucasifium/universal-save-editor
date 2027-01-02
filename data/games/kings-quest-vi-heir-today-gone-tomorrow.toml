@@ -3,7 +3,8 @@ tab = "Alexander"
 color = "sky"
 kind = "King's Quest VI save"
 markers = ["/Game/Room"]
-subtitle = '''KQ6SG.000 and up in the game's folder. Score and items carried.'''
+subtitle = "Score and items carried."
+place = "KQ6SG.000 and up in the game's folder."
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

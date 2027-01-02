@@ -3,7 +3,8 @@ tab = "Crash"
 color = "copper"
 kind = "Unreal Engine save (TfbSaveGame)"
 markers = ["/Levels", "/Skins"]
-subtitle = '''PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played.'''
+subtitle = "Lives and Wumpa Fruit, the skins, and the gems and relics of every level played."
+place = 'PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames.'
 tiles = [["Lives", "/Player/Lives"], ["Wumpa Fruit", "/Player/Wumpa"]]
 
 [[sections]]

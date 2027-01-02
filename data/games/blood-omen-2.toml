@@ -3,7 +3,8 @@ tab = "Kain"
 color = "coral"
 kind = "Blood Omen 2 save"
 markers = ["/Kain/Weapon"]
-subtitle = '''game.bo2 from the folder of a save. Health and the weapon in hand.'''
+subtitle = "Health and the weapon in hand."
+place = "game.bo2 from the folder of a save."
 tiles = [
     ["Chapter", "/Kain/Chapter"],
     ["Place", "/Kain/Place"],

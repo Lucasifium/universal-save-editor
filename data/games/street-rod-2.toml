@@ -3,6 +3,7 @@ tab = "Garage"
 color = "copper"
 kind = "Street Rod 2 save"
 markers = ["/Player"]
+subtitle = "Cash."
 
 [[sections]]
 title = "Player"

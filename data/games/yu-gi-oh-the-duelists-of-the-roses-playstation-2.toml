@@ -3,7 +3,8 @@ tab = "Locations"
 color = "rose"
 kind = "Duelists of the Roses save"
 markers = ["/Duels/Wins", "/Locations"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations, wins and losses."
+subtitle = "You can change duel locations, wins and losses."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Wins", "/Duels/Wins"],
     ["Losses", "/Duels/Losses"],

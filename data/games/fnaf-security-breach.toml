@@ -3,7 +3,8 @@ tab = "Gregory"
 color = "blue"
 kind = "Unreal Engine save (FNAFSaveData)"
 markers = ["/InventorySaveData/SecurityLevel", "/FreddyUpgrades"]
-subtitle = '''SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\fnaf9\Saved\SaveGames. Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores.'''
+subtitle = "Security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores."
+place = 'SaveGameSlot<n>.sav (one file per slot) from %LOCALAPPDATA%\fnaf9\Saved\SaveGames.'
 tiles = [
     ["Hour", "/Hour"],
     ["Security level", "/InventorySaveData/SecurityLevel"],

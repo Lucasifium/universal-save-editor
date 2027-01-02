@@ -3,7 +3,8 @@ tab = "Captain"
 color = "teal"
 kind = "JSON"
 markers = ["/QualitiesPossessedList", "/PercentThroughFuelBarrel", "/CurrentTileName"]
-subtitle = '''<captain>.json from AppData\LocalLow\Failbetter Games\Sunless Sea\saves. Echoes, fuel, supplies, crew, hull, terror and the captain's five stats.'''
+subtitle = "Echoes, fuel, supplies, crew, hull, terror and the captain's five stats."
+place = '<captain>.json from AppData\LocalLow\Failbetter Games\Sunless Sea\saves.'
 tiles = [
     ["Echoes", "/QualitiesPossessedList/=?AssociatedQualityId=102028/Level"],
     ["Fuel", "/QualitiesPossessedList/=?AssociatedQualityId=102027/Level"],

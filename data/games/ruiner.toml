@@ -3,7 +3,8 @@ tab = "Run"
 color = "rose"
 kind = "Unreal Engine save (SaveGame_C)"
 markers = ["/gameKillCount", "/headhuntDataEntries"]
-subtitle = '''RuinerSaveSlot.sav from %LOCALAPPDATA%\Ruiner\Saved\SaveGames. Kills, deaths and combos.'''
+subtitle = "Kills, deaths and combos."
+place = 'RuinerSaveSlot.sav from %LOCALAPPDATA%\Ruiner\Saved\SaveGames.'
 tiles = [
     ["Kills", "/gameKillCount"],
 ]

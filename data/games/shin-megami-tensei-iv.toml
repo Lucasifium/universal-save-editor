@@ -3,7 +3,8 @@ tab = "Party"
 color = "rose"
 kind = "Shin Megami Tensei IV save"
 markers = []
-subtitle = "sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills."
+subtitle = "Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills."
+place = "sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save."
 tiles = [
     ["Macca", "/Game/Macca"],
     ["App Points", "/Game/App Points"],

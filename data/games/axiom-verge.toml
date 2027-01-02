@@ -3,7 +3,8 @@ tab = "Trace"
 color = "teal"
 kind = "XML"
 markers = ["/THSaveData/mPlayerName", "/THSaveData/mNumDeaths"]
-subtitle = '''Save<n>.sav from Documents\SavedGames\AxiomVerge\Saves\Player1. Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree.'''
+subtitle = "Deaths, screens explored, red goo and bricks destroyed."
+place = 'Save<n>.sav from Documents\SavedGames\AxiomVerge\Saves\Player1.'
 tiles = [
     ["Deaths", "/THSaveData/mNumDeaths"],
     ["Screens explored", "/THSaveData/mScreenCount"],

@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Lufia & The Fortress of Doom save"
 markers = ["/Info/Slots in use"]
-subtitle = "An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry."
+subtitle = "You can change the gold and how many of each item you carry."
+place = "An SNES save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

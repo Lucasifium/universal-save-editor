@@ -3,6 +3,7 @@ tab = "Game"
 color = "leaf"
 kind = "Monster Bash save"
 markers = ["/Game/Lives"]
+subtitle = "Lives and score."
 
 [[sections]]
 title = "Game"

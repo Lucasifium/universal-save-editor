@@ -3,7 +3,8 @@ tab = "Garage"
 color = "rose"
 kind = "Unreal Engine save (TGSaveGame)"
 markers = ["/PlayerCurrency", "/PlayerGeneralStats/StatReputationPoints"]
-subtitle = '''JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames. Money, reputation and your driving records.'''
+subtitle = "Money, reputation and your driving records."
+place = 'JDMSlot_S_b_*.sav from %LOCALAPPDATA%\JDM\Saved\SaveGames.'
 tiles = [["Money", "/PlayerCurrency"], ["Reputation level", "/PlayerGeneralStats/StatReputationLevel"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Cyrus"
 color = "coral"
 kind = "Redguard save"
 markers = ["/Supplies/Gold", "/Items/Compass"]
-subtitle = '''SAVEGAME.SAV from the save's folder under Redguard\SAVEGAME in the game's folder. Gold, potions and other supplies, and which items Cyrus carries.'''
+subtitle = "Gold, potions and other supplies, and which items Cyrus carries."
+place = "SAVEGAME.SAV from the save's folder under Redguard\\SAVEGAME in the game's folder."
 tiles = [
     ["Gold", "/Supplies/Gold"],
 ]

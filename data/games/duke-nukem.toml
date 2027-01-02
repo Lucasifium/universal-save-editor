@@ -3,6 +3,7 @@ tab = "Duke"
 color = "coral"
 kind = "Duke Nukem (1991) save"
 markers = ["/Duke"]
+subtitle = "Health, firepower and items."
 
 [[sections]]
 title = "Duke"

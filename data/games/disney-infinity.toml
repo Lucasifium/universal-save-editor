@@ -3,7 +3,8 @@ tab = "Collection"
 color = "indigo"
 kind = "Disney Infinity save"
 markers = ["/HannahStats/INV_SPARKS"]
-subtitle = '''P0 from %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32. Sparks, and the money of each play set.'''
+subtitle = "Sparks, and the money of each play set."
+place = 'P0 from %APPDATA%\Disney Interactive\Disney Infinity <N>.0\<account>\SavedGame\win32.'
 tiles = [
     ["Sparks", "/HannahStats/INV_SPARKS"],
 ]

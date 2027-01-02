@@ -3,7 +3,8 @@ tab = "Gomez"
 color = "coral"
 kind = "FEZ save"
 markers = ["/Cubes", "/Owls"]
-subtitle = '''SaveSlot0 from %APPDATA%\FEZ. Keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses.'''
+subtitle = "Keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses."
+place = 'SaveSlot0 from %APPDATA%\FEZ.'
 tiles = [
     ["Level", "/Level"],
     ["Keys", "/Keys"],

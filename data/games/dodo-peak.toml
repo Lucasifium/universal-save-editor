@@ -3,7 +3,8 @@ tab = "Dodo"
 color = "sky"
 kind = "Unreal Engine save (PortableSaveGame)"
 markers = ["/HighestLevelUnlocked", "/UnlockedOutfits", "/LevelData"]
-subtitle = '''DODO_SAVE.sav from %LOCALAPPDATA%\DodoPeak\Saved\SaveGames. Coins, the highest level unlocked, and the stars and best time of every level.'''
+subtitle = "Coins, the highest level unlocked, and the stars and best time of every level."
+place = 'DODO_SAVE.sav from %LOCALAPPDATA%\DodoPeak\Saved\SaveGames.'
 tiles = [
     ["Coins", "/Coins"],
     ["Highest level unlocked", "/HighestLevelUnlocked"],

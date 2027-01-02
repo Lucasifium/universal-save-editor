@@ -3,7 +3,9 @@ tab = "Character"
 color = "blue"
 kind = "Curse of the Azure Bonds character"
 markers = []
-subtitle = "One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money."
+subtitle = "You can change the experience, Hit Points, abilities and money."
+place = "One character to a file."
+note = "Copy it off the game's save disk or drawer, and put it back afterwards."
 
 [[sections]]
 title = "Character"

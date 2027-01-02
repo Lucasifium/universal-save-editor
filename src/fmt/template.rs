@@ -304,39 +304,6 @@ pub fn from_names(game: &str, names: &[Named], big_endian: bool, by: &MatchBy, s
     Ok((text, skipped))
 }
 
-/// Reads names shared from another save: a names file exported from the hex view
-/// (`{"labels": [{"offset", "name", "type"}]}`) or a template (its fields). Returns
-/// (offset, name, type name) for each.
-pub fn names_from_json(text: &str) -> Result<Vec<(usize, String, String)>, String> {
-    let v: Value = serde_json::from_str(text).map_err(|e| problem!(Json, fmt "not valid JSON: {e}"))?;
-    let mut out = Vec::new();
-    if let Some(list) = v["labels"].as_array() {
-        for l in list {
-            let (Some(at), Some(name), Some(ty)) = (offset(&l["offset"]), l["name"].as_str(), l["type"].as_str()) else { continue };
-            out.push((at, name.to_string(), ty.to_string()));
-        }
-    } else if let Some(list) = v["fields"].as_array() {
-        for f in list {
-            let (Some(at), Some(name), Some(ty)) = (offset(&f["at"]), f["path"].as_str(), f["type"].as_str()) else { continue };
-            // Template-only types read as the nearest hex-view type.
-            let ty = match ty.to_ascii_lowercase().as_str() {
-                "byte" | "bool8" | "bool" => "u8".to_string(),
-                "int" => "i32".to_string(),
-                "bool32" => "u32".to_string(),
-                "float" => "f32".to_string(),
-                t => t.to_string(),
-            };
-            out.push((at, name.to_string(), ty));
-        }
-    } else {
-        return Err(problem!(Missing, "it has no \"labels\" or \"fields\" list").into());
-    }
-    if out.is_empty() {
-        return Err(problem!(Missing, "it has no names in it").into());
-    }
-    Ok(out)
-}
-
 /// A file name for a template from the game's name.
 pub fn file_name_for(game: &str) -> String {
     let clean: String = game.chars().map(|c| if c.is_alphanumeric() || c == ' ' || c == '-' || c == '_' { c } else { '_' }).collect();
@@ -474,11 +441,9 @@ mod tests {
         assert_eq!(doc.view.pointer("/Gold").unwrap(), 500);
         assert_eq!(doc.view.pointer("/Gold (0x14)").unwrap(), 1);
         assert!(doc.view.pointer("/HP - max").is_some());
-        // Names come back from the template and from an exported names file.
-        let back = names_from_json(&text).unwrap();
-        assert_eq!(back[0], (0x10, "Gold".to_string(), "u32".to_string()));
-        let back = names_from_json(r#"{"labels":[{"offset":64,"name":"Ammo","type":"i16"}]}"#).unwrap();
-        assert_eq!(back, vec![(64, "Ammo".to_string(), "i16".to_string())]);
+        // Names come back from the template.
+        let back = crate::namefile::read(&text).unwrap();
+        assert_eq!((back.names[&0x10].name.as_str(), back.names[&0x10].ty.name()), ("Gold", "u32"));
         assert!(from_names("", &names, false, &by, None).is_err());
         assert!(from_names("X", &names, false, &MatchBy::default(), None).is_err());
         assert!(from_names("X", &names[2..3], false, &by, None).is_err());

@@ -3,7 +3,8 @@ tab = "Mission"
 color = "leaf"
 kind = "Command & Conquer: Generals mission save"
 markers = ["/Campaign", "/Mission"]
-subtitle = '''*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty.'''
+subtitle = "The general's experience and the difficulty."
+place = '*.sav from Documents\Command and Conquer Generals Data\Save.'
 tiles = [
     ["Experience", "/Experience"],
 ]

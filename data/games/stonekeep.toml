@@ -2,6 +2,7 @@ name = "Stonekeep"
 tab = "Drake"
 kind = "Stonekeep save"
 markers = ["/Drake"]
+subtitle = "Drake's attributes, hit points and skills."
 
 [[sections]]
 title = "Drake"

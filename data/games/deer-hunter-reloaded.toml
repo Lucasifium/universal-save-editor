@@ -3,7 +3,8 @@ tab = "Hunter"
 color = "brass"
 kind = ".NET BinaryFormatter (PlayerStateSaveData)"
 markers = ["/Wallet/CurrentQuantity", "/Level/CurrentExp", "/Mastery"]
-subtitle = "PlayerState.dat."
+subtitle = "Money, level and experience."
+place = "PlayerState.dat."
 tiles = [
     ["Money", "/Wallet/CurrentQuantity"],
     ["Level", "/Level/Current"],

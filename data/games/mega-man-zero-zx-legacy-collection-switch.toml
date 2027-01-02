@@ -3,7 +3,8 @@ tab = "Zero"
 color = "jade"
 kind = "Mega Man Zero/ZX Legacy Collection save"
 markers = []
-subtitle = "A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4."
+subtitle = "You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4."
+place = "A Switch save from an emulator or a dump (data.bin)."
 
 [[tables]]
 title = "Mega Man Zero"

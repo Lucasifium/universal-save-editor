@@ -3,7 +3,8 @@ tab = "Hospital"
 color = "sky"
 kind = "Theme Hospital save"
 markers = ["/Hospital/Loan limit"]
-subtitle = '''A .h1 to .h8 file from the SAVE folder. The money of your hospital.'''
+subtitle = "The money of your hospital."
+place = "A .h1 to .h8 file from the SAVE folder."
 tiles = [
     ["Money", "/Hospital/Money"],
     ["Loan", "/Hospital/Loan"],

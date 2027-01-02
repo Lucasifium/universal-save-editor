@@ -3,7 +3,8 @@ tab = "Party"
 color = "copper"
 kind = "Evolution: The World of Sacred Device (Dreamcast) save"
 markers = ["/Party/Money"]
-subtitle = "A .vms or .dci file from a Dreamcast memory card. You can change the party's money."
+subtitle = "You can change the party's money."
+place = "A .vms or .dci file from a Dreamcast memory card."
 
 [[sections]]
 title = "Party"

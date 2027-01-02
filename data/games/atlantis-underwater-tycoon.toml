@@ -3,7 +3,8 @@ tab = "Character"
 color = "sky"
 kind = "Atlantis Underwater Tycoon character"
 markers = ["/Skill points"]
-subtitle = '''*.apf (one file per character, named after them) from <game folder>\save_game. Skill points.'''
+subtitle = "Skill points."
+place = '*.apf (one file per character, named after them) from <game folder>\save_game.'
 tiles = [["Skill points", "/Skill points"]]
 
 [[sections]]

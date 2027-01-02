@@ -3,7 +3,8 @@ tab = "Progress"
 color = "violet"
 kind = ".NET BinaryFormatter (GameData)"
 markers = ["/lastCompleteLevel", "/redGems", "/blueGems"]
-subtitle = "doorsparadoxlive.dat."
+subtitle = "The last finished level and scroll."
+place = "doorsparadoxlive.dat."
 tiles = [
     ["Last finished level", "/lastCompleteLevel"],
 ]

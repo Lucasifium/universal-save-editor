@@ -2,7 +2,8 @@ name = "The Last of Us Part II"
 tab = "Characters"
 kind = "The Last of Us Part II save"
 markers = ["/Player"]
-subtitle = '''USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon.'''
+subtitle = "Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon."
+place = 'USR-DATA from Documents\The Last of Us Part II\<id>\savedata\SAVEFILE<slot>.'
 
 [[tables]]
 title = "Player"

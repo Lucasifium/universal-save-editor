@@ -3,7 +3,8 @@ tab = "Game"
 color = "jade"
 kind = "Virus: The Game save"
 markers = ["/Game/Level"]
-subtitle = '''A game<number>.sav file from the game folder. The level you play.'''
+subtitle = "The level you play."
+place = "A game<number>.sav file from the game folder."
 
 [[sections]]
 title = "Game"

@@ -3,7 +3,8 @@ tab = "Profile"
 color = "leaf"
 kind = "INI / config"
 markers = ["/global/Money", "/armoury/UpgradeArmoryUnit"]
-subtitle = "The save.ini file of the game. Your money."
+subtitle = "Your money."
+place = "The save.ini file of the game."
 tiles = [
     ["Money", "/global/Money"],
 ]

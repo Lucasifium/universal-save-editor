@@ -3,7 +3,8 @@ tab = "Hoplite"
 color = "brass"
 kind = ".NET BinaryFormatter (GameInfo)"
 markers = ["/ichor", "/playerInfo/heroAttibute"]
-subtitle = '''gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes.'''
+subtitle = "Coins, ichor, battle spirits, points to spend and attributes."
+place = 'gamedataFinal from AppData\LocalLow.'
 tiles = [
     ["Coins", "/coin"],
     ["Ichor", "/ichor"],

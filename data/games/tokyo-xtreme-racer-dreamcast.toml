@@ -3,6 +3,7 @@ tab = "Garage"
 color = "copper"
 kind = "Tokyo Xtreme Racer save"
 markers = ["/Player/CP"]
+subtitle = "CP and the day."
 
 [[sections]]
 title = "Player"

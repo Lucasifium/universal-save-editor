@@ -3,7 +3,8 @@ tab = "Ship's captain"
 color = "blue"
 kind = "Starpoint Gemini 2 save"
 markers = ["/Player/Credits", "/Player/SkillPoint", "/Player/PerkPoint"]
-subtitle = '''A .sgs file from Steam\steamapps\common\Starpoint Gemini 2\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles.'''
+subtitle = "Credits, experience, skill and perk points, and the ship's hull, troops and missiles."
+place = 'A .sgs file from Steam\steamapps\common\Starpoint Gemini 2\Saves.'
 tiles = [
     ["Credits", "/Player/Credits"],
     ["Skill points", "/Player/SkillPoint"],

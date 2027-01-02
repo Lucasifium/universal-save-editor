@@ -3,7 +3,8 @@ tab = "Player"
 color = "rose"
 kind = ".NET BinaryFormatter (SavePlayerPersistentData)"
 markers = ["/MiscData/money", "/PetData", "/WardrobeData"]
-subtitle = 'PlayerData_1.sav (2 to 4 for split-screen players) from AppData\LocalLow\RubberBandGames\Wobbly Life\Save\<Steam id>\GameSaves\SaveSlot_<n>; older versions of the game have SystemPlayer.sav and LocalPlayer_2 to 4 in Save. The money of that player. Clothes, pets and presents are kept as ids and stay in the Tree.'
+subtitle = "The money of that player."
+place = 'PlayerData_1.sav (2 to 4 for split-screen players) from AppData\LocalLow\RubberBandGames\Wobbly Life\Save\<Steam id>\GameSaves\SaveSlot_<n>; older versions of the game have SystemPlayer.sav and LocalPlayer_2 to 4 in Save.'
 tiles = [
     ["Money", "/MiscData/money"],
 ]

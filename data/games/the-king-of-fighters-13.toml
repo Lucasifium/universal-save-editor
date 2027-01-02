@@ -3,7 +3,8 @@ tab = "Records"
 color = "coral"
 kind = "The King of Fighters XIII progress"
 markers = ["/Hidden characters", "/Records/Perfect wins"]
-subtitle = '''PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records.'''
+subtitle = "Hidden characters, best scores, and the hit and cancel records."
+place = 'PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII.'
 tiles = [
     ["Perfect wins", "/Records/Perfect wins"],
 ]

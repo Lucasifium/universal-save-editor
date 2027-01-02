@@ -3,7 +3,8 @@ tab = "Case"
 color = "rose"
 kind = "JSON"
 markers = ["/CaseScore", "/YarnVariables", "/PartiallyCompletePuzzle"]
-subtitle = '''save<number>.txt from %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers. The score of the case.'''
+subtitle = "The score of the case."
+place = 'save<number>.txt from %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers.'
 tiles = [
     ["Case score", "/CaseScore"],
 ]

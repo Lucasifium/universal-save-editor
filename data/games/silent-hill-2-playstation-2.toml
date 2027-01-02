@@ -2,6 +2,7 @@ name = "Silent Hill 2 (PlayStation 2)"
 tab = "Items"
 kind = "Silent Hill 2 (PlayStation 2) save"
 markers = ["/Items/Health drinks"]
+subtitle = "Health, items and ammo."
 
 [[sections]]
 title = "General"

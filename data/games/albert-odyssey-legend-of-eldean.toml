@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Albert Odyssey: Legend of Eldean save"
 markers = ["/Party/Pike"]
-subtitle = '''The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party.'''
+subtitle = "The HP, MP and experience of the party."
+place = "The backup memory of a Saturn emulator (*.bkr, *.srm)."
 
 [[tables]]
 title = "Party"

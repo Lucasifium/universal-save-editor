@@ -2,7 +2,8 @@ name = "Sonic Triple Trouble 16-Bit"
 tab = "Player"
 color = "blue"
 markers = ["/slot/0/Sav_Lives", "/slot/0/Sav_Score", "/stageUnlocked"]
-subtitle = "The save.sav file of the game. Lives and score of each save slot."
+subtitle = "Lives and score of each save slot."
+place = "The save.sav file of the game."
 
 [[tables]]
 title = "Player"

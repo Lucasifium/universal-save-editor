@@ -3,7 +3,8 @@ tab = "Explorer"
 color = "leaf"
 kind = "Unreal Engine save (BP_GigantoSave_C)"
 markers = ["/Seeds", "/Savanna_Walnuts"]
-subtitle = '''SaveSlot_<n>.sav from %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames. Seeds.'''
+subtitle = "Seeds."
+place = 'SaveSlot_<n>.sav from %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames.'
 tiles = [
     ["Seeds", "/Seeds"],
 ]

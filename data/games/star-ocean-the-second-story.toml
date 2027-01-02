@@ -3,6 +3,7 @@ tab = "Party"
 color = "blue"
 kind = "Star Ocean: The Second Story save"
 markers = ["/General/Fol"]
+subtitle = "Money, every character's level and stats, skills."
 
 [[sections]]
 title = "General"

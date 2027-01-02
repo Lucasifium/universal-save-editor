@@ -3,6 +3,7 @@ tab = "Player"
 color = "sky"
 kind = "Tokyo Bus Guide save"
 markers = []
+subtitle = "EXP."
 
 [[sections]]
 title = "Player"

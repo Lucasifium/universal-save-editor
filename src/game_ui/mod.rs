@@ -55,6 +55,7 @@ mod souls;
 pub mod minecraft;
 mod golden_sun;
 mod half_life;
+pub mod header;
 mod indie;
 mod infinity;
 mod kenshi;
@@ -925,6 +926,7 @@ pub fn show(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         quick_strip(ui);
     }
     begin_sections(ui.ctx());
+    header::begin(ui.ctx(), game, cx);
     limits::with(&screen_key(game), || show_screen(game, ui, cx));
     end_sections(ui.ctx());
     if ui.ctx().data_mut(|d| d.remove_temp::<bool>(after_hero)).is_some() {
@@ -2081,7 +2083,8 @@ pub fn gamemaker_number(s: &str) -> Option<f64> {
 /// The header card: the character's name in the game's colour and a line under it, below a thin
 /// line in the same colour.
 pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
-    let subtitle = tr_any(subtitle);
+    let words = header::words(ui, title, subtitle);
+    let (title, subtitle) = (words.title.as_str(), words.line.as_str());
     // The game's own colour, or the one nearest to what the screen asks for. Bars, chips
     // and tiles in the colour it gave here take it too (see `accent_of`).
     let named: Option<Color32> = ui.ctx().data(|d| d.get_temp(egui::Id::new(GAME_COLOR)));
@@ -2092,11 +2095,14 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     // frame before, as the tiles are drawn after the title).
     let tiles_have_time = ui.ctx().data(|d| d.get_temp::<bool>(egui::Id::new(HERO_TIME))).unwrap_or(false);
     let time_caption = tr("Play time");
-    let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == time_caption)).collect();
-    // The play time shown at the right isn't repeated in the subtitle ("15 h 17 min played").
-    let subtitle = if facts.iter().any(|(c, _, _)| *c == time_caption) { play_time::left_out(&subtitle) } else { subtitle.to_string() };
-    // A longer subtitle or a full sentence describes the screen, and may be cut short (below).
-    let long_subtitle = subtitle.chars().count() > 120 || subtitle.trim_end().ends_with(['.', '\u{3002}']);
+    let mut facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == time_caption)).collect();
+    // The play time shown at the right isn't repeated in what the save says ("15 h 17 min played").
+    let time_shown = tiles_have_time || facts.iter().any(|(c, _, _)| *c == time_caption);
+    let save = words.fact(time_shown);
+    // In a line of their own the facts wrap, so nothing is cut there.
+    let in_line: Vec<String> = save.iter().map(|(c, v)| (c, v)).chain(facts.iter().map(|(c, v, _)| (c, v))).map(|(c, v)| crate::i18n::labelled(c, v)).collect();
+    let in_line = in_line.join("  \u{00B7}  ");
+    facts.splice(0..0, save.as_ref().map(header::beside));
     let fill = ui.visuals().window_fill;
     let resp = egui::Frame::none().fill(fill).inner_margin(if crate::touch::phone(ui) { egui::Margin::symmetric(12.0, 8.0) } else { egui::Margin::symmetric(18.0, 14.0) }).show(ui, |ui| {
         ui.set_width(ui.available_width());
@@ -2106,46 +2112,26 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         let measure = |ui: &Ui, t: &str, size: f32| ui.fonts(|f| f.layout_no_wrap(t.to_string(), crate::theme::font(size), Color32::WHITE).size().x);
         let facts_w: f32 = facts.iter().map(|(c, v, _)| measure(ui, c, crate::theme::size::CAPTION).max(measure(ui, v, crate::theme::size::BODY))).sum::<f32>()
             + 24.0 * facts.len() as f32;
-        let side = !phone && !facts.is_empty() && facts_w < ui.available_width() * 0.45;
+        let side = !phone && !facts.is_empty() && facts_w < ui.available_width() * 0.5;
         let left_w = if side { ui.available_width() - facts_w } else { ui.available_width() };
         let top_right = ui.max_rect().right_top().max(ui.cursor().left_top());
-        // On a touch phone a short subtitle and the facts share a line: the values are near.
-        let one_line = crate::touch::phone(ui) && !long_subtitle && !facts.is_empty();
-        let subtitle = if one_line {
-            let all = (!subtitle.is_empty()).then(|| subtitle.clone()).into_iter().chain(facts.iter().map(|(c, v, _)| crate::i18n::labelled(c, v)));
-            all.collect::<Vec<_>>().join("  \u{00B7}  ")
-        } else {
-            subtitle
+        let about_file = |ui: &mut Ui| {
+            header::place_line(ui, title);
+            if !side && !in_line.is_empty() {
+                ui.label(crate::theme::caption(in_line.as_str()).color(caption_color(ui)));
+            }
         };
+        // On a touch phone what is known of the file goes under the tiles, so that these are near.
+        let last = crate::touch::phone(ui);
         ui.vertical(|ui| {
             ui.set_max_width(left_w);
             let r = ui.label(crate::theme::title(title).color(theme::fg(ui, accent)));
             find_mark(ui, r.rect, title);
             if !subtitle.is_empty() {
-                let color = ui.visuals().text_color();
-                // A description longer than three lines would push the tiles out of sight on a
-                // small window: its first sentence shows, the rest behind "More" (like the note
-                // bar under the toolbar).
-                let lines = ui.fonts(|f| f.layout(subtitle.clone(), crate::theme::font(crate::theme::size::BODY), color, ui.available_width()).rows.len());
-                let first = subtitle.match_indices(". ").map(|(i, _)| i + 1).find(|&i| i >= 40 && i + 1 < subtitle.len());
-                match first.filter(|_| long_subtitle && lines > 3) {
-                    Some(cut) => {
-                        let id = egui::Id::new(("hero_more", title));
-                        let open = ui.data(|d| d.get_temp::<bool>(id)).unwrap_or(false);
-                        let shown = if open { subtitle.as_str() } else { &subtitle[..cut] };
-                        ui.label(RichText::new(shown).size(crate::theme::size::BODY).color(color));
-                        if crate::widgets::small_button(ui, if open { tr("Less") } else { tr("More") }).clicked() {
-                            ui.data_mut(|d| d.insert_temp(id, !open));
-                        }
-                    }
-                    None => {
-                        ui.label(RichText::new(&subtitle).size(crate::theme::size::BODY).color(color));
-                    }
-                }
+                ui.label(RichText::new(subtitle).size(crate::theme::size::BODY).color(ui.visuals().text_color()));
             }
-            if !side && !facts.is_empty() && !one_line {
-                let line: Vec<String> = facts.iter().map(|(c, v, _)| crate::i18n::labelled(c, v)).collect();
-                ui.label(crate::theme::caption(line.join("  \u{00B7}  ")).color(caption_color(ui)));
+            if !last {
+                about_file(ui);
             }
         });
         if side {
@@ -2203,6 +2189,9 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         if drawn != before {
             ui.ctx().data_mut(|d| d.insert_temp(key, drawn));
             ui.ctx().request_repaint();
+        }
+        if last {
+            about_file(ui);
         }
     });
     let r = resp.response.rect;
@@ -2809,7 +2798,7 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
                     find.request_focus();
                 }
                 let ql = q.to_lowercase();
-                egui::ScrollArea::vertical().max_height(360.0).auto_shrink([true, true]).show(ui, |ui| {
+                let out_area = egui::ScrollArea::vertical().max_height(360.0).auto_shrink([true, true]).show(ui, |ui| {
                     for (i, n) in names.iter().enumerate().filter(|(_, n)| ql.is_empty() || show(n).to_lowercase().contains(&ql)) {
                         if ui.selectable_label(cur == i, show(n)).clicked() {
                             cur = i;
@@ -2817,6 +2806,7 @@ fn tabs_shown(ui: &mut Ui, id: &str, names: &[String], show: fn(&str) -> &str) -
                         }
                     }
                 });
+                crate::gamepad::mark_area(ui, &out_area);
                 ui.data_mut(|d| d.insert_temp(q_id, q));
             });
             ui.label(RichText::new(trf("{0} of {1}", &[&(cur + 1), &names.len()])).color(theme::dim(ui)));

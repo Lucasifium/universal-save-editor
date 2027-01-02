@@ -3,7 +3,8 @@ tab = "General"
 color = "leaf"
 kind = "Harvest Moon DS Cute save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Gold."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

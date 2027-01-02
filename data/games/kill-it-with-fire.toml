@@ -3,7 +3,8 @@ tab = "Equipment"
 color = "coral"
 kind = "Unreal Engine save (Kani_SaveGame)"
 markers = ["/DiscoveredEquipment", "/CollectedBatteries"]
-subtitle = '''DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added.'''
+subtitle = "The equipment, upgrades and batteries found; missing ones can be added."
+place = 'DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames.'
 
 [[tables]]
 title = "Challenges"

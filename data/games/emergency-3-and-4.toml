@@ -3,7 +3,8 @@ tab = "Campaign"
 color = "coral"
 kind = "XML"
 markers = ["/progress/missions/mission", "/progress/medals"]
-subtitle = '''campaignprogress.xml from the Data\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4.'''
+subtitle = "The score of every finished mission in Emergency 3 and Emergency 4."
+place = 'campaignprogress.xml from the Data\Save folder of the game.'
 
 [[tables]]
 title = "Missions"

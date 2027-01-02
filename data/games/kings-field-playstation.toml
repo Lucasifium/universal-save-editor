@@ -3,7 +3,8 @@ tab = "Player"
 color = "copper"
 kind = "King's Field save"
 markers = ["/Player/HP", "/Items/Earth Herb"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items."
+subtitle = "You can change HP, MP, weapons, armor, accessories and items."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["HP", "/Player/HP"],
     ["MP", "/Player/MP"],

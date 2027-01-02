@@ -3,7 +3,8 @@ tab = "Sniper"
 color = "jade"
 kind = "Sniper Ghost Warrior 3 progress"
 markers = ["/Resources", "/Paths"]
-subtitle = '''default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames. Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash.'''
+subtitle = "Money, crafting parts, skill points, skills, and the ammo and gadgets in your stash."
+place = 'default_main_GlobalData.CSF from %USERPROFILE%\Saved Games\Sniper Ghost Warrior 3\SaveGames.'
 tiles = [["Money", "/Resources/Money"]]
 
 [[sections]]

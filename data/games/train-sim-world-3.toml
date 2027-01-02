@@ -3,7 +3,8 @@ tab = "Driver"
 color = "coral"
 kind = "Unreal Engine save (PlayerProfile)"
 markers = ["/DriverExperiencePoints/XP", "/RouteExperiencePoints", "/RailVehicleExperiencePoints"]
-subtitle = '''PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience.'''
+subtitle = "Driver, route and train experience."
+place = 'PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames.'
 tiles = [["Level", "/DriverExperiencePoints/Level"], ["XP", "/DriverExperiencePoints/XP"]]
 
 [[sections]]

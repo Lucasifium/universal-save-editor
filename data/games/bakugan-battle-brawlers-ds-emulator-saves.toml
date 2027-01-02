@@ -3,7 +3,8 @@ tab = "General"
 color = "coral"
 kind = "Bakugan Battle Brawlers DS save"
 markers = []
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

@@ -3,7 +3,9 @@ tab = "Party"
 color = "leaf"
 kind = "Legend of Mana save"
 markers = ["/Party/Lucre"]
-subtitle = '''data_000_NNNN.bin from Documents\Legend of Mana\Steam\<Steam id> (the 2021 remaster). Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet. Turn Steam Cloud off for this game first.'''
+subtitle = "Your Lucre, and the level, experience, HP and stats of the hero, the companion and the pet."
+place = 'data_000_NNNN.bin from Documents\Legend of Mana\Steam\<Steam id> (the 2021 remaster).'
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Lucre", "/Party/Lucre"],
 ]

@@ -3,7 +3,8 @@ tab = "Garage"
 color = "sky"
 kind = "FAST Racing NEO save"
 markers = ["/Vehicles unlocked"]
-subtitle = '''save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points.'''
+subtitle = "How many vehicles and leagues are open, the jukebox and the online points."
+place = "save<n>.bin from Cemu or a save dump of the console."
 tiles = [["Vehicles unlocked", "/Vehicles unlocked"], ["Leagues unlocked", "/Leagues unlocked"]]
 
 [[sections]]

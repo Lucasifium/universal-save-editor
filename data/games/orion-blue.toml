@@ -2,6 +2,7 @@ name = "Orion Blue"
 tab = "Player"
 color = "blue"
 markers = ["/money", "/equipmentRodID", "/equipmentBaitID", "/fishTankCount"]
+subtitle = "Money, bait and items."
 tiles = [
     ["Money", "/money"],
     ["Bait", "/equipmentBaitCount"],

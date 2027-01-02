@@ -3,7 +3,8 @@ tab = "Roster"
 color = "coral"
 kind = "NCAA Football save (PlayStation 2)"
 markers = []
-subtitle = "A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31."
+subtitle = "Every player's ratings, year, jersey number, height and weight in a roster or dynasty."
+place = "A PlayStation 2 roster or dynasty."
 
 [[tables]]
 title = "Quarterbacks"

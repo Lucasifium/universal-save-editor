@@ -3,7 +3,8 @@ tab = "Hero"
 color = "blue"
 kind = "Risen 3 save"
 markers = ["/Hero/Glory"]
-subtitle = '''SaveData_<number>.save in %USERPROFILE%\Saved Games\Risen3\SaveGames. Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears.'''
+subtitle = "Health, gold, glory, soul and the attributes, without the bonuses of what the hero wears."
+place = 'SaveData_<number>.save in %USERPROFILE%\Saved Games\Risen3\SaveGames.'
 tiles = [["Gold", "/Hero/Gold"], ["Glory", "/Hero/Glory"]]
 
 [[sections]]

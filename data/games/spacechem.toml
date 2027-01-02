@@ -3,7 +3,8 @@ tab = "Assignments"
 color = "leaf"
 kind = "SQLite database"
 markers = ["/Level/0/best_reactors", "/Level/0/best_symbols"]
-subtitle = '''000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors.'''
+subtitle = "Whether each assignment is passed, and its cycles, symbols and reactors."
+place = '000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save.'
 
 [[tables]]
 title = "Assignments"

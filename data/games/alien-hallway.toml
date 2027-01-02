@@ -3,6 +3,7 @@ tab = "Profiles"
 color = "leaf"
 kind = ".NET BinaryFormatter (ProfileManager)"
 markers = ["/m_profiles/0/m_upgradeData", "/m_profiles/0/m_levelsStatistic", "/CurrentProfileName"]
+subtitle = "Money."
 tiles = [
     ["Money", "/m_profiles/0/Money"],
 ]

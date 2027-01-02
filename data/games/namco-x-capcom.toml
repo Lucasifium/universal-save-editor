@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Namco x Capcom save"
 markers = []
-subtitle = "One save slot of the save folder on a PlayStation 2 card. Your money."
+subtitle = "Your money."
+place = "One save slot of the save folder on a PlayStation 2 card."
 tiles = [
     ["Money", "/Status/Money"],
 ]

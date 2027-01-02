@@ -3,7 +3,8 @@ tab = "Belial"
 color = "coral"
 kind = "Painkiller: Overdose save"
 markers = ["/Belial/Gold"]
-subtitle = '''A .OverdoseSave file from the Saves folder. Gold.'''
+subtitle = "Gold."
+place = "A .OverdoseSave file from the Saves folder."
 tiles = [
     ["Gold", "/Belial/Gold"],
     ["Chapter", "/Belial/Chapter"],

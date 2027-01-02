@@ -3,5 +3,6 @@ tab = "Progress"
 color = "orchid"
 kind = "Double Dragon Neon save"
 markers = ["/Money"]
-subtitle = '''save0.sav from %APPDATA%\Wayforward Technologies\DoubleDragon. The money you spend in the shops.'''
+subtitle = "The money you spend in the shops."
+place = 'save0.sav from %APPDATA%\Wayforward Technologies\DoubleDragon.'
 tiles = [["Money", "/Money"]]

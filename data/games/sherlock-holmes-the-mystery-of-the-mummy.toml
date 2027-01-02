@@ -3,7 +3,7 @@ tab = "Story"
 color = "brass"
 kind = "The Mystery of the Mummy save"
 markers = ["/Entries"]
-subtitle = '''The state of the story under the names the game itself uses.'''
+subtitle = "The state of the story under the names the game itself uses."
 tiles = [
     ["Entries", "/Entries"],
 ]

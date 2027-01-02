@@ -3,7 +3,8 @@ tab = "Story"
 color = "copper"
 kind = "Behind the Frame save"
 markers = ["/Story/Chapters finished"]
-subtitle = '''saveData.txt. The colors found and the chapters finished.'''
+subtitle = "The colors found and the chapters finished."
+place = "saveData.txt."
 tiles = [
     ["Chapter", "/Story/Chapter"],
     ["Step", "/Story/Step"],

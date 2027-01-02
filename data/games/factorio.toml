@@ -3,7 +3,8 @@ tab = "Saved game"
 color = "copper"
 kind = "Factorio save"
 markers = ["/Save/Game version", "/Save/Base mod"]
-subtitle = '''<name>.zip from %APPDATA%\Factorio\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.'''
+subtitle = "Read only: the game version, the scenario and the mods the save was made with."
+place = '<name>.zip from %APPDATA%\Factorio\saves (Factorio 2.x).'
 tiles = [
     ["Game version", "/Save/Game version"],
 ]

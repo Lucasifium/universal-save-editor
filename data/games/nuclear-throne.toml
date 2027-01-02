@@ -2,7 +2,8 @@ name = "Nuclear Throne"
 tab = "Mutants"
 color = "leaf"
 markers = ["/options/kbkeyfire", "/stats"]
-subtitle = '''nuclearthrone.sav from %LOCALAPPDATA%\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills.'''
+subtitle = "Each mutant's runs, wins, deaths and kills."
+place = 'nuclearthrone.sav from %LOCALAPPDATA%\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save).'
 
 [[tables]]
 title = "Mutants"

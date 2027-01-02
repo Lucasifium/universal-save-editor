@@ -3,7 +3,8 @@ tab = "Army"
 color = "brass"
 kind = "Tactics Ogre: Reborn save"
 markers = ["/Order/Goth"]
-subtitle = '''GAME-<number>.SAV from Documents\My Games\Tactics Ogre Reborn\Steam\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment.'''
+subtitle = "Goth, union level, faction reputation, unit levels, unit loyalty, consumables, materials, and equipment."
+place = 'GAME-<number>.SAV from Documents\My Games\Tactics Ogre Reborn\Steam\<number>.'
 tiles = [
     ["Goth", "/Order/Goth"],
     ["Union level", "/Order/Union level"],

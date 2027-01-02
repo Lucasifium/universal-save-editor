@@ -3,7 +3,8 @@ tab = "Weapons"
 color = "brass"
 kind = "Conspiracy: Weapons of Mass Destruction save"
 markers = ["/Weapons/1/Ammo"]
-subtitle = '''CWMD.sav. The ammo of the weapons carried.'''
+subtitle = "The ammo of the weapons carried."
+place = "CWMD.sav."
 tiles = [
     ["Missions finished", "/Save/Missions finished"],
 ]

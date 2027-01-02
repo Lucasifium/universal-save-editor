@@ -3,7 +3,8 @@ tab = "Officers"
 color = "coral"
 kind = "Dynasty Warriors 8: Xtreme Legends save"
 markers = ["/Resources/Gold"]
-subtitle = '''save.dat in Documents\TecmoKoei\Dynasty Warriors 8\Savedata.'''
+subtitle = "Gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars."
+place = 'save.dat in Documents\TecmoKoei\Dynasty Warriors 8\Savedata.'
 tiles = [
     ["Gold", "/Resources/Gold"],
     ["Gems", "/Resources/Gems"],

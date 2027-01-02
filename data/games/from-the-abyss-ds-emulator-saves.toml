@@ -3,7 +3,8 @@ tab = "Character"
 color = "indigo"
 kind = "From the Abyss save"
 markers = ["/Lufia", "/Status points"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Lufia, level, HP, SP, and the items you carry and store."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Character"

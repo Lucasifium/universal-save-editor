@@ -3,7 +3,8 @@ tab = "Party"
 color = "copper"
 kind = "Breath of Fire IV (PlayStation) save"
 markers = ["/Party/Zenny"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag."
+subtitle = "Zenny, character levels, experience, HP, AP, stats, items, weapons, armor, and accessories."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Zenny", "/Party/Zenny"],
 ]

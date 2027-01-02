@@ -2,7 +2,8 @@ name = "Super Monkey Ball Banana Mania (Switch)"
 tab = "Points"
 color = "brass"
 markers = ["/pointShopParam/m_Point"]
-subtitle = '''user_param from the game's save data. The points spent in the Points Shop.'''
+subtitle = "The points spent in the Points Shop."
+place = "user_param from the game's save data."
 tiles = [
     ["Points", "/pointShopParam/m_Point"],
     ["Bananas", "/mainGameParam/bananaCount"],

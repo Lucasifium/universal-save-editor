@@ -3,7 +3,8 @@ tab = "Player"
 color = "jade"
 kind = "Crysis save"
 markers = ["/Save/Level"]
-subtitle = '''A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder. Health, suit energy and ammo.'''
+subtitle = "Health, suit energy and ammo."
+place = "A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder."
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

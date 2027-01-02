@@ -3,7 +3,8 @@ tab = "Player"
 color = "leaf"
 kind = "FIFA Street (GameCube) save"
 markers = ["/Player/SB Points"]
-subtitle = "A GameCube save (.gci). You can change SB Points and reputation."
+subtitle = "You can change SB Points and reputation."
+place = "A GameCube save (.gci)."
 tiles = [
     ["SB Points", "/Player/SB Points"],
 ]

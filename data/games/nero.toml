@@ -2,7 +2,8 @@ name = "N.E.R.O.: Nothing Ever Remains Obscure"
 tab = "Chapters"
 color = "blue"
 markers = ["/UnlockedLevel", "/LevelCheckpoints", "/CollectibleStatuses"]
-subtitle = '''NERO_GameSaveFile.dat. The chapter you are on and how far the chapter list is open.'''
+subtitle = "The chapter you are on and how far the chapter list is open."
+place = "NERO_GameSaveFile.dat."
 
 [[sections]]
 title = "Progress"

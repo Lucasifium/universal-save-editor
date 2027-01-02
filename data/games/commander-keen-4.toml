@@ -3,6 +3,7 @@ tab = "Keen"
 color = "teal"
 kind = "Commander Keen 4 save"
 markers = ["/Keen"]
+subtitle = "Lives, ammo, score, wet suit and finished levels."
 
 [[sections]]
 title = "Keen"

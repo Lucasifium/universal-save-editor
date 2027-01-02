@@ -3,7 +3,8 @@ tab = "Hero"
 color = "brass"
 kind = "Sacred 2 save"
 markers = ["/Hero/Class", "/Hero/Level"]
-subtitle = '''A .sacred2save file from the Sacred 2 folder. Gold, attributes and skills.'''
+subtitle = "Gold, attributes and skills."
+place = "A .sacred2save file from the Sacred 2 folder."
 tiles = [
     ["Class", "/Hero/Class"],
     ["Level", "/Hero/Level"],

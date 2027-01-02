@@ -3,6 +3,7 @@ tab = "Skaters"
 color = "coral"
 kind = "Tony Hawk's Pro Skater 2 (Dreamcast) career"
 markers = []
+subtitle = "Cash and skater stats."
 
 [[tables]]
 title = "Skaters"

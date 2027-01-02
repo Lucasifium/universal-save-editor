@@ -3,7 +3,8 @@ tab = "Diermot"
 color = "copper"
 kind = "Lure of the Temptress save"
 markers = ["/Diermot"]
-subtitle = '''lure.001 and up from ScummVM's folder for saved games. Groats and everything Diermot carries.'''
+subtitle = "Groats and everything Diermot carries."
+place = "lure.001 and up from ScummVM's folder for saved games."
 tiles = [["Groats", "/Diermot/Groats"]]
 
 [[sections]]

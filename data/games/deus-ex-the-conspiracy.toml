@@ -3,7 +3,8 @@ tab = "JC Denton"
 color = "brass"
 kind = "Deus Ex: The Conspiracy save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "JC Denton's credits, skill points and bioelectric energy."
+place = "The PlayStation 2 save."
 
 [[sections]]
 title = "JC Denton"

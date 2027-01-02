@@ -9,7 +9,9 @@ pub const MAJORA: Spec = Spec {
     color: "violet",
     kind: Some(crate::fmt::majora::KIND),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("An emulator's .fla or .srm save, or the GameCube .gci. Per slot: rupees, health, magic, equipment and ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys and dungeon items, and the owl statues."),
+    subtitle: tx("Rupees, health, magic, equipment, items, masks, songs, stray fairies, owl statues, and dungeon items."),
+    place: tx("An emulator's .fla or .srm save, or the GameCube .gci."),
+    note: "",
     tiles: &[(tx("Slots in use"), "/Info/Slots in use")],
     sections: &[
         Section { title: tx("Slot 1: general"), rows: &[
@@ -404,7 +406,9 @@ pub const PAPER_MARIO: Spec = Spec {
     color: "coral",
     kind: Some(crate::fmt::papermario::KIND),
     markers: &["/Info/Files in use"],
-    subtitle: tx("An emulator's .fla or .srm save. Per file: coins, Star Pieces, Star Points, level, HP, FP and BP with their maximums, Star Energy, boots and hammer, the item bag, the partners and their ranks, and the battle records. Badges, stored and key items, recipes and star pieces found are in the Tree."),
+    subtitle: tx("Coins, Star Pieces, level, HP, FP, BP, items, partners, and battle records."),
+    place: tx("An emulator's .fla or .srm save."),
+    note: "",
     tiles: &[(tx("Files in use"), "/Info/Files in use")],
     sections: &[
         Section { title: tx("File 1: general"), rows: &[
@@ -654,7 +658,9 @@ pub const BANJO_TOOIE: Spec = Spec {
     color: "copper",
     kind: Some(crate::fmt::banjotooie::KIND),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("An emulator's .eep or .srm save. Per slot: eggs, feathers, honeycombs, Cheato pages, Glowbos and other items, every move learned, the cheats spelled and turned on, the minigame high scores and the time spent in each world."),
+    subtitle: tx("Eggs, feathers, honeycombs, items, moves, cheats, high scores, and play time."),
+    place: tx("An emulator's .eep or .srm save."),
+    note: "",
     tiles: &[(tx("Slots in use"), "/Info/Slots in use")],
     sections: &[
         Section { title: tx("Slot 1: inventory"), rows: &[
@@ -1022,7 +1028,9 @@ pub const DK64: Spec = Spec {
     color: "copper",
     kind: Some(crate::fmt::donkeykong64::KIND),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("An emulator's .eep or .srm save. Per slot: play time, melons, the Kongs freed, each Kong's Banana Coins, Cranky's moves, slam, guns, ammo belt and instrument upgrades, the moves and items, Banana Fairies, Battle Crowns and Boss Keys, and every level's Golden Bananas, medals, blueprints and coloured bananas. The Mystery menu unlocks are shared by all slots."),
+    subtitle: tx("Play time, freed Kongs, bananas, moves, weapons, instruments, items, medals, and blueprints."),
+    place: tx("An emulator's .eep or .srm save."),
+    note: tx("The Mystery menu unlocks are shared by all slots."),
     tiles: &[(tx("Slots in use"), "/Info/Slots in use")],
     sections: &[
         Section { title: tx("Slot 1: general"), rows: &[

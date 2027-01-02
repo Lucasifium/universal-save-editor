@@ -3,7 +3,8 @@ tab = "Progress"
 color = "violet"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Sea of Darkness"]
-subtitle = '''The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks.'''
+subtitle = "Your money, what your phone can do and the list of tasks."
+place = "The saves in the game's own folder in Documents."
 
 [[sections]]
 title = "Money"

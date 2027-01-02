@@ -3,7 +3,8 @@ tab = "Inventory"
 color = "blue"
 kind = "Beneath a Steel Sky save"
 markers = ["/Inventory/Crowbar"]
-subtitle = 'SKY-VM.<NNN> from the ScummVM saves folder. The items Foster carries.'
+subtitle = "The items Foster carries."
+place = "SKY-VM.<NNN> from the ScummVM saves folder."
 
 [[tables]]
 title = "Items"

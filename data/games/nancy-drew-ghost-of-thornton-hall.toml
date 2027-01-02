@@ -3,7 +3,8 @@ tab = "Progress"
 color = "copper"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Ghost of Thornton Hall"]
-subtitle = '''The saves in the game's own folder in Documents. What your phone can do and the list of tasks.'''
+subtitle = "What your phone can do and the list of tasks."
+place = "The saves in the game's own folder in Documents."
 
 [[tables]]
 title = "Tasks"

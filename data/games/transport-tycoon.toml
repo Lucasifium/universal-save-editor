@@ -3,6 +3,7 @@ tab = "Companies"
 color = "leaf"
 kind = "Transport Tycoon save"
 markers = ["/Companies"]
+subtitle = "The money and loan of every company."
 
 [[tables]]
 title = "Companies"

@@ -3,7 +3,8 @@ tab = "Keeper"
 color = "teal"
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/ActiveMonster", "/InactiveMonster", "/Gold"]
-subtitle = 'Savegame1.dat (one file per slot) from Documents\My Games\Monster Sanctuary\<user id>. Gold, the items you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in your party, in storage and on the farm.'
+subtitle = "Gold, items, food, potions, catalysts, eggs, monster levels, experience, and skill points."
+place = 'Savegame1.dat (one file per slot) from Documents\My Games\Monster Sanctuary\<user id>.'
 tiles = [
     ["Gold", "/Gold"],
 ]

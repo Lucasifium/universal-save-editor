@@ -26,9 +26,15 @@ pub struct Def {
     #[serde(default)]
     pub kind: Option<String>,
     pub markers: Vec<String>,
-    /// What the file is and what the screen edits; absent where the game's name says enough.
+    /// One line on what the screen edits; absent where the game's name says enough.
     #[serde(default)]
     pub subtitle: String,
+    /// Where the save is: its file and folder.
+    #[serde(default)]
+    pub place: String,
+    /// Something the player must know about this save before changing it.
+    #[serde(default)]
+    pub note: String,
     /// Pointers of years, seeds and other numbers shown without digit groups (1942, not 1,942).
     /// A `*` step stands for any key.
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
@@ -165,8 +171,8 @@ impl Def {
             return bad("color must be one of theme::GAME_COLORS");
         }
         // The dialog before a save says it once, for every game.
-        if ["Close the game first.", "Close the emulator first."].iter().any(|s| self.subtitle.contains(s)) {
-            return bad("the subtitle need not say to close the game: the save dialog does");
+        if ["Close the game first.", "Close the emulator first."].iter().any(|s| [&self.subtitle, &self.place, &self.note].iter().any(|t| t.contains(s))) {
+            return bad("the header need not say to close the game: the save dialog does");
         }
         let pointers = self.tiles.iter().map(|t| &t[1]).chain(self.sections.iter().flat_map(|s| s.rows.iter().map(|r| &r[1])));
         if pointers.into_iter().any(|p| !p.starts_with('/')) {
@@ -216,6 +222,8 @@ impl Def {
             kind: self.kind.as_deref().map(leak),
             markers: leak_strs(&self.markers),
             subtitle: leak(&self.subtitle),
+            place: leak(&self.place),
+            note: leak(&self.note),
             tiles: leak_pairs(&self.tiles),
             sections: Box::leak(self.sections.iter().map(|s| Section { title: leak(&s.title), rows: leak_pairs(&s.rows) }).collect::<Vec<_>>().into_boxed_slice()),
             lists: Box::leak(
@@ -266,6 +274,8 @@ impl Def {
             kind: s.kind.map(str::to_string),
             markers: strs(s.markers),
             subtitle: s.subtitle.into(),
+            place: s.place.into(),
+            note: s.note.into(),
             plain: vec![],
             tiles: pairs(s.tiles),
             sections: s.sections.iter().map(|x| SectionDef { title: x.title.into(), rows: pairs(x.rows) }).collect(),
@@ -330,6 +340,11 @@ impl Def {
             o.push_str(&format!("kind = {}\n", q(k)));
         }
         o.push_str(&format!("markers = {}\nsubtitle = {}\n", list(&self.markers), q(&self.subtitle)));
+        for (key, text) in [("place", &self.place), ("note", &self.note)] {
+            if !text.is_empty() {
+                o.push_str(&format!("{key} = {}\n", q(text)));
+            }
+        }
         o.push_str(&pairs("tiles", &self.tiles));
         for s in &self.sections {
             o.push_str(&format!("\n[[sections]]\ntitle = {}\n{}", q(&s.title), pairs("rows", &s.rows)));

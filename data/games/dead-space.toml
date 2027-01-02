@@ -3,7 +3,9 @@ tab = "Isaac"
 color = "coral"
 kind = "Dead Space save"
 markers = ["/Isaac/Credits"]
-subtitle = '''ds_slot_NN.deadspacesaved from Documents\Electronic Arts\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it.'''
+subtitle = "Credits, power nodes, health, air and stasis, and the ammunition in the inventory and the safe."
+place = 'ds_slot_NN.deadspacesaved from Documents\Electronic Arts\Dead Space (the number is the slot).'
+note = "Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it."
 tiles = [
     ["Credits", "/Isaac/Credits"],
     ["Power nodes", "/Isaac/Power nodes"],

@@ -3,6 +3,7 @@ tab = "Grand Prix"
 color = "blue"
 kind = "F-Zero: Maximum Velocity save"
 markers = []
+subtitle = "Machines, classes, cleared circuits and options."
 
 [[sections]]
 title = "Slot 1: Progress"

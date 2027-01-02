@@ -3,7 +3,8 @@ tab = "Career"
 color = "copper"
 kind = "Guitar Hero II save"
 markers = ["/General/Cash", "/Best scores"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The band's cash and the best score of every song on each difficulty."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Cash", "/General/Cash"],
 ]

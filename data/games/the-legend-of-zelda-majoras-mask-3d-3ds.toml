@@ -3,6 +3,7 @@ tab = "Majora"
 color = "violet"
 kind = "Majora's Mask 3D save"
 markers = []
+subtitle = "Rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains."
 tiles = [
     ["Rupees", "/General/Rupees"],
 ]

@@ -3,6 +3,7 @@ tab = "Shop"
 color = "brass"
 kind = "SQLite database"
 markers = ["/user_data/0/money", "/user_data/0/CraftingNumber", "/stuff/0/STR_EXP", "/CraftAvailable"]
+subtitle = "Money and staff stats."
 tiles = [
     ["Money", "/user_data/0/money"],
 ]

@@ -3,7 +3,8 @@ tab = "Crew"
 color = "sky"
 kind = "Odin Serializer data"
 markers = ["/State/Credits", "/State/Starmap", "/Characters"]
-subtitle = '''SavedGame_<N>.sav (one file per slot) from AppData\LocalLow\Snowhound\Deep Sky Derelicts. Credits, energy, and the experience, health and ability points of the crew.'''
+subtitle = "Credits, energy, and the experience, health and ability points of the crew."
+place = 'SavedGame_<N>.sav (one file per slot) from AppData\LocalLow\Snowhound\Deep Sky Derelicts.'
 tiles = [
     ["Credits", "/State/Credits"],
     ["Energy", "/State/Energy"],

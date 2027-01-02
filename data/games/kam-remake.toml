@@ -3,7 +3,8 @@ tab = "Campaigns"
 color = "brass"
 kind = "KaM Remake campaigns"
 markers = []
-subtitle = '''Campaigns.dat from <install folder>\Saves. The open missions of both campaigns.'''
+subtitle = "The open missions of both campaigns."
+place = 'Campaigns.dat from <install folder>\Saves.'
 
 [[sections]]
 title = "Campaigns"

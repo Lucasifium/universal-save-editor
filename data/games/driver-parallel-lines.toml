@@ -3,7 +3,8 @@ tab = "TK"
 color = "coral"
 kind = "Driver: Parallel Lines save"
 markers = []
-subtitle = "ProfileData from the save folder on a PlayStation 2 card. Your cash."
+subtitle = "Your cash."
+place = "ProfileData from the save folder on a PlayStation 2 card."
 tiles = [
     ["Cash", "/Status/Cash"],
 ]

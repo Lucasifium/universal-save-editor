@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Unreal Engine save (VRSave_C)"
 markers = ["/ID1_NowAmmo", "/OpenSkillLitNumber", "/BM_Chapter"]
-subtitle = "VRSave.sav."
+subtitle = "Ammo and skills."
+place = "VRSave.sav."
 tiles = [
     ["Ammo", "/ID1_NowAmmo"],
 ]

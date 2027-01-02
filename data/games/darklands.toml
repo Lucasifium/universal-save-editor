@@ -3,7 +3,8 @@ tab = "Party"
 color = "copper"
 kind = "Darklands save"
 markers = ["/Purse/Florins", "/Skills"]
-subtitle = '''A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, fame, attributes and skills of your party.'''
+subtitle = "Money, bank notes, fame, attributes and skills of your party."
+place = "A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder."
 plain = ["/Party/Year"]
 tiles = [
     ["Florins", "/Purse/Florins"],

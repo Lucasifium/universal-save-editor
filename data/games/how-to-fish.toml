@@ -2,7 +2,8 @@ name = "How to Fish"
 tab = "Boat"
 color = "blue"
 markers = ["/MaxIsland", "/UnlockedBoatRadar", "/Players"]
-subtitle = '''<name>.txt from %USERPROFILE%\AppData\LocalLow\Dazed Games\How to Fish\Saves. Money, islands, the boat and its radar, and each player's health and hunger.'''
+subtitle = "Money, islands, the boat and its radar, and each player's health and hunger."
+place = '<name>.txt from %USERPROFILE%\AppData\LocalLow\Dazed Games\How to Fish\Saves.'
 tiles = [
     ["Money", "/Money"],
     ["Islands reached", "/MaxIsland"],

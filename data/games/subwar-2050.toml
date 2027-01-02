@@ -3,6 +3,7 @@ tab = "Pilot"
 color = "blue"
 kind = "Subwar 2050 pilot"
 markers = ["/Pilot"]
+subtitle = "A pilot's money."
 
 [[sections]]
 title = "Pilot"

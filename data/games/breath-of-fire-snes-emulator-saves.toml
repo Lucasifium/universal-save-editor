@@ -3,7 +3,8 @@ tab = "Party"
 color = "coral"
 kind = "Breath of Fire save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Super Nintendo save from an emulator or a cartridge."
+subtitle = "Gold and every character's level, HP and AP."
+place = "A Super Nintendo save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

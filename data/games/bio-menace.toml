@@ -3,6 +3,7 @@ tab = "Game"
 color = "leaf"
 kind = "Bio Menace save"
 markers = ["/Game/Gems"]
+subtitle = "Lives, gems and score."
 
 [[sections]]
 title = "Game"

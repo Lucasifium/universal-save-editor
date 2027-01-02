@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Final Fantasy V Advance save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Gil, the party's level, experience, HP and MP, and the items in the bag."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

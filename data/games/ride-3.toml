@@ -3,7 +3,8 @@ tab = "Rider"
 color = "coral"
 kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
 markers = ["/PlayerProfile/PlayerProgress/AllProgressData/PlayerCredits", "/PlayerProfile/PlayerProgress/AllProgressData/PlayerExperience"]
-subtitle = 'PlayerProfile.sav from AppData\Local\ride3\Saved\SaveGames. Credits, experience and events won.'
+subtitle = "Credits, experience and events won."
+place = 'PlayerProfile.sav from AppData\Local\ride3\Saved\SaveGames.'
 tiles = [
     ["Credits", "/PlayerProfile/PlayerProgress/AllProgressData/PlayerCredits"],
     ["Experience", "/PlayerProfile/PlayerProgress/AllProgressData/PlayerExperience"],

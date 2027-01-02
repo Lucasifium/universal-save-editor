@@ -3,7 +3,8 @@ tab = "Parks"
 color = "leaf"
 kind = "Jurassic World Evolution 2 career"
 markers = ["/Parks"]
-subtitle = '''Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found.'''
+subtitle = "Park money and species genomes."
+place = 'Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2.'
 
 [[tables]]
 title = "Parks"

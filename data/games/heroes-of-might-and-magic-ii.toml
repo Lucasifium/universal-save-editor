@@ -3,7 +3,8 @@ tab = "Kingdoms"
 color = "blue"
 kind = "Heroes of Might and Magic II save (fheroes2)"
 markers = ["/Game/Map", "/Kingdoms/Blue/Mercury"]
-subtitle = '''A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\fheroes2\files\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles.'''
+subtitle = "Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles."
+place = 'A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\fheroes2\files\save.'
 tiles = [
     ["Map", "/Game/Map"],
     ["Date", "/Game/Date"],

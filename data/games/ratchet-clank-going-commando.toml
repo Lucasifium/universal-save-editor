@@ -3,7 +3,8 @@ tab = "Status"
 color = "copper"
 kind = "Ratchet & Clank: Going Commando save"
 markers = []
-subtitle = "Also sold as Ratchet & Clank 2: Locked and Loaded."
+subtitle = "Bolts, raritanium, weapons, experience, gadgets, ship upgrades, and skill points."
+note = "Also sold as Ratchet & Clank 2: Locked and Loaded."
 tiles = [
     ["Bolts", "/Status/Bolts/Value"],
 ]

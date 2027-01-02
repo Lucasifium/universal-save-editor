@@ -3,6 +3,7 @@ tab = "Dawn"
 color = "brass"
 kind = "Contrast save"
 markers = ["/Luminaries/Held"]
+subtitle = "Luminaries and Dawn's abilities."
 
 [[sections]]
 title = "Luminaries"

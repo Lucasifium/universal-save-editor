@@ -3,7 +3,8 @@ tab = "Party"
 color = "copper"
 kind = "Konung 2 save"
 markers = ["/General/Gold", "/Heroes"]
-subtitle = "KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party."
+subtitle = "Gold, and the experience, attributes and skills of the whole party."
+place = "KONUNG2.SA<N>."
 tiles = [
     ["Gold", "/General/Gold"],
 ]

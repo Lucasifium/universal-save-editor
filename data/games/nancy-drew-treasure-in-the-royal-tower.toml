@@ -3,7 +3,8 @@ tab = "Puzzles"
 color = "violet"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Royal Tower"]
-subtitle = '''save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown.'''
+subtitle = "Which puzzles are solved, with the play time shown."
+place = "save\\NANSTD0.SAV and up in the game's folder."
 tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
 
 [[tables]]

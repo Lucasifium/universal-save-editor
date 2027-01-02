@@ -3,7 +3,8 @@ tab = "Unlocks"
 color = "orchid"
 kind = "Mad Maestro! save"
 markers = ["/Bonus games"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change free play songs, bonus games, and music room."
+subtitle = "You can change free play songs, bonus games, and music room."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[tables]]
 title = "Bonus games"

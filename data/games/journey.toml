@@ -3,6 +3,7 @@ tab = "Traveller"
 color = "copper"
 kind = "Journey save"
 markers = ["/Traveller/Scarf length"]
+subtitle = "Robe, scarf length, symbols found and journeys completed."
 tiles = [["Robe", "/Traveller/Robe"], ["Scarf length", "/Traveller/Scarf length"], ["Journeys", "/Traveller/Journeys completed"]]
 
 [[sections]]

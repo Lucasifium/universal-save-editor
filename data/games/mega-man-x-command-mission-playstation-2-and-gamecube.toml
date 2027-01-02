@@ -3,7 +3,8 @@ tab = "Zenny"
 color = "blue"
 kind = "Mega Man X: Command Mission save"
 markers = ["/Info/Slots in use"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy."
+subtitle = "You can change Zenny and Force Metal energy."
+place = "A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci)."
 
 [[sections]]
 title = "Slot 1"

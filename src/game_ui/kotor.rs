@@ -23,7 +23,7 @@ fn list(cx: &GameCtx, p: &str) -> Vec<String> {
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if cx.get("/Story flags").is_some() || cx.get("/Story numbers").is_some() {
-        hero(ui, GOLD, &short_game_or(cx), "Story variables", |_| {});
+        hero(ui, GOLD, &short_game_or(cx), "", |_| {});
         super::screens2::story(ui, cx, GOLD);
         return;
     }

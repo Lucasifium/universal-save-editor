@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Unreal Engine save (StorySaveGame)"
 markers = ["/DemonEnergy", "/OwnedGunsBP", "/OwnedAmmo"]
-subtitle = '''AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo.'''
+subtitle = "Health, armor, demon energy and ammo."
+place = "AutoSave.sav and QuickSave.sav."
 tiles = [["Health", "/Health"], ["Armor", "/Armor"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Party"
 color = "leaf"
 kind = "Sword of Hope II save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats."
+subtitle = "You can change the gold, the items, and each character's HP, MP and stats."
+place = "A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

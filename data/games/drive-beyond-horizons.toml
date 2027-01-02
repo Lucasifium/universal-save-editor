@@ -3,7 +3,8 @@ tab = "Rules"
 color = "copper"
 kind = "Unreal Engine save (DBHSaveGame)"
 markers = ["/SaveGameMetadata/ScenarioClass", "/SaveGameMetadata/DifficultySaveGameStruct/RustRate"]
-subtitle = '''AUTOSAVE_*.sav from %LOCALAPPDATA%\DriveBeyondHorizons\Saved\SaveGames. The rules of the run: loot, zombies, rust, wear and damage.'''
+subtitle = "The rules of the run: loot, zombies, rust, wear and damage."
+place = 'AUTOSAVE_*.sav from %LOCALAPPDATA%\DriveBeyondHorizons\Saved\SaveGames.'
 tiles = [
     ["Distance driven", "/SaveGameMetadata/Distance"],
     ["Play time (seconds)", "/SaveGameMetadata/MyInfo/Playtime"],

@@ -3,7 +3,8 @@ tab = "Score"
 color = "rose"
 kind = "V.I.P. save"
 markers = ["/Score/Score"]
-subtitle = '''vip<number>.sav. The score.'''
+subtitle = "The score."
+place = "vip<number>.sav."
 tiles = [
     ["Score", "/Score/Score"],
 ]

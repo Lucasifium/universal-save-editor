@@ -3,6 +3,7 @@ tab = "Player"
 color = "blue"
 kind = "Super Bomberman R save"
 markers = []
+subtitle = "Coins."
 
 [[sections]]
 title = "Player"

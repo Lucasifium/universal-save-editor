@@ -3,7 +3,8 @@ tab = "Bank"
 color = "violet"
 kind = "MessagePack"
 markers = ["/bank/currentTotalScore", "/shop/boardOffersSeed"]
-subtitle = '''*.sav from the game's save folder. The score in your bank.'''
+subtitle = "The score in your bank."
+place = "*.sav from the game's save folder."
 tiles = [
     ["Score", "/bank/currentTotalScore"],
 ]

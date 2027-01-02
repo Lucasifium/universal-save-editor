@@ -3,7 +3,8 @@ tab = "Puzzles"
 color = "teal"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Deadly Device"]
-subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks.'''
+subtitle = "Which puzzles are solved and the list of tasks."
+place = "The saves in the game's own folder in Documents."
 
 [[tables]]
 title = "Puzzles"

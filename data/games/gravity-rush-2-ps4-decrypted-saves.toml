@@ -3,7 +3,8 @@ tab = "Kat"
 color = "rose"
 kind = "Gravity Rush 2 save"
 markers = []
-subtitle = "data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes."
+subtitle = "Precious gems, open mining sites and the volumes."
+place = "data0001.bin and the files beside it, from a decrypted save."
 tiles = [
     ["Precious Gems", "/Status/Precious Gems"],
 ]

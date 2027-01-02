@@ -3,7 +3,8 @@ tab = "Styx"
 color = "leaf"
 kind = "Styx: Master of Shadows save"
 markers = ["/Skill points"]
-subtitle = '''AutoSave.sav from Documents\My Games\Styx\Save. Skill points, vials, sand, acid and throwing knives, up to 9 of each.'''
+subtitle = "Skill points, vials, sand, acid and throwing knives, up to 9 of each."
+place = 'AutoSave.sav from Documents\My Games\Styx\Save.'
 tiles = [
     ["Skill points", "/Skill points"],
     ["Health vials", "/Health vials"],

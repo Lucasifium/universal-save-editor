@@ -3,7 +3,9 @@ tab = "Revenant"
 color = "rose"
 kind = "Code Vein save"
 markers = ["/Player/Haze", "/Player/Level"]
-subtitle = '''GameData_Slot0v011.sav from %LOCALAPPDATA%\CodeVein\Saved\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game.'''
+subtitle = "Haze, level and the materials, valuables and supplies you carry, under the game's own item codes."
+place = 'GameData_Slot0v011.sav from %LOCALAPPDATA%\CodeVein\Saved\SaveGames.'
+note = "The menu shows the old level until you save in the game."
 tiles = [
     ["Haze", "/Player/Haze"],
     ["Level", "/Player/Level"],

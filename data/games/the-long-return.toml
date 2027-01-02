@@ -2,7 +2,8 @@ name = "The Long Return"
 tab = "Progress"
 color = "teal"
 markers = ["/currency", "/amountOfCrystalsCollectedTotal", "/zoneObjects"]
-subtitle = "game_data.txt."
+subtitle = "Crystals and deaths, in total and by zone."
+place = "game_data.txt."
 tiles = [
     ["Crystals to spend", "/currency"],
     ["Crystals found", "/amountOfCrystalsCollectedTotal"],

@@ -3,6 +3,7 @@ tab = "General"
 color = "brass"
 kind = "Battle for Bikini Bottom save"
 markers = ["/General/Shiny objects"]
+subtitle = "Shiny objects, golden spatulas, socks and maximum health."
 
 [[sections]]
 title = "General"

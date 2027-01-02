@@ -3,6 +3,7 @@ tab = "Player"
 color = "teal"
 kind = "Aporia save"
 markers = ["/Player/Energy"]
+subtitle = "The energy of the vial."
 
 [[sections]]
 title = "Player"

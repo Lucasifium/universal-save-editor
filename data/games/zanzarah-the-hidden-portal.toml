@@ -3,7 +3,8 @@ tab = "Bag"
 color = "leaf"
 kind = "Zanzarah save"
 markers = ["/Bag/Gold", "/Fairies"]
-subtitle = '''_<NNNN>.dat (one file per slot) from the Save folder in the game's folder. Gold, potions and orbs, and each fairy's level and experience.'''
+subtitle = "Gold, potions and orbs, and each fairy's level and experience."
+place = "_<NNNN>.dat (one file per slot) from the Save folder in the game's folder."
 tiles = [
     ["Gold", "/Bag/Gold"],
 ]

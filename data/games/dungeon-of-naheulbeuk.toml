@@ -3,7 +3,8 @@ tab = "Party"
 color = "copper"
 kind = "The Dungeon of Naheulbeuk save"
 markers = ["/Party/Gold"]
-subtitle = '''Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save. Gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack.'''
+subtitle = "Gold, experience, stat points, skill points, health, astral energy, and items."
+place = 'Game_*.sav from %USERPROFILE%\AppData\LocalLow\Artefacts Studio\Naheulbeuk\Save.'
 tiles = [["Gold", "/Party/Gold"]]
 
 [[sections]]

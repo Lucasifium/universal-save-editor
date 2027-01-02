@@ -3,7 +3,8 @@ tab = "Player"
 color = "copper"
 kind = "Unreal Engine save (MorphiesLawPersistentUser)"
 markers = ["/SoftCurrency", "/playerlevel"]
-subtitle = '''MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level.'''
+subtitle = "Coins, experience and player level."
+place = "MorphiesLaw (title id 01005DA003E6E000)."
 tiles = [
     ["Coins", "/SoftCurrency"],
     ["Level", "/playerlevel"],

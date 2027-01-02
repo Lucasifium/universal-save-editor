@@ -3,7 +3,8 @@ tab = "Shrek"
 color = "leaf"
 kind = "Shrek 2 save"
 markers = ["/Player/Coins"]
-subtitle = '''A .usa file from the Save folder. Coins.'''
+subtitle = "Coins."
+place = "A .usa file from the Save folder."
 tiles = [
     ["Coins", "/Player/Coins"],
 ]

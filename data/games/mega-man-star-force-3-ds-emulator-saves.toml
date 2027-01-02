@@ -3,7 +3,8 @@ tab = "General"
 color = "blue"
 kind = "Mega Man Star Force 3 save"
 markers = []
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Zenny and sub cards."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

@@ -3,7 +3,8 @@ tab = "Skills"
 color = "copper"
 kind = "Easy Save 2 file"
 markers = ["/UnassignedSkillPointCount", "/SkillLevelArray"]
-subtitle = '''skill_manager.bin from the Epistory folder. Skill points.'''
+subtitle = "Skill points."
+place = "skill_manager.bin from the Epistory folder."
 tiles = [
     ["Skill points", "/UnassignedSkillPointCount"],
 ]

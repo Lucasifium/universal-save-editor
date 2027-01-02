@@ -3,6 +3,7 @@ tab = "Scores"
 color = "rose"
 kind = "Tobu Tobu Girl save"
 markers = []
+subtitle = "The best scores and times of every level and of the infinite mode."
 
 [[sections]]
 title = "Level 1"

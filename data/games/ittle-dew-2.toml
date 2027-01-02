@@ -3,7 +3,8 @@ tab = "Player"
 color = "jade"
 kind = "Ittle Dew 2 save"
 markers = ["/Items/Force Wand"]
-subtitle = '''A file_1.id2 file from the Saves folder. Health, and the level of each item from 0 to 3.'''
+subtitle = "Health, and the level of each item from 0 to 3."
+place = "A file_1.id2 file from the Saves folder."
 tiles = [
     ["Shards", "/Ittle/Shards"],
     ["Lockpicks", "/Ittle/Lockpicks"],

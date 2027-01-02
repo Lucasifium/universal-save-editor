@@ -3,7 +3,8 @@ tab = "Ship's captain"
 color = "brass"
 kind = "Sid Meier's Pirates! save"
 markers = ["/Captain/Gold"]
-subtitle = '''A .pirates_savegame file. Gold, ranks, specialists and the ships of your fleet.'''
+subtitle = "Gold, ranks, specialists and the ships of your fleet."
+place = "A .pirates_savegame file."
 tiles = [
     ["Gold", "/Captain/Gold"],
     ["Crew", "/Captain/Crew"],

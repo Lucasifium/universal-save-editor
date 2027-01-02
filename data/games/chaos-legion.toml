@@ -3,7 +3,8 @@ tab = "Legions"
 color = "violet"
 kind = "Chaos Legion save"
 markers = ["/Legions/Thanatos"]
-subtitle = "CL_UD0<N>.DAT. The stage, and the legions you own and use."
+subtitle = "The stage, and the legions you own and use."
+place = "CL_UD0<N>.DAT."
 
 [[sections]]
 title = "Progress"

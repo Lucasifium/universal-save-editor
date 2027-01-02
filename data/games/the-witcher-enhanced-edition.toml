@@ -3,7 +3,9 @@ tab = "Geralt"
 color = "coral"
 kind = "The Witcher save"
 markers = ["/Geralt/Orens", "/Geralt/Experience"]
-subtitle = '''<save name>.TheWitcherSave from Documents\The Witcher\saves. Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some. Ingredients and food can go up to a full stack; the rest of the bag is shown only.'''
+subtitle = "Money, experience, talents, toxicity, ingredients, and food."
+place = '<save name>.TheWitcherSave from Documents\The Witcher\saves.'
+note = "Talents are the ones you still have to spend. Experience counts towards the next level the next time you earn some."
 tiles = [
     ["Orens", "/Geralt/Orens"],
     ["Level", "/Geralt/Level"],

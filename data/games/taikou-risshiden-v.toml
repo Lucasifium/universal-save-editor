@@ -3,7 +3,8 @@ tab = "Hero"
 color = "copper"
 kind = "Taikou Risshiden V save"
 markers = ["/Hero/Savings", "/Castles"]
-subtitle = '''A .TR5 save. Your money and savings, and the garrison of every castle.'''
+subtitle = "Your money and savings, and the garrison of every castle."
+place = "A .TR5 save."
 tiles = [
     ["Money", "/Hero/Money"],
     ["Savings", "/Hero/Savings"],

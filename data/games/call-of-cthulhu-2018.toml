@@ -3,7 +3,8 @@ tab = "Investigator"
 color = "jade"
 kind = "Call of Cthulhu save (2018)"
 markers = ["/Skills/Investigation", "/Skills/Occultism"]
-subtitle = '''SaveSlot_00.sav from %LOCALAPPDATA%\CallOfCthulhu\Saved\SaveGames. Edward Pierce's seven skills, in percent.'''
+subtitle = "Edward Pierce's seven skills, in percent."
+place = 'SaveSlot_00.sav from %LOCALAPPDATA%\CallOfCthulhu\Saved\SaveGames.'
 
 [[sections]]
 title = "Skills"

@@ -3,7 +3,8 @@ tab = "Raven"
 color = "blue"
 kind = "Armored Core 2 save"
 markers = ["/General/Credits", "/System info/Sorties"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Credits, arena rank, and sorties and arena victories."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Credits", "/General/Credits"],
 ]

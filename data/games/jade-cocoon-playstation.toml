@@ -3,7 +3,8 @@ tab = "Player"
 color = "jade"
 kind = "Jade Cocoon save"
 markers = ["/Player/Yan"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change money, empty cocoons, HP and stats, and every minion's HP and MP."
+subtitle = "You can change money, empty cocoons, HP and stats, and every minion's HP and MP."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Yan", "/Player/Yan"],
     ["HP", "/Player/HP"],

@@ -3,7 +3,8 @@ tab = "Business"
 color = "leaf"
 kind = "Cash Cleaner Simulator save"
 markers = ["/Player/Crypto"]
-subtitle = '''PlayerDataSlot<number>.sav in %LOCALAPPDATA%\CashCleanerSimulator\Saved\SaveGames. Your crypto and reputation. The cash lying in the building is not changed.'''
+subtitle = "Your crypto and reputation."
+place = 'PlayerDataSlot<number>.sav in %LOCALAPPDATA%\CashCleanerSimulator\Saved\SaveGames.'
 tiles = [["Crypto", "/Player/Crypto"], ["Reputation level", "/Player/Reputation level"]]
 
 [[sections]]

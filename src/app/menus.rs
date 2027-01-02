@@ -225,7 +225,10 @@ impl App {
                 let mut changed = false;
                 changed |= crate::widgets::checkbox(ui, &mut self.settings.show_advanced, tr("Show rarely needed values")).changed();
                 changed |= crate::widgets::checkbox(ui, &mut self.settings.show_raw_keys, tr("Show raw key names")).changed();
-                crate::widgets::checkbox(ui, &mut self.show_changes, tr("Changes panel"));
+                let mut list = self.changes_shown();
+                if crate::widgets::checkbox(ui, &mut list, tr("Changes panel")).changed() {
+                    self.set_changes_shown(list);
+                }
                 if ui.add_enabled(self.doc.is_some() && !self.doc_note.is_empty() && self.note_hidden(), egui::Button::new(tr("Show the note about this file"))).clicked() {
                     let key = Settings::note_key(&self.doc_note);
                     self.settings.hidden_notes.retain(|k| *k != key);

@@ -3,7 +3,8 @@ tab = "Challenges"
 color = "coral"
 kind = "Speed Kings save"
 markers = ["/Challenges"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change respect challenges."
+subtitle = "You can change respect challenges."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[tables]]
 title = "Challenges"

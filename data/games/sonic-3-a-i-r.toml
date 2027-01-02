@@ -3,7 +3,8 @@ tab = "Saves"
 color = "blue"
 kind = "Sonic 3 A.I.R. save slots"
 markers = ["/Slots"]
-subtitle = '''persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds.'''
+subtitle = "Lives, continues and emeralds."
+place = 'persistentdata.bin from %APPDATA%\Sonic3AIR.'
 
 [[tables]]
 title = "Saves"

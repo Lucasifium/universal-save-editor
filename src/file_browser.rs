@@ -1,7 +1,8 @@
-//! A simple built-in file browser, for platforms without native file dialogs (Android).
+//! A simple built-in file browser, for where the system's own file dialogs can't be used: on
+//! Android, and with a game controller.
 
-// Desktop uses native dialogs; this is only shown on Android.
-#![cfg_attr(not(target_os = "android"), allow(dead_code))]
+// The browser version never shows it.
+#![cfg_attr(target_arch = "wasm32", allow(dead_code))]
 
 use crate::widgets::ScrollLock;
 use crate::i18n::{tr, trf};
@@ -24,8 +25,11 @@ pub struct FileBrowser {
     entries: Vec<(String, bool, u64)>,
     error: Option<String>,
     places: Vec<(String, PathBuf)>,
+    /// A file of that name is there already: asked about before it is picked.
+    replace: Option<PathBuf>,
     /// Android: whether file access was granted, re-checked now and then (the user grants it
     /// in the system settings and comes back).
+    #[cfg_attr(not(target_os = "android"), allow(dead_code))]
     access: Option<(bool, f64)>,
 }
 
@@ -60,7 +64,24 @@ fn places() -> Vec<(String, PathBuf)> {
             }
         }
     } else if let Some(home) = std::env::var_os("HOME").or_else(|| std::env::var_os("USERPROFILE")).map(PathBuf::from) {
-        out.push((tr("Home folder").to_string(), home));
+        out.push((tr("Home folder").to_string(), home.clone()));
+        for (label, sub) in [
+            (tr("Downloads"), "Downloads"),
+            (tr("Documents"), "Documents"),
+            // Where games for Windows keep their saves on a Steam Deck.
+            ("Steam (Proton)", ".local/share/Steam/steamapps/compatdata"),
+            ("Steam (Proton)", ".var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/compatdata"),
+            ("AppData", "AppData"),
+        ] {
+            let p = home.join(sub);
+            if p.is_dir() {
+                out.push((label.to_string(), p));
+            }
+        }
+        #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
+        for d in crate::drives::roots() {
+            out.push((d.display().to_string(), d));
+        }
     }
     out
 }
@@ -80,6 +101,7 @@ impl FileBrowser {
             entries: vec![],
             error: None,
             places,
+            replace: None,
             access: None,
         };
         b.refresh();
@@ -108,13 +130,20 @@ impl FileBrowser {
     }
 
     fn go(&mut self, dir: PathBuf) {
+        self.replace = None;
         self.dir = dir;
         self.refresh();
     }
 
-    pub fn show(&mut self, ctx: &egui::Context) -> Option<Outcome> {
+    /// `below` is what the legend of a game controller covers of the window's lower edge.
+    pub fn show(&mut self, ctx: &egui::Context, below: f32) -> Option<Outcome> {
         let mut out = None;
         let mut screen = ctx.screen_rect().shrink(8.0);
+        screen.max.y -= below;
+        if !cfg!(target_os = "android") {
+            // The size below is that of the inside: leave room for the title bar and the edges.
+            screen.max -= egui::vec2(26.0, if crate::touch::on() { 92.0 } else { 76.0 });
+        }
         // Android: stay clear of the gesture bar along the bottom edge.
         if cfg!(target_os = "android") {
             screen.max.y -= 56.0;
@@ -124,7 +153,7 @@ impl FileBrowser {
                 screen.max.y = screen.min.y + screen.height() * 0.5;
             }
         }
-        egui::Window::new(crate::touch::title(ctx, RichText::new(self.title.clone()).heading()))
+        let shown = egui::Window::new(crate::touch::title(ctx, RichText::new(self.title.clone()).heading()))
             .collapsible(false)
             .resizable(false)
             .order(egui::Order::Foreground)
@@ -193,17 +222,27 @@ impl FileBrowser {
                             ui.add(crate::widgets::line_edit(&mut self.name).desired_width(f32::INFINITY));
                         });
                     }
+                    // Another name or folder is another question.
+                    let asked = self.mode == Mode::SaveFile && self.replace.as_ref().is_some_and(|p| *p == self.dir.join(self.name.trim()));
+                    if asked {
+                        ui.label(RichText::new(trf("{0} is already in this folder.", &[&self.name.trim()])).color(crate::theme::fg(ui, crate::theme::WARN)));
+                    }
                     ui.horizontal(|ui| {
                         let (label, ok) = match self.mode {
                             Mode::OpenFile => ("", false),
                             Mode::Folder => (tr("Use this folder"), true),
+                            Mode::SaveFile if asked => (tr("Replace it"), true),
                             Mode::SaveFile => (tr("Save here"), !self.name.trim().is_empty()),
                         };
                         if !label.is_empty() && ui.add_enabled(ok, egui::Button::new(label)).clicked() {
-                            out = Some(Outcome::Picked(match self.mode {
-                                Mode::SaveFile => self.dir.join(self.name.trim()),
-                                _ => self.dir.clone(),
-                            }));
+                            let to = self.dir.join(self.name.trim());
+                            if self.mode == Mode::Folder {
+                                out = Some(Outcome::Picked(self.dir.clone()));
+                            } else if to.exists() && self.replace.as_ref() != Some(&to) {
+                                self.replace = Some(to);
+                            } else {
+                                out = Some(Outcome::Picked(to));
+                            }
                         }
                         if ui.button(tr("Cancel")).clicked() {
                             out = Some(Outcome::Cancelled);
@@ -246,6 +285,9 @@ impl FileBrowser {
                     self.go(d);
                 }
             });
+        if let Some(w) = shown {
+            crate::app::mark_dialog(ctx, w.response.layer_id);
+        }
         out
     }
 }

@@ -2,7 +2,8 @@ name = "Car Dealership Simulator 2"
 tab = "Dealership"
 color = "jade"
 markers = ["/worldState/runtimeSaveables", "/worldState/worldSaveables", "/playerData/localData"]
-subtitle = '''Data.bin from %USERPROFILE%\AppData\LocalLow\Quadfix_Games\Car Dealership Simulator 2\SavedGame\Save000. Money, popularity, staff and the condition and price of each car.'''
+subtitle = "Money, popularity, staff and the condition and price of each car."
+place = 'Data.bin from %USERPROFILE%\AppData\LocalLow\Quadfix_Games\Car Dealership Simulator 2\SavedGame\Save000.'
 tiles = [
     ["Money", "/**/PlayerMoney"],
     ["Popularity", "/**/DealerPopularity"],

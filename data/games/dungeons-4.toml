@@ -3,7 +3,8 @@ tab = "Dungeon"
 color = "orchid"
 kind = "Dungeons 4 save"
 markers = ["/Stores"]
-subtitle = '''A .d4 file. The gold, evilness and mana in store, up to what there is room for.'''
+subtitle = "The gold, evilness and mana in store, up to what there is room for."
+place = "A .d4 file."
 tiles = [["Gold", "/Stores/Gold"], ["Evilness", "/Stores/Evilness"], ["Mana", "/Stores/Mana"]]
 
 [[sections]]

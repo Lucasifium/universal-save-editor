@@ -3,7 +3,8 @@ tab = "Dan"
 color = "sky"
 kind = "Binary Domain save"
 markers = ["/Dan/Credits"]
-subtitle = '''A playdata file from the savedata folder. Credits and weapon upgrades.'''
+subtitle = "Credits and weapon upgrades."
+place = "A playdata file from the savedata folder."
 tiles = [
     ["Credits", "/Dan/Credits"],
     ["Chapter", "/Dan/Chapter"],

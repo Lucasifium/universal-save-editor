@@ -3,6 +3,7 @@ tab = "Yoshi"
 color = "leaf"
 kind = "Yoshi's Island save"
 markers = []
+subtitle = "Your lives, and the score of every level and whether it is finished."
 
 [[sections]]
 title = "Slot 1"

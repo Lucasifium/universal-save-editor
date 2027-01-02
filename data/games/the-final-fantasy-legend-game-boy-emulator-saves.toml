@@ -3,7 +3,8 @@ tab = "Party"
 color = "leaf"
 kind = "The Final Fantasy Legend save"
 markers = []
-subtitle = "A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats."
+subtitle = "You can change the money and each character's HP and stats."
+place = "A Game Boy save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

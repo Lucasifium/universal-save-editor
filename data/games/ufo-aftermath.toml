@@ -3,7 +3,8 @@ tab = "Soldiers"
 color = "leaf"
 kind = "UFO: Aftermath save"
 markers = ["/Soldiers"]
-subtitle = '''*.vfs (one file per save, named after it) from <game folder>\Profiles\<profile>\Saves. Stats and experience of every soldier, and the items in storage.'''
+subtitle = "Stats and experience of every soldier, and the items in storage."
+place = '*.vfs (one file per save, named after it) from <game folder>\Profiles\<profile>\Saves.'
 tiles = []
 
 [[tables]]

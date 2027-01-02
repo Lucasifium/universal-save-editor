@@ -3,7 +3,8 @@ tab = "Minigames"
 color = "blue"
 kind = "30-in-1 Game Collection save"
 markers = ["/Minigames"]
-subtitle = "A save from an emulator or a dump of your own console."
+subtitle = "The stars and the favorite mark of every minigame."
+place = "A save from an emulator or a dump of your own console."
 
 [[tables]]
 title = "Minigames"

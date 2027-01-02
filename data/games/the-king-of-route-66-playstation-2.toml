@@ -3,6 +3,7 @@ tab = "Driver"
 color = "coral"
 kind = "The King of Route 66 save"
 markers = ["/Player/Money"]
+subtitle = "Your money."
 tiles = [
     ["Money", "/Player/Money"],
 ]

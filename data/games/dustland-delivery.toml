@@ -2,7 +2,8 @@ name = "Dustland Delivery"
 tab = "Truck"
 color = "brass"
 markers = ["/0/Key", "/0/Value/0/AllMapDatas", "/0/Value/3/Money"]
-subtitle = '''*.json from the game's save folder. Your money.'''
+subtitle = "Your money."
+place = "*.json from the game's save folder."
 tiles = [
     ["Money", "/0/Value/3/Money"],
 ]

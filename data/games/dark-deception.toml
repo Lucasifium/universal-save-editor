@@ -3,7 +3,8 @@ tab = "Ring altar"
 color = "rose"
 kind = "Unreal Engine save (BP_DD_SaveGame_C)"
 markers = ["/Total Shards", "/Telepathy Upgrades"]
-subtitle = 'SaveSlot.sav from AppData\Roaming\DDeception\Saved\SaveGames. Level, lives, soul shards and powers.'
+subtitle = "Level, lives, soul shards and powers."
+place = 'SaveSlot.sav from AppData\Roaming\DDeception\Saved\SaveGames.'
 tiles = [
     ["Level", "/Player Level"],
     ["Lives", "/Total Lives"],

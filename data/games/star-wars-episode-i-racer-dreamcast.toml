@@ -3,7 +3,8 @@ tab = "Pilots"
 color = "brass"
 kind = "Star Wars Episode I: Racer (Dreamcast) save"
 markers = []
-subtitle = '''A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots.'''
+subtitle = "Truguts, pit droids, parts and podracers of up to four pilots."
+place = "A .vms or .dci file from a Dreamcast memory card."
 tiles = []
 
 [[sections]]

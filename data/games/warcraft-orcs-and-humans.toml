@@ -3,6 +3,7 @@ tab = "Resources"
 color = "brass"
 kind = "Warcraft save"
 markers = ["/Resources/Gold"]
+subtitle = "Gold and lumber."
 tiles = [["Gold", "/Resources/Gold"], ["Lumber", "/Resources/Lumber"]]
 
 [[sections]]

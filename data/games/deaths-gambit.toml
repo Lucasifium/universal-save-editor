@@ -3,7 +3,8 @@ tab = "Sorun"
 color = "rose"
 kind = "Death's Gambit save"
 markers = []
-subtitle = '''player.sav, inventory.sav. Attributes, shards and talent points.'''
+subtitle = "Attributes, shards and talent points."
+place = "player.sav, inventory.sav."
 tiles = []
 
 [[sections]]

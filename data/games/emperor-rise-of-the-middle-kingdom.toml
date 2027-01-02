@@ -3,7 +3,8 @@ tab = "City"
 color = "coral"
 kind = "Emperor save"
 markers = ["/City/Treasury", "/City/City health"]
-subtitle = '''A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds.'''
+subtitle = "Set how much money the treasury holds."
+place = "A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom."
 tiles = [
     ["Treasury", "/City/Treasury"],
     ["Population", "/City/Population"],

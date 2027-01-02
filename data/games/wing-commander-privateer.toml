@@ -3,6 +3,7 @@ tab = "Player"
 color = "copper"
 kind = "Wing Commander: Privateer save"
 markers = ["/Reputation"]
+subtitle = "Credits and reputation."
 
 [[sections]]
 title = "Player"

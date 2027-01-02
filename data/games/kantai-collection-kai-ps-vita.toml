@@ -3,7 +3,8 @@ tab = "Fleet"
 color = "blue"
 kind = "Kantai Collection Kai save"
 markers = []
-subtitle = "data0000.bin and the files beside it, from a decrypted save. The supplies of your base."
+subtitle = "The supplies of your base."
+place = "data0000.bin and the files beside it, from a decrypted save."
 tiles = [
     ["Fuel", "/Supplies/Fuel"],
     ["Ammunition", "/Supplies/Ammunition"],

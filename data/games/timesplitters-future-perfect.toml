@@ -3,7 +3,9 @@ tab = "Medals"
 color = "copper"
 kind = "TimeSplitters: Future Perfect save"
 markers = []
-subtitle = "The PlayStation 2 save. Medals unlock characters and modes."
+subtitle = "Every profile's medals in the arcade league and the challenges, which unlock characters and modes."
+place = "The PlayStation 2 save."
+note = "Medals unlock characters and modes."
 
 [[tables]]
 title = "Challenges"

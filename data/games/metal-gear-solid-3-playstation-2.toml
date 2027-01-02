@@ -3,6 +3,7 @@ tab = "Weapons"
 color = "leaf"
 kind = "Metal Gear Solid 3 (PlayStation 2) save"
 markers = []
+subtitle = "Ammunition for every weapon you own, up to what Snake can carry, and the statistics."
 
 [[lists]]
 title = "Weapons"

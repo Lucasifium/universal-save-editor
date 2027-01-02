@@ -3,7 +3,8 @@ tab = "Camp"
 color = "copper"
 kind = ".NET BinaryFormatter (TuncheSaveData)"
 markers = ["/campState/currencyProgress/shardAmount"]
-subtitle = '''Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>. Shards, charges and food, and every hero's coins, experience, health, mana and potions, once for the camp and once for the run.'''
+subtitle = "Shards, charges, food, coins, experience, health, mana, and potions."
+place = 'Tunche_savefile.tnch from %USERPROFILE%\AppData\LocalLow\Leap Game Studios\Tunche\Tunche_SaveSlot_<n>.'
 tiles = [["Shards", "/campState/currencyProgress/shardAmount"], ["Charges", "/campState/currencyProgress/chargesAmount"]]
 
 [[sections]]

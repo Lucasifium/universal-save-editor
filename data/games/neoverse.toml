@@ -2,7 +2,8 @@ name = "Neoverse"
 tab = "Agent"
 color = "violet"
 markers = ["/accountInfo/neoCoin", "/playerInfo/SkillPoint"]
-subtitle = '''neoverse_data from Steam\userdata\<account>\994220\remote. NEO coins, and the gold and skill points of the current run.'''
+subtitle = "NEO coins, and the gold and skill points of the current run."
+place = 'neoverse_data from Steam\userdata\<account>\994220\remote.'
 tiles = [
     ["NEO coins", "/accountInfo/neoCoin"],
     ["Gold", "/playerInfo/Gold"],

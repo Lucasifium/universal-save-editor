@@ -3,7 +3,8 @@ tab = "Bag"
 color = "orchid"
 kind = "We Happy Few save"
 markers = []
-subtitle = '''AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>. The amount and condition of everything you carry or keep in the stash, and the skills you have learned.'''
+subtitle = "The amount and condition of everything you carry or keep in the stash, and the skills you have learned."
+place = 'AutoSave.sav from Documents\We Happy Few\SaveGames\<slot>.'
 tiles = []
 
 [[tables]]

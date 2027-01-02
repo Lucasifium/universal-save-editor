@@ -3,7 +3,9 @@ tab = "Party"
 color = "leaf"
 kind = "Unreal Engine save (G00SaveDataBase)"
 markers = ["/InventoryListInfo/InventoryList/623/Num", "/CharacterInfo/CharacterParamList"]
-subtitle = '''SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, items, and each party member's level and total experience. The other stats are not recalculated from the level.'''
+subtitle = "Lucre, items, and each party member's level and total experience."
+place = 'SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames.'
+note = "The other stats are not recalculated from the level."
 tiles = [
     ["Lucre", "/InventoryListInfo/InventoryList/623/Num"],
 ]

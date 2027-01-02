@@ -2,7 +2,9 @@ name = "Timberborn"
 tab = "Colony"
 color = "copper"
 markers = ["/Singletons/ScienceService/SciencePoints", "/GameVersion"]
-subtitle = '''<settlement>.timber from Documents\Timberborn\Saves\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update.'''
+subtitle = "Science points and season lengths in days."
+place = '<settlement>.timber from Documents\Timberborn\Saves\<settlement>.'
+note = "Keep the original: a save may not load after a game update."
 tiles = [
     ["Science points", "/Singletons/ScienceService/SciencePoints"],
 ]

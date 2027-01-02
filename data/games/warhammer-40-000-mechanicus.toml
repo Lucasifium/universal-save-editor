@@ -3,7 +3,9 @@ tab = "Cadmus"
 color = "coral"
 kind = "Warhammer 40,000: Mechanicus save"
 markers = ["/Ark/Blackstone"]
-subtitle = "Meta.sav of a save slot. Blackstone is the Ark's research currency. SaveState.sav beside it is updated when you save."
+subtitle = "Blackstone, bonus points, level, experience, skill points, and augment slots."
+place = "Meta.sav of a save slot. SaveState.sav beside it is updated when you save."
+note = "Blackstone is the Ark's research currency."
 tiles = [
     ["Blackstone", "/Ark/Blackstone"],
     ["Cognition bonus points", "/Ark/Cognition bonus points"],

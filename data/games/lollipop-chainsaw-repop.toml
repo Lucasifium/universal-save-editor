@@ -3,7 +3,8 @@ tab = "Player"
 color = "rose"
 kind = "Unreal Engine save (BP_SaveData_C)"
 markers = ["/SaveData/StoryModeData/PlayStage/MedalTotal", "/SaveData/StoryModeData/PlayStage/PlatinumTotal"]
-subtitle = '''lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode.'''
+subtitle = "Medals, health, lollipops, Chainsaw Blaster rounds and Nick tickets, in story mode and ranking mode."
+place = 'lollipop.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames.'
 tiles = [
     ["Zombie medals", "/SaveData/StoryModeData/PlayStage/MedalTotal"],
     ["Platinum medals", "/SaveData/StoryModeData/PlayStage/PlatinumTotal"],

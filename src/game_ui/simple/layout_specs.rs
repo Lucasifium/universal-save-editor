@@ -9,7 +9,9 @@ pub const KRAZY_RACERS_SPEC: Spec = Spec {
     color: "copper",
     kind: Some(crate::fmt::layouts::KRAZY_RACERS),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("An emulator's .sav file of the Game Boy Advance game. Coins, class, cups, and the characters, courses and tests of each save slot."),
+    subtitle: tx("Coins, class, cups, and the characters, courses and tests of each save slot."),
+    place: tx("An emulator's .sav file of the Game Boy Advance game."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1: general", rows: &[
@@ -75,7 +77,9 @@ pub const MVC2_SPEC: Spec = Spec {
     color: "coral",
     kind: Some(crate::fmt::layouts::MVC2),
     markers: &["/General/Level"],
-    subtitle: tx("A Dreamcast (.vms, .dci) or PlayStation 2 save. Level, experience, points, and every character and color bought in the shop."),
+    subtitle: tx("Level, experience, points, and every character and color bought in the shop."),
+    place: tx("A Dreamcast (.vms, .dci) or PlayStation 2 save."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "General", rows: &[
@@ -108,7 +112,9 @@ pub const TOMB_RAIDER_2_SPEC: Spec = Spec {
     color: "brass",
     kind: Some(crate::fmt::layouts::TOMB_RAIDER_2),
     markers: &["/General/Progression"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one."),
+    subtitle: tx("The levels you have reached, and the weapons, ammunition, medi packs, secrets and statistics of each one."),
+    place: tx("A PlayStation save (memory card, .mcs, .psx or .psv)."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "General", rows: &[
@@ -132,7 +138,9 @@ pub const RAYMAN_2_SPEC: Spec = Spec {
     color: "violet",
     kind: Some(crate::fmt::layouts::RAYMAN_2),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar."),
+    subtitle: tx("Current level, power fists, masks, silver lums, cages and story events of each save slot."),
+    place: tx("An emulator's Controller Pak file (.mpk) of the Nintendo 64 game."),
+    note: tx("Broken cages lengthen the health bar."),
     tiles: &[],
     sections: &[
         Section { title: "Slot 1: general", rows: &[
@@ -174,7 +182,9 @@ pub const SOULCALIBUR_2_SPEC: Spec = Spec {
     color: "brass",
     kind: Some(crate::fmt::layouts::SOULCALIBUR_2),
     markers: &["/Weapon Master/General/Clear Count"],
-    subtitle: tx("A GameCube .gci or PlayStation 2 save. The modes, characters, costumes, stages and weapons unlocked, and the gold and experience of Weapon Master mode."),
+    subtitle: tx("The modes, characters, costumes, stages and weapons unlocked, and the gold and experience of Weapon Master mode."),
+    place: tx("A GameCube .gci or PlayStation 2 save."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "General", rows: &[
@@ -219,7 +229,9 @@ pub const AGENT_UNDER_FIRE_SPEC: Spec = Spec {
     color: "blue",
     kind: Some(crate::fmt::layouts::AGENT_UNDER_FIRE),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot."),
+    subtitle: tx("Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot."),
+    place: tx("A GameCube .gci or PlayStation 2 save."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1: general", rows: &[

@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Hyrule Warriors: Age of Calamity save"
 markers = []
-subtitle = "svdt from the game's save folder. Rupees, every character's level, food, materials and trophies."
+subtitle = "Rupees, every character's level, food, materials and trophies."
+place = "svdt from the game's save folder."
 tiles = [
     ["Rupees", "/Status/Rupees"],
 ]

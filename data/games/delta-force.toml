@@ -3,7 +3,7 @@ tab = "Missions"
 color = "brass"
 kind = "Delta Force save"
 markers = ["/Missions"]
-subtitle = '''The missions each player has finished.'''
+subtitle = "The missions each player has finished."
 tiles = [
 ]
 

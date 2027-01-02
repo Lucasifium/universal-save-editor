@@ -3,7 +3,8 @@ tab = "Camelot"
 color = "brass"
 kind = "King Arthur save (C2AR)"
 markers = ["/Adventure.cfg/Gold", "/Adventure.cfg/Heroes"]
-subtitle = '''A .sav from Documents\NeocoreGames\KA_KT\Users\<Steam id>\Save. Gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings and every hero's level, experience and skill points.'''
+subtitle = "Gold, relic dust, morality, faith, buildings, hero levels, experience, and skill points."
+place = 'A .sav from Documents\NeocoreGames\KA_KT\Users\<Steam id>\Save.'
 tiles = [
     ["Gold", "/Adventure.cfg/Gold"],
 ]

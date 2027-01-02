@@ -2,7 +2,8 @@ name = "Risk of Rain Returns"
 tab = "Survivor"
 color = "blue"
 markers = ["/challenge/unlock_engineer", "/stats/total_boss_kills", "/flags"]
-subtitle = '''save.json from Steam\userdata\<account>\1337520\remote. Totals and records across your runs.'''
+subtitle = "Totals and records across your runs."
+place = 'save.json from Steam\userdata\<account>\1337520\remote.'
 
 [[sections]]
 title = "Totals"

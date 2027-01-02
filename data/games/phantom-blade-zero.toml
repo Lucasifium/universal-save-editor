@@ -2,7 +2,9 @@ name = "Phantom Blade Zero"
 tab = "Saves"
 color = "coral"
 markers = ["/Slots/0/Player/Dust", "/Other"]
-subtitle = '''PBZSaveGame.sav from <Steam library>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file.'''
+subtitle = "Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves)."
+place = 'PBZSaveGame.sav from <Steam library>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam id>.'
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 
 [[tables]]
 title = "Saves"

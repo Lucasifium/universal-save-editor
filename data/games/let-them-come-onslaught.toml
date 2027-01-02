@@ -3,7 +3,8 @@ tab = "Profile"
 color = "coral"
 kind = "Unreal Engine save (LTCPlayerProfile)"
 markers = ["/ArmoryCtr/Credits", "/EquipmentLevels"]
-subtitle = "The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory."
+subtitle = "Credits for the armory."
+place = "The Profile_v0_5_Release.sav file from the SaveGames folder."
 tiles = [
     ["Credits", "/ArmoryCtr/Credits"],
 ]

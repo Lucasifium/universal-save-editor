@@ -3,6 +3,7 @@ tab = "Ship"
 color = "coral"
 kind = "Descent save"
 markers = ["/Ship"]
+subtitle = "Energy, shields, lives, weapons and missiles."
 
 [[sections]]
 title = "Ship"

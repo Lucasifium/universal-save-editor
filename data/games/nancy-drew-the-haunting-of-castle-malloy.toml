@@ -3,7 +3,8 @@ tab = "Puzzles"
 color = "leaf"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Haunting of Castle Malloy"]
-subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved.'''
+subtitle = "Which puzzles are solved."
+place = "The saves in the game's own folder in Documents."
 
 [[tables]]
 title = "Puzzles"

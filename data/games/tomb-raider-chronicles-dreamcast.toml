@@ -3,6 +3,7 @@ tab = "Lara"
 color = "copper"
 kind = "Tomb Raider Chronicles (Dreamcast) save"
 markers = []
+subtitle = "Weapons, ammunition, medipacks, flares and secrets."
 tiles = [
     ["Level", "/Info/Level"],
 ]

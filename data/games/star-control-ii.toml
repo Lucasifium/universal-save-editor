@@ -3,7 +3,8 @@ tab = "Flagship"
 color = "indigo"
 kind = "Star Control II save"
 markers = ["/Flagship/Fuel", "/Flagship/Crew"]
-subtitle = "Fuel and crew go up to what the ship has room for."
+subtitle = "The fuel and crew of your flagship."
+note = "Fuel and crew go up to what the ship has room for."
 tiles = [
     ["Fuel", "/Flagship/Fuel"],
     ["Crew", "/Flagship/Crew"],

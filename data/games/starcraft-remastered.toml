@@ -3,7 +3,8 @@ tab = "Campaigns"
 color = "blue"
 kind = "StarCraft: Remastered profile"
 markers = ["/Campaigns"]
-subtitle = '''<player>.spc from Documents\StarCraft\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign.'''
+subtitle = "How far you are in the campaigns of StarCraft and Brood War."
+place = '<player>.spc from Documents\StarCraft\Characters.'
 tiles = []
 
 [[sections]]

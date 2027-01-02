@@ -3,6 +3,7 @@ tab = "Sides"
 color = "leaf"
 kind = "Tiberian Sun save"
 markers = ["/Your side/Credits"]
+subtitle = "Credits of every side."
 tiles = [
     ["Side", "/Your side/Name"],
     ["Credits", "/Your side/Credits"],

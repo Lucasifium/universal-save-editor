@@ -3,7 +3,8 @@ tab = "Survivors"
 color = "sky"
 kind = "Lost in Blue save"
 markers = ["/Characters"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Both survivors' health, stamina, water and food."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[tables]]
 title = "Characters"

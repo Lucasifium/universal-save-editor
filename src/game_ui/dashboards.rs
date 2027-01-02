@@ -704,7 +704,7 @@ pub fn balatro(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(b) = cx.text("/GAME/blind_on_deck") {
         sub.push(trf("{0} blind next", &[&b]));
     }
-    hero(ui, accent, "Balatro run", &sub.join("  \u{00B7}  "), |ui| {
+    hero(ui, accent, "Balatro", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Money ($)", &join(g, "dollars"), accent);
         cx.tile(ui, "Ante", "/GAME/round_resets/ante", accent);
         cx.tile(ui, "Hands per round", "/GAME/round_resets/hands", accent);
@@ -894,7 +894,7 @@ pub fn balatro_meta(ui: &mut Ui, cx: &mut GameCtx) {
     let count = |cx: &GameCtx, p: &str| -> (usize, usize) {
         cx.get(p).and_then(Value::as_object).map_or((0, 0), |m| (m.values().filter(|v| v.as_bool() == Some(true)).count(), m.len()))
     };
-    hero(ui, accent, "Balatro collection", "", |ui| {
+    hero(ui, accent, "Balatro", "", |ui| {
         for (name, p) in &kinds[..2] {
             let (on, all) = count(cx, p);
             fact(ui, tr_any(name), &trf("{0} of {1}", &[&on, &all]), accent);

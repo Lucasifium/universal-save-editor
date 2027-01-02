@@ -3,6 +3,7 @@ tab = "Levels"
 color = "teal"
 kind = "Unreal Engine save (JunksterGlobalSave)"
 markers = ["/StatGlobalSave/LevelSummaryData"]
+subtitle = "Cogs, deaths and time trials of each level."
 
 [[sections]]
 title = "Progress"

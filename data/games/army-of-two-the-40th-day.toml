@@ -3,7 +3,8 @@ tab = "Money"
 color = "copper"
 kind = "Army of Two: The 40th Day save"
 markers = ["/Save/Money"]
-subtitle = "SAVEGAME from the folder of the PlayStation 3 save. Your money."
+subtitle = "Your money."
+place = "SAVEGAME from the folder of the PlayStation 3 save."
 tiles = [
     ["Money", "/Save/Money"],
     ["Last checkpoint", "/Save/Last checkpoint"],

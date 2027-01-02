@@ -3,7 +3,9 @@ tab = "Clover"
 color = "brass"
 kind = "INI / config"
 markers = ["/Save1/Gold", "/Save1/MAXHP", "/Items"]
-subtitle = "The save file from %LOCALAPPDATA%\\UNDERTALE_YELLOW (the one with Save1 and Items sections). Stats, gold, equipment, the eight item slots, the Dimensional Box and the route. The number after a weapon or a piece of armor is what it adds: set it in Stats too."
+subtitle = "Stats, gold, equipment, the eight item slots, the Dimensional Box and the route."
+place = 'The save file from %LOCALAPPDATA%\UNDERTALE_YELLOW (the one with Save1 and Items sections).'
+note = "The number after a weapon or a piece of armor is what it adds: set it in Stats too."
 tiles = [
     ["Gold", "/Save1/Gold"],
     ["LV", "/Save1/LV"],

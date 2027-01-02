@@ -3,7 +3,8 @@ tab = "Beli"
 color = "coral"
 kind = "One Piece: Burning Blood save"
 markers = ["/Beli"]
-subtitle = '''SYSTEM-DATA from Steam\userdata\<your Steam ID>\425220\remote. Your Beli.'''
+subtitle = "Your Beli."
+place = 'SYSTEM-DATA from Steam\userdata\<your Steam ID>\425220\remote.'
 
 [[sections]]
 title = "Beli"

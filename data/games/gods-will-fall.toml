@@ -3,7 +3,8 @@ tab = "Warriors"
 color = "leaf"
 kind = ".NET BinaryFormatter (GameState)"
 markers = ["/HagsVisited", "/m_characters"]
-subtitle = '''DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>. Base vigour, speed and throwing damage of every warrior; the vigour a warrior gained or lost since is added by the game.'''
+subtitle = "Base vigour, speed and throwing damage of every warrior; the vigour a warrior gained or lost since is added by the game."
+place = 'DATA from %USERPROFILE%\AppData\LocalLow\Koch Media GmbH\Gods Will Fall\Saves\T-GameState-<id>.'
 
 [[tables]]
 title = "Warriors"

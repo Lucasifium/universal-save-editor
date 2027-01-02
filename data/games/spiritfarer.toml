@@ -3,7 +3,8 @@ tab = "Boat"
 color = "copper"
 kind = "Spiritfarer save"
 markers = ["/_currency", "/_playerName", "/_boatPosition"]
-subtitle = '''SF_SAVE_GAME<n>.sav from AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat stay in the Tree, read only.'''
+subtitle = "Your Glims, name, play time and quests done."
+place = "SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup)."
 tiles = [
     ["Glims", "/_currency"],
     ["Quests completed", "/_questsCompleted"],

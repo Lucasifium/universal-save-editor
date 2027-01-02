@@ -3,6 +3,7 @@ tab = "Characters"
 color = "rose"
 kind = "Tricolore Crises save"
 markers = []
+subtitle = "Money, and each character's level, EXP and HP."
 
 [[sections]]
 title = "Party"

@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Dragon Warrior II save"
 markers = ["/Info/Slots in use"]
-subtitle = "A NES save from an emulator or a cartridge."
+subtitle = "Every character's level, HP, MP, stats and items."
+place = "A NES save from an emulator or a cartridge."
 
 [[tables]]
 title = "Slot 1: characters"

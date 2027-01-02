@@ -3,6 +3,7 @@ tab = "Party"
 color = "blue"
 kind = "Tales of Legendia save"
 markers = ["/Party/Gald"]
+subtitle = "Money, every character's level and stats."
 
 [[sections]]
 title = "Party"

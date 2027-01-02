@@ -3,6 +3,7 @@ tab = "Missions"
 color = "coral"
 kind = "Ninja Assault save"
 markers = []
+subtitle = "Completed chapters and missions and unlocked weapons."
 
 [[tables]]
 title = "Unlocked"

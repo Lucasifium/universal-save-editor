@@ -2,7 +2,8 @@ name = "Pathway"
 tab = "Expedition"
 color = "brass"
 markers = ["/exploration/player/resources/cash", "/exploration/time/day"]
-subtitle = '''save0.bin from AppData\LocalLow\Robotality\Pathway or its Local folder. The expedition's cash, fuel, ammunition, supplies and the day, and the party's health and levels.'''
+subtitle = "The expedition's cash, fuel, ammunition, supplies and the day, and the party's health and levels."
+place = 'save0.bin from AppData\LocalLow\Robotality\Pathway or its Local folder.'
 tiles = [
     ["Cash", "/exploration/player/resources/cash"],
 ]

@@ -3,7 +3,8 @@ tab = "Company"
 color = "copper"
 kind = "Battle Brothers save"
 markers = ["/Mercenaries"]
-subtitle = '''A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary.'''
+subtitle = "The company's crowns and supplies, and every mercenary."
+place = 'A .sav from Documents\Battle Brothers\savegames.'
 tiles = [
     ["Crowns", "/Company/Crowns"],
     ["Tools", "/Company/Tools"],

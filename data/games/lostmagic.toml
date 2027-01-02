@@ -3,6 +3,7 @@ tab = "Monsters"
 color = "indigo"
 kind = "LostMagic save"
 markers = []
+subtitle = "The monsters' levels and experience and the items they carry."
 
 [[tables]]
 title = "Slot 1: Monsters"

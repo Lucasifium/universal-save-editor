@@ -3,7 +3,8 @@ tab = "Ezio"
 color = "coral"
 kind = "Assassin's Creed II save"
 markers = ["/Money/Money"]
-subtitle = '''1.save (one file per slot) from Ubisoft Game Launcher\savegames\<account>\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries.'''
+subtitle = "Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries."
+place = '1.save (one file per slot) from Ubisoft Game Launcher\savegames\<account>\4.'
 tiles = [
     ["Florins", "/Money/Money"],
 ]

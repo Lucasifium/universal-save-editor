@@ -3,7 +3,8 @@ tab = "Heroes"
 color = "coral"
 kind = "Grom save"
 markers = []
-subtitle = '''saveN.bin or autosave.bin in the game's saves folder.'''
+subtitle = "Health, weapon skills and items of every hero in the party."
+place = "saveN.bin or autosave.bin in the game's saves folder."
 
 [[tables]]
 title = "Heroes"

@@ -50,8 +50,39 @@ fn search_type_combo(ui: &mut egui::Ui, h: &mut HexState) {
     });
 }
 
+/// One change of the list: a card at the side of the window, one line under the values.
+fn change_box(ui: &mut egui::Ui, docked: bool, add: impl FnOnce(&mut egui::Ui)) {
+    if docked {
+        ui.horizontal_wrapped(add);
+    } else {
+        theme::card(ui, add);
+    }
+}
+
 impl App {
-    pub(super) fn changes_panel(&mut self, ctx: &egui::Context, now: f64) {
+    /// Whether the Changes list is open: where a short screen has room under its values, it opens
+    /// with the first change.
+    pub(super) fn changes_shown(&self) -> bool {
+        self.show_changes || (self.dock.is_some() && self.dirty && !self.dock_closed)
+    }
+
+    pub(super) fn set_changes_shown(&mut self, on: bool) {
+        self.show_changes = on;
+        self.dock_closed = !on;
+    }
+
+    /// The Changes list at the right of the window.
+    pub(super) fn changes_panel(&mut self, ctx: &egui::Context) {
+        // On a phone the list takes the whole width (beside the screen it left it no room);
+        // Close brings the screen back.
+        let phone = ctx.screen_rect().width() < PHONE_W;
+        let panel = egui::SidePanel::right("changes").default_width(320.0).min_width(260.0);
+        let panel = if phone { panel.resizable(false).exact_width(ctx.screen_rect().width()) } else { panel };
+        panel.show(ctx, |ui| self.changes_list(ui, false));
+    }
+
+    /// The Changes list; `docked` under the values of a short screen, each change on one line.
+    pub(super) fn changes_list(&mut self, ui: &mut egui::Ui, docked: bool) {
         let mut revert: Vec<(String, Value)> = vec![];
         let mut revert_groups: Vec<Vec<(String, Value)>> = vec![];
         let mut revert_bytes: Vec<(usize, Vec<u8>)> = vec![];
@@ -65,164 +96,169 @@ impl App {
         let changes = std::mem::take(&mut self.changes);
         // Worked out for as many as can be on screen.
         let names = self.change_names(changes.ptrs.iter().take(4 * CHANGES_SHOWN));
-        // On a phone the list takes the whole width (beside the screen it left it no room);
-        // Close brings the screen back.
-        let phone = ctx.screen_rect().width() < PHONE_W;
-        let panel = egui::SidePanel::right("changes").default_width(320.0).min_width(260.0);
-        let panel = if phone { panel.resizable(false).exact_width(ctx.screen_rect().width()) } else { panel };
-        panel.show(ctx, |ui| {
-            let stellaris = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Tree(t)) if t.kind_name == "Stellaris save");
+        let stellaris = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Tree(t)) if t.kind_name == "Stellaris save");
         let Some(d) = &self.doc else { return };
+        if !docked {
             ui.add_space(6.0);
-            ui.horizontal(|ui| {
-                ui.heading(tr("Changes"));
-                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    if crate::widgets::small_button(ui, tr("Close")).clicked() {
-                        close = true;
-                    }
-                });
-            });
-            ui.weak(tr("Since you opened or last saved this file."));
-            ui.add_space(4.0);
-            if self.dirty {
-                ui.horizontal_wrapped(|ui| {
-                    if crate::widgets::small_button(ui, tr("Copy as text")).on_hover_text(tr("Copy the list of changes, to paste when asking for help or sharing what you did")).clicked() {
-                        copy = true;
-                    }
-                    if crate::widgets::small_button(ui, tr("Save as preset\u{2026}")).on_hover_text(tr("Keep these changes to make them again on another save or slot")).clicked() {
-                        preset = true;
-                    }
-                    if crate::widgets::small_button(ui, tr("Revert all")).on_hover_text(tr("Put every value back as it was when the file was opened or last saved")).clicked() {
-                        revert_all = true;
-                    }
-                });
-                ui.separator();
+        }
+        ui.horizontal(|ui| {
+            ui.heading(tr("Changes"));
+            if docked {
+                ui.weak(tr("Since you opened or last saved this file."));
             }
-            ScrollArea::vertical().auto_shrink([false, false]).show_locked(ui, |ui| match (&d.content, &d.baseline) {
-                (Content::Binary(cur), Content::Binary(base)) => {
-                    let ranges = &changes.ranges;
-                    if ranges.is_empty() {
-                        ui.weak(tr("No changes yet."));
-                    }
-                    for &(start, end) in ranges.iter().take(CHANGES_SHOWN) {
-                        // A change list a frame old after the data got shorter.
-                        if end > cur.len() || end > base.len() {
-                            continue;
-                        }
-                        theme::card(ui, |ui| {
-                            let name = self.hex.labels.get(&start).map(|l| l.name.clone()).unwrap_or(format!("Offset 0x{start:X}"));
-                            if crate::touch::link(ui, RichText::new(name).strong()).clicked() {
-                                self.hex.jump(start);
-                            }
-                            let hex = |b: &[u8]| b.iter().take(16).map(|x| format!("{x:02X}")).collect::<Vec<_>>().join(" ");
-                            ui.label(RichText::new(hex(&base[start..end])).weak().strikethrough().monospace());
-                            ui.label(RichText::new(hex(&cur[start..end])).color(theme::fg(ui, theme::MODIFIED)).monospace());
-                            if crate::widgets::small_button(ui, tr("Revert")).clicked() {
-                                revert_bytes.push((start, base[start..end].to_vec()));
-                            }
-                        });
-                    }
-                    more_changes(ui, ranges.len());
-                }
-                (Content::Text(a), Content::Text(b)) => {
-                    ui.weak(if a != b { tr("The text has been edited.") } else { tr("No changes yet.") });
-                }
-                (c, b) => {
-                    let (Some(cv), Some(bv)) = (root(c), root(b)) else { return };
-                    let changed = &changes.ptrs;
-                    if changed.is_empty() {
-                        ui.weak(tr("No changes yet. Edited values are highlighted in orange."));
-                    }
-                    // Values one button press changed together (Max crafting materials...)
-                    // are one entry, reverted together. Fewer than two left: listed alone.
-                    let mut members: HashMap<u64, Vec<&String>> = HashMap::new();
-                    for p in changed.iter() {
-                        if let Some(&g) = self.touched.group.get(p) {
-                            members.entry(g).or_default().push(p);
-                        }
-                    }
-                    let mut shown_groups = HashSet::new();
-                    let mut shown = 0;
-                    for ptr in changed.iter() {
-                        if shown >= CHANGES_SHOWN {
-                            break;
-                        }
-                        if let Some(list) = self.touched.group.get(ptr).and_then(|g| members.get(g).map(|l| (*g, l))).filter(|(_, l)| l.len() > 1) {
-                            if !shown_groups.insert(list.0) {
-                                continue;
-                            }
-                            shown += 1;
-                            let (gid, list) = list;
-                            theme::card(ui, |ui| {
-                                ui.label(RichText::new(trf("{0} values changed together", &[&list.len()])).strong());
-                                ui.weak(tr("Made by one button. Revert puts all of them back."));
-                                egui::CollapsingHeader::new(tr("Show values")).id_salt(("change_group", gid)).show(ui, |ui| {
-                                    for p in list.iter().take(CHANGES_SHOWN) {
-                                        let (name, old, new) = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, p)).flatten().unwrap_or_else(|| {
-                                            let named = names.get(p.as_str());
-                                            let name = named.map(|n| n.name.clone()).or_else(|| self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(self.tab == Tab::Game, self.model.rows[i].name()))).unwrap_or_else(|| (*p).clone());
-                                            let (old, new) = review::change_values(&d.path, named, p, bv, cv);
-                                            (name, old, new)
-                                        });
-                                        ui.horizontal_wrapped(|ui| {
-                                            ui.label(name);
-                                            ui.label(RichText::new(old).weak().strikethrough());
-                                            ui.label("\u{203A}");
-                                            ui.label(RichText::new(new).color(theme::fg(ui, theme::MODIFIED)));
-                                        });
-                                    }
-                                });
-                                if crate::widgets::small_button(ui, tr("Revert all of these")).clicked() {
-                                    let group: Vec<(String, Value)> = list.iter().filter_map(|p| bv.pointer(p).map(|o| ((*p).clone(), o.clone()))).collect();
-                                    revert_groups.push(group);
-                                }
-                            });
-                            continue;
-                        }
-                        shown += 1;
-                        theme::card(ui, |ui| {
-                            if ptr.is_empty() {
-                                ui.label(RichText::new(tr("Whole document (Raw JSON edit)")).strong());
-                            } else {
-                                // A Stellaris change named by its system, body or empire.
-                                let named = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, ptr)).flatten();
-                                let (name, context) = match (&named, self.model.by_ptr.get(ptr.as_str())) {
-                                    (Some((at, _, _)), _) => (at.clone(), String::new()),
-                                    (None, Some(&i)) => names.get(ptr.as_str()).map(|n| (n.name.clone(), n.context.clone())).unwrap_or_else(|| (review::value_name(self.tab == Tab::Game, self.model.rows[i].name()), self.model.context(i))),
-                                    (None, None) => (ptr.clone(), String::new()),
-                                };
-                                if crate::touch::link(ui, RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {
-                                    jump = self.model.by_ptr.get(ptr.as_str()).copied();
-                                }
-                                if !context.is_empty() {
-                                    ui.weak(context);
-                                }
-                                let (old, new) = match named {
-                                    Some((_, o, n)) => (o, n),
-                                    None => review::change_values(&d.path, names.get(ptr.as_str()), ptr, bv, cv),
-                                };
-                                ui.horizontal_wrapped(|ui| {
-                                    ui.label(RichText::new(old).weak().strikethrough());
-                                    ui.label("\u{203A}");
-                                    ui.label(RichText::new(new).color(theme::fg(ui, theme::MODIFIED)));
-                                });
-                            }
-                            // A value worked out from another one goes back with it, not alone.
-                            let follows = self.model.by_ptr.get(ptr.as_str()).is_some_and(|&i| !self.model.rows[i].editable);
-                            if !follows && crate::widgets::small_button(ui, tr("Revert")).clicked() {
-                                if let Some(orig) = bv.pointer(ptr) {
-                                    revert.push((ptr.clone(), orig.clone()));
-                                }
-                            }
-                        });
-                    }
-                    more_changes(ui, changed.len());
+            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                if crate::widgets::small_button(ui, tr("Close")).clicked() {
+                    close = true;
                 }
             });
         });
+        if !docked {
+            ui.weak(tr("Since you opened or last saved this file."));
+        }
+        ui.add_space(4.0);
+        if self.dirty {
+            ui.horizontal_wrapped(|ui| {
+                if crate::widgets::small_button(ui, tr("Copy as text")).on_hover_text(tr("Copy the list of changes, to paste when asking for help or sharing what you did")).clicked() {
+                    copy = true;
+                }
+                if crate::widgets::small_button(ui, tr("Save as preset\u{2026}")).on_hover_text(tr("Keep these changes to make them again on another save or slot")).clicked() {
+                    preset = true;
+                }
+                if crate::widgets::small_button(ui, tr("Revert all")).on_hover_text(tr("Put every value back as it was when the file was opened or last saved")).clicked() {
+                    revert_all = true;
+                }
+            });
+            ui.separator();
+        }
+        ScrollArea::vertical().auto_shrink([false, false]).show_locked(ui, |ui| match (&d.content, &d.baseline) {
+            (Content::Binary(cur), Content::Binary(base)) => {
+                let ranges = &changes.ranges;
+                if ranges.is_empty() {
+                    ui.weak(tr("No changes yet."));
+                }
+                for &(start, end) in ranges.iter().take(CHANGES_SHOWN) {
+                    // A change list a frame old after the data got shorter.
+                    if end > cur.len() || end > base.len() {
+                        continue;
+                    }
+                    theme::card(ui, |ui| {
+                        let name = self.hex.labels.get(&start).map(|l| l.name.clone()).unwrap_or(format!("Offset 0x{start:X}"));
+                        if crate::touch::link(ui, RichText::new(name).strong()).clicked() {
+                            self.hex.jump(start);
+                        }
+                        let hex = |b: &[u8]| b.iter().take(16).map(|x| format!("{x:02X}")).collect::<Vec<_>>().join(" ");
+                        ui.label(RichText::new(hex(&base[start..end])).weak().strikethrough().monospace());
+                        ui.label(RichText::new(hex(&cur[start..end])).color(theme::fg(ui, theme::MODIFIED)).monospace());
+                        if crate::widgets::small_button(ui, tr("Revert")).clicked() {
+                            revert_bytes.push((start, base[start..end].to_vec()));
+                        }
+                    });
+                }
+                more_changes(ui, ranges.len());
+            }
+            (Content::Text(a), Content::Text(b)) => {
+                ui.weak(if a != b { tr("The text has been edited.") } else { tr("No changes yet.") });
+            }
+            (c, b) => {
+                let (Some(cv), Some(bv)) = (root(c), root(b)) else { return };
+                let changed = &changes.ptrs;
+                if changed.is_empty() {
+                    ui.weak(tr("No changes yet. Edited values are highlighted in orange."));
+                }
+                // Values one button press changed together (Max crafting materials...)
+                // are one entry, reverted together. Fewer than two left: listed alone.
+                let mut members: HashMap<u64, Vec<&String>> = HashMap::new();
+                for p in changed.iter() {
+                    if let Some(&g) = self.touched.group.get(p) {
+                        members.entry(g).or_default().push(p);
+                    }
+                }
+                let mut shown_groups = HashSet::new();
+                let mut shown = 0;
+                for ptr in changed.iter() {
+                    if shown >= CHANGES_SHOWN {
+                        break;
+                    }
+                    if let Some(list) = self.touched.group.get(ptr).and_then(|g| members.get(g).map(|l| (*g, l))).filter(|(_, l)| l.len() > 1) {
+                        if !shown_groups.insert(list.0) {
+                            continue;
+                        }
+                        shown += 1;
+                        let (gid, list) = list;
+                        theme::card(ui, |ui| {
+                            ui.label(RichText::new(trf("{0} values changed together", &[&list.len()])).strong());
+                            ui.weak(tr("Made by one button. Revert puts all of them back."));
+                            egui::CollapsingHeader::new(tr("Show values")).id_salt(("change_group", gid)).show(ui, |ui| {
+                                for p in list.iter().take(CHANGES_SHOWN) {
+                                    let (name, old, new) = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, p)).flatten().unwrap_or_else(|| {
+                                        let named = names.get(p.as_str());
+                                        let name = named.map(|n| n.name.clone()).or_else(|| self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(self.tab == Tab::Game, self.model.rows[i].name()))).unwrap_or_else(|| (*p).clone());
+                                        let (old, new) = review::change_values(&d.path, named, p, bv, cv);
+                                        (name, old, new)
+                                    });
+                                    ui.horizontal_wrapped(|ui| {
+                                        ui.label(name);
+                                        ui.label(RichText::new(old).weak().strikethrough());
+                                        ui.label("\u{203A}");
+                                        ui.label(RichText::new(new).color(theme::fg(ui, theme::MODIFIED)));
+                                    });
+                                }
+                            });
+                            if crate::widgets::small_button(ui, tr("Revert all of these")).clicked() {
+                                let group: Vec<(String, Value)> = list.iter().filter_map(|p| bv.pointer(p).map(|o| ((*p).clone(), o.clone()))).collect();
+                                revert_groups.push(group);
+                            }
+                        });
+                        continue;
+                    }
+                    shown += 1;
+                    change_box(ui, docked, |ui| {
+                        if ptr.is_empty() {
+                            ui.label(RichText::new(tr("Whole document (Raw JSON edit)")).strong());
+                        } else {
+                            // A Stellaris change named by its system, body or empire.
+                            let named = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, ptr)).flatten();
+                            let (name, context) = match (&named, self.model.by_ptr.get(ptr.as_str())) {
+                                (Some((at, _, _)), _) => (at.clone(), String::new()),
+                                (None, Some(&i)) => names.get(ptr.as_str()).map(|n| (n.name.clone(), n.context.clone())).unwrap_or_else(|| (review::value_name(self.tab == Tab::Game, self.model.rows[i].name()), self.model.context(i))),
+                                (None, None) => (ptr.clone(), String::new()),
+                            };
+                            if crate::touch::link(ui, RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {
+                                jump = self.model.by_ptr.get(ptr.as_str()).copied();
+                            }
+                            if !context.is_empty() {
+                                ui.weak(context);
+                            }
+                            let (old, new) = match named {
+                                Some((_, o, n)) => (o, n),
+                                None => review::change_values(&d.path, names.get(ptr.as_str()), ptr, bv, cv),
+                            };
+                            let values = |ui: &mut egui::Ui| {
+                                ui.label(RichText::new(old).weak().strikethrough());
+                                ui.label("\u{203A}");
+                                ui.label(RichText::new(new).color(theme::fg(ui, theme::MODIFIED)));
+                            };
+                            if docked {
+                                values(ui);
+                            } else {
+                                ui.horizontal_wrapped(values);
+                            }
+                        }
+                        // A value worked out from another one goes back with it, not alone.
+                        let follows = self.model.by_ptr.get(ptr.as_str()).is_some_and(|&i| !self.model.rows[i].editable);
+                        if !follows && crate::widgets::small_button(ui, tr("Revert")).clicked() {
+                            if let Some(orig) = bv.pointer(ptr) {
+                                revert.push((ptr.clone(), orig.clone()));
+                            }
+                        }
+                    });
+                }
+                more_changes(ui, changed.len());
+            }
+        });
         self.changes = changes;
         if copy {
-            self.copy_changes(ctx);
+            self.copy_changes(ui.ctx());
         }
         if preset {
             self.start_preset_save();
@@ -243,9 +279,8 @@ impl App {
             self.revert_all();
         }
         if close {
-            self.show_changes = false;
+            self.set_changes_shown(false);
         }
-        let _ = now;
     }
 
     // ------------------------------------------------------------ UI: hex
@@ -394,6 +429,9 @@ impl App {
                                 }
                             });
                         });
+                        if !l.note.is_empty() {
+                            ui.add(egui::Label::new(RichText::new(&l.note).weak().size(crate::theme::size::CAPTION)).truncate()).on_hover_text(&l.note);
+                        }
                     }
                     if byte_edit.is_some() {
                         if let Some((o, _)) = &byte_edit {
@@ -409,11 +447,15 @@ impl App {
                         ui.add(crate::widgets::line_edit(&mut h.label_name).hint_text(trf("Name for 0x{0}", &[&format!("{:X}", h.selected)])).desired_width(130.0));
                         type_combo(ui, "label_type", &mut h.edit_type);
                         if ui.add_enabled(!h.label_name.trim().is_empty(), egui::Button::new(tr("Add"))).clicked() {
-                            h.labels.insert(h.selected, OffsetLabel { name: h.label_name.trim().to_string(), ty: h.edit_type });
+                            let name = crate::namefile::clean(&h.label_name, crate::namefile::MAX_NAME);
+                            let note = crate::namefile::clean(&h.label_note, crate::namefile::MAX_NOTE);
+                            h.labels.insert(h.selected, OffsetLabel { name, ty: h.edit_type, note });
                             h.label_name.clear();
+                            h.label_note.clear();
                             labels_changed = true;
                         }
                     });
+                    ui.add(TextEdit::singleline(&mut h.label_note).hint_text(tr("Note (optional)")).desired_width(f32::INFINITY));
                     names_action = Self::names_buttons(ui, !h.labels.is_empty());
                 });
 
@@ -590,10 +632,7 @@ impl App {
         }
         match names_action {
             Some(NamesAction::Share) => self.start_share_names(),
-            Some(NamesAction::Export) => {
-                let name = self.doc.as_ref().map(|d| format!("{}.names.json", file_name(&d.path))); // i18n-ok: file name
-                self.ask(Ask::ExportNames, None, name);
-            }
+            Some(NamesAction::Export) => self.start_export_names(),
             Some(NamesAction::Import) => self.ask(Ask::ImportNames, None, None),
             None => {}
         }

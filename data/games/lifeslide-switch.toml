@@ -3,7 +3,8 @@ tab = "Flight"
 color = "blue"
 kind = "JSON"
 markers = ["/save__save_0/valueString/matter", "/save__save_0/valueString/collectedPlaneParts"]
-subtitle = '''__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend.'''
+subtitle = "The matter you have to spend."
+place = "__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000)."
 tiles = [
     ["Matter", "/save__save_0/valueString/matter"],
 ]

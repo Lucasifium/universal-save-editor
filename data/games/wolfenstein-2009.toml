@@ -2,7 +2,8 @@ name = "Wolfenstein (2009)"
 tab = "Player"
 kind = "Wolfenstein (2009) save"
 markers = ["/Player/Gold"]
-subtitle = '''FULL<NN>.SAV from savegames. Gold and ammunition.'''
+subtitle = "Gold and ammunition."
+place = "FULL<NN>.SAV from savegames."
 tiles = [
     ["Gold", "/Player/Gold"],
 ]

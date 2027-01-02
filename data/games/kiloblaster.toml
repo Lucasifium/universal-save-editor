@@ -3,6 +3,7 @@ tab = "Game"
 color = "blue"
 kind = "Kiloblaster save"
 markers = ["/Game/Score"]
+subtitle = "Score."
 
 [[sections]]
 title = "Game"

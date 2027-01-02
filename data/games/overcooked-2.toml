@@ -2,7 +2,9 @@ name = "Overcooked! 2"
 tab = "Levels"
 color = "coral"
 markers = ["/=?m_What=OC2GSGD/m_Entries", "/^m_Keys=LastLevelEntered/m_Entries"]
-subtitle = "CoopSlot_SaveFile_0.save from AppData\\LocalLow\\Team17\\Overcooked2\\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions."
+subtitle = "The score, stars and state of every level."
+place = 'CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>.'
+note = "The DLC files hold the expansions."
 
 [[sections]]
 title = "Progress"

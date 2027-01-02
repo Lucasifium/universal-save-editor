@@ -3,7 +3,8 @@ tab = "Inventory"
 color = "coral"
 kind = "Gabriel Knight 3 save"
 markers = ["/Score"]
-subtitle = '<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points.'
+subtitle = "The score, who has each item, and the events that have given their points."
+place = "<name>.gk3 from the game folder."
 
 [[sections]]
 title = "Progress"

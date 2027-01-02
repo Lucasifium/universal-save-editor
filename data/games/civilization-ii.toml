@@ -3,7 +3,8 @@ tab = "Civilizations"
 color = "blue"
 kind = "Civilization II save"
 markers = ["/Civilizations", "/Game/Release"]
-subtitle = '''A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time. Every civilization's gold and research, and your cities and units.'''
+subtitle = "Every civilization's gold and research, and your cities and units."
+place = "A .sav file from the game folder of Civilization II, with or without its expansions, Multiplayer Gold Edition or Test of Time."
 tiles = [
     ["Release", "/Game/Release"],
     ["Turn", "/Game/Turn"],

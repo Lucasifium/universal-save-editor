@@ -3,7 +3,8 @@ tab = "Manor"
 color = "blue"
 kind = "Rogue Legacy manor"
 markers = ["/Manor/Health Up", "/Blueprints"]
-subtitle = '''RogueLegacyBP.rcdat of a profile (also the AutoSave_ copy). The level of every manor skill, up to what the manor allows. The blueprint and rune states of each equipment piece are in the Tree.'''
+subtitle = "The level of every manor skill, up to what the manor allows."
+place = "RogueLegacyBP.rcdat of a profile (also the AutoSave_ copy)."
 tiles = [
     ["Health Up", "/Manor/Health Up"],
     ["Attack Up", "/Manor/Attack Up"],

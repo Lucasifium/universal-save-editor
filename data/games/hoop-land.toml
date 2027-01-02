@@ -2,7 +2,8 @@ name = "Hoop Land"
 tab = "Teams"
 color = "copper"
 markers = ["/leagueName", "/draftClass", "/threePointContestants"]
-subtitle = '''*.json from the game's save folder. The coins of every team.'''
+subtitle = "The coins of every team."
+place = "*.json from the game's save folder."
 
 [[tables]]
 title = "Teams"

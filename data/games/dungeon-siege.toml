@@ -3,7 +3,8 @@ tab = "Party"
 color = "copper"
 kind = "Dungeon Siege save"
 markers = ["/Overview/Gold"]
-subtitle = '''A .dssave from Documents\Dungeon Siege\Save. Experience and the character level follow the skills you set.'''
+subtitle = "Experience and the character level follow the skills you set."
+place = 'A .dssave from Documents\Dungeon Siege\Save.'
 tiles = [
     ["Place", "/Overview/Place"],
     ["Play time", "/Overview/Play time"],

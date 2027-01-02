@@ -2,7 +2,9 @@ name = "Epic Battle Fantasy 5"
 tab = "Party"
 color = "rose"
 markers = ["/misc/2", "/playerData/0/0", "/playerData/4/0"]
-subtitle = '''The .meow save or backup of Epic Battle Fantasy 5. Gold, summon points, and each hero's level, experience, AP and limit. Experience is what a hero has earned towards the next level, not a total. The game works out the most summon points and the summon power again when it loads, and cuts summon points above the most, so those two are only in the Tree. Item counts, equipment and summons are in the Tree.'''
+subtitle = "Gold, summon points, and each hero's level, experience, AP and limit."
+place = "The .meow save or backup of Epic Battle Fantasy 5."
+note = "Experience is what a hero has earned towards the next level, not a total."
 tiles = [
     ["Gold", "/misc/2"],
     ["Summon points", "/misc/0"],

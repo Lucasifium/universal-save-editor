@@ -3,7 +3,9 @@ tab = "Renee"
 color = "sky"
 kind = "Afterimage save"
 markers = ["/Coins"]
-subtitle = '''GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\Afterimage\Saved\SaveGames. Coins, health, mana, attack, defence, potions, ingredients, food and trade goods. Maximum health and mana are kept without the bonuses the game adds, so the game shows more.'''
+subtitle = "Coins, health, mana, attack, defence, potions, ingredients, food and trade goods."
+place = 'GameSave<n>.aisav (one file per slot) from %LOCALAPPDATA%\Afterimage\Saved\SaveGames.'
+note = "Maximum health and mana are kept without the bonuses the game adds, so the game shows more."
 tiles = [
     ["Coins", "/Coins"],
     ["Level", "/Level"],

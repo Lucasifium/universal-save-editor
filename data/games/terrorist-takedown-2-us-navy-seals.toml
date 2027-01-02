@@ -3,7 +3,7 @@ tab = "Player"
 color = "leaf"
 kind = "Terrorist Takedown 2 save"
 markers = ["/Player/Health"]
-subtitle = '''Health and ammo of a saved game.'''
+subtitle = "Health and ammo of a saved game."
 tiles = [["Health", "/Player/Health"]]
 
 [[lists]]

@@ -3,7 +3,8 @@ tab = "Player"
 color = "blue"
 kind = "Avatar: The Game save"
 markers = ["/Player/Points earned"]
-subtitle = '''<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game.'''
+subtitle = "Points earned and the points of both sides in the conquest game."
+place = '<date and time>.sav from Documents\My Games\Avatar\Saved Games.'
 tiles = [
     ["Points earned", "/Player/Points earned"],
 ]

@@ -3,7 +3,8 @@ tab = "Levels"
 color = "brass"
 kind = "Unreal Engine save (S_SaveSlot)"
 markers = ["/SaveData/WorldProgressionData/LevelsProgression/WorldFlow.Levels.W1.Tuto/DojoCompletion"]
-subtitle = '''Slot 1.sav from %LOCALAPPDATA%\Marsu2Steam\Saved\SaveGames. Fruit and completed levels.'''
+subtitle = "Fruit and completed levels."
+place = 'Slot 1.sav from %LOCALAPPDATA%\Marsu2Steam\Saved\SaveGames.'
 tiles = [["Fruit", "/SaveData/WorldProgressionData/GlobalProgressionData/CurrentTotalFruitAmount"]]
 
 [[tables]]

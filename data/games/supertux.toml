@@ -3,7 +3,8 @@ tab = "Tux"
 color = "blue"
 kind = "SuperTux save"
 markers = ["/Tux"]
-subtitle = '''slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved.'''
+subtitle = "Lives, coins and the bonus Tux wears, and the levels solved."
+place = "slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions."
 
 [[sections]]
 title = "Tux"

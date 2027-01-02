@@ -3,7 +3,8 @@ tab = "Abilities (slot 1)"
 color = "brass"
 kind = "Narita Boy save"
 markers = []
-subtitle = '''SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots.'''
+subtitle = "Health, every ability and the keys you carry in all three slots."
+place = 'SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy.'
 tiles = []
 
 [[sections]]

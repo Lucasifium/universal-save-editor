@@ -3,7 +3,8 @@ tab = "Save"
 color = "violet"
 kind = "Yu-Gi-Oh! Reshef of Destruction save"
 markers = ["/Money"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Money."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Duelist"

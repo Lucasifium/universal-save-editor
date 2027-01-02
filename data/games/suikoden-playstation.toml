@@ -3,7 +3,8 @@ tab = "Party"
 color = "rose"
 kind = "Suikoden save"
 markers = ["/Party/Potch", "/Characters/Hero/Level"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change potch, and every character's level, experience, HP, stats and weapon level."
+subtitle = "You can change potch, and every character's level, experience, HP, stats and weapon level."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Potch", "/Party/Potch"],
 ]

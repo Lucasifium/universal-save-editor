@@ -3,7 +3,8 @@ tab = "PMC"
 color = "copper"
 kind = "Mercenaries 2 save"
 markers = ["/tPmcInteriorData/tStockpileQty", "/tPmcData"]
-subtitle = '''<save name>.profile (one file per save, named after it) from Mercenaries 2\SaveGames. Money, fuel and the stock of airstrikes.'''
+subtitle = "Money, fuel and the stock of airstrikes."
+place = '<save name>.profile (one file per save, named after it) from Mercenaries 2\SaveGames.'
 tiles = [
     ["Money", "/tPmcData/nCash"],
     ["Fuel", "/tPmcData/nFuel"],

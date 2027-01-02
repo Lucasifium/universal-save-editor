@@ -3,7 +3,8 @@ tab = "Player"
 color = "violet"
 kind = "Unreal Engine save (ThumperSaveGame)"
 markers = ["/TaggedCounters", "/LevelSaveDataList", "/SavedTags"]
-subtitle = '''Slot0.sav from the game's SaveGames folder.'''
+subtitle = "Coins."
+place = "Slot0.sav from the game's SaveGames folder."
 tiles = [
     ["Coins", "/TaggedCounters/CoinCounter"],
 ]

@@ -3,6 +3,7 @@ tab = "Party"
 color = "sky"
 kind = ".NET BinaryFormatter (GameArchive)"
 markers = ["/itemInfo/nMoney", "/actors/actorList", "/sceneInfo/sceneData"]
+subtitle = "Money and items."
 tiles = [
     ["Money", "/itemInfo/nMoney"],
 ]

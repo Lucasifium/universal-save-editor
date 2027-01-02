@@ -3,7 +3,8 @@ tab = "Campaign"
 color = "sky"
 kind = "Treasure Planet: Battle at Procyon save"
 markers = ["/Victory points"]
-subtitle = '''A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet.'''
+subtitle = "The campaign's victory points, which pay for your fleet."
+place = "A .twt save from SavedGames in the game's folder."
 tiles = [
     ["Victory points", "/Victory points"],
 ]

@@ -3,7 +3,8 @@ tab = "Garage"
 color = "coral"
 kind = "Unreal Engine save (BP_Save_C)"
 markers = ["/BougthCars", "/AvaliableJunksCars", "/Money"]
-subtitle = '''Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records.'''
+subtitle = "Money, fans, the cars you own and your records."
+place = 'Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames.'
 tiles = [["Money", "/Money"], ["Fans", "/Level"]]
 
 [[sections]]

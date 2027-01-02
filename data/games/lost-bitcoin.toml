@@ -2,6 +2,7 @@ name = "Lost Bitcoin"
 tab = "Player"
 color = "brass"
 markers = ["/colossusForge", "/heapOilCredit", "/coins", "/trophiesPlaced"]
+subtitle = "Coins and keys."
 tiles = [
     ["Coins", "/coins"],
     ["Keys", "/keys"],

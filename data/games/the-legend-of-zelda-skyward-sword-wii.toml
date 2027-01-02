@@ -3,6 +3,7 @@ tab = "Link"
 color = "blue"
 kind = "Skyward Sword save"
 markers = ["/Info/Slots in use"]
+subtitle = "Rupees, health, and every treasure and bug with a Max crafting materials button, for each slot."
 tiles = [
     ["Slots in use", "/Info/Slots in use"],
 ]

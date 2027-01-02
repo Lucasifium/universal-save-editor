@@ -3,7 +3,8 @@ tab = "Driver"
 color = "copper"
 kind = "SCS truck simulator save"
 markers = ["/bank/money_account", "/economy/difficulty_level", "/economy/total_distance", "/player/current_career_level"]
-subtitle = '''game.sii (one folder per slot) from Documents\Euro Truck Simulator\save. Money, career level, the truck's odometer and fuel, and totals.'''
+subtitle = "Money, career level, the truck's odometer and fuel, and totals."
+place = 'game.sii (one folder per slot) from Documents\Euro Truck Simulator\save.'
 tiles = [
     ["Money", "/bank/money_account"],
     ["Career level", "/player/current_career_level"],

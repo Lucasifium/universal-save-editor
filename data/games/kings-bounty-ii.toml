@@ -3,7 +3,8 @@ tab = "Hero"
 color = "blue"
 kind = "King's Bounty II save"
 markers = ["/Hero/Gold", "/Hero/Mana"]
-subtitle = '''SaveSlot, AutosaveSlot or QuicksaveSlot files from %LOCALAPPDATA%\KingsBounty2\Saved\SaveGames. Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown. Item and unit names come from the game's files and can differ a little from the ones on screen.'''
+subtitle = "Unused talent points, scrolls, gear and the units in reserve can be changed; the army in the field is shown."
+place = 'SaveSlot, AutosaveSlot or QuicksaveSlot files from %LOCALAPPDATA%\KingsBounty2\Saved\SaveGames.'
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Mana", "/Hero/Mana"],

@@ -3,7 +3,8 @@ tab = "Empire"
 color = "blue"
 kind = "XML"
 markers = ["/pRoot/Game/Empires", "/pRoot/GameSaveDescriptor"]
-subtitle = '''<name>.bin from Documents\Endless Space\Save. The Dust in the treasury.'''
+subtitle = "The Dust in the treasury."
+place = '<name>.bin from Documents\Endless Space\Save.'
 tiles = [
     ["Dust", "/pRoot/Game/Empires/Empire/0/Agencies/Agency/=?@Name=DepartmentOfTheTreasury/BankAccount"],
     ["Turn", "/pRoot/GameInfo/Turn"],

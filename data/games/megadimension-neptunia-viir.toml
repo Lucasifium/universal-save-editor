@@ -3,7 +3,8 @@ tab = "Party"
 color = "violet"
 kind = "Megadimension Neptunia VIIR save"
 markers = ["/Party/Credits"]
-subtitle = '''savelist0000_game.bin (one file per slot) from Steam\userdata\<account>\774511\remote. Credits, and each character's level, experience, HP and SP.'''
+subtitle = "Credits, and each character's level, experience, HP and SP."
+place = 'savelist0000_game.bin (one file per slot) from Steam\userdata\<account>\774511\remote.'
 tiles = [
     ["Credits", "/Party/Credits"],
 ]

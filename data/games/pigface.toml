@@ -2,7 +2,8 @@ name = "PIGFACE"
 tab = "Exit"
 color = "rose"
 markers = ["/_totalMoney", "/_adhesiveAmount", "/_hospitalAmount"]
-subtitle = 'pfSaveData from AppData\LocalLow\titolovesyou\PIGFACE. Money, parts, kills and deaths.'
+subtitle = "Money, parts, kills and deaths."
+place = 'pfSaveData from AppData\LocalLow\titolovesyou\PIGFACE.'
 tiles = [
     ["Money", "/_totalMoney"],
 ]

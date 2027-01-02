@@ -3,7 +3,8 @@ tab = "Party"
 color = "sky"
 kind = "Digital Devil Saga save"
 markers = ["/Party/Macca", "/Items/Ration"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo."
+subtitle = "You can change Macca, the party's HP, MP and stats, items, and ammo."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Macca", "/Party/Macca"],
 ]

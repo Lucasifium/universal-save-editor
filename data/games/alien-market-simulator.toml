@@ -3,7 +3,8 @@ tab = "Shop"
 color = "leaf"
 kind = "Easy Save 3 data"
 markers = ["/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/Cash", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/DayCount"]
-subtitle = '''SaveFile.save from AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator. Money, day, level and experience.'''
+subtitle = "Money, day, level and experience."
+place = 'SaveFile.save from AppData\LocalLow\Silly Sloth Studios\Alien Market Simulator.'
 tiles = [
     ["Money", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/Cash"],
     ["Day", "/b96005c7-7ac4-41b6-8efe-eba6fcfd1c23/value/=?components~10~1__type=GameManager,Assembly-CSharp/components/0/DayCount"],

@@ -3,7 +3,8 @@ tab = "Story"
 color = "copper"
 kind = "The Westerner save"
 markers = ["/Money"]
-subtitle = 'Save<NNNN>Auto.v12. Money, and the state of the story under the names the game uses, in Spanish.'
+subtitle = "Money, and the state of the story under the names the game uses, in Spanish."
+place = "Save<NNNN>Auto.v12."
 tiles = [["Money", "/Money"]]
 
 [[sections]]

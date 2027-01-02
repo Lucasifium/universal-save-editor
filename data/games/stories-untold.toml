@@ -3,7 +3,7 @@ tab = "Progress"
 color = "coral"
 kind = ".NET BinaryFormatter (SavedData)"
 markers = ["/toggleSubtitles"]
-subtitle = '''How many episodes you have finished, and the subtitles.'''
+subtitle = "How many episodes you have finished, and the subtitles."
 
 [[sections]]
 title = "Progress"

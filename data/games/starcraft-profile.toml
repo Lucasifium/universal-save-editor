@@ -3,7 +3,9 @@ tab = "Campaigns"
 color = "blue"
 kind = "StarCraft profile"
 markers = ["/Campaigns"]
-subtitle = '''<player>.spc from <install folder>\Characters. How far you are in the campaigns of StarCraft and Brood War. Pick Every mission to open a whole campaign.'''
+subtitle = "How far you are in the campaigns of StarCraft and Brood War."
+place = '<player>.spc from <install folder>\Characters.'
+note = "Pick Every mission to open a whole campaign."
 tiles = []
 
 [[sections]]

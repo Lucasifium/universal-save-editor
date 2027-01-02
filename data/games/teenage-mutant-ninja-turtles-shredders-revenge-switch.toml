@@ -3,6 +3,7 @@ tab = "Characters"
 color = "leaf"
 kind = "TMNT: Shredder's Revenge save"
 markers = []
+subtitle = "The power level of all seven characters."
 
 [[tables]]
 title = "Characters"

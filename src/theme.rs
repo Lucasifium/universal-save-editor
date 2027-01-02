@@ -715,7 +715,7 @@ pub fn fg(ui: &egui::Ui, c: Color32) -> Color32 {
 /// Draws a ring around the control that has keyboard focus while the keyboard is being used to
 /// move between controls (Tab; a click hides it again). egui's own focus look is a thin edge that
 /// frameless buttons, switches and section rows don't have. Call it once a frame, last.
-pub fn focus_ring(ctx: &egui::Context) {
+pub fn focus_ring(ctx: &egui::Context, pad: bool) {
     let key = egui::Id::new("keyboard_focus_ring");
     let tabbed = ctx.input(|i| i.events.iter().any(|e| matches!(e, egui::Event::Key { key: egui::Key::Tab, pressed: true, .. })));
     let clicked = ctx.input(|i| i.pointer.any_pressed());
@@ -727,7 +727,7 @@ pub fn focus_ring(ctx: &egui::Context) {
         on = false;
     }
     ctx.data_mut(|d| d.insert_temp(key, on));
-    if !on {
+    if !on && !pad {
         return;
     }
     let Some(id) = ctx.memory(|m| m.focused()) else { return };
@@ -737,7 +737,15 @@ pub fn focus_ring(ctx: &egui::Context) {
         return;
     }
     let color = focus_color(Look::of(&ctx.style().visuals));
-    ctx.layer_painter(r.layer_id).rect_stroke(r.interact_rect.expand(2.0), Rounding::ZERO, Stroke::new(2.0_f32, color));
+    let painter = ctx.layer_painter(r.layer_id);
+    if pad {
+        // Seen from further away: thicker, with a line of the background on both sides.
+        let halo = ctx.style().visuals.extreme_bg_color;
+        painter.rect_stroke(r.interact_rect.expand(3.0), Rounding::ZERO, Stroke::new(7.0_f32, halo));
+        painter.rect_stroke(r.interact_rect.expand(3.0), Rounding::ZERO, Stroke::new(4.0_f32, color));
+    } else {
+        painter.rect_stroke(r.interact_rect.expand(2.0), Rounding::ZERO, Stroke::new(2.0_f32, color));
+    }
 }
 
 /// A "window" container for grouping related controls: a panel with a double-line edge.

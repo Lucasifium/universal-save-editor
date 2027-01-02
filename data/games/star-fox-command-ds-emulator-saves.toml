@@ -3,7 +3,8 @@ tab = "Records"
 color = "blue"
 kind = "Star Fox Command save"
 markers = ["/Unlocked", "/Top records"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "The unlocked endings and the top record of every stage."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[tables]]
 title = "Unlocked"

@@ -3,7 +3,8 @@ tab = "Characters"
 color = "coral"
 kind = "The World Ends with You save"
 markers = ["/Yen"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Yen, drop rate and each character's bonuses."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Money"

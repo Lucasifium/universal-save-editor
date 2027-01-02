@@ -3,7 +3,8 @@ tab = "Jak"
 color = "brass"
 kind = "Jak and Daxter save"
 markers = []
-subtitle = "One save slot (bank0.bin and up) of the save folder."
+subtitle = "Precursor Orbs."
+place = "One save slot (bank0.bin and up) of the save folder."
 tiles = [
     ["Precursor Orbs", "/Status/Precursor Orbs"],
 ]

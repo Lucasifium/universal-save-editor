@@ -3,7 +3,8 @@ tab = "Campaign"
 color = "teal"
 kind = "Battlefield V profile"
 markers = ["/War stories"]
-subtitle = '''PROFSAVE from Documents\Battlefield V\settings. The finished chapters of each war story.'''
+subtitle = "The finished chapters of each war story."
+place = 'PROFSAVE from Documents\Battlefield V\settings.'
 tiles = [
 ]
 

@@ -3,6 +3,7 @@ tab = "Turok"
 color = "leaf"
 kind = "Turok: Dinosaur Hunter save"
 markers = ["/Turok/Lives"]
+subtitle = "Lives, life force, ammunition and weapons."
 tiles = [["Lives", "/Turok/Lives"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Farm"
 color = "leaf"
 kind = "XML"
 markers = ["/careerSavegame/@money", "/careerSavegame/@foundHorseshoeCount"]
-subtitle = '''careerSavegame.xml (one folder per slot) from Documents\My Games\FarmingSimulator2013. Money, loan, difficulty and the farm's totals.'''
+subtitle = "Money, loan, difficulty and the farm's totals."
+place = 'careerSavegame.xml (one folder per slot) from Documents\My Games\FarmingSimulator2013.'
 tiles = [
     ["Money", "/careerSavegame/@money"],
     ["Play time (minutes)", "/careerSavegame/@playTime"],

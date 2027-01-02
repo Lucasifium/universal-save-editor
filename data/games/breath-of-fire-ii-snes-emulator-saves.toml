@@ -3,7 +3,8 @@ tab = "Party"
 color = "coral"
 kind = "Breath of Fire II save"
 markers = ["/Info/Slots in use"]
-subtitle = "An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats."
+subtitle = "You can change the money and each character's experience, HP, AP and stats."
+place = "An SNES save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

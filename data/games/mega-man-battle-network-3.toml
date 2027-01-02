@@ -3,6 +3,7 @@ tab = "Status"
 color = "blue"
 kind = "Mega Man Battle Network 3 save"
 markers = []
+subtitle = "HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have."
 
 [[sections]]
 title = "Status"

@@ -3,6 +3,7 @@ tab = "Party"
 color = "violet"
 kind = "Summoner 2 save"
 markers = ["/Party/Gold"]
+subtitle = "The gold of the party."
 tiles = [
     ["Gold", "/Party/Gold"],
 ]

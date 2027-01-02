@@ -3,7 +3,8 @@ tab = "Currencies"
 color = "coral"
 kind = "Diablo III (console) save"
 markers = ["/Currencies/Gold"]
-subtitle = '''account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own.'''
+subtitle = "Normal, Hardcore and seasonal heroes share their currencies in groups of their own."
+place = "account.dat from a save copied off the console."
 
 [[tables]]
 title = "Currencies"

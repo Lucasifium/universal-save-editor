@@ -3,7 +3,8 @@ tab = "Squad"
 color = "brass"
 kind = "Fallout Tactics save"
 markers = ["/Squad"]
-subtitle = '''Campaign saves (.sav). The squad where the game was saved: health, experience, skill points, perks to take, S.P.E.C.I.A.L. and the things each one carries. S.P.E.C.I.A.L. is the soldier's own: the game adds what armor and other effects give, so it can show more.'''
+subtitle = "Health, experience, skill points, perks, attributes, and items."
+place = "Campaign saves (.sav)."
 tiles = [
 ]
 

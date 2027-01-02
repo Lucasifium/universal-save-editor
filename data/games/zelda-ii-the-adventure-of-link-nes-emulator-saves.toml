@@ -3,7 +3,8 @@ tab = "Link"
 color = "leaf"
 kind = "Zelda II save"
 markers = ["/Info/Slots in use"]
-subtitle = "An NES save from an emulator or a cartridge. You can change levels, containers, spells, items, and sword techniques."
+subtitle = "You can change levels, containers, spells, items, and sword techniques."
+place = "An NES save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

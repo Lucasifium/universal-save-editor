@@ -3,7 +3,8 @@ tab = "Dynasty"
 color = "teal"
 kind = "Tropico 5 dynasty"
 markers = ["/Swiss bank account"]
-subtitle = '''The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\Roaming. It holds your dynasty and its Swiss bank account.'''
+subtitle = "It holds your dynasty and its Swiss bank account."
+place = 'The .dyn.sav file next to a save, from the Tropico 5 folder in AppData\Roaming.'
 plain = ["/Year"]
 tiles = [
     ["Swiss bank account", "/Swiss bank account"],

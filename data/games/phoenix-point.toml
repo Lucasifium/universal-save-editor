@@ -3,7 +3,9 @@ tab = "Soldiers"
 color = "coral"
 kind = "Phoenix Point save"
 markers = ["/Resources/Food"]
-subtitle = '''Geoscape_*.zsav from %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point. Saves made during a mission do not open here.'''
+subtitle = "Food, materials, faction reputation, experience, skill points, attributes, health, and stamina."
+place = 'Geoscape_*.zsav from %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point.'
+note = "Saves made during a mission do not open here."
 
 [[sections]]
 title = "Resources"

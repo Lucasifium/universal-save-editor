@@ -3,6 +3,7 @@ tab = "Party"
 color = "violet"
 kind = "Xenosaga Episode III save"
 markers = ["/Party/Gold"]
+subtitle = "Money, every character's level and stats."
 
 [[sections]]
 title = "Party"

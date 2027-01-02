@@ -3,7 +3,8 @@ tab = "General"
 color = "coral"
 kind = "Custom Robo Arena save"
 markers = []
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money and stars."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

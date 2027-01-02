@@ -3,7 +3,8 @@ tab = "Turnip Boy"
 color = "leaf"
 kind = ".NET BinaryFormatter (DataContainer)"
 markers = ["/version", "/ints/0/name", "/bools/0/name", "/strings/0/name", "/floats/0/name"]
-subtitle = '''save.tnp from the game's save data. Hearts and dungeon keys.'''
+subtitle = "Hearts and dungeon keys."
+place = "save.tnp from the game's save data."
 tiles = [
     ["Hearts", "/ints/=?name=inventory_hearts/value"],
     ["Dungeon keys", "/ints/=?name=inventory_keys/value"],

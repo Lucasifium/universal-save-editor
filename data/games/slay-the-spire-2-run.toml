@@ -2,7 +2,8 @@ name = "Slay the Spire 2 run"
 tab = "Run"
 color = "brass"
 markers = ["/players/0/deck", "/players/0/relics", "/players/0/max_potion_slot_count"]
-subtitle = "current_run.save from the game's profile folder: the run you can continue. Gold, HP, your deck, relics and potions."
+subtitle = "Gold, HP, your deck, relics and potions."
+place = "current_run.save from the game's profile folder: the run you can continue."
 tiles = [
     ["Gold", "/players/0/gold"],
     ["HP", "/players/0/current_hp"],

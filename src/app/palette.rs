@@ -84,6 +84,7 @@ pub(super) enum Cmd {
     XboxSteam,
     Reveal,
     Shortcuts,
+    Controller,
     SupportedGames,
     Website,
     Report,
@@ -141,6 +142,7 @@ const COMMANDS: &[Cmd] = &[
     Cmd::XboxSteam,
     Cmd::Reveal,
     Cmd::Shortcuts,
+    Cmd::Controller,
     Cmd::SupportedGames,
     Cmd::Website,
     Cmd::Report,
@@ -212,6 +214,7 @@ impl Cmd {
                 }
             }
             Cmd::Shortcuts => tx("Keyboard shortcuts"),
+            Cmd::Controller => tx("Game controller"),
             Cmd::SupportedGames => {
                 if WEB || cfg!(target_os = "android") {
                     tx("Supported games (website)")
@@ -273,6 +276,12 @@ impl Cmd {
         let desktop = !WEB;
         Some(match self {
             Cmd::Open | Cmd::Preferences | Cmd::PresetOpen | Cmd::Shortcuts | Cmd::SupportedGames | Cmd::Website | Cmd::Report | Cmd::RequestGame | Cmd::Questions | Cmd::Licences | Cmd::About => true,
+            Cmd::Controller => {
+                if !super::HAS_PAD {
+                    return None;
+                }
+                true
+            }
             Cmd::ShowAdvanced | Cmd::ShowRawKeys | Cmd::ChangesPanel | Cmd::ReviewBeforeSave | Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem | Cmd::Colors => true,
             Cmd::OpenInPlace => {
                 #[cfg(target_arch = "wasm32")]
@@ -311,7 +320,7 @@ impl Cmd {
         Some(match self {
             Cmd::ShowAdvanced => s.show_advanced,
             Cmd::ShowRawKeys => s.show_raw_keys,
-            Cmd::ChangesPanel => app.show_changes,
+            Cmd::ChangesPanel => app.changes_shown(),
             Cmd::ReviewBeforeSave => s.confirm_save,
             Cmd::ThemeDark => s.theme() == theme::Choice::Dark,
             Cmd::ThemeLight => s.theme() == theme::Choice::Light,
@@ -739,7 +748,7 @@ impl App {
     pub(super) fn shot_command(&mut self, ctx: &egui::Context) {
         use std::sync::atomic::{AtomicBool, Ordering};
         static DONE: AtomicBool = AtomicBool::new(false);
-        if std::env::var_os("SAVE_EDITOR_SHOT").is_none() || ctx.input(|i| i.time) < 1.5 || DONE.swap(true, Ordering::SeqCst) {
+        if std::env::var_os("SAVE_EDITOR_SHOT").is_none() || ctx.input(|i| i.time) < 1.5 || self.loading.is_some() || DONE.swap(true, Ordering::SeqCst) {
             return;
         }
         if let Ok(name) = std::env::var("SAVE_EDITOR_SHOT_CMD") {
@@ -792,7 +801,7 @@ impl App {
                 self.settings.show_raw_keys = !self.settings.show_raw_keys;
                 self.settings.save();
             }
-            Cmd::ChangesPanel => self.show_changes = !self.show_changes,
+            Cmd::ChangesPanel => self.set_changes_shown(!self.changes_shown()),
             Cmd::ShowNote => {
                 let key = Settings::note_key(&self.doc_note);
                 self.settings.hidden_notes.retain(|k| *k != key);
@@ -841,6 +850,7 @@ impl App {
                 }
             }
             Cmd::Shortcuts => self.help = Some(help::Window::Shortcuts),
+            Cmd::Controller => self.help = Some(help::Window::Controller),
             Cmd::SupportedGames => {
                 if WEB || cfg!(target_os = "android") {
                     help::open_url(ctx, help::SITE);

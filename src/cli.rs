@@ -14,6 +14,8 @@
 //! UniversalSaveEditor restore <save> <n>                      put copy <n> back
 //! UniversalSaveEditor presets [--json]                        the presets that can be applied
 //! UniversalSaveEditor apply   <save> <preset> [--dry-run]     make a preset's changes
+//! UniversalSaveEditor export-names <save> <file> [--game n]   share the hex view's names
+//! UniversalSaveEditor import-names <save> <file> [--dry-run]  add names from such a file
 //! ```
 //!
 //! Writing is as careful as the window: the new file must decode to exactly what was asked
@@ -44,7 +46,7 @@ macro_rules! eprintln {
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};
 
-const COMMANDS: [&str; 16] = ["info", "list", "get", "set", "decode", "encode", "checksum", "steamid", "patch", "games", "backup", "backups", "restore", "presets", "apply", "help"];
+const COMMANDS: [&str; 18] = ["info", "list", "get", "set", "decode", "encode", "checksum", "steamid", "patch", "games", "backup", "backups", "restore", "presets", "apply", "export-names", "import-names", "help"];
 
 /// Runs a command if `args` (without the program name) start with one; `None` means "open the
 /// window", with the first argument as a file to open.
@@ -83,12 +85,14 @@ struct Args {
     big_endian: Option<bool>,
     /// --name: what to call a backup kept with `backup`.
     name: Option<String>,
+    /// --game: the game's name for `export-names`.
+    game: Option<String>,
     /// --dry-run: show what `apply` would change and write nothing.
     dry_run: bool,
 }
 
 fn parse(args: &[String]) -> Result<Args, String> {
-    let mut a = Args { pos: vec![], json: false, out: None, password: None, entry: None, no_backup: false, big_endian: None, name: None, dry_run: false };
+    let mut a = Args { pos: vec![], json: false, out: None, password: None, entry: None, no_backup: false, big_endian: None, name: None, game: None, dry_run: false };
     let mut it = args.iter();
     while let Some(x) = it.next() {
         match x.as_str() {
@@ -96,6 +100,7 @@ fn parse(args: &[String]) -> Result<Args, String> {
             "--no-backup" => a.no_backup = true,
             "--dry-run" => a.dry_run = true,
             "--name" => a.name = Some(it.next().ok_or("usage: --name needs a name for the backup")?.clone()),
+            "--game" => a.game = Some(it.next().ok_or("usage: --game needs the game's name")?.clone()),
             "--be" => a.big_endian = Some(true),
             "--le" => a.big_endian = Some(false),
             "-o" | "--out" => a.out = Some(PathBuf::from(it.next().ok_or("usage: -o needs a file")?)),
@@ -126,7 +131,9 @@ fn help() {
          UniversalSaveEditor backups <save> [--json]        the kept copies, newest first, numbered\n  \
          UniversalSaveEditor restore <save> <n>             put copy <n> back (the save as it is now is backed up first)\n  \
          UniversalSaveEditor presets [--json]               the presets you can apply: your own and the ready-made ones\n  \
-         UniversalSaveEditor apply   <save> <preset> [--dry-run] [-o <out>]  make a preset's changes (a name or a .json file)\n\n\
+         UniversalSaveEditor apply   <save> <preset> [--dry-run] [-o <out>]  make a preset's changes (a name or a .json file)\n  \
+         UniversalSaveEditor export-names <save> <file> [--game <name>]  write the names given in the hex view to a file\n  \
+         UniversalSaveEditor import-names <save> <file> [--dry-run]      add the names from such a file; the save isn't changed\n\n\
          Options: --password <p> (encrypted saves), --entry <name> (one save in an archive or\n\
          memory card, as listed by info), --json (machine-readable output).\n\
          Pointers are JSON pointers as shown by `list` (for example /money or /party/0/hp).\n\
@@ -638,9 +645,108 @@ fn go(cmd: &str, args: &[String]) -> Result<(), String> {
             }
             write(&path, a.out.as_deref(), &bytes, a.no_backup)?;
         }
+        "export-names" => {
+            let (Some(f), Some(dest)) = (a.pos.first(), a.pos.get(1)) else { return Err("usage: export-names <save> <file> [--game <name>]".into()) };
+            let Named { path, names, .. } = named(f, &a, &crate::hexnames::Store::load())?;
+            if names.is_empty() {
+                return Err(format!("{f}: no values have been named yet (name them in the window's hex view)"));
+            }
+            let game = match &a.game {
+                Some(g) => g.clone(),
+                None => crate::game_match::by_path(&path).map(|g| g.name.to_string()).unwrap_or_default(),
+            };
+            if Path::new(dest).exists() {
+                return Err(format!("{dest} already exists"));
+            }
+            crate::backups::write_verified(Path::new(dest), crate::namefile::write(&game, &names).as_bytes(), false).map_err(|e| format!("{dest}: {e}"))?;
+            println!("exported {} name{} to {dest}", names.len(), if names.len() == 1 { "" } else { "s" });
+        }
+        "import-names" => {
+            let (Some(f), Some(src)) = (a.pos.first(), a.pos.get(1)) else { return Err("usage: import-names <save> <file> [--dry-run]".into()) };
+            let size = std::fs::metadata(src).map_err(|e| format!("{src}: {e}"))?.len();
+            if size > crate::namefile::MAX_BYTES {
+                return Err(format!("{src}: the file is larger than 1 MB"));
+            }
+            let text = std::fs::read_to_string(src).map_err(|e| format!("{src}: {e}"))?;
+            let mut read = crate::namefile::read(&text).map_err(|e| format!("{src}: {e}"))?;
+            let mut store = crate::hexnames::Store::load();
+            let Named { path, len, mut names, share } = named(f, &a, &store)?;
+            let outside = crate::namefile::keep_inside(&mut read.names, len);
+            for (at, l) in &read.names {
+                println!("0x{at:X}  {}  {}", l.ty.name(), l.name);
+            }
+            if outside > 0 {
+                eprintln!("{outside} left out, past the end of this file");
+            }
+            if read.bad > 0 {
+                eprintln!("{} left out, couldn't be read", read.bad);
+            }
+            let n = read.names.len();
+            let s = if n == 1 { "" } else { "s" };
+            if a.dry_run {
+                println!("dry run: {n} name{s} would be added, nothing was written");
+            } else if n == 0 {
+                return Err(format!("{src}: none of its names fit inside {f}"));
+            } else {
+                names.extend(read.names);
+                let mut beside = path.as_os_str().to_owned();
+                beside.push(".labels.json");
+                let list = json!({ "labels": crate::hexnames::write_list(&names) });
+                crate::backups::write_verified(Path::new(&beside), serde_json::to_string_pretty(&list).unwrap_or_default().as_bytes(), true).map_err(|e| format!("{}: {e}", beside.to_string_lossy()))?;
+                if share {
+                    store.keep(&path, len, &names).map_err(|e| format!("hexnames.json: {e}"))?;
+                }
+                println!("added {n} name{s}; {f} itself was not changed");
+            }
+        }
         _ => return Err(format!("usage: unknown command {cmd}")),
     }
     Ok(())
+}
+
+/// A save shown as bytes with the names the window would show for it.
+struct Named {
+    path: PathBuf,
+    len: usize,
+    names: std::collections::BTreeMap<usize, crate::hex_view::OffsetLabel>,
+    /// Whether these may replace the names kept for the game's other saves. Not when the save
+    /// has none of its own and the kept ones belong to a save of another size.
+    share: bool,
+}
+
+/// As in the window: the names beside the save, or else those of another save of the game when
+/// both are the same size. A names file beside the save that can't be read is an error, so it
+/// is never written over.
+fn named(f: &str, a: &Args, store: &crate::hexnames::Store) -> Result<Named, String> {
+    let (path, _, d) = open(f, a)?;
+    let Content::Binary(b) = &d.content else { return Err(format!("{f}: this save's values already have names; there are none to add")) };
+    let len = b.len();
+    let mut beside = path.as_os_str().to_owned();
+    beside.push(".labels.json");
+    let bad = |e: &dyn std::fmt::Display| format!("{}: {e}", beside.to_string_lossy());
+    let own = match std::fs::read_to_string(&beside) {
+        Ok(t) => {
+            let v: Value = serde_json::from_str(&t).map_err(|e| bad(&e))?;
+            if !v["labels"].is_array() {
+                return Err(bad(&"it has no list of names"));
+            }
+            crate::hexnames::read_list(&v["labels"])
+        }
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => Default::default(),
+        Err(e) => return Err(bad(&e)),
+    };
+    if !own.is_empty() {
+        return Ok(Named { path, len, names: own, share: true });
+    }
+    let (names, share) = match store.of(&path) {
+        Some(mut kept) if kept.size == len => {
+            crate::namefile::keep_inside(&mut kept.labels, len);
+            (kept.labels, true)
+        }
+        Some(_) => (Default::default(), false),
+        None => (Default::default(), true),
+    };
+    Ok(Named { path, len, names, share })
 }
 
 /// Packs the edited data, checks the new file reads back exactly as intended and only then writes it.
@@ -954,6 +1060,35 @@ mod tests {
         assert_eq!(run(&args(&["restore", &p, "99"])), Some(2));
         assert_eq!(run(&args(&["backup", &s.0.join("none.json").to_string_lossy()])), Some(1));
         assert_eq!(gold(&save), 10);
+    }
+
+    #[test]
+    fn names_go_out_and_in_without_touching_the_save() {
+        let dir = std::env::temp_dir().join(format!("use-cli-names-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let (save, other, file) = (dir.join("slot.sav"), dir.join("other.sav"), dir.join("names.json"));
+        let bytes: Vec<u8> = (0..64u32).map(|i| (i * 37 + 11) as u8).collect();
+        std::fs::write(&save, &bytes).unwrap();
+        std::fs::write(&other, &bytes[..32]).unwrap();
+        let s = |p: &Path| p.to_string_lossy().to_string();
+        std::fs::write(dir.join("slot.sav.labels.json"), r#"{"labels":[{"offset":4,"name":"Gold","type":"u32"},{"offset":40,"name":"Ammo","type":"u16","note":"spare"}]}"#).unwrap();
+        assert_eq!(run(&args(&["export-names", &s(&save), &s(&file), "--game", "Some Game"])), Some(0));
+        let text = std::fs::read_to_string(&file).unwrap();
+        assert!(text.contains("Some Game") && text.contains("spare") && !text.contains("slot.sav"), "{text}");
+        assert_eq!(run(&args(&["export-names", &s(&save), &s(&file)])), Some(1), "never overwrites");
+        assert_eq!(run(&args(&["import-names", &s(&other), &s(&file), "--dry-run"])), Some(0));
+        assert!(!dir.join("other.sav.labels.json").exists());
+        assert_eq!(run(&args(&["import-names", &s(&other), &s(&file)])), Some(0));
+        let kept = std::fs::read_to_string(dir.join("other.sav.labels.json")).unwrap();
+        assert!(kept.contains("Gold") && !kept.contains("Ammo"), "{kept}");
+        assert_eq!(std::fs::read(&other).unwrap(), &bytes[..32]);
+        // A damaged names file beside the save is reported and left as it is.
+        std::fs::write(dir.join("other.sav.labels.json"), "{typo").unwrap();
+        assert_eq!(run(&args(&["import-names", &s(&other), &s(&file)])), Some(1));
+        assert_eq!(std::fs::read_to_string(dir.join("other.sav.labels.json")).unwrap(), "{typo");
+        std::fs::write(&file, "junk").unwrap();
+        assert_eq!(run(&args(&["import-names", &s(&other), &s(&file)])), Some(1));
+        let _ = std::fs::remove_dir_all(dir);
     }
 
     #[test]

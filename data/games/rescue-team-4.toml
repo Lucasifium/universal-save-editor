@@ -2,7 +2,8 @@ name = "Rescue Team 4"
 tab = "Levels"
 color = "copper"
 markers = ["/achieves", "/levels/000", "/max_level", "/show_train"]
-subtitle = '''middle.dat from %APPDATA%\AlawarEntertainment\rionix\RescueTeam4\profile\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives.'''
+subtitle = "Your score, and the stars, best score and best time of every level."
+place = 'middle.dat from %APPDATA%\AlawarEntertainment\rionix\RescueTeam4\profile\plr000.'
 tiles = [
     ["Score", "/score"],
 ]

@@ -3,7 +3,8 @@ tab = "Campaign"
 color = "coral"
 kind = "Unreal Engine save (CampaignSaveGame_C)"
 markers = ["/Research Points", "/Completed Researches"]
-subtitle = '''story.sav from %LOCALAPPDATA%\Override\Saved\SaveGames. Research points and the rank of each finished research.'''
+subtitle = "Research points and the rank of each finished research."
+place = 'story.sav from %LOCALAPPDATA%\Override\Saved\SaveGames.'
 tiles = [
     ["Research points", "/Research Points"],
     ["Day", "/Current Day"],

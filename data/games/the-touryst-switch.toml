@@ -3,6 +3,7 @@ tab = "Player"
 color = "sky"
 kind = "The Touryst save"
 markers = []
+subtitle = "Coins and tokens."
 
 [[sections]]
 title = "Player"

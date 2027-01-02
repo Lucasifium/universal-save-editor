@@ -3,7 +3,8 @@ tab = "Warriors"
 color = "jade"
 kind = "Hyrule Warriors: Definitive Edition save"
 markers = []
-subtitle = "zmha.bin from the game's save folder. Rupees, characters and materials."
+subtitle = "Rupees, characters and materials."
+place = "zmha.bin from the game's save folder."
 tiles = [
     ["Rupees", "/Player/Rupees"],
 ]

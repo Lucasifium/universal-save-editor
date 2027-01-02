@@ -3,7 +3,8 @@ tab = "Jak"
 color = "violet"
 kind = "Jak II save"
 markers = []
-subtitle = "One save slot (bank0.bin and up) of the save folder."
+subtitle = "Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns."
+place = "One save slot (bank0.bin and up) of the save folder."
 tiles = [
     ["Precursor Orbs", "/Status/Precursor Orbs"],
     ["Skull Gems", "/Status/Skull Gems"],

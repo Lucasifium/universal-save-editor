@@ -3,7 +3,8 @@ tab = "Characters"
 color = "sky"
 kind = "Shin Megami Tensei: Devil Survivor save"
 markers = []
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money, and the level and stats of every character and demon."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

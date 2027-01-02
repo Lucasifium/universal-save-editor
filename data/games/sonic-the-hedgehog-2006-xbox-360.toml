@@ -3,6 +3,7 @@ tab = "Stories"
 color = "blue"
 kind = "Sonic the Hedgehog 2006 save"
 markers = ["/Stories/Sonic's story/Lives"]
+subtitle = "The lives and rings of each story, every upgrade, and the stories and extras unlocked."
 tiles = [
     ["Gold rings", "/Stories/Sonic's story/Rings"],
     ["Lives", "/Stories/Sonic's story/Lives"],

@@ -3,7 +3,8 @@ tab = "Progress"
 color = "brass"
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/CurrentLevelIndex", "/SteamboatInformation", "/KitchenInformation"]
-subtitle = '''slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames. The level you are on and the phones found.'''
+subtitle = "The level you are on and the phones found."
+place = 'slot1.sav from %LOCALAPPDATA%\BadCheese\Saved\SaveGames.'
 tiles = [["Level", "/CurrentLevelIndex"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Officers"
 color = "coral"
 kind = "Dynasty Warriors 4: Xtreme Legends save"
 markers = ["/Officers/Zhao Yun/Life", "/Gold/Gold"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold and bodyguard points."
+subtitle = "You can change every officer's stats and points, weapon experience, items, gold and bodyguard points."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Gold", "/Gold/Gold"],
 ]

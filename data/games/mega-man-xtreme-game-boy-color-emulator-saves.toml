@@ -3,7 +3,8 @@ tab = "X"
 color = "blue"
 kind = "Mega Man Xtreme save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks."
+subtitle = "You can change health, weapons with their energy, and Sub Tanks."
+place = "A Game Boy Color save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

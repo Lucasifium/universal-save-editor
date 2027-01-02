@@ -3,7 +3,8 @@ tab = "Career"
 color = "coral"
 kind = "Road Rash save"
 markers = ["/Career/Bike", "/Career/Cash"]
-subtitle = "<name>.RRS. Cash, level, rider and bike."
+subtitle = "Cash, level, rider and bike."
+place = "<name>.RRS."
 tiles = [
     ["Cash", "/Career/Cash"],
 ]

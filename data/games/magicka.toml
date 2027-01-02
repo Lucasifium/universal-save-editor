@@ -3,7 +3,8 @@ tab = "Magicks"
 color = "rose"
 kind = "Magicka campaign"
 markers = ["/Magicks"]
-subtitle = '''campaign.sav from <install folder>\SaveData. Which Magicks each player has learned.'''
+subtitle = "Which Magicks each player has learned."
+place = 'campaign.sav from <install folder>\SaveData.'
 tiles = []
 
 [[tables]]

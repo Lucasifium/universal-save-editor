@@ -3,6 +3,7 @@ tab = "Game"
 color = "violet"
 kind = "Curse of the Catacombs save"
 markers = ["/Game/Bolts", "/Keys"]
+subtitle = "Health, bolts, nukes, potions and keys."
 
 [[sections]]
 title = "Game"

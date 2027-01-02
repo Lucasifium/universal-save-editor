@@ -3,7 +3,8 @@ tab = "Journal"
 color = "copper"
 kind = "Spelunky save"
 markers = ["/Characters", "/Journal"]
-subtitle = '''spelunky_save.sav in the Data folder of the game. The Tunnel Man opens one shortcut for every two deliveries.'''
+subtitle = "The Tunnel Man opens one shortcut for every two deliveries."
+place = "spelunky_save.sav in the Data folder of the game."
 tiles = [
     ["Plays", "/Totals/Plays"],
     ["Deaths", "/Totals/Deaths"],

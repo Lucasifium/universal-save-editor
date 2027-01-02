@@ -2,7 +2,8 @@ name = "PC Store Together"
 tab = "Store"
 color = "sky"
 markers = ["/payload/storeName", "/payload/cash", "/payload/serviceSkillMask"]
-subtitle = "shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day."
+subtitle = "Cash (kept in cents), the shop's score and the day."
+place = "shop-1.json and up from the game's StoreCareers folder."
 tiles = [["Cash (cents)", "/payload/cash"]]
 
 [[sections]]

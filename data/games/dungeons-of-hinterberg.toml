@@ -2,7 +2,8 @@ name = "Dungeons of Hinterberg"
 tab = "Inventory"
 color = "jade"
 markers = ["/Value/data/hinterbucks", "/Value/data/itemDatabase"]
-subtitle = "The Inventory.hb file from the save folder. Your Hinterbucks."
+subtitle = "Your Hinterbucks."
+place = "The Inventory.hb file from the save folder."
 tiles = [
     ["Money", "/Value/data/hinterbucks"],
 ]

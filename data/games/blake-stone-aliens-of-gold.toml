@@ -3,6 +3,7 @@ tab = "Player"
 color = "blue"
 kind = "Blake Stone: Aliens of Gold save"
 markers = ["/Player/Health", "/Weapons"]
+subtitle = "Lives, health, ammo and weapons."
 tiles = [
     ["Health", "/Player/Health"],
     ["Ammo", "/Player/Ammo"],

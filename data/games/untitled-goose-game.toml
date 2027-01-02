@@ -3,7 +3,8 @@ tab = "To-do list"
 color = "copper"
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/entries/0/key", "/entries/0/intValue", "/entries/0/boolValue"]
-subtitle = '''savegame0.save from %USERPROFILE%\AppData\LocalLow\House House\Untitled Goose Game. Every task on the to-do list and the gates that are open.'''
+subtitle = "Every task on the to-do list and the gates that are open."
+place = 'savegame0.save from %USERPROFILE%\AppData\LocalLow\House House\Untitled Goose Game.'
 
 [[sections]]
 title = "Gates"

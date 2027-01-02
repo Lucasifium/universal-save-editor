@@ -77,6 +77,10 @@ impl App {
                         .on_hover_text(tr("Save then writes back to the file you pick, once you allow it in the browser, instead of downloading it. The file as it was is kept in this browser first. The browser refuses some system folders this way; use Open\u{2026} for those."))
                         .clicked();
                 }
+                if self.update_line_shown() {
+                    ui.add_space(10.0);
+                    self.update_line(ui);
+                }
                 ui.add_space(18.0);
 
                 let w = ui.available_width().min(680.0);

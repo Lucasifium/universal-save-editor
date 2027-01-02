@@ -2,7 +2,8 @@ name = "Minit"
 tab = "Slots"
 kind = "JSON"
 markers = ["/vict_runs_mary", "/gamedataslots/0/slot0/hpups/0"]
-subtitle = '''minit_v1.sav from %LOCALAPPDATA%\minitGMS2\minitSaves. Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode.'''
+subtitle = "Coins, extra hearts, tentacles, runs and new game plus of all three slots, and Mary's mode."
+place = 'minit_v1.sav from %LOCALAPPDATA%\minitGMS2\minitSaves.'
 tiles = [
     ["Coins", "/gamedataslots/0/slot0/coins/0"],
     ["Extra hearts", "/gamedataslots/0/slot0/hpups/0"],

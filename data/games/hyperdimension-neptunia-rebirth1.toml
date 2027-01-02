@@ -3,7 +3,8 @@ tab = "Party"
 color = "violet"
 kind = "Hyperdimension Neptunia Re;Birth1 save"
 markers = ["/Party/Credits"]
-subtitle = '''dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP.'''
+subtitle = "Credits, and each party member's level, experience, HP and SP."
+place = 'dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it.'
 
 [[sections]]
 title = "Party"

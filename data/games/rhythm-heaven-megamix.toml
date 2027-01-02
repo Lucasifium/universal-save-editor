@@ -3,7 +3,8 @@ tab = "Items"
 color = "rose"
 kind = "Rhythm Heaven Megamix save"
 markers = ["/General/Flow Balls"]
-subtitle = "savedataArc.txt. Coins, Flow Balls and onions."
+subtitle = "Coins, Flow Balls and onions."
+place = "savedataArc.txt."
 tiles = [
     ["Coins", "/General/Coins"],
     ["Flow Balls", "/General/Flow Balls"],

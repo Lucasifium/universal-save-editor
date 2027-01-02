@@ -4,7 +4,7 @@ use super::*;
 
 pub fn palworld(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(70, 170, 210);
-    hero(ui, accent, "Palworld", "Player", |ui| {
+    hero(ui, accent, "Palworld", "", |ui| {
         cx.tile(ui, "Technology points", "/SaveData/TechnologyPoint", accent);
         cx.tile(ui, "Ancient technology points", "/SaveData/bossTechnologyPoint", accent);
         cx.tile(ui, "Lifmunk effigies", effigies(cx.root), accent);

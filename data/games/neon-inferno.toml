@@ -3,7 +3,8 @@ tab = "Save slots"
 color = "rose"
 kind = ".NET BinaryFormatter (SavefileSet)"
 markers = ["/Data", "/SavedClearID"]
-subtitle = '''SavefileSet_0.dat from the save_steam folder. The money of each saved game.'''
+subtitle = "The money of each saved game."
+place = "SavefileSet_0.dat from the save_steam folder."
 tiles = [
 ]
 

@@ -3,7 +3,9 @@ tab = "Party"
 color = "blue"
 kind = "Torment: Tides of Numenera save"
 markers = ["/Party"]
-subtitle = '''<save name>.ttn from %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed.'''
+subtitle = "Money, tier, experience, stat pools, healing items, and supplies."
+place = '<save name>.ttn from %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves.'
+note = "The base value of a pool is its full size before bonuses from gear and effects."
 tiles = [
     ["Shins", "/Shins"],
 ]

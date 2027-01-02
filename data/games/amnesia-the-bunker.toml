@@ -3,7 +3,8 @@ tab = "Henri"
 color = "coral"
 kind = "Amnesia: The Bunker save"
 markers = []
-subtitle = '''*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>. Health, generator fuel, and the amount of everything in your bag, ammunition included.'''
+subtitle = "Health, generator fuel, and the amount of everything in your bag, ammunition included."
+place = '*.sav from Documents\My Games\Amnesia The Bunker\Main\<user>.'
 tiles = [["Health", "/Player/Health"], ["Generator fuel", "/Player/Generator fuel"]]
 
 [[sections]]

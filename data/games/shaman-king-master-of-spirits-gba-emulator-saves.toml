@@ -3,7 +3,8 @@ tab = "Character"
 color = "leaf"
 kind = "Shaman King: Master of Spirits save"
 markers = ["/Yen", "/Leaves"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Money, HP, MP, attack, defense and items."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Stats"

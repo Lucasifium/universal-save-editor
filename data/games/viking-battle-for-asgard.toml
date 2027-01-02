@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Viking: Battle for Asgard save"
 markers = ["/Gold"]
-subtitle = '''Autosave from Documents\My Games\Viking\Saved Games. The gold you carry.'''
+subtitle = "The gold you carry."
+place = 'Autosave from Documents\My Games\Viking\Saved Games.'
 tiles = [["Gold", "/Gold"]]
 
 [[sections]]

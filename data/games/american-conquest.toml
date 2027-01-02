@@ -3,7 +3,8 @@ tab = "Campaigns"
 color = "copper"
 kind = "American Conquest profile"
 markers = ["/Campaigns"]
-subtitle = '''<player>.txt from <install folder>\Players. Which campaign missions are open.'''
+subtitle = "Which campaign missions are open."
+place = '<player>.txt from <install folder>\Players.'
 tiles = []
 
 [[tables]]

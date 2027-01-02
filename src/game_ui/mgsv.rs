@@ -29,7 +29,7 @@ fn grid(ui: &mut Ui, cx: &mut GameCtx, group: &str, id: &str) {
 }
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
-    hero(ui, ACCENT, "Mother Base commander", "Metal Gear Solid V save", |ui| {
+    hero(ui, ACCENT, "Metal Gear Solid V", "", |ui| {
         cx.tile(ui, "GMP", "/Player/GMP", ACCENT);
         cx.tile(ui, "Heroism", "/Player/Heroism", ACCENT);
         cx.tile(ui, "Demon points", "/Player/Demon points", ACCENT);

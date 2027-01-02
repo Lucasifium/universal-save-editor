@@ -2,7 +2,8 @@ name = "Killing Time: Resurrected"
 tab = "Player"
 color = "copper"
 markers = ["/player/maxammo", "/player/bodyparts", "/thinkers"]
-subtitle = "The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition."
+subtitle = "Health and ammunition."
+place = "The .json.gz files in the ktsav folders of the game's saves folder."
 tiles = [
     ["Health", "/player/health"],
 ]

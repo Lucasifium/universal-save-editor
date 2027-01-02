@@ -3,7 +3,8 @@ tab = "Aya"
 color = "blue"
 kind = "Parasite Eve II save"
 markers = ["/Slot 1/Aya"]
-subtitle = "A PlayStation save, on a memory card or as a single file."
+subtitle = "Aya's EXP, BP and parasite energy levels, and the ammo she carries."
+place = "A PlayStation save, on a memory card or as a single file."
 
 [[sections]]
 title = "Aya"

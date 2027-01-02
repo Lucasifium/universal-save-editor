@@ -3,7 +3,8 @@ tab = "Hunter"
 color = "jade"
 kind = ".NET BinaryFormatter (PlayerPrefsSaveData)"
 markers = ["/strings/PlayerMoney", "/strings/PlayerSafeRuneStones"]
-subtitle = '''SaveData.gms from the game's save data. Money, runes, camp level and trap levels.'''
+subtitle = "Money, runes, camp level and trap levels."
+place = "SaveData.gms from the game's save data."
 tiles = [
     ["Money", "/strings/PlayerMoney"],
     ["Runes carried", "/strings/PlayerCurrentRuneStones"],

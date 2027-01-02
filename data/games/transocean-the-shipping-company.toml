@@ -3,7 +3,8 @@ tab = "Company"
 color = "blue"
 kind = "TransOcean save"
 markers = ["/Finances/credits", "/Company/reputation"]
-subtitle = '''<name>.sav from Documents\TransOcean\Savegames. The company's money and reputation, and every ship's fuel and condition.'''
+subtitle = "The company's money and reputation, and every ship's fuel and condition."
+place = '<name>.sav from Documents\TransOcean\Savegames.'
 tiles = [
     ["Money", "/Finances/credits"],
     ["Reputation", "/Company/reputation"],

@@ -3,7 +3,9 @@ tab = "Party"
 color = "sky"
 kind = "Ultima IV save"
 markers = ["/Party/Gold", "/Reagents/Nightshade"]
-subtitle = '''PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up). Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions. A virtue at 0 means you have become an Avatar in it.'''
+subtitle = "Gold, food, virtues, runes, stones, quest items, reagents, spells and your companions."
+place = "PARTY.SAV from the game's folder, or a slot of ScummVM (ultima4.000 and up)."
+note = "A virtue at 0 means you have become an Avatar in it."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Food", "/Party/Food"],

@@ -3,7 +3,8 @@ tab = "Chapters"
 color = "brass"
 kind = "Unreal Engine save (DefaultSaveGame_C)"
 markers = ["/StartedChapters", "/CompetedChapters"]
-subtitle = '''SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away.'''
+subtitle = "The chapters you have started and finished, and the baby's skins."
+place = "SaveGame.sav."
 
 [[lists]]
 title = "Chapters started"

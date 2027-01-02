@@ -3,7 +3,8 @@ tab = "Player"
 color = "leaf"
 kind = "Medal of Honor: Pacific Assault save"
 markers = ["/Ammo"]
-subtitle = '''<level>.sav from save\<profile>. American and Japanese ammo.'''
+subtitle = "American and Japanese ammo."
+place = '<level>.sav from save\<profile>.'
 tiles = [
 ]
 

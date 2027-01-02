@@ -3,7 +3,8 @@ tab = "Player"
 color = "rose"
 kind = "Galerians save"
 markers = ["/Player/AP", "/Drugs/Red"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change HP, AP, power level and the drugs carried."
+subtitle = "You can change HP, AP, power level and the drugs carried."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["HP", "/Player/HP"],
     ["AP", "/Player/AP"],

@@ -3,6 +3,7 @@ tab = "Party"
 color = "violet"
 kind = "The Lost Child save"
 markers = []
+subtitle = "Money, karma, and the level, HP and MP of Hayato and Lua."
 
 [[sections]]
 title = "Party"

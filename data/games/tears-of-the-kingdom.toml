@@ -3,7 +3,9 @@ tab = "Zelda"
 color = "brass"
 kind = "Tears of the Kingdom save"
 markers = ["/Player/Rupees"]
-subtitle = "progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed and upgraded (0 to 4); food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned."
+subtitle = "Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows."
+place = "progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05)."
+note = "Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned."
 tiles = [["Rupees", "/Player/Rupees"], ["Max hearts (4 per heart)", "/Player/Max hearts (4 per heart)"]]
 
 [[sections]]

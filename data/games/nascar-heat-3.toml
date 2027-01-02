@@ -3,7 +3,8 @@ tab = "Career"
 color = "coral"
 kind = "NASCAR Heat 3 save"
 markers = []
-subtitle = '''savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races.'''
+subtitle = "Money, fans, cars and team."
+place = "savedata0_y0.dat holds the career. savedata0_ag.dat holds the wins and races."
 tiles = [
     ["Money", "/Driver/Money"],
     ["Fans", "/Driver/Fans"],

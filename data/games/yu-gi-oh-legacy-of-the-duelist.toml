@@ -3,7 +3,8 @@ tab = "Duelist"
 color = "violet"
 kind = "Yu-Gi-Oh! Legacy of the Duelist save"
 markers = ["/Duelist/Duel points"]
-subtitle = '''savegame.dat of Legacy of the Duelist (Steam\userdata\<account>\601510\remote). Duel points, cards, card packs, avatars, deck recipes, the campaign and the game's statistics. Also opens Link Evolution (1150640).'''
+subtitle = "Duel points, cards, card packs, avatars, deck recipes, the campaign and the game's statistics."
+place = 'savegame.dat of Legacy of the Duelist (Steam\userdata\<account>\601510\remote).'
 tiles = [
     ["Duel points", "/Duelist/Duel points"],
     ["Wins: campaign", "/Statistics/Wins: campaign"],

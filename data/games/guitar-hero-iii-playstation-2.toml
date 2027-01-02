@@ -3,6 +3,7 @@ tab = "Songs"
 color = "copper"
 kind = "Guitar Hero III (PlayStation 2) save"
 markers = []
+subtitle = "The bonus songs you own, with the cash of every band shown."
 
 [[tables]]
 title = "Bonus songs"

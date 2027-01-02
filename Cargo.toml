@@ -106,6 +106,14 @@ rfd = "0.15"
 # The optional "new version available" check: one HTTPS request to GitHub, off by default.
 ureq = { version = "2", default-features = false, features = ["tls"] }
 
+# Game controllers (src/gamepad.rs). Linux has its own reader because gilrs needs the udev
+# headers there, which the cross-compiled builds don't have.
+[target.'cfg(target_os = "linux")'.dependencies]
+evdev = { version = "0.13", default-features = false }
+
+[target.'cfg(any(windows, target_os = "macos"))'.dependencies]
+gilrs = "0.11"
+
 # The Quit entry in the menu bar (src/app/mac_quit.rs). The versions the window code uses.
 [target.'cfg(target_os = "macos")'.dependencies]
 objc2 = "0.5"

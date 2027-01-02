@@ -3,6 +3,7 @@ tab = "Players"
 color = "brass"
 kind = "Heroes of Might and Magic save"
 markers = ["/Players", "/Heroes"]
+subtitle = "The resources of every player, and the experience, skills and armies of every hero."
 
 [[tables]]
 title = "Players"

@@ -3,7 +3,8 @@ tab = "Mario"
 color = "coral"
 kind = "Super Mario World save"
 markers = []
-subtitle = "The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use."
+subtitle = "The exits found and switch palaces of every slot in use."
+place = "The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader."
 
 [[tables]]
 title = "Progress"

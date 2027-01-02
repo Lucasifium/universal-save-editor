@@ -3,7 +3,8 @@ tab = "Party"
 color = "coral"
 kind = "Might and Magic IX save"
 markers = ["/Party/Gold", "/Skills"]
-subtitle = '''A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map). Gold, experience, attributes, skills, spells and items of your four characters.'''
+subtitle = "Gold, experience, attributes, skills, spells and items of your four characters."
+place = "A .HDR file from the game's SaveGames folder (the .MM9 file of the same name holds the map)."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Place", "/Party/Place"],

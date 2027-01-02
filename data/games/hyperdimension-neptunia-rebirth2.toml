@@ -3,7 +3,8 @@ tab = "Party"
 color = "indigo"
 kind = "Hyperdimension Neptunia Re;Birth2 save"
 markers = ["/Party/Credits"]
-subtitle = '''data0000.sav (one file per slot) from Steam\userdata\<account>\351710\remote. Credits, and each character's level, experience, HP and SP.'''
+subtitle = "Credits, and each character's level, experience, HP and SP."
+place = 'data0000.sav (one file per slot) from Steam\userdata\<account>\351710\remote.'
 tiles = [
     ["Credits", "/Party/Credits"],
 ]

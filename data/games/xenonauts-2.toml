@@ -3,7 +3,8 @@ tab = "Organisation"
 color = "sky"
 kind = "Xenonauts 2 save"
 markers = ["/Funds", "/Soldiers"]
-subtitle = '''A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier.'''
+subtitle = "The funds, the operation points, what each region thinks of you and the six stats of every soldier."
+place = 'A user_*.json file from Documents\My Games\Xenonauts 2\Saves.'
 tiles = [["Funds", "/Funds"], ["Operation points", "/Operation points"]]
 
 [[sections]]

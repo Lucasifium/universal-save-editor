@@ -3,7 +3,8 @@ tab = "Garden"
 color = "copper"
 kind = "Unreal Engine save (VoxelComplexController_SaveExample_C)"
 markers = ["/SF_Money", "/SF_LVL_Drill"]
-subtitle = '''MainSave.sav from %LOCALAPPDATA%\DiggingGame\Saved\SaveGames. Money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory.'''
+subtitle = "Money, dynamite, lamps, battery, health and the levels of drill, jetpack, battery and inventory."
+place = 'MainSave.sav from %LOCALAPPDATA%\DiggingGame\Saved\SaveGames.'
 tiles = [
     ["Money", "/SF_Money"],
     ["Dynamite", "/SF_DynamiteAmount"],

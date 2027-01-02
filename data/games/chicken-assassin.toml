@@ -3,7 +3,8 @@ tab = "Mean McCluckin"
 color = "coral"
 kind = "XML"
 markers = ["/UserData/_iUser/soulClicker", "/UserData/_iUser/xpLevel", "/UserData/_iUser/battleUpgrades"]
-subtitle = '''CASaveData.xml from AppData\LocalLow\<developer>\ChickenAssassin. Souls, level, experience, combat stats and the level of every upgrade.'''
+subtitle = "Souls, level, experience, combat stats and the level of every upgrade."
+place = 'CASaveData.xml from AppData\LocalLow\<developer>\ChickenAssassin.'
 tiles = [
     ["Souls", "/UserData/_iUser/souls"],
     ["Level", "/UserData/_iUser/xpLevel"],

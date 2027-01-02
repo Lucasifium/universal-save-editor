@@ -3,7 +3,8 @@ tab = "Café"
 color = "blue"
 kind = "JSON"
 markers = ["/FloatData/=?Key=money/Value", "/IntData/=?Key=totalabilitypoint/Value"]
-subtitle = '''save-data.save from %USERPROFILE%\AppData\LocalLow\<developer>\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins.'''
+subtitle = "Money, tip box, cash registers, café rating, ability points, abilities, needs and coins."
+place = 'save-data.save from %USERPROFILE%\AppData\LocalLow\<developer>\ICS2.'
 tiles = [
     ["Money", "/FloatData/=?Key=money/Value"],
     ["Ability points", "/IntData/=?Key=totalabilitypoint/Value"],

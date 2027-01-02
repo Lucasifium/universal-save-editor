@@ -3,6 +3,7 @@ tab = "Progress"
 color = "coral"
 kind = "BSON"
 markers = ["/zoneID", "/sceneID", "/maxZoneID", "/maxSceneID"]
+subtitle = "The scene you go on from and the chapters that are open."
 
 [[sections]]
 title = "Progress"

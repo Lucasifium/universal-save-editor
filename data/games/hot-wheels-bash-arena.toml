@@ -3,7 +3,8 @@ tab = "Tournament"
 color = "coral"
 kind = "Hot Wheels Bash Arena tournament"
 markers = ["/Points"]
-subtitle = '''tournament.cfg from <game folder>\core\profiles\profile<n>. Points, and which cars and arenas are open.'''
+subtitle = "Points, and which cars and arenas are open."
+place = 'tournament.cfg from <game folder>\core\profiles\profile<n>.'
 tiles = [
     ["Points", "/Points"],
 ]

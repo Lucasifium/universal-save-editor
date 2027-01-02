@@ -3,7 +3,8 @@ tab = "Party"
 color = "violet"
 kind = "Costume Quest 2 save"
 markers = ["/Experience"]
-subtitle = '''auto.sav from %APPDATA%\Doublefine\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades.'''
+subtitle = "Candy, experience, costume patterns, pieces and upgrades."
+place = 'auto.sav from %APPDATA%\Doublefine\CostumeQuest2.'
 tiles = [
     ["Candy", "/Candy"],
     ["Experience", "/Experience"],

@@ -3,6 +3,7 @@ tab = "Hunter"
 color = "coral"
 kind = "Monster Hunter save"
 markers = ["/Hunter/Zenny"]
+subtitle = "Zenny, the pouch and the item box."
 tiles = [
     ["Zenny", "/Hunter/Zenny"],
 ]

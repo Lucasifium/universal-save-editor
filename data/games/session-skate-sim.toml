@@ -2,7 +2,8 @@ name = "Session: Skate Sim"
 tab = "Skater"
 kind = "Unreal Engine save (PlayerInventorySaveGame)"
 markers = ["/PlayerInventory/CurrencyAmount", "/DIYObjectsInventory/DIYObjects"]
-subtitle = '''PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames.'''
+subtitle = "Money, sponsor standing and park objects."
+place = 'PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames.'
 tiles = [
     ["Money", "/PlayerInventory/CurrencyAmount"],
 ]

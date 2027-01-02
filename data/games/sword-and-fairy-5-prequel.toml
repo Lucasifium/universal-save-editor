@@ -3,7 +3,8 @@ tab = "Party"
 color = "jade"
 kind = "Sword and Fairy 5 Prequel save"
 markers = ["/Heroes/Xiahou Jinxuan"]
-subtitle = '''A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag.'''
+subtitle = "The heroes' levels, experience and health, and what is in the bag."
+place = "A saved game from the game's save folder."
 
 [[lists]]
 title = "Items"

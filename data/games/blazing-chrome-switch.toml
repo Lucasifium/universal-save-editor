@@ -2,7 +2,8 @@ name = "Blazing Chrome (Switch)"
 tab = "Missions"
 color = "coral"
 markers = ["/SAVE_LIVES_P1", "/MISSION_01_HIGHSCORE_NORMAL"]
-subtitle = '''save.bin from the game's save data. Lives, finished difficulties and the best score of every mission.'''
+subtitle = "Lives, finished difficulties and the best score of every mission."
+place = "save.bin from the game's save data."
 tiles = [
     ["Lives", "/SAVE_LIVES_P1"],
 ]

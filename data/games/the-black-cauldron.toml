@@ -3,7 +3,8 @@ tab = "Taran"
 color = "brass"
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=BC"]
-subtitle = '''BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries.'''
+subtitle = "Score and everything Taran carries."
+place = "BCSG.1 to BCSG.12 in the game's folder."
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

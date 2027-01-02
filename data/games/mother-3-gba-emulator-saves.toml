@@ -3,7 +3,8 @@ tab = "Party"
 color = "coral"
 kind = "Mother 3 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "DP, and the stats and goods of each party member."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

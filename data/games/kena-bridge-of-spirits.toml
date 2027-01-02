@@ -3,7 +3,8 @@ tab = "Kena"
 color = "sky"
 kind = "Kena: Bridge of Spirits save"
 markers = ["/Kena/Crystals"]
-subtitle = '''SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, health upgrades, abilities and hats.'''
+subtitle = "Crystals, Rot, health upgrades, abilities and hats."
+place = 'SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames.'
 tiles = [["Crystals", "/Kena/Crystals"], ["Rot", "/Kena/Rot"]]
 
 [[sections]]

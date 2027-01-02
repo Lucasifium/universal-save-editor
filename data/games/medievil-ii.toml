@@ -3,7 +3,8 @@ tab = "Dan"
 color = "violet"
 kind = "MediEvil II save"
 markers = []
-subtitle = "-1 means you don't have it."
+subtitle = "Health, gold, weapons, ammunition and shields."
+note = "-1 means you don't have it."
 
 [[sections]]
 title = "Slot 1: Dan"

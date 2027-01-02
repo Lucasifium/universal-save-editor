@@ -2,7 +2,8 @@ name = "Skul: The Hero Slayer (Switch)"
 tab = "Skul"
 color = "violet"
 markers = ["/IntData/=?Key=Currency~1darkQuartz~1balance/Value", "/IntData/=?Key=Progress~1WitchMastery~1skull~10/Value"]
-subtitle = '''gruntRushSaveFile. Dark Quartz, the people rescued and play counts.'''
+subtitle = "Dark Quartz, the people rescued and play counts."
+place = "gruntRushSaveFile."
 tiles = [
     ["Dark Quartz", "/IntData/=?Key=Currency~1darkQuartz~1balance/Value"],
 ]

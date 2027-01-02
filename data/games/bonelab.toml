@@ -2,7 +2,8 @@ name = "BONELAB"
 tab = "Unlocks"
 color = "coral"
 markers = ["/player_settings/player_height", "/progression/level_state"]
-subtitle = '''slot_0.save.json from %USERPROFILE%\AppData\LocalLow\Stress Level Zero\BONELAB\Saves. Unlocked avatars and items, the ammunition each level added or took, and the weapons in your holsters.'''
+subtitle = "Unlocked avatars and items, the ammunition each level added or took, and the weapons in your holsters."
+place = 'slot_0.save.json from %USERPROFILE%\AppData\LocalLow\Stress Level Zero\BONELAB\Saves.'
 
 [[sections]]
 title = "Progress"

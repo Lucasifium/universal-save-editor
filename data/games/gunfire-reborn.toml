@@ -3,7 +3,8 @@ tab = "Heroes"
 color = "copper"
 kind = "Gunfire Reborn save"
 markers = ["/活动/Cash", "/英雄/Hero/Item"]
-subtitle = 'user_1.dat from Steam\userdata\<your id>\1217060\remote. Soul Essence and the level of each hero you have unlocked.'
+subtitle = "Soul Essence and the level of each hero you have unlocked."
+place = 'user_1.dat from Steam\userdata\<your id>\1217060\remote.'
 tiles = [
     ["Soul Essence", "/活动/Cash"],
     ["Talent level", "/活动/Grade"],

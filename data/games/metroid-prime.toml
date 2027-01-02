@@ -3,7 +3,8 @@ tab = "Samus"
 color = "copper"
 kind = "Metroid Prime save"
 markers = []
-subtitle = "The .gci file of a memory card."
+subtitle = "Health, missiles, power bombs, energy tanks, beams, visors, suits, artifacts, and hard mode."
+place = "The .gci file of a memory card."
 
 [[tables]]
 title = "Status"

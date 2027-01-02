@@ -3,7 +3,8 @@ tab = "Player"
 color = "sky"
 kind = "Unreal Engine save (TravelerSaveGame)"
 markers = ["/CurrentAct", "/CurrentChapter", "/PlayerHealth"]
-subtitle = "Traveler.sav."
+subtitle = "Health, act and chapter."
+place = "Traveler.sav."
 tiles = [
     ["Health", "/PlayerHealth"],
     ["Act", "/CurrentAct"],

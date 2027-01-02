@@ -3,7 +3,8 @@ tab = "Courses"
 color = "coral"
 kind = "Super Mario 64 DS save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "For each of the three files the characters, every course's stars and coin record, and the open cannons."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

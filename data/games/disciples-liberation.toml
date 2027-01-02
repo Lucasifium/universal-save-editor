@@ -3,7 +3,8 @@ tab = "Party"
 color = "rose"
 kind = "Disciples: Liberation save"
 markers = ["/Player/Units", "/Player/UnspentSkillPoints"]
-subtitle = '''ManualSave__slotData_<number>.d4s from %APPDATA%\Kalypso Media\Disciples Liberation\Saves\<Steam ID>. Avyanna's level and skill points, the gold, and the level of every unit you own.'''
+subtitle = "Avyanna's level and skill points, the gold, and the level of every unit you own."
+place = 'ManualSave__slotData_<number>.d4s from %APPDATA%\Kalypso Media\Disciples Liberation\Saves\<Steam ID>.'
 tiles = [
     ["Gold", "/Player/Resources/items/2"],
 ]

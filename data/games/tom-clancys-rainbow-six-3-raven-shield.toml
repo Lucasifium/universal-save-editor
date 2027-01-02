@@ -3,7 +3,8 @@ tab = "Operatives"
 color = "blue"
 kind = "Raven Shield campaign"
 markers = ["/Campaign/Mission"]
-subtitle = '''A .cmp file from the Campaigns folder. The skills of every operative.'''
+subtitle = "The skills of every operative."
+place = "A .cmp file from the Campaigns folder."
 tiles = [
     ["Name", "/Campaign/Name"],
     ["Mission", "/Campaign/Mission"],

@@ -3,7 +3,8 @@ tab = "Resources"
 color = "coral"
 kind = "Warcraft II DOS save"
 markers = ["/Resources/Lumber"]
-subtitle = '''A .SAV file from the game folder of the DOS version. Gold, lumber and oil.'''
+subtitle = "Gold, lumber and oil."
+place = "A .SAV file from the game folder of the DOS version."
 tiles = [
     ["Name", "/Save/Name"],
     ["Race", "/Save/Race"],

@@ -3,7 +3,8 @@ tab = "Progress"
 color = "rose"
 kind = "JSON"
 markers = ["/Gems", "/AccumulatedGems", "/EquippedUltimate"]
-subtitle = '''Save0 from Steam\steamapps\common\Hell is other demons\Saves. Gems, kills and equipment load.'''
+subtitle = "Gems, kills and equipment load."
+place = 'Save0 from Steam\steamapps\common\Hell is other demons\Saves.'
 tiles = [
     ["Gems", "/Gems"],
 ]

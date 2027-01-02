@@ -3,7 +3,8 @@ tab = "Player"
 color = "brass"
 kind = "The Wheel of Time save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Health and items.'''
+subtitle = "Health and items."
+place = "A .usa file from the Save folder."
 tiles = [
     ["Health", "/Player/Health"],
 ]

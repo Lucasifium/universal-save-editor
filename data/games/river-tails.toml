@@ -3,7 +3,8 @@ tab = "Progress"
 color = "teal"
 kind = "JSON"
 markers = ["/_radishValue", "/_unlockedSkinsGUIds"]
-subtitle = '''RiverTails_save.sav from AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together. The radishes you spend on outfits.'''
+subtitle = "The radishes you spend on outfits."
+place = 'RiverTails_save.sav from AppData\LocalLow\Kid Onion Studio\River Tails - Stronger Together.'
 tiles = [
     ["Radishes", "/_radishValue"],
 ]

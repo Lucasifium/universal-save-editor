@@ -3,7 +3,9 @@ tab = "Players"
 color = "brass"
 kind = "Stronghold Crusader save"
 markers = ["/Players", "/Stockpile"]
-subtitle = '''A .sav file from Documents\Stronghold Crusader\Saves, or SavesExtreme for Crusader Extreme. Gold, popularity, taxes and rations of every lord, and the goods each one stores. A stockpile, granary or armoury has to be built before goods can go in.'''
+subtitle = "Gold, popularity, taxes and rations of every lord, and the goods each one stores."
+place = 'A .sav file from Documents\Stronghold Crusader\Saves, or SavesExtreme for Crusader Extreme.'
+note = "A stockpile, granary or armoury has to be built before goods can go in."
 tiles = [
     ["Date", "/Game/Date"],
     ["Gold", "/Players/You/Gold"],

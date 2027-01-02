@@ -3,7 +3,8 @@ tab = "Weapons"
 color = "brass"
 kind = "Army of Two save"
 markers = ["/Weapons/1/Ammo"]
-subtitle = '''SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon.'''
+subtitle = "The ammo of each weapon."
+place = "SAVEGAME from the folder of the PlayStation 3 save."
 tiles = [
     ["Last checkpoint", "/Save/Last checkpoint"],
 ]

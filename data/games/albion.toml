@@ -3,7 +3,8 @@ tab = "Companions"
 color = "sky"
 kind = "Albion save"
 markers = ["/Companions", "/Backpack"]
-subtitle = '''A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you.'''
+subtitle = "Gold, rations, attributes, skills, spells and backpacks of everyone who can join you."
+place = "A SAVE.001 file from the SAVES folder of the game."
 tiles = [
     ["Party", "/Game/Party"],
     ["Day", "/Game/Day"],

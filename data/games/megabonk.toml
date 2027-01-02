@@ -2,7 +2,8 @@ name = "Megabonk"
 tab = "Progress"
 color = "leaf"
 markers = ["/silver", "/shopItems", "/characterProgression", "/claimedAchievements"]
-subtitle = '''progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked.'''
+subtitle = "Silver, shop upgrades, characters, and the characters, weapons, items and skins you have unlocked."
+place = 'progression.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir.'
 tiles = [
     ["Silver", "/silver"],
     ["Gold", "/gold"],

@@ -3,7 +3,8 @@ tab = "Referee"
 color = "leaf"
 kind = ".NET BinaryFormatter (GameData)"
 markers = ["/Statistics/WrongDecisions", "/Player/JudgeKind"]
-subtitle = '''save_<n>_0 (one file per slot) from %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator. Money, level, points, followers, and what you own from the shop.'''
+subtitle = "Money, level, points, followers, and what you own from the shop."
+place = 'save_<n>_0 (one file per slot) from %USERPROFILE%\AppData\LocalLow\VladimirPlyashkun\Football Referee Simulator.'
 tiles = [
     ["Money", "/Statistics/Money"],
     ["Level", "/Player/Level"],

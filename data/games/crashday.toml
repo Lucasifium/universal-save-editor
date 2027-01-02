@@ -3,7 +3,8 @@ tab = "Career"
 color = "brass"
 kind = "Crashday profile"
 markers = ["/Cash"]
-subtitle = '''A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career.'''
+subtitle = "The cash and respect points of your career."
+place = "A .sav profile from the savegame folder in the game's folder."
 tiles = [
     ["Cash", "/Cash"],
     ["Respect", "/Respect"],

@@ -3,6 +3,7 @@ tab = "Maximo"
 color = "brass"
 kind = "Maximo: Ghosts to Glory save"
 markers = []
+subtitle = "Lives, koins, spirits, keys, armor, shield and sword."
 
 [[sections]]
 title = "Maximo"

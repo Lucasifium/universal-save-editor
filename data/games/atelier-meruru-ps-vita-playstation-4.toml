@@ -3,7 +3,8 @@ tab = "Cole"
 color = "orchid"
 kind = "Atelier Meruru save"
 markers = ["/Resources/Cole"]
-subtitle = "A save taken off the console unlocked. The level follows the experience and is only shown."
+subtitle = "Cole, and each character's experience, stats and friendship."
+place = "A save taken off the console unlocked."
 
 [[sections]]
 title = "Resources"

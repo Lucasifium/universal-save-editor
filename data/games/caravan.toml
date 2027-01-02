@@ -3,7 +3,8 @@ tab = "Caravan"
 color = "brass"
 kind = ".NET BinaryFormatter (PlayerProfile)"
 markers = ["/playerRecord/credits", "/playerRecord/caravan", "/playerRecord/worldRecord/caravans"]
-subtitle = '''PlayerProfile00.sav from AppData\Local\Daedalic Entertainment GmbH\Caravan. Money and the main character's rank, experience, health and stats.'''
+subtitle = "Money and the main character's rank, experience, health and stats."
+place = 'PlayerProfile00.sav from AppData\Local\Daedalic Entertainment GmbH\Caravan.'
 tiles = [["Money", "/playerRecord/credits"]]
 
 [[sections]]

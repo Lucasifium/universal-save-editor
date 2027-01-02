@@ -9,7 +9,9 @@ pub const GALAXY2: Spec = Spec {
     color: "copper",
     kind: Some(crate::fmt::galaxy::KIND2),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world."),
+    subtitle: tx("Lives, Star Bits, coins, deaths, Hungry Lumas, Power Stars, and Comet Medals."),
+    place: tx("A Wii GameData.bin of Super Mario Galaxy 2 (decrypted)."),
+    note: "",
     tiles: &[(tx("Slots in use"), "/Info/Slots in use")],
     sections: &[
     Section {

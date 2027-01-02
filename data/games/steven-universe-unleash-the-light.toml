@@ -2,7 +2,8 @@ name = "Steven Universe: Unleash the Light"
 tab = "Gems"
 color = "orchid"
 markers = ["/StringData/=?Key=SaveSlots", "/StringData/=?Key=LastSaveSlotsDeviceGuid"]
-subtitle = 'utl.sav from AppData\LocalLow\Grumpyface Studios\Unleash the Light. Light bits, and the level, experience and skill points of every character.'
+subtitle = "Light bits, and the level, experience and skill points of every character."
+place = 'utl.sav from AppData\LocalLow\Grumpyface Studios\Unleash the Light.'
 
 [[sections]]
 title = "Save slot 1"

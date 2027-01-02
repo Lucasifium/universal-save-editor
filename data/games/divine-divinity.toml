@@ -3,7 +3,9 @@ tab = "Hero"
 color = "copper"
 kind = "Divine Divinity save"
 markers = ["/Hero/Experience", "/Attributes"]
-subtitle = '''data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder.'''
+subtitle = "Experience and attributes."
+place = "data.000 from the save's folder."
+note = "Gold is in inv.b0, in the same folder."
 tiles = [
     ["Level", "/Hero/Level"],
 ]

@@ -3,7 +3,8 @@ tab = "Save"
 color = "leaf"
 kind = "Advance Wars 2 save"
 markers = ["/Save/Coins"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Coins and points."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Save"

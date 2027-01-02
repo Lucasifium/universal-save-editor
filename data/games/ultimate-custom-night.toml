@@ -3,7 +3,8 @@ tab = "Record"
 color = "coral"
 kind = "INI / config"
 markers = ["/CN/hs"]
-subtitle = '''cn from %APPDATA%\MMFApplications. High score and best time.'''
+subtitle = "High score and best time."
+place = 'cn from %APPDATA%\MMFApplications.'
 tiles = [
     ["High score", "/CN/hs"],
 ]

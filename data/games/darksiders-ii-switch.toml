@@ -3,6 +3,7 @@ tab = "Hero"
 color = "violet"
 kind = "Darksiders II (Switch) save"
 markers = []
+subtitle = "Gilt, skill points, health and wrath potions, and the points in every skill Death has learned, for every slot."
 
 [[sections]]
 title = "Slot 1"

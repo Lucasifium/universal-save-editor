@@ -3,7 +3,8 @@ tab = "Career"
 color = "coral"
 kind = "Carmageddon save"
 markers = ["/Career/Credits"]
-subtitle = '''SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades.'''
+subtitle = "Credits, rank and upgrades."
+place = "SAVE0 to SAVE7 from the SAVEGAME folder."
 tiles = [
     ["Credits", "/Career/Credits"],
     ["Rank", "/Career/Rank"],

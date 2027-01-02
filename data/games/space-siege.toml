@@ -3,7 +3,8 @@ tab = "Seth"
 color = "blue"
 kind = "Space Siege save"
 markers = ["/Supplies/Upgrade parts", "/Supplies/Health packs"]
-subtitle = '''A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones.'''
+subtitle = "Upgrade parts, health packs, grenades, mines and drones."
+place = "A save from the SinglePlayer folder."
 tiles = [
     ["Upgrade parts", "/Supplies/Upgrade parts"],
     ["Health packs", "/Supplies/Health packs"],

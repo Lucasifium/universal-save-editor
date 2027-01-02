@@ -3,7 +3,8 @@ tab = "Loot"
 color = "indigo"
 kind = "Dark Envoy save"
 markers = ["/Loot/Gold"]
-subtitle = '''A .save file from the save folder. Gold, soul cores, ingots and health.'''
+subtitle = "Gold, soul cores, ingots and health."
+place = "A .save file from the save folder."
 tiles = [
     ["Gold", "/Loot/Gold"],
     ["Soul cores", "/Loot/Soul cores"],

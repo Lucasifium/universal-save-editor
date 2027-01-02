@@ -2,7 +2,8 @@ name = "Shred a Billion"
 tab = "Progress"
 color = "leaf"
 markers = ["/entries/economy/dollars", "/entries/prestige/goldBars", "/meta/billsTotal"]
-subtitle = 'save.json from AppData\LocalLow\LightTriadGames\SHRED A BILLION. Money, gold bars, level, experience and skill points.'
+subtitle = "Money, gold bars, level, experience and skill points."
+place = 'save.json from AppData\LocalLow\LightTriadGames\SHRED A BILLION.'
 tiles = [
     ["Money", "/entries/economy/dollars"],
     ["Gold bars", "/entries/prestige/goldBars"],

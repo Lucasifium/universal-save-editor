@@ -3,7 +3,8 @@ tab = "Progress"
 color = "brass"
 kind = ".NET BinaryFormatter (GamePrefsImpl+SaveData)"
 markers = ["/ints/visibleLevels", "/strings/currentLevel"]
-subtitle = "userdata/<account>/1544360/remote/0."
+subtitle = "The current level and the levels shown."
+place = "userdata/<account>/1544360/remote/0."
 tiles = [
     ["Levels shown", "/ints/visibleLevels"],
 ]

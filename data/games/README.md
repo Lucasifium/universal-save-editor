@@ -17,7 +17,9 @@ color = "blue"                      # one of: rose, coral, copper, brass, leaf, 
                                     # teal, sky, blue, indigo, violet, orchid; leave out to have one picked
 kind = "Easy Save 3 data"           # the kind name the reader gives the save; leave out for plain JSON
 markers = ["/Hero/Gold", "/Force/Fire"]   # pointers that must all exist for the save to be this game's
-subtitle = "Where the file lives and what the screen edits."   # leave out when there is nothing to say
+subtitle = "Gold, level, skills and the stash."   # one line on what can be edited, up to about 110 characters
+place = "save1.json from AppData\\LocalLow\\Studio\\Example Game."   # the save's file and folder, behind "Where is this file?"
+# note = "Load the save once after a new chapter starts."   # only for something the player must know about this save
 # plain = ["/Hero/Birth year"]      # years, seeds and other numbers shown without digit groups (1942, not 1,942)
 tiles = [                           # the big figures at the top: [caption, pointer]
     ["Gold", "/Hero/Gold"],
@@ -126,10 +128,11 @@ source states the game's own limit. A value that is already higher in a save sta
 
 - Each value is shown once. One that is a tile is left out of the panels, so it needs no row
   of its own.
-- The subtitle does not say to close the game: the dialog before a save does, for every game.
+- The subtitle has no file or folder names: those go in `place`.
+- No text here says to close the game: the dialog before a save does, for every game.
 - Unknown keys, a pointer that does not start with `/`, or a list without the keys its shape
   needs make the file invalid, and the tests fail.
-- Every text in a file (subtitle, titles, labels, headings, `about`) must be translated in
+- Every text in a file (subtitle, place, note, titles, labels, headings, `about`) must be translated in
   `src/i18n/*.txt` (English line, `= translation`, blank line, in all six languages). The
   translation tests list what is missing. Names of games and items stay as they are.
 - A "Max crafting materials" list must only hold materials with a researched cap; leave the

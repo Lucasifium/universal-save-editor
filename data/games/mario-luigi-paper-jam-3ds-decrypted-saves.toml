@@ -3,7 +3,8 @@ tab = "Bros."
 color = "coral"
 kind = "Mario & Luigi: Paper Jam save"
 markers = ["/Coins", "/Characters"]
-subtitle = "A decrypted 3DS save (ML_001.sav or ML_002.sav). You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario."
+subtitle = "You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario."
+place = "A decrypted 3DS save (ML_001.sav or ML_002.sav)."
 
 [[sections]]
 title = "Bros."

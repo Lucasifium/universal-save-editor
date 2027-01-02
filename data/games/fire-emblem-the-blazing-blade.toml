@@ -3,7 +3,8 @@ tab = "Army"
 color = "blue"
 kind = "Fire Emblem: The Blazing Blade save"
 markers = []
-subtitle = '''An emulator's .sav file. Funds, characters, equipment and Merlinus's stock of each slot in use.'''
+subtitle = "Funds, characters, equipment and Merlinus's stock of each slot in use."
+place = "An emulator's .sav file."
 
 [[tables]]
 title = "Save slots"

@@ -3,7 +3,8 @@ tab = "X"
 color = "blue"
 kind = "Mega Man X5 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health and weapon energy of X and Zero, and tanks."
+subtitle = "You can change max health and weapon energy of X and Zero, and tanks."
+place = "A PlayStation save (memory card, .mcs, .psx or .psv)."
 
 [[sections]]
 title = "Slot 1"

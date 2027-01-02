@@ -3,7 +3,8 @@ tab = "Inventory"
 color = "rose"
 kind = "Wintermute Engine save"
 markers = ["/Story/count_kula/Value"]
-subtitle = "save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses."
+subtitle = "Items, and the state of the story under the names the game uses."
+place = "save<NNN>.dsv from the game's own save folder."
 
 [[tables]]
 title = "Items"

@@ -3,7 +3,8 @@ tab = "Lives"
 color = "violet"
 kind = "Unreal Engine save (FalconModuleSaveGame)"
 markers = ["/saveDataMapArray"]
-subtitle = 'FalconSave.106.sav from AppData\Local\Falcon\Saved\SaveGames or Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames. The lives in each of the three games.'
+subtitle = "The lives in each of the three games."
+place = 'FalconSave.106.sav from AppData\Local\Falcon\Saved\SaveGames or Steam\userdata\<account>\996580\remote\Falcon\Saved\SaveGames.'
 
 [[sections]]
 title = "Spyro the Dragon"

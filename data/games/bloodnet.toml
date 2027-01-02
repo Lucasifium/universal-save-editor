@@ -3,6 +3,7 @@ tab = "Player"
 color = "rose"
 kind = "BloodNet save"
 markers = ["/Game"]
+subtitle = "Money."
 
 [[sections]]
 title = "Game"

@@ -3,6 +3,7 @@ tab = "Party"
 color = "jade"
 kind = "Ultima VII: Serpent Isle save"
 markers = ["/Party"]
+subtitle = "The attributes of the Avatar and companions."
 
 [[tables]]
 title = "Party"

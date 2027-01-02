@@ -3,7 +3,8 @@ tab = "Runs"
 color = "coral"
 kind = "Double Dragon Gaiden save"
 markers = ["/Numbers/tokens", "/Numbers/slot_cash0"]
-subtitle = '''stats from AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD. Tokens, and the cash and continues of each saved run.'''
+subtitle = "Tokens, and the cash and continues of each saved run."
+place = 'stats from AppData\LocalLow\Secret Base\DoubleDragonGaiden_ROTD.'
 tiles = [
     ["Tokens", "/Numbers/tokens"],
 ]

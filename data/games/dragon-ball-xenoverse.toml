@@ -3,7 +3,8 @@ tab = "Characters"
 color = "copper"
 kind = "Dragon Ball Xenoverse save"
 markers = []
-subtitle = '''dbxv.sav from Steam\userdata\<account>\323470\remote. Your characters and the bond with each master.'''
+subtitle = "Your characters and the bond with each master."
+place = 'dbxv.sav from Steam\userdata\<account>\323470\remote.'
 
 [[tables]]
 title = "Characters"

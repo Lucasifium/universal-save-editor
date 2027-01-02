@@ -3,7 +3,8 @@ tab = "Night"
 color = "orchid"
 kind = "INI / config"
 markers = ["/sl/current"]
-subtitle = '''sl from %APPDATA%\MMFApplications. Night, lives and the keycard.'''
+subtitle = "Night, lives and the keycard."
+place = 'sl from %APPDATA%\MMFApplications.'
 tiles = [
     ["Night", "/sl/current"],
     ["Lives", "/sl/lives"],

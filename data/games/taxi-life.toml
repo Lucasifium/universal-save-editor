@@ -3,7 +3,9 @@ tab = "Career"
 color = "brass"
 kind = "Unreal Engine save (CarpoolCareerSave)"
 markers = ["/AutoCareerSnapshots"]
-subtitle = '''Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest.'''
+subtitle = "Money (in cents), experience, skill points and skill levels of every autosave and save in the career file."
+place = 'Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames.'
+note = "The first autosave is the newest."
 
 [[tables]]
 title = "Autosaves"

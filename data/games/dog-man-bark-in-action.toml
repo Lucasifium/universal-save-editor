@@ -3,6 +3,7 @@ tab = "Player"
 color = "blue"
 kind = ".NET BinaryFormatter (PlayerCampaignData)"
 markers = ["/NumYarn", "/UnlockedSupaGadgetsById", "/EquippedCostumes"]
+subtitle = "Yarn."
 tiles = [
     ["Yarn", "/NumYarn"],
 ]

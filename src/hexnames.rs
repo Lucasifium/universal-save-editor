@@ -21,13 +21,22 @@ pub struct Store {
 pub fn read_list(v: &Value) -> BTreeMap<usize, OffsetLabel> {
     let one = |l: &Value| {
         let ty = l["type"].as_str().and_then(NumType::from_name)?;
-        Some((l["offset"].as_u64()? as usize, OffsetLabel { name: l["name"].as_str()?.to_string(), ty }))
+        Some((l["offset"].as_u64()? as usize, OffsetLabel { name: l["name"].as_str()?.to_string(), ty, note: l["note"].as_str().unwrap_or("").to_string() }))
     };
     v.as_array().into_iter().flatten().filter_map(one).collect()
 }
 
 pub fn write_list(labels: &BTreeMap<usize, OffsetLabel>) -> Value {
-    labels.iter().map(|(o, l)| json!({"offset": o, "name": l.name, "type": l.ty.name()})).collect()
+    labels
+        .iter()
+        .map(|(o, l)| {
+            let mut v = json!({"offset": o, "name": l.name, "type": l.ty.name()});
+            if !l.note.is_empty() {
+                v["note"] = json!(l.note);
+            }
+            v
+        })
+        .collect()
 }
 
 /// Saves of one game are told apart from its other files by their extension. Without a folder
@@ -84,7 +93,7 @@ mod tests {
     fn names_are_kept_per_game() {
         let dir = std::env::temp_dir().join(format!("use-hexnames-{}", std::process::id()));
         let file = dir.join("hexnames.json");
-        let names: BTreeMap<_, _> = [(64, OffsetLabel { name: "Gold".into(), ty: NumType::I32 })].into();
+        let names: BTreeMap<_, _> = [(64, OffsetLabel { name: "Gold".into(), ty: NumType::I32, note: String::new() })].into();
         let save = |s: &str| PathBuf::from(format!("C:/Users/user/Saved Games/{s}").replace('/', std::path::MAIN_SEPARATOR_STR));
         Store::load_from(Some(file.clone())).keep(&save("Some Game/slot1.sav"), 900, &names).unwrap();
         let s = Store::load_from(Some(file.clone()));

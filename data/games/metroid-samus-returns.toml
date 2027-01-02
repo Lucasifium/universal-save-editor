@@ -3,7 +3,8 @@ tab = "Samus"
 color = "jade"
 kind = "Metroid: Samus Returns save"
 markers = ["/Samus/Maximum energy"]
-subtitle = "common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities."
+subtitle = "Energy, Aeion, missiles, Power Bombs, suits, beams and abilities."
+place = "common.bmssv in a profile folder."
 tiles = [
     ["Energy", "/Samus/Energy"],
     ["Missiles", "/Samus/Missiles"],

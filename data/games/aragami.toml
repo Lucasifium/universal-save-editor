@@ -2,7 +2,8 @@ name = "Aragami"
 tab = "Shadow"
 color = "rose"
 markers = ["/gameStats/levelStats", "/gameSkillTreeData"]
-subtitle = '''saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics.'''
+subtitle = "The result of every level on each difficulty, the skills learned, the scrolls and the statistics."
+place = "saveData.dat."
 
 [[sections]]
 title = "Statistics"

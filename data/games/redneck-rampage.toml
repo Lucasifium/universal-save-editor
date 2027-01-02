@@ -3,7 +3,8 @@ tab = "Leonard"
 color = "copper"
 kind = "Redneck Rampage save"
 markers = ["/Player/Health"]
-subtitle = '''A GAME file from the game folder. Health, ammo, weapons and items.'''
+subtitle = "Health, ammo, weapons and items."
+place = "A GAME file from the game folder."
 tiles = [
     ["Name", "/Save/Name"],
     ["Episode", "/Save/Episode"],

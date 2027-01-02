@@ -3,7 +3,8 @@ tab = "Ninja"
 color = "copper"
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/CustomizeInfo/m_playerBaseData/m_playerRank", "/CustomizeInfo/m_mapScrolls/ID_Scroll_S"]
-subtitle = '''Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points.'''
+subtitle = "The scrolls of each grade and your rank points."
+place = "Customize_v002.sav from the save folder of Shinobi Striker."
 
 [[sections]]
 title = "Scrolls"

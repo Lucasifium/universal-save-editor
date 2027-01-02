@@ -3,7 +3,8 @@ tab = "Armor"
 color = "copper"
 kind = "Earth Defense Force 5 save"
 markers = ["/Armor/Ranger", "/Armor/Fencer"]
-subtitle = '''MAIN.GST (the saveslot00 folder) from Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. The four armor totals.'''
+subtitle = "The four armor totals."
+place = 'MAIN.GST (the saveslot00 folder) from Documents\My Games\EDF5\SAVE_DATA\<Steam id64>.'
 tiles = [
     ["Ranger", "/Armor/Ranger"],
     ["Wing Diver", "/Armor/Wing Diver"],

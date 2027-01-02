@@ -3,7 +3,8 @@ tab = "Players"
 color = "leaf"
 kind = "Warcraft II save"
 markers = ["/Players/Red/Gold", "/Name"]
-subtitle = '''<save name>.sav (one file per save, named after it) from <game folder>\Save. Gold, lumber and oil of every player.'''
+subtitle = "Gold, lumber and oil of every player."
+place = '<save name>.sav (one file per save, named after it) from <game folder>\Save.'
 tiles = [
     ["Name", "/Name"],
 ]

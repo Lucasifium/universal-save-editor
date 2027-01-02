@@ -2,7 +2,8 @@ name = "Slyders"
 tab = "Profile"
 color = "sky"
 markers = ["/GoldAmount", "/CrystalsAmount", "/OwnedRunesSaveDatas"]
-subtitle = "The data.game file from the save folder. Gold and crystals."
+subtitle = "Gold and crystals."
+place = "The data.game file from the save folder."
 tiles = [
     ["Gold", "/GoldAmount"],
     ["Crystals", "/CrystalsAmount"],

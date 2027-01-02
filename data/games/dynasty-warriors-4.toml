@@ -3,6 +3,7 @@ tab = "Officers"
 color = "coral"
 kind = "Dynasty Warriors 4 save"
 markers = []
+subtitle = "Every officer's stats and points, weapon experience, items."
 
 [[tables]]
 title = "Officers"

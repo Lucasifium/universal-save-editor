@@ -3,7 +3,8 @@ tab = "Boxers"
 color = "coral"
 kind = "Ready 2 Rumble Boxing save"
 markers = ["/Boxers"]
-subtitle = "A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown."
+subtitle = "Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown."
+place = "A .vms or .dci file of a championship save from a Dreamcast memory card."
 tiles = [
     ["Money", "/Championship/Money"],
 ]

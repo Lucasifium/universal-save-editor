@@ -3,6 +3,7 @@ tab = "Game"
 color = "brass"
 kind = "Castles II save"
 markers = ["/Game/Your house", "/Stores/Food"]
+subtitle = "Food, timber, iron and gold, the difficulty, and your relations with the other houses."
 tiles = [
     ["Gold", "/Stores/Gold"],
     ["Food", "/Stores/Food"],

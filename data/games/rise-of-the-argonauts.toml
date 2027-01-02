@@ -3,7 +3,8 @@ tab = "Powers"
 color = "brass"
 kind = "Rise of the Argonauts save"
 markers = ["/Ares", "/Athena"]
-subtitle = '''ArgoSave_<N>.sav and ArgoSave_Auto.sav from Documents\My Games\Rise of the Argonauts. Every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own.'''
+subtitle = "Every power of Ares, Hermes, Apollo and Athena, and the weapons, shields and armour you own."
+place = 'ArgoSave_<N>.sav and ArgoSave_Auto.sav from Documents\My Games\Rise of the Argonauts.'
 
 [[tables]]
 title = "Ares"

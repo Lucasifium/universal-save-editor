@@ -3,6 +3,7 @@ tab = "Pilot"
 color = "blue"
 kind = "Ace Combat Zero save"
 markers = ["/Pilot/Credits"]
+subtitle = "Money, aircraft and special weapons."
 
 [[sections]]
 title = "Pilot"

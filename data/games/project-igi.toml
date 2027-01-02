@@ -3,7 +3,8 @@ tab = "Campaign"
 color = "jade"
 kind = "Project I.G.I. progress"
 markers = ["/Campaign"]
-subtitle = '''config.qvm from pc. The mission reached.'''
+subtitle = "The mission reached."
+place = "config.qvm from pc."
 tiles = [
     ["Active mission", "/Campaign/Active mission"],
 ]

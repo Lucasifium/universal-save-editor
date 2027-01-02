@@ -3,6 +3,7 @@ tab = "Units"
 color = "brass"
 kind = "Panzer General save"
 markers = ["/Battle"]
+subtitle = "The strength of every unit."
 
 [[sections]]
 title = "Battle"

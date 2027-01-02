@@ -3,7 +3,8 @@ tab = "Player"
 color = "copper"
 kind = "Quake save"
 markers = ["/Player/Health"]
-subtitle = '''A .sav file from the id1 folder. Health, armor, ammo and weapons.'''
+subtitle = "Health, armor, ammo and weapons."
+place = "A .sav file from the id1 folder."
 tiles = [
     ["Health", "/Player/Health"],
     ["Armor", "/Player/Armor"],

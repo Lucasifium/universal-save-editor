@@ -3,7 +3,8 @@ tab = "Casino"
 color = "brass"
 kind = "Unreal Engine save (CasinoSaveGame)"
 markers = ["/Money", "/CasinoLevel"]
-subtitle = "The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino."
+subtitle = "The money of your casino."
+place = "The L_Design_NewMainWorld.sav file from the SaveGames folder."
 tiles = [
     ["Money", "/Money"],
 ]

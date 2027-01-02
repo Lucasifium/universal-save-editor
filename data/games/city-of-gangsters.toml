@@ -3,7 +3,8 @@ tab = "Outfit"
 color = "brass"
 kind = "City of Gangsters save"
 markers = ["/Places/1/Place"]
-subtitle = '''savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves. The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn.'''
+subtitle = "The cash and goods in your safehouse, cars and other buildings, and what each member of the crew can still do this turn."
+place = 'savedata.sim.zip from %USERPROFILE%\AppData\LocalLow\SomaSim\City of Gangsters\saves.'
 
 [[tables]]
 title = "Cash"

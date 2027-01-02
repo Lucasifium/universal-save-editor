@@ -3,7 +3,9 @@ tab = "Kindred"
 color = "rose"
 kind = "Vampire: Bloodlines save"
 markers = ["/Character/Money", "/Attributes/Strength"]
-subtitle = '''Vampire-NNN.sav from the SAVE folder in the game's folder (the number is the slot). Your money, experience to spend and humanity, and every attribute, ability and discipline. Disciplines you haven't learned are -1.'''
+subtitle = "Your money, experience to spend and humanity, and every attribute, ability and discipline."
+place = "Vampire-NNN.sav from the SAVE folder in the game's folder (the number is the slot)."
+note = "Disciplines you haven't learned are -1."
 tiles = [
     ["Money", "/Character/Money"],
     ["Experience to spend", "/Character/Experience to spend"],

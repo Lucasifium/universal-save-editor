@@ -3,7 +3,8 @@ tab = "Brandon"
 color = "leaf"
 kind = "Kyrandia save"
 markers = ["/Inventory"]
-subtitle = '''kyra1-cd.000 and up from ScummVM's folder for saved games. Inventory, birthstones, the item in hand and the amulet's powers.'''
+subtitle = "Inventory, birthstones, the item in hand and the amulet's powers."
+place = "kyra1-cd.000 and up from ScummVM's folder for saved games."
 
 [[sections]]
 title = "Brandon"

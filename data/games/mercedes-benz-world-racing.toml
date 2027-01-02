@@ -3,7 +3,8 @@ tab = "Career"
 color = "blue"
 kind = "World Racing career"
 markers = ["/Player/Score"]
-subtitle = '''The career file from the game folder. Score, cars, tracks and missions.'''
+subtitle = "Score, cars, tracks and missions."
+place = "The career file from the game folder."
 
 [[sections]]
 title = "Player"

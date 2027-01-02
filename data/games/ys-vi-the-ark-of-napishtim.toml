@@ -3,7 +3,8 @@ tab = "Adol"
 color = "blue"
 kind = "Ys VI save"
 markers = ["/Adol/Gold", "/Adol/Max HP"]
-subtitle = '''A ys6_NN.nacci save. Gold and HP.'''
+subtitle = "Gold and HP."
+place = "A ys6_NN.nacci save."
 tiles = [["Gold", "/Adol/Gold"], ["Level", "/Adol/Level"], ["Experience", "/Adol/Experience"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Points"
 color = "sky"
 kind = "P.N.03 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A GameCube save (.gci). You can change points, continues, and suits."
+subtitle = "You can change points, continues, and suits."
+place = "A GameCube save (.gci)."
 
 [[sections]]
 title = "Slot 1"

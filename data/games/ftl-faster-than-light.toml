@@ -3,7 +3,9 @@ tab = "Run"
 color = "sky"
 kind = "FTL saved game"
 markers = ["/Ship/Scrap", "/Run/Sector"]
-subtitle = '''continue.sav from Documents\My Games\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, the reactor and systems, and each crew member's health, skills and records. A system can't go below the bars it has switched on.'''
+subtitle = "Scrap, fuel, missiles, drone parts, hull, difficulty, ship systems, and crew skills."
+place = 'continue.sav from Documents\My Games\FasterThanLight (the run in progress).'
+note = "A system can't go below the bars it has switched on."
 tiles = [
     ["Scrap", "/Ship/Scrap"],
     ["Fuel", "/Ship/Fuel"],

@@ -3,6 +3,7 @@ tab = "Civilization"
 color = "brass"
 kind = "Civilization save"
 markers = []
+subtitle = "Gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities."
 plain = ["/Game/Year"]
 
 [[sections]]

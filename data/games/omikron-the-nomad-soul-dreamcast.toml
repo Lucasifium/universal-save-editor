@@ -3,7 +3,8 @@ tab = "Saves"
 color = "blue"
 kind = "Omikron: The Nomad Soul (Dreamcast) save"
 markers = ["/Omikron/Saved games"]
-subtitle = '''A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.'''
+subtitle = "Seteks, magic rings and character attributes of every save on it."
+place = "A .vms or .dci file from a Dreamcast memory card."
 tiles = [
     ["Saved games", "/Omikron/Saved games"],
     ["Newest save", "/Omikron/Newest save"],

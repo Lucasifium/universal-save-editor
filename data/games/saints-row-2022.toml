@@ -3,7 +3,8 @@ tab = "Player"
 color = "violet"
 kind = "Saints Row (2022) save"
 markers = ["/Player/Cash"]
-subtitle = '''Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR. Cash, experience, perks and weapon skins.'''
+subtitle = "Cash, experience, perks and weapon skins."
+place = 'Save<number>.sf_pc from <install folder>\sr5\_cloudfolder\saves\SR.'
 tiles = [["Cash", "/Player/Cash"]]
 
 [[sections]]

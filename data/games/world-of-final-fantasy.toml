@@ -3,6 +3,7 @@ tab = "Mirages"
 color = "blue"
 kind = "World of Final Fantasy save"
 markers = []
+subtitle = "Gil, each mirage's experience and the items you own."
 
 [[sections]]
 title = "Player"

@@ -3,7 +3,8 @@ tab = "Status"
 color = "blue"
 kind = "Mega Man Battle Network 6 save"
 markers = []
-subtitle = "The .sav file of an emulator or flash cart."
+subtitle = "Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar."
+place = "The .sav file of an emulator or flash cart."
 tiles = [
     ["Zenny", "/Status/Zenny/Value"],
     ["Bug Frags", "/Status/Bug Frags/Value"],

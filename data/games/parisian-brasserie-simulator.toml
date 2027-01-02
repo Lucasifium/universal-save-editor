@@ -3,7 +3,8 @@ tab = "Brasserie"
 color = "rose"
 kind = "Unreal Engine save (PlayerSaveGame)"
 markers = ["/BrasserieManager/fMoney", "/BrasserieManager/mDishesPrices", "/SaveInfo/sBrasserieName"]
-subtitle = '''UserSave<n>.sav from %LOCALAPPDATA%\BrasserieSimulator\Saved\SaveGames. Money, customer satisfaction, dish prices and the ingredients in each fridge and rack.'''
+subtitle = "Money, customer satisfaction, dish prices and the ingredients in each fridge and rack."
+place = 'UserSave<n>.sav from %LOCALAPPDATA%\BrasserieSimulator\Saved\SaveGames.'
 tiles = [
     ["Money", "/BrasserieManager/fMoney"],
     ["Customers served", "/BrasserieManager/AllTimeServedCustomers"],

@@ -3,7 +3,8 @@ tab = "Fighter"
 color = "coral"
 kind = "Unreal Engine save (HSProfileSave)"
 markers = ["/PlayerMoney", "/PlayerEarnedMoneyAmount", "/InnerStatistics"]
-subtitle = 'Profile 1.sav (one file per profile) from AppData\Local\Hellsplit_Arena\Saved\SaveGames. Money, and the money earned and spent.'
+subtitle = "Money, and the money earned and spent."
+place = 'Profile 1.sav (one file per profile) from AppData\Local\Hellsplit_Arena\Saved\SaveGames.'
 tiles = [
     ["Money", "/PlayerMoney"],
 ]

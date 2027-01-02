@@ -3,7 +3,8 @@ tab = "Levels"
 color = "orchid"
 kind = "Spyro: Year of the Dragon save"
 markers = ["/Info/Slots in use"]
-subtitle = "A PlayStation save, on a memory card or as a single file."
+subtitle = "The gems and dragon eggs of every level and open levels in each save slot."
+place = "A PlayStation save, on a memory card or as a single file."
 
 [[sections]]
 title = "Slot 1"

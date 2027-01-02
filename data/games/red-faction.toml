@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Red Faction save"
 markers = ["/Player/Health"]
-subtitle = '''*.svl from savegame. Health, armor and ammunition.'''
+subtitle = "Health, armor and ammunition."
+place = "*.svl from savegame."
 tiles = [
     ["Health", "/Player/Health"],
     ["Armor", "/Player/Armor"],

@@ -3,6 +3,7 @@ tab = "Party"
 color = "orchid"
 kind = "Tokyo Mirage Sessions save"
 markers = []
+subtitle = "Yen, and each character's level, HP, EP and stats."
 
 [[sections]]
 title = "Party"

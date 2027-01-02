@@ -3,6 +3,7 @@ tab = "Player"
 color = "copper"
 kind = "Super Dragon Ball Heroes World Mission save"
 markers = []
+subtitle = "Zeni, tickets and items."
 
 [[sections]]
 title = "Player"

@@ -3,7 +3,8 @@ tab = "Kirby"
 color = "violet"
 kind = "Kirby: Nightmare in Dream Land save"
 markers = []
-subtitle = "The .sav file of an emulator or flash cart."
+subtitle = "Completion, and the stages and switches of the main game and the Extra Game in each slot."
+place = "The .sav file of an emulator or flash cart."
 
 [[tables]]
 title = "Status"

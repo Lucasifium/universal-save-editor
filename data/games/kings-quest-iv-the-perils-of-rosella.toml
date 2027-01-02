@@ -3,7 +3,8 @@ tab = "Rosella"
 color = "orchid"
 kind = "Sierra SCI save"
 markers = ["/Game/Score"]
-subtitle = '''KQ4SG.000 and up in the game's folder. Score and everything Rosella carries.'''
+subtitle = "Score and everything Rosella carries."
+place = "KQ4SG.000 and up in the game's folder."
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

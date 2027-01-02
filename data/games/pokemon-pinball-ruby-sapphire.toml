@@ -3,6 +3,7 @@ tab = "Pokédex"
 color = "coral"
 kind = "Pokémon Pinball: Ruby & Sapphire save"
 markers = []
+subtitle = "The Pokédex and the high scores of both tables."
 
 [[tables]]
 title = "Pokédex"

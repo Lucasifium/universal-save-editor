@@ -3,7 +3,8 @@ tab = "Graham"
 color = "sky"
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=KQ2"]
-subtitle = '''KQ2SG.1 to KQ2SG.12 in the game's folder. Score and everything King Graham carries.'''
+subtitle = "Score and everything King Graham carries."
+place = "KQ2SG.1 to KQ2SG.12 in the game's folder."
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

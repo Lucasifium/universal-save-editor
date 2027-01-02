@@ -3,7 +3,8 @@ tab = "Civilizations"
 color = "brass"
 kind = "Civilization III save"
 markers = ["/Civilizations", "/Game/Turn"]
-subtitle = '''A .SAV file from the Saves folder of Civilization III: Conquests or Play the World. Every civilization's gold and research, and the experience and damage of your units.'''
+subtitle = "Every civilization's gold and research, and the experience and damage of your units."
+place = "A .SAV file from the Saves folder of Civilization III: Conquests or Play the World."
 tiles = [
     ["Turn", "/Game/Turn"],
     ["Cities in the world", "/Game/Cities in the world"],

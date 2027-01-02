@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Duke Nukem Forever save"
 markers = ["/Player/Highest ego"]
-subtitle = '''last.dcp from Steam's cloud folder or the game's System folder. Ego and ammo.'''
+subtitle = "Ego and ammo."
+place = "last.dcp from Steam's cloud folder or the game's System folder."
 tiles = [
     ["Ego", "/Player/Ego"],
 ]

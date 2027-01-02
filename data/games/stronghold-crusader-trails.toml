@@ -3,7 +3,8 @@ tab = "Trails"
 color = "brass"
 kind = "Stronghold Crusader progress"
 markers = ["/Trails"]
-subtitle = '''crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails.'''
+subtitle = "The missions won in both trails."
+place = 'crusader.cfg from Documents\Stronghold Crusader.'
 
 [[sections]]
 title = "Trails"

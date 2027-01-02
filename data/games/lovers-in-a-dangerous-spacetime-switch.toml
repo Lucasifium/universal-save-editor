@@ -2,7 +2,8 @@ name = "Lovers in a Dangerous Spacetime (Switch)"
 tab = "Ship"
 color = "orchid"
 markers = ["/saveSlot1/globalData/totalNumberOfMacGuffinsAcquired"]
-subtitle = '''SaveData from the game's save data. Rescued friends, ship upgrades and the current run of the first save slot.'''
+subtitle = "Rescued friends, ship upgrades and the current run of the first save slot."
+place = "SaveData from the game's save data."
 tiles = [
     ["Friends rescued", "/saveSlot1/globalData/totalNumberOfMacGuffinsAcquired"],
     ["Ship health", "/saveSlot1/globalData/resumeData/campaignLevelLoadProperties/shipHealth"],

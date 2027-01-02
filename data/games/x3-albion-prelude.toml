@@ -3,7 +3,8 @@ tab = "Pilot"
 color = "sky"
 kind = "X3: Albion Prelude save"
 markers = ["/Player/Ship", "/Player/Money"]
-subtitle = '''X<number>.sav from Documents\Egosoft\X3AP\save. The credits on your account.'''
+subtitle = "The credits on your account."
+place = 'X<number>.sav from Documents\Egosoft\X3AP\save.'
 tiles = [
     ["Credits", "/Player/Money"],
 ]

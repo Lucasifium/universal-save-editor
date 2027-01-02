@@ -3,6 +3,7 @@ tab = "Party"
 color = "jade"
 kind = "Tales of Destiny save"
 markers = ["/Party/Gald"]
+subtitle = "Money, every character's level and stats."
 
 [[sections]]
 title = "Party"

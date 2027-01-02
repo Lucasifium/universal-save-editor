@@ -3,7 +3,8 @@ tab = "Officers"
 color = "indigo"
 kind = "Warriors Orochi Z save"
 markers = ["/Army/Growth points"]
-subtitle = '''save.dat from the Savedata folder. Growth points, officers and weapons.'''
+subtitle = "Growth points, officers and weapons."
+place = "save.dat from the Savedata folder."
 tiles = [
     ["Growth points", "/Army/Growth points"],
 ]

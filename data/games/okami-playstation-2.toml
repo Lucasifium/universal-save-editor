@@ -3,6 +3,7 @@ tab = "Amaterasu"
 color = "coral"
 kind = "Okami (PlayStation 2) save"
 markers = ["/General/Yen"]
+subtitle = "Money, health and items."
 
 [[sections]]
 title = "General"

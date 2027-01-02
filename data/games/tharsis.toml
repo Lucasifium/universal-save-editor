@@ -3,7 +3,8 @@ tab = "Mission"
 color = "coral"
 kind = ".NET BinaryFormatter (SaveData)"
 markers = ["/progress/cannibalismSupplies", "/progress/astronaut0"]
-subtitle = '''savedata.sav from Steam\userdata\<account>\323060\remote. Supplies, hull and research, and the health, dice and stress of the crew.'''
+subtitle = "Supplies, hull and research, and the health, dice and stress of the crew."
+place = 'savedata.sav from Steam\userdata\<account>\323060\remote.'
 tiles = [
     ["Supplies", "/progress/supplies"],
     ["Hull", "/progress/hull"],

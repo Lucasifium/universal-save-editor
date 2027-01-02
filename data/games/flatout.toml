@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "FlatOut save"
 markers = ["/Player/Money"]
-subtitle = '''A player001.sav file from the Savegame folder. Money.'''
+subtitle = "Money."
+place = "A player001.sav file from the Savegame folder."
 tiles = [
     ["Name", "/Player/Name"],
     ["Money", "/Player/Money"],

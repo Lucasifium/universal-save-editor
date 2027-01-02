@@ -3,7 +3,8 @@ tab = "Character"
 color = "blue"
 kind = "Silverfall character"
 markers = ["/Character/Attribute points to spend"]
-subtitle = '''A character's .plr file, in the save folder of the game. Gold, points to spend, attributes and experience.'''
+subtitle = "Gold, points to spend, attributes and experience."
+place = "A character's .plr file, in the save folder of the game."
 tiles = [
     ["Level", "/Character/Level"],
     ["Gold", "/Character/Gold"],

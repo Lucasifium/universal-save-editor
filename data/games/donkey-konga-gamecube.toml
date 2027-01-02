@@ -3,7 +3,8 @@ tab = "Coins"
 color = "coral"
 kind = "Donkey Konga save"
 markers = ["/Coins"]
-subtitle = "A GameCube save (.gci). You can change coins."
+subtitle = "You can change coins."
+place = "A GameCube save (.gci)."
 tiles = [
     ["Coins", "/Coins"],
 ]

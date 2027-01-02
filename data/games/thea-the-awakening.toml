@@ -3,7 +3,8 @@ tab = "Gods"
 color = "copper"
 kind = "Thea: The Awakening profile"
 markers = ["/Gods"]
-subtitle = '''profile from <install folder>\Thea_Data\Saves\<number>. The experience of each god.'''
+subtitle = "The experience of each god."
+place = 'profile from <install folder>\Thea_Data\Saves\<number>.'
 tiles = []
 
 [[tables]]

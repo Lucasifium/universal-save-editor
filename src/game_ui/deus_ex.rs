@@ -41,7 +41,7 @@ fn rows(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: &str) {
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(file) = cx.text("/Save/Open to edit JC") {
-        hero(ui, GOLD, &cx.text("/Save/Description").unwrap_or_else(|| "Deus Ex save".into()), &subtitle(cx), |ui| {
+        hero(ui, GOLD, &cx.text("/Save/Description").unwrap_or_default(), &subtitle(cx), |ui| {
             if let Some(v) = cx.text("/Save/Save count") {
                 super::fact(ui, "Save count", &v, GOLD);
             }

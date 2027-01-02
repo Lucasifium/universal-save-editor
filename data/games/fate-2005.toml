@@ -3,6 +3,7 @@ tab = "Hero"
 color = "copper"
 kind = "FATE save"
 markers = ["/Hero/Gold"]
+subtitle = "Gold, fame, attributes, skills and unspent points."
 tiles = [["Gold", "/Hero/Gold"], ["Level", "/Hero/Level"]]
 
 [[sections]]

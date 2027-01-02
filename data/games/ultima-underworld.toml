@@ -3,6 +3,7 @@ tab = "Avatar"
 color = "coral"
 kind = "Ultima Underworld save"
 markers = ["/Avatar"]
+subtitle = "Attributes, skills, vitality, mana and skill points."
 
 [[sections]]
 title = "Avatar"

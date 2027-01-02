@@ -3,7 +3,8 @@ tab = "Officers"
 color = "coral"
 kind = "Romance of the Three Kingdoms XII officers"
 markers = ["/Officers"]
-subtitle = '''MakeData.s12 from the EDIT folder. The officers you made.'''
+subtitle = "The officers you made."
+place = "MakeData.s12 from the EDIT folder."
 
 [[tables]]
 title = "Officers"

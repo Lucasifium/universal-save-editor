@@ -3,7 +3,8 @@ tab = "Characters"
 color = "copper"
 kind = "Digimon World Dawn or Dusk save"
 markers = []
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money and each character's HP, MP and stats."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

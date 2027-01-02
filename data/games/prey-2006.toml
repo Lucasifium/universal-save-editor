@@ -3,7 +3,8 @@ tab = "Player"
 color = "leaf"
 kind = "Prey (2006) save"
 markers = ["/Ammo/Spirit power"]
-subtitle = '''A .save file from the savegames folder. Ammo and spirit power.'''
+subtitle = "Ammo and spirit power."
+place = "A .save file from the savegames folder."
 tiles = [
     ["Map", "/Save/Map"],
 ]

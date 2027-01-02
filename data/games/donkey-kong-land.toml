@@ -3,6 +3,7 @@ tab = "Levels"
 color = "leaf"
 kind = "Donkey Kong Land save"
 markers = []
+subtitle = "The open levels, the level you are on, the boulders cleared and the play time of every slot."
 
 [[sections]]
 title = "Slot 1: general"

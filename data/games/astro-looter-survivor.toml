@@ -3,7 +3,8 @@ tab = "Profile"
 color = "blue"
 kind = "Unreal Engine save (Sav_GameData_C)"
 markers = ["/Sav_Gold", "/Sav_Exp"]
-subtitle = "The 0.sav file from the SaveGames folder. Gold and experience."
+subtitle = "Gold and experience."
+place = "The 0.sav file from the SaveGames folder."
 tiles = [
     ["Gold", "/Sav_Gold"],
     ["Experience", "/Sav_Exp"],

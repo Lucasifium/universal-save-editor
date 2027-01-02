@@ -3,7 +3,8 @@ tab = "Zelda"
 color = "brass"
 kind = "Echoes of Wisdom save"
 markers = []
-subtitle = "main.bin of one save slot (slot00, file00). Rupees and health."
+subtitle = "Rupees and health."
+place = "main.bin of one save slot (slot00, file00)."
 tiles = [
     ["Rupees", "/Status/Rupees"],
     ["Health (4 per heart)", "/Status/Health (4 per heart)"],

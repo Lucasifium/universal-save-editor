@@ -3,7 +3,8 @@ tab = "Troopers"
 color = "jade"
 kind = "XML"
 markers = ["/Roster/Squad"]
-subtitle = "roster.xml from the game's save folder. The experience of every trooper."
+subtitle = "The experience of every trooper."
+place = "roster.xml from the game's save folder."
 
 [[tables]]
 title = "Troopers"

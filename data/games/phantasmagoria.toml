@@ -3,7 +3,8 @@ tab = "Adrienne"
 color = "rose"
 kind = "Phantasmagoria save"
 markers = ["/Items/Library key"]
-subtitle = '''PHANTSG.0 to PHANTSG.9 in the game's folder. Everything Adrienne carries.'''
+subtitle = "Everything Adrienne carries."
+place = "PHANTSG.0 to PHANTSG.9 in the game's folder."
 tiles = [["Chapter", "/Game/Chapter"]]
 
 [[sections]]

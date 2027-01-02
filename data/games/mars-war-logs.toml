@@ -3,7 +3,8 @@ tab = "Hero"
 color = "coral"
 kind = "Mars: War Logs save"
 markers = ["/Party/Serum", "/Player/Experience"]
-subtitle = '''save_<date>.fsav (one file per save, named after it) from Documents\Mars - War Logs. Serum, experience, ammunition, potions and crafting parts.'''
+subtitle = "Serum, experience, ammunition, potions and crafting parts."
+place = 'save_<date>.fsav (one file per save, named after it) from Documents\Mars - War Logs.'
 tiles = [
     ["Serum", "/Party/Serum"],
     ["Experience", "/Player/Experience"],

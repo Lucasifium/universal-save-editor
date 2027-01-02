@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Sudeki save"
 markers = ["/Party/Money"]
-subtitle = '''sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP.'''
+subtitle = "Money, and each character's HP and SP."
+place = "sudeki.fish from a SAVESLOT folder."
 tiles = [
     ["Money", "/Party/Money"],
 ]

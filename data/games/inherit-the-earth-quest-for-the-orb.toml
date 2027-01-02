@@ -3,7 +3,8 @@ tab = "Inventory"
 color = "leaf"
 kind = "Inherit the Earth save"
 markers = ["/Inventory/Berries"]
-subtitle = 'ITE.SAV. The items Rif carries, for all seven saves in the file.'
+subtitle = "The items Rif carries, for all seven saves in the file."
+place = "ITE.SAV."
 
 [[tables]]
 title = "Items"

@@ -2,7 +2,8 @@ name = "Garfield Kart"
 tab = "Garage"
 color = "copper"
 markers = ["/Save/coins", "/Save/col_coins", "/Save/pp_E1C1_0"]
-subtitle = '''The save file from %USERPROFILE%\AppData\LocalLow\Anuman Interactive\Garfield Kart. The coins to spend on karts, hats and spoilers.'''
+subtitle = "The coins to spend on karts, hats and spoilers."
+place = 'The save file from %USERPROFILE%\AppData\LocalLow\Anuman Interactive\Garfield Kart.'
 tiles = [
     ["Coins", "/Save/coins"],
 ]

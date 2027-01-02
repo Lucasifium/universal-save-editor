@@ -3,7 +3,8 @@ tab = "Profile"
 color = "sky"
 kind = "Unreal Engine save (RSaveGame)"
 markers = ["/SaveGameData/SoulFragments", "/SaveGameData/NumDifficultyPoints"]
-subtitle = "The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points."
+subtitle = "Soul fragments and difficulty points."
+place = "The Profile1.sav file from the SaveGames folder."
 tiles = [
     ["Soul fragments", "/SaveGameData/SoulFragments"],
     ["Difficulty points", "/SaveGameData/NumDifficultyPoints"],

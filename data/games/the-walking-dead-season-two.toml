@@ -3,7 +3,8 @@ tab = "Clementine"
 color = "coral"
 kind = "The Walking Dead: Season Two save"
 markers = ["/Story/Values listed"]
-subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no, and the items carried.'''
+subtitle = "What happened in each episode, yes or no, and the items carried."
+place = '_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>.'
 
 [[tables]]
 title = "Season One"

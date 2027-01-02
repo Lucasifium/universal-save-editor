@@ -3,7 +3,8 @@ tab = "Sheriff"
 color = "brass"
 kind = "Lua table"
 markers = ["/1/score", "/1/stars", "/1/clickes_on_field_value", "/1/episode_locations_seen_npc"]
-subtitle = '''1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints.'''
+subtitle = "Score, stars and hints."
+place = "1.tbl, 2.tbl and so on, one file for each player."
 tiles = [
     ["Score", "/1/score"],
     ["Stars", "/1/stars"],

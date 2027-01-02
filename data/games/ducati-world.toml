@@ -3,6 +3,7 @@ tab = "Career"
 color = "coral"
 kind = "Ducati World save"
 markers = ["/Career/Credits"]
+subtitle = "Credits."
 
 [[sections]]
 title = "Career"

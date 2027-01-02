@@ -3,7 +3,8 @@ tab = "Creature"
 color = "leaf"
 kind = "Seventh Cross: Evolution (Dreamcast) save"
 markers = []
-subtitle = '''A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature.'''
+subtitle = "HP, EP, EVP and the six nutrients of your creature."
+place = "A .vms or .dci file from a Dreamcast memory card."
 tiles = []
 
 [[sections]]

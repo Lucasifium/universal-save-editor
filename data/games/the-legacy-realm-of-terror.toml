@@ -3,6 +3,7 @@ tab = "Character"
 color = "violet"
 kind = "The Legacy: Realm of Terror save"
 markers = ["/Character"]
+subtitle = "Attributes, health and magic."
 
 [[sections]]
 title = "Character"

@@ -3,6 +3,7 @@ tab = "Party"
 color = "jade"
 kind = "Lands of Lore save"
 markers = ["/Characters", "/Skills"]
+subtitle = "Hit points, magic, skill levels and experience of the party."
 
 [[tables]]
 title = "Characters"

@@ -3,7 +3,8 @@ tab = "Party"
 color = "copper"
 kind = "Summon Night: Swordcraft Story save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Money, experience and items."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

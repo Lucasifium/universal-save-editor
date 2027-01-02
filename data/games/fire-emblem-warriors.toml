@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Fire Emblem Warriors save"
 markers = ["/General/Gold", "/Materials"]
-subtitle = "scenario<N>. Gold, materials, and the level and experience of every hero."
+subtitle = "Gold, materials, and the level and experience of every hero."
+place = "scenario<N>."
 tiles = [
     ["Gold", "/General/Gold"],
 ]

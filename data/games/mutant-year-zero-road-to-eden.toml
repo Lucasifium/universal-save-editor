@@ -3,7 +3,9 @@ tab = "Squad"
 color = "leaf"
 kind = "Unreal Engine save (ZoneSavegame)"
 markers = ["/Inventory/Scrap", "/PlayerUnits", "/Ark/Population"]
-subtitle = "A Slot or Autosave file in the SaveGames folder. Scrap and weapon parts are the Ark's shared stock; the squad shares one level, and each member has their own health, sanity and mutation points. The map lists the places you know and can travel to."
+subtitle = "Scrap, weapon parts, squad level, health, sanity, and mutation points."
+place = "A Slot or Autosave file in the SaveGames folder."
+note = "The map lists the places you know and can travel to."
 tiles = [
     ["Scrap", "/Inventory/Scrap"],
     ["Weapon parts", "/Inventory/WeaponParts"],

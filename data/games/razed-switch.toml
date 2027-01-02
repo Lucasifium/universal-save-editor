@@ -3,7 +3,8 @@ tab = "Runner"
 color = "coral"
 kind = "BSON"
 markers = ["/foundJumpUnlock", "/worldStates"]
-subtitle = '''PlayerGameState_ from the game's save data. Abilities, totals and finished levels.'''
+subtitle = "Abilities, totals and finished levels."
+place = "PlayerGameState_ from the game's save data."
 
 [[sections]]
 title = "Abilities"

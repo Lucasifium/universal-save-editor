@@ -3,7 +3,8 @@ tab = "Levels"
 color = "leaf"
 kind = "Rayman Legends: Definitive Edition save"
 markers = ["/Rayman/Lums"]
-subtitle = "slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown."
+subtitle = "Which levels are done and which Teensies are freed in each, with the lums and cups shown."
+place = "slot-000.sav from the game's save folder."
 tiles = [
     ["Lums", "/Rayman/Lums"],
     ["Teensies freed", "/Rayman/Teensies freed"],

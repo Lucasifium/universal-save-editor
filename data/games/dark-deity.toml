@@ -3,7 +3,8 @@ tab = "Party"
 color = "violet"
 kind = "INI / config"
 markers = ["/Characters/0/1", "/Storage", "/Game Data/0/1"]
-subtitle = '''Save<N>.ini (one file per slot) from %LOCALAPPDATA%\Dark_Deity. Gold, and the level, experience and health of every character.'''
+subtitle = "Gold, and the level, experience and health of every character."
+place = 'Save<N>.ini (one file per slot) from %LOCALAPPDATA%\Dark_Deity.'
 tiles = [
     ["Gold", "/Game Data/0/1"],
 ]

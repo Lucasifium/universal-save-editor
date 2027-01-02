@@ -3,7 +3,8 @@ tab = "Journey"
 color = "teal"
 kind = "Unreal Engine save (OmnoSaveGameObj_C)"
 markers = ["/SAVESkillLevel", "/SAVEAnimalsDiscovered", "/SAVEUnlockedChapters"]
-subtitle = '''Slot1.sav from %LOCALAPPDATA%\Omno\Saved\SaveGames. Powers, energy, open chapters and the creatures you have found.'''
+subtitle = "Powers, energy, open chapters and the creatures you have found."
+place = 'Slot1.sav from %LOCALAPPDATA%\Omno\Saved\SaveGames.'
 tiles = [
     ["Skill level", "/SAVESkillLevel"],
     ["Energy gathered", "/SAVENuggetsGathered"],

@@ -3,7 +3,9 @@ tab = "Hunter"
 color = "rose"
 kind = "Bloodborne save"
 markers = ["/Hunter/Blood Echoes", "/Attributes/Arcane"]
-subtitle = '''A decrypted PS4 save, or a shadPS4 save from shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Echoes, attributes, weapon levels, items and materials. Keep an edited save off a PlayStation Network profile you play online with.'''
+subtitle = "Echoes, attributes, weapon levels, items and materials."
+place = 'A decrypted PS4 save, or a shadPS4 save from shadPS4\user\savedata\1\<CUSA id>\SPRJ0005.'
+note = "Keep an edited save off a PlayStation Network profile you play online with."
 tiles = [
     ["Blood echoes", "/Hunter/Blood Echoes"],
     ["Insight", "/Hunter/Insight"],

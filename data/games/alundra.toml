@@ -3,6 +3,7 @@ tab = "Adventure"
 color = "copper"
 kind = "Alundra save"
 markers = ["/General/Gilder"]
+subtitle = "Money, life and magic, gear."
 
 [[sections]]
 title = "General"

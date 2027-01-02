@@ -2,7 +2,8 @@ name = "Crossy Road"
 tab = "Player"
 color = "leaf"
 markers = ["/cs", "/cc", "/tce", "/tcs"]
-subtitle = '''latest-save.dat from the game's save folder.'''
+subtitle = "Coins and your high score."
+place = "latest-save.dat from the game's save folder."
 tiles = [
     ["Coins", "/cc"],
     ["High score", "/hs"],

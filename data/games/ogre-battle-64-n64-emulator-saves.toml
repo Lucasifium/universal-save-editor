@@ -3,7 +3,8 @@ tab = "Army"
 color = "coral"
 kind = "Ogre Battle 64 save"
 markers = ["/Info/Used slots"]
-subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
+subtitle = "Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element."
+place = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
 
 [[sections]]
 title = "Slot 1"

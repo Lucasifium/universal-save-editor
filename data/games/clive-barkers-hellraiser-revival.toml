@@ -3,6 +3,7 @@ tab = "Player"
 color = "rose"
 kind = "Unreal Engine save (CoreSaveGame)"
 markers = ["/PlayerStats/PlayerOwnedItems", "/PlayerStats/HealthOnCheckpoint", "/MapInfoStates"]
+subtitle = "Health."
 tiles = [
     ["Health", "/PlayerStats/Health"],
     ["Max health", "/PlayerStats/MaxHealth"],

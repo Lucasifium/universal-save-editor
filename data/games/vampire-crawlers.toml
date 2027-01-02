@@ -3,7 +3,8 @@ tab = "Crawlers"
 color = "rose"
 kind = "Vampire Crawlers save"
 markers = ["/Progress/Coins"]
-subtitle = '''SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card.'''
+subtitle = "Coins, power-ups, characters and the gem slots of every card."
+place = 'SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save.'
 tiles = [
     ["Coins", "/Progress/Coins"],
 ]

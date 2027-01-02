@@ -2,7 +2,8 @@ name = "ANTONBLAST"
 tab = "Anton"
 color = "coral"
 markers = ["/inventory/scoreCurrency", "/inventory/permanentHp"]
-subtitle = '''antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared.'''
+subtitle = "Points to spend, extra health, accessories, and the stages you have cleared."
+place = 'antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\ANTONBLAST.'
 tiles = [
     ["Points to spend", "/inventory/scoreCurrency"],
     ["Extra health", "/inventory/permanentHp"],

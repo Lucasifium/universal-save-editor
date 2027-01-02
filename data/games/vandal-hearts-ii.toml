@@ -3,6 +3,7 @@ tab = "Party"
 color = "coral"
 kind = "Vandal Hearts II save"
 markers = []
+subtitle = "Gold and who is in the party."
 
 [[sections]]
 title = "Party"

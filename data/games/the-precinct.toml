@@ -3,7 +3,8 @@ tab = "Officer"
 color = "blue"
 kind = "BSON"
 markers = ["/MGR_PLAYERUPGRADEMANAGER.UpgradePoints", "/MGR_PLAYER.Pistol"]
-subtitle = '''AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon.'''
+subtitle = "Upgrade points and the ammunition for every weapon."
+place = 'AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct.'
 tiles = [["Upgrade points", "/MGR_PLAYERUPGRADEMANAGER.UpgradePoints"], ["Rank", "/MGR_PLAYER.RankWhenSaved"]]
 
 [[sections]]

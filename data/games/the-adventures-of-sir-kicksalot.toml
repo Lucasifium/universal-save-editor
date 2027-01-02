@@ -3,7 +3,8 @@ tab = "Skills"
 color = "indigo"
 kind = "Godot resource (.tres)"
 markers = ["/character_name", "/skills/high_kick"]
-subtitle = "The .tres save named after your character. Skill ranks."
+subtitle = "Skill ranks."
+place = "The .tres save named after your character."
 
 [[lists]]
 title = "Skills"

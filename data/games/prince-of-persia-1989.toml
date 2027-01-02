@@ -3,6 +3,7 @@ tab = "Game"
 color = "brass"
 kind = "Prince of Persia save"
 markers = ["/Game/Minutes left"]
+subtitle = "Minutes left and hit points."
 
 [[sections]]
 title = "Game"

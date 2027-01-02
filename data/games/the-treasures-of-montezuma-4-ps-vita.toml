@@ -2,6 +2,7 @@ name = "The Treasures of Montezuma 4 (PS Vita)"
 tab = "Ziggurat"
 color = "copper"
 markers = ["/light_rings", "/zigguratLevel"]
+subtitle = "Light rings, experience, and the level of every bonus, totem and part of the ziggurat."
 tiles = [
     ["Light rings", "/light_rings"],
     ["Experience", "/experience"],

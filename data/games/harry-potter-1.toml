@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Harry Potter and the Philosopher's Stone save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Beans and house points.'''
+subtitle = "Beans and house points."
+place = "A .usa file from the Save folder."
 tiles = [
     ["Map", "/Save/Level"],
     ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],

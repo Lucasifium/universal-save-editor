@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Wolfenstein: The Old Blood save"
 markers = []
-subtitle = '''checkpoint<N>.dat from base\savegame. Ammunition and armor.'''
+subtitle = "Ammunition and armor."
+place = 'checkpoint<N>.dat from base\savegame.'
 tiles = [
 ]
 

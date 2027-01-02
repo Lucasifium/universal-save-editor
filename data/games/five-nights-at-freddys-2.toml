@@ -3,7 +3,8 @@ tab = "Night"
 color = "blue"
 kind = "INI / config"
 markers = ["/freddy2/level"]
-subtitle = '''freddy2 from %APPDATA%\MMFApplications. Night and stars.'''
+subtitle = "Night and stars."
+place = 'freddy2 from %APPDATA%\MMFApplications.'
 tiles = [
     ["Night", "/freddy2/level"],
     ["First star", "/freddy2/beatgame"],

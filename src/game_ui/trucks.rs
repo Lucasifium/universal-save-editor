@@ -113,7 +113,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let driver = if cx.get("/economy/experience_points").is_some() { "/economy" } else { "/driver_player" };
     let xp = format!("{driver}/experience_points");
     let sub = cx.text(&xp).map_or_else(String::new, |x| trf("{0} XP", &[&x]));
-    hero(ui, ACCENT, tr("Truck simulator profile"), &sub, |ui| {
+    hero(ui, ACCENT, "", &sub, |ui| {
         cx.tile(ui, "Money", "/bank/money_account", ACCENT);
         cx.tile(ui, "Experience", &xp, ACCENT);
         // German Truck Simulator.

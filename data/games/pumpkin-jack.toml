@@ -3,7 +3,8 @@ tab = "Player"
 color = "copper"
 kind = "Unreal Engine save (S_GameSave_C)"
 markers = ["/consumedSkulls", "/weaponsUnlocked", "/pickedSkulls"]
-subtitle = '''GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames. The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked.'''
+subtitle = "The crow skulls you have spent (lower it to spend them again), and the weapons and levels unlocked."
+place = 'GameSave.sav from %LOCALAPPDATA%\PumpkinJack\Saved\SaveGames.'
 tiles = [["Crow skulls spent", "/consumedSkulls"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Player"
 color = "brass"
 kind = "Zombotron save"
 markers = ["/SaveSlot0/Saved level"]
-subtitle = '''SaveData.zsav from AppData\LocalLow\AntKarlovGames\Zombotron\Saves. Level, experience, stats, coins and ammo for each save slot.'''
+subtitle = "Level, experience, stats, coins and ammo for each save slot."
+place = 'SaveData.zsav from AppData\LocalLow\AntKarlovGames\Zombotron\Saves.'
 
 [[sections]]
 title = "Save slot 1"

@@ -3,7 +3,8 @@ tab = "Garage"
 color = "brass"
 kind = ".NET BinaryFormatter (PlayerStoredData)"
 markers = ["/playerCurrency", "/pedroSkinsStatus"]
-subtitle = '''mda from the game's save data. Money and unlocked outfits.'''
+subtitle = "Money and unlocked outfits."
+place = "mda from the game's save data."
 tiles = [
     ["Money", "/playerCurrency"],
     ["Golden outfits", "/hasGoldOutfits"],

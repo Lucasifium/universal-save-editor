@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "INI / config"
 markers = ["/iPlayerMoney", "/igiExpa", "/iPlayerWeapon9"]
-subtitle = '''user001_14.dat (one file per level) from Documents\ZombieShooter Saves or <game folder>\userdata. Money, experience and level-ups to spend.'''
+subtitle = "Money, experience and level-ups to spend."
+place = 'user001_14.dat (one file per level) from Documents\ZombieShooter Saves or <game folder>\userdata.'
 tiles = [
     ["Money", "/iPlayerMoney"],
     ["Experience", "/igiExpa"],

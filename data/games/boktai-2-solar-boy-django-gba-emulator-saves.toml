@@ -3,7 +3,8 @@ tab = "Save"
 color = "coral"
 kind = "Boktai 2 save"
 markers = ["/Soll"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Soll, stats and experience."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Money"

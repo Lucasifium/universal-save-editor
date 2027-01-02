@@ -3,6 +3,7 @@ tab = "Games"
 color = "brass"
 kind = "WarioWare, Inc. save"
 markers = []
+subtitle = "Unlocked stages, microgames and minigames, high scores."
 
 [[tables]]
 title = "Stages"

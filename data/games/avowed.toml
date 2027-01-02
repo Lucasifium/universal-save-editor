@@ -3,7 +3,8 @@ tab = "Envoy"
 color = "rose"
 kind = "Avowed save"
 markers = ["/Attributes/Might", "/Bag"]
-subtitle = '''*.sav from Saved Games\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor.'''
+subtitle = "The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor."
+place = '*.sav from Saved Games\Avowed.'
 tiles = [
     ["Health", "/Attributes/Health"],
     ["Essence", "/Attributes/Essence"],

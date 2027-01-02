@@ -3,7 +3,8 @@ tab = "Abbey"
 color = "orchid"
 kind = "Marvel's Midnight Suns save"
 markers = ["/Resources", "/Reagents"]
-subtitle = '''ManualSave_<n>__<name>.sav and the auto saves from Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Hero levels, friendship and cards are not edited.'''
+subtitle = "Gloss, credits, the three essences, intel and the count of every reagent you have."
+place = "ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate)."
 tiles = [
     ["Gloss", "/Resources/Gloss"],
     ["Credits", "/Resources/Credits"],

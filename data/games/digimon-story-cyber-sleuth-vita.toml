@@ -3,6 +3,7 @@ tab = "Sleuth"
 color = "blue"
 kind = "Digimon Story Cyber Sleuth (Vita) save"
 markers = ["/Stories", "/Party"]
+subtitle = "Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own."
 
 [[sections]]
 title = "General"

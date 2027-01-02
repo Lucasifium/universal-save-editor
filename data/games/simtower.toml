@@ -3,6 +3,7 @@ tab = "Tower"
 color = "sky"
 kind = "SimTower tower"
 markers = ["/Tower/Stars"]
+subtitle = "Money."
 
 [[sections]]
 title = "Tower"

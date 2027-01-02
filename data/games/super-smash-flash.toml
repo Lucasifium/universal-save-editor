@@ -2,6 +2,7 @@ name = "Super Smash Flash"
 tab = "Fighters"
 color = "coral"
 markers = ["/records/misc", "/records/captainfalcon", "/records/gameandwatch"]
+subtitle = "Unlocked fighters."
 
 [[tables]]
 title = "Fighters"

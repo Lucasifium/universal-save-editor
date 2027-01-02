@@ -2,7 +2,8 @@ name = "Who Wants to Be a Millionaire? (Switch)"
 tab = "Contestant"
 color = "indigo"
 markers = ["/mNeurons", "/mRightAnswersCount"]
-subtitle = '''save from the game's save data. Neurons, right answers and your best online score.'''
+subtitle = "Neurons, right answers and your best online score."
+place = "save from the game's save data."
 tiles = [
     ["Neurons", "/mNeurons"],
     ["Right answers", "/mRightAnswersCount"],

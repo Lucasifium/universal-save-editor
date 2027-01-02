@@ -3,7 +3,8 @@ tab = "Kirby"
 color = "orchid"
 kind = "Kirby's Blowout Blast save"
 markers = ["/amiibo statues"]
-subtitle = "A decrypted 3DS save (savedata.dat). You can change the amiibo statues."
+subtitle = "You can change the amiibo statues."
+place = "A decrypted 3DS save (savedata.dat)."
 
 [[sections]]
 title = "amiibo statues"

@@ -3,7 +3,8 @@ tab = "Clues"
 color = "blue"
 kind = "Unreal Engine save (BatesSaveGame)"
 markers = ["/GameSaveData/CharacterRelationshipData/Traits"]
-subtitle = '''SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them.'''
+subtitle = "Clues and collectibles you have found."
+place = 'SaveGame files from Documents\My Games\Bates\Saved\SaveGames.'
 
 [[tables]]
 title = "Clues"

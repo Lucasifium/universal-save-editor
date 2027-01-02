@@ -3,6 +3,7 @@ tab = "Mario"
 color = "coral"
 kind = "Super Mario Advance 4 save"
 markers = []
+subtitle = "Lives, coins and items."
 
 [[sections]]
 title = "Slot 1: general"

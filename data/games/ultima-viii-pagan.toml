@@ -3,7 +3,8 @@ tab = "Avatar"
 color = "coral"
 kind = "Ultima VIII: Pagan save"
 markers = ["/Avatar/Mana", "/Avatar/Strength"]
-subtitle = '''A U8SAVE.000 file from the SAVEGAME folder of the game. Hit points, mana, strength, dexterity and intelligence of the Avatar.'''
+subtitle = "Hit points, mana, strength, dexterity and intelligence of the Avatar."
+place = "A U8SAVE.000 file from the SAVEGAME folder of the game."
 tiles = [
     ["Hit points", "/Avatar/Hit points"],
     ["Mana", "/Avatar/Mana"],

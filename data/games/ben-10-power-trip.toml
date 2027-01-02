@@ -2,7 +2,8 @@ name = "Ben 10: Power Trip"
 tab = "Omnitrix"
 color = "leaf"
 markers = ["/myInts/AlienPoints", "/myInts/AlienUnlockFlags"]
-subtitle = '''SaveData0.save from AppData\LocalLow\PHL Collective\Ben 10-2. Alien points and alien upgrades.'''
+subtitle = "Alien points and alien upgrades."
+place = 'SaveData0.save from AppData\LocalLow\PHL Collective\Ben 10-2.'
 tiles = [
     ["Alien points", "/myInts/AlienPoints"],
 ]

@@ -3,7 +3,9 @@ tab = "Hacker"
 color = "jade"
 kind = "System Shock save"
 markers = ["/Hacker/Health", "/Ammo clips"]
-subtitle = '''SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\Nightdive Studios\System Shock EE, or the DATA folder of the original game. Ammunition is counted in full clips. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here.'''
+subtitle = "Health, energy, cyberspace integrity, difficulty, ammo, patches, and explosives."
+place = 'SAVGAM00.DAT to SAVGAM07.DAT from %APPDATA%\Nightdive Studios\System Shock EE, or the DATA folder of the original game.'
+note = "Ammunition is counted in full clips. Mission difficulty 3 limits the time for the whole game, so it can't be chosen here."
 tiles = [
     ["Health", "/Hacker/Health"],
     ["Energy", "/Hacker/Energy"],

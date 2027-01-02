@@ -3,7 +3,8 @@ tab = "Airlines"
 color = "blue"
 kind = "Airline Tycoon First Class save"
 markers = ["/Airlines/1/Money"]
-subtitle = '''Game<number>.dat from the savegame folder. The money of all four airlines.'''
+subtitle = "The money of all four airlines."
+place = "Game<number>.dat from the savegame folder."
 tiles = [
     ["Money", "/Airlines/1/Money"],
 ]

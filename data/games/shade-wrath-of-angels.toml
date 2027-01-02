@@ -3,7 +3,9 @@ tab = "Player"
 color = "rose"
 kind = "Shade: Wrath of Angels save"
 markers = ["/Player/Sword level"]
-subtitle = '''A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo.'''
+subtitle = "Health and ammo."
+place = "A level start save such as l020004.sav from the save folder."
+note = "Quick saves can't be opened."
 tiles = [
     ["Health", "/Player/Health"],
 ]

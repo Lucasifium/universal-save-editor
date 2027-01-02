@@ -3,6 +3,7 @@ tab = "Boat"
 color = "sky"
 kind = "Silent Service II save"
 markers = ["/Boat"]
+subtitle = "Torpedoes and loaded tubes."
 
 [[sections]]
 title = "Boat"

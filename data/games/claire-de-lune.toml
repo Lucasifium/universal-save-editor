@@ -3,7 +3,8 @@ tab = "Progress"
 color = "indigo"
 kind = "INI / config"
 markers = ["/Game.General.SaveGame/levelName", "/Game.General.SaveGame/chapterProgress"]
-subtitle = '''save.sg in the game's Engine folder. The chapters you have reached.'''
+subtitle = "The chapters you have reached."
+place = "save.sg in the game's Engine folder."
 tiles = [["Chapter progress", "/Game.General.SaveGame/chapterProgress"]]
 
 [[sections]]

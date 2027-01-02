@@ -3,6 +3,7 @@ tab = "Unlocks"
 color = "copper"
 kind = "Rumble Racing save"
 markers = []
+subtitle = "Unlocked cars, tracks and cups."
 
 [[tables]]
 title = "Cups"

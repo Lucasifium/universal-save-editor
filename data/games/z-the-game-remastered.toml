@@ -3,7 +3,8 @@ tab = "Progress"
 color = "coral"
 kind = "Z progress"
 markers = ["/Open", "/Won"]
-subtitle = '''saveinfo-0 from the game's save folder. Open levels and won levels.'''
+subtitle = "Open levels and won levels."
+place = "saveinfo-0 from the game's save folder."
 
 [[sections]]
 title = "Open levels"

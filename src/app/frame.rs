@@ -9,6 +9,7 @@ impl eframe::App for App {
             let _ = platform::android::CTX.set(ctx.clone());
             platform::android::take_typed(raw);
         }
+        self.pad_input(ctx, raw);
         self.fingers.read(ctx, raw);
         wrap_dialog_tab(ctx, raw);
         if self.saving.is_some() {
@@ -35,6 +36,7 @@ impl App {
     /// One frame of the window.
     pub(super) fn frame(&mut self, ctx: &egui::Context) {
         begin_dialogs(ctx);
+        self.pad_step(ctx);
         let now = ctx.input(|i| i.time);
         let saving = self.saving.is_some();
         crate::widgets::set_busy(saving || self.loading.is_some() || self.save_review.is_some());
@@ -168,12 +170,12 @@ impl App {
         if !saving {
             self.check_disk(ctx);
         }
-        self.update_question_dialog(ctx);
         self.poll_update(ctx);
         self.banners(ctx);
         if std::mem::take(&mut self.need_cjk) {
             theme::enable_cjk(ctx);
         }
+        self.pad_legend(ctx);
         egui::TopBottomPanel::bottom("status").show(ctx, |ui| {
             ui.add_space(2.0);
             self.status_bar(ui);
@@ -186,8 +188,11 @@ impl App {
             Content::Text(_) => 't',
             _ => 's',
         });
-        if self.show_changes && self.doc.is_some() && !matches!(kind, Some('t' | 'n')) {
-            self.changes_panel(ctx, now);
+        if kind != Some('s') || self.tab != Tab::Game {
+            self.dock = None;
+        }
+        if self.show_changes && self.dock.is_none() && self.doc.is_some() && !matches!(kind, Some('t' | 'n')) {
+            self.changes_panel(ctx);
         }
         if kind == Some('b') {
             self.hex_side_panel(ctx);
@@ -222,7 +227,7 @@ impl App {
         });
 
         // Escape closes the topmost dialog.
-        if ctx.input(|i| i.key_pressed(egui::Key::Escape)) {
+        if ctx.input(|i| i.key_pressed(egui::Key::Escape)) && !self.pad.take_menu_escape() {
             self.close_top_dialog();
         }
 
@@ -285,6 +290,8 @@ impl App {
         self.preset_save_dialog(ctx);
         self.preset_apply_dialog(ctx, now);
         self.share_names_dialog(ctx);
+        self.export_names_dialog(ctx);
+        self.import_names_dialog(ctx);
         if self.saving.is_none() {
             self.poll_auto_refine(ctx, now);
         }
@@ -337,7 +344,7 @@ impl App {
         if std::mem::take(&mut self.close_now) {
             ctx.send_viewport_cmd(egui::ViewportCommand::Close);
         }
-        theme::focus_ring(ctx);
+        theme::focus_ring(ctx, self.pad.in_use());
         crate::own_colors::paint_corners(ctx);
         self.text_field_active = ctx.output(|o| o.ime.is_some());
         // A save started late in this frame (from a dialog): its box and outcome need frames.

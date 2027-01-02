@@ -2,7 +2,8 @@ name = "Lost in Random"
 tab = "Coins"
 color = "violet"
 markers = ["/inventory/coins", "/inventory/deckCards"]
-subtitle = '''SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random. The coins you carry.'''
+subtitle = "The coins you carry."
+place = 'SaveData_1.sav from AppData\LocalLow\Zoink Games\Lost In Random.'
 tiles = [["Coins", "/inventory/coins"]]
 
 [[sections]]

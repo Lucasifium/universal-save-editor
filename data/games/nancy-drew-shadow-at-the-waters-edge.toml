@@ -3,7 +3,8 @@ tab = "Puzzles"
 color = "blue"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Shadow at the Water's Edge"]
-subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved.'''
+subtitle = "Which puzzles are solved."
+place = "The saves in the game's own folder in Documents."
 
 [[tables]]
 title = "Puzzles"

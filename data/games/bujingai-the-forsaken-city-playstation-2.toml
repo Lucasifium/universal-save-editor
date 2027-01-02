@@ -3,7 +3,8 @@ tab = "Lau Wong"
 color = "coral"
 kind = "Bujingai save"
 markers = ["/Lau Wong/Ryuugatou level"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The level of Lau Wong's swords, health, spells and defense."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[sections]]
 title = "Lau Wong"

@@ -3,7 +3,8 @@ tab = "Party"
 color = "brass"
 kind = "INI / config"
 markers = ["/fnafw/1have", "/fnafw/tokens"]
-subtitle = 'fnafw1 (2, 3) from AppData\Roaming\MMFApplications. Faz Tokens and the level of every character.'
+subtitle = "Faz Tokens and the level of every character."
+place = 'fnafw1 (2, 3) from AppData\Roaming\MMFApplications.'
 tiles = [
     ["Faz Tokens", "/fnafw/tokens"],
 ]

@@ -3,7 +3,8 @@ tab = "Agents"
 color = "blue"
 kind = "Perfect Dark save"
 markers = ["/Info/Files in use"]
-subtitle = "The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64)."
+subtitle = "Best times, co-op missions, challenges, weapons, medals, and multiplayer records."
+place = "The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64)."
 
 [[sections]]
 title = "Slot 1"

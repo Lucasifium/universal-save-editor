@@ -3,7 +3,8 @@ tab = "General"
 color = "jade"
 kind = "Children of Mana save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money and recovery items."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

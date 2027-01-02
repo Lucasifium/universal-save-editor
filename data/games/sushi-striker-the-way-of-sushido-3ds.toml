@@ -3,6 +3,7 @@ tab = "Items"
 color = "coral"
 kind = "Sushi Striker (3DS) save"
 markers = []
+subtitle = "Charms, canned food and renewal beans."
 
 [[sections]]
 title = "Items"

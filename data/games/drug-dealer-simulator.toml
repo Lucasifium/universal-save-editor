@@ -3,7 +3,8 @@ tab = "Dealer"
 color = "jade"
 kind = "Drug Dealer Simulator save"
 markers = ["/Player/Level", "/Skills/Salesman"]
-subtitle = 'saveSlot-0.save (one file per slot) from AppData\Local\DrugDealerSimulator\Saved\Serialized. Money, cash stacks, debt, level and skills.'
+subtitle = "Money, cash stacks, debt, level and skills."
+place = 'saveSlot-0.save (one file per slot) from AppData\Local\DrugDealerSimulator\Saved\Serialized.'
 tiles = [
     ["Bank account", "/Money/Bank account"],
     ["Level", "/Player/Level"],

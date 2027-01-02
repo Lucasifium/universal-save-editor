@@ -3,7 +3,8 @@ tab = "Adventure"
 color = "rose"
 kind = ".NET BinaryFormatter (SaveManager+SaveFile)"
 markers = ["/challengeMedals", "/challengeSpaceMedals", "/saturaUnlocked"]
-subtitle = '''runb.bow from AppData\LocalLow\13AM Games\RUNBOW. The medals of the adventure and of the space adventure.'''
+subtitle = "The medals of the adventure and of the space adventure."
+place = 'runb.bow from AppData\LocalLow\13AM Games\RUNBOW.'
 tiles = [
     ["Medals", "/challengeMedals"],
 ]

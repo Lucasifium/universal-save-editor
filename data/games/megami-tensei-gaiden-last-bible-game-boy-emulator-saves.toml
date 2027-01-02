@@ -3,7 +3,8 @@ tab = "Party"
 color = "rose"
 kind = "Megami Tensei Gaiden: Last Bible save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP."
+subtitle = "You can change the money and each character's level, HP and MP."
+place = "A Game Boy save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

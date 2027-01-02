@@ -3,6 +3,7 @@ tab = "Player"
 color = "sky"
 kind = "VOEZ save"
 markers = []
+subtitle = "The keys that unlock songs."
 
 [[sections]]
 title = "Player"

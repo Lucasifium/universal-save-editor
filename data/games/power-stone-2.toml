@@ -3,7 +3,8 @@ tab = "Shop"
 color = "rose"
 kind = "Power Stone 2 save"
 markers = []
-subtitle = "A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop."
+subtitle = "The money for the Item Shop."
+place = "A .vms or .dci file of a Dreamcast memory card."
 tiles = [
     ["Money", "/Status/Money"],
 ]

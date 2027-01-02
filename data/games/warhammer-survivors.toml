@@ -2,7 +2,8 @@ name = "Warhammer Survivors"
 tab = "Coins"
 color = "coral"
 markers = ["/SilosSaveData/WH_40K/Coins", "/CollectedPaintPots"]
-subtitle = '''SaveData from the save folder of Warhammer Survivors. Coins.'''
+subtitle = "Coins."
+place = "SaveData from the save folder of Warhammer Survivors."
 tiles = [
     ["Coins", "/SilosSaveData/WH_40K/Coins"],
 ]

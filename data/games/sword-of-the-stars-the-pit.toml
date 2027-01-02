@@ -3,7 +3,8 @@ tab = "Character"
 color = "blue"
 kind = "Sword of the Stars: The Pit save"
 markers = ["/Attributes/Might"]
-subtitle = '''*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend.'''
+subtitle = "Attributes, skills, health, psi points, food and points to spend."
+place = '*.sav from %APPDATA%\Sword of the Stars - The Pit.'
 tiles = [
     ["Level", "/Character/Level"],
     ["Base health", "/Character/Base health"],

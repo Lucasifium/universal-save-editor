@@ -3,7 +3,8 @@ tab = "Travis"
 color = "brass"
 kind = "Unreal Engine save (TsaSaveGame)"
 markers = ["/mSaveGameStruct/playerAztecaStones"]
-subtitle = '''MainSaveSlot from the game's save data. Money, experience, level, Azteca stones and UE tokens.'''
+subtitle = "Money, experience, level, Azteca stones and UE tokens."
+place = "MainSaveSlot from the game's save data."
 tiles = [
     ["Money", "/mSaveGameStruct/playerMoney"],
     ["Experience", "/mSaveGameStruct/playerExperiencePoints"],

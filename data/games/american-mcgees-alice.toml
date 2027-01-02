@@ -3,7 +3,8 @@ tab = "Player"
 color = "blue"
 kind = "American McGee's Alice save"
 markers = ["/Player/Health"]
-subtitle = '''A .sav file from the game's base\save folder. Health and willpower.'''
+subtitle = "Health and willpower."
+place = "A .sav file from the game's base\\save folder."
 tiles = [
     ["Health", "/Player/Health"],
     ["Willpower", "/Player/Willpower"],

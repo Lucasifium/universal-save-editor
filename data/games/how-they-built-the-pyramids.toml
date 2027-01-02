@@ -3,7 +3,8 @@ tab = "World"
 color = "brass"
 kind = "JSON"
 markers = ["/teamCoins", "/teamUpgrades", "/pyramidBits"]
-subtitle = 'w1.json (one file per world) from AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds. Team coins, and the coins, tools and experience of every player.'
+subtitle = "Team coins, and the coins, tools and experience of every player."
+place = 'w1.json (one file per world) from AppData\LocalLow\PattezGames\How They Built the Pyramids\Saves\Worlds.'
 tiles = [["Team coins", "/teamCoins"]]
 
 [[sections]]

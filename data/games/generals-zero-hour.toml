@@ -3,7 +3,8 @@ tab = "Players"
 color = "leaf"
 kind = "Generals Zero Hour save"
 markers = ["/Players/Player 2/Money"]
-subtitle = '''<number>.sav (one file per save, named after it) from Documents\Command and Conquer Generals Zero Hour Data\Save. Money and general's points of every player.'''
+subtitle = "Money and general's points of every player."
+place = '<number>.sav (one file per save, named after it) from Documents\Command and Conquer Generals Zero Hour Data\Save.'
 tiles = [
 ]
 

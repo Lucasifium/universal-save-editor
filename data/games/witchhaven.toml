@@ -3,6 +3,7 @@ tab = "Hero"
 color = "orchid"
 kind = "Witchhaven save"
 markers = ["/Hero"]
+subtitle = "Health, armor, weapons, ammunition, scrolls and potions."
 
 [[sections]]
 title = "Hero"

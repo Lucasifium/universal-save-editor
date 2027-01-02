@@ -3,7 +3,8 @@ tab = "Player"
 color = "violet"
 kind = "A Hat in Time save"
 markers = ["/Progress/Time pieces and tasks"]
-subtitle = '''A .hat from the SaveData folder. Pons, yarn, Rift tokens and extra badge pins.'''
+subtitle = "Pons, yarn, Rift tokens and extra badge pins."
+place = "A .hat from the SaveData folder."
 tiles = [
     ["Pons", "/Progress/Pons"],
     ["Yarn", "/Progress/Yarn"],

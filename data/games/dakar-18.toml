@@ -3,7 +3,8 @@ tab = "Rally"
 color = "copper"
 kind = "Unreal Engine save (DKProfileSaveGame)"
 markers = ["/SaveData/CareerSlots", "/SaveData/ProfileGlobalStats/GeralInfo/WaypointsPassed"]
-subtitle = 'DakarSaveSlot.sav from AppData\Local\Dakar18Game\Saved\SaveGames. Career experience, fuel, vehicle damage and totals.'
+subtitle = "Career experience, fuel, vehicle damage and totals."
+place = 'DakarSaveSlot.sav from AppData\Local\Dakar18Game\Saved\SaveGames.'
 
 [[sections]]
 title = "Totals"

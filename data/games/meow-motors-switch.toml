@@ -3,7 +3,8 @@ tab = "Career"
 color = "copper"
 kind = "Unreal Engine save (PlayerSaveGame_C)"
 markers = ["/PlayerCar", "/ChampionshipsProgress", "/Score"]
-subtitle = '''PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race.'''
+subtitle = "Score and the stars of every championship race."
+place = "PlayerSettingsSave (title id 0100EBE00D5B0000)."
 tiles = [
     ["Score", "/Score"],
 ]

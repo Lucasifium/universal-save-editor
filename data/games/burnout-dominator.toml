@@ -3,6 +3,7 @@ tab = "Driver"
 color = "coral"
 kind = "Burnout Dominator save"
 markers = ["/Driver/Dominator points"]
+subtitle = "Points and medals."
 
 [[sections]]
 title = "Driver"

@@ -3,7 +3,7 @@ tab = "Story"
 color = "copper"
 kind = "And Then There Were None save"
 markers = ["/Entries"]
-subtitle = '''The state of the story under the names the game itself uses.'''
+subtitle = "The state of the story under the names the game itself uses."
 
 [[tables]]
 title = "Story"

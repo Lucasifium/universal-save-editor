@@ -3,7 +3,8 @@ tab = "Fighters"
 color = "rose"
 kind = "JSON"
 markers = ["/Slots/0/m_allCharacterData/0/Money", "/m_lastActiveSlotindex"]
-subtitle = '''Default.sav from AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata. Money and experience of all six fighters for each save slot, difficulty and New Game+.'''
+subtitle = "Money and experience of all six fighters for each save slot, difficulty and New Game+."
+place = 'Default.sav from AppData\LocalLow\WayForward Technologies\River City Girls 2\_savedata.'
 
 [[sections]]
 title = "Save slot 1"

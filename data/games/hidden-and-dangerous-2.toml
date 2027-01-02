@@ -3,7 +3,8 @@ tab = "Soldiers"
 color = "leaf"
 kind = "Hidden & Dangerous 2 save"
 markers = ["/Soldiers/1/Skill 1"]
-subtitle = '''CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them.'''
+subtitle = "The seven skills of each soldier, from 0 to 100, in the order the save keeps them."
+place = "CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron."
 
 [[tables]]
 title = "Soldiers"

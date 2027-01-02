@@ -3,7 +3,8 @@ tab = "Sides"
 color = "brass"
 kind = "Command & Conquer save"
 markers = ["/Your side/Credits"]
-subtitle = '''savegame.<number> (one file per save, named after it) from <game folder>. Credits of every side.'''
+subtitle = "Credits of every side."
+place = "savegame.<number> (one file per save, named after it) from <game folder>."
 tiles = [
     ["Mission", "/Mission"],
     ["Side", "/Your side/Name"],

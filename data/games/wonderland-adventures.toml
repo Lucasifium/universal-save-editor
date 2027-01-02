@@ -3,7 +3,8 @@ tab = "Player"
 color = "brass"
 kind = "Wonderland Adventures save"
 markers = ["/Player/Bag size"]
-subtitle = '''The values before this adventure come back when you leave it unfinished.'''
+subtitle = "Coins, stars, score and the size of the bag."
+note = "The values before this adventure come back when you leave it unfinished."
 tiles = [["Name", "/Player/Name"], ["Coins", "/Player/Coins"], ["Stars", "/Player/Stars"]]
 
 [[sections]]

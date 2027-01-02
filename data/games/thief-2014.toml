@@ -3,7 +3,9 @@ tab = "Garrett"
 color = "blue"
 kind = "Thief (2014) save"
 markers = ["/Garrett/Gold"]
-subtitle = '''Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it. Only supplies you have already found are listed. Gold, focus points, arrows, food and poppies.'''
+subtitle = "Gold, focus points, arrows, food and poppies."
+place = "Thief<slot>C.sav, the last checkpoint of the slot, or another Thief<slot> file next to it."
+note = "Only supplies you have already found are listed."
 tiles = [
     ["Gold", "/Garrett/Gold"],
     ["Focus points", "/Garrett/Focus points"],

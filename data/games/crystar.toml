@@ -3,6 +3,7 @@ tab = "Fighters"
 color = "blue"
 kind = "CRYSTAR save"
 markers = ["/Fighters/Rei/Level", "/Bag/Essence"]
+subtitle = "Essence, the level, experience and stats of all four fighters, materials and food."
 
 [[sections]]
 title = "Bag"

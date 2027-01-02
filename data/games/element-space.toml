@@ -3,7 +3,8 @@ tab = "Factions"
 color = "blue"
 kind = "XML"
 markers = ["/DOCUMENT_ROOT/ElementSpace.GameProgressData/System.Int32/2/@value"]
-subtitle = '''The savegames file from %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace. Your standing in the four values.'''
+subtitle = "Your standing in the four values."
+place = 'The savegames file from %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace.'
 
 [[sections]]
 title = "Values"

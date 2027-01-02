@@ -3,6 +3,7 @@ tab = "Fox"
 color = "copper"
 kind = "Easy Save 2 file"
 markers = ["/StarCollectibles", "/StoryObjectsAchievement"]
+subtitle = "Stars and jump height."
 
 [[sections]]
 title = "Fox"

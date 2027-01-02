@@ -2,7 +2,8 @@ name = "Agent 64: Spies Never Die"
 tab = "Campaign"
 color = "jade"
 markers = ["/MainCampaignData/StageSet", "/arenaGunUnlock", "/ChallengeLeagueUnlocked"]
-subtitle = "main.save. Cyphers, the open chapters, and what is done in every mission."
+subtitle = "Cyphers, the open chapters, and what is done in every mission."
+place = "main.save."
 tiles = [
     ["Cyphers", "/MainCampaignData/Cyphers"],
 ]

@@ -3,7 +3,8 @@ tab = "Kill team"
 color = "blue"
 kind = "Warhammer 40,000: Deathwatch campaign"
 markers = ["/Kill team/Requisition"]
-subtitle = '''dw_metagame.save from %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames. Requisition, unopened packs, and the level and experience of each marine.'''
+subtitle = "Requisition, unopened packs, and the level and experience of each marine."
+place = 'dw_metagame.save from %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames.'
 tiles = [
     ["Requisition", "/Kill team/Requisition"],
     ["Marines", "/Kill team/Marines"],

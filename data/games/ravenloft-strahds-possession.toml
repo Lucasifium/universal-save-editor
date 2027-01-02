@@ -3,6 +3,7 @@ tab = "Party"
 color = "rose"
 kind = "Ravenloft: Strahd's Possession save"
 markers = ["/Characters", "/Attributes"]
+subtitle = "Hit points, attributes, levels and experience of the party."
 
 [[tables]]
 title = "Characters"

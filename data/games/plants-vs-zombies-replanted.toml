@@ -3,7 +3,8 @@ tab = "Profile"
 color = "leaf"
 kind = "Plants vs. Zombies: Replanted profile"
 markers = ["/Adventure", "/Shop"]
-subtitle = '''0.pb.dat from %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop.'''
+subtitle = "Money, the Adventure level, game modes and Crazy Dave's shop."
+place = '0.pb.dat from %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>.'
 tiles = [
     ["Money ÷ 10", "/Adventure/Money (the game shows this × 10)"],
     ["Adventure level", "/Adventure/Current level (1–50)"],

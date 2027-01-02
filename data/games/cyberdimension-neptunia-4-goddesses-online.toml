@@ -3,7 +3,8 @@ tab = "Guild"
 color = "violet"
 kind = "Unreal Engine save (SaveEnforce_C)"
 markers = ["/SaveData/Money_40_AE7C6D824CD4904414688DACC3180872"]
-subtitle = 'SaveData<n>.sav from AppData\Local\CyberdimensionNeptunia4GoddessesOnline\Saved\SaveGames. Your money, guild rank, the totals the game keeps (money earned, enemies defeated, dungeons cleared) and the time played.'
+subtitle = "Money, guild rank, totals, and play time."
+place = 'SaveData<n>.sav from AppData\Local\CyberdimensionNeptunia4GoddessesOnline\Saved\SaveGames.'
 tiles = [
     ["Money", "/SaveData/Money_40_AE7C6D824CD4904414688DACC3180872"],
     ["Guild rank", "/SaveData/GuildRank_43_605F31164FBA852BBBF88E904413E951"],

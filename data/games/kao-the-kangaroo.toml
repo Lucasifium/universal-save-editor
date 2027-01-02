@@ -3,7 +3,8 @@ tab = "Progress"
 color = "copper"
 kind = "Unreal Engine save (KaoSaveGame)"
 markers = ["/KaoDiamondsNum_Base"]
-subtitle = '''Kao_Save.sav from %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames. Diamonds.'''
+subtitle = "Diamonds."
+place = 'Kao_Save.sav from %LOCALAPPDATA%\KaoDRMFree\Saved\SaveGames.'
 tiles = [
     ["Diamonds", "/KaoDiamondsNum_Base"],
 ]

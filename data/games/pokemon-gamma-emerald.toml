@@ -3,7 +3,8 @@ tab = "Trainer"
 color = "jade"
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/pokeDollars", "/PartyPokemonInfo", "/BirchNoteFound"]
-subtitle = '''Slot1.sav from the game's save folder. Your money.'''
+subtitle = "Your money."
+place = "Slot1.sav from the game's save folder."
 tiles = [
     ["Money", "/pokeDollars"],
 ]

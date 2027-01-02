@@ -3,7 +3,8 @@ tab = "Hero"
 color = "coral"
 kind = "Weird West save"
 markers = ["/Hero/Money"]
-subtitle = '''A .sav file from the SaveGames folder. Money, relics, ammo and supplies.'''
+subtitle = "Money, relics, ammo and supplies."
+place = "A .sav file from the SaveGames folder."
 tiles = [
     ["Money", "/Hero/Money"],
     ["Nimp relics", "/Hero/Nimp relics"],

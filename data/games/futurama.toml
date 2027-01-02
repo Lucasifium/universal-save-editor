@@ -3,6 +3,7 @@ tab = "Progress"
 color = "teal"
 kind = "Futurama save"
 markers = []
+subtitle = "Lives, health, ammunition and the gallery."
 
 [[sections]]
 title = "Progress"

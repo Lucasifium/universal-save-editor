@@ -3,7 +3,8 @@ tab = "Files"
 color = "rose"
 kind = "Fatal Frame II save"
 markers = ["/Notebooks/Bound Diary 1", "/Scraps/Final Letter"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The notebooks, old books, photos and maps found."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Notebooks"

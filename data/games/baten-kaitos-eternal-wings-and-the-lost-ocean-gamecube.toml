@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Baten Kaitos save"
 markers = ["/Party/Money", "/Characters/Kalas"]
-subtitle = "A GameCube save (.gci). You can change money and the level, HP and stats of all six characters."
+subtitle = "You can change money and the level, HP and stats of all six characters."
+place = "A GameCube save (.gci)."
 tiles = [
     ["Money", "/Party/Money"],
 ]

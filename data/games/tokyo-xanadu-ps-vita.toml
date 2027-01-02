@@ -3,6 +3,7 @@ tab = "Party"
 color = "rose"
 kind = "Tokyo Xanadu save"
 markers = ["/Party/Yen", "/Items"]
+subtitle = "Yen, and how many you have of every item you hold."
 tiles = [
     ["Yen", "/Party/Yen"],
 ]

@@ -3,7 +3,8 @@ tab = "Party"
 color = "indigo"
 kind = "Anachronox save"
 markers = ["/Party/Money"]
-subtitle = '''An anoxsave file from the save folder. Money and healing supplies.'''
+subtitle = "Money and healing supplies."
+place = "An anoxsave file from the save folder."
 tiles = [
     ["Money", "/Party/Money"],
 ]

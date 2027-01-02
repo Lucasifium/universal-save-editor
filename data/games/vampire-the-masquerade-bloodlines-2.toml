@@ -3,7 +3,9 @@ tab = "Phyre"
 color = "rose"
 kind = "Unreal Engine save (WrestlerSaveGameV2)"
 markers = ["/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerAbilityPoints.PI_PlayerAbilityPoints"]
-subtitle = '''The long-named .sav files in the numbered folders of %LOCALAPPDATA%\Bloodlines2\Steam\Saved\SaveGames. Ability points, experience, resonance and elixirs. Every save slot has its own file, so open the one you will load.'''
+subtitle = "Ability points, experience, resonance and elixirs."
+place = 'The long-named .sav files in the numbered folders of %LOCALAPPDATA%\Bloodlines2\Steam\Saved\SaveGames.'
+note = "Every save slot has its own file, so open the one you will load."
 tiles = [["Ability points", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerAbilityPoints.PI_PlayerAbilityPoints"], ["Experience", "/PropertyStorageData/Integers/~1Game~1WrestlerCommon~1GlobalProperties~1Player~1PI_PlayerExperiencePoints.PI_PlayerExperiencePoints"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Bloodstained"
 color = "rose"
 kind = "Unreal Engine save (PBSaveGameData)"
 markers = ["/Info/AreaID", "/InventoryData"]
-subtitle = '''Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag.'''
+subtitle = "Money, health and magic, shards, and everything in the bag."
+place = 'Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames.'
 tiles = [
     ["Level", "/Info/Level"],
     ["Coins", "/Info/TotalCoins"],

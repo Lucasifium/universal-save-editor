@@ -3,7 +3,8 @@ tab = "Album"
 color = "coral"
 kind = "Paper Mario: Sticker Star save"
 markers = ["/General/Album pages"]
-subtitle = "A decrypted save file (pm4_0.bin to pm4_2.bin)."
+subtitle = "Coins, HP, album pages, play time, and every sticker in the album."
+place = "A decrypted save file (pm4_0.bin to pm4_2.bin)."
 tiles = [
     ["Coins", "/General/Coins"],
     ["Album pages", "/General/Album pages"],

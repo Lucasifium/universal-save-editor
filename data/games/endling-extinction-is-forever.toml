@@ -3,7 +3,8 @@ tab = "Family"
 color = "copper"
 kind = "Endling save"
 markers = ["/Hunger of the cubs"]
-subtitle = '''ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end.'''
+subtitle = "How hungry the cubs are, and the results shown at the end."
+place = 'ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames.'
 tiles = [["Day", "/Day"], ["Hunger of the cubs", "/Hunger of the cubs"]]
 
 [[sections]]

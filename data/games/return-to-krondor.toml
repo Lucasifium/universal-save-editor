@@ -3,7 +3,8 @@ tab = "Party"
 color = "brass"
 kind = "Return to Krondor save"
 markers = ["/Party/James/Experience"]
-subtitle = '''.rtk files from the Books folder in the game's folder. Each party member's level, experience, advancement points, health and spell points, and the items they carry.'''
+subtitle = "Each party member's level, experience, advancement points, health and spell points, and the items they carry."
+place = ".rtk files from the Books folder in the game's folder."
 
 [[tables]]
 title = "Party"

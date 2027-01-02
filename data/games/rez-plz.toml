@@ -3,7 +3,8 @@ tab = "Progress"
 color = "violet"
 kind = ".NET BinaryFormatter (ReferenceData)"
 markers = ["/levelsCompleted", "/secretsFound", "/numberOfDeaths"]
-subtitle = "saveFileOneRef.dat."
+subtitle = "Finished levels, secrets and deaths."
+place = "saveFileOneRef.dat."
 tiles = [
     ["Finished levels", "/levelsCompleted"],
     ["Secrets", "/secretsFound"],

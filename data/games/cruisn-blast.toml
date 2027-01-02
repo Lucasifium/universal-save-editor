@@ -2,6 +2,7 @@ name = "Cruis'n Blast (Switch)"
 tab = "Garage"
 color = "rose"
 markers = ["/cashMoneyBank", "/nitroBank", "/unlockData/carUnlocks"]
+subtitle = "Cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track."
 
 [[sections]]
 title = "Cash"

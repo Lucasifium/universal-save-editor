@@ -3,6 +3,7 @@ tab = "Ranch"
 color = "leaf"
 kind = "Monster Rancher 4 save"
 markers = []
+subtitle = "Gold, fame, items and the monsters raised to each rank."
 
 [[sections]]
 title = "Ranch"

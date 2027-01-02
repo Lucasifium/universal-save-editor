@@ -3,7 +3,8 @@ tab = "Driver"
 color = "coral"
 kind = "XML"
 markers = ["/story/campaign/money/@value", "/story/singleMission/money/@value", "/story/campaign/upgrades"]
-subtitle = 'StorInfo.sav from Documents\ZombieDriverHD. Money, the next mission, and the weapon and car upgrades.'
+subtitle = "Money, the next mission, and the weapon and car upgrades."
+place = 'StorInfo.sav from Documents\ZombieDriverHD.'
 tiles = [
     ["Campaign money", "/story/campaign/money/@value"],
     ["Single mission money", "/story/singleMission/money/@value"],

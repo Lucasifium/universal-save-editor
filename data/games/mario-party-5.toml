@@ -3,6 +3,7 @@ tab = "Statistics"
 color = "blue"
 kind = "Mario Party 5 save"
 markers = []
+subtitle = "Total stars, Super Duel points and the board records of every character in all three files."
 
 [[sections]]
 title = "Slot 1: Statistics"

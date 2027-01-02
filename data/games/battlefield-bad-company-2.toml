@@ -3,7 +3,8 @@ tab = "Campaign"
 color = "leaf"
 kind = "Battlefield: Bad Company 2 profile"
 markers = ["/Missions"]
-subtitle = '''GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score.'''
+subtitle = "How often each mission was finished on each difficulty, kills, deaths and score."
+place = 'GameSettings.bin from Documents\BFBC2.'
 tiles = [
     ["Kills", "/Statistics/Kills"],
 ]

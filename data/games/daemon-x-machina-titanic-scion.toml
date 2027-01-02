@@ -3,7 +3,8 @@ tab = "Mercenary"
 color = "coral"
 kind = "Unreal Engine save (RexSaveGame)"
 markers = ["/Wallet/ElementReleasePoint", "/ItemInventory/ResourceList"]
-subtitle = "Auto04.sav and the other slots from the DXMTS\\Saved\\SaveGames folder. Money, points and item counts."
+subtitle = "Money, points and item counts."
+place = 'Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder.'
 tiles = [
     ["Money", "/Wallet/Money"],
 ]

@@ -2,7 +2,8 @@ name = "Contraband Police"
 tab = "Inspector"
 color = "coral"
 markers = ["/0/GameSave/Player/money", "/0/GameSave/Player/dutyPoints", "/0/GameSave/Player/rankManagerData/currentXP"]
-subtitle = '''save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves. Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage.'''
+subtitle = "Money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage."
+place = 'save_*.dat from %USERPROFILE%\AppData\LocalLow\CrazyRocks\ContrabandPolice\saves.'
 tiles = [["Money", "/0/GameSave/Player/money"], ["Experience", "/0/GameSave/Player/rankManagerData/currentXP"]]
 
 [[sections]]

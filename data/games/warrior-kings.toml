@@ -3,7 +3,8 @@ tab = "Players"
 color = "copper"
 kind = "Warrior Kings save"
 markers = ["/Players/0/Player", "/Players/0/You"]
-subtitle = '''*.sav (one file per save, named after it) from <game folder>\saved. Food, wood and gold of every player on the map.'''
+subtitle = "Food, wood and gold of every player on the map."
+place = '*.sav (one file per save, named after it) from <game folder>\saved.'
 tiles = [
 ]
 

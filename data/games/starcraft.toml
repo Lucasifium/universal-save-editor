@@ -3,7 +3,8 @@ tab = "Players"
 color = "blue"
 kind = "StarCraft save"
 markers = ["/Players"]
-subtitle = '''<save name>.sng (one file per save, named after it) from <game folder>\save\<player>. Minerals and gas of every player, in StarCraft and Brood War.'''
+subtitle = "Minerals and gas of every player, in StarCraft and Brood War."
+place = '<save name>.sng (one file per save, named after it) from <game folder>\save\<player>.'
 tiles = [
 ]
 

@@ -123,7 +123,7 @@ impl App {
         let Some(mut p) = self.patches.take() else { return };
         let mut choice = None;
         let mut open_file = false;
-        egui::Window::new(super::modal::fitted_title(ctx, tr("Cheat patches")))
+        let shown = egui::Window::new(super::modal::fitted_title(ctx, tr("Cheat patches")))
             .collapsible(false)
             .resizable(true)
             .default_size([fit(ctx, 560.0), 520.0])
@@ -230,6 +230,9 @@ impl App {
                     }
                 });
             });
+        if let Some(w) = shown {
+            modal::mark_dialog(ctx, w.response.layer_id);
+        }
         match choice {
             Some(true) => self.apply_patches(&p),
             Some(false) => {}

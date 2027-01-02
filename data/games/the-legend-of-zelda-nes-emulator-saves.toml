@@ -3,7 +3,8 @@ tab = "Link"
 color = "leaf"
 kind = "The Legend of Zelda (NES) save"
 markers = ["/Info/Slots in use"]
-subtitle = "An NES save from an emulator or a cartridge."
+subtitle = "Rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level."
+place = "An NES save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

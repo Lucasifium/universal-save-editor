@@ -3,7 +3,8 @@ tab = "Sides"
 color = "coral"
 kind = "Command & Conquer: Red Alert 3 save"
 markers = ["/Sides/You/Credits"]
-subtitle = '''<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission.'''
+subtitle = "Your credits and those of the other sides in a campaign mission."
+place = '<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3.'
 tiles = [["Credits", "/Sides/You/Credits"]]
 
 [[tables]]

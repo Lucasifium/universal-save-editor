@@ -3,7 +3,8 @@ tab = "Story"
 color = "blue"
 kind = "INI / config"
 markers = ["/SM_Coins", "/SM_Progress_Chapter"]
-subtitle = '''savedata.dat from the game's own folder. Coins and the experience of every fighter in story mode.'''
+subtitle = "Coins and the experience of every fighter in story mode."
+place = "savedata.dat from the game's own folder."
 tiles = [
     ["Coins", "/SM_Coins"],
     ["Chapter", "/SM_Progress_Chapter"],

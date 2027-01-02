@@ -3,7 +3,8 @@ tab = "Rayman"
 color = "violet"
 kind = "GameMaker data"
 markers = ["/tings", "/healthmax", "/betillaupgrade"]
-subtitle = '''rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\RaymanRedemption, one file per slot. Tings, lives and health.'''
+subtitle = "Tings, lives and health."
+place = 'rayrede1.txt to rayrede3.txt from %LOCALAPPDATA%\RaymanRedemption, one file per slot.'
 tiles = [
     ["Tings", "/tings"],
     ["Lives", "/lives"],

@@ -3,6 +3,7 @@ tab = "Pilot"
 color = "copper"
 kind = "Rogue Squadron 3D pilot"
 markers = ["/Pilot"]
+subtitle = "Rank and medals."
 
 [[sections]]
 title = "Pilot"

@@ -2,7 +2,8 @@ name = "Good Job! (Switch)"
 tab = "Office"
 color = "blue"
 markers = ["/keyToData/Paladin.Worker.Progression.CheatSaveData"]
-subtitle = '''SaveFile from the game's save data. Switches that open every floor, level and costume.'''
+subtitle = "Switches that open every floor, level and costume."
+place = "SaveFile from the game's save data."
 
 [[sections]]
 title = "Unlock everything"

@@ -3,6 +3,7 @@ tab = "Items"
 color = "violet"
 kind = "CyberMage save"
 markers = ["/Items"]
+subtitle = "Ammunition, medicine and armor plates."
 
 [[lists]]
 title = "Items"

@@ -3,7 +3,8 @@ tab = "Save"
 color = "rose"
 kind = "Zoids Legacy save"
 markers = ["/G"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Money."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Money"

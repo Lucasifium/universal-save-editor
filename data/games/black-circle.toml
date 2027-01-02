@@ -2,7 +2,8 @@ name = "Black Circle: A Carol Reed Mystery"
 tab = "Inventory"
 kind = "Wintermute Engine save"
 markers = ["/Story/the_tut_back_arrow/Value"]
-subtitle = "save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses."
+subtitle = "Items, and the state of the story under the names the game uses."
+place = "save<NNN>.dsv from the game's own save folder."
 
 [[tables]]
 title = "Items"

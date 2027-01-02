@@ -2,7 +2,9 @@ name = "TerraTech"
 tab = "Prospector"
 color = "copper"
 markers = ["/0/m_CorpLicenceLevels", "/1/m_SaveDataJSON/ManPlayer/m_Money"]
-subtitle = '<name>.sav from Documents\My Games\TerraTech\Saves\<profile>\Campaign. Money and the license level and experience with every corporation. Levels count from 0, so level 4 is the grade the game calls 5.'
+subtitle = "Money and the license level and experience with every corporation."
+place = '<name>.sav from Documents\My Games\TerraTech\Saves\<profile>\Campaign.'
+note = "Levels count from 0, so level 4 is the grade the game calls 5."
 tiles = [
     ["Money", "/1/m_SaveDataJSON/ManPlayer/m_Money"],
 ]

@@ -3,7 +3,8 @@ tab = "Heroes"
 color = "coral"
 kind = "Fantasy Sango 5 save"
 markers = ["/Party/Money"]
-subtitle = '''A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes.'''
+subtitle = "Money, items, and the experience, health and stats of your heroes."
+place = "A saved game from the game's save folder."
 tiles = [
     ["Money", "/Party/Money"],
 ]

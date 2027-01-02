@@ -3,7 +3,8 @@ tab = "Party"
 color = "coral"
 kind = "Tales of the Abyss save"
 markers = ["/Party/Gald", "/Items/Apple Gel"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items."
+subtitle = "You can change Gald, level and experience of every character, HP and TP, and items."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Gald", "/Party/Gald"],
 ]

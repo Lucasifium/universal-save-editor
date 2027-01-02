@@ -3,7 +3,8 @@ tab = "Rider"
 color = "copper"
 kind = "Mad Riders profile"
 markers = ["/Rider/Experience"]
-subtitle = '''pc.pro from MadRiders\out\profiles. Experience.'''
+subtitle = "Experience."
+place = 'pc.pro from MadRiders\out\profiles.'
 tiles = [
     ["Experience", "/Rider/Experience"],
     ["Achievements", "/Rider/Achievements"],

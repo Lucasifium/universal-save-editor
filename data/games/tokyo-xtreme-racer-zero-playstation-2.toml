@@ -3,7 +3,8 @@ tab = "Garage"
 color = "indigo"
 kind = "Tokyo Xtreme Racer Zero save"
 markers = ["/General/Money"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Money and days."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Money", "/General/Money"],
 ]

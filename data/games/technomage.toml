@@ -3,6 +3,7 @@ tab = "Hero"
 color = "violet"
 kind = "TechnoMage save"
 markers = ["/Hero"]
+subtitle = "Attributes, gold, potions, arrows and magic cubes."
 
 [[sections]]
 title = "Hero"

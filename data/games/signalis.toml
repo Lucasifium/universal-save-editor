@@ -3,7 +3,8 @@ tab = "SIGNALIS"
 color = "coral"
 kind = "SIGNALIS save"
 markers = ["/Elster/Health"]
-subtitle = '''cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture.'''
+subtitle = "Health, supplies and ammunition, and the rounds in each weapon."
+place = 'cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder.'
 tiles = [
     ["Health", "/Elster/Health"],
 ]

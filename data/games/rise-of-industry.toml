@@ -3,7 +3,8 @@ tab = "Company"
 color = "copper"
 kind = "Rise of Industry save"
 markers = ["/Company/Money"]
-subtitle = '''*.sav from %APPDATA%\RiseOfIndustry. Money, and unlimited money on or off.'''
+subtitle = "Money, and unlimited money on or off."
+place = '*.sav from %APPDATA%\RiseOfIndustry.'
 tiles = [["Money", "/Company/Money"]]
 
 [[sections]]

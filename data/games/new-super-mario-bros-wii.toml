@@ -3,7 +3,8 @@ tab = "Mario"
 color = "coral"
 kind = "New Super Mario Bros. Wii save"
 markers = []
-subtitle = "wiimj2d.sav, as an emulator keeps it."
+subtitle = "Score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels."
+place = "wiimj2d.sav, as an emulator keeps it."
 
 [[tables]]
 title = "Status"

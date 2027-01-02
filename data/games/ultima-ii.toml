@@ -3,7 +3,8 @@ tab = "Character"
 color = "blue"
 kind = "Ultima II save"
 markers = ["/Character/Gold", "/Items/Tri-Lithium"]
-subtitle = '''The PLAYER file from the game's folder. Hit points, gold, food, attributes, supplies, weapons, armor, spells and items.'''
+subtitle = "Hit points, gold, food, attributes, supplies, weapons, armor, spells and items."
+place = "The PLAYER file from the game's folder."
 tiles = [
     ["Gold", "/Character/Gold"],
     ["Food", "/Character/Food"],

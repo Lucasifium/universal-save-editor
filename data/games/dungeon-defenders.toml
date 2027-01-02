@@ -3,7 +3,8 @@ tab = "Heroes"
 color = "violet"
 kind = "Dungeon Defenders heroes"
 markers = ["/Heroes"]
-subtitle = '''DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points.'''
+subtitle = "Levels, experience and points."
+place = "DunDefHeroes.dun, with the heroes you play offline."
 
 [[tables]]
 title = "Heroes"

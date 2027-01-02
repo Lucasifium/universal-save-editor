@@ -3,7 +3,8 @@ tab = "Survivors"
 color = "coral"
 kind = "Shadowgrounds: Survivor save"
 markers = ["/Marine/Weapon parts"]
-subtitle = '''A .dhs file from the Save folder of your profile. Weapons, ammo, medikits and parts for all three survivors.'''
+subtitle = "Weapons, ammo, medikits and parts for all three survivors."
+place = "A .dhs file from the Save folder of your profile."
 tiles = [
     ["Play time", "/Save/Time played"],
     ["Kills", "/Save/Kills"],

@@ -3,7 +3,8 @@ tab = "Characters"
 color = "blue"
 kind = "Shining Soul II save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Stats, status points and skill points."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

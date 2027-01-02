@@ -3,7 +3,9 @@ tab = "Hero"
 color = "brass"
 kind = "Unreal Engine save (GrimSaveGameData)"
 markers = ["/m_SerializedSaveGameData/DataArray/=TQ2CharacterAttributes/m_CharacterLevel"]
-subtitle = '''<hero>_Data_Player.sav from %LOCALAPPDATA%\TQ2\Saved\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav.'''
+subtitle = "Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried."
+place = '<hero>_Data_Player.sav from %LOCALAPPDATA%\TQ2\Saved\SaveGames (Early Access saves; a later game update may change the layout).'
+note = "An attribute still at 0 isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav."
 tiles = [
     ["Level", "/m_SerializedSaveGameData/DataArray/=TQ2CharacterAttributes/m_CharacterLevel"],
 ]

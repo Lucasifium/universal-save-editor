@@ -3,7 +3,8 @@ tab = "Rodan"
 color = "coral"
 kind = "Collapse: The Rage save"
 markers = ["/Save/Level", "/Player/Health"]
-subtitle = '''A picture (.jpg) from saveGame\profile.<name> in the game's folder, with the save inside. Health and ammo.'''
+subtitle = "Health and ammo."
+place = "A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside."
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

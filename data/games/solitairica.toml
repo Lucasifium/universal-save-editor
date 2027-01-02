@@ -3,7 +3,8 @@ tab = "Profile"
 color = "violet"
 kind = "Unreal Engine save (Profile)"
 markers = ["/WildstoneCount", "/UniquePosturesBattled"]
-subtitle = '''Profile.sav from %LOCALAPPDATA%\Solitairica\Saved\SaveGames. Wildstones, which buy new decks and upgrades.'''
+subtitle = "Wildstones, which buy new decks and upgrades."
+place = 'Profile.sav from %LOCALAPPDATA%\Solitairica\Saved\SaveGames.'
 tiles = [
     ["Wildstones", "/WildstoneCount"],
 ]

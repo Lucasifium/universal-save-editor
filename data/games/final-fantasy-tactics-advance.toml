@@ -3,7 +3,8 @@ tab = "Clan"
 color = "blue"
 kind = "Final Fantasy Tactics Advance save"
 markers = []
-subtitle = "The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item."
+subtitle = "Gil, every clan member's level, stats and abilities, and every item."
+place = "The cartridge save of the American or European game, from an emulator or a cartridge reader."
 
 [[tables]]
 title = "Status"

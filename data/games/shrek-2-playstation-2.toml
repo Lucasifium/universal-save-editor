@@ -3,6 +3,7 @@ tab = "Progress"
 color = "leaf"
 kind = "Shrek 2 (PlayStation 2) save"
 markers = []
+subtitle = "Unlocked levels, upgrades and snapshots."
 
 [[sections]]
 title = "Progress"

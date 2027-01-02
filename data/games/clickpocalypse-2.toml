@@ -2,7 +2,8 @@ name = "Clickpocalypse II"
 tab = "Party"
 color = "brass"
 markers = ["/party/gold", "/dungeonManagerState", "/shopManager/collectedGold"]
-subtitle = '''save* from the game's save folder. The party's gold and experience.'''
+subtitle = "The party's gold and experience."
+place = "save* from the game's save folder."
 tiles = [
     ["Gold", "/party/gold"],
     ["Experience", "/party/experiencePoints"],

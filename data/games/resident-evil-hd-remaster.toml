@@ -3,7 +3,8 @@ tab = "Items"
 color = "coral"
 kind = "Resident Evil HD Remaster save"
 markers = ["/Items"]
-subtitle = '''biodata.bin from Steam\userdata\<account>\304240\remote. The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file.'''
+subtitle = "The ammo, herbs, sprays, ink ribbons and defense items you carry or keep in the item box, for every save in the file."
+place = 'biodata.bin from Steam\userdata\<account>\304240\remote.'
 
 [[tables]]
 title = "Items"

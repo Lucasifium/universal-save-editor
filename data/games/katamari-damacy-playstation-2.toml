@@ -3,6 +3,7 @@ tab = "Presents"
 color = "rose"
 kind = "Katamari Damacy save"
 markers = []
+subtitle = "Presents found."
 
 [[tables]]
 title = "Presents"

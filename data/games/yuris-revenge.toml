@@ -3,7 +3,8 @@ tab = "Sides"
 color = "violet"
 kind = "Yuri's Revenge save"
 markers = ["/Your side/Credits"]
-subtitle = '''<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side.'''
+subtitle = "Credits of every side."
+place = "<save name>.sav (one file per save, named after it) from <game folder>."
 tiles = [
     ["Side", "/Your side/Name"],
     ["Credits", "/Your side/Credits"],

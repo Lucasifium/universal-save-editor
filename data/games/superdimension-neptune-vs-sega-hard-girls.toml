@@ -3,7 +3,8 @@ tab = "Party"
 color = "blue"
 kind = "Superdimension Neptune VS Sega Hard Girls save"
 markers = ["/Characters"]
-subtitle = '''data0000.sav (one file per slot) from Steam\userdata\<account>\571530\remote. Each character's level, experience, HP and SP.'''
+subtitle = "Each character's level, experience, HP and SP."
+place = 'data0000.sav (one file per slot) from Steam\userdata\<account>\571530\remote.'
 
 [[tables]]
 title = "Characters"

@@ -3,7 +3,8 @@ tab = "Player"
 color = "coral"
 kind = "Unreal Engine save (MHFactSystemSecuredSave)"
 markers = ["/IntFacts/=?Tag~1TagName=FactSystem.Local.Persistent.Currency.Gold/Value", "/SaveHash"]
-subtitle = '''PKSave_PlayerCore_N.sav. Your gold and Ancient Souls.'''
+subtitle = "Your gold and Ancient Souls."
+place = "PKSave_PlayerCore_N.sav."
 tiles = [
     ["Gold", "/IntFacts/=?Tag~1TagName=FactSystem.Local.Persistent.Currency.Gold/Value"],
     ["Ancient Souls", "/IntFacts/=?Tag~1TagName=FactSystem.Local.Persistent.Currency.AncientSouls/Value"],

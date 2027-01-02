@@ -3,7 +3,8 @@ tab = "Lara"
 color = "indigo"
 kind = "Tomb Raider: Chronicles save"
 markers = ["/Lara/Small medipacks"]
-subtitle = '''A savegame file from the game folder. Medipacks, flares, weapons and ammo.'''
+subtitle = "Medipacks, flares, weapons and ammo."
+place = "A savegame file from the game folder."
 tiles = [
     ["Level name", "/Lara/Level name"],
     ["Save number", "/Lara/Save number"],

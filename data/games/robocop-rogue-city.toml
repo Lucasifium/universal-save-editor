@@ -3,7 +3,8 @@ tab = "Murphy"
 color = "blue"
 kind = "RoboCop: Rogue City save"
 markers = ["/Murphy/Free skill points", "/Skills"]
-subtitle = '''*.sav from %LOCALAPPDATA%\RoboCop\Saved\SaveGames. Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business.'''
+subtitle = "Free skill points, all eight skills, OCP batteries, pipe bombs and ammo, in the game and Unfinished Business."
+place = '*.sav from %LOCALAPPDATA%\RoboCop\Saved\SaveGames.'
 tiles = [
     ["Free skill points", "/Murphy/Free skill points"],
     ["Level", "/Murphy/Level"],

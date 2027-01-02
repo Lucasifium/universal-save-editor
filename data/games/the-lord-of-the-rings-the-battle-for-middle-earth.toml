@@ -3,7 +3,9 @@ tab = "Units"
 color = "brass"
 kind = "The Battle for Middle-earth save"
 markers = ["/Units/1/Level"]
-subtitle = '''A campaign .sav file from the Save folder. Every unit that has fought in your armies is listed. Skirmish saves can't be opened here. Units, levels, experience and kills.'''
+subtitle = "Units, levels, experience and kills."
+place = "A campaign .sav file from the Save folder."
+note = "Skirmish saves can't be opened here."
 tiles = []
 
 [[tables]]

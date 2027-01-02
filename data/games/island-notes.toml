@@ -2,6 +2,7 @@ name = "Island Notes"
 tab = "Items"
 color = "leaf"
 markers = ["/wupinjihe", "/Jiaosehaogan", "/Jiaosemingjiesuo"]
+subtitle = "How many of each item you carry."
 tiles = [
 ]
 

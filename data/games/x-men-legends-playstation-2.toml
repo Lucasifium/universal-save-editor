@@ -3,7 +3,8 @@ tab = "Heroes"
 color = "indigo"
 kind = "X-Men Legends save"
 markers = ["/General/Danger Room credits", "/Heroes/Beast/Strike"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The stats and points of every hero, Danger Room credits."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[sections]]
 title = "General"

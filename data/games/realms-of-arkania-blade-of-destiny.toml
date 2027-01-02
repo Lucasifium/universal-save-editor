@@ -3,6 +3,7 @@ tab = "Party"
 color = "leaf"
 kind = "Realms of Arkania: Blade of Destiny save"
 markers = ["/Characters"]
+subtitle = "Each character's money, life points, attributes and skills."
 
 [[tables]]
 title = "Characters"

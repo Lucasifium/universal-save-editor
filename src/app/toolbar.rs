@@ -104,7 +104,8 @@ impl App {
     /// "Changes (3)"; `short` leaves the word to the tooltip and shows the icon and the number.
     fn changes_toggle(&mut self, ui: &mut egui::Ui, short: bool) {
         // The selected colours: white on the light theme's pale selection could not be read.
-        let color = if self.show_changes { ui.visuals().selection.stroke.color } else { ui.visuals().text_color() };
+        let on = self.changes_shown();
+        let color = if on { ui.visuals().selection.stroke.color } else { ui.visuals().text_color() };
         let n = self.change_count();
         let some = self.dirty && n > 0;
         let label = if some { trf("Changes ({0})", &[&n]) } else { tr("Changes").to_string() };
@@ -117,12 +118,12 @@ impl App {
         let text = widgets::icon_text_colored(ui, icon::HISTORY, &shown, color);
         // A selected button is drawn square unless told otherwise: keep its neighbours' corners.
         let rounding = ui.visuals().widgets.inactive.rounding;
-        let r = ui.add(egui::Button::new(text).selected(self.show_changes).rounding(rounding).min_size(egui::vec2(width, 0.0)));
+        let r = ui.add(egui::Button::new(text).selected(on).rounding(rounding).min_size(egui::vec2(width, 0.0)));
         if r.clicked() {
-            self.show_changes = !self.show_changes;
+            self.set_changes_shown(!on);
         }
         // Its text starts with an icon glyph: the screen reader gets the words and the on/off state.
-        let (on, enabled) = (self.show_changes, r.enabled());
+        let (on, enabled) = (self.changes_shown(), r.enabled());
         r.widget_info(|| egui::WidgetInfo::selected(egui::WidgetType::SelectableLabel, enabled, on, &label));
         let hint = tr("List everything you've changed since the last save");
         r.on_hover_text(if short { format!("{}\n{hint}", tr("Changes")) } else { hint.to_string() });

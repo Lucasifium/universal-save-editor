@@ -3,7 +3,8 @@ tab = "Team"
 color = "copper"
 kind = "Robot Wars: Arenas of Destruction (PS2) save"
 markers = []
-subtitle = '''player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash.'''
+subtitle = "Your team's cash."
+place = "player.dat from the game's save folder on a PlayStation 2 memory card."
 tiles = []
 
 [[sections]]

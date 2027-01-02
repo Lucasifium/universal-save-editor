@@ -226,6 +226,7 @@ pub fn undertale(ui: &mut Ui, cx: &mut GameCtx) {
     let name = cx.text(&k("Name")).filter(|n| !n.is_empty()).unwrap_or_else(|| "Human".into());
     let lv = cx.int(&k("LV")).unwrap_or(1);
     let max_hp = cx.num(&k("Max HP")).unwrap_or(20.0);
+    hero(ui, UT_YELLOW, "", "", |_| {});
     ut_box(ui, |ui| {
         ui.label(mono(format!("{name}   LV {lv}"), 26.0, Color32::WHITE));
         ui.horizontal(|ui| {

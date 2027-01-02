@@ -3,7 +3,8 @@ tab = "Levels"
 color = "blue"
 kind = "Sly Cooper and the Thievius Raccoonus save"
 markers = ["/Sly/Lucky horseshoe", "/Clue bottles"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials."
+subtitle = "You can change lives, coins, levels, clue bottles, vaults and time trials."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Lives", "/Sly/Lives"],
     ["Coins", "/Sly/Coins"],

@@ -3,7 +3,8 @@ tab = "Cole"
 color = "blue"
 kind = "Atelier Escha & Logy save"
 markers = ["/Resources/Cole"]
-subtitle = "A save taken off the console unlocked. You can change the Cole."
+subtitle = "You can change the Cole."
+place = "A save taken off the console unlocked."
 
 [[sections]]
 title = "Resources"

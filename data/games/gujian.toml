@@ -3,7 +3,8 @@ tab = "Party"
 color = "sky"
 kind = "GuJian save"
 markers = ["/Party/Money", "/Heroes"]
-subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''
+subtitle = "Money and the party's levels, experience and health."
+place = "A saved game from the game's save folder."
 tiles = [
     ["Money", "/Party/Money"],
 ]
