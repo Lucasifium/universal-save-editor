@@ -1914,7 +1914,9 @@ mod list_box_tests {
             }
         }
         let mut bad = vec![];
-        walk(&std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src"), &mut bad);
+        for dir in base::repo::sources() {
+            walk(&dir, &mut bad);
+        }
         assert!(bad.is_empty(), "use ScrollArea::..show_list instead of max_height at: {bad:?}");
     }
 }

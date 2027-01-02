@@ -92,7 +92,7 @@ if (Want 'web') {
     # The browser version, into docs\app\ (published with the website; commit it).
     if (Get-Command wasm-bindgen -ErrorAction SilentlyContinue) {
         Write-Host '== Browser version' -ForegroundColor Cyan
-        Run cargo rustc --profile web --lib --crate-type cdylib --target wasm32-unknown-unknown
+        Run cargo rustc -p universal_save_editor --profile web --lib --crate-type cdylib --target wasm32-unknown-unknown
         Remove-Item -Recurse -Force docs\app -ErrorAction SilentlyContinue
         Run wasm-bindgen --target web --no-typescript --out-dir docs\app target\wasm32-unknown-unknown\web\universal_save_editor.wasm
         Run python -I web\finish.py docs\app
@@ -114,7 +114,7 @@ if ($Only -contains 'android') {
         Set-Item "env:CARGO_TARGET_$($up)_LINKER" "$NdkBin\$($t)26-clang.cmd"
         # 16 KB pages: required for Android 15+ devices that use them.
         Set-RustFlags @('-C', 'link-arg=-Wl,-z,max-page-size=16384')
-        Run cargo rustc --release --lib --crate-type cdylib --target $t
+        Run cargo rustc -p universal_save_editor --release --lib --crate-type cdylib --target $t
         $so = "target\$t\release\libuniversal_save_editor.so"
         Run "$NdkBin\llvm-strip.exe" --strip-unneeded $so -o "target\$t\release\libuniversal_save_editor.stripped.so"
         $stage = "target\apk\lib-$($abi[0])"

@@ -143,6 +143,6 @@ source states the game's own limit. A value that is already higher in a save sta
 
 ## Moving a Rust screen here
 
-`DUMP_GAMES="Game name|Other game" cargo test --release --lib dump_definitions -- --ignored`
+`DUMP_GAMES="Game name|Other game" cargo test --profile tests -p universal_save_editor --lib dump_definitions -- --ignored`
 writes `data/games/<name>.toml` for the named Rust screens. Delete the Rust table afterwards
 and run the full tests.

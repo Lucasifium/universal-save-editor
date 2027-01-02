@@ -47,6 +47,7 @@
 - Titles can have one colour for every game instead of a different one for each. The switch is in the Colours window, in the View menu.
 - Fixed: in a narrow window the limit under a number could be half covered by the next row.
 - A message in the status bar that is too long for a small window now takes more lines instead of ending in "...", and the "Names from game data" badge no longer takes a line of its own.
+- Fixed: on a small phone screen the Backup space window cut off the number and size of the backups.
 
 ## 1.2.2
 

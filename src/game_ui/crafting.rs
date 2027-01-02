@@ -1282,7 +1282,7 @@ mod tests {
         assert_eq!(e, vec![(format!("{l}/3"), json!(32699)), (format!("{l}/4"), json!(8874)), (format!("{l}/5"), json!(27768))]);
         assert!(onimusha_appearance_list(&ctx(&json!({"SaveData": {"Slots": [slot(1)]}}))).is_none());
 
-        let names = include_str!("../fmt/data/onimusha_items.tsv");
+        let names = include_str!("data/onimusha_items.tsv");
         for (id, n) in ONIMUSHA {
             assert!(names.lines().any(|l| l == format!("{id}\t{n}")), "{n}");
         }

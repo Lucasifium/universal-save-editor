@@ -2,7 +2,7 @@
 //! each character's experience, HP, MP and bonus stats, each Vision's awakening and mastery
 //! points, item quantities and the artifacts you hold.
 //!
-//! Item, character and level-curve data (`src/fmt/data/ffr.json`) comes from the MIT-licensed
+//! Item, character and level-curve data (`src/game_ui/data/ffr.json`) comes from the MIT-licensed
 //! ffr-save-editor (Jesús Seijas); see THIRD_PARTY_NOTICES.md.
 
 use crate::i18n::{tr, trf};
@@ -22,7 +22,7 @@ struct Data {
 fn data() -> &'static Data {
     static D: OnceLock<Data> = OnceLock::new();
     D.get_or_init(|| {
-        let v: Value = serde_json::from_str(crate::packed_text!("fmt/data/ffr.json")).unwrap_or_default();
+        let v: Value = serde_json::from_str(packed_text!("game_ui/data/ffr.json")).unwrap_or_default();
         let strs = |k: &str| -> HashMap<String, String> {
             v[k].as_object().map(|m| m.iter().filter_map(|(a, b)| Some((a.clone(), b.as_str()?.to_string()))).collect()).unwrap_or_default()
         };

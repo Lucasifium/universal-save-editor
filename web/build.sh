@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.."
 # the last matching prefix wins, so the most specific goes last).
 sep=$'\x1f'
 export CARGO_ENCODED_RUSTFLAGS="--remap-path-prefix=$HOME=~${sep}--remap-path-prefix=${RUSTUP_HOME:-$HOME/.rustup}=/rustup${sep}--remap-path-prefix=${CARGO_HOME:-$HOME/.cargo}=/cargo"
-cargo rustc --profile web --lib --crate-type cdylib --target wasm32-unknown-unknown
+cargo rustc -p universal_save_editor --profile web --lib --crate-type cdylib --target wasm32-unknown-unknown
 out=docs/app
 rm -rf "$out"
 mkdir -p "$out"

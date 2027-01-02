@@ -253,7 +253,7 @@ impl App {
         if opts.read_as == formats::ReadAs::NoScreen {
             screens.clear();
         }
-        let game = opts.screen.filter(|g| screens.contains(g)).or(screens.first().copied());
+        let game = opts.screen.as_ref().and_then(|id| screens.iter().copied().find(|g| g.id() == *id)).or(screens.first().copied());
         if screens.len() < 2 {
             screens.clear();
         }

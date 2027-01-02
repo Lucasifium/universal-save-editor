@@ -1,6 +1,6 @@
 //! Round-trip agreement over real sample saves and changed copies of them (ignored by default):
 //!
-//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --release roundtrip_fuzz -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --profile tests roundtrip_fuzz -- --ignored --nocapture
 //!
 //! `mutation_fuzz` asks whether a save survives one unchanged re-save. This asks whether the
 //! reader and the writer agree with each other over several steps, for the file itself and for
@@ -14,9 +14,9 @@
 //! `SAVE_EDITOR_FUZZ_SEED` and `SAVE_EDITOR_FUZZ_OUT=dir` work as in `mutation_fuzz`;
 //! `SAVE_EDITOR_FUZZ_TRACE=1` shows where a panic happened.
 
-use crate::corpus_sweep::{fields, get, plausible, same_value};
+use reader::sample_values::{fields, first_difference, get, panic_text, plausible, root, same_value, Rng};
 use crate::formats::{decode_with, encode, same_layers, verified, Content, Options};
-use crate::mutate_fuzz::{panic_text, Rng, Seed, Worker, OPENED};
+use crate::mutate_fuzz::{Seed, Worker, OPENED};
 use serde_json::Value;
 use std::panic::{catch_unwind, AssertUnwindSafe};
 use std::path::{Path, PathBuf};
@@ -99,7 +99,7 @@ fn check(bytes: &[u8], opts: &Options, _exact: bool) -> Option<String> {
             }
             if !verified(&back.content, &c) {
                 // The app refuses this write (the read-back check), so it is reported, not unsafe.
-                let other = first_difference(crate::corpus_sweep::root(&c), crate::corpus_sweep::root(&back.content), String::new()).unwrap_or_default();
+                let other = first_difference(root(&c), root(&back.content), String::new()).unwrap_or_default();
                 return Some(format!("EDIT CHANGES OTHER VALUES ({p} = {stored}; first other: {other})"));
             }
             match encode(&back.layers, &back.content) {
@@ -121,18 +121,6 @@ fn check(bytes: &[u8], opts: &Options, _exact: bool) -> Option<String> {
     match r {
         Ok(found) => found,
         Err(e) => Some(format!("PANIC: {}", panic_text(&*e))),
-    }
-}
-
-/// Where two views first differ, with both values.
-pub(crate) fn first_difference(a: Option<&Value>, b: Option<&Value>, at: String) -> Option<String> {
-    match (a, b) {
-        (Some(Value::Object(x)), Some(Value::Object(y))) => {
-            x.keys().chain(y.keys().filter(|k| !x.contains_key(*k))).find_map(|k| first_difference(x.get(k), y.get(k), format!("{at}/{k}")))
-        }
-        (Some(Value::Array(x)), Some(Value::Array(y))) => (0..x.len().max(y.len())).find_map(|i| first_difference(x.get(i), y.get(i), format!("{at}/{i}"))),
-        (x, y) if x == y => None,
-        (x, y) => Some(format!("{at}: {} -> {}", x.map_or("nothing".into(), Value::to_string), y.map_or("nothing".into(), Value::to_string))),
     }
 }
 

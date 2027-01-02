@@ -1,10 +1,21 @@
+[workspace]
+members = ["crates/*"]
+# A plain `cargo build` or `cargo test` covers every crate, not only the program.
+default-members = [".", "crates/*"]
+
+[workspace.package]
+edition = "2021"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/Lucasifium/universal-save-editor"
+
 [package]
 name = "universal_save_editor"
 version = "1.3.0"
-edition = "2021"
+edition.workspace = true
 description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 2160+ PC games and 830+ console games"
-license = "GPL-3.0-or-later"
-repository = "https://github.com/Lucasifium/universal-save-editor"
+license.workspace = true
+repository.workspace = true
+default-run = "UniversalSaveEditor"
 
 [lib]
 name = "universal_save_editor"
@@ -13,16 +24,50 @@ path = "src/lib.rs"
 [[bin]]
 name = "UniversalSaveEditor"
 path = "src/main.rs"
+# It only starts the library, which has the tests.
+test = false
 
 [features]
 # Builds the pieces web/parity.sh compares the browser and desktop versions with.
 parity = []
 
-[[example]]
+[[bin]]
 name = "parity"
+path = "src/parity_main.rs"
+test = false
 required-features = ["parity"]
 
 [dependencies]
+base.workspace = true
+engines.workspace = true
+reader.workspace = true
+games.workspace = true
+eframe.workspace = true
+ab_glyph.workspace = true
+serde_json.workspace = true
+flate2.workspace = true
+num-bigint.workspace = true
+zip.workspace = true
+toml_edit.workspace = true
+serde.workspace = true
+sys-locale.workspace = true
+zstd.workspace = true
+md-5.workspace = true
+
+[workspace.dependencies]
+# The parts of the editor, lowest first (see "How the code is laid out" in BUILDING.md).
+pack = { path = "crates/pack" }
+base = { path = "crates/base" }
+engines = { path = "crates/engines" }
+formats_a_c = { path = "crates/formats_a_c" }
+formats_d_f = { path = "crates/formats_d_f" }
+formats_g_l = { path = "crates/formats_g_l" }
+formats_m_o = { path = "crates/formats_m_o" }
+formats_p_r = { path = "crates/formats_p_r" }
+formats_s_t = { path = "crates/formats_s_t" }
+formats_u_z = { path = "crates/formats_u_z" }
+reader = { path = "crates/reader" }
+games = { path = "crates/games" }
 eframe = "0.29"
 # Font measurements, to line up fallback fonts with the program's own (egui uses it already).
 ab_glyph = "0.2"
@@ -35,13 +80,13 @@ base64 = "0.22"
 lz-str = "0.2"
 zip = { version = "2", default-features = false, features = ["deflate"] }
 # Packs tighter than the games do, for saves that have to keep their exact size.
-zopfli = { version = "0.8", default-features = false, features = ["std"] }
+zopfli = { version = "0.8", default-features = false, features = ["std", "zlib"] }
 # Minecraft Bedrock worlds keep their players in a LevelDB database (read and written in memory).
 rusty-leveldb = { version = "4", default-features = false }
 # Re-signing Ren'Py 8.1+ saves with the player's own local key (ECDSA P-256 / SHA-1).
 p256 = "0.13"
 sha1 = "0.10"
-# The table behind the compact map of a document's values (src/pointers.rs).
+# The table behind the compact map of a document's values (crates/base/src/pointers.rs).
 hashbrown = { version = "0.15", default-features = false }
 # Structured formats.
 toml_edit = { version = "0.22", features = ["serde"] }
@@ -89,16 +134,19 @@ encoding_rs = "0.8"
 # Diablo II characters and shared stashes: the bit-packed item lists, read and written exactly.
 d2s = { version = "0.1", default-features = false, features = ["embedded-data"] }
 
+# Not in the browser version: SQLite is C built against the platform's C library, and there
+# are no installed games to load Oodle from.
+rusqlite = { version = "0.44", features = ["bundled"] }
+# Oodle: the library games install is loaded at run time (crates/base/src/oodle.rs); none of it is shipped.
+libloading = "0.8"
+js-sys = "0.3"
+
 # The computer's time zone (already among the dependencies).
 [target.'cfg(unix)'.dependencies]
 libc = "0.2"
 
-# Not in the browser version: SQLite is C built against the platform's C library, and there
-# are no installed games to load Oodle from.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-rusqlite = { version = "0.44", features = ["bundled"] }
-# Oodle: the library games install is loaded at run time (src/oodle.rs); none of it is shipped.
-libloading = "0.8"
+rusqlite.workspace = true
 
 # Native file dialogs (Android has none; the app shows its own file browser there).
 [target.'cfg(not(any(target_os = "android", target_arch = "wasm32")))'.dependencies]
@@ -122,7 +170,7 @@ muda = { version = "0.22", default-features = false }
 [target.'cfg(target_arch = "wasm32")'.dependencies]
 wasm-bindgen = "0.2"
 wasm-bindgen-futures = "0.4"
-js-sys = "0.3"
+js-sys.workspace = true
 # The browser's language.
 sys-locale = { version = "0.3", features = ["js"] }
 web-sys = { version = "0.3", features = ["Window", "Document", "Element", "HtmlElement", "HtmlInputElement", "HtmlAnchorElement", "HtmlCanvasElement", "FileList", "File", "Blob", "BlobPropertyBag", "Url", "Event", "EventTarget"] }
@@ -133,12 +181,14 @@ winit = { version = "0.30", features = ["android-native-activity"] }
 jni = "0.21"
 
 [dev-dependencies]
-rand_core = { version = "0.6", features = ["getrandom"] }
+base = { workspace = true, features = ["testing"] }
+engines = { workspace = true, features = ["testing"] }
+reader = { workspace = true, features = ["testing"] }
+games = { workspace = true, features = ["testing"] }
 
 [build-dependencies]
 winresource = "0.1"
-# Packs the translations.
-lzma-rust2 = { version = "0.25", default-features = false, features = ["std", "encoder"] }
+pack.workspace = true
 
 # Quicker to build than full debug information, and a failed test still names its lines.
 [profile.dev]
@@ -191,6 +241,14 @@ strip = true
 
 [profile.release.package]
 lzma-rust2 = { opt-level = 3 }
+
+# The tests at the same optimisation level as the program (`cargo test --profile tests`). Each crate
+# has its own test program, and whole-program optimisation would be done again for every one.
+[profile.tests]
+inherits = "release"
+lto = "off"
+codegen-units = 16
+
 # The browser version (web/build.sh, build_all.ps1 -Only web): a smaller download.
 [profile.web]
 inherits = "release"

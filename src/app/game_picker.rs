@@ -322,7 +322,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                 let hidden = if only { rest.len() } else { 0 };
                 let others = if only { vec![] } else { rest };
                 // Well-known games, above the groups.
-                let popular: Vec<usize> = if q.is_empty() && !(only && any_here) { picker_extra::popular_indices().into_iter().filter(|&i| fits(i) && !is_fav(i) && !here(i)).collect() } else { vec![] };
+                let popular: Vec<usize> = if q.is_empty() && !(only && any_here) { crate::game_search::popular_indices().into_iter().filter(|&i| fits(i) && !is_fav(i) && !here(i)).collect() } else { vec![] };
                 if enter {
                     if let Some(&i) = typed.first() {
                         gp.picked = Some(i);

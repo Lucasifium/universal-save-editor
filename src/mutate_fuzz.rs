@@ -1,6 +1,6 @@
 //! Mutation fuzzing over real sample saves (ignored by default):
 //!
-//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --release mutation_fuzz -- --ignored --nocapture
+//!     SAVE_EDITOR_SCAN=list.txt SAVE_EDITOR_FUZZ_SECS=60 cargo test --profile tests mutation_fuzz -- --ignored --nocapture
 //!
 //! Each file in the list is changed in small, structured ways (flipped bits, bytes set to 0 or
 //! 0xFF, 16 and 32-bit lengths and counts set to edge values, bytes cut out or added, chunks
@@ -16,6 +16,7 @@
 //! `SAVE_EDITOR_FUZZ_SEED` changes the random sequence; failures print the seed and case
 //! number, and `SAVE_EDITOR_FUZZ_OUT=dir` keeps each failing copy for a regression test.
 
+use reader::sample_values::{panic_text, Rng};
 use crate::formats::{decode_with, encode, same_layers, verified, Content, Layer, Options};
 use serde_json::Value;
 use std::panic::{catch_unwind, AssertUnwindSafe};
@@ -23,21 +24,6 @@ use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering::Relaxed};
 use std::sync::mpsc;
 use std::time::{Duration, Instant};
-
-pub(crate) struct Rng(pub(crate) u64);
-
-impl Rng {
-    pub(crate) fn next(&mut self) -> u64 {
-        self.0 ^= self.0 << 13;
-        self.0 ^= self.0 >> 7;
-        self.0 ^= self.0 << 17;
-        self.0
-    }
-
-    pub(crate) fn below(&mut self, n: usize) -> usize {
-        (self.next() % n.max(1) as u64) as usize
-    }
-}
 
 /// A changed copy of `raw`: one to four structured changes.
 pub(crate) fn mutate(raw: &[u8], rng: &mut Rng) -> Vec<u8> {
@@ -157,10 +143,6 @@ impl Seed {
 /// How many cases still opened as values (reset for each file): a low share says that the reader
 /// refuses most changed copies, by a checksum for example, and little of it was tried.
 pub(crate) static OPENED: AtomicU64 = AtomicU64::new(0);
-
-pub(crate) fn panic_text(e: &(dyn std::any::Any + Send)) -> String {
-    e.downcast_ref::<String>().cloned().or_else(|| e.downcast_ref::<&str>().map(|s| s.to_string())).unwrap_or_default()
-}
 
 /// Draws the game screen `content` opens on, if any, once at desktop width.
 fn draw(content: &Content) {

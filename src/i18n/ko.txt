@@ -8125,12 +8125,12 @@ Reflex
 Load
 = 적재량
 
-# src/games.rs
+# crates/games/src/games.rs
 
 Dedicated editor: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
 = 전용 편집기: 골드, 이름으로 표시되는 아이템, 추가할 수 있는 아이템과 알, 보유한 모든 몬스터의 레벨, 경험치, 스킬 포인트
 
-# src/fmt/monster_sanctuary.rs
+# crates/formats_m_o/src/fmt/monster_sanctuary.rs
 
 Gold, items, food, potions, catalysts, eggs, monster levels, experience, and skill points.
 = 골드, 아이템, 음식, 포션, 촉매, 알, 몬스터 레벨, 경험치, 스킬 포인트.
@@ -8153,7 +8153,7 @@ Level badges
 Skill potions
 = 스킬 물약
 
-# src/fmt/gvas_add.rs
+# crates/formats_g_l/src/fmt/gvas_add.rs
 
 Tunics
 = 튜닉
@@ -8217,7 +8217,7 @@ Key items are left out. An equipped item can't be unticked here.
 Dedicated editor: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
 = 전용 편집기: 돈, 경험치, 강화, 아이템과 장비, 추가할 수 있는 오브·주문·반지·유물·패밀리어
 
-# src/fmt/deaths_door.rs
+# crates/formats_d_f/src/fmt/deaths_door.rs
 
 Dedicated editor: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
 = 전용 편집기: 영혼 에너지, 네 가지 능력치, 생명의 씨앗, 사당 조각. 무기, 주문, 반짝이는 물건, 문도 추가할 수 있습니다
@@ -8804,7 +8804,7 @@ Weapons and aspects
 Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
 = 탈출 시도에 영향을 주는 공사입니다. 뒤 단계를 고르면 앞 단계도 포함됩니다. 장식과 이야기 공사는 게임에 맡깁니다.
 
-# src/fmt/gvas_items.rs
+# crates/formats_g_l/src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
 = 나머지는 모두 값 탭에 있습니다.
@@ -12500,7 +12500,7 @@ Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in thi
 Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
 = 인벤토리와 보관함에 이미 있는 광석, 주괴, 부품을 묶음 크기까지 올립니다(광석과 주괴는 100, 대부분의 부품은 200 또는 500). 액체, 방사성 아이템, 우주 엘리베이터 부품, 생물 잔해, 탄약, 장비, 파워 슬러그, 유물, 차원 저장소는 그대로 둡니다.
 
-# src/fmt/satisfactory.rs
+# crates/formats_s_t/src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
 = 월드 어딘가에 이미 있는 재료를 인벤토리나 보관함의 빈 칸에 추가할 수 있습니다.
@@ -13187,7 +13187,7 @@ Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves.
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are in the dedicated editor; any other number can be found with Value search.
 = Civilization VII 세이브: 자동으로 압축을 풀고 저장할 때 다시 압축합니다. 각 문명의 금과 영향력은 전용 편집기에 있으며, 다른 숫자는 값 검색으로 찾을 수 있습니다.
 
-# src/fmt/civ5.rs
+# crates/formats_a_c/src/fmt/civ5.rs
 
 Last turn
 = 마지막 턴
@@ -14216,7 +14216,7 @@ Zone Krill
 Zone Leth
 = Leth 구역
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+# crates/engines/src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
 = 골드, 기술, 지닌 각 아이템의 수를 바꿀 수 있습니다.
@@ -36235,7 +36235,7 @@ Volt Magnet
 Volt Rock
 = Volt Rock
 
-# src/fmt/dw7xl.rs (Omega Force games)
+# crates/formats_d_f/src/fmt/dw7xl.rs (Omega Force games)
 
 Building materials
 = 건축 자재
@@ -36315,7 +36315,7 @@ Gold and each officer's health, attack, defense, power, speed and skill points.
 save.dat from Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata.
 = Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata의 save.dat입니다.
 
-# src/fmt/dw4h.rs (Omega Force games)
+# crates/formats_m_o/src/fmt/dw4h.rs (Omega Force games)
 
 Character EXP
 = 캐릭터 경험치
@@ -37981,7 +37981,7 @@ The saves found before are remembered and checked first. Search again looks thro
 Every kind of item in your party's bags can be added, as a copy of one the game made. The copies go into the chosen character's bag when you save. Items kept in a stack, worn gear, containers, keys and story items aren't offered; a stack's size can be changed under Stacked items.
 = 파티 가방에 있는 모든 종류의 아이템을 게임이 만든 아이템의 복사본으로 추가할 수 있습니다. 복사본은 저장할 때 선택한 캐릭터의 가방에 들어갑니다. 묶음으로 보관되는 아이템, 착용 중인 장비, 용기, 열쇠, 스토리 아이템은 표시되지 않으며, 묶음의 크기는 묶음 아이템에서 변경할 수 있습니다. 백업을 해 두세요.
 
-# src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3)
+# crates/formats_s_t/src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3)
 
 Advanced Technology
 = 첨단 기술
@@ -38145,7 +38145,7 @@ Black magic max charges
 Sorcery max charges
 = 마술 최대 충전
 
-# src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3, more)
+# crates/formats_s_t/src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3, more)
 
 Air Guitar
 = 에어 기타
@@ -39360,7 +39360,7 @@ Witchyworld
 Zubbas' Hive
 = Zubbas' Hive
 
-# src/fmt/grandia1.rs and ps2_specs.rs (Grandia HD Remaster)
+# crates/formats_g_l/src/fmt/grandia1.rs and ps2_specs.rs (Grandia HD Remaster)
 BISLPSP02124GRA-S00 … in %APPDATA%\\GRANDIA1\\Saves\\<slot> (the PC remaster, one file per save).
 = %APPDATA%\\GRANDIA1\\Saves\\<slot>의 BISLPSP02124GRA-S00 …(PC 리마스터, 세이브당 파일 하나)입니다.
 
@@ -39796,7 +39796,7 @@ testing switch
 {0} named flags, {1} of them on.
 = 이름이 있는 플래그 {0}개, 그중 {1}개가 켜져 있습니다.
 
-# src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+# src/game_ui/simple/specs.rs and crates/formats_g_l/src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
 Dedicated editor: bottle caps, experience, karma, S.P.E.C.I.A.L., the lasting bonus of each skill (as from skill books), carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
 = 전용 편집기: 병뚜껑, 경험치, 카르마, S.P.E.C.I.A.L., 각 기술의 영구 보너스(기술 서적처럼), 소지품과 퍽. 탄약, 치료 아이템, 제작 부품, 일반 퍽을 추가할 수 있습니다
 
@@ -41928,7 +41928,7 @@ Researched items ({0})
 Peaceful
 = 평화로움
 
-# src/fmt/aot.rs (Attack on Titan)
+# crates/formats_a_c/src/fmt/aot.rs (Attack on Titan)
 
 Funds and the quantity of every item you own.
 = 자금과 가지고 있는 모든 아이템의 수량.
@@ -41993,7 +41993,7 @@ Raises every raw material in this inventory that you already hold (elements, ref
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg … (옆에 mf_save*.hg 포함)
 
-# data/games, src/games.rs (open-source sweep games)
+# data/games, crates/games/src/games.rs (open-source sweep games)
 Crypto's DNA, the currency spent on weapon, saucer and ability upgrades.
 = 무기, 비행접시, 능력 업그레이드에 쓰는 화폐인 Crypto의 DNA입니다.
 
@@ -42119,7 +42119,7 @@ Pods collected
 Total score
 = 총점
 
-# data/games, src/games.rs (tycoon games)
+# data/games, crates/games/src/games.rs (tycoon games)
 
 A company's cash, fans and research points are changed in its saved game and in the load menu's summary. Level and staff limit change what the game reads, not what it unlocks.
 = 회사의 현금, 팬, 연구 포인트는 저장된 게임과 불러오기 메뉴의 요약에서 변경됩니다. 레벨과 직원 한도는 게임이 읽는 값을 바꿀 뿐 해제되는 내용을 바꾸지는 않습니다.
@@ -42169,7 +42169,7 @@ Money, fans, research points, staff limit, and company level.
 file__0.localstorage from AppData\\Local\\Game Dev Tycoon\\Local Storage (the game keeps its saves like a web page does).
 = AppData\\Local\\Game Dev Tycoon\\Local Storage의 file__0.localstorage입니다 (게임은 웹 페이지처럼 세이브를 보관합니다).
 
-# data/games, src/fmt/sv4.rs (RollerCoaster Tycoon)
+# data/games, crates/formats_s_t/src/fmt/sv4.rs (RollerCoaster Tycoon)
 
 Dedicated editor: a saved park's cash, bank loan, maximum loan and entrance fee (Added Attractions and Loopy Landscapes parks too); the file's run-length packing is opened and closed for you
 = 전용 편집기: 저장된 파크의 현금, 은행 대출, 최대 대출, 입장료 (Added Attractions와 Loopy Landscapes 파크도 포함). 파일의 런 렝스 압축은 자동으로 풀렸다가 다시 압축됩니다
@@ -42180,7 +42180,7 @@ Park finances
 Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
 = 현금, 대출, 요금은 소수점 한 자리의 정수 화폐 단위입니다 (게임은 10분의 1 단위를 보관합니다). 점수를 위해 플레이하는 시나리오는 현금을 바꾼 뒤에는 기록하지 않을 수 있습니다.
 
-# src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
+# crates/formats_g_l/src/fmt/hzd.rs, crates/games/src/games.rs (Horizon Forbidden West)
 Dedicated editor: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
 = 전용 편집기: 금속 파편, 스킬 포인트, 이름이 있는 모든 자원(제작 재료 최대로 버튼 있음)이며 레벨과 경험치가 표시됩니다
 
@@ -43558,7 +43558,7 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Orens
 = 오렌
 
-# data/games, src/games.rs: Pillars of Eternity
+# data/games, crates/games/src/games.rs: Pillars of Eternity
 
 <id> <name>.savegame (the Microsoft Store version keeps MobileObjects.save in a folder)
 = <id> <이름>.savegame (Microsoft Store 버전은 MobileObjects.save를 폴더에 보관합니다)
@@ -47469,7 +47469,7 @@ Only a decrypted GameData.bin works. Ticking a Power Star also marks its mission
 Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
 = 복호화된 GameData.bin만 사용할 수 있습니다. 파워 스타를 바꾸면 월드맵도 해금된 것으로 표시되며, 파일의 검사값이 다시 계산됩니다.
 
-# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+# crates/formats_a_c/src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
 = 스킬은 1부터 60까지입니다. 스킬의 보상(퍽 포인트와 보너스)은 게임에서 레벨이 오를 때 주어집니다. 여기서 레벨을 바꾸면 주어지지 않고, 낮춰도 회수되지 않습니다.
 
@@ -49096,7 +49096,7 @@ This world keeps its players in separate files. Open one from the world's player
 Ender chest
 = 엔더 상자
 
-# src/fmt/sims4.rs
+# crates/formats_s_t/src/fmt/sims4.rs
 
 Satisfaction points
 = 만족 포인트
@@ -50067,7 +50067,7 @@ Gourds
 Vessels
 = 법보
 
-# src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
+# crates/formats_a_c/src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
 Bank SDUs go up to 23 and lost loot SDUs up to 8. The bank holds {0} item(s) and the lost loot machine {1} (shown in the game, not here).
 = 은행 SDU는 23까지, 분실물 SDU는 8까지입니다. 은행에는 아이템 {0}개, 분실물 기계에는 {1}개가 있습니다(게임에서 표시되며 여기서는 표시되지 않음).
 
@@ -50614,7 +50614,7 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
-# src/fmt/bethesda.rs
+# crates/engines/src/fmt/bethesda.rs
 Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
 = Morrowind .ess 세이브의 레벨, 골드, 능력치, 기술, 체력, 피로, 매지카, 세력, 소지품과 주문입니다. 아이템과 주문을 추가할 수 있습니다.
 
@@ -50703,7 +50703,7 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 Skills learned ({0})
 = 배운 스킬 ({0})
 
-# src/fmt/gtasa.rs
+# crates/formats_g_l/src/fmt/gtasa.rs
 
 Garage cars
 = 차고 차량
@@ -52382,7 +52382,7 @@ Familiarity
 Gear ({0})
 = 장비 ({0})
 
-# src/fmt/totk.rs
+# crates/formats_s_t/src/fmt/totk.rs
 Shields
 = 방패
 
@@ -52857,7 +52857,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}(계정 {1})
 
-# src/fmt/totk.rs
+# crates/formats_s_t/src/fmt/totk.rs
 Dye color
 = 염색 색상
 
@@ -64036,7 +64036,7 @@ Platinum relics
 Completion
 = 완료율
 
-# src/game_ui/isaac.rs, src/games.rs
+# src/game_ui/isaac.rs, crates/games/src/games.rs
 
 Money, health, armor, weapons, ammo, hidden packages, and statistics.
 = 돈, 체력, 방어구, 무기, 탄약, 숨겨진 꾸러미, 통계.
@@ -64062,7 +64062,7 @@ No traits.
 Horses
 = 말
 
-# src/fmt/lastremnant.rs
+# crates/formats_g_l/src/fmt/lastremnant.rs
 
 Amulet sockets
 = 부적 소켓
@@ -82127,7 +82127,7 @@ Knowledge points
 Fiona
 = 피오나
 
-# src/fmt/pc/naruto_storm.rs
+# crates/formats_p_r/src/fmt/pc/naruto_storm.rs
 
 Your Ryo.
 = 료.
@@ -86742,7 +86742,7 @@ Play count
 Triforce piece
 = 트라이포스 조각
 
-# src/fmt/pc/the_surge.rs
+# crates/formats_p_r/src/fmt/pc/the_surge.rs
 
 Your tech scrap, and the upgrade materials you hold.
 = 테크 스크랩과 가지고 있는 강화 재료.
@@ -86801,7 +86801,7 @@ Dedicated editor: tech scrap. Core level and upgrade materials are shown
 Dedicated editor: tech scrap. Core level is shown
 = 전용 편집기: 테크 스크랩. 코어 레벨은 표시만 됩니다
 
-# src/fmt/pc/pvz_replanted.rs
+# crates/formats_p_r/src/fmt/pc/pvz_replanted.rs
 
 Money, the Adventure level, game modes and Crazy Dave's shop.
 = 돈, 어드벤처 레벨, 게임 모드, Crazy Dave의 상점.
@@ -86827,7 +86827,7 @@ Crazy Dave's shop
 Dedicated editor: money, Adventure level and completions, game modes and Crazy Dave's shop
 = 전용 편집기: 돈, 어드벤처 레벨과 완료 횟수, 게임 모드, Crazy Dave의 상점
 
-# src/fmt/pc/darkness2.rs
+# crates/formats_p_r/src/fmt/pc/darkness2.rs
 
 The essence you can spend at a talent shrine.
 = 재능 제단에서 쓸 수 있는 정수.
@@ -86847,12 +86847,12 @@ Talents bought
 Darkness guns
 = 다크니스 건
 
-# src/fmt/pc/blood_knights.rs
+# crates/formats_p_r/src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save.
 = Documents\\BloodKnights\\save의 autosave0.sav와 옆 파일들.
 
-# src/fmt/onimusha2.rs
+# crates/formats_p_r/src/fmt/onimusha2.rs
 
 Slot 17
 = 슬롯 17
@@ -88119,7 +88119,7 @@ Health, the inventory and all 64 item box slots with item and quantity.
 A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm).
 = 두 디스크 중 어느 쪽이든 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv), 게임큐브 세이브(.gci) 또는 닌텐도 64 에뮬레이터 세이브(.sra, .srm)입니다.
 
-# src/fmt/pc/first_light.rs
+# crates/formats_p_r/src/fmt/pc/first_light.rs
 
 Pineapple
 = 파인애플

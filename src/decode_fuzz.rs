@@ -40,7 +40,9 @@ fn sources() -> Vec<String> {
         }
     }
     let mut out = vec![];
-    walk(&Path::new(env!("CARGO_MANIFEST_DIR")).join("src"), &mut out);
+    for dir in base::repo::sources() {
+        walk(&dir, &mut out);
+    }
     out
 }
 

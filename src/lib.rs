@@ -2,11 +2,17 @@
 //! browser version (`web.rs`). `run_desktop` starts the window; the readers in
 //! `fmt/` decide what each save is.
 
-// First, as its `problem!` is used all over.
 #[macro_use]
-mod problem;
+extern crate base;
+
 #[cfg(test)]
-mod alloc_count;
+use base::{alloc_count, memory};
+use base::{apollo, drives, oodle, pointers, problem, progress, tree, vfs, xgp};
+#[cfg(test)]
+use ::games::genres;
+use ::games::{game_search, games, preview, series};
+use reader::{fmt, renpy_sign, rpgmaker};
+
 #[cfg(test)]
 mod bughunt;
 #[cfg(test)]
@@ -18,6 +24,8 @@ mod edit_fuzz;
 #[cfg(test)]
 mod layout_check;
 #[cfg(test)]
+mod memory_tests;
+#[cfg(test)]
 mod mutate_fuzz;
 #[cfg(test)]
 mod roundtrip_fuzz;
@@ -26,60 +34,40 @@ mod public_text;
 #[cfg(test)]
 mod sample_check;
 #[cfg(test)]
+mod screen_tests;
+#[cfg(test)]
 mod stress;
 #[cfg(test)]
 mod synthetic;
-#[cfg(test)]
-mod site;
 mod app;
-mod apollo;
 mod backups;
-mod drives;
 #[cfg(not(any(target_arch = "wasm32", target_os = "android")))]
 mod cli;
 mod file_browser;
-mod fmt;
 mod formats;
 mod gamepad;
-mod games;
-mod genres;
 mod game_ui;
-mod tree;
 mod hex_view;
 mod icon;
-mod json_text;
 mod json_view;
 mod localtime;
-mod memory;
 mod names;
 mod namefile;
 mod game_match;
-mod game_search;
 mod number_input;
-mod oodle;
 #[cfg(feature = "parity")]
 mod parity;
-mod pickle;
 mod pins;
 mod hexnames;
 mod packed_text;
-mod par;
 mod platform;
 mod play_time;
-mod pointers;
 mod openwith;
 mod presets;
-mod preview;
-mod progress;
-#[cfg(not(target_arch = "wasm32"))]
-mod playerprefs;
-mod renpy_sign;
-mod rpgmaker;
 mod risks;
 mod cloud;
 mod running;
 mod save_cache;
-mod series;
 mod settings;
 mod i18n;
 mod steamid;
@@ -88,9 +76,7 @@ mod theme;
 mod touch;
 mod update;
 mod values_view;
-mod vfs;
 mod xbox_steam;
-mod xgp;
 #[cfg(target_arch = "wasm32")]
 mod web;
 mod widgets;

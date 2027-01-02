@@ -3,7 +3,7 @@
 //! values and writes back. They are NOT real saves: they say nothing about what the game
 //! accepts, and the real-save status in `tests/screen-samples.tsv` is not affected.
 //!
-//!     SAVE_EDITOR_SYNTH_OUT=dir cargo test --release write_synthetic_saves -- --ignored --nocapture
+//!     SAVE_EDITOR_SYNTH_OUT=dir cargo test --profile tests write_synthetic_saves -- --ignored --nocapture
 
 use crate::formats::{decode_with, encode, same_data, Content, Options};
 use crate::game_ui::simple::{self, Shape, Spec};
