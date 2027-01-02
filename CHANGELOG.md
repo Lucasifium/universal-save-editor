@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 1.3.0
+
+> Same icons on every system, a toolbar that fits small windows, a High contrast theme, touch-friendly sizes for Android, and clearer messages and backups
+
 - Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one. Exported backups keep this.
 - The Save manager lists the original save (the .bak file) along with the other backups.
 - Times are shown in your computer's time zone.
