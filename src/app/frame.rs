@@ -124,6 +124,10 @@ impl App {
                 ctx.send_viewport_cmd(egui::ViewportCommand::CancelClose);
                 self.show_first_dirty();
                 self.confirm_close = true;
+                // Quit also works with the window in the Dock, where the question can't be seen.
+                if cfg!(target_os = "macos") {
+                    ctx.send_viewport_cmd(egui::ViewportCommand::Minimized(false));
+                }
             }
         }
 

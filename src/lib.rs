@@ -105,7 +105,7 @@ pub fn run_cli(args: &[String]) -> Option<i32> {
     cli::run(args)
 }
 
-#[cfg(not(target_arch = "wasm32"))]
+#[cfg(not(any(target_arch = "wasm32", target_os = "android")))]
 /// Desktop entry point. `initial`: a file passed on the command line (or dropped onto the program).
 pub fn run_desktop(initial: Option<std::path::PathBuf>) -> eframe::Result {
     let icon = eframe::egui::IconData { rgba: icon::rgba(64), width: 64, height: 64 };
@@ -130,7 +130,7 @@ pub fn run_desktop(initial: Option<std::path::PathBuf>) -> eframe::Result {
 /// The window could not open (mostly a PC without OpenGL 2.0: a virtual machine, a remote
 /// desktop session or a missing graphics driver). The release build has no console, so without
 /// this the program would just vanish.
-#[cfg(not(target_arch = "wasm32"))]
+#[cfg(not(any(target_arch = "wasm32", target_os = "android")))]
 fn report_start_failure(e: &eframe::Error) {
     eprintln!("{e}");
     if !matches!(e, eframe::Error::OpenGL(_) | eframe::Error::Glutin(_) | eframe::Error::NoGlutinConfigs(..)) {
