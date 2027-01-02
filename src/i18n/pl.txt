@@ -85454,6 +85454,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Biały tekst na czarnym tle, z jaśniejszymi krawędziami przycisków i pól.
 
+More tabs ({0})
+= Więcej kart ({0})
+
 More buttons
 = Więcej przycisków
 

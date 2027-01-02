@@ -85454,6 +85454,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Texte blanc sur fond noir, avec des bords plus clairs autour des boutons et des champs.
 
+More tabs ({0})
+= Autres onglets ({0})
+
 More buttons
 = Autres boutons
 

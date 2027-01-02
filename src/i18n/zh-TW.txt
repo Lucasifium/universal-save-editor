@@ -85454,6 +85454,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = 黑底白字，按鈕和輸入框的邊緣更亮。
 
+More tabs ({0})
+= 更多標籤頁 ({0})
+
 More buttons
 = 更多按鈕
 

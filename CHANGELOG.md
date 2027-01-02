@@ -26,6 +26,7 @@
 - The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
 - On a touch screen, and so in the Android app, buttons, boxes and switches are big enough to tap. Numbers with a known limit have a Max button, a tap on a value's name shows its notes, and holding a value opens its menu.
 - On a phone the tabs of a dedicated editor are one line that slides sideways and the find box opens from a button, so the values start near the top.
+- The tabs of a dedicated editor stay on one line. Those that don't fit are under "More tabs", with a dot when one of them has changes.
 - In a narrow window the limit of a number is shown under its box. It used to be left out.
 - Fixed: the Tab key could not get past the Save button while there was nothing to save.
 

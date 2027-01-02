@@ -85454,6 +85454,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Siyah üzerine beyaz yazı; düğmelerin ve kutuların kenarları daha parlak.
 
+More tabs ({0})
+= Diğer sekmeler ({0})
+
 More buttons
 = Diğer düğmeler
 

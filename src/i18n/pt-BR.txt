@@ -85453,6 +85453,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Texto branco sobre preto, com bordas mais claras em botões e caixas.
 
+More tabs ({0})
+= Mais abas ({0})
+
 More buttons
 = Mais botões
 

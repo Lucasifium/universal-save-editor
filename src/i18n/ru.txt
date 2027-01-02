@@ -85453,6 +85453,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Белый текст на чёрном фоне, с более яркими границами кнопок и полей.
 
+More tabs ({0})
+= Другие вкладки ({0})
+
 More buttons
 = Другие кнопки
 

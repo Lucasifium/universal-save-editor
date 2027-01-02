@@ -85420,6 +85420,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = 검은 바탕에 흰 글자로 표시하고 버튼과 입력란의 테두리를 더 밝게 합니다.
 
+More tabs ({0})
+= 탭 더 보기 ({0})
+
 More buttons
 = 버튼 더 보기
 

@@ -85458,6 +85458,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = 黒地に白い文字で、ボタンや入力欄の枠が明るくなります。
 
+More tabs ({0})
+= その他のタブ ({0})
+
 More buttons
 = その他のボタン
 
