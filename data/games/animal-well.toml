@@ -3,7 +3,8 @@ tab = "Slots"
 accent = [80, 110, 200]
 kind = "Animal Well save"
 markers = []
-subtitle = "AnimalWell.sav from AppData\\LocalLow\\Billy Basso\\Animal Well. Every slot in use has its own column."
+subtitle = "Health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines."
+place = 'AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well.'
 
 [[tables]]
 title = "Status"

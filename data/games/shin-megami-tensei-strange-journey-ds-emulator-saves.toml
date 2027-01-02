@@ -3,7 +3,8 @@ tab = "General"
 accent = [120, 40, 60]
 kind = "Shin Megami Tensei: Strange Journey save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

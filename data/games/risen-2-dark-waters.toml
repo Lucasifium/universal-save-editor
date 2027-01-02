@@ -3,7 +3,8 @@ tab = "Hero"
 accent = [60, 110, 130]
 kind = "Risen 2 save"
 markers = ["/Hero/Glory", "/Talents/Voodoo"]
-subtitle = '''A .save from the SaveGames folder. Gold, glory and the five talents.'''
+subtitle = "Gold, glory and the five talents."
+place = "A .save from the SaveGames folder."
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Glory", "/Hero/Glory"],

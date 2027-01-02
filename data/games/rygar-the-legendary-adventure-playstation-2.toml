@@ -3,7 +3,8 @@ tab = "Status"
 accent = [160, 110, 50]
 kind = "Rygar: The Legendary Adventure save"
 markers = ["/Status/Icol", "/Tablets and scrolls"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls."
+subtitle = "You can change life and stats, tablets and scrolls."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Points", "/Status/Points"],
     ["Life", "/Status/Life"],

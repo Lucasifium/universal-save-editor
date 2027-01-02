@@ -3,7 +3,8 @@ tab = "Fighters"
 accent = [170, 40, 40]
 kind = "Def Jam Vendetta save"
 markers = ["/General/Money", "/Fighters/Deebo"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages."
+subtitle = "You can change money, unlocked fighters, and stages."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Money", "/General/Money"],
 ]

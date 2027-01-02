@@ -3,6 +3,7 @@ tab = "Yoshi"
 accent = [80, 170, 70]
 kind = "Super Mario Advance 3 save"
 markers = []
+subtitle = "Your lives, and the score of every level and whether it is finished."
 
 [[sections]]
 title = "Slot 1"

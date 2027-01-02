@@ -3,7 +3,9 @@ tab = "Fox"
 accent = [230, 140, 50]
 kind = "TUNIC save"
 markers = ["/inventory quantity MoneySmall", "/playtime"]
-subtitle = '''A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one.'''
+subtitle = "Money, flasks, bombs, keys, weapons, tools, cards, upgrades, trophies, and manual pages."
+place = 'A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES.'
+note = "The game writes a new file at every rest, so edit the newest one."
 tiles = [
     ["Money", "/inventory quantity MoneySmall"],
     ["Play time (seconds)", "/playtime"],

@@ -3,7 +3,8 @@ tab = "Party"
 accent = [90, 140, 110]
 kind = "Legend of Grimrock II save"
 markers = ["/Party/0/Strength"]
-subtitle = '''savegame01.sav (one file per slot) from Documents\Almost Human\Legend of Grimrock 2. Each champion's health, energy, food, stats and skills.'''
+subtitle = "Each champion's health, energy, food, stats and skills."
+place = 'savegame01.sav (one file per slot) from Documents\Almost Human\Legend of Grimrock 2.'
 
 [[tables]]
 title = "Party"

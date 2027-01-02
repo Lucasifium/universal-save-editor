@@ -3,7 +3,8 @@ tab = "Party"
 accent = [170, 110, 60]
 kind = "Miracle Warriors save"
 markers = ["/Guilders"]
-subtitle = "A Master System save from an emulator."
+subtitle = "Guilders and herbs, with the number of each item."
+place = "A Master System save from an emulator."
 
 [[sections]]
 title = "Party"

@@ -3,7 +3,8 @@ tab = "Player"
 accent = [90, 100, 80]
 kind = "Land of the Dead: Road to Fiddler's Green save"
 markers = ["/Save/Level"]
-subtitle = '''The Save.usa file from a folder in Saves. Ammo.'''
+subtitle = "Ammo."
+place = "The Save.usa file from a folder in Saves."
 
 [[lists]]
 title = "Ammo"

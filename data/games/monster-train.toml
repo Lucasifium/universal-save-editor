@@ -2,7 +2,8 @@ name = "Monster Train"
 tab = "Covenant"
 accent = [200, 80, 60]
 markers = ["/currentAscensionLevel", "/maxAscensionLevel", "/classXP", "/hellforgedMetagameSaveData"]
-subtitle = 'metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain. Covenant levels, clan levels, and the clans, cards and artifacts you have. A run in progress is in the saves folder next to it.'
+subtitle = "Covenant levels, clan levels, and the clans, cards and artifacts you have."
+place = 'metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain.'
 tiles = [
     ["Covenant level", "/currentAscensionLevel"],
     ["Highest Covenant unlocked", "/maxAscensionLevel"],

@@ -3,6 +3,7 @@ tab = "Yoshi"
 accent = [80, 170, 70]
 kind = "Yoshi's Island DS save"
 markers = ["/Player/Lives"]
+subtitle = "Your lives, and the score of every level you have finished."
 tiles = [
     ["Lives", "/Player/Lives"],
 ]

@@ -3,7 +3,8 @@ tab = "Gene"
 accent = [200, 120, 50]
 kind = "God Hand save"
 markers = []
-subtitle = "One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health."
+subtitle = "Gold, casino chips and health."
+place = "One save slot of the save folder on a PlayStation 2 card."
 tiles = [
     ["Gold", "/Status/Gold"],
     ["Casino chips", "/Status/Casino chips"],

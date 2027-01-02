@@ -3,6 +3,7 @@ tab = "Shop"
 accent = [190, 60, 160]
 kind = "JoJo's Bizarre Adventure: All Star Battle save"
 markers = []
+subtitle = "Gold and three characters."
 
 [[sections]]
 title = "Shop"

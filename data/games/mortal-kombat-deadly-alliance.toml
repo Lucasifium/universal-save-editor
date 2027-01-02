@@ -3,6 +3,7 @@ tab = "Koins"
 accent = [170, 30, 30]
 kind = "Mortal Kombat: Deadly Alliance save"
 markers = []
+subtitle = "Koins, Konquest missions done, wins and losses."
 
 [[sections]]
 title = "Slot 1: Profile"

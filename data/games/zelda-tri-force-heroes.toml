@@ -3,7 +3,8 @@ tab = "Link"
 accent = [90, 150, 80]
 kind = "Tri Force Heroes save"
 markers = []
-subtitle = "SaveData.bin. Rupees and every material for new outfits."
+subtitle = "Rupees and every material for new outfits."
+place = "SaveData.bin."
 tiles = [
     ["Rupees", "/Status/Rupees"],
 ]

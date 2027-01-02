@@ -3,7 +3,9 @@ tab = "Units"
 accent = [130, 120, 80]
 kind = "Codename: Panzers Phase Two save"
 markers = ["/Player/Prestige"]
-subtitle = '''Any .save file from the SaveGames folder of a campaign. The experience of the units can be changed before a mission and after you win it, but not during one. Prestige, units and experience.'''
+subtitle = "Prestige, units and experience."
+place = "Any .save file from the SaveGames folder of a campaign."
+note = "The experience of the units can be changed before a mission and after you win it, but not during one."
 tiles = [
     ["Mission", "/Player/Mission"],
     ["Prestige", "/Player/Prestige"],

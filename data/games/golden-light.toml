@@ -3,7 +3,8 @@ tab = "Gut"
 accent = [210, 80, 90]
 kind = ".NET BinaryFormatter (SavingData)"
 markers = ["/playersGold", "/lobotomizersAmount"]
-subtitle = '''glSoloSave<number>.spook from %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight. Gold, golden keys, heart containers, golden amber, royal meat, lobotomizers, Halloween tickets, new game plus, kills and deaths.'''
+subtitle = "Gold, golden keys, heart containers, new game plus, kills, and deaths."
+place = 'glSoloSave<number>.spook from %USERPROFILE%\AppData\LocalLow\MrPink\GoldenLight.'
 tiles = [
     ["Gold", "/playersGold"],
     ["Golden keys", "/goldenKeysAmount"],

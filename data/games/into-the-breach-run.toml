@@ -3,4 +3,5 @@ tab = "Run"
 accent = [120, 190, 220]
 kind = "Lua table"
 markers = ["/GameData/network", "/GameData/current/mechs", "/SquadData/money"]
-subtitle = 'saveData.lua from Documents\My Games\Into the Breach\profile_<name>, while a run is going. The Power Grid, Reputation, Reactor Cores, pilots and stored weapons.'
+subtitle = "The Power Grid, Reputation, Reactor Cores, pilots and stored weapons."
+place = 'saveData.lua from Documents\My Games\Into the Breach\profile_<name>, while a run is going.'

@@ -3,7 +3,8 @@ tab = "Upgrades"
 accent = [70, 110, 160]
 kind = "Robot Alchemic Drive save"
 markers = ["/Saves", "/Upgrades"]
-subtitle = "The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls."
+subtitle = "Upgrades of the pilot and the three robots in every slot, and the controls."
+place = "The save folder on a PlayStation 2 card."
 tiles = []
 
 [[tables]]

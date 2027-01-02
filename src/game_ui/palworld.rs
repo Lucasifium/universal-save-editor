@@ -83,7 +83,7 @@ fn pal_name(cx: &GameCtx, p: &str) -> String {
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if cx.get(MAP).is_some_and(Value::is_string) {
-        hero(ui, ACCENT, "Palworld", "World", |_| {});
+        hero(ui, ACCENT, "Palworld", "", |_| {});
         panel(ui, "Players", |ui| {
             ui.label(tr_any(TOO_BIG));
         });
@@ -92,7 +92,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let all = characters(cx);
     let players: Vec<&String> = all.iter().filter(|c| c.1).map(|c| &c.0).collect();
     let pals: Vec<&String> = all.iter().filter(|c| !c.1).map(|c| &c.0).collect();
-    hero(ui, ACCENT, "Palworld", "World", |ui| {
+    hero(ui, ACCENT, "Palworld", "", |ui| {
         fact(ui, "Players", &players.len().to_string(), ACCENT);
         fact(ui, "Pals", &pals.len().to_string(), ACCENT);
     });

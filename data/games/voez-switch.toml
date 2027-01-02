@@ -3,6 +3,7 @@ tab = "Player"
 accent = [120, 170, 200]
 kind = "VOEZ save"
 markers = []
+subtitle = "The keys that unlock songs."
 
 [[sections]]
 title = "Player"

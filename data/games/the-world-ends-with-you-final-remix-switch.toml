@@ -3,7 +3,8 @@ tab = "Team"
 accent = [230, 90, 40]
 kind = "The World Ends with You: Final Remix save"
 markers = ["/General/Yen"]
-subtitle = "The gamesave file of a Switch save dump."
+subtitle = "Yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have."
+place = "The gamesave file of a Switch save dump."
 tiles = [
     ["Yen", "/General/Yen"],
     ["Level", "/General/Level"],

@@ -3,7 +3,8 @@ tab = "Saves"
 accent = [170, 40, 50]
 kind = "Devil May Cry 2 save"
 markers = ["/Saves"]
-subtitle = '''dmc2.sav from the game's save folder. The red orbs of every saved game.'''
+subtitle = "The red orbs of every saved game."
+place = "dmc2.sav from the game's save folder."
 
 [[tables]]
 title = "Saves"

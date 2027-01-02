@@ -3,7 +3,8 @@ tab = "Nation"
 accent = [60, 90, 160]
 kind = "Napoleon: Total War campaign"
 markers = ["/Player/Treasury"]
-subtitle = '''<name>.save from %APPDATA%\The Creative Assembly\Napoleon\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study.'''
+subtitle = "The treasury, the men and experience of your units, and the points put into each technology you can study."
+place = '<name>.save from %APPDATA%\The Creative Assembly\Napoleon\save_games.'
 tiles = [
     ["Treasury", "/Player/Treasury"],
 ]

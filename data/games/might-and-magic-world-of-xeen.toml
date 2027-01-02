@@ -3,7 +3,8 @@ tab = "Party"
 accent = [130, 70, 60]
 kind = "World of Xeen save"
 markers = ["/Party/Gems in the bank", "/Weapons"]
-subtitle = '''A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things.'''
+subtitle = "Gold, gems, food, and each character's level, attributes and things."
+place = "A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen."
 plain = ["/Party/Year"]
 tiles = [
     ["Gold", "/Party/Gold"],

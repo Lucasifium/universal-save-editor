@@ -95,13 +95,16 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let all = each(cx, &format!("/{top}"), entry);
     // Farm 0 is the map itself. Before farms existed everything was the player's.
     let mine: Vec<String> = all.iter().filter(|p| farm(cx, p).is_none_or(|f| f == MINE)).cloned().collect();
-    let (sub, count) = match top {
-        "farmlands" => (tr("farmland.xml from a savegame folder: which land your farm owns. Money is in farms.xml."), trf("Land ({0})", &[&all.len()])),
-        "placeables" => (tr("placeables.xml from a savegame folder: animals, and what is stored in your buildings. Money is in farms.xml."), String::new()),
-        "items" => (tr("items.xml from a savegame folder: what is stored in your buildings, bales and pallets. Money is in farms.xml."), String::new()),
-        _ => (tr("vehicles.xml from a savegame folder: wear, dirt, age and fuel of your machines. Money is in farms.xml."), trf("Vehicles ({0})", &[&mine.len()])),
+    let (place, count) = match top {
+        "farmlands" => (tr("farmland.xml from a savegame folder."), trf("Land ({0})", &[&all.len()])),
+        "placeables" => (tr("placeables.xml from a savegame folder."), String::new()),
+        "items" => (tr("items.xml from a savegame folder."), String::new()),
+        _ => (tr("vehicles.xml from a savegame folder."), trf("Vehicles ({0})", &[&mine.len()])),
     };
-    hero(ui, ACCENT, "Farming Simulator", sub, |_| {});
+    super::header::set_place(ui.ctx(), place);
+    hero(ui, ACCENT, "Farming Simulator", "", |_| {});
+    ui.label(tr("Money is in farms.xml."));
+    ui.add_space(6.0);
     match top {
         "farmlands" => land(ui, cx, &all, &count),
         "vehicles" | "careerVehicles" => vehicles(ui, cx, &mine, &count),

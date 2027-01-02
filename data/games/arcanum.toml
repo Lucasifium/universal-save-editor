@@ -3,7 +3,8 @@ tab = "Character"
 accent = [150, 110, 60]
 kind = "Arcanum save"
 markers = ["/Character/Fate points"]
-subtitle = '''A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it.'''
+subtitle = "Gold, experience, attributes and skills."
+place = "A slot's .tfaf file, such as Slot0001.tfaf, from modules/Arcanum/Save in the game folder. Leave the .tfai file next to it."
 tiles = [
     ["Level", "/Character/Level"],
     ["Gold", "/Character/Gold"],

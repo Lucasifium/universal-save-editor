@@ -3,7 +3,8 @@ tab = "Agent"
 accent = [60, 90, 150]
 kind = "America's 10 Most Wanted save"
 markers = ["/Agent/Score"]
-subtitle = '''Save<number>.aww from the game's own folder. The score.'''
+subtitle = "The score."
+place = "Save<number>.aww from the game's own folder."
 tiles = [
     ["Score", "/Agent/Score"],
     ["Score when the level began", "/Agent/Score when the level began"],

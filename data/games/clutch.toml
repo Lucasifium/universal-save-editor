@@ -3,7 +3,8 @@ tab = "Profile"
 accent = [190, 70, 50]
 kind = "Lua table"
 markers = ["/money", "/diary", "/currentVeh", "/gadget"]
-subtitle = '''0000000N.prfl in Documents\My Games\Clutch\profiles.'''
+subtitle = "Money, the driver's name, and the scores of every event."
+place = '0000000N.prfl in Documents\My Games\Clutch\profiles.'
 tiles = [
     ["Money", "/money"],
 ]

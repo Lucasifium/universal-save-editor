@@ -3,7 +3,8 @@ tab = "Laura"
 accent = [150, 110, 60]
 kind = "The Dagger of Amon Ra save"
 markers = ["/Game/Room"]
-subtitle = '''LB2SG.000 and up in the game's folder. Items carried.'''
+subtitle = "Items carried."
+place = "LB2SG.000 and up in the game's folder."
 
 [[sections]]
 title = "Game"

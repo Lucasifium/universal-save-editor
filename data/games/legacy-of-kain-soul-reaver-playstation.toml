@@ -3,7 +3,8 @@ tab = "Raziel"
 accent = [60, 90, 150]
 kind = "Soul Reaver (PlayStation) save"
 markers = ["/Raziel/Health level", "/Glyphs"]
-subtitle = "A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs."
+subtitle = "You can change health, glyph power, abilities and glyphs."
+place = "A PlayStation save (memory card, .mcs, .psx or .psv)."
 
 [[sections]]
 title = "Raziel"

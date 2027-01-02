@@ -2,7 +2,8 @@ name = "Iratus: Lord of the Dead"
 tab = "Necromancer"
 accent = [100, 150, 60]
 markers = ["/architectResource", "/manaItarus", "/maximumManaIratus"]
-subtitle = '''PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus. Level, experience, mana, diggers' souls, the experience, points and health of every minion, and the quality of body parts.'''
+subtitle = "Level, experience, mana, souls, minion health, and body part quality."
+place = 'PlayerSave.svf from %USERPROFILE%\AppData\LocalLow\Unfrozen\Iratus.'
 tiles = [["Level", "/level"], ["Mana", "/manaItarus"], ["Diggers' souls", "/architectResource"]]
 
 [[sections]]

@@ -3,6 +3,7 @@ tab = "Tower"
 accent = [90, 140, 170]
 kind = "SimTower tower"
 markers = ["/Tower/Stars"]
+subtitle = "Money."
 
 [[sections]]
 title = "Tower"

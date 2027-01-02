@@ -3,7 +3,8 @@ tab = "Player"
 accent = [150, 110, 40]
 kind = "Kingpin: Life of Crime save"
 markers = ["/Player/Cash"]
-subtitle = '''The game.ssv file from the folder of a save. Cash, ammo, armor and weapons.'''
+subtitle = "Cash, ammo, armor and weapons."
+place = "The game.ssv file from the folder of a save."
 tiles = [
     ["Cash", "/Player/Cash"],
 ]

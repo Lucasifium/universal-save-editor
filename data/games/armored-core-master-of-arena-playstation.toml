@@ -3,7 +3,8 @@ tab = "Raven"
 accent = [140, 70, 50]
 kind = "Armored Core: Master of Arena save"
 markers = ["/General/Credits"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Credits."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Credits", "/General/Credits"],
 ]

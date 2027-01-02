@@ -3,7 +3,8 @@ tab = "Player"
 accent = [60, 80, 130]
 kind = "Harry Potter and the Prisoner of Azkaban save"
 markers = ["/Save/Level"]
-subtitle = '''A .usa file from the Save folder. Beans and sweets.'''
+subtitle = "Beans and sweets."
+place = "A .usa file from the Save folder."
 tiles = [
     ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
 ]

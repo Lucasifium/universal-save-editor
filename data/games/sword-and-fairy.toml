@@ -3,6 +3,7 @@ tab = "Party"
 accent = [200, 80, 90]
 kind = "Sword and Fairy save"
 markers = ["/Party/Money"]
+subtitle = "Money, the characters and the bag."
 tiles = [["Money", "/Party/Money"]]
 
 [[sections]]

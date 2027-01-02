@@ -2,7 +2,8 @@ name = "KUNAI (Switch)"
 tab = "Tabby"
 accent = [220, 60, 60]
 markers = ["/_serializedStateKeys", "/_serializedStateValues/**/ZenMountains"]
-subtitle = '''Save0 from the game's save data. The coins you spend on weapon and skill upgrades.'''
+subtitle = "The coins you spend on weapon and skill upgrades."
+place = "Save0 from the game's save data."
 tiles = [
     ["Coins", "/^_serializedStateKeys=Coins/_serializedStateValues"],
 ]

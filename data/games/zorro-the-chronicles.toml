@@ -3,7 +3,8 @@ tab = "Zorro"
 accent = [120, 30, 40]
 kind = "Zorro The Chronicles points"
 markers = ["/Save slot/Zorro Points"]
-subtitle = '''Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points.'''
+subtitle = "Zorro Points."
+place = 'Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles.'
 tiles = [
     ["Zorro Points", "/Save slot/Zorro Points"],
 ]

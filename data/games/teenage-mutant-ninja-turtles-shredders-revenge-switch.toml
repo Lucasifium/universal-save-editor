@@ -3,6 +3,7 @@ tab = "Characters"
 accent = [80, 150, 60]
 kind = "TMNT: Shredder's Revenge save"
 markers = []
+subtitle = "The power level of all seven characters."
 
 [[tables]]
 title = "Characters"

@@ -3,7 +3,8 @@ tab = "Ariane"
 accent = [150, 100, 60]
 kind = "Journey to the Center of the Earth save"
 markers = ["/Items"]
-subtitle = '''save\0000.jpeg in the game's folder. Everything Ariane has found and carries, and solved puzzles.'''
+subtitle = "Everything Ariane has found and carries, and solved puzzles."
+place = "save\\0000.jpeg in the game's folder."
 
 [[tables]]
 title = "Items"

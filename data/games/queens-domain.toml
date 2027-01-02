@@ -3,7 +3,8 @@ tab = "Hero"
 accent = [150, 110, 190]
 kind = "Unreal Engine save (FS_SaveSlot_C)"
 markers = ["/XPAmount", "/SavedPlayerLevel", "/InventoryContents"]
-subtitle = "World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels."
+subtitle = "Level, experience, health, ink points, everything you carry and the weapon levels."
+place = "World0.sav from the game's SaveGames folder."
 tiles = [["Level", "/SavedPlayerLevel"], ["Experience", "/XPAmount"]]
 
 [[sections]]

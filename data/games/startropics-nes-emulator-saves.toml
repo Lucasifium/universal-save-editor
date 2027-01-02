@@ -3,7 +3,8 @@ tab = "Hero"
 accent = [60, 140, 190]
 kind = "StarTropics save"
 markers = ["/Info/Slots in use"]
-subtitle = "An NES save from an emulator or a cartridge."
+subtitle = "Heart containers and lives in each save slot."
+place = "An NES save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

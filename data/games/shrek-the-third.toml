@@ -3,7 +3,8 @@ tab = "Shrek"
 accent = [110, 160, 60]
 kind = "Shrek the Third save"
 markers = ["/Dinars"]
-subtitle = '''SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras.'''
+subtitle = "Dinars, parchment, chalices, costumes and unlocked extras."
+place = 'SHReK the THiRD.s3b from Activision\SHReK the THiRD.'
 tiles = [
     ["Dinars", "/Dinars"],
     ["Parchment", "/Parchment"],

@@ -3,6 +3,7 @@ tab = "Drake"
 accent = [130, 130, 140]
 kind = "Stonekeep save"
 markers = ["/Drake"]
+subtitle = "Drake's attributes, hit points and skills."
 
 [[sections]]
 title = "Drake"

@@ -3,7 +3,8 @@ tab = "Chicken Horse"
 accent = [230, 170, 40]
 kind = "XML"
 markers = ["/UCHSave/unlocks/charactersUnlocked", "/UCHSave/unlocks/levelsUnlocked"]
-subtitle = '''saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics.'''
+subtitle = "The unlocked characters and levels, by their number, and your statistics."
+place = 'saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse.'
 tiles = [
     ["Games played", "/UCHSave/stats/gamesPlayed/totalGames"],
     ["Jumps", "/UCHSave/stats/playerActions/jumps"],

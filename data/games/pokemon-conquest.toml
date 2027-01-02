@@ -3,6 +3,7 @@ tab = "Pokémon"
 accent = [200, 60, 50]
 kind = "Pokémon Conquest save"
 markers = []
+subtitle = "Every warrior's Pokémon: species, link experience and IVs."
 
 [[tables]]
 title = "Pokémon"

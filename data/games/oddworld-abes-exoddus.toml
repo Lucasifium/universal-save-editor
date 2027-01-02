@@ -3,7 +3,9 @@ tab = "Mudokons"
 accent = [120, 92, 60]
 kind = "Oddworld: Abe's Exoddus save"
 markers = ["/Mudokons/Rescued"]
-subtitle = '''A .sav file from the game folder. Rescued and killed together can't pass 300. Rescued Mudokons.'''
+subtitle = "Rescued Mudokons."
+place = "A .sav file from the game folder."
+note = "Rescued and killed together can't pass 300."
 tiles = [
     ["Rescued", "/Mudokons/Rescued"],
 ]

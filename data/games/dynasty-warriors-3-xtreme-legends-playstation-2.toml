@@ -3,7 +3,8 @@ tab = "Items"
 accent = [150, 60, 40]
 kind = "Dynasty Warriors 3: Xtreme Legends save"
 markers = ["/Items/Wing Boots"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change items."
+subtitle = "You can change items."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
 ]
 

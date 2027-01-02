@@ -3,7 +3,8 @@ tab = "Spyro"
 accent = [120, 70, 170]
 kind = "Spyro A Hero's Tail save"
 markers = ["/General/Gems", "/Ammo/Fire bombs"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Gems, health, lock picks, light and dark gems, dragon eggs and ammo."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Gems", "/General/Gems"],
 ]

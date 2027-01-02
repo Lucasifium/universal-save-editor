@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [120, 60, 140]
 kind = "Dragon Quest IV save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Every character's level, HP and MP."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[tables]]
 title = "Slot 1: characters"

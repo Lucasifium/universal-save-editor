@@ -3,7 +3,8 @@ tab = "Save"
 accent = [60, 110, 150]
 kind = "Yu-Gi-Oh! Worldwide Edition save"
 markers = ["/Duel points"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Duel points."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Duelist"

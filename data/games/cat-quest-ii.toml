@@ -3,7 +3,8 @@ tab = "Heroes"
 accent = [230, 150, 60]
 kind = ".NET BinaryFormatter (SavedGame)"
 markers = ["/catEquipment", "/dogEquipment", "/gold"]
-subtitle = 'save_file1.dat (one file per slot) from Documents\Cat Quest II. Level, experience, gold and the levels of the gear and spells both heroes have on.'
+subtitle = "Level, experience, gold and the levels of the gear and spells both heroes have on."
+place = 'save_file1.dat (one file per slot) from Documents\Cat Quest II.'
 tiles = [
     ["Level", "/level"],
     ["Experience", "/exp"],

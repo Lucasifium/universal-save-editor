@@ -3,7 +3,8 @@ tab = "Party"
 accent = [120, 100, 160]
 kind = "Time Stalkers save"
 markers = ["/Party/Gold"]
-subtitle = "A Dreamcast save (.vms or .dci). You can change gold."
+subtitle = "You can change gold."
+place = "A Dreamcast save (.vms or .dci)."
 tiles = [
     ["Gold", "/Party/Gold"],
 ]

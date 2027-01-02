@@ -2,7 +2,8 @@ name = "theHunter: Primal"
 tab = "Hunter"
 accent = [150, 120, 60]
 markers = ["/tokens", "/seen_intro", "/unlocked_items", "/world_map"]
-subtitle = '''tHPsave.sav from the game's save folder. Tokens, experience and health.'''
+subtitle = "Tokens, experience and health."
+place = "tHPsave.sav from the game's save folder."
 tiles = [
     ["Tokens", "/tokens"],
     ["Experience", "/xp"],

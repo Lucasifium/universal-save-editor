@@ -3,6 +3,7 @@ tab = "Clubhouse"
 accent = [70, 160, 90]
 kind = "Hot Shots Golf 3 save"
 markers = []
+subtitle = "Characters, caddies, courses, clubs, balls and shop items."
 
 [[sections]]
 title = "Shop"

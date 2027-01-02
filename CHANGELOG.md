@@ -13,6 +13,8 @@
 - Fixed: a few translated texts ended in a stray half sentence.
 - Dedicated editors are easier to scan: a value at the top of the page is no longer repeated in the lists below, and a list no longer repeats the name of its tab.
 - The reminder to close the game now appears once, when you save, instead of at the top of every game.
+- Every dedicated editor now starts the same way: the name of the game, one line on what you can edit, and "Where is this file?", which opens to the folder and file name of the save. The character or save name stands at the right, next to the play time.
+- On a short editor, the list of your changes appears in the empty space under the values.
 - Numbers from 1,000 up have their digits grouped everywhere. Years stay as they are.
 - In a list, either every number has − and + buttons or none has, and the filter box appears only on lists of 15 rows or more.
 - Play time reads the same in every game, such as 15 h 17 min, and is changed in hours and minutes instead of seconds or frames.

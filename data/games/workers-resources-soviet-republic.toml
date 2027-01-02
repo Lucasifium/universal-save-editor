@@ -3,7 +3,8 @@ tab = "Republic"
 accent = [180, 50, 45]
 kind = "Soviet Republic save"
 markers = ["/Republic/Rubles", "/Republic/Dollars"]
-subtitle = '''header.bin in a save's folder. The republic's rubles, dollars and date.'''
+subtitle = "The republic's rubles, dollars and date."
+place = "header.bin in a save's folder."
 plain = ["/Republic/Year"]
 tiles = [
     ["Rubles", "/Republic/Rubles"],

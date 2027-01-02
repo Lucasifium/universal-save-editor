@@ -2,7 +2,8 @@ name = "Ash of Gods: Redemption"
 tab = "Journey"
 accent = [170, 70, 50]
 markers = ["/States/$/StringVariables/=?Name=ThornResources.Strix/Value", "/States/$/CharacterLevelingStates"]
-subtitle = '''slot<n>.jp or slot<n>.jpz from %USERPROFILE%\AppData\LocalLow\AurumDust LLC\Ash of Gods. Gold, strix and morale of both caravans, and how loyal and how badly hurt each companion is, at the newest point of the save.'''
+subtitle = "Gold, strix, morale, companions' loyalty, and injuries."
+place = 'slot<n>.jp or slot<n>.jpz from %USERPROFILE%\AppData\LocalLow\AurumDust LLC\Ash of Gods.'
 tiles = [
     ["Gold", "/States/$/StringVariables/=?Name=ThornResources.Gold/Value"],
     ["Strix", "/States/$/StringVariables/=?Name=ThornResources.Strix/Value"],

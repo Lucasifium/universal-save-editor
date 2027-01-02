@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [150, 80, 70]
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Captive Curse"]
-subtitle = '''The saves in the game's own folder in Documents. Your money and which puzzles are solved.'''
+subtitle = "Your money and which puzzles are solved."
+place = "The saves in the game's own folder in Documents."
 
 [[sections]]
 title = "Money"

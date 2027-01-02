@@ -3,7 +3,8 @@ tab = "Items"
 accent = [90, 40, 70]
 kind = "Shadow Hearts save"
 markers = ["/General/Cash", "/Items/Bandanna"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Cash, items and the souls Yuri can fuse with."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Cash", "/General/Cash"],
 ]

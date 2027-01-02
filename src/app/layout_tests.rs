@@ -513,3 +513,40 @@ fn the_window_and_its_dialogs_have_enough_contrast() {
     }
     assert!(bad.is_empty(), "{} pieces of text are hard to read:\n{}", bad.len(), bad.join("\n"));
 }
+
+/// Where a screen leaves more than a third of a wide window empty, the Changes list has its
+/// place under the values; on a phone or under a long screen it opens at the side, when asked.
+#[test]
+fn short_screens_have_the_changes_list_under_the_values() {
+    crate::i18n::set(Some("en"));
+    let path = knight_save("dock");
+    let ctx = window();
+    let mut app = App::with(&ctx, Settings::default());
+    app.load(&path);
+    let texts = |out: &egui::FullOutput| text_layout(out).into_iter().map(|(t, _)| t).collect::<Vec<_>>();
+    let list = |out: &egui::FullOutput| texts(out).iter().any(|t| t == "Since you opened or last saved this file.");
+    let (w, h) = (1150.0, 1600.0);
+    let out = run_frames(&mut app, &ctx, w, h, 4);
+    assert!(app.dock.is_some() && !list(&out), "nothing to list yet");
+    app.apply_edit("/playerData/geo".into(), json!(5000), 0.0);
+    let out = run_frames(&mut app, &ctx, w, h, 4);
+    assert!(list(&out) && app.changes_shown(), "the change is listed under the values");
+    assert!(panel_rect(&ctx, "changes").is_none(), "and not at the side too");
+    assert!(cut_off_text(&out).is_empty(), "{:?}", cut_off_text(&out));
+    // The place stays the same from frame to frame.
+    let dock = app.dock;
+    run_frames(&mut app, &ctx, w, h, 5);
+    assert_eq!(app.dock, dock);
+    // Closed, it stays closed until it is asked for.
+    app.set_changes_shown(false);
+    app.apply_edit("/playerData/geo".into(), json!(5001), 0.0);
+    assert!(!list(&run_frames(&mut app, &ctx, w, h, 4)));
+    for (w, h) in [(1150.0, 420.0), (420.0, 1600.0)] {
+        app.set_changes_shown(false);
+        app.dock_closed = false;
+        let out = run_frames(&mut app, &ctx, w, h, 4);
+        assert!(app.dock.is_none() && !list(&out), "{w} x {h}: no room under the values");
+        app.set_changes_shown(true);
+        assert!(list(&run_frames(&mut app, &ctx, w, h, 4)) && panel_rect(&ctx, "changes").is_some());
+    }
+}

@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [170, 55, 50]
 kind = "Remnant II characters"
 markers = ["/Characters"]
-subtitle = '''profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number.'''
+subtitle = "With more than one character, each entry starts with the character's number."
+place = 'profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account.'
 
 [[tables]]
 title = "Characters"

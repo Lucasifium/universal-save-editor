@@ -3,7 +3,8 @@ tab = "X"
 accent = [50, 110, 210]
 kind = "Mega Man Xtreme 2 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon."
+subtitle = "You can change the energy of every weapon."
+place = "A Game Boy Color save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1: energy"

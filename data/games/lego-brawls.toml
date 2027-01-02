@@ -2,7 +2,8 @@ name = "LEGO Brawls"
 tab = "Player"
 accent = [220, 180, 30]
 markers = ["/JSONData/Stats/MVPsAwarded", "/JSONData/BrawlerSlots"]
-subtitle = '''The SaveData file of the game. Player level, games played and MVP awards.'''
+subtitle = "Player level, games played and MVP awards."
+place = "The SaveData file of the game."
 tiles = [
     ["Level", "/JSONData/Stats/Level"],
 ]

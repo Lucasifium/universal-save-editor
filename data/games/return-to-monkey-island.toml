@@ -3,7 +3,8 @@ tab = "Story"
 accent = [60, 90, 150]
 kind = "Return to Monkey Island save"
 markers = ["/globals/_g_act", "/savegameGameTime"]
-subtitle = '''Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names.'''
+subtitle = "The difficulty."
+place = "Savegame1.save to Savegame9.save."
 tiles = [
     ["Part", "/globals/_g_act"],
     ["Play time (seconds)", "/savegameGameTime"],

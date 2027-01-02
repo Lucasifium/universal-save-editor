@@ -3,7 +3,8 @@ tab = "Player"
 accent = [200, 60, 50]
 kind = "Cave Story 3D save"
 markers = ["/Profile/Health"]
-subtitle = "A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps."
+subtitle = "Weapons fill the slots from Weapon 1 with no gaps."
+place = "A decrypted profile1.dat."
 
 [[sections]]
 title = "Player"

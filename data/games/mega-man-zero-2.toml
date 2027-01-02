@@ -3,7 +3,8 @@ tab = "Zero"
 accent = [60, 120, 190]
 kind = "Mega Man Zero 2 save"
 markers = []
-subtitle = "The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use."
+subtitle = "The Energy Crystals of every slot in use."
+place = "The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader."
 
 [[tables]]
 title = "Slots"

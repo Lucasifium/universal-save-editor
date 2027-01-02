@@ -3,7 +3,8 @@ tab = "Mickey"
 accent = [60, 110, 170]
 kind = "Disney Epic Mickey: Rebrushed save"
 markers = ["/PersistentData/PlayerData/MaxHealth"]
-subtitle = '''Slot<n>_AutoSave<n>.sav, one set of files per slot. E-tickets, health, paint, thinner, guardians and sketches.'''
+subtitle = "E-tickets, health, paint, thinner, guardians and sketches."
+place = "Slot<n>_AutoSave<n>.sav, one set of files per slot."
 tiles = [
     ["E-tickets", "/PersistentData/InventoryData/Items/InventoryItem|DA_RedEticket"],
     ["Health", "/PersistentData/PlayerData/Health"],

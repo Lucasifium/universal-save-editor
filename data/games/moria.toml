@@ -3,6 +3,7 @@ tab = "Character"
 accent = [120, 100, 80]
 kind = "Moria save"
 markers = ["/Character/Gold", "/Stats/Wisdom"]
+subtitle = "Gold, experience, hit points, mana and attributes."
 
 [[sections]]
 title = "Character"

@@ -3,7 +3,8 @@ tab = "Driver"
 accent = [210, 90, 40]
 kind = "XML"
 markers = ["/Profile/Player/@Money", "/Profile/@SponsorServiceLevel", "/Profile/Player/Inventory/Cars"]
-subtitle = '<name>.profile (one file per profile) from Documents\Gamepires\GasGuzzlersExtreme\Profiles. Money, sponsor level, and the upgrades and damage of every car.'
+subtitle = "Money, sponsor level, and the upgrades and damage of every car."
+place = '<name>.profile (one file per profile) from Documents\Gamepires\GasGuzzlersExtreme\Profiles.'
 tiles = [
     ["Money", "/Profile/Player/@Money"],
     ["Sponsor level", "/Profile/@SponsorServiceLevel"],

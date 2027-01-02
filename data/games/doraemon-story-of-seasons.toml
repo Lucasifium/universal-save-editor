@@ -2,6 +2,7 @@ name = "Doraemon Story of Seasons (PS4)"
 tab = "Farm"
 accent = [40, 140, 210]
 markers = ["/mPlayer/mMoney", "/mPlayer/mStamina/mNow", "/mInventory/mSlots"]
+subtitle = "Money, stamina, day, items, and animals' affection."
 plain = ["/mTime/mYear"]
 
 [[sections]]

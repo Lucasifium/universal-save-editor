@@ -3,7 +3,8 @@ tab = "Character"
 accent = [180, 80, 70]
 kind = "Unreal Engine save (MTSaveGame)"
 markers = ["/PlayerData/AttributeData/ExpPoints", "/InventoryData/InventoryItems"]
-subtitle = '''Autosave<number>.sav from %LOCALAPPDATA%\ValorMortis\Saved\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash.'''
+subtitle = "Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash."
+place = 'Autosave<number>.sav from %LOCALAPPDATA%\ValorMortis\Saved\SaveGames.'
 tiles = [
     ["Experience points", "/PlayerData/AttributeData/ExpPoints"],
 ]

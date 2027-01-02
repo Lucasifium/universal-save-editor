@@ -3,7 +3,8 @@ tab = "Mission"
 accent = [170, 90, 40]
 kind = "KKnD save"
 markers = ["/Oil credits/Survivors"]
-subtitle = '''GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides.'''
+subtitle = "The oil credits of both sides."
+place = "GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder."
 tiles = [
     ["Survivors' oil credits", "/Oil credits/Survivors"],
     ["Evolved oil credits", "/Oil credits/Evolved"],

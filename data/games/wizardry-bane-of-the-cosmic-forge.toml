@@ -3,7 +3,8 @@ tab = "Party"
 accent = [70, 90, 150]
 kind = "Wizardry: Bane of the Cosmic Forge save"
 markers = ["/Party"]
-subtitle = '''The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points.'''
+subtitle = "Gold, experience, attributes and spell points."
+place = "The SAVEGAME.DBS file from the game folder."
 
 [[tables]]
 title = "Party"

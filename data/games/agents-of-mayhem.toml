@@ -3,7 +3,8 @@ tab = "Agency"
 accent = [150, 60, 150]
 kind = "Agents of Mayhem save"
 markers = ["/Agency/Cash"]
-subtitle = '''aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech.'''
+subtitle = "Cash, intel, dark matter and tech."
+place = "aom_save.sf_pc, one file for the whole game."
 tiles = [
     ["Cash", "/Agency/Cash"],
     ["Intel", "/Agency/Intel"],

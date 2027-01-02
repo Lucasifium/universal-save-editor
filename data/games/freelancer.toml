@@ -3,7 +3,9 @@ tab = "Pilot"
 accent = [70, 120, 180]
 kind = "Freelancer save"
 markers = ["/Pilot/Credits", "/Standing"]
-subtitle = '''<save name>.fl from Documents\My Games\Freelancer\Accts\SinglePlayer. Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly).'''
+subtitle = "Credits, level, and your standing with 47 factions by name."
+place = '<save name>.fl from Documents\My Games\Freelancer\Accts\SinglePlayer.'
+note = "Standing with a faction runs from -0.91 (hostile) through 0 (neutral) to 0.91 (friendly)."
 tiles = [
     ["Credits", "/Pilot/Credits"],
     ["Level", "/Pilot/Level"],

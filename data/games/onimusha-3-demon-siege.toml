@@ -3,7 +3,8 @@ tab = "Items"
 accent = [120, 40, 60]
 kind = "Onimusha 3 save"
 markers = ["/Info/Slots in use"]
-subtitle = "The SAVE file of the PC game, or a PlayStation 2 save."
+subtitle = "Souls, and Samanosuke's items and arrows in each slot."
+place = "The SAVE file of the PC game, or a PlayStation 2 save."
 
 [[sections]]
 title = "Souls"

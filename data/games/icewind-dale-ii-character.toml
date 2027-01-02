@@ -3,6 +3,7 @@ tab = "Party"
 accent = [120, 150, 190]
 kind = "Icewind Dale II character"
 markers = ["/Characters"]
+subtitle = "Class, experience, HP, skill points, ability scores, and skills."
 
 [[tables]]
 title = "Characters"

@@ -2,7 +2,8 @@ name = "Horizon Chase 2"
 tab = "Garage"
 accent = [250, 110, 80]
 markers = ["/payload/playerGame/blueCoinsGeneralCounter", "/payload/playerGame/creditsCounter", "/payload/playerGame/carsData"]
-subtitle = 'PlayerSaveData_0.sav from AppData\Local\HorizonChase2\Saved\SaveGames. Credits, blue coins, and the level, skill points and experience of every car.'
+subtitle = "Credits, blue coins, and the level, skill points and experience of every car."
+place = 'PlayerSaveData_0.sav from AppData\Local\HorizonChase2\Saved\SaveGames.'
 tiles = [
     ["Credits", "/payload/playerGame/creditsCounter"],
     ["Blue coins", "/payload/playerGame/blueCoinsGeneralCounter"],

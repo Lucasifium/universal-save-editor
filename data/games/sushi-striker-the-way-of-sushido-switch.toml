@@ -3,6 +3,7 @@ tab = "Items"
 accent = [200, 80, 60]
 kind = "Sushi Striker (Switch) save"
 markers = []
+subtitle = "Charms, canned food and renewal beans."
 
 [[sections]]
 title = "Items"

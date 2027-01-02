@@ -3,7 +3,8 @@ tab = "Ys I"
 accent = [190, 60, 70]
 kind = "Legacy of Ys: Books I & II save"
 markers = []
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Gold, experience and stats of every saved game."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[tables]]
 title = "Ys I"

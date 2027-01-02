@@ -3,7 +3,8 @@ tab = "Brian"
 accent = [190, 70, 70]
 kind = "Yuppie Psycho save"
 markers = ["/Credits"]
-subtitle = '''save_<time> (one file per save, named after it) from <game folder>\saves. Credits, and how many of each item you carry.'''
+subtitle = "Credits, and how many of each item you carry."
+place = 'save_<time> (one file per save, named after it) from <game folder>\saves.'
 tiles = [
     ["Credits", "/Credits"],
     ["Place", "/Place"],

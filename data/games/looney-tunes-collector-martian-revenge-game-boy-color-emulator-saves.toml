@@ -3,7 +3,8 @@ tab = "Items"
 accent = [70, 140, 90]
 kind = "Looney Tunes Collector: Martian Revenge! save"
 markers = ["/Gold"]
-subtitle = "A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms."
+subtitle = "You can change gold, Martian Ammo and Life Atoms."
+place = "A Game Boy Color save from an emulator or a cartridge."
 
 [[sections]]
 title = "Items"

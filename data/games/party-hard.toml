@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [200, 60, 150]
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/levelPool", "/characterPool", "/playedLevelNum"]
-subtitle = 'savedGames.gd from AppData\LocalLow\PinoklGames\PartyHardGame. The score, time and completion of every level, and which characters are open.'
+subtitle = "The score, time and completion of every level, and which characters are open."
+place = 'savedGames.gd from AppData\LocalLow\PinoklGames\PartyHardGame.'
 
 [[sections]]
 title = "Progress"

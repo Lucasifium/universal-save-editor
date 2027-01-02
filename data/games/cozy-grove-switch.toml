@@ -2,6 +2,7 @@ name = "Cozy Grove (Switch)"
 tab = "Camp"
 accent = [220, 150, 90]
 markers = ["/Player/Wallet/Currencies/cash", "/Player/Inventory/SlotDisplayOrder"]
+subtitle = "Coins, and how many of each thing the backpack and storage hold."
 
 [[sections]]
 title = "General"

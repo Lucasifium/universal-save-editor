@@ -3,7 +3,9 @@ tab = "Lara"
 accent = [170, 110, 50]
 kind = "Lara Croft and the Guardian of Light save"
 markers = ["/Weapons/Handgun/Owned"]
-subtitle = '''autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away.'''
+subtitle = "Levels, weapons, artifacts and relics."
+place = "autosave.lcgolsave."
+note = "What is equipped can't be taken away."
 tiles = [
     ["Total score", "/Game/Total score"],
 ]

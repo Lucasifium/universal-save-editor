@@ -3,7 +3,8 @@ tab = "Lara"
 accent = [90, 80, 110]
 kind = "Tomb Raider: The Angel of Darkness save"
 markers = ["/Lara/Money"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, health items and ammunition."
+subtitle = "You can change money, health items and ammunition."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "General"

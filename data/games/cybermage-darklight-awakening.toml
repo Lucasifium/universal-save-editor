@@ -3,6 +3,7 @@ tab = "Items"
 accent = [150, 50, 170]
 kind = "CyberMage save"
 markers = ["/Items"]
+subtitle = "Ammunition, medicine and armor plates."
 
 [[lists]]
 title = "Items"

@@ -3,6 +3,7 @@ tab = "Driver"
 accent = [220, 110, 30]
 kind = "Burnout 3: Takedown save"
 markers = ["/Driver/Burnout points"]
+subtitle = "Points, medals and races with each car."
 
 [[sections]]
 title = "Driver"

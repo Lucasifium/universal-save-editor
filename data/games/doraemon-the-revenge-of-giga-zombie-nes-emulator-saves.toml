@@ -3,7 +3,8 @@ tab = "Party"
 accent = [40, 120, 200]
 kind = "Doraemon: The Revenge of Giga Zombie save"
 markers = ["/Info/Slots in use"]
-subtitle = "A NES save from an emulator or a cartridge."
+subtitle = "Gold and every character's level and HP."
+place = "A NES save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

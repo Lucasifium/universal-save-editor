@@ -3,7 +3,8 @@ tab = "Player"
 accent = [120, 160, 120]
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/Latest Unlocked Chapter", "/Autosave Pistol Ammo Count", "/Autosave Medpacks"]
-subtitle = "save.sav."
+subtitle = "Ammo, medkits, grenades, weapons and chapters."
+place = "save.sav."
 tiles = [
     ["Medkits", "/Autosave Medpacks"],
     ["Grenades", "/Autosave Grenades"],

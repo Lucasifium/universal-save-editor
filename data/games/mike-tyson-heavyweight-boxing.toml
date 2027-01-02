@@ -3,6 +3,7 @@ tab = "Boxers"
 accent = [190, 150, 60]
 kind = "Mike Tyson Heavyweight Boxing save"
 markers = []
+subtitle = "The earnings and bank account of the four custom boxers."
 
 [[tables]]
 title = "Boxers"

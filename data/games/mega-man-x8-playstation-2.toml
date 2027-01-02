@@ -3,7 +3,8 @@ tab = "Chips"
 accent = [50, 110, 190]
 kind = "Mega Man X8 PS2 save"
 markers = ["/Info/Slots in use"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Metals, retry chips, and the chips of X, Zero and Axl."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[sections]]
 title = "Slot 1"

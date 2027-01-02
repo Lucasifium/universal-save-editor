@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [90, 120, 150]
 kind = "Gun Metal save"
 markers = ["/Campaign/Missions unlocked"]
-subtitle = '''Missions unlocked and the best time of each mission.'''
+subtitle = "Missions unlocked and the best time of each mission."
 tiles = [
     ["Missions unlocked", "/Campaign/Missions unlocked"],
 ]

@@ -330,6 +330,13 @@ pub struct App {
     raw_text: String,
     raw_error: Option<String>,
     show_changes: bool,
+    /// The Changes list was closed where it sits under the values, until the next file.
+    dock_closed: bool,
+    /// Room the values of a short screen left under them in the last frame, for the Changes list.
+    dock: Option<f32>,
+    /// The window and tab that turned out too tall for the docked list. The list at the side makes
+    /// the values narrower, which can make them shorter: they don't go back and forth over it.
+    no_dock: Option<(egui::Vec2, String)>,
     /// The file note is shown whole instead of on one line.
     note_open: bool,
 
@@ -519,6 +526,9 @@ impl App {
             raw_text: String::new(),
             raw_error: None,
             show_changes: false,
+            dock_closed: false,
+            dock: None,
+            no_dock: None,
             note_open: false,
             hex: HexState::default(),
             password_prompt: None,

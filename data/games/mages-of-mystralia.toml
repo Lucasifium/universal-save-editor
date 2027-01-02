@@ -3,6 +3,7 @@ tab = "Hero"
 accent = [120, 90, 200]
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/healthUpgradeIndex", "/manaUpgradeIndex", "/unlockedBossSouls", "/purpleLoot"]
+subtitle = "Health and loot."
 tiles = [
     ["Health", "/healthPoints"],
     ["Green loot", "/greenLoot"],

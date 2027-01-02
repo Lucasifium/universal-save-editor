@@ -3,7 +3,8 @@ tab = "Missions"
 accent = [70, 150, 180]
 kind = "Syndicate profile"
 markers = ["/Missions"]
-subtitle = '''_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals.'''
+subtitle = "The difficulty, the high score and best rank of every mission, and your totals."
+place = '_profile from Documents\Syndicate\SaveGames\default.'
 tiles = []
 
 [[sections]]

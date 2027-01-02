@@ -3,6 +3,7 @@ tab = "Ship"
 accent = [190, 60, 40]
 kind = "Descent II save"
 markers = ["/Ship"]
+subtitle = "Energy, shields, lives, weapons and missiles."
 
 [[sections]]
 title = "Ship"

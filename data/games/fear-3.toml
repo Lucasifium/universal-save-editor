@@ -3,7 +3,8 @@ tab = "Player"
 accent = [170, 50, 45]
 kind = "F.E.A.R. 3 profile"
 markers = ["/Player/Rank"]
-subtitle = '''User.profile from Steam\userdata\<account>\21100\local. Rank and points.'''
+subtitle = "Rank and points."
+place = 'User.profile from Steam\userdata\<account>\21100\local.'
 tiles = [
     ["Rank", "/Player/Rank"],
     ["Points", "/Player/Points"],

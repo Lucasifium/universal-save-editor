@@ -3,6 +3,7 @@ tab = "Gear"
 accent = [90, 130, 110]
 kind = "Metal Gear Solid 2 (PlayStation 2) save"
 markers = []
+subtitle = "Ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics."
 
 [[lists]]
 title = "Snake"

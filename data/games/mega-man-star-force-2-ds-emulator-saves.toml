@@ -3,7 +3,8 @@ tab = "General"
 accent = [60, 120, 220]
 kind = "Mega Man Star Force 2 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Zenny."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

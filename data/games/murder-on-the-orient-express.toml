@@ -3,7 +3,7 @@ tab = "Story"
 accent = [120, 50, 60]
 kind = "Murder on the Orient Express save"
 markers = ["/Entries"]
-subtitle = '''The state of the story under the names the game itself uses.'''
+subtitle = "The state of the story under the names the game itself uses."
 tiles = [
     ["Entries", "/Entries"],
 ]

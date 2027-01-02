@@ -3,6 +3,7 @@ tab = "Farm"
 accent = [110, 160, 60]
 kind = "SimFarm farm"
 markers = ["/Farm"]
+subtitle = "Money."
 
 [[sections]]
 title = "Farm"

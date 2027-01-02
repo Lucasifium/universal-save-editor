@@ -3,7 +3,8 @@ tab = "Saves"
 accent = [170, 50, 40]
 kind = "Carmageddon II save"
 markers = ["/Saves"]
-subtitle = '''The saved games file from the game folder. Credits and the upgrades of every saved game.'''
+subtitle = "Credits and the upgrades of every saved game."
+place = "The saved games file from the game folder."
 
 [[tables]]
 title = "Saves"

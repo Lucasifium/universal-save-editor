@@ -178,8 +178,11 @@ impl App {
             Content::Text(_) => 't',
             _ => 's',
         });
-        if self.show_changes && self.doc.is_some() && !matches!(kind, Some('t' | 'n')) {
-            self.changes_panel(ctx, now);
+        if kind != Some('s') || self.tab != Tab::Game {
+            self.dock = None;
+        }
+        if self.show_changes && self.dock.is_none() && self.doc.is_some() && !matches!(kind, Some('t' | 'n')) {
+            self.changes_panel(ctx);
         }
         if kind == Some('b') {
             self.hex_side_panel(ctx);

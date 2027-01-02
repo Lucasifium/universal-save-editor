@@ -3,7 +3,8 @@ tab = "Shelter"
 accent = [150, 140, 125]
 kind = "This War of Mine save"
 markers = ["/Survivors", "/Storage"]
-subtitle = '''savedgames from Steam\userdata\<account>\282070\remote. Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds.'''
+subtitle = "Heal, feed and rest your survivors by setting a value to 0, and set how much of each item the shelter holds."
+place = 'savedgames from Steam\userdata\<account>\282070\remote.'
 
 [[tables]]
 title = "Survivors"

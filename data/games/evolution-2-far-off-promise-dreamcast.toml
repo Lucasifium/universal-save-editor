@@ -3,7 +3,8 @@ tab = "Party"
 accent = [170, 110, 60]
 kind = "Evolution 2: Far Off Promise (Dreamcast) save"
 markers = ["/Party/Money"]
-subtitle = "A .vms or .dci file from a Dreamcast memory card. You can change the party's money, HP, FP and TP."
+subtitle = "You can change the party's money, HP, FP and TP."
+place = "A .vms or .dci file from a Dreamcast memory card."
 
 [[sections]]
 title = "Party"

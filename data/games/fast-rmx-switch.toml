@@ -3,7 +3,8 @@ tab = "Racing"
 accent = [230, 120, 30]
 kind = "FAST RMX save"
 markers = []
-subtitle = "save.bin from the game's save folder. Vehicles, cups and online points."
+subtitle = "Vehicles, cups and online points."
+place = "save.bin from the game's save folder."
 tiles = [
     ["Vehicles unlocked", "/Vehicles unlocked"],
     ["Online points", "/Online points"],

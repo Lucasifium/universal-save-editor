@@ -795,8 +795,9 @@ mod tests {
                     stack.push(p);
                     continue;
                 }
-                // The data-driven screens list their texts through `simple::texts()`.
-                if p.extension().is_none_or(|x| x != "rs") || p.to_string_lossy().contains("/simple/") {
+                // The data-driven screens list their texts through `simple::texts()`; header.rs marks
+                // its texts with `tr` and `tx`, and the rest in it are names of games.
+                if p.extension().is_none_or(|x| x != "rs") || p.to_string_lossy().contains("/simple/") || p.ends_with("game_ui/header.rs") {
                     continue;
                 }
                 let text = std::fs::read_to_string(&p).unwrap();

@@ -3,6 +3,7 @@ tab = "Characters"
 accent = [190, 90, 130]
 kind = "Tricolore Crises save"
 markers = []
+subtitle = "Money, and each character's level, EXP and HP."
 
 [[sections]]
 title = "Party"

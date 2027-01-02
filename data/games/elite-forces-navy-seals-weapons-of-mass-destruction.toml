@@ -3,7 +3,7 @@ tab = "Player"
 accent = [110, 120, 80]
 kind = "Elite Forces: Navy SEALs 2 save"
 markers = ["/Player/Health"]
-subtitle = '''Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them.'''
+subtitle = "Health and ammo of a saved game."
 tiles = [["Health", "/Player/Health"]]
 
 [[lists]]

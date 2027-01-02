@@ -3,7 +3,8 @@ tab = "Career"
 accent = [60, 140, 120]
 kind = "YAML"
 markers = ["/money", "/star", "/playerEquipment", "/rigPresets"]
-subtitle = '''player<number>.yaml from %USERPROFILE%\AppData\LocalLow\Bigben Interactive\Pro Fishing Simulator\Save\save. The money for rods, boats and trips, and the stars.'''
+subtitle = "The money for rods, boats and trips, and the stars."
+place = 'player<number>.yaml from %USERPROFILE%\AppData\LocalLow\Bigben Interactive\Pro Fishing Simulator\Save\save.'
 tiles = [
     ["Money", "/money"],
     ["Stars", "/star"],

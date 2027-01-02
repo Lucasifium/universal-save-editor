@@ -3,7 +3,8 @@ tab = "Henry"
 accent = [170, 120, 60]
 kind = "Kingdom Come: Deliverance II save"
 markers = ["/Henry/Items carried"]
-subtitle = '''<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen and everything he carries, by name and in groups. The counts of ammunition, herbs, food and potions and crafting materials can be changed.'''
+subtitle = "Henry's groschen and everything he carries, by name and in groups."
+place = '<name>.whs from Saved Games\kingdomcome2\saves\playline<n>.'
 tiles = [
     ["Groschen (in tenths)", "/Henry/Groschen"],
 ]

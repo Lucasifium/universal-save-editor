@@ -3,7 +3,8 @@ tab = "Run"
 accent = [60, 100, 160]
 kind = "JSON"
 markers = ["/scrapAmount", "/commandoAmount"]
-subtitle = '''runstate_data (one folder per slot) from AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Scrap, Neo-N and commandos of the current run.'''
+subtitle = "Scrap, Neo-N and commandos of the current run."
+place = 'runstate_data (one folder per slot) from AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>.'
 tiles = [
     ["Scrap", "/scrapAmount"],
     ["Neo-N", "/fuelAmount"],

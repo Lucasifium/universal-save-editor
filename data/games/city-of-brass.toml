@@ -3,7 +3,8 @@ tab = "Thief"
 accent = [220, 160, 60]
 kind = "Unreal Engine save (UGUserProfile)"
 markers = ["/PlayerXP", "/LastRewardedPlayerLevel", "/PlayerRecord"]
-subtitle = '''COBProfile.sav from %LOCALAPPDATA%\COB\Saved\SaveGames. The experience that opens new gear and blessings.'''
+subtitle = "The experience that opens new gear and blessings."
+place = 'COBProfile.sav from %LOCALAPPDATA%\COB\Saved\SaveGames.'
 tiles = [
     ["Experience", "/PlayerXP"],
 ]

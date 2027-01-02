@@ -3,7 +3,8 @@ tab = "Turok"
 accent = [110, 150, 60]
 kind = "Turok: Dinosaur Hunter (N64) save"
 markers = ["/Turok/Lives"]
-subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change lives, life force, ammo and weapons."
+subtitle = "You can change lives, life force, ammo and weapons."
+place = "A Controller Pak file (.mpk, .srm or .n64)."
 
 [[sections]]
 title = "Turok"

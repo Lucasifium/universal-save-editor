@@ -3,7 +3,8 @@ tab = "Items"
 accent = [40, 100, 200]
 kind = "Mega Man 11 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items."
+subtitle = "You can change Bolts, 1-Ups, tanks and support items."
+place = "A Switch save from an emulator or a dump (GAMEDATA.bin)."
 
 [[sections]]
 title = "Slot 1: items"

@@ -3,7 +3,9 @@ tab = "Arisen"
 accent = [170, 120, 70]
 kind = "RE Engine save"
 markers = ["/**/MoneySave/_Gold", "/**/MoneySave/_Rim"]
-subtitle = '''data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\userdata\<account>\2054970\remote\win64_save. Keep the save in its Steam account's folder. Gold and Rift Crystals. Turn Steam Cloud off for this game first.'''
+subtitle = "Gold and Rift Crystals."
+place = 'data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\userdata\<account>\2054970\remote\win64_save.'
+note = "Keep the save in its Steam account's folder. Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Gold", "/**/MoneySave/_Gold"],
     ["Rift Crystals", "/**/MoneySave/_Rim"],

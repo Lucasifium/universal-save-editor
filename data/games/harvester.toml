@@ -3,7 +3,7 @@ tab = "Items"
 accent = [150, 60, 50]
 kind = "Harvester save"
 markers = ["/Items"]
-subtitle = '''The things Steve carries.'''
+subtitle = "The things Steve carries."
 tiles = [
 ]
 

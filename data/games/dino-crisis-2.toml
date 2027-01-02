@@ -3,7 +3,8 @@ tab = "Player"
 accent = [150, 60, 40]
 kind = "Dino Crisis 2 save"
 markers = ["/Player/Extinction points"]
-subtitle = '''A SAVE file from the game folder. Health, extinction points, ammo and items.'''
+subtitle = "Health, extinction points, ammo and items."
+place = "A SAVE file from the game folder."
 tiles = [
     ["Play time", "/Save/Play time"],
     ["Extinction points", "/Player/Extinction points"],

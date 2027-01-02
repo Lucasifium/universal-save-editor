@@ -3,7 +3,9 @@ tab = "Story"
 accent = [60, 140, 200]
 kind = "Detroit: Become Human save"
 markers = ["/File"]
-subtitle = '''Saves from Saved Games\Quantic Dream\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read.'''
+subtitle = "Relationships, story progress, bonus points, extras, and magazines read."
+place = 'Saves from Saved Games\Quantic Dream\Detroit Become Human.'
+note = "A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read."
 tiles = [
     ["Bonus points", "/Extras/Bonus points"],
     ["Connor and Hank", "/Relationships/Connor and Hank"],

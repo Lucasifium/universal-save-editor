@@ -3,7 +3,9 @@ tab = "Garrett"
 accent = [120, 90, 46]
 kind = "Thief: The Dark Project save"
 markers = ["/Garrett/Save"]
-subtitle = '''A file such as game0001.sav from the SAVES folder of the game. Health is listed once you've been hurt. Health, arrows, potions and bombs.'''
+subtitle = "Health, arrows, potions and bombs."
+place = "A file such as game0001.sav from the SAVES folder of the game."
+note = "Health is listed once you've been hurt."
 tiles = [
     ["Health", "/Garrett/Health"],
 ]

@@ -3,7 +3,8 @@ tab = "Marine"
 accent = [120, 90, 60]
 kind = "Quake 4 save"
 markers = ["/Ammo/Slugs"]
-subtitle = '''A .save file from the savegames folder. Armor, ammo and weapons.'''
+subtitle = "Armor, ammo and weapons."
+place = "A .save file from the savegames folder."
 tiles = [
     ["Map", "/Save/Map"],
 ]

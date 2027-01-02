@@ -3,7 +3,8 @@ tab = "Party"
 accent = [70, 110, 180]
 kind = "Dragon Quest XI (3DS) save"
 markers = ["/General/Gold", "/Characters"]
-subtitle = "A decrypted save file (Data0, Data1 or Data2)."
+subtitle = "Gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points."
+place = "A decrypted save file (Data0, Data1 or Data2)."
 tiles = [
     ["Gold", "/General/Gold"],
     ["Casino tokens", "/General/Casino tokens"],

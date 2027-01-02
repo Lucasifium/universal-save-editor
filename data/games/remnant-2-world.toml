@@ -3,7 +3,9 @@ tab = "World"
 accent = [170, 55, 50]
 kind = "Remnant II world"
 markers = ["/Overview"]
-subtitle = '''save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll.'''
+subtitle = "Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in."
+place = 'save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character.'
+note = "A new difficulty counts for the world as it is, without a new roll."
 
 [[sections]]
 title = "Campaign"

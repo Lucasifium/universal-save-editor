@@ -3,6 +3,7 @@ tab = "Statistics"
 accent = [210, 50, 50]
 kind = "Mario Party 4 save"
 markers = []
+subtitle = "Total stars, board records, wins of every character and presents."
 
 [[sections]]
 title = "Statistics"

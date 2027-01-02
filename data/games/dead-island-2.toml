@@ -3,7 +3,8 @@ tab = "Slayer"
 accent = [220, 60, 50]
 kind = "Dead Island 2 save"
 markers = ["/Characters/1/Money"]
-subtitle = '''DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames. Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon.'''
+subtitle = "Money, experience, medkits, fuses, crafting materials, zombie parts, ammunition, and the level of every weapon."
+place = 'DeadIsland2SaveGame.sav from %LOCALAPPDATA%\DeadIsland\Saved\SaveGames.'
 tiles = [["Money", "/Characters/1/Money"], ["Experience", "/Characters/1/Experience"]]
 
 [[tables]]

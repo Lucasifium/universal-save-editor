@@ -3,7 +3,8 @@ tab = "Wryn"
 accent = [210, 50, 90]
 kind = "XML"
 markers = ["/SaveGameData/Money", "/SaveGameData/HasTurboCharger"]
-subtitle = '''savegame.sav from Documents\SavedGames\Bleed\Bleed\AllPlayers. Money, health and energy bars, and the turbo charger.'''
+subtitle = "Money, health and energy bars, and the turbo charger."
+place = 'savegame.sav from Documents\SavedGames\Bleed\Bleed\AllPlayers.'
 tiles = [
     ["Money", "/SaveGameData/Money"],
 ]

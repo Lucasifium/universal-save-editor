@@ -3,6 +3,7 @@ tab = "Grand Prix"
 accent = [60, 120, 210]
 kind = "F-Zero: Maximum Velocity save"
 markers = []
+subtitle = "Machines, classes, cleared circuits and options."
 
 [[sections]]
 title = "Slot 1: Progress"

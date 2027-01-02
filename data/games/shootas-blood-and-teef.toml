@@ -2,7 +2,8 @@ name = "Warhammer 40,000: Shootas, Blood & Teef"
 tab = "Ork"
 accent = [90, 150, 60]
 markers = ["/Items/=?Key=Currency/Val", "/Items/=?Key=UnlockedWeapons", "/Items/=?Key=CompletedLevels/Val/LevelProgress"]
-subtitle = '''savedData.sav from %USERPROFILE%\AppData\LocalLow\Rogueside\Shootas, Blood & Teef. Teef to spend, the unlocked campaign levels and the kill counters.'''
+subtitle = "Teef to spend, the unlocked campaign levels and the kill counters."
+place = 'savedData.sav from %USERPROFILE%\AppData\LocalLow\Rogueside\Shootas, Blood & Teef.'
 tiles = [
     ["Teef", "/Items/=?Key=Currency/Val"],
     ["Kills", "/Items/=?Key=SavedStats/Val/^keys=Stat_Kill_TotalKills(Clone)/values"],

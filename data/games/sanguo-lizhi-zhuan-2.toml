@@ -3,7 +3,8 @@ tab = "Party"
 accent = [170, 80, 60]
 kind = "Sanguo Lizhi Zhuan 2 save"
 markers = ["/Story/Money"]
-subtitle = '''tks<slot>.sav. Money, and the party's HP and MP.'''
+subtitle = "Money, and the party's HP and MP."
+place = "tks<slot>.sav."
 tiles = [
     ["Money", "/Story/Money"],
 ]

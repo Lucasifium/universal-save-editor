@@ -3,7 +3,8 @@ tab = "Party"
 accent = [70, 80, 170]
 kind = "Final Fantasy VI Advance save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Gil and every character's level, experience, HP and MP."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

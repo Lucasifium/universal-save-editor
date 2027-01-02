@@ -3,7 +3,8 @@ tab = "Levels"
 accent = [70, 90, 80]
 kind = ".NET BinaryFormatter (SaveBase)"
 markers = ["/intData/level1", "/intData/level8", "/intData/timeOfBreak"]
-subtitle = '''playerData.deq. Which of the eight levels are unlocked.'''
+subtitle = "Which of the eight levels are unlocked."
+place = "playerData.deq."
 
 [[sections]]
 title = "Levels"

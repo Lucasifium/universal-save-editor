@@ -3,7 +3,8 @@ tab = "Cards"
 accent = [150, 110, 40]
 kind = "Forbidden Memories save"
 markers = ["/Starchips", "/Deck"]
-subtitle = "A PlayStation save, on a memory card or as a single file."
+subtitle = "Starchips, the deck, every card in the chest, and Free Duel wins and losses."
+place = "A PlayStation save, on a memory card or as a single file."
 
 tiles = [
     ["Starchips", "/Starchips"],

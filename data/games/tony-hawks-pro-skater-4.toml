@@ -3,7 +3,8 @@ tab = "Skaters"
 accent = [60, 110, 200]
 kind = "Tony Hawk's Pro Skater 4 save"
 markers = []
-subtitle = "The PlayStation 2 save of a career. Hidden skaters are listed too."
+subtitle = "The money of the career, and every skater's stats and points to spend, hidden skaters included."
+place = "The PlayStation 2 save of a career."
 tiles = [
     ["Cash", "/Career/Cash"],
 ]

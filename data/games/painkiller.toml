@@ -3,7 +3,8 @@ tab = "Daniel"
 accent = [150, 60, 40]
 kind = "Painkiller save"
 markers = ["/Daniel/Gold"]
-subtitle = '''Save.dat from the numbered folder of a save. Gold, health, armor and ammo.'''
+subtitle = "Gold, health, armor and ammo."
+place = "Save.dat from the numbered folder of a save."
 tiles = [
     ["Gold", "/Daniel/Gold"],
     ["Health", "/Daniel/Health"],

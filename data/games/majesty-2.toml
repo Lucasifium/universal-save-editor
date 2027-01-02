@@ -3,7 +3,8 @@ tab = "Kingdom"
 accent = [200, 160, 60]
 kind = "Majesty 2 save"
 markers = ["/File"]
-subtitle = '''mission.sav from Documents\majesty2\profiles\<number>\saves\campaigns\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign.'''
+subtitle = "The gold of a mission, and the level, experience, health and gold of the campaign's lords."
+place = 'mission.sav from Documents\majesty2\profiles\<number>\saves\campaigns\<save> for the gold in the treasury, or <number>.profile for the lords of the campaign.'
 tiles = [
     ["Gold", "/Kingdom/Gold"],
 ]

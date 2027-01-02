@@ -3,7 +3,8 @@ tab = "Camp"
 accent = [60, 140, 120]
 kind = "Easy Save 2 file"
 markers = ["/WaterSupplies", "/RemainingPlaneUses", "/Inventory"]
-subtitle = '''SaveInBermuda.sib (one file per profile) from AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N>. Water, the fire, the day and everything in the inventory.'''
+subtitle = "Water, the fire, the day and everything in the inventory."
+place = 'SaveInBermuda.sib (one file per profile) from AppData\LocalLow\CCCP\Dead In Bermuda\Profile<N>.'
 tiles = [
     ["Water", "/WaterSupplies"],
     ["Day", "/CurrentDay"],

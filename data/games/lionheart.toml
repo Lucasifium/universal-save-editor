@@ -3,7 +3,8 @@ tab = "Character"
 accent = [180, 140, 60]
 kind = "Lionheart character"
 markers = ["/Character/Level"]
-subtitle = '''A .RPG file from the Characters folder. Experience, skill points, attributes and skills.'''
+subtitle = "Experience, skill points, attributes and skills."
+place = "A .RPG file from the Characters folder."
 tiles = [
     ["Level", "/Character/Level"],
     ["Experience", "/Character/Experience"],

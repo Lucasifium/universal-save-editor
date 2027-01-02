@@ -3,7 +3,8 @@ tab = "Giraffe"
 accent = [110, 190, 120]
 kind = "Unreal Engine save (core_SG_savedGame_C)"
 markers = ["/flowerPointsInInventory", "/starKeys_spiky_inventory", "/keyStonesCollected"]
-subtitle = 'saveA.sav (one file per slot) from <install folder>\CastleOnTheCoast\Saved\SaveGames. Flower points and the star keys in the bag and found so far.'
+subtitle = "Flower points and the star keys in the bag and found so far."
+place = 'saveA.sav (one file per slot) from <install folder>\CastleOnTheCoast\Saved\SaveGames.'
 tiles = [
     ["Flower points", "/flowerPointsInInventory"],
 ]

@@ -3,7 +3,8 @@ tab = "Bunker"
 accent = [110, 130, 80]
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/invItems", "/boxItems", "/workBenchLevel", "/unlockedBlueprints"]
-subtitle = "The .prp file of your game from the Saves folder in the game's install folder. The day, the workbench level and the count of every item you carry or keep in boxes, with money among them."
+subtitle = "The day, the workbench level and the count of every item you carry or keep in boxes, with money among them."
+place = "The .prp file of your game from the Saves folder in the game's install folder."
 tiles = [
     ["Day", "/dayTime/days"],
     ["Workbench level", "/workBenchLevel"],

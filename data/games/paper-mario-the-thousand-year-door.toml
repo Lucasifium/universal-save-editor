@@ -3,7 +3,8 @@ tab = "Mario"
 accent = [200, 60, 60]
 kind = "Paper Mario: The Thousand-Year Door save"
 markers = ["/Info/Slots in use"]
-subtitle = '''A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. A new Max HP or Max FP also moves the base figure the game adds its badges to.'''
+subtitle = "Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power."
+place = "A GameCube .gci save (139,328 bytes)."
 tiles = [
     ["Slots in use", "/Info/Slots in use"],
 ]

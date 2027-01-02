@@ -3,7 +3,8 @@ tab = "Heroes"
 accent = [220, 50, 60]
 kind = ".NET BinaryFormatter (PlatformSaveGameData)"
 markers = ["/macaroon", "/stats/m_CharacterStats"]
-subtitle = '''gamedata.bin from the game's save data. Money, macaroons and the upgrades of Ladybug and Cat Noir.'''
+subtitle = "Money, macaroons and the upgrades of Ladybug and Cat Noir."
+place = "gamedata.bin from the game's save data."
 tiles = [
     ["Money", "/currency"],
     ["Macaroons", "/macaroon"],

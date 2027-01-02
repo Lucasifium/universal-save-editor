@@ -3,7 +3,8 @@ tab = "Player"
 accent = [40, 110, 190]
 kind = "Blue Stinger save"
 markers = ["/Player/Money"]
-subtitle = "A Dreamcast memory card save (.vms or .dci). You can change the money."
+subtitle = "You can change the money."
+place = "A Dreamcast memory card save (.vms or .dci)."
 
 [[sections]]
 title = "Player"

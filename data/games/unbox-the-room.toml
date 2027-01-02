@@ -2,7 +2,8 @@ name = "Unbox the Room"
 tab = "Progress"
 accent = [220, 140, 90]
 markers = ["/plushCounter", "/levelStars", "/completedLevels"]
-subtitle = "progressdata.json from the game's save folder. Levels finished and plush toys."
+subtitle = "Levels finished and plush toys."
+place = "progressdata.json from the game's save folder."
 
 [[sections]]
 title = "Progress"

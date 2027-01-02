@@ -3,7 +3,7 @@ tab = "Lylat"
 accent = [60, 100, 175]
 kind = "Star Fox 64 save"
 markers = ["/Planets/Corneria/Medal"]
-subtitle = '''Medals, sound and ranking.'''
+subtitle = "Medals, sound and ranking."
 
 [[tables]]
 title = "Planets"

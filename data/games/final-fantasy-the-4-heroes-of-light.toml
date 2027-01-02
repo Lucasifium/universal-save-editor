@@ -3,6 +3,7 @@ tab = "Party"
 accent = [200, 150, 70]
 kind = "Final Fantasy: The 4 Heroes of Light save"
 markers = []
+subtitle = "Gil, gems and each hero's HP, experience, AP and stats."
 
 [[sections]]
 title = "Party"

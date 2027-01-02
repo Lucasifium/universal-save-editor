@@ -3,7 +3,8 @@ tab = "Missions"
 accent = [120, 110, 80]
 kind = "Sudden Strike 4 profile"
 markers = ["/Missions"]
-subtitle = '''profile.savegame from AppData\LocalLow\Kite Games\Sudden Strike 4\Profile. The stars of each mission.'''
+subtitle = "The stars of each mission."
+place = 'profile.savegame from AppData\LocalLow\Kite Games\Sudden Strike 4\Profile.'
 tiles = []
 
 [[tables]]

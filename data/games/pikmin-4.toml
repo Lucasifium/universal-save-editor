@@ -3,7 +3,8 @@ tab = "Pack"
 accent = [90, 170, 70]
 kind = "Unreal Engine save (CarrotSaveGame_Story)"
 markers = ["/Bag", "/PiecesNum/1", "/StorySummary"]
-subtitle = "single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack."
+subtitle = "Raw material, Pup Drive and everything in the pack."
+place = "single.sav from a slot's folder."
 tiles = [
     ["Raw material", "/PiecesNum/1"],
     ["Pup Drive", "/StorySummary/PlayerGameInfo/GCPermanentGrowUp/GrowSphereNum"],

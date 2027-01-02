@@ -3,7 +3,8 @@ tab = "Luigi"
 accent = [70, 150, 70]
 kind = "Luigi's Mansion: Dark Moon save"
 markers = []
-subtitle = "A decrypted 3DS save (profile1.sav). You can change treasure, upgrades, mission grades, Boos, ghosts and gems."
+subtitle = "You can change treasure, upgrades, mission grades, Boos, ghosts and gems."
+place = "A decrypted 3DS save (profile1.sav)."
 
 [[sections]]
 title = "Luigi"

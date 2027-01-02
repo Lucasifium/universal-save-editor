@@ -3,7 +3,8 @@ tab = "Survivor"
 accent = [120, 150, 140]
 kind = "Unreal Engine save (MistSaveClass_C)"
 markers = ["/Sav_Player_StatSurvival", "/Sav_Player_Item_Inventory", "/Sav_DateAndTime"]
-subtitle = 'MST.sav from AppData\Local\Mist21\Saved\SaveGames. Health, stamina, the day, and everything in the backpack and quick slots.'
+subtitle = "Health, stamina, the day, and everything in the backpack and quick slots."
+place = 'MST.sav from AppData\Local\Mist21\Saved\SaveGames.'
 tiles = [
     ["Health", "/Sav_Player_StatSurvival/PL_Stat_HP_25_F46FF2924224F7761CA347B707EF923B"],
     ["Stamina", "/Sav_Player_StatSurvival/PL_Stat_Stamina_26_B1118F63470A9B91A43E768AEF9570FC"],

@@ -3,7 +3,8 @@ tab = "Shadow"
 accent = [120, 60, 160]
 kind = "XML"
 markers = ["/Root/Warriors/Warrior/@Money", "/Root/Warriors/Warrior/@Bonus", "/Root/Warriors/Warrior/Currencies/@ForgeMaterial1"]
-subtitle = '''users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials.'''
+subtitle = "Coins, gems, level, experience and forge materials."
+place = "users.xml from the Shadow Fight 2 save folder."
 tiles = [
     ["Coins", "/Root/Warriors/Warrior/@Money"],
     ["Gems", "/Root/Warriors/Warrior/@Bonus"],

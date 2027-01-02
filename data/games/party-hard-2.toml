@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [200, 60, 130]
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/completedLevels", "/_corruptPoints", "/_mysticPoints"]
-subtitle = '''savegameSlot<N>.data (one file per slot) from AppData\LocalLow\PinoklGames\PartyHard2\savegame. Upgrade points, and which levels are completed.'''
+subtitle = "Upgrade points, and which levels are completed."
+place = 'savegameSlot<N>.data (one file per slot) from AppData\LocalLow\PinoklGames\PartyHard2\savegame.'
 tiles = [
 ]
 

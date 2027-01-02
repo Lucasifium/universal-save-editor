@@ -3,7 +3,8 @@ tab = "Builder"
 accent = [205, 140, 70]
 kind = "My Time at Sandrock save"
 markers = ["/Builder/Gols"]
-subtitle = '''A .save file. Gols, the points to spend in each knowledge tree, friendships up to the edge of the next relationship, and the counts of materials, food and ammo in the bag.'''
+subtitle = "Gols, research points, friendships, materials, food, and ammo."
+place = "A .save file."
 tiles = [
     ["Gols", "/Builder/Gols"],
 ]

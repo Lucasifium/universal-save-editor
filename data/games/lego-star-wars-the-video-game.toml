@@ -3,6 +3,7 @@ tab = "Studs"
 accent = [200, 160, 30]
 kind = "LEGO Star Wars: The Video Game save"
 markers = ["/General/Studs"]
+subtitle = "Studs and minikits."
 tiles = [
     ["Studs", "/General/Studs"],
 ]

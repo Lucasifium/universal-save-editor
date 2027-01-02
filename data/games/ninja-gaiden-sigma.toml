@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [178, 51, 64]
 kind = "Ninja Gaiden Sigma save"
 markers = ["/Characters/Ryu", "/Characters/Rachel"]
-subtitle = '''A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence.'''
+subtitle = "Essence."
+place = "A .DAT file from Documents\\KoeiTecmo, in the game's folder."
 
 [[tables]]
 title = "Characters"

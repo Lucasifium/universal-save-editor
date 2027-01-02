@@ -3,7 +3,8 @@ tab = "Pilot"
 accent = [80, 90, 160]
 kind = "Spaceforce: Rogue Universe profile"
 markers = ["/Pilot/Money"]
-subtitle = '''A .profile from the Save folder of your pilot. Money.'''
+subtitle = "Money."
+place = "A .profile from the Save folder of your pilot."
 tiles = [
     ["Money", "/Pilot/Money"],
     ["Experience", "/Pilot/Experience"],

@@ -3,6 +3,7 @@ tab = "Hero"
 accent = [120, 90, 190]
 kind = "TechnoMage save"
 markers = ["/Hero"]
+subtitle = "Attributes, gold, potions, arrows and magic cubes."
 
 [[sections]]
 title = "Hero"

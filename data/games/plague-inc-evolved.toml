@@ -3,7 +3,8 @@ tab = "Plague"
 accent = [200, 40, 40]
 kind = "Plague Inc: Evolved save"
 markers = ["/DNA points", "/Cure progress"]
-subtitle = '''save_<number>.dat from %LOCALAPPDATA%\Ndemic Creations\Plague Inc. Evolved\Saves. DNA points, cure progress and the extra costs of transmissions, symptoms and abilities.'''
+subtitle = "DNA points, cure progress and the extra costs of transmissions, symptoms and abilities."
+place = 'save_<number>.dat from %LOCALAPPDATA%\Ndemic Creations\Plague Inc. Evolved\Saves.'
 tiles = [
     ["DNA points", "/DNA points"],
     ["Cure progress (%)", "/Cure progress"],

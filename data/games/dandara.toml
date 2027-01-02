@@ -3,7 +3,8 @@ tab = "Dandara"
 accent = [240, 150, 60]
 kind = ".NET BinaryFormatter (SaveManager+SaveState)"
 markers = ["/savedObjects/PlayerController.PlayerState/currentMoney", "/savedObjects/PlayerController.PlayerState/currentAmmo"]
-subtitle = '''Slot1.banana from AppData\LocalLow\Long Hat House\Dandara. Pleas of the Salt, health, energy and flasks.'''
+subtitle = "Pleas of the Salt, health, energy and flasks."
+place = 'Slot1.banana from AppData\LocalLow\Long Hat House\Dandara.'
 tiles = [
     ["Pleas of the Salt", "/savedObjects/PlayerController.PlayerState/currentMoney"],
     ["Health", "/savedObjects/PlayerController.PlayerState/currentHealth"],

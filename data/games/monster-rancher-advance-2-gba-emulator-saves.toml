@@ -3,7 +3,8 @@ tab = "Ranch"
 accent = [170, 110, 50]
 kind = "Monster Rancher Advance 2 save"
 markers = ["/Gold", "/Monster/Fame"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Gold and your monster's stats and fame."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Ranch"

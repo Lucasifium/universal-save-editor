@@ -3,7 +3,8 @@ tab = "Company"
 accent = [150, 80, 50]
 kind = "Wartales save"
 markers = ["/Company/Krowns", "/Party"]
-subtitle = '''save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items.'''
+subtitle = "Krowns, influence, happiness, valour points, companions, professions, paths, gear and items."
+place = "save*.dat from the save folder in the game's Steam folder."
 tiles = [
     ["Krowns", "/Company/Krowns"],
     ["Influence", "/Company/Influence"],

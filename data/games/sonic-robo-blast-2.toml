@@ -3,7 +3,8 @@ tab = "Save"
 accent = [60, 130, 230]
 kind = "Sonic Robo Blast 2 save"
 markers = ["/Lives", "/Continues"]
-subtitle = '''srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues.'''
+subtitle = "Lives, score and continues."
+place = 'srb2sav<n>.ssg from %USERPROFILE%\SRB2.'
 tiles = [
     ["Lives", "/Lives"],
     ["Score", "/Score"],

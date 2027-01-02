@@ -3,7 +3,8 @@ tab = "Angel"
 accent = [150, 140, 90]
 kind = "Requiem: Avenging Angel save"
 markers = ["/Title"]
-subtitle = '''RWOTF<NNN>.sav from Gamers. Health, essence and ammunition.'''
+subtitle = "Health, essence and ammunition."
+place = "RWOTF<NNN>.sav from Gamers."
 tiles = [
     ["Health", "/Angel/Health"],
     ["Essence", "/Angel/Essence"],

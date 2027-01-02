@@ -3,6 +3,7 @@ tab = "Garage"
 accent = [200, 120, 50]
 kind = "Street Rod 2 save"
 markers = ["/Player"]
+subtitle = "Cash."
 
 [[sections]]
 title = "Player"

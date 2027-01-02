@@ -3,7 +3,8 @@ tab = "Profile"
 accent = [150, 60, 60]
 kind = "Unreal Engine save (XSaveGame)"
 markers = ["/Entities/~1Game~1DataAssets~1LootTypes~1CurrencyId_Currency.CurrencyId_Currency"]
-subtitle = "The SAVE_….sav file from the SaveGames folder. The currency you spend between runs."
+subtitle = "The currency you spend between runs."
+place = "The SAVE_….sav file from the SaveGames folder."
 tiles = [
     ["Currency", "/Entities/~1Game~1DataAssets~1LootTypes~1CurrencyId_Currency.CurrencyId_Currency"],
 ]

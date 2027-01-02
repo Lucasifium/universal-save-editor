@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [40, 90, 200]
 kind = "Sonic CD Sega CD save"
 markers = ["/Progress/Rounds open in Time Attack", "/Good Futures"]
-subtitle = "<name>.brm. The round, Time Stones and Good Futures."
+subtitle = "The round, Time Stones and Good Futures."
+place = "<name>.brm."
 
 [[sections]]
 title = "Progress"

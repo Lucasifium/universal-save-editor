@@ -3,6 +3,7 @@ tab = "Unlocks"
 accent = [230, 150, 40]
 kind = "Digimon Rumble Arena 2 save"
 markers = ["/Unlocks/Duskmon"]
+subtitle = "Characters and arenas."
 
 [[tables]]
 title = "Unlocks"

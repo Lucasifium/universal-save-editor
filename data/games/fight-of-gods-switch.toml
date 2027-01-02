@@ -3,7 +3,8 @@ tab = "Skins"
 accent = [200, 150, 60]
 kind = "Fight of Gods save"
 markers = []
-subtitle = "The file DictStr from the game's save folder. The skins of every fighter."
+subtitle = "The skins of every fighter."
+place = "The file DictStr from the game's save folder."
 tiles = [
 ]
 

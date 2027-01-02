@@ -3,7 +3,8 @@ tab = "Tribes"
 accent = [190, 150, 80]
 kind = "Odin Serializer data"
 markers = ["/playerDataSaveStates/0/resourcesInStock/timber", "/playerDataSaveStates/0/knowledgePonts"]
-subtitle = '''<name>.txt from AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Timber, clay, metal and knowledge points of every player.'''
+subtitle = "Timber, clay, metal and knowledge points of every player."
+place = '<name>.txt from AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves.'
 
 [[tables]]
 title = "Players"

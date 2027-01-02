@@ -3,6 +3,7 @@ tab = "Games"
 accent = [230, 170, 30]
 kind = "WarioWare, Inc. save"
 markers = []
+subtitle = "Unlocked stages, microgames and minigames, high scores."
 
 [[tables]]
 title = "Stages"

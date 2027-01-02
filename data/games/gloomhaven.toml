@@ -3,7 +3,8 @@ tab = "Party"
 accent = [130, 90, 60]
 kind = ".NET BinaryFormatter (CMapState)"
 markers = ["/MapParty/Characters", "/MapParty/ProsperityXP"]
-subtitle = '''Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves. Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold.'''
+subtitle = "Each mercenary's gold, experience, level and perk points, the prosperity, reputation (from -20 to 20) and party gold."
+place = 'Campaign_*.dat from AppData\LocalLow\FlamingFowlStudios\Gloomhaven\GloomSaves.'
 tiles = [["Prosperity points", "/MapParty/ProsperityXP"], ["Reputation", "/MapParty/Reputation"]]
 
 [[sections]]

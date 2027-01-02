@@ -3,6 +3,7 @@ tab = "Party"
 accent = [140, 60, 120]
 kind = "Onimusha: Dawn of Dreams save"
 markers = []
+subtitle = "Money, weapons and items."
 
 [[sections]]
 title = "Slot 1: party"

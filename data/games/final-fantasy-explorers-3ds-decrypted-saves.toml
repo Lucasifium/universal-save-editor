@@ -3,7 +3,8 @@ tab = "Explorer"
 accent = [70, 120, 200]
 kind = "Final Fantasy Explorers save"
 markers = []
-subtitle = "The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials."
+subtitle = "Gil, crystal points, items, atmaliths and materials."
+place = "The decrypted game0 (one file per save)."
 tiles = [
     ["Gil", "/Party/Gil"],
     ["Crystal points", "/Party/Crystal Points"],

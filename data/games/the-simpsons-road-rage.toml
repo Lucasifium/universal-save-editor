@@ -3,7 +3,8 @@ tab = "Records"
 accent = [230, 200, 40]
 kind = "The Simpsons: Road Rage save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "The money earned so far, which unlocks drivers and places, and the ten best scores."
+place = "The PlayStation 2 save."
 
 [[tables]]
 title = "Status"

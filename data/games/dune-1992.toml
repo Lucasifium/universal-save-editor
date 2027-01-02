@@ -3,6 +3,7 @@ tab = "Arrakis"
 accent = [210, 130, 50]
 kind = "Dune save"
 markers = ["/Stock/Spice (tens of kg)"]
+subtitle = "Spice, Fremen troops and the equipment in every place."
 tiles = [["Spice (tens of kg)", "/Stock/Spice (tens of kg)"]]
 
 [[sections]]

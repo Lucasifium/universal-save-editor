@@ -3,7 +3,7 @@ tab = "Player"
 accent = [110, 120, 80]
 kind = "TRON 2.0 save"
 markers = ["/Player/Health"]
-subtitle = '''Health and energy of a saved game.'''
+subtitle = "Health and energy of a saved game."
 tiles = [["Health", "/Player/Health"], ["Energy", "/Player/Energy"]]
 
 [[lists]]

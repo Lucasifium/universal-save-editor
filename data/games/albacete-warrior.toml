@@ -3,7 +3,8 @@ tab = "Player"
 accent = [170, 80, 60]
 kind = ".NET BinaryFormatter (GameData)"
 markers = ["/data_playerScore", "/data_playerHealth", "/data_MostAdvancedLevelUnlocked"]
-subtitle = "The Save.dat file of the game. Health, shields, healing items and score."
+subtitle = "Health, shields, healing items and score."
+place = "The Save.dat file of the game."
 tiles = [
     ["Score", "/data_playerScore"],
 ]

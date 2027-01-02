@@ -3,7 +3,8 @@ tab = "Campaign"
 accent = [60, 120, 170]
 kind = "Battlefield Hardline profile"
 markers = ["/Missions"]
-subtitle = '''PROFSAVE_CPY from Documents\BFH\settings. How often each mission was finished on each difficulty.'''
+subtitle = "How often each mission was finished on each difficulty."
+place = 'PROFSAVE_CPY from Documents\BFH\settings.'
 tiles = [
 ]
 

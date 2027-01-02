@@ -3,6 +3,7 @@ tab = "Items"
 accent = [110, 90, 130]
 kind = "Fatal Frame III save"
 markers = ["/General/Points"]
+subtitle = "Points, films, healing items and which files you have found."
 
 [[sections]]
 title = "General"

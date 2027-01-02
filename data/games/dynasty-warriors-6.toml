@@ -3,7 +3,8 @@ tab = "Officers"
 accent = [170, 60, 50]
 kind = "Dynasty Warriors 6 save"
 markers = ["/Officers/Lu Bu"]
-subtitle = '''save.dat from the Savedata folder. Officers, weapons and horses.'''
+subtitle = "Officers, weapons and horses."
+place = "save.dat from the Savedata folder."
 
 [[tables]]
 title = "Officers"

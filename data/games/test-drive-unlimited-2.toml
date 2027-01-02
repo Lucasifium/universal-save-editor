@@ -3,7 +3,8 @@ tab = "Driver"
 accent = [60, 150, 200]
 kind = "Test Drive Unlimited 2 save"
 markers = ["/Driver/Money"]
-subtitle = '''DATA from Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE. Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car.'''
+subtitle = "Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car."
+place = 'DATA from Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE.'
 tiles = [
     ["Money", "/Driver/Money"],
     ["Cars owned", "/Driver/Cars owned"],

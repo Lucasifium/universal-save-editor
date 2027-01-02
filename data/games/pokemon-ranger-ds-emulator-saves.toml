@@ -3,7 +3,8 @@ tab = "Records"
 accent = [220, 120, 50]
 kind = "Pokémon Ranger save"
 markers = ["/Records/Times saved"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Captures, Poké Assists, conversations, high scores and the other records."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[tables]]
 title = "Records"

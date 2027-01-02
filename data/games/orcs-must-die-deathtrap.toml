@@ -3,7 +3,8 @@ tab = "Profile"
 accent = [90, 150, 60]
 kind = "Unreal Engine save (BP_PlayerProfileDefaults_C)"
 markers = ["/Skulls", "/HotbarItems", "/PersistentStats"]
-subtitle = '''PlayerProfile1.sav from <game folder>\OMDD\Saved\SaveGames. Skulls, gold skulls and rift points kept for the next mission.'''
+subtitle = "Skulls, gold skulls and rift points kept for the next mission."
+place = 'PlayerProfile1.sav from <game folder>\OMDD\Saved\SaveGames.'
 tiles = [
     ["Skulls", "/Skulls"],
     ["Gold skulls", "/GoldSkulls"],

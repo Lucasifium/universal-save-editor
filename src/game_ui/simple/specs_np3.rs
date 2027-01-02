@@ -13,7 +13,9 @@ const ONINAKI: Spec = Spec {
     accent: (110, 150, 210),
     kind: Some("MessagePack"),
     markers: &["/playerData/level", "/kamishiroDatas"],
-    subtitle: tx("A SlotNNNN.sav from Documents\\ONINAKI\\Steam\\<account> (the Header.sav lists the slots). The Watcher's level, health and experience, the souls you hold, the healing charges, and every daemon's rank and soul count."),
+    subtitle: tx("Level, health, experience, souls, healing charges, and daemon ranks."),
+    place: tx("A SlotNNNN.sav from Documents\\ONINAKI\\Steam\\<account> (the Header.sav lists the slots)."),
+    note: "",
     tiles: &[("Level", "/playerData/level"), ("Souls held", "/globalOnitamaNum"), ("Health", "/playerData/hp")],
     sections: &[
         Section {
@@ -44,7 +46,9 @@ const CASTLE_FLIPPER: Spec = Spec {
     accent: (200, 150, 80),
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/MyDataSaver/0/MyMoneyAmount/0", "/MyDataSaver/0/MyRockAmount/0"],
-    subtitle: tx("Data.dat from a save's folder under AppData\\LocalLow (one folder per quest). Money, stone and wood, the skill points and the current mission."),
+    subtitle: tx("Money, stone and wood, the skill points and the current mission."),
+    place: tx("Data.dat from a save's folder under AppData\\LocalLow (one folder per quest)."),
+    note: "",
     tiles: &[("Money", "/MyDataSaver/0/MyMoneyAmount/0"), ("Stone", "/MyDataSaver/0/MyRockAmount/0"), ("Wood", "/MyDataSaver/0/MyWoodAmount/0")],
     sections: &[Section {
         title: "Builder",
@@ -68,7 +72,9 @@ const GESTALT: Spec = Spec {
     accent: (200, 120, 70),
     kind: None,
     markers: &["/m_list/=game/data/statsAletheia/experience/currentLevel", "/m_list/=game/data/totalPlaytime"],
-    subtitle: tx("save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four."),
+    subtitle: tx("Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four."),
+    place: tx("save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone)."),
+    note: "",
     tiles: &[
         ("Level", "/m_list/=game/data/statsAletheia/experience/currentLevel"),
         ("Experience", "/m_list/=game/data/statsAletheia/experience/currentExperience"),
@@ -109,14 +115,16 @@ const GESTALT: Spec = Spec {
 // ------------------------------------------------------------------ No Man's Sky
 
 macro_rules! nms_spec {
-    ($const:ident, $name:expr, $p:literal, $sub:expr) => {
+    ($const:ident, $name:expr, $p:literal) => {
         const $const: Spec = Spec {
             name: $name,
             tab: "Currencies",
             accent: (70, 160, 200),
             kind: None,
             markers: &[concat!($p, "/PlayerStateData/Units")],
-            subtitle: $sub,
+            subtitle: tx("Units, nanites, quicksilver, inventory, and materials."),
+            place: tx("saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it."),
+            note: "",
             tiles: &[("Units", concat!($p, "/PlayerStateData/Units")), ("Nanites", concat!($p, "/PlayerStateData/Nanites")), ("Quicksilver", concat!($p, "/PlayerStateData/Specials"))],
             sections: &[Section {
                 title: "Currencies",
@@ -128,7 +136,7 @@ macro_rules! nms_spec {
     };
 }
 
-nms_spec!(NMS, "No Man's Sky", "", tx("saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged."));
+nms_spec!(NMS, "No Man's Sky", "");
 // While an expedition is being played, the character on screen is the expedition's.
-nms_spec!(NMS_EXPEDITION, "No Man's Sky", "/=?ActiveContext=Season/ExpeditionContext", tx("saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged."));
-nms_spec!(NMS_CONTEXTS, "No Man's Sky", "/BaseContext", tx("saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged."));
+nms_spec!(NMS_EXPEDITION, "No Man's Sky", "/=?ActiveContext=Season/ExpeditionContext");
+nms_spec!(NMS_CONTEXTS, "No Man's Sky", "/BaseContext");

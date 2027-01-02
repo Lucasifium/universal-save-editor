@@ -3,7 +3,8 @@ tab = "Goat"
 accent = [90, 170, 90]
 kind = "Unreal Engine save (GGSaveGame)"
 markers = ["/Tokens", "/UnlockedGoatGear"]
-subtitle = '''PlayerGoatSave.sav from AppData\Local\Goat2\Saved\SaveGames. Karma tokens and the gear your goat owns.'''
+subtitle = "Karma tokens and the gear your goat owns."
+place = 'PlayerGoatSave.sav from AppData\Local\Goat2\Saved\SaveGames.'
 tiles = [["Tokens", "/Tokens"]]
 
 [[sections]]

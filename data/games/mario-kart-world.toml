@@ -3,7 +3,8 @@ tab = "Racers"
 accent = [60, 120, 210]
 kind = "Mario Kart World save"
 markers = []
-subtitle = "account.sav from the game's save data. The characters and costumes you own, and the Special Cup."
+subtitle = "The characters and costumes you own, and the Special Cup."
+place = "account.sav from the game's save data."
 
 [[sections]]
 title = "Cups"

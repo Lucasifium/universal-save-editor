@@ -3,7 +3,8 @@ tab = "Hinako"
 accent = [170, 50, 50]
 kind = "SILENT HILL f save"
 markers = ["/Hinako"]
-subtitle = '''SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>. Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings.'''
+subtitle = "Faith, the health, stamina and sanity upgrades, weapon durability, healing items and offerings."
+place = 'SaveSlot*.sav from %LOCALAPPDATA%\SHf\Saved\SaveGames\<number>.'
 tiles = [["Faith", "/Hinako/Faith"], ["Health upgrades", "/Hinako/Health upgrades"], ["Stamina upgrades", "/Hinako/Stamina upgrades"], ["Sanity upgrades", "/Hinako/Sanity upgrades"]]
 
 [[sections]]

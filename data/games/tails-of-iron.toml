@@ -2,7 +2,8 @@ name = "Tails of Iron"
 tab = "Redgi"
 accent = [170, 90, 60]
 markers = ["/m_ArrowAmmoCount", "/m_CollectedBluePrints", "/MaxHealth"]
-subtitle = '''PlayerProfile.JSON from the game's install folder, TOI_Data\Resources\SaveFiles. Health, ammunition and the weapon types you can use.'''
+subtitle = "Health, ammunition and the weapon types you can use."
+place = "PlayerProfile.JSON from the game's install folder, TOI_Data\\Resources\\SaveFiles."
 tiles = [
     ["Health", "/Health"],
     ["Max health", "/MaxHealth"],

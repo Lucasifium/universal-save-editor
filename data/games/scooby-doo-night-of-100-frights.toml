@@ -3,6 +3,7 @@ tab = "Supplies"
 accent = [140, 110, 190]
 kind = "Scooby-Doo! Night of 100 Frights save"
 markers = []
+subtitle = "Scooby Snacks, bubble gum, soap and monster tokens."
 
 [[sections]]
 title = "Supplies"

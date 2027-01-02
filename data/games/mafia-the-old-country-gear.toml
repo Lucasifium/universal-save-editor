@@ -3,7 +3,8 @@ tab = "Gear"
 accent = [150, 50, 40]
 kind = "Mafia: The Old Country save"
 markers = ["/Gear"]
-subtitle = 'Collectibles.sav, StoryProgression.sav from AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Dinari, and the bandages, grenades and ammo you carry.'
+subtitle = "Dinari, and the bandages, grenades and ammo you carry."
+place = 'Collectibles.sav, StoryProgression.sav from AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>.'
 
 [[sections]]
 title = "Story"

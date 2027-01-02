@@ -3,7 +3,8 @@ tab = "Campaign"
 accent = [100, 170, 120]
 kind = ".NET BinaryFormatter (PlayerSaveData)"
 markers = ["/_selectedCampaign/CompletedLevels"]
-subtitle = '''PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level.'''
+subtitle = "The points, lives and challenges of every level."
+place = 'PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics.'
 
 [[tables]]
 title = "Levels"

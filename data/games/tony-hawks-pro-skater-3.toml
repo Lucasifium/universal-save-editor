@@ -3,7 +3,9 @@ tab = "Skaters"
 accent = [60, 110, 200]
 kind = "Tony Hawk's Pro Skater 3 save"
 markers = []
-subtitle = "The PlayStation 2 save with the options and the pros. Hidden skaters are listed too."
+subtitle = "The nine stats and stat points of every skater, hidden ones included."
+place = "The PlayStation 2 save with the options and the pros."
+note = "Hidden skaters are listed too."
 
 [[tables]]
 title = "Stats"

@@ -3,7 +3,8 @@ tab = "Players"
 accent = [80, 120, 220]
 kind = "SQLite database"
 markers = ["/playerData", "/episodeData", "/hiscoresData"]
-subtitle = '''profile.db from the game folder. Lives, score and progress of each player.'''
+subtitle = "Lives, score and progress of each player."
+place = "profile.db from the game folder."
 
 [[tables]]
 title = "Players"

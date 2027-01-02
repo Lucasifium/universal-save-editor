@@ -3,7 +3,8 @@ tab = "Table"
 accent = [130, 80, 150]
 kind = "3-D Ultra Pinball: Creep Night saved game"
 markers = ["/Score", "/Continues"]
-subtitle = '''*.sav from <install folder>. Score and continues.'''
+subtitle = "Score and continues."
+place = "*.sav from <install folder>."
 tiles = [
     ["Score", "/Score"],
     ["Continues", "/Continues"],

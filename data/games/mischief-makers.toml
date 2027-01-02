@@ -3,7 +3,8 @@ tab = "Marina"
 accent = [60, 140, 130]
 kind = "Mischief Makers save"
 markers = []
-subtitle = "The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems."
+subtitle = "Red Gems."
+place = "The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader."
 tiles = [
     ["Red Gems", "/Status/Red Gems"],
 ]

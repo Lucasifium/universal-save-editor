@@ -3,7 +3,8 @@ tab = "Items"
 accent = [160, 110, 70]
 kind = "Myst III save"
 markers = ["/Game/Zip mode"]
-subtitle = '''SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode.'''
+subtitle = "The books and pages you carry, play time and zip mode."
+place = "SAVEGAME\\<name>.M3S in the game's folder."
 
 [[sections]]
 title = "Game"

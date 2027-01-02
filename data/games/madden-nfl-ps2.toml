@@ -3,7 +3,8 @@ tab = "Roster"
 accent = [70, 120, 190]
 kind = "Madden NFL save (PlayStation 2)"
 markers = []
-subtitle = "A PlayStation 2 roster, franchise or own team."
+subtitle = "Every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team."
+place = "A PlayStation 2 roster, franchise or own team."
 
 [[tables]]
 title = "Quarterbacks"

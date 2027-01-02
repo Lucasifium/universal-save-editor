@@ -3,6 +3,7 @@ tab = "Presents"
 accent = [230, 110, 150]
 kind = "Katamari Damacy save"
 markers = []
+subtitle = "Presents found."
 
 [[tables]]
 title = "Presents"

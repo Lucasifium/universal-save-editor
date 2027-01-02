@@ -3,6 +3,7 @@ tab = "Unlocks"
 accent = [60, 100, 190]
 kind = "Mobile Suit Gundam: Journey to Jaburo save"
 markers = []
+subtitle = "Unlocked levels, movies and mobile suits."
 
 [[sections]]
 title = "Progress"

@@ -3,7 +3,8 @@ tab = "Career"
 accent = [200, 70, 40]
 kind = "Metropolis Street Racer save"
 markers = ["/Kudos", "/Chapters unlocked"]
-subtitle = "A Dreamcast save (.vms or .dci). You can change chapters unlocked."
+subtitle = "You can change chapters unlocked."
+place = "A Dreamcast save (.vms or .dci)."
 
 [[sections]]
 title = "Career"

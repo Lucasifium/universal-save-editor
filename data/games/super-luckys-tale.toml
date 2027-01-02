@@ -3,7 +3,8 @@ tab = "Lucky"
 accent = [240, 140, 50]
 kind = "Super Lucky's Tale save"
 markers = ["/Coins", "/Lives"]
-subtitle = '''SaveFile from <game folder>\SLT_Data\SavesDir. Coins, lives and points.'''
+subtitle = "Coins, lives and points."
+place = 'SaveFile from <game folder>\SLT_Data\SavesDir.'
 tiles = [
     ["Coins", "/Coins"],
     ["Lives", "/Lives"],

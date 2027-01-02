@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [190, 60, 50]
 kind = ".NET BinaryFormatter (SaveDatabase)"
 markers = ["/Currency_SinglePlayer", "/AmericaMissionStats_SP", "/Planes_LockStatus"]
-subtitle = 'MySaveData.save from AppData\LocalLow\All in! Games\Red Wings_ American Aces. Skill stars, skills, planes and solo missions.'
+subtitle = "Skill stars, skills, planes and solo missions."
+place = 'MySaveData.save from AppData\LocalLow\All in! Games\Red Wings_ American Aces.'
 tiles = [["Stars to spend (solo)", "/Currency_SinglePlayer"]]
 
 [[sections]]

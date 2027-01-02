@@ -3,6 +3,7 @@ tab = "Career"
 accent = [200, 40, 40]
 kind = "Ducati World save"
 markers = ["/Career/Credits"]
+subtitle = "Credits."
 
 [[sections]]
 title = "Career"

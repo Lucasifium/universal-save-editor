@@ -2,7 +2,9 @@ name = "Megabonk: stats"
 tab = "Statistics"
 accent = [120, 190, 70]
 markers = ["/stats/silverEarned/value", "/enemyLogs", "/times"]
-subtitle = '''stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir. The totals over all runs. Unlocks and silver are in progression.json.'''
+subtitle = "The totals over all runs."
+place = 'stats.json from AppData\LocalLow\Ved\Megabonk\Saves\CloudDir.'
+note = "Unlocks and silver are in progression.json."
 tiles = [
     ["Runs", "/stats/runs/value"],
     ["Kills", "/stats/kills/value"],

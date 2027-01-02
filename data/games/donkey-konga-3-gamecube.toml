@@ -3,7 +3,8 @@ tab = "Coins"
 accent = [200, 140, 40]
 kind = "Donkey Konga 3 save"
 markers = ["/Coins"]
-subtitle = "A GameCube save (.gci). You can change coins."
+subtitle = "You can change coins."
+place = "A GameCube save (.gci)."
 tiles = [
     ["Coins", "/Coins"],
 ]

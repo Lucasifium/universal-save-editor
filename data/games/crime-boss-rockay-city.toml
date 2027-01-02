@@ -2,7 +2,8 @@ name = "Crime Boss: Rockay City"
 tab = "Empire"
 accent = [230, 60, 110]
 markers = ["/financeManagerData/balance", "/stashManagerData/army"]
-subtitle = '''CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss. Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister.'''
+subtitle = "Cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister."
+place = 'CareerSlot_SaveName.sav from %USERPROFILE%\Saved Games\CrimeBoss.'
 tiles = [["Cash", "/financeManagerData/balance"], ["Soldiers", "/stashManagerData/army"], ["Day", "/dailyManagerData/currentDay"]]
 
 [[sections]]

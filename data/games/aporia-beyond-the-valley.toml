@@ -3,6 +3,7 @@ tab = "Player"
 accent = [90, 130, 120]
 kind = "Aporia save"
 markers = ["/Player/Energy"]
+subtitle = "The energy of the vial."
 
 [[sections]]
 title = "Player"

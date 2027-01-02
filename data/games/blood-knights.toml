@@ -3,7 +3,8 @@ tab = "Player"
 accent = [170, 40, 45]
 kind = "Blood Knights save"
 markers = ["/Player/Gold"]
-subtitle = '''autosave0.sav and its neighbours from Documents\BloodKnights\save. Your gold.'''
+subtitle = "Your gold."
+place = 'autosave0.sav and its neighbours from Documents\BloodKnights\save.'
 tiles = [
     ["Gold", "/Player/Gold"],
     ["Level", "/Player/Level"],

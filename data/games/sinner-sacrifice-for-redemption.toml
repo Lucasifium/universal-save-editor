@@ -3,7 +3,8 @@ tab = "Knight"
 accent = [120, 90, 140]
 kind = "Unreal Engine save (BSSaveGame)"
 markers = ["/_logicPeople/_soul", "/_logicGameState/_ClearCount"]
-subtitle = '''darkstar_<n>.sav from %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames. Souls and the times the game was finished.'''
+subtitle = "Souls and the times the game was finished."
+place = 'darkstar_<n>.sav from %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames.'
 tiles = [
     ["Souls", "/_logicPeople/_soul"],
 ]

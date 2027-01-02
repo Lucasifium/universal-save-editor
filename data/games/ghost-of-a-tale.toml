@@ -3,7 +3,8 @@ tab = "Tilo"
 accent = [170, 130, 80]
 kind = "XML"
 markers = ["/GameTrackableHolder/trackeds/TrackedGameObject", "/GameTrackableHolder/saveSlotPlaytime"]
-subtitle = '''Save 003.save (one file per slot) from Documents\My Games\Ghost of a Tale. Florins, experience, health and stamina.'''
+subtitle = "Florins, experience, health and stamina."
+place = 'Save 003.save (one file per slot) from Documents\My Games\Ghost of a Tale.'
 tiles = [
     ["Florins", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=Player_prefab/customData/TrackedField/=?fieldName=moneyAmount/value/#text"],
     ["Level", "/GameTrackableHolder/trackeds/TrackedGameObject/=?objectPath=XPManager/customData/TrackedField/=?fieldName=playerCurrentLevel/value/#text"],

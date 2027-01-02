@@ -3,7 +3,8 @@ tab = "Corvus"
 accent = [120, 60, 140]
 kind = "Heretic save"
 markers = ["/Corvus/Health"]
-subtitle = '''HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried.'''
+subtitle = "Health, armor, ammo, weapons, keys and the artifacts carried."
+place = "HTICSAV<number>.HSG / doomsav<number>.dsg."
 tiles = [
     ["Episode", "/Save/Episode"],
     ["Map", "/Save/Map"],

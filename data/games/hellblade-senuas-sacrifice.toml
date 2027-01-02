@@ -3,7 +3,8 @@ tab = "Senua"
 accent = [120, 130, 150]
 kind = "Unreal Engine save (HB_SaveGameData_C)"
 markers = ["/HasGramSword", "/DarkRotLevel", "/LoreStoneGroups"]
-subtitle = '''HellbladeSave_0.sav from %LOCALAPPDATA%\HellbladeGame\Saved\SaveGames. Sword, torch and focus, the trials you have finished and the stones found.'''
+subtitle = "Sword, torch and focus, the trials you have finished and the stones found."
+place = 'HellbladeSave_0.sav from %LOCALAPPDATA%\HellbladeGame\Saved\SaveGames.'
 
 [[sections]]
 title = "Senua"

@@ -3,7 +3,8 @@ tab = "Status"
 accent = [210, 50, 40]
 kind = "New Super Mario Bros. save"
 markers = []
-subtitle = "The .sav file of an emulator or flash cart."
+subtitle = "For each of the three slots lives, coins, score and the Star Coins left to spend."
+place = "The .sav file of an emulator or flash cart."
 
 [[tables]]
 title = "Status"

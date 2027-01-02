@@ -3,7 +3,8 @@ tab = "Jak"
 accent = [190, 110, 50]
 kind = "Jak 3 save"
 markers = []
-subtitle = "One save slot (bank0.bin and up) of the save folder."
+subtitle = "Precursor Orbs, Skull Gems, Dark Eco and Light Eco."
+place = "One save slot (bank0.bin and up) of the save folder."
 tiles = [
     ["Precursor Orbs", "/Status/Precursor Orbs"],
     ["Skull Gems", "/Status/Skull Gems"],

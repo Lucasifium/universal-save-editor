@@ -3,7 +3,8 @@ tab = "Companies"
 accent = [90, 140, 90]
 kind = "Locomotion save"
 markers = ["/Date", "/Companies"]
-subtitle = '''<save name>.SV5 (one file per save, named after it) from <game folder>\Single Player Saved Games. Money and loan of every company.'''
+subtitle = "Money and loan of every company."
+place = '<save name>.SV5 (one file per save, named after it) from <game folder>\Single Player Saved Games.'
 tiles = [
     ["Date", "/Date"],
 ]

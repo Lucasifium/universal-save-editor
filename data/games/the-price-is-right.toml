@@ -3,7 +3,8 @@ tab = "Contestant"
 accent = [230, 60, 90]
 kind = "XML"
 markers = ["/root/profiles/_0/lifetimeWinnings", "/root/profiles/_0/bigwheelStats"]
-subtitle = '''TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records.'''
+subtitle = "The first contestant's winnings and records."
+place = 'TPIRSave.xml from %APPDATA%\LUDIA\TPIR.'
 tiles = [
     ["Lifetime winnings", "/root/profiles/_0/lifetimeWinnings"],
 ]

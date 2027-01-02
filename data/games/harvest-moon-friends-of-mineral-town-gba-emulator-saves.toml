@@ -3,7 +3,8 @@ tab = "Farm"
 accent = [120, 160, 60]
 kind = "Harvest Moon: Friends of Mineral Town save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size."
+subtitle = "You can change gold, lumber, and rucksack size."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

@@ -2,6 +2,7 @@ name = "Super Smash Flash"
 tab = "Fighters"
 accent = [230, 90, 50]
 markers = ["/records/misc", "/records/captainfalcon", "/records/gameandwatch"]
+subtitle = "Unlocked fighters."
 
 [[tables]]
 title = "Fighters"

@@ -3,7 +3,8 @@ tab = "Forms"
 accent = [130, 60, 60]
 kind = "Primal save"
 markers = ["/Forms/Ferai/Energy"]
-subtitle = "The save folder on a PlayStation 2 card. The energy of Jen's four demon forms."
+subtitle = "The energy of Jen's four demon forms."
+place = "The save folder on a PlayStation 2 card."
 tiles = []
 
 [[tables]]

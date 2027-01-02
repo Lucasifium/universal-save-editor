@@ -3,7 +3,8 @@ tab = "Priest"
 accent = [150, 110, 60]
 kind = "Forgive Me Father 2 save"
 markers = ["/Ammunition/Light ammo"]
-subtitle = '''FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked.'''
+subtitle = "Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked."
+place = "FMF2_Save.sav in the folder of a save slot."
 tiles = [
     ["Level", "/Save/Level"],
     ["Dark Tome tokens", "/Player/Dark Tome tokens"],

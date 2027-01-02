@@ -3,7 +3,8 @@ tab = "Player"
 accent = [170, 110, 60]
 kind = "Daikatana save"
 markers = ["/Player"]
-subtitle = '''<level>.sav from data\save. Health, armor, experience and skills.'''
+subtitle = "Health, armor, experience and skills."
+place = '<level>.sav from data\save.'
 tiles = [
     ["Health", "/Player/Health"],
     ["Level", "/Level"],

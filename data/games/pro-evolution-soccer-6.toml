@@ -3,7 +3,8 @@ tab = "Players"
 accent = [50, 120, 70]
 kind = "Pro Evolution Soccer 6 option file"
 markers = ["/Players"]
-subtitle = '''KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height.'''
+subtitle = "Every player's abilities, age and height."
+place = 'KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1.'
 
 [[tables]]
 title = "Players"

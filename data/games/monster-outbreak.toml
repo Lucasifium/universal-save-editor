@@ -3,7 +3,8 @@ tab = "Hunter"
 accent = [140, 90, 200]
 kind = "Godot binary save (store_var)"
 markers = ["/player_data/coins", "/player_data/progress_data/highest_reached_wave", "/player_data/progress_data/total_structure_build"]
-subtitle = 'save_1.dat (one file per slot) from AppData\Roaming\MonsterOutbreak\saves. Coins and totals.'
+subtitle = "Coins and totals."
+place = 'save_1.dat (one file per slot) from AppData\Roaming\MonsterOutbreak\saves.'
 tiles = [
     ["Coins", "/player_data/coins"],
 ]

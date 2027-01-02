@@ -3,7 +3,8 @@ tab = "Campaign"
 accent = [130, 115, 85]
 kind = "Medal of Honor: Warfighter profile"
 markers = ["/Campaign"]
-subtitle = '''PROF_SAVE_body from Documents\MOHW\settings. Kills, headshots and the door breaching tools.'''
+subtitle = "Kills, headshots and the door breaching tools."
+place = 'PROF_SAVE_body from Documents\MOHW\settings.'
 tiles = [
     ["Kills", "/Statistics/Kills"],
 ]

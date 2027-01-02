@@ -2,6 +2,7 @@ name = "Island Notes"
 tab = "Items"
 accent = [100, 160, 110]
 markers = ["/wupinjihe", "/Jiaosehaogan", "/Jiaosemingjiesuo"]
+subtitle = "How many of each item you carry."
 tiles = [
 ]
 

@@ -3,7 +3,8 @@ tab = "Party"
 accent = [70, 120, 190]
 kind = "Baten Kaitos HD save"
 markers = ["/Party/Money", "/Characters/Kalas"]
-subtitle = 'data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.'
+subtitle = "You can change money and the level, HP and stats of all six characters of the first game."
+place = 'data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py.'
 tiles = [
     ["Money", "/Party/Money"],
 ]

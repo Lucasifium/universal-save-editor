@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [200, 40, 60]
 kind = "Marvel's Spider-Man: Miles Morales save"
 markers = ["/Progress/Experience", "/Progress/Skill points"]
-subtitle = "Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts."
+subtitle = "Experience, skill points, activity tokens and tech parts."
+place = "Save files from Documents\\Marvel's Spider-Man Miles Morales."
 tiles = [
     ["Experience", "/Progress/Experience"],
     ["Skill points", "/Progress/Skill points"],

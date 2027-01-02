@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [70, 130, 190]
 kind = "1080° Snowboarding save"
 markers = ["/Contest", "/Tricks"]
-subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
+subtitle = "Match race progress, courses, tricks, and the best times, scores and contest results."
+place = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
 
 [[sections]]
 title = "General"

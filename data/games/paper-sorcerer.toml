@@ -3,7 +3,8 @@ tab = "Party"
 accent = [110, 90, 160]
 kind = "XML"
 markers = ["/savegames/savegame/@money", "/savegames/savegame/party/activeparty"]
-subtitle = "savegame1.save and the other slots from the game's save folder. Money and the levels of the active party."
+subtitle = "Money and the levels of the active party."
+place = "savegame1.save and the other slots from the game's save folder."
 tiles = [
     ["Money", "/savegames/savegame/@money"],
 ]

@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [140, 100, 50]
 kind = "Professor Layton and the Unwound Future save"
 markers = ["/General/Puzzles solved"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge. You can change picarats and hint coins."
+subtitle = "You can change picarats and hint coins."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

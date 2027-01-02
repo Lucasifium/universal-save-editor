@@ -3,7 +3,8 @@ tab = "Profile"
 accent = [80, 120, 200]
 kind = "Unreal Tournament 2004 save"
 markers = ["/Player/Credits"]
-subtitle = '''SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats.'''
+subtitle = "Credits and career stats."
+place = "SP_ and your profile name, ending in .uvx, from the Saves folder."
 tiles = [
     ["Credits", "/Player/Credits"],
     ["Wins", "/Player/Wins"],

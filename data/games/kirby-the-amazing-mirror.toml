@@ -3,7 +3,8 @@ tab = "Kirby"
 accent = [240, 130, 170]
 kind = "Kirby & The Amazing Mirror save"
 markers = []
-subtitle = "The .sav file of an emulator or flash cart."
+subtitle = "Vitality, the mirror shards, spray paint, music and big chests of each slot."
+place = "The .sav file of an emulator or flash cart."
 
 [[tables]]
 title = "Status"

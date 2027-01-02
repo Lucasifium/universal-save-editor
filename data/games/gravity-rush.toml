@@ -3,7 +3,8 @@ tab = "Kat"
 accent = [200, 60, 70]
 kind = "Gravity Rush save"
 markers = []
-subtitle = "data0000.bin and the files beside it, taken off the console unlocked."
+subtitle = "Precious Gems and the volumes."
+place = "data0000.bin and the files beside it, taken off the console unlocked."
 tiles = [
     ["Precious Gems", "/Status/Precious Gems/Value"],
 ]

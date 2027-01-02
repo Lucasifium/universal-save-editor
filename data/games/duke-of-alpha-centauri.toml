@@ -3,7 +3,8 @@ tab = "Ship"
 accent = [70, 90, 180]
 kind = "Easy Save 2 file"
 markers = ["/PlayerExperience", "/WeaponsLevel", "/HullMaxValue"]
-subtitle = '''PlayerUpgrades.json from AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri. Experience, hull, shield and weapon damage.'''
+subtitle = "Experience, hull, shield and weapon damage."
+place = 'PlayerUpgrades.json from AppData\LocalLow\Duke of alpha centauri\Duke of alpha centauri.'
 tiles = [
     ["Experience", "/PlayerExperience"],
     ["Level", "/PlayerLevel"],

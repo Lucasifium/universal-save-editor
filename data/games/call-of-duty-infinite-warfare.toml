@@ -3,7 +3,8 @@ tab = "Player"
 accent = [72, 112, 160]
 kind = "Call of Duty: Infinite Warfare save"
 markers = ["/Player/Health"]
-subtitle = '''savegame.svg, from players2 in the game's folder. Health.'''
+subtitle = "Health."
+place = "savegame.svg, from players2 in the game's folder."
 tiles = [
     ["Health", "/Player/Health"],
     ["Max health", "/Player/Max health"],

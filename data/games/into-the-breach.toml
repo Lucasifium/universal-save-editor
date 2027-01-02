@@ -3,7 +3,9 @@ tab = "Profile"
 accent = [120, 190, 220]
 kind = "Lua table"
 markers = ["/squads/1", "/stat_tracker/games"]
-subtitle = 'profile.lua from Documents\My Games\Into the Breach\profile_<name>. The squads and pilots you have, and the totals the game keeps. The run in progress is in saveData.lua next to it.'
+subtitle = "The squads and pilots you have, and the totals the game keeps."
+place = 'profile.lua from Documents\My Games\Into the Breach\profile_<name>.'
+note = "The run in progress is in saveData.lua next to it."
 tiles = [
     ["Games played", "/stat_tracker/games"],
     ["Enemies killed", "/stat_tracker/kills"],

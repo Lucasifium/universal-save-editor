@@ -3,7 +3,8 @@ tab = "Inventory"
 accent = [70, 140, 220]
 kind = "Sword Art Online: Fatal Bullet save"
 markers = ["/Inventory"]
-subtitle = "SaveData.sav in %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames. How many of every weapon, costume, accessory, bullet and material you own."
+subtitle = "How many of every weapon, costume, accessory, bullet and material you own."
+place = 'SaveData.sav in %LOCALAPPDATA%\SAOFB\Saved\SaveGames.'
 tiles = [
 ]
 

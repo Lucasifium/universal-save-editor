@@ -3,7 +3,8 @@ tab = "Riku / Sora"
 accent = [70, 110, 190]
 kind = "Kingdom Hearts: Chain of Memories save"
 markers = ["/Info/Slots in use"]
-subtitle = '''A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.'''
+subtitle = "Level, experience, HP, CP, Moogle Points, attack points, and dark points."
+place = "A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories)."
 tiles = [
     ["Slots in use", "/Info/Slots in use"],
 ]

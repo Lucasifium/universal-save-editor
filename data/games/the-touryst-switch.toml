@@ -3,6 +3,7 @@ tab = "Player"
 accent = [40, 150, 170]
 kind = "The Touryst save"
 markers = []
+subtitle = "Coins and tokens."
 
 [[sections]]
 title = "Player"

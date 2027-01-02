@@ -3,7 +3,8 @@ tab = "Stalker"
 accent = [150, 140, 70]
 kind = "S.T.A.L.K.E.R. save"
 markers = ["/Actor/Money", "/Actor/Game"]
-subtitle = '''<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are.'''
+subtitle = "Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are."
+place = "<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder."
 tiles = [
     ["Money", "/Actor/Money"],
 ]

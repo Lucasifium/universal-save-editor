@@ -3,7 +3,7 @@ tab = "Player"
 accent = [110, 120, 80]
 kind = "Shogo: Mobile Armor Division save"
 markers = ["/Player/Health"]
-subtitle = '''Health, armor and ammo of a saved game.'''
+subtitle = "Health, armor and ammo of a saved game."
 tiles = [["Health", "/Player/Health"], ["Armor", "/Player/Armor"]]
 
 [[lists]]

@@ -3,7 +3,8 @@ tab = "Brothers"
 accent = [200, 70, 60]
 kind = "Superstar Saga (3DS) save"
 markers = []
-subtitle = "ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans."
+subtitle = "Coins, the brothers, items, gear and beans."
+place = "ML1_001.sav to ML1_003.sav, one for each slot."
 tiles = [
     ["Coins", "/Status/Coins"],
 ]

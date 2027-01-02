@@ -3,7 +3,8 @@ tab = "Nation"
 accent = [140, 100, 70]
 kind = "Imperialism II save"
 markers = ["/Nation/Money", "/Warehouse/Wool"]
-subtitle = '''A slot0.imp file from the game's folder. Your treasury and warehouse, and the money of the other great powers.'''
+subtitle = "Your treasury and warehouse, and the money of the other great powers."
+place = "A slot0.imp file from the game's folder."
 tiles = [
     ["Money", "/Nation/Money"],
     ["Nation", "/Nation/Name"],

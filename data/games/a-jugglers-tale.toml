@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [190, 90, 70]
 kind = "Unreal Engine save (BPS_ajugglerstale_C)"
 markers = ["/chapter", "/unlockChapter", "/unlockID"]
-subtitle = "saveslot.sav."
+subtitle = "The chapter and the chapters unlocked."
+place = "saveslot.sav."
 tiles = [
     ["Chapter", "/chapter"],
     ["Unlocked chapters", "/unlockChapter"],

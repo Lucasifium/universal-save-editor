@@ -2,7 +2,8 @@ name = "Bendy and the Dark Revival"
 tab = "Audrey"
 accent = [200, 160, 80]
 markers = ["/m_PlayerData/m_Statistics/m_Slugs", "/m_PlayerData/m_Statistics/m_Toolkits"]
-subtitle = '''<save>.save (one file per save, named after it) from %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data. Slugs, parts, batteries and other supplies, and upgrades.'''
+subtitle = "Slugs, parts, batteries and other supplies, and upgrades."
+place = '<save>.save (one file per save, named after it) from %USERPROFILE%\AppData\LocalLow\Joey Drew Studios\Bendy and the Dark Revival\data.'
 tiles = [
     ["Slugs", "/m_PlayerData/m_Statistics/m_Slugs"],
     ["Parts", "/m_PlayerData/m_Statistics/m_Parts"],

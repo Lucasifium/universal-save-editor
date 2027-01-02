@@ -3,7 +3,8 @@ tab = "Duke"
 accent = [190, 60, 40]
 kind = "Duke Nukem 64 save"
 markers = ["/General/Health"]
-subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change health, armor, ammo, weapons and equipment."
+subtitle = "You can change health, armor, ammo, weapons and equipment."
+place = "A Controller Pak file (.mpk, .srm or .n64)."
 
 [[sections]]
 title = "General"

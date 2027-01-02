@@ -3,7 +3,8 @@ tab = "Riders"
 accent = [230, 160, 40]
 kind = "Unreal Engine save (BP_DefaultProfile_C)"
 markers = ["/Riders", "/Challenges", "/Paddock"]
-subtitle = 'Game_0.sav (one file per slot) from AppData\Local\MR4\Saved\SaveGames. The bike upgrades of every rider, challenge stars, skills, tricks and tracks.'
+subtitle = "The bike upgrades of every rider, challenge stars, skills, tricks and tracks."
+place = 'Game_0.sav (one file per slot) from AppData\Local\MR4\Saved\SaveGames.'
 
 [[tables]]
 title = "Riders"

@@ -3,6 +3,7 @@ tab = "Keen"
 accent = [70, 150, 90]
 kind = "Commander Keen save"
 markers = ["/Keen"]
+subtitle = "Lives, ammo, score, ship parts and finished levels."
 
 [[sections]]
 title = "Keen"

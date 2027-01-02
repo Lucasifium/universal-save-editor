@@ -2,7 +2,9 @@ name = "Hyper Light Drifter"
 tab = "Drifter"
 accent = [230, 60, 130]
 markers = ["/drifterkey", "/cShells", "/compShell"]
-subtitle = '''HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter. A save only loads on the PC that made it, and editing doesn't change that.'''
+subtitle = "Gearbits, keys, medkits, health, weapons, outfits, companions, skills, and warp points."
+place = 'HyperLight_RecordOfTheDrifter_0.sav (and _1, _2, _3) from %LOCALAPPDATA%\HyperLightDrifter.'
+note = "A save only loads on the PC that made it, and editing doesn't change that."
 tiles = [
     ["Gearbits to spend", "/gear"],
     ["Keys", "/drifterkey"],

@@ -3,7 +3,8 @@ tab = "Players"
 accent = [200, 90, 60]
 kind = "Hammerwatch save"
 markers = ["/Players", "/Game/Difficulty"]
-subtitle = '''<name>.hws from the saves folder in the game's folder. Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers.'''
+subtitle = "Each player's class, money, lives, health, mana and potion, the difficulty and the modifiers."
+place = "<name>.hws from the saves folder in the game's folder."
 
 [[tables]]
 title = "Players"

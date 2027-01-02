@@ -3,7 +3,8 @@ tab = "Skills"
 accent = [200, 60, 90]
 kind = "Unreal Engine save (WD_SaveGame)"
 markers = ["/SaveData/GameDataList/0/SkillTreeSaveData/TotalSkillPoint", "/SaveData/SystemData"]
-subtitle = "The SaveData.sav file from the SaveGames folder. Skill points of the first save slot."
+subtitle = "Skill points of the first save slot."
+place = "The SaveData.sav file from the SaveGames folder."
 tiles = [
     ["Skill points", "/SaveData/GameDataList/0/SkillTreeSaveData/TotalSkillPoint"],
 ]

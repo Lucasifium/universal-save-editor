@@ -3,7 +3,8 @@ tab = "Party"
 accent = [70, 90, 170]
 kind = "Lagrange Point save"
 markers = ["/Info/Slots in use"]
-subtitle = "An NES save from an emulator or a cartridge. You can change each character's HP and BP."
+subtitle = "You can change each character's HP and BP."
+place = "An NES save from an emulator or a cartridge."
 
 [[tables]]
 title = "Slot 1: characters"

@@ -3,7 +3,8 @@ tab = "Klonoa"
 accent = [70, 120, 200]
 kind = "Klonoa 2 save"
 markers = ["/Info/Slots in use"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The Phantomile stones and dolls of every vision."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Slot 1: Phantomile stones"

@@ -3,6 +3,7 @@ tab = "Party"
 accent = [200, 140, 70]
 kind = "Wild Arms 4 save"
 markers = ["/Party/Gella"]
+subtitle = "Money, every character's level and stats, gear, items."
 
 [[sections]]
 title = "Party"

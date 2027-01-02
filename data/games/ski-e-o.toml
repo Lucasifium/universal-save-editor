@@ -3,7 +3,8 @@ tab = "Resort"
 accent = [100, 170, 210]
 kind = "Unreal Engine save (SkiResortSaveGame)"
 markers = ["/EconomyData/Balance"]
-subtitle = '''*.sav (one file per save, named after it) from %LOCALAPPDATA%\Ski-E-O\SaveGames. Money, ticket price, experience, and the wage of the people you can hire.'''
+subtitle = "Money, ticket price, experience, and the wage of the people you can hire."
+place = '*.sav (one file per save, named after it) from %LOCALAPPDATA%\Ski-E-O\SaveGames.'
 tiles = [
     ["Money", "/EconomyData/Balance"],
     ["Experience", "/ReputationData/CurrentXP"],

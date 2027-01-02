@@ -3,7 +3,8 @@ tab = "Party"
 accent = [70, 130, 110]
 kind = "Suikoden Tactics save"
 markers = ["/Party/Potch", "/Runes"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag."
+subtitle = "You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Potch", "/Party/Potch"],
     ["Skill points", "/Party/Skill points"],

@@ -3,7 +3,8 @@ tab = "Investigators"
 accent = [80, 120, 90]
 kind = "Call of Cthulhu: The Wasted Land save"
 markers = ["/Investigators"]
-subtitle = '''lastTurn.data and levelStart.data. The health of each investigator.'''
+subtitle = "The health of each investigator."
+place = "lastTurn.data and levelStart.data."
 
 [[tables]]
 title = "Investigators"

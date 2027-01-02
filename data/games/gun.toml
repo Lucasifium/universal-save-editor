@@ -3,7 +3,8 @@ tab = "Colton"
 accent = [170, 110, 50]
 kind = "Gun save"
 markers = ["/Colton/Cash"]
-subtitle = '''A save from the saves folder. Cash, skills and ammo.'''
+subtitle = "Cash, skills and ammo."
+place = "A save from the saves folder."
 tiles = [
     ["Cash", "/Colton/Cash"],
     ["Health", "/Skills/Health"],

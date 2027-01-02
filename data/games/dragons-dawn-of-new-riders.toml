@@ -2,7 +2,8 @@ name = "DreamWorks Dragons Dawn of New Riders"
 tab = "Scribbler"
 accent = [80, 150, 90]
 markers = ["/additionalHearts", "/axeLevel", "/terrorMailsFound"]
-subtitle = 'storageslot0.dat (one file per slot) from AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders. Extra hearts, weapon levels and resources.'
+subtitle = "Extra hearts, weapon levels and resources."
+place = 'storageslot0.dat (one file per slot) from AppData\LocalLow\Outright Games Ltd\Dragons Dawn Of New Riders.'
 tiles = [
     ["Extra hearts", "/additionalHearts"],
 ]

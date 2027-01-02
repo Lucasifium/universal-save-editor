@@ -3,7 +3,7 @@ tab = "Story"
 accent = [80, 120, 150]
 kind = "The Moment of Silence save"
 markers = ["/Entries"]
-subtitle = '''The state of the story under the names the game itself uses.'''
+subtitle = "The state of the story under the names the game itself uses."
 tiles = [
     ["Entries", "/Entries"],
 ]

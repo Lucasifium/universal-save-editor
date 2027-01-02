@@ -3,6 +3,7 @@ tab = "Pilot"
 accent = [200, 110, 40]
 kind = "Rogue Squadron 3D pilot"
 markers = ["/Pilot"]
+subtitle = "Rank and medals."
 
 [[sections]]
 title = "Pilot"

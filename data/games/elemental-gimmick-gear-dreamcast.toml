@@ -3,7 +3,8 @@ tab = "Player"
 accent = [80, 130, 150]
 kind = "Elemental Gimmick Gear (Dreamcast) save"
 markers = ["/Player/Gabaro"]
-subtitle = "A .vms or .dci file from a Dreamcast memory card. You can change Gabaro, EP, attack and defense."
+subtitle = "You can change Gabaro, EP, attack and defense."
+place = "A .vms or .dci file from a Dreamcast memory card."
 
 [[sections]]
 title = "Player"

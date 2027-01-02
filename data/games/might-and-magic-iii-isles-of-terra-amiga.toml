@@ -3,7 +3,8 @@ tab = "Party"
 accent = [170, 110, 50]
 kind = "Might and Magic III (Amiga) save"
 markers = []
-subtitle = "A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes."
+subtitle = "You can change the party's gold, gems and food, and each character's level, experience, points and attributes."
+place = "A saved game (save01.mm3) from the game's save disk."
 plain = ["/Party/Year"]
 
 [[sections]]

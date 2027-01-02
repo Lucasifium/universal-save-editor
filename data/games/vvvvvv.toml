@@ -3,7 +3,8 @@ tab = "Captain"
 accent = [80, 200, 230]
 kind = "XML"
 markers = ["/Save/Data/worldmap", "/Save/Data/trinkets", "/Save/Data/deathcounts"]
-subtitle = '''tsave.vvv from %USERPROFILE%\Documents\VVVVVV\saves. Trinkets, deaths, flips and play time of the saved game.'''
+subtitle = "Trinkets, deaths, flips and play time of the saved game."
+place = 'tsave.vvv from %USERPROFILE%\Documents\VVVVVV\saves.'
 tiles = [
     ["Trinkets", "/Save/Data/trinkets"],
     ["Deaths", "/Save/Data/deathcounts"],

@@ -3,7 +3,8 @@ tab = "Hero"
 accent = [120, 70, 90]
 kind = "Hexen II save"
 markers = ["/Hero/Blue mana"]
-subtitle = '''The .gip file named after the map you are on, from the folder of a save. Health, mana and artifacts.'''
+subtitle = "Health, mana and artifacts."
+place = "The .gip file named after the map you are on, from the folder of a save."
 tiles = [
     ["Class", "/Hero/Class"],
     ["Level", "/Hero/Level"],

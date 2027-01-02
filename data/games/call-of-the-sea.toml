@@ -3,7 +3,9 @@ tab = "Journal"
 accent = [40, 130, 150]
 kind = "Unreal Engine save (COTSSlotsSaveGame)"
 markers = ["/LevelStats", "/SaveSlotsInfo"]
-subtitle = '''SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away.'''
+subtitle = "The journal finds and murals of each chapter."
+place = 'SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames.'
+note = "You can add missing ones, not take any away."
 
 [[lists]]
 title = "White Beach: journal finds"

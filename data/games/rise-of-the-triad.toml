@@ -3,6 +3,7 @@ tab = "Game"
 accent = [170, 50, 50]
 kind = "Rise of the Triad save"
 markers = ["/Player/Ankhs"]
+subtitle = "Lives, health, ankhs, score and difficulty."
 
 [[sections]]
 title = "Player"

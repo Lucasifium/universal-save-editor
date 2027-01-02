@@ -20,6 +20,7 @@ const TORGUE: Color32 = Color32::from_rgb(240, 130, 40);
 
 /// The vault hunter banner: dark plate, yellow edge, hazard stripes, name in yellow.
 fn banner(ui: &mut Ui, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
+    let words = super::header::words(ui, title, subtitle);
     let dark = ui.visuals().dark_mode;
     let plate = if dark { Color32::from_rgb(28, 27, 24) } else { blend(ui.visuals().faint_bg_color, YELLOW, 0.16) };
     let resp = egui::Frame::none()
@@ -28,9 +29,13 @@ fn banner(ui: &mut Ui, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
         .inner_margin(egui::Margin { left: 22.0, right: 16.0, top: 18.0, bottom: 12.0 })
         .show(ui, |ui| {
             ui.set_width(ui.available_width());
-            ui.label(crate::theme::title(title.to_uppercase()).color(theme::fg(ui, YELLOW)));
-            if !subtitle.is_empty() {
-                ui.label(RichText::new(subtitle.to_uppercase()).size(crate::theme::size::CAPTION).color(ui.visuals().strong_text_color()));
+            ui.label(crate::theme::title(words.title.to_uppercase()).color(theme::fg(ui, YELLOW)));
+            if !words.line.is_empty() {
+                ui.label(RichText::new(&words.line).color(ui.visuals().strong_text_color()));
+            }
+            super::header::place_line(ui, &words.title);
+            if let Some((caption, value)) = words.fact(false) {
+                ui.label(RichText::new(crate::i18n::labelled(&caption, &value)).size(crate::theme::size::CAPTION).color(ui.visuals().strong_text_color()));
             }
             ui.add_space(8.0);
             ui.horizontal_wrapped(add);
@@ -406,7 +411,7 @@ pub fn show3(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// The Borderlands 3 profile: keys, Guardian Rank, bank room and bank gear.
 fn show_profile(ui: &mut Ui, cx: &mut GameCtx) {
-    banner(ui, tr("Profile"), "Borderlands 3", |ui| {
+    banner(ui, "Borderlands 3", "", |ui| {
         cx.tile(ui, "Golden keys", "/Keys/Golden keys", YELLOW);
         cx.tile(ui, "Diamond keys", "/Keys/Diamond keys", MOONSTONE);
         if cx.get("/Guardian Rank/Rank").is_some() {
@@ -536,7 +541,7 @@ pub fn show_wl(ui: &mut Ui, cx: &mut GameCtx) {
 
 /// The Wonderlands profile: Skeleton Keys, Myth Rank, bank and lost loot room, cosmetics.
 fn show_wl_profile(ui: &mut Ui, cx: &mut GameCtx) {
-    banner(ui, tr("Profile"), "Tiny Tina's Wonderlands", |ui| {
+    banner(ui, "Tiny Tina's Wonderlands", "", |ui| {
         cx.tile(ui, "Skeleton keys", "/Keys/Skeleton keys", YELLOW);
         cx.tile(ui, "Myth Rank", "/Myth Rank/Rank", ERIDIUM);
     });

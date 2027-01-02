@@ -3,7 +3,8 @@ tab = "Island"
 accent = [240, 160, 60]
 kind = "Tomodachi Life: Living the Dream save"
 markers = ["/Info/File"]
-subtitle = "Player.sav has the money, food and treasures, Mii.sav the residents."
+subtitle = "Money, every food and treasure, and each Mii's level progress, bond, fullness and personality."
+place = "Player.sav has the money, food and treasures, Mii.sav the residents."
 tiles = [
     ["Island", "/Island/Name"],
     ["Money (hundredths)", "/Island/Money (hundredths)"],

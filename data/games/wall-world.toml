@@ -3,7 +3,8 @@ tab = "Robospider"
 accent = [200, 100, 60]
 kind = "Odin Serializer data"
 markers = ["/Profile/DustQuantity", "/Profile/BoughtRelics"]
-subtitle = '0SGP.save from Documents\Alawar\WallWorld\Saves. Dust and keys.'
+subtitle = "Dust and keys."
+place = '0SGP.save from Documents\Alawar\WallWorld\Saves.'
 tiles = [
     ["Dust", "/Profile/DustQuantity"],
     ["Keys", "/Profile/KeyQuantity"],

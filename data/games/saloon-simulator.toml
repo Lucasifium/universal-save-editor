@@ -3,7 +3,8 @@ tab = "Saloon"
 accent = [180, 110, 50]
 kind = "Saloon Simulator save"
 markers = ["/Saloon/Money"]
-subtitle = '''*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames. Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon.'''
+subtitle = "Money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon."
+place = '*.sav from %LOCALAPPDATA%\SaloonSimulator\Saved\SaveGames.'
 tiles = [["Money", "/Saloon/Money"], ["Ice made", "/Saloon/Ice made"]]
 
 [[sections]]

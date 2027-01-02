@@ -3,6 +3,7 @@ tab = "Units"
 accent = [110, 110, 80]
 kind = "Panzer General save"
 markers = ["/Battle"]
+subtitle = "The strength of every unit."
 
 [[sections]]
 title = "Battle"

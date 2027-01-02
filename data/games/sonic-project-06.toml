@@ -3,7 +3,8 @@ tab = "Lives"
 accent = [60, 110, 220]
 kind = ".NET BinaryFormatter (GameData+SaveData)"
 markers = ["/sonic/Lives", "/shadow/Lives", "/silver/Lives", "/game/ObtainedGems"]
-subtitle = '''GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story.'''
+subtitle = "The lives of each story."
+place = "GameData.bin, File*.bin from Sonic the Hedgehog_Data."
 tiles = [
     ["Sonic lives", "/sonic/Lives"],
     ["Shadow lives", "/shadow/Lives"],

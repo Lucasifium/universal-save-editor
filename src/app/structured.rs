@@ -2,6 +2,9 @@
 
 use super::*;
 
+/// The narrowest window whose short screens have the Changes list under the values.
+const DOCK_W: f32 = 900.0;
+
 impl App {
     pub(super) fn structured_panel(&mut self, ui: &mut egui::Ui, now: f64) {
         let is_json = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Json { .. }));
@@ -408,13 +411,24 @@ impl App {
                 crate::game_ui::rpgmaker::set_db(ui.ctx(), d.names.db.clone());
                 crate::game_ui::labels_for(&d.path);
                 crate::game_ui::set_header_facts(ui.ctx(), header::facts(d.stamp.as_ref().and_then(|s| s.modified()), r));
-                ScrollArea::both().auto_shrink([false, false]).max_width(w + sb).show_locked(ui, |ui| {
+                crate::game_ui::header::set_game_by_folder(ui.ctx(), crate::game_match::name_for(ui.ctx(), &d.path));
+                // On a short screen the Changes list has its place under the values.
+                let room = ui.available_height();
+                let under = self.dock.filter(|_| self.changes_shown());
+                let area = ScrollArea::both().auto_shrink([false, false]).max_width(w + sb).max_height(under.map_or(room, |h| room - h));
+                let drawn = area.show_locked(ui, |ui| {
                     ui.set_max_width(w);
                     crate::game_ui::show(game, ui, &mut cx);
                     ui.add_space(12.0);
                     ui.weak(tr("Everything else in this save is in the Advanced tab."));
                 });
                 edits = cx.edits;
+                let window = ui.ctx().screen_rect();
+                let left = room - drawn.content_size.y;
+                let dock = (window.width() >= DOCK_W && left > window.height() / 3.0).then_some(left);
+                let here = (window.size(), self.game_section.clone());
+                let dock = dock.filter(|_| !self.show_changes || self.no_dock.as_ref() != Some(&here));
+                let moved = self.dock != dock;
                 if let Some(p) = ui.ctx().data_mut(|d| d.remove_temp::<String>(egui::Id::new(crate::game_ui::SHOW_IN_TREE))) {
                     self.search.clear();
                     self.tree_reveal = Some((p, ui.input(|i| i.time)));
@@ -429,6 +443,19 @@ impl App {
                 if let Some(e) = cx.open_entry.filter(|_| edits.is_empty()) {
                     self.reopen_with(|o| o.zip_entry = Some(e));
                     return;
+                }
+                if moved {
+                    self.no_dock = dock.is_none().then_some(here);
+                    self.dock = dock;
+                    ui.ctx().request_repaint();
+                }
+                if under.is_some() && self.dock.is_some() {
+                    ui.add_space(6.0);
+                    // As wide as the values above it, which leave room for a scroll bar.
+                    ui.scope(|ui| {
+                        ui.set_max_width(w);
+                        theme::card(ui, |ui| self.changes_list(ui, true));
+                    });
                 }
             }
             Tab::Raw => {

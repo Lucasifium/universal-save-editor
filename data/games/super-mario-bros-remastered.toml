@@ -2,7 +2,8 @@ name = "Super Mario Bros. Remastered"
 tab = "Run"
 accent = [220, 70, 60]
 markers = ["/PowerStates", "/LevelsVisited", "/ChallengeScores", "/RedCoins"]
-subtitle = 'SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score.'
+subtitle = "The world and level you continue from, lives, coins and score."
+place = "SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder."
 tiles = [["Lives", "/Lives"], ["Score", "/Score"]]
 
 [[sections]]

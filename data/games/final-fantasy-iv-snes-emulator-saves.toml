@@ -3,7 +3,8 @@ tab = "Party"
 accent = [70, 80, 170]
 kind = "Final Fantasy IV (SNES) save"
 markers = ["/Info/Slots in use"]
-subtitle = "Known as Final Fantasy II in North America."
+subtitle = "Gil, and the experience, HP, MP and stats of each party member."
+note = "Known as Final Fantasy II in North America."
 
 [[sections]]
 title = "Slot 1"

@@ -3,6 +3,7 @@ tab = "General"
 accent = [190, 50, 40]
 kind = "Tekken 5 save"
 markers = ["/General/Fight money"]
+subtitle = "Fight money."
 
 [[sections]]
 title = "General"

@@ -3,7 +3,8 @@ tab = "Saves"
 accent = [180, 50, 50]
 kind = "XIII profile"
 markers = ["/Saves"]
-subtitle = '''<profile>.pro from Save. Health, armor, medkits and ammunition in each of the profile's saves.'''
+subtitle = "Health, armor, medkits and ammunition in each of the profile's saves."
+place = "<profile>.pro from Save."
 tiles = [
 ]
 

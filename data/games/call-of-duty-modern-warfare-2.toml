@@ -3,7 +3,9 @@ tab = "Player"
 accent = [84, 128, 72]
 kind = "Call of Duty: Modern Warfare 2 save"
 markers = ["/Player/Health"]
-subtitle = '''The .svg file named after the mission, from players\save in the game's folder, or autosave inside it. This is the 2009 game. Health, difficulty, ammo and grenades.'''
+subtitle = "Health, difficulty, ammo and grenades."
+place = "The .svg file named after the mission, from players\\save in the game's folder, or autosave inside it."
+note = "This is the 2009 game."
 tiles = [
     ["Health", "/Player/Health"],
     ["Max health", "/Player/Max health"],

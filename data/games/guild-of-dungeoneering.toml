@@ -3,7 +3,8 @@ tab = "Guild"
 accent = [190, 130, 60]
 kind = "AMF3 object"
 markers = ["/glory", "/questLog", "/heroes"]
-subtitle = '''slot<N>.sav from %APPDATA%\dungeoneering\Local Store. Glory, and what each hero has done.'''
+subtitle = "Glory, and what each hero has done."
+place = 'slot<N>.sav from %APPDATA%\dungeoneering\Local Store.'
 tiles = [
     ["Glory", "/glory"],
 ]

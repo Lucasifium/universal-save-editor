@@ -3,7 +3,8 @@ tab = "Stash"
 accent = [230, 90, 130]
 kind = "Unreal Engine save (TowersPlayerSaveGame)"
 markers = ["/SaveGameData/HomeSaveData", "/SaveGameData/LootStashInventoryItems"]
-subtitle = 'PlayerSave_N.sav from %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames. The resources in the stash and the items in the bag.'
+subtitle = "The resources in the stash and the items in the bag."
+place = 'PlayerSave_N.sav from %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames.'
 
 [[sections]]
 title = "Progress"

@@ -3,7 +3,8 @@ tab = "Party"
 accent = [225, 90, 150]
 kind = "Omega Quintet save"
 markers = ["/Party/Money", "/Equipment"]
-subtitle = '''OmegaQuintet<NN>.SAV (one file per slot) from Documents\My Games\Ghostlight Ltd\Omega Quintet. Money, each character's level, experience, HP and SP, and the count of the items, materials, weapons and equipment you carry.'''
+subtitle = "Money, character levels, experience, HP, SP, items, materials, weapons, and equipment."
+place = 'OmegaQuintet<NN>.SAV (one file per slot) from Documents\My Games\Ghostlight Ltd\Omega Quintet.'
 tiles = [
     ["Money", "/Party/Money"],
 ]

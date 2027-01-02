@@ -3,7 +3,8 @@ tab = "Marine"
 accent = [150, 50, 40]
 kind = "Doom save"
 markers = ["/Marine/Health"]
-subtitle = '''A .dsg file from the game folder. Health, armor, ammo, weapons and keys.'''
+subtitle = "Health, armor, ammo, weapons and keys."
+place = "A .dsg file from the game folder."
 tiles = [
     ["Map", "/Save/Map"],
     ["Kills", "/Save/Kills"],

@@ -3,7 +3,8 @@ tab = "Pirates"
 accent = [225, 60, 45]
 kind = "One Piece: Pirate Warriors 4 (Switch) save"
 markers = ["/Beli"]
-subtitle = "SlotData0 from the game's save folder. Beli and every coin you already own."
+subtitle = "Beli and every coin you already own."
+place = "SlotData0 from the game's save folder."
 tiles = [
     ["Beli", "/Beli"],
 ]

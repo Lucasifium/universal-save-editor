@@ -3,6 +3,7 @@ tab = "Resources"
 accent = [190, 140, 50]
 kind = "Warcraft save"
 markers = ["/Resources/Gold"]
+subtitle = "Gold and lumber."
 tiles = [["Gold", "/Resources/Gold"], ["Lumber", "/Resources/Lumber"]]
 
 [[sections]]

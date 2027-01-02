@@ -3,7 +3,8 @@ tab = "Belmonts"
 accent = [150, 60, 60]
 kind = "Mirror of Fate save"
 markers = ["/PLAYER_INVENTORY/ITEM_PX", "/PLAYER_INVENTORY/ITEM_MAX_LIFE"]
-subtitle = '''common.bmssv from Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n>. Experience points, health, magic and ammo.'''
+subtitle = "Experience points, health, magic and ammo."
+place = 'common.bmssv from Documents\MercurySteam\Castlevania Lords of Shadow Mirror of Fate HD\<account>\profile<n>.'
 tiles = [
     ["Experience points", "/PLAYER_INVENTORY/ITEM_PX"],
     ["Enemies defeated", "/GAME_PROGRESS/NumKills"],

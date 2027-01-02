@@ -3,7 +3,8 @@ tab = "Puzzles"
 accent = [110, 90, 160]
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Ransom of the Seven Ships"]
-subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved.'''
+subtitle = "Which puzzles are solved."
+place = "The saves in the game's own folder in Documents."
 
 [[tables]]
 title = "Puzzles"

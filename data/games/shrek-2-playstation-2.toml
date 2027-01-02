@@ -3,6 +3,7 @@ tab = "Progress"
 accent = [110, 160, 50]
 kind = "Shrek 2 (PlayStation 2) save"
 markers = []
+subtitle = "Unlocked levels, upgrades and snapshots."
 
 [[sections]]
 title = "Progress"

@@ -3,7 +3,8 @@ tab = "Player"
 accent = [110, 120, 90]
 kind = "Operation Matriarchy save"
 markers = ["/Player/Health"]
-subtitle = '''save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon.'''
+subtitle = "Health and the ammunition of each weapon."
+place = 'save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves.'
 tiles = [
     ["Health", "/Player/Health"],
 ]

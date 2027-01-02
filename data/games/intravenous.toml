@@ -3,7 +3,8 @@ tab = "Mission"
 accent = [190, 60, 60]
 kind = "bitser data (LÖVE)"
 markers = ["/remainingSaves", "/world/player/health", "/difficulty/damageMult"]
-subtitle = '''<level>.gds from %APPDATA%\intravenous\savegames. Health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics.'''
+subtitle = "Health, saves left, damage, enemy sight, noise and other difficulty settings, and statistics."
+place = '<level>.gds from %APPDATA%\intravenous\savegames.'
 tiles = [
     ["Health", "/world/player/health"],
     ["Saves left", "/remainingSaves"],

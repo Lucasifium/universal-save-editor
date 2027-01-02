@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [230, 60, 130]
 kind = "Unreal Engine save (GhostrunnerSaveGameBase)"
 markers = ["/PlayerStats/Data/Value", "/NormalModeData/LevelMainData"]
-subtitle = '''Ghostrunner2.sav from %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames. Data, shards, and the best and last deaths and times of every level.'''
+subtitle = "Data, shards, and the best and last deaths and times of every level."
+place = 'Ghostrunner2.sav from %LOCALAPPDATA%\Ghostrunner2\Saved\SaveGames.'
 tiles = [
     ["Data", "/PlayerStats/Data/Value"],
     ["Shards", "/PlayerStats/Shard/Value"],

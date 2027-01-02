@@ -3,7 +3,8 @@ tab = "Madelyn"
 accent = [210, 90, 160]
 kind = ".NET BinaryFormatter (SaveGame)"
 markers = ["/numerics/Coins", "/numerics/ArmorShards", "/numerics/DogeMP"]
-subtitle = '''savegame.bpm from AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn. Coins, health, score, shards, upgrade levels and Fritzy's magic.'''
+subtitle = "Coins, health, score, shards, upgrade levels and Fritzy's magic."
+place = 'savegame.bpm from AppData\LocalLow\Causal Bit Games Inc_\Battle Princess Madelyn\BattlePrincessMadelyn.'
 tiles = [
     ["Coins", "/numerics/Coins"],
     ["Health", "/numerics/HP"],

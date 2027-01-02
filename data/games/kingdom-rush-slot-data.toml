@@ -3,7 +3,8 @@ tab = "Campaign"
 accent = [200, 140, 50]
 kind = ".NET BinaryFormatter (SaveGame)"
 markers = ["/towerBuilded", "/starsToSpent", "/campaignLevels/_items", "/archersUpLevel"]
-subtitle = '''slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level.'''
+subtitle = "Stars, upgrades and the stars on each level."
+place = "slot<n>.data of the older Steam version."
 tiles = [
     ["Stars won", "/starsWon"],
     ["Stars to spend", "/starsToSpent"],

@@ -3,7 +3,8 @@ tab = "Tank"
 accent = [60, 120, 200]
 kind = "Dragon Quest Heroes: Rocket Slime save"
 markers = ["/General/Tank HP"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Gold, the tank's HP and its upgrades."
+place = "A Nintendo DS save from an emulator or a cartridge."
 tiles = [
     ["Gold", "/General/Gold"],
 ]

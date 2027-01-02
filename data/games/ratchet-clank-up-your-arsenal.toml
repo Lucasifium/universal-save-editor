@@ -3,7 +3,8 @@ tab = "Status"
 accent = [200, 60, 60]
 kind = "Ratchet & Clank: Up Your Arsenal save"
 markers = []
-subtitle = "Also sold as Ratchet & Clank 3."
+subtitle = "Bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts."
+note = "Also sold as Ratchet & Clank 3."
 tiles = [
     ["Bolts", "/Status/Bolts/Value"],
 ]

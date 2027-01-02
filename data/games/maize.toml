@@ -3,7 +3,8 @@ tab = "Items"
 accent = [190, 150, 40]
 kind = "Maize save"
 markers = ["/Game/Chapter"]
-subtitle = '''Autosave.sav and Chapter<N>.sav from %LOCALAPPDATA%\Maize\Saved\SaveGames. The chapter and the items you carry.'''
+subtitle = "The chapter and the items you carry."
+place = 'Autosave.sav and Chapter<N>.sav from %LOCALAPPDATA%\Maize\Saved\SaveGames.'
 tiles = [["Chapter", "/Game/Chapter"]]
 
 [[sections]]

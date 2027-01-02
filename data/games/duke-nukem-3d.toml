@@ -3,7 +3,8 @@ tab = "Duke"
 accent = [190, 40, 30]
 kind = "Duke Nukem 3D save"
 markers = ["/Player/Armor"]
-subtitle = '''A GAME file from the game folder. Health, armor, ammo, weapons and items.'''
+subtitle = "Health, armor, ammo, weapons and items."
+place = "A GAME file from the game folder."
 tiles = [
     ["Name", "/Save/Name"],
     ["Episode", "/Save/Episode"],

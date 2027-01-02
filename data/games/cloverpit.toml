@@ -3,7 +3,8 @@ tab = "Player"
 accent = [90, 170, 70]
 kind = "JSON"
 markers = ["/gameplayData/cloverTickets", "/runsDone", "/deathsDone"]
-subtitle = '''GameDataFull.json from %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData. Clover tickets, spins and run counts. Coins stay in the Tree.'''
+subtitle = "Clover tickets, spins and run counts."
+place = 'GameDataFull.json from %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData.'
 tiles = [
     ["Clover tickets", "/gameplayData/cloverTickets"],
 ]

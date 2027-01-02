@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [170, 40, 70]
 kind = "JSON"
 markers = ["/runeUnlocks/unlocks", "/gunUnlocks/unlocks"]
-subtitle = '''gamedata.json from AppData\LocalLow\Flanne\MinutesTillDawn. Souls and the darkness level unlocked.'''
+subtitle = "Souls and the darkness level unlocked."
+place = 'gamedata.json from AppData\LocalLow\Flanne\MinutesTillDawn.'
 tiles = [
     ["Souls", "/points"],
     ["Darkness unlocked", "/difficultyUnlocked"],

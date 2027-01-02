@@ -3,7 +3,8 @@ tab = "Profile"
 accent = [170, 130, 80]
 kind = "Uncharted 2 save"
 markers = []
-subtitle = "USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades."
+subtitle = "You can change money left to spend, the Crushing difficulty, ammo, and grenades."
+place = "USR-DATA from the save folder, as RPCS3 keeps it."
 
 [[sections]]
 title = "Profile"

@@ -3,7 +3,9 @@ tab = "The Kid"
 accent = [210, 120, 60]
 kind = "Bastion save"
 markers = ["/The Kid/Fragments"]
-subtitle = '''Profile1.sav from Documents\Saved Games\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade.'''
+subtitle = "Fragments and the upgrade items you hold for each weapon."
+place = "Profile1.sav from Documents\\Saved Games\\Bastion or Steam's own save folder."
+note = "The Forge takes one upgrade item for each weapon upgrade."
 tiles = [
     ["Fragments", "/The Kid/Fragments"],
     ["Level", "/The Kid/Level"],

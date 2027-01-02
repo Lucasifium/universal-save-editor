@@ -3,7 +3,8 @@ tab = "Last day"
 accent = [80, 130, 170]
 kind = "XML"
 markers = ["/GameSave/FinishedDays/GameState/$/Jack/Tabs", "/GameSave/FinishedDays/GameState/$/Merchants"]
-subtitle = 'Save.xml from AppData\LocalLow\Weappy\This Is The Police 2. The last finished day, which is the one Continue loads: money, tabs, debt and the skills, energy and experience of every officer.'
+subtitle = "Money, debt, officers' skills, officers' energy, and officers' experience."
+place = 'Save.xml from AppData\LocalLow\Weappy\This Is The Police 2.'
 tiles = [
     ["Money", "/GameSave/FinishedDays/GameState/$/Jack/Money"],
     ["Tabs", "/GameSave/FinishedDays/GameState/$/Jack/Tabs"],

@@ -3,7 +3,8 @@ tab = "Story"
 accent = [180, 140, 60]
 kind = "Cleopatra save"
 markers = ["/Papyri"]
-subtitle = 'Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French.'
+subtitle = "The state of puzzles and items under the names the game uses, in French."
+place = 'Save.<NNN> from Users\<profile> in the game folder.'
 tiles = [["Papyri", "/Papyri"]]
 
 [[tables]]

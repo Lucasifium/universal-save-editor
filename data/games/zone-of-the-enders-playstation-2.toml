@@ -3,7 +3,8 @@ tab = "Jehuty"
 accent = [70, 150, 170]
 kind = "Zone of the Enders save"
 markers = ["/Jehuty/Enemies defeated", "/Ammo/Javelin"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated."
+subtitle = "You can change ammo of every sub-weapon and enemies defeated."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Current sub-weapon", "/Jehuty/Current sub-weapon"],
     ["Enemies defeated", "/Jehuty/Enemies defeated"],

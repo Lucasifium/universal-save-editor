@@ -3,7 +3,8 @@ tab = "Agent"
 accent = [60, 130, 190]
 kind = "Digimon Story: Time Stranger save"
 markers = ["/Agent/Yen", "/Agent/Anomaly Points"]
-subtitle = '''Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own. Turn Steam Cloud off for this game first.'''
+subtitle = "Money, Anomaly Points, items and the talent, bond and personality of every Digimon you own."
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Yen", "/Agent/Yen"],
     ["Anomaly Points", "/Agent/Anomaly Points"],

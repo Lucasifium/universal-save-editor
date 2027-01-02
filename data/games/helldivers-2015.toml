@@ -3,7 +3,8 @@ tab = "Helldiver"
 accent = [60, 90, 120]
 kind = "Arrowhead save"
 markers = ["/research_samples", "/lifetime_stats"]
-subtitle = '''helldivers_steam_<account>_user.sav from %APPDATA%\Arrowhead\Helldivers\saves. Research samples and the service record.'''
+subtitle = "Research samples and the service record."
+place = 'helldivers_steam_<account>_user.sav from %APPDATA%\Arrowhead\Helldivers\saves.'
 tiles = [
     ["Research samples", "/research_samples"],
 ]

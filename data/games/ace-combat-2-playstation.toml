@@ -3,7 +3,8 @@ tab = "Hangar"
 accent = [70, 110, 160]
 kind = "Ace Combat 2 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change money and the aircraft owned in every slot."
+subtitle = "You can change money and the aircraft owned in every slot."
+place = "A PlayStation save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Slot 1"

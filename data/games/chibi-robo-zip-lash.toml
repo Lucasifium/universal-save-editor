@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [60, 150, 190]
 kind = "Chibi-Robo! Zip Lash save"
 markers = ["/General/House watts"]
-subtitle = "C3_SAVEDATA_<N>. Money, House watts and the open levels."
+subtitle = "Money, House watts and the open levels."
+place = "C3_SAVEDATA_<N>."
 tiles = [
     ["Money", "/General/Money"],
 ]

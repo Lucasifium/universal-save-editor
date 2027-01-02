@@ -3,7 +3,8 @@ tab = "Shifts"
 accent = [230, 100, 120]
 kind = "Diner Dash profiles"
 markers = ["/Shifts"]
-subtitle = '''lunchprefs.txt from %APPDATA%\Macromedia\Director MX 2004\diner dash_r1a\Prefs. Which shifts of every restaurant are open and which have their star, for every profile.'''
+subtitle = "Which shifts of every restaurant are open and which have their star, for every profile."
+place = 'lunchprefs.txt from %APPDATA%\Macromedia\Director MX 2004\diner dash_r1a\Prefs.'
 
 [[tables]]
 title = "Shifts"

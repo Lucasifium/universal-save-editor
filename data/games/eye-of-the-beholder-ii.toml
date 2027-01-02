@@ -3,6 +3,7 @@ tab = "Party"
 accent = [100, 90, 130]
 kind = "Eye of the Beholder II save"
 markers = ["/Characters", "/Party/Dungeon level"]
+subtitle = "Hit points, food, level, experience, attributes and alignment of every character."
 tiles = [
     ["Dungeon level", "/Party/Dungeon level"],
     ["Characters", "/Party/Characters"],

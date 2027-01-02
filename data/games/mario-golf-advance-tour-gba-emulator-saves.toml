@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [60, 140, 70]
 kind = "Mario Golf: Advance Tour save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "The experience of both characters, with their names and levels."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[tables]]
 title = "Slot 1: characters"

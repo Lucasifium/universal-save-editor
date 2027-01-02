@@ -3,7 +3,8 @@ tab = "Weapons"
 accent = [110, 120, 70]
 kind = "Brothers in Arms: Hell's Highway checkpoint"
 markers = ["/Weapons"]
-subtitle = '''A checkpoint file from the folder with your profile name, such as CP01_BoF. The rounds for each weapon you carry.'''
+subtitle = "The rounds for each weapon you carry."
+place = "A checkpoint file from the folder with your profile name, such as CP01_BoF."
 tiles = [
     ["Checkpoint", "/Game/Checkpoint"],
 ]

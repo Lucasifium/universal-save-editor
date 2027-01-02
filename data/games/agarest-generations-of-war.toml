@@ -3,7 +3,8 @@ tab = "Party"
 accent = [150, 60, 90]
 kind = "Agarest: Generations of War save"
 markers = ["/Party/EP", "/Stats"]
-subtitle = '''Agarest<NN>.sav (one file per slot) from Documents\My Games\Ghostlight Ltd\Agarest - Generations of War. Gold, TP, EP, and each character's level, experience, HP and stats.'''
+subtitle = "Gold, TP, EP, and each character's level, experience, HP and stats."
+place = 'Agarest<NN>.sav (one file per slot) from Documents\My Games\Ghostlight Ltd\Agarest - Generations of War.'
 tiles = [
     ["Gold", "/Party/Gold"],
     ["TP", "/Party/TP"],

@@ -3,7 +3,8 @@ tab = "Inventory"
 accent = [210, 60, 50]
 kind = "CONTROL Resonant save"
 markers = ["/Upgrades/World level"]
-subtitle = '''slot-<n>_<name>-persi-global from Steam\userdata\<account>\3669870\remote. Source, upgrade and talent points, crafting materials, rare materials and charm parts.'''
+subtitle = "Source, upgrade and talent points, crafting materials, rare materials and charm parts."
+place = 'slot-<n>_<name>-persi-global from Steam\userdata\<account>\3669870\remote.'
 tiles = [
     ["Source", "/Upgrades/Source"],
     ["World level", "/Upgrades/World level"],

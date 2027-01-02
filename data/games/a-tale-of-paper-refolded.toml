@@ -3,7 +3,8 @@ tab = "Levels"
 accent = [220, 200, 160]
 kind = "Unreal Engine save (MySaveGame_C)"
 markers = ["/Nivel_Tutorial", "/Unlock_LocuraPapeles"]
-subtitle = '''SlotName.sav from %LOCALAPPDATA%\ATaleOfPaper\Saved\SaveGames. Finished and open levels and the collectibles.'''
+subtitle = "Finished and open levels and the collectibles."
+place = 'SlotName.sav from %LOCALAPPDATA%\ATaleOfPaper\Saved\SaveGames.'
 
 [[sections]]
 title = "Finished levels"

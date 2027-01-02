@@ -3,7 +3,8 @@ tab = "Levels"
 accent = [200, 180, 80]
 kind = "Unreal Engine save (BP_New_SaveGame_C)"
 markers = ["/HasUnlockedVendingMachine", "/IsMEGUnlocked", "/PlayerData"]
-subtitle = '''SINGLEPLAYER_*.sav from %LOCALAPPDATA%\EscapeTheBackrooms\Saved\SaveGames. Sanity, keys found, unlocks and the levels you have completed.'''
+subtitle = "Sanity, keys found, unlocks and the levels you have completed."
+place = 'SINGLEPLAYER_*.sav from %LOCALAPPDATA%\EscapeTheBackrooms\Saved\SaveGames.'
 tiles = [
     ["Keys found", "/KeysFound"],
     ["Hotel keys found", "/HotelKeysFound"],

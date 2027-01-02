@@ -3,6 +3,7 @@ tab = "Admiral"
 accent = [80, 110, 170]
 kind = "Unreal Engine save (ProfileSaveGame)"
 markers = ["/Profile/AdmiralSave/CPMax", "/Profile/RenownedPoints", "/Profile/SubFactionIndex"]
+subtitle = "Renown and the admiral's level."
 tiles = [
     ["Renown", "/Profile/RenownedPoints"],
     ["Level", "/Profile/AdmiralSave/Level"],

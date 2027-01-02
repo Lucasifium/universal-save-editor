@@ -3,7 +3,8 @@ tab = "Fighters"
 accent = [240, 200, 40]
 kind = "Unreal Engine save (TFSaveGame)"
 markers = ["/GameplayStats/NamedStats/StatMap/PlayerXP", "/GameplayStats/NamedStats/StatMap/PlayerLevel"]
-subtitle = '''<id>_Slot0.sav from %LOCALAPPDATA%\TagFighter\Saved\SaveGames. Account level and the level and experience of each fighter.'''
+subtitle = "Account level and the level and experience of each fighter."
+place = '<id>_Slot0.sav from %LOCALAPPDATA%\TagFighter\Saved\SaveGames.'
 tiles = [
     ["Account level", "/GameplayStats/NamedStats/StatMap/PlayerLevel"],
     ["Account experience", "/GameplayStats/NamedStats/StatMap/PlayerXP"],

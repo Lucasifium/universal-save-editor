@@ -3,7 +3,8 @@ tab = "Driver"
 accent = [200, 60, 50]
 kind = "SCS truck simulator save"
 markers = ["/bank/money_account", "/economy/difficulty_level", "/economy/base_hq_pound"]
-subtitle = '''game.sii (one folder per slot) from Documents\18 WoS Haulin\save or Documents\18 WoS American Long Haul\save. Money, police attention and deliveries until the next hire.'''
+subtitle = "Money, police attention and deliveries until the next hire."
+place = 'game.sii (one folder per slot) from Documents\18 WoS Haulin\save or Documents\18 WoS American Long Haul\save.'
 tiles = [
     ["Money", "/bank/money_account"],
     ["Game time", "/economy/game_time"],

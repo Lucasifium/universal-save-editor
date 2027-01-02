@@ -3,7 +3,8 @@ tab = "Pages"
 accent = [70, 110, 150]
 kind = "Myst save"
 markers = ["/Island"]
-subtitle = '''myst-001.mys and up from ScummVM's folder for saved games. Red and blue pages, the page in hand and the marker switches.'''
+subtitle = "Red and blue pages, the page in hand and the marker switches."
+place = "myst-001.mys and up from ScummVM's folder for saved games."
 
 [[sections]]
 title = "Island"

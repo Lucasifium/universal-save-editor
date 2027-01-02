@@ -3,7 +3,8 @@ tab = "Players"
 accent = [190, 140, 70]
 kind = "Age of Empires II: Definitive Edition save"
 markers = ["/Players"]
-subtitle = '''<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame. Food, wood, stone and gold of every player.'''
+subtitle = "Food, wood, stone and gold of every player."
+place = '<save name>.aoe2spgame from %USERPROFILE%\Games\Age of Empires 2 DE\<id>\savegame.'
 tiles = []
 
 [[tables]]

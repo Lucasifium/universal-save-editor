@@ -3,7 +3,8 @@ tab = "Scientist"
 accent = [90, 170, 90]
 kind = "Unreal Engine save (Abiotic_CharacterSave_C)"
 markers = ["/CharacterSaveData/CurrentMoney", "/CharacterSaveData/SurvivalStats/Continence"]
-subtitle = '''Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Money, needs, health, skills and item stacks.'''
+subtitle = "Money, needs, health, skills and item stacks."
+place = 'Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames.'
 tiles = [
     ["Money", "/CharacterSaveData/CurrentMoney"],
 ]

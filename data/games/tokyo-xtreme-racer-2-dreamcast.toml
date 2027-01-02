@@ -3,6 +3,7 @@ tab = "Garage"
 accent = [200, 90, 50]
 kind = "Tokyo Xtreme Racer 2 save"
 markers = ["/Player/CP"]
+subtitle = "CP, the day, races, wins and losses."
 
 [[sections]]
 title = "Player"

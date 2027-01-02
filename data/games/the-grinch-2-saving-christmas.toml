@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [80, 160, 70]
 kind = "The Grinch 2 save"
 markers = []
-subtitle = '''The SaveData file in the game's save folder.'''
+subtitle = "Coins given to Cindy in every slot, and the stars of every level."
+place = "The SaveData file in the game's save folder."
 
 [[tables]]
 title = "Slots"

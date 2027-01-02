@@ -3,7 +3,7 @@ tab = "Missions"
 accent = [100, 125, 80]
 kind = "Delta Force: Xtreme save"
 markers = ["/Missions"]
-subtitle = '''The missions each player has finished.'''
+subtitle = "The missions each player has finished."
 tiles = [
 ]
 

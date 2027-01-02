@@ -3,7 +3,8 @@ tab = "Ivan"
 accent = [200, 120, 40]
 kind = ".NET BinaryFormatter (GameSaveData)"
 markers = ["/CharacterData/Inventory/Kopeks", "/CharacterData/Inventory/BodyParts", "/CharacterData/Stats/BadLuck"]
-subtitle = 'saveslot_<id>.dat (one file per slot) from AppData\LocalLow\Breadcrumbs\Yaga\save_data. Kopeks, body parts, bad luck, bonuses, reputation and items.'
+subtitle = "Kopeks, body parts, bad luck, bonuses, reputation and items."
+place = 'saveslot_<id>.dat (one file per slot) from AppData\LocalLow\Breadcrumbs\Yaga\save_data.'
 tiles = [
     ["Kopeks", "/CharacterData/Inventory/Kopeks"],
     ["Body parts", "/CharacterData/Inventory/BodyParts"],

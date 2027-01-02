@@ -3,7 +3,8 @@ tab = "Party"
 accent = [40, 130, 130]
 kind = "Ruined King save"
 markers = ["/Party/Gold"]
-subtitle = '''Save01 or an autosave from a profile folder. Gold, shadow coins, materials, consumables and fish.'''
+subtitle = "Gold, shadow coins, materials, consumables and fish."
+place = "Save01 or an autosave from a profile folder."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Shadow coins", "/Party/Shadow coins"],

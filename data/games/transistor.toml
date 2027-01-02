@@ -3,7 +3,8 @@ tab = "Limits"
 accent = [60, 190, 180]
 kind = "Transistor save"
 markers = ["/GENERAL/SUPPLY", "/GENERAL/MAX_PASSIVE_SIZE"]
-subtitle = '''Profile1.sav (one file per slot) from Documents\Saved Games\Transistor. Memory (MEM) and the slots for passive and upgrade Functions.'''
+subtitle = "Memory (MEM) and the slots for passive and upgrade Functions."
+place = 'Profile1.sav (one file per slot) from Documents\Saved Games\Transistor.'
 tiles = [
     ["Memory (MEM)", "/GENERAL/SUPPLY"],
     ["Passive slots", "/GENERAL/MAX_PASSIVE_SIZE"],

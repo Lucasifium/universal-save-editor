@@ -3,7 +3,8 @@ tab = "D-Tritus"
 accent = [150, 90, 60]
 kind = "Scrapland save"
 markers = ["/D-Tritus/Money"]
-subtitle = '''A Save file from the Save folder. Money and lives.'''
+subtitle = "Money and lives."
+place = "A Save file from the Save folder."
 tiles = [
     ["Money", "/D-Tritus/Money"],
     ["Lives", "/D-Tritus/Lives"],

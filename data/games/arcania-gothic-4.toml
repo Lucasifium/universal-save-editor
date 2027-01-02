@@ -3,7 +3,9 @@ tab = "Hero"
 accent = [150, 110, 60]
 kind = "ArcaniA save"
 markers = ["/Hero/Level", "/Items"]
-subtitle = "A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game."
+subtitle = "The experience toward the next level and every stack you carry."
+place = "A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif."
+note = "The save lists items by number: match one by how many you have in the game."
 tiles = [
     ["Level", "/Hero/Level"],
     ["Experience since the last level", "/Hero/Experience since the last level"],

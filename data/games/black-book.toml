@@ -3,7 +3,8 @@ tab = "Vasilisa"
 accent = [110, 90, 150]
 kind = "Easy Save 3 data"
 markers = ["/autosave/value/CurrentMoney", "/autosave/value/CurrentSins"]
-subtitle = '''savefile from AppData\LocalLow\Morteshka\Black Book\Saves. Money, experience, sins and the day of both autosaves, and how many of each item you carry.'''
+subtitle = "Money, experience, sins and the day of both autosaves, and how many of each item you carry."
+place = 'savefile from AppData\LocalLow\Morteshka\Black Book\Saves.'
 tiles = [["Money", "/autosave/value/CurrentMoney"], ["Experience", "/autosave/value/CurrentExp"], ["Sins", "/autosave/value/CurrentSins"]]
 
 [[sections]]

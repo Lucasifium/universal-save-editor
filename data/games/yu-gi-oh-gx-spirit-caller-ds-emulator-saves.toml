@@ -3,7 +3,8 @@ tab = "General"
 accent = [210, 60, 50]
 kind = "Yu-Gi-Oh! GX Spirit Caller save"
 markers = []
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Duel points."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "General"

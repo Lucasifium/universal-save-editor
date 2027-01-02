@@ -308,7 +308,7 @@ impl Cmd {
         Some(match self {
             Cmd::ShowAdvanced => s.show_advanced,
             Cmd::ShowRawKeys => s.show_raw_keys,
-            Cmd::ChangesPanel => app.show_changes,
+            Cmd::ChangesPanel => app.changes_shown(),
             Cmd::ReviewBeforeSave => s.confirm_save,
             Cmd::ThemeDark => s.theme() == theme::Choice::Dark,
             Cmd::ThemeLight => s.theme() == theme::Choice::Light,
@@ -789,7 +789,7 @@ impl App {
                 self.settings.show_raw_keys = !self.settings.show_raw_keys;
                 self.settings.save();
             }
-            Cmd::ChangesPanel => self.show_changes = !self.show_changes,
+            Cmd::ChangesPanel => self.set_changes_shown(!self.changes_shown()),
             Cmd::ShowNote => {
                 let key = Settings::note_key(&self.doc_note);
                 self.settings.hidden_notes.retain(|k| *k != key);

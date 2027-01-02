@@ -2,7 +2,8 @@ name = "HASTE: Broken Worlds"
 tab = "Runner"
 accent = [240, 200, 60]
 markers = ["/RunData/PlayerData/encounterLevelSparks", "/RunData/PlayerData/energyBars"]
-subtitle = '''save.haste from the save folder of HASTE. The health, energy and resource of the run in progress.'''
+subtitle = "The health, energy and resource of the run in progress."
+place = "save.haste from the save folder of HASTE."
 
 [[sections]]
 title = "Run"

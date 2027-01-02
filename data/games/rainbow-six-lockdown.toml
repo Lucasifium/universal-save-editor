@@ -3,7 +3,8 @@ tab = "Campaign"
 accent = [90, 130, 90]
 kind = "XML"
 markers = ["/UserProfile/General/@percentComplete", "/UserProfile/MissionData/Mission"]
-subtitle = '''lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge.'''
+subtitle = "The missions you have finished, on normal and challenge."
+place = "lockdown.pro from the game's data\\save folder."
 
 [[sections]]
 title = "Profile"

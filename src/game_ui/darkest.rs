@@ -74,7 +74,7 @@ fn estate(ui: &mut Ui, cx: &mut GameCtx) {
             Some((currency(&t), join(&base, "amount")))
         })
         .collect();
-    hero(ui, BLOOD, "Darkest Dungeon", "The Estate: its coffers and heirlooms", |ui| {
+    hero(ui, BLOOD, "Darkest Dungeon", "", |ui| {
         for (label, p) in &wallet {
             if label == "Gold" {
                 cx.tile(ui, label, p, BLOOD);
@@ -259,7 +259,7 @@ fn roster_actions(ui: &mut Ui, cx: &mut GameCtx, heroes: &[Hero]) {
 
 fn roster(ui: &mut Ui, cx: &mut GameCtx) {
     let heroes = heroes(cx);
-    hero(ui, BLOOD, "Darkest Dungeon", "The Roster: heroes of the Hamlet", |ui| {
+    hero(ui, BLOOD, "Darkest Dungeon", "", |ui| {
         fact(ui, "Heroes", &heroes.len().to_string(), BLOOD);
         if let Some(x) = cx.int("/base_root/highest_resolve_xp") {
             fact(ui, "Highest resolve XP", &fmt_num(x as f64), BLOOD);
@@ -576,7 +576,7 @@ fn dd2_run(ui: &mut Ui, cx: &mut GameCtx) {
         })
         .unwrap_or_default();
     let relics = items.iter().find(|i| i.1 == "gold").map(|i| format!("/inventory/m_items/{}/qty", i.0));
-    hero(ui, TORCH, "Darkest Dungeon II", "The Expedition: this run", |ui| {
+    hero(ui, TORCH, "Darkest Dungeon II", "", |ui| {
         if let Some(p) = &relics {
             cx.tile(ui, "Relics", p, TORCH);
         }
@@ -602,7 +602,7 @@ fn dd2_run(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn dd2_heroes(ui: &mut Ui, cx: &mut GameCtx) {
     let actors = actor_keys(cx.root);
-    hero(ui, TORCH, "Darkest Dungeon II", "The Heroes of this run", |ui| {
+    hero(ui, TORCH, "Darkest Dungeon II", "", |ui| {
         fact(ui, "Heroes", &actors.len().to_string(), TORCH);
     });
     columns(ui, 330.0, actors.len(), |ui, n| {

@@ -3,7 +3,8 @@ tab = "Ghosts"
 accent = [150, 40, 40]
 kind = "DreadOut 2 save"
 markers = ["/Story/Chapter"]
-subtitle = '''save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold.'''
+subtitle = "The ghosts you have met and the key items you hold."
+place = "save_slot_NN.do from the Cloud folder inside the game's folder."
 tiles = []
 
 [[sections]]

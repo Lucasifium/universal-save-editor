@@ -3,7 +3,8 @@ tab = "Character"
 accent = [150, 100, 60]
 kind = "The Elder Scrolls: Arena save"
 markers = ["/Character/Gold", "/Attributes/Willpower"]
-subtitle = '''A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder. Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor.'''
+subtitle = "Gold, experience, health, attributes, potions, charges of magic items, and the condition of weapons and armor."
+place = "A SAVEENGN.00 to SAVEENGN.09 file from the game's ARENA folder."
 tiles = [
     ["Gold", "/Character/Gold"],
     ["Health", "/Character/Health"],

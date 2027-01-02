@@ -3,7 +3,8 @@ tab = "Explorer"
 accent = [80, 150, 170]
 kind = ".NET BinaryFormatter (PlayerProfile)"
 markers = ["/Suit", "/Boosts", "/WorldNumber"]
-subtitle = '''CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on.'''
+subtitle = "Suit, boosts and the world you are on."
+place = "CorpseOfDiscovery_DataSaveData.dbz from the game folder."
 tiles = [["Suit", "/Suit"], ["World", "/WorldNumber"]]
 
 [[sections]]

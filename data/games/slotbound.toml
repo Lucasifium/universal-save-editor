@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [200, 140, 50]
 kind = "Lua table"
 markers = ["/originite", "/upgrades", "/endless"]
-subtitle = "save_fallback.dat."
+subtitle = "Originite and runs played."
+place = "save_fallback.dat."
 tiles = [
     ["Originite", "/originite"],
 ]

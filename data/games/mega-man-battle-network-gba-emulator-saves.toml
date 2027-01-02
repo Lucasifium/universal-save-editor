@@ -3,7 +3,8 @@ tab = "Stats"
 accent = [40, 110, 190]
 kind = "Mega Man Battle Network save"
 markers = ["/MegaMan/Zenny", "/MegaMan/Buster attack"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades."
+subtitle = "You can change Zenny, HP, and buster upgrades."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 tiles = [
     ["Zenny", "/MegaMan/Zenny"],
     ["HP", "/MegaMan/HP"],

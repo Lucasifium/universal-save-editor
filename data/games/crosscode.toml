@@ -2,7 +2,9 @@ name = "CrossCode"
 tab = "Lea"
 accent = [80, 170, 230]
 markers = ["/autoSlot/player/credit", "/lastSlot"]
-subtitle = '''cc.save from %LOCALAPPDATA%\CrossCode. The auto save is the one the game continues from.'''
+subtitle = "Credits, level, experience, food, trade items, and equipment."
+place = 'cc.save from %LOCALAPPDATA%\CrossCode.'
+note = "The auto save is the one the game continues from."
 tiles = [
     ["Credits", "/autoSlot/player/credit"],
     ["Level", "/autoSlot/player/level"],

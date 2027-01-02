@@ -2,7 +2,8 @@ name = "10 Million Pixels"
 tab = "Ball"
 accent = [60, 150, 230]
 markers = ["/damage", "/recallMaxCapacity", "/piercingDamage", "/lightningRate"]
-subtitle = "ballStats_<colour>.json."
+subtitle = "Each ball's damage, speed and recall."
+place = "ballStats_<colour>.json."
 tiles = [
     ["Damage", "/damage"],
     ["Speed", "/speedMult"],

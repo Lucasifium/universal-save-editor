@@ -3,7 +3,8 @@ tab = "Items"
 accent = [150, 60, 50]
 kind = "Silent Hill 3 (PlayStation 2) save"
 markers = ["/Info/Slots in use"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Health, healing items, ammunition and the numbers behind the results, for every slot."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Supplies"

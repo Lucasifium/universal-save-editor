@@ -3,7 +3,8 @@ tab = "Player"
 accent = [122, 40, 46]
 kind = "Heavy Metal: F.A.K.K. 2 save"
 markers = ["/Player/Health"]
-subtitle = '''The .sav file named after the level, from the game's fakk\save folder. Health and ammo.'''
+subtitle = "Health and ammo."
+place = "The .sav file named after the level, from the game's fakk\\save folder."
 tiles = [
     ["Health", "/Player/Health"],
 ]

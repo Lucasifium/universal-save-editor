@@ -3,6 +3,7 @@ tab = "Party"
 accent = [120, 90, 170]
 kind = "Summoner 2 save"
 markers = ["/Party/Gold"]
+subtitle = "The gold of the party."
 tiles = [
     ["Gold", "/Party/Gold"],
 ]

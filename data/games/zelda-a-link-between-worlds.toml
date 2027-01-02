@@ -3,7 +3,8 @@ tab = "Link"
 accent = [70, 140, 80]
 kind = "A Link Between Worlds save"
 markers = []
-subtitle = "One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles."
+subtitle = "Rupees, hearts, monster parts, items and bottles."
+place = "One save slot (Save_0.bin to Save_2.bin)."
 tiles = [
     ["Rupees", "/Status/Rupees"],
     ["Heart containers", "/Status/Heart containers"],

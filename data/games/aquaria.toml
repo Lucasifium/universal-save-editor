@@ -3,7 +3,8 @@ tab = "Naija"
 accent = [40, 130, 160]
 kind = "Aquaria save"
 markers = ["/Naija/Maximum health"]
-subtitle = '''A save-0000.aqs file. Maximum health and your cooking ingredients.'''
+subtitle = "Maximum health and your cooking ingredients."
+place = "A save-0000.aqs file."
 tiles = [
     ["Max health", "/Naija/Maximum health"],
     ["Hours played", "/Naija/Hours played"],

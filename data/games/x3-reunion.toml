@@ -3,7 +3,8 @@ tab = "Pilot"
 accent = [150, 120, 190]
 kind = "X3: Reunion save"
 markers = ["/Player/Ship", "/Player/Money"]
-subtitle = '''X<number>.sav from Documents\Egosoft\X3\save. The credits on your account.'''
+subtitle = "The credits on your account."
+place = 'X<number>.sav from Documents\Egosoft\X3\save.'
 tiles = [
     ["Credits", "/Player/Money"],
 ]

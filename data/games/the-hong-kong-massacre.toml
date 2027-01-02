@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [200, 40, 60]
 kind = ".NET BinaryFormatter (GlobalGameStatistics+PlayerData)"
 markers = ["/WeaponUpgradeStatusPistol", "/PlayerGamePoints"]
-subtitle = '''playerSave.thkm from AppData\LocalLow\VRESKI\The Hong Kong Massacre. Points, unlocked levels and the upgrades of all four weapons.'''
+subtitle = "Points, unlocked levels and the upgrades of all four weapons."
+place = 'playerSave.thkm from AppData\LocalLow\VRESKI\The Hong Kong Massacre.'
 tiles = [
     ["Points", "/PlayerGamePoints"],
     ["Levels unlocked", "/LevelsUnlocked"],

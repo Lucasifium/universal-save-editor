@@ -9,7 +9,9 @@ pub(super) const SMASH64: Spec = Spec {
     accent: (230, 80, 60),
     kind: Some(crate::fmt::smash64::KIND),
     markers: &["/Options/Sound"],
-    subtitle: "An emulator's .sra or .srm save. The unlocked fighters and stages, the 1P records of every fighter, the 2P records and the options.",
+    subtitle: tx("The unlocked fighters and stages, the 1P records of every fighter, the 2P records and the options."),
+    place: tx("An emulator's .sra or .srm save."),
+    note: "",
     tiles: &[],
     sections: &[
     Section { title: "Unlocked fighters", rows: &[
@@ -67,7 +69,9 @@ pub(super) const TORCHLIGHT3: Spec = Spec {
     accent: (214, 120, 40),
     kind: None,
     markers: &["/playerClassRowName", "/traits", "/itemInventory/entries"],
-    subtitle: tx("<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames."),
+    subtitle: tx("Level, HP, skill points, difficulty, items, consumables, and pet items."),
+    place: tx("<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames."),
+    note: "",
     tiles: &[],
     sections: &[Section {
         title: tx("Character"),
@@ -116,7 +120,9 @@ pub(super) const WRECKFEST: Spec = Spec {
     accent: (230, 120, 40),
     kind: Some(crate::fmt::wreckfest::KIND),
     markers: &[],
-    subtitle: "career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.",
+    subtitle: tx("Credits, experience and tournament fame."),
+    place: tx("career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder. Open cars5.ccrs beside it to paint your cars."),
+    note: "",
     tiles: &[("Credits", "/Driver/Credits"), ("Experience", "/Driver/Experience"), ("Fame", "/Driver/Fame")],
     sections: &[Section { title: "Driver", rows: &[("Credits", "/Driver/Credits"), ("Experience", "/Driver/Experience"), ("Fame", "/Driver/Fame")] }],
     lists: &[],
@@ -129,7 +135,9 @@ pub(super) const EVIL_WITHIN: Spec = Spec {
     accent: (150, 40, 40),
     kind: Some(crate::fmt::evil_within::KIND),
     markers: &[],
-    subtitle: "inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.",
+    subtitle: tx("Green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades."),
+    place: tx("inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>."),
+    note: "",
     tiles: &[("Green gel", "/Resources/Green gel"), ("Trap parts", "/Resources/Trap parts")],
     sections: &[
         Section { title: "Resources", rows: &[("Green gel", "/Resources/Green gel"), ("Trap parts", "/Resources/Trap parts")] },
@@ -168,7 +176,9 @@ pub(super) const BORDERLANDS1: Spec = Spec {
     accent: (230, 180, 40),
     kind: Some(crate::fmt::borderlands1::KIND),
     markers: &[],
-    subtitle: "Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.",
+    subtitle: tx("Level, experience, skill points, money, skills, ammo, and weapons."),
+    place: tx("Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData)."),
+    note: "",
     tiles: &[("Level", "/Character/Level"), ("Money", "/Character/Money"), ("Skill points", "/Character/Skill points")],
     sections: &[Section {
         title: "Character",
@@ -189,7 +199,9 @@ pub(super) const BL4: Spec = Spec {
     accent: (240, 190, 60),
     kind: Some("Borderlands 4 save"),
     markers: &["/state/char_guid", "/state/currencies"],
-    subtitle: "A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.",
+    subtitle: tx("Money, Eridium, level, ammo, skill points, and equipment."),
+    place: tx("A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>."),
+    note: tx("Open it from its own folder so the account that unlocks it can be found."),
     tiles: &[("Cash", "/state/currencies/cash"), ("Eridium", "/state/currencies/eridium"), ("Level", "/state/experience/0/level")],
     sections: &[
         Section {
@@ -231,7 +243,9 @@ pub(super) const WUKONG: Spec = Spec {
     accent: (210, 160, 80),
     kind: Some("Black Myth: Wukong save"),
     markers: &["/Will", "/Sparks", "/Experience (total)"],
-    subtitle: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet. Keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
+    subtitle: tx("Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet."),
+    place: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>."),
+    note: tx("Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
     tiles: &[("Will", "/Will"), ("Sparks", "/Sparks"), ("Level", "/Level")],
     sections: &[
         Section {
@@ -278,7 +292,9 @@ pub(super) const BOTW: Spec = Spec {
     accent: (214, 178, 70),
     kind: Some(crate::fmt::botw::KIND),
     markers: &["/Player/Rupees"],
-    subtitle: tx("game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows."),
+    subtitle: tx("Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows."),
+    place: tx("game_data.sav from the Wii U or Switch game (any version)."),
+    note: "",
     tiles: &[(tx("Rupees"), "/Player/Rupees"), (tx("Korok seeds found"), "/Player/Korok seeds found")],
     sections: &[Section {
         title: tx("Player"),
@@ -759,7 +775,9 @@ pub(super) const PAYDAY2: Spec = Spec {
     accent: (200, 40, 40),
     kind: None,
     markers: &["/MoneyManager/offshore", "/ExperienceManager/level"],
-    subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and unspent perk points (the perk point total moves with them, as the game checks it). Skill points are not here: the game counts them again from the level and the skills bought.",
+    subtitle: tx("Money, offshore account, level, infamy, and perk points."),
+    place: tx("saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id>."),
+    note: tx("Skill points are not here: the game counts them again from the level and the skills bought."),
     tiles: &[("Spending cash", "/MoneyManager/total"), ("Offshore account", "/MoneyManager/offshore"), ("Level", "/ExperienceManager/level")],
     sections: &[
         Section {
@@ -790,7 +808,9 @@ pub(super) const FS_FARM: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/farms/farm/@money", "/farms/farm/@loan"],
-    subtitle: "farms.xml from a savegame folder (savegame1 …) of Documents\\My Games\\FarmingSimulator2019, 2022 or 2025. The farm's money and loan.",
+    subtitle: tx("The farm's money and loan."),
+    place: tx("farms.xml from a savegame folder (savegame1 …) of Documents\\My Games\\FarmingSimulator2019, 2022 or 2025."),
+    note: "",
     tiles: &[("Money", "/farms/farm/@money"), ("Loan", "/farms/farm/@loan")],
     sections: &[Section { title: "Farm", rows: &[("Money", "/farms/farm/@money"), ("Loan", "/farms/farm/@loan")] }],
     lists: &[],
@@ -803,7 +823,9 @@ pub(super) const FS_CAREER: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/careerSavegame/settings/mapId", "/careerSavegame/statistics/playTime"],
-    subtitle: "careerSavegame.xml from a savegame folder: difficulty, game rules and play time. The farm's money is in farms.xml.",
+    subtitle: tx("Difficulty, game rules and play time."),
+    place: tx("careerSavegame.xml from a savegame folder. The farm's money is in farms.xml."),
+    note: "",
     tiles: &[("Play time (minutes)", "/careerSavegame/statistics/playTime")],
     sections: &[
         Section {
@@ -827,7 +849,9 @@ pub(super) const FS17: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/careerSavegame/statistics/money", "/careerSavegame/statistics/loan"],
-    subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2017\\savegame1 …: money, loan, difficulty and game rules.",
+    subtitle: tx("Money, loan, difficulty and game rules."),
+    place: tx("careerSavegame.xml from Documents\\My Games\\FarmingSimulator2017\\savegame1 …."),
+    note: "",
     tiles: &[("Money", "/careerSavegame/statistics/money"), ("Loan", "/careerSavegame/statistics/loan"), ("Play time (minutes)", "/careerSavegame/statistics/playTime")],
     sections: &[
         Section {
@@ -853,7 +877,9 @@ pub(super) const FS15: Spec = Spec {
     accent: (110, 160, 60),
     kind: Some("XML"),
     markers: &["/careerSavegame/@money", "/careerSavegame/@loan", "/careerSavegame/@isPlantWitheringEnabled"],
-    subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2015\\savegame1 …: money, loan, difficulty and the farm's totals.",
+    subtitle: tx("Money, loan, difficulty and the farm's totals."),
+    place: tx("careerSavegame.xml from Documents\\My Games\\FarmingSimulator2015\\savegame1 …."),
+    note: "",
     tiles: &[("Money", "/careerSavegame/@money"), ("Loan", "/careerSavegame/@loan"), ("Play time (minutes)", "/careerSavegame/@playTime")],
     sections: &[
         Section {
@@ -921,7 +947,9 @@ pub(super) const GAS_STATION_SIM: Spec = Spec {
     accent: (230, 160, 40),
     kind: Some("Unreal Engine save (GSSSaveGame)"),
     markers: &["/PlayerSave/TotalMoney", "/GameStateSave/PopularityLevel"],
-    subtitle: "GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level.",
+    subtitle: tx("Money, popularity, fuel, stock, decorations and the station's level."),
+    place: tx("GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames."),
+    note: "",
     tiles: &[("Player's money", "/PlayerSave/TotalMoney"), ("Station's money", "/GameStateSave/CashMoney"), ("Popularity level", "/GameStateSave/PopularityLevel")],
     sections: &[
         Section {
@@ -954,7 +982,9 @@ pub(super) const THIEF_SIM: Spec = Spec {
     accent: (90, 150, 200),
     kind: None,
     markers: &["/cash", "/skillPoints", "/experience"],
-    subtitle: "playerdata_… from Noble Muffins\\Thief Simulator\\Profile_N in AppData\\LocalLow. Cash, level, experience and skill points.",
+    subtitle: tx("Cash, level, experience and skill points."),
+    place: tx("playerdata_… from Noble Muffins\\Thief Simulator\\Profile_N in AppData\\LocalLow."),
+    note: "",
     tiles: &[("Cash", "/cash"), ("Level", "/level"), ("Skill points", "/skillPoints")],
     sections: &[Section {
         title: "Thief",
@@ -981,7 +1011,9 @@ pub(super) const HOUSE_FLIPPER: Spec = Spec {
     accent: (240, 140, 50),
     kind: None,
     markers: &["/moneyProgress/Money", "/skills"],
-    subtitle: "PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics.",
+    subtitle: tx("Money, perks and the statistics."),
+    place: tx("PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow."),
+    note: "",
     tiles: &[("Money", "/moneyProgress/Money")],
     sections: &[Section {
         title: "Statistics",
@@ -1006,7 +1038,9 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
     accent: (210, 140, 60),
     kind: None,
     markers: &["/TavernModelBase/money", "/StaffModelBase"],
-    subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. The winter and beach taverns keep their own name, gold, staff and guards.",
+    subtitle: tx("Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates."),
+    place: tx("A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master."),
+    note: "",
     tiles: &[("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints")],
     sections: &[Section { title: "Tavern", rows: &[("Name", "/TavernModelBase/TavernName"), ("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Staff hired so far", "/StaffModelBase/PeopleHiredEver")] },
         Section { title: "Winter tavern", rows: &[("Name", "/TavernModelWinter/TavernName"), ("Money", "/TavernModelWinter/money"), ("Staff hired so far", "/StaffModelWinter/PeopleHiredEver")] },
@@ -1031,7 +1065,9 @@ pub(super) const SOPHIE: Spec = Spec {
     accent: (200, 120, 150),
     kind: Some(crate::fmt::gust::SOPHIE),
     markers: &["/Resources/Cole"],
-    subtitle: tx("GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone."),
+    subtitle: tx("Cole and Tess exchange tickets."),
+    place: tx("GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release)."),
+    note: "",
     tiles: &[(tx("Cole"), "/Resources/Cole"), (tx("Tess exchange tickets"), "/Resources/Tess exchange tickets")],
     sections: &[Section { title: tx("Resources"), rows: &[(tx("Cole"), "/Resources/Cole"), (tx("Tess exchange tickets"), "/Resources/Tess exchange tickets")] }],
     lists: &[],
@@ -1044,7 +1080,9 @@ pub(super) const FIRIS: Spec = Spec {
     accent: (90, 150, 200),
     kind: Some(crate::fmt::gust::FIRIS),
     markers: &["/Resources/Cole"],
-    subtitle: tx("GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone."),
+    subtitle: tx("Cole."),
+    place: tx("GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release)."),
+    note: "",
     tiles: &[(tx("Cole"), "/Resources/Cole")],
     sections: &[Section { title: tx("Resources"), rows: &[(tx("Cole"), "/Resources/Cole")] }],
     lists: &[],
@@ -1059,7 +1097,9 @@ pub(super) const DREDGE: Spec = Spec {
     accent: (200, 120, 60),
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/decimalVariables/funds", "/intVariables/hull-tier"],
-    subtitle: "dredge-save0.bin (and 1, 2) from AppData\\LocalLow\\Black Salt Games\\DREDGE (.NET BinaryFormatter, read and written in place). Funds, hull tier, sanity and catch counts.",
+    subtitle: tx("Funds, hull tier, sanity and catch counts."),
+    place: tx("dredge-save0.bin (and 1, 2) from AppData\\LocalLow\\Black Salt Games\\DREDGE."),
+    note: "",
     tiles: &[("Funds", "/decimalVariables/funds"), ("Hull tier", "/intVariables/hull-tier"), ("Sanity", "/floatVariables/sanity")],
     sections: &[
         Section { title: "Boat", rows: &[("Funds", "/decimalVariables/funds"), ("Hull tier", "/intVariables/hull-tier"), ("Sanity", "/floatVariables/sanity")] },
@@ -1086,7 +1126,9 @@ pub(super) const PC_BUILDING_SIM: Spec = Spec {
     accent: (60, 150, 220),
     kind: Some(".NET BinaryFormatter stream"),
     markers: &["/0/m_cash", "/0/m_kudos"],
-    subtitle: "A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts.",
+    subtitle: tx("Cash, kudos, rent, the utility bill and the state of your parts."),
+    place: tx("A save from Documents\\PCBS (save1.binary … or auto.binary)."),
+    note: "",
     tiles: &[("Cash", "/2/m_cash"), ("Kudos", "/2/m_kudos")],
     sections: &[Section { title: "Career", rows: &[("Cash", "/2/m_cash"), ("Kudos", "/2/m_kudos"), ("Hard mode", "/0/m_hardMode"), ("Rent", "/2/m_rent"), ("Utility bill", "/2/m_utilityCost")] }],
     lists: &[],
@@ -1101,7 +1143,9 @@ pub(super) const OUTWARD: Spec = Spec {
     accent: (150, 130, 90),
     kind: Some("XML"),
     markers: &["/Character/PSave/Money", "/Character/PSave/Stamina"],
-    subtitle: "CharN.charc from AppData\\LocalLow\\Nine Dots Studio\\Outward\\Saves\\<id>\\<save> (gzip-compressed XML, unpacked and packed again). Silver, vitals and needs.",
+    subtitle: tx("Silver, vitals and needs."),
+    place: tx("CharN.charc from AppData\\LocalLow\\Nine Dots Studio\\Outward\\Saves\\<id>\\<save>."),
+    note: "",
     tiles: &[("Silver", "/Character/PSave/Money"), ("Health", "/Character/PSave/Health"), ("Stamina", "/Character/PSave/Stamina")],
     sections: &[
         Section {
@@ -1137,7 +1181,9 @@ pub(super) const SUPRALAND: Spec = Spec {
     accent: (230, 150, 60),
     kind: Some("Unreal Engine save (Saving_C)"),
     markers: &["/PlayerCoins", "/PlayerMaxCoins"],
-    subtitle: "A save .sav from %LOCALAPPDATA%\\Supraland\\Saved\\SaveGames (Unreal GVAS). Coins, the coin limit, sword damage and counters.",
+    subtitle: tx("Coins, the coin limit, sword damage and counters."),
+    place: tx("A save .sav from %LOCALAPPDATA%\\Supraland\\Saved\\SaveGames (Unreal GVAS)."),
+    note: "",
     tiles: &[("Coins", "/PlayerCoins"), ("Coin limit", "/PlayerMaxCoins"), ("Sword damage", "/SwordDamage")],
     sections: &[
         Section {
@@ -1161,7 +1207,9 @@ pub(super) const ROGUE_LEGACY_2: Spec = Spec {
     accent: (200, 90, 110),
     kind: Some(".NET BinaryFormatter (PlayerSaveData)"),
     markers: &["/GoldCollected", "/RuneOreCollected"],
-    subtitle: "Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules.",
+    subtitle: tx("Gold, ore and aether, the current heir and the house rules."),
+    place: tx("Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves."),
+    note: "",
     tiles: &[("Gold", "/GoldCollected"), ("Ore", "/EquipmentOreCollected"), ("Aether", "/RuneOreCollected"), ("New Game Plus", "/NewGamePlusLevel")],
     sections: &[
         Section {
@@ -1205,7 +1253,9 @@ pub(super) const WARM_SNOW: Spec = Spec {
     accent: (200, 60, 70),
     kind: Some(".NET BinaryFormatter (PlayerSave)"),
     markers: &["/MementoSouls", "/LifeLevel"],
-    subtitle: "save_0 (1, 2) from AppData\\LocalLow\\Gamesyo\\Warm Snow\\save (.NET BinaryFormatter, read and written in place). Souls, upgrade levels, health and difficulty.",
+    subtitle: tx("Souls, upgrade levels, health and difficulty."),
+    place: tx("save_0 (1, 2) from AppData\\LocalLow\\Gamesyo\\Warm Snow\\save."),
+    note: "",
     tiles: &[("Memento souls", "/MementoSouls"), ("Red souls", "/redsouls"), ("Souls", "/souls")],
     sections: &[
         Section { title: "Souls", rows: &[("Memento souls", "/MementoSouls"), ("Red souls", "/redsouls"), ("Souls", "/souls"), ("Soul jars", "/soulJarCount")] },
@@ -1235,7 +1285,9 @@ pub(super) const READY_OR_NOT: Spec = Spec {
     accent: (70, 110, 160),
     kind: Some("Unreal Engine save (ReadyOrNotMultiplayerProfile)"),
     markers: &["/LevelStats"],
-    subtitle: "LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode.",
+    subtitle: tx("The best rating, best time and number of completions of every mission and mode."),
+    place: tx("LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -1250,7 +1302,9 @@ pub(super) const SUNSHINE: Spec = Spec {
     accent: (240, 200, 40),
     kind: Some(crate::fmt::sunshine::KIND),
     markers: &["/Mario 1/General/Lives"],
-    subtitle: "An emulator's or Dolphin's .gci save. Per Mario file: lives, which nozzles and Yoshi are unlocked, and for every area the shine sprites, blue coins, events and scores. The shine sprite total is kept in step.",
+    subtitle: tx("Lives, nozzles, Yoshi, shine sprites, blue coins, events, and scores."),
+    place: tx("An emulator's or Dolphin's .gci save."),
+    note: "",
     tiles: &[],
     sections: &[
     Section { title: "Mario 1: General", rows: &[

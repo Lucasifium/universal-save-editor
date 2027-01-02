@@ -1,5 +1,6 @@
 //! Castlevania on GBA and DS, and the PC collections of them. Each save slot is a column.
 
+use crate::i18n::tx;
 use super::super::{Section, Spec, Table};
 
 /// The rows of one slot's panel.
@@ -20,7 +21,9 @@ pub const COTM: Spec = Spec {
     accent: (120, 40, 60),
     kind: Some(crate::fmt::castlevania::COTM),
     markers: &[],
-    subtitle: "An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.",
+    subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
+    place: tx("An emulator's .sav file."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1", rows: cotm!("Slot 1", "") },
@@ -46,7 +49,9 @@ pub const HOD: Spec = Spec {
     accent: (170, 60, 50),
     kind: Some(crate::fmt::castlevania::HOD),
     markers: &[],
-    subtitle: "An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.",
+    subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
+    place: tx("An emulator's .sav file."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1", rows: hod!("Slot 1", "") },
@@ -67,7 +72,9 @@ pub const AOS: Spec = Spec {
     accent: (90, 70, 150),
     kind: Some(crate::fmt::castlevania::AOS),
     markers: &[],
-    subtitle: "An emulator's .sav file. Every slot in use has its own panel, and its own column in the lists.",
+    subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
+    place: tx("An emulator's .sav file."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1", rows: aos!("Slot 1", "") },
@@ -88,7 +95,9 @@ pub const DOS: Spec = Spec {
     accent: (60, 90, 150),
     kind: Some(crate::fmt::castlevania::DOS),
     markers: &[],
-    subtitle: "A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.",
+    subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
+    place: tx("A .sav, .dsv or .duc file."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1", rows: dos!("Slot 1", "") },
@@ -110,7 +119,9 @@ pub const POR: Spec = Spec {
     accent: (150, 110, 50),
     kind: Some(crate::fmt::castlevania::POR),
     markers: &[],
-    subtitle: "A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.",
+    subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
+    place: tx("A .sav, .dsv or .duc file."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1", rows: por!("Slot 1", "") },
@@ -135,7 +146,9 @@ pub const OOE: Spec = Spec {
     accent: (70, 60, 120),
     kind: Some(crate::fmt::castlevania::OOE),
     markers: &[],
-    subtitle: "A .sav, .dsv or .duc file. Every slot in use has its own panel, and its own column in the lists.",
+    subtitle: tx("The level, gold, equipment, items, abilities and unlocks of every save slot."),
+    place: tx("A .sav, .dsv or .duc file."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Slot 1", rows: ooe!("Slot 1", "") },
@@ -156,7 +169,9 @@ pub const ADVANCE: Spec = Spec {
     accent: (150, 45, 55),
     kind: Some(crate::fmt::castlevania::ADVANCE),
     markers: &[],
-    subtitle: "The PC save of the collection. Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played.",
+    subtitle: tx("Circle of the Moon, Harmony of Dissonance and Aria of Sorrow, each with its slots for every region you have played."),
+    place: tx("The PC save of the collection."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Circle of the Moon: USA: Slot 1", rows: cotm!("USA: Slot 1", "/Circle of the Moon") },
@@ -222,7 +237,9 @@ pub const DOMINUS: Spec = Spec {
     accent: (80, 75, 140),
     kind: Some(crate::fmt::castlevania::DOMINUS),
     markers: &[],
-    subtitle: "The PC save of the collection. Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played.",
+    subtitle: tx("Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia, each with its slots for every region you have played."),
+    place: tx("The PC save of the collection."),
+    note: "",
     tiles: &[],
     sections: &[
         Section { title: "Dawn of Sorrow: USA: Slot 1", rows: dos!("USA: Slot 1", "/Dawn of Sorrow") },

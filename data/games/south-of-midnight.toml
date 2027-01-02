@@ -2,7 +2,8 @@ name = "South of Midnight"
 tab = "Hazel"
 accent = [120, 90, 190]
 markers = ["/Payload/_Root/_Records/_Levels/_Records/MnxGlobalGameplay/_Records/MnxPlayerProgressionManager/CurrentFloof"]
-subtitle = '''slot0000__Dat.dat from %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (the Game Pass version keeps it under Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe). Floofs and health filament to spend.'''
+subtitle = "Floofs and health filament to spend."
+place = 'slot0000__Dat.dat from %LOCALAPPDATA%\SouthOfMidnight\Saved\SaveSystem\<user>\SaveSlots (the Game Pass version keeps it under Packages\Microsoft.XGSMidnight_8wekyb3d8bbwe).'
 tiles = [["Floofs", "/Payload/_Root/_Records/_Levels/_Records/MnxGlobalGameplay/_Records/MnxPlayerProgressionManager/CurrentFloof"]]
 
 [[sections]]

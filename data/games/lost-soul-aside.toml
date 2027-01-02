@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [60, 110, 190]
 kind = "Unreal Engine save (SaveGamelsa)"
 markers = ["/lsaGameData/BagInfoData/SkillPoint", "/lsaGameData/KazerSavedData"]
-subtitle = '''0.sav from Saved Games\LostSoulAside\<account>. Skill points, health and the count of every consumable you carry.'''
+subtitle = "Skill points, health and the count of every consumable you carry."
+place = '0.sav from Saved Games\LostSoulAside\<account>.'
 tiles = [
     ["Skill points", "/lsaGameData/BagInfoData/SkillPoint"],
     ["Health", "/lsaGameData/KazerSavedData/CurHP"],

@@ -3,7 +3,8 @@ tab = "Racing"
 accent = [40, 170, 200]
 kind = "Unreal Engine save (AfrPersistentUser)"
 markers = ["/PlayerStats/RacesWon", "/CareerProgression/0/bLocked"]
-subtitle = '''GameProgression.sav from %LOCALAPPDATA%\3DClouds\XenonRacer\Saved\SaveGames. The career championships that are locked, and your races and wins.'''
+subtitle = "The career championships that are locked, and your races and wins."
+place = 'GameProgression.sav from %LOCALAPPDATA%\3DClouds\XenonRacer\Saved\SaveGames.'
 tiles = [
     ["Races won", "/PlayerStats/RacesWon"],
     ["Races played", "/PlayerStats/RacesPlayed"],

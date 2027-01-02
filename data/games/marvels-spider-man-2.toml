@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [180, 30, 45]
 kind = "Marvel's Spider-Man 2 save"
 markers = ["/Section 65f6fa6e/Systems/13674975/SaveData/Obj/InventoryActors/Inventories/0/Inventory/Obj/Items"]
-subtitle = "Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts."
+subtitle = "Skill points and tech parts."
+place = "Save files from Documents\\Marvel's Spider-Man 2."
 
 [[sections]]
 title = "Progress"

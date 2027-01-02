@@ -3,7 +3,8 @@ tab = "Challenges"
 accent = [200, 100, 40]
 kind = "Bionic Commando save"
 markers = ["/Challenges"]
-subtitle = '''A .sav file from the saves folder. Challenges.'''
+subtitle = "Challenges."
+place = "A .sav file from the saves folder."
 tiles = [
     ["Zone", "/Spencer/Zone"],
 ]

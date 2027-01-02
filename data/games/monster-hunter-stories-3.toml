@@ -3,7 +3,9 @@ tab = "Rider"
 accent = [90, 160, 190]
 kind = "RE Engine save"
 markers = ["/**/_PlayerParam/NowExp", "/**/_OtomonParam/_OtomonBox", "/**/_ItemParam/_ItemBox"]
-subtitle = '''data001Slot.bin from Steam\userdata\<account>\2852190\remote\win64_save. Keep the save in its Steam account's folder. The rider's experience, trade points, items, and every Monstie's experience and friendship.'''
+subtitle = "The rider's experience, trade points, items, and every Monstie's experience and friendship."
+place = 'data001Slot.bin from Steam\userdata\<account>\2852190\remote\win64_save.'
+note = "Keep the save in its Steam account's folder."
 tiles = [
     ["Experience", "/**/_PlayerParam/NowExp"],
     ["Gold Points", "/**/_ShopParam/TradeRankPoints/2"],

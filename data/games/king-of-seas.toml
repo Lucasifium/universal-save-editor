@@ -3,7 +3,9 @@ tab = "Ship"
 accent = [40, 130, 180]
 kind = "Unreal Engine save (KOSPersistentUser)"
 markers = ["/CurrentGameStats/AllResources"]
-subtitle = '''GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values.'''
+subtitle = "Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots."
+place = 'GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames.'
+note = "The slot you play keeps its own copy: give it the same values."
 tiles = [["Gold", "/CurrentGameStats/AllResources/Golds/Quantity"], ["Level", "/CurrentGameStats/PlayerLevel"], ["Talent points", "/CurrentGameStats/TalentPoints"]]
 
 [[sections]]

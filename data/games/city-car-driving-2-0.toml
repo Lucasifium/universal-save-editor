@@ -3,7 +3,8 @@ tab = "Economy"
 accent = [60, 140, 90]
 kind = "City Car Driving 2.0 save"
 markers = ["/Economy/Money"]
-subtitle = '''save_<number>.sav. Money, and unlimited money on or off.'''
+subtitle = "Money, and unlimited money on or off."
+place = "save_<number>.sav."
 tiles = [
     ["Money", "/Economy/Money"],
 ]

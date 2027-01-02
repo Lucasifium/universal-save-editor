@@ -3,6 +3,7 @@ tab = "Dawn"
 accent = [200, 170, 90]
 kind = "Contrast save"
 markers = ["/Luminaries/Held"]
+subtitle = "Luminaries and Dawn's abilities."
 
 [[sections]]
 title = "Luminaries"

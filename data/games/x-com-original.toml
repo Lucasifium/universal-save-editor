@@ -3,7 +3,8 @@ tab = "Command"
 accent = [96, 150, 110]
 kind = "X-COM save"
 markers = ["/File/Holds"]
-subtitle = "The original games keep one save slot as a folder (GAME_1 to GAME_10). Open LIGLOB.DAT for the funds, SOLDIER.DAT for the soldiers and BASE.DAT for the bases and their stores."
+subtitle = "Money, soldiers, bases, and stored goods."
+place = "The original games keep one save slot as a folder (GAME_1 to GAME_10)."
 tiles = [["Funds", "/Funds/Money"]]
 
 [[sections]]

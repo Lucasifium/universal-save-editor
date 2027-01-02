@@ -3,7 +3,8 @@ tab = "Hero"
 accent = [150, 60, 45]
 kind = "Gothic 3 save"
 markers = ["/Hero/Learning points", "/Attributes/Hunting skill"]
-subtitle = '''Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\gothic3, or Documents\Gothic3ForsakenGods for Forsaken Gods. The small file with the same name only holds the picture for the load menu. Gold, level, experience, learning points, life energy, endurance, mana, the six attributes and protection, also for Forsaken Gods.'''
+subtitle = "Gold, level, experience, learning points, health, mana, endurance, attributes, and protection."
+place = 'Saves (.g3savcpdat, .g3savcpxdat or .g3savdat) from Documents\gothic3, or Documents\Gothic3ForsakenGods for Forsaken Gods.'
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Level", "/Hero/Level"],

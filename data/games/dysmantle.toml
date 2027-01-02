@@ -3,7 +3,8 @@ tab = "Survivor"
 accent = [120, 160, 90]
 kind = "XML"
 markers = ["/root/array/=?@id=PLAYER_STATE/node/=?@id=material_storage", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_skills_to_pick/@value"]
-subtitle = 'profile.save from AppData\Roaming\10tons\DYSMANTLE\save\0. Level, experience, skills to pick and every material in storage. There is one folder per slot.'
+subtitle = "Level, experience, skills to pick and every material in storage."
+place = 'profile.save from AppData\Roaming\10tons\DYSMANTLE\save\0.'
 tiles = [
     ["Level", "/root/array/=?@id=PLAYER_STATE/node/=?@id=experience_level/@value"],
     ["Experience", "/root/array/=?@id=PLAYER_STATE/node/=?@id=experience_points/@value"],

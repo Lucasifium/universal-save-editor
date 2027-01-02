@@ -3,7 +3,8 @@ tab = "Rider"
 accent = [200, 110, 40]
 kind = "Road Rash 64 save"
 markers = ["/Money"]
-subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change the money of the Big Game."
+subtitle = "You can change the money of the Big Game."
+place = "A Controller Pak file (.mpk, .srm or .n64)."
 
 [[sections]]
 title = "General"

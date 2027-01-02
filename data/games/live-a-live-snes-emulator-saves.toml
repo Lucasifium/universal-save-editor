@@ -3,7 +3,8 @@ tab = "Heroes"
 accent = [120, 60, 130]
 kind = "Live A Live save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Super Nintendo save from an emulator or a cartridge."
+subtitle = "HP and stats of every hero in each save slot."
+place = "A Super Nintendo save from an emulator or a cartridge."
 
 [[tables]]
 title = "Slot 1"

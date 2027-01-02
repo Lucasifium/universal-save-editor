@@ -3,7 +3,8 @@ tab = "Status"
 accent = [150, 60, 170]
 kind = "Ratchet: Deadlocked save"
 markers = []
-subtitle = "Also sold as Ratchet: Gladiator."
+subtitle = "Bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points."
+note = "Also sold as Ratchet: Gladiator."
 tiles = [
     ["Bolts", "/Status/Bolts/Value"],
     ["Dread Points", "/Status/Dread Points/Value"],

@@ -3,7 +3,8 @@ tab = "Samanosuke"
 accent = [130, 50, 50]
 kind = "Onimusha: Warlords (2019) save"
 markers = ["/Info/Slots in use"]
-subtitle = "save.dat from Steam, or the save file of the Switch version."
+subtitle = "Enhancement points and items."
+place = "save.dat from Steam, or the save file of the Switch version."
 
 [[sections]]
 title = "Slot 1"

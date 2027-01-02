@@ -3,7 +3,8 @@ tab = "Tavern"
 accent = [190, 110, 60]
 kind = "Unreal Engine save (MySaveGame_C)"
 markers = ["/Gold", "/Hearts", "/KnownRecipes", "/ShopLevel"]
-subtitle = "Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level."
+subtitle = "Gold, hearts and the shop level."
+place = "Slot0.sav from the game's SaveGames folder."
 tiles = [["Gold", "/Gold"], ["Hearts", "/Hearts"]]
 
 [[sections]]

@@ -3,7 +3,8 @@ tab = "Rayton"
 accent = [90, 140, 160]
 kind = "Unreal Engine save (ZingangGameProgress)"
 markers = ["/GameSlotSaveData/PlayerStorageData/Coins"]
-subtitle = '''SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina.'''
+subtitle = "Money, data disks, health and stamina."
+place = 'SaveData 0.sav from ZingangGame\Saved\SaveGames.'
 tiles = [["Money", "/GameSlotSaveData/PlayerStorageData/Coins"], ["Data disks", "/GameSlotSaveData/PlayerStorageData/AbilityTreasuresTotal"]]
 
 [[sections]]

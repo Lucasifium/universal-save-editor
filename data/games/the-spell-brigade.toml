@@ -3,7 +3,8 @@ tab = "Progress"
 accent = [130, 90, 200]
 kind = "Easy Save 3 data"
 markers = ["/0/value/Gold", "/0/value/RankProgressPerCharacter", "/0/value/LevelForUpgrades"]
-subtitle = 'SaveFile.es3 from AppData\LocalLow\BoltBlasterGames\TheSpellBrigade. Gold, upgrades and the rank of every wizard.'
+subtitle = "Gold, upgrades and the rank of every wizard."
+place = 'SaveFile.es3 from AppData\LocalLow\BoltBlasterGames\TheSpellBrigade.'
 tiles = [["Gold", "/0/value/Gold"]]
 
 [[sections]]

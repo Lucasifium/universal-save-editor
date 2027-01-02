@@ -3,7 +3,8 @@ tab = "Shop"
 accent = [220, 150, 40]
 kind = "Worms 4 Mayhem save"
 markers = ["/Shop/Coins"]
-subtitle = '''SaveGame.xom from the game's save folder. Coins and shop items.'''
+subtitle = "Coins and shop items."
+place = "SaveGame.xom from the game's save folder."
 tiles = [
     ["Coins", "/Shop/Coins"],
     ["Items unlocked", "/Shop/Items unlocked"],

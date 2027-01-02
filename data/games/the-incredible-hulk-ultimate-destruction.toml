@@ -3,7 +3,8 @@ tab = "Status"
 accent = [70, 150, 60]
 kind = "Hulk: Ultimate Destruction save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "The smash points left to spend on moves."
+place = "The PlayStation 2 save."
 tiles = [
     ["Smash Points", "/Status/Smash Points/Value"],
 ]

@@ -3,7 +3,8 @@ tab = "Night"
 accent = [150, 100, 60]
 kind = "INI / config"
 markers = ["/freddy/level"]
-subtitle = '''freddy from %APPDATA%\MMFApplications. Night and stars.'''
+subtitle = "Night and stars."
+place = 'freddy from %APPDATA%\MMFApplications.'
 tiles = [
     ["Night", "/freddy/level"],
     ["First star", "/freddy/beatgame"],

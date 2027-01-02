@@ -3,7 +3,8 @@ tab = "Story"
 accent = [130, 90, 60]
 kind = "Dinner With an Owl save"
 markers = ["/Story/Day"]
-subtitle = '''save.<number> from the saves folder. The day, the restarts and what has happened today.'''
+subtitle = "The day, the restarts and what has happened today."
+place = "save.<number> from the saves folder."
 tiles = [
     ["Day", "/Story/Day"],
     ["Restarts", "/Story/Restarts"],

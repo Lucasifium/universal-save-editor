@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [140, 50, 40]
 kind = "Onimusha Blade Warriors save"
 markers = ["/Info/Slots in use"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The level, strength and soul points of every character, weapons and items."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Slot 1: characters"

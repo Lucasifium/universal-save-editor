@@ -3,6 +3,7 @@ tab = "Character"
 accent = [110, 80, 130]
 kind = "The Legacy: Realm of Terror save"
 markers = ["/Character"]
+subtitle = "Attributes, health and magic."
 
 [[sections]]
 title = "Character"

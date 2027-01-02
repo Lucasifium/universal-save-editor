@@ -3,7 +3,8 @@ tab = "Stickers"
 accent = [230, 140, 120]
 kind = ".NET BinaryFormatter (saveData+saveDataMain)"
 markers = ["/stickers", "/unlocks"]
-subtitle = '''main.sav in AppData\LocalLow\Witch Beam\Unpacking.'''
+subtitle = "The stickers you have earned."
+place = 'main.sav in AppData\LocalLow\Witch Beam\Unpacking.'
 
 [[sections]]
 title = "Stickers"

@@ -3,7 +3,8 @@ tab = "Ranch"
 accent = [80, 150, 90]
 kind = "Monster Rancher 2 save"
 markers = ["/Money", "/Breeder/Wins"]
-subtitle = "A PlayStation save, on a memory card or as a single file."
+subtitle = "Money, items, and the stats and fame of the monsters on your ranch and in the freezer."
+place = "A PlayStation save, on a memory card or as a single file."
 
 [[sections]]
 title = "Breeder"

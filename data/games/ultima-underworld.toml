@@ -3,6 +3,7 @@ tab = "Avatar"
 accent = [150, 60, 50]
 kind = "Ultima Underworld save"
 markers = ["/Avatar"]
+subtitle = "Attributes, skills, vitality, mana and skill points."
 
 [[sections]]
 title = "Avatar"

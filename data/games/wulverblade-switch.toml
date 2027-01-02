@@ -3,6 +3,7 @@ tab = "Progress"
 accent = [150, 60, 50]
 kind = "Wulverblade save"
 markers = []
+subtitle = "The completed levels, and the weapons, history, letters and research you have found."
 
 [[tables]]
 title = "Levels"

@@ -3,7 +3,8 @@ tab = "Kirby"
 accent = [220, 110, 160]
 kind = "Kirby 64 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage."
+subtitle = "You can change the crystal shards of every stage."
+place = "A Nintendo 64 save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

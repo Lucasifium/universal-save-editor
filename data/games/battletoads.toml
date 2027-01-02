@@ -2,7 +2,8 @@ name = "Battletoads"
 tab = "Levels"
 accent = [90, 160, 60]
 markers = ["/activeSlotIndex", "/slot1/unlockLocation/episodeIndex"]
-subtitle = '''gamesave from Steam\userdata\<your id>\1244950\remote. The difficulty of each slot and the best score, grade and time of every level.'''
+subtitle = "The difficulty of each slot and the best score, grade and time of every level."
+place = 'gamesave from Steam\userdata\<your id>\1244950\remote.'
 
 [[sections]]
 title = "Difficulty"

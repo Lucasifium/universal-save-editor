@@ -2,7 +2,8 @@ name = "Milki Delivery"
 tab = "Courier"
 accent = [100, 160, 230]
 markers = ["/PlayerSaveData/Money", "/PlayerSaveData/CowHappinessValue", "/ProgressSaveData"]
-subtitle = "RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry."
+subtitle = "Money, energy, the day, the cow's happiness and the items you carry."
+place = "RELEASE10_mainsavedata.json from the game's save folder."
 tiles = [["Money", "/PlayerSaveData/Money"]]
 
 [[sections]]

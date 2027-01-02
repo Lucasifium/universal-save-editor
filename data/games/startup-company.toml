@@ -2,7 +2,8 @@ name = "Startup Company"
 tab = "Company"
 accent = [60, 150, 210]
 markers = ["/balance", "/researchPoints", "/office/workstations", "/inventory"]
-subtitle = 'sg_<company>.json from Saved Games\Startup Company. Cash, experience, research points, your employees, and the components and modules in stock.'
+subtitle = "Cash, experience, research points, your employees, and the components and modules in stock."
+place = 'sg_<company>.json from Saved Games\Startup Company.'
 tiles = [
     ["Cash", "/balance"],
     ["Experience", "/xp"],

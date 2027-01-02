@@ -3,7 +3,8 @@ tab = "Statistics"
 accent = [200, 50, 40]
 kind = "XML"
 markers = ["/root/array/=?@id=WEAPONS", "/root/array/=?@id=STATS/node/=?@id=NEST_KILLS/@int"]
-subtitle = '''1.xml from AppData\Roaming\10tons\Crimsonland\profiles. Kills, shots, high scores and how often you played each mode. Quests and weapons are in the Tree.'''
+subtitle = "Kills, shots, high scores and how often you played each mode."
+place = '1.xml from AppData\Roaming\10tons\Crimsonland\profiles.'
 tiles = [
     ["Kills", "/root/array/=?@id=STATS/node/=?@id=KILLS/@int"],
     ["Quest high score", "/root/array/=?@id=STATS/node/=?@id=HIGHSCORE_QUESTS/@int"],

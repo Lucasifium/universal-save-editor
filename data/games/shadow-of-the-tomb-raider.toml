@@ -3,7 +3,9 @@ tab = "Lara"
 accent = [80, 150, 90]
 kind = "Shadow of the Tomb Raider save"
 markers = ["/Lara/Skill points"]
-subtitle = '''save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder. Experience, skill points, gold pieces, and the materials and ammo Lara carries. Turn Steam Cloud off for this game first.'''
+subtitle = "Experience, skill points, gold pieces, and the materials and ammo Lara carries."
+place = "save<n>.dat, lastcamp.dat or lastauto.dat from the game's Steam folder."
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Level", "/Lara/Level"],
     ["Skill points", "/Lara/Skill points"],

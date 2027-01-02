@@ -2,7 +2,8 @@ name = "Emergency 5"
 tab = "Mission"
 accent = [210, 110, 40]
 markers = ["/score", "/map", "/savetime", "/savedate", "/filename"]
-subtitle = '''A .json file from %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission.'''
+subtitle = "The score of the saved mission."
+place = 'A .json file from %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, also used by Emergency 2016, 2017 and 20.'
 tiles = [
     ["Score", "/score"],
 ]

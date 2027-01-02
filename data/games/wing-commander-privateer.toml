@@ -3,6 +3,7 @@ tab = "Player"
 accent = [190, 120, 50]
 kind = "Wing Commander: Privateer save"
 markers = ["/Reputation"]
+subtitle = "Credits and reputation."
 
 [[sections]]
 title = "Player"

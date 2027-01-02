@@ -3,7 +3,8 @@ tab = "Items"
 accent = [220, 150, 40]
 kind = "Scrap Mechanic world"
 markers = ["/World/Containers"]
-subtitle = '''World files (.db) from %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. How many of each item you carry and keep in chests. Tools are left alone.'''
+subtitle = "How many of each item you carry and keep in chests."
+place = 'World files (.db) from %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save.'
 tiles = [
     ["Players", "/World/Players"],
     ["Containers", "/World/Containers"],

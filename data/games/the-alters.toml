@@ -3,7 +3,8 @@ tab = "Base"
 accent = [220, 110, 70]
 kind = "The Alters save"
 markers = ["/Resources/Metals"]
-subtitle = '''*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop.'''
+subtitle = "Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop."
+place = '*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames.'
 tiles = [["Metals", "/Resources/Metals"], ["Organic matter", "/Resources/Organic matter"], ["Rapidium", "/Resources/Rapidium"]]
 
 [[lists]]

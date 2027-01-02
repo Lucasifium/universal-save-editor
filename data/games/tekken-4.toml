@@ -3,6 +3,7 @@ tab = "Unlocks"
 accent = [60, 90, 160]
 kind = "Tekken 4 save"
 markers = ["/Extras/Theater"]
+subtitle = "The unlocked characters and the theater."
 
 [[sections]]
 title = "Characters"

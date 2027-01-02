@@ -3,7 +3,8 @@ tab = "Player"
 accent = [70, 90, 120]
 kind = "Covert Ops: Nuclear Dawn save"
 markers = ["/Player/Health"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change health, and the items carried and in the item box."
+subtitle = "You can change health, and the items carried and in the item box."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Health", "/Player/Health"],
 ]

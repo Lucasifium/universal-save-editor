@@ -3,7 +3,8 @@ tab = "Night"
 accent = [120, 60, 70]
 kind = "INI / config"
 markers = ["/fn4/night"]
-subtitle = '''fn4 from %APPDATA%\MMFApplications. Night, and which nights are beaten.'''
+subtitle = "Night, and which nights are beaten."
+place = 'fn4 from %APPDATA%\MMFApplications.'
 tiles = [
     ["Night", "/fn4/night"],
     ["Night 5 beaten", "/fn4/beat5"],

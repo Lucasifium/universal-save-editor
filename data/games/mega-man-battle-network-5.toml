@@ -3,7 +3,8 @@ tab = "Status"
 accent = [60, 120, 220]
 kind = "Mega Man Battle Network 5 save"
 markers = []
-subtitle = "The .sav file of an emulator or flash cart."
+subtitle = "Zenny and Bug Frags, in Team ProtoMan and Team Colonel."
+place = "The .sav file of an emulator or flash cart."
 tiles = [
     ["Zenny", "/Status/Zenny/Value"],
     ["Bug Frags", "/Status/Bug Frags/Value"],

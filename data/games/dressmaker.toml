@@ -2,7 +2,8 @@ name = "Dressmaker"
 tab = "Shop"
 accent = [220, 130, 170]
 markers = ["/gold", "/unlockedPatterns", "/FILE_FORMAT"]
-subtitle = '''*.json from the game's save folder. Your gold.'''
+subtitle = "Your gold."
+place = "*.json from the game's save folder."
 tiles = [
     ["Gold", "/gold"],
 ]

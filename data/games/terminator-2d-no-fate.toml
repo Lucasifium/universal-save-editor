@@ -3,7 +3,8 @@ tab = "Story"
 accent = [190, 40, 40]
 kind = ".NET BinaryFormatter (StatsBlob)"
 markers = ["/storyContinues", "/bossRushModeUnlocked"]
-subtitle = '''Terminator_SaveStats.dat from %USERPROFILE%\AppData\LocalLow\Bitmap Bureau\Terminator 2D_ NO FATE. The modes you have opened, and the score and continues of your story run.'''
+subtitle = "The modes you have opened, and the score and continues of your story run."
+place = 'Terminator_SaveStats.dat from %USERPROFILE%\AppData\LocalLow\Bitmap Bureau\Terminator 2D_ NO FATE.'
 tiles = [
     ["Score", "/storyScore"],
     ["Continues", "/storyContinues"],

@@ -3,7 +3,8 @@ tab = "Lo Wang"
 accent = [170, 40, 40]
 kind = "Shadow Warrior (1997) save"
 markers = ["/Player/Armor"]
-subtitle = '''A GAME file from the game folder. Health, armor, ammo, weapons and items.'''
+subtitle = "Health, armor, ammo, weapons and items."
+place = "A GAME file from the game folder."
 tiles = [
     ["Name", "/Save/Name"],
     ["Map", "/Save/Level"],

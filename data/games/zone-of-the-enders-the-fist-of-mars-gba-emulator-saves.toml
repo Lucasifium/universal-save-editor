@@ -3,7 +3,8 @@ tab = "Save"
 accent = [190, 80, 50]
 kind = "Zone of the Enders: The Fist of Mars save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Money."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

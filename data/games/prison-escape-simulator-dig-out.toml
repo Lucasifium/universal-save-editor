@@ -2,6 +2,7 @@ name = "Prison Escape Simulator: Dig Out"
 tab = "Player"
 accent = [130, 130, 140]
 markers = ["/_gameDataList/=?DataKey=PLAYER_DATA", "/_gameDataList/=?DataKey=DIRT_MOUND_LEVEL"]
+subtitle = "Toilet paper and premium coins."
 tiles = [
     ["Toilet paper", "/_gameDataList/=?DataKey=PLAYER_DATA/Value/PlayerToiletPaperCurrency"],
     ["Premium coins", "/_gameDataList/=?DataKey=PLAYER_DATA/Value/PlayerPremiumCurrency"],

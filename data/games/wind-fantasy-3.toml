@@ -3,7 +3,8 @@ tab = "Party"
 accent = [90, 130, 180]
 kind = "Wind Fantasy 3 save file"
 markers = []
-subtitle = '''One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items.'''
+subtitle = "UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items."
+place = "One file of a save folder."
 tiles = [
     ["Money", "/Game/Money"],
 ]

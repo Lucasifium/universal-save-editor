@@ -3,7 +3,8 @@ tab = "Marine"
 accent = [140, 60, 40]
 kind = "Doom 3: BFG Edition save"
 markers = ["/Ammo/BFG cells"]
-subtitle = '''gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons.'''
+subtitle = "Armor, ammo and weapons."
+place = "gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission)."
 tiles = [
     ["Map", "/Save/Map"],
 ]

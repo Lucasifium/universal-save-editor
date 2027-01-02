@@ -3,7 +3,8 @@ tab = "Player"
 accent = [200, 160, 60]
 kind = "Command & Conquer: Renegade save"
 markers = ["/Player/Health"]
-subtitle = '''A .sav file from the Data\save folder in the game folder. Health, armor and ammo.'''
+subtitle = "Health, armor and ammo."
+place = 'A .sav file from the Data\save folder in the game folder.'
 tiles = [
     ["Health", "/Player/Health"],
     ["Armor", "/Player/Armor"],

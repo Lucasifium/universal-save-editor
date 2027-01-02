@@ -3,7 +3,8 @@ tab = "Cole"
 accent = [230, 150, 170]
 kind = "Atelier Rorona save"
 markers = ["/Resources/Cole"]
-subtitle = "A save taken off the console unlocked. The level follows the experience and is only shown."
+subtitle = "Cole, and each character's experience and stats."
+place = "A save taken off the console unlocked."
 
 [[sections]]
 title = "Resources"

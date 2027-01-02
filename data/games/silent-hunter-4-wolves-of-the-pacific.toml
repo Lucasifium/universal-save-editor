@@ -3,7 +3,9 @@ tab = "Career"
 accent = [60, 120, 140]
 kind = "INI / config"
 markers = ["/CareerTrack 1.CareerStatusLast/PlayerCurrentRenown", "/CareerTrack 1.CareerStatusLast/PlayerTonnageSunk"]
-subtitle = '''CareerTrack.upc from Documents\SH4\data\cfg\SaveGames\<number>. The captain's renown, rating, finished patrols and sunk tonnage. The game shows at most 99,999 renown.'''
+subtitle = "The captain's renown, rating, finished patrols and sunk tonnage."
+place = 'CareerTrack.upc from Documents\SH4\data\cfg\SaveGames\<number>.'
+note = "The game shows at most 99,999 renown."
 tiles = [
     ["Renown", "/CareerTrack 1.CareerStatusLast/PlayerCurrentRenown"],
     ["Tonnage sunk", "/CareerTrack 1.CareerStatusLast/PlayerTonnageSunk"],

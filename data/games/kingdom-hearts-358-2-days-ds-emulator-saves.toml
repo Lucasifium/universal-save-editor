@@ -3,7 +3,8 @@ tab = "Status"
 accent = [70, 80, 150]
 kind = "Kingdom Hearts 358/2 Days save"
 markers = ["/General/Munny"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Munny, heart points and the crown and Nobody symbols."
+place = "A Nintendo DS save from an emulator or a cartridge."
 tiles = [
     ["Munny", "/General/Munny"],
 ]

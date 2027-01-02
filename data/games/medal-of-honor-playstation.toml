@@ -3,7 +3,8 @@ tab = "Records"
 accent = [100, 100, 70]
 kind = "Medal of Honor save"
 markers = ["/Records/Shots fired", "/Unlocked/Medals"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records."
+subtitle = "You can change medals, secret codes and the shooting records."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Shots fired", "/Records/Shots fired"],
     ["Enemies killed", "/Records/Enemies killed"],

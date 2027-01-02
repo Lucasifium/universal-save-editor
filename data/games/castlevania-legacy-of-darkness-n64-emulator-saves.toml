@@ -3,7 +3,8 @@ tab = "Hunters"
 accent = [120, 40, 60]
 kind = "Castlevania: Legacy of Darkness save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Controller Pak file (.mpk, .srm or .n64). You can change health, gold, red jewels and healing items in every slot."
+subtitle = "You can change health, gold, red jewels and healing items in every slot."
+place = "A Controller Pak file (.mpk, .srm or .n64)."
 
 [[sections]]
 title = "Slot 1"

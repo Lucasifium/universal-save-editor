@@ -3,7 +3,8 @@ tab = "Garage"
 accent = [240, 130, 60]
 kind = "Unreal Engine save (PersistentPlayerDataSave)"
 markers = ["/PlayerProgress/PlayerCurrency"]
-subtitle = '''PlayerProgress from the game's save data. The money for bikes, parts and outfits.'''
+subtitle = "The money for bikes, parts and outfits."
+place = "PlayerProgress from the game's save data."
 tiles = [
     ["Money", "/PlayerProgress/PlayerCurrency"],
 ]

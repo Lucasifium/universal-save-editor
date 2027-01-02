@@ -3,7 +3,8 @@ tab = "Link"
 accent = [60, 130, 60]
 kind = "Ocarina of Time 3D save"
 markers = ["/General/Skulltula Tokens"]
-subtitle = "A decrypted save file (save00.bin to save05.bin)."
+subtitle = "Hearts, rupees, magic, equipment, ammo, songs, medallions, and dungeon items."
+place = "A decrypted save file (save00.bin to save05.bin)."
 tiles = [
     ["Rupees", "/General/Rupees"],
 ]

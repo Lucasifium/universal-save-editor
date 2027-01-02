@@ -3,7 +3,8 @@ tab = "Player"
 accent = [40, 90, 150]
 kind = "Deep Space Nine: The Fallen save"
 markers = ["/Save/Level"]
-subtitle = '''A .dsa file from the Save folder. Health, ammo and items.'''
+subtitle = "Health, ammo and items."
+place = "A .dsa file from the Save folder."
 tiles = [
     ["Health", "/Player/Health"],
 ]

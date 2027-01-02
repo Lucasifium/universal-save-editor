@@ -3,7 +3,8 @@ tab = "Mercenaries"
 accent = [150, 130, 70]
 kind = "Jagged Alliance save"
 markers = ["/Mercenaries"]
-subtitle = '''DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder. Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in.'''
+subtitle = "Money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in."
+place = "DAY.SAV, QUICK.SAV or <name>.SAV from the game's folder."
 tiles = [
     ["Money", "/Island/Money"],
     ["Day", "/Island/Day"],

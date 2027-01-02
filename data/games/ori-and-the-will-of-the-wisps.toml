@@ -3,7 +3,8 @@ tab = "Ori"
 accent = [90, 170, 230]
 kind = "Ori and the Will of the Wisps save"
 markers = ["/Ori/Spirit Light"]
-subtitle = '''saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps. Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards.'''
+subtitle = "Spirit Light, Gorlek Ore, Keystones, health, energy, difficulty, abilities and spirit shards."
+place = 'saveFile*.uberstate from %LOCALAPPDATA%\Ori and the Will of The Wisps.'
 tiles = [
     ["Spirit Light", "/Ori/Spirit Light"],
     ["Gorlek Ore", "/Ori/Gorlek Ore"],

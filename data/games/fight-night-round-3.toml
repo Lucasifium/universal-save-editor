@@ -3,7 +3,8 @@ tab = "Status"
 accent = [200, 150, 60]
 kind = "Fight Night Round 3 save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "The career's cash."
+place = "The PlayStation 2 save."
 tiles = [
     ["Cash", "/Status/Cash/Value"],
 ]

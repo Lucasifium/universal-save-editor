@@ -2,6 +2,7 @@ name = "All Hands on Deck"
 tab = "Player"
 accent = [220, 150, 60]
 markers = ["/coins", "/CollectedButtons", "/CompletedMiniatureCutsceneSeen"]
+subtitle = "Coins."
 tiles = [
     ["Coins", "/coins"],
 ]

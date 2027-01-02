@@ -3,7 +3,8 @@ tab = "Puzzles"
 accent = [80, 120, 110]
 kind = "Myst IV save"
 markers = ["/Puzzles"]
-subtitle = '''save\<date>.m4s in the game's folder. Solved puzzles, open doors and how far the story is.'''
+subtitle = "Solved puzzles, open doors and how far the story is."
+place = "save\\<date>.m4s in the game's folder."
 
 [[sections]]
 title = "Game"

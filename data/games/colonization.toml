@@ -3,7 +3,8 @@ tab = "Nation"
 accent = [160, 110, 60]
 kind = "Colonization save"
 markers = ["/Nation/Gold", "/King's army/Regulars"]
-subtitle = '''A COLONY00.SAV to COLONY09.SAV file from the game's folder. Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies.'''
+subtitle = "Gold, the tax rate, the king's army, boycotts, and the goods and buildings of your colonies."
+place = "A COLONY00.SAV to COLONY09.SAV file from the game's folder."
 plain = ["/Nation/Year"]
 tiles = [
     ["Gold", "/Nation/Gold"],

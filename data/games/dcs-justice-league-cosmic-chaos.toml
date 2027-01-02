@@ -2,7 +2,8 @@ name = "DC's Justice League: Cosmic Chaos"
 tab = "Heroes"
 accent = [70, 90, 200]
 markers = ["/game/inventoryChunk/currencies", "/game/inventoryChunk/comicBookPages", "/game/levelAndLocationChunk"]
-subtitle = "PlayerPrefs (.reg)."
+subtitle = "Coins, crafting resources, level and experience."
+place = "PlayerPrefs (.reg)."
 tiles = [
     ["Coins", "/game/inventoryChunk/currencies/coin"],
     ["Level", "/game/inventoryChunk/level"],

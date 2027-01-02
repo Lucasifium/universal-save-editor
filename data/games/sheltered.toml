@@ -3,7 +3,8 @@ tab = "Shelter"
 accent = [176, 138, 84]
 kind = "XML"
 markers = ["/root/SaveInfo/familyName", "/root/FoodManager/rations", "/root/WaterManager/storedWater"]
-subtitle = '''savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats.'''
+subtitle = "Food, water, oxygen and each family member's health and stats."
+place = "savedata_01.dat and the other save slots."
 tiles = [
     ["Days survived", "/root/SaveInfo/daysSurvived"],
 ]

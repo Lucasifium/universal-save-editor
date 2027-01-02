@@ -3,6 +3,7 @@ tab = "Pilot"
 accent = [70, 110, 150]
 kind = "Ace Combat Zero save"
 markers = ["/Pilot/Credits"]
+subtitle = "Money, aircraft and special weapons."
 
 [[sections]]
 title = "Pilot"

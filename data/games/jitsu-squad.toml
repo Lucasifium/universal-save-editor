@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [220, 110, 30]
 kind = "JSON"
 markers = ["/CHARACTERS", "/ARCADE_SAVE", "/UNLOCKED_ASSISTS/LOOT_ASSIST_ADAM"]
-subtitle = '''save.dat from %LOCALAPPDATA%\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character.'''
+subtitle = "Level, health and SP level, scrolls, lives and score of every character."
+place = 'save.dat from %LOCALAPPDATA%\Jitsu_Squad.'
 tiles = [
 ]
 

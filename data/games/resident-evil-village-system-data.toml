@@ -3,7 +3,9 @@ tab = "CP"
 accent = [140, 60, 90]
 kind = "RE Engine save"
 markers = ["/#e1d997cd/SystemSaveList/4/CP", "/#e1d997cd/SystemSaveList/2/CountOfGameClears"]
-subtitle = '''data00-1.bin in Steam\userdata\<account>\1196590\remote\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. Turn Steam Cloud off for this game first.'''
+subtitle = "The CP for the Extra Content shop and the number of clears, shared by every slot."
+place = 'data00-1.bin in Steam\userdata\<account>\1196590\remote\win64_save.'
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["CP", "/#e1d997cd/SystemSaveList/4/CP"],
     ["Times cleared", "/#e1d997cd/SystemSaveList/2/CountOfGameClears"],

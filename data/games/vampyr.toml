@@ -3,7 +3,9 @@ tab = "Character"
 accent = [150, 40, 45]
 kind = "Vampyr save"
 markers = ["/Player/Shillings"]
-subtitle = '''GameSave_Slot<n>.sav from %LOCALAPPDATA%\AVGame\Saved\SaveGames. The level goes up when you spend XP in the game. Items are listed once you have carried them.'''
+subtitle = "Money, experience, health, blood, deaths, serums, ammo, and materials."
+place = 'GameSave_Slot<n>.sav from %LOCALAPPDATA%\AVGame\Saved\SaveGames.'
+note = "The level goes up when you spend XP in the game. Items are listed once you have carried them."
 tiles = [
     ["Shillings", "/Player/Shillings"],
     ["XP to spend", "/Player/XP to spend"],

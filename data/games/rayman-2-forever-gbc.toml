@@ -3,7 +3,8 @@ tab = "Saves"
 accent = [120, 90, 200]
 kind = "Rayman 2 Forever save"
 markers = ["/Saves"]
-subtitle = "The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found."
+subtitle = "Lives and the level reached in each save slot, with the lums and cages found."
+place = "The .sav or .srm file of the game from the emulator's save folder."
 
 [[tables]]
 title = "Save slots"

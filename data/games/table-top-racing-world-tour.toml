@@ -2,7 +2,8 @@ name = "Table Top Racing: World Tour"
 tab = "Garage"
 accent = [60, 170, 120]
 markers = ["/coins", "/xplevel", "/ownedVehicles", "/ownedWheels"]
-subtitle = 'save0.dat from AppData\LocalLow\Playrise Digital\Table Top Racing World Tour\<id>. Coins, experience, level and the result of every event.'
+subtitle = "Coins, experience, level and the result of every event."
+place = 'save0.dat from AppData\LocalLow\Playrise Digital\Table Top Racing World Tour\<id>.'
 tiles = [
     ["Coins", "/coins"],
     ["Experience", "/experience"],

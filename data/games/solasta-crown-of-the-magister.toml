@@ -3,7 +3,9 @@ tab = "Party"
 accent = [170, 120, 60]
 kind = "Solasta save"
 markers = ["/Party/Gold", "/Heroes"]
-subtitle = '''<number>.sav, QuickSave or AutoSave from %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves. Ability scores are the ones before race, class and equipment bonuses, and go up to 20. A stack goes up to the most the game puts in one slot.'''
+subtitle = "Money, experience, HP, ability scores, ingredients, and items."
+place = '<number>.sav, QuickSave or AutoSave from %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves.'
+note = "Ability scores are the ones before race, class and equipment bonuses, and go up to 20."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Silver", "/Party/Silver"],

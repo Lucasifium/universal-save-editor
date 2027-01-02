@@ -3,6 +3,7 @@ tab = "Hiryu"
 accent = [150, 60, 190]
 kind = "Strider save"
 markers = ["/Hiryu"]
+subtitle = "Health, difficulty and Hiryu's moves."
 tiles = [["Health", "/Hiryu/Health"]]
 
 [[sections]]

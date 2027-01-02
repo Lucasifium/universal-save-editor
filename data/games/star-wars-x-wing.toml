@@ -3,6 +3,7 @@ tab = "Pilot"
 accent = [220, 60, 50]
 kind = "Star Wars: X-Wing pilot"
 markers = ["/Pilot/Rank"]
+subtitle = "Rank, medals, training levels and scores, and tour of duty missions."
 tiles = [["Rank", "/Pilot/Rank"]]
 
 [[sections]]

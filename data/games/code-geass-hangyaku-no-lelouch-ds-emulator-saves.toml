@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [150, 40, 60]
 kind = "Code Geass DS save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Each character's HP and experience."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[tables]]
 title = "Slot 1: characters"

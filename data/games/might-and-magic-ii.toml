@@ -3,7 +3,8 @@ tab = "Characters"
 accent = [130, 70, 60]
 kind = "Might and Magic II roster"
 markers = ["/Characters", "/Backpack"]
-subtitle = '''The ROSTER.DAT file from the game's folder. Level, attributes, gold, gems, food and items of every character who waits at an inn.'''
+subtitle = "Level, attributes, gold, gems, food and items of every character who waits at an inn."
+place = "The ROSTER.DAT file from the game's folder."
 tiles = [
 ]
 

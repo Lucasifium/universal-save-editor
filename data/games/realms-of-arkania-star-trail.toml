@@ -3,6 +3,7 @@ tab = "Party"
 accent = [90, 140, 90]
 kind = "Realms of Arkania: Star Trail save"
 markers = ["/Characters"]
+subtitle = "Each character's money, life points, attributes and skills."
 
 [[tables]]
 title = "Characters"

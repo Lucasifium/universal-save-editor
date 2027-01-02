@@ -3,7 +3,8 @@ tab = "Kirby"
 accent = [220, 110, 160]
 kind = "Kirby's Dream Buffet save"
 markers = []
-subtitle = "A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats."
+subtitle = "You can change reward points, costumes, colors and character treats."
+place = "A Switch save from an emulator or a dump (file)."
 
 [[sections]]
 title = "Rewards"

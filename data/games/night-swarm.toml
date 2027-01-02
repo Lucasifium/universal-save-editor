@@ -3,7 +3,8 @@ tab = "Castle"
 accent = [140, 50, 80]
 kind = ".NET BinaryFormatter (Dictionary)"
 markers = ["/PurpleEssence", "/EchoesOfGrandeur", "/completed_run_count"]
-subtitle = '''prefs.dat from AppData\LocalLow. Currencies and rune levels.'''
+subtitle = "Currencies and rune levels."
+place = 'prefs.dat from AppData\LocalLow.'
 tiles = [
     ["Purple essence", "/PurpleEssence"],
     ["Shadow silk", "/ShadowSilk"],

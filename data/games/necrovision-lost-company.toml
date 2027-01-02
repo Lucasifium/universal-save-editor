@@ -3,7 +3,8 @@ tab = "Player"
 accent = [130, 50, 60]
 kind = "NecroVision: Lost Company save"
 markers = ["/Player/Health"]
-subtitle = '''Save.dat from the numbered folder of a save. Health, armor and ammo.'''
+subtitle = "Health, armor and ammo."
+place = "Save.dat from the numbered folder of a save."
 tiles = [
     ["Health", "/Player/Health"],
     ["Armor", "/Player/Armor"],

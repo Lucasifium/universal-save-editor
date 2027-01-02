@@ -3,7 +3,8 @@ tab = "Units"
 accent = [70, 150, 90]
 kind = "Beyond Good & Evil (GameCube) save"
 markers = ["/Info/Slots in use"]
-subtitle = "A GameCube save (.gci). You can change units, what Jade carries and the parts of the hovercraft."
+subtitle = "You can change units, what Jade carries and the parts of the hovercraft."
+place = "A GameCube save (.gci)."
 
 [[sections]]
 title = "Slot 1"

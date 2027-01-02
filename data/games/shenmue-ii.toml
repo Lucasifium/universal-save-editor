@@ -3,6 +3,7 @@ tab = "Ryo"
 accent = [180, 60, 50]
 kind = "Shenmue II save"
 markers = ["/Ryo/Money"]
+subtitle = "Money, tokens, moves and capsule toys."
 tiles = [["Money", "/Ryo/Money"], ["Tokens", "/Ryo/Tokens"]]
 
 [[sections]]

@@ -3,6 +3,7 @@ tab = "Skaters"
 accent = [170, 60, 50]
 kind = "Tony Hawk's Pro Skater 2 (Dreamcast) career"
 markers = []
+subtitle = "Cash and skater stats."
 
 [[tables]]
 title = "Skaters"
