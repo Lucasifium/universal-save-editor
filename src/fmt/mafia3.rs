@@ -75,7 +75,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.ranged(&["Money", "Wallet"], wallet, Kind::U32, 0, OPEN);
     b.ranged(&["Money", "Stash"], stash, Kind::U32, 0, OPEN);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 #[cfg(test)]

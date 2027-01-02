@@ -3,7 +3,7 @@ tab = "Career"
 accent = [220, 60, 40]
 kind = "XML"
 markers = ["/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=DominationPoints/Value", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.PlayerStatistics"]
-subtitle = '''savepool.xml from Steam\userdata\<Steam id>\202310\local\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in. Close the game first.'''
+subtitle = '''savepool.xml from Steam\userdata\<Steam id>\202310\local\ridge racer unbounded. Domination points, score, and the districts of Shatter Bay you may race in.'''
 tiles = [
     ["Domination points", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=DominationPoints/Value"],
     ["Score", "/PropertyDatabase/PropertyTable/=?@path=SavedProperties.Save.Career/Property/=?@name=Score/Value"],

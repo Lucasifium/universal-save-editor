@@ -72,7 +72,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, at) in ARMOR {
         b.ranged(&["Armor", n], at, Kind::U32, 0, OPEN);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.")))
 }
 
 #[cfg(test)]

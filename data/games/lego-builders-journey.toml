@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [220, 170, 40]
 kind = ".NET BinaryFormatter (GamePrefsImpl+SaveData)"
 markers = ["/ints/visibleLevels", "/strings/currentLevel"]
-subtitle = "userdata/<account>/1544360/remote/0. Close the game first."
+subtitle = "userdata/<account>/1544360/remote/0."
 tiles = [
     ["Levels shown", "/ints/visibleLevels"],
 ]

@@ -43,6 +43,10 @@ impl App {
         theme::fit_window_margin(ctx);
         window_size::remember(ctx, &mut self.settings);
         self.refresh_changes();
+        crate::widgets::set_plain(match &self.doc {
+            Some(Doc { game: Some(crate::game_ui::Game::Simple(i)), content, .. }) => root(content).map_or_else(Vec::new, |r| crate::game_ui::simple::plain_numbers(*i, r)),
+            _ => vec![],
+        });
 
         // Files dropped on the window.
         if let Some(p) = ctx.input(|i| i.raw.dropped_files.iter().find_map(|f| f.path.clone())).filter(|_| !saving && !modal_shown(ctx)) {
@@ -146,7 +150,7 @@ impl App {
         }
         egui::TopBottomPanel::top("toolbar").show(ctx, |ui| self.toolbar(ui));
         self.tab_strip(ctx);
-        if self.doc.as_ref().is_some_and(|d| d.needs.is_none()) && !self.doc_note.is_empty() && !self.note_hidden() && !self.note_repeats_header(ctx) {
+        if self.doc.as_ref().is_some_and(|d| d.needs.is_none()) && !self.doc_note.is_empty() && !self.note_hidden() {
             // Room above and below its buttons, so they don't touch the lines around the strip.
             let frame = egui::Frame::side_top_panel(&ctx.style()).inner_margin(egui::Margin::symmetric(8.0, 4.0));
             egui::TopBottomPanel::top("doc_note").frame(frame).show(ctx, |ui| self.note_bar(ui));

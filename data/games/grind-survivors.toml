@@ -3,7 +3,7 @@ tab = "Profile"
 accent = [180, 90, 60]
 kind = "Unreal Engine save (GSSaveGame)"
 markers = ["/UserWallet/0/CurrencyTag/TagName", "/OwnedSkills"]
-subtitle = "The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first."
+subtitle = "The SaveGame.sav file from the SaveGames folder. Every currency you own."
 
 [[tables]]
 title = "Currencies"

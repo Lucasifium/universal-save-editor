@@ -3,7 +3,6 @@ tab = "Games"
 accent = [230, 170, 30]
 kind = "WarioWare, Inc. save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Stages"

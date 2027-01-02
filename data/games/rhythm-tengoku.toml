@@ -3,7 +3,6 @@ tab = "Games"
 accent = [240, 180, 40]
 kind = "Rhythm Tengoku save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Games"

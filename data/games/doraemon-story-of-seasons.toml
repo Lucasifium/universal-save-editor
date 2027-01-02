@@ -2,7 +2,7 @@ name = "Doraemon Story of Seasons (PS4)"
 tab = "Farm"
 accent = [40, 140, 210]
 markers = ["/mPlayer/mMoney", "/mPlayer/mStamina/mNow", "/mInventory/mSlots"]
-subtitle = '''Close the emulator first.'''
+plain = ["/mTime/mYear"]
 
 [[sections]]
 title = "General"

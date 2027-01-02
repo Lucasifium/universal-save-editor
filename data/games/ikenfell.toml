@@ -3,7 +3,7 @@ tab = "Party"
 accent = [120, 140, 230]
 kind = "INI / config"
 markers = ["/Inventory_money", "/Maritte_level", "/Party_members"]
-subtitle = '''save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.'''
+subtitle = '''save1, save2, save3 from the game's save folder. Money and the party's levels and experience.'''
 tiles = [
     ["Money", "/Inventory_money"],
 ]

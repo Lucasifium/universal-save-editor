@@ -683,7 +683,7 @@ impl App {
             .filter(|&i| i < self.model.rows.len())
             .map(|i| {
                 let r = &self.model.rows[i];
-                let shown = self.model.value(top, i).map(widgets::display_shown).unwrap_or_default();
+                let shown = self.model.value(top, i).map(|v| widgets::shown_at(&self.model.ptr(i), v)).unwrap_or_default();
                 let shown: String = shown.lines().next().unwrap_or("").chars().take(60).collect();
                 Hit { group: Group::Values, act: Act::Value(i), label: super::review::value_name(on_game, r.name()), sub: self.model.context(i), right: shown, enabled: true, tip: None }
             })
@@ -1097,7 +1097,7 @@ mod tests {
         let gold = hits.iter().position(|h| h.group == Group::Values && h.label.eq_ignore_ascii_case("gold")).expect("gold is found");
         // Only the value matches: it is the first row and Enter shows it.
         assert_eq!(gold, 0, "{hits:?}");
-        assert_eq!(hits[gold].right, "4321");
+        assert_eq!(hits[gold].right, "4,321");
         frame(&mut a, &ctx, vec![key(Key::Enter, Modifiers::NONE)]);
         assert!(a.palette.is_none());
         assert!(a.tab == Tab::Values && a.search.is_empty());

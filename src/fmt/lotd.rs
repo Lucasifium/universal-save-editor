@@ -233,7 +233,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in STAT_NAMES.iter().enumerate().take(numbers) {
         b.ranged(&["Statistics", name], STATS + 8 * i, Kind::U64, 0, OPEN);
     }
-    Ok(b.finish_with(KIND, Checksum::Custom(sign), Some(fill)).with_note(crate::i18n::tx("Close the game first. The save's signature is written again when you save. Decks are not edited.")))
+    Ok(b.finish_with(KIND, Checksum::Custom(sign), Some(fill)).with_note(crate::i18n::tx("The save's signature is written again when you save. Decks are not edited.")))
 }
 
 #[cfg(test)]

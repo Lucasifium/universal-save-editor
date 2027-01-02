@@ -3,7 +3,7 @@ tab = "Engineer"
 accent = [240, 110, 70]
 kind = "Unreal Engine save (HeroPersistentUser)"
 markers = ["/SaveSlots", "/bHasCompletedStory"]
-subtitle = '''CITW from the game's save data. Health, energy and core upgrades of every save slot. Close the game first.'''
+subtitle = '''CITW from the game's save data. Health, energy and core upgrades of every save slot.'''
 
 [[sections]]
 title = "Story"

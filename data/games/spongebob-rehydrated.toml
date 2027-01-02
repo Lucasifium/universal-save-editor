@@ -3,7 +3,7 @@ tab = "SpongeBob"
 accent = [250, 210, 60]
 kind = "Unreal Engine save (PINE_SaveGame)"
 markers = ["/PlayerStats/Spatulas", "/PlayerStats/MaxHealth", "/PlayerStats/Points"]
-subtitle = 'Slot1.sav (one file per slot) from AppData\Local\Pineapple\Saved\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open. Close the game first.'
+subtitle = 'Slot1.sav (one file per slot) from AppData\Local\Pineapple\Saved\SaveGames. Shiny objects, golden spatulas, socks, health and which worlds are open.'
 tiles = [
     ["Shiny objects", "/PlayerStats/Points"],
     ["Golden spatulas", "/PlayerStats/Spatulas"],

@@ -2,7 +2,7 @@ name = "Devil's Hunt"
 tab = "Desmond"
 accent = [200, 50, 40]
 markers = ["/Abilities/Data/souls", "/Abilities/Data/fury", "/Abilities/Data/schoolUnlocks"]
-subtitle = 'profile_1.sav (one file per profile) from AppData\Local\DevilsHuntUnreal\Saved\SaveGames. Souls and fury. Close the game first.'
+subtitle = 'profile_1.sav (one file per profile) from AppData\Local\DevilsHuntUnreal\Saved\SaveGames. Souls and fury.'
 tiles = [
     ["Souls", "/Abilities/Data/souls"],
     ["Fury", "/Abilities/Data/fury"],

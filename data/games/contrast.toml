@@ -3,7 +3,6 @@ tab = "Dawn"
 accent = [200, 170, 90]
 kind = "Contrast save"
 markers = ["/Luminaries/Held"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Luminaries"

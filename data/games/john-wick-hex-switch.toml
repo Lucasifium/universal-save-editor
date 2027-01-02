@@ -3,7 +3,7 @@ tab = "John"
 accent = [150, 80, 200]
 kind = ".NET BinaryFormatter (MetagameData)"
 markers = ["/Loadout/CurrentHealth", "/SpentCoins", "/CurrentNodeIndex"]
-subtitle = '''metagame.sav from the game's save data. Coins, health, focus and ammunition. Close the game first.'''
+subtitle = '''metagame.sav from the game's save data. Coins, health, focus and ammunition.'''
 tiles = [
     ["Coins", "/Coins"],
     ["Coins spent", "/SpentCoins"],

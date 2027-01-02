@@ -3,7 +3,7 @@ tab = "Hunter"
 accent = [130, 120, 60]
 kind = ".NET BinaryFormatter (PlayerStateSaveData)"
 markers = ["/Wallet/CurrentQuantity", "/Level/CurrentExp", "/Mastery"]
-subtitle = "PlayerState.dat. Close the game first."
+subtitle = "PlayerState.dat."
 tiles = [
     ["Money", "/Wallet/CurrentQuantity"],
     ["Level", "/Level/Current"],

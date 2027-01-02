@@ -3,7 +3,7 @@ tab = "Bruce"
 accent = [90, 110, 150]
 kind = "Batman: The Telltale Series save"
 markers = ["/Story/Values listed"]
-subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no. Close the game first.'''
+subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no.'''
 
 [[tables]]
 title = "Episode 2"

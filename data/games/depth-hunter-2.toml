@@ -3,7 +3,7 @@ tab = "Diver"
 accent = [40, 140, 200]
 kind = "Depth Hunter 2 profile"
 markers = ["/Coins", "/Gold coins"]
-subtitle = '''default (one file per slot) from Documents\DepthHunterDeepDive. Coins, gold coins and experience. Close the game first.'''
+subtitle = '''default (one file per slot) from Documents\DepthHunterDeepDive. Coins, gold coins and experience.'''
 tiles = [
     ["Coins", "/Coins"],
     ["Gold coins", "/Gold coins"],

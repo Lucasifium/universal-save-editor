@@ -3,7 +3,7 @@ tab = "Marine"
 accent = [140, 60, 40]
 kind = "Doom 3 save"
 markers = ["/Ammo/BFG cells"]
-subtitle = '''A .save file from the savegames folder. Armor, ammo and weapons. Close the game first.'''
+subtitle = '''A .save file from the savegames folder. Armor, ammo and weapons.'''
 tiles = [
     ["Map", "/Save/Map"],
 ]

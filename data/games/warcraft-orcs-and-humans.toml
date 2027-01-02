@@ -3,7 +3,6 @@ tab = "Resources"
 accent = [190, 140, 50]
 kind = "Warcraft save"
 markers = ["/Resources/Gold"]
-subtitle = '''Close the game first.'''
 tiles = [["Gold", "/Resources/Gold"], ["Lumber", "/Resources/Lumber"]]
 
 [[sections]]

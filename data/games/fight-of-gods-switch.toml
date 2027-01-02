@@ -3,7 +3,7 @@ tab = "Skins"
 accent = [200, 150, 60]
 kind = "Fight of Gods save"
 markers = []
-subtitle = "The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first."
+subtitle = "The file DictStr from the game's save folder. The skins of every fighter."
 tiles = [
 ]
 

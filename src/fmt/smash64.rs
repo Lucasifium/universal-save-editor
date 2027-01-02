@@ -38,7 +38,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let languages = [("English", 0), ("French", 1), ("German", 2)].map(|(n, v)| (n.to_string(), v));
         b.pick(&["Options", "Language"], 0x5e2, Kind::U8, &languages);
     }
-    Ok(b.finish(KIND, Checksum::Against(save)).with_note(crate::i18n::tx("Close the emulator first. Times are in 1/60 s (3600 is one minute).")))
+    Ok(b.finish(KIND, Checksum::Against(save)).with_note(crate::i18n::tx("Times are in 1/60 s (3600 is one minute).")))
 }
 
 fn fix(d: &mut Vec<u8>) {

@@ -266,7 +266,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.inside(d, put_back);
     let doc = b.finish(kind, Checksum::None);
-    Ok(if kind == KIND_GH3 { doc.with_note(crate::i18n::tx("Close the emulator first.")) } else { doc })
+    Ok(if kind == KIND_GH3 { doc } else { doc })
 }
 
 /// The songs of the store, and the one the game gives for finishing the career.

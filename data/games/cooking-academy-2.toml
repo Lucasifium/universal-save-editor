@@ -3,7 +3,7 @@ tab = "Recipes"
 accent = [214, 96, 60]
 kind = "XML"
 markers = ["/profiles/profile", "/**/state/@recipe-grade", "/**/state/@exam-grade"]
-subtitle = '''profiles.xml from C:\ProgramData\Fugazo\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.'''
+subtitle = '''profiles.xml from C:\ProgramData\Fugazo\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe.'''
 tiles = [
     ["Score", "/**/state/@score"],
 ]

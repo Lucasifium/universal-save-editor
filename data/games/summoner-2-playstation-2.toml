@@ -3,7 +3,6 @@ tab = "Party"
 accent = [120, 90, 170]
 kind = "Summoner 2 save"
 markers = ["/Party/Gold"]
-subtitle = "Close the emulator first."
 tiles = [
     ["Gold", "/Party/Gold"],
 ]

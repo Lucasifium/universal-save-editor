@@ -3,7 +3,6 @@ tab = "Party"
 accent = [70, 100, 190]
 kind = "Star Ocean: The Second Story save"
 markers = ["/General/Fol"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

@@ -3,7 +3,7 @@ tab = "Hope"
 accent = [180, 70, 80]
 kind = "République save"
 markers = ["/Currency", "/Hacker level"]
-subtitle = '''UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save. The money Hope can spend. Close the game first.'''
+subtitle = '''UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save. The money Hope can spend.'''
 tiles = [
     ["Currency", "/Currency"],
     ["Hacker level", "/Hacker level"],

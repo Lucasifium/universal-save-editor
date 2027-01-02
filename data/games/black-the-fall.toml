@@ -3,7 +3,6 @@ tab = "Progress"
 accent = [180, 50, 40]
 kind = "BSON"
 markers = ["/zoneID", "/sceneID", "/maxZoneID", "/maxSceneID"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Progress"

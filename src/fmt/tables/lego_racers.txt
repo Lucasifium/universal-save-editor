@@ -1,6 +1,5 @@
 !kind|LEGO Racers save
 !size|1600
-!game
 !is|0|4c52
 !is|3|8004
 !pagesum|0|1600|80

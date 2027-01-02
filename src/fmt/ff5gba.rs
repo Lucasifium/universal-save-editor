@@ -94,7 +94,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&[&slot, "Inventory", &key, "Quantity"], at + COUNTS + i, Kind::U8, 0, 99);
         }
     }
-    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first. Each slot's sum is rewritten on save.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Each slot's sum is rewritten on save.")))
 }
 
 #[cfg(test)]

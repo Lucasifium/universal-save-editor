@@ -3,7 +3,7 @@ tab = "Samson"
 accent = [186, 92, 60]
 kind = "Samson: A Tyndalston Story save"
 markers = ["/Samson/Money"]
-subtitle = '''SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only. Close the game first.'''
+subtitle = '''SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only.'''
 tiles = [
     ["Money", "/Samson/Money"],
     ["Debt", "/Samson/Debt"],

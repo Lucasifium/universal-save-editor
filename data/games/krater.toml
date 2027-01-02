@@ -3,7 +3,7 @@ tab = "Party"
 accent = [200, 110, 50]
 kind = "Krater save"
 markers = ["/Party/Money"]
-subtitle = '''The file dummy_backend. Money and the experience of every character. Close the game first.'''
+subtitle = '''The file dummy_backend. Money and the experience of every character.'''
 tiles = [
     ["Money", "/Party/Money"],
 ]

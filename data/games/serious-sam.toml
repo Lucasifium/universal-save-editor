@@ -3,7 +3,7 @@ tab = "Player"
 accent = [170, 60, 40]
 kind = "Serious Sam save"
 markers = ["/Save/Level"]
-subtitle = '''A .sav file from the SaveGame\Player0 folder. Health, armor, ammo and weapons. Close the game first.'''
+subtitle = '''A .sav file from the SaveGame\Player0 folder. Health, armor, ammo and weapons.'''
 tiles = [
     ["Map", "/Save/Level"],
     ["Health", "/Player/Health"],

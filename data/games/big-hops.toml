@@ -2,7 +2,7 @@ name = "Big Hops"
 tab = "Hop"
 accent = [90, 170, 90]
 markers = ["/itemStates/=?uniqueName=Player/propertyStates/=?type=PlayerCollection/fields"]
-subtitle = '''hopsave_slot0_v0.hop (one file per slot) from AppData\LocalLow\Luckshot Games\Big Hops. Coins, flowers, dark bits, health and trinkets. Close the game first.'''
+subtitle = '''hopsave_slot0_v0.hop (one file per slot) from AppData\LocalLow\Luckshot Games\Big Hops. Coins, flowers, dark bits, health and trinkets.'''
 tiles = [
     ["Coins", "/itemStates/=?uniqueName=Player/propertyStates/=?type=PlayerCollection/fields/=?name=coins/value"],
     ["Flowers", "/itemStates/=?uniqueName=Player/propertyStates/=?type=PlayerCollection/fields/=?name=flowers/value"],

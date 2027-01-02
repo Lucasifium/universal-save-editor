@@ -45,7 +45,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         super::dmcps2::fields(&mut b, &[&name], o);
         b.ranged(&[&name, "Play time (frames, 60 per second)"], o + 44, Kind::U32, 0, 4_000_000_000);
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Close the game first. Save slots that are empty are left out.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tr("Save slots that are empty are left out.")))
 }
 
 #[cfg(test)]

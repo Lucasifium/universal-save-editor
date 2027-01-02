@@ -80,7 +80,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut doc = b.finish(KIND, Checksum::Touched(total));
     doc.rule(std::sync::Arc::new(OneInUse));
-    Ok(doc.with_note(crate::i18n::tx("Close the game first. Play times are not shown.")))
+    Ok(doc.with_note(crate::i18n::tx("Play times are not shown.")))
 }
 
 /// A file whose slots are all new is one without a save (see `looks`).

@@ -3,7 +3,7 @@ tab = "Bounty hunter"
 accent = [230, 120, 170]
 kind = "Unreal Engine save (ORSaveGame)"
 markers = ["/SaveData/DictionaryRaw/Inventory.Descriptor.Item.Pesos"]
-subtitle = 'Close the game before you save here. The other items and the story flags are in the Tree.'
+subtitle = 'The other items and the story flags are in the Tree.'
 tiles = [
     ["Pesos", "/SaveData/DictionaryRaw/Inventory.Descriptor.Item.Pesos"],
     ["Warp Crystals", "/SaveData/DictionaryRaw/Inventory.Descriptor.Item.WarpCrystal"],

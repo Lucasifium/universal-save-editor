@@ -126,7 +126,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             b.count(&[tab(*id), name, &slot], n, worn.min(n), n.max(99), format!("{}:{id}", start + BAG));
         }
     }
-    Some(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(tx("Close the emulator first.")))
+    Some(b.finish_with(KIND, Checksum::None, Some(apply)))
 }
 
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {

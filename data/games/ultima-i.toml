@@ -3,7 +3,7 @@ tab = "Character"
 accent = [110, 90, 160]
 kind = "Ultima I save"
 markers = ["/Character/Coin", "/Gems/Red gem"]
-subtitle = '''A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells. Close the game first.'''
+subtitle = '''A PLAYER1.U1 to PLAYER4.U1 file from the game's folder. Hit points, coin, food, attributes, gems, weapons, armor and spells.'''
 tiles = [
     ["Coin", "/Character/Coin"],
     ["Food", "/Character/Food"],

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [130, 90, 60]
 kind = "Quake save"
 markers = ["/Player/Health"]
-subtitle = '''A .sav file from the id1 folder. Health, armor, ammo and weapons. Close the game first.'''
+subtitle = '''A .sav file from the id1 folder. Health, armor, ammo and weapons.'''
 tiles = [
     ["Health", "/Player/Health"],
     ["Armor", "/Player/Armor"],

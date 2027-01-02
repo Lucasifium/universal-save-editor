@@ -1,6 +1,5 @@
 !kind|Bladestorm: Nightmare save
 !size|420c8
-!game
 !is|404|00e00600ff00ff00
 !is|420c0|ffffffff00000000
 General>Money|430|u32|0..*

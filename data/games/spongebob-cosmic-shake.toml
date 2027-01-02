@@ -3,7 +3,7 @@ tab = "SpongeBob"
 accent = [120, 200, 240]
 kind = "Unreal Engine save (CS_SaveGame)"
 markers = ["/PersistentPlayerData/JellyBeans", "/PersistentPlayerData/Doubloons"]
-subtitle = 'Slot0.sav (one file per slot) from AppData\Local\CosmicShake\Saved\SaveGames\<id>. Jelly, gold doubloons and maximum health. Close the game first.'
+subtitle = 'Slot0.sav (one file per slot) from AppData\Local\CosmicShake\Saved\SaveGames\<id>. Jelly, gold doubloons and maximum health.'
 tiles = [
     ["Jelly", "/PersistentPlayerData/JellyBeans"],
     ["Gold doubloons", "/PersistentPlayerData/Doubloons"],

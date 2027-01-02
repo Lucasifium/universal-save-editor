@@ -3,7 +3,7 @@ tab = "Mementos"
 accent = [150, 120, 170]
 kind = "GRIS progress"
 markers = ["/Mementos"]
-subtitle = '''Persistent.gs from AppData\LocalLow\nomada studio\GRIS\<account>. The mementos found, and whether the story is finished. Close the game first.'''
+subtitle = '''Persistent.gs from AppData\LocalLow\nomada studio\GRIS\<account>. The mementos found, and whether the story is finished.'''
 tiles = []
 
 [[sections]]

@@ -2,7 +2,7 @@ name = "Sandustry"
 tab = "Factory"
 accent = [205, 160, 70]
 markers = ["/store/resources/gold", "/store/resources/fluxite", "/store/worldItems"]
-subtitle = '''A .save file from %APPDATA%\sandustry\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.'''
+subtitle = '''A .save file from %APPDATA%\sandustry\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too.'''
 tiles = [
     ["Gold", "/store/resources/gold"],
     ["Fluxite", "/store/resources/fluxite"],

@@ -3,7 +3,7 @@ tab = "Player"
 accent = [200, 150, 60]
 kind = ".NET BinaryFormatter (Hashtable)"
 markers = ["/^Keys=Money/Values", "/^Keys=GarageYes/Values"]
-subtitle = '''save.dat (one folder per slot) from AppData\LocalLow\Viking\My Garage. Money, your needs and the clock. Close the game first.'''
+subtitle = '''save.dat (one folder per slot) from AppData\LocalLow\Viking\My Garage. Money, your needs and the clock.'''
 tiles = [
     ["Money", "/^Keys=Money/Values"],
     ["Day", "/^Keys=day/Values"],

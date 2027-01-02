@@ -2,7 +2,7 @@ name = "Hungry Shark World (Switch)"
 tab = "Sharks"
 accent = [60, 140, 200]
 markers = ["/SharkProgress", "/PlayerProgress/HighestUnlockedTier", "/Bank"]
-subtitle = '''HSWSaveData from the game's save data. Coins earned, open maps and the level of every shark. Close the game first.'''
+subtitle = '''HSWSaveData from the game's save data. Coins earned, open maps and the level of every shark.'''
 tiles = [
     ["Coins earned", "/Bank/EarnedCoins"],
     ["Highest shark tier", "/PlayerProgress/HighestUnlockedTier"],

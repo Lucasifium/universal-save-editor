@@ -16,7 +16,6 @@ use std::borrow::Cow;
 use super::bytes::{le16, le32};
 use super::fields::Checksum;
 use super::layouts::{always, plain, Layout, Open};
-use crate::i18n::tx;
 
 pub const X_WING: &str = "Star Wars: X-Wing pilot";
 pub const MONSTER_BASH: &str = "Monster Bash save";
@@ -25,15 +24,13 @@ pub const FRONTIER: &str = "Frontier: Elite II save";
 pub const TYRIAN: &str = "Tyrian saves";
 pub const STONEKEEP: &str = "Stonekeep save";
 
-pub(super) const CLOSE: &str = tx("Close the game first.");
-
 pub const LAYOUTS: &[Layout] = &[
-    Layout { kind: X_WING, text: include_str!("layouts/x_wing.txt"), open: x_wing_open, put: None, used: always, checksum: Checksum::None, note: CLOSE },
-    Layout { kind: MONSTER_BASH, text: include_str!("layouts/monster_bash.txt"), open: bash_open, put: None, used: always, checksum: Checksum::Custom(bash_fix), note: CLOSE },
-    Layout { kind: WARCRAFT, text: include_str!("layouts/warcraft.txt"), open: warcraft_open, put: None, used: always, checksum: Checksum::None, note: CLOSE },
-    Layout { kind: FRONTIER, text: include_str!("layouts/frontier.txt"), open: frontier_open, put: Some(frontier_put), used: always, checksum: Checksum::None, note: CLOSE },
-    Layout { kind: TYRIAN, text: include_str!("layouts/tyrian.txt"), open: tyrian_open, put: Some(tyrian_put), used: |s| le16(s, 2) != 0, checksum: Checksum::None, note: CLOSE },
-    Layout { kind: STONEKEEP, text: include_str!("layouts/stonekeep.txt"), open: stonekeep_open, put: None, used: always, checksum: Checksum::None, note: CLOSE },
+    Layout { kind: X_WING, text: include_str!("layouts/x_wing.txt"), open: x_wing_open, put: None, used: always, checksum: Checksum::None, note: "" },
+    Layout { kind: MONSTER_BASH, text: include_str!("layouts/monster_bash.txt"), open: bash_open, put: None, used: always, checksum: Checksum::Custom(bash_fix), note: "" },
+    Layout { kind: WARCRAFT, text: include_str!("layouts/warcraft.txt"), open: warcraft_open, put: None, used: always, checksum: Checksum::None, note: "" },
+    Layout { kind: FRONTIER, text: include_str!("layouts/frontier.txt"), open: frontier_open, put: Some(frontier_put), used: always, checksum: Checksum::None, note: "" },
+    Layout { kind: TYRIAN, text: include_str!("layouts/tyrian.txt"), open: tyrian_open, put: Some(tyrian_put), used: |s| le16(s, 2) != 0, checksum: Checksum::None, note: "" },
+    Layout { kind: STONEKEEP, text: include_str!("layouts/stonekeep.txt"), open: stonekeep_open, put: None, used: always, checksum: Checksum::None, note: "" },
 ];
 
 /// A pilot file has no mark of its own, so every value with few choices is checked.

@@ -3,7 +3,6 @@ tab = "Yoshi"
 accent = [80, 170, 70]
 kind = "Super Mario Advance 3 save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Slot 1"

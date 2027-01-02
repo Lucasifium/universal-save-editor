@@ -3,7 +3,7 @@ tab = "Players"
 accent = [70, 130, 180]
 kind = "Age of Mythology save"
 markers = ["/Players"]
-subtitle = '''<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.'''
+subtitle = '''<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit.'''
 tiles = []
 
 [[tables]]

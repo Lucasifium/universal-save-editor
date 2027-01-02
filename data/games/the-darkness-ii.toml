@@ -3,7 +3,7 @@ tab = "Jackie"
 accent = [150, 45, 60]
 kind = "The Darkness II save"
 markers = ["/Jackie/Essence to spend"]
-subtitle = '''CONTINUE.SAV from %APPDATA%\DarknessII\<Steam id>. The essence you can spend at a talent shrine. Close the game first.'''
+subtitle = '''CONTINUE.SAV from %APPDATA%\DarknessII\<Steam id>. The essence you can spend at a talent shrine.'''
 tiles = [
     ["Essence to spend", "/Jackie/Essence to spend"],
     ["Talents bought", "/Jackie/Talents bought"],

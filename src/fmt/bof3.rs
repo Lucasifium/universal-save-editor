@@ -106,7 +106,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&[page, &slot, "Quantity"], at + COUNTS + i, Kind::U8, 0, 99);
         }
     }
-    let mut doc = b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first."));
+    let mut doc = b.finish(KIND, Checksum::Custom(fix));
     doc.rule(std::sync::Arc::new(Worn(worn_adds)));
     Ok(doc)
 }

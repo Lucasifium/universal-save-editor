@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [170, 120, 60]
 kind = "3 Skulls of the Toltecs save"
 markers = ["/Inventory/Dynamite"]
-subtitle = 'Save<NNNN>Auto.sg1. Every item Fenimore can carry. Close the game first.'
+subtitle = 'Save<NNNN>Auto.sg1. Every item Fenimore can carry.'
 
 [[tables]]
 title = "Items"

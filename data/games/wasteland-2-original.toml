@@ -3,7 +3,7 @@ tab = "Rangers"
 accent = [196, 120, 48]
 kind = "XML"
 markers = ["/UserData/data/pcs/PcData", "/UserData/data/whichScene", "/UserData/data/trueNorth"]
-subtitle = "<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry. Close the game first."
+subtitle = "<save name>.xml in a folder under Documents\\My Games\\Wasteland2\\Save Games, from the release before the Director's Cut. Your rangers' levels, points, attributes, skills and the items they carry."
 
 [[tables]]
 title = "Rangers"

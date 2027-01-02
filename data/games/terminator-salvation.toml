@@ -3,7 +3,7 @@ tab = "Checkpoints"
 accent = [190, 70, 50]
 kind = "Terminator Salvation save"
 markers = ["/Progress/Checkpoints with weapons"]
-subtitle = '''A .sav file from the saves folder. Ammo. Close the game first.'''
+subtitle = '''A .sav file from the saves folder. Ammo.'''
 tiles = [
     ["Difficulty", "/Progress/Difficulty"],
     ["Checkpoints with weapons", "/Progress/Checkpoints with weapons"],

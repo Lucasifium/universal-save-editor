@@ -3,7 +3,7 @@ tab = "Story"
 accent = [210, 150, 90]
 kind = "Behind the Frame save"
 markers = ["/Story/Chapters finished"]
-subtitle = '''saveData.txt. The colors found and the chapters finished. Close the game first.'''
+subtitle = '''saveData.txt. The colors found and the chapters finished.'''
 tiles = [
     ["Chapter", "/Story/Chapter"],
     ["Step", "/Story/Step"],

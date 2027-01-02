@@ -223,11 +223,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let note = if switch(d) {
-        crate::i18n::tx("Close the emulator first.")
+        ""
     } else if two {
-        crate::i18n::tx("Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.")
+        crate::i18n::tx("Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.")
     } else {
-        crate::i18n::tx("Close the emulator first. Only a decrypted GameData.bin works. Ticking a Power Star also marks its mission as played, and the file's check is made again.")
+        crate::i18n::tx("Only a decrypted GameData.bin works. Ticking a Power Star also marks its mission as played, and the file's check is made again.")
     };
     let kind = match (two, switch(d)) {
         (false, false) => KIND,

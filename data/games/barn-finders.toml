@@ -3,7 +3,7 @@ tab = "Workshop"
 accent = [190, 120, 50]
 kind = "Unreal Engine save (BF_PlayerSaveGame_C)"
 markers = ["/Money", "/Resources_Metal", "/Resources_Scraps"]
-subtitle = '''Player0.sav from %LOCALAPPDATA%\BarnFinders\Saved\SaveGames. Money, metal, wood and scraps. Close the game first.'''
+subtitle = '''Player0.sav from %LOCALAPPDATA%\BarnFinders\Saved\SaveGames. Money, metal, wood and scraps.'''
 tiles = [
     ["Money", "/Money"],
     ["Metal", "/Resources_Metal"],

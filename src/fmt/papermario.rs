@@ -117,7 +117,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             .flat_map(|(file, _)| [("Stats/HP", "Stats/Max HP"), ("Stats/FP", "Stats/Max FP"), ("General/Star Energy", "General/Max Star Energy")].map(|(v, most)| (format!("/File {}/{v}", file + 1), format!("/File {}/{most}", file + 1))))
             .collect(),
     )));
-    Ok(doc.with_note(crate::i18n::tr("Close the emulator first. The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.")))
+    Ok(doc.with_note(crate::i18n::tr("The newest save of each file is the one shown. Max HP and Max FP include the HP Plus and FP Plus badges worn; the base values are worked out from them on save. Both sums of each edited save are made again.")))
 }
 
 fn equipped(d: &[u8], b: usize, id: u16) -> u8 {

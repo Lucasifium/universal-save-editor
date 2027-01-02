@@ -32,7 +32,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Only the second game has outfits in two pieces.
     let new = memchr::memmem::find(d, b"\x0EAdventure_Head").is_some();
     let kind = if new { "New Super Lucky's Tale save" } else { "Super Lucky's Tale save" };
-    Ok(b.finish(kind, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(kind, Checksum::None))
 }
 
 #[cfg(test)]

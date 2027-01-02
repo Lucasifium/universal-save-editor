@@ -54,7 +54,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.ranged(&["General", "Gorgon Eyes"], g.eyes, Kind::U8, 0, 18);
     b.ranged(&["General", "Phoenix Feathers"], g.eyes + 1, Kind::U8, 0, 18);
-    Ok(b.finish(g.kind, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(g.kind, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

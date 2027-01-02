@@ -3,7 +3,7 @@ tab = "Player"
 accent = [176, 120, 56]
 kind = "Call of Duty: Advanced Warfare save"
 markers = ["/Player/Health"]
-subtitle = '''savegame.svg, from players2 in the game's folder. Health and difficulty. Close the game first.'''
+subtitle = '''savegame.svg, from players2 in the game's folder. Health and difficulty.'''
 tiles = [
     ["Health", "/Player/Health"],
     ["Max health", "/Player/Max health"],

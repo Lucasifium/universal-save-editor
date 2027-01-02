@@ -3,7 +3,6 @@ tab = "Items"
 accent = [150, 50, 170]
 kind = "CyberMage save"
 markers = ["/Items"]
-subtitle = '''Close the game first.'''
 
 [[lists]]
 title = "Items"

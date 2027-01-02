@@ -3,7 +3,7 @@ tab = "Player"
 accent = [190, 60, 40]
 kind = "WRATH: Aeon of Ruin save"
 markers = ["/Player/Health"]
-subtitle = '''<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon. Close the game first.'''
+subtitle = '''<map>.sav from <Steam>\steamapps\common\WRATH\kp1\data\profiles. Health, armor and the ammunition of every weapon.'''
 tiles = [["Health", "/Player/Health"]]
 
 [[sections]]

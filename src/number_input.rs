@@ -45,17 +45,30 @@ pub fn group_separator() -> char {
     locale().group
 }
 
-/// Whole numbers from this size up are shown grouped; smaller ones (a year, a level) stay plain.
-const GROUP_FROM: u64 = 10_000;
+/// Whole numbers from this size up are shown grouped. A year or a world's seed has no groups at
+/// any size: see [`plain`].
+const GROUP_FROM: u64 = 1_000;
+
+thread_local! {
+    static PLAIN: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+}
+
+/// Runs `f` with numbers shown without groups where `on` says so (a year, a seed).
+pub fn plain<R>(on: bool, f: impl FnOnce() -> R) -> R {
+    let before = PLAIN.replace(on || PLAIN.get());
+    let r = f();
+    PLAIN.set(before);
+    r
+}
 
 /// `plain` (the text of a whole number, such as "-3520485254") with its digits in groups of
-/// three. Anything that isn't a plain whole number, or is under 10,000, comes back as it is.
+/// three. Anything that isn't a plain whole number, or is under 1,000, comes back as it is.
 pub fn group_digits(plain: &str, sep: char) -> String {
     let (sign, digits) = match plain.strip_prefix('-') {
         Some(d) => ("-", d),
         None => ("", plain),
     };
-    if digits.is_empty() || !digits.bytes().all(|b| b.is_ascii_digit()) || digits.parse::<u64>().is_ok_and(|n| n < GROUP_FROM) {
+    if PLAIN.get() || digits.is_empty() || !digits.bytes().all(|b| b.is_ascii_digit()) || digits.parse::<u64>().is_ok_and(|n| n < GROUP_FROM) {
         return plain.to_string();
     }
     let mut out = String::with_capacity(plain.len() + digits.len() / 3 * 2);
@@ -67,27 +80,6 @@ pub fn group_digits(plain: &str, sep: char) -> String {
         out.push(c);
     }
     out
-}
-
-/// Two numbers shown side by side, written alike: when one has its digits grouped, the other
-/// one does too.
-pub fn alike(old: String, new: String) -> (String, String) {
-    let sep = group_separator();
-    let group = |s: &str, other: &str| {
-        let digits = s.strip_prefix('-').unwrap_or(s);
-        if !other.contains(sep) || digits.len() < 4 || !digits.bytes().all(|b| b.is_ascii_digit()) {
-            return s.to_string();
-        }
-        let mut out = s[..s.len() - digits.len()].to_string();
-        for (i, c) in digits.chars().enumerate() {
-            if i > 0 && (digits.len() - i) % 3 == 0 {
-                out.push(sep);
-            }
-            out.push(c);
-        }
-        out
-    };
-    (group(&old, &new), group(&new, &old))
 }
 
 /// A number's text for typing into, in `loc`'s style: plain digits, and the language's decimal
@@ -608,9 +600,12 @@ mod tests {
         assert_eq!(group_digits("3520485254", ','), "3,520,485,254");
         assert_eq!(group_digits("-1234567", '.'), "-1.234.567");
         assert_eq!(group_digits("100000", '\u{00A0}'), "100\u{00A0}000");
-        assert_eq!(group_digits("2024", ','), "2024", "small numbers stay plain");
-        assert_eq!(group_digits("-9999", ','), "-9999");
-        assert_eq!(group_digits("10000", ','), "10,000");
+        assert_eq!(group_digits("999", ','), "999", "small numbers stay plain");
+        assert_eq!(group_digits("-1000", ','), "-1,000");
+        assert_eq!(group_digits("2024", ','), "2,024");
+        assert_eq!(plain(true, || group_digits("2024", ',')), "2024", "a year has no groups");
+        assert_eq!(plain(true, || plain(false, || group_digits("1234567", ','))), "1234567");
+        assert_eq!(group_digits("10000", ','), "10,000", "plain numbers end with what was drawn so");
         assert_eq!(group_digits("1.5", ','), "1.5");
         assert_eq!(group_digits("18446744073709551615", ','), "18,446,744,073,709,551,615");
         // Grouped text reads back as the same number in its own language.
@@ -648,15 +643,5 @@ mod tests {
         assert!(!b(0, 999_999));
         assert!(!b(0, 1), "an on/off field");
         assert!(!b(0, 15), "too small to be anything but a real limit");
-    }
-
-    #[test]
-    fn old_and_new_numbers_are_written_alike() {
-        crate::i18n::set(Some("en"));
-        let both = |a: &str, b: &str| alike(a.into(), b.into());
-        assert_eq!(both("1234", "99,999"), ("1,234".into(), "99,999".into()));
-        assert_eq!(both("99,999", "-1500"), ("99,999".into(), "-1,500".into()));
-        assert_eq!(both("1234", "2000"), ("1234".into(), "2000".into()));
-        assert_eq!(both("Ann", "99,999"), ("Ann".into(), "99,999".into()));
     }
 }

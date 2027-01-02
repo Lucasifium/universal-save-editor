@@ -3,7 +3,7 @@ tab = "Survivor"
 accent = [90, 110, 150]
 kind = "XML"
 markers = ["/root/character_specs/record/@free_skill_points", "/root/character/record/@max_food"]
-subtitle = "Db.xml from the Daedalic Entertainment GmbH\\Skyhill\\Savegames folder. Health, food, level and skill points. Close the game first."
+subtitle = "Db.xml from the Daedalic Entertainment GmbH\\Skyhill\\Savegames folder. Health, food, level and skill points."
 tiles = [
     ["Health", "/root/character/record/@health"],
     ["Level", "/root/character_specs/record/@level_num"],

@@ -258,7 +258,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&["Weapons", &row, "Kept in"], crate::i18n::tx(kept));
         }
     }
-    Ok(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(crate::i18n::tx("Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(crate::i18n::tx("This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.")))
 }
 
 #[cfg(test)]

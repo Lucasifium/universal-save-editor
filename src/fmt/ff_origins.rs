@@ -11,7 +11,6 @@
 
 use super::fields::{Builder, Checksum, Choices, Kind};
 use super::ps1::{is_save, title};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND_1: &str = "Final Fantasy (PlayStation) save";
@@ -189,7 +188,7 @@ pub fn parse_1(d: &[u8]) -> Result<TreeDoc, String> {
         let v = check_1(d);
         d[CHECK_1.end..CHECK_1.end + 4].copy_from_slice(&v);
     };
-    Ok(b.finish(KIND_1, Checksum::Custom(fix)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND_1, Checksum::Custom(fix)))
 }
 
 /// The record of the character the load screen shows: the first with that name and those MP.
@@ -253,7 +252,7 @@ pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..64 {
         b.pick_from(&["Items", &format!("Item slot {}", i + 1), "Item"], BAG_2 + i, Kind::U8, &items);
     }
-    Ok(b.finish(KIND_2, Checksum::Custom(fix_2)).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND_2, Checksum::Custom(fix_2)))
 }
 
 fn fix_2(d: &mut Vec<u8>) {

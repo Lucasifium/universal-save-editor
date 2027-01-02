@@ -3,7 +3,6 @@ tab = "Game"
 accent = [60, 110, 190]
 kind = "Kiloblaster save"
 markers = ["/Game/Score"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Game"

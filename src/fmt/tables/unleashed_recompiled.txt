@@ -1,7 +1,6 @@
 !kind|Unleashed Recompiled save
 !size|a950
 !big
-!game
 !is|0|3f80000000000002
 !le|8f3c|u32|999999
 General>Rings|8f3c|u32|0..999999

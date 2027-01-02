@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [170, 60, 50]
 kind = "Skulls of the Shogun campaign"
 markers = ["/General/Experience"]
-subtitle = '''campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.'''
+subtitle = '''campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign.'''
 tiles = [
     ["Experience", "/General/Experience"],
 ]

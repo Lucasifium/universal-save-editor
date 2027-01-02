@@ -3,7 +3,7 @@ tab = "Driver"
 accent = [90, 170, 150]
 kind = "Pacific Drive save"
 markers = ["/Energy/Stable"]
-subtitle = '''odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools. Close the game first.'''
+subtitle = '''odsave1.sav from %LOCALAPPDATA%\PenDriverPro\Saved\SaveGames. Stable, unstable and corrupted anchor energy, health, fuel, the health and wear of every car part, and the durability of tools.'''
 tiles = [["Stable energy", "/Energy/Stable"], ["Fuel", "/Condition/Fuel"]]
 
 [[sections]]

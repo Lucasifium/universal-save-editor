@@ -112,7 +112,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             row("Max MP", 0x16, Kind::U16, 0, 999);
         }
     }
-    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first. Each slot's sum is rewritten on save.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Each slot's sum is rewritten on save.")))
 }
 
 #[cfg(test)]

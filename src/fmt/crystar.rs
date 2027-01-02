@@ -5,7 +5,6 @@
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind, OPEN};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "CRYSTAR save";
@@ -62,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Food", name], count, Kind::U32, 0, most(count, *limit));
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

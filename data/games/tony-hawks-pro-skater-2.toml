@@ -3,7 +3,7 @@ tab = "Skaters"
 accent = [40, 110, 180]
 kind = "Tony Hawk's Pro Skater 2 career"
 markers = ["/Skaters/Tony Hawk/Cash"]
-subtitle = '''A THPS2 CAREER .SAV file from the game folder. Cash and skater stats. Close the game first.'''
+subtitle = '''A THPS2 CAREER .SAV file from the game folder. Cash and skater stats.'''
 
 [[tables]]
 title = "Skaters"

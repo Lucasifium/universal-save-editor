@@ -3,7 +3,7 @@ tab = "Ninja"
 accent = [240, 140, 30]
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/CustomizeInfo/m_playerBaseData/m_playerRank", "/CustomizeInfo/m_mapScrolls/ID_Scroll_S"]
-subtitle = '''Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.'''
+subtitle = '''Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points.'''
 
 [[sections]]
 title = "Scrolls"

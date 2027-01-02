@@ -98,7 +98,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             put("Kills", 156, 0, 9999);
         }
     }
-    Ok(b.finish("Way of the Samurai 4 save", Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish("Way of the Samurai 4 save", Checksum::None))
 }
 
 #[cfg(test)]

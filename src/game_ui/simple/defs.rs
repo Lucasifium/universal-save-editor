@@ -21,7 +21,13 @@ pub struct Def {
     #[serde(default)]
     pub kind: Option<String>,
     pub markers: Vec<String>,
+    /// What the file is and what the screen edits; absent where the game's name says enough.
+    #[serde(default)]
     pub subtitle: String,
+    /// Pointers of years, seeds and other numbers shown without digit groups (1942, not 1,942).
+    /// A `*` step stands for any key.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub plain: Vec<String>,
     /// `[caption, pointer]` pairs.
     #[serde(default)]
     pub tiles: Vec<[String; 2]>,
@@ -144,11 +150,15 @@ impl Def {
 
     fn check(&self) -> Result<(), String> {
         let bad = |what: &str| Err(format!("{}: {what}", self.name));
-        if self.name.is_empty() || self.tab.is_empty() || self.subtitle.is_empty() {
-            return bad("name, tab and subtitle are required");
+        if self.name.is_empty() || self.tab.is_empty() {
+            return bad("name and tab are required");
         }
-        if self.markers.iter().any(|m| !m.starts_with('/')) {
-            return bad("markers must be pointers starting with /");
+        if self.markers.iter().chain(&self.plain).any(|m| !m.starts_with('/')) {
+            return bad("markers and plain must be pointers starting with /");
+        }
+        // The dialog before a save says it once, for every game.
+        if ["Close the game first.", "Close the emulator first."].iter().any(|s| self.subtitle.contains(s)) {
+            return bad("the subtitle need not say to close the game: the save dialog does");
         }
         let pointers = self.tiles.iter().map(|t| &t[1]).chain(self.sections.iter().flat_map(|s| s.rows.iter().map(|r| &r[1])));
         if pointers.into_iter().any(|p| !p.starts_with('/')) {
@@ -187,6 +197,7 @@ impl Def {
         let name = leak(&self.name);
         let picks = |g: &PicksDef| super::picks::Picks { at: g.at.clone(), ids: g.names.iter().map(|n| n[0].clone()).collect(), names: Arc::new(g.names.iter().map(|n| n[1].clone()).collect()) };
         super::picks::register(name, self.picks.iter().map(picks).collect());
+        super::plain::register(name, leak_strs(&self.plain));
         Spec {
             name,
             tab: leak(&self.tab),
@@ -243,6 +254,7 @@ impl Def {
             kind: s.kind.map(str::to_string),
             markers: strs(s.markers),
             subtitle: s.subtitle.into(),
+            plain: vec![],
             tiles: pairs(s.tiles),
             sections: s.sections.iter().map(|x| SectionDef { title: x.title.into(), rows: pairs(x.rows) }).collect(),
             lists: s

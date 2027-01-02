@@ -2,7 +2,7 @@ name = "Phantom Fury"
 tab = "Player"
 accent = [200, 100, 40]
 markers = ["/Player/CurrencyData/NaniteCore", "/Player/CurrencyData/PhoenixDriver", "/Player/CharacterStats/CurrentHealth"]
-subtitle = "The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first."
+subtitle = "The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo."
 tiles = [
     ["Health", "/Player/CharacterStats/CurrentHealth"],
     ["Nanite cores", "/Player/CurrencyData/NaniteCore"],

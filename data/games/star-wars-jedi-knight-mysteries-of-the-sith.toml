@@ -3,7 +3,7 @@ tab = "Mara"
 accent = [150, 70, 150]
 kind = "Mysteries of the Sith save"
 markers = ["/Supplies/Shields"]
-subtitle = '''A .jks file from the folder of a player. Shields, ammo, weapons and Force powers. Close the game first.'''
+subtitle = '''A .jks file from the folder of a player. Shields, ammo, weapons and Force powers.'''
 tiles = [
     ["Shields", "/Supplies/Shields"],
     ["Force mana", "/Supplies/Force mana"],

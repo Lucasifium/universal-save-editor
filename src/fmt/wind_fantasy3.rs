@@ -237,7 +237,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(tx("This file of the save holds no money, people or items. Open UnfixedData_Game, UnfixedData_TeamOur or UnfixedData_WarehouseTool.").into());
     }
     let backend = Lines { head: d[..HEAD].to_vec(), text: Arc::new(text), places: s.places };
-    Ok(TreeDoc::new(s.view.into(), s.editable, KIND, Box::new(backend)).with_note(tx("Close the game first.")))
+    Ok(TreeDoc::new(s.view.into(), s.editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

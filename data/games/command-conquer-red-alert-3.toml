@@ -3,7 +3,7 @@ tab = "Sides"
 accent = [190, 60, 50]
 kind = "Command & Conquer: Red Alert 3 save"
 markers = ["/Sides/You/Credits"]
-subtitle = '''<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission. Close the game first.'''
+subtitle = '''<save name>.RA3Campaign from %USERPROFILE%\Saved Games\Red Alert 3. Your credits and those of the other sides in a campaign mission.'''
 tiles = [["Credits", "/Sides/You/Credits"]]
 
 [[tables]]

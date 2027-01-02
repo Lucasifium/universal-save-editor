@@ -605,6 +605,8 @@ pub fn set_aside(save: &Path, name: &str) -> Result<PathBuf, String> {
 pub struct Summary {
     pub count: usize,
     pub name: String,
+    /// The value is a year or another number shown without digit groups.
+    pub plain: bool,
     /// Old and new value, when both are numbers or on/off.
     pub values: Option<(Value, Value)>,
 }
@@ -615,7 +617,7 @@ impl Summary {
         match &self.values {
             _ if self.count != 1 || self.name.is_empty() => trf("{0} changes", &[&self.count]),
             Some((from, to)) => {
-                let (from, to) = crate::number_input::alike(crate::widgets::display_shown(from), crate::widgets::display_shown(to));
+                let (from, to) = crate::number_input::plain(self.plain, || (crate::widgets::display_shown(from), crate::widgets::display_shown(to)));
                 trf("{0} {1} to {2}", &[&self.name, &from, &to])
             }
             None => trf("{0} changed", &[&self.name]),
@@ -635,14 +637,14 @@ fn summary_path(copy: &Path) -> PathBuf {
 /// Keeps `s` beside the copy at `copy`. It only describes the copy, so a failure is ignored.
 pub fn set_summary(copy: &Path, s: &Summary) {
     let (from, to) = s.values.clone().unzip();
-    let text = serde_json::json!({ "count": s.count, "name": s.name, "from": from, "to": to }).to_string();
+    let text = serde_json::json!({ "count": s.count, "name": s.name, "plain": s.plain, "from": from, "to": to }).to_string();
     let _ = std::fs::write(summary_path(copy), text);
 }
 
 pub fn summary(copy: &Path) -> Option<Summary> {
     let v: Value = serde_json::from_slice(&std::fs::read(summary_path(copy)).ok()?).ok()?;
     let value = |k: &str| v.get(k).filter(|x| !x.is_null()).cloned();
-    Some(Summary { count: usize::try_from(v.get("count")?.as_u64()?).ok()?, name: v.get("name")?.as_str()?.to_string(), values: value("from").zip(value("to")) })
+    Some(Summary { count: usize::try_from(v.get("count")?.as_u64()?).ok()?, name: v.get("name")?.as_str()?.to_string(), plain: v.get("plain").and_then(Value::as_bool).unwrap_or(false), values: value("from").zip(value("to")) })
 }
 
 /// Deletes the file of a backup, and its summary with it.

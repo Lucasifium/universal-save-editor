@@ -209,7 +209,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.becomes(moved_up);
-    Ok(b.finish_with(KIND, Checksum::None, Some(write)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(write)))
 }
 
 fn write(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {

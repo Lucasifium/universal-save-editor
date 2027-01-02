@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [200, 80, 90]
 kind = "Odin Serializer data"
 markers = ["/Local/LocalVariables/items/fc5d9ed591b50d4485bd064956871336/items/=?$k~10=SadCatStudios.Character.CharacterHealingAbilityController, Assembly-CSharp/$v/HealingReady"]
-subtitle = "A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first."
+subtitle = "A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations."
 
 [[sections]]
 title = "Character"

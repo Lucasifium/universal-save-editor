@@ -184,7 +184,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         return Err(bad.into());
     }
     b.inside(file, |_, inner| ykcmp::pack_nested(inner).unwrap_or_default());
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

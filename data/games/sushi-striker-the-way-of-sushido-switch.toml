@@ -3,7 +3,6 @@ tab = "Items"
 accent = [200, 80, 60]
 kind = "Sushi Striker (Switch) save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Items"

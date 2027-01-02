@@ -3,7 +3,7 @@ tab = "Alexander"
 accent = [60, 120, 150]
 kind = "King's Quest VI save"
 markers = ["/Game/Room"]
-subtitle = '''KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.'''
+subtitle = '''KQ6SG.000 and up in the game's folder. Score and items carried.'''
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

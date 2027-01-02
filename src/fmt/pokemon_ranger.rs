@@ -101,7 +101,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, (name, _)) in RECORDS.iter().enumerate() {
         b.ranged(&["Records", name], 4 * i, Kind::U32, 0, OPEN);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 /// A made up save with two copies of the player's file.

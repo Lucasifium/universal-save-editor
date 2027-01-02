@@ -3,7 +3,7 @@ tab = "Soldier"
 accent = [90, 170, 70]
 kind = "INI / config"
 markers = ["/Character", "/CheaterSaves", "/SkillsToAdd", "/Intelligence"]
-subtitle = '''10.cfg (one file per mission; the highest number is the newest) from Documents\AlienShooter2 Conscription Saves\Saves\Profile0 or <game folder>\Saves\Profile0. Money, experience, skill points and every skill, saved at the start of each mission. Close the game first.'''
+subtitle = '''10.cfg (one file per mission; the highest number is the newest) from Documents\AlienShooter2 Conscription Saves\Saves\Profile0 or <game folder>\Saves\Profile0. Money, experience, skill points and every skill, saved at the start of each mission.'''
 tiles = [
     ["Money", "/Money"],
     ["Experience", "/Exp"],

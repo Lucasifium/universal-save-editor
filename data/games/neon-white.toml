@@ -2,7 +2,7 @@ name = "Neon White"
 tab = "Heaven"
 accent = [230, 90, 160]
 markers = ["/_moneySidequest", "/relationships/values", "/levelRushes"]
-subtitle = '''savedata.dat from AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level. Close the game first.'''
+subtitle = '''savedata.dat from AppData\LocalLow\Little Flag Software, LLC\Neon White\<user id>. Insight with every character, the gifts you can give them, and the medals and gifts of every level.'''
 
 [[tables]]
 title = "Characters"

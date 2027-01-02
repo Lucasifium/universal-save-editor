@@ -3,7 +3,7 @@ tab = "Rook"
 accent = [70, 150, 140]
 kind = "Dragon Age: The Veilguard save"
 markers = ["/server/contributors/RegisteredPersistence/RegisteredData/Persistence", "/Summary/projdata"]
-subtitle = '''<save>.csav from Documents\BioWare\Dragon Age The Veilguard\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.'''
+subtitle = '''<save>.csav from Documents\BioWare\Dragon Age The Veilguard\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file.'''
 tiles = [
     ["Level", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1576630552/Properties/2062776528:Int32"],
 ]

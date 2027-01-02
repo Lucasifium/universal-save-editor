@@ -221,7 +221,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(g.kind, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(g.kind, Checksum::None))
 }
 
 /// A made up save of a band that hasn't played yet.

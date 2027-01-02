@@ -3,7 +3,7 @@ tab = "Party"
 accent = [60, 90, 180]
 kind = "Namco x Capcom save"
 markers = []
-subtitle = "One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first."
+subtitle = "One save slot of the save folder on a PlayStation 2 card. Your money."
 tiles = [
     ["Money", "/Status/Money"],
 ]

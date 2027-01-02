@@ -3,7 +3,6 @@ tab = "Gear"
 accent = [90, 130, 110]
 kind = "Metal Gear Solid 2 (PlayStation 2) save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[lists]]
 title = "Snake"

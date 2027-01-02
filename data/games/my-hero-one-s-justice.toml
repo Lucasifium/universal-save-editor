@@ -3,7 +3,7 @@ tab = "Heroes"
 accent = [46, 150, 90]
 kind = "Unreal Engine save (SystemSaveGameX170)"
 markers = ["/Cash", "/ItemSaveData"]
-subtitle = 'systemdata.sav from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>. Cash. Close the game first.'
+subtitle = 'systemdata.sav from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>. Cash.'
 tiles = [
     ["Cash", "/Cash"],
 ]

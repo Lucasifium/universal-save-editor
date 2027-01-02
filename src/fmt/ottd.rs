@@ -472,7 +472,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut root = Map::new();
     root.insert("Savegame version".into(), Value::from(ver));
     root.insert("Companies".into(), Value::Array(companies));
-    let note = crate::i18n::tx("Close the game first. Money is in the game's own currency units (pounds). The save is packed the same way it was before.");
+    let note = crate::i18n::tx("Money is in the game's own currency units (pounds). The save is packed the same way it was before.");
     let mut doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(OttdBackend { data: Arc::new(d.to_vec()), ints: leaves })).with_note(note);
     // A company can owe nothing, but not less.
     doc.limit(&loans, 0, 10_000_000_000_000);

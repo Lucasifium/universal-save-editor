@@ -155,7 +155,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let mut doc = b.finish_with(KIND, Checksum::None, Some(apply));
     doc.rule(Arc::new(Within(SUPPLIES.iter().map(|s| (format!("/Samus/{}", s.2), format!("/Samus/{}", s.3))).collect())));
-    Some(doc.with_note(tx("Close the game or emulator first. Abilities you add early can open areas out of order, so keep a copy of the save.")))
+    Some(doc.with_note(tx("Abilities you add early can open areas out of order, so keep a copy of the save.")))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Cities"
 accent = [70, 150, 90]
 kind = "Virtual City profiles"
 markers = ["/Cities"]
-subtitle = '''ProfileInfo_0.nut from %APPDATA%\Virtual City. The money of each city. Close the game first.'''
+subtitle = '''ProfileInfo_0.nut from %APPDATA%\Virtual City. The money of each city.'''
 tiles = []
 
 [[tables]]

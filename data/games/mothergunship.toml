@@ -3,7 +3,7 @@ tab = "Joe"
 accent = [230, 70, 60]
 kind = "Unreal Engine save (TOG2PlayerProfile)"
 markers = ["/ProfileInventory/Money", "/ProfileInventory/Experience", "/ProfileStatistics"]
-subtitle = 'PlayerProfile.sav from AppData\Local\TowerOfGuns2\Saved\SaveGames. Coins, experience, stash boxes and enemies killed. Close the game first.'
+subtitle = 'PlayerProfile.sav from AppData\Local\TowerOfGuns2\Saved\SaveGames. Coins, experience, stash boxes and enemies killed.'
 tiles = [
     ["Coins", "/ProfileInventory/Money"],
     ["Experience", "/ProfileInventory/Experience"],

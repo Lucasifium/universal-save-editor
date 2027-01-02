@@ -3,7 +3,7 @@ tab = "Officer"
 accent = [60, 110, 190]
 kind = "BSON"
 markers = ["/MGR_PLAYERUPGRADEMANAGER.UpgradePoints", "/MGR_PLAYER.Pistol"]
-subtitle = '''AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon. Close the game first.'''
+subtitle = '''AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\The Precinct. Upgrade points and the ammunition for every weapon.'''
 tiles = [["Upgrade points", "/MGR_PLAYERUPGRADEMANAGER.UpgradePoints"], ["Rank", "/MGR_PLAYER.RankWhenSaved"]]
 
 [[sections]]

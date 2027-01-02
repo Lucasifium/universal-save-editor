@@ -3,7 +3,7 @@ tab = "Bond"
 accent = [60, 120, 160]
 kind = "007 First Light checkpoint"
 markers = ["/Bond/Instinct"]
-subtitle = '''data.save in Steam\userdata\<account>\3768760\remote\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.'''
+subtitle = '''data.save in Steam\userdata\<account>\3768760\remote\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Turn Steam Cloud off for this game first.'''
 tiles = [
     ["Last checkpoint", "/Bond/Last checkpoint"],
     ["Instinct", "/Bond/Instinct"],

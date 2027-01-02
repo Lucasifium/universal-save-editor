@@ -3,7 +3,7 @@ tab = "Ammo"
 accent = [110, 120, 140]
 kind = "Devastation save"
 markers = ["/Ammo"]
-subtitle = "A .dsc file from the game's Save folder. The ammo you carry. Close the game first."
+subtitle = "A .dsc file from the game's Save folder. The ammo you carry."
 
 [[lists]]
 title = "Ammo"

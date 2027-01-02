@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Items", &unique(&mut seen, &id.to_string())], at + 4, Kind::U32, 1, MOST_ITEMS);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 fn fix(d: &mut Vec<u8>) {

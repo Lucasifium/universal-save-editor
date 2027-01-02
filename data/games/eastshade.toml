@@ -3,7 +3,7 @@ tab = "Painter"
 accent = [110, 160, 150]
 kind = ".NET BinaryFormatter (SaveData)"
 markers = ["/ItemAmounts/0/Key", "/ArtShopCommissions"]
-subtitle = '''Manualsave.BIN (one file per slot) from AppData\LocalLow\Eastshade Studios\Eastshade. Glowstones, inspiration, materials and teas. Close the game first.'''
+subtitle = '''Manualsave.BIN (one file per slot) from AppData\LocalLow\Eastshade Studios\Eastshade. Glowstones, inspiration, materials and teas.'''
 tiles = [
     ["Glowstones", "/ItemAmounts/=?Key=Glowstones/Value"],
     ["Inspiration", "/Floats/=?Key=InspirationLevel/Value"],

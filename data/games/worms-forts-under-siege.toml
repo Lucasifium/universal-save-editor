@@ -3,7 +3,7 @@ tab = "Unlocks"
 accent = [190, 120, 60]
 kind = "Worms Forts: Under Siege save"
 markers = ["/Fortapedia"]
-subtitle = '''SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags. Close the game first.'''
+subtitle = '''SaveGame.xom from the game's Data folder. Weapons, missions, maps, hats and flags.'''
 tiles = [
     ["Unlocked", "/Progress/Unlocked"],
 ]

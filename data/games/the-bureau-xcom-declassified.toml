@@ -3,7 +3,7 @@ tab = "Agents"
 accent = [60, 110, 140]
 kind = "The Bureau: XCOM Declassified save"
 markers = ["/Agents/1/Experience"]
-subtitle = '''An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills. Close the game first.'''
+subtitle = '''An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills.'''
 tiles = [
     ["Experience", "/Agents/1/Experience"],
     ["Level", "/Agents/1/Level"],

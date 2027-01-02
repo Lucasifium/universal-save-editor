@@ -3,7 +3,7 @@ tab = "Unlocks"
 accent = [220, 150, 40]
 kind = "Worms 3D save"
 markers = ["/Wormapedia"]
-subtitle = '''SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices. Close the game first.'''
+subtitle = '''SaveGame.xom from the game's Data folder. Weapons, maps, challenges and voices.'''
 tiles = [
     ["Unlocked", "/Progress/Unlocked"],
 ]

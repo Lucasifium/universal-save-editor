@@ -3,7 +3,7 @@ tab = "Camera"
 accent = [90, 150, 90]
 kind = "Outlast save"
 markers = ["/Camera/Batteries"]
-subtitle = '''OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.'''
+subtitle = '''OL_<date>.sav. The batteries for the camera and how full the one in it is.'''
 tiles = [
     ["Batteries", "/Camera/Batteries"],
     ["Battery charge (%)", "/Camera/Battery charge (%)"],

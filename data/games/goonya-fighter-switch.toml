@@ -3,7 +3,7 @@ tab = "Records"
 accent = [240, 110, 150]
 kind = "JSON"
 markers = ["/SoloNetworkRating", "/RewardCharaInfo", "/WorldInfos"]
-subtitle = '''GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.'''
+subtitle = '''GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages.'''
 tiles = [
     ["Solo rating", "/SoloNetworkRating"],
     ["Pair rating", "/PairNetworkRating"],

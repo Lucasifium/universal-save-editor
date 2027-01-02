@@ -3,7 +3,7 @@ tab = "Soldiers"
 accent = [200, 90, 60]
 kind = "Phoenix Point save"
 markers = ["/Resources/Food"]
-subtitle = '''Geoscape_*.zsav from %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point. Saves made during a mission do not open here. Close the game first.'''
+subtitle = '''Geoscape_*.zsav from %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point. Saves made during a mission do not open here.'''
 
 [[sections]]
 title = "Resources"

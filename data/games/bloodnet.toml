@@ -3,7 +3,6 @@ tab = "Player"
 accent = [170, 30, 50]
 kind = "BloodNet save"
 markers = ["/Game"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Game"

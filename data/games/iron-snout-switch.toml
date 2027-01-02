@@ -3,7 +3,7 @@ tab = "Records"
 accent = [230, 140, 150]
 kind = "JSON"
 markers = ["/total_stat_total_kills", "/total_stat_killed_granny_wolves"]
-subtitle = '''stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.'''
+subtitle = '''stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks.'''
 
 [[sections]]
 title = "Totals"

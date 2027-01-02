@@ -3,7 +3,7 @@ tab = "Bikers"
 accent = [200, 80, 40]
 kind = "Unreal Engine save (SteelRatsSaveGame)"
 markers = ["/Junk", "/CharacterSaveGameData/bUnlocked"]
-subtitle = '''SteelRats.sav from the SaveGames folder. Junk and riders. Close the game first.'''
+subtitle = '''SteelRats.sav from the SaveGames folder. Junk and riders.'''
 tiles = [
     ["Junk", "/Junk"],
 ]

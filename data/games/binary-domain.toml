@@ -3,7 +3,7 @@ tab = "Dan"
 accent = [60, 110, 140]
 kind = "Binary Domain save"
 markers = ["/Dan/Credits"]
-subtitle = '''A playdata file from the savedata folder. Credits and weapon upgrades. Close the game first.'''
+subtitle = '''A playdata file from the savedata folder. Credits and weapon upgrades.'''
 tiles = [
     ["Credits", "/Dan/Credits"],
     ["Chapter", "/Dan/Chapter"],

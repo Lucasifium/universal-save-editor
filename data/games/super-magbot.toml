@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [230, 70, 110]
 kind = "Unreal Engine save (SMSaveGame)"
 markers = ["/LevelSavedInfo/0/LevelId", "/WorldSavedInfo/0/WorldId"]
-subtitle = '''<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.'''
+subtitle = '''<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open.'''
 
 [[tables]]
 title = "Worlds"

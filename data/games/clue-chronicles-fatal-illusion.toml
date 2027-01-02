@@ -3,7 +3,7 @@ tab = "Inventory"
 accent = [130, 60, 90]
 kind = "Clue Chronicles save"
 markers = ["/Inventory/Gloves"]
-subtitle = 'savegame.<number> from the game folder. The items you carry. Close the game first.'
+subtitle = 'savegame.<number> from the game folder. The items you carry.'
 
 [[tables]]
 title = "Items"

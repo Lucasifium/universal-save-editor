@@ -3,7 +3,7 @@ tab = "Itta"
 accent = [180, 150, 90]
 kind = "INI / config"
 markers = ["/stats/true_hp", "/stats/spirit", "/boss_spirits"]
-subtitle = '''save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.'''
+subtitle = '''save<N>.ini (title id 010068700C70A000). Health and spirit.'''
 
 [[sections]]
 title = "Health"

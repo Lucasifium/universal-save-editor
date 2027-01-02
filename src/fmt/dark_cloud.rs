@@ -103,7 +103,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Weapons", &row, "WHP"], o + 16, Kind::F32Int, 0, 99);
         }
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)))
 }
 
 /// Counts the bag again once something in it changed.

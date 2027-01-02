@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [150, 60, 70]
 kind = "Fable III save"
 markers = ["/Hero/Gold", "/Hero/Guild seals"]
-subtitle = '''A _herosave.bin file. Leave it in its folder: the size kept beside it is updated too. A save locked to a Games for Windows - Live account can only be viewed. Close the game first.'''
+subtitle = '''A _herosave.bin file. Leave it in its folder: the size kept beside it is updated too. A save locked to a Games for Windows - Live account can only be viewed.'''
 tiles = [
     ["Gold", "/Hero/Gold"],
     ["Guild seals", "/Hero/Guild seals"],

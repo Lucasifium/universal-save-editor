@@ -3,7 +3,7 @@ tab = "Skater"
 accent = [60, 60, 70]
 kind = "Unreal Engine save (PlayerInventorySaveGame)"
 markers = ["/PlayerInventory/CurrencyAmount", "/DIYObjectsInventory/DIYObjects"]
-subtitle = '''PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.'''
+subtitle = '''PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames.'''
 tiles = [
     ["Money", "/PlayerInventory/CurrencyAmount"],
 ]

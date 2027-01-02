@@ -3,7 +3,6 @@ tab = "Party"
 accent = [200, 80, 90]
 kind = "Sword and Fairy save"
 markers = ["/Party/Money"]
-subtitle = '''Close the game first.'''
 tiles = [["Money", "/Party/Money"]]
 
 [[sections]]

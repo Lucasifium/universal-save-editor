@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [160, 110, 60]
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Trail of the Twister"]
-subtitle = '''The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.'''
+subtitle = '''The saves in the game's own folder in Documents. Your money and which puzzles are solved.'''
 
 [[sections]]
 title = "Money"

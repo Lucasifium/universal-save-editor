@@ -3,7 +3,7 @@ tab = "Health"
 accent = [160, 60, 50]
 kind = "Amnesia save"
 markers = ["/SaveGame/class0/mPlayer/mfInfection", "/SaveGame/class0/mPlayer/mfHealth"]
-subtitle = '''AutoSave_*.sav from Documents\Amnesia\Pig\<profile>. Mandus's health. Close the game first.'''
+subtitle = '''AutoSave_*.sav from Documents\Amnesia\Pig\<profile>. Mandus's health.'''
 tiles = [["Health", "/SaveGame/class0/mPlayer/mfHealth"]]
 
 [[sections]]

@@ -3,7 +3,6 @@ tab = "Builder"
 accent = [110, 160, 70]
 kind = "Dragon Quest Builders save"
 markers = ["/Builder/Max HP"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Builder"

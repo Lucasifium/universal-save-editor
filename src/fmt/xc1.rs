@@ -9,7 +9,6 @@
 
 use super::bytes::{le16, le32, put16, put32};
 use super::xc1_tables::{Gear, ARMS, ARTS, ART_MANUALS, BRANCHES, COLLECTABLES, FEET, HEAD, LEGS, MATERIALS, TORSO, WEAPONS};
-use crate::i18n::tx;
 use crate::tree::{esc, insert_unique, int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -414,7 +413,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
 
     let back = Save { data: Arc::new(d.to_vec()), layout, leaves: Arc::new(b.leaves) };
-    Ok(TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Close the game first.")))
+    Ok(TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)))
 }
 
 #[cfg(test)]

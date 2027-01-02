@@ -3,7 +3,7 @@ tab = "Operatives"
 accent = [90, 100, 120]
 kind = "Raven Shield campaign"
 markers = ["/Campaign/Mission"]
-subtitle = '''A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.'''
+subtitle = '''A .cmp file from the Campaigns folder. The skills of every operative.'''
 tiles = [
     ["Name", "/Campaign/Name"],
     ["Mission", "/Campaign/Mission"],

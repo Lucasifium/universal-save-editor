@@ -3,7 +3,6 @@ tab = "Characters"
 accent = [200, 150, 60]
 kind = "Dragon Quest VII (3DS) save"
 markers = ["/Money/Gold coins"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Money"

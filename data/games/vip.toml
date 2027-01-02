@@ -3,7 +3,7 @@ tab = "Score"
 accent = [220, 90, 140]
 kind = "V.I.P. save"
 markers = ["/Score/Score"]
-subtitle = '''vip<number>.sav. The score. Close the game first.'''
+subtitle = '''vip<number>.sav. The score.'''
 tiles = [
     ["Score", "/Score/Score"],
 ]

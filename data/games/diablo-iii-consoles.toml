@@ -3,7 +3,7 @@ tab = "Currencies"
 accent = [170, 60, 40]
 kind = "Diablo III (console) save"
 markers = ["/Currencies/Gold"]
-subtitle = '''account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.'''
+subtitle = '''account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own.'''
 
 [[tables]]
 title = "Currencies"

@@ -63,7 +63,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The party members after Jaster are numbered in the order the game keeps them. Their level and HP tell you who is who.")))
 }
 
 #[cfg(test)]

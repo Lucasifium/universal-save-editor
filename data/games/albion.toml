@@ -3,7 +3,7 @@ tab = "Companions"
 accent = [60, 130, 140]
 kind = "Albion save"
 markers = ["/Companions", "/Backpack"]
-subtitle = '''A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you. Close the game first.'''
+subtitle = '''A SAVE.001 file from the SAVES folder of the game. Gold, rations, attributes, skills, spells and backpacks of everyone who can join you.'''
 tiles = [
     ["Party", "/Game/Party"],
     ["Day", "/Game/Day"],

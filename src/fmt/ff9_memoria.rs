@@ -177,7 +177,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish("Final Fantasy IX save", Checksum::None).with_note(crate::i18n::tx("Close the game first. The save has no checksum.")))
+    Ok(b.finish("Final Fantasy IX save", Checksum::None).with_note(crate::i18n::tx("The save has no checksum.")))
 }
 
 #[cfg(test)]

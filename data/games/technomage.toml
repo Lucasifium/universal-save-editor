@@ -3,7 +3,6 @@ tab = "Hero"
 accent = [120, 90, 190]
 kind = "TechnoMage save"
 markers = ["/Hero"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Hero"

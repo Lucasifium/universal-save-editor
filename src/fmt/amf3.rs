@@ -246,7 +246,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     let editable: HashMap<String, usize> = r.spans.iter().enumerate().map(|(i, (p, _))| (p.clone(), i)).collect();
     let backend = Amf { data: Arc::new(d.to_vec()), spans: r.spans.into_iter().map(|s| s.1).collect() };
-    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Some(TreeDoc::new(view, editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

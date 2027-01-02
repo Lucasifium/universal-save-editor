@@ -3,7 +3,7 @@ tab = "Ship's captain"
 accent = [80, 110, 180]
 kind = "Swashbucklers: Blue vs. Grey save"
 markers = ["/Money"]
-subtitle = '''save0000 (one folder per slot) from <game folder>\Save. Money, skill points, level-ups and totals. Close the game first.'''
+subtitle = '''save0000 (one folder per slot) from <game folder>\Save. Money, skill points, level-ups and totals.'''
 tiles = [
     ["Money", "/Money"],
     ["Skill points", "/Skill points"],

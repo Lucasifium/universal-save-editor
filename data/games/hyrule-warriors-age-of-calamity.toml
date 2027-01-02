@@ -3,7 +3,7 @@ tab = "Party"
 accent = [90, 140, 190]
 kind = "Hyrule Warriors: Age of Calamity save"
 markers = []
-subtitle = "svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first."
+subtitle = "svdt from the game's save folder. Rupees, every character's level, food, materials and trophies."
 tiles = [
     ["Rupees", "/Status/Rupees"],
 ]

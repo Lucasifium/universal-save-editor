@@ -3,7 +3,7 @@ tab = "Ezio"
 accent = [170, 40, 45]
 kind = "Assassin's Creed II save"
 markers = ["/Money/Money"]
-subtitle = '''1.save (one file per slot) from Ubisoft Game Launcher\savegames\<account>\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.'''
+subtitle = '''1.save (one file per slot) from Ubisoft Game Launcher\savegames\<account>\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries.'''
 tiles = [
     ["Florins", "/Money/Money"],
 ]

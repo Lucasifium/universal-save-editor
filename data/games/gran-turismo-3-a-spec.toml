@@ -3,7 +3,6 @@ tab = "Career"
 accent = [40, 90, 170]
 kind = "Gran Turismo 3: A-Spec save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Career"

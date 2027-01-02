@@ -3,7 +3,7 @@ tab = "Pilot"
 accent = [60, 120, 200]
 kind = "Unreal Engine save (LiveCampaignSaveGame)"
 markers = ["/Section 1/CurrentMRP", "/Section 2/AccumulatedScore"]
-subtitle = '''Campaign.sav from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, score and hangar slots. Close the game first.'''
+subtitle = '''Campaign.sav from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, score and hangar slots.'''
 tiles = [
     ["MRP", "/Section 1/CurrentMRP"],
 ]

@@ -3,7 +3,6 @@ tab = "Party"
 accent = [200, 70, 130]
 kind = "Tokyo Mirage Sessions save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[sections]]
 title = "Party"

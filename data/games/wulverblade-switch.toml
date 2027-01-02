@@ -3,7 +3,6 @@ tab = "Progress"
 accent = [150, 60, 50]
 kind = "Wulverblade save"
 markers = []
-subtitle = "Close the emulator first."
 
 [[tables]]
 title = "Levels"

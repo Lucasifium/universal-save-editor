@@ -160,8 +160,8 @@ impl App {
                                     for p in list.iter().take(CHANGES_SHOWN) {
                                         let (name, old, new) = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, p)).flatten().unwrap_or_else(|| {
                                             let name = names.get(p.as_str()).map(|n| n.0.clone()).or_else(|| self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(self.tab == Tab::Game, self.model.rows[i].name()))).unwrap_or_else(|| (*p).clone());
-                                            let old = bv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
-                                            let new = cv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                                            let old = bv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
+                                            let new = cv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
                                             (name, old, new)
                                         });
                                         ui.horizontal_wrapped(|ui| {
@@ -199,7 +199,7 @@ impl App {
                                 }
                                 let (old, new) = match named {
                                     Some((_, o, n)) => (o, n),
-                                    None => (bv.pointer(ptr).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into()), cv.pointer(ptr).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into())),
+                                    None => (bv.pointer(ptr).map(|v| widgets::shown_at(ptr, v)).unwrap_or_else(|| tr("(none)").into()), cv.pointer(ptr).map(|v| widgets::shown_at(ptr, v)).unwrap_or_else(|| tr("(none)").into())),
                                 };
                                 ui.horizontal_wrapped(|ui| {
                                     ui.label(RichText::new(old).weak().strikethrough());

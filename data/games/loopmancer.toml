@@ -3,7 +3,7 @@ tab = "Xiang Zixu"
 accent = [220, 60, 90]
 kind = "Unreal Engine save (BSaveGame)"
 markers = ["/SaveGameData/PlayerData/OwnCash", "/SaveGameData/PlayerData/OwnCore"]
-subtitle = '''LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets. Close the game first.'''
+subtitle = '''LM_SaveGame_V1.0_0.sav from %LOCALAPPDATA%\Loopmancer\Saved\SaveGames. Cash, cores, element bottles, and the upgrade levels of weapons, guns, skill chips and gadgets.'''
 tiles = [["Cash", "/SaveGameData/PlayerData/OwnCash"], ["Cores", "/SaveGameData/PlayerData/OwnCore"], ["Element bottles", "/SaveGameData/PlayerData/OwnElementBottle"]]
 
 [[sections]]

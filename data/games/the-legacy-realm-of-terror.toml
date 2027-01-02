@@ -3,7 +3,6 @@ tab = "Character"
 accent = [110, 80, 130]
 kind = "The Legacy: Realm of Terror save"
 markers = ["/Character"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Character"

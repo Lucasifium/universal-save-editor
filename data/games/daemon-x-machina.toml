@@ -3,7 +3,7 @@ tab = "Outer"
 accent = [200, 50, 60]
 kind = "Unreal Engine save (TTLSaveGameObject)"
 markers = ["/PlayerBasicInfo/Cash", "/OwnedAttachmentList"]
-subtitle = '''Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own. Close the game first.'''
+subtitle = '''Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own.'''
 tiles = [["Money", "/PlayerBasicInfo/Cash"], ["Ice cream tokens", "/PlayerBasicInfo/IceCreamToken"], ["Mercenary rank", "/PlayerBasicInfo/MercenaryRank"]]
 
 [[sections]]

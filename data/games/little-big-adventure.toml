@@ -3,7 +3,7 @@ tab = "Twinsen"
 accent = [90, 120, 200]
 kind = "Little Big Adventure save"
 markers = ["/Twinsen/Kashes", "/Twinsen/Clovers"]
-subtitle = '''A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.'''
+subtitle = '''A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers.'''
 tiles = [
     ["Kashes", "/Twinsen/Kashes"],
     ["Health", "/Twinsen/Health"],

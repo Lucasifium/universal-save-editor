@@ -61,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Party", &who, tx("Experience")], le32(d, at + 20));
         seen.push(who);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

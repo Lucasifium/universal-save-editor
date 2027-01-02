@@ -3,7 +3,7 @@ tab = "Saves"
 accent = [70, 120, 80]
 kind = "Miasmata save"
 markers = ["/Saves"]
-subtitle = '''The saves.dat file. Needs, medicine and the canteen in every save. Close the game first.'''
+subtitle = '''The saves.dat file. Needs, medicine and the canteen in every save.'''
 
 [[tables]]
 title = "Saves"

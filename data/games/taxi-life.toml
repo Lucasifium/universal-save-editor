@@ -3,16 +3,7 @@ tab = "Career"
 accent = [240, 200, 50]
 kind = "Unreal Engine save (CarpoolCareerSave)"
 markers = ["/AutoCareerSnapshots"]
-subtitle = '''Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest. Close the game first.'''
-tiles = [["Money", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Money"], ["Experience", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Experience"]]
-
-[[sections]]
-title = "Newest autosave"
-rows = [
-    ["Money", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Money"],
-    ["Experience", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/Experience"],
-    ["Skill points", "/AutoCareerSnapshots/0/BasePlayerStateSaveData/PerksProgression/SkillPoints"],
-]
+subtitle = '''Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest.'''
 
 [[tables]]
 title = "Autosaves"

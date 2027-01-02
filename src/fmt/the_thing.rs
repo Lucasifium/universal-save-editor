@@ -5,7 +5,6 @@
 //! name is a list of ammunition: what it is, how much is loaded and how much is carried besides.
 
 use super::fields::{Builder, Checksum, Kind, OPEN};
-use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Thing: Remastered save";
@@ -46,7 +45,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         b.info(&["Ammunition", name, "Loaded"], loaded);
         b.ranged(&["Ammunition", name, "Carried"], at + 8, Kind::U32, 0, (most - i64::from(loaded)).max(0));
     }
-    (!b.is_empty()).then(|| b.finish(KIND, Checksum::None).with_note(tx("Close the game first.")))
+    (!b.is_empty()).then(|| b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

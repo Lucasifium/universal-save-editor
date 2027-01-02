@@ -3,7 +3,7 @@ tab = "Galand"
 accent = [70, 140, 200]
 kind = "Unreal Engine save (EffieSavegame_C)"
 markers = ["/NumberOfFinalGems", "/CurrentExperience", "/ObjectBitmasks"]
-subtitle = 'EffieGame.sav from AppData\Local\Effie\Saved\SaveGames. Level, experience and powers. Close the game first.'
+subtitle = 'EffieGame.sav from AppData\Local\Effie\Saved\SaveGames. Level, experience and powers.'
 tiles = [
     ["Level", "/PlayerLevel"],
     ["Experience", "/CurrentExperience"],

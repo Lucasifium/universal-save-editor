@@ -179,7 +179,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut root = Map::new();
     root.insert("Saves".into(), Value::Array(rows));
-    let note = crate::i18n::tx("Close the game first. A company's cash, fans and research points are changed in its saved game and in the load menu's summary. Level and staff limit change what the game reads, not what it unlocks.");
+    let note = crate::i18n::tx("A company's cash, fans and research points are changed in its saved game and in the load menu's summary. Level and staff limit change what the game reads, not what it unlocks.");
     Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(Gdt { raw: d.to_vec(), leaves })).with_note(note))
 }
 

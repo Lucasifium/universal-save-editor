@@ -3,7 +3,7 @@ tab = "Farm"
 accent = [110, 160, 60]
 kind = "XML"
 markers = ["/careerSavegame/@money", "/careerSavegame/@milkPriceScale"]
-subtitle = '''careerSavegame.xml (one folder per slot) from Documents\My Games\FarmingSimulator2011. Money, cows, difficulty and the farm's totals. Close the game first.'''
+subtitle = '''careerSavegame.xml (one folder per slot) from Documents\My Games\FarmingSimulator2011. Money, cows, difficulty and the farm's totals.'''
 tiles = [
     ["Money", "/careerSavegame/@money"],
     ["Play time (minutes)", "/careerSavegame/@playTime"],

@@ -168,7 +168,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let kind = if d.len() == SIZE_06 { KIND_06 } else { KIND_07 };
-    Ok(b.finish(kind, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(kind, Checksum::Custom(fix)))
 }
 
 /// A made up roster with one skater and one goalie.

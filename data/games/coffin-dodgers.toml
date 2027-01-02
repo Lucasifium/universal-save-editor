@@ -3,7 +3,7 @@ tab = "Garage"
 accent = [140, 170, 70]
 kind = ".NET BinaryFormatter (Game+GameUpgradeData)"
 markers = ["/totalCoins", "/totalEXP", "/playerUpgradeData"]
-subtitle = 'CoffinDodgersUpgradesData.dat from <install folder>\CoffinDodgers_Data\SaveData. Coins, experience and kart upgrades. Close the game first.'
+subtitle = 'CoffinDodgersUpgradesData.dat from <install folder>\CoffinDodgers_Data\SaveData. Coins, experience and kart upgrades.'
 tiles = [
     ["Coins", "/totalCoins"],
     ["Experience", "/totalEXP"],

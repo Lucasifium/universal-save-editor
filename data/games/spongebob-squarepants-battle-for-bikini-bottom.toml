@@ -3,7 +3,6 @@ tab = "General"
 accent = [230, 200, 40]
 kind = "Battle for Bikini Bottom save"
 markers = ["/General/Shiny objects"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

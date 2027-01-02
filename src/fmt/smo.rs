@@ -367,7 +367,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish_with(KIND, Checksum::Custom(reseal), Some(apply)).with_note(tx("Close the game or emulator first. Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.")))
+    Ok(b.finish_with(KIND, Checksum::Custom(reseal), Some(apply)).with_note(tx("Moons you tick still have to be put into the Odyssey. The ones that move a kingdom's story on are left to the game. Names show in English.")))
 }
 
 #[cfg(test)]

@@ -126,7 +126,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (m, v) in h.mods {
         b.info(&["Mods", m.as_str()], v);
     }
-    Ok(b.finish(KIND, super::fields::Checksum::None).with_note(crate::i18n::tx("Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.")))
+    Ok(b.finish(KIND, super::fields::Checksum::None))
 }
 
 #[cfg(test)]

@@ -261,7 +261,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     let backend = Afterimage { data: Arc::new(d.to_vec()), leaves, tables };
-    Some(TreeDoc::new(view.into(), editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Some(TreeDoc::new(view.into(), editable, KIND, Box::new(backend)))
 }
 
 #[cfg(test)]

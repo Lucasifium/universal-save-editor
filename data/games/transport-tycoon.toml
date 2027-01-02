@@ -3,7 +3,6 @@ tab = "Companies"
 accent = [80, 130, 80]
 kind = "Transport Tycoon save"
 markers = ["/Companies"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Companies"

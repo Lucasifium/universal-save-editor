@@ -3,7 +3,6 @@ tab = "Majora"
 accent = [120, 50, 150]
 kind = "Majora's Mask 3D save"
 markers = []
-subtitle = "Close the emulator first."
 tiles = [
     ["Rupees", "/General/Rupees"],
 ]

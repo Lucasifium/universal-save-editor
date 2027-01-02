@@ -3,7 +3,7 @@ tab = "Army"
 accent = [60, 90, 190]
 kind = "Super Robot Wars Alpha (Dreamcast) save"
 markers = []
-subtitle = '''A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.'''
+subtitle = '''A .vms or .dci file from a Dreamcast memory card. The funds of your army.'''
 tiles = []
 
 [[sections]]

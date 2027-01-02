@@ -3,7 +3,7 @@ tab = "Kai"
 accent = [90, 130, 220]
 kind = "bitser data (LÖVE)"
 markers = ["/rescueTokens", "/overallEnemyKills"]
-subtitle = '''slot<n>.sav (one file per slot) from %APPDATA%\Gravity Circuit\profile. Money, rescue tokens, health and burst. Close the game first.'''
+subtitle = '''slot<n>.sav (one file per slot) from %APPDATA%\Gravity Circuit\profile. Money, rescue tokens, health and burst.'''
 tiles = [
     ["Money", "/money"],
     ["Rescue tokens", "/rescueTokens"],

@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [70, 160, 90]
 kind = "XML"
 markers = ["/COH/player0/@numHearts", "/COH/player0/inventory"]
-subtitle = '''savedata.xml from the game's save data. Rupees, diamonds, hearts, magic seeds, bombs and the items you carry. Close the game first.'''
+subtitle = '''savedata.xml from the game's save data. Rupees, diamonds, hearts, magic seeds, bombs and the items you carry.'''
 tiles = [
     ["Rupees", "/COH/player0/@numCoins"],
     ["Diamonds", "/COH/player0/@numDiamonds"],

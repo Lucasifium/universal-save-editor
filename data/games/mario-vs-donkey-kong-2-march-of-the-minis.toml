@@ -3,7 +3,6 @@ tab = "High scores"
 accent = [210, 60, 50]
 kind = "Mario vs. Donkey Kong 2: March of the Minis save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "High scores"

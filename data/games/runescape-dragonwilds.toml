@@ -3,7 +3,7 @@ tab = "World"
 accent = [170, 110, 50]
 kind = "RuneScape: Dragonwilds world"
 markers = ["/World"]
-subtitle = '''World saves from %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.'''
+subtitle = '''World saves from %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. What lies in chests and the custom difficulty settings.'''
 tiles = [["World", "/World"]]
 
 [[sections]]

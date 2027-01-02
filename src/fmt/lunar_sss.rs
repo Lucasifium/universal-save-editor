@@ -88,7 +88,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..BAG_SLOTS {
         b.pick_from(&["Bag", &format!("Item slot {}", i + 1), "Item"], BAG + i, Kind::U8, &all);
     }
-    Ok(b.finish(KIND, Checksum::Against(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Against(fix)))
 }
 
 /// Moves each total by as much as its bare value moved from `before`, then writes the sum.

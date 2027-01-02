@@ -3,7 +3,6 @@ tab = "Game"
 accent = [120, 110, 80]
 kind = "Castles II save"
 markers = ["/Game/Your house", "/Stores/Food"]
-subtitle = "Close the game first."
 tiles = [
     ["Gold", "/Stores/Gold"],
     ["Food", "/Stores/Food"],

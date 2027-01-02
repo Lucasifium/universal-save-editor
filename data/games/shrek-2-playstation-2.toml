@@ -3,7 +3,6 @@ tab = "Progress"
 accent = [110, 160, 50]
 kind = "Shrek 2 (PlayStation 2) save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Progress"

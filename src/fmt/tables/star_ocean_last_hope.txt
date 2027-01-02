@@ -1,7 +1,6 @@
 !kind|Star Ocean: The Last Hope save
 !size|6bc30
 !cipher|star ocean
-!game
 !is|8|30bc0600
 !le|12e0|u16|255|510|9
 !le|11c|u32|3

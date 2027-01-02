@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [60, 200, 220]
 kind = "Unreal Engine save (GhostrunnerSaveGameBase)"
 markers = ["/Swords/UnlockedList"]
-subtitle = '''Ghostrunner.sav from %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency. Close the game first.'''
+subtitle = '''Ghostrunner.sav from %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, which abilities are unlocked, your sword, and the swords, artifacts and audio logs you can add. The game has no currency.'''
 
 [[tables]]
 title = "Levels"

@@ -130,7 +130,7 @@ pub fn parse1(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Slots in use"], used as i64);
-    Ok(b.finish(KIND1, Checksum::Custom(fix1)).with_note(crate::i18n::tx("Close the emulator first. Only the first Goemon note on the Controller Pak is edited; each slot's CRC is made again on save.")))
+    Ok(b.finish(KIND1, Checksum::Custom(fix1)).with_note(crate::i18n::tx("Only the first Goemon note on the Controller Pak is edited; each slot's CRC is made again on save.")))
 }
 
 fn fix1(d: &mut Vec<u8>) {
@@ -231,7 +231,7 @@ pub fn parse2(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick_bits(&p("Underwater Device"), s + 0x23, Kind::U8, 3, 1, &yes_no());
     }
     b.info(&["Info", "Slots in use"], used as i64);
-    Ok(b.finish(KIND2, Checksum::Custom(fix2)).with_note(crate::i18n::tx("Close the emulator first. The CRC of the options and of each slot is made again on save.")))
+    Ok(b.finish(KIND2, Checksum::Custom(fix2)).with_note(crate::i18n::tx("The CRC of the options and of each slot is made again on save.")))
 }
 
 fn fix2(d: &mut Vec<u8>) {

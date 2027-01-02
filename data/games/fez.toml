@@ -3,7 +3,7 @@ tab = "Gomez"
 accent = [220, 60, 60]
 kind = "FEZ save"
 markers = ["/Cubes", "/Owls"]
-subtitle = '''SaveSlot0 from %APPDATA%\FEZ. Keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses. Close the game first.'''
+subtitle = '''SaveSlot0 from %APPDATA%\FEZ. Keys, cubes, anti-cubes, cube bits, owls, heart cubes, first-person view and 3D glasses.'''
 tiles = [
     ["Level", "/Level"],
     ["Keys", "/Keys"],

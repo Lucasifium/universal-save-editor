@@ -524,7 +524,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let doc = TreeDoc::new(Value::Object(root), editable, KIND, Box::new(backend));
     Ok(doc.with_note(
         tx("Terra tokens, terraformation levels, your gauges, the game settings, your blueprints and the items in your backpack. \
-         Every item takes one backpack slot, so a count can't go past the free slots. Close the game before saving."),
+         Every item takes one backpack slot, so a count can't go past the free slots."),
     ))
 }
 

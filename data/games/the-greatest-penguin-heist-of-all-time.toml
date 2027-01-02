@@ -3,7 +3,7 @@ tab = "Heist"
 accent = [240, 170, 40]
 kind = "The Greatest Penguin Heist of All Time save"
 markers = ["/Money", "/Items"]
-subtitle = '''PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.'''
+subtitle = '''PHSaveMain.sav. Money, and the items and clothing you own, by their number.'''
 tiles = [["Money", "/Money"]]
 
 [[sections]]

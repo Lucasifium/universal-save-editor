@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [200, 50, 50]
 kind = "Unreal Engine save (SG_SaveSlotData_C)"
 markers = ["/SaveSlotData/LastFinishedLevelAssetName", "/SaveSlotData/WorldStates"]
-subtitle = "SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first."
+subtitle = "SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths."
 
 [[tables]]
 title = "Levels"

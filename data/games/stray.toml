@@ -3,4 +3,4 @@ tab = "Stray"
 accent = [220, 130, 40]
 kind = "Unreal Engine save (HKSaveGame)"
 markers = ["/PersistentData"]
-subtitle = '''Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.'''
+subtitle = '''Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories.'''

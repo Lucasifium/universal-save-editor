@@ -3,7 +3,7 @@ tab = "Club"
 accent = [240, 130, 170]
 kind = ".NET BinaryFormatter stream"
 markers = ["/1/value/playername/value", "/1/value/playthrough/value", "/1/value/special_poems/value"]
-subtitle = '''save_persistent.sav from %USERPROFILE%\AppData\LocalLow\Team Salvato\Doki Doki Literature Club Plus. Your name, the playthrough you are on and the content warnings. Close the game first.'''
+subtitle = '''save_persistent.sav from %USERPROFILE%\AppData\LocalLow\Team Salvato\Doki Doki Literature Club Plus. Your name, the playthrough you are on and the content warnings.'''
 tiles = [
     ["Name", "/1/value/playername/value"],
     ["Playthrough", "/1/value/playthrough/value"],

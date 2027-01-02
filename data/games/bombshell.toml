@@ -3,7 +3,7 @@ tab = "Shelly"
 accent = [170, 60, 90]
 kind = "Bombshell save"
 markers = ["/Shelly/Money"]
-subtitle = '''A .profile file from the Save folder. Money, upgrade points and items. Close the game first.'''
+subtitle = '''A .profile file from the Save folder. Money, upgrade points and items.'''
 tiles = [
     ["Money", "/Shelly/Money"],
     ["Upgrade points", "/Shelly/Upgrade points"],

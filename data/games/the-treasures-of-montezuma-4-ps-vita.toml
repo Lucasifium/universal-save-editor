@@ -2,7 +2,6 @@ name = "The Treasures of Montezuma 4 (PS Vita)"
 tab = "Ziggurat"
 accent = [200, 130, 40]
 markers = ["/light_rings", "/zigguratLevel"]
-subtitle = "Close the emulator first."
 tiles = [
     ["Light rings", "/light_rings"],
     ["Experience", "/experience"],

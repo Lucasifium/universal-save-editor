@@ -236,7 +236,7 @@ fn allies(d: &[u8], files: &[(usize, Item)]) -> TreeDoc {
             }
         }
     }
-    b.finish(STAR_ALLIES, Checksum::None).with_note(tx("Close the game or emulator first. Names show in English."))
+    b.finish(STAR_ALLIES, Checksum::None).with_note(tx("Names show in English."))
 }
 
 /// The rewards of Dream Buffet are kept by name: a number whose last bit says it's unlocked, or
@@ -255,7 +255,7 @@ fn buffet(d: &[u8], root: &Item) -> TreeDoc {
             }
         }
     }
-    b.finish(DREAM_BUFFET, Checksum::None).with_note(tx("Close the game or emulator first. Names show in English."))
+    b.finish(DREAM_BUFFET, Checksum::None).with_note(tx("Names show in English."))
 }
 
 /// The hidden Waddle Dees and the missions of a stage: the values, and how many count.
@@ -351,7 +351,7 @@ fn land(d: &[u8], root: &Item) -> TreeDoc {
             }
         }
     }
-    b.finish_with(FORGOTTEN_LAND, Checksum::None, Some(apply)).with_note(tx("Close the game or emulator first. Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English."))
+    b.finish_with(FORGOTTEN_LAND, Checksum::None, Some(apply)).with_note(tx("Hidden Waddle Dees and missions can be changed in stages you have cleared. Names show in English."))
 }
 
 /// Tags: `w` a stage's hidden Waddle Dees and `m` its missions, `a` an ability, by row of the

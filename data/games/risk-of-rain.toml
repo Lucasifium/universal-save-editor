@@ -3,7 +3,7 @@ tab = "Records"
 accent = [60, 140, 160]
 kind = "INI / config"
 markers = ["/Record/record_bosses", "/Record/item_number_unlocked", "/Achievement"]
-subtitle = '''Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.'''
+subtitle = '''Save.ini of the first Risk of Rain. The records kept across runs.'''
 tiles = [
     ["Highest level", "/Record/record_level"],
     ["Kills", "/Record/record_kills"],

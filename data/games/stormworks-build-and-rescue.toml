@@ -3,7 +3,8 @@ tab = "Career"
 accent = [60, 140, 200]
 kind = "XML"
 markers = ["/scene/game_data/@currency", "/scene/game_data/difficulty_settings/@starting_currency"]
-subtitle = '''scene.xml from %APPDATA%\Stormworks\saves\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.'''
+subtitle = '''scene.xml from %APPDATA%\Stormworks\saves\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large).'''
+plain = ["/scene/game_data/@year"]
 tiles = [
     ["Money", "/scene/game_data/@currency"],
     ["Missions completed", "/scene/game_data/@total_missions_completed"],

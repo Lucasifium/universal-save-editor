@@ -3,7 +3,7 @@ tab = "Player"
 accent = [170, 70, 60]
 kind = "Unreal Engine save (BP_SaveGameFobia_C)"
 markers = ["/PontosEvolucao", "/ItensRoberto"]
-subtitle = '''FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box. Close the game first.'''
+subtitle = '''FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box.'''
 tiles = [["Health", "/Vida"], ["Upgrade points", "/PontosEvolucao"]]
 
 [[sections]]

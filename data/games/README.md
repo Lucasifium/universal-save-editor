@@ -16,7 +16,8 @@ tab = "Hero"                        # the tab label
 accent = [90, 150, 220]             # colour of the screen, RGB
 kind = "Easy Save 3 data"           # the kind name the reader gives the save; leave out for plain JSON
 markers = ["/Hero/Gold", "/Force/Fire"]   # pointers that must all exist for the save to be this game's
-subtitle = "Where the file lives and what the screen edits. Close the game first."
+subtitle = "Where the file lives and what the screen edits."   # leave out when there is nothing to say
+# plain = ["/Hero/Birth year"]      # years, seeds and other numbers shown without digit groups (1942, not 1,942)
 tiles = [                           # the big figures at the top: [caption, pointer]
     ["Gold", "/Hero/Gold"],
 ]
@@ -118,6 +119,9 @@ source states the game's own limit. A value that is already higher in a save sta
 
 ### Rules
 
+- Each value is shown once. One that is a tile is left out of the panels, so it needs no row
+  of its own.
+- The subtitle does not say to close the game: the dialog before a save does, for every game.
 - Unknown keys, a pointer that does not start with `/`, or a list without the keys its shape
   needs make the file invalid, and the tests fail.
 - Every text in a file (subtitle, titles, labels, headings, `about`) must be translated in

@@ -3,7 +3,7 @@ tab = "Survivors"
 accent = [120, 60, 50]
 kind = "Shadowgrounds: Survivor save"
 markers = ["/Marine/Weapon parts"]
-subtitle = '''A .dhs file from the Save folder of your profile. Weapons, ammo, medikits and parts for all three survivors. Close the game first.'''
+subtitle = '''A .dhs file from the Save folder of your profile. Weapons, ammo, medikits and parts for all three survivors.'''
 tiles = [
     ["Play time", "/Save/Time played"],
     ["Kills", "/Save/Kills"],

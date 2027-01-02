@@ -3,7 +3,7 @@ tab = "Warriors"
 accent = [60, 130, 80]
 kind = "Hyrule Warriors: Definitive Edition save"
 markers = []
-subtitle = "zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first."
+subtitle = "zmha.bin from the game's save folder. Rupees, characters and materials."
 tiles = [
     ["Rupees", "/Player/Rupees"],
 ]

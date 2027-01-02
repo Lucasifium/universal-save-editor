@@ -331,7 +331,7 @@ fn a_game_screen_shows_one_section_tab_at_a_time() {
     assert!(!on_first.contains(&format!("{second}\n")) || on_first.matches(&format!("{second}\n")).count() == 1, "the second tab's panel is out of sight (only its tab label shows)");
     app.game_section = second.clone();
     let on_second = shown(&run_frames(&mut app, &ctx, w, h, 3));
-    assert_eq!(on_second.matches(&format!("{second}\n")).count(), 2, "its tab label and its panel title");
+    assert_eq!(on_second.matches(&format!("{second}\n")).count(), 1, "its tab label; its panel has no title of the same name");
     assert_eq!(on_second.matches(&format!("{first}\n")).count(), 1, "the first panel is gone, its tab label stays");
     assert_eq!(crate::game_ui::sections(&ctx), secs, "every section is still drawn, so the tabs stay");
 }

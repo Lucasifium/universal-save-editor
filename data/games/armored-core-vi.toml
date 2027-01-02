@@ -3,7 +3,7 @@ tab = "Pilot"
 accent = [150, 50, 50]
 kind = "ARMORED CORE VI save"
 markers = ["/Pilot/COAM"]
-subtitle = '''AC60000.sl2 from %APPDATA%\ArmoredCore6\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.'''
+subtitle = '''AC60000.sl2 from %APPDATA%\ArmoredCore6\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Let Steam Cloud finish syncing first, or it may put its own copy back.'''
 tiles = [
     ["Pilot", "/Pilot/Name"],
     ["COAM", "/Pilot/COAM"],

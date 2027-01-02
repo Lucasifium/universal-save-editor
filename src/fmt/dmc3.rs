@@ -99,7 +99,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Slots", &slot, "Style experience", style], at + experience + 4 * i, Kind::F32Int, 0, 99_999);
         }
     }
-    let (kind, note) = if record.is_some() { (PC, crate::i18n::tx("Close the game and turn off Steam cloud saves first.")) } else { (KIND, crate::i18n::tx("Close the emulator first.")) };
+    let (kind, note) = if record.is_some() { (PC, crate::i18n::tx("Turn Steam Cloud off for this game first.")) } else { (KIND, "") };
     Ok(b.finish(kind, Checksum::Touched(fix)).with_note(note))
 }
 

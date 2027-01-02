@@ -3,7 +3,7 @@ tab = "Hero"
 accent = [170, 120, 60]
 kind = "Sacred hero"
 markers = ["/Attributes/Physical regeneration"]
-subtitle = '''hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.'''
+subtitle = '''hero<number>.pax from <install folder>\save. Health, attributes and skills.'''
 tiles = [
     ["Level", "/Level"],
     ["Health", "/Health"],

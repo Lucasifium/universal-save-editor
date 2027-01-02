@@ -3,7 +3,7 @@ tab = "Run"
 accent = [230, 90, 160]
 kind = "JSON"
 markers = ["/superCount/value", "/livesCount/value", "/maxDash/value"]
-subtitle = '''save<number>.es3 from %USERPROFILE%\AppData\LocalLow\<developer>\Wildcat Gun Machine. Money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons. Close the game first.'''
+subtitle = '''save<number>.es3 from %USERPROFILE%\AppData\LocalLow\<developer>\Wildcat Gun Machine. Money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons.'''
 tiles = [
     ["Money", "/currency/value"],
     ["Lives", "/lives/value"],

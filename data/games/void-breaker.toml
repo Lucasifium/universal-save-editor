@@ -3,7 +3,7 @@ tab = "Run"
 accent = [200, 60, 110]
 kind = "Unreal Engine save (BP_SaveGame_Lima_C)"
 markers = ["/VoidCoins", "/Voidium"]
-subtitle = '''LimaSaveGame.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade. Close the game first.'''
+subtitle = '''LimaSaveGame.sav from %LOCALAPPDATA%\<game>\Saved\SaveGames. Void coins, Voidium, Decryptors, health, ammo and every permanent upgrade.'''
 tiles = [
     ["Void coins", "/VoidCoins"],
     ["Voidium", "/Voidium"],

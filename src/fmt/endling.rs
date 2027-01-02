@@ -62,7 +62,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     ] {
         t.whole(&["Results", label], value(name), 0, OPEN);
     }
-    Ok(t.finish(KIND).with_note(tx("Close the game first.")))
+    Ok(t.finish(KIND))
 }
 
 #[cfg(test)]

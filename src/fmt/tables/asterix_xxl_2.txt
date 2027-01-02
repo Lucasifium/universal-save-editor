@@ -1,6 +1,5 @@
 !kind|Asterix & Obelix XXL 2 save
 !size|1000|100000
-!game
 !is|0|0c000000000000001111bbaa060000000b000000
 !text|14|oCX2Profile
 !find|1111bbaa0000000012000000

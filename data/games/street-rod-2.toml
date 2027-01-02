@@ -3,7 +3,6 @@ tab = "Garage"
 accent = [200, 120, 50]
 kind = "Street Rod 2 save"
 markers = ["/Player"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Player"

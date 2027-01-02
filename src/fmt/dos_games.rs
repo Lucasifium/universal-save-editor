@@ -15,9 +15,6 @@ use std::borrow::Cow;
 use super::bytes::{le16, le32};
 use super::fields::Checksum;
 use super::layouts::{always, plain, Layout, Open};
-use crate::i18n::tx;
-
-const CLOSE: &str = tx("Close the game first.");
 
 const KEEN: &str = "Commander Keen save";
 const KEEN_4: &str = "Commander Keen 4 save";
@@ -36,7 +33,7 @@ const SUBWAR: &str = "Subwar 2050 pilot";
 const ROGUE_SQUADRON: &str = "Rogue Squadron 3D pilot";
 
 const fn layout(kind: &'static str, text: &'static str, open: fn(&[u8]) -> Option<Open>) -> Layout {
-    Layout { kind, text, open, put: None, used: always, checksum: Checksum::None, note: CLOSE }
+    Layout { kind, text, open, put: None, used: always, checksum: Checksum::None, note: "" }
 }
 
 pub const LAYOUTS: &[Layout] = &[

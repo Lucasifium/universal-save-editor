@@ -44,7 +44,7 @@ pub fn parse_rmx(d: &[u8]) -> Result<TreeDoc, String> {
             t.tick(&[league, cup, tx("Unlocked")], between(raw, name.end, "\"unlocked\":", b','));
         }
     }
-    Ok(t.finish(RMX_KIND).with_note(tx("Close the game first.")))
+    Ok(t.finish(RMX_KIND))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     t.whole(&[tx("Leagues unlocked")], value("unlockedLeague"), 1, LEAGUES);
     t.tick(&[tx("Jukebox")], value("jukeboxUnlocked"));
     t.whole(&[tx("Online points")], value("onlinePoints"), 0, OPEN);
-    Ok(t.finish(KIND).with_note(tx("Close the game first.")))
+    Ok(t.finish(KIND))
 }
 
 #[cfg(test)]

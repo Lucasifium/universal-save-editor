@@ -3,7 +3,7 @@ tab = "Character"
 accent = [200, 150, 60]
 kind = ".NET BinaryFormatter (TG)"
 markers = ["/TG:PC/C1:N", "/TG:PC/PC1:E"]
-subtitle = '''A saved game of Underrail (the save file packs a header and gzip around the character data; both are opened and closed again for you). The character's level, experience, unspent points and attributes. An attribute is kept as its base value and as the effective value the game last worked out from it: change both by the same amount. The save list reads the level from info.dat in the same folder (SGI:CL in its Tree). Skills, feats, items and the world are in the Tree. Close the game first.'''
+subtitle = '''A saved game of Underrail (the save file packs a header and gzip around the character data; both are opened and closed again for you). The character's level, experience, unspent points and attributes. An attribute is kept as its base value and as the effective value the game last worked out from it: change both by the same amount. The save list reads the level from info.dat in the same folder (SGI:CL in its Tree). Skills, feats, items and the world are in the Tree.'''
 tiles = [
     ["Level", "/TG:PC/C1:L"],
     ["Experience", "/TG:PC/PC1:E"],

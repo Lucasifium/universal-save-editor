@@ -3,7 +3,7 @@ tab = "Shop"
 accent = [110, 180, 200]
 kind = "Unreal Engine save (MySaveGame_C)"
 markers = ["/Gold", "/CapacityLevel", "/CoinBandsRewarded"]
-subtitle = '''Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.'''
+subtitle = '''Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked.'''
 tiles = [
     ["Gold", "/Gold"],
 ]

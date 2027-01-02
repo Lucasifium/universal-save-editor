@@ -216,7 +216,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Numbers no collectible has are left out.
     one_byte(&mut b, "Items seen", s[3], &|i| ITEMS.binary_search_by_key(&i, |x| x.0 as usize).is_ok());
     one_byte(&mut b, "Challenges", s[6], &|_| true);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 #[cfg(test)]

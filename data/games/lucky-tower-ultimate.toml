@@ -3,7 +3,7 @@ tab = "Village"
 accent = [230, 180, 60]
 kind = "MessagePack"
 markers = ["/CoinsBank", "/CoinsMayor", "/HubertGold"]
-subtitle = '''VillageData.ltu (one file per profile) from <install folder>\Lucky Tower Ultimate_Data\StreamingAssets\SaveFiles\CloudFiles\PROFILE_ONE. Coins, Hubert's gold and house upgrades. Close the game first.'''
+subtitle = '''VillageData.ltu (one file per profile) from <install folder>\Lucky Tower Ultimate_Data\StreamingAssets\SaveFiles\CloudFiles\PROFILE_ONE. Coins, Hubert's gold and house upgrades.'''
 tiles = [
     ["Coins in the bank", "/CoinsBank"],
     ["Coins with the mayor", "/CoinsMayor"],

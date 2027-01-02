@@ -415,7 +415,7 @@ pub fn parse_storage(d: &[u8]) -> Option<TreeDoc> {
         boxes.insert(key, Value::Object(slots));
     }
     let backend = Gen3Backend { raw: d.to_vec(), layout: l, fields: b.fields, mons: b.mons };
-    Some(TreeDoc::new(serde_json::json!({ "PC boxes": boxes }), b.editable, STORAGE_KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Some(TreeDoc::new(serde_json::json!({ "PC boxes": boxes }), b.editable, STORAGE_KIND, Box::new(backend)))
 }
 
 // ------------------------------------------------------------------ fields
@@ -1069,8 +1069,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let doc = TreeDoc::new(Value::Object(root), b.editable, l.game.name(), Box::new(backend));
     Ok(doc.with_note(
         crate::i18n::tx("Edits go into the newest of the two copies the game keeps, and checksums are fixed automatically. \
-         Changing a Pokémon's level also sets its experience and stats. Close the game in your emulator before saving, \
-         and don't load a save state afterwards (that would overwrite the edit)."),
+         Changing a Pokémon's level also sets its experience and stats. Don't load a save state in your emulator afterwards: \
+         it would bring the old save back."),
     ))
 }
 

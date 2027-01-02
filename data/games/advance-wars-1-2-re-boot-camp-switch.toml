@@ -3,7 +3,7 @@ tab = "Shop"
 accent = [210, 60, 50]
 kind = ".NET BinaryFormatter (State)"
 markers = ["/Global/ItemsPurchased", "/AW1_State"]
-subtitle = '''gameState from the game's save data. The officers and extras bought in Hachi's shop. Close the game first.'''
+subtitle = '''gameState from the game's save data. The officers and extras bought in Hachi's shop.'''
 
 [[sections]]
 title = "Commanding officers"

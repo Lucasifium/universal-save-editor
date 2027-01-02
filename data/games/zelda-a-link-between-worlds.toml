@@ -3,7 +3,7 @@ tab = "Link"
 accent = [70, 140, 80]
 kind = "A Link Between Worlds save"
 markers = []
-subtitle = "One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first."
+subtitle = "One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles."
 tiles = [
     ["Rupees", "/Status/Rupees"],
     ["Heart containers", "/Status/Heart containers"],

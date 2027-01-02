@@ -15,7 +15,6 @@
 
 use super::bytes::{le16, le32};
 use super::xc3_tables::{ACCESSORIES, CHARACTERS, CLASSES, COLLECTIBLES, GEMS, LEVEL_EXPERIENCE};
-use crate::i18n::tx;
 use crate::tree::{esc, int_in, insert_unique, Backend, Rules, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -304,7 +303,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Accessories".into(), accessories);
 
     let back = Save { data: Arc::new(d.to_vec()), leaves: Arc::new(b.leaves) };
-    let mut doc = TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Close the game first."));
+    let mut doc = TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back));
     doc.rule(Arc::new(Levels(levels)));
     Ok(doc)
 }

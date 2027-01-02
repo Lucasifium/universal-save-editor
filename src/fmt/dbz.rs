@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Z-items", title, &name], ITEMS + 2 + it.index * 4, Kind::U16, 0, if it.unique { 1 } else { 999 });
         }
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first. Each Z-item and each unlocked character also keeps an obtained flag, written again on save, and the save's checksum is written again.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Each Z-item and each unlocked character also keeps an obtained flag, written again on save, and the save's checksum is written again.")))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {

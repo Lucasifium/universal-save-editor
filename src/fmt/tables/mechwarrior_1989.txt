@@ -1,5 +1,4 @@
 !kind|MechWarrior (1989) save
 !size|718
-!game
 !is|562|070007000600060006000600080008000500050005000500
 General>Money|49|u32|0..*

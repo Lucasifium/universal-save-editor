@@ -3,7 +3,6 @@ tab = "Party"
 accent = [90, 170, 210]
 kind = "Super Paper Mario save"
 markers = []
-subtitle = '''Close the emulator first.'''
 tiles = [
     ["Level", "/Party/Level"],
     ["Coins", "/Party/Coins"],

@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     t.inside(d, put);
-    Ok(t.finish(KIND).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(t.finish(KIND))
 }
 
 /// `WandOfFire` is "Wand of fire", `MpPotion` is "MP potion".

@@ -3,7 +3,7 @@ tab = "Cole"
 accent = [80, 130, 220]
 kind = "inFAMOUS save"
 markers = []
-subtitle = "STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first."
+subtitle = "STATE from the save's folder. The experience points Cole can spend on powers."
 tiles = [
     ["Experience points", "/Player/Experience points"],
 ]

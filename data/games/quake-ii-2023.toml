@@ -2,7 +2,7 @@ name = "Quake II (2023)"
 tab = "Marine"
 accent = [170, 110, 60]
 markers = ["/clients/0/pers/inventory", "/game/level_entries"]
-subtitle = '''save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.'''
+subtitle = '''save<number>.pak.gz of the 2023 release. Health, ammo and everything carried.'''
 tiles = [
     ["Health", "/clients/0/pers/health"],
     ["Max health", "/clients/0/pers/max_health"],

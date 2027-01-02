@@ -164,7 +164,7 @@ fn garage(d: &[u8]) -> Result<TreeDoc, String> {
     if names.is_empty() {
         return Err(problem!(Missing, "no cars in this Wreckfest garage").into());
     }
-    Ok(b.finish(KIND_GARAGE, Checksum::None).with_note(crate::i18n::tr("Close the game first. The file is written again in its block format with fresh checksums.")))
+    Ok(b.finish(KIND_GARAGE, Checksum::None).with_note(crate::i18n::tr("The file is written again in its block format with fresh checksums.")))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -185,7 +185,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(at) = fame_at(d) {
         b.ranged(&["Driver", "Fame"], at, Kind::U32, 0, OPEN);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("Close the game first. The file is written again in its block format with fresh checksums.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tr("The file is written again in its block format with fresh checksums.")))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Journal"
 accent = [200, 130, 50]
 kind = "Spelunky 2 save"
 markers = ["/Characters", "/Journal"]
-subtitle = '''savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts. Close the game first.'''
+subtitle = '''savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts.'''
 tiles = [
     ["Plays", "/Totals/Plays"],
     ["Deaths", "/Totals/Deaths"],

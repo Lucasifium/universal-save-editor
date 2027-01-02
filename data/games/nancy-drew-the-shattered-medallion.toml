@@ -3,7 +3,7 @@ tab = "Progress"
 accent = [150, 80, 70]
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Shattered Medallion"]
-subtitle = '''The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.'''
+subtitle = '''The saves in the game's own folder in Documents. What your phone can do and the list of tasks.'''
 
 [[tables]]
 title = "Tasks"

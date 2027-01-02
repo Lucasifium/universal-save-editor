@@ -61,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The save is plain data with no checksum. Close the game first. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The save is plain data with no checksum. Officers, orbs and materials are shown by their number in the save, not by name; only orbs and materials you own are listed.")))
 }
 
 #[cfg(test)]

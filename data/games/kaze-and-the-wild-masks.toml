@@ -3,7 +3,7 @@ tab = "Levels"
 accent = [240, 120, 60]
 kind = "Kaze and the Wild Masks save"
 markers = ["/Levels"]
-subtitle = '''savefile.kaz from the game's Steam cloud folder. Levels. Close the game first.'''
+subtitle = '''savefile.kaz from the game's Steam cloud folder. Levels.'''
 tiles = [
 ]
 

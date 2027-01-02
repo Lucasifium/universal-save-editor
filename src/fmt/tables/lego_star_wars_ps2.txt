@@ -1,5 +1,4 @@
 !kind|LEGO Star Wars: The Video Game save
-!game
 !size|214
 !is|0|0005
 !le|114|u32|10|8|19

@@ -5,9 +5,13 @@
 - Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one.
 - The Save manager lists the original save (the .bak file) along with the other backups.
 - Times are shown in your computer's time zone.
-- The "Save changes?" list uses the same value names as the dedicated editor, writes old and new numbers the same way, and warns about very large amounts only when you enter one.
+- The "Save changes?" list uses the same value names as the dedicated editor, and warns about very large amounts only when you enter one.
 - Fixed: counts of one no longer read "1 backups" and the like.
 - Fixed: saving an Xbox app save no longer leaves a .bak file in the folder the Xbox app syncs.
+- Dedicated editors are easier to scan: a value at the top of the page is no longer repeated in the lists below, and a list no longer repeats the name of its tab.
+- The reminder to close the game now appears once, when you save, instead of at the top of every game.
+- Numbers from 1,000 up have their digits grouped everywhere. Years stay as they are.
+- In a list, either every number has − and + buttons or none has, and the filter box appears only on lists of 15 rows or more.
 - Error messages are now in your language. They say what you can do next, and what the editor found wrong in the file follows under "Details".
 - A save packed with a game's own compression library, such as one from Atomic Heart or Palworld, no longer opens as raw bytes when that library isn't found. The editor says which file is missing and where your games keep it, and lets you choose it. Final Fantasy XVI saves without the game, and Animal Crossing: New Horizons saves without their header file, work the same way.
 - The buttons have the same icons on Windows, Linux, macOS, Android and in the browser. Before, only Windows had them.

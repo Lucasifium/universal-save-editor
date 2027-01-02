@@ -3,7 +3,6 @@ tab = "Hero"
 accent = [130, 40, 110]
 kind = "Witchhaven save"
 markers = ["/Hero"]
-subtitle = '''Close the game first.'''
 
 [[sections]]
 title = "Hero"

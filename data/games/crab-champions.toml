@@ -3,7 +3,7 @@ tab = "Crab"
 accent = [240, 110, 60]
 kind = "Unreal Engine save (CrabSG)"
 markers = ["/Keys", "/AccountLevel", "/RankedWeapons"]
-subtitle = '''SaveSlot.sav from %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.'''
+subtitle = '''SaveSlot.sav from %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Keys, account level and the wins and attempts of each difficulty.'''
 tiles = [
     ["Keys", "/Keys"],
 ]

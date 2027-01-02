@@ -3,7 +3,7 @@ tab = "Player"
 accent = [110, 60, 50]
 kind = "Return to Castle Wolfenstein save"
 markers = ["/Ammo/Venom rounds"]
-subtitle = '''A .svg file from the save folder. Health, armor, ammo and weapons. Close the game first.'''
+subtitle = '''A .svg file from the save folder. Health, armor, ammo and weapons.'''
 tiles = [
     ["Map", "/Save/Map"],
     ["Play time", "/Save/Time played"],

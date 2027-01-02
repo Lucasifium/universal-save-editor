@@ -3,7 +3,6 @@ tab = "Missions"
 accent = [120, 120, 120]
 kind = "Black save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Slot 1: Totals"

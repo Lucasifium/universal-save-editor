@@ -3,7 +3,7 @@ tab = "Money"
 accent = [150, 50, 40]
 kind = "Mafia: The Old Country save"
 markers = ["/Dinari"]
-subtitle = 'Collectibles.sav, StoryProgression.sav from AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Dinari, and the bandages, grenades and ammo you carry. Close the game first.'
+subtitle = 'Collectibles.sav, StoryProgression.sav from AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Dinari, and the bandages, grenades and ammo you carry.'
 tiles = [["Dinari", "/Dinari"]]
 
 [[sections]]

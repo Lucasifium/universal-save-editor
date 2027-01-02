@@ -429,7 +429,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (number, at) in all {
         read_hunter(&mut b, d, number, at, number == last);
     }
-    Ok(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(tx("Close the game or emulator first. Names show in English.")))
+    Ok(b.finish_with(KIND, Checksum::None, Some(apply)).with_note(tx("Names show in English.")))
 }
 
 #[cfg(test)]

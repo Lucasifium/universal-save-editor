@@ -72,7 +72,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&[&group, &row, "Score"], at, Kind::U32, 0, OPEN);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 /// A made up save with every table filled in.

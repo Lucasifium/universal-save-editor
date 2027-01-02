@@ -2,7 +2,7 @@ name = "ICARUS (account)"
 tab = "Account"
 accent = [230, 130, 50]
 markers = ["/MetaResources", "/UserID", "/NextChrSlot"]
-subtitle = '''Profile.json from %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.'''
+subtitle = '''Profile.json from %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles.'''
 
 [[lists]]
 title = "Account resources"

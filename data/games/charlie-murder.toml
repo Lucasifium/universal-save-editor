@@ -3,7 +3,6 @@ tab = "Band"
 accent = [200, 40, 60]
 kind = "Charlie Murder save"
 markers = ["/Fighters"]
-subtitle = '''Close the game first.'''
 
 [[tables]]
 title = "Fighters"

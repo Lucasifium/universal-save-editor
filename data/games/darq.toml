@@ -3,7 +3,7 @@ tab = "Dreams"
 accent = [120, 120, 130]
 kind = ".NET BinaryFormatter (MainGameSaveData+SaveData)"
 markers = ["/isInTheBedroom", "/hasWalkedOnWalls", "/journalFound1"]
-subtitle = '''save.drq from %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ. Unlocked levels and found journals. Close the game first.'''
+subtitle = '''save.drq from %USERPROFILE%\AppData\LocalLow\Unfold Games\DARQ. Unlocked levels and found journals.'''
 tiles = [
     ["Current level", "/currentLevel"],
 ]

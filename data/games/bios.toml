@@ -3,7 +3,7 @@ tab = "Player"
 accent = [90, 170, 90]
 kind = "Unreal Engine save (BIOSSaveGame)"
 markers = ["/PlayerLevel", "/PlayerExperience", "/TotalZombieKills"]
-subtitle = "BIOS_SG<N>.sav. Close the game first."
+subtitle = "BIOS_SG<N>.sav."
 tiles = [
     ["Level", "/PlayerLevel"],
     ["Experience", "/PlayerExperience"],

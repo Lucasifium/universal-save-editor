@@ -3,7 +3,6 @@ tab = "Dennis"
 accent = [120, 150, 170]
 kind = "Extermination save"
 markers = ["/Dennis/Infection"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "Dennis"

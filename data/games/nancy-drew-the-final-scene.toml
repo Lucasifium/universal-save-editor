@@ -3,7 +3,7 @@ tab = "Puzzles"
 accent = [60, 110, 160]
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Final"]
-subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.'''
+subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown.'''
 tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
 
 [[tables]]

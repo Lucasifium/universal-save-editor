@@ -165,7 +165,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    Some(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+    Some(b.finish(KIND, Checksum::None))
 }
 
 #[cfg(test)]

@@ -3,7 +3,7 @@ tab = "Character"
 accent = [90, 170, 210]
 kind = "Everwind save"
 markers = ["/Character/Level", "/Character/Slots in use"]
-subtitle = '''Player_Local.sav from %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour. Close the game first.'''
+subtitle = '''Player_Local.sav from %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour.'''
 tiles = [
     ["Level", "/Character/Level"],
     ["Experience", "/Character/Experience"],

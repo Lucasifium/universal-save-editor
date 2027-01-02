@@ -46,7 +46,7 @@ pub fn parse_gat(d: &[u8]) -> Result<TreeDoc, String> {
         let c = super::crc32_raw(0, &d[4..]);
         d[..4].copy_from_slice(&c.to_le_bytes());
     }))
-    .with_note(crate::i18n::tx("Close the game first. Cash is in cents (500000 is $5,000).")))
+    .with_note(crate::i18n::tx("Cash is in cents (500000 is $5,000).")))
 }
 
 fn is_image(d: &[u8]) -> bool {
@@ -121,7 +121,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Player", "Respect level"], respect + 8, Kind::U32, 0, 49);
     b.ranged(&["Player", "Respect in this level"], respect + 4, Kind::U32, 0, OPEN);
     b.ranged(&["Player", "Total respect"], respect, Kind::U32, 0, OPEN);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it.")))
 }
 
 #[cfg(test)]

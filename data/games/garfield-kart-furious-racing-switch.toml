@@ -3,7 +3,7 @@ tab = "Tracks"
 accent = [240, 140, 30]
 kind = "Garfield Kart: Furious Racing save"
 markers = []
-subtitle = "The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first."
+subtitle = "The file progession from the game's save folder. The puzzle pieces found on every track."
 tiles = [
     ["Coins", "/Garage/Coins"],
 ]

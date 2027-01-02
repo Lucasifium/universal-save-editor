@@ -2,7 +2,7 @@ name = "Wednesdays"
 tab = "Park"
 accent = [230, 170, 60]
 markers = ["/money", "/scenesFinished", "/PoupouName"]
-subtitle = '''gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. The money for the park. Close the game first.'''
+subtitle = '''gamedata.json from %USERPROFILE%\AppData\LocalLow\The Pixel Hunt\Wednesdays. The money for the park.'''
 tiles = [["Money", "/money"]]
 
 [[sections]]

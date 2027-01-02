@@ -516,7 +516,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         (!holes.is_empty()).then_some(Torn { leaf, was, holes })
     });
     let backend = Storm { file: Arc::new(d.to_vec()), vars: Arc::new(vars), places: shown.places, torn };
-    Ok(TreeDoc::new(shown.view.into(), shown.editable, kind, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(TreeDoc::new(shown.view.into(), shown.editable, kind, Box::new(backend)))
 }
 
 #[cfg(test)]

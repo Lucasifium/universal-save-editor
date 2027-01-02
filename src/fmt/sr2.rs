@@ -30,7 +30,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     // The game holds cash between -20 and 20 million dollars.
     b.ranged(&["Player", "Cash"], 0xB4, Kind::CentsI32, 0, 20_000_000);
     b.info(&["Player", "Completed (%)"], le32(d, 0x78));
-    Some(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first.")))
+    Some(b.finish(KIND, Checksum::Custom(fix)))
 }
 
 #[cfg(test)]

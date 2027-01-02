@@ -95,7 +95,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (idx, n) in &data.special {
         flag(&mut b, &["Special items", n], 0x8ba - less + idx / 8, (idx % 8) as u32);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.")))
 }
 
 #[cfg(test)]

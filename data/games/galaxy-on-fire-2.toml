@@ -3,7 +3,7 @@ tab = "Pilot"
 accent = [60, 110, 170]
 kind = "Galaxy on Fire 2 save"
 markers = ["/Pilot/Credits"]
-subtitle = '''A GOF2_save_game file. Credits, with your level and kills. Close the game first.'''
+subtitle = '''A GOF2_save_game file. Credits, with your level and kills.'''
 tiles = [
     ["Credits", "/Pilot/Credits"],
     ["Level", "/Pilot/Level"],

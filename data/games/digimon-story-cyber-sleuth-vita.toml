@@ -3,7 +3,6 @@ tab = "Sleuth"
 accent = [60, 130, 210]
 kind = "Digimon Story Cyber Sleuth (Vita) save"
 markers = ["/Stories", "/Party"]
-subtitle = '''Close the emulator first.'''
 
 [[sections]]
 title = "General"

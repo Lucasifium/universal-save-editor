@@ -331,7 +331,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let note = if !(g.suspended)(d) {
-        tx("Close the emulator first.")
+        ""
     } else {
         tx("This file has a suspended chapter, which keeps its own copy. Start the chapter again to see what you changed.")
     };

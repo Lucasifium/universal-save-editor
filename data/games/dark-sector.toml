@@ -3,7 +3,7 @@ tab = "Hayden"
 accent = [90, 110, 130]
 kind = "Dark Sector save"
 markers = ["/Hayden/Rubles"]
-subtitle = '''A .SAV file from the Dark Sector folder. Rubles and ammo. Close the game first.'''
+subtitle = '''A .SAV file from the Dark Sector folder. Rubles and ammo.'''
 tiles = [
     ["Rubles", "/Hayden/Rubles"],
     ["Weapon upgrades to fit", "/Hayden/Weapon upgrades to fit"],

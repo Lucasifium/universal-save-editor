@@ -57,7 +57,7 @@ pub fn parse2(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.ranged(&["Save", "Coins"], at + 0x442, Kind::U32, 0, 50_000);
     b.ranged(&["Save", "Points"], at + 0x446, Kind::U32, 0, 9999);
-    Ok(b.finish(KIND2, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND2, Checksum::Touched(fix)))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -111,7 +111,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::Touched(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(KIND, Checksum::Touched(fix)))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {

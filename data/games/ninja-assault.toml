@@ -3,7 +3,6 @@ tab = "Missions"
 accent = [150, 50, 50]
 kind = "Ninja Assault save"
 markers = []
-subtitle = '''Close the emulator first.'''
 
 [[tables]]
 title = "Unlocked"

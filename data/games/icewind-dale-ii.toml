@@ -3,7 +3,6 @@ tab = "Party"
 accent = [120, 150, 190]
 kind = "Icewind Dale II save"
 markers = ["/Characters"]
-subtitle = '''Close the game first.'''
 tiles = [["Gold", "/Party/Gold"], ["Reputation", "/Party/Reputation"]]
 
 [[sections]]

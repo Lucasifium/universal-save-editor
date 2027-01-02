@@ -36,7 +36,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let b = read(d).ok_or(problem!(Damaged, "the list of values could not be read"))?;
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(b.finish(KIND, Checksum::None))
 }
 
 fn read(d: &[u8]) -> Option<Builder<'_>> {

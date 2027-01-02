@@ -3,7 +3,7 @@ tab = "Crew"
 accent = [70, 120, 190]
 kind = "PAYDAY: The Heist save"
 markers = ["/Crew/Total earned"]
-subtitle = '''save099.sav from the remote folder. Levels, kills and heists. Close the game first.'''
+subtitle = '''save099.sav from the remote folder. Levels, kills and heists.'''
 tiles = [
     ["Assault", "/Levels/Assault"],
     ["Sharpshooter", "/Levels/Sharpshooter"],

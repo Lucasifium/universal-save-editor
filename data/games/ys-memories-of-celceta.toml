@@ -3,7 +3,7 @@ tab = "Party"
 accent = [60, 140, 110]
 kind = "Ys: Memories of Celceta save"
 markers = ["/Party/Gold"]
-subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Level", "/Members/Adol/Level"],

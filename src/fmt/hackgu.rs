@@ -70,7 +70,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             set(k, 16 + 2 * i, Kind::U16, 0, OPEN);
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first. The checksum and preview kept for this slot in the save's system file are written again when you save.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(tx("The checksum and preview kept for this slot in the save's system file are written again when you save.")))
 }
 
 /// The number of a slot file, from its name in the save folder.
