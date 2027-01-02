@@ -1,6 +1,6 @@
 name = "Just Die Already"
 tab = "Retirement"
-accent = [200, 120, 60]
+color = "copper"
 kind = "JSON"
 markers = ["/JDPlayerResourceSystem/properties"]
 subtitle = '''DMSaveGameData_0.sav from %LOCALAPPDATA%\JDGame\Saved\SaveGames. The tickets you hold.'''

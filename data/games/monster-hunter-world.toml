@@ -1,6 +1,6 @@
 name = "Monster Hunter: World"
 tab = "Hunters"
-accent = [200, 150, 70]
+color = "brass"
 kind = "Monster Hunter: World save"
 markers = ["/Hunters/0/Slot", "/Format"]
 subtitle = '''SAVEDATA1000 from Steam\userdata\<account>\582010\remote, from before Iceborne. Saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999) and in the item and ammo pouches (up to the carry limit). Ranks, equipment and the rest stay in the Tree. Let Steam Cloud finish syncing first, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.'''

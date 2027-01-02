@@ -1,6 +1,6 @@
 name = "Battlefield 4"
 tab = "Campaign"
-accent = [200, 110, 50]
+color = "copper"
 kind = "Battlefield 4 profile"
 markers = ["/Missions"]
 subtitle = '''PROFSAVE from Documents\Battlefield 4\settings. Campaign difficulty, how often each mission was finished on each difficulty, and score.'''

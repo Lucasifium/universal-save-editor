@@ -1,6 +1,6 @@
 name = "ArcaniA: Gothic 4"
 tab = "Hero"
-accent = [150, 110, 60]
+color = "copper"
 kind = "ArcaniA save"
 markers = ["/Hero/Level", "/Items"]
 subtitle = "A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game."

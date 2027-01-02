@@ -1,6 +1,6 @@
 name = "The Legend of Zelda (NES, emulator saves)"
 tab = "Link"
-accent = [60, 130, 60]
+color = "leaf"
 kind = "The Legend of Zelda (NES) save"
 markers = ["/Info/Slots in use"]
 subtitle = "An NES save from an emulator or a cartridge."

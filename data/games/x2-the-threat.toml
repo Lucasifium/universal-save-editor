@@ -1,6 +1,6 @@
 name = "X2: The Threat"
 tab = "Pilot"
-accent = [90, 130, 190]
+color = "blue"
 kind = "X2: The Threat save"
 markers = ["/Player/Ship", "/Player/Money"]
 subtitle = '''X<number>.sav from Steam\steamapps\common\x2 the threat\save. The credits on your account.'''

@@ -1,6 +1,6 @@
 name = "Mario Kart DS (DS, emulator saves)"
 tab = "Records"
-accent = [210, 60, 60]
+color = "coral"
 kind = "Mario Kart DS save"
 markers = []
 subtitle = "The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission."

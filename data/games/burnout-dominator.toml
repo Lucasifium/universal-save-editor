@@ -1,6 +1,6 @@
 name = "Burnout Dominator"
 tab = "Driver"
-accent = [210, 70, 40]
+color = "coral"
 kind = "Burnout Dominator save"
 markers = ["/Driver/Dominator points"]
 

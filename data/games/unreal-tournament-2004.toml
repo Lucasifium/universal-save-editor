@@ -1,6 +1,6 @@
 name = "Unreal Tournament 2004"
 tab = "Profile"
-accent = [80, 120, 200]
+color = "blue"
 kind = "Unreal Tournament 2004 save"
 markers = ["/Player/Credits"]
 subtitle = '''SP_ and your profile name, ending in .uvx, from the Saves folder. Credits and career stats.'''

@@ -1,6 +1,6 @@
 name = "Mad Maestro! (PlayStation 2)"
 tab = "Unlocks"
-accent = [140, 60, 120]
+color = "orchid"
 kind = "Mad Maestro! save"
 markers = ["/Bonus games"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change free play songs, bonus games, and music room."

@@ -1,6 +1,6 @@
 name = "Hexen"
 tab = "Hero"
-accent = [110, 80, 50]
+color = "copper"
 kind = "Hexen save"
 markers = ["/Hero/Blue mana"]
 subtitle = '''The .hxs file of a save. Mana, weapons and carried items.'''

@@ -1,6 +1,6 @@
 name = "You Are Empty"
 tab = "Player"
-accent = [130, 120, 90]
+color = "brass"
 kind = "You Are Empty save"
 markers = ["/Player/Health"]
 subtitle = '''Save<N>.ds2gsf from Documents\My Games\YaE\savegames. Health, armor and the spare rounds for each weapon.'''

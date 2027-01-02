@@ -1,6 +1,6 @@
 name = "FAST RMX (Switch)"
 tab = "Racing"
-accent = [230, 120, 30]
+color = "copper"
 kind = "FAST RMX save"
 markers = []
 subtitle = "save.bin from the game's save folder. Vehicles, cups and online points."

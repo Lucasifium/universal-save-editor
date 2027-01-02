@@ -1,6 +1,6 @@
 name = "Tokyo Mirage Sessions #FE Encore (Switch)"
 tab = "Party"
-accent = [200, 70, 130]
+color = "orchid"
 kind = "Tokyo Mirage Sessions save"
 markers = []
 

@@ -1,6 +1,6 @@
 name = "Yuppie Psycho"
 tab = "Brian"
-accent = [190, 70, 70]
+color = "coral"
 kind = "Yuppie Psycho save"
 markers = ["/Credits"]
 subtitle = '''save_<time> (one file per save, named after it) from <game folder>\saves. Credits, and how many of each item you carry.'''

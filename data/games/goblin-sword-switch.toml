@@ -1,6 +1,6 @@
 name = "Goblin Sword (Switch)"
 tab = "Hero"
-accent = [120, 180, 70]
+color = "leaf"
 kind = "INI / config"
 markers = ["/gs_section/gem_bank"]
 subtitle = '''gs_data from the game's save data. Gems, crowns and the treasures found.'''

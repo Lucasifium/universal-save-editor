@@ -1,6 +1,6 @@
 name = "Costume Quest 2"
 tab = "Party"
-accent = [120, 70, 180]
+color = "violet"
 kind = "Costume Quest 2 save"
 markers = ["/Experience"]
 subtitle = '''auto.sav from %APPDATA%\Doublefine\CostumeQuest2. Candy, experience, costume patterns, pieces and upgrades.'''

@@ -1,6 +1,6 @@
 name = "Resident Evil: Dead Aim (PlayStation 2)"
 tab = "Survivors"
-accent = [130, 40, 40]
+color = "coral"
 kind = "Resident Evil Dead Aim save"
 markers = ["/Info/Slots in use"]
 subtitle = "The memory card file of an emulator, or one save taken from it."

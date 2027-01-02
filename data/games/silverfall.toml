@@ -1,6 +1,6 @@
 name = "Silverfall"
 tab = "Character"
-accent = [90, 110, 130]
+color = "blue"
 kind = "Silverfall character"
 markers = ["/Character/Attribute points to spend"]
 subtitle = '''A character's .plr file, in the save folder of the game. Gold, points to spend, attributes and experience.'''

@@ -1,6 +1,6 @@
 name = "Age of Pirates 2: City of Abandoned Ships"
 tab = "Ship's captain"
-accent = [60, 150, 140]
+color = "teal"
 kind = "Age of Pirates 2: City of Abandoned Ships save"
 markers = ["/Captain/Money"]
 subtitle = '''<save> (one file per save, named after it) from <game folder>\SAVE. Money, level, reputation, health, skills, attributes, the ship, its crew and cargo.'''

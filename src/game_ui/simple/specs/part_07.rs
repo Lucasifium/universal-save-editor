@@ -5,7 +5,7 @@ use super::super::{List, Max, Section, Shape, Spec, Table};
 pub(super) const WINDWAKER: Spec = Spec {
     name: "The Legend of Zelda: The Wind Waker",
     tab: "Link",
-    accent: (40, 150, 170),
+    color: "sky",
     kind: Some(crate::fmt::windwaker::KIND),
     markers: &[],
     subtitle: "An emulator's or Dolphin's .gci save. Per slot: health, magic, rupees, the equipment and wallet, every item and bag, the quantities, the figurines, the dungeons' maps, compasses and keys, and the events (Big Octos, mini-games, postbox and more). The sword, shield and bracelet flags follow the equipment you pick.",
@@ -1443,7 +1443,7 @@ pub(super) const WINDWAKER: Spec = Spec {
 pub(super) const WIZARD_OF_LEGEND: Spec = Spec {
     name: "Wizard of Legend",
     tab: "Wizard",
-    accent: (110, 90, 200),
+    color: "indigo",
     kind: Some(".NET BinaryFormatter (GameData)"),
     markers: &["/platinumWallet/balance", "/outfitDataDictionary"],
     subtitle: "GameData.gd from AppData\\LocalLow\\Contingent99\\Wizard of Legend (.NET BinaryFormatter, read and written in place). Chaos gems, play time, outfits, arcana and relics.",
@@ -1482,7 +1482,7 @@ pub(super) const WIZARD_OF_LEGEND: Spec = Spec {
 pub(super) const RAFT: Spec = Spec {
     name: "Raft",
     tab: "World",
-    accent: (50, 150, 190),
+    color: "sky",
     kind: Some(".NET BinaryFormatter (RGD_Game)"),
     markers: &["/World/DayCounter", "/TimePlayedSeconds"],
     subtitle: "A world .rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\World. Day, time, weather and game mode, the items in every storage box, and the recipes learned and left to learn.",
@@ -1506,7 +1506,7 @@ pub(super) const RAFT: Spec = Spec {
 pub(super) const RAFT_PLAYER: Spec = Spec {
     name: "Raft",
     tab: "Player",
-    accent: (50, 150, 190),
+    color: "sky",
     kind: Some(".NET BinaryFormatter (RGD_Users)"),
     markers: &["/Users"],
     subtitle: "RGD_Users.rgd from AppData\\LocalLow\\Redbeet Interactive\\Raft\\User\\<id>\\Player (.NET BinaryFormatter, read and written in place). Health, hunger and thirst, and the hotbar and inventory of the player in every world, by item name, with a Max crafting materials button.",
@@ -1520,7 +1520,7 @@ pub(super) const RAFT_PLAYER: Spec = Spec {
 pub(super) const MAGICRAFT: Spec = Spec {
     name: "Magicraft",
     tab: "Wizard",
-    accent: (150, 90, 210),
+    color: "violet",
     kind: None,
     markers: &["/magicCrystalCount", "/ancientBloodCount"],
     subtitle: "WorldData0.Json (1, 2) from AppData\\LocalLow\\<company>\\Magicraft (the game's XOR key is removed and put back). Magic crystals, ancient blood, chaos cores and the permanent upgrade levels.",
@@ -1551,7 +1551,7 @@ pub(super) const MAGICRAFT: Spec = Spec {
 pub(super) const AOT1: Spec = Spec {
     name: "Attack on Titan (A.O.T.: Wings of Freedom)",
     tab: "Resources",
-    accent: (150, 110, 60),
+    color: "copper",
     kind: Some(crate::fmt::aot::KIND1),
     markers: &["/Resources/Funds"],
     subtitle: "atwin0000.dat from Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA. Your funds and the quantity of every item you own; the stream cipher and word checksum are handled.",
@@ -1564,7 +1564,7 @@ pub(super) const AOT1: Spec = Spec {
 pub(super) const AOT2: Spec = Spec {
     name: "Attack on Titan 2",
     tab: "Resources",
-    accent: (150, 110, 60),
+    color: "copper",
     kind: Some(crate::fmt::aot::KIND2),
     markers: &["/Skills"],
     subtitle: "Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 999 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999,999). Unlock all soldiers opens camaraderie for the soldiers still shown as \"?\".",
@@ -1933,7 +1933,7 @@ pub(super) const AOT2: Spec = Spec {
 pub(super) const DW7XL: Spec = Spec {
     name: "Dynasty Warriors 7: Xtreme Legends Definitive Edition",
     tab: "Army",
-    accent: (170, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::dw7xl::KIND),
     markers: &["/Army/Gold"],
     subtitle: "save.dat from Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata. Gold and each officer's Health, Attack, Defense, Power, Speed and skill points; the stream cipher and word checksum are handled.",
@@ -1946,7 +1946,7 @@ pub(super) const DW7XL: Spec = Spec {
 pub(super) const WO3U: Spec = Spec {
     name: "Warriors Orochi 3 Ultimate Definitive Edition",
     tab: "Resources",
-    accent: (120, 70, 150),
+    color: "violet",
     kind: Some(crate::fmt::wo3u::KIND),
     markers: &["/Resources/Growth Points"],
     subtitle: "SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS OROCHI 3 Ultimate\\SAVEDATA. Growth Points, Gems, each officer's Health, Musou, Attack, Defense and Speed, and the weapon attribute orbs and crafting materials you own.",
@@ -1974,7 +1974,7 @@ pub(super) const WO3U: Spec = Spec {
 pub(super) const SW5: Spec = Spec {
     name: "Samurai Warriors 5",
     tab: "Resources",
-    accent: (190, 50, 60),
+    color: "rose",
     kind: Some(crate::fmt::sw5::KIND),
     markers: &["/Resources/Gold"],
     subtitle: "SAVEDATA00.BIN from Documents\\KoeiTecmo\\SAMURAI WARRIORS 5\\Savedata (made in My Castle). Gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the castle's lumber, mineral and fabric. Decrypted with your Steam account number.",
@@ -1996,7 +1996,7 @@ pub(super) const SW5: Spec = Spec {
 pub(super) const WAS: Spec = Spec {
     name: "Warriors All-Stars",
     tab: "Campaigns",
-    accent: (210, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::stars::KIND),
     markers: &[],
     subtitle: "SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each campaign slot in use.",
@@ -2029,7 +2029,7 @@ pub(super) const WAS: Spec = Spec {
 pub(super) const WO1: Spec = Spec {
     name: "Warriors Orochi",
     tab: "Army",
-    accent: (110, 60, 140),
+    color: "violet",
     kind: Some(crate::fmt::wo1::KIND),
     markers: &["/Army/Growth Points"],
     subtitle: "save.dat from Documents\\KOEI\\Warriors OROCHI\\Savedata (the original 2008 release). The shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is handled.",
@@ -2042,7 +2042,7 @@ pub(super) const WO1: Spec = Spec {
 pub(super) const SAMURAI2: Spec = Spec {
     name: "Samurai Warriors 2",
     tab: "Army",
-    accent: (180, 70, 50),
+    color: "coral",
     kind: Some(crate::fmt::sw2::KIND),
     markers: &["/Army/Money"],
     subtitle: "save.dat from Documents\\KOEI\\Samurai Warriors 2 (the original 2008 release). Money and the stored stats of each unlocked officer; the checksum is handled.",
@@ -2055,7 +2055,7 @@ pub(super) const SAMURAI2: Spec = Spec {
 pub(super) const DW4H: Spec = Spec {
     name: "Dynasty Warriors 4 Hyper",
     tab: "Officers",
-    accent: (160, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::dw4h::KIND),
     markers: &["/Difficulty", "/Officers"],
     subtitle: "save.dat from Documents\\KOEI\\Dynasty Warriors 4 Hyper\\Savedata. The difficulty, each officer's life, Musou, attack, defense, experience and weapon experience, and the level of every item; the checksum is handled.",

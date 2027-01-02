@@ -1,6 +1,6 @@
 name = "Gravity Rush 2 (PS4, decrypted saves)"
 tab = "Kat"
-accent = [200, 60, 70]
+color = "rose"
 kind = "Gravity Rush 2 save"
 markers = []
 subtitle = "data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes."

@@ -1,6 +1,6 @@
 name = "Bloodstained: Ritual of the Night"
 tab = "Bloodstained"
-accent = [150, 40, 80]
+color = "rose"
 kind = "Unreal Engine save (PBSaveGameData)"
 markers = ["/Info/AreaID", "/InventoryData"]
 subtitle = '''Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag.'''

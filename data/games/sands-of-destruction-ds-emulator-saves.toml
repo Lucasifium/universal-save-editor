@@ -1,6 +1,6 @@
 name = "Sands of Destruction (DS, emulator saves)"
 tab = "Characters"
-accent = [200, 160, 90]
+color = "brass"
 kind = "Sands of Destruction save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

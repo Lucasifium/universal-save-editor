@@ -1,6 +1,6 @@
 name = "Fort Zombie"
 tab = "Fort"
-accent = [110, 130, 70]
+color = "leaf"
 kind = "XML"
 markers = ["/GameSaveData/BaseManager", "/GameSaveData/HumanManager", "/GameSaveData/ZombieClock"]
 subtitle = '<name>.sav (one file per slot) from Documents\Fort Zombie Saved Games. Survivor stats and health, supplies and generators. Stats, health, food, fuel and medicine are in thousandths.'

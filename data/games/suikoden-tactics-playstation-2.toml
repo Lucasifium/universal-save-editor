@@ -1,6 +1,6 @@
 name = "Suikoden Tactics (PlayStation 2)"
 tab = "Party"
-accent = [70, 130, 110]
+color = "jade"
 kind = "Suikoden Tactics save"
 markers = ["/Party/Potch", "/Runes"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag."

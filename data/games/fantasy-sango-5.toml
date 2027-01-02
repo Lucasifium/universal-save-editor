@@ -1,6 +1,6 @@
 name = "Fantasy Sango 5"
 tab = "Heroes"
-accent = [190, 90, 60]
+color = "coral"
 kind = "Fantasy Sango 5 save"
 markers = ["/Party/Money"]
 subtitle = '''A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes.'''

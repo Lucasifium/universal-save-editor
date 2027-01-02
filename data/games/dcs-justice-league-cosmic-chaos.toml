@@ -1,6 +1,6 @@
 name = "DC's Justice League: Cosmic Chaos"
 tab = "Heroes"
-accent = [70, 90, 200]
+color = "indigo"
 markers = ["/game/inventoryChunk/currencies", "/game/inventoryChunk/comicBookPages", "/game/levelAndLocationChunk"]
 subtitle = "PlayerPrefs (.reg)."
 tiles = [

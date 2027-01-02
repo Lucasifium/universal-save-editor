@@ -1,6 +1,6 @@
 name = "Weapon Shop Fantasy"
 tab = "Shop"
-accent = [190, 140, 60]
+color = "brass"
 kind = "SQLite database"
 markers = ["/user_data/0/money", "/user_data/0/CraftingNumber", "/stuff/0/STR_EXP", "/CraftAvailable"]
 tiles = [

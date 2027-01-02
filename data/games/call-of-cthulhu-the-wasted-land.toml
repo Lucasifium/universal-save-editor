@@ -1,6 +1,6 @@
 name = "Call of Cthulhu: The Wasted Land"
 tab = "Investigators"
-accent = [80, 120, 90]
+color = "jade"
 kind = "Call of Cthulhu: The Wasted Land save"
 markers = ["/Investigators"]
 subtitle = '''lastTurn.data and levelStart.data. The health of each investigator.'''

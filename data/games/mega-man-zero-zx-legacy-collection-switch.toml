@@ -1,6 +1,6 @@
 name = "Mega Man Zero/ZX Legacy Collection (Switch)"
 tab = "Zero"
-accent = [70, 150, 110]
+color = "jade"
 kind = "Mega Man Zero/ZX Legacy Collection save"
 markers = []
 subtitle = "A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4."

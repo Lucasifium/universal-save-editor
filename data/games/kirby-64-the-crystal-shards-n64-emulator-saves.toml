@@ -1,6 +1,6 @@
 name = "Kirby 64: The Crystal Shards (N64, emulator saves)"
 tab = "Kirby"
-accent = [220, 110, 160]
+color = "orchid"
 kind = "Kirby 64 save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage."

@@ -1,6 +1,6 @@
 name = "Xin Shenqi Chuanshuo 3"
 tab = "Party"
-accent = [90, 120, 170]
+color = "blue"
 kind = "Xin Shenqi Chuanshuo 3 save"
 markers = ["/Story/Money", "/Party"]
 subtitle = '''fs<slot>.sav. Money, experience and items.'''

@@ -1,6 +1,6 @@
 name = "Gunfire Reborn"
 tab = "Heroes"
-accent = [230, 120, 50]
+color = "copper"
 kind = "Gunfire Reborn save"
 markers = ["/活动/Cash", "/英雄/Hero/Item"]
 subtitle = 'user_1.dat from Steam\userdata\<your id>\1217060\remote. Soul Essence and the level of each hero you have unlocked.'

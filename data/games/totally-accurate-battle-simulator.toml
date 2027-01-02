@@ -1,6 +1,6 @@
 name = "Totally Accurate Battle Simulator"
 tab = "TABS"
-accent = [90, 160, 210]
+color = "blue"
 kind = ".NET BinaryFormatter (TABSSave)"
 markers = ["/m_UnlockedSecrets"]
 subtitle = '''tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked.'''

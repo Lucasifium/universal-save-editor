@@ -1,6 +1,6 @@
 name = "Sword Art Online: Fatal Bullet"
 tab = "Inventory"
-accent = [70, 140, 220]
+color = "blue"
 kind = "Sword Art Online: Fatal Bullet save"
 markers = ["/Inventory"]
 subtitle = "SaveData.sav in %LOCALAPPDATA%\\SAOFB\\Saved\\SaveGames. How many of every weapon, costume, accessory, bullet and material you own."

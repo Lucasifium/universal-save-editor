@@ -1,6 +1,6 @@
 name = "Call of Duty: Ghosts"
 tab = "Player"
-accent = [96, 116, 132]
+color = "blue"
 kind = "Call of Duty: Ghosts save"
 markers = ["/Player/Health"]
 subtitle = '''savegame.svg, from players2 in the game's folder. Health, difficulty, ammo and grenades.'''

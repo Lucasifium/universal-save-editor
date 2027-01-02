@@ -1,6 +1,6 @@
 name = "Raptor: Call of the Shadows"
 tab = "Pilot"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Raptor: Call of the Shadows save"
 markers = ["/Pilot/Money", "/Pilot/Call sign"]
 tiles = [

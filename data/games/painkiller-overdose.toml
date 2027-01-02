@@ -1,6 +1,6 @@
 name = "Painkiller: Overdose"
 tab = "Belial"
-accent = [170, 60, 40]
+color = "coral"
 kind = "Painkiller: Overdose save"
 markers = ["/Belial/Gold"]
 subtitle = '''A .OverdoseSave file from the Saves folder. Gold.'''

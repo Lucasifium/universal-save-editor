@@ -1,6 +1,6 @@
 name = "Realms of Arkania: Shadows over Riva"
 tab = "Party"
-accent = [90, 140, 90]
+color = "leaf"
 kind = "Realms of Arkania: Shadows over Riva save"
 markers = ["/Characters"]
 

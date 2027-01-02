@@ -1,6 +1,6 @@
 name = "Bright Memory"
 tab = "Player"
-accent = [200, 80, 60]
+color = "coral"
 kind = "Unreal Engine save (VRSave_C)"
 markers = ["/ID1_NowAmmo", "/OpenSkillLitNumber", "/BM_Chapter"]
 subtitle = "VRSave.sav."

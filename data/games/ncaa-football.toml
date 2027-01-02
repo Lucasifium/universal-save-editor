@@ -1,6 +1,6 @@
 name = "NCAA Football 06 and 07"
 tab = "Roster"
-accent = [190, 90, 50]
+color = "coral"
 kind = "NCAA Football save (PlayStation 2)"
 markers = []
 subtitle = "A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31."

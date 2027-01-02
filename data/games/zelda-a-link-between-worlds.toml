@@ -1,6 +1,6 @@
 name = "The Legend of Zelda: A Link Between Worlds"
 tab = "Link"
-accent = [70, 140, 80]
+color = "leaf"
 kind = "A Link Between Worlds save"
 markers = []
 subtitle = "One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles."

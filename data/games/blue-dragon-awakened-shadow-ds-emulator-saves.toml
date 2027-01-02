@@ -1,6 +1,6 @@
 name = "Blue Dragon: Awakened Shadow (DS, emulator saves)"
 tab = "Party"
-accent = [50, 90, 200]
+color = "blue"
 kind = "Blue Dragon: Awakened Shadow save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

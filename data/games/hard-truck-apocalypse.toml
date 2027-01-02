@@ -1,6 +1,6 @@
 name = "Hard Truck Apocalypse"
 tab = "Truck"
-accent = [190, 120, 60]
+color = "copper"
 kind = "XML"
 markers = ["/General/DynamicScene/Object/=?@Prototype=player/@Money", "/General/GUI"]
 subtitle = '''currentmap.xml from <install folder>\data\profiles. Money, and the condition, fuel and stats of the truck and its guns.'''

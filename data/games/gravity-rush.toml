@@ -1,6 +1,6 @@
 name = "Gravity Rush"
 tab = "Kat"
-accent = [200, 60, 70]
+color = "rose"
 kind = "Gravity Rush save"
 markers = []
 subtitle = "data0000.bin and the files beside it, taken off the console unlocked."

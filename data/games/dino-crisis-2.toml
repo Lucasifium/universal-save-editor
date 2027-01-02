@@ -1,6 +1,6 @@
 name = "Dino Crisis 2"
 tab = "Player"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Dino Crisis 2 save"
 markers = ["/Player/Extinction points"]
 subtitle = '''A SAVE file from the game folder. Health, extinction points, ammo and items.'''

@@ -1,6 +1,6 @@
 name = "Myst III: Exile"
 tab = "Items"
-accent = [160, 110, 70]
+color = "copper"
 kind = "Myst III save"
 markers = ["/Game/Zip mode"]
 subtitle = '''SAVEGAME\<name>.M3S in the game's folder. The books and pages you carry, play time and zip mode.'''

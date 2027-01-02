@@ -1,6 +1,6 @@
 name = "Yooka-Laylee"
 tab = "Player"
-accent = [90, 190, 90]
+color = "leaf"
 markers = ["/player/unspentPagies", "/player/paidTrowza"]
 subtitle = 'slot0.dat (1, 2) from AppData\LocalLow\Playtonic Ltd\Yooka-Laylee. Unspent Pagies, the quills already paid to Trowzer, and the health, energy and play coin totals. What you collected in each world stays in the Tree.'
 tiles = [

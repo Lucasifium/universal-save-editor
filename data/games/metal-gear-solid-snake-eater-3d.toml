@@ -1,6 +1,6 @@
 name = "Metal Gear Solid: Snake Eater 3D"
 tab = "Snake"
-accent = [100, 120, 70]
+color = "leaf"
 kind = "Metal Gear Solid: Snake Eater 3D save"
 markers = ["/Medical supplies"]
 subtitle = '''The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it.'''

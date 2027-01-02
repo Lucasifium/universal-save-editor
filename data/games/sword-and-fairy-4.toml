@@ -1,6 +1,6 @@
 name = "Sword and Fairy 4"
 tab = "Party"
-accent = [70, 130, 190]
+color = "blue"
 kind = "Sword and Fairy 4 save"
 markers = ["/Heroes/Yun Tianhe"]
 subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''

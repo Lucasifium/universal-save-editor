@@ -1,6 +1,6 @@
 name = "Rhythm Tengoku"
 tab = "Games"
-accent = [240, 180, 40]
+color = "brass"
 kind = "Rhythm Tengoku save"
 markers = []
 

@@ -1,6 +1,6 @@
 name = "Bookworm Adventures"
 tab = "Lex"
-accent = [120, 150, 80]
+color = "leaf"
 kind = "Bookworm Adventures save"
 markers = ["/Totals/Words spelled"]
 subtitle = '''*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics.'''

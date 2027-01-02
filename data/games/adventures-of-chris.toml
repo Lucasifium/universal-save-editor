@@ -1,6 +1,6 @@
 name = "The Adventures of Chris"
 tab = "Chris"
-accent = [240, 170, 60]
+color = "brass"
 kind = "XML"
 markers = ["/gameData/@maxBalloons", "/gameData/@cookies"]
 subtitle = '''save1v2.aoc (one file per slot) from AppData\LocalLow\Guin Entertainment LLC\Adventures of Chris. Health, balloons, magic and cookies.'''

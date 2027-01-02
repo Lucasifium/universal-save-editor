@@ -1,6 +1,6 @@
 name = "Jitsu Squad"
 tab = "Characters"
-accent = [220, 110, 30]
+color = "copper"
 kind = "JSON"
 markers = ["/CHARACTERS", "/ARCADE_SAVE", "/UNLOCKED_ASSISTS/LOOT_ASSIST_ADAM"]
 subtitle = '''save.dat from %LOCALAPPDATA%\Jitsu_Squad. Level, health and SP level, scrolls, lives and score of every character.'''

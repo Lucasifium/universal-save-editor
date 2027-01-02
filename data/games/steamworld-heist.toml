@@ -1,6 +1,6 @@
 name = "SteamWorld Heist"
 tab = "Ship"
-accent = [190, 120, 60]
+color = "copper"
 kind = "SteamWorld Heist save"
 markers = ["/Ship/Water", "/Crew"]
 subtitle = '''savegame_<slot>.dat from Documents\My Games\SteamWorld Heist. Water, room in the inventory and each crew member's experience. New abilities arrive after the next mission.'''

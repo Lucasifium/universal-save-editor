@@ -1,6 +1,6 @@
 name = "Shade: Wrath of Angels"
 tab = "Player"
-accent = [120, 40, 60]
+color = "rose"
 kind = "Shade: Wrath of Angels save"
 markers = ["/Player/Sword level"]
 subtitle = '''A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health and ammo.'''

@@ -1,6 +1,6 @@
 name = "Sid Meier's Civilization (1991)"
 tab = "Civilization"
-accent = [180, 140, 60]
+color = "brass"
 kind = "Civilization save"
 markers = []
 plain = ["/Game/Year"]

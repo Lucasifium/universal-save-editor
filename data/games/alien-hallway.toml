@@ -1,6 +1,6 @@
 name = "Alien Hallway"
 tab = "Profiles"
-accent = [110, 150, 80]
+color = "leaf"
 kind = ".NET BinaryFormatter (ProfileManager)"
 markers = ["/m_profiles/0/m_upgradeData", "/m_profiles/0/m_levelsStatistic", "/CurrentProfileName"]
 tiles = [

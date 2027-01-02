@@ -1,6 +1,6 @@
 name = "Dark Deity"
 tab = "Party"
-accent = [110, 70, 150]
+color = "violet"
 kind = "INI / config"
 markers = ["/Characters/0/1", "/Storage", "/Game Data/0/1"]
 subtitle = '''Save<N>.ini (one file per slot) from %LOCALAPPDATA%\Dark_Deity. Gold, and the level, experience and health of every character.'''

@@ -1,6 +1,6 @@
 name = "Evil Genius"
 tab = "Base"
-accent = [190, 60, 60]
+color = "coral"
 kind = "Evil Genius save"
 markers = ["/Base/Money", "/Agencies"]
 subtitle = '''A .lay file from DynamicResources\Layouts in the game's folder. Money goes as high as the strongrooms can hold: another stack of gold makes room for 400,000. Health, loyalty and the rest go up to each minion type's own maximum.'''

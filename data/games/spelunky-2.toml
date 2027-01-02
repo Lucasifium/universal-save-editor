@@ -1,6 +1,6 @@
 name = "Spelunky 2"
 tab = "Journal"
-accent = [200, 130, 50]
+color = "copper"
 kind = "Spelunky 2 save"
 markers = ["/Characters", "/Journal"]
 subtitle = '''savegame.sav in the game's own folder. Tick characters, journal entries and Terra Tunnel's shortcuts.'''

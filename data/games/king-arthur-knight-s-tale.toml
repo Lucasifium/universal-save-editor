@@ -1,6 +1,6 @@
 name = "King Arthur: Knight's Tale"
 tab = "Camelot"
-accent = [190, 150, 60]
+color = "brass"
 kind = "King Arthur save (C2AR)"
 markers = ["/Adventure.cfg/Gold", "/Adventure.cfg/Heroes"]
 subtitle = '''A .sav from Documents\NeocoreGames\KA_KT\Users\<Steam id>\Save. Gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings and every hero's level, experience and skill points.'''

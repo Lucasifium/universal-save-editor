@@ -1,6 +1,6 @@
 name = "I Have No Mouth, and I Must Scream"
 tab = "Survivors"
-accent = [150, 70, 50]
+color = "coral"
 kind = "I Have No Mouth, and I Must Scream save"
 markers = ["/Barometer/Gorrister"]
 subtitle = 'ihnm.s<NN> from the ScummVM saves folder. The spiritual barometer of each survivor.'

@@ -1,6 +1,6 @@
 name = "POSTAL 4: No Regerts"
 tab = "The Dude"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Unreal Engine save (BP_P4SaveGame_C)"
 markers = ["/InventoryData", "/CurrentDay", "/HealthAmount"]
 subtitle = '''ManualSave_<n>.sav, AutoSave_<n>.sav or QuickSave.sav from %LOCALAPPDATA%\Postal4\Saved\SaveGames. Health, armor, ammo, money and items.'''

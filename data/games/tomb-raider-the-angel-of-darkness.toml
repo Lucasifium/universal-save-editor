@@ -1,6 +1,6 @@
 name = "Tomb Raider: The Angel of Darkness"
 tab = "Lara"
-accent = [90, 80, 110]
+color = "violet"
 kind = "Tomb Raider: The Angel of Darkness PC save"
 markers = ["/Lara/Money"]
 subtitle = "You can change the money, health items and ammunition."

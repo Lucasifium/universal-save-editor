@@ -1,6 +1,6 @@
 name = "Evil Under the Sun"
 tab = "Story"
-accent = [200, 150, 70]
+color = "brass"
 kind = "Evil Under the Sun save"
 markers = ["/Entries"]
 subtitle = '''The state of the story under the names the game itself uses.'''

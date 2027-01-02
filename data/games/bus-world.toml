@@ -1,6 +1,6 @@
 name = "Bus World"
 tab = "Driver"
-accent = [230, 170, 40]
+color = "brass"
 markers = ["/StringData/0/Value/boughtBusesIds", "/StringData/0/Value/unlockedScenariosIDs", "/IntData"]
 subtitle = "saveData.sav from the game's save folder. Driver level and experience."
 tiles = [

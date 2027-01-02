@@ -1,6 +1,6 @@
 name = "Clustertruck (Switch)"
 tab = "Levels"
-accent = [240, 140, 50]
+color = "copper"
 markers = ["/_intDict/0/key", "/_floatDict/0/key", "/_stringDict/0/key"]
 subtitle = '''Progress from the game's save data. Ability points, open levels and the abilities you have bought.'''
 tiles = [

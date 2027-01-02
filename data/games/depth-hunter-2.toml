@@ -1,6 +1,6 @@
 name = "Depth Hunter 2: Deep Dive"
 tab = "Diver"
-accent = [40, 140, 200]
+color = "blue"
 kind = "Depth Hunter 2 profile"
 markers = ["/Coins", "/Gold coins"]
 subtitle = '''default (one file per slot) from Documents\DepthHunterDeepDive. Coins, gold coins and experience.'''

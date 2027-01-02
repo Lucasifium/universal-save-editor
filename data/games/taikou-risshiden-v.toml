@@ -1,6 +1,6 @@
 name = "Taikou Risshiden V"
 tab = "Hero"
-accent = [180, 120, 50]
+color = "copper"
 kind = "Taikou Risshiden V save"
 markers = ["/Hero/Savings", "/Castles"]
 subtitle = '''A .TR5 save. Your money and savings, and the garrison of every castle.'''

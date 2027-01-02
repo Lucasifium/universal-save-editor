@@ -1,6 +1,6 @@
 name = "The Dark Queen of Krynn (Amiga)"
 tab = "Character"
-accent = [130, 60, 140]
+color = "violet"
 kind = "The Dark Queen of Krynn character"
 markers = []
 subtitle = "One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money."

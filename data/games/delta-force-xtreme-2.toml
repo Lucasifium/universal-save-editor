@@ -1,6 +1,6 @@
 name = "Delta Force: Xtreme 2"
 tab = "Missions"
-accent = [90, 120, 95]
+color = "leaf"
 kind = "Delta Force: Xtreme 2 save"
 markers = ["/Missions"]
 subtitle = '''The missions each player has finished.'''

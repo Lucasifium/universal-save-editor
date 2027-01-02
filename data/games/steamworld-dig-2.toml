@@ -1,6 +1,6 @@
 name = "SteamWorld Dig 2"
 tab = "Artifacts"
-accent = [200, 140, 60]
+color = "copper"
 kind = "SteamWorld Dig 2 save"
 markers = []
 subtitle = '''savegame_00<number>.dat.'''

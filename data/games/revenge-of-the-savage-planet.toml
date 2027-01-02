@@ -1,6 +1,6 @@
 name = "Revenge of the Savage Planet"
 tab = "Stash"
-accent = [230, 90, 130]
+color = "rose"
 kind = "Unreal Engine save (TowersPlayerSaveGame)"
 markers = ["/SaveGameData/HomeSaveData", "/SaveGameData/LootStashInventoryItems"]
 subtitle = 'PlayerSave_N.sav from %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames. The resources in the stash and the items in the bag.'

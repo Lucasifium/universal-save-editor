@@ -1,6 +1,6 @@
 name = "Spore"
 tab = "Ship"
-accent = [70, 150, 90]
+color = "leaf"
 kind = "Spore save"
 markers = ["/Save/Type"]
 subtitle = '''From %APPDATA%\SPORE\Games\Game0. A planet's .spo file has the ship's tools and spice for the Space Stage, and stars.db has the Sporebucks of every empire you have played. A tool or spice has to be on board before its amount can be changed.'''

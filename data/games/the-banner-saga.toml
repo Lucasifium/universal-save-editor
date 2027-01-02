@@ -1,6 +1,6 @@
 name = "The Banner Saga"
 tab = "Caravan"
-accent = [200, 160, 80]
+color = "brass"
 markers = ["/=?saga_id=saga1/caravans/0/legend/renown", "/cast_info"]
 subtitle = '''resume.save.json or a sav_*.save.json from %APPDATA%\TheBannerSaga\Local Store\save\saga1. Each caravan's renown, supplies, morale and people, and every hero's ranks gained, kills and stat bonuses.'''
 tiles = [

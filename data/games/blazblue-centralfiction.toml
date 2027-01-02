@@ -1,6 +1,6 @@
 name = "BlazBlue: Centralfiction"
 tab = "Player"
-accent = [40, 80, 170]
+color = "blue"
 kind = "BlazBlue: Centralfiction save"
 markers = ["/Player/P$"]
 subtitle = "You can change the money."

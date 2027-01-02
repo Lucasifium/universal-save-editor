@@ -1,6 +1,6 @@
 name = "Wartales"
 tab = "Company"
-accent = [150, 80, 50]
+color = "coral"
 kind = "Wartales save"
 markers = ["/Company/Krowns", "/Party"]
 subtitle = '''save*.dat from the save folder in the game's Steam folder. Krowns, influence, happiness, valour points, companions, professions, paths, gear and items.'''

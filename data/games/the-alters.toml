@@ -1,6 +1,6 @@
 name = "The Alters"
 tab = "Base"
-accent = [220, 110, 70]
+color = "coral"
 kind = "The Alters save"
 markers = ["/Resources/Metals"]
 subtitle = '''*-day-*.sav from %LOCALAPPDATA%\11bitstudios\TheAlters\Steam\Saved\SaveGames. Every resource in storage, such as metals, organic matter and rapidium, and the items made in the workshop.'''

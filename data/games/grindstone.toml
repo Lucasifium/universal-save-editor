@@ -1,6 +1,6 @@
 name = "Grindstone (Switch)"
 tab = "Resources"
-accent = [200, 90, 60]
+color = "coral"
 markers = ["/ResourceSaves/GEM/Bank", "/GearLoadouts", "/LevelSaves"]
 subtitle = "grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials."
 tiles = [

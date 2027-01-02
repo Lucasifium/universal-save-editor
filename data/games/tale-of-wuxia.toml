@@ -1,6 +1,6 @@
 name = "Tale of Wuxia"
 tab = "Hero"
-accent = [190, 120, 70]
+color = "copper"
 markers = ["/m_iMoney", "/m_iPhysical", "/m_iMood", "/m_iPlotRound"]
 subtitle = '''Save files from the game's SaveData folder.'''
 tiles = [

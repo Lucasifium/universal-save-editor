@@ -1,6 +1,6 @@
 name = "Xenosaga Episode I"
 tab = "Party"
-accent = [80, 110, 180]
+color = "blue"
 kind = "Xenosaga Episode I save"
 markers = ["/Party/Money"]
 

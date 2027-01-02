@@ -1,6 +1,6 @@
 name = "Fatal Frame III: The Tormented"
 tab = "Items"
-accent = [110, 90, 130]
+color = "violet"
 kind = "Fatal Frame III save"
 markers = ["/General/Points"]
 

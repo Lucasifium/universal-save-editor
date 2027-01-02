@@ -1,6 +1,6 @@
 name = "Sanguo Lizhi Zhuan 2"
 tab = "Party"
-accent = [170, 80, 60]
+color = "coral"
 kind = "Sanguo Lizhi Zhuan 2 save"
 markers = ["/Story/Money"]
 subtitle = '''tks<slot>.sav. Money, and the party's HP and MP.'''

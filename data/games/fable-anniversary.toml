@@ -1,6 +1,6 @@
 name = "Fable Anniversary"
 tab = "Hero"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Fable Anniversary save"
 markers = ["/Hero/Gold"]
 subtitle = '''AutoSave or a Manual - Save file in Documents\My Games\FableHD\Saves\<hero>. Morality runs from -2,000 (evil) to 2,000 (good), and the hero ages up to 65. Experience is what is left to spend at the Guild. Renown is the renown earned, which the renown level follows: change both together.'''

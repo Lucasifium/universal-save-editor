@@ -1,6 +1,6 @@
 name = "Mount & Blade: With Fire & Sword"
 tab = "Character"
-accent = [170, 70, 50]
+color = "coral"
 kind = "Mount & Blade: With Fire & Sword save"
 markers = ["/Player/Gold", "/Player/Skills", "/Companions"]
 subtitle = '''sg00.sav and the others from Documents\Mount&Blade With Fire and Sword\Savegames\<module>. New items are plain and go into free inventory slots you can see. Singleplayer saves only.'''

@@ -1,6 +1,6 @@
 name = "Sudeki"
 tab = "Party"
-accent = [70, 110, 190]
+color = "blue"
 kind = "Sudeki save"
 markers = ["/Party/Money"]
 subtitle = '''sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP.'''

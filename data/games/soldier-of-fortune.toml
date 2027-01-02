@@ -1,6 +1,6 @@
 name = "Soldier of Fortune"
 tab = "Player"
-accent = [130, 110, 70]
+color = "brass"
 kind = "Soldier of Fortune save"
 markers = ["/Player/Health"]
 subtitle = '''save<NN>.sof from user\save. Health, armor, ammunition and items.'''

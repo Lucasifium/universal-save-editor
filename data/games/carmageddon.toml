@@ -1,6 +1,6 @@
 name = "Carmageddon"
 tab = "Career"
-accent = [190, 50, 40]
+color = "coral"
 kind = "Carmageddon save"
 markers = ["/Career/Credits"]
 subtitle = '''SAVE0 to SAVE7 from the SAVEGAME folder. Credits, rank and upgrades.'''

@@ -1,6 +1,6 @@
 name = "Pokémon Conquest"
 tab = "Pokémon"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Pokémon Conquest save"
 markers = []
 

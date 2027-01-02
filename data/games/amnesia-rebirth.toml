@@ -1,6 +1,6 @@
 name = "Amnesia: Rebirth"
 tab = "Items"
-accent = [190, 150, 80]
+color = "brass"
 kind = "Amnesia: Rebirth save"
 markers = []
 subtitle = '''*.sav from Documents\My Games\Amnesia Rebirth\Main\<user>. The amount of everything Tasi carries: matchbooks, oil, laudanum and the rest.'''

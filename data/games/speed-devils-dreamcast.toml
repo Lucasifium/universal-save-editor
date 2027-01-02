@@ -1,6 +1,6 @@
 name = "Speed Devils (Dreamcast)"
 tab = "Driver"
-accent = [200, 50, 40]
+color = "coral"
 kind = "Speed Devils (Dreamcast) save"
 markers = []
 subtitle = '''A .vms or .dci file from a Dreamcast memory card. Your driver's money.'''

@@ -1,6 +1,6 @@
 name = "The World Ends with You (DS, emulator saves)"
 tab = "Characters"
-accent = [210, 90, 40]
+color = "coral"
 kind = "The World Ends with You save"
 markers = ["/Yen"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

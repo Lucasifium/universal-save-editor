@@ -1,6 +1,6 @@
 name = "Crying Suns"
 tab = "Run"
-accent = [60, 100, 160]
+color = "blue"
 kind = "JSON"
 markers = ["/scrapAmount", "/commandoAmount"]
 subtitle = '''runstate_data (one folder per slot) from AppData\LocalLow\Alt Shift\Crying Suns\saves\save<N>. Scrap, Neo-N and commandos of the current run.'''

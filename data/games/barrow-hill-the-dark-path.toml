@@ -1,6 +1,6 @@
 name = "Barrow Hill: The Dark Path"
 tab = "Inventory"
-accent = [110, 130, 90]
+color = "leaf"
 kind = "Wintermute Engine save"
 markers = ["/Story/bhrstage/Value"]
 subtitle = 'save<NNN>.tdps from Saved Games\The Dark Path. Items, and the state of the story under the names the game uses.'

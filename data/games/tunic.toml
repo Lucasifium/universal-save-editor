@@ -1,6 +1,6 @@
 name = "TUNIC"
 tab = "Fox"
-accent = [230, 140, 50]
+color = "copper"
 kind = "TUNIC save"
 markers = ["/inventory quantity MoneySmall", "/playtime"]
 subtitle = '''A .tunic file from AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. The game writes a new file at every rest, so edit the newest one.'''

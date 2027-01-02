@@ -1,6 +1,6 @@
 name = "Descent II"
 tab = "Ship"
-accent = [190, 60, 40]
+color = "coral"
 kind = "Descent II save"
 markers = ["/Ship"]
 

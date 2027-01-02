@@ -1,6 +1,6 @@
 name = "Deer Hunter: Reloaded"
 tab = "Hunter"
-accent = [130, 120, 60]
+color = "brass"
 kind = ".NET BinaryFormatter (PlayerStateSaveData)"
 markers = ["/Wallet/CurrentQuantity", "/Level/CurrentExp", "/Mastery"]
 subtitle = "PlayerState.dat."

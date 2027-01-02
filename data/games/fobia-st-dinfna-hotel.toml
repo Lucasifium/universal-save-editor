@@ -1,6 +1,6 @@
 name = "Fobia - St. Dinfna Hotel"
 tab = "Player"
-accent = [170, 70, 60]
+color = "coral"
 kind = "Unreal Engine save (BP_SaveGameFobia_C)"
 markers = ["/PontosEvolucao", "/ItensRoberto"]
 subtitle = '''FobiaSave<n>.sav from %LOCALAPPDATA%\Fobia\Saved\SaveGames. Health, upgrade points, loaded rounds, and how many of each item you carry or keep in the storage box.'''

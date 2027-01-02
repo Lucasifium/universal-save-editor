@@ -1,6 +1,6 @@
 name = "Eye of the Beholder II: The Legend of Darkmoon"
 tab = "Party"
-accent = [100, 90, 130]
+color = "violet"
 kind = "Eye of the Beholder II save"
 markers = ["/Characters", "/Party/Dungeon level"]
 tiles = [

@@ -1,6 +1,6 @@
 name = "HELLDIVERS"
 tab = "Helldiver"
-accent = [60, 90, 120]
+color = "blue"
 kind = "Arrowhead save"
 markers = ["/research_samples", "/lifetime_stats"]
 subtitle = '''helldivers_steam_<account>_user.sav from %APPDATA%\Arrowhead\Helldivers\saves. Research samples and the service record.'''

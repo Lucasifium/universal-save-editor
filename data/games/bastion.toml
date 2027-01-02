@@ -1,6 +1,6 @@
 name = "Bastion"
 tab = "The Kid"
-accent = [210, 120, 60]
+color = "copper"
 kind = "Bastion save"
 markers = ["/The Kid/Fragments"]
 subtitle = '''Profile1.sav from Documents\Saved Games\Bastion or Steam's own save folder. The Forge takes one upgrade item for each weapon upgrade.'''

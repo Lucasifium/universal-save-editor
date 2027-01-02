@@ -1,6 +1,6 @@
 name = "Dragon Star Varnir"
 tab = "Party"
-accent = [140, 60, 80]
+color = "rose"
 kind = "Dragon Star Varnir save"
 markers = ["/Party/Gold"]
 

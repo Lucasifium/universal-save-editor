@@ -1,6 +1,6 @@
 name = "The Legacy: Realm of Terror"
 tab = "Character"
-accent = [110, 80, 130]
+color = "violet"
 kind = "The Legacy: Realm of Terror save"
 markers = ["/Character"]
 

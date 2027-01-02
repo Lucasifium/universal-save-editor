@@ -1,6 +1,6 @@
 name = "Harvest Moon: Friends of Mineral Town (GBA, emulator saves)"
 tab = "Farm"
-accent = [120, 160, 60]
+color = "leaf"
 kind = "Harvest Moon: Friends of Mineral Town save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size."

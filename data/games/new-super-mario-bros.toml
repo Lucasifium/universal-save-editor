@@ -1,6 +1,6 @@
 name = "New Super Mario Bros."
 tab = "Status"
-accent = [210, 50, 40]
+color = "coral"
 kind = "New Super Mario Bros. save"
 markers = []
 subtitle = "The .sav file of an emulator or flash cart."

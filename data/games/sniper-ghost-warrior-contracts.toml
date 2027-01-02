@@ -1,6 +1,6 @@
 name = "Sniper Ghost Warrior Contracts"
 tab = "Sniper"
-accent = [70, 140, 190]
+color = "blue"
 kind = "Sniper Ghost Warrior Contracts progress"
 markers = ["/Resources", "/Skills"]
 subtitle = '''default_main_GlobalData.CSF from <Steam>\userdata\<id>\973580\remote\SaveGames. Money, the three kinds of tokens, and every skill.'''

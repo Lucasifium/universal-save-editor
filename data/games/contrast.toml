@@ -1,6 +1,6 @@
 name = "Contrast"
 tab = "Dawn"
-accent = [200, 170, 90]
+color = "brass"
 kind = "Contrast save"
 markers = ["/Luminaries/Held"]
 

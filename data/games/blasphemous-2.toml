@@ -1,6 +1,6 @@
 name = "Blasphemous 2"
 tab = "Penitent One"
-accent = [190, 150, 70]
+color = "brass"
 kind = "Blasphemous 2 save"
 markers = ["/Penitent One/Tears of Atonement"]
 subtitle = '''savegame_<slot>.bin from %USERPROFILE%\AppData\LocalLow\The Game Kitchen\Blasphemous 2\Savegames. Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown.'''

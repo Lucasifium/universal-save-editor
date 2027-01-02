@@ -1,6 +1,6 @@
 name = "Wulverblade (Switch)"
 tab = "Progress"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Wulverblade save"
 markers = []
 

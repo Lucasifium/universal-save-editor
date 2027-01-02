@@ -1,6 +1,6 @@
 name = "Aporia: Beyond the Valley"
 tab = "Player"
-accent = [90, 130, 120]
+color = "teal"
 kind = "Aporia save"
 markers = ["/Player/Energy"]
 

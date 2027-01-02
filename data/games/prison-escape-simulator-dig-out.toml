@@ -1,6 +1,5 @@
 name = "Prison Escape Simulator: Dig Out"
 tab = "Player"
-accent = [130, 130, 140]
 markers = ["/_gameDataList/=?DataKey=PLAYER_DATA", "/_gameDataList/=?DataKey=DIRT_MOUND_LEVEL"]
 tiles = [
     ["Toilet paper", "/_gameDataList/=?DataKey=PLAYER_DATA/Value/PlayerToiletPaperCurrency"],

@@ -1,6 +1,6 @@
 name = "Rhythm Doctor"
 tab = "Ward"
-accent = [90, 190, 200]
+color = "teal"
 markers = ["/played_passed_level_cutscene", "/mistake_offset"]
 subtitle = '''slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level.'''
 

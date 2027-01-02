@@ -1,6 +1,6 @@
 name = "Quarantine Zone: The Last Check"
 tab = "Checkpoint"
-accent = [200, 170, 50]
+color = "brass"
 kind = "Unreal Engine save (QzGameplaySaveObject)"
 markers = ["/Money", "/CurrentDay"]
 subtitle = '''Save0 from %LOCALAPPDATA%\QZSim\Saved\SaveGames\<Steam ID>. Money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base.'''

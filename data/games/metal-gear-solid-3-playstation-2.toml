@@ -1,6 +1,6 @@
 name = "Metal Gear Solid 3 (PlayStation 2)"
 tab = "Weapons"
-accent = [120, 130, 70]
+color = "leaf"
 kind = "Metal Gear Solid 3 (PlayStation 2) save"
 markers = []
 

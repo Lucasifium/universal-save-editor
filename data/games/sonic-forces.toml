@@ -1,6 +1,6 @@
 name = "Sonic Forces"
 tab = "Stages"
-accent = [30, 100, 200]
+color = "blue"
 kind = "XML"
 markers = ["/hhdata/object/param/=?@name=game/object/param/=?@name=chalengeMission/object/param/=?@name=sosMissionClearCount/#text", "/hhdata/object/param/=?@name=game/object/param/=?@name=buddies/object/param/=?@name=entryBuddyCount/#text"]
 subtitle = '''savedata.xml from <game folder>\savedata\<Steam account number>. The rank and score of every stage, SOS missions and languages.'''

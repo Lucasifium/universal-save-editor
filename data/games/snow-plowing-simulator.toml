@@ -1,6 +1,6 @@
 name = "Snow Plowing Simulator"
 tab = "Player"
-accent = [90, 150, 200]
+color = "blue"
 kind = "Snow Plowing Simulator save"
 markers = ["/Player/Money"]
 subtitle = '''SnowPlow.sav from %LOCALAPPDATA%\SPS\Saved\SaveGames. Money, calories, body temperature, and the vehicles you can drive.'''

@@ -1,6 +1,6 @@
 name = "CONSCRIPT"
 tab = "Soldier"
-accent = [120, 110, 80]
+color = "brass"
 markers = ["/=?obj=Player/cigarettes", "/=?obj=Player/maxhp", "/=?obj=Inventory/slotAmount"]
 subtitle = '''savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number.'''
 tiles = [["Cigarettes", "/=?obj=Player/cigarettes"], ["Scrap", "/=?obj=Player/scrap"], ["Ink", "/=?obj=Player/ink"]]

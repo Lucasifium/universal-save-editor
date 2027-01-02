@@ -1,6 +1,6 @@
 name = "Moon Sweepers"
 tab = "Slot"
-accent = [120, 120, 170]
+color = "indigo"
 markers = ["/dollars", "/regions", "/playSeconds", "/lastPlayedTicks"]
 subtitle = '''slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars.'''
 tiles = [

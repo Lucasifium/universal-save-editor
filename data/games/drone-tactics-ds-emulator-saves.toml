@@ -1,6 +1,6 @@
 name = "Drone Tactics (DS, emulator saves)"
 tab = "General"
-accent = [90, 150, 60]
+color = "leaf"
 kind = "Drone Tactics save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

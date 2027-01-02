@@ -1,6 +1,6 @@
 name = "Battlefield: Bad Company 2"
 tab = "Campaign"
-accent = [110, 130, 70]
+color = "leaf"
 kind = "Battlefield: Bad Company 2 profile"
 markers = ["/Missions"]
 subtitle = '''GameSettings.bin from Documents\BFBC2. How often each mission was finished on each difficulty, kills, deaths and score.'''

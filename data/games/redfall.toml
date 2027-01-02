@@ -1,6 +1,6 @@
 name = "Redfall"
 tab = "Character"
-accent = [190, 40, 40]
+color = "coral"
 kind = "Unreal Engine save (ArkCharacterSaveGame)"
 markers = ["/HostData/SoftCurrency", "/HostData/InventoryData"]
 tiles = [["Support", "/HostData/SoftCurrency"]]

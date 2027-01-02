@@ -1,6 +1,6 @@
 name = "King's Quest II: Romancing the Throne"
 tab = "Graham"
-accent = [60, 130, 170]
+color = "sky"
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=KQ2"]
 subtitle = '''KQ2SG.1 to KQ2SG.12 in the game's folder. Score and everything King Graham carries.'''

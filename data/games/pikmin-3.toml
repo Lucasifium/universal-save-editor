@@ -1,6 +1,6 @@
 name = "Pikmin 3 (Switch, Wii U)"
 tab = "Pikmin"
-accent = [210, 70, 50]
+color = "coral"
 kind = "Pikmin 3 save"
 markers = []
 subtitle = "A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion."

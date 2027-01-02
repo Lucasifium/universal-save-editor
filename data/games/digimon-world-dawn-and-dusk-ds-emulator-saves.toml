@@ -1,6 +1,6 @@
 name = "Digimon World Dawn and Dusk (DS, emulator saves)"
 tab = "Characters"
-accent = [230, 130, 40]
+color = "copper"
 kind = "Digimon World Dawn or Dusk save"
 markers = []
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

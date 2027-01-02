@@ -1,6 +1,6 @@
 name = "Phoenix Point"
 tab = "Soldiers"
-accent = [200, 90, 60]
+color = "coral"
 kind = "Phoenix Point save"
 markers = ["/Resources/Food"]
 subtitle = '''Geoscape_*.zsav from %USERPROFILE%\AppData\LocalLow\Snapshot Games Inc\Phoenix Point. Saves made during a mission do not open here.'''

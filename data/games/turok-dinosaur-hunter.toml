@@ -1,6 +1,6 @@
 name = "Turok: Dinosaur Hunter"
 tab = "Turok"
-accent = [110, 150, 60]
+color = "leaf"
 kind = "Turok: Dinosaur Hunter save"
 markers = ["/Turok/Lives"]
 tiles = [["Lives", "/Turok/Lives"]]

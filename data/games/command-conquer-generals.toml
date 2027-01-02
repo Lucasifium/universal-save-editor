@@ -1,6 +1,6 @@
 name = "Command & Conquer: Generals"
 tab = "Mission"
-accent = [120, 140, 90]
+color = "leaf"
 kind = "Command & Conquer: Generals mission save"
 markers = ["/Campaign", "/Mission"]
 subtitle = '''*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty.'''

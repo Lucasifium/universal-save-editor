@@ -1,6 +1,6 @@
 name = "Syndicate (2012)"
 tab = "Missions"
-accent = [70, 150, 180]
+color = "sky"
 kind = "Syndicate profile"
 markers = ["/Missions"]
 subtitle = '''_profile from Documents\Syndicate\SaveGames\default. The difficulty, the high score and best rank of every mission, and your totals.'''

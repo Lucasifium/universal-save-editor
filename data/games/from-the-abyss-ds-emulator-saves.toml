@@ -1,6 +1,6 @@
 name = "From the Abyss (DS, emulator saves)"
 tab = "Character"
-accent = [80, 60, 140]
+color = "indigo"
 kind = "From the Abyss save"
 markers = ["/Lufia", "/Status points"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

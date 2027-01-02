@@ -1,6 +1,6 @@
 name = "Viking: Battle for Asgard"
 tab = "Player"
-accent = [130, 60, 50]
+color = "coral"
 kind = "Viking: Battle for Asgard save"
 markers = ["/Gold"]
 subtitle = '''Autosave from Documents\My Games\Viking\Saved Games. The gold you carry.'''

@@ -1,6 +1,6 @@
 name = "Ratchet: Deadlocked"
 tab = "Status"
-accent = [150, 60, 170]
+color = "violet"
 kind = "Ratchet: Deadlocked save"
 markers = []
 subtitle = "Also sold as Ratchet: Gladiator."

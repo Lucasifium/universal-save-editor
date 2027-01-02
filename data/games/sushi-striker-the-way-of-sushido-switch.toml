@@ -1,6 +1,6 @@
 name = "Sushi Striker: The Way of Sushido (Switch)"
 tab = "Items"
-accent = [200, 80, 60]
+color = "coral"
 kind = "Sushi Striker (Switch) save"
 markers = []
 

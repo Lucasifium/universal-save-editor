@@ -1,6 +1,6 @@
 name = "NEO Scavenger"
 tab = "Survivor"
-accent = [110, 110, 90]
+color = "brass"
 markers = ["/objSG/m_fMoney", "/objSG/m_vKnownRecipes"]
 subtitle = '''nsSGv1.sol from the game's Flash save folder.'''
 tiles = [

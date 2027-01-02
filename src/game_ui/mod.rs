@@ -906,13 +906,13 @@ pub fn show(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
     // What `columns` remembers about widths belongs to this game's screen only.
     let screen = egui::Id::new(("game_screen", format!("{game:?}")));
     ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new(SCREEN_SALT), screen));
-    let family = simple::families::family_accent(game);
+    let color = simple::families::screen_color(game);
     ui.ctx().data_mut(|d| {
-        d.remove_temp::<Color32>(egui::Id::new(ACCENT_FROM));
-        match family {
-            Some(f) => d.insert_temp(egui::Id::new(FAMILY_ACCENT), f),
+        d.remove_temp::<(Color32, Color32)>(egui::Id::new(ACCENT));
+        match color {
+            Some(c) => d.insert_temp(egui::Id::new(GAME_COLOR), c),
             None => {
-                d.remove_temp::<Color32>(egui::Id::new(FAMILY_ACCENT));
+                d.remove_temp::<Color32>(egui::Id::new(GAME_COLOR));
             }
         }
     });
@@ -1952,10 +1952,10 @@ impl GameCtx<'_> {
 
 // ------------------------------------------------------------------ layout pieces
 
-/// The colour of the game series the open screen belongs to (see [`family_accent`]).
-const FAMILY_ACCENT: &str = "game_family_accent";
-/// The screen's own colour, as its header card was given it, which the series' colour replaces.
-const ACCENT_FROM: &str = "game_accent_from";
+/// The colour of the open game's screen, where its series or its definition names one.
+const GAME_COLOR: &str = "game_color";
+/// The colour a screen gave its header card, and the game colour drawn in its place.
+const ACCENT: &str = "game_accent";
 /// Facts about the open file for the header card: (caption, value, hover text).
 const HEADER_FACTS: &str = "game_header_facts";
 
@@ -1970,11 +1970,10 @@ fn header_facts(ui: &Ui) -> Vec<(String, String, String)> {
     ui.ctx().data(|d| d.get_temp(egui::Id::new(HEADER_FACTS))).unwrap_or_default()
 }
 
-/// `c`, or the series' colour where `c` is the colour the screen gave its header card.
+/// `c`, or the game's colour where `c` is the colour the screen gave its header card.
 pub fn accent_of(ui: &Ui, c: Color32) -> Color32 {
-    let (family, from): (Option<Color32>, Option<Color32>) = ui.ctx().data(|d| (d.get_temp(egui::Id::new(FAMILY_ACCENT)), d.get_temp(egui::Id::new(ACCENT_FROM))));
-    match (family, from) {
-        (Some(f), Some(from)) if from == c => f,
+    match ui.ctx().data(|d| d.get_temp::<(Color32, Color32)>(egui::Id::new(ACCENT))) {
+        Some((from, to)) if from == c => to,
         _ => c,
     }
 }
@@ -1999,16 +1998,16 @@ pub fn gamemaker_number(s: &str) -> Option<f64> {
     ok.then(|| s.parse().ok()).flatten()
 }
 
-/// The header card: a coloured band with the character's name and a line under it.
+/// The header card: the character's name in the game's colour and a line under it, below a thin
+/// line in the same colour.
 pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
     let subtitle = tr_any(subtitle);
-    // The game series' colour, when the screen belongs to one: tiles drawn in the screen's own
-    // colour take it too (see `accent_of`).
-    let family: Option<Color32> = ui.ctx().data(|d| d.get_temp(egui::Id::new(FAMILY_ACCENT)));
-    if family.is_some() {
-        ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new(ACCENT_FROM), accent));
-    }
-    let accent = accent_of(ui, accent);
+    // The game's own colour, or the one nearest to what the screen asks for. Bars, chips
+    // and tiles in the colour it gave here take it too (see `accent_of`).
+    let named: Option<Color32> = ui.ctx().data(|d| d.get_temp(egui::Id::new(GAME_COLOR)));
+    let color = named.unwrap_or_else(|| theme::game_color(theme::nearest_game_color(accent), ""));
+    ui.ctx().data_mut(|d| d.insert_temp(egui::Id::new(ACCENT), (accent, color)));
+    let accent = color;
     // A screen whose tiles already show the play time doesn't get it twice (known from the
     // frame before, as the tiles are drawn after the title).
     let tiles_have_time = ui.ctx().data(|d| d.get_temp::<bool>(egui::Id::new(HERO_TIME))).unwrap_or(false);
@@ -2016,10 +2015,9 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == time_caption)).collect();
     // The play time shown at the right isn't repeated in the subtitle ("15 h 17 min played").
     let subtitle = if facts.iter().any(|(c, _, _)| *c == time_caption) { play_time::left_out(&subtitle) } else { subtitle.to_string() };
-    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one or a
-    // full sentence describes the screen, easier to read in the normal text colour.
+    // A longer subtitle or a full sentence describes the screen, and may be cut short (below).
     let long_subtitle = subtitle.chars().count() > 120 || subtitle.trim_end().ends_with(['.', '\u{3002}']);
-    let fill = blend(ui.visuals().window_fill, accent, 0.08);
+    let fill = ui.visuals().window_fill;
     let resp = egui::Frame::none().fill(fill).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
         // On a wide window the facts about the file (when it was saved, play time) sit at the
@@ -2033,10 +2031,10 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         let top_right = ui.max_rect().right_top().max(ui.cursor().left_top());
         ui.vertical(|ui| {
             ui.set_max_width(left_w);
-            let r = ui.label(crate::theme::title(title).color(ui.visuals().strong_text_color()));
+            let r = ui.label(crate::theme::title(title).color(theme::fg(ui, accent)));
             find_mark(ui, r.rect, title);
             if !subtitle.is_empty() {
-                let color = if long_subtitle { ui.visuals().text_color() } else { theme::fg(ui, accent) };
+                let color = ui.visuals().text_color();
                 // A description longer than three lines would push the tiles out of sight on a
                 // small window: its first sentence shows, the rest behind "More" (like the note
                 // bar under the toolbar).
@@ -2120,8 +2118,8 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         }
     });
     let r = resp.response.rect;
-    // The screen's colour edges the card.
-    theme::double_edge(ui, r, blend(theme::edge_color(theme::Look::of(ui.visuals())), accent, 0.6));
+    theme::double_edge(ui, r, theme::edge_color(theme::Look::of(ui.visuals())));
+    ui.painter().rect_filled(egui::Rect::from_min_size(r.min, egui::vec2(r.width(), HERO_LINE)), 0.0, accent);
     ui.add_space(10.0);
 }
 
@@ -2209,16 +2207,20 @@ fn held_to_width(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
 
 /// Background for boxes inside a panel: distinct from both the panel and the text fields.
 pub fn inset_fill(ui: &Ui, accent: Color32) -> Color32 {
-    blend(ui.visuals().faint_bg_color, accent, 0.10)
+    blend(ui.visuals().faint_bg_color, accent_of(ui, accent), 0.10)
 }
 
-/// The colour of a tile's small caption: faint text is a little too faint on a tile's tinted
-/// fill (under 4.5:1), so it is drawn a third of the way towards the normal text colour.
+/// The colour of a tile's small caption: faint text is a little too faint on a tile's fill.
 pub fn caption_color(ui: &Ui) -> Color32 {
     theme::dim(ui)
 }
 
 const TILE_W: f32 = 196.0;
+/// The line in the game's colour along the top of the header card.
+const HERO_LINE: f32 = 4.0;
+/// How much of the screen's colour goes into a tile's background and edge (0 to 1). None: the
+/// header card's line and title show it, and a tint this dark looks brown in the warm colours.
+const TILE_TINT: f32 = 0.0;
 /// The button that takes back a changed play time.
 const TIME_RESET_W: f32 = 30.0;
 
@@ -2277,9 +2279,9 @@ fn tile_frame_in(ui: &mut Ui, accent: Color32, modified: bool, min: f32, firm: b
     if ui.layout().main_wrap() && ui.available_size_before_wrap().x < tile_w + 24.0 {
         ui.end_row();
     }
-    let stroke = if modified { egui::Stroke::new(1.5_f32, theme::fg(ui, theme::MODIFIED)) } else { egui::Stroke::new(1.0_f32, accent.gamma_multiply(0.45)) };
+    let stroke = if modified { egui::Stroke::new(1.5_f32, theme::fg(ui, theme::MODIFIED)) } else { egui::Stroke::new(1.0_f32, blend(ui.visuals().widgets.noninteractive.bg_stroke.color, accent, TILE_TINT)) };
     egui::Frame::none()
-        .fill(inset_fill(ui, accent))
+        .fill(blend(ui.visuals().faint_bg_color, accent, TILE_TINT))
         .stroke(stroke)
         .inner_margin(egui::Margin::symmetric(10.0, 6.0))
         .show(ui, |ui| {
@@ -2310,6 +2312,7 @@ pub fn fact(ui: &mut Ui, caption: &str, value: &str, accent: Color32) {
 pub fn bar(ui: &mut Ui, width: f32, frac: f32, color: Color32, text: Option<&str>) {
     let h = if text.is_some() { 18.0 } else { 8.0 };
     let (rect, _) = ui.allocate_exact_size(egui::vec2(width, h), Sense::hover());
+    let color = accent_of(ui, color);
     let p = ui.painter();
     p.rect_filled(rect, 0.0, ui.visuals().extreme_bg_color);
     let f = frac.clamp(0.0, 1.0);
@@ -2538,6 +2541,7 @@ pub struct Cell {
 
 /// A grid of item cells; returns the index clicked. `selected` is highlighted.
 pub fn cell_grid(ui: &mut Ui, cells: &[Cell], cols: usize, selected: Option<usize>, accent: Color32) -> Option<usize> {
+    let accent = accent_of(ui, accent);
     let gap = 4.0;
     let cols = cols.max(1).min(((ui.available_width() + gap) / 58.0).floor().max(1.0) as usize);
     let size = ((ui.available_width() - gap * (cols as f32 - 1.0)) / cols as f32).clamp(52.0, 96.0);

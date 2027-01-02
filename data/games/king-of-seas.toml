@@ -1,6 +1,6 @@
 name = "King of Seas"
 tab = "Ship"
-accent = [40, 130, 180]
+color = "sky"
 kind = "Unreal Engine save (KOSPersistentUser)"
 markers = ["/CurrentGameStats/AllResources"]
 subtitle = '''GameProgression.sav from %LOCALAPPDATA%\3DClouds\KOS\Saved\SaveGames. Gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. The slot you play keeps its own copy: give it the same values.'''

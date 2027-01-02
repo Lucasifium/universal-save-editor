@@ -1,6 +1,6 @@
 name = "Star Wars Jedi Knight: Mysteries of the Sith"
 tab = "Mara"
-accent = [150, 70, 150]
+color = "orchid"
 kind = "Mysteries of the Sith save"
 markers = ["/Supplies/Shields"]
 subtitle = '''A .jks file from the folder of a player. Shields, ammo, weapons and Force powers.'''

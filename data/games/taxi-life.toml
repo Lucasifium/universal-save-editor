@@ -1,6 +1,6 @@
 name = "Taxi Life: A City Driving Simulator"
 tab = "Career"
-accent = [240, 200, 50]
+color = "brass"
 kind = "Unreal Engine save (CarpoolCareerSave)"
 markers = ["/AutoCareerSnapshots"]
 subtitle = '''Career0.sav from %LOCALAPPDATA%\TaxiLife\Saved\SaveGames. Money (in cents), experience, skill points and skill levels of every autosave and save in the career file. The first autosave is the newest.'''

@@ -1,6 +1,6 @@
 name = "Sniper: Ghost Warrior 2"
 tab = "Sniper"
-accent = [120, 140, 70]
+color = "leaf"
 kind = "Sniper Ghost Warrior 2 save"
 markers = ["/Ammo", "/Player"]
 subtitle = '''default_<level>.CSF from %USERPROFILE%\Saved Games\SniperGhostWarrior2\SaveGames. Health, and the ammo, grenades, explosives and medkits you carry.'''

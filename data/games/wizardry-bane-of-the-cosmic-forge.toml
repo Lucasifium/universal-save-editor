@@ -1,6 +1,6 @@
 name = "Wizardry: Bane of the Cosmic Forge"
 tab = "Party"
-accent = [70, 90, 150]
+color = "indigo"
 kind = "Wizardry: Bane of the Cosmic Forge save"
 markers = ["/Party"]
 subtitle = '''The SAVEGAME.DBS file from the game folder. Gold, experience, attributes and spell points.'''

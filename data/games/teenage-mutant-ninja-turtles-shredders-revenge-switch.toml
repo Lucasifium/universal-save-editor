@@ -1,6 +1,6 @@
 name = "Teenage Mutant Ninja Turtles: Shredder's Revenge (Switch)"
 tab = "Characters"
-accent = [80, 150, 60]
+color = "leaf"
 kind = "TMNT: Shredder's Revenge save"
 markers = []
 

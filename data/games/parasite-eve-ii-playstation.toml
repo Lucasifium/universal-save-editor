@@ -1,6 +1,6 @@
 name = "Parasite Eve II (PlayStation)"
 tab = "Aya"
-accent = [60, 110, 170]
+color = "blue"
 kind = "Parasite Eve II save"
 markers = ["/Slot 1/Aya"]
 subtitle = "A PlayStation save, on a memory card or as a single file."

@@ -1,6 +1,6 @@
 name = "Melvor Idle 2"
 tab = "Progress"
-accent = [90, 150, 110]
+color = "jade"
 kind = "Melvor Idle 2 save"
 markers = ["/Skill experience"]
 subtitle = '''save_<id>.sav from %APPDATA%\Games By Malcs\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows.'''

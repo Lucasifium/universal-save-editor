@@ -1,6 +1,6 @@
 name = "Chaos Domain"
 tab = "Profile"
-accent = [200, 110, 50]
+color = "copper"
 kind = "Unreal Engine 3 save"
 markers = ["/ArsenalUpgrades", "/Credits", "/KilledDronesCount"]
 tiles = [["Credits", "/Credits"]]

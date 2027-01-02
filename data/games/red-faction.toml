@@ -1,6 +1,6 @@
 name = "Red Faction"
 tab = "Player"
-accent = [170, 80, 50]
+color = "coral"
 kind = "Red Faction save"
 markers = ["/Player/Health"]
 subtitle = '''*.svl from savegame. Health, armor and ammunition.'''

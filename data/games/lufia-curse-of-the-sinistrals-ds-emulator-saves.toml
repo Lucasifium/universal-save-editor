@@ -1,6 +1,6 @@
 name = "Lufia: Curse of the Sinistrals (DS, emulator saves)"
 tab = "Characters"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Lufia: Curse of the Sinistrals save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

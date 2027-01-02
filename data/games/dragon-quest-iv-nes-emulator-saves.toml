@@ -1,6 +1,6 @@
 name = "Dragon Quest IV (NES, emulator saves)"
 tab = "Party"
-accent = [60, 90, 180]
+color = "blue"
 kind = "Dragon Quest IV (NES) save"
 markers = ["/Info/Slots in use"]
 subtitle = "An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP."

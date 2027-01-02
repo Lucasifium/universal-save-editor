@@ -1,6 +1,6 @@
 name = "Dynasty Warriors 6"
 tab = "Officers"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Dynasty Warriors 6 save"
 markers = ["/Officers/Lu Bu"]
 subtitle = '''save.dat from the Savedata folder. Officers, weapons and horses.'''

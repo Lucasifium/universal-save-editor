@@ -1,6 +1,6 @@
 name = "Mobile Suit Gundam: Journey to Jaburo"
 tab = "Unlocks"
-accent = [60, 100, 190]
+color = "blue"
 kind = "Mobile Suit Gundam: Journey to Jaburo save"
 markers = []
 

@@ -1,6 +1,6 @@
 name = "Five Nights at Freddy's 4"
 tab = "Night"
-accent = [120, 60, 70]
+color = "rose"
 kind = "INI / config"
 markers = ["/fn4/night"]
 subtitle = '''fn4 from %APPDATA%\MMFApplications. Night, and which nights are beaten.'''

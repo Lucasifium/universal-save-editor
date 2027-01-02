@@ -1,6 +1,6 @@
 name = "Might & Magic Heroes VII"
 tab = "Heroes"
-accent = [150, 110, 50]
+color = "brass"
 kind = "Might & Magic Heroes VII save"
 markers = ["/Resources/Gold", "/Resources/Starsilver"]
 subtitle = '''A saved game from the Savegames folder. Your gold and resources, heroes and armies.'''

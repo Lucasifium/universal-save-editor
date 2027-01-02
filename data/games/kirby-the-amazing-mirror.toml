@@ -1,6 +1,6 @@
 name = "Kirby & The Amazing Mirror"
 tab = "Kirby"
-accent = [240, 130, 170]
+color = "rose"
 kind = "Kirby & The Amazing Mirror save"
 markers = []
 subtitle = "The .sav file of an emulator or flash cart."

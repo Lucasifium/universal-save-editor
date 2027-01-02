@@ -1,6 +1,6 @@
 name = "Risen"
 tab = "Hero"
-accent = [140, 80, 50]
+color = "coral"
 kind = "Risen save"
 markers = ["/Hero/Learning points", "/Skills/Prospecting"]
 subtitle = '''A .save from the SaveGames folder. Gold, learning points, attributes, skills and the counts of what is in your bag.'''

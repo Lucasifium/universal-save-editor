@@ -1,6 +1,6 @@
 name = "Dune (1992)"
 tab = "Arrakis"
-accent = [210, 130, 50]
+color = "copper"
 kind = "Dune save"
 markers = ["/Stock/Spice (tens of kg)"]
 tiles = [["Spice (tens of kg)", "/Stock/Spice (tens of kg)"]]

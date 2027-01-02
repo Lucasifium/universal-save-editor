@@ -1,6 +1,6 @@
 name = "Horizon Chase 2"
 tab = "Garage"
-accent = [250, 110, 80]
+color = "coral"
 markers = ["/payload/playerGame/blueCoinsGeneralCounter", "/payload/playerGame/creditsCounter", "/payload/playerGame/carsData"]
 subtitle = 'PlayerSaveData_0.sav from AppData\Local\HorizonChase2\Saved\SaveGames. Credits, blue coins, and the level, skill points and experience of every car.'
 tiles = [

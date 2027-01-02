@@ -1,6 +1,6 @@
 name = "Scrapland"
 tab = "D-Tritus"
-accent = [150, 90, 60]
+color = "copper"
 kind = "Scrapland save"
 markers = ["/D-Tritus/Money"]
 subtitle = '''A Save file from the Save folder. Money and lives.'''

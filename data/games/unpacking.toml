@@ -1,6 +1,6 @@
 name = "Unpacking"
 tab = "Stickers"
-accent = [230, 140, 120]
+color = "coral"
 kind = ".NET BinaryFormatter (saveData+saveDataMain)"
 markers = ["/stickers", "/unlocks"]
 subtitle = '''main.sav in AppData\LocalLow\Witch Beam\Unpacking.'''

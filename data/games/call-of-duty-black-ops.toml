@@ -1,6 +1,6 @@
 name = "Call of Duty: Black Ops"
 tab = "Player"
-accent = [168, 96, 44]
+color = "copper"
 kind = "Call of Duty: Black Ops save"
 markers = ["/Player/Health"]
 subtitle = '''The .svg file named after the mission, from players\save in the game's folder. Health, difficulty, ammo and grenades.'''

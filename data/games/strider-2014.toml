@@ -1,6 +1,6 @@
 name = "Strider (2014)"
 tab = "Hiryu"
-accent = [150, 60, 190]
+color = "violet"
 kind = "Strider save"
 markers = ["/Hiryu"]
 tiles = [["Health", "/Hiryu/Health"]]

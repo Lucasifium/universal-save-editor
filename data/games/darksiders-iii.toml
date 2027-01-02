@@ -1,6 +1,6 @@
 name = "Darksiders III"
 tab = "Attributes"
-accent = [150, 60, 110]
+color = "orchid"
 kind = "Darksiders III save"
 markers = ["/Overview/Level"]
 subtitle = '''save_N.sav from %LOCALAPPDATA%\Darksiders3\Saved\SaveGames. Raising an attribute uses the points left first.'''

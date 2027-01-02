@@ -1,6 +1,6 @@
 name = "Tomb Raider Chronicles (Dreamcast)"
 tab = "Lara"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Tomb Raider Chronicles (Dreamcast) save"
 markers = []
 tiles = [

@@ -1,6 +1,6 @@
 name = "Wild Arms 3 (PlayStation 2)"
 tab = "Party"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Wild Arms 3 save"
 markers = ["/General/Gella", "/Characters"]
 subtitle = "The memory card file of an emulator, or one save taken from it."

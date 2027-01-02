@@ -1,6 +1,6 @@
 name = "Medal of Honor: Pacific Assault"
 tab = "Player"
-accent = [100, 120, 90]
+color = "leaf"
 kind = "Medal of Honor: Pacific Assault save"
 markers = ["/Ammo"]
 subtitle = '''<level>.sav from save\<profile>. American and Japanese ammo.'''

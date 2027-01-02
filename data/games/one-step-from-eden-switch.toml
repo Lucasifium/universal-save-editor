@@ -1,6 +1,6 @@
 name = "One Step From Eden (Switch)"
 tab = "Heroes"
-accent = [120, 110, 220]
+color = "indigo"
 kind = ".NET BinaryFormatter (Hashtable)"
 markers = ["/^Keys=HellPassNum/Values", "/^Keys=UnlockLevel/Values"]
 subtitle = '''SaveData from the game's save data. Unlock level, hell passes and the heroes and kits you can pick.'''

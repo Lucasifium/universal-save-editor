@@ -5,7 +5,7 @@ use super::super::{Section, Spec, Table};
 pub const LINKS_AWAKENING: Spec = Spec {
     name: "The Legend of Zelda: Link's Awakening",
     tab: "Link",
-    accent: (70, 140, 70),
+    color: "leaf",
     kind: Some(crate::fmt::classics::LINKS_AWAKENING),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
@@ -28,7 +28,7 @@ pub const LINKS_AWAKENING: Spec = Spec {
 pub const DKC: Spec = Spec {
     name: "Donkey Kong Country",
     tab: "Kongs",
-    accent: (150, 95, 40),
+    color: "copper",
     kind: Some(crate::fmt::classics::DKC),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
@@ -51,7 +51,7 @@ pub const DKC: Spec = Spec {
 pub const DKC2: Spec = Spec {
     name: "Donkey Kong Country 2",
     tab: "Kongs",
-    accent: (170, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::classics::DKC2),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
@@ -74,7 +74,7 @@ pub const DKC2: Spec = Spec {
 pub const DKC3: Spec = Spec {
     name: "Donkey Kong Country 3",
     tab: "Kongs",
-    accent: (60, 120, 170),
+    color: "blue",
     kind: Some(crate::fmt::classics::DKC3),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
@@ -95,7 +95,7 @@ pub const DKC3: Spec = Spec {
 pub const WARIO1: Spec = Spec {
     name: "Wario Land: Super Mario Land 3",
     tab: "Wario",
-    accent: (180, 140, 50),
+    color: "brass",
     kind: Some(crate::fmt::classics::WARIO1),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
@@ -115,7 +115,7 @@ pub const WARIO1: Spec = Spec {
 pub const WARIO2: Spec = Spec {
     name: "Wario Land II",
     tab: "Wario",
-    accent: (150, 110, 60),
+    color: "copper",
     kind: Some(crate::fmt::classics::WARIO2),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -135,7 +135,7 @@ pub const WARIO2: Spec = Spec {
 pub const WARIO3: Spec = Spec {
     name: "Wario Land 3",
     tab: "Wario",
-    accent: (190, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::classics::WARIO3),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -153,7 +153,7 @@ pub const WARIO3: Spec = Spec {
 pub const WARIO4: Spec = Spec {
     name: "Wario Land 4",
     tab: "Wario",
-    accent: (170, 80, 130),
+    color: "orchid",
     kind: Some(crate::fmt::classics::WARIO4),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
@@ -172,7 +172,7 @@ pub const WARIO4: Spec = Spec {
 pub const SONIC1: Spec = Spec {
     name: "Sonic Advance",
     tab: "Progress",
-    accent: (40, 90, 190),
+    color: "blue",
     kind: Some(crate::fmt::classics::SONIC1),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -191,7 +191,7 @@ pub const SONIC1: Spec = Spec {
 pub const SONIC2: Spec = Spec {
     name: "Sonic Advance 2",
     tab: "Progress",
-    accent: (40, 110, 190),
+    color: "blue",
     kind: Some(crate::fmt::classics::SONIC2),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -210,7 +210,7 @@ pub const SONIC2: Spec = Spec {
 pub const SONIC3: Spec = Spec {
     name: "Sonic Advance 3",
     tab: "Progress",
-    accent: (60, 90, 170),
+    color: "blue",
     kind: Some(crate::fmt::classics::SONIC3),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -230,7 +230,7 @@ pub const SONIC3: Spec = Spec {
 pub const KIRBY: Spec = Spec {
     name: "Kirby's Adventure",
     tab: "Levels",
-    accent: (210, 110, 150),
+    color: "orchid",
     kind: Some(crate::fmt::classics::KIRBY),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own column.",
@@ -246,7 +246,7 @@ pub const KIRBY: Spec = Spec {
 pub const SKIES: Spec = Spec {
     name: "Skies of Arcadia Legends",
     tab: "Party",
-    accent: (50, 120, 170),
+    color: "blue",
     kind: Some(crate::fmt::classics::SKIES),
     markers: &[],
     subtitle: "A GameCube memory card save (.gci). An item set to 0 leaves the bag, and any other item can be added.",
@@ -277,7 +277,7 @@ pub const SKIES: Spec = Spec {
 pub const SKIES_DC: Spec = Spec {
     name: "Skies of Arcadia",
     tab: "Party",
-    accent: (50, 120, 170),
+    color: "blue",
     kind: Some(crate::fmt::classics::SKIES_DC),
     markers: &[],
     subtitle: "A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.",
@@ -307,7 +307,7 @@ pub const SKIES_DC: Spec = Spec {
 pub const RE0: Spec = Spec {
     name: "Resident Evil Zero",
     tab: "Inventory",
-    accent: (120, 50, 50),
+    color: "rose",
     kind: Some(crate::fmt::classics::RE0),
     markers: &[],
     subtitle: "A GameCube memory card save (.gci). An amount of 65535 never runs out.",
@@ -327,7 +327,7 @@ pub const RE0: Spec = Spec {
 pub const BRAWL: Spec = Spec {
     name: "Super Smash Bros. Brawl",
     tab: "Status",
-    accent: (150, 60, 60),
+    color: "rose",
     kind: Some(crate::fmt::classics::BRAWL),
     markers: &[],
     subtitle: "The autosv0.bin file of a Wii save, as copied off the console or out of an emulator.",
@@ -355,7 +355,7 @@ pub const BRAWL: Spec = Spec {
 pub const PARTY1: Spec = Spec {
     name: "Mario Party",
     tab: "Boards",
-    accent: (200, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::classics::PARTY1),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -377,7 +377,7 @@ pub const PARTY1: Spec = Spec {
 pub const PARTY2: Spec = Spec {
     name: "Mario Party 2",
     tab: "Boards",
-    accent: (60, 110, 190),
+    color: "blue",
     kind: Some(crate::fmt::classics::PARTY2),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -397,7 +397,7 @@ pub const PARTY2: Spec = Spec {
 pub const PTCG: Spec = Spec {
     name: "Pokémon Trading Card Game",
     tab: "Cards",
-    accent: (210, 170, 40),
+    color: "brass",
     kind: Some(crate::fmt::classics::PTCG),
     markers: &[],
     subtitle: "The save of the Game Boy Color game. Choose Continue from Diary to load the changes. Card numbers are spare copies: cards in your decks are not counted. Ticking Challenge Machine tells the game you have the Legendary cards, so the Hall of Honor no longer gives all four at once.",
@@ -415,7 +415,7 @@ pub const PTCG: Spec = Spec {
 pub const DKR: Spec = Spec {
     name: "Diddy Kong Racing",
     tab: "Adventure",
-    accent: (200, 110, 40),
+    color: "copper",
     kind: Some(crate::fmt::classics::DKR),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
@@ -436,7 +436,7 @@ pub const DKR: Spec = Spec {
 pub const FF1: Spec = Spec {
     name: "Final Fantasy (NES)",
     tab: "Party",
-    accent: (60, 80, 180),
+    color: "indigo",
     kind: Some(crate::fmt::classics::more::FF1),
     markers: &[],
     subtitle: "An emulator's save file. A weapon or armor that is worn is only shown: take it off in the game to change it here.",
@@ -459,7 +459,7 @@ pub const FF1: Spec = Spec {
 pub const KART: Spec = Spec {
     name: "Super Mario Kart",
     tab: "Cups",
-    accent: (200, 50, 50),
+    color: "coral",
     kind: Some(crate::fmt::classics::more::KART),
     markers: &[],
     subtitle: "An emulator's save file. Times are in hundredths of a second: 6000 is one minute.",
@@ -476,7 +476,7 @@ pub const KART: Spec = Spec {
 pub const PHANTASY: Spec = Spec {
     name: "Phantasy Star",
     tab: "Party",
-    accent: (190, 70, 120),
+    color: "rose",
     kind: Some(crate::fmt::classics::more::PHANTASY),
     markers: &[],
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items. The game works highest HP, highest MP, attack and defense out again from the level and the equipment, so those are only shown.",
@@ -499,7 +499,7 @@ pub const PHANTASY: Spec = Spec {
 pub const PUNCH: Spec = Spec {
     name: "Super Punch-Out!!",
     tab: "Career",
-    accent: (40, 130, 90),
+    color: "jade",
     kind: Some(crate::fmt::classics::more::PUNCH),
     markers: &[],
     subtitle: "An emulator's save file. Times are in hundredths of a second: 6000 is one minute.",
@@ -515,7 +515,7 @@ pub const PUNCH: Spec = Spec {
 pub const YOSHI: Spec = Spec {
     name: "Yoshi's Story",
     tab: "Story",
-    accent: (80, 160, 60),
+    color: "leaf",
     kind: Some(crate::fmt::classics::more::YOSHI),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -534,7 +534,7 @@ pub const YOSHI: Spec = Spec {
 pub const SNAP: Spec = Spec {
     name: "Pokémon Snap",
     tab: "Report",
-    accent: (60, 120, 200),
+    color: "blue",
     kind: Some(crate::fmt::classics::more::SNAP),
     markers: &[],
     subtitle: "An emulator's save file. A Pokémon without a photo in the report has no score to change.",
@@ -552,7 +552,7 @@ pub const SNAP: Spec = Spec {
 pub const RUSH: Spec = Spec {
     name: "Sonic Rush",
     tab: "Progress",
-    accent: (40, 90, 200),
+    color: "blue",
     kind: Some(crate::fmt::classics::more::RUSH),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -571,7 +571,7 @@ pub const RUSH: Spec = Spec {
 pub const SOLATOROBO: Spec = Spec {
     name: "Solatorobo: Red the Hunter",
     tab: "Progress",
-    accent: (200, 70, 40),
+    color: "coral",
     kind: Some(crate::fmt::classics::more::discs::SOLATOROBO),
     markers: &[],
     subtitle: "An emulator's save file.",
@@ -595,7 +595,7 @@ pub const SOLATOROBO: Spec = Spec {
 pub const MURAMASA: Spec = Spec {
     name: "Muramasa: The Demon Blade",
     tab: "Status",
-    accent: (150, 40, 60),
+    color: "rose",
     kind: Some(crate::fmt::classics::more::discs::MURAMASA),
     markers: &[],
     subtitle: "A decrypted save.dat. Kisuke and Momohime each have a column for every slot in use. Experience follows the level.",
@@ -616,7 +616,7 @@ pub const MURAMASA: Spec = Spec {
 pub const SA2: Spec = Spec {
     name: "Sonic Adventure 2",
     tab: "Progress",
-    accent: (70, 130, 230),
+    color: "blue",
     kind: Some(crate::fmt::classics::more::discs::SONIC),
     markers: &[],
     subtitle: "Progress and the Chao garden are two files, and both open here. Times are in hundredths of a second: 6000 is one minute.",
@@ -656,7 +656,7 @@ pub const SA2: Spec = Spec {
 pub const SHINING_FORCE3: Spec = Spec {
     name: "Shining Force III",
     tab: "Status",
-    accent: (60, 110, 190),
+    color: "blue",
     kind: Some(crate::fmt::classics::more::quests::FORCE),
     markers: &[],
     subtitle: "All three scenarios. New equipment goes in an empty place or in the headquarters, and is put on in the game.",
@@ -679,7 +679,7 @@ pub const SHINING_FORCE3: Spec = Spec {
 pub const HOLY_ARK: Spec = Spec {
     name: "Shining the Holy Ark",
     tab: "Status",
-    accent: (120, 90, 180),
+    color: "violet",
     kind: Some(crate::fmt::classics::more::quests::ARK),
     markers: &[],
     subtitle: "Items someone wears can be changed once they are taken off in the game.",
@@ -699,7 +699,7 @@ pub const HOLY_ARK: Spec = Spec {
 pub const ACTRAISER: Spec = Spec {
     name: "ActRaiser",
     tab: "Status",
-    accent: (170, 130, 50),
+    color: "brass",
     kind: Some(crate::fmt::classics::more::quests::ACTRAISER),
     markers: &[],
     subtitle: "An emulator's save file. Experience follows the level.",
@@ -717,7 +717,7 @@ pub const ACTRAISER: Spec = Spec {
 pub const GOLDEN_AXE_WARRIOR: Spec = Spec {
     name: "Golden Axe Warrior",
     tab: "Status",
-    accent: (190, 90, 40),
+    color: "coral",
     kind: Some(crate::fmt::classics::more::quests::WARRIOR),
     markers: &[],
     subtitle: "An emulator's save file. A full heart or magic pot is eight eighths.",
@@ -735,7 +735,7 @@ pub const GOLDEN_AXE_WARRIOR: Spec = Spec {
 pub const CASTLEVANIA64: Spec = Spec {
     name: "Castlevania (Nintendo 64)",
     tab: "Status",
-    accent: (150, 40, 50),
+    color: "rose",
     kind: Some(crate::fmt::classics::more::voyages::CASTLEVANIA),
     markers: &[],
     subtitle: "A Controller Pak or an emulator's save file. A key counts as found once you hold it.",
@@ -752,7 +752,7 @@ pub const CASTLEVANIA64: Spec = Spec {
 pub const QUEST64: Spec = Spec {
     name: "Quest 64",
     tab: "Status",
-    accent: (70, 120, 200),
+    color: "blue",
     kind: Some(crate::fmt::classics::more::voyages::QUEST),
     markers: &[],
     subtitle: "Every save on the Controller Pak is a slot. The bag holds 150 things.",
@@ -768,7 +768,7 @@ pub const QUEST64: Spec = Spec {
 pub const SONIC3K: Spec = Spec {
     name: "Sonic 3 & Knuckles",
     tab: "Sonic 3 & Knuckles",
-    accent: (40, 90, 200),
+    color: "blue",
     kind: Some(crate::fmt::classics::more::voyages::SONIC),
     markers: &[],
     subtitle: "Sonic 3 on its own and together with Sonic & Knuckles keep separate slots.",
@@ -784,7 +784,7 @@ pub const SONIC3K: Spec = Spec {
 pub const SOLEIL: Spec = Spec {
     name: "Soleil",
     tab: "Status",
-    accent: (60, 140, 80),
+    color: "leaf",
     kind: Some(crate::fmt::classics::more::voyages::SOLEIL),
     markers: &[],
     subtitle: "Also sold as Crusader of Centy. The animals you add wait for you to pick them.",
@@ -802,7 +802,7 @@ pub const SOLEIL: Spec = Spec {
 pub const TALES_OF_PHANTASIA: Spec = Spec {
     name: "Tales of Phantasia",
     tab: "Status",
-    accent: (60, 130, 170),
+    color: "sky",
     kind: Some(crate::fmt::classics::more::voyages::PHANTASIA),
     markers: &[],
     subtitle: "A new level sets the experience, not the stats. Equipment is put on in the game.",
@@ -826,7 +826,7 @@ pub const TALES_OF_PHANTASIA: Spec = Spec {
 pub const RESCUE_TEAM: Spec = Spec {
     name: "Mystery Dungeon: Rescue Team",
     tab: "Status",
-    accent: (200, 70, 60),
+    color: "coral",
     kind: Some(crate::fmt::mystery_dungeon::RESCUE),
     markers: &[],
     subtitle: "An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.",
@@ -847,7 +847,7 @@ pub const RESCUE_TEAM: Spec = Spec {
 pub const EXPLORERS_TIME: Spec = Spec {
     name: "Mystery Dungeon: Explorers of Time and Darkness",
     tab: "Status",
-    accent: (60, 110, 180),
+    color: "blue",
     kind: Some(crate::fmt::mystery_dungeon::TIME),
     markers: &[],
     subtitle: "An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.",
@@ -869,7 +869,7 @@ pub const EXPLORERS_TIME: Spec = Spec {
 pub const EXPLORERS_SKY: Spec = Spec {
     name: "Mystery Dungeon: Explorers of Sky",
     tab: "Status",
-    accent: (60, 150, 130),
+    color: "teal",
     kind: Some(crate::fmt::mystery_dungeon::SKY),
     markers: &[],
     subtitle: "An emulator's save file. A new level doesn't change the stats. The items after the bag lie in the storage.",
@@ -891,7 +891,7 @@ pub const EXPLORERS_SKY: Spec = Spec {
 pub const DOT_HEROES: Spec = Spec {
     name: "3D Dot Game Heroes",
     tab: "Status",
-    accent: (60, 150, 70),
+    color: "leaf",
     kind: Some(crate::fmt::dot_heroes::KIND),
     markers: &[],
     subtitle: "A sword you tick starts out as the smithy hands it over. All potions share four bottles.",
@@ -910,7 +910,7 @@ pub const DOT_HEROES: Spec = Spec {
 pub const THEATRHYTHM: Spec = Spec {
     name: "Theatrhythm Final Fantasy: Curtain Call",
     tab: "Status",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::theatrhythm::KIND),
     markers: &[],
     subtitle: "Bonus stats are those a character keeps from resets.",

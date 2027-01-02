@@ -1,6 +1,6 @@
 name = "Yoshi's Crafted World (Switch)"
 tab = "Yoshi"
-accent = [90, 170, 80]
+color = "leaf"
 kind = "Yoshi's Crafted World save"
 markers = []
 subtitle = "Slot00 (one file for each slot) from the game's save folder. Your coins."

@@ -1,6 +1,6 @@
 name = "Quake II"
 tab = "Player"
-accent = [90, 110, 60]
+color = "leaf"
 kind = "Quake II save"
 markers = ["/Player/Maximum health"]
 subtitle = '''The game.ssv file from the folder of a save. Armor, ammo and weapons.'''

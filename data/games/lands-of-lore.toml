@@ -1,6 +1,6 @@
 name = "Lands of Lore: The Throne of Chaos"
 tab = "Party"
-accent = [80, 120, 90]
+color = "jade"
 kind = "Lands of Lore save"
 markers = ["/Characters", "/Skills"]
 

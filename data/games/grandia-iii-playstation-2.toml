@@ -1,6 +1,6 @@
 name = "Grandia III (PlayStation 2)"
 tab = "Party"
-accent = [190, 130, 60]
+color = "copper"
 kind = "Grandia III save"
 markers = ["/Party/Money", "/Characters/Yuki"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills and skill books."

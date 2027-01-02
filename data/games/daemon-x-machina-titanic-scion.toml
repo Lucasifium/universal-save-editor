@@ -1,6 +1,6 @@
 name = "Daemon X Machina: Titanic Scion"
 tab = "Mercenary"
-accent = [200, 90, 60]
+color = "coral"
 kind = "Unreal Engine save (RexSaveGame)"
 markers = ["/Wallet/ElementReleasePoint", "/ItemInventory/ResourceList"]
 subtitle = "Auto04.sav and the other slots from the DXMTS\\Saved\\SaveGames folder. Money, points and item counts."

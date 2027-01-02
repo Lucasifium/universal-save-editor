@@ -1,6 +1,6 @@
 name = "X-Men Legends (PlayStation 2)"
 tab = "Heroes"
-accent = [60, 80, 160]
+color = "indigo"
 kind = "X-Men Legends save"
 markers = ["/General/Danger Room credits", "/Heroes/Beast/Strike"]
 subtitle = "The memory card file of an emulator, or one save taken from it."

@@ -1,6 +1,6 @@
 name = "Internet Cafe Simulator 2"
 tab = "Café"
-accent = [90, 170, 230]
+color = "blue"
 kind = "JSON"
 markers = ["/FloatData/=?Key=money/Value", "/IntData/=?Key=totalabilitypoint/Value"]
 subtitle = '''save-data.save from %USERPROFILE%\AppData\LocalLow\<developer>\ICS2. Money, tip box, cash registers, café rating, ability points, abilities, needs and coins.'''

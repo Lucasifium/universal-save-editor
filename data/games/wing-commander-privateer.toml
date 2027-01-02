@@ -1,6 +1,6 @@
 name = "Wing Commander: Privateer"
 tab = "Player"
-accent = [190, 120, 50]
+color = "copper"
 kind = "Wing Commander: Privateer save"
 markers = ["/Reputation"]
 

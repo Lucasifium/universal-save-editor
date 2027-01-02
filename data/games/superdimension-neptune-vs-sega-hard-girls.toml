@@ -1,6 +1,6 @@
 name = "Superdimension Neptune VS Sega Hard Girls"
 tab = "Party"
-accent = [80, 150, 220]
+color = "blue"
 kind = "Superdimension Neptune VS Sega Hard Girls save"
 markers = ["/Characters"]
 subtitle = '''data0000.sav (one file per slot) from Steam\userdata\<account>\571530\remote. Each character's level, experience, HP and SP.'''

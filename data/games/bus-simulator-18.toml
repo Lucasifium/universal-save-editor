@@ -1,6 +1,6 @@
 name = "Bus Simulator 18"
 tab = "Company"
-accent = [240, 180, 40]
+color = "brass"
 kind = "Unreal Engine properties"
 markers = ["/BalanceCent", "/BussesIdCounter"]
 subtitle = '<id>.company.sav (one file per slot) from AppData\Local\BusSimulator18\Saved\SaveGames. Money, realistic driving and the trips of each bus.'

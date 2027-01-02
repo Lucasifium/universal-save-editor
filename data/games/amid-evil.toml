@@ -1,6 +1,6 @@
 name = "AMID EVIL"
 tab = "Champion"
-accent = [190, 70, 60]
+color = "coral"
 kind = "AMID EVIL save"
 markers = ["/Champion/Map", "/Champion/Health"]
 subtitle = '''A .save or .AESAVE file from the AE_Savegames folder. Health, souls and mana.'''

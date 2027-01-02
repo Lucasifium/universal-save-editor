@@ -1,6 +1,6 @@
 name = "Cloud Cutter"
 tab = "Progress"
-accent = [80, 140, 210]
+color = "blue"
 kind = "Unreal Engine save (TRSaveGameData)"
 markers = ["/SaveData/LastFinishedLevel", "/SaveData/GarageData/AvailableShips"]
 subtitle = "CloudCutter.sav."

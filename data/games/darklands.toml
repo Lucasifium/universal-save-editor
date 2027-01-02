@@ -1,6 +1,6 @@
 name = "Darklands"
 tab = "Party"
-accent = [120, 80, 50]
+color = "copper"
 kind = "Darklands save"
 markers = ["/Purse/Florins", "/Skills"]
 subtitle = '''A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, fame, attributes and skills of your party.'''

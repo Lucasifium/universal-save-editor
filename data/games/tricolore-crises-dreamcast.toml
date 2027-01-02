@@ -1,6 +1,6 @@
 name = "Tricolore Crises (Dreamcast)"
 tab = "Characters"
-accent = [190, 90, 130]
+color = "rose"
 kind = "Tricolore Crises save"
 markers = []
 

@@ -1,6 +1,6 @@
 name = "RoadCraft"
 tab = "Company"
-accent = [230, 150, 50]
+color = "copper"
 kind = "JSON"
 markers = ["/SslValue/recoveryCoins", "/SslValue/roadPlanBuiltRoads"]
 subtitle = '''CompleteSave from %LOCALAPPDATA%\Saber\RoadCraftGame\storage\steam\user\<account>\Main\save\SLOT_<number>. Company name, money, company experience, recovery coins of every map and statistics.'''

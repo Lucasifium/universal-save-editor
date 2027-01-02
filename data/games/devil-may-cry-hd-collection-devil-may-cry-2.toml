@@ -1,6 +1,6 @@
 name = "Devil May Cry HD Collection (Devil May Cry 2)"
 tab = "Saves"
-accent = [170, 40, 50]
+color = "rose"
 kind = "Devil May Cry 2 save"
 markers = ["/Saves"]
 subtitle = '''dmc2.sav from the game's save folder. The red orbs of every saved game.'''

@@ -1,6 +1,6 @@
 name = "Halcyon 6: Starbase Commander"
 tab = "Starbase"
-accent = [70, 100, 170]
+color = "blue"
 kind = "Lua table"
 markers = ["/game_tree/factions/elements/terran/resources/crew", "/game_tree/factions/elements/terran/resources/dark_matter"]
 subtitle = '''<name>.lua (one file per save, named after it) from AppData\LocalLow\MASSDMG\Halcyon6LSE. Crew, materials, fuel, dark matter and drones, and the experience and skill points of officers and ships.'''

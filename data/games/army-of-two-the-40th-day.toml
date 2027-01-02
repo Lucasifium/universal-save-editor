@@ -1,6 +1,6 @@
 name = "Army of Two: The 40th Day"
 tab = "Money"
-accent = [150, 90, 60]
+color = "copper"
 kind = "Army of Two: The 40th Day save"
 markers = ["/Save/Money"]
 subtitle = "SAVEGAME from the folder of the PlayStation 3 save. Your money."

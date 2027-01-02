@@ -1,6 +1,6 @@
 name = "Command & Conquer: Generals Zero Hour"
 tab = "Players"
-accent = [90, 120, 80]
+color = "leaf"
 kind = "Generals Zero Hour save"
 markers = ["/Players/Player 2/Money"]
 subtitle = '''<number>.sav (one file per save, named after it) from Documents\Command and Conquer Generals Zero Hour Data\Save. Money and general's points of every player.'''

@@ -1,6 +1,6 @@
 name = "Ratchet & Clank: Up Your Arsenal"
 tab = "Status"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Ratchet & Clank: Up Your Arsenal save"
 markers = []
 subtitle = "Also sold as Ratchet & Clank 3."

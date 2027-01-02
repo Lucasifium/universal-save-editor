@@ -1,6 +1,6 @@
 name = "Bladestorm: Nightmare"
 tab = "Player"
-accent = [130, 40, 50]
+color = "rose"
 kind = "Bladestorm: Nightmare save"
 markers = ["/General/Skill points"]
 subtitle = "You can change the money and skill points."

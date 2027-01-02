@@ -1,6 +1,6 @@
 name = "FATE"
 tab = "Hero"
-accent = [190, 130, 60]
+color = "copper"
 kind = "FATE save"
 markers = ["/Hero/Gold"]
 tiles = [["Gold", "/Hero/Gold"], ["Level", "/Hero/Level"]]

@@ -1,6 +1,6 @@
 name = "Necrosmith"
 tab = "Tower"
-accent = [110, 170, 110]
+color = "leaf"
 kind = "Odin Serializer data"
 markers = ["/Profile/Currency/GoldInternal", "/Profile/GoldenRecipes"]
 subtitle = '''0.save (one file per slot) from Documents\Alawar\Necrosmith\Saves. The gold you spend between runs.'''

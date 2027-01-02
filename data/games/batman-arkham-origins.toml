@@ -1,6 +1,6 @@
 name = "Batman: Arkham Origins"
 tab = "Batman"
-accent = [70, 100, 140]
+color = "blue"
 kind = "Batman: Arkham Origins save"
 markers = ["/Progress/Experience"]
 subtitle = '''SpSave_v2_<n>.sgd from Steam\userdata\<id>\209000\remote. Experience, level and difficulty. Let Steam Cloud finish syncing first, or it may put its own copy back.'''

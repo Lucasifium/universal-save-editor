@@ -1,6 +1,6 @@
 name = "Sonic Triple Trouble 16-Bit"
 tab = "Player"
-accent = [40, 100, 200]
+color = "blue"
 markers = ["/slot/0/Sav_Lives", "/slot/0/Sav_Score", "/stageUnlocked"]
 subtitle = "The save.sav file of the game. Lives and score of each save slot."
 

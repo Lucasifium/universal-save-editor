@@ -1,6 +1,6 @@
 name = "Silent Hill: Homecoming"
 tab = "Saves"
-accent = [110, 60, 50]
+color = "coral"
 kind = "Silent Hill: Homecoming save"
 markers = ["/Saves"]
 subtitle = '''A shv_save.bin file from the Silent Hill Homecoming folder. Health, items and ammo.'''

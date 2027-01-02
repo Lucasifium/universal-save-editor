@@ -1,6 +1,6 @@
 name = "Pokémon Stadium 2 (N64, emulator saves)"
 tab = "Boxes"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Pokémon Stadium 2 save"
 markers = ["/Pokémon"]
 subtitle = "The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship."

@@ -1,6 +1,6 @@
 name = "State of Decay 2"
 tab = "Community"
-accent = [190, 90, 50]
+color = "coral"
 kind = "State of Decay 2 save"
 markers = ["/Overview/Survivors"]
 subtitle = '''SaveGameN.sav (a community) or SaveUser.sav (the Legacy Pool and prestige) from %LOCALAPPDATA%\StateOfDecay2\Saved\SaveGames. Fatigue, sickness, trauma and injury can only go down.'''

@@ -1,6 +1,6 @@
 name = "LEGO Racers"
 tab = "Unlocks"
-accent = [210, 50, 40]
+color = "coral"
 kind = "LEGO Racers save"
 markers = ["/Racers/Rocket Racer"]
 subtitle = "LEGORac1. Unlocked racers, circuits and Time Race tracks."

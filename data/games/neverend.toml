@@ -1,6 +1,6 @@
 name = "Neverend"
 tab = "Hero"
-accent = [90, 130, 80]
+color = "leaf"
 kind = "Neverend save"
 markers = ["/character/HERO/inventory/HERO/money"]
 subtitle = '''<date>.sav (one file per save, named after it) from <game folder>. Money, experience, health, attributes and weapon skills.'''

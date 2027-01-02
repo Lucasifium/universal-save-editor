@@ -1,6 +1,6 @@
 name = "Silent Hill 3 (PlayStation 2)"
 tab = "Items"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Silent Hill 3 (PlayStation 2) save"
 markers = ["/Info/Slots in use"]
 subtitle = "The memory card file of an emulator, or one save taken from it."

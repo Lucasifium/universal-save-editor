@@ -1,6 +1,6 @@
 name = "Miraculous: Rise of the Sphinx (Switch)"
 tab = "Heroes"
-accent = [220, 50, 60]
+color = "coral"
 kind = ".NET BinaryFormatter (PlatformSaveGameData)"
 markers = ["/macaroon", "/stats/m_CharacterStats"]
 subtitle = '''gamedata.bin from the game's save data. Money, macaroons and the upgrades of Ladybug and Cat Noir.'''

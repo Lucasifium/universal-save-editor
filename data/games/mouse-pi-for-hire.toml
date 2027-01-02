@@ -1,6 +1,5 @@
 name = "Mouse: P.I. For Hire"
 tab = "Jack Pepper"
-accent = [120, 120, 120]
 kind = "Mouse: P.I. For Hire save"
 markers = ["/Player/inventory/ownedCash", "/Player/health"]
 subtitle = '''save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began.'''

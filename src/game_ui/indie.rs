@@ -493,7 +493,7 @@ pub fn vampire_survivors(ui: &mut Ui, cx: &mut GameCtx) {
                     if let Some(m) = max {
                         let w = (ui.available_width() - 8.0).clamp(30.0, 120.0);
                         // cap: each power-up has its own top rank in VS_POWERUPS
-                        bar(ui, w, n as f32 / *m as f32, accent, None);
+                        bar(ui, w, n as f32 / *m as f32, red, None);
                     }
                 });
             });

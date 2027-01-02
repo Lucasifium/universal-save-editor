@@ -1,6 +1,6 @@
 name = "Hell Pie"
 tab = "Unlocks"
-accent = [220, 70, 60]
+color = "coral"
 kind = "Unreal Engine save (SG_GameState_C)"
 markers = ["/UnlockedHorns", "/UnlockedHubLevels"]
 subtitle = '''SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away.'''

@@ -1,6 +1,6 @@
 name = "Avowed"
 tab = "Envoy"
-accent = [190, 90, 130]
+color = "rose"
 kind = "Avowed save"
 markers = ["/Attributes/Might", "/Bag"]
 subtitle = '''*.sav from Saved Games\Avowed. The six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor.'''

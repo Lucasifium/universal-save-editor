@@ -1,6 +1,6 @@
 name = "Monster Train 2"
 tab = "Covenant"
-accent = [210, 90, 90]
+color = "rose"
 markers = ["/currentAscensionLevel", "/maxAscensionLevel", "/classXP", "/unlockedPyreCharacterIds"]
 subtitle = 'metagameSave.json from AppData\LocalLow\Shiny Shoe\MonsterTrain2. Covenant levels, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have. A run in progress is in the saves folder next to it.'
 tiles = [

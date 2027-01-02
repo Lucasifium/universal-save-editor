@@ -1,6 +1,6 @@
 name = "Supraland Six Inches Under"
 tab = "Plumber"
-accent = [220, 60, 60]
+color = "coral"
 kind = "Unreal Engine save (Saving_C)"
 markers = ["/PlayerCoins", "/PlayerProgressPoints", "/PlayerTranslocatorDamage"]
 subtitle = 'SixInchesSave1.sav (one file per slot) from AppData\Local\SupralandSIU\Saved\SaveGames. Coins, health, sword stats, jumps, abilities and totals.'

@@ -1,6 +1,6 @@
 name = "Burnout 3: Takedown"
 tab = "Driver"
-accent = [220, 110, 30]
+color = "copper"
 kind = "Burnout 3: Takedown save"
 markers = ["/Driver/Burnout points"]
 

@@ -1,6 +1,6 @@
 name = "GRIS"
 tab = "Mementos"
-accent = [150, 120, 170]
+color = "violet"
 kind = "GRIS progress"
 markers = ["/Mementos"]
 subtitle = '''Persistent.gs from AppData\LocalLow\nomada studio\GRIS\<account>. The mementos found, and whether the story is finished.'''

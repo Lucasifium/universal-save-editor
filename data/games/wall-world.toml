@@ -1,6 +1,6 @@
 name = "Wall World"
 tab = "Robospider"
-accent = [200, 100, 60]
+color = "coral"
 kind = "Odin Serializer data"
 markers = ["/Profile/DustQuantity", "/Profile/BoughtRelics"]
 subtitle = '0SGP.save from Documents\Alawar\WallWorld\Saves. Dust and keys.'

@@ -1,6 +1,6 @@
 name = "Part Time UFO (Switch)"
 tab = "Jobski"
-accent = [110, 190, 230]
+color = "sky"
 markers = ["/applicationData/_playerStatus/_totalCoinCount"]
 subtitle = '''RootData.json from the game's save data. Coins, plane tickets and unlocked costumes.'''
 tiles = [

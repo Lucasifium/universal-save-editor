@@ -1,6 +1,6 @@
 name = "Divine Divinity"
 tab = "Hero"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Divine Divinity save"
 markers = ["/Hero/Experience", "/Attributes"]
 subtitle = '''data.000 from the save's folder. Experience and attributes. Gold is in inv.b0, in the same folder.'''

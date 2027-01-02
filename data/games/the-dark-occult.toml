@@ -1,6 +1,6 @@
 name = "The Dark Occult"
 tab = "House"
-accent = [100, 90, 120]
+color = "violet"
 kind = "Unreal Engine save (TCHSaveGame_BP_C)"
 markers = ["/Talisman_Count", "/VoodooDoll_Count", "/CrowEye_Count"]
 subtitle = 'gamesaveslot_01.sav (one file per slot) from AppData\Local\The_Dark_Occult\Saved\SaveGames. Talismans, voodoo dolls, crow eyes and the flashlight battery.'

@@ -1,6 +1,6 @@
 name = "The World Ends with You: Final Remix (Switch)"
 tab = "Team"
-accent = [230, 90, 40]
+color = "coral"
 kind = "The World Ends with You: Final Remix save"
 markers = ["/General/Yen"]
 subtitle = "The gamesave file of a Switch save dump."

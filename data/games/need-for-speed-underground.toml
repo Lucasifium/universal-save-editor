@@ -1,6 +1,6 @@
 name = "Need for Speed: Underground"
 tab = "Player"
-accent = [60, 140, 90]
+color = "jade"
 kind = "Need for Speed: Underground save"
 markers = ["/Player/Money"]
 subtitle = '''A .ugd file from the NFS Underground folder. Money.'''

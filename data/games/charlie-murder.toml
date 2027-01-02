@@ -1,6 +1,6 @@
 name = "Charlie Murder"
 tab = "Band"
-accent = [200, 40, 60]
+color = "rose"
 kind = "Charlie Murder save"
 markers = ["/Fighters"]
 

@@ -1,6 +1,6 @@
 name = "Star Wars: Zero Company"
 tab = "Campaign"
-accent = [196, 164, 88]
+color = "brass"
 kind = "Star Wars: Zero Company save"
 markers = ["/Campaign/Credits"]
 subtitle = '''HUB_Root_<date>.sav or an Autosave_….sav from %LOCALAPPDATA%\SWZeroCompany\Saved\SaveGames. Credits, Intel, the Den's limits, each operator's unspent focus points, bonds, spare gear and influence in every zone. In the gear lists, 1 means you own the item and 0 that it was used or sold.'''

@@ -1,6 +1,6 @@
 name = "CyberMage: Darklight Awakening"
 tab = "Items"
-accent = [150, 50, 170]
+color = "violet"
 kind = "CyberMage save"
 markers = ["/Items"]
 

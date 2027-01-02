@@ -1,6 +1,6 @@
 name = "Terminator Salvation"
 tab = "Checkpoints"
-accent = [190, 70, 50]
+color = "coral"
 kind = "Terminator Salvation save"
 markers = ["/Progress/Checkpoints with weapons"]
 subtitle = '''A .sav file from the saves folder. Ammo.'''

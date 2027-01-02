@@ -1,6 +1,6 @@
 name = "Spyro: Year of the Dragon (PlayStation)"
 tab = "Levels"
-accent = [170, 90, 170]
+color = "orchid"
 kind = "Spyro: Year of the Dragon save"
 markers = ["/Info/Slots in use"]
 subtitle = "A PlayStation save, on a memory card or as a single file."

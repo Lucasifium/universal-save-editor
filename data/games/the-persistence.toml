@@ -1,6 +1,6 @@
 name = "The Persistence"
 tab = "Clone"
-accent = [70, 120, 200]
+color = "blue"
 kind = "Unreal Engine save (PersistenceSaveGame)"
 markers = ["/CoreGameData/CoreStats/FabChips", "/CoreGameData/CoreStats/StemCells"]
 subtitle = 'persistencesaveslot from Steam\userdata\<account>\1140100\remote. FAB chips, stem cells, Erebus tokens and the four DNA upgrade levels, for the campaign, Survivalist and Campaign+.'

@@ -1,6 +1,6 @@
 name = "Murder by Numbers"
 tab = "Case"
-accent = [220, 90, 140]
+color = "rose"
 kind = "JSON"
 markers = ["/CaseScore", "/YarnVariables", "/PartiallyCompletePuzzle"]
 subtitle = '''save<number>.txt from %USERPROFILE%\AppData\LocalLow\Mediatonic\Murder by Numbers. The score of the case.'''

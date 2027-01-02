@@ -1,6 +1,6 @@
 name = "Unicorn Overlord"
 tab = "Army"
-accent = [70, 110, 170]
+color = "blue"
 kind = "Unicorn Overlord save"
 markers = []
 subtitle = "UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry."

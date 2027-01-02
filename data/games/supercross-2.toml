@@ -1,6 +1,6 @@
 name = "Monster Energy Supercross - The Official Videogame 2"
 tab = "Rider"
-accent = [90, 190, 70]
+color = "leaf"
 kind = "Unreal Engine save (PlayerProfileSaveGame)"
 markers = ["/PlayerProfile/Credits", "/PlayerProfile/Prestige"]
 subtitle = 'PlayerProfile.sav from AppData\Local\supercross2\Saved\SaveGames. Credits and prestige.'

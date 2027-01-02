@@ -1,6 +1,6 @@
 name = "Shadowrun: Hong Kong"
 tab = "Runner"
-accent = [180, 50, 90]
+color = "rose"
 kind = "Shadowrun: Hong Kong save"
 markers = ["/Latest/Nuyen", "/Campaign"]
 subtitle = '''<save id>.sav from %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Hong Kong\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to.'''

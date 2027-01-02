@@ -1,6 +1,6 @@
 name = "The Disappearing of Gensokyo"
 tab = "Progress"
-accent = [120, 110, 190]
+color = "indigo"
 kind = ".NET BinaryFormatter (GameData)"
 markers = ["/point", "/characterInfos", "/kogasaSkills"]
 subtitle = '''save<N> from Steam\userdata\<account>\776490\remote. Points, each character's level and experience, and Kogasa's upgrades. Turn Steam Cloud off for the game first.'''

@@ -1,6 +1,6 @@
 name = "Gravity Circuit"
 tab = "Kai"
-accent = [90, 130, 220]
+color = "blue"
 kind = "bitser data (LÖVE)"
 markers = ["/rescueTokens", "/overallEnemyKills"]
 subtitle = '''slot<n>.sav (one file per slot) from %APPDATA%\Gravity Circuit\profile. Money, rescue tokens, health and burst.'''

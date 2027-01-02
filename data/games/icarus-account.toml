@@ -1,6 +1,6 @@
 name = "ICARUS (account)"
 tab = "Account"
-accent = [230, 130, 50]
+color = "copper"
 markers = ["/MetaResources", "/UserID", "/NextChrSlot"]
 subtitle = '''Profile.json from %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles.'''
 

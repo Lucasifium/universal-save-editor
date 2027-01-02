@@ -1,6 +1,6 @@
 name = "Snake Pass (Switch)"
 tab = "Levels"
-accent = [230, 140, 40]
+color = "copper"
 kind = "Unreal Engine save (SnakeSaveGame_C)"
 markers = ["/LevelsComplete", "/LevelsUnlocked", "/SnakeVisionUnlocked"]
 subtitle = '''SnakeSave1 from the game's save data. Open and finished levels and Snake Vision.'''

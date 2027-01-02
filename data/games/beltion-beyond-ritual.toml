@@ -1,6 +1,6 @@
 name = "Beltion: Beyond Ritual"
 tab = "Hero"
-accent = [150, 90, 60]
+color = "copper"
 kind = "Lua objects"
 markers = ["/GlobalGameState/io/freeXpAmount", "/money/counts"]
 subtitle = '''globalgamestate.lua from Documents\My Games\Beltion\Saves. Gold, experience, health and stamina.'''

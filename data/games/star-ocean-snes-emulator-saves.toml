@@ -1,6 +1,6 @@
 name = "Star Ocean (SNES, emulator saves)"
 tab = "Party"
-accent = [70, 80, 170]
+color = "indigo"
 kind = "Star Ocean save"
 markers = ["/Characters"]
 subtitle = "A Super Nintendo save from an emulator or a cartridge."

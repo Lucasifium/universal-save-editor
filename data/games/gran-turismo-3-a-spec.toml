@@ -1,6 +1,6 @@
 name = "Gran Turismo 3: A-Spec"
 tab = "Career"
-accent = [40, 90, 170]
+color = "blue"
 kind = "Gran Turismo 3: A-Spec save"
 markers = []
 

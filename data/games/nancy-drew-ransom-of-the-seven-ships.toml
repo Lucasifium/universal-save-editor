@@ -1,6 +1,6 @@
 name = "Nancy Drew: Ransom of the Seven Ships"
 tab = "Puzzles"
-accent = [110, 90, 160]
+color = "violet"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Ransom of the Seven Ships"]
 subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved.'''

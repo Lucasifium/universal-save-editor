@@ -1,6 +1,6 @@
 name = "XEL"
 tab = "Inventory"
-accent = [70, 170, 200]
+color = "sky"
 kind = "JSON"
 markers = ["/metaData/lastSavedActiveScene", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-42b12"]
 subtitle = '''SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry.'''

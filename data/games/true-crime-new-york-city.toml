@@ -1,6 +1,6 @@
 name = "True Crime: New York City"
 tab = "Player"
-accent = [60, 80, 120]
+color = "blue"
 kind = "True Crime New York City save"
 markers = ["/Marcus/Money"]
 subtitle = '''A file such as slot00 from Documents\TCNYC\Saved Games. The money you carry.'''

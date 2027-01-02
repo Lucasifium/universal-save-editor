@@ -1,6 +1,6 @@
 name = "Def Jam: Fight for NY"
 tab = "Status"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Def Jam: Fight for NY save"
 markers = []
 subtitle = "The PlayStation 2 save."

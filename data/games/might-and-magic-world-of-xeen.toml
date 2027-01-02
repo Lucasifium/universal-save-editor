@@ -1,6 +1,6 @@
 name = "Might and Magic: World of Xeen"
 tab = "Party"
-accent = [130, 70, 60]
+color = "coral"
 kind = "World of Xeen save"
 markers = ["/Party/Gems in the bank", "/Weapons"]
 subtitle = '''A DARK or XEEN .SAV file from the game's folder, from Clouds of Xeen, Darkside of Xeen or both as World of Xeen. Gold, gems, food, and each character's level, attributes and things.'''

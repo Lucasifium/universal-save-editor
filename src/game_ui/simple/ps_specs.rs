@@ -6,7 +6,7 @@ use super::{List, Max, Section, Shape, Spec, Table};
 pub const SOTN: Spec = Spec {
     name: "Castlevania: Symphony of the Night",
     tab: "Alucard",
-    accent: (150, 30, 40),
+    color: "rose",
     kind: Some(crate::fmt::sotn::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Alucard's level, experience, HP, MP, hearts, stats, gold, equipment, relics, spells, familiars, warp rooms and every weapon, shield, armor and potion count."),
@@ -147,7 +147,7 @@ pub const FF8_BAG: List = List {
 pub const FF8: Spec = Spec {
     name: "Final Fantasy VIII",
     tab: "Squall",
-    accent: (70, 110, 170),
+    color: "blue",
     kind: Some(crate::fmt::ff8::KIND),
     markers: &["/General/Gil (Squall)"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the 198 bag slots and the Triple Triad cards. Party slots 1 to 8 are Squall, Zell, Irvine, Quistis, Rinoa, Selphie, Seifer and Edea; Model is only how that member looks."),
@@ -206,7 +206,7 @@ pub const FF8: Spec = Spec {
 pub const FFT: Spec = Spec {
     name: "Final Fantasy Tactics",
     tab: "Ramza",
-    accent: (150, 110, 50),
+    color: "brass",
     kind: Some(crate::fmt::fft::KIND),
     markers: &["/General/War funds"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). War funds, each of the 20 units' job, level, experience, Brave, Faith and equipment, and the count of every weapon, helmet, armor, accessory and item."),
@@ -251,7 +251,7 @@ pub const FFT: Spec = Spec {
 pub const RE1: Spec = Spec {
     name: "Resident Evil",
     tab: "Survivor",
-    accent: (120, 20, 20),
+    color: "coral",
     kind: Some(crate::fmt::re1::KIND),
     markers: &["/General/Health"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv), Director's Cut included. Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity."),
@@ -279,7 +279,7 @@ pub const RE1: Spec = Spec {
 pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
     name: "Resident Evil 2 (PlayStation and GameCube)",
     tab: "Survivor",
-    accent: (150, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::re23::RE2),
     markers: &["/General/Health"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm). Health, the inventory and all 64 item box slots with item and quantity."),
@@ -299,7 +299,7 @@ pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
 pub const RESIDENT_EVIL_3_PS1: Spec = Spec {
     name: "Resident Evil 3: Nemesis (PlayStation and GameCube)",
     tab: "Survivors",
-    accent: (150, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::re23::RE3),
     markers: &["/General/Health"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity."),
@@ -321,7 +321,7 @@ pub const RESIDENT_EVIL_3_PS1: Spec = Spec {
 pub const KH2: Spec = Spec {
     name: "Kingdom Hearts II",
     tab: "Sora",
-    accent: (40, 80, 160),
+    color: "blue",
     kind: Some(crate::fmt::kh2::KIND),
     markers: &["/General/Munny"],
     subtitle: tx("A PlayStation 2 save (memory card, .psu or .psv) of the USA, Europe, Japanese or Final Mix release. Munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material."),
@@ -381,7 +381,7 @@ pub const KH2: Spec = Spec {
 pub const CRASH: Spec = Spec {
     name: "Crash Bandicoot",
     tab: "Bandicoot",
-    accent: (220, 120, 20),
+    color: "copper",
     kind: Some(crate::fmt::crash::KIND),
     markers: &["/General/Level reached (1 = just started)"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the 1996 game. The level you have reached, every gem, both keys and the volumes."),
@@ -436,7 +436,7 @@ pub const CRASH: Spec = Spec {
 pub const KH1: Spec = Spec {
     name: "Kingdom Hearts",
     tab: "Sora",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::kh1::KIND),
     markers: &["/General/Munny"],
     subtitle: tx("A PlayStation 2 save (memory card, .psu or .psv) of the original game or Final Mix. Munny, difficulty, magic levels and the spells Sora has learned, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material."),
@@ -507,7 +507,7 @@ pub const KH1: Spec = Spec {
 pub const GT1: Spec = Spec {
     name: "Gran Turismo",
     tab: "Driver",
-    accent: (190, 30, 40),
+    color: "coral",
     kind: Some(crate::fmt::gt1::KIND),
     markers: &["/General/Credits"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits (hundreds of yen in Japanese saves), days, every licence test medal and the result of every league, special event and spot race."),
@@ -585,7 +585,7 @@ pub const GT1: Spec = Spec {
 pub const RAYMAN: Spec = Spec {
     name: "Rayman",
     tab: "Rayman",
-    accent: (60, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::rayman::KIND),
     markers: &["/General/Lives"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Continues, lives, health, the powers, and every level's unlock and Electoon cages."),
@@ -789,7 +789,7 @@ pub const RAYMAN: Spec = Spec {
 pub const CTR: Spec = Spec {
     name: "Crash Team Racing",
     tab: "Racer",
-    accent: (240, 130, 30),
+    color: "copper",
     kind: Some(crate::fmt::ctr::KIND),
     markers: &["/Unlocked/Unlocked Menus/Scrapbook"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, tracks and menus, and for each adventure slot in use the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge."),
@@ -1003,7 +1003,7 @@ pub const CTR: Spec = Spec {
 pub const THPS: Spec = Spec {
     name: "Tony Hawk's Skateboarding",
     tab: "Skater",
-    accent: (230, 200, 30),
+    color: "brass",
     kind: Some(crate::fmt::thps::KIND),
     markers: &["/High scores/Warehouse"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels."),
@@ -1497,7 +1497,7 @@ pub const THPS: Spec = Spec {
 pub const SILENT_HILL: Spec = Spec {
     name: "Silent Hill",
     tab: "Slots",
-    accent: (120, 130, 140),
+    color: "",
     kind: Some(crate::fmt::silenthill::KIND),
     markers: &[],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity."),
@@ -1713,7 +1713,7 @@ pub const SILENT_HILL: Spec = Spec {
 pub const TEKKEN1: Spec = Spec {
     name: "Tekken",
     tab: "Characters",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::tekken::KIND),
     markers: &["/Unlocked characters/Kazuya"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, the characters the arcade mode was completed with, and the game options."),
@@ -1776,7 +1776,7 @@ pub const TEKKEN1: Spec = Spec {
 pub const TEKKEN2: Spec = Spec {
     name: "Tekken 2",
     tab: "Characters",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::tekken::KIND2),
     markers: &["/Unlocked characters/Kazuya"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, the characters the arcade mode was completed with, the game options and each character's arcade and versus statistics."),
@@ -1862,7 +1862,7 @@ pub const TEKKEN2: Spec = Spec {
 pub const TEKKEN3: Spec = Spec {
     name: "Tekken 3",
     tab: "Characters",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::tekken::KIND3),
     markers: &["/Unlocked characters/Paul"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). The unlocked characters, costumes, modes and movies, the characters the arcade mode was completed with, the Tekken Force key and high score, the game options and each character's arcade and versus statistics."),
@@ -1977,7 +1977,7 @@ pub const TEKKEN3: Spec = Spec {
 pub const DMC_PS2: Spec = Spec {
     name: "Devil May Cry (PlayStation 2)",
     tab: "Dante",
-    accent: (190, 30, 40),
+    color: "coral",
     kind: Some(crate::fmt::dmcps2::KIND),
     markers: &["/Orbs/Red orbs"],
     subtitle: tx("A PlayStation 2 save: one SaveData-NN file of the save folder is one slot (open the folder's other files from Tools › Open another file in this archive). Clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings."),
@@ -2127,7 +2127,7 @@ pub const DMC_PS2: Spec = Spec {
 pub const KAGERO: Spec = Spec {
     name: "Kagero: Deception II",
     tab: "Traps",
-    accent: (150, 30, 60),
+    color: "rose",
     kind: Some(crate::fmt::kagero::KIND),
     markers: &["/General/Ark"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options."),
@@ -2282,7 +2282,7 @@ pub const KAGERO: Spec = Spec {
 pub const GRANDIA2: Spec = Spec {
     name: "Grandia II",
     tab: "Party",
-    accent: (60, 110, 190),
+    color: "blue",
     kind: Some(crate::fmt::grandia2::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("A PlayStation 2 save: one slot file of the save folder (Tools › Open another file in this archive lists the others). Gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable."),
@@ -2351,7 +2351,7 @@ pub const GRANDIA2: Spec = Spec {
 pub const CHRONO_CROSS: Spec = Spec {
     name: "Chrono Cross",
     tab: "Party",
-    accent: (40, 120, 170),
+    color: "blue",
     kind: Some(crate::fmt::chronocross::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold."),
@@ -2394,7 +2394,7 @@ pub const CHRONO_CROSS: Spec = Spec {
 pub const DQ8: Spec = Spec {
     name: "Dragon Quest VIII",
     tab: "Party",
-    accent: (190, 140, 40),
+    color: "brass",
     kind: Some(crate::fmt::dq8::KIND),
     markers: &["/General/Gold coins"],
     subtitle: tx("A PlayStation 2 save: the game's save file in the save folder (.psu, .psv or a memory card). Gold coins, bank vault, casino tokens and mini medals, every warp place, the party's level, experience, HP, MP, stats and skill attributes, the bag, and the battle records."),
@@ -2489,7 +2489,7 @@ pub const DQ8: Spec = Spec {
 pub const DOT_HACK: Spec = Spec {
     name: ".hack",
     tab: "Party",
-    accent: (60, 90, 160),
+    color: "blue",
     kind: Some(crate::fmt::dothack::KIND),
     markers: &["/General/Playtime (seconds)"],
     subtitle: tx("A PlayStation 2 save of .hack//Infection, Mutation, Outbreak or Quarantine: one dhdata file of the save folder (Tools › Open another file in this archive lists the others). Play time, the unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven."),
@@ -2541,7 +2541,7 @@ pub const DOT_HACK: Spec = Spec {
 pub const DOT_HACK_GU: Spec = Spec {
     name: ".hack//G.U.",
     tab: "Party",
-    accent: (150, 60, 60),
+    color: "rose",
     kind: Some(crate::fmt::hackgu::KIND),
     markers: &["/General/Game", "/Party/Haseo/GP"],
     subtitle: tx("A PlayStation 2 save of .hack//G.U. Rebirth, Reminisce or Redemption: one data file of the save folder (Tools › Open another file in this archive lists the others). Haseo and everyone who joins the party, with level, experience toward the next level, GP, HP, SP, attack, defense and elements."),
@@ -2579,7 +2579,7 @@ pub const DOT_HACK_GU: Spec = Spec {
 pub const XENOGEARS: Spec = Spec {
     name: "Xenogears",
     tab: "Party",
-    accent: (90, 120, 190),
+    color: "blue",
     kind: Some(crate::fmt::xenogears::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, and the level, HP, EP and stats of all eleven party members."),
@@ -2599,7 +2599,7 @@ pub const XENOGEARS: Spec = Spec {
 pub const METAL_GEAR_SOLID: Spec = Spec {
     name: "Metal Gear Solid (PlayStation)",
     tab: "Snake",
-    accent: (70, 110, 120),
+    color: "sky",
     kind: Some(crate::fmt::mgs1::KIND),
     markers: &["/General/Health"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. -1 means you don't have it."),
@@ -2621,7 +2621,7 @@ pub const METAL_GEAR_SOLID: Spec = Spec {
 pub const LEGEND_OF_DRAGOON: Spec = Spec {
     name: "The Legend of Dragoon",
     tab: "Party",
-    accent: (150, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::legend_of_dragoon::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried."),
@@ -2642,7 +2642,7 @@ pub const LEGEND_OF_DRAGOON: Spec = Spec {
 pub const LEGEND_OF_LEGAIA: Spec = Spec {
     name: "Legend of Legaia",
     tab: "Party",
-    accent: (60, 120, 110),
+    color: "teal",
     kind: Some(crate::fmt::legend_of_legaia::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, coins, fishing points, the level, HP, MP, stats and equipment of Vahn, Noa and Gala, and the items."),
@@ -2662,7 +2662,7 @@ pub const LEGEND_OF_LEGAIA: Spec = Spec {
 pub const BREATH_OF_FIRE_III: Spec = Spec {
     name: "Breath of Fire III",
     tab: "Party",
-    accent: (170, 90, 50),
+    color: "coral",
     kind: Some(crate::fmt::bof3::KIND),
     markers: &["/General/Zenny"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories."),
@@ -2685,7 +2685,7 @@ pub const BREATH_OF_FIRE_III: Spec = Spec {
 pub const LUNAR_SSS: Spec = Spec {
     name: "Lunar: Silver Star Story Complete",
     tab: "Party",
-    accent: (90, 110, 190),
+    color: "indigo",
     kind: Some(crate::fmt::lunar_sss::KIND),
     markers: &["/General/Silver"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag."),
@@ -2706,7 +2706,7 @@ pub const LUNAR_SSS: Spec = Spec {
 pub const VAGRANT_STORY: Spec = Spec {
     name: "Vagrant Story",
     tab: "Ashley",
-    accent: (150, 110, 70),
+    color: "copper",
     kind: Some(crate::fmt::vagrant_story::KIND),
     markers: &["/Ashley/HP"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Ashley's HP, MP and stats, the points and values of every blade, piece of armor and gem against enemy types and affinities, the items, and the kills with each kind of weapon."),
@@ -2731,7 +2731,7 @@ pub const VAGRANT_STORY: Spec = Spec {
 pub const WILD_ARMS: Spec = Spec {
     name: "Wild Arms",
     tab: "Party",
-    accent: (170, 120, 70),
+    color: "copper",
     kind: Some(crate::fmt::wild_arms::KIND),
     markers: &["/General/Gella"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia."),
@@ -2748,7 +2748,7 @@ pub const WILD_ARMS: Spec = Spec {
 pub const WILD_ARMS_2: Spec = Spec {
     name: "Wild Arms 2",
     tab: "Party",
-    accent: (170, 120, 70),
+    color: "copper",
     kind: Some(crate::fmt::wild_arms::KIND_2),
     markers: &["/General/Gella"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gella, the level, experience, HP, stats and equipment of every character, and the items."),
@@ -2767,7 +2767,7 @@ pub const WILD_ARMS_2: Spec = Spec {
 pub const PARASITE_EVE: Spec = Spec {
     name: "Parasite Eve",
     tab: "Aya",
-    accent: (70, 110, 160),
+    color: "blue",
     kind: Some(crate::fmt::parasite_eve::KIND),
     markers: &["/Aya/Level"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage."),
@@ -2787,7 +2787,7 @@ pub const PARASITE_EVE: Spec = Spec {
 pub const SAGA_FRONTIER: Spec = Spec {
     name: "SaGa Frontier",
     tab: "SaGa",
-    accent: (150, 60, 90),
+    color: "rose",
     kind: Some(crate::fmt::saga_frontier::KIND),
     markers: &["/General/Credits"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag."),
@@ -2807,7 +2807,7 @@ pub const SAGA_FRONTIER: Spec = Spec {
 pub const SAGA_FRONTIER_2: Spec = Spec {
     name: "SaGa Frontier 2",
     tab: "SaGa",
-    accent: (70, 130, 90),
+    color: "jade",
     kind: Some(crate::fmt::saga_frontier2::KIND),
     markers: &["/General/Chips"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places."),
@@ -2828,7 +2828,7 @@ pub const SAGA_FRONTIER_2: Spec = Spec {
 pub const LUNAR_2: Spec = Spec {
     name: "Lunar 2: Eternal Blue Complete",
     tab: "Lunar",
-    accent: (60, 90, 170),
+    color: "blue",
     kind: Some(crate::fmt::lunar2::KIND),
     markers: &["/General/Silver"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your silver, the level, experience, HP, MP, stats, equipment and crests of all seven characters, and the count of every item."),
@@ -2852,7 +2852,7 @@ pub const LUNAR_2: Spec = Spec {
 pub const PERSONA_2_EP: Spec = Spec {
     name: "Persona 2: Eternal Punishment",
     tab: "Persona",
-    accent: (120, 40, 90),
+    color: "orchid",
     kind: Some(crate::fmt::persona2_ep::KIND),
     markers: &["/General/Money"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item."),
@@ -2873,7 +2873,7 @@ pub const PERSONA_2_EP: Spec = Spec {
 pub const MEGA_MAN_LEGENDS_2: Spec = Spec {
     name: "Mega Man Legends 2",
     tab: "Mega Man",
-    accent: (40, 90, 170),
+    color: "blue",
     kind: Some(crate::fmt::mega_man_legends2::KIND),
     markers: &["/General/Zenny"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Zenny, Mega Man's gear and buster parts, and the upgrade levels of the Mega Buster and every special weapon."),
@@ -2893,7 +2893,7 @@ pub const MEGA_MAN_LEGENDS_2: Spec = Spec {
 pub const FF6_PS1: Spec = Spec {
     name: "Final Fantasy VI (PlayStation)",
     tab: "Party",
-    accent: (70, 110, 200),
+    color: "blue",
     kind: Some(crate::fmt::square_ps1::KIND_FF6),
     markers: &["/Game/Money"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Money, steps and play time, the level, HP, MP, experience, stats, esper and equipment of the party, and the inventory's items."),
@@ -2912,7 +2912,7 @@ pub const FF6_PS1: Spec = Spec {
 pub const CHRONO_TRIGGER_PS1: Spec = Spec {
     name: "Chrono Trigger (PlayStation)",
     tab: "Party",
-    accent: (60, 130, 110),
+    color: "jade",
     kind: Some(crate::fmt::square_ps1::KIND_CT),
     markers: &["/Game/Gold"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items."),
@@ -2931,7 +2931,7 @@ pub const CHRONO_TRIGGER_PS1: Spec = Spec {
 pub const FF5_PS1: Spec = Spec {
     name: "Final Fantasy V",
     tab: "Party",
-    accent: (60, 100, 190),
+    color: "blue",
     kind: Some(crate::fmt::ff5ps1::KIND),
     markers: &["/General/Gil"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Your gil, the job, level, experience, HP, MP, stats and equipment of the four heroes, and the inventory's items."),
@@ -2950,7 +2950,7 @@ pub const FF5_PS1: Spec = Spec {
 pub const FF1_PS1: Spec = Spec {
     name: "Final Fantasy (PlayStation)",
     tab: "Characters",
-    accent: (70, 90, 190),
+    color: "indigo",
     kind: Some(crate::fmt::ff_origins::KIND_1),
     markers: &["/General/Gil"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the class, level, experience, HP, MP, stats and equipment of the four heroes, and the items in the bag."),
@@ -2970,7 +2970,7 @@ pub const FF1_PS1: Spec = Spec {
 pub const FF2_PS1: Spec = Spec {
     name: "Final Fantasy II (PlayStation)",
     tab: "Characters",
-    accent: (90, 70, 180),
+    color: "indigo",
     kind: Some(crate::fmt::ff_origins::KIND_2),
     markers: &["/General/Gil"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gil and steps, the HP, MP, stats, equipment, weapon skills and spells of all nine characters, and the items in the bag."),
@@ -2991,7 +2991,7 @@ pub const FF2_PS1: Spec = Spec {
 pub const DRAGON_WARRIOR_7: Spec = Spec {
     name: "Dragon Warrior VII",
     tab: "Characters",
-    accent: (70, 110, 190),
+    color: "blue",
     kind: Some(crate::fmt::dragon_warrior7::KIND),
     markers: &["/General/Gold"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Gold, the bank and casino coins, and the level, experience, HP, MP and stats of the hero and five companions. The maximum HP and MP and the stats are the character's own: the game adds what the class gives or takes, so its status screen can show other numbers."),
@@ -3009,7 +3009,7 @@ pub const DRAGON_WARRIOR_7: Spec = Spec {
 pub const HARVEST_MOON_BTN: Spec = Spec {
     name: "Harvest Moon: Back to Nature",
     tab: "Farm",
-    accent: (90, 150, 70),
+    color: "leaf",
     kind: Some(crate::fmt::harvest_moon_btn::KIND),
     markers: &["/General/Money"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Money, lumber, fodder and feed, stamina, the experience of every tool, and the items in the rucksack, refrigerator, toolbox and shelf."),
@@ -3031,7 +3031,7 @@ pub const HARVEST_MOON_BTN: Spec = Spec {
 pub const DIGIMON_WORLD: Spec = Spec {
     name: "Digimon World",
     tab: "Partner",
-    accent: (230, 130, 40),
+    color: "copper",
     kind: Some(crate::fmt::digimon_world::KIND),
     markers: &["/General/Bits"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage."),
@@ -3050,7 +3050,7 @@ pub const DIGIMON_WORLD: Spec = Spec {
 pub const DIGIMON_WORLD_3: Spec = Spec {
     name: "Digimon World 3",
     tab: "Partners",
-    accent: (60, 120, 210),
+    color: "blue",
     kind: Some(crate::fmt::digimon_world3::KIND),
     markers: &["/General/Bits"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Bits, and the level, experience, HP, MP, stats and resistances of all eight partners."),
@@ -3069,7 +3069,7 @@ pub const DIGIMON_WORLD_3: Spec = Spec {
 pub const GRAN_TURISMO_2: Spec = Spec {
     name: "Gran Turismo 2",
     tab: "Licenses",
-    accent: (200, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::gt2::KIND),
     markers: &["/General/Credits"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Credits and the medal of every licence test."),
@@ -3086,7 +3086,7 @@ pub const GRAN_TURISMO_2: Spec = Spec {
 pub const LEGEND_OF_MANA_PS1: Spec = Spec {
     name: "Legend of Mana (PlayStation)",
     tab: "Characters",
-    accent: (110, 160, 90),
+    color: "leaf",
     kind: Some(crate::fmt::legend_of_mana_ps1::KIND),
     markers: &["/General/Lucre"],
     subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Lucre, and the level, experience, HP and stats of the hero, the companion and the pet."),

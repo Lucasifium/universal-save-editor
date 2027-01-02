@@ -1,6 +1,6 @@
 name = "Ys Seven"
 tab = "Party"
-accent = [190, 90, 60]
+color = "coral"
 kind = "Ys Seven save"
 markers = ["/Party/Gold", "/Skills"]
 tiles = [

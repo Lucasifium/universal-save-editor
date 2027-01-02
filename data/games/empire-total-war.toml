@@ -1,6 +1,6 @@
 name = "Empire: Total War"
 tab = "Nation"
-accent = [170, 120, 50]
+color = "copper"
 kind = "Empire: Total War campaign"
 markers = ["/Player/Treasury"]
 subtitle = '''<name>.empire_save from %APPDATA%\The Creative Assembly\Empire\save_games. The treasury, the men and experience of your units, and the points put into each technology you can study.'''

@@ -1,6 +1,6 @@
 name = "Creature in the Well (Switch)"
 tab = "Engineer"
-accent = [240, 110, 70]
+color = "coral"
 kind = "Unreal Engine save (HeroPersistentUser)"
 markers = ["/SaveSlots", "/bHasCompletedStory"]
 subtitle = '''CITW from the game's save data. Health, energy and core upgrades of every save slot.'''

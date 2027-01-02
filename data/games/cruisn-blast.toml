@@ -1,6 +1,6 @@
 name = "Cruis'n Blast (Switch)"
 tab = "Garage"
-accent = [220, 60, 130]
+color = "rose"
 markers = ["/cashMoneyBank", "/nitroBank", "/unlockData/carUnlocks"]
 
 [[sections]]

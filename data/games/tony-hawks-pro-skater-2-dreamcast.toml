@@ -1,6 +1,6 @@
 name = "Tony Hawk's Pro Skater 2 (Dreamcast)"
 tab = "Skaters"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Tony Hawk's Pro Skater 2 (Dreamcast) career"
 markers = []
 

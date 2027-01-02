@@ -1,6 +1,6 @@
 name = "Corpse of Discovery"
 tab = "Explorer"
-accent = [80, 150, 170]
+color = "sky"
 kind = ".NET BinaryFormatter (PlayerProfile)"
 markers = ["/Suit", "/Boosts", "/WorldNumber"]
 subtitle = '''CorpseOfDiscovery_DataSaveData.dbz from the game folder. Suit, boosts and the world you are on.'''

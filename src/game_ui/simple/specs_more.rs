@@ -13,7 +13,7 @@ pub static MORE: &[Spec] = &[STRANDED_DEEP, LOKR, TRIMPS, PROJECT_WARLOCK, HORIZ
 const STRANDED_DEEP: Spec = Spec {
     name: "Stranded Deep",
     tab: "Survivor",
-    accent: (60, 170, 200),
+    color: "sky",
     kind: None,
     markers: &["/Persistent/PlayerRegistry/0/Statistics/player_health", "/Persistent/PlayerRegistry/0/Skills"],
     subtitle: tx("The <SteamID>.json in a save's folder under AppData\\LocalLow\\Beam Team Games\\Stranded Deep\\Data. Health, food, water and sleep, the five skills and the day count."),
@@ -55,7 +55,7 @@ const STRANDED_DEEP: Spec = Spec {
 const LOKR: Spec = Spec {
     name: "Legends of Kingdom Rush",
     tab: "Heroes",
-    accent: (200, 80, 60),
+    color: "coral",
     kind: None,
     markers: &["/heroRosterData/data", "/saveVersion"],
     subtitle: tx("A slot_N_steam.json save. Each hero's experience and whether the hero is unlocked, and the gems, stars, food and fame of a run in progress."),
@@ -80,7 +80,7 @@ const LOKR: Spec = Spec {
 const TRIMPS: Spec = Spec {
     name: "Trimps",
     tab: "Resources",
-    accent: (120, 190, 90),
+    color: "leaf",
     kind: None,
     markers: &["/global/stringVersion", "/resources/food/owned", "/jobs"],
     subtitle: tx("The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level in the Helium universe and in the Radon universe."),
@@ -110,7 +110,7 @@ const TRIMPS: Spec = Spec {
 const PROJECT_WARLOCK: Spec = Spec {
     name: "Project Warlock",
     tab: "Warlock",
-    accent: (200, 50, 50),
+    color: "coral",
     kind: None,
     markers: &["/IntData/=Score/Value", "/IntData/=CharLevel/Value"],
     subtitle: tx("The gamesave file in AppData\\LocalLow\\Buckshot Software\\Project Warlock\\Steam\\<id>. Score, lives, health, mana, the four stats, points to spend and every weapon's ammunition."),
@@ -144,7 +144,7 @@ const PROJECT_WARLOCK: Spec = Spec {
 const HORIZON_CHASE: Spec = Spec {
     name: "Horizon Chase Turbo",
     tab: "Driver",
-    accent: (240, 90, 160),
+    color: "orchid",
     kind: None,
     markers: &["/CurrentCampaignData/NumberOfTokens", "/CampaignSlots/0/NumberOfTokens"],
     subtitle: tx("The 1000_userprofile!<number>!.sav file of the profile folder. Campaign tokens, race count and race time; the copies kept for the profile and the campaign slot are written along with them."),
@@ -167,7 +167,7 @@ const HORIZON_CHASE: Spec = Spec {
 const DOORKICKERS: Spec = Spec {
     name: "Door Kickers",
     tab: "Squad",
-    accent: (70, 110, 200),
+    color: "blue",
     kind: Some("XML"),
     markers: &["/Roster/@xp", "/Roster/Trooper"],
     subtitle: tx("roster.xml from Documents\\KillHouseGames\\DoorKickers. The squad's experience and each trooper's experience, kills and mission results. doctrine.xml and unlocked.xml have their own small screens."),
@@ -194,7 +194,7 @@ const DOORKICKERS: Spec = Spec {
 const DOORKICKERS_DOCTRINE: Spec = Spec {
     name: "Door Kickers",
     tab: "Doctrine",
-    accent: (70, 110, 200),
+    color: "blue",
     kind: Some("XML"),
     markers: &["/Doctrine/@availablePoints"],
     subtitle: tx("doctrine.xml from Documents\\KillHouseGames\\DoorKickers: the doctrine points still to spend. The chosen abilities are in the Tree."),
@@ -207,7 +207,7 @@ const DOORKICKERS_DOCTRINE: Spec = Spec {
 const DOORKICKERS_UNLOCKED: Spec = Spec {
     name: "Door Kickers",
     tab: "Stars",
-    accent: (70, 110, 200),
+    color: "blue",
     kind: Some("XML"),
     markers: &["/Unlocked/@numStarsUsed"],
     subtitle: tx("unlocked.xml from Documents\\KillHouseGames\\DoorKickers: the stars spent on equipment. A lower (even negative) number leaves more stars to spend. The unlocked equipment is listed in the Tree."),
@@ -234,7 +234,7 @@ const TOOTH_AND_TAIL_MISSIONS: [(&str, &str); 48] = [
 const TOOTH_AND_TAIL: Spec = Spec {
     name: "Tooth and Tail",
     tab: "Campaign",
-    accent: (210, 150, 70),
+    color: "copper",
     kind: Some("XML"),
     markers: &["/SaveData/CampaignProgress/item"],
     subtitle: tx("SaveData.xml from %APPDATA%\\ToothAndTail. Which campaign missions are complete."),
@@ -249,7 +249,7 @@ const TOOTH_AND_TAIL: Spec = Spec {
 const CHEF: Spec = Spec {
     name: "Chef: A Restaurant Tycoon Game",
     tab: "Restaurant",
-    accent: (230, 120, 60),
+    color: "copper",
     kind: Some("XML"),
     markers: &["/LogicState/PlayerProfile/Budget/CurrentBudgetData/BudgetData/TotalBudget", "/LogicState/RestaurantsList/Restaurant/Level"],
     subtitle: tx("A save_<n>.xml from AppData\\LocalLow\\Inner Void Interactive\\Chef_ A Restaurant Tycoon Game. The budget, popularity, ingredient points and the restaurant's level and rating."),
@@ -272,7 +272,7 @@ const CHEF: Spec = Spec {
 const XREBIRTH: Spec = Spec {
     name: "X Rebirth",
     tab: "Pilot",
-    accent: (90, 150, 230),
+    color: "blue",
     kind: Some("XML"),
     markers: &["/savegame/info/player/@money"],
     subtitle: tx("A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. Your credits and name. The file is large, so it takes a few seconds to open; ships, stations and wares are in the Tree."),
@@ -290,7 +290,7 @@ const XREBIRTH: Spec = Spec {
 const ETHERLORDS: Spec = Spec {
     name: "Etherlords",
     tab: "Lord",
-    accent: (130, 90, 210),
+    color: "violet",
     kind: Some("XML"),
     markers: &["/game/players/player/0/resources/resource", "/game/campaign"],
     subtitle: tx("A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Your own lord can be any of the four players: it comes first, and again under its number. The map and spell decks are in the Tree."),
@@ -364,7 +364,7 @@ const ETHERLORDS: Spec = Spec {
 const FOOD_TRUCK: Spec = Spec {
     name: "Food Truck Simulator",
     tab: "Truck",
-    accent: (230, 110, 60),
+    color: "coral",
     kind: Some("Unreal Engine save (FTRSaveGame)"),
     markers: &["/SavedMoney", "/SavedPrestige"],
     subtitle: tx("A .sav from %LOCALAPPDATA%\\FTR3\\Saved\\SaveGames. Money, prestige and the fuel in the truck."),
@@ -379,7 +379,7 @@ const FOOD_TRUCK: Spec = Spec {
 const WORKSHOP_SIM: Spec = Spec {
     name: "Workshop Simulator",
     tab: "Workshop",
-    accent: (90, 150, 210),
+    color: "blue",
     kind: Some("Unreal Engine save (WorkshopSaveGame)"),
     markers: &["/AccountBalance", "/TotalOrdersFinished"],
     subtitle: tx("WorkshopSave_<n>.sav or AutoSave.sav from %LOCALAPPDATA%\\WS2020\\Saved\\SaveGames. The account balance and the totals earned and orders finished. The file is large, so it takes a moment to open."),
@@ -394,7 +394,7 @@ const WORKSHOP_SIM: Spec = Spec {
 const GLADIATOR_GUILD: Spec = Spec {
     name: "Gladiator Guild Manager",
     tab: "Guild",
-    accent: (190, 90, 60),
+    color: "coral",
     kind: Some(".NET BinaryFormatter (PLayerData)"),
     markers: &["/gold", "/manaCristals"],
     subtitle: tx("Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manager (not the _Quests or Options files). The guild's gold, building materials, mana crystals and loan. Gladiators and buildings are in the Tree."),
@@ -415,7 +415,7 @@ const GLADIATOR_GUILD: Spec = Spec {
 const CAT_GOES_FISHING: Spec = Spec {
     name: "Cat Goes Fishing",
     tab: "Angler",
-    accent: (90, 170, 220),
+    color: "sky",
     kind: Some("INI / config"),
     markers: &["/Main/dollars", "/Main/experience"],
     subtitle: tx("sdata<N>.ini from AppData\\Local\\Cat_Goes_Fishing. Your money, level and experience, the chosen rod and gear and the game's counters. The unlocks are in the Tree."),
@@ -436,7 +436,7 @@ const CAT_GOES_FISHING: Spec = Spec {
 const THYMESIA: Spec = Spec {
     name: "Thymesia",
     tab: "Corvus",
-    accent: (120, 60, 140),
+    color: "violet",
     kind: Some("Unreal Engine save (PlayerGameSave_C)"),
     markers: &["/CurrentExp", "/NumPotions"],
     subtitle: tx("PlayerSave<N>.sav from %LOCALAPPDATA%\\Thymesia\\Saved\\SaveGames. The experience, the number of healing potions, the play time and a table of the carried items with their quantities."),
@@ -463,7 +463,7 @@ const THYMESIA: Spec = Spec {
 const VOTV: Spec = Spec {
     name: "Voices of the Void",
     tab: "Base",
-    accent: (110, 170, 120),
+    color: "leaf",
     kind: Some("Unreal Engine save (saveSlot_C)"),
     markers: &["/Points", "/food", "/sleep", "/Version"],
     subtitle: tx("s_<name>.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames. Your points, food, sleep and suit battery, the moon phase and the levels of the base upgrades you have bought (an upgrade shows once it has a level). Lifetime statistics are in data.sav in the same folder."),
@@ -505,7 +505,7 @@ const VOTV: Spec = Spec {
 const VOTV_STATS: Spec = Spec {
     name: "Voices of the Void",
     tab: "Statistics",
-    accent: (110, 170, 120),
+    color: "leaf",
     kind: Some("Unreal Engine save (save_main_C)"),
     markers: &["/Stats/total_points_42_5882D7C84CDB852804872490B83B3C93", "/Stats/days_total_4_B21A445D449FFAFF37B54F9F5FB9FFE5"],
     subtitle: tx("data.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames: the lifetime statistics shared by every save. Points, food and upgrades are in the s_<name>.sav of each save."),
@@ -550,7 +550,7 @@ const VOTV_STATS: Spec = Spec {
 const SPACE_ENGINEERS: Spec = Spec {
     name: "Space Engineers",
     tab: "World",
-    accent: (90, 150, 220),
+    color: "blue",
     kind: Some("XML"),
     markers: &[
         "/MyObjectBuilder_Checkpoint/Settings/GameMode",

@@ -1,6 +1,6 @@
 name = "Deus Ex: The Conspiracy"
 tab = "JC Denton"
-accent = [214, 160, 60]
+color = "brass"
 kind = "Deus Ex: The Conspiracy save"
 markers = []
 subtitle = "The PlayStation 2 save."

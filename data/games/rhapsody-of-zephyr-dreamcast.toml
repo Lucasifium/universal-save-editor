@@ -1,6 +1,6 @@
 name = "Rhapsody of Zephyr (Dreamcast)"
 tab = "Party"
-accent = [120, 90, 170]
+color = "violet"
 kind = "Rhapsody of Zephyr (Dreamcast) save"
 markers = []
 subtitle = '''A .vms or .dci file from a Dreamcast memory card. The party's money.'''

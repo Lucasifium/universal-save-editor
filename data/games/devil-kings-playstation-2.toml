@@ -1,6 +1,6 @@
 name = "Devil Kings (PlayStation 2)"
 tab = "Characters"
-accent = [130, 50, 60]
+color = "rose"
 kind = "Devil Kings save"
 markers = ["/Unlocked/Generals"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked."

@@ -1,6 +1,6 @@
 name = "Grain Rot"
 tab = "Stash"
-accent = [190, 160, 90]
+color = "brass"
 kind = "Unreal Engine save (HeldenSaveGame)"
 markers = ["/StashMoney/Scraps", "/StashMoney/Artifacts", "/DungeonLevel"]
 subtitle = '''SaveGame_0_0.sav (the host's save) from AppData\Local\Helden\Saved\SaveGames. The scraps, gold and artifacts in the stash, the day and the dungeon record.'''

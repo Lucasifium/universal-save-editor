@@ -1,6 +1,6 @@
 name = "Might and Magic VII: For Blood and Honor"
 tab = "Party"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Might and Magic VII save"
 markers = ["/Party/Gold", "/Characters"]
 subtitle = '''<save name>.mm7 from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned.'''

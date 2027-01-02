@@ -1,6 +1,6 @@
 name = "Atelier Escha & Logy Plus (PS Vita)"
 tab = "Cole"
-accent = [110, 140, 200]
+color = "blue"
 kind = "Atelier Escha & Logy save"
 markers = ["/Resources/Cole"]
 subtitle = "A save taken off the console unlocked. You can change the Cole."

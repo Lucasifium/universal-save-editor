@@ -1,6 +1,6 @@
 name = "Marvel's Spider-Man: Miles Morales"
 tab = "Progress"
-accent = [200, 40, 60]
+color = "rose"
 kind = "Marvel's Spider-Man: Miles Morales save"
 markers = ["/Progress/Experience", "/Progress/Skill points"]
 subtitle = "Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts."

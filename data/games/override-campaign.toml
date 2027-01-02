@@ -1,6 +1,6 @@
 name = "Override: Mech City Brawl (campaign)"
 tab = "Campaign"
-accent = [230, 110, 50]
+color = "coral"
 kind = "Unreal Engine save (CampaignSaveGame_C)"
 markers = ["/Research Points", "/Completed Researches"]
 subtitle = '''story.sav from %LOCALAPPDATA%\Override\Saved\SaveGames. Research points and the rank of each finished research.'''

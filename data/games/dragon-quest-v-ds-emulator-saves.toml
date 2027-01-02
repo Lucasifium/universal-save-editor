@@ -1,6 +1,6 @@
 name = "Dragon Quest V (DS, emulator saves)"
 tab = "Characters"
-accent = [60, 120, 60]
+color = "leaf"
 kind = "Dragon Quest V save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag."

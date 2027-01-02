@@ -1,6 +1,6 @@
 name = "Jurassic World Evolution"
 tab = "Islands"
-accent = [230, 140, 40]
+color = "copper"
 kind = "Jurassic World Evolution career"
 markers = ["/Money"]
 subtitle = '''A .career save from Saved Games\Frontier Developments\Jurassic World Evolution\<id>\Saves (the .sandbox saves hold no career money). The money the career keeps for each island.'''

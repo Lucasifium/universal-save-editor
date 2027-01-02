@@ -1,6 +1,6 @@
 name = "Wild Arms 4"
 tab = "Party"
-accent = [200, 140, 70]
+color = "copper"
 kind = "Wild Arms 4 save"
 markers = ["/Party/Gella"]
 

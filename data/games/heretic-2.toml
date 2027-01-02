@@ -1,6 +1,6 @@
 name = "Heretic II"
 tab = "Player"
-accent = [140, 60, 40]
+color = "coral"
 kind = "Heretic II save"
 markers = ["/Mana and ammo/Offensive mana"]
 subtitle = '''The game.ssv file from the folder of a save. Mana, ammo, weapons and spells.'''

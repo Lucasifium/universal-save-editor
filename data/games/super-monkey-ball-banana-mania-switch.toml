@@ -1,6 +1,6 @@
 name = "Super Monkey Ball Banana Mania (Switch)"
 tab = "Points"
-accent = [250, 190, 40]
+color = "brass"
 markers = ["/pointShopParam/m_Point"]
 subtitle = '''user_param from the game's save data. The points spent in the Points Shop.'''
 tiles = [

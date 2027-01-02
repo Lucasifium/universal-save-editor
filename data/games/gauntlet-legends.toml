@@ -1,6 +1,6 @@
 name = "Gauntlet Legends (Dreamcast)"
 tab = "Hero"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Gauntlet Legends save"
 markers = []
 subtitle = "A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold."

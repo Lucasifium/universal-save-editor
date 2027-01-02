@@ -1,6 +1,6 @@
 name = "Itorah"
 tab = "Player"
-accent = [220, 90, 110]
+color = "rose"
 kind = "Itorah save"
 markers = ["/Player/Life"]
 subtitle = '''slot1.sav from %USERPROFILE%\AppData\LocalLow\Grimbart Tales\Itorah\Itorah\gamestates. Money, life, stamina and heals.'''

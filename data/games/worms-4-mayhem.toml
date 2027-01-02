@@ -1,6 +1,6 @@
 name = "Worms 4 Mayhem"
 tab = "Shop"
-accent = [220, 150, 40]
+color = "copper"
 kind = "Worms 4 Mayhem save"
 markers = ["/Shop/Coins"]
 subtitle = '''SaveGame.xom from the game's save folder. Coins and shop items.'''

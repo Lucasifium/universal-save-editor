@@ -1,6 +1,6 @@
 name = "REZ PLZ"
 tab = "Progress"
-accent = [150, 90, 180]
+color = "violet"
 kind = ".NET BinaryFormatter (ReferenceData)"
 markers = ["/levelsCompleted", "/secretsFound", "/numberOfDeaths"]
 subtitle = "saveFileOneRef.dat."

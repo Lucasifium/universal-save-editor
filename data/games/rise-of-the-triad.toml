@@ -1,6 +1,6 @@
 name = "Rise of the Triad: Dark War"
 tab = "Game"
-accent = [170, 50, 50]
+color = "coral"
 kind = "Rise of the Triad save"
 markers = ["/Player/Ankhs"]
 

@@ -1,6 +1,6 @@
 name = "Mario Tennis: Power Tour (GBA, emulator saves)"
 tab = "Characters"
-accent = [60, 140, 70]
+color = "leaf"
 kind = "Mario Tennis: Power Tour save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge."

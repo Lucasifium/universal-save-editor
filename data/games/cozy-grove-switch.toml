@@ -1,6 +1,6 @@
 name = "Cozy Grove (Switch)"
 tab = "Camp"
-accent = [220, 150, 90]
+color = "copper"
 markers = ["/Player/Wallet/Currencies/cash", "/Player/Inventory/SlotDisplayOrder"]
 
 [[sections]]

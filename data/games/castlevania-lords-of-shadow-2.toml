@@ -1,6 +1,6 @@
 name = "Castlevania: Lords of Shadow 2"
 tab = "Dracula"
-accent = [170, 50, 60]
+color = "rose"
 kind = "Lords of Shadow 2 save"
 markers = ["/Saves/0/Experience points"]
 subtitle = '''Profile.LordsOfShadow2 from Documents\MercurySteam\Castlevania Lords of Shadow 2\<account>. Experience points, potions and dodo eggs of both saves.'''

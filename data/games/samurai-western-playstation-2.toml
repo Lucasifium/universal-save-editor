@@ -1,6 +1,6 @@
 name = "Samurai Western (PlayStation 2)"
 tab = "Collection"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Samurai Western save"
 markers = ["/Weapons/Murasame"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories."

@@ -1,6 +1,6 @@
 name = "Nancy Drew: Treasure in the Royal Tower"
 tab = "Puzzles"
-accent = [110, 90, 160]
+color = "violet"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Royal Tower"]
 subtitle = '''save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown.'''

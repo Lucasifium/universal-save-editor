@@ -1,6 +1,6 @@
 name = "WCW/nWo Revenge (N64, emulator saves)"
 tab = "Wrestlers"
-accent = [190, 60, 50]
+color = "coral"
 kind = "WCW/nWo Revenge save"
 markers = ["/Outfit 1"]
 subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."

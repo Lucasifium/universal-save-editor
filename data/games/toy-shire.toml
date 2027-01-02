@@ -1,6 +1,6 @@
 name = "Toy Shire"
 tab = "Player"
-accent = [200, 130, 70]
+color = "copper"
 markers = ["/IntData/=?Key=T-Coin", "/StringData", "/BoolData"]
 subtitle = "The SaveData.txt file of the game. Your T-Coins."
 

@@ -1,6 +1,6 @@
 name = "Narita Boy"
 tab = "Abilities (slot 1)"
-accent = [250, 200, 60]
+color = "brass"
 kind = "Narita Boy save"
 markers = []
 subtitle = '''SaveGame.nb from %USERPROFILE%\AppData\LocalLow\StudioKoba\Narita Boy. Health, every ability and the keys you carry in all three slots.'''

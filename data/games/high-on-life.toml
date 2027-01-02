@@ -1,6 +1,6 @@
 name = "High on Life"
 tab = "Bounty hunter"
-accent = [230, 120, 170]
+color = "orchid"
 kind = "Unreal Engine save (ORSaveGame)"
 markers = ["/SaveData/DictionaryRaw/Inventory.Descriptor.Item.Pesos"]
 subtitle = 'The other items and the story flags are in the Tree.'

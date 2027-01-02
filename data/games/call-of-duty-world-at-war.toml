@@ -1,6 +1,6 @@
 name = "Call of Duty: World at War"
 tab = "Player"
-accent = [148, 72, 52]
+color = "coral"
 kind = "Call of Duty: World at War save"
 markers = ["/Player/Health"]
 subtitle = '''The .svg file named after the mission, from %LOCALAPPDATA%\Activision\CoDWaW\players\profiles\<your name>\save. Health, difficulty, ammo and grenades.'''

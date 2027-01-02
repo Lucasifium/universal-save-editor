@@ -1,6 +1,6 @@
 name = "TimeSplitters: Future Perfect"
 tab = "Medals"
-accent = [200, 120, 40]
+color = "copper"
 kind = "TimeSplitters: Future Perfect save"
 markers = []
 subtitle = "The PlayStation 2 save. Medals unlock characters and modes."

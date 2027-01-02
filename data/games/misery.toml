@@ -1,6 +1,6 @@
 name = "MISERY"
 tab = "Bunker"
-accent = [150, 120, 80]
+color = "brass"
 kind = "Unreal Engine save (BP_SGKSaveGame_C)"
 markers = ["/PlayerSaves", "/CustomGameplaySettingsSaveData/Shitting_13_F0FCCB0FDBEB41648F5ED4FC01021F00"]
 subtitle = '''<world name>.sav from %LOCALAPPDATA%\MISERY\Saved\SaveGames. Every player's health, hunger and thirst, how many of each item they carry (roubles too), and the world's hunger, thirst and stamina rates. A rate of 1 is normal. Players are numbered in the order they joined. Large worlds take a few seconds to open.'''

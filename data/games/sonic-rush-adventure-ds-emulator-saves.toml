@@ -1,6 +1,6 @@
 name = "Sonic Rush Adventure (DS, emulator saves)"
 tab = "General"
-accent = [40, 110, 220]
+color = "blue"
 kind = "Sonic Rush Adventure save"
 markers = []
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

@@ -1,6 +1,6 @@
 name = "Pokémon Ranger (DS, emulator saves)"
 tab = "Records"
-accent = [220, 120, 50]
+color = "copper"
 kind = "Pokémon Ranger save"
 markers = ["/Records/Times saved"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

@@ -1,6 +1,6 @@
 name = "Katamari Damacy (PlayStation 2)"
 tab = "Presents"
-accent = [230, 110, 150]
+color = "rose"
 kind = "Katamari Damacy save"
 markers = []
 

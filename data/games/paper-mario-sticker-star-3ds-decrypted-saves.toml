@@ -1,6 +1,6 @@
 name = "Paper Mario: Sticker Star (3DS, decrypted saves)"
 tab = "Album"
-accent = [200, 70, 60]
+color = "coral"
 kind = "Paper Mario: Sticker Star save"
 markers = ["/General/Album pages"]
 subtitle = "A decrypted save file (pm4_0.bin to pm4_2.bin)."

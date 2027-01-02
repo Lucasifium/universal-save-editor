@@ -1,6 +1,6 @@
 name = "Super Mario 3D World"
 tab = "Levels"
-accent = [220, 60, 50]
+color = "coral"
 kind = "Super Mario 3D World save"
 markers = []
 subtitle = "GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level."

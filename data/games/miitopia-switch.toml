@@ -1,6 +1,6 @@
 name = "Miitopia (Switch)"
 tab = "Party"
-accent = [230, 150, 50]
+color = "copper"
 kind = "Miitopia save"
 markers = ["/General/HP Bananas", "/Miis"]
 subtitle = "The main.sav of a Switch save dump."

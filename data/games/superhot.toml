@@ -1,6 +1,6 @@
 name = "SUPERHOT"
 tab = "Unlocks"
-accent = [220, 50, 50]
+color = "coral"
 markers = ["/booleanDictionary/storyFinished", "/booleanDictionary/unlockEverything", "/stringDictionary/achievementStats"]
 subtitle = '''The .hot save files.'''
 tiles = [

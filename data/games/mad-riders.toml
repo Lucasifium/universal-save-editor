@@ -1,6 +1,6 @@
 name = "Mad Riders"
 tab = "Rider"
-accent = [230, 120, 40]
+color = "copper"
 kind = "Mad Riders profile"
 markers = ["/Rider/Experience"]
 subtitle = '''pc.pro from MadRiders\out\profiles. Experience.'''

@@ -1,6 +1,6 @@
 name = "Crysis"
 tab = "Player"
-accent = [60, 120, 90]
+color = "jade"
 kind = "Crysis save"
 markers = ["/Save/Level"]
 subtitle = '''A .CRYSISJMSF or .CRYSISPSF file from the SaveGames folder. Health, suit energy and ammo.'''

@@ -1,6 +1,6 @@
 name = "Hellpoint"
 tab = "Spawn"
-accent = [200, 70, 50]
+color = "coral"
 markers = ["/player/healingLevel", "/player/covenant", "/world/breach"]
 subtitle = 'The .hp file of your character from AppData\LocalLow\Cradle Games\Hellpoint. Axions, stats, equipment, and every weapon, armor piece, module, conductor and material by name, with the ones you can add.'
 tiles = [

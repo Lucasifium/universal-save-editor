@@ -1,6 +1,6 @@
 name = "Super Paper Mario"
 tab = "Party"
-accent = [90, 170, 210]
+color = "sky"
 kind = "Super Paper Mario save"
 markers = []
 tiles = [

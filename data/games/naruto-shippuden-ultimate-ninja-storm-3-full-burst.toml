@@ -1,6 +1,6 @@
 name = "Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst"
 tab = "Ninja"
-accent = [235, 120, 30]
+color = "copper"
 kind = "Naruto Shippuden: Ultimate Ninja Storm 3 save"
 markers = ["/Ninja/Ryo"]
 subtitle = '''storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo.'''

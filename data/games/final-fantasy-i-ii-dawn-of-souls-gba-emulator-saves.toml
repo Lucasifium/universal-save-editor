@@ -1,6 +1,6 @@
 name = "Final Fantasy I & II: Dawn of Souls (GBA, emulator saves)"
 tab = "Characters"
-accent = [120, 60, 160]
+color = "violet"
 kind = "Final Fantasy I & II save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats."

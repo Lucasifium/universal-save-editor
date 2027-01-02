@@ -1,6 +1,6 @@
 name = "Hitman: Blood Money"
 tab = "Agent"
-accent = [190, 40, 40]
+color = "coral"
 kind = "Hitman: Blood Money profile"
 markers = ["/Slots/Slot 1/Money"]
 subtitle = '''Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots.'''

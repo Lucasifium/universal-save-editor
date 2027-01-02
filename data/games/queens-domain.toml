@@ -1,6 +1,6 @@
 name = "Queen's Domain"
 tab = "Hero"
-accent = [150, 110, 190]
+color = "violet"
 kind = "Unreal Engine save (FS_SaveSlot_C)"
 markers = ["/XPAmount", "/SavedPlayerLevel", "/InventoryContents"]
 subtitle = "World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels."

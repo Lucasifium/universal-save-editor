@@ -1,6 +1,6 @@
 name = "Marine Sharpshooter 3"
 tab = "Missions"
-accent = [90, 110, 70]
+color = "leaf"
 kind = "Marine Sharpshooter 3 profile"
 markers = ["/Last open mission"]
 subtitle = '''*.uvx from <install folder>\SAVES. The last open mission.'''

@@ -1,6 +1,6 @@
 name = "Super Mario RPG: Legend of the Seven Stars"
 tab = "Mario"
-accent = [210, 50, 40]
+color = "coral"
 kind = "Super Mario RPG save"
 markers = ["/Info/Slots in use"]
 subtitle = '''A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.'''

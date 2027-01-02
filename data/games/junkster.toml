@@ -1,6 +1,6 @@
 name = "Junkster"
 tab = "Levels"
-accent = [80, 170, 160]
+color = "teal"
 kind = "Unreal Engine save (JunksterGlobalSave)"
 markers = ["/StatGlobalSave/LevelSummaryData"]
 

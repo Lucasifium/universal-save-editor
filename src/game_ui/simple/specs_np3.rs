@@ -10,7 +10,7 @@ pub static NP3: &[Spec] = &[ONINAKI, CASTLE_FLIPPER, GESTALT, NMS, NMS_EXPEDITIO
 const ONINAKI: Spec = Spec {
     name: "ONINAKI",
     tab: "Watcher",
-    accent: (110, 150, 210),
+    color: "blue",
     kind: Some("MessagePack"),
     markers: &["/playerData/level", "/kamishiroDatas"],
     subtitle: tx("A SlotNNNN.sav from Documents\\ONINAKI\\Steam\\<account> (the Header.sav lists the slots). The Watcher's level, health and experience, the souls you hold, the healing charges, and every daemon's rank and soul count."),
@@ -41,7 +41,7 @@ const ONINAKI: Spec = Spec {
 const CASTLE_FLIPPER: Spec = Spec {
     name: "Castle Flipper",
     tab: "Builder",
-    accent: (200, 150, 80),
+    color: "brass",
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/MyDataSaver/0/MyMoneyAmount/0", "/MyDataSaver/0/MyRockAmount/0"],
     subtitle: tx("Data.dat from a save's folder under AppData\\LocalLow (one folder per quest). Money, stone and wood, the skill points and the current mission."),
@@ -65,7 +65,7 @@ const CASTLE_FLIPPER: Spec = Spec {
 const GESTALT: Spec = Spec {
     name: "Gestalt: Steam & Cinder",
     tab: "Aletheia",
-    accent: (200, 120, 70),
+    color: "copper",
     kind: None,
     markers: &["/m_list/=game/data/statsAletheia/experience/currentLevel", "/m_list/=game/data/totalPlaytime"],
     subtitle: tx("save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four."),
@@ -113,7 +113,7 @@ macro_rules! nms_spec {
         const $const: Spec = Spec {
             name: $name,
             tab: "Currencies",
-            accent: (70, 160, 200),
+            color: "sky",
             kind: None,
             markers: &[concat!($p, "/PlayerStateData/Units")],
             subtitle: $sub,

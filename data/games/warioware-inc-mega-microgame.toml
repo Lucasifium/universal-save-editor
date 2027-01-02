@@ -1,6 +1,6 @@
 name = "WarioWare, Inc.: Mega Microgame$!"
 tab = "Games"
-accent = [230, 170, 30]
+color = "brass"
 kind = "WarioWare, Inc. save"
 markers = []
 

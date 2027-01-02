@@ -1,6 +1,6 @@
 name = "Farming Simulator 2011"
 tab = "Farm"
-accent = [110, 160, 60]
+color = "leaf"
 kind = "XML"
 markers = ["/careerSavegame/@money", "/careerSavegame/@milkPriceScale"]
 subtitle = '''careerSavegame.xml (one folder per slot) from Documents\My Games\FarmingSimulator2011. Money, cows, difficulty and the farm's totals.'''

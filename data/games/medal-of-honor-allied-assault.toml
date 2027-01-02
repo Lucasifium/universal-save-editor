@@ -1,6 +1,6 @@
 name = "Medal of Honor: Allied Assault"
 tab = "Player"
-accent = [104, 98, 60]
+color = "brass"
 kind = "Medal of Honor: Allied Assault save"
 markers = ["/Player/Health"]
 subtitle = '''The .sav file from the game's main\save folder. Spearhead saves are in mainta\save. Health and ammo.'''

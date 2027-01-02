@@ -1,6 +1,6 @@
 name = "Motor Rock"
 tab = "Driver"
-accent = [210, 100, 40]
+color = "coral"
 kind = "XML"
 markers = ["/profile/humans/human0/money", "/profile/planet0/pass"]
 subtitle = '''profile1.xml from <game folder>\Profile. Money and points.'''

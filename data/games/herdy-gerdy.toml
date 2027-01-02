@@ -1,6 +1,6 @@
 name = "Herdy Gerdy"
 tab = "Levels"
-accent = [90, 150, 200]
+color = "blue"
 kind = "Herdy Gerdy save"
 markers = []
 

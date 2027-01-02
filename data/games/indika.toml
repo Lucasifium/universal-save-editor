@@ -1,6 +1,6 @@
 name = "INDIKA"
 tab = "Points"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Unreal Engine save (Save_Walkthrought_C)"
 markers = ["/CurrentProgress_v2", "/Upgrade_Register"]
 subtitle = '''Save_Walkthrought_C.sav from %LOCALAPPDATA%\Indika\Saved\SaveGames. Points and level at each chapter you can load.'''

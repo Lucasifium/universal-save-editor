@@ -1,6 +1,6 @@
 name = "Prince of Persia 2: The Shadow and the Flame"
 tab = "Saves"
-accent = [200, 140, 70]
+color = "copper"
 kind = "Prince of Persia 2 save"
 markers = ["/Saves"]
 subtitle = '''PRINCE.SAV from <install folder>. The minutes left in every save.'''

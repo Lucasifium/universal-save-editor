@@ -1,6 +1,6 @@
 name = "Die Hard: Nakatomi Plaza"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Die Hard: Nakatomi Plaza save"
 markers = ["/Player/Health"]
 subtitle = '''Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them.'''

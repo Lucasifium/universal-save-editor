@@ -1,6 +1,6 @@
 name = "Orcs Must Die!"
 tab = "Progress"
-accent = [90, 140, 60]
+color = "leaf"
 kind = "XML"
 markers = ["/Profiles/Profile/Entry/=?@key=CharacterLevel/Data/#text", "/Profiles/Profile/Entry/=?@key=Nightmare/Data/#text"]
 subtitle = "profiles.xml. Your level, Nightmare mode, and the skulls and best score of each level."

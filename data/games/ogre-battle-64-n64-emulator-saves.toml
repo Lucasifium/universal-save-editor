@@ -1,6 +1,6 @@
 name = "Ogre Battle 64 (N64, emulator saves)"
 tab = "Army"
-accent = [120, 70, 60]
+color = "coral"
 kind = "Ogre Battle 64 save"
 markers = ["/Info/Used slots"]
 subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."

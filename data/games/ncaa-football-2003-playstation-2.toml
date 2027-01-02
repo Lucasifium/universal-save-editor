@@ -1,6 +1,6 @@
 name = "NCAA Football 2003 (PlayStation 2)"
 tab = "Roster"
-accent = [60, 90, 150]
+color = "blue"
 kind = "NCAA Football 2003 roster"
 markers = ["/Info/Players", "/Quarterbacks"]
 subtitle = "A roster file from an emulator's memory card. The save keeps ratings as 0 to 63."

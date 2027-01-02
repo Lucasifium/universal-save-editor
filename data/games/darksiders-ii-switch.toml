@@ -1,6 +1,6 @@
 name = "Darksiders II: Deathinitive Edition (Switch)"
 tab = "Hero"
-accent = [120, 80, 170]
+color = "violet"
 kind = "Darksiders II (Switch) save"
 markers = []
 

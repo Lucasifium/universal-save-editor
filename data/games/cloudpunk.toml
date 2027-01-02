@@ -1,6 +1,6 @@
 name = "Cloudpunk"
 tab = "Credits"
-accent = [220, 60, 160]
+color = "orchid"
 kind = "Cloudpunk save"
 markers = ["/Credits"]
 subtitle = '''Slot0.sav or one of its backups from %USERPROFILE%\AppData\LocalLow\Ion Lands\Cloudpunk. Your credits.'''

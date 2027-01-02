@@ -1,6 +1,6 @@
 name = "Final Fantasy IV (DS, emulator saves)"
 tab = "Characters"
-accent = [90, 110, 200]
+color = "indigo"
 kind = "Final Fantasy IV DS save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

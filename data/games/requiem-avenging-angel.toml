@@ -1,6 +1,6 @@
 name = "Requiem: Avenging Angel"
 tab = "Angel"
-accent = [150, 140, 90]
+color = "brass"
 kind = "Requiem: Avenging Angel save"
 markers = ["/Title"]
 subtitle = '''RWOTF<NNN>.sav from Gamers. Health, essence and ammunition.'''

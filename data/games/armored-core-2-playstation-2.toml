@@ -1,6 +1,6 @@
 name = "Armored Core 2 (PlayStation 2)"
 tab = "Raven"
-accent = [80, 100, 130]
+color = "blue"
 kind = "Armored Core 2 save"
 markers = ["/General/Credits", "/System info/Sorties"]
 subtitle = "The memory card file of an emulator, or one save taken from it."

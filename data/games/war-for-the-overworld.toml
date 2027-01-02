@@ -1,6 +1,6 @@
 name = "War for the Overworld"
 tab = "Underlords"
-accent = [150, 40, 40]
+color = "coral"
 kind = "War for the Overworld save"
 markers = ["/Underlords"]
 subtitle = "A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command."

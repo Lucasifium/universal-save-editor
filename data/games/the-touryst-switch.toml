@@ -1,6 +1,6 @@
 name = "The Touryst (Switch)"
 tab = "Player"
-accent = [40, 150, 170]
+color = "sky"
 kind = "The Touryst save"
 markers = []
 

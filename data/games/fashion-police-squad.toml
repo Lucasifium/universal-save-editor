@@ -1,6 +1,6 @@
 name = "Fashion Police Squad"
 tab = "Levels"
-accent = [210, 60, 140]
+color = "orchid"
 kind = "JSON"
 markers = ["/levelDataDict", "/currentLoadout/loadoutClothingIdentifier"]
 subtitle = '''Save_<N>.json (one file per slot) from AppData\LocalLow\Mopeful Games\Fashion Police Squad. Which levels are open and completed, and the best time of each.'''

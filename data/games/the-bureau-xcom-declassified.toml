@@ -1,6 +1,6 @@
 name = "The Bureau: XCOM Declassified"
 tab = "Agents"
-accent = [60, 110, 140]
+color = "sky"
 kind = "The Bureau: XCOM Declassified save"
 markers = ["/Agents/1/Experience"]
 subtitle = '''An XSave file from the Steam folder. The game keeps one for each mission. Experience and kills.'''

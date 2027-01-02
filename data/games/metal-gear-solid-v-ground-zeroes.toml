@@ -1,6 +1,6 @@
 name = "Metal Gear Solid V: Ground Zeroes"
 tab = "Missions"
-accent = [120, 130, 95]
+color = "leaf"
 kind = "Metal Gear Solid V: Ground Zeroes save"
 markers = []
 subtitle = '''MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your id>\311340\remote. The best score and best time of every mission you have cleared, on normal and on hard. A time is in milliseconds: 90000 is a minute and a half.'''

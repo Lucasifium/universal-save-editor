@@ -1,6 +1,6 @@
 name = "Picross 3D: Round 2 (3DS, decrypted saves)"
 tab = "Puzzles"
-accent = [90, 140, 210]
+color = "blue"
 kind = "Picross 3D: Round 2 save"
 markers = ["/Info/Slots in use"]
 subtitle = "A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot."

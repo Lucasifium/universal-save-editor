@@ -1,6 +1,6 @@
 name = "Space Quest V: The Next Mutation"
 tab = "Roger"
-accent = [60, 90, 150]
+color = "blue"
 kind = "Space Quest V save"
 markers = ["/Game/Room"]
 subtitle = '''SQ5SG.000 and up in the game's folder. Score and items carried.'''

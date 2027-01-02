@@ -1,6 +1,6 @@
 name = "Sonic 3 A.I.R."
 tab = "Saves"
-accent = [50, 110, 220]
+color = "blue"
 kind = "Sonic 3 A.I.R. save slots"
 markers = ["/Slots"]
 subtitle = '''persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds.'''

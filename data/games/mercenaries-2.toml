@@ -1,6 +1,6 @@
 name = "Mercenaries 2: World in Flames"
 tab = "PMC"
-accent = [180, 110, 40]
+color = "copper"
 kind = "Mercenaries 2 save"
 markers = ["/tPmcInteriorData/tStockpileQty", "/tPmcData"]
 subtitle = '''<save name>.profile (one file per save, named after it) from Mercenaries 2\SaveGames. Money, fuel and the stock of airstrikes.'''

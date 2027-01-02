@@ -1,6 +1,6 @@
 name = "Batman: Arkham Knight"
 tab = "Riddler"
-accent = [70, 120, 70]
+color = "leaf"
 kind = "Batman: Arkham Knight save"
 markers = ["/Riddler"]
 subtitle = '''BAK1Save<n>x<m>.sgd. Tick a Riddler Trophy, riddle, breakable object or bomb rioter to count it as done; what is already done stays done. An area shows up once you have been there. Leave one for yourself: the achievement comes with the last one found in the game. Turn Steam Cloud off for this game first.'''

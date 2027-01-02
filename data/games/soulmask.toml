@@ -1,6 +1,6 @@
 name = "Soulmask"
 tab = "Players"
-accent = [120, 170, 110]
+color = "leaf"
 kind = "Soulmask world"
 markers = ["/Players"]
 subtitle = '''world.db from %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown.'''

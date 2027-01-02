@@ -1,6 +1,6 @@
 name = "Demon's Tier+ (Switch)"
 tab = "Hero"
-accent = [170, 80, 200]
+color = "violet"
 kind = "INI / config"
 markers = ["/save/drop_dragoncoin", "/save/story_cap"]
 subtitle = '''savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions.'''

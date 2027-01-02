@@ -1,6 +1,6 @@
 name = "Escape Velocity Nova"
 tab = "Pilot"
-accent = [60, 100, 160]
+color = "blue"
 kind = "EV Nova pilot"
 markers = ["/Pilot/Credits", "/Licenses/Heavy Weapons License"]
 subtitle = '''A .plt pilot file from the Pilots folder (Windows version). Credits, combat rating, upgrades, licenses and ammunition. Plug-ins can give outfits other names.'''

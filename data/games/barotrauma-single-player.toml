@@ -1,6 +1,6 @@
 name = "Barotrauma (single player)"
 tab = "Campaign"
-accent = [60, 150, 170]
+color = "sky"
 kind = "XML"
 markers = ["/Gamesession/SinglePlayerCampaign/Wallet/@balance", "/Gamesession/@submarine"]
 subtitle = '''<name>.save from Documents\Barotrauma\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is.'''

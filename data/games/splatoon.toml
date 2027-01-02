@@ -1,6 +1,6 @@
 name = "Splatoon (Wii U)"
 tab = "Inkling"
-accent = [235, 110, 40]
+color = "coral"
 kind = "Splatoon save"
 markers = []
 subtitle = "save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear."

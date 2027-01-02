@@ -1,6 +1,6 @@
 name = "Star Fox Command (DS, emulator saves)"
 tab = "Records"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Star Fox Command save"
 markers = ["/Unlocked", "/Top records"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

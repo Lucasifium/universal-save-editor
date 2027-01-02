@@ -5,7 +5,7 @@ use super::super::{sts2_ids, List, Max, Section, Shape, Spec, Table};
 pub(super) const GUNGEON: Spec = Spec {
     name: "Enter the Gungeon",
     tab: "Gungeoneers",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/m_characterStats", "/m_flags"],
     subtitle: "SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The other tabs hold the hidden Gungeoneers, the Ammonomicon and the unlock flags.",
@@ -55,7 +55,7 @@ pub(super) const GUNGEON: Spec = Spec {
 pub(super) const DISCO: Spec = Spec {
     name: "Disco Elysium",
     tab: "Detective",
-    accent: (214, 170, 60),
+    color: "brass",
     kind: None,
     markers: &["/playerCharacter/Money", "/characterSheet/psyche/value"],
     subtitle: "A save from Documents\\ZAUM Studio\\Disco Elysium\\SaveGames (a .ntwtf.zip; its big .2nd.ntwtf.json is edited and the rest of the zip is kept). Money, level, experience, skill points, the four attributes and the skills as the game keeps them. Skills the save lists under different names stay in the Tree.",
@@ -120,7 +120,7 @@ pub(super) const DISCO: Spec = Spec {
 pub(super) const CLICKER_HEROES: Spec = Spec {
     name: "Clicker Heroes",
     tab: "Clicker",
-    accent: (240, 180, 40),
+    color: "brass",
     kind: None,
     markers: &["/heroSouls", "/heroCollection/heroes", "/rubies"],
     subtitle: "The exported save text (Settings, Save) or the Steam version's save. The game keeps very large numbers such as gold as text, and they are edited that way.",
@@ -180,7 +180,7 @@ const CLICKER_HEROES_OUTSIDERS: &[(&str, &str)] = &[("1", "Xyliqil"), ("2", "Cho
 pub(super) const ROR2: Spec = Spec {
     name: "Risk of Rain 2",
     tab: "Survivor",
-    accent: (110, 160, 230),
+    color: "blue",
     kind: Some("XML"),
     markers: &["/UserProfile/coins", "/UserProfile/totalRunSeconds"],
     subtitle: "A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.",
@@ -207,7 +207,7 @@ pub(super) const ROR2: Spec = Spec {
 pub(super) const STS2: Spec = Spec {
     name: "Slay the Spire 2",
     tab: "Progress",
-    accent: (200, 150, 70),
+    color: "brass",
     kind: None,
     markers: &["/architect_damage", "/current_score", "/character_stats"],
     subtitle: "progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).",
@@ -252,7 +252,7 @@ pub(super) const STS2: Spec = Spec {
 pub(super) const HEROES3: Spec = Spec {
     name: "Heroes of Might and Magic III",
     tab: "Heroes",
-    accent: (196, 156, 62),
+    color: "brass",
     kind: Some(crate::fmt::heroes3::KIND),
     markers: &["/Heroes"],
     subtitle: "A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+).",
@@ -297,7 +297,7 @@ pub(super) const HEROES3: Spec = Spec {
 pub(super) const MOO2: Spec = Spec {
     name: "Master of Orion II",
     tab: "Empires",
-    accent: (90, 140, 220),
+    color: "blue",
     kind: Some(crate::fmt::moo2::KIND),
     markers: &["/Empires"],
     subtitle: "SAVE1.GAM to SAVE10.GAM from the game's folder (the original game; 208000-byte saves). Each empire's treasury, research points and ship range, and each colony's stored production and ground troops.",
@@ -329,7 +329,7 @@ pub(super) const MOO2: Spec = Spec {
 pub(super) const OPENXCOM: Spec = Spec {
     name: "OpenXcom (X-COM: UFO Defense)",
     tab: "Base",
-    accent: (96, 150, 110),
+    color: "jade",
     kind: Some(crate::fmt::openxcom::KIND),
     markers: &["/funds/Current"],
     subtitle: "An OpenXcom or OpenXcom Extended save (.sav in Documents\\OpenXcom\\<mod>), which also plays UFO Defense from the Steam and GOG releases. Funds, the date, the difficulty, every soldier's stats and the base stores.",
@@ -369,7 +369,7 @@ pub(super) const OPENXCOM: Spec = Spec {
 pub(super) const RCT2: Spec = Spec {
     name: "RollerCoaster Tycoon 2",
     tab: "Park",
-    accent: (214, 120, 50),
+    color: "copper",
     kind: Some(crate::fmt::sv6::KIND),
     markers: &["/Park/Cash"],
     subtitle: "A saved park (.SV6) from the game's Saved Games folder.",
@@ -434,7 +434,7 @@ pub(super) const RCT2: Spec = Spec {
 pub(super) const YSF: Spec = Spec {
     name: "Ys: The Oath in Felghana",
     tab: "Adol",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::ysf::KIND),
     markers: &["/Adol/Gold", "/Adol/Level"],
     subtitle: "A ysf_NN.nacci save (the cipher and both checksums are handled). Level, HP, experience, gold and the difficulty.",
@@ -451,7 +451,7 @@ pub(super) const YSF: Spec = Spec {
 pub(super) const BD2: Spec = Spec {
     name: "Bravely Default II",
     tab: "Party",
-    accent: (120, 170, 210),
+    color: "blue",
     kind: Some("Unreal Engine save (SunriseSaveData)"),
     markers: &["/Inventory/money", "/Characters"],
     subtitle: "SaveGameData0.sav (the SAVE header and zlib packing are handled). pg, difficulty, each party member's level, experience, HP, MP and special ability points, and the item counts.",
@@ -483,7 +483,7 @@ pub(super) const BD2: Spec = Spec {
 pub(super) const SKY_FC: Spec = Spec {
     name: "The Legend of Heroes: Trails in the Sky",
     tab: "Party",
-    accent: (90, 150, 210),
+    color: "blue",
     kind: Some(crate::fmt::sky::KIND_SKY),
     markers: &["/Party/Mira"],
     subtitle: "SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.",
@@ -496,7 +496,7 @@ pub(super) const SKY_FC: Spec = Spec {
 pub(super) const SUIKODEN_1: Spec = Spec {
     name: "Suikoden I HD Remaster",
     tab: "Party",
-    accent: (70, 120, 160),
+    color: "blue",
     kind: Some(crate::fmt::suikoden::KIND_1),
     markers: &["/Party/Potch"],
     subtitle: "DataN in the gsd1 folder. Potch, every fighter's level, stats and rune, and the warehouse.",
@@ -529,7 +529,7 @@ pub(super) const SUIKODEN_1: Spec = Spec {
 pub(super) const SUIKODEN_2: Spec = Spec {
     name: "Suikoden II HD Remaster",
     tab: "Party",
-    accent: (160, 70, 60),
+    color: "coral",
     kind: Some(crate::fmt::suikoden::KIND_2),
     markers: &["/Party/Potch"],
     subtitle: "DataN in the gsd2 folder. Potch, every fighter's level, stats, gear and runes, the bag and the warehouse.",
@@ -590,7 +590,7 @@ pub(super) const SUIKODEN_2: Spec = Spec {
 pub(super) const SKY_SC: Spec = Spec {
     name: "The Legend of Heroes: Trails in the Sky SC",
     tab: "Party",
-    accent: (110, 130, 200),
+    color: "indigo",
     kind: Some(crate::fmt::sky::KIND_SC),
     markers: &["/Party/Mira"],
     subtitle: "SVDATnnn.SAV. Mira, sepith, the levels of the characters and the items.",
@@ -603,7 +603,7 @@ pub(super) const SKY_SC: Spec = Spec {
 pub(super) const SKY3: Spec = Spec {
     name: "The Legend of Heroes: Trails in the Sky the 3rd",
     tab: "Party",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::sky::KIND_THIRD),
     markers: &["/Party/Mira"],
     subtitle: "SVDATnnn.SAV or Auto*.sav. Mira, sepith, the levels of the characters and the items.",
@@ -616,7 +616,7 @@ pub(super) const SKY3: Spec = Spec {
 pub(super) const CS1: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel",
     tab: "Party",
-    accent: (150, 40, 50),
+    color: "rose",
     kind: Some(crate::fmt::falcom::KIND_CS1),
     markers: &["/Party/Mira"],
     subtitle: "saveNNN.dat from Saved Games\\Falcom\\ed8. Mira, sepith, items, and each member's level, experience, HP, EP, CP and stats.",
@@ -651,7 +651,7 @@ pub(super) const CS1: Spec = Spec {
 pub(super) const WO4: Spec = Spec {
     name: "Warriors Orochi 4",
     tab: "Resources",
-    accent: (150, 60, 90),
+    color: "rose",
     kind: Some(crate::fmt::wo4::KIND),
     markers: &["/Resources/Gems"],
     subtitle: "SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\WARRIORS OROCHI 4\\Savedata. Gems, Crystals, Growth Points, Skill Orbs (lower only), weapon elements and officers' skill points.",
@@ -740,7 +740,7 @@ pub(super) const WO4: Spec = Spec {
 pub(super) const SW4II: Spec = Spec {
     name: "Samurai Warriors 4-II",
     tab: "Army",
-    accent: (170, 50, 50),
+    color: "coral",
     kind: Some(crate::fmt::sw4ii::KIND),
     markers: &["/Army/Gold"],
     subtitle: "SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.",
@@ -869,7 +869,7 @@ const REPLICANT_MATERIALS: Max = Max {
 pub(super) const NIER_REPLICANT: Spec = Spec {
     name: "NieR Replicant ver.1.22474487139...",
     tab: "Slots",
-    accent: (190, 170, 130),
+    color: "brass",
     kind: Some(crate::fmt::nier_replicant::KIND),
     markers: &[],
     subtitle: "GAMEDATA from Documents\\My Games\\NieR Replicant ver.1.22474487139...\\Steam\\<account>: health, level, experience, money, weapons, items, seeds, crops, bait and fish of each used slot.",
@@ -897,7 +897,7 @@ pub(super) const NIER_REPLICANT: Spec = Spec {
 pub(super) const GENZERO: Spec = Spec {
     name: "Generation Zero",
     tab: "Characters",
-    accent: (210, 120, 50),
+    color: "copper",
     kind: Some(crate::fmt::genzero::KIND),
     markers: &[],
     subtitle: "savegame from Documents\\Avalanche Studios\\GenerationZero\\Saves\\<account>: skill points, experience, level, inventory amounts, the resource store and the safehouse storage.",
@@ -925,7 +925,7 @@ pub(super) const GENZERO: Spec = Spec {
 pub(super) const MK64: Spec = Spec {
     name: "Mario Kart 64",
     tab: "Racer",
-    accent: (220, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::mk64::KIND),
     markers: &["/Options/Sound mode"],
     subtitle: "An emulator's .eep save. Grand Prix cups for each class, the Time Trial records (five places and a best lap, with the character) of all sixteen courses, and the sound mode.",
@@ -995,7 +995,7 @@ pub(super) const MK64: Spec = Spec {
 pub(super) const GOLDENEYE: Spec = Spec {
     name: "GoldenEye 007",
     tab: "Agent",
-    accent: (190, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::goldeneye::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: "An emulator's .eep save. Per player slot: the best time of all 20 missions on each difficulty, the cheats and the control options.",
@@ -1186,7 +1186,7 @@ pub(super) const GOLDENEYE: Spec = Spec {
 pub(super) const BANJO_KAZOOIE: Spec = Spec {
     name: "Banjo-Kazooie",
     tab: "Banjo",
-    accent: (230, 170, 50),
+    color: "brass",
     kind: Some(crate::fmt::banjokazooie::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: "An emulator's .eep save. Per save slot: jiggies, Mumbo tokens, health, eggs and feathers with their maximums, every move, and each world's jiggies. Plus the Stop 'n' Swop items.",
@@ -1683,7 +1683,7 @@ pub(super) const BANJO_KAZOOIE: Spec = Spec {
 pub(super) const OOT: Spec = Spec {
     name: "The Legend of Zelda: Ocarina of Time",
     tab: "Link",
-    accent: (60, 160, 90),
+    color: "jade",
     kind: Some(crate::fmt::zelda64::KIND),
     markers: &["/Info/Files in use"],
     subtitle: "An emulator's .sra, .srm or GameCube .gci save. Per file: health, magic, rupees, equipment, every item and its ammo, the songs, medallions and stones, and the dungeon maps, compasses and keys.",

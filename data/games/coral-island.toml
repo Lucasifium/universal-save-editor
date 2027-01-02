@@ -1,6 +1,6 @@
 name = "Coral Island"
 tab = "Farm"
-accent = [40, 170, 160]
+color = "teal"
 kind = "Unreal Engine save (C_SaveGame)"
 markers = ["/saveData/players/0/playerCurrentGold", "/saveData/currentDate"]
 subtitle = '''DailySave_<number>.sav from %LOCALAPPDATA%\ProjectCoral\Saved\SaveGames, or a SaveBackup file from its Backup folder. Coins, merits, stamina, health, masteries, friendships and the backpack.'''

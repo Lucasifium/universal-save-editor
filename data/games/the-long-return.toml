@@ -1,6 +1,6 @@
 name = "The Long Return"
 tab = "Progress"
-accent = [90, 170, 160]
+color = "teal"
 markers = ["/currency", "/amountOfCrystalsCollectedTotal", "/zoneObjects"]
 subtitle = "game_data.txt."
 tiles = [

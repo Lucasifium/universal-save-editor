@@ -1,6 +1,6 @@
 name = "ANTONBLAST"
 tab = "Anton"
-accent = [220, 60, 50]
+color = "coral"
 markers = ["/inventory/scoreCurrency", "/inventory/permanentHp"]
 subtitle = '''antonblast_save_slot<n>.sav (one file per slot) from %LOCALAPPDATA%\ANTONBLAST. Points to spend, extra health, accessories, and the stages you have cleared.'''
 tiles = [

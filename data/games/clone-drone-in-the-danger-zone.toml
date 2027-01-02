@@ -1,6 +1,6 @@
 name = "Clone Drone in the Danger Zone"
 tab = "Challenges"
-accent = [90, 170, 230]
+color = "blue"
 markers = ["/BowOnlyChallenge/HasBeatenChallenge"]
 subtitle = '''ChallengeData.json from %USERPROFILE%\AppData\LocalLow\Doborog\Clone Drone in the Danger Zone. Which challenges are beaten.'''
 

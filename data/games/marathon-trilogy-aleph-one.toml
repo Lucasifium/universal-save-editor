@@ -1,6 +1,6 @@
 name = "Marathon Trilogy (Aleph One)"
 tab = "Player"
-accent = [70, 160, 90]
+color = "leaf"
 kind = "Marathon save (Aleph One)"
 markers = ["/Health", "/Oxygen"]
 subtitle = '''*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it.'''

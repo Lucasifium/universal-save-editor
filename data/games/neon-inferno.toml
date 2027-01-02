@@ -1,6 +1,6 @@
 name = "Neon Inferno"
 tab = "Save slots"
-accent = [220, 60, 130]
+color = "rose"
 kind = ".NET BinaryFormatter (SavefileSet)"
 markers = ["/Data", "/SavedClearID"]
 subtitle = '''SavefileSet_0.dat from the save_steam folder. The money of each saved game.'''

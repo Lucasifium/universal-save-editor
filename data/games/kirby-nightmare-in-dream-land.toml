@@ -1,6 +1,6 @@
 name = "Kirby: Nightmare in Dream Land"
 tab = "Kirby"
-accent = [120, 90, 190]
+color = "violet"
 kind = "Kirby: Nightmare in Dream Land save"
 markers = []
 subtitle = "The .sav file of an emulator or flash cart."

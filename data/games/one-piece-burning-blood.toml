@@ -1,6 +1,6 @@
 name = "One Piece: Burning Blood"
 tab = "Beli"
-accent = [200, 60, 40]
+color = "coral"
 kind = "One Piece: Burning Blood save"
 markers = ["/Beli"]
 subtitle = '''SYSTEM-DATA from Steam\userdata\<your Steam ID>\425220\remote. Your Beli.'''

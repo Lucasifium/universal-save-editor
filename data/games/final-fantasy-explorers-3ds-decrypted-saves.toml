@@ -1,6 +1,6 @@
 name = "Final Fantasy Explorers (3DS, decrypted saves)"
 tab = "Explorer"
-accent = [70, 120, 200]
+color = "blue"
 kind = "Final Fantasy Explorers save"
 markers = []
 subtitle = "The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials."

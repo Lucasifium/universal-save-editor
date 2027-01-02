@@ -1,6 +1,6 @@
 name = "Shin Megami Tensei: Strange Journey (DS, emulator saves)"
 tab = "General"
-accent = [120, 40, 60]
+color = "rose"
 kind = "Shin Megami Tensei: Strange Journey save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

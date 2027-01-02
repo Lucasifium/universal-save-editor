@@ -1,6 +1,6 @@
 name = "Filthy Lucre"
 tab = "Thief"
-accent = [190, 150, 50]
+color = "brass"
 markers = ["/PlayerStats/ProfileValues/Credits", "/MissionStats"]
 subtitle = '''<Steam ID>.json from the game's own folder. Credits and experience.'''
 tiles = [

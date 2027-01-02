@@ -1,6 +1,6 @@
 name = "Shadowrun Returns"
 tab = "Runner"
-accent = [60, 140, 150]
+color = "sky"
 kind = "Shadowrun Returns save"
 markers = ["/Latest/Nuyen", "/Campaign"]
 subtitle = '''<save id>.sav from %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Returns\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to.'''

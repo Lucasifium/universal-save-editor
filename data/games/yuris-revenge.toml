@@ -1,6 +1,6 @@
 name = "Command & Conquer: Yuri's Revenge"
 tab = "Sides"
-accent = [130, 70, 160]
+color = "violet"
 kind = "Yuri's Revenge save"
 markers = ["/Your side/Credits"]
 subtitle = '''<save name>.sav (one file per save, named after it) from <game folder>. Credits of every side.'''

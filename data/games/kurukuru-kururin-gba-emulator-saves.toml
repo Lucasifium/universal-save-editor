@@ -1,6 +1,6 @@
 name = "Kurukuru Kururin (GBA, emulator saves)"
 tab = "Helirin"
-accent = [70, 170, 90]
+color = "leaf"
 kind = "Kurukuru Kururin save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge."

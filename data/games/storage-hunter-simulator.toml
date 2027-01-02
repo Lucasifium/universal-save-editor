@@ -1,6 +1,6 @@
 name = "Storage Hunter Simulator"
 tab = "Profile"
-accent = [190, 120, 50]
+color = "copper"
 kind = "Unreal Engine save (SHSaveGame)"
 markers = ["/SavedPlayers/0/Credits"]
 subtitle = "The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player."

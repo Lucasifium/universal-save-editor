@@ -1,6 +1,6 @@
 name = "Namco x Capcom (PlayStation 2)"
 tab = "Party"
-accent = [60, 90, 180]
+color = "blue"
 kind = "Namco x Capcom save"
 markers = []
 subtitle = "One save slot of the save folder on a PlayStation 2 card. Your money."

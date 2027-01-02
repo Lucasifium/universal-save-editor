@@ -1,6 +1,6 @@
 name = "Xenonauts"
 tab = "Organisation"
-accent = [70, 140, 90]
+color = "jade"
 kind = "Xenonauts save"
 markers = ["/Funds", "/Soldiers"]
 subtitle = '''A .sav file from Documents\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission.'''

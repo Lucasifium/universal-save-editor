@@ -1,6 +1,6 @@
 name = "Shovel Knight: Treasure Trove"
 tab = "Slots"
-accent = [60, 130, 220]
+color = "blue"
 kind = "INI / config"
 markers = ["/uPlayerMoney_1", "/uPlayerHealthUpgrade_1", "/sBattleGems"]
 subtitle = 'savedata.bin from AppData\Roaming\Yacht Club Games\Shovel Knight. Gold and the health and magic upgrades of the first ten save slots, and the gems of Shovel Knight Showdown.'

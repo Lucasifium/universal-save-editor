@@ -1,6 +1,6 @@
 name = "Nancy Drew: Trail of the Twister"
 tab = "Progress"
-accent = [160, 110, 60]
+color = "copper"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Trail of the Twister"]
 subtitle = '''The saves in the game's own folder in Documents. Your money and which puzzles are solved.'''

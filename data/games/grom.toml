@@ -1,6 +1,6 @@
 name = "Grom"
 tab = "Heroes"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Grom save"
 markers = []
 subtitle = '''saveN.bin or autosave.bin in the game's saves folder.'''

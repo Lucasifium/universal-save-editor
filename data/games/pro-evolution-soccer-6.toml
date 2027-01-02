@@ -1,6 +1,6 @@
 name = "Pro Evolution Soccer 6"
 tab = "Players"
-accent = [50, 120, 70]
+color = "jade"
 kind = "Pro Evolution Soccer 6 option file"
 markers = ["/Players"]
 subtitle = '''KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height.'''

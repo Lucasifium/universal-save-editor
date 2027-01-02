@@ -1,6 +1,6 @@
 name = "Kingdom Come: Deliverance"
 tab = "Henry"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Kingdom Come: Deliverance save"
 markers = ["/Skills"]
 subtitle = '''<name>.whs from Saved Games\kingdomcome\saves\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only).'''

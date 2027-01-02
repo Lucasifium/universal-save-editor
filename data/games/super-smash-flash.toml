@@ -1,6 +1,6 @@
 name = "Super Smash Flash"
 tab = "Fighters"
-accent = [230, 90, 50]
+color = "coral"
 markers = ["/records/misc", "/records/captainfalcon", "/records/gameandwatch"]
 
 [[tables]]

@@ -1,6 +1,6 @@
 name = "Battlestations: Pacific"
 tab = "Campaign"
-accent = [70, 110, 160]
+color = "blue"
 kind = "Lua table"
 markers = ["/Difficulty", "/JapanNoseArt", "/Score/missionScores"]
 subtitle = '''The player file in Documents\Battlestations-Pacific\save. IJN missions are the Japanese campaign, USN missions the American one.'''

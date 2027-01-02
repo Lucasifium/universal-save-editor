@@ -1,6 +1,6 @@
 name = "Space Siege"
 tab = "Seth"
-accent = [90, 150, 190]
+color = "blue"
 kind = "Space Siege save"
 markers = ["/Supplies/Upgrade parts", "/Supplies/Health packs"]
 subtitle = '''A save from the SinglePlayer folder. Upgrade parts, health packs, grenades, mines and drones.'''

@@ -1,6 +1,6 @@
 name = "Magicka"
 tab = "Magicks"
-accent = [160, 60, 60]
+color = "rose"
 kind = "Magicka campaign"
 markers = ["/Magicks"]
 subtitle = '''campaign.sav from <install folder>\SaveData. Which Magicks each player has learned.'''

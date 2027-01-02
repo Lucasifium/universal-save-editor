@@ -1,6 +1,6 @@
 name = "Kingdoms of Amalur: Re-Reckoning"
 tab = "Hero"
-accent = [70, 130, 200]
+color = "blue"
 kind = "Kingdoms of Amalur: Re-Reckoning save"
 markers = ["/Hero/Backpack slots"]
 subtitle = '''svd_fmt_5_N.sav files from Steam\userdata\<id>\1041720\remote\autocloud\save, or from %USERPROFILE%\AppData\LocalLow\THQNOnline for GOG. Potions, reagents and components go by what they do, so a few read differently in the game. Durability can't pass an item's highest durability.'''

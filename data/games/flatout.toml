@@ -1,6 +1,6 @@
 name = "FlatOut"
 tab = "Player"
-accent = [170, 90, 50]
+color = "coral"
 kind = "FlatOut save"
 markers = ["/Player/Money"]
 subtitle = '''A player001.sav file from the Savegame folder. Money.'''

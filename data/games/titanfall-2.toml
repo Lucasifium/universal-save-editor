@@ -1,6 +1,6 @@
 name = "Titanfall 2"
 tab = "Campaign"
-accent = [110, 160, 200]
+color = "blue"
 kind = "Titanfall 2 profile"
 markers = ["/Campaign/Missions unlocked"]
 subtitle = '''profile.cfg from Documents\Respawn\Titanfall2\profile. The campaign missions you can pick and the campaign difficulty.'''

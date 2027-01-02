@@ -1,6 +1,6 @@
 name = "Blood Omen 2"
 tab = "Kain"
-accent = [130, 40, 40]
+color = "coral"
 kind = "Blood Omen 2 save"
 markers = ["/Kain/Weapon"]
 subtitle = '''game.bo2 from the folder of a save. Health and the weapon in hand.'''

@@ -1,6 +1,6 @@
 name = "Hoyle Casino (Dreamcast)"
 tab = "Casino"
-accent = [40, 130, 80]
+color = "jade"
 kind = "Hoyle Casino save"
 markers = []
 subtitle = "A .vms or .dci file from a Dreamcast memory card. The player's bankroll."

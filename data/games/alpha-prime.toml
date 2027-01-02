@@ -1,6 +1,6 @@
 name = "Alpha Prime"
 tab = "Player"
-accent = [180, 90, 40]
+color = "copper"
 kind = "Alpha Prime save"
 markers = ["/Player/Health"]
 subtitle = '''A level start save such as l020004.sav from the save folder. Quick saves can't be opened. Health, oxygen and ammo.'''

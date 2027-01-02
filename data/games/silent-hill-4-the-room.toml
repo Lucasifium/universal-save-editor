@@ -1,6 +1,6 @@
 name = "Silent Hill 4: The Room"
 tab = "Saves"
-accent = [110, 60, 50]
+color = "coral"
 kind = "Silent Hill 4 save"
 markers = ["/Health"]
 subtitle = '''The sh4.sav file from the game's save folder. Health, ammo and supplies.'''

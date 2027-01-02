@@ -1,6 +1,6 @@
 name = "Ballance"
 tab = "Levels"
-accent = [120, 140, 170]
+color = "blue"
 kind = "Ballance progress"
 markers = ["/Open levels"]
 subtitle = '''Database.tdb from <install folder>. Open levels.'''

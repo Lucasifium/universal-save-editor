@@ -1,6 +1,6 @@
 name = "Grind Survivors"
 tab = "Profile"
-accent = [180, 90, 60]
+color = "coral"
 kind = "Unreal Engine save (GSSaveGame)"
 markers = ["/UserWallet/0/CurrencyTag/TagName", "/OwnedSkills"]
 subtitle = "The SaveGame.sav file from the SaveGames folder. Every currency you own."

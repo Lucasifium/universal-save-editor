@@ -1,6 +1,6 @@
 name = "Clive Barker's Hellraiser: Revival"
 tab = "Player"
-accent = [150, 40, 50]
+color = "rose"
 kind = "Unreal Engine save (CoreSaveGame)"
 markers = ["/PlayerStats/PlayerOwnedItems", "/PlayerStats/HealthOnCheckpoint", "/MapInfoStates"]
 tiles = [

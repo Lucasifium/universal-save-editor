@@ -1,6 +1,6 @@
 name = "New Super Mario Bros. U"
 tab = "Mario"
-accent = [70, 170, 90]
+color = "leaf"
 kind = "New Super Mario Bros. U save"
 markers = []
 subtitle = "rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U."

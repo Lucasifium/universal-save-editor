@@ -1,6 +1,6 @@
 name = "Enslaved: Odyssey to the West"
 tab = "Monkey"
-accent = [200, 110, 50]
+color = "copper"
 kind = "Enslaved: Odyssey to the West save"
 markers = ["/Monkey/Tech orbs"]
 subtitle = '''The MAINSAVE file. Tech orbs and ammo.'''

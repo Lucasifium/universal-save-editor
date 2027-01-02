@@ -1,6 +1,6 @@
 name = "NFL Street 2 (PlayStation 2)"
 tab = "Team"
-accent = [150, 50, 60]
+color = "rose"
 kind = "NFL Street 2 save"
 markers = ["/Team/Development points"]
 subtitle = "The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too."

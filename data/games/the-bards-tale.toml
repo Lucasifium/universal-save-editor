@@ -1,6 +1,6 @@
 name = "The Bard's Tale"
 tab = "Bard"
-accent = [90, 140, 80]
+color = "leaf"
 kind = "The Bard's Tale save"
 markers = ["/Silver"]
 subtitle = '''RU0000 (one file per slot) from %LOCALAPPDATA%\inXile entertainment\The Bard's Tale\Saved Games. Silver, experience, health and mana.'''

@@ -1,6 +1,6 @@
 name = "PAYDAY: The Heist"
 tab = "Crew"
-accent = [70, 120, 190]
+color = "blue"
 kind = "PAYDAY: The Heist save"
 markers = ["/Crew/Total earned"]
 subtitle = '''save099.sav from the remote folder. Levels, kills and heists.'''

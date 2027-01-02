@@ -1,6 +1,6 @@
 name = "Mafia: The Old Country (gear)"
 tab = "Gear"
-accent = [150, 50, 40]
+color = "coral"
 kind = "Mafia: The Old Country save"
 markers = ["/Gear"]
 subtitle = 'Collectibles.sav, StoryProgression.sav from AppData\Local\Hangar 13 Games\Mafia The Old Country\SaveGames\<account>. Dinari, and the bandages, grenades and ammo you carry.'

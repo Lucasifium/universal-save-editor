@@ -1,6 +1,6 @@
 name = "Call of Duty: Advanced Warfare"
 tab = "Player"
-accent = [176, 120, 56]
+color = "copper"
 kind = "Call of Duty: Advanced Warfare save"
 markers = ["/Player/Health"]
 subtitle = '''savegame.svg, from players2 in the game's folder. Health and difficulty.'''

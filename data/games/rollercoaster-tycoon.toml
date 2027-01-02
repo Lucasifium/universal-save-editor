@@ -1,6 +1,6 @@
 name = "RollerCoaster Tycoon"
 tab = "Park"
-accent = [230, 90, 70]
+color = "coral"
 kind = "RollerCoaster Tycoon save"
 markers = ["/Park/Cash", "/Park/Bank loan"]
 subtitle = "A saved park (.SV4) from the game's Saved Games folder: Added Attractions and Loopy Landscapes parks too. The park's cash, bank loan, maximum loan and entrance fee."

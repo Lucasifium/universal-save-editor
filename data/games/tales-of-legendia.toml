@@ -1,6 +1,6 @@
 name = "Tales of Legendia"
 tab = "Party"
-accent = [60, 140, 190]
+color = "blue"
 kind = "Tales of Legendia save"
 markers = ["/Party/Gald"]
 

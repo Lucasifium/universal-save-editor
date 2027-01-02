@@ -1,6 +1,6 @@
 name = "Gear.Club Unlimited 2"
 tab = "Wallet"
-accent = [220, 60, 70]
+color = "rose"
 markers = ["/GTSWalletProfile/0x13G", "/GCU2ProgressionProfile"]
 subtitle = '''savegame.json from %USERPROFILE%\AppData\LocalLow\Eden Games\GCU2. Money, gold, tickets and rewinds.'''
 tiles = [

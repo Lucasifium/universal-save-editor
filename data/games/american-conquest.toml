@@ -1,6 +1,6 @@
 name = "American Conquest"
 tab = "Campaigns"
-accent = [150, 90, 60]
+color = "copper"
 kind = "American Conquest profile"
 markers = ["/Campaigns"]
 subtitle = '''<player>.txt from <install folder>\Players. Which campaign missions are open.'''

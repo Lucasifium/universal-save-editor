@@ -1,6 +1,6 @@
 name = "Miasmata"
 tab = "Saves"
-accent = [70, 120, 80]
+color = "leaf"
 kind = "Miasmata save"
 markers = ["/Saves"]
 subtitle = '''The saves.dat file. Needs, medicine and the canteen in every save.'''

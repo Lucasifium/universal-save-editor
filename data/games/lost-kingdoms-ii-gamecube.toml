@@ -1,6 +1,6 @@
 name = "Lost Kingdoms II (GameCube)"
 tab = "Cards"
-accent = [150, 70, 120]
+color = "orchid"
 kind = "Lost Kingdoms II (GameCube) save"
 markers = ["/Cards/Skeleton", "/Skills/Fire"]
 subtitle = "A GameCube save (.gci). You can change the skill in each element and how many of each card you own."

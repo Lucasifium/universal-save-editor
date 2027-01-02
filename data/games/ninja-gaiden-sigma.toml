@@ -1,6 +1,6 @@
 name = "Ninja Gaiden Sigma"
 tab = "Characters"
-accent = [178, 51, 64]
+color = "rose"
 kind = "Ninja Gaiden Sigma save"
 markers = ["/Characters/Ryu", "/Characters/Rachel"]
 subtitle = '''A .DAT file from Documents\KoeiTecmo, in the game's folder. Essence.'''

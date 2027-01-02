@@ -1,6 +1,6 @@
 name = "Hyrule Warriors: Age of Calamity (Switch)"
 tab = "Party"
-accent = [90, 140, 190]
+color = "blue"
 kind = "Hyrule Warriors: Age of Calamity save"
 markers = []
 subtitle = "svdt from the game's save folder. Rupees, every character's level, food, materials and trophies."

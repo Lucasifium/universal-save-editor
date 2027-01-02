@@ -1,6 +1,5 @@
 name = "Stonekeep"
 tab = "Drake"
-accent = [130, 130, 140]
 kind = "Stonekeep save"
 markers = ["/Drake"]
 

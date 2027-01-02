@@ -1,6 +1,6 @@
 name = "Bayonetta 2 (Switch, Wii U)"
 tab = "Bayonetta"
-accent = [60, 110, 200]
+color = "blue"
 kind = "Bayonetta 2 save"
 markers = []
 subtitle = "save0000.sav from the game's save folder. Halos, lollipops and what is equipped."

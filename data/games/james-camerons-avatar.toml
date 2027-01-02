@@ -1,6 +1,6 @@
 name = "James Cameron's Avatar: The Game"
 tab = "Player"
-accent = [60, 120, 180]
+color = "blue"
 kind = "Avatar: The Game save"
 markers = ["/Player/Points earned"]
 subtitle = '''<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game.'''

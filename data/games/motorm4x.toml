@@ -1,6 +1,6 @@
 name = "MotorM4X"
 tab = "Driver"
-accent = [150, 120, 80]
+color = "brass"
 kind = "XML"
 markers = ["/profile/@profile_stars", "/profile/carstate"]
 subtitle = '''player.xml from Documents\Motorm4x. Money, stars, and the fuel and damage of your cars.'''

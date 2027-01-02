@@ -1,6 +1,6 @@
 name = "Yu-Gi-Oh! 5D's World Championship 2010 (DS, emulator saves)"
 tab = "General"
-accent = [120, 70, 190]
+color = "violet"
 kind = "Yu-Gi-Oh! 5D's World Championship 2010 save"
 markers = []
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

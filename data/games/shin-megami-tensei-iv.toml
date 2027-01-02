@@ -1,6 +1,6 @@
 name = "Shin Megami Tensei IV (3DS, decrypted saves)"
 tab = "Party"
-accent = [150, 40, 50]
+color = "rose"
 kind = "Shin Megami Tensei IV save"
 markers = []
 subtitle = "sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills."

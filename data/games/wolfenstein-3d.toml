@@ -1,6 +1,6 @@
 name = "Wolfenstein 3D"
 tab = "Player"
-accent = [70, 90, 150]
+color = "indigo"
 kind = "Wolfenstein 3D save"
 markers = ["/Player/Health", "/Player/Best weapon"]
 subtitle = '''A SAVEGAM0 to SAVEGAM9 file (.WL6, or .SOD from Spear of Destiny) from the game's folder. Lives, health, ammo, keys, weapon and score.'''

@@ -1,6 +1,6 @@
 name = "Call of Duty: United Offensive"
 tab = "Player"
-accent = [120, 88, 56]
+color = "copper"
 kind = "Call of Duty: United Offensive save"
 markers = ["/Player/Health"]
 subtitle = '''The .svg file named after the mission, from uo\save in the game's folder, or autosave inside it. Health, ammo and grenades.'''

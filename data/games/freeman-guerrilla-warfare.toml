@@ -1,6 +1,6 @@
 name = "Freeman: Guerrilla Warfare"
 tab = "Commander"
-accent = [140, 130, 80]
+color = "brass"
 markers = ["/RenownValue", "/credits", "/0_MapAgent", "/weaponPoint"]
 subtitle = 'MapAgent.json from AppData\LocalLow\KK Game Studio\Freeman Guerrilla Warfare\OrdinaryCache\<save>. Credits, renown, level, attributes, skills, weapon points and every soldier.'
 tiles = [

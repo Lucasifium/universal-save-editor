@@ -1,6 +1,6 @@
 name = "Spyro 2: Ripto's Rage! (PlayStation)"
 tab = "Levels"
-accent = [140, 80, 190]
+color = "violet"
 kind = "Spyro 2: Ripto's Rage! save"
 markers = ["/Info/Slots in use"]
 subtitle = "A PlayStation save, on a memory card or as a single file."

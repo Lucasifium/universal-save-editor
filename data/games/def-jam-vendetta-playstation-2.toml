@@ -1,6 +1,6 @@
 name = "Def Jam Vendetta (PlayStation 2)"
 tab = "Fighters"
-accent = [170, 40, 40]
+color = "coral"
 kind = "Def Jam Vendetta save"
 markers = ["/General/Money", "/Fighters/Deebo"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages."

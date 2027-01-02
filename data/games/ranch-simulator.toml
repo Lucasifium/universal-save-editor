@@ -1,6 +1,6 @@
 name = "Ranch Simulator"
 tab = "Ranch"
-accent = [190, 130, 60]
+color = "copper"
 kind = "Ranch Simulator save"
 markers = ["/Ranch/Money"]
 subtitle = 'ranchsave_1.sav (one file per slot) from AppData\Local\Ranch_Simulator\Saved\SaveGames. Money, bullets and tools.'

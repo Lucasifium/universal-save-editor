@@ -1,6 +1,6 @@
 name = "Little Big Adventure"
 tab = "Twinsen"
-accent = [90, 120, 200]
+color = "blue"
 kind = "Little Big Adventure save"
 markers = ["/Twinsen/Kashes", "/Twinsen/Clovers"]
 subtitle = '''A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers.'''

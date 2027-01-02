@@ -1,6 +1,6 @@
 name = "Romance of the Three Kingdoms XII"
 tab = "Officers"
-accent = [160, 70, 50]
+color = "coral"
 kind = "Romance of the Three Kingdoms XII officers"
 markers = ["/Officers"]
 subtitle = '''MakeData.s12 from the EDIT folder. The officers you made.'''

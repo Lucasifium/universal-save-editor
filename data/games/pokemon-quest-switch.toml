@@ -1,6 +1,6 @@
 name = "Pokémon Quest (Switch)"
 tab = "Expedition"
-accent = [230, 160, 40]
+color = "brass"
 kind = "Pokémon Quest save"
 markers = ["/Player/PM Tickets"]
 subtitle = "The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown."

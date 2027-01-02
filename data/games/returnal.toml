@@ -1,6 +1,6 @@
 name = "Returnal"
 tab = "Cycle"
-accent = [70, 120, 160]
+color = "blue"
 kind = "Returnal save"
 markers = []
 subtitle = '''SaveProfile.sav, SaveProfile.susres.sav from %LOCALAPPDATA%\Returnal\Steam\Saved\SaveGames. Ether and weapon trait levels in the first, and the obolites, keys, proficiency and weapon level of a suspended cycle in the second.'''

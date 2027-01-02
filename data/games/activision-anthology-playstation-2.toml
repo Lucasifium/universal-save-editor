@@ -1,6 +1,6 @@
 name = "Activision Anthology (PlayStation 2)"
 tab = "Extras"
-accent = [170, 90, 40]
+color = "copper"
 kind = "Activision Anthology save"
 markers = ["/Modes"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change game modes, commercials, and patches."

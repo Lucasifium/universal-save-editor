@@ -1,6 +1,6 @@
 name = "Slyders"
 tab = "Profile"
-accent = [80, 170, 190]
+color = "sky"
 markers = ["/GoldAmount", "/CrystalsAmount", "/OwnedRunesSaveDatas"]
 subtitle = "The data.game file from the save folder. Gold and crystals."
 tiles = [

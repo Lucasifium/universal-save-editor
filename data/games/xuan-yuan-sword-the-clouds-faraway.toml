@@ -1,6 +1,6 @@
 name = "Xuan-Yuan Sword: The Clouds Faraway"
 tab = "Party"
-accent = [100, 120, 170]
+color = "blue"
 kind = "Xuan-Yuan Sword: The Clouds Faraway save"
 markers = ["/Characters"]
 subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''

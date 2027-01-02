@@ -1,6 +1,6 @@
 name = "Ys: Memories of Celceta"
 tab = "Party"
-accent = [60, 140, 110]
+color = "jade"
 kind = "Ys: Memories of Celceta save"
 markers = ["/Party/Gold"]
 subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''

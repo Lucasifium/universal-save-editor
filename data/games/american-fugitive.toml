@@ -1,6 +1,6 @@
 name = "American Fugitive"
 tab = "Fugitive"
-accent = [190, 80, 50]
+color = "coral"
 kind = "BSON"
 markers = ["/MGR_PLAYERPERSISTANTDATA.Cash", "/MGR_PLAYERPERSISTANTDATAUpgradePoints", "/Unlocks"]
 subtitle = 'AllManagers.dat.bson from AppData\LocalLow\Fallen Tree Games Ltd\American Fugitive\SaveGame\SceneMap_default. Cash, upgrade points, health, ammunition and upgrade levels.'

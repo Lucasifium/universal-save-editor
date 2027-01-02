@@ -1,6 +1,6 @@
 name = "Digimon Story Cyber Sleuth: Complete Edition"
 tab = "Sleuth"
-accent = [60, 130, 210]
+color = "blue"
 kind = "Digimon Story Cyber Sleuth save"
 markers = ["/Stories", "/Party"]
 subtitle = '''0000.bin and the other numbered saves, from the PC version or the Switch. Yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods you own, for both stories.'''

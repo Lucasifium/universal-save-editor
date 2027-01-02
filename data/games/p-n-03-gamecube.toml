@@ -1,6 +1,6 @@
 name = "P.N.03 (GameCube)"
 tab = "Points"
-accent = [90, 150, 170]
+color = "sky"
 kind = "P.N.03 save"
 markers = ["/Info/Slots in use"]
 subtitle = "A GameCube save (.gci). You can change points, continues, and suits."

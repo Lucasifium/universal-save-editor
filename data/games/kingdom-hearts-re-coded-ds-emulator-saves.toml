@@ -1,6 +1,6 @@
 name = "Kingdom Hearts Re:coded (DS, emulator saves)"
 tab = "Status"
-accent = [60, 130, 190]
+color = "blue"
 kind = "Kingdom Hearts Re:coded save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

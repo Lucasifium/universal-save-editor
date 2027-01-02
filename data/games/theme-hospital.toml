@@ -1,6 +1,6 @@
 name = "Theme Hospital"
 tab = "Hospital"
-accent = [60, 110, 140]
+color = "sky"
 kind = "Theme Hospital save"
 markers = ["/Hospital/Loan limit"]
 subtitle = '''A .h1 to .h8 file from the SAVE folder. The money of your hospital.'''

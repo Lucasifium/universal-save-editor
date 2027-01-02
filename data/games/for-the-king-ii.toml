@@ -1,6 +1,6 @@
 name = "For the King II"
 tab = "Lore"
-accent = [200, 160, 60]
+color = "brass"
 markers = ["/LocalStats/TOTAL_LORE", "/PartyCharacters"]
 subtitle = '''User.ftk2 from AppData\LocalLow\IronOak Games\For The King II. Lore. The health, gold and items of a party belong to its run, which the game keeps in the GameRuns folder.'''
 tiles = [["Lore", "/LocalStats/TOTAL_LORE"]]

@@ -1,6 +1,6 @@
 name = "Crab Champions"
 tab = "Crab"
-accent = [240, 110, 60]
+color = "coral"
 kind = "Unreal Engine save (CrabSG)"
 markers = ["/Keys", "/AccountLevel", "/RankedWeapons"]
 subtitle = '''SaveSlot.sav from %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Keys, account level and the wins and attempts of each difficulty.'''

@@ -1,6 +1,6 @@
 name = "Nancy Drew: Message in a Haunted Mansion"
 tab = "Puzzles"
-accent = [130, 80, 60]
+color = "coral"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Haunted Mansion"]
 subtitle = '''save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown.'''

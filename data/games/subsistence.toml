@@ -1,6 +1,6 @@
 name = "Subsistence"
 tab = "Survivor"
-accent = [90, 140, 170]
+color = "sky"
 kind = "Unreal Engine 3 save"
 markers = ["/SerializedWorldData/0/DayNum", "/PersistentMapFileName"]
 subtitle = '''saveGame1.sav (one file per slot) from the game's install folder\Binaries\Win32. The day, the time, health, strength, hunger, hydration, proteins and vegetables, and the power and mass stored in each of your bases.'''

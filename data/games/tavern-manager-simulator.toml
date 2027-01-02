@@ -1,6 +1,6 @@
 name = "Tavern Manager Simulator"
 tab = "Tavern"
-accent = [150, 100, 50]
+color = "copper"
 kind = "XML"
 markers = ["/Root/jsonObject/ListData/=?@name=FinanceManager/dataObj/goldCount", "/Root/jsonObject/ListData/=?@name=PrestigeManager/dataObj/count"]
 subtitle = '''Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator.'''

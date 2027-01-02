@@ -1,6 +1,6 @@
 name = "Call of the Sea"
 tab = "Journal"
-accent = [40, 130, 150]
+color = "sky"
 kind = "Unreal Engine save (COTSSlotsSaveGame)"
 markers = ["/LevelStats", "/SaveSlotsInfo"]
 subtitle = '''SlotsSaveGame.sav from %LOCALAPPDATA%\COTS\Saved\SaveGames. The journal finds and murals of each chapter. You can add missing ones, not take any away.'''

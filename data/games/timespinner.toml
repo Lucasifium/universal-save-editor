@@ -1,6 +1,6 @@
 name = "Timespinner"
 tab = "Lunais"
-accent = [120, 80, 190]
+color = "violet"
 kind = "XML"
 markers = ["/TimespinnerSave/Stats/@MaxSand", "/TimespinnerSave/@Money"]
 subtitle = 'TSSave.sav from Saved Games\Timespinner\Timespinner\AllPlayers. Money, experience, the health, aura and sand upgrades you found, your items and gear, and what your orbs have learned.'

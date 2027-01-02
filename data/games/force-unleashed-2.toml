@@ -1,6 +1,6 @@
 name = "Star Wars: The Force Unleashed II"
 tab = "Slots"
-accent = [80, 120, 200]
+color = "blue"
 kind = "The Force Unleashed II save"
 markers = ["/Slots", "/Costumes"]
 subtitle = '''LEC_TFU2.BIN from Documents\LucasArts\Star Wars The Force Unleashed 2\Saves. Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played.'''

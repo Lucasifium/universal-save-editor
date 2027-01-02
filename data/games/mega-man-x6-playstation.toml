@@ -1,6 +1,6 @@
 name = "Mega Man X6 (PlayStation)"
 tab = "X"
-accent = [40, 100, 200]
+color = "blue"
 kind = "Mega Man X6 save"
 markers = ["/Info/Slots in use"]
 subtitle = "A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero."

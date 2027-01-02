@@ -1,6 +1,6 @@
 name = "The Riftbreaker"
 tab = "Stock"
-accent = [220, 120, 60]
+color = "copper"
 kind = "The Riftbreaker save"
 markers = ["/Materials/Carbonium"]
 subtitle = '''<save>.cs from Documents\The Riftbreaker\campaignV2. The stock of every building material and the ammunition, with specimens shown.'''

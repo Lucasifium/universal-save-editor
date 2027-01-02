@@ -1,6 +1,6 @@
 name = "Stuntman (PlayStation 2)"
 tab = "Scenes"
-accent = [150, 100, 40]
+color = "copper"
 kind = "Stuntman save"
 markers = ["/Scenes"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change scenes and toys."

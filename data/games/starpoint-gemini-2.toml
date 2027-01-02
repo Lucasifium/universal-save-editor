@@ -1,6 +1,6 @@
 name = "Starpoint Gemini 2"
 tab = "Ship's captain"
-accent = [70, 130, 190]
+color = "blue"
 kind = "Starpoint Gemini 2 save"
 markers = ["/Player/Credits", "/Player/SkillPoint", "/Player/PerkPoint"]
 subtitle = '''A .sgs file from Steam\steamapps\common\Starpoint Gemini 2\Saves. Credits, experience, skill and perk points, and the ship's hull, troops and missiles.'''

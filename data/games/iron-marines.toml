@@ -1,6 +1,6 @@
 name = "Iron Marines"
 tab = "Currency"
-accent = [70, 110, 150]
+color = "blue"
 markers = ["/Ironmarines.Savegames.com.ironhidegames.ironmarines.savegame/currency/techpoints"]
 subtitle = '''The registry values of Iron Marines. Tech points and credits.'''
 tiles = [

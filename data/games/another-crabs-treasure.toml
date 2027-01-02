@@ -1,6 +1,6 @@
 name = "Another Crab's Treasure"
 tab = "Kril"
-accent = [230, 90, 70]
+color = "coral"
 markers = ["/inventoryData/wallet/clips", "/inventoryData/inventory"]
 subtitle = '''*.CRAB from AppData\LocalLow\Aggro Crab\AnotherCrabsTreasure. Microplastics, umami crystals, upgrades and stats, and how many of each item, stowaway, technique, shell and costume you have.'''
 tiles = [["Microplastics", "/inventoryData/wallet/clips"], ["Umami crystals", "/inventoryData/wallet/UmamiCrystals"]]

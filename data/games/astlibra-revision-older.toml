@@ -1,6 +1,6 @@
 name = "ASTLIBRA Revision (older version)"
 tab = "Slots"
-accent = [90, 150, 220]
+color = "blue"
 kind = "ASTLIBRA Revision SAVE_SYSTEM file (older version)"
 markers = ["/Slots"]
 subtitle = '''SAVE_SYSTEM_<n>.DAT from AppData\Local\ASTLIBRA\SAVE, written by older versions of the game. The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02.'''

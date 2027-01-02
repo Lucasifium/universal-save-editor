@@ -1,6 +1,6 @@
 name = "Farm Together"
 tab = "Farm"
-accent = [110, 190, 70]
+color = "leaf"
 markers = ["/Money/Coins", "/Money/Medals", "/FarmStyle", "/ItemExperience"]
 subtitle = '''<steam id>_farm_0 (one file per farm) from Steam\userdata\<account>\673950\remote or AppData\LocalLow\Milkstone Studios\FarmTogether. Coins, diamonds, medals, the farm's level and the level of everything you grow.'''
 tiles = [

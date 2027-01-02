@@ -1,6 +1,6 @@
 name = "StarTropics (NES, emulator saves)"
 tab = "Hero"
-accent = [60, 140, 190]
+color = "blue"
 kind = "StarTropics save"
 markers = ["/Info/Slots in use"]
 subtitle = "An NES save from an emulator or a cartridge."

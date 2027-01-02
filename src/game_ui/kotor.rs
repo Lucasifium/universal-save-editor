@@ -166,7 +166,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: usize) {
         let level = cx.int(&join(base, "Level"));
         ui.horizontal_wrapped(|ui| {
             if !classes.is_empty() {
-                ui.label(RichText::new(&classes).strong().color(crate::theme::fg(ui, GOLD)));
+                ui.label(RichText::new(&classes).strong().color(crate::theme::fg(ui, super::accent_of(ui, GOLD))));
             }
             if let Some(l) = level {
                 ui.label(trf("Level {0}", &[&l]));

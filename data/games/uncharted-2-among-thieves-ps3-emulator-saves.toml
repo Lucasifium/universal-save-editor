@@ -1,6 +1,6 @@
 name = "Uncharted 2: Among Thieves (PS3, emulator saves)"
 tab = "Profile"
-accent = [170, 130, 80]
+color = "copper"
 kind = "Uncharted 2 save"
 markers = []
 subtitle = "USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades."

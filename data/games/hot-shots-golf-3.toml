@@ -1,6 +1,6 @@
 name = "Hot Shots Golf 3"
 tab = "Clubhouse"
-accent = [70, 160, 90]
+color = "leaf"
 kind = "Hot Shots Golf 3 save"
 markers = []
 

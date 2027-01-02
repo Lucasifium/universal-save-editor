@@ -1,6 +1,6 @@
 name = "30-in-1 Game Collection: Vol. 2 (Switch)"
 tab = "Minigames"
-accent = [70, 150, 210]
+color = "blue"
 kind = "30-in-1 Game Collection save"
 markers = ["/Minigames"]
 subtitle = "A save from an emulator or a dump of your own console."

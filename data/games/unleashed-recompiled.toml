@@ -1,6 +1,6 @@
 name = "Unleashed Recompiled"
 tab = "Player"
-accent = [30, 90, 200]
+color = "blue"
 kind = "Unleashed Recompiled save"
 markers = ["/General/Rings"]
 subtitle = "You can change the rings."

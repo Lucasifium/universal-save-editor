@@ -5,7 +5,7 @@ use crate::i18n::tx;
 pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
     name: "Ghost of Tsushima",
     tab: "Jin Sakai",
-    accent: (190, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::ghost_tsushima::KIND),
     markers: &["/Resources/Bamboo"],
     subtitle: "Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.",
@@ -38,7 +38,7 @@ pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
 pub(super) const DISHONORED2: Spec = Spec {
     name: "Dishonored 2",
     tab: "Bonecharms",
-    accent: (150, 110, 70),
+    color: "copper",
     kind: Some(crate::fmt::dishonored2::KIND),
     markers: &["/Crafting/Raw Whalebone"],
     subtitle: "savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.",
@@ -63,7 +63,7 @@ pub(super) const DISHONORED2: Spec = Spec {
 pub(super) const DEATHLOOP: Spec = Spec {
     name: "Deathloop",
     tab: "Colt",
-    accent: (232, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/save/commonState/TimeEssence/m_currency", "/save/commonState/Progression/m_day"],
     subtitle: "save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Turn Steam Cloud off for this game first, or the old save may come back. Weapons, trinkets and slabs are stored as numbers and are not listed.",
@@ -105,7 +105,7 @@ pub(super) const DEATHLOOP: Spec = Spec {
 pub(super) const DISHONORED1: Spec = Spec {
     name: "Dishonored",
     tab: "Corvo",
-    accent: (150, 130, 90),
+    color: "brass",
     kind: Some(crate::fmt::dishonored1::KIND),
     markers: &[],
     subtitle: "Coins only for now: runes, rewire tools, elixirs and remedies aren't located yet. Back up the save first.",
@@ -120,7 +120,7 @@ pub(super) const DISHONORED1: Spec = Spec {
 pub(super) const RDR1: Spec = Spec {
     name: "Red Dead Redemption",
     tab: "John",
-    accent: (178, 34, 34),
+    color: "coral",
     kind: Some(crate::fmt::rdr::KIND_1),
     markers: &["/John"],
     subtitle: "RDR2SAVE<n>.SAV (and REDDEAD2HCOR<n>.SAV, RDR2ZOMBIESAVE<n>.SAV) in Documents\\Rockstar Games\\Red Dead Redemption\\Profiles\\<id>. The save is decrypted and encrypted again with its CRC-32 when you save. Money, honor, fame, the Dead Eye meter and consumables can be changed; weapons, horses and kit are listed as owned. PS4 and Switch saves of the same release use the same format.",
@@ -141,7 +141,7 @@ pub(super) const RDR1: Spec = Spec {
 pub(super) const RDR2: Spec = Spec {
     name: "Red Dead Redemption 2",
     tab: "Arthur",
-    accent: (160, 30, 30),
+    color: "coral",
     kind: Some(crate::fmt::rdr::KIND_2),
     markers: &["/Arthur"],
     subtitle: "SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.",
@@ -219,7 +219,7 @@ pub(super) const RDR2: Spec = Spec {
 pub(super) const AC_BROTHERHOOD: Spec = Spec {
     name: "Assassin's Creed Brotherhood",
     tab: "Ezio",
-    accent: (180, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::anvil::KIND_BROTHERHOOD),
     markers: &["/Money/Money"],
     subtitle: "ACBROTHERHOODSAVEGAME0.SAV in Saved Games\\Assassin's Creed Brotherhood\\SAVES (or the Ubisoft Connect savegames folder). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
@@ -235,7 +235,7 @@ pub(super) const AC_BROTHERHOOD: Spec = Spec {
 pub(super) const AC_REVELATIONS: Spec = Spec {
     name: "Assassin's Creed Revelations",
     tab: "Ezio",
-    accent: (170, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::anvil::KIND_REVELATIONS),
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 40). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
@@ -251,7 +251,7 @@ pub(super) const AC_REVELATIONS: Spec = Spec {
 pub(super) const AC3R: Spec = Spec {
     name: "Assassin's Creed III Remastered",
     tab: "Connor",
-    accent: (60, 110, 160),
+    color: "blue",
     kind: Some(crate::fmt::anvil::KIND_AC3R),
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5183). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
@@ -267,7 +267,7 @@ pub(super) const AC3R: Spec = Spec {
 pub(super) const AC_LIBERATION: Spec = Spec {
     name: "Assassin's Creed Liberation HD",
     tab: "Aveline",
-    accent: (150, 80, 140),
+    color: "orchid",
     kind: Some(crate::fmt::anvil::KIND_LIBERATION),
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
@@ -283,7 +283,7 @@ pub(super) const AC_LIBERATION: Spec = Spec {
 pub(super) const AC_BLACK_FLAG: Spec = Spec {
     name: "Assassin's Creed IV Black Flag",
     tab: "Edward",
-    accent: (40, 90, 150),
+    color: "blue",
     kind: Some(crate::fmt::anvil::KIND_BLACK_FLAG),
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 273 or 437). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
@@ -305,7 +305,7 @@ pub(super) const AC_BLACK_FLAG: Spec = Spec {
 pub(super) const AC_ROGUE: Spec = Spec {
     name: "Assassin's Creed Rogue",
     tab: "Shay",
-    accent: (60, 120, 90),
+    color: "jade",
     kind: Some(crate::fmt::anvil::KIND_ROGUE),
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 895 or 934). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
@@ -327,7 +327,7 @@ pub(super) const AC_ROGUE: Spec = Spec {
 pub(super) const AC_UNITY: Spec = Spec {
     name: "Assassin's Creed Unity",
     tab: "Arno",
-    accent: (70, 80, 160),
+    color: "indigo",
     kind: Some(crate::fmt::anvil::KIND_UNITY),
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 720 or 857). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
@@ -343,7 +343,7 @@ pub(super) const AC_UNITY: Spec = Spec {
 pub(super) const AC_SYNDICATE: Spec = Spec {
     name: "Assassin's Creed Syndicate",
     tab: "Frye twins",
-    accent: (140, 40, 60),
+    color: "rose",
     kind: Some(crate::fmt::anvil::KIND_SYNDICATE),
     markers: &["/Money/Money"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
@@ -359,7 +359,7 @@ pub(super) const AC_SYNDICATE: Spec = Spec {
 pub(super) const AC_ORIGINS: Spec = Spec {
     name: "Assassin's Creed Origins",
     tab: "Bayek",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::anvil::KIND_ORIGINS),
     markers: &["/Money/Drachmae"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 3539 or 4923). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is. Other crafting materials are stored by item number and aren't named yet.",
@@ -375,7 +375,7 @@ pub(super) const AC_ORIGINS: Spec = Spec {
 pub(super) const AC_ODYSSEY: Spec = Spec {
     name: "Assassin's Creed Odyssey",
     tab: "Misthios",
-    accent: (60, 140, 170),
+    color: "sky",
     kind: Some(crate::fmt::anvil::KIND_ODYSSEY),
     markers: &["/Money/Drachmae"],
     subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5059 or 5092). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
@@ -394,7 +394,7 @@ pub(super) const AC_ODYSSEY: Spec = Spec {
 pub(super) const WORLDBOX: Spec = Spec {
     name: "WorldBox - God Simulator",
     tab: "World",
-    accent: (92, 168, 96),
+    color: "leaf",
     kind: None,
     markers: &["/mapStats/id_unit", "/actors_data"],
     subtitle: "A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.",
@@ -424,7 +424,7 @@ use crate::fmt::holocure_names as hc;
 pub(super) const HOLOCURE: Spec = Spec {
     name: "HoloCure - Save the Fans!",
     tab: "Fans",
-    accent: (110, 190, 235),
+    color: "sky",
     kind: None,
     markers: &["/holoCoins", "/unlockedWeapons", "/ATK"],
     subtitle: "Open a save_n.dat from %LOCALAPPDATA%\\HoloCure.",
@@ -455,7 +455,7 @@ pub(super) const HOLOCURE: Spec = Spec {
 pub(super) const POTION_CRAFT: Spec = Spec {
     name: "Potion Craft: Alchemist Simulator",
     tab: "Alchemist",
-    accent: (150, 110, 200),
+    color: "violet",
     kind: None,
     markers: &["/1/gold", "/1/playerInventory"],
     subtitle: "A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state).",
@@ -479,7 +479,7 @@ pub(super) const POTION_CRAFT: Spec = Spec {
 pub(super) const WWZ: Spec = Spec {
     name: "World War Z (and Aftermath)",
     tab: "Survivor",
-    accent: (200, 80, 60),
+    color: "coral",
     kind: None,
     markers: &["/UserProgression/Shared/sharedProgressionJson/currency"],
     subtitle: "user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it.",
@@ -498,7 +498,7 @@ pub(super) const WWZ: Spec = Spec {
 pub(super) const ROBOQUEST: Spec = Spec {
     name: "Roboquest",
     tab: "Robot",
-    accent: (240, 170, 40),
+    color: "brass",
     kind: Some("Unreal Engine save (BP_SaveGame_Profile_C)"),
     markers: &["/WrenchAmount", "/PlayerClass"],
     subtitle: "RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.",
@@ -525,7 +525,7 @@ pub(super) const ROBOQUEST: Spec = Spec {
 pub(super) const CMS18: Spec = Spec {
     name: "Car Mechanic Simulator 2018",
     tab: "Mechanic",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (GlobalDataWrapper)"),
     markers: &["/playerMoney", "/PlayerLevel"],
     subtitle: "GlobalData.dat from a profile folder (profile0 …) of the game's Saves folder. Money, level and experience.",
@@ -540,7 +540,7 @@ pub(super) const CMS18: Spec = Spec {
 pub(super) const LONGDRIVE: Spec = Spec {
     name: "The Long Drive",
     tab: "Driver",
-    accent: (230, 170, 60),
+    color: "brass",
     kind: Some(".NET BinaryFormatter (savedata)"),
     markers: &["/player/hp", "/player/food", "/time"],
     subtitle: "TLDsaveData.tlds from a save folder of the game. The driver's vitals, the world time, and the distance driven and the world seed. TLDsaveProp.tldsp (the same folder) holds those two again: change them in both files.",
@@ -555,7 +555,7 @@ pub(super) const LONGDRIVE: Spec = Spec {
 pub(super) const LONGDRIVE_PROP: Spec = Spec {
     name: "The Long Drive",
     tab: "Trip",
-    accent: (230, 170, 60),
+    color: "brass",
     kind: Some(".NET BinaryFormatter (saveproperties)"),
     markers: &["/driven", "/seed"],
     subtitle: "TLDsaveProp.tldsp from a save folder of the game: the distance driven and the world seed. TLDsaveData.tlds (the same folder) holds both again: change them in both files.",
@@ -570,7 +570,7 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
 pub(super) const XC1: Spec = Spec {
     name: "Xenoblade Chronicles: Definitive Edition",
     tab: "Party",
-    accent: (90, 160, 230),
+    color: "blue",
     kind: Some(crate::fmt::xc1::KIND),
     markers: &["/Party/Money"],
     subtitle: "A Switch save of the main story from an emulator or a dump (bfsgame00.sav).",
@@ -609,7 +609,7 @@ const fn xc2_items(title: &'static str, path: &'static str, max: Option<Max>) ->
 pub(super) const XC2: Spec = Spec {
     name: "Xenoblade Chronicles 2",
     tab: "Party",
-    accent: (70, 190, 130),
+    color: "jade",
     kind: Some(crate::fmt::xc2::KIND),
     markers: &["/Party/Gold"],
     subtitle: "A Switch save from an emulator or a dump (bf2savefile.sav).",
@@ -661,7 +661,7 @@ pub(super) const XC2: Spec = Spec {
 pub(super) const DQ11: Spec = Spec {
     name: "Dragon Quest XI S",
     tab: "Party",
-    accent: (90, 150, 235),
+    color: "blue",
     kind: Some(crate::fmt::dq11::KIND),
     markers: &["/Characters"],
     subtitle: "A PC save (data000.sav and the other slots).",
@@ -718,7 +718,7 @@ pub(super) const DQ11: Spec = Spec {
 pub(super) const XC3: Spec = Spec {
     name: "Xenoblade Chronicles 3",
     tab: "Party",
-    accent: (64, 160, 220),
+    color: "blue",
     kind: Some(crate::fmt::xc3::KIND),
     markers: &["/Party/Gold"],
     subtitle: "A Switch save from an emulator or a dump (bf3game*.sav).",
@@ -761,7 +761,7 @@ pub(super) const XC3: Spec = Spec {
 pub(super) const MLDT: Spec = Spec {
     name: "Mario & Luigi: Dream Team",
     tab: "Brothers",
-    accent: (220, 50, 50),
+    color: "coral",
     kind: Some(crate::fmt::mldt::KIND),
     markers: &["/Coins"],
     subtitle: "A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.",
@@ -850,7 +850,7 @@ pub(super) const MLDT: Spec = Spec {
 pub(super) const SMASH: Spec = Spec {
     name: "Super Smash Bros. Ultimate",
     tab: "Smash",
-    accent: (230, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::nintendo::SMASH_KIND),
     markers: &["/Main/Gold"],
     subtitle: "A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.",
@@ -896,7 +896,7 @@ pub(super) const SMASH: Spec = Spec {
 pub(super) const MK7: Spec = Spec {
     name: "Mario Kart 7",
     tab: "Kart",
-    accent: (230, 120, 30),
+    color: "copper",
     kind: Some(crate::fmt::nintendo::MK7_KIND),
     markers: &["/Player/Coins"],
     subtitle: "A decrypted 3DS system file, such as system0.dat. Coins, StreetPass count, online wins and losses, and VR points.",
@@ -921,7 +921,7 @@ pub(super) const MK7: Spec = Spec {
 pub(super) const SKC: Spec = Spec {
     name: "Super Kirby Clash",
     tab: "Clash",
-    accent: (240, 110, 170),
+    color: "orchid",
     kind: Some(crate::fmt::nintendo::SKC_KIND),
     markers: &["/Resources/Apple gems"],
     subtitle: "A decrypted 3DS savedata.dat. Apple gems and the four kinds of shards.",
@@ -948,7 +948,7 @@ pub(super) const SKC: Spec = Spec {
 pub(super) const DAGGERFALL_UNITY: Spec = Spec {
     name: "The Elder Scrolls II: Daggerfall (Daggerfall Unity)",
     tab: "Character",
-    accent: (170, 60, 50),
+    color: "coral",
     kind: None,
     markers: &["/playerData/playerEntity/goldPieces", "/playerData/playerEntity/stats/Luck", "/playerData/playerEntity/skills/Archery"],
     subtitle: "SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100. Fatigue is kept times 64: full is Strength plus Endurance, times 64.",
@@ -1057,7 +1057,7 @@ const DMC1_SLOTS: &[&str] = &["Slot 1", "Slot 2", "Slot 3", "Slot 4", "Slot 5", 
 pub(super) const DMC1: Spec = Spec {
     name: "Devil May Cry HD Collection (Devil May Cry 1)",
     tab: "Slots",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: Some(crate::fmt::dmc1::KIND),
     markers: &[],
     subtitle: "dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.",
@@ -1153,7 +1153,7 @@ pub(super) const DMC1: Spec = Spec {
 pub(super) const MEWGENICS: Spec = Spec {
     name: "Mewgenics",
     tab: "House",
-    accent: (225, 150, 90),
+    color: "copper",
     kind: Some("SQLite database"),
     markers: &["/properties/=house_gold/data", "/cats"],
     subtitle: "steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.",
@@ -1176,7 +1176,7 @@ pub(super) const MEWGENICS: Spec = Spec {
 pub(super) const MORROWIND: Spec = Spec {
     name: "The Elder Scrolls III: Morrowind",
     tab: "Character",
-    accent: (170, 140, 90),
+    color: "brass",
     kind: Some(crate::fmt::morrowind::KIND),
     markers: &["/Attributes/Strength"],
     subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added. The game works full fatigue out from Strength, Willpower, Agility and Endurance added up, and full magicka from Intelligence, so raise those attributes to raise them.",
@@ -1247,7 +1247,7 @@ pub(super) const MORROWIND: Spec = Spec {
 pub(super) const OBLIVION: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion",
     tab: "Character",
-    accent: (120, 150, 80),
+    color: "leaf",
     kind: Some(crate::fmt::oblivion::KIND),
     markers: &["/Attributes/Strength"],
     subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.",
@@ -1301,7 +1301,7 @@ pub(super) const OBLIVION: Spec = Spec {
 pub(super) const STARFIELD: Spec = Spec {
     name: "Starfield",
     tab: "Character",
-    accent: (90, 130, 190),
+    color: "blue",
     kind: Some(crate::fmt::starfield::KIND),
     markers: &[],
     subtitle: "A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.",
@@ -1326,7 +1326,7 @@ pub(super) const STARFIELD: Spec = Spec {
 pub(super) const OBLIVION_REMASTERED: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion Remastered",
     tab: "Character",
-    accent: (150, 130, 70),
+    color: "brass",
     kind: Some(crate::fmt::oblivion::KIND_REMASTERED),
     markers: &["/Attributes/Strength"],
     subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, the health gained by levelling and the carried items of the classic save inside it."),
@@ -1341,7 +1341,7 @@ pub(super) const OBLIVION_REMASTERED: Spec = Spec {
 pub(super) const WOL: Spec = Spec {
     name: "West of Loathing",
     tab: "Cowpoke",
-    accent: (196, 150, 70),
+    color: "brass",
     kind: None,
     markers: &["/PLAYER/flags/meat", "/PLAYER/skills", "/WAA_ID"],
     subtitle: tx("save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only."),
@@ -1375,7 +1375,7 @@ pub(super) const WOL: Spec = Spec {
 pub(super) const SOD_PROFILE: Spec = Spec {
     name: "Shape of Dreams",
     tab: "Traveler",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: None,
     markers: &["/root/stardust", "/root/spentStardust", "/root/completedReveries"],
     subtitle: tx("r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file."),
@@ -1406,7 +1406,7 @@ pub(super) const SOD_PROFILE: Spec = Spec {
 pub(super) const SOD_STATS: Spec = Spec {
     name: "Shape of Dreams (statistics)",
     tab: "Mastery",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: None,
     markers: &["/root/total/masteryLevel", "/root/heroes"],
     subtitle: tx("r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler."),
@@ -1439,7 +1439,7 @@ pub(super) const SOD_STATS: Spec = Spec {
 pub(super) const TRAVELLERS_REST: Spec = Spec {
     name: "Travellers Rest",
     tab: "Tavern",
-    accent: (214, 150, 60),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/money", "/ingredients", "/itemsInInventory"],
     subtitle: tx("SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id."),
@@ -1472,7 +1472,7 @@ pub(super) const TRAVELLERS_REST: Spec = Spec {
 pub(super) const YOUTUBERS_LIFE: Spec = Spec {
     name: "Youtubers Life",
     tab: "Youtuber",
-    accent: (230, 60, 60),
+    color: "coral",
     kind: Some("SQLite database"),
     markers: &["/savegame/0/money", "/youtuber/0/gaming_exp", "/channel/0/subscribers"],
     subtitle: tx("<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends. Each level is stored beside its EXP, and a higher level goes with more EXP, so change the two together."),
@@ -1518,7 +1518,7 @@ pub(super) const YOUTUBERS_LIFE: Spec = Spec {
 pub(super) const LUCK_LANDLORD: Spec = Spec {
     name: "Luck be a Landlord",
     tab: "Run",
-    accent: (240, 190, 60),
+    color: "brass",
     kind: None,
     markers: &["/~1root~1Main~1Coins/coins", "/~1root~1Main~1Pop-up Sprite~1Pop-up/removal_tokens"],
     subtitle: tx("LBAL.save (the run in progress). The save is one JSON object per line; each node of the run is shown under its path. Symbols and items are lists of names in the Tree."),
@@ -1556,7 +1556,7 @@ pub(super) const LUCK_LANDLORD: Spec = Spec {
 pub(super) const LUNA_NIGHTS: Spec = Spec {
     name: "Touhou Luna Nights",
     tab: "Sakuya",
-    accent: (110, 130, 230),
+    color: "indigo",
     kind: None,
     markers: &["/118", "/117", "/102", "/134"],
     subtitle: tx("gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not."),
@@ -1596,7 +1596,7 @@ pub(super) const LUNA_NIGHTS: Spec = Spec {
 pub(super) const EVERSPACE1: Spec = Spec {
     name: "EVERSPACE",
     tab: "Pilot",
-    accent: (70, 170, 230),
+    color: "blue",
     kind: Some("Unreal Engine save (CurrentPlayerData)"),
     markers: &["/DNAFragments", "/NumRuns", "/Perks/0/Level"],
     subtitle: tx("CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files."),
@@ -1633,7 +1633,7 @@ pub(super) const EVERSPACE1: Spec = Spec {
 pub(super) const STREETS_OF_ROGUE: Spec = Spec {
     name: "Streets of Rogue",
     tab: "Unlocks",
-    accent: (230, 150, 40),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (UnlockSaveData)"),
     markers: &["/nuggets", "/totalWins", "/unlocks/0/unlockName"],
     subtitle: tx("GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs."),
@@ -1662,7 +1662,7 @@ pub(super) const STREETS_OF_ROGUE: Spec = Spec {
 pub(super) const PIZZA_TOWER: Spec = Spec {
     name: "Pizza Tower",
     tab: "Tower",
-    accent: (214, 92, 54),
+    color: "coral",
     kind: Some("INI / config"),
     markers: &["/Game/percent", "/Highscore", "/Ranks"],
     subtitle: "saveData.ini (the file is a GameMaker ini; values are written as text like 1.000000). Scores are points, ranks are the letters d, c, b, a, s and p, treasure is 1 when found and secrets found are 0 to 3.",
@@ -1800,7 +1800,7 @@ pub(super) const PIZZA_TOWER: Spec = Spec {
 pub(super) const TEARDOWN: Spec = Spec {
     name: "Teardown",
     tab: "Crew",
-    accent: (235, 160, 40),
+    color: "copper",
     kind: Some("XML"),
     markers: &["/registry/savegame/cash/@value", "/registry/savegame/tool"],
     subtitle: "savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.",
@@ -1882,7 +1882,7 @@ pub(super) const TEARDOWN: Spec = Spec {
 pub(super) const WOLCEN: Spec = Spec {
     name: "Wolcen: Lords of Mayhem",
     tab: "Character",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: None,
     markers: &["/Stats/Gold", "/Stats/Level", "/CharacterId"],
     subtitle: "A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). Gold, level, experience, the four attributes and the points to spend. Items, the skill bar and passive skills are in the Tree; the shared chest is its own file.",
@@ -1925,7 +1925,7 @@ pub(super) const WOLCEN: Spec = Spec {
 pub(super) const BLASPHEMOUS: Spec = Spec {
     name: "Blasphemous",
     tab: "Penitent One",
-    accent: (150, 20, 30),
+    color: "coral",
     kind: None,
     markers: &["/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER"],
     subtitle: "Tears of Atonement, current health and fervour, the permanent bonus to each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.",
@@ -2192,7 +2192,7 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
 pub(super) const YS8: Spec = Spec {
     name: "Ys VIII: Lacrimosa of DANA",
     tab: "Party",
-    accent: (80, 170, 200),
+    color: "sky",
     kind: Some(crate::fmt::ys8::KIND),
     markers: &["/Party"],
     subtitle: "A PC save (savedata.dat in one of the data folders).",
@@ -2243,7 +2243,7 @@ pub(super) const YS8: Spec = Spec {
 pub(super) const KHBBS: Spec = Spec {
     name: "Kingdom Hearts Birth by Sleep",
     tab: "Character",
-    accent: (90, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::khbbs::KIND),
     markers: &["/Character"],
     subtitle: "A save slot of KHBbSFM_WW.png (PC).",

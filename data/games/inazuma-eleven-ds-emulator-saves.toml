@@ -1,6 +1,6 @@
 name = "Inazuma Eleven (DS, emulator saves)"
 tab = "General"
-accent = [240, 150, 30]
+color = "copper"
 kind = "Inazuma Eleven save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

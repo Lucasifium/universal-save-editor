@@ -1,6 +1,6 @@
 name = "Dragon Ball Xenoverse"
 tab = "Characters"
-accent = [240, 140, 40]
+color = "copper"
 kind = "Dragon Ball Xenoverse save"
 markers = []
 subtitle = '''dbxv.sav from Steam\userdata\<account>\323470\remote. Your characters and the bond with each master.'''

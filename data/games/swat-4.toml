@@ -1,6 +1,6 @@
 name = "SWAT 4"
 tab = "Career"
-accent = [70, 90, 130]
+color = "blue"
 kind = "INI / config"
 markers = ["/SwatGame.Campaigns/CurCampaignName", "/SwatGame.Campaigns/Campaign"]
 subtitle = '''Campaign.ini in the game's System folder. The missions your career has opened.'''

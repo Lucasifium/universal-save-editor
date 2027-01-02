@@ -1,6 +1,6 @@
 name = "Captain Toad: Treasure Tracker (Switch, 3DS, Wii U)"
 tab = "Courses"
-accent = [210, 60, 50]
+color = "coral"
 kind = "Captain Toad: Treasure Tracker save"
 markers = []
 subtitle = "GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course."

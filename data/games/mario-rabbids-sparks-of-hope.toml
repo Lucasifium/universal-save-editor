@@ -1,6 +1,6 @@
 name = "Mario + Rabbids Sparks of Hope (Switch)"
 tab = "Team"
-accent = [120, 90, 200]
+color = "violet"
 markers = ["/myElements/=?myNamespace=StoryGameFlow/myData/*myCurrencySessionData/myWallet/myWallets/0/1"]
 subtitle = "SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits."
 tiles = [

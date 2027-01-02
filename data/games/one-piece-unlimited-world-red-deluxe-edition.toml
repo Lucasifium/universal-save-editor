@@ -1,6 +1,6 @@
 name = "One Piece: Unlimited World Red - Deluxe Edition"
 tab = "Straw Hats"
-accent = [210, 60, 50]
+color = "coral"
 kind = "One Piece Unlimited World Red save"
 markers = ["/Straw Hats/Berries"]
 subtitle = '''user<slot>_save_data.bin from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account>. Berries.'''

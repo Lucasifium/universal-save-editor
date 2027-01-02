@@ -1,6 +1,6 @@
 name = "New Super Lucky's Tale"
 tab = "Lucky"
-accent = [240, 140, 50]
+color = "copper"
 kind = "New Super Lucky's Tale save"
 markers = ["/Coins", "/Lives"]
 subtitle = '''SaveFile from <game folder>\nslt_Data\SavesDir. Coins, lives and points.'''

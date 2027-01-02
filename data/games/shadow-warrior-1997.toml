@@ -1,6 +1,6 @@
 name = "Shadow Warrior (1997)"
 tab = "Lo Wang"
-accent = [170, 40, 40]
+color = "coral"
 kind = "Shadow Warrior (1997) save"
 markers = ["/Player/Armor"]
 subtitle = '''A GAME file from the game folder. Health, armor, ammo, weapons and items.'''

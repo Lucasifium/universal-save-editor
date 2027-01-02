@@ -1,6 +1,6 @@
 name = "Gigantosaurus: The Game"
 tab = "Explorer"
-accent = [110, 170, 80]
+color = "leaf"
 kind = "Unreal Engine save (BP_GigantoSave_C)"
 markers = ["/Seeds", "/Savanna_Walnuts"]
 subtitle = '''SaveSlot_<n>.sav from %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames. Seeds.'''

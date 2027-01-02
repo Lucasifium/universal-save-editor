@@ -1,6 +1,6 @@
 name = "RAGE"
 tab = "Supplies"
-accent = [190, 120, 50]
+color = "copper"
 kind = "RAGE save"
 markers = []
 subtitle = '''inventory.rage in the folder of a save.'''

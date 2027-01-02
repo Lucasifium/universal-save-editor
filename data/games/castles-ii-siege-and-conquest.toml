@@ -1,6 +1,6 @@
 name = "Castles II: Siege and Conquest"
 tab = "Game"
-accent = [120, 110, 80]
+color = "brass"
 kind = "Castles II save"
 markers = ["/Game/Your house", "/Stores/Food"]
 tiles = [

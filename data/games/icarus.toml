@@ -1,6 +1,6 @@
 name = "ICARUS"
 tab = "Characters"
-accent = [230, 130, 50]
+color = "copper"
 markers = ["/Characters.json/0/CharacterName", "/Characters.json/0/XP"]
 subtitle = '''Characters.json from %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters.'''
 

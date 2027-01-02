@@ -1,6 +1,6 @@
 name = "Tactics Ogre: Reborn"
 tab = "Army"
-accent = [170, 140, 80]
+color = "brass"
 kind = "Tactics Ogre: Reborn save"
 markers = ["/Order/Goth"]
 subtitle = '''GAME-<number>.SAV from Documents\My Games\Tactics Ogre Reborn\Steam\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment.'''

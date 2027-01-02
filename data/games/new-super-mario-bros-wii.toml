@@ -1,6 +1,6 @@
 name = "New Super Mario Bros. Wii"
 tab = "Mario"
-accent = [220, 50, 60]
+color = "coral"
 kind = "New Super Mario Bros. Wii save"
 markers = []
 subtitle = "wiimj2d.sav, as an emulator keeps it."

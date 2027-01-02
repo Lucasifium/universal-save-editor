@@ -1,6 +1,6 @@
 name = "Infinity Strash: Dragon Quest The Adventure of Dai (Switch)"
 tab = "Party"
-accent = [70, 120, 210]
+color = "blue"
 kind = "Unreal Engine save (StrashSaveGame)"
 markers = ["/SaveDataUint8/Items", "/SaveDataUint8/CharacterPersonals"]
 subtitle = "GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience."

@@ -1,6 +1,6 @@
 name = "Dark Sector"
 tab = "Hayden"
-accent = [90, 110, 130]
+color = "blue"
 kind = "Dark Sector save"
 markers = ["/Hayden/Rubles"]
 subtitle = '''A .SAV file from the Dark Sector folder. Rubles and ammo.'''

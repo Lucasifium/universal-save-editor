@@ -1,6 +1,6 @@
 name = "Atelier Ayesha Plus (PS Vita)"
 tab = "Cole"
-accent = [200, 150, 90]
+color = "copper"
 kind = "Atelier Ayesha save"
 markers = ["/Resources/Cole"]
 subtitle = "A save taken off the console unlocked. The level follows the experience and is only shown."

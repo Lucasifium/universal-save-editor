@@ -1,6 +1,6 @@
 name = "Medal of Honor (PlayStation)"
 tab = "Records"
-accent = [100, 100, 70]
+color = "brass"
 kind = "Medal of Honor save"
 markers = ["/Records/Shots fired", "/Unlocked/Medals"]
 subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change medals, secret codes and the shooting records."

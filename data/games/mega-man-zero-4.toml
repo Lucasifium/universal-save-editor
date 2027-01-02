@@ -1,6 +1,6 @@
 name = "Mega Man Zero 4 (GBA, emulator saves)"
 tab = "Zero"
-accent = [200, 130, 50]
+color = "copper"
 kind = "Mega Man Zero 4 save"
 markers = []
 subtitle = "The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use."

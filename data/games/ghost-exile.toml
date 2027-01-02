@@ -1,6 +1,6 @@
 name = "Ghost Exile"
 tab = "Exorcist"
-accent = [110, 90, 160]
+color = "violet"
 kind = ".NET BinaryFormatter (Player+Data)"
 markers = ["/level", "/exp", "/money"]
 subtitle = '''ghostexile_player.data from Steam\userdata\<account>\1807080\remote. Money, level and experience.'''

@@ -1,6 +1,6 @@
 name = "ZanZarah: The Hidden Portal"
 tab = "Bag"
-accent = [90, 160, 80]
+color = "leaf"
 kind = "Zanzarah save"
 markers = ["/Bag/Gold", "/Fairies"]
 subtitle = '''_<NNNN>.dat (one file per slot) from the Save folder in the game's folder. Gold, potions and orbs, and each fairy's level and experience.'''

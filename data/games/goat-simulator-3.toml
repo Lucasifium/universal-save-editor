@@ -1,6 +1,6 @@
 name = "Goat Simulator 3"
 tab = "Goat"
-accent = [90, 170, 90]
+color = "leaf"
 kind = "Unreal Engine save (GGSaveGame)"
 markers = ["/Tokens", "/UnlockedGoatGear"]
 subtitle = '''PlayerGoatSave.sav from AppData\Local\Goat2\Saved\SaveGames. Karma tokens and the gear your goat owns.'''

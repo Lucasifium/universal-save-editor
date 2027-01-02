@@ -1,6 +1,6 @@
 name = "Orcs Must Die! Deathtrap"
 tab = "Profile"
-accent = [90, 150, 60]
+color = "leaf"
 kind = "Unreal Engine save (BP_PlayerProfileDefaults_C)"
 markers = ["/Skulls", "/HotbarItems", "/PersistentStats"]
 subtitle = '''PlayerProfile1.sav from <game folder>\OMDD\Saved\SaveGames. Skulls, gold skulls and rift points kept for the next mission.'''

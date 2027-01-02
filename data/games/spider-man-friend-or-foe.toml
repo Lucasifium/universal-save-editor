@@ -1,6 +1,6 @@
 name = "Spider-Man: Friend or Foe"
 tab = "Progress"
-accent = [210, 50, 50]
+color = "coral"
 kind = "Spider-Man: Friend or Foe save"
 markers = ["/Progress/Tech tokens"]
 subtitle = '''SavedGame files from Documents\Activision\Spider-Man FoF\Saved Games. Tech tokens and sidekick upgrades.'''

@@ -1,6 +1,6 @@
 name = "Tyrian"
 tab = "Saves"
-accent = [230, 120, 40]
+color = "copper"
 kind = "Tyrian saves"
 markers = ["/Saves"]
 

@@ -1,6 +1,6 @@
 name = "Peglin"
 tab = "Classes"
-accent = [120, 170, 70]
+color = "leaf"
 kind = "Peglin save"
 markers = ["/items/PersistentPlayerSaveData/Value/_cruciballLevels"]
 subtitle = 'Save_0.data from AppData\LocalLow\Red Nexus Games Inc\Peglin. The classes you can play, the Cruciball level each has beaten, and the orbs and relics unlocked.'

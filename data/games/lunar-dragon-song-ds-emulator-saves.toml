@@ -1,6 +1,6 @@
 name = "Lunar: Dragon Song (DS, emulator saves)"
 tab = "Party"
-accent = [90, 120, 200]
+color = "blue"
 kind = "Lunar: Dragon Song save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

@@ -1,6 +1,6 @@
 name = "RIDE 3"
 tab = "Rider"
-accent = [210, 50, 50]
+color = "coral"
 kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
 markers = ["/PlayerProfile/PlayerProgress/AllProgressData/PlayerCredits", "/PlayerProfile/PlayerProgress/AllProgressData/PlayerExperience"]
 subtitle = 'PlayerProfile.sav from AppData\Local\ride3\Saved\SaveGames. Credits, experience and events won.'

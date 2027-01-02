@@ -1,6 +1,6 @@
 name = "The House Always Wins"
 tab = "Casino"
-accent = [180, 140, 60]
+color = "brass"
 kind = "Unreal Engine save (CasinoSaveGame)"
 markers = ["/Money", "/CasinoLevel"]
 subtitle = "The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino."

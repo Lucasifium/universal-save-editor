@@ -1,6 +1,6 @@
 name = "Tomb Raider I-III Remastered"
 tab = "Lara"
-accent = [170, 130, 70]
+color = "brass"
 kind = "Tomb Raider I-III Remastered save"
 markers = []
 subtitle = '''savegame.dat from the numbered folder in %APPDATA%\TRX. Every save is a row, named by its number and level. Guns and ammo can be changed once Lara carries a gun with ammo besides the pistols.'''

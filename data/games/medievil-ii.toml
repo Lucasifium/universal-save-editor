@@ -1,6 +1,6 @@
 name = "MediEvil II"
 tab = "Dan"
-accent = [120, 90, 160]
+color = "violet"
 kind = "MediEvil II save"
 markers = []
 subtitle = "-1 means you don't have it."

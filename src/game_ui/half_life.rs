@@ -99,7 +99,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                     let held = cx.text(&join(&base, "In hand")).is_some();
                     let title = RichText::new(w).strong();
                     ui.horizontal(|ui| {
-                        ui.label(if held { title.color(crate::theme::fg(ui, accent)) } else { title });
+                        ui.label(if held { title.color(crate::theme::fg(ui, super::accent_of(ui, accent))) } else { title });
                         if held {
                             ui.label(RichText::new(tr("in hand")).small().color(ui.visuals().weak_text_color()));
                         }

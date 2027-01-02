@@ -1,6 +1,6 @@
 name = "SpaceChem"
 tab = "Assignments"
-accent = [90, 150, 90]
+color = "leaf"
 kind = "SQLite database"
 markers = ["/Level/0/best_reactors", "/Level/0/best_symbols"]
 subtitle = '''000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors.'''

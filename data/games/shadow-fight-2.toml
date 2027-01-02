@@ -1,6 +1,6 @@
 name = "Shadow Fight 2"
 tab = "Shadow"
-accent = [120, 60, 160]
+color = "violet"
 kind = "XML"
 markers = ["/Root/Warriors/Warrior/@Money", "/Root/Warriors/Warrior/@Bonus", "/Root/Warriors/Warrior/Currencies/@ForgeMaterial1"]
 subtitle = '''users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials.'''

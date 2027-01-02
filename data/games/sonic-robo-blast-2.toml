@@ -1,6 +1,6 @@
 name = "Sonic Robo Blast 2"
 tab = "Save"
-accent = [60, 130, 230]
+color = "blue"
 kind = "Sonic Robo Blast 2 save"
 markers = ["/Lives", "/Continues"]
 subtitle = '''srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues.'''

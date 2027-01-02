@@ -1,6 +1,6 @@
 name = "Xenoblade Chronicles (Wii)"
 tab = "Party"
-accent = [70, 140, 120]
+color = "jade"
 kind = "Xenoblade Chronicles Wii save"
 markers = ["/General/Money", "/Party"]
 subtitle = "monado0<N>. Money, the party and the level of every character."

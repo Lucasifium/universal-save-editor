@@ -1,6 +1,6 @@
 name = "Rune II"
 tab = "Warrior"
-accent = [90, 150, 190]
+color = "blue"
 kind = "Unreal Engine save (PlayerSaveGame_C)"
 markers = ["/PlayerLevel", "/PlayerXP", "/Vault", "/Inventory"]
 subtitle = 'PlayerSave_<id>.sav from AppData\Local\Rune\Saved\SaveGames. Health, level, experience and every item in the inventory and vault.'

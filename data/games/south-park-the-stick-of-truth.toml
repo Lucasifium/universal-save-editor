@@ -1,6 +1,6 @@
 name = "South Park: The Stick of Truth"
 tab = "Backpack"
-accent = [235, 150, 50]
+color = "copper"
 kind = "South Park: The Stick of Truth save"
 markers = ["/Save/Weapons"]
 subtitle = '''Save Slot and Checkpoint files from Documents\My Games\South Park - The Stick of Truth\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game.'''

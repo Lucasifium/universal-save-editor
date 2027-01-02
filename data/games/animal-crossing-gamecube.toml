@@ -1,6 +1,6 @@
 name = "Animal Crossing (GameCube)"
 tab = "Town"
-accent = [90, 150, 70]
+color = "leaf"
 kind = "Animal Crossing save"
 markers = ["/General/Town", "/Players", "/Villagers"]
 subtitle = "A GameCube save (.gci) from Dolphin or a memory card."

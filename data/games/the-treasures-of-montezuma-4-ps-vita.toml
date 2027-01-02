@@ -1,6 +1,6 @@
 name = "The Treasures of Montezuma 4 (PS Vita)"
 tab = "Ziggurat"
-accent = [200, 130, 40]
+color = "copper"
 markers = ["/light_rings", "/zigguratLevel"]
 tiles = [
     ["Light rings", "/light_rings"],

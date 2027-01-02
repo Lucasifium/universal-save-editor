@@ -1,6 +1,6 @@
 name = "Z: The Game Remastered"
 tab = "Progress"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Z progress"
 markers = ["/Open", "/Won"]
 subtitle = '''saveinfo-0 from the game's save folder. Open levels and won levels.'''

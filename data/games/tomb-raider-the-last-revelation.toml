@@ -1,6 +1,6 @@
 name = "Tomb Raider: The Last Revelation"
 tab = "Lara"
-accent = [190, 150, 60]
+color = "brass"
 kind = "Tomb Raider: The Last Revelation save"
 markers = ["/Lara/Small medipacks"]
 subtitle = '''A savegame file from the game folder. Medipacks, flares, weapons and ammo.'''

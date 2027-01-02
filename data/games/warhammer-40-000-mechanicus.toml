@@ -1,6 +1,6 @@
 name = "Warhammer 40,000: Mechanicus"
 tab = "Cadmus"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Warhammer 40,000: Mechanicus save"
 markers = ["/Ark/Blackstone"]
 subtitle = "Meta.sav of a save slot. Blackstone is the Ark's research currency. SaveState.sav beside it is updated when you save."

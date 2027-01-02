@@ -1,6 +1,6 @@
 name = "Creepy Nights at Freddy's 2"
 tab = "Nights"
-accent = [150, 70, 170]
+color = "violet"
 kind = "Unreal Engine save (Saves_C)"
 markers = ["/Night", "/DoubleTroubleCompleted", "/ToyFreddyKills"]
 subtitle = '''Saves.sav from %LOCALAPPDATA%\CNAF 2\Saved\SaveGames. The night you are on, custom night levels, unlocks and finished challenges.'''

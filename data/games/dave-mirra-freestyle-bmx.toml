@@ -1,6 +1,6 @@
 name = "Dave Mirra Freestyle BMX"
 tab = "Riders"
-accent = [60, 120, 200]
+color = "blue"
 kind = "Dave Mirra Freestyle BMX save"
 markers = ["/Riders", "/Records"]
 subtitle = "You can change the riders, levels, styles and bikes unlocked and best scores."

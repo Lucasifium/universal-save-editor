@@ -1,6 +1,6 @@
 name = "Ratchet & Clank Collection (PS Vita)"
 tab = "Ratchet & Clank"
-accent = [210, 120, 40]
+color = "copper"
 kind = "Ratchet & Clank (PS Vita) save"
 markers = ["/Status/Bolts"]
 subtitle = "RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection each have their own dedicated editor."

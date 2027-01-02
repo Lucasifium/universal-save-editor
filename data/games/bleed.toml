@@ -1,6 +1,6 @@
 name = "Bleed"
 tab = "Wryn"
-accent = [210, 50, 90]
+color = "rose"
 kind = "XML"
 markers = ["/SaveGameData/Money", "/SaveGameData/HasTurboCharger"]
 subtitle = '''savegame.sav from Documents\SavedGames\Bleed\Bleed\AllPlayers. Money, health and energy bars, and the turbo charger.'''

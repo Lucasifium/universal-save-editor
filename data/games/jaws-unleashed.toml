@@ -1,6 +1,6 @@
 name = "Jaws Unleashed"
 tab = "Shark"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Jaws Unleashed profile"
 markers = ["/Shark/Points"]
 subtitle = '''PROFILE<number>.sav. Points.'''

@@ -1,6 +1,6 @@
 name = "Realms of Arkania: Star Trail"
 tab = "Party"
-accent = [90, 140, 90]
+color = "leaf"
 kind = "Realms of Arkania: Star Trail save"
 markers = ["/Characters"]
 

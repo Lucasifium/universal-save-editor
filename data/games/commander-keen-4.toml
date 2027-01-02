@@ -1,6 +1,6 @@
 name = "Commander Keen 4: Secret of the Oracle"
 tab = "Keen"
-accent = [60, 150, 130]
+color = "teal"
 kind = "Commander Keen 4 save"
 markers = ["/Keen"]
 

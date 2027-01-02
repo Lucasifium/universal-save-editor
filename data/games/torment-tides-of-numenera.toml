@@ -1,6 +1,6 @@
 name = "Torment: Tides of Numenera"
 tab = "Party"
-accent = [70, 130, 170]
+color = "blue"
 kind = "Torment: Tides of Numenera save"
 markers = ["/Party"]
 subtitle = '''<save name>.ttn from %USERPROFILE%\AppData\LocalLow\InXile Entertainment\Torment\Saves. The base value of a pool is its full size before bonuses from gear and effects. Supplies you already carry can be changed.'''

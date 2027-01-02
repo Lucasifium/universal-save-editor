@@ -1,6 +1,6 @@
 name = "Test Drive 6 (PlayStation)"
 tab = "Career"
-accent = [60, 90, 140]
+color = "blue"
 kind = "Test Drive 6 save"
 markers = ["/General/Money"]
 subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change money, tournaments, and challenges."

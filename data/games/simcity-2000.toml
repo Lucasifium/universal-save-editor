@@ -1,6 +1,6 @@
 name = "SimCity 2000"
 tab = "City"
-accent = [70, 130, 90]
+color = "jade"
 kind = "SimCity 2000 city"
 markers = ["/City/Money", "/Ordinances/1% Sales Tax"]
 subtitle = '''A .SC2 file from the CITIES folder. Money, taxes, demand, department funding and ordinances.'''

@@ -1,6 +1,6 @@
 name = "Boktai: The Sun Is in Your Hand (GBA, emulator saves)"
 tab = "Save"
-accent = [200, 150, 40]
+color = "brass"
 kind = "Boktai save"
 markers = ["/Slot"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge."

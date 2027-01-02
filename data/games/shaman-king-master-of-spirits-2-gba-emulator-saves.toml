@@ -1,6 +1,6 @@
 name = "Shaman King: Master of Spirits 2 (GBA, emulator saves)"
 tab = "Character"
-accent = [60, 110, 130]
+color = "sky"
 kind = "Shaman King: Master of Spirits 2 save"
 markers = ["/Money", "/Petals"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge."

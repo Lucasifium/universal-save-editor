@@ -1,6 +1,6 @@
 name = "Poi: Explorer Edition (Switch)"
 tab = "Explorer"
-accent = [80, 180, 150]
+color = "jade"
 kind = ".NET BinaryFormatter (SwitchSaveData)"
 markers = ["/PlayerData/0/Flags", "/GenericData/NewGamePlusUnlocked"]
 subtitle = '''poi_save from the game's save data. Coins, tools and totals of all three save slots.'''

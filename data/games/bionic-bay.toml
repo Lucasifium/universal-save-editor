@@ -1,6 +1,6 @@
 name = "Bionic Bay"
 tab = "Progress"
-accent = [40, 150, 160]
+color = "teal"
 markers = ["/unlockedCpIndex", "/levelRetryTimes", "/clearLevelsWithOneTry"]
 subtitle = '''game.sav in the game's save folder. Unlocked levels, checkpoints and death counts.'''
 tiles = [["Unlocked levels", "/unlockedLevels"]]

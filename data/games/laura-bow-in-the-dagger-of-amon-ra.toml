@@ -1,6 +1,6 @@
 name = "Laura Bow in The Dagger of Amon Ra"
 tab = "Laura"
-accent = [150, 110, 60]
+color = "copper"
 kind = "The Dagger of Amon Ra save"
 markers = ["/Game/Room"]
 subtitle = '''LB2SG.000 and up in the game's folder. Items carried.'''

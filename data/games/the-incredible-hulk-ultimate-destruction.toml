@@ -1,6 +1,6 @@
 name = "The Incredible Hulk: Ultimate Destruction"
 tab = "Status"
-accent = [70, 150, 60]
+color = "leaf"
 kind = "Hulk: Ultimate Destruction save"
 markers = []
 subtitle = "The PlayStation 2 save."

@@ -1,6 +1,6 @@
 name = "A Hat in Time"
 tab = "Player"
-accent = [150, 90, 190]
+color = "violet"
 kind = "A Hat in Time save"
 markers = ["/Progress/Time pieces and tasks"]
 subtitle = '''A .hat from the SaveData folder. Pons, yarn, Rift tokens and extra badge pins.'''

@@ -1,6 +1,6 @@
 name = "Kirby's Blowout Blast (3DS, decrypted saves)"
 tab = "Kirby"
-accent = [220, 110, 160]
+color = "orchid"
 kind = "Kirby's Blowout Blast save"
 markers = ["/amiibo statues"]
 subtitle = "A decrypted 3DS save (savedata.dat). You can change the amiibo statues."

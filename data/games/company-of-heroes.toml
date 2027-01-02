@@ -1,6 +1,6 @@
 name = "Company of Heroes"
 tab = "Squads"
-accent = [100, 120, 70]
+color = "leaf"
 kind = "Lua table"
 markers = ["/1/sbp", "/1/squads"]
 subtitle = '''persistent_squads.lua from Documents\My Games\Company of Heroes\Savegames. The veterancy of the squads you keep between campaign missions.'''

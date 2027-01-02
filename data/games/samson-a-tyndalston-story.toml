@@ -1,6 +1,6 @@
 name = "Samson: A Tyndalston Story"
 tab = "Samson"
-accent = [186, 92, 60]
+color = "coral"
 kind = "Samson: A Tyndalston Story save"
 markers = ["/Samson/Money"]
 subtitle = '''SaveGame.sav (or SaveGame_Checkpoint_StartOfDay.sav) from %LOCALAPPDATA%\Samson\Saved\SaveGames. Money, debt, skill points, painkillers, health and adrenaline. The skill branches and collectibles are shown only.'''

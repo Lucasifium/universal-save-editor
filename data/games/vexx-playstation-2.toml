@@ -1,6 +1,6 @@
 name = "Vexx (PlayStation 2)"
 tab = "Hearts"
-accent = [110, 70, 150]
+color = "violet"
 kind = "Vexx save"
 markers = ["/General/Hearts", "/Hearts/Timberdale, heart 1"]
 subtitle = "The memory card file of an emulator, or one save taken from it."

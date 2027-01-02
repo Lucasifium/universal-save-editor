@@ -1,6 +1,6 @@
 name = "LostMagic"
 tab = "Monsters"
-accent = [90, 110, 200]
+color = "indigo"
 kind = "LostMagic save"
 markers = []
 

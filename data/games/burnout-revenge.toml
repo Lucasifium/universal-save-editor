@@ -1,6 +1,6 @@
 name = "Burnout Revenge"
 tab = "Status"
-accent = [220, 90, 30]
+color = "coral"
 kind = "Burnout Revenge save"
 markers = []
 subtitle = "The PlayStation 2 save."

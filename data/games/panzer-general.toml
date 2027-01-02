@@ -1,6 +1,6 @@
 name = "Panzer General (1994)"
 tab = "Units"
-accent = [110, 110, 80]
+color = "brass"
 kind = "Panzer General save"
 markers = ["/Battle"]
 

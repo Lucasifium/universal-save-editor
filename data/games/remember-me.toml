@@ -1,6 +1,6 @@
 name = "Remember Me"
 tab = "Nilin"
-accent = [240, 120, 40]
+color = "copper"
 kind = "Remember Me save"
 markers = ["/Nilin/PMP"]
 subtitle = '''checkpoint.sav in RememberMeSave<number>, in Steam\userdata\<number>\228300\remote. PMP, the points that unlock Pressens, and Nilin's health.'''

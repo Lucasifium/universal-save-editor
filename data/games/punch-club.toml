@@ -1,6 +1,6 @@
 name = "Punch Club"
 tab = "Boxer"
-accent = [180, 70, 50]
+color = "coral"
 markers = ["/ch/_char_res/_res_type", "/ch/all_leagues"]
 subtitle = "save_<N>.dat. Money, skill points, strength, agility, stamina, food, mood and energy."
 tiles = [

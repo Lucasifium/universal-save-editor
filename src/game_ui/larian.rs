@@ -46,7 +46,7 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     line.push(if cx.flag(&at("In party")) { tr("In the party").into() } else { tr("Not in the party").into() });
-    ui.label(RichText::new(line.join("  \u{00B7}  ")).color(theme_fg(ui, teal)));
+    ui.label(RichText::new(line.join("  \u{00B7}  ")).color(theme_fg(ui, super::accent_of(ui, teal))));
     ui.add_space(6.0);
     columns(ui, 360.0, 2, |ui, col| {
         if col == 0 {
@@ -292,7 +292,7 @@ pub fn bg3(ui: &mut Ui, cx: &mut GameCtx) {
         egui::ScrollArea::horizontal().auto_shrink([false, true]).show_wide(ui, |ui| {
             egui::Grid::new("bg3_party").num_columns(5).striped(true).spacing([18.0, 6.0]).show(ui, |ui| {
                 for h in ["Origin", "Race", "Class", "Level", "Experience"] {
-                    ui.label(RichText::new(crate::i18n::tr_any(h)).strong().color(theme_fg(ui, gold)));
+                    ui.label(RichText::new(crate::i18n::tr_any(h)).strong().color(theme_fg(ui, super::accent_of(ui, gold))));
                 }
                 ui.end_row();
                 for c in &party {

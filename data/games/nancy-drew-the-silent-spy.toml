@@ -1,6 +1,6 @@
 name = "Nancy Drew: The Silent Spy"
 tab = "Progress"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Silent Spy"]
 subtitle = '''The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks.'''

@@ -1,6 +1,6 @@
 name = "Doraemon: The Revenge of Giga Zombie (NES, emulator saves)"
 tab = "Party"
-accent = [40, 120, 200]
+color = "blue"
 kind = "Doraemon: The Revenge of Giga Zombie save"
 markers = ["/Info/Slots in use"]
 subtitle = "A NES save from an emulator or a cartridge."

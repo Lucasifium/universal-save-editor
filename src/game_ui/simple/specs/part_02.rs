@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub(super) const DAVE: Spec = Spec {
     name: "Dave the Diver",
     tab: "Dave",
-    accent: (40, 150, 210),
+    color: "blue",
     kind: None,
     markers: &["/PlayerInfo/m_Gold", "/Ingredients"],
     subtitle: "GameSave_NN_GD.sav, decrypted for you and encrypted again on save. Gold is the sushi bar's money; Bei buys gear from Duff and Cobra.",
@@ -29,7 +29,7 @@ pub(super) const DAVE: Spec = Spec {
 pub(super) const MWC: Spec = Spec {
     name: "My Winter Car",
     tab: "Finland",
-    accent: (120, 170, 210),
+    color: "blue",
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerMoneyBank", "/HomeElecUnpaidBills"],
     subtitle: r"Open savefile.txt in %USERPROFILE%\AppData\LocalLow\Amistech\My Winter Car. Money is in marks. For the needs, lower is better.",
@@ -64,7 +64,7 @@ pub(super) const MWC: Spec = Spec {
 pub(super) const MSC: Spec = Spec {
     name: "My Summer Car",
     tab: "Finland",
-    accent: (214, 168, 46),
+    color: "brass",
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerHunger"],
     subtitle: "Open defaultES2File.txt. Money is in marks. For the needs, lower is better.",
@@ -87,7 +87,7 @@ pub(super) const MSC: Spec = Spec {
 pub(super) const ULTRAKILL: Spec = Spec {
     name: "ULTRAKILL",
     tab: "V1",
-    accent: (200, 30, 40),
+    color: "coral",
     kind: Some(".NET BinaryFormatter (GameProgressMoneyAndGear)"),
     markers: &["/money", "/rev0"],
     subtitle: "generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.",
@@ -123,7 +123,7 @@ pub(super) const ULTRAKILL: Spec = Spec {
 pub(super) const RE5: Spec = Spec {
     name: "Resident Evil 5",
     tab: "BSAA",
-    accent: (190, 120, 40),
+    color: "copper",
     kind: Some(crate::fmt::re5::KIND),
     markers: &["/Save/Money"],
     subtitle: "savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).",
@@ -198,7 +198,7 @@ pub(super) const RE5: Spec = Spec {
 pub(super) const ANNO1800: Spec = Spec {
     name: "Anno 1800",
     tab: "Company",
-    accent: (176, 140, 70),
+    color: "brass",
     kind: Some(crate::fmt::anno::KIND),
     markers: &["/Player/Coins"],
     subtitle: "A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.",
@@ -213,7 +213,7 @@ pub(super) const ANNO1800: Spec = Spec {
 pub(super) const FTK: Spec = Spec {
     name: "For The King",
     tab: "Party",
-    accent: (196, 150, 60),
+    color: "brass",
     kind: None,
     markers: &["/m_GameInfo/m_GameDefinition", "/m_PlayerSerialize", "/m_GameStates/m_GameFlowStates/m_LifePool/$content"],
     subtitle: "An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.",
@@ -243,7 +243,7 @@ pub(super) const FTK: Spec = Spec {
 pub(super) const LEGO_TSS: Spec = Spec {
     name: "LEGO Star Wars: The Skywalker Saga",
     tab: "Studs",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::lego_tss::KIND),
     markers: &["/Studs"],
     subtitle: "COLLECTABLES.BLOB in a SLOTn folder. The stud wallet is saved twice; both copies are written.",
@@ -258,7 +258,7 @@ pub(super) const LEGO_TSS: Spec = Spec {
 pub(super) const LEGO_CLASSIC: Spec = Spec {
     name: "Older LEGO games",
     tab: "Studs",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::lego_classic::KIND),
     markers: &["/Studs"],
     subtitle: "The studs in this save.",
@@ -271,7 +271,7 @@ pub(super) const LEGO_CLASSIC: Spec = Spec {
 pub(super) const LEGO_COMPLETE_SAGA: Spec = Spec {
     name: "LEGO Star Wars: The Complete Saga",
     tab: "Saga",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::lego_classic::KIND_COMPLETE_SAGA),
     markers: &["/Studs", "/Chapters"],
     subtitle: tx("A SaveGameN file. The gold brick total follows what you change."),
@@ -293,7 +293,7 @@ pub(super) const LEGO_COMPLETE_SAGA: Spec = Spec {
 pub(super) const XENOVERSE_2: Spec = Spec {
     name: "Dragon Ball Xenoverse 2",
     tab: "Account",
-    accent: (240, 140, 40),
+    color: "copper",
     kind: Some(crate::fmt::xenoverse2::KIND),
     markers: &["/Account/Zeni"],
     subtitle: tx("DBXV2.sav. Items and skills are shared by all your characters. Edit offline only."),
@@ -331,7 +331,7 @@ pub(super) const XENOVERSE_2: Spec = Spec {
 pub(super) const X4: Spec = Spec {
     name: "X4: Foundations",
     tab: "Pilot",
-    accent: (80, 190, 230),
+    color: "sky",
     kind: Some(crate::fmt::x4::KIND),
     markers: &["/Credits"],
     subtitle: tx("Credits, faction standing, the pilot's inventory and the crew. Ships, stations and the rest of the save stay as they are."),
@@ -349,7 +349,7 @@ pub(super) const X4: Spec = Spec {
 pub(super) const CMS21: Spec = Spec {
     name: "Car Mechanic Simulator 2021",
     tab: "Mechanic",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/globalDataWrapper/PlayerMoney", "/carsInGarage"],
     subtitle: "A profile file (profile0.cms21 …) in the game's Save folder; the Backup folder keeps an older copy, so edit the one the game loads.",
@@ -384,7 +384,7 @@ pub(super) const CMS21: Spec = Spec {
 pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
     name: "Medieval Dynasty",
     tab: "Settler",
-    accent: (170, 130, 70),
+    color: "brass",
     kind: Some("Unreal Engine save (SAVE_Game_C)"),
     markers: &["/DynastyReputation", "/PlayerData"],
     subtitle: "A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%.",
@@ -441,7 +441,7 @@ pub(super) const MEDIEVAL_DYNASTY: Spec = Spec {
 pub(super) const ORI: Spec = Spec {
     name: "Ori and the Blind Forest",
     tab: "Ori",
-    accent: (90, 170, 230),
+    color: "blue",
     kind: Some(crate::fmt::ori::KIND),
     markers: &["/Ori"],
     subtitle: "saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapstones and every skill and ability-tree upgrade.",
@@ -522,7 +522,7 @@ pub(super) const OMORI_CHARMS: &[(&str, &str)] = &[("2", "\"Gold\" Watch"), ("4"
 pub(super) const OMORI: Spec = Spec {
     name: "OMORI",
     tab: "OMORI",
-    accent: (150, 110, 200),
+    color: "violet",
     kind: None,
     markers: &["/party/_stressEnergyCount", "/party/_blackLetters", "/actors/_data/@a"],
     subtitle: "file<n>.rpgsave in www\\save: Clams, each friend's level, experience, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry. The game works the level out from the experience the next time experience is gained, so raise both. The other world's bag is stored until you go back there.",
@@ -574,7 +574,7 @@ pub(super) const OMORI: Spec = Spec {
 pub(super) const ENDER_LILIES: Spec = Spec {
     name: "ENDER LILIES: Quietus of the Knights",
     tab: "Lily",
-    accent: (200, 205, 230),
+    color: "indigo",
     kind: Some("Unreal Engine save (SaveData)"),
     markers: &["/Player/Inventory", "/Player/SpiritEquip", "/GameMode/GameStats"],
     subtitle: "GameSlot_<n>.sav: Lily's level and blight, prayer heals, the spirit upgrade materials and every spirit's level. Add the spirits, relics and abilities you don't have yet.",
@@ -612,7 +612,7 @@ pub(super) const ES2_NAMES: &[(&str, &str)] = &[("crafting_resource_basic", "Cra
 pub(super) const ES2: Spec = Spec {
     name: "Everspace 2",
     tab: "Pilot",
-    accent: (64, 160, 230),
+    color: "blue",
     kind: Some("Unreal Engine save (PlayerData)"),
     markers: &["/credits", "/PlayerLevel", "/CraftingResourcesSaveState/Cargo"],
     subtitle: "ES2_<date>.sav in the game's SaveGames folder (the packed Unreal save is unpacked for you; big saves take a few seconds to open). Ships, items and missions are in the Tree tab.",
@@ -638,7 +638,7 @@ pub(super) const ES2: Spec = Spec {
 pub(super) const MOONLIGHTER: Spec = Spec {
     name: "Moonlighter",
     tab: "Will",
-    accent: (226, 160, 56),
+    color: "brass",
     kind: None,
     markers: &["/gameSlot/willGold", "/gameSlot/willInventory"],
     subtitle: "The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.",
@@ -661,7 +661,7 @@ pub(super) const MOONLIGHTER: Spec = Spec {
 pub(super) const MOONLIGHTER_SWITCH: Spec = Spec {
     name: "Moonlighter",
     tab: "Will",
-    accent: (226, 160, 56),
+    color: "brass",
     kind: None,
     markers: &["/gameSlots", "/globalAchievementStats"],
     subtitle: "The gameslot file in the game's save folder. Enchantment levels run 0 to 3. Gold is Will's gold; the banker's invested money is separate.",
@@ -698,7 +698,7 @@ pub(in crate::game_ui::simple) const MOONLIGHTER_BACKPACK: List = List {
 pub(super) const WASTELAND2: Spec = Spec {
     name: "Wasteland 2",
     tab: "Rangers",
-    accent: (196, 120, 48),
+    color: "copper",
     kind: Some(crate::fmt::wasteland2::KIND),
     markers: &["/save/pcs/pc/0/xp"],
     subtitle: "<save name>.xml in a folder under Save Games (the .bin beside it is not needed). Your rangers' levels, points, attributes, skills and the items they carry.",
@@ -727,7 +727,7 @@ pub(super) const WASTELAND2: Spec = Spec {
 pub(super) const ATOM: Spec = Spec {
     name: "ATOM RPG",
     tab: "Party",
-    accent: (150, 130, 80),
+    color: "brass",
     kind: None,
     markers: &["/0/class", "/0/stats/xp", "/0/stats/level"],
     subtitle: "Save_N_v10.as in the game's save folder (the game's own packing is opened and closed for you; the character file player.dat is shown). The party and the money are here; other entries are the levels. Rubles are the Money item in the player's inventory.",
@@ -762,7 +762,7 @@ pub(super) const ATOM: Spec = Spec {
 pub(super) const MORTAL_SHELL: Spec = Spec {
     name: "Mortal Shell",
     tab: "Fallgrim",
-    accent: (150, 140, 120),
+    color: "brass",
     kind: Some("Unreal Engine save (ServerSaveGame_C)"),
     markers: &["/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"],
     subtitle: "GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.",
@@ -867,7 +867,7 @@ pub(super) const MORTAL_SHELL: Spec = Spec {
 pub(super) const MORTAL_SHELL_2: Spec = Spec {
     name: "Mortal Shell II",
     tab: "Harbinger",
-    accent: (176, 120, 96),
+    color: "coral",
     kind: Some("Unreal Engine save (SpartaSaveGame)"),
     markers: &["/SaveObjects/BP_SpartaPlayerSaveObject_C/CumulativeGold", "/SaveObjects/BP_SpartaPlayerSaveObject_C/DropItems"],
     subtitle: "WorldState_<n>.sav in %LOCALAPPDATA%\\MortalShell2\\Saved\\SaveGames. Gold, Gloom and Glimpses held are stored with the items; the lifetime totals are kept separately, so change both together.",
@@ -974,7 +974,7 @@ pub(super) const MORTAL_SHELL_2: Spec = Spec {
 pub(super) const COTW: Spec = Spec {
     name: "theHunter: Call of the Wild",
     tab: "Hunter",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::adf::KIND),
     markers: &["/Hunter/Cash"],
     subtitle: "thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Skill points already spent are stored per skill tree and are not shown.",
@@ -988,7 +988,7 @@ pub(super) const COTW: Spec = Spec {
 pub(super) const COTW_ANIMALS: Spec = Spec {
     name: "theHunter: Call of the Wild",
     tab: "Reserve",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::adf_pop::KIND),
     markers: &["/Reserve/Animals"],
     subtitle: "animal_population_0 and the files after it in your Saves folder, one for each reserve. Every animal with its weight, trophy score and medal, and the hunting pressure on the map.",
@@ -1003,7 +1003,7 @@ pub(super) const COTW_ANIMALS: Spec = Spec {
 pub(super) const BEAMNG: Spec = Spec {
     name: "BeamNG.drive",
     tab: "Career",
-    accent: (240, 120, 30),
+    color: "copper",
     kind: None,
     markers: &["/money/value", "/beamXP/value"],
     subtitle: "career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). With the RLS Career Overhaul mod, money above what career/attributeLog.json adds up to is cut back when the game loads.",
@@ -1018,7 +1018,7 @@ pub(super) const BEAMNG: Spec = Spec {
 pub(super) const FOREST: Spec = Spec {
     name: "The Forest",
     tab: "Survivor",
-    accent: (90, 140, 70),
+    color: "leaf",
     kind: Some(crate::fmt::forest::KIND),
     markers: &["/Inventory"],
     subtitle: "The __RESUME__ file of a single-player or multiplayer slot. Set an amount under Add items to carry something new; story items aren't listed.",
@@ -1061,7 +1061,7 @@ pub(super) const FOREST: Spec = Spec {
 pub(super) const YAKUZA3: Spec = Spec {
     name: "Yakuza 3 Remastered",
     tab: "Kiryu",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::yakuza_old::KIND_Y3),
     markers: &["/Kiryu/Money"],
     subtitle: "savegameN.sav in the Steam remote folder.",
@@ -1077,7 +1077,7 @@ pub(super) const YAKUZA3: Spec = Spec {
 pub(super) const YAKUZA4: Spec = Spec {
     name: "Yakuza 4 Remastered",
     tab: "Characters",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::yakuza_old::KIND_Y4),
     markers: &["/Kiryu/Money"],
     subtitle: "savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience, skill orbs and eco points.",
@@ -1107,7 +1107,7 @@ pub(super) const YAKUZA4: Spec = Spec {
 pub(super) const YAKUZA5: Spec = Spec {
     name: "Yakuza 5 Remastered",
     tab: "Characters",
-    accent: (200, 150, 40),
+    color: "brass",
     kind: Some(crate::fmt::yakuza_old::KIND_Y5),
     markers: &["/Haruka/Money"],
     subtitle: "SAVEGAMEN.sav in the Steam remote folder. Each of the five playable characters keeps their own money, experience and skill orbs.",
@@ -1149,7 +1149,7 @@ pub(super) const YAKUZA5: Spec = Spec {
 pub(super) const ISHIN: Spec = Spec {
     name: "Like a Dragon: Ishin!",
     tab: "Items",
-    accent: (190, 40, 50),
+    color: "coral",
     kind: Some(crate::fmt::ishin::KIND),
     markers: &["/Materials", "/Valuables"],
     subtitle: "data.sav in %APPDATA%\\Sega\\LikeADragonIshin. Food, seafood and crafting materials stack to 999; Virtue buys inventory upgrades at shrines. The wrapper's checksum is rewritten on save. Ryo isn't mapped yet (it stays in the Tree).",
@@ -1197,7 +1197,7 @@ pub(super) const ISHIN: Spec = Spec {
 pub(super) const SALT: Spec = Spec {
     name: "Salt and Sanctuary",
     tab: "Character",
-    accent: (196, 180, 150),
+    color: "brass",
     kind: Some(crate::fmt::saltsanc::KIND),
     markers: &["/Character/Salt", "/Character/Gold"],
     subtitle: "datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.",
@@ -1241,7 +1241,7 @@ pub(super) const SALT: Spec = Spec {
 pub(super) const DRAKENSANG: Spec = Spec {
     name: "Drakensang",
     tab: "Heroes",
-    accent: (176, 120, 70),
+    color: "copper",
     kind: Some("SQLite database"),
     markers: &["/_Instance_PC/0/Stufe", "/_Instance_PC/0/UpgradeXP"],
     subtitle: "savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in \"Spendable AP\"; a talent at -500 hasn't been learned. Items and money are in the Tree.",
@@ -1270,7 +1270,7 @@ pub(super) const DRAKENSANG: Spec = Spec {
 pub(super) const ALPHA: Spec = Spec {
     name: "Alpha Protocol",
     tab: "Agent",
-    accent: (170, 150, 110),
+    color: "brass",
     kind: Some(crate::fmt::alphaprotocol::KIND),
     markers: &["/Agent/Money", "/Agent/PlayerLevel"],
     subtitle: "A checkpoint .sav from Documents\\Alpha Protocol\\Checkpoints. Money, experience, skill points, skill ranks, ammunition and gadgets.",
@@ -1297,7 +1297,7 @@ pub(super) const ALPHA: Spec = Spec {
 pub(super) const TYRANNY: Spec = Spec {
     name: "Tyranny",
     tab: "Party",
-    accent: (190, 90, 60),
+    color: "coral",
     kind: Some(crate::fmt::obsidian::KIND),
     markers: &["/Party/Money", "/Characters"],
     subtitle: "A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.",
@@ -1327,7 +1327,7 @@ pub(super) const TYRANNY: Spec = Spec {
 pub(super) const JEDI_FO: Spec = Spec {
     name: "Star Wars Jedi: Fallen Order / Survivor",
     tab: "Cal Kestis",
-    accent: (60, 150, 220),
+    color: "blue",
     kind: Some(crate::fmt::jedi::KIND),
     markers: &["/Skill points/Unspent skill points"],
     subtitle: "SaveGame00.sav and on, one file for each journey.",
@@ -1367,7 +1367,7 @@ pub(super) const JEDI_FO: Spec = Spec {
 pub(super) const SR3: Spec = Spec {
     name: "Saints Row: The Third (and Remastered)",
     tab: "Boss",
-    accent: (150, 60, 190),
+    color: "violet",
     kind: Some(crate::fmt::sr3::KIND),
     markers: &["/Player/Cash (in cents)"],
     subtitle: "sr3save_NN.sr3s_pc. Cash is kept in cents.",
@@ -1392,7 +1392,7 @@ pub(super) const SR3: Spec = Spec {
 pub(super) const SR4: Spec = Spec {
     name: "Saints Row IV",
     tab: "President",
-    accent: (120, 70, 200),
+    color: "violet",
     kind: Some(crate::fmt::sr4::KIND),
     markers: &["/Player/Cash (in cents)"],
     subtitle: "sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.",
@@ -1413,7 +1413,7 @@ pub(super) const SR4: Spec = Spec {
 pub(super) const WD2: Spec = Spec {
     name: "Watch Dogs 2",
     tab: "Marcus",
-    accent: (230, 60, 110),
+    color: "rose",
     kind: Some(crate::fmt::wd2::KIND),
     markers: &[],
     subtitle: "Numbered .save files in the Ubisoft Connect save folder (2688 or 3619).",
@@ -1431,7 +1431,7 @@ pub(super) const WD2: Spec = Spec {
 pub(super) const FABLE: Spec = Spec {
     name: "Fable: The Lost Chapters",
     tab: "Albion",
-    accent: (170, 130, 60),
+    color: "brass",
     kind: Some(crate::fmt::fable::KIND),
     markers: &["/Hero/Gold"],
     subtitle: "AutoSave or a Manual - Save file in Documents\\My Games\\Fable\\Saves\\<hero name>. Morality runs from evil (negative) to good (positive); the game keeps it within its own limits. Age changes how old the hero looks. Renown is the renown earned, which the renown level follows: change both together.",
@@ -1446,7 +1446,7 @@ pub(super) const FABLE: Spec = Spec {
 pub(super) const WANDERING_SWORD: Spec = Spec {
     name: "Wandering Sword",
     tab: "Jianghu",
-    accent: (176, 64, 48),
+    color: "coral",
     kind: Some("Unreal Engine save (JHSaveGame)"),
     markers: &["/Money", "/MapName"],
     subtitle: "<n>.sav, one file per save. Your money and play time.",
@@ -1467,7 +1467,7 @@ pub(super) const WANDERING_SWORD: Spec = Spec {
 pub(super) const STELLAR_BLADE: Spec = Spec {
     name: "Stellar Blade",
     tab: "Eve",
-    accent: (200, 205, 220),
+    color: "",
     kind: Some("Unreal Engine save (SBSaveGame)"),
     markers: &["/DataMap_SBActor/PlayerActor/HP", "/DataMap_SBItem/Item/Inventory"],
     subtitle: "StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. The save's checksum is written again on save.",
@@ -1560,7 +1560,7 @@ pub(super) const PRAGMATA_PERKS: &[(&str, &str)] = &[
 pub(super) const PRAGMATA: Spec = Spec {
     name: "Pragmata",
     tab: "Hugh & Diana",
-    accent: (120, 190, 230),
+    color: "sky",
     kind: Some("RE Engine save"),
     markers: &["/#7c416083/_GameSaveDataList/@4249498766/_InventoryItems", "/#7c416083/_GameSaveDataList/@3874718496/_PurchaseWeapons"],
     subtitle: "data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read).",
@@ -1604,7 +1604,7 @@ pub(super) const PRAGMATA: Spec = Spec {
 pub(super) const SLIME_RANCHER: Spec = Spec {
     name: "Slime Rancher",
     tab: "Ranch",
-    accent: (230, 120, 170),
+    color: "orchid",
     kind: Some(crate::fmt::slime::KIND),
     markers: &["/Player/Newbucks"],
     subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.",
@@ -1682,7 +1682,7 @@ pub(super) const SLIME_RANCHER: Spec = Spec {
 pub(super) const SLIME_RANCHER_2: Spec = Spec {
     name: "Slime Rancher 2",
     tab: "Ranch",
-    accent: (240, 130, 150),
+    color: "rose",
     kind: Some(crate::fmt::slime2::KIND),
     markers: &["/Player/Newbucks"],
     subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; each slot keeps several, so pick the newest by date. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. In early access saves, extra tanks and the water tank can be added but not taken away.",
@@ -1777,7 +1777,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
 pub(super) const SUBNAUTICA2: Spec = Spec {
     name: "Subnautica 2",
     tab: "Survival",
-    accent: (46, 196, 214),
+    color: "sky",
     kind: Some("Subnautica 2 save"),
     markers: &["/Save"],
     subtitle: "savegame_<n>.sav in %LOCALAPPDATA%\\Subnautica2\\Saved\\SaveGames. Edits the current save; the previous-checkpoint copy is left alone. Needs the compression library of any game on this PC. Resources don't stack in this game, so there is no max-materials button.",
@@ -1803,7 +1803,7 @@ pub(super) const SUBNAUTICA2: Spec = Spec {
 pub(super) const HZD: Spec = Spec {
     name: "Horizon Zero Dawn",
     tab: "Aloy",
-    accent: (222, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::hzd::KIND),
     markers: &["/Aloy/Metal shards"],
     subtitle: "checkpoint.dat in Documents\\Horizon Zero Dawn\\Saved Game\\<slot> (the PC Complete Edition). Level and experience are shown but not changed.",
@@ -1833,7 +1833,7 @@ pub(super) const HZD: Spec = Spec {
 pub(super) const HFW: Spec = Spec {
     name: "Horizon Forbidden West",
     tab: "Aloy",
-    accent: (222, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::hzd::KIND_FW),
     markers: &["/Aloy/Metal shards"],
     subtitle: "<slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.",
@@ -1863,7 +1863,7 @@ pub(super) const HFW: Spec = Spec {
 pub(super) const SLEEPING_DOGS: Spec = Spec {
     name: "Sleeping Dogs",
     tab: "Wei",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: Some(crate::fmt::sleeping_dogs::KIND),
     markers: &["/Wei/Money"],
     subtitle: "HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.",
@@ -1881,7 +1881,7 @@ pub(super) const SLEEPING_DOGS: Spec = Spec {
 pub(super) const DXMD: Spec = Spec {
     name: "Deus Ex: Mankind Divided",
     tab: "Adam",
-    accent: (214, 160, 50),
+    color: "brass",
     kind: Some(crate::fmt::dxmd::KIND),
     markers: &["/Adam/Credits"],
     subtitle: "DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game state is unpacked and packed again on save. Turn Steam Cloud off for this game first, or the old save may come back. Experience is shown but not changed. Ammo stacks are listed in the order the save keeps them.",
@@ -1911,7 +1911,7 @@ pub(super) const DXMD: Spec = Spec {
 pub(super) const ATOMIC_HEART: Spec = Spec {
     name: "Atomic Heart",
     tab: "P-3",
-    accent: (200, 60, 50),
+    color: "coral",
     kind: Some(crate::fmt::atomic_heart::KIND),
     markers: &["/Save/Stacks found"],
     subtitle: "<n>.sav in %LOCALAPPDATA%\\AtomicHeart\\Saved\\SaveGames. The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and its SHA-1 is made again. Only stacks the save already holds are listed: pick up one of an item in the game first to add it.",

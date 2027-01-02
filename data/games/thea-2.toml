@@ -1,6 +1,6 @@
 name = "Thea 2: The Shattering"
 tab = "Gods"
-accent = [140, 100, 60]
+color = "copper"
 kind = "Thea 2 profile"
 markers = ["/Gods/Lada", "/Trait cards"]
 subtitle = '''PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game.'''

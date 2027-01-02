@@ -1,6 +1,6 @@
 name = "Planetbase"
 tab = "Colony"
-accent = [90, 170, 200]
+color = "sky"
 kind = "XML"
 markers = ["/save-game/colony/extra-prestige", "/save-game/characters"]
 subtitle = 'A .sav file in Documents\Planetbase\Saves (plain XML). Coins (once the colony has traded), extra prestige, the landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot, from 0 to 1. Goods in storage are single items on the ground and are not listed.'

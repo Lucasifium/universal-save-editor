@@ -1,6 +1,6 @@
 name = "Mario Kart Wii"
 tab = "Licenses"
-accent = [60, 130, 210]
+color = "blue"
 kind = "Mario Kart Wii save"
 markers = []
 subtitle = "rksys.dat, as an emulator keeps it."

@@ -1,6 +1,6 @@
 name = "Dead Space (2008)"
 tab = "Isaac"
-accent = [160, 70, 50]
+color = "coral"
 kind = "Dead Space save"
 markers = ["/Isaac/Credits"]
 subtitle = '''ds_slot_NN.deadspacesaved from Documents\Electronic Arts\Dead Space (the number is the slot). Health, air and stasis go no higher than the fully upgraded RIG holds. The number beside a weapon is the ammunition loaded in it.'''

@@ -1,6 +1,6 @@
 name = "Donut County (Switch)"
 tab = "Story"
-accent = [240, 170, 110]
+color = "copper"
 kind = "XML"
 markers = ["/game_data/current_delivery_index", "/game_data/trashopedia_index"]
 subtitle = '''savegame from the game's save data. Your place in the story, the Trashopedia and the finished tasks.'''

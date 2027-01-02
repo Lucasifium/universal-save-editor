@@ -1,6 +1,6 @@
 name = "Quest for Glory I: So You Want to Be a Hero"
 tab = "Hero"
-accent = [80, 140, 70]
+color = "leaf"
 kind = "Quest for Glory I save"
 markers = ["/Hero/Magic points"]
 tiles = [["Class", "/Hero/Class"], ["Day", "/Hero/Day"], ["Score", "/Hero/Score"]]

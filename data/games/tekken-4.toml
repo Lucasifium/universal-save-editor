@@ -1,6 +1,6 @@
 name = "Tekken 4 (PlayStation 2)"
 tab = "Unlocks"
-accent = [60, 90, 160]
+color = "blue"
 kind = "Tekken 4 save"
 markers = ["/Extras/Theater"]
 

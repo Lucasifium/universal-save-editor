@@ -1,6 +1,6 @@
 name = "Worms Revolution"
 tab = "Team"
-accent = [200, 110, 60]
+color = "copper"
 kind = "Worms Revolution save"
 markers = ["/Team/Credits earned"]
 subtitle = '''MainData.dat, from Steam\userdata\<account>\200170\remote. The credits left for the shop are the ones earned less the ones spent. Turn Steam Cloud off for this game first, or the old save may come back.'''

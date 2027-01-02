@@ -1,6 +1,6 @@
 name = "LEGO Star Wars: The Video Game (GameCube)"
 tab = "Minikits"
-accent = [200, 60, 50]
+color = "coral"
 kind = "LEGO Star Wars: The Video Game (GameCube) save"
 markers = ["/Info/Slots in use"]
 subtitle = "A GameCube save (.gci). You can change studs and the minikits of every chapter."

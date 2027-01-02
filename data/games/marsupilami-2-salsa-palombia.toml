@@ -1,6 +1,6 @@
 name = "Marsupilami 2: Salsa Palombia"
 tab = "Levels"
-accent = [240, 190, 40]
+color = "brass"
 kind = "Unreal Engine save (S_SaveSlot)"
 markers = ["/SaveData/WorldProgressionData/LevelsProgression/WorldFlow.Levels.W1.Tuto/DojoCompletion"]
 subtitle = '''Slot 1.sav from %LOCALAPPDATA%\Marsu2Steam\Saved\SaveGames. Fruit and completed levels.'''

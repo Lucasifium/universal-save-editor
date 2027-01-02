@@ -1,6 +1,6 @@
 name = "Rain World"
 tab = "Campaigns"
-accent = [120, 170, 150]
+color = "jade"
 kind = "Rain World save"
 markers = ["/Campaigns/0/Slugcat"]
 subtitle = '''sav from %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Every slugcat's campaign with its karma, passages, echoes and reputation, and what you have unlocked.'''

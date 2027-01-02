@@ -1,6 +1,6 @@
 name = "Command & Conquer: Renegade"
 tab = "Player"
-accent = [200, 160, 60]
+color = "brass"
 kind = "Command & Conquer: Renegade save"
 markers = ["/Player/Health"]
 subtitle = '''A .sav file from the Data\save folder in the game folder. Health, armor and ammo.'''

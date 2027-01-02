@@ -1,6 +1,6 @@
 name = "Frontier: Elite II"
 tab = "Commander"
-accent = [90, 140, 220]
+color = "blue"
 kind = "Frontier: Elite II save"
 markers = ["/Commander/Money", "/Ship/Drive"]
 subtitle = '''A save of the Amiga or Atari ST version, or of GLFrontier.'''

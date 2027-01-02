@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub const GTASA: Spec = Spec {
     name: "Grand Theft Auto: San Andreas",
     tab: "Player",
-    accent: (220, 140, 50),
+    color: "copper",
     kind: Some(crate::fmt::gtasa::KIND),
     markers: &["/Player/Money", "/Statistics/Days passed"],
     subtitle: tx("GTASAsf*.b (the 2005 PC release). Money (both copies), health and armor, body stats, skills, weapons and ammunition, story line and options."),
@@ -61,7 +61,7 @@ pub const GTASA: Spec = Spec {
 pub const GTA4: Spec = Spec {
     name: "Grand Theft Auto IV",
     tab: "Player",
-    accent: (200, 160, 70),
+    color: "brass",
     kind: Some(crate::fmt::gta4::KIND),
     markers: &["/Player/Money", "/Player/Health"],
     subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
@@ -87,7 +87,7 @@ pub const GTA4: Spec = Spec {
 pub const LAST_REMNANT: Spec = Spec {
     name: "The Last Remnant",
     tab: "Player",
-    accent: (150, 170, 210),
+    color: "blue",
     kind: Some(crate::fmt::lastremnant::KIND),
     markers: &["/Player/Gold", "/Player/Battle Rank"],
     subtitle: tx("savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, and the item bag by name. Set a count to add an item you don't have. Unions and equipment can't be edited here."),
@@ -117,7 +117,7 @@ pub const LAST_REMNANT: Spec = Spec {
 pub const FF3_3D: Spec = Spec {
     name: "Final Fantasy III (3D Remake)",
     tab: "Party",
-    accent: (90, 130, 220),
+    color: "blue",
     kind: Some(crate::fmt::ff3_3d::KIND),
     markers: &["/Info/Saves in the file"],
     subtitle: tx("SAVE.BIN from AppData\\Local\\FF3_Win32 (the 3D version on PC). It holds the three saves and the quicksave; pick one to edit its gil, party, jobs and items."),
@@ -132,7 +132,7 @@ pub const FF3_3D: Spec = Spec {
 pub const FF4AY: Spec = Spec {
     name: "Final Fantasy IV: The After Years",
     tab: "Party",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: Some(crate::fmt::ff4ay::KIND),
     markers: &["/Info/Saves in the file"],
     subtitle: tx("SAVE.BIN from AppData\\Local\\FF4A (the 3D version on PC). It holds the saves of every tale; pick one to edit its gil, party and items."),
@@ -147,7 +147,7 @@ pub const FF4AY: Spec = Spec {
 pub const SOM2018: Spec = Spec {
     name: "Secret of Mana (2018)",
     tab: "Party",
-    accent: (90, 170, 90),
+    color: "leaf",
     kind: Some(crate::fmt::som2018::KIND),
     markers: &["/Game/Money"],
     subtitle: tx("slot_01.sav and the other slots in Documents\\My Games\\Secret of Mana. Money, the party, items, and weapon and magic skills. Each skill level takes 100 points."),
@@ -171,7 +171,7 @@ pub const SOM2018: Spec = Spec {
 pub const SOPFFO: Spec = Spec {
     name: "Stranger of Paradise: Final Fantasy Origin",
     tab: "Materials",
-    accent: (200, 80, 70),
+    color: "coral",
     kind: Some(crate::fmt::sopffo::KIND),
     markers: &["/Jobs"],
     subtitle: tx("SAVEDATA.BIN from Documents\\My Games\\STRANGER OF PARADISE FINAL FANTASY ORIGIN. Materials, job crests, job experience and points, and the money and items of the Rift Labyrinth. Things you haven't found yet show up once you have one."),
@@ -192,7 +192,7 @@ pub const SOPFFO: Spec = Spec {
 pub const DQB2: Spec = Spec {
     name: "Dragon Quest Builders 2",
     tab: "Builder",
-    accent: (90, 150, 235),
+    color: "blue",
     kind: Some(crate::fmt::dqb2::KIND),
     markers: &["/Builder/Level"],
     subtitle: tx("CMNDAT.BIN from the folder of a save slot (B00, B01 or B02). The builder, mini medals, equipment and items. Buildings are in other files and don't open here."),
@@ -214,7 +214,7 @@ pub const DQB2: Spec = Spec {
 pub const DAYBREAK: Spec = Spec {
     name: "The Legend of Heroes: Trails through Daybreak",
     tab: "Party",
-    accent: (70, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::trails::DAYBREAK),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("user.dat from the folder of a save. The party, L.G.C. alignment, sepith and items."),
@@ -230,7 +230,7 @@ pub const DAYBREAK: Spec = Spec {
 pub const DAYBREAK2: Spec = Spec {
     name: "The Legend of Heroes: Trails through Daybreak II",
     tab: "Party",
-    accent: (190, 70, 90),
+    color: "rose",
     kind: Some(crate::fmt::trails::DAYBREAK_2),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
@@ -243,7 +243,7 @@ pub const DAYBREAK2: Spec = Spec {
 pub const HORIZON: Spec = Spec {
     name: "The Legend of Heroes: Trails beyond the Horizon",
     tab: "Party",
-    accent: (90, 110, 210),
+    color: "indigo",
     kind: Some(crate::fmt::trails::HORIZON),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
@@ -266,7 +266,7 @@ const TRAILS_PARTY: Table = Table {
 pub const SKY1ST: Spec = Spec {
     name: "Trails in the Sky 1st Chapter",
     tab: "Bracers",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::trails::SKY_1ST),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("user.dat from the folder of a save. The party, sepith and items."),
@@ -279,7 +279,7 @@ pub const SKY1ST: Spec = Spec {
 pub const SKY2ND: Spec = Spec {
     name: "Trails in the Sky 2nd Chapter",
     tab: "Bracers",
-    accent: (90, 150, 200),
+    color: "blue",
     kind: Some(crate::fmt::trails::SKY_2ND),
     markers: &["/Party/Mira", "/Items"],
     subtitle: tx("savedata from the folder of a save. The party, sepith and items."),
@@ -294,7 +294,7 @@ pub const SKY2ND: Spec = Spec {
 pub const ZERO: Spec = Spec {
     name: "Trails from Zero / Zero no Kiseki KAI",
     tab: "Party",
-    accent: (80, 150, 120),
+    color: "jade",
     kind: Some(crate::fmt::ao::ZERO),
     markers: &["/Party/Mira", "/Bonding"],
     subtitle: tx("savedata.dat or NNN_save.bin. The party, bonds and sepith."),
@@ -319,7 +319,7 @@ pub const ZERO: Spec = Spec {
 pub const AZURE: Spec = Spec {
     name: "Trails to Azure / Ao no Kiseki KAI",
     tab: "Party",
-    accent: (60, 120, 190),
+    color: "blue",
     kind: Some(crate::fmt::ao::KIND),
     markers: &["/Party/Mira", "/Bonding"],
     subtitle: tx("savedata.dat or NNN_save.bin. The party, bonds, sepith and items."),
@@ -344,7 +344,7 @@ pub const AZURE: Spec = Spec {
 pub const REVERIE: Spec = Spec {
     name: "The Legend of Heroes: Trails into Reverie",
     tab: "Party",
-    accent: (150, 90, 190),
+    color: "violet",
     kind: Some(crate::fmt::reverie::KIND),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("saveNNN.dat. The money, sepith and items of the party you are playing."),
@@ -357,7 +357,7 @@ pub const REVERIE: Spec = Spec {
 pub const CS2: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel II",
     tab: "Party",
-    accent: (170, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::falcom_cs::KIND_CS2),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
@@ -374,7 +374,7 @@ pub const CS2: Spec = Spec {
 pub const CS3: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel III",
     tab: "Party",
-    accent: (60, 100, 170),
+    color: "blue",
     kind: Some(crate::fmt::falcom_cs::KIND_CS3),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("saveNNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
@@ -391,7 +391,7 @@ pub const CS3: Spec = Spec {
 pub const CS4: Spec = Spec {
     name: "The Legend of Heroes: Trails of Cold Steel IV",
     tab: "Party",
-    accent: (190, 120, 50),
+    color: "copper",
     kind: Some(crate::fmt::falcom_cs::KIND_CS4),
     markers: &["/Party/Mira", "/Sepith", "/Items"],
     subtitle: tx("saveNNN.dat or autosaveNN.dat. Mira, sepith, the levels of the characters and the items of the party you are playing."),
@@ -408,7 +408,7 @@ pub const CS4: Spec = Spec {
 pub const XANADU: Spec = Spec {
     name: "Tokyo Xanadu eX+",
     tab: "Party",
-    accent: (215, 60, 95),
+    color: "rose",
     kind: Some(crate::fmt::xanadu::KIND),
     markers: &["/Party/Yen", "/Items"],
     subtitle: tx("saveNNN.dat. The yen and items of the story you are playing."),
@@ -423,7 +423,7 @@ pub const XANADU: Spec = Spec {
 pub const SPT: Spec = Spec {
     name: "Single Player Tarkov (SPT)",
     tab: "Character",
-    accent: (200, 170, 70),
+    color: "brass",
     kind: None,
     markers: &["/characters/pmc/Info/Level", "/characters/pmc/Inventory/items"],
     subtitle: tx("An SPT profile (user/profiles/<id>.json), a plain JSON file. Your PMC's level and experience, skills, trader standing, health, hideout and the stacks of roubles, dollars and euros in your stash. The server works a trader's loyalty level out again from your level, the standing and the sales sum, so raise those along with it. Your flea market rating is its own value; the Flea market row of the traders is not it. The server works your level out again from the experience too, so change the experience to change the level."),
@@ -471,7 +471,7 @@ mod tests {
 pub const ARKHAM_CITY: Spec = Spec {
     name: "Batman: Arkham City",
     tab: "Progress",
-    accent: (200, 190, 60),
+    color: "brass",
     kind: Some(crate::fmt::arkhamcity::KIND),
     markers: &["/Progress/Experience", "/Options/Difficulty"],
     subtitle: tx("A .sgd save of the PC game (Game of the Year or original). Difficulty, experience, player level and the upgrades bought for Batman and Catwoman. Saves of a brand-new game have no experience yet and are not opened."),
@@ -493,7 +493,7 @@ pub const ARKHAM_CITY: Spec = Spec {
 pub const TOV: Spec = Spec {
     name: "Tales of Vesperia: Definitive Edition",
     tab: "Party",
-    accent: (90, 150, 220),
+    color: "blue",
     kind: Some(crate::fmt::tov::KIND),
     markers: &["/Party/Gald", "/Characters/Yuri/Level"],
     subtitle: tx("TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food."),
@@ -520,7 +520,7 @@ pub const TOV: Spec = Spec {
 pub const OUTER_WILDS: Spec = Spec {
     name: "Outer Wilds",
     tab: "Time loop",
-    accent: (230, 130, 50),
+    color: "copper",
     kind: None,
     markers: &["/loopCount", "/shipLogFactSaves", "/knownSignals"],
     subtitle: "",
@@ -543,7 +543,7 @@ pub const OUTER_WILDS: Spec = Spec {
 pub const HOTLINE_MIAMI: Spec = Spec {
     name: "Hotline Miami",
     tab: "Progress",
-    accent: (240, 60, 160),
+    color: "orchid",
     kind: None,
     markers: &["/Hotline Miami/Overall score", "/Masks", "/Level ranks"],
     subtitle: tx("SaveData.sav in Documents\\My Games\\HotlineMiami. The overall score, the masks, levels and weapons unlocked, the letters of the hidden puzzle, and each level's rank (0 = none, 1 = F- … 15 = A+) and high score. Only the values you change are rewritten."),
@@ -566,7 +566,7 @@ pub const HOTLINE_MIAMI: Spec = Spec {
 pub const PWAAT: Spec = Spec {
     name: "Phoenix Wright: Ace Attorney Trilogy",
     tab: "Episodes",
-    accent: (60, 110, 200),
+    color: "blue",
     kind: Some(crate::fmt::pwaat::KIND),
     markers: &["/Episodes unlocked"],
     subtitle: tx("systemdata in Steam\\userdata\\<account>\\787480\\remote. How many episodes of each of the three games are unlocked on the episode select screen (the first game has 5, Justice for All 4, Trials and Tribulations 5), the volumes and the window size."),
@@ -590,7 +590,7 @@ pub const PWAAT: Spec = Spec {
 pub const NFSU2: Spec = Spec {
     name: "Need for Speed: Underground 2",
     tab: "Driver",
-    accent: (60, 140, 230),
+    color: "blue",
     kind: Some(crate::fmt::nfsu2::KIND),
     markers: &["/Profile/Money"],
     subtitle: tx("A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci). The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it)."),
@@ -607,7 +607,7 @@ pub const NFSU2: Spec = Spec {
 pub const TRIANGLE: Spec = Spec {
     name: "Triangle Strategy",
     tab: "Party",
-    accent: (170, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::triangle::KIND),
     markers: &["/Money", "/Convictions"],
     subtitle: tx("TRIANGLE_STRATEGY-SaveData_0.sav to SaveData_9.sav from Documents\\My Games\\TRIANGLE_STRATEGY\\Steam, the autosave too. Money, convictions, everyone's level, and what you carry. The other stats follow a new level in the next battle. Accessories can only go up, because some of them may be worn."),

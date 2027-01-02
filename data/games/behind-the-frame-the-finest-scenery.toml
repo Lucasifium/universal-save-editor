@@ -1,6 +1,6 @@
 name = "Behind the Frame: The Finest Scenery"
 tab = "Story"
-accent = [210, 150, 90]
+color = "copper"
 kind = "Behind the Frame save"
 markers = ["/Story/Chapters finished"]
 subtitle = '''saveData.txt. The colors found and the chapters finished.'''

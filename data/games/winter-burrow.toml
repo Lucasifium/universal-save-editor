@@ -1,6 +1,6 @@
 name = "Winter Burrow"
 tab = "Burrow"
-accent = [120, 150, 180]
+color = "blue"
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/currentPlayerSkillPoints", "/moneyDataDictionary", "/gifting_Data"]
 subtitle = '''Profile_1.survival from AppData\LocalLow\Pine Creek Games\Winter Burrow. Skill points, money, friendships, and how many of each item you carry or keep in chests.'''

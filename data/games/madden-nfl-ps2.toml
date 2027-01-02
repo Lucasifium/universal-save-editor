@@ -1,6 +1,6 @@
 name = "Madden NFL 2005 to 09"
 tab = "Roster"
-accent = [70, 120, 190]
+color = "blue"
 kind = "Madden NFL save (PlayStation 2)"
 markers = []
 subtitle = "A PlayStation 2 roster, franchise or own team."

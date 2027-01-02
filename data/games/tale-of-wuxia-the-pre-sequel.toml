@@ -1,6 +1,6 @@
 name = "Tale of Wuxia: The Pre-Sequel"
 tab = "Hero"
-accent = [170, 100, 60]
+color = "copper"
 markers = ["/m_iMoney", "/m_iAttributePoints", "/m_iRound", "/m_BackpackList"]
 subtitle = '''Save files from the game's SaveData folder.'''
 tiles = [

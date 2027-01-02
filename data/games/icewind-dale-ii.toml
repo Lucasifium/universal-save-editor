@@ -1,6 +1,6 @@
 name = "Icewind Dale II"
 tab = "Party"
-accent = [120, 150, 190]
+color = "blue"
 kind = "Icewind Dale II save"
 markers = ["/Characters"]
 tiles = [["Gold", "/Party/Gold"], ["Reputation", "/Party/Reputation"]]

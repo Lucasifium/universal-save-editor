@@ -1,6 +1,6 @@
 name = "Tomb Raider II"
 tab = "Lara"
-accent = [170, 110, 50]
+color = "copper"
 kind = "Tomb Raider II save"
 markers = ["/Lara/Small medipacks"]
 subtitle = '''A savegame file from the game folder. Medipacks, flares, weapons and ammo.'''

@@ -1,6 +1,6 @@
 name = "Atelier Totori (PS Vita, PlayStation 4)"
 tab = "Cole"
-accent = [230, 130, 150]
+color = "rose"
 kind = "Atelier Totori save"
 markers = ["/Resources/Cole"]
 subtitle = "A save taken off the console unlocked. The level follows the experience and is only shown."

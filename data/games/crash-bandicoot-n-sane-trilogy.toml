@@ -1,6 +1,6 @@
 name = "Crash Bandicoot N. Sane Trilogy"
 tab = "Player"
-accent = [230, 130, 40]
+color = "copper"
 kind = "Crash Bandicoot N. Sane Trilogy save"
 markers = ["/Player/Lives"]
 subtitle = '''ALCHEMYXSAVE_0 to 3 are Crash 1, 4 to 7 are Crash 2 and 8 to 11 are Crash 3. Every game's lives can be changed, the rest only for Crash 3. Lives, gems, relics and super powers.'''

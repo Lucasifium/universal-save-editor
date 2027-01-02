@@ -1,6 +1,6 @@
 name = "Rondo of Swords (DS, emulator saves)"
 tab = "General"
-accent = [170, 50, 60]
+color = "rose"
 kind = "Rondo of Swords save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

@@ -1,6 +1,6 @@
 name = "Doors: Paradox"
 tab = "Progress"
-accent = [160, 100, 200]
+color = "violet"
 kind = ".NET BinaryFormatter (GameData)"
 markers = ["/lastCompleteLevel", "/redGems", "/blueGems"]
 subtitle = "doorsparadoxlive.dat."

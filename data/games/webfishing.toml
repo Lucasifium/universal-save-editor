@@ -1,6 +1,6 @@
 name = "WEBFISHING"
 tab = "Fishing"
-accent = [110, 160, 120]
+color = "jade"
 kind = "Godot binary save (store_var)"
 markers = ["/bait_inv", "/rod_power", "/loan_level", "/money"]
 subtitle = '''webfishing_save_slot_0.sav from %APPDATA%\Godot\app_userdata\webfishing_2_newver. Money, level, bait, rod upgrades, the camp loan, the quests and the fishing journal.'''

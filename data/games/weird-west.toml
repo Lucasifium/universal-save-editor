@@ -1,6 +1,6 @@
 name = "Weird West"
 tab = "Hero"
-accent = [170, 80, 50]
+color = "coral"
 kind = "Weird West save"
 markers = ["/Hero/Money"]
 subtitle = '''A .sav file from the SaveGames folder. Money, relics, ammo and supplies.'''

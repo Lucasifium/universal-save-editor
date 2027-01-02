@@ -27,7 +27,7 @@ pub const GALAXY2_SWITCH: Spec = Spec {
 pub const SM64: Spec = Spec {
     name: "Super Mario 64",
     tab: "Mario",
-    accent: (210, 50, 40),
+    color: "coral",
     kind: Some(crate::fmt::sm64::KIND),
     markers: &["/Info/Files in use"],
     subtitle: tx("An emulator's .eep save (512 or 2048 bytes). Per file: caps, keys, switches, secret stars, each course's six stars, 100-coin star, cannon and coin record."),
@@ -232,7 +232,7 @@ pub const SM64: Spec = Spec {
 pub const SUPER_METROID: Spec = Spec {
     name: "Super Metroid",
     tab: "Samus",
-    accent: (200, 120, 30),
+    color: "copper",
     kind: Some(crate::fmt::supermetroid::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .srm / .sav save. Per Samus slot: energy and reserve tanks, missiles, super missiles, power bombs, play time and which beams, suits and boots she has and has equipped."),
@@ -401,7 +401,7 @@ pub const SUPER_METROID: Spec = Spec {
 pub const LTTP: Spec = Spec {
     name: "The Legend of Zelda: A Link to the Past",
     tab: "Link",
-    accent: (60, 150, 70),
+    color: "leaf",
     kind: Some(crate::fmt::zelda_lttp::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .srm / .sav save. Per slot: hearts, magic, rupees, bombs and arrows with their upgrades, the sword, shield, tunic and every item, and the four bottles."),
@@ -549,7 +549,7 @@ pub const LTTP: Spec = Spec {
 pub const FF6_SNES: Spec = Spec {
     name: "Final Fantasy VI (SNES)",
     tab: "Party",
-    accent: (70, 110, 200),
+    color: "blue",
     kind: Some(crate::fmt::ff6snes::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .srm / .sav save. Per slot: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities."),
@@ -674,7 +674,7 @@ pub const FF6_SNES: Spec = Spec {
 pub const CT_SNES: Spec = Spec {
     name: "Chrono Trigger (SNES)",
     tab: "Party",
-    accent: (200, 160, 60),
+    color: "brass",
     kind: Some(crate::fmt::chronotrigger::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .srm / .sav save. Per slot: gold and silver points, each character's experience, tech points, HP, MP and base stats, and their weapon, helmet, armor and accessory."),
@@ -799,7 +799,7 @@ pub const CT_SNES: Spec = Spec {
 pub const SOM_SNES: Spec = Spec {
     name: "Secret of Mana (SNES)",
     tab: "Party",
-    accent: (90, 170, 90),
+    color: "leaf",
     kind: Some(crate::fmt::secretofmana::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .srm / .sav save. Per slot: money, each hero's level, experience, HP and MP, and the level and experience of every weapon and spirit."),
@@ -856,7 +856,7 @@ pub const SOM_SNES: Spec = Spec {
 pub const MQ_SNES: Spec = Spec {
     name: "Mystic Quest (SNES)",
     tab: "Party",
-    accent: (110, 150, 200),
+    color: "blue",
     kind: Some(crate::fmt::mysticquest::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .srm / .sav save. Per slot: money, and the hero's and partner's level, experience, HP and spell charges."),
@@ -933,7 +933,7 @@ pub const MQ_SNES: Spec = Spec {
 pub const FZEROX: Spec = Spec {
     name: "F-Zero X",
     tab: "Pilot",
-    accent: (60, 110, 220),
+    color: "blue",
     kind: Some(crate::fmt::fzerox::KIND),
     markers: &["/Options/Everything unlocked"],
     subtitle: tx("An emulator's .sra or .srm save. The everything-unlocked switch, the options, the Grand Prix progress of each cup, the cups won with every machine in each class, and the Time Attack and Death Race records."),
@@ -1010,7 +1010,7 @@ pub const FZEROX: Spec = Spec {
 pub const GOEMON1: Spec = Spec {
     name: "Mystical Ninja Starring Goemon",
     tab: "Goemon",
-    accent: (70, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::goemon::KIND1),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's Controller Pak (.mpk or .srm). Per slot: ryo, play time, food, armour, fortune doll pieces, fish, keys, each character's weapon and items, key items, and the castle maps."),
@@ -1081,7 +1081,7 @@ pub const GOEMON1: Spec = Spec {
 pub const GOEMON2: Spec = Spec {
     name: "Goemon's Great Adventure",
     tab: "Goemon",
-    accent: (200, 90, 60),
+    color: "coral",
     kind: Some(crate::fmt::goemon::KIND2),
     markers: &["/Options/Sound"],
     subtitle: tx("An emulator's Controller Pak (.mpk or .srm) or Japanese .sra save. Per slot: location, ryo, armour, weapon level, item, the money given to Kenzo and Kensuke, and the Chain Pipe and Underwater Device. Plus the options."),
@@ -1117,7 +1117,7 @@ pub const GOEMON2: Spec = Spec {
 pub const GEX64: Spec = Spec {
     name: "Gex 64: Enter the Gecko",
     tab: "Gecko",
-    accent: (90, 170, 70),
+    color: "leaf",
     kind: Some(crate::fmt::gex64::KIND),
     markers: &["/Info/Saves on the pak"],
     subtitle: tx("An emulator's Controller Pak (.mpk or .srm). Per save: lives and every red, silver and gold remote; each changed save gets a new game password."),
@@ -1156,7 +1156,7 @@ pub const GEX64: Spec = Spec {
 pub const ORACLE_AGES: Spec = Spec {
     name: "Oracle of Ages (Game Boy Color)",
     tab: "Slots",
-    accent: (80, 140, 220),
+    color: "blue",
     kind: Some(crate::fmt::oracle::KIND_AGES),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .sav save. Per slot: health, heart pieces, rupees, deaths, sword and shield levels, bombs, bombchus and every kind of seed."),
@@ -1238,7 +1238,7 @@ pub const ORACLE_AGES: Spec = Spec {
 pub const ORACLE_SEASONS: Spec = Spec {
     name: "Oracle of Seasons (Game Boy Color)",
     tab: "Slots",
-    accent: (220, 120, 60),
+    color: "copper",
     kind: Some(crate::fmt::oracle::KIND_SEASONS),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .sav save. Per slot: health, heart pieces, rupees, deaths, sword and shield levels, bombs, bombchus and every kind of seed."),
@@ -1323,7 +1323,7 @@ pub const ORACLE_SEASONS: Spec = Spec {
 pub const LTTP_GBA: Spec = Spec {
     name: "The Legend of Zelda: A Link to the Past & Four Swords",
     tab: "Link",
-    accent: (60, 150, 70),
+    color: "leaf",
     kind: Some(crate::fmt::lttp_gba::KIND),
     markers: &["/Slot 1/Rupees"],
     subtitle: tx("An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items."),
@@ -1374,7 +1374,7 @@ pub const LTTP_GBA: Spec = Spec {
 pub const MINISH_CAP: Spec = Spec {
     name: "The Legend of Zelda: The Minish Cap",
     tab: "Slots",
-    accent: (70, 160, 110),
+    color: "jade",
     kind: Some(crate::fmt::minishcap::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options."),
@@ -1639,7 +1639,7 @@ pub const MINISH_CAP: Spec = Spec {
 pub const TWILIGHT_PRINCESS: Spec = Spec {
     name: "The Legend of Zelda: Twilight Princess",
     tab: "Slots",
-    accent: (60, 150, 120),
+    color: "jade",
     kind: Some(crate::fmt::twilight::KIND),
     markers: &["/Info/Slots in use"],
     subtitle: tx("A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light."),
@@ -1856,7 +1856,7 @@ pub const TWILIGHT_PRINCESS: Spec = Spec {
 pub const MELEE: Spec = Spec {
     name: "Super Smash Bros. Melee",
     tab: "Player",
-    accent: (220, 70, 60),
+    color: "coral",
     kind: Some(crate::fmt::melee::KIND),
     markers: &["/General/Coins (stored as tenths: 10 per coin)"],
     subtitle: tx("A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited."),

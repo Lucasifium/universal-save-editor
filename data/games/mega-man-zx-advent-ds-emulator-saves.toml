@@ -1,6 +1,6 @@
 name = "Mega Man ZX Advent (DS, emulator saves)"
 tab = "Status"
-accent = [60, 120, 210]
+color = "blue"
 kind = "Mega Man ZX Advent save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Nintendo DS save from an emulator or a cartridge."

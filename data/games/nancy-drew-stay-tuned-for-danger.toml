@@ -1,6 +1,6 @@
 name = "Nancy Drew: Stay Tuned for Danger"
 tab = "Puzzles"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Stay Tuned For Danger"]
 subtitle = '''save\NANSTD0.SAV and up in the game's folder. Which puzzles are solved, with the play time shown.'''

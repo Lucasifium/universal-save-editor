@@ -1,6 +1,6 @@
 name = "Eye of the Beholder"
 tab = "Party"
-accent = [110, 110, 70]
+color = "brass"
 kind = "Eye of the Beholder save"
 markers = ["/Characters", "/Party/Dungeon level"]
 subtitle = '''EOBDATA.SAV from the game's folder. Hit points, food, level, experience and attributes of your party.'''

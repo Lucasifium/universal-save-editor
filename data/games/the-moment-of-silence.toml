@@ -1,6 +1,6 @@
 name = "The Moment of Silence"
 tab = "Story"
-accent = [80, 120, 150]
+color = "blue"
 kind = "The Moment of Silence save"
 markers = ["/Entries"]
 subtitle = '''The state of the story under the names the game itself uses.'''

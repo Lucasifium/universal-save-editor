@@ -1,6 +1,6 @@
 name = "Tomodachi Life: Living the Dream (Switch)"
 tab = "Island"
-accent = [240, 160, 60]
+color = "copper"
 kind = "Tomodachi Life: Living the Dream save"
 markers = ["/Info/File"]
 subtitle = "Player.sav has the money, food and treasures, Mii.sav the residents."

@@ -1,6 +1,6 @@
 name = "Dragon Quest XI (3DS, decrypted saves)"
 tab = "Party"
-accent = [70, 110, 180]
+color = "blue"
 kind = "Dragon Quest XI (3DS) save"
 markers = ["/General/Gold", "/Characters"]
 subtitle = "A decrypted save file (Data0, Data1 or Data2)."

@@ -1,6 +1,6 @@
 name = "Grand Prix Manager"
 tab = "Team"
-accent = [180, 40, 40]
+color = "coral"
 kind = "Grand Prix Manager save"
 markers = ["/General/Money"]
 subtitle = "You can change the money."

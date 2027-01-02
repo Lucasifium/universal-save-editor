@@ -1,6 +1,6 @@
 name = "Tetris Effect"
 tab = "Player"
-accent = [60, 110, 200]
+color = "blue"
 kind = "Unreal Engine save (TPSaveGame_C)"
 markers = ["/GameRecord/PlayerLevelPoints_59_998293CF4E49B315AA9FDAB1E403B59C"]
 subtitle = "The GAME.sav file from the SaveGames folder. Your player level and its points."

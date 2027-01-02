@@ -1,6 +1,6 @@
 name = "Summon Night: Swordcraft Story 2 (GBA, emulator saves)"
 tab = "Party"
-accent = [60, 120, 170]
+color = "blue"
 kind = "Summon Night: Swordcraft Story 2 save"
 markers = ["/Info/Slots in use"]
 subtitle = "A Game Boy Advance save from an emulator or a cartridge."

@@ -1,6 +1,6 @@
 name = "Sega Superstars Tennis (PlayStation 2)"
 tab = "High scores"
-accent = [40, 110, 200]
+color = "blue"
 kind = "Sega Superstars Tennis save"
 markers = ["/High scores 1"]
 subtitle = "The memory card file of an emulator, or one save taken from it."

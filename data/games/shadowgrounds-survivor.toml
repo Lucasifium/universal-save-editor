@@ -1,6 +1,6 @@
 name = "Shadowgrounds: Survivor"
 tab = "Survivors"
-accent = [120, 60, 50]
+color = "coral"
 kind = "Shadowgrounds: Survivor save"
 markers = ["/Marine/Weapon parts"]
 subtitle = '''A .dhs file from the Save folder of your profile. Weapons, ammo, medikits and parts for all three survivors.'''

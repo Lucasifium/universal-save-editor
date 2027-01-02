@@ -1,6 +1,6 @@
 name = "Kingdom Rush 6: Genesis TD"
 tab = "Kingdom"
-accent = [200, 150, 50]
+color = "brass"
 kind = "Lua table"
 markers = ["/gems", "/upgrades_trees/hero_gerald", "/powers/selected", "/items/status/hearts"]
 subtitle = '''slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience.'''

@@ -1,6 +1,6 @@
 name = "Dynasty Warriors 8: Xtreme Legends Complete Edition"
 tab = "Officers"
-accent = [200, 90, 50]
+color = "coral"
 kind = "Dynasty Warriors 8: Xtreme Legends save"
 markers = ["/Resources/Gold"]
 subtitle = '''save.dat in Documents\TecmoKoei\Dynasty Warriors 8\Savedata.'''

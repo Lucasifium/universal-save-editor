@@ -1,6 +1,6 @@
 name = "Fenimore Fillmore: 3 Skulls of the Toltecs"
 tab = "Inventory"
-accent = [170, 120, 60]
+color = "copper"
 kind = "3 Skulls of the Toltecs save"
 markers = ["/Inventory/Dynamite"]
 subtitle = 'Save<NNNN>Auto.sg1. Every item Fenimore can carry.'

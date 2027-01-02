@@ -1,6 +1,6 @@
 name = "Dead to Rights (PlayStation 2 and GameCube)"
 tab = "Movies"
-accent = [130, 60, 40]
+color = "coral"
 kind = "Dead to Rights save"
 markers = ["/Chapters/Slot 1", "/Minigames/Slot 1"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames."

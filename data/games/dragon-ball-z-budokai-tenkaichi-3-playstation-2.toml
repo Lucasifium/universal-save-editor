@@ -1,6 +1,6 @@
 name = "Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2)"
 tab = "Progress"
-accent = [230, 140, 30]
+color = "copper"
 kind = "Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) save"
 markers = ["/Zeni"]
 subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them."

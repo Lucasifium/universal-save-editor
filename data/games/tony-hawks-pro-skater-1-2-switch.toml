@@ -1,6 +1,6 @@
 name = "Tony Hawk's Pro Skater 1 + 2 (Switch)"
 tab = "Skaters"
-accent = [220, 60, 60]
+color = "coral"
 kind = "Unreal Engine save (AlcatrazSaveGame)"
 markers = ["/GameVariableSaveData/SaveAccountScope/GameVariables.AccountScope.PlayerProfile.SkateBucks"]
 subtitle = '''AlcatrazSaveSlot from the game's save data. Skate shop money, career experience and every skater's stat points.'''

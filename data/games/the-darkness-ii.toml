@@ -1,6 +1,6 @@
 name = "The Darkness II"
 tab = "Jackie"
-accent = [150, 45, 60]
+color = "rose"
 kind = "The Darkness II save"
 markers = ["/Jackie/Essence to spend"]
 subtitle = '''CONTINUE.SAV from %APPDATA%\DarknessII\<Steam id>. The essence you can spend at a talent shrine.'''

@@ -1,6 +1,6 @@
 name = "Tomb Raider: Unfinished Business"
 tab = "Lara"
-accent = [160, 130, 60]
+color = "brass"
 kind = "Tomb Raider: Unfinished Business save"
 markers = ["/Lara/Small medipacks"]
 subtitle = '''A savegame file from the game folder. Medipacks, weapons and ammo.'''

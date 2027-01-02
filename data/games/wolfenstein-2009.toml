@@ -1,6 +1,5 @@
 name = "Wolfenstein (2009)"
 tab = "Player"
-accent = [120, 140, 150]
 kind = "Wolfenstein (2009) save"
 markers = ["/Player/Gold"]
 subtitle = '''FULL<NN>.SAV from savegames. Gold and ammunition.'''

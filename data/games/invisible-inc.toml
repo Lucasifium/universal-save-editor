@@ -1,6 +1,6 @@
 name = "Invisible, Inc."
 tab = "Agency"
-accent = [235, 120, 40]
+color = "copper"
 kind = "MOAI Lua save"
 markers = ["/xp", "/num_games", "/saveSlots"]
 subtitle = '''savegame.lua, the profile of Invisible, Inc. (plain Lua text from the game's serializer). Your experience and totals, and what the campaign in each save slot holds: credits, the day, the hours used, the rewinds left, its difficulty settings and each agent's skills.'''

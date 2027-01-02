@@ -1,6 +1,6 @@
 name = "Trail Out"
 tab = "Garage"
-accent = [220, 90, 40]
+color = "coral"
 kind = "Unreal Engine save (BP_Save_C)"
 markers = ["/BougthCars", "/AvaliableJunksCars", "/Money"]
 subtitle = '''Save0.sav from %LOCALAPPDATA%\TrailOut\Saved\SaveGames. Money, fans, the cars you own and your records.'''

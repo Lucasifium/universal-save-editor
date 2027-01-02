@@ -1,6 +1,6 @@
 name = "SuperTux"
 tab = "Tux"
-accent = [70, 130, 210]
+color = "blue"
 kind = "SuperTux save"
 markers = ["/Tux"]
 subtitle = '''slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved.'''

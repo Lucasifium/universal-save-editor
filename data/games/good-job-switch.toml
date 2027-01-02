@@ -1,6 +1,6 @@
 name = "Good Job! (Switch)"
 tab = "Office"
-accent = [90, 160, 220]
+color = "blue"
 markers = ["/keyToData/Paladin.Worker.Progression.CheatSaveData"]
 subtitle = '''SaveFile from the game's save data. Switches that open every floor, level and costume.'''
 

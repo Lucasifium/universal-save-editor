@@ -1,6 +1,6 @@
 name = "Agents of Mayhem"
 tab = "Agency"
-accent = [150, 60, 150]
+color = "orchid"
 kind = "Agents of Mayhem save"
 markers = ["/Agency/Cash"]
 subtitle = '''aom_save.sf_pc, one file for the whole game. Cash, intel, dark matter and tech.'''

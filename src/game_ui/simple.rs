@@ -146,7 +146,8 @@ pub struct Table {
 pub struct Spec {
     pub name: &'static str,
     pub tab: &'static str,
-    pub accent: (u8, u8, u8),
+    /// One of `theme::GAME_COLORS` (empty: picked by the name).
+    pub color: &'static str,
     /// The kind name the reader gives the save (`None`: a plain JSON save).
     pub kind: Option<&'static str>,
     /// Pointers that must all exist for the save to be this game's.
@@ -1805,7 +1806,7 @@ fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
 
 fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
-    let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
+    let accent = crate::theme::game_color(s.color, s.name);
     let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     let named: Vec<&choices::Pick> = choices::PICKS.iter().filter(|c| c.spec == s.name && cx.get(c.ptr).is_some()).collect();
     let tables: Vec<_> = s.tables.iter().enumerate().map(|(ti, t)| long_rows::kept(ui, egui::Id::new(("simple_table_data", i, ti)), || table_data(ui, cx, s, t))).collect();

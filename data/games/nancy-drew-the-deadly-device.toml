@@ -1,6 +1,6 @@
 name = "Nancy Drew: The Deadly Device"
 tab = "Puzzles"
-accent = [60, 130, 130]
+color = "teal"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=The Deadly Device"]
 subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks.'''

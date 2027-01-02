@@ -1,6 +1,6 @@
 name = "Aliens: Dark Descent"
 tab = "Base"
-accent = [70, 130, 110]
+color = "jade"
 kind = "Aliens: Dark Descent save"
 markers = ["/Marines"]
 subtitle = '''The Otago or a mission from %LOCALAPPDATA%\ASF\Saved\SaveGames. Materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health.'''

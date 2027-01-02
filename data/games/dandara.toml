@@ -1,6 +1,6 @@
 name = "Dandara: Trials of Fear Edition"
 tab = "Dandara"
-accent = [240, 150, 60]
+color = "copper"
 kind = ".NET BinaryFormatter (SaveManager+SaveState)"
 markers = ["/savedObjects/PlayerController.PlayerState/currentMoney", "/savedObjects/PlayerController.PlayerState/currentAmmo"]
 subtitle = '''Slot1.banana from AppData\LocalLow\Long Hat House\Dandara. Pleas of the Salt, health, energy and flasks.'''

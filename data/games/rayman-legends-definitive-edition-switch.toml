@@ -1,6 +1,6 @@
 name = "Rayman Legends: Definitive Edition (Switch)"
 tab = "Levels"
-accent = [70, 150, 70]
+color = "leaf"
 kind = "Rayman Legends: Definitive Edition save"
 markers = ["/Rayman/Lums"]
 subtitle = "slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown."

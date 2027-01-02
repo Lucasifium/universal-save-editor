@@ -1,6 +1,6 @@
 name = "Star Wars: TIE Fighter"
 tab = "Pilot"
-accent = [90, 110, 140]
+color = "blue"
 kind = "TIE Fighter pilot"
 markers = ["/Pilot/Rank", "/Pilot/Secret Order"]
 subtitle = '''A .TFR pilot file from the game's folder. Rank, secret order, score, battles, simulator missions and kills.'''

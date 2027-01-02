@@ -1,6 +1,6 @@
 name = "Heroes of Might and Magic: Olden Era"
 tab = "Kingdom"
-accent = [92, 140, 200]
+color = "blue"
 markers = ["/sides/array/0/res/gold/value", "/daysInGameCount", "/heroes/list"]
 subtitle = '''quicksave.saveskirmish (or another .saveskirmish) from a folder in AppData\LocalLow\Unfrozen\HeroesOldenEra\users\<Steam id>\saves\singleplayer. Every side's resources, and the movement, mana, experience and army of side 1's heroes. Side 1 is the first row of Resources. Large maps take a few seconds to open.'''
 tiles = [

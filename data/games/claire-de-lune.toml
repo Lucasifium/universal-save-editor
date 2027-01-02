@@ -1,6 +1,6 @@
 name = "Claire de Lune"
 tab = "Progress"
-accent = [90, 90, 160]
+color = "indigo"
 kind = "INI / config"
 markers = ["/Game.General.SaveGame/levelName", "/Game.General.SaveGame/chapterProgress"]
 subtitle = '''save.sg in the game's Engine folder. The chapters you have reached.'''

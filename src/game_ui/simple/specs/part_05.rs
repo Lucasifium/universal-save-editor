@@ -6,7 +6,7 @@ use crate::i18n::tx;
 pub(super) const SMASH64: Spec = Spec {
     name: "Super Smash Bros. (N64)",
     tab: "Fighters",
-    accent: (230, 80, 60),
+    color: "coral",
     kind: Some(crate::fmt::smash64::KIND),
     markers: &["/Options/Sound"],
     subtitle: "An emulator's .sra or .srm save. The unlocked fighters and stages, the 1P records of every fighter, the 2P records and the options.",
@@ -64,7 +64,7 @@ pub(super) const SMASH64: Spec = Spec {
 pub(super) const TORCHLIGHT3: Spec = Spec {
     name: "Torchlight III",
     tab: "Character",
-    accent: (214, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/playerClassRowName", "/traits", "/itemInventory/entries"],
     subtitle: tx("<id>-<n>-CharacterData.sav in %LOCALAPPDATA%\\Frontiers\\Saved\\SaveGames."),
@@ -113,7 +113,7 @@ pub(super) const TORCHLIGHT3: Spec = Spec {
 pub(super) const WRECKFEST: Spec = Spec {
     name: "Wreckfest",
     tab: "Driver",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: Some(crate::fmt::wreckfest::KIND),
     markers: &[],
     subtitle: "career.cres from Steam\\userdata\\<account>\\228380\\local\\wreckfest, Documents\\My Games\\wreckfest or the GOG profile folder: credits, experience and tournament fame. Open cars5.ccrs beside it to paint your cars.",
@@ -126,7 +126,7 @@ pub(super) const WRECKFEST: Spec = Spec {
 pub(super) const EVIL_WITHIN: Spec = Spec {
     name: "The Evil Within",
     tab: "Sebastian",
-    accent: (150, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::evil_within::KIND),
     markers: &[],
     subtitle: "inventory.zwei from Saved Games\\TangoGameworks\\The Evil Within\\base\\savegame\\<slot>: green gel, trap parts, carried items and ammo, weapon upgrade levels and stat upgrades.",
@@ -165,7 +165,7 @@ pub(super) const EVIL_WITHIN: Spec = Spec {
 pub(super) const BORDERLANDS1: Spec = Spec {
     name: "Borderlands (2009) and Borderlands Game of the Year Enhanced",
     tab: "Vault Hunter",
-    accent: (230, 180, 40),
+    color: "brass",
     kind: Some(crate::fmt::borderlands1::KIND),
     markers: &[],
     subtitle: "Save0001.sav and the others from Documents\\My Games\\Borderlands\\SaveData (the Enhanced edition keeps them under Borderlands GOTY Enhanced\\WillowGame\\SaveData): level, experience, skill points, money, skill levels and ammunition. Every weapon, shield, grenade mod and class mod is listed with its item level.",
@@ -186,7 +186,7 @@ pub(super) const BORDERLANDS1: Spec = Spec {
 pub(super) const BL4: Spec = Spec {
     name: "Borderlands 4",
     tab: "Character",
-    accent: (240, 190, 60),
+    color: "brass",
     kind: Some("Borderlands 4 save"),
     markers: &["/state/char_guid", "/state/currencies"],
     subtitle: "A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.",
@@ -228,7 +228,7 @@ pub(super) const BL4: Spec = Spec {
 pub(super) const WUKONG: Spec = Spec {
     name: "Black Myth: Wukong",
     tab: "Destined One",
-    accent: (210, 160, 80),
+    color: "brass",
     kind: Some("Black Myth: Wukong save"),
     markers: &["/Will", "/Sparks", "/Experience (total)"],
     subtitle: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet. Keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
@@ -275,7 +275,7 @@ pub(super) const BOTW_MATERIAL_IDS: &[&str] = &["Item_Fruit_A", "Item_Fruit_B", 
 pub(super) const BOTW: Spec = Spec {
     name: "The Legend of Zelda: Breath of the Wild",
     tab: "Zelda",
-    accent: (214, 178, 70),
+    color: "brass",
     kind: Some(crate::fmt::botw::KIND),
     markers: &["/Player/Rupees"],
     subtitle: tx("game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, weapons, bows, shields, armour, horses, and the amounts of materials, food and arrows."),
@@ -756,7 +756,7 @@ pub(super) const BOTW: Spec = Spec {
 pub(super) const PAYDAY2: Spec = Spec {
     name: "PAYDAY 2",
     tab: "Crew",
-    accent: (200, 40, 40),
+    color: "coral",
     kind: None,
     markers: &["/MoneyManager/offshore", "/ExperienceManager/level"],
     subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and unspent perk points (the perk point total moves with them, as the game checks it). Skill points are not here: the game counts them again from the level and the skills bought.",
@@ -787,7 +787,7 @@ pub(super) const PAYDAY2: Spec = Spec {
 pub(super) const FS_FARM: Spec = Spec {
     name: "Farming Simulator 19, 22 and 25",
     tab: "Farm",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/farms/farm/@money", "/farms/farm/@loan"],
     subtitle: "farms.xml from a savegame folder (savegame1 …) of Documents\\My Games\\FarmingSimulator2019, 2022 or 2025. The farm's money and loan.",
@@ -800,7 +800,7 @@ pub(super) const FS_FARM: Spec = Spec {
 pub(super) const FS_CAREER: Spec = Spec {
     name: "Farming Simulator 19, 22 and 25: savegame",
     tab: "Savegame",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/careerSavegame/settings/mapId", "/careerSavegame/statistics/playTime"],
     subtitle: "careerSavegame.xml from a savegame folder: difficulty, game rules and play time. The farm's money is in farms.xml.",
@@ -824,7 +824,7 @@ pub(super) const FS_CAREER: Spec = Spec {
 pub(super) const FS17: Spec = Spec {
     name: "Farming Simulator 17",
     tab: "Farm",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/careerSavegame/statistics/money", "/careerSavegame/statistics/loan"],
     subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2017\\savegame1 …: money, loan, difficulty and game rules.",
@@ -850,7 +850,7 @@ pub(super) const FS17: Spec = Spec {
 pub(super) const FS15: Spec = Spec {
     name: "Farming Simulator 15",
     tab: "Farm",
-    accent: (110, 160, 60),
+    color: "leaf",
     kind: Some("XML"),
     markers: &["/careerSavegame/@money", "/careerSavegame/@loan", "/careerSavegame/@isPlantWitheringEnabled"],
     subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2015\\savegame1 …: money, loan, difficulty and the farm's totals.",
@@ -918,7 +918,7 @@ const GAS_ITEMS: &[(&str, &str)] = &[
 pub(super) const GAS_STATION_SIM: Spec = Spec {
     name: "Gas Station Simulator",
     tab: "Station",
-    accent: (230, 160, 40),
+    color: "brass",
     kind: Some("Unreal Engine save (GSSSaveGame)"),
     markers: &["/PlayerSave/TotalMoney", "/GameStateSave/PopularityLevel"],
     subtitle: "GameSave_N.sav or AutoSaveN.sav from %LOCALAPPDATA%\\GSS2\\Saved\\SaveGames. Money, popularity, fuel, stock, decorations and the station's level.",
@@ -951,7 +951,7 @@ pub(super) const GAS_STATION_SIM: Spec = Spec {
 pub(super) const THIEF_SIM: Spec = Spec {
     name: "Thief Simulator",
     tab: "Thief",
-    accent: (90, 150, 200),
+    color: "blue",
     kind: None,
     markers: &["/cash", "/skillPoints", "/experience"],
     subtitle: "playerdata_… from Noble Muffins\\Thief Simulator\\Profile_N in AppData\\LocalLow. Cash, level, experience and skill points.",
@@ -978,7 +978,7 @@ pub(super) const THIEF_SIM: Spec = Spec {
 pub(super) const HOUSE_FLIPPER: Spec = Spec {
     name: "House Flipper",
     tab: "Flipper",
-    accent: (240, 140, 50),
+    color: "copper",
     kind: None,
     markers: &["/moneyProgress/Money", "/skills"],
     subtitle: "PlayerProgress.dat from Empyrean\\House Flipper Game\\Profiles\\Profile N in AppData\\LocalLow. Money, perks and the statistics.",
@@ -1003,7 +1003,7 @@ pub(super) const HOUSE_FLIPPER: Spec = Spec {
 pub(super) const TAVERN_MASTER: Spec = Spec {
     name: "Tavern Master",
     tab: "Tavern",
-    accent: (210, 140, 60),
+    color: "copper",
     kind: None,
     markers: &["/TavernModelBase/money", "/StaffModelBase"],
     subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. The winter and beach taverns keep their own name, gold, staff and guards.",
@@ -1028,7 +1028,7 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
 pub(super) const SOPHIE: Spec = Spec {
     name: "Atelier Sophie: The Alchemist of the Mysterious Book",
     tab: "Resources",
-    accent: (200, 120, 150),
+    color: "rose",
     kind: Some(crate::fmt::gust::SOPHIE),
     markers: &["/Resources/Cole"],
     subtitle: tx("GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone."),
@@ -1041,7 +1041,7 @@ pub(super) const SOPHIE: Spec = Spec {
 pub(super) const FIRIS: Spec = Spec {
     name: "Atelier Firis: The Alchemist and the Mysterious Journey",
     tab: "Resources",
-    accent: (90, 150, 200),
+    color: "blue",
     kind: Some(crate::fmt::gust::FIRIS),
     markers: &["/Resources/Cole"],
     subtitle: tx("GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 release). Cole; item qualities and recipes are left alone."),
@@ -1056,7 +1056,7 @@ pub(super) const FIRIS: Spec = Spec {
 pub(super) const DREDGE: Spec = Spec {
     name: "DREDGE",
     tab: "Angler",
-    accent: (200, 120, 60),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/decimalVariables/funds", "/intVariables/hull-tier"],
     subtitle: "dredge-save0.bin (and 1, 2) from AppData\\LocalLow\\Black Salt Games\\DREDGE (.NET BinaryFormatter, read and written in place). Funds, hull tier, sanity and catch counts.",
@@ -1083,7 +1083,7 @@ pub(super) const DREDGE: Spec = Spec {
 pub(super) const PC_BUILDING_SIM: Spec = Spec {
     name: "PC Building Simulator",
     tab: "Builder",
-    accent: (60, 150, 220),
+    color: "blue",
     kind: Some(".NET BinaryFormatter stream"),
     markers: &["/0/m_cash", "/0/m_kudos"],
     subtitle: "A save from Documents\\PCBS (save1.binary … or auto.binary). Cash, kudos, rent, the utility bill and the state of your parts.",
@@ -1098,7 +1098,7 @@ pub(super) const PC_BUILDING_SIM: Spec = Spec {
 pub(super) const OUTWARD: Spec = Spec {
     name: "Outward",
     tab: "Adventurer",
-    accent: (150, 130, 90),
+    color: "brass",
     kind: Some("XML"),
     markers: &["/Character/PSave/Money", "/Character/PSave/Stamina"],
     subtitle: "CharN.charc from AppData\\LocalLow\\Nine Dots Studio\\Outward\\Saves\\<id>\\<save> (gzip-compressed XML, unpacked and packed again). Silver, vitals and needs.",
@@ -1134,7 +1134,7 @@ pub(super) const OUTWARD: Spec = Spec {
 pub(super) const SUPRALAND: Spec = Spec {
     name: "Supraland",
     tab: "Hero",
-    accent: (230, 150, 60),
+    color: "copper",
     kind: Some("Unreal Engine save (Saving_C)"),
     markers: &["/PlayerCoins", "/PlayerMaxCoins"],
     subtitle: "A save .sav from %LOCALAPPDATA%\\Supraland\\Saved\\SaveGames (Unreal GVAS). Coins, the coin limit, sword damage and counters.",
@@ -1158,7 +1158,7 @@ pub(super) const SUPRALAND: Spec = Spec {
 pub(super) const ROGUE_LEGACY_2: Spec = Spec {
     name: "Rogue Legacy 2",
     tab: "Heir",
-    accent: (200, 90, 110),
+    color: "rose",
     kind: Some(".NET BinaryFormatter (PlayerSaveData)"),
     markers: &["/GoldCollected", "/RuneOreCollected"],
     subtitle: "Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves (.NET BinaryFormatter, changed in place). Gold, ore and aether, the current heir and the house rules.",
@@ -1202,7 +1202,7 @@ pub(super) const ROGUE_LEGACY_2: Spec = Spec {
 pub(super) const WARM_SNOW: Spec = Spec {
     name: "Warm Snow",
     tab: "Swordsman",
-    accent: (200, 60, 70),
+    color: "rose",
     kind: Some(".NET BinaryFormatter (PlayerSave)"),
     markers: &["/MementoSouls", "/LifeLevel"],
     subtitle: "save_0 (1, 2) from AppData\\LocalLow\\Gamesyo\\Warm Snow\\save (.NET BinaryFormatter, read and written in place). Souls, upgrade levels, health and difficulty.",
@@ -1232,7 +1232,7 @@ pub(super) const WARM_SNOW: Spec = Spec {
 pub(super) const READY_OR_NOT: Spec = Spec {
     name: "Ready or Not",
     tab: "Operations",
-    accent: (70, 110, 160),
+    color: "blue",
     kind: Some("Unreal Engine save (ReadyOrNotMultiplayerProfile)"),
     markers: &["/LevelStats"],
     subtitle: "LevelStats.sav from %LOCALAPPDATA%\\ReadyOrNot\\Saved\\SaveGames. The best rating, best time and number of completions of every mission and mode.",
@@ -1247,7 +1247,7 @@ pub(super) const READY_OR_NOT: Spec = Spec {
 pub(super) const SUNSHINE: Spec = Spec {
     name: "Super Mario Sunshine",
     tab: "Mario",
-    accent: (240, 200, 40),
+    color: "brass",
     kind: Some(crate::fmt::sunshine::KIND),
     markers: &["/Mario 1/General/Lives"],
     subtitle: "An emulator's or Dolphin's .gci save. Per Mario file: lives, which nozzles and Yoshi are unlocked, and for every area the shine sprites, blue coins, events and scores. The shine sprite total is kept in step.",

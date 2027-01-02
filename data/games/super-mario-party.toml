@@ -1,6 +1,6 @@
 name = "Super Mario Party (Switch)"
 tab = "Party"
-accent = [220, 90, 60]
+color = "coral"
 kind = "Super Mario Party save"
 markers = []
 subtitle = "buffer_save.dat from the game's save folder. The Party Points you spend in the shop."

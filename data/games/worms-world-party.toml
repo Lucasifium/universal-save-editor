@@ -1,6 +1,6 @@
 name = "Worms World Party"
 tab = "Teams"
-accent = [190, 70, 60]
+color = "coral"
 kind = "Worms World Party teams"
 markers = ["/Teams/01/Deathmatch kills"]
 subtitle = "You can change every team's results and special weapon."
