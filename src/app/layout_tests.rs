@@ -480,6 +480,64 @@ fn ctrl_page_keys_step_through_the_section_tabs() {
     assert_eq!((app.tab == Tab::Game, app.game_section.as_str()), (true, titles[0].as_str()));
 }
 
+/// The galleys on the window whose text is `text`, with their places.
+fn galleys(out: &egui::FullOutput, text: &str) -> Vec<(egui::Pos2, std::sync::Arc<egui::Galley>)> {
+    fn walk(s: &egui::Shape, text: &str, out: &mut Vec<(egui::Pos2, std::sync::Arc<egui::Galley>)>) {
+        match s {
+            egui::Shape::Vec(v) => v.iter().for_each(|s| walk(s, text, out)),
+            egui::Shape::Text(t) if t.galley.text() == text => out.push((t.pos, t.galley.clone())),
+            _ => {}
+        }
+    }
+    let mut found = vec![];
+    out.shapes.iter().for_each(|s| walk(&s.shape, text, &mut found));
+    found
+}
+
+#[test]
+fn a_message_is_shown_whole_in_a_small_window() {
+    crate::i18n::set(Some("en"));
+    let path = knight_save("long_message");
+    for w in [380.0, 420.0, 590.0, 820.0, 920.0, 1150.0, 1300.0] {
+        let ctx = egui::Context::default();
+        theme::install_fonts(&ctx);
+        theme::apply(&ctx, theme::Look::Dark);
+        let mut app = App::with(&ctx, Settings::default());
+        app.load(&path);
+        run_frames(&mut app, &ctx, w, 900.0, 4);
+        for text in ["Saved and verified (922 bytes).", "Saved and verified (922 bytes). If Steam Cloud asks which save to keep, choose the local one. Quit the game first, because it rewrites this file when it quits."] {
+            app.ok(text);
+            let out = run_frames(&mut app, &ctx, w, 900.0, 4);
+            let found = galleys(&out, text);
+            assert_eq!(found.len(), 1, "{text} at {w}");
+            let (at, g) = &found[0];
+            assert!(!g.elided && at.x + g.size().x <= w && at.y + g.size().y <= 900.0, "{text} at {w}: {at:?} {:?}, cut short: {}", g.size(), g.elided);
+        }
+    }
+}
+
+/// The badge that says names were found has no line of its own.
+#[test]
+fn good_news_about_the_file_takes_no_line_of_its_own() {
+    crate::i18n::set(Some("en"));
+    let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("samples/rpgmv_game/www/save/file1.rpgsave");
+    let mut beside = 0;
+    for w in [420.0, 590.0, 820.0, 1150.0, 1500.0] {
+        let ctx = egui::Context::default();
+        theme::install_fonts(&ctx);
+        theme::apply(&ctx, theme::Look::Dark);
+        let mut app = App::with(&ctx, Settings::default());
+        app.load(&path);
+        let out = run_frames(&mut app, &ctx, w, 900.0, 4);
+        for (at, _) in galleys(&out, "Names from game data") {
+            beside += 1;
+            let name = galleys(&out, "file1.rpgsave").iter().map(|n| n.0.y).fold(f32::INFINITY, f32::min);
+            assert!((at.y - name).abs() < 12.0, "at {w} the badge is at {at:?}, the file's name at {name}");
+        }
+    }
+    assert!(beside > 0, "a wide window shows the badge");
+}
+
 fn texts_of(s: &egui::Shape, out: &mut Vec<String>) {
     match s {
         egui::Shape::Vec(v) => v.iter().for_each(|s| texts_of(s, out)),
