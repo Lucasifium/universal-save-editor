@@ -2097,9 +2097,8 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     let time_shown = tiles_have_time || facts.iter().any(|(c, _, _)| *c == time_caption);
     let save = words.fact(time_shown);
     // In a line of their own the facts wrap, so nothing is cut there.
-    let own = save.as_ref().map(|(c, v)| crate::i18n::labelled(c, v));
-    let file_facts = facts.iter().map(|(c, v, _)| crate::i18n::labelled(c, v)).collect::<Vec<_>>().join("  \u{00B7}  ");
-    let in_line = own.iter().chain(Some(&file_facts).filter(|f| !f.is_empty())).cloned().collect::<Vec<_>>().join("  \u{00B7}  ");
+    let in_line: Vec<String> = save.iter().map(|(c, v)| (c, v)).chain(facts.iter().map(|(c, v, _)| (c, v))).map(|(c, v)| crate::i18n::labelled(c, v)).collect();
+    let in_line = in_line.join("  \u{00B7}  ");
     facts.splice(0..0, save.as_ref().map(header::beside));
     // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one or a
     // full sentence describes the screen, easier to read in the normal text colour.
@@ -2116,8 +2115,14 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         let side = !phone && !facts.is_empty() && facts_w < ui.available_width() * 0.5;
         let left_w = if side { ui.available_width() - facts_w } else { ui.available_width() };
         let top_right = ui.max_rect().right_top().max(ui.cursor().left_top());
-        // On a touch phone what is known of the file folds away with its place: the values are near.
-        let in_fold = crate::touch::phone(ui) && header::has_place(ui, title);
+        let about_file = |ui: &mut Ui| {
+            header::place_line(ui, title);
+            if !side && !in_line.is_empty() {
+                ui.label(crate::theme::caption(in_line.as_str()).color(caption_color(ui)));
+            }
+        };
+        // On a touch phone what is known of the file goes under the tiles, so that these are near.
+        let last = crate::touch::phone(ui);
         ui.vertical(|ui| {
             ui.set_max_width(left_w);
             let r = ui.label(crate::theme::title(title).color(ui.visuals().strong_text_color()));
@@ -2126,10 +2131,8 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
                 let color = if long_subtitle { ui.visuals().text_color() } else { theme::fg(ui, accent) };
                 ui.label(RichText::new(subtitle).size(crate::theme::size::BODY).color(color));
             }
-            header::place_line(ui, title, if in_fold { &file_facts } else { "" });
-            let line = if in_fold { own.unwrap_or_default() } else { in_line };
-            if !side && !line.is_empty() {
-                ui.label(crate::theme::caption(line).color(caption_color(ui)));
+            if !last {
+                about_file(ui);
             }
         });
         if side {
@@ -2187,6 +2190,9 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         if drawn != before {
             ui.ctx().data_mut(|d| d.insert_temp(key, drawn));
             ui.ctx().request_repaint();
+        }
+        if last {
+            about_file(ui);
         }
     });
     let r = resp.response.rect;

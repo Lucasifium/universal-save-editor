@@ -80,26 +80,12 @@ pub(super) fn beside((caption, value): &(String, String)) -> (String, String, St
     (c, v, tip)
 }
 
-/// The place of the save, if the screen or the list of games has one.
-fn place(ui: &Ui, title: &str) -> Option<String> {
+/// "Where is this file?", folded: opens to the place of the save.
+pub(super) fn place_line(ui: &mut Ui, title: &str) {
     let (own, folder) = ui.ctx().data(|d| (d.get_temp::<&'static str>(egui::Id::new(PLACE)), d.get_temp::<Option<&'static str>>(egui::Id::new(BY_FOLDER)).flatten()));
-    own.map(str::to_string).or_else(|| listed(folder, title))
-}
-
-pub(super) fn has_place(ui: &Ui, title: &str) -> bool {
-    place(ui, title).is_some()
-}
-
-/// "Where is this file?", folded: opens to the place of the save, and the `facts` under it.
-pub(super) fn place_line(ui: &mut Ui, title: &str, facts: &str) {
-    let Some(place) = place(ui, title) else { return };
+    let Some(place) = own.map(str::to_string).or_else(|| listed(folder, title)) else { return };
     let head = crate::theme::caption(tr("Where is this file?")).color(super::caption_color(ui));
-    egui::CollapsingHeader::new(head).id_salt("header_place").show(ui, |ui| {
-        ui.label(place); // i18n-ok: already translated
-        if !facts.is_empty() {
-            ui.label(crate::theme::caption(facts).color(super::caption_color(ui)));
-        }
-    });
+    egui::CollapsingHeader::new(head).id_salt("header_place").show(ui, |ui| ui.label(place)); // i18n-ok: already translated
 }
 
 /// Titles the list of games has more than one entry for, or has under a longer name.

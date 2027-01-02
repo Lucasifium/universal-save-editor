@@ -33,7 +33,7 @@ fn banner(ui: &mut Ui, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
             if !words.line.is_empty() {
                 ui.label(RichText::new(&words.line).color(ui.visuals().strong_text_color()));
             }
-            super::header::place_line(ui, &words.title, "");
+            super::header::place_line(ui, &words.title);
             if let Some((caption, value)) = words.fact(false) {
                 ui.label(RichText::new(crate::i18n::labelled(&caption, &value)).size(crate::theme::size::CAPTION).color(ui.visuals().strong_text_color()));
             }

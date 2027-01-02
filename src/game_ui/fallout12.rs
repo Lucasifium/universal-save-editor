@@ -57,7 +57,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
     let words = super::header::words(ui, &name, &sub.join("  \u{00B7}  "));
     ui.label(RichText::new(words.title.to_uppercase()).monospace().size(crate::theme::size::TITLE).strong());
     ui.label(RichText::new(&words.line).monospace());
-    super::header::place_line(ui, &words.title, "");
+    super::header::place_line(ui, &words.title);
     if let Some((caption, value)) = words.fact(false) {
         ui.label(RichText::new(crate::i18n::labelled(&caption, &value)).monospace().size(crate::theme::size::CAPTION));
     }
