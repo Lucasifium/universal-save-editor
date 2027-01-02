@@ -1,11 +1,5 @@
 # Changelog
 
-## Unreleased
-
-- The top of a game's editor now uses one of 12 clear colours, as a thin line and the title. Before, there were over a thousand, and the browns and olives looked muddy.
-- Choose the colours of the editor. Eight ready-made looks are on the start page, some of them quieter than the navy one, and "Make your own" sets a colour for each corner of the windows, the buttons and the titles. Text stays readable whatever you pick.
-- Titles can have one colour for every game instead of a different one for each. The switch is in the Colours window, in the View menu.
-
 ## 1.3.0
 
 > Same icons on every system, a toolbar that fits small windows, a High contrast theme, touch-friendly sizes for Android, and clearer messages and backups
@@ -40,6 +34,9 @@
 - Fixed: the Tab key could not get past the Save button while there was nothing to save.
 - Fixed: in a small window some tables and long lists were cut off at the right edge, with a scroll bar over their last row. They now fit.
 - The dimmed Save, Undo and Redo buttons and the small line at the bottom are easier to read.
+- The top of a game's editor now uses one of 12 clear colours, as a thin line and the title. Before, there were over a thousand, and the browns and olives looked muddy.
+- Choose the colours of the editor. Eight ready-made looks are on the start page, some of them quieter than the navy one, and "Make your own" sets a colour for each corner of the windows, the buttons and the titles. Text stays readable whatever you pick.
+- Titles can have one colour for every game instead of a different one for each. The switch is in the Colours window, in the View menu.
 
 ## 1.2.2
 
