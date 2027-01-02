@@ -2029,7 +2029,8 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 cx.label_as_is(ui, label, path);
                                 long.cell(ui);
                                 let n = cx.edits.len();
-                                ui.horizontal(|ui| crate::widgets::steps_if(data.steps, || cx.editor(ui, path, 110.0)));
+                                let below = cx.limit_below(ui, path);
+                                super::row_cell(ui, below, |ui| crate::widgets::steps_if(data.steps, || cx.editor(ui, path, 110.0)));
                                 long.cell(ui);
                                 if cx.edits.len() > n {
                                     if let Some((_, v)) = cx.edits.last().cloned() {

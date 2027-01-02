@@ -90,7 +90,7 @@ impl App {
             egui::Button::new(widgets::icon_text(ui, icon::SAVE, &label))
         };
         // As wide as "Save (999)", so the buttons after it don't move as the count changes.
-        let b = add_if(ui, self.dirty, save_btn.min_size(egui::vec2(count_width(ui, tr("Save")), 0.0)));
+        let b = widgets::button_if(ui, self.dirty, save_btn.min_size(egui::vec2(count_width(ui, tr("Save")), 0.0)));
         if widgets::named(b, egui::WidgetType::Button, &label).on_hover_text(crate::platform::keys(tr("Save changes to the file (Ctrl+S)"))).clicked() {
             self.save_clicked();
         }
@@ -132,7 +132,7 @@ impl App {
     fn undo_button(&mut self, ui: &mut egui::Ui, undo: bool, words: bool) {
         let (glyph, name, keys) = if undo { (icon::UNDO, tr("Undo"), tr("Ctrl+Z")) } else { (icon::REDO, tr("Redo"), tr("Ctrl+Y")) };
         let can = if undo { !self.undo.is_empty() } else { !self.redo.is_empty() };
-        let b = add_if(ui, can, egui::Button::new(widgets::icon_text(ui, glyph, if words { name } else { "" })));
+        let b = widgets::button_if(ui, can, egui::Button::new(widgets::icon_text(ui, glyph, if words { name } else { "" })));
         let keys = crate::platform::keys(keys);
         if widgets::named(b, egui::WidgetType::Button, name).on_hover_text(if words { keys.to_string() } else { format!("{name} ({keys})") }).clicked() {
             self.undo_redo(undo);
@@ -151,17 +151,21 @@ impl App {
         }
         ui.add_space(4.0);
         let chips = self.chips(ui.ctx());
-        let (format, warnings): (Vec<Chip>, Vec<Chip>) = chips.into_iter().partition(|c| c.does == ChipDoes::OpenAs);
+        let (format, mut warnings): (Vec<Chip>, Vec<Chip>) = chips.into_iter().partition(|c| c.does == ChipDoes::OpenAs);
         let gap = ui.spacing().item_spacing.x;
         let full = ui.available_width();
         let width = |ui: &egui::Ui, l: &[Chip]| l.iter().map(|c| Self::chip_width(ui, &c.text) + gap).sum::<f32>();
-        let (format_w, warnings_w) = (width(ui, &format), width(ui, &warnings));
+        let (format_w, mut warnings_w) = (width(ui, &format), width(ui, &warnings));
         let name = self.doc.as_ref().map(|d| file_name(&d.path));
         let name_w = name.as_ref().map_or(0.0, |n| name_width(ui, n).min(NAME_MIN) + gap);
 
         let first = if full < FOLD_W { Fold::Save } else { Fold::None };
         // Warnings that don't fit beside the name get a line of their own.
-        let own_line = self.buttons_width(ui, first) + name_w + format_w + warnings_w > full;
+        let room = full - self.buttons_width(ui, first) - name_w - format_w;
+        // Good news is not worth one: it goes in the tooltip of the file's name.
+        let good = if warnings_w > room { take_good(&mut warnings) } else { String::new() };
+        warnings_w = width(ui, &warnings);
+        let own_line = warnings_w > room;
         let rest = name_w + format_w + if own_line { 0.0 } else { warnings_w };
         let fold = Fold::ALL.into_iter().filter(|f| *f >= first).find(|f| self.buttons_width(ui, *f) + rest <= full).unwrap_or(Fold::Words);
         let buttons = self.buttons_width(ui, fold);
@@ -173,7 +177,7 @@ impl App {
             self.toolbar_buttons(ui, fold);
             if let Some(d) = &self.doc {
                 let room = full - buttons - beside - gap;
-                name_label(ui, &d.path, room);
+                name_label(ui, &d.path, room, &good);
             }
             self.draw_chips(ui, &format);
             if !own_line {
@@ -286,6 +290,9 @@ impl App {
     /// The phone's toolbar: one line with the menus, the file name, Undo and Save.
     pub(super) fn phone_toolbar(&mut self, ui: &mut egui::Ui) {
         ui.add_space(4.0);
+        // Warnings about the file (game running, signed save, names not found) go on their own line.
+        let mut warnings: Vec<Chip> = self.chips(ui.ctx()).into_iter().filter(|c| c.does != ChipDoes::OpenAs).collect();
+        let good = take_good(&mut warnings);
         ui.horizontal(|ui| {
             // Finger-sized buttons.
             ui.spacing_mut().button_padding = egui::vec2(12.0, 7.0);
@@ -306,20 +313,18 @@ impl App {
                 if self.doc.is_some() && roomy && widgets::symbol_button(ui, "\u{00D7}", tr("Close save"), &crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
                     self.close_clicked();
                 }
-                let b = add_if(ui, !self.undo.is_empty(), egui::Button::new(RichText::new(icon::UNDO).family(theme::icons_family()).size(17.0)).min_size(least));
+                let b = widgets::button_if(ui, !self.undo.is_empty(), egui::Button::new(RichText::new(icon::UNDO).family(theme::icons_family()).size(17.0)).min_size(least));
                 if widgets::named(b, egui::WidgetType::Button, tr("Undo")).on_hover_text(tr("Undo")).clicked() {
                     self.undo_redo(true);
                 }
                 ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| match &self.doc {
-                    Some(d) => name_label(ui, &d.path, ui.available_width()),
+                    Some(d) => name_label(ui, &d.path, ui.available_width(), &good),
                     None => {
                         ui.add(egui::Label::new(RichText::new(platform::DISPLAY_NAME).family(theme::semibold_family()).size(crate::theme::size::BODY)).truncate());
                     }
                 });
             });
         });
-        // Warnings about the file (game running, signed save, names not found) on their own line.
-        let warnings: Vec<Chip> = self.chips(ui.ctx()).into_iter().filter(|c| c.does != ChipDoes::OpenAs).collect();
         if !warnings.is_empty() {
             ui.horizontal_wrapped(|ui| self.draw_chips(ui, &warnings));
         }
@@ -415,6 +420,9 @@ impl App {
     }
 
     pub(super) fn status_bar(&mut self, ui: &mut egui::Ui) {
+        if self.long_status(ui) {
+            return;
+        }
         // The change count goes on the right first, so the message is cut short before it
         // rather than running underneath it.
         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
@@ -429,7 +437,7 @@ impl App {
                 ui.add_space(12.0);
             }
             // A narrower window has this only in the Help menu.
-            if self.tab == Tab::Game && self.doc.as_ref().is_some_and(|d| d.game.is_some()) && ui.ctx().screen_rect().width() >= FOLD_W {
+            if self.shows_report(ui) {
                 // Small letters need more than the weak text colour to stand out.
                 let text = theme::caption(tr(help::EDITOR_WRONG)).color(theme::dim(ui));
                 if widgets::named(ui.add(widgets::small(text).frame(false)), egui::WidgetType::Link, tr(help::EDITOR_WRONG)).on_hover_text(tr(help::EDITOR_WRONG_HINT)).clicked() {
@@ -438,12 +446,7 @@ impl App {
                 ui.add_space(12.0);
             }
             ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
-                // Done and failed differ by a mark as well as by colour .
-                let (color, glyph) = match self.status_kind {
-                    StatusKind::Info => (ui.visuals().weak_text_color(), ""),
-                    StatusKind::Ok => (theme::fg(ui, theme::OK), icon::CHECK),
-                    StatusKind::Err => (theme::fg(ui, theme::ERR), icon::WARNING),
-                };
+                let (color, glyph) = self.status_look(ui);
                 if !glyph.is_empty() {
                     ui.label(widgets::icon(glyph).color(color).size(12.0));
                 }
@@ -455,6 +458,47 @@ impl App {
                 }
             });
         });
+    }
+}
+
+impl App {
+    /// A message too long for its room gets the whole bar and as many lines as it takes, up to five.
+    /// False when it fits beside what is on the right, or is one that the banner shows in full.
+    fn long_status(&self, ui: &mut egui::Ui) -> bool {
+        if self.status_kind == StatusKind::Err && self.banner.as_deref() == Some(self.status.as_str()) {
+            return false;
+        }
+        let font = egui::TextStyle::Body.resolve(ui.style());
+        let width = |t: &str| ui.fonts(|f| f.layout_no_wrap(t.to_string(), font.clone(), Color32::WHITE).size().x);
+        let right = if self.doc.is_none() || narrow(ui) { 0.0 } else { width(tr("No unsaved changes")) + 30.0 } + if self.shows_report(ui) { width(tr(help::EDITOR_WRONG)) + 12.0 } else { 0.0 };
+        if width(&self.status) + right + 24.0 <= ui.available_width() {
+            return false;
+        }
+        let (color, glyph) = self.status_look(ui);
+        ui.horizontal_top(|ui| {
+            if !glyph.is_empty() {
+                ui.label(widgets::icon(glyph).color(color).size(12.0));
+            }
+            let mut job = egui::text::LayoutJob::simple(self.status.clone(), font, color, ui.available_width());
+            job.wrap.max_rows = 5;
+            ui.add(egui::Label::new(job).wrap()).on_hover_text(&self.status);
+        });
+        true
+    }
+
+    /// Whether the status bar has "Something wrong with this editor?".
+    fn shows_report(&self, ui: &egui::Ui) -> bool {
+        self.tab == Tab::Game && self.doc.as_ref().is_some_and(|d| d.game.is_some()) && ui.ctx().screen_rect().width() >= FOLD_W
+    }
+
+    /// The colour and the mark of the message in the status bar: done and failed differ by a mark
+    /// as well as by colour.
+    fn status_look(&self, ui: &egui::Ui) -> (Color32, &'static str) {
+        match self.status_kind {
+            StatusKind::Info => (ui.visuals().weak_text_color(), ""),
+            StatusKind::Ok => (theme::fg(ui, theme::OK), icon::CHECK),
+            StatusKind::Err => (theme::fg(ui, theme::ERR), icon::WARNING),
+        }
     }
 }
 
@@ -497,13 +541,20 @@ enum ChipDoes {
     Locate,
 }
 
+/// Takes the chips that only confirm something out of `chips`, as lines for a tooltip.
+fn take_good(chips: &mut Vec<Chip>) -> String {
+    let (good, rest): (Vec<Chip>, Vec<Chip>) = std::mem::take(chips).into_iter().partition(|c| c.does == ChipDoes::Nothing && c.color == theme::OK);
+    *chips = rest;
+    good.iter().map(|c| format!("\n\n{}\n{}", c.text, c.hover)).collect()
+}
+
 /// The open file's name, cut in the middle where it is wider than `room`: saves in one folder
-/// often differ only at the end. The whole path is in the tooltip.
-fn name_label(ui: &mut egui::Ui, path: &Path, room: f32) {
+/// often differ only at the end. The whole path is in the tooltip, and `more` under it.
+fn name_label(ui: &mut egui::Ui, path: &Path, room: f32, more: &str) {
     let name = file_name(path);
     let shown = cut_middle(&name, room, |t| name_width(ui, t));
     let r = ui.add(egui::Label::new(name_text(&shown)).extend());
-    widgets::named(r, egui::WidgetType::Label, &name).on_hover_text(path.display().to_string());
+    widgets::named(r, egui::WidgetType::Label, &name).on_hover_text(format!("{}{more}", path.display()));
 }
 
 fn name_text(t: &str) -> RichText {
@@ -535,14 +586,6 @@ fn cut_middle(text: &str, room: f32, width: impl Fn(&str) -> f32) -> String {
         }
     }
     cut(fits)
-}
-
-/// `ui.add_enabled` for a button Tab has to get past: egui drops the focus on a disabled control
-/// that could take it, and Tab then starts over at the first menu.
-fn add_if(ui: &mut egui::Ui, enabled: bool, button: egui::Button) -> egui::Response {
-    // On the usual fill of a disabled button the faded text is too faint in the light theme.
-    let off = ui.visuals().panel_fill;
-    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()).fill(off) })
 }
 
 /// The width of a button showing `glyph` and `text` (either can be empty).

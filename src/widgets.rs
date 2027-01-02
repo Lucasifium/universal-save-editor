@@ -490,6 +490,16 @@ pub fn steps(n: &Value) -> bool {
 
 const STEP_MAX: u64 = 5000;
 
+/// Whether the limit of a number goes on a line of its own, under the box.
+fn limit_goes_below(ui: &Ui) -> bool {
+    narrow(ui) && !touch::on() && !COMPACT.get()
+}
+
+/// Whether the box of `v` has its limit under it, which makes its row taller.
+pub fn limit_below(ui: &Ui, tree: Option<&crate::tree::TreeDoc>, ptr: &str, v: &Value, most: Option<i64>) -> bool {
+    limit_goes_below(ui) && !NO_MAX.get() && v.is_number() && cap(tree, ptr, most).is_some_and(|hi| v.as_f64() <= hi.as_f64())
+}
+
 /// Runs `f` with number boxes drawn without their −/+ buttons, but with the most they take
 /// (for a table column where only some values are small enough for them).
 pub fn without_steps<R>(f: impl FnOnce() -> R) -> R {
@@ -940,11 +950,24 @@ fn paint_lock(painter: &egui::Painter, at: egui::Rect, color: Color32) {
     painter.add(egui::Shape::line(bow, egui::Stroke::new(1.3_f32, color)));
 }
 
+/// `ui.add_enabled` for a button Tab has to get past: egui drops the focus on a disabled control
+/// that could take it, and Tab then starts over at the first menu.
+pub fn button_if(ui: &mut egui::Ui, enabled: bool, button: egui::Button) -> egui::Response {
+    // On the usual fill of a disabled button the faded text is too faint in the light theme.
+    let off = ui.visuals().panel_fill;
+    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()).fill(off) })
+}
+
 /// The limit of a field, faintly after its box ("/ 99"). True when it was clicked, which sets the
 /// value to it.
 fn limit_text(ui: &mut Ui, text: &str) -> bool {
     let text_shown = RichText::new(format!("/ {text}")).color(theme::dim(ui));
-    ui.add(egui::Button::new(text_shown).frame(false).min_size(egui::vec2(target(), 0.0))).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text])).clicked()
+    let r = ui.add(egui::Button::new(text_shown).frame(false).min_size(egui::vec2(target(), 0.0)));
+    #[cfg(test)]
+    if ui.is_rect_visible(r.rect) {
+        crate::layout_check::note_limit(r.rect, text);
+    }
+    r.on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text])).clicked()
 }
 
 fn max_lines(ui: &Ui, text: &str) -> (std::sync::Arc<egui::Galley>, std::sync::Arc<egui::Galley>) {
@@ -1117,7 +1140,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             let tight = COMPACT.get();
             let resp = match &limit {
                 // In a narrow window it goes on a line of its own, under the box.
-                Some((_, text)) if narrow(ui) && !touch::on() && !tight => {
+                Some((_, text)) if limit_goes_below(ui) => {
                     ui.vertical(|ui| {
                         ui.spacing_mut().item_spacing.y = 2.0;
                         let r = ui.add_sized(size, edit);
@@ -1128,6 +1151,10 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                 }
                 _ => ui.add_sized(size, edit),
             };
+            #[cfg(test)]
+            if ui.is_rect_visible(resp.rect) {
+                crate::layout_check::note_box(resp.rect);
+            }
             let mut resp = name_box(resp, opts);
             let mut out = keyed.filter(|nv| nv != v);
             // Only text typed into a box that already had the focus counts: the grouped text
