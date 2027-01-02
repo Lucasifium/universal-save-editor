@@ -104,7 +104,7 @@ fn items() -> &'static HashMap<i64, Item> {
             let sort = *c.next()?.as_bytes().first()?;
             Some((id, Item { id, sort, kind: c.next()?.parse().ok()?, fresh: c.next()?.parse().ok()?, stacks: c.next()? == "1", name: c.next()? }))
         };
-        crate::packed_text!("game_ui/core_keeper_items.tsv").lines().filter_map(row).collect()
+        packed_text!("game_ui/core_keeper_items.tsv").lines().filter_map(row).collect()
     })
 }
 

@@ -32,7 +32,6 @@ mod in_place;
 use compare::Compare;
 pub(crate) mod window_size;
 mod picker_extra;
-pub(crate) use picker_extra::popular_indices as popular_games;
 mod pinning;
 mod open_as;
 mod needs;

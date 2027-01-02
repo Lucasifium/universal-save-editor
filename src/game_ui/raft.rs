@@ -1,7 +1,7 @@
 //! Raft: the game mode, the stacks in every storage box, the learned and researched items,
 //! and the "Max crafting materials" button. Shown below the world values of the Raft screen.
 
-use super::raft_items::items;
+pub use crate::fmt::nrbf::raft_items::{item, item_name, recipes};
 use super::{columns, panel, GameCtx};
 use crate::i18n::{tr, tr_any, trf};
 use crate::json_view::pointer_escape;
@@ -15,32 +15,6 @@ pub const ABOUT_PLAYER: &str = "Raises the planks, palm leaves, scrap, plastic, 
 
 /// Plain crafting materials: ids from the game's item table, all with a stack size of 20.
 const MATERIALS: &[i32] = &[19, 20, 21, 22, 23, 24, 25, 50, 53, 65, 66, 67, 70, 72, 73, 95, 125, 154, 155, 177, 178, 179, 239, 243, 246, 247, 254, 301, 307];
-
-/// Items that can be put into a free slot: everything that stacks, is worn by no use and has a name
-/// of its own. Trophies, recipes, hats and other one-off finds are left out.
-const ADDABLE: &[i32] = &[6, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 31, 50, 51, 53, 65, 66, 67, 70, 73, 78, 91, 92, 95, 97, 98, 99, 104, 105, 106, 107, 108, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 125, 129, 130, 131, 132, 134, 136, 137, 138, 140, 154, 155, 162, 164, 165, 166, 167, 168, 172, 177, 178, 179, 186, 198, 199, 200, 201, 202, 207, 208, 210, 211, 215, 216, 217, 239, 243, 245, 246, 247, 248, 254, 276, 277, 283, 284, 286, 288, 289, 292, 294, 295, 301, 307, 308, 310, 327, 328, 329, 330, 341, 367, 512, 513, 528, 545, 564, 573, 574, 577, 578];
-
-/// What the research table can teach (blueprint finds and furniture that share a name are left out).
-const RECIPES: &[i32] = &[6, 8, 32, 36, 37, 42, 46, 47, 63, 64, 71, 77, 78, 79, 92, 100, 101, 109, 124, 154, 155, 162, 169, 170, 176, 178, 185, 186, 194, 195, 196, 197, 199, 207, 237, 238, 240, 242, 244, 245, 248, 249, 250, 251, 252, 259, 276, 290, 291, 295, 366, 367, 389, 391, 412, 415, 433, 434, 448, 449, 450, 451, 452, 453, 454, 461, 462, 463, 473, 474, 482, 483, 503, 557, 558, 559, 560, 628];
-
-/// `(id, name, stack)` of every item that can be added to a storage box.
-pub fn addable() -> impl Iterator<Item = (i32, &'static str, i32)> {
-    ADDABLE.iter().filter_map(|&id| item(id).map(|(n, stack)| (id, n, stack)))
-}
-
-/// `(id, name)` of every recipe that can be learned.
-pub fn recipes() -> impl Iterator<Item = (i32, &'static str)> {
-    RECIPES.iter().filter_map(|&id| item(id).map(|(n, _)| (id, n)))
-}
-
-pub fn item(id: i32) -> Option<(&'static str, i32)> {
-    let t = items();
-    t.binary_search_by_key(&id, |x| x.0).ok().map(|i| (t[i].1, t[i].2))
-}
-
-pub fn item_name(id: i64) -> String {
-    i32::try_from(id).ok().and_then(item).map_or_else(|| format!("Item {id}"), |(n, _)| n.to_string())
-}
 
 /// One stack in a storage box: pointers of its item id and amount.
 pub struct Stack {
@@ -305,6 +279,7 @@ mod tests {
 
     #[test]
     fn item_table_is_sorted_and_names_resolve() {
+        use crate::fmt::nrbf::raft_items::items;
         assert!(items().windows(2).all(|w| w[0].0 < w[1].0));
         assert_eq!(item(21), Some(("Plank", 20)));
         assert_eq!(item(42).unwrap().0, "Storage");

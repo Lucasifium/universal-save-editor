@@ -1,0 +1,48 @@
+[package]
+name = "formats_m_o"
+description = "Save formats, M to O"
+version = "0.0.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+doctest = false
+
+[features]
+# What the tests of other crates use of this one: made-up saves, memory counting.
+testing = ["engines/testing"]
+
+[dependencies]
+base.workspace = true
+engines.workspace = true
+serde_json.workspace = true
+flate2.workspace = true
+num-bigint.workspace = true
+num-integer.workspace = true
+base64.workspace = true
+zip.workspace = true
+sha1.workspace = true
+serde.workspace = true
+serde_yaml.workspace = true
+rmpv.workspace = true
+zstd.workspace = true
+lz4_flex.workspace = true
+lzma-rs.workspace = true
+aes.workspace = true
+blowfish.workspace = true
+cbc.workspace = true
+md-5.workspace = true
+memchr.workspace = true
+sha3.workspace = true
+brotli-decompressor.workspace = true
+encoding_rs.workspace = true
+
+[dev-dependencies]
+base = { workspace = true, features = ["testing"] }
+engines = { workspace = true, features = ["testing"] }
+reader = { workspace = true, features = ["testing"] }
+
+[build-dependencies]
+pack.workspace = true

@@ -1,0 +1,24 @@
+[package]
+name = "games"
+description = "The list of games, their genres, series and save folders"
+version = "0.0.0"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+doctest = false
+
+[features]
+# What the tests of other crates use of this one: made-up saves, memory counting.
+testing = ["reader/testing"]
+
+[dependencies]
+base.workspace = true
+reader.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+base = { workspace = true, features = ["testing"] }
+reader = { workspace = true, features = ["testing"] }

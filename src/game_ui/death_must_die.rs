@@ -26,7 +26,7 @@ struct Item {
 }
 
 fn affix_name(code: &str) -> &str {
-    crate::packed_text!("fmt/data/death_must_die_affixes.tsv").lines().filter_map(|l| l.split_once('\t')).find(|l| l.0 == code).map_or(code, |l| l.1)
+    packed_text!("game_ui/data/death_must_die_affixes.tsv").lines().filter_map(|l| l.split_once('\t')).find(|l| l.0 == code).map_or(code, |l| l.1)
 }
 
 fn bonuses(item: &Value) -> Vec<(String, i64)> {

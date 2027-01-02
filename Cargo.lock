@@ -479,6 +479,33 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 
 [[package]]
+name = "base"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "blowfish",
+ "camellia",
+ "des",
+ "flate2",
+ "hashbrown 0.15.5",
+ "hmac",
+ "js-sys",
+ "libloading",
+ "lz4_flex",
+ "lzma-rs",
+ "lzma-rust2",
+ "md-5",
+ "memchr",
+ "serde",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "sys-locale",
+ "zopfli",
+ "zstd",
+]
+
+[[package]]
 name = "base16ct"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1383,6 +1410,32 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "66b7e2430c6dff6a955451e2cfc438f09cea1965a9d6f87f7e3b90decc014099"
 
 [[package]]
+name = "engines"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "cbc",
+ "cfb-mode",
+ "encoding_rs",
+ "flate2",
+ "hmac",
+ "lz4_flex",
+ "lzokay-native",
+ "md-5",
+ "pack",
+ "pbkdf2",
+ "reader",
+ "rmpv",
+ "rusqlite",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "zstd",
+]
+
+[[package]]
 name = "enumflags2"
 version = "0.7.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1621,6 +1674,203 @@ dependencies = [
 ]
 
 [[package]]
+name = "formats_a_c"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "blowfish",
+ "bson",
+ "cbc",
+ "ciborium",
+ "encoding_rs",
+ "engines",
+ "flate2",
+ "hmac",
+ "lz4_flex",
+ "lzokay-native",
+ "md-5",
+ "memchr",
+ "pack",
+ "reader",
+ "rusty-leveldb",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "zip",
+ "zstd",
+]
+
+[[package]]
+name = "formats_d_f"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "cbc",
+ "d2s",
+ "engines",
+ "flate2",
+ "lz4_flex",
+ "lzma-rust2",
+ "lzokay-native",
+ "md-5",
+ "memchr",
+ "pack",
+ "pbkdf2",
+ "reader",
+ "rusqlite",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "twox-hash",
+ "zstd",
+]
+
+[[package]]
+name = "formats_g_l"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "cbc",
+ "des",
+ "encoding_rs",
+ "engines",
+ "flate2",
+ "lz4_flex",
+ "md-5",
+ "memchr",
+ "pack",
+ "reader",
+ "rusqlite",
+ "serde",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "zstd",
+]
+
+[[package]]
+name = "formats_m_o"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "blowfish",
+ "brotli-decompressor",
+ "cbc",
+ "encoding_rs",
+ "engines",
+ "flate2",
+ "lz4_flex",
+ "lzma-rs",
+ "md-5",
+ "memchr",
+ "num-bigint",
+ "num-integer",
+ "pack",
+ "reader",
+ "rmpv",
+ "serde",
+ "serde_json",
+ "serde_yaml",
+ "sha1",
+ "sha3",
+ "zip",
+ "zstd",
+]
+
+[[package]]
+name = "formats_p_r"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "blowfish",
+ "cbc",
+ "encoding_rs",
+ "engines",
+ "flate2",
+ "hmac",
+ "lz4_flex",
+ "lzokay-native",
+ "md-5",
+ "memchr",
+ "num-bigint",
+ "pack",
+ "pbkdf2",
+ "plist",
+ "reader",
+ "rmpv",
+ "serde",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "zip",
+ "zstd",
+]
+
+[[package]]
+name = "formats_s_t"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "cbc",
+ "encoding_rs",
+ "engines",
+ "flash-lso",
+ "flate2",
+ "hmac",
+ "lz4_flex",
+ "lzma-rs",
+ "lzma-rust2",
+ "lzokay-native",
+ "md-5",
+ "memchr",
+ "pack",
+ "reader",
+ "rusqlite",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "toml_edit 0.22.27",
+ "zstd",
+]
+
+[[package]]
+name = "formats_u_z"
+version = "0.0.0"
+dependencies = [
+ "aes",
+ "base",
+ "base64 0.22.1",
+ "cbc",
+ "encoding_rs",
+ "engines",
+ "flate2",
+ "hmac",
+ "lz4_flex",
+ "lzokay-native",
+ "md-5",
+ "memchr",
+ "pack",
+ "reader",
+ "rusqlite",
+ "serde_json",
+ "sha1",
+ "sha2",
+ "zip",
+]
+
+[[package]]
 name = "funty"
 version = "2.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1697,6 +1947,15 @@ dependencies = [
  "memchr",
  "pin-project-lite",
  "slab",
+]
+
+[[package]]
+name = "games"
+version = "0.0.0"
+dependencies = [
+ "base",
+ "reader",
+ "serde_json",
 ]
 
 [[package]]
@@ -3067,6 +3326,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "pack"
+version = "0.0.0"
+dependencies = [
+ "lzma-rust2",
+]
+
+[[package]]
 name = "parking"
 version = "2.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3419,6 +3685,40 @@ name = "raw-window-handle"
 version = "0.6.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "20675572f6f24e9e76ef639bc5552774ed45f1c30e2951e1e99c59888861c539"
+
+[[package]]
+name = "reader"
+version = "0.0.0"
+dependencies = [
+ "base",
+ "base64 0.22.1",
+ "bzip2",
+ "encoding_rs",
+ "engines",
+ "flate2",
+ "formats_a_c",
+ "formats_d_f",
+ "formats_g_l",
+ "formats_m_o",
+ "formats_p_r",
+ "formats_s_t",
+ "formats_u_z",
+ "lz-str",
+ "lz4_flex",
+ "lzma-rs",
+ "lzma-rust2",
+ "lzokay-native",
+ "md-5",
+ "memchr",
+ "p256",
+ "rand_core 0.6.4",
+ "rusqlite",
+ "serde_json",
+ "sha1",
+ "snap",
+ "zip",
+ "zstd",
+]
 
 [[package]]
 name = "redox_syscall"
@@ -3879,6 +4179,14 @@ name = "simdutf8"
 version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e"
+
+[[package]]
+name = "site"
+version = "0.0.0"
+dependencies = [
+ "games",
+ "serde_json",
+]
 
 [[package]]
 name = "slab"
@@ -4409,60 +4717,29 @@ name = "universal_save_editor"
 version = "1.3.0"
 dependencies = [
  "ab_glyph",
- "aes",
- "base64 0.22.1",
- "blowfish",
- "brotli-decompressor",
- "bson",
- "bzip2",
- "camellia",
- "cbc",
- "cfb-mode",
- "ciborium",
- "d2s",
- "des",
+ "base",
  "eframe",
- "encoding_rs",
+ "engines",
  "evdev",
- "flash-lso",
  "flate2",
+ "games",
  "gilrs",
- "hashbrown 0.15.5",
- "hmac",
  "jni 0.21.1",
  "js-sys",
  "libc",
- "libloading",
- "lz-str",
- "lz4_flex",
- "lzma-rs",
- "lzma-rust2",
- "lzokay-native",
  "md-5",
- "memchr",
  "num-bigint",
- "num-integer",
  "objc2 0.5.3",
  "objc2-app-kit 0.2.2",
  "objc2-foundation 0.2.2",
- "p256",
- "pbkdf2",
- "plist",
- "rand_core 0.6.4",
+ "pack",
+ "reader",
  "rfd",
- "rmpv",
  "rusqlite",
- "rusty-leveldb",
  "serde",
  "serde_json",
- "serde_yaml",
- "sha1",
- "sha2",
- "sha3",
- "snap",
  "sys-locale",
  "toml_edit 0.22.27",
- "twox-hash",
  "ureq",
  "wasm-bindgen",
  "wasm-bindgen-futures",
@@ -4470,7 +4747,6 @@ dependencies = [
  "winit",
  "winresource",
  "zip",
- "zopfli",
  "zstd",
 ]
 

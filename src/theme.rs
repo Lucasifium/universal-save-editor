@@ -878,7 +878,9 @@ mod tests {
             }
         }
         let mut files = vec![];
-        walk(&std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("src"), &mut files);
+        for dir in base::repo::sources() {
+            walk(&dir, &mut files);
+        }
         let literal = |l: &str| {
             [".size(", "FontId::proportional(", "FontId::new("].iter().any(|pat| {
                 l.match_indices(pat).any(|(i, _)| l[i + pat.len()..].starts_with(|c: char| c.is_ascii_digit()))

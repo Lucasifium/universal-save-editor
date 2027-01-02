@@ -12,12 +12,12 @@ target="${CARGO_TARGET_DIR:-target}"
 out="$target/parity"
 mkdir -p "$out"
 export CARGO_PROFILE_RELEASE_LTO=off CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
-cargo build --release --features parity --example parity
-cargo rustc --release --features parity --lib --crate-type cdylib --target wasm32-unknown-unknown
+cargo build -p universal_save_editor --release --features parity --bin parity
+cargo rustc -p universal_save_editor --release --features parity --lib --crate-type cdylib --target wasm32-unknown-unknown
 wasm-bindgen --target nodejs --no-typescript --out-dir "$out/pkg" "$target/wasm32-unknown-unknown/release/universal_save_editor.wasm"
 : > "$out/desktop.txt"
 for f in "${files[@]}"; do
-  line=$(timeout 300 "$target/release/examples/parity" "$f") || line="crash"
+  line=$(timeout 300 "$target/release/parity" "$f") || line="crash"
   printf '%s\t%s\n' "$line" "$f" >> "$out/desktop.txt"
 done
 # In small batches: Node is slow to give a finished module's memory back.

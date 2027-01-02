@@ -1004,7 +1004,7 @@ fn id_names(src: &'static str) -> std::collections::HashMap<i64, &'static str> {
 /// English item name for an Onimusha ItemID (from the game's own item text).
 fn onimusha_item(id: i64) -> Option<&'static str> {
     static T: std::sync::OnceLock<std::collections::HashMap<i64, &'static str>> = std::sync::OnceLock::new();
-    T.get_or_init(|| id_names(include_str!("../fmt/data/onimusha_items.tsv"))).get(&id).copied()
+    T.get_or_init(|| id_names(include_str!("data/onimusha_items.tsv"))).get(&id).copied()
 }
 
 /// The game's own charms (the ones from paid editions and pre-orders are not in the text).
@@ -1013,7 +1013,7 @@ const ONIMUSHA_CHARM_IDS: [i64; 16] = [8878, 10733, 11331, 13748, 22226, 3674060
 /// English charm name for an Onimusha charm ID; the game's text uses the unsigned form.
 fn onimusha_charm(id: i64) -> Option<&'static str> {
     static T: std::sync::OnceLock<std::collections::HashMap<i64, &'static str>> = std::sync::OnceLock::new();
-    T.get_or_init(|| id_names(include_str!("../fmt/data/onimusha_charms.tsv"))).get(&i64::from(id as u32)).copied()
+    T.get_or_init(|| id_names(include_str!("data/onimusha_charms.tsv"))).get(&i64::from(id as u32)).copied()
 }
 
 /// "Add material": gives this slot an upgrade material it doesn't have yet, in the next

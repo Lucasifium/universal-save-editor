@@ -8125,12 +8125,12 @@ Reflex
 Load
 = 負重
 
-# src/games.rs
+# crates/games/src/games.rs
 
 Dedicated editor: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
 = 專用編輯器：金幣、按名稱顯示的物品、可新增的物品和蛋，以及你擁有的所有怪物的等級、經驗和技能點
 
-# src/fmt/monster_sanctuary.rs
+# crates/formats_m_o/src/fmt/monster_sanctuary.rs
 
 Gold, items, food, potions, catalysts, eggs, monster levels, experience, and skill points.
 = 金幣、物品、食物、藥水、催化劑、蛋、怪物等級、經驗值和技能點。
@@ -8153,7 +8153,7 @@ Level badges
 Skill potions
 = 技能藥水
 
-# src/fmt/gvas_add.rs
+# crates/formats_g_l/src/fmt/gvas_add.rs
 
 Tunics
 = 外衣
@@ -8217,7 +8217,7 @@ Key items are left out. An equipped item can't be unticked here.
 Dedicated editor: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
 = 專用編輯器：金錢、經驗、強化、物品與裝備，以及可新增的法球、法術、戒指、遺物和使魔
 
-# src/fmt/deaths_door.rs
+# crates/formats_d_f/src/fmt/deaths_door.rs
 
 Dedicated editor: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
 = 專用編輯器：靈魂能量、四項屬性、生命種子和神龕碎片。還可以加入武器、法術、閃亮之物和門
@@ -8804,7 +8804,7 @@ Weapons and aspects
 Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
 = 影響逃脫嘗試的工程。選擇後面的步驟會一併給予前面的步驟。裝飾和劇情工程留給遊戲處理。
 
-# src/fmt/gvas_items.rs
+# crates/formats_g_l/src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
 = 其餘內容都在「數值」標籤頁。
@@ -12500,7 +12500,7 @@ Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in thi
 Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
 = 將背包和儲物箱中已有的礦石、金屬錠和零件提升到堆疊上限（礦石和金屬錠為100，大多數零件為200或500）。流體、放射性物品、太空電梯部件、生物殘骸、彈藥、裝備、能量蛞蝓、神器以及維度倉庫保持不變。
 
-# src/fmt/satisfactory.rs
+# crates/formats_s_t/src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
 = 世界中已存在的材料可以新增到你的物品欄或儲存箱的空欄位。
@@ -13187,7 +13187,7 @@ Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves.
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are in the dedicated editor; any other number can be found with Value search.
 = 《文明 VII》存檔：自動解包，儲存時重新打包。每個文明的金幣和影響力在專用編輯器中；其他數字可以用數值搜尋找到。
 
-# src/fmt/civ5.rs
+# crates/formats_a_c/src/fmt/civ5.rs
 
 Last turn
 = 最後回合
@@ -14216,7 +14216,7 @@ Zone Krill
 Zone Leth
 = Leth 區
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+# crates/engines/src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
 = 可以修改金幣、技能以及攜帶的每種物品的數量。
@@ -36232,7 +36232,7 @@ Volt Magnet
 Volt Rock
 = Volt Rock
 
-# src/fmt/dw7xl.rs (Omega Force games)
+# crates/formats_d_f/src/fmt/dw7xl.rs (Omega Force games)
 
 Building materials
 = 建築材料
@@ -36312,7 +36312,7 @@ Gold and each officer's health, attack, defense, power, speed and skill points.
 save.dat from Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata.
 = Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata 中的 save.dat。
 
-# src/fmt/dw4h.rs (Omega Force games)
+# crates/formats_m_o/src/fmt/dw4h.rs (Omega Force games)
 
 Character EXP
 = 角色經驗
@@ -37978,7 +37978,7 @@ The saves found before are remembered and checked first. Search again looks thro
 Every kind of item in your party's bags can be added, as a copy of one the game made. The copies go into the chosen character's bag when you save. Items kept in a stack, worn gear, containers, keys and story items aren't offered; a stack's size can be changed under Stacked items.
 = 隊伍背包中的任何種類物品都可以新增，作為遊戲所建立物品的副本。儲存時副本會放入所選角色的背包。堆疊物品、已穿戴的裝備、容器、鑰匙和劇情物品不在可選範圍內；堆疊數量可在「堆疊物品」中修改。
 
-# src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3)
+# crates/formats_s_t/src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3)
 
 Advanced Technology
 = 高階科技
@@ -38142,7 +38142,7 @@ Black magic max charges
 Sorcery max charges
 = 妖術最大次數
 
-# src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3, more)
+# crates/formats_s_t/src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3, more)
 
 Air Guitar
 = 空氣吉他
@@ -39363,7 +39363,7 @@ Witchyworld
 Zubbas' Hive
 = Zubba 蜂巢
 
-# src/fmt/grandia1.rs and ps2_specs.rs (Grandia HD Remaster)
+# crates/formats_g_l/src/fmt/grandia1.rs and ps2_specs.rs (Grandia HD Remaster)
 BISLPSP02124GRA-S00 … in %APPDATA%\\GRANDIA1\\Saves\\<slot> (the PC remaster, one file per save).
 = %APPDATA%\\GRANDIA1\\Saves\\<槽位> 中的 BISLPSP02124GRA-S00 …（PC 重製版，每個存檔一個檔案）。
 
@@ -39799,7 +39799,7 @@ testing switch
 {0} named flags, {1} of them on.
 = {0} 個有名稱的標記，其中 {1} 個已開啟。
 
-# src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+# src/game_ui/simple/specs.rs and crates/formats_g_l/src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
 Dedicated editor: bottle caps, experience, karma, S.P.E.C.I.A.L., the lasting bonus of each skill (as from skill books), carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
 = 專用編輯器：瓶蓋、經驗、業力、S.P.E.C.I.A.L.、各技能的永久加成（如同技能書給予的）、攜帶的物品和特技。可以新增彈藥、醫療用品、製作零件和普通特技
 
@@ -41916,7 +41916,7 @@ Researched items ({0})
 Peaceful
 = 和平
 
-# src/fmt/aot.rs (Attack on Titan)
+# crates/formats_a_c/src/fmt/aot.rs (Attack on Titan)
 
 Funds and the quantity of every item you own.
 = 資金和每種已擁有物品的數量。
@@ -41981,7 +41981,7 @@ Raises every raw material in this inventory that you already hold (elements, ref
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg …(旁邊有 mf_save*.hg)
 
-# data/games, src/games.rs (open-source sweep games)
+# data/games, crates/games/src/games.rs (open-source sweep games)
 Crypto's DNA, the currency spent on weapon, saucer and ability upgrades.
 = 克里普託的 DNA，用於升級武器、飛碟和能力的貨幣。
 
@@ -42107,7 +42107,7 @@ Pods collected
 Total score
 = 總分
 
-# data/games, src/games.rs (tycoon games)
+# data/games, crates/games/src/games.rs (tycoon games)
 
 A company's cash, fans and research points are changed in its saved game and in the load menu's summary. Level and staff limit change what the game reads, not what it unlocks.
 = 公司的現金、粉絲和研究點數會同時在存檔和讀取選單的摘要中修改。等級和員工上限只改變遊戲讀取的數值，不會改變解鎖的內容。
@@ -42157,7 +42157,7 @@ Money, fans, research points, staff limit, and company level.
 file__0.localstorage from AppData\\Local\\Game Dev Tycoon\\Local Storage (the game keeps its saves like a web page does).
 = 位於 AppData\\Local\\Game Dev Tycoon\\Local Storage 的 file__0.localstorage（遊戲像網頁一樣儲存存檔）。
 
-# data/games, src/fmt/sv4.rs (RollerCoaster Tycoon)
+# data/games, crates/formats_s_t/src/fmt/sv4.rs (RollerCoaster Tycoon)
 
 Dedicated editor: a saved park's cash, bank loan, maximum loan and entrance fee (Added Attractions and Loopy Landscapes parks too); the file's run-length packing is opened and closed for you
 = 專用編輯器：已儲存樂園的現金、銀行貸款、最高貸款和入園費（Added Attractions 和 Loopy Landscapes 的樂園同樣適用）；檔案的遊程壓縮會自動解開並重新壓縮
@@ -42168,7 +42168,7 @@ Park finances
 Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
 = 現金、貸款和費用以帶一位小數的貨幣單位顯示（遊戲以十分之一為單位儲存）。為得分而玩的場景在修改現金後可能不會記錄成績。
 
-# src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
+# crates/formats_g_l/src/fmt/hzd.rs, crates/games/src/games.rs (Horizon Forbidden West)
 Dedicated editor: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
 = 專用編輯器：metal shards、技能點和每種有名稱的資源（帶「製作材料設為最大」按鈕），並顯示等級和經驗
 
@@ -43546,7 +43546,7 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Orens
 = 奧倫
 
-# data/games, src/games.rs: Pillars of Eternity
+# data/games, crates/games/src/games.rs: Pillars of Eternity
 
 <id> <name>.savegame (the Microsoft Store version keeps MobileObjects.save in a folder)
 = <ID> <名稱>.savegame（Microsoft Store 版本將 MobileObjects.save 放在一個資料夾中）
@@ -47457,7 +47457,7 @@ Only a decrypted GameData.bin works. Ticking a Power Star also marks its mission
 Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
 = 只有已解密的 GameData.bin 才能使用。修改能量星時也會把世界地圖標記為已解鎖，並重新計算檔案的校驗值。
 
-# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+# crates/formats_a_c/src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
 = 技能等級為 1 到 60。技能的獎勵（特長點和加成）由遊戲在升級時給予；在這裡更改等級不會給予，降低等級也不會收回。
 
@@ -49084,7 +49084,7 @@ This world keeps its players in separate files. Open one from the world's player
 Ender chest
 = 末影箱
 
-# src/fmt/sims4.rs
+# crates/formats_s_t/src/fmt/sims4.rs
 
 Satisfaction points
 = 滿足點數
@@ -50055,7 +50055,7 @@ Gourds
 Vessels
 = 法寶
 
-# src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
+# crates/formats_a_c/src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
 Bank SDUs go up to 23 and lost loot SDUs up to 8. The bank holds {0} item(s) and the lost loot machine {1} (shown in the game, not here).
 = 銀行 SDU 最高 23 級，失物招領 SDU 最高 8 級。銀行裡有 {0} 件物品，失物招領機裡有 {1} 件（在遊戲中顯示，此處不顯示）。
 
@@ -50602,7 +50602,7 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
-# src/fmt/bethesda.rs
+# crates/engines/src/fmt/bethesda.rs
 Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
 = Morrowind .ess 存檔的等級、金幣、屬性、技能、生命、疲勞、魔法、派系、物品欄和法術。可以新增物品和法術。
 
@@ -50691,7 +50691,7 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 Skills learned ({0})
 = 已學技能（{0}）
 
-# src/fmt/gtasa.rs
+# crates/formats_g_l/src/fmt/gtasa.rs
 
 Garage cars
 = 車庫車輛
@@ -52370,7 +52370,7 @@ Familiarity
 Gear ({0})
 = 裝備（{0}）
 
-# src/fmt/totk.rs
+# crates/formats_s_t/src/fmt/totk.rs
 Shields
 = 盾牌
 
@@ -52845,7 +52845,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}（帳號 {1}）
 
-# src/fmt/totk.rs
+# crates/formats_s_t/src/fmt/totk.rs
 Dye color
 = 染色
 
@@ -64049,7 +64049,7 @@ Platinum relics
 Completion
 = 完成度
 
-# src/game_ui/isaac.rs, src/games.rs
+# src/game_ui/isaac.rs, crates/games/src/games.rs
 
 Money, health, armor, weapons, ammo, hidden packages, and statistics.
 = 金錢、生命值、防具、武器、彈藥、隱藏包裹和統計。
@@ -64075,7 +64075,7 @@ No traits.
 Horses
 = 馬匹
 
-# src/fmt/lastremnant.rs
+# crates/formats_g_l/src/fmt/lastremnant.rs
 
 Amulet sockets
 = 護身符插槽
@@ -82149,7 +82149,7 @@ Knowledge points
 Fiona
 = 菲歐娜
 
-# src/fmt/pc/naruto_storm.rs
+# crates/formats_p_r/src/fmt/pc/naruto_storm.rs
 
 Your Ryo.
 = 你的兩。
@@ -86764,7 +86764,7 @@ Play count
 Triforce piece
 = 三角力量碎片
 
-# src/fmt/pc/the_surge.rs
+# crates/formats_p_r/src/fmt/pc/the_surge.rs
 
 Your tech scrap, and the upgrade materials you hold.
 = 你的科技廢料和持有的升級材料。
@@ -86823,7 +86823,7 @@ Dedicated editor: tech scrap. Core level and upgrade materials are shown
 Dedicated editor: tech scrap. Core level is shown
 = 專用編輯器：科技廢料。核心等級僅供檢視
 
-# src/fmt/pc/pvz_replanted.rs
+# crates/formats_p_r/src/fmt/pc/pvz_replanted.rs
 
 Money, the Adventure level, game modes and Crazy Dave's shop.
 = 金錢、冒險關卡、遊戲模式和 Crazy Dave 的商店。
@@ -86849,7 +86849,7 @@ Crazy Dave's shop
 Dedicated editor: money, Adventure level and completions, game modes and Crazy Dave's shop
 = 專用編輯器：金錢、冒險關卡和通關次數、遊戲模式和 Crazy Dave 的商店
 
-# src/fmt/pc/darkness2.rs
+# crates/formats_p_r/src/fmt/pc/darkness2.rs
 
 The essence you can spend at a talent shrine.
 = 可在天賦神龕使用的精華。
@@ -86869,12 +86869,12 @@ Talents bought
 Darkness guns
 = 黑暗之槍
 
-# src/fmt/pc/blood_knights.rs
+# crates/formats_p_r/src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save.
 = Documents\\BloodKnights\\save 中的 autosave0.sav 及相鄰檔案。
 
-# src/fmt/onimusha2.rs
+# crates/formats_p_r/src/fmt/onimusha2.rs
 
 Slot 17
 = 存檔位17
@@ -88141,7 +88141,7 @@ Health, the inventory and all 64 item box slots with item and quantity.
 A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm).
 = 任一光碟的 PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)、GameCube 存檔(.gci)或 Nintendo 64 模擬器存檔(.sra 或 .srm)。
 
-# src/fmt/pc/first_light.rs
+# crates/formats_p_r/src/fmt/pc/first_light.rs
 
 Pineapple
 = 鳳梨

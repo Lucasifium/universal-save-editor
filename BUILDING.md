@@ -8,6 +8,31 @@ The version is fixed because Rust 1.99 to 1.100.1 produce wrong code for some sa
     cargo build --release                      # build
     cargo test --release                       # tests
 
+## How the code is laid out
+
+The program is a workspace of crates, so that a change to one game's editor or to the website does not
+build the save formats again. Each crate only uses the ones above it:
+
+| Folder | What is in it |
+| --- | --- |
+| `crates/pack` | Packs the name lists and translations into the program. Used by the build scripts |
+| `crates/base` | What all the others use: the tree of values, checksums and compression, translations (`tr()`), folders of the system |
+| `crates/engines` | Formats that many games share, such as the saves of game engines and emulators |
+| `crates/formats_a_c` to `crates/formats_u_z` | The formats of single games, by the first letter of the file's name. A few sit with a related game's under another letter |
+| `crates/reader` | Finds out what a save is, opens it and writes it back |
+| `crates/games` | The list of games, their genres and series, and where they keep their saves |
+| `crates/site` | Builds the website in `docs/`. Nothing else uses it |
+| `src` | The program: the window, the editors for single games (`src/game_ui/`) and the command line |
+
+`cargo build` and `cargo test` cover all of them. To save time, name the one you are working on:
+
+    cargo test -p formats_g_l                  # one crate
+    cargo test -p formats_g_l kenshi           # one format
+    cargo test -p universal_save_editor        # the window and the editors
+    cargo test --release -p site build_site -- --ignored   # the website
+
+A test that opens a made-up save of one crate in another reaches it through that crate's `testing` feature.
+
 ## Other platforms
 
 `build_all.ps1` (PowerShell) builds the desktop targets it finds tooling for

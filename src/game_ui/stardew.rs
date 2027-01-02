@@ -6,26 +6,12 @@
 
 use super::{cell_grid, join, panel, select, selection, Cell, GameCtx};
 use crate::fmt::xml::backpack;
+use crate::fmt::xml::stardew::{collection_kind, item_names, recipe_names, PROFESSIONS, ROOMS};
 use crate::i18n::{tr, trf, tx};
 use crate::json_view::pointer_escape;
 use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
-
-/// (skill, level key, [(level 5 profession id, name, [(level 10 id, name); 2]); 2]).
-type Tree = (&'static str, &'static str, [(u8, &'static str, [(u8, &'static str); 2]); 2]);
-
-const PROFESSIONS: [Tree; 5] = [
-    ("Farming", "farmingLevel", [(0, "Rancher", [(2, "Coopmaster"), (3, "Shepherd")]), (1, "Tiller", [(4, "Artisan"), (5, "Agriculturist")])]),
-    ("Fishing", "fishingLevel", [(6, "Fisher", [(8, "Angler"), (9, "Pirate")]), (7, "Trapper", [(10, "Mariner"), (11, "Luremaster")])]),
-    ("Foraging", "foragingLevel", [(12, "Forester", [(14, "Lumberjack"), (15, "Tapper")]), (13, "Gatherer", [(16, "Botanist"), (17, "Tracker")])]),
-    ("Mining", "miningLevel", [(18, "Miner", [(20, "Blacksmith"), (21, "Prospector")]), (19, "Geologist", [(22, "Excavator"), (23, "Gemologist")])]),
-    ("Combat", "combatLevel", [(24, "Fighter", [(26, "Brute"), (27, "Defender")]), (25, "Scout", [(28, "Acrobat"), (29, "Desperado")])]),
-];
-
-
-
-
 
 /// The backpack as a grid, twelve slots to a row as in the game, with the details of the slot
 /// clicked last. False for a save whose slots can't be given new items (before version 1.6).
@@ -118,45 +104,6 @@ fn slot_details(ui: &mut Ui, cx: &mut GameCtx, n: usize, own: &str) {
             }
         }
     });
-}
-
-/// The recipes the game has, as the save spells them (`list<TAB>name` per line).
-fn recipe_names(list: &str) -> Vec<&'static str> {
-    crate::packed_text!("game_ui/stardew_names.tsv").lines().filter_map(|l| l.split_once('\t')).filter(|(k, _)| *k == list).map(|(_, n)| n).collect()
-}
-
-/// (id, name) of the items a collection list knows; `kind` is `fish`, `mineral` or `artifact`.
-fn item_names(kind: &str) -> Vec<(&'static str, &'static str)> {
-    include_str!("stardew_items.tsv").lines().filter_map(|l| l.split_once('\t')).filter(|(k, _)| *k == kind).filter_map(|(_, r)| r.split_once('\t')).collect()
-}
-
-fn collection_kind(list: &str) -> &'static str {
-    match list {
-        "fish" => "fish",
-        "minerals" => "mineral",
-        _ => "artifact",
-    }
-}
-
-/// (room as `bundleData` names it, its mail flag).
-const ROOMS: [(&str, &str); 6] = [
-    ("Pantry", "ccPantry"),
-    ("Crafts Room", "ccCraftsRoom"),
-    ("Fish Tank", "ccFishTank"),
-    ("Boiler Room", "ccBoilerRoom"),
-    ("Vault", "ccVault"),
-    ("Bulletin Board", "ccBulletin"),
-];
-
-/// The entries each list offers besides the ones the save already has.
-pub fn offered(list: &str) -> Vec<String> {
-    match list {
-        "professions" => PROFESSIONS.iter().flat_map(|t| t.2.iter().flat_map(|p| std::iter::once(p.0).chain(p.2.iter().map(|s| s.0)))).map(|n| n.to_string()).collect(),
-        "cooking" | "crafting" => recipe_names(list).into_iter().map(String::from).collect(),
-        "fish" | "minerals" | "artifacts" => item_names(collection_kind(list)).into_iter().map(|(id, _)| id.to_string()).collect(),
-        "mail" => ROOMS.iter().map(|r| r.1.to_string()).chain(["ccIsComplete".to_string()]).collect(),
-        _ => vec![],
-    }
 }
 
 const ACCENT: Color32 = Color32::from_rgb(110, 170, 70);
@@ -546,7 +493,7 @@ pub mod tests {
             ids.dedup();
             assert_eq!(ids.len(), names.len(), "{kind} ids repeat");
         }
-        assert_eq!(offered("minerals").len(), item_names("mineral").len());
+        assert_eq!(crate::fmt::xml::stardew::offered("minerals").len(), item_names("mineral").len());
     }
 
     /// With SDV_SAMPLE set, nearly every collection entry of a real save has a name (old saves also

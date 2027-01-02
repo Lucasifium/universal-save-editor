@@ -26,6 +26,7 @@
 //! (fields per file, 200), `SAVE_EDITOR_CORPUS_SECS` (time per file, 8),
 //! `SAVE_EDITOR_CORPUS_THREADS` (4).
 
+use reader::sample_values::{fields, first_difference, get, kind_root, plausible, root, same_value};
 use crate::formats::{decode_with, describe, encode, verified, Content, Decoded, Options};
 use crate::game_ui::simple;
 use crate::sample_check::screen_of;
@@ -105,47 +106,10 @@ fn pick_files(dir: &Path, cap: usize, max_bytes: u64) -> (Vec<PathBuf>, usize) {
     (all, total)
 }
 
-/// The kind name and tree the screens are detected from.
-fn kind_root(c: &Content) -> Option<(&str, &Value)> {
-    match c {
-        Content::Tree(t) => Some((t.kind_name.as_str(), &t.view)),
-        Content::Json { value, .. } => Some(("JSON", value)),
-        _ => None,
-    }
-}
-
-pub(crate) fn root(c: &Content) -> Option<&Value> {
-    kind_root(c).map(|(_, v)| v)
-}
-
 /// Every table-driven screen whose markers match.
 fn matching_specs(c: &Content) -> Vec<&'static str> {
     let Some((kind, root)) = kind_root(c) else { return vec![] };
     simple::all().iter().filter(|s| s.matches(kind, root)).map(|s| s.name).collect()
-}
-
-/// The editable values, spread over the document, at most `n`.
-pub(crate) fn fields(c: &Content, n: usize) -> Vec<String> {
-    let mut out: Vec<String> = match c {
-        Content::Tree(t) => t.editable.keys().filter(|p| t.view.pointer(p).is_some_and(|v| !v.is_object() && !v.is_array())).cloned().collect(),
-        Content::Json { value, .. } => {
-            let mut out = Vec::new();
-            fn walk(v: &Value, p: String, out: &mut Vec<String>) {
-                match v {
-                    Value::Object(m) => m.iter().for_each(|(k, c)| walk(c, format!("{p}/{}", k.replace('~', "~0").replace('/', "~1")), out)),
-                    Value::Array(a) => a.iter().enumerate().for_each(|(i, c)| walk(c, format!("{p}/{i}"), out)),
-                    Value::Null => {}
-                    _ => out.push(p),
-                }
-            }
-            walk(value, String::new(), &mut out);
-            out
-        }
-        _ => vec![],
-    };
-    out.sort();
-    let step = (out.len() / n.max(1)).max(1);
-    out.into_iter().step_by(step).take(n).collect()
 }
 
 /// Sets one value the way the app does. `Err` is the format refusing it.
@@ -163,37 +127,6 @@ fn set(c: &mut Content, p: &str, v: Value) -> Result<(), String> {
         },
         _ => Err("not editable".into()),
     }
-}
-
-pub(crate) fn get<'a>(c: &'a Content, p: &str) -> Option<&'a Value> {
-    root(c).and_then(|r| r.pointer(p))
-}
-
-/// A plausible other value (as the edit spread in `bughunt` makes), for the minimal-diff check.
-pub(crate) fn plausible(c: &Content, p: &str) -> Option<Value> {
-    let cur = get(c, p)?;
-    if let Content::Tree(t) = c {
-        if let Some(list) = t.choices(p) {
-            return list.iter().find(|x| Some(x.as_str()) != cur.as_str()).map(|x| Value::from(x.clone()));
-        }
-    }
-    Some(match cur {
-        Value::Bool(b) => Value::Bool(!b),
-        Value::Number(n) => match (n.as_i64(), n.as_f64()) {
-            (Some(0), _) => Value::from(1),
-            (Some(i), _) => Value::from(i - 1),
-            (_, Some(f)) => crate::tree::num(f / 2.0),
-            _ => return None,
-        },
-        Value::String(s) if s.is_empty() => Value::from("A"),
-        Value::String(s) => {
-            let mut c: Vec<char> = s.chars().collect();
-            let last = c.len() - 1;
-            c[last] = if c[last] == 'A' { 'B' } else { 'A' };
-            Value::from(c.into_iter().collect::<String>())
-        }
-        _ => return None,
-    })
 }
 
 /// The edge values to try on a field.
@@ -248,25 +181,6 @@ fn edge_values(c: &Content, p: &str) -> Vec<Value> {
         .map(Value::from)
         .collect(),
         _ => vec![],
-    }
-}
-
-/// Do two values say the same thing? Floats stored as 32-bit numbers may round.
-pub(crate) fn same_value(a: &Value, b: &Value) -> bool {
-    if a == b {
-        return true;
-    }
-    match (a, b) {
-        // Text formats may read a long number back as its text.
-        (Value::Number(_), Value::String(t)) | (Value::String(t), Value::Number(_)) => {
-            let n = if let Value::Number(n) = a { n } else if let Value::Number(n) = b { n } else { unreachable!() };
-            t.trim().parse::<f64>().ok().zip(n.as_f64()).is_some_and(|(x, y)| x == y || (x - y).abs() <= x.abs().max(y.abs()) * 1e-6)
-        }
-        (Value::Number(x), Value::Number(y)) if x.as_i64().is_none() || y.as_i64().is_none() => {
-            let (x, y) = (x.as_f64().unwrap_or(f64::NAN), y.as_f64().unwrap_or(f64::NAN));
-            x == y || ((x - y).abs() <= x.abs().max(y.abs()) * 1e-6)
-        }
-        _ => false,
     }
 }
 
@@ -520,7 +434,7 @@ fn field_checks(baseline: Option<&[u8]>, d: &Decoded, opts: &Options, p: &str, i
                 } else if back.is_none_or(|b| !same_value(b, &stored)) {
                     cx.add("EDGE VALUE READS BACK DIFFERENTLY", format!("set {p} = {}, read back {}", short(&stored), back.map_or("nothing".into(), short)));
                 } else if !verified(&again.content, &c) {
-                    cx.add("EDGE VALUE: the app would refuse to write the file", format!("set {p} = {}: other data reads back differently: {}", short(&stored), crate::roundtrip_fuzz::first_difference(root(&c), root(&again.content), String::new()).unwrap_or_default()));
+                    cx.add("EDGE VALUE: the app would refuse to write the file", format!("set {p} = {}: other data reads back differently: {}", short(&stored), first_difference(root(&c), root(&again.content), String::new()).unwrap_or_default()));
                 }
             }
         }

@@ -24,7 +24,7 @@ for pair in arm64-v8a:aarch64-linux-android x86_64:x86_64-linux-android; do
   export "CC_$u=$BIN/${t}26-clang" "AR_$u=$BIN/llvm-ar" "CARGO_TARGET_${up}_LINKER=$BIN/${t}26-clang"
   # 16 KB pages: required for Android 15+ devices that use them.
   CARGO_ENCODED_RUSTFLAGS="${CARGO_ENCODED_RUSTFLAGS:+$CARGO_ENCODED_RUSTFLAGS$US}-C${US}link-arg=-Wl,-z,max-page-size=16384" \
-    cargo rustc --release --lib --crate-type cdylib --target "$t"
+    cargo rustc -p universal_save_editor --release --lib --crate-type cdylib --target "$t"
   mkdir -p "$APK/lib-$abi"
   "$BIN/llvm-strip" --strip-unneeded "target/$t/release/libuniversal_save_editor.so" -o "$APK/lib-$abi/libuniversal_save_editor.so"
   libs+=("lib/$abi/libuniversal_save_editor.so=$APK/lib-$abi/libuniversal_save_editor.so")

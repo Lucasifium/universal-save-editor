@@ -44,7 +44,7 @@ jobs:
           for t in x86_64:x64 aarch64:arm64; do
             triple=${t%%:*}-pc-windows-msvc
             # /PDBALTPATH keeps the build folder out of the debug-info name.
-            cargo rustc --release --bin UniversalSaveEditor --target "$triple" -- -C 'link-arg=/PDBALTPATH:%_PDB%'
+            cargo rustc -p universal_save_editor --release --bin UniversalSaveEditor --target "$triple" -- -C 'link-arg=/PDBALTPATH:%_PDB%'
             cp "target/$triple/release/UniversalSaveEditor.exe" "dist/UniversalSaveEditor-${VERSION}-windows-${t##*:}.exe"
             # The C runtime must be linked in: no VCRUNTIME/MSVCP DLL imports.
             if grep -aiqE 'vcruntime|msvcp[0-9]' "dist/UniversalSaveEditor-${VERSION}-windows-${t##*:}.exe"; then echo "exe still imports the VC++ runtime"; exit 1; fi

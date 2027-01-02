@@ -83,7 +83,6 @@ mod planet_crafter;
 pub mod nms;
 mod satisfactory;
 pub mod raft;
-mod raft_items;
 mod essentials_classic;
 mod infinite_fusion;
 mod pokemon;
@@ -307,6 +306,7 @@ mod yakuza7;
 #[cfg(not(target_arch = "wasm32"))]
 mod zomboid;
 
+pub use base::words::words;
 use crate::i18n::{tr, tr_any, trf};
 use crate::play_time;
 pub(crate) use crate::tree::child as join;
@@ -460,6 +460,11 @@ pub enum Game {
 }
 
 impl Game {
+    /// What `formats::Options::screen` calls this screen.
+    pub fn id(self) -> String {
+        format!("{self:?}")
+    }
+
     /// The game's name, for saves whose format is generic (JSON, XML, a database) so the
     /// file-type chip can say which game it is. `None` where the format already names it.
     pub fn name(self) -> Option<&'static str> {
@@ -2620,25 +2625,6 @@ pub fn blend(a: Color32, b: Color32, t: f32) -> Color32 {
     Color32::from_rgb(m(a.r(), b.r()), m(a.g(), b.g()), m(a.b(), b.b()))
 }
 
-/// "MetaCardPointsCommon" → "Meta card points common".
-pub fn words(key: &str) -> String {
-    let mut out = String::new();
-    let mut prev_lower = false;
-    for c in key.chars() {
-        if c == '_' {
-            out.push(' ');
-            prev_lower = false;
-            continue;
-        }
-        if c.is_uppercase() && prev_lower {
-            out.push(' ');
-        }
-        prev_lower = c.is_lowercase() || c.is_ascii_digit();
-        out.push(if out.is_empty() { c.to_ascii_uppercase() } else { c.to_ascii_lowercase() });
-    }
-    out
-}
-
 /// What a game screen's "Give upgrade materials" button does (for tests).
 #[cfg(test)]
 pub fn give_materials(game: Game, cx: &mut GameCtx) {
@@ -2887,7 +2873,7 @@ mod tests {
     fn bars_only_for_values_with_a_known_cap() {
         let mut bad = vec![];
         let mut all_sources: Vec<String> = vec![];
-        let mut walk = vec![std::path::PathBuf::from(concat!(env!("CARGO_MANIFEST_DIR"), "/src"))];
+        let mut walk = base::repo::sources();
         while let Some(d) = walk.pop() {
             for e in std::fs::read_dir(&d).unwrap().flatten() {
                 let p = e.path();

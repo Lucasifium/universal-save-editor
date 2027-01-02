@@ -17,7 +17,8 @@
 
 use super::saving::{build_save, AfterSave};
 use super::*;
-use crate::corpus_sweep::{diff_runs, looks_packed, plausible, same_value};
+use crate::corpus_sweep::{diff_runs, looks_packed};
+use reader::sample_values::{plausible, same_value};
 use crate::edit_fuzz::{shape, Marks};
 use crate::formats::{encode, verified};
 use crate::game_ui::{self, GameCtx};
@@ -201,7 +202,7 @@ impl Sweep {
                     let out = encode(&d.layers, &d.content).map(|b| formats::decode_with(&b, &d.opts.pinned(&d.layers)));
                     let what = match out {
                         Ok(a) if a.content.kind() != d.content.kind() => format!("opens as {}", a.content.kind()),
-                        Ok(a) => crate::roundtrip_fuzz::first_difference(root(&d.content), root(&a.content), String::new()).unwrap_or_default(),
+                        Ok(a) => reader::sample_values::first_difference(root(&d.content), root(&a.content), String::new()).unwrap_or_default(),
                         Err(e) => e,
                     };
                     format!("DOESN'T READ BACK ({what})")
@@ -437,7 +438,7 @@ fn sweep(path: &Path, scratch: &Path, secs: u64, lines: &mut String) {
         }
         i += 1;
     }
-    let mut all = crate::corpus_sweep::fields(&doc(&s.app).content, 200_000);
+    let mut all = reader::sample_values::fields(&doc(&s.app).content, 200_000);
     if all.len() >= 200_000 {
         // The biggest saves have more, and what the screen shows is never left out.
         let known: BTreeSet<&String> = all.iter().collect();
@@ -665,7 +666,7 @@ fn sweep(path: &Path, scratch: &Path, secs: u64, lines: &mut String) {
                     disk = "ok";
                 } else {
                     disk = "fails";
-                    let d = crate::roundtrip_fuzz::first_difference(want.as_ref(), back.doc.as_ref().and_then(|d| root(&d.content)), String::new());
+                    let d = reader::sample_values::first_difference(want.as_ref(), back.doc.as_ref().and_then(|d| root(&d.content)), String::new());
                     s.problem("DISK", format!("opened again it differs: {}", d.unwrap_or_default()));
                 }
             }

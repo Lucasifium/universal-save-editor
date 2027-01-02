@@ -216,7 +216,7 @@ impl App {
         }
         let Some(d) = &mut self.doc else { return };
         d.game = Some(g);
-        d.opts.screen = Some(g);
+        d.opts.screen = Some(g.id());
         self.tab = Tab::Game;
         self.game_section.clear();
         if let Some(n) = g.name().filter(|n| crate::games::GAMES.iter().any(|g| g.name == *n)) {

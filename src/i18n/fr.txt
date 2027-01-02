@@ -8125,12 +8125,12 @@ Reflex
 Load
 = Charge
 
-# src/games.rs
+# crates/games/src/games.rs
 
 Dedicated editor: gold, items by name, items and eggs you can add, and the level, experience and skill points of every monster you keep
 = Éditeur dédié : or, objets par nom, objets et œufs à ajouter, et niveau, expérience et points de compétence de tous vos monstres
 
-# src/fmt/monster_sanctuary.rs
+# crates/formats_m_o/src/fmt/monster_sanctuary.rs
 
 Gold, items, food, potions, catalysts, eggs, monster levels, experience, and skill points.
 = Or, objets, nourriture, potions, catalyseurs, œufs, niveaux des monstres, expérience et points de compétence.
@@ -8153,7 +8153,7 @@ Level badges
 Skill potions
 = Potions de compétence
 
-# src/fmt/gvas_add.rs
+# crates/formats_g_l/src/fmt/gvas_add.rs
 
 Tunics
 = Tuniques
@@ -8217,7 +8217,7 @@ Key items are left out. An equipped item can't be unticked here.
 Dedicated editor: money, experience, upgrades, items and gear, and orbs, spells, rings, relics and familiars to add
 = Éditeur dédié : argent, expérience, améliorations, objets et équipement, et orbes, sorts, anneaux, reliques et familiers à ajouter
 
-# src/fmt/deaths_door.rs
+# crates/formats_d_f/src/fmt/deaths_door.rs
 
 Dedicated editor: soul energy, the four stats, life seeds and shrine shards, and weapons, spells, shiny things and doors to add
 = Éditeur dédié : énergie des âmes, les quatre attributs, graines de vie et éclats de sanctuaire. Et des armes, sorts, babioles et portes à ajouter
@@ -8804,7 +8804,7 @@ Weapons and aspects
 Work that changes your escape attempts. A later step brings the ones before it. Decorations and story work are left to the game.
 = Travaux qui changent vos tentatives d'évasion. Une étape apporte celles d'avant. Les décorations et les travaux liés à l'histoire restent au jeu.
 
-# src/fmt/gvas_items.rs
+# crates/formats_g_l/src/fmt/gvas_items.rs
 
 Everything else is in the Values tab.
 = Tout le reste est dans l'onglet Valeurs.
@@ -12500,7 +12500,7 @@ Raises the ores, ingots, wood, seeds, Pal drops and crafted parts already in thi
 Raises the ores, ingots and parts already in your inventory and storage containers to their stack size (100 for ores and ingots, 200 or 500 for most parts). Fluids, radioactive items, Space Elevator parts, creature remains, ammunition, equipment, power slugs and artifacts are left alone, as is the Dimensional Depot.
 = Porte les minerais, lingots et pièces déjà dans votre inventaire et vos conteneurs à leur taille de pile (100 pour les minerais et lingots, 200 ou 500 pour la plupart des pièces). Les fluides, objets radioactifs, pièces de l'ascenseur spatial, restes de créatures, munitions, équipements, limaces électriques et artefacts ne changent pas, tout comme le dépôt dimensionnel.
 
-# src/fmt/satisfactory.rs
+# crates/formats_s_t/src/fmt/satisfactory.rs
 
 Materials your world already holds somewhere can be added to an empty slot of your own inventory or a storage container.
 = Les matériaux déjà présents quelque part dans votre monde peuvent être ajoutés à un emplacement vide de votre inventaire ou d'un conteneur.
@@ -13187,7 +13187,7 @@ Player.rc2dat from AppData\\LocalLow\\Cellar Door Games\\Rogue Legacy 2\\Saves.
 Civilization VII save: unpacked for you and packed again on save. Each civilization's gold and influence are in the dedicated editor; any other number can be found with Value search.
 = Sauvegarde de Civilization VII : décompressée pour vous et recompressée à l'enregistrement. L'or et l'influence de chaque civilisation sont dans l'éditeur dédié ; tout autre nombre se trouve avec la recherche de valeurs.
 
-# src/fmt/civ5.rs
+# crates/formats_a_c/src/fmt/civ5.rs
 
 Last turn
 = Dernier tour
@@ -14216,7 +14216,7 @@ Zone Krill
 Zone Leth
 = Zone Leth
 
-# src/fmt/bethesda.rs, src/game_ui/dashboards.rs
+# crates/engines/src/fmt/bethesda.rs, src/game_ui/dashboards.rs
 
 Gold, skills and the number of each carried item can be changed.
 = L'or, les compétences et le nombre de chaque objet porté peuvent être modifiés.
@@ -36238,7 +36238,7 @@ Volt Magnet
 Volt Rock
 = Volt Rock
 
-# src/fmt/dw7xl.rs (Omega Force games)
+# crates/formats_d_f/src/fmt/dw7xl.rs (Omega Force games)
 
 Building materials
 = Matériaux de construction
@@ -36318,7 +36318,7 @@ Gold and each officer's health, attack, defense, power, speed and skill points.
 save.dat from Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata.
 = save.dat depuis Documents\\KoeiTecmo\\Dynasty Warriors 7 DX\\Savedata.
 
-# src/fmt/dw4h.rs (Omega Force games)
+# crates/formats_m_o/src/fmt/dw4h.rs (Omega Force games)
 
 Character EXP
 = EXP du personnage
@@ -37984,7 +37984,7 @@ The saves found before are remembered and checked first. Search again looks thro
 Every kind of item in your party's bags can be added, as a copy of one the game made. The copies go into the chosen character's bag when you save. Items kept in a stack, worn gear, containers, keys and story items aren't offered; a stack's size can be changed under Stacked items.
 = Tout type d'objet présent dans les sacs de votre groupe peut être ajouté, sous forme de copie d'un objet créé par le jeu. Les copies vont dans le sac du personnage choisi à l'enregistrement. Les objets en pile, l'équipement porté, les conteneurs, les clés et les objets de quête ne sont pas proposés ; la taille d'une pile se modifie sous Objets empilés.
 
-# src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3)
+# crates/formats_s_t/src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3)
 
 Advanced Technology
 = Technologie avancée
@@ -38148,7 +38148,7 @@ Black magic max charges
 Sorcery max charges
 = Charges max. de sorcellerie
 
-# src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3, more)
+# crates/formats_s_t/src/fmt/sims3.rs and src/game_ui/sims.rs (The Sims 3, more)
 
 Air Guitar
 = Air guitar
@@ -39363,7 +39363,7 @@ Witchyworld
 Zubbas' Hive
 = Ruche des Zubbas
 
-# src/fmt/grandia1.rs and ps2_specs.rs (Grandia HD Remaster)
+# crates/formats_g_l/src/fmt/grandia1.rs and ps2_specs.rs (Grandia HD Remaster)
 BISLPSP02124GRA-S00 … in %APPDATA%\\GRANDIA1\\Saves\\<slot> (the PC remaster, one file per save).
 = BISLPSP02124GRA-S00 … dans %APPDATA%\\GRANDIA1\\Saves\\<emplacement> (le remaster PC, un fichier par sauvegarde).
 
@@ -39799,7 +39799,7 @@ testing switch
 {0} named flags, {1} of them on.
 = {0} drapeaux nommés, dont {1} activés.
 
-# src/game_ui/simple/specs.rs and src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
+# src/game_ui/simple/specs.rs and crates/formats_g_l/src/fmt/ghost_tsushima.rs (Ghost of Tsushima)
 Dedicated editor: bottle caps, experience, karma, S.P.E.C.I.A.L., the lasting bonus of each skill (as from skill books), carried items and perks. Ammo, aid items, crafting parts and regular perks can be added
 = Éditeur dédié : capsules, expérience, karma, S.P.E.C.I.A.L., le bonus permanent de chaque compétence (comme avec les livres de compétences), objets portés et aptitudes. On peut ajouter munitions, objets de soin, pièces de fabrication et aptitudes normales
 
@@ -41922,7 +41922,7 @@ Researched items ({0})
 Peaceful
 = Pacifique
 
-# src/fmt/aot.rs (Attack on Titan)
+# crates/formats_a_c/src/fmt/aot.rs (Attack on Titan)
 
 Funds and the quantity of every item you own.
 = Fonds et quantité de chaque objet possédé.
@@ -41987,7 +41987,7 @@ Raises every raw material in this inventory that you already hold (elements, ref
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg … (avec mf_save*.hg à côté)
 
-# data/games, src/games.rs (open-source sweep games)
+# data/games, crates/games/src/games.rs (open-source sweep games)
 Crypto's DNA, the currency spent on weapon, saucer and ability upgrades.
 = L'ADN de Crypto, la monnaie des améliorations d'armes, de soucoupe et de capacités.
 
@@ -42113,7 +42113,7 @@ Pods collected
 Total score
 = Score total
 
-# data/games, src/games.rs (tycoon games)
+# data/games, crates/games/src/games.rs (tycoon games)
 
 A company's cash, fans and research points are changed in its saved game and in the load menu's summary. Level and staff limit change what the game reads, not what it unlocks.
 = La trésorerie, les fans et les points de recherche d'une entreprise sont modifiés dans sa sauvegarde et dans le résumé du menu de chargement. Le niveau et la limite de personnel changent ce que le jeu lit, pas ce qu'il débloque.
@@ -42163,7 +42163,7 @@ Money, fans, research points, staff limit, and company level.
 file__0.localstorage from AppData\\Local\\Game Dev Tycoon\\Local Storage (the game keeps its saves like a web page does).
 = file__0.localstorage de AppData\\Local\\Game Dev Tycoon\\Local Storage (le jeu enregistre comme une page web).
 
-# data/games, src/fmt/sv4.rs (RollerCoaster Tycoon)
+# data/games, crates/formats_s_t/src/fmt/sv4.rs (RollerCoaster Tycoon)
 
 Dedicated editor: a saved park's cash, bank loan, maximum loan and entrance fee (Added Attractions and Loopy Landscapes parks too); the file's run-length packing is opened and closed for you
 = Éditeur dédié : la trésorerie, le prêt bancaire, le prêt maximal et le prix d'entrée d'un parc enregistré (y compris les parcs d'Added Attractions et de Loopy Landscapes) ; la compression par plages du fichier est ouverte et refermée pour vous
@@ -42174,7 +42174,7 @@ Park finances
 Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.
 = La trésorerie, le prêt et les tarifs sont en unités monétaires entières avec une décimale (le jeu garde des dixièmes). Un scénario joué pour un score peut ne pas l'enregistrer après une modification de la trésorerie.
 
-# src/fmt/hzd.rs, src/games.rs (Horizon Forbidden West)
+# crates/formats_g_l/src/fmt/hzd.rs, crates/games/src/games.rs (Horizon Forbidden West)
 Dedicated editor: metal shards, skill points and every named resource (with a Max crafting materials button), with level and experience shown
 = Éditeur dédié : éclats de métal, points de compétence et chaque ressource nommée (avec un bouton Matériaux d'artisanat au maximum), avec niveau et expérience affichés
 
@@ -43552,7 +43552,7 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Orens
 = Orens
 
-# data/games, src/games.rs: Pillars of Eternity
+# data/games, crates/games/src/games.rs: Pillars of Eternity
 
 <id> <name>.savegame (the Microsoft Store version keeps MobileObjects.save in a folder)
 = <id> <nom>.savegame (la version Microsoft Store range MobileObjects.save dans un dossier)
@@ -47456,7 +47456,7 @@ Only a decrypted GameData.bin works. Ticking a Power Star also marks its mission
 Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
 = Seul un GameData.bin déchiffré fonctionne. Modifier une Étoile de puissance marque aussi la carte du monde comme débloquée, et le contrôle du fichier est recalculé.
 
-# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+# crates/formats_a_c/src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
 = Les compétences vont de 1 à 60. Le jeu donne les récompenses d'une compétence (points d'atout et bonus) à chaque niveau gagné ; changer le niveau ici ne le fait pas, et le baisser ne les retire pas.
 
@@ -49083,7 +49083,7 @@ This world keeps its players in separate files. Open one from the world's player
 Ender chest
 = Ender chest
 
-# src/fmt/sims4.rs
+# crates/formats_s_t/src/fmt/sims4.rs
 
 Satisfaction points
 = Points de satisfaction
@@ -50054,7 +50054,7 @@ Gourds
 Vessels
 = Récipients
 
-# src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
+# crates/formats_a_c/src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
 Bank SDUs go up to 23 and lost loot SDUs up to 8. The bank holds {0} item(s) and the lost loot machine {1} (shown in the game, not here).
 = Les SDU de banque vont jusqu'à 23 et ceux des objets perdus jusqu'à 8. La banque contient {0} objet(s) et la machine des objets perdus {1} (affichés dans le jeu, pas ici).
 
@@ -50601,7 +50601,7 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
-# src/fmt/bethesda.rs
+# crates/engines/src/fmt/bethesda.rs
 Level, gold, attributes, skills, health, fatigue, magicka, factions, inventory and spells of a Morrowind .ess save. Items and spells can be added.
 = Niveau, or, attributs, compétences, santé, fatigue, magie, factions, inventaire et sorts d'une sauvegarde .ess de Morrowind. On peut ajouter des objets et des sorts.
 
@@ -50690,7 +50690,7 @@ Tick a talent to give it, untick it to take it away; talent points aren't change
 Skills learned ({0})
 = Compétences apprises ({0})
 
-# src/fmt/gtasa.rs
+# crates/formats_g_l/src/fmt/gtasa.rs
 
 Garage cars
 = Voitures de garage
@@ -52369,7 +52369,7 @@ Familiarity
 Gear ({0})
 = Équipement ({0})
 
-# src/fmt/totk.rs
+# crates/formats_s_t/src/fmt/totk.rs
 Shields
 = Boucliers
 
@@ -52844,7 +52844,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (compte {1})
 
-# src/fmt/totk.rs
+# crates/formats_s_t/src/fmt/totk.rs
 Dye color
 = Teinte
 
@@ -64087,7 +64087,7 @@ Platinum relics
 Completion
 = Progression
 
-# src/game_ui/isaac.rs, src/games.rs
+# src/game_ui/isaac.rs, crates/games/src/games.rs
 
 Money, health, armor, weapons, ammo, hidden packages, and statistics.
 = Argent, santé, armure, armes, munitions, paquets cachés et statistiques.
@@ -64113,7 +64113,7 @@ No traits.
 Horses
 = Chevaux
 
-# src/fmt/lastremnant.rs
+# crates/formats_g_l/src/fmt/lastremnant.rs
 
 Amulet sockets
 = Emplacements de l'amulette
@@ -82149,7 +82149,7 @@ Knowledge points
 Fiona
 = Fiona
 
-# src/fmt/pc/naruto_storm.rs
+# crates/formats_p_r/src/fmt/pc/naruto_storm.rs
 
 Your Ryo.
 = Vos ryos.
@@ -86764,7 +86764,7 @@ Play count
 Triforce piece
 = Fragment de Triforce
 
-# src/fmt/pc/the_surge.rs
+# crates/formats_p_r/src/fmt/pc/the_surge.rs
 
 Your tech scrap, and the upgrade materials you hold.
 = Votre ferraille technologique et les matériaux d'amélioration que vous avez.
@@ -86823,7 +86823,7 @@ Dedicated editor: tech scrap. Core level and upgrade materials are shown
 Dedicated editor: tech scrap. Core level is shown
 = Éditeur dédié : ferraille technologique. Le niveau du noyau est affiché
 
-# src/fmt/pc/pvz_replanted.rs
+# crates/formats_p_r/src/fmt/pc/pvz_replanted.rs
 
 Money, the Adventure level, game modes and Crazy Dave's shop.
 = Argent, niveau du mode Aventure, modes de jeu et magasin de Crazy Dave.
@@ -86849,7 +86849,7 @@ Crazy Dave's shop
 Dedicated editor: money, Adventure level and completions, game modes and Crazy Dave's shop
 = Éditeur dédié : argent, niveau et fins du mode Aventure, modes de jeu et magasin de Crazy Dave
 
-# src/fmt/pc/darkness2.rs
+# crates/formats_p_r/src/fmt/pc/darkness2.rs
 
 The essence you can spend at a talent shrine.
 = L'essence que vous pouvez dépenser à un autel de talents.
@@ -86869,12 +86869,12 @@ Talents bought
 Darkness guns
 = Armes des Ténèbres
 
-# src/fmt/pc/blood_knights.rs
+# crates/formats_p_r/src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save.
 = autosave0.sav et ses voisins dans Documents\\BloodKnights\\save.
 
-# src/fmt/onimusha2.rs
+# crates/formats_p_r/src/fmt/onimusha2.rs
 
 Slot 17
 = Emplacement 17
@@ -88141,7 +88141,7 @@ Health, the inventory and all 64 item box slots with item and quantity.
 A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, a GameCube save (.gci) or a Nintendo 64 emulator save (.sra or .srm).
 = Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv) de l'un des deux disques, une sauvegarde GameCube (.gci) ou une sauvegarde d'émulateur Nintendo 64 (.sra ou .srm).
 
-# src/fmt/pc/first_light.rs
+# crates/formats_p_r/src/fmt/pc/first_light.rs
 
 Pineapple
 = Ananas

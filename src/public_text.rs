@@ -30,9 +30,9 @@ fn walk(dir: &Path, ext: &str, out: &mut Vec<PathBuf>) {
 #[test]
 fn public_text_does_not_say_how_games_were_checked() {
     let root = Path::new(env!("CARGO_MANIFEST_DIR"));
-    let mut files: Vec<PathBuf> = ["GAMES.md", "README.md", "CHANGELOG.md", "src/games.rs"].iter().map(|f| root.join(f)).collect();
+    let mut files: Vec<PathBuf> = ["GAMES.md", "README.md", "CHANGELOG.md", "crates/games/src/games.rs"].iter().map(|f| root.join(f)).collect();
     walk(&root.join("src/i18n"), "txt", &mut files);
-    walk(&root.join("src/site/i18n"), "txt", &mut files);
+    walk(&root.join("crates/site/src/site/i18n"), "txt", &mut files);
     walk(&root.join("help"), "md", &mut files);
     walk(&root.join("docs"), "html", &mut files);
     let mut found = Vec::new();

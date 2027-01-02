@@ -79,7 +79,7 @@ fn all_skills() -> &'static [Skill] {
             };
             Some(Skill { id, name, needs: listed(needs), with })
         };
-        include_str!("../fmt/data/oni_skills.tsv").lines().filter_map(row).collect()
+        include_str!("data/oni_skills.tsv").lines().filter_map(row).collect()
     })
 }
 
@@ -114,7 +114,7 @@ fn all_traits() -> &'static [Trait] {
             };
             Some(Trait { id, name, group, pack, clashes: listed(clashes) })
         };
-        include_str!("../fmt/data/oni_traits.tsv").lines().filter_map(row).collect()
+        include_str!("data/oni_traits.tsv").lines().filter_map(row).collect()
     })
 }
 
