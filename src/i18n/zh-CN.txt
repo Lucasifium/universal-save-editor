@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = 或右键点击数值 › 在此粘贴
 
+or hold a value's name › Paste here
+= 或长按数值的名称 › 在此粘贴
+
 Forget the copied values
 = 清除复制的数值
 
@@ -38123,8 +38126,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = 存档文件可接受 {0} 到 {1}（游戏可能期望更小的值）。右键可设为最大。
 
+The save file accepts {0} to {1} (the game may expect less).
+= 存档文件可接受 {0} 到 {1}（游戏可能期望更小的值）。
+
 The most the game allows is {0}. Right-click for Max.
 = 游戏允许的最大值为 {0}。右键可设为最大。
+
+The most the game allows is {0}.
+= 游戏允许的最大值为 {0}。
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = 游戏本身的上限未知。数值过高可能会在游戏中引发问题。
@@ -85447,6 +85456,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = 黑底白字，按钮和输入框的边缘更亮。
 
+More tabs ({0})
+= 更多标签页 ({0})
+
 More buttons
 = 更多按钮
 
@@ -86907,3 +86919,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 解锁全部{0}
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= 编辑器无法启动，因为这台电脑没有可用的 OpenGL 2.0 图形支持。虚拟机、远程桌面会话以及没有安装显卡驱动的电脑上会出现这种情况。请安装显卡厂商提供的驱动，或改用 universalsaveeditor.com/app 的浏览器版本。

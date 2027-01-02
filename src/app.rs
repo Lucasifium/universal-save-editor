@@ -53,6 +53,8 @@ mod structured;
 mod side_panels;
 mod welcome;
 mod frame;
+#[cfg(target_os = "macos")]
+mod mac_quit;
 mod text_view;
 mod modal;
 mod game_picker;
@@ -322,6 +324,9 @@ pub struct App {
     game_find: String,
     game_find_idx: usize,
     focus_game_find: bool,
+    /// On a phone the find box is folded behind a button; this is whether it is out.
+    game_find_open: bool,
+    fingers: crate::touch::Fingers,
     text_find: text_view::TextFind,
     /// Tree search: pointers kept for (search, model_gen, edit_gen).
     tree_visible: Option<(HashSet<String>, (String, u64, u64))>,
@@ -425,6 +430,8 @@ pub struct App {
 
 impl App {
     pub fn new(cc: &eframe::CreationContext<'_>, initial: Option<PathBuf>) -> Self {
+        #[cfg(target_os = "macos")]
+        mac_quit::ask_first(&cc.egui_ctx);
         let settings = Settings::load();
         crate::i18n::set(settings.language.as_deref());
         if crate::i18n::current().cjk && !theme::cjk_available() {
@@ -513,6 +520,8 @@ impl App {
             game_find: String::new(),
             game_find_idx: 0,
             focus_game_find: false,
+            game_find_open: false,
+            fingers: crate::touch::Fingers::start(),
             text_find: text_view::TextFind::default(),
             tree_visible: None,
             tree_reveal: None,
@@ -902,3 +911,5 @@ mod cairn_label_tests {
 
 #[cfg(test)]
 pub(crate) mod layout_tests;
+#[cfg(test)]
+mod touch_tests;

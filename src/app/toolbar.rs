@@ -40,7 +40,7 @@ impl App {
         // buttons stay at the top beside its first line.
         let one_line = fits || !self.note_open;
         let layout = egui::Layout::left_to_right(if one_line { egui::Align::Center } else { egui::Align::Min });
-        let height = ui.spacing().interact_size.y.max(crate::widgets::MIN_TARGET);
+        let height = ui.spacing().interact_size.y.max(crate::touch::target());
         ui.allocate_ui_with_layout(egui::vec2(ui.available_width(), height), layout, |ui| {
             let text_w = (ui.available_width() - dismiss_w - if fits { 0.0 } else { more_w } - 4.0).max(80.0);
             // On one line the text gets the whole height of the row to sit in the middle of.
@@ -143,6 +143,10 @@ impl App {
     pub(super) fn toolbar(&mut self, ui: &mut egui::Ui) {
         if narrow(ui) {
             return self.phone_toolbar(ui);
+        }
+        if crate::touch::on() {
+            // A button with only an icon is wide enough for a finger.
+            ui.spacing_mut().button_padding.x = 18.0;
         }
         ui.add_space(4.0);
         let chips = self.chips(ui.ctx());
@@ -284,7 +288,9 @@ impl App {
         ui.horizontal(|ui| {
             // Finger-sized buttons.
             ui.spacing_mut().button_padding = egui::vec2(12.0, 7.0);
-            let m = ui.menu_button(RichText::new(icon::MENU).family(theme::icons_family()).size(20.0), |ui| {
+            let least = egui::Vec2::splat(if crate::touch::on() { 48.0 } else { 0.0 });
+            let menu = egui::Button::new(RichText::new(icon::MENU).family(theme::icons_family()).size(20.0)).min_size(least);
+            let m = egui::menu::menu_custom_button(ui, menu, |ui| {
                 ui.spacing_mut().button_padding = egui::vec2(10.0, 8.0);
                 self.menus(ui);
             })
@@ -293,10 +299,13 @@ impl App {
             widgets::named(m, egui::WidgetType::Button, tr("Menu")).on_hover_text(tr("Menu"));
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 self.save_button(ui);
-                if self.doc.is_some() && widgets::symbol_button(ui, "\u{00D7}", tr("Close save"), &crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
+                // On the narrowest touch screens it would leave no room for the file's name; the
+                // File menu has it too.
+                let roomy = !crate::touch::on() || ui.ctx().screen_rect().width() >= 400.0;
+                if self.doc.is_some() && roomy && widgets::symbol_button(ui, "\u{00D7}", tr("Close save"), &crate::platform::keys(tr("Close this save and go back to the start page (Ctrl+W)"))).clicked() {
                     self.close_clicked();
                 }
-                let b = add_if(ui, !self.undo.is_empty(), egui::Button::new(RichText::new(icon::UNDO).family(theme::icons_family()).size(17.0)));
+                let b = add_if(ui, !self.undo.is_empty(), egui::Button::new(RichText::new(icon::UNDO).family(theme::icons_family()).size(17.0)).min_size(least));
                 if widgets::named(b, egui::WidgetType::Button, tr("Undo")).on_hover_text(tr("Undo")).clicked() {
                     self.undo_redo(true);
                 }
@@ -420,7 +429,8 @@ impl App {
             }
             // A narrower window has this only in the Help menu.
             if self.tab == Tab::Game && self.doc.as_ref().is_some_and(|d| d.game.is_some()) && ui.ctx().screen_rect().width() >= FOLD_W {
-                let text = theme::caption(tr(help::EDITOR_WRONG)).weak();
+                // Small letters need more than the weak text colour to stand out.
+                let text = theme::caption(tr(help::EDITOR_WRONG)).color(theme::dim(ui));
                 if widgets::named(ui.add(widgets::small(text).frame(false)), egui::WidgetType::Link, tr(help::EDITOR_WRONG)).on_hover_text(tr(help::EDITOR_WRONG_HINT)).clicked() {
                     self.report_editor(ui.ctx());
                 }
@@ -529,7 +539,9 @@ fn cut_middle(text: &str, room: f32, width: impl Fn(&str) -> f32) -> String {
 /// `ui.add_enabled` for a button Tab has to get past: egui drops the focus on a disabled control
 /// that could take it, and Tab then starts over at the first menu.
 fn add_if(ui: &mut egui::Ui, enabled: bool, button: egui::Button) -> egui::Response {
-    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()) })
+    // On the usual fill of a disabled button the faded text is too faint in the light theme.
+    let off = ui.visuals().panel_fill;
+    ui.add_enabled(enabled, if enabled { button } else { button.sense(egui::Sense::hover()).fill(off) })
 }
 
 /// The width of a button showing `glyph` and `text` (either can be empty).

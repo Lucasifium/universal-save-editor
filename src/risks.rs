@@ -19,6 +19,23 @@ pub fn worth_saying(note: &str, new: Option<&serde_json::Value>, cap: Option<f64
     number.is_some_and(|n| n > cap.unwrap_or(ORDINARY))
 }
 
+/// The note for the value `v` at `ptr`, where it is worth saying: with the limit the game is known
+/// to have (`most`), or else the one the save's own format gives.
+pub fn note_for(kind: &str, tree: Option<&crate::tree::TreeDoc>, most: Option<i64>, ptr: &str, v: &serde_json::Value) -> Option<&'static str> {
+    note(kind, ptr).filter(|n| worth_saying(n, Some(v), known_cap(tree, most, ptr)))
+}
+
+/// The cap the game is known to put on the value at `ptr`.
+pub fn known_cap(tree: Option<&crate::tree::TreeDoc>, most: Option<i64>, ptr: &str) -> Option<f64> {
+    if let Some(most) = most {
+        return Some(most as f64);
+    }
+    let (lo, hi) = tree.filter(|t| !t.no_known_limit(ptr))?.range(ptr)?;
+    let top = hi.as_f64()?;
+    // The range of the type that stores it is no limit of the game's.
+    (!crate::number_input::is_type_range(&lo, &hi) && top < 1e8).then_some(top)
+}
+
 struct Rule {
     /// The save kind must contain this (case-insensitive); empty: any kind.
     kind: &'static str,
@@ -159,6 +176,9 @@ mod tests {
     #[test]
     fn notes_match_by_key_and_kind() {
         assert!(note("JSON", "/player/gold").unwrap().contains("overflow"));
+        let said = |most, v: u64| note_for("JSON", None, most, "/player/gold", &serde_json::json!(v)).is_some();
+        assert!(!said(None, 500) && said(None, 2_000_000_000));
+        assert!(!said(Some(9_999), 9_999) && said(Some(9_999), 10_000));
         assert!(note("JSON", "/player/Level").unwrap().contains("level"));
         assert!(note("JSON", "/player/name").is_none());
         assert!(note("JSON", "/player/goldMax").is_none(), "limits aren't amounts");
