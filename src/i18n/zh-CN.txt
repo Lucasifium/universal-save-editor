@@ -94444,3 +94444,9 @@ This save
 
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = 编辑器无法启动，因为这台电脑没有可用的 OpenGL 2.0 图形支持。虚拟机、远程桌面会话以及没有安装显卡驱动的电脑上会出现这种情况。请安装显卡厂商提供的驱动，或改用 universalsaveeditor.com/app 的浏览器版本。
+
+Metal Gear Solid V
+= Metal Gear Solid V
+
+Total War
+= Total War
