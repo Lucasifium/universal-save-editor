@@ -1,8 +1,9 @@
 name = "Vikings: Wolves of Midgard"
 tab = "Clan"
-accent = [150, 100, 50]
+color = "copper"
 markers = ["/playerStorage/data/0/goldStor", "/playerStorage/data/0/ironStor"]
-subtitle = 'game_*.sav from %USERPROFILE%\AppData\LocalLow\Games Farm s_r_o_\Vikings_ Wolves of Midgard\saves. Gold, iron, steel, blood and jotunjarn, the ores, level, skill points, trophies and how far the village is built.'
+subtitle = "Gold, iron, steel, blood and jotunjarn, the ores, level, skill points, trophies and how far the village is built."
+place = 'game_*.sav from %USERPROFILE%\AppData\LocalLow\Games Farm s_r_o_\Vikings_ Wolves of Midgard\saves.'
 tiles = [
     ["Gold", "/playerStorage/data/0/goldStor"],
     ["Iron", "/playerStorage/data/0/ironStor"],

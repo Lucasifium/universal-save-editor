@@ -1,9 +1,10 @@
 name = "Advance Wars"
 tab = "Saved game"
-accent = [200, 90, 40]
+color = "coral"
 kind = "Advance Wars save"
 markers = ["/Save/Coins", "/COs"]
-subtitle = '''An emulator's .sav file. Coins, points, COs, maps, campaign ranks and War Room records of the newest save.'''
+subtitle = "Coins, points, COs, maps, campaign ranks and War Room records of the newest save."
+place = "An emulator's .sav file."
 tiles = [
     ["Coins", "/Save/Coins"],
     ["Points", "/Save/Points"],

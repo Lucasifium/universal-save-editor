@@ -1,9 +1,10 @@
 name = "The Last of Us Part I"
 tab = "Characters"
-accent = [110, 130, 80]
+color = "leaf"
 kind = "The Last of Us Part I save"
 markers = ["/Player"]
-subtitle = '''USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>. Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon.'''
+subtitle = "Health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds in each weapon."
+place = 'USR-DATA from %USERPROFILE%\Saved Games\The Last of Us Part I\users\<id>\savedata\SAVEFILE<slot>.'
 
 [[tables]]
 title = "Player"

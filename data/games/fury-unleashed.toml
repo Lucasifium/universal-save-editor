@@ -1,9 +1,10 @@
 name = "Fury Unleashed"
 tab = "Hero"
-accent = [230, 120, 40]
+color = "copper"
 kind = "XML"
 markers = ["/Root/HeroLevel", "/Root/ActualSkillPoints", "/Root/HS.InkCollected"]
-subtitle = 'SaveGame.sav from AppData\LocalLow\Awesome Games Studio\Fury Unleashed. Hero level, skill points, skill levels and totals.'
+subtitle = "Hero level, skill points, skill levels and totals."
+place = 'SaveGame.sav from AppData\LocalLow\Awesome Games Studio\Fury Unleashed.'
 tiles = [
     ["Hero level", "/Root/HeroLevel"],
     ["Skill points", "/Root/ActualSkillPoints"],

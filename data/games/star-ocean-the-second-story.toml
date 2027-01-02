@@ -1,8 +1,9 @@
 name = "Star Ocean: The Second Story"
 tab = "Party"
-accent = [70, 100, 190]
+color = "blue"
 kind = "Star Ocean: The Second Story save"
 markers = ["/General/Fol"]
+subtitle = "Money, every character's level and stats, skills."
 
 [[sections]]
 title = "General"

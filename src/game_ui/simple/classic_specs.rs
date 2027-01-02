@@ -23,10 +23,12 @@ const GUN: &[(&str, &str)] = &[
 const GTA5: Spec = Spec {
     name: "Grand Theft Auto V",
     tab: "Characters",
-    accent: (90, 150, 80),
+    color: "leaf",
     kind: Some(crate::fmt::gta5::KIND),
     markers: &["/Characters/Michael/Cash ($)"],
-    subtitle: tx("SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited). Turn cloud saves off in the Rockstar Games Launcher first, or the old save may come back. Collectible counts, the checklist and the completion figure are kept in step with each other. Ticking the checklist changes the record only: it doesn't play the activity for you."),
+    subtitle: tx("Money, health, armor, wanted level, skills, weapons, businesses, collectibles, statistics, and time of day."),
+    place: tx("SGTA5nnnn in Documents\\Rockstar Games\\GTA V\\Profiles\\<id> (story mode on PC; GTA Online is kept on Rockstar's servers and can't be edited)."),
+    note: tx("Turn cloud saves off in the Rockstar Games Launcher first, or the old save may come back. Ticking the checklist changes the record only: it doesn't play the activity for you."),
     tiles: &[
         ("Michael", "/Characters/Michael/Cash ($)"),
         ("Franklin", "/Characters/Franklin/Cash ($)"),
@@ -100,10 +102,12 @@ const GTA5: Spec = Spec {
 const GTA3_DE: Spec = Spec {
     name: "Grand Theft Auto III - The Definitive Edition",
     tab: "Player",
-    accent: (70, 110, 150),
+    color: "blue",
     kind: Some(crate::fmt::gtade::KIND_III),
     markers: &["/Player/Money", "/World/Weather"],
-    subtitle: tx("GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>. The save has no health, armor or weapons in it: the game hands those out again when it loads. Ticking a stunt jump also adds its point to the progress."),
+    subtitle: tx("Money, hidden packages, stunt jumps, mission rewards, time of day, weather, and statistics."),
+    place: tx("GTA3sfN.sav in Documents\\Rockstar Games\\GTA III Definitive Edition\\Profiles\\<id>."),
+    note: "",
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Progress made"), "/Statistics/Progress made"), (tx("Hidden packages collected"), "/Player/Hidden packages collected")],
     sections: &[
         Section {
@@ -157,10 +161,12 @@ const GTA3_DE: Spec = Spec {
 const GTAVC_DE: Spec = Spec {
     name: "Grand Theft Auto: Vice City - The Definitive Edition",
     tab: "Player",
-    accent: (240, 110, 170),
+    color: "orchid",
     kind: Some(crate::fmt::gtade::KIND_VC),
     markers: &["/Player/Money", "/World/Weather"],
-    subtitle: tx("GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>. A weapon picked for a slot comes with ammo."),
+    subtitle: tx("A weapon picked for a slot comes with ammo."),
+    place: tx("GTAVCsfN.sav in Documents\\Rockstar Games\\GTA Vice City Definitive Edition\\Profiles\\<id>."),
+    note: "",
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Health"), "/Player/Health"), (tx("Armor"), "/Player/Armor"), (tx("Progress made"), "/Statistics/Progress made")],
     sections: &[
         Section {
@@ -239,10 +245,12 @@ const GTAVC_DE: Spec = Spec {
 const GTASA_DE: Spec = Spec {
     name: "Grand Theft Auto: San Andreas - The Definitive Edition",
     tab: "Player",
-    accent: (220, 140, 50),
+    color: "copper",
     kind: Some(crate::fmt::gtade::KIND_SA),
     markers: &["/Player/Money", "/World/Weather"],
-    subtitle: tx("GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>. The story table says which mission each contact offers next. Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup."),
+    subtitle: tx("The story table says which mission each contact offers next."),
+    place: tx("GTASAsfN.sav in Documents\\Rockstar Games\\GTA San Andreas Definitive Edition\\Profiles\\<id>."),
+    note: tx("Skipping missions leaves out everything they would have changed, such as new areas and contacts, so keep a backup."),
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Health"), "/Player/Health"), (tx("Armor"), "/Player/Armor"), (tx("Respect"), "/Body/Respect")],
     sections: &[
         Section {
@@ -368,10 +376,12 @@ const fn nnk2_items(title: &'static str, path: &'static str, max: Option<&'stati
 const NINOKUNI2: Spec = Spec {
     name: "Ni no Kuni II: Revenant Kingdom",
     tab: "Kingdom",
-    accent: (60, 130, 170),
+    color: "sky",
     kind: Some(crate::fmt::ninokuni2::KIND),
     markers: &["/Save/Guilders"],
-    subtitle: tx("data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote. Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Turn Steam Cloud off for this game first, or the old save may come back. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists."),
+    subtitle: tx("Money, difficulty, experience, HP, MP, items, ingredients, and materials."),
+    place: tx("data.bin in the USERDATA00 … USERDATA31 and AUTOSAVE folders of Steam\\userdata\\<account>\\589360\\remote."),
+    note: tx("Every item is listed, held or not: give one you don't have a count to add it, or set a count to 0 to take the item out. Saves from before the expansions have room for fewer items, so some you don't have are missing from their lists. Turn Steam Cloud off for this game first, or the old save may come back."),
     tiles: &[
         (tx("Guilders"), "/Save/Guilders"),
         (tx("Kingsguilders"), "/Save/Kingsguilders"),
@@ -428,10 +438,12 @@ const NINOKUNI2: Spec = Spec {
 const JADE: Spec = Spec {
     name: "Jade Empire: Special Edition",
     tab: "Character",
-    accent: (70, 150, 120),
+    color: "jade",
     kind: Some(crate::fmt::jade::KIND),
     markers: &["/Character/Body"],
-    subtitle: tx("save.sac in the save\\<save name> folders where the game is installed. Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points."),
+    subtitle: tx("Money, level, experience, attributes, alignment, health, chi, focus, appearance, and follower levels."),
+    place: tx("save.sac in the save\\<save name> folders where the game is installed."),
+    note: tx("Alignment runs from 0 (Closed Fist) to 255 (Open Palm), with 128 in the middle. Raising the level here gives no attribute points by itself: set those under Unspent attribute points."),
     tiles: &[
         (tx("Silver"), "/Character/Silver"),
         (tx("Level"), "/Character/Level"),

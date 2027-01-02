@@ -1,8 +1,9 @@
 name = "Super Dragon Ball Heroes: World Mission (Switch)"
 tab = "Player"
-accent = [210, 120, 30]
+color = "copper"
 kind = "Super Dragon Ball Heroes World Mission save"
 markers = []
+subtitle = "Zeni, tickets and items."
 
 [[sections]]
 title = "Player"

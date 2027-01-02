@@ -1,9 +1,10 @@
 name = "Sword and Fairy 3"
 tab = "Party"
-accent = [60, 120, 190]
+color = "blue"
 kind = "Sword and Fairy 3 save"
 markers = ["/Heroes", "/Items"]
-subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''
+subtitle = "Money and the party's levels, experience and health."
+place = "A saved game from the game's save folder."
 tiles = [
     ["Money", "/Game/Money"],
     ["Play time", "/Game/Play time"],

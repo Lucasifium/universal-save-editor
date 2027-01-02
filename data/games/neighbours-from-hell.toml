@@ -1,9 +1,10 @@
 name = "Neighbours From Hell"
 tab = "Episodes"
-accent = [210, 130, 60]
+color = "copper"
 kind = "Neighbours From Hell progress"
 markers = ["/Episodes"]
-subtitle = '''userdata.ngh from <install folder>. The state and rating of every episode.'''
+subtitle = "The state and rating of every episode."
+place = "userdata.ngh from <install folder>."
 
 [[tables]]
 title = "Episodes"

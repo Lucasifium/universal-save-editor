@@ -1,9 +1,10 @@
 name = "Luigi's Mansion 2 HD (Switch)"
 tab = "Luigi"
-accent = [70, 150, 70]
+color = "leaf"
 kind = "Luigi's Mansion 2 HD save"
 markers = []
-subtitle = "A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems."
+subtitle = "You can change treasure, upgrades, mission grades, Boos, ghosts and gems."
+place = "A Switch save from an emulator or a dump (profile1.txt)."
 
 [[sections]]
 title = "Luigi"

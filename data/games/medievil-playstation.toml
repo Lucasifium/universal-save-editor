@@ -1,9 +1,10 @@
 name = "MediEvil (PlayStation)"
 tab = "Dan"
-accent = [90, 120, 80]
+color = "leaf"
 kind = "MediEvil (PlayStation) save"
 markers = ["/Dan/Gold", "/Weapons/Longbow arrows"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields."
+subtitle = "You can change gold, health, weapons and shields."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Gold", "/Dan/Gold"],
     ["Health", "/Dan/Health"],

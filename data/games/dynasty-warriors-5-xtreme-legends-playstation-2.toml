@@ -1,9 +1,10 @@
 name = "Dynasty Warriors 5: Xtreme Legends (PlayStation 2)"
 tab = "Officers"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Dynasty Warriors 5: Xtreme Legends save"
 markers = ["/Officers/Zhao Yun/Life", "/Items/Peacock Amulet"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, and items."
+subtitle = "You can change every officer's stats and points, and items."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
 ]
 

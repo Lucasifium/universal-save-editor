@@ -41,7 +41,7 @@ impl App {
         let mut found = vec![];
         ui.horizontal_wrapped(|ui| {
             let hint = tr("Find\u{2026}");
-            let r = ui.add(TextEdit::singleline(&mut f.text).id(egui::Id::new("text_find_box")).hint_text(hint).desired_width(220.0));
+            let r = ui.add(crate::widgets::line_edit(&mut f.text).id(egui::Id::new("text_find_box")).hint_text(hint).desired_width(220.0));
             let r = widgets::named(r, egui::WidgetType::TextEdit, hint);
             if std::mem::take(&mut self.focus_search) {
                 r.request_focus();

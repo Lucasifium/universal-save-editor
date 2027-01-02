@@ -348,7 +348,7 @@ impl App {
                 strip(ui, theme::WARN, |ui| {
                     let text = crate::i18n::trf("A new version is available: {0} (you have {1}).", &[&v, &env!("CARGO_PKG_VERSION")]);
                     ui.add(egui::Label::new(RichText::new(text).color(theme::fg(ui, theme::WARN))).wrap());
-                    ui.hyperlink_to(tr("Download"), crate::update::release_url(&v));
+                    crate::touch::hyperlink_to(ui, tr("Download"), crate::update::release_url(&v));
                     if ui.button(tr("Dismiss")).on_hover_text(tr("Hide this until a newer version comes out.")).clicked() {
                         dismiss_update = true;
                     }

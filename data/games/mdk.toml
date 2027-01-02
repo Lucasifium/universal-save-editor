@@ -1,9 +1,10 @@
 name = "MDK"
 tab = "Player"
-accent = [90, 140, 110]
+color = "jade"
 kind = "MDK save"
 markers = ["/Player"]
-subtitle = '''*.SAV from Saves. Health and the next level.'''
+subtitle = "Health and the next level."
+place = "*.SAV from Saves."
 tiles = [
     ["Health", "/Player/Health"],
     ["Next level", "/Player/Next level"],

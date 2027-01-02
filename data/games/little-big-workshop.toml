@@ -1,9 +1,10 @@
 name = "Little Big Workshop"
 tab = "Factory"
-accent = [230, 150, 60]
+color = "copper"
 kind = "XML"
 markers = ["/saveData/object/=?@id=EconomyManager/data/@money", "/saveData/object/=?@id=TechManager/saveables/currencies_amount"]
-subtitle = '''A .save file from %USERPROFILE%\AppData\LocalLow\Mirage Game Studios\Little Big Workshop\saves. Money and development points.'''
+subtitle = "Money and development points."
+place = 'A .save file from %USERPROFILE%\AppData\LocalLow\Mirage Game Studios\Little Big Workshop\saves.'
 tiles = [
     ["Money", "/saveData/object/=?@id=EconomyManager/data/@money"],
     ["Development points", "/saveData/object/=?@id=TechManager/saveables/currencies_amount/object/data/@value"],

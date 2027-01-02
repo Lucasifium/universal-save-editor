@@ -1,9 +1,10 @@
 name = "Hunting Simulator 2"
 tab = "Hunter"
-accent = [150, 170, 90]
+color = "leaf"
 kind = "Unreal Engine save (HunterSaveGame)"
 markers = ["/Credits", "/LicenseSaveData"]
-subtitle = 'HSSave.sav from AppData\Local\Hunter2\Saved\SaveGames. Your credits, the shots fired, animals spotted and tracks inspected, and the time played. Licences, weapons and gear stay in the Tree.'
+subtitle = "Your credits, the shots fired, animals spotted and tracks inspected, and the time played."
+place = 'HSSave.sav from AppData\Local\Hunter2\Saved\SaveGames.'
 tiles = [
     ["Credits", "/Credits"],
     ["Animals spotted", "/AnimalsSpotted"],

@@ -1,9 +1,10 @@
 name = "FEDA: The Emblem of Justice (SNES, emulator saves)"
 tab = "Characters"
-accent = [60, 110, 160]
+color = "blue"
 kind = "FEDA save"
 markers = ["/Characters/Brian/Experience"]
-subtitle = "A Super Nintendo save from an emulator or a cartridge."
+subtitle = "The experience of each character, with their level, HP and MP."
+place = "A Super Nintendo save from an emulator or a cartridge."
 
 [[tables]]
 title = "Characters"

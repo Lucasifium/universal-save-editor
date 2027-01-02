@@ -1,9 +1,10 @@
 name = "Madballs in Babo: Invasion"
 tab = "Babo"
-accent = [120, 190, 60]
+color = "leaf"
 kind = "SQLite database"
 markers = ["/Profiles/0/NbLives", "/Profiles/0/CampaignScore", "/Stats"]
-subtitle = 'udata.dat from Steam\userdata\<account>\25700\remote. Lives, campaign score and every statistic.'
+subtitle = "Lives, campaign score and every statistic."
+place = 'udata.dat from Steam\userdata\<account>\25700\remote.'
 tiles = [
     ["Lives", "/Profiles/0/NbLives"],
     ["Campaign score", "/Profiles/0/CampaignScore"],

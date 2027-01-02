@@ -1,9 +1,10 @@
 name = "République"
 tab = "Hope"
-accent = [180, 70, 80]
+color = "rose"
 kind = "République save"
 markers = ["/Currency", "/Hacker level"]
-subtitle = '''UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save. The money Hope can spend.'''
+subtitle = "The money Hope can spend."
+place = 'UserSlot<n>_Player.save (one file per slot) from %USERPROFILE%\AppData\LocalLow\Camouflaj\R__publique\<account>\Save.'
 tiles = [
     ["Currency", "/Currency"],
     ["Hacker level", "/Hacker level"],

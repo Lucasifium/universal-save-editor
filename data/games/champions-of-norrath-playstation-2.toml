@@ -1,9 +1,10 @@
 name = "Champions of Norrath (PlayStation 2)"
 tab = "Champion"
-accent = [60, 120, 110]
+color = "teal"
 kind = "Champions of Norrath save"
 markers = ["/Champion/Gold", "/Champion/Strength"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana."
+subtitle = "You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Level", "/Champion/Level"],
     ["EXP", "/Champion/EXP"],

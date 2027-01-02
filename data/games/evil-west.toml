@@ -1,9 +1,10 @@
 name = "Evil West"
 tab = "Jesse"
-accent = [190, 60, 40]
+color = "coral"
 kind = "Unreal Engine save (HMPlayerSaveGame)"
 markers = ["/SaveGame/AccumulatedXP", "/SaveGame/AvailablePerkPoints", "/SaveGame/CurrentLevel"]
-subtitle = 'PlayerStateSave.sav from AppData\Local\HighMoon\Saved\SaveGames. Experience, level, perk points and money.'
+subtitle = "Experience, level, perk points and money."
+place = 'PlayerStateSave.sav from AppData\Local\HighMoon\Saved\SaveGames.'
 tiles = [
     ["Perk points", "/SaveGame/AvailablePerkPoints"],
     ["Level", "/SaveGame/CurrentLevel"],

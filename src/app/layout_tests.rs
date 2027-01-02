@@ -27,7 +27,7 @@ pub(crate) fn cut_off_text(out: &egui::FullOutput) -> Vec<String> {
     bad
 }
 
-fn input(w: f32, h: f32) -> egui::RawInput {
+pub(super) fn input(w: f32, h: f32) -> egui::RawInput {
     egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h))), ..Default::default() }
 }
 
@@ -83,7 +83,7 @@ fn find_my_games_saves_fits_every_size() {
     assert!(problems.is_empty(), "{} layout problems:\n{}", problems.len(), problems.iter().take(40).cloned().collect::<Vec<_>>().join("\n"));
 }
 
-fn window() -> egui::Context {
+pub(super) fn window() -> egui::Context {
     let ctx = egui::Context::default();
     theme::install_fonts(&ctx);
     theme::apply(&ctx, true);
@@ -91,7 +91,7 @@ fn window() -> egui::Context {
 }
 
 /// A Hollow Knight save as plain JSON: a header card with tiles and several panels.
-fn knight_save(tag: &str) -> PathBuf {
+pub(super) fn knight_save(tag: &str) -> PathBuf {
     let dir = std::env::temp_dir().join(format!("use-phone-{tag}-{}", std::process::id()));
     let _ = std::fs::remove_dir_all(&dir);
     std::fs::create_dir_all(&dir).unwrap();
@@ -101,11 +101,11 @@ fn knight_save(tag: &str) -> PathBuf {
     path
 }
 
-fn panel_rect(ctx: &egui::Context, id: &str) -> Option<egui::Rect> {
+pub(super) fn panel_rect(ctx: &egui::Context, id: &str) -> Option<egui::Rect> {
     egui::containers::panel::PanelState::load(ctx, egui::Id::new(id)).map(|p| p.rect)
 }
 
-fn run_frames(app: &mut App, ctx: &egui::Context, w: f32, h: f32, n: usize) -> egui::FullOutput {
+pub(super) fn run_frames(app: &mut App, ctx: &egui::Context, w: f32, h: f32, n: usize) -> egui::FullOutput {
     let mut last = None;
     for _ in 0..n {
         let mut raw = input(w, h);
@@ -403,7 +403,7 @@ fn a_dismissed_file_note_stays_hidden_and_comes_back_from_the_view_menu() {
 }
 
 /// Every piece of text a frame painted, with where it sits, in reading order.
-fn text_layout(out: &egui::FullOutput) -> Vec<(String, [i32; 4])> {
+pub(super) fn text_layout(out: &egui::FullOutput) -> Vec<(String, [i32; 4])> {
     let mut v = vec![];
     for cs in &out.shapes {
         let mut stack = vec![&cs.shape];
@@ -480,6 +480,14 @@ fn ctrl_page_keys_step_through_the_section_tabs() {
     assert_eq!((app.tab == Tab::Game, app.game_section.as_str()), (true, titles[0].as_str()));
 }
 
+fn texts_of(s: &egui::Shape, out: &mut Vec<String>) {
+    match s {
+        egui::Shape::Vec(v) => v.iter().for_each(|s| texts_of(s, out)),
+        egui::Shape::Text(t) => out.push(t.galley.text().to_string()),
+        _ => {}
+    }
+}
+
 /// The window around the game screens (start page, toolbar, dialogs) keeps its text readable in
 /// every theme, with 7:1 in the high contrast one.
 #[test]
@@ -508,8 +516,57 @@ fn the_window_and_its_dialogs_have_enough_contrast() {
                 for p in crate::layout_check::faint_text(&out, &theme::visuals(look), least) {
                     bad.push(format!("{look:?} save open={open} {cmd:?}: {p}"));
                 }
+                if open && cmd.is_none() {
+                    // The small line at the bottom is among the texts checked above.
+                    let mut texts = vec![];
+                    out.shapes.iter().for_each(|s| texts_of(&s.shape, &mut texts));
+                    assert!(texts.iter().any(|t| t == super::help::EDITOR_WRONG), "{look:?}: {texts:?}");
+                    // Nothing to save, undo or redo yet: dimmed, but still readable.
+                    let (faint, seen) = crate::layout_check::faint_disabled(&out, &theme::visuals(look), 3.0);
+                    bad.extend(faint.iter().map(|p| format!("{look:?} disabled: {p}")));
+                    for name in ["Save", "Undo", "Redo"] {
+                        assert!(seen.iter().any(|t| t.contains(name)), "{look:?}: {name} among {seen:?}");
+                    }
+                }
             }
         }
     }
     assert!(bad.is_empty(), "{} pieces of text are hard to read:\n{}", bad.len(), bad.join("\n"));
+}
+
+/// Where a screen leaves more than a third of a wide window empty, the Changes list has its
+/// place under the values; on a phone or under a long screen it opens at the side, when asked.
+#[test]
+fn short_screens_have_the_changes_list_under_the_values() {
+    crate::i18n::set(Some("en"));
+    let path = knight_save("dock");
+    let ctx = window();
+    let mut app = App::with(&ctx, Settings::default());
+    app.load(&path);
+    let texts = |out: &egui::FullOutput| text_layout(out).into_iter().map(|(t, _)| t).collect::<Vec<_>>();
+    let list = |out: &egui::FullOutput| texts(out).iter().any(|t| t == "Since you opened or last saved this file.");
+    let (w, h) = (1150.0, 1600.0);
+    let out = run_frames(&mut app, &ctx, w, h, 4);
+    assert!(app.dock.is_some() && !list(&out), "nothing to list yet");
+    app.apply_edit("/playerData/geo".into(), json!(5000), 0.0);
+    let out = run_frames(&mut app, &ctx, w, h, 4);
+    assert!(list(&out) && app.changes_shown(), "the change is listed under the values");
+    assert!(panel_rect(&ctx, "changes").is_none(), "and not at the side too");
+    assert!(cut_off_text(&out).is_empty(), "{:?}", cut_off_text(&out));
+    // The place stays the same from frame to frame.
+    let dock = app.dock;
+    run_frames(&mut app, &ctx, w, h, 5);
+    assert_eq!(app.dock, dock);
+    // Closed, it stays closed until it is asked for.
+    app.set_changes_shown(false);
+    app.apply_edit("/playerData/geo".into(), json!(5001), 0.0);
+    assert!(!list(&run_frames(&mut app, &ctx, w, h, 4)));
+    for (w, h) in [(1150.0, 420.0), (420.0, 1600.0)] {
+        app.set_changes_shown(false);
+        app.dock_closed = false;
+        let out = run_frames(&mut app, &ctx, w, h, 4);
+        assert!(app.dock.is_none() && !list(&out), "{w} x {h}: no room under the values");
+        app.set_changes_shown(true);
+        assert!(list(&run_frames(&mut app, &ctx, w, h, 4)) && panel_rect(&ctx, "changes").is_some());
+    }
 }

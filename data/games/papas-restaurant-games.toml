@@ -1,9 +1,10 @@
 name = "Papa's restaurant games"
 tab = "Restaurant"
-accent = [200, 70, 60]
+color = "coral"
 kind = "AMF3 object"
 markers = ["/gameSKU", "/tips", "/rank"]
-subtitle = '''<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.'''
+subtitle = "Tips, tickets, rank and day in each restaurant."
+place = "<name>_rank<N>.papa, the save file the game exports."
 tiles = [
     ["Tips", "/tips"],
     ["Rank", "/rank"],

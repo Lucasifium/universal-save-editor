@@ -1,9 +1,10 @@
 name = "Star Wars Jedi Knight: Dark Forces II"
 tab = "Kyle"
-accent = [70, 120, 190]
+color = "blue"
 kind = "Jedi Knight save"
 markers = ["/Supplies/Shields"]
-subtitle = '''A .jks file from the folder of a player. Shields, ammo, weapons and Force powers.'''
+subtitle = "Shields, ammo, weapons and Force powers."
+place = "A .jks file from the folder of a player."
 tiles = [
     ["Shields", "/Supplies/Shields"],
     ["Force mana", "/Supplies/Force mana"],

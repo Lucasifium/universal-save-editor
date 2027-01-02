@@ -110,7 +110,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
             ui.horizontal_wrapped(|ui| {
                 ui.label(tr("Filter:"));
-                ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("e.g. blueprint, boss")).desired_width(180.0));
+                ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("e.g. blueprint, boss")).desired_width(180.0));
                 if ui.button(trf("Tick all shown ({0})", &[&shown.len()])).clicked() {
                     for f in &shown {
                         if !new.iter().any(|h| h == f) {

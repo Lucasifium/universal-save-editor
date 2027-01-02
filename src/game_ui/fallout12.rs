@@ -45,7 +45,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
     let game = cx.text("/Save/Game").unwrap_or_else(|| "Fallout".into());
     let name = cx.text("/Save/Character name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Vault Dweller".into());
-    let mut sub = vec![game.clone()];
+    let mut sub = vec![game];
     for p in ["/Character/Gender", "/Save/Map", "/Save/Game date"] {
         if let Some(t) = cx.text(p).filter(|t| !t.is_empty()) {
             sub.push(t);
@@ -54,9 +54,13 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(a) = cx.int("/Character/Age") {
         sub.insert(2, trf("age {0}", &[&a]));
     }
-    ui.label(RichText::new(trf("{0} \u{2014} PERSONNEL RECORD", &[&game])).monospace().size(crate::theme::size::CAPTION).color(DIM));
-    ui.label(RichText::new(name.to_uppercase()).monospace().size(crate::theme::size::TITLE).strong());
-    ui.label(RichText::new(sub.join("  \u{00B7}  ")).monospace().size(crate::theme::size::CAPTION));
+    let words = super::header::words(ui, &name, &sub.join("  \u{00B7}  "));
+    ui.label(RichText::new(words.title.to_uppercase()).monospace().size(crate::theme::size::TITLE).strong());
+    ui.label(RichText::new(&words.line).monospace());
+    super::header::place_line(ui, &words.title);
+    if let Some((caption, value)) = words.fact(false) {
+        ui.label(RichText::new(crate::i18n::labelled(&caption, &value)).monospace().size(crate::theme::size::CAPTION));
+    }
     if let Some(d) = cx.text("/Save/Description").filter(|d| !d.is_empty()) {
         ui.label(RichText::new(format!("\u{201C}{d}\u{201D}")).monospace().size(crate::theme::size::CAPTION).color(DIM));
     }
@@ -226,7 +230,7 @@ fn filter(ui: &mut Ui) -> String {
     let mut q = ui.data(|d| d.get_temp::<String>(id)).unwrap_or_default();
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(200.0));
+        ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("Type to filter…")).desired_width(200.0));
     });
     ui.data_mut(|d| d.insert_temp(id, q.clone()));
     q.to_lowercase()

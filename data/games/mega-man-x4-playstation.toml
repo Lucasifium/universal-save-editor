@@ -1,9 +1,10 @@
 name = "Mega Man X4 (PlayStation)"
 tab = "X"
-accent = [40, 100, 200]
+color = "blue"
 kind = "Mega Man X4 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A PlayStation save (memory card, .mcs, .psx or .psv). You can change the character, max health, armor and tanks."
+subtitle = "You can change the character, max health, armor and tanks."
+place = "A PlayStation save (memory card, .mcs, .psx or .psv)."
 
 [[sections]]
 title = "Slot 1"

@@ -1,9 +1,10 @@
 name = "Sniper Ghost Warrior Contracts 2"
 tab = "Sniper"
-accent = [190, 140, 70]
+color = "brass"
 kind = "Sniper Ghost Warrior Contracts 2 progress"
 markers = ["/Resources", "/Skills"]
-subtitle = '''default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames. Money, the three kinds of tokens, and every skill.'''
+subtitle = "Money, the three kinds of tokens, and every skill."
+place = 'default_main_globaldata.csf from <Steam>\userdata\<id>\1338770\remote\savegames.'
 tiles = [["Money", "/Resources/Money"]]
 
 [[sections]]

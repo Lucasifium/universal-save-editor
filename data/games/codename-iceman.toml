@@ -1,8 +1,9 @@
 name = "Codename: Iceman"
 tab = "Player"
-accent = [70, 110, 170]
+color = "blue"
 kind = "Codename: Iceman save"
 markers = ["/Game/Score"]
+subtitle = "Score and items carried."
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

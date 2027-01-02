@@ -1,9 +1,10 @@
 name = "Anno 1404"
 tab = "Company"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Anno 1404 save"
 markers = ["/Money/Gold"]
-subtitle = '''*.sww (one file per save, named after it) from Documents\Anno 1404\Savegames or Documents\Anno 1404 Venice\Savegames. Gold, honour and the goods on each of your islands, with or without Venice.'''
+subtitle = "Gold, honour and the goods on each of your islands, with or without Venice."
+place = '*.sww (one file per save, named after it) from Documents\Anno 1404\Savegames or Documents\Anno 1404 Venice\Savegames.'
 tiles = [
     ["Gold", "/Money/Gold"],
     ["Honour", "/Money/Honour"],

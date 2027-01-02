@@ -26,7 +26,7 @@ pub(super) fn ap_rows(ui: &mut Ui, cx: &mut GameCtx, id: &str, all: &str) {
 
 pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(220, 80, 140);
-    hero(ui, accent, "Final Fantasy X-2", "Gullwings", |ui| {
+    hero(ui, accent, "Final Fantasy X-2", "", |ui| {
         cx.tile(ui, "Gil", "/Gullwings/Gil", accent);
     });
     const COLS: [&str; 14] = ["Level", "Experience", "HP", "Max HP", "MP", "Max MP", "Strength", "Defense", "Magic", "Magic defense", "Agility", "Accuracy", "Evasion", "Luck"];

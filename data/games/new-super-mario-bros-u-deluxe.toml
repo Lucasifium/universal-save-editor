@@ -1,9 +1,11 @@
 name = "New Super Mario Bros. U Deluxe"
 tab = "Mario"
-accent = [70, 170, 90]
+color = "leaf"
 kind = "New Super Mario Bros. U Deluxe save"
 markers = []
-subtitle = "rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U."
+subtitle = "Lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included."
+place = "rp_savedata.dat."
+note = "Slots 4 to 6 belong to New Super Luigi U."
 
 [[tables]]
 title = "Lives"

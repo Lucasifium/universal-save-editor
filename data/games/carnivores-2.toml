@@ -1,9 +1,10 @@
 name = "Carnivores 2"
 tab = "Hunter"
-accent = [110, 130, 60]
+color = "leaf"
 kind = "Carnivores 2 save"
 markers = ["/Hunter/Points"]
-subtitle = '''trophy00.sav to trophy05.sav in the game's folder, one file per hunter. Points.'''
+subtitle = "Points."
+place = "trophy00.sav to trophy05.sav in the game's folder, one file per hunter."
 tiles = [
     ["Points", "/Hunter/Points"],
 ]

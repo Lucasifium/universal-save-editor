@@ -1,9 +1,10 @@
 name = "Bug Fables: The Everlasting Sapling"
 tab = "Team Snakemouth"
-accent = [230, 180, 60]
+color = "brass"
 kind = "Bug Fables save"
 markers = ["/Bug Fables/Berries"]
-subtitle = '''save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, stats, items, medals, discoveries and recipes.'''
+subtitle = "Berries, rank, stats, items, medals, discoveries and recipes."
+place = "save0.dat, save1.dat or save2.dat in the game's folder (the PC release)."
 tiles = [
     ["Berries", "/Bug Fables/Berries"],
     ["Rank", "/Bug Fables/Rank"],

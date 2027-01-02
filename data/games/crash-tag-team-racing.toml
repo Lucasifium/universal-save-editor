@@ -1,9 +1,10 @@
 name = "Crash Tag Team Racing"
 tab = "Status"
-accent = [230, 130, 40]
+color = "copper"
 kind = "Crash Tag Team Racing save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "Coins and Power Crystals."
+place = "The PlayStation 2 save."
 tiles = [
     ["Coins", "/Status/Coins/Value"],
 ]

@@ -83,11 +83,11 @@ impl App {
                 ui.horizontal(|ui| {
                     ui.set_min_height(ui.spacing().interact_size.y);
                     let color = if *fav { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().weak_text_color() };
-                    let star = ui.add(egui::Button::new(RichText::new("\u{2605}").color(color)).frame(false)).on_hover_text(if *fav { tr("Remove from favourites") } else { tr("Add to favourites") });
+                    let star = ui.add(egui::Button::new(RichText::new("\u{2605}").color(color)).frame(false).min_size(egui::Vec2::splat(if crate::touch::on() { 48.0 } else { 0.0 }))).on_hover_text(if *fav { tr("Remove from favourites") } else { tr("Add to favourites") });
                     if star.clicked() {
                         toggle = Some(name.clone());
                     }
-                    let link = ui.link(RichText::new(name).strong());
+                    let link = crate::touch::link(ui, RichText::new(name).strong());
                     if link.clicked() {
                         match &newest {
                             Some(n) if !games::many_games(&GAMES[i]) => open = Some(n.path.clone()),
@@ -137,7 +137,7 @@ impl App {
         let mut opened_game = None;
         let mut show_game: Option<Option<usize>> = None;
         theme::card(ui, |ui| {
-            ui.horizontal(|ui| {
+            ui.horizontal_wrapped(|ui| {
                 ui.label(crate::theme::panel_title(tr("Your games")));
                 if !done {
                     ui.spinner();
@@ -202,7 +202,7 @@ impl App {
             if rows.len() > SHOWN || done {
                 ui.add_space(2.0);
                 let more = if rows.len() > SHOWN { trf("See all {0} in Find my game's saves", &[&rows.len()]) } else { tr("See every game in Find my game's saves").into() };
-                if ui.link(more).clicked() {
+                if crate::touch::link(ui, more).clicked() {
                     show_game = Some(None);
                 }
             }

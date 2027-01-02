@@ -131,7 +131,7 @@ pub(super) fn filter_box(ui: &mut Ui, id: &str, hint: &str) -> String {
     let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(hint).desired_width(220.0));
+        ui.add(crate::widgets::line_edit(&mut q).hint_text(hint).desired_width(220.0));
     });
     ui.data_mut(|d| d.insert_temp(sid, q.clone()));
     q.to_lowercase()

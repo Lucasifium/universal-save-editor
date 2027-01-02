@@ -1,8 +1,9 @@
 name = "Adam's Venture: Origins"
 tab = "Levels"
-accent = [150, 120, 70]
+color = "brass"
 markers = ["/Unlocks/unlockedIds", "/LastCheckpoint/levelID", "/AchievementProgress"]
-subtitle = '''AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play.'''
+subtitle = "The levels you can play."
+place = 'AVAutoSave from Steam\userdata\<account>\400360\remote.'
 tiles = []
 
 [[lists]]

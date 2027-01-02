@@ -1,8 +1,10 @@
 name = "Road 96"
 tab = "Road"
-accent = [235, 130, 70]
+color = "copper"
 markers = ["/_currentMoney", "/_currentEnergy", "/_currentKarma"]
-subtitle = '''context.sav from AppData\LocalLow\DigixArt\Road 96\Saves (plain JSON). Your money, energy and karma on the road. The game keeps energy as a fraction between 0 and 1, and karma between -1 and 1.'''
+subtitle = "Your money, energy and karma on the road."
+place = 'context.sav from AppData\LocalLow\DigixArt\Road 96\Saves.'
+note = "The game keeps energy as a fraction between 0 and 1, and karma between -1 and 1."
 tiles = [
     ["Money", "/_currentMoney"],
     ["Energy", "/_currentEnergy"],

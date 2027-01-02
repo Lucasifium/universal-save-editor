@@ -1,9 +1,10 @@
 name = "Cryptark"
 tab = "Campaign"
-accent = [40, 130, 110]
+color = "teal"
 kind = "XML"
 markers = ["/Campaign/Money", "/Campaign/ResupplyCosts", "/Campaign/MothershipBeat"]
-subtitle = '''Campaign-<number>.sav from <game folder>\Content\SavedGames. Money, wave, total revenue, kills and deaths.'''
+subtitle = "Money, wave, total revenue, kills and deaths."
+place = 'Campaign-<number>.sav from <game folder>\Content\SavedGames.'
 tiles = [
     ["Money", "/Campaign/Money"],
     ["Wave", "/Campaign/WaveNumber"],

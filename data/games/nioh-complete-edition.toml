@@ -1,9 +1,10 @@
 name = "Nioh: Complete Edition"
 tab = "Samurai"
-accent = [180, 70, 50]
+color = "coral"
 kind = "Nioh save"
 markers = ["/Character/Amrita", "/Attributes/Spirit"]
-subtitle = '''SAVEDATA.BIN from Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00. Gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear.'''
+subtitle = "Gold, Amrita, consumables, ammo, materials, and gear levels."
+place = 'SAVEDATA.BIN from Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00.'
 tiles = [
     ["Gold", "/Character/Gold"],
     ["Amrita", "/Character/Amrita"],

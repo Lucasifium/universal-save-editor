@@ -1,9 +1,10 @@
 name = "Fast Food Simulator"
 tab = "Restaurant"
-accent = [200, 90, 40]
+color = "coral"
 kind = "Unreal Engine save (BP_BakerySaveGame_World_C)"
 markers = ["/Money", "/CurrentExp", "/TotalDays", "/Entities"]
-subtitle = '''ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames.'''
+subtitle = "Money, level, experience and the day."
+place = 'ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames.'
 tiles = [
     ["Money", "/Money"],
     ["Level", "/Level"],

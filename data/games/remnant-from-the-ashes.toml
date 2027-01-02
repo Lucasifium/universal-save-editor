@@ -1,9 +1,11 @@
 name = "Remnant: From the Ashes"
 tab = "Characters"
-accent = [160, 50, 45]
+color = "coral"
 kind = "Remnant: From the Ashes save"
 markers = ["/Characters"]
-subtitle = '''profile.sav from %LOCALAPPDATA%\Remnant\Saved\SaveGames. With more than one character, each entry starts with whose it is.'''
+subtitle = "Every character's traits, scrap, iron and other materials, consumables, and weapon and armor levels."
+place = 'profile.sav from %LOCALAPPDATA%\Remnant\Saved\SaveGames.'
+note = "With more than one character, each entry starts with whose it is."
 
 [[tables]]
 title = "Characters"

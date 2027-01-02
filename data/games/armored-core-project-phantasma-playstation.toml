@@ -1,9 +1,10 @@
 name = "Armored Core: Project Phantasma (PlayStation)"
 tab = "Pilot"
-accent = [70, 100, 130]
+color = "blue"
 kind = "Armored Core: Project Phantasma save"
 markers = ["/Pilot/Credits"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change credits."
+subtitle = "You can change credits."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Credits", "/Pilot/Credits"],
 ]

@@ -1,9 +1,11 @@
 name = "Divine Divinity (gold)"
 tab = "Gold"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Divine Divinity inventory"
 markers = ["/Inventory/Gold"]
-subtitle = '''inv.b0 from the save's folder. The gold your hero carries, up to 65,535. Carry some gold before you save. Experience and attributes are in data.000, in the same folder.'''
+subtitle = "The gold your hero carries, up to 65,535."
+place = "inv.b0 from the save's folder."
+note = "Carry some gold before you save. Experience and attributes are in data.000, in the same folder."
 tiles = [
     ["Gold", "/Inventory/Gold"],
 ]

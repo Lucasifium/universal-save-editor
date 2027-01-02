@@ -1,9 +1,10 @@
 name = "Final Fantasy IV Advance (GBA, emulator saves)"
 tab = "Characters"
-accent = [60, 80, 170]
+color = "indigo"
 kind = "Final Fantasy IV Advance save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gil, and each character's HP and MP."
+subtitle = "You can change gil, and each character's HP and MP."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

@@ -1,7 +1,8 @@
 name = "Override: Mech City Brawl"
 tab = "Garage"
-accent = [230, 110, 50]
+color = "coral"
 kind = "Unreal Engine save (SavedPlayerDataV1_C)"
 markers = ["/Coins", "/Mech Customizations"]
-subtitle = '''player.sav from %LOCALAPPDATA%\Override\Saved\SaveGames. The coins you spend on skins and accessories.'''
+subtitle = "The coins you spend on skins and accessories."
+place = 'player.sav from %LOCALAPPDATA%\Override\Saved\SaveGames.'
 tiles = [["Coins", "/Coins"]]

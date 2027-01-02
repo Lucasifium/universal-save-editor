@@ -1,9 +1,10 @@
 name = "Dino Crisis 2 (PlayStation)"
 tab = "Player"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Dino Crisis 2 (PlayStation) save"
 markers = ["/Player/Extinction points"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change health, extinction points, ammo and items."
+subtitle = "You can change health, extinction points, ammo and items."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Play time", "/Save/Play time"],
     ["Extinction points", "/Player/Extinction points"],

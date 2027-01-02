@@ -1,9 +1,10 @@
 name = "Phantasmagoria: A Puzzle of Flesh"
 tab = "Items"
-accent = [150, 50, 50]
+color = "coral"
 kind = "Phantasmagoria 2 save"
 markers = ["/Items/Wallet"]
-subtitle = '''phantasmagoria2.000 and up from ScummVM's folder for saved games. Everything Curtis carries.'''
+subtitle = "Everything Curtis carries."
+place = "phantasmagoria2.000 and up from ScummVM's folder for saved games."
 
 [[tables]]
 title = "Items"

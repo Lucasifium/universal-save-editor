@@ -1,9 +1,10 @@
 name = "Virtua Tennis (Dreamcast)"
 tab = "Money"
-accent = [60, 150, 90]
+color = "jade"
 kind = "Virtua Tennis save"
 markers = ["/General/World Circuit money"]
-subtitle = "A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager."
+subtitle = "The money to spend in World Circuit."
+place = "A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager."
 tiles = [
     ["World Circuit money", "/General/World Circuit money"],
 ]

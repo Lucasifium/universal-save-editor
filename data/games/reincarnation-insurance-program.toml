@@ -1,9 +1,10 @@
 name = "R.I.P. - Reincarnation Insurance Program"
 tab = "Profile"
-accent = [150, 100, 180]
+color = "violet"
 kind = "Unreal Engine save (BTDataSaveGame)"
 markers = ["/GoldCoin", "/arr_HeroData"]
-subtitle = "The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels."
+subtitle = "Gold coins, crystals and hero levels."
+place = "The BTDataSaveGame.sav file from the SaveGames folder."
 tiles = [
     ["Coins", "/GoldCoin"],
     ["Crystals", "/CorrosionCrystal"],

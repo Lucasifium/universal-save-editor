@@ -1,9 +1,10 @@
 name = "Draugen"
 tab = "Journal"
-accent = [60, 110, 120]
+color = "sky"
 kind = "Unreal Engine save (DraugenSaveGame)"
 markers = ["/UnlockedJournalPages", "/UnlockedMapElements"]
-subtitle = '''SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>. Journal pages and map drawings; missing ones can be added.'''
+subtitle = "Journal pages and map drawings; missing ones can be added."
+place = 'SaveGame.sav from %LOCALAPPDATA%\Draugen\Saved\SaveGames\Slot<n>.'
 
 [[lists]]
 title = "Journal pages"

@@ -1,6 +1,6 @@
 [package]
 name = "universal_save_editor"
-version = "1.2.2"
+version = "1.3.0"
 edition = "2021"
 description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 2160+ PC games and 830+ console games"
 license = "GPL-3.0-or-later"
@@ -105,6 +105,12 @@ libloading = "0.8"
 rfd = "0.15"
 # The optional "new version available" check: one HTTPS request to GitHub, off by default.
 ureq = { version = "2", default-features = false, features = ["tls"] }
+
+# The Quit entry in the menu bar (src/app/mac_quit.rs). The versions the window code uses.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.5"
+objc2-app-kit = { version = "0.2", features = ["NSApplication", "NSMenu", "NSMenuItem", "NSResponder"] }
+objc2-foundation = "0.2"
 
 # The browser version (web/): files come from the page's file picker and go back as downloads.
 [target.'cfg(target_arch = "wasm32")'.dependencies]

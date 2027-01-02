@@ -1,9 +1,10 @@
 name = "Heroes of Might and Magic II (original release)"
 tab = "Kingdoms"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Heroes of Might and Magic II save"
 markers = ["/Game/Map", "/Kingdoms"]
-subtitle = '''A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles.'''
+subtitle = "Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles."
+place = "A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game."
 tiles = [
     ["Map", "/Game/Map"],
     ["Date", "/Game/Date"],

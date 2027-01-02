@@ -1,9 +1,10 @@
 name = "Super Robot Wars Alpha (Dreamcast)"
 tab = "Army"
-accent = [60, 90, 190]
+color = "indigo"
 kind = "Super Robot Wars Alpha (Dreamcast) save"
 markers = []
-subtitle = '''A .vms or .dci file from a Dreamcast memory card. The funds of your army.'''
+subtitle = "The funds of your army."
+place = "A .vms or .dci file from a Dreamcast memory card."
 tiles = []
 
 [[sections]]

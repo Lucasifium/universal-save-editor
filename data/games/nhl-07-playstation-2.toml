@@ -1,9 +1,10 @@
 name = "NHL 07 (PlayStation 2)"
 tab = "Roster"
-accent = [60, 70, 140]
+color = "indigo"
 kind = "NHL 07 roster"
 markers = ["/Info/Players"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The ratings, jersey number, height and weight of every skater and goalie in a roster file."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Skaters"

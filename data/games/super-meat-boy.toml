@@ -1,6 +1,6 @@
 name = "Super Meat Boy"
 tab = "Levels"
-accent = [190, 40, 40]
+color = "coral"
 kind = "Super Meat Boy save"
 markers = ["/Chapters", "/Light levels"]
 subtitle = "You can change the chapter progress and every level."

@@ -1,9 +1,10 @@
 name = "Vintage Story"
 tab = "Player"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Vintage Story world"
 markers = ["/Health/Health"]
-subtitle = '''<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit).'''
+subtitle = "Health, food, hotbar, and backpack."
+place = '<world>.vcdbs in %APPDATA%\VintagestoryData\Saves.'
 tiles = [
     ["Health", "/Health/Health"],
     ["Saturation", "/Hunger/Saturation"],

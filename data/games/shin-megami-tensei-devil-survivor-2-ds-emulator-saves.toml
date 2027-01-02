@@ -1,9 +1,10 @@
 name = "Shin Megami Tensei: Devil Survivor 2 (DS, emulator saves)"
 tab = "Characters"
-accent = [130, 40, 130]
+color = "orchid"
 kind = "Shin Megami Tensei: Devil Survivor 2 save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money, and the level and stats of every character and demon."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

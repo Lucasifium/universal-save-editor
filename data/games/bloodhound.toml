@@ -1,9 +1,10 @@
 name = "Bloodhound"
 tab = "Player"
-accent = [170, 40, 40]
+color = "coral"
 kind = "Unreal Engine save (StorySaveGame)"
 markers = ["/DemonEnergy", "/OwnedGunsBP", "/OwnedAmmo"]
-subtitle = '''AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo.'''
+subtitle = "Health, armor, demon energy and ammo."
+place = "AutoSave.sav and QuickSave.sav."
 tiles = [["Health", "/Health"], ["Armor", "/Armor"]]
 
 [[sections]]

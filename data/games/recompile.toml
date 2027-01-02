@@ -1,9 +1,10 @@
 name = "Recompile"
 tab = "Player"
-accent = [90, 200, 220]
+color = "sky"
 kind = "Recompile save"
 markers = ["/Player/Bits"]
-subtitle = '''Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile. Bits, abilities, weapons, and jumps and dashes in the air.'''
+subtitle = "Bits, abilities, weapons, and jumps and dashes in the air."
+place = 'Recompile.sav from %USERPROFILE%\AppData\LocalLow\Phigames\Recompile.'
 tiles = [["Bits", "/Player/Bits"]]
 
 [[sections]]

@@ -1,9 +1,10 @@
 name = "Minecraft: Story Mode - Season Two"
 tab = "Jesse"
-accent = [90, 150, 70]
+color = "leaf"
 kind = "Minecraft: Story Mode Season Two save"
 markers = ["/Story/Values listed"]
-subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no.'''
+subtitle = "What happened in each episode, yes or no."
+place = '_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>.'
 
 [[tables]]
 title = "Season One"

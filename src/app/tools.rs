@@ -121,7 +121,7 @@ impl App {
                     BulkOp::Add => "100 or -100",
                     BulkOp::Multiply => "2",
                 };
-                let r = ui.add(TextEdit::singleline(&mut b.arg).hint_text(hint).desired_width(90.0));
+                let r = ui.add(crate::widgets::line_edit(&mut b.arg).hint_text(hint).desired_width(90.0));
                 let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
                 let ready = !b.ticked.is_empty() && !b.arg.trim().is_empty();
                 if ui.add_enabled(ready, egui::Button::new(tr("Apply"))).on_hover_text(tr("Changes every ticked value; one Undo puts them all back")).clicked() || (enter && ready) {
@@ -259,7 +259,7 @@ impl App {
                 }
             });
             ui.add_space(6.0);
-            let r = ui.add(TextEdit::singleline(&mut ps.preset.name).hint_text(tr("for example: max gold and potions")).desired_width(300.0));
+            let r = ui.add(crate::widgets::line_edit(&mut ps.preset.name).hint_text(tr("for example: max gold and potions")).desired_width(300.0));
             r.request_focus();
             if r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 choice = Some(true);
@@ -731,7 +731,7 @@ impl App {
             ui.add_space(6.0);
             ui.horizontal(|ui| {
                 ui.label(tr("Game"));
-                ui.add(TextEdit::singleline(&mut sn.game).hint_text(tr("the game's name")).desired_width(260.0));
+                ui.add(crate::widgets::line_edit(&mut sn.game).hint_text(tr("the game's name")).desired_width(260.0));
             });
             ui.add_space(4.0);
             ui.label(tr("Recognise its saves by:"));
@@ -871,7 +871,7 @@ impl App {
             ui.add_space(2.0);
             ui.horizontal_wrapped(|ui| {
                 ui.weak(tr("No luck? Untick Aligned or try Big-endian. A game can also keep its number multiplied or hidden: start with Unknown starting value instead, or"));
-                ui.hyperlink_to(tr("ask for this game"), REQUEST_GAME);
+                crate::touch::hyperlink_to(ui, tr("ask for this game"), REQUEST_GAME);
             });
         });
     }

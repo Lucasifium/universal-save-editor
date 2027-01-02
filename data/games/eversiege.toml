@@ -1,9 +1,10 @@
 name = "EverSiege: Untold Ages"
 tab = "Legacy"
-accent = [190, 90, 60]
+color = "coral"
 kind = "Unreal Engine save (CampaignSaveGame)"
 markers = ["/LegacySave/EssencePureShard", "/CampaignTerritoriesSave"]
-subtitle = '''Campaign.sav from the game's save folder. Glory and shards.'''
+subtitle = "Glory and shards."
+place = "Campaign.sav from the game's save folder."
 tiles = [
     ["Glory", "/LegacySave/CurrentGlory"],
     ["Wargear shards", "/LegacySave/WargearPureShard"],

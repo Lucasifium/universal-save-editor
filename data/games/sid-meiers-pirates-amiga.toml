@@ -1,9 +1,10 @@
 name = "Sid Meier's Pirates! (Amiga)"
 tab = "Pirate"
-accent = [50, 100, 160]
+color = "blue"
 kind = "Pirates! save"
 markers = []
-subtitle = "A saved game (.pir) from the game's save disk. You can change the gold."
+subtitle = "You can change the gold."
+place = "A saved game (.pir) from the game's save disk."
 
 [[sections]]
 title = "Pirate"

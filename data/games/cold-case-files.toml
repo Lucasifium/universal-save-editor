@@ -1,9 +1,9 @@
 name = "Cold Case Files"
 tab = "Story"
-accent = [80, 110, 130]
+color = "sky"
 kind = "Cold Case Files save"
 markers = ["/Entries"]
-subtitle = '''The state of the story under the names the game itself uses.'''
+subtitle = "The state of the story under the names the game itself uses."
 
 [[tables]]
 title = "Story"

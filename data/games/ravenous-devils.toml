@@ -1,9 +1,10 @@
 name = "Ravenous Devils"
 tab = "Shop"
-accent = [150, 40, 50]
+color = "rose"
 kind = "Unreal Engine save (DespicableDuo_SaveGame_C)"
 markers = ["/Money", "/IngredientsLeft", "/TargetReadyToBeKilled"]
-subtitle = 'Save_01.sav (one file per slot) from AppData\Local\Ravenous_Devils\Saved\SaveGames. Money, the day and every ingredient.'
+subtitle = "Money, the day and every ingredient."
+place = 'Save_01.sav (one file per slot) from AppData\Local\Ravenous_Devils\Saved\SaveGames.'
 tiles = [
     ["Money", "/Money"],
     ["Day", "/ReportData/Day"],

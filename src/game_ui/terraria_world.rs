@@ -104,7 +104,7 @@ fn chests_tab(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Chests", |ui| {
         ui.horizontal(|ui| {
             ui.label(tr("Find:"));
-            ui.add(egui::TextEdit::singleline(&mut filter).hint_text(tr("Type to filter…")).desired_width(240.0));
+            ui.add(crate::widgets::line_edit(&mut filter).hint_text(tr("Type to filter…")).desired_width(240.0));
         });
         let f = filter.trim().to_lowercase();
         let rows: Vec<(usize, String)> = all

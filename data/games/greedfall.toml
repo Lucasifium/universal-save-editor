@@ -1,9 +1,11 @@
 name = "GreedFall"
 tab = "De Sardet"
-accent = [190, 150, 80]
+color = "brass"
 kind = "GreedFall save"
 markers = ["/Party/Gold", "/Player/Experience"]
-subtitle = '''Save files (.fsav) from Documents\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. Keep the backup. Changing experience may not give the points a level-up gives.'''
+subtitle = "Gold, experience, attributes, skill points, and items."
+place = 'Save files (.fsav) from Documents\GreedFall.'
+note = "Changing experience may not give the points a level-up gives."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Experience", "/Player/Experience"],

@@ -146,12 +146,18 @@ pub struct Table {
 pub struct Spec {
     pub name: &'static str,
     pub tab: &'static str,
-    pub accent: (u8, u8, u8),
+    /// One of `theme::GAME_COLORS` (empty: picked by the name).
+    pub color: &'static str,
     /// The kind name the reader gives the save (`None`: a plain JSON save).
     pub kind: Option<&'static str>,
     /// Pointers that must all exist for the save to be this game's.
     pub markers: &'static [&'static str],
+    /// One line on what can be edited here, under the game's name.
     pub subtitle: &'static str,
+    /// Where the save is, behind "Where is this file?".
+    pub place: &'static str,
+    /// Something the player must know about this game's save, above the values.
+    pub note: &'static str,
     /// Big editable figures at the top: `(caption, pointer)`.
     pub tiles: &'static [(&'static str, &'static str)],
     pub sections: &'static [Section],
@@ -998,7 +1004,7 @@ pub(super) fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
         // As wide as the other screens' filter boxes, with the hint the drop-downs' filters use.
-        ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
+        ui.add(crate::widgets::line_edit(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
     });
     ui.data_mut(|d| d.insert_temp(sid, q.clone()));
     q.to_lowercase()
@@ -1805,7 +1811,7 @@ fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
 
 fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
-    let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
+    let accent = crate::theme::game_color(s.color, s.name);
     let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     let named: Vec<&choices::Pick> = choices::PICKS.iter().filter(|c| c.spec == s.name && cx.get(c.ptr).is_some()).collect();
     let tables: Vec<_> = s.tables.iter().enumerate().map(|(ti, t)| long_rows::kept(ui, egui::Id::new(("simple_table_data", i, ti)), || table_data(ui, cx, s, t))).collect();
@@ -1822,11 +1828,18 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         Some(Value::String(g)) if s.name == "Older LEGO games" && !g.is_empty() => g.clone(),
         _ => s.name.to_string(),
     };
+    if !s.place.is_empty() {
+        super::header::set_place(ui.ctx(), tr(s.place));
+    }
     hero(ui, accent, &title, &tr_text(s.subtitle), |ui| {
         for (cap, p) in &tiles {
             cx.tile(ui, &label_text(cx.time_label(cap, p)), p, accent);
         }
     });
+    if !s.note.is_empty() {
+        ui.label(tr(s.note));
+        ui.add_space(6.0);
+    }
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
             for c in &picks {
@@ -1860,7 +1873,13 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
                 // box off the right edge on a phone, and on a desktop made the panel drop to one half-empty
                 // column; the label column is held to the room left of the box (and its −/+) and wraps.
-                let steppers = if ui.ctx().screen_rect().width() < 640.0 { 24.0 } else { 84.0 };
+                let steppers = match ui.ctx().screen_rect().width() {
+                    _ if crate::touch::on() => crate::widgets::beside_box(ui),
+                    _ if crate::widgets::narrow(ui) => 24.0,
+                    // With room for a limit after the −/+, as such a window has none to spare.
+                    w if w < 640.0 => crate::widgets::beside_box(ui) + 32.0,
+                    _ => crate::widgets::beside_box(ui),
+                };
                 // A drop-down of names needs more room than a number, but has no −/+.
                 let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v, cx.root).is_some());
                 let any_pick = shown[range.clone()].iter().any(|(_, p)| is_pick(cx, p));
@@ -1873,9 +1892,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     for (label, p) in &shown[range] {
                         let width = if is_pick(cx, p) { 170.0 } else { typed };
                         if own_names && !label.contains(' ') {
-                            cx.label_as_is(ui, label, p);
-                            ui.horizontal(|ui| cx.editor_named(ui, p, width, label));
-                            ui.end_row();
+                            cx.grid_row_as_is(ui, label, p, width);
                             continue;
                         }
                         cx.grid_row(ui, &label_text(label), p, width);
@@ -2001,7 +2018,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         // where it otherwise left the panel one half-empty column).
                         const GAP: [f32; 2] = [14.0, 4.0];
                         let id = egui::Id::new(("simple_list", i, li, col));
-                        let room = (ui.available_width() - 110.0 - GAP[0] - 84.0).max(90.0);
+                        let room = (ui.available_width() - 110.0 - GAP[0] - crate::widgets::beside_box(ui)).max(90.0);
                         egui::Grid::new(id).num_columns(2).spacing(GAP).max_col_width(room).show(ui, |ui| {
                             let rows = &shown[range];
                             let mut long = LongRows::new(ui, id, (rows.len(), 2), GAP, &[data.name_width.min(room)], (&q, room.round() as i32, crate::i18n::current().code));
@@ -2291,7 +2308,9 @@ pub(crate) mod tests {
     fn no_header_says_to_close_the_game() {
         const STOCK: [&str; 5] = ["Close the game first", "Close the emulator first", "Close the browser first", "Close the game before", "Everything else in this save is in the Advanced tab"];
         for s in all() {
-            assert!(!STOCK.iter().any(|t| s.subtitle.contains(t)), "{}: {}", s.name, s.subtitle);
+            for text in [s.subtitle, s.place, s.note] {
+                assert!(!STOCK.iter().any(|t| text.contains(t)), "{}: {text}", s.name);
+            }
         }
     }
 
@@ -3233,6 +3252,7 @@ pub fn texts() -> Vec<&'static str> {
             let whole = out.split_off(from);
             out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }
+        out.extend([s.place, s.note]);
     }
     out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
     out.retain(|t| !t.is_empty());

@@ -1,9 +1,10 @@
 name = "Fire Emblem: Three Houses (Switch)"
 tab = "Units"
-accent = [70, 80, 150]
+color = "indigo"
 kind = "Fire Emblem: Three Houses save"
 markers = []
-subtitle = "slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit."
+subtitle = "Gold, every unit's level, stats and skill levels, and the convoy."
+place = "slot00 to slot24."
 tiles = [
     ["Gold", "/Status/Gold"],
 ]

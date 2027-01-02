@@ -1,8 +1,9 @@
 name = "Abuse"
 tab = "Player"
-accent = [90, 100, 130]
+color = "indigo"
 kind = "Abuse save"
 markers = ["/Player/Health", "/Ammo"]
+subtitle = "Health and ammo."
 
 [[sections]]
 title = "Player"

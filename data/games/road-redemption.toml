@@ -1,9 +1,10 @@
 name = "Road Redemption"
 tab = "Rider"
-accent = [200, 70, 40]
+color = "coral"
 kind = "XML"
 markers = ["/PlayerSave/maxHealthUpRank", "/PlayerSave/MoneyAcquired"]
-subtitle = 'A N_N.save from the Road Redemption folder in AppData\LocalLow (profile 0, slot 0 and so on). Upgrade ranks, unlocks, bikes, armor, kills and the XP carried over.'
+subtitle = "Upgrade ranks, unlocks, bikes, armor, kills and the XP carried over."
+place = 'A N_N.save from the Road Redemption folder in AppData\LocalLow (profile 0, slot 0 and so on).'
 tiles = [
     ["Money acquired", "/PlayerSave/MoneyAcquired"],
     ["Melee kills", "/PlayerSave/MeleeKills"],

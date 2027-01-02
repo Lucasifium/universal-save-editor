@@ -1,9 +1,9 @@
 name = "Battlestrike: Shadow of Stalingrad"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Battlestrike: Shadow of Stalingrad save"
 markers = ["/Player/Health"]
-subtitle = '''Health and ammo of a saved game.'''
+subtitle = "Health and ammo of a saved game."
 tiles = [["Health", "/Player/Health"]]
 
 [[lists]]

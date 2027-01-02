@@ -66,6 +66,18 @@ pub(crate) fn note_read(p: &str) {
     });
 }
 
+thread_local! {
+    /// Panels that scroll sideways, or will from the next frame on: title, room and the width of what is in them.
+    static SIDEWAYS: std::cell::RefCell<Vec<(String, f32, f32)>> = const { std::cell::RefCell::new(vec![]) };
+}
+
+/// Called for each panel with more in it than its width holds.
+pub(crate) fn note_sideways(title: &str, room: f32, content: f32) {
+    if content > room + 1.0 {
+        SIDEWAYS.with(|s| s.borrow_mut().push((title.to_string(), room, content)));
+    }
+}
+
 /// Called by `GameCtx` for each value it draws a control for.
 pub(crate) fn note_editor(p: &str) {
     EDITORS.with(|e| {
@@ -113,6 +125,7 @@ pub(crate) fn note_panel(ui: &egui::Ui, title: &str) {
 
 const WIDE: f32 = 1150.0;
 const PHONE: f32 = 390.0;
+const SMALL_PHONE: f32 = 360.0;
 const HEIGHT: f32 = 800.0;
 
 /// Every hand-written screen (the table-driven ones are `Game::Simple`).
@@ -206,6 +219,9 @@ struct Drawn {
     clip: egui::Rect,
     /// The right edge of the width the screen is laid out to.
     right: f32,
+    left: f32,
+    /// How wide the page turned out.
+    content: f32,
 }
 
 fn new_ctx() -> egui::Context {
@@ -225,32 +241,35 @@ fn draw_high(ctx: &egui::Context, f: &Fixture, w: f32, h: f32, active: Option<&s
     STACKING.with(|s| s.set(active.is_none()));
     let (root, tree) = f.parts();
     let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h))), ..Default::default() };
-    let (mut clip, mut right) = (egui::Rect::NOTHING, 0.0);
+    let (mut clip, mut right, mut left, mut content) = (egui::Rect::NOTHING, 0.0, 0.0, 0.0);
     let out = ctx.run(input, |ctx| {
+        crate::touch::fit_spacing(ctx);
         egui::CentralPanel::default().show(ctx, |ui| {
             // A frame laid out twice counts once.
             DRAWN.with(|d| d.borrow_mut().iter_mut().for_each(Vec::clear));
             let sb = ui.spacing().scroll.bar_width + ui.spacing().scroll.bar_inner_margin + ui.spacing().scroll.bar_outer_margin;
             let cw = (ui.available_width() - sb).max(100.0);
             game_ui::set_active_section(ui.ctx(), active);
-            egui::ScrollArea::both().auto_shrink([false, false]).max_width(cw + sb).show_locked(ui, |ui| {
+            let area = egui::ScrollArea::both().auto_shrink([false, false]).max_width(cw + sb).show_locked(ui, |ui| {
                 ui.set_max_width(cw);
                 clip = ui.clip_rect();
-                right = ui.max_rect().left() + cw;
+                left = ui.max_rect().left();
+                right = left + cw;
                 let mut cx = GameCtx { root, baseline: root, tree, edits: vec![], archive: None, open_entry: None };
                 game_ui::show(f.game, ui, &mut cx);
             });
+            content = area.content_size.x;
         });
     });
     STACKING.with(|s| s.set(false));
-    Drawn { out, clip, right }
+    Drawn { out, clip, right, left, content }
 }
 
-/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 140 px of its
+/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 140 px (170 with the wider boxes of touch mode) of its
 /// area: a column of a table that scrolls sideways, mostly out of view.
 fn scrolled_out(t: &str) -> bool {
     let nums: Vec<f32> = t.rsplit("spans ").next().unwrap_or("").split(|c: char| !(c.is_ascii_digit() || c == '-')).filter_map(|x| x.parse().ok()).collect();
-    nums.len() >= 4 && nums[0] > nums[3] - 140.0
+    nums.len() >= 4 && nums[0] > nums[3] - if crate::touch::on() { 170.0 } else { 140.0 }
 }
 
 fn same_rect(a: egui::Rect, b: egui::Rect) -> bool {
@@ -323,7 +342,7 @@ fn check_screen(ctx: &egui::Context, f: &Fixture, w: f32) -> (Vec<String>, usize
     let mut check = |d: &Drawn, label: &str, bad: &mut Vec<String>| {
         let panels = PANELS.with(|p| p.borrow_mut().take()).unwrap_or_default();
         seen += panels.len();
-        for p in problems(d, &panels, wide) {
+        for p in problems(d, &panels, wide).into_iter().chain(crate::touch::on().then(|| small_targets(ctx, &d.out)).into_iter().flatten()) {
             bad.push(format!("[{label}] {p}"));
         }
     };
@@ -331,6 +350,10 @@ fn check_screen(ctx: &egui::Context, f: &Fixture, w: f32) -> (Vec<String>, usize
     draw(ctx, f, w, Some(""));
     let pages = game_ui::page_tabs(ctx);
     draw(ctx, f, w, None);
+    if crate::touch::on() {
+        // A panel found too wide is laid out again in a frame of its own.
+        draw(ctx, f, w, None);
+    }
     PANELS.with(|p| *p.borrow_mut() = Some(vec![]));
     let d = draw(ctx, f, w, None);
     check(&d, "first page", &mut bad);
@@ -648,10 +671,11 @@ fn allowed(name: &str, problem: &str) -> bool {
 }
 
 fn sweep(only: Option<&str>) {
-    sweep_in(&std::env::var("LAYOUT_LANG").unwrap_or_else(|_| "en".to_string()), only);
+    sweep_in(&std::env::var("LAYOUT_LANG").unwrap_or_else(|_| "en".to_string()), only, false);
 }
 
-fn sweep_in(lang: &str, only: Option<&str>) {
+/// `touch`: the way a phone draws the screens, at the widths of two phones.
+fn sweep_in(lang: &str, only: Option<&str>, touch: bool) {
     let lang = lang.to_string();
     crate::i18n::set(Some(&lang));
     let start = std::time::Instant::now();
@@ -668,7 +692,7 @@ fn sweep_in(lang: &str, only: Option<&str>) {
         }
     }
     let results: Vec<(usize, f32, Vec<String>, usize, f32)> = std::thread::scope(|sc| {
-        let jobs: Vec<_> = [WIDE, PHONE]
+        let jobs: Vec<_> = (if touch { [PHONE, SMALL_PHONE] } else { [WIDE, PHONE] })
             .into_iter()
             .map(|w| {
                 let all = &all;
@@ -676,6 +700,10 @@ fn sweep_in(lang: &str, only: Option<&str>) {
                 sc.spawn(move || {
                     crate::i18n::set(Some(&lang));
                     let ctx = new_ctx();
+                    crate::touch::set(touch);
+                    if touch {
+                        ctx.enable_accesskit();
+                    }
                     let mut res = vec![];
                     for (k, f) in all.iter().enumerate() {
                         let t = std::time::Instant::now();
@@ -719,7 +747,7 @@ fn sweep_in(lang: &str, only: Option<&str>) {
     println!("screens with no panel drawn: {}: {:?}", no_panels.len(), no_panels);
     println!("empty saves: {:?}", all.iter().filter(|f| f.source == "empty").map(|f| f.name.as_str()).collect::<Vec<_>>());
     report.sort();
-    assert!(report.is_empty(), "{} layout problems:\n{}", report.len(), report.iter().take(300).cloned().collect::<Vec<_>>().join("\n"));
+    assert!(report.is_empty(), "{} layout problems:\n{}", report.len(), report.iter().take(if touch { 4000 } else { 300 }).cloned().collect::<Vec<_>>().join("\n"));
 }
 
 /// Controls the screen reader meets with no name: every button, box, switch, list row or menu
@@ -845,6 +873,46 @@ fn no_table_driven_screen_shows_a_value_twice() {
     assert!(report.is_empty(), "{} screens show a value twice:\n{}", report.len(), report.join("\n"));
 }
 
+/// In a window between a phone's and a desktop's width, no open tab scrolls sideways.
+#[test]
+fn no_tab_scrolls_sideways_in_a_small_window() {
+    crate::i18n::set(Some("en"));
+    let mut all = fixtures(&new_ctx());
+    if let Ok(o) = std::env::var("LAYOUT_ONLY") {
+        all.retain(|f| f.name.contains(&o));
+    }
+    let all = &all;
+    let report: Vec<String> = std::thread::scope(|sc| {
+        let jobs: Vec<_> = [520.0, 560.0, 600.0, 700.0].into_iter().map(|w| sc.spawn(move || {
+            let ctx = new_ctx();
+            all.iter().flat_map(|f| sideways_tabs(&ctx, f, w)).collect::<Vec<_>>()
+        })).collect();
+        jobs.into_iter().flat_map(|j| j.join().expect("no screen panics")).collect()
+    });
+    assert!(report.is_empty(), "{} tabs scroll sideways:\n{}", report.len(), report.join("\n"));
+}
+
+/// What scrolls sideways on the tabs of a screen in a window `w` wide.
+fn sideways_tabs(ctx: &egui::Context, f: &Fixture, w: f32) -> Vec<String> {
+    ctx.memory_mut(|m| m.data = Default::default());
+    let mut report = vec![];
+    // The panels of closed tabs are measured too. They take a few frames to settle.
+    for frame in 0..8 {
+        SIDEWAYS.take();
+        let d = draw(ctx, f, w, Some(""));
+        report = SIDEWAYS.take().into_iter().map(|(title, room, content)| format!("{} at {w}: panel {title:?} has {room:.0} px and takes {content:.0}", f.name)).collect();
+        let room = d.right - d.left;
+        if d.content > room + 0.5 {
+            report.push(format!("{} at {w}: the page has {room:.0} px and takes {:.0}", f.name, d.content));
+        }
+        if report.is_empty() && frame > 1 {
+            break;
+        }
+    }
+    report.iter().for_each(|r| println!("{r}"));
+    report
+}
+
 /// Every game screen, at a desktop and a phone width. `LAYOUT_ONLY=<part of a screen's name>`
 /// checks only those screens; `LAYOUT_LANG=de` (or any other language code) checks them in that
 /// language, where longer words show what English fits.
@@ -866,7 +934,7 @@ fn every_screen_lays_out_in_every_language() {
     let all = !cfg!(debug_assertions) || std::env::var("LAYOUT_ALL_LANGS").is_ok();
     let mut failed = vec![];
     for lang in crate::i18n::LANGS.iter().map(|l| l.code).filter(|c| *c != "en" && (all || matches!(*c, "de" | "ru" | "ja"))) {
-        if std::panic::catch_unwind(|| sweep_in(lang, std::env::var("LAYOUT_ONLY").ok().as_deref())).is_err() {
+        if std::panic::catch_unwind(|| sweep_in(lang, std::env::var("LAYOUT_ONLY").ok().as_deref(), false)).is_err() {
             failed.push(lang);
         }
     }
@@ -874,6 +942,71 @@ fn every_screen_lays_out_in_every_language() {
         crate::i18n::set(Some("en"));
     }
     assert!(failed.is_empty(), "layout problems in: {failed:?}");
+}
+
+/// Where the text boxes of a frame are, without their frames.
+pub(crate) fn text_boxes(out: &egui::FullOutput) -> Vec<egui::Rect> {
+    let nodes = out.platform_output.accesskit_update.iter().flat_map(|t| &t.nodes);
+    let of = |b: egui::accesskit::Rect| egui::Rect::from_min_max(egui::pos2(b.x0 as f32, b.y0 as f32), egui::pos2(b.x1 as f32, b.y1 as f32));
+    nodes.filter(|(_, n)| n.role() == egui::accesskit::Role::TextInput).filter_map(|(_, n)| n.bounds().map(of)).collect()
+}
+
+/// What can be tapped in a frame drawn for a finger and is less than 48 px high or wide, or lies
+/// over its neighbour. Names and other text only show a hint when tapped, so they don't count.
+pub(crate) fn small_targets(ctx: &egui::Context, out: &egui::FullOutput) -> Vec<String> {
+    use egui::accesskit::Role;
+    let Some(tree) = &out.platform_output.accesskit_update else { return vec!["no accessibility tree".into()] };
+    // The layer each one is in and the part of it that shows: what is scrolled out of sight or
+    // lies under a window is no neighbour.
+    let places: std::collections::HashMap<u64, (egui::LayerId, egui::Rect)> =
+        ctx.viewport(|v| v.prev_pass.widgets.layers().flat_map(|(_, l)| l.iter().map(|w| (w.id.value(), (w.layer_id, w.interact_rect)))).collect());
+    let mut seen: Vec<(egui::LayerId, egui::Rect, String)> = vec![];
+    let mut bad = vec![];
+    for (id, node) in &tree.nodes {
+        let taps = node.default_action_verb().is_some() || matches!(node.role(), Role::TextInput | Role::SpinButton | Role::Slider | Role::ComboBox);
+        // Scroll bars, and the areas that hold a window's clicks, have no role.
+        if !taps || node.is_hidden() || matches!(node.role(), Role::Label | Role::ScrollBar | Role::Unknown) {
+            continue;
+        }
+        let Some(b) = node.bounds() else { continue };
+        let mut r = egui::Rect::from_min_max(egui::pos2(b.x0 as f32, b.y0 as f32), egui::pos2(b.x1 as f32, b.y1 as f32));
+        if node.role() == Role::TextInput {
+            // A text box reports itself without its frame.
+            r = r.expand2(egui::vec2(4.0, 2.0));
+        }
+        let what = format!("{:?} {:?}", node.role(), node.name().unwrap_or_default());
+        if r.width() < 47.5 || r.height() < 47.5 {
+            bad.push(format!("small target: {what} is {:.0}x{:.0}", r.width(), r.height()));
+        }
+        if let Some((layer, shown)) = places.get(&id.0) {
+            seen.push((*layer, *shown, what));
+        }
+    }
+    for (i, (layer, a, what)) in seen.iter().enumerate() {
+        for (_, b, other) in seen[i + 1..].iter().filter(|s| s.0 == *layer) {
+            let over = a.intersect(*b);
+            if over.width() > 1.0 && over.height() > 1.0 && a != b {
+                bad.push(format!("overlap: {what} and {other} by {:.0}x{:.0}", over.width(), over.height()));
+            }
+        }
+    }
+    bad
+}
+
+/// In touch mode everything to tap on every game screen is at least 48 px high and wide, apart
+/// from its neighbours, and nothing runs past the edge of a phone, in every language (in a debug
+/// build English, German and Russian only; see above).
+#[test]
+fn every_screen_fits_a_finger_on_a_phone() {
+    let all = !cfg!(debug_assertions) || std::env::var("LAYOUT_ALL_LANGS").is_ok();
+    let mut failed = vec![];
+    for lang in crate::i18n::LANGS.iter().map(|l| l.code).filter(|c| all || matches!(*c, "en" | "de" | "ru")) {
+        if std::panic::catch_unwind(|| sweep_in(lang, std::env::var("LAYOUT_ONLY").ok().as_deref(), true)).is_err() {
+            failed.push(lang);
+        }
+    }
+    crate::i18n::set(Some("en"));
+    assert!(failed.is_empty(), "touch layout problems in: {failed:?}");
 }
 
 /// Every sample the readers' tests build must accept edits the way the app does: each edited value is
@@ -901,6 +1034,15 @@ fn allowed_edit_problem(line: &str) -> bool {
 /// Text that is hard to read against what is painted behind it (under 4.5:1, or 3:1 for large
 /// text). The background is every filled box painted earlier that lies under the text's middle.
 pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) -> Vec<String> {
+    faint_in(out, v, least, false).0
+}
+
+/// `faint_text` for disabled buttons, and the texts of those that were seen.
+pub(crate) fn faint_disabled(out: &egui::FullOutput, v: &egui::Visuals, least: f32) -> (Vec<String>, Vec<String>) {
+    faint_in(out, v, least, true)
+}
+
+fn faint_in(out: &egui::FullOutput, v: &egui::Visuals, least: f32, off: bool) -> (Vec<String>, Vec<String>) {
     use egui::{epaint::Shape, Color32};
     fn over(top: Color32, under: Color32) -> Color32 {
         // Colours are premultiplied by their alpha.
@@ -919,7 +1061,7 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) 
     let panel = v.panel_fill;
     let mut boxes: Vec<(egui::Rect, Color32)> = vec![];
     let mut halos: Vec<egui::Pos2> = vec![];
-    let mut bad = vec![];
+    let (mut bad, mut seen) = (vec![], vec![]);
     for cs in &out.shapes {
         let mut shapes = vec![];
         flat(&cs.shape, &mut shapes);
@@ -953,7 +1095,14 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) 
                         if halos.iter().any(|h| h.distance(at) < 2.0) {
                             continue;
                         }
-                        if disabled.contains(&bg) {
+                        if off {
+                            if bg != v.widgets.noninteractive.weak_bg_fill && !disabled.contains(&bg) {
+                                continue;
+                            }
+                            seen.push(text.to_string());
+                            // The faded colour: the one in the text's own section is from before that.
+                            fg = t.fallback_color;
+                        } else if disabled.contains(&bg) {
                             continue;
                         }
                         let under = s.format.background;
@@ -972,7 +1121,7 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) 
             }
         }
     }
-    bad
+    (bad, seen)
 }
 
 /// Text on every game screen stands out from what is behind it, in every theme.

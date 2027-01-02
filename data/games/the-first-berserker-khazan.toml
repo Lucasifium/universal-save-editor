@@ -1,9 +1,10 @@
 name = "The First Berserker: Khazan"
 tab = "Khazan"
-accent = [180, 40, 50]
+color = "rose"
 kind = "The First Berserker: Khazan save"
 markers = ["/Khazan/Gold"]
-subtitle = '''SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames. Gold, Lacrima, skill points and attributes.'''
+subtitle = "Gold, Lacrima, skill points and attributes."
+place = 'SaveGame00_Player.sav from %LOCALAPPDATA%\The First Berserker Khazan\Saved\SaveGames.'
 tiles = [["Gold", "/Khazan/Gold"], ["Lacrima", "/Khazan/Lacrima"], ["Level", "/Khazan/Level"]]
 
 [[sections]]

@@ -1,9 +1,10 @@
 name = "Shaun Palmer's Pro Snowboarder (PlayStation 2)"
 tab = "Riders"
-accent = [60, 110, 170]
+color = "blue"
 kind = "Shaun Palmer's Pro Snowboarder save"
 markers = ["/Movies/Movies"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change rider stats, levels, cheats, and movies."
+subtitle = "You can change rider stats, levels, cheats, and movies."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Movies"

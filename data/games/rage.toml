@@ -1,9 +1,10 @@
 name = "RAGE"
 tab = "Supplies"
-accent = [190, 120, 50]
+color = "copper"
 kind = "RAGE save"
 markers = []
-subtitle = '''inventory.rage in the folder of a save.'''
+subtitle = "Dollars and the ammunition for every weapon, with ingredients and race certificates shown."
+place = "inventory.rage in the folder of a save."
 tiles = [
     ["Dollars", "/Money/Dollars"],
     ["Race certificates", "/Money/Race certificates"],

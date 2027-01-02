@@ -1,9 +1,10 @@
 name = "Hexen"
 tab = "Hero"
-accent = [110, 80, 50]
+color = "copper"
 kind = "Hexen save"
 markers = ["/Hero/Blue mana"]
-subtitle = '''The .hxs file of a save. Mana, weapons and carried items.'''
+subtitle = "Mana, weapons and carried items."
+place = "The .hxs file of a save."
 tiles = [
     ["Class", "/Hero/Class"],
     ["Health", "/Hero/Health"],

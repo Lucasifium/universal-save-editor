@@ -1,9 +1,10 @@
 name = "Hatred"
 tab = "Survival"
-accent = [150, 40, 40]
+color = "coral"
 kind = "Unreal Engine save (HatredPersistentUser)"
 markers = ["/SurviKillScoreWithNiceCheatProtectionHaha", "/CompletedMaps"]
-subtitle = '''<Steam id>.sav from %LOCALAPPDATA%\Hatred\Saved\SaveGames. The survival score and perks.'''
+subtitle = "The survival score and perks."
+place = '<Steam id>.sav from %LOCALAPPDATA%\Hatred\Saved\SaveGames.'
 tiles = [
     ["Score", "/SurviKillScoreWithNiceCheatProtectionHaha"],
 ]

@@ -1,9 +1,10 @@
 name = "Overlord II"
 tab = "Overlord"
-accent = [60, 130, 160]
+color = "sky"
 kind = "Overlord II save"
 markers = ["/Gold"]
-subtitle = '''slot1.osg (one file per slot) from Documents\My Games\Overlord II. The gold in the tower.'''
+subtitle = "The gold in the tower."
+place = 'slot1.osg (one file per slot) from Documents\My Games\Overlord II.'
 tiles = [
     ["Gold", "/Gold"],
 ]

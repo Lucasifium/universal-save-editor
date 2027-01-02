@@ -1,8 +1,9 @@
 name = "The King of Route 66 (PlayStation 2)"
 tab = "Driver"
-accent = [190, 60, 50]
+color = "coral"
 kind = "The King of Route 66 save"
 markers = ["/Player/Money"]
+subtitle = "Your money."
 tiles = [
     ["Money", "/Player/Money"],
 ]

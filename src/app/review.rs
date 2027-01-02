@@ -121,14 +121,9 @@ impl App {
     /// The cap the game is known to put on the value at `p`.
     fn known_cap(&self, p: &str) -> Option<f64> {
         let d = self.doc.as_ref()?;
-        if let Some(most) = crate::game_ui::limits::at(p, root(&d.content)?) {
-            return Some(most as f64);
-        }
-        let Content::Tree(t) = &d.content else { return None };
-        let (lo, hi) = t.range(p).filter(|_| !t.no_known_limit(p))?;
-        let top = hi.as_f64()?;
-        // The range of the type that stores it is no limit of the game's.
-        (!crate::number_input::is_type_range(&lo, &hi) && top < 1e8).then_some(top)
+        let most = crate::game_ui::limits::at(p, root(&d.content)?);
+        let tree = if let Content::Tree(t) = &d.content { Some(&**t) } else { None };
+        crate::risks::known_cap(tree, most, p)
     }
 
     /// What saving now would change, in short, for the backup of the version it replaces.

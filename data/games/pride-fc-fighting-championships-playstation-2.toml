@@ -1,9 +1,10 @@
 name = "Pride FC: Fighting Championships (PlayStation 2)"
 tab = "Fighter"
-accent = [140, 60, 40]
+color = "coral"
 kind = "Pride FC fighter save"
 markers = ["/Skills/Stand punch"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The six skills of a created fighter."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[sections]]
 title = "Skills"

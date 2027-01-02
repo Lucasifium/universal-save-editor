@@ -1,9 +1,10 @@
 name = "Stronghold"
 tab = "Players"
-accent = [120, 96, 64]
+color = "brass"
 kind = "Stronghold save"
 markers = ["/Players", "/Stockpile"]
-subtitle = '''A .sav file from Documents\Stronghold\Saves. Gold, popularity, taxes and rations of every castle, and the goods it stores. A stockpile, granary or armoury has to be built before goods can go in.'''
+subtitle = "Gold, popularity, taxes and rations of every castle, and the goods it stores."
+place = 'A .sav file from Documents\Stronghold\Saves.'
 tiles = [
     ["Date", "/Game/Date"],
     ["Gold", "/Players/You/Gold"],

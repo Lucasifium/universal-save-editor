@@ -1,9 +1,10 @@
 name = "Breath of Fire II (GBA, emulator saves)"
 tab = "Party"
-accent = [180, 80, 50]
+color = "coral"
 kind = "Breath of Fire II (GBA) save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+subtitle = "Money, and each character's experience, HP, AP and stats."
+place = "A Game Boy Advance save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

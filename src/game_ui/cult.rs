@@ -176,7 +176,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
         let shown: Vec<&(usize, i64, String, i64)> = rows.iter().filter(|r| q.is_empty() || r.2.to_lowercase().contains(&q)).collect();
         egui::ScrollArea::vertical().show_list(ui, "cult_items", 420.0, |ui| {
             row_columns(ui, 380.0, shown.len(), |ui, range, col| {
-                let grid = egui::Grid::new(("cult_items_grid", col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
+                let grid = egui::Grid::new(("cult_items_grid", col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - crate::widgets::beside_box(ui)).max(90.0));
                 grid.show(ui, |ui| {
                     for (at, id, name, n) in shown[range].iter().copied() {
                         let before = amount_of(cx.baseline, *id);

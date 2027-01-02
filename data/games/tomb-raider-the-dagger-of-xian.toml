@@ -1,9 +1,10 @@
 name = "Tomb Raider: The Dagger of Xian"
 tab = "Lara"
-accent = [190, 120, 70]
+color = "copper"
 kind = "Unreal Engine save (SaveGameGreatWall_C)"
 markers = ["/LaraStructure/Flares_20_B779EA0B4F9D619B03941A91EA0983DA", "/Level"]
-subtitle = 'Savegame00.sav and up from %LOCALAPPDATA%\TombRaiderDOX\Saved\SaveGames. Health, medipacks, flares and shotgun shells.'
+subtitle = "Health, medipacks, flares and shotgun shells."
+place = 'Savegame00.sav and up from %LOCALAPPDATA%\TombRaiderDOX\Saved\SaveGames.'
 
 [[sections]]
 title = "Lara"

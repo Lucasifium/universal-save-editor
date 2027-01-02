@@ -1,9 +1,10 @@
 name = "State of Emergency (PlayStation 2)"
 tab = "Progress"
-accent = [160, 50, 40]
+color = "coral"
 kind = "State of Emergency save"
 markers = ["/Unlocked/Characters"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change characters, Revolution levels, and Kaos stages."
+subtitle = "You can change characters, Revolution levels, and Kaos stages."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Unlocked"

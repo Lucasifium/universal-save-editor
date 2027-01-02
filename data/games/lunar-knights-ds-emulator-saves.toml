@@ -1,9 +1,10 @@
 name = "Lunar Knights (DS, emulator saves)"
 tab = "Characters"
-accent = [60, 90, 160]
+color = "blue"
 kind = "Lunar Knights save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money in the bank, solar station and experience."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

@@ -1,9 +1,10 @@
 name = "Way of the Samurai 4"
 tab = "Samurai"
-accent = [190, 60, 60]
+color = "coral"
 kind = "Way of the Samurai 4 save"
 markers = ["/Samurai/Money", "/Samurai/Samurai points"]
-subtitle = '''S4-DATA_<NN> (one file per slot) from Documents\My Games\Ghostlight Ltd\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality.'''
+subtitle = "Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality."
+place = 'S4-DATA_<NN> (one file per slot) from Documents\My Games\Ghostlight Ltd\Way of the Samurai 4.'
 tiles = [
     ["Money", "/Samurai/Money"],
     ["Samurai points", "/Samurai/Samurai points"],

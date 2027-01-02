@@ -1,9 +1,10 @@
 name = "Wolfenstein: The New Order"
 tab = "Player"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Wolfenstein: The New Order save"
 markers = []
-subtitle = '''checkpoint<N>.dat from base\savegame. Ammunition and armor.'''
+subtitle = "Ammunition and armor."
+place = 'checkpoint<N>.dat from base\savegame.'
 tiles = [
 ]
 

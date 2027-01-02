@@ -1,9 +1,10 @@
 name = "The Admin"
 tab = "Admin"
-accent = [90, 160, 140]
+color = "jade"
 kind = "The Admin save"
 markers = ["/Admin/Skill points"]
-subtitle = '''PlayerSave.sav from %LOCALAPPDATA%\TheAdmin\Saved\SaveGames. Skill points and experience.'''
+subtitle = "Skill points and experience."
+place = 'PlayerSave.sav from %LOCALAPPDATA%\TheAdmin\Saved\SaveGames.'
 tiles = [
     ["Skill points", "/Admin/Skill points"],
     ["Level", "/Admin/Level"],

@@ -55,7 +55,7 @@ pub fn relics(ui: &mut Ui, cx: &mut GameCtx) {
         let mut query: String = ui.data(|d| d.get_temp(sid)).unwrap_or_default();
         ui.horizontal(|ui| {
             ui.label(tr("Search relics and effects:"));
-            ui.add(egui::TextEdit::singleline(&mut query).hint_text(tr("e.g. Improved Sorceries")).desired_width(240.0));
+            ui.add(crate::widgets::line_edit(&mut query).hint_text(tr("e.g. Improved Sorceries")).desired_width(240.0));
             if !query.is_empty() && crate::widgets::small_button(ui, tr("Clear")).clicked() {
                 query.clear();
             }

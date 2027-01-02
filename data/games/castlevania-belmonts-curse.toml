@@ -1,8 +1,9 @@
 name = "Castlevania: Belmont's Curse"
 tab = "Hunter"
-accent = [140, 50, 70]
+color = "rose"
 markers = ["/playerSave/healthUpgradeFragmentCount", "/playerSave/equippedWeaponItem", "/worldSaves"]
-subtitle = '''BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments.'''
+subtitle = "Level, experience and upgrade fragments."
+place = "BuildSave_0.sav from the save folder of Belmont's Curse."
 tiles = [
     ["Level", "/playerSave/level"],
 ]

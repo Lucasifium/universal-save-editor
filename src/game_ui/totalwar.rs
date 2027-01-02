@@ -13,7 +13,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(Value::Object(f)) = cx.get("/Factions") else { return };
     let keys: Vec<String> = f.keys().cloned().collect();
     let mine = keys.iter().find(|k| **k == player).cloned();
-    hero(ui, ACCENT, "Total War campaign", &player, |ui| {
+    hero(ui, ACCENT, "Total War", &player, |ui| {
         if let Some(k) = &mine {
             cx.tile(ui, "Your treasury", &format!("/Factions/{}/Treasury", k.replace('~', "~0").replace('/', "~1")), ACCENT);
         }

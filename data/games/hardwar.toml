@@ -1,6 +1,6 @@
 name = "Hardwar"
 tab = "Pilot"
-accent = [200, 120, 40]
+color = "copper"
 kind = "Hardwar save"
 markers = ["/Pilot/Money"]
 subtitle = "You can change the money and your moth's shields and damage."

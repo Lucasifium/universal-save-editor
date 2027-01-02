@@ -1,9 +1,10 @@
 name = "InfraSpace"
 tab = "Colony"
-accent = [70, 150, 200]
+color = "blue"
 kind = "InfraSpace save"
 markers = ["/Resources", "/Research"]
-subtitle = '''A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world.'''
+subtitle = "The colony's resources, the research and the rules of the world."
+place = 'A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves.'
 tiles = [["Concrete", "/Resources/Concrete"], ["Steel", "/Resources/Steel"], ["Adamantine", "/Resources/Adamantine"]]
 
 [[sections]]

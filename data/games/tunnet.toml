@@ -1,8 +1,9 @@
 name = "Tunnet"
 tab = "Network"
-accent = [80, 190, 120]
+color = "jade"
 markers = ["/player/credits", "/story/shop_level", "/chunk_types"]
-subtitle = '''*.json from %APPDATA%\tunnet. Your credits.'''
+subtitle = "Your credits."
+place = '*.json from %APPDATA%\tunnet.'
 tiles = [
     ["Credits", "/player/credits"],
 ]

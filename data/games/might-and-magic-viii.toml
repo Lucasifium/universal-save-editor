@@ -1,9 +1,11 @@
 name = "Might and Magic VIII: Day of the Destroyer"
 tab = "Party"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Might and Magic VIII save"
 markers = ["/Party/Gold", "/Characters"]
-subtitle = '''<save name>.dod from the game's Saves folder. Attributes and resistances are the base values, before items and spells. A skill at level 0 hasn't been learned.'''
+subtitle = "Gold, food, skill points, attributes, resistances, skills and spells."
+place = "<save name>.dod from the game's Saves folder."
+note = "Attributes and resistances are the base values, before items and spells."
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Food", "/Party/Food"],

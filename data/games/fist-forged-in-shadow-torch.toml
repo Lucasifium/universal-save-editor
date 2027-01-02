@@ -1,9 +1,10 @@
 name = "F.I.S.T.: Forged In Shadow Torch"
 tab = "Rayton"
-accent = [90, 140, 160]
+color = "sky"
 kind = "Unreal Engine save (ZingangGameProgress)"
 markers = ["/GameSlotSaveData/PlayerStorageData/Coins"]
-subtitle = '''SaveData 0.sav from ZingangGame\Saved\SaveGames. Money, data disks, health and stamina.'''
+subtitle = "Money, data disks, health and stamina."
+place = 'SaveData 0.sav from ZingangGame\Saved\SaveGames.'
 tiles = [["Money", "/GameSlotSaveData/PlayerStorageData/Coins"], ["Data disks", "/GameSlotSaveData/PlayerStorageData/AbilityTreasuresTotal"]]
 
 [[sections]]

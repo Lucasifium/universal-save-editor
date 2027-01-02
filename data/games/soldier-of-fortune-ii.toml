@@ -1,9 +1,10 @@
 name = "Soldier of Fortune II: Double Helix"
 tab = "Player"
-accent = [100, 90, 50]
+color = "brass"
 kind = "Soldier of Fortune II save"
 markers = ["/Player/Health"]
-subtitle = '''A .sof2 file from the save folder. Health, armor, ammo and grenades.'''
+subtitle = "Health, armor, ammo and grenades."
+place = "A .sof2 file from the save folder."
 tiles = [
     ["Map", "/Save/Map"],
     ["Difficulty", "/Save/Difficulty"],

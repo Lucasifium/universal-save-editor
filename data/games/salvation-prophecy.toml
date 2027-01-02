@@ -1,9 +1,10 @@
 name = "Salvation Prophecy"
 tab = "Character"
-accent = [70, 140, 210]
+color = "blue"
 kind = "XML"
 markers = ["/savegame/next_MID", "/savegame/IntroSystem/player_mid", "/**/?rank_data/rank_data/rank_points"]
-subtitle = '''An .xml save from Documents\Salvation Prophecy\Saved Games. Your money, rank, skill points and health.'''
+subtitle = "Your money, rank, skill points and health."
+place = 'An .xml save from Documents\Salvation Prophecy\Saved Games.'
 tiles = [
     ["Money", "/**/?rank_data/possession_data/cred"],
     ["Rank", "/**/?rank_data/rank_data/rank"],

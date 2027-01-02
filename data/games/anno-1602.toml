@@ -1,9 +1,11 @@
 name = "Anno 1602"
 tab = "Colony"
-accent = [70, 130, 170]
+color = "blue"
 kind = "Anno 1602 save"
 markers = ["/Player/Money"]
-subtitle = '''A gameNN.gam file, from the SAVEGAME folder of the game or Documents\Anno 1602 History Edition. Also for 1602 A.D. Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold.'''
+subtitle = "Money, the goods in every city's warehouse, and the rivals' money and treaties."
+place = 'A gameNN.gam file, from the SAVEGAME folder of the game or Documents\Anno 1602 History Edition.'
+note = "Stocks are in tons. A city's warehouses take nothing more in while a stock is above what they hold."
 tiles = [
     ["Money", "/Player/Money"],
     ["Inhabitants", "/Player/Inhabitants"],

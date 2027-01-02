@@ -1,9 +1,10 @@
 name = "Knights of the Temple: Infernal Crusade"
 tab = "Paul"
-accent = [170, 60, 50]
+color = "coral"
 kind = "Knights of the Temple save"
 markers = ["/Health", "/Divine powers"]
-subtitle = '''LEVEL <NN>.xrg (one file per level) from Sbz1\Save in the game's folder. Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks.'''
+subtitle = "Health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks."
+place = "LEVEL <NN>.xrg (one file per level) from Sbz1\\Save in the game's folder."
 
 tiles = [
     ["Health", "/Health"],

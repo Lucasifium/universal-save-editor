@@ -1,9 +1,10 @@
 name = "Yanya Caballista: City Skater (PlayStation 2)"
 tab = "Challenges"
-accent = [60, 130, 90]
+color = "jade"
 kind = "Yanya Caballista: City Skater save"
 markers = ["/Basic Controls"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change challenges."
+subtitle = "You can change challenges."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[tables]]
 title = "Basic Controls"

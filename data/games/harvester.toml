@@ -1,9 +1,9 @@
 name = "Harvester"
 tab = "Items"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Harvester save"
 markers = ["/Items"]
-subtitle = '''The things Steve carries.'''
+subtitle = "The things Steve carries."
 tiles = [
 ]
 

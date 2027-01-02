@@ -1,9 +1,10 @@
 name = "Nancy Drew: Ghost Dogs of Moon Lake"
 tab = "Puzzles"
-accent = [90, 120, 70]
+color = "leaf"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Moon Lake"]
-subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown.'''
+subtitle = "Which puzzles are solved, with the play time shown."
+place = "The saves in the game's own folder in Documents."
 tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
 
 [[tables]]

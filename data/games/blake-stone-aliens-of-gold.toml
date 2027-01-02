@@ -1,8 +1,9 @@
 name = "Blake Stone: Aliens of Gold"
 tab = "Player"
-accent = [60, 110, 170]
+color = "blue"
 kind = "Blake Stone: Aliens of Gold save"
 markers = ["/Player/Health", "/Weapons"]
+subtitle = "Lives, health, ammo and weapons."
 tiles = [
     ["Health", "/Player/Health"],
     ["Ammo", "/Player/Ammo"],

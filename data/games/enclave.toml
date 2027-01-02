@@ -1,9 +1,10 @@
 name = "Enclave"
 tab = "Campaign"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Enclave save"
 markers = ["/Gold", "/Missions"]
-subtitle = '''gamestate.xrg from the save's folder under Sbz1\Save in the game's folder. Gold, the gold found in each mission, and what each character carries.'''
+subtitle = "Gold, the gold found in each mission, and what each character carries."
+place = "gamestate.xrg from the save's folder under Sbz1\\Save in the game's folder."
 tiles = [
     ["Gold", "/Gold"],
 ]

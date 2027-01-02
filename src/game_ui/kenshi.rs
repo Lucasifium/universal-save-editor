@@ -18,7 +18,7 @@ pub const ABOUT: &str = tx("Raises the building materials, plates, ores, fabrics
 const GROUPS: &[&str] = &[tx("Core"), tx("Industry"), tx("Farming"), tx("Crafting"), tx("Smithing"), tx("Electrics"), tx("Defence"), tx("Training")];
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
-    hero(ui, ACCENT, "Kenshi", "Your faction", |ui| {
+    hero(ui, ACCENT, "Kenshi", "", |ui| {
         cx.tile(ui, "Cats", "/Player/Money (cats)", ACCENT);
     });
     ui.weak(tr("Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen."));
@@ -282,7 +282,7 @@ fn add(ui: &mut Ui, cx: &mut GameCtx, base: &str) {
     for k in &used {
         let p = join(&rows, k);
         ui.horizontal(|ui| {
-            if ui.small_button("\u{00D7}").on_hover_text(tr("Remove")).clicked() {
+            if crate::widgets::symbol_button(ui, "\u{00D7}", tr("Remove"), tr("Remove")).clicked() {
                 cx.set(&p, "Empty".into());
             }
             ui.label(tr_any(&cx.text(&p).unwrap_or_default()));

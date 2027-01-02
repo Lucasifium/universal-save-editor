@@ -1,9 +1,10 @@
 name = "Voyage: Inspired by Jules Verne"
 tab = "Story"
-accent = [80, 100, 160]
+color = "indigo"
 kind = "Voyage save"
 markers = ["/Money"]
-subtitle = '''Save.<NNN> from Users\<profile> in the game folder. The state of puzzles and items under the names the game uses, in French.'''
+subtitle = "The state of puzzles and items under the names the game uses, in French."
+place = 'Save.<NNN> from Users\<profile> in the game folder.'
 
 [[sections]]
 title = "Progress"

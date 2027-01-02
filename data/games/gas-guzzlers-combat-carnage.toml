@@ -1,9 +1,10 @@
 name = "Gas Guzzlers: Combat Carnage"
 tab = "Driver"
-accent = [190, 60, 50]
+color = "coral"
 kind = "XML"
 markers = ["/Profile/Player/@Money", "/Profile/Categories/Category/0/@TournamentName", "/Profile/Player/Inventory/Cars"]
-subtitle = '*.profile (one file per profile) from Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles. Money, sponsor level and the upgrades of every car.'
+subtitle = "Money, sponsor level and the upgrades of every car."
+place = '*.profile (one file per profile) from Documents\Gamepires\GasGuzzlersCombatCarnage\Profiles.'
 tiles = [
     ["Money", "/Profile/Player/@Money"],
 ]

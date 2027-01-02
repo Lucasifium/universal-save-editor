@@ -1,9 +1,10 @@
 name = "The Beast Within: A Gabriel Knight Mystery"
 tab = "Inventory"
-accent = [150, 110, 70]
+color = "copper"
 kind = "Gabriel Knight 2 save"
 markers = ["/Inventory/Talisman"]
-subtitle = 'GK2SG.<number> from the game folder. The score, and who is carrying each item.'
+subtitle = "The score, and who is carrying each item."
+place = "GK2SG.<number> from the game folder."
 tiles = [["Score", "/Score"], ["Chapter", "/Chapter"]]
 
 [[sections]]

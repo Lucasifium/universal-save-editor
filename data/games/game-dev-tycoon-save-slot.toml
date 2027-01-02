@@ -1,8 +1,9 @@
 name = "Game Dev Tycoon (save slot)"
 tab = "Company"
-accent = [70, 150, 200]
+color = "blue"
 markers = ["/company/cash", "/company/fans", "/company/researchPoints"]
-subtitle = '''A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level.'''
+subtitle = "The company's cash, fans, research points, staff limit and level."
+place = "A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds)."
 tiles = [
     ["Cash", "/company/cash"],
     ["Fans", "/company/fans"],

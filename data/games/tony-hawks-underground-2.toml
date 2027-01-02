@@ -1,9 +1,11 @@
 name = "Tony Hawk's Underground 2"
 tab = "Skaters"
-accent = [60, 130, 190]
+color = "blue"
 kind = "Tony Hawk's Underground 2 save"
 markers = []
-subtitle = "The PlayStation 2 save. Hidden skaters and the ones you made are listed too."
+subtitle = "The ten stats of every skater, hidden and made ones included."
+place = "The PlayStation 2 save."
+note = "Hidden skaters and the ones you made are listed too."
 
 [[tables]]
 title = "Stats"

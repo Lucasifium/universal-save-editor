@@ -1,9 +1,10 @@
 name = "The Fall: Last Days of Gaia"
 tab = "Party"
-accent = [180, 120, 60]
+color = "copper"
 kind = "The Fall: Last Days of Gaia save"
 markers = ["/Party", "/Skills"]
-subtitle = '''savegame<NNNN> and quicksave from AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames. Each party member's experience, attributes, skills and unspent points, rounds in ammo packs, and weapon and armor condition.'''
+subtitle = "Experience, attributes, skills, ammo, weapon condition, and armor condition."
+place = 'savegame<NNNN> and quicksave from AppData\Roaming\Silver Style Entertainment\The Fall - Last Days of Gaia\savegames.'
 
 [[tables]]
 title = "Party"

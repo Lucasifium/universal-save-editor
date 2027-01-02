@@ -1,9 +1,10 @@
 name = "Far Cry 2"
 tab = "Player"
-accent = [170, 110, 40]
+color = "copper"
 kind = "Far Cry 2 save"
 markers = ["/Player/Diamonds"]
-subtitle = '''A .sav file from the Saved Games folder. Diamonds, with your kills by weapon.'''
+subtitle = "Diamonds, with your kills by weapon."
+place = "A .sav file from the Saved Games folder."
 tiles = [
     ["Diamonds", "/Player/Diamonds"],
 ]

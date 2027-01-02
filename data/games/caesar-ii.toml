@@ -1,6 +1,6 @@
 name = "Caesar II"
 tab = "City"
-accent = [170, 120, 50]
+color = "copper"
 kind = "Caesar II save"
 markers = ["/General/Money"]
 subtitle = "You can change the money."

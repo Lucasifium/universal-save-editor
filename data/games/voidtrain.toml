@@ -1,9 +1,10 @@
 name = "Voidtrain"
 tab = "Train"
-accent = [170, 110, 70]
+color = "copper"
 kind = "Unreal Engine save (FGWorldSaveData)"
 markers = ["/WorldSaveData/VoidTechSaveData/ResearchPoints", "/WorldSaveData/TrainSaveData"]
-subtitle = '''world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames. Research points, ammo, and the items in your backpack, on the train and at the depot.'''
+subtitle = "Research points, ammo, and the items in your backpack, on the train and at the depot."
+place = 'world.sav in a SaveSlot or Autosave folder under %LOCALAPPDATA%\VoidTrain\Saved\SaveGames.'
 tiles = [
     ["Research points", "/WorldSaveData/VoidTechSaveData/ResearchPoints"],
     ["Maps completed", "/WorldSaveData/SaveInfo/MapsCompleted"],

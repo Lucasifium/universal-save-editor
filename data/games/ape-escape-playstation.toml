@@ -1,9 +1,10 @@
 name = "Ape Escape (PlayStation)"
 tab = "Levels"
-accent = [220, 140, 40]
+color = "copper"
 kind = "Ape Escape save"
 markers = ["/Info/Slots in use"]
-subtitle = "A PlayStation save, on a memory card or as a single file."
+subtitle = "Lives, gold triangles and the state of every level."
+place = "A PlayStation save, on a memory card or as a single file."
 
 [[sections]]
 title = "Slot 1"

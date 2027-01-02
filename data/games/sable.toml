@@ -1,8 +1,9 @@
 name = "Sable"
 tab = "Belongings"
-accent = [230, 170, 110]
+color = "copper"
 markers = ["/PlayerInventory/value/moneyHeld", "/PlayerBike"]
-subtitle = '''sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData. Cuts and everything you carry, with how many.'''
+subtitle = "Cuts and everything you carry, with how many."
+place = 'sable_data_* from AppData\LocalLow\Shedworks\Sable\SaveData.'
 tiles = [["Cuts", "/PlayerInventory/value/moneyHeld"]]
 
 [[sections]]

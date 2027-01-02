@@ -1,9 +1,10 @@
 name = "Syphon Filter 2 (PlayStation)"
 tab = "Missions"
-accent = [60, 90, 120]
+color = "blue"
 kind = "Syphon Filter 2 save"
 markers = ["/Health and armor/Level 1/Health", "/Weapons/Silenced 9mm/Level 1"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The health, armor, weapons and ammunition kept for every level."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Health and armor"

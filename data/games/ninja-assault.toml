@@ -1,8 +1,9 @@
 name = "Ninja Assault"
 tab = "Missions"
-accent = [150, 50, 50]
+color = "coral"
 kind = "Ninja Assault save"
 markers = []
+subtitle = "Completed chapters and missions and unlocked weapons."
 
 [[tables]]
 title = "Unlocked"

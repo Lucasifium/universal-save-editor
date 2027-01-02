@@ -1,9 +1,10 @@
 name = "LEGO Star Wars II: The Original Trilogy"
 tab = "Chapters"
-accent = [60, 90, 170]
+color = "blue"
 kind = "LEGO Star Wars II save"
 markers = ["/Studs", "/Episode IV"]
-subtitle = "savegame.bin from the game folder. You can change studs, finished chapters, minikits, gold bricks, and red bricks."
+subtitle = "You can change studs, finished chapters, minikits, gold bricks, and red bricks."
+place = "savegame.bin from the game folder."
 tiles = [
     ["Studs", "/Studs"],
 ]

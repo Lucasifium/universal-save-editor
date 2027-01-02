@@ -1,9 +1,10 @@
 name = "System Shock (2023)"
 tab = "Hacker"
-accent = [40, 170, 150]
+color = "teal"
 kind = "System Shock (2023) save"
 markers = ["/Items"]
-subtitle = '''*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames. Health, energy, and how many of each item, patch and kind of ammunition you carry.'''
+subtitle = "Health, energy, and how many of each item, patch and kind of ammunition you carry."
+place = '*.sav from %USERPROFILE%\Saved Games\Nightdive Studios\SystemShock\Saved\SaveGames.'
 tiles = [["Health", "/Hacker/Health"], ["Energy", "/Hacker/Energy"]]
 
 [[sections]]

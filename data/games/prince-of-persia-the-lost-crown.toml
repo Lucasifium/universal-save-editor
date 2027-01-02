@@ -1,8 +1,9 @@
 name = "Prince of Persia: The Lost Crown"
 tab = "Sargon"
-accent = [80, 160, 200]
+color = "sky"
 markers = ["/m_list", "/m_worldDataGUID", "/m_levelDataGUID"]
-subtitle = '''PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves. Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades.'''
+subtitle = "Time Crystals, Xerxes Coins, arrows, healing potions, amulet slots and upgrades."
+place = 'PopSaveGame*.AlkSave from Documents\My Games\Prince Of Persia The Lost Crown\Saves.'
 tiles = [
     ["Time Crystals", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=Crystal/m_itemAmount"],
     ["Xerxes Coins", "/m_list/=?m_sceneName=EntitiesManager/m_entities/0/m_frames/0/m_dataList/=?@type=Alkawa.Gameplay.PlayerProgressionSubComponent+PlayerProgressionSaveData/m_progression/m_playerInventoryProgressionData/m_inventory/=?m_itemType=CollectorToken/m_itemAmount"],

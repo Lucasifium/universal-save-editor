@@ -1,9 +1,10 @@
 name = "SiN"
 tab = "Player"
-accent = [150, 40, 40]
+color = "coral"
 kind = "SiN save"
 markers = ["/Player/Health"]
-subtitle = '''The .sav file of the level you are in, from the folder of a save. Health, armor and ammo.'''
+subtitle = "Health, armor and ammo."
+place = "The .sav file of the level you are in, from the folder of a save."
 tiles = [
     ["Health", "/Player/Health"],
 ]

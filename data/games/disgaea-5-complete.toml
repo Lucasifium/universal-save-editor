@@ -1,6 +1,6 @@
 name = "Disgaea 5 Complete"
 tab = "Party"
-accent = [200, 60, 60]
+color = "coral"
 kind = "Disgaea 5 save"
 markers = ["/Characters", "/Aptitudes"]
 subtitle = "You can change every character's level, experience, stats, mana and aptitudes."

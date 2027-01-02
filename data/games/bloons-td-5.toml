@@ -1,8 +1,9 @@
 name = "Bloons TD 5"
 tab = "Profile"
-accent = [90, 170, 60]
+color = "leaf"
 markers = ["/Items/MonkeyMoney", "/Items/TowerInventory", "/Levels/RankXP"]
-subtitle = 'Profile.save from Steam\userdata\<account>\306020\local\Data\Docs. Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals.'
+subtitle = "Monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab and map medals."
+place = 'Profile.save from Steam\userdata\<account>\306020\local\Data\Docs.'
 tiles = [
     ["Monkey money", "/Items/MonkeyMoney"],
     ["Tokens", "/Items/Tokens"],

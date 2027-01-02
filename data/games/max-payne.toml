@@ -1,9 +1,10 @@
 name = "Max Payne"
 tab = "Weapons"
-accent = [60, 80, 110]
+color = "blue"
 kind = "Max Payne save"
 markers = ["/Weapons", "/Max/Painkillers"]
-subtitle = '''A .mps file from Documents\Max Payne Savegames. Tick a weapon to carry it, and set its ammo. Weapons that can be held in two ways share their ammo.'''
+subtitle = "Tick a weapon to carry it, and set its ammo."
+place = 'A .mps file from Documents\Max Payne Savegames.'
 tiles = [
     ["Level", "/Save/Level"],
     ["Painkillers", "/Max/Painkillers"],

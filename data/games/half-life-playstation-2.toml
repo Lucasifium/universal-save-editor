@@ -1,9 +1,10 @@
 name = "Half-Life (PlayStation 2)"
 tab = "Player"
-accent = [200, 120, 30]
+color = "copper"
 kind = "Half-Life save (PlayStation 2)"
 markers = []
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change health, armor, the flashlight and ammo."
+subtitle = "You can change health, armor, the flashlight and ammo."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Player"

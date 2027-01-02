@@ -1,8 +1,9 @@
 name = "Police Force 2"
 tab = "Profile"
-accent = [60, 90, 180]
+color = "blue"
 markers = ["/profile_0/approbation", "/profile_0/shift_num"]
-subtitle = 'profiles2.json from AppData\Local\Quadriga Games\Police Force 2. Score, shift and approval of every profile.'
+subtitle = "Score, shift and approval of every profile."
+place = 'profiles2.json from AppData\Local\Quadriga Games\Police Force 2.'
 
 [[sections]]
 title = "Profile 1"

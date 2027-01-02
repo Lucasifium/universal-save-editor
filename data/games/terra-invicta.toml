@@ -1,8 +1,10 @@
 name = "Terra Invicta"
 tab = "Factions"
-accent = [80, 150, 230]
+color = "blue"
 markers = ["/gamestates/PavonisInteractive.TerraInvicta.TIFactionState"]
-subtitle = "A save (.gz or the JSON inside it). Every faction's stockpile is listed, yours and the AI's. Saves from an ironman campaign aren't covered."
+subtitle = "Every faction's money, influence, operations, research, boost, mission control and space resources."
+place = "A save (.gz or the JSON inside it)."
+note = "Saves from an ironman campaign aren't covered."
 
 [[tables]]
 title = "Faction resources"

@@ -1,9 +1,10 @@
 name = "Pokémon Shuffle (3DS, decrypted saves)"
 tab = "Stages"
-accent = [80, 150, 220]
+color = "blue"
 kind = "Pokémon Shuffle save"
 markers = ["/Status/Coins"]
-subtitle = "A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements."
+subtitle = "Coins, jewels, hearts, items and enhancements."
+place = "A decrypted savedata.bin from Checkpoint or JKSM."
 tiles = [
     ["Coins", "/Status/Coins"],
     ["Jewels", "/Status/Jewels"],

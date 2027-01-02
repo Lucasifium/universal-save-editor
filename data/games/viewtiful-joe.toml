@@ -1,9 +1,10 @@
 name = "Viewtiful Joe (GameCube and PlayStation 2)"
 tab = "Joe"
-accent = [210, 50, 60]
+color = "rose"
 kind = "Viewtiful Joe save"
 markers = []
-subtitle = "A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use."
+subtitle = "Viewtiful Points, life and VFX Power of every slot in use."
+place = "A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card."
 
 [[tables]]
 title = "Slots"

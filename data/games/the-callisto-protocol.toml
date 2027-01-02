@@ -1,9 +1,10 @@
 name = "The Callisto Protocol"
 tab = "Inventory"
-accent = [190, 70, 60]
+color = "coral"
 kind = "The Callisto Protocol save"
 markers = ["/Wallet/Credits"]
-subtitle = '''PhxManualSave<number>.sav from %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames. Callisto Credits and the ammunition in every inventory slot, up to a full stack.'''
+subtitle = "Callisto Credits and the ammunition in every inventory slot, up to a full stack."
+place = 'PhxManualSave<number>.sav from %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames.'
 tiles = [["Credits", "/Wallet/Credits"]]
 
 [[sections]]

@@ -1,9 +1,10 @@
 name = "OpenTTD"
 tab = "Companies"
-accent = [60, 140, 190]
+color = "blue"
 kind = "OpenTTD save"
 markers = ["/Companies/0/money"]
-subtitle = '''A saved game or autosave (.sav) of OpenTTD. Each company's money, loan and maximum loan. Vehicles, towns and the map are not edited.'''
+subtitle = "Each company's money, loan and maximum loan."
+place = "A saved game or autosave (.sav) of OpenTTD."
 
 [[tables]]
 title = "Companies"

@@ -1,8 +1,9 @@
 name = "Mortal Kombat: Deadly Alliance"
 tab = "Koins"
-accent = [170, 30, 30]
+color = "coral"
 kind = "Mortal Kombat: Deadly Alliance save"
 markers = []
+subtitle = "Koins, Konquest missions done, wins and losses."
 
 [[sections]]
 title = "Slot 1: Profile"

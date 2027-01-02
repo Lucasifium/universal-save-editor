@@ -1,8 +1,9 @@
 name = "Mega Man X DiVE Offline"
 tab = "Player"
-accent = [40, 120, 220]
+color = "blue"
 markers = ["/Item/0/$ib", "/Player/$i", "/ExtraSaveInfo/$zza", "/WeaponExpert"]
-subtitle = '''The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers.'''
+subtitle = "Experience and the count of every item, listed by the game's own item numbers."
+place = "The files named with 32 letters and digits."
 
 [[sections]]
 title = "Player"

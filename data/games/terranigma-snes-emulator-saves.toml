@@ -1,9 +1,10 @@
 name = "Terranigma (SNES, emulator saves)"
 tab = "Ark"
-accent = [60, 110, 150]
+color = "blue"
 kind = "Terranigma save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Super Nintendo save from an emulator or a cartridge."
+subtitle = "Gems, level, HP, strength, defense and luck."
+place = "A Super Nintendo save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

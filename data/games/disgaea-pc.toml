@@ -1,9 +1,10 @@
 name = "Disgaea PC"
 tab = "Characters"
-accent = [200, 70, 100]
+color = "rose"
 kind = "Disgaea PC save"
 markers = ["/Characters"]
-subtitle = '''SAVE<n>.DAT from Documents\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana.'''
+subtitle = "Character levels, experience, HP, SP, stats, and mana."
+place = 'SAVE<n>.DAT from Documents\Disgaea PC.'
 
 [[tables]]
 title = "Characters"

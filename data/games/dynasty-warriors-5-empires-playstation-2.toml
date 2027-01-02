@@ -1,9 +1,10 @@
 name = "Dynasty Warriors 5: Empires (PlayStation 2)"
 tab = "Items"
-accent = [150, 60, 40]
+color = "coral"
 kind = "Dynasty Warriors 5: Empires save"
 markers = ["/Created officers", "/Items/Peacock Amulet"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created."
+subtitle = "You can change items and stats of the officers you created."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
 ]
 

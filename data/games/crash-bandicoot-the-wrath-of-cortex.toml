@@ -1,9 +1,10 @@
 name = "Crash Bandicoot: The Wrath of Cortex"
 tab = "Crash"
-accent = [240, 120, 40]
+color = "copper"
 kind = "Crash Bandicoot: The Wrath of Cortex save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "Lives, Wumpa fruit, and the crystals, gems and relics of every level."
+place = "The PlayStation 2 save."
 
 [[tables]]
 title = "Status"

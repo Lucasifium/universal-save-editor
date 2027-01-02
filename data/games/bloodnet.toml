@@ -1,8 +1,9 @@
 name = "BloodNet"
 tab = "Player"
-accent = [170, 30, 50]
+color = "rose"
 kind = "BloodNet save"
 markers = ["/Game"]
+subtitle = "Money."
 
 [[sections]]
 title = "Game"

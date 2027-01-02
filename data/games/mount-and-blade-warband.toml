@@ -1,9 +1,11 @@
 name = "Mount & Blade: Warband"
 tab = "Character"
-accent = [170, 120, 60]
+color = "copper"
 kind = "Mount & Blade: Warband save"
 markers = ["/Player/Gold", "/Player/Skills", "/Companions"]
-subtitle = '''sg00.sav to sg08.sav from Documents\Mount&Blade Warband Savegames\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only.'''
+subtitle = "Gold, experience, attributes, weapon proficiencies, skills, companions, troops, and inventory."
+place = 'sg00.sav to sg08.sav from Documents\Mount&Blade Warband Savegames\<module>.'
+note = "Singleplayer saves only."
 tiles = [
     ["Gold", "/Player/Gold"],
     ["Level", "/Player/Level"],

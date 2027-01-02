@@ -1,9 +1,10 @@
 name = "Deltatraveler"
 tab = "Party"
-accent = [90, 160, 230]
+color = "blue"
 kind = ".NET BinaryFormatter (SAVEFile)"
 markers = ["/gold", "/exp", "/susieActive"]
-subtitle = "A SAVEn.sav file. Name, gold, experience, play time, party members, and the items, weapons and armor."
+subtitle = "Name, gold, experience, play time, party members, and the items, weapons and armor."
+place = "A SAVEn.sav file."
 tiles = [
     ["Gold", "/gold"],
     ["EXP", "/exp"],

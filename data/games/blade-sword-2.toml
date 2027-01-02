@@ -1,9 +1,10 @@
 name = "Blade & Sword 2"
 tab = "Hero"
-accent = [130, 60, 90]
+color = "orchid"
 kind = "Blade & Sword 2 save"
 markers = ["/Hero/Next level"]
-subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health.'''
+subtitle = "Money and the party's levels, experience and health."
+place = "A saved game from the game's save folder."
 tiles = [
     ["Money", "/Hero/Money"],
     ["Level", "/Hero/Level"],

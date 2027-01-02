@@ -1,8 +1,9 @@
 name = "Penariums"
 tab = "Arena"
-accent = [190, 110, 50]
+color = "copper"
 markers = ["/total_currency", "/director_explained_card_selector", "/Arena_Two"]
-subtitle = '''save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges.'''
+subtitle = "Coins and finished challenges."
+place = 'save.sav from Steam\userdata\<account>\307590\remote.'
 tiles = [
     ["Coins", "/total_currency"],
 ]

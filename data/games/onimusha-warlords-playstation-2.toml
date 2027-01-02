@@ -1,9 +1,10 @@
 name = "Onimusha: Warlords (PlayStation 2)"
 tab = "Samanosuke"
-accent = [130, 50, 50]
+color = "rose"
 kind = "Onimusha Warlords save"
 markers = ["/Info/Slots in use"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Enhancement points and items."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[sections]]
 title = "Slot 1"

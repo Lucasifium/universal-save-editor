@@ -1,9 +1,10 @@
 name = "Neighbours back From Hell"
 tab = "Woody"
-accent = [100, 170, 90]
+color = "leaf"
 kind = ".NET BinaryFormatter (SaveGameData)"
 markers = ["/levelStats", "/PlayerName", "/completedTutorials", "/HasWatchedIntro"]
-subtitle = 'savegame.sav from AppData\Roaming\Neighbours back From Hell. The best coins, best score and tries of every episode.'
+subtitle = "The best coins, best score and tries of every episode."
+place = 'savegame.sav from AppData\Roaming\Neighbours back From Hell.'
 
 [[tables]]
 title = "Episodes"

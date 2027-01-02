@@ -1,9 +1,10 @@
 name = "My Hero One's Justice 2"
 tab = "Heroes"
-accent = [46, 150, 90]
+color = "jade"
 kind = "Unreal Engine save (SaveData)"
 markers = ["/HeroCoin", "/ItemSaveData"]
-subtitle = 'systemdata*.sav from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice 2\Saved\SaveGames\<id>. Hero coins.'
+subtitle = "Hero coins."
+place = 'systemdata*.sav from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice 2\Saved\SaveGames\<id>.'
 tiles = [
     ["Hero coins", "/HeroCoin"],
 ]

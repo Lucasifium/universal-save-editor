@@ -1,9 +1,10 @@
 name = "Lagoon (SNES, emulator saves)"
 tab = "Hero"
-accent = [40, 120, 130]
+color = "sky"
 kind = "Lagoon save"
 markers = ["/General/Gold"]
-subtitle = "A Super Nintendo save from an emulator or a cartridge."
+subtitle = "Gold, level, experience, HP, MP, strength and defense."
+place = "A Super Nintendo save from an emulator or a cartridge."
 tiles = [["Gold", "/General/Gold"]]
 
 [[sections]]

@@ -1,8 +1,9 @@
 name = "Wo Long: Fallen Dynasty"
 tab = "Warrior"
-accent = [150, 40, 40]
+color = "coral"
 markers = ["/PlayerData/senki", "/PlayerData/bukun", "/PlayerData/xing"]
-subtitle = '''SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata.'''
+subtitle = "Copper, Genuine Qi and Accolades."
+place = 'SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata.'
 tiles = [
     ["Copper", "/PlayerData/sen"],
     ["Genuine Qi", "/PlayerData/senki"],

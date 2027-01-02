@@ -1,9 +1,10 @@
 name = "Bombshell"
 tab = "Shelly"
-accent = [170, 60, 90]
+color = "rose"
 kind = "Bombshell save"
 markers = ["/Shelly/Money"]
-subtitle = '''A .profile file from the Save folder. Money, upgrade points and items.'''
+subtitle = "Money, upgrade points and items."
+place = "A .profile file from the Save folder."
 tiles = [
     ["Money", "/Shelly/Money"],
     ["Upgrade points", "/Shelly/Upgrade points"],

@@ -1,9 +1,10 @@
 name = "Battlestar Galactica (PlayStation 2)"
 tab = "Extras"
-accent = [70, 90, 120]
+color = "blue"
 kind = "Battlestar Galactica save"
 markers = ["/Extras/Series links", "/Unlockables/Unlockable 1"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables."
+subtitle = "You can change extras, cheats, and unlockables."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Films", "/Extras/Films"],
     ["Models", "/Extras/Models"],
