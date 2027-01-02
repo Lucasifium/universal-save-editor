@@ -117,7 +117,7 @@ fn with_count(now: &Value, n: i64) -> Value {
 /// A number box of one width, so the columns line up.
 fn drag_box(ui: &mut Ui, on: bool, p: &str, drag: egui::DragValue) -> egui::Response {
     let size = egui::vec2(78.0, ui.spacing().interact_size.y);
-    ui.push_id(p, |ui| ui.add_enabled_ui(on, |ui| crate::widgets::drag_sized(ui, size, drag)).inner).inner
+    ui.push_id(p, |ui| ui.add_enabled_ui(on, |ui| crate::number_input::drag_sized(ui, size, drag)).inner).inner
 }
 
 fn number(ui: &mut Ui, cx: &mut GameCtx, p: &str, name: &str, range: std::ops::RangeInclusive<f64>) {

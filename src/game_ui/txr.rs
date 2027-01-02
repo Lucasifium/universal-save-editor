@@ -127,7 +127,7 @@ fn tuning_table(ui: &mut Ui, cx: &mut GameCtx, garage: &[Car]) {
                     let most = (*best).max(was);
                     let size = [48.0, ui.spacing().interact_size.y];
                     let value = crate::number_input::drag_value(&mut now).range(0..=most).speed(0.05);
-                    let r = ui.push_id(&path, |ui| crate::widgets::drag_sized(ui, size, value)).inner;
+                    let r = ui.push_id(&path, |ui| crate::number_input::drag_sized(ui, size, value)).inner;
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, format!("{} · {}", car.name, tr(title))));
                     if now != was && !super::only_left(&r, was as f64, now as f64, most as f64, 0) {
                         cx.set(&path, level_text(now).into());

@@ -139,7 +139,8 @@ impl App {
             let plain = |c: &Content| root(c).and_then(|r| r.pointer(p)).filter(|v| v.is_number() || v.is_boolean()).cloned();
             s.name = at.clone();
             s.plain = widgets::is_plain(p);
-            let times = root(&d.baseline).zip(root(&d.content)).filter(|_| self.tab == Tab::Game).and_then(|(old, new)| change_times(&d.path, p, old, new));
+            let labelled = self.change_names(std::iter::once(p)).get(p).is_some_and(|n| n.labelled);
+            let times = root(&d.baseline).zip(root(&d.content)).filter(|_| labelled).and_then(|(old, new)| change_times(&d.path, p, old, new));
             s.values = times.map(|(old, new)| (old.into(), new.into())).or_else(|| plain(&d.baseline).zip(plain(&d.content)));
         }
         (s.count > 0).then_some(s)

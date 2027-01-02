@@ -161,7 +161,7 @@ fn boxes(ui: &mut Ui, cx: &mut GameCtx) {
                     let was = list.iter().filter(|v| v.as_i64() == Some(kind)).count();
                     let mut now = was;
                     ui.label(tr(name));
-                    let r = crate::widgets::drag_sized(ui, [90.0, ui.spacing().interact_size.y], crate::number_input::drag_value(&mut now).range(0..=MOST as usize).clamp_existing_to_range(false).speed(0.2));
+                    let r = crate::number_input::drag_sized(ui, [90.0, ui.spacing().interact_size.y], crate::number_input::drag_value(&mut now).range(0..=MOST as usize).clamp_existing_to_range(false).speed(0.2));
                     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
                     if now != was {
                         let next = catalog::settled(cx, BOXES, with_boxes(&list, kind, now));

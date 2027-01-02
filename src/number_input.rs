@@ -7,6 +7,7 @@
 //! group that isn't three digits, separators in the wrong order, a decimal part in a whole-number
 //! field) is refused and the box turns red, rather than guessed.
 
+use eframe::egui::{DragValue, Id, Response, Ui};
 use serde_json::{Number, Value};
 
 /// How the interface language writes numbers.
@@ -93,13 +94,18 @@ pub fn edit_text(n: &Number, loc: NumLocale) -> String {
     }
 }
 
-/// A number to drag or type, written like the other number boxes: digits in groups of three and
-/// the language's decimal mark.
-pub fn drag_value<N: eframe::egui::emath::Numeric>(v: &mut N) -> eframe::egui::DragValue<'_> {
+thread_local! {
+    /// Whether the number drawn with [`drag`] is being typed in.
+    static TYPING: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+}
+
+/// A number to drag or type, to be drawn with [`drag`]. It is written like the other number boxes:
+/// digits in groups of three and the language's decimal mark, and without groups while typing.
+pub fn drag_value<N: eframe::egui::emath::Numeric>(v: &mut N) -> DragValue<'_> {
     let loc = locale();
-    eframe::egui::DragValue::new(v)
-        .custom_formatter(move |n, decimals| drag_text(&eframe::egui::emath::format_with_decimals_in_range(n, decimals), loc))
-        .custom_parser(move |t| parse_in(t, false, loc)?.as_f64())
+    DragValue::new(v)
+        .custom_formatter(move |n, decimals| plain(TYPING.get(), || drag_text(&eframe::egui::emath::format_with_decimals_in_range(n, decimals), loc)))
+        .custom_parser(move |t| drag_number(t, loc))
 }
 
 fn drag_text(plain: &str, loc: NumLocale) -> String {
@@ -107,6 +113,35 @@ fn drag_text(plain: &str, loc: NumLocale) -> String {
         Some((whole, rest)) => format!("{}{}{rest}", group_digits(whole, loc.group), loc.decimal),
         None => group_digits(plain, loc.group),
     }
+}
+
+/// What is typed counts at every key, so a dot is a decimal mark in every language where it can't
+/// be one between groups ("2.5" in German, also on the way there as "2.").
+fn drag_number(text: &str, loc: NumLocale) -> Option<f64> {
+    parse_in(text, false, loc).and_then(|v| v.as_f64()).or_else(|| text.trim().replace('\u{2212}', "-").parse().ok()).filter(|n: &f64| n.is_finite())
+}
+
+/// `widgets::drag` for a [`drag_value`].
+pub fn drag(ui: &mut Ui, w: DragValue<'_>) -> Response {
+    typed(ui, |ui| crate::widgets::drag(ui, w))
+}
+
+/// `widgets::drag_sized` for a [`drag_value`].
+pub fn drag_sized(ui: &mut Ui, size: impl Into<eframe::egui::Vec2>, w: DragValue<'_>) -> Response {
+    typed(ui, |ui| crate::widgets::drag_sized(ui, size, w))
+}
+
+fn typed(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> Response) -> Response {
+    // The box's own id is only known once it was drawn.
+    let key = ui.next_auto_id().with("drag_value");
+    let was = ui.data(|d| d.get_temp::<Id>(key));
+    let before = TYPING.replace(was.is_some_and(|id| ui.memory(|m| m.has_focus(id))));
+    let r = add(ui);
+    TYPING.set(before);
+    if was != Some(r.id) {
+        ui.data_mut(|d| d.insert_temp(key, r.id));
+    }
+    r
 }
 
 /// Spaces that may sit between digit groups in any language.
@@ -368,6 +403,39 @@ mod tests {
     /// The number style of each language the tables below are written for.
     fn loc(lang: &str) -> NumLocale {
         locale_for(lang)
+    }
+
+    #[test]
+    fn a_dragged_number_can_be_typed() {
+        use eframe::egui::{CentralPanel, Context, Event, Key, Modifiers, RawInput};
+        let type_in = |code: &str, mut v: f64, keys: &[&str]| {
+            crate::i18n::set(Some(code));
+            let ctx = Context::default();
+            let mut frame = |events: Vec<Event>, focus: bool| {
+                let _ = ctx.run(RawInput { events, ..Default::default() }, |ctx| {
+                    CentralPanel::default().show(ctx, |ui| {
+                        let r = drag_sized(ui, [80.0, 20.0], drag_value(&mut v).max_decimals(2));
+                        if focus {
+                            r.request_focus();
+                        }
+                    });
+                });
+            };
+            frame(vec![], false);
+            frame(vec![], true);
+            frame(vec![], false);
+            for k in keys {
+                frame(vec![if *k == "End" { Event::Key { key: Key::End, physical_key: None, pressed: true, repeat: false, modifiers: Modifiers::NONE } } else { Event::Text(k.to_string()) }], false);
+            }
+            v
+        };
+        for code in ["en", "de", "fr"] {
+            assert_eq!(type_in(code, 1500.0, &[]), 1500.0, "{code}: opening the box changes nothing");
+            assert_eq!(type_in(code, 1500.0, &["End", "0"]), 15000.0, "{code}: a digit more");
+            assert_eq!(type_in(code, 500.0, &["2", ".", "5"]), 2.5, "{code}: a dot");
+        }
+        assert_eq!(type_in("de", 500.0, &["2", ",", "5"]), 2.5);
+        crate::i18n::set(Some("en"));
     }
 
     #[test]

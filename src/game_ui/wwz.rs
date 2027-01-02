@@ -214,7 +214,7 @@ fn prestige(ui: &mut Ui, cx: &mut GameCtx, p: &str) {
     }
     let mut n = was + 1;
     let size = [80.0, ui.spacing().interact_size.y];
-    let r = ui.push_id(p, |ui| crate::widgets::drag_sized(ui, size, crate::number_input::drag_value(&mut n).range(0..=10).clamp_existing_to_range(false).speed(0.05))).inner;
+    let r = ui.push_id(p, |ui| crate::number_input::drag_sized(ui, size, crate::number_input::drag_value(&mut n).range(0..=10).clamp_existing_to_range(false).speed(0.05))).inner;
     r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr("Prestige")));
     if n != was + 1 {
         cx.set(p, (n - 1).into());

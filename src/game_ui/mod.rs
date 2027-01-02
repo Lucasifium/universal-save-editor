@@ -1514,6 +1514,9 @@ impl GameCtx<'_> {
         if self.can_edit(p) {
             note_time_shown(p, time);
             note_shown(p, name);
+            if let play_time::Time::Clock(m) = time {
+                note_shown(m, name);
+            }
         }
         let name_opt = Some(name).filter(|n| copyable && !n.is_empty());
         let mut opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline).filter(|_| self.modified(p)), name: name_opt, spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true, most: self.most(p) };
