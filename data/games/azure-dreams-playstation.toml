@@ -1,9 +1,10 @@
 name = "Azure Dreams (PlayStation)"
 tab = "Koh"
-accent = [70, 120, 190]
+color = "blue"
 kind = "Azure Dreams save"
 markers = ["/General/Money"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Money."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [["Money", "/General/Money"]]
 
 [[sections]]

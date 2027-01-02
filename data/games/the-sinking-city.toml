@@ -1,9 +1,10 @@
 name = "The Sinking City"
 tab = "Reed"
-accent = [90, 140, 130]
+color = "teal"
 kind = "The Sinking City save"
 markers = ["/Resources", "/Reed/Free skill points"]
-subtitle = '''A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder. Skill points, crafting resources, ammo and first aid.'''
+subtitle = "Skill points, crafting resources, ammo and first aid."
+place = "A ManualSave, AutoSave or CheckpointSave file from the SaveGames folder."
 tiles = [
     ["Free skill points", "/Reed/Free skill points"],
     ["Experience", "/Reed/Experience"],

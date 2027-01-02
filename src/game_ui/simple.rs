@@ -146,12 +146,18 @@ pub struct Table {
 pub struct Spec {
     pub name: &'static str,
     pub tab: &'static str,
-    pub accent: (u8, u8, u8),
+    /// One of `theme::GAME_COLORS` (empty: picked by the name).
+    pub color: &'static str,
     /// The kind name the reader gives the save (`None`: a plain JSON save).
     pub kind: Option<&'static str>,
     /// Pointers that must all exist for the save to be this game's.
     pub markers: &'static [&'static str],
+    /// One line on what can be edited here, under the game's name.
     pub subtitle: &'static str,
+    /// Where the save is, behind "Where is this file?".
+    pub place: &'static str,
+    /// Something the player must know about this game's save, above the values.
+    pub note: &'static str,
     /// Big editable figures at the top: `(caption, pointer)`.
     pub tiles: &'static [(&'static str, &'static str)],
     pub sections: &'static [Section],
@@ -1805,7 +1811,7 @@ fn list_data(ui: &Ui, cx: &GameCtx, s: &Spec, l: &List) -> ListData {
 
 fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     let s = &all()[i as usize];
-    let accent = Color32::from_rgb(s.accent.0, s.accent.1, s.accent.2);
+    let accent = crate::theme::game_color(s.color, s.name);
     let picks: Vec<&choices::Choice> = choices::CHOICES.iter().filter(|c| c.spec == s.name && cx.get(&resolve(cx.root, c.ptr)).is_some()).collect();
     let named: Vec<&choices::Pick> = choices::PICKS.iter().filter(|c| c.spec == s.name && cx.get(c.ptr).is_some()).collect();
     let tables: Vec<_> = s.tables.iter().enumerate().map(|(ti, t)| long_rows::kept(ui, egui::Id::new(("simple_table_data", i, ti)), || table_data(ui, cx, s, t))).collect();
@@ -1822,11 +1828,18 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         Some(Value::String(g)) if s.name == "Older LEGO games" && !g.is_empty() => g.clone(),
         _ => s.name.to_string(),
     };
+    if !s.place.is_empty() {
+        super::header::set_place(ui.ctx(), tr(s.place));
+    }
     hero(ui, accent, &title, &tr_text(s.subtitle), |ui| {
         for (cap, p) in &tiles {
             cx.tile(ui, &label_text(cx.time_label(cap, p)), p, accent);
         }
     });
+    if !s.note.is_empty() {
+        ui.label(tr(s.note));
+        ui.add_space(6.0);
+    }
     if !picks.is_empty() {
         panel(ui, &tr("Difficulty"), |ui| {
             for c in &picks {
@@ -2295,7 +2308,9 @@ pub(crate) mod tests {
     fn no_header_says_to_close_the_game() {
         const STOCK: [&str; 5] = ["Close the game first", "Close the emulator first", "Close the browser first", "Close the game before", "Everything else in this save is in the Advanced tab"];
         for s in all() {
-            assert!(!STOCK.iter().any(|t| s.subtitle.contains(t)), "{}: {}", s.name, s.subtitle);
+            for text in [s.subtitle, s.place, s.note] {
+                assert!(!STOCK.iter().any(|t| text.contains(t)), "{}: {text}", s.name);
+            }
         }
     }
 
@@ -3237,6 +3252,7 @@ pub fn texts() -> Vec<&'static str> {
             let whole = out.split_off(from);
             out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }
+        out.extend([s.place, s.note]);
     }
     out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
     out.retain(|t| !t.is_empty());

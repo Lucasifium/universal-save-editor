@@ -23,7 +23,7 @@ mod safety;
 
 use safety::Stamp;
 mod tools;
-use tools::{Bulk, NamesAction, PresetApply, PresetSave, ShareNames};
+use tools::{Bulk, NamesAction, NamesPreview, PresetApply, PresetSave, ShareNames};
 mod tabs;
 mod compare;
 #[cfg(target_arch = "wasm32")]
@@ -57,6 +57,8 @@ mod structured;
 mod side_panels;
 mod welcome;
 mod frame;
+#[cfg_attr(any(target_os = "android", target_arch = "wasm32"), path = "app/pad_none.rs")]
+mod pad;
 mod text_view;
 mod modal;
 mod game_picker;
@@ -71,11 +73,13 @@ use modal::*;
 use game_picker::*;
 #[cfg(not(target_os = "android"))]
 use self_shot::*;
-pub(crate) use modal::{modal_shown, safe_choice, tab_ring};
+pub(crate) use modal::{mark_dialog, modal_shown, safe_choice, tab_ring};
 
 /// The browser version: no folders to look through, files arrive from the page's picker and
 /// leave as downloads.
 const WEB: bool = cfg!(target_arch = "wasm32");
+/// Game controllers work (see `pad`).
+const HAS_PAD: bool = !WEB && !cfg!(target_os = "android");
 
 #[derive(PartialEq, Eq, Clone, Copy)]
 enum Tab {
@@ -337,6 +341,13 @@ pub struct App {
     raw_text: String,
     raw_error: Option<String>,
     show_changes: bool,
+    /// The Changes list was closed where it sits under the values, until the next file.
+    dock_closed: bool,
+    /// Room the values of a short screen left under them in the last frame, for the Changes list.
+    dock: Option<f32>,
+    /// The window and tab that turned out too tall for the docked list. The list at the side makes
+    /// the values narrower, which can make them shorter: they don't go back and forth over it.
+    no_dock: Option<(egui::Vec2, String)>,
     /// The file note is shown whole instead of on one line.
     note_open: bool,
 
@@ -372,6 +383,11 @@ pub struct App {
     /// name it, while the "Restore this backup?" dialog waits for an answer.
     quick_restore: Option<(PathBuf, PathBuf, String)>,
     share_names: Option<ShareNames>,
+    /// "Export names": the game's name being typed, then the one the file will carry.
+    names_export: Option<String>,
+    names_game: String,
+    /// The names of an import waiting to be accepted.
+    names_preview: Option<NamesPreview>,
     loading: Option<Loading>,
     saving: Option<Saving>,
     /// The window was asked to close while a save was being written: close once it's done.
@@ -411,7 +427,6 @@ pub struct App {
     update_manual: bool,
     update_started: bool,
     /// The one-time "check for updates?" dialog is showing (real launches only).
-    update_question: bool,
     help: Option<help::Window>,
     /// Load the Japanese, Chinese and Korean fonts on the next frame.
     need_cjk: bool,
@@ -426,6 +441,8 @@ pub struct App {
     keyboard_shown: bool,
     /// A text field took part in the last frame (focus on a button or a dialog alone does not count).
     text_field_active: bool,
+    /// Game controllers and what they are doing.
+    pad: pad::Pad,
     /// Browser version: what the file being picked is for, and the context to wake when it's in.
     #[cfg(target_arch = "wasm32")]
     web_asked: Option<Ask>,
@@ -459,7 +476,7 @@ impl App {
         {
             app.mac_menu = Some(mac_menu::MacMenu::new(&cc.egui_ctx));
         }
-        app.update_question = crate::update::AVAILABLE && !app.settings.update_question_answered;
+        app.pad = pad::Pad::listen(&cc.egui_ctx);
         // Phones and the browser can't look through folders.
         if !cfg!(target_os = "android") && !WEB && std::env::var_os("SAVE_EDITOR_NO_SEARCH").is_none() {
             app.saves_found = Some(search_saves());
@@ -535,6 +552,9 @@ impl App {
             raw_text: String::new(),
             raw_error: None,
             show_changes: false,
+            dock_closed: false,
+            dock: None,
+            no_dock: None,
             note_open: false,
             hex: HexState::default(),
             password_prompt: None,
@@ -556,6 +576,9 @@ impl App {
             preset_apply: None,
             quick_restore: None,
             share_names: None,
+            names_export: None,
+            names_game: String::new(),
+            names_preview: None,
             loading: None,
             saving: None,
             close_after_save: false,
@@ -577,7 +600,6 @@ impl App {
             update_note: None,
             update_manual: false,
             update_started: false,
-            update_question: false,
             help: None,
             #[cfg(target_os = "macos")]
             mac_menu: None,
@@ -588,6 +610,7 @@ impl App {
             #[cfg(target_os = "android")]
             keyboard_shown: false,
             text_field_active: false,
+            pad: pad::Pad::new(),
             #[cfg(target_arch = "wasm32")]
             web_asked: None,
             #[cfg(target_arch = "wasm32")]
@@ -645,8 +668,11 @@ impl App {
                 file_browser::Mode::Folder => self.fail(tr("The browser version can't open folders. Use the desktop app for this.")),
             }
         }
+        // The system's own file window can't be worked with a controller.
         #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
-        {
+        if self.pad.in_use() {
+            self.browser = Some((what, FileBrowser::new(mode, title, dir, name)));
+        } else {
             let mut dlg = rfd::FileDialog::new().set_title(title);
             if let Some(d) = dir {
                 dlg = dlg.set_directory(d);
@@ -697,7 +723,7 @@ impl App {
     fn browser_window(&mut self, ctx: &egui::Context) {
         let Some((what, b)) = &mut self.browser else { return };
         let what = *what;
-        match b.show(ctx) {
+        match b.show(ctx, self.pad.legend_height()) {
             Some(file_browser::Outcome::Picked(p)) => {
                 self.browser = None;
                 self.answered(what, p);
@@ -729,13 +755,10 @@ impl App {
         }
     }
 
-    /// Escape: closes the dialog on top (the one drawn last), or does nothing when none is open.
-    fn close_top_dialog(&mut self) {
+    /// Escape: closes the dialog on top (the one drawn last), or returns false when none is open.
+    fn close_top_dialog(&mut self) -> bool {
         if self.loading.is_some() {
             self.cancel_loading();
-        } else if self.update_question {
-            // Not answered: asked again on the next launch.
-            self.update_question = false;
         } else if self.quick_restore.is_some() {
             self.quick_restore = None;
         } else if self.preset_apply.as_ref().is_some_and(|pa| pa.confirm_delete.is_some()) {
@@ -746,6 +769,10 @@ impl App {
             self.browser = None;
         } else if self.share_names.is_some() {
             self.share_names = None;
+        } else if self.names_export.is_some() {
+            self.names_export = None;
+        } else if self.names_preview.is_some() {
+            self.names_preview = None;
         } else if self.preset_save.is_some() {
             self.preset_save = None;
         } else if self.preset_apply.is_some() {
@@ -786,7 +813,10 @@ impl App {
             self.compare = None;
         } else if self.manager.is_some() {
             self.manager = None;
+        } else {
+            return false;
         }
+        true
     }
 }
 
@@ -898,6 +928,9 @@ pub(crate) fn human_size(n: usize) -> String {
 
 #[cfg(test)]
 mod dialog_focus_tests;
+
+#[cfg(test)]
+mod pad_tests;
 
 #[cfg(test)]
 mod save_tests;

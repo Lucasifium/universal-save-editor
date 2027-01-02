@@ -103,6 +103,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Open1602 (Anno 1602 save blocks and their fields; reimplemented, not copied)](https://github.com/x4rd4s/open1602) | Open1602 contributors | GPL-3.0 |
 | [c3sat (Civilization III save notes)](https://github.com/JimOfLeisure/c3sat) | Jim Nelson | MIT |
 | [DevilutionX (Diablo character record layout and save encoding; format notes only, no code copied)](https://github.com/diasurgical/DevilutionX) | DevilutionX contributors | Sustainable Use License |
+| crossbeam-channel | 0.5.17 | MIT OR Apache-2.0 |
+| crossbeam-utils | 0.8.23 | MIT OR Apache-2.0 |
+| keyboard-types | 0.8.3 | MIT OR Apache-2.0 |
 | Morrowind and Oblivion save layouts (record framing, the player's NPC change record; worked out from save files, with Wrye Bash's save reader as the reference for the Oblivion record layout) | Wrye Bash contributors | GPL-3.0 (layouts and field order ported with credit) |
 | [Nickeno's Oblivion Converter (Oblivion Remastered `.sav` container layout and the stored-block packing; format notes only, no code copied)](https://github.com/nickeno/oblivion-converter) | nickeno | GPL-3.0 |
 | [ORSE (Oblivion Remastered `.sav` container layout; format notes only, no code copied)](https://github.com/Microb4ek/OblivionRemastered-save-editor-ORSE) | ORSE contributors | MIT |
@@ -461,6 +464,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [NieRAutomata_Inventory_Editor (NieR:Automata 99-per-slot item limit)](https://github.com/Aemony/NieRAutomata_Inventory_Editor) | Aemony | facts only (item limit), credited |
 | [NieR:Automata Wiki (which items are in the Materials list)](https://nierautomata.wiki.fextralife.com/Materials) | Fextralife wiki contributors | facts only (item names and categories), credited |
 | [SimObliterator Suite (The Sims neighbourhood layout: family and neighbour records, person-data index names)](https://github.com/DnfJeff/SimObliterator_Suite) | Dnf_Jeff | MIT |
+| muda | 0.22.3 | Apache-2.0 OR MIT |
 | SimPE and the ModTheSims wiki (The Sims 2 DBPF package, FAMI and SDSC layouts, QFS; layouts only, no code) | SimPE authors, ModTheSims contributors | GPL-2.0-or-later (SimPE) |
 | [LethalCompanySaveEditor (Lethal Company save password and value names)](https://github.com/BEMZ01/LethalCompanySaveEditor) | BEMZ01 | MIT; facts only, no code copied, credited |
 | [Save-Editor-Nine-Sols-Edition (Nine Sols save container: raw deflate over MessagePack)](https://github.com/NoelleStern/Save-Editor-Nine-Sols-Edition) | Noelle Stern | MIT; format facts only, no code copied |
@@ -975,8 +979,6 @@ The icons in `assets/fonts/Icons.ttf` are 13 glyphs of [Material Symbols Sharp](
 | crc-catalog | 2.5.0 | MIT OR Apache-2.0 |
 | crc32c | 0.6.9 | MIT OR Apache-2.0 |
 | crc32fast | 1.5.2 | MIT OR Apache-2.0 |
-| crossbeam-channel | 0.5.17 | MIT OR Apache-2.0 |
-| crossbeam-utils | 0.8.23 | MIT OR Apache-2.0 |
 | crypto-bigint | 0.5.5 | Apache-2.0 OR MIT |
 | crypto-common | 0.1.7 | MIT OR Apache-2.0 |
 | cursor-icon | 1.2.0 | MIT OR Apache-2.0 OR Zlib |
@@ -1007,6 +1009,7 @@ The icons in `assets/fonts/Icons.ttf` are 13 glyphs of [Material Symbols Sharp](
 | epaint_default_fonts | 0.29.1 | (MIT OR Apache-2.0) AND OFL-1.1 AND LicenseRef-UFL-1.0 |
 | equivalent | 1.0.2 | Apache-2.0 OR MIT |
 | error-code | 3.4.0 | BSL-1.0 |
+| evdev | 0.13.2 | Apache-2.0 OR MIT |
 | fallible-iterator | 0.3.0 | MIT/Apache-2.0 |
 | fallible-streaming-iterator | 0.1.9 | MIT/Apache-2.0 |
 | fdeflate | 0.3.7 | MIT OR Apache-2.0 |
@@ -1023,6 +1026,8 @@ The icons in `assets/fonts/Icons.ttf` are 13 glyphs of [Material Symbols Sharp](
 | getrandom | 0.2.17 | MIT OR Apache-2.0 |
 | getrandom | 0.3.4 | MIT OR Apache-2.0 |
 | getrandom | 0.4.3 | MIT OR Apache-2.0 |
+| gilrs | 0.11.2 | Apache-2.0/MIT |
+| gilrs-core | 0.6.8 | Apache-2.0/MIT |
 | gl_generator | 0.14.0 | Apache-2.0 |
 | glow | 0.13.1 | MIT OR Apache-2.0 OR Zlib |
 | glow | 0.14.2 | MIT OR Apache-2.0 OR Zlib |
@@ -1062,7 +1067,6 @@ The icons in `assets/fonts/Icons.ttf` are 13 glyphs of [Material Symbols Sharp](
 | itoa | 1.0.18 | MIT OR Apache-2.0 |
 | jobserver | 0.1.35 | MIT OR Apache-2.0 |
 | keccak | 0.1.6 | Apache-2.0 OR MIT |
-| keyboard-types | 0.8.3 | MIT OR Apache-2.0 |
 | khronos-egl | 6.0.0 | MIT/Apache-2.0 |
 | khronos_api | 3.1.0 | Apache-2.0 |
 | libbz2-rs-sys | 0.2.6 | bzip2-1.0.6 |
@@ -1084,15 +1088,16 @@ The icons in `assets/fonts/Icons.ttf` are 13 glyphs of [Material Symbols Sharp](
 | miniz_oxide | 0.8.9 | MIT OR Zlib OR Apache-2.0 |
 | miniz_oxide | 0.9.1 | MIT OR Zlib OR Apache-2.0 |
 | moxcms | 0.8.1 | BSD-3-Clause OR Apache-2.0 |
-| muda | 0.22.3 | Apache-2.0 OR MIT |
 | multiversion_no_op | 1.0.0 | Apache-2.0 OR MIT |
 | naga | 22.1.0 | MIT OR Apache-2.0 |
+| nix | 0.29.0 | MIT |
 | nohash-hasher | 0.2.0 | Apache-2.0 OR MIT |
 | nom | 8.0.0 | MIT |
 | num-bigint | 0.4.8 | MIT OR Apache-2.0 |
 | num-conv | 0.2.2 | MIT OR Apache-2.0 |
 | num-integer | 0.1.47 | MIT OR Apache-2.0 |
 | num-traits | 0.2.19 | MIT OR Apache-2.0 |
+| objc2-io-kit | 0.3.2 | Zlib OR Apache-2.0 OR MIT |
 | once_cell | 1.21.4 | MIT OR Apache-2.0 |
 | owned_ttf_parser | 0.25.3 | Apache-2.0 |
 | p256 | 0.13.2 | Apache-2.0 OR MIT |
@@ -1207,6 +1212,7 @@ The icons in `assets/fonts/Icons.ttf` are 13 glyphs of [Material Symbols Sharp](
 | utf8_iter | 1.0.4 | Apache-2.0 OR MIT |
 | uuid | 1.28.0 | Apache-2.0 OR MIT |
 | vcpkg | 0.2.15 | MIT/Apache-2.0 |
+| vec_map | 0.8.2 | MIT/Apache-2.0 |
 | version_check | 0.9.5 | MIT/Apache-2.0 |
 | web-time | 1.1.0 | MIT OR Apache-2.0 |
 | webbrowser | 1.2.4 | MIT OR Apache-2.0 |
@@ -13816,6 +13822,168 @@ Redistribution and use in source and binary forms, with or without modification,
 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+### Used by: evdev 0.13.2
+
+```text
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+```
+
+### Used by: gilrs 0.11.2, gilrs-core 0.6.8 (by Arvamer and contributors)
+
+```text
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+```
+
+### Used by: the controller layouts in gilrs 0.11.2 (SDL_GameControllerDB)
+
+```text
+Copyright (C) 1997-2025 Sam Lantinga <slouken@libsdl.org>
+
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+```
+
+### Used by: nix 0.29.0
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2015 Carl Lerche + nix-rust Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+### Used by: vec_map 0.8.2
+
+```text
+Copyright (c) 2015 The Rust Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+```
+
+### Used by: objc2-io-kit 0.3.2
+
+```text
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
 ```
 
 ### Used by: crossbeam-channel 0.5.17, crossbeam-utils 0.8.23

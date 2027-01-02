@@ -1,9 +1,10 @@
 name = "NBA 2K Playgrounds 2"
 tab = "Player"
-accent = [230, 110, 50]
+color = "coral"
 kind = "Unreal Engine save (NB2SaveGame)"
 markers = ["/Data/SoftCurrency", "/Data/HardCurrency", "/Data/UnlockedCharacters"]
-subtitle = '''NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames. Baller Bucks, Golden Bucks and experience.'''
+subtitle = "Baller Bucks, Golden Bucks and experience."
+place = 'NBA2KPlaygrounds2.sav from %LOCALAPPDATA%\NBAPlaygrounds2\Saved\SaveGames.'
 tiles = [
     ["Baller Bucks", "/Data/SoftCurrency"],
     ["Golden Bucks", "/Data/HardCurrency"],

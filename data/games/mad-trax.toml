@@ -1,9 +1,10 @@
 name = "Mad Trax"
 tab = "League"
-accent = [60, 150, 130]
+color = "teal"
 kind = "Mad Trax league"
 markers = ["/Drivers"]
-subtitle = '''<name>.lea from the League folder. The points of each driver.'''
+subtitle = "The points of each driver."
+place = "<name>.lea from the League folder."
 tiles = [
 ]
 

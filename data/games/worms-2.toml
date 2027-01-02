@@ -1,6 +1,6 @@
 name = "Worms 2"
 tab = "Teams"
-accent = [90, 130, 60]
+color = "leaf"
 kind = "Worms 2 teams"
 markers = ["/Teams/01/Computer level"]
 subtitle = "You can change every team's results."

@@ -1,9 +1,10 @@
 name = "River City Ransom: Underground"
 tab = "Characters"
-accent = [200, 70, 60]
+color = "coral"
 kind = "River City Ransom: Underground save"
 markers = ["/Player/Money", "/Characters"]
-subtitle = '''savegame<slot>.sav from <install folder>\Saves. Money, and the experience of each character.'''
+subtitle = "Money, and the experience of each character."
+place = 'savegame<slot>.sav from <install folder>\Saves.'
 tiles = [
     ["Money", "/Player/Money"],
 ]

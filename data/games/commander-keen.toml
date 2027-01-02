@@ -1,8 +1,9 @@
 name = "Commander Keen: Invasion of the Vorticons"
 tab = "Keen"
-accent = [70, 150, 90]
+color = "leaf"
 kind = "Commander Keen save"
 markers = ["/Keen"]
+subtitle = "Lives, ammo, score, ship parts and finished levels."
 
 [[sections]]
 title = "Keen"

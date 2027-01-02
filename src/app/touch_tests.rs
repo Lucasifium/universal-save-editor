@@ -154,7 +154,7 @@ fn the_file_window_fits_a_finger() {
                     let mut raw = input(w, h);
                     raw.time = Some(i as f64 * 0.3);
                     out = Some(ctx.run(raw, |ctx| {
-                        files.show(ctx);
+                        files.show(ctx, 0.0);
                     }));
                 }
                 bad.extend(problems(&ctx, &out.unwrap()).into_iter().map(|p| format!("{lang} at {w}: {p}")));

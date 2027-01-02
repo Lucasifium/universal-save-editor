@@ -640,7 +640,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
             area = area.vertical_scroll_offset(((pos as f32) - 3.0).max(0.0) * (row_h() + spacing));
         }
     }
-    area.show_rows(ui, row_h(), disp.len(), |ui, range| {
+    let out_area = area.show_rows(ui, row_h(), disp.len(), |ui, range| {
         let full_w = ui.available_width();
         // For a finger the box, Max and the revert button beside it come first.
         let name_w = match crate::touch::on() {
@@ -689,6 +689,7 @@ pub fn show(ui: &mut Ui, model: &Model, disp: &[Disp], collapsed: &HashSet<usize
             }
         }
     });
+    crate::gamepad::mark_area(ui, &out_area);
 }
 
 /// A section heading row that opens and closes.

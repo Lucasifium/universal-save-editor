@@ -1,9 +1,10 @@
 name = "Alwa's Awakening"
 tab = "Zoe"
-accent = [90, 160, 150]
+color = "teal"
 kind = ".NET BinaryFormatter (PlayerData)"
 markers = ["/blueOrbs", "/bubble", "/orbLevelCount"]
-subtitle = '''playerInfo<n>.dat (one file per slot) from %USERPROFILE%\AppData\LocalLow\EldenPixels\Alwa's Awakening. Health, keys, orbs and magic.'''
+subtitle = "Health, keys, orbs and magic."
+place = "playerInfo<n>.dat (one file per slot) from %USERPROFILE%\\AppData\\LocalLow\\EldenPixels\\Alwa's Awakening."
 tiles = [
     ["Health", "/health"],
     ["Keys", "/keys"],

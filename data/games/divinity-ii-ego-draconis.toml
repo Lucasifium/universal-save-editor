@@ -1,9 +1,10 @@
 name = "Divinity II: Ego Draconis"
 tab = "Hero"
-accent = [150, 60, 60]
+color = "rose"
 kind = "Divinity II: Ego Draconis save"
 markers = ["/Hero/Gold", "/Hero/Experience debt"]
-subtitle = '''savegame<NN>.dsg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form).'''
+subtitle = "Gold, experience, unspent points and attributes (no attributes in a save made in dragon form)."
+place = "savegame<NN>.dsg from the Savegames folder."
 tiles = [
     ["Level", "/Hero/Level"],
     ["Gold", "/Hero/Gold"],

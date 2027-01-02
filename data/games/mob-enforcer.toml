@@ -1,9 +1,9 @@
 name = "Mob Enforcer"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Mob Enforcer save"
 markers = ["/Player/Health"]
-subtitle = '''Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them.'''
+subtitle = "Health, armor and ammo of a saved game."
 tiles = [["Health", "/Player/Health"], ["Armor", "/Player/Armor"]]
 
 [[lists]]

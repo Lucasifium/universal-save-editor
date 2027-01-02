@@ -1,6 +1,6 @@
 name = "The Legend of Korra"
 tab = "Player"
-accent = [40, 130, 190]
+color = "blue"
 kind = "The Legend of Korra save"
 markers = ["/General/Money"]
 subtitle = "You can change the money."

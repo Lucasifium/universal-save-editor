@@ -1,9 +1,10 @@
 name = "UFO: Extraterrestrials"
 tab = "Campaign"
-accent = [70, 130, 110]
+color = "jade"
 kind = "UFO: Extraterrestrials save"
 markers = ["/Campaign/Money"]
-subtitle = '''game.sav from Steam\steamapps\common\UFO Extraterrestrials Gold\data\saves\<slot>. The money, your scientists and technicians, every soldier's attributes and what each base has in store.'''
+subtitle = "The money, your scientists and technicians, every soldier's attributes and what each base has in store."
+place = 'game.sav from Steam\steamapps\common\UFO Extraterrestrials Gold\data\saves\<slot>.'
 tiles = [
     ["Money", "/Campaign/Money"],
 ]

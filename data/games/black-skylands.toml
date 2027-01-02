@@ -1,9 +1,10 @@
 name = "Black Skylands"
 tab = "Player"
-accent = [90, 170, 220]
+color = "sky"
 kind = "JSON"
 markers = ["/inventory/_consumablesStorage/_consumables/Money", "/inventory/_shipInventories"]
-subtitle = '''save.dat from AppData\LocalLow\HungryCouch\BlackSkylands\Saves. Money, health, supplies and spare ammo.'''
+subtitle = "Money, health, supplies and spare ammo."
+place = 'save.dat from AppData\LocalLow\HungryCouch\BlackSkylands\Saves.'
 tiles = [
     ["Money", "/inventory/_consumablesStorage/_consumables/Money"],
     ["Health", "/player/0/hp"],

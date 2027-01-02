@@ -1,9 +1,10 @@
 name = "Biomutant"
 tab = "Character"
-accent = [90, 140, 70]
+color = "leaf"
 kind = "Biomutant save"
 markers = ["/Character"]
-subtitle = '''BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames. Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies.'''
+subtitle = "Green leaves, level, experience, attributes, upgrade, Bio and Psi points, crafting resources and healing supplies."
+place = 'BIOMUTANT_SaveGame<number>.sav from %LOCALAPPDATA%\Biomutant\Saved\SaveGames.'
 tiles = [["Green leaves", "/Character/Green leaves"], ["Level", "/Character/Level"]]
 
 [[sections]]

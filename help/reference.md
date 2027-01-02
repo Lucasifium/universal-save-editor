@@ -404,6 +404,8 @@ The same program runs commands without opening the window, for scripts and batch
     UniversalSaveEditor restore <save> <n>              put copy <n> back (the save as it is now is backed up first)
     UniversalSaveEditor presets [--json]                the presets you can apply: your own and the ready-made ones
     UniversalSaveEditor apply   <save> <preset> [--dry-run] [-o <out>]   make a preset's changes; <preset> is a name or a .json file
+    UniversalSaveEditor export-names <save> <file> [--game <name>]       write the names given to places in a save to a file
+    UniversalSaveEditor import-names <save> <file> [--dry-run]           add the names from such a file
 
 `--password <p>` opens encrypted saves, like *Tools › Decrypt with password*; `--entry <name>`
 picks one save inside an archive or memory card (`info` lists them). Writing is as careful
@@ -434,8 +436,12 @@ compression, encryption and checksums.
   *Named values*. Names are stored in `<save>.labels.json` and come back next time. Another save of
   the same game gets them as well if it has the same size; if not, the editor asks first. *Use for every
   save…* turns your names into a template, so every save of that game opens with those values
-  listed by name; *Export…* and *Import…* share names with other players (a template's fields
-  import too).
+  listed by name.
+- **Sharing names**: *Export names…* writes a small text file with the game's name, the editor's
+  version and, for each named value, its name, position, type and note. Nothing from your save goes
+  into it, and you choose who gets the file. *Import names…* reads such a file (or a template), shows
+  what it would add and leaves out anything that doesn't fit the open save. The save itself is not
+  changed. From the command line it is `export-names` and `import-names`.
 - **Bulk edit** (Values tab): tick values, or search and *Tick all shown*, then set them all to one
   value, add to them or multiply them. Set only changes values of the kind typed (a number sets
   numbers, never a name). One *Undo* puts them all back.
@@ -510,14 +516,47 @@ compression, encryption and checksums.
 
 *Edit › Preferences* has the theme (dark, light, high contrast, or the same as the system), zoom, *Review changes before saving*, how many
 automatic backups to keep per save and where backups go. *Help* has the keyboard shortcuts, the
+buttons of a game controller, the
 supported games, the website, *Report a problem* and *Request a game* (open a form on GitHub with the
 version and system filled in; your save is never sent), *Something wrong with this editor?* while a
 game's dedicated editor is open (the same form with the game's name and the version, also in the
 status bar), licences and *About* with the version.
 
-On the first start, once the update question is answered, the start page points out three things
+Until you answer it, the start page asks whether to check for new versions when the program starts.
+Nothing is checked unless you say yes, and *Edit › Preferences* changes the answer later.
+
+On the first start the start page also points out three things
 with a numbered mark: *Find my game's saves*, the backup taken before every save, and *Backups ›
 Save manager*. *Got it* hides the pointers for good; they never show again after that.
+
+## Game controller
+
+Plug in a controller and press a button. A ring shows where you are, and a bar along the bottom
+shows what each button does. It goes away when you use the mouse or the keyboard.
+
+| Button | What it does |
+|---|---|
+| D-pad or left stick | Move from control to control |
+| A | Press the marked control, or start typing in a box |
+| D-pad left or right | Change the number in a box; hold it to go faster (the left stick moves on instead) |
+| B | Close the menu or dialog on top, then the save. It asks first when there are unsaved changes |
+| X | Find on the open tab |
+| Y | Search everything: commands, games, recent files and values |
+| L1 and R1 | Previous and next section of a dedicated editor, or Values, Tree and Raw JSON |
+| L2, R2 or right stick | Scroll |
+| Start | Save. The list of changes always comes up first |
+
+On a PlayStation controller, A is Cross, B is Circle, X is Square and Y is Triangle. On a Nintendo
+controller, A and B are where their letters are.
+
+On a Steam Deck, add the program to Steam (*Games › Add a Non-Steam Game*), start it in Gaming Mode and
+choose the *Gamepad* controller layout. To type in a box, press A and then Steam + X for the on-screen
+keyboard. While you use a controller, files are picked in the program's own file list, because the
+system's file window can't be worked with one.
+
+Controllers work in the downloads for Windows, Linux and macOS, not in the browser or Android versions.
+
+## More about the window
 
 Tried an edit and loaded the save in the game? [Tell us whether it worked](https://github.com/Lucasifium/universal-save-editor/issues/new?template=worked-in-game.yml)
 (no save is sent). Every game page on the website has the same link, and games reported to work in the

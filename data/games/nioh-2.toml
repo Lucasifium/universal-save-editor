@@ -1,9 +1,11 @@
 name = "Nioh 2"
 tab = "Samurai"
-accent = [190, 60, 50]
+color = "coral"
 kind = "Nioh 2 save"
 markers = ["/Character/Amrita", "/Attributes/Heart"]
-subtitle = '''SAVEDATA.BIN from Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only.'''
+subtitle = "Amrita, gold, level, attributes, weapon proficiencies, consumables, materials, and ammo."
+place = 'SAVEDATA.BIN from Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00.'
+note = "Edit offline only."
 tiles = [
     ["Amrita", "/Character/Amrita"],
     ["Gold", "/Character/Gold"],

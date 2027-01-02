@@ -1,9 +1,10 @@
 name = "Grand Theft Auto: Chinatown Wars (DS, emulator saves)"
 tab = "General"
-accent = [200, 60, 40]
+color = "coral"
 kind = "Grand Theft Auto: Chinatown Wars DS save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Cash."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

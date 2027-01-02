@@ -1,9 +1,10 @@
 name = "The Simpsons: Hit & Run"
 tab = "Springfield"
-accent = [230, 190, 40]
+color = "brass"
 kind = "The Simpsons: Hit & Run save"
 markers = ["/Progress/Coins"]
-subtitle = '''Save1 to Save8 in the game's own folder. Tick collector cards and outfits.'''
+subtitle = "Tick collector cards and outfits."
+place = "Save1 to Save8 in the game's own folder."
 tiles = [
     ["Coins", "/Progress/Coins"],
     ["Current level", "/Progress/Current level"],

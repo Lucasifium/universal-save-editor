@@ -1,9 +1,10 @@
 name = "Dragon Warrior (NES, emulator saves)"
 tab = "Hero"
-accent = [50, 80, 170]
+color = "blue"
 kind = "Dragon Warrior save"
 markers = ["/Info/Slots in use"]
-subtitle = "A NES save from an emulator or a cartridge."
+subtitle = "Gold, experience, HP, MP, herbs, keys, items and equipment."
+place = "A NES save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

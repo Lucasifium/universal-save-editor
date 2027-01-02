@@ -1,8 +1,9 @@
 name = "Prince of Persia (1989)"
 tab = "Game"
-accent = [190, 150, 80]
+color = "brass"
 kind = "Prince of Persia save"
 markers = ["/Game/Minutes left"]
+subtitle = "Minutes left and hit points."
 
 [[sections]]
 title = "Game"

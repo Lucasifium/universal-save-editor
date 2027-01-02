@@ -1,9 +1,10 @@
 name = "Tokyo Xtreme Racer: Zero (PlayStation 2)"
 tab = "Garage"
-accent = [60, 70, 140]
+color = "indigo"
 kind = "Tokyo Xtreme Racer Zero save"
 markers = ["/General/Money"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Money and days."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Money", "/General/Money"],
 ]

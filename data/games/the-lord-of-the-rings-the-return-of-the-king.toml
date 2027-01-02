@@ -1,9 +1,10 @@
 name = "The Lord of the Rings: The Return of the King"
 tab = "Characters"
-accent = [170, 140, 70]
+color = "brass"
 kind = "The Lord of the Rings: The Return of the King save"
 markers = []
-subtitle = "The PlayStation 2 save."
+subtitle = "The level of all nine characters, their experience and what they have left to spend."
+place = "The PlayStation 2 save."
 
 [[tables]]
 title = "Characters"

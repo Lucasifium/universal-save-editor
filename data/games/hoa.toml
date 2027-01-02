@@ -1,9 +1,10 @@
 name = "Hoa"
 tab = "Progress"
-accent = [100, 180, 110]
+color = "leaf"
 kind = ".NET BinaryFormatter (PlayerProgressData)"
 markers = ["/butterflyCollected", "/isAwakeBoss", "/isFirstConnectBoss"]
-subtitle = "PlayerProgress_BossId<N>.dat."
+subtitle = "Butterflies collected."
+place = "PlayerProgress_BossId<N>.dat."
 tiles = [
     ["Butterflies", "/butterflyCollected"],
 ]

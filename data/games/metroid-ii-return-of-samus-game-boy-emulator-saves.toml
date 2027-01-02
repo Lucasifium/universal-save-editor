@@ -1,9 +1,10 @@
 name = "Metroid II: Return of Samus (Game Boy, emulator saves)"
 tab = "Samus"
-accent = [200, 110, 40]
+color = "copper"
 kind = "Metroid II save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item."
+subtitle = "You can change energy, missiles, the beam and every item."
+place = "A Game Boy save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

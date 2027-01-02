@@ -1,9 +1,10 @@
 name = "Cossacks: The Art of War"
 tab = "Campaigns"
-accent = [140, 110, 70]
+color = "brass"
 kind = "Cossacks: The Art of War profile"
 markers = ["/Campaigns"]
-subtitle = '''<player>.txt from <install folder>\Players. Which campaign missions are open.'''
+subtitle = "Which campaign missions are open."
+place = '<player>.txt from <install folder>\Players.'
 tiles = []
 
 [[tables]]

@@ -1,8 +1,9 @@
 name = "Silent Service II"
 tab = "Boat"
-accent = [70, 120, 140]
+color = "sky"
 kind = "Silent Service II save"
 markers = ["/Boat"]
+subtitle = "Torpedoes and loaded tubes."
 
 [[sections]]
 title = "Boat"

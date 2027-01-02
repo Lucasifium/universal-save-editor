@@ -1,9 +1,9 @@
 name = "Operation Thunderstorm"
 tab = "Player"
-accent = [110, 120, 80]
+color = "leaf"
 kind = "Operation Thunderstorm save"
 markers = ["/Player/Health"]
-subtitle = '''Health and ammo of a saved game.'''
+subtitle = "Health and ammo of a saved game."
 tiles = [["Health", "/Player/Health"]]
 
 [[lists]]

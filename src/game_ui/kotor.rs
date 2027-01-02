@@ -23,7 +23,7 @@ fn list(cx: &GameCtx, p: &str) -> Vec<String> {
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if cx.get("/Story flags").is_some() || cx.get("/Story numbers").is_some() {
-        hero(ui, GOLD, &short_game_or(cx), "Story variables", |_| {});
+        hero(ui, GOLD, &short_game_or(cx), "", |_| {});
         super::screens2::story(ui, cx, GOLD);
         return;
     }
@@ -166,7 +166,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: usize) {
         let level = cx.int(&join(base, "Level"));
         ui.horizontal_wrapped(|ui| {
             if !classes.is_empty() {
-                ui.label(RichText::new(&classes).strong().color(crate::theme::fg(ui, GOLD)));
+                ui.label(RichText::new(&classes).strong().color(crate::theme::fg(ui, super::accent_of(ui, GOLD))));
             }
             if let Some(l) = level {
                 ui.label(trf("Level {0}", &[&l]));

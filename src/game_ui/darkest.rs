@@ -74,7 +74,7 @@ fn estate(ui: &mut Ui, cx: &mut GameCtx) {
             Some((currency(&t), join(&base, "amount")))
         })
         .collect();
-    hero(ui, BLOOD, "Darkest Dungeon", "The Estate: its coffers and heirlooms", |ui| {
+    hero(ui, BLOOD, "Darkest Dungeon", "", |ui| {
         for (label, p) in &wallet {
             if label == "Gold" {
                 cx.tile(ui, label, p, BLOOD);
@@ -104,7 +104,7 @@ fn estate(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     if cx.flag("/base_root/tampering/tampering_manager/foundLocalTamperedFile") || cx.flag("/base_root/tampering/tampering_manager/foundGlobalTamperedFile") {
-        ui.colored_label(theme::fg(ui, BLOOD), crate::i18n::tr("The game has marked this profile as tampered with."));
+        ui.colored_label(theme::fg(ui, theme::ERR), crate::i18n::tr("The game has marked this profile as tampered with."));
     }
 }
 
@@ -259,7 +259,7 @@ fn roster_actions(ui: &mut Ui, cx: &mut GameCtx, heroes: &[Hero]) {
 
 fn roster(ui: &mut Ui, cx: &mut GameCtx) {
     let heroes = heroes(cx);
-    hero(ui, BLOOD, "Darkest Dungeon", "The Roster: heroes of the Hamlet", |ui| {
+    hero(ui, BLOOD, "Darkest Dungeon", "", |ui| {
         fact(ui, "Heroes", &heroes.len().to_string(), BLOOD);
         if let Some(x) = cx.int("/base_root/highest_resolve_xp") {
             fact(ui, "Highest resolve XP", &fmt_num(x as f64), BLOOD);
@@ -520,7 +520,7 @@ fn dd2_profile(ui: &mut Ui, cx: &mut GameCtx) {
     if candles.is_none() {
         ui.weak(tr("This profile has no candles yet."));
     }
-    rule(ui, TORCH);
+    rule(ui, super::accent_of(ui, TORCH));
     columns(ui, 340.0, 2, |ui, col| {
         if col == 0 {
             let unlocks: Vec<String> = cx.get("/m_UnlockContainer/m_Unlocks").and_then(Value::as_array).map(|a| a.iter().filter_map(Value::as_str).map(words).collect()).unwrap_or_default();
@@ -576,7 +576,7 @@ fn dd2_run(ui: &mut Ui, cx: &mut GameCtx) {
         })
         .unwrap_or_default();
     let relics = items.iter().find(|i| i.1 == "gold").map(|i| format!("/inventory/m_items/{}/qty", i.0));
-    hero(ui, TORCH, "Darkest Dungeon II", "The Expedition: this run", |ui| {
+    hero(ui, TORCH, "Darkest Dungeon II", "", |ui| {
         if let Some(p) = &relics {
             cx.tile(ui, "Relics", p, TORCH);
         }
@@ -587,7 +587,7 @@ fn dd2_run(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    rule(ui, TORCH);
+    rule(ui, super::accent_of(ui, TORCH));
     panel(ui, &crate::i18n::trf("Inventory ({0}/{1})", &[&items.len(), &cx.get("/inventory/m_items").and_then(Value::as_array).map_or(0, Vec::len)]), |ui| {
         if items.is_empty() {
             ui.weak(tr("Empty."));
@@ -602,7 +602,7 @@ fn dd2_run(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn dd2_heroes(ui: &mut Ui, cx: &mut GameCtx) {
     let actors = actor_keys(cx.root);
-    hero(ui, TORCH, "Darkest Dungeon II", "The Heroes of this run", |ui| {
+    hero(ui, TORCH, "Darkest Dungeon II", "", |ui| {
         fact(ui, "Heroes", &actors.len().to_string(), TORCH);
     });
     columns(ui, 330.0, actors.len(), |ui, n| {
@@ -617,7 +617,7 @@ fn dd2_heroes(ui: &mut Ui, cx: &mut GameCtx) {
             tags.push(crate::i18n::tr("Dead").into());
         }
         panel(ui, &name, |ui| {
-            ui.label(RichText::new(tags.join("  \u{00B7}  ")).color(theme::fg(ui, TORCH)));
+            ui.label(RichText::new(tags.join("  \u{00B7}  ")).color(theme::fg(ui, super::accent_of(ui, TORCH))));
             cx.row_fixed(ui, "HP", &format!("{b}/m_Hp"), 70.0, 80.0);
             cx.row_fixed(ui, "Stress", &format!("{b}/m_Stress"), 70.0, 80.0);
             let quirks: Vec<String> = cx.get(&format!("{b}/QuirkContainer")).and_then(Value::as_array).map(|a| a.iter().filter_map(|q| q.get("m_Definition")?.as_str()).map(|q| words(q.trim_start_matches("quirk_"))).collect()).unwrap_or_default();

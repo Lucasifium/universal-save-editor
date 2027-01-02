@@ -1,8 +1,9 @@
 name = "Dog Man: Bark in Action"
 tab = "Player"
-accent = [70, 130, 200]
+color = "blue"
 kind = ".NET BinaryFormatter (PlayerCampaignData)"
 markers = ["/NumYarn", "/UnlockedSupaGadgetsById", "/EquippedCostumes"]
+subtitle = "Yarn."
 tiles = [
     ["Yarn", "/NumYarn"],
 ]

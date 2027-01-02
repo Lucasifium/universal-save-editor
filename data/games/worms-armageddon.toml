@@ -1,6 +1,6 @@
 name = "Worms Armageddon"
 tab = "Teams"
-accent = [60, 120, 200]
+color = "blue"
 kind = "Worms Armageddon teams"
 markers = ["/Unlocks/Laser Sight"]
 subtitle = "You can change the unlocks, and every team's results and special weapon."

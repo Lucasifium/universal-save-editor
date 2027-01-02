@@ -1,8 +1,9 @@
 name = "Anomalous Coffee Machine 2"
 tab = "Player"
-accent = [150, 100, 70]
+color = "copper"
 kind = "Godot binary save (store_var)"
 markers = ["/main/game_info/drinks", "/main/active_cups", "/main/bookmarked_forms"]
+subtitle = "Coins, health and drinks."
 tiles = [
     ["Coins", "/main/game_info/coins"],
     ["Health", "/main/game_info/health"],

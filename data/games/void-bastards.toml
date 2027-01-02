@@ -1,9 +1,10 @@
 name = "Void Bastards"
 tab = "Prisoner"
-accent = [240, 190, 40]
+color = "brass"
 kind = "XML"
 markers = ["/SaveData/serializedData/DataContainer/=?value~1#text=PistolBullet/+1/value/#text", "/SaveData/serializedData/DataContainer/=?value~1#text=BioMass/+1/value/#text", "/SaveData/serializedData/DataContainer/=?key=campaign.days/value/#text"]
-subtitle = 'VB.xml from AppData\LocalLow\BlueManchu\VoidBastards\Standalone. Health, ammunition, fuel, food, materials and every part on board.'
+subtitle = "Health, ammunition, fuel, food, materials and every part on board."
+place = 'VB.xml from AppData\LocalLow\BlueManchu\VoidBastards\Standalone.'
 tiles = [
     ["Health", "/SaveData/serializedData/DataContainer/=?key=playerDamageHandler.CurrentHealth/value/#text"],
     ["Max health", "/SaveData/serializedData/DataContainer/=?key=playerDamageHandler.MaxHealth/value/#text"],

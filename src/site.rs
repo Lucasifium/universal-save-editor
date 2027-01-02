@@ -765,6 +765,7 @@ pub(super) const FEATURES: &[&str] = &[
     "It can move a save to another Steam account by changing the Steam IDs inside it.",
     "The <em>Save changes?</em> list lets you untick a change to leave it out of this save.",
     "Ctrl+K (Cmd+K on a Mac) searches menu commands, games, recent files and the values of the open save.",
+    "You can use the whole program with a game controller, on a Steam Deck or from the couch.",
     "There's a command line with the same checks and backups, and a portable mode for a USB stick.",
     "Saves from many game engines open with their values by name, among them RPG Maker, Ren'Py, Unity, Unreal Engine, Godot, GameMaker, KiriKiri, Twine, TyranoScript and Naninovel.",
 ];
@@ -1076,7 +1077,7 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("Does it cost anything?", "No. There's no price, no ads, no account and no paid version. The code is open source under the GPL-3.0."),
     ("Do I have to upload my save?", "No. The download is a program that runs on your own computer, offline. <a href=\"{0}\">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere."),
     ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
-    ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
+    ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games. The downloads also work with a game controller, and the window fits the Deck's screen."),
     ("Is there an Android app?", "Yes, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install when Android asks. The app then asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed, so saves that a phone game keeps there can't be opened."),
     ("Is there an online version of the save editor?", "Yes. <a href=\"{0}\">The online save editor</a> is the same program running in your browser. Nothing is installed and nothing is uploaded."),
     ("Does the save editor work offline?", "Yes. The download edits saves without a connection and only goes online for the optional update check. The browser version needs a connection for the first visit; after that it opens without one."),
@@ -1085,7 +1086,7 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("My game isn't listed. Can I still edit it?", "Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href=\"{1}\">ask for the game</a>."),
     ("Why does Windows warn me about the download?", "The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href=\"{2}\">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux."),
     ("Can I install it with Scoop?", "Yes. Run <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code>. Scoop checks the download and adds a Start menu shortcut, and <code>scoop update universal-save-editor</code> gets new versions."),
-    ("Does the program connect to the internet?", "Only to check for updates, and only if you say yes when it asks on first launch. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>."),
+    ("Does the program connect to the internet?", "Only to check for updates, and only if you say yes when the start page asks. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>."),
     ("How do I get a backup back?", "In the download, press <em>Save manager</em> in the toolbar and pick the backup. The save you have now is backed up before it's replaced, so you can go back again. <a href=\"{3}\">More about the save manager</a>."),
     ("Which languages does it come in?", "English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese. It follows your system language, and you can change it in <em>Preferences</em>."),
 ];
@@ -2000,7 +2001,7 @@ fn build_site() {
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
 <section class="feature"><div><h2>Save manager built in</h2><p>Every time you save, the editor backs up the file first, automatically. Make a named backup before a boss or a big choice, restore any backup with one click, compare two of them, or put a save aside to start a new game and come back to it later. Backups stay next to your saves, on your computer.</p><a class="btn alt" href="save-manager/">How the save manager works</a></div></section>
 <h2>Offline save editor</h2>
-<p>The download runs on your own computer with no connection at all. It finds the saves of your installed games, backs up each file before changing it, and never sends a save anywhere. The only time it goes online is an optional check for a new version, which it asks about on first launch. There are builds for Windows, Linux, macOS and Android, and a portable mode for a USB stick.</p>
+<p>The download runs on your own computer with no connection at all. It finds the saves of your installed games, backs up each file before changing it, and never sends a save anywhere. The only time it goes online is an optional check for a new version, which stays off until you say yes. There are builds for Windows, Linux, macOS and Android, and a portable mode for a USB stick.</p>
 <h2>Save editor online</h2>
 <p>{online}</p>
 <p><a class="btn alt" href="{WEB_APP}">Open the save editor online</a></p>
@@ -2152,7 +2153,7 @@ fn build_site() {
 <li>Approvers: <a href="https://github.com/Lucasifium">Lucasifium</a></li>
 </ul>
 <h2>Privacy</h2>
-<p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. It edits save files on your own computer. Its only connection is the optional update check, which it asks about on first launch. The Help menu opens web pages in your browser when you pick them.</p>"#;
+<p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. It edits save files on your own computer. Its only connection is the optional update check, which stays off until you say yes. The Help menu opens web pages in your browser when you pick them.</p>"#;
     let dir = out.join("code-signing");
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("index.html"), page("Code signing policy | Universal Save Editor", "How the Universal Save Editor downloads are built and signed.", "code-signing/", signing, &schema("Universal Save Editor", "Free, offline save editor and manager for PC games.", &format!("{SITE}/")))).unwrap();

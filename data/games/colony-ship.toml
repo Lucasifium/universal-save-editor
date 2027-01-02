@@ -1,9 +1,10 @@
 name = "Colony Ship"
 tab = "Character"
-accent = [60, 110, 140]
+color = "sky"
 kind = "Unreal Engine save (CsgSaveGameBP_C)"
 markers = ["/PcXP", "/PcLevel", "/PartyJobAssignments"]
-subtitle = '''The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience.'''
+subtitle = "Your character's level and experience."
+place = 'The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames.'
 tiles = [["Level", "/PcLevel"], ["XP", "/PcXP"]]
 
 [[sections]]

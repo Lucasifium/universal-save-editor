@@ -225,8 +225,8 @@ Will the game still load an edited save?
 The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
 = L'éditeur réécrit la sauvegarde dans le format propre au jeu et relit le nouveau fichier pour le vérifier avant de remplacer quoi que ce soit. La version téléchargée fait aussi d'abord une copie de l'ancien fichier : si le jeu n'aime pas une modification, restaurez-la depuis <em>Copies de secours</em>. Un jeu peut tout de même buter sur une valeur qu'il n'attend jamais, comme un objet que vous ne pouvez pas encore avoir, alors modifiez peu à la fois.
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
-= Oui. Il existe des téléchargements pour Windows, Linux et macOS. Sous Linux et sur Steam Deck, <em>Trouver les sauvegardes de mon jeu</em> cherche aussi dans les dossiers Proton et Wine où Steam Play range les sauvegardes des jeux Windows.
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games. The downloads also work with a game controller, and the window fits the Deck's screen.
+= Oui. Il existe des téléchargements pour Windows, Linux et macOS. Sous Linux et sur Steam Deck, <em>Trouver les sauvegardes de mon jeu</em> cherche aussi dans les dossiers Proton et Wine où Steam Play range les sauvegardes des jeux Windows. Les versions à télécharger fonctionnent aussi avec une manette, et la fenêtre tient sur l'écran du Deck.
 
 Is there an Android app?
 = Existe-t-il une application Android ?
@@ -321,8 +321,8 @@ Yes. Run <code>scoop install https://raw.githubusercontent.com/Lucasifium/univer
 Does the program connect to the internet?
 = Le programme se connecte-t-il à internet ?
 
-Only to check for updates, and only if you say yes when it asks on first launch. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>.
-= Seulement pour chercher des mises à jour, et seulement si vous acceptez quand il le demande au premier lancement. Il demande alors à GitHub au démarrage s'il existe une version plus récente et affiche un lien si c'est le cas. Rien d'autre n'est envoyé. Vous pouvez le désactiver dans les <em>Préférences</em>.
+Only to check for updates, and only if you say yes when the start page asks. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>.
+= Seulement pour chercher des mises à jour, et seulement si vous acceptez à la question posée sur la page d'accueil. Il demande alors à GitHub au démarrage s'il existe une version plus récente et affiche un lien si c'est le cas. Rien d'autre n'est envoyé. Vous pouvez le désactiver dans les <em>Préférences</em>.
 
 How do I get a backup back?
 = Comment récupérer une copie de secours ?

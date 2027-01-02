@@ -1,8 +1,9 @@
 name = "Tactics Ogre (PlayStation)"
 tab = "Army"
-accent = [120, 90, 160]
+color = "violet"
 kind = "Tactics Ogre (PlayStation) save"
 markers = ["/Party/Goth"]
+subtitle = "Money, every unit's level and stats."
 
 [[sections]]
 title = "Party"

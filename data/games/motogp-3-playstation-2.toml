@@ -1,8 +1,9 @@
 name = "MotoGP 3 (PlayStation 2)"
 tab = "Challenges"
-accent = [200, 60, 40]
+color = "coral"
 kind = "MotoGP 3 save"
 markers = ["/Challenges/1"]
+subtitle = "The 100 challenges."
 tiles = [
     ["Name", "/Rider/Name"],
     ["Nationality", "/Rider/Nationality"],

@@ -1,9 +1,11 @@
 name = "Pillars of Eternity"
 tab = "Party"
-accent = [70, 140, 190]
+color = "blue"
 kind = "Pillars of Eternity save"
 markers = ["/Player/Money", "/Party"]
-subtitle = '''A .savegame from Saved Games\Pillars of Eternity (a zip; its MobileObjects.save is edited and the rest is kept), or the MobileObjects.save of the Microsoft Store version. Money, camping supplies, the difficulty, each party member's experience, attributes and skills, and the size of every stack you carry or keep in the stash. Skills count the skill points spent on them. Levels go up in the game once the experience is there. Everything else is in the Tree.'''
+subtitle = "Money, camping supplies, difficulty, experience, attributes, skills, and items."
+place = 'A .savegame from Saved Games\Pillars of Eternity, or the MobileObjects.save of the Microsoft Store version.'
+note = "Skills count the skill points spent on them."
 tiles = [
     ["Money", "/Player/Money"],
     ["Camping supplies", "/Player/Camping supplies"],

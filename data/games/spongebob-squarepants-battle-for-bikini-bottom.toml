@@ -1,8 +1,9 @@
 name = "SpongeBob SquarePants: Battle for Bikini Bottom"
 tab = "General"
-accent = [230, 200, 40]
+color = "brass"
 kind = "Battle for Bikini Bottom save"
 markers = ["/General/Shiny objects"]
+subtitle = "Shiny objects, golden spatulas, socks and maximum health."
 
 [[sections]]
 title = "General"

@@ -1,9 +1,10 @@
 name = "Dungeon Master (Amiga)"
 tab = "Champions"
-accent = [120, 80, 50]
+color = "copper"
 kind = "Dungeon Master save"
 markers = []
-subtitle = "A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions."
+subtitle = "You can change the health, food, statistics, and skills of your champions."
+place = "A saved game of the Amiga or Atari ST version."
 tiles = [
 ]
 

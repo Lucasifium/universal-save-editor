@@ -1,9 +1,10 @@
 name = "Advance Wars 1+2: Re-Boot Camp (Switch)"
 tab = "Shop"
-accent = [210, 60, 50]
+color = "coral"
 kind = ".NET BinaryFormatter (State)"
 markers = ["/Global/ItemsPurchased", "/AW1_State"]
-subtitle = '''gameState from the game's save data. The officers and extras bought in Hachi's shop.'''
+subtitle = "The officers and extras bought in Hachi's shop."
+place = "gameState from the game's save data."
 
 [[sections]]
 title = "Commanding officers"

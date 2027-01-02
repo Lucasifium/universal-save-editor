@@ -1,9 +1,10 @@
 name = "Gothic"
 tab = "Hero"
-accent = [120, 80, 50]
+color = "copper"
 kind = "Gothic hero save"
 markers = ["/Hero/Learning points"]
-subtitle = '''The file of the world you are in, such as WORLD.SAV, from the folder of a save. Attributes, learning points, critical hits and items. A new fighting stance still takes a lesson from a teacher.'''
+subtitle = "Attributes, learning points, critical hits and items."
+place = "The file of the world you are in, such as WORLD.SAV, from the folder of a save."
 tiles = [
     ["Level", "/Hero/Level"],
     ["Learning points", "/Hero/Learning points"],

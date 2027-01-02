@@ -1,9 +1,10 @@
 name = "Ape Escape 2 (PlayStation 2)"
 tab = "Collection"
-accent = [220, 150, 40]
+color = "copper"
 kind = "Ape Escape 2 save"
 markers = ["/General/Coins", "/Comics"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "Lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked."
+place = "The memory card file of an emulator, or one save taken from it."
 tiles = [
     ["Coins", "/General/Coins"],
 ]

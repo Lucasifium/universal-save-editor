@@ -1,8 +1,9 @@
 name = "Tokyo Bus Guide (Dreamcast)"
 tab = "Player"
-accent = [60, 130, 170]
+color = "sky"
 kind = "Tokyo Bus Guide save"
 markers = []
+subtitle = "EXP."
 
 [[sections]]
 title = "Player"

@@ -1,9 +1,10 @@
 name = "Deadlink"
 tab = "Agent"
-accent = [230, 80, 60]
+color = "coral"
 kind = "Unreal Engine save (CDSave_GameState)"
 markers = ["/PlayerAttributes/Currency_Electrum|<FieldPathProperty: 62 bytes>|None", "/GameplayDatabase"]
-subtitle = '''SaveSlot_01.sav from %LOCALAPPDATA%\Deadlink\Saved\SaveGames. Electrum, blueprints and the permanent upgrades you bought.'''
+subtitle = "Electrum, blueprints and the permanent upgrades you bought."
+place = 'SaveSlot_01.sav from %LOCALAPPDATA%\Deadlink\Saved\SaveGames.'
 tiles = [
     ["Electrum", "/PlayerAttributes/Currency_Electrum|<FieldPathProperty: 62 bytes>|None"],
     ["Blueprints", "/PlayerAttributes/Currency_Blueprints|<FieldPathProperty: 64 bytes>|None"],

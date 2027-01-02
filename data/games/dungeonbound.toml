@@ -1,8 +1,9 @@
 name = "Dungeonbound"
 tab = "Heroes"
-accent = [200, 160, 60]
+color = "brass"
 markers = ["/character_level", "/character_currency", "/unlocked_character_ids"]
-subtitle = "save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points."
+subtitle = "Each hero's level, experience, gold, skill points and dungeon points."
+place = "save.json from the game's save folder."
 
 [[lists]]
 title = "Level"

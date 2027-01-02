@@ -7,7 +7,8 @@ finish-args:
   - --share=ipc
   - --socket=wayland
   - --socket=fallback-x11
-  - --device=dri
+  # The graphics card, and game controllers.
+  - --device=all
   # Saves live in the Steam folders (native and Proton prefixes), the Flatpak Steam's own
   # folder, and the usual document and data folders. Files elsewhere open through the
   # file chooser, which asks the system for access to the one file picked.

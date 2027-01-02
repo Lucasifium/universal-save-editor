@@ -1,9 +1,10 @@
 name = "Mayhem Brawler"
 tab = "Progress"
-accent = [230, 80, 60]
+color = "coral"
 kind = "Mayhem Brawler save"
 markers = ["/Unlocked/Arcade mode"]
-subtitle = '''userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level.'''
+subtitle = "Arcade mode, Christina and the highest difficulty of each finished level."
+place = "userState.hcsf."
 
 [[sections]]
 title = "Unlocked"

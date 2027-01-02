@@ -1,9 +1,10 @@
 name = "Hydroneer"
 tab = "Finds"
-accent = [60, 150, 120]
+color = "jade"
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/SavedCoins", "/SavedWaterDurabilityItem", "/SavedParcels"]
-subtitle = '''HydroSave<number>.sav from %LOCALAPPDATA%\Mining\Saved\SaveGames. The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles.'''
+subtitle = "The worth of the piles of coins lying in the world, and the fuel and dirt of your vehicles."
+place = 'HydroSave<number>.sav from %LOCALAPPDATA%\Mining\Saved\SaveGames.'
 tiles = []
 
 [[tables]]

@@ -1,9 +1,10 @@
 name = "Lost Castle"
 tab = "Castle"
-accent = [120, 80, 160]
+color = "violet"
 kind = "JSON"
 markers = ["/record/0/genius/soul", "/record/0/unLockEquip"]
-subtitle = '''game_save.sav from AppData\LocalLow\Hunter Studio\Lost_Castle\<number>. Souls, talent level and playthrough of every save slot.'''
+subtitle = "Souls, talent level and playthrough of every save slot."
+place = 'game_save.sav from AppData\LocalLow\Hunter Studio\Lost_Castle\<number>.'
 tiles = [
 ]
 

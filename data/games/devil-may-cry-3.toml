@@ -1,9 +1,11 @@
 name = "Devil May Cry 3"
 tab = "Orbs"
-accent = [170, 40, 50]
+color = "rose"
 kind = "Devil May Cry 3 save"
 markers = ["/Slots"]
-subtitle = '''dmc3.sav of the HD Collection or save0.sav of the 2006 release. Red orbs, health, items and the level and experience of every style, for each save slot. Turn Steam Cloud off for this game first.'''
+subtitle = "Red orbs, health, items and the level and experience of every style, for each save slot."
+place = "dmc3.sav of the HD Collection or save0.sav of the 2006 release."
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
 ]
 

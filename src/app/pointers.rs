@@ -1,6 +1,6 @@
-//! First-run pointers: once the update question is answered, the start page points out three
-//! things a new player would not find before their first save (finding saves, the backup taken
-//! before every save, the Save manager), with a mark on each, until "Got it". No tour window.
+//! First-run pointers: the start page points out three things a new player would not find
+//! before their first save (finding saves, the backup taken before every save, the Save
+//! manager), with a mark on each, until "Got it". No tour window.
 
 use super::{App, WEB};
 use crate::i18n::tr;
@@ -10,7 +10,7 @@ use eframe::egui;
 impl App {
     /// Whether the start page shows the pointers now.
     pub(super) fn pointers_shown(&self) -> bool {
-        !WEB && !cfg!(target_os = "android") && !self.settings.pointers_seen && !self.update_question && self.doc.is_none() && self.saves_found.is_some()
+        !WEB && !cfg!(target_os = "android") && !self.settings.pointers_seen && self.doc.is_none() && self.saves_found.is_some()
     }
 
     /// The card that says what the marks point to.
@@ -91,19 +91,39 @@ mod tests {
     }
 
     #[test]
-    fn pointers_show_after_the_update_question_until_got_it() {
+    fn pointers_show_until_got_it() {
         let (_ctx, mut app) = app();
         if WEB {
             return;
         }
-        app.update_question = true;
-        assert!(!app.pointers_shown(), "not while the update question is open");
-        app.update_question = false;
         assert!(app.pointers_shown());
         app.settings.pointers_seen = true;
         assert!(!app.pointers_shown(), "gone for good once seen");
         let s = Settings { pointers_seen: true, ..Settings::default() };
         assert!(s.to_json()["pointers_seen"].as_bool().unwrap());
+    }
+
+    #[test]
+    fn update_line_fits_in_every_language() {
+        let mut problems = vec![];
+        for lang in ["en", "de", "fr", "pl", "ru", "ja"] {
+            crate::i18n::set(Some(lang));
+            for w in [1150.0, 390.0] {
+                let (ctx, mut app) = app();
+                let mut out = None;
+                for _ in 0..3 {
+                    let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, 800.0))), ..Default::default() };
+                    out = Some(ctx.run(input, |ctx| {
+                        egui::CentralPanel::default().show(ctx, |ui| ui.vertical_centered(|ui| app.update_line(ui)));
+                    }));
+                }
+                for t in layout_tests::cut_off_text(&out.unwrap()) {
+                    problems.push(format!("{lang} at {w}: {t}"));
+                }
+            }
+        }
+        crate::i18n::set(Some("en"));
+        assert!(problems.is_empty(), "{problems:#?}");
     }
 
     #[test]

@@ -1,9 +1,11 @@
 name = "Shadowrun: Dragonfall - Director's Cut"
 tab = "Runner"
-accent = [180, 90, 40]
+color = "copper"
 kind = "Shadowrun: Dragonfall save"
 markers = ["/Latest/Nuyen", "/Campaign"]
-subtitle = '''<save id>.sav from %LOCALAPPDATA%\Harebrained Schemes\Shadowrun Dragonfall Director's Cut\Saves (the newest file is your last save). Attributes are the points put into them, without what the metatype and cyberware add. The save also holds every earlier point the game can go back to.'''
+subtitle = "Nuyen, body, quickness, strength, charisma, intelligence, and willpower."
+place = "<save id>.sav from %LOCALAPPDATA%\\Harebrained Schemes\\Shadowrun Dragonfall Director's Cut\\Saves (the newest file is your last save)."
+note = "Attributes are the points put into them, without what the metatype and cyberware add."
 tiles = [
     ["Nuyen", "/Latest/Nuyen"],
     ["Scene", "/Latest/Scene"],

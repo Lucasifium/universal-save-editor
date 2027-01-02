@@ -1,9 +1,10 @@
 name = "Call of Duty 2"
 tab = "Player"
-accent = [140, 112, 64]
+color = "brass"
 kind = "Call of Duty 2 save"
 markers = ["/Player/Health"]
-subtitle = '''The .svg file named after the mission, from main\players\<your name>\save in the game's folder, or autosave inside it. Health, ammo and grenades.'''
+subtitle = "Health, ammo and grenades."
+place = "The .svg file named after the mission, from main\\players\\<your name>\\save in the game's folder, or autosave inside it."
 tiles = [
     ["Health", "/Player/Health"],
     ["Max health", "/Player/Max health"],

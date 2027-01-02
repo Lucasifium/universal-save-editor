@@ -1,9 +1,10 @@
 name = "NBA 2K13"
 tab = "Roster"
-accent = [190, 60, 50]
+color = "coral"
 kind = "NBA 2K13 roster"
 markers = ["/Players"]
-subtitle = '''A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings.'''
+subtitle = "Every player's height, weight and ratings."
+place = "A roster, association or My Player save from the Saves folder."
 
 [[tables]]
 title = "Players"

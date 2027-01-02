@@ -1,9 +1,10 @@
 name = "FTL: Faster Than Light profile"
 tab = "Profile"
-accent = [60, 150, 200]
+color = "sky"
 kind = "FTL profile"
 markers = ["/Ships/Kestrel Cruiser", "/Statistics/Victories"]
-subtitle = '''ae_prof.sav from Documents\My Games\FasterThanLight: the ships and layouts you have unlocked, your lifetime statistics and the crew records. A ship's second layout (Type B) opens with two of its achievements, which are added to the profile.'''
+subtitle = "The ships and layouts you have unlocked, your lifetime statistics and the crew records."
+place = 'ae_prof.sav from Documents\My Games\FasterThanLight.'
 tiles = [
     ["Victories", "/Statistics/Victories"],
     ["Games played", "/Statistics/Games played"],

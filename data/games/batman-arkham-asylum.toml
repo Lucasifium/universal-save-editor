@@ -1,9 +1,11 @@
 name = "Batman: Arkham Asylum"
 tab = "Batman"
-accent = [60, 90, 110]
+color = "sky"
 kind = "Batman: Arkham Asylum save"
 markers = ["/Batman/Experience for the next level"]
-subtitle = '''Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Let Steam Cloud finish syncing first, or it may put its own copy back.'''
+subtitle = "Health and experience; the next upgrade comes when experience reaches the next level."
+place = "Save0.sgd to Save3.sgd."
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Level", "/Batman/Level"],
     ["Experience", "/Batman/Experience"],

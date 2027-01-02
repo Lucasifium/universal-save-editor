@@ -1,9 +1,10 @@
 name = "Alter Echo (PlayStation 2)"
 tab = "Abilities"
-accent = [70, 120, 150]
+color = "sky"
 kind = "Alter Echo save"
 markers = ["/Plasm/Plasm"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change plasm and abilities."
+subtitle = "You can change plasm and abilities."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Plasm"

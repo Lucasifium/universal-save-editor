@@ -1,8 +1,9 @@
 name = "Alundra"
 tab = "Adventure"
-accent = [180, 120, 60]
+color = "copper"
 kind = "Alundra save"
 markers = ["/General/Gilder"]
+subtitle = "Money, life and magic, gear."
 
 [[sections]]
 title = "General"

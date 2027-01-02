@@ -1,9 +1,10 @@
 name = "The Witcher 2: Assassins of Kings"
 tab = "Geralt"
-accent = [150, 120, 70]
+color = "brass"
 kind = "The Witcher 2 save"
 markers = ["/Geralt/Experience"]
-subtitle = '''ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\Witcher 2\gamesaves. Geralt's experience, unspent talent points and Orens.'''
+subtitle = "Geralt's experience, unspent talent points and Orens."
+place = 'ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\Witcher 2\gamesaves.'
 tiles = [
     ["Orens", "/Geralt/Orens"],
     ["Experience", "/Geralt/Experience"],

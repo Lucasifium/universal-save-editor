@@ -6,10 +6,12 @@ use crate::i18n::tx;
 pub const GALAXY1: Spec = Spec {
     name: "Super Mario Galaxy",
     tab: "Slots",
-    accent: (60, 90, 200),
+    color: "indigo",
     kind: Some(crate::fmt::galaxy::KIND),
     markers: &["/Info/Slots in use"],
-    subtitle: tx("A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal."),
+    subtitle: tx("Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal."),
+    place: tx("A Wii GameData.bin of Super Mario Galaxy (decrypted)."),
+    note: "",
     tiles: &[(tx("Slots in use"), "/Info/Slots in use")],
     sections: &[
     Section {

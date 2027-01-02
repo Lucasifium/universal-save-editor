@@ -1,7 +1,8 @@
 name = "Starcom: Unknown Space"
 tab = "Ship"
-accent = [90, 120, 210]
+color = "indigo"
 markers = ["/playerData/playerResources", "/crewData/unspentPoints", "/encounterSaveData", "/gameVarData"]
+subtitle = "Resources and the crew's experience."
 tiles = [
     ["Skill points", "/crewData/unspentPoints"],
     ["Experience", "/crewData/totalXP"],

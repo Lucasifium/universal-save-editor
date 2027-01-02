@@ -1,9 +1,11 @@
 name = "Bayonetta"
 tab = "Bayonetta"
-accent = [150, 60, 170]
+color = "violet"
 kind = "Bayonetta save"
 markers = ["/Bayonetta/Halos", "/Items"]
-subtitle = '''data00 (and the other data files) from Steam\userdata\<account>\460790\remote. Your halos and how many of each item you carry (up to 99). Turn Steam Cloud off for this game first.'''
+subtitle = "Your halos and how many of each item you carry (up to 99)."
+place = 'data00 (and the other data files) from Steam\userdata\<account>\460790\remote.'
+note = "Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Halos", "/Bayonetta/Halos"],
 ]

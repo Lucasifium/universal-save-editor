@@ -1,8 +1,9 @@
 name = "Frontline Zed"
 tab = "Army"
-accent = [110, 130, 90]
+color = "leaf"
 markers = ["/survivorIDs", "/unlockedWeaponIDs", "/grenadeCount"]
-subtitle = "SaveData.sav."
+subtitle = "Grenades and the area reached."
+place = "SaveData.sav."
 tiles = [
     ["Grenades", "/grenadeCount"],
     ["Area", "/currentArea"],

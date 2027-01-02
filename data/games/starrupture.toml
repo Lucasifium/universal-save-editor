@@ -1,8 +1,9 @@
 name = "StarRupture"
 tab = "Company"
-accent = [210, 90, 50]
+color = "coral"
 markers = ["/itemData/CrCorporationsOwner/dataPoints", "/itemData/CrCorporationsOwner/corporations"]
-subtitle = '''0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation.'''
+subtitle = "Data points and the level and reputation of each corporation."
+place = "0.sav from the save folder of StarRupture."
 tiles = [
     ["Data points", "/itemData/CrCorporationsOwner/dataPoints"],
 ]

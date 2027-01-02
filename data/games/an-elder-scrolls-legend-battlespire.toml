@@ -1,9 +1,10 @@
 name = "An Elder Scrolls Legend: Battlespire"
 tab = "Character"
-accent = [150, 70, 60]
+color = "coral"
 kind = "Battlespire character"
 markers = ["/Attributes"]
-subtitle = '''SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes.'''
+subtitle = "Attributes."
+place = 'SAVEVARS.DAT from <install folder>\SAVE<n>.'
 
 [[sections]]
 title = "Character"

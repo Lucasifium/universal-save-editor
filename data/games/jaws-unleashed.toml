@@ -1,9 +1,10 @@
 name = "Jaws Unleashed"
 tab = "Shark"
-accent = [60, 110, 160]
+color = "blue"
 kind = "Jaws Unleashed profile"
 markers = ["/Shark/Points"]
-subtitle = '''PROFILE<number>.sav. Points.'''
+subtitle = "Points."
+place = "PROFILE<number>.sav."
 tiles = [
     ["Points", "/Shark/Points"],
     ["Levels finished", "/Shark/Levels finished"],

@@ -1,9 +1,10 @@
 name = "Antioma"
 tab = "Progress"
-accent = [100, 130, 110]
+color = "jade"
 kind = "Godot binary save (store_var)"
 markers = ["/variables/Items/coins_S2", "/variables/health"]
-subtitle = "release_state.txt and the other state files from the game's dialogic saves folder. Health and coins."
+subtitle = "Health and coins."
+place = "release_state.txt and the other state files from the game's dialogic saves folder."
 
 [[sections]]
 title = "Player"

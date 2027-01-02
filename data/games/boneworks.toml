@@ -1,9 +1,10 @@
 name = "BONEWORKS"
 tab = "Ammunition"
-accent = [230, 160, 40]
+color = "brass"
 kind = ".NET BinaryFormatter (Dictionary)"
 markers = ["/scene_museum/lightCollected", "/scene_streets/heavyCollected"]
-subtitle = '''additional_resources<slot>.dat from %USERPROFILE%\AppData\LocalLow\Stress Level Zero\BONEWORKS. The light, medium and heavy ammunition you carry into each level.'''
+subtitle = "The light, medium and heavy ammunition you carry into each level."
+place = 'additional_resources<slot>.dat from %USERPROFILE%\AppData\LocalLow\Stress Level Zero\BONEWORKS.'
 
 [[tables]]
 title = "Ammunition by level"

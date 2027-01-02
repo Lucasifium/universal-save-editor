@@ -1,9 +1,10 @@
 name = "John Deere: American Farmer"
 tab = "Farm"
-accent = [90, 150, 60]
+color = "leaf"
 kind = "XML"
 markers = ["/World/money", "/World/leisuresatisfaction"]
-subtitle = '''*.xml (one file per save, named after it) from <game folder>\Data\Games. Money and loan.'''
+subtitle = "Money and loan."
+place = '*.xml (one file per save, named after it) from <game folder>\Data\Games.'
 tiles = [
     ["Money", "/World/money"],
     ["Loan", "/World/loan"],

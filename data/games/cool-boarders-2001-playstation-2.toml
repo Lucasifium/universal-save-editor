@@ -1,9 +1,10 @@
 name = "Cool Boarders 2001 (PlayStation 2)"
 tab = "Riders"
-accent = [60, 140, 190]
+color = "blue"
 kind = "Cool Boarders 2001 save"
 markers = ["/Career", "/Quick race"]
-subtitle = "The memory card file of an emulator, or one save taken from it."
+subtitle = "The speed, jumping, strength and stamina of every rider."
+place = "The memory card file of an emulator, or one save taken from it."
 
 [[tables]]
 title = "Career"

@@ -1,9 +1,10 @@
 name = "Caveblazers (Switch)"
 tab = "Progress"
-accent = [190, 110, 50]
+color = "copper"
 kind = "GameMaker data"
 markers = ["/arena_tokens", "/arena_level", "/progress_max"]
-subtitle = "savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs."
+subtitle = "Your progress, and the arena's tokens, level and packs."
+place = "savegame.sav from an emulator or a dump of your own console."
 tiles = [
     ["Arena tokens", "/arena_tokens"],
     ["Arena level", "/arena_level"],

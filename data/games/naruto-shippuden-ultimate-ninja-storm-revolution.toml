@@ -1,9 +1,10 @@
 name = "Naruto Shippuden: Ultimate Ninja Storm Revolution"
 tab = "Ninja"
-accent = [215, 95, 35]
+color = "coral"
 kind = "Naruto Shippuden: Ultimate Ninja Storm Revolution save"
 markers = ["/Ninja/Ryo", "/Ninja/Medals"]
-subtitle = '''stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo, medals and tickets.'''
+subtitle = "Your Ryo, medals and tickets."
+place = 'stormr.s from Steam\userdata\<account>\272510\remote.'
 tiles = [
     ["Ryo", "/Ninja/Ryo"],
     ["Medals", "/Ninja/Medals"],

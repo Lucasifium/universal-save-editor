@@ -1,8 +1,9 @@
 name = "Sid Meier's Civilization (1991)"
 tab = "Civilization"
-accent = [180, 140, 60]
+color = "brass"
 kind = "Civilization save"
 markers = []
+subtitle = "Gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities."
 plain = ["/Game/Year"]
 
 [[sections]]

@@ -1,9 +1,10 @@
 name = "Sonic Frontiers"
 tab = "Sonic"
-accent = [40, 110, 210]
+color = "blue"
 kind = "Sonic Frontiers save"
 markers = []
-subtitle = '''gamedata.sav from %APPDATA%\SEGA\SonicFrontiers\steam\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too.'''
+subtitle = "Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story."
+place = 'gamedata.sav from %APPDATA%\SEGA\SonicFrontiers\steam\<Steam id>.'
 tiles = []
 
 [[sections]]

@@ -1,8 +1,9 @@
 name = "MiChangSheng"
 tab = "Cultivator"
-accent = [70, 130, 140]
+color = "sky"
 markers = ["/*.ZiZhi", "/*.shouYuan", "/*.BanBenHao"]
-subtitle = '''The Avatar files from the game's save folder.'''
+subtitle = "Spirit stones, experience, HP, aptitude, comprehension and age."
+place = "The Avatar files from the game's save folder."
 tiles = [
     ["Spirit stones", "/*.money"],
     ["Experience", "/*.exp"],

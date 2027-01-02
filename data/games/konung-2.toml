@@ -1,9 +1,10 @@
 name = "Konung 2: Blood of Titans"
 tab = "Party"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Konung 2 save"
 markers = ["/General/Gold", "/Heroes"]
-subtitle = "KONUNG2.SA<N>. Gold, and the experience, attributes and skills of the whole party."
+subtitle = "Gold, and the experience, attributes and skills of the whole party."
+place = "KONUNG2.SA<N>."
 tiles = [
     ["Gold", "/General/Gold"],
 ]

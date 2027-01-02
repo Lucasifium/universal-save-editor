@@ -1,8 +1,9 @@
 name = "Rhythm Tengoku"
 tab = "Games"
-accent = [240, 180, 40]
+color = "brass"
 kind = "Rhythm Tengoku save"
 markers = []
+subtitle = "Medals and high scores of every game, perfects, reading material and drum kits."
 
 [[tables]]
 title = "Games"

@@ -1,9 +1,9 @@
 name = "Manhunt (2003)"
 tab = "Player"
-accent = [140, 140, 128]
 kind = "Manhunt save"
 markers = ["/Player/Health", "/Player/Scene"]
-subtitle = '''MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames. Health and ammo.'''
+subtitle = "Health and ammo."
+place = 'MANHUNT0.SAV or the like from Documents\Manhunt User Files\SaveGames.'
 tiles = [
     ["Health", "/Player/Health"],
 ]

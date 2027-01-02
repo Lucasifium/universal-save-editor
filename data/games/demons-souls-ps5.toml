@@ -1,9 +1,10 @@
 name = "Demon's Souls (PS5)"
 tab = "Character"
-accent = [90, 110, 130]
+color = "blue"
 kind = "Demon's Souls (PS5) save"
 markers = ["/Character/Souls", "/Attributes/Luck"]
-subtitle = "USR-DATA. Souls, class, the eight attributes, HP, MP and stamina."
+subtitle = "Souls, class, the eight attributes, HP, MP and stamina."
+place = "USR-DATA."
 tiles = [
     ["Souls", "/Character/Souls"],
 ]

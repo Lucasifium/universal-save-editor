@@ -1,9 +1,10 @@
 name = "Caesar III"
 tab = "City"
-accent = [180, 60, 50]
+color = "coral"
 kind = "Caesar III save"
 markers = ["/City/Treasury", "/Ratings/Favor", "/Gods/Ceres"]
-subtitle = '''A .sav file from the Caesar 3 game folder. The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings.'''
+subtitle = "The treasury, taxes, wages, city mood and health, the four ratings, how the gods feel and the governor's savings."
+place = "A .sav file from the Caesar 3 game folder."
 plain = ["/City/Year"]
 tiles = [
     ["Treasury", "/City/Treasury"],

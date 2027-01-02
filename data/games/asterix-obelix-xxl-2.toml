@@ -1,6 +1,6 @@
 name = "Asterix & Obelix XXL 2"
 tab = "Collection"
-accent = [200, 150, 40]
+color = "brass"
 kind = "Asterix & Obelix XXL 2 save"
 markers = ["/General/Helmets", "/Figurines"]
 subtitle = "You can change the helmets, figurines and postcards."

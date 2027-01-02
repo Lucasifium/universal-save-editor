@@ -1,9 +1,10 @@
 name = "Need for Speed: Carbon"
 tab = "Career"
-accent = [70, 170, 120]
+color = "jade"
 kind = "Need for Speed: Carbon save"
 markers = ["/Career/Cash"]
-subtitle = '''<profile> from Documents\NFS Carbon\<profile>. The cash of your career.'''
+subtitle = "The cash of your career."
+place = '<profile> from Documents\NFS Carbon\<profile>.'
 tiles = [["Cash", "/Career/Cash"]]
 
 [[sections]]

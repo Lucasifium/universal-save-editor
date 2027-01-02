@@ -1,9 +1,10 @@
 name = "Ghost Recon: Island Thunder"
 tab = "Soldiers"
-accent = [70, 130, 110]
+color = "jade"
 kind = "Island Thunder campaign"
 markers = ["/Campaign/Soldiers"]
-subtitle = '''A campaign file from the game folder. The skills of every soldier.'''
+subtitle = "The skills of every soldier."
+place = "A campaign file from the game folder."
 tiles = [
     ["Missions begun", "/Campaign/Missions begun"],
     ["Soldiers", "/Campaign/Soldiers"],

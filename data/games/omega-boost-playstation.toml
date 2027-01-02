@@ -1,9 +1,10 @@
 name = "Omega Boost (PlayStation)"
 tab = "Zones"
-accent = [60, 110, 190]
+color = "blue"
 kind = "Omega Boost save"
 markers = ["/Zones/1st zone", "/Levels/Level 2"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change the zones and boost levels unlocked."
+subtitle = "You can change the zones and boost levels unlocked."
+place = "A PlayStation save, on a memory card or exported as a single file."
 
 [[tables]]
 title = "Zones"

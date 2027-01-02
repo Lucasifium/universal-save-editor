@@ -1,9 +1,10 @@
 name = "Exit the Gungeon"
 tab = "Progress"
-accent = [180, 70, 50]
+color = "coral"
 kind = "JSON"
 markers = ["/m_metaCurrency", "/m_numberTimesFellOffElevator"]
-subtitle = '''Slot<A to D>.save from AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>. Hegemony credits, wins, deaths, chests opened and play time.'''
+subtitle = "Hegemony credits, wins, deaths, chests opened and play time."
+place = 'Slot<A to D>.save from AppData\LocalLow\Dodge Roll\Exit the Gungeon\<Steam id>.'
 tiles = [
     ["Hegemony credits", "/m_metaCurrency"],
     ["Wins", "/m_victories"],

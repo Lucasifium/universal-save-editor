@@ -1,9 +1,10 @@
 name = "Prey (2017)"
 tab = "Prey"
-accent = [200, 60, 50]
+color = "coral"
 kind = "Prey save"
 markers = ["/Player/Health", "/Items"]
-subtitle = '''save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames. Health, psi points, oxygen, ammo, neuromods, medkits and other items, crafting materials, and the loaded rounds and condition of every weapon.'''
+subtitle = "Health, psi points, oxygen, ammo, neuromods, medkits, materials, and weapon condition."
+place = 'save.CSF from %USERPROFILE%\Saved Games\Arkane Studios\Prey\SaveGames.'
 tiles = [["Health", "/Player/Health"], ["Psi points", "/Player/Psi points"]]
 
 [[sections]]

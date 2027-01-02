@@ -1,9 +1,10 @@
 name = "John Deere: Drive Green"
 tab = "Driver"
-accent = [80, 150, 70]
+color = "leaf"
 kind = "INI / config"
 markers = ["/Profile/remainCoins", "/Profile/dinoBonesFound"]
-subtitle = '''Profile<nn>.sav (one file per profile) from <game folder>\Drive Green\Profile<nn>. Coins and unlocked vehicles.'''
+subtitle = "Coins and unlocked vehicles."
+place = 'Profile<nn>.sav (one file per profile) from <game folder>\Drive Green\Profile<nn>.'
 tiles = [
     ["Coins", "/Profile/remainCoins"],
     ["Coins found", "/Profile/totalCoins"],

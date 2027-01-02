@@ -1,9 +1,10 @@
 name = "Metal Gear Solid 3: Snake Eater - Master Collection Version"
 tab = "Weapons"
-accent = [120, 130, 70]
+color = "leaf"
 kind = "Metal Gear Solid 3 (Master Collection) save"
 markers = []
-subtitle = '''The file starting with _ in one of the STE folders the game keeps, a folder for each save.'''
+subtitle = "Ammunition for every weapon you own, up to what Snake can carry, and the statistics."
+place = "The file starting with _ in one of the STE folders the game keeps, a folder for each save."
 
 [[lists]]
 title = "Weapons"

@@ -1,8 +1,9 @@
 name = "Backrooms Break"
 tab = "Player"
-accent = [210, 190, 70]
+color = "brass"
 kind = "Unreal Engine save (BP_SaveGame_C)"
 markers = ["/GasHealth", "/ContactGrenadeCount"]
+subtitle = "Health, ammo, grenades, skills and unlocked weapons."
 tiles = [["Health", "/HealthPoint"]]
 
 [[sections]]

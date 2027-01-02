@@ -1,9 +1,10 @@
 name = "Hyrule Warriors (Wii U)"
 tab = "Warriors"
-accent = [60, 130, 80]
+color = "jade"
 kind = "Hyrule Warriors save"
 markers = []
-subtitle = "APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps."
+subtitle = "Rupees, characters, materials and the item cards of the adventure maps."
+place = "APP.BIN from the game's save folder."
 tiles = [
     ["Rupees", "/Player/Rupees"],
 ]

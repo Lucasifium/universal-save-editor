@@ -1,9 +1,10 @@
 name = "EarthBound (SNES, emulator saves)"
 tab = "Party"
-accent = [200, 60, 60]
+color = "coral"
 kind = "EarthBound save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Super Nintendo save from an emulator or a cartridge."
+subtitle = "Money, the bank and every character's level, HP, PP and stats."
+place = "A Super Nintendo save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

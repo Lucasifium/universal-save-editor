@@ -1,6 +1,6 @@
 name = "Star Wars: The Force Unleashed"
 tab = "Force"
-accent = [60, 60, 150]
+color = "indigo"
 kind = "The Force Unleashed save"
 markers = ["/Slots", "/Cinematics"]
 subtitle = "You can change the Force spheres, concept art and cinematics."

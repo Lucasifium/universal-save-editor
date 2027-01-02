@@ -1,9 +1,10 @@
 name = "Gauntlet: Slayer Edition"
 tab = "Heroes"
-accent = [170, 60, 40]
+color = "coral"
 kind = "Arrowhead save"
 markers = ["/console_profile_data/hero"]
-subtitle = '''gauntlet_steam_<account>.sav from %APPDATA%\Arrowhead\Gauntlet\saves. The gold of all five heroes.'''
+subtitle = "The gold of all five heroes."
+place = 'gauntlet_steam_<account>.sav from %APPDATA%\Arrowhead\Gauntlet\saves.'
 tiles = [
 ]
 

@@ -1,9 +1,10 @@
 name = "Shadow Warrior 2"
 tab = "Lo Wang"
-accent = [214, 60, 48]
+color = "coral"
 kind = "RoadHog engine save"
 markers = ["/PlayerTemplate/Stats/Money", "/PlayerTemplate/Stats/Level"]
-subtitle = "save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Level, money, ammunition and skill levels."
+subtitle = "Level, money, ammunition and skill levels."
+place = "save_auto.bin and the other .bin saves in the game's save folder."
 tiles = [
     ["Level", "/PlayerTemplate/Stats/Level"],
     ["Money", "/PlayerTemplate/Stats/Money"],

@@ -1,9 +1,10 @@
 name = "Coffin Dodgers"
 tab = "Garage"
-accent = [140, 170, 70]
+color = "leaf"
 kind = ".NET BinaryFormatter (Game+GameUpgradeData)"
 markers = ["/totalCoins", "/totalEXP", "/playerUpgradeData"]
-subtitle = 'CoffinDodgersUpgradesData.dat from <install folder>\CoffinDodgers_Data\SaveData. Coins, experience and kart upgrades.'
+subtitle = "Coins, experience and kart upgrades."
+place = 'CoffinDodgersUpgradesData.dat from <install folder>\CoffinDodgers_Data\SaveData.'
 tiles = [
     ["Coins", "/totalCoins"],
     ["Experience", "/totalEXP"],

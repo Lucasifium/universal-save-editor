@@ -1,8 +1,9 @@
 name = "Fire Emblem: The Binding Blade"
 tab = "Army"
-accent = [180, 70, 60]
+color = "coral"
 kind = "Fire Emblem: The Binding Blade save"
 markers = []
+subtitle = "Money, every unit's level and stats, weapon ranks, equipment, the convoy."
 
 [[tables]]
 title = "Save slots"

@@ -1,9 +1,10 @@
 name = "Hidden Paws"
 tab = "Levels"
-accent = [210, 150, 90]
+color = "copper"
 kind = ".NET BinaryFormatter (SaveData)"
 markers = ["/Levels", "/LastOpenLevel", "/HintCatLearnt"]
-subtitle = '''savegame<number>.dat. Which levels are open and finished.'''
+subtitle = "Which levels are open and finished."
+place = "savegame<number>.dat."
 tiles = [
     ["Last open level", "/LastOpenLevel"],
 ]

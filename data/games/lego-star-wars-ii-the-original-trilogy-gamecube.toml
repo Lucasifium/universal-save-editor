@@ -1,9 +1,10 @@
 name = "LEGO Star Wars II: The Original Trilogy (GameCube)"
 tab = "Chapters"
-accent = [60, 90, 170]
+color = "blue"
 kind = "LEGO Star Wars II (GameCube) save"
 markers = ["/Studs", "/Episode IV"]
-subtitle = "A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks."
+subtitle = "You can change studs, finished chapters, minikits, gold bricks, and red bricks."
+place = "A GameCube save (.gci)."
 tiles = [
     ["Studs", "/Studs"],
 ]

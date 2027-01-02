@@ -1,8 +1,9 @@
 name = "The Henry Stickmin Collection"
 tab = "Achievements"
-accent = [200, 60, 60]
+color = "coral"
 markers = ["/StickminAchievements"]
-subtitle = '''ach.sav in the game's Local Store folder. The achievements you have, as ticks.'''
+subtitle = "The achievements you have, as ticks."
+place = "ach.sav in the game's Local Store folder."
 
 [[lists]]
 title = "Achievements"

@@ -1,6 +1,6 @@
 name = "FlatOut 4: Total Insanity"
 tab = "Career"
-accent = [200, 60, 30]
+color = "coral"
 kind = "FlatOut 4 save"
 markers = ["/Career/Credits", "/Career/Total challenge score"]
 subtitle = "You can change the credits, event medals, cars and upgrades and challenge scores."

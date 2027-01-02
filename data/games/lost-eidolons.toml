@@ -1,8 +1,9 @@
 name = "Lost Eidolons"
 tab = "Company"
-accent = [150, 110, 70]
+color = "copper"
 markers = ["/DBUser/UserUnit/_units/_dic", "/DBUser/UserItem/_items/_dic"]
-subtitle = '''*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves. Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships.'''
+subtitle = "Money, the level and experience of everyone in the company, weapon and magic masteries, and friendships."
+place = '*.sav from AppData\LocalLow\Ocean Drive Studio\Lost Eidolons\Saves.'
 
 [[tables]]
 title = "Money"

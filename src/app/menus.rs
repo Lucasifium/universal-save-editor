@@ -128,6 +128,7 @@ pub(super) const MENUS: &[(&str, &[Item])] = &[
         tx("Help"),
         &[
             Item::Cmd(Cmd::Shortcuts),
+            Item::Cmd(Cmd::Controller),
             Item::Cmd(Cmd::SupportedGames),
             Item::Cmd(Cmd::Website),
             Item::Line,

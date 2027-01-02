@@ -289,6 +289,7 @@ impl App {
         self.dirty = false;
         self.tab = if game.is_some() { Tab::Game } else { Tab::Values };
         self.game_section.clear();
+        self.dock_closed = false;
         self.advanced_tab = Tab::Values;
         self.search.clear();
         self.text_find = Default::default();

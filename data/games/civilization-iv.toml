@@ -1,9 +1,10 @@
 name = "Civilization IV: Beyond the Sword"
 tab = "Empire"
-accent = [70, 120, 170]
+color = "blue"
 kind = "Civilization IV save"
 markers = ["/Player/Gold", "/Player/Leader"]
-subtitle = '''<name>.CivBeyondSwordSave from Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). Saves made with a mod or a scenario with its own game data are not opened.'''
+subtitle = "The first player's gold (in a single-player game, yours)."
+place = '<name>.CivBeyondSwordSave from Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...).'
 tiles = [
     ["Gold", "/Player/Gold"],
 ]

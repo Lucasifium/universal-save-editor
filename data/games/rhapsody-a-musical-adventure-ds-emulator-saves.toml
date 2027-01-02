@@ -1,9 +1,10 @@
 name = "Rhapsody: A Musical Adventure (DS, emulator saves)"
 tab = "Characters"
-accent = [220, 100, 140]
+color = "rose"
 kind = "Rhapsody: A Musical Adventure DS save"
 markers = ["/Info/Slots in use"]
-subtitle = "A Nintendo DS save from an emulator or a cartridge."
+subtitle = "Money, and Cornet's level, experience, HP and SP."
+place = "A Nintendo DS save from an emulator or a cartridge."
 
 [[sections]]
 title = "Slot 1"

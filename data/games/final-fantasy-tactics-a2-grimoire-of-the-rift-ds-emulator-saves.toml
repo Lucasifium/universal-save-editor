@@ -1,9 +1,10 @@
 name = "Final Fantasy Tactics A2: Grimoire of the Rift (DS, emulator saves)"
 tab = "Clan"
-accent = [90, 130, 190]
+color = "blue"
 kind = "Final Fantasy Tactics A2 save"
 markers = []
-subtitle = "The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, and equipment."
+subtitle = "You can change gil, clan points, the clan's talents, every unit's level and stats, and equipment."
+place = "The cartridge save, from an emulator."
 
 [[tables]]
 title = "Status"

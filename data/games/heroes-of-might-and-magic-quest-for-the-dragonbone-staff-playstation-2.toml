@@ -1,9 +1,10 @@
 name = "Heroes of Might and Magic: Quest for the DragonBone Staff (PlayStation 2)"
 tab = "Hero"
-accent = [130, 90, 50]
+color = "copper"
 kind = "Heroes of Might and Magic: Quest for the DragonBone Staff save"
 markers = ["/Hero/Commission"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, leadership, army, and spells."
+subtitle = "You can change gold, leadership, army, and spells."
+place = "A PlayStation 2 save, on a memory card or exported as a single file."
 
 [[sections]]
 title = "Hero"

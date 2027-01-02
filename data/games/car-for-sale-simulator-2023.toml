@@ -1,8 +1,9 @@
 name = "Car For Sale Simulator 2023"
 tab = "Dealership"
-accent = [70, 140, 200]
+color = "blue"
 markers = ["/gameManagerSave/cash", "/skillSave/skillPoint", "/officeData/officeUpgradeLevel"]
-subtitle = '''gamesaves.cfs23 from %USERPROFILE%\AppData\LocalLow\Red Axe Games\Car For Sale Simulator 2023\Data. Cash, level, skill points, tools and what you owe in taxes and loans.'''
+subtitle = "Cash, level, skill points, tools and what you owe in taxes and loans."
+place = 'gamesaves.cfs23 from %USERPROFILE%\AppData\LocalLow\Red Axe Games\Car For Sale Simulator 2023\Data.'
 tiles = [
     ["Cash", "/gameManagerSave/cash"],
     ["Level", "/skillSave/level"],

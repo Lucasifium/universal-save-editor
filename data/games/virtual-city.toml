@@ -1,9 +1,10 @@
 name = "Virtual City"
 tab = "Cities"
-accent = [70, 150, 90]
+color = "leaf"
 kind = "Virtual City profiles"
 markers = ["/Cities"]
-subtitle = '''ProfileInfo_0.nut from %APPDATA%\Virtual City. The money of each city.'''
+subtitle = "The money of each city."
+place = 'ProfileInfo_0.nut from %APPDATA%\Virtual City.'
 tiles = []
 
 [[tables]]

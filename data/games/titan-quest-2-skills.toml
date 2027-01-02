@@ -1,9 +1,11 @@
 name = "Titan Quest II (skills)"
 tab = "Masteries"
-accent = [200, 160, 70]
+color = "brass"
 kind = "Unreal Engine save (GrimSaveGameData)"
 markers = ["/m_SerializedSaveGameData/DataArray/=Mastery/m_Masteries"]
-subtitle = '''<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\TQ2\Saved\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav.'''
+subtitle = "The skill points still to spend; the points put into each mastery and skill are in the Tree."
+place = '<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\TQ2\Saved\SaveGames (Early Access saves; a later game update may change the layout).'
+note = "A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav."
 
 [[sections]]
 title = "Points to spend"

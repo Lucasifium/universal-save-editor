@@ -1,9 +1,10 @@
 name = "The Darkest Tales"
 tab = "Hero"
-accent = [128, 82, 160]
+color = "violet"
 kind = "XML"
 markers = ["/GameState/SkillTree/iLightSkillTree", "/GameState/Vars/currentExp"]
-subtitle = '''GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked.'''
+subtitle = "Level, experience, skill points, the skill trees, and which weapons and skins are unlocked."
+place = "GAMESTATE save files."
 tiles = [
     ["Level", "/GameState/Vars/currentLevel"],
     ["Skill points", "/GameState/Vars/availableSkillPts"],

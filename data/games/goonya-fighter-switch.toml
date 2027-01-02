@@ -1,9 +1,10 @@
 name = "Goonya Fighter (Switch)"
 tab = "Records"
-accent = [240, 110, 150]
+color = "rose"
 kind = "JSON"
 markers = ["/SoloNetworkRating", "/RewardCharaInfo", "/WorldInfos"]
-subtitle = '''GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages.'''
+subtitle = "Online ratings and each adventure world’s cleared stages."
+place = "GNFSaveData (title id 010098000D646000)."
 tiles = [
     ["Solo rating", "/SoloNetworkRating"],
     ["Pair rating", "/PairNetworkRating"],

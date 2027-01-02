@@ -1,6 +1,6 @@
 name = "Alone in the Dark 3"
 tab = "Character"
-accent = [150, 90, 50]
+color = "copper"
 kind = "Alone in the Dark 3 save"
 markers = ["/General/Colt rounds"]
 subtitle = "You can change the health and ammunition."

@@ -1,9 +1,10 @@
 name = "Foreclosed"
 tab = "Evan"
-accent = [220, 40, 120]
+color = "rose"
 kind = ".NET BinaryFormatter (GameState)"
 markers = ["/playerProgressionData/availableUpgradePts", "/playerProgressionData/currentLevel"]
-subtitle = 'autosave.sav from AppData\LocalLow\Antab Studio\Foreclosed. Upgrade points, level and progress to the next level.'
+subtitle = "Upgrade points, level and progress to the next level."
+place = 'autosave.sav from AppData\LocalLow\Antab Studio\Foreclosed.'
 tiles = [
     ["Upgrade points", "/playerProgressionData/availableUpgradePts"],
     ["Level", "/playerProgressionData/currentLevel"],

@@ -1,9 +1,9 @@
 name = "MechCommander"
 tab = "Company"
-accent = [90, 120, 80]
+color = "leaf"
 kind = "MechCommander save"
 markers = ["/Company/Resource points", "/Pilots"]
-subtitle = "Armor goes up to what each 'Mech or vehicle was built with."
+subtitle = "Resource points, the skills of your pilots, and the armor of every 'Mech and vehicle."
 tiles = [
     ["Resource points", "/Company/Resource points"],
 ]

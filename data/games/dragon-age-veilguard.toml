@@ -1,9 +1,11 @@
 name = "Dragon Age: The Veilguard"
 tab = "Rook"
-accent = [70, 150, 140]
+color = "teal"
 kind = "Dragon Age: The Veilguard save"
 markers = ["/server/contributors/RegisteredPersistence/RegisteredData/Persistence", "/Summary/projdata"]
-subtitle = '''<save>.csav from Documents\BioWare\Dragon Age The Veilguard\save games. Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Values the save doesn't hold yet aren't shown. Cloud saves (EA app, Steam) can bring back the old file.'''
+subtitle = "Level, experience, skill points, companion bonds, faction reputation, currencies, and materials."
+place = '<save>.csav from Documents\BioWare\Dragon Age The Veilguard\save games.'
+note = "Rook's level goes up to 50. When you change it, change the level shown in the save list too, and set the experience that level starts at: 12,600 for level 10, 36,100 for 20, 69,600 for 30, 113,480 for 40 and 196,080 for 50. The companions' experience follows the same steps. Turn Steam Cloud off for this game first, or the old save may come back."
 tiles = [
     ["Level", "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1576630552/Properties/2062776528:Int32"],
 ]

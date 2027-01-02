@@ -1,9 +1,10 @@
 name = "Medal of Honor: Underground (PlayStation)"
 tab = "Levels"
-accent = [90, 100, 60]
+color = "leaf"
 kind = "Medal of Honor: Underground save"
 markers = ["/Levels/Mission 1, level 2", "/Ratings/Mission 1, level 1"]
-subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings."
+subtitle = "You can change levels and mission ratings."
+place = "A PlayStation save, on a memory card or exported as a single file."
 tiles = [
     ["Shots fired", "/Records/Shots fired"],
     ["Hits", "/Records/Hits"],

@@ -1,9 +1,10 @@
 name = "Yo-kai Watch 2 (3DS, decrypted saves)"
 tab = "Yo-kai"
-accent = [90, 80, 170]
+color = "indigo"
 kind = "Yo-kai Watch 2 save"
 markers = []
-subtitle = "game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have."
+subtitle = "Money, the level of each Yo-kai, and how many of each item and piece of equipment you have."
+place = "game1.yw to game3.yw from a decrypted 3DS save of version 1.0."
 tiles = [
     ["Money", "/Game/Money"],
 ]

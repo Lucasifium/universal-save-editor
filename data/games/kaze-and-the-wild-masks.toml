@@ -1,9 +1,10 @@
 name = "Kaze and the Wild Masks"
 tab = "Levels"
-accent = [240, 120, 60]
+color = "coral"
 kind = "Kaze and the Wild Masks save"
 markers = ["/Levels"]
-subtitle = '''savefile.kaz from the game's Steam cloud folder. Levels.'''
+subtitle = "Levels."
+place = "savefile.kaz from the game's Steam cloud folder."
 tiles = [
 ]
 

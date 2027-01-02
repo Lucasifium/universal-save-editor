@@ -1,9 +1,11 @@
 name = "Ready or Not commander mode"
 tab = "Officers"
-accent = [90, 120, 150]
+color = "blue"
 kind = "Unreal Engine save (CommanderProfile)"
 markers = ["/RosterSaveData/Characters"]
-subtitle = '''CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A few of these files can only be viewed.'''
+subtitle = "The officers of your station: their trait, missions, years of service and stress."
+place = 'CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames.'
+note = "Stress runs from 0 to 1 and is only in the file for officers who have some."
 
 [[tables]]
 title = "Officers"

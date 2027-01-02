@@ -1,9 +1,10 @@
 name = "Act of War: Direct Action"
 tab = "Campaign"
-accent = [150, 130, 80]
+color = "brass"
 kind = "Act of War save"
 markers = ["/Money"]
-subtitle = '''<save name>.sav from <install folder>\AOW\Save. Your money in the mission.'''
+subtitle = "Your money in the mission."
+place = '<save name>.sav from <install folder>\AOW\Save.'
 tiles = [["Money", "/Money"]]
 
 [[sections]]

@@ -1,9 +1,10 @@
 name = "The Ascent"
 tab = "Characters"
-accent = [200, 70, 120]
+color = "rose"
 kind = "The Ascent save"
 markers = ["/Characters"]
-subtitle = '''SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames. Credits, skill points, upgrade components and skills of every character. Each skill goes up to 20.'''
+subtitle = "Credits, skill points, upgrade components and skills of every character."
+place = 'SaveProfiles.sav from %LOCALAPPDATA%\TheAscent\Saved\SaveGames.'
 tiles = [
 ]
 

@@ -1,9 +1,10 @@
 name = "Nancy Drew: The Haunted Carousel"
 tab = "Puzzles"
-accent = [110, 90, 160]
+color = "violet"
 kind = "Nancy Drew save"
 markers = ["/Game/=?Title=Carousel"]
-subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown.'''
+subtitle = "Which puzzles are solved, with the play time shown."
+place = "The saves in the game's own folder in Documents."
 tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
 
 [[tables]]

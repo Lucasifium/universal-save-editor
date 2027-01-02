@@ -1,9 +1,10 @@
 name = "Troubleshooter: Abandoned Children"
 tab = "Company"
-accent = [60, 130, 190]
+color = "blue"
 kind = "SQLite database"
 markers = ["/company/0/Vill", "/masteryMaster/0/masterName"]
-subtitle = '''game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown.'''
+subtitle = "The company's money."
+place = 'game.sav from steamapps\common\Troubleshooter\Release\bin\saves.'
 tiles = [["Money", "/company/0/Vill"]]
 
 [[sections]]

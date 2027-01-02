@@ -4,7 +4,7 @@ use super::*;
 
 pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(220, 30, 40);
-    hero(ui, accent, "Persona 5 Royal", "Joker", |ui| {
+    hero(ui, accent, "Persona 5 Royal", "", |ui| {
         cx.tile(ui, "Money", "/Joker/Money", accent);
         cx.tile(ui, "Level", "/Joker/Level", accent);
         cx.tile(ui, "Experience", "/Joker/Experience", accent);

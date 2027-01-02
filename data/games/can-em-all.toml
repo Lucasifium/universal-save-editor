@@ -1,7 +1,8 @@
 name = "Can 'Em All"
 tab = "Factory"
-accent = [120, 170, 90]
+color = "leaf"
 markers = ["/totalCans", "/unlockedPermanentUpgrades", "/upgradePoints"]
+subtitle = "Money and upgrade points."
 tiles = [
     ["Money", "/money"],
     ["Upgrade points", "/upgradePoints"],

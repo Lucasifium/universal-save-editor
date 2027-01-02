@@ -1,9 +1,10 @@
 name = "Agatha Christie - Hercule Poirot: The First Cases"
 tab = "Clues"
-accent = [90, 110, 150]
+color = "blue"
 kind = "Hercule Poirot: The First Cases save"
 markers = ["/Clues"]
-subtitle = 'GameData_v3.bin. Clues, mind maps, deductions, conversations and achievements, under the names the game uses.'
+subtitle = "Clues, mind maps, deductions, conversations and achievements, under the names the game uses."
+place = "GameData_v3.bin."
 tiles = [["Act", "/Act"], ["Chapter", "/Chapter"]]
 
 [[tables]]

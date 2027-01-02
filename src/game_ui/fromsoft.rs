@@ -111,7 +111,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
 
     // Dark Souls II keeps a character's bonfires in an entry of their own.
     if cx.get("/Character").is_none() {
-        hero(ui, lk.accent, tr("Bonfires"), game_name, |_| {});
+        hero(ui, lk.accent, game_name, "", |_| {});
         super::souls::other_entry(ui, cx, tr("Back to the character"), -10);
         ui.add_space(8.0);
         super::souls::progress(g, ui, cx);

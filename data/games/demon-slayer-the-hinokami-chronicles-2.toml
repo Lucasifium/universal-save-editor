@@ -1,9 +1,10 @@
 name = "Demon Slayer: The Hinokami Chronicles 2"
 tab = "Profile"
-accent = [40, 140, 120]
+color = "teal"
 kind = "Unreal Engine save (APKSaveGame)"
 markers = ["/Hierarchy_Parent/Hierarchy_Adventure/Param_Inventory/ExtraItems/EAPKExtraItemType::KimetsuPoint", "/Hierarchy_Parent/Hierarchy_Versus"]
-subtitle = "The DefaultData file from the SaveGames folder. Your Kimetsu Points."
+subtitle = "Your Kimetsu Points."
+place = "The DefaultData file from the SaveGames folder."
 tiles = [
     ["Kimetsu Points", "/Hierarchy_Parent/Hierarchy_Adventure/Param_Inventory/ExtraItems/EAPKExtraItemType::KimetsuPoint"],
 ]

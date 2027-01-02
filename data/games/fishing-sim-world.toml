@@ -1,9 +1,10 @@
 name = "Fishing Sim World"
 tab = "Angler"
-accent = [60, 140, 170]
+color = "sky"
 kind = "Unreal Engine save (UserProfile)"
 markers = ["/PlayerData/lp", "/PlayerData/LoadOuts", "/PlayerData/TournamentInfo"]
-subtitle = 'FSWUserProfile.sav from AppData\Local\FishingGame\Saved\SaveGames. Points to spend, level and experience, and the fish you caught at each lake with your best weight. Tackle stays in the Tree.'
+subtitle = "Points to spend, level and experience, and the fish you caught at each lake with your best weight."
+place = 'FSWUserProfile.sav from AppData\Local\FishingGame\Saved\SaveGames.'
 tiles = [
     ["Points", "/PlayerData/lp"],
     ["Level", "/PlayerData/Level"],

@@ -1,9 +1,10 @@
 name = "James Bond 007: From Russia with Love (GameCube)"
 tab = "Bond"
-accent = [150, 40, 50]
+color = "rose"
 kind = "James Bond 007: From Russia with Love save"
 markers = ["/Bond/Skill Points"]
-subtitle = "A GameCube save (.gci). You can change skill points."
+subtitle = "You can change skill points."
+place = "A GameCube save (.gci)."
 
 [[sections]]
 title = "General"

@@ -1,9 +1,10 @@
 name = "Daemon X Machina"
 tab = "Outer"
-accent = [200, 50, 60]
+color = "rose"
 kind = "Unreal Engine save (TTLSaveGameObject)"
 markers = ["/PlayerBasicInfo/Cash", "/OwnedAttachmentList"]
-subtitle = '''Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames. Money, ice cream tokens, mercenary rank, and how many of each attachment you own.'''
+subtitle = "Money, ice cream tokens, mercenary rank, and how many of each attachment you own."
+place = 'Slot1.sav from %LOCALAPPDATA%\DXM\Saved\SaveGames.'
 tiles = [["Money", "/PlayerBasicInfo/Cash"], ["Ice cream tokens", "/PlayerBasicInfo/IceCreamToken"], ["Mercenary rank", "/PlayerBasicInfo/MercenaryRank"]]
 
 [[sections]]

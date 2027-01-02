@@ -1,9 +1,10 @@
 name = "A.O.T.: Wings of Freedom (PS Vita)"
 tab = "Resources"
-accent = [150, 110, 60]
+color = "copper"
 kind = "Attack on Titan (PS Vita) save"
 markers = ["/Resources/Funds"]
-subtitle = "A save taken off the console unlocked. Items are shown by their number, and only those you own are listed."
+subtitle = "Funds and the quantity of every item you own."
+place = "A save taken off the console unlocked."
 
 [[sections]]
 title = "Resources"

@@ -1,9 +1,10 @@
 name = "Mario Kart Live: Home Circuit (Switch)"
 tab = "Garage"
-accent = [220, 40, 40]
+color = "coral"
 kind = "JSON"
 markers = ["/segments/0/exported_objects/0/entities/0/components/=?$debug_type_name=coin_bank_save_data.vscript", "/segments/0/exported_objects/0/entities/0/components/=?$debug_type_name=cup_save_data.vscript"]
-subtitle = '''global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts.'''
+subtitle = "Coins collected and the race totals that unlock parts."
+place = "global.save (title id 0100ED100BA3A000)."
 tiles = [
     ["Coins", "/segments/0/exported_objects/0/entities/0/components/=?$debug_type_name=coin_bank_save_data.vscript/coins_earned"],
 ]

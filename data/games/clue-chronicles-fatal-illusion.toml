@@ -1,9 +1,10 @@
 name = "Clue Chronicles: Fatal Illusion"
 tab = "Inventory"
-accent = [130, 60, 90]
+color = "orchid"
 kind = "Clue Chronicles save"
 markers = ["/Inventory/Gloves"]
-subtitle = 'savegame.<number> from the game folder. The items you carry.'
+subtitle = "The items you carry."
+place = "savegame.<number> from the game folder."
 
 [[tables]]
 title = "Items"

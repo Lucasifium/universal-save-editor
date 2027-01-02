@@ -1,9 +1,10 @@
 name = "Rise of Nations: Rise of Legends"
 tab = "Campaign"
-accent = [150, 100, 50]
+color = "copper"
 kind = "XML"
 markers = ["/ROOT/GAMESETUPDATA/CTW/CTW_STATE"]
-subtitle = '''CTW_<campaign>.sav (one file per save, named after it) from Documents\My Games\Rise of Legends\<player>\Saves. Wealth, and military, research, magic and hero points of the campaign.'''
+subtitle = "Wealth, and military, research, magic and hero points of the campaign."
+place = 'CTW_<campaign>.sav (one file per save, named after it) from Documents\My Games\Rise of Legends\<player>\Saves.'
 tiles = [
     ["Wealth", "/ROOT/GAMESETUPDATA/CTW/CTW_STATE/STATE/=?@id=GLOBALS/INT/=?@id=wealth/VAL"],
     ["Military points", "/ROOT/GAMESETUPDATA/CTW/CTW_STATE/STATE/=?@id=GLOBALS/INT/=?@id=army/VAL"],

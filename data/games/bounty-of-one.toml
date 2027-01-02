@@ -1,8 +1,9 @@
 name = "Bounty of One"
 tab = "Bank"
-accent = [210, 140, 60]
+color = "copper"
 markers = ["/ints/^keys=GoldNuggetAmountTotal/values", "/ints/^keys=GoldNuggetsSpent/values"]
-subtitle = '''gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent.'''
+subtitle = "Gold nuggets collected and spent."
+place = 'gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne.'
 tiles = [
     ["Gold nuggets collected", "/ints/^keys=GoldNuggetAmountTotal/values"],
 ]

@@ -1,8 +1,9 @@
 name = "Q.U.B.E: Director's Cut"
 tab = "Sectors"
-accent = [90, 160, 220]
+color = "blue"
 kind = "Q.U.B.E: Director's Cut save"
 markers = ["/Extra sectors"]
+subtitle = "The extra sectors that are open, with best times."
 
 [[sections]]
 title = "Statistics"

@@ -1,9 +1,10 @@
 name = "Caribbean Legend"
 tab = "Captain"
-accent = [190, 140, 60]
+color = "brass"
 kind = "Caribbean Legend save"
 markers = ["/Captain/Money"]
-subtitle = '''<save> (one file per save, named after it) from <game folder>\SAVE. Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo.'''
+subtitle = "Money, doubloons, reputation, health, skills, attributes, the ship, its crew and cargo."
+place = '<save> (one file per save, named after it) from <game folder>\SAVE.'
 tiles = [
     ["Money", "/Captain/Money"],
     ["Level", "/Captain/Level"],

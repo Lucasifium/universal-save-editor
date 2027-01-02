@@ -1,9 +1,10 @@
 name = "Resident Evil 0 HD Remaster"
 tab = "Survival"
-accent = [150, 60, 50]
+color = "coral"
 kind = "Resident Evil 0 HD Remaster save"
 markers = ["/Saves", "/Items"]
-subtitle = '''data0.bin from Steam\userdata\<account>\339340\remote. For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry.'''
+subtitle = "For every save in the file: the difficulty, Rebecca's and Billy's health, the rewards, and what Rebecca and Billy carry."
+place = 'data0.bin from Steam\userdata\<account>\339340\remote.'
 
 [[tables]]
 title = "Saves"

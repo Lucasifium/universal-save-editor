@@ -1,6 +1,7 @@
 //! Reusable editing widgets. Editors never mutate data directly: they return the
 //! new value so the app can record it for undo/redo and change tracking.
 
+use crate::gamepad;
 use crate::i18n::{tr, trf};
 use crate::theme;
 use crate::touch::{self, target};
@@ -28,12 +29,16 @@ pub fn square<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
 /// A number box that is dragged or typed into, drawn dark like the other number boxes
 /// (on its own it is filled like a button).
 pub fn drag(ui: &mut Ui, w: egui::DragValue<'_>) -> Response {
-    boxed(ui, |ui| ui.add(w))
+    let r = boxed(ui, |ui| ui.add(w));
+    gamepad::mark(r.id, gamepad::Kind::Number);
+    r
 }
 
 /// [`drag`] at a fixed size.
 pub fn drag_sized(ui: &mut Ui, size: impl Into<egui::Vec2>, w: egui::DragValue<'_>) -> Response {
-    boxed(ui, |ui| ui.add_sized(size, w))
+    let r = boxed(ui, |ui| ui.add_sized(size, w));
+    gamepad::mark(r.id, gamepad::Kind::Number);
+    r
 }
 
 fn boxed<R>(ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> R {
@@ -56,6 +61,7 @@ pub fn map_keys(ui: &mut Ui, resp: &Response, name: &str) -> (egui::Vec2, f32) {
     let (mut pan, mut zoom) = (egui::Vec2::ZERO, 1.0);
     let enabled = resp.enabled();
     resp.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::Other, enabled, name));
+    gamepad::mark(resp.id, gamepad::Kind::Map);
     if !resp.has_focus() {
         return (pan, zoom);
     }
@@ -386,7 +392,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
         if filter != before {
             area = area.vertical_scroll_offset(0.0);
         }
-        area.show_rows(ui, ui.spacing().interact_size.y, shown.len(), |ui, range| {
+        let out_area = area.show_rows(ui, ui.spacing().interact_size.y, shown.len(), |ui, range| {
             for i in range {
                 let name = shown[i];
                 if ui.selectable_label(name == current, choice_text(name, in_words)).clicked() && name != current {
@@ -394,6 +400,7 @@ pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[Str
                 }
             }
         });
+        gamepad::mark_area(ui, &out_area);
         if out.is_some() {
             filter.clear();
         }
@@ -1049,6 +1056,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
         Value::Number(n) => {
             let integer = n.as_i64().is_some() || n.as_u64().is_some();
             let id = ui.make_persistent_id(("num", id_src));
+            gamepad::mark(id, gamepad::Kind::Number);
             let focused = ui.memory(|m| m.has_focus(id));
             let range = range_of(opts, id_src, v);
             // The typing buffer only lives while the box has focus; otherwise it could
@@ -1163,11 +1171,15 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
                     let pad = ui.spacing().button_padding.y;
                     ui.spacing_mut().button_padding.y = 0.0;
                     let tip = &crate::platform::keys(tr("Decrease by 1 (Shift: 10, Ctrl: 100)"));
-                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("\u{2212}").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
+                    let less = ui.add_sized([side, side], egui::Button::new(egui::RichText::new("\u{2212}").color(theme::fg(ui, theme::ACCENT))));
+                    gamepad::mark(less.id, gamepad::Kind::Skip);
+                    if named(less, egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_sub(step))));
                     }
                     let tip = &crate::platform::keys(tr("Increase by 1 (Shift: 10, Ctrl: 100)"));
-                    if named(ui.add_sized([side, side], egui::Button::new(egui::RichText::new("+").color(theme::fg(ui, theme::ACCENT)))), egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
+                    let more = ui.add_sized([side, side], egui::Button::new(egui::RichText::new("+").color(theme::fg(ui, theme::ACCENT))));
+                    gamepad::mark(more.id, gamepad::Kind::Skip);
+                    if named(more, egui::WidgetType::Button, tip).on_hover_text(tip).clicked() {
                         out = Some(clamp_to(range.clone(), Value::from(i.saturating_add(step))));
                     }
                     ui.spacing_mut().button_padding.y = pad;
@@ -1521,20 +1533,30 @@ pub fn solid_bar() -> egui::style::ScrollStyle {
 impl ScrollLock for egui::ScrollArea {
     fn show_wide<R>(self, ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> egui::scroll_area::ScrollAreaOutput<R> {
         let usual = std::mem::replace(&mut ui.style_mut().spacing.scroll, solid_bar());
-        let out = self.show_locked(ui, |ui| {
+        // egui keeps the bar on view at the lower edge of what is scrolled around it, also when the
+        // table hasn't come up yet: there it lay across the panel above.
+        let below = ui.cursor().top() > ui.clip_rect().bottom() - 24.0;
+        let area = if below { self.scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysHidden) } else { self };
+        let out = area.show_locked(ui, |ui| {
             ui.style_mut().spacing.scroll = usual;
             add(ui)
         });
+        if below && out.content_size.x > out.inner_rect.width() {
+            // The room the bar takes when it shows.
+            ui.add_space(solid_bar().allocated_width());
+        }
         ui.style_mut().spacing.scroll = usual;
         out
     }
     fn show_locked<R>(self, ui: &mut Ui, add: impl FnOnce(&mut Ui) -> R) -> egui::scroll_area::ScrollAreaOutput<R> {
         let out = self.show(ui, add);
+        gamepad::mark_area(ui, &out);
         lock_wheel(ui, out.content_size, out.inner_rect);
         out
     }
     fn show_rows_locked<R>(self, ui: &mut Ui, row_height: f32, rows: usize, add: impl FnOnce(&mut Ui, std::ops::Range<usize>) -> R) -> egui::scroll_area::ScrollAreaOutput<R> {
         let out = self.show_rows(ui, row_height, rows, add);
+        gamepad::mark_area(ui, &out);
         lock_wheel(ui, out.content_size, out.inner_rect);
         out
     }

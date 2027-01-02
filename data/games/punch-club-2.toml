@@ -1,9 +1,10 @@
 name = "Punch Club 2: Fast Forward"
 tab = "Fighter"
-accent = [230, 70, 120]
+color = "rose"
 kind = "Punch Club 2 save"
 markers = ["/playerData/gameRes/resValues/=?type=_str_lvl/value", "/playerData/gameRes/resValues/=?type=_gpp/value", "/playerData/inventoryList"]
-subtitle = '1.dat (one file per slot) from AppData\LocalLow\Lazy Bear Games\Punch Club 2_ Fast Forward. Money, Good Person Points, stats, condition, reputation and the items you carry. The .info file beside it is only for the load menu.'
+subtitle = "Money, Good Person Points, stats, condition, reputation and the items you carry."
+place = '1.dat (one file per slot) from AppData\LocalLow\Lazy Bear Games\Punch Club 2_ Fast Forward.'
 tiles = [
     ["Money", "/playerData/gameRes/resValues/=?type=_money/value"],
     ["Good Person Points", "/playerData/gameRes/resValues/=?type=_gpp/value"],

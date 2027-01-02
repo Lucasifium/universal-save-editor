@@ -4,7 +4,7 @@ use super::*;
 
 pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(60, 140, 220);
-    hero(ui, accent, "Final Fantasy X", "Party", |ui| {
+    hero(ui, accent, "Final Fantasy X", "", |ui| {
         cx.tile(ui, "Gil", "/Party/Gil", accent);
     });
     const COLS: [&str; 12] = ["HP", "Max HP", "MP", "Max MP", "Strength", "Defense", "Magic", "Magic defense", "Agility", "Luck", "Evasion", "Accuracy"];

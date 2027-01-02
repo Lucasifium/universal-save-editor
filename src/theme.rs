@@ -14,6 +14,53 @@ pub const ERR: Color32 = Color32::from_rgb(240, 110, 110);
 /// The save's own key, shown small beside a friendlier name (as text: through `fg`).
 pub const RAW_KEY: Color32 = Color32::from_rgb(120, 150, 185);
 
+/// The colours of game screens, by the name a screen's `color` gives. Even in lightness, and with
+/// no brown or olive, which turn muddy on the navy of the dark theme.
+pub const GAME_COLORS: [(&str, Color32); 12] = [
+    ("rose", Color32::from_rgb(227, 122, 137)),
+    ("coral", Color32::from_rgb(231, 134, 110)),
+    ("copper", Color32::from_rgb(222, 149, 91)),
+    ("brass", Color32::from_rgb(222, 185, 92)),
+    ("leaf", Color32::from_rgb(132, 193, 110)),
+    ("jade", Color32::from_rgb(91, 190, 145)),
+    ("teal", Color32::from_rgb(83, 191, 182)),
+    ("sky", Color32::from_rgb(93, 188, 219)),
+    ("blue", Color32::from_rgb(105, 161, 232)),
+    ("indigo", Color32::from_rgb(140, 145, 234)),
+    ("violet", Color32::from_rgb(177, 136, 223)),
+    ("orchid", Color32::from_rgb(215, 128, 187)),
+];
+
+/// The colour called `color`. A game that names none always gets the same one, picked by its `name`.
+pub fn game_color(color: &str, name: &str) -> Color32 {
+    let picked = GAME_COLORS.iter().find(|(n, _)| *n == color).unwrap_or_else(|| {
+        // FNV-1a: short, and the same on every system and in every version.
+        let hash = name.bytes().fold(0xcbf2_9ce4_8422_2325_u64, |h, b| (h ^ u64::from(b)).wrapping_mul(0x0100_0000_01b3));
+        &GAME_COLORS[(hash % GAME_COLORS.len() as u64) as usize]
+    });
+    picked.1
+}
+
+/// The name of the game colour nearest in hue to `c` ("" for a grey, which has none).
+pub fn nearest_game_color(c: Color32) -> &'static str {
+    let Some(hue) = hue(c) else { return "" };
+    let off = |g: Color32| {
+        let d = (self::hue(g).unwrap_or(0.0) - hue).abs();
+        d.min(360.0 - d)
+    };
+    GAME_COLORS.iter().min_by(|a, b| off(a.1).total_cmp(&off(b.1))).map_or("", |(n, _)| n)
+}
+
+/// The hue of `c` in degrees, in Oklab: there, unlike in HSV, equal steps look equally far apart.
+fn hue(c: Color32) -> Option<f32> {
+    let [r, g, b, _] = egui::Rgba::from(c).to_array();
+    let l = (0.412_221_5 * r + 0.536_332_5 * g + 0.051_445_99 * b).cbrt();
+    let m = (0.211_903_5 * r + 0.680_699_5 * g + 0.107_396_96 * b).cbrt();
+    let s = (0.088_302_46 * r + 0.281_718_84 * g + 0.629_978_7 * b).cbrt();
+    let (x, y) = (1.977_998_5 * l - 2.428_592_2 * m + 0.450_593_7 * s, 0.025_904_04 * l + 0.782_771_77 * m - 0.808_675_77 * s);
+    (x.hypot(y) >= 0.03).then(|| y.atan2(x).to_degrees().rem_euclid(360.0))
+}
+
 /// The type scale: every font size in the program is one of these four steps.
 /// Screen titles (the header card's game name, the start page), panel and dialog titles (and
 /// big figures on tiles), body text (labels, buttons, values), and captions (tile captions,
@@ -643,7 +690,7 @@ pub fn fg(ui: &egui::Ui, c: Color32) -> Color32 {
 /// Draws a ring around the control that has keyboard focus while the keyboard is being used to
 /// move between controls (Tab; a click hides it again). egui's own focus look is a thin edge that
 /// frameless buttons, switches and section rows don't have. Call it once a frame, last.
-pub fn focus_ring(ctx: &egui::Context) {
+pub fn focus_ring(ctx: &egui::Context, pad: bool) {
     let key = egui::Id::new("keyboard_focus_ring");
     let tabbed = ctx.input(|i| i.events.iter().any(|e| matches!(e, egui::Event::Key { key: egui::Key::Tab, pressed: true, .. })));
     let clicked = ctx.input(|i| i.pointer.any_pressed());
@@ -655,7 +702,7 @@ pub fn focus_ring(ctx: &egui::Context) {
         on = false;
     }
     ctx.data_mut(|d| d.insert_temp(key, on));
-    if !on {
+    if !on && !pad {
         return;
     }
     let Some(id) = ctx.memory(|m| m.focused()) else { return };
@@ -665,7 +712,15 @@ pub fn focus_ring(ctx: &egui::Context) {
         return;
     }
     let color = focus_color(Look::of(&ctx.style().visuals));
-    ctx.layer_painter(r.layer_id).rect_stroke(r.interact_rect.expand(2.0), Rounding::ZERO, Stroke::new(2.0_f32, color));
+    let painter = ctx.layer_painter(r.layer_id);
+    if pad {
+        // Seen from further away: thicker, with a line of the background on both sides.
+        let halo = ctx.style().visuals.extreme_bg_color;
+        painter.rect_stroke(r.interact_rect.expand(3.0), Rounding::ZERO, Stroke::new(7.0_f32, halo));
+        painter.rect_stroke(r.interact_rect.expand(3.0), Rounding::ZERO, Stroke::new(4.0_f32, color));
+    } else {
+        painter.rect_stroke(r.interact_rect.expand(2.0), Rounding::ZERO, Stroke::new(2.0_f32, color));
+    }
 }
 
 /// A "window" container for grouping related controls: a panel with a double-line edge.
@@ -866,6 +921,13 @@ mod tests {
                 }
                 check(&format!("{t} {what}"), fg, &bgs, text, &mut fails);
             }
+            // Game colours, as the title of the header card and figures on cards.
+            for (n, c) in GAME_COLORS {
+                check(&format!("{t} {n} title"), readable(c, look), &surfaces, text, &mut fails);
+            }
+        }
+        for (n, c) in GAME_COLORS {
+            check("chip text", text_on(c), &[(n, c)], 4.5, &mut fails);
         }
         // Filled buttons look the same in every theme.
         check("main button text", ON_ACCENT, &[("main button", ACCENT)], 7.0, &mut fails);
@@ -875,6 +937,21 @@ mod tests {
             }
         }
         assert!(fails.is_empty(), "contrast below the minimum:\n{}", fails.join("\n"));
+    }
+
+    #[test]
+    fn game_colours_are_found_by_name_and_by_hue() {
+        for (n, c) in GAME_COLORS {
+            assert_eq!(nearest_game_color(c), n);
+            assert_eq!(game_color(n, "Any game"), c);
+        }
+        // Olive, brown, red and a grey.
+        assert_eq!(nearest_game_color(Color32::from_rgb(110, 120, 80)), "leaf");
+        assert_eq!(nearest_game_color(Color32::from_rgb(150, 110, 60)), "copper");
+        assert_eq!(nearest_game_color(Color32::from_rgb(170, 60, 50)), "coral");
+        assert_eq!(nearest_game_color(Color32::from_rgb(120, 120, 120)), "");
+        // A game without one keeps its colour from version to version.
+        assert_eq!(game_color("", "Any game"), game_color("jade", ""));
     }
 
     /// Colours that already pass are left as they were.

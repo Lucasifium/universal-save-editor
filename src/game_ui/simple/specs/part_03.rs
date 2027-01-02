@@ -5,10 +5,12 @@ use crate::i18n::tx;
 pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
     name: "Ghost of Tsushima",
     tab: "Jin Sakai",
-    accent: (190, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::ghost_tsushima::KIND),
     markers: &["/Resources/Bamboo"],
-    subtitle: "Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend.",
+    subtitle: tx("Supplies, flowers, Ghost Flowers, crafting materials and technique points to spend."),
+    place: tx("Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav."),
+    note: "",
     tiles: &[("Supplies", "/Resources/Supplies"), ("Technique points to spend", "/Progress/Technique points to spend")],
     sections: &[Section {
         title: "Progress",
@@ -38,10 +40,12 @@ pub(super) const GHOST_OF_TSUSHIMA: Spec = Spec {
 pub(super) const DISHONORED2: Spec = Spec {
     name: "Dishonored 2",
     tab: "Bonecharms",
-    accent: (150, 110, 70),
+    color: "copper",
     kind: Some(crate::fmt::dishonored2::KIND),
     markers: &["/Crafting/Raw Whalebone"],
-    subtitle: "savegame\\SLOT<n>\\checkpoint.dat: Raw Whalebone, runes and ammo. Each ammo count goes up to what the save says the player can carry. The save is unpacked and packed again, with its check value, on save.",
+    subtitle: tx("Raw Whalebone, runes and ammo."),
+    place: tx("savegame\\SLOT<n>\\checkpoint.dat."),
+    note: tx("Each ammo count goes up to what the save says the player can carry."),
     tiles: &[("Raw Whalebone", "/Crafting/Raw Whalebone"), ("Runes", "/Inventory/Runes")],
     sections: &[Section {
         title: "Saved game",
@@ -63,10 +67,12 @@ pub(super) const DISHONORED2: Spec = Spec {
 pub(super) const DEATHLOOP: Spec = Spec {
     name: "Deathloop",
     tab: "Colt",
-    accent: (232, 120, 40),
+    color: "copper",
     kind: None,
     markers: &["/save/commonState/TimeEssence/m_currency", "/save/commonState/Progression/m_day"],
-    subtitle: "save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Turn Steam Cloud off for this game first, or the old save may come back. Weapons, trinkets and slabs are stored as numbers and are not listed.",
+    subtitle: tx("Residuum, stress level, day, location, and story progress."),
+    place: tx("save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01."),
+    note: tx("Turn Steam Cloud off for this game first, or the old save may come back."),
     tiles: &[
         ("Residuum", "/save/commonState/TimeEssence/m_currency"),
         ("Day of the loop", "/save/commonState/Progression/m_day"),
@@ -105,10 +111,12 @@ pub(super) const DEATHLOOP: Spec = Spec {
 pub(super) const DISHONORED1: Spec = Spec {
     name: "Dishonored",
     tab: "Corvo",
-    accent: (150, 130, 90),
+    color: "brass",
     kind: Some(crate::fmt::dishonored1::KIND),
     markers: &[],
-    subtitle: "Coins only for now: runes, rewire tools, elixirs and remedies aren't located yet. Back up the save first.",
+    subtitle: tx("Coins."),
+    place: "",
+    note: tx("Coins only for now: runes, rewire tools, elixirs and remedies aren't located yet."),
     tiles: &[("Coins", "/Corvo/Coins")],
     sections: &[Section { title: "Purse", rows: &[("Coins", "/Corvo/Coins")] }],
     lists: &[],
@@ -120,10 +128,12 @@ pub(super) const DISHONORED1: Spec = Spec {
 pub(super) const RDR1: Spec = Spec {
     name: "Red Dead Redemption",
     tab: "John",
-    accent: (178, 34, 34),
+    color: "coral",
     kind: Some(crate::fmt::rdr::KIND_1),
     markers: &["/John"],
-    subtitle: "RDR2SAVE<n>.SAV (and REDDEAD2HCOR<n>.SAV, RDR2ZOMBIESAVE<n>.SAV) in Documents\\Rockstar Games\\Red Dead Redemption\\Profiles\\<id>. The save is decrypted and encrypted again with its CRC-32 when you save. Money, honor, fame, the Dead Eye meter and consumables can be changed; weapons, horses and kit are listed as owned. PS4 and Switch saves of the same release use the same format.",
+    subtitle: tx("Money, honor, fame, Dead Eye, and consumables."),
+    place: tx("RDR2SAVE<n>.SAV (and REDDEAD2HCOR<n>.SAV, RDR2ZOMBIESAVE<n>.SAV) in Documents\\Rockstar Games\\Red Dead Redemption\\Profiles\\<id>."),
+    note: "",
     tiles: &[("Money ($)", "/John/Money ($)"), ("Honor", "/John/Honor"), ("Fame", "/John/Fame")],
     sections: &[
         Section { title: "John", rows: &[("Money ($)", "/John/Money ($)"), ("Honor", "/John/Honor"), ("Fame", "/John/Fame"), ("Dead Eye meter", "/John/Dead Eye meter")] },
@@ -141,10 +151,12 @@ pub(super) const RDR1: Spec = Spec {
 pub(super) const RDR2: Spec = Spec {
     name: "Red Dead Redemption 2",
     tab: "Arthur",
-    accent: (160, 30, 30),
+    color: "coral",
     kind: Some(crate::fmt::rdr::KIND_2),
     markers: &["/Arthur"],
-    subtitle: "SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.",
+    subtitle: tx("Money, honor, health, stamina, Dead Eye, camp funds, satchel items, horses, weapon condition, and statistics."),
+    place: tx("SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC)."),
+    note: tx("Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back."),
     tiles: &[("Cash ($)", "/Arthur/Cash ($)"), ("Honor", "/Arthur/Honor"), ("Camp funds ($)", "/Camp/Camp funds ($)"), ("Gold bars", "/Provisions/Gold Bar")],
     sections: &[
         Section {
@@ -219,10 +231,12 @@ pub(super) const RDR2: Spec = Spec {
 pub(super) const AC_BROTHERHOOD: Spec = Spec {
     name: "Assassin's Creed Brotherhood",
     tab: "Ezio",
-    accent: (180, 40, 40),
+    color: "coral",
     kind: Some(crate::fmt::anvil::KIND_BROTHERHOOD),
     markers: &["/Money/Money"],
-    subtitle: "ACBROTHERHOODSAVEGAME0.SAV in Saved Games\\Assassin's Creed Brotherhood\\SAVES (or the Ubisoft Connect savegames folder). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
+    subtitle: tx("Ezio's florins, smoke bombs, throwing knives, poison and bullets."),
+    place: tx("ACBROTHERHOODSAVEGAME0.SAV in Saved Games\\Assassin's Creed Brotherhood\\SAVES (or the Ubisoft Connect savegames folder)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Florins", "/Money/Money")],
     sections: &[Section { title: "Money", rows: &[("Florins", "/Money/Money")] }],
     lists: &[
@@ -235,10 +249,12 @@ pub(super) const AC_BROTHERHOOD: Spec = Spec {
 pub(super) const AC_REVELATIONS: Spec = Spec {
     name: "Assassin's Creed Revelations",
     tab: "Ezio",
-    accent: (170, 60, 40),
+    color: "coral",
     kind: Some(crate::fmt::anvil::KIND_REVELATIONS),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 40). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
+    subtitle: tx("Ezio's akçe, smoke bombs, throwing knives, poison and bullets."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 40)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Akçe", "/Money/Money")],
     sections: &[Section { title: "Money", rows: &[("Akçe", "/Money/Money")] }],
     lists: &[
@@ -251,10 +267,12 @@ pub(super) const AC_REVELATIONS: Spec = Spec {
 pub(super) const AC3R: Spec = Spec {
     name: "Assassin's Creed III Remastered",
     tab: "Connor",
-    accent: (60, 110, 160),
+    color: "blue",
     kind: Some(crate::fmt::anvil::KIND_AC3R),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5183). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
+    subtitle: tx("Money, smoke bombs, poison, rope darts, arrows, bullets and snares."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 5183)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Money", "/Money/Money")],
     sections: &[Section { title: "Money", rows: &[("Money", "/Money/Money")] }],
     lists: &[
@@ -267,10 +285,12 @@ pub(super) const AC3R: Spec = Spec {
 pub(super) const AC_LIBERATION: Spec = Spec {
     name: "Assassin's Creed Liberation HD",
     tab: "Aveline",
-    accent: (150, 80, 140),
+    color: "orchid",
     kind: Some(crate::fmt::anvil::KIND_LIBERATION),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (games 625 and 632). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
+    subtitle: tx("Aveline's money, smoke bombs, throwing knives, rope darts and bullets."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (games 625 and 632)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Money", "/Money/Money")],
     sections: &[Section { title: "Money", rows: &[("Money", "/Money/Money")] }],
     lists: &[
@@ -283,10 +303,12 @@ pub(super) const AC_LIBERATION: Spec = Spec {
 pub(super) const AC_BLACK_FLAG: Spec = Spec {
     name: "Assassin's Creed IV Black Flag",
     tab: "Edward",
-    accent: (40, 90, 150),
+    color: "blue",
     kind: Some(crate::fmt::anvil::KIND_BLACK_FLAG),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 273 or 437). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
+    subtitle: tx("Money, wood, metal, cloth, rum, sugar, and ammo."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 273 or 437)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Reales", "/Money/Money")],
     sections: &[Section { title: "Money", rows: &[("Reales", "/Money/Money")] }],
     lists: &[
@@ -305,10 +327,12 @@ pub(super) const AC_BLACK_FLAG: Spec = Spec {
 pub(super) const AC_ROGUE: Spec = Spec {
     name: "Assassin's Creed Rogue",
     tab: "Shay",
-    accent: (60, 120, 90),
+    color: "jade",
     kind: Some(crate::fmt::anvil::KIND_ROGUE),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 895 or 934). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
+    subtitle: tx("Money, wood, metal, cloth, stone, tobacco, and ammo."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 895 or 934)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Reales", "/Money/Money")],
     sections: &[Section { title: "Money", rows: &[("Reales", "/Money/Money")] }],
     lists: &[
@@ -327,10 +351,12 @@ pub(super) const AC_ROGUE: Spec = Spec {
 pub(super) const AC_UNITY: Spec = Spec {
     name: "Assassin's Creed Unity",
     tab: "Arno",
-    accent: (70, 80, 160),
+    color: "indigo",
     kind: Some(crate::fmt::anvil::KIND_UNITY),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 720 or 857). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
+    subtitle: tx("Francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 720 or 857)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Francs", "/Money/Money"), ("Creed Points", "/Money/Creed Points")],
     sections: &[Section { title: "Money", rows: &[("Francs", "/Money/Money"), ("Creed Points", "/Money/Creed Points")] }],
     lists: &[
@@ -343,10 +369,12 @@ pub(super) const AC_UNITY: Spec = Spec {
 pub(super) const AC_SYNDICATE: Spec = Spec {
     name: "Assassin's Creed Syndicate",
     tab: "Frye twins",
-    accent: (140, 40, 60),
+    color: "rose",
     kind: Some(crate::fmt::anvil::KIND_SYNDICATE),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
+    subtitle: tx("Pounds, crafting materials (leather, metal, chemicals, silk), smoke bombs, darts, medicine, bullets and voltaic bombs."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Pounds", "/Money/Money")],
     sections: &[Section { title: "Money", rows: &[("Pounds", "/Money/Money")] }],
     lists: &[
@@ -359,10 +387,12 @@ pub(super) const AC_SYNDICATE: Spec = Spec {
 pub(super) const AC_ORIGINS: Spec = Spec {
     name: "Assassin's Creed Origins",
     tab: "Bayek",
-    accent: (200, 150, 60),
+    color: "brass",
     kind: Some(crate::fmt::anvil::KIND_ORIGINS),
     markers: &["/Money/Drachmae"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 3539 or 4923). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is. Other crafting materials are stored by item number and aren't named yet.",
+    subtitle: tx("Drachmae, XP, ability points and hard leather."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 3539 or 4923)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Drachmae", "/Money/Drachmae"), ("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")],
     sections: &[Section { title: "Money", rows: &[("Drachmae", "/Money/Drachmae")] }, Section { title: "Progress", rows: &[("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")] }],
     lists: &[
@@ -375,10 +405,12 @@ pub(super) const AC_ORIGINS: Spec = Spec {
 pub(super) const AC_ODYSSEY: Spec = Spec {
     name: "Assassin's Creed Odyssey",
     tab: "Misthios",
-    accent: (60, 140, 170),
+    color: "sky",
     kind: Some(crate::fmt::anvil::KIND_ODYSSEY),
     markers: &["/Money/Drachmae"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5059 or 5092). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Turn cloud saves off in Ubisoft Connect first, or the old save may come back.",
+    subtitle: tx("Money, experience, ability points, and materials."),
+    place: tx("<number>.save in the Ubisoft Connect savegames folder (game 5059 or 5092)."),
+    note: tx("Turn cloud saves off in Ubisoft Connect first, or the old save may come back."),
     tiles: &[("Drachmae", "/Money/Drachmae"), ("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")],
     sections: &[Section { title: "Money", rows: &[("Drachmae", "/Money/Drachmae")] }, Section { title: "Progress", rows: &[("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")] }],
     lists: &[
@@ -394,10 +426,12 @@ pub(super) const AC_ODYSSEY: Spec = Spec {
 pub(super) const WORLDBOX: Spec = Spec {
     name: "WorldBox - God Simulator",
     tab: "World",
-    accent: (92, 168, 96),
+    color: "leaf",
     kind: None,
     markers: &["/mapStats/id_unit", "/actors_data"],
-    subtitle: "A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN (zlib-compressed JSON, unpacked and packed again). Every unit's level, experience, health, hunger, ruler stats and traits, the world laws and ages, and what every village has stored.",
+    subtitle: tx("Unit levels, experience, health, hunger, stats, traits, world laws, and village storage."),
+    place: tx("A map.wbox from AppData\\LocalLow\\mkarpenko\\WorldBox\\saves\\saveN."),
+    note: "",
     // mapStats/population is the number of entries in actors_data, counted when the game saves, so it isn't offered.
     tiles: &[("Deaths", "/mapStats/deaths")],
     sections: &[],
@@ -424,10 +458,12 @@ use crate::fmt::holocure_names as hc;
 pub(super) const HOLOCURE: Spec = Spec {
     name: "HoloCure - Save the Fans!",
     tab: "Fans",
-    accent: (110, 190, 235),
+    color: "sky",
     kind: None,
     markers: &["/holoCoins", "/unlockedWeapons", "/ATK"],
-    subtitle: "Open a save_n.dat from %LOCALAPPDATA%\\HoloCure.",
+    subtitle: tx("HoloCoins, upgrades, character ranks, stages, weapons, items, and outfits."),
+    place: tx("Open a save_n.dat from %LOCALAPPDATA%\\HoloCure."),
+    note: "",
     tiles: &[("HoloCoins", "/holoCoins")],
     sections: &[Section {
         title: "Upgrades (levels)",
@@ -455,10 +491,12 @@ pub(super) const HOLOCURE: Spec = Spec {
 pub(super) const POTION_CRAFT: Spec = Spec {
     name: "Potion Craft: Alchemist Simulator",
     tab: "Alchemist",
-    accent: (150, 110, 200),
+    color: "violet",
     kind: None,
     markers: &["/1/gold", "/1/playerInventory"],
-    subtitle: "A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state).",
+    subtitle: tx("Gold, popularity, reputation, experience and the whole inventory (ingredients, crafted potions)."),
+    place: tx("A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam."),
+    note: "",
     tiles: &[("Gold", "/1/gold"), ("Popularity", "/1/popularity"), ("Reputation", "/1/karma"), ("Level", "/1/experience/currentLvl")],
     sections: &[Section {
         title: "Alchemist",
@@ -479,10 +517,12 @@ pub(super) const POTION_CRAFT: Spec = Spec {
 pub(super) const WWZ: Spec = Spec {
     name: "World War Z (and Aftermath)",
     tab: "Survivor",
-    accent: (200, 80, 60),
+    color: "coral",
     kind: None,
     markers: &["/UserProgression/Shared/sharedProgressionJson/currency"],
-    subtitle: "user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots. Currency, classes, weapons, outfits and rewards. Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it.",
+    subtitle: tx("Currency, classes, weapons, outfits and rewards."),
+    place: tx("user_progression.dat from %LOCALAPPDATA%\\Saber\\WWZ\\client\\storage\\slots."),
+    note: tx("Keep the file's name, since the game reads it with that. In later versions the weapons are in user_firearms.dat beside it."),
     tiles: &[
         ("Currency", "/UserProgression/Shared/sharedProgressionJson/currency"),
         ("Coins", "/UserProgression/Shared/sharedProgressionJson/coins"),
@@ -498,10 +538,12 @@ pub(super) const WWZ: Spec = Spec {
 pub(super) const ROBOQUEST: Spec = Spec {
     name: "Roboquest",
     tab: "Robot",
-    accent: (240, 170, 40),
+    color: "brass",
     kind: Some("Unreal Engine save (BP_SaveGame_Profile_C)"),
     markers: &["/WrenchAmount", "/PlayerClass"],
-    subtitle: "RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, difficulty, class and statistics.",
+    subtitle: tx("Wrenches, difficulty, class and statistics."),
+    place: tx("RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames."),
+    note: "",
     tiles: &[("Wrenches", "/WrenchAmount"), ("Wrenches spent", "/ConsumedWrenches"), ("Player level", "/Saved_PlayerData/PlayerLevel")],
     sections: &[
         Section {
@@ -525,10 +567,12 @@ pub(super) const ROBOQUEST: Spec = Spec {
 pub(super) const CMS18: Spec = Spec {
     name: "Car Mechanic Simulator 2018",
     tab: "Mechanic",
-    accent: (230, 120, 40),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (GlobalDataWrapper)"),
     markers: &["/playerMoney", "/PlayerLevel"],
-    subtitle: "GlobalData.dat from a profile folder (profile0 …) of the game's Saves folder. Money, level and experience.",
+    subtitle: tx("Money, level and experience."),
+    place: tx("GlobalData.dat from a profile folder (profile0 …) of the game's Saves folder."),
+    note: "",
     tiles: &[("Money", "/playerMoney"), ("Level", "/PlayerLevel"), ("Experience", "/playerExp")],
     sections: &[Section { title: "Profile", rows: &[("Money", "/playerMoney"), ("Level", "/PlayerLevel"), ("Experience", "/playerExp"), ("Missions finished", "/MissionsFinished"), ("Sheds available", "/ShedsAvailable")] }],
     lists: &[],
@@ -540,10 +584,12 @@ pub(super) const CMS18: Spec = Spec {
 pub(super) const LONGDRIVE: Spec = Spec {
     name: "The Long Drive",
     tab: "Driver",
-    accent: (230, 170, 60),
+    color: "brass",
     kind: Some(".NET BinaryFormatter (savedata)"),
     markers: &["/player/hp", "/player/food", "/time"],
-    subtitle: "TLDsaveData.tlds from a save folder of the game. The driver's vitals, the world time, and the distance driven and the world seed. TLDsaveProp.tldsp (the same folder) holds those two again: change them in both files.",
+    subtitle: tx("The driver's vitals, the world time, and the distance driven and the world seed."),
+    place: tx("TLDsaveData.tlds from a save folder of the game."),
+    note: tx("TLDsaveProp.tldsp (the same folder) holds those two again: change them in both files."),
     tiles: &[("Health", "/player/hp"), ("Food", "/player/food"), ("Water", "/player/water"), ("Sleep", "/player/sleep")],
     sections: &[Section { title: "Driver", rows: &[("Health", "/player/hp"), ("Food", "/player/food"), ("Water", "/player/water"), ("Sleep", "/player/sleep"), ("World time", "/time"), ("Distance driven", "/properties/driven"), ("World seed", "/properties/seed")] }],
     lists: &[],
@@ -555,10 +601,12 @@ pub(super) const LONGDRIVE: Spec = Spec {
 pub(super) const LONGDRIVE_PROP: Spec = Spec {
     name: "The Long Drive",
     tab: "Trip",
-    accent: (230, 170, 60),
+    color: "brass",
     kind: Some(".NET BinaryFormatter (saveproperties)"),
     markers: &["/driven", "/seed"],
-    subtitle: "TLDsaveProp.tldsp from a save folder of the game: the distance driven and the world seed. TLDsaveData.tlds (the same folder) holds both again: change them in both files.",
+    subtitle: tx("Distance and seed."),
+    place: tx("TLDsaveProp.tldsp from a save folder of the game."),
+    note: tx("TLDsaveData.tlds (the same folder) holds both again: change them in both files."),
     tiles: &[("Driven", "/driven"), ("Seed", "/seed")],
     sections: &[Section { title: "Trip", rows: &[("Distance driven", "/driven"), ("World seed", "/seed")] }],
     lists: &[],
@@ -570,10 +618,12 @@ pub(super) const LONGDRIVE_PROP: Spec = Spec {
 pub(super) const XC1: Spec = Spec {
     name: "Xenoblade Chronicles: Definitive Edition",
     tab: "Party",
-    accent: (90, 160, 230),
+    color: "blue",
     kind: Some(crate::fmt::xc1::KIND),
     markers: &["/Party/Money"],
-    subtitle: "A Switch save of the main story from an emulator or a dump (bfsgame00.sav).",
+    subtitle: tx("Money, Noponstones, character levels, Affinity Coins, arts, skills, affinity, materials, weapons, and armor."),
+    place: tx("A Switch save of the main story from an emulator or a dump (bfsgame00.sav)."),
+    note: "",
     tiles: &[("Money", "/Party/Money"), ("Noponstones", "/Party/Noponstones")],
     sections: &[],
     lists: &[
@@ -609,10 +659,12 @@ const fn xc2_items(title: &'static str, path: &'static str, max: Option<Max>) ->
 pub(super) const XC2: Spec = Spec {
     name: "Xenoblade Chronicles 2",
     tab: "Party",
-    accent: (70, 190, 130),
+    color: "jade",
     kind: Some(crate::fmt::xc2::KIND),
     markers: &["/Party/Gold"],
-    subtitle: "A Switch save from an emulator or a dump (bf2savefile.sav).",
+    subtitle: tx("Gold, bonus experience, SP, ideas, weapon points, and items."),
+    place: tx("A Switch save from an emulator or a dump (bf2savefile.sav)."),
+    note: "",
     tiles: &[("Gold", "/Party/Gold"), ("Ether crystals", "/Party/Ether crystals"), ("Play time", "/Party/Play time")],
     sections: &[],
     lists: &[
@@ -661,10 +713,12 @@ pub(super) const XC2: Spec = Spec {
 pub(super) const DQ11: Spec = Spec {
     name: "Dragon Quest XI S",
     tab: "Party",
-    accent: (90, 150, 235),
+    color: "blue",
     kind: Some(crate::fmt::dq11::KIND),
     markers: &["/Characters"],
-    subtitle: "A PC save (data000.sav and the other slots).",
+    subtitle: tx("Gold, mini medals, casino tokens, items, equipment, character levels, experience, and stats."),
+    place: tx("A PC save (data000.sav and the other slots)."),
+    note: "",
     tiles: &[
         ("Gold", "/Party/Gold"),
         ("Mini medals", "/Party/Mini medals"),
@@ -718,10 +772,12 @@ pub(super) const DQ11: Spec = Spec {
 pub(super) const XC3: Spec = Spec {
     name: "Xenoblade Chronicles 3",
     tab: "Party",
-    accent: (64, 160, 220),
+    color: "blue",
     kind: Some(crate::fmt::xc3::KIND),
     markers: &["/Party/Gold"],
-    subtitle: "A Switch save from an emulator or a dump (bf3game*.sav).",
+    subtitle: tx("Gold, Nopon Coins, ether cylinders, character levels, experience, class ranks, gem levels, and accessories."),
+    place: tx("A Switch save from an emulator or a dump (bf3game*.sav)."),
+    note: "",
     tiles: &[
         ("Gold", "/Party/Gold"),
         ("Nopon Coins (Silver)", "/Party/Nopon Coins (Silver)"),
@@ -761,10 +817,12 @@ pub(super) const XC3: Spec = Spec {
 pub(super) const MLDT: Spec = Spec {
     name: "Mario & Luigi: Dream Team",
     tab: "Brothers",
-    accent: (220, 50, 50),
+    color: "coral",
     kind: Some(crate::fmt::mldt::KIND),
     markers: &["/Coins"],
-    subtitle: "A decrypted 3DS save (ML4_001.sav). Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans.",
+    subtitle: tx("Coins, both brothers' level, experience and stats, and the counts of recovery items, battle items and beans."),
+    place: tx("A decrypted 3DS save (ML4_001.sav)."),
+    note: "",
     tiles: &[("Coins", "/Coins")],
     sections: &[
         Section {
@@ -850,10 +908,12 @@ pub(super) const MLDT: Spec = Spec {
 pub(super) const SMASH: Spec = Spec {
     name: "Super Smash Bros. Ultimate",
     tab: "Smash",
-    accent: (230, 60, 60),
+    color: "coral",
     kind: Some(crate::fmt::nintendo::SMASH_KIND),
     markers: &["/Main/Gold"],
-    subtitle: "A decrypted Switch system_data.bin. Fighters, gold, tickets, hammers, snacks, SP and spirit board items.",
+    subtitle: tx("Fighters, gold, tickets, hammers, snacks, SP and spirit board items."),
+    place: tx("A decrypted Switch system_data.bin."),
+    note: "",
     tiles: &[("Gold", "/Main/Gold"), ("SP", "/Spirits/SP")],
     sections: &[
         Section {
@@ -896,10 +956,12 @@ pub(super) const SMASH: Spec = Spec {
 pub(super) const MK7: Spec = Spec {
     name: "Mario Kart 7",
     tab: "Kart",
-    accent: (230, 120, 30),
+    color: "copper",
     kind: Some(crate::fmt::nintendo::MK7_KIND),
     markers: &["/Player/Coins"],
-    subtitle: "A decrypted 3DS system file, such as system0.dat. Coins, StreetPass count, online wins and losses, and VR points.",
+    subtitle: tx("Coins, StreetPass count, online wins and losses, and VR points."),
+    place: tx("A decrypted 3DS system file, such as system0.dat."),
+    note: "",
     tiles: &[("Coins", "/Player/Coins"), ("VR points", "/Player/VR points")],
     sections: &[
         Section {
@@ -921,10 +983,12 @@ pub(super) const MK7: Spec = Spec {
 pub(super) const SKC: Spec = Spec {
     name: "Super Kirby Clash",
     tab: "Clash",
-    accent: (240, 110, 170),
+    color: "orchid",
     kind: Some(crate::fmt::nintendo::SKC_KIND),
     markers: &["/Resources/Apple gems"],
-    subtitle: "A decrypted 3DS savedata.dat. Apple gems and the four kinds of shards.",
+    subtitle: tx("Apple gems and the four kinds of shards."),
+    place: tx("A decrypted 3DS savedata.dat."),
+    note: "",
     tiles: &[("Apple gems", "/Resources/Apple gems")],
     sections: &[
         Section {
@@ -948,10 +1012,12 @@ pub(super) const SKC: Spec = Spec {
 pub(super) const DAGGERFALL_UNITY: Spec = Spec {
     name: "The Elder Scrolls II: Daggerfall (Daggerfall Unity)",
     tab: "Character",
-    accent: (170, 60, 50),
+    color: "coral",
     kind: None,
     markers: &["/playerData/playerEntity/goldPieces", "/playerData/playerEntity/stats/Luck", "/playerData/playerEntity/skills/Archery"],
-    subtitle: "SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>). Gold carried, level, health, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank. Attributes and skills run 0 to 100. Fatigue is kept times 64: full is Strength plus Endurance, times 64.",
+    subtitle: tx("Gold, level, health, attributes, skills, resistances, reputation, and bank balance."),
+    place: tx("SaveData.txt from a Daggerfall Unity save folder (LocalLow\\Daggerfall Workshop\\Daggerfall Unity\\Saves\\<name>-<n>)."),
+    note: tx("Fatigue is kept times 64: full is Strength plus Endurance, times 64."),
     tiles: &[("Gold carried", "/playerData/playerEntity/goldPieces"), ("Level", "/playerData/playerEntity/level")],
     sections: &[
         Section {
@@ -1057,10 +1123,12 @@ const DMC1_SLOTS: &[&str] = &["Slot 1", "Slot 2", "Slot 3", "Slot 4", "Slot 5", 
 pub(super) const DMC1: Spec = Spec {
     name: "Devil May Cry HD Collection (Devil May Cry 1)",
     tab: "Slots",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: Some(crate::fmt::dmc1::KIND),
     markers: &[],
-    subtitle: "dmc1.sav from Steam\\userdata\\<account>\\631510\\remote: the orbs, difficulty, mission, health, skills, ranks and statistics of each used slot.",
+    subtitle: tx("The orbs, difficulty, mission, health, skills, ranks and statistics of each used slot."),
+    place: tx("dmc1.sav from Steam\\userdata\\<account>\\631510\\remote."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[],
@@ -1153,10 +1221,12 @@ pub(super) const DMC1: Spec = Spec {
 pub(super) const MEWGENICS: Spec = Spec {
     name: "Mewgenics",
     tab: "House",
-    accent: (225, 150, 90),
+    color: "copper",
     kind: Some("SQLite database"),
     markers: &["/properties/=house_gold/data", "/cats"],
-    subtitle: "steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves (a SQLite database). The cats' own data is kept as it is.",
+    subtitle: tx("Gold, food, adventure coins, day, and completion."),
+    place: tx("steamcampaign01.sav from %APPDATA%\\Glaiel Games\\Mewgenics\\<Steam id>\\saves."),
+    note: "",
     tiles: &[("House gold", "/properties/=house_gold/data"), ("House food", "/properties/=house_food/data"), ("Day", "/properties/=current_day/data")],
     sections: &[Section {
         title: "House and adventure",
@@ -1176,10 +1246,12 @@ pub(super) const MEWGENICS: Spec = Spec {
 pub(super) const MORROWIND: Spec = Spec {
     name: "The Elder Scrolls III: Morrowind",
     tab: "Character",
-    accent: (170, 140, 90),
+    color: "brass",
     kind: Some(crate::fmt::morrowind::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells. Items and spells can be added. The game works full fatigue out from Strength, Willpower, Agility and Endurance added up, and full magicka from Intelligence, so raise those attributes to raise them.",
+    subtitle: tx("Level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, faction ranks, carried items and spells."),
+    place: tx("A Morrowind .ess save."),
+    note: tx("Items and spells can be added. The game works full fatigue out from Strength, Willpower, Agility and Endurance added up, and full magicka from Intelligence, so raise those attributes to raise them."),
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
         Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Progress to next level", "/Character/Progress to next level"), ("Gold", "/Character/Gold")] },
@@ -1247,10 +1319,12 @@ pub(super) const MORROWIND: Spec = Spec {
 pub(super) const OBLIVION: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion",
     tab: "Character",
-    accent: (120, 150, 80),
+    color: "leaf",
     kind: Some(crate::fmt::oblivion::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health, carried items and spells. Items and spells can be added.",
+    subtitle: tx("Level, gold, the eight attributes, all 21 skills, base health, carried items and spells."),
+    place: tx("An Oblivion .ess save."),
+    note: tx("Items and spells can be added."),
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
         Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold"), ("Base health", "/Character/Base health"), ("Health gained by levelling", "/Character/Health gained by levelling")] },
@@ -1301,10 +1375,12 @@ pub(super) const OBLIVION: Spec = Spec {
 pub(super) const STARFIELD: Spec = Spec {
     name: "Starfield",
     tab: "Character",
-    accent: (90, 130, 190),
+    color: "blue",
     kind: Some(crate::fmt::starfield::KIND),
     markers: &[],
-    subtitle: "A Starfield .sfs save: credits, digipicks and the carried resources, ammo, aid, food and other items. Resources, ammo, aid and food can be added.",
+    subtitle: tx("Credits, digipicks and the carried resources, ammo, aid, food and other items."),
+    place: tx("A Starfield .sfs save."),
+    note: tx("Resources, ammo, aid and food can be added."),
     tiles: &[("Credits", "/Character/Credits"), ("Digipicks", "/Character/Digipicks")],
     sections: &[Section {
         title: "Character",
@@ -1326,10 +1402,12 @@ pub(super) const STARFIELD: Spec = Spec {
 pub(super) const OBLIVION_REMASTERED: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion Remastered",
     tab: "Character",
-    accent: (150, 130, 70),
+    color: "brass",
     kind: Some(crate::fmt::oblivion::KIND_REMASTERED),
     markers: &["/Attributes/Strength"],
-    subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, the health gained by levelling and the carried items of the classic save inside it."),
+    subtitle: tx("Level, gold, attributes, skills, health, and items."),
+    place: tx("An Oblivion Remastered .sav save."),
+    note: "",
     tiles: OBLIVION.tiles,
     sections: OBLIVION.sections,
     lists: &[],
@@ -1341,10 +1419,12 @@ pub(super) const OBLIVION_REMASTERED: Spec = Spec {
 pub(super) const WOL: Spec = Spec {
     name: "West of Loathing",
     tab: "Cowpoke",
-    accent: (196, 150, 70),
+    color: "brass",
     kind: None,
     markers: &["/PLAYER/flags/meat", "/PLAYER/skills", "/WAA_ID"],
-    subtitle: tx("save-<name>-<number>.json. Meat is the money; muscle, mysticality, moxie and every skill and perk are in the skills list below (skills are levels, perks are 1 or 0). The game stores most numbers as text, so type digits only."),
+    subtitle: tx("Money, stats, skills, and perks."),
+    place: tx("save-<name>-<number>.json."),
+    note: tx("The game stores most numbers as text, so type digits only."),
     tiles: &[(tx("Meat"), "/PLAYER/flags/meat"), (tx("XP"), "/PLAYER/flags/xp")],
     sections: &[
         Section {
@@ -1375,10 +1455,12 @@ pub(super) const WOL: Spec = Spec {
 pub(super) const SOD_PROFILE: Spec = Spec {
     name: "Shape of Dreams",
     tab: "Traveler",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: None,
     markers: &["/root/stardust", "/root/spentStardust", "/root/completedReveries"],
-    subtitle: tx("r_profile<id>.json in the QuickSave folder: Stardust, reveries and preferences. Mastery and records are in the r_stats file."),
+    subtitle: tx("Stardust, reveries and preferences."),
+    place: tx("r_profile<id>.json in the QuickSave folder."),
+    note: tx("Mastery and records are in the r_stats file."),
     tiles: &[(tx("Stardust"), "/root/stardust"), (tx("Spent stardust"), "/root/spentStardust"), (tx("Reveries done"), "/root/completedReveries")],
     sections: &[
         Section {
@@ -1406,10 +1488,12 @@ pub(super) const SOD_PROFILE: Spec = Spec {
 pub(super) const SOD_STATS: Spec = Spec {
     name: "Shape of Dreams (statistics)",
     tab: "Mastery",
-    accent: (150, 120, 220),
+    color: "violet",
     kind: None,
     markers: &["/root/total/masteryLevel", "/root/heroes"],
-    subtitle: tx("r_stats<id>.json in the QuickSave folder: mastery and the record of every traveler."),
+    subtitle: tx("Mastery and the record of every traveler."),
+    place: tx("r_stats<id>.json in the QuickSave folder."),
+    note: "",
     tiles: &[(tx("Mastery level"), "/root/total/masteryLevel"), (tx("Mastery points"), "/root/total/currentMasteryPoints"), (tx("Wins"), "/root/total/wins")],
     sections: &[Section {
         title: tx("All travelers"),
@@ -1439,10 +1523,12 @@ pub(super) const SOD_STATS: Spec = Spec {
 pub(super) const TRAVELLERS_REST: Spec = Spec {
     name: "Travellers Rest",
     tab: "Tavern",
-    accent: (214, 150, 60),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (SaveData)"),
     markers: &["/money", "/ingredients", "/itemsInInventory"],
-    subtitle: tx("SaveFile-<day>-<month>-<year>-<time>.save. Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold). Items are shown by their game id."),
+    subtitle: tx("Money, name, tavern name, reputation, skill points, calendar, upgrades, and inventory."),
+    place: tx("SaveFile-<day>-<month>-<year>-<time>.save."),
+    note: tx("Money is counted in copper (100 copper = 1 silver, 100 silver = 1 gold)."),
     tiles: &[(tx("Money (copper)"), "/money")],
     sections: &[Section {
         title: tx("Tavern"),
@@ -1472,10 +1558,12 @@ pub(super) const TRAVELLERS_REST: Spec = Spec {
 pub(super) const YOUTUBERS_LIFE: Spec = Spec {
     name: "Youtubers Life",
     tab: "Youtuber",
-    accent: (230, 60, 60),
+    color: "coral",
     kind: Some("SQLite database"),
     markers: &["/savegame/0/money", "/youtuber/0/gaming_exp", "/channel/0/subscribers"],
-    subtitle: tx("<name>_<date>.yls in the Saves folder (a SQLite database, written back as one). You are the first youtuber row, and your channel is the one that youtuber owns; the other youtubers and channels are the game's rivals and friends. Each level is stored beside its EXP, and a higher level goes with more EXP, so change the two together."),
+    subtitle: tx("Save name, your channel, and youtubers."),
+    place: tx("<name>_<date>.yls in the Saves folder."),
+    note: tx("Each level is stored beside its EXP, and a higher level goes with more EXP, so change the two together."),
     tiles: &[(tx("Money"), "/savegame/0/money"), (tx("Subscribers"), "/channel/=?id_youtuber=1/subscribers"), (tx("Views"), "/channel/=?id_youtuber=1/views")],
     sections: &[
         Section {
@@ -1518,10 +1606,12 @@ pub(super) const YOUTUBERS_LIFE: Spec = Spec {
 pub(super) const LUCK_LANDLORD: Spec = Spec {
     name: "Luck be a Landlord",
     tab: "Run",
-    accent: (240, 190, 60),
+    color: "brass",
     kind: None,
     markers: &["/~1root~1Main~1Coins/coins", "/~1root~1Main~1Pop-up Sprite~1Pop-up/removal_tokens"],
-    subtitle: tx("LBAL.save (the run in progress). The save is one JSON object per line; each node of the run is shown under its path. Symbols and items are lists of names in the Tree."),
+    subtitle: tx("Coins, removal and reroll tokens, spins, the floor, the rent due and the run's progress."),
+    place: tx("LBAL.save (the run in progress)."),
+    note: "",
     tiles: &[
         (tx("Coins"), "/~1root~1Main~1Coins/coins"),
         (tx("Removal tokens"), "/~1root~1Main~1Pop-up Sprite~1Pop-up/removal_tokens"),
@@ -1556,10 +1646,12 @@ pub(super) const LUCK_LANDLORD: Spec = Spec {
 pub(super) const LUNA_NIGHTS: Spec = Spec {
     name: "Touhou Luna Nights",
     tab: "Sakuya",
-    accent: (110, 130, 230),
+    color: "indigo",
     kind: None,
     markers: &["/118", "/117", "/102", "/134"],
-    subtitle: tx("gameN.sav is a list of 1,000 values, one per line (stored as base64 text); the screen names the lines worked out by the Luna Nights save editor. Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not."),
+    subtitle: tx("Gold, level, experience, HP, MP, knife upgrades, gems, abilities, and keys."),
+    place: tx("gameN.sav."),
+    note: tx("Abilities and keys are owned when the value equals their line number (80 to 84, 90 to 94) and 0 when not."),
     tiles: &[(tx("Gold"), "/118"), (tx("Level"), "/117"), (tx("HP upgrades"), "/104")],
     sections: &[
         Section {
@@ -1596,10 +1688,12 @@ pub(super) const LUNA_NIGHTS: Spec = Spec {
 pub(super) const EVERSPACE1: Spec = Spec {
     name: "EVERSPACE",
     tab: "Pilot",
-    accent: (70, 170, 230),
+    color: "blue",
     kind: Some("Unreal Engine save (CurrentPlayerData)"),
     markers: &["/DNAFragments", "/NumRuns", "/Perks/0/Level"],
-    subtitle: tx("CurrentPlayerSave.sav: the pilot's permanent progress. DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files."),
+    subtitle: tx("The pilot's permanent progress."),
+    place: tx("CurrentPlayerSave.sav."),
+    note: tx("DNA fragments buy perks in the Lab; every perk shows its level and whether it is still locked. Credits, resources and the ship of a run are in the run's own save files."),
     tiles: &[(tx("DNA fragments"), "/DNAFragments"), (tx("Runs"), "/NumRuns"), (tx("Wins"), "/NumWins")],
     sections: &[
         Section {
@@ -1633,10 +1727,12 @@ pub(super) const EVERSPACE1: Spec = Spec {
 pub(super) const STREETS_OF_ROGUE: Spec = Spec {
     name: "Streets of Rogue",
     tab: "Unlocks",
-    accent: (230, 150, 40),
+    color: "copper",
     kind: Some(".NET BinaryFormatter (UnlockSaveData)"),
     markers: &["/nuggets", "/totalWins", "/unlocks/0/unlockName"],
-    subtitle: tx("GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData. Nuggets buy unlocks; every agent, item, trait and floor is listed with whether it is unlocked and what it costs."),
+    subtitle: tx("Nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost."),
+    place: tx("GameUnlocks.dat in Documents\\Streets of Rogue\\CloudData."),
+    note: "",
     tiles: &[(tx("Nuggets"), "/nuggets"), (tx("Wins"), "/totalWins"), (tx("Games played"), "/totalGamesPlayed")],
     sections: &[Section {
         title: tx("Progress"),
@@ -1662,10 +1758,12 @@ pub(super) const STREETS_OF_ROGUE: Spec = Spec {
 pub(super) const PIZZA_TOWER: Spec = Spec {
     name: "Pizza Tower",
     tab: "Tower",
-    accent: (214, 92, 54),
+    color: "coral",
     kind: Some("INI / config"),
     markers: &["/Game/percent", "/Highscore", "/Ranks"],
-    subtitle: "saveData.ini (the file is a GameMaker ini; values are written as text like 1.000000). Scores are points, ranks are the letters d, c, b, a, s and p, treasure is 1 when found and secrets found are 0 to 3.",
+    subtitle: tx("Enemies killed and play time, and every level's score, rank, treasure and secrets, bosses included; completion is shown."),
+    place: tx("saveData.ini."),
+    note: "",
     tiles: &[("Completion %", "/Game/percent"), ("Enemies killed", "/Game/enemies"), ("Minutes played", "/Game/minutes")],
     sections: &[
         Section {
@@ -1800,10 +1898,12 @@ pub(super) const PIZZA_TOWER: Spec = Spec {
 pub(super) const TEARDOWN: Spec = Spec {
     name: "Teardown",
     tab: "Crew",
-    accent: (235, 160, 40),
+    color: "copper",
     kind: Some("XML"),
     markers: &["/registry/savegame/cash/@value", "/registry/savegame/tool"],
-    subtitle: "savegame.xml from Documents\\Teardown. Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found. Upgrades beyond what the shop sells can look odd in the game.",
+    subtitle: tx("Cash, the tools you own with their ammunition and upgrades, mission scores, characters and the valuables you have found."),
+    place: tx("savegame.xml from Documents\\Teardown."),
+    note: tx("Upgrades beyond what the shop sells can look odd in the game."),
     tiles: &[("Cash", "/registry/savegame/cash/@value"), ("Hub score", "/registry/savegame/hub/score/@value")],
     sections: &[Section {
         title: "Cash and progress",
@@ -1882,10 +1982,12 @@ pub(super) const TEARDOWN: Spec = Spec {
 pub(super) const WOLCEN: Spec = Spec {
     name: "Wolcen: Lords of Mayhem",
     tab: "Character",
-    accent: (200, 40, 50),
+    color: "coral",
     kind: None,
     markers: &["/Stats/Gold", "/Stats/Level", "/CharacterId"],
-    subtitle: "A character file from Saved Games\\wolcen\\savegames\\characters (plain JSON). Gold, level, experience, the four attributes and the points to spend. Items, the skill bar and passive skills are in the Tree; the shared chest is its own file.",
+    subtitle: tx("Gold, level, experience, the four attributes and the points to spend."),
+    place: tx("A character file from Saved Games\\wolcen\\savegames\\characters."),
+    note: "",
     tiles: &[("Gold", "/Stats/Gold"), ("Level", "/Stats/Level"), ("Passive skill points", "/Stats/PassiveSkillPoints")],
     sections: &[
         Section {
@@ -1925,10 +2027,12 @@ pub(super) const WOLCEN: Spec = Spec {
 pub(super) const BLASPHEMOUS: Spec = Spec {
     name: "Blasphemous",
     tab: "Penitent One",
-    accent: (150, 20, 30),
+    color: "coral",
     kind: None,
     markers: &["/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER"],
-    subtitle: "Tears of Atonement, current health and fervour, the permanent bonus to each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.",
+    subtitle: tx("Tears of Atonement, current health and fervour, the permanent bonus to each stat and the flask count."),
+    place: "",
+    note: "",
     tiles: &[
         ("Tears of Atonement", "/commonElements/ID_STATS/currentValues/Purge"),
         ("Health", "/commonElements/ID_STATS/currentValues/Life"),
@@ -2192,10 +2296,12 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
 pub(super) const YS8: Spec = Spec {
     name: "Ys VIII: Lacrimosa of DANA",
     tab: "Party",
-    accent: (80, 170, 200),
+    color: "sky",
     kind: Some(crate::fmt::ys8::KIND),
     markers: &["/Party"],
-    subtitle: "A PC save (savedata.dat in one of the data folders).",
+    subtitle: tx("Level, experience, strength, defense, equipment, materials, medicine, and items."),
+    place: tx("A PC save (savedata.dat in one of the data folders)."),
+    note: "",
     tiles: &[],
     sections: &[],
     lists: &[
@@ -2243,10 +2349,12 @@ pub(super) const YS8: Spec = Spec {
 pub(super) const KHBBS: Spec = Spec {
     name: "Kingdom Hearts Birth by Sleep",
     tab: "Character",
-    accent: (90, 130, 200),
+    color: "blue",
     kind: Some(crate::fmt::khbbs::KIND),
     markers: &["/Character"],
-    subtitle: "A save slot of KHBbSFM_WW.png (PC).",
+    subtitle: tx("Difficulty, level, experience, Munny, max health, strength, magic, defense, arena level, and items."),
+    place: tx("A save slot of KHBbSFM_WW.png (PC)."),
+    note: "",
     tiles: &[("Played as", "/Character/Played as"), ("Difficulty", "/Character/Difficulty")],
     sections: &[Section {
         title: "Character",

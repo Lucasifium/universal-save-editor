@@ -1,9 +1,10 @@
 name = "Miracle Warriors (Master System, emulator saves)"
 tab = "Party"
-accent = [170, 110, 60]
+color = "copper"
 kind = "Miracle Warriors save"
 markers = ["/Guilders"]
-subtitle = "A Master System save from an emulator."
+subtitle = "Guilders and herbs, with the number of each item."
+place = "A Master System save from an emulator."
 
 [[sections]]
 title = "Party"

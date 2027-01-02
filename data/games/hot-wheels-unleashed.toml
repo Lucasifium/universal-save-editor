@@ -1,9 +1,10 @@
 name = "Hot Wheels Unleashed"
 tab = "Garage"
-accent = [240, 110, 30]
+color = "coral"
 kind = "Unreal Engine save (GameSpecificPlayerProfileSaveGame)"
 markers = ["/PlayerProfile/CurrenciesData/Coins", "/PlayerProfile/CurrenciesData/Gears"]
-subtitle = 'PlayerProfile.sav from AppData\Local\hotwheels\Saved\SaveGames. Coins, gears, blind boxes and which tracks are open.'
+subtitle = "Coins, gears, blind boxes and which tracks are open."
+place = 'PlayerProfile.sav from AppData\Local\hotwheels\Saved\SaveGames.'
 tiles = [
     ["Coins", "/PlayerProfile/CurrenciesData/Coins"],
     ["Gears", "/PlayerProfile/CurrenciesData/Gears"],

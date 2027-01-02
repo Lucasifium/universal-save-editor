@@ -1,9 +1,10 @@
 name = "King's Quest III: To Heir Is Human"
 tab = "Gwydion"
-accent = [120, 100, 180]
+color = "violet"
 kind = "Sierra AGI save"
 markers = ["/Game/=?Id=KQ3"]
-subtitle = '''KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries.'''
+subtitle = "Score and everything Gwydion carries."
+place = "KQ3SG.1 to KQ3SG.12 in the game's folder."
 tiles = [["Score", "/Game/Score"]]
 
 [[sections]]

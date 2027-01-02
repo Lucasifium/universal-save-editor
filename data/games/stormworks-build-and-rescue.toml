@@ -1,9 +1,10 @@
 name = "Stormworks: Build and Rescue"
 tab = "Career"
-accent = [60, 140, 200]
+color = "blue"
 kind = "XML"
 markers = ["/scene/game_data/@currency", "/scene/game_data/difficulty_settings/@starting_currency"]
-subtitle = '''scene.xml from %APPDATA%\Stormworks\saves\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large).'''
+subtitle = "Your money, the mission counts, the date and time, and the difficulty and game mode switches."
+place = 'scene.xml from %APPDATA%\Stormworks\saves\<save name>.'
 plain = ["/scene/game_data/@year"]
 tiles = [
     ["Money", "/scene/game_data/@currency"],

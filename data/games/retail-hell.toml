@@ -1,9 +1,10 @@
 name = "Retail Hell"
 tab = "Shop"
-accent = [200, 70, 60]
+color = "coral"
 kind = "Unreal Engine save (SaveRetail)"
 markers = ["/CurrentDay", "/DaysData"]
-subtitle = 'Retail_*.sav (one file per run) from AppData\Local\RetailHell\Saved\SaveGames\Runs. The money and the food in stock on every day.'
+subtitle = "The money and the food in stock on every day."
+place = 'Retail_*.sav (one file per run) from AppData\Local\RetailHell\Saved\SaveGames\Runs.'
 
 [[tables]]
 title = "Days"
