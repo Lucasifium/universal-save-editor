@@ -86908,3 +86908,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Débloquer chaque {0}
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= L'éditeur n'a pas pu démarrer, car cet ordinateur n'a pas de graphisme OpenGL 2.0 fonctionnel. Cela arrive dans les machines virtuelles, les sessions de bureau à distance et sur les PC sans pilote graphique. Installez le pilote du fabricant de votre carte graphique ou utilisez plutôt la version navigateur sur universalsaveeditor.com/app.

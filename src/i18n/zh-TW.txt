@@ -86908,3 +86908,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = 解鎖全部{0}
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= 編輯器無法啟動，因為這台電腦沒有可用的 OpenGL 2.0 圖形支援。虛擬機器、遠端桌面工作階段以及沒有安裝顯示卡驅動程式的電腦會出現這種情況。請安裝顯示卡廠商提供的驅動程式，或改用 universalsaveeditor.com/app 的瀏覽器版本。
