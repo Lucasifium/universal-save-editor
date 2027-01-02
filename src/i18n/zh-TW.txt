@@ -14004,9 +14004,6 @@ Copy all of {0} for another save
 Pasted {0} from {1}. Save to keep it, or Undo.
 = 已從 {1} 貼上 {0}。儲存以保留，或撤銷。
 
-Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.
-= 已從 {2} 貼上 {1} 的 {0} 個數值；{3} 個在此存檔中不存在，已跳過。
-
 # added in the translation audit
 
 About {0}
@@ -38063,9 +38060,6 @@ Opening {0}…
 Opens in the hex view: find a number you know with Value search, then change it
 = 在十六進位檢視中開啟：用「數值搜尋」找到你知道的數字，然後修改它
 
-Original backed up as {0}.
-= 原檔案已備份為 {0}。
-
 Re-read the file: {0} › {1} possible locations.
 = 已重新讀取檔案：可能的位置 {0} › {1} 處。
 
@@ -39583,9 +39577,6 @@ type a name for the backup
 
 Original save (.bak)
 = 原始存檔 (.bak)
-
-The original save, from before this app first saved over it
-= 本程式首次覆蓋儲存之前的原始存檔
 
 the backup didn't match the save (the game may have just written to it)
 = 備份與存檔不一致（遊戲可能剛剛寫入過）
@@ -41935,9 +41926,6 @@ Backup space
 Backup space…
 = 備份佔用空間…
 
-Backups take {0} in all: {1} backups of {2} saves.
-= 備份共佔用 {0}：{2} 個存檔的 {1} 份備份。
-
 Can't be read: {0}
 = 無法讀取：{0}
 
@@ -41949,9 +41937,6 @@ Check this one
 
 Checked {0} backups: every one reads fine.
 = 已檢查 {0} 份備份：全部可以正常讀取。
-
-Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.
-= 已檢查 {0} 份備份：{1} 份已損壞，{2} 份的讀取結果與開啟的存檔不同。它們已在存檔管理器中標出。
 
 Checking backups…
 = 正在檢查備份…
@@ -41995,9 +41980,6 @@ Delete them
 Deleted {0} automatic backups and freed {1}.
 = 已刪除 {0} 份自動備份，釋放了 {1}。
 
-Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.
-= 已刪除 {1} 份自動備份中的 {0} 份，釋放了 {2}。其餘的無法刪除，仍然保留。
-
 Delete…
 = 刪除…
 
@@ -42024,12 +42006,6 @@ Import backups from which file?
 
 Import backups…
 = 匯入備份…
-
-Imported {0} backups ({1} were already here).
-= 已匯入 {0} 份備份（{1} 份已存在）。
-
-Imported {0} backups ({1} were already here). They were exported from {2}.
-= 已匯入 {0} 份備份（{1} 份已存在）。它們匯出自 {2}。
 
 Limit all backups to
 = 所有備份的上限：
@@ -42060,9 +42036,6 @@ Reads every backup of this save to make sure it can still be restored. Nothing i
 
 Reads fine
 = 讀取正常
-
-Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.
-= 已恢復整個資料夾（寫入 {0} 個檔案，移除 {1} 個）。恢復前的資料夾也已備份，可以切換回去。
 
 The file is empty.
 = 檔案為空。
@@ -85357,6 +85330,108 @@ Legion 1
 
 Legion 2
 = 軍團 2
+
+This save's backups take {0} ({1} backup).
+= 此存檔的備份佔用 {0}（{1} 個備份）。
+
+This deletes {0} automatic backup ({1}). It can't be brought back.
+= 這會刪除 {0} 個自動備份（{1}）。刪除後無法找回。
+
+Exported {0} backup ({1}) to {2}.
+= 已將 {0} 個備份（{1}）匯出到 {2}。
+
+{0} (the {1} backup added before this stays)
+= {0}（先前加入的 {1} 個備份會保留）
+
+For games that keep a save as several files: backs up every file in {0} as one backup ({1} file, {2}). Restoring puts the folder back exactly as it was.
+= 適用於把一個存檔分成多個檔案的遊戲：將 {0} 中的所有檔案備份成一個備份（{1} 個檔案，{2}）。還原後資料夾與備份時完全相同。
+
+Copied {0} ({1} value). Open another save (or tab) and use Paste.
+= 已複製 {0}（{1} 個值）。開啟另一個存檔（或分頁）後使用「貼上」。
+
+Copied: {0} ({1} value) from {2}
+= 已複製：{0}（{1} 個值），來自 {2}
+
+{0} place holds that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= 有 {0} 處存有該數字。請在遊戲中改變它（花掉或取得一些），存檔，輸入新數字後按「縮小範圍」。重複操作直到只剩幾處。有數字不同的舊存檔？輸入那個數字，再按「用另一個存檔縮小範圍」。
+
+Also show engine internals and read-only values ({0} section hidden now)
+= 同時顯示引擎內部資料和唯讀值（目前隱藏 {0} 個區段）
+
+{0} save. Pick it to open it.
+= {0} 個存檔。選取即可開啟。
+
+Loaded {0} name from {1}
+= 已從 {1} 載入 {0} 個名稱
+
+{0} change
+= {0} 處變更
+
+{0} body
+= {0} 個天體
+
+{0} deposit
+= {0} 處礦藏
+
+{0} stack
+= {0} 疊
+
+{0} slot
+= {0} 個欄位
+
+{0} tab
+= {0} 個分頁
+
+{0} facility connected
+= 已連接 {0} 個設施
+
+{0} line and scene seen
+= 已看過 {0} 句台詞和場景
+
+{0} flag
+= {0} 個旗標
+
+{0} number
+= {0} 個數字
+
+{0} changes
+= {0} 處變更
+
+{0} {1} to {2}
+= {0}：{1} → {2}
+
+{0} changed
+= {0} 已變更
+
+Backups imported: {0}. Already here: {1}. They were exported from {2}.
+= 已匯入備份：{0}。原本就有：{1}。匯出來源：{2}。
+
+Backups imported: {0}. Already here: {1}.
+= 已匯入備份：{0}。原本就有：{1}。
+
+Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.
+= 已檢查備份：{0}。損壞：{1}。讀取結果與目前存檔不同：{2}。已在存檔管理員中標示。
+
+Backups take {0} in all. Backups: {1}. Saves: {2}.
+= 備份共佔用 {0}。備份：{1}。存檔：{2}。
+
+Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.
+= 已還原整個資料夾。寫入檔案：{0}，移除：{1}。還原前的資料夾也已備份，可以隨時切換回來。
+
+Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.
+= 已從 {2} 貼上 {1} 的值：{0}。此存檔中沒有而略過：{3}。
+
+Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.
+= 已刪除自動備份：{0}/{1}。釋出空間：{2}。其餘無法刪除，仍然保留。
+
+Original save kept as {0}, next to the save. Restore it in the Save manager.
+= 原始存檔已以 {0} 保存在存檔旁邊。可在存檔管理員中還原。
+
+The original save is kept as a named backup. Restore it in the Save manager.
+= 原始存檔會保留為一個命名備份。可在存檔管理員中還原。
+
+The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
+= 存檔旁的 .bak 檔案：本程式首次覆寫存檔之前的內容；如果該檔案是遊戲自己產生的則除外。
 
 Something wrong with this editor?
 = 這個編輯器有問題嗎？

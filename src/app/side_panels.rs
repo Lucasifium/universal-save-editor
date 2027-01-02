@@ -63,13 +63,14 @@ impl App {
         // Edits made earlier in this frame are in the list straight away.
         self.refresh_changes();
         let changes = std::mem::take(&mut self.changes);
+        // Worked out for as many as can be on screen.
+        let names = self.change_names(changes.ptrs.iter().take(4 * CHANGES_SHOWN));
         // On a phone the list takes the whole width (beside the screen it left it no room);
         // Close brings the screen back.
         let phone = ctx.screen_rect().width() < PHONE_W;
         let panel = egui::SidePanel::right("changes").default_width(320.0).min_width(260.0);
         let panel = if phone { panel.resizable(false).exact_width(ctx.screen_rect().width()) } else { panel };
         panel.show(ctx, |ui| {
-            let on_game = self.tab == Tab::Game;
             let stellaris = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Tree(t)) if t.kind_name == "Stellaris save");
         let Some(d) = &self.doc else { return };
             ui.add_space(6.0);
@@ -158,7 +159,7 @@ impl App {
                                 egui::CollapsingHeader::new(tr("Show values")).id_salt(("change_group", gid)).show(ui, |ui| {
                                     for p in list.iter().take(CHANGES_SHOWN) {
                                         let (name, old, new) = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, p)).flatten().unwrap_or_else(|| {
-                                            let name = self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(on_game, self.model.rows[i].name())).unwrap_or_else(|| (*p).clone());
+                                            let name = names.get(p.as_str()).map(|n| n.0.clone()).or_else(|| self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(self.tab == Tab::Game, self.model.rows[i].name()))).unwrap_or_else(|| (*p).clone());
                                             let old = bv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
                                             let new = cv.pointer(p).map(|v| widgets::shown_at(p, v)).unwrap_or_else(|| tr("(none)").into());
                                             (name, old, new)
@@ -187,7 +188,7 @@ impl App {
                                 let named = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, ptr)).flatten();
                                 let (name, context) = match (&named, self.model.by_ptr.get(ptr.as_str())) {
                                     (Some((at, _, _)), _) => (at.clone(), String::new()),
-                                    (None, Some(&i)) => (review::value_name(on_game, self.model.rows[i].name()), self.model.context(i)),
+                                    (None, Some(&i)) => names.get(ptr.as_str()).cloned().unwrap_or_else(|| (review::value_name(self.tab == Tab::Game, self.model.rows[i].name()), self.model.context(i))),
                                     (None, None) => (ptr.clone(), String::new()),
                                 };
                                 if ui.link(RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {

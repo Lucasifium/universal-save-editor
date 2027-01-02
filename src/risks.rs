@@ -3,6 +3,22 @@
 //! part of its path) and, for a few, the kind of save. The notes only say what is generally
 //! true; they are advice, not a block.
 
+/// The note for amounts of money and the like, said only for a large one (see `worth_saying`).
+const LARGE: &str = crate::i18n::tx("Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe.");
+
+/// Where the value's own limit isn't known, amounts up to this are ordinary.
+const ORDINARY: f64 = 999_999_999.0;
+
+/// Whether `note` is worth showing for a change to `new`: the warning about very large amounts
+/// only when the new value is above the limit (`cap`), or very large where there is none.
+pub fn worth_saying(note: &str, new: Option<&serde_json::Value>, cap: Option<f64>) -> bool {
+    if note != LARGE {
+        return true;
+    }
+    let number = new.and_then(|v| v.as_f64().or_else(|| v.as_str()?.trim().parse().ok()));
+    number.is_some_and(|n| n > cap.unwrap_or(ORDINARY))
+}
+
 struct Rule {
     /// The save kind must contain this (case-insensitive); empty: any kind.
     kind: &'static str,
@@ -24,7 +40,7 @@ const RULES: &[Rule] = &[
         kind: "",
         keys: &["gold", "money", "cash", "credits", "coins", "currency", "souls", "runes", "bells", "gil", "zenny", "meseta", "dollars", "silver", "bits"],
         not: &["max", "limit", "cap", "name", "icon", "id", "type", "count_", "recipe", "rate", "multiplier"],
-        note: crate::i18n::tx("Very large amounts can overflow the game's own limit and wrap around to a negative number. Stay under the game's in-game cap (often 999,999,999) to be safe."),
+        note: LARGE,
     },
     Rule {
         kind: "",
@@ -126,6 +142,19 @@ fn match_rules(kind: &str, key: &str) -> Option<&'static str> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn the_large_amount_warning_waits_for_a_large_amount() {
+        use serde_json::json;
+        let money = note("JSON", "/player/gil").unwrap();
+        assert!(!worth_saying(money, Some(&json!(99_999)), None));
+        assert!(!worth_saying(money, Some(&json!("99999")), None));
+        assert!(worth_saying(money, Some(&json!(2_000_000_000u64)), None));
+        assert!(!worth_saying(money, Some(&json!(2_000_000_000u64)), Some(4e9)));
+        assert!(worth_saying(money, Some(&json!(100_000)), Some(99_999.0)));
+        // The other notes are said whatever the value.
+        assert!(worth_saying(note("JSON", "/player/Level").unwrap(), Some(&json!(2)), None));
+    }
 
     #[test]
     fn notes_match_by_key_and_kind() {

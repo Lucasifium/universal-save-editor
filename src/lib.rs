@@ -48,6 +48,7 @@ mod hex_view;
 mod icon;
 mod json_text;
 mod json_view;
+mod localtime;
 mod memory;
 mod names;
 mod game_match;

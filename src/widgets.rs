@@ -281,7 +281,7 @@ pub fn set_plain(pointers: Vec<String>) {
     PLAIN_AT.with(|p| *p.borrow_mut() = pointers);
 }
 
-fn is_plain(ptr: &str) -> bool {
+pub(crate) fn is_plain(ptr: &str) -> bool {
     PLAIN_AT.with(|p| p.borrow().iter().any(|a| crate::game_ui::simple::picks::fits(a, ptr, &Value::Null)))
 }
 

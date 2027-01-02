@@ -14004,9 +14004,6 @@ Copy all of {0} for another save
 Pasted {0} from {1}. Save to keep it, or Undo.
 = {0} aus {1} eingefügt. Speichern zum Behalten, oder Rückgängig.
 
-Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.
-= {0} Werte von {1} aus {2} eingefügt; {3} gibt es in diesem Spielstand nicht, sie wurden ausgelassen.
-
 # added in the translation audit
 
 About {0}
@@ -38063,9 +38060,6 @@ Opening {0}…
 Opens in the hex view: find a number you know with Value search, then change it
 = Öffnet sich in der Hex-Ansicht: Eine bekannte Zahl mit der Wertsuche finden und dann ändern
 
-Original backed up as {0}.
-= Original als {0} gesichert.
-
 Re-read the file: {0} › {1} possible locations.
 = Datei erneut gelesen: {0} › {1} mögliche Stellen.
 
@@ -39583,9 +39577,6 @@ type a name for the backup
 
 Original save (.bak)
 = Ursprünglicher Spielstand (.bak)
-
-The original save, from before this app first saved over it
-= Der ursprüngliche Spielstand, bevor dieses Programm ihn zum ersten Mal überschrieben hat
 
 the backup didn't match the save (the game may have just written to it)
 = die Sicherung stimmte nicht mit dem Spielstand überein (vielleicht hat das Spiel gerade hineingeschrieben)
@@ -41941,9 +41932,6 @@ Backup space
 Backup space…
 = Speicherplatz der Sicherungen …
 
-Backups take {0} in all: {1} backups of {2} saves.
-= Sicherungen belegen insgesamt {0}: {1} Sicherungen von {2} Spielständen.
-
 Can't be read: {0}
 = Nicht lesbar: {0}
 
@@ -41955,9 +41943,6 @@ Check this one
 
 Checked {0} backups: every one reads fine.
 = {0} Sicherungen geprüft: Alle lassen sich einwandfrei lesen.
-
-Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.
-= {0} Sicherungen geprüft: {1} beschädigt, {2} lesen sich anders als der geöffnete Spielstand. Sie sind in der Spielstand-Verwaltung markiert.
 
 Checking backups…
 = Sicherungen werden geprüft …
@@ -42001,9 +41986,6 @@ Delete them
 Deleted {0} automatic backups and freed {1}.
 = {0} automatische Sicherungen gelöscht und {1} freigegeben.
 
-Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.
-= {0} von {1} automatischen Sicherungen gelöscht und {2} freigegeben. Die übrigen ließen sich nicht löschen und sind noch vorhanden.
-
 Delete…
 = Löschen …
 
@@ -42030,12 +42012,6 @@ Import backups from which file?
 
 Import backups…
 = Sicherungen importieren …
-
-Imported {0} backups ({1} were already here).
-= {0} Sicherungen importiert ({1} waren schon vorhanden).
-
-Imported {0} backups ({1} were already here). They were exported from {2}.
-= {0} Sicherungen importiert ({1} waren schon vorhanden). Sie wurden aus {2} exportiert.
 
 Limit all backups to
 = Alle Sicherungen begrenzen auf
@@ -42066,9 +42042,6 @@ Reads every backup of this save to make sure it can still be restored. Nothing i
 
 Reads fine
 = Einwandfrei lesbar
-
-Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.
-= Der ganze Ordner wurde wiederhergestellt ({0} Dateien geschrieben, {1} entfernt). Der vorherige Ordner wurde ebenfalls gesichert, sodass du zurückwechseln kannst.
 
 The file is empty.
 = Die Datei ist leer.
@@ -85357,6 +85330,108 @@ Legion 1
 
 Legion 2
 = Legion 2
+
+This save's backups take {0} ({1} backup).
+= Die Sicherungen dieses Spielstands belegen {0} ({1} Sicherung).
+
+This deletes {0} automatic backup ({1}). It can't be brought back.
+= Dadurch wird {0} automatische Sicherung gelöscht ({1}). Sie kann nicht wiederhergestellt werden.
+
+Exported {0} backup ({1}) to {2}.
+= {0} Sicherung ({1}) nach {2} exportiert.
+
+{0} (the {1} backup added before this stays)
+= {0} (die {1} davor hinzugefügte Sicherung bleibt erhalten)
+
+For games that keep a save as several files: backs up every file in {0} as one backup ({1} file, {2}). Restoring puts the folder back exactly as it was.
+= Für Spiele, die einen Spielstand in mehreren Dateien speichern: sichert alle Dateien in {0} als eine Sicherung ({1} Datei, {2}). Beim Wiederherstellen ist der Ordner genau wie vorher.
+
+Copied {0} ({1} value). Open another save (or tab) and use Paste.
+= {0} kopiert ({1} Wert). Öffne einen anderen Spielstand (oder Tab) und wähle Einfügen.
+
+Copied: {0} ({1} value) from {2}
+= Kopiert: {0} ({1} Wert) aus {2}
+
+{0} place holds that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} Stelle enthält diese Zahl. Ändere sie im Spiel (etwas ausgeben oder verdienen), speichere, gib die neue Zahl ein und drücke Eingrenzen. Wiederhole das, bis nur wenige übrig sind. Du hast einen älteren Spielstand mit einer anderen Zahl? Gib diese Zahl ein und drücke Eingrenzen mit einem anderen Spielstand.
+
+Also show engine internals and read-only values ({0} section hidden now)
+= Auch Engine-Interna und schreibgeschützte Werte anzeigen (derzeit {0} Abschnitt ausgeblendet)
+
+{0} save. Pick it to open it.
+= {0} Spielstand. Wähle ihn aus, um ihn zu öffnen.
+
+Loaded {0} name from {1}
+= {0} Name aus {1} geladen
+
+{0} change
+= {0} Änderung
+
+{0} body
+= {0} Himmelskörper
+
+{0} deposit
+= {0} Vorkommen
+
+{0} stack
+= {0} Stapel
+
+{0} slot
+= {0} Platz
+
+{0} tab
+= {0} Tab
+
+{0} facility connected
+= {0} Einrichtung verbunden
+
+{0} line and scene seen
+= {0} Zeile und Szene gesehen
+
+{0} flag
+= {0} Flag
+
+{0} number
+= {0} Zahl
+
+{0} changes
+= {0} Änderungen
+
+{0} {1} to {2}
+= {0}: {1} auf {2}
+
+{0} changed
+= {0} geändert
+
+Backups imported: {0}. Already here: {1}. They were exported from {2}.
+= Importierte Sicherungen: {0}. Schon vorhanden: {1}. Exportiert wurden sie von {2}.
+
+Backups imported: {0}. Already here: {1}.
+= Importierte Sicherungen: {0}. Schon vorhanden: {1}.
+
+Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.
+= Geprüfte Sicherungen: {0}. Beschädigt: {1}. Anders als der offene Spielstand gelesen: {2}. Sie sind in der Spielstandverwaltung markiert.
+
+Backups take {0} in all. Backups: {1}. Saves: {2}.
+= Sicherungen belegen insgesamt {0}. Sicherungen: {1}. Spielstände: {2}.
+
+Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.
+= Der ganze Ordner wurde wiederhergestellt. Geschriebene Dateien: {0}, entfernte: {1}. Der vorherige Stand des Ordners wurde ebenfalls gesichert, du kannst also zurückwechseln.
+
+Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.
+= Werte von {1} aus {2} eingefügt: {0}. Nicht in diesem Spielstand und daher ausgelassen: {3}.
+
+Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.
+= Gelöschte automatische Sicherungen: {0} von {1}. Freigegeben: {2}. Die übrigen konnten nicht gelöscht werden und sind noch da.
+
+Original save kept as {0}, next to the save. Restore it in the Save manager.
+= Das Original wurde als {0} neben dem Spielstand aufbewahrt. Wiederherstellen kannst du es in der Spielstandverwaltung.
+
+The original save is kept as a named backup. Restore it in the Save manager.
+= Der ursprüngliche Spielstand wird als benannte Sicherung aufbewahrt. Wiederherstellen kannst du ihn in der Spielstandverwaltung.
+
+The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
+= Die .bak-Datei neben dem Spielstand: der Stand, bevor dieses Programm ihn zum ersten Mal überschrieben hat, sofern das Spiel die Datei nicht selbst angelegt hat.
 
 Something wrong with this editor?
 = Stimmt etwas mit diesem Editor nicht?

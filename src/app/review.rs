@@ -66,6 +66,60 @@ pub(super) fn value_name(on_game: bool, name: &str) -> String {
 }
 
 impl App {
+    /// The name and context of each changed value at `ptrs`, as the lists of changes show it: on
+    /// a game's own screen, the label the screen put beside it.
+    pub(super) fn change_names<'a>(&self, ptrs: impl Iterator<Item = &'a String>) -> HashMap<String, (String, String)> {
+        let on_game = self.tab == Tab::Game;
+        let file = self.doc.as_ref().filter(|_| on_game).map(|d| d.path.as_path());
+        let found: Vec<(&String, usize, Option<String>, String)> = ptrs
+            .filter_map(|p| {
+                let &i = self.model.by_ptr.get(p.as_str())?;
+                Some((p, i, file.and_then(|f| crate::game_ui::shown_label(f, p)), self.model.context(i)))
+            })
+            .collect();
+        // A label that two changed values share wouldn't say which is which.
+        let mut uses: HashMap<(&str, &str), usize> = HashMap::new();
+        for (_, _, label, context) in &found {
+            if let Some(l) = label {
+                *uses.entry((l.as_str(), context.as_str())).or_default() += 1;
+            }
+        }
+        found
+            .iter()
+            .map(|(p, i, label, context)| {
+                let label = label.as_ref().filter(|l| uses.get(&(l.as_str(), context.as_str())) == Some(&1));
+                let name = label.cloned().unwrap_or_else(|| value_name(on_game, self.model.rows[*i].name()));
+                ((*p).clone(), (name, context.clone()))
+            })
+            .collect()
+    }
+
+    /// The cap the game is known to put on the value at `p`.
+    fn known_cap(&self, p: &str) -> Option<f64> {
+        let d = self.doc.as_ref()?;
+        if let Some(most) = crate::game_ui::limits::at(p, root(&d.content)?) {
+            return Some(most as f64);
+        }
+        let Content::Tree(t) = &d.content else { return None };
+        let (lo, hi) = t.range(p).filter(|_| !t.no_known_limit(p))?;
+        let top = hi.as_f64()?;
+        // The range of the type that stores it is no limit of the game's.
+        (!crate::number_input::is_type_range(&lo, &hi) && top < 1e8).then_some(top)
+    }
+
+    /// What saving now would change, in short, for the backup of the version it replaces.
+    pub(super) fn change_summary(&self) -> Option<crate::backups::Summary> {
+        let lines = self.review_lines();
+        let mut s = crate::backups::Summary { count: lines.len(), ..Default::default() };
+        if let ([Line { undo: Undo::Value(p), change: Some((at, ..)), .. }], Some(d)) = (lines.as_slice(), &self.doc) {
+            let plain = |c: &Content| root(c).and_then(|r| r.pointer(p)).filter(|v| v.is_number() || v.is_boolean()).cloned();
+            s.name = at.clone();
+            s.plain = widgets::is_plain(p);
+            s.values = plain(&d.baseline).zip(plain(&d.content));
+        }
+        (s.count > 0).then_some(s)
+    }
+
     /// The unsaved changes, one line each, for the dialog.
     pub(super) fn review_lines(&self) -> Vec<Line> {
         let Some(d) = &self.doc else { return vec![] };
@@ -95,6 +149,7 @@ impl App {
                     _ => "JSON",
                 };
                 let mut noted = HashSet::new();
+                let mut names = self.change_names(self.touched.iter());
                 self.touched
                     .iter()
                     .filter(|p| cv.pointer(p) != bv.pointer(p))
@@ -105,7 +160,8 @@ impl App {
                         let (name, context, group) = match self.model.by_ptr.get(p.as_str()) {
                             Some(&i) => {
                                 let r = &self.model.rows[i];
-                                (value_name(self.tab == Tab::Game, r.name()), self.model.context(i), self.model.sections[r.section()].title.clone())
+                                let (name, context) = names.remove(p.as_str()).unwrap_or_default();
+                                (name, context, self.model.sections[r.section()].title.clone())
                             }
                             None => (p.clone(), String::new(), String::new()),
                         };
@@ -119,7 +175,7 @@ impl App {
                             text: format!("{at}: {old} -> {new}"),
                             change: Some((at, old, new)),
                             // Each note once, on the first value it applies to.
-                            note: crate::risks::note(kind, p).filter(|n| noted.insert(*n)),
+                            note: crate::risks::note(kind, p).filter(|n| crate::risks::worth_saying(n, cv.pointer(p), self.known_cap(p)) && noted.insert(*n)),
                             group,
                             together: self.touched.group.get(p).copied(),
                             // A value the file didn't have can't be put back on its own.
@@ -434,6 +490,21 @@ pub(super) mod tests {
         fn drop(&mut self) {
             let _ = std::fs::remove_dir_all(&self.dir);
         }
+    }
+
+    #[test]
+    fn a_change_is_named_as_the_screen_labels_it() {
+        let f = Fixture::new("review-label", br#"{"money_now": 1234}"#);
+        let mut app = f.app();
+        app.apply_edit("/money_now".into(), json!(99999), 0.0);
+        app.tab = Tab::Game;
+        crate::game_ui::labels_for(&f.path);
+        crate::game_ui::note_shown("/money_now", "Gil");
+        app.save_clicked();
+        let lines = &app.save_review.as_ref().expect("the dialog opens").lines;
+        assert_eq!(lines[0].text, "Gil: 1,234 -> 99,999");
+        assert!(lines[0].note.is_none(), "an ordinary amount gets no warning");
+        crate::game_ui::labels_for(Path::new("another file"));
     }
 
     fn val(app: &App, ptr: &str) -> Value {

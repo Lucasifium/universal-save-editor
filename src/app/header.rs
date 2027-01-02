@@ -13,7 +13,7 @@ pub(super) fn facts(saved: Option<SystemTime>, root: &Value) -> Vec<(String, Str
     }
     if let Some(secs) = saved.and_then(|t| t.duration_since(std::time::UNIX_EPOCH).ok()).map(|d| d.as_secs()) {
         let full = crate::backups::describe(secs);
-        // "2 hours ago, 2026-11-28 09:40 UTC": the first part on the card, all of it on hover.
+        // "2 hours ago, 2026-11-28 09:40": the first part on the card, all of it on hover.
         let short = full.rsplit_once(", ").map_or(full.clone(), |(rel, _)| rel.to_string());
         out.push((tr("Last saved").to_string(), short, full));
     }
@@ -66,5 +66,11 @@ mod tests {
         assert_eq!(f[0].1, "2 hours ago");
         assert!(f[0].2.starts_with("2 hours ago, ") && f[0].2.ends_with(" UTC"), "{}", f[0].2);
         assert!(facts(None, &json!({})).is_empty());
+        // Where the computer says its time zone, the hover is in local time.
+        crate::localtime::tests::OFFSET.set(Some(10 * 3600));
+        let at = std::time::UNIX_EPOCH + std::time::Duration::from_secs(1_700_000_000);
+        let hover = &facts(Some(at), &json!({}))[0].2;
+        assert!(hover.ends_with(", 2023-11-15 08:13"), "{hover}");
+        crate::localtime::tests::OFFSET.set(None);
     }
 }

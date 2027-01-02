@@ -138,10 +138,7 @@ impl App {
                             for (i, v) in versions.iter().enumerate() {
                                 ui.horizontal(|ui| {
                                     let when = crate::backups::describe(v.when);
-                                    let label = match &v.name {
-                                        Some(n) => format!("\u{201C}{n}\u{201D} \u{00B7} {when} ({})", human_size(v.size as usize)),
-                                        None => format!("{when} ({})", human_size(v.size as usize)),
-                                    };
+                                    let label = crate::backups::row_label(v, &human_size(v.size as usize));
                                     if ui.button(label).on_hover_text(tr("Replaces the current save with this backup. The current save is backed up first, so you can undo it.")).clicked() {
                                         pick = Some((v.path.clone(), trf("the backup from {0}", &[&when])));
                                     }
@@ -165,7 +162,7 @@ impl App {
                         }
                         if has_bak {
                             ui.separator();
-                            if ui.button(tr("Original save (.bak)")).on_hover_text(tr("The original save, from before this app first saved over it")).clicked() {
+                            if ui.button(tr("Original save (.bak)")).on_hover_text(tr(super::dialogs::ORIGINAL_NOTE)).clicked() {
                                 pick = bak.clone().map(|b| (b, tr("the original save").to_string()));
                             }
                         }

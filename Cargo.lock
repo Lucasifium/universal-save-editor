@@ -4330,6 +4330,7 @@ dependencies = [
  "hmac",
  "jni 0.21.1",
  "js-sys",
+ "libc",
  "libloading",
  "lz-str",
  "lz4_flex",

@@ -14004,9 +14004,6 @@ Copy all of {0} for another save
 Pasted {0} from {1}. Save to keep it, or Undo.
 = Вставлено: {0} из {1}. Сохраните, чтобы оставить, или нажмите «Отменить».
 
-Pasted {0} values of {1} from {2}; {3} aren't in this save and were left out.
-= Вставлено значений: {0} из {1} (источник: {2}); {3} отсутствуют в этом сохранении и пропущены.
-
 # added in the translation audit
 
 About {0}
@@ -38060,9 +38057,6 @@ Opening {0}…
 Opens in the hex view: find a number you know with Value search, then change it
 = Открывается в hex-просмотре: найдите известное число через поиск значения, затем измените его
 
-Original backed up as {0}.
-= Резервная копия оригинала: {0}.
-
 Re-read the file: {0} › {1} possible locations.
 = Файл прочитан заново: {0} › возможных расположений: {1}.
 
@@ -39580,9 +39574,6 @@ type a name for the backup
 
 Original save (.bak)
 = Исходное сохранение (.bak)
-
-The original save, from before this app first saved over it
-= Исходное сохранение, каким оно было до того, как это приложение впервые сохранило поверх него
 
 the backup didn't match the save (the game may have just written to it)
 = резервная копия не совпала с сохранением (возможно, игра только что в него записала)
@@ -41935,9 +41926,6 @@ Backup space
 Backup space…
 = Место для резервных копий…
 
-Backups take {0} in all: {1} backups of {2} saves.
-= Резервные копии занимают всего {0}: резервных копий — {1}, сохранений — {2}.
-
 Can't be read: {0}
 = Не удаётся прочитать: {0}
 
@@ -41949,9 +41937,6 @@ Check this one
 
 Checked {0} backups: every one reads fine.
 = Проверено резервных копий: {0}. Все читаются без ошибок.
-
-Checked {0} backups: {1} damaged, {2} that read differently from the open save. They are marked in the Save manager.
-= Проверено резервных копий: {0}. Повреждено: {1}, читаются иначе, чем открытое сохранение: {2}. Они отмечены в менеджере сохранений.
 
 Checking backups…
 = Проверка резервных копий…
@@ -41995,9 +41980,6 @@ Delete them
 Deleted {0} automatic backups and freed {1}.
 = Удалено автоматических резервных копий: {0}, освобождено {1}.
 
-Deleted {0} of {1} automatic backups and freed {2}. The others couldn't be deleted and are still there.
-= Удалено автоматических резервных копий: {0} из {1}, освобождено {2}. Остальные удалить не удалось, они всё ещё на месте.
-
 Delete…
 = Удалить…
 
@@ -42024,12 +42006,6 @@ Import backups from which file?
 
 Import backups…
 = Импорт резервных копий…
-
-Imported {0} backups ({1} were already here).
-= Импортировано резервных копий: {0} (уже были здесь: {1}).
-
-Imported {0} backups ({1} were already here). They were exported from {2}.
-= Импортировано резервных копий: {0} (уже были здесь: {1}). Они экспортированы из {2}.
 
 Limit all backups to
 = Ограничить все резервные копии до
@@ -42060,9 +42036,6 @@ Reads every backup of this save to make sure it can still be restored. Nothing i
 
 Reads fine
 = Читается без ошибок
-
-Restored the whole folder ({0} files written, {1} removed). The folder as it was is backed up too, so you can switch back.
-= Вся папка восстановлена (записано файлов: {0}, удалено: {1}). Папка в прежнем виде тоже сохранена в резервной копии, так что можно вернуться обратно.
 
 The file is empty.
 = Файл пуст.
@@ -85356,6 +85329,108 @@ Legion 1
 
 Legion 2
 = Легион 2
+
+This save's backups take {0} ({1} backup).
+= Резервные копии этого сохранения занимают {0} (копий: {1}).
+
+This deletes {0} automatic backup ({1}). It can't be brought back.
+= Будет удалена {0} автоматическая копия ({1}). Вернуть её будет нельзя.
+
+Exported {0} backup ({1}) to {2}.
+= Экспортирована {0} копия ({1}) в {2}.
+
+{0} (the {1} backup added before this stays)
+= {0} (добавленная до этого копия остаётся: {1})
+
+For games that keep a save as several files: backs up every file in {0} as one backup ({1} file, {2}). Restoring puts the folder back exactly as it was.
+= Для игр, которые хранят сохранение в нескольких файлах: делает одну копию всех файлов в {0} (файлов: {1}, {2}). Восстановление возвращает папку в точности в прежний вид.
+
+Copied {0} ({1} value). Open another save (or tab) and use Paste.
+= Скопировано: {0} (значений: {1}). Откройте другое сохранение (или вкладку) и нажмите «Вставить».
+
+Copied: {0} ({1} value) from {2}
+= Скопировано: {0} (значений: {1}) из {2}
+
+{0} place holds that number. Change it in the game (spend or earn some), save, type the new number and press Refine. Repeat until a few are left. Have an older save with another number? Type that number and press Refine with another save.
+= {0} место содержит это число. Измените его в игре (потратьте или заработайте немного), сохранитесь, введите новое число и нажмите «Уточнить». Повторяйте, пока не останется несколько. Есть более старое сохранение с другим числом? Введите это число и нажмите «Уточнить» по другому сохранению.
+
+Also show engine internals and read-only values ({0} section hidden now)
+= Показывать также внутренние данные движка и значения только для чтения (сейчас скрыто разделов: {0})
+
+{0} save. Pick it to open it.
+= {0} сохранение. Выберите его, чтобы открыть.
+
+Loaded {0} name from {1}
+= Загружено {0} название из {1}
+
+{0} change
+= {0} изменение
+
+{0} body
+= {0} тело
+
+{0} deposit
+= Месторождений: {0}
+
+{0} stack
+= Стопок: {0}
+
+{0} slot
+= Слотов: {0}
+
+{0} tab
+= Вкладок: {0}
+
+{0} facility connected
+= Подключено объектов: {0}
+
+{0} line and scene seen
+= Просмотрено реплик и сцен: {0}
+
+{0} flag
+= Флагов: {0}
+
+{0} number
+= Чисел: {0}
+
+{0} changes
+= Изменений: {0}
+
+{0} {1} to {2}
+= {0}: с {1} на {2}
+
+{0} changed
+= Изменено: {0}
+
+Backups imported: {0}. Already here: {1}. They were exported from {2}.
+= Импортировано копий: {0}. Уже были здесь: {1}. Их экспортировали из {2}.
+
+Backups imported: {0}. Already here: {1}.
+= Импортировано копий: {0}. Уже были здесь: {1}.
+
+Backups checked: {0}. Damaged: {1}. Reading differently from the open save: {2}. They are marked in the Save manager.
+= Проверено копий: {0}. Повреждено: {1}. Читаются не так, как открытое сохранение: {2}. Они отмечены в диспетчере сохранений.
+
+Backups take {0} in all. Backups: {1}. Saves: {2}.
+= Всего копии занимают {0}. Копий: {1}. Сохранений: {2}.
+
+Restored the whole folder. Files written: {0}, removed: {1}. The folder as it was is backed up too, so you can switch back.
+= Папка восстановлена целиком. Записано файлов: {0}, удалено: {1}. Прежнее состояние папки тоже сохранено в копию, так что можно вернуться.
+
+Values of {1} pasted from {2}: {0}. Not in this save, so left out: {3}.
+= Вставлены значения «{1}» из {2}: {0}. Пропущены, потому что их нет в этом сохранении: {3}.
+
+Automatic backups deleted: {0} of {1}. Freed: {2}. The others couldn't be deleted and are still there.
+= Удалено автоматических копий: {0} из {1}. Освобождено: {2}. Остальные удалить не удалось, они на месте.
+
+Original save kept as {0}, next to the save. Restore it in the Save manager.
+= Исходное сохранение оставлено как {0} рядом с сохранением. Восстановить его можно в диспетчере сохранений.
+
+The original save is kept as a named backup. Restore it in the Save manager.
+= Исходное сохранение хранится как именованная копия. Восстановить его можно в диспетчере сохранений.
+
+The .bak file next to the save: the save as it was before this app first saved over it, unless the game made that file itself.
+= Файл .bak рядом с сохранением: сохранение, каким оно было до того, как эта программа впервые записала поверх него, если этот файл не создала сама игра.
 
 Something wrong with this editor?
 = Что-то не так с этим редактором?
