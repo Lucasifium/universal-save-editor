@@ -830,7 +830,7 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
                 }
                 ui.weak(trf("key: {0}   ({1})", &[&r.raw_key(), &widgets::type_name(v)]));
                 ui.weak(trf("path: {0}", &[&ptr]));
-                if let Some(note) = ctx.tree.and_then(|t| crate::risks::note(&t.kind_name, &ptr)) {
+                if let Some(note) = ctx.tree.and_then(|t| crate::risks::note_for(&t.kind_name, ctx.tree, None, &ptr, v)) {
                     ui.label(trf("Note: {0}", &[&crate::i18n::tr_any(note)]));
                 }
             });
