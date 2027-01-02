@@ -1860,7 +1860,13 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
                 // box off the right edge on a phone, and on a desktop made the panel drop to one half-empty
                 // column; the label column is held to the room left of the box (and its −/+) and wraps.
-                let steppers = if ui.ctx().screen_rect().width() < 640.0 && !crate::touch::on() { 24.0 } else { crate::widgets::beside_box(ui) };
+                let steppers = match ui.ctx().screen_rect().width() {
+                    _ if crate::touch::on() => crate::widgets::beside_box(ui),
+                    _ if crate::widgets::narrow(ui) => 24.0,
+                    // With room for a limit after the −/+, as such a window has none to spare.
+                    w if w < 640.0 => crate::widgets::beside_box(ui) + 32.0,
+                    _ => crate::widgets::beside_box(ui),
+                };
                 // A drop-down of names needs more room than a number, but has no −/+.
                 let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v, cx.root).is_some());
                 let any_pick = shown[range.clone()].iter().any(|(_, p)| is_pick(cx, p));

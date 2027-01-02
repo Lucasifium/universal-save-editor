@@ -480,6 +480,14 @@ fn ctrl_page_keys_step_through_the_section_tabs() {
     assert_eq!((app.tab == Tab::Game, app.game_section.as_str()), (true, titles[0].as_str()));
 }
 
+fn texts_of(s: &egui::Shape, out: &mut Vec<String>) {
+    match s {
+        egui::Shape::Vec(v) => v.iter().for_each(|s| texts_of(s, out)),
+        egui::Shape::Text(t) => out.push(t.galley.text().to_string()),
+        _ => {}
+    }
+}
+
 /// The window around the game screens (start page, toolbar, dialogs) keeps its text readable in
 /// every theme, with 7:1 in the high contrast one.
 #[test]
@@ -507,6 +515,18 @@ fn the_window_and_its_dialogs_have_enough_contrast() {
                 let out = run_frames(&mut app, &ctx, w, h, 4);
                 for p in crate::layout_check::faint_text(&out, &theme::visuals(look), least) {
                     bad.push(format!("{look:?} save open={open} {cmd:?}: {p}"));
+                }
+                if open && cmd.is_none() {
+                    // The small line at the bottom is among the texts checked above.
+                    let mut texts = vec![];
+                    out.shapes.iter().for_each(|s| texts_of(&s.shape, &mut texts));
+                    assert!(texts.iter().any(|t| t == super::help::EDITOR_WRONG), "{look:?}: {texts:?}");
+                    // Nothing to save, undo or redo yet: dimmed, but still readable.
+                    let (faint, seen) = crate::layout_check::faint_disabled(&out, &theme::visuals(look), 3.0);
+                    bad.extend(faint.iter().map(|p| format!("{look:?} disabled: {p}")));
+                    for name in ["Save", "Undo", "Redo"] {
+                        assert!(seen.iter().any(|t| t.contains(name)), "{look:?}: {name} among {seen:?}");
+                    }
                 }
             }
         }

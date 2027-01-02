@@ -66,6 +66,18 @@ pub(crate) fn note_read(p: &str) {
     });
 }
 
+thread_local! {
+    /// Panels that scroll sideways, or will from the next frame on: title, room and the width of what is in them.
+    static SIDEWAYS: std::cell::RefCell<Vec<(String, f32, f32)>> = const { std::cell::RefCell::new(vec![]) };
+}
+
+/// Called for each panel with more in it than its width holds.
+pub(crate) fn note_sideways(title: &str, room: f32, content: f32) {
+    if content > room + 1.0 {
+        SIDEWAYS.with(|s| s.borrow_mut().push((title.to_string(), room, content)));
+    }
+}
+
 /// Called by `GameCtx` for each value it draws a control for.
 pub(crate) fn note_editor(p: &str) {
     EDITORS.with(|e| {
@@ -207,6 +219,9 @@ struct Drawn {
     clip: egui::Rect,
     /// The right edge of the width the screen is laid out to.
     right: f32,
+    left: f32,
+    /// How wide the page turned out.
+    content: f32,
 }
 
 fn new_ctx() -> egui::Context {
@@ -226,7 +241,7 @@ fn draw_high(ctx: &egui::Context, f: &Fixture, w: f32, h: f32, active: Option<&s
     STACKING.with(|s| s.set(active.is_none()));
     let (root, tree) = f.parts();
     let input = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(w, h))), ..Default::default() };
-    let (mut clip, mut right) = (egui::Rect::NOTHING, 0.0);
+    let (mut clip, mut right, mut left, mut content) = (egui::Rect::NOTHING, 0.0, 0.0, 0.0);
     let out = ctx.run(input, |ctx| {
         crate::touch::fit_spacing(ctx);
         egui::CentralPanel::default().show(ctx, |ui| {
@@ -235,17 +250,19 @@ fn draw_high(ctx: &egui::Context, f: &Fixture, w: f32, h: f32, active: Option<&s
             let sb = ui.spacing().scroll.bar_width + ui.spacing().scroll.bar_inner_margin + ui.spacing().scroll.bar_outer_margin;
             let cw = (ui.available_width() - sb).max(100.0);
             game_ui::set_active_section(ui.ctx(), active);
-            egui::ScrollArea::both().auto_shrink([false, false]).max_width(cw + sb).show_locked(ui, |ui| {
+            let area = egui::ScrollArea::both().auto_shrink([false, false]).max_width(cw + sb).show_locked(ui, |ui| {
                 ui.set_max_width(cw);
                 clip = ui.clip_rect();
-                right = ui.max_rect().left() + cw;
+                left = ui.max_rect().left();
+                right = left + cw;
                 let mut cx = GameCtx { root, baseline: root, tree, edits: vec![], archive: None, open_entry: None };
                 game_ui::show(f.game, ui, &mut cx);
             });
+            content = area.content_size.x;
         });
     });
     STACKING.with(|s| s.set(false));
-    Drawn { out, clip, right }
+    Drawn { out, clip, right, left, content }
 }
 
 /// "<text> spans A..B but is clipped to C..D" for text that starts in the last 140 px (170 with the wider boxes of touch mode) of its
@@ -856,6 +873,46 @@ fn no_table_driven_screen_shows_a_value_twice() {
     assert!(report.is_empty(), "{} screens show a value twice:\n{}", report.len(), report.join("\n"));
 }
 
+/// In a window between a phone's and a desktop's width, no open tab scrolls sideways.
+#[test]
+fn no_tab_scrolls_sideways_in_a_small_window() {
+    crate::i18n::set(Some("en"));
+    let mut all = fixtures(&new_ctx());
+    if let Ok(o) = std::env::var("LAYOUT_ONLY") {
+        all.retain(|f| f.name.contains(&o));
+    }
+    let all = &all;
+    let report: Vec<String> = std::thread::scope(|sc| {
+        let jobs: Vec<_> = [520.0, 560.0, 600.0, 700.0].into_iter().map(|w| sc.spawn(move || {
+            let ctx = new_ctx();
+            all.iter().flat_map(|f| sideways_tabs(&ctx, f, w)).collect::<Vec<_>>()
+        })).collect();
+        jobs.into_iter().flat_map(|j| j.join().expect("no screen panics")).collect()
+    });
+    assert!(report.is_empty(), "{} tabs scroll sideways:\n{}", report.len(), report.join("\n"));
+}
+
+/// What scrolls sideways on the tabs of a screen in a window `w` wide.
+fn sideways_tabs(ctx: &egui::Context, f: &Fixture, w: f32) -> Vec<String> {
+    ctx.memory_mut(|m| m.data = Default::default());
+    let mut report = vec![];
+    // The panels of closed tabs are measured too. They take a few frames to settle.
+    for frame in 0..8 {
+        SIDEWAYS.take();
+        let d = draw(ctx, f, w, Some(""));
+        report = SIDEWAYS.take().into_iter().map(|(title, room, content)| format!("{} at {w}: panel {title:?} has {room:.0} px and takes {content:.0}", f.name)).collect();
+        let room = d.right - d.left;
+        if d.content > room + 0.5 {
+            report.push(format!("{} at {w}: the page has {room:.0} px and takes {:.0}", f.name, d.content));
+        }
+        if report.is_empty() && frame > 1 {
+            break;
+        }
+    }
+    report.iter().for_each(|r| println!("{r}"));
+    report
+}
+
 /// Every game screen, at a desktop and a phone width. `LAYOUT_ONLY=<part of a screen's name>`
 /// checks only those screens; `LAYOUT_LANG=de` (or any other language code) checks them in that
 /// language, where longer words show what English fits.
@@ -977,6 +1034,15 @@ fn allowed_edit_problem(line: &str) -> bool {
 /// Text that is hard to read against what is painted behind it (under 4.5:1, or 3:1 for large
 /// text). The background is every filled box painted earlier that lies under the text's middle.
 pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) -> Vec<String> {
+    faint_in(out, v, least, false).0
+}
+
+/// `faint_text` for disabled buttons, and the texts of those that were seen.
+pub(crate) fn faint_disabled(out: &egui::FullOutput, v: &egui::Visuals, least: f32) -> (Vec<String>, Vec<String>) {
+    faint_in(out, v, least, true)
+}
+
+fn faint_in(out: &egui::FullOutput, v: &egui::Visuals, least: f32, off: bool) -> (Vec<String>, Vec<String>) {
     use egui::{epaint::Shape, Color32};
     fn over(top: Color32, under: Color32) -> Color32 {
         // Colours are premultiplied by their alpha.
@@ -995,7 +1061,7 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) 
     let panel = v.panel_fill;
     let mut boxes: Vec<(egui::Rect, Color32)> = vec![];
     let mut halos: Vec<egui::Pos2> = vec![];
-    let mut bad = vec![];
+    let (mut bad, mut seen) = (vec![], vec![]);
     for cs in &out.shapes {
         let mut shapes = vec![];
         flat(&cs.shape, &mut shapes);
@@ -1029,7 +1095,14 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) 
                         if halos.iter().any(|h| h.distance(at) < 2.0) {
                             continue;
                         }
-                        if disabled.contains(&bg) {
+                        if off {
+                            if bg != v.widgets.noninteractive.weak_bg_fill && !disabled.contains(&bg) {
+                                continue;
+                            }
+                            seen.push(text.to_string());
+                            // The faded colour: the one in the text's own section is from before that.
+                            fg = t.fallback_color;
+                        } else if disabled.contains(&bg) {
                             continue;
                         }
                         let under = s.format.background;
@@ -1048,7 +1121,7 @@ pub(crate) fn faint_text(out: &egui::FullOutput, v: &egui::Visuals, least: f32) 
             }
         }
     }
-    bad
+    (bad, seen)
 }
 
 /// Text on every game screen stands out from what is behind it, in every theme.

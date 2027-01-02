@@ -1655,9 +1655,10 @@ impl GameCtx<'_> {
         }
     }
 
-    /// For table cells: the normal editor, or the compact one on a narrow screen.
+    /// For table cells: the normal editor, or the compact one on a narrow screen and in a panel
+    /// they would make too wide.
     pub fn cell(&mut self, ui: &mut Ui, p: &str, width: f32) {
-        if ui.ctx().screen_rect().width() < 640.0 {
+        if ui.ctx().screen_rect().width() < 640.0 || TIGHT_CELLS.get() {
             self.compact(ui, p, width.min(72.0));
         } else {
             self.editor(ui, p, width);
@@ -1879,7 +1880,10 @@ impl GameCtx<'_> {
         let beside = widgets::beside_box(ui);
         // With a finger's bigger buttons the boxes give way, not the names: those keep 90 (see below).
         let most = if crate::touch::on() { (ui.available_width() - 90.0 - 12.0 - beside).max(64.0) } else { f32::INFINITY };
-        let rows: Vec<(&str, &str, f32)> = rows.into_iter().map(|(l, p, w)| (l, p, w.min(most))).collect();
+        // A small window has no room for a wide number box with its −/+ and limit.
+        let small = !crate::touch::on() && ui.ctx().screen_rect().width() < 640.0;
+        let number = |p: &str| small && self.get(p).is_some_and(Value::is_number);
+        let rows: Vec<(&str, &str, f32)> = rows.into_iter().map(|(l, p, w)| (l, p, w.min(if number(p) { 110.0 } else { most }))).collect();
         let widest = rows.iter().map(|(_, p, w)| w.max(self.time_room(ui, p) - beside)).fold(0.0, f32::max);
         let steps = self.step_together(rows.iter().map(|r| r.1));
         row_columns(ui, (widest + 12.0 + beside + 110.0).max(360.0), rows.len(), |ui, range, col| {
@@ -2272,25 +2276,74 @@ pub fn panel(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     });
 }
 
-/// Draws `add`, and once it turned out wider than the room it has (a table on a phone), inside an
-/// area that scrolls sideways by itself, so the rest of the page stays in place.
+thread_local! {
+    /// Table cells leave out −/+ and limits, to fit their panel.
+    static TIGHT_CELLS: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
+}
+
+/// How a panel fits the width it has.
+#[derive(Clone, Copy, PartialEq)]
+enum Fit {
+    Full,
+    /// With the cells of its tables tight.
+    Tight,
+    /// Too wide even so: it scrolls sideways.
+    Slides,
+}
+
+/// What [`held_to_width`] found out about a panel, for one width.
+#[derive(Clone, Copy, PartialEq)]
+struct Held {
+    room: f32,
+    fit: Fit,
+    /// The next frame still has widths from before the last change, so it decides nothing.
+    settling: bool,
+}
+
+/// Draws `add`. Once it turned out wider than the room it has, the cells of its tables go without
+/// −/+ and limits; where that is not enough (a table on a phone), it is drawn inside an area that
+/// scrolls sideways by itself, so the rest of the page stays in place.
 fn held_to_width(ui: &mut Ui, title: &str, add: impl FnOnce(&mut Ui)) {
     let room = ui.available_width();
     // Kept for one width of one screen's panel: known from the frame before.
     let screen = ui.ctx().data(|d| d.get_temp::<egui::Id>(egui::Id::new(SCREEN_SALT))).unwrap_or(egui::Id::NULL);
     let key = egui::Id::new(("panel_too_wide", screen, title));
-    if ui.ctx().data(|d| d.get_temp::<f32>(key)).is_some_and(|w| (w - room).abs() < 0.5) {
-        widgets::ScrollLock::show_wide(egui::ScrollArea::horizontal().id_salt(key).auto_shrink([false, true]), ui, |ui| {
+    let was = ui.ctx().data(|d| d.get_temp::<Held>(key));
+    let mut held = match was {
+        Some(h) if (h.room - room).abs() < 0.5 => h,
+        // The columns of a grid still have the widths of the last frame. A phone's cells have no
+        // tighter form to fall back to, so there it may slide at once.
+        Some(_) => Held { room, fit: Fit::Full, settling: !crate::touch::phone(ui) },
+        None => Held { room, fit: Fit::Full, settling: false },
+    };
+    let settling = std::mem::take(&mut held.settling);
+    let before = TIGHT_CELLS.replace(held.fit != Fit::Full);
+    if held.fit == Fit::Slides {
+        let _out = widgets::ScrollLock::show_wide(egui::ScrollArea::horizontal().id_salt(key).auto_shrink([false, true]), ui, |ui| {
             ui.set_max_width(room);
             add(ui);
         });
-        return;
+        #[cfg(test)]
+        crate::layout_check::note_sideways(title, room, _out.content_size.x);
+    } else {
+        let left = ui.min_rect().left();
+        add(ui);
+        if ui.min_rect().right() > left + room + 1.0 {
+            #[cfg(test)]
+            crate::layout_check::note_sideways(title, room, ui.min_rect().right() - left);
+            if !settling {
+                // On a phone the cells are tight as it is.
+                held.fit = if held.fit == Fit::Full && ui.ctx().screen_rect().width() >= 640.0 { Fit::Tight } else { Fit::Slides };
+                held.settling = true;
+            }
+        }
     }
-    let left = ui.min_rect().left();
-    add(ui);
-    if ui.min_rect().right() > left + room + 1.0 {
-        ui.ctx().data_mut(|d| d.insert_temp(key, room));
-        ui.ctx().request_repaint();
+    TIGHT_CELLS.set(before);
+    if was != Some(held) {
+        ui.ctx().data_mut(|d| d.insert_temp(key, held));
+        if settling || held.settling {
+            ui.ctx().request_repaint();
+        }
     }
 }
 
