@@ -185,7 +185,7 @@ fn loot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, cols: &[&str]
                     if *c == "Code" && id == "bl4_gear" && cx.can_edit(&p) {
                         ui.horizontal(|ui| {
                             if let Some(code) = cx.text(&p) {
-                                if ui.small_button(tr("Copy")).on_hover_text(&code).clicked() {
+                                if crate::widgets::small_button(ui, tr("Copy")).on_hover_text(&code).clicked() {
                                     ui.ctx().copy_text(code);
                                 }
                             }
@@ -201,7 +201,7 @@ fn loot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, cols: &[&str]
                     if *c == "Code" {
                         match v.as_ref().and_then(Value::as_str) {
                             Some(code) => {
-                                if ui.small_button(tr("Copy")).on_hover_text(code).clicked() { // i18n-ok: a gear code
+                                if crate::widgets::small_button(ui, tr("Copy")).on_hover_text(code).clicked() { // i18n-ok: a gear code
                                     ui.ctx().copy_text(code.to_string());
                                 }
                             }

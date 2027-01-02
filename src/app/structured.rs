@@ -233,7 +233,7 @@ impl App {
         let tab = |ui: &mut egui::Ui, title: &str, selected: bool, edited: bool, tip: &str| -> bool {
             let mut r = ui.selectable_label(selected, title);
             if edited {
-                ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::MODIFIED);
+                ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::fg(ui, theme::MODIFIED));
                 r = r.on_hover_text(tr("Has changes"));
             } else if !tip.is_empty() {
                 r = r.on_hover_text(tip);
@@ -241,7 +241,7 @@ impl App {
             theme::mark_selected(ui, &r, selected);
             // On a phone the line of tabs slides: the open one is brought into view once.
             let shown = egui::Id::new("tab_in_view");
-            if selected && crate::touch::phone(ui) {
+            if selected && crate::touch::on() && narrow(ui) {
                 let before = ui.data_mut(|d| std::mem::replace(d.get_temp_mut_or_default::<String>(shown), title.to_string()));
                 if !crate::game_ui::same_tab(title, &before) {
                     r.scroll_to_me(Some(egui::Align::Center));
@@ -300,7 +300,7 @@ impl App {
         let hidden: Vec<&Item> = items.iter().zip(&shown).filter(|(_, shown)| !**shown).map(|(t, _)| t).collect();
         if !hidden.is_empty() {
             let dot = |ui: &egui::Ui, r: &egui::Response| {
-                ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::MODIFIED);
+                ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::fg(ui, theme::MODIFIED));
             };
             let m = ui.menu_button(trf("More tabs ({0})", &[&hidden.len()]), |ui| {
                 ScrollArea::vertical().show_list_fit(ui, "more_tabs", 480.0, |ui| {

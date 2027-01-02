@@ -668,7 +668,7 @@ fn new_systems_panel(ui: &mut Ui, cx: &mut GameCtx, ids: &[String], placing: &mu
             ui.horizontal_wrapped(|ui| {
                 super::note_edited(ui);
                 ui.label(trf("New: {0}", &[&format!("{}  \u{00B7}  {}", n.name, label(&n.star))]));
-                if ui.small_button(tr("Undo")).on_hover_text(tr("Don't add this system")).clicked() {
+                if crate::widgets::small_button(ui, tr("Undo")).on_hover_text(tr("Don't add this system")).clicked() {
                     drop = Some(i);
                 }
             });
@@ -798,7 +798,7 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
                         ui.label(label(class)); // i18n-ok: a class id, made readable
                         ui.label(size.to_string());
                         ui.weak("\u{2014}");
-                        if ui.small_button(tr("Undo")).on_hover_text(tr("Don't add this body")).clicked() {
+                        if crate::widgets::small_button(ui, tr("Undo")).on_hover_text(tr("Don't add this body")).clicked() {
                             drop = Some(i);
                         }
                         ui.weak("\u{2014}");
@@ -1322,7 +1322,7 @@ fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[Str
                 ui.horizontal_wrapped(|ui| {
                     super::note_edited(ui);
                     ui.label(trf("New: {0}", &[&adding.iter().map(|k| label(k)).collect::<Vec<_>>().join(", ")]));
-                    if ui.small_button(tr("Undo")).on_hover_text(tr("Don't add these deposits")).clicked() {
+                    if crate::widgets::small_button(ui, tr("Undo")).on_hover_text(tr("Don't add these deposits")).clicked() {
                         cx.set(&np, Value::from(""));
                     }
                 });
