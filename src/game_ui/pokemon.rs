@@ -329,6 +329,7 @@ fn bag_pocket(ui: &mut Ui, cx: &mut GameCtx, p: &str, t: usize) {
     // In two columns where the window is wide; on a phone the item box gives up some width.
     super::row_columns(ui, 520.0, shown.len(), |ui, range, col| {
         let item_w = (ui.available_width() - 170.0).clamp(120.0, 200.0);
+        let narrow = crate::widgets::narrow(ui) && !crate::touch::on();
         egui::Grid::new(("pk_bag", t, col)).num_columns(3).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
             for k in &shown[range] {
                 let sp = join(p, k);
@@ -337,7 +338,9 @@ fn bag_pocket(ui: &mut Ui, cx: &mut GameCtx, p: &str, t: usize) {
                 ui.horizontal(|ui| {
                     if cx.get(&format!("{sp}/Quantity")).is_some() {
                         ui.weak("\u{00D7}");
-                        cx.editor_named(ui, &format!("{sp}/Quantity"), 50.0, k);
+                        let mut count = || cx.editor_named(ui, &format!("{sp}/Quantity"), 50.0, k);
+                        // Like the cells of other tables, without a limit under the box.
+                        if narrow { crate::widgets::compact(count) } else { count() }
                     }
                 });
                 ui.end_row();

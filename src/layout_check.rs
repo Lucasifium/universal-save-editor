@@ -71,6 +71,19 @@ thread_local! {
     static SIDEWAYS: std::cell::RefCell<Vec<(String, f32, f32)>> = const { std::cell::RefCell::new(vec![]) };
 }
 
+thread_local! {
+    /// The limits shown after or under number boxes, and the boxes.
+    static LIMITS: std::cell::RefCell<(Vec<(egui::Rect, String)>, Vec<egui::Rect>)> = const { std::cell::RefCell::new((vec![], vec![])) };
+}
+
+pub(crate) fn note_limit(at: egui::Rect, text: &str) {
+    LIMITS.with(|l| l.borrow_mut().0.push((at, text.to_string())));
+}
+
+pub(crate) fn note_box(at: egui::Rect) {
+    LIMITS.with(|l| l.borrow_mut().1.push(at));
+}
+
 /// Called for each panel with more in it than its width holds.
 pub(crate) fn note_sideways(title: &str, room: f32, content: f32) {
     if content > room + 1.0 {
@@ -871,6 +884,44 @@ fn no_table_driven_screen_shows_a_value_twice() {
         }
     }
     assert!(report.is_empty(), "{} screens show a value twice:\n{}", report.len(), report.join("\n"));
+}
+
+/// In a narrow window, where the limit of a number is under its box, the next row leaves room for it.
+#[test]
+fn no_box_covers_the_limit_above_it() {
+    crate::i18n::set(Some("en"));
+    let mut all = fixtures(&new_ctx());
+    if let Ok(o) = std::env::var("LAYOUT_ONLY") {
+        all.retain(|f| f.name.contains(&o));
+    }
+    let all = &all;
+    let found: Vec<(usize, Vec<String>)> = std::thread::scope(|sc| {
+        let jobs: Vec<_> = [360.0, 420.0, 500.0].into_iter().map(|w| sc.spawn(move || {
+            crate::i18n::set(Some("en"));
+            let ctx = new_ctx();
+            let (mut seen, mut bad) = (0, vec![]);
+            for f in all {
+                ctx.memory_mut(|m| m.data = Default::default());
+                for _ in 0..4 {
+                    LIMITS.take();
+                    draw_high(&ctx, f, w, 40_000.0, None);
+                }
+                let (limits, boxes) = LIMITS.take();
+                seen += limits.len();
+                for (at, text) in limits {
+                    if let Some(b) = boxes.iter().find(|b| b.shrink(1.0).intersects(at)) {
+                        bad.push(format!("{} at {w}: the limit {text} at {at:?} is under the box at {b:?}", f.name));
+                    }
+                }
+            }
+            (seen, bad)
+        })).collect();
+        jobs.into_iter().map(|j| j.join().expect("no screen panics")).collect()
+    });
+    let bad: Vec<&String> = found.iter().flat_map(|f| &f.1).collect();
+    println!("{} limits seen", found.iter().map(|f| f.0).sum::<usize>());
+    assert!(found.iter().all(|f| f.0 > 100), "too few limits drawn to check anything");
+    assert!(bad.is_empty(), "{} limits are covered:\n{}", bad.len(), bad.iter().take(200).map(|b| b.as_str()).collect::<Vec<_>>().join("\n"));
 }
 
 /// In a window between a phone's and a desktop's width, no open tab scrolls sideways.

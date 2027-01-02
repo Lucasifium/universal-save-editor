@@ -880,7 +880,7 @@ fn quick_strip(ui: &mut Ui) {
         ui.horizontal_wrapped(|ui| {
             ui.label(RichText::new(tr("Quick actions")).family(theme::semibold_family()));
             for a in &list {
-                let mut r = ui.add_enabled(a.enabled, egui::Button::new(tr_any(&a.label)));
+                let mut r = widgets::button_if(ui, a.enabled, egui::Button::new(tr_any(&a.label)));
                 if !a.tip.is_empty() {
                     r = r.on_hover_text(tr_any(&a.tip));
                 }
@@ -1644,7 +1644,9 @@ impl GameCtx<'_> {
                 o.edit
             }
         };
-        let out = if dup == 0 { ui.horizontal(body).inner } else { ui.push_id(("dup", dup), |ui| ui.horizontal(body).inner).inner };
+        let below = editable && choices.is_none() && widgets::limit_below(ui, self.tree, p, &v, opts.most);
+        let body = |ui: &mut Ui| row_cell(ui, below, body);
+        let out = if dup == 0 { body(ui) } else { ui.push_id(("dup", dup), body).inner };
         if let Some(nv) = out {
             let nv = match (gm, &nv) {
                 (Some(_), Value::Number(n)) => Value::String(format!("{:.6}", n.as_f64().unwrap_or(0.0))),
@@ -1690,6 +1692,11 @@ impl GameCtx<'_> {
         self.grid_row_to(ui, label, p, width, right);
     }
 
+    /// Whether the box of the value at `p` has its limit on a line under it (see [`row_cell`]).
+    pub fn limit_below(&self, ui: &Ui, p: &str) -> bool {
+        self.can_edit(p) && self.get(p).is_some_and(|v| widgets::limit_below(ui, self.tree, p, v, self.most(p)))
+    }
+
     /// `grid_row_as_is` in a grid that ends at `right`.
     fn grid_row_to(&mut self, ui: &mut Ui, label: &str, p: &str, width: f32, right: f32) {
         if self.get(p).is_none() {
@@ -1697,9 +1704,11 @@ impl GameCtx<'_> {
         }
         // Lists like this mix small limits with amounts of money.
         let beside = widgets::beside_box_up_to(ui, "9,999,999");
-        if crate::touch::phone(ui) {
+        // With the limit under the box the row is taller, and both start at its top.
+        let below = self.limit_below(ui, p);
+        if below || crate::touch::phone(ui) {
             // A long name takes more lines, so that the box and the button beside it stay in sight.
-            let room = right - ui.cursor().left() - 12.0 - beside - 64.0;
+            let room = right - ui.cursor().left() - 12.0 - if below { width + 24.0 } else { beside + 64.0 };
             let font = egui::TextStyle::Body.resolve(ui.style());
             let words = ui.fonts(|f| f.layout(label.to_string(), font, Color32::WHITE, room.max(90.0)).size());
             ui.vertical(|ui| {
@@ -1711,7 +1720,7 @@ impl GameCtx<'_> {
         } else {
             self.label_as_is(ui, label, p);
         }
-        ui.horizontal(|ui| {
+        let editor = |ui: &mut Ui| {
             if crate::touch::phone(ui) {
                 // The grid offers the width of a column here; the row goes on to the edge.
                 ui.set_max_width((right - ui.cursor().left()).max(120.0));
@@ -1719,7 +1728,8 @@ impl GameCtx<'_> {
             // The box gives way to the bigger buttons beside it.
             let width = if crate::touch::on() { width.min((ui.available_width() - beside).max(64.0)) } else { width };
             self.editor_named(ui, p, width, label)
-        });
+        };
+        row_cell(ui, below, editor);
         ui.end_row();
     }
 
@@ -2540,6 +2550,12 @@ pub fn fit_grid(ui: &Ui, id: impl std::hash::Hash, cols: usize, spacing: [f32; 2
 /// them past a phone's edge.
 pub fn row_grid(ui: &Ui, id: impl std::hash::Hash, spacing: [f32; 2], widest: f32) -> egui::Grid {
     egui::Grid::new(id).num_columns(2).spacing(spacing).max_col_width((ui.available_width() - widest - spacing[0] - widgets::beside_box(ui)).max(90.0))
+}
+
+/// One line of controls in a cell of a grid. A grid centres what starts out one line high, so with
+/// the limit under its box (`below`) it reached into the next row: that starts at the top instead.
+pub fn row_cell<R>(ui: &mut Ui, below: bool, add: impl FnOnce(&mut Ui) -> R) -> R {
+    if below { ui.vertical(|ui| ui.horizontal(add).inner).inner } else { ui.horizontal(add).inner }
 }
 
 /// A heading for a `fit_grid` column: one line, shortened with "…" when the column is narrower than
