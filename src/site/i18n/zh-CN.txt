@@ -225,8 +225,8 @@ Will the game still load an edited save?
 The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
 = 编辑器会按游戏自己的格式写回存档，并在替换任何文件之前重新读取新文件进行检查。下载版还会先备份旧文件，如果游戏不接受某个修改，可以在<em>备份</em>里恢复。不过，游戏仍可能被它从未预料到的数值卡住，比如你本不该拥有的物品，所以每次少改一点。
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
-= 可以。有 Windows、Linux 和 macOS 的下载版。在 Linux 和 Steam Deck 上，<em>查找我的游戏存档</em>还会查找 Steam Play 存放 Windows 游戏存档的 Proton 和 Wine 文件夹。
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games. The downloads also work with a game controller, and the window fits the Deck's screen.
+= 可以。有 Windows、Linux 和 macOS 的下载版。在 Linux 和 Steam Deck 上，<em>查找我的游戏存档</em>还会查找 Steam Play 存放 Windows 游戏存档的 Proton 和 Wine 文件夹。下载版也支持游戏手柄，窗口适合 Deck 的屏幕。
 
 Is there an Android app?
 = 有 Android 应用吗？

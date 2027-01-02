@@ -225,8 +225,8 @@ Will the game still load an edited save?
 The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
 = Der Editor schreibt den Spielstand im eigenen Format des Spiels zurück und liest die neue Datei zur Prüfung wieder ein, bevor etwas ersetzt wird. Die Download-Version sichert außerdem zuerst die alte Datei. Gefällt dem Spiel eine Änderung nicht, stellst du sie unter <em>Sicherungen</em> wieder her. Ein Spiel kann trotzdem über einen Wert stolpern, mit dem es nie rechnet, etwa einen Gegenstand, den du noch gar nicht haben kannst. Ändere deshalb lieber wenig auf einmal.
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
-= Ja. Es gibt Downloads für Windows, Linux und macOS. Unter Linux und auf dem Steam Deck sucht <em>Spielstände meines Spiels finden</em> auch in den Proton- und Wine-Ordnern, in denen Steam Play die Spielstände von Windows-Spielen ablegt.
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games. The downloads also work with a game controller, and the window fits the Deck's screen.
+= Ja. Es gibt Downloads für Windows, Linux und macOS. Unter Linux und auf dem Steam Deck sucht <em>Spielstände meines Spiels finden</em> auch in den Proton- und Wine-Ordnern, in denen Steam Play die Spielstände von Windows-Spielen ablegt. Die Downloads lassen sich auch mit einem Gamecontroller bedienen, und das Fenster passt auf den Bildschirm des Decks.
 
 Is there an Android app?
 = Gibt es eine Android-App?

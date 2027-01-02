@@ -225,8 +225,8 @@ Will the game still load an edited save?
 The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
 = エディターはセーブデータをゲーム本来の形式で書き戻し、何かを置き換える前に新しいファイルを読み直して確認します。ダウンロード版は先に古いファイルもバックアップするので、ゲームが変更を受け付けなければ<em>バックアップ</em>から元に戻せます。それでも、まだ手に入らないはずのアイテムのように、ゲームが想定していない値でつまずくことはあるので、少しずつ変更してください。
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
-= はい。Windows、Linux、macOS向けのダウンロードがあります。LinuxとSteam Deckでは、<em>自分のゲームのセーブデータを探す</em>がSteam PlayでWindowsゲームのセーブデータが置かれるProtonとWineのフォルダーも探します。
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games. The downloads also work with a game controller, and the window fits the Deck's screen.
+= はい。Windows、Linux、macOS向けのダウンロードがあります。LinuxとSteam Deckでは、<em>自分のゲームのセーブデータを探す</em>がSteam PlayでWindowsゲームのセーブデータが置かれるProtonとWineのフォルダーも探します。ダウンロード版はゲームコントローラーでも操作でき、ウィンドウはDeckの画面に収まります。
 
 Is there an Android app?
 = Androidアプリはありますか？

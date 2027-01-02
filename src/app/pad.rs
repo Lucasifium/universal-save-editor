@@ -826,7 +826,7 @@ impl App {
         p.hline(bar.x_range(), bar.top(), v.widgets.noninteractive.bg_stroke);
         let mut x = bar.left() + 12.0;
         for (glyphs, label) in items {
-            let text = p.layout_no_wrap(label.into(), egui::FontId::proportional(15.0), v.text_color());
+            let text = p.layout_no_wrap(label.into(), egui::FontId::proportional(theme::size::BODY), v.text_color());
             let w: f32 = glyphs.iter().map(|g| glyph_width(*g) + 4.0).sum::<f32>() + 3.0 + text.size().x;
             // In a narrow window the last ones are left out.
             if x + w > bar.right() - 8.0 {

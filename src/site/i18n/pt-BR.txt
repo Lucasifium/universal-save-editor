@@ -225,8 +225,8 @@ Will the game still load an edited save?
 The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
 = O editor grava o save de volta no formato do próprio jogo e lê o arquivo novo para conferir antes de substituir qualquer coisa. O download também faz antes um backup do arquivo antigo, então se o jogo não gostar de uma mudança, restaure em <em>Backups</em>. Mesmo assim um jogo pode se confundir com um valor que nunca espera, como um item que você ainda não pode ter, então mude um pouco de cada vez.
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
-= Sim. Há downloads para Windows, Linux e macOS. No Linux e no Steam Deck, <em>Encontrar os saves do meu jogo</em> também procura nas pastas do Proton e do Wine onde o Steam Play guarda os saves dos jogos de Windows.
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games. The downloads also work with a game controller, and the window fits the Deck's screen.
+= Sim. Há downloads para Windows, Linux e macOS. No Linux e no Steam Deck, <em>Encontrar os saves do meu jogo</em> também procura nas pastas do Proton e do Wine onde o Steam Play guarda os saves dos jogos de Windows. Os downloads também funcionam com controle, e a janela cabe na tela do Deck.
 
 Is there an Android app?
 = Existe um aplicativo para Android?
