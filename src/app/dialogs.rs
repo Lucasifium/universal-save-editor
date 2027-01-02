@@ -73,7 +73,7 @@ impl App {
         modal(ctx, tr("Back up and start a new game"), |ui| {
             ui.label(tr("The save is backed up under this name and then removed, so the game starts a new game. Restore the backup later to come back to it."));
             ui.add_space(6.0);
-            let r = ui.add(TextEdit::singleline(&mut text).hint_text(tr("for example: first run")).desired_width(280.0));
+            let r = ui.add(crate::widgets::line_edit(&mut text).hint_text(tr("for example: first run")).desired_width(280.0));
             r.request_focus();
             let ready = !text.trim().is_empty();
             if r.lost_focus() && ready && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
@@ -109,7 +109,7 @@ impl App {
         modal(ctx, tr("Back up this save"), |ui| {
             ui.label(tr("Backs up the save as it is on disk now, without unsaved changes. The backup is kept until you delete it."));
             ui.add_space(6.0);
-            let r = ui.add(TextEdit::singleline(&mut text).hint_text(tr("for example: before the final boss")).desired_width(280.0));
+            let r = ui.add(crate::widgets::line_edit(&mut text).hint_text(tr("for example: before the final boss")).desired_width(280.0));
             r.request_focus();
             if r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 choice = Some(true);
@@ -171,7 +171,7 @@ impl App {
         let dirty = self.dirty;
         let newest_dir = versions.first().and_then(|v| v.path.parent()).map(Path::to_path_buf);
         let opened = crate::widgets::just_opened(ctx, "save_manager");
-        egui::Window::new(tr("Save manager")).open(&mut open).collapsible(false).default_pos(super::modal::start_pos(ctx, fit(ctx, 760.0))).default_width(fit(ctx, 760.0)).max_width(fit(ctx, 900.0)).show(ctx, |ui| {
+        let shown = egui::Window::new(super::modal::fitted_title(ctx, tr("Save manager"))).open(&mut open).collapsible(false).default_pos(super::modal::start_pos(ctx, fit(ctx, 760.0))).default_width(fit(ctx, 760.0)).max_width(fit(ctx, 900.0)).show(ctx, |ui| {
             ui.label(RichText::new(file_name(&path)).strong());
             if !path.exists() {
                 ui.label(RichText::new(tr("There is no save file here right now. The game makes a new one when you save in it, or restore a backup below to put one back.")).color(theme::fg(ui, theme::WARN)));
@@ -195,7 +195,7 @@ impl App {
             }
             ui.add_space(6.0);
             ui.horizontal_wrapped(|ui| {
-                let typed = ui.add(TextEdit::singleline(&mut name).hint_text(tr("backup name, e.g. first run")).desired_width(260.0));
+                let typed = ui.add(crate::widgets::line_edit(&mut name).hint_text(tr("backup name, e.g. first run")).desired_width(260.0));
                 if opened {
                     typed.request_focus();
                 }
@@ -295,6 +295,7 @@ impl App {
             ui.separator();
             tool_act = self.backup_tools.ui(ui, &path, &versions, has_doc && dirty);
         });
+        super::modal::close_corner(ctx, &shown, &mut open);
         if let Some(a) = tool_act.take() {
             self.backup_act(a, &path);
         }
@@ -365,7 +366,7 @@ impl App {
             }
             ui.add_space(6.0);
             ui.label(tr("Change it to:"));
-            ui.add(TextEdit::singleline(&mut text).hint_text(tr("17-digit Steam ID or account number")).desired_width(280.0));
+            ui.add(crate::widgets::line_edit(&mut text).hint_text(tr("17-digit Steam ID or account number")).desired_width(280.0));
             if !locals.is_empty() {
                 ui.horizontal_wrapped(|ui| {
                     ui.weak(tr("Accounts on this computer:"));
@@ -497,7 +498,7 @@ impl App {
             ui.label(tr("Some games encrypt their saves with a password built into the game."));
             ui.weak(tr("Supported: Easy Save 3 (Unity) and Godot encrypted files. Easy Save's default password is tried automatically."));
             ui.add_space(6.0);
-            let r = ui.add(TextEdit::singleline(&mut text).hint_text(tr("password")).desired_width(280.0));
+            let r = ui.add(crate::widgets::line_edit(&mut text).hint_text(tr("password")).desired_width(280.0));
             r.request_focus();
             if r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter)) {
                 choice = Some(true);

@@ -2,10 +2,10 @@
 
 ## Unreleased
 
-- Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one.
+- Backups now say what the save after them changed, such as "Gil 1,234 to 99,999", so you can pick the right one. Exported backups keep this.
 - The Save manager lists the original save (the .bak file) along with the other backups.
 - Times are shown in your computer's time zone.
-- The "Save changes?" list uses the same value names as the dedicated editor, and warns about very large amounts only when you enter one.
+- The "Save changes?" list uses the same value names as the dedicated editor, and warns about very large amounts only when you enter one. So does the hint of a value.
 - Fixed: counts of one no longer read "1 backups" and the like.
 - Fixed: saving an Xbox app save no longer leaves a .bak file in the folder the Xbox app syncs.
 - Quick action buttons use the same words from screen to screen (Unlock all, Max all, Fill all), and counts in headings are written the same way.
@@ -25,7 +25,13 @@
 - New High contrast theme, in Preferences and the View menu.
 - "Something wrong with this editor?" at the bottom of a game's editor opens a report form with the game and version filled in.
 - The game list marks only the games without a dedicated editor, instead of putting a badge on every row.
+- On a touch screen, and so in the Android app, buttons, boxes and switches are big enough to tap. Numbers with a known limit have a Max button, a tap on a value's name shows its notes, and holding a value opens its menu.
+- On a phone the tabs of a dedicated editor are one line that slides sideways and the find box opens from a button, so the values start near the top.
+- The tabs of a dedicated editor stay on one line. Those that don't fit are under "More tabs", with a dot when one of them has changes.
+- In a narrow window the limit of a number is shown under its box. It used to be left out.
 - Fixed: the Tab key could not get past the Save button while there was nothing to save.
+- Fixed: in a small window some tables and long lists were cut off at the right edge, with a scroll bar over their last row. They now fit.
+- The dimmed Save, Undo and Redo buttons and the small line at the bottom are easier to read.
 
 ## 1.2.2
 

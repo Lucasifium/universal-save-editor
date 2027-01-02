@@ -158,7 +158,7 @@ impl Tools {
                     ui.label(trf("For games that keep a save as several files: backs up every file in {0} as one backup ({1} files, {2}). Restoring puts the folder back exactly as it was.", &[&dir.display(), &c.files.len(), &size(c.bytes)]));
                     ui.weak(tr("These backups are kept in the editor's own backups folder, never in the save folder."));
                     ui.horizontal_wrapped(|ui| {
-                        let typed = ui.add(TextEdit::singleline(&mut self.folder_name).hint_text(tr("backup name, e.g. before the boss")).desired_width(fit(ui.ctx(), 260.0)));
+                        let typed = ui.add(crate::widgets::line_edit(&mut self.folder_name).hint_text(tr("backup name, e.g. before the boss")).desired_width(fit(ui.ctx(), 260.0)));
                         crate::widgets::named(typed, egui::WidgetType::TextEdit, tr("backup name, e.g. before the boss"));
                         let ready = !self.folder_name.trim().is_empty() && !c.files.is_empty();
                         if ui.add_enabled(ready, egui::Button::new(tr("Back up the whole folder"))).on_disabled_hover_text(tr("Type a name for the backup first")).clicked() {
@@ -421,7 +421,7 @@ impl App {
         let cap_gb = self.settings.backup_cap_gb;
         let t = &mut self.backup_tools;
         let Some(s) = t.survey.as_ref() else { return };
-        egui::Window::new(tr("Backup space")).open(&mut open).collapsible(false).default_pos(super::modal::start_pos(ctx, fit(ctx, 600.0))).default_width(fit(ctx, 600.0)).max_width(fit(ctx, 900.0)).show(ctx, |ui| {
+        let shown = egui::Window::new(super::modal::fitted_title(ctx, tr("Backup space"))).open(&mut open).collapsible(false).default_pos(super::modal::start_pos(ctx, fit(ctx, 600.0))).default_width(fit(ctx, 600.0)).max_width(fit(ctx, 900.0)).show(ctx, |ui| {
             // With nothing counted, "0 bytes in all: 0 backups of 0 saves" only repeats the line below.
             if !s.saves.is_empty() {
                 ui.label(RichText::new(trf("Backups take {0} in all. Backups: {1}. Saves: {2}.", &[&size(s.bytes), &s.files, &s.saves.len()])).strong());
@@ -467,6 +467,7 @@ impl App {
             ui.weak(tr("Only automatic backups are deleted. Named backups, and the newest automatic backup of every save, are always kept."));
             ui.horizontal_wrapped(|ui| {
                 ui.label(tr("Delete automatic backups older than"));
+                widgets::wrap_combo(ui, age_text(t.clean_days).as_ref());
                 egui::ComboBox::from_id_salt("clean_days").selected_text(age_text(t.clean_days)).show_named(ui, tr("Delete automatic backups older than"), |ui| {
                     for d in AGES {
                         if ui.selectable_label(t.clean_days == d, age_text(d)).clicked() {
@@ -482,6 +483,7 @@ impl App {
             ui.add_space(4.0);
             ui.horizontal_wrapped(|ui| {
                 ui.label(tr("Limit all backups to"));
+                widgets::wrap_combo(ui, cap_text(cap_gb).as_ref());
                 egui::ComboBox::from_id_salt("backup_cap").selected_text(cap_text(cap_gb)).show_named(ui, tr("Limit all backups to"), |ui| {
                     for gb in space::CAP_CHOICES_GB {
                         if ui.selectable_label(cap_gb == gb, cap_text(gb)).clicked() {
@@ -511,7 +513,7 @@ impl App {
                 } else {
                     let bytes: u64 = list.iter().map(|v| v.size).sum();
                     ui.label(RichText::new(trf("This deletes {0} automatic backups ({1}). They can't be brought back.", &[&list.len(), &size(bytes)])).color(theme::fg(ui, theme::WARN)));
-                    ui.horizontal(|ui| {
+                    ui.horizontal_wrapped(|ui| {
                         if ui.button(tr("Delete them")).clicked() {
                             confirm_now = Some(c);
                         }
@@ -548,6 +550,7 @@ impl App {
         if let Some(d) = reveal {
             platform::reveal(&d);
         }
+        super::modal::close_corner(ctx, &shown, &mut open);
         if !open {
             self.backup_tools.space_open = false;
             self.backup_tools.clean_confirm = None;

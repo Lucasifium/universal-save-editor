@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = oppure fai clic destro su un valore › Incolla qui
 
+or hold a value's name › Paste here
+= oppure tieni premuto il nome di un valore › Incolla qui
+
 Forget the copied values
 = Dimentica i valori copiati
 
@@ -38111,8 +38114,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = Il file di salvataggio accetta da {0} a {1} (il gioco potrebbe aspettarsi meno). Clic destro per il massimo.
 
+The save file accepts {0} to {1} (the game may expect less).
+= Il file di salvataggio accetta da {0} a {1} (il gioco potrebbe aspettarsi meno).
+
 The most the game allows is {0}. Right-click for Max.
 = Il massimo consentito dal gioco è {0}. Clic destro per il massimo.
+
+The most the game allows is {0}.
+= Il massimo consentito dal gioco è {0}.
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = Il limite del gioco non è noto. Numeri molto alti possono causare problemi nel gioco.
@@ -85450,6 +85459,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = Testo bianco su nero, con bordi più chiari attorno a pulsanti e caselle.
 
+More tabs ({0})
+= Altre schede ({0})
+
 More buttons
 = Altri pulsanti
 
@@ -86910,3 +86922,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = Sblocca ogni {0}
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= L'editor non è riuscito ad avviarsi perché questo computer non ha una grafica OpenGL 2.0 funzionante. Succede nelle macchine virtuali, nelle sessioni di desktop remoto e sui PC senza driver grafico. Installa il driver del produttore della tua scheda grafica oppure usa la versione per browser su universalsaveeditor.com/app.

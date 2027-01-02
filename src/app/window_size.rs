@@ -18,10 +18,12 @@ pub fn sane(size: [f32; 2]) -> Option<[f32; 2]> {
 }
 
 /// The size the window opens at: the remembered one, unless a picture of the window is being
-/// taken at a set height (`SAVE_EDITOR_SHOT_HEIGHT`), which always uses the standard width.
+/// taken at a set height (`SAVE_EDITOR_SHOT_HEIGHT`), which uses the standard width or that in
+/// `SAVE_EDITOR_SHOT_WIDTH`.
 pub fn initial(settings: &Settings) -> [f32; 2] {
     if let Some(h) = std::env::var("SAVE_EDITOR_SHOT_HEIGHT").ok().and_then(|h| h.parse::<f32>().ok()) {
-        return [1150.0, h.clamp(400.0, 4000.0)];
+        let w = std::env::var("SAVE_EDITOR_SHOT_WIDTH").ok().and_then(|w| w.parse::<f32>().ok()).unwrap_or(1150.0);
+        return [w.clamp(320.0, 4000.0), h.clamp(400.0, 4000.0)];
     }
     settings.window_size.and_then(sane).unwrap_or([1150.0, 760.0])
 }

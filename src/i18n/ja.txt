@@ -13737,6 +13737,9 @@ Writes the copied values to the same places in this save. One Undo takes it back
 or right-click a value › Paste here
 = または、値を右クリック › ここに貼り付け
 
+or hold a value's name › Paste here
+= または、値の名前を長押し › ここに貼り付け
+
 Forget the copied values
 = コピーした値を破棄
 
@@ -38123,8 +38126,14 @@ Templates folder: {0}
 The save file accepts {0} to {1} (the game may expect less). Right-click for Max.
 = セーブファイルは {0} から {1} まで受け付けます（ゲームの想定はもっと小さいかもしれません）。右クリックで最大値。
 
+The save file accepts {0} to {1} (the game may expect less).
+= セーブファイルは {0} から {1} まで受け付けます（ゲームの想定はもっと小さいかもしれません）。
+
 The most the game allows is {0}. Right-click for Max.
 = ゲームで許される最大値は {0} です。右クリックで最大値。
+
+The most the game allows is {0}.
+= ゲームで許される最大値は {0} です。
 
 The game's own limit isn't known. Very high numbers may cause trouble in the game.
 = ゲーム側の上限はわかっていません。極端に大きい数値はゲームで問題を起こすことがあります。
@@ -85452,6 +85461,9 @@ High contrast
 White text on black, with brighter edges around buttons and boxes.
 = 黒地に白い文字で、ボタンや入力欄の枠が明るくなります。
 
+More tabs ({0})
+= その他のタブ ({0})
+
 More buttons
 = その他のボタン
 
@@ -86912,3 +86924,6 @@ Fill all scrap items to 200
 
 Unlock all {0}
 = すべての{0}をアンロック
+
+The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
+= このコンピューターでは OpenGL 2.0 のグラフィックスが動作していないため、エディターを起動できませんでした。仮想マシンやリモートデスクトップ、グラフィックドライバーのない PC で起こります。グラフィックスカードのメーカーのドライバーをインストールするか、代わりに universalsaveeditor.com/app のブラウザー版を使ってください。

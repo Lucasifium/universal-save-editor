@@ -365,7 +365,8 @@ right-click any value › *Paste here* for a single value. A paste is one Undo s
   **Raw JSON**: edit JSON text directly.
 - **Dedicated editors**: each section of a dedicated editor (Character, Inventory, Materials…) is its own tab above
   the editor, marked with a dot when it holds a change; the *Advanced* tab at the end has the
-  Values, Tree and Raw views (Ctrl+PageDown / Ctrl+PageUp step through the tabs). Save-wide actions (Max crafting materials, Max upgrade materials, fill, unlock)
+  Values, Tree and Raw views (Ctrl+PageDown / Ctrl+PageUp step through the tabs). Tabs that don't
+  fit on one line are in the *More tabs* menu before it. Save-wide actions (Max crafting materials, Max upgrade materials, fill, unlock)
   sit in one *Quick actions* strip at the top; Ctrl+F finds and highlights a label on the screen.
   Things a save keeps as a list of ids (Blasphemous's rosary beads, for one) show as an A to Z list
   of ticks by name: tick to add one, untick to take it out; story and quest items and anything worn
@@ -466,9 +467,15 @@ compression, encryption and checksums.
   then *Undo* and *Redo* show only their icons. A long file name is cut in the middle; point at it
   for the whole path.
 - **Phone-size windows** (the Android app, a narrow browser window): the menus fold into one ☰
-  button so the toolbar is a single line, dedicated editor tabs wrap onto extra lines (a tab is marked when it
-  holds a change), and header tiles sit two to a row with
+  button so the toolbar is a single line, dedicated editor tabs wrap onto extra lines with a mouse and
+  slide sideways on a touch screen (a tab is marked when it holds a change), and header tiles sit two to a row with
   their − and + buttons.
+- **Touch screens** (always in the Android app, elsewhere after the first tap until the mouse moves
+  again): buttons, boxes and switches are big enough for a finger. A number with a known highest value has
+  a **Max** button beside it (in a tight table, in the bottom corner while you type), and on a phone that place holds the button that takes your change back once
+  you have changed the value. Tap the name of a value to see its limit and other notes, hold a button to
+  see what it does, and hold a value for the menu a right click opens. On a phone the tabs of a dedicated
+  editor are one line that slides sideways, with the find box behind the magnifying glass.
 
 ## Safety
 
