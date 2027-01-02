@@ -758,6 +758,7 @@ pub(super) const FEATURES: &[&str] = &[
     "You can open several saves in tabs and copy a value, or a whole inventory, from one to another.",
     "It can set, add to or multiply many values at once, and keep a set of changes as a preset for your next save.",
     "Menus and messages come in 13 languages and follow your system language.",
+    "You can pick the editor's colours from ready-made looks or set your own.",
     "Unity games that keep coins and unlocks in PlayerPrefs, Flash <code>.sol</code> files and Haxe saves open with every value by name.",
     "PlayStation 1 and 2 memory cards, Dreamcast VMU files and Sega Saturn saves open one save at a time and are written back into the card.",
     "About 2,400 PlayStation, PSP, Vita and Dreamcast games have cheat patches from the Apollo collection built in, and encrypted saves from about 80 PS3, PS4, PSP and Vita games open ready to edit.",

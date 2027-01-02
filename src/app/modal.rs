@@ -137,7 +137,7 @@ pub(super) fn wrap_dialog_tab(ctx: &egui::Context, raw: &mut egui::RawInput) {
 /// Focus starts on Cancel, and Tab goes round the three.
 pub(super) fn save_discard_cancel(ui: &mut egui::Ui, save: &str, discard: &str) -> Option<u8> {
     let mut choice = None;
-    let first = ui.add(egui::Button::new(RichText::new(save).color(theme::ON_ACCENT)).fill(theme::ACCENT));
+    let first = ui.add(egui::Button::new(RichText::new(save).color(theme::on_accent())).fill(theme::accent()));
     if first.clicked() {
         choice = Some(0);
     }

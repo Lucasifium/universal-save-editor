@@ -719,7 +719,7 @@ fn pin_button(ui: &mut Ui, pinned: bool, row_hovered: bool) -> egui::Response {
     };
     let resp = widgets::named(resp, egui::WidgetType::Button, name).on_hover_text(tip);
     let color = if pinned {
-        theme::fg(ui, theme::ACCENT)
+        theme::fg(ui, theme::accent())
     } else if resp.hovered() || resp.has_focus() {
         ui.visuals().strong_text_color()
     } else if row_hovered {

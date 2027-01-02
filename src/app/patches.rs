@@ -222,7 +222,7 @@ impl App {
                 ui.add_space(6.0);
                 ui.horizontal(|ui| {
                     let n = p.ticked();
-                    if ui.add_enabled(n > 0, egui::Button::new(RichText::new(if n == 1 { tr("Apply 1 code").to_string() } else { trf("Apply {0} codes", &[&n]) }).color(theme::ON_ACCENT)).fill(theme::ACCENT)).clicked() {
+                    if ui.add_enabled(n > 0, egui::Button::new(RichText::new(if n == 1 { tr("Apply 1 code").to_string() } else { trf("Apply {0} codes", &[&n]) }).color(theme::on_accent())).fill(theme::accent())).clicked() {
                         choice = Some(true);
                     }
                     if ui.button(tr("Close")).clicked() {

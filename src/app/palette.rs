@@ -70,6 +70,7 @@ pub(super) enum Cmd {
     ThemeLight,
     ThemeContrast,
     ThemeSystem,
+    Colors,
     DecodedAsHex,
     LocateData,
     Decrypt,
@@ -127,6 +128,7 @@ pub(super) const COMMANDS: &[Cmd] = &[
     Cmd::ThemeLight,
     Cmd::ThemeContrast,
     Cmd::ThemeSystem,
+    Cmd::Colors,
     Cmd::DecodedAsHex,
     Cmd::LocateData,
     Cmd::Decrypt,
@@ -191,6 +193,7 @@ impl Cmd {
             Cmd::ThemeLight => tx("Light"),
             Cmd::ThemeContrast => tx("High contrast"),
             Cmd::ThemeSystem => tx("Same as the system"),
+            Cmd::Colors => tx("Colours\u{2026}"),
             Cmd::DecodedAsHex => tx("Show decoded data as hex"),
             Cmd::LocateData => tx("Locate game data folder (RPG Maker names)\u{2026}"),
             Cmd::Decrypt => tx("Decrypt with password\u{2026}"),
@@ -330,7 +333,7 @@ impl Cmd {
                 }
                 true
             }
-            Cmd::ShowAdvanced | Cmd::ShowRawKeys | Cmd::ChangesPanel | Cmd::ReviewBeforeSave | Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem => true,
+            Cmd::ShowAdvanced | Cmd::ShowRawKeys | Cmd::ChangesPanel | Cmd::ReviewBeforeSave | Cmd::ThemeDark | Cmd::ThemeLight | Cmd::ThemeContrast | Cmd::ThemeSystem | Cmd::Colors => true,
             Cmd::OpenInPlace => {
                 #[cfg(target_arch = "wasm32")]
                 {
@@ -878,6 +881,7 @@ impl App {
                     self.settings.save();
                 }
             }
+            Cmd::Colors => self.colors_open = true,
             Cmd::DecodedAsHex => self.view_as_hex(),
             Cmd::LocateData => self.locate_data_dir(),
             Cmd::Decrypt => self.password_prompt = Some(self.doc.as_ref().and_then(|d| d.opts.password.clone()).unwrap_or_default()),

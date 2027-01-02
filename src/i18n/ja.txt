@@ -94510,6 +94510,92 @@ This save
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = このコンピューターでは OpenGL 2.0 のグラフィックスが動作していないため、エディターを起動できませんでした。仮想マシンやリモートデスクトップ、グラフィックドライバーのない PC で起こります。グラフィックスカードのメーカーのドライバーをインストールするか、代わりに universalsaveeditor.com/app のブラウザー版を使ってください。
 
+# src/app/colors.rs
+
+Slate
+= スレート
+
+Warm grey
+= ウォームグレー
+
+Navy and gold
+= ネイビーとゴールド
+
+Classic blue
+= クラシックブルー
+
+Ocean
+= オーシャン
+
+Burgundy
+= バーガンディ
+
+Plum
+= プラム
+
+Top left
+= 左上
+
+Top right
+= 右上
+
+Bottom left
+= 左下
+
+Bottom right
+= 右下
+
+Pick the colours you like best:
+= 好みの配色を選んでください:
+
+Make your own…
+= 自分で作る…
+
+Set the colours of windows, buttons and titles yourself
+= ウィンドウ、ボタン、タイトルの色を自分で決めます
+
+Colours
+= 配色
+
+Colours…
+= 配色…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= ハイコントラストには専用のウィンドウの色があります。自分の色を使うには別のテーマを選んでください。
+
+Window colour
+= ウィンドウの色
+
+Pick a corner, then move the sliders
+= 角を選んでスライダーを動かしてください
+
+Highlight
+= 強調色
+
+Main buttons, headings and the selected tab
+= 主なボタン、見出し、選択中のタブ
+
+Titles
+= タイトル
+
+The name and the line at the top of a game's editor
+= ゲームのエディター上部にある名前と線
+
+Use in all corners
+= すべての角に使う
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= すべて読めるように、ウィンドウは明るい文字に合う暗さ、または暗い文字に合う明るさに保たれます。
+
+Title colour
+= タイトルの色
+
+Each game has its own
+= ゲームごとに違う色
+
+The same for every game
+= すべてのゲームで同じ色
+
 Metal Gear Solid V
 = Metal Gear Solid V
 

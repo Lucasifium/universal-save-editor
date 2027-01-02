@@ -466,7 +466,7 @@ impl App {
             ui.weak(tr("Either way, whatever is on disk now is backed up before anything is written."));
             ui.add_space(8.0);
             ui.horizontal_wrapped(|ui| {
-                let reload = path.exists().then(|| ui.add(egui::Button::new(RichText::new(tr("Reload the newer file")).color(theme::ON_ACCENT)).fill(theme::ACCENT)).on_hover_text(tr("Open what's on disk now. Your unsaved changes are dropped.")));
+                let reload = path.exists().then(|| ui.add(egui::Button::new(RichText::new(tr("Reload the newer file")).color(theme::on_accent())).fill(theme::accent())).on_hover_text(tr("Open what's on disk now. Your unsaved changes are dropped.")));
                 if reload.as_ref().is_some_and(|r| r.clicked()) {
                     choice = Some(0);
                 }

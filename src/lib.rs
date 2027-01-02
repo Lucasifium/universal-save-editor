@@ -83,6 +83,7 @@ mod series;
 mod settings;
 mod i18n;
 mod steamid;
+mod own_colors;
 mod theme;
 mod touch;
 mod update;

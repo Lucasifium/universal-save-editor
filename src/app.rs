@@ -16,6 +16,7 @@ use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::{Path, PathBuf};
 
 mod help;
+mod colors;
 mod home;
 mod header;
 mod pointers;
@@ -419,6 +420,10 @@ pub struct App {
     /// The saves found on this computer, for "Your games" on the start page and Find my game's saves.
     saves_found: Option<SaveSearch>,
     prefs_open: bool,
+    /// The Colours window, which of its colours the sliders change, and whether a change waits to be written.
+    colors_open: bool,
+    colors_at: usize,
+    colors_unsaved: bool,
     /// The optional new-version check (see `update.rs`): the pending answer, a newer version
     /// found, and the note after a check the player asked for.
     update_rx: Option<std::sync::mpsc::Receiver<crate::update::Outcome>>,
@@ -468,7 +473,7 @@ impl App {
             std::thread::spawn(move || crate::backups::space::remember_existing(&recent));
         }
         theme::install_fonts(&cc.egui_ctx);
-        theme::apply_choice(&cc.egui_ctx, settings.theme(), settings.dark);
+        settings.apply_look(&cc.egui_ctx);
         cc.egui_ctx.set_zoom_factor(settings.zoom);
         crate::drives::set_include_removable(settings.search_removable);
         let mut app = Self::with(&cc.egui_ctx, settings);
@@ -595,6 +600,9 @@ impl App {
             focused: true,
             saves_found: None,
             prefs_open: false,
+            colors_open: false,
+            colors_at: 0,
+            colors_unsaved: false,
             update_rx: None,
             update_found: None,
             update_note: None,
@@ -781,6 +789,8 @@ impl App {
             self.stale_save = None;
         } else if self.help.is_some() {
             self.help = None;
+        } else if self.colors_open {
+            self.colors_open = false;
         } else if self.prefs_open {
             self.prefs_open = false;
         } else if self.save_review.is_some() {

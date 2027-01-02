@@ -94506,6 +94506,92 @@ This save
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = 編輯器無法啟動，因為這台電腦沒有可用的 OpenGL 2.0 圖形支援。虛擬機器、遠端桌面工作階段以及沒有安裝顯示卡驅動程式的電腦會出現這種情況。請安裝顯示卡廠商提供的驅動程式，或改用 universalsaveeditor.com/app 的瀏覽器版本。
 
+# src/app/colors.rs
+
+Slate
+= 石板灰
+
+Warm grey
+= 暖灰
+
+Navy and gold
+= 藏青與金
+
+Classic blue
+= 經典藍
+
+Ocean
+= 海洋
+
+Burgundy
+= 酒紅
+
+Plum
+= 梅紫
+
+Top left
+= 左上
+
+Top right
+= 右上
+
+Bottom left
+= 左下
+
+Bottom right
+= 右下
+
+Pick the colours you like best:
+= 選擇你喜歡的配色：
+
+Make your own…
+= 自訂…
+
+Set the colours of windows, buttons and titles yourself
+= 自行設定視窗、按鈕和標題的顏色
+
+Colours
+= 配色
+
+Colours…
+= 配色…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= 高對比使用自己的視窗顏色。要選擇你的顏色，請換一個主題。
+
+Window colour
+= 視窗顏色
+
+Pick a corner, then move the sliders
+= 選擇一個角，然後拖動滑桿
+
+Highlight
+= 強調色
+
+Main buttons, headings and the selected tab
+= 主要按鈕、小標題和選取的分頁
+
+Titles
+= 標題
+
+The name and the line at the top of a game's editor
+= 遊戲編輯器頂端的名稱和線條
+
+Use in all corners
+= 用於所有角
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= 視窗會保持足夠暗以襯托淺色文字，或足夠亮以襯托深色文字，讓所有內容都能看清。
+
+Title colour
+= 標題顏色
+
+Each game has its own
+= 每款遊戲各有顏色
+
+The same for every game
+= 所有遊戲相同
+
 Metal Gear Solid V
 = Metal Gear Solid V
 

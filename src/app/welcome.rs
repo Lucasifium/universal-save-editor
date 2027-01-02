@@ -29,7 +29,7 @@ impl App {
                 ui.add_space(14.0);
                 if self.saves_found.is_some() {
                     // Finding the saves for you comes first; picking the file yourself is the other way in.
-                    let find = egui::Button::new(RichText::new(tr("Find my game's saves")).color(theme::ON_ACCENT)).fill(theme::ACCENT).min_size(egui::vec2(220.0, 40.0));
+                    let find = egui::Button::new(RichText::new(tr("Find my game's saves")).color(theme::on_accent())).fill(theme::accent()).min_size(egui::vec2(220.0, 40.0));
                     let file = egui::Button::new(widgets::icon_text(ui, icon::OPEN, tr("Open a file\u{2026}"))).min_size(egui::vec2(160.0, 40.0));
                     let text = |t: &str| ui.fonts(|f| f.layout_no_wrap(t.to_string(), egui::TextStyle::Button.resolve(ui.style()), Color32::WHITE).size().x) + 2.0 * ui.spacing().button_padding.x;
                     let w = text(tr("Find my game's saves")).max(220.0) + (text(tr("Open a file\u{2026}")) + 22.0).max(160.0) + ui.spacing().item_spacing.x;
@@ -56,8 +56,8 @@ impl App {
                         browse = Some(None);
                     }
                 } else {
-                    let btn = egui::Button::new(widgets::icon_text_colored(ui, icon::OPEN, tr("Open a save file"), theme::ON_ACCENT))
-                        .fill(theme::ACCENT)
+                    let btn = egui::Button::new(widgets::icon_text_colored(ui, icon::OPEN, tr("Open a save file"), theme::on_accent()))
+                        .fill(theme::accent())
                         .min_size(egui::vec2(220.0, 40.0));
                     if ui.add(btn).clicked() {
                         browse = Some(None);
@@ -67,6 +67,8 @@ impl App {
                 if !cfg!(target_os = "android") {
                     ui.weak(tr("or drag a file anywhere onto this window"));
                 }
+                ui.add_space(10.0);
+                self.colors_row(ui);
                 #[cfg(target_arch = "wasm32")]
                 if crate::web::can_save_in_place() {
                     ui.add_space(2.0);

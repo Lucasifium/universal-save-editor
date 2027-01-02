@@ -94505,6 +94505,92 @@ This save
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = O editor não conseguiu iniciar porque este computador não tem gráficos OpenGL 2.0 funcionando. Isso acontece em máquinas virtuais, em sessões de área de trabalho remota e em PCs sem driver de vídeo. Instale o driver do fabricante da sua placa de vídeo ou use a versão para navegador em universalsaveeditor.com/app.
 
+# src/app/colors.rs
+
+Slate
+= Ardósia
+
+Warm grey
+= Cinza quente
+
+Navy and gold
+= Azul-marinho e dourado
+
+Classic blue
+= Azul clássico
+
+Ocean
+= Oceano
+
+Burgundy
+= Bordô
+
+Plum
+= Ameixa
+
+Top left
+= Superior esquerdo
+
+Top right
+= Superior direito
+
+Bottom left
+= Inferior esquerdo
+
+Bottom right
+= Inferior direito
+
+Pick the colours you like best:
+= Escolha as cores de que você mais gosta:
+
+Make your own…
+= Criar as suas…
+
+Set the colours of windows, buttons and titles yourself
+= Defina você mesmo as cores das janelas, dos botões e dos títulos
+
+Colours
+= Cores
+
+Colours…
+= Cores…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= O alto contraste tem cores de janela próprias. Escolha outro tema para definir as suas.
+
+Window colour
+= Cor das janelas
+
+Pick a corner, then move the sliders
+= Escolha um canto e mova os controles
+
+Highlight
+= Destaque
+
+Main buttons, headings and the selected tab
+= Botões principais, cabeçalhos e a aba escolhida
+
+Titles
+= Títulos
+
+The name and the line at the top of a game's editor
+= O nome e a linha no topo do editor de um jogo
+
+Use in all corners
+= Usar em todos os cantos
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= As janelas ficam escuras o bastante para texto claro, ou claras o bastante para texto escuro, para que tudo possa ser lido.
+
+Title colour
+= Cor dos títulos
+
+Each game has its own
+= Cada jogo tem a sua
+
+The same for every game
+= A mesma para todos os jogos
+
 Metal Gear Solid V
 = Metal Gear Solid V
 

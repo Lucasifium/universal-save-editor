@@ -94505,6 +94505,92 @@ This save
 The editor could not start because this computer has no working OpenGL 2.0 graphics. This happens in virtual machines, in remote desktop sessions and on PCs without a graphics driver. Install the driver from the maker of your graphics card, or use the browser version at universalsaveeditor.com/app instead.
 = Редактор не удалось запустить: на этом компьютере не работает графика OpenGL 2.0. Так бывает в виртуальных машинах, сеансах удалённого рабочего стола и на ПК без драйвера видеокарты. Установите драйвер от производителя видеокарты или используйте версию для браузера на universalsaveeditor.com/app.
 
+# src/app/colors.rs
+
+Slate
+= Сланец
+
+Warm grey
+= Тёплый серый
+
+Navy and gold
+= Тёмно-синий и золотой
+
+Classic blue
+= Классический синий
+
+Ocean
+= Океан
+
+Burgundy
+= Бордовый
+
+Plum
+= Слива
+
+Top left
+= Слева вверху
+
+Top right
+= Справа вверху
+
+Bottom left
+= Слева внизу
+
+Bottom right
+= Справа внизу
+
+Pick the colours you like best:
+= Выберите цвета, которые вам нравятся:
+
+Make your own…
+= Настроить свои…
+
+Set the colours of windows, buttons and titles yourself
+= Задайте цвета окон, кнопок и заголовков сами
+
+Colours
+= Цвета
+
+Colours…
+= Цвета…
+
+High contrast has window colours of its own. Pick another theme to choose yours.
+= У высокой контрастности свои цвета окон. Чтобы выбрать собственные, включите другую тему.
+
+Window colour
+= Цвет окон
+
+Pick a corner, then move the sliders
+= Выберите угол и двигайте ползунки
+
+Highlight
+= Акцент
+
+Main buttons, headings and the selected tab
+= Главные кнопки, заголовки и выбранная вкладка
+
+Titles
+= Заголовки
+
+The name and the line at the top of a game's editor
+= Имя и линия вверху редактора игры
+
+Use in all corners
+= Применить ко всем углам
+
+Windows stay dark enough for light text, or light enough for dark text, so everything can be read.
+= Окна остаются достаточно тёмными для светлого текста или достаточно светлыми для тёмного, чтобы всё читалось.
+
+Title colour
+= Цвет заголовков
+
+Each game has its own
+= У каждой игры свой
+
+The same for every game
+= Одинаковый для всех игр
+
 Metal Gear Solid V
 = Metal Gear Solid V
 

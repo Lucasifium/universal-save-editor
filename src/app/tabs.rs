@@ -419,7 +419,7 @@ impl App {
         let mut paste = false;
         let mut clear = false;
         ui.horizontal_wrapped(|ui| {
-            ui.label(RichText::new(text).color(theme::fg(ui, theme::ACCENT)));
+            ui.label(RichText::new(text).color(theme::fg(ui, theme::accent())));
             if ui
                 .button(tr("Paste into this save"))
                 .on_hover_text(tr("Writes the copied values to the same places in this save. One Undo takes it back."))

@@ -197,7 +197,7 @@ fn node_ui(ui: &mut Ui, key: &str, v: &Value, ptr: &str, ctx: &mut TreeCtx) {
             });
             if revealed {
                 let rect = row.response.rect;
-                ui.painter().rect_stroke(rect.expand(2.0), 0.0, egui::Stroke::new(1.5_f32, theme::fg(ui, theme::ACCENT)));
+                ui.painter().rect_stroke(rect.expand(2.0), 0.0, egui::Stroke::new(1.5_f32, theme::fg(ui, theme::accent())));
                 if ctx.reveal_scroll {
                     ui.scroll_to_rect(rect, Some(egui::Align::Center));
                 }

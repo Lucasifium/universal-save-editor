@@ -29,8 +29,8 @@ impl App {
                         ui.add_space(12.0);
                         ui.horizontal_wrapped(|ui| {
                             if can_choose {
-                                let text = widgets::icon_text_colored(ui, icon::OPEN, tr("Choose the file\u{2026}"), theme::ON_ACCENT);
-                                choose = ui.add(egui::Button::new(text).fill(theme::ACCENT)).clicked();
+                                let text = widgets::icon_text_colored(ui, icon::OPEN, tr("Choose the file\u{2026}"), theme::on_accent());
+                                choose = ui.add(egui::Button::new(text).fill(theme::accent())).clicked();
                             }
                             anyway = ui
                                 .button(tr("Open in the value editor anyway"))

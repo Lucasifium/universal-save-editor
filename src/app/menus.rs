@@ -100,6 +100,7 @@ pub(super) const MENUS: &[(&str, &[Item])] = &[
             Item::Cmd(Cmd::ReviewBeforeSave),
             Item::Line,
             Item::Themes,
+            Item::Cmd(Cmd::Colors),
             Item::Line,
             Item::Zoom,
             Item::Line,

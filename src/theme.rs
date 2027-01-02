@@ -1,12 +1,24 @@
 //! Look & feel: Windows system fonts (with egui fallbacks and the system's Japanese, Chinese and
 //! Korean fonts when a save needs them), icon glyphs and colours.
 
+use crate::own_colors;
 use eframe::egui::{self, Color32, FontData, FontDefinitions, FontFamily, FontId, Rounding, Stroke, TextStyle};
 
-/// The gold of headings, the selected tab and the main buttons (under `ON_ACCENT` text).
-pub const ACCENT: Color32 = Color32::from_rgb(232, 195, 106);
-/// Text on a button filled with `ACCENT`.
-pub const ON_ACCENT: Color32 = Color32::from_rgb(11, 18, 32);
+/// The highlight of the navy and the high contrast colours.
+pub const GOLD: Color32 = Color32::from_rgb(232, 195, 106);
+/// Near-black text on light fills.
+const INK: Color32 = Color32::from_rgb(11, 18, 32);
+
+/// The highlight: headings, the selected tab and the main buttons (under `on_accent` text).
+pub fn accent() -> Color32 {
+    own_colors::highlight()
+}
+
+/// Text on a button filled with `accent`.
+pub fn on_accent() -> Color32 {
+    text_on(accent())
+}
+
 pub const MODIFIED: Color32 = Color32::from_rgb(255, 146, 72);
 pub const OK: Color32 = Color32::from_rgb(90, 200, 120);
 pub const WARN: Color32 = Color32::from_rgb(235, 190, 80);
@@ -31,8 +43,12 @@ pub const GAME_COLORS: [(&str, Color32); 12] = [
     ("orchid", Color32::from_rgb(215, 128, 187)),
 ];
 
-/// The colour called `color`. A game that names none always gets the same one, picked by its `name`.
+/// The colour called `color`. A game that names none always gets the same one, picked by its
+/// `name`. Where the player set one title colour for every game, it is that one.
 pub fn game_color(color: &str, name: &str) -> Color32 {
+    if let Some(c) = own_colors::title() {
+        return c;
+    }
     let picked = GAME_COLORS.iter().find(|(n, _)| *n == color).unwrap_or_else(|| {
         // FNV-1a: short, and the same on every system and in every version.
         let hash = name.bytes().fold(0xcbf2_9ce4_8422_2325_u64, |h, b| (h ^ u64::from(b)).wrapping_mul(0x0100_0000_01b3));
@@ -468,11 +484,15 @@ fn set_style(ctx: &egui::Context, look: Look) {
     ctx.set_style_of(theme, style);
 }
 
-/// The colours of a look. Text keeps at least 4.5:1 (7:1 in the high contrast one) against every
+/// The colours `look` is drawn in, with the player's own (see `own_colors`).
+pub fn visuals(look: impl Into<Look>) -> egui::Visuals {
+    own_colors::with(look.into(), |d| d.visuals.clone())
+}
+
+/// The navy colours of a look, from which the player's own start. Text keeps at least 4.5:1 (7:1 in the high contrast one) against every
 /// background it is drawn on, and the edges of controls and the focus ring 3:1 (the tests below
 /// check).
-pub fn visuals(look: impl Into<Look>) -> egui::Visuals {
-    let look = look.into();
+pub fn base_visuals(look: Look) -> egui::Visuals {
     let mut v = if look.is_dark() { egui::Visuals::dark() } else { egui::Visuals::light() };
     // Square corners everywhere: windows, menus and controls.
     let rounding = Rounding::ZERO;
@@ -481,14 +501,14 @@ pub fn visuals(look: impl Into<Look>) -> egui::Visuals {
     for w in [&mut v.widgets.noninteractive, &mut v.widgets.inactive, &mut v.widgets.hovered, &mut v.widgets.active, &mut v.widgets.open] {
         w.rounding = rounding;
     }
-    v.hyperlink_color = focus_color(look);
+    v.hyperlink_color = base_focus(look);
     // The edge of text boxes, check boxes, drop-downs and buttons: without it a text box is
     // hard to tell from the panel around it.
-    v.widgets.inactive.bg_stroke = Stroke::new(1.0_f32, edge_color(look));
-    v.widgets.hovered.bg_stroke = Stroke::new(1.0_f32, focus_color(look));
-    v.widgets.active.bg_stroke = Stroke::new(1.5_f32, focus_color(look));
-    v.widgets.open.bg_stroke = Stroke::new(1.0_f32, focus_color(look));
-    v.window_stroke = Stroke::new(1.0_f32, edge_color(look));
+    v.widgets.inactive.bg_stroke = Stroke::new(1.0_f32, base_edge(look));
+    v.widgets.hovered.bg_stroke = Stroke::new(1.0_f32, base_focus(look));
+    v.widgets.active.bg_stroke = Stroke::new(1.5_f32, base_focus(look));
+    v.widgets.open.bg_stroke = Stroke::new(1.0_f32, base_focus(look));
+    v.window_stroke = Stroke::new(1.0_f32, base_edge(look));
     match look {
     Look::Contrast => {
         v.panel_fill = Color32::BLACK;
@@ -517,7 +537,7 @@ pub fn visuals(look: impl Into<Look>) -> egui::Visuals {
         v.extreme_bg_color = Color32::from_rgb(7, 12, 23);
         v.faint_bg_color = Color32::from_rgb(25, 36, 62);
         v.selection.bg_fill = Color32::from_rgb(38, 52, 94);
-        v.selection.stroke = Stroke::new(1.0_f32, ACCENT);
+        v.selection.stroke = Stroke::new(1.0_f32, GOLD);
         for w in [&mut v.widgets.inactive, &mut v.widgets.open] {
             w.weak_bg_fill = Color32::from_rgb(32, 45, 80);
             w.bg_fill = Color32::from_rgb(32, 45, 80);
@@ -559,9 +579,11 @@ pub fn visuals(look: impl Into<Look>) -> egui::Visuals {
         v.widgets.noninteractive.weak_bg_fill = Color32::from_rgb(150, 160, 184);
     }
     }
+    // The background text stands out from least.
+    let worst = if look.is_dark() { v.faint_bg_color } else { v.panel_fill };
     // egui's own error and warning text (pure red and orange are too faint on these backgrounds).
-    v.error_fg_color = readable_on(ERR, look, &v);
-    v.warn_fg_color = readable_on(WARN, look, &v);
+    v.error_fg_color = readable_on(ERR, look, worst);
+    v.warn_fg_color = readable_on(WARN, look, worst);
     v
 }
 
@@ -584,26 +606,36 @@ pub fn dim(ui: &egui::Ui) -> Color32 {
 
 /// Links and the keyboard focus ring.
 pub fn focus_color(look: impl Into<Look>) -> Color32 {
-    match look.into() {
-        Look::Contrast => Color32::from_rgb(255, 214, 92),
-        Look::Dark => ACCENT,
-        Look::Light => Color32::from_rgb(40, 60, 140),
-    }
+    own_colors::with(look.into(), |d| d.focus)
 }
 
 /// The edge of a control (a text box, a switch that is off).
 pub fn edge_color(look: impl Into<Look>) -> Color32 {
-    match look.into() {
+    own_colors::with(look.into(), |d| d.visuals.widgets.inactive.bg_stroke.color)
+}
+
+/// `focus_color` of the navy colours.
+pub fn base_focus(look: Look) -> Color32 {
+    match look {
+        Look::Contrast => Color32::from_rgb(255, 214, 92),
+        Look::Dark => GOLD,
+        Look::Light => Color32::from_rgb(40, 60, 140),
+    }
+}
+
+/// `edge_color` of the navy colours.
+fn base_edge(look: Look) -> Color32 {
+    match look {
         Look::Contrast => Color32::from_gray(210),
         Look::Dark => Color32::from_rgb(91, 111, 166),
         Look::Light => Color32::from_rgb(90, 106, 150),
     }
 }
 
-/// The text colour for a control filled with `fill`: white or `ON_ACCENT`, whichever reads
+/// The text colour for a control filled with `fill`: white or `INK`, whichever reads
 /// better, and black on the few mid-tones where neither reaches 4.5:1.
 pub fn text_on(fill: Color32) -> Color32 {
-    let best = if contrast(Color32::WHITE, fill) >= contrast(ON_ACCENT, fill) { Color32::WHITE } else { ON_ACCENT };
+    let best = if contrast(Color32::WHITE, fill) >= contrast(INK, fill) { Color32::WHITE } else { INK };
     if contrast(best, fill) >= 4.5 {
         best
     } else {
@@ -611,20 +643,22 @@ pub fn text_on(fill: Color32) -> Color32 {
     }
 }
 
+/// The relative luminance of a colour, as WCAG defines it (0 to 1).
+pub fn luminance(c: Color32) -> f32 {
+    let ch = |v: u8| {
+        let s = v as f32 / 255.0;
+        if s <= 0.04045 {
+            s / 12.92
+        } else {
+            ((s + 0.055) / 1.055).powf(2.4)
+        }
+    };
+    0.2126 * ch(c.r()) + 0.7152 * ch(c.g()) + 0.0722 * ch(c.b())
+}
+
 /// The contrast ratio of two colours, as WCAG defines it (1 to 21).
 pub fn contrast(a: Color32, b: Color32) -> f32 {
-    fn lum(c: Color32) -> f32 {
-        let ch = |v: u8| {
-            let s = v as f32 / 255.0;
-            if s <= 0.04045 {
-                s / 12.92
-            } else {
-                ((s + 0.055) / 1.055).powf(2.4)
-            }
-        };
-        0.2126 * ch(c.r()) + 0.7152 * ch(c.g()) + 0.0722 * ch(c.b())
-    }
-    let (x, y) = (lum(a), lum(b));
+    let (x, y) = (luminance(a), luminance(b));
     (x.max(y) + 0.05) / (x.min(y) + 0.05)
 }
 
@@ -634,28 +668,19 @@ fn over(c: Color32, alpha: f32, bg: Color32) -> Color32 {
     Color32::from_rgb(m(c.r(), bg.r()), m(c.g(), bg.g()), m(c.b(), bg.b()))
 }
 
-/// The colours of a look, made once.
-fn theme_visuals(look: Look) -> &'static egui::Visuals {
-    static THEMES: std::sync::OnceLock<[egui::Visuals; 3]> = std::sync::OnceLock::new();
-    &THEMES.get_or_init(|| Look::ALL.map(visuals))[look as usize]
-}
-
-/// A version of a status colour (`OK`, `WARN`, `ERR`, `MODIFIED`, `ACCENT`…) that reads as text
+/// A version of a status colour (`OK`, `WARN`, `ERR`, `MODIFIED`, `accent()`…) that reads as text
 /// (4.5:1, or 7:1 in high contrast) on every background of the theme: the colour itself where it
 /// already does, otherwise moved toward white (dark themes) or black (light theme) until it does.
 pub fn readable(c: Color32, look: impl Into<Look>) -> Color32 {
     let look = look.into();
-    readable_on(c, look, theme_visuals(look))
+    readable_on(c, look, own_colors::with(look, |d| d.worst))
 }
 
-/// `readable` against the backgrounds of `v`: panels, dialogs, cards, text boxes, and chips and
-/// strips tinted with the colour itself.
-fn readable_on(c: Color32, look: Look, v: &egui::Visuals) -> Color32 {
+/// `readable` against `worst`, the background text stands out from least, and against chips and
+/// strips on it tinted with the colour itself.
+pub fn readable_on(c: Color32, look: Look, worst: Color32) -> Color32 {
     let dark = look.is_dark();
-    let mut bgs = vec![v.panel_fill, v.window_fill, v.faint_bg_color, v.extreme_bg_color];
-    for bg in [v.panel_fill, v.window_fill, v.faint_bg_color] {
-        bgs.push(over(c, 0.18, bg));
-    }
+    let bgs = [worst, over(c, 0.18, worst)];
     let mut out = if dark {
         c
     } else {
@@ -678,7 +703,7 @@ fn readable_on(c: Color32, look: Look, v: &egui::Visuals) -> Color32 {
 pub fn mark_selected(ui: &egui::Ui, r: &egui::Response, selected: bool) {
     if selected {
         let y = r.rect.bottom() - 1.0;
-        ui.painter().hline(r.rect.x_range(), y, egui::Stroke::new(2.0_f32, fg(ui, ACCENT)));
+        ui.painter().hline(r.rect.x_range(), y, egui::Stroke::new(2.0_f32, fg(ui, accent())));
     }
 }
 
@@ -749,14 +774,14 @@ pub fn double_edge(ui: &egui::Ui, rect: egui::Rect, color: Color32) {
 
 /// A card heading, in the accent colour.
 pub fn heading(ui: &egui::Ui, text: &str) -> egui::RichText {
-    egui::RichText::new(text).family(semibold_family()).size(size::BODY).extra_letter_spacing(0.6).color(fg(ui, ACCENT))
+    egui::RichText::new(text).family(semibold_family()).size(size::BODY).extra_letter_spacing(0.6).color(fg(ui, accent()))
 }
 
 /// The small diamond drawn before a card heading, centred on `c` (in the card's margin).
 pub fn diamond(ui: &egui::Ui, c: egui::Pos2) {
     let r = 2.5;
     let points = vec![egui::pos2(c.x, c.y - r), egui::pos2(c.x + r, c.y), egui::pos2(c.x, c.y + r), egui::pos2(c.x - r, c.y)];
-    ui.painter().add(egui::Shape::convex_polygon(points, fg(ui, ACCENT), Stroke::NONE));
+    ui.painter().add(egui::Shape::convex_polygon(points, fg(ui, accent()), Stroke::NONE));
 }
 
 /// Backgrounds of bytes in the hex view (selected, named by a label, part of a search hit), under white text.
@@ -911,9 +936,9 @@ mod tests {
             check(&format!("{t} focused edge"), v.widgets.active.bg_stroke.color, &surfaces, EDGE, &mut fails);
             check(&format!("{t} text box focus"), v.selection.stroke.color, &[("text box", v.extreme_bg_color), ("panel", v.panel_fill), ("window", v.window_fill)], EDGE, &mut fails);
             check(&format!("{t} focus ring"), focus_color(look), &surfaces, EDGE, &mut fails);
-            check(&format!("{t} switch on"), readable(ACCENT, look), &surfaces[..3], EDGE, &mut fails);
+            check(&format!("{t} switch on"), readable(accent(), look), &surfaces[..3], EDGE, &mut fails);
             // Status colours as text, on plain backgrounds and on chips and strips tinted with them.
-            for (what, c) in [("ACCENT", ACCENT), ("MODIFIED", MODIFIED), ("OK", OK), ("WARN", WARN), ("ERR", ERR), ("raw key", RAW_KEY)] {
+            for (what, c) in [("accent", accent()), ("MODIFIED", MODIFIED), ("OK", OK), ("WARN", WARN), ("ERR", ERR), ("raw key", RAW_KEY)] {
                 let fg = readable(c, look);
                 let mut bgs: Vec<(&str, Color32)> = surfaces.to_vec();
                 for (name, bg) in [("chip on panel", v.panel_fill), ("chip on window", v.window_fill), ("chip on card", v.faint_bg_color)] {
@@ -930,7 +955,7 @@ mod tests {
             check("chip text", text_on(c), &[(n, c)], 4.5, &mut fails);
         }
         // Filled buttons look the same in every theme.
-        check("main button text", ON_ACCENT, &[("main button", ACCENT)], 7.0, &mut fails);
+        check("main button text", on_accent(), &[("main button", accent())], 7.0, &mut fails);
         for look in Look::ALL {
             for (what, bg) in [("selected byte", HEX_SELECTED), ("labelled byte", HEX_LABELED), ("found byte", HEX_FOUND)] {
                 check("white text", Color32::WHITE, &[(what, hex_fill_in(look, bg))], look.text_contrast(), &mut fails);
