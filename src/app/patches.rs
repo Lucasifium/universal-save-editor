@@ -123,7 +123,7 @@ impl App {
         let Some(mut p) = self.patches.take() else { return };
         let mut choice = None;
         let mut open_file = false;
-        egui::Window::new(tr("Cheat patches"))
+        egui::Window::new(super::modal::fitted_title(ctx, tr("Cheat patches")))
             .collapsible(false)
             .resizable(true)
             .default_size([fit(ctx, 560.0), 520.0])

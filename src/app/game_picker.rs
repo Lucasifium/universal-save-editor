@@ -357,8 +357,12 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                                 let chip_w = level.map_or(0.0, |l| App::chip_width(ui, l.label()) + ui.spacing().item_spacing.x);
                                 // The star: starred games are listed first, and on the start page.
                                 let fav = is_fav(i);
+                                let star_size = egui::vec2(if crate::touch::on() { 48.0 } else { 22.0 }, ui.spacing().interact_size.y);
                                 let star = ui
-                                    .add(egui::Button::new(RichText::new("\u{2605}").color(if fav { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().weak_text_color() })).frame(false).min_size(egui::vec2(if crate::touch::on() { 48.0 } else { 22.0 }, ui.spacing().interact_size.y)))
+                                    .allocate_ui_with_layout(star_size, egui::Layout::centered_and_justified(egui::Direction::LeftToRight), |ui| {
+                                        ui.add(egui::Button::new(RichText::new("\u{2605}").color(if fav { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().weak_text_color() })).frame(false).min_size(star_size))
+                                    })
+                                    .inner
                                     .on_hover_text(if fav { tr("Remove from favourites") } else { tr("Add to favourites") });
                                 if star.clicked() {
                                     star_clicked.set(Some(i));

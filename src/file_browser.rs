@@ -124,13 +124,13 @@ impl FileBrowser {
                 screen.max.y = screen.min.y + screen.height() * 0.5;
             }
         }
-        egui::Window::new(self.title.clone())
+        egui::Window::new(crate::touch::title(ctx, RichText::new(self.title.clone()).heading()))
             .collapsible(false)
             .resizable(false)
             .order(egui::Order::Foreground)
             .fixed_rect(screen)
             .show(ctx, |ui| {
-                ui.spacing_mut().interact_size.y = 36.0;
+                ui.spacing_mut().interact_size.y = crate::touch::target().max(36.0);
                 #[cfg(target_os = "android")]
                 {
                     let now = ui.input(|i| i.time);

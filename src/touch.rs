@@ -17,6 +17,18 @@ pub fn set_covered(height: f32) {
     COVERED.set(height);
 }
 
+/// The title of a window, with its bar as tall as the cross beside it: egui goes by the letters,
+/// and the line under the bar ran through them.
+pub fn title(ctx: &egui::Context, text: egui::RichText) -> egui::WidgetText {
+    if !on() {
+        return text.into();
+    }
+    // Laid out here, as the line height of a plain text is left out of the sum.
+    let text = text.line_height(Some(ctx.style().spacing.interact_size.y));
+    let job = egui::WidgetText::from(text).into_layout_job(&ctx.style(), egui::TextStyle::Heading.into(), egui::Align::Center);
+    ctx.fonts(|f| f.layout_job(job)).into()
+}
+
 /// The bottom right corner of the part of the window that can be seen and tapped.
 pub fn corner(ctx: &egui::Context) -> egui::Pos2 {
     ctx.screen_rect().right_bottom() - egui::vec2(0.0, COVERED.get())

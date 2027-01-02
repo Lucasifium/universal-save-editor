@@ -44,7 +44,7 @@ pub(super) fn modal(ctx: &egui::Context, title: &str, add: impl FnOnce(&mut egui
 
 /// The title of a window, in smaller letters where it would make the window wider than the screen
 /// (a title doesn't wrap).
-pub(super) fn fitted_title(ctx: &egui::Context, title: &str) -> RichText {
+pub(super) fn fitted_title(ctx: &egui::Context, title: &str) -> egui::WidgetText {
     let style = ctx.style();
     let font = egui::TextStyle::Heading.resolve(&style);
     let size = font.size;
@@ -53,7 +53,7 @@ pub(super) fn fitted_title(ctx: &egui::Context, title: &str) -> RichText {
     let (bar, cross) = (style.spacing.interact_size.y.max(size), style.spacing.icon_width);
     let room = fit(ctx, f32::INFINITY) - (bar + cross + 2.0 * style.spacing.item_spacing.x) - 4.0;
     let text = RichText::new(title);
-    if wide <= room { text } else { text.size((size * room / wide).floor().max(11.0)) }
+    crate::touch::title(ctx, if wide <= room { text } else { text.size((size * room / wide).floor().max(11.0)) })
 }
 
 /// On a touch screen the whole corner of a window closes it, not only the small cross in it.

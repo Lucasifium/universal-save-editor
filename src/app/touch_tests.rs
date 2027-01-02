@@ -132,6 +132,47 @@ fn the_window_and_its_dialogs_fit_a_finger_in_every_language() {
     assert!(bad.is_empty(), "{} problems:\n{}", bad.len(), bad.iter().take(400).cloned().collect::<Vec<_>>().join("\n"));
 }
 
+/// The file window of the Android app, and a window title that stays clear of the line under it.
+#[test]
+fn the_file_window_fits_a_finger() {
+    use crate::file_browser::{FileBrowser, Mode};
+    let _touch = Touching::start();
+    let dir = std::env::temp_dir().join(format!("use_touch_files_{}", std::process::id()));
+    std::fs::create_dir_all(dir.join("Saves")).unwrap();
+    std::fs::write(dir.join("slot1.sav"), b"abc").unwrap();
+    let mut bad = vec![];
+    for lang in crate::i18n::LANGS.iter().map(|l| l.code) {
+        crate::i18n::set(Some(lang));
+        for (w, h) in PHONES {
+            for mode in [Mode::OpenFile, Mode::Folder, Mode::SaveFile] {
+                let ctx = window();
+                ctx.enable_accesskit();
+                crate::touch::fit_spacing(&ctx);
+                let mut files = FileBrowser::new(mode, tr("Open a save file"), Some(dir.clone()), Some("slot1.sav".into()));
+                let mut out = None;
+                for i in 0..5 {
+                    let mut raw = input(w, h);
+                    raw.time = Some(i as f64 * 0.3);
+                    out = Some(ctx.run(raw, |ctx| {
+                        files.show(ctx);
+                    }));
+                }
+                bad.extend(problems(&ctx, &out.unwrap()).into_iter().map(|p| format!("{lang} at {w}: {p}")));
+            }
+            let ctx = window();
+            crate::touch::fit_spacing(&ctx);
+            let _ = ctx.run(input(w, h), |_| {});
+            let egui::WidgetText::Galley(title) = super::modal::fitted_title(&ctx, tr("Preferences")) else { panic!("{lang}: a title laid out") };
+            assert_eq!(title.rows[0].height(), 48.0, "{lang}: the title's bar is as tall as its cross");
+        }
+    }
+    crate::i18n::set(Some("en"));
+    let _ = std::fs::remove_dir_all(&dir);
+    bad.sort();
+    bad.dedup();
+    assert!(bad.is_empty(), "{} problems:\n{}", bad.len(), bad.join("\n"));
+}
+
 /// The tabs of a screen are one line on a phone with the find box behind a button, so the values
 /// start in the top third.
 #[test]
