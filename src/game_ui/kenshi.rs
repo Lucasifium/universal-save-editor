@@ -54,7 +54,7 @@ fn research(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     let left: Vec<&String> = all.iter().map(|(_, p)| p).filter(|p| !cx.flag(p)).collect();
-    if super::quick_action(ui, tr("Learn all research"), tr("Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found."), !left.is_empty(), tr("Already done.")) {
+    if super::quick_action(ui, tr("Unlock all research"), tr("Learns everything the research bench can teach. Weapon and armour blueprints are still bought or found."), !left.is_empty(), tr("Already done.")) {
         left.iter().for_each(|p| cx.set(p, true.into()));
     }
     panel(ui, "Research", |ui| {

@@ -231,7 +231,7 @@ pub(super) const WUKONG: Spec = Spec {
     accent: (210, 160, 80),
     kind: Some("Black Myth: Wukong save"),
     markers: &["/Will", "/Sparks", "/Experience (total)"],
-    subtitle: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
+    subtitle: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet. Keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
     tiles: &[("Will", "/Will"), ("Sparks", "/Sparks"), ("Level", "/Level")],
     sections: &[
         Section {

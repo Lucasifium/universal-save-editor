@@ -12,8 +12,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let mut extras: Vec<&str> = EXTRAS.iter().map(|e| e.1).collect();
     extras.sort_unstable();
     let bonus: Vec<&str> = BONUS_LEVELS.iter().map(|l| l.1).collect();
-    list(ui, cx, tr("Characters"), "/Characters", Some((tr("Unlock every character"), tr("Unlocks every character and vehicle for Free Play."))), &characters);
-    list(ui, cx, tr("Extras"), "/Extras", Some((tr("Unlock every extra"), tr("Buys every extra without its red brick."))), &extras);
+    list(ui, cx, tr("Characters"), "/Characters", Some((tr("Unlock all characters"), tr("Unlocks every character and vehicle for Free Play."))), &characters);
+    list(ui, cx, tr("Extras"), "/Extras", Some((tr("Unlock all extras"), tr("Buys every extra without its red brick."))), &extras);
     list(ui, cx, tr("Bounty hunter missions"), "/Bounty hunter missions", None, &BOUNTIES);
     list(ui, cx, tr("Bonus levels"), "/Bonus levels", None, &bonus);
 }

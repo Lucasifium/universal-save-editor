@@ -55,7 +55,7 @@ fn unfinished(skills: &Value) -> Vec<String> {
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let skills = cx.get("/characters/pmc/Skills/Common").map(unfinished).unwrap_or_default();
-    if quick_action(ui, tr("Max every skill"), tr("Brings every skill of your PMC to the elite level."), !skills.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Max all skills"), tr("Brings every skill of your PMC to the elite level."), !skills.is_empty(), tr("There is nothing left to change.")) {
         for p in skills {
             cx.set(&p, 5100.into());
         }

@@ -80,7 +80,7 @@ pub(super) fn unlocks(ui: &mut Ui, cx: &mut GameCtx, two: bool, color: Color32) 
         return;
     }
     panel(ui, tr("Weapons and aspects"), |ui| {
-        if ui.button(tr("Give every weapon and max every aspect")).clicked() {
+        if ui.button(tr("Unlock all weapons and max all aspects")).clicked() {
             give_all(cx, &weapons);
         }
         ui.add_space(6.0);

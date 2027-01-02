@@ -64,7 +64,7 @@ const HK_AWARDS: [&str; 4] = ["HunterMark", "VoidIdol_1", "VoidIdol_2", "VoidIdo
 pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     if HK_MAPS.iter().any(|m| cx.get(&at(m.0)).is_some()) {
         panel(ui, tr("Maps and pins"), |ui| {
-            if ui.button(tr("Give every map and pin")).clicked() {
+            if ui.button(tr("Unlock all maps and pins")).clicked() {
                 tick_all(cx, HK_MAPS.iter().chain(&HK_PINS).map(|m| m.0).chain(["hasMap", "hasQuill", "hasPin", "hasMarker"]));
             }
             ui.add_space(4.0);
@@ -76,7 +76,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     let entries: Vec<(&str, &str)> = HK_JOURNAL.iter().copied().filter(|(id, _)| cx.get(&at(&format!("killed{id}"))).is_some()).collect(); // i18n-ok: field names
     if !entries.is_empty() {
         let found = entries.iter().filter(|(id, _)| cx.flag(&at(&format!("killed{id}")))).count(); // i18n-ok: field names
-        panel(ui, &trf("Hunter's Journal ({0} of {1})", &[&found, &entries.len()]), |ui| {
+        panel(ui, &trf("Hunter's Journal ({0}/{1})", &[&found, &entries.len()]), |ui| {
             if ui.button(tr("Complete the journal")).on_hover_text(tr("Marks every creature as beaten, with its hunter's notes. The Hunter's Mark and the void idols are left to the game.")).clicked() {
                 for (id, _) in entries.iter().filter(|(id, _)| !HK_AWARDS.contains(id)) {
                     tick_all(cx, [format!("killed{id}")].iter().map(String::as_str)); // i18n-ok: field names
@@ -112,7 +112,7 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
         return;
     }
     panel(ui, tr("Hall of Gods"), |ui| {
-        if ui.button(tr("Unlock every statue")).on_hover_text(tr("Every boss can be fought in the Hall of Gods. Your wins there stay as they are.")).clicked() {
+        if ui.button(tr("Unlock all statues")).on_hover_text(tr("Every boss can be fought in the Hall of Gods. Your wins there stay as they are.")).clicked() {
             for (p, _) in &statues {
                 for f in ["isUnlocked", "hasBeenSeen"] {
                     let p = format!("{p}/{f}");
@@ -220,7 +220,7 @@ pub fn tools(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(have) = list(cx.root, "Tools").cloned() else { return };
     let owned = |id: &str| named(&have, id).is_some_and(|i| have[i].pointer("/Data/IsUnlocked") == Some(&Value::Bool(true)));
     let count = SS_TOOLS.iter().filter(|t| owned(t.0)).count();
-    panel(ui, &trf("Tools ({0} of {1})", &[&count, &SS_TOOLS.len()]), |ui| {
+    panel(ui, &trf("Tools ({0}/{1})", &[&count, &SS_TOOLS.len()]), |ui| {
         let names: Vec<String> = TOOL_KINDS.iter().map(|k| k.1.to_string()).collect();
         let kind = TOOL_KINDS[tabs(ui, "ss_tool_kind", &names)].0;
         let base = at("Tools/savedData");
@@ -281,10 +281,10 @@ pub fn silksong(ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     if SS_BELLWAYS.iter().chain(SS_MAPS).any(|m| cx.get(&at(m.0)).is_some()) {
         panel(ui, tr("Maps and travel"), |ui| {
             ui.horizontal_wrapped(|ui| {
-                if ui.button(tr("Give every map and pin")).clicked() {
+                if ui.button(tr("Unlock all maps and pins")).clicked() {
                     tick_all(cx, SS_MAPS.iter().chain(&SS_PINS).chain(SS_FLEA_PINS).chain(&SS_MARKERS).map(|m| m.0).chain(["hasQuill", "hasPin", "hasMarker"]));
                 }
-                if ui.button(tr("Open every station")).clicked() {
+                if ui.button(tr("Unlock all stations")).clicked() {
                     tick_all(cx, SS_BELLWAYS.iter().chain(SS_VENTRICAS).map(|m| m.0));
                 }
             });
@@ -308,7 +308,7 @@ fn journal(ui: &mut Ui, cx: &mut GameCtx) {
     let steel_soul = cx.int(&at("permadeathMode")).is_some_and(|n| n > 0);
     let all: Vec<_> = SS_JOURNAL.iter().filter(|c| c.0 != SS_STEEL_SOUL || steel_soul || named(&have, c.0).is_some()).collect();
     let done = all.iter().filter(|(id, _, need)| named(&have, id).is_some_and(|i| kills(i) >= *need)).count();
-    panel(ui, &trf("Hunter's Journal ({0} of {1} complete)", &[&done, &all.len()]), |ui| {
+    panel(ui, &trf("Hunter's Journal ({0}/{1})", &[&done, &all.len()]), |ui| {
         if ui.button(tr("Complete the journal")).on_hover_text(tr("Gives every creature the kills its notes need. Higher counts stay.")).clicked() {
             let mut new = have.clone();
             for (id, _, need) in &all {

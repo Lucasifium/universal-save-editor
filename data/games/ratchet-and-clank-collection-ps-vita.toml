@@ -3,7 +3,7 @@ tab = "Ratchet & Clank"
 accent = [210, 120, 40]
 kind = "Ratchet & Clank (PS Vita) save"
 markers = ["/Status/Bolts"]
-subtitle = "RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens."
+subtitle = "RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection each have their own dedicated editor."
 tiles = [
     ["Bolts", "/Status/Bolts"],
 ]

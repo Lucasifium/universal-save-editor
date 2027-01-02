@@ -93,7 +93,7 @@ fn marks(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let path = |c: &str, m: &str| format!("/Marks/{}/{}", esc(c), esc(m));
     panel(ui, "Completion marks", |ui| {
-        if quick_button(ui, tr("Get every completion mark"), tr("Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.")) {
+        if quick_button(ui, tr("Unlock all completion marks"), tr("Gives every character every mark on hard, and Greedier for Greed mode. What the marks unlock is on the Achievements tab.")) {
             for c in &who {
                 for m in MARKS {
                     if cx.get(&path(c, m)).is_some() {
@@ -152,9 +152,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     });
     marks(ui, cx);
-    ticks(ui, cx, "Achievements", "/Achievements", achievement, (tr("Unlock every achievement"), tr("Ticks every achievement in the save, so every character, item and floor they unlock is available.")));
-    ticks(ui, cx, "Collectibles seen", "/Items seen", item, (tr("Mark every collectible as seen"), tr("Fills the Collection page of the stats menu.")));
-    ticks(ui, cx, "Challenges", "/Challenges", challenge, (tr("Complete every challenge"), tr("Ticks every challenge as done.")));
+    ticks(ui, cx, "Achievements", "/Achievements", achievement, (tr("Unlock all achievements"), tr("Ticks every achievement in the save, so every character, item and floor they unlock is available.")));
+    ticks(ui, cx, "Collectibles seen", "/Items seen", item, (tr("Mark all collectibles as seen"), tr("Fills the Collection page of the stats menu.")));
+    ticks(ui, cx, "Challenges", "/Challenges", challenge, (tr("Complete all challenges"), tr("Ticks every challenge as done.")));
 }
 
 #[cfg(test)]

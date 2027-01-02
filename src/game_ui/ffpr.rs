@@ -138,7 +138,7 @@ fn abilities(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
             .map(|i| format!("{base}/{i}/skillLevel"))
             .filter(|p| cx.int(p).is_some_and(|v| v < 100) && cx.can_edit(p))
             .collect();
-        if ui.add_enabled(!magic.is_empty(), egui::Button::new(tr("Learn all magic"))).clicked() {
+        if ui.add_enabled(!magic.is_empty(), egui::Button::new(tr("Unlock all magic"))).clicked() {
             for p in &magic {
                 cx.set(p, Value::from(100));
             }

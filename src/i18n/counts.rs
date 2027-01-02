@@ -6,7 +6,6 @@ use super::tx;
 pub(super) const ONE: &[(&str, usize, &str)] = &[
     (tx("{0} badges"), 0, tx("{0} badge")),
     (tx("{0} party members in this slot"), 0, tx("{0} party member in this slot")),
-    (tx("Backpack ({0} kinds)"), 0, tx("Backpack ({0} kind)")),
     (tx("{0} free slots"), 0, tx("{0} free slot")),
     (tx("The inventory only has {0} free slots."), 0, tx("The inventory only has {0} free slot.")),
     (tx("{0} items carried"), 0, tx("{0} item carried")),
@@ -23,8 +22,6 @@ pub(super) const ONE: &[(&str, usize, &str)] = &[
     (tx("{0} codex entries"), 0, tx("{0} codex entry")),
     (tx("{0} missions done"), 0, tx("{0} mission done")),
     (tx("Cycle {0}  ·  {1} duplicants  ·  Oxygen Not Included"), 1, tx("Cycle {0}  ·  {1} duplicant  ·  Oxygen Not Included")),
-    (tx("Inventory ({0} stacks)"), 0, tx("Inventory ({0} stack)")),
-    (tx("Max crafting materials ({0} stacks)"), 0, tx("Max crafting materials ({0} stack)")),
     (tx("{0} cinematics seen"), 0, tx("{0} cinematic seen")),
     (tx("{0} colonists"), 0, tx("{0} colonist")),
     (tx("{0} hearts"), 0, tx("{0} heart")),

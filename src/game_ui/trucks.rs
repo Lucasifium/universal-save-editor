@@ -180,14 +180,14 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
             ui.horizontal_wrapped(|ui| {
-                if super::quick_button(ui, tr("Fill every tank"), "") {
+                if super::quick_button(ui, tr("Fill all tanks"), "") {
                     for t in &trucks {
                         put(cx, &format!("{t}/fuel_relative"), 1.0);
                     }
                 }
                 let all: Vec<String> = trucks.iter().cloned().chain(owned(cx, "trailers", "trailer")).collect();
                 let wears = all.iter().any(|t| WEAR.iter().any(|w| cx.get(&format!("{t}/{w}")).is_some()));
-                if wears && super::quick_button(ui, tr("Repair every vehicle"), "") {
+                if wears && super::quick_button(ui, tr("Repair all vehicles"), "") {
                     all.iter().for_each(|t| repair(cx, t));
                 }
             });
@@ -215,7 +215,7 @@ fn garages(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Garages", |ui| {
         let (all, q) = listed(ui, cx, GARAGES);
         let small: Vec<&String> = all.iter().map(|(_, p)| p).filter(|p| cx.text(p).is_some_and(|s| s != "Large")).collect();
-        if super::quick_action(ui, tr("Own every garage"), tr("Buys every garage on the map and makes each one large, for free."), !small.is_empty(), tr("Already done.")) {
+        if super::quick_action(ui, tr("Unlock all garages"), tr("Buys every garage on the map and makes each one large, for free."), !small.is_empty(), tr("Already done.")) {
             small.iter().for_each(|p| cx.set(p, "Large".into()));
         }
         ui.weak(tr("A tiny garage has room for one truck and driver, a small one for three and a large one for five. A garage can only be sold or made smaller when the places it loses are empty."));
@@ -238,7 +238,7 @@ fn cities(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Cities", |ui| {
         let (all, q) = listed(ui, cx, CITIES);
         let left: Vec<&String> = all.iter().map(|(_, p)| p).filter(|p| !cx.flag(p)).collect();
-        if super::quick_action(ui, tr("Visit every city"), tr("Marks every city with a company or garage as visited, as if you had driven there."), !left.is_empty(), tr("Already done.")) {
+        if super::quick_action(ui, tr("Unlock all cities"), tr("Marks every city with a company or garage as visited, as if you had driven there."), !left.is_empty(), tr("Already done.")) {
             left.iter().for_each(|p| cx.set(p, true.into()));
         }
         ui.weak(trf("{0} of {1} visited. Cities the save already lists as visited are greyed out and stay visited, so there is nothing to untick there.", &[&(all.len() - left.len()), &all.len()]));

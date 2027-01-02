@@ -29,13 +29,13 @@ pub(super) fn persona_compendium(ui: &mut Ui, cx: &mut GameCtx, base: &str, acce
         return;
     }
     let left: Vec<String> = all.iter().map(|k| join(&list, k)).filter(|p| !cx.flag(p) && cx.can_edit(p)).collect();
-    if crate::game_ui::quick_action(ui, tr("Register every Persona"), tr("Fills the compendium. Personas you already have there keep their level and skills."), !left.is_empty(), tr("Every Persona is already registered.")) {
+    if crate::game_ui::quick_action(ui, tr("Unlock all Personas"), tr("Fills the compendium. Personas you already have there keep their level and skills."), !left.is_empty(), tr("Every Persona is already registered.")) {
         for p in &left {
             cx.set(p, Value::Bool(true));
         }
     }
     let on = all.iter().filter(|k| cx.flag(&join(&list, k))).count();
-    panel(ui, &trf("Compendium ({0} of {1})", &[&on, &all.len()]), |ui| {
+    panel(ui, &trf("Compendium ({0}/{1})", &[&on, &all.len()]), |ui| {
         let q = filter_box(ui, "persona_compendium_q", tr("e.g. Jack Frost"));
         let shown: Vec<&String> = all.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).collect();
         if shown.is_empty() {

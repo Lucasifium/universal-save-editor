@@ -37,5 +37,5 @@ pub fn blueprints(ui: &mut Ui, cx: &mut GameCtx) {
         fixed: "",
         note: tr("A ticked gadget can be built in the Lab. It still costs its newbucks and resources."),
     };
-    ticks(ui, cx, &t, &[true; TABS.len()], Some((tr("Learn every blueprint"), tr("Ticks every gadget. The ones you know already stay as they are."))));
+    ticks(ui, cx, &t, &[true; TABS.len()], Some((tr("Unlock all blueprints"), tr("Ticks every gadget. The ones you know already stay as they are."))));
 }

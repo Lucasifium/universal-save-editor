@@ -199,7 +199,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx) {
 fn techs(ui: &mut Ui, cx: &mut GameCtx) {
     let path = |name: &str| join(&format!("/{TECHS}"), name);
     let left: Vec<String> = TECH_LIST.iter().map(|t| path(t.2)).filter(|p| cx.can_edit(p) && !cx.flag(p)).collect();
-    if super::quick_action(ui, tr("Learn all techs"), tr("Unlocks every tech at the tech console. No tech cards are used."), !left.is_empty(), tr("Already done.")) {
+    if super::quick_action(ui, tr("Unlock all techs"), tr("Unlocks every tech at the tech console. No tech cards are used."), !left.is_empty(), tr("Already done.")) {
         left.iter().for_each(|p| cx.set(p, true.into()));
     }
     panel(ui, "Techs", |ui| {
@@ -238,7 +238,7 @@ fn recipes(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, group, |ui| {
         ui.weak(tr("Tick the ones to learn. No materials are used up."));
         ui.horizontal_wrapped(|ui| {
-            if ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Learn all in this list"))).clicked() {
+            if ui.add_enabled(!left.is_empty(), egui::Button::new(tr("Unlock all in this list"))).clicked() {
                 left.iter().for_each(|p| cx.set(p, true.into()));
             }
         });

@@ -171,7 +171,7 @@ fn classes(ui: &mut Ui, cx: &mut GameCtx) {
     if n == 0 {
         return;
     }
-    if quick_action(ui, tr("Max every class"), tr("Brings every class to level 30 with all of its skills."), !left.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Max all classes"), tr("Brings every class to level 30 with all of its skills."), !left.is_empty(), tr("There is nothing left to change.")) {
         apply(cx, left);
     }
     panel(ui, tr("Classes"), |ui| {
@@ -242,7 +242,7 @@ fn weapons(ui: &mut Ui, cx: &mut GameCtx) {
     }
     rows.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));
     let left: Vec<(String, Value)> = list.iter().flat_map(|(k, w)| unfinished(w, &format!("{base}/{}", esc(k)))).collect();
-    if quick_action(ui, tr("Max every weapon"), tr("Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are."), !left.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Max all weapons"), tr("Brings every weapon to its highest level and buys all of its upgrades. Skins stay as they are."), !left.is_empty(), tr("There is nothing left to change.")) {
         apply(cx, left);
     }
     let tiers = rows.iter().any(|r| r.2);
@@ -278,7 +278,7 @@ fn rewards(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     let locked: Vec<(String, Value)> = all.iter().flat_map(|g| &g.1).filter(|u| !u.2).map(|u| (u.1.clone(), true.into())).collect();
-    if quick_action(ui, tr("Unlock every outfit and reward"), tr("Unlocks everything in the Unlocks list."), !locked.is_empty(), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Unlock all outfits and rewards"), tr("Unlocks everything in the Unlocks list."), !locked.is_empty(), tr("There is nothing left to change.")) {
         apply(cx, locked);
     }
     let mut change = None;

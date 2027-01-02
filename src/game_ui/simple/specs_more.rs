@@ -397,7 +397,7 @@ const GLADIATOR_GUILD: Spec = Spec {
     accent: (190, 90, 60),
     kind: Some(".NET BinaryFormatter (PLayerData)"),
     markers: &["/gold", "/manaCristals"],
-    subtitle: tx("Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manager (not the _Quests or Options files). The guild's gold, building materials, mana crystals and loan. Gladiators and buildings are in the Tree, packed in text."),
+    subtitle: tx("Save_v<version>.ggm from AppData\\LocalLow\\Entertainment Forge\\Gladiator Manager (not the _Quests or Options files). The guild's gold, building materials, mana crystals and loan. Gladiators and buildings are in the Tree."),
     tiles: &[(tx("Gold"), "/gold")],
     sections: &[Section {
         title: tx("Guild"),

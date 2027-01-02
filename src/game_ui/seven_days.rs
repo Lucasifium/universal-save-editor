@@ -43,7 +43,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(trf("The highest level is {0}.", &[&MAX_LEVEL]));
     });
     let needs = short(cx, "/Needs", "/Most needs");
-    if act(ui, tr("Fill every need"), tr("Sets health, stamina, food and water to the most they can be right now."), &needs) {
+    if act(ui, tr("Fill all needs"), tr("Sets health, stamina, food and water to the most they can be right now."), &needs) {
         set_all(cx, needs);
     }
     skills(ui, cx);
@@ -108,7 +108,7 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
         });
     });
     let low = short(cx, "/Crafting skills", "/Most crafting skills");
-    if act(ui, tr("Max every crafting skill"), tr("Sets every crafting skill to its highest level, as if you had read all its magazines."), &low) {
+    if act(ui, tr("Max all crafting skills"), tr("Sets every crafting skill to its highest level, as if you had read all its magazines."), &low) {
         set_all(cx, low);
     }
 }
@@ -142,7 +142,7 @@ fn books(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("The numbers are the volumes you have read. A series' bonus comes with all seven."));
     });
-    if act(ui, tr("Read every book"), tr("Ticks every volume of every book series, which also gives each series' bonus."), &unread) {
+    if act(ui, tr("Read all books"), tr("Ticks every volume of every book series, which also gives each series' bonus."), &unread) {
         set_all(cx, unread);
     }
 }

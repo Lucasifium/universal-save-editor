@@ -3,7 +3,7 @@ tab = "Ethan"
 accent = [120, 110, 80]
 kind = "RE Engine save"
 markers = ["/#05114cb5/RestartCount", "/#05114cb5/InventorySaveDataDicList/Table"]
-subtitle = '''data000.bin (the autosave) and dataNNNslot.bin in Steam\userdata\<account>\418370\remote\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Turn Steam Cloud off for this game first.'''
+subtitle = '''data000.bin (the autosave) and dataNNNslot.bin in Steam\userdata\<account>\418370\remote\win64_save. The save stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Turn Steam Cloud off for this game first.'''
 tiles = [
     ["Rank points", "/#05114cb5/RankPoint"],
     ["Restarts", "/#05114cb5/RestartCount"],

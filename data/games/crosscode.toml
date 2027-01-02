@@ -2,7 +2,7 @@ name = "CrossCode"
 tab = "Lea"
 accent = [80, 170, 230]
 markers = ["/autoSlot/player/credit", "/lastSlot"]
-subtitle = '''cc.save from %LOCALAPPDATA%\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). The auto save is the one the game continues from.'''
+subtitle = '''cc.save from %LOCALAPPDATA%\CrossCode. The auto save is the one the game continues from.'''
 tiles = [
     ["Credits", "/autoSlot/player/credit"],
     ["Level", "/autoSlot/player/level"],

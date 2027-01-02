@@ -98,7 +98,7 @@ fn skills(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, tr("Hero skills"), |ui| {
         let open = !missing(cx, &heroes).is_empty();
-        if quick_action(ui, tr("Master every hero"), tr("Gives every hero the experience of level 10 and every rank of its skills."), open, tr("There is nothing left to change.")) {
+        if quick_action(ui, tr("Max all heroes"), tr("Gives every hero the experience of level 10 and every rank of its skills."), open, tr("There is nothing left to change.")) {
             master(cx, &heroes);
         }
         ui.weak(tr("Ranks are bought with the points a hero earns by leveling up, so raise the experience as well."));
@@ -216,7 +216,7 @@ fn upgrades(ui: &mut Ui, cx: &mut GameCtx, groups: &[Group], change: impl Fn(&mu
     }
     panel(ui, tr("Upgrades"), |ui| {
         let open = groups.iter().any(|g| g.ticks.iter().any(|t| !t.on));
-        if quick_action(ui, tr("Buy every upgrade"), tr("Ticks every upgrade below, also those your stars would not pay for yet."), open, tr("There is nothing left to change.")) {
+        if quick_action(ui, tr("Unlock all upgrades"), tr("Ticks every upgrade below, also those your stars would not pay for yet."), open, tr("There is nothing left to change.")) {
             for (g, group) in groups.iter().enumerate() {
                 if group.ticks.iter().any(|t| !t.on) {
                     change(cx, g, None);

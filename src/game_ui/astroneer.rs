@@ -57,7 +57,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     super::crafting::button(super::Game::Astroneer, ui, cx);
     let (bag, world) = (stacks(cx, "Backpack"), stacks(cx, "World"));
     let low: Vec<(String, i64)> = bag.iter().chain(&world).filter(|s| !s.material && s.have < s.most as f64).map(|s| (s.path.clone(), s.most)).collect();
-    if super::quick_action(ui, tr("Refill tethers and packs"), tr("Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks."), !low.is_empty(), tr("Already done.")) {
+    if super::quick_action(ui, tr("Fill all tethers and packs"), tr("Fills every part-used pack of tethers, extenders, oxygen filters, power cells and glowsticks."), !low.is_empty(), tr("Already done.")) {
         low.into_iter().for_each(|(p, n)| cx.set(&p, n.into()));
     }
     if !bag.is_empty() {

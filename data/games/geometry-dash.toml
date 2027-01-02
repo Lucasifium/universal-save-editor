@@ -3,7 +3,7 @@ tab = "Profile"
 accent = [240, 200, 60]
 kind = "Geometry Dash save"
 markers = ["/GS_value/6", "/GS_value/14"]
-subtitle = '''CCGameManager.dat from %LOCALAPPDATA%\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins.'''
+subtitle = '''CCGameManager.dat from %LOCALAPPDATA%\GeometryDash. Stars, moons, coins, orbs, diamonds, keys, shards, play counts and the icons you have unlocked. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins.'''
 tiles = [
     ["Stars", "/GS_value/6"],
     ["Orbs", "/GS_value/14"],

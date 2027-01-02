@@ -7,10 +7,10 @@ use eframe::egui::Ui;
 use serde_json::Value;
 
 const KINDS: [(&str, &str, &str); 4] = [
-    (tx("Super Attacks"), "/Skills/Super", tx("Learn every Super Attack")),
-    (tx("Ultimate Attacks"), "/Skills/Ultimate", tx("Learn every Ultimate Attack")),
-    (tx("Evasive Skills"), "/Skills/Evasive", tx("Learn every Evasive Skill")),
-    (tx("Awoken Skills"), "/Skills/Awoken", tx("Learn every Awoken Skill")),
+    (tx("Super Attacks"), "/Skills/Super", tx("Unlock all Super Attacks")),
+    (tx("Ultimate Attacks"), "/Skills/Ultimate", tx("Unlock all Ultimate Attacks")),
+    (tx("Evasive Skills"), "/Skills/Evasive", tx("Unlock all Evasive Skills")),
+    (tx("Awoken Skills"), "/Skills/Awoken", tx("Unlock all Awoken Skills")),
 ];
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {

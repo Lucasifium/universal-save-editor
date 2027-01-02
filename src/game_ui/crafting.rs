@@ -231,8 +231,7 @@ pub fn button_later(game: Game, low: Option<usize>, ui: &mut Ui, cx: &mut GameCt
 fn label(low: usize) -> String {
     match low {
         0 => crate::i18n::tr("Max crafting materials").to_string(),
-        1 => crate::i18n::tr("Max crafting materials (1 stack)").to_string(),
-        n => crate::i18n::trf("Max crafting materials ({0} stacks)", &[&n]),
+        n => crate::i18n::trf("Max crafting materials ({0})", &[&n]),
     }
 }
 

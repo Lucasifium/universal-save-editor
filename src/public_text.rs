@@ -49,3 +49,41 @@ fn public_text_does_not_say_how_games_were_checked() {
     }
     assert!(found.is_empty(), "say what the player can do instead:\n{}", found.join("\n"));
 }
+
+/// How a save is stored is the editor's business. A description says what the player can change.
+const INTERNALS: &[&str] = &[
+    "checksum", "crc", "md5", "sha-", "sha1", "zlib", "gzip", "xor", "packed", "unpack", "encrypt", "scrambl",
+    "cipher", "compressed", "made again", "written again", "redone",
+];
+
+/// Places where one of those words is something the player needs: a file to get first, or a folder's name.
+const NEEDED: &[&str] = &["keep gamedata.bin encrypted", r"\unpacking"];
+
+#[test]
+fn game_descriptions_leave_out_how_saves_are_stored() {
+    let root = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let mut texts: Vec<(String, String)> = crate::games::GAMES.iter().map(|g| (g.name.to_string(), g.support.to_string())).collect();
+    let mut files = Vec::new();
+    walk(&root.join("data/games"), "toml", &mut files);
+    walk(&root.join("src/game_ui/simple"), "rs", &mut files);
+    for f in files {
+        let text = std::fs::read_to_string(&f).unwrap_or_else(|e| panic!("{}: {e}", f.display()));
+        for line in text.lines().map(str::trim_start) {
+            if line.starts_with("subtitle = ") || line.starts_with(concat!("subtitle: t", "x(")) {
+                texts.push((f.strip_prefix(root).unwrap_or(&f).display().to_string(), line.to_string()));
+            }
+        }
+    }
+    let mut found = Vec::new();
+    for (place, text) in texts {
+        let mut text = text.to_lowercase();
+        for need in NEEDED {
+            text = text.replace(need, "");
+        }
+        let at_word = |p: &str| text.match_indices(p).any(|(i, _)| !text[..i].ends_with(|c: char| c.is_ascii_alphabetic()));
+        if let Some(p) = INTERNALS.iter().find(|p| at_word(p)) {
+            found.push(format!("{place}: {p}"));
+        }
+    }
+    assert!(found.is_empty(), "say what the player can edit instead:\n{}", found.join("\n"));
+}

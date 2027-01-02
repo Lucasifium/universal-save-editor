@@ -488,7 +488,7 @@ fn recipes(ui: &mut Ui, cx: &mut GameCtx, me: &str, kind: Kind) {
     };
     let known = |id: &str| now.iter().any(|n| n == id);
     let all = open.iter().all(|r| known(r.1));
-    if quick_action(ui, tr("Learn every recipe"), tr("Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out."), !all, tr("Already done.")) {
+    if quick_action(ui, tr("Unlock all recipes"), tr("Learns every recipe the science and magic stations can teach. Character recipes and those from blueprints or ruins are left out."), !all, tr("Already done.")) {
         learn(cx, open.iter().map(|r| r.1).collect());
         return;
     }
